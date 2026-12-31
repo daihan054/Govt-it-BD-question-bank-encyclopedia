@@ -1,7 +1,7 @@
 <!-- TOC START -->
-**Table of Contents** — 3 subtopics · 37 questions
+**Table of Contents** — 3 subtopics · 38 questions
 
-- [Cloud Computing Fundamentals (21)](#cloud-computing-fundamentals-21)
+- [Cloud Computing Fundamentals (22)](#cloud-computing-fundamentals-22)
 - [Cloud Service Models (9)](#cloud-service-models-9)
 - [Containers & Virtualization (7)](#containers--virtualization-7)
 
@@ -9,7 +9,7 @@
 
 ---
 
-## Cloud Computing Fundamentals (21)
+## Cloud Computing Fundamentals (22)
 
 1. **Which concept refers to the ability to move applications between cloud environments with minimal modification?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Scalability  
@@ -764,6 +764,49 @@
    - Scalability vs elasticity: scalability is the *capacity* to grow; elasticity is growing and shrinking *automatically* on demand.
    - **CAP theorem:** a distributed system can fully guarantee only two of Consistency, Availability and Partition tolerance at the same time.
    - Trap: "number of clients/users increases" points to scalability; "keeps running after a component fails" points to fault tolerance.
+
+   </blockquote>
+   </details>
+
+22. **Cloud computing provides:** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) Hardware only  
+   B) Software only  
+   C) On-demand resources  
+   D) Offline services
+
+   answer: C — On-demand resources  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: C) On-demand resources.** Cloud computing gives users computing resources (servers, storage, networks, software) over the internet whenever they need them, and they pay only for what they use.
+
+   **Definition (NIST, SP 800-145):** Cloud computing is a model for enabling ubiquitous, convenient, **on-demand network access** to a **shared pool of configurable computing resources** (networks, servers, storage, applications and services) that can be rapidly provisioned and released with minimal management effort.
+
+   In simple words: instead of buying and running your own servers, you "rent" them from a provider (AWS, Microsoft Azure, Google Cloud) through the internet, take as much as you need, and give it back when you are done.
+
+   **Why the other options are wrong**
+
+   - **A) Hardware only** – wrong. The cloud gives hardware (IaaS) but also platforms (PaaS) and ready software (SaaS).
+   - **B) Software only** – wrong for the same reason. SaaS (Gmail, Microsoft 365) is only one of the three service models.
+   - **D) Offline services** – the opposite of the truth. Cloud services are reached **over a network**, usually the internet. "Broad network access" is one of its essential characteristics.
+
+   **The 5 essential characteristics (NIST)**
+
+   | Characteristic | Meaning in easy words |
+   |---|---|
+   | On-demand self-service | Get a server or storage yourself, any time, without calling the provider |
+   | Broad network access | Use it from anywhere over the network (laptop, phone) |
+   | Resource pooling | Provider's resources are shared by many customers (multi-tenancy) |
+   | Rapid elasticity | Scale up or down quickly as load changes |
+   | Measured service | Usage is metered; you pay as you go |
+
+   **Remember for the exam**
+
+   - Service models: **IaaS** (virtual machines, storage, networks; e.g. AWS EC2), **PaaS** (platform to build and run apps; e.g. Google App Engine), **SaaS** (ready software; e.g. Gmail, Salesforce).
+   - Deployment models: **public**, **private**, **community** and **hybrid** cloud.
+   - Key benefits: no big upfront hardware cost, pay-per-use, scalability, access from anywhere, automatic updates.
 
    </blockquote>
    </details>

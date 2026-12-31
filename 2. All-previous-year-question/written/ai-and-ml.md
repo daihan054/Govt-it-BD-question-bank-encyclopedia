@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 12 subtopics · 79 questions
+**Table of Contents** — 12 subtopics · 90 questions
 
 - [Artificial Intelligence & Machine Learning (24)](#artificial-intelligence--machine-learning-24)
   - [Cybersecurity & Information Security (6)](#cybersecurity--information-security-6)
@@ -11,15 +11,15 @@
   - [Database Concepts (1)](#database-concepts-1)
   - [General Knowledge & Trivia (1)](#general-knowledge--trivia-1)
   - [Digital Communication & Modulation (1)](#digital-communication--modulation-1)
-- [Artificial Intelligence & Expert Systems (10)](#artificial-intelligence--expert-systems-10)
-- [Generative AI & Explainable AI (XAI) (9)](#generative-ai--explainable-ai-xai-9)
-- [Deep Learning & Neural Networks (ANN, CNN, RNN) (8)](#deep-learning--neural-networks-ann-cnn-rnn-8)
-- [Machine Learning Paradigms (Supervised vs Unsupervised) (7)](#machine-learning-paradigms-supervised-vs-unsupervised-7)
-- [Model Evaluation & Datasets (6)](#model-evaluation--datasets-6)
+- [Artificial Intelligence & Expert Systems (12)](#artificial-intelligence--expert-systems-12)
+- [Generative AI & Explainable AI (XAI) (11)](#generative-ai--explainable-ai-xai-11)
+- [Deep Learning & Neural Networks (ANN, CNN, RNN) (10)](#deep-learning--neural-networks-ann-cnn-rnn-10)
+- [Machine Learning Paradigms (Supervised vs Unsupervised) (8)](#machine-learning-paradigms-supervised-vs-unsupervised-8)
+- [Model Evaluation & Datasets (7)](#model-evaluation--datasets-7)
+- [Search Algorithms (Informed vs Uninformed Search) (6)](#search-algorithms-informed-vs-uninformed-search-6)
 - [Supervised Learning (Decision Trees) (4)](#supervised-learning-decision-trees-4)
 - [Advanced Machine Learning & Deep Learning (RL, DL, Federated Learning) (3)](#advanced-machine-learning--deep-learning-rl-dl-federated-learning-3)
 - [Overfitting, Underfitting & Model Generalization (3)](#overfitting-underfitting--model-generalization-3)
-- [Search Algorithms (Informed vs Uninformed Search) (3)](#search-algorithms-informed-vs-uninformed-search-3)
 - [Association Rule Learning (Market Basket Analysis) (1)](#association-rule-learning-market-basket-analysis-1)
 - [Clustering & Unsupervised Learning (K-Means, Hierarchical) (1)](#clustering--unsupervised-learning-k-means-hierarchical-1)
 
@@ -70,13 +70,13 @@
 
 2. **Children's addiction to smart mobile phones has become a concern in recent years. So write a letter to the editor of an English daily expressing your views on the responsible use of smart phones. (5 \\times 1 = 5)** *[BPSC Assistant Maintenance Engineer 09.02.2024 BTBX 329 (ET: BPSC)]*
 
-3. **Focus Witting: কৃত্রিম বুদ্ধিমত্তা (AI) দক্ষতা ও নৈতিকতা (বাংলা)** *[Senior Officer (IT) 17.10.2015 BTBX 229]*
+3. **Focus Witting: কৃত্রিম বুদ্ধিমত্তা (AI) দক্ষতা ও নৈতিকতা (বাংলা)** *[Senior Officer (IT) 17.10.2015 BTBX 229], [Combined Bank Senior Officer (IT) 17.10.2025]*
 
 ### Software Engineering & Programming Concepts (2)
 
 1. **(c) What are the main components of flowchart? [5 marks]** *[BPSC Assistant Maintenance Engineer 09.02.2024 BTBX 334 (ET: BPSC)]*
 
-2. **A banking application requires a 4-digit PIN fo. login. If a wrong PIN is entered, an error message should be displayed. Design a test case for this scenario and explain with examples. [সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয়নি]** *[Senior Officer (IT) 17.10.2015 BTBX 229]*
+2. **A banking application requires a 4-digit PIN fo. login. If a wrong PIN is entered, an error message should be displayed. Design a test case for this scenario and explain with examples. [সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয়নি]** *[Senior Officer (IT) 17.10.2015 BTBX 229], [Combined Bank Senior Officer (IT) 17.10.2025]*
 
 ### Algorithms & Problem Solving (2)
 
@@ -99,7 +99,7 @@
 
 1. **Draw bit error rate curve and comparison between BER and SNR and QPSK with explained.** *[North-West Power Generation Company Limited Assistant Manager (ICT) 24.02.2024 BTBX 373-374 (ET: BUET)]*
 
-## Artificial Intelligence & Expert Systems (10)
+## Artificial Intelligence & Expert Systems (12)
 
 1. **What is Natural Language Processing (NLP)? Discuss its major techniques and applications.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
@@ -121,7 +121,11 @@
 
 10. **What is First Order logic?** *[Bangladesh Hi-Tech Park Authority (BHTPA) Assistant Programmer 01.10.2019 (ET: BUET)]*
 
-## Generative AI & Explainable AI (XAI) (9)
+11. **Which disciplines contribute to an intelligent system? Briefly narrate the potentials of artificial intelligence.** *[BPSC Technical (Computer technology) 2025 (ET: BPSC)]*
+
+12. **AI is usually built using which language? (Prolog, Java, C)** *[BKKB Assistant Programmer 21.08.2026]*
+
+## Generative AI & Explainable AI (XAI) (11)
 
 1. **What is Agentic AI? Explain its major components and working mechanism. How does Agentic AI differ from a standard chatbot?** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
@@ -141,7 +145,11 @@
 
 9. **What is ChatGPT? Write down the Pros and cons of ChatGPT.** *[Combined Bank Senior Officer (IT) 13.10.2023 CMPCT 521 (ET: MIST)]*
 
-## Deep Learning & Neural Networks (ANN, CNN, RNN) (8)
+10. **৭. (খ) chat gpt এর প্রতিষ্ঠাতা কে?** *[BBA Assistant Maintenance Engineer 12.07.2025 (ET: BUET)], [Bangladesh Bridge Authority Assistant Programmer 12.07.2025 (ET: IBA)]*
+
+11. **9(c) What is Explainable AI (XAI)? How does it work? Explain with examples.** *[47th BCS Computer Science (971) (ET: BPSC)]*
+
+## Deep Learning & Neural Networks (ANN, CNN, RNN) (10)
 
 1. **(c) What is activation function in Deep Neural Network? What is the usability of this?** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1353 (ET: N/A)]*
 
@@ -155,13 +163,17 @@
 
 6. **Write LSTM gates name in AI.** *[JGTDSL Assistant Engineer (CSE) 08.10.2021 CMPCT 858 (ET: N/A)]*
 
-7. **What is Artificial Neural Network (ANN)? Difference between deep learning technique and Traditional machine learning technique.** *[RAKUB Maintenance Engineer (PO) 05.10.2021 CMPCT 856 (ET: N/A)]*
+7. **What is Artificial Neural Network (ANN)? Difference between deep learning technique and Traditional machine learning technique.** *[RAKUB Maintenance Engineer (PO) 05.10.2021 CMPCT 856 (ET: N/A)], [46th BCS Computer Science (971) (ET: BPSC)]*
 
 8. **What is artificial Neural Network (ANN)? Based on ANN, describe input & hidden layer, weight and activation function.** *[ICT Ministry Assistant Programmer 2017 CMPCT 1237-1238 (ET: N/A)]*
 
-## Machine Learning Paradigms (Supervised vs Unsupervised) (7)
+9. **9(b) How do neural networks distinguish useful features from non-useful features in Computer Vision?** *[47th BCS Computer Science (971) (ET: BPSC)]*
 
-1. **(b) What is the difference between supervised and unsupervised learning? Explain with examples.** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CMPCT 887 (ET: N/A)], [SGFL Assistant General Engineer 2021 CMPCT 936 (ET: BUET)], [DPDC Junior Assistant Manager (JAM) 27.06.2025 CMPCT 1440 (ET: BUET)]*
+10. **Which technology is used for face recognition?** *[BKKB Assistant Programmer 21.08.2026]*
+
+## Machine Learning Paradigms (Supervised vs Unsupervised) (8)
+
+1. **(b) What is the difference between supervised and unsupervised learning? Explain with examples.** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CMPCT 887 (ET: N/A)], [SGFL Assistant General Engineer 2021 CMPCT 936 (ET: BUET)], [DPDC Junior Assistant Manager (JAM) 27.06.2025 CMPCT 1440 (ET: BUET)], [47th BCS Computer Science (971) (ET: BPSC)]*
 
 2. **(a) Describe the following terms:** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1353 (ET: N/A)]*
  * **(i) Supervised learning**
@@ -178,7 +190,9 @@
 
 7. **Write five name of supervised machine learning algorithm.** *[Bangladesh Hi-Tech Park Authority (BHTPA) Assistant Programmer 01.10.2019 (ET: BUET)]*
 
-## Model Evaluation & Datasets (6)
+8. **Compare and contrast the three fundamental paradigms of Machine Learning: Supervised Learning, Unsupervised Learning, and Reinforcement Learning.** *[Combined Bank Assistant Programmer 17.01.2026]*
+
+## Model Evaluation & Datasets (7)
 
 1. **An engineering model is deployed to identify critical network hardware failures. Explain why an administrator must optimize for recall instead of precision if the business penalty for a missed failure is catastrophic.** *[RAKUB Assistant Network Engineer 05-06-2026]*
 
@@ -196,6 +210,26 @@
 5. **You are a designing a machine learning model for a binary classification problem. The model has three features: f1, f2, f3. Derive the objective and loss function for this problem.** *[BDCCL Assistant Manager (Cloud) 14.10.2022 CMPCT 746 (ET: N/A)]*
 
 6. **Write down the difference between test set and validation set.** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CMPCT 1033 (ET: BUET)]*
+
+7. **Suppose your dataset has missing values and noise. How would you preprocess it?** *[Combined Bank Assistant Programmer 22.05.2026]*
+
+## Search Algorithms (Informed vs Uninformed Search) (6)
+
+1. **Write down the difference between informed and uninformed search algorithm.** *[DPDC Junior Assistant Manager (JAM) 27.06.2025 CMPCT 1440 (ET: BUET)]*
+
+2. **How $\alpha$-$\beta$ pruning is better than minimax search in game planning?** *[ICT Ministry Assistant Programmer 2017 CMPCT 1243 (ET: N/A)]*
+
+3. **What is A * algorithm?** *[Bangladesh Hi-Tech Park Authority (BHTPA) Assistant Programmer 01.10.2019 (ET: BUET)]*
+
+4. **6(b) Derive the time complexity of Iterative Deepening Search(IDS)** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 (ET: N/A)]*
+
+5. **Construct a logical argument explaining why a heuristic (like A search) might be faster than a blind search (like BFS), even if it doesn't guarantee the absolute perfect path in all cases.** *[Combined Bank Assistant Programmer 17.01.2026]*
+
+6. **10(c) Why does a Heuristic function always produce a positive value? Explain. 10** *[46th BCS Computer Science (971) (ET: BPSC)]*
+
+      Consider the following tree and the heuristic value h(n) at each node of the tree as Heuristic Value shown in the table.If A is the start node and I is the destination node, explain how Best first search algorithm can be used to find the destination node. Moreover, show the path to the destination. 4
+
+      ![](images/ai-and-ml-46bcs-best-first-search-graph.webp)
 
 ## Supervised Learning (Decision Trees) (4)
 
@@ -222,14 +256,6 @@
 2. **What causes high training accuracy but low testing accuracy in a machine learning model, and what are its reasons and mitigation techniques?** *[BUET Msc 03.10.2026 CMPCT 1465 (ET: BUET)]*
 
 3. **In machine learning. What will happen, when a machine is highly trained up a slight trained up?** *[BPDB Assistant Engineer (CSE) 10.05.2024 CMPCT 395 (ET: BUET)]*
-
-## Search Algorithms (Informed vs Uninformed Search) (3)
-
-1. **Write down the difference between informed and uninformed search algorithm.** *[DPDC Junior Assistant Manager (JAM) 27.06.2025 CMPCT 1440 (ET: BUET)]*
-
-2. **How $\alpha$-$\beta$ pruning is better than minimax search in game planning?** *[ICT Ministry Assistant Programmer 2017 CMPCT 1243 (ET: N/A)]*
-
-3. **What is A * algorithm?** *[Bangladesh Hi-Tech Park Authority (BHTPA) Assistant Programmer 01.10.2019 (ET: BUET)]*
 
 ## Association Rule Learning (Market Basket Analysis) (1)
 

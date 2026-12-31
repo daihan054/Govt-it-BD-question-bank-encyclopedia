@@ -1,14 +1,14 @@
 <!-- TOC START -->
-**Table of Contents** — 2 subtopics · 16 questions
+**Table of Contents** — 2 subtopics · 17 questions
 
-- [Automata & Formal Languages (13)](#automata--formal-languages-13)
+- [Automata & Formal Languages (14)](#automata--formal-languages-14)
 - [Compiler Design (3)](#compiler-design-3)
 
 <!-- TOC END -->
 
 ---
 
-## Automata & Formal Languages (13)
+## Automata & Formal Languages (14)
 
 1. **Which one is an example of non-turing machine type of language?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) Python  
@@ -94,6 +94,12 @@
    (b) DFA accepts all context-free languages  
    (c) DFA accepts regular languages  
    (d) DFA can have multiple transitions for the same input from a state
+
+14. **Which one of the following regular expressions represents the language: the set of all binary strings having two consecutive 0s and two consecutive 1s?** *[BPDB Assistant Engineer (CSE) 24.02.2023 (ET: BUET)], [BITAC Assistant Programmer 27.10.2023 (ET: BUTEX)]*  
+   a. (0+1) *0011 (0+1)* +(0+1) *1100 (0+ 1)*  
+   b. (0+1) *(00(0+1)*11+11(0+1)*00) (0+ 1)*  
+   c. (0+1) *00 (0+1)* +(0+1) *11 (0 + 1)*  
+   d. 00 (0+1) *11 + 11 (0+1) *00
 
 ## Compiler Design (3)
 

@@ -1,29 +1,29 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 210 questions
+**Table of Contents** — 10 subtopics · 255 questions
 
-- [Computer Fundamentals & Acronyms (114)](#computer-fundamentals--acronyms-114)
-  - [Computer Fundamentals & Acronyms (80)](#computer-fundamentals--acronyms-80)
+- [Computer Fundamentals & Acronyms (122)](#computer-fundamentals--acronyms-122)
+  - [Computer Fundamentals & Acronyms (88)](#computer-fundamentals--acronyms-88)
   - [English Language (Grammar & Usage) (11)](#english-language-grammar--usage-11)
   - [Bangla Language (Grammar & Vocabulary) (8)](#bangla-language-grammar--vocabulary-8)
   - [General Knowledge (Bangladesh & World) (8)](#general-knowledge-bangladesh--world-8)
   - [Mathematics & Aptitude (7)](#mathematics--aptitude-7)
-- [Hardware Components & BIOS (CMOS Battery) (25)](#hardware-components--bios-cmos-battery-25)
-- [ICT in Society & Governance (24)](#ict-in-society--governance-24)
-- [Software Types & Classification (17)](#software-types--classification-17)
-- [Data Center Infrastructure & Power Management (10)](#data-center-infrastructure--power-management-10)
-- [Blockchain & Emerging Technologies (9)](#blockchain--emerging-technologies-9)
+- [Hardware Components & BIOS (CMOS Battery) (33)](#hardware-components--bios-cmos-battery-33)
+- [ICT in Society & Governance (33)](#ict-in-society--governance-33)
+- [Software Types & Classification (23)](#software-types--classification-23)
+- [Blockchain & Emerging Technologies (13)](#blockchain--emerging-technologies-13)
+- [Data Center Infrastructure & Power Management (12)](#data-center-infrastructure--power-management-12)
+- [Digital Banking & Financial Inclusion (8)](#digital-banking--financial-inclusion-8)
 - [Server Hardware & Enterprise Systems (5)](#server-hardware--enterprise-systems-5)
-- [Quantum Computing & Emerging Technologies (3)](#quantum-computing--emerging-technologies-3)
-- [Digital Banking & Financial Inclusion (2)](#digital-banking--financial-inclusion-2)
-- [User Interfaces (CLI vs GUI) (1)](#user-interfaces-cli-vs-gui-1)
+- [Quantum Computing & Emerging Technologies (4)](#quantum-computing--emerging-technologies-4)
+- [User Interfaces (CLI vs GUI) (2)](#user-interfaces-cli-vs-gui-2)
 
 <!-- TOC END -->
 
 ---
 
-## Computer Fundamentals & Acronyms (114)
+## Computer Fundamentals & Acronyms (122)
 
-### Computer Fundamentals & Acronyms (80)
+### Computer Fundamentals & Acronyms (88)
 
 1. **সব প্রশ্নের উত্তর দিতে হবে। ব্র্যাকেটে সংক্ষেপান এবং বিস্তারিত সূচক সংক্ষেপের সংক্ষেপের রূপ বিশ্লেষণ কি?** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
 
@@ -55,7 +55,7 @@
 
 15. **Question: Matching with Definition** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 CMPCT 398-399 (ET: JOCL)]*
 
-16. **Find roots of Quadratic equality equation ax^2+bx+c=0 in C or Any other language.** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 CMPCT 399 (ET: JOCL)]*
+16. **Find roots of Quadratic equality equation ax^2+bx+c=0 in C or Any other language.** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 CMPCT 399 (ET: JOCL)], [BPDB Assistant Engineer (ICT) 10.05.2024 (ET: BUET)]*
 
 17. **What are the data units of the Physical layer, Data Link layer, Network layer, and Transport layer?** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 CMPCT 438 (ET: JOCL)]*
 
@@ -134,7 +134,7 @@ a) Write a funtcion using any language that calculates a person tax. b) If three
 
 41. **“Copy and Paste” এর উদ্ভাবক কে?** *[BWMRI Assistant Maintenance Engineer 2022 CMPCT 736 (ET: N/A)]*
 
-42. **Difference between Data and Information.** *[SPCB Sub-Assistant Programmer 2022 CMPCT 739 (ET: N/A)]*
+42. **Difference between Data and Information.** *[SPCB Sub-Assistant Programmer 2022 CMPCT 739 (ET: N/A)], [BPSC Sub-Assistant Maintenance Engineer 13.10.2022 (ET: BPSC)]*
 
 43. **Write down the full meaning: DHCP, ICMP, ACNS, GARP.** *[RAKUB Network System Engineer (PO) 10.10.2021 CMPCT 842 (ET: N/A)]*
 
@@ -249,6 +249,24 @@ a) Write a funtcion using any language that calculates a person tax. b) If three
 
 ?**
 
+81. **৫) পূর্ণরুপ লিখুনঃ** *[Gas Transmission Company Limited Sub Assistant Engineer (CSE) 26.11.2021 (ET: BUET)]*
+
+   ADSL, DML, CASE, RAID, SCSI, DNS, GIGO, DHCP, MICR, ODMS, SMTP, CISC.
+
+82. **(১) (ক)কম্পিউটার প্রজন্ম বলতে কী বুঝেন? ২য়, ৩য় ও ৫ম প্রজন্মের কম্পিউটারের চারটি করে বৈশিষ্ট্য লিখুন। ১+৬=৭** *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+83. **Explain: (i) CAD & CAL (ii) Cookies & Trojan Horse** *[Bangladesh Bank Data Entry Operator (IT) 2020 (ET: N/A)]*
+
+84. **NAT, DSSS, RIP, EIGRP, DHCP, IoT এর পূর্ণরূপ লিখ।** *[Dhaka Electric Supply Company PLC Sub- Assistant Engineer (Computer) 15.05.2026]*
+
+85. **What does EFT stand for?** *[BKKB Assistant Programmer 21.08.2026]*
+
+86. **What does OS stand for?** *[BKKB Assistant Programmer 21.08.2026]*
+
+87. **What is the full form of SRVS?** *[BKKB Assistant Programmer 21.08.2026]*
+
+88. **(১)(গ) হার্ডওয়্যার ও সফটওয়্যারের মধ্যে পার্থক্য লিখুন।৪** *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
 ### English Language (Grammar & Usage) (11)
 
 1. **Correct the spelling: neumonia** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 BTBX 238]*
@@ -326,7 +344,7 @@ a) Write a funtcion using any language that calculates a person tax. b) If three
 
 7. **An instrument store gives a 10% discount to all students off the original cost of an instrument. During a back to school sale an additional 15% is taken off the discounted price. James, a student at the local high school, purchases a flute for Tk 306. How much did it originally cost?** *[Combined Bank Assistant Programmer 15.02.2024 BTBX 357 (ET: ANZA)]*
 
-## Hardware Components & BIOS (CMOS Battery) (25)
+## Hardware Components & BIOS (CMOS Battery) (33)
 
 1. **What are BIOS and UEFI? Explain their functions, working principles, and key differences. Also, describe the troubleshooting process when a computer fails to boot due to BIOS or UEFI-related issues.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
@@ -378,7 +396,23 @@ a) Write a funtcion using any language that calculates a person tax. b) If three
 
 25. **Distinguish between OMR and MICR.** *[Bangladesh Bank Assistant Maintenance Engineer 2016 CMPCT 1263 (ET: N/A)]*
 
-## ICT in Society & Governance (24)
+26. **Difference between impact and nonimpact printer with example.** *[Combined 3 Bank AE (IT)/ AHME/ SO 24.12.2021 (ET: ANZA)]*
+
+27. **A computer has an Operating System (OS) installed on its SSD, and the SSD is detected in the BIOS. However, the computer boots from the network instead of the SSD. Which BIOS/UEFI setting should be changed to resolve this issue?** *[Bangladesh Bank Data Entry Operator 16.10.2026]*
+
+28. **Name and define the components of a computer system.** *[BPSC Technical (Computer technology) 2025 (ET: BPSC)]*
+
+29. **(১০)নন-ইম্প্যাক্ট প্রিন্টার বলতে কি বুঝেন ? লেজার প্রিন্টারের মূলনীতি লিখুন। ৫** *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+30. **4. (b) USB Flash Drive (Pen Drive) ও RAM এর মধ্যে কোনটি কম্পিউটার Peripheral? কেন?পার্থক্য লিখুন।** *[EGCB Sub-Assistant Engineer (ICT) 2022 (ET: BUET)]*
+
+31. **৪(ক) কম্পিউটারের Internal Block বলতে কী বুঝেন? সংক্ষেপে বর্ণনা করুন। ২+৩=৫** *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+32. **Arrange the following in correct chronological order of computer boot process: OS Kernel Load, BIOS/UEFI POST, MBR/GPT Lookup, User Login, Driver initialization.** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
+
+33. **What is the correct booting sequence?** *[BKKB Assistant Programmer 21.08.2026]*
+
+## ICT in Society & Governance (33)
 
 1. Discuss the impact of Artificial Intelligence and Automation on the banking sector of Bangladesh. What strategies should financial institutions adopt to balance technological advancement and employment? [SO IT 25-07-2026]
 
@@ -428,7 +462,25 @@ a) Write a funtcion using any language that calculates a person tax. b) If three
 
 24. **What is E-Commerce? What are the types of E-commerce?** *[NESCO Assistant Manager (MIS & ICT) 2018 CMPCT 1177 (ET: N/A)]*
 
-## Software Types & Classification (17)
+25. **Explain access, security and privacy issues in information technology.** *[BPSC Technical (Computer technology) 2025 (ET: BPSC)]*
+
+26. **2 (a) Write some outstanding characteristics of E-commerce. 4 marks** *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+27. **4 (b) What is the information system? Briefly describe various types of information system. 5 marks** *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+28. **8(b) What is information system(IS)? Describe five basic types of IS 6** *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
+29. **Describe the challenges to application of MIS in Bangladesh.** *[BPSC Technical (Computer technology) 2025 (ET: BPSC)]*
+
+30. **Describe the current challenges to building a Digital Bangladesh.** *[BPSC Technical (Computer technology) 2025 (ET: BPSC)]*
+
+31. **4 (a) State the importance of information in modern science. 4 marks** *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+32. **(৮) ইলেকট্রনিক ফান্ড ট্রান্সফার ও রিজারভেশান সিস্টেম সম্পর্কে বর্ণনা করুন।** *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+33. **8(a) What do you understand by IR 4.0? Mention its main components. 4 8** *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
+## Software Types & Classification (23)
 
 1. **What is the difference between System Software and Application Software?** *[NPCBL Junior Assistant Manager (ICT) 2022 CMPCT 642 (ET: BUET)], [Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
 
@@ -464,29 +516,19 @@ a) Write a funtcion using any language that calculates a person tax. b) If three
 
 17. **b) What are the main differences between software and hardware? Discuss with examples.** *[Ministry of Finance Programmer 2013 CMPCT 1271 (ET: N/A)]*
 
-## Data Center Infrastructure & Power Management (10)
+18. **iOS and macOS are primarily associated with which programming language?** *[BKKB Assistant Programmer 21.08.2026]*
 
-1. **To maintain a data center cooling system sometimes where you need a DC generator. Which type of generator do you prefer based on fuel type generator type, cost, energy, and budget?** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CMPCT 305 (ET: BIBM)]*
+19. **Describe the classification of computer software. Differentiate between system and application software.** *[BPSC Technical (Computer technology) 2025 (ET: BPSC)]*
 
-2. **Describe the most important factors of data center for banking organization.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CMPCT 557 (ET: BIBM)]*
+20. **Which language does a computer understand directly?** *[BKKB Assistant Programmer 21.08.2026]*
 
-3. **What are the challenges in optimizing energy efficiency of data centers? Explain!** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 CMPCT 442 (ET: BIBM)]*
+21. **What are the main diffrerence between programming language and scripting language? 5** *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
 
-4. **What is DCIM in a data center?** *[BDCCL Assistant Manager (Cloud) 14.10.2022 CMPCT 745 (ET: N/A)]*
+22. **৫. (ক) প্রোগ্রামের ভাষার সংখ্যা লিখুন। উচ্চতর ভাষার সুবিধা ও অসুবিধা গুলো লিখুন । ১+৪=৫** *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
 
-5. **What do you mean by TIERing data center? Difference between data center TIER standards with illustrative figures.** *[BDCCL Assistant Manager (Cloud) 14.10.2022 CMPCT 750 (ET: N/A)]*
+23. **(a) Printer Driver কি? একই Printer Driver ইন্সটল দিলে MS Word ও PDF File কি প্রিন্ট দেওয়া যাবে?** *[EGCB Sub-Assistant Engineer (ICT) 2022 (ET: BUET)]*
 
-6. **What do you mean by dynamic capacity provisioning? Why it is essential for data center?** *[BDCCL Assistant Manager (Cloud) 14.10.2022 CMPCT 751 (ET: N/A)]*
-
-7. **What do you mean by national data center?** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 677 (ET: N/A)]*
-
-8. **Write down the element of data center.** *[BREB Assistant Hardware & Network Engineer 2019 CMPCT 1125 (ET: BREB)]*
-
-9. **Write down difference between Online UPS and Offline UPS.** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 CMPCT 1159-1160 (ET: BUET)]*
-
-10. **Explain the component of Data Center.** *[Agrani Bank Ltd. Senior Officer (IT) 2017 CMPCT 1222-1223 (ET: N/A)]*
-
-## Blockchain & Emerging Technologies (9)
+## Blockchain & Emerging Technologies (13)
 
 1. **What is Blockchain technology? How it works?** *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 324 (ET: BIBM)]*
 
@@ -510,6 +552,58 @@ a) Write a funtcion using any language that calculates a person tax. b) If three
 
 9. **What is Blockchain process?** *[Bangladesh Hi-Tech Park Authority (BHTPA) Assistant Programmer 01.10.2019 (ET: BUET)]*
 
+10. **6 (a) What is blockchain technology? State the merits and demerits of using this technology. 5 marks** *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+11. **What is Cryptocurrency? What is Bitcoin? What are the advantages of Blockchain Technology?** *[Senior Officer (IT) (Job ID: 10225) 22.05.2026 (ET: N/A)]*
+
+12. **6 (b) Briefly explain the following terms: (i) Consensus algorithm used in Bitcoin (ii) Peer-to-Peer Network 5 marks** *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+13. **8 (a) Differentiate between distributed ledger and normal database. 4 marks** *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+## Data Center Infrastructure & Power Management (12)
+
+1. **To maintain a data center cooling system sometimes where you need a DC generator. Which type of generator do you prefer based on fuel type generator type, cost, energy, and budget?** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CMPCT 305 (ET: BIBM)]*
+
+2. **Describe the most important factors of data center for banking organization.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CMPCT 557 (ET: BIBM)]*
+
+3. **What are the challenges in optimizing energy efficiency of data centers? Explain!** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 CMPCT 442 (ET: BIBM)]*
+
+4. **What is DCIM in a data center?** *[BDCCL Assistant Manager (Cloud) 14.10.2022 CMPCT 745 (ET: N/A)]*
+
+5. **What do you mean by TIERing data center? Difference between data center TIER standards with illustrative figures.** *[BDCCL Assistant Manager (Cloud) 14.10.2022 CMPCT 750 (ET: N/A)]*
+
+6. **What do you mean by dynamic capacity provisioning? Why it is essential for data center?** *[BDCCL Assistant Manager (Cloud) 14.10.2022 CMPCT 751 (ET: N/A)]*
+
+7. **What do you mean by national data center?** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 677 (ET: N/A)]*
+
+8. **Write down the element of data center.** *[BREB Assistant Hardware & Network Engineer 2019 CMPCT 1125 (ET: BREB)]*
+
+9. **Write down difference between Online UPS and Offline UPS.** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 CMPCT 1159-1160 (ET: BUET)]*
+
+10. **Explain the component of Data Center.** *[Agrani Bank Ltd. Senior Officer (IT) 2017 CMPCT 1222-1223 (ET: N/A)]*
+
+11. **Distinguish between Preventive and Corrective maintenance with a real-world example for each in a data center environment. A critical system consists of three components: Power Supply, Motherboard, and Storage, connected in a series configuration. If each component has a reliability of 0.95, what is the total reliability of the system?** *[Combined Bank Assistant Engineer (IT) / AME 08.05.2026]*
+
+12. **A data center supporting 24/7 online banking services experiences occasional hardware failures and service interruptions. Explain how preventive maintenance and corrective maintenance differ, and discuss how each contributes to maintaining service availability.** *[Combined Bank Assistant Database Administrator 08.05.2026]*
+
+## Digital Banking & Financial Inclusion (8)
+
+1. **What is digital banking and how does it differ from traditional banking? How can digital banking promote financial inclusion?** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CMPCT 554 (ET: BIBM)]*
+
+2. **(a) Define Electronic Payment System (EPS) with necessary diagram. Name 5 types of EPS.** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CMPCT 486 (ET: N/A)]*
+
+3. **Discuss five advantages and five challenges of mobile banking.** *[Bangladesh Bank Data Entry Operator 16.10.2026]*
+
+4. **Does VISA Card/Master Card issue by bank and POS Transaction related. Which one is better? Justify your answer.** *[Dutch Bangla Bank MTO Card Operation 16.02.2024 (ET: BUET)]*
+
+5. **Describe different types of electronic payment system.** *[BPSC Technical (Computer technology) 2025 (ET: BPSC)]*
+
+6. **Differentiate between traditional and electronic payment systems.** *[BPSC Technical (Computer technology) 2025 (ET: BPSC)]*
+
+7. **2 (b) Briefly explain different payment systems used in E-commerce. 6 marks** *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+8. **1(b) Explain five different electronic payment systems used in E-commerce.** *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
 ## Server Hardware & Enterprise Systems (5)
 
 1. **What should be checked before buying servers?** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 CMPCT 318 (ET: N/A)]*
@@ -522,7 +616,7 @@ a) Write a funtcion using any language that calculates a person tax. b) If three
 
 5. **Difference between SAS and SATA. Which one is best server?** *[Pubali Bank Limited Hardware Engineer 18.03.2023 CMPCT 565 (ET: N/A)]*
 
-## Quantum Computing & Emerging Technologies (3)
+## Quantum Computing & Emerging Technologies (4)
 
 1. **কোয়ান্টাম কম্পিউটিং কি? এর গুরুত্ব এবং অসুবিধাগুলো কি কি? সংক্ষেপে আলোচনা করুন।** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
 
@@ -530,12 +624,10 @@ a) Write a funtcion using any language that calculates a person tax. b) If three
 
 3. **Virtual Reality বলতে কি বুঝায় ব্যাখ্যা করুন।** *[DMLC Assistant Teacher (ICT) 2021 CMPCT 826 (ET: N/A)]*
 
-## Digital Banking & Financial Inclusion (2)
+4. **What is Augmented Reality (AR)?** *[BKKB Assistant Programmer 21.08.2026]*
 
-1. **What is digital banking and how does it differ from traditional banking? How can digital banking promote financial inclusion?** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CMPCT 554 (ET: BIBM)]*
-
-2. **(a) Define Electronic Payment System (EPS) with necessary diagram. Name 5 types of EPS.** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CMPCT 486 (ET: N/A)]*
-
-## User Interfaces (CLI vs GUI) (1)
+## User Interfaces (CLI vs GUI) (2)
 
 1. **What is CLI?** *[DESCO Sub-Assistant Engineer 20.06.2025 CMPCT 1358 (ET: BUET)]*
+
+2. **(১)(খ)Command Based ও GUI অপারেটিং সিস্টেমের মধ্যে পার্থক্য লিখুন। ৫** *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*

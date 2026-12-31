@@ -1,22 +1,22 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 304 questions
+**Table of Contents** — 10 subtopics · 339 questions
 
-- [Basic Programs & Control Statements (136)](#basic-programs--control-statements-136)
-- [Output Tracing & Control Flow (57)](#output-tracing--control-flow-57)
-- [Recursion & Functions (39)](#recursion--functions-39)
-- [Operators, Data Types & Language Concepts (26)](#operators-data-types--language-concepts-26)
-- [Flowcharts & Algorithms (16)](#flowcharts--algorithms-16)
-- [String Manipulation & Algorithms (16)](#string-manipulation--algorithms-16)
+- [Basic Programs & Control Statements (144)](#basic-programs--control-statements-144)
+- [Output Tracing & Control Flow (65)](#output-tracing--control-flow-65)
+- [Recursion & Functions (44)](#recursion--functions-44)
+- [Operators, Data Types & Language Concepts (28)](#operators-data-types--language-concepts-28)
+- [Flowcharts & Algorithms (23)](#flowcharts--algorithms-23)
+- [String Manipulation & Algorithms (17)](#string-manipulation--algorithms-17)
+- [Pointers (7)](#pointers-7)
 - [Formula-Based Series (Practice) (5)](#formula-based-series-practice-5)
-- [File Handling (4)](#file-handling-4)
-- [Pointers (4)](#pointers-4)
+- [File Handling (5)](#file-handling-5)
 - [Command Line Arguments & Basic Programs (1)](#command-line-arguments--basic-programs-1)
 
 <!-- TOC END -->
 
 ---
 
-# Basic Programs & Control Statements (136)
+# Basic Programs & Control Statements (144)
 
 ## 1. Given the following examples, write a program in C, C++, or Java that takes an array of integers as input and determines whether the array is sorted in ascending order, descending order, or is unordered. *[BUET Msc 03.10.2026 CMPCT 1465 (ET: BUET)]*
 arr[] = {-3, -2, -1, 0, 1, 2} -> Ascending order
@@ -879,7 +879,7 @@ Answer:
    ```
    - The `while` loop tests `15 < 10` first, finds it false and never enters the body. The `do-while` executes the body once before testing.
 
-## 15. Write a C/Java program to check Armstrong number or not. *[BREB Assistant General Manager (IT) 2021 CMPCT 934 (ET: N/A)], [BREB Assistant Programmer (AP) 21.02.2025 CMPCT 1334 (ET: N/A)]*
+## 15. Write a C/Java program to check Armstrong number or not. *[BREB Assistant General Manager (IT) 2021 CMPCT 934 (ET: N/A)], [BREB Assistant Programmer (AP) 21.02.2025 CMPCT 1334 (ET: N/A)], [Sonali and Developement Bank Senior Officer (IT) 03.11.2020]*
 
    Answer: A number is an **Armstrong number** (also called a narcissistic number) when the sum of its digits, **each raised to the power of the number of digits**, equals the number itself.
    ```
@@ -5321,7 +5321,7 @@ Answer: Sort the array in descending order and return the element at index `k �
    - Complexity: **O(n)** for the sum — not O(n²). Only n of the n² elements lie on the diagonal. (Reading the matrix in is of course O(n²).)
    - The sum of the main diagonal has a name in mathematics: the **trace** of the matrix.
 
-## 79. Write a programme in C/C++/Java what finds sum of digits of a number until sum becomes single digit, simple input/output is: Input: 12345 Output: 6 *[RAKUB Programmer (PO) 12.10.2021 CMPCT 844 (ET: N/A)], [Sonali Bank Ltd. Officer IT 2021 CMPCT 908 (ET: N/A)]*
+## 79. Write a programme in C/C++/Java what finds sum of digits of a number until sum becomes single digit, simple input/output is: Input: 12345 Output: 6 *[RAKUB Programmer (PO) 12.10.2021 CMPCT 844 (ET: N/A)], [Sonali Bank Ltd. Officer IT 2021 CMPCT 908 (ET: N/A)], [Combined Bank ( Sonali, Janata, RAKUB) Senior Officer (IT) 2020]*
 
    Answer: The value asked for is called the **digital root** — keep adding the digits until only one digit is left.
    ```
@@ -9173,7 +9173,644 @@ Answer:
     - The two `break` statements plus the `&& isIdentity` in the outer loop make it exit as soon as one bad cell is found, instead of scanning the rest pointlessly.
     - Multiplying any matrix A by I leaves A unchanged (`A × I = I × A = A`), which is why I is the multiplicative identity for matrices.
 
-# Output Tracing & Control Flow (57)
+## 137. Write a C Program to generate the Fibonacci series n number of times. *[Dutch Bangla Bank MTO Card Operation 16.02.2024 (ET: BUET)]*
+
+Answer: The program reads `n` and prints the first `n` terms of the Fibonacci series. It starts with 0 and 1, and every next term is the sum of the two terms before it.
+
+Logic in plain words
+- The Fibonacci series is `0, 1, 1, 2, 3, 5, 8, 13, ...`
+- Rule: `F(1) = 0`, `F(2) = 1`, and `F(k) = F(k-1) + F(k-2)`.
+- Keep two variables, `first` and `second`. Print `first`, then move both one step ahead.
+- Repeat this `n` times with a loop.
+
+Program
+```c
+#include <stdio.h>
+
+int main(void)
+{
+    int n, i;
+    long long first = 0, second = 1, next;
+
+    printf("Enter the number of terms: ");
+    scanf("%d", &n);
+
+    if (n <= 0) {
+        printf("Please enter a positive number.\n");
+        return 0;
+    }
+
+    printf("Fibonacci series: ");
+    for (i = 1; i <= n; i++) {
+        printf("%lld ", first);
+        next = first + second;
+        first = second;
+        second = next;
+    }
+    printf("\n");
+    return 0;
+}
+```
+
+How it works, line by line
+- `first = 0, second = 1`: the first two terms of the series.
+- `scanf("%d", &n)`: reads how many terms to print.
+- `if (n <= 0)`: stops early for a wrong input.
+- The `for` loop runs exactly `n` times. Each time it prints `first`.
+- `next = first + second`: makes the next term.
+- `first = second; second = next;`: shifts the pair one step ahead.
+- `long long` is used so bigger terms do not overflow too early.
+
+Dry run (n = 6)
+
+| i | printed (first) | next | new first | new second |
+|---|---|---|---|---|
+| 1 | 0 | 1 | 1 | 1 |
+| 2 | 1 | 2 | 1 | 2 |
+| 3 | 1 | 3 | 2 | 3 |
+| 4 | 2 | 5 | 3 | 5 |
+| 5 | 3 | 8 | 5 | 8 |
+| 6 | 5 | 13 | 8 | 13 |
+
+Sample input and output
+```
+Enter the number of terms: 10
+Fibonacci series: 0 1 1 2 3 5 8 13 21 34
+```
+
+Complexity
+- Time: `O(n)`, because the loop runs `n` times and each step does constant work.
+- Space: `O(1)`, because only three variables are used.
+
+Variation: recursive version
+```c
+long long fib(int k)          /* k-th term, k starts at 0 */
+{
+    if (k <= 1) return k;
+    return fib(k - 1) + fib(k - 2);
+}
+/* in main: for (i = 0; i < n; i++) printf("%lld ", fib(i)); */
+```
+The recursive version is short but slow: it repeats the same work and takes about `O(2^n)` time. The loop version is better for exams and real use.
+
+Points to note
+- Some books start the series with 1, 1. Say clearly which start you use; 0, 1 is the common one.
+- With `int`, terms overflow after the 47th term. `long long` lasts until about the 93rd term.
+- Do not print `first` and `second` before the loop and then loop `n` times; that prints `n + 2` terms.
+
+## 138. Write a program that take input an array with positive and negative number and rearrange this with positive to negative. *[Dutch Bangla Bank MTO Card Operation 16.02.2024 (ET: BUET)]*
+
+Answer: The program reads the array, copies all positive numbers first and then all negative numbers into a temporary array, and copies that back. So every positive number comes before every negative number, and each group keeps its original order.
+
+Logic in plain words
+- Read `n` and the `n` numbers into array `a`.
+- First pass: copy every number that is `>= 0` into `temp`, in order.
+- Second pass: copy every number that is `< 0` into `temp`, in order.
+- Copy `temp` back into `a` and print it.
+
+Program (C)
+```c
+#include <stdio.h>
+
+int main()
+{
+    int n, i, k = 0;
+    int a[100], temp[100];
+
+    printf("Enter number of elements: ");
+    scanf("%d", &n);
+    printf("Enter %d numbers: ", n);
+    for (i = 0; i < n; i++)
+        scanf("%d", &a[i]);
+
+    for (i = 0; i < n; i++)          /* pass 1: positives */
+        if (a[i] >= 0)
+            temp[k++] = a[i];
+
+    for (i = 0; i < n; i++)          /* pass 2: negatives */
+        if (a[i] < 0)
+            temp[k++] = a[i];
+
+    for (i = 0; i < n; i++)          /* copy back */
+        a[i] = temp[i];
+
+    printf("Rearranged array: ");
+    for (i = 0; i < n; i++)
+        printf("%d ", a[i]);
+    printf("\n");
+    return 0;
+}
+```
+
+Dry run with `a = {-1, 2, -3, 4, 5, -6, 7, -8}`
+
+| Pass | Numbers taken | temp after the pass |
+|---|---|---|
+| Pass 1 (`a[i] >= 0`) | 2, 4, 5, 7 | 2 4 5 7 |
+| Pass 2 (`a[i] < 0`) | -1, -3, -6, -8 | 2 4 5 7 -1 -3 -6 -8 |
+
+Sample input and output
+```
+Enter number of elements: 8
+Enter 8 numbers: -1 2 -3 4 5 -6 7 -8
+Rearranged array: 2 4 5 7 -1 -3 -6 -8
+```
+
+Complexity
+- Time: `O(n)`. Each pass visits every element once, and there are 3 passes, so `3n` steps = `O(n)`.
+- Space: `O(n)` for the extra array `temp`.
+
+Variation: in place, with no extra array
+If the order inside each group does not matter, we can swap in place, like the partition step of quick sort. `j` marks where the next positive number must go.
+```c
+void rearrange(int a[], int n)
+{
+    int j = 0, i, t;
+    for (i = 0; i < n; i++)
+    {
+        if (a[i] >= 0)
+        {
+            t = a[i];
+            a[i] = a[j];
+            a[j] = t;
+            j++;
+        }
+    }
+}
+```
+For the same input it gives `2 4 5 7 -3 -6 -1 -8`. It takes `O(n)` time and `O(1)` extra space, but the negatives are no longer in their original order.
+
+Points to note
+- Here `0` is kept with the positive group (`>= 0`). Say this clearly in the exam.
+- The two-array method is stable: the original order inside each group is kept. The swap method is not stable.
+- The question says "positive to negative", so positives come first. To put negatives first, just swap the two conditions.
+- Keep `n` within the array size (here 100), or the program writes outside the array.
+
+## 139. 4. (a) নিচের সি কোডটিকে মডিফাই করুন যাতে করে ট্রাএংলে আকারে আউটপুট দেখায়ঃ *[EGCB Sub-Assistant Engineer (ICT) 2022 (ET: BUET)]*
+
+```c
+int main()
+    {
+        int i, j, k;
+        for(i=1; i<=5; i++)
+            for(j=1; j<=5; j++)
+                printf("- ");
+            for(k=1; k<=i; k++)
+                printf("* ");
+        return 0;
+    }
+```
+
+Answer: The given code has no braces around the outer loop body and prints no new line, so everything comes out on one line. Put both inner loops inside braces `{ }`, run the first inner loop only `5 − i` times, and print `\n` after each row. Then the output is a right-angled triangle. (Answered in English, as required for IT topics.)
+
+What the given code prints now
+- Without braces, the outer `for(i...)` controls only the next statement, the `for(j...)` loop. So `"- "` is printed `5 × 5 = 25` times.
+- The `for(k...)` loop runs once, after the outer loop ends, when `i = 6`. So it prints 6 stars.
+- There is no `printf("\n")` and no `#include <stdio.h>`.
+
+```
+- - - - - - - - - - - - - - - - - - - - - - - - - * * * * * *
+```
+
+Modified code
+```c
+#include <stdio.h>
+
+int main()
+{
+    int i, j, k;
+    for (i = 1; i <= 5; i++)          /* one row per value of i   */
+    {
+        for (j = 1; j <= 5 - i; j++)  /* 5-i dashes before stars  */
+            printf("- ");
+        for (k = 1; k <= i; k++)      /* i stars in row i         */
+            printf("* ");
+        printf("\n");                 /* go to the next row       */
+    }
+    return 0;
+}
+```
+
+Output
+```
+- - - - *
+- - - * *
+- - * * *
+- * * * *
+* * * * *
+```
+
+Changes made
+
+| Change | Why |
+|---|---|
+| Added `#include <stdio.h>` | `printf()` is declared there |
+| Braces `{ }` around the outer loop body | Both inner loops and the new line must run once for every row |
+| `j <= 5 - i` instead of `j <= 5` | Fewer dashes in each lower row makes the slanted edge |
+| Added `printf("\n")` | Ends each row so the rows stack into a triangle |
+
+Variation: to show only the star triangle (no dashes), print two spaces instead of `"- "`:
+```c
+for (j = 1; j <= 5 - i; j++)
+    printf("  ");
+```
+```
+        *
+      * *
+    * * *
+  * * * *
+* * * * *
+```
+
+Points to note
+- A loop without braces controls only one statement. This is the most common bug in pattern programs.
+- Rule for row `i` of an `n`-row right-aligned triangle: `n − i` spaces, then `i` stars.
+
+## 140. library function use না করে তিনটি সংখ্যার মধ্যে দ্বিতীয় বৃহত্তম সংখ্যা নির্ণয়ের একটি জাভা প্রোগ্রাম লিখ। *[Jalalabad Gas Transmission and Distribution System Ltd Sub Assistant Engineer (Computer) 17.09.2021 (ET: BUET)]*
+
+Answer: (Answered in English, as required for IT topics.) The second largest of three numbers is the middle number. A number is the middle one when it is not bigger than one of the others and not smaller than the other one. We find it only with `if-else` and comparison operators, with no `Math.max()`, `Math.min()` or `Arrays.sort()`.
+
+Logic in plain words
+- Read three numbers `a`, `b`, `c`.
+- If `a` lies between `b` and `c` (in either order), `a` is the second largest.
+- Else, if `b` lies between `a` and `c`, `b` is the second largest.
+- Otherwise `c` is the second largest.
+
+Program
+
+```java
+import java.util.Scanner;
+
+public class SecondLargest {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter three numbers: ");
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        int c = sc.nextInt();
+
+        int second;
+        if ((a >= b && a <= c) || (a <= b && a >= c)) {
+            second = a;
+        } else if ((b >= a && b <= c) || (b <= a && b >= c)) {
+            second = b;
+        } else {
+            second = c;
+        }
+
+        System.out.println("Second largest number = " + second);
+        sc.close();
+    }
+}
+```
+
+Line by line
+- `Scanner` is used only to read the input. It is not used to find the answer.
+- `(a >= b && a <= c)` means `b <= a <= c`. `(a <= b && a >= c)` means `c <= a <= b`. Either way, `a` is in the middle.
+- The same test is done for `b`. If neither `a` nor `b` is in the middle, `c` must be.
+
+Dry run
+
+| Input (a, b, c) | Is a in the middle? | Is b in the middle? | Output |
+|---|---|---|---|
+| 10, 25, 15 | No (10 is the smallest) | No (25 is the largest) | 15 |
+| 25, 10, 15 | No | No | 15 |
+| 40, 30, 20 | No | Yes (20 <= 30 <= 40) | 30 |
+| -3, -1, -2 | No | No | -2 |
+
+Sample input and output
+
+```
+Enter three numbers: 10 25 15
+Second largest number = 15
+```
+
+Another way: sum minus largest minus smallest
+
+```java
+int max = a, min = a;
+if (b > max) max = b;
+if (c > max) max = c;
+if (b < min) min = b;
+if (c < min) min = c;
+int second = a + b + c - max - min;
+```
+
+This also uses no library function. But the plain `if-else` version above is safer, because `a + b + c` can overflow for very large `int` values.
+
+Points to note
+- Do not use `Math.max()`, `Math.min()` or `Arrays.sort()`. The question forbids library functions for the logic.
+- Use `>=` and `<=`, not only `>` and `<`. With strict signs, input like `5 5 9` falls to the last branch and wrongly prints `9`.
+- Equal numbers: for `9 9 5` the program prints `9` (the middle value). If the examiner wants the second largest distinct value, add a check: when two numbers are equal to the largest, print the smaller one.
+- Time complexity is `O(1)`: only a fixed number of comparisons.
+
+## 141. ২. N সংখ্যাটি Prime number কিনা যাচাই করার জন্য একটি Program (any Language) লিখ। *[Bakhrabad Gas Distribution Company Limited Sub Assistant Engineer (CSE) 19.11.2021 (ET: BUET)]*
+
+Answer: (Answered in English, as required for IT topics.) A prime number is a whole number greater than 1 that has exactly two divisors: 1 and itself. So we try to divide `N` by every number from 2 up to √N. If any of them divides `N` exactly, `N` is not prime. If none does, `N` is prime.
+
+Why we stop at √N
+- If `N = a × b`, then one of `a` or `b` must be less than or equal to √N.
+- So if `N` has a divisor, we will meet one at or below √N.
+- We write the test as `i * i <= N`, so we do not need the `sqrt()` function.
+
+Program (C)
+
+```c
+#include <stdio.h>
+
+int main() {
+    int n, i, isPrime = 1;
+
+    printf("Enter N: ");
+    scanf("%d", &n);
+
+    if (n <= 1) {
+        isPrime = 0;
+    } else {
+        for (i = 2; i * i <= n; i++) {
+            if (n % i == 0) {
+                isPrime = 0;
+                break;
+            }
+        }
+    }
+
+    if (isPrime)
+        printf("%d is a Prime number\n", n);
+    else
+        printf("%d is not a Prime number\n", n);
+
+    return 0;
+}
+```
+
+Line by line
+- `isPrime = 1` means we first assume `N` is prime.
+- `n <= 1`: 0, 1 and negative numbers are not prime by definition.
+- The loop tries `i = 2, 3, 4, ...` while `i * i <= n`.
+- `n % i == 0` means `i` divides `n` with no remainder. Then `n` is not prime, so we set `isPrime = 0` and stop the loop with `break`.
+- At the end we print the result.
+
+Dry run
+
+| N | Divisors tried (i * i <= N) | First exact divisor | Result |
+|---|---|---|---|
+| 1 | none (N <= 1) | - | Not prime |
+| 2 | none (2 * 2 > 2) | - | Prime |
+| 29 | 2, 3, 4, 5 | none | Prime |
+| 49 | 2, 3, 4, 5, 6, 7 | 7 | Not prime |
+| 100 | 2 | 2 | Not prime |
+
+Sample input and output
+
+```
+Enter N: 29
+29 is a Prime number
+
+Enter N: 49
+49 is not a Prime number
+```
+
+Complexity
+- The loop runs at most about √N times, so time is `O(√N)`. Space is `O(1)`.
+- A simple loop from 2 to N−1 also works, but it takes `O(N)` time.
+
+Points to note
+- Do not forget the case `N <= 1`. A common mistake is to print "1 is prime".
+- `2` is the only even prime. A faster version checks 2 first, then tries only odd `i` (3, 5, 7, ...).
+- Use `i * i <= n`, not `i < n / 2` or `i <= n`: it gives the same answer with far fewer steps.
+- For a very large `N`, `i * i` may overflow an `int`; use `long long` in that case.
+
+## 142. ৫. (খ) সি প্রোগ্রামিং ভাষায় 1 থেকে N-তম সংখ্যার যোগফল বের করার জন্য একটি প্রোগ্রাম লিখুন। ৫ *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+Answer: (Answered in English, as required for IT topics.) Read N, start a variable `sum` at 0, and use a `for` loop that adds every number from 1 to N into `sum`; then print `sum`. The result can be checked with the formula `N(N + 1) / 2`.
+
+Logic in plain words
+- Take N from the user.
+- Set `sum = 0`.
+- Repeat for `i = 1, 2, 3, ..., N`: add `i` to `sum`.
+- Print `sum`.
+
+Program
+
+```c
+#include <stdio.h>
+
+int main()
+{
+    int n, i;
+    long sum = 0;
+
+    printf("Enter N: ");
+    scanf("%d", &n);
+
+    for (i = 1; i <= n; i++)
+    {
+        sum = sum + i;
+    }
+
+    printf("Sum of 1 to %d = %ld\n", n, sum);
+    return 0;
+}
+```
+
+Line by line
+- `long sum = 0;` the running total starts at 0. `long` gives room for a large total.
+- `scanf("%d", &n);` reads N from the keyboard.
+- `for (i = 1; i <= n; i++)` makes `i` take the values 1 to N, one by one.
+- `sum = sum + i;` adds the current number to the total.
+- `printf(...)` shows the final total.
+
+Dry run (N = 5)
+
+| i | sum before | sum after |
+|---|---|---|
+| 1 | 0 | 1 |
+| 2 | 1 | 3 |
+| 3 | 3 | 6 |
+| 4 | 6 | 10 |
+| 5 | 10 | 15 |
+
+Sample input and output
+```
+Enter N: 5
+Sum of 1 to 5 = 15
+```
+Check with the formula: `5 x 6 / 2 = 15`. Same answer.
+
+Variation: formula method (no loop)
+
+```c
+sum = (long)n * (n + 1) / 2;
+```
+This takes one step only, so it is `O(1)`. The loop method takes `O(N)` time.
+
+Points to note
+- Start `sum` at 0. An uninitialised `sum` holds a garbage value.
+- Use `i <= n`, not `i < n`, or the last number N is missed.
+- For a big N, `int` can overflow. Use `long` or `long long`.
+
+## 143. 3. Suppose you have purchased a book from a book fair. The value of the book(i.e the amount you have to pay) will be calculated on the basis of the following criteria: *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
+(i) 20% discount if the price of the book is above 1500.
+(ii) 20% discount if the price of the book is in between 1000-1500.
+(iii) 10% discount if the price of the book is in between 500-999.
+(iv) No discount if the price of the book is less than 500.
+Write a C/Java program to calculate the price of a given book. 10
+
+Answer: Read the price of the book, choose the discount rate with an `if - else if - else` ladder, and subtract the discount from the price. The amount to pay is `price - price * rate / 100`.
+
+Discount rule
+
+| Price of the book | Discount rate |
+|---|---|
+| Above 1500 | 20% |
+| 1000 to 1500 | 20% |
+| 500 to 999 | 10% |
+| Less than 500 | 0% |
+
+Note: the question prints 20% for both rule (i) and rule (ii). One of them may be a misprint, but the program below follows the question as printed. If the real rate of rule (i) is different, only one number in the first `if` has to be changed.
+
+Program in C
+```c
+#include <stdio.h>
+
+int main(void) {
+    float price, rate, discount, payable;
+
+    printf("Enter the price of the book: ");
+    if (scanf("%f", &price) != 1 || price < 0) {
+        printf("Invalid price\n");
+        return 1;
+    }
+
+    if (price > 1500)
+        rate = 20;              /* rule (i)   */
+    else if (price >= 1000)
+        rate = 20;              /* rule (ii)  */
+    else if (price >= 500)
+        rate = 10;              /* rule (iii) */
+    else
+        rate = 0;               /* rule (iv)  */
+
+    discount = price * rate / 100;
+    payable = price - discount;
+
+    printf("Discount = %.2f (%.0f%%)\n", discount, rate);
+    printf("Amount to pay = %.2f\n", payable);
+    return 0;
+}
+```
+
+How it works
+- The conditions are checked from the highest price to the lowest. When one is true, the rest are skipped.
+- `price >= 1000` does not need `price <= 1500`, because a price above 1500 was already caught by the first `if`.
+- `%%` in `printf()` prints one `%` sign.
+
+Sample input and output
+```
+Enter the price of the book: 1000
+Discount = 200.00 (20%)
+Amount to pay = 800.00
+```
+
+Dry run
+
+| Price | Rule | Rate | Discount | Amount to pay |
+|---|---|---|---|---|
+| 2000 | (i) | 20% | 400.00 | 1600.00 |
+| 1500 | (ii) | 20% | 300.00 | 1200.00 |
+| 999 | (iii) | 10% | 99.90 | 899.10 |
+| 500 | (iii) | 10% | 50.00 | 450.00 |
+| 499 | (iv) | 0% | 0.00 | 499.00 |
+
+Points to note
+- Test the boundary values 1500, 1000, 999, 500 and 499. Most mistakes happen there.
+- Use `float` or `double` for the price, because the discount can have a fraction.
+- Writing four separate `if` statements also works, but then every condition needs both a lower and an upper limit.
+- Time complexity is `O(1)`.
+
+## 144. Write a program that takes input for date, month, and year, and verifies if the given date is valid. If valid, display "Valid Date", otherwise display "Invalid Date". Also, explain how leap years are handled in your program. *[Dutch Bangla Bank MTO Card Operation 16.02.2024 (ET: BUET)]*
+
+Answer: A date is valid when three things are true: the year is valid, the month is from 1 to 12, and the day is from 1 to the last day of that month. February has 28 days, but in a leap year it has 29 days. So the program first checks the leap year and then checks the day.
+
+Program (C)
+```c
+#include <stdio.h>
+
+int isLeap(int y) {
+    return (y % 4 == 0 && y % 100 != 0) || (y % 400 == 0);
+}
+
+int isValidDate(int d, int m, int y) {
+    int days[13] = {0, 31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31};
+
+    if (y < 1 || m < 1 || m > 12)
+        return 0;
+    if (isLeap(y))
+        days[2] = 29;
+    return d >= 1 && d <= days[m];
+}
+
+int main() {
+    int d, m, y;
+
+    printf("Enter date month year: ");
+    if (scanf("%d %d %d", &d, &m, &y) != 3) {
+        printf("Invalid Date\n");
+        return 0;
+    }
+
+    if (isValidDate(d, m, y))
+        printf("Valid Date\n");
+    else
+        printf("Invalid Date\n");
+
+    return 0;
+}
+```
+
+Sample input and output
+
+| Input | Output | Reason |
+|---|---|---|
+| `29 2 2024` | Valid Date | 2024 is a leap year |
+| `29 2 2023` | Invalid Date | 2023 is not a leap year |
+| `31 4 2024` | Invalid Date | April has 30 days |
+| `15 13 2024` | Invalid Date | There is no month 13 |
+| `29 2 1900` | Invalid Date | 1900 is divisible by 100 but not by 400 |
+| `29 2 2000` | Valid Date | 2000 is divisible by 400 |
+
+How the code works
+- The array `days` holds the last day of each month. `days[0]` is not used, so `days[1]` is January and `days[12]` is December.
+- `isValidDate()` checks the year and the month first. If the month is wrong, it returns 0 before using `days[m]`, so we never read outside the array.
+- If the year is a leap year, `days[2]` becomes 29.
+- The last line checks that the day is between 1 and the last day of the month.
+- `scanf` returns 3 when all three numbers are read. If the user types letters, the program prints "Invalid Date".
+
+How leap years are handled
+
+The function `isLeap()` uses this rule:
+```
+(year % 4 == 0 && year % 100 != 0)  ||  (year % 400 == 0)
+```
+
+| Year | Divisible by 4? | By 100? | By 400? | Leap year? |
+|---|---|---|---|---|
+| 2024 | Yes | No | No | Yes |
+| 2023 | No | No | No | No |
+| 1900 | Yes | Yes | No | No |
+| 2000 | Yes | Yes | Yes | Yes |
+
+- A year divisible by 4 is normally a leap year.
+- A century year (divisible by 100) is a leap year only when it is also divisible by 400.
+- Why: the Earth takes about 365.2422 days to go round the Sun, not exactly 365.25. Leaving out some century years keeps the calendar correct.
+
+Points to note
+- Checking only `year % 4 == 0` is the most common mistake. It wrongly makes 1900 a leap year.
+- The time and space needed are constant, `O(1)`.
+
+# Output Tracing & Control Flow (65)
 
 ## 1. C output problem. *[DPDC Assistant Engineer (CSE) 17.10.2025 CMPCT 1453 (ET: N/A)]*
 
@@ -12662,7 +13299,508 @@ int main() {
     - These are the triangular numbers — the running sum `1+2+...+n`, which equals `n(n+1)/2`.
     - Had `total` been a plain `int total = 0;`, it would have been reset on every call and the output would simply have been `1 2 3 4 5 6 7 8 9`.
 
-# Recursion & Functions (39)
+## 58. Find the output of the following program. *[Sonali Bank Ltd. Officer IT 2021 (ET: N/A)]*
+```
+int main() {
+printf ("%d\t", sizeof (6.5));
+printf ("%d\t", sizeof(90000));
+printf ("%d\t", sizeof ("A"));
+return 0; }
+```
+
+Answer: On a normal 32-bit or 64-bit compiler (GCC, Clang, MSVC) the output is `8    4    2` (the three numbers separated by tab characters).
+
+```
+8       4       2
+```
+
+`sizeof` is a compile-time operator. It gives the number of bytes that a value or a type takes in memory. For a constant, it looks only at the **type** of the constant, not at its value.
+
+Line by line
+
+| Statement | Type of the operand | Size | Printed |
+|---|---|---|---|
+| `sizeof (6.5)` | `6.5` has no suffix, so it is a `double` constant | `sizeof(double)` = 8 bytes | `8` |
+| `sizeof(90000)` | `90000` fits in an `int` (a 4-byte `int` holds up to 2,147,483,647), so it is an `int` constant | `sizeof(int)` = 4 bytes | `4` |
+| `sizeof ("A")` | `"A"` is a string literal, that is a `char` array of 2 elements: `'A'` and the null character `'\0'` | 2 x 1 byte = 2 bytes | `2` |
+
+Each `printf` ends with `\t`, so a tab is printed after every number and no new line is printed at the end.
+
+Why each value is what it is
+- A floating constant such as `6.5` is a `double` by default. Only `6.5f` would be a `float` (4 bytes) and `6.5L` a `long double`.
+- An integer constant gets the first type that can hold it: `int`, then `long`, then `long long`. With a 4-byte `int`, 90000 fits, so its size is 4.
+- A string literal always stores one extra byte, the terminating `'\0'`. So `sizeof("A")` is 2, while `sizeof('A')` in C is 4 (a character constant is an `int` in C) and `strlen("A")` is 1.
+
+Points to note
+- The sizes depend on the compiler. On an old 16-bit compiler such as Turbo C, `int` is 2 bytes, so `90000` does not fit in `int` and becomes a `long`; `sizeof(90000)` is still 4 there, and the output is the same `8 4 2`.
+- `sizeof` returns a value of type `size_t`. The correct format specifier is `%zu`; `%d` works on most machines for small values, but the compiler gives a warning.
+- The program has no `#include <stdio.h>`. A modern C compiler warns (or, in strict C99 mode, gives an error) about the implicit declaration of `printf`. With the header added, the output is as shown above.
+- `sizeof` does not evaluate its operand. For example, `sizeof(i++)` does not change `i`.
+
+## 59. 2(a) Find the output of the following program *[BREB Assistant Programmer (AP) 21.02.2025 (ET: N/A)]*
+```c
+int main() {
+    for (i=0; i<=5; i++) {
+        continue;
+    }
+    printf("%d", i);
+    return 0;
+}
+```
+
+Answer: As printed, the program does **not compile**, because the variable `i` is never declared. If we add `int i;` (and `#include <stdio.h>`), the program prints **`6`**.
+
+What `continue` does
+
+- `continue` is a jump statement. It skips the rest of the loop body for the current round.
+- In a `for` loop, control then goes to the **update part** (`i++`), and then the condition (`i<=5`) is checked again.
+- So `continue` does not stop the loop. It only skips the statements after it in the body. Here there are no statements after it, so it changes nothing.
+
+Step by step (with `int i;` added)
+
+| Round | `i` before check | `i<=5`? | What happens |
+|---|---|---|---|
+| 1 | 0 | true | `continue`, then `i++` makes `i = 1` |
+| 2 | 1 | true | `continue`, then `i = 2` |
+| 3 | 2 | true | `continue`, then `i = 3` |
+| 4 | 3 | true | `continue`, then `i = 4` |
+| 5 | 4 | true | `continue`, then `i = 5` |
+| 6 | 5 | true | `continue`, then `i = 6` |
+| 7 | 6 | **false** | loop ends |
+
+After the loop, `i` is `6`, so `printf("%d", i);` prints:
+
+```
+6
+```
+
+Why it does not compile as printed
+
+```c
+int main() {
+    for (i=0; i<=5; i++) {   /* error: 'i' undeclared */
+```
+
+The compiler gives an error such as `'i' undeclared (first use in this function)`. A correct version is:
+
+```c
+#include <stdio.h>
+int main() {
+    int i;
+    for (i=0; i<=5; i++) {
+        continue;
+    }
+    printf("%d", i);
+    return 0;
+}
+```
+
+Output: `6`
+
+`continue` vs `break`
+
+| Statement | What it does in a loop | Output here if used |
+|---|---|---|
+| `continue` | skips the rest of this round, the loop goes on | `6` |
+| `break` | leaves the loop at once | `0` |
+
+Points to note
+
+- In a `for` loop, `continue` still runs the update expression (`i++`). In a `while` loop it jumps straight to the condition, so an update written at the end of the body is skipped (a common cause of infinite loops).
+- After a `for` loop ends normally, the loop variable holds the **first value that made the condition false** (here `6`, not `5`).
+- In an exam, if the code has a missing declaration, say "compile error" first, then give the output with the obvious fix.
+
+## 60. (a) Find the output of this program. *[DPDC Assistant Engineer (CSE) 17.10.2025 (ET: N/A)]*
+```c
+#include <stdio.h>
+int main() {
+ int n = 4;
+ for (int i = 1; i <= n; i++) {
+ for (int j = 1; j <= n - i; j++) {
+ printf(" ");
+ }
+ for (int j = 1; j <= i; j++) {
+ printf("*");
+ }
+ printf("\n");
+ }
+ return 0;
+}
+```
+
+Answer: The program prints a **right-aligned triangle (right half pyramid) of stars** with 4 rows:
+
+```
+   *
+  **
+ ***
+****
+```
+
+How the program works
+
+- The outer loop `i` runs from 1 to `n` (`n = 4`). Each value of `i` makes **one row**.
+- The first inner loop prints `n - i` spaces. This pushes the stars to the right.
+- The second inner loop prints `i` stars.
+- `printf("\n")` moves to the next line after each row.
+
+Row by row
+
+| Row (`i`) | Spaces (`n - i`) | Stars (`i`) | Printed line |
+|---|---|---|---|
+| 1 | 3 | 1 | `   *` |
+| 2 | 2 | 2 | `  **` |
+| 3 | 1 | 3 | ` ***` |
+| 4 | 0 | 4 | `****` |
+
+In each row, spaces + stars = `n` = 4 characters, so every line has the same width and the right edge is straight.
+
+Same output with dots in place of spaces (to see the spaces clearly)
+
+```
+...*
+..**
+.***
+****
+```
+
+Small changes and their output
+
+| Change | Pattern you get |
+|---|---|
+| Remove the space loop | left-aligned triangle (`*`, `**`, `***`, `****`) |
+| Print `"* "` and two spaces `"  "` | the same triangle, wider |
+| Print `2*i - 1` stars | a full centred pyramid |
+
+Points to note
+
+- In pattern programs the **outer loop counts rows** and the **inner loops decide what goes in each row**.
+- `int i` declared inside `for (...)` needs C99 or later, which all modern compilers support.
+- Always check the space count first: it decides whether the shape is left-aligned, right-aligned or centred.
+
+## 61. What is the output? *[BKKB Assistant Programmer 21.08.2026]*
+```c
+for(i=0;i<=6;i++) printf("%d", i+2)
+```
+
+Answer: The loop prints `i+2` for `i = 0` to `6`, with no space between numbers, so the output is **`2345678`**. (The printed line has no semicolon after `printf(...)`; with that typo the code does not compile, so the semicolon and a declaration `int i;` are assumed.)
+
+How the loop works
+
+- `i=0` runs once, at the start.
+- `i<=6` is checked before every round. The loop runs while it is true.
+- The body `printf("%d", i+2)` prints the value of `i+2`. It does **not** change `i`.
+- `i++` adds 1 after every round.
+
+Step by step
+
+| `i` | `i<=6`? | Printed (`i+2`) |
+|---|---|---|
+| 0 | true | 2 |
+| 1 | true | 3 |
+| 2 | true | 4 |
+| 3 | true | 5 |
+| 4 | true | 6 |
+| 5 | true | 7 |
+| 6 | true | 8 |
+| 7 | false | loop ends |
+
+The loop runs 7 times. The format `"%d"` has no space or newline, so all numbers come together:
+
+```
+2345678
+```
+
+A complete program
+
+```c
+#include <stdio.h>
+int main() {
+    int i;
+    for(i=0;i<=6;i++) printf("%d", i+2);
+    return 0;
+}
+```
+
+Points to note
+
+- `i <= 6` with `i` starting at 0 runs **7** times (0 to 6), not 6 times.
+- `i+2` only computes a value for printing; `i` itself still goes 0, 1, 2 ... because only `i++` changes it.
+- If the format were `"%d "`, the output would be `2 3 4 5 6 7 8 `.
+- As printed, the missing `;` after `printf(...)` is a syntax error. In an exam, mention it and then give the output of the obviously intended code.
+
+## 62. Find the output of the following program. *[Sonali Bank Ltd. Officer IT 2021 (ET: N/A)]*
+
+```
+i=5;
+While (i>=0)
+printf("%d", i);
+i=i-1;
+}
+```
+
+Answer: The closing `}` shows that the loop body was meant to be the block `{ printf("%d", i); i=i-1; }`. Read that way, the loop counts down from 5 to 0 and the output is `543210`. Exactly as printed (no opening `{`), only the `printf` line is inside the loop, so `i` never changes and the program prints `5` forever (an infinite loop).
+
+The printed code has misprints. `While` is written with a capital `W`, but C keywords are case-sensitive, so it must be `while`. There is a `}` with no matching `{`. So we trace both readings.
+
+Reading 1: the intended code (with braces)
+
+```c
+int i = 5;
+while (i >= 0) {
+    printf("%d", i);
+    i = i - 1;
+}
+```
+
+- A `while` loop checks the condition first. If it is true, the body runs, and then the condition is checked again.
+- Here the body prints `i` and then makes `i` one smaller.
+
+Dry run
+
+| i before the check | i >= 0 ? | Printed | i after the body |
+|---|---|---|---|
+| 5 | true | 5 | 4 |
+| 4 | true | 4 | 3 |
+| 3 | true | 3 | 2 |
+| 2 | true | 2 | 1 |
+| 1 | true | 1 | 0 |
+| 0 | true | 0 | -1 |
+| -1 | false | (loop ends) | - |
+
+Output: `543210`. The format is `"%d"` with no space or newline, so the digits come out joined together. The loop body runs 6 times.
+
+Reading 2: exactly as printed (no opening brace)
+
+```c
+i = 5;
+while (i >= 0)
+    printf("%d", i);    /* only this line is the loop body */
+i = i - 1;              /* outside the loop, never reached */
+```
+
+- Without braces, a `while` loop controls only the one statement right after it.
+- So the body is just `printf("%d", i);`. The line `i = i - 1;` is outside the loop.
+- `i` stays 5, so `i >= 0` is always true.
+- Output: `555555...` without end. This is an infinite loop.
+
+Points to note
+- Always use braces `{ }` when a loop body has more than one statement. Indentation does not decide what is inside the loop; the braces do.
+- `while` must be written in small letters. `While` is not a keyword, so the code would not compile as printed.
+- To print with spaces, use `printf("%d ", i);`, which gives `5 4 3 2 1 0`.
+- The condition `i >= 0` includes 0, so 0 is printed too. With `i > 0` the output would be `54321`.
+
+## 63. 1 (b) Consider the following code snippet in a C like Programming language - *[46th BCS Computer Science (971) (ET: BPSC)]*
+
+int a = 5, b= 18, c = 27,
+a=b++ + ++c;
+b = a++ - c --;
+c= a++ + b --;
+
+What will be the output of a, b, and c after execution of the above statements? Explain your answer. 6
+
+Answer: After the three statements run, `a = 48`, `b = 17` and `c = 65`.
+
+The first line ends with a comma (`c = 27,`) in the printed question. It must be a semicolon (`c = 27;`), or the next line would declare `a` a second time and the code would not compile. We take it as a semicolon. (The trailing 6 is the mark for the question.)
+
+Rules we need
+- Post-increment `x++` (post-decrement `x--`): the old value of `x` is used in the expression, then `x` goes up (down) by 1.
+- Pre-increment `++x`: `x` goes up by 1 first, then the new value is used.
+- In each statement every variable is changed only once, so the result is well defined. All increments and decrements finish before the next statement starts.
+
+Start: `a = 5, b = 18, c = 27`
+
+Statement 1: `a = b++ + ++c;`
+- `b++` gives the old value 18, then `b` becomes 19.
+- `++c` makes `c` 28 first, then gives 28.
+- `a = 18 + 28 = 46`
+- Now: `a = 46, b = 19, c = 28`
+
+Statement 2: `b = a++ - c--;`
+- `a++` gives 46, then `a` becomes 47.
+- `c--` gives 28, then `c` becomes 27.
+- `b = 46 - 28 = 18`
+- Now: `a = 47, b = 18, c = 27`
+
+Statement 3: `c = a++ + b--;`
+- `a++` gives 47, then `a` becomes 48.
+- `b--` gives 18, then `b` becomes 17.
+- `c = 47 + 18 = 65`
+- Now: `a = 48, b = 17, c = 65`
+
+Trace table
+
+| Statement | Value used | a | b | c |
+|---|---|---|---|---|
+| Start | - | 5 | 18 | 27 |
+| `a = b++ + ++c;` | 18 + 28 = 46 | 46 | 19 | 28 |
+| `b = a++ - c--;` | 46 - 28 = 18 | 47 | 18 | 27 |
+| `c = a++ + b--;` | 47 + 18 = 65 | 48 | 17 | 65 |
+
+Check with a print
+
+```c
+printf("%d %d %d", a, b, c);   /* prints 48 17 65 */
+```
+
+Final answer: `a = 48`, `b = 17`, `c = 65`
+
+Points to note
+- The starting value `a = 5` is never used, because statement 1 overwrites `a` before reading it.
+- In `a++ - c--`, the old values 46 and 28 are used. A common mistake is to use the new values (47 and 27) and get 20.
+- Writing something like `a = a++ + ++a;` would be different: it changes `a` twice in one statement, which is undefined behaviour in C.
+
+## 64. 4. (a) Find the Output from the following Code: *[BCIC Assistant Programmer 2022 (ET: BUET)]*
+
+```cpp
+#include <iostream>
+using namespace std;
+int main() {
+  int kp;
+  bool a = true;
+  bool b = false;
+  int x, y;
+  for( x = 3, y = 8; x <= 5, y <= 10; ++x, ++y)
+  {
+   kp = (x | y) + (a + b);
+   cout << kp << endl;
+   a = b;
+   b = true - a;
+  }
+  return 0;
+}
+```
+
+Answer: The output is
+```
+12
+14
+16
+```
+
+Key ideas used
+- `x | y` is bitwise OR: a result bit is 1 if that bit is 1 in either number.
+- In arithmetic, `true` counts as 1 and `false` as 0, so `a + b` is an `int`.
+- `x <= 5, y <= 10` uses the comma operator. Both parts are evaluated, but only the last one (`y <= 10`) decides whether the loop goes on. Here both conditions become false at the same time, so the result is the same either way.
+- `b = true - a;` gives `1 − a`, so `b` becomes the opposite of the new `a`.
+
+Dry run
+
+| Pass | x | y | x \| y (binary) | a | b | a + b | kp printed | then a, b become |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 3 | 8 | `0011 \| 1000 = 1011` = 11 | 1 | 0 | 1 | 12 | a = 0, b = 1 |
+| 2 | 4 | 9 | `0100 \| 1001 = 1101` = 13 | 0 | 1 | 1 | 14 | a = 1, b = 0 |
+| 3 | 5 | 10 | `0101 \| 1010 = 1111` = 15 | 1 | 0 | 1 | 16 | a = 0, b = 1 |
+| stop | 6 | 11 | `y <= 10` is false, loop ends | | | | | |
+
+How `a` and `b` change after each pass
+- Pass 1: `a = b` makes `a = false`; then `b = true - a = 1 - 0 = 1` (true).
+- Pass 2: `a = b` makes `a = true`; then `b = 1 - 1 = 0` (false).
+- So `a` and `b` swap every time, and `a + b` is always 1.
+
+Final answer: the program prints `12`, `14` and `16`, each on its own line.
+
+Points to note
+- Do not mix up `|` (bitwise OR, gives a number) with `||` (logical OR, gives true/false). With `||`, `x || y` would be 1.
+- A comma in a loop condition does not mean "and". To test both conditions, write `x <= 5 && y <= 10`.
+
+## 65. What will be the output in C and Java code? *[Combined 4 Banks Assistant Programmer 2020 (ET: DU)]*
+
+(i) C program:
+
+```
+#include<stdio.h>
+int main(){
+    int a[] = {5,3,4,2,1};
+    int i;
+    for(i=0; i<10; i++)
+        printf("%d\n", a[i]);
+}
+```
+
+(ii) Java program:
+
+```
+public class MyFirst {
+    public static void main(String[] args) {
+        MyFirst obj = new MyFirst(n);
+    }
+
+    static int a = 10;
+    static int n;
+    int b = 5;
+    int c;
+
+    public MyFirst(int m) {
+        System.out.println(a + ", " + b + ", " + c + ", " + n + ", " + m);
+    }
+
+    {
+        b = 30;
+        n = 20;
+    }
+
+    static {
+        a = 60;
+    }
+}
+```
+
+Answer: (i) The C program prints `5 3 4 2 1` (one per line) and then five garbage values, because it reads outside the array. (ii) The Java program prints `60, 30, 0, 20, 0`.
+
+(i) C program
+
+The array has only 5 elements: `a[0]` to `a[4]`. But the loop runs 10 times (`i = 0` to `9`).
+
+| i | Value printed | Reason |
+|---|---|---|
+| 0 | 5 | `a[0]` |
+| 1 | 3 | `a[1]` |
+| 2 | 4 | `a[2]` |
+| 3 | 2 | `a[3]` |
+| 4 | 1 | `a[4]`, the last valid element |
+| 5 to 9 | garbage | `a[5]` to `a[9]` do not exist |
+
+Output
+```
+5
+3
+4
+2
+1
+(five unpredictable values)
+```
+- C does not check array limits. Reading `a[5]` is undefined behaviour: the program may print any number, or it may crash.
+- There is no compile error for this.
+
+(ii) Java program
+
+Java runs the parts of a class in a fixed order. First the static parts run once, when the class is loaded. Then, for each new object, the instance parts run, and the constructor body runs last.
+
+| Step | What runs | a | n | b | c | m |
+|---|---|---|---|---|---|---|
+| 1 | Static fields: `a = 10`, `n` gets the default 0 | 10 | 0 | | | |
+| 2 | Static block: `a = 60` | 60 | 0 | | | |
+| 3 | `main` starts. The argument `n` is read now, so 0 is passed | 60 | 0 | | | 0 |
+| 4 | Instance field: `b = 5`, `c` gets the default 0 | 60 | 0 | 5 | 0 | 0 |
+| 5 | Instance block: `b = 30`, `n = 20` | 60 | 20 | 30 | 0 | 0 |
+| 6 | Constructor body: `println` | 60 | 20 | 30 | 0 | 0 |
+
+The print order is `a, b, c, n, m`, so the output is:
+```
+60, 30, 0, 20, 0
+```
+
+Why `m` is 0 but `n` is 20
+- `new MyFirst(n)` copies the value of `n` (0) into `m` before the instance block runs.
+- After that the instance block changes `n` to 20. The copy in `m` does not change.
+
+Points to note
+- Order in Java: static fields and static blocks (in written order), then instance fields and instance blocks (in written order), then the constructor body.
+- `c` and `n` have no given value, so Java gives them the default 0. A local variable gets no default value.
+- In Java the same out-of-range access gives `ArrayIndexOutOfBoundsException`.
+
+# Recursion & Functions (44)
 
 ## 1. (a) Microprocessor এবং Microcontroller এর মধ্যে পার্থক্য লিখুন।
    (b) কোন প্রোগ্রামিং ভাষাকে 'C' programming language বলা হয়? একটি ছোট প্রোগ্রাম লিখুন, যা recursive function ব্যবহার করে ডিসপ্লেতে ৫ এর ফ্যাক্টোরিয়াল গণনা করবে। *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
@@ -14689,7 +15827,351 @@ Answer:
     - The simple version is `O(n)`; the squaring version is `O(log n)`, since it halves the exponent at every step.
     - `double` is used because `x` may be a real number and the result grows fast.
 
-# Operators, Data Types & Language Concepts (26)
+## 40. 1 (a) Mention two basic differences between 'call by value' and 'call by Reference'. Write a program in c/c++ Programming language to swap two integer values using 'call by Reference'. ৫ *[46th BCS Computer Science (971) (ET: BPSC)]*
+
+Answer: In call by value the function gets a copy of the argument, so the caller's variable cannot change; in call by reference the function works on the caller's own variable (through its address), so a change inside the function changes the original. A swap that must change the caller's variables therefore needs call by reference.
+
+Two basic differences
+
+| Point | Call by value | Call by reference |
+|---|---|---|
+| What is passed | A copy of the value of the variable | The address (reference) of the variable |
+| Effect on the original variable | The original never changes; the function changes only its own copy | The original changes, because the function works on the same memory location |
+
+Other small differences: call by value needs extra memory for the copies, while call by reference shares one memory location; in C, call by reference is done with pointers (`*` and `&`), in C++ it can also be done with reference parameters (`int &a`).
+
+Program in C (call by reference using pointers)
+```c
+#include <stdio.h>
+
+void swap(int *a, int *b) {      // a and b hold the ADDRESSES of x and y
+    int temp = *a;               // temp = value of x
+    *a = *b;                     // x = value of y
+    *b = temp;                   // y = old value of x
+}
+
+int main(void) {
+    int x = 10, y = 20;
+
+    printf("Before swap: x = %d, y = %d\n", x, y);
+    swap(&x, &y);                // pass the addresses, not the values
+    printf("After swap:  x = %d, y = %d\n", x, y);
+    return 0;
+}
+```
+
+Output
+```
+Before swap: x = 10, y = 20
+After swap:  x = 20, y = 10
+```
+
+How it works
+- `swap(&x, &y)` sends the addresses of `x` and `y`.
+- Inside `swap`, `*a` means "the variable at address `a`", that is `x` itself, and `*b` is `y` itself.
+- The three assignments exchange the values stored at those two addresses, so `x` and `y` in `main` really change.
+
+The same program in C++ (reference parameters)
+```cpp
+#include <iostream>
+using namespace std;
+
+void swapRef(int &a, int &b) {   // a is another name for x, b for y
+    int temp = a;
+    a = b;
+    b = temp;
+}
+
+int main() {
+    int x = 10, y = 20;
+    swapRef(x, y);               // no & needed in the call
+    cout << "After swap: x = " << x << ", y = " << y << endl;   // x = 20, y = 10
+    return 0;
+}
+```
+
+Points to note
+- Strictly, C has only call by value. Passing a pointer gives the effect of call by reference, but the pointer itself is copied.
+- If `swap(int a, int b)` (call by value) is used instead, the values change only inside the function and `x`, `y` in `main` stay 10 and 20.
+- Forgetting `&` in the call (`swap(x, y)` with pointer parameters) is a common mistake: it passes numbers where addresses are expected and gives wrong results or a crash.
+
+## 41. Write a recursive function that returns a boolean after taking a string as parameter to check if its a palindrome or not. *[Combined Bank Senior Officer (IT) 31.01.2022]*
+
+Answer: A string is a palindrome if it reads the same from both ends (for example `madam`, `level`). The recursive function compares the first and last characters. If they differ it returns `false`; if they match it calls itself on the inner part. When the two ends meet or cross, it returns `true`.
+
+Logic in plain words
+- Base case 1: `left >= right`. Zero or one character is left, so the string is a palindrome. Return `true`.
+- Base case 2: `s[left] != s[right]`. The two ends differ, so return `false`.
+- Recursive case: the ends match, so check the inner part with `left + 1` and `right - 1`.
+
+Program (C)
+```c
+#include <stdio.h>
+#include <stdbool.h>
+#include <string.h>
+
+bool isPal(char s[], int left, int right)
+{
+    if (left >= right)                     /* base case 1 */
+        return true;
+    if (s[left] != s[right])               /* base case 2 */
+        return false;
+    return isPal(s, left + 1, right - 1);  /* recursive case */
+}
+
+bool isPalindrome(char s[])                /* takes only the string */
+{
+    return isPal(s, 0, (int)strlen(s) - 1);
+}
+
+int main()
+{
+    char s[100];
+    printf("Enter a string: ");
+    scanf("%99s", s);
+    if (isPalindrome(s))
+        printf("%s is a palindrome\n", s);
+    else
+        printf("%s is not a palindrome\n", s);
+    return 0;
+}
+```
+`isPalindrome()` takes only the string, as the question asks. It calls the recursive helper `isPal()` with the two end positions.
+
+Dry run with `s = "level"` (indexes 0 to 4)
+
+| Call | left | right | s[left] | s[right] | Result |
+|---|---|---|---|---|---|
+| isPal(s, 0, 4) | 0 | 4 | l | l | match, go inside |
+| isPal(s, 1, 3) | 1 | 3 | e | e | match, go inside |
+| isPal(s, 2, 2) | 2 | 2 | - | - | left >= right, return true |
+
+The `true` goes back up through every call, so `"level"` is a palindrome. For `"hello"` the first call compares `h` and `o`, which differ, so it returns `false` at once.
+
+Sample input and output
+```
+Enter a string: madam
+madam is a palindrome
+
+Enter a string: hello
+hello is not a palindrome
+```
+
+Complexity
+- Time: `O(n)`. Each call checks one pair and moves both ends inward, so there are about `n/2` calls.
+- Space: `O(n)` for the recursion stack (about `n/2` calls are open at the deepest point).
+
+Variation: one-parameter version in Python
+```python
+def is_palindrome(s):
+    if len(s) <= 1:
+        return True
+    if s[0] != s[-1]:
+        return False
+    return is_palindrome(s[1:-1])
+```
+
+Points to note
+- Every recursive function needs a base case. Without `left >= right` the calls never stop.
+- The comparison is case-sensitive: `"Madam"` returns `false`. Convert to lower case first with `tolower()` if needed.
+- The empty string and a one-letter string are palindromes, and the function returns `true` for both.
+
+## 42. 1(c) Write a recursive C function to find out GCD of two integers. Using that function, explain steps of finding GCD of (96, 36) *[47th BCS Computer Science (971) (ET: BPSC)]*
+
+Answer: A recursive GCD function uses Euclid's rule `gcd(a, b) = gcd(b, a % b)` and stops when `b` becomes 0; then `a` is the GCD. For `(96, 36)` the calls are `gcd(96, 36) -> gcd(36, 24) -> gcd(24, 12) -> gcd(12, 0)`, so the GCD is `12`.
+
+What GCD means
+- The GCD (Greatest Common Divisor) of two integers is the largest number that divides both of them with no remainder.
+- Example: the divisors of 12 are 1, 2, 3, 4, 6, 12 and of 18 are 1, 2, 3, 6, 9, 18. The largest common one is 6.
+
+The idea (Euclid's algorithm)
+- The GCD of `a` and `b` is the same as the GCD of `b` and the remainder `a % b`.
+- Each call makes the numbers smaller, so they reach a remainder of 0 quickly.
+- Base case: `gcd(a, 0) = a`, because every number divides 0.
+
+Recursive C function
+
+```c
+#include <stdio.h>
+
+int gcd(int a, int b)
+{
+    if (b == 0)            /* base case: stop here    */
+        return a;
+    return gcd(b, a % b);  /* recursive case          */
+}
+
+int main(void)
+{
+    int x = 96, y = 36;
+    printf("GCD of %d and %d = %d\n", x, y, gcd(x, y));
+    return 0;
+}
+```
+
+Output
+
+```
+GCD of 96 and 36 = 12
+```
+
+Steps for gcd(96, 36)
+
+| Call | a | b | a % b | What happens |
+|---|---|---|---|---|
+| gcd(96, 36) | 96 | 36 | 96 % 36 = 24 | b is not 0, so call gcd(36, 24) |
+| gcd(36, 24) | 36 | 24 | 36 % 24 = 12 | b is not 0, so call gcd(24, 12) |
+| gcd(24, 12) | 24 | 12 | 24 % 12 = 0 | b is not 0, so call gcd(12, 0) |
+| gcd(12, 0) | 12 | 0 | - | b is 0, base case, return 12 |
+
+How the value comes back
+- `gcd(12, 0)` returns 12 to `gcd(24, 12)`.
+- `gcd(24, 12)` returns 12 to `gcd(36, 24)`.
+- `gcd(36, 24)` returns 12 to `gcd(96, 36)`, which returns 12 to `main`.
+
+Recursion stack (each call waits for the one below it)
+
+```
+gcd(96, 36)          returns 12
+  -> gcd(36, 24)     returns 12
+     -> gcd(24, 12)  returns 12
+        -> gcd(12, 0) base case, returns 12
+```
+
+Check: `96 = 12 x 8` and `36 = 12 x 3`. 8 and 3 have no common factor except 1, so 12 is the greatest common divisor.
+
+Final answer: GCD(96, 36) = `12`
+
+Points to note
+- Every recursive function needs a base case. Here it is `b == 0`. Without it the function would call itself until the stack overflows.
+- The order of the arguments does not matter. `gcd(36, 96)` first becomes `gcd(96, 36)` (because `36 % 96 = 36`) and then gives the same answer.
+- Time complexity is `O(log(min(a, b)))`, because the numbers shrink fast. The recursion also uses `O(log(min(a, b)))` stack space.
+- The same function can also be written as one line: `return b == 0 ? a : gcd(b, a % b);`
+
+## 43. 5(b) Write down a recursive function to find out number of digits in an integer number(n) *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 (ET: BPSC)]*
+
+Answer: Dividing a number by 10 removes its last digit. So the number of digits of `n` is 1 plus the number of digits of `n / 10`. The recursion stops when `n` has only one digit (`n < 10`).
+
+Recursive rule
+```
+digits(n) = 1                     if n < 10   (base case)
+digits(n) = 1 + digits(n / 10)    otherwise   (recursive case)
+```
+
+C function with a test program
+```c
+#include <stdio.h>
+
+int countDigits(int n) {
+    if (n < 0)            /* make a negative number positive */
+        n = -n;
+    if (n < 10)           /* base case: 0 to 9 have one digit */
+        return 1;
+    return 1 + countDigits(n / 10);
+}
+
+int main(void) {
+    int n;
+    printf("Enter an integer: ");
+    scanf("%d", &n);
+    printf("Number of digits = %d\n", countDigits(n));
+    return 0;
+}
+```
+
+Trace for n = 5396
+```
+countDigits(5396) = 1 + countDigits(539)
+countDigits(539)  = 1 + countDigits(53)
+countDigits(53)   = 1 + countDigits(5)
+countDigits(5)    = 1                    (base case, 5 < 10)
+
+Returning:  1 -> 1+1 = 2 -> 1+2 = 3 -> 1+3 = 4
+```
+
+Sample runs
+| Input | Output |
+|---|---|
+| 5396 | 4 |
+| 7 | 1 |
+| 0 | 1 |
+| -708 | 3 |
+
+Points to note
+- Every recursive function needs a base case. Without `n < 10` the calls never stop.
+- Using `if (n == 0) return 0;` as the base case is a common mistake: it gives 0 digits for the input 0.
+- Time O(d) and stack space O(d), where d = number of digits (d is about log10(n) + 1).
+- The same pattern (`n % 10` and `n / 10`) gives the sum of digits or the reverse of a number.
+
+## 44. 1(b) How do recursion and iteration exhibit different impacts in terms of stack usage and memory overhead? Explain with examples. *[47th BCS Computer Science (971) (ET: BPSC)]*
+
+Answer: Recursion uses more stack memory because every call adds a new stack frame, so its memory grows with the depth: `O(n)` for `n` calls. Iteration runs in one stack frame and reuses the same variables, so its extra memory stays constant: `O(1)`.
+
+Key idea
+- Recursion: a function calls itself on a smaller problem until it reaches a base case.
+- Iteration: a loop (`for`, `while`) repeats a block of code.
+- Stack frame: the block of stack memory given to one function call. It keeps the parameters, local variables, return address and saved registers.
+
+Example: factorial of n
+
+Recursive version
+```c
+long factorialRec(int n) {
+    if (n <= 1)
+        return 1;
+    return n * factorialRec(n - 1);
+}
+```
+
+Iterative version
+```c
+long factorialIter(int n) {
+    long result = 1;
+    for (int i = 2; i <= n; i++)
+        result = result * i;
+    return result;
+}
+```
+
+Stack use for n = 4
+```
+ RECURSION (4 frames at the deepest point)     ITERATION (1 frame)
+
+ | factorialRec(1)  returns 1        | top     | factorialIter(4)     |
+ | factorialRec(2)  waits for 2 x 1  |         |   n = 4              |
+ | factorialRec(3)  waits for 3 x 2  |         |   i = 2, 3, 4        |
+ | factorialRec(4)  waits for 4 x 6  |         |   result = 2, 6, 24  |
+ | main()                            |         | main()               |
+ +-----------------------------------+         +----------------------+
+ Frames are removed one by one, top first      Same variables are reused
+```
+Both give 24, but recursion needs 4 frames and iteration needs only 1.
+
+Memory overhead for a large n
+```
+ Suppose one frame takes 48 bytes and n = 100,000
+
+ Recursion : 100,000 x 48 = 4,800,000 bytes (about 4.8 MB) of stack
+ Iteration : 1 frame      = about 48 bytes
+```
+The stack has a fixed limit (often 1 MB on Windows and 8 MB on Linux). If the recursion is too deep, the program crashes with a stack overflow.
+
+Comparison
+
+| Point | Recursion | Iteration |
+|---|---|---|
+| Stack frames | One for every active call | One in total |
+| Extra memory (factorial) | `O(n)` | `O(1)` |
+| Time overhead | Each call and return costs extra time | Only the loop test and update |
+| Never stops when | The base case is missing: stack overflow | The condition never ends: infinite loop, no stack growth |
+| Best for | Trees, graphs (DFS), divide and conquer | Simple repeated work, large `n` |
+
+Points to note
+- The stack depends on the depth of the calls, not on the total number of calls. Recursive Fibonacci makes about `2^n` calls at most, but its depth is only `O(n)`. Binary search has depth `O(log n)`.
+- In tail recursion the recursive call is the last step. Some compilers turn it into a loop and reuse one frame, but the C standard does not promise this.
+- Every recursion can be rewritten with a loop. For trees, the loop may need its own stack, so the memory is then not `O(1)`.
+
+# Operators, Data Types & Language Concepts (28)
 
 ## 1. Describe run time error vs compile time error. *[RAKUB Assistant Network Engineer 05-06-2026]*
 
@@ -15063,7 +16545,7 @@ Answer: The main difference is the data type of the members — an array holds e
 
    ***Structure** — items of **different** types grouped under one name and reached by the **member operator** `.`, so it models a real-world record such as a student with a name, a roll number and a CGPA. (Diagram: GeeksforGeeks, "C Data Types".)*
 
-## 11. Difference between array and structure data type. *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 679 (ET: N/A)]*
+## 11. Difference between array and structure data type. *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 679 (ET: N/A)], [Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
 
 Answer:
 
@@ -15721,7 +17203,7 @@ Answer: A data type tells the compiler what kind of value a variable holds and h
 
    *Four families: **primary** (int, char, float, double, void), **derived** (array, pointer, function), **user-defined** (struct, union, enum, typedef) and the **void** type. Each primary type has size modifiers — short, long, signed, unsigned — which change its range, not its meaning. (Diagram: GeeksforGeeks, "C Data Types".)*
 
-## 26. Explain in details the different forms of looping statement in C language. *[Multiple Ministry Assistant Programmer 2017 CMPCT 1233-1235 (ET: N/A)]*
+## 26. Explain in details the different forms of looping statement in C language. *[Multiple Ministry Assistant Programmer 2017 CMPCT 1233-1235 (ET: N/A)], [NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
 
 Answer: A loop repeats a block of statements while a condition holds. C provides three loop statements.
 
@@ -15785,7 +17267,144 @@ Answer: A loop repeats a block of statements while a condition holds. C provides
 
    ***for** — when the number of repetitions is known in advance; initialisation, condition and update sit together on one line. **while** — entry-controlled, tests **before** the body, so it may run **zero** times. **do-while** — exit-controlled, tests **after** the body, so it always runs **at least once**. (Diagram: GeeksforGeeks, "C Loops".)*
 
-# Flowcharts & Algorithms (16)
+## 27. 1(d) Explain differences between structure and union with examples. *[47th BCS Computer Science (971) (ET: BPSC)]*
+
+Answer: A `structure` gives every member its own memory, so all members can hold values at the same time and its size is the sum of the members (plus padding). A `union` makes all members share one memory location, so only one member holds a valid value at a time and its size is the size of its largest member.
+
+In simple words: a structure is like a cupboard with a separate shelf for each item. A union is like one single shelf that different items take turns to use.
+
+Both are user-defined data types in C. Both group members of different types under one name, and both use the dot `.` operator to reach a member.
+
+Differences
+
+| Point | Structure | Union |
+|---|---|---|
+| Keyword | `struct` | `union` |
+| Memory | Each member gets its own separate memory | All members share the same memory |
+| Size | Sum of all members' sizes (plus padding) | Size of the largest member (plus padding, if any) |
+| Values at one time | All members keep their values together | Only the last member written holds a valid value |
+| Changing a member | Does not affect the other members | Overwrites the value of the other members |
+| Initialization | All members can be initialized together | Only the first member can be initialized in the declaration (`= {65}`) |
+| Use | Store a full record, for example a student's id, grade and marks | Save memory when only one of several values is needed at a time |
+
+Example
+
+```c
+#include <stdio.h>
+
+struct Student {        /* structure */
+    int   id;           /* 4 bytes */
+    char  grade;        /* 1 byte (+3 bytes padding) */
+    float marks;        /* 4 bytes */
+};
+
+union Data {            /* union */
+    int   id;
+    char  grade;
+    float marks;
+};
+
+int main(void)
+{
+    struct Student s = {101, 'A', 85.5};
+    union Data u;
+
+    printf("Size of structure = %zu\n", sizeof(s));   /* 12 */
+    printf("Size of union     = %zu\n", sizeof(u));   /* 4  */
+
+    /* structure: all three values stay */
+    printf("%d %c %.1f\n", s.id, s.grade, s.marks);   /* 101 A 85.5 */
+
+    /* union: the last write overwrites the earlier one */
+    u.id = 65;
+    printf("u.id = %d\n", u.id);                      /* 65 */
+    u.marks = 2.5;
+    printf("u.marks = %.1f\n", u.marks);              /* 2.5 */
+    printf("u.id = %d\n", u.id);                      /* garbage, not 65 */
+    return 0;
+}
+```
+
+What the example shows
+- `sizeof(struct Student)` is 12 bytes: 4 for `id`, 1 for `grade`, 3 bytes of padding, and 4 for `marks`.
+- `sizeof(union Data)` is 4 bytes, the size of its largest member (`int` and `float` are both 4 bytes).
+- In the structure, `id`, `grade` and `marks` all print correctly together.
+- In the union, writing `u.marks` uses the same 4 bytes as `u.id`. So after it, `u.id` no longer shows 65; it shows a meaningless number.
+
+Memory picture
+
+```
+struct Student (12 bytes)
+| id (4) | grade (1) | pad (3) | marks (4) |
+
+union Data (4 bytes)
+| id / grade / marks share these same 4 bytes |
+```
+
+Points to note
+- Sizes like 12 and 4 are for a typical system where `int` and `float` are 4 bytes. They can differ on other compilers because of padding.
+- Read only the union member you wrote last. Reading another member gives a value that is not meaningful.
+- Unions are useful in embedded systems and in protocol code, where memory is small and one field is used at a time.
+
+## 28. What do you mean by operator precedence in C programming? Rewrite the following operators in ascending order of precedence. 5 *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
++ , (), ==, % , &&
+
+Answer: Operator precedence is the rule that decides which operator gets its operands first when an expression has more than one operator. The operator with higher precedence is grouped first. The ascending order (lowest to highest) of the given operators is: `&&`, `==`, `+`, `%`, `()`.
+
+Simple example
+```
+2 + 3 % 2       ->  2 + (3 % 2)   =  2 + 1  =  3      % is higher than +
+(2 + 3) % 2     ->  5 % 2         =  1                () is the highest
+```
+
+Ascending order of the given operators
+
+| Position | Operator | Name | Associativity |
+|---|---|---|---|
+| 1 (lowest) | `&&` | Logical AND | Left to right |
+| 2 | `==` | Equal to (equality) | Left to right |
+| 3 | `+` | Addition | Left to right |
+| 4 | `%` | Modulus (remainder) | Left to right |
+| 5 (highest) | `()` | Parentheses / function call | Left to right |
+
+```
+&&   <   ==   <   +   <   %   <   ()
+```
+
+Example with all of them
+```c
+#include <stdio.h>
+
+int main() {
+    int r = (3 + 2) + 2 == 7 && 9 % 2 == 1;
+    printf("%d\n", r);
+    return 0;
+}
+```
+
+Step by step
+```
+(3 + 2) + 2 == 7 && 9 % 2 == 1
+   5    + 2 == 7 && 9 % 2 == 1        ()  first
+   5    + 2 == 7 &&   1   == 1        %   next
+        7   == 7 &&   1   == 1        +   next
+        1        &&       1           ==  next
+                 1                    &&  last
+```
+
+Output
+```
+1
+```
+
+Points to note
+- Associativity is used when two operators have the same precedence. For example, `20 / 5 * 2` is `(20 / 5) * 2 = 8`, because `/` and `*` go from left to right.
+- Here `+` is the binary plus (addition). The unary plus, as in `+5`, has higher precedence than `%`.
+- `==` is comparison and `=` is assignment. The assignment operator is lower than `&&`.
+- When you are not sure, use parentheses. They make the order clear.
+
+# Flowcharts & Algorithms (23)
 
 ## 1. Draw and clearly describe a step-by-step flowchart for a User Login system. Your login must include: Taking a Username and Password as input. Checking the database. If correct: Granting access. If wrong: Adding 1 to a failed attempt counter. Access denied and block the account if the counter reaches 3. *[Senior Officer (IT) (Job ID: 10225) 22.05.2026 (ET: N/A)]*
 
@@ -16696,7 +18315,478 @@ Answer: Bubble sort is used, since it is the easiest to draw as a flowchart.
     - Example: `5 2 9 1 7` becomes `1 2 5 7 9`.
     - Time complexity `O(n²)`, space `O(1)`.
 
-# String Manipulation & Algorithms (16)
+## 17. ATM pin code flow chart (user input define). decision take (successful, failure) *[Sonali Bank Assistant Database Administrator 09.01.2026]*
+
+Answer: The flowchart reads the user's card and PIN as input, compares the entered PIN with the PIN stored by the bank, and takes a decision: if they match, the login is successful and the transaction menu opens; if not, it is a failure, the user may try again, and after 3 wrong attempts the card is blocked.
+
+User inputs (defined)
+- `card` : the ATM card inserted by the user (gives the account number).
+- `pin` : the 4-digit PIN typed by the user.
+- `storedPin` : the correct PIN kept by the bank for that card (not typed by the user).
+- `attempts` : a counter of wrong tries, starting at 0. The limit is 3.
+
+Flowchart
+```
+                 +-----------+
+                 |   START   |
+                 +-----------+
+                       |
+                       v
+          /------------------------/
+         /   Input: insert card   /
+        /------------------------/
+                       |
+                       v
+               +---------------+
+               | attempts = 0  |
+               +---------------+
+                       |
+       +-------------->|
+       |               v
+       |     /----------------------/
+       |    /   Input: read PIN    /
+       |   /----------------------/
+       |               |
+       |               v
+       |      .-------------------.   Yes   /------------------------/
+       |     /  pin == storedPin ? \ ----->/ Output: "Successful",  /
+       |     \                     /      / show transaction menu  /
+       |      '-------------------'      /------------------------/
+       |               | No                         |
+       |               v                            |
+       |      +--------------------+                |
+       |      | attempts =         |                |
+       |      |    attempts + 1    |                |
+       |      +--------------------+                |
+       |               |                            |
+       |               v                            |
+       |       .---------------.                    |
+       |      /  attempts < 3 ? \                   |
+       |      \                 /                   |
+       |       '---------------'                    |
+       |         |           | No                   |
+       |     Yes |           +-----------+          |
+       |         v                       v          |
+       |     /----------/      /------------------/ |
+       |    / "Wrong   /      / Output:          /  |
+       |   / PIN, try /      / "Failure", card  /   |
+       |  / again"   /      / blocked          /    |
+       | /----------/      /------------------/     |
+       |      |                    |                |
+       +------+                    v                v
+                         +---------------------------+
+                         |           STOP            |
+                         +---------------------------+
+```
+
+Step-by-step description
+- Step 1: Start. The user inserts the card. The machine reads the account from it.
+- Step 2: Set `attempts = 0`.
+- Step 3: Input: read the PIN typed by the user.
+- Step 4: Decision: is `pin` equal to `storedPin`?
+- Step 5: Yes (successful): show the transaction menu (withdraw, balance, transfer) and go to Stop.
+- Step 6: No: add 1 to `attempts`.
+- Step 7: Decision: is `attempts < 3`? If yes, show "Wrong PIN, try again" and go back to Step 3.
+- Step 8: If no (failure): block or keep the card, show a message, and stop.
+
+Symbols used
+- Oval: Start / Stop.
+- Parallelogram: input or output (insert card, read PIN, messages).
+- Rectangle: process (set or increase the counter).
+- Diamond: decision (PIN match? attempts left?).
+
+Dry run (stored PIN = 1234)
+
+| Try | PIN typed | Match? | attempts | Result |
+|---|---|---|---|---|
+| 1 | 1111 | No | 1 | Try again |
+| 2 | 2222 | No | 2 | Try again |
+| 3 | 1234 | Yes | 2 | Successful |
+
+If all three tries are wrong, `attempts` becomes 3, the test `attempts < 3` is false, and the card is blocked (failure).
+
+Points to note
+- A diamond always has two exits (Yes / No). Label both.
+- Most banks allow 3 wrong PIN tries before the card is blocked.
+- In a real ATM the PIN is never compared in plain text. The PIN is encrypted and checked by the bank's server.
+
+## 18. 7 (b) Given three integers A, B and C. Draw a flowchart to determine the largest among them. 5 marks *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+Answer: Read A, B and C. Compare A with B first. The bigger of the two is then compared with C. The winner of the second comparison is the largest number.
+
+Flowchart symbols used
+- Oval: Start / End.
+- Parallelogram: input or output (Read, Print).
+- Diamond: a decision (a yes/no question).
+- Arrows: the direction of flow.
+
+Flowchart
+```
+                    +---------+
+                    |  Start  |
+                    +----+----+
+                         |
+                 +-------v--------+
+                /  Read A, B, C  /
+               +-------+--------+
+                       |
+                  +----v----+
+                  < A > B ? >
+                  +----+----+
+              Yes      |       No
+         +-------------+-------------+
+         |                           |
+    +----v----+                 +----v----+
+    < A > C ? >                 < B > C ? >
+    +----+----+                 +----+----+
+   Yes   |    No               Yes   |    No
+   +-----+-----+               +-----+-----+
+   |           |               |           |
++--v------+ +--v------+     +--v------+ +--v------+
+/Print A /  /Print C /      /Print B /  /Print C /
++---+-----+ +---+-----+     +---+-----+ +---+-----+
+    |           |               |           |
+    +-----------+-------+-------+-----------+
+                        |
+                   +----v----+
+                   |   End   |
+                   +---------+
+
+< ... > = decision diamond     / ... / = input/output box
+```
+
+Algorithm (the same logic in steps)
+```
+Step 1: Start
+Step 2: Read A, B, C
+Step 3: If A > B, go to Step 4, else go to Step 5
+Step 4: If A > C, print "A is largest", else print "C is largest". Go to Step 6
+Step 5: If B > C, print "B is largest", else print "C is largest"
+Step 6: End
+```
+
+Example
+| A | B | C | A > B? | Second test | Output |
+|---|---|---|---|---|---|
+| 12 | 7 | 9 | Yes | A > C? Yes | A = 12 |
+| 4 | 15 | 8 | No | B > C? Yes | B = 15 |
+| 5 | 3 | 20 | Yes | A > C? No | C = 20 |
+
+Points to note
+- Only two comparisons are made on any path. This is the minimum for three numbers.
+- If two numbers are equal and largest (for example A = B = 9, C = 2), the "No" branch prints B, which is still a correct largest value. Using `>=` instead of `>` also works.
+- Every decision diamond must have exactly two labelled exits (Yes and No). Examiners check this.
+
+## 19. ৬) (ক) 1+3+5+......+100 সিরিজটির যোগফল বের করার এলগরিদম ও ফ্লোচার্ট লিখুন। *[Nuclear Powerplant Company Bangladesh Limited (NPCBL) Junior Executive Trainee 2022 (ET: IBA)]*
+
+Answer: Start a sum at 0 and a term at 1. Keep adding the term to the sum and increase the term by 2 while it is not more than 100. Then print the sum. The odd terms run 1, 3, 5, ..., 99, so the sum is `2500`. (Answered in English, as required for IT topics.)
+
+Note on the series: 100 is even, so it is not an odd term. The series of odd numbers stops at 99 (the last odd number not above 100). The loop condition `term <= 100` handles this by itself.
+
+Algorithm
+```
+Step 1: Start
+Step 2: Set sum = 0, term = 1
+Step 3: Repeat while term <= 100
+            sum  = sum + term
+            term = term + 2
+Step 4: Print sum
+Step 5: Stop
+```
+
+Flowchart
+```
+          +-----------+
+          |   START   |
+          +-----------+
+                |
+                v
+     +-----------------------+
+     |  sum = 0 , term = 1   |
+     +-----------------------+
+                |
+       +------->|
+       |        v
+       |   .-------------.
+       |  / term <= 100 ? \---- No ---> /-------------/
+       |  \               /            /  Print sum  /
+       |   '-------------'            /-------------/
+       |        | Yes                        |
+       |        v                            v
+       | +------------------+         +-----------+
+       | | sum = sum + term |         |   STOP    |
+       | +------------------+         +-----------+
+       |        |
+       |        v
+       | +------------------+
+       | | term = term + 2  |
+       | +------------------+
+       |        |
+       +--------+
+```
+
+Dry run (first few steps)
+
+| term | sum after adding |
+|---|---|
+| 1 | 1 |
+| 3 | 4 |
+| 5 | 9 |
+| 7 | 16 |
+| ... | ... |
+| 99 | 2500 |
+
+Check with a formula: there are 50 odd numbers from 1 to 99, and the sum of the first `k` odd numbers is `k²`. So the sum is `50² = 2500`.
+
+Final answer: `1 + 3 + 5 + ... + 99 = 2500`
+
+Points to note
+- Flowchart symbols: oval for Start/Stop, rectangle for a process, diamond for a decision, parallelogram for input/output.
+- Increase the term by 2, not by 1, or even numbers will be added too.
+
+## 20. (৩) (ক) এলগরিদম ও ফ্লোচার্ট কী? তিনটি সংখ্যার মধ্যে বড় সংখ্যাটি নির্ণয়ের এলগরিদম লিখুন। *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+Answer: An algorithm is a finite set of clear, step-by-step instructions that solves a problem, and a flowchart is the picture of an algorithm drawn with standard symbols and arrows. To find the largest of three numbers A, B and C, we compare A with B first, then compare the winner with C.
+
+(Answered in English, as required for IT topics.)
+
+What is an algorithm
+
+An algorithm is a list of steps, written in plain language, that takes some input and gives the required output.
+
+Features of a good algorithm
+- Input: it takes zero or more inputs.
+- Output: it gives at least one output.
+- Definiteness: every step is clear and has only one meaning.
+- Finiteness: it ends after a limited number of steps.
+- Effectiveness: every step is simple enough to be done.
+
+What is a flowchart
+
+A flowchart is a diagram that shows the steps of an algorithm with standard shapes joined by arrows. It shows the flow of control at a glance, so it is easy to understand and check.
+
+| Symbol | Shape | Use |
+|---|---|---|
+| Terminal | Oval | Start or Stop |
+| Input/Output | Parallelogram | Read or Print data |
+| Process | Rectangle | Calculation or assignment |
+| Decision | Diamond | Yes/No (True/False) question |
+| Flow line | Arrow | Direction of flow |
+
+Algorithm: largest of three numbers
+
+```
+Step 1: Start
+Step 2: Read three numbers A, B and C
+Step 3: If A > B, go to Step 4; otherwise go to Step 5
+Step 4: If A > C, set Max = A; otherwise set Max = C
+        Go to Step 6
+Step 5: If B > C, set Max = B; otherwise set Max = C
+Step 6: Print Max
+Step 7: Stop
+```
+
+Flowchart of the same algorithm
+
+```
+                     ( START )
+                         |
+                         v
+                 / Read A, B, C /
+                         |
+                         v
+                    < A > B ? >
+                  Yes |     | No
+           +----------+     +-----------+
+           v                            v
+      < A > C ? >                  < B > C ? >
+    Yes |     | No               Yes |     | No
+        v     v                      v     v
+  [Max = A] [Max = C]          [Max = B] [Max = C]
+        |     |                      |     |
+        +-----+----------+-----------+-----+
+                         |
+                         v
+                   / Print Max /
+                         |
+                         v
+                     ( STOP )
+
+  ( ) oval = terminal    / / = input/output
+  < > diamond = decision [ ] = process
+```
+
+Dry run
+
+| A | B | C | A > B ? | Next test | Max printed |
+|---|---|---|---|---|---|
+| 30 | 10 | 20 | Yes | A > C ? Yes | 30 |
+| 8 | 3 | 15 | Yes | A > C ? No | 15 |
+| 12 | 45 | 7 | No | B > C ? Yes | 45 |
+| 10 | 10 | 5 | No | B > C ? Yes | 10 |
+
+Points to note
+- Only two comparisons are needed on every path, so the algorithm always finishes quickly.
+- Equal numbers also work: when A = B, the "No" branch is taken, and B (the same value) is compared with C.
+- An algorithm is written in words; a flowchart shows the same steps as a picture. Both describe logic, not a program in any language.
+
+## 21. Draw or describe a Flowchart to determine the largest of three distinct numbers (A, B, C). *[Combined Bank Assistant Programmer 17.01.2026]*
+
+Answer: Read A, B and C. First compare A with B. The bigger one is then compared with C, and the bigger of that pair is printed as the largest. Only two comparisons are needed.
+
+Algorithm
+- Step 1: Start.
+- Step 2: Read A, B, C.
+- Step 3: If A > B, go to Step 4; otherwise go to Step 5.
+- Step 4: If A > C, print "A is largest"; otherwise print "C is largest". Go to Step 6.
+- Step 5: If B > C, print "B is largest"; otherwise print "C is largest".
+- Step 6: Stop.
+
+Flowchart
+
+```
+                 +---------+
+                 |  START  |
+                 +---------+
+                      |
+                      v
+              /----------------/
+             /  Read A, B, C  /
+            /----------------/
+                      |
+                      v
+                 .---------.
+          Yes   /           \   No
+       +-------<   A > B ?   >-------+
+       |        \           /        |
+       |         '---------'         |
+       v                             v
+  .---------.                   .---------.
+ /           \  No         No  /           \
+<   A > C ?   >-----+   +-----<   B > C ?   >
+ \           /      |   |      \           /
+  '---------'       |   |       '---------'
+       | Yes        v   v            | Yes
+       v        /-----------/        v
+ /-----------/ / Print C   /   /-----------/
+/ Print A   / /-----------/   / Print B   /
+/-----------/       |         /-----------/
+       |            |              |
+       +------------+--------------+
+                    |
+                    v
+               +---------+
+               |  STOP   |
+               +---------+
+```
+
+Symbols used
+- Oval (rounded box): Start / Stop.
+- Parallelogram: input or output (Read, Print).
+- Diamond: decision (a Yes/No question).
+- Arrows: the flow of control.
+
+Dry run
+
+| A | B | C | A > B? | Next test | Output |
+|---|---|---|---|---|---|
+| 12 | 7 | 9 | Yes | A > C? Yes | A = 12 |
+| 4 | 15 | 8 | No | B > C? Yes | B = 15 |
+| 5 | 3 | 20 | Yes | A > C? No | C = 20 |
+
+Points to note
+- The numbers are distinct, so we never need an "equal" branch. If equal values were allowed, use `>=`.
+- Another method: set `max = A`; if `B > max` then `max = B`; if `C > max` then `max = C`; print `max`. This is easier to extend to more numbers.
+- A common mistake is checking only `A > B` and `A > C` and then printing B, without checking B against C.
+
+## 22. ৪(গ) প্রোগ্রাম তৈরির ধাপসমূহ আলোচনা করুন। ৬ *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+Answer: (Answered in English, as required for IT topics.) A program is made step by step: define the problem, analyse it, design the solution (algorithm and flowchart), write the code, compile and debug it, test it, write the documentation, and then install and maintain it. These steps are called the program development life cycle.
+
+In simple words: we do not start by typing code. First we understand the problem, then plan the solution on paper, and only then write and check the program.
+
+```
+Problem definition -> Problem analysis -> Design (algorithm, flowchart)
+        -> Coding -> Compiling & debugging -> Testing
+        -> Documentation -> Implementation & maintenance
+```
+
+Step-by-step
+
+- Problem definition: say clearly what the program must do. What is the input, what is the output, and what are the limits?
+- Problem analysis: study the problem in detail. Find the data needed, the formulas, the conditions, and the resources (language, hardware) needed.
+- Program design (algorithm and flowchart): write an `algorithm`, a list of finite, clear steps that solve the problem. Draw a `flowchart`, a picture of those steps using standard symbols. `Pseudocode` may also be used.
+- Coding: turn the algorithm into a real program in a programming language such as C, Java or Python. The result is the `source code`.
+- Compiling and debugging: the `compiler` (or interpreter) changes the source code into machine code. It shows `syntax errors`. Finding and removing errors is called `debugging`.
+- Testing: run the program with different test data, including wrong and boundary values. Check that the output is correct. This finds `logical errors` and `run-time errors`.
+- Documentation: write down how the program works and how to use it. Comments, user manual and technical manual are part of this. It helps others understand and change the program later.
+- Implementation and maintenance: install the program for the users. Later fix new bugs, and update it when needs change.
+
+Example
+Problem: find the average of three numbers.
+- Define: input three numbers, output their average.
+- Design: Step 1 read a, b, c; Step 2 avg = (a + b + c) / 3; Step 3 print avg.
+- Code it in C, compile, test with 10, 20, 30 (output 20), then write a short note on how to use it.
+
+Points to note
+- Testing finds errors; debugging finds the cause and removes it.
+- Syntax errors are caught by the compiler; logical errors are found only by testing.
+- Some books list 5 or 6 steps (they join some steps together), but the order is always the same.
+
+## 23. ৪). একটি সংখ্যা Prime Number কিনা, তার ফ্লোচার্ট অংকন কর। *[Gas Transmission Company Limited Sub Assistant Engineer (CSE) 26.11.2021 (ET: BUET)]*
+
+Answer: (Answered in English, as required for IT topics.) A prime number is a whole number greater than 1 that has only two divisors: 1 and itself. To test `N`, we divide it by 2, 3, 4, ... while `i x i <= N`. If any division leaves remainder 0, `N` is not prime.
+
+Flowchart
+```
+              ( Start )
+                  |
+                  v
+           / Input N /
+                  |
+                  v
+             < N < 2 ? > ---- Yes ------------------+
+                  | No                              |
+                  v                                 |
+              [ i = 2 ]                             |
+                  |                                 |
+      +---------->v                                 |
+      |     < i*i <= N ? > -- No ---+               |
+      |           | Yes             |               |
+      |           v                 |               |
+      |    < N mod i = 0 ? > -- Yes |-------------->|
+      |           | No              |               |
+      |           v                 v               v
+      +----- [ i = i + 1 ]   / Print "Prime" /  / Print "Not Prime" /
+                                    |               |
+                                    +-------+-------+
+                                            v
+                                         ( Stop )
+```
+Symbols: `( )` start or stop, `/ /` input or output, `< >` decision, `[ ]` process.
+
+How it works
+- If `N < 2`, it is not prime. (0 and 1 are not prime.)
+- Start with `i = 2`. If `N mod i = 0`, a divisor is found, so print "Not Prime".
+- If not, increase `i` by 1 and check again.
+- When `i x i` becomes greater than `N`, no divisor exists, so print "Prime".
+
+Dry run
+
+| N | i | i x i <= N ? | N mod i | Result |
+|---|---|---|---|---|
+| 13 | 2 | 4 <= 13, yes | 1 | continue |
+| 13 | 3 | 9 <= 13, yes | 1 | continue |
+| 13 | 4 | 16 <= 13, no | - | Prime |
+| 15 | 2 | 4 <= 15, yes | 1 | continue |
+| 15 | 3 | 9 <= 15, yes | 0 | Not Prime |
+
+Points to note
+- We stop at the square root of `N`, because divisors come in pairs. For 36: 2 x 18, 3 x 12, 4 x 9, 6 x 6. One number of each pair is never bigger than 6.
+- Checking up to `N - 1` or `N / 2` also works, but it is slower.
+- 2 is the smallest prime and the only even prime. Here `2 x 2 <= 2` is false at once, so the flowchart correctly prints "Prime".
+
+# String Manipulation & Algorithms (17)
 
 ## 1. Write a function that takes a string as input and changes each alphabetic character to the next character. Non-alphabetic characters should remain unchanged while maintaining case sensitivity. Also mention the time complexity of your solution. *[ICB Securities Trading Company Limited Assistant Programmer 27.06.2026 debug it (ET: N/A)]*
 
@@ -17676,6 +19766,418 @@ Answer:
    - Printing in index order gives the characters sorted alphabetically for free.
    - To make the count case-insensitive, fold the case first with `tolower(str[i])` from `<ctype.h>`.
 
+## 17. 3. (b) Write down a program in C/C++ to reverse a string. (4 marks) *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
+
+Answer: Put one index at the first character and one at the last. Swap the two characters, move both indexes toward the middle, and stop when they meet. This reverses the string in place.
+
+Logic in plain words
+- Find the length with `strlen()`.
+- `i = 0` (left end), `j = length - 1` (right end).
+- While `i < j`: swap `s[i]` and `s[j]`, then `i++` and `j--`.
+
+C program
+```c
+#include <stdio.h>
+#include <string.h>
+
+int main(void) {
+    char s[100], t;
+    int i, j;
+
+    printf("Enter a string: ");
+    scanf("%99s", s);
+
+    i = 0;
+    j = strlen(s) - 1;
+    while (i < j) {
+        t = s[i];          /* swap the two ends */
+        s[i] = s[j];
+        s[j] = t;
+        i++;
+        j--;
+    }
+
+    printf("Reversed: %s\n", s);
+    return 0;
+}
+```
+
+Dry run for "PROGRAM" (length 7)
+
+| i | j | Swap | String after |
+|---|---|---|---|
+| 0 | 6 | P and M | MROGRAP |
+| 1 | 5 | R and A | MAOGRRP |
+| 2 | 4 | O and R | MARGORP |
+| 3 | 3 | stop (i < j false) | MARGORP |
+
+Sample run
+```
+Enter a string: PROGRAM
+Reversed: MARGORP
+```
+
+C++ version (using the library)
+```cpp
+#include <iostream>
+#include <string>
+#include <algorithm>
+using namespace std;
+
+int main() {
+    string s;
+    cin >> s;
+    reverse(s.begin(), s.end());
+    cout << s << endl;
+    return 0;
+}
+```
+
+Points to note
+- Time O(n), extra space O(1): only one `temp` character is used.
+- The last valid index is `length - 1`. `s[length]` is the `'\0'` terminator and must not be swapped.
+- `scanf("%s")` stops at a space. Use `fgets()` to reverse a full sentence (and remove the trailing newline).
+- `strrev()` exists in some compilers (Turbo C, MSVC) but is not standard C.
+
+# Pointers (7)
+
+## 1. অথবা, (ক) Pointer কী? Pointer ব্যবহারের সুবিধাগুলো লিখুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 600 (ET: N/A)]*
+
+Answer: A pointer is a variable that stores the memory address of another variable instead of storing a value directly.
+
+   ```c
+   int x = 10;
+   int *p;          // p is a pointer to an int
+   p = &x;          // p now holds the address of x
+   printf("%d", *p) // prints 10 — the value AT that address
+   ```
+   - `&` is the address-of operator; `*` is the dereference operator that reads the value stored at an address.
+
+   Advantages of using pointers
+   - Direct memory access — memory can be read and written efficiently, which is essential for systems and embedded programming.
+   - Dynamic memory allocation — `malloc()`, `calloc()` and `realloc()` return pointers, so arrays can grow at run time instead of being fixed at compile time.
+   - Returning multiple values from a function — pass several pointers and the function writes results into all of them.
+   - Efficient parameter passing — for a large structure, passing an 8-byte address is far cheaper than copying the whole object.
+   - Building dynamic data structures — linked lists, trees, graphs, stacks and queues all depend on pointers to link nodes.
+   - Array and string handling — an array name is itself a pointer to its first element, so pointer arithmetic walks through arrays quickly.
+   - Function pointers — allow callbacks and jump tables, which makes flexible, table-driven code possible.
+
+   - Risks to note: dereferencing a NULL or uninitialised pointer crashes the program, and forgetting to `free()` allocated memory causes a memory leak.
+
+   পয়েন্টার আসলে কী
+   ![A pointer variable holding the memory address of another variable, with an arrow from the pointer to the location it points at](images/c-pointer-gfg.png)
+
+   *পয়েন্টার এমন একটি চলক যা অন্য চলকের **ঠিকানা** ধরে রাখে। `&` দিয়ে ঠিকানা নেওয়া হয় এবং `*` দিয়ে সেই ঠিকানার **মান** পড়া হয়। সুবিধা — ফাংশনে বড় ডেটা অনুলিপি না করে পাঠানো যায়, ডায়নামিক মেমরি ব্যবহার করা যায়, অ্যারে ও স্ট্রিং দক্ষভাবে ব্যবহার করা যায়, এবং ফাংশন থেকে একাধিক মান ফেরত দেওয়া যায়। (Diagram: GeeksforGeeks, "C Pointers".)*
+
+## 2. (গ) পয়েন্টার কী? Malloc( ) এবং Calloc( ) এর মধ্যে পার্থক্য লিখুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 619 (ET: N/A)]*
+
+Answer: A pointer is a variable that holds the memory address of another variable. It is declared with `*` and is used with `&` to take an address and `*` to read the value at that address.
+
+   malloc() vs calloc()
+
+   | Point | malloc() | calloc() |
+   |---|---|---|
+   | Full form | memory allocation | contiguous allocation |
+   | Number of arguments | 1 — total bytes | 2 — number of blocks and size of each |
+   | Syntax | `p = (int*)malloc(n * sizeof(int));` | `p = (int*)calloc(n, sizeof(int));` |
+   | Initialisation | Memory is left uninitialised (garbage) | Every byte is set to 0 |
+   | Speed | Faster, no zero-filling step | Slower, because it clears the memory |
+   | Returns | `void *` to the block, or `NULL` on failure | Same |
+   | Use when | The data will be overwritten immediately | A clean, zeroed block is needed |
+
+   Example
+   ```c
+   int *a = (int *) malloc(5 * sizeof(int));   // 5 ints, values are garbage
+   int *b = (int *) calloc(5, sizeof(int));    // 5 ints, all set to 0
+
+   if (a == NULL || b == NULL) { printf("Allocation failed\n"); return 1; }
+
+   free(a);
+   free(b);
+   ```
+
+   Related functions
+   - `realloc(ptr, newSize)` — resizes an already allocated block, keeping the existing contents.
+   - `free(ptr)` — releases the memory back to the system. Every successful `malloc` or `calloc` must be matched by exactly one `free`, otherwise memory leaks.
+
+   ঠিকানা ধরে রাখা
+   ![A pointer holding the address of another variable, shown with an arrow pointing to that variable's memory cell](images/c-pointer-gfg.png)
+
+   *`malloc(n)` এক টুকরো **অপ্রাথমিকীকৃত** মেমরি দেয়; `calloc(count, size)` দুটি আর্গুমেন্ট নেয় এবং পুরো ব্লক **শূন্য দিয়ে ভরে** দেয়। দুটোই ব্যর্থ হলে `NULL` ফেরত দেয়, তাই ব্যবহারের আগে পরীক্ষা করা জরুরি। (Diagram: GeeksforGeeks, "C Pointers".)*
+
+## 3. Describe Dynamic memory allocation in programming in C? *[SPCB Sub-Assistant Programmer 2022 CMPCT 738 (ET: N/A)]*
+
+Answer: Dynamic memory allocation means reserving memory while the program is RUNNING, rather than fixing the amount at compile time. The memory comes from the heap and is accessed through pointers.
+
+   Why it is needed
+   - A static array such as `int a[100];` fixes the size before the program starts. If only 5 elements are used, 95 slots are wasted; if 200 are needed, the program fails.
+   - Dynamic allocation asks for exactly as much memory as the input requires, and releases it when it is no longer needed.
+
+   The four functions, all declared in `<stdlib.h>`
+
+   | Function | Purpose | Example |
+   |---|---|---|
+   | `malloc(size)` | Allocates `size` bytes, uninitialised | `p = (int*)malloc(n*sizeof(int));` |
+   | `calloc(n, size)` | Allocates `n × size` bytes, all set to 0 | `p = (int*)calloc(n, sizeof(int));` |
+   | `realloc(p, size)` | Resizes an existing block, keeping its contents | `p = (int*)realloc(p, 2*n*sizeof(int));` |
+   | `free(p)` | Releases the block back to the heap | `free(p);` |
+
+   Complete example
+   ```c
+   #include <stdio.h>
+   #include <stdlib.h>
+
+   int main(void) {
+       int n, i, *arr;
+
+       printf("How many elements? ");
+       scanf("%d", &n);
+
+       arr = (int *) malloc(n * sizeof(int));    // exactly n integers
+       if (arr == NULL) {                        // always check
+           printf("Memory allocation failed\n");
+           return 1;
+       }
+
+       for (i = 0; i < n; i++) scanf("%d", &arr[i]);
+       for (i = 0; i < n; i++) printf("%d ", arr[i]);
+
+       free(arr);                                // release the memory
+       arr = NULL;                               // avoid a dangling pointer
+       return 0;
+   }
+   ```
+
+   Common mistakes
+   - Not checking for `NULL` — allocation can fail when memory is exhausted.
+   - Memory leak — allocating without ever calling `free()`.
+   - Dangling pointer — using a pointer after `free()`. Setting it to `NULL` afterwards prevents this.
+   - Double free — calling `free()` twice on the same pointer, which corrupts the heap.
+
+   - Static vs dynamic: static memory lives on the stack, is freed automatically and has a fixed size; dynamic memory lives on the heap, must be freed manually and can be sized at run time.
+
+   Dynamic memory needs a pointer
+   ![A pointer variable holding the address of a memory location it refers to](images/c-pointer-gfg.png)
+
+   *Memory taken with `malloc`, `calloc` or `realloc` lives on the **heap** and has no name — the only way to reach it is through a pointer. It also has no automatic end of life, so every allocation must be matched by a `free()`, or the program leaks. `malloc` leaves the block uninitialised; `calloc` takes a count and a size and zeroes it. (Diagram: GeeksforGeeks, "C Pointers".)*
+
+## 4. (a) What is the difference between array and pointer? *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CMPCT 891-892 (ET: N/A)]*
+
+Answer:
+
+   | Point | Array | Pointer |
+   |---|---|---|
+   | What it is | A block of contiguous memory holding several elements | A variable holding one memory address |
+   | Memory allocated | At compile time (static), size fixed | Can point to static or dynamically allocated memory |
+   | Reassignment | Not possible — `a = b;` is illegal | Possible — `p = q;` is fine |
+   | `sizeof` | Gives the total size of the whole array | Gives the size of the pointer itself (8 bytes on 64-bit) |
+   | Address arithmetic | The name is a constant address, cannot be incremented | Can be incremented and decremented freely |
+   | Initialisation | `int a[3] = {1,2,3};` | `int *p = &x;` or `p = malloc(...)` |
+   | Deallocation | Automatic when it goes out of scope | Must be freed manually if dynamically allocated |
+
+   Example showing the sizeof difference
+   ```c
+   int a[10];
+   int *p = a;
+
+   printf("%zu\n", sizeof(a));    // 40 — ten ints
+   printf("%zu\n", sizeof(p));    // 8  — just the pointer
+   ```
+
+   How they are related
+   - An array name decays into a pointer to its first element in most expressions, so `a[i]` and `*(a + i)` mean exactly the same thing.
+   - That is why an array passed to a function arrives as a pointer, and why `sizeof` inside the function no longer gives the array size — the length must be passed separately.
+
+   - Key distinction to remember: an array name is a constant address that cannot be changed, while a pointer is a variable that can be pointed anywhere.
+
+   Array against pointer
+   ![A pointer variable storing the address of another variable and referring to it with an arrow](images/c-pointer-gfg.png)
+
+   *A pointer is a **variable** that holds an address and can be reassigned. (Diagram: GeeksforGeeks, "C Pointers".)*
+
+   ![An array laid out as a contiguous block of memory cells, each element reachable from the base address by its index](images/c-array-access-gfg.webp)
+
+   *An array name is a **constant** address — you cannot assign to it, `sizeof` gives the whole block rather than one address, and the memory is allocated at declaration rather than at run time. They behave alike in expressions, which is what makes the difference easy to miss. (Diagram: GeeksforGeeks, "Arrays in C".)*
+
+## 5. Find the output. *[Combined Bank Assistant Programmer 22.05.2026]*
+```c
+#include
+int main() {
+int ledger[5] = {10, 20, 30, 40, 50};
+int *ptr1 = (int *)(&ledger + 1);
+int *ptr2 = (int *)(ledger + 1);
+printf("%d, %d", *(ptr1 - 1), *(ptr2 + 2));
+return 0;
+}
+```
+
+Answer: The output is `50, 40`.
+
+What the program does
+- `ledger` is an array of 5 `int`s. Its elements sit next to each other in memory: `ledger[0]=10`, `ledger[1]=20`, `ledger[2]=30`, `ledger[3]=40`, `ledger[4]=50`.
+- The key idea is the difference between `ledger + 1` and `&ledger + 1`. Both add 1, but they add 1 of DIFFERENT sizes.
+
+| Expression | Type | What "+ 1" jumps over | Where it points |
+|---|---|---|---|
+| `ledger` | `int *` (array decays to pointer to first element) | one `int` (4 bytes) | `ledger[0]` |
+| `ledger + 1` | `int *` | one `int` | `ledger[1]` |
+| `&ledger` | `int (*)[5]` (pointer to the whole array) | the whole array (5 ints = 20 bytes) | start of the array |
+| `&ledger + 1` | `int (*)[5]` | the whole array | just past `ledger[4]` |
+
+Step-by-step trace
+```
+Memory:   [10] [20] [30] [40] [50] |
+index:      0    1    2    3    4  | (one past the end)
+                 ^              ^    ^
+               ptr2      ptr1 - 1   ptr1
+
+ptr1 = (int *)(&ledger + 1)   -> one past the last element
+ptr1 - 1                      -> now an int *, so it steps back ONE int -> ledger[4]
+*(ptr1 - 1)                   -> 50
+
+ptr2 = (int *)(ledger + 1)    -> ledger[1]
+ptr2 + 2                      -> ledger[1 + 2] = ledger[3]
+*(ptr2 + 2)                   -> 40
+```
+- `printf("%d, %d", ...)` prints the two values with a comma and a space between them, so the screen shows `50, 40`.
+
+Why the cast `(int *)` matters
+- `&ledger + 1` has the type "pointer to an array of 5 ints". The cast turns it into a plain `int *`.
+- After the cast, `ptr1 - 1` moves back by only one `int` (4 bytes), not by a whole array. That is why it lands on the last element, `50`.
+- Pointing one place past the end of an array is allowed in C. Reading `*ptr1` itself would be wrong, but the program only reads `*(ptr1 - 1)`, which is a real element.
+
+Points to note
+- The printed line `#include` has no header name. It is a misprint in the question: the program needs `#include <stdio.h>` for `printf`. With that header the program compiles and prints `50, 40` (checked with a C compiler).
+- `arr + 1` moves by one element; `&arr + 1` moves by the size of the WHOLE array.
+- `*(p + i)` is the same as `p[i]`, so `*(ptr2 + 2)` is `ptr2[2]`, which is `ledger[3]`.
+- A common exam trick: `*((int *)(&arr + 1) - 1)` style code always reaches the LAST element of the array.
+
+## 6. 1(a) In the case of C programming, how does pointer arithmetic behave? Illustrate with an example. *[47th BCS Computer Science (971) (ET: BPSC)]*
+
+Answer: Pointer arithmetic means adding to, subtracting from, or comparing pointers. In C it works in units of the data type, not in single bytes. So `p + 1` points to the next element, and the address grows by `sizeof(type)` bytes.
+
+Rule
+```
+new address = old address + n x sizeof(type)      for  p + n
+```
+
+| Pointer type | Usual size | `p + 1` moves by |
+|---|---|---|
+| `char *` | 1 byte | 1 byte |
+| `int *` | 4 bytes | 4 bytes |
+| `double *` | 8 bytes | 8 bytes |
+
+Operations that are allowed
+
+| Operation | Meaning |
+|---|---|
+| `p++`, `p--` | Go to the next or the previous element |
+| `p + n`, `p - n` | Go n elements forward or backward |
+| `q - p` | Number of elements between two pointers of the same array |
+| `p < q`, `p == q` | Compare positions in the same array |
+
+Not allowed: adding two pointers (`p + q`), and multiplying or dividing a pointer.
+
+Example
+```c
+#include <stdio.h>
+
+int main(void) {
+    int a[5] = {10, 20, 30, 40, 50};
+    int *p = a;          /* points to a[0] */
+    int *q = &a[4];      /* points to a[4] */
+
+    printf("%d\n", *p);            /* 10 */
+    p++;
+    printf("%d\n", *p);            /* 20 */
+    p = p + 2;
+    printf("%d\n", *p);            /* 40 */
+    p--;
+    printf("%d\n", *p);            /* 30 */
+    printf("%d\n", *(p + 1));      /* 40, p itself does not move */
+    printf("%d\n", (int)(q - p));  /* 2 elements */
+    return 0;
+}
+```
+
+What happens in memory (suppose the array starts at address 1000 and `int` is 4 bytes)
+```
+Index     :   0      1      2      3      4
+Value     :  10     20     30     40     50
+Address   : 1000   1004   1008   1012   1016
+```
+
+| Statement | `p` points to | Address in `p` | `*p` |
+|---|---|---|---|
+| `p = a` | `a[0]` | 1000 | 10 |
+| `p++` | `a[1]` | 1000 + 1×4 = 1004 | 20 |
+| `p = p + 2` | `a[3]` | 1004 + 2×4 = 1012 | 40 |
+| `p--` | `a[2]` | 1012 − 1×4 = 1008 | 30 |
+
+`q - p = (1016 - 1008) / 4 = 2`. The answer is in elements, not in bytes.
+
+Points to note
+- `a[i]` and `*(a + i)` mean the same thing. This is why pointer arithmetic is so useful with arrays.
+- A pointer may stay inside the array or one place after the last element. Going further is undefined behaviour, and the "one after the last" place must not be read.
+- `*p++` reads the value and then moves the pointer. `(*p)++` increases the value itself.
+- Arithmetic on a `void *` pointer is not allowed in standard C, because its element size is not known.
+
+## 7. 4. (a) Why are pointers dangerous in some programming instances? (4 marks) *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
+
+Answer: Pointers are dangerous because they give a program direct access to memory, and C/C++ does not check whether the address is valid. A wrong pointer can crash the program, silently change other data, waste memory, or open a security hole.
+
+Dangerous situations
+
+(a) Uninitialized (wild) pointer
+```c
+int *p;        /* p holds a garbage address */
+*p = 10;       /* writes to an unknown place */
+```
+
+(b) NULL pointer dereference
+```c
+int *p = NULL;
+printf("%d", *p);   /* the program usually crashes (segmentation fault) */
+```
+
+(c) Dangling pointer: the memory is freed but the pointer still points there
+```c
+int *p = malloc(sizeof(int));
+free(p);
+*p = 5;        /* use after free: may damage other data */
+```
+
+(d) Out-of-bounds access: no array limit is checked
+```c
+int a[3] = {1, 2, 3};
+int *p = a;
+p[5] = 100;    /* outside the array: buffer overflow */
+```
+
+(e) Memory leak: the address is lost before `free()`
+```c
+int *p = malloc(100);
+p = NULL;      /* 100 bytes can never be freed now */
+```
+
+(f) Double free: calling `free(p)` twice can damage the heap.
+
+Why these mistakes are serious
+- The compiler often gives no error. The program may work today and fail tomorrow, so the bug is hard to find.
+- One wrong write can change another variable, so the error appears in a different place.
+- Attackers use buffer overflow and use-after-free bugs to run their own code.
+
+How to stay safe
+- Give every pointer a value at the start: a valid address or `NULL`.
+- Check for `NULL` after `malloc()` and before use.
+- After `free(p)`, write `p = NULL;`.
+- Stay inside the array limit.
+- In C++ use smart pointers such as `unique_ptr`. Java and Python do not give the programmer raw pointers, so most of these errors do not happen there.
+
+Points to note
+- Using a wild, dangling or out-of-range pointer is "undefined behaviour" in C: any result is possible.
+- Pointers are still needed for dynamic memory, linked lists and passing large data. The danger is in careless use.
+
 # Formula-Based Series (Practice) (5)
 
 ## 1. Sum of Cubes — find the sum of the series $1^3 + 2^3 + 3^3 + \dots\dots\dots\dots + n^3$ using its closed-form formula. *[Huo Academy Coding Practice Set habib collection 25 (ET: N/A)]*
@@ -17846,7 +20348,7 @@ Answer:
    - Only two variables are kept instead of a whole array, so the program uses O(n) time and O(1) space.
    - Never compute this with a naive recursive `fib()` inside a loop — that is exponential, O(2ⁿ), because the same subproblems are recomputed over and over.
 
-# File Handling (4)
+# File Handling (5)
 
 ## 1. Name Top C 5 File Management Function Name. *[BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
 
@@ -18028,165 +20530,147 @@ Answer: Two things could be meant — renaming the extension only, or actually c
    - `Image.save()` from the Pillow library actually re-encodes the pixels into PNG format, which is what "convert" really means.
    - Pillow is installed with `pip install Pillow`.
 
-# Pointers (4)
+## 5. Question: 1 *[ICB Securities Trading Company Limited Assistant Programmer (Ap. Test) 11.07.2026 (ET: DU CSE)]*
 
-## 1. অথবা, (ক) Pointer কী? Pointer ব্যবহারের সুবিধাগুলো লিখুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 600 (ET: N/A)]*
+A file student.txt contains records in the format: StudentID Name Marks1 Marks2 Marks3 Marks4
+Write a program that:
+(a)(3 Marks) Calculates total and average marks.
+(b) (3 Marks) Assigns grades (A+, A, B,C,F). Where,
 
-Answer: A pointer is a variable that stores the memory address of another variable instead of storing a value directly.
+| Marks | ≥80 | ≥70 | ≥60 | ≥50 | <50 |
+|---|---|---|---|---|---|
+| Grade | A+ | A | B | C | F |
 
-   ```c
-   int x = 10;
-   int *p;          // p is a pointer to an int
-   p = &x;          // p now holds the address of x
-   printf("%d", *p) // prints 10 — the value AT that address
-   ```
-   - `&` is the address-of operator; `*` is the dereference operator that reads the value stored at an address.
+(c) (3 Marks) Displays the top scored three students.
+(d) (3 Marks) Displays the subject having the highest average mark.
 
-   Advantages of using pointers
-   - Direct memory access — memory can be read and written efficiently, which is essential for systems and embedded programming.
-   - Dynamic memory allocation — `malloc()`, `calloc()` and `realloc()` return pointers, so arrays can grow at run time instead of being fixed at compile time.
-   - Returning multiple values from a function — pass several pointers and the function writes results into all of them.
-   - Efficient parameter passing — for a large structure, passing an 8-byte address is far cheaper than copying the whole object.
-   - Building dynamic data structures — linked lists, trees, graphs, stacks and queues all depend on pointers to link nodes.
-   - Array and string handling — an array name is itself a pointer to its first element, so pointer arithmetic walks through arrays quickly.
-   - Function pointers — allow callbacks and jump tables, which makes flexible, table-driven code possible.
+Answer: The program reads each line of `student.txt` into a structure, adds the four marks, and finds the average and the grade. Then it sorts the students by total marks to show the top three, and compares the average of each subject to find the highest one. The grade is given on the average marks.
 
-   - Risks to note: dereferencing a NULL or uninitialised pointer crashes the program, and forgetting to `free()` allocated memory causes a memory leak.
+Logic
+- Open the file with `fopen()` and stop if it returns `NULL`.
+- Read six values per student with `fscanf()` until no full record is left.
+- Total = sum of the 4 marks. Average = total / 4.
+- While reading, also add each mark to the total of its subject.
+- Sort by total from high to low and print the first three.
+- Subject average = subject total / number of students. Print the subject with the largest value.
 
-   পয়েন্টার আসলে কী
-   ![A pointer variable holding the memory address of another variable, with an arrow from the pointer to the location it points at](images/c-pointer-gfg.png)
+Program in C
+```c
+#include <stdio.h>
 
-   *পয়েন্টার এমন একটি চলক যা অন্য চলকের **ঠিকানা** ধরে রাখে। `&` দিয়ে ঠিকানা নেওয়া হয় এবং `*` দিয়ে সেই ঠিকানার **মান** পড়া হয়। সুবিধা — ফাংশনে বড় ডেটা অনুলিপি না করে পাঠানো যায়, ডায়নামিক মেমরি ব্যবহার করা যায়, অ্যারে ও স্ট্রিং দক্ষভাবে ব্যবহার করা যায়, এবং ফাংশন থেকে একাধিক মান ফেরত দেওয়া যায়। (Diagram: GeeksforGeeks, "C Pointers".)*
+#define MAX 100
+#define SUB 4
 
-## 2. (গ) পয়েন্টার কী? Malloc( ) এবং Calloc( ) এর মধ্যে পার্থক্য লিখুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 619 (ET: N/A)]*
+struct Student {
+    int id;
+    char name[50];
+    float mark[SUB];
+    float total, avg;
+};
 
-Answer: A pointer is a variable that holds the memory address of another variable. It is declared with `*` and is used with `&` to take an address and `*` to read the value at that address.
+const char *grade(float avg) {
+    if (avg >= 80) return "A+";
+    if (avg >= 70) return "A";
+    if (avg >= 60) return "B";
+    if (avg >= 50) return "C";
+    return "F";
+}
 
-   malloc() vs calloc()
+int main(void) {
+    struct Student s[MAX], temp;
+    float subTotal[SUB] = {0};
+    int n = 0, i, j, best = 0;
 
-   | Point | malloc() | calloc() |
-   |---|---|---|
-   | Full form | memory allocation | contiguous allocation |
-   | Number of arguments | 1 — total bytes | 2 — number of blocks and size of each |
-   | Syntax | `p = (int*)malloc(n * sizeof(int));` | `p = (int*)calloc(n, sizeof(int));` |
-   | Initialisation | Memory is left uninitialised (garbage) | Every byte is set to 0 |
-   | Speed | Faster, no zero-filling step | Slower, because it clears the memory |
-   | Returns | `void *` to the block, or `NULL` on failure | Same |
-   | Use when | The data will be overwritten immediately | A clean, zeroed block is needed |
+    FILE *fp = fopen("student.txt", "r");
+    if (fp == NULL) {
+        printf("Cannot open student.txt\n");
+        return 1;
+    }
 
-   Example
-   ```c
-   int *a = (int *) malloc(5 * sizeof(int));   // 5 ints, values are garbage
-   int *b = (int *) calloc(5, sizeof(int));    // 5 ints, all set to 0
+    /* read one record at a time: 6 values = one full record */
+    while (n < MAX &&
+           fscanf(fp, "%d %49s %f %f %f %f", &s[n].id, s[n].name,
+                  &s[n].mark[0], &s[n].mark[1],
+                  &s[n].mark[2], &s[n].mark[3]) == 6) {
+        s[n].total = 0;
+        for (j = 0; j < SUB; j++) {
+            s[n].total += s[n].mark[j];
+            subTotal[j] += s[n].mark[j];
+        }
+        s[n].avg = s[n].total / SUB;                      /* (a) */
+        n++;
+    }
+    fclose(fp);
+    if (n == 0) {
+        printf("No record found\n");
+        return 1;
+    }
 
-   if (a == NULL || b == NULL) { printf("Allocation failed\n"); return 1; }
+    printf("%-5s %-8s %7s %8s %s\n", "ID", "Name", "Total", "Average", "Grade");
+    for (i = 0; i < n; i++)                               /* (a) and (b) */
+        printf("%-5d %-8s %7.2f %8.2f %s\n", s[i].id, s[i].name,
+               s[i].total, s[i].avg, grade(s[i].avg));
 
-   free(a);
-   free(b);
-   ```
+    for (i = 0; i < n - 1; i++)                           /* sort by total, high to low */
+        for (j = 0; j < n - 1 - i; j++)
+            if (s[j].total < s[j + 1].total) {
+                temp = s[j];
+                s[j] = s[j + 1];
+                s[j + 1] = temp;
+            }
 
-   Related functions
-   - `realloc(ptr, newSize)` — resizes an already allocated block, keeping the existing contents.
-   - `free(ptr)` — releases the memory back to the system. Every successful `malloc` or `calloc` must be matched by exactly one `free`, otherwise memory leaks.
+    printf("\nTop three students\n");                     /* (c) */
+    for (i = 0; i < 3 && i < n; i++)
+        printf("%d. %s (%.2f)\n", i + 1, s[i].name, s[i].total);
 
-   ঠিকানা ধরে রাখা
-   ![A pointer holding the address of another variable, shown with an arrow pointing to that variable's memory cell](images/c-pointer-gfg.png)
+    for (j = 1; j < SUB; j++)                             /* (d) */
+        if (subTotal[j] > subTotal[best])
+            best = j;
+    printf("\nHighest average: Subject %d (%.2f)\n", best + 1, subTotal[best] / n);
+    return 0;
+}
+```
 
-   *`malloc(n)` এক টুকরো **অপ্রাথমিকীকৃত** মেমরি দেয়; `calloc(count, size)` দুটি আর্গুমেন্ট নেয় এবং পুরো ব্লক **শূন্য দিয়ে ভরে** দেয়। দুটোই ব্যর্থ হলে `NULL` ফেরত দেয়, তাই ব্যবহারের আগে পরীক্ষা করা জরুরি। (Diagram: GeeksforGeeks, "C Pointers".)*
+Sample `student.txt`
+```
+101 Rahim 85 90 78 88
+102 Karim 65 70 60 72
+103 Sumi 92 81 95 89
+104 Nila 45 50 40 48
+105 Tuhin 75 68 80 74
+```
 
-## 3. Describe Dynamic memory allocation in programming in C? *[SPCB Sub-Assistant Programmer 2022 CMPCT 738 (ET: N/A)]*
+Output
+```
+ID    Name       Total  Average Grade
+101   Rahim     341.00    85.25 A+
+102   Karim     267.00    66.75 B
+103   Sumi      357.00    89.25 A+
+104   Nila      183.00    45.75 F
+105   Tuhin     297.00    74.25 A
 
-Answer: Dynamic memory allocation means reserving memory while the program is RUNNING, rather than fixing the amount at compile time. The memory comes from the heap and is accessed through pointers.
+Top three students
+1. Sumi (357.00)
+2. Rahim (341.00)
+3. Tuhin (297.00)
 
-   Why it is needed
-   - A static array such as `int a[100];` fixes the size before the program starts. If only 5 elements are used, 95 slots are wasted; if 200 are needed, the program fails.
-   - Dynamic allocation asks for exactly as much memory as the input requires, and releases it when it is no longer needed.
+Highest average: Subject 4 (74.20)
+```
 
-   The four functions, all declared in `<stdlib.h>`
+Subject averages (check)
 
-   | Function | Purpose | Example |
-   |---|---|---|
-   | `malloc(size)` | Allocates `size` bytes, uninitialised | `p = (int*)malloc(n*sizeof(int));` |
-   | `calloc(n, size)` | Allocates `n × size` bytes, all set to 0 | `p = (int*)calloc(n, sizeof(int));` |
-   | `realloc(p, size)` | Resizes an existing block, keeping its contents | `p = (int*)realloc(p, 2*n*sizeof(int));` |
-   | `free(p)` | Releases the block back to the heap | `free(p);` |
+| Subject | Sum of marks | Average |
+|---|---|---|
+| 1 | 85 + 65 + 92 + 45 + 75 = 362 | 72.40 |
+| 2 | 90 + 70 + 81 + 50 + 68 = 359 | 71.80 |
+| 3 | 78 + 60 + 95 + 40 + 80 = 353 | 70.60 |
+| 4 | 88 + 72 + 89 + 48 + 74 = 371 | 74.20 |
 
-   Complete example
-   ```c
-   #include <stdio.h>
-   #include <stdlib.h>
-
-   int main(void) {
-       int n, i, *arr;
-
-       printf("How many elements? ");
-       scanf("%d", &n);
-
-       arr = (int *) malloc(n * sizeof(int));    // exactly n integers
-       if (arr == NULL) {                        // always check
-           printf("Memory allocation failed\n");
-           return 1;
-       }
-
-       for (i = 0; i < n; i++) scanf("%d", &arr[i]);
-       for (i = 0; i < n; i++) printf("%d ", arr[i]);
-
-       free(arr);                                // release the memory
-       arr = NULL;                               // avoid a dangling pointer
-       return 0;
-   }
-   ```
-
-   Common mistakes
-   - Not checking for `NULL` — allocation can fail when memory is exhausted.
-   - Memory leak — allocating without ever calling `free()`.
-   - Dangling pointer — using a pointer after `free()`. Setting it to `NULL` afterwards prevents this.
-   - Double free — calling `free()` twice on the same pointer, which corrupts the heap.
-
-   - Static vs dynamic: static memory lives on the stack, is freed automatically and has a fixed size; dynamic memory lives on the heap, must be freed manually and can be sized at run time.
-
-   Dynamic memory needs a pointer
-   ![A pointer variable holding the address of a memory location it refers to](images/c-pointer-gfg.png)
-
-   *Memory taken with `malloc`, `calloc` or `realloc` lives on the **heap** and has no name — the only way to reach it is through a pointer. It also has no automatic end of life, so every allocation must be matched by a `free()`, or the program leaks. `malloc` leaves the block uninitialised; `calloc` takes a count and a size and zeroes it. (Diagram: GeeksforGeeks, "C Pointers".)*
-
-## 4. (a) What is the difference between array and pointer? *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CMPCT 891-892 (ET: N/A)]*
-
-Answer:
-
-   | Point | Array | Pointer |
-   |---|---|---|
-   | What it is | A block of contiguous memory holding several elements | A variable holding one memory address |
-   | Memory allocated | At compile time (static), size fixed | Can point to static or dynamically allocated memory |
-   | Reassignment | Not possible — `a = b;` is illegal | Possible — `p = q;` is fine |
-   | `sizeof` | Gives the total size of the whole array | Gives the size of the pointer itself (8 bytes on 64-bit) |
-   | Address arithmetic | The name is a constant address, cannot be incremented | Can be incremented and decremented freely |
-   | Initialisation | `int a[3] = {1,2,3};` | `int *p = &x;` or `p = malloc(...)` |
-   | Deallocation | Automatic when it goes out of scope | Must be freed manually if dynamically allocated |
-
-   Example showing the sizeof difference
-   ```c
-   int a[10];
-   int *p = a;
-
-   printf("%zu\n", sizeof(a));    // 40 — ten ints
-   printf("%zu\n", sizeof(p));    // 8  — just the pointer
-   ```
-
-   How they are related
-   - An array name decays into a pointer to its first element in most expressions, so `a[i]` and `*(a + i)` mean exactly the same thing.
-   - That is why an array passed to a function arrives as a pointer, and why `sizeof` inside the function no longer gives the array size — the length must be passed separately.
-
-   - Key distinction to remember: an array name is a constant address that cannot be changed, while a pointer is a variable that can be pointed anywhere.
-
-   Array against pointer
-   ![A pointer variable storing the address of another variable and referring to it with an arrow](images/c-pointer-gfg.png)
-
-   *A pointer is a **variable** that holds an address and can be reassigned. (Diagram: GeeksforGeeks, "C Pointers".)*
-
-   ![An array laid out as a contiguous block of memory cells, each element reachable from the base address by its index](images/c-array-access-gfg.webp)
-
-   *An array name is a **constant** address — you cannot assign to it, `sizeof` gives the whole block rather than one address, and the memory is allocated at declaration rather than at run time. They behave alike in expressions, which is what makes the difference easy to miss. (Diagram: GeeksforGeeks, "Arrays in C".)*
+Points to note
+- `fscanf()` returns the number of values it has read. Checking `== 6` is safer than `while (!feof(fp))`, which can process the last record twice.
+- `%49s` stops a long name from overflowing the array of 50 characters. `%s` stops at a space, so the name must be one word.
+- The grade conditions are checked from high to low, so each `if` needs only the lower limit.
+- Time: reading takes `O(n)` and bubble sort takes `O(n^2)`. For the top three only, one pass that keeps the three best values is enough.
 
 # Command Line Arguments & Basic Programs (1)
 

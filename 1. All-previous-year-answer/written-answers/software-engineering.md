@@ -1,1964 +1,31 @@
 <!-- TOC START -->
-**Table of Contents** — 15 subtopics · 159 questions
+**Table of Contents** — 15 subtopics · 185 questions
 
-- [SDLC Phases & Models (48)](#sdlc-phases--models-48)
-- [Software Testing & Evaluation (42)](#software-testing--evaluation-42)
+- [Software Testing & Evaluation (55)](#software-testing--evaluation-55)
+- [SDLC Phases & Models (54)](#sdlc-phases--models-54)
 - [UML Diagrams (Class, Use Case, Sequence) (14)](#uml-diagrams-class-use-case-sequence-14)
-- [Software Architecture & Design Patterns (MVC) (13)](#software-architecture--design-patterns-mvc-13)
-- [Software Requirements Engineering (10)](#software-requirements-engineering-10)
-- [Software Project Management & Organization (10)](#software-project-management--organization-10)
+- [Software Architecture & Design Patterns (MVC) (14)](#software-architecture--design-patterns-mvc-14)
+- [Software Project Management & Organization (12)](#software-project-management--organization-12)
   - [Project Management & Team Leadership (7)](#project-management--team-leadership-7)
-  - [Version Control & Software Maintenance (3)](#version-control--software-maintenance-3)
+  - [Version Control & Software Maintenance (5)](#version-control--software-maintenance-5)
+- [Software Requirements Engineering (11)](#software-requirements-engineering-11)
 - [Software Design Principles (Coupling & Cohesion) (5)](#software-design-principles-coupling--cohesion-5)
   - [Software Design Principles (4)](#software-design-principles-4)
   - [UI Design Mistakes (1)](#ui-design-mistakes-1)
+- [IT Governance, Audit & Risk Management (5)](#it-governance-audit--risk-management-5)
 - [Software Cost Estimation & Build vs Buy Decisions (4)](#software-cost-estimation--build-vs-buy-decisions-4)
-- [IT Governance, Audit & Risk Management (4)](#it-governance-audit--risk-management-4)
-- [Data Flow Diagrams (DFD) (2)](#data-flow-diagrams-dfd-2)
+- [Data Flow Diagrams (DFD) (3)](#data-flow-diagrams-dfd-3)
 - [Code Smells & Refactoring (2)](#code-smells--refactoring-2)
 - [Open Source Software & Licensing (2)](#open-source-software--licensing-2)
+- [UI/UX Design (2)](#uiux-design-2)
 - [CI/CD & DevOps Methodologies (1)](#cicd--devops-methodologies-1)
-- [UI/UX Design (1)](#uiux-design-1)
 - [Software Design, Architecture & Patterns (1)](#software-design-architecture--patterns-1)
 
 <!-- TOC END -->
 
 ---
 
-# SDLC Phases & Models (48)
-
-## 1. What is SDLC, Steps of SDLC, in which Step user acceptance assured? *[BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
-
-Answer: What SDLC is
-   - `SDLC` stands for `Software Development Life Cycle`. It is the structured process a software product passes through from the first idea to final retirement, divided into ordered phases so that cost, time and quality stay under control.
-
-   Steps of SDLC
-   ![The six phases of the software development life cycle drawn as a chain: planning, requirement analysis, design, implementation, testing and deployment](images/sdlc-phases.webp)
-
-   *Every phase produces a document that the next phase depends on — the SRS from analysis, the design document from design, the code from implementation. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
-   ```
-      1. PLANNING AND FEASIBILITY
-           Fix the scope, budget, schedule and team. Check technical,
-           economic, operational and legal feasibility.
-           Output : project plan , feasibility report.
-
-      2. REQUIREMENT ANALYSIS
-           Gather what users need, through interviews, questionnaires
-           and observation. Separate FUNCTIONAL from NON-FUNCTIONAL
-           requirements.
-           Output : SRS - Software Requirements Specification.
-
-      3. DESIGN
-           Decide HOW it will be built. High-level design fixes the
-           architecture, modules and database ; low-level design fixes
-           algorithms, interfaces and screens.
-           Output : design document , ER diagram , DFD , UML.
-
-      4. IMPLEMENTATION / CODING
-           Write the code module by module, following the design and
-           the coding standards.
-           Output : source code , unit-tested modules.
-
-      5. TESTING
-           Unit -> integration -> system -> ACCEPTANCE testing.
-           Output : test reports , a stable build.
-
-      6. DEPLOYMENT
-           Install in the live environment, migrate data, train users,
-           go live.
-           Output : the running system.
-
-      7. MAINTENANCE
-           Corrective , adaptive , perfective and preventive changes
-           after release. Consumes 60-80 per cent of lifetime cost.
-   ```
-
-   In which step is user acceptance assured?
-   ```
-      USER ACCEPTANCE TESTING (UAT) - part of the TESTING phase, and
-      the LAST level of testing before deployment.
-   ```
-   - Why it is UAT: earlier levels are run by `developers` and check the software works as `built`; UAT is run by `actual users` and checks it does what the `business needs` — the customer's formal sign-off that authorises deployment.
-   ```
-      The four levels of testing, in order :
-
-        UNIT         each module        by developers
-        INTEGRATION  modules together   by developers
-        SYSTEM       whole product      by the QA team
-        ACCEPTANCE   business fitness   by the CUSTOMER   <- sign-off
-   ```
-   - Related forms: `alpha testing` (users, at the developer's site) and `beta testing` (real users, their own environment, before release). Note the acceptance criteria come from the `SRS`, so a wrong SRS makes UAT fail however good the code is.
-
-## 2. A software company has been hired to develop an Online Library Management System for a university. The librarian wants the system to be delivered in phases so that feedback from users can be incorporated after each release. As a software developer, identify the most suitable Software Development Life Cycle (SDLC) model for this project. Justify your choice by mentioning two advantages of the selected model. *[Officer (IT) 31 Jul 2026 bscs 03 (ET: N/A)]*
-
-Answer: Recommended model: the `Incremental model`, delivered in phases (`Agile/Scrum` is equally acceptable, with the same justification).
-
-   Why it fits: the requirement explicitly asks for delivery "in phases" with "feedback incorporated after each release" — that is incremental delivery with a customer feedback loop. Waterfall delivers only once, at the very end, so feedback would arrive too late to act on.
-
-   How the project would be phased
-   ```
-      Increment 1 : book catalogue - add , search , view
-      Increment 2 : member management , issue and return
-      Increment 3 : fine calculation , reservations
-      Increment 4 : reports , notifications , admin dashboard
-   ```
-   ```
-   Increment 1            Increment 2              Increment 3
-   Book catalogue  --->   Issue / Return    --->   Fine calculation
-        |                      |                        |
-     delivered              delivered                delivered
-        |                      |                        |
-     feedback  -------------> feedback  ------------> feedback
-   ```
-
-   *Each increment is a small, complete, working slice of the library system. The catalogue goes live first, so the librarians can already search books while the issue/return module is still being built.*
-   Each increment is fully analysed, designed, coded, tested and delivered as working software; the librarian's feedback on one increment shapes the next.
-
-   Two advantages of the chosen model
-   1. `Early, usable delivery` — the librarian gets a working catalogue after increment 1 and can correct a wrong screen in increment 2, while it is still cheap to fix. In Waterfall the same error surfaces only at final acceptance testing.
-   2. `Requirements can change without wrecking the plan` — a new fine policy or member category is absorbed in the next increment. Waterfall freezes requirements after analysis, so any change needs a costly formal amendment.
-
-   (Also worth a line each: risk is reduced, since a problem shows up in one small increment rather than one huge delivery; and the library gets a return on the investment earlier.)
-
-   - Condition to state: the `core architecture` — database schema and module boundaries — must be designed well in increment 1, or later increments force expensive rework.
-
-## 3. What are the main phases of the Software Development Life Cycle (SDLC)? Explain each phase briefly. *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
-
-Answer: The `Software Development Life Cycle (SDLC)` is the structured process a software product goes through, from the first idea to final retirement. It splits the work into ordered phases so that quality and cost stay under control.
-
-   The phases
-   ![The six phases of the software development life cycle drawn as a chain: planning, requirement analysis, design, implementation, testing and deployment, each feeding into the next](images/sdlc-phases.webp)
-
-   *Read it top to bottom. Each phase takes the finished output of the phase above it as its own input, which is why a mistake caught late is so expensive to fix. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
-
-   1. Planning and feasibility study — decide `what` to build and `whether it is worth building`; fix scope, budget, schedule, team. Checks `technical`, `economic`, `operational` and `legal` feasibility. Output: project plan, feasibility report.
-
-   2. Requirement analysis — collect what users need through interviews, questionnaires, observation. Separate `functional` requirements (what it must do) from `non-functional` ones (speed, security, availability). Output: `SRS`, signed off by the client.
-
-   3. Design — decide `how` it will be built. `High-level design` fixes architecture, modules, database schema; `low-level design` fixes each module's algorithms, interfaces and screens. Output: design document, ER/DFD/UML diagrams.
-
-   4. Implementation — coding — programmers write the code module by module, following the design and coding standards; usually the longest phase in effort. Output: source code, unit-tested modules.
-
-   5. Testing — find defects before the user does. `Unit` testing checks each module, `integration` checks modules together, `system` testing checks the whole product against the SRS, `acceptance` testing is done by the customer. Output: test reports, a defect-free build.
-
-   6. Deployment — install in the real environment, migrate data, train users, go live. Release may be `direct`, `parallel`, `pilot` or `phased`. Output: the live system.
-
-   7. Maintenance — keep the system working after release:
-   ```
-      CORRECTIVE  - fix defects found in use
-      ADAPTIVE    - adjust to a new OS , database or law
-      PERFECTIVE  - add features , improve performance
-      PREVENTIVE  - restructure the code to avoid future trouble
-   ```
-   Typically consumes `60 to 80 per cent` of the total lifetime cost, far more than development.
-
-   - Key fact: the `cost of fixing a defect rises sharply with the phase in which it is found` — almost nothing in requirements, up to a hundred times more after deployment. This is the whole justification for a disciplined life cycle.
-
-## 4. Critically analyze the limitations of the Waterfall model and explain how Agile methodologies address those limitations. *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
-
-Answer: Limitations of the Waterfall model
-
-   1. `Requirements frozen at the start` — assumes the customer can state everything before design begins, but users really discover what they want only when they `see` something working.
-   2. `No working software until very late` — the customer sees nothing until testing, by when months of work are already spent.
-   3. `Change is very expensive`
-   ```
-      Phase in which an error is found     relative cost to fix
-      ------------------------------------------------------
-      Requirements                                1
-      Design                                      5
-      Coding                                     10
-      Testing                                    50
-      After release                             100+
-   ```
-   4. `No going back` — each phase is signed off before the next begins, so a mistake in analysis is carried through the whole project.
-   5. `Risk discovered late` — an integration failure or missed performance target surfaces only in testing.
-   6. `Poor for long or unclear projects` — the longer the project, the more the business changes underneath it.
-   7. `Testing is one phase at the end` — defects accumulate and arrive in one crushing batch.
-
-   How Agile addresses each limitation
-
-   | Waterfall limitation | Agile answer |
-   |---|---|
-   | Requirements frozen early | Requirements are a `living backlog`, re-prioritised every sprint |
-   | Nothing working until the end | `Working software` every 1–4 week sprint |
-   | Change is expensive | "`Responding to change` over following a plan" — change is expected |
-   | No going back | Every sprint repeats analysis, design, code and test |
-   | Risk found late | A sprint review every few weeks exposes risk early |
-   | Customer sees the product once | The customer is `present throughout` and reviews each increment |
-   | Testing only at the end | `Continuous testing`, TDD and CI on every commit |
-
-   How Agile works
-   ![The Scrum cycle: the product backlog feeds sprint planning, which fills the sprint backlog; the sprint runs for one to four weeks with a daily stand-up and ends in a potentially shippable increment, a sprint review and a retrospective](images/scrum-cycle-gfg.webp)
-
-   *The loop never stops. Whatever is not finished in this sprint simply goes back to the product backlog and is re-prioritised for the next one. (Diagram: GeeksforGeeks, "Scrum (software development)".)*
-   ```
-      The four Agile values :
-        Individuals and interactions  over  processes and tools
-        Working software              over  comprehensive documentation
-        Customer collaboration        over  contract negotiation
-        Responding to change          over  following a plan
-
-      The right-hand items have value ; the left-hand ones have MORE.
-   ```
-
-   Waterfall is still the better choice when requirements are genuinely fixed (a payroll system on a published rule), a contract/regulator demands full upfront documentation, the work is safety-critical, or the project is small.
-
-   - Conclusion: Agile solves Waterfall's `late feedback` problem, but it needs a `committed customer`, a skilled team and tolerance for `light documentation` — without those, it fails in its own way.
-
-## 5. Why agile model is better than waterfall model? *[DPDC Assistant Engineer (CSE) 17.10.2025 CMPCT 1453 (ET: N/A)]*
-
-Answer: Agile is better than Waterfall in the situations that dominate modern software work — changing requirements and a customer who cannot state everything in advance.
-
-   | Point | Waterfall | Agile |
-   |---|---|---|
-   | Requirements | `Frozen` after analysis | `Evolve` every sprint |
-   | Delivery | `Once`, at the end | Every `1–4 weeks` |
-   | Customer contact | Start and end only | `Continuous` |
-   | Testing | One phase at the end | `Every sprint` |
-   | Cost of change | `Very high` | `Low` |
-   | Documentation | Heavy | Light, just enough |
-
-   - `Early, continuous delivery` — working software every sprint, used and reacted to while change is still cheap; Waterfall shows the customer nothing until testing.
-   - `Change is welcomed` — the backlog is re-prioritised every sprint, instead of needing a costly formal amendment.
-   - `Errors are found cheap` — Agile tests continuously inside every sprint; Waterfall tests once, at the most expensive point.
-   - `Risk exposed early` — a sprint review every few weeks reveals risk while there is still time to act.
-   - `Customer involved throughout` — a `Product Owner` sits with the team, unlike Waterfall's sign-off-then-silence pattern.
-   - `Better visibility` — stand-ups and retrospectives show real progress, not just documents produced.
-
-   Waterfall is still the right choice when requirements are genuinely fixed (a payroll system on a published rule), a contract/regulator demands full documentation up front, the work is safety-critical, or the project is small.
-
-   - Honest answer: Agile is better `for most modern projects`, not all — it needs a committed customer, a skilled team and tolerance for light documentation. Without those, Agile fails in its own way.
-
-   Why agile usually wins
-   ![Agile development as a repeating cycle of short iterations, each delivering a working increment of the product](images/agile-model-gfg.webp)
-
-   *Three reasons: **feedback arrives early**, because working software ships every sprint; **change is cheap**, because only the current sprint is planned in detail; and **risk is spread**, because integration and testing happen continuously instead of once at the end. Waterfall still wins where requirements genuinely cannot change — contracts, safety-critical and regulated systems. (Diagram: GeeksforGeeks, "Agile Development Models".)*
-
-## 6. a) What are the advantages and disadvantages of the Agile Model compared to the Waterfall Model in software development? *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1345 (ET: N/A)]*
-
-Answer: Advantages of Agile over Waterfall
-
-   | Point | Waterfall | Agile |
-   |---|---|---|
-   | Requirements | `Frozen` after analysis | `Evolve` every sprint |
-   | First working software | Only at the `end` | Every `1–4 weeks` |
-   | Cost of change | `Very high` | `Low` |
-   | Customer involvement | Start and end only | `Continuous` |
-   | Testing | One phase at the end | `Inside every sprint` |
-   | Risk discovery | `Late` | `Early` |
-   | Documentation | Heavy and formal | Light, "just enough" |
-   | Team structure | Specialised, hierarchical | `Cross-functional`, self-organising |
-
-   - `Early delivery` — the customer sees usable software within weeks, while change is still cheap.
-   - `Change is welcomed` — the backlog is re-prioritised each sprint.
-   - `Defects found early` — continuous testing catches them at the cheap end (1 unit in requirements vs 100+ after release).
-   - `Lower risk` — a sprint review every few weeks exposes risk in time to react.
-   - `Higher customer satisfaction` and `better visibility` — a Product Owner sits with the team, and stand-ups/reviews show real progress.
-
-   Disadvantages of Agile compared with Waterfall
-   - `Weak documentation` — hurts when the team changes or the system is maintained years later.
-   - `Cost/schedule hard to fix in advance` — a genuine problem for `government tenders` and fixed-price contracts, unlike Waterfall's fixed-scope quotation.
-   - `Scope creep` — welcoming change can mean never finishing, without a disciplined Product Owner.
-   - `Needs a committed customer` and a `skilled, co-located team` — many organisations cannot supply either.
-   - `Poor fit for safety-critical or heavily regulated work`, and `less predictable for large systems` needing the architecture right from the start.
-
-   - The middle path used in practice is a `hybrid`: Waterfall-style planning and architecture up front to satisfy the contract, then Agile sprints for the build — how large organisations, including banks, usually work.
-
-   The iterative loop
-   ![The agile model shown as a series of short iterations, each containing planning, design, development, testing and review](images/agile-model-gfg.webp)
-
-   *Advantages: fast delivery, continuous customer involvement, easy change, early defect detection, high morale. Disadvantages: hard to predict total cost and time, light documentation, needs experienced and co-located people, and it can drift without strong discipline. (Diagram: GeeksforGeeks, "Agile Development Models".)*
-
-## 7. Write down the differences between Agile model and Waterfall model in Software development. What is white box testing? *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CMPCT 1340 (ET: N/A)]*
-
-Answer: Differences between the Agile model and the Waterfall model
-
-   | Point | Waterfall | Agile |
-   |---|---|---|
-   | Approach | `Sequential` — one phase after another | `Iterative` and incremental |
-   | Requirements | `Frozen` after the analysis phase | `Evolve` — a living backlog |
-   | Delivery | `Once`, at the very end | Working software every `1–4 weeks` |
-   | Customer involvement | Start and end only | `Continuous` — a Product Owner in the team |
-   | Testing | A single phase `at the end` | `Inside every sprint`, continuously |
-   | Cost of change | `Very high` | `Low` |
-   | Documentation | Heavy and formal | Light, "just enough" |
-   | Team | Specialised, hierarchical | `Cross-functional`, self-organising |
-   | Risk discovery | `Late` — in testing | `Early` — at each sprint review |
-   | Best suited to | Fixed, well-understood requirements | Unclear or changing requirements |
-
-   ```
-   WATERFALL - one pass, no going back          AGILE - many short loops
-   ------------------------------------         -------------------------------
-   Requirements                                  Backlog
-        |                                           |
-     Design                                   +-> Sprint (1-4 weeks)
-        |                                     |     |
-      Code                                    |  Increment shipped
-        |                                     |     |
-      Test                                    +-- Feedback
-        |                                           |
-     Deploy                                      (repeat)
-
-   customer sees the product ONCE, at the end  customer sees it EVERY sprint
-   ```
-
-   What is white box testing
-   - `White box testing` tests a program with `full knowledge of its internal code and logic`. The tester reads the source and designs cases to exercise its statements, branches and paths. It is also called `structural`, `glass box` or `clear box` testing, and it is normally done by `developers`.
-   ```
-      The tester can SEE INSIDE the box :
-
-           +------------------------+
-           |  if (a > b)            |   the tester writes cases to
-           |      x = a;            |   force BOTH branches, not just
-           |  else                  |   the one the user happens to hit
-           |      x = b;            |
-           +------------------------+
-   ```
-
-   Coverage criteria — what "tested" means
-   ```
-      STATEMENT COVERAGE  every line executed at least once
-      BRANCH   COVERAGE   every if takes both the true and false path
-      PATH     COVERAGE   every possible route through the code
-      CONDITION COVERAGE  every sub-condition of a compound test is
-                          evaluated both ways
-      LOOP     COVERAGE   the loop runs 0 times , once , and many times
-   ```
-
-   - Finds: dead code, uncovered branches, wrong loop boundaries, logic errors, security holes. Misses: `missing requirements` — if a feature was never coded, there is no code to cover.
-   - Contrast: `black box` testing looks only at inputs/outputs from the `SRS`, ignoring the code; `white box` works from the code; `grey box` combines both. Complements, not alternatives.
-
-   The two models side by side
-   ![The agile development model drawn as repeated short iterations, each one carrying requirements, design, coding, testing and release before the next begins](images/agile-model-gfg.webp)
-
-   *Agile replaces one long pass with many short ones. Each iteration (sprint) is a complete miniature project ending in working software, so the customer sees something real every two to four weeks and can change direction cheaply. (Diagram: GeeksforGeeks, "Agile Development Models".)*
-
-   ![The waterfall model as a fixed downward sequence of phases — requirements, design, implementation, testing, deployment and maintenance — where each phase must finish before the next begins](images/waterfall-model-gfg.webp)
-
-   *Waterfall fixes everything up front and tests only at the end, so a requirement that was wrong in month one is discovered in month nine. That single property is the whole argument between the two models. (Diagram: GeeksforGeeks, "Waterfall Model".)*
-
-## 8. What is SDLC? Describe the steps of SDLC. *[IFIC Bank Officer IT 2025 CMPCT 1448 (ET: IFIC)], [NPCBL Executive Trainee (Software) 26.05.2023 CMPCT 500 (ET: IBA)]*
-
-Answer: `SDLC` — the `Software Development Life Cycle` — is the structured process a software product goes through from the first idea to final retirement, split into ordered phases so that cost, schedule and quality remain controllable.
-
-   The steps
-   ![The six phases of the software development life cycle drawn as a chain: planning and feasibility, requirement analysis, design, coding, testing and deployment](images/sdlc-phases.webp)
-
-   *The order matters: nothing is coded before the design is agreed, and nothing is designed before the requirements are signed off. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
-   1. `Planning and feasibility` — fix scope, budget, schedule, team; check technical, economic, operational, schedule and legal feasibility. Output: project plan, feasibility report.
-   2. `Requirement analysis` — gather user needs (interviews, questionnaires, observation); separate `functional` from `non-functional` requirements. Output: `SRS`, signed off by the customer.
-   3. `Design` — high-level design fixes architecture, modules, database schema; low-level design fixes algorithms, interfaces, screens. Output: design document, ER/DFD/UML diagrams.
-   4. `Coding` — write code module by module against the design, with version control and code review. Output: source code, unit-tested modules.
-   5. `Testing`
-   ```
-      UNIT         each module alone         by developers
-      INTEGRATION  modules working together  by developers
-      SYSTEM       whole product vs the SRS  by the QA team
-      ACCEPTANCE   business fitness          by the CUSTOMER
-   ```
-   6. `Deployment` — install live, migrate data, train users, go live (`direct`/`parallel`/`pilot`/`phased`).
-   7. `Maintenance` — `corrective`, `adaptive`, `perfective`, `preventive` changes; takes `60 to 80 per cent` of total lifetime cost.
-
-   - Different models arrange these phases differently: `Waterfall` runs them once in order; `Incremental` repeats them per release; `Spiral` adds risk analysis each round; `Agile` compresses the cycle into a 1–4 week sprint, repeated continuously.
-
-## 9. (খ) Spiral Model চিত্রসহ ব্যাখ্যা করুন। *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CMPCT 408 (ET: N/A)]*
-
-Answer: (Answered in English, as required for IT topics.) What the Spiral model is
-    - The `Spiral model`, proposed by Barry Boehm in 1986, combines the ordered phases of the Waterfall model with the repetition of iterative development, and adds one thing neither of them has: `explicit risk analysis in every cycle`. The project spirals outward, each loop producing a more complete product.
-
-    Diagram
-    ```
-            cost / progress increases OUTWARD ->
-
-                  +---------------------------+
-                  |   Quadrant 1  |  Quadrant 2|
-                  |  OBJECTIVES   |    RISK    |
-                  |               |  ANALYSIS  |
-                  +---------------+------------+
-                  |   Quadrant 4  |  Quadrant 3|
-                  |     PLAN      | DEVELOP &  |
-                  |  next cycle   |    TEST    |
-                  +---------------------------+
-
-       Loop 1 : concept          -> prototype 1
-       Loop 2 : requirements     -> prototype 2
-       Loop 3 : design           -> prototype 3
-       Loop 4 : build and test   -> the release
-    ```
-    ![The spiral model drawn as a spiral through four quadrants: determine objectives and alternatives, identify and resolve risks by building a prototype, develop and verify the next level product, and plan the next iteration](images/spiral-model.webp)
-
-    *The spiral grows outward: each loop costs more than the last but also removes more risk, and the project only continues to the next loop if the risk analysis says it should. (Diagram: GeeksforGeeks, "Software Engineering — Spiral Model".)*
-
-    The four quadrants of every loop
-    - `Determine objectives` — fix goals, alternatives and constraints for this cycle (cost, schedule, interfaces).
-    - `Identify and resolve risks` — the defining step. List risks (unclear requirements, unproven technology, a performance target); build a prototype or benchmark to settle each. A risk that cannot be resolved can stop the project here, before more money is spent.
-    - `Develop and verify` — build and test this level: a prototype in early loops, real code later.
-    - `Plan the next iteration` — the customer reviews the result and the next cycle is planned.
-
-    Advantages
-    - `Risk is handled explicitly` — the only classical model that does; suited to large, expensive, uncertain projects.
-    - Requirements can be `refined at every loop`; the customer reviews after every cycle; a doomed project can be `stopped early`, before full expenditure.
-
-    Disadvantages
-    - `Expensive` and `complex to manage`, so unsuitable for small projects; depends on `expert risk assessors`; the number of loops is not fixed, so cost/schedule are hard to predict.
-
-    - Distinguishing feature: Spiral is `risk-driven` (Waterfall is document-driven, Agile is customer-driven) — it decides what to do next by asking `which risk is largest`. Used for large, high-cost systems — defence, aerospace, core banking.
-
-## 10. Which software development model is more suitable when a company has only a few months to complete a project: Agile or Waterfall? Justify your answer. *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 CMPCT 437 (ET: JOCL)]*
-
-    Answer: With only a few months to deliver, **Agile (Scrum) is the more suitable model**.
-
-    Justification
-
-    1. **Something usable is delivered early.** Agile builds the highest-priority features first, so a working **Minimum Viable Product (MVP)** exists after the first sprint or two. Waterfall produces no running software until the testing phase near the very end — which, on a few-month project, may be after the deadline.
-
-    2. **A slip does not destroy the whole project.** In Waterfall the phases are a chain: a delay in design pushes coding, which pushes testing, which pushes release. In Agile each sprint is time-boxed, so a delay means **one sprint's scope is reduced**, not that the release date moves. The team can ship the most valuable subset on time.
-
-    3. **Feedback arrives in weeks, not months.** A sprint review every two weeks lets the client correct the direction immediately. On a short project there is no time to discover at the end that the wrong thing was built — and in Waterfall that is exactly when it is discovered.
-
-    4. **Testing happens alongside coding.** Defects are found and fixed within the sprint, so there is no large bug backlog waiting at the end. Waterfall concentrates all testing into one phase at the end, which is the phase that always overruns.
-
-    5. **Scope can flex while the date stays fixed.** This is the decisive point. A fixed deadline needs a model where **scope is the variable**. Agile fixes time and cost and flexes scope; Waterfall fixes scope and flexes time and cost — the wrong way round for a deadline-driven project.
-
-    6. **Priorities stay visible.** The product backlog is ordered by value, so if time runs out, what is missing is the least important work, not a randomly unfinished part.
-
-    When Waterfall would still be the right answer
-    - If the requirements are **completely fixed, fully documented and well understood**, the project is small, and the contract or regulator demands formal sign-off at each phase, Waterfall can be faster because it carries no sprint overhead and no re-planning.
-    - Agile also needs a **customer who is available** throughout. If the client cannot give regular feedback, much of its advantage disappears.
-
-    Points to note
-    - The one-line reason: **with a fixed deadline you need a model where the scope can flex, and that is Agile.**
-    - Say explicitly that Agile delivers an **MVP** early and that **testing runs inside each sprint** — those two points are what examiners look for.
-
-   For a short deadline
-   ![The agile model with its short, repeated iterations each delivering a usable increment](images/agile-model-gfg.webp)
-
-   *With only a few months and shifting requirements, pick **Agile (Scrum)**: it delivers a usable increment each sprint, so even if the deadline arrives early you ship something working rather than a half-finished waterfall. The alternatives — RAD or the incremental model — share the same property. (Diagram: GeeksforGeeks, "Agile Development Models".)*
-
-## 11. You are asked to lead a team of software engineers to develop an application software system for your company and deploy it as fast as possible. You need to gather user requirements, design, develop, test and then deploy the system. Between Waterfall Approach and Incremental Approach, which software development approach will you take for your software project? Explain your answer. *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 338 (ET: BIBM)]*
-
-Answer: Chosen approach: the `Incremental approach` — the requirement is to "deploy as fast as possible". Waterfall delivers only once, at the very end; Incremental deploys a working first increment early, and the rest follows.
-
-   How the project would run
-   ```
-      Increment 1 : core feature - gather requirements , design , code ,
-                    test , DEPLOY.  The company starts using it.
-      Increment 2 : the next most valuable feature , on the same cycle.
-      Increment 3 : and so on.
-   ```
-   ![The incremental model: requirement analysis, design, coding and testing are repeated for each increment, and every increment adds working features on top of the previous delivery](images/incremental-model-gfg.webp)
-
-   *The first increment is a small but complete and usable system. Each later increment repeats the same four phases and adds the next slice of functionality. (Diagram: GeeksforGeeks, "Incremental Process Model".)*
-
-   | Point | Waterfall | Incremental |
-   |---|---|---|
-   | First deployment | At the `very end` | After `increment 1` |
-   | Requirements needed up front | `All` of them | Only for the current increment |
-   | Cost of change | `Very high` | Low |
-   | Risk | Concentrated at the end | Spread across increments |
-   | Customer feedback | Once, too late | After `every` increment |
-
-   - `Fastest route to a usable system` and `feedback while it still matters` — increment 1 shapes increment 2, before a mistake is built into everything.
-   - `Requirements need not be complete on day one` — only increment 1 must be understood now; Waterfall would stall until everything was signed off.
-   - `Lower risk and cheap change` — a problem or a new business need is absorbed in one small increment, not a frozen, formal specification.
-
-   Waterfall would still be the right answer if requirements were fixed and fully known (a payroll system on a published rule), a contract/regulator demanded a complete specification up front, or the system were safety-critical.
-
-   - Precaution: the `core architecture` — database schema and module boundaries — must be got right in increment 1, or later increments force rework.
-
-## 12. Write down the step of SDLC? *[EGCB Sub-Divisional Engineer (ICT) 28.01.2023 CMPCT 563 (ET: BUET)], [BRiCM Assistant Maintenance Engineer 24.02.2024 CMPCT 404 (ET: N/A)]*
-
-Answer: The steps of `SDLC` — the Software Development Life Cycle.
-    ![The six phases of the software development life cycle: planning and feasibility, requirement analysis, design, coding, testing and deployment](images/sdlc-phases.webp)
-
-    *Each phase hands a finished deliverable to the next one, so the life cycle is a chain and not a loop. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
-
-    1. Planning and feasibility study
-    - Fix the scope, budget, schedule and team. Check `technical`, `economic`, `operational`, `schedule` and `legal` feasibility.
-    - Output: project plan, feasibility report.
-
-    2. Requirement analysis
-    - Collect what the users need — interviews, questionnaires, observation, study of existing documents. Separate `functional` from `non-functional` requirements.
-    - Output: `SRS`, signed off by the customer.
-
-    3. Design
-    - Decide how it will be built. `High-level design` fixes the architecture, modules and database schema; `low-level design` fixes algorithms, interfaces and screens.
-    - Output: design document, ER diagram, DFD, UML diagrams.
-
-    4. Coding — implementation
-    - Write the code module by module against the design, following coding standards, under version control.
-    - Output: source code, unit-tested modules.
-
-    5. Testing
-    ```
-       UNIT         each module alone         by developers
-       INTEGRATION  modules working together  by developers
-       SYSTEM       whole product vs the SRS  by the QA team
-       ACCEPTANCE   business fitness          by the CUSTOMER
-    ```
-    - Output: test reports and a stable build.
-
-    6. Deployment
-    - Install in the live environment, migrate data, train users, go live. The release may be `direct`, `parallel`, `pilot` or `phased`.
-    - Output: the running system.
-
-    7. Maintenance
-    ```
-       CORRECTIVE  fix defects found in use
-       ADAPTIVE    adjust to a new OS , database or law
-       PERFECTIVE  add features , improve performance
-       PREVENTIVE  restructure to avoid future trouble
-    ```
-    - Maintenance takes `60 to 80 per cent` of the total lifetime cost.
-
-    - Two facts worth adding. The `number of phases` quoted varies between books — 5, 6 or 7 — because planning and feasibility are sometimes merged, and deployment is sometimes folded into maintenance. And the same phases are arranged differently by different `models`: Waterfall runs them once in strict order, Incremental repeats them per release, Spiral adds risk analysis each loop, and Agile compresses the whole cycle into a 1–4 week sprint.
-
-## 13. (d) Compare Agile model and Waterfall model of software development. [5 marks] *[BPSC Assistant Maintenance Engineer 09.02.2024 BTBX 337 (ET: BPSC)]*
-
-    Answer: Both are SDLC models, but they take opposite positions on one question: **can the requirements be fixed before work starts?** Waterfall assumes yes; Agile assumes no.
-
-| Feature | Waterfall Model | Agile Model |
-|---|---|---|
-| **Approach** | linear and sequential — one pass through fixed phases | iterative and incremental — many short sprint cycles |
-| **Requirements** | must be frozen up front; a change is costly and formally controlled | expected to change; change is welcomed even late in development |
-| **Customer involvement** | only at the start (requirements) and the end (acceptance) | continuous — the customer reviews a working increment every sprint |
-| **Delivery** | one single delivery at the very end | a working increment every 2–4 weeks |
-| **Testing** | a separate phase, only after all coding is finished | continuous, inside every sprint |
-| **Working software seen** | late | early and often |
-| **Documentation** | heavy and formal; the contract rests on it | light; working software is preferred over documents |
-| **Team structure** | hierarchical, specialised roles, a project manager directs | small, cross-functional, self-organising |
-| **Risk of a late defect** | very high — a requirement error found in testing is extremely expensive | low — a problem is caught in the current iteration |
-| **Progress measured by** | phases completed, documents signed off | working features delivered |
-| **Cost and scope** | fixed scope; time and cost estimated against it | fixed time and cost; scope flexes |
-| **Best when** | requirements are stable and well understood; regulated or safety-critical work | requirements are unclear or changing; the market moves fast |
-| **Worst when** | the customer cannot specify everything in advance | the contract demands a fixed scope and full documentation up front |
-
-    The underlying trade-off
-    ```
-    WATERFALL : plan everything -> build once -> deliver once
-                predictable and auditable, but blind until the end
-
-    AGILE     : plan a little -> build a little -> show it -> repeat
-                adaptable and visible, but harder to fix a price in advance
-    ```
-
-    Points to note
-    - Agile is not "no planning" and Waterfall is not "no feedback". The real difference is **how often** the plan is revised.
-    - Most large organisations use a **hybrid**: a Waterfall-style contract and phase gates on the outside, with agile sprints inside each phase.
-    - One-line answer: **Waterfall is one long pass with the scope fixed; Agile is many short loops with the scope flexible.**
-
-   The comparison, drawn
-   ![Agile development as a repeating cycle of short delivery iterations](images/agile-model-gfg.webp)
-
-   *Compare them on five axes: **flexibility**, **delivery** (continuous vs one-time), **customer involvement**, **documentation**, and **when testing happens**. Those five cover almost every mark this question carries. (Diagram: GeeksforGeeks, "Agile Development Models".)*
-
-## 14. What is SDLC? Write down the Phases of SDLC? *[ICB Asset Management Company Ltd. Assistant Programmer 01.01.2024 BTBX 317-318 (ET: FBS, DU)]*
-
-    Answer:
-
-    What SDLC is
-    - The **Software Development Life Cycle (SDLC)** is a structured framework that sets out the sequence of phases a software project passes through — from the first idea, through building and testing, to release and long-term support.
-    - Each phase has a **defined input, a defined output and an exit criterion**, which is what makes cost, schedule and quality measurable instead of guessed.
-
-    ![The six core phases of the software development life cycle: planning, requirement analysis, design, implementation, testing and deployment, each feeding into the next](images/sdlc-phases.webp)
-
-    *Each phase takes the finished deliverable of the one before it as its own input, which is why a mistake caught late is so much more expensive to fix. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
-
-    The phases of SDLC
-
-| # | Phase | What happens | Deliverable |
-|---|---|---|---|
-| 1 | **Planning and feasibility study** | define the scope, budget and business objectives; check technical, economic, legal, operational and schedule feasibility | feasibility report, project plan |
-| 2 | **Requirement analysis** | elicit and document the functional and non-functional requirements from the stakeholders, and validate them | **SRS** |
-| 3 | **System and architectural design** | high-level design (architecture, modules, database/ER schema) and low-level design (algorithms, interfaces, UI wireframes) | design document (HLD + LLD) |
-| 4 | **Implementation / coding** | developers translate the design into working source code, following the coding standards; each module is unit-tested | source code, unit test results |
-| 5 | **Testing** | integration, system and acceptance testing against the SRS; defects logged, fixed and re-tested | test reports, defect log |
-| 6 | **Deployment** | release into the production environment, usually through a CI/CD pipeline; data migration, user training | the live system, user manuals |
-| 7 | **Maintenance and support** | monitor in production; corrective, adaptive, perfective and preventive maintenance | patches, upgrades, new releases |
-
-    Points to note
-    - The four kinds of maintenance are worth naming: **corrective** (fix faults), **adaptive** (keep up with a new OS or law), **perfective** (improve features), **preventive** (restructure before trouble starts).
-    - **Maintenance is the longest phase** and often costs more than all the earlier phases together.
-    - The SDLC is the common skeleton; **Waterfall, Spiral, Incremental and Agile** are different routes through these same phases.
-
-## 15. Which SDLC do you prefer between Agile and waterfall model explain with example. *[Sonali & Janata Bank Officer (IT) 14.10.2023 CMPCT 522 (ET: MIST)]*
-
-Answer: Preferred model: `Agile`, for most modern projects — with the exception noted at the end. It delivers working software every 1-4 weeks instead of once at the end, treats requirements as a backlog that can change instead of freezing them, finds defects early when they are cheap, keeps the customer present throughout, and surfaces risk at each sprint review.
-
-    Example — an online food-delivery application
-
-    Under Waterfall
-    ```
-       Month 1-2   gather every requirement , freeze the SRS
-       Month 3-4   design the whole system
-       Month 5-8   code everything
-       Month 9     test everything
-       Month 10    deliver
-
-       Now the customer says : "customers want LIVE TRACKING of the
-       rider, and we must add bKash payment."
-
-       Neither was in the frozen SRS. Adding them means reopening the
-       design, so it is a formal change request costing months. And the
-       customer sees the product for the FIRST TIME in month 10.
-    ```
-
-    Under Agile
-    ```
-       Sprint 1 (2 wks) : browse restaurants and menu      -> DELIVERED
-       Sprint 2         : cart and order placement         -> DELIVERED
-       Sprint 3         : payment - and bKash is added here, because
-                          by now the need is known
-       Sprint 4         : live rider tracking - added to the backlog
-                          the moment the customer asks
-       Sprint 5         : ratings and reviews
-
-       The customer uses the app from week 2 and steers the product.
-       The two new requirements cost ONE SPRINT EACH, not a contract
-       amendment.
-    ```
-
-    Comparison
-
-    | Point | Waterfall | Agile |
-    |---|---|---|
-    | Delivery | Once, at the end | Every `1–4 weeks` |
-    | Requirements | `Frozen` | Evolve each sprint |
-    | Cost of change | `Very high` | Low |
-    | Customer contact | Start and end | `Continuous` |
-    | Testing | One phase at the end | Every sprint |
-    | Documentation | Heavy | Light |
-
-    Where I would choose Waterfall instead
-    ```
-       A GOVERNMENT PAYROLL SYSTEM implementing a published pay scale :
-
-         the rules are FIXED and published in a gazette
-         the tender demands a complete specification and a firm price
-         full documentation is required for audit
-         the requirement will not change during the project
-
-       Here Waterfall is genuinely BETTER - Agile's evolving scope
-       cannot be priced in a fixed-price public tender.
-    ```
-    - The practical middle path most large organisations use is a `hybrid`: Waterfall-style planning, architecture and contract up front, then Agile sprints for the build. Banks and government projects in Bangladesh usually work this way rather than adopting either model in its pure form.
-
-   The choice, drawn
-   ![The agile model as repeated short iterations delivering working software each time](images/agile-model-gfg.webp)
-
-   *Choose **agile** when requirements are unclear or likely to change, the customer is available, and the team is small and skilled — a startup product, an internal web application. Choose **waterfall** when requirements are fixed and documented, the contract is milestone-based, or the domain is regulated — a tender-based government system. (Diagram: GeeksforGeeks, "Agile Development Models".)*
-
-## 16. (a) Write down the steps of Waterfall model. *[BARC Programmer 04.08.2023 CMPCT 598 (ET: N/A)]*
-
-Answer: The `Waterfall model` is the classical `linear sequential` model of software development. Each phase must be finished and approved before the next begins, and the output of one phase is the input to the next — so progress flows steadily downward, like a waterfall.
-
-    The steps
-    ![The waterfall model: requirement gathering and analysis, system design, implementation, integration and testing, deployment and maintenance, flowing downward like a waterfall with no return path](images/waterfall-model-gfg.webp)
-
-    *The arrows only point downward — that is the whole idea of the waterfall, and also its biggest weakness. (Diagram: GeeksforGeeks, "Waterfall Model — Software Engineering".)*
-    1. `Requirement gathering and analysis` — collect every requirement from the customer; the `SRS` is produced and formally signed off, then frozen.
-    2. `System design` — `high-level design` fixes the architecture, modules and database schema; `low-level design` fixes each module's algorithms, interfaces and screens.
-    3. `Implementation` — coding — the design is translated into code, module by module, each unit tested by its developer.
-    4. `Integration and testing` — modules are combined and tested against the SRS — integration, system, then acceptance testing by the customer.
-    5. `Deployment` — installed in the customer's environment, data migrated, users trained.
-    6. `Maintenance` — defects found in use are corrected, and the system is adapted or enhanced over its working life.
-
-    - Works best when requirements are `fixed and fully understood` (simple to manage, well documented, easy to cost); its weakness is that requirements are `frozen` early and the customer sees nothing until testing, so risk and change surface too late.
-
-## 17. (a) What do you understand by Agile? Mention its four values. *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CMPCT 486 (ET: N/A)]*
-
-Answer: What Agile is
-    - `Agile` is an approach to software development in which the product is built in short, repeated cycles called `iterations` or `sprints`, each producing `working software`, with the customer involved throughout. It is not a single method but a `philosophy`, set out in the `Agile Manifesto` of 2001 by 17 practitioners.
-    ```
-       Instead of one long sequence :
-
-            Backlog -> Sprint (1-4 weeks) -> Working increment
-                 ^                                  |
-                 +--- review + retrospective -------+
-
-       Every sprint contains ANALYSIS, DESIGN, CODING and TESTING - a
-       complete mini life cycle.
-    ```
-
-    Its four values
-    ```
-       1. INDIVIDUALS AND INTERACTIONS  over  processes and tools
-            A motivated team that talks to each other beats a rigid
-            process. A five-minute conversation settles what a week of
-            emails would not.
-
-       2. WORKING SOFTWARE  over  comprehensive documentation
-            Progress is measured by software that runs, not by the
-            number of documents produced. Document what is genuinely
-            needed, no more.
-
-       3. CUSTOMER COLLABORATION  over  contract negotiation
-            Work WITH the customer continuously rather than arguing
-            about what the signed contract says. A Product Owner sits
-            with the team.
-
-       4. RESPONDING TO CHANGE  over  following a plan
-            A changed requirement is useful information, not a failure
-            of planning. The backlog is re-prioritised each sprint.
-    ```
-    ```
-       THE CRUCIAL QUALIFICATION, and the one candidates miss :
-
-       "That is, while there is value in the items on the RIGHT, we
-        value the items on the LEFT MORE."
-
-       Agile does NOT say documentation, plans, tools or contracts are
-       worthless. It says that when the two conflict, the left-hand
-       item wins.
-    ```
-
-    - Frameworks that implement Agile: `Scrum`, `Kanban`, `Extreme Programming` and `SAFe` (for large organisations). Agile is the philosophy; these are the methods that put it into practice.
-
-   Agile at a glance
-   ![Agile development drawn as repeated short cycles, each producing a working increment](images/agile-model-gfg.webp)
-
-   *The four values of the Agile Manifesto: **individuals and interactions** over processes and tools; **working software** over comprehensive documentation; **customer collaboration** over contract negotiation; **responding to change** over following a plan. The right-hand items still have value — the left-hand ones have more. (Diagram: GeeksforGeeks, "Agile Development Models".)*
-
-## 18. Define SDLC? Write the steps of SDLC? *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CMPCT 507 (ET: N/A)]*
-
-Answer: Definition
-    - `SDLC` — the `Software Development Life Cycle` — is the structured process a software product goes through from the first idea to final retirement. The work is divided into ordered phases, each with a defined input, output and review, so that cost, schedule and quality stay controllable.
-    - Why it is defined at all: without a life cycle, requirements are missed and defects surface late, when they cost the most.
-    ```
-       Cost of fixing an error, by the phase where it is FOUND :
-
-         Requirements   1        Testing        50
-         Design         5        After release  100+
-         Coding        10
-    ```
-
-    The steps
-    ![The six phases of the software development life cycle: planning and feasibility, requirement analysis, design, coding, testing and deployment](images/sdlc-phases.webp)
-
-    *The life cycle gives every project the same checkpoints, so progress can be measured and reviewed at the end of each phase. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
-    ```
-       1. PLANNING AND FEASIBILITY
-            Scope, budget, schedule, team. Technical, economic,
-            operational, schedule and legal feasibility are checked.
-            Output : project plan , feasibility report.
-
-       2. REQUIREMENT ANALYSIS
-            Interviews, questionnaires, observation. FUNCTIONAL
-            requirements (what it must do) are separated from
-            NON-FUNCTIONAL ones (speed, security, availability).
-            Output : SRS , signed off by the customer.
-
-       3. DESIGN
-            HIGH-LEVEL : architecture, modules, database schema.
-            LOW-LEVEL  : algorithms, interfaces, screen layouts.
-            Output : design document , ER diagram , DFD , UML.
-
-       4. CODING
-            Modules written against the design, following coding
-            standards, under version control, with code review.
-            Output : source code , unit-tested modules.
-
-       5. TESTING
-            UNIT -> INTEGRATION -> SYSTEM -> ACCEPTANCE.
-            Acceptance testing is done by the CUSTOMER and is the
-            formal sign-off before release.
-            Output : test reports , a stable build.
-
-       6. DEPLOYMENT
-            Install, migrate data, train users, go live. Release may be
-            DIRECT , PARALLEL , PILOT or PHASED.
-            Output : the running system.
-
-       7. MAINTENANCE
-            CORRECTIVE (fix defects) , ADAPTIVE (new OS or law) ,
-            PERFECTIVE (new features) , PREVENTIVE (restructure).
-            Takes 60-80 per cent of total lifetime cost.
-    ```
-    - The same seven phases are arranged differently by different `models`: `Waterfall` runs them once in strict sequence, `Incremental` repeats them per release, `Spiral` adds risk analysis to each loop, and `Agile` compresses the whole cycle into a 1–4 week sprint that repeats continuously.
-
-## 19. What is SDLC? Write the name of 7 phase of SDLC? *[DESCO Assistant Engineer 20.05.2023 CMPCT 581 (ET: DESCO)]*
-
-Answer: What SDLC is
-    - `SDLC` stands for `Software Development Life Cycle`. It is the structured process a software product follows from the first idea to final retirement, divided into ordered phases so that cost, schedule and quality stay under control.
-
-    The 7 phases
-    ```
-       1. PLANNING and feasibility study
-       2. REQUIREMENT ANALYSIS
-       3. DESIGN
-       4. IMPLEMENTATION  (coding)
-       5. TESTING
-       6. DEPLOYMENT
-       7. MAINTENANCE
-    ```
-    ![The six phases of the software development life cycle: planning, requirement analysis, design, implementation, testing and deployment](images/sdlc-phases.webp)
-
-    *Maintenance follows deployment and is usually the longest and most expensive phase of all, because the software keeps living long after it is released. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
-
-    One line on each
-    ```
-       PLANNING       fix scope, budget, schedule, team ; check
-                      technical, economic, operational and legal
-                      feasibility.
-       ANALYSIS       gather user needs ; produce the SRS.
-       DESIGN         decide HOW - architecture, modules, database,
-                      screens.
-       IMPLEMENTATION write the code, module by module.
-       TESTING        unit -> integration -> system -> acceptance.
-       DEPLOYMENT     install, migrate data, train users, go live.
-       MAINTENANCE    corrective, adaptive, perfective, preventive
-                      changes after release.
-    ```
-    - Note that the phase count differs between books — some show `5` or `6` phases by merging planning with feasibility, or folding deployment into maintenance. The `7-phase` list above is the one usually expected when the question asks for seven.
-    - Also worth one line: `maintenance` is the longest and costliest phase, taking `60 to 80 per cent` of the product's total lifetime cost — more than all six earlier phases together.
-
-## 20. (খ) Software Engineering এর ক্ষেত্রে Waterfall Model বর্ণনা করুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 603 (ET: N/A)]*
-
-Answer: (Answered in English, as required for IT topics.) What the Waterfall model is
-    - The `Waterfall model` is the classical `linear sequential` model of software development, proposed by Winston Royce in 1970. Each phase must be completed and approved before the next begins, and the output of one phase becomes the input to the next — progress flows downward like a waterfall, with no formal way back.
-
-    The phases
-    ![The waterfall model: requirement analysis, system design, implementation, testing, deployment and maintenance arranged as a one-way cascade](images/waterfall-model-gfg.webp)
-
-    *A phase begins only when the one above it is completely finished and signed off, which is why the model needs stable requirements. (Diagram: GeeksforGeeks, "Waterfall Model — Software Engineering".)*
-    1. `Requirement gathering and analysis` — every requirement is collected and recorded; the SRS is signed off and then frozen.
-    2. `System design` — high-level: architecture, modules, database schema; low-level: algorithms, interfaces, screen layouts.
-    3. `Implementation` — the design is turned into code, module by module, each unit tested by its developer.
-    4. `Integration and testing` — modules combined and tested against the SRS: integration, system, then acceptance testing by the customer.
-    5. `Deployment` — installed at the customer's site, data migrated, users trained.
-    6. `Maintenance` — defects corrected, and the system adapted or enhanced over its working life.
-
-    Advantages: `simple to understand and manage`, `thoroughly documented` (suits contracts and audits), `easy to estimate and cost`, and works well when requirements are `fixed and completely understood`.
-
-    Limitations: requirements must be `frozen` after analysis, though real customers only discover what they want once they see something working; `no working software until the end`; `change is extremely expensive` with no path back to an earlier phase; and `risk surfaces late`, in testing, when it is most costly to fix.
-
-    - Where it is still correct to use: fixed, published rules such as a government pay scale; tenders demanding a complete specification and a firm price; safety-critical systems; and small, short projects. Elsewhere, `Incremental`, `Spiral` or `Agile` address Waterfall's central weakness — `feedback that arrives too late to act on`.
-
-## 21. (খ) Software maintenance এর সাথে কী কী বিষয় জড়িত, তা আলোচনা করুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 603 (ET: N/A)]*
-
-Answer: (Answered in English, as required for IT topics.) What software maintenance is
-    - `Software maintenance` is all the work done on a software product `after it has been delivered` — correcting faults, adapting it to a changed environment, improving it, and keeping it fit to run. It is not an afterthought: it consumes `60 to 80 per cent` of a product's total lifetime cost, more than all the development phases combined.
-
-    What maintenance involves — the four types
-    ```
-       1. CORRECTIVE MAINTENANCE   (about 20 %)
-            Fixing defects found once the system is in use - a wrong
-            calculation, a crash, a report that prints the wrong total.
-            REACTIVE : it responds to a reported fault.
-
-       2. ADAPTIVE MAINTENANCE     (about 25 %)
-            Changing the software because its ENVIRONMENT changed, not
-            because it is faulty :
-              a new operating system or browser version
-              a database upgrade
-              a change in tax law or a new VAT rate
-              a new hardware platform
-
-       3. PERFECTIVE MAINTENANCE   (about 50 %)
-            Adding features and improving performance or usability at
-            the users' request. THE LARGEST SHARE - because a system in
-            use keeps attracting new demands.
-
-       4. PREVENTIVE MAINTENANCE   (about  5 %)
-            Restructuring the code to stop future problems -
-            refactoring, removing duplication, updating documentation,
-            replacing an obsolete library. It fixes nothing visible
-            today ; it lowers tomorrow's cost.
-    ```
-
-    The activities involved
-    ```
-       - understanding the existing code, often written by others
-       - impact analysis - what else breaks if this is changed
-       - modifying the code and the design ; REGRESSION TESTING to
-         prove nothing else broke
-       - updating the SRS, design document and user manual
-       - a CHANGE CONTROL process : request -> analyse -> approve ->
-         implement -> test -> release
-    ```
-
-    Why it is difficult and costly: the original developers have usually `left` with the knowledge; documentation is often out of date; years of patches degrade the structure (`software ageing`); a change in one module can break another unpredictably.
-
-    Cost is reduced by building `high cohesion, low coupling` and an automated test suite during development, and by `refactoring` regularly and using version control and a formal change process during maintenance. Related terms: `re-engineering` (rebuilding an old system's structure while keeping its function) and `reverse engineering` (recovering the design from code when documentation is lost).
-
-   রক্ষণাবেক্ষণের ধরনগুলো
-   ![The categories of software maintenance — corrective, adaptive, perfective and preventive — with their relative share of maintenance effort](images/software-maintenance-gfg.webp)
-
-   *চার ধরনের maintenance — **Corrective** (ত্রুটি সারানো), **Adaptive** (নতুন OS, হার্ডওয়্যার বা আইনের সঙ্গে খাপ খাওয়ানো), **Perfective** (কার্যক্ষমতা ও নতুন সুবিধা যোগ করা), **Preventive** (ভবিষ্যতের সমস্যা ঠেকাতে কোড পরিষ্কার করা)। লক্ষ্য করার বিষয় — মোট খরচের বড় অংশই perfective ও adaptive, নিছক বাগ সারানো নয়। (Diagram: GeeksforGeeks, "Software Maintenance".)*
-
-## 22. (ক) Waterfall model বিস্তারিত বর্ণনা করুন। এই model এর সুবিধা এবং সীমাবদ্ধতাগুলো উল্লেখ করুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 620 (ET: N/A)]*
-
-Answer: (Answered in English, as required for IT topics.) The Waterfall model in detail
-    - The `Waterfall model` is the classical `linear sequential` model, proposed by Winston Royce in 1970. Every phase is completed and formally approved before the next begins, and the output of one phase is the input to the next. Progress flows downward only — hence the name.
-
-    The phases
-    ![The waterfall model: requirement gathering and analysis, system design, implementation, integration and testing, deployment and maintenance, in a strict one-way sequence](images/waterfall-model-gfg.webp)
-
-    *Working software appears only near the very end, so a misunderstood requirement stays hidden for months. (Diagram: GeeksforGeeks, "Waterfall Model — Software Engineering".)*
-    1. `Requirement gathering and analysis` — requirements collected via interviews, questionnaires and existing documents; `functional` separated from `non-functional`. Output: SRS, signed off and then frozen.
-    2. `System design` — high-level (architecture, modules, database, technology) and low-level (algorithms, data structures, interfaces, screens). Output: design document, ER/DFD/UML diagrams.
-    3. `Implementation` — code translated module by module, each unit tested by its developer.
-    4. `Integration and testing` — modules combined, then integration, system and acceptance testing (by the customer).
-    5. `Deployment` — installed at the customer's site, data migrated, users trained, goes live.
-    6. `Maintenance` — corrective, adaptive, perfective and preventive changes over the system's working life.
-
-    Advantages: `simple to understand and manage` (clear deliverables, a review gate at each boundary); `well documented`, suiting contracts and audits; `easy to estimate and price`, since scope is fixed at the start — why public tenders often demand it; and it works well when requirements are `fixed and completely understood`.
-
-    Limitations: requirements must be `frozen` after analysis, though customers only discover what they want once they see something working; `no working software until very late`; `change is extremely expensive`, with no route back to a finished phase; `risk surfaces late`, in testing, the most expensive point to find an error; and it is `unsuitable for long projects`, where the business changes while the project runs.
-
-    - Where it remains the right choice: fixed, published rules such as a gazetted pay scale; contracts or regulators demanding a complete specification and firm price; safety-critical systems; and small, short projects. Elsewhere, `Incremental`, `Spiral` and `Agile` exist precisely to fix Waterfall's central defect — `feedback that arrives too late to act on`.
-
-## 23. (ক) Software development এর Agile পদ্ধতির মূলনীতিগুলো লিখুন। *[Software Assistant Programmer 13.10.2022 CMPCT 706 (ET: N/A)]*
-
-Answer: (Answered in English, as required for IT topics.) The `Agile Manifesto` (2001) states four `values` and twelve `principles`. The principles are the working rules that follow from the values.
-
-    The four values
-    ```
-       Individuals and interactions  over  processes and tools
-       Working software              over  comprehensive documentation
-       Customer collaboration        over  contract negotiation
-       Responding to change          over  following a plan
-
-       The right-hand items still have value ; the left-hand ones have
-       MORE. Agile does not discard documentation, plans or contracts.
-    ```
-
-    The twelve principles
-    ```
-        1. Satisfy the customer through EARLY, CONTINUOUS DELIVERY.
-        2. WELCOME CHANGING REQUIREMENTS, even late.
-        3. DELIVER WORKING SOFTWARE FREQUENTLY (weeks, not months).
-        4. Business people and developers WORK TOGETHER DAILY.
-        5. Build around MOTIVATED INDIVIDUALS ; TRUST them.
-        6. FACE-TO-FACE CONVERSATION is most efficient.
-        7. WORKING SOFTWARE is the primary measure of progress.
-        8. SUSTAINABLE DEVELOPMENT - a pace the team can keep up forever.
-        9. Continuous attention to TECHNICAL EXCELLENCE and good design.
-       10. SIMPLICITY - maximise the work NOT done.
-       11. Best designs emerge from SELF-ORGANISING TEAMS.
-       12. The team REFLECTS and ADJUSTS regularly - the RETROSPECTIVE.
-    ```
-    ![The Scrum cycle: product backlog, sprint planning, sprint backlog, a one to four week sprint with daily stand-ups, a shippable increment, sprint review and retrospective, looping back to the backlog](images/scrum-cycle-gfg.webp)
-
-    *The sprint length is fixed. If the work does not fit, the work is cut — never the sprint. (Diagram: GeeksforGeeks, "Scrum (software development)".)*
-    - These are put into practice by frameworks such as `Scrum`, `Kanban` and `Extreme Programming`.
-
-## 24. (খ) Software development এর Waterfall model এর অসুবিধাগুলো কী কী? *[Software Assistant Programmer 13.10.2022 CMPCT 706 (ET: N/A)]*
-
-Answer: (Answered in English, as required for IT topics.) Disadvantages of the Waterfall model
-    1. `Requirements frozen at the start` — customers really discover what they want only once they `see` something working.
-    2. `No working software until very late` — the customer sees nothing until testing, often months later.
-    3. `Change is extremely expensive`
-    ```
-       Cost of fixing an error, by the phase where it is FOUND :
-
-         Requirements   1        Testing        50
-         Design         5        After release  100+
-         Coding        10
-    ```
-    4. `No way back to an earlier phase` — an error in analysis is carried through the entire project.
-    5. `Risk discovered late` — an integration failure or missed performance target surfaces only in testing.
-    6. `Testing happens only at the end` — defects accumulate and arrive in one crushing batch.
-    7. `Poor for long projects` — the business changes underneath a long project.
-    8. `Customer idle in the middle` — no involvement between SRS sign-off and acceptance testing.
-    9. `Progress measured by documents` — can look healthy while the product is in trouble.
-    10. `Not suited to unclear or research-type work` — the first phase cannot complete if requirements are not known.
-
-    Waterfall is still correct for requirements fixed and published (a gazetted pay scale), a tender demanding a full specification, safety-critical systems, or small/short projects.
-    - `Incremental`/`Agile` deliver working software early so feedback is cheap; `Spiral` adds risk analysis each loop; the `V-model` pairs each phase with its test level from the start.
-
-   Where waterfall breaks
-   ![The waterfall model as a strict top-down sequence of phases, each completed before the next starts](images/waterfall-model-gfg.webp)
-
-   *অসুবিধাগুলো সবই এই একমুখী কাঠামো থেকে আসে — পেছনে ফেরা কঠিন, requirement শুরুতেই চূড়ান্ত করতে হয়, কার্যকর সফটওয়্যার দেখা যায় একেবারে শেষে, testing দেরিতে হওয়ায় ত্রুটি ধরা পড়ে দেরিতে এবং সারানো ব্যয়বহুল হয়, আর বড় ও দীর্ঘমেয়াদি প্রকল্পে ঝুঁকি বেশি। (Diagram: GeeksforGeeks, "Waterfall Model".)*
-
-## 25. (খ) System/Model Prototype বলতে কী বুঝায়? Product ও Process এর মধ্যে সম্পর্ক কী? *[Software Assistant Programmer 13.10.2022 CMPCT 710 (ET: N/A)]*
-
-Answer: (Answered in English, as required for IT topics.) What a prototype is
-    - A `prototype` is a working but incomplete model of a system, built quickly so users can `see and use` it before the real system is developed. Its purpose is to settle unclear requirements — users can rarely describe what they want, but they can always react to something in front of them.
-    ![The prototyping model: requirement gathering, quick design, build prototype, customer evaluation and refinement looping until the customer is satisfied, then engineer the final product](images/prototyping-model-gfg.webp)
-
-    *The loop between "build prototype" and "customer evaluates" is the heart of the model — it is repeated until the customer finally says "yes, this is what I meant". (Diagram: GeeksforGeeks, "Software Engineering — Prototyping Model".)*
-    ```
-       The cycle : build -> show -> get feedback -> refine -> repeat
-       until the requirements are clear, THEN build the real product.
-    ```
-
-    Types of prototype
-    ```
-       THROWAWAY (rapid) prototype
-            Built only to clarify requirements, then DISCARDED. The
-            real system is built properly from scratch.
-
-       EVOLUTIONARY prototype
-            Refined again and again until it BECOMES the final product.
-
-       INCREMENTAL prototype
-            Separate prototypes for separate modules, later combined.
-
-       EXTREME prototype - for web work : a static UI first, then the
-            services behind it, then the real logic.
-    ```
-    - Advantages: misunderstandings are caught `early`, the user is involved from the start, and missing requirements are discovered before coding begins.
-    - Disadvantages: users may mistake the prototype for a finished product; the quick-and-dirty code invites poor structure if it is kept; and the cycle can run on indefinitely if nobody stops it.
-
-    The relation between product and process
-    ```
-       PROCESS  =  HOW the software is built - the activities, their
-                   order and standards (SDLC, Waterfall, Agile, reviews).
-       PRODUCT  =  WHAT is produced - the software plus its SRS, design
-                   docs, source code, test reports and user manual.
-
-       PROCESS  ------ produces ------>  PRODUCT
-          ^                                 |
-          +------- feedback improves -------+
-    ```
-    - `Product quality depends on process quality` — a disciplined process (reviews, standards, testing) produces a better product than a chaotic one, however skilled the individuals.
-    - `The product measures the process` — defect density, rework and delay are the evidence used to judge it.
-    - `Feedback runs both ways` — defects found lead to process improvement, exactly what an Agile `retrospective` does.
-    - `The process must suit the product` — a safety-critical product needs a heavy, formal process; a small web app does not.
-    - This is the idea behind `CMM`/`CMMI`, rating process maturity level 1 (chaotic) to 5 (continuously improving) — a mature process makes a good product `likely`, not certain.
-
-## 26. (b) What is SDLC? Define the activities of the design phase in SDLC. *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CMPCT 690 (ET: N/A)]*
-
-Answer: What SDLC is
-    - `SDLC` — the `Software Development Life Cycle` — is the structured process a software product follows from the first idea to final retirement, divided into ordered phases so that cost, schedule and quality stay under control.
-    ```
-       Planning -> Requirement analysis -> DESIGN -> Coding -> Testing
-                -> Deployment -> Maintenance
-    ```
-
-    Activities of the design phase
-    - The design phase answers `how` the system will be built, using the `SRS` from the analysis phase as its input. It is split into two levels.
-
-    (a) High-level design — architectural design
-    ```
-       - choose the overall ARCHITECTURE : layered , client-server ,
-         MVC , microservices
-       - decompose the system into MODULES and fix what each one does
-       - define the INTERFACES between modules, and design the DATABASE
-         (entities, relationships, keys -> ER DIAGRAM) and data flow
-         (-> DFD)
-       - choose the technology stack, and decide how NON-FUNCTIONAL
-         requirements are met - performance, security, availability
-    ```
-
-    (b) Low-level design — detailed design
-    ```
-       - design the ALGORITHM and logic inside each module, and the
-         DATA STRUCTURES and exact function signatures
-       - design the SCREENS/reports and INPUT VALIDATION/error handling
-    ```
-
-    Also part of the phase: a `design review` with the team/customer, a `traceability matrix` linking SRS requirements to design elements, and the `SDD` (Software Design Document) as output.
-
-    The design must follow: `modularity` (independent pieces), `abstraction` (hide detail behind an interface), `high cohesion` (one job per module), `low coupling` (minimal inter-module dependence), `information hiding` and `reusability`.
-    ```
-    SRS (from the analysis phase)
-             |
-    HIGH-LEVEL DESIGN (HLD)         "what are the pieces?"
-      - overall architecture
-      - list of modules and how they talk to each other
-      - database tables and relationships
-      - technology choices
-             |
-    LOW-LEVEL DESIGN (LLD)          "how does each piece work?"
-      - algorithm and logic inside each module
-      - interface of each function
-      - screen layouts and report formats
-             |
-    Software Design Document (SDD)  -> handed to the coding phase
-    ```
-    - Why this phase carries such weight: a design error is `five times` costlier to fix than a requirement error and `ten times` costlier once coded. `Low coupling and high cohesion`, decided here, determine how expensive the system will be to maintain for life.
-
-   The life cycle in full
-   ![The phases of the software development life cycle — planning, requirement analysis, design, implementation, testing, deployment and maintenance — shown in order as a cycle](images/sdlc-phases.webp)
-
-   *SDLC is the structured path every software project follows from idea to retirement. The **design phase** turns the SRS into a blueprint: **architectural design** (the modules and how they connect), **interface design** (screens and APIs), **data design** (the database schema), and **detailed design** (the logic inside each module). Its output is the design document the coders build from. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
-
-## 27. Explain software development life cycle (SDLC). *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 678 (ET: N/A)]*
-
-Answer: The `Software Development Life Cycle (SDLC)` is the structured process a software product follows from the first idea to final retirement. The work is divided into ordered phases, each with a defined input, output and review, so that cost, schedule and quality remain controllable.
-
-    Why it exists
-    ```
-       Cost of fixing an error, by the phase where it is FOUND :
-
-         Requirements   1        Testing        50
-         Design         5        After release  100+
-         Coding        10
-
-       A defined life cycle catches errors at the CHEAP end. That is
-       its entire justification.
-    ```
-
-    The phases
-    ![The six phases of the software development life cycle: planning and feasibility, requirement analysis, design, coding, testing and deployment](images/sdlc-phases.webp)
-
-    *The feasibility study sits inside the first phase: it answers "should we build this at all?" before any money is spent on design. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
-    1. `Planning and feasibility` — scope, budget, schedule, team; technical/economic/operational/schedule/legal feasibility tested; project can still be stopped here, cheaply.
-    2. `Requirement analysis` — functional vs non-functional requirements gathered; output the `SRS`, signed off by the customer.
-    3. `Design` — high-level (architecture, modules, database) and low-level (algorithms, interfaces, screens).
-    4. `Coding` — modules written against the design, under version control and code review.
-    5. `Testing` — unit -> integration -> system -> acceptance (by the customer, the formal sign-off).
-    6. `Deployment` — install, migrate data, train users, go live (`direct`/`parallel`/`pilot`/`phased`).
-    7. `Maintenance` — corrective, adaptive, perfective, preventive changes; `60-80%` of total lifetime cost.
-
-    - The same phases are arranged differently by different models: `Waterfall` runs them once, in order; `Iterative/Incremental` repeats the cycle per release; `Spiral` adds risk analysis each loop; `Prototype` builds a throwaway model first; `V-Model` pairs each phase with a test level; `Agile` compresses the cycle into a 1-4 week sprint. The choice depends on `how well requirements are known`: fixed — Waterfall; unclear/changing — Agile/Incremental; large and risky — Spiral.
-
-## 28. How does agile methodology used in software development differ from that of waterfall methodology? Explain in brief. *[BICIC Assistant Programmer 2022 CMPCT 632 (ET: BUET)]*
-
-Answer: How Agile differs from Waterfall
-
-    | Point | Waterfall | Agile |
-    |---|---|---|
-    | Approach | `Sequential` — one phase after another | `Iterative` and incremental |
-    | Requirements | `Frozen` after analysis | A `living backlog`, re-prioritised each sprint |
-    | Delivery | `Once`, at the very end | Working software every `1–4 weeks` |
-    | Customer involvement | Start and end only | `Continuous` — a Product Owner in the team |
-    | Testing | A single phase `at the end` | `Inside every sprint` |
-    | Cost of change | `Very high` | `Low` |
-    | Documentation | Heavy and formal | Light — "just enough" |
-    | Team | Specialised, hierarchical | `Cross-functional`, self-organising |
-    | Risk discovery | `Late`, in testing | `Early`, at each sprint review |
-    | Progress measured by | Documents and phases completed | `Working software` |
-
-    The structural difference
-    ```
-    WATERFALL                                    AGILE
-    ---------------------------------            ---------------------------------
-    Requirements -> Design -> Code ->            Backlog
-    Test -> Deploy    (one pass)                    |
-                                                 +-> Sprint (1-4 weeks)
-    requirements frozen at the start             |     |
-    customer sees it once, at the end            |  working increment
-    change is expensive                          |     |
-    heavy documentation                          +-- review + feedback
-                                                       (repeat)
-                                                 requirements may change
-                                                 customer sees it every sprint
-                                                 change is welcomed
-                                                 working software over documents
-    ```
-    ```
-       WATERFALL does each phase ONCE, for the WHOLE product.
-       AGILE does ALL the phases EVERY SPRINT, for a SMALL SLICE of
-       the product.
-
-       That single structural change is the source of every other
-       difference between them.
-    ```
-
-    Why it matters in practice
-    ```
-       Cost of fixing an error, by the phase where it is FOUND :
-
-         Requirements   1        Testing        50
-         Design         5        After release  100+
-         Coding        10
-
-       Waterfall tests ONCE, at the end - the most expensive point.
-       Agile tests CONTINUOUSLY, so errors are caught while cheap.
-    ```
-
-    The Agile values that drive it
-    ```
-       Individuals and interactions  over  processes and tools
-       Working software              over  comprehensive documentation
-       Customer collaboration        over  contract negotiation
-       Responding to change          over  following a plan
-
-       The right-hand items still have value ; the left-hand ones have
-       MORE. Agile does not discard documentation or planning.
-    ```
-
-    - Where each one wins: `Waterfall` for fixed, published requirements, fixed-price tenders, and safety-critical or heavily regulated systems. `Agile` where requirements are unclear or changing, the customer can stay involved, and early delivery matters. Large organisations usually run a `hybrid` — Waterfall planning and contract up front, Agile sprints for the build.
-
-   How the two differ
-   ![Short repeated agile iterations, each one a complete cycle of plan, build and test](images/agile-model-gfg.webp)
-
-   ***Agile** — iterative, incremental, welcomes change, continuous testing, working software every sprint, customer involved throughout. **Waterfall** — sequential, phase-gated, change is expensive, testing only after implementation, software delivered once at the end, customer involved mainly at the start. (Diagram: GeeksforGeeks, "Agile Development Models".)*
-
-## 29. Software engineering এ ফিজিবিলিটি স্ট্যাড্যির ৭টি ধাপ বর্ণনা কর। *[BTCL Junior Assistant Manager 2022 CMPCT 640 (ET: BUET)]*
-
-Answer: (Answered in English, as required for IT topics.) A `feasibility study` decides whether a proposed software project is `worth doing` before any money is committed to it. It is carried out in the planning phase and ends in a recommendation: proceed, revise the scope, or abandon.
-
-    The seven steps
-    ```
-    1. Information assessment   - what does the existing system do, what is wanted
-             |
-    2. Information collection   - interviews, documents, observation, site visits
-             |
-    3. Preliminary report       - first rough picture of the problem and the options
-             |
-    4. Formulate alternatives   - two or three different ways of solving it
-             |
-    5. Feasibility analysis     - TELOS: Technical, Economic, Legal,
-             |                           Operational, Schedule
-    6. Final report             - the recommended option, with cost and benefit
-    ```
-    1. `Information assessment` — understand the problem: what is wrong with the present system, what the new one should do, and the constraints of budget, time and law.
-    2. `Information collection` — gather facts through interviews, questionnaires, observation, and study of existing documents and similar systems.
-    3. `Preliminary report` — write down the problem statement, objectives, scope and alternatives being considered.
-    4. `Proposal formulation` — draw up two or three alternatives (build in-house, buy, outsource, upgrade), each with technology, cost and timeline.
-    5. `Feasibility analysis` — test each alternative against five kinds of feasibility: `technical`, `economic` (cost-benefit, ROI), `operational`, `schedule` and `legal`.
-    6. `Evaluation and comparison` — score alternatives against these criteria and choose the best one.
-    7. `Final report and recommendation` — the feasibility report, with a clear `go` / `revise` / `no go` recommendation.
-
-    - Why it matters: this is the cheapest point at which a bad project can be stopped — cancelling here costs weeks; discovering the same problem after deployment costs the whole project budget. (Textbooks vary on the count — five to eight steps — but the five kinds of feasibility are standard.)
-
-   কোথায় ফিজিবিলিটি স্টাডি বসে
-   ![The SDLC phases in order, beginning with planning and feasibility study before requirement analysis](images/sdlc-phases.webp)
-
-   *ফিজিবিলিটি স্টাডি SDLC-র **একেবারে শুরুতে**, planning পর্যায়ে হয় — প্রকল্পটি আদৌ করা সম্ভব কি না, লাভজনক কি না, তা নির্ধারণ করে। পাঁচটি সাধারণ দিক — **technical, economic, legal, operational, schedule** feasibility। (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
-
-## 30. What is full meaning of SDLC? *[CAAB Assistant Programmer (AP) 2022 CMPCT 726 (ET: N/A)]*
-
-    Answer: **`SDLC` stands for `Software Development Life Cycle`.**
-
-    What it means
-    - It is the **structured process a software product follows from the first idea to its final retirement**, divided into ordered phases with a defined deliverable at the end of each one.
-    - The purpose of dividing the work this way is control: cost, schedule and quality can be measured at each phase boundary instead of only at the end.
-    - Some books expand it as **System Development Life Cycle** — the same idea applied to a whole information system (hardware, people and procedures as well as software) rather than to software alone.
-
-    The phases
-    ```
-       1. Planning and feasibility study   - should we build it at all? scope, cost, risk
-       2. Requirement analysis             - what exactly must it do?   -> SRS
-       3. Design                           - how will it be built?      -> HLD + LLD
-       4. Implementation (coding)          - write the code
-       5. Testing                          - does it meet the SRS?
-       6. Deployment                       - release it to real users
-       7. Maintenance                      - fix, adapt and improve it in service
-    ```
-
-| Phase | Main deliverable |
-|---|---|
-| Planning and feasibility | feasibility report, project plan |
-| Requirement analysis | **SRS** (Software Requirement Specification) |
-| Design | design document (HLD and LLD), database schema |
-| Implementation | source code, unit-tested modules |
-| Testing | test reports, defect log |
-| Deployment | the running system, user manuals, training |
-| Maintenance | patches, upgrades, change requests |
-
-    Points to note
-    - The SDLC is the **skeleton**; Waterfall, Spiral, Incremental and Agile are different ways of **walking through** it. The phases are the same; what changes is how many times you repeat them and in what order.
-    - **Maintenance is the longest and most expensive phase**, usually taking more than half of the total lifetime cost — a fact most students underestimate.
-    - The cost of fixing a defect rises sharply with each phase it survives.
-
-   The seven phases
-   ![The SDLC phases in sequence: planning, requirement analysis, design, coding, testing, deployment and maintenance](images/sdlc-phases.webp)
-
-   ***SDLC = Software Development Life Cycle.*** It is the agreed sequence of phases a project passes through, so that work is planned, reviewed and documented instead of improvised. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
-
-## 31. Difference between Waterfall Model and Spiral Model. *[BDCCL Assistant Engineer (Network) 2022 CMPCT 741 (ET: N/A)]*
-
-Answer: Difference between the Waterfall model and the Spiral model
-
-    | Point | Waterfall model | Spiral model |
-    |---|---|---|
-    | Approach | `Linear sequential` — each phase once | `Iterative` — the cycle repeats in loops |
-    | Risk handling | `None` explicitly | `Risk analysis in every loop` — its defining feature |
-    | Requirements | `Frozen` after analysis | Refined at each loop |
-    | Customer involvement | Start and end only | `After every loop`, at the review |
-    | Prototypes | Not used | `Built in each loop` to resolve risk |
-    | Cost | `Low` overhead | `High` — repeated analysis and prototyping |
-    | Suited to | Small projects, fixed requirements | `Large, costly, high-risk` projects |
-    | Documentation | Heavy and formal | Heavy, plus risk reports |
-    | Change | Very expensive | Absorbed in the next loop |
-    | Number of phases | Fixed | `Not fixed` — loops continue until done |
-    | Proposed by | Winston Royce, 1970 | Barry Boehm, 1986 |
-
-    Waterfall
-    ![The waterfall model: requirements, design, coding, testing, deployment and maintenance arranged as a one-way cascade](images/waterfall-model-gfg.webp)
-
-    *Six phases, each one finished and signed off before the next begins. (Diagram: GeeksforGeeks, "Waterfall Model — Software Engineering".)*
-
-    Spiral — four quadrants per loop
-    ```
-       +---------------+------------------+
-       |  1. DETERMINE |  2. IDENTIFY AND |
-       |   OBJECTIVES  |   RESOLVE RISKS  |
-       |               |   (prototype)    |
-       +---------------+------------------+
-       |  4. PLAN the  |  3. DEVELOP AND  |
-       |  next loop    |     VERIFY       |
-       +---------------+------------------+
-
-       cost and progress increase OUTWARD with each loop :
-         loop 1 concept -> loop 2 requirements -> loop 3 design
-         -> loop 4 build and test
-    ```
-
-    - Essential difference: `Waterfall` is `document-driven` — the next phase begins when the previous document is approved, so risk is not addressed and appears in testing, the most expensive place. `Spiral` is `risk-driven` — what to do next is decided by asking which risk is largest, and a doomed project can be stopped at a loop review.
-    - Where each is used: `Waterfall` for small projects with fixed, published requirements and a fixed-price contract; `Spiral` for large, long, expensive systems where the risk of failure is itself the main problem — defence, aerospace, core banking.
-
-## 32. What is the principles of agile method? *[Pubali Bank Limited; Assistant Engineer (SD) 2022 CMPCT 757 (ET: N/A)]*
-
-Answer: The `Agile Manifesto` (2001) lists twelve principles, which follow from its four values.
-
-    The twelve principles
-    ```
-       1. Satisfy the customer through EARLY and CONTINUOUS DELIVERY of
-          valuable software.
-
-       2. WELCOME CHANGING REQUIREMENTS, even late in development.
-          Change is a competitive advantage, not a planning failure.
-
-       3. DELIVER WORKING SOFTWARE FREQUENTLY - every couple of weeks
-          to a couple of months, preferring the shorter interval.
-
-       4. Business people and developers must WORK TOGETHER DAILY.
-
-       5. Build projects around MOTIVATED INDIVIDUALS. Give them the
-          environment and support they need, and TRUST them.
-
-       6. FACE-TO-FACE CONVERSATION is the most efficient way to convey
-          information within a team.
-
-       7. WORKING SOFTWARE is the primary measure of progress - not
-          documents written or phases completed.
-
-       8. Promote SUSTAINABLE DEVELOPMENT - a pace the team can keep up
-          indefinitely. No crunch, no burnout.
-
-       9. Continuous attention to TECHNICAL EXCELLENCE and good design
-          enhances agility. Poor code slows every future sprint.
-
-      10. SIMPLICITY - maximising the work NOT done - is essential.
-
-      11. The best architectures, requirements and designs emerge from
-          SELF-ORGANISING TEAMS.
-
-      12. At regular intervals the team REFLECTS on how to become more
-          effective and ADJUSTS accordingly - the RETROSPECTIVE.
-    ```
-
-    The four values they rest on
-    ```
-       Individuals and interactions  over  processes and tools
-       Working software              over  comprehensive documentation
-       Customer collaboration        over  contract negotiation
-       Responding to change          over  following a plan
-
-       The right-hand items still have value ; the left-hand ones have
-       MORE.
-    ```
-
-    How they appear in practice
-    ![The Scrum cycle: product backlog feeding sprint planning, a one to four week sprint, a working increment, then review and retrospective looping back](images/scrum-cycle-gfg.webp)
-
-    *Scrum delivers a potentially shippable increment at the end of every sprint, not only at the end of the project. (Diagram: GeeksforGeeks, "Scrum (software development)".)*
-    ```
-       Principles 1 and 3 -> an increment delivered every sprint
-       Principle  2       -> the backlog is re-prioritised each sprint
-       Principles 4 and 6 -> the daily stand-up ; a Product Owner
-                             sitting with the team
-       Principle  7       -> the sprint review demonstrates RUNNING
-                             SOFTWARE, not slides
-       Principle  9       -> TDD , code review , continuous integration
-       Principle 12       -> the retrospective at the end of each sprint
-    ```
-    - The frameworks that implement these principles are `Scrum`, `Kanban`, `Extreme Programming (XP)` and `SAFe`. Agile is the philosophy; those are the methods.
-
-## 33. From the diagram write down the process of prototype development. *[Pubali Bank Limited; Assistant Engineer (SD) 2022 CMPCT 758 (ET: N/A)]*
-
-Answer: The question refers to a diagram that was not captured with it, so the standard `prototype model` process is described. Any diagram of this model shows the same cycle.
-
-    The process
-    ![The prototyping model: requirement gathering, quick design, build the prototype, customer evaluation, refine, and finally engineer and maintain the product](images/prototyping-model-gfg.webp)
-
-    *Use it when the customer cannot describe what they want but will recognise it when they see it. (Diagram: GeeksforGeeks, "Software Engineering — Prototyping Model".)*
-    1. `Requirement gathering` (rough) — agree broad objectives; details are deliberately left open.
-    2. `Quick design` — a fast design covering only what the user will `see`; internal structure is ignored.
-    3. `Build the prototype` — a working but incomplete model, built rapidly, not necessarily efficient.
-    4. `Customer evaluation` — users actually use it and say what is wrong, missing or unnecessary.
-    5. `Refine` — feedback sharpens the requirements; steps 2-5 repeat until satisfied.
-    6. `Engineer the product` — once requirements are clear, the real system is built properly.
-    7. `Test and deliver` — unit, integration, system, acceptance testing, then deployment.
-    8. `Maintenance` — corrective, adaptive, perfective, preventive changes.
-
-    Types: `throwaway` (discarded once requirements are clear), `evolutionary` (refined into the final product), `incremental` (separate prototypes per module) and `extreme` (for web: UI, then services, then logic).
-
-    - Advantages: misunderstandings caught early, the user involved from the start, missing requirements found before coding. Disadvantages: the customer may mistake it for the finished product; quick-and-dirty code, if kept, gives a poorly structured system; the cycle can run on indefinitely.
-    - Use it when requirements are unclear or the UI is heavily interactive; avoid it when requirements are already fixed, or the project is too small to justify the extra work.
-
-## 34. From the diagram write down the software evolution. *[Pubali Bank Limited; Assistant Engineer (SD) 2022 CMPCT 760 (ET: N/A)]*
-
-Answer: The question refers to a diagram that was not captured with it, so the standard `software evolution` process is described. Any textbook diagram of software evolution shows the same cycle.
-
-    What software evolution is
-    - `Software evolution` is the continual process of developing a software product and then `changing it repeatedly` over its working life to keep it useful. A useful system is never finished — it must change or it becomes obsolete.
-
-    The process
-    ```
-    Existing system in use
-             |
-    Change requests          (bug reports, new rules, new hardware)
-             |
-    Impact analysis          which modules are affected, how much will it cost
-             |
-    Release planning         group the changes into one planned release
-             |
-    Implement the changes    code, review, regression-test
-             |
-    Release the new version  -> and the cycle starts again
-    ```
-    1. `Change requests` arrive from users, management, changed law, or defects found in operation.
-    2. `Impact analysis` — what modules are affected, what it will cost, what it might break; poor-value requests are rejected here.
-    3. `Release planning` — accepted requests are grouped into a release and prioritised against the budget.
-    4. `System implementation` — changes are designed, coded, and `regression tested` to prove nothing else broke.
-    5. `Release` — deployed, documentation updated, users informed — then the cycle begins again.
-
-    Types of change: `corrective` (~20%, fix defects), `adaptive` (~25%, new OS/law), `perfective` (~50%, the largest share — new features/performance), `preventive` (~5%, restructuring).
-
-    Lehman's laws: `continuing change` — a program in real use must change or become less useful; `increasing complexity` — its structure degrades unless deliberately maintained; `conservation of familiarity` — the amount of change per release stays roughly constant.
-
-    Stages of a system's life: `development` (initial build) -> `evolution` (regular releases, team still understands it) -> `servicing` (only essential fixes, understanding fading) -> `phase-out` (run until replaced). `Low coupling/high cohesion`, a maintained test suite and regular `refactoring` keep a system in `evolution` longer; neglecting them makes `re-engineering` eventually cheaper than continued patching.
-
-## 35. (খ) SDLC diagram সহ বর্ণনা করুন। SDLC এর মেজর phases গুলি কী? *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 CMPCT 779 (ET: N/A)]*
-
-Answer: (Answered in English, as required for IT topics.) What SDLC is
-    - `SDLC` — the `Software Development Life Cycle` — is the structured process a software product follows from the first idea to final retirement, divided into ordered phases so that cost, schedule and quality remain controllable.
-
-    Diagram
-    ![The six phases of the software development life cycle: planning and feasibility, requirement analysis, design, coding, testing and deployment](images/sdlc-phases.webp)
-
-    *The same six phases appear in every model; what changes between models is how many times you go round them. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
-    The major phases
-    1. `Planning and feasibility` — fix scope, budget, schedule, team; test technical/economic/operational/schedule/legal feasibility.
-    2. `Requirement analysis` — gather user needs; separate `functional` from `non-functional`. Output: `SRS`, signed off by the customer.
-    3. `Design` — high-level (architecture, modules, database) and low-level (algorithms, interfaces, screens). Output: SDD, ER/DFD/UML diagrams.
-    4. `Coding` — design turned into source code, module by module, under version control.
-    5. `Testing` — unit -> integration -> system -> acceptance (by the customer, the formal sign-off).
-    6. `Deployment` — install live, migrate data, train users (`direct`/`parallel`/`pilot`/`phased`).
-    7. `Maintenance` — corrective, adaptive, perfective, preventive change; `60-80%` of total lifetime cost.
-
-    - Why the order matters: the cost of correcting an error rises steeply with the phase where it is found — `1` in requirements, `10` in coding, `100+` after release. A defined life cycle exists to catch errors at the cheap end.
-
-## 36. (ii) Software development এর Agile Method সম্পর্কে আলোচনা করুন। *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CMPCT 784 (ET: N/A)]*
-
-Answer: (Answered in English, as required for IT topics.) What the Agile method is
-    - `Agile` is an approach in which software is built in short, repeated cycles called `sprints`, each producing `working software`, with the customer involved throughout. It was set out in the `Agile Manifesto` of 2001. It is a philosophy rather than a single method.
-    ![The Scrum cycle: product backlog, sprint planning, a one to four week sprint, a working increment, review and retrospective, looping back to the backlog](images/scrum-cycle-gfg.webp)
-
-    *Everything the team will ever build sits in one ordered list, the product backlog; a sprint simply takes the top few items. (Diagram: GeeksforGeeks, "Scrum (software development)".)*
-    ```
-       Every sprint contains ANALYSIS, DESIGN, CODING and TESTING - a
-       complete mini life cycle, for a small slice of the product.
-       That single structural change is what separates Agile from
-       Waterfall.
-    ```
-
-    Its four values
-    ```
-       Individuals and interactions  over  processes and tools
-       Working software              over  comprehensive documentation
-       Customer collaboration        over  contract negotiation
-       Responding to change          over  following a plan
-
-       The right-hand items still have value ; the left-hand ones have
-       MORE. Agile does not discard documentation or planning.
-    ```
-
-    How a sprint runs — Scrum, the commonest framework
-    - Roles: `Product Owner` (owns/prioritises the backlog), `Scrum Master` (removes obstacles), `Development Team` (self-organising).
-    - Events: `sprint planning`, `daily stand-up`, `sprint review` (demo working software), `retrospective`.
-    - Artefacts: `product backlog`, `sprint backlog`, the `increment`, and a `burndown chart`.
-
-    Advantages: working software every `1-4 weeks`; change is welcomed via backlog re-prioritisation; defects found early and cheap; risk surfaces at each sprint review; high customer satisfaction.
-
-    Disadvantages: `light documentation` hurts later maintenance; `cost/scope cannot be fixed in advance` — a problem for fixed-price tenders; `scope creep` without a disciplined Product Owner; needs a continuously available customer and a skilled team.
-
-    - Frameworks built on Agile: `Scrum`, `Kanban`, `Extreme Programming`, `SAFe`. Large institutions typically run a `hybrid` — Waterfall planning up front, Agile sprints for the build.
-
-## 37. (a) What is Agile? Mentionits four values. *[BPSC Workshop Maintenance Engineer (CSE) 2021 CMPCT 796 (ET: N/A)]*
-
-Answer: What Agile is
-    - `Agile` is an approach to software development in which the product is built in short, repeated cycles called `sprints`, each producing `working software`, with the customer involved throughout. It was defined in the `Agile Manifesto` of 2001 by 17 practitioners. It is a philosophy, not a single method.
-    ![The Scrum cycle: product backlog, a one to four week sprint, a working increment, then review and retrospective feeding back into the backlog](images/scrum-cycle-gfg.webp)
-
-    *The retrospective is about the team's own way of working — it is what makes the next sprint better than this one. (Diagram: GeeksforGeeks, "Scrum (software development)".)*
-    ```
-       Every sprint contains ANALYSIS, DESIGN, CODING and TESTING for a
-       small slice of the product - a complete mini life cycle.
-    ```
-
-    Its four values
-    ```
-       1. INDIVIDUALS AND INTERACTIONS  over  processes and tools
-            A motivated team that talks to each other beats a rigid
-            process. A five-minute conversation settles what a week of
-            emails will not.
-
-       2. WORKING SOFTWARE  over  comprehensive documentation
-            Progress is measured by software that RUNS, not by the
-            number of documents produced. Document what is genuinely
-            needed, no more.
-
-       3. CUSTOMER COLLABORATION  over  contract negotiation
-            Work WITH the customer continuously rather than arguing
-            about what the signed contract says. A Product Owner sits
-            with the team.
-
-       4. RESPONDING TO CHANGE  over  following a plan
-            A changed requirement is useful information, not a failure
-            of planning. The backlog is re-prioritised every sprint.
-    ```
-    ```
-       THE QUALIFICATION THAT IS OFTEN MISSED :
-
-       "While there is value in the items on the RIGHT, we value the
-        items on the LEFT MORE."
-
-       Agile does NOT say documentation, tools, contracts or plans are
-       worthless. It says that when the two conflict, the left-hand
-       item wins.
-    ```
-
-    - The twelve principles that follow from these values include: satisfy the customer through `early and continuous delivery`; `welcome changing requirements` even late; deliver `frequently`; business and developers work together `daily`; `working software` is the primary measure of progress; maintain a `sustainable pace`; and the team `reflects and adjusts` at regular intervals.
-    - The frameworks that implement Agile: `Scrum` (sprints, Product Owner, Scrum Master, daily stand-up), `Kanban` (visualise the work, limit work in progress), `Extreme Programming` (pair programming, TDD, continuous integration) and `SAFe` for large organisations.
-
-## 38. What is SDLC? List the stages involed in the SDLC process. Which stages ensures the user acceptance of the system? *[BTRC Sub-Assistant Director (Technical) 2021 CMPCT 811 (ET: IBA)]*
-
-Answer: What SDLC is
-    - `SDLC` stands for `Software Development Life Cycle`. It is the structured process a software product goes through from the first idea to final retirement, divided into ordered phases so that cost, schedule and quality remain controllable.
-
-    The stages
-    ![The six phases of the software development life cycle: planning and feasibility, requirement analysis, design, coding, testing and deployment](images/sdlc-phases.webp)
-
-    *Each phase has a clear entry condition and a clear deliverable, which is what makes progress measurable. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
-    1. `Planning and feasibility` — scope, budget, schedule, team; technical/economic/operational/schedule/legal feasibility tested.
-    2. `Requirement analysis` — functional and non-functional requirements gathered. Output: `SRS`, signed off by the customer.
-    3. `Design` — high-level (architecture, modules, database) and low-level (algorithms, interfaces, screens).
-    4. `Coding` — the design turned into source code, module by module.
-    5. `Testing` — unit -> integration -> system -> acceptance.
-    6. `Deployment` — install, migrate data, train users, go live.
-    7. `Maintenance` — corrective, adaptive, perfective and preventive change.
-
-    Which stage ensures user acceptance? The `testing` stage — specifically `User Acceptance Testing (UAT)`, the last level before deployment.
-    ```
-       UNIT         each module           by developers
-       INTEGRATION  modules together      by developers
-       SYSTEM       whole product vs SRS  by the QA team
-       ACCEPTANCE   business fitness      by the CUSTOMER  <- sign-off
-    ```
-    - Earlier levels prove the software works `as built`; UAT is run by `actual users`, with real business data, proving it does what the `business needs` — the customer's formal sign-off that authorises deployment. Related forms: `alpha testing` (users, at the developer's site) and `beta testing` (real users, their own environment). Note the acceptance criteria come from the `SRS`, so a wrong SRS makes UAT fail however good the code is.
-
-## 39. (ii) Software development এর ধাপসমূহ সংক্ষেপে বর্ণনা করুন। *[BPSC Assistant Network Engineer 2020 CMPCT 960 (ET: N/A)]*
-
-Answer: (Answered in English, as required for IT topics.) The steps of software development — the `SDLC`.
-    ![The six phases of the software development life cycle: planning and feasibility, requirement analysis, design, coding, testing and deployment](images/sdlc-phases.webp)
-
-    *Cost of fixing a defect rises sharply the further down this chain it is found — a requirement error caught in testing can cost a hundred times more than one caught in analysis. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
-
-    1. Planning and feasibility study
-    - Fix the scope, budget, schedule and team. Check `technical`, `economic`, `operational`, `schedule` and `legal` feasibility. A doomed project can still be stopped here, cheaply.
-    - Output: project plan, feasibility report.
-
-    2. Requirement analysis
-    - Gather what users actually need — interviews, questionnaires, observation, study of existing documents. Separate `functional` requirements (what it must do) from `non-functional` ones (speed, security, availability).
-    - Output: `SRS`, signed off by the customer.
-
-    3. Design
-    - Decide `how` it will be built. `High-level design` fixes the architecture, modules and database schema; `low-level design` fixes algorithms, interfaces and screens.
-    - Output: design document, ER diagram, DFD, UML diagrams.
-
-    4. Coding — implementation
-    - Write the code module by module against the design, following coding standards, under version control, with code review.
-    - Output: source code, unit-tested modules.
-
-    5. Testing
-    ```
-       UNIT         each module alone         by developers
-       INTEGRATION  modules working together  by developers
-       SYSTEM       whole product vs the SRS  by the QA team
-       ACCEPTANCE   business fitness          by the CUSTOMER
-    ```
-    - Output: test reports and a stable build.
-
-    6. Deployment
-    - Install in the live environment, migrate the data, train the users and go live. The release may be `direct`, `parallel`, `pilot` or `phased`.
-    - Output: the running system.
-
-    7. Maintenance
-    ```
-       CORRECTIVE  fix defects found in use
-       ADAPTIVE    adjust to a new OS , database or law
-       PERFECTIVE  add features , improve performance
-       PREVENTIVE  restructure to avoid future trouble
-    ```
-    - Maintenance takes `60 to 80 per cent` of the total lifetime cost.
-
-    - Why the sequence matters: the cost of fixing an error rises steeply with the phase in which it is found — `1` in requirements, `10` in coding, `100 or more` after release. Catching problems early is the whole purpose of a defined life cycle.
-
-## 40. What is Agile Methodology? Difference between Agile Model and Waterfall Model. *[Combined 4 Banks Assistant Programmer 2020 CMPCT 1003-1004 (ET: DU)]*
-
-Answer: What Agile methodology is
-    - `Agile` is an approach in which software is built in short, repeated cycles called `sprints`, each producing `working software`, with the customer involved throughout. It was set out in the `Agile Manifesto` of 2001.
-    ![The Scrum cycle: product backlog, a one to four week sprint, a working increment, then review and retrospective looping back to the backlog](images/scrum-cycle-gfg.webp)
-
-    *A sprint is time-boxed: it ends on its date whether or not everything planned is finished. (Diagram: GeeksforGeeks, "Scrum (software development)".)*
-    Every sprint contains analysis, design, coding and testing for a small slice of the product — a complete mini life cycle. Its four values: `individuals and interactions` over processes and tools, `working software` over comprehensive documentation, `customer collaboration` over contract negotiation, `responding to change` over following a plan.
-
-    Difference between the Agile model and the Waterfall model
-
-    | Point | Waterfall | Agile |
-    |---|---|---|
-    | Approach | `Sequential` — one phase after another | `Iterative` and incremental |
-    | Requirements | `Frozen` after analysis | A `living backlog`, re-prioritised each sprint |
-    | Delivery | `Once`, at the very end | Working software every `1–4 weeks` |
-    | Customer involvement | Start and end only | `Continuous` — a Product Owner in the team |
-    | Testing | One phase `at the end` | `Inside every sprint` |
-    | Cost of change | `Very high` | `Low` |
-    | Documentation | Heavy and formal | Light — "just enough" |
-    | Team | Specialised, hierarchical | `Cross-functional`, self-organising |
-    | Risk discovery | `Late`, in testing | `Early`, at each review |
-    | Progress measured by | Documents and phases completed | `Working software` |
-    | Best for | Fixed, well-understood requirements | Unclear or changing requirements |
-
-    The structural difference
-    ```
-    WATERFALL                                    AGILE
-    ---------------------------------            ---------------------------------
-    Requirements                                 Backlog
-         |                                          |
-       Design                                  +-> Sprint (1-4 weeks)
-         |                                      |     |
-        Code                                    |  working increment
-         |                                      |     |
-        Test                                    +-- review + feedback
-         |                                            (repeat)
-       Deploy
-
-    one long pass, fixed scope                   many short loops, flexible scope
-    customer sees it at the end                  customer sees it every sprint
-    ```
-    - The structural difference above (Waterfall runs each phase once for the whole product, Agile runs all phases every sprint for a small slice) explains why Agile finds errors while cheap and Waterfall finds them late, in testing, the expensive point.
-    - Where each wins: `Waterfall` for fixed, published requirements, fixed-price tenders and safety-critical systems; `Agile` where requirements are unclear or changing and early delivery matters. Most large organisations run a `hybrid` — Waterfall planning up front, Agile sprints for the build.
-
-## 41. What is SDLC? Write down the step of SDLC. *[Bangladesh Television Assistant Programmer 2019 CMPCT 1066 (ET: N/A)]*
-
-Answer: What SDLC is
-    - `SDLC` stands for `Software Development Life Cycle`. It is the structured process a software product follows from the first idea to final retirement, divided into ordered phases so that cost, schedule and quality remain controllable.
-
-    The steps
-    ![The six phases of the software development life cycle: planning and feasibility, requirement analysis, design, coding, testing and deployment](images/sdlc-phases.webp)
-
-    *The life cycle is the common skeleton; waterfall, spiral and agile are just different ways of walking through it. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
-    ```
-       1. PLANNING AND FEASIBILITY
-            Fix the scope, budget, schedule and team. Test technical,
-            economic, operational, schedule and legal feasibility.
-            Output : project plan , feasibility report.
-
-       2. REQUIREMENT ANALYSIS
-            Gather user needs through interviews, questionnaires and
-            observation. Separate FUNCTIONAL requirements from
-            NON-FUNCTIONAL ones - speed, security, availability.
-            Output : SRS , signed off by the customer.
-
-       3. DESIGN
-            HIGH-LEVEL : architecture, modules, database schema.
-            LOW-LEVEL  : algorithms, interfaces, screen layouts.
-            Output : SDD , ER diagram , DFD , UML diagrams.
-
-       4. CODING (IMPLEMENTATION)
-            The design is turned into source code, module by module,
-            following coding standards, under version control.
-            Output : source code , unit-tested modules.
-
-       5. TESTING
-            UNIT -> INTEGRATION -> SYSTEM -> ACCEPTANCE.
-            Acceptance testing is done by the CUSTOMER and is the
-            formal sign-off before release.
-            Output : test reports , a stable build.
-
-       6. DEPLOYMENT
-            Install in the live environment, migrate the data, train
-            the users, go live. Release may be DIRECT , PARALLEL ,
-            PILOT or PHASED.
-            Output : the running system.
-
-       7. MAINTENANCE
-            CORRECTIVE (fix defects) , ADAPTIVE (new OS or law) ,
-            PERFECTIVE (new features) , PREVENTIVE (restructure).
-            Takes 60-80 per cent of total lifetime cost.
-    ```
-    - The models that arrange these steps differently: `Waterfall` runs them once in strict order; `Incremental` repeats them per release; `Spiral` adds explicit risk analysis to each loop; `V-model` pairs each development phase with its test level; and `Agile` compresses the whole cycle into a 1–4 week sprint repeated continuously.
-    - Why the order matters: an error costs about `1` unit to fix in requirements, `10` in coding and `100 or more` after release. Catching problems early is the entire purpose of a defined life cycle.
-
-## 42. (ক) Software Development Life Cycle (SDLC) এর বিভিন্ন ধাপগুলো উল্লেখ করুন ও সংক্ষেপে বর্ণনা করুন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1086 (ET: N/A)]*
-
-Answer: (Answered in English, as required for IT topics.) The phases of the `Software Development Life Cycle (SDLC)`.
-    ![The six phases of the software development life cycle: planning and feasibility, requirement analysis, design, coding, testing and deployment](images/sdlc-phases.webp)
-
-    *Deployment is not the end — maintenance follows and usually consumes more than half of the total lifetime cost. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
-
-    1. `Planning and feasibility` — fix scope, budget, schedule, team; test `technical`, `economic`, `operational`, `schedule` and `legal` feasibility. Output: project plan, feasibility report.
-    2. `Requirement analysis` — gather user needs; separate `functional` from `non-functional`. Output: `SRS`, signed off by the customer.
-    3. `Design` — high-level (architecture, modules, database schema) and low-level (algorithms, interfaces, screens). Output: SDD, ER/DFD/UML diagrams.
-    4. `Coding` — design turned into source code, module by module, under version control, each module unit tested.
-    5. `Testing`
-    ```
-       UNIT         each module alone         by developers
-       INTEGRATION  modules working together  by developers
-       SYSTEM       whole product vs the SRS  by the QA team
-       ACCEPTANCE   business fitness          by the CUSTOMER
-    ```
-    6. `Deployment` — install, migrate data, train users, go live (`direct`/`parallel`/`pilot`/`phased`).
-    7. `Maintenance` — `corrective`, `adaptive`, `perfective`, `preventive` change; `60-80%` of total lifetime cost.
-
-    - Why the sequence matters: the cost of correcting an error rises steeply with the phase where it is found — `1` unit in requirements, `10` in coding, `100+` after release. Catching problems early is the whole purpose of a defined life cycle.
-
-## 43. (খ) Software Development এর ক্ষেত্রে Agile মডেল সম্পর্কে লিখুন। অন্যান্য মডেলের তুলনায় এ মডেলের সুবিধা কি? *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1086 (ET: N/A)]*
-
-Answer: (Answered in English, as required for IT topics.) The Agile model
-    - `Agile` is an approach in which software is built in short, repeated cycles called `sprints`, each producing `working software`, with the customer involved throughout. It was defined in the `Agile Manifesto` of 2001.
-    ![The Scrum cycle: product backlog, sprint planning, a one to four week sprint, a working increment, review and retrospective, returning to the backlog](images/scrum-cycle-gfg.webp)
-
-    *Three roles keep the loop turning: the Product Owner orders the backlog, the Scrum Master removes obstacles, and the Development Team builds the increment. (Diagram: GeeksforGeeks, "Scrum (software development)".)*
-    ```
-       Every sprint contains ANALYSIS, DESIGN, CODING and TESTING for
-       a small slice of the product - a complete mini life cycle.
-
-       THE FOUR VALUES
-         Individuals and interactions over processes and tools
-         Working software            over comprehensive documentation
-         Customer collaboration      over contract negotiation
-         Responding to change        over following a plan
-    ```
-    - Scrum (the commonest framework): roles `Product Owner`/`Scrum Master`/`Development Team`; events `sprint planning`/`daily stand-up`/`sprint review`/`retrospective`; artefacts `product backlog`/`sprint backlog`/`increment`.
-
-    Advantages over the other models
-    - `Working software arrives early` — every `1-4 weeks`, unlike Waterfall/Spiral/V-model which deliver only near the end.
-    - `Change is welcomed` — the backlog is re-prioritised each sprint, instead of a costly formal amendment.
-    - `Defects are caught while cheap` — tested every sprint, instead of once at the end (cost: 1 in requirements vs 100+ after release).
-    - `Risk is exposed early`, at each sprint review — Spiral also handles risk, but at far higher cost.
-    - `The customer steers the product` — a Product Owner sits with the team.
-    - `Real progress is visible`, measured by working software rather than documents delivered.
-    - `The team improves itself` — the retrospective at the end of every sprint, a built-in improvement loop no other classical model has.
-
-    - Fair qualification: these advantages come with costs — light documentation, scope that cannot be fixed in advance, and a need for a committed customer and skilled team. For a fixed-price tender or safety-critical system, `Waterfall` remains better, and large organisations commonly use a `hybrid`.
-
-## 44. What is the SCRUM method in software development? *[DESCO Assistant Engineer (CSE) 2019 CMPCT 1116 (ET: BUET)]*
-
-Answer: What Scrum is
-    - `Scrum` is the most widely used `Agile` framework. Work is done in fixed-length cycles called `sprints`, usually 2 to 4 weeks long, each one producing a `potentially shippable increment` of working software.
-    ![The Scrum cycle: the product backlog feeds sprint planning, which fills the sprint backlog; a two to four week sprint with a daily stand-up produces an increment, followed by a sprint review and a retrospective](images/scrum-cycle-gfg.webp)
-
-    *Note the two backlogs: the product backlog holds everything that might ever be built, and the sprint backlog holds only what this sprint has committed to. (Diagram: GeeksforGeeks, "Scrum (software development)".)*
-
-    The three roles
-    ```
-       PRODUCT OWNER
-            Owns the PRODUCT BACKLOG and decides its priority.
-            Represents the customer and the business. Says WHAT is
-            built and in what order - never HOW.
-
-       SCRUM MASTER
-            Protects the process and REMOVES OBSTACLES for the team.
-            A facilitator and coach, NOT a manager.
-
-       DEVELOPMENT TEAM
-            5 to 9 people, CROSS-FUNCTIONAL and SELF-ORGANISING - it
-            decides HOW the work is done.
-    ```
-
-    The five events: `sprint` (the fixed 2-4 week cycle itself); `sprint planning` (pull items from the backlog into the sprint backlog, agree a goal); `daily scrum` (15-minute stand-up — done, doing, blocked); `sprint review` (demonstrate working software to stakeholders); `sprint retrospective` (agree improvements for next sprint).
-
-    The three artefacts: `product backlog` (prioritised user stories); `sprint backlog` (items chosen for this sprint); `increment` (the working software produced, meeting the `Definition of Done`).
-    ```
-       BURNDOWN CHART - work remaining against days left ; if the
-       actual line stays above the ideal line, the sprint is in trouble.
-    ```
-    - Key rules often broken in practice: `sprint scope is not changed` once begun, `sprint length is fixed`, and the Scrum Master is a facilitator, `not a project manager`.
-
-## 45. Show the structure model in software engineering. Phase of water fall life cycle. *[Probashi Kallyan Bank Programmer 2019 CMPCT 1157 (ET: AUST)]*
-
-Answer: Structured model in software engineering
-    - `Structured analysis and design` is the classical top-down approach: the system is broken into smaller and smaller functional modules until each one is simple enough to code. It is `process-oriented` — it asks what the system `does`, not what objects it is made of.
-    ```
-       TOP-DOWN DECOMPOSITION - the STRUCTURE CHART
-
-                      +---------------------+
-                      |   Payroll System    |
-                      +---------------------+
-                         /       |        \
-                +--------+  +---------+  +----------+
-                | Input  |  | Process |  |  Output  |
-                | data   |  | salary  |  |  report  |
-                +--------+  +---------+  +----------+
-                     |          /   \          |
-                +--------+ +------+ +------+ +--------+
-                |Validate| |Basic | |Deduct| | Print  |
-                +--------+ +------+ +------+ +--------+
-
-       Each box is a MODULE. An arrow shows a CALL, and the data
-       passed between modules is labelled on it.
-    ```
-    - Its other tools: `DFD` (data flow between processes, stores and external entities), `ER diagram` (entities and relationships), `data dictionary` (definition of every data item), and `decision tables/trees` for complex business rules.
-    - Design goal: `high cohesion` (each module does one job) and `low coupling` (minimal inter-module dependence), since these decide how expensive the system is to change later.
-
-    Phases of the Waterfall life cycle
-    ![The waterfall model: requirement gathering and analysis, system design, implementation, integration and testing, deployment and maintenance, in a strict downward sequence](images/waterfall-model-gfg.webp)
-
-    *Because each phase is signed off before the next starts, the model produces a thorough paper trail — useful where the law or a regulator demands it. (Diagram: GeeksforGeeks, "Waterfall Model — Software Engineering".)*
-    1. `Requirement gathering and analysis` — collected, recorded; the SRS is signed off and frozen.
-    2. `System design` — high-level (architecture, modules, database) and low-level (algorithms, interfaces, screens).
-    3. `Implementation` — code written module by module, each unit tested.
-    4. `Integration and testing` — combined and tested against the SRS: integration, system, acceptance.
-    5. `Deployment` — installed at the customer's site, data migrated, users trained.
-    6. `Maintenance` — corrective, adaptive, perfective and preventive change.
-
-    - The two fit together: `structured analysis and design` is the technique used inside the requirement/design phases of a Waterfall project — both are top-down and document-driven. The modern alternative is `object-oriented analysis and design` with `UML`, modelling the system as interacting objects rather than a hierarchy of functions.
-
-## 46. Write the agile method components for Software development. *[Pubali Bank Ltd. Senior Officer (SD) 2018 CMPCT 1174 (ET: N/A)]*
-
-Answer: The components of the Agile method for software development.
-
-    1. The four values — the foundation
-    ```
-       Individuals and interactions  over  processes and tools
-       Working software              over  comprehensive documentation
-       Customer collaboration        over  contract negotiation
-       Responding to change          over  following a plan
-
-       The right-hand items have value ; the left-hand ones have MORE.
-    ```
-
-    2. The twelve principles
-    - Early and continuous delivery; welcome changing requirements; deliver frequently; business and developers work together daily; build around motivated individuals; face-to-face conversation; working software is the measure of progress; a sustainable pace; technical excellence; simplicity; self-organising teams; and regular reflection.
-
-    3. The roles: `Product Owner` (owns/prioritises the backlog, decides `what`), `Scrum Master` (facilitator, removes obstacles, not a manager), `Development Team` (5-9 people, cross-functional, self-organising, decides `how`), `stakeholders` (give feedback at each review).
-
-    4. The artefacts: `product backlog` (prioritised user stories), `sprint backlog` (items chosen for this sprint), `increment` (working software meeting the `Definition of Done`), `burndown chart` (work remaining vs days left).
-
-    5. The events — the sprint cycle
-    ![The Scrum cycle: product backlog, sprint planning, a one to four week sprint with a daily stand-up, an increment, a sprint review and a retrospective looping back](images/scrum-cycle-gfg.webp)
-
-    *The daily stand-up is 15 minutes and answers only three questions: what I did, what I will do, and what is blocking me. (Diagram: GeeksforGeeks, "Scrum (software development)".)*
-
-    6. The engineering practices: `TDD` (test before code), `continuous integration` (build several times a day), `refactoring`, `pair programming`, `collective code ownership`, `automated testing`.
-
-    7. Estimation/tracking: `story points` (relative size), `planning poker`, `velocity` (points per sprint, for forecasting), `Definition of Done`.
-
-    - Frameworks that package these: `Scrum` (roles/events/artefacts), `Kanban` (visualise work, limit WIP, no fixed sprints), `Extreme Programming` (the engineering practices), `SAFe` for large organisations.
-
-## 47. Explain extreme programming. *[NESCO Manager (Software) 2018 CMPCT 1208 (ET: N/A)]*
-
-Answer: What Extreme Programming is
-    - `Extreme Programming (XP)` is an Agile method created by Kent Beck in the late 1990s. Its idea is to take the practices known to be good — code review, testing, design, integration — and apply them at an `extreme` level, continuously rather than occasionally.
-    ```
-       Code review is good      -> review ALL the time (PAIR PROGRAMMING)
-       Testing is good          -> test BEFORE writing code (TDD)
-       Integration is good      -> integrate SEVERAL TIMES A DAY (CI)
-       Short iterations are good-> make them 1-2 WEEKS
-       Simple design is good    -> design only for TODAY
-    ```
-
-    The five values: `communication` (face to face, daily), `simplicity` (build the simplest thing that works), `feedback` (from tests in seconds, the pair in minutes, the customer in days), `courage` (throw away bad code, tell the customer the truth), `respect`.
-
-    The core practices
-    ```
-       PAIR PROGRAMMING     two developers, one keyboard - continuous
-                            code review
-       TDD                  failing test first, then code, then
-                            refactor - RED -> GREEN -> REFACTOR
-       CONTINUOUS INTEGRATION   build several times a day
-       REFACTORING          improve structure without changing behaviour
-       SIMPLE DESIGN        for the requirement in hand ; YAGNI
-       COLLECTIVE OWNERSHIP anyone may change any code
-       ON-SITE CUSTOMER     a representative sits WITH the team full time
-       SMALL RELEASES       a working version every 1-2 weeks
-       CODING STANDARDS     one agreed style
-       SUSTAINABLE PACE     40-hour week, no systematic overtime
-       PLANNING GAME        customer writes user stories and sets
-                            priority ; developers estimate
-    ```
-    ![The Extreme Programming life cycle: user stories lead to a planning game and release planning, then short iterations of test-first development, pair programming, refactoring and continuous integration, ending in small frequent releases](images/xp-lifecycle.webp)
-
-    *XP's loops are the shortest of all the agile methods — an iteration can be a single week, and integration happens many times a day. (Diagram: GeeksforGeeks, "Extreme Programming (XP)".)*
-
-    - Strengths: very high code quality (TDD plus continuous review), defects found while cheap, a design that stays clean, a customer who gets what they actually want.
-    - Weaknesses: pair programming looks expensive and needs compatible developers; needs an on-site customer, which many organisations cannot supply; little documentation; needs a co-located, disciplined team.
-    - The practices are `a system, not a menu`: simple design is safe only because refactoring is constant, refactoring is safe only because TDD gives a regression suite. Adopting one or two in isolation usually gets the cost without the benefit.
-
-## 48. Define software engineering according to IEEE. What is SDLC? Describe any two SDLC. *[ICT Ministry Assistant Programmer 2017 CMPCT 1242 (ET: N/A)]*
-
-**What methodology would you use for software engineering?** *[BRiCM Assistant Maintenance Engineer 24.02.2025 BTBX 41 (ET: BRiCM)]*
-
-Answer: Software engineering according to IEEE
-    ```
-       IEEE Standard 610.12-1990 defines software engineering as :
-
-       "The application of a SYSTEMATIC, DISCIPLINED, QUANTIFIABLE
-        approach to the development, operation and maintenance of
-        software ; that is, the application of ENGINEERING to
-        software."
-    ```
-    - The three words carry the definition: `systematic` — a defined process, not ad-hoc coding; `disciplined` — standards, reviews and documentation are followed; `quantifiable` — progress and quality are measured, not guessed. And note that it covers `operation and maintenance`, not development alone.
-
-    What SDLC is
-    - `SDLC` — the `Software Development Life Cycle` — is the structured process a software product follows from the first idea to final retirement, split into ordered phases so that cost, schedule and quality stay controllable.
-    ```
-       1. Planning and feasibility    5. Testing
-       2. Requirement analysis        6. Deployment
-       3. Design                      7. Maintenance
-       4. Coding
-    ```
-
-    Two SDLC models described
-
-    1. The Waterfall model
-    ![The waterfall model: requirements, design, coding, testing, deployment and maintenance flowing downward with no return path](images/waterfall-model-gfg.webp)
-
-    *The classic sequential model — simple to plan and to measure, but unable to absorb a change of mind. (Diagram: GeeksforGeeks, "Waterfall Model — Software Engineering".)*
-    - A `linear sequential` model, proposed by Winston Royce in 1970. Each phase is completed and formally approved before the next begins, and the output of one phase is the input to the next. There is no formal route back.
-    ```
-       ADVANTAGES
-         simple to understand and manage ; clear deliverables
-         heavily documented - suits contracts and audits
-         easy to estimate and price, since the scope is fixed
-         works well when requirements are FIXED and understood
-
-       DISADVANTAGES
-         requirements must be FROZEN after analysis
-         NO working software until very late
-         change is extremely expensive - no way back
-         risk surfaces only in testing, the costliest point
-         poor for long projects, where the business changes
-    ```
-
-    2. The Agile model
-    ![The Scrum cycle: the product backlog feeds a one to four week sprint that produces a working increment, which is reviewed and feeds back into the backlog](images/scrum-cycle-gfg.webp)
-
-    *The same loop runs again and again until the product owner decides there is enough value to stop. (Diagram: GeeksforGeeks, "Scrum (software development)".)*
-    - An `iterative and incremental` model set out in the Agile Manifesto of 2001. The product is built in short sprints, each producing working software, with the customer present throughout.
-    ```
-       FOUR VALUES
-         Individuals and interactions over processes and tools
-         Working software            over comprehensive documentation
-         Customer collaboration      over contract negotiation
-         Responding to change        over following a plan
-
-       ADVANTAGES
-         working software every 1-4 weeks
-         requirements may change without wrecking the plan
-         defects found early, where they are cheap
-         the customer steers the product continuously
-
-       DISADVANTAGES
-         light documentation hurts long-term maintenance
-         cost and scope cannot be fixed in advance - a problem for
-           fixed-price tenders
-         needs a committed customer and a skilled, co-located team
-    ```
-
-    - Other models worth naming in one line: `Spiral` adds explicit `risk analysis` to every loop, for large/costly/uncertain systems; the `V-model` pairs each development phase with its test level; `Prototype` builds a throwaway model first to settle unclear requirements.
-
-# Software Testing & Evaluation (42)
+# Software Testing & Evaluation (55)
 
 ## 1. Match each testing scenario in the following table with the appropriate testing type from the options given below. (A) Unit Testing (B) Integration Testing (C) Acceptance Testing (D) System Testing (E) Regression Testing *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
 
@@ -3317,7 +1384,7 @@ Answer: What black box testing is
     ```
     - The defect these cases are hunting: a programmer who wrote `if (n < 5000)` instead of `if (n <= 5000)`. The value `5000` — and only that value — exposes it. That single example is the whole argument for boundary value analysis.
 
-## 22. (b) Explain block box testing and white box testing. *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CMPCT 692 (ET: N/A)]*
+## 22. (b) Explain block box testing and white box testing. *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CMPCT 692 (ET: N/A)], [Islami Bank PLC Quality Assurance (QA) Engineer 14.03.2025 (ET: BUET)]*
 
 Answer: Black box testing
     - `Black box testing` examines the software `only through its inputs and outputs`, with no knowledge of the internal code. The tester works from the `SRS` and asks whether the system does the right thing.
@@ -3767,7 +1834,7 @@ Answer: Grey-box testing
 
    ***Grey-box testing** mixes the two views: the tester knows some of the internal structure — the database schema, the API contract — but tests through the external interface. It is the natural fit for integration and security testing. **Unit testing** sits at the bottom level: one module, in isolation, by the developer who wrote it. (Diagram: GeeksforGeeks, "Levels of Software Testing".)*
 
-## 28. Software development এ Black Box Testing বলতে কি বুঝায়? *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 CMPCT 866 (ET: BUET)]*
+## 28. Software development এ Black Box Testing বলতে কি বুঝায়? *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 CMPCT 866 (ET: BUET)], [EGCB Sub-Assistant Engineer (ICT) 2022 (ET: BUET)]*
 
 Answer: (Answered in English, as required for IT topics.) What black box testing is
     - `Black box testing` examines the software `only through its inputs and outputs`, with no knowledge of the internal code. The tester works from the `SRS` and asks one question: does the system do the `right thing`?
@@ -4886,7 +2953,7 @@ Answer: The test program below drives the sorting function and checks `two prope
     - Both properties are needed and together they are sufficient: `isSorted` alone would accept a function that returns all zeros, and `isPermutation` alone would accept a function that does nothing. Neither check on its own is a test.
     - For a `stable` sort, add one more case: sort records by a single key and verify that records with equal keys keep their original relative order. Changing the comparison from `>` to `>=` silently breaks stability, and only such a test detects it.
 
-## 41. Difference between black box and white box testing. *[Palli Sanchay Bank Programmer 2018 CMPCT 1172 (ET: N/A)]*, *[Investment Corporation Bangladesh Assistant Programmer 2017 CMPCT 1216 (ET: N/A)]*
+## 41. Difference between black box and white box testing. *[Palli Sanchay Bank Programmer 2018 CMPCT 1172 (ET: N/A)]*, *[Investment Corporation Bangladesh Assistant Programmer 2017 CMPCT 1216 (ET: N/A)], [Pubali Bank Limited Software Quality Assurance 18.03.2023 (ET: N/A)]*
 
 Answer: Difference between black box and white box testing
 
@@ -5051,6 +3118,2812 @@ Answer: The test program below drives the sorting function and checks `two prope
     ```
     - The two checks are jointly necessary: `isSorted` alone accepts a function returning all zeros, and `isPermutation` alone accepts a function that does nothing. Either one on its own is not a test.
     - The boundary cases `n = 0` and `n = 1` are the ones that actually find defects in real sorting code, because `n - 1` in the loop bound becomes `-1` when `n` is zero. Any test suite for a sorting routine that omits the empty array is incomplete.
+
+## 43. Write difference between Verification and Validation. *[Pubali Bank Limited Software Quality Assurance 18.03.2023 (ET: N/A)]*
+
+Answer: Verification checks that the software is built correctly according to its specification ("Are we building the product right?"). Validation checks that the finished software meets the real needs of the user ("Are we building the right product?").
+
+In simple words
+- Verification compares the product with the documents (requirements, design).
+- Validation compares the product with what the customer actually wants.
+
+| Point | Verification | Validation |
+|---|---|---|
+| Key question | Are we building the product right? | Are we building the right product? |
+| Checks against | Specification, design documents | User needs and expectations |
+| Code executed? | No (static testing) | Yes (dynamic testing) |
+| Methods | Reviews, walkthroughs, inspections, desk-checking | Unit, integration, system, acceptance and beta testing |
+| When | During each phase, before the code runs | After a build or the finished product is ready |
+| Done by | QA team, developers, reviewers | Testers and end users / customer |
+| Finds | Errors early, in documents and code | Defects in the working product, missed needs |
+| Cost of fixing errors found | Lower (found early) | Higher (found late) |
+| Type of activity | Mostly human checking | Running the computer program |
+
+Example: a login page
+- Verification: a reviewer reads the design and code and confirms the password field masks characters and allows 8 to 16 characters, as written in the specification.
+- Validation: real users log in during acceptance testing and confirm the page is easy to use and does what the bank actually needs.
+
+```
+Requirements --> Design --> Code --> Working product
+     \_____ verification at each step _____/       \__ validation by users
+```
+
+Points to note
+- Verification comes first, validation comes after; both are needed.
+- Software can pass verification (matches the spec) and still fail validation (the spec itself was wrong).
+- In the V-model, every development phase on the left has a matching testing phase on the right; the review side is verification and the test-execution side is validation.
+
+## 44. Write the different approaches of debugging a code. *[Sonali and Developement Bank Senior Officer (IT) 03.11.2020]*
+
+Answer: Debugging is the process of finding the exact cause of a known error (bug) in a program and fixing it. The main approaches are brute force, backtracking, cause elimination, program slicing, plus tool-based methods such as using a debugger with breakpoints.
+
+Testing shows that a bug exists. Debugging finds where and why it happens and removes it.
+
+Brute force method
+- Add `printf`/`print` statements or memory dumps to see the values of variables while the program runs.
+- Easy and the most common method, but slow and gives a lot of output to read.
+
+Backtracking
+- Start at the point where the wrong output appears.
+- Trace the code backward, statement by statement, until the wrong value is found.
+- Works well for small programs; for big programs the number of backward paths becomes too large.
+
+Cause elimination
+- List all possible causes of the error (a hypothesis list).
+- Run tests to rule out each cause one by one, until one cause remains.
+- Related idea: binary partitioning, where the input or the code is split in half again and again to locate the fault.
+
+Program slicing
+- Like backtracking, but the search area is smaller.
+- A slice for variable `x` at line L = only those statements that can change the value of `x` at L.
+- You check only the slice, not the whole program.
+
+Using debugging tools
+- A debugger (gdb, Visual Studio, IDE debugger) lets you set breakpoints, run step by step, and watch variables and the call stack.
+- Logging frameworks and assertions show the program state at chosen points.
+
+Other practical approaches
+- Rubber duck debugging: explain the code line by line to someone (or an object); the mistake often becomes clear.
+- Comparing with a working version (for example `git bisect`) to find the change that brought the bug.
+
+| Approach | Main idea | Best for |
+|---|---|---|
+| Brute force | Print values everywhere | Quick checks, small programs |
+| Backtracking | Trace backward from the symptom | Small code paths |
+| Cause elimination | Test and remove possible causes | Many possible causes |
+| Program slicing | Look only at statements that affect the variable | Large programs |
+| Debugger tools | Breakpoints, step, watch | Almost every case |
+
+Example
+- A function returns a wrong average. With a breakpoint on the `return` line, you watch `sum` and `count` and see `count` starts at 1 instead of 0. Fix it and run the test again.
+
+Points to note
+- After a fix, run the tests again (regression testing) to be sure the fix broke nothing else.
+- Reproduce the bug first; a bug you cannot repeat is very hard to fix.
+
+## 45. 8(b) What is Regression testing and why is it important? *[47th BCS Computer Science (971) (ET: BPSC)]*
+
+Answer: Regression testing is re-running old test cases after a change in the software (a bug fix, a new feature, an update) to check that the parts which worked before still work. It is important because a change in one place can break another place without anyone noticing.
+
+In simple words
+- "Regression" means going backward. A regression bug is a feature that worked yesterday but fails today because of a new change.
+- Regression testing catches these bugs before the users see them.
+
+```text
+Version 1.0  --all tests pass-->  change (fix bug #12, add "transfer" feature)
+                                        |
+                                        v
+                        run OLD tests again (regression suite)
+                    pass -> release        fail -> a side effect was found, fix it
+```
+
+Example
+- A bank app adds a new "Fund Transfer" screen. The developer changes the shared `calculateBalance()` function.
+- New tests for transfer pass. But the old "Balance Enquiry" test now shows a wrong balance.
+- Regression testing finds this before the release.
+
+When it is done
+- After a bug fix.
+- After a new feature is added.
+- After code is refactored or performance is improved.
+- After a library, database or operating system update, or a change of configuration.
+
+Techniques
+
+| Technique | What it means | Good and bad |
+|---|---|---|
+| Retest all | Run the whole old test suite again | Safest, but slow and costly |
+| Regression test selection | Run only the tests linked to the changed code and the parts it affects | Faster; needs a good impact analysis |
+| Test case prioritization | Run the most important tests first (critical features, areas with many past bugs) | Finds serious failures early |
+| Hybrid | Selection + prioritization together | Common in practice |
+
+Why it is important
+- Finds side effects: a change in one module can break an unrelated module.
+- Keeps quality stable: old features keep working release after release.
+- Builds confidence for release and for frequent updates (Agile, CI/CD).
+- Saves money: a bug found before release is much cheaper than one found by customers.
+- Protects critical work: in a bank, a broken balance or interest calculation is very costly.
+
+Points to note
+- Regression tests are repeated many times, so they are good candidates for automation (tools such as Selenium, JUnit/TestNG, Cypress) and are often run on every build in a CI pipeline.
+- Retesting and regression testing are different. Retesting checks that a fixed bug is really fixed. Regression testing checks that the fix did not break anything else.
+
+## 46. What is defect report? Define test harness? *[Pubali Bank Limited Software Quality Assurance 18.03.2023 (ET: N/A)]*
+
+Answer: A defect report (bug report) is a document that a tester writes to record a defect found in the software, so that developers can understand it, reproduce it and fix it. A test harness is a set of software, test data and tools (drivers and stubs) that runs a unit or module under test and checks its output automatically.
+
+(a) Defect report
+
+In simple words: when the software does something different from what is expected, the tester writes down exactly what went wrong. That record is the defect report.
+
+Main fields of a defect report
+| Field | What it holds |
+|---|---|
+| Defect ID | A unique number, for example `BUG-102` |
+| Title / Summary | One-line description of the problem |
+| Environment | OS, browser, device, build or version |
+| Steps to reproduce | Exact steps that make the bug appear |
+| Expected result | What should happen |
+| Actual result | What really happened |
+| Severity | How badly it hurts the system: Critical, Major, Minor, Trivial |
+| Priority | How soon it must be fixed: High, Medium, Low |
+| Status | New, Assigned, Fixed, Retest, Closed, Reopened |
+| Attachments | Screenshot, video or log file |
+| Reported by / Date | Tester name and date |
+
+Example
+```
+   ID       : BUG-102
+   Title    : Fund transfer page accepts a negative amount
+   Steps    : Login -> Transfer -> Amount = -500 -> Submit
+   Expected : Error "Amount must be greater than zero"
+   Actual   : Transfer is submitted
+   Severity : Critical      Priority : High      Status : New
+```
+
+(b) Test harness
+
+- A `test harness` is the testing setup that lets us run a program unit automatically, give it inputs, and compare the outputs with the expected results.
+- It has two main parts: a `test execution engine` (the software that runs the tests) and a `test script repository` (where test scripts and test cases are kept).
+- It also uses `drivers` (code that calls the module under test) and `stubs` (dummy versions of modules that the module calls but that are not ready yet).
+- Example: to test a `calculateInterest()` module before the full banking app is ready, a driver calls it with test inputs, a stub returns a fake account balance, and the harness reports pass or fail.
+
+Benefits of a test harness
+- Tests run automatically and can be repeated after every change.
+- Modules can be tested before the whole system is ready.
+- It produces test reports and saves testing time.
+
+Points to note
+- Severity is about impact; priority is about urgency. A spelling mistake on the home page has low severity but can have high priority.
+- A good defect report is clear enough for a developer to reproduce the bug without asking the tester.
+
+## 47. Answer the following question from the below code: *[Pubali Bank Limited Software Quality Assurance 18.03.2023 (ET: N/A)]*
+
+```c
+int fibo (int x, int y)
+{
+ int A = 0; if (x>0&& y<20 {
+ A = 1 ; }
+ if ( x = = 10) {
+ return A; }
+ return 0;
+ }
+```
+
+(i) Draw the flowchart based on above code
+(ii) How many conditions are in this code?
+(iii) Finding the possible path.
+
+Answer: The function returns 1 only when `x = 10` and `y < 20`. In every other case it returns 0. It has 2 `if` decisions made of 3 simple conditions, and 4 possible paths. (The printed code misses one `)` in the first `if` and has a space in `= =`. The answer uses the corrected form `if (x > 0 && y < 20)` and `if (x == 10)`.)
+
+(i) Flowchart
+```
+              ( Start )
+                  |
+           / Input x, y  /
+                  |
+             [ A = 0 ]
+                  |
+         < x > 0 AND y < 20 ? >---- No ----+
+                  |                        |
+                 Yes                       |
+                  |                        |
+             [ A = 1 ]                     |
+                  |                        |
+                  +<-----------------------+
+                  |
+            < x == 10 ? >------- No -------+
+                  |                        |
+                 Yes                       |
+                  |                        |
+            / return A /             / return 0 /
+                  |                        |
+                  +----------->+<----------+
+                               |
+                            ( End )
+```
+
+(ii) How many conditions
+
+| Decision (`if`) | Simple conditions in it |
+|---|---|
+| `if (x > 0 && y < 20)` | `x > 0` and `y < 20` (2) |
+| `if (x == 10)` | `x == 10` (1) |
+| Total: 2 decisions | 3 simple conditions |
+
+So the code has 3 conditions inside 2 `if` statements.
+
+(iii) Possible paths
+
+Each `if` can be true (T) or false (F). So there are `2 x 2 = 4` paths from start to end.
+
+| Path | First `if` | Second `if` | Test input | A | Returned value |
+|---|---|---|---|---|---|
+| P1 | T | T | `x = 10, y = 5` | 1 | 1 |
+| P2 | T | F | `x = 5, y = 5` | 1 | 0 |
+| P3 | F | T | `x = 10, y = 25` | 0 | 0 |
+| P4 | F | F | `x = 5, y = 25` | 0 | 0 |
+
+All four paths can really happen, so 4 test cases give full path coverage.
+
+Number of independent paths (cyclomatic complexity)
+```
+V(G) = number of decisions + 1
+
+Counting each if as one decision      : V(G) = 2 + 1 = 3
+Counting each simple condition        : V(G) = 3 + 1 = 4
+```
+- With `V(G) = 3`, one basis set is P1, P2 and P3. Every branch is covered by these tests.
+
+Points to note
+- `&&` stops early: if `x > 0` is false, `y < 20` is not checked at all.
+- Independent paths (3) and all possible paths (4) are different numbers. Write clearly which one you are giving.
+- Branch coverage needs only 2 tests here, for example P1 and P4. Path coverage needs all 4.
+- The name `fibo` is misleading. This code does not make the Fibonacci series.
+
+## 48. Describes different Cycle of STLC. *[Pubali Bank Limited Software Quality Assurance 18.03.2023 (ET: N/A)]*
+
+Answer: STLC (Software Testing Life Cycle) is the set of steps that a testing team follows, in order, to test a software product. It has six phases: requirement analysis, test planning, test case development, test environment setup, test execution and test cycle closure.
+
+The cycle
+```
++----------------------+     +---------------+     +-----------------------+
+| Requirement analysis | --> | Test planning | --> | Test case development |
++----------------------+     +---------------+     +-----------------------+
+                                                               |
+                                                               v
++----------------------+     +----------------+    +-----------------------+
+| Test cycle closure   | <-- | Test execution | <--| Environment setup     |
++----------------------+     +----------------+    +-----------------------+
+```
+
+| Phase | What the team does | Output |
+|---|---|---|
+| Requirement analysis | Reads the requirements and finds what can be tested | Requirement Traceability Matrix (RTM) |
+| Test planning | Decides scope, strategy, tools, people, time and cost | Test plan, effort estimate |
+| Test case development | Writes test cases and prepares test data | Test cases, test scripts, test data |
+| Environment setup | Prepares hardware, software, network and test server | Ready environment, smoke test result |
+| Test execution | Runs the test cases, reports bugs, re-tests fixed bugs | Test results, defect reports |
+| Test cycle closure | Checks results, writes the summary and lessons learned | Test closure report, metrics |
+
+Entry and exit criteria
+- Entry criteria: what must be ready before a phase starts. Example: test execution starts only when the test cases and the environment are ready.
+- Exit criteria: what must be finished before a phase ends. Example: all planned test cases are run and all serious bugs are closed.
+
+Simple example: testing a login page
+```
+Requirement analysis : user logs in with email and password
+Test planning        : 2 testers, 3 days, manual testing
+Test case            : wrong password -> show an error message
+Environment          : test server with sample users
+Execution            : run the case, report a bug if no error appears
+Closure              : 20 cases run, 19 passed, 1 bug fixed and re-tested
+```
+
+Points to note
+- STLC is a part of SDLC. SDLC covers building the whole software; STLC covers only testing.
+- Testing should start at the requirement stage, because a bug found early is cheap to fix.
+- Environment setup can go on at the same time as test case development.
+- Some books name the phases a little differently, but the order is the same.
+
+## 49. 8(a) What is a Sandbox? Why is it used in Software Development? *[47th BCS Computer Science (971) (ET: BPSC)]*
+
+Answer: A sandbox is an isolated (separate) environment where developers can run and test code without touching the live system or its real data. It is used so that a mistake or harmful code cannot damage the real system.
+
+In simple words: a child can build and break things in a sand box without harming the house. A software sandbox gives developers the same freedom.
+
+How it works
+```
+ Developer --> SANDBOX (copy of the system, test data)
+                   |
+             test, find and fix bugs
+                   |
+                   v  only when the code is safe
+              PRODUCTION (live system, real users)
+```
+- It is a copy of the main parts of the real system, made with a virtual machine, a container (Docker) or a cloud account.
+- The code inside has limited access to files, network and memory outside.
+
+Why it is used in software development
+
+| Reason | Explanation |
+|---|---|
+| Protects the live system | A bug crashes only the sandbox, not the real service |
+| Protects real data | Fake or masked data is used in place of customer data |
+| Safe experiments | New ideas, updates and settings can be tried freely |
+| Testing with other services | Payment companies give a sandbox where no real money moves |
+| Runs unknown code safely | Suspicious files or plug-ins can be checked without harm |
+| Training | New team members can practise without fear |
+
+Example
+- A developer adds an online payment option to a shop website. First the payment is tested in the payment company's sandbox with a test card number. After all tests pass, the code goes to the live site.
+
+Points to note
+- A sandbox is not the same as production. It may have less data and fewer users, so load testing still needs a staging environment that is close to the real one.
+- Sandboxing is also a security method: a web browser runs each site in a sandbox so that a bad page cannot reach the computer's files.
+
+## 50. Differentiate between Load Testing and Stress Testing. *[DESCO Sub-Assistant Engineer 20.06.2025 (ET: BUET)]*
+
+Answer: Load testing checks how a system performs under the expected number of users. Stress testing pushes the system beyond its limit to find where it breaks and how it recovers. Both are non-functional (performance) tests.
+
+| Point | Load testing | Stress testing |
+|---|---|---|
+| Main question | Does it work well at the expected load? | When does it fail, and how does it fail? |
+| Amount of load | Normal and expected peak load | More than the peak load, beyond the limit |
+| Purpose | Check speed and capacity | Check stability, error handling and recovery |
+| What is measured | Response time, throughput, CPU and memory use | Breaking point, error messages, data loss, recovery time |
+| Expected result | The system stays within its target | The system may fail, but it should fail safely and recover |
+| Problems found | Slow queries, bottlenecks, too few servers | Crashes, memory leaks, bad error handling |
+| When it is done | Before release, to check normal readiness | After load testing, to prepare for sudden heavy traffic |
+
+Example: an online electricity bill payment site expects 5,000 users at the same time.
+```
+Users
+ 20,000 |                      x  site stops working (breaking point)
+        |                 /
+ 10,000 |            /            STRESS TEST: go above the limit
+        |-------/------------------------------------------------
+  5,000 |   /                     LOAD TEST: up to the expected peak
+        +-------------------------------------------------> time
+```
+- Load test: run 5,000 users and check that each page opens within 2 seconds.
+- Stress test: keep adding users (10,000, 15,000, 20,000) until the site fails. Then remove the extra users and see how fast it becomes normal again, and whether any payment was lost.
+
+Similarity
+- Both create many virtual users with a tool, for example Apache JMeter or LoadRunner.
+
+Points to note
+- Load testing stays inside the limit; stress testing goes outside it.
+- Stress testing is not a failed test when the system breaks. Finding the breaking point is its aim.
+
+## 51. (৬) সফটওয়্যার টেস্টিং এর কৌশল বর্ণনা করুন। ৫ *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+Answer: (Answered in English, as required for IT topics.) A software testing strategy is a plan that tells what to test, in which order and by which method. Testing starts from the smallest part of the program and moves step by step to the whole system.
+
+![The levels of software testing from unit testing to integration, system and acceptance testing](images/testing-levels.webp)
+
+*Each level tests a bigger part of the software than the level before it.*
+
+(a) Strategy by level
+
+| Level | What is tested | Who does it | Example (online banking) |
+|---|---|---|---|
+| Unit testing | One function or module alone | Developer | Does the interest function give the right value? |
+| Integration testing | Modules joined together | Developer / tester | Does the login module open the correct account page? |
+| System testing | The complete software | Test team | Full money transfer, speed, security and load |
+| Acceptance testing | Whether it fulfils the user's need | User / client | Bank officers use it before launch |
+
+- Integration can be top-down (main module first, using dummy modules called stubs), bottom-up (lower modules first, using test programs called drivers), or big bang (all together at once).
+- Acceptance testing has two common forms. Alpha testing is done at the developer's place, and beta testing is done by real users at their own place.
+
+(b) Strategy by method
+
+| Method | Idea | Techniques |
+|---|---|---|
+| Black box testing | The code is not seen. Only input and output are checked | Equivalence partitioning, boundary value analysis |
+| White box testing | The inside code is checked | Statement, branch and path coverage |
+| Gray box testing | A mix. The tester knows a part of the inside | Testing with knowledge of the database design |
+
+(c) Strategy after a change
+- Regression testing: old tests are run again after a change, to be sure that the old features still work.
+- Smoke testing: a quick test of the main functions, to decide if the build is good enough for full testing.
+
+Steps of a testing strategy
+```
+Test plan -> Test case design -> Test execution -> Defect report -> Fix -> Re-test -> Close
+```
+
+Example: an age field accepts 18 to 60. By boundary value analysis we test `17, 18, 19` and `59, 60, 61`. Here `17` and `61` must be rejected.
+
+Points to note
+- Testing can show that errors exist. It cannot prove that no error exists.
+- Start testing early. An error found in unit testing is much cheaper to fix than one found after delivery.
+- Verification asks "are we building the product right?". Validation asks "are we building the right product?".
+
+## 52. Define software testing level. show that unit, integration, system and user acceptance testing. How these are complemented of each other *[Sonali Bank Assistant Database Administrator 09.01.2026]*
+
+Answer: A software testing level is a stage of testing that checks the software at a certain size: first a small part, then joined parts, then the whole system, and at last the system in the hands of its users. The four levels are unit, integration, system and user acceptance testing (UAT). Each level finds the errors that the level before it cannot find, so together they complement each other.
+
+![The four testing levels from bottom to top: unit testing, integration testing, system testing and acceptance testing](images/testing-levels.webp)
+
+The four levels
+
+Unit testing
+- Tests one small part alone, such as a function, method or class.
+- Usually done by the developer, mostly as white box testing (the tester sees the code).
+- Finds logic errors, wrong calculations and missed conditions.
+
+Integration testing
+- Tests two or more modules working together: their interfaces and the data that passes between them.
+- Approaches: top-down, bottom-up, sandwich and big bang.
+- Finds wrong parameters, wrong data format and broken API or database calls.
+
+System testing
+- Tests the complete system against the requirements, in an environment close to the real one.
+- Usually done by a separate test team, mostly as black box testing (only input and output are seen).
+- Covers functions as well as performance, security and usability.
+
+User acceptance testing (UAT)
+- The client or real users check whether the software meets their business needs.
+- Alpha testing (at the developer's site) and beta testing (at the user's site) are forms of it.
+- The result decides whether the software is accepted and released.
+
+Example: fund transfer in a banking app
+
+| Level | What is checked | Error it can catch |
+|---|---|---|
+| Unit | The function that calculates the transfer fee | The fee is calculated wrongly |
+| Integration | Transfer module with account database and SMS module | Money is moved but the SMS module gets the wrong amount |
+| System | Login, transfer, statement and logout; 1,000 users at once | The app becomes too slow under load |
+| UAT | A bank officer and customers use it for daily work | The approval step does not match the bank's rule |
+
+How the levels complement each other
+- Different scope: unit testing goes deep into a small part; system testing and UAT look wide at the whole product. Neither can replace the other.
+- One level covers the gap of another: two units may each pass alone but fail together. Integration testing finds this. All modules may work together but be too slow, which system testing finds. The system may match the written requirements but not the user's real need, which UAT finds.
+- Each level builds on the one before: integration testing is easier when the units already work, because an error then most likely lies in the interface.
+- Lower cost: many errors are removed early at the unit level, where fixing is cheap. Fewer and more serious ones are left for the later levels.
+- Verification and validation: the first three levels mainly ask "Are we building the product right?"; UAT asks "Are we building the right product?"
+
+Points to note
+- Order: unit, then integration, then system, then acceptance.
+- After a fix at any level, regression testing repeats old tests to be sure nothing else broke. It is a type of testing, not a separate level.
+- In the V-model, the levels match the development phases: unit with module design, integration with architecture design, system with system design, and acceptance with requirement analysis.
+
+## 53. 4. (c) How quality control can be ensured in software development. (5 marks) *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
+
+Answer: Quality control (QC) is the set of activities that check the software product and find its defects before it reaches the user. It is ensured by setting clear quality standards, reviewing every work product, testing at each level, fixing and retesting defects, and measuring the results.
+
+The QC cycle
+```
+Set standard -> Check (review, test) -> Compare with standard
+     ^                                         |
+     |                               defect? --+--> No  -> Release
+     |                                         |
+     +---- Retest <---- Fix <---- Record <---- Yes
+```
+
+How to ensure quality control
+
+- Clear requirements and standards: write measurable goals in the SRS, for example "login takes less than 2 seconds". Fix coding standards and acceptance rules at the start.
+- Reviews and inspections: the team checks the SRS, design and code before running anything. This finds defects early, when they are cheap to fix.
+- Static analysis: a tool such as SonarQube reads the code and reports bugs, unsafe code and broken standards.
+- Testing at every level:
+
+| Level | What is checked |
+|---|---|
+| Unit testing | Each function or module |
+| Integration testing | Modules working together |
+| System testing | The whole system against the SRS, with speed and security |
+| Acceptance testing | The customer checks it before use |
+
+- Regression testing: after each change, old tests are run again to be sure nothing is broken. Automated tests in a CI pipeline do this on every commit.
+- Defect tracking: every defect is recorded (for example in Jira or Bugzilla) with its severity, owner and status, then fixed and retested.
+- Measurement: use numbers such as defect density, test coverage and number of open defects to decide if the product is ready.
+```
+Defect density = Defects found / Size (KLOC)
+Example: 30 defects in 15 KLOC -> 30 / 15 = 2 defects per KLOC
+```
+- Configuration control: test and release only approved versions, so an untested change cannot enter.
+- Release gate: do not release if a critical defect is open.
+
+Quality control vs quality assurance
+
+| Quality Control (QC) | Quality Assurance (QA) |
+|---|---|
+| Checks the product | Improves the process |
+| Finds defects | Prevents defects |
+| Example: testing, code inspection | Example: process audit, training, standards |
+
+Points to note
+- QC alone is not enough. Good quality needs QA (a good process) and QC (a checked product) together.
+- Testing can show that defects are present. It can never prove that there are none.
+
+## 54. 7(a) Briefly discuss about the software testing process. 5 *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
+Answer: Software testing is the process of running a program to find errors and to check that it does what the user asked for. The testing process has six main steps: requirement analysis, test planning, test case design, test environment setup, test execution, and test closure. Together they are called the Software Testing Life Cycle (STLC).
+
+```
+ Requirement --> Test     --> Test case --> Environment --> Test      --> Test
+ analysis        planning     design        setup           execution     closure
+                                                              ^   |
+                                                              |   v
+                                                        retest <- bug fixed
+```
+
+Steps of the testing process
+
+| Step | What is done | Output |
+|---|---|---|
+| Requirement analysis | Study the SRS and decide what can be tested | List of testable requirements |
+| Test planning | Decide the scope, tools, people, time and cost | Test plan |
+| Test case design | Write the inputs, steps and expected results | Test cases and test data |
+| Environment setup | Prepare the computers, network, database and software | Ready test environment |
+| Test execution | Run the tests, compare the result with the expected one, report bugs, and test again after the fix | Test results, bug report |
+| Test closure | Check that all planned tests are done and write the summary | Test summary report |
+
+Levels of testing (from small to large)
+
+![The levels of software testing: unit, integration, system and acceptance testing](images/testing-levels.webp)
+
+*Testing starts with one small unit and ends with the whole system in front of the user.*
+
+- Unit testing: one function or module is tested, usually by the developer.
+- Integration testing: the joined modules are tested together.
+- System testing: the whole software is tested against the requirements.
+- Acceptance testing: the customer checks it before accepting it (alpha and beta testing).
+
+Example of a test case (login page)
+
+| Input | Expected result | Actual result | Status |
+|---|---|---|---|
+| Correct user name and password | Home page opens | Home page opens | Pass |
+| Wrong password | Error message | Home page opens | Fail, bug reported |
+
+Points to note
+- Testing should start early. A bug found at the requirement stage costs much less to fix than one found after release.
+- Testing can show that bugs are present. It cannot prove that there is no bug.
+- After a bug is fixed, regression testing checks that the old features still work.
+
+## 55. Question: Matching with Definition *[BPDB Assistant Engineer (ICT) 10.05.2024 (ET: BUET)]*
+
+| Term | Definition |
+|---|---|
+| Beta Testing | Testing carried out by users or stakeholders to validate whether the system meets requirements. |
+| Integrated Testing | Testing performed to ensure that changes in code do not adversely affect existing functionality. |
+| Acceptance Testing | Testing of individual units or components of a software application. |
+| Unit Testing | Testing performed by end-users in a real-world environment. |
+| Regression Testing | Testing conducted to verify interactions between integrated components/modules. |
+| Usability Testing | Testing aimed at evaluating the ease of use and user experience of a software application. |
+
+Answer: The definitions are printed in mixed order. The correct matching is given below.
+
+| Term | Correct definition |
+|---|---|
+| Beta Testing | Testing performed by end-users in a real-world environment. |
+| Integrated Testing | Testing conducted to verify interactions between integrated components/modules. |
+| Acceptance Testing | Testing carried out by users or stakeholders to validate whether the system meets requirements. |
+| Unit Testing | Testing of individual units or components of a software application. |
+| Regression Testing | Testing performed to ensure that changes in code do not adversely affect existing functionality. |
+| Usability Testing | Testing aimed at evaluating the ease of use and user experience of a software application. |
+
+Key words that help to match
+
+| Term | Key words in the definition |
+|---|---|
+| Beta Testing | end-users, real-world environment |
+| Integrated Testing | interactions, integrated modules |
+| Acceptance Testing | stakeholders, meets requirements |
+| Unit Testing | individual units |
+| Regression Testing | changes in code, existing functionality |
+| Usability Testing | ease of use, user experience |
+
+Simple example: a shopping app
+- Unit: check only the function that adds the prices.
+- Integrated: check that the cart sends the right total to the payment part.
+- Regression: after adding a coupon feature, run the old tests again.
+- Usability: watch whether a new user can place an order easily.
+- Acceptance: the client checks that the app meets the agreed requirements.
+- Beta: some real customers use the app before the final release.
+
+Points to note
+- Only Usability Testing is already in its correct row in the question. The other five are mixed.
+- Acceptance and Beta look similar. Acceptance testing checks the requirements and ends in accept or reject. Beta testing is done by real users at their own place to find the remaining problems.
+- "Integrated Testing" in the question means integration testing.
+
+# SDLC Phases & Models (54)
+
+## 1. What is SDLC, Steps of SDLC, in which Step user acceptance assured? *[BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
+
+Answer: What SDLC is
+   - `SDLC` stands for `Software Development Life Cycle`. It is the structured process a software product passes through from the first idea to final retirement, divided into ordered phases so that cost, time and quality stay under control.
+
+   Steps of SDLC
+   ![The six phases of the software development life cycle drawn as a chain: planning, requirement analysis, design, implementation, testing and deployment](images/sdlc-phases.webp)
+
+   *Every phase produces a document that the next phase depends on — the SRS from analysis, the design document from design, the code from implementation. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
+   ```
+      1. PLANNING AND FEASIBILITY
+           Fix the scope, budget, schedule and team. Check technical,
+           economic, operational and legal feasibility.
+           Output : project plan , feasibility report.
+
+      2. REQUIREMENT ANALYSIS
+           Gather what users need, through interviews, questionnaires
+           and observation. Separate FUNCTIONAL from NON-FUNCTIONAL
+           requirements.
+           Output : SRS - Software Requirements Specification.
+
+      3. DESIGN
+           Decide HOW it will be built. High-level design fixes the
+           architecture, modules and database ; low-level design fixes
+           algorithms, interfaces and screens.
+           Output : design document , ER diagram , DFD , UML.
+
+      4. IMPLEMENTATION / CODING
+           Write the code module by module, following the design and
+           the coding standards.
+           Output : source code , unit-tested modules.
+
+      5. TESTING
+           Unit -> integration -> system -> ACCEPTANCE testing.
+           Output : test reports , a stable build.
+
+      6. DEPLOYMENT
+           Install in the live environment, migrate data, train users,
+           go live.
+           Output : the running system.
+
+      7. MAINTENANCE
+           Corrective , adaptive , perfective and preventive changes
+           after release. Consumes 60-80 per cent of lifetime cost.
+   ```
+
+   In which step is user acceptance assured?
+   ```
+      USER ACCEPTANCE TESTING (UAT) - part of the TESTING phase, and
+      the LAST level of testing before deployment.
+   ```
+   - Why it is UAT: earlier levels are run by `developers` and check the software works as `built`; UAT is run by `actual users` and checks it does what the `business needs` — the customer's formal sign-off that authorises deployment.
+   ```
+      The four levels of testing, in order :
+
+        UNIT         each module        by developers
+        INTEGRATION  modules together   by developers
+        SYSTEM       whole product      by the QA team
+        ACCEPTANCE   business fitness   by the CUSTOMER   <- sign-off
+   ```
+   - Related forms: `alpha testing` (users, at the developer's site) and `beta testing` (real users, their own environment, before release). Note the acceptance criteria come from the `SRS`, so a wrong SRS makes UAT fail however good the code is.
+
+## 2. A software company has been hired to develop an Online Library Management System for a university. The librarian wants the system to be delivered in phases so that feedback from users can be incorporated after each release. As a software developer, identify the most suitable Software Development Life Cycle (SDLC) model for this project. Justify your choice by mentioning two advantages of the selected model. *[Officer (IT) 31 Jul 2026 bscs 03 (ET: N/A)]*
+
+Answer: Recommended model: the `Incremental model`, delivered in phases (`Agile/Scrum` is equally acceptable, with the same justification).
+
+   Why it fits: the requirement explicitly asks for delivery "in phases" with "feedback incorporated after each release" — that is incremental delivery with a customer feedback loop. Waterfall delivers only once, at the very end, so feedback would arrive too late to act on.
+
+   How the project would be phased
+   ```
+      Increment 1 : book catalogue - add , search , view
+      Increment 2 : member management , issue and return
+      Increment 3 : fine calculation , reservations
+      Increment 4 : reports , notifications , admin dashboard
+   ```
+   ```
+   Increment 1            Increment 2              Increment 3
+   Book catalogue  --->   Issue / Return    --->   Fine calculation
+        |                      |                        |
+     delivered              delivered                delivered
+        |                      |                        |
+     feedback  -------------> feedback  ------------> feedback
+   ```
+
+   *Each increment is a small, complete, working slice of the library system. The catalogue goes live first, so the librarians can already search books while the issue/return module is still being built.*
+   Each increment is fully analysed, designed, coded, tested and delivered as working software; the librarian's feedback on one increment shapes the next.
+
+   Two advantages of the chosen model
+   1. `Early, usable delivery` — the librarian gets a working catalogue after increment 1 and can correct a wrong screen in increment 2, while it is still cheap to fix. In Waterfall the same error surfaces only at final acceptance testing.
+   2. `Requirements can change without wrecking the plan` — a new fine policy or member category is absorbed in the next increment. Waterfall freezes requirements after analysis, so any change needs a costly formal amendment.
+
+   (Also worth a line each: risk is reduced, since a problem shows up in one small increment rather than one huge delivery; and the library gets a return on the investment earlier.)
+
+   - Condition to state: the `core architecture` — database schema and module boundaries — must be designed well in increment 1, or later increments force expensive rework.
+
+## 3. What are the main phases of the Software Development Life Cycle (SDLC)? Explain each phase briefly. *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)], [Senior Officer (IT) (Job ID: 10225) 22.05.2026 (ET: N/A)], [BPSC Technical (Computer technology) 2025 (ET: BPSC)]*
+
+Answer: The `Software Development Life Cycle (SDLC)` is the structured process a software product goes through, from the first idea to final retirement. It splits the work into ordered phases so that quality and cost stay under control.
+
+   The phases
+   ![The six phases of the software development life cycle drawn as a chain: planning, requirement analysis, design, implementation, testing and deployment, each feeding into the next](images/sdlc-phases.webp)
+
+   *Read it top to bottom. Each phase takes the finished output of the phase above it as its own input, which is why a mistake caught late is so expensive to fix. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
+
+   1. Planning and feasibility study — decide `what` to build and `whether it is worth building`; fix scope, budget, schedule, team. Checks `technical`, `economic`, `operational` and `legal` feasibility. Output: project plan, feasibility report.
+
+   2. Requirement analysis — collect what users need through interviews, questionnaires, observation. Separate `functional` requirements (what it must do) from `non-functional` ones (speed, security, availability). Output: `SRS`, signed off by the client.
+
+   3. Design — decide `how` it will be built. `High-level design` fixes architecture, modules, database schema; `low-level design` fixes each module's algorithms, interfaces and screens. Output: design document, ER/DFD/UML diagrams.
+
+   4. Implementation — coding — programmers write the code module by module, following the design and coding standards; usually the longest phase in effort. Output: source code, unit-tested modules.
+
+   5. Testing — find defects before the user does. `Unit` testing checks each module, `integration` checks modules together, `system` testing checks the whole product against the SRS, `acceptance` testing is done by the customer. Output: test reports, a defect-free build.
+
+   6. Deployment — install in the real environment, migrate data, train users, go live. Release may be `direct`, `parallel`, `pilot` or `phased`. Output: the live system.
+
+   7. Maintenance — keep the system working after release:
+   ```
+      CORRECTIVE  - fix defects found in use
+      ADAPTIVE    - adjust to a new OS , database or law
+      PERFECTIVE  - add features , improve performance
+      PREVENTIVE  - restructure the code to avoid future trouble
+   ```
+   Typically consumes `60 to 80 per cent` of the total lifetime cost, far more than development.
+
+   - Key fact: the `cost of fixing a defect rises sharply with the phase in which it is found` — almost nothing in requirements, up to a hundred times more after deployment. This is the whole justification for a disciplined life cycle.
+
+## 4. Critically analyze the limitations of the Waterfall model and explain how Agile methodologies address those limitations. *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
+
+Answer: Limitations of the Waterfall model
+
+   1. `Requirements frozen at the start` — assumes the customer can state everything before design begins, but users really discover what they want only when they `see` something working.
+   2. `No working software until very late` — the customer sees nothing until testing, by when months of work are already spent.
+   3. `Change is very expensive`
+   ```
+      Phase in which an error is found     relative cost to fix
+      ------------------------------------------------------
+      Requirements                                1
+      Design                                      5
+      Coding                                     10
+      Testing                                    50
+      After release                             100+
+   ```
+   4. `No going back` — each phase is signed off before the next begins, so a mistake in analysis is carried through the whole project.
+   5. `Risk discovered late` — an integration failure or missed performance target surfaces only in testing.
+   6. `Poor for long or unclear projects` — the longer the project, the more the business changes underneath it.
+   7. `Testing is one phase at the end` — defects accumulate and arrive in one crushing batch.
+
+   How Agile addresses each limitation
+
+   | Waterfall limitation | Agile answer |
+   |---|---|
+   | Requirements frozen early | Requirements are a `living backlog`, re-prioritised every sprint |
+   | Nothing working until the end | `Working software` every 1–4 week sprint |
+   | Change is expensive | "`Responding to change` over following a plan" — change is expected |
+   | No going back | Every sprint repeats analysis, design, code and test |
+   | Risk found late | A sprint review every few weeks exposes risk early |
+   | Customer sees the product once | The customer is `present throughout` and reviews each increment |
+   | Testing only at the end | `Continuous testing`, TDD and CI on every commit |
+
+   How Agile works
+   ![The Scrum cycle: the product backlog feeds sprint planning, which fills the sprint backlog; the sprint runs for one to four weeks with a daily stand-up and ends in a potentially shippable increment, a sprint review and a retrospective](images/scrum-cycle-gfg.webp)
+
+   *The loop never stops. Whatever is not finished in this sprint simply goes back to the product backlog and is re-prioritised for the next one. (Diagram: GeeksforGeeks, "Scrum (software development)".)*
+   ```
+      The four Agile values :
+        Individuals and interactions  over  processes and tools
+        Working software              over  comprehensive documentation
+        Customer collaboration        over  contract negotiation
+        Responding to change          over  following a plan
+
+      The right-hand items have value ; the left-hand ones have MORE.
+   ```
+
+   Waterfall is still the better choice when requirements are genuinely fixed (a payroll system on a published rule), a contract/regulator demands full upfront documentation, the work is safety-critical, or the project is small.
+
+   - Conclusion: Agile solves Waterfall's `late feedback` problem, but it needs a `committed customer`, a skilled team and tolerance for `light documentation` — without those, it fails in its own way.
+
+## 5. Why agile model is better than waterfall model? *[DPDC Assistant Engineer (CSE) 17.10.2025 CMPCT 1453 (ET: N/A)]*
+
+Answer: Agile is better than Waterfall in the situations that dominate modern software work — changing requirements and a customer who cannot state everything in advance.
+
+   | Point | Waterfall | Agile |
+   |---|---|---|
+   | Requirements | `Frozen` after analysis | `Evolve` every sprint |
+   | Delivery | `Once`, at the end | Every `1–4 weeks` |
+   | Customer contact | Start and end only | `Continuous` |
+   | Testing | One phase at the end | `Every sprint` |
+   | Cost of change | `Very high` | `Low` |
+   | Documentation | Heavy | Light, just enough |
+
+   - `Early, continuous delivery` — working software every sprint, used and reacted to while change is still cheap; Waterfall shows the customer nothing until testing.
+   - `Change is welcomed` — the backlog is re-prioritised every sprint, instead of needing a costly formal amendment.
+   - `Errors are found cheap` — Agile tests continuously inside every sprint; Waterfall tests once, at the most expensive point.
+   - `Risk exposed early` — a sprint review every few weeks reveals risk while there is still time to act.
+   - `Customer involved throughout` — a `Product Owner` sits with the team, unlike Waterfall's sign-off-then-silence pattern.
+   - `Better visibility` — stand-ups and retrospectives show real progress, not just documents produced.
+
+   Waterfall is still the right choice when requirements are genuinely fixed (a payroll system on a published rule), a contract/regulator demands full documentation up front, the work is safety-critical, or the project is small.
+
+   - Honest answer: Agile is better `for most modern projects`, not all — it needs a committed customer, a skilled team and tolerance for light documentation. Without those, Agile fails in its own way.
+
+   Why agile usually wins
+   ![Agile development as a repeating cycle of short iterations, each delivering a working increment of the product](images/agile-model-gfg.webp)
+
+   *Three reasons: **feedback arrives early**, because working software ships every sprint; **change is cheap**, because only the current sprint is planned in detail; and **risk is spread**, because integration and testing happen continuously instead of once at the end. Waterfall still wins where requirements genuinely cannot change — contracts, safety-critical and regulated systems. (Diagram: GeeksforGeeks, "Agile Development Models".)*
+
+## 6. a) What are the advantages and disadvantages of the Agile Model compared to the Waterfall Model in software development? *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1345 (ET: N/A)]*
+
+Answer: Advantages of Agile over Waterfall
+
+   | Point | Waterfall | Agile |
+   |---|---|---|
+   | Requirements | `Frozen` after analysis | `Evolve` every sprint |
+   | First working software | Only at the `end` | Every `1–4 weeks` |
+   | Cost of change | `Very high` | `Low` |
+   | Customer involvement | Start and end only | `Continuous` |
+   | Testing | One phase at the end | `Inside every sprint` |
+   | Risk discovery | `Late` | `Early` |
+   | Documentation | Heavy and formal | Light, "just enough" |
+   | Team structure | Specialised, hierarchical | `Cross-functional`, self-organising |
+
+   - `Early delivery` — the customer sees usable software within weeks, while change is still cheap.
+   - `Change is welcomed` — the backlog is re-prioritised each sprint.
+   - `Defects found early` — continuous testing catches them at the cheap end (1 unit in requirements vs 100+ after release).
+   - `Lower risk` — a sprint review every few weeks exposes risk in time to react.
+   - `Higher customer satisfaction` and `better visibility` — a Product Owner sits with the team, and stand-ups/reviews show real progress.
+
+   Disadvantages of Agile compared with Waterfall
+   - `Weak documentation` — hurts when the team changes or the system is maintained years later.
+   - `Cost/schedule hard to fix in advance` — a genuine problem for `government tenders` and fixed-price contracts, unlike Waterfall's fixed-scope quotation.
+   - `Scope creep` — welcoming change can mean never finishing, without a disciplined Product Owner.
+   - `Needs a committed customer` and a `skilled, co-located team` — many organisations cannot supply either.
+   - `Poor fit for safety-critical or heavily regulated work`, and `less predictable for large systems` needing the architecture right from the start.
+
+   - The middle path used in practice is a `hybrid`: Waterfall-style planning and architecture up front to satisfy the contract, then Agile sprints for the build — how large organisations, including banks, usually work.
+
+   The iterative loop
+   ![The agile model shown as a series of short iterations, each containing planning, design, development, testing and review](images/agile-model-gfg.webp)
+
+   *Advantages: fast delivery, continuous customer involvement, easy change, early defect detection, high morale. Disadvantages: hard to predict total cost and time, light documentation, needs experienced and co-located people, and it can drift without strong discipline. (Diagram: GeeksforGeeks, "Agile Development Models".)*
+
+## 7. Write down the differences between Agile model and Waterfall model in Software development. What is white box testing? *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CMPCT 1340 (ET: N/A)]*
+
+Answer: Differences between the Agile model and the Waterfall model
+
+   | Point | Waterfall | Agile |
+   |---|---|---|
+   | Approach | `Sequential` — one phase after another | `Iterative` and incremental |
+   | Requirements | `Frozen` after the analysis phase | `Evolve` — a living backlog |
+   | Delivery | `Once`, at the very end | Working software every `1–4 weeks` |
+   | Customer involvement | Start and end only | `Continuous` — a Product Owner in the team |
+   | Testing | A single phase `at the end` | `Inside every sprint`, continuously |
+   | Cost of change | `Very high` | `Low` |
+   | Documentation | Heavy and formal | Light, "just enough" |
+   | Team | Specialised, hierarchical | `Cross-functional`, self-organising |
+   | Risk discovery | `Late` — in testing | `Early` — at each sprint review |
+   | Best suited to | Fixed, well-understood requirements | Unclear or changing requirements |
+
+   ```
+   WATERFALL - one pass, no going back          AGILE - many short loops
+   ------------------------------------         -------------------------------
+   Requirements                                  Backlog
+        |                                           |
+     Design                                   +-> Sprint (1-4 weeks)
+        |                                     |     |
+      Code                                    |  Increment shipped
+        |                                     |     |
+      Test                                    +-- Feedback
+        |                                           |
+     Deploy                                      (repeat)
+
+   customer sees the product ONCE, at the end  customer sees it EVERY sprint
+   ```
+
+   What is white box testing
+   - `White box testing` tests a program with `full knowledge of its internal code and logic`. The tester reads the source and designs cases to exercise its statements, branches and paths. It is also called `structural`, `glass box` or `clear box` testing, and it is normally done by `developers`.
+   ```
+      The tester can SEE INSIDE the box :
+
+           +------------------------+
+           |  if (a > b)            |   the tester writes cases to
+           |      x = a;            |   force BOTH branches, not just
+           |  else                  |   the one the user happens to hit
+           |      x = b;            |
+           +------------------------+
+   ```
+
+   Coverage criteria — what "tested" means
+   ```
+      STATEMENT COVERAGE  every line executed at least once
+      BRANCH   COVERAGE   every if takes both the true and false path
+      PATH     COVERAGE   every possible route through the code
+      CONDITION COVERAGE  every sub-condition of a compound test is
+                          evaluated both ways
+      LOOP     COVERAGE   the loop runs 0 times , once , and many times
+   ```
+
+   - Finds: dead code, uncovered branches, wrong loop boundaries, logic errors, security holes. Misses: `missing requirements` — if a feature was never coded, there is no code to cover.
+   - Contrast: `black box` testing looks only at inputs/outputs from the `SRS`, ignoring the code; `white box` works from the code; `grey box` combines both. Complements, not alternatives.
+
+   The two models side by side
+   ![The agile development model drawn as repeated short iterations, each one carrying requirements, design, coding, testing and release before the next begins](images/agile-model-gfg.webp)
+
+   *Agile replaces one long pass with many short ones. Each iteration (sprint) is a complete miniature project ending in working software, so the customer sees something real every two to four weeks and can change direction cheaply. (Diagram: GeeksforGeeks, "Agile Development Models".)*
+
+   ![The waterfall model as a fixed downward sequence of phases — requirements, design, implementation, testing, deployment and maintenance — where each phase must finish before the next begins](images/waterfall-model-gfg.webp)
+
+   *Waterfall fixes everything up front and tests only at the end, so a requirement that was wrong in month one is discovered in month nine. That single property is the whole argument between the two models. (Diagram: GeeksforGeeks, "Waterfall Model".)*
+
+## 8. What is SDLC? Describe the steps of SDLC. *[IFIC Bank Officer IT 2025 CMPCT 1448 (ET: IFIC)], [NPCBL Executive Trainee (Software) 26.05.2023 CMPCT 500 (ET: IBA)], [Combined Bank Assistant Programmer 17.01.2026]*
+
+Answer: `SDLC` — the `Software Development Life Cycle` — is the structured process a software product goes through from the first idea to final retirement, split into ordered phases so that cost, schedule and quality remain controllable.
+
+   The steps
+   ![The six phases of the software development life cycle drawn as a chain: planning and feasibility, requirement analysis, design, coding, testing and deployment](images/sdlc-phases.webp)
+
+   *The order matters: nothing is coded before the design is agreed, and nothing is designed before the requirements are signed off. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
+   1. `Planning and feasibility` — fix scope, budget, schedule, team; check technical, economic, operational, schedule and legal feasibility. Output: project plan, feasibility report.
+   2. `Requirement analysis` — gather user needs (interviews, questionnaires, observation); separate `functional` from `non-functional` requirements. Output: `SRS`, signed off by the customer.
+   3. `Design` — high-level design fixes architecture, modules, database schema; low-level design fixes algorithms, interfaces, screens. Output: design document, ER/DFD/UML diagrams.
+   4. `Coding` — write code module by module against the design, with version control and code review. Output: source code, unit-tested modules.
+   5. `Testing`
+   ```
+      UNIT         each module alone         by developers
+      INTEGRATION  modules working together  by developers
+      SYSTEM       whole product vs the SRS  by the QA team
+      ACCEPTANCE   business fitness          by the CUSTOMER
+   ```
+   6. `Deployment` — install live, migrate data, train users, go live (`direct`/`parallel`/`pilot`/`phased`).
+   7. `Maintenance` — `corrective`, `adaptive`, `perfective`, `preventive` changes; takes `60 to 80 per cent` of total lifetime cost.
+
+   - Different models arrange these phases differently: `Waterfall` runs them once in order; `Incremental` repeats them per release; `Spiral` adds risk analysis each round; `Agile` compresses the cycle into a 1–4 week sprint, repeated continuously.
+
+## 9. (খ) Spiral Model চিত্রসহ ব্যাখ্যা করুন। *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CMPCT 408 (ET: N/A)]*
+
+Answer: (Answered in English, as required for IT topics.) What the Spiral model is
+    - The `Spiral model`, proposed by Barry Boehm in 1986, combines the ordered phases of the Waterfall model with the repetition of iterative development, and adds one thing neither of them has: `explicit risk analysis in every cycle`. The project spirals outward, each loop producing a more complete product.
+
+    Diagram
+    ```
+            cost / progress increases OUTWARD ->
+
+                  +---------------------------+
+                  |   Quadrant 1  |  Quadrant 2|
+                  |  OBJECTIVES   |    RISK    |
+                  |               |  ANALYSIS  |
+                  +---------------+------------+
+                  |   Quadrant 4  |  Quadrant 3|
+                  |     PLAN      | DEVELOP &  |
+                  |  next cycle   |    TEST    |
+                  +---------------------------+
+
+       Loop 1 : concept          -> prototype 1
+       Loop 2 : requirements     -> prototype 2
+       Loop 3 : design           -> prototype 3
+       Loop 4 : build and test   -> the release
+    ```
+    ![The spiral model drawn as a spiral through four quadrants: determine objectives and alternatives, identify and resolve risks by building a prototype, develop and verify the next level product, and plan the next iteration](images/spiral-model.webp)
+
+    *The spiral grows outward: each loop costs more than the last but also removes more risk, and the project only continues to the next loop if the risk analysis says it should. (Diagram: GeeksforGeeks, "Software Engineering — Spiral Model".)*
+
+    The four quadrants of every loop
+    - `Determine objectives` — fix goals, alternatives and constraints for this cycle (cost, schedule, interfaces).
+    - `Identify and resolve risks` — the defining step. List risks (unclear requirements, unproven technology, a performance target); build a prototype or benchmark to settle each. A risk that cannot be resolved can stop the project here, before more money is spent.
+    - `Develop and verify` — build and test this level: a prototype in early loops, real code later.
+    - `Plan the next iteration` — the customer reviews the result and the next cycle is planned.
+
+    Advantages
+    - `Risk is handled explicitly` — the only classical model that does; suited to large, expensive, uncertain projects.
+    - Requirements can be `refined at every loop`; the customer reviews after every cycle; a doomed project can be `stopped early`, before full expenditure.
+
+    Disadvantages
+    - `Expensive` and `complex to manage`, so unsuitable for small projects; depends on `expert risk assessors`; the number of loops is not fixed, so cost/schedule are hard to predict.
+
+    - Distinguishing feature: Spiral is `risk-driven` (Waterfall is document-driven, Agile is customer-driven) — it decides what to do next by asking `which risk is largest`. Used for large, high-cost systems — defence, aerospace, core banking.
+
+## 10. Which software development model is more suitable when a company has only a few months to complete a project: Agile or Waterfall? Justify your answer. *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 CMPCT 437 (ET: JOCL)]*
+
+    Answer: With only a few months to deliver, **Agile (Scrum) is the more suitable model**.
+
+    Justification
+
+    1. **Something usable is delivered early.** Agile builds the highest-priority features first, so a working **Minimum Viable Product (MVP)** exists after the first sprint or two. Waterfall produces no running software until the testing phase near the very end — which, on a few-month project, may be after the deadline.
+
+    2. **A slip does not destroy the whole project.** In Waterfall the phases are a chain: a delay in design pushes coding, which pushes testing, which pushes release. In Agile each sprint is time-boxed, so a delay means **one sprint's scope is reduced**, not that the release date moves. The team can ship the most valuable subset on time.
+
+    3. **Feedback arrives in weeks, not months.** A sprint review every two weeks lets the client correct the direction immediately. On a short project there is no time to discover at the end that the wrong thing was built — and in Waterfall that is exactly when it is discovered.
+
+    4. **Testing happens alongside coding.** Defects are found and fixed within the sprint, so there is no large bug backlog waiting at the end. Waterfall concentrates all testing into one phase at the end, which is the phase that always overruns.
+
+    5. **Scope can flex while the date stays fixed.** This is the decisive point. A fixed deadline needs a model where **scope is the variable**. Agile fixes time and cost and flexes scope; Waterfall fixes scope and flexes time and cost — the wrong way round for a deadline-driven project.
+
+    6. **Priorities stay visible.** The product backlog is ordered by value, so if time runs out, what is missing is the least important work, not a randomly unfinished part.
+
+    When Waterfall would still be the right answer
+    - If the requirements are **completely fixed, fully documented and well understood**, the project is small, and the contract or regulator demands formal sign-off at each phase, Waterfall can be faster because it carries no sprint overhead and no re-planning.
+    - Agile also needs a **customer who is available** throughout. If the client cannot give regular feedback, much of its advantage disappears.
+
+    Points to note
+    - The one-line reason: **with a fixed deadline you need a model where the scope can flex, and that is Agile.**
+    - Say explicitly that Agile delivers an **MVP** early and that **testing runs inside each sprint** — those two points are what examiners look for.
+
+   For a short deadline
+   ![The agile model with its short, repeated iterations each delivering a usable increment](images/agile-model-gfg.webp)
+
+   *With only a few months and shifting requirements, pick **Agile (Scrum)**: it delivers a usable increment each sprint, so even if the deadline arrives early you ship something working rather than a half-finished waterfall. The alternatives — RAD or the incremental model — share the same property. (Diagram: GeeksforGeeks, "Agile Development Models".)*
+
+## 11. You are asked to lead a team of software engineers to develop an application software system for your company and deploy it as fast as possible. You need to gather user requirements, design, develop, test and then deploy the system. Between Waterfall Approach and Incremental Approach, which software development approach will you take for your software project? Explain your answer. *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 338 (ET: BIBM)]*
+
+Answer: Chosen approach: the `Incremental approach` — the requirement is to "deploy as fast as possible". Waterfall delivers only once, at the very end; Incremental deploys a working first increment early, and the rest follows.
+
+   How the project would run
+   ```
+      Increment 1 : core feature - gather requirements , design , code ,
+                    test , DEPLOY.  The company starts using it.
+      Increment 2 : the next most valuable feature , on the same cycle.
+      Increment 3 : and so on.
+   ```
+   ![The incremental model: requirement analysis, design, coding and testing are repeated for each increment, and every increment adds working features on top of the previous delivery](images/incremental-model-gfg.webp)
+
+   *The first increment is a small but complete and usable system. Each later increment repeats the same four phases and adds the next slice of functionality. (Diagram: GeeksforGeeks, "Incremental Process Model".)*
+
+   | Point | Waterfall | Incremental |
+   |---|---|---|
+   | First deployment | At the `very end` | After `increment 1` |
+   | Requirements needed up front | `All` of them | Only for the current increment |
+   | Cost of change | `Very high` | Low |
+   | Risk | Concentrated at the end | Spread across increments |
+   | Customer feedback | Once, too late | After `every` increment |
+
+   - `Fastest route to a usable system` and `feedback while it still matters` — increment 1 shapes increment 2, before a mistake is built into everything.
+   - `Requirements need not be complete on day one` — only increment 1 must be understood now; Waterfall would stall until everything was signed off.
+   - `Lower risk and cheap change` — a problem or a new business need is absorbed in one small increment, not a frozen, formal specification.
+
+   Waterfall would still be the right answer if requirements were fixed and fully known (a payroll system on a published rule), a contract/regulator demanded a complete specification up front, or the system were safety-critical.
+
+   - Precaution: the `core architecture` — database schema and module boundaries — must be got right in increment 1, or later increments force rework.
+
+## 12. Write down the step of SDLC? *[EGCB Sub-Divisional Engineer (ICT) 28.01.2023 CMPCT 563 (ET: BUET)], [BRiCM Assistant Maintenance Engineer 24.02.2024 CMPCT 404 (ET: N/A)]*
+
+Answer: The steps of `SDLC` — the Software Development Life Cycle.
+    ![The six phases of the software development life cycle: planning and feasibility, requirement analysis, design, coding, testing and deployment](images/sdlc-phases.webp)
+
+    *Each phase hands a finished deliverable to the next one, so the life cycle is a chain and not a loop. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
+
+    1. Planning and feasibility study
+    - Fix the scope, budget, schedule and team. Check `technical`, `economic`, `operational`, `schedule` and `legal` feasibility.
+    - Output: project plan, feasibility report.
+
+    2. Requirement analysis
+    - Collect what the users need — interviews, questionnaires, observation, study of existing documents. Separate `functional` from `non-functional` requirements.
+    - Output: `SRS`, signed off by the customer.
+
+    3. Design
+    - Decide how it will be built. `High-level design` fixes the architecture, modules and database schema; `low-level design` fixes algorithms, interfaces and screens.
+    - Output: design document, ER diagram, DFD, UML diagrams.
+
+    4. Coding — implementation
+    - Write the code module by module against the design, following coding standards, under version control.
+    - Output: source code, unit-tested modules.
+
+    5. Testing
+    ```
+       UNIT         each module alone         by developers
+       INTEGRATION  modules working together  by developers
+       SYSTEM       whole product vs the SRS  by the QA team
+       ACCEPTANCE   business fitness          by the CUSTOMER
+    ```
+    - Output: test reports and a stable build.
+
+    6. Deployment
+    - Install in the live environment, migrate data, train users, go live. The release may be `direct`, `parallel`, `pilot` or `phased`.
+    - Output: the running system.
+
+    7. Maintenance
+    ```
+       CORRECTIVE  fix defects found in use
+       ADAPTIVE    adjust to a new OS , database or law
+       PERFECTIVE  add features , improve performance
+       PREVENTIVE  restructure to avoid future trouble
+    ```
+    - Maintenance takes `60 to 80 per cent` of the total lifetime cost.
+
+    - Two facts worth adding. The `number of phases` quoted varies between books — 5, 6 or 7 — because planning and feasibility are sometimes merged, and deployment is sometimes folded into maintenance. And the same phases are arranged differently by different `models`: Waterfall runs them once in strict order, Incremental repeats them per release, Spiral adds risk analysis each loop, and Agile compresses the whole cycle into a 1–4 week sprint.
+
+## 13. (d) Compare Agile model and Waterfall model of software development. [5 marks] *[BPSC Assistant Maintenance Engineer 09.02.2024 BTBX 337 (ET: BPSC)]*
+
+    Answer: Both are SDLC models, but they take opposite positions on one question: **can the requirements be fixed before work starts?** Waterfall assumes yes; Agile assumes no.
+
+| Feature | Waterfall Model | Agile Model |
+|---|---|---|
+| **Approach** | linear and sequential — one pass through fixed phases | iterative and incremental — many short sprint cycles |
+| **Requirements** | must be frozen up front; a change is costly and formally controlled | expected to change; change is welcomed even late in development |
+| **Customer involvement** | only at the start (requirements) and the end (acceptance) | continuous — the customer reviews a working increment every sprint |
+| **Delivery** | one single delivery at the very end | a working increment every 2–4 weeks |
+| **Testing** | a separate phase, only after all coding is finished | continuous, inside every sprint |
+| **Working software seen** | late | early and often |
+| **Documentation** | heavy and formal; the contract rests on it | light; working software is preferred over documents |
+| **Team structure** | hierarchical, specialised roles, a project manager directs | small, cross-functional, self-organising |
+| **Risk of a late defect** | very high — a requirement error found in testing is extremely expensive | low — a problem is caught in the current iteration |
+| **Progress measured by** | phases completed, documents signed off | working features delivered |
+| **Cost and scope** | fixed scope; time and cost estimated against it | fixed time and cost; scope flexes |
+| **Best when** | requirements are stable and well understood; regulated or safety-critical work | requirements are unclear or changing; the market moves fast |
+| **Worst when** | the customer cannot specify everything in advance | the contract demands a fixed scope and full documentation up front |
+
+    The underlying trade-off
+    ```
+    WATERFALL : plan everything -> build once -> deliver once
+                predictable and auditable, but blind until the end
+
+    AGILE     : plan a little -> build a little -> show it -> repeat
+                adaptable and visible, but harder to fix a price in advance
+    ```
+
+    Points to note
+    - Agile is not "no planning" and Waterfall is not "no feedback". The real difference is **how often** the plan is revised.
+    - Most large organisations use a **hybrid**: a Waterfall-style contract and phase gates on the outside, with agile sprints inside each phase.
+    - One-line answer: **Waterfall is one long pass with the scope fixed; Agile is many short loops with the scope flexible.**
+
+   The comparison, drawn
+   ![Agile development as a repeating cycle of short delivery iterations](images/agile-model-gfg.webp)
+
+   *Compare them on five axes: **flexibility**, **delivery** (continuous vs one-time), **customer involvement**, **documentation**, and **when testing happens**. Those five cover almost every mark this question carries. (Diagram: GeeksforGeeks, "Agile Development Models".)*
+
+## 14. What is SDLC? Write down the Phases of SDLC? *[ICB Asset Management Company Ltd. Assistant Programmer 01.01.2024 BTBX 317-318 (ET: FBS, DU)]*
+
+    Answer:
+
+    What SDLC is
+    - The **Software Development Life Cycle (SDLC)** is a structured framework that sets out the sequence of phases a software project passes through — from the first idea, through building and testing, to release and long-term support.
+    - Each phase has a **defined input, a defined output and an exit criterion**, which is what makes cost, schedule and quality measurable instead of guessed.
+
+    ![The six core phases of the software development life cycle: planning, requirement analysis, design, implementation, testing and deployment, each feeding into the next](images/sdlc-phases.webp)
+
+    *Each phase takes the finished deliverable of the one before it as its own input, which is why a mistake caught late is so much more expensive to fix. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
+
+    The phases of SDLC
+
+| # | Phase | What happens | Deliverable |
+|---|---|---|---|
+| 1 | **Planning and feasibility study** | define the scope, budget and business objectives; check technical, economic, legal, operational and schedule feasibility | feasibility report, project plan |
+| 2 | **Requirement analysis** | elicit and document the functional and non-functional requirements from the stakeholders, and validate them | **SRS** |
+| 3 | **System and architectural design** | high-level design (architecture, modules, database/ER schema) and low-level design (algorithms, interfaces, UI wireframes) | design document (HLD + LLD) |
+| 4 | **Implementation / coding** | developers translate the design into working source code, following the coding standards; each module is unit-tested | source code, unit test results |
+| 5 | **Testing** | integration, system and acceptance testing against the SRS; defects logged, fixed and re-tested | test reports, defect log |
+| 6 | **Deployment** | release into the production environment, usually through a CI/CD pipeline; data migration, user training | the live system, user manuals |
+| 7 | **Maintenance and support** | monitor in production; corrective, adaptive, perfective and preventive maintenance | patches, upgrades, new releases |
+
+    Points to note
+    - The four kinds of maintenance are worth naming: **corrective** (fix faults), **adaptive** (keep up with a new OS or law), **perfective** (improve features), **preventive** (restructure before trouble starts).
+    - **Maintenance is the longest phase** and often costs more than all the earlier phases together.
+    - The SDLC is the common skeleton; **Waterfall, Spiral, Incremental and Agile** are different routes through these same phases.
+
+## 15. Which SDLC do you prefer between Agile and waterfall model explain with example. *[Sonali & Janata Bank Officer (IT) 14.10.2023 CMPCT 522 (ET: MIST)]*
+
+Answer: Preferred model: `Agile`, for most modern projects — with the exception noted at the end. It delivers working software every 1-4 weeks instead of once at the end, treats requirements as a backlog that can change instead of freezing them, finds defects early when they are cheap, keeps the customer present throughout, and surfaces risk at each sprint review.
+
+    Example — an online food-delivery application
+
+    Under Waterfall
+    ```
+       Month 1-2   gather every requirement , freeze the SRS
+       Month 3-4   design the whole system
+       Month 5-8   code everything
+       Month 9     test everything
+       Month 10    deliver
+
+       Now the customer says : "customers want LIVE TRACKING of the
+       rider, and we must add bKash payment."
+
+       Neither was in the frozen SRS. Adding them means reopening the
+       design, so it is a formal change request costing months. And the
+       customer sees the product for the FIRST TIME in month 10.
+    ```
+
+    Under Agile
+    ```
+       Sprint 1 (2 wks) : browse restaurants and menu      -> DELIVERED
+       Sprint 2         : cart and order placement         -> DELIVERED
+       Sprint 3         : payment - and bKash is added here, because
+                          by now the need is known
+       Sprint 4         : live rider tracking - added to the backlog
+                          the moment the customer asks
+       Sprint 5         : ratings and reviews
+
+       The customer uses the app from week 2 and steers the product.
+       The two new requirements cost ONE SPRINT EACH, not a contract
+       amendment.
+    ```
+
+    Comparison
+
+    | Point | Waterfall | Agile |
+    |---|---|---|
+    | Delivery | Once, at the end | Every `1–4 weeks` |
+    | Requirements | `Frozen` | Evolve each sprint |
+    | Cost of change | `Very high` | Low |
+    | Customer contact | Start and end | `Continuous` |
+    | Testing | One phase at the end | Every sprint |
+    | Documentation | Heavy | Light |
+
+    Where I would choose Waterfall instead
+    ```
+       A GOVERNMENT PAYROLL SYSTEM implementing a published pay scale :
+
+         the rules are FIXED and published in a gazette
+         the tender demands a complete specification and a firm price
+         full documentation is required for audit
+         the requirement will not change during the project
+
+       Here Waterfall is genuinely BETTER - Agile's evolving scope
+       cannot be priced in a fixed-price public tender.
+    ```
+    - The practical middle path most large organisations use is a `hybrid`: Waterfall-style planning, architecture and contract up front, then Agile sprints for the build. Banks and government projects in Bangladesh usually work this way rather than adopting either model in its pure form.
+
+   The choice, drawn
+   ![The agile model as repeated short iterations delivering working software each time](images/agile-model-gfg.webp)
+
+   *Choose **agile** when requirements are unclear or likely to change, the customer is available, and the team is small and skilled — a startup product, an internal web application. Choose **waterfall** when requirements are fixed and documented, the contract is milestone-based, or the domain is regulated — a tender-based government system. (Diagram: GeeksforGeeks, "Agile Development Models".)*
+
+## 16. (a) Write down the steps of Waterfall model. *[BARC Programmer 04.08.2023 CMPCT 598 (ET: N/A)]*
+
+Answer: The `Waterfall model` is the classical `linear sequential` model of software development. Each phase must be finished and approved before the next begins, and the output of one phase is the input to the next — so progress flows steadily downward, like a waterfall.
+
+    The steps
+    ![The waterfall model: requirement gathering and analysis, system design, implementation, integration and testing, deployment and maintenance, flowing downward like a waterfall with no return path](images/waterfall-model-gfg.webp)
+
+    *The arrows only point downward — that is the whole idea of the waterfall, and also its biggest weakness. (Diagram: GeeksforGeeks, "Waterfall Model — Software Engineering".)*
+    1. `Requirement gathering and analysis` — collect every requirement from the customer; the `SRS` is produced and formally signed off, then frozen.
+    2. `System design` — `high-level design` fixes the architecture, modules and database schema; `low-level design` fixes each module's algorithms, interfaces and screens.
+    3. `Implementation` — coding — the design is translated into code, module by module, each unit tested by its developer.
+    4. `Integration and testing` — modules are combined and tested against the SRS — integration, system, then acceptance testing by the customer.
+    5. `Deployment` — installed in the customer's environment, data migrated, users trained.
+    6. `Maintenance` — defects found in use are corrected, and the system is adapted or enhanced over its working life.
+
+    - Works best when requirements are `fixed and fully understood` (simple to manage, well documented, easy to cost); its weakness is that requirements are `frozen` early and the customer sees nothing until testing, so risk and change surface too late.
+
+## 17. (a) What do you understand by Agile? Mention its four values. *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CMPCT 486 (ET: N/A)]*
+
+Answer: What Agile is
+    - `Agile` is an approach to software development in which the product is built in short, repeated cycles called `iterations` or `sprints`, each producing `working software`, with the customer involved throughout. It is not a single method but a `philosophy`, set out in the `Agile Manifesto` of 2001 by 17 practitioners.
+    ```
+       Instead of one long sequence :
+
+            Backlog -> Sprint (1-4 weeks) -> Working increment
+                 ^                                  |
+                 +--- review + retrospective -------+
+
+       Every sprint contains ANALYSIS, DESIGN, CODING and TESTING - a
+       complete mini life cycle.
+    ```
+
+    Its four values
+    ```
+       1. INDIVIDUALS AND INTERACTIONS  over  processes and tools
+            A motivated team that talks to each other beats a rigid
+            process. A five-minute conversation settles what a week of
+            emails would not.
+
+       2. WORKING SOFTWARE  over  comprehensive documentation
+            Progress is measured by software that runs, not by the
+            number of documents produced. Document what is genuinely
+            needed, no more.
+
+       3. CUSTOMER COLLABORATION  over  contract negotiation
+            Work WITH the customer continuously rather than arguing
+            about what the signed contract says. A Product Owner sits
+            with the team.
+
+       4. RESPONDING TO CHANGE  over  following a plan
+            A changed requirement is useful information, not a failure
+            of planning. The backlog is re-prioritised each sprint.
+    ```
+    ```
+       THE CRUCIAL QUALIFICATION, and the one candidates miss :
+
+       "That is, while there is value in the items on the RIGHT, we
+        value the items on the LEFT MORE."
+
+       Agile does NOT say documentation, plans, tools or contracts are
+       worthless. It says that when the two conflict, the left-hand
+       item wins.
+    ```
+
+    - Frameworks that implement Agile: `Scrum`, `Kanban`, `Extreme Programming` and `SAFe` (for large organisations). Agile is the philosophy; these are the methods that put it into practice.
+
+   Agile at a glance
+   ![Agile development drawn as repeated short cycles, each producing a working increment](images/agile-model-gfg.webp)
+
+   *The four values of the Agile Manifesto: **individuals and interactions** over processes and tools; **working software** over comprehensive documentation; **customer collaboration** over contract negotiation; **responding to change** over following a plan. The right-hand items still have value — the left-hand ones have more. (Diagram: GeeksforGeeks, "Agile Development Models".)*
+
+## 18. Define SDLC? Write the steps of SDLC? *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CMPCT 507 (ET: N/A)]*
+
+Answer: Definition
+    - `SDLC` — the `Software Development Life Cycle` — is the structured process a software product goes through from the first idea to final retirement. The work is divided into ordered phases, each with a defined input, output and review, so that cost, schedule and quality stay controllable.
+    - Why it is defined at all: without a life cycle, requirements are missed and defects surface late, when they cost the most.
+    ```
+       Cost of fixing an error, by the phase where it is FOUND :
+
+         Requirements   1        Testing        50
+         Design         5        After release  100+
+         Coding        10
+    ```
+
+    The steps
+    ![The six phases of the software development life cycle: planning and feasibility, requirement analysis, design, coding, testing and deployment](images/sdlc-phases.webp)
+
+    *The life cycle gives every project the same checkpoints, so progress can be measured and reviewed at the end of each phase. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
+    ```
+       1. PLANNING AND FEASIBILITY
+            Scope, budget, schedule, team. Technical, economic,
+            operational, schedule and legal feasibility are checked.
+            Output : project plan , feasibility report.
+
+       2. REQUIREMENT ANALYSIS
+            Interviews, questionnaires, observation. FUNCTIONAL
+            requirements (what it must do) are separated from
+            NON-FUNCTIONAL ones (speed, security, availability).
+            Output : SRS , signed off by the customer.
+
+       3. DESIGN
+            HIGH-LEVEL : architecture, modules, database schema.
+            LOW-LEVEL  : algorithms, interfaces, screen layouts.
+            Output : design document , ER diagram , DFD , UML.
+
+       4. CODING
+            Modules written against the design, following coding
+            standards, under version control, with code review.
+            Output : source code , unit-tested modules.
+
+       5. TESTING
+            UNIT -> INTEGRATION -> SYSTEM -> ACCEPTANCE.
+            Acceptance testing is done by the CUSTOMER and is the
+            formal sign-off before release.
+            Output : test reports , a stable build.
+
+       6. DEPLOYMENT
+            Install, migrate data, train users, go live. Release may be
+            DIRECT , PARALLEL , PILOT or PHASED.
+            Output : the running system.
+
+       7. MAINTENANCE
+            CORRECTIVE (fix defects) , ADAPTIVE (new OS or law) ,
+            PERFECTIVE (new features) , PREVENTIVE (restructure).
+            Takes 60-80 per cent of total lifetime cost.
+    ```
+    - The same seven phases are arranged differently by different `models`: `Waterfall` runs them once in strict sequence, `Incremental` repeats them per release, `Spiral` adds risk analysis to each loop, and `Agile` compresses the whole cycle into a 1–4 week sprint that repeats continuously.
+
+## 19. What is SDLC? Write the name of 7 phase of SDLC? *[DESCO Assistant Engineer 20.05.2023 CMPCT 581 (ET: DESCO)]*
+
+Answer: What SDLC is
+    - `SDLC` stands for `Software Development Life Cycle`. It is the structured process a software product follows from the first idea to final retirement, divided into ordered phases so that cost, schedule and quality stay under control.
+
+    The 7 phases
+    ```
+       1. PLANNING and feasibility study
+       2. REQUIREMENT ANALYSIS
+       3. DESIGN
+       4. IMPLEMENTATION  (coding)
+       5. TESTING
+       6. DEPLOYMENT
+       7. MAINTENANCE
+    ```
+    ![The six phases of the software development life cycle: planning, requirement analysis, design, implementation, testing and deployment](images/sdlc-phases.webp)
+
+    *Maintenance follows deployment and is usually the longest and most expensive phase of all, because the software keeps living long after it is released. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
+
+    One line on each
+    ```
+       PLANNING       fix scope, budget, schedule, team ; check
+                      technical, economic, operational and legal
+                      feasibility.
+       ANALYSIS       gather user needs ; produce the SRS.
+       DESIGN         decide HOW - architecture, modules, database,
+                      screens.
+       IMPLEMENTATION write the code, module by module.
+       TESTING        unit -> integration -> system -> acceptance.
+       DEPLOYMENT     install, migrate data, train users, go live.
+       MAINTENANCE    corrective, adaptive, perfective, preventive
+                      changes after release.
+    ```
+    - Note that the phase count differs between books — some show `5` or `6` phases by merging planning with feasibility, or folding deployment into maintenance. The `7-phase` list above is the one usually expected when the question asks for seven.
+    - Also worth one line: `maintenance` is the longest and costliest phase, taking `60 to 80 per cent` of the product's total lifetime cost — more than all six earlier phases together.
+
+## 20. (খ) Software Engineering এর ক্ষেত্রে Waterfall Model বর্ণনা করুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 603 (ET: N/A)]*
+
+Answer: (Answered in English, as required for IT topics.) What the Waterfall model is
+    - The `Waterfall model` is the classical `linear sequential` model of software development, proposed by Winston Royce in 1970. Each phase must be completed and approved before the next begins, and the output of one phase becomes the input to the next — progress flows downward like a waterfall, with no formal way back.
+
+    The phases
+    ![The waterfall model: requirement analysis, system design, implementation, testing, deployment and maintenance arranged as a one-way cascade](images/waterfall-model-gfg.webp)
+
+    *A phase begins only when the one above it is completely finished and signed off, which is why the model needs stable requirements. (Diagram: GeeksforGeeks, "Waterfall Model — Software Engineering".)*
+    1. `Requirement gathering and analysis` — every requirement is collected and recorded; the SRS is signed off and then frozen.
+    2. `System design` — high-level: architecture, modules, database schema; low-level: algorithms, interfaces, screen layouts.
+    3. `Implementation` — the design is turned into code, module by module, each unit tested by its developer.
+    4. `Integration and testing` — modules combined and tested against the SRS: integration, system, then acceptance testing by the customer.
+    5. `Deployment` — installed at the customer's site, data migrated, users trained.
+    6. `Maintenance` — defects corrected, and the system adapted or enhanced over its working life.
+
+    Advantages: `simple to understand and manage`, `thoroughly documented` (suits contracts and audits), `easy to estimate and cost`, and works well when requirements are `fixed and completely understood`.
+
+    Limitations: requirements must be `frozen` after analysis, though real customers only discover what they want once they see something working; `no working software until the end`; `change is extremely expensive` with no path back to an earlier phase; and `risk surfaces late`, in testing, when it is most costly to fix.
+
+    - Where it is still correct to use: fixed, published rules such as a government pay scale; tenders demanding a complete specification and a firm price; safety-critical systems; and small, short projects. Elsewhere, `Incremental`, `Spiral` or `Agile` address Waterfall's central weakness — `feedback that arrives too late to act on`.
+
+## 21. (খ) Software maintenance এর সাথে কী কী বিষয় জড়িত, তা আলোচনা করুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 603 (ET: N/A)]*
+
+Answer: (Answered in English, as required for IT topics.) What software maintenance is
+    - `Software maintenance` is all the work done on a software product `after it has been delivered` — correcting faults, adapting it to a changed environment, improving it, and keeping it fit to run. It is not an afterthought: it consumes `60 to 80 per cent` of a product's total lifetime cost, more than all the development phases combined.
+
+    What maintenance involves — the four types
+    ```
+       1. CORRECTIVE MAINTENANCE   (about 20 %)
+            Fixing defects found once the system is in use - a wrong
+            calculation, a crash, a report that prints the wrong total.
+            REACTIVE : it responds to a reported fault.
+
+       2. ADAPTIVE MAINTENANCE     (about 25 %)
+            Changing the software because its ENVIRONMENT changed, not
+            because it is faulty :
+              a new operating system or browser version
+              a database upgrade
+              a change in tax law or a new VAT rate
+              a new hardware platform
+
+       3. PERFECTIVE MAINTENANCE   (about 50 %)
+            Adding features and improving performance or usability at
+            the users' request. THE LARGEST SHARE - because a system in
+            use keeps attracting new demands.
+
+       4. PREVENTIVE MAINTENANCE   (about  5 %)
+            Restructuring the code to stop future problems -
+            refactoring, removing duplication, updating documentation,
+            replacing an obsolete library. It fixes nothing visible
+            today ; it lowers tomorrow's cost.
+    ```
+
+    The activities involved
+    ```
+       - understanding the existing code, often written by others
+       - impact analysis - what else breaks if this is changed
+       - modifying the code and the design ; REGRESSION TESTING to
+         prove nothing else broke
+       - updating the SRS, design document and user manual
+       - a CHANGE CONTROL process : request -> analyse -> approve ->
+         implement -> test -> release
+    ```
+
+    Why it is difficult and costly: the original developers have usually `left` with the knowledge; documentation is often out of date; years of patches degrade the structure (`software ageing`); a change in one module can break another unpredictably.
+
+    Cost is reduced by building `high cohesion, low coupling` and an automated test suite during development, and by `refactoring` regularly and using version control and a formal change process during maintenance. Related terms: `re-engineering` (rebuilding an old system's structure while keeping its function) and `reverse engineering` (recovering the design from code when documentation is lost).
+
+   রক্ষণাবেক্ষণের ধরনগুলো
+   ![The categories of software maintenance — corrective, adaptive, perfective and preventive — with their relative share of maintenance effort](images/software-maintenance-gfg.webp)
+
+   *চার ধরনের maintenance — **Corrective** (ত্রুটি সারানো), **Adaptive** (নতুন OS, হার্ডওয়্যার বা আইনের সঙ্গে খাপ খাওয়ানো), **Perfective** (কার্যক্ষমতা ও নতুন সুবিধা যোগ করা), **Preventive** (ভবিষ্যতের সমস্যা ঠেকাতে কোড পরিষ্কার করা)। লক্ষ্য করার বিষয় — মোট খরচের বড় অংশই perfective ও adaptive, নিছক বাগ সারানো নয়। (Diagram: GeeksforGeeks, "Software Maintenance".)*
+
+## 22. (ক) Waterfall model বিস্তারিত বর্ণনা করুন। এই model এর সুবিধা এবং সীমাবদ্ধতাগুলো উল্লেখ করুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 620 (ET: N/A)]*
+
+Answer: (Answered in English, as required for IT topics.) The Waterfall model in detail
+    - The `Waterfall model` is the classical `linear sequential` model, proposed by Winston Royce in 1970. Every phase is completed and formally approved before the next begins, and the output of one phase is the input to the next. Progress flows downward only — hence the name.
+
+    The phases
+    ![The waterfall model: requirement gathering and analysis, system design, implementation, integration and testing, deployment and maintenance, in a strict one-way sequence](images/waterfall-model-gfg.webp)
+
+    *Working software appears only near the very end, so a misunderstood requirement stays hidden for months. (Diagram: GeeksforGeeks, "Waterfall Model — Software Engineering".)*
+    1. `Requirement gathering and analysis` — requirements collected via interviews, questionnaires and existing documents; `functional` separated from `non-functional`. Output: SRS, signed off and then frozen.
+    2. `System design` — high-level (architecture, modules, database, technology) and low-level (algorithms, data structures, interfaces, screens). Output: design document, ER/DFD/UML diagrams.
+    3. `Implementation` — code translated module by module, each unit tested by its developer.
+    4. `Integration and testing` — modules combined, then integration, system and acceptance testing (by the customer).
+    5. `Deployment` — installed at the customer's site, data migrated, users trained, goes live.
+    6. `Maintenance` — corrective, adaptive, perfective and preventive changes over the system's working life.
+
+    Advantages: `simple to understand and manage` (clear deliverables, a review gate at each boundary); `well documented`, suiting contracts and audits; `easy to estimate and price`, since scope is fixed at the start — why public tenders often demand it; and it works well when requirements are `fixed and completely understood`.
+
+    Limitations: requirements must be `frozen` after analysis, though customers only discover what they want once they see something working; `no working software until very late`; `change is extremely expensive`, with no route back to a finished phase; `risk surfaces late`, in testing, the most expensive point to find an error; and it is `unsuitable for long projects`, where the business changes while the project runs.
+
+    - Where it remains the right choice: fixed, published rules such as a gazetted pay scale; contracts or regulators demanding a complete specification and firm price; safety-critical systems; and small, short projects. Elsewhere, `Incremental`, `Spiral` and `Agile` exist precisely to fix Waterfall's central defect — `feedback that arrives too late to act on`.
+
+## 23. (ক) Software development এর Agile পদ্ধতির মূলনীতিগুলো লিখুন। *[Software Assistant Programmer 13.10.2022 CMPCT 706 (ET: N/A)]*
+
+Answer: (Answered in English, as required for IT topics.) The `Agile Manifesto` (2001) states four `values` and twelve `principles`. The principles are the working rules that follow from the values.
+
+    The four values
+    ```
+       Individuals and interactions  over  processes and tools
+       Working software              over  comprehensive documentation
+       Customer collaboration        over  contract negotiation
+       Responding to change          over  following a plan
+
+       The right-hand items still have value ; the left-hand ones have
+       MORE. Agile does not discard documentation, plans or contracts.
+    ```
+
+    The twelve principles
+    ```
+        1. Satisfy the customer through EARLY, CONTINUOUS DELIVERY.
+        2. WELCOME CHANGING REQUIREMENTS, even late.
+        3. DELIVER WORKING SOFTWARE FREQUENTLY (weeks, not months).
+        4. Business people and developers WORK TOGETHER DAILY.
+        5. Build around MOTIVATED INDIVIDUALS ; TRUST them.
+        6. FACE-TO-FACE CONVERSATION is most efficient.
+        7. WORKING SOFTWARE is the primary measure of progress.
+        8. SUSTAINABLE DEVELOPMENT - a pace the team can keep up forever.
+        9. Continuous attention to TECHNICAL EXCELLENCE and good design.
+       10. SIMPLICITY - maximise the work NOT done.
+       11. Best designs emerge from SELF-ORGANISING TEAMS.
+       12. The team REFLECTS and ADJUSTS regularly - the RETROSPECTIVE.
+    ```
+    ![The Scrum cycle: product backlog, sprint planning, sprint backlog, a one to four week sprint with daily stand-ups, a shippable increment, sprint review and retrospective, looping back to the backlog](images/scrum-cycle-gfg.webp)
+
+    *The sprint length is fixed. If the work does not fit, the work is cut — never the sprint. (Diagram: GeeksforGeeks, "Scrum (software development)".)*
+    - These are put into practice by frameworks such as `Scrum`, `Kanban` and `Extreme Programming`.
+
+## 24. (খ) Software development এর Waterfall model এর অসুবিধাগুলো কী কী? *[Software Assistant Programmer 13.10.2022 CMPCT 706 (ET: N/A)]*
+
+Answer: (Answered in English, as required for IT topics.) Disadvantages of the Waterfall model
+    1. `Requirements frozen at the start` — customers really discover what they want only once they `see` something working.
+    2. `No working software until very late` — the customer sees nothing until testing, often months later.
+    3. `Change is extremely expensive`
+    ```
+       Cost of fixing an error, by the phase where it is FOUND :
+
+         Requirements   1        Testing        50
+         Design         5        After release  100+
+         Coding        10
+    ```
+    4. `No way back to an earlier phase` — an error in analysis is carried through the entire project.
+    5. `Risk discovered late` — an integration failure or missed performance target surfaces only in testing.
+    6. `Testing happens only at the end` — defects accumulate and arrive in one crushing batch.
+    7. `Poor for long projects` — the business changes underneath a long project.
+    8. `Customer idle in the middle` — no involvement between SRS sign-off and acceptance testing.
+    9. `Progress measured by documents` — can look healthy while the product is in trouble.
+    10. `Not suited to unclear or research-type work` — the first phase cannot complete if requirements are not known.
+
+    Waterfall is still correct for requirements fixed and published (a gazetted pay scale), a tender demanding a full specification, safety-critical systems, or small/short projects.
+    - `Incremental`/`Agile` deliver working software early so feedback is cheap; `Spiral` adds risk analysis each loop; the `V-model` pairs each phase with its test level from the start.
+
+   Where waterfall breaks
+   ![The waterfall model as a strict top-down sequence of phases, each completed before the next starts](images/waterfall-model-gfg.webp)
+
+   *অসুবিধাগুলো সবই এই একমুখী কাঠামো থেকে আসে — পেছনে ফেরা কঠিন, requirement শুরুতেই চূড়ান্ত করতে হয়, কার্যকর সফটওয়্যার দেখা যায় একেবারে শেষে, testing দেরিতে হওয়ায় ত্রুটি ধরা পড়ে দেরিতে এবং সারানো ব্যয়বহুল হয়, আর বড় ও দীর্ঘমেয়াদি প্রকল্পে ঝুঁকি বেশি। (Diagram: GeeksforGeeks, "Waterfall Model".)*
+
+## 25. (খ) System/Model Prototype বলতে কী বুঝায়? Product ও Process এর মধ্যে সম্পর্ক কী? *[Software Assistant Programmer 13.10.2022 CMPCT 710 (ET: N/A)]*
+
+Answer: (Answered in English, as required for IT topics.) What a prototype is
+    - A `prototype` is a working but incomplete model of a system, built quickly so users can `see and use` it before the real system is developed. Its purpose is to settle unclear requirements — users can rarely describe what they want, but they can always react to something in front of them.
+    ![The prototyping model: requirement gathering, quick design, build prototype, customer evaluation and refinement looping until the customer is satisfied, then engineer the final product](images/prototyping-model-gfg.webp)
+
+    *The loop between "build prototype" and "customer evaluates" is the heart of the model — it is repeated until the customer finally says "yes, this is what I meant". (Diagram: GeeksforGeeks, "Software Engineering — Prototyping Model".)*
+    ```
+       The cycle : build -> show -> get feedback -> refine -> repeat
+       until the requirements are clear, THEN build the real product.
+    ```
+
+    Types of prototype
+    ```
+       THROWAWAY (rapid) prototype
+            Built only to clarify requirements, then DISCARDED. The
+            real system is built properly from scratch.
+
+       EVOLUTIONARY prototype
+            Refined again and again until it BECOMES the final product.
+
+       INCREMENTAL prototype
+            Separate prototypes for separate modules, later combined.
+
+       EXTREME prototype - for web work : a static UI first, then the
+            services behind it, then the real logic.
+    ```
+    - Advantages: misunderstandings are caught `early`, the user is involved from the start, and missing requirements are discovered before coding begins.
+    - Disadvantages: users may mistake the prototype for a finished product; the quick-and-dirty code invites poor structure if it is kept; and the cycle can run on indefinitely if nobody stops it.
+
+    The relation between product and process
+    ```
+       PROCESS  =  HOW the software is built - the activities, their
+                   order and standards (SDLC, Waterfall, Agile, reviews).
+       PRODUCT  =  WHAT is produced - the software plus its SRS, design
+                   docs, source code, test reports and user manual.
+
+       PROCESS  ------ produces ------>  PRODUCT
+          ^                                 |
+          +------- feedback improves -------+
+    ```
+    - `Product quality depends on process quality` — a disciplined process (reviews, standards, testing) produces a better product than a chaotic one, however skilled the individuals.
+    - `The product measures the process` — defect density, rework and delay are the evidence used to judge it.
+    - `Feedback runs both ways` — defects found lead to process improvement, exactly what an Agile `retrospective` does.
+    - `The process must suit the product` — a safety-critical product needs a heavy, formal process; a small web app does not.
+    - This is the idea behind `CMM`/`CMMI`, rating process maturity level 1 (chaotic) to 5 (continuously improving) — a mature process makes a good product `likely`, not certain.
+
+## 26. (b) What is SDLC? Define the activities of the design phase in SDLC. *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CMPCT 690 (ET: N/A)]*
+
+Answer: What SDLC is
+    - `SDLC` — the `Software Development Life Cycle` — is the structured process a software product follows from the first idea to final retirement, divided into ordered phases so that cost, schedule and quality stay under control.
+    ```
+       Planning -> Requirement analysis -> DESIGN -> Coding -> Testing
+                -> Deployment -> Maintenance
+    ```
+
+    Activities of the design phase
+    - The design phase answers `how` the system will be built, using the `SRS` from the analysis phase as its input. It is split into two levels.
+
+    (a) High-level design — architectural design
+    ```
+       - choose the overall ARCHITECTURE : layered , client-server ,
+         MVC , microservices
+       - decompose the system into MODULES and fix what each one does
+       - define the INTERFACES between modules, and design the DATABASE
+         (entities, relationships, keys -> ER DIAGRAM) and data flow
+         (-> DFD)
+       - choose the technology stack, and decide how NON-FUNCTIONAL
+         requirements are met - performance, security, availability
+    ```
+
+    (b) Low-level design — detailed design
+    ```
+       - design the ALGORITHM and logic inside each module, and the
+         DATA STRUCTURES and exact function signatures
+       - design the SCREENS/reports and INPUT VALIDATION/error handling
+    ```
+
+    Also part of the phase: a `design review` with the team/customer, a `traceability matrix` linking SRS requirements to design elements, and the `SDD` (Software Design Document) as output.
+
+    The design must follow: `modularity` (independent pieces), `abstraction` (hide detail behind an interface), `high cohesion` (one job per module), `low coupling` (minimal inter-module dependence), `information hiding` and `reusability`.
+    ```
+    SRS (from the analysis phase)
+             |
+    HIGH-LEVEL DESIGN (HLD)         "what are the pieces?"
+      - overall architecture
+      - list of modules and how they talk to each other
+      - database tables and relationships
+      - technology choices
+             |
+    LOW-LEVEL DESIGN (LLD)          "how does each piece work?"
+      - algorithm and logic inside each module
+      - interface of each function
+      - screen layouts and report formats
+             |
+    Software Design Document (SDD)  -> handed to the coding phase
+    ```
+    - Why this phase carries such weight: a design error is `five times` costlier to fix than a requirement error and `ten times` costlier once coded. `Low coupling and high cohesion`, decided here, determine how expensive the system will be to maintain for life.
+
+   The life cycle in full
+   ![The phases of the software development life cycle — planning, requirement analysis, design, implementation, testing, deployment and maintenance — shown in order as a cycle](images/sdlc-phases.webp)
+
+   *SDLC is the structured path every software project follows from idea to retirement. The **design phase** turns the SRS into a blueprint: **architectural design** (the modules and how they connect), **interface design** (screens and APIs), **data design** (the database schema), and **detailed design** (the logic inside each module). Its output is the design document the coders build from. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
+
+## 27. Explain software development life cycle (SDLC). *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 678 (ET: N/A)]*
+
+Answer: The `Software Development Life Cycle (SDLC)` is the structured process a software product follows from the first idea to final retirement. The work is divided into ordered phases, each with a defined input, output and review, so that cost, schedule and quality remain controllable.
+
+    Why it exists
+    ```
+       Cost of fixing an error, by the phase where it is FOUND :
+
+         Requirements   1        Testing        50
+         Design         5        After release  100+
+         Coding        10
+
+       A defined life cycle catches errors at the CHEAP end. That is
+       its entire justification.
+    ```
+
+    The phases
+    ![The six phases of the software development life cycle: planning and feasibility, requirement analysis, design, coding, testing and deployment](images/sdlc-phases.webp)
+
+    *The feasibility study sits inside the first phase: it answers "should we build this at all?" before any money is spent on design. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
+    1. `Planning and feasibility` — scope, budget, schedule, team; technical/economic/operational/schedule/legal feasibility tested; project can still be stopped here, cheaply.
+    2. `Requirement analysis` — functional vs non-functional requirements gathered; output the `SRS`, signed off by the customer.
+    3. `Design` — high-level (architecture, modules, database) and low-level (algorithms, interfaces, screens).
+    4. `Coding` — modules written against the design, under version control and code review.
+    5. `Testing` — unit -> integration -> system -> acceptance (by the customer, the formal sign-off).
+    6. `Deployment` — install, migrate data, train users, go live (`direct`/`parallel`/`pilot`/`phased`).
+    7. `Maintenance` — corrective, adaptive, perfective, preventive changes; `60-80%` of total lifetime cost.
+
+    - The same phases are arranged differently by different models: `Waterfall` runs them once, in order; `Iterative/Incremental` repeats the cycle per release; `Spiral` adds risk analysis each loop; `Prototype` builds a throwaway model first; `V-Model` pairs each phase with a test level; `Agile` compresses the cycle into a 1-4 week sprint. The choice depends on `how well requirements are known`: fixed — Waterfall; unclear/changing — Agile/Incremental; large and risky — Spiral.
+
+## 28. How does agile methodology used in software development differ from that of waterfall methodology? Explain in brief. *[BICIC Assistant Programmer 2022 CMPCT 632 (ET: BUET)]*
+
+Answer: How Agile differs from Waterfall
+
+    | Point | Waterfall | Agile |
+    |---|---|---|
+    | Approach | `Sequential` — one phase after another | `Iterative` and incremental |
+    | Requirements | `Frozen` after analysis | A `living backlog`, re-prioritised each sprint |
+    | Delivery | `Once`, at the very end | Working software every `1–4 weeks` |
+    | Customer involvement | Start and end only | `Continuous` — a Product Owner in the team |
+    | Testing | A single phase `at the end` | `Inside every sprint` |
+    | Cost of change | `Very high` | `Low` |
+    | Documentation | Heavy and formal | Light — "just enough" |
+    | Team | Specialised, hierarchical | `Cross-functional`, self-organising |
+    | Risk discovery | `Late`, in testing | `Early`, at each sprint review |
+    | Progress measured by | Documents and phases completed | `Working software` |
+
+    The structural difference
+    ```
+    WATERFALL                                    AGILE
+    ---------------------------------            ---------------------------------
+    Requirements -> Design -> Code ->            Backlog
+    Test -> Deploy    (one pass)                    |
+                                                 +-> Sprint (1-4 weeks)
+    requirements frozen at the start             |     |
+    customer sees it once, at the end            |  working increment
+    change is expensive                          |     |
+    heavy documentation                          +-- review + feedback
+                                                       (repeat)
+                                                 requirements may change
+                                                 customer sees it every sprint
+                                                 change is welcomed
+                                                 working software over documents
+    ```
+    ```
+       WATERFALL does each phase ONCE, for the WHOLE product.
+       AGILE does ALL the phases EVERY SPRINT, for a SMALL SLICE of
+       the product.
+
+       That single structural change is the source of every other
+       difference between them.
+    ```
+
+    Why it matters in practice
+    ```
+       Cost of fixing an error, by the phase where it is FOUND :
+
+         Requirements   1        Testing        50
+         Design         5        After release  100+
+         Coding        10
+
+       Waterfall tests ONCE, at the end - the most expensive point.
+       Agile tests CONTINUOUSLY, so errors are caught while cheap.
+    ```
+
+    The Agile values that drive it
+    ```
+       Individuals and interactions  over  processes and tools
+       Working software              over  comprehensive documentation
+       Customer collaboration        over  contract negotiation
+       Responding to change          over  following a plan
+
+       The right-hand items still have value ; the left-hand ones have
+       MORE. Agile does not discard documentation or planning.
+    ```
+
+    - Where each one wins: `Waterfall` for fixed, published requirements, fixed-price tenders, and safety-critical or heavily regulated systems. `Agile` where requirements are unclear or changing, the customer can stay involved, and early delivery matters. Large organisations usually run a `hybrid` — Waterfall planning and contract up front, Agile sprints for the build.
+
+   How the two differ
+   ![Short repeated agile iterations, each one a complete cycle of plan, build and test](images/agile-model-gfg.webp)
+
+   ***Agile** — iterative, incremental, welcomes change, continuous testing, working software every sprint, customer involved throughout. **Waterfall** — sequential, phase-gated, change is expensive, testing only after implementation, software delivered once at the end, customer involved mainly at the start. (Diagram: GeeksforGeeks, "Agile Development Models".)*
+
+## 29. Software engineering এ ফিজিবিলিটি স্ট্যাড্যির ৭টি ধাপ বর্ণনা কর। *[BTCL Junior Assistant Manager 2022 CMPCT 640 (ET: BUET)]*
+
+Answer: (Answered in English, as required for IT topics.) A `feasibility study` decides whether a proposed software project is `worth doing` before any money is committed to it. It is carried out in the planning phase and ends in a recommendation: proceed, revise the scope, or abandon.
+
+    The seven steps
+    ```
+    1. Information assessment   - what does the existing system do, what is wanted
+             |
+    2. Information collection   - interviews, documents, observation, site visits
+             |
+    3. Preliminary report       - first rough picture of the problem and the options
+             |
+    4. Formulate alternatives   - two or three different ways of solving it
+             |
+    5. Feasibility analysis     - TELOS: Technical, Economic, Legal,
+             |                           Operational, Schedule
+    6. Final report             - the recommended option, with cost and benefit
+    ```
+    1. `Information assessment` — understand the problem: what is wrong with the present system, what the new one should do, and the constraints of budget, time and law.
+    2. `Information collection` — gather facts through interviews, questionnaires, observation, and study of existing documents and similar systems.
+    3. `Preliminary report` — write down the problem statement, objectives, scope and alternatives being considered.
+    4. `Proposal formulation` — draw up two or three alternatives (build in-house, buy, outsource, upgrade), each with technology, cost and timeline.
+    5. `Feasibility analysis` — test each alternative against five kinds of feasibility: `technical`, `economic` (cost-benefit, ROI), `operational`, `schedule` and `legal`.
+    6. `Evaluation and comparison` — score alternatives against these criteria and choose the best one.
+    7. `Final report and recommendation` — the feasibility report, with a clear `go` / `revise` / `no go` recommendation.
+
+    - Why it matters: this is the cheapest point at which a bad project can be stopped — cancelling here costs weeks; discovering the same problem after deployment costs the whole project budget. (Textbooks vary on the count — five to eight steps — but the five kinds of feasibility are standard.)
+
+   কোথায় ফিজিবিলিটি স্টাডি বসে
+   ![The SDLC phases in order, beginning with planning and feasibility study before requirement analysis](images/sdlc-phases.webp)
+
+   *ফিজিবিলিটি স্টাডি SDLC-র **একেবারে শুরুতে**, planning পর্যায়ে হয় — প্রকল্পটি আদৌ করা সম্ভব কি না, লাভজনক কি না, তা নির্ধারণ করে। পাঁচটি সাধারণ দিক — **technical, economic, legal, operational, schedule** feasibility। (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
+
+## 30. What is full meaning of SDLC? *[CAAB Assistant Programmer (AP) 2022 CMPCT 726 (ET: N/A)]*
+
+    Answer: **`SDLC` stands for `Software Development Life Cycle`.**
+
+    What it means
+    - It is the **structured process a software product follows from the first idea to its final retirement**, divided into ordered phases with a defined deliverable at the end of each one.
+    - The purpose of dividing the work this way is control: cost, schedule and quality can be measured at each phase boundary instead of only at the end.
+    - Some books expand it as **System Development Life Cycle** — the same idea applied to a whole information system (hardware, people and procedures as well as software) rather than to software alone.
+
+    The phases
+    ```
+       1. Planning and feasibility study   - should we build it at all? scope, cost, risk
+       2. Requirement analysis             - what exactly must it do?   -> SRS
+       3. Design                           - how will it be built?      -> HLD + LLD
+       4. Implementation (coding)          - write the code
+       5. Testing                          - does it meet the SRS?
+       6. Deployment                       - release it to real users
+       7. Maintenance                      - fix, adapt and improve it in service
+    ```
+
+| Phase | Main deliverable |
+|---|---|
+| Planning and feasibility | feasibility report, project plan |
+| Requirement analysis | **SRS** (Software Requirement Specification) |
+| Design | design document (HLD and LLD), database schema |
+| Implementation | source code, unit-tested modules |
+| Testing | test reports, defect log |
+| Deployment | the running system, user manuals, training |
+| Maintenance | patches, upgrades, change requests |
+
+    Points to note
+    - The SDLC is the **skeleton**; Waterfall, Spiral, Incremental and Agile are different ways of **walking through** it. The phases are the same; what changes is how many times you repeat them and in what order.
+    - **Maintenance is the longest and most expensive phase**, usually taking more than half of the total lifetime cost — a fact most students underestimate.
+    - The cost of fixing a defect rises sharply with each phase it survives.
+
+   The seven phases
+   ![The SDLC phases in sequence: planning, requirement analysis, design, coding, testing, deployment and maintenance](images/sdlc-phases.webp)
+
+   ***SDLC = Software Development Life Cycle.*** It is the agreed sequence of phases a project passes through, so that work is planned, reviewed and documented instead of improvised. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
+
+## 31. Difference between Waterfall Model and Spiral Model. *[BDCCL Assistant Engineer (Network) 2022 CMPCT 741 (ET: N/A)]*
+
+Answer: Difference between the Waterfall model and the Spiral model
+
+    | Point | Waterfall model | Spiral model |
+    |---|---|---|
+    | Approach | `Linear sequential` — each phase once | `Iterative` — the cycle repeats in loops |
+    | Risk handling | `None` explicitly | `Risk analysis in every loop` — its defining feature |
+    | Requirements | `Frozen` after analysis | Refined at each loop |
+    | Customer involvement | Start and end only | `After every loop`, at the review |
+    | Prototypes | Not used | `Built in each loop` to resolve risk |
+    | Cost | `Low` overhead | `High` — repeated analysis and prototyping |
+    | Suited to | Small projects, fixed requirements | `Large, costly, high-risk` projects |
+    | Documentation | Heavy and formal | Heavy, plus risk reports |
+    | Change | Very expensive | Absorbed in the next loop |
+    | Number of phases | Fixed | `Not fixed` — loops continue until done |
+    | Proposed by | Winston Royce, 1970 | Barry Boehm, 1986 |
+
+    Waterfall
+    ![The waterfall model: requirements, design, coding, testing, deployment and maintenance arranged as a one-way cascade](images/waterfall-model-gfg.webp)
+
+    *Six phases, each one finished and signed off before the next begins. (Diagram: GeeksforGeeks, "Waterfall Model — Software Engineering".)*
+
+    Spiral — four quadrants per loop
+    ```
+       +---------------+------------------+
+       |  1. DETERMINE |  2. IDENTIFY AND |
+       |   OBJECTIVES  |   RESOLVE RISKS  |
+       |               |   (prototype)    |
+       +---------------+------------------+
+       |  4. PLAN the  |  3. DEVELOP AND  |
+       |  next loop    |     VERIFY       |
+       +---------------+------------------+
+
+       cost and progress increase OUTWARD with each loop :
+         loop 1 concept -> loop 2 requirements -> loop 3 design
+         -> loop 4 build and test
+    ```
+
+    - Essential difference: `Waterfall` is `document-driven` — the next phase begins when the previous document is approved, so risk is not addressed and appears in testing, the most expensive place. `Spiral` is `risk-driven` — what to do next is decided by asking which risk is largest, and a doomed project can be stopped at a loop review.
+    - Where each is used: `Waterfall` for small projects with fixed, published requirements and a fixed-price contract; `Spiral` for large, long, expensive systems where the risk of failure is itself the main problem — defence, aerospace, core banking.
+
+## 32. What is the principles of agile method? *[Pubali Bank Limited; Assistant Engineer (SD) 2022 CMPCT 757 (ET: N/A)]*
+
+Answer: The `Agile Manifesto` (2001) lists twelve principles, which follow from its four values.
+
+    The twelve principles
+    ```
+       1. Satisfy the customer through EARLY and CONTINUOUS DELIVERY of
+          valuable software.
+
+       2. WELCOME CHANGING REQUIREMENTS, even late in development.
+          Change is a competitive advantage, not a planning failure.
+
+       3. DELIVER WORKING SOFTWARE FREQUENTLY - every couple of weeks
+          to a couple of months, preferring the shorter interval.
+
+       4. Business people and developers must WORK TOGETHER DAILY.
+
+       5. Build projects around MOTIVATED INDIVIDUALS. Give them the
+          environment and support they need, and TRUST them.
+
+       6. FACE-TO-FACE CONVERSATION is the most efficient way to convey
+          information within a team.
+
+       7. WORKING SOFTWARE is the primary measure of progress - not
+          documents written or phases completed.
+
+       8. Promote SUSTAINABLE DEVELOPMENT - a pace the team can keep up
+          indefinitely. No crunch, no burnout.
+
+       9. Continuous attention to TECHNICAL EXCELLENCE and good design
+          enhances agility. Poor code slows every future sprint.
+
+      10. SIMPLICITY - maximising the work NOT done - is essential.
+
+      11. The best architectures, requirements and designs emerge from
+          SELF-ORGANISING TEAMS.
+
+      12. At regular intervals the team REFLECTS on how to become more
+          effective and ADJUSTS accordingly - the RETROSPECTIVE.
+    ```
+
+    The four values they rest on
+    ```
+       Individuals and interactions  over  processes and tools
+       Working software              over  comprehensive documentation
+       Customer collaboration        over  contract negotiation
+       Responding to change          over  following a plan
+
+       The right-hand items still have value ; the left-hand ones have
+       MORE.
+    ```
+
+    How they appear in practice
+    ![The Scrum cycle: product backlog feeding sprint planning, a one to four week sprint, a working increment, then review and retrospective looping back](images/scrum-cycle-gfg.webp)
+
+    *Scrum delivers a potentially shippable increment at the end of every sprint, not only at the end of the project. (Diagram: GeeksforGeeks, "Scrum (software development)".)*
+    ```
+       Principles 1 and 3 -> an increment delivered every sprint
+       Principle  2       -> the backlog is re-prioritised each sprint
+       Principles 4 and 6 -> the daily stand-up ; a Product Owner
+                             sitting with the team
+       Principle  7       -> the sprint review demonstrates RUNNING
+                             SOFTWARE, not slides
+       Principle  9       -> TDD , code review , continuous integration
+       Principle 12       -> the retrospective at the end of each sprint
+    ```
+    - The frameworks that implement these principles are `Scrum`, `Kanban`, `Extreme Programming (XP)` and `SAFe`. Agile is the philosophy; those are the methods.
+
+## 33. From the diagram write down the process of prototype development. *[Pubali Bank Limited; Assistant Engineer (SD) 2022 CMPCT 758 (ET: N/A)]*
+
+Answer: The question refers to a diagram that was not captured with it, so the standard `prototype model` process is described. Any diagram of this model shows the same cycle.
+
+    The process
+    ![The prototyping model: requirement gathering, quick design, build the prototype, customer evaluation, refine, and finally engineer and maintain the product](images/prototyping-model-gfg.webp)
+
+    *Use it when the customer cannot describe what they want but will recognise it when they see it. (Diagram: GeeksforGeeks, "Software Engineering — Prototyping Model".)*
+    1. `Requirement gathering` (rough) — agree broad objectives; details are deliberately left open.
+    2. `Quick design` — a fast design covering only what the user will `see`; internal structure is ignored.
+    3. `Build the prototype` — a working but incomplete model, built rapidly, not necessarily efficient.
+    4. `Customer evaluation` — users actually use it and say what is wrong, missing or unnecessary.
+    5. `Refine` — feedback sharpens the requirements; steps 2-5 repeat until satisfied.
+    6. `Engineer the product` — once requirements are clear, the real system is built properly.
+    7. `Test and deliver` — unit, integration, system, acceptance testing, then deployment.
+    8. `Maintenance` — corrective, adaptive, perfective, preventive changes.
+
+    Types: `throwaway` (discarded once requirements are clear), `evolutionary` (refined into the final product), `incremental` (separate prototypes per module) and `extreme` (for web: UI, then services, then logic).
+
+    - Advantages: misunderstandings caught early, the user involved from the start, missing requirements found before coding. Disadvantages: the customer may mistake it for the finished product; quick-and-dirty code, if kept, gives a poorly structured system; the cycle can run on indefinitely.
+    - Use it when requirements are unclear or the UI is heavily interactive; avoid it when requirements are already fixed, or the project is too small to justify the extra work.
+
+## 34. From the diagram write down the software evolution. *[Pubali Bank Limited; Assistant Engineer (SD) 2022 CMPCT 760 (ET: N/A)]*
+
+Answer: The question refers to a diagram that was not captured with it, so the standard `software evolution` process is described. Any textbook diagram of software evolution shows the same cycle.
+
+    What software evolution is
+    - `Software evolution` is the continual process of developing a software product and then `changing it repeatedly` over its working life to keep it useful. A useful system is never finished — it must change or it becomes obsolete.
+
+    The process
+    ```
+    Existing system in use
+             |
+    Change requests          (bug reports, new rules, new hardware)
+             |
+    Impact analysis          which modules are affected, how much will it cost
+             |
+    Release planning         group the changes into one planned release
+             |
+    Implement the changes    code, review, regression-test
+             |
+    Release the new version  -> and the cycle starts again
+    ```
+    1. `Change requests` arrive from users, management, changed law, or defects found in operation.
+    2. `Impact analysis` — what modules are affected, what it will cost, what it might break; poor-value requests are rejected here.
+    3. `Release planning` — accepted requests are grouped into a release and prioritised against the budget.
+    4. `System implementation` — changes are designed, coded, and `regression tested` to prove nothing else broke.
+    5. `Release` — deployed, documentation updated, users informed — then the cycle begins again.
+
+    Types of change: `corrective` (~20%, fix defects), `adaptive` (~25%, new OS/law), `perfective` (~50%, the largest share — new features/performance), `preventive` (~5%, restructuring).
+
+    Lehman's laws: `continuing change` — a program in real use must change or become less useful; `increasing complexity` — its structure degrades unless deliberately maintained; `conservation of familiarity` — the amount of change per release stays roughly constant.
+
+    Stages of a system's life: `development` (initial build) -> `evolution` (regular releases, team still understands it) -> `servicing` (only essential fixes, understanding fading) -> `phase-out` (run until replaced). `Low coupling/high cohesion`, a maintained test suite and regular `refactoring` keep a system in `evolution` longer; neglecting them makes `re-engineering` eventually cheaper than continued patching.
+
+## 35. (খ) SDLC diagram সহ বর্ণনা করুন। SDLC এর মেজর phases গুলি কী? *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 CMPCT 779 (ET: N/A)]*
+
+Answer: (Answered in English, as required for IT topics.) What SDLC is
+    - `SDLC` — the `Software Development Life Cycle` — is the structured process a software product follows from the first idea to final retirement, divided into ordered phases so that cost, schedule and quality remain controllable.
+
+    Diagram
+    ![The six phases of the software development life cycle: planning and feasibility, requirement analysis, design, coding, testing and deployment](images/sdlc-phases.webp)
+
+    *The same six phases appear in every model; what changes between models is how many times you go round them. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
+    The major phases
+    1. `Planning and feasibility` — fix scope, budget, schedule, team; test technical/economic/operational/schedule/legal feasibility.
+    2. `Requirement analysis` — gather user needs; separate `functional` from `non-functional`. Output: `SRS`, signed off by the customer.
+    3. `Design` — high-level (architecture, modules, database) and low-level (algorithms, interfaces, screens). Output: SDD, ER/DFD/UML diagrams.
+    4. `Coding` — design turned into source code, module by module, under version control.
+    5. `Testing` — unit -> integration -> system -> acceptance (by the customer, the formal sign-off).
+    6. `Deployment` — install live, migrate data, train users (`direct`/`parallel`/`pilot`/`phased`).
+    7. `Maintenance` — corrective, adaptive, perfective, preventive change; `60-80%` of total lifetime cost.
+
+    - Why the order matters: the cost of correcting an error rises steeply with the phase where it is found — `1` in requirements, `10` in coding, `100+` after release. A defined life cycle exists to catch errors at the cheap end.
+
+## 36. (ii) Software development এর Agile Method সম্পর্কে আলোচনা করুন। *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CMPCT 784 (ET: N/A)]*
+
+Answer: (Answered in English, as required for IT topics.) What the Agile method is
+    - `Agile` is an approach in which software is built in short, repeated cycles called `sprints`, each producing `working software`, with the customer involved throughout. It was set out in the `Agile Manifesto` of 2001. It is a philosophy rather than a single method.
+    ![The Scrum cycle: product backlog, sprint planning, a one to four week sprint, a working increment, review and retrospective, looping back to the backlog](images/scrum-cycle-gfg.webp)
+
+    *Everything the team will ever build sits in one ordered list, the product backlog; a sprint simply takes the top few items. (Diagram: GeeksforGeeks, "Scrum (software development)".)*
+    ```
+       Every sprint contains ANALYSIS, DESIGN, CODING and TESTING - a
+       complete mini life cycle, for a small slice of the product.
+       That single structural change is what separates Agile from
+       Waterfall.
+    ```
+
+    Its four values
+    ```
+       Individuals and interactions  over  processes and tools
+       Working software              over  comprehensive documentation
+       Customer collaboration        over  contract negotiation
+       Responding to change          over  following a plan
+
+       The right-hand items still have value ; the left-hand ones have
+       MORE. Agile does not discard documentation or planning.
+    ```
+
+    How a sprint runs — Scrum, the commonest framework
+    - Roles: `Product Owner` (owns/prioritises the backlog), `Scrum Master` (removes obstacles), `Development Team` (self-organising).
+    - Events: `sprint planning`, `daily stand-up`, `sprint review` (demo working software), `retrospective`.
+    - Artefacts: `product backlog`, `sprint backlog`, the `increment`, and a `burndown chart`.
+
+    Advantages: working software every `1-4 weeks`; change is welcomed via backlog re-prioritisation; defects found early and cheap; risk surfaces at each sprint review; high customer satisfaction.
+
+    Disadvantages: `light documentation` hurts later maintenance; `cost/scope cannot be fixed in advance` — a problem for fixed-price tenders; `scope creep` without a disciplined Product Owner; needs a continuously available customer and a skilled team.
+
+    - Frameworks built on Agile: `Scrum`, `Kanban`, `Extreme Programming`, `SAFe`. Large institutions typically run a `hybrid` — Waterfall planning up front, Agile sprints for the build.
+
+## 37. (a) What is Agile? Mentionits four values. *[BPSC Workshop Maintenance Engineer (CSE) 2021 CMPCT 796 (ET: N/A)]*
+
+Answer: What Agile is
+    - `Agile` is an approach to software development in which the product is built in short, repeated cycles called `sprints`, each producing `working software`, with the customer involved throughout. It was defined in the `Agile Manifesto` of 2001 by 17 practitioners. It is a philosophy, not a single method.
+    ![The Scrum cycle: product backlog, a one to four week sprint, a working increment, then review and retrospective feeding back into the backlog](images/scrum-cycle-gfg.webp)
+
+    *The retrospective is about the team's own way of working — it is what makes the next sprint better than this one. (Diagram: GeeksforGeeks, "Scrum (software development)".)*
+    ```
+       Every sprint contains ANALYSIS, DESIGN, CODING and TESTING for a
+       small slice of the product - a complete mini life cycle.
+    ```
+
+    Its four values
+    ```
+       1. INDIVIDUALS AND INTERACTIONS  over  processes and tools
+            A motivated team that talks to each other beats a rigid
+            process. A five-minute conversation settles what a week of
+            emails will not.
+
+       2. WORKING SOFTWARE  over  comprehensive documentation
+            Progress is measured by software that RUNS, not by the
+            number of documents produced. Document what is genuinely
+            needed, no more.
+
+       3. CUSTOMER COLLABORATION  over  contract negotiation
+            Work WITH the customer continuously rather than arguing
+            about what the signed contract says. A Product Owner sits
+            with the team.
+
+       4. RESPONDING TO CHANGE  over  following a plan
+            A changed requirement is useful information, not a failure
+            of planning. The backlog is re-prioritised every sprint.
+    ```
+    ```
+       THE QUALIFICATION THAT IS OFTEN MISSED :
+
+       "While there is value in the items on the RIGHT, we value the
+        items on the LEFT MORE."
+
+       Agile does NOT say documentation, tools, contracts or plans are
+       worthless. It says that when the two conflict, the left-hand
+       item wins.
+    ```
+
+    - The twelve principles that follow from these values include: satisfy the customer through `early and continuous delivery`; `welcome changing requirements` even late; deliver `frequently`; business and developers work together `daily`; `working software` is the primary measure of progress; maintain a `sustainable pace`; and the team `reflects and adjusts` at regular intervals.
+    - The frameworks that implement Agile: `Scrum` (sprints, Product Owner, Scrum Master, daily stand-up), `Kanban` (visualise the work, limit work in progress), `Extreme Programming` (pair programming, TDD, continuous integration) and `SAFe` for large organisations.
+
+## 38. What is SDLC? List the stages involed in the SDLC process. Which stages ensures the user acceptance of the system? *[BTRC Sub-Assistant Director (Technical) 2021 CMPCT 811 (ET: IBA)], [46th BCS Computer Science (971) (ET: BPSC)]*
+
+Answer: What SDLC is
+    - `SDLC` stands for `Software Development Life Cycle`. It is the structured process a software product goes through from the first idea to final retirement, divided into ordered phases so that cost, schedule and quality remain controllable.
+
+    The stages
+    ![The six phases of the software development life cycle: planning and feasibility, requirement analysis, design, coding, testing and deployment](images/sdlc-phases.webp)
+
+    *Each phase has a clear entry condition and a clear deliverable, which is what makes progress measurable. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
+    1. `Planning and feasibility` — scope, budget, schedule, team; technical/economic/operational/schedule/legal feasibility tested.
+    2. `Requirement analysis` — functional and non-functional requirements gathered. Output: `SRS`, signed off by the customer.
+    3. `Design` — high-level (architecture, modules, database) and low-level (algorithms, interfaces, screens).
+    4. `Coding` — the design turned into source code, module by module.
+    5. `Testing` — unit -> integration -> system -> acceptance.
+    6. `Deployment` — install, migrate data, train users, go live.
+    7. `Maintenance` — corrective, adaptive, perfective and preventive change.
+
+    Which stage ensures user acceptance? The `testing` stage — specifically `User Acceptance Testing (UAT)`, the last level before deployment.
+    ```
+       UNIT         each module           by developers
+       INTEGRATION  modules together      by developers
+       SYSTEM       whole product vs SRS  by the QA team
+       ACCEPTANCE   business fitness      by the CUSTOMER  <- sign-off
+    ```
+    - Earlier levels prove the software works `as built`; UAT is run by `actual users`, with real business data, proving it does what the `business needs` — the customer's formal sign-off that authorises deployment. Related forms: `alpha testing` (users, at the developer's site) and `beta testing` (real users, their own environment). Note the acceptance criteria come from the `SRS`, so a wrong SRS makes UAT fail however good the code is.
+
+## 39. (ii) Software development এর ধাপসমূহ সংক্ষেপে বর্ণনা করুন। *[BPSC Assistant Network Engineer 2020 CMPCT 960 (ET: N/A)]*
+
+Answer: (Answered in English, as required for IT topics.) The steps of software development — the `SDLC`.
+    ![The six phases of the software development life cycle: planning and feasibility, requirement analysis, design, coding, testing and deployment](images/sdlc-phases.webp)
+
+    *Cost of fixing a defect rises sharply the further down this chain it is found — a requirement error caught in testing can cost a hundred times more than one caught in analysis. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
+
+    1. Planning and feasibility study
+    - Fix the scope, budget, schedule and team. Check `technical`, `economic`, `operational`, `schedule` and `legal` feasibility. A doomed project can still be stopped here, cheaply.
+    - Output: project plan, feasibility report.
+
+    2. Requirement analysis
+    - Gather what users actually need — interviews, questionnaires, observation, study of existing documents. Separate `functional` requirements (what it must do) from `non-functional` ones (speed, security, availability).
+    - Output: `SRS`, signed off by the customer.
+
+    3. Design
+    - Decide `how` it will be built. `High-level design` fixes the architecture, modules and database schema; `low-level design` fixes algorithms, interfaces and screens.
+    - Output: design document, ER diagram, DFD, UML diagrams.
+
+    4. Coding — implementation
+    - Write the code module by module against the design, following coding standards, under version control, with code review.
+    - Output: source code, unit-tested modules.
+
+    5. Testing
+    ```
+       UNIT         each module alone         by developers
+       INTEGRATION  modules working together  by developers
+       SYSTEM       whole product vs the SRS  by the QA team
+       ACCEPTANCE   business fitness          by the CUSTOMER
+    ```
+    - Output: test reports and a stable build.
+
+    6. Deployment
+    - Install in the live environment, migrate the data, train the users and go live. The release may be `direct`, `parallel`, `pilot` or `phased`.
+    - Output: the running system.
+
+    7. Maintenance
+    ```
+       CORRECTIVE  fix defects found in use
+       ADAPTIVE    adjust to a new OS , database or law
+       PERFECTIVE  add features , improve performance
+       PREVENTIVE  restructure to avoid future trouble
+    ```
+    - Maintenance takes `60 to 80 per cent` of the total lifetime cost.
+
+    - Why the sequence matters: the cost of fixing an error rises steeply with the phase in which it is found — `1` in requirements, `10` in coding, `100 or more` after release. Catching problems early is the whole purpose of a defined life cycle.
+
+## 40. What is Agile Methodology? Difference between Agile Model and Waterfall Model. *[Combined 4 Banks Assistant Programmer 2020 CMPCT 1003-1004 (ET: DU)]*
+
+Answer: What Agile methodology is
+    - `Agile` is an approach in which software is built in short, repeated cycles called `sprints`, each producing `working software`, with the customer involved throughout. It was set out in the `Agile Manifesto` of 2001.
+    ![The Scrum cycle: product backlog, a one to four week sprint, a working increment, then review and retrospective looping back to the backlog](images/scrum-cycle-gfg.webp)
+
+    *A sprint is time-boxed: it ends on its date whether or not everything planned is finished. (Diagram: GeeksforGeeks, "Scrum (software development)".)*
+    Every sprint contains analysis, design, coding and testing for a small slice of the product — a complete mini life cycle. Its four values: `individuals and interactions` over processes and tools, `working software` over comprehensive documentation, `customer collaboration` over contract negotiation, `responding to change` over following a plan.
+
+    Difference between the Agile model and the Waterfall model
+
+    | Point | Waterfall | Agile |
+    |---|---|---|
+    | Approach | `Sequential` — one phase after another | `Iterative` and incremental |
+    | Requirements | `Frozen` after analysis | A `living backlog`, re-prioritised each sprint |
+    | Delivery | `Once`, at the very end | Working software every `1–4 weeks` |
+    | Customer involvement | Start and end only | `Continuous` — a Product Owner in the team |
+    | Testing | One phase `at the end` | `Inside every sprint` |
+    | Cost of change | `Very high` | `Low` |
+    | Documentation | Heavy and formal | Light — "just enough" |
+    | Team | Specialised, hierarchical | `Cross-functional`, self-organising |
+    | Risk discovery | `Late`, in testing | `Early`, at each review |
+    | Progress measured by | Documents and phases completed | `Working software` |
+    | Best for | Fixed, well-understood requirements | Unclear or changing requirements |
+
+    The structural difference
+    ```
+    WATERFALL                                    AGILE
+    ---------------------------------            ---------------------------------
+    Requirements                                 Backlog
+         |                                          |
+       Design                                  +-> Sprint (1-4 weeks)
+         |                                      |     |
+        Code                                    |  working increment
+         |                                      |     |
+        Test                                    +-- review + feedback
+         |                                            (repeat)
+       Deploy
+
+    one long pass, fixed scope                   many short loops, flexible scope
+    customer sees it at the end                  customer sees it every sprint
+    ```
+    - The structural difference above (Waterfall runs each phase once for the whole product, Agile runs all phases every sprint for a small slice) explains why Agile finds errors while cheap and Waterfall finds them late, in testing, the expensive point.
+    - Where each wins: `Waterfall` for fixed, published requirements, fixed-price tenders and safety-critical systems; `Agile` where requirements are unclear or changing and early delivery matters. Most large organisations run a `hybrid` — Waterfall planning up front, Agile sprints for the build.
+
+## 41. What is SDLC? Write down the step of SDLC. *[Bangladesh Television Assistant Programmer 2019 CMPCT 1066 (ET: N/A)]*
+
+Answer: What SDLC is
+    - `SDLC` stands for `Software Development Life Cycle`. It is the structured process a software product follows from the first idea to final retirement, divided into ordered phases so that cost, schedule and quality remain controllable.
+
+    The steps
+    ![The six phases of the software development life cycle: planning and feasibility, requirement analysis, design, coding, testing and deployment](images/sdlc-phases.webp)
+
+    *The life cycle is the common skeleton; waterfall, spiral and agile are just different ways of walking through it. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
+    ```
+       1. PLANNING AND FEASIBILITY
+            Fix the scope, budget, schedule and team. Test technical,
+            economic, operational, schedule and legal feasibility.
+            Output : project plan , feasibility report.
+
+       2. REQUIREMENT ANALYSIS
+            Gather user needs through interviews, questionnaires and
+            observation. Separate FUNCTIONAL requirements from
+            NON-FUNCTIONAL ones - speed, security, availability.
+            Output : SRS , signed off by the customer.
+
+       3. DESIGN
+            HIGH-LEVEL : architecture, modules, database schema.
+            LOW-LEVEL  : algorithms, interfaces, screen layouts.
+            Output : SDD , ER diagram , DFD , UML diagrams.
+
+       4. CODING (IMPLEMENTATION)
+            The design is turned into source code, module by module,
+            following coding standards, under version control.
+            Output : source code , unit-tested modules.
+
+       5. TESTING
+            UNIT -> INTEGRATION -> SYSTEM -> ACCEPTANCE.
+            Acceptance testing is done by the CUSTOMER and is the
+            formal sign-off before release.
+            Output : test reports , a stable build.
+
+       6. DEPLOYMENT
+            Install in the live environment, migrate the data, train
+            the users, go live. Release may be DIRECT , PARALLEL ,
+            PILOT or PHASED.
+            Output : the running system.
+
+       7. MAINTENANCE
+            CORRECTIVE (fix defects) , ADAPTIVE (new OS or law) ,
+            PERFECTIVE (new features) , PREVENTIVE (restructure).
+            Takes 60-80 per cent of total lifetime cost.
+    ```
+    - The models that arrange these steps differently: `Waterfall` runs them once in strict order; `Incremental` repeats them per release; `Spiral` adds explicit risk analysis to each loop; `V-model` pairs each development phase with its test level; and `Agile` compresses the whole cycle into a 1–4 week sprint repeated continuously.
+    - Why the order matters: an error costs about `1` unit to fix in requirements, `10` in coding and `100 or more` after release. Catching problems early is the entire purpose of a defined life cycle.
+
+## 42. (ক) Software Development Life Cycle (SDLC) এর বিভিন্ন ধাপগুলো উল্লেখ করুন ও সংক্ষেপে বর্ণনা করুন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1086 (ET: N/A)]*
+
+Answer: (Answered in English, as required for IT topics.) The phases of the `Software Development Life Cycle (SDLC)`.
+    ![The six phases of the software development life cycle: planning and feasibility, requirement analysis, design, coding, testing and deployment](images/sdlc-phases.webp)
+
+    *Deployment is not the end — maintenance follows and usually consumes more than half of the total lifetime cost. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
+
+    1. `Planning and feasibility` — fix scope, budget, schedule, team; test `technical`, `economic`, `operational`, `schedule` and `legal` feasibility. Output: project plan, feasibility report.
+    2. `Requirement analysis` — gather user needs; separate `functional` from `non-functional`. Output: `SRS`, signed off by the customer.
+    3. `Design` — high-level (architecture, modules, database schema) and low-level (algorithms, interfaces, screens). Output: SDD, ER/DFD/UML diagrams.
+    4. `Coding` — design turned into source code, module by module, under version control, each module unit tested.
+    5. `Testing`
+    ```
+       UNIT         each module alone         by developers
+       INTEGRATION  modules working together  by developers
+       SYSTEM       whole product vs the SRS  by the QA team
+       ACCEPTANCE   business fitness          by the CUSTOMER
+    ```
+    6. `Deployment` — install, migrate data, train users, go live (`direct`/`parallel`/`pilot`/`phased`).
+    7. `Maintenance` — `corrective`, `adaptive`, `perfective`, `preventive` change; `60-80%` of total lifetime cost.
+
+    - Why the sequence matters: the cost of correcting an error rises steeply with the phase where it is found — `1` unit in requirements, `10` in coding, `100+` after release. Catching problems early is the whole purpose of a defined life cycle.
+
+## 43. (খ) Software Development এর ক্ষেত্রে Agile মডেল সম্পর্কে লিখুন। অন্যান্য মডেলের তুলনায় এ মডেলের সুবিধা কি? *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1086 (ET: N/A)]*
+
+Answer: (Answered in English, as required for IT topics.) The Agile model
+    - `Agile` is an approach in which software is built in short, repeated cycles called `sprints`, each producing `working software`, with the customer involved throughout. It was defined in the `Agile Manifesto` of 2001.
+    ![The Scrum cycle: product backlog, sprint planning, a one to four week sprint, a working increment, review and retrospective, returning to the backlog](images/scrum-cycle-gfg.webp)
+
+    *Three roles keep the loop turning: the Product Owner orders the backlog, the Scrum Master removes obstacles, and the Development Team builds the increment. (Diagram: GeeksforGeeks, "Scrum (software development)".)*
+    ```
+       Every sprint contains ANALYSIS, DESIGN, CODING and TESTING for
+       a small slice of the product - a complete mini life cycle.
+
+       THE FOUR VALUES
+         Individuals and interactions over processes and tools
+         Working software            over comprehensive documentation
+         Customer collaboration      over contract negotiation
+         Responding to change        over following a plan
+    ```
+    - Scrum (the commonest framework): roles `Product Owner`/`Scrum Master`/`Development Team`; events `sprint planning`/`daily stand-up`/`sprint review`/`retrospective`; artefacts `product backlog`/`sprint backlog`/`increment`.
+
+    Advantages over the other models
+    - `Working software arrives early` — every `1-4 weeks`, unlike Waterfall/Spiral/V-model which deliver only near the end.
+    - `Change is welcomed` — the backlog is re-prioritised each sprint, instead of a costly formal amendment.
+    - `Defects are caught while cheap` — tested every sprint, instead of once at the end (cost: 1 in requirements vs 100+ after release).
+    - `Risk is exposed early`, at each sprint review — Spiral also handles risk, but at far higher cost.
+    - `The customer steers the product` — a Product Owner sits with the team.
+    - `Real progress is visible`, measured by working software rather than documents delivered.
+    - `The team improves itself` — the retrospective at the end of every sprint, a built-in improvement loop no other classical model has.
+
+    - Fair qualification: these advantages come with costs — light documentation, scope that cannot be fixed in advance, and a need for a committed customer and skilled team. For a fixed-price tender or safety-critical system, `Waterfall` remains better, and large organisations commonly use a `hybrid`.
+
+## 44. What is the SCRUM method in software development? *[DESCO Assistant Engineer (CSE) 2019 CMPCT 1116 (ET: BUET)]*
+
+Answer: What Scrum is
+    - `Scrum` is the most widely used `Agile` framework. Work is done in fixed-length cycles called `sprints`, usually 2 to 4 weeks long, each one producing a `potentially shippable increment` of working software.
+    ![The Scrum cycle: the product backlog feeds sprint planning, which fills the sprint backlog; a two to four week sprint with a daily stand-up produces an increment, followed by a sprint review and a retrospective](images/scrum-cycle-gfg.webp)
+
+    *Note the two backlogs: the product backlog holds everything that might ever be built, and the sprint backlog holds only what this sprint has committed to. (Diagram: GeeksforGeeks, "Scrum (software development)".)*
+
+    The three roles
+    ```
+       PRODUCT OWNER
+            Owns the PRODUCT BACKLOG and decides its priority.
+            Represents the customer and the business. Says WHAT is
+            built and in what order - never HOW.
+
+       SCRUM MASTER
+            Protects the process and REMOVES OBSTACLES for the team.
+            A facilitator and coach, NOT a manager.
+
+       DEVELOPMENT TEAM
+            5 to 9 people, CROSS-FUNCTIONAL and SELF-ORGANISING - it
+            decides HOW the work is done.
+    ```
+
+    The five events: `sprint` (the fixed 2-4 week cycle itself); `sprint planning` (pull items from the backlog into the sprint backlog, agree a goal); `daily scrum` (15-minute stand-up — done, doing, blocked); `sprint review` (demonstrate working software to stakeholders); `sprint retrospective` (agree improvements for next sprint).
+
+    The three artefacts: `product backlog` (prioritised user stories); `sprint backlog` (items chosen for this sprint); `increment` (the working software produced, meeting the `Definition of Done`).
+    ```
+       BURNDOWN CHART - work remaining against days left ; if the
+       actual line stays above the ideal line, the sprint is in trouble.
+    ```
+    - Key rules often broken in practice: `sprint scope is not changed` once begun, `sprint length is fixed`, and the Scrum Master is a facilitator, `not a project manager`.
+
+## 45. Show the structure model in software engineering. Phase of water fall life cycle. *[Probashi Kallyan Bank Programmer 2019 CMPCT 1157 (ET: AUST)]*
+
+Answer: Structured model in software engineering
+    - `Structured analysis and design` is the classical top-down approach: the system is broken into smaller and smaller functional modules until each one is simple enough to code. It is `process-oriented` — it asks what the system `does`, not what objects it is made of.
+    ```
+       TOP-DOWN DECOMPOSITION - the STRUCTURE CHART
+
+                      +---------------------+
+                      |   Payroll System    |
+                      +---------------------+
+                         /       |        \
+                +--------+  +---------+  +----------+
+                | Input  |  | Process |  |  Output  |
+                | data   |  | salary  |  |  report  |
+                +--------+  +---------+  +----------+
+                     |          /   \          |
+                +--------+ +------+ +------+ +--------+
+                |Validate| |Basic | |Deduct| | Print  |
+                +--------+ +------+ +------+ +--------+
+
+       Each box is a MODULE. An arrow shows a CALL, and the data
+       passed between modules is labelled on it.
+    ```
+    - Its other tools: `DFD` (data flow between processes, stores and external entities), `ER diagram` (entities and relationships), `data dictionary` (definition of every data item), and `decision tables/trees` for complex business rules.
+    - Design goal: `high cohesion` (each module does one job) and `low coupling` (minimal inter-module dependence), since these decide how expensive the system is to change later.
+
+    Phases of the Waterfall life cycle
+    ![The waterfall model: requirement gathering and analysis, system design, implementation, integration and testing, deployment and maintenance, in a strict downward sequence](images/waterfall-model-gfg.webp)
+
+    *Because each phase is signed off before the next starts, the model produces a thorough paper trail — useful where the law or a regulator demands it. (Diagram: GeeksforGeeks, "Waterfall Model — Software Engineering".)*
+    1. `Requirement gathering and analysis` — collected, recorded; the SRS is signed off and frozen.
+    2. `System design` — high-level (architecture, modules, database) and low-level (algorithms, interfaces, screens).
+    3. `Implementation` — code written module by module, each unit tested.
+    4. `Integration and testing` — combined and tested against the SRS: integration, system, acceptance.
+    5. `Deployment` — installed at the customer's site, data migrated, users trained.
+    6. `Maintenance` — corrective, adaptive, perfective and preventive change.
+
+    - The two fit together: `structured analysis and design` is the technique used inside the requirement/design phases of a Waterfall project — both are top-down and document-driven. The modern alternative is `object-oriented analysis and design` with `UML`, modelling the system as interacting objects rather than a hierarchy of functions.
+
+## 46. Write the agile method components for Software development. *[Pubali Bank Ltd. Senior Officer (SD) 2018 CMPCT 1174 (ET: N/A)]*
+
+Answer: The components of the Agile method for software development.
+
+    1. The four values — the foundation
+    ```
+       Individuals and interactions  over  processes and tools
+       Working software              over  comprehensive documentation
+       Customer collaboration        over  contract negotiation
+       Responding to change          over  following a plan
+
+       The right-hand items have value ; the left-hand ones have MORE.
+    ```
+
+    2. The twelve principles
+    - Early and continuous delivery; welcome changing requirements; deliver frequently; business and developers work together daily; build around motivated individuals; face-to-face conversation; working software is the measure of progress; a sustainable pace; technical excellence; simplicity; self-organising teams; and regular reflection.
+
+    3. The roles: `Product Owner` (owns/prioritises the backlog, decides `what`), `Scrum Master` (facilitator, removes obstacles, not a manager), `Development Team` (5-9 people, cross-functional, self-organising, decides `how`), `stakeholders` (give feedback at each review).
+
+    4. The artefacts: `product backlog` (prioritised user stories), `sprint backlog` (items chosen for this sprint), `increment` (working software meeting the `Definition of Done`), `burndown chart` (work remaining vs days left).
+
+    5. The events — the sprint cycle
+    ![The Scrum cycle: product backlog, sprint planning, a one to four week sprint with a daily stand-up, an increment, a sprint review and a retrospective looping back](images/scrum-cycle-gfg.webp)
+
+    *The daily stand-up is 15 minutes and answers only three questions: what I did, what I will do, and what is blocking me. (Diagram: GeeksforGeeks, "Scrum (software development)".)*
+
+    6. The engineering practices: `TDD` (test before code), `continuous integration` (build several times a day), `refactoring`, `pair programming`, `collective code ownership`, `automated testing`.
+
+    7. Estimation/tracking: `story points` (relative size), `planning poker`, `velocity` (points per sprint, for forecasting), `Definition of Done`.
+
+    - Frameworks that package these: `Scrum` (roles/events/artefacts), `Kanban` (visualise work, limit WIP, no fixed sprints), `Extreme Programming` (the engineering practices), `SAFe` for large organisations.
+
+## 47. Explain extreme programming. *[NESCO Manager (Software) 2018 CMPCT 1208 (ET: N/A)]*
+
+Answer: What Extreme Programming is
+    - `Extreme Programming (XP)` is an Agile method created by Kent Beck in the late 1990s. Its idea is to take the practices known to be good — code review, testing, design, integration — and apply them at an `extreme` level, continuously rather than occasionally.
+    ```
+       Code review is good      -> review ALL the time (PAIR PROGRAMMING)
+       Testing is good          -> test BEFORE writing code (TDD)
+       Integration is good      -> integrate SEVERAL TIMES A DAY (CI)
+       Short iterations are good-> make them 1-2 WEEKS
+       Simple design is good    -> design only for TODAY
+    ```
+
+    The five values: `communication` (face to face, daily), `simplicity` (build the simplest thing that works), `feedback` (from tests in seconds, the pair in minutes, the customer in days), `courage` (throw away bad code, tell the customer the truth), `respect`.
+
+    The core practices
+    ```
+       PAIR PROGRAMMING     two developers, one keyboard - continuous
+                            code review
+       TDD                  failing test first, then code, then
+                            refactor - RED -> GREEN -> REFACTOR
+       CONTINUOUS INTEGRATION   build several times a day
+       REFACTORING          improve structure without changing behaviour
+       SIMPLE DESIGN        for the requirement in hand ; YAGNI
+       COLLECTIVE OWNERSHIP anyone may change any code
+       ON-SITE CUSTOMER     a representative sits WITH the team full time
+       SMALL RELEASES       a working version every 1-2 weeks
+       CODING STANDARDS     one agreed style
+       SUSTAINABLE PACE     40-hour week, no systematic overtime
+       PLANNING GAME        customer writes user stories and sets
+                            priority ; developers estimate
+    ```
+    ![The Extreme Programming life cycle: user stories lead to a planning game and release planning, then short iterations of test-first development, pair programming, refactoring and continuous integration, ending in small frequent releases](images/xp-lifecycle.webp)
+
+    *XP's loops are the shortest of all the agile methods — an iteration can be a single week, and integration happens many times a day. (Diagram: GeeksforGeeks, "Extreme Programming (XP)".)*
+
+    - Strengths: very high code quality (TDD plus continuous review), defects found while cheap, a design that stays clean, a customer who gets what they actually want.
+    - Weaknesses: pair programming looks expensive and needs compatible developers; needs an on-site customer, which many organisations cannot supply; little documentation; needs a co-located, disciplined team.
+    - The practices are `a system, not a menu`: simple design is safe only because refactoring is constant, refactoring is safe only because TDD gives a regression suite. Adopting one or two in isolation usually gets the cost without the benefit.
+
+## 48. Define software engineering according to IEEE. What is SDLC? Describe any two SDLC. *[ICT Ministry Assistant Programmer 2017 CMPCT 1242 (ET: N/A)]*
+
+**What methodology would you use for software engineering?** *[BRiCM Assistant Maintenance Engineer 24.02.2025 BTBX 41 (ET: BRiCM)]*
+
+Answer: Software engineering according to IEEE
+    ```
+       IEEE Standard 610.12-1990 defines software engineering as :
+
+       "The application of a SYSTEMATIC, DISCIPLINED, QUANTIFIABLE
+        approach to the development, operation and maintenance of
+        software ; that is, the application of ENGINEERING to
+        software."
+    ```
+    - The three words carry the definition: `systematic` — a defined process, not ad-hoc coding; `disciplined` — standards, reviews and documentation are followed; `quantifiable` — progress and quality are measured, not guessed. And note that it covers `operation and maintenance`, not development alone.
+
+    What SDLC is
+    - `SDLC` — the `Software Development Life Cycle` — is the structured process a software product follows from the first idea to final retirement, split into ordered phases so that cost, schedule and quality stay controllable.
+    ```
+       1. Planning and feasibility    5. Testing
+       2. Requirement analysis        6. Deployment
+       3. Design                      7. Maintenance
+       4. Coding
+    ```
+
+    Two SDLC models described
+
+    1. The Waterfall model
+    ![The waterfall model: requirements, design, coding, testing, deployment and maintenance flowing downward with no return path](images/waterfall-model-gfg.webp)
+
+    *The classic sequential model — simple to plan and to measure, but unable to absorb a change of mind. (Diagram: GeeksforGeeks, "Waterfall Model — Software Engineering".)*
+    - A `linear sequential` model, proposed by Winston Royce in 1970. Each phase is completed and formally approved before the next begins, and the output of one phase is the input to the next. There is no formal route back.
+    ```
+       ADVANTAGES
+         simple to understand and manage ; clear deliverables
+         heavily documented - suits contracts and audits
+         easy to estimate and price, since the scope is fixed
+         works well when requirements are FIXED and understood
+
+       DISADVANTAGES
+         requirements must be FROZEN after analysis
+         NO working software until very late
+         change is extremely expensive - no way back
+         risk surfaces only in testing, the costliest point
+         poor for long projects, where the business changes
+    ```
+
+    2. The Agile model
+    ![The Scrum cycle: the product backlog feeds a one to four week sprint that produces a working increment, which is reviewed and feeds back into the backlog](images/scrum-cycle-gfg.webp)
+
+    *The same loop runs again and again until the product owner decides there is enough value to stop. (Diagram: GeeksforGeeks, "Scrum (software development)".)*
+    - An `iterative and incremental` model set out in the Agile Manifesto of 2001. The product is built in short sprints, each producing working software, with the customer present throughout.
+    ```
+       FOUR VALUES
+         Individuals and interactions over processes and tools
+         Working software            over comprehensive documentation
+         Customer collaboration      over contract negotiation
+         Responding to change        over following a plan
+
+       ADVANTAGES
+         working software every 1-4 weeks
+         requirements may change without wrecking the plan
+         defects found early, where they are cheap
+         the customer steers the product continuously
+
+       DISADVANTAGES
+         light documentation hurts long-term maintenance
+         cost and scope cannot be fixed in advance - a problem for
+           fixed-price tenders
+         needs a committed customer and a skilled, co-located team
+    ```
+
+    - Other models worth naming in one line: `Spiral` adds explicit `risk analysis` to every loop, for large/costly/uncertain systems; the `V-model` pairs each development phase with its test level; `Prototype` builds a throwaway model first to settle unclear requirements.
+
+## 49. 5(b) To implement a new system in an organisation how will you shut down the old system. 3 *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
+Answer: The old system is shut down through a planned changeover (system conversion). The organisation picks one of four methods: direct cutover, parallel running, pilot running or phased changeover. The old system is switched off only when the new one is proven to work and the data has been moved and checked.
+
+What "changeover" means
+- Changeover is the step in the implementation phase where users stop using the old system and start using the new one.
+- Before it, the data is converted and loaded into the new system, staff are trained, and the new system is tested.
+
+The four ways to shut down the old system
+
+| Method | How the old system is shut down | Good point | Risk / cost |
+|---|---|---|---|
+| Direct cutover (big bang) | On a fixed date the old system is switched off and the new one starts at once | Fastest and cheapest | Highest risk: if the new system fails, there is nothing to fall back on |
+| Parallel running | Old and new systems run side by side for some time with the same data. The old one is shut down only when the outputs match | Safest: the old system is a backup | Most costly: double work and staff for both systems |
+| Pilot running | The new system is used first in one branch or department. The old system is shut down elsewhere after the pilot succeeds | Problems stay inside one small group | Slower roll-out; the pilot site may not represent all sites |
+| Phased changeover | The new system replaces the old one module by module (for example payroll first, then stock). Each old module is switched off when its new module works | Lower risk, staff learn step by step | Takes a long time; old and new parts must work together for a while |
+
+```
+Direct   : OLD ======|
+           NEW       |========>
+
+Parallel : OLD ===========|
+           NEW    ==============>
+
+Pilot    : Branch A  NEW =======>
+           Others    OLD =====| NEW ===>
+
+Phased   : Module 1  OLD ==| NEW ======>
+           Module 2  OLD ======| NEW ==>
+```
+
+Steps I would follow to shut down the old system safely
+- Back up all data of the old system.
+- Convert and move the data to the new system, then check totals and record counts.
+- Train the users and give them a user manual.
+- Choose the changeover method (for a critical system like food stock or payments, parallel or pilot running is safer).
+- Run the new system and compare results with the old one.
+- Get user sign-off, then switch off the old system and keep its data archived for audit.
+
+Points to note
+- Direct cutover is cheapest but riskiest; parallel running is safest but most expensive.
+- Pilot and phased methods sit in the middle and are often combined.
+
+## 50. 5(a) What is prototype? For a system design explains the essential aspects that you should consider. 5 *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
+Answer: A prototype is a quick, working but incomplete model of a system that users can see and try before the real system is built. When designing a system, we must think about its goals and requirements, input, output, processing, data storage, user interface, controls and security, performance, cost and feasibility, and maintenance.
+
+(The question prints "explains"; it means "explain".)
+
+(a) Prototype
+
+- A `prototype` is an early sample version of a system. It shows the main screens and a few main functions, not the full system.
+- It is built fast and cheaply. Users try it and give feedback. The team changes it and shows it again.
+- This loop goes on until the requirements are clear. Then the real system is built.
+- It is most useful when users cannot clearly say what they want at the start.
+
+![The prototyping model: requirement gathering and analysis, quick design, build a prototype, initial user evaluation, refining the prototype, then implement the product and maintain it](images/prototyping-model-gfg.webp)
+
+*The prototyping model: the build, evaluate and refine steps repeat until the users accept the prototype.*
+
+Kinds of prototype
+- `Throwaway (rapid)`: used only to find the requirements, then thrown away.
+- `Evolutionary`: improved again and again until it becomes the final system.
+- `Incremental`: separate prototypes for separate parts, joined later.
+
+(b) Essential aspects to consider in system design
+
+| Aspect | What we must decide |
+|---|---|
+| Objectives and requirements | what problem the system solves and what users need |
+| Input design | what data comes in, how it is captured, and how it is checked (validation) |
+| Output design | what reports and screens users get, in what format, for whom |
+| Processing | the steps and rules that turn input into output |
+| Data / file / database design | what data is stored, in which tables or files, and how it is linked |
+| User interface | easy screens, menus and forms so users make fewer mistakes |
+| Controls and security | access control, passwords, encryption, audit trail, backup and recovery |
+| Performance and scalability | speed, response time, and growth in users and data |
+| Reliability | the system keeps working and handles errors well |
+| Cost and feasibility | it fits the budget, the time and the available technology |
+| Maintainability | it is easy to change, fix and document later |
+
+Example
+For a library system: input = book and member details; output = issue slips and overdue lists; data = Books, Members and Loans tables; control = only staff can issue books; backup every night.
+
+Points to note
+- A prototype is not the final product. A throwaway prototype must not be shipped as it is.
+- Too many feedback rounds can raise time and cost, so set a limit.
+
+## 51. A government mobile application receives frequent user feedback that requires weekly feature updates, while strict regulatory policies demand extensive documentation, compliance checks, and security reviews. Which SDLC model would be most appropriate for this project and why? *[Combined Bank Assistant Database Administrator 08.05.2026]*
+
+Answer: The most suitable choice is a hybrid Agile model: Agile (Scrum) with one-week sprints for the frequent feature updates, plus built-in compliance gates, documentation and security reviews in every sprint (Agile with DevSecOps). Pure Waterfall is too slow for weekly changes, and pure Agile alone gives too little formal documentation for strict regulations.
+
+Why not a single classic model
+
+| Model | Weekly updates from feedback | Heavy documentation and compliance | Fit |
+|---|---|---|---|
+| Waterfall / V-model | No, changes are costly after each phase | Yes, strong documents and sign-offs | Poor |
+| Pure Agile (Scrum) | Yes, short sprints and quick feedback | Weak, "working software over documents" | Partial |
+| Hybrid Agile (Agile + compliance gates) | Yes | Yes | Best |
+
+How the hybrid model works
+```
+   One-time / release-level (plan-driven part)
+      - regulatory requirements, security policy, architecture
+      - traceability matrix, approval rules
+                       |
+                       v
+   Every 1-week sprint (Agile part)
+      plan -> design -> code -> test -> security scan -> document
+           -> compliance check -> review/demo -> release
+                       |
+                       v
+   User feedback  ---> product backlog ---> next sprint
+```
+
+Why it fits this project
+- Weekly feature updates: short sprints let the team pick the most important feedback items from the product backlog and release every week.
+- Documentation: documents (requirements, test evidence, change records) are part of the "Definition of Done" of every user story, and tools such as Jira can generate traceable release documents.
+- Compliance checks: a compliance review is a fixed step before each release, not a big step at the end.
+- Security reviews: DevSecOps adds automated code scanning, dependency checks and penetration tests into the CI/CD pipeline, so every weekly build is checked.
+- Risk control: small, frequent releases are easier to review and to roll back than one big release.
+
+Points to note
+- If the exam expects one named classic model, write Agile (Scrum) and explain that documentation and compliance are added as a required step in every sprint.
+- The Spiral model also handles risk and documentation, but its long cycles do not suit weekly releases.
+
+## 52. Describe the main processes in a modern software development environment, and the tools used to support them. 5 *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
+Answer: The main processes are specification, design and implementation, validation, and evolution. A modern development environment supports each of them with tools such as Jira, an IDE, Git, automated test tools and CI/CD pipelines.
+
+A software development environment is the set of tools, servers and rules that a team uses to build software.
+
+```
+Specification -> Design & coding -> Validation -> Deployment -> Evolution
+      ^                                                             |
+      +------------------- feedback, new needs ---------------------+
+     (project management, version control and CI/CD support all steps)
+```
+
+Main processes
+
+- Specification: find out and write what the system must do. Output: requirements document or user stories.
+- Design and implementation: plan the architecture, database and screens, then write the code.
+- Validation: check that the software meets the requirements and the customer's need. It includes unit, integration, system and acceptance testing.
+- Deployment: put the tested software on the live server.
+- Evolution (maintenance): fix defects and change the software when needs change.
+- Supporting processes: project management, version control, code review and documentation run all the time.
+
+Tools for each process
+
+| Process | Type of tool | Examples |
+|---|---|---|
+| Specification | Requirement and task tools | Jira, Trello, Confluence |
+| Design | UML and UI design tools | StarUML, draw.io, Figma |
+| Coding | IDE or editor, compiler, debugger | VS Code, IntelliJ IDEA, Visual Studio |
+| Version control | Keep every version, share code | Git with GitHub or GitLab |
+| Build | Compile and pack the code | Maven, Gradle, npm |
+| Testing | Unit, UI and API testing | JUnit, Selenium, Postman |
+| Code quality | Static analysis | SonarQube, ESLint |
+| CI/CD | Build, test and deploy automatically | Jenkins, GitHub Actions, GitLab CI |
+| Deployment | Containers, cloud | Docker, Kubernetes, AWS |
+| Evolution | Monitoring and bug tracking | Grafana, Sentry, Bugzilla |
+
+Example of one day's work
+```
+Take a task from Jira -> write code in VS Code -> push to GitHub
+-> Jenkins builds and runs JUnit tests -> a teammate reviews the code
+-> Docker image goes to the server -> Grafana watches it
+```
+
+Points to note
+- These tools together are called CASE (Computer-Aided Software Engineering) tools. Upper CASE tools help in analysis and design. Lower CASE tools help in coding, testing and maintenance.
+- The processes are the same in every model. Waterfall does them one after another. Agile repeats them in short cycles.
+
+## 53. 7(b) In which software project developement method, scrum model is used? Discuss the scrum model with a diagram. *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
+Answer: The Scrum model is used in the Agile software development method. In Scrum, the work is done in short, fixed periods called sprints (one month or less), and each sprint gives a working part of the software.
+
+![The Scrum cycle: product backlog, sprint planning and sprint backlog lead to a sprint of 1 to 4 weeks with a daily scrum every 24 hours, and the result is an integrated and tested product](images/scrum-cycle-gfg.webp)
+
+*Work moves from the product backlog into a sprint and comes out as a tested part of the product.*
+
+How Scrum works
+```
+ Product  --> Sprint   --> Sprint  --> Sprint      --> Sprint --> Sprint
+ backlog      planning     backlog     (1-4 weeks,     review     retrospective
+    ^                                  daily scrum)                    |
+    |                                                                  |
+    +------------------------- next sprint ----------------------------+
+```
+
+The Scrum team (usually 10 or fewer people)
+- Product Owner: decides what is most valuable and keeps the product backlog in order.
+- Scrum Master: helps the team follow Scrum and removes problems.
+- Developers: design, build and test the product.
+
+Events
+
+| Event | Purpose | Time limit (one-month sprint) |
+|---|---|---|
+| Sprint | The period in which the work is done; it contains the other events | One month or less |
+| Sprint planning | Choose the work and set the sprint goal | 8 hours |
+| Daily scrum | Check the progress and plan the day | 15 minutes |
+| Sprint review | Show the work to the users and take feedback | 4 hours |
+| Sprint retrospective | Discuss how the team can work better | 3 hours |
+
+Artifacts (the things produced)
+- Product backlog: the full ordered list of what the product needs.
+- Sprint backlog: the items chosen for this sprint and the plan to do them.
+- Increment: the working, tested part finished in the sprint.
+
+Advantages
+- The user sees working software early and can change the requirements.
+- Problems are found quickly because of the daily meeting.
+
+Disadvantages
+- It needs an experienced team and an active Product Owner.
+- The final cost and time are hard to fix at the start.
+
+Points to note
+- Agile is the method (a way of thinking). Scrum is one framework of Agile. Others are Kanban and XP.
+- The three pillars of Scrum are transparency, inspection and adaptation.
+
+## 54. Describe software development waterfall model design . *[Jalalabad Gas Transmission and Distribution System Ltd Sub Assistant Engineer (Computer) 17.09.2021 (ET: BUET)]*
+
+Answer: The waterfall model is a software development model in which the work moves through fixed phases one after another, like water falling down steps. Each phase must be finished and approved before the next one starts.
+
+![Waterfall model with six steps going down one after another: Requirements, Design, Development, Testing, Deployment and Maintenance](images/waterfall-model-gfg.webp)
+
+*The output of one phase is the input of the next. (Diagram: GeeksforGeeks, "Waterfall Model".)*
+
+| Phase | What is done | Output |
+|---|---|---|
+| Requirements | Collect and write what the customer needs | SRS document |
+| Design | Plan the architecture, database, screens and modules | Design document |
+| Development | Write the code of each module | Source code |
+| Testing | Join the modules, find and fix bugs | Tested software |
+| Deployment | Install the software for the customer | Running system |
+| Maintenance | Fix later problems, add small updates | Updated versions |
+
+Example
+- Payroll software for an office: the salary rules are fixed and known from the start. So the team can write the SRS, design, code, test and deliver step by step.
+
+Advantages
+- Easy to understand and manage.
+- Each phase has a clear start, end and document.
+- Works well for small projects with fixed requirements.
+
+Disadvantages
+- Hard and costly to change a requirement later.
+- The customer sees working software only near the end.
+- Problems are found late, because testing comes after coding.
+
+When to use it
+- The requirements are clear and will not change.
+- The technology is well known to the team.
+- The project is short, or needs full documents (for example a contract project).
+
+Points to note
+- It is also called the linear sequential model. It is usually linked to Winston Royce's paper of 1970.
+- The basic model has no way back to an earlier phase. The iterative waterfall model adds feedback paths.
 
 # UML Diagrams (Class, Use Case, Sequence) (14)
 
@@ -5887,7 +6760,7 @@ Answer: (Answered in English, as required for IT topics.)
     - A use case diagram shows **no sequence and no decision logic**. The valid/invalid split above is a readability aid; strictly, the two outcomes belong in the written use case description or in an **activity diagram**.
     - Name each use case with a **verb phrase** stating a goal.
 
-# Software Architecture & Design Patterns (MVC) (13)
+# Software Architecture & Design Patterns (MVC) (14)
 
 ## 1. Why is it essential to maintain proper MVC structure in web applications? *[Islami Bank PLC Quality Assurance (QA) Engineer 14.03.2025 CMPCT 1333 (ET: BUET)]*
 
@@ -6539,7 +7412,530 @@ Answer: (Answered in English, as required for IT topics.)
 
    *Follow one request through: the user clicks → the **Controller** receives it → the Controller asks the **Model** for data → the Model queries the database and returns objects → the Controller hands them to the **View** → the View renders HTML → the user sees the page. The View never talks to the database, and the Model never produces HTML. (Diagram: GeeksforGeeks, "MVC Design Pattern".)*
 
-# Software Requirements Engineering (10)
+## 14. A bank is migrating from a monolithic application to a microservices architecture and plans to deploy an API Gateway. Explain the role of an API Gateway and how it interacts with backend services in such an environment. *[Combined Bank Assistant Database Administrator 08.05.2026]*
+
+Answer: An API Gateway is a server that stands between the clients (mobile app, web, ATM) and the backend microservices. It is the single entry point: every client request comes to the gateway first, and the gateway sends it to the correct service. In simple words, it works like the reception desk of a bank.
+
+Architecture
+```
+  Mobile app     Internet banking     Partner / ATM
+       \                |                /
+        v               v               v
+ +-----------------------------------------------+
+ |                 API GATEWAY                   |
+ |  HTTPS, login check, rate limit, routing, log |
+ +-----------------------------------------------+
+     |            |             |            |
+     v            v             v            v
+ +---------+ +----------+ +-----------+ +----------+
+ | Account | | Transfer | | Loan      | | Old      |
+ | service | | service  | | service   | | monolith |
+ +---------+ +----------+ +-----------+ +----------+
+     |            |             |            |
+    DB           DB            DB           DB
+```
+
+Role of the API Gateway
+
+| Role | What it does |
+|---|---|
+| Routing | Sends `/accounts` to the Account service and `/transfers` to the Transfer service |
+| Authentication | Checks the user's token before the request goes inside |
+| Rate limiting | Blocks a client that sends too many requests |
+| Aggregation | Calls several services and joins the results into one reply |
+| SSL/TLS termination | Handles the HTTPS connection in one place |
+| Protocol translation | Takes HTTP/JSON from the client and can use another protocol, such as gRPC, inside |
+| Logging and monitoring | Records all requests in one place |
+| Hiding the services | Clients do not know the internal addresses, so fewer services are open to attack |
+
+How it interacts with the backend services
+
+Example: the customer opens the home page of the app.
+- The app sends one request, `GET /home`, with a token to the gateway.
+- The gateway checks the token and the rate limit. If the token is wrong, it returns `401`. If there are too many requests, it returns `429`.
+- The gateway finds the addresses of the needed services from its routing table or from service discovery.
+- It calls the Account service for the balance and the Card service for the card list.
+- It joins the two results and sends one reply to the app.
+- If a service is slow or down, the gateway stops waiting after a time limit and returns a clear error or a partial result.
+
+How it helps the migration from the monolith
+- At first, the gateway sends all requests to the old monolith.
+- The bank moves one module at a time, for example Loan, to a new microservice. Then only the `/loans` route is changed to the new service.
+- The clients do not change, because the gateway address stays the same. When all modules are moved, the monolith is switched off. This step-by-step method is called the Strangler Fig pattern.
+
+Points to note
+- The gateway can become a single point of failure. So run at least two copies behind a load balancer.
+- It adds a small delay, because every request makes one more stop.
+- Keep business rules inside the services. The Transfer service must still check that the user owns the account.
+
+# Software Project Management & Organization (12)
+
+## Project Management & Team Leadership (7)
+
+### 1. সংগঠনিক নির্দেশকগুলো কী? *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
+
+Answer: (Answered in English, as required for IT topics.) "সাংগঠনিক নির্দেশক" is read here as **organisational directives** — the standing rules, standards and policies that an organisation's management lays down, which **every project inside that organisation must follow**. They are given to the project; the project does not choose them.
+
+   Why they exist
+   - They keep every project consistent, so that staff can move between projects, code can be reviewed by anyone, and audits always find the same things in the same places.
+
+   The usual directives
+
+| Area | Typical directive |
+|---|---|
+| **Process / methodology** | which SDLC model to use (Waterfall, Scrum, hybrid) and which phase gates must be passed |
+| **Documentation standards** | which documents are mandatory (SRS, design document, test plan) and in which template |
+| **Coding standards** | naming conventions, indentation, comment rules, the approved languages and frameworks |
+| **Quality standards** | code-review rules, minimum test coverage, defect-severity definitions, ISO/CMMI level to maintain |
+| **Security policy** | access control, password rules, encryption, how data is classified and handled |
+| **Configuration management** | which version control system, branching strategy, release numbering |
+| **Procurement** | approved vendors, licence policy, which open-source licences are allowed |
+| **Reporting and governance** | who reports to whom, how often status is reported, who may approve a change |
+| **HR and resourcing** | working hours, roles and designations, training requirements |
+| **Legal and regulatory** | data-protection law, industry regulation, record-retention rules |
+
+   How they affect a project
+   - They **constrain planning**: the methodology, the documents and the review gates are already decided.
+   - They **constrain design and coding**: approved technologies, security rules and coding standards are not negotiable.
+   - They are an **input to the project plan**, listed alongside the requirements — and a project that quietly ignores them usually fails its first audit.
+
+   Points to note
+   - Directives are organisation-wide and long-lived; **project plans** are project-specific and change often. Do not confuse the two.
+   - In the PMBOK vocabulary these are **Organisational Process Assets** and **Enterprise Environmental Factors** — the same idea under a different name.
+
+### 2. Which you build about real life software project? What problems you faced during that time and how to solve this? *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 299 (ET: BIBM)], [Dutch Bangla Bank MTO Card Operation 16.02.2024 (ET: BUET)]*
+
+Answer: This is an open, experience-based question. The examiner is not checking the project — they are checking whether you can **name a real problem, say what you did about it, and say what the result was**. Keep to one project, three problems, and a clear fix for each.
+
+   A model answer
+
+   The project
+   - A small **inventory and sales management system** for a retail shop: product catalogue, stock in/out, invoice printing and a daily sales report. Built by a team of three over about four months, using PHP/Laravel with MySQL.
+
+   Problem 1 — the requirements kept changing
+   - *What happened:* the owner kept asking for new fields and new reports after the design had been frozen. Each change forced rework of screens that were already finished.
+   - *What was done:* we stopped working in one long Waterfall pass and moved to **two-week iterations**. At the end of each iteration the owner saw working software and gave feedback, so a change was absorbed in the next iteration instead of breaking a finished design. We also kept a **written change log** so every request was visible, with its cost.
+   - *Result:* rework dropped sharply and the owner stopped feeling the need to "get everything in now".
+
+   Problem 2 — the requirements were vague in the first place
+   - *What happened:* "manage stock" meant very different things to the owner and to us. We discovered this only when the module was demonstrated.
+   - *What was done:* before building any module we held a **short requirement-review meeting**, wrote the rules down in plain Bangla, and had the owner confirm them. For screens we drew a **paper prototype** first — reacting to a picture is far easier for a non-technical customer than describing a process.
+   - *Result:* misunderstandings were caught in minutes instead of weeks.
+
+   Problem 3 — the parts did not fit together near the deadline
+   - *What happened:* three developers worked on separate modules and integrated them only at the end. Function signatures and data formats did not match, and the last week was spent firefighting.
+   - *What was done:* we set up **version control with a shared branch and daily merges**, plus an automated build that ran the tests on every push (**continuous integration**). Integration then happened every day in small pieces instead of once in a big one.
+   - *Result:* integration stopped being an event and became routine.
+
+   What I would do differently next time
+   - Write the **acceptance criteria** for each feature before coding it.
+   - Add **automated tests** from the first week, not the last.
+   - Agree a **change-control rule** with the customer at the start: every new request is welcome, but it is scheduled and costed, not inserted silently.
+
+   Points to note
+   - Answer the three parts in order: the project, the problems, the solutions. Do not spend the whole answer describing the project.
+   - Give **concrete, technical** fixes — iterations, prototypes, version control, CI — not vague ones like "we communicated better".
+
+### 3. Project management related question (what are the approaches) *[Combined Bank Senior Officer (IT) 13.10.2023 CMPCT 520 (ET: MIST)]*
+
+Answer: "Approach" here means the way a software project is planned, scheduled and controlled. The main approaches are below.
+
+   1. Predictive (plan-driven) approaches
+   - **Waterfall** — plan the whole project at the start and execute fixed sequential phases. Scope, cost and schedule are agreed up front and change is controlled tightly. Suits stable, well-understood requirements and projects where documentation or regulation demands it.
+   - **V-model** — Waterfall with each development phase paired to a test level (requirements ↔ acceptance test, design ↔ integration test, code ↔ unit test). Suits safety-critical work.
+   - **Incremental** — build and deliver the system in slices, each slice complete and usable.
+
+   2. Iterative / adaptive (agile) approaches
+   - **Scrum** — fixed-length sprints of 1–4 weeks, a prioritised product backlog, three roles (Product Owner, Scrum Master, Development Team), and a review and retrospective at the end of each sprint.
+   - **Kanban** — no sprints; a visual board with **work-in-progress limits**, pulling one item at a time. Suits support and maintenance work, where requests arrive unpredictably.
+   - **Extreme Programming (XP)** — very short iterations with engineering practices built in: test-first development, pair programming, continuous integration, refactoring.
+   - Suits changing requirements and projects where the customer is available and early delivery matters.
+
+   3. Hybrid
+   - A Waterfall-style **overall plan and phase gates** for contracts and budget, with **agile execution inside** each phase. This is what most large organisations actually do.
+
+   4. Schedule-and-risk techniques used inside any of the above
+   - **WBS (Work Breakdown Structure)** — split the work into small, estimable tasks.
+   - **CPM (Critical Path Method)** — map task dependencies, find the longest chain; any delay on it delays the whole project.
+   - **PERT** — like CPM but uses optimistic, most likely and pessimistic estimates to handle uncertainty.
+   - **Gantt chart** — tasks against a calendar, showing overlap and progress.
+   - **Earned Value Management** — compares planned value, earned value and actual cost to show whether the project is behind or over budget.
+
+   Choosing between them
+
+| Situation | Best approach |
+|---|---|
+| Requirements clear and stable, regulated industry | Waterfall / V-model |
+| Requirements likely to change, customer available | Scrum or XP |
+| Continuous stream of unplanned requests (support) | Kanban |
+| Large programme needing both a contract and flexibility | Hybrid |
+| Very large and high-risk, needs repeated risk review | Spiral |
+
+   Points to note
+   - The honest one-line answer: **plan-driven when you know what you are building; adaptive when you do not.**
+   - CPM, PERT and Gantt are **techniques**, not methodologies — they are used inside whichever approach is chosen.
+
+### 4. (খ) User story ও Product backlog কী? *[Software Assistant Programmer 13.10.2022 CMPCT 707 (ET: N/A)]*
+
+Answer: (Answered in English, as required for IT topics.) Both come from Scrum. One is a single item of work; the other is the ordered list those items live in.
+
+   User story
+   - A **user story** is a short, plain-language description of one feature, written **from the end user's point of view** rather than the system's.
+   - The standard form:
+   ```
+   As a   <type of user>
+   I want <some goal>
+   So that <some reason / benefit>
+   ```
+   - Example: *"As a customer, I want to reset my password, so that I can regain access to my account."*
+   - It deliberately stays short. The story is a **promise to have a conversation**, not a specification — the detail is agreed with the team when the story is picked up.
+   - Each story carries **acceptance criteria** — the conditions that must be true for it to count as done. For the example above: an email with a reset link is sent; the link expires after 30 minutes; the old password stops working.
+   - A good story is judged by **INVEST**: Independent, Negotiable, Valuable, Estimable, Small, Testable.
+
+   Product backlog
+   - The **product backlog** is the **single, ordered list of everything that might ever be built** for the product — user stories, features, bug fixes, technical work.
+   - It is owned by one person, the **Product Owner**, who decides the order.
+   - It is **ordered by value**: the most valuable and best-understood items sit at the top, ready to be pulled into the next sprint; vague, far-off items sit at the bottom and may never be built.
+   - It is **living**. Items are added, removed, split and re-ordered continuously, in a meeting called **backlog refinement (grooming)**.
+   - Items near the top are small and estimated; items near the bottom may be a single line.
+
+   How the two fit together
+   ```
+   PRODUCT BACKLOG (everything, ordered by value)
+        |  sprint planning pulls the top items
+        v
+   SPRINT BACKLOG (what this sprint has committed to)
+        |  the sprint runs 1-4 weeks
+        v
+   INCREMENT (working software)
+        |  whatever is not finished goes back to the product backlog
+        +---------------------------------------------------------+
+   ```
+
+   Points to note
+   - Keep the two backlogs apart: the **product backlog** holds everything that might be built; the **sprint backlog** holds only what this sprint committed to.
+   - A user story is **not** a task. "Reset password" is a story; "create the email template" and "write the token table" are tasks under it.
+
+### 5. Assume you are a project manager and your job is to develop an application which is similar to what you have developed is past only larger and complex. The customer has documented the requirements clearly. What team structure would you choose in this case and why? *[Pubali Bank Limited; Assistant Engineer (SD) 2022 CMPCT 759 (ET: N/A)]*
+
+Answer: A **Chief Programmer Team** — a centralised, hierarchical structure — is the right choice here.
+
+   What that structure looks like
+   ```
+                    CHIEF PROGRAMMER
+             (senior; makes all key design decisions,
+              writes the critical parts himself)
+                           |
+          +----------------+----------------+
+          |                |                |
+    BACKUP PROGRAMMER   LIBRARIAN      PROGRAMMERS / SPECIALISTS
+    (second-in-command,  (documents,   (code the modules assigned
+     can take over)       version       to them; report upward)
+                          control,
+                          test data)
+   ```
+   - Communication is **vertical**: members talk to the chief, not freely to each other. For n members the number of channels stays about n, instead of n(n−1)/2 in a fully connected team.
+
+   Why it fits **this** project
+   - **The requirements are clearly documented.** There is nothing to explore, so the team does not need the wide debate that a democratic structure is good at. What it needs is fast, consistent decisions.
+   - **It is similar to past work.** The organisation already knows the right design. One experienced lead can reuse that design directly instead of the team rediscovering it.
+   - **It is larger and more complex.** Size is the real risk here, and size is a **coordination** problem. In a democratic team of n people the communication channels grow as n(n−1)/2 and the team drowns in meetings; a hierarchy keeps the channels linear.
+   - **One architect keeps the design coherent.** Across many modules, a single decision-maker prevents the inconsistent interfaces that appear when each sub-team invents its own conventions.
+   - **Progress is easy to track and report**, which matters on a large project with a fixed scope and a deadline.
+
+   Why not the alternative
+   - A **democratic / egoless team** (everyone equal, decisions by consensus) is better when the problem is **new, unclear or research-like**, because it explores alternatives and raises morale. None of that is needed here, and on a large team it slows decisions badly.
+   - A **mixed control team** (small democratic groups, each with a leader reporting upward) is a reasonable compromise if the project is very large — it keeps the hierarchy between groups and the discussion inside them.
+
+   | | Chief programmer (hierarchical) | Democratic (egoless) |
+   |---|---|---|
+   | Best when | requirements clear, work familiar, team large | requirements unclear, problem novel, team small |
+   | Decisions | fast, by one person | slower, by consensus |
+   | Design consistency | high | can drift |
+   | Communication cost | low (linear) | high (quadratic) |
+   | Morale and learning | lower for juniors | higher |
+   | Key risk | the chief is a single point of failure | slow decisions, no clear owner |
+
+   Points to note
+   - Name the **backup programmer** explicitly — the one real weakness of this structure is that it depends on one person, and the backup role exists precisely to cover that.
+   - The reasoning the examiner wants: *clear requirements + familiar problem + large size → coordination matters more than exploration → centralised team.*
+
+### 6. Qualification of a good team leader. *[NESCO Manager (Software) 2018 CMPCT 1208-1209 (ET: N/A)]*
+
+Answer: A team leader in software is judged on three things together — technical credibility, people skills, and delivery.
+
+   1. Technical qualifications
+   - **Solid technical knowledge** of the domain and the technology, deep enough to review designs and code and to be respected by the team.
+   - **Good judgement in design decisions** — able to choose between options and explain *why*, not just *what*.
+   - **Hands-on credibility** — can still do the work when needed; a leader who cannot read the code cannot lead the people who write it.
+
+   2. People and communication qualifications
+   - **Clear communication** — explains goals, priorities and decisions so there is no ambiguity, and listens as much as speaks.
+   - **Able to give feedback constructively**, correcting the work without attacking the person.
+   - **Conflict resolution** — handles disagreements early, before they become factions.
+   - **Motivation and empathy** — knows what each member wants to learn, and keeps morale up during difficult phases.
+   - **Delegation and trust** — assigns real responsibility instead of doing everything personally, and mentors juniors so the team grows.
+   - **Fairness** — credit is shared, blame is not shifted downward.
+
+   3. Management and delivery qualifications
+   - **Planning and estimation** — can break work down, estimate it honestly and build a realistic schedule.
+   - **Prioritisation under pressure** — decides what gets cut when time runs short.
+   - **Risk awareness** — spots problems early and escalates them instead of hoping.
+   - **Accountability** — owns the team's outcome. A good leader shields the team from outside noise and takes responsibility for failures publicly.
+   - **Decisiveness** — makes a call with incomplete information rather than letting the team stall.
+   - **Customer and stakeholder handling** — translates between business language and technical language in both directions.
+
+   4. Personal qualities
+   - Integrity and honesty about status — never reports a project as green when it is red.
+   - Adaptability when requirements or technology change.
+   - Continuous learning, and willingness to admit being wrong.
+
+   Points to note
+   - The single most important quality on a software team is **honest status reporting**. Almost every late project was reported as "on track" until very near the end.
+   - Technical skill alone is not leadership. A brilliant programmer who cannot delegate or communicate usually makes a poor team leader.
+
+### 7. Write down pros and cons over qualification candidate. *[NESCO Manager (Software) 2018 CMPCT 1210-1211 (ET: N/A)]*
+
+Answer: Read as: **the advantages and disadvantages of selecting candidates on the basis of formal qualifications** (degrees and certificates).
+
+   Pros of hiring on formal qualifications
+   - **Fast, cheap screening.** When 2,000 applications arrive for 10 posts, a degree requirement is an objective filter that can be applied immediately.
+   - **A baseline of theory is assured.** A CSE graduate has met data structures, algorithms, databases, operating systems and networking. Self-taught candidates often have practical gaps exactly there.
+   - **Objective and defensible.** For government and bank recruitment the criterion must be documented and challengeable in an audit; "degree and CGPA" is defensible, "he seemed smart" is not.
+   - **Evidence of persistence.** Finishing a four-year degree shows the candidate can work steadily at something difficult for a long time.
+   - **Easier to compare candidates** from different backgrounds on a common scale.
+   - **Required by some roles** — professional engineering, regulated and accredited work, and many foreign-funded projects require a recognised degree.
+
+   Cons of hiring on formal qualifications
+   - **A degree does not measure skill.** It says nothing about whether the person can actually write, debug and maintain working code.
+   - **Capable self-taught candidates are filtered out** before anyone sees their work, which in software is a real and common loss.
+   - **Curricula lag behind practice.** Cloud, DevOps, modern frameworks and security practice are often learned outside the classroom.
+   - **It encourages credential-chasing** rather than problem-solving ability, and rewards exam technique.
+   - **CGPA correlates weakly with job performance** in software, far more weakly than a work sample does.
+   - **It narrows diversity** of background and experience, which narrows the team's thinking.
+   - **It is easy to game** — certificates can be bought, and some are worth very little.
+
+   The balanced position
+
+| Stage | What it should test |
+|---|---|
+| Screening | formal qualification — fast, objective, defensible |
+| Technical test | a **work sample**: write or debug real code |
+| Technical interview | reasoning: design a small system, explain trade-offs |
+| Portfolio / projects | what the candidate has actually built |
+| Final interview | communication, teamwork, attitude |
+
+   - Use the qualification as a **filter**, never as the decision. The decision should rest on demonstrated ability.
+
+   Points to note
+   - Keep the structure: pros, cons, then a balanced recommendation. An answer that only attacks degrees, or only defends them, loses marks.
+   - For public-sector recruitment in Bangladesh the qualification requirement is usually **fixed by the recruitment rules**, so the practical advice is to add a work-sample test *after* the qualification filter, not to replace it.
+
+## Version Control & Software Maintenance (5)
+
+### 1. What is Software Maintenance? Discuss its four major types: Corrective, Adaptive, Perfective, and Preventive Maintenance with appropriate examples. *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
+
+   Answer: `Software Maintenance` is the process of updating, fixing, and improving software after it has been delivered to users. Its goal is to keep the system bug-free, compatible with new environments, and useful as business needs change.
+
+   ![Diagram showing the four types of software maintenance: Corrective, Adaptive, Perfective, and Preventive](images/software-maintenance-gfg.webp)
+
+   *The four categories of software maintenance. (Diagram: GeeksforGeeks, "Software Maintenance".)*
+
+   Four Major Types of Software Maintenance
+   - **1. Corrective Maintenance:** Fixing bugs, errors, or crashes discovered after the software goes live.
+     - *Example:* Fixing a bug in a banking app that miscalculates interest or crashes when submitting a fund transfer.
+   - **2. Adaptive Maintenance:** Updating software so it keeps working when the external environment changes (new OS, hardware, database, or government rules).
+     - *Example:* Updating a mobile banking app to support a new Android/iOS version or new Bangladesh Bank tax rules.
+   - **3. Perfective Maintenance:** Adding new features or improving speed, usability, and UI based on user feedback.
+     - *Example:* Adding QR-code payment support or speeding up slow account-statement queries.
+   - **4. Preventive Maintenance:** Cleaning up code and fixing hidden weaknesses *before* they cause future failures.
+     - *Example:* Refactoring messy legacy code, updating outdated libraries, and improving documentation so future changes are safer.
+
+### 2. a) What is conflict in git? How to resolve it? *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CMPCT 1032 (ET: BUET)]*
+
+Answer:
+
+   What a conflict is
+   - A **merge conflict** happens when Git **cannot decide by itself** how to combine two sets of changes. Git merges automatically whenever the two branches touched *different* parts of a file; it stops and asks you only when they touched **the same lines of the same file in different ways**.
+   - It also happens when one branch **deletes or renames** a file that the other branch edited.
+   - A conflict is normal and is not an error — it is Git refusing to guess.
+
+   What it looks like
+   ```
+   <<<<<<< HEAD
+   price = total * 1.15;          <- your version (the branch you are on)
+   =======
+   price = total * 1.10;          <- their version (the branch being merged in)
+   >>>>>>> feature-tax
+   ```
+   - `<<<<<<< HEAD` opens your side, `=======` separates, `>>>>>>> branch` closes their side.
+
+   How to resolve it — the steps
+
+   ```
+   1. git status                 - lists every file marked "both modified"
+   2. open each conflicted file  - find every <<<<<<< block
+   3. decide what the code should be:
+         keep yours, keep theirs, or write a combination of the two
+   4. DELETE the three marker lines  <<<<<<<   =======   >>>>>>>
+   5. git add <file>             - marks that file as resolved
+   6. repeat 2-5 for every conflicted file
+   7. git commit                 - completes the merge (a merge commit)
+   8. git push
+   ```
+
+   Useful commands
+
+| Command | What it does |
+|---|---|
+| `git status` | shows which files are still conflicted |
+| `git diff` | shows the conflicting hunks |
+| `git merge --abort` | cancels the whole merge and returns to the state before it |
+| `git checkout --ours <file>` | takes your side of that file wholesale |
+| `git checkout --theirs <file>` | takes their side wholesale |
+| `git mergetool` | opens a three-way visual merge tool |
+| `git log --merge` | shows the commits that caused the conflict |
+
+   How to reduce conflicts
+   - **Pull often.** The longer a branch lives apart, the worse the conflict will be.
+   - **Keep branches short-lived and focused** on one change.
+   - **Commit your own work before merging** — uncommitted changes block the merge; `git stash` sets them aside if needed.
+   - **Agree on formatting** (indentation, line endings) so that reformatting does not create false conflicts.
+   - **Split large files**: two people editing one 5,000-line file will always collide.
+
+   Points to note
+   - Always **build and run the tests** after resolving. A conflict resolved so that it compiles can still be logically wrong.
+   - Never commit a file that still contains `<<<<<<<` — it is the single most common accident, and it breaks the build immediately.
+   - If the merge becomes a mess, `git merge --abort` is completely safe: it puts everything back the way it was.
+
+### 3. b) Write down the difference between Patch and Upgrade. *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CMPCT 1032 (ET: BUET)]*
+
+Answer:
+
+   Definitions
+   - A **patch** is a small, targeted change released to **fix something that is wrong** — a bug, a crash, or a security hole — in a version that is already installed. The product's behaviour and features stay the same.
+   - An **upgrade** is a move to a **newer version** of the product that brings **new features and changes**, usually a major version step.
+
+   | Point | Patch | Upgrade |
+   |---|---|---|
+   | Purpose | fixes a specific defect or security hole | adds new features, new capability, a new generation |
+   | Size | small — often a few files | large — often the whole product |
+   | Version number | changes the last digit: 2.4.1 → 2.4.2 | changes the major digit: 2.4 → 3.0 |
+   | Frequency | often, and urgently when it is a security fix | occasionally, on a planned release cycle |
+   | Behaviour change | none intended | expected; menus, APIs and formats may change |
+   | Downtime | short | longer; may need a migration window |
+   | Risk | low, because the change is small and targeted | higher — old features may be removed or behave differently |
+   | Cost | usually free within the support period | often paid, or needs a new licence |
+   | Testing needed | regression test the affected area | full regression test, plus data and integration testing |
+   | Reversible? | easy to roll back | harder — data may already be migrated |
+   | Example | a Windows security update; `2.4.1 → 2.4.2` | Windows 10 → Windows 11; `2.x → 3.0` |
+
+   Where each one sits in software maintenance
+   - A patch is normally **corrective maintenance** (fixing faults) or **preventive maintenance** (closing a hole before it is exploited).
+   - An upgrade is normally **perfective maintenance** (new and improved features) or **adaptive maintenance** (keeping up with a new OS, browser or law).
+
+   Points to note
+   - A **hotfix** is a patch released immediately, outside the normal schedule, usually for a production-stopping or security problem.
+   - A **service pack** sits between the two: a bundle of many patches, sometimes with small feature additions, but not a new version.
+   - Practical rule: **apply security patches at once; plan upgrades.** A patch is low risk and high urgency; an upgrade is the opposite.
+
+### 4. What is Version Control (e.g., Git)? Explain the specific difference between "Committing" code and "Pushing" code. *[Combined Bank Assistant Programmer 17.01.2026]*
+
+Answer: Version control is a system that records every change made to files over time, so we can see the history and go back to an old version. Git is the most used version control system. Committing saves a snapshot of the changes in the local repository on your own computer. Pushing sends those saved commits to a remote repository (such as GitHub or GitLab), so the team can get them.
+
+Why we use version control
+- We can go back to a working version after a mistake.
+- We can see who changed what, when and why.
+- Many developers can work on the same project in separate branches and then merge the work.
+- Git is distributed: every developer has a full copy of the project history. So each copy also works as a backup.
+
+Where commit and push happen
+```
+      YOUR COMPUTER                                      SERVER
+ +--------------------------------------------+      +---------------+
+ | Working   git add  Staging  git commit     |      |               |
+ | folder  ---------> area  --------> Local   | git  |    Remote     |
+ | (edit)                             repo    | push |  repository   |
+ |                                   ---------+----->| (GitHub etc.) |
+ +--------------------------------------------+      +---------------+
+```
+
+Difference between committing and pushing
+
+| Point | Commit | Push |
+|---|---|---|
+| Meaning | Save a snapshot of the staged changes | Upload the commits to the remote repository |
+| Where it goes | Local repository on your computer | Remote repository on a server |
+| Internet needed | No | Yes, when the remote is on another machine |
+| Who can see it | Only you | Everyone who has access to the remote |
+| Command | `git commit -m "message"` | `git push origin main` |
+| What it needs first | Files added with `git add` | At least one new commit |
+| How often | After every small finished change | When the work is ready to share |
+| Fixing a mistake | Easy, because nobody has it yet | Harder, because others may already have it |
+
+Example
+```bash
+git add login.java                  # choose the changed file
+git commit -m "Fix login error"     # saved in the local repository
+git push origin main                # now the team can see it
+```
+
+Simple example: committing is like saving a page in your own notebook. Pushing is like giving a copy of that page to the whole class.
+
+Points to note
+- One push can send many commits at once.
+- If someone else has pushed first, Git rejects your push. Run `git pull` first, solve any conflict, and then push again.
+- If your computer breaks before you push, the commits that you did not push are lost.
+
+### 5. 4. (b) What is software configuration management? Distinguish between computer program and computer software. (6 marks) *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
+
+Answer: Software configuration management (SCM) is the process of identifying, controlling and recording every change made to a software product during its life. A computer program is only a set of instructions, but computer software is the programs together with documentation, data and operating procedures.
+
+(a) Software configuration management
+
+Why it is needed
+- Many people change the same code, documents and test files.
+- Without control, a new change can destroy an old one, and nobody knows which version is correct.
+
+Items under control (configuration items): source code, design documents, SRS, test cases, database scripts, user manuals.
+
+Main activities
+```
+Identification -> Version control -> Change control -> Audit -> Status report
+```
+
+| Activity | What is done |
+|---|---|
+| Identification | Give a name and number to each item, and fix a baseline (an approved version) |
+| Version control | Keep all versions of each item, for example with Git |
+| Change control | A change request is studied, then approved or rejected by the Change Control Board (CCB) |
+| Configuration audit | Check that only the approved change was made, and made correctly |
+| Status reporting | Record who changed what, when and why |
+
+Example: a bank wants a new field in its account form. A change request is written, the CCB approves it, a developer changes version 2.0 in Git, the tester checks it, and version 2.1 is released with a change note.
+
+(b) Computer program vs computer software
+
+| Point | Computer program | Computer software |
+|---|---|---|
+| Meaning | A set of instructions for one task | Programs + documentation + data + operating procedures |
+| Relation | It is a part of software | It contains one or more programs |
+| Size | Usually small | Usually large |
+| Made by | Often one person | A team, following a process |
+| Users | Often the writer himself | Many customers |
+| Documentation | Little or none | SRS, design document, user manual |
+| Interface and testing | Simple, few tests | Good user interface, full testing |
+| Example | A C program that adds two numbers | MS Word, a core banking system |
+
+```
+Software = Program + Documentation + Operating procedures
+```
+
+Points to note
+- Every software has a program, but a program alone is not a software product.
+- SCM is not the same as maintenance. Maintenance changes the software after delivery. SCM controls changes from the first day of the project to the last.
+
+# Software Requirements Engineering (11)
 
 ## 1. What is the difference between functional and non-functional requirements? What is requirement validation? *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
 
@@ -6986,376 +8382,47 @@ Answer: (Answered in English, as required for IT topics.) "Feasibility analysis"
    - The output is a **feasibility report**, and its most important line is the **recommendation**, not the analysis.
    - A common mistake is studying only technical feasibility. A system that *can* be built is useless if nobody will use it or if it costs more than it saves.
 
-# Software Project Management & Organization (10)
+## 11. Assume a banking application wants to add a fingerprint system for their app.Write one functional requirement and one security requirement. *[Combined Bank Assistant Programmer 22.05.2026]*
 
-## Project Management & Team Leadership (7)
+Answer: The question asks for one requirement of each type. A functional requirement says what the system must do. A security requirement says how the system must protect the user and the data.
 
-### 1. সংগঠনিক নির্দেশকগুলো কী? *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
+Functional requirement
+- FR-1: The app shall let a registered customer log in with a fingerprint, after the customer has turned on fingerprint login once by entering the password and an OTP.
 
-Answer: (Answered in English, as required for IT topics.) "সাংগঠনিক নির্দেশক" is read here as **organisational directives** — the standing rules, standards and policies that an organisation's management lays down, which **every project inside that organisation must follow**. They are given to the project; the project does not choose them.
+Security requirement
+- SR-1: The app shall never store the fingerprint or send it to the bank server. The match shall be done only inside the phone's secure hardware (TEE on Android, Secure Enclave on iPhone). After 5 failed attempts, the app shall block fingerprint login and ask for the PIN or password.
 
-   Why they exist
-   - They keep every project consistent, so that staff can move between projects, code can be reviewed by anyone, and audits always find the same things in the same places.
+How the two are different
 
-   The usual directives
+| Point | Functional requirement (FR-1) | Security requirement (SR-1) |
+|---|---|---|
+| Question it answers | What should the app do? | How will the app stay safe? |
+| Type | Feature of the system | Usually written as a non-functional requirement (a quality or limit) |
+| How to test | Use a registered finger: login succeeds. Use another finger: login fails. | Check the network traffic and the app storage: no fingerprint data is found. Try 5 wrong fingers: the app asks for the PIN. |
+| If it is missing | The customer cannot use fingerprint login | The feature works, but an attacker may misuse it |
 
-| Area | Typical directive |
-|---|---|
-| **Process / methodology** | which SDLC model to use (Waterfall, Scrum, hybrid) and which phase gates must be passed |
-| **Documentation standards** | which documents are mandatory (SRS, design document, test plan) and in which template |
-| **Coding standards** | naming conventions, indentation, comment rules, the approved languages and frameworks |
-| **Quality standards** | code-review rules, minimum test coverage, defect-severity definitions, ISO/CMMI level to maintain |
-| **Security policy** | access control, password rules, encryption, how data is classified and handled |
-| **Configuration management** | which version control system, branching strategy, release numbering |
-| **Procurement** | approved vendors, licence policy, which open-source licences are allowed |
-| **Reporting and governance** | who reports to whom, how often status is reported, who may approve a change |
-| **HR and resourcing** | working hours, roles and designations, training requirements |
-| **Legal and regulatory** | data-protection law, industry regulation, record-retention rules |
-
-   How they affect a project
-   - They **constrain planning**: the methodology, the documents and the review gates are already decided.
-   - They **constrain design and coding**: approved technologies, security rules and coding standards are not negotiable.
-   - They are an **input to the project plan**, listed alongside the requirements — and a project that quietly ignores them usually fails its first audit.
-
-   Points to note
-   - Directives are organisation-wide and long-lived; **project plans** are project-specific and change often. Do not confuse the two.
-   - In the PMBOK vocabulary these are **Organisational Process Assets** and **Enterprise Environmental Factors** — the same idea under a different name.
-
-### 2. Which you build about real life software project? What problems you faced during that time and how to solve this? *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 299 (ET: BIBM)]*
-
-Answer: This is an open, experience-based question. The examiner is not checking the project — they are checking whether you can **name a real problem, say what you did about it, and say what the result was**. Keep to one project, three problems, and a clear fix for each.
-
-   A model answer
-
-   The project
-   - A small **inventory and sales management system** for a retail shop: product catalogue, stock in/out, invoice printing and a daily sales report. Built by a team of three over about four months, using PHP/Laravel with MySQL.
-
-   Problem 1 — the requirements kept changing
-   - *What happened:* the owner kept asking for new fields and new reports after the design had been frozen. Each change forced rework of screens that were already finished.
-   - *What was done:* we stopped working in one long Waterfall pass and moved to **two-week iterations**. At the end of each iteration the owner saw working software and gave feedback, so a change was absorbed in the next iteration instead of breaking a finished design. We also kept a **written change log** so every request was visible, with its cost.
-   - *Result:* rework dropped sharply and the owner stopped feeling the need to "get everything in now".
-
-   Problem 2 — the requirements were vague in the first place
-   - *What happened:* "manage stock" meant very different things to the owner and to us. We discovered this only when the module was demonstrated.
-   - *What was done:* before building any module we held a **short requirement-review meeting**, wrote the rules down in plain Bangla, and had the owner confirm them. For screens we drew a **paper prototype** first — reacting to a picture is far easier for a non-technical customer than describing a process.
-   - *Result:* misunderstandings were caught in minutes instead of weeks.
-
-   Problem 3 — the parts did not fit together near the deadline
-   - *What happened:* three developers worked on separate modules and integrated them only at the end. Function signatures and data formats did not match, and the last week was spent firefighting.
-   - *What was done:* we set up **version control with a shared branch and daily merges**, plus an automated build that ran the tests on every push (**continuous integration**). Integration then happened every day in small pieces instead of once in a big one.
-   - *Result:* integration stopped being an event and became routine.
-
-   What I would do differently next time
-   - Write the **acceptance criteria** for each feature before coding it.
-   - Add **automated tests** from the first week, not the last.
-   - Agree a **change-control rule** with the customer at the start: every new request is welcome, but it is scheduled and costed, not inserted silently.
-
-   Points to note
-   - Answer the three parts in order: the project, the problems, the solutions. Do not spend the whole answer describing the project.
-   - Give **concrete, technical** fixes — iterations, prototypes, version control, CI — not vague ones like "we communicated better".
-
-### 3. Project management related question (what are the approaches) *[Combined Bank Senior Officer (IT) 13.10.2023 CMPCT 520 (ET: MIST)]*
-
-Answer: "Approach" here means the way a software project is planned, scheduled and controlled. The main approaches are below.
-
-   1. Predictive (plan-driven) approaches
-   - **Waterfall** — plan the whole project at the start and execute fixed sequential phases. Scope, cost and schedule are agreed up front and change is controlled tightly. Suits stable, well-understood requirements and projects where documentation or regulation demands it.
-   - **V-model** — Waterfall with each development phase paired to a test level (requirements ↔ acceptance test, design ↔ integration test, code ↔ unit test). Suits safety-critical work.
-   - **Incremental** — build and deliver the system in slices, each slice complete and usable.
-
-   2. Iterative / adaptive (agile) approaches
-   - **Scrum** — fixed-length sprints of 1–4 weeks, a prioritised product backlog, three roles (Product Owner, Scrum Master, Development Team), and a review and retrospective at the end of each sprint.
-   - **Kanban** — no sprints; a visual board with **work-in-progress limits**, pulling one item at a time. Suits support and maintenance work, where requests arrive unpredictably.
-   - **Extreme Programming (XP)** — very short iterations with engineering practices built in: test-first development, pair programming, continuous integration, refactoring.
-   - Suits changing requirements and projects where the customer is available and early delivery matters.
-
-   3. Hybrid
-   - A Waterfall-style **overall plan and phase gates** for contracts and budget, with **agile execution inside** each phase. This is what most large organisations actually do.
-
-   4. Schedule-and-risk techniques used inside any of the above
-   - **WBS (Work Breakdown Structure)** — split the work into small, estimable tasks.
-   - **CPM (Critical Path Method)** — map task dependencies, find the longest chain; any delay on it delays the whole project.
-   - **PERT** — like CPM but uses optimistic, most likely and pessimistic estimates to handle uncertainty.
-   - **Gantt chart** — tasks against a calendar, showing overlap and progress.
-   - **Earned Value Management** — compares planned value, earned value and actual cost to show whether the project is behind or over budget.
-
-   Choosing between them
-
-| Situation | Best approach |
-|---|---|
-| Requirements clear and stable, regulated industry | Waterfall / V-model |
-| Requirements likely to change, customer available | Scrum or XP |
-| Continuous stream of unplanned requests (support) | Kanban |
-| Large programme needing both a contract and flexibility | Hybrid |
-| Very large and high-risk, needs repeated risk review | Spiral |
-
-   Points to note
-   - The honest one-line answer: **plan-driven when you know what you are building; adaptive when you do not.**
-   - CPM, PERT and Gantt are **techniques**, not methodologies — they are used inside whichever approach is chosen.
-
-### 4. (খ) User story ও Product backlog কী? *[Software Assistant Programmer 13.10.2022 CMPCT 707 (ET: N/A)]*
-
-Answer: (Answered in English, as required for IT topics.) Both come from Scrum. One is a single item of work; the other is the ordered list those items live in.
-
-   User story
-   - A **user story** is a short, plain-language description of one feature, written **from the end user's point of view** rather than the system's.
-   - The standard form:
-   ```
-   As a   <type of user>
-   I want <some goal>
-   So that <some reason / benefit>
-   ```
-   - Example: *"As a customer, I want to reset my password, so that I can regain access to my account."*
-   - It deliberately stays short. The story is a **promise to have a conversation**, not a specification — the detail is agreed with the team when the story is picked up.
-   - Each story carries **acceptance criteria** — the conditions that must be true for it to count as done. For the example above: an email with a reset link is sent; the link expires after 30 minutes; the old password stops working.
-   - A good story is judged by **INVEST**: Independent, Negotiable, Valuable, Estimable, Small, Testable.
-
-   Product backlog
-   - The **product backlog** is the **single, ordered list of everything that might ever be built** for the product — user stories, features, bug fixes, technical work.
-   - It is owned by one person, the **Product Owner**, who decides the order.
-   - It is **ordered by value**: the most valuable and best-understood items sit at the top, ready to be pulled into the next sprint; vague, far-off items sit at the bottom and may never be built.
-   - It is **living**. Items are added, removed, split and re-ordered continuously, in a meeting called **backlog refinement (grooming)**.
-   - Items near the top are small and estimated; items near the bottom may be a single line.
-
-   How the two fit together
-   ```
-   PRODUCT BACKLOG (everything, ordered by value)
-        |  sprint planning pulls the top items
+How the login works with both requirements
+```
+Customer touches the sensor
+        |
         v
-   SPRINT BACKLOG (what this sprint has committed to)
-        |  the sprint runs 1-4 weeks
-        v
-   INCREMENT (working software)
-        |  whatever is not finished goes back to the product backlog
-        +---------------------------------------------------------+
-   ```
+Phone secure hardware compares the fingerprint
+        |
+   +----+-------------------+
+   | match                  | no match
+   v                        v
+A secret key in the phone   Try again; after 5 failures
+is unlocked and signs       ask for the PIN or password
+the login request
+   |
+   v
+Bank server checks the signature and opens the account
+```
 
-   Points to note
-   - Keep the two backlogs apart: the **product backlog** holds everything that might be built; the **sprint backlog** holds only what this sprint committed to.
-   - A user story is **not** a task. "Reset password" is a story; "create the email template" and "write the token table" are tasks under it.
-
-### 5. Assume you are a project manager and your job is to develop an application which is similar to what you have developed is past only larger and complex. The customer has documented the requirements clearly. What team structure would you choose in this case and why? *[Pubali Bank Limited; Assistant Engineer (SD) 2022 CMPCT 759 (ET: N/A)]*
-
-Answer: A **Chief Programmer Team** — a centralised, hierarchical structure — is the right choice here.
-
-   What that structure looks like
-   ```
-                    CHIEF PROGRAMMER
-             (senior; makes all key design decisions,
-              writes the critical parts himself)
-                           |
-          +----------------+----------------+
-          |                |                |
-    BACKUP PROGRAMMER   LIBRARIAN      PROGRAMMERS / SPECIALISTS
-    (second-in-command,  (documents,   (code the modules assigned
-     can take over)       version       to them; report upward)
-                          control,
-                          test data)
-   ```
-   - Communication is **vertical**: members talk to the chief, not freely to each other. For n members the number of channels stays about n, instead of n(n−1)/2 in a fully connected team.
-
-   Why it fits **this** project
-   - **The requirements are clearly documented.** There is nothing to explore, so the team does not need the wide debate that a democratic structure is good at. What it needs is fast, consistent decisions.
-   - **It is similar to past work.** The organisation already knows the right design. One experienced lead can reuse that design directly instead of the team rediscovering it.
-   - **It is larger and more complex.** Size is the real risk here, and size is a **coordination** problem. In a democratic team of n people the communication channels grow as n(n−1)/2 and the team drowns in meetings; a hierarchy keeps the channels linear.
-   - **One architect keeps the design coherent.** Across many modules, a single decision-maker prevents the inconsistent interfaces that appear when each sub-team invents its own conventions.
-   - **Progress is easy to track and report**, which matters on a large project with a fixed scope and a deadline.
-
-   Why not the alternative
-   - A **democratic / egoless team** (everyone equal, decisions by consensus) is better when the problem is **new, unclear or research-like**, because it explores alternatives and raises morale. None of that is needed here, and on a large team it slows decisions badly.
-   - A **mixed control team** (small democratic groups, each with a leader reporting upward) is a reasonable compromise if the project is very large — it keeps the hierarchy between groups and the discussion inside them.
-
-   | | Chief programmer (hierarchical) | Democratic (egoless) |
-   |---|---|---|
-   | Best when | requirements clear, work familiar, team large | requirements unclear, problem novel, team small |
-   | Decisions | fast, by one person | slower, by consensus |
-   | Design consistency | high | can drift |
-   | Communication cost | low (linear) | high (quadratic) |
-   | Morale and learning | lower for juniors | higher |
-   | Key risk | the chief is a single point of failure | slow decisions, no clear owner |
-
-   Points to note
-   - Name the **backup programmer** explicitly — the one real weakness of this structure is that it depends on one person, and the backup role exists precisely to cover that.
-   - The reasoning the examiner wants: *clear requirements + familiar problem + large size → coordination matters more than exploration → centralised team.*
-
-### 6. Qualification of a good team leader. *[NESCO Manager (Software) 2018 CMPCT 1208-1209 (ET: N/A)]*
-
-Answer: A team leader in software is judged on three things together — technical credibility, people skills, and delivery.
-
-   1. Technical qualifications
-   - **Solid technical knowledge** of the domain and the technology, deep enough to review designs and code and to be respected by the team.
-   - **Good judgement in design decisions** — able to choose between options and explain *why*, not just *what*.
-   - **Hands-on credibility** — can still do the work when needed; a leader who cannot read the code cannot lead the people who write it.
-
-   2. People and communication qualifications
-   - **Clear communication** — explains goals, priorities and decisions so there is no ambiguity, and listens as much as speaks.
-   - **Able to give feedback constructively**, correcting the work without attacking the person.
-   - **Conflict resolution** — handles disagreements early, before they become factions.
-   - **Motivation and empathy** — knows what each member wants to learn, and keeps morale up during difficult phases.
-   - **Delegation and trust** — assigns real responsibility instead of doing everything personally, and mentors juniors so the team grows.
-   - **Fairness** — credit is shared, blame is not shifted downward.
-
-   3. Management and delivery qualifications
-   - **Planning and estimation** — can break work down, estimate it honestly and build a realistic schedule.
-   - **Prioritisation under pressure** — decides what gets cut when time runs short.
-   - **Risk awareness** — spots problems early and escalates them instead of hoping.
-   - **Accountability** — owns the team's outcome. A good leader shields the team from outside noise and takes responsibility for failures publicly.
-   - **Decisiveness** — makes a call with incomplete information rather than letting the team stall.
-   - **Customer and stakeholder handling** — translates between business language and technical language in both directions.
-
-   4. Personal qualities
-   - Integrity and honesty about status — never reports a project as green when it is red.
-   - Adaptability when requirements or technology change.
-   - Continuous learning, and willingness to admit being wrong.
-
-   Points to note
-   - The single most important quality on a software team is **honest status reporting**. Almost every late project was reported as "on track" until very near the end.
-   - Technical skill alone is not leadership. A brilliant programmer who cannot delegate or communicate usually makes a poor team leader.
-
-### 7. Write down pros and cons over qualification candidate. *[NESCO Manager (Software) 2018 CMPCT 1210-1211 (ET: N/A)]*
-
-Answer: Read as: **the advantages and disadvantages of selecting candidates on the basis of formal qualifications** (degrees and certificates).
-
-   Pros of hiring on formal qualifications
-   - **Fast, cheap screening.** When 2,000 applications arrive for 10 posts, a degree requirement is an objective filter that can be applied immediately.
-   - **A baseline of theory is assured.** A CSE graduate has met data structures, algorithms, databases, operating systems and networking. Self-taught candidates often have practical gaps exactly there.
-   - **Objective and defensible.** For government and bank recruitment the criterion must be documented and challengeable in an audit; "degree and CGPA" is defensible, "he seemed smart" is not.
-   - **Evidence of persistence.** Finishing a four-year degree shows the candidate can work steadily at something difficult for a long time.
-   - **Easier to compare candidates** from different backgrounds on a common scale.
-   - **Required by some roles** — professional engineering, regulated and accredited work, and many foreign-funded projects require a recognised degree.
-
-   Cons of hiring on formal qualifications
-   - **A degree does not measure skill.** It says nothing about whether the person can actually write, debug and maintain working code.
-   - **Capable self-taught candidates are filtered out** before anyone sees their work, which in software is a real and common loss.
-   - **Curricula lag behind practice.** Cloud, DevOps, modern frameworks and security practice are often learned outside the classroom.
-   - **It encourages credential-chasing** rather than problem-solving ability, and rewards exam technique.
-   - **CGPA correlates weakly with job performance** in software, far more weakly than a work sample does.
-   - **It narrows diversity** of background and experience, which narrows the team's thinking.
-   - **It is easy to game** — certificates can be bought, and some are worth very little.
-
-   The balanced position
-
-| Stage | What it should test |
-|---|---|
-| Screening | formal qualification — fast, objective, defensible |
-| Technical test | a **work sample**: write or debug real code |
-| Technical interview | reasoning: design a small system, explain trade-offs |
-| Portfolio / projects | what the candidate has actually built |
-| Final interview | communication, teamwork, attitude |
-
-   - Use the qualification as a **filter**, never as the decision. The decision should rest on demonstrated ability.
-
-   Points to note
-   - Keep the structure: pros, cons, then a balanced recommendation. An answer that only attacks degrees, or only defends them, loses marks.
-   - For public-sector recruitment in Bangladesh the qualification requirement is usually **fixed by the recruitment rules**, so the practical advice is to add a work-sample test *after* the qualification filter, not to replace it.
-
-## Version Control & Software Maintenance (3)
-
-### 1. What is Software Maintenance? Discuss its four major types: Corrective, Adaptive, Perfective, and Preventive Maintenance with appropriate examples. *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
-
-   Answer: `Software Maintenance` is the process of updating, fixing, and improving software after it has been delivered to users. Its goal is to keep the system bug-free, compatible with new environments, and useful as business needs change.
-
-   ![Diagram showing the four types of software maintenance: Corrective, Adaptive, Perfective, and Preventive](images/software-maintenance-gfg.webp)
-
-   *The four categories of software maintenance. (Diagram: GeeksforGeeks, "Software Maintenance".)*
-
-   Four Major Types of Software Maintenance
-   - **1. Corrective Maintenance:** Fixing bugs, errors, or crashes discovered after the software goes live.
-     - *Example:* Fixing a bug in a banking app that miscalculates interest or crashes when submitting a fund transfer.
-   - **2. Adaptive Maintenance:** Updating software so it keeps working when the external environment changes (new OS, hardware, database, or government rules).
-     - *Example:* Updating a mobile banking app to support a new Android/iOS version or new Bangladesh Bank tax rules.
-   - **3. Perfective Maintenance:** Adding new features or improving speed, usability, and UI based on user feedback.
-     - *Example:* Adding QR-code payment support or speeding up slow account-statement queries.
-   - **4. Preventive Maintenance:** Cleaning up code and fixing hidden weaknesses *before* they cause future failures.
-     - *Example:* Refactoring messy legacy code, updating outdated libraries, and improving documentation so future changes are safer.
-
-### 2. a) What is conflict in git? How to resolve it? *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CMPCT 1032 (ET: BUET)]*
-
-Answer:
-
-   What a conflict is
-   - A **merge conflict** happens when Git **cannot decide by itself** how to combine two sets of changes. Git merges automatically whenever the two branches touched *different* parts of a file; it stops and asks you only when they touched **the same lines of the same file in different ways**.
-   - It also happens when one branch **deletes or renames** a file that the other branch edited.
-   - A conflict is normal and is not an error — it is Git refusing to guess.
-
-   What it looks like
-   ```
-   <<<<<<< HEAD
-   price = total * 1.15;          <- your version (the branch you are on)
-   =======
-   price = total * 1.10;          <- their version (the branch being merged in)
-   >>>>>>> feature-tax
-   ```
-   - `<<<<<<< HEAD` opens your side, `=======` separates, `>>>>>>> branch` closes their side.
-
-   How to resolve it — the steps
-
-   ```
-   1. git status                 - lists every file marked "both modified"
-   2. open each conflicted file  - find every <<<<<<< block
-   3. decide what the code should be:
-         keep yours, keep theirs, or write a combination of the two
-   4. DELETE the three marker lines  <<<<<<<   =======   >>>>>>>
-   5. git add <file>             - marks that file as resolved
-   6. repeat 2-5 for every conflicted file
-   7. git commit                 - completes the merge (a merge commit)
-   8. git push
-   ```
-
-   Useful commands
-
-| Command | What it does |
-|---|---|
-| `git status` | shows which files are still conflicted |
-| `git diff` | shows the conflicting hunks |
-| `git merge --abort` | cancels the whole merge and returns to the state before it |
-| `git checkout --ours <file>` | takes your side of that file wholesale |
-| `git checkout --theirs <file>` | takes their side wholesale |
-| `git mergetool` | opens a three-way visual merge tool |
-| `git log --merge` | shows the commits that caused the conflict |
-
-   How to reduce conflicts
-   - **Pull often.** The longer a branch lives apart, the worse the conflict will be.
-   - **Keep branches short-lived and focused** on one change.
-   - **Commit your own work before merging** — uncommitted changes block the merge; `git stash` sets them aside if needed.
-   - **Agree on formatting** (indentation, line endings) so that reformatting does not create false conflicts.
-   - **Split large files**: two people editing one 5,000-line file will always collide.
-
-   Points to note
-   - Always **build and run the tests** after resolving. A conflict resolved so that it compiles can still be logically wrong.
-   - Never commit a file that still contains `<<<<<<<` — it is the single most common accident, and it breaks the build immediately.
-   - If the merge becomes a mess, `git merge --abort` is completely safe: it puts everything back the way it was.
-
-### 3. b) Write down the difference between Patch and Upgrade. *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CMPCT 1032 (ET: BUET)]*
-
-Answer:
-
-   Definitions
-   - A **patch** is a small, targeted change released to **fix something that is wrong** — a bug, a crash, or a security hole — in a version that is already installed. The product's behaviour and features stay the same.
-   - An **upgrade** is a move to a **newer version** of the product that brings **new features and changes**, usually a major version step.
-
-   | Point | Patch | Upgrade |
-   |---|---|---|
-   | Purpose | fixes a specific defect or security hole | adds new features, new capability, a new generation |
-   | Size | small — often a few files | large — often the whole product |
-   | Version number | changes the last digit: 2.4.1 → 2.4.2 | changes the major digit: 2.4 → 3.0 |
-   | Frequency | often, and urgently when it is a security fix | occasionally, on a planned release cycle |
-   | Behaviour change | none intended | expected; menus, APIs and formats may change |
-   | Downtime | short | longer; may need a migration window |
-   | Risk | low, because the change is small and targeted | higher — old features may be removed or behave differently |
-   | Cost | usually free within the support period | often paid, or needs a new licence |
-   | Testing needed | regression test the affected area | full regression test, plus data and integration testing |
-   | Reversible? | easy to roll back | harder — data may already be migrated |
-   | Example | a Windows security update; `2.4.1 → 2.4.2` | Windows 10 → Windows 11; `2.x → 3.0` |
-
-   Where each one sits in software maintenance
-   - A patch is normally **corrective maintenance** (fixing faults) or **preventive maintenance** (closing a hole before it is exploited).
-   - An upgrade is normally **perfective maintenance** (new and improved features) or **adaptive maintenance** (keeping up with a new OS, browser or law).
-
-   Points to note
-   - A **hotfix** is a patch released immediately, outside the normal schedule, usually for a production-stopping or security problem.
-   - A **service pack** sits between the two: a bundle of many patches, sometimes with small feature additions, but not a new version.
-   - Practical rule: **apply security patches at once; plan upgrades.** A patch is low risk and high urgency; an upgrade is the opposite.
+Points to note
+- A password can be changed after a leak, but a fingerprint cannot. So the bank must not collect the fingerprint itself.
+- A good requirement can be tested. "The app should be secure" is weak. "After 5 failed attempts, ask for the PIN" is clear.
+- The number 5 is an example. The bank fixes the limit in its own policy.
 
 # Software Design Principles (Coupling & Cohesion) (5)
 
@@ -7600,6 +8667,202 @@ Answer: The mistakes below are the ones that appear again and again in real inte
 
    ***Cohesion** measures how strongly the pieces **inside** one module belong together. High cohesion is good: the module does one job and does it completely. Worst to best: coincidental, logical, temporal, procedural, communicational, sequential, functional cohesion. The design rule is one line — **high cohesion, low coupling**. (Diagram: GeeksforGeeks, "Coupling and Cohesion".)*
 
+# IT Governance, Audit & Risk Management (5)
+
+## 1. Difference between: Policy, Guideline, Procedure; why auditor must focus on control as a system? Explain four types of risks auditor faces, Explain each of theme. *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CMPCT 310 (ET: BIBM)]*
+
+Answer:
+   | Term | Meaning |
+   |---|---|
+   | Policy | A high-level statement of intent, e.g. "All passwords must be changed every 90 days" |
+   | Guideline | A recommended, non-mandatory way to follow a policy |
+   | Procedure | Step-by-step instructions to carry out a policy, e.g. exact steps to reset a password |
+
+   Why an auditor must focus on control as a `system`: individual controls can each look fine on their own but still fail to prevent a fraud or error if they do not work together consistently — the auditor must check that controls interact correctly across the whole process, not just that each one exists.
+
+   Four types of audit risk:
+   - Inherent Risk: the risk that exists in a process before any controls are applied (e.g. cash handling is naturally high-risk).
+   - Control Risk: the risk that an existing control fails to prevent or detect an error.
+   - Detection Risk: the risk that the auditor's own testing fails to catch a material misstatement.
+   - Business Risk: the overall risk to the organization's objectives, from external factors like market or regulatory change.
+
+## 2. A bank has association with two different service providers as their payment gateways. The bank hires Mr. X to audit the payment gateway based on risk and threat detection. Which possible scenarios Mr. X will face? *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 CMPCT 443 (ET: BIBM)]*
+
+Answer: Mr. X is auditing **two different payment gateways used by one bank**. The fact that there are *two* providers is the heart of the question: every risk below comes either from one provider alone or from the **seam between them**.
+
+   1. Inconsistent security standards between the two providers
+   - One may enforce TLS 1.3, strong tokenisation and full **PCI-DSS** compliance while the other still allows an older protocol or weaker encryption.
+   - The bank's real security is that of the **weaker** gateway — an attacker simply routes through the weak link. Mr. X must compare the two against the same checklist, not audit them separately.
+
+   2. Compliance gaps
+   - One provider may hold a current PCI-DSS certificate and the other an expired one, or may not meet **Bangladesh Bank's** ICT security guideline.
+   - Cross-border data residency is a second trap: a provider processing or storing card data abroad may breach local regulation.
+
+   3. Failover and availability
+   - If one gateway goes down, does traffic switch to the other **automatically**, and is the switch tested? An untested failover is the same as no failover.
+   - A half-completed switch during an outage can produce **duplicate charges** or lost transactions.
+
+   4. Reconciliation mismatches
+   - Two gateways mean two settlement files, two formats, two cut-off times and possibly two currencies.
+   - Mr. X will meet transactions that are **successful at the gateway but missing in the core banking system**, refunds recorded once in one place and twice in another, and end-of-day totals that do not agree.
+
+   5. Unclear SLA and responsibility
+   - When a payment fails **between** the two systems, which provider owns the incident? Who refunds the customer, and within how many days?
+   - Overlapping or vague SLAs are a classic audit finding, and so is the absence of any agreed incident-response time.
+
+   6. Access control and key management
+   - Two sets of API keys, merchant IDs and certificates, often held by different teams, with no single owner.
+   - Typical findings: keys never rotated, production keys sitting in source code or in a shared spreadsheet, and former employees still holding access.
+
+   7. Logging, monitoring and audit trail
+   - Two different log formats and two retention periods make it hard to reconstruct one customer's journey end to end.
+   - Without a correlated audit trail, fraud detection and dispute handling both break down.
+
+   8. Vendor and concentration risk
+   - **Lock-in**: a proprietary integration that cannot be moved quickly if the provider fails or raises its price.
+   - **Fourth-party risk**: each provider may itself depend on sub-processors the bank has never assessed.
+   - Financial instability of a provider is a direct risk to the bank's service.
+
+   9. Transaction integrity and fraud
+   - **Double posting** when a response is retried; **orphan transactions** debited at the gateway but never credited to the merchant.
+   - Different fraud-scoring rules at the two gateways let an attacker test cards on the weaker one.
+
+   What Mr. X should produce
+   - One **common control checklist** applied identically to both providers, a **risk register** with each finding rated by likelihood and impact, the **gap analysis** against PCI-DSS and Bangladesh Bank guidelines, and a prioritised remediation plan with owners and dates.
+
+   Points to note
+   - The single most valuable audit point here is this: **using two providers improves availability but doubles the attack surface**, and the bank's security level is set by the weaker of the two.
+   - Reconciliation between two gateways is the finding that appears most often in practice, and it is also the one that costs real money.
+
+## 3. (ক) Software risk কত প্রকার ও কী কী? Risk management process চিত্রের মাধ্যমে বুঝিয়ে লিখুন। *[Software Assistant Programmer 13.10.2022 CMPCT 709 (ET: N/A)]*
+
+Answer: (Answered in English, as required for IT topics.)
+
+   What a software risk is
+   - A **risk** is a **possible** future problem — not a problem that has already happened. It has two defining features: **uncertainty** (it may or may not occur) and **loss** (if it occurs, something is damaged).
+
+   Types of software risk — **three** main kinds
+
+| # | Type | Threatens | Typical examples |
+|---|---|---|---|
+| 1 | **Project risk** | the **project plan** — budget, schedule, resources | schedule slippage, cost overrun, a key developer resigning, the customer not being available, unrealistic deadlines |
+| 2 | **Technical risk** | the **quality and correctness** of the product | ambiguous or changing specification, unproven technology, difficult integration, poor design, testing difficulties, technology becoming obsolete |
+| 3 | **Business risk** | the **viability** of the product | building a product nobody wants, losing management support, losing the budget, a competitor releasing first, the product not fitting the company's strategy |
+
+   - Schedule slippage is treated as the most serious project risk in software, because software is **intangible** — there is nothing physical to look at, so a project can be far behind before anyone notices.
+   - Technical risks usually come from the team's **limited knowledge** of the problem or the technology.
+
+   Risk management process
+
+   ![The risk management process as a closed loop: identify the risks, analyse them, prioritise them, plan the mitigation, and monitor, feeding back to identification](images/risk-management-process-gfg.webp)
+
+   *It is a loop, not a list. New risks appear as the project moves on, and old risks change their probability, so the whole cycle is repeated at every milestone. (Diagram: GeeksforGeeks, "Risk Management in Software Engineering".)*
+
+| Step | What is done | Output |
+|---|---|---|
+| **1. Risk identification** | systematically list what could go wrong, using checklists, brainstorming and past project data | a **risk register** |
+| **2. Risk analysis** | estimate each risk's **probability** and its **impact** | each risk scored |
+| **3. Risk prioritisation** | rank by **risk exposure = probability × impact (cost)**, so attention goes where it matters | an ordered list |
+| **4. Risk mitigation planning** | decide what to do: **avoid**, **reduce**, **transfer** (insure or outsource) or **accept**; write a contingency plan for the top risks | a mitigation plan |
+| **5. Risk monitoring** | track whether each risk is growing or shrinking, check whether the mitigation is working, and watch for **new** risks | updated register, fed back to step 1 |
+
+   - Example of risk exposure: a risk with a 40% chance of costing 500,000 Tk has an exposure of 0.4 × 500,000 = **200,000 Tk**. That number is what lets two very different risks be compared and ranked.
+   - This whole cycle is often called the **RMMM plan** — Risk Mitigation, Monitoring and Management.
+
+   Points to note
+   - It is a **loop, not a checklist.** The register is reviewed at every milestone, because risks change and new ones appear.
+   - "Risk" is not the same as "problem". Once it has happened it is no longer a risk — it is an issue, and it is handled by the contingency plan, not by the risk process.
+
+## 4. Draw risk analysis digram. *[NESCO Manager (Software) 2018 CMPCT 1210 (ET: N/A)]*
+
+Answer: **Risk analysis** is the second step of risk management: every identified risk is given a **probability** and an **impact**, and the two together decide its priority.
+
+   ![The risk management process as a closed loop: identify the risk, estimate its probability and impact, prioritise, plan the mitigation, then monitor and review and start again](images/risk-management-process-gfg.webp)
+
+   *Risk analysis is the middle part of this loop: each identified risk is given a probability and an impact, and the two multiplied together give the **risk exposure** used to rank them. (Diagram: GeeksforGeeks, "Risk Management in Software Engineering".)*
+
+   The steps shown in the diagram
+
+| Step | What happens |
+|---|---|
+| **1. Identify the risk** | list everything that could go wrong — from checklists, brainstorming and past projects |
+| **2. Estimate probability and impact** | how likely is it (0 to 1, or low/medium/high) and how much would it cost if it happened |
+| **3. Prioritise** | rank by **risk exposure = probability × impact** |
+| **4. Plan the mitigation** | decide: avoid, reduce, transfer or accept; write a contingency plan for the top risks |
+| **5. Monitor and review** | has the probability changed? is the mitigation working? have new risks appeared? |
+| → | the loop returns to step 1 at every milestone |
+
+   The risk-exposure calculation
+   ```
+   Risk exposure (RE) = probability of the risk x cost if it happens
+
+   Risk A : 40% chance of costing 500,000 Tk  ->  RE = 0.4 x 500,000 = 200,000 Tk
+   Risk B : 90% chance of costing 100,000 Tk  ->  RE =  0.9 x 100,000 =  90,000 Tk
+
+   Risk A is ranked ABOVE Risk B, even though B is far more likely.
+   ```
+
+   The risk matrix — the other common way to draw this
+
+```
+   IMPACT
+     High  |  Medium  |  High    |  Critical |
+   Medium  |  Low     |  Medium  |  High     |
+      Low  |  Low     |  Low     |  Medium   |
+           +----------+----------+-----------+
+              Low        Medium      High
+                      PROBABILITY
+```
+   - Risks in the **Critical** and **High** cells get a written mitigation plan and a named owner; the rest are simply monitored.
+
+   The four responses to a risk
+
+| Response | Meaning | Example |
+|---|---|---|
+| **Avoid** | change the plan so the risk cannot occur | drop the unproven technology |
+| **Reduce (mitigate)** | lower its probability or its impact | train the team; build a prototype first |
+| **Transfer** | move it to someone else | insurance, or a fixed-price contract with a supplier |
+| **Accept** | live with it, but prepare a contingency | keep a reserve budget and a fallback plan |
+
+   Points to note
+   - The output of risk analysis is a **prioritised risk register**, not just a list. Priority comes from **probability × impact**, and that product is the single most asked formula in this topic.
+   - A low-probability, catastrophic risk (total data loss) can outrank a high-probability, trivial one — which is exactly why the two factors are multiplied rather than judged separately.
+
+## 5. A bank's internal audit reveals that several employees share a single "Superuser" password to update customer accounts. Furthermore, the bank's policy requires daily backups, but the audit shows backups are only being done weekly. Identify the Policy violation regarding account access. the backup schedule. *[Combined Bank Assistant Engineer (IT) / AME 24.01.2026]*
+
+Answer: (a) Account access: sharing one "Superuser" password violates the access control (user account / password) policy, mainly the rules of unique user ID and individual accountability, least privilege and password confidentiality. (b) Backup schedule: taking backups weekly instead of daily violates the bank's backup and data retention policy (and the business continuity / disaster recovery plan), because up to 7 days of data can be lost instead of at most 1 day.
+
+(a) Policy violation regarding account access
+
+| Rule that is broken | Why the shared Superuser password breaks it |
+|---|---|
+| Unique user ID | Every user must log in with his own ID. Here many people use one ID. |
+| Individual accountability (non-repudiation) | Audit logs show only "Superuser", so we cannot find who changed a customer account. |
+| Least privilege | Normal staff get full superuser rights, which they do not need for daily work. |
+| Password confidentiality | A password known by many people is no longer secret; it cannot be changed easily when someone leaves. |
+| Segregation of duties | One all-powerful account lets the same person create, change and approve records. |
+
+Risk: fraud or wrong changes to customer balances cannot be traced to a person.
+
+Correction
+- Give each employee a personal account with only the rights his role needs (role-based access control).
+- Keep the superuser account locked in a password vault for emergency use only ("break glass"), with approval and logging.
+- Use multi-factor authentication and review user access and logs regularly.
+
+(b) Policy violation regarding the backup schedule
+
+- The policy says daily backup; practice is weekly. This is non-compliance with the backup policy.
+- The `RPO` (Recovery Point Objective, the maximum data the bank accepts to lose) is one day. With weekly backups, a crash on day 6 can lose about six days of transactions.
+- It also weakens the disaster recovery and business continuity plan and can break the central bank's IT security guidelines.
+
+Correction
+- Run backups daily as the policy says (for example a daily incremental and a weekly full backup).
+- Automate the backup job, monitor it, keep one copy off-site, and test restores regularly.
+
+Points to note
+- Write both findings separately: one is an access control failure, the other is a backup (availability) failure.
+- An audit finding should name the policy, the gap, the risk and the corrective action.
+
 # Software Cost Estimation & Build vs Buy Decisions (4)
 
 ## 1. If you are CEO of a software company. You need to develop an ERP software from following three options (i) Buy (ii) Build (iii) Open Source Modification *[NWPGCL Assistant Manager (ICT) 12.01.2024 CMPCT 292 (ET: BUET)]*
@@ -7813,168 +9076,7 @@ Answer: An important idea first: **price is not the same as cost.** Cost is what
 
    *Pricing is driven by **size** (lines of code or function points), **project type** (COCOMO's organic, semi-detached or embedded), **team experience and productivity**, **schedule pressure** (a compressed deadline costs more, not less), **required reliability and security**, **tools and platform**, plus the market factors — competition, the customer's budget, the value of winning the contract, and the risk of change. (Diagram: GeeksforGeeks, "COCOMO Model".)*
 
-# IT Governance, Audit & Risk Management (4)
-
-## 1. Difference between: Policy, Guideline, Procedure; why auditor must focus on control as a system? Explain four types of risks auditor faces, Explain each of theme. *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CMPCT 310 (ET: BIBM)]*
-
-Answer:
-   | Term | Meaning |
-   |---|---|
-   | Policy | A high-level statement of intent, e.g. "All passwords must be changed every 90 days" |
-   | Guideline | A recommended, non-mandatory way to follow a policy |
-   | Procedure | Step-by-step instructions to carry out a policy, e.g. exact steps to reset a password |
-
-   Why an auditor must focus on control as a `system`: individual controls can each look fine on their own but still fail to prevent a fraud or error if they do not work together consistently — the auditor must check that controls interact correctly across the whole process, not just that each one exists.
-
-   Four types of audit risk:
-   - Inherent Risk: the risk that exists in a process before any controls are applied (e.g. cash handling is naturally high-risk).
-   - Control Risk: the risk that an existing control fails to prevent or detect an error.
-   - Detection Risk: the risk that the auditor's own testing fails to catch a material misstatement.
-   - Business Risk: the overall risk to the organization's objectives, from external factors like market or regulatory change.
-
-## 2. A bank has association with two different service providers as their payment gateways. The bank hires Mr. X to audit the payment gateway based on risk and threat detection. Which possible scenarios Mr. X will face? *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 CMPCT 443 (ET: BIBM)]*
-
-Answer: Mr. X is auditing **two different payment gateways used by one bank**. The fact that there are *two* providers is the heart of the question: every risk below comes either from one provider alone or from the **seam between them**.
-
-   1. Inconsistent security standards between the two providers
-   - One may enforce TLS 1.3, strong tokenisation and full **PCI-DSS** compliance while the other still allows an older protocol or weaker encryption.
-   - The bank's real security is that of the **weaker** gateway — an attacker simply routes through the weak link. Mr. X must compare the two against the same checklist, not audit them separately.
-
-   2. Compliance gaps
-   - One provider may hold a current PCI-DSS certificate and the other an expired one, or may not meet **Bangladesh Bank's** ICT security guideline.
-   - Cross-border data residency is a second trap: a provider processing or storing card data abroad may breach local regulation.
-
-   3. Failover and availability
-   - If one gateway goes down, does traffic switch to the other **automatically**, and is the switch tested? An untested failover is the same as no failover.
-   - A half-completed switch during an outage can produce **duplicate charges** or lost transactions.
-
-   4. Reconciliation mismatches
-   - Two gateways mean two settlement files, two formats, two cut-off times and possibly two currencies.
-   - Mr. X will meet transactions that are **successful at the gateway but missing in the core banking system**, refunds recorded once in one place and twice in another, and end-of-day totals that do not agree.
-
-   5. Unclear SLA and responsibility
-   - When a payment fails **between** the two systems, which provider owns the incident? Who refunds the customer, and within how many days?
-   - Overlapping or vague SLAs are a classic audit finding, and so is the absence of any agreed incident-response time.
-
-   6. Access control and key management
-   - Two sets of API keys, merchant IDs and certificates, often held by different teams, with no single owner.
-   - Typical findings: keys never rotated, production keys sitting in source code or in a shared spreadsheet, and former employees still holding access.
-
-   7. Logging, monitoring and audit trail
-   - Two different log formats and two retention periods make it hard to reconstruct one customer's journey end to end.
-   - Without a correlated audit trail, fraud detection and dispute handling both break down.
-
-   8. Vendor and concentration risk
-   - **Lock-in**: a proprietary integration that cannot be moved quickly if the provider fails or raises its price.
-   - **Fourth-party risk**: each provider may itself depend on sub-processors the bank has never assessed.
-   - Financial instability of a provider is a direct risk to the bank's service.
-
-   9. Transaction integrity and fraud
-   - **Double posting** when a response is retried; **orphan transactions** debited at the gateway but never credited to the merchant.
-   - Different fraud-scoring rules at the two gateways let an attacker test cards on the weaker one.
-
-   What Mr. X should produce
-   - One **common control checklist** applied identically to both providers, a **risk register** with each finding rated by likelihood and impact, the **gap analysis** against PCI-DSS and Bangladesh Bank guidelines, and a prioritised remediation plan with owners and dates.
-
-   Points to note
-   - The single most valuable audit point here is this: **using two providers improves availability but doubles the attack surface**, and the bank's security level is set by the weaker of the two.
-   - Reconciliation between two gateways is the finding that appears most often in practice, and it is also the one that costs real money.
-
-## 3. (ক) Software risk কত প্রকার ও কী কী? Risk management process চিত্রের মাধ্যমে বুঝিয়ে লিখুন। *[Software Assistant Programmer 13.10.2022 CMPCT 709 (ET: N/A)]*
-
-Answer: (Answered in English, as required for IT topics.)
-
-   What a software risk is
-   - A **risk** is a **possible** future problem — not a problem that has already happened. It has two defining features: **uncertainty** (it may or may not occur) and **loss** (if it occurs, something is damaged).
-
-   Types of software risk — **three** main kinds
-
-| # | Type | Threatens | Typical examples |
-|---|---|---|---|
-| 1 | **Project risk** | the **project plan** — budget, schedule, resources | schedule slippage, cost overrun, a key developer resigning, the customer not being available, unrealistic deadlines |
-| 2 | **Technical risk** | the **quality and correctness** of the product | ambiguous or changing specification, unproven technology, difficult integration, poor design, testing difficulties, technology becoming obsolete |
-| 3 | **Business risk** | the **viability** of the product | building a product nobody wants, losing management support, losing the budget, a competitor releasing first, the product not fitting the company's strategy |
-
-   - Schedule slippage is treated as the most serious project risk in software, because software is **intangible** — there is nothing physical to look at, so a project can be far behind before anyone notices.
-   - Technical risks usually come from the team's **limited knowledge** of the problem or the technology.
-
-   Risk management process
-
-   ![The risk management process as a closed loop: identify the risks, analyse them, prioritise them, plan the mitigation, and monitor, feeding back to identification](images/risk-management-process-gfg.webp)
-
-   *It is a loop, not a list. New risks appear as the project moves on, and old risks change their probability, so the whole cycle is repeated at every milestone. (Diagram: GeeksforGeeks, "Risk Management in Software Engineering".)*
-
-| Step | What is done | Output |
-|---|---|---|
-| **1. Risk identification** | systematically list what could go wrong, using checklists, brainstorming and past project data | a **risk register** |
-| **2. Risk analysis** | estimate each risk's **probability** and its **impact** | each risk scored |
-| **3. Risk prioritisation** | rank by **risk exposure = probability × impact (cost)**, so attention goes where it matters | an ordered list |
-| **4. Risk mitigation planning** | decide what to do: **avoid**, **reduce**, **transfer** (insure or outsource) or **accept**; write a contingency plan for the top risks | a mitigation plan |
-| **5. Risk monitoring** | track whether each risk is growing or shrinking, check whether the mitigation is working, and watch for **new** risks | updated register, fed back to step 1 |
-
-   - Example of risk exposure: a risk with a 40% chance of costing 500,000 Tk has an exposure of 0.4 × 500,000 = **200,000 Tk**. That number is what lets two very different risks be compared and ranked.
-   - This whole cycle is often called the **RMMM plan** — Risk Mitigation, Monitoring and Management.
-
-   Points to note
-   - It is a **loop, not a checklist.** The register is reviewed at every milestone, because risks change and new ones appear.
-   - "Risk" is not the same as "problem". Once it has happened it is no longer a risk — it is an issue, and it is handled by the contingency plan, not by the risk process.
-
-## 4. Draw risk analysis digram. *[NESCO Manager (Software) 2018 CMPCT 1210 (ET: N/A)]*
-
-Answer: **Risk analysis** is the second step of risk management: every identified risk is given a **probability** and an **impact**, and the two together decide its priority.
-
-   ![The risk management process as a closed loop: identify the risk, estimate its probability and impact, prioritise, plan the mitigation, then monitor and review and start again](images/risk-management-process-gfg.webp)
-
-   *Risk analysis is the middle part of this loop: each identified risk is given a probability and an impact, and the two multiplied together give the **risk exposure** used to rank them. (Diagram: GeeksforGeeks, "Risk Management in Software Engineering".)*
-
-   The steps shown in the diagram
-
-| Step | What happens |
-|---|---|
-| **1. Identify the risk** | list everything that could go wrong — from checklists, brainstorming and past projects |
-| **2. Estimate probability and impact** | how likely is it (0 to 1, or low/medium/high) and how much would it cost if it happened |
-| **3. Prioritise** | rank by **risk exposure = probability × impact** |
-| **4. Plan the mitigation** | decide: avoid, reduce, transfer or accept; write a contingency plan for the top risks |
-| **5. Monitor and review** | has the probability changed? is the mitigation working? have new risks appeared? |
-| → | the loop returns to step 1 at every milestone |
-
-   The risk-exposure calculation
-   ```
-   Risk exposure (RE) = probability of the risk x cost if it happens
-
-   Risk A : 40% chance of costing 500,000 Tk  ->  RE = 0.4 x 500,000 = 200,000 Tk
-   Risk B : 90% chance of costing 100,000 Tk  ->  RE =  0.9 x 100,000 =  90,000 Tk
-
-   Risk A is ranked ABOVE Risk B, even though B is far more likely.
-   ```
-
-   The risk matrix — the other common way to draw this
-
-```
-   IMPACT
-     High  |  Medium  |  High    |  Critical |
-   Medium  |  Low     |  Medium  |  High     |
-      Low  |  Low     |  Low     |  Medium   |
-           +----------+----------+-----------+
-              Low        Medium      High
-                      PROBABILITY
-```
-   - Risks in the **Critical** and **High** cells get a written mitigation plan and a named owner; the rest are simply monitored.
-
-   The four responses to a risk
-
-| Response | Meaning | Example |
-|---|---|---|
-| **Avoid** | change the plan so the risk cannot occur | drop the unproven technology |
-| **Reduce (mitigate)** | lower its probability or its impact | train the team; build a prototype first |
-| **Transfer** | move it to someone else | insurance, or a fixed-price contract with a supplier |
-| **Accept** | live with it, but prepare a contingency | keep a reserve budget and a fallback plan |
-
-   Points to note
-   - The output of risk analysis is a **prioritised risk register**, not just a list. Priority comes from **probability × impact**, and that product is the single most asked formula in this topic.
-   - A low-probability, catastrophic risk (total data loss) can outrank a high-probability, trivial one — which is exactly why the two factors are multiplied rather than judged separately.
-
-# Data Flow Diagrams (DFD) (2)
+# Data Flow Diagrams (DFD) (3)
 
 ## 1. (ক) Data Flow diagram (DFD) কী? DFD- তে কী কী Symbols ব্যবহার করা হয়? *[Software Assistant Programmer 13.10.2022 CMPCT 707 (ET: N/A)]*
 
@@ -8062,6 +9164,52 @@ Answer: (Answered in English, as required for IT topics.)
 
    *This is a level-1 DFD: it shows the three processes inside the "open an account" function, the one data store they share, and the two external entities. A DFD shows **what data moves where** — never the order in which things happen, and never any decision or loop.*
    - The customer fills a form, which Process 1.0 verifies; the Manager's signature drives Process 2.0, which stores the account in the Account DB; the customer's deposit then drives Process 3.0, which updates the balance and activates the account.
+
+## 3. What is DFD? In which stage of system developement a DFD is used? 5 *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
+Answer: A DFD (Data Flow Diagram) is a picture that shows how data enters a system, how it is processed, where it is stored and where it goes out. It is used mainly in the requirement analysis stage of system development, and it is refined in the system design stage.
+
+Parts of a DFD
+
+| Part | Meaning | Symbol |
+|---|---|---|
+| External entity | A person or system outside that gives or takes data | Rectangle |
+| Process | Work that changes the data | Circle or rounded rectangle |
+| Data store | Place where data is kept | Two parallel lines or an open rectangle |
+| Data flow | Movement of data | Arrow |
+
+Example: Level 1 DFD of an ATM withdrawal
+```
+ +----------+  card, PIN    +-----------+   check PIN    =================
+ | Customer | ------------> |    1.0    | <------------>  Account database
+ +----------+               |  Verify   |                =================
+      ^                     +-----------+                       ^
+      |                           | valid user                  |
+      |                           v                             |
+      |   cash, receipt     +-----------+   update balance      |
+      +-------------------- |    2.0    | ----------------------+
+                            | Withdraw  |
+                            +-----------+
+```
+
+Levels of DFD
+- Level 0 (context diagram): the whole system is one process, with only the external entities around it.
+- Level 1: the single process is divided into the main processes.
+- Level 2: one process of Level 1 is divided into smaller steps.
+
+In which stage it is used
+
+| Stage | Use of the DFD |
+|---|---|
+| Requirement analysis (main use) | The analyst draws the present system and the needed system, and checks with the user that nothing is missing |
+| System design | The DFD is refined, and its processes are turned into program modules and its data stores into files or tables |
+
+- DFD is the main tool of structured analysis.
+- A logical DFD shows what the system does, so it fits analysis. A physical DFD shows how it is done (files, people, programs), so it fits design.
+
+Points to note
+- A DFD shows only the flow of data. It does not show loops, decisions or timing. A flowchart shows those.
+- Data can never move directly between two data stores or two external entities. A process must be between them.
 
 # Code Smells & Refactoring (2)
 
@@ -8241,6 +9389,81 @@ Answer: (Answered in English, as required for IT topics.)
    - Open source does **not** mean free of cost, and proprietary does **not** mean paid. The real difference is **what the licence permits**, not the price. Red Hat Enterprise Linux is open source and sold commercially; Internet Explorer was proprietary and free.
    - Choose open source when customisation, cost and avoiding lock-in matter and you have the in-house skill; choose proprietary when guaranteed support, accountability and a polished product matter more.
 
+# UI/UX Design (2)
+
+## 1. What is UI/UX? What is the difference between them? *[BREB Assistant Junior Engineer (IT) 2019 CMPCT 1123-1124 (ET: BREB)]*
+
+Answer:
+
+   What they are
+   - **UI (User Interface)** is **what the user sees and touches** — the screens, buttons, colours, typography, icons, spacing and layout. It is the visual and interactive surface of the product.
+   - **UX (User Experience)** is **how it feels to use the product** — whether the user can finish their task easily, quickly and without frustration. It covers the whole journey, from first discovery to support, not just the screen.
+   - A simple way to hold them apart: **UX decides what the flow should be; UI decides what that flow looks like.** UX is the plan of the house; UI is the paint, furniture and door handles.
+
+   | Point | UI (User Interface) | UX (User Experience) |
+   |---|---|---|
+   | Focus | look and feel | overall usability and satisfaction |
+   | Deals with | visual elements: colour, font, icons, buttons, layout | the user journey, the task flow, research and structure |
+   | Question it answers | "Does it look right and respond well?" | "Can the user actually get the job done?" |
+   | Goal | make it attractive, clear and consistent | make it useful, usable and efficient |
+   | Typical activities | style guides, mockups, design systems, prototypes, animation | user research, personas, user journeys, information architecture, wireframes, usability testing |
+   | Typical deliverables | high-fidelity screens, component library | wireframes, flow diagrams, research findings, test reports |
+   | Tools | Figma, Adobe XD, Sketch, Illustrator | surveys, interviews, analytics, A/B tests, card sorting |
+   | Measured by | consistency, visual clarity, accessibility contrast | task success rate, time on task, error rate, satisfaction score |
+   | Comes | **after** the UX structure is decided | **first** |
+   | Skills | visual design, typography, colour theory | psychology, research, analysis, information architecture |
+
+   How they work together
+   ```
+   UX research  ->  user flow  ->  wireframe  ->  UI design  ->  prototype  ->  usability test
+     (UX)            (UX)           (UX)            (UI)          (both)         (UX)
+   ```
+   - **Good UI, bad UX:** a beautiful app in which nobody can find the checkout button.
+   - **Good UX, bad UI:** an app that works perfectly but looks so crude that users do not trust it.
+   - Both are needed. They are different skills and are often different people, but they must be designed together.
+
+   Points to note
+   - One-line answer for the exam: **UI is how it looks; UX is how it works and how it feels to use.**
+   - UX is decided **before** UI. Choosing colours before knowing the user's task is designing backwards.
+
+## 2. Ergonomics is study of characteristics of iteration. How to measure quality of sitting good chair (ergonomics) *[Sonali and Developement Bank Senior Officer (IT) 03.11.2020]*
+
+Answer: Ergonomics is the study of how people interact with their tools, furniture and workplace, so that the work fits the human body. We measure the quality of a chair by checking how well it can be adjusted to fit the user: seat height, seat depth, lumbar (lower-back) support, backrest recline, armrests and a stable five-leg base.
+
+(The question prints "iteration"; it means "interaction".)
+
+What ergonomics means
+- Ergonomics (also called human factors) designs a job, a tool or a workstation around the human body and mind.
+- Goal: comfort, less tiredness, fewer injuries (back pain, neck pain, wrist strain) and more productivity.
+- A person who sits at a computer for 7-8 hours needs a chair that supports a neutral posture: back upright or slightly reclined, feet flat, thighs level, shoulders relaxed.
+
+How to check a good (ergonomic) chair
+
+| Part | What to check | Why it matters |
+|---|---|---|
+| Seat height | Adjustable; whole sole of the foot flat on the floor, knees about 90 degrees | Stops pressure under the thighs and dangling feet |
+| Seat depth | Adjustable; 2-4 finger gap (1-2 inches) between seat edge and back of the knee | Good thigh support without cutting blood flow behind the knee |
+| Seat pan | Padded, wide enough for the hips, rounded "waterfall" front edge | Spreads body weight, no sharp edge on the legs |
+| Lumbar support | Height-adjustable support that fits the small of the back | Keeps the natural inward curve of the lower spine |
+| Backrest | Can recline (at least about 15 degrees) and lock or adjust tension | Lets the user lean back and share load with the backrest |
+| Armrests | Adjustable height and width, soft, rounded; or removable | Lower arms supported, shoulders relaxed, elbows near the body |
+| Base | Strong five-leg base with casters that suit the floor | Stability; the chair does not tip over |
+| Controls | Easy to reach and use while sitting | Users actually adjust the chair |
+
+How to measure it in practice
+- Sit-test: adjust the chair for the real user and check the posture points above (feet, knees, thighs, lower back, elbows).
+- Use a checklist (score each item yes/no). A chair that fails seat height, seat depth or lumbar support is not ergonomic.
+- Ask the user about comfort after a few hours of real work (pain, numbness, pressure points).
+- Check fit range: one chair must adjust for both short and tall staff.
+
+Example
+A user's feet do not reach the floor even at the lowest seat height. The chair fails the fit test for this user. Fix: a footrest, or a chair with a lower height range.
+
+Points to note
+- A good chair is adjustable, not just soft or expensive.
+- The most important checks: seat height, seat depth and lumbar support.
+- Ergonomics covers the whole workstation: chair, desk height, monitor at eye level, keyboard and mouse near the body.
+
 # CI/CD & DevOps Methodologies (1)
 
 ## 1. What is CI/DI development model? *[Islami Bank PLC Quality Assurance (QA) Engineer 14.03.2025 CMPCT 1333 (ET: BUET)]*
@@ -8303,43 +9526,6 @@ Answer: **CI/CD** stands for **Continuous Integration / Continuous Delivery (or 
    - "CI/DI" in the question is a typo for **CI/CD**.
    - The one-line distinction worth memorising: **CI merges and tests every change; CD keeps every tested change ready to release (Delivery) or releases it automatically (Deployment).**
    - CI without a good automated test suite is pointless — the pipeline would simply deliver untested code faster.
-
-# UI/UX Design (1)
-
-## 1. What is UI/UX? What is the difference between them? *[BREB Assistant Junior Engineer (IT) 2019 CMPCT 1123-1124 (ET: BREB)]*
-
-Answer:
-
-   What they are
-   - **UI (User Interface)** is **what the user sees and touches** — the screens, buttons, colours, typography, icons, spacing and layout. It is the visual and interactive surface of the product.
-   - **UX (User Experience)** is **how it feels to use the product** — whether the user can finish their task easily, quickly and without frustration. It covers the whole journey, from first discovery to support, not just the screen.
-   - A simple way to hold them apart: **UX decides what the flow should be; UI decides what that flow looks like.** UX is the plan of the house; UI is the paint, furniture and door handles.
-
-   | Point | UI (User Interface) | UX (User Experience) |
-   |---|---|---|
-   | Focus | look and feel | overall usability and satisfaction |
-   | Deals with | visual elements: colour, font, icons, buttons, layout | the user journey, the task flow, research and structure |
-   | Question it answers | "Does it look right and respond well?" | "Can the user actually get the job done?" |
-   | Goal | make it attractive, clear and consistent | make it useful, usable and efficient |
-   | Typical activities | style guides, mockups, design systems, prototypes, animation | user research, personas, user journeys, information architecture, wireframes, usability testing |
-   | Typical deliverables | high-fidelity screens, component library | wireframes, flow diagrams, research findings, test reports |
-   | Tools | Figma, Adobe XD, Sketch, Illustrator | surveys, interviews, analytics, A/B tests, card sorting |
-   | Measured by | consistency, visual clarity, accessibility contrast | task success rate, time on task, error rate, satisfaction score |
-   | Comes | **after** the UX structure is decided | **first** |
-   | Skills | visual design, typography, colour theory | psychology, research, analysis, information architecture |
-
-   How they work together
-   ```
-   UX research  ->  user flow  ->  wireframe  ->  UI design  ->  prototype  ->  usability test
-     (UX)            (UX)           (UX)            (UI)          (both)         (UX)
-   ```
-   - **Good UI, bad UX:** a beautiful app in which nobody can find the checkout button.
-   - **Good UX, bad UI:** an app that works perfectly but looks so crude that users do not trust it.
-   - Both are needed. They are different skills and are often different people, but they must be designed together.
-
-   Points to note
-   - One-line answer for the exam: **UI is how it looks; UX is how it works and how it feels to use.**
-   - UX is decided **before** UI. Choosing colours before knowing the user's task is designing backwards.
 
 # Software Design, Architecture & Patterns (1)
 

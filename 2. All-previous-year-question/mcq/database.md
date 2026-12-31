@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 14 subtopics · 266 questions
+**Table of Contents** — 14 subtopics · 267 questions
 
 - [SQL Commands & Queries (73)](#sql-commands--queries-73)
   - [SQL Commands & Query Writing (63)](#sql-commands--query-writing-63)
@@ -8,7 +8,7 @@
   - [DBMS Concepts, Architecture & Administration (33)](#dbms-concepts-architecture--administration-33)
   - [File Processing & Data Organization (6)](#file-processing--data-organization-6)
 - [Normalization (28)](#normalization-28)
-- [Transaction Management & ACID (26)](#transaction-management--acid-26)
+- [Transaction Management & ACID (27)](#transaction-management--acid-27)
 - [Keys in DBMS (19)](#keys-in-dbms-19)
 - [ER Diagram & Data Modeling (14)](#er-diagram--data-modeling-14)
 - [Relational Model & Terminology (13)](#relational-model--terminology-13)
@@ -816,7 +816,7 @@
    (c) C \rightarrow A  
    (d) (BC) \rightarrow A
 
-9. **Which normal form is considered adequate for normal relational database design?** *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 8 (ET: BIBM)]*  
+9. **Which normal form is considered adequate for normal relational database design?** *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 8 (ET: BIBM)], [Combined Bank Senior Officer (IT) 04.10.2024 (ET: ANZA)]*  
    a) 2NF  
    b) 5NF  
    c) 4NF  
@@ -940,7 +940,7 @@
    C. 4NF  
    D. BCNF
 
-## Transaction Management & ACID (26)
+## Transaction Management & ACID (27)
 
 1. **A bank transfer crashes after debiting one account but before crediting the other the system rolls back the debit. Which ACID property ensures this?** *[Combined Bank Assistant Programmer 31.10.2026 NPU PreliAna 771]*  
    (a) Isolation  
@@ -1090,6 +1090,12 @@
    B. Isolation  
    C. Durability  
    D. Consistency
+
+27. **Which ACID property ensures that a transaction, once committed, will remain permanent even after a system failure?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025]*  
+   A) Atomicity  
+   B) Consistency  
+   C) Isolation  
+   D) Durability
 
 ## Keys in DBMS (19)
 

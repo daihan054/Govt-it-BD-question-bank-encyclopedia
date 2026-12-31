@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 14 subtopics · 266 questions
+**Table of Contents** — 14 subtopics · 267 questions
 
 - [SQL Commands & Queries (73)](#sql-commands--queries-73)
   - [SQL Commands & Query Writing (63)](#sql-commands--query-writing-63)
@@ -8,7 +8,7 @@
   - [DBMS Concepts, Architecture & Administration (33)](#dbms-concepts-architecture--administration-33)
   - [File Processing & Data Organization (6)](#file-processing--data-organization-6)
 - [Normalization (28)](#normalization-28)
-- [Transaction Management & ACID (26)](#transaction-management--acid-26)
+- [Transaction Management & ACID (27)](#transaction-management--acid-27)
 - [Keys in DBMS (19)](#keys-in-dbms-19)
 - [ER Diagram & Data Modeling (14)](#er-diagram--data-modeling-14)
 - [Relational Model & Terminology (13)](#relational-model--terminology-13)
@@ -4805,7 +4805,7 @@
    </blockquote>
    </details>
 
-9. **Which normal form is considered adequate for normal relational database design?** *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 8 (ET: BIBM)]*  
+9. **Which normal form is considered adequate for normal relational database design?** *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 8 (ET: BIBM)], [Combined Bank Senior Officer (IT) 04.10.2024 (ET: ANZA)]*  
    a) 2NF  
    b) 5NF  
    c) 4NF  
@@ -5563,7 +5563,7 @@
    </blockquote>
    </details>
 
-## Transaction Management & ACID (26)
+## Transaction Management & ACID (27)
 
 1. **A bank transfer crashes after debiting one account but before crediting the other the system rolls back the debit. Which ACID property ensures this?** *[Combined Bank Assistant Programmer 31.10.2026 NPU PreliAna 771]*  
    (a) Isolation  
@@ -6529,6 +6529,50 @@
    - SQL isolation levels (weakest to strongest): Read Uncommitted, Read Committed, Repeatable Read, Serializable.
    - **BASE** (Basically Available, Soft state, Eventual consistency) is the relaxed model used by many NoSQL systems, the opposite style to ACID.
    - Write-Ahead Logging (WAL): write the log record to disk before the data change; it supports both atomicity and durability.
+
+   </blockquote>
+   </details>
+
+27. **Which ACID property ensures that a transaction, once committed, will remain permanent even after a system failure?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025]*  
+   A) Atomicity  
+   B) Consistency  
+   C) Isolation  
+   D) Durability
+
+   answer: D — Durability  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: (D) Durability.** Durability means that once a transaction is **committed**, its changes are saved for good. They stay in the database even if the power goes off, the server crashes or the system restarts right after the commit.
+
+   **What is a transaction?** A transaction is a group of database operations that must work as one unit, for example "take 500 Tk from account A and add 500 Tk to account B". A good DBMS gives every transaction four guarantees, called **ACID**.
+
+   **How the DBMS makes a commit durable.**
+   - Before it says "commit successful", the DBMS writes the changes to a **transaction log** (also called a write-ahead log or redo log) on non-volatile storage such as a hard disk or SSD.
+   - If the system crashes, the recovery manager reads the log on restart and **redoes** every committed transaction, so no committed change is lost.
+   - Changes of transactions that were **not** committed at the time of the crash are **undone** (rolled back).
+
+   **Simple example.** You transfer money with a mobile banking app and see "Transaction successful". One second later the bank's server loses power. When the server comes back, your transfer is still there. That is durability.
+
+   **Why the other options are wrong.**
+   - **(A) Atomicity** - "all or nothing". Either every step of the transaction happens or none does. It is about a transaction that fails **halfway**, not about keeping a committed result after a crash.
+   - **(B) Consistency** - a transaction moves the database from one valid state to another valid state, obeying all rules and constraints (for example, the total money stays the same after a transfer).
+   - **(C) Isolation** - transactions running at the same time do not disturb each other; the result is as if they ran one after another.
+
+   | Property | Key idea | Keyword to spot in the question |
+   |---|---|---|
+   | Atomicity | All or nothing | partially executed, rolled back, half done |
+   | Consistency | Valid state to valid state | rules, constraints, integrity |
+   | Isolation | No interference between concurrent transactions | concurrent, simultaneous, at the same time |
+   | Durability | Committed changes are permanent | committed, permanent, survive crash / power failure |
+
+   **Remember for the exam**
+   - "Committed + permanent + system failure / crash" = **Durability**.
+   - Durability is achieved with the transaction log (write-ahead logging) and recovery (redo of committed work).
+   - The `COMMIT` command makes changes permanent; after a commit, `ROLLBACK` cannot undo them.
+   - Atomicity is handled by the recovery manager's undo; isolation by concurrency control (locking, timestamps); durability by logging and recovery.
 
    </blockquote>
    </details>

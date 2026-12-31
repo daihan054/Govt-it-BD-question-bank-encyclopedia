@@ -1,26 +1,26 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 104 questions
+**Table of Contents** — 10 subtopics · 124 questions
 
-- [Tree (28)](#tree-28)
-- [Stack (20)](#stack-20)
-  - [Stack Operations & Expression Conversion (15)](#stack-operations--expression-conversion-15)
+- [Tree (31)](#tree-31)
+- [Stack (23)](#stack-23)
+  - [Stack Operations & Expression Conversion (18)](#stack-operations--expression-conversion-18)
   - [Stack vs Queue / LIFO vs FIFO Comparison (5)](#stack-vs-queue--lifo-vs-fifo-comparison-5)
-- [Linked List (15)](#linked-list-15)
-  - [Linked List Fundamentals & Operations (9)](#linked-list-fundamentals--operations-9)
+- [Linked List (18)](#linked-list-18)
+  - [Linked List Fundamentals & Operations (12)](#linked-list-fundamentals--operations-12)
   - [Array vs Linked List Comparison (6)](#array-vs-linked-list-comparison-6)
-- [Binary Search Tree (BST) (10)](#binary-search-tree-bst-10)
-- [Priority Queues & Heaps (Min/Max Heap) (8)](#priority-queues--heaps-minmax-heap-8)
-- [Hashing & Hash Tables (7)](#hashing--hash-tables-7)
-- [Queue (6)](#queue-6)
-- [Data Structure Fundamentals (6)](#data-structure-fundamentals-6)
-- [Tree Data Structures (BST, AVL, B-Tree, Heaps) (2)](#tree-data-structures-bst-avl-b-tree-heaps-2)
+- [Binary Search Tree (BST) (13)](#binary-search-tree-bst-13)
+- [Priority Queues & Heaps (Min/Max Heap) (10)](#priority-queues--heaps-minmax-heap-10)
+- [Data Structure Fundamentals (9)](#data-structure-fundamentals-9)
+- [Hashing & Hash Tables (8)](#hashing--hash-tables-8)
+- [Queue (7)](#queue-7)
+- [Tree Data Structures (BST, AVL, B-Tree, Heaps) (3)](#tree-data-structures-bst-avl-b-tree-heaps-3)
 - [Linear Data Structures (Arrays, Stacks, Queues, Linked Lists) (2)](#linear-data-structures-arrays-stacks-queues-linked-lists-2)
 
 <!-- TOC END -->
 
 ---
 
-# Tree (28)
+# Tree (31)
 
 ## 1. Given the following traversal sequences of a binary tree - Postorder: 4, 3, 5, 1, 7, 6, 2 and Reference (Inorder) Order: 4, 3, 1, 5, 2, 7, 6 - construct the binary tree using the given Postorder and Reference Order sequences. *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
 
@@ -1768,9 +1768,152 @@ Answer: An expression tree is evaluated by `postorder` recursion: compute both o
     Why prefix and postfix are used
     - Neither needs brackets or precedence rules — the notation itself fixes the order, which is why compilers convert infix to postfix. Postfix is the postorder traversal (evaluated left to right); prefix is the preorder traversal (evaluated right to left).
 
-# Stack (20)
+## 29. Pre-order and Post-order are given bellow, draw the graph. *[Combined Bank Senior Officer (IT) 31.01.2022]*
 
-## Stack Operations & Expression Conversion (15)
+Pre-order: a, b, e, j, k, n, o, p ,f, c, d, g ,l, m ,h,i;
+Post-order: j, n, o, p, k, é, f, b, c, l, m, g, h, i, d, a;
+
+Answer: The root is `a`, with children `b`, `c` and `d`. The full tree is drawn below. Some nodes have three children, so it is a general (ordered) tree, not a binary tree.
+
+(In the post-order, `é` is a misprint for `e`.)
+
+Rules used
+- Pre-order = Root first, then its subtrees from left to right. So the first node is the root.
+- Post-order = subtrees from left to right, then the Root. So the last node is the root.
+- In the pre-order, the node just after a root is its first child. In the post-order, everything up to and including that child is its subtree. The next unused node of the pre-order is the next child.
+
+Step by step
+
+| Root | Pre-order of its subtrees | Post-order of its subtrees | Children |
+|---|---|---|---|
+| a | b e j k n o p f, c, d g l m h i | j n o p k e f b, c, l m g h i d | b, c, d |
+| b | e j k n o p, f | j n o p k e, f | e, f |
+| e | j, k n o p | j, n o p k | j, k |
+| k | n, o, p | n, o, p | n, o, p |
+| d | g l m, h, i | l m g, h, i | g, h, i |
+| g | l, m | l, m | l, m |
+
+The tree
+```
+                      a
+          +-----------+-----------+
+          |           |           |
+          b           c           d
+       +--+--+              +-----+-----+
+       |     |              |     |     |
+       e     f              g     h     i
+     +-+-+                +-+-+
+     |   |                |   |
+     j   k                l   m
+      +--+--+
+      |  |  |
+      n  o  p
+```
+
+Check
+```
+Pre-order  : a, b, e, j, k, n, o, p, f, c, d, g, l, m, h, i      matches
+Post-order : j, n, o, p, k, e, f, b, c, l, m, g, h, i, d, a      matches
+```
+
+Points to note
+- Leaf nodes: `j, n, o, p, f, c, l, m, h, i` (10 leaves). Total nodes: 16. Height: 4 edges (`a-b-e-k-n`).
+- For an ordered general tree, pre-order and post-order together give only one tree.
+- For a binary tree they may not. If a node has a single child, we cannot tell whether it is a left or a right child. There the in-order is needed.
+
+## 30. 2. (b) Develop a tree from this inorder sequence DBEAFC. Also construct preorder sequence from the constructed tree. (3+5 marks) *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
+
+Answer: An inorder sequence alone does not fix a unique tree, so we build the natural complete binary tree whose inorder is DBEAFC: root A, A's children B and C, B's children D and E, and C's left child F. Its preorder sequence is A B D E C F.
+
+Why another sequence is normally needed
+- Inorder = Left, Root, Right. It tells us which nodes are on the left and right of a root, but not which node is the root.
+- Many different trees can give the same inorder. With preorder or postorder also given, the tree becomes unique.
+- So we choose the complete binary tree (filled level by level, left to right) with these 6 nodes, which is the standard answer for this question.
+
+Building the tree
+- Take the nodes level by level: A (root), then B, C, then D, E, F.
+- Check the inorder: left subtree of A gives D B E, then A, then right subtree gives F C.
+
+```
+            A
+          /   \
+         B     C
+        / \   /
+       D   E F
+```
+
+Inorder check (Left, Root, Right)
+
+| Subtree | Inorder |
+|---|---|
+| Left of A (B with D, E) | D B E |
+| Root | A |
+| Right of A (C with F) | F C |
+| Whole tree | D B E A F C |
+
+It matches the given sequence DBEAFC.
+
+Preorder (Root, Left, Right)
+- Visit A.
+- Go to left subtree B: visit B, then D, then E.
+- Go to right subtree C: visit C, then its left child F.
+
+Final answer: Preorder = A B D E C F
+
+Points to note
+- Another valid tree for the same inorder is a right-leaning chain (D root, B right child, and so on). That is why exams usually give inorder together with preorder or postorder.
+- In this tree, postorder would be D E B F C A.
+
+## 31. 4(c)Construct an expression tree for the following expression : 4 *[46th BCS Computer Science (971) (ET: BPSC)]*
+
+(a+b)/(a*b-c)+d
+
+Answer: An expression tree is a binary tree in which every leaf is an operand (`a`, `b`, `c`, `d`) and every internal node is an operator (`+`, `-`, `*`, `/`). The tree for the given expression is:
+
+```
+                (+)
+               /   \
+             (/)    d
+            /   \
+         (+)     (-)
+        /  \    /   \
+       a    b (*)    c
+             /   \
+            a     b
+```
+
+How we build it
+- The operator that is done last becomes the root. The part on its left makes the left subtree, and the part on its right makes the right subtree. We repeat this for each part.
+
+| Step | Part of the expression | Done last (root of this part) | Left part | Right part |
+|---|---|---|---|---|
+| 1 | `(a+b)/(a*b-c)+d` | `+` (lowest priority, outside brackets) | `(a+b)/(a*b-c)` | `d` |
+| 2 | `(a+b)/(a*b-c)` | `/` | `a+b` | `a*b-c` |
+| 3 | `a+b` | `+` | `a` | `b` |
+| 4 | `a*b-c` | `-` (lower priority than `*`) | `a*b` | `c` |
+| 5 | `a*b` | `*` | `a` | `b` |
+
+Check by traversing the tree
+```
+Inorder   (with brackets) : ((a + b) / ((a * b) - c)) + d     same as the question
+Preorder  (prefix form)   : + / + a b - * a b c d
+Postorder (postfix form)  : a b + a b * c - / d +
+```
+
+Check with numbers: let `a = 4`, `b = 2`, `c = 2`, `d = 5`.
+```
+From the expression : (4 + 2) / (4*2 - 2) + 5 = 6 / 6 + 5 = 6
+From the tree       : left (+) = 6, (*) = 8, (-) = 6, (/) = 1, root (+) = 1 + 5 = 6
+```
+
+Points to note
+- The tree has no brackets. Its shape already shows the order of work: the deeper operator is done first.
+- `a` and `b` appear twice in the expression, so they appear as two separate leaves each. The tree has 6 leaves and 5 operators, 11 nodes in all.
+- A common mistake is to make `/` the root. The last `+ d` is outside the division, so `+` must be the root.
+
+# Stack (23)
+
+## Stack Operations & Expression Conversion (18)
 
 ### 1. Explain the push and pop operations of the stack. *[Cadet College (Combined) Lecturer ICT 11.05.2025 CMPCT 1448 (ET: N/A)]*
 
@@ -2868,6 +3011,137 @@ Answer:
 
     - Both machine notations match the infix value and need no brackets — why compilers convert to them.
 
+### 16. 4(b) With the help of a stack, convert the following Infix Expression to Postfix Expression. Show stack contents at each step. (A+B) * (C-D) / E *[47th BCS Computer Science (971) (ET: BPSC)]*
+
+Answer: The postfix form of (A+B) * (C-D) / E is AB+CD-*E/
+
+Rules used (scan the infix expression from left to right)
+- Operand (A, B, ...): write it straight to the output.
+- `(`: push it on the stack.
+- `)`: pop operators to the output until `(` comes; then throw away the `(`.
+- Operator: pop operators from the stack while the top has higher or equal precedence (and is not `(`); then push the new operator.
+- At the end: pop everything left on the stack to the output.
+- Precedence: `*` and `/` are higher than `+` and `-`. Operators of equal precedence go left to right.
+
+Step-by-step table
+
+| Step | Symbol read | Stack (top on right) | Postfix output |
+|---|---|---|---|
+| 1 | ( | ( | |
+| 2 | A | ( | A |
+| 3 | + | ( + | A |
+| 4 | B | ( + | AB |
+| 5 | ) | (empty) | AB+ |
+| 6 | * | * | AB+ |
+| 7 | ( | * ( | AB+ |
+| 8 | C | * ( | AB+C |
+| 9 | - | * ( - | AB+C |
+| 10 | D | * ( - | AB+CD |
+| 11 | ) | * | AB+CD- |
+| 12 | / | / | AB+CD-* |
+| 13 | E | / | AB+CD-*E |
+| 14 | end | (empty) | AB+CD-*E/ |
+
+Why step 12 pops `*`
+- `/` and `*` have the same precedence and are left-associative. So `*` must be done first, and we pop it before pushing `/`.
+
+Check with numbers
+Let A = 2, B = 4, C = 9, D = 3, E = 4.
+- Infix: (2+4) * (9-3) / 4 = 6 * 6 / 4 = 9.
+- Postfix 2 4 + 9 3 - * 4 / : 2+4 = 6, 9-3 = 6, 6*6 = 36, 36/4 = 9. Same result.
+
+Final answer: AB+CD-*E/
+
+Points to note
+- A common mistake is AB+CD-E/* . That means (A+B) * ((C-D)/E), which is a different order; with integer division it can even give a different answer.
+- Brackets never appear in postfix; the order of operators does their job.
+
+### 17. 3. (a) Stepwise show the transformation of the following infix expression into postfix expression by applying stack: ((5+6)*2)/(9-3). (5 marks) *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
+
+Answer: The postfix form of ((5+6)*2)/(9-3) is 5 6 + 2 * 9 3 - /. Its value is 22 / 6 = 3.67 (about).
+
+Rules used (stack method)
+- Operand (number): send it straight to the output.
+- `(`: push it on the stack.
+- `)`: pop operators to the output until `(` is found; then throw both brackets away.
+- Operator: pop operators of higher or equal precedence (and not `(`) from the top, then push the new operator.
+- End of input: pop everything left on the stack to the output.
+
+Step-by-step trace
+
+| Step | Symbol read | Stack (top on right) | Postfix output |
+|---|---|---|---|
+| 1 | ( | ( | |
+| 2 | ( | ( ( | |
+| 3 | 5 | ( ( | 5 |
+| 4 | + | ( ( + | 5 |
+| 5 | 6 | ( ( + | 5 6 |
+| 6 | ) | ( | 5 6 + |
+| 7 | * | ( * | 5 6 + |
+| 8 | 2 | ( * | 5 6 + 2 |
+| 9 | ) | empty | 5 6 + 2 * |
+| 10 | / | / | 5 6 + 2 * |
+| 11 | ( | / ( | 5 6 + 2 * |
+| 12 | 9 | / ( | 5 6 + 2 * 9 |
+| 13 | - | / ( - | 5 6 + 2 * 9 |
+| 14 | 3 | / ( - | 5 6 + 2 * 9 3 |
+| 15 | ) | / | 5 6 + 2 * 9 3 - |
+| 16 | end | empty | 5 6 + 2 * 9 3 - / |
+
+Final answer: 5 6 + 2 * 9 3 - /
+
+Check by evaluating the postfix (push numbers, apply each operator to the top two)
+- 5, 6, `+` gives 11
+- 11, 2, `*` gives 22
+- 22, 9, 3, `-` gives 22, 6
+- 22, 6, `/` gives 22 / 6 = 3.67
+- Infix check: (5 + 6) × 2 = 22, 9 − 3 = 6, 22 / 6 = 3.67. Both match.
+
+Points to note
+- Brackets never appear in a postfix expression.
+- At step 10 the stack is empty, so `/` is pushed directly.
+- In evaluation, the first popped value is the right operand: for `9 3 -` it is 9 − 3, not 3 − 9.
+
+### 18. Reverse polish notation এর মাধ্যমে গাণিতিক বিশ্লেষণ করঃ (7+1)*(6+(3-2)). *[Jalalabad Gas Transmission and Distribution System Ltd Sub Assistant Engineer (Computer) 17.09.2021 (ET: BUET)]*
+
+Answer: (Answered in English, as required for IT topics.) In Reverse Polish Notation (postfix) the expression is `7 1 + 6 3 2 - + *`, and evaluating it with a stack gives 56.
+
+What is Reverse Polish Notation
+- RPN (postfix notation) writes the operator after its operands: `A + B` becomes `A B +`.
+- It needs no brackets and no precedence rules, so a computer can evaluate it with one stack in one left-to-right scan.
+
+Step 1: Convert infix to postfix
+```
+(7+1)            ->  7 1 +
+(3-2)            ->  3 2 -
+6+(3-2)          ->  6 3 2 - +
+(7+1)*(6+(3-2))  ->  7 1 + 6 3 2 - + *
+```
+
+Step 2: Evaluate with a stack
+- Rule: operand -> push. Operator -> pop two values (first pop = right operand), apply the operator, push the result.
+
+| Token | Action | Stack (bottom -> top) |
+|---|---|---|
+| 7 | push | 7 |
+| 1 | push | 7, 1 |
+| + | 7 + 1 = 8 | 8 |
+| 6 | push | 8, 6 |
+| 3 | push | 8, 6, 3 |
+| 2 | push | 8, 6, 3, 2 |
+| - | 3 - 2 = 1 | 8, 6, 1 |
+| + | 6 + 1 = 7 | 8, 7 |
+| * | 8 * 7 = 56 | 56 |
+
+Check with normal arithmetic: (7+1) = 8, (6+(3-2)) = 6+1 = 7, 8 x 7 = 56.
+
+Final answer: postfix `7 1 + 6 3 2 - + *` = 56.
+
+Points to note
+- For `-` and `/` the order matters: the second popped value is the left operand (`3 2 -` means 3 - 2, not 2 - 3).
+- At the end exactly one value must be left on the stack; that is the result.
+- RPN is also called postfix notation; Polish notation (prefix) puts the operator first: `* + 7 1 + 6 - 3 2`.
+
 ## Stack vs Queue / LIFO vs FIFO Comparison (5)
 
 ### 1. (খ) Stack ও Queue এর মধ্যে পার্থক্য লিখুন। *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CMPCT 410 (ET: N/A)]*
@@ -3097,9 +3371,9 @@ Answer:
 
    ***FIFO** belongs to the queue: print jobs, CPU ready queue, packet buffers. (Diagram: GeeksforGeeks, "Queue Data Structure".)*
 
-# Linked List (15)
+# Linked List (18)
 
-## Linked List Fundamentals & Operations (9)
+## Linked List Fundamentals & Operations (12)
 
 ### 1. Explain with proper example of singly linked list. *[DESCO Sub-Assistant Engineer 20.06.2025 CMPCT 1358 (ET: BUET)]*
 
@@ -3843,6 +4117,242 @@ Answer: (Answered in English, as required for IT topics.)
     Applications
     - Implementing stacks and queues, chaining in hash tables, adjacency lists for graphs, undo/redo, browser history, music playlists, and the free-list used by dynamic memory allocators.
 
+### 10. 4. (b) Write a simple program to delete an arbitrary node from a list. (6 marks) *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
+
+Answer: To delete a node from a singly linked list, find the node and the node just before it. Link the previous node to the node after the target, then free the target. Deleting the head is a special case, because the head pointer itself must change.
+
+Three cases
+- Target is the head: move `head` to `head->next`, free the old head.
+- Target is in the middle or at the end: set `prev->next = temp->next`, free `temp`.
+- Target is not in the list: print a message, change nothing.
+
+```
+Before:  head -> [10] -> [20] -> [30] -> [40] -> NULL
+                          prev    temp
+After :  head -> [10] -> [20] ----------> [40] -> NULL     (30 freed)
+```
+
+C program (delete the node that holds a given key)
+```c
+#include <stdio.h>
+#include <stdlib.h>
+
+struct Node {
+    int data;
+    struct Node *next;
+};
+
+struct Node *push(struct Node *head, int x) {
+    struct Node *n = malloc(sizeof *n);
+    n->data = x;
+    n->next = head;
+    return n;
+}
+
+void deleteNode(struct Node **head, int key) {
+    struct Node *temp = *head, *prev = NULL;
+
+    if (temp != NULL && temp->data == key) {   /* case 1: head */
+        *head = temp->next;
+        free(temp);
+        return;
+    }
+    while (temp != NULL && temp->data != key) { /* search */
+        prev = temp;
+        temp = temp->next;
+    }
+    if (temp == NULL) {                        /* case 3: not found */
+        printf("%d not found\n", key);
+        return;
+    }
+    prev->next = temp->next;                   /* case 2: unlink */
+    free(temp);
+}
+
+void printList(struct Node *p) {
+    while (p != NULL) {
+        printf("%d -> ", p->data);
+        p = p->next;
+    }
+    printf("NULL\n");
+}
+
+int main(void) {
+    struct Node *head = NULL;
+    head = push(head, 40);
+    head = push(head, 30);
+    head = push(head, 20);
+    head = push(head, 10);
+
+    printList(head);
+    deleteNode(&head, 30);   /* middle node */
+    printList(head);
+    deleteNode(&head, 10);   /* head node */
+    printList(head);
+    deleteNode(&head, 99);   /* missing key */
+    return 0;
+}
+```
+
+Output
+```
+10 -> 20 -> 30 -> 40 -> NULL
+10 -> 20 -> 40 -> NULL
+20 -> 40 -> NULL
+99 not found
+```
+
+Walk-through of `deleteNode(&head, 30)`
+
+| temp | prev | temp->data == 30? |
+|---|---|---|
+| 10 | NULL | No, move on |
+| 20 | 10 | No, move on |
+| 30 | 20 | Yes, stop; `20->next = 40`; free 30 |
+
+Points to note
+- The function takes `struct Node **head` (pointer to the head pointer) so it can change the head in the caller.
+- Always `free()` the removed node, or the memory leaks.
+- Time: O(n) to find the node; the unlinking itself is O(1).
+- To delete by position instead of key, walk `pos - 1` steps to reach `prev`, then unlink the same way.
+
+### 11. 1 (b) Explain insertion of an item into a singly linked list data structure. 5 marks *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+Answer: To insert an item into a singly linked list, we create a new node, store the item in it, and then change two links: the new node's next points to the node that should come after it, and the node before it (or the head) points to the new node. An item can be inserted at the beginning, at the end, or after a given node.
+
+What a singly linked list is
+- Each node has two parts: `data` and `next` (a pointer to the next node).
+- `head` points to the first node. The last node's next is NULL.
+
+![A singly linked list: head points to node A, A points to B, B to C, C to D, and D points to NULL; each node has a data part and a next part](images/linked-list-singly.webp)
+
+*Each node keeps its data and a link to the next node.*
+
+Node structure in C
+
+```c
+struct Node {
+    int data;
+    struct Node *next;
+};
+```
+
+Case 1: insert at the beginning (O(1))
+- Make a new node with the item.
+- Set newNode->next = head.
+- Set head = newNode.
+
+```c
+struct Node* insertAtBeginning(struct Node *head, int item) {
+    struct Node *newNode = malloc(sizeof(struct Node));
+    newNode->data = item;
+    newNode->next = head;
+    return newNode;
+}
+```
+
+Case 2: insert after a given node (O(1) once the node is known)
+- Make a new node.
+- Set newNode->next = prev->next.
+- Set prev->next = newNode.
+- The order matters: if we change prev->next first, we lose the rest of the list.
+
+```c
+void insertAfter(struct Node *prev, int item) {
+    if (prev == NULL) return;
+    struct Node *newNode = malloc(sizeof(struct Node));
+    newNode->data = item;
+    newNode->next = prev->next;
+    prev->next = newNode;
+}
+```
+
+Case 3: insert at the end (O(n))
+- Make a new node with next = NULL.
+- If the list is empty, the new node becomes the head.
+- Else walk from head to the last node and set last->next = newNode.
+
+```c
+struct Node* insertAtEnd(struct Node *head, int item) {
+    struct Node *newNode = malloc(sizeof(struct Node));
+    newNode->data = item;
+    newNode->next = NULL;
+    if (head == NULL) return newNode;
+    struct Node *temp = head;
+    while (temp->next != NULL)
+        temp = temp->next;
+    temp->next = newNode;
+    return head;
+}
+```
+
+Example
+List: 10 -> 20 -> 30 -> NULL. Insert 25 after 20:
+```
+newNode(25)->next = 20->next  (that is 30)
+20->next = newNode(25)
+Result: 10 -> 20 -> 25 -> 30 -> NULL
+```
+
+| Position | Steps | Time |
+|---|---|---|
+| Beginning | new->next = head; head = new | O(1) |
+| After a node | new->next = p->next; p->next = new | O(1) |
+| End | walk to last; last->next = new | O(n) |
+
+Points to note
+- Always check that malloc did not return NULL (no memory left).
+- Unlike an array, no elements are shifted; only links change.
+
+### 12. 2. (a) Distinguish between Circular Linked List and Stack with necessary examples. (4 marks) *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
+
+Answer: A circular linked list is a linked list in which the last node points back to the first node, so the nodes form a ring and we can move round it without end. A stack is an abstract data type that follows LIFO (Last In, First Out): insertion (push) and deletion (pop) happen only at one end, the top.
+
+Circular linked list
+- Each node has data and a pointer to the next node. The last node's `next` is the head, not `NULL`.
+- We can insert or delete at any position (beginning, middle, end).
+- We can start from any node and still visit every node.
+- Example use: round-robin CPU scheduling, a music playlist on repeat, a multiplayer game where turns go round.
+
+```
+   head
+    |
+    v
+  [10] -> [20] -> [30] -> [40]
+    ^                        |
+    +------------------------+
+```
+
+Stack
+- Only the top element can be reached.
+- Main operations: `push(x)` puts x on top, `pop()` removes the top, `peek()` reads the top.
+- It can be built with an array or with a linked list.
+- Example use: function calls (call stack), undo in an editor, checking balanced brackets, infix to postfix conversion.
+
+```
+  push 10, push 20, push 30         pop() returns 30
+
+     | 30 | <- top                    | 20 | <- top
+     | 20 |                           | 10 |
+     | 10 |                           +----+
+     +----+
+```
+
+| Point | Circular linked list | Stack |
+|---|---|---|
+| What it is | A physical way to store data (linked structure) | A logical data type with a rule (LIFO) |
+| Order rule | No fixed rule; nodes kept in a ring | Last In, First Out |
+| Access | Any node by moving round the ring | Only the top element |
+| Insert / delete | At any position | Only at the top (push / pop) |
+| End of structure | No NULL end; last node links to first | Has a bottom; empty stack means underflow |
+| Implementation | Nodes and pointers | Array or linked list |
+| Typical use | Round robin, circular buffers | Recursion, undo, expression evaluation |
+
+Points to note
+- They are not rivals: a stack can be built on top of a linked list (push and pop at the head).
+- In a circular list, a loop must stop when it comes back to the head, or it will run forever.
+- Popping from an empty stack is called underflow; pushing to a full array stack is overflow.
+
 ## Array vs Linked List Comparison (6)
 
 ### 1. (a) Compare array and linked list with necessary diagram. *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CMPCT 485 (ET: N/A)]*
@@ -4027,7 +4537,7 @@ Answer:
 
    - Practical rule: choose an array when the size is stable and access is by index; choose a linked list when the size varies and insertions or deletions at the front are frequent.
 
-### 4. (a) What are the differences between linked list and array data structure? *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CMPCT 887 (ET: N/A)]*
+### 4. (a) What are the differences between linked list and array data structure? *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CMPCT 887 (ET: N/A)], [Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
 
 Answer:
 
@@ -4161,7 +4671,7 @@ Answer: A linked list is better than an array for `Insert` and `Delete`, but `no
 
     - Answer in one line: `Insert` and `Delete` favour the linked list; `Search` favours the array.
 
-# Binary Search Tree (BST) (10)
+# Binary Search Tree (BST) (13)
 
 ## 1. Given the following sequence of integers, construct a Binary Search Tree (BST) by inserting the elements in the order given: 50, 30, 70, 20, 40, 60, 80, 35. Draw the resulting BST and determine its inorder, preorder, and postorder traversal sequences. *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
@@ -4809,7 +5319,250 @@ Answer:
 
    *Balanced, the height is **log n** and every operation is O(log n). Fed sorted data, the tree degenerates into a chain of height **n** and every operation becomes O(n) — which is the whole motivation for AVL and red-black trees. (Diagram: GeeksforGeeks, "Binary Search Tree".)*
 
-# Priority Queues & Heaps (Min/Max Heap) (8)
+## 11. Explain operation of Binary Search Tree. *[Sonali and Developement Bank Senior Officer (IT) 03.11.2020]*
+
+Answer: A Binary Search Tree (BST) is a binary tree in which, for every node, all keys in the left subtree are smaller and all keys in the right subtree are larger. Its main operations are search, insertion, deletion and traversal; each of the first three follows one path from the root, so it takes `O(h)` time, where `h` is the height of the tree.
+
+BST property
+
+![Three valid binary search trees: a full tree rooted at 8 with 3 and 10 as children, a single node 10, and a left-skewed chain 10, 5, 2, 1](images/bst-example-gfg.webp)
+
+*In every valid BST, each left child is smaller and each right child is larger than its parent; even a single node or a one-sided chain is a valid BST.*
+
+Example tree used below (insert `50, 30, 70, 20, 40, 60, 80`):
+```
+            50
+          /    \
+        30      70
+       /  \    /  \
+     20   40  60   80
+```
+
+(a) Search
+- Start at the root and compare the key with the node.
+- Equal: found. Smaller: go to the left child. Larger: go to the right child.
+- If we reach an empty (NULL) link, the key is not in the tree.
+- Example: search `60`: 60 > 50 go right, 60 < 70 go left, found `60`. Only 3 comparisons.
+
+(b) Insertion
+- Search for the key as above.
+- Where the search reaches an empty link, create the new node there. A new node is always added as a leaf.
+- Example: insert `65`: 65 > 50 right, 65 < 70 left, 65 > 60 right, so `65` becomes the right child of `60`.
+
+(c) Deletion (three cases)
+
+| Case | What we do | Example |
+|---|---|---|
+| Node is a leaf | Just remove it. | delete `20` |
+| Node has one child | Link the parent directly to that child. | delete `60` after inserting `65`: `65` takes its place |
+| Node has two children | Replace the node's key with its inorder successor (smallest key in its right subtree), then delete that successor. | delete `50`: successor is `60`, so `60` becomes the root |
+
+The inorder predecessor (largest key in the left subtree) can be used in place of the successor.
+
+(d) Traversal
+- Inorder (Left, Root, Right) gives the keys in sorted order: `20 30 40 50 60 70 80`.
+- Preorder (Root, Left, Right): `50 30 20 40 70 60 80`. Used to copy a tree.
+- Postorder (Left, Right, Root): `20 40 30 60 80 70 50`. Used to delete a tree.
+
+(e) Find minimum and maximum
+- Minimum: keep going left from the root, the leftmost node (`20`).
+- Maximum: keep going right, the rightmost node (`80`).
+
+Search algorithm
+```
+Search(root, key)
+if root == NULL or root.key == key
+    return root
+if key < root.key
+    return Search(root.left, key)
+else
+    return Search(root.right, key)
+```
+
+Complexity (n = number of nodes, h = height)
+
+| Operation | Balanced tree (h = log n) | Skewed tree (h = n) |
+|---|---|---|
+| Search | `O(log n)` | `O(n)` |
+| Insert | `O(log n)` | `O(n)` |
+| Delete | `O(log n)` | `O(n)` |
+| Traversal | `O(n)` | `O(n)` |
+
+Points to note
+- Inserting keys already in sorted order (for example `10, 20, 30, 40`) makes a skewed tree that behaves like a linked list, so every operation becomes `O(n)`. Self-balancing trees (AVL, Red-Black) fix this.
+- The inorder traversal of a BST is always sorted; this is a quick way to check whether a tree is a valid BST.
+- Common mistake in the two-children delete: using any child instead of the inorder successor or predecessor. That breaks the BST property.
+
+## 12. For BST of 1D which represented by an array, insert a data by using int insertData (const int *arr, int x); Write a function insert node in bst. *[NPCBL Executive Trainee (IT) 2022 (ET: BUET)]*
+
+Answer: In a 1-D array, the BST root is kept at index `0`. For a node at index `i`, its left child is at `2i + 1` and its right child is at `2i + 2`. To insert `x`, start at the root and move left when `x` is smaller and right when `x` is bigger, until you reach an empty slot; put `x` there.
+
+Note on the prototype: the given prototype is `int insertData(const int *arr, int x)`. A `const int *` array cannot be changed, so nothing could be inserted. The parameter must be `int *arr`. The function below uses `int *arr` and returns the index where `x` was stored (or `-1`).
+
+Array layout
+```
+index :  0    1    2    3    4    5    6   ...
+        root  L(0) R(0) L(1) R(1) L(2) R(2)
+
+left(i)  = 2*i + 1
+right(i) = 2*i + 2
+parent(i)= (i - 1) / 2
+```
+- Empty slots hold a special value, here `EMPTY = -1` (keys are assumed to be non-negative).
+
+Algorithm
+```
+insertData(arr, x)
+  i = 0
+  while i < SIZE
+      if arr[i] is EMPTY : arr[i] = x, return i
+      if x < arr[i]      : i = 2*i + 1     (go to left child)
+      else if x > arr[i] : i = 2*i + 2     (go to right child)
+      else               : return -1       (duplicate, not inserted)
+  return -1                                (array is full at this depth)
+```
+
+C code
+```c
+#include <stdio.h>
+
+#define SIZE  31          /* enough for a tree of height 5 */
+#define EMPTY -1
+
+int insertData(int *arr, int x)
+{
+    int i = 0;
+    while (i < SIZE) {
+        if (arr[i] == EMPTY) {      /* free place found */
+            arr[i] = x;
+            return i;
+        }
+        if (x < arr[i])
+            i = 2 * i + 1;          /* left child */
+        else if (x > arr[i])
+            i = 2 * i + 2;          /* right child */
+        else
+            return -1;              /* duplicate key */
+    }
+    return -1;                      /* no room in the array */
+}
+
+int main(void)
+{
+    int tree[SIZE];
+    int keys[] = {50, 30, 70, 20, 40, 60, 80, 35};
+    int i;
+
+    for (i = 0; i < SIZE; i++)
+        tree[i] = EMPTY;
+
+    for (i = 0; i < 8; i++)
+        printf("insert %d -> index %d\n", keys[i], insertData(tree, keys[i]));
+
+    return 0;
+}
+```
+
+Output
+```
+insert 50 -> index 0
+insert 30 -> index 1
+insert 70 -> index 2
+insert 20 -> index 3
+insert 40 -> index 4
+insert 60 -> index 5
+insert 80 -> index 6
+insert 35 -> index 9
+```
+
+Dry run for `35`: index 0 holds 50, `35 < 50`, go to 1. Index 1 holds 30, `35 > 30`, go to 4. Index 4 holds 40, `35 < 40`, go to 9. Index 9 is empty, so 35 is stored there.
+
+Resulting tree
+```
+            50 [0]
+          /        \
+      30 [1]       70 [2]
+      /    \       /    \
+  20 [3]  40 [4] 60 [5] 80 [6]
+          /
+      35 [9]
+```
+
+Points to note
+- Insertion takes `O(h)` steps, where `h` is the height of the tree.
+- The array method wastes space when the tree is skewed: a tree of height `h` needs `2^(h+1) − 1` slots even if it has few keys.
+- This layout is best for complete trees (like heaps); a linked-node BST is more common for general use.
+
+## 13. Answer the following question: *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 (ET: N/A)]*
+
+In-order: 10, 20, 40, 50, 60, 70, 90, 100
+Pre-order: 50, 20, 10, 40, 70, 60, 90, 100
+(i) Construct a BST from the following sequence.
+(ii) Write pseudocode the sum of all nodes.
+
+Answer: The root is `50` (the first value of the pre-order). The in-order list then splits the rest into the left and right subtrees, again and again. The sum of all nodes is found with a short recursive function, and it is `440` for this tree.
+
+(i) Constructing the BST
+
+Rule
+- Pre-order = Root, Left, Right. So the first value is always the root.
+- In-order = Left, Root, Right. So values before the root are in the left subtree, and values after it are in the right subtree.
+
+| Step | Root (from pre-order) | Left part (in-order) | Right part (in-order) |
+|---|---|---|---|
+| Whole tree | 50 | 10, 20, 40 | 60, 70, 90, 100 |
+| Left of 50 | 20 | 10 | 40 |
+| Right of 50 | 70 | 60 | 90, 100 |
+| Right of 70 | 90 | (empty) | 100 |
+
+```
+              50
+           /      \
+         20        70
+        /  \      /  \
+      10    40  60    90
+                        \
+                         100
+```
+
+Check
+```
+In-order  : 10, 20, 40, 50, 60, 70, 90, 100     matches (sorted, so it is a BST)
+Pre-order : 50, 20, 10, 40, 70, 60, 90, 100     matches
+```
+
+(ii) Pseudocode for the sum of all nodes
+```
+FUNCTION SumNodes(root)
+    IF root = NULL THEN
+        RETURN 0
+    END IF
+    leftSum  = SumNodes(root.left)
+    rightSum = SumNodes(root.right)
+    RETURN root.data + leftSum + rightSum
+END FUNCTION
+```
+
+How it works
+- An empty tree has sum 0. This is the base case that stops the recursion.
+- For any other node: its own value + sum of the left subtree + sum of the right subtree.
+
+Dry run
+
+| Call | Calculation | Returns |
+|---|---|---|
+| SumNodes(20) | 20 + 10 + 40 | 70 |
+| SumNodes(90) | 90 + 0 + 100 | 190 |
+| SumNodes(70) | 70 + 60 + 190 | 320 |
+| SumNodes(50) | 50 + 70 + 320 | 440 |
+
+Final answer: sum of all nodes = `440`.
+
+Points to note
+- Time is `O(n)`, because each node is visited once. Extra space is `O(h)` for the recursion stack, where `h` is the height of the tree.
+- For a BST the pre-order alone is enough, because sorting it gives the in-order.
+
+# Priority Queues & Heaps (Min/Max Heap) (10)
 
 ## 1. Max Heap Operation [a-j] show heap. *[Combined Bank Assistant Programmer 09.06.2023 CMPCT 497 (ET: N/A)]*
 
@@ -5510,7 +6263,504 @@ Answer: A heap with 11 nodes has 4 levels: levels 0, 1 and 2 are full (1 + 2 + 4
 
    *Min heap: root holds the smallest key. With 11 nodes the tree has 4 levels, the last one partly filled from the left. (Diagram: GeeksforGeeks, "Heap Data Structure".)*
 
-# Hashing & Hash Tables (7)
+## 9. 4(d) Construct a min-heap for the following array of numbers. *[46th BCS Computer Science (971) (ET: BPSC)]*
+
+   | 0 | 1 | 2 | 3 | 4 | 5 |
+   |---|---|---|---|---|---|
+   | 7 | 2 | 9 | 4 | 5 | 3 |
+
+Answer: The min-heap is [2, 4, 3, 7, 5, 9]. As a tree: root 2; children of 2 are 4 and 3; children of 4 are 7 and 5; the child of 3 is 9.
+
+Min-heap rule
+- It is a complete binary tree (filled level by level, left to right).
+- Every parent is smaller than or equal to its children. So the smallest value is at the root.
+- In the array, the children of index i are at 2i + 1 and 2i + 2.
+
+Method: build the heap by inserting the numbers one by one (heapify up)
+
+| Insert | Array after placing at the end | Swaps (child goes up while smaller than parent) | Heap after insert |
+|---|---|---|---|
+| 7 | [7] | none | [7] |
+| 2 | [7, 2] | 2 < 7, swap | [2, 7] |
+| 9 | [2, 7, 9] | 9 > 2, none | [2, 7, 9] |
+| 4 | [2, 7, 9, 4] | 4 < 7 swap; 4 > 2 stop | [2, 4, 9, 7] |
+| 5 | [2, 4, 9, 7, 5] | 5 > 4, none | [2, 4, 9, 7, 5] |
+| 3 | [2, 4, 9, 7, 5, 3] | 3 < 9 swap; 3 > 2 stop | [2, 4, 3, 7, 5, 9] |
+
+Final min-heap
+
+```
+            2
+          /   \
+         4     3
+        / \   /
+       7   5 9
+```
+
+| Index | 0 | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|---|
+| Value | 2 | 4 | 3 | 7 | 5 | 9 |
+
+Check: 2 <= 4 and 2 <= 3; 4 <= 7 and 4 <= 5; 3 <= 9. Every parent is smaller than its children, so it is a valid min-heap.
+
+Other way (bottom-up heapify) gives the same result here
+- Start at the last parent, index 2 (9): child 3 is smaller, swap: [7, 2, 3, 4, 5, 9].
+- Index 1 (2): children 4 and 5 are bigger, no swap.
+- Index 0 (7): smaller child is 2, swap: [2, 7, 3, 4, 5, 9]; then 7 has children 4 and 5, swap with 4: [2, 4, 3, 7, 5, 9].
+
+Points to note
+- Bottom-up heapify builds a heap in O(n); inserting one by one takes O(n log n).
+- A heap is not sorted. Only the root is guaranteed to be the minimum.
+
+## 10. 1(a)What is heap? Explain how heap property is maintained in binary tree. 3+5 = 8 *[BPSC (Ministry) Assistant Maintenance Engineer 2022 (ET: BPSC)]*
+
+Answer: A heap is a complete binary tree that satisfies the heap property: in a max-heap every parent is greater than or equal to its children, and in a min-heap every parent is smaller than or equal to its children. The property is kept by "heapify": after an insertion the new item moves up (heapify-up), and after deleting the root the last item placed at the root moves down (heapify-down), swapping with parent or child until the order is correct.
+
+(a) What a heap is
+- Shape rule: a complete binary tree. All levels are full except maybe the last, which is filled from the left.
+- Order rule (heap property): max-heap: parent >= children, so the largest value is at the root; min-heap: parent <= children, so the smallest value is at the root.
+- It is stored in an array: for index i, left child = 2i + 1, right child = 2i + 2, parent = (i - 1) / 2.
+- Uses: priority queue, heap sort, Dijkstra's and Prim's algorithms.
+
+![Three valid min heaps: in each tree every parent is smaller than its children, for example root 2 with children 3 and 4](images/min-heap-gfg.webp)
+
+*Valid min-heaps: every parent is smaller than its children.*
+
+(b) How the heap property is maintained
+
+Insertion (heapify-up / sift-up)
+- Put the new item at the next free place (end of the array). The shape stays complete.
+- Compare it with its parent. In a max-heap, if it is bigger, swap them.
+- Repeat until the parent is bigger or the item reaches the root.
+
+Example (max-heap): insert 60 into [50, 30, 40, 10, 20]
+
+```
+Place at end:  [50, 30, 40, 10, 20, 60]   60's parent is 40 -> swap
+               [50, 30, 60, 10, 20, 40]   60's parent is 50 -> swap
+               [60, 30, 50, 10, 20, 40]   60 is root -> stop
+```
+
+Deletion of the root (heapify-down / sift-down)
+- Remove the root. Move the last item into the root place. The shape stays complete.
+- Compare it with its children. In a max-heap, swap it with the larger child if that child is bigger.
+- Repeat until both children are smaller or it becomes a leaf.
+
+Example: delete the root from [60, 30, 50, 10, 20, 40]
+
+```
+Move last (40) to root: [40, 30, 50, 10, 20]   larger child 50 > 40 -> swap
+                        [50, 30, 40, 10, 20]   40 is now a leaf -> stop
+```
+
+Building a heap from an array
+- Call heapify-down on every non-leaf node, from the last parent up to the root. This takes O(n).
+
+| Operation | How the property is restored | Time |
+|---|---|---|
+| Insert | Heapify-up | O(log n) |
+| Delete root | Heapify-down | O(log n) |
+| Build heap | Heapify-down on all parents | O(n) |
+| Find max/min | Read the root | O(1) |
+
+Points to note
+- A heap is not a binary search tree: left and right children have no order between them.
+- Heapify moves along only one root-to-leaf path, so it costs O(height) = O(log n).
+
+# Data Structure Fundamentals (9)
+
+## 1. (ক) ডাটা স্ট্রাকচার কী? Linear এবং non-linear data structures উদাহরণসহ ব্যাখ্যা করুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 621 (ET: N/A)]*
+
+   Answer: A data structure is a way of organizing and storing data in a computer so that it can be accessed and modified efficiently. It defines the relationship between data and the operations that can be performed on it.
+
+   Linear Data Structure:
+   - Elements are arranged sequentially; each element has exactly one predecessor and one successor (except the first and last).
+   - Easy to implement because memory is inherently linear.
+   - Examples: Array, Stack (LIFO), Queue (FIFO), Linked List.
+   - Array example: `[10, 20, 30, 40]` — elements stored contiguously, accessed by index.
+
+   Non-Linear Data Structure:
+   - Elements are not in a sequence; one element can connect to multiple others.
+   - Better for representing hierarchical or network relationships.
+   - Examples: Tree, Graph, Heap.
+   - Tree example: file system directory — one parent folder has many child folders.
+
+   | Feature | Linear | Non-Linear |
+   |---|---|---|
+   | Arrangement | Sequential | Hierarchical/networked |
+   | Traversal | Single pass | Multiple passes |
+   | Memory | Contiguous or linked | Nodes with multiple links |
+   | Examples | Array, Stack, Queue | Tree, Graph |
+
+   ডেটা স্ট্রাকচারের শ্রেণিবিভাগ
+   ![A classification chart of data structures, branching into linear structures such as arrays, stacks, queues and linked lists, and non-linear structures such as trees and graphs](images/ds-classification-gfg.jpg)
+
+   ***Linear* — উপাদানগুলো একটির পর একটি সাজানো, প্রতিটির ঠিক একজন পূর্ববর্তী ও একজন পরবর্তী (Array, Stack, Queue, Linked List)। **Non-linear** — একটি উপাদানের সঙ্গে একাধিক উপাদান যুক্ত থাকতে পারে (Tree, Graph)। (Diagram: GeeksforGeeks, "Introduction to Data Structures".)*
+
+## 2. Linear Data Structure এবং Non Linear Data Structure বলতে কি বুঝায়? *[NWPGCL Assistant Manager(ICT) 2020 CMPCT 1040 (ET: DPI)]*
+
+   Answer: (Answered in English, as required for IT topics.) The distinction is about **how the elements are arranged and connected**.
+
+   **Linear data structure**
+   - The elements are arranged in a **single sequence**, one after another.
+   - Each element has **at most one predecessor and one successor**, so there is a clear "first" and "last".
+   - It has a **single level**, and the whole structure can be **traversed in one run**.
+   - Memory may be **contiguous** (array) or a **dynamic chain** (linked list).
+   - Easier to understand and implement.
+   - **Examples: Array, Stack, Queue, Linked List.**
+   ```
+   [ 10 ] -> [ 20 ] -> [ 30 ] -> [ 40 ]
+   one line, one predecessor and one successor each
+   ```
+
+   **Non-linear data structure**
+   - The elements are **not** in a sequence; they form a **hierarchy** or a **network**.
+   - One element can be connected to **many** others, so there is no single "next".
+   - It has **multiple levels**, and traversal needs **recursion or several passes**.
+   - Harder to implement, but it represents **complex relationships** that a sequence cannot.
+   - **Examples: Tree** (hierarchy), **Graph** (network), Heap.
+   ```
+            A                 A --- B
+          /   \               |  X  |
+         B     C              C --- D
+        / \
+       D   E
+       Tree                   Graph
+   ```
+
+   Comparison
+
+| Point | **Linear** | **Non-linear** |
+|---|---|---|
+| Arrangement | sequential, one after another | hierarchical or networked |
+| Levels | **single** | **multiple** |
+| Connections per element | one predecessor, one successor | **many** |
+| Traversal | one single run | multiple runs or recursion |
+| Implementation | easier | more complex |
+| Memory use | can waste space (array) or hold extra pointers | generally more efficient for complex relationships |
+| Examples | Array, Stack, Queue, Linked List | Tree, Graph, Heap |
+| Used for | sequential processing, undo/redo, print queues | file systems, social networks, routing, AI, image processing |
+
+   Points to note
+   - The quickest test: **can you visit every element by walking straight ahead once?** If yes it is linear; if you must branch or come back, it is non-linear.
+   - A **hash table** sits awkwardly between the two — it is stored in a linear array but has no meaningful order, so textbooks classify it either way.
+   - A **tree** is a special kind of **graph** — connected, with no cycle, and `V − 1` edges.
+
+   দুই শ্রেণির ছবি
+   ![Data structures classified into linear types — array, stack, queue, linked list — and non-linear types such as tree and graph](images/ds-classification-gfg.jpg)
+
+   *স্মরণ রাখার সহজ সূত্র: **একটি সরলরেখায় সাজানো যায় কি না** — যায় মানে linear, না গেলে non-linear। (Diagram: GeeksforGeeks, "Introduction to Data Structures".)*
+
+## 3. What are the operations performed on a data structure? What is Prefix, Postfix and Infix operation? *[Sonali & Janata Bank Officer (IT/ICT) 2019 CMPCT 1105 (ET: AUST)]*
+
+   Answer:
+
+   Common operations on a data structure:
+   - Traversal — visit every element exactly once.
+   - Insertion — add a new element.
+   - Deletion — remove an element.
+   - Searching — find an element by value.
+   - Sorting — arrange elements in order.
+   - Merging — combine two data structures.
+
+   Expression notations:
+
+   Infix — operator is placed between operands. This is the standard human-readable form; parentheses are needed to override precedence.
+   - Example: `A + B`, `(A + B) * C`
+
+   Prefix (Polish Notation) — operator comes before operands. No parentheses needed; evaluated right to left.
+   - Example: `+ A B`, `* + A B C`
+
+   Postfix (Reverse Polish Notation) — operator comes after operands. No parentheses needed; easy for computers using a stack.
+   - Example: `A B +`, `A B + C *`
+
+   | Notation | Operator position | Example for (A+B)*C | Uses |
+   |---|---|---|---|
+   | Infix | Between operands | `(A+B)*C` | Human use |
+   | Prefix | Before operands | `*+ABC` | Lisp, some compilers |
+   | Postfix | After operands | `AB+C*` | Stack evaluation, compilers |
+
+   Converting Infix `(A+B)*C` to Postfix: `AB+C*`
+   - Push `(`, see `A` → output `A`.
+   - See `+` → push `+`.
+   - See `B` → output `B`.
+   - See `)` → pop `+`, output `+`. Result: `AB+`.
+   - See `*` → push `*`.
+   - See `C` → output `C`.
+   - End → pop `*`. Final: `AB+C*`.
+
+## 4. (b) Implement Array List using following integer value and show operational method of the following: 52, 50, 27, 66, 82. *[BPSC Assistant Programmer (ICT) 2019 CMPCT 1139 (ET: N/A)]*
+   i) Insert data into array list
+   ii) Remove 27 from array list
+   iii) Insert 99 into 2nd position
+   iv) Show array list
+
+   Answer: An array list stores elements at contiguous index positions, starting from index 0.
+
+   i) Insert data into array list:
+   ```
+   Initial:  [ ]
+   Insert 52: [52]
+   Insert 50: [52, 50]
+   Insert 27: [52, 50, 27]
+   Insert 66: [52, 50, 27, 66]
+   Insert 82: [52, 50, 27, 66, 82]
+   Array List: Index 0→52, 1→50, 2→27, 3→66, 4→82
+   ```
+
+   ii) Remove 27 from array list:
+   - Find 27 at index 2.
+   - Shift all elements after index 2 one position left.
+   ```
+   Before: [52, 50, 27, 66, 82]
+   After:  [52, 50, 66, 82]     (size = 4)
+   ```
+
+   iii) Insert 99 into 2nd position (index 1):
+   - Shift all elements from index 1 onwards one position right.
+   - Place 99 at index 1.
+   ```
+   Before: [52, 50, 66, 82]
+   After:  [52, 99, 50, 66, 82]  (size = 5)
+   ```
+
+   iv) Show array list:
+   ```
+   Index:  0    1    2    3    4
+   Value: [52,  99,  50,  66,  82]
+   ```
+
+## 5. What is linear and Non-linear data structure? Write an example of data structure which represents logarithmic complexity? *[WZPDCL Assistant Engineer (CSE) 2019 CMPCT 1150 (ET: KUET)]*
+
+   Answer:
+
+   **Linear data structure**
+   - Elements stored in a **sequential order**, one after another. Each element has at most **one predecessor and one successor**, so there is a clear first and last.
+   - Single level; the whole structure can be traversed in **one run**.
+   - **Examples: Array, Stack, Queue, Linked List.**
+
+   **Non-linear data structure**
+   - Elements connected **hierarchically or as a network**. One element may connect to **many** others.
+   - Multiple levels; traversal needs **recursion or several passes**.
+   - **Examples: Tree, Graph, Heap.**
+
+| Point | Linear | Non-linear |
+|---|---|---|
+| Arrangement | sequential | hierarchical / networked |
+| Levels | single | multiple |
+| Traversal | one run | recursion or several passes |
+| Examples | Array, Stack, Queue, Linked List | Tree, Graph, Heap |
+
+   **A data structure with logarithmic complexity**
+   - The clearest answer is the **Binary Search Tree (BST)**: search, insert and delete each take **`O(log n)`** on a balanced tree.
+   - Why `log n`: each comparison discards **half** the remaining tree, so the number of steps equals the **height**, which is `log₂ n` when the tree is balanced.
+
+| Structure | Operation | Complexity |
+|---|---|---|
+| **Binary Search Tree** (balanced) | search / insert / delete | **`O(log n)`** |
+| **AVL / Red-Black tree** | the same, **guaranteed** | **`O(log n)`** |
+| **B-Tree / B+ Tree** (database indexes) | search / insert / delete | **`O(log n)`** |
+| **Heap** | insert, extract-min/max | **`O(log n)`** |
+| (Binary search on a sorted array) | search | `O(log n)` — an *algorithm*, not a structure |
+
+   Example — searching for 40 in a balanced BST
+   ```
+             50
+            /  \
+          30    70
+         /  \
+       20    40
+
+   compare 40 with 50  ->  40 < 50, go LEFT
+   compare 40 with 30  ->  40 > 30, go RIGHT
+   compare 40 with 40  ->  FOUND
+   3 comparisons for 5 nodes; for 1,000,000 nodes it would be about 20
+   ```
+
+   Points to note
+   - **A plain BST is only `O(log n)` while it stays balanced.** Inserting sorted data turns it into a linked list and search degrades to **`O(n)`** — which is exactly why **AVL** and **Red-Black** trees exist, as they rebalance automatically and guarantee the `O(log n)`.
+   - **B-trees** are the structure behind almost every database index, because they keep the height tiny and so minimise **disk reads**, which is what actually costs time there.
+
+   Linear and non-linear side by side
+   ![Data structures classified as linear (array, stack, queue, linked list) or non-linear (tree, graph)](images/ds-classification-gfg.jpg)
+
+   *Trees and graphs are the standard non-linear examples; a file system directory tree is the everyday one. (Diagram: GeeksforGeeks, "Introduction to Data Structures".)*
+
+## 6. Difference between linear and nonlinear data structure. *[Palli Sanchay Bank Assistant Database Administrator 2018 CMPCT 1169 (ET: N/A)]*
+
+   Answer:
+
+| Feature | **Linear Data Structure** | **Non-Linear Data Structure** |
+|---|---|---|
+| **Arrangement** | sequential — one element after another | **hierarchical or networked** |
+| **Relationship** | each element has **one** predecessor and **one** successor | one element can have **many** predecessors and successors |
+| **Levels** | **single** level | **multiple** levels |
+| **Memory** | contiguous (array) or a dynamic chain (linked list) | nodes holding **multiple pointers** |
+| **Traversal** | **one single pass** covers every element | needs **recursion or several passes** |
+| **Implementation** | simpler | more complex |
+| **Memory efficiency** | can waste space (a fixed array) | generally better for complex relationships |
+| **Time efficiency** | less efficient once the data has complex relationships | more efficient for hierarchical and networked data |
+| **Insert / delete** | may need shifting (array) | pointer updates only |
+| **Examples** | **Array, Stack, Queue, Linked List** | **Tree, Graph, Heap** |
+| **Use cases** | sequential processing, undo/redo, print queues, expression evaluation | file systems, social networks, routing algorithms, AI, image processing, database indexes |
+
+   The difference in a picture
+   ```
+   LINEAR                            NON-LINEAR
+
+   [10]->[20]->[30]->[40]                   A                  A --- B
+                                          /   \                |  X  |
+   one path, start to end                B     C               C --- D
+                                        / \
+                                       D   E
+                                     TREE                   GRAPH
+                                   (hierarchy)             (network)
+   ```
+
+   Why the distinction matters
+   - It decides **which problems the structure can model**. A list of students is linear; an organisation chart, a family tree, a road map or a social network is **not** — a sequence simply cannot express "this element connects to three others".
+   - It also decides **how you traverse**. A linear structure needs a single `for` loop; a non-linear one needs **DFS or BFS**.
+
+   Points to note
+   - The quickest test: **can you visit every element by walking straight ahead once?** Yes → linear. If you must branch, or come back to a fork, it is non-linear.
+   - A **hash table** is the awkward case: it lives in a linear array but has no meaningful order, so books classify it either way.
+   - A **tree** is a special **graph** — connected, acyclic, with exactly `V − 1` edges.
+
+   The classification
+   ![A tree chart dividing data structures into linear and non-linear categories, with arrays, stacks, queues and linked lists on one side and trees and graphs on the other](images/ds-classification-gfg.jpg)
+
+   *A linear structure can be traversed completely in one pass; a non-linear one cannot, because a node may have many neighbours and the traversal has to choose. (Diagram: GeeksforGeeks, "Introduction to Data Structures".)*
+
+## 7. 4(a) Differentiate between linear and non-linear data structures. Explain their use cases. 3 *[46th BCS Computer Science (971) (ET: BPSC)]*
+
+Answer: In a linear data structure the elements are stored one after another in a single sequence, so each element has one previous and one next element (array, linked list, stack, queue). In a non-linear data structure the elements are arranged in levels or networks, so one element can link to many others (tree, graph, heap). Linear ones are used for simple lists and ordered processing; non-linear ones for hierarchies and networks.
+
+| Point | Linear data structure | Non-linear data structure |
+|---|---|---|
+| Arrangement | In a single line (sequence) | In levels (hierarchy) or as a network |
+| Links of one element | One before, one after | Can connect to many elements |
+| Levels | Single level | Many levels |
+| Traversal | All elements in one run | Needs special methods (inorder, BFS, DFS) |
+| Implementation | Easy | Harder |
+| Memory use | Can waste memory (fixed-size array) | Uses memory more flexibly |
+| Examples | Array, linked list, stack, queue | Tree, graph, heap, trie |
+
+Use cases of linear data structures
+- `Array`: storing marks of 60 students, image pixels, lookup tables. Fast access by index.
+- `Linked list`: music playlist, undo history, lists that grow and shrink often.
+- `Stack` (LIFO): undo in a text editor, function calls, browser back button, expression conversion.
+- `Queue` (FIFO): printer jobs, CPU scheduling, customers at a bank counter, BFS.
+
+Use cases of non-linear data structures
+- `Tree`: file and folder system, HTML DOM, organisation chart.
+- `Binary search tree` / `B-tree`: fast searching and database indexing.
+- `Heap`: priority queue, heap sort, Dijkstra's algorithm.
+- `Graph`: road maps and GPS shortest path, social networks (friends), computer networks, web page links.
+
+Points to note
+- Pick linear when data is a simple ordered list; pick non-linear when data has parent-child or many-to-many links.
+- Searching a balanced tree takes O(log n), but searching an unsorted linear list takes O(n).
+
+## 8. 4 (b) Consider a 2-D array, A stored with row-major organization. If its base address starts with value 1000, and every element of that array requires 4 bytes of space. answer the following questions: 9 *[46th BCS Computer Science (971) (ET: BPSC)]*
+
+   i) Write a formula to calculate the address of the element A [1] [1], where i is row and j is column.
+   ii) What will be the address of the element if f = 2 and 3 in a 5 x 8 array.
+   iii) Transform the equation if the array is organized in the column-major way.
+
+Answer: (i) Row-major address: Address of A[i][j] = B + W x (i x N + j), here 1000 + 4 x (8i + j) for a 5 x 8 array (indices from 0). (ii) For i = 2, j = 3: 1000 + 4 x (2 x 8 + 3) = 1076. (iii) Column-major: Address of A[i][j] = B + W x (j x M + i), here 1000 + 4 x (5j + i); for i = 2, j = 3 it gives 1068.
+
+(The question prints "A [1] [1]" and "f = 2 and 3"; from the words "where i is row and j is column" they mean A[i][j] with i = 2 and j = 3.)
+
+Given
+```
+Base address B = 1000
+Element size W = 4 bytes
+Array size     = M x N = 5 rows x 8 columns
+Indices start at 0 (as in C)
+```
+
+(i) Formula in row-major order
+
+In row-major order the whole row 0 is stored first, then row 1, and so on. To reach A[i][j], we skip i full rows (each of N elements) and then j elements in that row.
+
+```
+Address(A[i][j]) = B + W x (i x N + j)
+                 = 1000 + 4 x (8i + j)
+```
+
+(ii) Address of A[2][3] in a 5 x 8 array
+
+```
+Elements before it = i x N + j = 2 x 8 + 3 = 19
+Address = 1000 + 4 x 19 = 1000 + 76 = 1076
+```
+
+(iii) Formula in column-major order
+
+Now column 0 is stored first, then column 1, and so on. We skip j full columns (each of M elements) and then i elements in that column.
+
+```
+Address(A[i][j]) = B + W x (j x M + i)
+                 = 1000 + 4 x (5j + i)
+A[2][3]: 1000 + 4 x (3 x 5 + 2) = 1000 + 4 x 17 = 1068
+```
+
+If the indices start at 1 (lower bound Lr = Lc = 1)
+
+| Order | General formula | A[2][3] |
+|---|---|---|
+| Row-major | B + W x ((i - Lr) x N + (j - Lc)) | 1000 + 4 x (1 x 8 + 2) = 1040 |
+| Column-major | B + W x ((j - Lc) x M + (i - Lr)) | 1000 + 4 x (2 x 5 + 1) = 1044 |
+
+Final answer: 0-based: row-major 1076, column-major 1068 (1-based: 1040 and 1044).
+
+Points to note
+- Row-major uses N (number of columns); column-major uses M (number of rows). Mixing them up is the most common mistake.
+- C and Java store arrays in row-major order; FORTRAN and MATLAB use column-major order.
+- Always state whether you count indices from 0 or from 1, because the answer changes.
+
+## 9. 3 (b) Suppose you are given an array of 100 integer elements in a 16-bit processor. The base address of the array is 2000H (say). Now answer the following: (i) Find the amount of memory space required in order to store the array. (ii) Find the address of 50th element of the array. 4 marks *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+Answer: (i) On a 16-bit processor an integer takes 2 bytes, so 100 integers need 100 x 2 = 200 bytes (C8H bytes). (ii) The 50th element is at 2000H + (50 - 1) x 2 = 2000H + 98 = 2000H + 62H = 2062H.
+
+Given
+```
+Number of elements n = 100
+Size of one integer on a 16-bit processor W = 16 bits = 2 bytes
+Base address B = 2000H
+```
+
+(i) Memory needed
+```
+Memory = n x W = 100 x 2 = 200 bytes
+200 in hex = C8H
+So the array uses addresses 2000H to 20C7H
+```
+
+(ii) Address of the 50th element
+
+Formula for a 1-D array:
+```
+Address of k-th element (counting from 1) = B + (k - 1) x W
+```
+Put in the numbers:
+```
+Address = 2000H + (50 - 1) x 2
+        = 2000H + 98 (decimal)
+        = 2000H + 62H
+        = 2062H
+```
+
+Check: the 1st element is at 2000H, the 2nd at 2002H, ... each step adds 2. The 50th is 49 steps after the first: 49 x 2 = 98 = 62H, so 2062H.
+
+Final answer: (i) 200 bytes; (ii) 2062H.
+
+Points to note
+- "50th element" means index 49 when counting from 0 (A[49] in C). If an exam means A[50] with 0-based counting, the answer is 2000H + 50 x 2 = 2064H. Say which one you use.
+- Convert the offset to hexadecimal before adding it to a hex base address: 98 decimal = 62H, not 98H.
+- On a 32-bit or 64-bit system an int usually takes 4 bytes, so the answers would change.
+
+# Hashing & Hash Tables (8)
 
 ## 1. (b) What is hash table? What are the advantages of using hash table. *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 BTBX 65-66 (ET: BPSC)]*
 
@@ -5946,7 +7196,70 @@ Answer: The suitable data structure is a `hash table` (also called a hash map or
    When a hash table is `not` the right answer
    - If the data must be kept `sorted`, or range queries such as "all keys between 20 and 40" are needed, a hash table cannot help — it has no ordering at all. A balanced BST or a B+ tree is the correct choice there.
 
-# Queue (6)
+## 8. 4.(b) হ্যাশিং কি? তিনটি হ্যাশিং টেকনিকের নাম লিখ। *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 (ET: BUET)]*
+
+Answer: (Answered in English, as required for IT topics.) Hashing is a technique that changes a key into a table position (index) with a formula called a `hash function`, so data can be stored and found directly, in `O(1)` time on average. Three hashing techniques are the `Division method`, the `Mid-square method` and the `Folding method`.
+
+What hashing is
+- Hashing stores each item at a position that is calculated from its key. We do not search for the place. We compute it.
+- `Hash function`: the formula that turns a key into an index, written `h(key)`.
+- `Hash table`: the array that holds the items.
+- `Hash value`: the index the hash function gives.
+- `Collision`: two different keys get the same index.
+
+```
+  key          hash function              hash table (size 11)
+                                          +-----+------+
+  25  ----->  h(25) = 25 mod 11 = 3 ----> |  3  |  25  |
+  50  ----->  h(50) = 50 mod 11 = 6 ----> |  6  |  50  |
+  73  ----->  h(73) = 73 mod 11 = 7 ----> |  7  |  73  |
+                                          +-----+------+
+```
+
+In simple words: it is like a hostel where your room number is made from your roll number. The warden goes straight to your room. He does not knock on every door.
+
+Why we use it: search, insert and delete take `O(1)` time on average. A linear search needs `O(n)` and a binary search needs `O(log n)`.
+
+Three hashing techniques (methods to build a hash function)
+
+(a) Division method
+```
+h(k) = k mod m        (m = table size)
+```
+- Divide the key by the table size. The remainder is the index.
+- Example: m = 11, k = 25, so h(25) = 25 mod 11 = 3.
+- Choose m as a prime number that is not close to a power of 2. Then keys spread out better.
+
+(b) Mid-square method
+- Square the key and take some digits from the middle of the result.
+- Example: table of 100 slots, so we need 2 digits.
+```
+k   = 4567
+k^2 = 20857489
+middle two digits -> 57
+h(4567) = 57
+```
+- The middle digits depend on all digits of the key, so the spread is good.
+
+(c) Folding method
+- Cut the key into equal parts, add the parts, then keep as many digits as the table needs.
+- Example: table of 1000 slots, parts of 3 digits.
+```
+k     = 123456789
+parts = 123 | 456 | 789
+sum   = 123 + 456 + 789 = 1368
+h(k)  = 1368 mod 1000 = 368
+```
+- It works well for long keys such as phone numbers and account numbers.
+
+A fourth method often named is the `Multiplication method`: `h(k) = floor(m * (k * A mod 1))`, where `A` is a constant between 0 and 1 (about 0.618).
+
+Points to note
+- A collision is normal. Example: with mod 11, keys 25 and 36 both give index 3. It is solved by `separate chaining` (a linked list in each slot) or `open addressing` (`linear probing`, `quadratic probing`, `double hashing`). Some books call these "collision resolution techniques". Do not mix them with the hash function methods above.
+- A good hash function is fast, uses the whole key and spreads keys evenly over the table.
+- Uses of hashing: dictionaries and sets, database indexing, symbol tables in compilers, caches and password storage.
+
+# Queue (7)
 
 ## 1. Why is a Circular Queue preferred over a Linear Queue in many operating systems? Explain with one example. [SO IT 25-07-2026]
 
@@ -6240,271 +7553,55 @@ Answer: The suitable data structure is a `hash table` (also called a hash map or
 
    *Two ends, two jobs: **enqueue** at the rear, **dequeue** at the front. Both are O(1). (Diagram: GeeksforGeeks, "Queue Data Structure".)*
 
-# Data Structure Fundamentals (6)
+## 7. You have two stacks. Explain the logic required to implement a Queue (FIFO) using only these two stacks. *[Combined Bank Assistant Programmer 17.01.2026]*
 
-## 1. (ক) ডাটা স্ট্রাকচার কী? Linear এবং non-linear data structures উদাহরণসহ ব্যাখ্যা করুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 621 (ET: N/A)]*
+Answer: Use one stack (`S1`, the "in" stack) for enqueue and the other (`S2`, the "out" stack) for dequeue. Enqueue always pushes onto `S1`. For dequeue, if `S2` is empty, pop every element from `S1` and push it onto `S2`; this reverses the order, so the oldest element comes to the top of `S2`. Then pop from `S2`. This gives FIFO order using only stack operations.
 
-   Answer: A data structure is a way of organizing and storing data in a computer so that it can be accessed and modified efficiently. It defines the relationship between data and the operations that can be performed on it.
+Why it works
+- A stack is LIFO: it reverses order.
+- Reversing twice gives the original order back. Moving elements from `S1` to `S2` is the second reversal, so the first element inserted becomes the first one removed (FIFO).
 
-   Linear Data Structure:
-   - Elements are arranged sequentially; each element has exactly one predecessor and one successor (except the first and last).
-   - Easy to implement because memory is inherently linear.
-   - Examples: Array, Stack (LIFO), Queue (FIFO), Linked List.
-   - Array example: `[10, 20, 30, 40]` — elements stored contiguously, accessed by index.
+Algorithm
+```text
+enqueue(x):
+    push x onto S1
 
-   Non-Linear Data Structure:
-   - Elements are not in a sequence; one element can connect to multiple others.
-   - Better for representing hierarchical or network relationships.
-   - Examples: Tree, Graph, Heap.
-   - Tree example: file system directory — one parent folder has many child folders.
+dequeue():
+    if S1 and S2 are both empty: report "queue is empty"
+    if S2 is empty:
+        while S1 is not empty:
+            push (pop S1) onto S2
+    return pop S2
+```
 
-   | Feature | Linear | Non-Linear |
-   |---|---|---|
-   | Arrangement | Sequential | Hierarchical/networked |
-   | Traversal | Single pass | Multiple passes |
-   | Memory | Contiguous or linked | Nodes with multiple links |
-   | Examples | Array, Stack, Queue | Tree, Graph |
+Dry run: enqueue 1, 2, 3, then dequeue, enqueue 4, dequeue, dequeue
 
-   ডেটা স্ট্রাকচারের শ্রেণিবিভাগ
-   ![A classification chart of data structures, branching into linear structures such as arrays, stacks, queues and linked lists, and non-linear structures such as trees and graphs](images/ds-classification-gfg.jpg)
+| Operation | S1 (top at right) | S2 (top at right) | Output |
+|---|---|---|---|
+| enqueue 1 | 1 | empty | |
+| enqueue 2 | 1 2 | empty | |
+| enqueue 3 | 1 2 3 | empty | |
+| dequeue | empty | 3 2 1 then pop | 1 |
+| enqueue 4 | 4 | 3 2 | |
+| dequeue | 4 | 3 2 then pop | 2 |
+| dequeue | 4 | 3 then pop | 3 |
 
-   ***Linear* — উপাদানগুলো একটির পর একটি সাজানো, প্রতিটির ঠিক একজন পূর্ববর্তী ও একজন পরবর্তী (Array, Stack, Queue, Linked List)। **Non-linear** — একটি উপাদানের সঙ্গে একাধিক উপাদান যুক্ত থাকতে পারে (Tree, Graph)। (Diagram: GeeksforGeeks, "Introduction to Data Structures".)*
+The output `1, 2, 3` is the insertion order, so the structure behaves as a queue. Note that at the second dequeue `S2` was not empty, so nothing was moved; element 4 waits in `S1`.
 
-## 2. Linear Data Structure এবং Non Linear Data Structure বলতে কি বুঝায়? *[NWPGCL Assistant Manager(ICT) 2020 CMPCT 1040 (ET: DPI)]*
+Complexity
+- Enqueue: `O(1)`.
+- Dequeue: `O(n)` in the worst case (when `S2` is empty and all elements move), but amortized `O(1)`, because each element is pushed and popped at most twice in its whole life.
+- Space: `O(n)`.
 
-   Answer: (Answered in English, as required for IT topics.) The distinction is about **how the elements are arranged and connected**.
+Another method (costly enqueue)
+- On enqueue, move all of `S1` to `S2`, push the new element onto `S1`, then move everything back. The oldest element then always stays on top of `S1`, so dequeue is just `pop S1`.
+- Enqueue becomes `O(n)` and dequeue `O(1)`. The first method is usually better.
 
-   **Linear data structure**
-   - The elements are arranged in a **single sequence**, one after another.
-   - Each element has **at most one predecessor and one successor**, so there is a clear "first" and "last".
-   - It has a **single level**, and the whole structure can be **traversed in one run**.
-   - Memory may be **contiguous** (array) or a **dynamic chain** (linked list).
-   - Easier to understand and implement.
-   - **Examples: Array, Stack, Queue, Linked List.**
-   ```
-   [ 10 ] -> [ 20 ] -> [ 30 ] -> [ 40 ]
-   one line, one predecessor and one successor each
-   ```
+Points to note
+- Move elements from `S1` to `S2` only when `S2` is empty. Moving while `S2` still holds elements breaks the FIFO order.
+- The queue is empty only when both stacks are empty.
 
-   **Non-linear data structure**
-   - The elements are **not** in a sequence; they form a **hierarchy** or a **network**.
-   - One element can be connected to **many** others, so there is no single "next".
-   - It has **multiple levels**, and traversal needs **recursion or several passes**.
-   - Harder to implement, but it represents **complex relationships** that a sequence cannot.
-   - **Examples: Tree** (hierarchy), **Graph** (network), Heap.
-   ```
-            A                 A --- B
-          /   \               |  X  |
-         B     C              C --- D
-        / \
-       D   E
-       Tree                   Graph
-   ```
-
-   Comparison
-
-| Point | **Linear** | **Non-linear** |
-|---|---|---|
-| Arrangement | sequential, one after another | hierarchical or networked |
-| Levels | **single** | **multiple** |
-| Connections per element | one predecessor, one successor | **many** |
-| Traversal | one single run | multiple runs or recursion |
-| Implementation | easier | more complex |
-| Memory use | can waste space (array) or hold extra pointers | generally more efficient for complex relationships |
-| Examples | Array, Stack, Queue, Linked List | Tree, Graph, Heap |
-| Used for | sequential processing, undo/redo, print queues | file systems, social networks, routing, AI, image processing |
-
-   Points to note
-   - The quickest test: **can you visit every element by walking straight ahead once?** If yes it is linear; if you must branch or come back, it is non-linear.
-   - A **hash table** sits awkwardly between the two — it is stored in a linear array but has no meaningful order, so textbooks classify it either way.
-   - A **tree** is a special kind of **graph** — connected, with no cycle, and `V − 1` edges.
-
-   দুই শ্রেণির ছবি
-   ![Data structures classified into linear types — array, stack, queue, linked list — and non-linear types such as tree and graph](images/ds-classification-gfg.jpg)
-
-   *স্মরণ রাখার সহজ সূত্র: **একটি সরলরেখায় সাজানো যায় কি না** — যায় মানে linear, না গেলে non-linear। (Diagram: GeeksforGeeks, "Introduction to Data Structures".)*
-
-## 3. What are the operations performed on a data structure? What is Prefix, Postfix and Infix operation? *[Sonali & Janata Bank Officer (IT/ICT) 2019 CMPCT 1105 (ET: AUST)]*
-
-   Answer:
-
-   Common operations on a data structure:
-   - Traversal — visit every element exactly once.
-   - Insertion — add a new element.
-   - Deletion — remove an element.
-   - Searching — find an element by value.
-   - Sorting — arrange elements in order.
-   - Merging — combine two data structures.
-
-   Expression notations:
-
-   Infix — operator is placed between operands. This is the standard human-readable form; parentheses are needed to override precedence.
-   - Example: `A + B`, `(A + B) * C`
-
-   Prefix (Polish Notation) — operator comes before operands. No parentheses needed; evaluated right to left.
-   - Example: `+ A B`, `* + A B C`
-
-   Postfix (Reverse Polish Notation) — operator comes after operands. No parentheses needed; easy for computers using a stack.
-   - Example: `A B +`, `A B + C *`
-
-   | Notation | Operator position | Example for (A+B)*C | Uses |
-   |---|---|---|---|
-   | Infix | Between operands | `(A+B)*C` | Human use |
-   | Prefix | Before operands | `*+ABC` | Lisp, some compilers |
-   | Postfix | After operands | `AB+C*` | Stack evaluation, compilers |
-
-   Converting Infix `(A+B)*C` to Postfix: `AB+C*`
-   - Push `(`, see `A` → output `A`.
-   - See `+` → push `+`.
-   - See `B` → output `B`.
-   - See `)` → pop `+`, output `+`. Result: `AB+`.
-   - See `*` → push `*`.
-   - See `C` → output `C`.
-   - End → pop `*`. Final: `AB+C*`.
-
-## 4. (b) Implement Array List using following integer value and show operational method of the following: 52, 50, 27, 66, 82. *[BPSC Assistant Programmer (ICT) 2019 CMPCT 1139 (ET: N/A)]*
-   i) Insert data into array list
-   ii) Remove 27 from array list
-   iii) Insert 99 into 2nd position
-   iv) Show array list
-
-   Answer: An array list stores elements at contiguous index positions, starting from index 0.
-
-   i) Insert data into array list:
-   ```
-   Initial:  [ ]
-   Insert 52: [52]
-   Insert 50: [52, 50]
-   Insert 27: [52, 50, 27]
-   Insert 66: [52, 50, 27, 66]
-   Insert 82: [52, 50, 27, 66, 82]
-   Array List: Index 0→52, 1→50, 2→27, 3→66, 4→82
-   ```
-
-   ii) Remove 27 from array list:
-   - Find 27 at index 2.
-   - Shift all elements after index 2 one position left.
-   ```
-   Before: [52, 50, 27, 66, 82]
-   After:  [52, 50, 66, 82]     (size = 4)
-   ```
-
-   iii) Insert 99 into 2nd position (index 1):
-   - Shift all elements from index 1 onwards one position right.
-   - Place 99 at index 1.
-   ```
-   Before: [52, 50, 66, 82]
-   After:  [52, 99, 50, 66, 82]  (size = 5)
-   ```
-
-   iv) Show array list:
-   ```
-   Index:  0    1    2    3    4
-   Value: [52,  99,  50,  66,  82]
-   ```
-
-## 5. What is linear and Non-linear data structure? Write an example of data structure which represents logarithmic complexity? *[WZPDCL Assistant Engineer (CSE) 2019 CMPCT 1150 (ET: KUET)]*
-
-   Answer:
-
-   **Linear data structure**
-   - Elements stored in a **sequential order**, one after another. Each element has at most **one predecessor and one successor**, so there is a clear first and last.
-   - Single level; the whole structure can be traversed in **one run**.
-   - **Examples: Array, Stack, Queue, Linked List.**
-
-   **Non-linear data structure**
-   - Elements connected **hierarchically or as a network**. One element may connect to **many** others.
-   - Multiple levels; traversal needs **recursion or several passes**.
-   - **Examples: Tree, Graph, Heap.**
-
-| Point | Linear | Non-linear |
-|---|---|---|
-| Arrangement | sequential | hierarchical / networked |
-| Levels | single | multiple |
-| Traversal | one run | recursion or several passes |
-| Examples | Array, Stack, Queue, Linked List | Tree, Graph, Heap |
-
-   **A data structure with logarithmic complexity**
-   - The clearest answer is the **Binary Search Tree (BST)**: search, insert and delete each take **`O(log n)`** on a balanced tree.
-   - Why `log n`: each comparison discards **half** the remaining tree, so the number of steps equals the **height**, which is `log₂ n` when the tree is balanced.
-
-| Structure | Operation | Complexity |
-|---|---|---|
-| **Binary Search Tree** (balanced) | search / insert / delete | **`O(log n)`** |
-| **AVL / Red-Black tree** | the same, **guaranteed** | **`O(log n)`** |
-| **B-Tree / B+ Tree** (database indexes) | search / insert / delete | **`O(log n)`** |
-| **Heap** | insert, extract-min/max | **`O(log n)`** |
-| (Binary search on a sorted array) | search | `O(log n)` — an *algorithm*, not a structure |
-
-   Example — searching for 40 in a balanced BST
-   ```
-             50
-            /  \
-          30    70
-         /  \
-       20    40
-
-   compare 40 with 50  ->  40 < 50, go LEFT
-   compare 40 with 30  ->  40 > 30, go RIGHT
-   compare 40 with 40  ->  FOUND
-   3 comparisons for 5 nodes; for 1,000,000 nodes it would be about 20
-   ```
-
-   Points to note
-   - **A plain BST is only `O(log n)` while it stays balanced.** Inserting sorted data turns it into a linked list and search degrades to **`O(n)`** — which is exactly why **AVL** and **Red-Black** trees exist, as they rebalance automatically and guarantee the `O(log n)`.
-   - **B-trees** are the structure behind almost every database index, because they keep the height tiny and so minimise **disk reads**, which is what actually costs time there.
-
-   Linear and non-linear side by side
-   ![Data structures classified as linear (array, stack, queue, linked list) or non-linear (tree, graph)](images/ds-classification-gfg.jpg)
-
-   *Trees and graphs are the standard non-linear examples; a file system directory tree is the everyday one. (Diagram: GeeksforGeeks, "Introduction to Data Structures".)*
-
-## 6. Difference between linear and nonlinear data structure. *[Palli Sanchay Bank Assistant Database Administrator 2018 CMPCT 1169 (ET: N/A)]*
-
-   Answer:
-
-| Feature | **Linear Data Structure** | **Non-Linear Data Structure** |
-|---|---|---|
-| **Arrangement** | sequential — one element after another | **hierarchical or networked** |
-| **Relationship** | each element has **one** predecessor and **one** successor | one element can have **many** predecessors and successors |
-| **Levels** | **single** level | **multiple** levels |
-| **Memory** | contiguous (array) or a dynamic chain (linked list) | nodes holding **multiple pointers** |
-| **Traversal** | **one single pass** covers every element | needs **recursion or several passes** |
-| **Implementation** | simpler | more complex |
-| **Memory efficiency** | can waste space (a fixed array) | generally better for complex relationships |
-| **Time efficiency** | less efficient once the data has complex relationships | more efficient for hierarchical and networked data |
-| **Insert / delete** | may need shifting (array) | pointer updates only |
-| **Examples** | **Array, Stack, Queue, Linked List** | **Tree, Graph, Heap** |
-| **Use cases** | sequential processing, undo/redo, print queues, expression evaluation | file systems, social networks, routing algorithms, AI, image processing, database indexes |
-
-   The difference in a picture
-   ```
-   LINEAR                            NON-LINEAR
-
-   [10]->[20]->[30]->[40]                   A                  A --- B
-                                          /   \                |  X  |
-   one path, start to end                B     C               C --- D
-                                        / \
-                                       D   E
-                                     TREE                   GRAPH
-                                   (hierarchy)             (network)
-   ```
-
-   Why the distinction matters
-   - It decides **which problems the structure can model**. A list of students is linear; an organisation chart, a family tree, a road map or a social network is **not** — a sequence simply cannot express "this element connects to three others".
-   - It also decides **how you traverse**. A linear structure needs a single `for` loop; a non-linear one needs **DFS or BFS**.
-
-   Points to note
-   - The quickest test: **can you visit every element by walking straight ahead once?** Yes → linear. If you must branch, or come back to a fork, it is non-linear.
-   - A **hash table** is the awkward case: it lives in a linear array but has no meaningful order, so books classify it either way.
-   - A **tree** is a special **graph** — connected, acyclic, with exactly `V − 1` edges.
-
-   The classification
-   ![A tree chart dividing data structures into linear and non-linear categories, with arrays, stacks, queues and linked lists on one side and trees and graphs on the other](images/ds-classification-gfg.jpg)
-
-   *A linear structure can be traversed completely in one pass; a non-linear one cannot, because a node may have many neighbours and the traversal has to choose. (Diagram: GeeksforGeeks, "Introduction to Data Structures".)*
-
-# Tree Data Structures (BST, AVL, B-Tree, Heaps) (2)
+# Tree Data Structures (BST, AVL, B-Tree, Heaps) (3)
 
 ## 1. Compare an Interface and an Abstract Class in OOP. (05) *[BREB Assistant Programmer 21.12.2025 BTBX 314]*
 
@@ -6632,6 +7729,48 @@ Answer: (This is an object-oriented programming question that appears inside the
     Points to note
     - A class with **even one** abstract method **must** be declared `abstract`, and an abstract class **cannot be instantiated** — `new Vehicle()` is a compile error.
     - Use an **abstract class** for closely related classes that share code; use an **interface** for unrelated classes that share only a behaviour.
+
+## 3. In a B+ tree, each node can have a maximum of 4 child pointers (order m = 4).From height 0 to height 2 (where height 0 is the root), what is the maximum number of keys that can be stored across all nodes in the tree? *[Combined Bank Assistant Programmer 22.05.2026]*
+
+Answer: 63 keys. With order `m = 4`, a node can hold at most `m - 1 = 3` keys. A full tree with levels 0, 1 and 2 has `1 + 4 + 16 = 21` nodes, so it can store `21 x 3 = 63` keys.
+
+Key rules of a B+ tree of order m
+- A node has at most `m` child pointers.
+- A node with `k` children holds `k - 1` keys, so the maximum is `m - 1` keys per node.
+- All leaves are at the same level. In a B+ tree all data keys are in the leaves; internal nodes keep copies of keys only to guide the search.
+
+Formula
+```text
+Max nodes at level i         = m^i
+Max keys per node            = m - 1
+Max keys up to height h      = (m - 1) x (m^0 + m^1 + ... + m^h) = m^(h+1) - 1
+```
+
+Step by step (m = 4, h = 2)
+
+| Level (height) | Max nodes | Max keys at this level |
+|---|---|---|
+| 0 (root) | `4^0 = 1` | `1 x 3 = 3` |
+| 1 | `4^1 = 4` | `4 x 3 = 12` |
+| 2 (leaves) | `4^2 = 16` | `16 x 3 = 48` |
+| Total | 21 | 63 |
+
+Check with the formula: `4^(2+1) - 1 = 64 - 1 = 63`.
+
+Final answer: 63 keys across all nodes.
+
+```text
+                      [k k k]                         level 0 : 1 node
+        /          /          \          \
+   [k k k]     [k k k]     [k k k]     [k k k]        level 1 : 4 nodes
+   / | | \     / | | \     / | | \     / | | \
+  16 leaf nodes, each [k k k]                         level 2 : 16 nodes
+```
+
+Points to note
+- The question asks for keys stored in all nodes, so internal-node keys are counted too (63).
+- If only distinct data keys (the leaves of a B+ tree) were asked, the answer would be `16 x 3 = 48`, because internal keys are copies of leaf keys.
+- "Order" here means the maximum number of children (Knuth's definition). Some books define order differently, so always read the question's own definition.
 
 # Linear Data Structures (Arrays, Stacks, Queues, Linked Lists) (2)
 

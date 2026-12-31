@@ -1,13 +1,13 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 213 questions
+**Table of Contents** — 7 subtopics · 219 questions
 
-- [Hardware Components & Peripherals (73)](#hardware-components--peripherals-73)
-  - [Hardware Components & Peripherals (72)](#hardware-components--peripherals-72)
+- [Hardware Components & Peripherals (75)](#hardware-components--peripherals-75)
+  - [Hardware Components & Peripherals (74)](#hardware-components--peripherals-74)
   - [Off-topic / Misplaced Questions (1)](#off-topic--misplaced-questions-1)
 - [Software Types & Classification (48)](#software-types--classification-48)
-- [Computer Fundamentals & Generations (33)](#computer-fundamentals--generations-33)
-- [ICT & Emerging Technology (29)](#ict--emerging-technology-29)
-- [Acronyms & Abbreviations (21)](#acronyms--abbreviations-21)
+- [Computer Fundamentals & Generations (34)](#computer-fundamentals--generations-34)
+- [ICT & Emerging Technology (30)](#ict--emerging-technology-30)
+- [Acronyms & Abbreviations (23)](#acronyms--abbreviations-23)
 - [Keyboard Shortcuts (7)](#keyboard-shortcuts-7)
 - [Number Systems & Data Representation (2)](#number-systems--data-representation-2)
 
@@ -15,9 +15,9 @@
 
 ---
 
-## Hardware Components & Peripherals (73)
+## Hardware Components & Peripherals (75)
 
-### Hardware Components & Peripherals (72)
+### Hardware Components & Peripherals (74)
 
 1. **Which component regulates the voltage supplied to computer components?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) RAM  
@@ -2523,6 +2523,93 @@
    </blockquote>
    </details>
 
+72. **What type of memory is ROM?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+   A) Non-volatile  
+   B) Volatile  
+   C) Virtual  
+   D) Cache
+
+   answer: A — Non-volatile  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: A) Non-volatile.** ROM (Read-Only Memory) keeps its data even when the power is switched off, so it is non-volatile memory.
+
+   **What is ROM?** ROM is a memory chip on the motherboard that stores permanent instructions, mainly the **firmware** that starts the computer (BIOS/UEFI and the POST self-test). Data is written into it once (at the factory or by a special process), and the computer normally only **reads** it.
+
+   **Volatile vs non-volatile**
+
+   | Point | Volatile memory | Non-volatile memory |
+   |---|---|---|
+   | Data after power off | Lost | Kept |
+   | Examples | RAM (DRAM, SRAM), cache, registers | ROM, PROM, EPROM, EEPROM, flash, SSD, HDD |
+   | Use | Temporary working data | Permanent storage, firmware |
+
+   **Why the other options are wrong**
+
+   - **B) Volatile** – this describes **RAM**, which loses its content when power goes off. ROM does not.
+   - **C) Virtual** – virtual memory is a technique where the operating system uses part of the **hard disk/SSD** as an extension of RAM. It is not a type of chip like ROM.
+   - **D) Cache** – cache is a small, very fast **volatile** memory (made of SRAM) between the CPU and RAM. ROM is not a cache.
+
+   **Types of ROM (remember for the exam)**
+
+   - **MROM (Mask ROM):** data written at manufacture; cannot be changed.
+   - **PROM:** programmable **once** by the user (with a PROM programmer).
+   - **EPROM:** erased by **ultraviolet (UV) light**, then reprogrammed.
+   - **EEPROM:** erased and rewritten **electrically**, byte by byte.
+   - **Flash memory:** a kind of EEPROM erased in blocks; used in pen drives, SSDs and to hold modern BIOS/UEFI.
+
+   **Points to note**
+
+   - ROM = non-volatile, read mostly, stores boot firmware. RAM = volatile, read/write, stores running programs.
+   - Both RAM and ROM are **primary memory** (directly reachable by the CPU).
+
+   </blockquote>
+   </details>
+
+73. **Which type of printer is commonly used for printing carbon-copy receipts?** *[Officer (IT) 31 Jul 2026 (ET: BIBM)]*  
+   A) Inkjet Printer  
+   B) Laser Printer  
+   C) Dot Matrix Printer  
+   D) Thermal Printer
+
+   answer: C — Dot Matrix Printer  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: C) Dot Matrix Printer.** A dot matrix printer is an *impact* printer: its pins hit the paper with force, so the pressure goes through several sheets and makes carbon copies at the same time.
+
+   **How it works**
+
+   The print head has a column of small pins (usually 9 or 24). The pins strike an inked ribbon against the paper and build each character from dots. Because the printer really presses on the paper, the same hit also marks the carbon (or carbonless) sheets under the top page. That is why banks, shops and offices use it for multi-part receipts, deposit slips, invoices and passbooks. It is slow and noisy, but cheap to run and very reliable.
+
+   **Why the other options are wrong**
+
+   - **A) Inkjet Printer** – a *non-impact* printer. It sprays tiny ink drops onto one sheet; there is no pressure to reach a second sheet.
+   - **B) Laser Printer** – also *non-impact*. It fuses toner powder onto one sheet with heat, so it cannot make carbon copies.
+   - **D) Thermal Printer** – *non-impact*. It uses heat on special heat-sensitive paper (ATM and POS slips). It is common for single receipts, but it gives no copy underneath.
+
+   **Remember for the exam**
+
+   | Printer | Impact? | Prints with | Typical use |
+   |---|---|---|---|
+   | Dot matrix | Yes | Pins + ribbon | Multi-part forms, carbon-copy receipts, passbooks |
+   | Daisy wheel | Yes | Character wheel | Letter-quality text (old) |
+   | Line printer | Yes | Drum / chain | Very high-volume printouts |
+   | Inkjet | No | Liquid ink drops | Photos, home use |
+   | Laser | No | Toner + laser + heat | Office documents |
+   | Thermal | No | Heat on thermal paper | POS / ATM slips, labels |
+
+   - Only impact printers can print several carbon copies in one pass.
+   - Dot matrix speed is measured in CPS (characters per second); laser speed in PPM (pages per minute).
+
+   </blockquote>
+   </details>
+
 ### Off-topic / Misplaced Questions (1)
 
 1. **Read the passage and answer the following questions.** *[Bangladesh Institute of Development Studies (BIDS) Programmer 06.07.2024 BTBX 482 (ET: BUET)]*
@@ -4263,7 +4350,7 @@
    </blockquote>
    </details>
 
-## Computer Fundamentals & Generations (33)
+## Computer Fundamentals & Generations (34)
 
 1. **What is the primary function of POST (Power-On Self-Test)?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Load the operating system  
@@ -5418,7 +5505,50 @@
    </blockquote>
    </details>
 
-## ICT & Emerging Technology (29)
+34. **The first computer in Bangladesh was installed at the ________.** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) Dhaka University Science Library  
+   B) ICDDRB  
+   C) Atomic Energy Center  
+   D) BCSIR
+
+   answer: C — Atomic Energy Center  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: (C) Atomic Energy Center.** The first computer in Bangladesh (then East Pakistan), an **IBM 1620**, was installed in **1964** at the **Atomic Energy Centre, Dhaka**.
+
+   **The story in short**
+
+   - The machine was an **IBM 1620** mainframe, a transistor-based (second-generation) computer.
+   - It was installed in **1964** at the Dhaka centre of the **Pakistan Atomic Energy Commission**. After independence this became the **Bangladesh Atomic Energy Commission**, and the place is called the **Atomic Energy Centre, Dhaka (AECD)**.
+   - The computer was first planned for Lahore, but it came to Dhaka because a Dhaka-based expert, **Md. Hanifuddin Miah**, was trained to run it. He worked as its chief programmer.
+   - It was used mainly for scientific and research calculations.
+   - It stopped working around 1980, and it is now kept as an exhibit at the **National Museum of Science and Technology** in Dhaka.
+
+   **Why the other options are wrong**
+
+   - **(A) Dhaka University Science Library** — a university library; the first computer was not installed there.
+   - **(B) ICDDRB** — the International Centre for Diarrhoeal Disease Research, Bangladesh, a health research institute; not the place of the first computer.
+   - **(D) BCSIR** — the Bangladesh Council of Scientific and Industrial Research; also not the place of the first computer.
+
+   **Remember for the exam**
+
+   | Fact | Answer |
+   |---|---|
+   | First computer in Bangladesh | IBM 1620 |
+   | Year | 1964 |
+   | Place | Atomic Energy Centre, Dhaka |
+   | Chief programmer | Md. Hanifuddin Miah |
+   | Where it is now | National Museum of Science and Technology, Dhaka |
+
+   The option is printed as *Atomic Energy Center* (American spelling); the official name is *Atomic Energy Centre, Dhaka*. Both mean the same place.
+
+   </blockquote>
+   </details>
+
+## ICT & Emerging Technology (30)
 
 1. **Which disaster recovery site is ready to operate with minimal delay?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Cold site  
@@ -6348,7 +6478,52 @@
    </blockquote>
    </details>
 
-## Acronyms & Abbreviations (21)
+30. **How can you send an email to multiple recipients without revealing their email addresses to each other?** *[Officer (IT) 31 Jul 2026 (ET: BIBM)]*  
+   A) CC  
+   B) Reply All  
+   C) Forward  
+   D) BCC
+
+   answer: D — BCC  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: D) BCC.** BCC (Blind Carbon Copy) sends the same email to many people but hides every BCC address from the other recipients.
+
+   **What is BCC?**
+
+   When you write an email, there are three address fields:
+
+   | Field | Full form | Who can see these addresses? |
+   |---|---|---|
+   | To | - | Every recipient |
+   | CC | Carbon Copy | Every recipient |
+   | BCC | Blind Carbon Copy | Nobody else (each BCC person sees only the To/CC list, not other BCC people) |
+
+   The mail program removes the BCC addresses from the visible header of the message. So each person gets the mail, but no one can see who else was blind-copied. That is exactly what the question asks: "send to multiple recipients without revealing their addresses to each other".
+
+   A simple habit: put your own address in **To** and all the others in **BCC**. This keeps the list private, protects the addresses from spammers and stops "Reply All" storms.
+
+   **Why the other options are wrong**
+
+   - **A) CC** – CC also sends to many people, but every CC address is shown to all recipients. Privacy is lost.
+   - **B) Reply All** – this is a reply action. It answers the sender and everyone in To and CC of a mail you received; it does not hide anyone.
+   - **C) Forward** – this sends a mail you received on to new people. It is not an address field and does not hide anything by itself.
+
+   **Remember for the exam**
+
+   - CC = Carbon Copy, BCC = Blind Carbon Copy (the names come from the old carbon paper used to make copies on a typewriter).
+   - A BCC recipient does not receive "Reply All" answers, because their address is not in the header.
+   - BCC hides addresses, but it does not encrypt the message.
+   - Email protocols: SMTP sends mail (port 25/587), POP3 downloads it (port 110), IMAP keeps it synced on the server (port 143).
+   - MIME lets an email carry attachments such as pictures and files.
+
+   </blockquote>
+   </details>
+
+## Acronyms & Abbreviations (23)
 
 1. **What does DPI stand for in scanner or printer resolution?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Data Per Inch  
@@ -7051,6 +7226,95 @@
    | SIMM | Single Inline Memory Module | older RAM stick |
    | SMD | Surface-Mount Device | soldered on top of the board, no holes |
    | DIP switch | - | small switches in a DIP-shaped body, used for settings |
+
+   </blockquote>
+   </details>
+
+22. **What is the full form of UX?** *[Officer (IT) 31 Jul 2026 (ET: BIBM)]*  
+   A) User Extension  
+   B) Universal Experience  
+   C) User Experience  
+   D) User Execution
+
+   answer: C — User Experience  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: C) User Experience.** UX stands for User Experience: the whole experience a person has while using a product, website, app or service.
+
+   **What is UX?**
+
+   *User Experience* covers everything a user feels and meets while using a product: is it easy to learn, fast, useful, clear and pleasant? Example: in a mobile banking app, if login is quick, menus are easy to find, a transfer needs only a few steps and error messages are clear, the app has good UX.
+
+   The term was made popular by **Don Norman** at Apple in the 1990s. He said "usability" and "human interface" were too narrow, so he used a wider word for the whole experience.
+
+   **UX vs UI**
+
+   | Term | Full form | Focus |
+   |---|---|---|
+   | UX | User Experience | How the whole journey feels (ease, speed, satisfaction) |
+   | UI | User Interface | What the user sees and touches (buttons, colors, layout) |
+   | GUI | Graphical User Interface | Windows, icons, menus, pointer |
+   | CLI | Command Line Interface | Typed text commands |
+
+   A beautiful UI can still give a bad UX if the steps are confusing.
+
+   **Why the other options are wrong**
+
+   - **A) User Extension**, **B) Universal Experience** and **D) User Execution** are not real expansions of UX. They only look similar because they share the letters U and X.
+
+   **Remember for the exam**
+
+   - UX = User Experience; UI = User Interface.
+   - A UX designer studies users (research, personas, wireframes, prototypes, usability tests).
+   - Usability is one part of UX, not all of it.
+
+   </blockquote>
+   </details>
+
+23. **What does NPSB stand for in Bangladesh's banking sector?** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) National Payment System of Banks  
+   B) National Payment Switch Bangladesh  
+   C) National Processing Service Bureau  
+   D) Network Payment and Settlement Board
+
+   answer: B — National Payment Switch Bangladesh  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: B) National Payment Switch Bangladesh.** NPSB is the national interbank switch of Bangladesh, owned and run by **Bangladesh Bank** (the central bank) and set up in **2012**.
+
+   **What is NPSB?**
+
+   A *payment switch* is a central computer system that passes transaction messages between banks. Before NPSB, a customer of Bank A could not easily use Bank B's ATM unless the two banks had a private deal. NPSB connects all member banks to **one national hub**, so:
+
+   - a card of one bank works at another bank's **ATM** (ATM sharing),
+   - it works at another bank's **POS** machine in shops,
+   - a customer can send money from one bank account to another bank instantly, 24/7, through internet or app banking (**IBFT** – Interbank Fund Transfer),
+   - **Bangla QR** payments and **TakaPay** (the national debit card, 2024) are also routed through NPSB.
+
+   Taking part in NPSB is compulsory for banks for interbank ATM, POS and internet transactions.
+
+   **Why the other options are wrong**
+
+   - **A) National Payment System of Banks** – sounds close, but the "S" stands for *Switch*, and the "B" for *Bangladesh*.
+   - **C) National Processing Service Bureau** – not a real Bangladeshi banking system.
+   - **D) Network Payment and Settlement Board** – also not a real system; NPSB is a switch, not a board.
+
+   **Remember for the exam: Bangladesh Bank's payment systems**
+
+   | Short form | Full form | Used for |
+   |---|---|---|
+   | NPSB | National Payment Switch Bangladesh (2012) | Interbank ATM, POS, internet fund transfer, QR |
+   | BACPS | Bangladesh Automated Cheque Processing System (2010) | Cheque clearing |
+   | BEFTN | Bangladesh Electronic Funds Transfer Network (2011) | Bulk credit/debit transfers (salary, bills) |
+   | BD-RTGS | Real Time Gross Settlement (Oct 2015) | High-value, urgent payments, settled one by one in real time |
+   | BACH | Bangladesh Automated Clearing House | The umbrella of BACPS + BEFTN |
+   | MFS | Mobile Financial Services | bKash, Nagad, Rocket |
 
    </blockquote>
    </details>

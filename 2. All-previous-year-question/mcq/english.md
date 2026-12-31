@@ -1,29 +1,29 @@
 <!-- TOC START -->
-**Table of Contents** — 5 subtopics · 388 questions
+**Table of Contents** — 5 subtopics · 395 questions
 
-- [English Grammar (227)](#english-grammar-227)
-  - [Sentence Correction, Transformation & Structure (39)](#sentence-correction-transformation--structure-39)
+- [English Grammar (233)](#english-grammar-233)
+  - [Sentence Correction, Transformation & Structure (41)](#sentence-correction-transformation--structure-41)
   - [Prepositions (38)](#prepositions-38)
-  - [Tenses, Verb Forms & Conditionals (36)](#tenses-verb-forms--conditionals-36)
+  - [Tenses, Verb Forms & Conditionals (37)](#tenses-verb-forms--conditionals-37)
   - [Idioms, Phrasal Verbs & Vocabulary Usage (25)](#idioms-phrasal-verbs--vocabulary-usage-25)
-  - [Parts of Speech & Sentence Elements (24)](#parts-of-speech--sentence-elements-24)
-  - [Active & Passive Voice (16)](#active--passive-voice-16)
+  - [Parts of Speech & Sentence Elements (25)](#parts-of-speech--sentence-elements-25)
+  - [Active & Passive Voice (17)](#active--passive-voice-17)
   - [Number, Plural & Gender (15)](#number-plural--gender-15)
-  - [Articles & Determiners (14)](#articles--determiners-14)
+  - [Articles & Determiners (15)](#articles--determiners-15)
   - [Narration (Direct & Indirect Speech) (11)](#narration-direct--indirect-speech-11)
   - [Word Formation (Noun, Verb & Adjective Derivatives) (9)](#word-formation-noun-verb--adjective-derivatives-9)
 - [Vocabulary, Synonyms & Antonyms (82)](#vocabulary-synonyms--antonyms-82)
 - [Idioms & Phrases (32)](#idioms--phrases-32)
 - [English Literature (24)](#english-literature-24)
-- [Spelling (23)](#spelling-23)
+- [Spelling (24)](#spelling-24)
 
 <!-- TOC END -->
 
 ---
 
-## English Grammar (227)
+## English Grammar (233)
 
-### Sentence Correction, Transformation & Structure (39)
+### Sentence Correction, Transformation & Structure (41)
 
 1. **Fill in the blanks: (05)** *[BREB Assistant Programmer 21.12.2025 BTBX 316]*  
    (a) You cannot count ________ him to get the job done.  
@@ -259,6 +259,18 @@
    (c) This is a unique case  
    (d) This is the most unique case
 
+40. **The biriyani tastes as good as it looks. Make comparative degree of adjectives.** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) The biriyani looks better than it tastes.  
+   B) The biriyani tastes better than it looks.  
+   C) The biriyani both tastes and looks better.  
+   D) The biriyani tastes no better than it looks.
+
+41. **Which sentence follows the conventional exam-style pronoun order when admitting guilt (first person first) and uses the correct verb?** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) I, you and Shuma are guilty.  
+   B) Shuma, you and I are guilty.  
+   C) Shuma, I and you are guilty.  
+   D) I, you and Shuma is guilty.
+
 ### Prepositions (38)
 
 1. **Fill in the blank with right option: 'I am looking forward-you.'** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 NPU PreliAna 891], [Combined Bank Senior Officer (IT) 04.10.2024 BTBX 494 (ET: ANZA)]*  
@@ -439,7 +451,7 @@
    c) to, for  
    d) with, on
 
-32. **________ opportunity comes responsibility.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 122 (ET: N/A)]*  
+32. **________ opportunity comes responsibility.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 122 (ET: N/A)], [Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
    a. From  
    b. Before  
    c. without  
@@ -499,7 +511,7 @@
    (c) of  
    (d) by
 
-### Tenses, Verb Forms & Conditionals (36)
+### Tenses, Verb Forms & Conditionals (37)
 
 1. **It is high time he (change) his behaviour.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) change  
@@ -627,7 +639,7 @@
    (গ) could help  
    (ঘ) should help
 
-23. **Are you sure that you ________ the killer before?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 122 (ET: N/A)]*  
+23. **Are you sure that you ________ the killer before?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 122 (ET: N/A)], [Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
    a. will have seen  
    b. had seen  
    c. would have seen  
@@ -710,6 +722,12 @@
    (b) Would it prepare  
    (c) It appears  
    (d) It it appears
+
+37. **________ I bought you a new dress, would you be happy?** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) If  
+   B) When  
+   C) As  
+   D) Since
 
 ### Idioms, Phrasal Verbs & Vocabulary Usage (25)
 
@@ -858,7 +876,7 @@
    (c) essential  
    (d) fanciful
 
-### Parts of Speech & Sentence Elements (24)
+### Parts of Speech & Sentence Elements (25)
 
 1. **“Children have no respect for their elders nowadays.” Here “elders” is used as a/an–** *[CAAB Assistant programmer 04-12-26]*  
    ক) verb  
@@ -1005,7 +1023,13 @@
    (c) Idioms  
    (d) Gerund
 
-### Active & Passive Voice (16)
+25. **The man who came here yesterday has applied for the post. The underlined clause is a/an ________ clause.** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) Noun  
+   B) Adjective  
+   C) Adverbial  
+   D) Principal
+
+### Active & Passive Voice (17)
 
 1. **“We shall be taking tea” বাক্যটির passive form হবে–** *[CAAB Assistant programmer 04-12-26]*  
    ক) Tea shall have been taken by us.  
@@ -1106,6 +1130,12 @@
    গ. By whom I was called?  
    ঘ. By Whom am I being called?
 
+17. **Pluck me a flower. The correct passive voice form is—** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) Let a flower be plucked by me.  
+   B) Let a flower be plucked for me.  
+   C) Let me a flower be plucked to me.  
+   D) A flower is plucked by me.
+
 ### Number, Plural & Gender (15)
 
 1. **Identify the correct plural form.** *[CAAB Assistant programmer 04-12-26]*  
@@ -1198,7 +1228,7 @@
    (c) mice  
    (d) crises
 
-### Articles & Determiners (14)
+### Articles & Determiners (15)
 
 1. **_____ sugar do you want in your tea?** *[DPDC Assistant Manager (ICT) 27.06.2025 CMPCT 1 (ET: BUET)]*  
    a) How much  
@@ -1284,6 +1314,12 @@
    (b) The/a/the/the  
    (c) A/a/the/a  
    (d) The/the/a/the
+
+15. **I want you to understand that worldly gains cannot guarantee ________ everlasting happiness.** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) the  
+   B) an  
+   C) no article  
+   D) a
 
 ### Narration (Direct & Indirect Speech) (11)
 
@@ -1732,7 +1768,7 @@
    c) destructing / disappear  
    d) destruct/disappearance
 
-56. **What is the antonym of “Segregate”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 122 (ET: N/A)]*  
+56. **What is the antonym of “Segregate”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 122 (ET: N/A)], [Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
    a. isolate  
    b. combine  
    c. divide  
@@ -2229,7 +2265,7 @@
    (c) Joseph Conrad  
    (d) Peter Carey
 
-## Spelling (23)
+## Spelling (24)
 
 1. **Identify the word with correct spelling from the following options.** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 NPU PreliAna 891], [Combined Bank Senior Officer (IT) 04.10.2024 BTBX 494 (ET: ANZA)]*  
    (a) Counterfet  
@@ -2370,3 +2406,9 @@
    (b) Volaptuos  
    (c) Voleptious  
    (d) Voluptuous
+
+24. **Which of the following words is spelt wrong?** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) Commitment  
+   B) Disciplinary  
+   C) Jewelery  
+   D) Absorption

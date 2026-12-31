@@ -1,29 +1,29 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 210 questions
+**Table of Contents** — 10 subtopics · 255 questions
 
-- [Computer Fundamentals & Acronyms (114)](#computer-fundamentals--acronyms-114)
-  - [Computer Fundamentals & Acronyms (80)](#computer-fundamentals--acronyms-80)
+- [Computer Fundamentals & Acronyms (122)](#computer-fundamentals--acronyms-122)
+  - [Computer Fundamentals & Acronyms (88)](#computer-fundamentals--acronyms-88)
   - [English Language (Grammar & Usage) (11)](#english-language-grammar--usage-11)
   - [Bangla Language (Grammar & Vocabulary) (8)](#bangla-language-grammar--vocabulary-8)
   - [General Knowledge (Bangladesh & World) (8)](#general-knowledge-bangladesh--world-8)
   - [Mathematics & Aptitude (7)](#mathematics--aptitude-7)
-- [Hardware Components & BIOS (CMOS Battery) (25)](#hardware-components--bios-cmos-battery-25)
-- [ICT in Society & Governance (24)](#ict-in-society--governance-24)
-- [Software Types & Classification (17)](#software-types--classification-17)
-- [Data Center Infrastructure & Power Management (10)](#data-center-infrastructure--power-management-10)
-- [Blockchain & Emerging Technologies (9)](#blockchain--emerging-technologies-9)
+- [Hardware Components & BIOS (CMOS Battery) (33)](#hardware-components--bios-cmos-battery-33)
+- [ICT in Society & Governance (33)](#ict-in-society--governance-33)
+- [Software Types & Classification (23)](#software-types--classification-23)
+- [Blockchain & Emerging Technologies (13)](#blockchain--emerging-technologies-13)
+- [Data Center Infrastructure & Power Management (12)](#data-center-infrastructure--power-management-12)
+- [Digital Banking & Financial Inclusion (8)](#digital-banking--financial-inclusion-8)
 - [Server Hardware & Enterprise Systems (5)](#server-hardware--enterprise-systems-5)
-- [Quantum Computing & Emerging Technologies (3)](#quantum-computing--emerging-technologies-3)
-- [Digital Banking & Financial Inclusion (2)](#digital-banking--financial-inclusion-2)
-- [User Interfaces (CLI vs GUI) (1)](#user-interfaces-cli-vs-gui-1)
+- [Quantum Computing & Emerging Technologies (4)](#quantum-computing--emerging-technologies-4)
+- [User Interfaces (CLI vs GUI) (2)](#user-interfaces-cli-vs-gui-2)
 
 <!-- TOC END -->
 
 ---
 
-# Computer Fundamentals & Acronyms (114)
+# Computer Fundamentals & Acronyms (122)
 
-## Computer Fundamentals & Acronyms (80)
+## Computer Fundamentals & Acronyms (88)
 
 ### 1. সব প্রশ্নের উত্তর দিতে হবে। ব্র্যাকেটে সংক্ষেপান এবং বিস্তারিত সূচক সংক্ষেপের সংক্ষেপের রূপ বিশ্লেষণ কি? *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
 
@@ -659,7 +659,7 @@ Answer: A computer generation means a stage of development in computer technolog
    - `SRAM` is fast but needs six transistors per bit, so it is expensive — which is why it is used only for cache. `DRAM` is cheap, needs one transistor and a capacitor, but must be **refreshed** thousands of times a second, which is where the "dynamic" in its name comes from.
    - "Random access" means **any location can be reached in the same time**, no matter where it is. It is the opposite of sequential access (a tape), not a statement about randomness.
 
-### 16. Find roots of Quadratic equality equation ax^2+bx+c=0 in C or Any other language. *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 CMPCT 437 (ET: JOCL)]*
+### 16. Find roots of Quadratic equality equation ax^2+bx+c=0 in C or Any other language. *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 CMPCT 437 (ET: JOCL)], [BPDB Assistant Engineer (ICT) 10.05.2024 (ET: BUET)]*
 
    Answer:
 
@@ -1499,7 +1499,7 @@ Answer: As of the TOP500 list of June 2026, the world's most powerful supercompu
    - The familiar shortcuts `Ctrl+X`, `Ctrl+C`, `Ctrl+V` were chosen because X, C and V sit next to each other at the bottom-left of the keyboard, so they can be pressed with one hand while the other holds the mouse.
    - Xerox PARC is also where the `graphical user interface`, the `mouse` as a mainstream device, `Ethernet` and the `laser printer` were developed — a remarkable amount of modern computing came from one laboratory.
 
-### 42. Difference between Data and Information. *[SPCB Sub-Assistant Programmer 2022 CMPCT 739 (ET: N/A)]*
+### 42. Difference between Data and Information. *[SPCB Sub-Assistant Programmer 2022 CMPCT 739 (ET: N/A)], [BPSC Sub-Assistant Maintenance Engineer 13.10.2022 (ET: BPSC)]*
 
    Answer: The difference is one of **processing**: `data` is raw material, `information` is the finished product.
 
@@ -2829,6 +2829,263 @@ Answer:
    Points to note
    - Read literally as `16.0.10` the address is not a valid IPv4 address at all, since IPv4 needs four octets. The intended address is `172.16.0.10`.
    - Quick recall of the three private blocks: **10** (one Class A), **172.16–172.31** (sixteen Class B), **192.168** (256 Class C).
+
+### 81. ৫) পূর্ণরুপ লিখুনঃ *[Gas Transmission Company Limited Sub Assistant Engineer (CSE) 26.11.2021 (ET: BUET)]*
+
+ADSL, DML, CASE, RAID, SCSI, DNS, GIGO, DHCP, MICR, ODMS, SMTP, CISC.
+
+Answer: (Answered in English, as required for IT topics.) The full forms are given in the table below. `ODMS` is not a standard term; it is most likely a misprint of `ODBMS`.
+
+| Acronym | Full form | What it is |
+|---|---|---|
+| `ADSL` | Asymmetric Digital Subscriber Line | Broadband internet over a telephone line; download speed is higher than upload speed |
+| `DML` | Data Manipulation Language | SQL commands that change data: `INSERT`, `UPDATE`, `DELETE` (and `SELECT`) |
+| `CASE` | Computer-Aided Software Engineering | Software tools that help in analysis, design, coding, testing and documentation |
+| `RAID` | Redundant Array of Independent (originally Inexpensive) Disks | Many disks used together for speed, fault tolerance or both |
+| `SCSI` | Small Computer System Interface | A standard interface to connect hard disks, scanners and tape drives |
+| `DNS` | Domain Name System | Turns a domain name (`www.gtcl.org.bd`) into an IP address |
+| `GIGO` | Garbage In, Garbage Out | Wrong input data always gives wrong output |
+| `DHCP` | Dynamic Host Configuration Protocol | Gives IP address, subnet mask, gateway and DNS to a device automatically |
+| `MICR` | Magnetic Ink Character Recognition | Reads magnetic-ink characters, used on bank cheques |
+| `ODMS` | (read as `ODBMS`) Object Database Management System | A DBMS that stores data as objects, not as rows of tables |
+| `SMTP` | Simple Mail Transfer Protocol | Sends email from client to server and server to server (port 25) |
+| `CISC` | Complex Instruction Set Computer | A CPU design with many complex, multi-step instructions (for example Intel x86) |
+
+Points to note
+- `ODBMS` is also expanded as Object-Oriented Database Management System (`OODBMS`). If an examiner meant something else by "ODMS", write the closest standard term and say so.
+- `RAID`: the 1988 paper said "Inexpensive"; today "Independent" is the usual word. Both are accepted.
+- `SMTP` only sends mail. Mail is received with `POP3` or `IMAP`.
+- `CISC` is the opposite of `RISC` (Reduced Instruction Set Computer).
+
+### 82. (১) (ক)কম্পিউটার প্রজন্ম বলতে কী বুঝেন? ২য়, ৩য় ও ৫ম প্রজন্মের কম্পিউটারের চারটি করে বৈশিষ্ট্য লিখুন। ১+৬=৭ *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+Answer: (Answered in English, as required for IT topics.) A computer generation is a stage in the history of computers, marked by a big change in the main electronic part used to build them. The 2nd generation used transistors, the 3rd used integrated circuits (ICs), and the 5th uses ULSI chips with artificial intelligence (AI).
+
+![Timeline of computer generations: first generation 1940-1956 vacuum tubes, second 1956-1963 transistors, third 1964-1971 integrated circuits, fourth 1971 to present microprocessors, and the future generation based on artificial intelligence](images/computer-generations-gfg.webp)
+
+*Each generation is named after the new technology that replaced the old one.*
+
+Computer generation (1 mark)
+- A generation = a group of computers built with the same basic technology.
+- When a new device replaced the old one (vacuum tube → transistor → IC → microprocessor → ULSI/AI), a new generation began.
+- Each new generation was smaller, faster, cheaper, more reliable and used less power.
+
+Second generation (about 1956–1963): transistor
+- Main component: `transistor` in place of the vacuum tube.
+- Smaller, faster and more reliable than the 1st generation; used much less power and gave off less heat.
+- Memory: `magnetic core` as main memory; magnetic tape and disk for storage.
+- Languages: `assembly language` and early high-level languages such as `FORTRAN` and `COBOL`; batch processing.
+- Examples: IBM 1401, IBM 7094, CDC 1604.
+
+Third generation (about 1964–1971): integrated circuit
+- Main component: `integrated circuit (IC)` — many transistors on one small silicon chip (SSI/MSI).
+- Much smaller, faster and cheaper; less heat and higher reliability.
+- Input/output: `keyboard` and `monitor` replaced punch cards and printouts.
+- An `operating system` managed the machine, so `multiprogramming` and `time-sharing` became possible; high-level languages such as BASIC and PASCAL spread.
+- Examples: IBM System/360, PDP-8, Honeywell 6000.
+
+Fifth generation (about 1980s–present and future): AI
+- Main component: `ULSI` (Ultra Large Scale Integration) chips with millions to billions of transistors.
+- Goal is `artificial intelligence (AI)`: machines that can learn, reason and make decisions.
+- Uses `parallel processing` (many processors working at once) and, in research, quantum computing.
+- Understands `natural language` (speech, text), and supports robotics, expert systems, voice and face recognition.
+- Examples: IBM Watson, modern AI systems, smartphones with AI assistants.
+
+| Point | 2nd generation | 3rd generation | 5th generation |
+|---|---|---|---|
+| Main device | Transistor | Integrated circuit | ULSI + AI |
+| Size | Smaller than 1st | Much smaller | Very small (palm-size) |
+| Speed | Microseconds | Nanoseconds | Very high, parallel |
+| Language | Assembly, FORTRAN, COBOL | BASIC, PASCAL + OS | AI languages (LISP, PROLOG), Python |
+
+Points to note
+- Do not mix up 3rd and 4th: IC = 3rd generation, microprocessor (VLSI) = 4th generation.
+- Exact years differ slightly between books; the main device of each generation never changes.
+
+### 83. Explain: (i) CAD & CAL (ii) Cookies & Trojan Horse *[Bangladesh Bank Data Entry Operator (IT) 2020 (ET: N/A)]*
+
+Answer: CAD (Computer-Aided Design) is using a computer to draw and design objects, while CAL (Computer-Assisted Learning) is using a computer to teach and learn. A cookie is a small text file a website stores in your browser, while a Trojan horse is malware hidden inside a program that looks useful.
+
+(i) CAD and CAL
+
+CAD (Computer-Aided Design)
+- Software that helps engineers and designers create, change and test designs on screen, in 2D or 3D.
+- Examples of software: AutoCAD, SolidWorks, CATIA.
+- Uses: building plans, machine parts, car and aircraft design, circuit layouts.
+- Benefits: accurate drawings, easy changes, 3D views, and the design can be sent straight to CAM (Computer-Aided Manufacturing) machines.
+
+CAL (Computer-Assisted Learning)
+- Using computers to help students learn: lessons, tutorials, drills, quizzes and simulations on the computer.
+- Examples: e-learning courses, educational software, online tests with instant marks.
+- Benefits: students learn at their own speed, get instant feedback, and can repeat a lesson many times.
+
+| Point | CAD | CAL |
+|---|---|---|
+| Full form | Computer-Aided Design | Computer-Assisted (Aided) Learning |
+| Purpose | Design and drafting | Teaching and learning |
+| Users | Engineers, architects, designers | Students, teachers, trainees |
+| Example | Drawing a bridge in AutoCAD | A maths tutorial with quizzes |
+
+(ii) Cookies and Trojan Horse
+
+Cookie
+- A small piece of text data that a website saves in the user's browser.
+- The browser sends it back to the same site on the next request, so the site "remembers" the user.
+- Uses: keeping you logged in, saving a shopping cart, remembering language settings.
+- Types: a session cookie is deleted when the browser closes; a persistent cookie stays until its expiry date.
+- A cookie is not a program and cannot run, but third-party cookies can track browsing, which is a privacy concern.
+
+Trojan Horse
+- Malware that looks like a useful or harmless program (a free game, a fake update, an email attachment) but secretly does harmful work.
+- The user installs it by mistake; it does not copy itself to other files like a virus.
+- Harm: opens a backdoor for remote control, steals passwords and banking data, downloads more malware.
+- Protection: install software only from trusted sources, keep antivirus updated, do not open unknown attachments.
+
+| Point | Cookie | Trojan horse |
+|---|---|---|
+| What it is | Small text data | Malicious program |
+| Created by | A website you visit | An attacker |
+| Can it run code? | No | Yes |
+| Purpose | Remember the user and settings | Steal data or give control to the attacker |
+| Harmful? | Normally no (privacy risk only) | Yes |
+
+Points to note
+- CAD is often paired with CAM: design on screen, then manufacture with machines.
+- A Trojan needs the user to install it; a worm spreads by itself.
+
+### 84. NAT, DSSS, RIP, EIGRP, DHCP, IoT এর পূর্ণরূপ লিখ। *[Dhaka Electric Supply Company PLC Sub- Assistant Engineer (Computer) 15.05.2026]*
+
+Answer: (Answered in English, as required for IT topics.) NAT = Network Address Translation, DSSS = Direct Sequence Spread Spectrum, RIP = Routing Information Protocol, EIGRP = Enhanced Interior Gateway Routing Protocol, DHCP = Dynamic Host Configuration Protocol, IoT = Internet of Things.
+
+| Short form | Full form | What it does (one line) |
+|---|---|---|
+| `NAT` | Network Address Translation | Changes private IP addresses into a public IP address so many devices can share one internet address |
+| `DSSS` | Direct Sequence Spread Spectrum | Spreads each data bit over a wide frequency band using a chipping code (for example the 11-chip Barker code in 802.11b Wi-Fi) so the signal resists noise and interference |
+| `RIP` | Routing Information Protocol | A distance vector routing protocol that uses hop count as its metric; the maximum is 15 hops (16 = unreachable) |
+| `EIGRP` | Enhanced Interior Gateway Routing Protocol | An advanced distance vector (hybrid) routing protocol made by Cisco; it uses bandwidth and delay as its metric and converges fast |
+| `DHCP` | Dynamic Host Configuration Protocol | Automatically gives a device its IP address, subnet mask, default gateway and DNS server |
+| `IoT` | Internet of Things | A network of everyday physical objects (sensors, cameras, smart meters) that connect to the internet and share data |
+
+Points to note
+- RIP and EIGRP are both interior routing protocols; EIGRP improves on Cisco's older IGRP.
+- DHCP uses UDP ports `67` (server) and `68` (client).
+- DSSS is a spread spectrum method; its partner method is FHSS (Frequency Hopping Spread Spectrum).
+
+### 85. What does EFT stand for? *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: EFT stands for Electronic Funds Transfer. It means moving money from one bank account to another electronically, through computer networks, without cash or paper cheques.
+
+In simple words
+- The payer gives an instruction (online, by app, card or a bank form).
+- The banks' computer systems send the payment message and settle the money.
+- No paper cheque and no physical cash moves.
+
+Common forms of EFT
+
+| Form | Example |
+|---|---|
+| Direct deposit / bulk credit | Salary paid straight into employees' accounts |
+| Direct debit | Monthly loan instalment or utility bill taken automatically |
+| Card payment | Debit card payment at a shop (POS) |
+| ATM transaction | Cash withdrawal or transfer at an ATM |
+| Online / mobile banking transfer | Sending money from a banking app |
+| Wire transfer | Large or international bank-to-bank payment |
+
+EFT in Bangladesh
+- BEFTN (Bangladesh Electronic Funds Transfer Network), run by Bangladesh Bank since 2011, clears inter-bank credit and debit transfers in batches.
+- NPSB (National Payment Switch Bangladesh) handles real-time inter-bank card, ATM and internet transfers.
+- RTGS (Real Time Gross Settlement) handles large-value transfers instantly, one by one.
+
+Points to note
+- EFT is faster, cheaper and safer than cash or cheques, and leaves a digital record.
+- Do not confuse EFT with EFTPOS (Electronic Funds Transfer at Point of Sale), which is EFT done at a shop terminal.
+
+### 86. What does OS stand for? *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: OS stands for Operating System. It is the main system software that manages the computer's hardware and software and lets users and programs use the computer.
+
+In simple words
+- The OS sits between the user (and application programs) and the hardware.
+- It starts when the computer boots and keeps running until shutdown.
+
+```
+   User
+    |
+ Application programs (browser, MS Word)
+    |
+ Operating System (Windows, Linux)
+    |
+ Hardware (CPU, RAM, disk, I/O devices)
+```
+
+Main jobs of an OS
+- Process management: creates, schedules and ends running programs.
+- Memory management: gives RAM to programs and takes it back.
+- File management: creates, stores and protects files and folders.
+- Device management: controls I/O devices through device drivers.
+- Security: user accounts, passwords and access rights.
+- User interface: a GUI (windows, icons) or a CLI (commands).
+
+Examples
+- Desktop: Microsoft Windows, macOS, Linux (Ubuntu).
+- Mobile: Android, iOS.
+- Server: Linux, Windows Server.
+
+Points to note
+- The OS is system software, not application software.
+- The core part of the OS that always stays in memory is called the kernel.
+
+### 87. What is the full form of SRVS? *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: In computing, SRVS stands for Server Service. It is the name used by Microsoft in `MS-SRVS`, the Server Service Remote Protocol of Windows.
+
+What it does
+- The Server service lets a Windows computer share its files, folders, printers and named pipes with other computers on the network.
+- Sharing itself runs over the SMB (Server Message Block) protocol.
+- The Server Service Remote Protocol lets an administrator look at and manage this sharing from another computer. For example, he can list the shares, the open files and the connected sessions.
+
+```
+Admin PC  ---- RPC over named pipe "srvsvc" ---->  Windows server
+                                                   (shares, sessions, open files)
+```
+
+Do not mix these up
+
+| Short form | Full form | Use |
+|---|---|---|
+| SRVS | Server Service (Remote Protocol) | Manage file and printer sharing on Windows |
+| SRV | Service record (a DNS record) | Tells which host and port give a service |
+| SMB | Server Message Block | The file sharing protocol itself |
+| RPC | Remote Procedure Call | Runs a function on another computer |
+
+Points to note
+- SRVS is not a common textbook abbreviation. The same four letters have other meanings outside computing (for example, Safety Relief Valves).
+- If the options contain only DNS terms, the paper may have meant the `SRV` (service) record.
+
+### 88. (১)(গ) হার্ডওয়্যার ও সফটওয়্যারের মধ্যে পার্থক্য লিখুন।৪ *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+Answer: (Answered in English, as required for IT topics.) Hardware is the physical part of a computer that we can see and touch. Software is a set of programs (instructions) that tells the hardware what to do. We cannot touch software.
+
+| Point | Hardware | Software |
+|---|---|---|
+| Meaning | Physical parts of the computer | Programs and instructions |
+| Can we touch it? | Yes | No |
+| How it is made | Manufactured in a factory | Written by programmers in a programming language |
+| Work | Does the actual job: input, processing, storage, output | Tells the hardware what to do and how |
+| Types | Input, output, processing, storage devices | System software, application software |
+| Damage | Wears out or breaks with time | Does not wear out, but can have bugs or a virus |
+| Repair | Replace the damaged part | Update, fix the bug or reinstall |
+| Copying | Cannot be copied; a new one must be made | Easy to copy and send by internet |
+| Virus | Not infected directly | Can be infected |
+| Example | Keyboard, mouse, CPU, RAM, hard disk, monitor | Windows, Linux, MS Word, web browser |
+
+How they work together
+- When you print a letter, MS Word (software) prepares the page and sends the command. The printer (hardware) puts it on paper.
+- Hardware without software is like a body without instructions. Software without hardware has nowhere to run.
+
+Points to note
+- Both are needed; neither can do useful work alone.
+- Firmware (such as BIOS/UEFI) is software stored in a chip on the hardware, so it stands between the two.
 
 ## English Language (Grammar & Usage) (11)
 
@@ -4235,7 +4492,7 @@ Answer:
    - The order of the two discounts does not matter — `0.90 × 0.85` equals `0.85 × 0.90`. The final price is the same either way.
    - The same multiply-don't-add rule applies to successive **increases** too: two 10% rises give 21%, not 20%.
 
-# Hardware Components & BIOS (CMOS Battery) (25)
+# Hardware Components & BIOS (CMOS Battery) (33)
 
 ## 1. What are BIOS and UEFI? Explain their functions, working principles, and key differences. Also, describe the troubleshooting process when a computer fails to boot due to BIOS or UEFI-related issues. *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
@@ -4929,7 +5186,317 @@ Answer:
 
    ***OMR** (Optical Mark Reader) detects the **presence of a pencil mark** in a fixed position — the MCQ answer sheet. **MICR** (Magnetic Ink Character Recognition) reads **characters printed in magnetic ink** — the row of numbers along the bottom of a cheque, which is why it is used by banks and is very hard to forge. (Diagram: GeeksforGeeks, "Input and Output Devices".)*
 
-# ICT in Society & Governance (24)
+## 26. Difference between impact and nonimpact printer with example. *[Combined 3 Bank AE (IT)/ AHME/ SO 24.12.2021 (ET: ANZA)]*
+
+Answer: An impact printer prints by striking an inked ribbon against the paper (like a typewriter), for example dot matrix, daisy wheel and line printers. A non-impact printer prints without touching the paper by force, using laser, ink spray or heat, for example laser, inkjet and thermal printers.
+
+Impact printer
+- The print head (pins, a wheel or a hammer) hits a ribbon. The ribbon presses ink onto the paper.
+- Because of the hit, it can print through carbon paper and make several copies at once.
+- It is noisy and slow, and print quality is low. But ink ribbons are cheap.
+- Examples: `Dot matrix printer` (a column of pins forms each character from dots), `Daisy wheel printer` (a wheel of ready-made letters), `Line printer` (prints a whole line at a time).
+- Used in: bank passbooks, invoices with carbon copies, railway tickets.
+
+Non-impact printer
+- Nothing strikes the paper. Ink or toner is put on the paper by spray, by laser and heat, or by heat on special paper.
+- It is quiet and fast, and gives high quality text and graphics. It can print in colour.
+- It cannot make carbon copies in one pass.
+- Examples: `Laser printer` (a laser draws the page on a drum, toner sticks and is fused by heat), `Inkjet printer` (sprays tiny ink drops), `Thermal printer` (heat on heat-sensitive paper, used for ATM and POS receipts).
+
+| Point | Impact printer | Non-impact printer |
+|---|---|---|
+| How it prints | Head strikes ribbon on paper | No striking; laser, ink spray or heat |
+| Noise | High | Low |
+| Speed | Slow | Fast |
+| Print quality | Low | High |
+| Carbon copies | Yes, many at once | No |
+| Graphics and colour | Poor or none | Good |
+| Running cost | Low (cheap ribbon) | Higher (toner, ink cartridges) |
+| Examples | Dot matrix, daisy wheel, line printer | Laser, inkjet, thermal |
+
+Points to note
+- A dot matrix printer is an impact printer, even though its output is made of dots.
+- Banks still use dot matrix printers because they can print multi-part forms in one pass.
+
+## 27. A computer has an Operating System (OS) installed on its SSD, and the SSD is detected in the BIOS. However, the computer boots from the network instead of the SSD. Which BIOS/UEFI setting should be changed to resolve this issue? *[Bangladesh Bank Data Entry Operator 16.10.2026]*
+
+Answer: Change the Boot Order (also called Boot Priority or Boot Sequence) in the BIOS/UEFI setup. Move the SSD (or its "Windows Boot Manager" entry) to the first place, above the network/PXE entry, or disable network (PXE) boot. Then save and restart.
+
+Why it happens
+- The firmware (BIOS/UEFI) tries boot devices in a fixed list, from top to bottom.
+- Network boot (PXE, Preboot eXecution Environment) loads an OS image from a server over the LAN card.
+- Here the network entry is above the SSD in the list, so the PC tries the network first. The SSD is fine, because the BIOS detects it.
+
+Steps to fix
+
+| Step | What to do |
+|---|---|
+| a | Restart and press the setup key (Del, F2, F10 or F1, depending on the maker) |
+| b | Open the Boot tab (Boot Priority / Boot Order / Boot Sequence) |
+| c | Move the SSD or "Windows Boot Manager" to Boot Option #1 |
+| d | Move the network/PXE/"IPv4 Network" entry lower, or disable "Network Boot" / "PXE Boot" / "LAN Option ROM" |
+| e | Press F10 to save and exit; the PC now starts from the SSD |
+
+```
+Before                      After
+Boot Option #1: Network      Boot Option #1: SSD (Windows Boot Manager)
+Boot Option #2: SSD          Boot Option #2: USB
+Boot Option #3: USB          Boot Option #3: Network (or Disabled)
+```
+
+![The boot process of a computer, from power on and the BIOS/POST check to the boot loader and loading of the operating system](images/boot-process-gfg.webp)
+
+*After POST, the BIOS/UEFI follows the boot order list and hands control to the first device that has a valid boot loader.*
+
+Points to note
+- For one start only, use the one-time boot menu (often F12 or F8); it does not change the saved order.
+- In UEFI mode the SSD often shows as "Windows Boot Manager", not as the drive name.
+- Boot mode must match the disk: a UEFI install (GPT disk) needs UEFI mode, a Legacy install (MBR disk) needs Legacy/CSM mode.
+- If the order keeps going back to network, check whether an imaging (PXE) tool resets it, or reset the BIOS to defaults and set it again.
+
+## 28. Name and define the components of a computer system. *[BPSC Technical (Computer technology) 2025 (ET: BPSC)]*
+
+Answer: A computer system has four main components: hardware, software, data and users (people). The hardware itself is made of five functional units: input unit, CPU (ALU + control unit), memory unit, storage and output unit.
+
+A computer system is not only the machine. It is the machine, the programs that run on it, the data it works on and the people who use it, all working together.
+
+(a) The four components of a computer system
+
+| Component | Definition | Examples |
+|---|---|---|
+| `Hardware` | The physical parts of the computer that we can see and touch. | CPU, RAM, hard disk, keyboard, monitor |
+| `Software` | A set of programs (instructions) that tells the hardware what to do. | Windows, Linux, MS Word, a browser |
+| `Data` | Raw facts and figures given to the computer. After processing they become `information`. | marks of students, bank transactions |
+| `Users` (people / liveware) | The people who use, operate, program or maintain the computer. | end user, programmer, system administrator |
+
+- Hardware without software cannot do any work.
+- Software without hardware has nowhere to run.
+- Data is the input and information is the output of the system.
+- Users give the input, run the programs and use the results.
+
+(b) The functional units of the hardware
+
+- `Input unit`: takes data and instructions from the user and changes them into binary form. Examples: keyboard, mouse, scanner.
+- `CPU` (Central Processing Unit): the brain of the computer. It has two parts:
+  - `ALU` (Arithmetic Logic Unit): does arithmetic (+, -, x, /) and logic (AND, OR, compare) work.
+  - `CU` (Control Unit): fetches and decodes each instruction and sends control signals to every other unit.
+- `Memory unit` (primary memory): holds the data and programs that the CPU is using right now. Examples: RAM, ROM, cache.
+- `Storage unit` (secondary memory): keeps data and programs permanently, even when power is off. Examples: HDD, SSD, pen drive.
+- `Output unit`: shows the result to the user in a form we can understand. Examples: monitor, printer, speaker.
+
+![Block diagram of a computer system showing the input unit feeding the CPU, the CPU containing the arithmetic logic unit and the control unit, the memory unit exchanging data with the CPU both ways, and the CPU sending results to the output unit](images/computer-components-gfg.webp)
+
+*Data enters through the input unit, is processed by the CPU with the help of memory, and the result leaves through the output unit.*
+
+Example
+When you type `5 + 3` in a calculator program: the keyboard (input) sends it, the program (software) tells the ALU to add, RAM (memory) holds the numbers, and the monitor (output) shows `8` to you (user).
+
+Points to note
+- Write both levels: the four system components (hardware, software, data, users) and the hardware units (input, CPU, memory, output).
+- ALU and CU together make the CPU; memory is a separate unit, not part of the ALU.
+- Primary memory is fast but small and (RAM) volatile; secondary storage is slower but large and permanent.
+
+## 29. (১০)নন-ইম্প্যাক্ট প্রিন্টার বলতে কি বুঝেন ? লেজার প্রিন্টারের মূলনীতি লিখুন। ৫ *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+Answer: (Answered in English, as required for IT topics.) A non-impact printer is a printer that makes the print without striking the paper; it uses ink sprays, heat, or laser light and toner instead of hammers or pins. A laser printer works on the electrophotographic principle: a laser draws the page as an electric charge pattern on a light-sensitive drum, toner powder sticks to that pattern, and heat fuses the toner onto the paper.
+
+Non-impact printer
+- Nothing hits the paper. There is no hammer, pin or ribbon pressed on the page.
+- So it is quiet, fast and gives a clean, high-quality print.
+- It cannot make carbon copies, because carbon copies need pressure.
+- Examples: laser printer, inkjet printer, thermal printer, LED printer.
+
+| Point | Impact printer | Non-impact printer |
+|---|---|---|
+| How it prints | Pins or hammer strike a ribbon on paper | Ink spray, heat, or laser and toner |
+| Noise | Noisy | Quiet |
+| Speed | Slow | Fast |
+| Quality | Low | High |
+| Carbon copy | Possible | Not possible |
+| Example | Dot matrix, daisy wheel | Laser, inkjet, thermal |
+
+Principle of a laser printer (electrophotography)
+The main part is a rotating drum coated with a photoconductive (light-sensitive) material. The drum holds an electric charge, but where light falls on it, the charge leaks away. The printer repeats six steps for every page:
+
+```
+  [1 Charging] -> [2 Exposing] -> [3 Developing]
+        ^                              |
+        |                              v
+  [6 Cleaning] <- [5 Fusing]   <- [4 Transferring]
+```
+
+- Charging: a charge roller (or corona wire) puts a uniform negative charge on the whole drum surface.
+- Exposing (writing): a laser beam, steered by a rotating mirror, scans the drum line by line. Where the laser hits, the charge changes. This makes an invisible "electrostatic image" of the page.
+- Developing: fine toner powder (charged) is brought near the drum. It sticks only to the parts written by the laser. Now the image is visible on the drum as powder.
+- Transferring: the paper passes under the drum. A transfer roller gives the paper an opposite (positive) charge, so the toner jumps from the drum to the paper.
+- Fusing: the paper goes between a hot roller and a pressure roller (the fuser, about 180–200 °C). The toner melts and is pressed into the paper, so the print becomes permanent.
+- Cleaning: a rubber blade scrapes off left-over toner, and a lamp removes the left-over charge. The drum is ready for the next page.
+
+Example
+When we print a page with the letter "A", the laser draws only the shape of "A" on the drum. Toner sticks to that shape, moves to the paper, and the fuser melts it. That is why a fresh laser print feels warm.
+
+Points to note
+- A color laser printer repeats the process with four toners: Cyan, Magenta, Yellow and Black (CMYK).
+- Speed of a laser printer is measured in PPM (pages per minute); resolution in DPI.
+- If the fuser fails, the toner is not melted and the print smears when touched.
+- The laser printer works on the same principle as a photocopier; only the light source differs.
+
+## 30. 4. (b) USB Flash Drive (Pen Drive) ও RAM এর মধ্যে কোনটি কম্পিউটার Peripheral? কেন?পার্থক্য লিখুন। *[EGCB Sub-Assistant Engineer (ICT) 2022 (ET: BUET)]*
+
+Answer: The USB flash drive (pen drive) is a computer peripheral; RAM is not. A pen drive is an external device that is plugged in from outside through a USB port and can be removed, and the computer works without it. RAM is the main (primary) memory inside the computer, which the CPU uses directly, and the computer cannot run without it.
+
+(Answered in English, as required for IT topics.)
+
+What a peripheral is
+- A `peripheral` is a device connected to the computer to add a function (input, output or extra storage). It is not part of the core CPU-and-main-memory system.
+- Examples: keyboard, mouse, printer, scanner, external hard disk, pen drive.
+
+Why the pen drive is a peripheral
+- It is connected from outside through a USB port.
+- It is plug-and-play and removable.
+- It is secondary (auxiliary) storage. The computer boots and runs without it.
+
+Why RAM is not a peripheral
+- RAM sits inside, on the motherboard, close to the CPU.
+- It is primary memory: every running program and its data must be loaded into RAM first.
+- Without RAM the computer cannot start at all. So it is a core component, not an add-on.
+
+Difference between pen drive and RAM
+
+| Point | USB flash drive (pen drive) | RAM |
+|---|---|---|
+| Type | Secondary storage, peripheral | Primary (main) memory, core part |
+| Position | Outside, in a USB port | Inside, on the motherboard |
+| Volatility | Non-volatile: data stays when power is off | Volatile: data is lost when power is off |
+| Technology | NAND flash memory | DRAM chips |
+| Speed | Slower | Much faster |
+| CPU access | Not direct; through USB and the OS | Direct, by the CPU |
+| Use | Store and carry files | Hold running programs and data |
+| Removable | Yes, easily | No (fixed module) |
+| Needed to run | No | Yes |
+
+Points to note
+- Some books call every device other than the CPU a "peripheral". In the usual exam meaning, main memory (RAM) is part of the computer and is not a peripheral.
+- Both use chips, but the pen drive uses flash (non-volatile) and RAM uses DRAM (volatile).
+
+## 31. ৪(ক) কম্পিউটারের Internal Block বলতে কী বুঝেন? সংক্ষেপে বর্ণনা করুন। ২+৩=৫ *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+Answer: (Answered in English, as required for IT topics.) The internal block of a computer means the main functional units inside the computer and how they are joined: the CPU (ALU, control unit and registers), the main memory, the input/output (I/O) units, and the system bus (data bus, address bus and control bus) that connects them.
+
+In simple words: the internal block diagram is a picture of the computer's inside. Each box is one unit, and the lines between the boxes are the buses that carry data and signals.
+
+![Block diagram of a computer system showing the input unit feeding the CPU, the CPU containing the arithmetic logic unit and the control unit, the memory unit exchanging data with the CPU both ways, and the CPU sending results to the output unit](images/computer-components-gfg.webp)
+
+*Data comes in through the input unit, the CPU processes it with the help of memory, and the result goes out through the output unit.*
+
+```
+            +------------------- CPU --------------------+
+            |   +-------+     +---------+   +-----------+ |
+            |   |  ALU  | <-> |Registers| <-|  Control  | |
+            |   +-------+     +---------+   |   Unit    | |
+            |                                +-----------+ |
+            +------------------------|----------------------+
+                                     |
+ ====================== SYSTEM BUS (data, address, control) ======================
+            |                        |                          |
+     +-------------+         +---------------+          +----------------+
+     | Main memory |         |  Input unit   |          |  Output unit   |
+     | (RAM / ROM) |         | (via I/O port)|          | (via I/O port) |
+     +-------------+         +---------------+          +----------------+
+```
+
+Short description of each block
+- `ALU` (Arithmetic Logic Unit): does arithmetic work (add, subtract, multiply, divide) and logic work (AND, OR, NOT, compare).
+- `Control Unit (CU)`: fetches an instruction from memory, decodes it and sends control signals to the other units. It controls the whole computer.
+- `Registers`: very small, very fast storage inside the CPU. Examples: Program Counter (PC), Instruction Register (IR), Accumulator (AC).
+- `Main memory`: RAM holds the program and data now in use; ROM holds the start-up program (BIOS).
+- `Input unit`: takes data from devices such as the keyboard and mouse and passes it to the CPU in binary form.
+- `Output unit`: sends results to devices such as the monitor and printer.
+- `System bus`: the set of wires that joins all units:
+  - `Data bus` carries the data itself, in both directions.
+  - `Address bus` carries the memory or I/O address, from the CPU outwards (one direction).
+  - `Control bus` carries control and timing signals such as Read, Write and Clock.
+
+Example
+To read a number from memory, the CPU puts the address on the address bus, sends a Read signal on the control bus, and the memory puts the number on the data bus.
+
+Points to note
+- ALU + CU (+ registers) together form the CPU.
+- The data bus is bidirectional; the address bus is unidirectional.
+- The width of the address bus decides how much memory the CPU can address (n lines give 2^n locations).
+
+## 32. Arrange the following in correct chronological order of computer boot process: OS Kernel Load, BIOS/UEFI POST, MBR/GPT Lookup, User Login, Driver initialization. *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
+
+Answer: The correct order is: BIOS/UEFI POST → MBR/GPT Lookup → OS Kernel Load → Driver initialization → User Login.
+
+```
+   Power ON
+      |
+      v
+   (1) BIOS/UEFI POST         firmware checks the hardware
+      |
+      v
+   (2) MBR/GPT Lookup         firmware finds the boot loader on the disk
+      |
+      v
+   (3) OS Kernel Load         boot loader loads the kernel into RAM
+      |
+      v
+   (4) Driver initialization  kernel starts device drivers and services
+      |
+      v
+   (5) User Login             login screen appears, user signs in
+```
+
+![Boot process stages from power-up to operation: system startup by BIOS, stage 1 boot loader in the Master Boot Record, stage 2 boot loader such as GRUB, then the kernel, then init in user space](images/boot-process-gfg.webp)
+
+*Each stage hands control to the next one, from firmware to boot loader to kernel to user space.*
+
+Why this order
+- BIOS/UEFI POST: `POST` (Power-On Self-Test) is run by the firmware (`BIOS` or `UEFI`) as soon as power comes. It checks the CPU, RAM, keyboard and disks. If POST fails, booting stops, often with beep codes.
+- MBR/GPT Lookup: The firmware now looks at the boot disk. Legacy BIOS reads the `MBR` (Master Boot Record, the first sector of the disk). UEFI reads the `GPT` partition table and finds the boot loader file in the EFI System Partition. The boot loader (for example Windows Boot Manager or GRUB) starts.
+- OS Kernel Load: The boot loader copies the OS `kernel` from the disk into RAM and gives it control.
+- Driver initialization: The kernel sets up memory and processes, loads the device drivers (disk, network, display) and starts system services.
+- User Login: When everything is ready, the OS shows the login screen. The user enters a password or PIN and the desktop opens.
+
+Points to note
+- The kernel cannot be loaded before the MBR/GPT lookup, because the firmware first has to find the boot loader that loads the kernel.
+- Drivers are loaded by the kernel, so driver initialization always comes after kernel load.
+- `MBR` is used with legacy BIOS; `GPT` is used with UEFI.
+
+## 33. What is the correct booting sequence? *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: The correct booting sequence is: Power on -> BIOS/UEFI starts -> POST -> boot device is selected -> boot loader (from MBR or EFI partition) -> OS kernel is loaded -> system services start -> login screen.
+
+(The question seems to be an MCQ whose options are not printed on the source, so the full order is given here.)
+
+What booting means
+- Booting is the process of starting a computer and loading the operating system from the disk into RAM.
+
+![Boot stages from power-up to operation: BIOS, then the Master Boot Record, then a boot loader such as GRUB, then the kernel, and finally init in user space](images/boot-process-gfg.webp)
+
+*Each stage loads the next one and then hands over control to it. (Diagram: GeeksforGeeks, "Booting Process".)*
+
+| Step | Stage | What happens |
+|---|---|---|
+| (i) | Power on | The CPU gets power and runs its first instruction from the BIOS/UEFI chip |
+| (ii) | POST (Power-On Self-Test) | Checks RAM, keyboard, display and other hardware; an error gives a beep or message |
+| (iii) | Boot device | BIOS/UEFI follows the boot order (SSD, USB, network) to find a bootable device |
+| (iv) | Boot loader | BIOS reads the MBR; UEFI reads the EFI System Partition. Examples: GRUB, Windows Boot Manager |
+| (v) | Kernel | The boot loader puts the OS kernel into RAM and gives it control |
+| (vi) | Services | The kernel starts the first process (`systemd` or `init` in Linux) and then drivers and services |
+| (vii) | Login | The user gets the login screen or desktop |
+
+Short form to remember
+```
+Power -> BIOS/UEFI -> POST -> MBR/EFI -> Boot loader -> Kernel -> Init -> Login
+```
+
+Points to note
+- POST always comes before the operating system is loaded.
+- Cold boot = starting from the power-off state. Warm boot = restarting a computer that is already on.
+
+# ICT in Society & Governance (33)
 
 ## 1. Discuss the impact of Artificial Intelligence and Automation on the banking sector of Bangladesh. What strategies should financial institutions adopt to balance technological advancement and employment? [SO IT 25-07-2026]
 
@@ -5590,7 +6157,401 @@ Answer: E-commerce (electronic commerce) is the buying and selling of goods and 
     - Advantages: wider reach, lower cost, 24/7 availability, easy price comparison, personalisation.
     - Limitations: no physical inspection before buying, delivery delay, payment fraud risk, return difficulties, and dependence on internet access and digital literacy.
 
-# Software Types & Classification (17)
+## 25. Explain access, security and privacy issues in information technology. *[BPSC Technical (Computer technology) 2025 (ET: BPSC)]*
+
+Answer: In IT, `access` issues are about who can reach and use information and computers (including the digital divide and unauthorised access), `security` issues are about protecting systems and data from attack, damage and theft, and `privacy` issues are about how personal data is collected, used and shared. All three must be handled together to use technology safely and fairly.
+
+(a) Access issues
+Access means the ability to reach and use computers, the internet and information.
+- Digital divide: rural people, the poor, the elderly and people with disabilities may not have devices, internet or skills. They lose access to e-services, online education and jobs.
+- Unauthorised access: someone uses a system or data without permission (a hacker, or an insider who goes beyond his role).
+- Access control: only the right person should get the right level of access (`least privilege`), using user IDs, passwords, roles and permissions.
+- Availability: services must be reachable when needed. Outages or DDoS attacks block legitimate users.
+- Accessibility: websites and software should be usable by people with disabilities (screen readers, captions).
+
+(b) Security issues
+Security means protecting hardware, software and data from harm.
+- Threats: viruses and malware, hacking, phishing, ransomware, DoS attacks, data theft and insider misuse.
+- Physical threats: theft of laptops, fire, flood and power failure.
+- Goals: the CIA triad, meaning confidentiality, integrity and availability.
+- Controls: strong passwords and MFA, firewalls, antivirus, encryption, regular updates, backups, security policies and user training.
+
+(c) Privacy issues
+Privacy is a person's right to control information about himself.
+- Over-collection: apps and websites collect more data than they need (location, contacts).
+- Tracking and profiling: cookies and online trackers follow users across sites to build profiles for ads.
+- Sharing and selling: personal data may be shared with or sold to third parties without consent.
+- Surveillance: monitoring of employees or citizens can go too far.
+- Data breaches: leaked databases expose names, phone numbers, NID numbers and card details, leading to identity theft.
+- Controls: consent, data minimisation (collect only what is needed), encryption, clear privacy policies and data protection laws.
+
+| Issue | Main question | Example | Common protection |
+|---|---|---|---|
+| Access | Who can use it? | Village student has no internet; ex-employee still logs in | Access control, more connectivity, accessibility |
+| Security | Is it protected from harm? | Ransomware locks hospital files | Firewall, antivirus, backup, MFA |
+| Privacy | Is personal data handled fairly? | App sells users' location data | Consent, encryption, data protection law |
+
+Points to note
+- Security protects data; privacy decides how data may be used. Good security is needed for privacy, but it is not enough on its own.
+- Ethical use of IT means respecting all three: fair access, strong security and respect for privacy.
+
+## 26. 2 (a) Write some outstanding characteristics of E-commerce. 4 marks *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+Answer: E-commerce means buying and selling goods and services over the internet. Its outstanding characteristics are ubiquity, global reach, universal standards, richness, interactivity, information density, personalization/customization and social technology, along with 24/7 availability, low cost and online payment.
+
+Outstanding characteristics
+- Ubiquity: it is available everywhere at all times. A customer can shop from home or a phone at midnight; the market is not tied to a physical shop.
+- Global reach: a seller can reach customers across countries and cultures. A Bangladeshi handicraft seller can sell to buyers in Europe.
+- Universal standards: everyone uses the same internet standards (TCP/IP, HTTP, HTML). So a seller builds one website and it works for all users, which lowers entry cost.
+- Richness: product information can use text, images, video and audio together, like a live product demo video.
+- Interactivity: two-way communication between seller and buyer through chat, reviews, ratings and Q&A.
+- Information density: much more information is available, cheaper and more accurate. Buyers compare prices easily; sellers analyse customer data.
+- Personalization / customization: offers and recommendations are tailored to each user ("customers who bought this also bought...").
+- Social technology: users create and share content (reviews, social media posts, F-commerce pages), which drives sales.
+
+Other practical features
+- 24/7 operation: the shop never closes.
+- Low operating cost: no physical shop rent; fewer staff.
+- Online payment: cards, mobile banking (bKash, Nagad) and cash on delivery.
+- Fast and convenient: search, order and track delivery from one place.
+
+| Feature | Meaning in one line |
+|---|---|
+| Ubiquity | Shop anytime, anywhere |
+| Global reach | Market without borders |
+| Universal standards | Same internet technology for all |
+| Richness | Text, image, video together |
+| Interactivity | Two-way communication |
+| Information density | More and cheaper information |
+| Personalization | Offers made for each user |
+| Social technology | Users create and share content |
+
+Points to note
+- These eight features are the standard list in e-commerce textbooks (Laudon and Traver).
+- Examples in Bangladesh: Daraz, Chaldal, Rokomari, and many Facebook-based F-commerce shops.
+
+## 27. 4 (b) What is the information system? Briefly describe various types of information system. 5 marks *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+Answer: An information system (IS) is an organised combination of people, hardware, software, data, networks and procedures that collects, processes, stores and distributes information to support daily operations and decision making in an organisation. The main types are TPS, MIS, DSS, EIS/ESS, KMS/expert systems and office automation systems, each serving a different level of the organisation.
+
+Components of an information system
+- Hardware, software, data, network, procedures and people.
+
+```
+   INPUT  --->  PROCESS  --->  OUTPUT
+  (data)      (sort, calc,    (reports,
+               summarise)      information)
+                   ^
+                   |
+               FEEDBACK
+```
+
+Types of information system (from bottom to top of an organisation)
+
+```
+              /\
+             /  \      EIS / ESS   - top management (strategic)
+            /----\
+           /      \    DSS         - senior / middle managers
+          /--------\
+         /          \  MIS         - middle managers (tactical)
+        /------------\
+       /              \ TPS        - operational staff (daily work)
+      /----------------\
+```
+
+- Transaction Processing System (TPS): records the daily routine transactions of the business. Example: a bank's deposit and withdrawal system, a supermarket's point-of-sale (POS) billing.
+- Management Information System (MIS): takes TPS data and produces regular summary reports for middle managers. Example: a monthly branch-wise sales report.
+- Decision Support System (DSS): helps managers make non-routine decisions using data, models and "what-if" analysis. Example: deciding where to open a new branch, or a loan approval model.
+- Executive Information System (EIS) / Executive Support System (ESS): gives top executives a simple dashboard of key figures, trends and outside data for long-term strategy. Example: a CEO dashboard showing profit, market share and competitors.
+- Knowledge Management System (KMS) and Expert System: store and share expert knowledge; an expert system gives advice using rules. Example: a medical diagnosis system, a company knowledge base.
+- Office Automation System (OAS): helps office work with word processing, email, scheduling and document management. Example: e-Nothi (e-filing) in government offices.
+- Enterprise systems (ERP, CRM, SCM): connect all departments or the whole supply chain in one system. Example: SAP ERP.
+
+| Type | Users | Purpose | Example |
+|---|---|---|---|
+| TPS | Operational staff | Record daily transactions | ATM, POS billing |
+| MIS | Middle managers | Routine summary reports | Monthly sales report |
+| DSS | Senior managers | Support unstructured decisions | Branch location analysis |
+| EIS/ESS | Top executives | Strategic overview | CEO dashboard |
+| KMS / Expert | Knowledge workers | Share and apply expertise | Diagnosis system |
+| OAS | Office staff | Office productivity | Email, e-Nothi |
+
+Points to note
+- Data flows upward: TPS data feeds MIS, which feeds DSS and EIS.
+- Information system is wider than a computer system: it includes people and procedures.
+
+## 28. 8(b) What is information system(IS)? Describe five basic types of IS 6 *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
+Answer: An information system (IS) is an organised set of people, hardware, software, data, procedures and networks that collects, processes, stores and shares information to run an organisation and support its decisions. Five basic types are TPS, OAS, MIS, DSS and EIS (ESS).
+
+What an IS does
+```
+ Input  ----->  Processing  ----->  Output
+ (raw data)     (sort, compute,     (reports, bills,
+                 summarise)          dashboards)
+      ^                                  |
+      +-------- Feedback <---------------+
+```
+- Components: hardware, software, data, people, procedures and the network.
+- Example: a bank's core banking system takes deposits and withdrawals as input and gives account balances and statements as output.
+
+Five basic types of IS
+
+(a) Transaction Processing System (TPS)
+- Records the day-to-day business transactions (sales, payments, deposits).
+- Users: operational staff. Example: ATM withdrawals, POS billing, ticket booking.
+- It is the base level; its data feeds all other systems.
+
+(b) Office Automation System (OAS)
+- Helps office work and communication: documents, email, scheduling.
+- Users: clerks and all office staff. Example: word processing, e-mail, e-Nothi, video meetings.
+
+(c) Management Information System (MIS)
+- Turns TPS data into regular summary reports for middle managers.
+- Supports structured, routine decisions. Example: monthly branch-wise deposit report.
+
+(d) Decision Support System (DSS)
+- Interactive system with data and models that helps with semi-structured or unstructured decisions ("what if" analysis).
+- Users: middle and senior managers, analysts. Example: choosing where to open a new branch, loan risk analysis.
+
+(e) Executive Information System (EIS) / Executive Support System (ESS)
+- Gives top management a simple dashboard of key figures, trends and outside data for long-term (strategic) decisions.
+- Example: a CEO dashboard showing profit, market share and growth over five years.
+
+| Type | Level | Decision type | Example |
+|---|---|---|---|
+| TPS | Operational | Routine | ATM transaction record |
+| OAS | All office staff | Office tasks | E-mail, word processing |
+| MIS | Middle management | Structured | Monthly sales report |
+| DSS | Middle / senior | Semi-structured | What-if loan analysis |
+| EIS / ESS | Top management | Unstructured, strategic | CEO dashboard |
+
+Points to note
+- The levels form a pyramid: TPS at the bottom, EIS at the top.
+- Some books also list Knowledge Work Systems (KWS) and Expert Systems; any five well-known types with examples are accepted.
+- MIS answers "what happened"; DSS answers "what if".
+
+## 29. Describe the challenges to application of MIS in Bangladesh. *[BPSC Technical (Computer technology) 2025 (ET: BPSC)]*
+
+Answer: The main challenges to using MIS (Management Information System) in Bangladesh are weak ICT infrastructure, shortage of skilled people, high cost, resistance to change, poor data quality, weak integration between systems, cyber-security risks, and limited policy and management support.
+
+What MIS is
+- An MIS is a computer-based system that collects, stores and processes an organisation's data and gives managers timely reports for planning, control and decision making.
+- Examples in Bangladesh: DHIS2 for health data, iBAS++ for government budget and accounts, school and land-record systems, bank MIS.
+
+Challenges
+
+| Challenge | What it means in Bangladesh |
+|---|---|
+| Weak infrastructure | Slow or no internet in rural offices, load-shedding, old computers |
+| Shortage of skilled manpower | Few trained IT staff and system analysts; staff turnover is high |
+| High cost | Software, hardware, licences, maintenance and training need large budgets |
+| Resistance to change | Officers are used to paper files and fear new systems or loss of control |
+| Poor data quality | Late, incomplete or wrong data entry gives wrong reports ("garbage in, garbage out") |
+| Lack of integration | Different ministries and departments use separate systems that cannot share data |
+| Security and privacy | Cyber attacks, weak passwords, no backup; data protection rules are still developing |
+| Low computer literacy | Many users cannot use the system well, so it is under-used |
+| Weak top-management support | MIS is treated as an IT project, not a management tool; reports are not used for decisions |
+| Policy and procurement problems | Slow approval, unclear ownership, and vendor lock-in after a project ends |
+| Language and design gaps | Imported software may not support Bangla or local work processes |
+| Sustainability | Donor-funded projects stop when funding ends; no budget for updates |
+
+How these can be reduced
+- Improve broadband and power backup in offices (part of the Digital / Smart Bangladesh programme).
+- Train staff regularly and create permanent IT posts.
+- Get commitment from top management and link MIS reports to real decisions.
+- Use common data standards so systems can share data.
+- Follow the national ICT and cyber-security guidelines, with regular backup.
+
+Points to note
+- Most MIS failures are caused by people and process problems, not by the technology itself.
+- Good MIS needs correct data entry at the lowest level; otherwise every report above it is wrong.
+
+## 30. Describe the current challenges to building a Digital Bangladesh. *[BPSC Technical (Computer technology) 2025 (ET: BPSC)]*
+
+Answer: "Digital Bangladesh" means using ICT everywhere, in government, business, education, health and daily life, so that services become fast, cheap and open to all. The main challenges now are the digital divide, high cost, weak infrastructure, poor digital skills, cyber threats and slow, unconnected government systems.
+
+Where we stand now (BBS ICT Access and Use Survey 2024-25)
+
+| Indicator | Value |
+|---|---|
+| People who use the internet | 53.4% |
+| Internet use in urban areas | 75.7% |
+| Internet use in rural areas | 43.6% |
+| Male / female internet use | 56.6% / 50.2% |
+| People who use a computer | 11.3% |
+| Households with a smartphone | 72.7% |
+
+So about half of the people are still outside the internet, and the village is far behind the city.
+
+Main challenges
+- Digital divide: the gap between city and village is about 32 percentage points. Women, poor people, old people and people with disabilities also get less access.
+- High cost: in the same survey, 46.4% said devices cost too much and 43.6% said internet service costs too much.
+- Weak infrastructure: broadband is slow or unstable in many remote, char and hill areas. Power cuts also stop digital services.
+- Low digital literacy: many people can use a phone to talk or watch videos, but cannot fill in an online form, use a service portal or spot a fraud.
+- Shortage of skilled people: there are not enough experts in software, networking, cyber security and AI, and many good ones go abroad.
+- Cyber security and privacy: phishing, mobile banking fraud, data leaks and identity theft are growing, so people lose trust in online services.
+- Unconnected government systems: many offices built their own separate software. The systems do not share data well, so citizens give the same information again and again.
+- Slow change in offices: paper habits, fear of new systems and poor maintenance make many projects weak after they are launched.
+- Law and policy: new rules such as the Cyber Security Ordinance 2025 and the Personal Data Protection Ordinance 2025 were made, but using them properly and fairly is still a challenge.
+- Less local content: many apps and websites are not in easy Bangla.
+
+How to overcome them
+
+| Challenge | What can be done |
+|---|---|
+| Digital divide and cost | Optical fibre to every union, cheaper data packs, low-cost devices |
+| Low skills | ICT training in schools and in Union Digital Centres, special courses for women |
+| Cyber threats | Strong security teams (CERT), regular audits, public awareness |
+| Separate systems | One common data exchange standard and one national ID-based login |
+| Weak projects | Clear goals, trained staff, a maintenance budget and public feedback |
+
+Points to note
+- A digital country is not only about computers and websites. It succeeds only when ordinary people can reach, afford, understand and trust the services.
+- "Digital Bangladesh" was announced as Vision 2021 in December 2008. The name of the programme has changed over time, but the challenges above are still the same. The figures here are from the 2024-25 survey, so use newer ones if you know them.
+
+## 31. 4 (a) State the importance of information in modern science. 4 marks *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+Answer: Information is processed data that has meaning and can be used. In modern science it is the base of every step: scientists use information to find a problem, plan an experiment, prove a result and share it with others. Without correct information, no scientific result can be tested or trusted.
+
+```
+ Observation --> Data --> Information --> Knowledge --> New discovery
+                (raw)    (processed)     (understood)        |
+      ^                                                      |
+      +---------------- new questions -----------------------+
+```
+
+Importance of information in modern science
+- Starting point of research: a scientist first reads earlier papers and data. This shows what is already known and avoids doing the same work again.
+- Evidence: a theory is accepted only when measured information supports it.
+- Checking results: when data and methods are shared, other scientists can repeat the work and confirm it. This is called reproducibility.
+- Solving large problems: climate, space and gene research use huge amounts of data. Computers process it to find patterns that a person cannot see.
+- Prediction: past information is used to build models. Example: weather and cyclone forecasts.
+- Working together: scientists in different countries share information through the internet and online databases, so a discovery comes faster.
+- Decision making: governments and doctors use scientific information to make health, farming and environment policy.
+- New technology: machine learning and artificial intelligence learn from information. Better data gives better results.
+
+Examples
+
+| Field | Information used | Benefit |
+|---|---|---|
+| Medicine | Patient records, test results, gene data | New drugs and vaccines, better treatment |
+| Weather science | Satellite images, temperature, air pressure | Early cyclone warning |
+| Agriculture | Soil and crop data | Better seeds and higher production |
+| Space science | Telescope and satellite data | Finding new planets and stars |
+
+Points to note
+- Data is raw facts (for example `38, 39, 40`). Information is data with meaning (the patient's temperature has gone up for three days).
+- Information must be correct, complete, up to date and relevant. Wrong information gives a wrong scientific result.
+- ICT made information more important, because it can now be stored, searched and shared in seconds.
+
+## 32. (৮) ইলেকট্রনিক ফান্ড ট্রান্সফার ও রিজারভেশান সিস্টেম সম্পর্কে বর্ণনা করুন। *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+Answer: (Answered in English, as required for IT topics.) Electronic Fund Transfer (EFT) is the movement of money from one bank account to another by computer networks, without cash or a paper cheque. A reservation system is a computer system for booking seats, tickets or rooms, with all booking data kept in one central database.
+
+(a) Electronic Fund Transfer (EFT)
+
+How it works
+```
+Sender --> Sender's bank --> Payment network --> Receiver's bank --> Receiver
+(order)    (checks user       (sends message,     (adds money)       (gets SMS)
+            and balance,       settles between
+            cuts money)        the banks)
+```
+
+Common forms
+- ATM: taking out or transferring money with a card.
+- POS: paying in a shop with a debit or credit card.
+- Internet and mobile banking: sending money from a phone or a computer.
+- Direct deposit: salary, pension or allowance goes straight to the account.
+- Direct debit: a bill or a loan instalment is cut automatically.
+
+EFT systems of Bangladesh Bank
+
+| System | Started | Use |
+|---|---|---|
+| BEFTN | 2011 | Transfers between banks in batches, such as salaries and bills |
+| NPSB | 2012 | Connects the banks for ATM, POS and internet banking transfers |
+| RTGS | 2015 | Large and urgent transfers, settled one by one at once |
+
+Advantages: fast, less paper, no risk of carrying cash, and every transfer has a record.
+
+Limitations: needs network and power, wrong account numbers cause trouble, and there is a risk of hacking and fraud. So PIN, OTP and encryption are used.
+
+(b) Reservation system
+
+It is used for airlines, trains, buses, hotels and cinema halls. Many counters and users can book at the same time, because all of them use the same central database.
+
+How it works
+```
+Search (date, route) --> See free seats --> Choose a seat --> Seat is locked
+   --> Give name and pay --> Seat marked "booked" --> E-ticket by SMS / email
+```
+
+Main features
+- Shows the free seats in real time.
+- Locks a seat during booking, so that one seat is not sold to two people.
+- Keeps the passenger's name, seat, fare and payment record.
+- Allows cancellation, refund and change of date.
+- Makes reports for the manager, such as sales of the day.
+
+Examples: online train ticket booking of Bangladesh Railway, airline ticket booking, and hotel booking websites.
+
+Advantages: booking from home at any time, no long queue, fewer mistakes and no double booking.
+
+Limitations: it stops if the server or the network fails, and people without internet cannot use it easily.
+
+How the two work together: when a passenger books a ticket online, the reservation system keeps the seat, and EFT (card or mobile banking) pays the fare. The seat is confirmed only after the payment is successful.
+
+Points to note
+- EFT moves money. A reservation system manages seats or rooms. Both are online transaction processing (OLTP) systems.
+- In both, a transaction must be complete or not done at all. For example, if the payment fails, the seat is set free again.
+
+## 33. 8(a) What do you understand by IR 4.0? Mention its main components. 4 8 *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
+Answer: IR 4.0 means the Fourth Industrial Revolution (also called Industry 4.0). It is the use of smart digital technology, such as the Internet of Things, artificial intelligence, robots and cloud computing, to connect machines, people and data, so that work is done automatically and smartly. Its main components are IoT, big data and analytics, AI, cloud computing, cyber security, autonomous robots, simulation, 3D printing and augmented reality.
+
+The four industrial revolutions
+
+| Revolution | Time (about) | Main power |
+|---|---|---|
+| First | Late 18th century | Water and steam engine |
+| Second | Late 19th century | Electricity and mass production |
+| Third | From about 1970 | Computer, electronics and automation |
+| Fourth | 21st century | Smart, connected machines (IoT, AI) |
+
+The term "Industry 4.0" (Industrie 4.0) was first used in Germany in 2011. Klaus Schwab of the World Economic Forum made the name "Fourth Industrial Revolution" popular in 2016.
+
+Main components of IR 4.0
+
+| Component | Simple meaning | Example |
+|---|---|---|
+| Internet of Things (IoT) | Machines with sensors that send data through the internet | A machine that reports its own fault |
+| Big data and analytics | Finding useful patterns in very large data | Predicting product demand |
+| Artificial intelligence (AI) | A computer learns and takes decisions | Checking product quality with a camera |
+| Cloud computing | Storage and computing power through the internet | Factory data kept in the cloud |
+| Cyber security | Protecting connected machines and data | Firewall, encryption |
+| Autonomous robots | Robots that work with little human help | Robots in a car factory |
+| Simulation (digital twin) | A computer copy of a real machine for testing | Testing a production line before building it |
+| Additive manufacturing | Making an object layer by layer (3D printing) | Spare parts |
+| Augmented reality (AR) | Digital information shown over the real view | Repair instructions in smart glasses |
+| System integration | All departments and partners share data in one system | Order, stock and delivery linked together |
+
+How the parts work together
+```
+ Sensors (IoT) --> Cloud (big data) --> AI finds the --> Robot or machine
+ collect data      stores data          best action      does the work
+       ^                                                      |
+       +------------------ new data --------------------------+
+```
+
+Points to note
+- The third revolution automated single machines. The fourth connects them, so they can share data and decide.
+- Machines with sensors and software that control a real process are called cyber-physical systems. They are the base of IR 4.0.
+- Benefits: higher production, fewer errors, lower cost. Challenges: loss of low-skill jobs, need for new skills, and cyber attacks.
+
+# Software Types & Classification (23)
 
 ## 1. What is the difference between System Software and Application Software? *[NPCBL Junior Assistant Manager (ICT) 2022 CMPCT 642 (ET: BUET)], [Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
 
@@ -6149,310 +7110,242 @@ Answer:
 
    ***Hardware** is the physical part you can touch; it wears out and is replaced. **Software** is the set of instructions that tells the hardware what to do; it does not wear out but becomes obsolete, and is upgraded rather than replaced. Neither is useful alone — hardware without software is inert, software without hardware cannot run. (Diagram: GeeksforGeeks, "Basic Computer Components".)*
 
-# Data Center Infrastructure & Power Management (10)
+## 18. iOS and macOS are primarily associated with which programming language? *[BKKB Assistant Programmer 21.08.2026]*
 
-## 1. To maintain a data center cooling system sometimes where you need a DC generator. Which type of generator do you prefer based on fuel type generator type, cost, energy, and budget? *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CMPCT 305 (ET: BIBM)]*
+Answer: Swift. Swift is Apple's main programming language for building apps on iOS and macOS. Before Swift, Apple apps were written in Objective-C.
 
-Answer: For a data centre cooling load, a diesel standby generator is the standard and preferred choice.
+Swift
 
-   Comparison by fuel type
+- `Swift` is a modern programming language made by Apple. It was introduced in 2014 and became open source in 2015.
+- Apple made it as the successor of `Objective-C` (and also of C and C++ for app work).
+- It is used to build apps for iOS, iPadOS, macOS, watchOS, tvOS and visionOS.
+- Apps are written in `Xcode`, Apple's development tool. The user interface is often built with `SwiftUI`.
+- It is designed to be safe (fewer crashes from null values and memory errors), fast and easy to read.
 
-   | Fuel | Cost | Availability | Runtime | Suitability |
-   |---|---|---|---|---|
-   | Diesel | Moderate purchase, moderate running cost | Widely available and easily stored on site | Long — large fuel tanks are practical | Best for standby data centre use |
-   | Natural gas | Lower running cost | Needs a piped supply, which may fail in a disaster | Unlimited while the pipe works | Good only where the gas grid is reliable |
-   | Petrol (gasoline) | Cheap unit, expensive to run | Available | Short, fuel degrades in storage | Small loads only, not data centres |
-   | Solar + battery | Very high capital | Free energy | Depends on battery bank | Supplementary, not primary standby |
+Objective-C
 
-   Why diesel is preferred
-   - Reliability on start — a diesel genset reaches full load within 10-15 seconds, which is what the UPS bridge is sized for.
-   - High power density — cooling loads (CRAC/CRAH units and chillers) draw large currents; diesel handles them well.
-   - On-site fuel storage — during a flood or grid failure the piped gas supply may also fail, but stored diesel does not.
-   - Proven and serviceable — spare parts and technicians are available locally in Bangladesh.
+- `Objective-C` is the older language for Apple platforms. It adds object-oriented features to C.
+- It was used by NeXT and then by Apple for macOS and iOS apps before Swift.
+- Apple still supports it. Swift code and Objective-C code can work together in the same app, so old apps can move to Swift step by step.
 
-   Recommendation summary
-   - Generator type: three-phase, water-cooled diesel standby genset with an AMF (Auto Mains Failure) panel and ATS (Automatic Transfer Switch).
-   - Sizing: rated for the full cooling load plus 25% headroom, so it is not run at 100% continuously.
-   - Redundancy: N+1 configuration for Tier III or Tier IV, so one generator can fail or be serviced without loss of cooling.
-   - Fuel storage: at least 24-72 hours of runtime on site, with a refuelling contract.
-   - Budget note: diesel costs more to run than natural gas, but for a STANDBY unit that runs only a few hours a year, reliability matters far more than fuel efficiency.
+Main app language by platform
 
-   - Note on the wording: the generator supplies AC to the building, and the UPS/rectifier converts it to DC where DC is needed. A pure DC generator is used only in specialised DC-powered telecom plants.
+| Platform | Main language today | Older language |
+|---|---|---|
+| iOS / macOS (Apple) | Swift | Objective-C |
+| Android (Google) | Kotlin | Java |
 
-## 2. Describe the most important factors of data center for banking organization. *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CMPCT 557 (ET: BIBM)]*
+Points to note
+
+- If both Swift and Objective-C are given, write Swift (the current main language) and mention Objective-C as the older one.
+- `iOS` and `macOS` are operating systems, not programming languages. Do not pick "iOS" as a language.
+- Do not confuse Apple's Swift language with `SWIFT`, the banking message network.
 
-Answer: A banking data centre carries different priorities from a general one, because downtime and data loss both have legal and financial consequences.
+## 19. Describe the classification of computer software. Differentiate between system and application software. *[BPSC Technical (Computer technology) 2025 (ET: BPSC)]*
 
-   (a) Availability and redundancy
-   - Target Tier III or Tier IV — 99.982% or 99.995% uptime.
-   - N+1 or 2N redundancy on power, cooling and network paths.
-   - Dual utility feeds, UPS banks and standby generators.
+Answer: Computer software is mainly classified into two groups: system software (which runs the computer itself) and application software (which does a job for the user). System software is often further split into operating system, utility software, device drivers and programming (language translator) software.
 
-   (b) Security
-   - Physical — biometric access control, mantrap, CCTV, 24/7 guards, visitor logging.
-   - Logical — firewalls, IPS/IDS, network segmentation, encryption at rest and in transit.
-   - Compliance — Bangladesh Bank ICT Security Guideline, PCI DSS for card data, ISO 27001.
+`Software` is a set of programs, data and instructions that tells the hardware what to do. We cannot touch software; we can only run it.
 
-   (c) Disaster recovery and business continuity
-   - A DR site in a geographically separate seismic and flood zone, which Bangladesh Bank requires.
-   - Defined RTO (Recovery Time Objective) and RPO (Recovery Point Objective), with regular DR drills.
-   - Real-time or near-real-time data replication.
-
-   (d) Power
-   - Redundant UPS with sufficient battery autonomy, standby generators with 24-72 hours of fuel, and an ATS for automatic changeover.
-
-   (e) Cooling
-   - Precision CRAC/CRAH units, hot-aisle/cold-aisle containment, redundant chillers, and temperature and humidity monitoring.
-
-   (f) Network
-   - Redundant links from at least two different ISPs following physically separate routes, core switch redundancy, and adequate bandwidth for branch and ATM traffic.
-
-   (g) Fire protection
-   - VESDA early smoke detection and a clean-agent suppression system (FM-200 or NOVEC), never water sprinklers over live equipment.
-
-   (h) Monitoring and management
-   - DCIM for power, cooling and asset monitoring; NOC with 24/7 staffing; alerting and audit logging.
-
-   (i) Scalability and data sovereignty
-   - Room to grow as branches and digital transactions increase, and compliance with rules requiring customer data to remain inside the country.
-
-## 3. What are the challenges in optimizing energy efficiency of data centers? Explain! *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 CMPCT 442 (ET: BIBM)]*
-
-Answer: Energy efficiency is measured by PUE (Power Usage Effectiveness) = Total facility power ÷ IT equipment power. A PUE of 1.0 is perfect; a typical older data centre sits at 1.8-2.0, meaning almost as much power goes to cooling and losses as to the servers themselves.
-
-   Main challenges
-   - Cooling dominates non-IT power — cooling can be 35-40% of total consumption. Reducing it without risking equipment temperature is the central difficulty.
-   - Redundancy conflicts with efficiency — N+1 and 2N designs mean UPS units and chillers run at partial load, where their efficiency is lowest. A UPS at 30% load is far less efficient than at 80%.
-   - Server underutilisation — many servers run at 10-20% CPU while drawing 50-60% of peak power. Idle servers consume power for no output.
-   - Legacy equipment — older servers, UPS units and CRAC units are far less efficient, but replacing working equipment is capital-expensive.
-   - Poor airflow management — hot and cold air mixing forces the cooling system to work harder. Missing blanking panels and untidy cabling under raised floors are common causes.
-   - Variable and unpredictable load — capacity must be sized for peak, so it is oversized most of the time.
-   - Measurement gaps — without per-rack and per-circuit metering, there is no data to optimise against.
-   - Uptime versus efficiency trade-off — operators are judged on availability, so they run cooling colder than necessary "to be safe".
-   - Local climate — in Bangladesh's hot, humid climate, free cooling (using outside air) is viable for far fewer hours per year than in temperate countries.
-   - Cost and disruption of retrofitting — containment, airflow redesign and equipment replacement need downtime, which a bank cannot easily schedule.
-
-   Practical measures that work
-   - Hot-aisle/cold-aisle containment and blanking panels, raising the supply air temperature within ASHRAE limits, virtualization and consolidation to raise server utilisation, decommissioning "zombie" servers, variable-speed fans and pumps, high-efficiency modular UPS, and DCIM-based continuous monitoring.
-
-## 4. What is DCIM in a data center? *[BDCCL Assistant Manager (Cloud) 14.10.2022 CMPCT 745 (ET: N/A)]*
-
-Answer: DCIM (Data Center Infrastructure Management) is software that monitors, measures and manages the physical infrastructure of a data centre — power, cooling, space and assets — and links it with the IT equipment running on top.
-
-   What DCIM monitors
-   - Power — intelligent rack PDUs, floor PDUs, UPS status, battery health, load percentage and runtime estimates, remote power panels and busways.
-   - Cooling — CRAC/CRAH units, chiller status, temperature and humidity sensors, airflow.
-   - Space and capacity — rack elevation diagrams, free U-space, weight limits.
-   - Assets — a complete inventory of every server, switch and cable, with its exact rack location and port.
-   - Environment — leak detection, smoke, door access.
-
-   Main functions
-   - Real-time monitoring and alerting — an alarm before a problem becomes an outage.
-   - Capacity planning — answers "where can I install 5 more servers with enough power and cooling?" without a physical survey.
-   - Energy efficiency — measures PUE and identifies where energy is wasted.
-   - Change and workflow management — plans and tracks installations and moves.
-   - Reporting — for management, audit and regulatory compliance.
-
-   Benefits
-   - Prevents outages caused by overloaded circuits or hot spots, avoids stranded capacity, extends equipment life, and provides the documented evidence auditors require.
-
-   - Common products: Schneider EcoStruxure IT, Sunbird dcTrack, Nlyte, Cormant-CS, and the open-source NetBox for asset and IP management.
-
-## 5. What do you mean by TIERing data center? Difference between data center TIER standards with illustrative figures. *[BDCCL Assistant Manager (Cloud) 14.10.2022 CMPCT 750 (ET: N/A)]*
-
-Answer: Data centre tiering is the classification system defined by the Uptime Institute, rating a facility from Tier I to Tier IV according to the redundancy of its power and cooling infrastructure, and therefore its guaranteed availability.
-
-   Comparison of the four tiers
-
-   | Feature | Tier I | Tier II | Tier III | Tier IV |
-   |---|---|---|---|---|
-   | Uptime guarantee | 99.671% | 99.741% | 99.982% | 99.995% |
-   | Annual downtime | about 28.8 hours | about 22.0 hours | about 1.6 hours | about 26.3 minutes |
-   | Power/cooling paths | Single | Single | Multiple, one active | Multiple, all active |
-   | Redundant components | None | Partial (N+1) | N+1 | 2N or 2N+1 |
-   | Concurrently maintainable | No | No | Yes | Yes |
-   | Fault tolerant | No | No | No | Yes |
-   | Maintenance needs shutdown | Yes | Yes | No | No |
-   | Typical user | Small business | SME | Enterprise, bank | National infrastructure, large bank |
-   | Relative cost | Lowest | Low | High | Highest |
-
-   Illustrative diagrams
-
-   ```
-   TIER I — single path, no redundancy
-       Utility ──> UPS ──> PDU ──> Server
-       (any single failure stops everything)
-
-   TIER II — single path, redundant components
-       Utility ──> UPS (N+1) ──> PDU ──> Server
-       (a spare UPS module exists, but still one path)
-
-   TIER III — dual path, one active (concurrently maintainable)
-       Utility A ──> UPS A ──┐
-                             ├──> Server (dual PSU)
-       Utility B ──> UPS B ──┘   (path B on standby)
-       (any component can be serviced without shutdown)
-
-   TIER IV — dual path, both active (fault tolerant)
-       Utility A ──> UPS A ──> PDU A ──┐
-                                        ├──> Server (dual PSU)
-       Utility B ──> UPS B ──> PDU B ──┘
-       (both paths live; any single failure is survived automatically)
-   ```
-
-   The two key distinctions to state
-   - Concurrently maintainable (Tier III) — any single component can be taken out for maintenance without stopping the IT load.
-   - Fault tolerant (Tier IV) — any single UNPLANNED failure is survived automatically, with no human intervention.
-
-   - Bangladesh's Kaliakoir National Data Center is a Tier IV facility; most commercial bank data centres in the country target Tier III.
-
-## 6. What do you mean by dynamic capacity provisioning? Why it is essential for data center? *[BDCCL Assistant Manager (Cloud) 14.10.2022 CMPCT 751 (ET: N/A)]*
-
-Answer: Dynamic capacity provisioning means automatically adding or removing computing resources — servers, VMs, containers, storage, bandwidth — in real time as the workload rises and falls, instead of keeping a fixed amount of capacity permanently allocated.
-
-   How it works
-   - Monitoring agents watch metrics such as CPU utilisation, memory, request rate and queue length.
-   - Threshold or predictive rules trigger scaling: "if average CPU exceeds 70% for 5 minutes, add an instance".
-   - New instances start automatically and join the load balancer; when demand falls, surplus instances are stopped.
-   - Idle physical servers can then be powered down or put into a low-power state.
-
-   Why it is essential for a data centre
-   - Cost efficiency — capacity is paid for only while it is used. Static provisioning for peak load means most capacity sits idle most of the time.
-   - Energy saving — idle servers still draw 50-60% of peak power. Consolidating workloads and powering down empty hosts directly reduces the electricity and cooling bill, improving PUE.
-   - Handles unpredictable demand — a bank's traffic spikes on salary day and before Eid. Manual provisioning cannot react fast enough.
-   - Better resource utilisation — raises typical server utilisation from 15% to 60-70%.
-   - Performance and SLA compliance — capacity grows before response time degrades, so service levels are met.
-   - Faster deployment — new capacity appears in minutes, not weeks of procurement.
-   - Supports multi-tenancy — resources move between tenants as their needs change.
-
-   Challenges to note
-   - Scaling delay (a VM takes minutes to boot, though a container takes seconds), the risk of oscillation if thresholds are badly tuned, licensing costs that scale with instance count, and stateful applications that cannot simply be duplicated.
-
-   - Implementations: AWS Auto Scaling, Azure VM Scale Sets, Kubernetes Horizontal Pod Autoscaler, VMware DRS.
-
-## 7. What do you mean by national data center? *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 677 (ET: N/A)]*
-
-Answer: A national data centre is a centralised, government-owned facility that hosts the data, applications and IT infrastructure of the country's public sector, providing a single secure and standardised platform for e-government services.
-
-   Purpose
-   - Consolidates scattered ministry-level servers into one professionally managed facility.
-   - Guarantees data sovereignty — citizen data stays inside the country.
-   - Provides shared hosting, cloud services, disaster recovery and connectivity to all government agencies.
-   - Reduces duplicated spending, since each ministry no longer builds its own server room.
-
-   In Bangladesh
-   - The National Data Center (NDC) at Bangladesh Computer Council (BCC), Agargaon, Dhaka.
-   - The Bangladesh Data Center Company Limited (BDCCL) operates the 4-Tier National Data Center at Kaliakoir Hi-Tech Park, one of the largest Tier IV facilities in the region, inaugurated in 2019.
-   - It hosts the National Portal, NID database, e-GP, land records, health and education systems, and the Bangladesh Government Cloud (BGD e-GOV cloud).
-   - A separate Disaster Recovery site in Jessore keeps a replica, so a disaster at one location does not lose national data.
-
-   Key requirements
-   - Very high availability (Tier III or IV), strong physical and cyber security, disaster recovery in a separate seismic zone, scalability, and 24/7 monitoring.
-
-## 8. Write down the element of data center. *[BREB Assistant Hardware & Network Engineer 2019 CMPCT 1125 (ET: BREB)]*
-
-Answer: A data centre is built from four groups of elements.
-
-   (a) IT infrastructure — the equipment that does the work
-   - Servers — rack, blade or tower servers running the applications.
-   - Storage — SAN, NAS, disk arrays and tape backup.
-   - Network — core and access switches, routers, firewalls, load balancers, structured cabling.
-   - Racks and cabinets — 42U racks housing the equipment, with cable management.
-
-   (b) Power infrastructure
-   - Utility feed, ideally two independent feeds.
-   - UPS — bridges the gap until the generator starts, and conditions the power.
-   - Standby generator with on-site fuel storage.
-   - ATS (Automatic Transfer Switch) and PDU (Power Distribution Unit) at floor and rack level.
-   - Earthing, surge protection and lightning arresters.
-
-   (c) Cooling and environment
-   - Precision air conditioning — CRAC or CRAH units, not comfort AC.
-   - Hot-aisle / cold-aisle layout with containment.
-   - Raised floor or overhead cable trays for airflow and cabling.
-   - Temperature and humidity sensors, leak detection.
-
-   (d) Physical security and safety
-   - Biometric and card access control, mantrap entry, CCTV, 24/7 security staff.
-   - Fire detection and suppression — VESDA smoke detection with clean-agent suppression (FM-200 / NOVEC), never water over live equipment.
-
-   (e) Management and monitoring
-   - DCIM software, NOC (Network Operations Centre), monitoring and alerting systems, and documented operating procedures.
-
-   (f) Redundancy and continuity
-   - N+1 or 2N configurations, and a Disaster Recovery site in a different geographic zone.
-
-## 9. Write down difference between Online UPS and Offline UPS. *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 CMPCT 1159-1160 (ET: BUET)]*
-
-Answer: The difference is whether the load is ALWAYS fed through the inverter, or only after the mains fails.
-
-   | Point | Online UPS (double conversion) | Offline UPS (standby) |
-   |---|---|---|
-   | Normal operation | Mains → rectifier → battery/DC bus → inverter → load. The inverter always feeds the load | Mains passes straight to the load; the inverter is idle |
-   | Transfer time | Zero — there is nothing to switch | 4-10 milliseconds while the relay switches |
-   | Power conditioning | Complete — output is a clean regenerated sine wave, isolated from all mains disturbance | None — mains noise, sag and surge pass through to the load |
-   | Output waveform | Pure sine wave | Often simulated/square sine wave in cheaper units |
-   | Protection against | All nine power problems including sag, surge, noise, frequency variation | Mainly blackout and severe voltage swing |
-   | Efficiency | Lower (85-92%), because of double conversion | Higher (95-98%) in normal operation |
-   | Heat and cost | More heat, higher price | Less heat, cheaper |
-   | Battery wear | Battery is float-charged continuously | Battery is used only during outage |
-   | Used for | Servers, data centres, medical and industrial equipment | Home PC, small office equipment |
-
-   Line-interactive UPS — the middle option
-   - Adds an AVR (automatic voltage regulator) so it can correct voltage sag and surge without switching to battery. Transfer time 2-4 ms. Widely used for small servers and network equipment.
-
-   - For a bank's data centre the answer is always ONLINE UPS: servers with switching power supplies can crash on even a few milliseconds of interruption, and the double-conversion design guarantees zero transfer time and full isolation from a poor-quality grid.
-
-## 10. Explain the component of Data Center. *[Agrani Bank Ltd. Senior Officer (IT) 2017 CMPCT 1222-1223 (ET: N/A)]*
-
-Answer: A data centre has five component groups, each essential.
-
-    ```
-                            +----------------------+
-                            |     DATA CENTER      |
-                            +----------------------+
-                                       |
-          +-------------+--------------+--------------+-------------+
-          |             |              |              |             |
-          v             v              v              v             v
-    +-----------+ +-----------+ +-----------+ +-------------+ +-----------+
-    |    IT     | |   POWER   | |  COOLING  |  | SECURITY &  | |MANAGEMENT |
-    |INFRASTRUC-| |           | |           |  |   SAFETY    | |           |
-    |   TURE    | | UPS       | | CRAC/CRAH |  | access      | | DCIM      |
-    |           | | generator | | hot/cold  |  |  control    | | NOC       |
-    | servers   | | PDU       | |  aisle    |  | CCTV        | | monitoring|
-    | storage   | | ATS       | | chillers  |  | fire        | | ticketing |
-    | network   | | batteries | | humidity  |  |  suppression| | capacity  |
-    | cabling   | |           | |  sensors  |  | biometrics  | |  planning |
-    +-----------+ +-----------+ +-----------+  +-------------+ +-----------+
-    ```
-
-    (a) IT infrastructure
-    - Servers — rack-mounted or blade servers running applications and databases.
-    - Storage systems — SAN and NAS arrays, backup tape libraries.
-    - Network equipment — core switches, access switches, routers, firewalls, load balancers.
-    - Structured cabling — fibre and copper, organised in trays and patch panels.
-    - Racks — standard 42U cabinets with cable management and blanking panels.
-
-    (b) Power infrastructure
-    - Dual utility feeds where available, UPS for instantaneous backup, diesel generator for extended outage, ATS for automatic changeover, and PDUs distributing power to each rack. Plus earthing and surge protection.
-
-    (c) Cooling and environmental control
-    - Precision air conditioning (CRAC/CRAH) maintaining about 18-27 °C and 40-60% relative humidity.
-    - Hot-aisle / cold-aisle arrangement with containment to stop hot and cold air mixing.
-    - Raised floor or overhead distribution, temperature and humidity sensors, leak detection.
-
-    (d) Physical security and fire safety
-    - Biometric access control, mantrap entry, CCTV, 24/7 guards, visitor logging.
-    - VESDA early smoke detection with clean-agent suppression (FM-200 / NOVEC), which extinguishes fire without damaging electronics.
-
-    (e) Management and monitoring
-    - DCIM software tracking power, cooling, space and assets.
-    - NOC staffed round the clock, alerting systems, documented SOPs, and a Disaster Recovery site in a separate geographic zone.
-
-    - All five must be designed together. A data centre with excellent servers but single-path power is still a Tier I facility, and its availability is set by its weakest component.
-
-# Blockchain & Emerging Technologies (9)
+(a) Classification of computer software
+
+```
+                     Computer Software
+                            |
+            +---------------+----------------+
+            |                                |
+     System Software                 Application Software
+            |                                |
+  +---------+---------+---------+      +------+------------+
+  |         |         |         |      |                   |
+Operating Utility   Device  Programming General-purpose  Special-purpose
+ System   software  drivers  software   (Word, browser)  (payroll, banking)
+```
+
+System software
+- `Operating system`: manages the hardware and gives a platform to other programs. Examples: Windows, Linux, Android.
+- `Utility software`: small tools that look after the computer. Examples: antivirus, disk cleanup, backup, file compression.
+- `Device drivers`: let the OS talk to one hardware device. Examples: printer driver, graphics driver.
+- `Programming (translator) software`: helps programmers write and run programs. Examples: compiler, interpreter, assembler, debugger.
+
+Application software
+- `General-purpose`: can be used by many people for common tasks. Examples: MS Word, Excel, Chrome, VLC.
+- `Special-purpose (customized)`: made for one organization or one job. Examples: a bank's core banking software, a school's result system, payroll software.
+
+(b) System software vs application software
+
+| Point | System software | Application software |
+|---|---|---|
+| Purpose | Runs and manages the computer hardware | Does a specific task for the user |
+| Users | Works mostly in the background; users rarely touch it | Users work with it directly |
+| Dependency | Can run on its own after booting | Needs system software (OS) to run |
+| When it runs | Starts when the computer is switched on and keeps running | Runs only when the user opens it |
+| Language | Usually written in low-level languages such as C or assembly | Usually written in high-level languages such as Java, Python, C# |
+| Need | The computer cannot work without it | The computer can work without it |
+| Number | Few on a computer | Many on a computer |
+| Examples | Windows, Linux, compiler, device driver | MS Word, Photoshop, Chrome, games |
+
+Example
+When you print a letter: MS Word (application) creates the letter, Windows (system) manages the print job, and the printer driver (system) turns it into signals the printer understands.
+
+Points to note
+- Some books count utility and programming software as separate third and fourth types; most put them under system software. Mention both views if asked.
+- Application software always needs an operating system under it.
+
+## 20. Which language does a computer understand directly? *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: A computer understands only `machine language` directly. Machine language (machine code) is written in binary, that is, only `0`s and `1`s, so the CPU can run it without any translator.
+
+In simple words: inside the computer, every instruction is a pattern of electrical signals. A high signal stands for `1` and a low signal stands for `0`. Machine language is exactly this pattern, so the processor needs no conversion.
+
+Example
+```
+   10110000 01100001     <- one machine instruction (x86):
+                            "put the value 97 into register AL"
+   MOV AL, 61h           <- the same instruction in assembly language
+```
+
+All other languages need a translator
+
+| Language | Example | Needs a translator? | Translator |
+|---|---|---|---|
+| Machine language | `10110000 01100001` | No | None, the CPU runs it directly |
+| Assembly language | `MOV AL, 61h` | Yes | `Assembler` |
+| High-level language | `C`, `Java`, `Python` | Yes | `Compiler` or `Interpreter` |
+
+Points to note
+- Machine language is called a low-level language and the first-generation language (1GL).
+- It is machine dependent: each CPU family (for example x86 or ARM) has its own machine language, so code for one does not run on another.
+- It runs fastest, but it is very hard for people to write, read and debug.
+- Do not answer "binary number system" or "assembly language"; the language is machine language (it is written in binary).
+
+## 21. What are the main diffrerence between programming language and scripting language? 5 *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
+Answer: A programming language is used to write complete software, and its code is usually compiled into machine code (or bytecode) before it runs. A scripting language is used to write small programs (scripts) that control or automate other software, and its code is usually run by an interpreter inside a host program, such as a browser or a shell.
+
+Main differences
+
+| Point | Programming language | Scripting language |
+|---|---|---|
+| Main use | Build complete applications from the start | Automate tasks, join programs, add behaviour to a web page |
+| Translation | Usually compiled before running | Usually interpreted at run time |
+| How it runs | Runs on its own, often as an `.exe` or other binary file | Needs a host or interpreter, such as a browser or a shell |
+| Speed | Usually faster, because the code is already translated | Usually slower, because it is translated while it runs |
+| Code size | More lines for the same work | Fewer lines for the same work |
+| Data types | Often declared, such as `int x;` | Often no need to declare the type |
+| Errors | Many errors are found at compile time | Most errors are found only when the line runs |
+| Development time | Longer | Shorter |
+| Examples | C, C++, C#, Java | JavaScript, PHP, Python, Perl, Bash |
+
+Example: print a message
+
+C (programming language): we compile first, then run.
+```c
+#include <stdio.h>
+
+int main() {
+    printf("Hello\n");
+    return 0;
+}
+```
+```
+gcc hello.c -o hello
+./hello
+```
+
+Bash (scripting language): the shell runs the line directly.
+```bash
+echo "Hello"
+```
+
+Where each one is used
+- Programming language: operating systems, banking software, games, database engines.
+- Scripting language: form checking in a browser (JavaScript), server pages (PHP), daily backup jobs (Bash).
+
+Points to note
+- Every scripting language is also a programming language. But not every programming language is a scripting language.
+- The line between them is not strict today. Python is called a scripting language, but large applications are also built with it. Modern JavaScript engines also compile code while it runs (JIT).
+- "Compiled" or "interpreted" is really about how the language is run, so write "usually" in the exam.
+
+## 22. ৫. (ক) প্রোগ্রামের ভাষার সংখ্যা লিখুন। উচ্চতর ভাষার সুবিধা ও অসুবিধা গুলো লিখুন । ১+৪=৫ *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+Answer: (Answered in English, as required for IT topics.) A programming language is a set of words, symbols and grammar rules used to write instructions that a computer can carry out. A high-level language (C, C++, Java, Python) is written in English-like words, so it is easy for people but must be translated into machine code before the computer can run it.
+
+A note on the printed word
+- The question prints "সংখ্যা" (number). It is most likely a misprint of "সংজ্ঞা" (definition), so the definition is given first.
+- If the number is wanted: programming languages are usually grouped into five generations.
+
+| Generation | Name | Example |
+|---|---|---|
+| 1GL | Machine language | 0 and 1 |
+| 2GL | Assembly language | `MOV A, B` |
+| 3GL | High-level language | C, C++, Java |
+| 4GL | Very high-level language | SQL |
+| 5GL | Language for AI and logic problems | Prolog |
+
+What is a high-level language
+
+It is a language that is close to human language and far from machine language. One line can do the work of many machine instructions.
+```
+High-level :  c = a + b;
+
+Assembly   :  MOV AX, a
+              ADD AX, b
+              MOV c, AX
+```
+
+Advantages of a high-level language
+- Easy to learn, read and write, because it uses English-like words and normal mathematical signs.
+- Machine independent (portable): the same source code can run on different computers after it is compiled again or run by an interpreter.
+- Faster to develop: programs are shorter, and ready-made library functions are available.
+- Easy to find and correct errors, because the translator shows error messages.
+- Easy to maintain: another programmer can understand and change the code later.
+- The programmer does not need to know the registers and memory addresses of the machine.
+
+Disadvantages of a high-level language
+- A translator (compiler or interpreter) is always needed, and translation takes extra time.
+- The program usually runs slower than well-written assembly or machine code.
+- It usually uses more memory.
+- It gives less direct control over hardware such as registers and ports.
+
+Points to note
+- Machine and assembly languages are low-level. Languages from 3GL upwards are high-level.
+- Writing the program is faster in a high-level language; running the program is usually faster in a low-level one. Do not mix up these two points.
+
+## 23. (a) Printer Driver কি? একই Printer Driver ইন্সটল দিলে MS Word ও PDF File কি প্রিন্ট দেওয়া যাবে? *[EGCB Sub-Assistant Engineer (ICT) 2022 (ET: BUET)]*
+
+Answer: (Answered in English, as required for IT topics.) A printer driver is system software that lets the operating system talk to a printer. Yes, after installing the same printer driver once, we can print both MS Word and PDF files, because the driver depends on the printer and not on the file type.
+
+What a printer driver does
+- Every printer understands its own language, such as PCL, PostScript or ESC/P.
+- The driver changes the page sent by the computer into that language.
+- It also shows the printer's options: paper size, colour or black, both sides, print quality.
+
+How printing works
+```
+MS Word (.docx)  --\
+                    >--> Operating system --> Printer driver --> Spooler --> Printer
+PDF reader (.pdf) -/     (common print       (translates to     (queue)
+                          function)           printer language)
+```
+- MS Word opens the Word file and draws the page. A PDF reader opens the PDF file and draws its page.
+- Both applications give the page to the operating system through the same print function.
+- The driver only sees a page made of text, lines and pictures. It does not know or care whether it came from Word or PDF.
+
+What is needed for each file
+
+| File | Application to open it | Printer driver |
+|---|---|---|
+| Word (.docx) | MS Word, LibreOffice Writer | Same driver |
+| PDF (.pdf) | Adobe Reader, a web browser | Same driver |
+| Picture (.jpg) | Photo viewer | Same driver |
+
+Points to note
+- A different driver is needed when the printer model or the operating system changes, not when the file type changes.
+- If a PDF does not print but Word does, the fault is usually in the PDF reader or the file (for example, printing is blocked by the owner), not in the driver.
+- "Microsoft Print to PDF" is a virtual printer. It uses a driver to make a PDF file instead of printing on paper.
+
+# Blockchain & Emerging Technologies (13)
 
 ## 1. What is Blockchain technology? How it works? *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 324 (ET: BIBM)]*
 
@@ -6783,6 +7676,937 @@ Points to note
 - Key properties: decentralised, transparent, immutable (cannot be edited), secured by cryptography.
 - Uses: cryptocurrency (Bitcoin), supply-chain tracking, land records, cross-border payments, smart contracts.
 
+## 10. 6 (a) What is blockchain technology? State the merits and demerits of using this technology. 5 marks *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+Answer: Blockchain is a decentralized, distributed digital ledger in which records are kept in blocks that are linked by cryptographic hashes and copied on many computers, so no one can secretly change them. Its main merits are security, transparency and no middleman; its main demerits are low speed, high energy use and difficulty in correcting mistakes.
+
+What is blockchain
+- A `block` holds a list of transactions, a timestamp, its own `hash` and the hash of the previous block.
+- Because each block stores the previous block's hash, the blocks form a `chain`. Changing one block changes its hash and breaks every link after it.
+- A copy of the whole chain is kept on many computers (`nodes`) in a `peer-to-peer` network. There is no central owner.
+- A new block is added only when the nodes agree, using a `consensus` method such as Proof of Work or Proof of Stake.
+
+![Blocks linked together, each block storing data, its own hash and the hash of the previous block, forming a chain](images/blockchain-chain-gfg.png)
+
+*Each block points to the one before it through the previous hash, so tampering with one block is easy to detect.*
+
+Merits (advantages)
+- Security: data is protected by cryptography; tampering is almost impossible.
+- Immutability: a recorded transaction cannot be changed or deleted, so records are trustworthy.
+- Transparency: all permitted users see the same ledger, so fraud is hard to hide.
+- Decentralization: no single point of failure and no need for a bank or middleman.
+- Faster, cheaper cross-border payments in many cases, because there is no middleman.
+- Traceability: useful for tracking goods in a supply chain.
+
+Demerits (disadvantages)
+- Low scalability: Bitcoin handles only about 3 to 7 transactions per second, while Visa handles thousands.
+- High energy use: Proof of Work mining needs huge amounts of electricity.
+- Mistakes cannot be undone: a wrong or fraudulent transaction stays forever.
+- Storage grows all the time, because every node keeps the full chain.
+- Privacy problems on public chains: transactions can be seen by anyone.
+- Complex and costly to build; unclear laws in many countries; a lost private key means lost assets.
+
+Example
+Bitcoin uses blockchain to record every payment. Supply chain systems use it to record each step of a product from farm to shop.
+
+Points to note
+- Immutability is both a merit (no tampering) and a demerit (no correction).
+- Blockchain is not the same as Bitcoin; Bitcoin is one application of blockchain.
+
+## 11. What is Cryptocurrency? What is Bitcoin? What are the advantages of Blockchain Technology? *[Senior Officer (IT) (Job ID: 10225) 22.05.2026 (ET: N/A)]*
+
+Answer: Cryptocurrency is digital money that is protected by cryptography and usually runs on a blockchain without a central bank. Bitcoin is the first and best-known cryptocurrency. The main advantages of blockchain technology are decentralisation, tamper resistance, transparency, security and lower cost, because no middleman is needed.
+
+What is cryptocurrency
+- It exists only in digital form. There is no paper note or coin.
+- Each payment is signed with the owner's private key, so another person cannot spend the money.
+- The record of all payments is kept in a shared ledger (blockchain) by many computers.
+- Examples: Bitcoin (BTC), Ether (ETH), Litecoin (LTC).
+
+What is Bitcoin
+- Bitcoin was described in a paper in 2008 by a person or group using the name Satoshi Nakamoto. The network started in January 2009.
+- It is a peer-to-peer electronic cash system: one person can send money to another directly, without a bank.
+- Special computers called miners check the payments and add them to the blockchain. This method is called proof of work.
+- It stops double spending, that is, using the same coin twice.
+- The total supply is limited to 21 million bitcoins.
+
+How a payment works
+```
+ Sender signs     Sent to all     Miners check     New block is      Receiver
+ the payment  --> computers   --> and make a   --> added to the  --> gets the
+ (private key)    in network      block            chain             coin
+```
+
+![Blocks linked in a chain, where each block stores the hash of the previous block](images/blockchain-chain-gfg.png)
+
+*Each block keeps the hash of the block before it, so an old record cannot be changed quietly.*
+
+Advantages of blockchain technology
+
+| Advantage | Simple meaning |
+|---|---|
+| Decentralised | No single owner. Many computers keep the same copy, so there is no single point of failure. |
+| Immutable | A saved record is very hard to change, because every later block would also have to change. |
+| Transparent | All members can see and check the same record. |
+| Secure | Hashing and digital signatures protect the data. |
+| No middleman | People can deal directly, so cost and time are less. |
+| Traceable | The full history of a product or payment can be followed. |
+| Automatic | Smart contracts run by themselves when the conditions are met. |
+
+Points to note
+- Blockchain is the technology. Bitcoin is one application of it.
+- Blockchain is also used in supply chains, land records, certificates and trade finance.
+- Limits: slow speed, high power use in proof of work, large price changes, and legal limits. Bangladesh Bank has warned the public not to deal in cryptocurrency, as it is not legal tender in Bangladesh.
+
+## 12. 6 (b) Briefly explain the following terms: (i) Consensus algorithm used in Bitcoin (ii) Peer-to-Peer Network 5 marks *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+Answer: Bitcoin uses the Proof of Work (PoW) consensus algorithm, by which all nodes agree on the next block without any central authority. A peer-to-peer (P2P) network is a network where every computer is equal and works as both client and server.
+
+(i) Consensus algorithm used in Bitcoin
+
+Consensus means that all nodes agree on one correct copy of the ledger. In Proof of Work, special nodes called miners compete to solve a hard puzzle, and the winner adds the next block.
+
+How it works
+```
+ New transactions are sent to all nodes
+              |
+              v
+ A miner checks them and puts them in a block
+              |
+              v
+ The miner changes a number (nonce) and hashes the
+ block header with SHA-256 (two times)
+              |
+              v
+ Is the hash smaller than the target? -- No --> change the nonce, try again
+              |
+             Yes
+              v
+ The miner sends the block to the network
+              |
+              v
+ Other nodes check it quickly and add it to their chain
+```
+- The puzzle is hard to solve but very easy to check.
+- The winner gets new bitcoins and the transaction fees as a reward.
+- A new block comes about every 10 minutes. The difficulty is adjusted after every 2,016 blocks (about two weeks) to keep this speed.
+- If two chains appear, nodes follow the chain with the most work, often called the longest chain.
+- To change an old block, an attacker must redo the work of that block and all later blocks. This needs more than half of the network's computing power (a 51% attack).
+- Weak point: it uses a very large amount of electricity.
+
+(ii) Peer-to-Peer (P2P) network
+
+There is no central server. Each computer (peer or node) shares its files, data or computing power directly with the others.
+```
+   CLIENT-SERVER              PEER-TO-PEER
+
+      Server              Peer A <------> Peer B
+     /  |   \               ^               ^
+    C1  C2   C3             |               |
+                            v               v
+                          Peer C <------> Peer D
+
+   All go through         Peers talk directly
+   one server             with each other
+```
+- Advantages: low cost, no single point of failure, and it grows easily as new peers join.
+- Disadvantages: weak central control, harder security and backup, and a peer may go offline at any time.
+- Examples: BitTorrent file sharing, and the Bitcoin network.
+- In Bitcoin, each node tells its neighbours about new transactions and blocks, and they pass them on. Every full node checks the blockchain by itself.
+
+How the two are related
+- The P2P network spreads the data, and Proof of Work makes all peers agree on the same data.
+
+Points to note
+- SHA-256 is the hash function. The consensus algorithm is Proof of Work.
+- Ethereum moved from Proof of Work to Proof of Stake in 2022, but Bitcoin still uses Proof of Work.
+
+## 13. 8 (a) Differentiate between distributed ledger and normal database. 4 marks *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+Answer: A distributed ledger is a record book that is copied and kept by many computers (nodes) in a network, and the nodes must agree before a new record is added. A normal database is usually kept and controlled by one organisation, whose administrator can add, change or delete data.
+
+```
+    NORMAL DATABASE               DISTRIBUTED LEDGER
+
+  User   User   User          Node A <------> Node B
+     \    |    /             (full copy)     (full copy)
+      v   v   v                  ^               ^
+    +-----------+                |               |
+    | Database  |                v               v
+    |  (admin)  |             Node C <------> Node D
+    +-----------+            (full copy)     (full copy)
+
+  One owner controls it      No single owner; the nodes agree
+```
+
+Difference
+
+| Point | Distributed ledger | Normal database |
+|---|---|---|
+| Control | Shared by many nodes | One central authority (the DBA) |
+| Copies of data | Each node keeps its own copy | One main copy, sometimes with backup copies |
+| Adding a record | Needs consensus of the nodes | The DBMS accepts it if the user has permission |
+| Operations | Read and add only (append-only) | Create, read, update and delete (CRUD) |
+| Changing old data | Almost impossible; a new correcting entry is added | Easy for an authorised user |
+| Trust | Trust comes from cryptography and consensus | We must trust the owner of the database |
+| Failure | Works even if some nodes fail | The central server can be a single point of failure |
+| Speed | Slower, because nodes must agree | Faster |
+| Storage cost | High, because the same data is kept many times | Lower |
+| Examples | Bitcoin, Ethereum, Hyperledger Fabric | MySQL, Oracle, SQL Server |
+
+Simple example
+- Normal database: a bank keeps all accounts in its own database. If the administrator changes a balance, there is only one official copy to check.
+- Distributed ledger: ten banks each keep the same list of transfers. If one bank changes its copy, the other nine copies do not match, so the change is rejected.
+
+When to use which
+- Use a distributed ledger when many parties who do not fully trust each other need one shared record.
+- Use a normal database when one organisation controls the data and needs high speed.
+
+Points to note
+- Blockchain is one type of distributed ledger. Every blockchain is a distributed ledger, but every distributed ledger is not a blockchain.
+- A distributed database is not the same as a distributed ledger. Its data is spread over many computers, but one authority still controls it.
+
+# Data Center Infrastructure & Power Management (12)
+
+## 1. To maintain a data center cooling system sometimes where you need a DC generator. Which type of generator do you prefer based on fuel type generator type, cost, energy, and budget? *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CMPCT 305 (ET: BIBM)]*
+
+Answer: For a data centre cooling load, a diesel standby generator is the standard and preferred choice.
+
+   Comparison by fuel type
+
+   | Fuel | Cost | Availability | Runtime | Suitability |
+   |---|---|---|---|---|
+   | Diesel | Moderate purchase, moderate running cost | Widely available and easily stored on site | Long — large fuel tanks are practical | Best for standby data centre use |
+   | Natural gas | Lower running cost | Needs a piped supply, which may fail in a disaster | Unlimited while the pipe works | Good only where the gas grid is reliable |
+   | Petrol (gasoline) | Cheap unit, expensive to run | Available | Short, fuel degrades in storage | Small loads only, not data centres |
+   | Solar + battery | Very high capital | Free energy | Depends on battery bank | Supplementary, not primary standby |
+
+   Why diesel is preferred
+   - Reliability on start — a diesel genset reaches full load within 10-15 seconds, which is what the UPS bridge is sized for.
+   - High power density — cooling loads (CRAC/CRAH units and chillers) draw large currents; diesel handles them well.
+   - On-site fuel storage — during a flood or grid failure the piped gas supply may also fail, but stored diesel does not.
+   - Proven and serviceable — spare parts and technicians are available locally in Bangladesh.
+
+   Recommendation summary
+   - Generator type: three-phase, water-cooled diesel standby genset with an AMF (Auto Mains Failure) panel and ATS (Automatic Transfer Switch).
+   - Sizing: rated for the full cooling load plus 25% headroom, so it is not run at 100% continuously.
+   - Redundancy: N+1 configuration for Tier III or Tier IV, so one generator can fail or be serviced without loss of cooling.
+   - Fuel storage: at least 24-72 hours of runtime on site, with a refuelling contract.
+   - Budget note: diesel costs more to run than natural gas, but for a STANDBY unit that runs only a few hours a year, reliability matters far more than fuel efficiency.
+
+   - Note on the wording: the generator supplies AC to the building, and the UPS/rectifier converts it to DC where DC is needed. A pure DC generator is used only in specialised DC-powered telecom plants.
+
+## 2. Describe the most important factors of data center for banking organization. *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CMPCT 557 (ET: BIBM)]*
+
+Answer: A banking data centre carries different priorities from a general one, because downtime and data loss both have legal and financial consequences.
+
+   (a) Availability and redundancy
+   - Target Tier III or Tier IV — 99.982% or 99.995% uptime.
+   - N+1 or 2N redundancy on power, cooling and network paths.
+   - Dual utility feeds, UPS banks and standby generators.
+
+   (b) Security
+   - Physical — biometric access control, mantrap, CCTV, 24/7 guards, visitor logging.
+   - Logical — firewalls, IPS/IDS, network segmentation, encryption at rest and in transit.
+   - Compliance — Bangladesh Bank ICT Security Guideline, PCI DSS for card data, ISO 27001.
+
+   (c) Disaster recovery and business continuity
+   - A DR site in a geographically separate seismic and flood zone, which Bangladesh Bank requires.
+   - Defined RTO (Recovery Time Objective) and RPO (Recovery Point Objective), with regular DR drills.
+   - Real-time or near-real-time data replication.
+
+   (d) Power
+   - Redundant UPS with sufficient battery autonomy, standby generators with 24-72 hours of fuel, and an ATS for automatic changeover.
+
+   (e) Cooling
+   - Precision CRAC/CRAH units, hot-aisle/cold-aisle containment, redundant chillers, and temperature and humidity monitoring.
+
+   (f) Network
+   - Redundant links from at least two different ISPs following physically separate routes, core switch redundancy, and adequate bandwidth for branch and ATM traffic.
+
+   (g) Fire protection
+   - VESDA early smoke detection and a clean-agent suppression system (FM-200 or NOVEC), never water sprinklers over live equipment.
+
+   (h) Monitoring and management
+   - DCIM for power, cooling and asset monitoring; NOC with 24/7 staffing; alerting and audit logging.
+
+   (i) Scalability and data sovereignty
+   - Room to grow as branches and digital transactions increase, and compliance with rules requiring customer data to remain inside the country.
+
+## 3. What are the challenges in optimizing energy efficiency of data centers? Explain! *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 CMPCT 442 (ET: BIBM)]*
+
+Answer: Energy efficiency is measured by PUE (Power Usage Effectiveness) = Total facility power ÷ IT equipment power. A PUE of 1.0 is perfect; a typical older data centre sits at 1.8-2.0, meaning almost as much power goes to cooling and losses as to the servers themselves.
+
+   Main challenges
+   - Cooling dominates non-IT power — cooling can be 35-40% of total consumption. Reducing it without risking equipment temperature is the central difficulty.
+   - Redundancy conflicts with efficiency — N+1 and 2N designs mean UPS units and chillers run at partial load, where their efficiency is lowest. A UPS at 30% load is far less efficient than at 80%.
+   - Server underutilisation — many servers run at 10-20% CPU while drawing 50-60% of peak power. Idle servers consume power for no output.
+   - Legacy equipment — older servers, UPS units and CRAC units are far less efficient, but replacing working equipment is capital-expensive.
+   - Poor airflow management — hot and cold air mixing forces the cooling system to work harder. Missing blanking panels and untidy cabling under raised floors are common causes.
+   - Variable and unpredictable load — capacity must be sized for peak, so it is oversized most of the time.
+   - Measurement gaps — without per-rack and per-circuit metering, there is no data to optimise against.
+   - Uptime versus efficiency trade-off — operators are judged on availability, so they run cooling colder than necessary "to be safe".
+   - Local climate — in Bangladesh's hot, humid climate, free cooling (using outside air) is viable for far fewer hours per year than in temperate countries.
+   - Cost and disruption of retrofitting — containment, airflow redesign and equipment replacement need downtime, which a bank cannot easily schedule.
+
+   Practical measures that work
+   - Hot-aisle/cold-aisle containment and blanking panels, raising the supply air temperature within ASHRAE limits, virtualization and consolidation to raise server utilisation, decommissioning "zombie" servers, variable-speed fans and pumps, high-efficiency modular UPS, and DCIM-based continuous monitoring.
+
+## 4. What is DCIM in a data center? *[BDCCL Assistant Manager (Cloud) 14.10.2022 CMPCT 745 (ET: N/A)]*
+
+Answer: DCIM (Data Center Infrastructure Management) is software that monitors, measures and manages the physical infrastructure of a data centre — power, cooling, space and assets — and links it with the IT equipment running on top.
+
+   What DCIM monitors
+   - Power — intelligent rack PDUs, floor PDUs, UPS status, battery health, load percentage and runtime estimates, remote power panels and busways.
+   - Cooling — CRAC/CRAH units, chiller status, temperature and humidity sensors, airflow.
+   - Space and capacity — rack elevation diagrams, free U-space, weight limits.
+   - Assets — a complete inventory of every server, switch and cable, with its exact rack location and port.
+   - Environment — leak detection, smoke, door access.
+
+   Main functions
+   - Real-time monitoring and alerting — an alarm before a problem becomes an outage.
+   - Capacity planning — answers "where can I install 5 more servers with enough power and cooling?" without a physical survey.
+   - Energy efficiency — measures PUE and identifies where energy is wasted.
+   - Change and workflow management — plans and tracks installations and moves.
+   - Reporting — for management, audit and regulatory compliance.
+
+   Benefits
+   - Prevents outages caused by overloaded circuits or hot spots, avoids stranded capacity, extends equipment life, and provides the documented evidence auditors require.
+
+   - Common products: Schneider EcoStruxure IT, Sunbird dcTrack, Nlyte, Cormant-CS, and the open-source NetBox for asset and IP management.
+
+## 5. What do you mean by TIERing data center? Difference between data center TIER standards with illustrative figures. *[BDCCL Assistant Manager (Cloud) 14.10.2022 CMPCT 750 (ET: N/A)]*
+
+Answer: Data centre tiering is the classification system defined by the Uptime Institute, rating a facility from Tier I to Tier IV according to the redundancy of its power and cooling infrastructure, and therefore its guaranteed availability.
+
+   Comparison of the four tiers
+
+   | Feature | Tier I | Tier II | Tier III | Tier IV |
+   |---|---|---|---|---|
+   | Uptime guarantee | 99.671% | 99.741% | 99.982% | 99.995% |
+   | Annual downtime | about 28.8 hours | about 22.0 hours | about 1.6 hours | about 26.3 minutes |
+   | Power/cooling paths | Single | Single | Multiple, one active | Multiple, all active |
+   | Redundant components | None | Partial (N+1) | N+1 | 2N or 2N+1 |
+   | Concurrently maintainable | No | No | Yes | Yes |
+   | Fault tolerant | No | No | No | Yes |
+   | Maintenance needs shutdown | Yes | Yes | No | No |
+   | Typical user | Small business | SME | Enterprise, bank | National infrastructure, large bank |
+   | Relative cost | Lowest | Low | High | Highest |
+
+   Illustrative diagrams
+
+   ```
+   TIER I — single path, no redundancy
+       Utility ──> UPS ──> PDU ──> Server
+       (any single failure stops everything)
+
+   TIER II — single path, redundant components
+       Utility ──> UPS (N+1) ──> PDU ──> Server
+       (a spare UPS module exists, but still one path)
+
+   TIER III — dual path, one active (concurrently maintainable)
+       Utility A ──> UPS A ──┐
+                             ├──> Server (dual PSU)
+       Utility B ──> UPS B ──┘   (path B on standby)
+       (any component can be serviced without shutdown)
+
+   TIER IV — dual path, both active (fault tolerant)
+       Utility A ──> UPS A ──> PDU A ──┐
+                                        ├──> Server (dual PSU)
+       Utility B ──> UPS B ──> PDU B ──┘
+       (both paths live; any single failure is survived automatically)
+   ```
+
+   The two key distinctions to state
+   - Concurrently maintainable (Tier III) — any single component can be taken out for maintenance without stopping the IT load.
+   - Fault tolerant (Tier IV) — any single UNPLANNED failure is survived automatically, with no human intervention.
+
+   - Bangladesh's Kaliakoir National Data Center is a Tier IV facility; most commercial bank data centres in the country target Tier III.
+
+## 6. What do you mean by dynamic capacity provisioning? Why it is essential for data center? *[BDCCL Assistant Manager (Cloud) 14.10.2022 CMPCT 751 (ET: N/A)]*
+
+Answer: Dynamic capacity provisioning means automatically adding or removing computing resources — servers, VMs, containers, storage, bandwidth — in real time as the workload rises and falls, instead of keeping a fixed amount of capacity permanently allocated.
+
+   How it works
+   - Monitoring agents watch metrics such as CPU utilisation, memory, request rate and queue length.
+   - Threshold or predictive rules trigger scaling: "if average CPU exceeds 70% for 5 minutes, add an instance".
+   - New instances start automatically and join the load balancer; when demand falls, surplus instances are stopped.
+   - Idle physical servers can then be powered down or put into a low-power state.
+
+   Why it is essential for a data centre
+   - Cost efficiency — capacity is paid for only while it is used. Static provisioning for peak load means most capacity sits idle most of the time.
+   - Energy saving — idle servers still draw 50-60% of peak power. Consolidating workloads and powering down empty hosts directly reduces the electricity and cooling bill, improving PUE.
+   - Handles unpredictable demand — a bank's traffic spikes on salary day and before Eid. Manual provisioning cannot react fast enough.
+   - Better resource utilisation — raises typical server utilisation from 15% to 60-70%.
+   - Performance and SLA compliance — capacity grows before response time degrades, so service levels are met.
+   - Faster deployment — new capacity appears in minutes, not weeks of procurement.
+   - Supports multi-tenancy — resources move between tenants as their needs change.
+
+   Challenges to note
+   - Scaling delay (a VM takes minutes to boot, though a container takes seconds), the risk of oscillation if thresholds are badly tuned, licensing costs that scale with instance count, and stateful applications that cannot simply be duplicated.
+
+   - Implementations: AWS Auto Scaling, Azure VM Scale Sets, Kubernetes Horizontal Pod Autoscaler, VMware DRS.
+
+## 7. What do you mean by national data center? *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 677 (ET: N/A)]*
+
+Answer: A national data centre is a centralised, government-owned facility that hosts the data, applications and IT infrastructure of the country's public sector, providing a single secure and standardised platform for e-government services.
+
+   Purpose
+   - Consolidates scattered ministry-level servers into one professionally managed facility.
+   - Guarantees data sovereignty — citizen data stays inside the country.
+   - Provides shared hosting, cloud services, disaster recovery and connectivity to all government agencies.
+   - Reduces duplicated spending, since each ministry no longer builds its own server room.
+
+   In Bangladesh
+   - The National Data Center (NDC) at Bangladesh Computer Council (BCC), Agargaon, Dhaka.
+   - The Bangladesh Data Center Company Limited (BDCCL) operates the 4-Tier National Data Center at Kaliakoir Hi-Tech Park, one of the largest Tier IV facilities in the region, inaugurated in 2019.
+   - It hosts the National Portal, NID database, e-GP, land records, health and education systems, and the Bangladesh Government Cloud (BGD e-GOV cloud).
+   - A separate Disaster Recovery site in Jessore keeps a replica, so a disaster at one location does not lose national data.
+
+   Key requirements
+   - Very high availability (Tier III or IV), strong physical and cyber security, disaster recovery in a separate seismic zone, scalability, and 24/7 monitoring.
+
+## 8. Write down the element of data center. *[BREB Assistant Hardware & Network Engineer 2019 CMPCT 1125 (ET: BREB)]*
+
+Answer: A data centre is built from four groups of elements.
+
+   (a) IT infrastructure — the equipment that does the work
+   - Servers — rack, blade or tower servers running the applications.
+   - Storage — SAN, NAS, disk arrays and tape backup.
+   - Network — core and access switches, routers, firewalls, load balancers, structured cabling.
+   - Racks and cabinets — 42U racks housing the equipment, with cable management.
+
+   (b) Power infrastructure
+   - Utility feed, ideally two independent feeds.
+   - UPS — bridges the gap until the generator starts, and conditions the power.
+   - Standby generator with on-site fuel storage.
+   - ATS (Automatic Transfer Switch) and PDU (Power Distribution Unit) at floor and rack level.
+   - Earthing, surge protection and lightning arresters.
+
+   (c) Cooling and environment
+   - Precision air conditioning — CRAC or CRAH units, not comfort AC.
+   - Hot-aisle / cold-aisle layout with containment.
+   - Raised floor or overhead cable trays for airflow and cabling.
+   - Temperature and humidity sensors, leak detection.
+
+   (d) Physical security and safety
+   - Biometric and card access control, mantrap entry, CCTV, 24/7 security staff.
+   - Fire detection and suppression — VESDA smoke detection with clean-agent suppression (FM-200 / NOVEC), never water over live equipment.
+
+   (e) Management and monitoring
+   - DCIM software, NOC (Network Operations Centre), monitoring and alerting systems, and documented operating procedures.
+
+   (f) Redundancy and continuity
+   - N+1 or 2N configurations, and a Disaster Recovery site in a different geographic zone.
+
+## 9. Write down difference between Online UPS and Offline UPS. *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 CMPCT 1159-1160 (ET: BUET)]*
+
+Answer: The difference is whether the load is ALWAYS fed through the inverter, or only after the mains fails.
+
+   | Point | Online UPS (double conversion) | Offline UPS (standby) |
+   |---|---|---|
+   | Normal operation | Mains → rectifier → battery/DC bus → inverter → load. The inverter always feeds the load | Mains passes straight to the load; the inverter is idle |
+   | Transfer time | Zero — there is nothing to switch | 4-10 milliseconds while the relay switches |
+   | Power conditioning | Complete — output is a clean regenerated sine wave, isolated from all mains disturbance | None — mains noise, sag and surge pass through to the load |
+   | Output waveform | Pure sine wave | Often simulated/square sine wave in cheaper units |
+   | Protection against | All nine power problems including sag, surge, noise, frequency variation | Mainly blackout and severe voltage swing |
+   | Efficiency | Lower (85-92%), because of double conversion | Higher (95-98%) in normal operation |
+   | Heat and cost | More heat, higher price | Less heat, cheaper |
+   | Battery wear | Battery is float-charged continuously | Battery is used only during outage |
+   | Used for | Servers, data centres, medical and industrial equipment | Home PC, small office equipment |
+
+   Line-interactive UPS — the middle option
+   - Adds an AVR (automatic voltage regulator) so it can correct voltage sag and surge without switching to battery. Transfer time 2-4 ms. Widely used for small servers and network equipment.
+
+   - For a bank's data centre the answer is always ONLINE UPS: servers with switching power supplies can crash on even a few milliseconds of interruption, and the double-conversion design guarantees zero transfer time and full isolation from a poor-quality grid.
+
+## 10. Explain the component of Data Center. *[Agrani Bank Ltd. Senior Officer (IT) 2017 CMPCT 1222-1223 (ET: N/A)]*
+
+Answer: A data centre has five component groups, each essential.
+
+    ```
+                            +----------------------+
+                            |     DATA CENTER      |
+                            +----------------------+
+                                       |
+          +-------------+--------------+--------------+-------------+
+          |             |              |              |             |
+          v             v              v              v             v
+    +-----------+ +-----------+ +-----------+ +-------------+ +-----------+
+    |    IT     | |   POWER   | |  COOLING  |  | SECURITY &  | |MANAGEMENT |
+    |INFRASTRUC-| |           | |           |  |   SAFETY    | |           |
+    |   TURE    | | UPS       | | CRAC/CRAH |  | access      | | DCIM      |
+    |           | | generator | | hot/cold  |  |  control    | | NOC       |
+    | servers   | | PDU       | |  aisle    |  | CCTV        | | monitoring|
+    | storage   | | ATS       | | chillers  |  | fire        | | ticketing |
+    | network   | | batteries | | humidity  |  |  suppression| | capacity  |
+    | cabling   | |           | |  sensors  |  | biometrics  | |  planning |
+    +-----------+ +-----------+ +-----------+  +-------------+ +-----------+
+    ```
+
+    (a) IT infrastructure
+    - Servers — rack-mounted or blade servers running applications and databases.
+    - Storage systems — SAN and NAS arrays, backup tape libraries.
+    - Network equipment — core switches, access switches, routers, firewalls, load balancers.
+    - Structured cabling — fibre and copper, organised in trays and patch panels.
+    - Racks — standard 42U cabinets with cable management and blanking panels.
+
+    (b) Power infrastructure
+    - Dual utility feeds where available, UPS for instantaneous backup, diesel generator for extended outage, ATS for automatic changeover, and PDUs distributing power to each rack. Plus earthing and surge protection.
+
+    (c) Cooling and environmental control
+    - Precision air conditioning (CRAC/CRAH) maintaining about 18-27 °C and 40-60% relative humidity.
+    - Hot-aisle / cold-aisle arrangement with containment to stop hot and cold air mixing.
+    - Raised floor or overhead distribution, temperature and humidity sensors, leak detection.
+
+    (d) Physical security and fire safety
+    - Biometric access control, mantrap entry, CCTV, 24/7 guards, visitor logging.
+    - VESDA early smoke detection with clean-agent suppression (FM-200 / NOVEC), which extinguishes fire without damaging electronics.
+
+    (e) Management and monitoring
+    - DCIM software tracking power, cooling, space and assets.
+    - NOC staffed round the clock, alerting systems, documented SOPs, and a Disaster Recovery site in a separate geographic zone.
+
+    - All five must be designed together. A data centre with excellent servers but single-path power is still a Tier I facility, and its availability is set by its weakest component.
+
+## 11. Distinguish between Preventive and Corrective maintenance with a real-world example for each in a data center environment. A critical system consists of three components: Power Supply, Motherboard, and Storage, connected in a series configuration. If each component has a reliability of 0.95, what is the total reliability of the system? *[Combined Bank Assistant Engineer (IT) / AME 08.05.2026]*
+
+Answer: Preventive maintenance is planned work done before a failure, to stop the failure from happening. Corrective maintenance is repair work done after a failure, to bring the system back. The total reliability of the given series system is `0.95 × 0.95 × 0.95 = 0.857375`, which is about 85.74%.
+
+Part 1: Preventive and corrective maintenance
+
+| Point | Preventive maintenance | Corrective maintenance |
+|---|---|---|
+| When | Before a failure | After a failure |
+| Goal | Reduce the chance of failure | Restore the service |
+| Planning | Done on a schedule, such as every 3 or 6 months | Mostly not planned; often urgent |
+| Downtime | Short and planned, in a low-traffic hour | Unplanned, and often longer |
+| Cost | Small and regular | Can be high: urgent parts, lost business |
+| Data center example | Testing the UPS batteries every six months and replacing the weak ones before they fail | A server power supply burns out, so the engineer replaces it and starts the server again |
+
+- Other preventive work: cleaning dust filters, checking the cooling units, updating firmware, test-running the generator.
+- Other corrective work: replacing a failed disk and rebuilding the RAID, changing a dead network switch.
+
+Part 2: Reliability of the series system
+
+In a series system, every component must work. If one fails, the whole system fails.
+```
+ ---[ Power Supply ]---[ Motherboard ]---[ Storage ]---
+        0.95                0.95             0.95
+```
+
+Formula (when the components fail independently)
+```
+R(total) = R1 × R2 × R3
+```
+
+Calculation
+```
+R(total) = 0.95 × 0.95 × 0.95
+         = 0.9025 × 0.95
+         = 0.857375
+         ≈ 0.8574  =  85.74%
+```
+
+- The chance that the system fails is `1 - 0.857375 = 0.142625`, about 14.26%.
+
+Final answer: total reliability = `0.857375`, about 85.74%
+
+Points to note
+- A series system is less reliable than each single part. Here each part is 95%, but the system is only 85.74%.
+- To increase the reliability, add a spare part in parallel. For example, two power supplies in parallel give `1 - (1 - 0.95)² = 0.9975`.
+- Do not add or average the values. For a series system we always multiply.
+
+## 12. A data center supporting 24/7 online banking services experiences occasional hardware failures and service interruptions. Explain how preventive maintenance and corrective maintenance differ, and discuss how each contributes to maintaining service availability. *[Combined Bank Assistant Database Administrator 08.05.2026]*
+
+Answer: Preventive maintenance is planned work done before a failure, so that failures happen less often. Corrective maintenance is work done after a failure, so that the service comes back quickly. A 24/7 bank needs both: the first one reduces the number of failures, and the second one reduces the time of each failure.
+
+How they differ
+
+| Point | Preventive maintenance | Corrective maintenance |
+|---|---|---|
+| Time | Before the failure | After the failure |
+| Trigger | A schedule or a warning from monitoring | A fault, an alarm or a customer complaint |
+| Goal | Stop the failure from happening | Repair the fault and restore the service |
+| Downtime | Planned and short, for example at night | Unplanned, at any hour |
+| Cost | Regular and known | Not known before; can be very high |
+| Effect on availability | Increases the time between failures (MTBF) | Decreases the repair time (MTTR) |
+| Examples | Testing UPS batteries, cleaning the cooling units, updating firmware, replacing old disks | Replacing a dead power supply, rebuilding a RAID disk, restoring a crashed server |
+
+The link with service availability
+```
+                    MTBF
+Availability = ---------------
+                MTBF + MTTR
+
+MTBF = average working time between two failures
+MTTR = average time to repair
+```
+
+Example with simple numbers
+
+| Situation | MTBF | MTTR | Availability | Downtime in a year |
+|---|---|---|---|---|
+| At first | 1000 h | 4 h | 99.602% | about 34.9 h |
+| With better preventive maintenance | 2000 h | 4 h | 99.800% | about 17.5 h |
+| With faster corrective maintenance also | 2000 h | 1 h | 99.950% | about 4.4 h |
+
+How preventive maintenance helps
+- It finds weak parts early, such as an old battery or a disk with errors, and replaces them before they stop the service.
+- The work is done in a low-traffic hour, or on one device while its spare device carries the load. So customers do not notice it.
+
+How corrective maintenance helps
+- No plan can stop every failure. When a failure happens, a clear repair process brings ATM, card and app services back quickly.
+- Good corrective work needs monitoring alerts, spare parts in stock, an on-call team, tested backups and a written recovery plan.
+- After the repair, the team finds the root cause. The result is added to the preventive plan, so the same fault does not come back.
+
+What the bank should do
+- Use preventive maintenance as the main plan and keep corrective maintenance ready for emergencies.
+- Keep spare (redundant) power supplies, servers and network links, so one failure does not stop the service.
+
+Points to note
+- Remember it in one line: preventive increases MTBF, corrective reduces MTTR.
+- Only corrective maintenance is not enough for a 24/7 service, because each failure is already an outage for the customer.
+
+# Digital Banking & Financial Inclusion (8)
+
+## 1. What is digital banking and how does it differ from traditional banking? How can digital banking promote financial inclusion? *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CMPCT 554 (ET: BIBM)]*
+
+Answer:
+
+   (a) Digital banking
+   - The delivery of banking services through digital channels — internet banking, mobile apps, ATMs, agent points and MFS — instead of requiring a visit to a branch. Every routine transaction is performed by the customer, at any time, from anywhere.
+
+   (b) Digital banking vs traditional banking
+
+   | Point | Traditional banking | Digital banking |
+   |---|---|---|
+   | Access channel | Physical branch, in person | Internet, mobile app, ATM, agent point |
+   | Availability | Banking hours on working days | 24 hours, 7 days |
+   | Transaction time | Minutes to hours, manual processing | Seconds |
+   | Documentation | Paper forms, cheques, passbooks | Paperless, e-KYC |
+   | Cost per transaction | High — branch rent, staff, paper | A small fraction of branch cost |
+   | Geographic reach | Limited by branch network | Anywhere with connectivity |
+   | Account opening | Branch visit with documents | e-KYC, often same day from home |
+   | Customer service | Face to face | Chatbot, call centre, in-app support |
+   | Main risk | Physical theft, forgery, cash handling | Cyber fraud, phishing, account takeover |
+   | Better suited to | Complex advice, large cash handling | Everyday transactions, payments, transfers |
+
+   (c) How digital banking promotes financial inclusion
+   - Removes the distance barrier — a villager far from any branch can transact from a mobile phone or a local agent point (POS device) — the single largest inclusion effect.
+   - Removes the cost barrier — no minimum balance and negligible transaction cost make small accounts viable, which branch banking never was.
+   - Mobile Financial Services (bKash, Nagad, Rocket) bring payments to people with no bank account, needing only a basic phone; e-KYC removes the paperwork barrier for limited-literacy users.
+   - Government-to-Person transfers and remittance reach a wallet directly and cheaply, and wallet transaction history becomes an alternative credit score enabling nano-loans.
+
+   Barriers that remain
+   - Smartphone/internet cost, digital and financial literacy, weak rural coverage, agent trust/fraud, and the gender gap in phone ownership.
+
+## 2. (a) Define Electronic Payment System (EPS) with necessary diagram. Name 5 types of EPS. *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CMPCT 486 (ET: N/A)]*
+
+Answer: An Electronic Payment System (EPS) is a system that allows money to be transferred from a payer to a payee electronically over a network, without exchanging physical cash or cheques.
+
+   Parties involved
+   - Customer (payer), Merchant (payee), Issuing bank (the customer's bank), Acquiring bank (the merchant's bank), and the Payment gateway / switch that connects them.
+
+   Diagram — how an online card payment flows
+   ```
+      +----------+   1. pays online    +------------------+
+      | CUSTOMER |-------------------->|    MERCHANT      |
+      |  (payer) |                     |     WEBSITE      |
+      +----------+                     +------------------+
+           ^                                    |
+           |                                    | 2. payment request
+           | 8. receipt /                       v
+           |    confirmation            +------------------+
+           |                            | PAYMENT GATEWAY  |
+           |                            +------------------+
+           |                              |            ^
+           |                3. forwards   |            | 6. response
+           |                              v            |
+           |                            +------------------+
+           |                            |  ACQUIRING BANK  |   (merchant's bank)
+           |                            +------------------+
+           |                              |            ^
+           |          4. routes via the   |            | 5. authorise
+           |             card network     v            |    or decline
+           |            (VISA/Mastercard)                   
+           |                            +------------------+
+           |                            |  ISSUING BANK    |   (customer's bank)
+           |                            +------------------+
+           |                                    |
+           +------------------------------------+
+                   7. confirmation flows back down the same path
+   ```
+
+   The parties, and what each one does
+
+   | Party | Role |
+   |---|---|
+   | **Customer (payer)** | Starts the payment and enters the card or wallet details |
+   | **Merchant (payee)** | Sells the goods or service and receives the money |
+   | **Payment gateway** | Encrypts the details and routes the request between the banks |
+   | **Acquiring bank** | The merchant's bank — accepts the payment on their behalf |
+   | **Issuing bank** | The customer's bank — checks the balance and approves or declines |
+   | **Card network** | VISA, Mastercard, or in Bangladesh the `NPSB` switch, carrying the message between the two banks |
+   - Steps 1-5 are authorisation, completed in seconds. The actual movement of funds, called settlement, happens later in a batch between the banks.
+
+   Five types of Electronic Payment System
+   - Card-based payment — debit cards, credit cards and prepaid cards, processed through networks such as VISA, Mastercard and the local NPSB.
+   - Internet banking / fund transfer — direct bank-to-bank transfer through BEFTN, RTGS or NPSB.
+   - Mobile Financial Services (MFS) / e-wallet — bKash, Nagad, Rocket, Upay; also PayPal and Google Pay internationally.
+   - QR code payment — the customer scans a merchant QR code and pays from a wallet or bank app. Bangladesh Bank's interoperable "Bangla QR" falls here.
+   - e-Cheque / electronic clearing — cheque images cleared electronically through BACH instead of physical movement.
+
+   Others worth naming
+   - Cryptocurrency payment, Direct Debit and standing instruction, and contactless NFC card payment.
+
+   Advantages and risks
+   - Advantages: speed, convenience, lower handling cost, full transaction record, and reduced cash risk.
+   - Risks: card fraud, phishing, data breach and dependence on connectivity — which is why two-factor authentication and PCI DSS compliance are mandatory.
+
+   Securing an electronic payment
+   ![A digital signature produced by hashing a message and encrypting the hash with the sender's private key, then verified by the recipient using the sender's public key](images/digital-signature-gfg.webp)
+
+   *Every electronic payment system rests on this: the payer's instruction is **signed**, so the bank can prove who sent it, that nothing was altered in transit, and that the sender cannot later deny it. Five common types: card payment, internet banking, mobile financial services, e-wallet and QR-code payment. (Diagram: GeeksforGeeks, "Digital Signature".)*
+
+## 3. Discuss five advantages and five challenges of mobile banking. *[Bangladesh Bank Data Entry Operator 16.10.2026]*
+
+Answer: Mobile banking means doing banking work (checking balance, sending money, paying bills) with a mobile phone through an app, USSD code or SMS. Its main advantages are anytime-anywhere access, low cost, financial inclusion, speed and less cash handling; its main challenges are fraud and cyber attacks, low digital literacy, network problems, data privacy risks and transaction limits or fees.
+
+In Bangladesh, mobile banking includes bank apps (for example Sonali eSheba, NexusPay) and Mobile Financial Services (MFS) such as bKash, Nagad and Rocket.
+
+Five advantages
+- Anytime, anywhere access: customers can bank 24/7 from home, without going to a branch or waiting in a queue.
+- Financial inclusion: people in villages with no bank branch nearby can open an account and send, receive and save money with just a phone.
+- Low cost: the bank saves on branches and staff, and customers save travel time and money. Small transfers become cheap.
+- Speed and convenience: money transfer, bill payment, mobile recharge, merchant payment and government allowances happen in seconds.
+- Less cash, more transparency: digital records reduce the risk of carrying cash, and every transaction leaves a trail, which helps fight corruption and supports a cashless economy.
+
+Five challenges
+- Fraud and cyber attacks: phishing calls and SMS, fake agents, SIM swap fraud and stolen PINs cause money loss. Many users share their PIN or OTP without knowing the risk.
+- Low digital and financial literacy: many rural and elderly users cannot use apps safely, so they depend on agents or others.
+- Network and device problems: weak mobile network, slow internet, power cuts and basic phones without smartphone features stop or fail transactions.
+- Data privacy and security: phones get lost or stolen, apps may be insecure, and personal data can leak if security is weak.
+- Cost, limits and regulation: cash-out charges, daily transaction limits, KYC rules and slow complaint handling discourage some users.
+
+| Advantages | Challenges |
+|---|---|
+| 24/7 access from anywhere | Fraud, phishing, SIM swap |
+| Financial inclusion of unbanked people | Low digital literacy |
+| Lower cost for bank and customer | Weak network and device limits |
+| Fast and convenient services | Data privacy and security risks |
+| Less cash, more transparency | Charges, limits and complaint handling |
+
+Points to note
+- Ways to meet the challenges: two-factor authentication, strong app security, customer awareness campaigns ("never share your PIN/OTP"), better rural network coverage and quick complaint handling.
+- Bangladesh Bank regulates MFS under the Bangladesh MFS Regulations 2018.
+
+## 4. Does VISA Card/Master Card issue by bank and POS Transaction related. Which one is better? Justify your answer. *[Dutch Bangla Bank MTO Card Operation 16.02.2024 (ET: BUET)]*
+
+Answer: Yes. A VISA or Mastercard card is issued by a bank (the issuer), not by Visa or Mastercard themselves. Visa and Mastercard are card networks (card schemes): they carry the POS transaction between the merchant's bank and the card-issuing bank. Neither network is clearly better; both are accepted almost everywhere, so the better choice depends on the card's tier, fees and benefits from the issuing bank.
+
+(The question wording is unclear in the source. It is read here as: Are Visa/Mastercard cards issued by banks, how do they relate to POS transactions, and which one is better?)
+
+Who does what (four-party model)
+
+| Party | Role | Example |
+|---|---|---|
+| Cardholder | Uses the card to pay | A customer |
+| Issuer | Bank that gives the card, holds the account, approves or declines | DBBL, BRAC Bank, City Bank |
+| Merchant | Shop that accepts the card at a POS terminal | A supermarket |
+| Acquirer | Merchant's bank that owns/provides the POS and receives the money | The bank that set up the POS |
+| Card network | Routes messages and settles money between acquirer and issuer; sets rules | Visa, Mastercard |
+
+How a POS transaction flows
+```
+Card tap/insert --> POS terminal --> Acquirer bank --> Visa / Mastercard network --> Issuer bank
+                                                                                      |
+                                                     approve / decline  <-------------+
+Later: issuer pays acquirer through the network (clearing and settlement); acquirer pays merchant.
+```
+- Steps: authorization (check PIN/chip, balance, fraud rules) -> approval code back to POS -> clearing -> settlement.
+- In Bangladesh, local debit cards can also be routed through NPSB, the national payment switch run by Bangladesh Bank.
+
+Visa vs Mastercard
+
+| Point | Visa | Mastercard |
+|---|---|---|
+| Type | Card network, does not issue cards | Card network, does not issue cards |
+| Acceptance | 200+ countries and territories | About 210 countries and territories |
+| Card types | Debit, credit, prepaid | Debit, credit, prepaid |
+| Main tiers | Classic/Traditional, Gold, Platinum, Signature, Infinite | Standard, Gold, Platinum, World, World Elite |
+| Benefits | Set by tier and by the issuing bank | Set by tier and by the issuing bank |
+| Security | EMV chip, contactless, tokenization, Visa Secure (3-D Secure) | EMV chip, contactless, tokenization, Mastercard Identity Check (3-D Secure) |
+
+Which one is better? Justification
+- Acceptance is almost the same: a shop with a POS terminal nearly always takes both.
+- Interest rate, annual fee, credit limit, cashback and reward points are decided by the issuing bank, not by the network.
+- So the better card is the one whose issuing bank gives lower fees, better foreign-currency rates and the benefits you need (for example travel insurance on a higher Visa tier, or a specific bank's Mastercard offer).
+- For heavy foreign travel, check which network has the stronger tier benefits and which is accepted at your destination; otherwise either one is fine.
+
+Points to note
+- American Express is different: it is both the network and the issuer (three-party model).
+- A card's 16-digit number shows its network: Visa numbers start with 4; Mastercard numbers start with 51 to 55 or 2221 to 2720.
+
+## 5. Describe different types of electronic payment system. *[BPSC Technical (Computer technology) 2025 (ET: BPSC)]*
+
+Answer: An electronic payment system (EPS) lets people pay for goods and services through electronic means instead of cash or paper cheques. The main types are credit cards, debit cards, smart cards, e-cash (digital cash), e-wallets and mobile payments (MFS), electronic fund transfer (EFT) including online and internet banking, and electronic cheques.
+
+```
+ Buyer --(card / wallet / bank app)--> Payment gateway --> Acquirer bank
+                                                              |
+                                                     Card network / switch
+                                                              |
+ Seller <-------- confirmation ------------------------- Issuer bank
+```
+
+Types of electronic payment system
+- Credit card: the bank lends money for each purchase, and the customer pays it back later (with interest if late). Used for online shopping and POS. Example: Visa or Mastercard credit card.
+- Debit card: money is taken directly from the customer's bank account at once. Example: an ATM/debit card used at a POS machine.
+- Smart card: a plastic card with an embedded chip that stores money value or data securely. Example: EMV chip cards, metro rail card (Rapid Pass).
+- E-cash (digital cash): electronic money stored on a device or account that works like cash and can be spent in small amounts.
+- E-wallet / mobile wallet: an app that stores money or card details and pays with a PIN, QR code or NFC tap. Example: bKash, Nagad, Rocket (MFS in Bangladesh), Google Pay.
+- Electronic Fund Transfer (EFT): money moves directly from one bank account to another electronically. Example: BEFTN for salaries, RTGS for large instant transfers, NPSB for interbank transfers.
+- Internet / online banking: customers pay bills and transfer money through the bank's website or app.
+- Electronic cheque (e-cheque): a digital version of a paper cheque, signed digitally and processed by the bank.
+- QR code payment: the buyer scans the shop's QR code (e.g. Bangla QR) and pays from a bank or MFS account.
+
+| Type | How money moves | Example |
+|---|---|---|
+| Credit card | Pay now, settle with bank later | Visa credit card |
+| Debit card | Direct from bank account | ATM/debit card at POS |
+| Smart card | Value stored on a chip | Metro Rapid Pass |
+| E-wallet / MFS | Stored value in a mobile account | bKash, Nagad |
+| EFT | Account to account | BEFTN, RTGS, NPSB |
+| E-cheque | Digital cheque | Corporate e-cheque |
+| QR payment | Scan and pay | Bangla QR |
+
+Advantages
+- Fast, available 24/7, less cash handling, and every payment leaves a record.
+
+Points to note
+- Security is provided by encryption (SSL/TLS), PIN and OTP, and standards such as EMV and PCI DSS.
+- An EPS needs a payment gateway to connect the merchant's site with banks and card networks.
+
+## 6. Differentiate between traditional and electronic payment systems. *[BPSC Technical (Computer technology) 2025 (ET: BPSC)]*
+
+Answer: In a traditional payment system, people pay with physical things such as cash, cheques or bank drafts. In an electronic payment system, money moves digitally through cards, mobile banking or internet banking, without any paper or cash.
+
+| Point | Traditional payment | Electronic payment |
+|---|---|---|
+| Form of money | Cash, cheque, pay order, demand draft | Digital data |
+| Examples | Paying cash in a shop, bank cheque | Debit/credit card, bKash, Nagad, internet banking, EFT |
+| Speed | Slow; a cheque may take days to clear | Fast; often instant |
+| Place and time | Buyer and seller usually meet; bank hours matter | From anywhere, 24 hours |
+| Technology | Not needed | Needs internet or mobile network, a device and power |
+| Record keeping | By hand, on paper | Automatic digital record |
+| Cost | Printing, carrying and guarding cash | Service charge or transaction fee |
+| Main risk | Theft, loss, fake notes, bounced cheque | Hacking, phishing, PIN or OTP theft |
+| Security method | Signature, watermark, physical guard | PIN, OTP, password, encryption, biometrics |
+| Privacy | Cash leaves no record of the payer | Every payment can be traced |
+| Best for | Small local payments and people without a device | Online shopping, bills, salary, distant payments |
+
+Example
+- Traditional: you go to the electricity office, stand in a line and pay the bill in cash.
+- Electronic: you pay the same bill from home with a mobile app in one minute and get a digital receipt.
+
+Points to note
+- Electronic payment is the base of e-commerce, because buyer and seller do not meet.
+- It does not fully replace cash. When the network or power fails, cash still works.
+- Not every electronic payment is instant. For example, a batch EFT may reach the other bank later the same day or on the next working day.
+
+## 7. 2 (b) Briefly explain different payment systems used in E-commerce. 6 marks *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+Answer: An e-commerce payment system is the method by which a buyer pays an online seller. The main types are cards, mobile financial services and e-wallets, internet banking or fund transfer, digital currency, buy now pay later, and cash on delivery.
+
+How an online payment works
+```
+Customer --> Online shop --> Payment gateway --> Customer's bank / wallet
+                 ^                                        |
+                 |                                        v
+                 +------ "Payment approved" <------- checks and approves
+                         (money then goes to the shop's bank)
+```
+The payment gateway (for example SSLCommerz) carries the payment data safely between the shop and the bank.
+
+Different payment systems
+
+| Payment system | How it works | Example |
+|---|---|---|
+| Credit card | The bank pays now, the customer pays the bank later | Visa, Mastercard |
+| Debit card | Money is cut from the customer's bank account at once | Visa Debit |
+| Prepaid card | Money is loaded first, then spent | Gift card, travel card |
+| Mobile financial service (MFS) | Pay from a mobile account with a PIN and OTP | bKash, Nagad, Rocket |
+| E-wallet | An app keeps card or bank details and pays with one tap | PayPal, Google Pay, Apple Pay |
+| Internet banking / EFT | Money moves directly from bank to bank | Bank app, fund transfer |
+| Digital currency | Digital coins are sent without a bank | Bitcoin |
+| Buy now, pay later | Get the product now, pay in parts | Klarna, bank EMI |
+| Cash on delivery (COD) | Pay cash when the product arrives | Most online shops in Bangladesh |
+
+Good and bad sides
+- Cards: accepted all over the world, but the card number can be stolen.
+- MFS and e-wallets: fast and easy on a phone, but the user must protect the PIN and OTP.
+- Internet banking: good for large amounts, but slower for small purchases.
+- COD: builds trust and needs no bank account, but the seller faces returns and cash handling.
+- Digital currency: no middleman, but the price changes a lot, and it is not legal tender in Bangladesh.
+
+Security used in these systems
+- SSL/TLS encryption, so data cannot be read on the way.
+- OTP or two-factor authentication, to confirm the real user.
+- Tokenization: a random token is sent in place of the real card number.
+- PCI DSS: the security standard for all who store or process card data.
+
+Points to note
+- COD is a payment method of e-commerce, but it is not an electronic payment.
+- Credit card = pay later, debit card = pay now, prepaid card = pay before.
+
+## 8. 1(b) Explain five different electronic payment systems used in E-commerce. *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
+Answer: An electronic payment system lets a buyer pay an online seller without cash or a paper cheque. Five common systems used in e-commerce are credit card, debit card, smart card, e-wallet (mobile wallet), and electronic fund transfer (EFT).
+
+How an online payment works
+```
+ Buyer --> Shop website --> Payment gateway --> Buyer's bank or wallet
+                                                      |
+ Buyer gets the goods <-- Seller <-- payment confirmed+
+```
+
+(i) Credit card
+- The bank gives the buyer a spending limit. The bank pays the seller first, and the buyer pays the bank later.
+- On a website, the buyer types the card number, expiry date and CVV, and often confirms with an OTP.
+- Example: Visa or Mastercard credit card.
+
+(ii) Debit card
+- The money is cut at once from the buyer's own bank account.
+- He can spend only the money he has, so there is no loan and no interest.
+
+(iii) Smart card
+- A plastic card with a small chip. The chip can keep data or a money balance safely.
+- It can be loaded with money and used again. Example: a prepaid transport card.
+
+(iv) E-wallet or mobile wallet
+- An app that keeps money or card details. The buyer pays with a PIN or by scanning a QR code.
+- Example: bKash, Nagad, Rocket, Google Pay.
+
+(v) Electronic fund transfer (EFT)
+- Money goes directly from one bank account to another through the computers of the banks.
+- The buyer uses internet banking or the bank's app. Example in Bangladesh: BEFTN, NPSB, RTGS.
+
+Comparison
+
+| System | Where the money comes from | When it is paid | Good for |
+|---|---|---|---|
+| Credit card | Loan from the bank | Buyer pays later | Large and foreign purchases |
+| Debit card | Buyer's bank account | At once | Everyday shopping |
+| Smart card | Balance or data on the chip | At once | Transport, small payments |
+| E-wallet | Balance or card in the app | At once | Mobile shopping, small payments |
+| EFT | Buyer's bank account | At once or within the day | Bills and large payments |
+
+Points to note
+- Other systems are e-cash (digital cash) and e-cheque.
+- A payment must be safe: SSL/TLS encryption, PIN, OTP and the PCI DSS card rules are used for this.
+- Cash on delivery is common in Bangladesh, but it is not an electronic payment.
+
 # Server Hardware & Enterprise Systems (5)
 
 ## 1. What should be checked before buying servers? *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 CMPCT 318 (ET: N/A)]*
@@ -6944,7 +8768,7 @@ Answer:
    - Many enterprises now use a tiered mix: NVMe SSD for the hottest database data (hundreds of thousands of IOPS), SAS for general production workloads, and SATA / nearline SAS for archive.
    - For a bank's core banking database, SAS SSD or NVMe is the correct specification; SATA is acceptable only for backup storage.
 
-# Quantum Computing & Emerging Technologies (3)
+# Quantum Computing & Emerging Technologies (4)
 
 ## 1. কোয়ান্টাম কম্পিউটিং কি? এর গুরুত্ব এবং অসুবিধাগুলো কি কি? সংক্ষেপে আলোচনা করুন। *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
 
@@ -7017,108 +8841,53 @@ Answer: Virtual Reality (VR) is a computer-generated simulation of a three-dimen
 
    - Limitations: expensive hardware, motion sickness, limited content, physical space requirement, and eye strain during long sessions.
 
-# Digital Banking & Financial Inclusion (2)
+## 4. What is Augmented Reality (AR)? *[BKKB Assistant Programmer 21.08.2026]*
 
-## 1. What is digital banking and how does it differ from traditional banking? How can digital banking promote financial inclusion? *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CMPCT 554 (ET: BIBM)]*
+Answer: Augmented Reality (AR) is a technology that adds computer-made content (text, pictures, 3D objects, sound) on top of the user's live view of the real world, in real time. The user still sees the real surroundings. AR only adds an extra digital layer to them.
 
-Answer:
+In simple words: AR does not take you to a new world. It brings digital things into your own world. You look through a phone camera or smart glasses, and a virtual object appears as if it is sitting in your real room.
 
-   (a) Digital banking
-   - The delivery of banking services through digital channels — internet banking, mobile apps, ATMs, agent points and MFS — instead of requiring a visit to a branch. Every routine transaction is performed by the customer, at any time, from anywhere.
+How AR works
 
-   (b) Digital banking vs traditional banking
+- Sensing: the `camera`, `GPS`, `accelerometer` and `gyroscope` capture the scene and track where the device is and which way it faces.
+- Recognition: software (`computer vision`, sometimes AI) finds surfaces, objects, faces or markers in the camera image.
+- Rendering: the device draws the digital object in the right place, at the right size and angle.
+- Display and interaction: the mixed view is shown on a phone, tablet, smart glasses or a headset. The user can touch, gesture or speak to interact.
 
-   | Point | Traditional banking | Digital banking |
-   |---|---|---|
-   | Access channel | Physical branch, in person | Internet, mobile app, ATM, agent point |
-   | Availability | Banking hours on working days | 24 hours, 7 days |
-   | Transaction time | Minutes to hours, manual processing | Seconds |
-   | Documentation | Paper forms, cheques, passbooks | Paperless, e-KYC |
-   | Cost per transaction | High — branch rent, staff, paper | A small fraction of branch cost |
-   | Geographic reach | Limited by branch network | Anywhere with connectivity |
-   | Account opening | Branch visit with documents | e-KYC, often same day from home |
-   | Customer service | Face to face | Chatbot, call centre, in-app support |
-   | Main risk | Physical theft, forgery, cash handling | Cyber fraud, phishing, account takeover |
-   | Better suited to | Complex advice, large cash handling | Everyday transactions, payments, transfers |
+```
+ Real world --> [Camera + sensors] --> [Tracking and recognition] --> [Render digital object] --> Screen / glasses
+                                                                                              (real view + digital overlay)
+```
 
-   (c) How digital banking promotes financial inclusion
-   - Removes the distance barrier — a villager far from any branch can transact from a mobile phone or a local agent point (POS device) — the single largest inclusion effect.
-   - Removes the cost barrier — no minimum balance and negligible transaction cost make small accounts viable, which branch banking never was.
-   - Mobile Financial Services (bKash, Nagad, Rocket) bring payments to people with no bank account, needing only a basic phone; e-KYC removes the paperwork barrier for limited-literacy users.
-   - Government-to-Person transfers and remittance reach a wallet directly and cheaply, and wallet transaction history becomes an alternative credit score enabling nano-loans.
+*AR pipeline: the device senses the real scene, understands it, and draws digital content on top of it.*
 
-   Barriers that remain
-   - Smartphone/internet cost, digital and financial literacy, weak rural coverage, agent trust/fraud, and the gender gap in phone ownership.
+Types of AR
 
-## 2. (a) Define Electronic Payment System (EPS) with necessary diagram. Name 5 types of EPS. *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CMPCT 486 (ET: N/A)]*
+- Marker-based AR: it starts when the camera sees a fixed trigger, such as a QR code or a printed picture.
+- Markerless AR: no trigger is needed. It uses sensors, GPS and computer vision to map the surroundings. Example: placing a virtual sofa on your floor.
 
-Answer: An Electronic Payment System (EPS) is a system that allows money to be transferred from a payer to a payee electronically over a network, without exchanging physical cash or cheques.
+| Point | AR (Augmented Reality) | VR (Virtual Reality) |
+|---|---|---|
+| World you see | Real world + digital objects | Fully computer-made world |
+| Real surroundings | Still visible | Completely blocked |
+| Device | Phone, tablet, smart glasses | Closed headset (HMD) |
+| Example | Pokemon GO, IKEA Place | VR games, flight simulator |
 
-   Parties involved
-   - Customer (payer), Merchant (payee), Issuing bank (the customer's bank), Acquiring bank (the merchant's bank), and the Payment gateway / switch that connects them.
+Example
 
-   Diagram — how an online card payment flows
-   ```
-      +----------+   1. pays online    +------------------+
-      | CUSTOMER |-------------------->|    MERCHANT      |
-      |  (payer) |                     |     WEBSITE      |
-      +----------+                     +------------------+
-           ^                                    |
-           |                                    | 2. payment request
-           | 8. receipt /                       v
-           |    confirmation            +------------------+
-           |                            | PAYMENT GATEWAY  |
-           |                            +------------------+
-           |                              |            ^
-           |                3. forwards   |            | 6. response
-           |                              v            |
-           |                            +------------------+
-           |                            |  ACQUIRING BANK  |   (merchant's bank)
-           |                            +------------------+
-           |                              |            ^
-           |          4. routes via the   |            | 5. authorise
-           |             card network     v            |    or decline
-           |            (VISA/Mastercard)                   
-           |                            +------------------+
-           |                            |  ISSUING BANK    |   (customer's bank)
-           |                            +------------------+
-           |                                    |
-           +------------------------------------+
-                   7. confirmation flows back down the same path
-   ```
+- Pokemon GO: game characters appear on real streets through the phone camera.
+- IKEA Place: you see how a piece of furniture looks in your room before you buy it.
+- Face filters in Snapchat and Instagram.
+- Navigation apps that draw arrows on the live street view.
+- Medical training, factory assembly guides and the yellow first-down line in TV football.
 
-   The parties, and what each one does
+Points to note
+- AR = real world + digital layer. VR = a fully digital world.
+- Main hardware: camera, sensors, processor and display.
+- `MR` (Mixed Reality) lets real and digital objects interact. `XR` (Extended Reality) is the umbrella term for AR, VR and MR.
+- A common mistake is to say AR replaces the real world. It does not; it only adds to it.
 
-   | Party | Role |
-   |---|---|
-   | **Customer (payer)** | Starts the payment and enters the card or wallet details |
-   | **Merchant (payee)** | Sells the goods or service and receives the money |
-   | **Payment gateway** | Encrypts the details and routes the request between the banks |
-   | **Acquiring bank** | The merchant's bank — accepts the payment on their behalf |
-   | **Issuing bank** | The customer's bank — checks the balance and approves or declines |
-   | **Card network** | VISA, Mastercard, or in Bangladesh the `NPSB` switch, carrying the message between the two banks |
-   - Steps 1-5 are authorisation, completed in seconds. The actual movement of funds, called settlement, happens later in a batch between the banks.
-
-   Five types of Electronic Payment System
-   - Card-based payment — debit cards, credit cards and prepaid cards, processed through networks such as VISA, Mastercard and the local NPSB.
-   - Internet banking / fund transfer — direct bank-to-bank transfer through BEFTN, RTGS or NPSB.
-   - Mobile Financial Services (MFS) / e-wallet — bKash, Nagad, Rocket, Upay; also PayPal and Google Pay internationally.
-   - QR code payment — the customer scans a merchant QR code and pays from a wallet or bank app. Bangladesh Bank's interoperable "Bangla QR" falls here.
-   - e-Cheque / electronic clearing — cheque images cleared electronically through BACH instead of physical movement.
-
-   Others worth naming
-   - Cryptocurrency payment, Direct Debit and standing instruction, and contactless NFC card payment.
-
-   Advantages and risks
-   - Advantages: speed, convenience, lower handling cost, full transaction record, and reduced cash risk.
-   - Risks: card fraud, phishing, data breach and dependence on connectivity — which is why two-factor authentication and PCI DSS compliance are mandatory.
-
-   Securing an electronic payment
-   ![A digital signature produced by hashing a message and encrypting the hash with the sender's private key, then verified by the recipient using the sender's public key](images/digital-signature-gfg.webp)
-
-   *Every electronic payment system rests on this: the payer's instruction is **signed**, so the bank can prove who sent it, that nothing was altered in transit, and that the sender cannot later deny it. Five common types: card payment, internet banking, mobile financial services, e-wallet and QR-code payment. (Diagram: GeeksforGeeks, "Digital Signature".)*
-
-# User Interfaces (CLI vs GUI) (1)
+# User Interfaces (CLI vs GUI) (2)
 
 ## 1. What is CLI? *[DESCO Sub-Assistant Engineer 20.06.2025 CMPCT 1358 (ET: BUET)]*
 
@@ -7159,3 +8928,30 @@ Answer: CLI (Command Line Interface) is a text-based user interface in which the
    - Reproducibility — a command can be documented, reviewed and repeated exactly; a sequence of mouse clicks cannot.
 
    - In practice a system administrator uses both: a GUI for exploration and reporting, and the CLI for real work and automation.
+
+## 2. (১)(খ)Command Based ও GUI অপারেটিং সিস্টেমের মধ্যে পার্থক্য লিখুন। ৫ *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+Answer: (Answered in English, as required for IT topics.) In a command based operating system the user types text commands with the keyboard. In a GUI (Graphical User Interface) operating system the user works with windows, icons, menus and a mouse or touch.
+
+| Point | Command based OS | GUI based OS |
+|---|---|---|
+| How the user works | Types commands | Clicks icons, menus and buttons |
+| Main input device | Keyboard | Mouse, touch and keyboard |
+| Easy to learn? | Harder: commands must be remembered | Easier: options are seen on the screen |
+| Speed for an expert | Fast, one command can do much work | Slower, may need many clicks |
+| Memory and CPU use | Low | High, because graphics need more resources |
+| Automation | Easy with scripts or batch files | Harder |
+| Mistakes | A spelling error gives an error or a wrong action | Fewer typing mistakes |
+| Display | Only text | Pictures, colours, windows |
+| Users | System administrators, programmers | General users |
+| Example | MS-DOS, UNIX (text mode) | Windows 10/11, macOS |
+
+Example: copying a file
+```
+Command based :  C:\> COPY report.txt D:\backup
+GUI           :  right-click report.txt -> Copy -> open D:\backup -> Paste
+```
+
+Points to note
+- MS-DOS can run one task at a time. This is a limit of MS-DOS, not of every command based system. UNIX is command based and runs many tasks for many users.
+- Many modern systems have both. Windows has Command Prompt and PowerShell, and Linux has a terminal along with a desktop.

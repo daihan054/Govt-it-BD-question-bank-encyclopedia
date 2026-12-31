@@ -1,14 +1,14 @@
 <!-- TOC START -->
-**Table of Contents** — 2 subtopics · 16 questions
+**Table of Contents** — 2 subtopics · 17 questions
 
-- [Automata & Formal Languages (13)](#automata--formal-languages-13)
+- [Automata & Formal Languages (14)](#automata--formal-languages-14)
 - [Compiler Design (3)](#compiler-design-3)
 
 <!-- TOC END -->
 
 ---
 
-## Automata & Formal Languages (13)
+## Automata & Formal Languages (14)
 
 1. **Which one is an example of non-turing machine type of language?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) Python  
@@ -541,6 +541,57 @@
    - DFA is a 5-tuple (Q, Σ, δ, q₀, F).
    - Every NFA can be converted to an equivalent DFA (subset construction).
    - Minimising a DFA gives the smallest DFA for the language.
+
+   </blockquote>
+   </details>
+
+14. **Which one of the following regular expressions represents the language: the set of all binary strings having two consecutive 0s and two consecutive 1s?** *[BPDB Assistant Engineer (CSE) 24.02.2023 (ET: BUET)], [BITAC Assistant Programmer 27.10.2023 (ET: BUTEX)]*  
+   a. (0+1) *0011 (0+1)* +(0+1) *1100 (0+ 1)*  
+   b. (0+1) *(00(0+1)*11+11(0+1)*00) (0+ 1)*  
+   c. (0+1) *00 (0+1)* +(0+1) *11 (0 + 1)*  
+   d. 00 (0+1) *11 + 11 (0+1) *00
+
+   answer: b — (0+1) *(00(0+1)*11+11(0+1)*00) (0+ 1)*  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: b. (0+1)\*(00(0+1)\*11 + 11(0+1)\*00)(0+1)\*.** A string with both `00` and `11` must have one of them first and the other somewhere later. Option b lists exactly these two cases and allows anything before, between and after.
+
+   **Understanding the language**
+
+   The language is: binary strings that contain **both** the substring `00` **and** the substring `11` (anywhere, in any order). Examples:
+
+   - In the language: `0011`, `1100`, `00111`, `001011`, `110100`, `1001100`
+   - Not in the language: `00`, `0101`, `11011` (no `00`), `1001` (no `11`)
+
+   **How to build it**
+
+   - "Contains `w`" is written as `(0+1)* w (0+1)*`.
+   - Containing both `00` and `11` means either `00` comes first or `11` comes first:
+     - `00` first: `(0+1)* 00 (0+1)* 11 (0+1)*`
+     - `11` first: `(0+1)* 11 (0+1)* 00 (0+1)*`
+   - Taking the common `(0+1)*` at the start and end out gives option **b**: `(0+1)*(00(0+1)*11 + 11(0+1)*00)(0+1)*`.
+
+   **Why the other options are wrong**
+
+   | Option | Problem | Counter-example |
+   |---|---|---|
+   | a. `(0+1)*0011(0+1)* + (0+1)*1100(0+1)*` | Forces `00` and `11` to be **side by side** (`0011` or `1100`). | `001011` has both but no `0011`/`1100`, so a rejects it. |
+   | c. `(0+1)*00(0+1)* + (0+1)*11(0+1)*` | The `+` means **OR**: it accepts strings with `00` **or** `11`. | `00` alone is accepted, but it has no `11`. |
+   | d. `00(0+1)*11 + 11(0+1)*00` | Forces the string to **start** with one pair and **end** with the other. | `00110` (has both) is rejected. |
+
+   (These were checked by testing every binary string up to length 10: only option b matches the language exactly.)
+
+   **Note on the printed options:** the spaces inside the expressions (for example `(0+1) *` and `(0+ 1)*`) are only printing spaces; they do not change the meaning.
+
+   **Remember for the exam**
+
+   - `+` (or `|`) in a regular expression = **union (OR)**. Writing two "contains" parts joined by `+` gives OR, not AND.
+   - For "contains both x and y", write both orders: `(0+1)*x(0+1)*y(0+1)* + (0+1)*y(0+1)*x(0+1)*`.
+   - "Contains `w`": `(0+1)*w(0+1)*`; "starts with `w`": `w(0+1)*`; "ends with `w`": `(0+1)*w`.
+   - Regular languages are closed under union, intersection and complement, so "both" can also be seen as the intersection of two "contains" languages.
 
    </blockquote>
    </details>

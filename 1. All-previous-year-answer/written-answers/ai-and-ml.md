@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 12 subtopics · 79 questions
+**Table of Contents** — 12 subtopics · 90 questions
 
 - [Artificial Intelligence & Machine Learning (24)](#artificial-intelligence--machine-learning-24)
   - [Cybersecurity & Information Security (6)](#cybersecurity--information-security-6)
@@ -11,15 +11,15 @@
   - [Database Concepts (1)](#database-concepts-1)
   - [General Knowledge & Trivia (1)](#general-knowledge--trivia-1)
   - [Digital Communication & Modulation (1)](#digital-communication--modulation-1)
-- [Artificial Intelligence & Expert Systems (10)](#artificial-intelligence--expert-systems-10)
-- [Generative AI & Explainable AI (XAI) (9)](#generative-ai--explainable-ai-xai-9)
-- [Deep Learning & Neural Networks (ANN, CNN, RNN) (8)](#deep-learning--neural-networks-ann-cnn-rnn-8)
-- [Machine Learning Paradigms (Supervised vs Unsupervised) (7)](#machine-learning-paradigms-supervised-vs-unsupervised-7)
-- [Model Evaluation & Datasets (6)](#model-evaluation--datasets-6)
+- [Artificial Intelligence & Expert Systems (12)](#artificial-intelligence--expert-systems-12)
+- [Generative AI & Explainable AI (XAI) (11)](#generative-ai--explainable-ai-xai-11)
+- [Deep Learning & Neural Networks (ANN, CNN, RNN) (10)](#deep-learning--neural-networks-ann-cnn-rnn-10)
+- [Machine Learning Paradigms (Supervised vs Unsupervised) (8)](#machine-learning-paradigms-supervised-vs-unsupervised-8)
+- [Model Evaluation & Datasets (7)](#model-evaluation--datasets-7)
+- [Search Algorithms (Informed vs Uninformed Search) (6)](#search-algorithms-informed-vs-uninformed-search-6)
 - [Supervised Learning (Decision Trees) (4)](#supervised-learning-decision-trees-4)
 - [Advanced Machine Learning & Deep Learning (RL, DL, Federated Learning) (3)](#advanced-machine-learning--deep-learning-rl-dl-federated-learning-3)
 - [Overfitting, Underfitting & Model Generalization (3)](#overfitting-underfitting--model-generalization-3)
-- [Search Algorithms (Informed vs Uninformed Search) (3)](#search-algorithms-informed-vs-uninformed-search-3)
 - [Association Rule Learning (Market Basket Analysis) (1)](#association-rule-learning-market-basket-analysis-1)
 - [Clustering & Unsupervised Learning (K-Means, Hierarchical) (1)](#clustering--unsupervised-learning-k-means-hierarchical-1)
 
@@ -767,7 +767,7 @@ Answer: (Answered in English, as required for IT topics.)
     A Concerned Citizen
     Dhaka.
 
-### 3. Focus Witting: কৃত্রিম বুদ্ধিমত্তা (AI) দক্ষতা ও নৈতিকতা (বাংলা) *[Senior Officer (IT) 17.10.2015 BTBX 229]*
+### 3. Focus Witting: কৃত্রিম বুদ্ধিমত্তা (AI) দক্ষতা ও নৈতিকতা (বাংলা) *[Senior Officer (IT) 17.10.2015 BTBX 229], [Combined Bank Senior Officer (IT) 17.10.2025]*
 
    Answer:
    **কৃত্রিম বুদ্ধিমত্তা (AI): দক্ষতা ও নৈতিকতা**
@@ -869,7 +869,7 @@ Answer: (Answered in English, as required for IT topics.)
     - A common exam mistake is putting a condition inside a rectangle. A condition always goes in a `diamond`, because only the diamond has more than one way out.
     - Flowcharts work well for small algorithms. For a large program they become too big to read, which is why `pseudocode` and `UML` diagrams are preferred at that scale.
 
-### 2. A banking application requires a 4-digit PIN fo. login. If a wrong PIN is entered, an error message should be displayed. Design a test case for this scenario and explain with examples. [সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয়নি] *[Senior Officer (IT) 17.10.2015 BTBX 229]*
+### 2. A banking application requires a 4-digit PIN fo. login. If a wrong PIN is entered, an error message should be displayed. Design a test case for this scenario and explain with examples. [সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয়নি] *[Senior Officer (IT) 17.10.2015 BTBX 229], [Combined Bank Senior Officer (IT) 17.10.2025]*
 
    Answer: A `test case` is a documented set of steps, inputs and expected outcomes used to check that software behaves as required. Good test cases catch defects early, when they are still cheap to fix, and they stay useful afterwards as documentation for future testing and maintenance.
 
@@ -1257,7 +1257,7 @@ Answer: (Answered in English, as required for IT topics.)
     - The catch is in the *symbol* error rate, not the bit error rate. QPSK's four points sit closer together, so symbol errors are twice as likely. The **bit** error rate stays equal only because of `Gray coding` — neighbouring constellation points differ by just one bit, so a typical symbol mistake costs only one wrong bit.
     - Going further to 8-PSK or 16-QAM packs more bits into each symbol but needs a higher Eb/N0 for the same BER. This is the permanent trade-off in digital modulation: **bandwidth efficiency versus power efficiency.**
 
-# Artificial Intelligence & Expert Systems (10)
+# Artificial Intelligence & Expert Systems (12)
 
 ## 1. What is Natural Language Processing (NLP)? Discuss its major techniques and applications. *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
@@ -1619,7 +1619,92 @@ Points to note
 - With ∀ use → ("all students are human"); with ∃ use ∧ ("some student likes cricket"). Swapping them is the most common mistake.
 - FOL is used in expert systems, theorem proving, knowledge bases and natural language understanding.
 
-# Generative AI & Explainable AI (XAI) (9)
+## 11. Which disciplines contribute to an intelligent system? Briefly narrate the potentials of artificial intelligence. *[BPSC Technical (Computer technology) 2025 (ET: BPSC)]*
+
+Answer: An intelligent system is built from ideas of many subjects: philosophy, mathematics, economics, neuroscience, psychology, computer engineering, control theory (cybernetics) and linguistics. Its potential is very large: AI can automate routine work, find patterns in huge data, and help people make faster and better decisions in almost every sector.
+
+(a) Disciplines that contribute to an intelligent system
+
+```
+Philosophy ----------\
+Mathematics ----------\
+Economics -------------\
+Neuroscience -----------+----> Artificial Intelligence (intelligent system)
+Psychology ------------/
+Computer engineering -/
+Control theory ------/
+Linguistics --------/
+```
+
+| Discipline | What it gives to AI |
+|---|---|
+| Philosophy | Questions about mind, knowledge and reasoning; logic and the idea of rational action |
+| Mathematics | Formal logic, algorithms and computability, probability and statistics (for example Bayes' rule for reasoning under uncertainty) |
+| Economics | Decision theory and game theory: how to choose the action with the best payoff, even when other agents compete |
+| Neuroscience | How brain neurons process information; the idea behind artificial neural networks |
+| Psychology (cognitive science) | How humans see, learn and think; experiments that guide models of perception and learning |
+| Computer engineering | Fast hardware (CPU, GPU) and software that can run AI programs |
+| Control theory and cybernetics | Machines that sense, act and correct themselves with feedback to reach a goal (robots, autopilot) |
+| Linguistics | Structure and meaning of language; the base of natural language processing (NLP) |
+
+(b) Potentials of artificial intelligence
+- Healthcare: reads X-rays and other medical images, helps early disease detection and suggests treatment.
+- Agriculture: finds crop disease from a phone photo, predicts weather and yield, and guides fertiliser and water use.
+- Banking and finance: detects fraud, scores credit risk, and answers customers through chatbots 24/7.
+- Education: gives each student lessons and practice at their own pace, and checks answers automatically.
+- Government services: citizen-service chatbots, faster file processing, and smart traffic control.
+- Disaster management: forecasts cyclones and floods earlier, so warnings and relief reach people in time.
+- Industry: robots and automation raise output; predictive maintenance finds machine faults before breakdown.
+- Language: machine translation, speech-to-text and voice assistants, including Bangla.
+
+Points to note
+- The key point for the first part is that AI is interdisciplinary: no single subject is enough to build an intelligent system.
+- AI's potential comes with duties: protecting data privacy, avoiding biased decisions, and training people for new jobs.
+
+## 12. AI is usually built using which language? (Prolog, Java, C) *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: Prolog. Of the three choices, Prolog is the one made for Artificial Intelligence (AI). Java and C are general-purpose languages.
+
+What Prolog is
+
+- `Prolog` means "Programming in Logic". It is a `logic programming` language, created in 1972 by Alain Colmerauer and his team in France.
+- It came from AI work: automated theorem proving and natural language processing.
+- A Prolog program is a set of `facts` and `rules`. You do not write step-by-step instructions. You ask a `query`, and Prolog finds the answer by itself.
+- It has built-in `unification` (matching patterns) and `backtracking` (going back to try another path). These make search and reasoning easy to write.
+
+Simple example
+
+```
+parent(rahim, karim).
+parent(karim, salma).
+grandparent(X, Z) :- parent(X, Y), parent(Y, Z).
+
+?- grandparent(rahim, Who).
+Who = salma.
+```
+
+We only gave two facts and one rule. Prolog worked out the grandparent by itself. This kind of reasoning is the base of `expert systems`.
+
+Why not Java or C
+
+- Java and C are general-purpose languages. You can write AI programs in them, but they were not designed for AI.
+- They have no built-in reasoning or search. The programmer must write all of it by hand.
+
+The well-known AI languages
+
+| Language | Year | Style | Use in AI |
+|---|---|---|---|
+| LISP | 1958 (John McCarthy) | Functional, list processing | The first AI language; symbolic AI research |
+| Prolog | 1972 (Alain Colmerauer) | Logic programming | Expert systems, NLP, reasoning |
+| Python | 1991 | General-purpose | Most used today for machine learning (TensorFlow, PyTorch) |
+
+Points to note
+
+- In exams, the classic "AI languages" are LISP and Prolog. Among Prolog, Java and C, the answer is Prolog.
+- Today most machine learning code is written in Python. But Python is not among the given options here.
+- Remember the name: Prolog = PROgramming in LOGic.
+
+# Generative AI & Explainable AI (XAI) (11)
 
 ## 1. What is Agentic AI? Explain its major components and working mechanism. How does Agentic AI differ from a standard chatbot? *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
@@ -1874,7 +1959,88 @@ Answer: `ChatGPT` is a conversational AI chatbot developed by `OpenAI`. It is bu
    Points to note
    - A safe line for an exam: ChatGPT is an excellent **assistant**, not an **authority**. Use it to draft, explain and brainstorm, then check the facts against a reliable source.
 
-# Deep Learning & Neural Networks (ANN, CNN, RNN) (8)
+## 10. ৭. (খ) chat gpt এর প্রতিষ্ঠাতা কে? *[BBA Assistant Maintenance Engineer 12.07.2025 (ET: BUET)], [Bangladesh Bridge Authority Assistant Programmer 12.07.2025 (ET: IBA)]*
+
+Answer: ChatGPT was made by the American AI company `OpenAI`. OpenAI was founded in December 2015 by a group that included `Sam Altman`, `Elon Musk`, `Greg Brockman` and `Ilya Sutskever`. Sam Altman, OpenAI's CEO, is the person most often named as the founder and face of ChatGPT.
+
+(Answered in English, as required for IT topics.)
+
+In simple words: ChatGPT is a product, not a company, so it has no single founder. It was built and released by OpenAI, and OpenAI itself had several co-founders.
+
+```
+   Product         :  ChatGPT (an AI chatbot)
+   Made by         :  OpenAI (San Francisco, USA)
+   Public release  :  30 November 2022 (first ran on GPT-3.5)
+   OpenAI founded  :  11 December 2015
+   Key co-founders :  Sam Altman, Elon Musk, Greg Brockman,
+                      Ilya Sutskever (and others)
+   CEO             :  Sam Altman
+   GPT stands for  :  Generative Pre-trained Transformer
+```
+
+Who did what at the start
+- `Sam Altman` and `Elon Musk` were the founding co-chairs.
+- `Greg Brockman` (earlier CTO of Stripe) became the CTO.
+- `Ilya Sutskever` (earlier a Google researcher) became the research director.
+- Elon Musk left OpenAI's board in 2018. He later started his own AI company, xAI.
+
+Points to note
+- If one name is expected, write Sam Altman (OpenAI's CEO) and add that ChatGPT is a product of OpenAI.
+- Do not write Microsoft. Microsoft is a major investor and partner of OpenAI, not the maker of ChatGPT.
+- ChatGPT reached about one million users within five days of launch.
+
+## 11. 9(c) What is Explainable AI (XAI)? How does it work? Explain with examples. *[47th BCS Computer Science (971) (ET: BPSC)]*
+
+Answer: Explainable AI (XAI) is a set of methods that make the decisions of an AI or machine-learning model understandable to humans. It shows why the model gave a particular output, for example which inputs (features) pushed a loan decision to "reject". This builds trust, helps find bias and errors, and supports legal and audit rules.
+
+Why we need it
+- Many strong models (deep neural networks, large ensembles) are "black boxes". They give an answer but not the reason.
+- In banking, health and law, people must know the reason: a rejected customer has the right to an explanation, a doctor must check a diagnosis, and an auditor must check for bias.
+
+How it works
+
+There are two broad ways.
+
+Interpretable (glass-box) models
+- Use a model that is easy to read by its nature: `decision tree`, `linear/logistic regression`, rule lists.
+- Example: a decision tree path "income < 30,000 AND existing loans > 3 -> reject" is itself the explanation.
+
+Post-hoc explanation of a black-box model
+- The model is trained first. Then a separate method explains its outputs.
+- `LIME` (Local Interpretable Model-agnostic Explanations): it changes the input slightly many times, sees how the prediction changes, and fits a simple model (like a small linear model) around that one input. The simple model shows which features mattered for this prediction.
+- `SHAP` (SHapley Additive exPlanations): based on Shapley values from game theory. It gives each feature a score showing how much it pushed the prediction up or down. The scores add up to the difference from the average prediction. It explains single predictions (local) and the whole model (global).
+- Saliency maps / `Grad-CAM` (for images): colour the pixels that most influenced a CNN's decision.
+- Feature importance and partial dependence plots: show which features matter most overall and how the output changes with one feature.
+- Counterfactual explanation: "If your income were 5,000 higher, the loan would be approved."
+
+```text
+ Input data --> [ Black-box model ] --> Prediction ("Reject loan")
+                         |
+                 [ XAI method: LIME / SHAP ]
+                         |
+                         v
+ Explanation: credit score low (-0.35), 4 existing loans (-0.20),
+              stable job (+0.10)  -> overall: reject
+```
+
+Examples
+- Bank loan: SHAP shows that a low credit score and high existing debt caused the rejection, so the officer can explain it to the customer.
+- Medical imaging: Grad-CAM highlights the part of an X-ray the model used to detect pneumonia, so the doctor can check it.
+- Fraud detection: LIME shows that an unusual location and a large amount at 3 a.m. flagged a card transaction.
+- Spam filter: LIME highlights words such as "free" and "winner" that made an email spam.
+
+Benefits
+- Trust and transparency for users and managers.
+- Finding bias (for example, if gender or area wrongly affects decisions).
+- Debugging: shows when the model uses a wrong signal.
+- Compliance with rules that ask for explanations (for example GDPR and the EU AI Act).
+
+Points to note
+- Local explanation = why this one prediction. Global explanation = how the model behaves overall.
+- LIME and SHAP are `model-agnostic`: they work with any model. Grad-CAM is model-specific (CNNs).
+- An explanation is an approximation. It should be checked, not trusted blindly.
+
+# Deep Learning & Neural Networks (ANN, CNN, RNN) (10)
 
 ## 1. (c) What is activation function in Deep Neural Network? What is the usability of this? *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1353 (ET: N/A)]*
 
@@ -2179,7 +2345,7 @@ Answer: `LSTM` (Long Short-Term Memory) has **three gates**: the `forget gate`, 
    Points to note
    - A `GRU` is a simpler variant with only **two** gates — reset and update. It trains faster and often performs just as well, which is a common follow-up question.
 
-## 7. What is Artificial Neural Network (ANN)? Difference between deep learning technique and Traditional machine learning technique. *[RAKUB Maintenance Engineer (PO) 05.10.2021 CMPCT 856 (ET: N/A)]*
+## 7. What is Artificial Neural Network (ANN)? Difference between deep learning technique and Traditional machine learning technique. *[RAKUB Maintenance Engineer (PO) 05.10.2021 CMPCT 856 (ET: N/A)], [46th BCS Computer Science (971) (ET: BPSC)]*
 
 Answer: An `Artificial Neural Network (ANN)` is a computing model built from interconnected artificial neurons arranged in layers, which learn patterns from training data. ANNs are the basic building blocks of deep learning.
 
@@ -2282,9 +2448,64 @@ Answer: An `Artificial Neural Network` is a model made of interconnected artific
 
    *The **input layer** does no computation — it only passes the features in. Each **hidden** neuron computes a weighted sum of its inputs, adds a bias and applies an activation function. The **output layer** shapes the result: one neuron with sigmoid for binary classification, n neurons with softmax for n classes, one linear neuron for regression. (Diagram: GeeksforGeeks, "Artificial Neural Networks".)*
 
-# Machine Learning Paradigms (Supervised vs Unsupervised) (7)
+## 9. 9(b) How do neural networks distinguish useful features from non-useful features in Computer Vision? *[47th BCS Computer Science (971) (ET: BPSC)]*
 
-## 1. (b) What is the difference between supervised and unsupervised learning? Explain with examples. *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CMPCT 887 (ET: N/A)], [SGFL Assistant General Engineer 2021 CMPCT 936 (ET: BUET)], [DPDC Junior Assistant Manager (JAM) 27.06.2025 CMPCT 1440 (ET: BUET)]*
+Answer: Nobody tells a neural network which features are useful. It learns this by itself during training: features that help reduce the prediction error get stronger weights, and features that do not help get weights close to zero, so they are ignored.
+
+In simple words: a `CNN` (Convolutional Neural Network) looks at an image through many small `filters` (kernels). A filter is a small grid of weights that responds to one pattern, such as a vertical edge. At the start the filter values are random. Training slowly turns them into useful pattern detectors.
+
+![How a convolutional neural network works: an input image passes through convolution and pooling layers that extract features, then through fully connected layers that produce the final classification output](images/cnn-working-gfg.webp)
+
+*Convolution and pooling layers extract features; the fully connected layers use them to choose the class.*
+
+How the network keeps useful features and drops useless ones
+- Learning from errors (`backpropagation`): the network makes a guess, for example "cat". A `loss function` measures how wrong the guess was. Backpropagation finds how much each weight caused the error, and `gradient descent` changes every weight a little. A filter that helps the right answer is strengthened. A filter that reacts only to noise (background, lighting) does not lower the loss, so it stays weak.
+- Feature hierarchy: early layers learn simple features (edges, colour blobs). Middle layers combine them into textures, corners and shapes. Deep layers detect object parts (eyes, wheels) and whole objects. Only the combinations that help the final decision survive.
+- `ReLU` activation: it turns negative responses into zero. A filter that does not match a region sends no signal forward; only real matches pass.
+- `Max pooling`: it keeps only the strongest value in each small window (for example 2×2) and throws the rest away. Weak responses are dropped, and the feature still works if the object moves a little.
+- Weight sharing: one filter slides over the whole image. A useful pattern gets training signal from every position, and an edge detector learned in one corner works everywhere.
+- Regularization: `dropout` randomly switches off neurons during training, so the network cannot depend on one fragile feature. `L1` weight decay pushes the weights of unhelpful inputs to zero.
+- Attention (in newer models such as Vision Transformers): attention scores give more weight to the image regions that matter for the task.
+
+Example: a cat vs dog classifier
+
+| Feature found | Helps tell cat from dog? | What training does to it |
+|---|---|---|
+| Edges and colour blobs (layer 1) | Yes, as building blocks | Kept and reused by deeper layers |
+| Ear shape, face shape (deep layers) | Yes, strongly | Weights grow large |
+| Grass in the background | No, both classes have it | Weights stay small |
+| Random sensor noise | No | Ignored after ReLU and pooling |
+
+Points to note
+- "Useful" depends on the task and the labels. The same edge filter is useful for cats, cars and faces.
+- If the training data has a bias (for example, all dog photos taken on grass), the network may wrongly learn grass as a "dog" feature. More varied data and `data augmentation` reduce this.
+- Tools such as `Grad-CAM` draw a heatmap that shows which image regions the CNN used for its decision.
+
+## 10. Which technology is used for face recognition? *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: Face recognition uses Artificial Intelligence (AI), mainly computer vision with deep learning (Convolutional Neural Networks, CNN). It is a type of biometric technology.
+
+How it works
+- Detect: the camera image is scanned to find a face.
+- Align: the face is turned and resized to a standard position.
+- Extract features: a CNN turns the face into a list of numbers (a "faceprint" or embedding) that describes the eyes, nose, jaw and the distances between them.
+- Match: this faceprint is compared with stored faceprints. If the match score is high enough, the person is identified or verified.
+
+```
+Camera image -> Face detection -> Alignment -> Feature extraction (CNN) -> Compare with database -> Match / No match
+```
+
+Where it is used
+- Phone unlocking (Face ID), e-KYC in banks and mobile wallets, airport e-gates, attendance systems, CCTV security.
+
+Points to note
+- Face recognition is a biometric method, like fingerprint and iris scanning.
+- Some phones use 3D (infrared depth) cameras so that a printed photo cannot fool the system.
+- Face detection (finding a face) is not the same as face recognition (finding whose face it is).
+
+# Machine Learning Paradigms (Supervised vs Unsupervised) (8)
+
+## 1. (b) What is the difference between supervised and unsupervised learning? Explain with examples. *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CMPCT 887 (ET: N/A)], [SGFL Assistant General Engineer 2021 CMPCT 936 (ET: BUET)], [DPDC Junior Assistant Manager (JAM) 27.06.2025 CMPCT 1440 (ET: BUET)], [47th BCS Computer Science (971) (ET: BPSC)]*
 
 Answer: The difference comes down to one question: **does the training data come with the correct answers attached?** In supervised learning it does; in unsupervised learning it does not. Everything else follows from that.
 
@@ -2549,7 +2770,51 @@ Points to note
 - `Classification` predicts a category (spam / not spam); `regression` predicts a number (price, temperature).
 - Do not mix up **KNN** and **K-Means**. KNN (K-Nearest Neighbours) is **supervised**. K-Means is a **clustering** algorithm and is **unsupervised**, because it groups data that has no labels. Some guide books list K-Means as supervised and KNN as unsupervised — that is wrong.
 
-# Model Evaluation & Datasets (6)
+## 8. Compare and contrast the three fundamental paradigms of Machine Learning: Supervised Learning, Unsupervised Learning, and Reinforcement Learning. *[Combined Bank Assistant Programmer 17.01.2026]*
+
+Answer: Supervised, unsupervised and reinforcement learning are the three main ways a machine learns. They differ in what the model learns from: labelled examples, unlabelled data, or rewards for its own actions.
+
+![Types of machine learning: supervised learning splits into classification and regression, unsupervised learning splits into clustering, dimension reduction and association rule learning, and reinforcement learning stands on its own](images/ml-types-gfg.webp)
+
+*The three paradigms and the kinds of problems each one solves.*
+
+Supervised learning
+- The model gets labelled data: every input comes with the correct output (the label).
+- It learns the mapping from input to output, then predicts the output for new inputs.
+- Tasks: `classification` (spam or not spam) and `regression` (house price).
+
+Unsupervised learning
+- The model gets unlabelled data: nobody gives it the correct answers.
+- It finds hidden groups or patterns by itself.
+- Tasks: `clustering` (customer segments), `association rules` (items bought together), `dimensionality reduction` (PCA).
+
+Reinforcement learning
+- There is no fixed dataset. An `agent` takes actions in an `environment`.
+- Each action brings a `reward` or a penalty. The agent learns a `policy` (which action to take in which state) that collects the most total reward.
+- It must balance `exploration` (trying new actions) and `exploitation` (using the best action it already knows).
+
+Contrast (how they differ)
+
+| Point | Supervised | Unsupervised | Reinforcement |
+|---|---|---|---|
+| Data | Labelled | Unlabelled | No fixed dataset; experience from interaction |
+| Feedback | Correct answer for every example | None | Reward or penalty after actions, often delayed |
+| Goal | Predict outputs accurately | Discover hidden structure | Maximise total (cumulative) reward |
+| Typical tasks | Classification, regression | Clustering, association, dimensionality reduction | Sequential decision making |
+| Algorithms | Linear regression, decision tree, SVM | K-Means, hierarchical clustering, PCA, Apriori | Q-learning, SARSA, DQN |
+| Example | Spam filter, loan fraud detection | Customer segmentation, anomaly detection | Game-playing AI, robot learning to walk, self-driving car |
+
+Compare (what they share)
+- All three learn from data or experience instead of following hand-written rules.
+- All three build a model that is later used on new, unseen situations.
+- They are often combined. For example, chatbots such as ChatGPT are trained with supervised fine-tuning first and then with reinforcement learning from human feedback (RLHF).
+
+Points to note
+- Quick exam rule: labels present → supervised; no labels → unsupervised; rewards instead of labels → reinforcement.
+- In supervised learning the feedback is exact and comes for each example. In reinforcement learning it can come late: a chess program learns it played well only when the game is won.
+- A fourth type, `semi-supervised learning`, uses a small labelled set with a large unlabelled set, because labelling data is costly.
+
+# Model Evaluation & Datasets (7)
 
 ## 1. An engineering model is deployed to identify critical network hardware failures. Explain why an administrator must optimize for recall instead of precision if the business penalty for a missed failure is catastrophic. *[RAKUB Assistant Network Engineer 05-06-2026]*
 
@@ -2839,6 +3104,372 @@ Answer: Both the validation set and the test set are held out of training, but t
    ![The bias-variance trade-off curve showing total error at its minimum between an underfitted high-bias model and an overfitted high-variance one](images/bias-variance-gfg.webp)
 
    *The **training set** fits the weights. The **validation set** is used while developing, to choose hyperparameters and decide when to stop — so the model sees it indirectly, again and again. The **test set** is touched **once**, at the very end, to give an honest estimate of performance on unseen data. Tuning on the test set destroys exactly the thing it is there to measure. (Diagram: GeeksforGeeks, "Bias-Variance Trade Off".)*
+
+## 7. Suppose your dataset has missing values and noise. How would you preprocess it? *[Combined Bank Assistant Programmer 22.05.2026]*
+
+Answer: First explore the data to find where values are missing and which values look wrong. Then handle the missing values (drop or impute them with the mean, median, mode or a model-based estimate) and smooth the noise (binning, regression, outlier detection and capping). Finally scale and encode the clean data, fitting every step on the training data only.
+
+What the two problems mean
+- Missing value: a cell has no value (blank, `NaN`, `NULL`). Example: a customer's income is not recorded.
+- Noise: a random error in a value. Example: age = 250, or a sensor reading that jumps for no reason.
+- Both make a model learn wrong patterns, so we clean them before training.
+
+Step 1: Explore the data
+- Count missing values per column (`df.isnull().sum()`).
+- Look at summary statistics, histograms and box plots to spot strange values.
+- Check why data is missing. If it is missing at random, filling it is safe; if not, the missing fact itself may be useful.
+
+Step 2: Handle missing values
+
+| Method | When to use |
+|---|---|
+| Drop the row | Very few rows are missing |
+| Drop the column | Most of the column is empty (for example over 50–60%) |
+| Fill with mean | Numeric data with no big outliers |
+| Fill with median | Numeric data with outliers (skewed) |
+| Fill with mode | Categorical data (city, gender) |
+| Forward/backward fill | Time-series data |
+| KNN or regression imputation | Value can be predicted from other columns |
+| Add an "is_missing" flag | The fact that it is missing carries meaning |
+
+Step 3: Handle noise and outliers
+- Binning: sort the values, split them into bins, and replace each value by the bin mean, median or boundary. This smooths small random errors.
+- Regression smoothing: fit a line or curve and replace noisy points with the fitted value.
+- Outlier detection: use the IQR rule (below `Q1 − 1.5×IQR` or above `Q3 + 1.5×IQR`) or a Z-score above 3, or clustering.
+- Then remove, cap (clip to a limit) or correct the outlier. First check it: a very high salary may be real, but age 250 is an error.
+- Remove duplicate rows and fix inconsistent entries ("Dhaka", "dhaka", "DHK").
+
+Step 4: Transform the clean data
+- Scale numeric columns (min-max normalization or standardization).
+- Encode categorical columns (one-hot or label encoding).
+
+Example (Python)
+```python
+import pandas as pd
+from sklearn.impute import SimpleImputer
+
+df = pd.read_csv("customers.csv")
+print(df.isnull().sum())                     # where are the gaps?
+
+num = ["age", "income"]
+df[num] = SimpleImputer(strategy="median").fit_transform(df[num])
+df["city"] = df["city"].fillna(df["city"].mode()[0])
+
+q1, q3 = df["income"].quantile([0.25, 0.75])
+iqr = q3 - q1
+df["income"] = df["income"].clip(q1 - 1.5*iqr, q3 + 1.5*iqr)   # cap outliers
+df = df.drop_duplicates()
+```
+
+Points to note
+- Split into training and test sets first, then fit the imputer and scaler on the training set only; otherwise test data leaks into training.
+- Mean is pulled by outliers, so for skewed data the median is safer.
+- Do not delete every outlier blindly; some are real and important (for example fraud transactions).
+
+# Search Algorithms (Informed vs Uninformed Search) (6)
+
+## 1. Write down the difference between informed and uninformed search algorithm. *[DPDC Junior Assistant Manager (JAM) 27.06.2025 CMPCT 1440 (ET: BUET)]*
+
+Answer: The difference is simple: an **informed** search has extra information telling it roughly how close it is to the goal; an **uninformed** search has none and must search blindly.
+
+   - `Informed search` (also called **heuristic search**) uses a `heuristic` — extra information that estimates how close the current state is to the goal. This lets it concentrate on the most promising paths.
+   - `Uninformed search` (also called **blind search**) uses no knowledge about the goal at all. It relies only on the problem definition and explores systematically.
+
+   | Parameter | Informed Search | Uninformed Search |
+   |---|---|---|
+   | Search strategy | Concentrates on the most promising paths | Explores nodes systematically, with no guidance |
+   | Efficiency | More efficient — it shrinks the search space | Less efficient — may visit many unnecessary states |
+   | Speed | Usually finds a solution faster | Usually slower, especially in large spaces |
+   | Optimality | Can be optimal if the heuristic is well designed | Some algorithms guarantee optimality under certain conditions |
+   | Computational cost | Usually lower, because the search is guided | Often higher, due to exhaustive exploration |
+   | Memory requirement | Often higher — it stores heuristic data and priority queues | Usually lower |
+   | Evaluation function | Uses an evaluation or heuristic function | Uses none |
+   | Suitable for | Complex problems with large search spaces | Simple or small search problems |
+
+   The algorithms in each group
+   ```
+      UNINFORMED (blind)            INFORMED (heuristic)
+      - Breadth-First Search (BFS)  - A* Search
+      - Depth-First Search  (DFS)   - Greedy Best-First Search
+      - Depth-Limited Search (DLS)
+      - Iterative Deepening (IDDFS)
+      - Uniform Cost Search (UCS)
+   ```
+
+   An everyday comparison
+   ```
+      Looking for a house in a large city:
+
+      Uninformed : walk down every street in order until you find it.
+                   Guaranteed to work, but slow.
+
+      Informed   : you know the house is somewhere north, so you walk
+                   north first. The "it is north" hint is the HEURISTIC.
+                   Far fewer streets walked.
+   ```
+   In `A*` the heuristic is combined with the real cost so far: `f(n) = g(n) + h(n)`, where `g(n)` is the cost already spent to reach node n and `h(n)` is the estimated cost remaining. Greedy best-first uses `h(n)` alone, which makes it faster but not reliable.
+
+   Points to note
+   - A heuristic is only an **estimate**, so a badly chosen one can send the search in the wrong direction and make it slower than a blind search.
+   - Informed search trades **memory for speed**: it has to keep the heuristic values and a priority queue, which uninformed search does not need.
+
+## 2. How $\alpha$-$\beta$ pruning is better than minimax search in game planning? *[ICT Ministry Assistant Programmer 2017 CMPCT 1243 (ET: N/A)]*
+
+Answer: `Minimax` is the standard game-tree search. Two players take turns: the `maximizer` picks the child with the highest value, and the `minimizer` picks the lowest. To find the best move it evaluates **every** node of the tree, which becomes impossibly slow as the depth grows.
+
+   `Alpha-beta pruning` is an optimization of minimax. It returns **exactly the same result** while skipping branches that cannot affect the outcome. This cuts computation time by a huge factor, which lets the program search much deeper in the same time.
+
+   What alpha and beta mean
+   - `Alpha` — the best value the **maximizer** can already guarantee at that level or above.
+   - `Beta` — the best value the **minimizer** can already guarantee at that level or below.
+   - Both start at `−∞` and `+∞` and are passed down the tree, tightening as the search proceeds.
+
+   The pruning condition
+   ```
+      After evaluating each child, check:   if (beta <= alpha) -> PRUNE
+
+      The remaining children of that node are skipped, because the
+      opponent would never allow this node to be reached - a better
+      option already exists elsewhere.
+   ```
+
+   Worked example
+   ```
+      Tree:  root A, children B and C
+             B's children D and E,  C's children F and G
+             leaf values: D = (3, 5),  E = (6, 9),  F = (1, 2)
+
+      1. At D : leaves 3 and 5  ->  D = 5.  B's beta becomes 5.
+      2. At E : first leaf is 6. Since 6 >= 5, beta <= alpha holds,
+                so E STOPS. Its leaf 9 is never examined.
+      3. B = 5, so A's alpha becomes 5.
+      4. At F : leaves 1 and 2  ->  F = 2. At C, beta becomes 2,
+                which is <= alpha (5), so C STOPS and G is never computed.
+      5. The optimal value at A is 5 - exactly what plain minimax
+         would give, but the 9 and the whole G subtree were skipped.
+   ```
+
+   Why it is better than plain minimax
+
+   | Point | Minimax | Alpha-Beta Pruning |
+   |---|---|---|
+   | Nodes examined | Every node in the tree | Only nodes that can change the result |
+   | Result | Optimal | **Exactly the same optimal result** |
+   | Speed | Slow | Much faster |
+   | Search depth possible in the same time | Shallow | Far deeper |
+   | Memory | Same | Same |
+
+   Points to note
+   - Pruning **never changes the answer**. It only avoids work that could not have affected it. This is why it is a pure win — there is no accuracy traded away for the speed.
+   - How much it saves depends on `move ordering`. If the best moves are examined first, far more branches can be cut. This is why real chess engines spend effort ordering moves before searching.
+   - The deeper search it allows is the real benefit: a chess program that can look two or three moves further ahead in the same time plays noticeably better.
+
+## 3. What is A * algorithm? *[Bangladesh Hi-Tech Park Authority (BHTPA) Assistant Programmer 01.10.2019 (ET: BUET)]*
+
+Answer: `A*` (pronounced "A-star") is an **informed (heuristic) search algorithm** that finds the **cheapest path** from a start node to a goal node in a graph. It was published in 1968 by Hart, Nilsson and Raphael. It is used in GPS route finding, game characters' path finding and robot navigation.
+
+A* gives every node a score and always expands the node with the **lowest score first**:
+
+```
+   f(n) = g(n) + h(n)
+
+   g(n) = real cost already spent to reach n from the start
+   h(n) = heuristic: an ESTIMATE of the cost still left from n to the goal
+   f(n) = estimated total cost of the cheapest path that goes through n
+```
+
+How it works
+- Put the start node in the `open list` (a priority queue ordered by f).
+- Take out the node with the smallest f. If it is the goal, stop — the path is found.
+- Otherwise move it to the `closed list` and work out g, h and f for each neighbour. If a neighbour is reached by a cheaper path than before, update its g and f and remember its parent.
+- Repeat until the goal comes out of the open list. Follow the parent links back to get the path.
+
+Worked example (start P, goal T)
+```
+   Edges : P->Q 1, P->R 4, Q->R 2, Q->S 5, Q->T 12, R->S 2, S->T 3
+   h     : P=7, Q=6, R=2, S=1, T=0
+
+   Expand P : Q f=1+6=7,  R f=4+2=6
+   Expand R : S f=(4+2)+1=7
+   Expand Q : R f=(1+2)+2=5   (cheaper path to R found, update)
+              T f=13+0=13
+   Expand R : S f=(1+2+2)+1=6 (cheaper path to S found, update)
+   Expand S : T f=(5+3)+0=8   (cheaper than 13, update)
+   Expand T : goal reached
+
+   Path = P -> Q -> R -> S -> T,  cost = 1+2+2+3 = 8
+```
+
+Properties
+- **Complete:** it always finds a path if one exists (finite graph, non-negative costs).
+- **Optimal:** it finds the cheapest path if the heuristic is `admissible` — it never overestimates the real remaining cost.
+- **Drawback:** it keeps every generated node in memory, so memory use can become very large.
+
+Points to note
+- If h(n) = 0 for every node, A* becomes **Dijkstra's algorithm**. If only h(n) is used (no g), it becomes **Greedy Best-First Search**, which is faster but not always optimal.
+- A good heuristic makes A* fast; a heuristic that overestimates can make it return a path that is not the cheapest.
+
+## 4. 6(b) Derive the time complexity of Iterative Deepening Search(IDS) *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 (ET: N/A)]*
+
+Answer: Iterative Deepening Search (IDS) runs a depth-limited DFS again and again with depth limit 0, 1, 2, ... until it finds the goal at depth `d`. A node at depth `i` is generated `(d − i + 1)` times, so the total work is `N(IDS) = d·b + (d−1)·b² + ... + 2·b^(d−1) + 1·b^d`, which is `O(b^d)`. Its space is only `O(b·d)`.
+
+What IDS is
+- IDS is an uninformed search. It mixes DFS and BFS.
+- Each round is a depth-limited DFS: it goes deep, but never below the current limit.
+- If the goal is not found, the limit grows by 1 and the search starts again from the root.
+- So it uses little memory like DFS, and it finds the shallowest goal like BFS.
+
+Symbols
+- `b` = branching factor (children of each node).
+- `d` = depth of the shallowest goal.
+
+Step 1: how many nodes are at each depth
+- Depth 1 has `b` nodes, depth 2 has `b²` nodes, and depth `i` has `b^i` nodes.
+
+Step 2: how many times each depth is generated
+- With the goal at depth `d`, IDS runs rounds with limit 1, 2, ..., d.
+- A node at depth `i` is generated in every round whose limit is `i` or more. That is `(d − i + 1)` rounds.
+
+| Depth | Nodes at this depth | Times generated | Work |
+|---|---|---|---|
+| 1 | `b` | `d` | `d·b` |
+| 2 | `b²` | `d − 1` | `(d−1)·b²` |
+| ... | ... | ... | ... |
+| d − 1 | `b^(d−1)` | `2` | `2·b^(d−1)` |
+| d | `b^d` | `1` | `b^d` |
+
+Step 3: add the work of all depths
+```
+N(IDS) = d·b + (d-1)·b^2 + ... + 2·b^(d-1) + 1·b^d
+       = sum over i = 1..d of (d - i + 1)·b^i
+```
+
+Step 4: show that this is O(b^d)
+```
+Take b^d out as a common factor:
+
+N(IDS) = b^d · [ 1 + 2·(1/b) + 3·(1/b)^2 + ... + d·(1/b)^(d-1) ]
+
+Put x = 1/b. For b > 1, x < 1, and the bracket is smaller than
+the infinite series 1 + 2x + 3x^2 + ... = 1 / (1 - x)^2
+
+So  N(IDS) <= b^d · ( b / (b - 1) )^2
+
+( b / (b - 1) )^2 is a constant (it does not grow with d).
+Therefore  N(IDS) = O(b^d)
+```
+
+Example (b = 10, d = 5)
+```
+N(IDS) = 5·10 + 4·100 + 3·1,000 + 2·10,000 + 1·100,000
+       = 50 + 400 + 3,000 + 20,000 + 100,000 = 123,450
+
+N(BFS) = 10 + 100 + 1,000 + 10,000 + 100,000 = 111,110
+```
+IDS does only about 11% more work than BFS. The reason is simple: most nodes are on the deepest level, and that level is generated only once. The repeated shallow levels are small.
+
+Space complexity
+- Each round is a DFS, so it keeps only the current path and the siblings of the nodes on it.
+- Space = `O(b·d)` (often written `O(d)` if only the path is counted). BFS needs `O(b^d)` space.
+
+Summary
+
+| Property | IDS |
+|---|---|
+| Time | `O(b^d)` |
+| Space | `O(b·d)` |
+| Complete | Yes, if `b` is finite |
+| Optimal | Yes, when every step has the same cost |
+
+Points to note
+- The repeated work does not change the order of growth. It only adds a constant factor of about `(b/(b−1))²`.
+- If the root is also counted, it is expanded `d + 1` times. This adds a small term and the answer is still `O(b^d)`.
+- Do not write the time as `O(d·b^d)`. The levels are not all repeated `d` times; only the small shallow levels are repeated many times.
+
+## 5. Construct a logical argument explaining why a heuristic (like A search) might be faster than a blind search (like BFS), even if it doesn't guarantee the absolute perfect path in all cases. *[Combined Bank Assistant Programmer 17.01.2026]*
+
+Answer: A heuristic search is usually faster because it uses an estimate of the distance to the goal, so it opens the promising nodes first. A blind search such as BFS has no such hint, so it opens every node level by level until it meets the goal.
+
+(The question prints "A search"; it means the `A*` search.)
+
+Key terms
+- Blind (uninformed) search: knows only the start, the goal test and the moves. Example: BFS.
+- Heuristic `h(n)`: a quick estimate of the cost from node `n` to the goal. Example: straight-line distance on a map.
+- `A*` picks the node with the smallest `f(n) = g(n) + h(n)`, where `g(n)` is the cost already spent.
+
+The argument, step by step
+```
+Premise 1 : Search time depends mainly on how many nodes are opened.
+Premise 2 : BFS opens ALL nodes at depth 0, 1, 2, ... before the goal level.
+            With branching factor b and goal depth d this is about b^d nodes.
+            b = 10, d = 5  ->  1+10+100+1000+10000+100000 = 111,111 nodes
+Premise 3 : A good h(n) gives a bad score to nodes that lead away from the
+            goal, so those branches wait in the queue and are often never opened.
+------------------------------------------------------------------------
+Conclusion: The heuristic search opens fewer nodes, so it is usually faster.
+```
+
+Example: a 21 x 21 grid, moves in 4 directions, with a wall between start and goal
+
+| Search | Nodes opened | Path length found |
+|---|---|---|
+| BFS (blind) | 379 | 27 (shortest) |
+| `A*` with Manhattan distance | 182 | 27 (shortest) |
+| Greedy best-first, uses `h(n)` only | 120 | 33 (not shortest) |
+
+- `A*` opens about half the nodes of BFS here and still finds the best path.
+- Greedy search opens the fewest nodes, but its path is 6 steps longer.
+
+Why the perfect path may be lost
+- `A*` always gives the best path only when `h(n)` is admissible, that is, it never overestimates the real cost.
+- If `h(n)` overestimates, or we give it extra weight (`f = g + w*h`, with `w > 1`), the search runs straight towards the goal. It may skip a cheaper path that first looks worse.
+- This is often a good trade. A map app or a game needs a good path now, not a perfect path too late.
+
+Points to note
+- BFS gives the shortest path only when every step has the same cost.
+- "Faster" is not a guarantee. A poor heuristic (for example `h(n) = 0` everywhere) gives no guidance, and computing `h(n)` also takes time.
+- `A*` keeps all opened nodes in memory, so memory is its main weakness.
+
+## 6. 10(c) Why does a Heuristic function always produce a positive value? Explain. 10 *[46th BCS Computer Science (971) (ET: BPSC)]*
+
+   Consider the following tree and the heuristic value h(n) at each node of the tree as Heuristic Value shown in the table.If A is the start node and I is the destination node, explain how Best first search algorithm can be used to find the destination node. Moreover, show the path to the destination. 4
+
+   ![](images/ai-and-ml-46bcs-best-first-search-graph.webp)
+
+Answer: A heuristic h(n) is an estimate of the remaining cost (distance) from node n to the goal. A cost or distance can never be less than zero, so h(n) is always positive or zero, and it is exactly 0 at the goal. Using greedy best-first search on the given graph from A to I, the nodes expanded are A, C, G, I, and the path found is A -> C -> G -> I.
+
+(a) Why a heuristic value is never negative
+
+- `h(n)` = estimated cost of the cheapest path from n to the goal (for example straight-line distance on a map).
+- Step costs are 0 or more, so any real path cost from n to the goal is 0 or more. A sensible estimate of it must also be 0 or more.
+- At the goal nothing is left to do, so h(goal) = 0. Every other node gets h(n) > 0.
+- An admissible heuristic must never overestimate: 0 <= h(n) <= h*(n), where h*(n) is the true cost. A negative value would make no sense as a distance and could make the search choose wrong nodes.
+- In the given table only I (the goal) has h = 0; all others are positive.
+
+(b) Greedy best-first search from A to I
+
+Rule: keep an OPEN list (sorted by h). Each time, expand the node with the smallest h. Stop when the goal is picked.
+
+Edges read from the figure: A-B, A-C, B-D, B-E, C-F, C-G, E-F, D-H, F-H, G-H, G-I.
+
+| Step | Node expanded | Neighbours added (h) | OPEN list after step (sorted by h) | CLOSED |
+|---|---|---|---|---|
+| 0 | - | A(12) | A(12) | - |
+| 1 | A | B(9), C(4) | C(4), B(9) | A |
+| 2 | C | F(7), G(3) | G(3), F(7), B(9) | A, C |
+| 3 | G | H(3), I(0) | I(0), H(3), F(7), B(9) | A, C, G |
+| 4 | I | goal reached | - | A, C, G, I |
+
+Path to the destination: A -> C -> G -> I
+
+How it works in simple words
+- From A, C looks closer to the goal (h = 4) than B (h = 9), so we go to C.
+- From C, G (h = 3) looks better than F (h = 7).
+- From G, the goal I (h = 0) is a direct neighbour, so we take it and stop.
+
+Points to note
+- Greedy best-first search uses only f(n) = h(n). It is fast but not always optimal or complete, because it ignores the cost already travelled.
+- A* search uses f(n) = g(n) + h(n) and is optimal when h is admissible.
 
 # Supervised Learning (Decision Trees) (4)
 
@@ -3277,149 +3908,6 @@ Answer: Training a model too much causes overfitting, and training it too little
    ![Underfitting, good fit and overfitting shown as three curves through the same scatter of points, the overfitted curve passing exactly through every training point](images/overfitting-gfg.webp)
 
    *Train too long on one dataset and the model stops learning the **pattern** and starts memorising the **noise**. Training accuracy keeps climbing while validation accuracy turns and falls — the classic signature of overfitting. (Diagram: GeeksforGeeks, "Underfitting and Overfitting in Machine Learning".)*
-
-# Search Algorithms (Informed vs Uninformed Search) (3)
-
-## 1. Write down the difference between informed and uninformed search algorithm. *[DPDC Junior Assistant Manager (JAM) 27.06.2025 CMPCT 1440 (ET: BUET)]*
-
-Answer: The difference is simple: an **informed** search has extra information telling it roughly how close it is to the goal; an **uninformed** search has none and must search blindly.
-
-   - `Informed search` (also called **heuristic search**) uses a `heuristic` — extra information that estimates how close the current state is to the goal. This lets it concentrate on the most promising paths.
-   - `Uninformed search` (also called **blind search**) uses no knowledge about the goal at all. It relies only on the problem definition and explores systematically.
-
-   | Parameter | Informed Search | Uninformed Search |
-   |---|---|---|
-   | Search strategy | Concentrates on the most promising paths | Explores nodes systematically, with no guidance |
-   | Efficiency | More efficient — it shrinks the search space | Less efficient — may visit many unnecessary states |
-   | Speed | Usually finds a solution faster | Usually slower, especially in large spaces |
-   | Optimality | Can be optimal if the heuristic is well designed | Some algorithms guarantee optimality under certain conditions |
-   | Computational cost | Usually lower, because the search is guided | Often higher, due to exhaustive exploration |
-   | Memory requirement | Often higher — it stores heuristic data and priority queues | Usually lower |
-   | Evaluation function | Uses an evaluation or heuristic function | Uses none |
-   | Suitable for | Complex problems with large search spaces | Simple or small search problems |
-
-   The algorithms in each group
-   ```
-      UNINFORMED (blind)            INFORMED (heuristic)
-      - Breadth-First Search (BFS)  - A* Search
-      - Depth-First Search  (DFS)   - Greedy Best-First Search
-      - Depth-Limited Search (DLS)
-      - Iterative Deepening (IDDFS)
-      - Uniform Cost Search (UCS)
-   ```
-
-   An everyday comparison
-   ```
-      Looking for a house in a large city:
-
-      Uninformed : walk down every street in order until you find it.
-                   Guaranteed to work, but slow.
-
-      Informed   : you know the house is somewhere north, so you walk
-                   north first. The "it is north" hint is the HEURISTIC.
-                   Far fewer streets walked.
-   ```
-   In `A*` the heuristic is combined with the real cost so far: `f(n) = g(n) + h(n)`, where `g(n)` is the cost already spent to reach node n and `h(n)` is the estimated cost remaining. Greedy best-first uses `h(n)` alone, which makes it faster but not reliable.
-
-   Points to note
-   - A heuristic is only an **estimate**, so a badly chosen one can send the search in the wrong direction and make it slower than a blind search.
-   - Informed search trades **memory for speed**: it has to keep the heuristic values and a priority queue, which uninformed search does not need.
-
-## 2. How $\alpha$-$\beta$ pruning is better than minimax search in game planning? *[ICT Ministry Assistant Programmer 2017 CMPCT 1243 (ET: N/A)]*
-
-Answer: `Minimax` is the standard game-tree search. Two players take turns: the `maximizer` picks the child with the highest value, and the `minimizer` picks the lowest. To find the best move it evaluates **every** node of the tree, which becomes impossibly slow as the depth grows.
-
-   `Alpha-beta pruning` is an optimization of minimax. It returns **exactly the same result** while skipping branches that cannot affect the outcome. This cuts computation time by a huge factor, which lets the program search much deeper in the same time.
-
-   What alpha and beta mean
-   - `Alpha` — the best value the **maximizer** can already guarantee at that level or above.
-   - `Beta` — the best value the **minimizer** can already guarantee at that level or below.
-   - Both start at `−∞` and `+∞` and are passed down the tree, tightening as the search proceeds.
-
-   The pruning condition
-   ```
-      After evaluating each child, check:   if (beta <= alpha) -> PRUNE
-
-      The remaining children of that node are skipped, because the
-      opponent would never allow this node to be reached - a better
-      option already exists elsewhere.
-   ```
-
-   Worked example
-   ```
-      Tree:  root A, children B and C
-             B's children D and E,  C's children F and G
-             leaf values: D = (3, 5),  E = (6, 9),  F = (1, 2)
-
-      1. At D : leaves 3 and 5  ->  D = 5.  B's beta becomes 5.
-      2. At E : first leaf is 6. Since 6 >= 5, beta <= alpha holds,
-                so E STOPS. Its leaf 9 is never examined.
-      3. B = 5, so A's alpha becomes 5.
-      4. At F : leaves 1 and 2  ->  F = 2. At C, beta becomes 2,
-                which is <= alpha (5), so C STOPS and G is never computed.
-      5. The optimal value at A is 5 - exactly what plain minimax
-         would give, but the 9 and the whole G subtree were skipped.
-   ```
-
-   Why it is better than plain minimax
-
-   | Point | Minimax | Alpha-Beta Pruning |
-   |---|---|---|
-   | Nodes examined | Every node in the tree | Only nodes that can change the result |
-   | Result | Optimal | **Exactly the same optimal result** |
-   | Speed | Slow | Much faster |
-   | Search depth possible in the same time | Shallow | Far deeper |
-   | Memory | Same | Same |
-
-   Points to note
-   - Pruning **never changes the answer**. It only avoids work that could not have affected it. This is why it is a pure win — there is no accuracy traded away for the speed.
-   - How much it saves depends on `move ordering`. If the best moves are examined first, far more branches can be cut. This is why real chess engines spend effort ordering moves before searching.
-   - The deeper search it allows is the real benefit: a chess program that can look two or three moves further ahead in the same time plays noticeably better.
-
-## 3. What is A * algorithm? *[Bangladesh Hi-Tech Park Authority (BHTPA) Assistant Programmer 01.10.2019 (ET: BUET)]*
-
-Answer: `A*` (pronounced "A-star") is an **informed (heuristic) search algorithm** that finds the **cheapest path** from a start node to a goal node in a graph. It was published in 1968 by Hart, Nilsson and Raphael. It is used in GPS route finding, game characters' path finding and robot navigation.
-
-A* gives every node a score and always expands the node with the **lowest score first**:
-
-```
-   f(n) = g(n) + h(n)
-
-   g(n) = real cost already spent to reach n from the start
-   h(n) = heuristic: an ESTIMATE of the cost still left from n to the goal
-   f(n) = estimated total cost of the cheapest path that goes through n
-```
-
-How it works
-- Put the start node in the `open list` (a priority queue ordered by f).
-- Take out the node with the smallest f. If it is the goal, stop — the path is found.
-- Otherwise move it to the `closed list` and work out g, h and f for each neighbour. If a neighbour is reached by a cheaper path than before, update its g and f and remember its parent.
-- Repeat until the goal comes out of the open list. Follow the parent links back to get the path.
-
-Worked example (start P, goal T)
-```
-   Edges : P->Q 1, P->R 4, Q->R 2, Q->S 5, Q->T 12, R->S 2, S->T 3
-   h     : P=7, Q=6, R=2, S=1, T=0
-
-   Expand P : Q f=1+6=7,  R f=4+2=6
-   Expand R : S f=(4+2)+1=7
-   Expand Q : R f=(1+2)+2=5   (cheaper path to R found, update)
-              T f=13+0=13
-   Expand R : S f=(1+2+2)+1=6 (cheaper path to S found, update)
-   Expand S : T f=(5+3)+0=8   (cheaper than 13, update)
-   Expand T : goal reached
-
-   Path = P -> Q -> R -> S -> T,  cost = 1+2+2+3 = 8
-```
-
-Properties
-- **Complete:** it always finds a path if one exists (finite graph, non-negative costs).
-- **Optimal:** it finds the cheapest path if the heuristic is `admissible` — it never overestimates the real remaining cost.
-- **Drawback:** it keeps every generated node in memory, so memory use can become very large.
-
-Points to note
-- If h(n) = 0 for every node, A* becomes **Dijkstra's algorithm**. If only h(n) is used (no g), it becomes **Greedy Best-First Search**, which is faster but not always optimal.
-- A good heuristic makes A* fast; a heuristic that overestimates can make it return a path that is not the cheapest.
 
 # Association Rule Learning (Market Basket Analysis) (1)
 

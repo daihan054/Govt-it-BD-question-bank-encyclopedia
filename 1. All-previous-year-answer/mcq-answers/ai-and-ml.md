@@ -1,13 +1,13 @@
 <!-- TOC START -->
-**Table of Contents** — 1 subtopics · 66 questions
+**Table of Contents** — 1 subtopics · 68 questions
 
-- [Machine Learning & AI Concepts (66)](#machine-learning--ai-concepts-66)
+- [Machine Learning & AI Concepts (68)](#machine-learning--ai-concepts-68)
 
 <!-- TOC END -->
 
 ---
 
-## Machine Learning & AI Concepts (66)
+## Machine Learning & AI Concepts (68)
 
 1. **Which metric is the harmonic mean of precision and recall?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) ROC  
@@ -2709,6 +2709,112 @@
    - Alibaba's AI chatbot app is also called **Qwen** (earlier "Tongyi").
    - **DeepSeek-R1** (January 2025) shocked the market by matching top US models at a much lower training cost.
    - Typical trap: Doubao is ByteDance, not Alibaba; Hunyuan is Tencent, not Huawei. Huawei's model family is **Pangu**.
+
+   </blockquote>
+   </details>
+
+67. **What is the primary function of a neural network?** *[Combined Bank Officer (IT) 27.07.2026 (ET: BIBM)]*  
+   A) Store data permanently  
+   B) Encrypt files  
+   C) Learn patterns from data for prediction or classification  
+   D) Compress files
+
+   answer: C — Learn patterns from data for prediction or classification  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: C) Learn patterns from data for prediction or classification.** A neural network is a machine learning model. Its job is to learn patterns from example data and then use them to predict or classify new data.
+
+   **What is a neural network?**
+
+   An **artificial neural network (ANN)** is a machine learning model made of many small units called **neurons**. The neurons are arranged in layers. The idea is loosely copied from the human brain.
+
+   - **Input layer** - takes in the data (pixels of a photo, words of an email, numbers of a loan form).
+   - **Hidden layers** - each neuron multiplies its inputs by **weights**, adds a **bias** and passes the result through an **activation function** (for example ReLU).
+   - **Output layer** - gives the result, such as "spam / not spam" or a predicted price.
+
+   **How does it learn?**
+
+   - The network is shown many examples with the correct answers (training data).
+   - It makes a guess, measures how wrong the guess is (the error or loss) and changes its weights a little to reduce the error. This is done with **backpropagation** and **gradient descent**.
+   - After many rounds, the weights hold the "pattern". Now the network can work on new data it has never seen.
+
+   | Task | What the network does | Example |
+   |---|---|---|
+   | Classification | Puts the input into a class | Spam or not spam; cat or dog |
+   | Prediction (regression) | Gives a number | House price, next month's sales |
+   | Pattern recognition | Finds a known shape in data | Face, handwriting, speech |
+
+   So the main purpose is clearly **learning patterns from data to predict or classify**.
+
+   **Why the other options are wrong**
+
+   - **A) Store data permanently** - this is the job of storage devices (HDD, SSD) and databases. A neural network keeps only its learned weights, not your data.
+   - **B) Encrypt files** - this is done by encryption algorithms such as AES or RSA, which follow fixed mathematical rules. They do not learn anything.
+   - **D) Compress files** - this is done by compression algorithms such as ZIP (DEFLATE) or JPEG. Some research uses neural networks for compression, but that is not their main function.
+
+   **Remember for the exam**
+
+   - Neural network = a subset of **machine learning**; deep neural network (many hidden layers) = **deep learning**.
+   - AI ⊃ Machine Learning ⊃ Deep Learning.
+   - **Perceptron** (Frank Rosenblatt, 1958) is the simplest neural network: one neuron.
+   - Weights are learned with **backpropagation**; **ReLU** is the usual activation in hidden layers; **Softmax** is used in the output layer for multi-class classification.
+   - Main types: Feed-forward / MLP (general data), **CNN** (images), **RNN / LSTM** (sequences, time series), **Transformer** (language, LLMs).
+   - Too complex a network can **overfit**: it memorises the training data and predicts badly on new data.
+
+   </blockquote>
+   </details>
+
+68. **Which ML model employs backpropagation?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 (ET: BPSC)]*  
+   A) MLP  
+   B) CNN  
+   C) RNN  
+   D) All of the above
+
+   answer: D — All of the above  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: D) All of the above.** MLP, CNN and RNN are all neural networks, and all three are trained with backpropagation (an RNN uses its time-unrolled version, Backpropagation Through Time).
+
+   **What is backpropagation?**
+
+   Backpropagation ("backward propagation of errors") is the algorithm that trains a neural network. It works in four steps:
+
+   - **Forward pass:** the input goes through the layers and the network makes a prediction.
+   - **Loss:** the prediction is compared with the correct answer, and the error (loss) is calculated.
+   - **Backward pass:** using the **chain rule** of calculus, the error is sent backwards, layer by layer, to find how much each weight caused the error (the gradient).
+   - **Update:** an optimizer such as **gradient descent** changes each weight a little to reduce the error.
+
+   These steps repeat many times until the network gives good answers. Backpropagation works on any network made of differentiable layers, so every common neural network uses it.
+
+   **How each model uses it**
+
+   | Model | Full name | Typical use | How it is trained |
+   |---|---|---|---|
+   | MLP | Multilayer Perceptron (fully connected feed-forward network) | Tabular data, simple classification | Standard backpropagation, layer by layer |
+   | CNN | Convolutional Neural Network | Images, video | Backpropagation through the convolution and pooling layers; the filter weights are learned |
+   | RNN | Recurrent Neural Network | Sequences: text, speech, time series | **Backpropagation Through Time (BPTT)**: the network is unrolled over the time steps, then normal backpropagation is applied |
+
+   **Why a single option is not enough**
+
+   - **A) MLP:** uses backpropagation, but it is not the only one.
+   - **B) CNN:** also uses backpropagation to learn its filters.
+   - **C) RNN:** also uses it, in the form of BPTT.
+
+   Because all three are correct, the answer is **D) All of the above**.
+
+   **Remember for the exam**
+
+   - Backpropagation was made popular by **Rumelhart, Hinton and Williams (1986)**.
+   - It uses the **chain rule** to compute gradients and **gradient descent** to update weights.
+   - RNN version = **BPTT (Backpropagation Through Time)**.
+   - Common training problems: **vanishing gradient** and **exploding gradient** (strongest in deep networks and long RNNs; **LSTM** and **GRU** were designed to reduce vanishing gradients).
+   - Models that are **not** trained by backpropagation: decision trees, k-NN, k-means, Naive Bayes (they are not neural networks).
 
    </blockquote>
    </details>

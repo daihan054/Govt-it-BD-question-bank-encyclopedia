@@ -1,355 +1,35 @@
 <!-- TOC START -->
-**Table of Contents** — 11 subtopics · 144 questions
+**Table of Contents** — 11 subtopics · 180 questions
 
-- [Microprocessor Architecture & Functions (38)](#microprocessor-architecture--functions-38)
+- [Microprocessor Architecture & Functions (48)](#microprocessor-architecture--functions-48)
+  - [Registers & Flag Register (8)](#registers--flag-register-8)
+  - [CPU, ALU & Control Unit (7)](#cpu-alu--control-unit-7)
   - [Microprocessor vs Microcontroller (6)](#microprocessor-vs-microcontroller-6)
-  - [Registers & Flag Register (6)](#registers--flag-register-6)
-  - [CPU, ALU & Control Unit (5)](#cpu-alu--control-unit-5)
-  - [Microprocessor Definition & Functions (4)](#microprocessor-definition--functions-4)
+  - [8086/8088 Architecture (6)](#80868088-architecture-6)
+  - [Microprocessor Definition & Functions (5)](#microprocessor-definition--functions-5)
   - [Bus Architecture (System/Data/USB) (4)](#bus-architecture-systemdatausb-4)
   - [Bit-Width & Speed Comparisons (4)](#bit-width--speed-comparisons-4)
+  - [I/O & Peripheral Interfacing (DMA, PPI, SPI) (4)](#io--peripheral-interfacing-dma-ppi-spi-4)
   - [GPU (3)](#gpu-3)
-  - [I/O & Peripheral Interfacing (DMA, PPI, SPI) (3)](#io--peripheral-interfacing-dma-ppi-spi-3)
-  - [8086/8088 Architecture (2)](#80868088-architecture-2)
   - [Cache Memory (1)](#cache-memory-1)
-- [Memory Hierarchy & Storage (27)](#memory-hierarchy--storage-27)
-- [RAID Architecture & Storage (16)](#raid-architecture--storage-16)
-- [Cache Memory (15)](#cache-memory-15)
-- [Secondary Storage (HDD vs SSD) (10)](#secondary-storage-hdd-vs-ssd-10)
-- [Instruction Pipelining & Hazards (10)](#instruction-pipelining--hazards-10)
-- [Assembly Language & Addressing Modes (8)](#assembly-language--addressing-modes-8)
+- [Memory Hierarchy & Storage (35)](#memory-hierarchy--storage-35)
+- [RAID Architecture & Storage (20)](#raid-architecture--storage-20)
+- [Cache Memory (18)](#cache-memory-18)
+- [Secondary Storage (HDD vs SSD) (15)](#secondary-storage-hdd-vs-ssd-15)
+- [Instruction Pipelining & Hazards (12)](#instruction-pipelining--hazards-12)
+- [Assembly Language & Addressing Modes (9)](#assembly-language--addressing-modes-9)
 - [CPU Performance & Instruction Cycle (8)](#cpu-performance--instruction-cycle-8)
-- [Multi-Core & Multi-Threading (5)](#multi-core--multi-threading-5)
-- [RISC vs CISC Architecture (4)](#risc-vs-cisc-architecture-4)
+- [Multi-Core & Multi-Threading (7)](#multi-core--multi-threading-7)
+- [RISC vs CISC Architecture (5)](#risc-vs-cisc-architecture-5)
 - [8085 Microprocessor & Edge Computing (3)](#8085-microprocessor--edge-computing-3)
 
 <!-- TOC END -->
 
 ---
 
-# Microprocessor Architecture & Functions (38)
+# Microprocessor Architecture & Functions (48)
 
-## Microprocessor vs Microcontroller (6)
-
-### 1. Differentiate between a microprocessor and a microcontroller. *[BUET Msc 03.10.2026 CMPCT 1465 (ET: BUET)]*
-
-   Answer: Both contain a CPU, but a **microprocessor is only the CPU**, while a **microcontroller is a whole small computer on one chip**.
-
-   ```
-   MICROPROCESSOR                       MICROCONTROLLER
-   +--------------+                     +----------------------------------+
-   |     CPU      |                     |  CPU   RAM   ROM/Flash           |
-   +--------------+                     |  Timers  I/O ports  ADC          |
-      |   |   |                         |  Serial port  Interrupt ctrl     |
-      v   v   v                         +----------------------------------+
-    RAM ROM I/O   <- all EXTERNAL chips      everything on ONE chip
-   ```
-
-| Point | **Microprocessor** | **Microcontroller** |
-|---|---|---|
-| **Definition** | the **CPU on a single chip** | **CPU + RAM + ROM + I/O + timers** on a single chip |
-| Also called | the "brain" of a computer | a "computer on a chip", or an embedded controller |
-| **Memory and I/O** | **external** chips are required | **built in** |
-| Purpose | **general purpose** — runs any program | **a specific, fixed task** |
-| **Architecture** | usually **Von Neumann** (one bus, shared code and data memory) | usually **Harvard** (separate code and data buses, so fetch and execute overlap) |
-| **Speed** | high — GHz range | lower — typically MHz |
-| **Cost** | higher, and the external chips add more | **lower** — one chip is the whole system |
-| **Power** | higher | **very low**; usually has sleep modes |
-| Instruction set | large and complex (CISC) | small and simple, often RISC |
-| Bit width | 32 or 64 bit | 8, 16 or 32 bit |
-| Operating system | normally runs one (Windows, Linux) | usually **bare metal** or a small RTOS |
-| Board size | large — needs a motherboard | tiny — often the whole product |
-| **Example** | Intel Core i7, AMD Ryzen — in a **laptop** | 8051, AVR, PIC, ARM Cortex-M, ESP32 — in a **washing machine**, a microwave, a car's engine controller |
-
-   The difference that explains all the others
-   - A microprocessor is built for **maximum performance on unknown future work**, so it is fast, expensive, power-hungry and needs outside memory.
-   - A microcontroller is built for **one known job, cheaply and reliably**, so it trades speed for **integration, low cost and low power**.
-
-   Points to note
-   - The Harvard architecture is not a detail: separate instruction and data buses let a microcontroller **fetch the next instruction while executing the current one**, which is why an 8-bit controller at 16 MHz can still meet real-time deadlines.
-   - A **Raspberry Pi** uses a microprocessor and boots Linux; an **Arduino** uses a microcontroller and runs one program forever. That pair is the clearest everyday illustration.
-   - Modern **SoCs** (System on Chip) blur the line — a phone chip has a powerful CPU *plus* GPU, memory controller and radios on one die.
-
-### 2. What exactly is a microcontroller? What distinguishes a microprocessor from a microcontroller? Mention the differences between RISC and CISC microprocessors. *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 323 (ET: BIBM)]*
-
-Answer: What a microcontroller is
-   - A `microcontroller (MCU)` is a complete small computer on a single chip. It contains a CPU, `RAM`, `ROM/Flash`, `I/O ports`, `timers`, `ADC` and serial interfaces, all in one package.
-   - It is designed for `embedded` control — running one fixed program that reads sensors and drives outputs — in washing machines, microwave ovens, cars, medical devices and IoT nodes.
-   - Examples: Intel 8051, Atmel AVR (ATmega328 in Arduino), Microchip PIC, ARM Cortex-M, ESP32.
-
-   Microprocessor versus microcontroller
-   ```
-      Microprocessor : CPU only. RAM, ROM and I/O must be added externally.
-      Microcontroller: CPU + RAM + ROM + I/O + timers, all on one chip.
-   ```
-
-   | Point | Microprocessor | Microcontroller |
-   |---|---|---|
-   | Contains | CPU only | CPU + memory + I/O + timers |
-   | External components | RAM, ROM, I/O chips all needed | Few or none |
-   | Cost of a system | High | Low |
-   | Board size | Large | Very small |
-   | Power consumption | High (watts) | Very low (milliwatts) |
-   | Clock speed | Very high (GHz) | Low (MHz) |
-   | Memory capacity | Large — gigabytes | Small — kilobytes |
-   | Architecture | Usually von Neumann | Usually Harvard |
-   | Purpose | General purpose | One dedicated task |
-   | Operating system | Runs Windows, Linux | Bare metal or an RTOS |
-   | Real-time response | Not guaranteed | Precise and predictable |
-   | Examples | Intel Core i7, AMD Ryzen | 8051, ATmega328, PIC, ARM Cortex-M |
-
-   - Simple way to state it: a microprocessor is the `brain` and needs a body built around it; a microcontroller is `brain plus body` already on one chip.
-
-   RISC versus CISC
-
-   `RISC` (Reduced Instruction Set Computer) — a small set of simple, fixed-length instructions, each completing in about one clock cycle, in a `load-store` architecture (only LOAD and STORE touch memory); many registers, hardwired control, easy pipelining. Examples: ARM, RISC-V, MIPS, SPARC, PowerPC.
-
-   `CISC` (Complex Instruction Set Computer) — a large set of powerful, variable-length instructions, some taking many clock cycles and able to operate directly on memory; fewer registers, complex microcoded control. Examples: Intel x86, AMD64, Motorola 68000.
-
-   | Point | RISC | CISC |
-   |---|---|---|
-   | Instruction set | Small and simple | Large and complex |
-   | Instruction length | Fixed | Variable |
-   | Cycles per instruction | Mostly 1 | Many |
-   | Memory access | Only LOAD and STORE | Most instructions can |
-   | Registers | Many (32 or more) | Few (8 to 16) |
-   | Control unit | Hardwired | Microprogrammed |
-   | Pipelining | Easy and efficient | Difficult |
-   | Code size | Larger | Smaller |
-   | Compiler work | Higher | Lower |
-   | Power consumption | Low | Higher |
-   | Used in | Mobile, embedded, Apple M-series | Desktop and server x86 |
-
-   - Practical note: the line has blurred. Modern x86 processors decode their CISC instructions internally into RISC-like `micro-operations`, so they are CISC on the outside and RISC on the inside. RISC still wins clearly on power efficiency, which is why every phone uses ARM.
-
-   What is on the chip
-   ![A computer's main components — processor, memory and input-output units — connected by the system bus](images/computer-components-gfg.webp)
-
-   *A **microprocessor** is only the CPU: memory, timers and I/O are separate chips on a board around it, which makes the system powerful and expandable. A **microcontroller** puts CPU, RAM, ROM, timers, I/O ports and ADC on **one** chip — less powerful, but cheap, small and low-power, which is why it runs washing machines and not desktops. (Diagram: GeeksforGeeks, "Basic Computer Components".)*
-
-### 3. (ক) Microprocessor এবং Microcontroller এর মাঝে দুইটি পার্থক্য লিখুন। *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
-
-Answer: (Answered in English, as required for IT topics.) A `microprocessor` contains only the CPU — the ALU, control unit and registers. A `microcontroller` contains the CPU `plus` memory, I/O ports and timers, all on one chip.
-
-   Two main differences
-
-   1. What is on the chip
-   ```
-      Microprocessor : CPU only.
-                       RAM, ROM, I/O ports and timers must all be added
-                       as separate chips on the board.
-
-      Microcontroller: CPU + RAM + ROM/Flash + I/O ports + timers + ADC
-                       + serial interfaces, all inside one package.
-                       Very few external components are needed.
-   ```
-
-   2. Purpose and the resulting design
-   ```
-      Microprocessor : general purpose. It runs an operating system and any
-                       program the user loads, so it needs large memory, a high
-                       clock speed and a lot of power.
-
-      Microcontroller: one dedicated embedded task, running a single fixed
-                       program. It needs little memory, runs at a low clock speed
-                       and consumes very little power, but must respond in
-                       real time and predictably.
-   ```
-
-   Fuller comparison
-
-   | Point | Microprocessor | Microcontroller |
-   |---|---|---|
-   | Contents | CPU only | CPU + RAM + ROM + I/O + timers |
-   | External parts | Many required | Few or none |
-   | System cost | High | Low |
-   | Board size | Large | Very small |
-   | Power | Watts | Milliwatts |
-   | Clock speed | GHz | MHz |
-   | Memory | Gigabytes | Kilobytes |
-   | Architecture | Von Neumann | Harvard |
-   | Real-time response | Not guaranteed | Precise |
-   | Runs an OS | Yes — Windows, Linux | Bare metal or an RTOS |
-   | Examples | Intel Core i7, AMD Ryzen | 8051, ATmega328, PIC, ARM Cortex-M |
-   | Used in | PC, laptop, server | Washing machine, car ECU, IoT device |
-
-   - The simplest way to say it in an exam: a `microprocessor is the brain and needs a body built around it`; a `microcontroller is brain plus body already on one chip`.
-
-### 4. Difference between Microprocessor and Microcontroller. *[SPCBL Assistant Maintenance Engineer 20.11.2021 CMPCT 870 (ET: N/A)]*
-
-Answer: A `microprocessor` contains only the CPU — the ALU, control unit and registers. A `microcontroller` contains the CPU together with memory, I/O ports and timers on the same chip.
-
-    Microprocessor
-    - RAM, ROM, I/O ports and timers must all be added as separate chips on the board.
-    - General purpose: it runs an operating system and any program loaded into it, so it needs large memory and a high clock speed.
-    - Examples: Intel 8085, 8086, Core i7, AMD Ryzen.
-
-    Microcontroller
-    - A complete small computer on one chip — CPU, RAM, Flash, I/O ports, timers, ADC and serial interfaces.
-    - Built for one dedicated embedded task, running a single fixed program.
-    - Examples: Intel 8051, ATmega328, PIC, ARM Cortex-M, ESP32.
-
-    ```
-       Microprocessor system              Microcontroller
-       +-------+  +-----+  +-----+        +----------------------+
-       |  CPU  |--| RAM |--| ROM |        | CPU + RAM + ROM      |
-       +-------+  +-----+  +-----+        | + I/O + Timer + ADC  |
-           |         |        |           +----------------------+
-       +-------+  +-------+                  all on ONE chip
-       |  I/O  |  | Timer |
-       +-------+  +-------+
-    ```
-
-    Difference
-
-    | Point | Microprocessor | Microcontroller |
-    |---|---|---|
-    | Contents | CPU only | CPU + RAM + ROM + I/O + timers |
-    | External components | Many required | Few or none |
-    | System cost | High | Low |
-    | Board size | Large | Very small |
-    | Power consumption | Watts | Milliwatts |
-    | Clock speed | GHz | MHz |
-    | Memory | Gigabytes | Kilobytes |
-    | Architecture | Von Neumann | Harvard |
-    | Instruction set | Usually CISC | Usually RISC |
-    | Buses | Brought out to pins | Internal |
-    | Real-time response | Not guaranteed | Precise and predictable |
-    | Operating system | Windows, Linux | Bare metal or an RTOS |
-    | Purpose | General purpose | One dedicated task |
-    | Used in | PC, laptop, server | Washing machine, car ECU, IoT device |
-
-    - The clearest one-line statement: a `microprocessor is the brain alone and needs a body built around it`; a `microcontroller is brain plus body already on a single chip`.
-
-   Separate chips or one chip
-   ![The components of a computer system — CPU, memory and I/O — joined by buses](images/computer-components-gfg.webp)
-
-   *Microprocessor = **CPU alone** (a computer on a board); microcontroller = **a whole computer on a chip**. (Diagram: GeeksforGeeks, "Basic Computer Components".)*
-
-### 5. Microcontroller এবং Microprocessor এর মধ্যে Hardware Related পার্থক্য গুলো লিখুন। *[NWPGCL Assistant Manager(ICT) 2020 CMPCT 1041 (ET: DPI)]*
-
-Answer: (Answered in English, as required for IT topics.) The hardware differences all follow from one fact: a `microprocessor` is only a CPU, while a `microcontroller` has the CPU plus memory, I/O and timers on the same chip.
-
-    1. What is inside the chip
-    ```
-       Microprocessor : ALU + control unit + registers only
-
-       Microcontroller: ALU + control unit + registers
-                        + RAM
-                        + ROM / Flash program memory
-                        + I/O ports
-                        + timers and counters
-                        + ADC / DAC
-                        + serial interfaces (UART, SPI, I2C)
-                        + interrupt controller and watchdog timer
-    ```
-
-    2. External components needed
-    - A microprocessor system needs separate RAM chips, ROM chips, an I/O interface such as the 8255, a timer such as the 8253 and an address decoder. The board is large and has many chips.
-    - A microcontroller usually needs nothing more than a crystal, a few capacitors and a power supply.
-
-    3. Bus structure
-    - A microprocessor brings its `address, data and control buses out to the pins`, because it must reach external memory. Many pins are therefore taken up by buses.
-    - A microcontroller keeps its buses `inside the chip`, so almost all its pins are available as general-purpose I/O.
-
-    4. Memory architecture
-    ```
-       Microprocessor : von Neumann - one memory holds both code and data
-       Microcontroller: Harvard - separate program and data memory, with
-                        separate buses, so an instruction and its data can be
-                        fetched in the same cycle
-    ```
-
-    5. Memory size
-    ```
-       Microprocessor : gigabytes of external RAM
-       Microcontroller: kilobytes of on-chip RAM (a few hundred bytes to 512 KB)
-    ```
-
-    6. Clock speed and power
-    ```
-       Microprocessor : GHz , watts , needs a heat sink and a fan
-       Microcontroller: MHz , milliwatts , no cooling at all, and sleep modes
-                        down to microamperes
-    ```
-
-    7. Pin count and package
-    - A microprocessor has hundreds or thousands of pins in a large LGA or BGA package that must sit in a socket.
-    - A microcontroller may have 8 to 100 pins in a small DIP or QFP package soldered straight to the board.
-
-    8. Cost and board size
-    ```
-       Microprocessor system : expensive, large multi-chip board
-       Microcontroller       : a few dollars or less, a board the size of a stamp
-    ```
-
-    Summary
-
-    | Hardware point | Microprocessor | Microcontroller |
-    |---|---|---|
-    | On-chip memory | None | RAM + Flash/ROM |
-    | On-chip I/O ports | None | Yes, several |
-    | On-chip timers, ADC | None | Yes |
-    | Buses | Brought out to pins | Internal |
-    | Architecture | Von Neumann | Harvard |
-    | External chips needed | Many | Few or none |
-    | Pins usable as I/O | Very few | Almost all |
-    | Clock | GHz | MHz |
-    | Power | Watts | Milliwatts |
-    | Cooling | Heat sink and fan | None |
-    | Board size | Large | Very small |
-    | Cost of the system | High | Low |
-    | Examples | Intel Core i7, 8086 | 8051, ATmega328, PIC, ARM Cortex-M |
-
-    - One line for the exam: the microprocessor is `a CPU that needs a system built around it`, and the microcontroller is `a whole system already on one chip`.
-
-### 6. Difference between microprocessor and micro-controller. *[Multiple Ministry Assistant Programmer 2017 CMPCT 1233 (ET: N/A)]*
-
-Answer: A `microprocessor` contains only the CPU — the ALU, control unit and registers. A `microcontroller` contains the CPU together with memory, I/O ports and timers on the same chip.
-
-    Microprocessor
-    - RAM, ROM, I/O ports and timers must all be added as separate chips on the board.
-    - General purpose: it runs an operating system and any program loaded into it, so it needs large memory and a high clock speed.
-    - Examples: Intel 8085, 8086, Core i7, AMD Ryzen.
-
-    Microcontroller
-    - A complete small computer on one chip — CPU, RAM, Flash, I/O ports, timers, ADC and serial interfaces.
-    - Built for one dedicated embedded task, running a single fixed program.
-    - Examples: Intel 8051, ATmega328, PIC, ARM Cortex-M, ESP32.
-
-    ```
-       Microprocessor system              Microcontroller
-       +-------+  +-----+  +-----+        +----------------------+
-       |  CPU  |--| RAM |--| ROM |        | CPU + RAM + ROM      |
-       +-------+  +-----+  +-----+        | + I/O + Timer + ADC  |
-           |         |        |           +----------------------+
-       +-------+  +-------+                  all on ONE chip
-       |  I/O  |  | Timer |
-       +-------+  +-------+
-    ```
-
-    Difference
-
-    | Point | Microprocessor | Microcontroller |
-    |---|---|---|
-    | Contents | CPU only | CPU + RAM + ROM + I/O + timers |
-    | External components | Many required | Few or none |
-    | System cost | High | Low |
-    | Board size | Large | Very small |
-    | Power consumption | Watts | Milliwatts |
-    | Clock speed | GHz | MHz |
-    | Memory | Gigabytes | Kilobytes |
-    | Architecture | Von Neumann | Harvard |
-    | Instruction set | Usually CISC | Usually RISC |
-    | Buses | Brought out to pins | Internal |
-    | Real-time response | Not guaranteed | Precise and predictable |
-    | Operating system | Windows, Linux | Bare metal or an RTOS |
-    | Purpose | General purpose | One dedicated task |
-    | Used in | PC, laptop, server | Washing machine, car ECU, IoT device |
-
-    - The clearest one-line statement: a `microprocessor is the brain alone and needs a body built around it`; a `microcontroller is brain plus body already on a single chip`.
-
-## Registers & Flag Register (6)
+## Registers & Flag Register (8)
 
 ### 1. Flag Register কী? Intel 8086 Microprocessor-এর Control Flag গুলোর কাজ লিখুন। *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 CMPCT 697 (ET: DPI)]*
 
@@ -675,7 +355,123 @@ Answer: The question describes `two separate operations`, so the flags must be r
     - The carry flag is the one exception that can still be 1 with a zero result: `FFH + 01H = 00H` sets `Z = 1` and `CY = 1` together.
     - These flags are what conditional jumps test — `JZ` (jump if zero), `JNZ`, `JPE` (jump if parity even), `JPO`, `JC`, `JNC` — which is how loops and `if` statements are built in machine code.
 
-## CPU, ALU & Control Unit (5)
+### 7. 5(c) What is the flag register in 8086? Discuss how ‘flags’ are affected for signed and unsigned overflow. *[47th BCS Computer Science (971) (ET: BPSC)]*
+
+Answer: The flag register of the 8086 is a 16-bit register whose bits show the state of the last result or control the CPU. Only 9 bits are used: 6 status flags and 3 control flags. When an unsigned result does not fit, the Carry Flag (`CF`) becomes 1. When a signed result does not fit, the Overflow Flag (`OF`) becomes 1.
+
+Format of the flag register
+```
+ Bit : 15 14 13 12 11 10  9  8  7  6  5  4  3  2  1  0
+        -  -  -  - OF DF IF TF SF ZF  - AF  - PF  - CF
+```
+
+| Flag | Type | Becomes 1 when |
+|---|---|---|
+| `CF` Carry | Status | A carry comes out of the MSB, or a borrow is needed |
+| `PF` Parity | Status | The low byte has an even number of 1s |
+| `AF` Auxiliary carry | Status | A carry goes from bit 3 to bit 4 (BCD work) |
+| `ZF` Zero | Status | The result is zero |
+| `SF` Sign | Status | The MSB of the result is 1 (negative) |
+| `OF` Overflow | Status | The signed result is out of range |
+| `TF` Trap | Control | Single-step mode is on |
+| `IF` Interrupt | Control | Maskable interrupts are allowed |
+| `DF` Direction | Control | String operations move backward |
+
+Ranges of an 8-bit number
+- Unsigned: 0 to 255
+- Signed (2's complement): -128 to +127
+
+The CPU does not know whether we mean signed or unsigned numbers. It adds the bits once and sets both flags. The programmer checks the right one.
+
+Unsigned overflow: check `CF`
+- `CF = 1` if there is a carry out of the MSB (addition) or a borrow (subtraction).
+
+Signed overflow: check `OF`
+- `OF = 1` if two numbers of the same sign give a result of the opposite sign.
+- Rule: `OF = (carry into MSB) XOR (carry out of MSB)`.
+
+Examples with 8-bit addition
+
+| Operation | Result | As unsigned | As signed | CF | OF |
+|---|---|---|---|---|---|
+| `50H + 20H` | `70H` | 80 + 32 = 112, correct | 80 + 32 = 112, correct | 0 | 0 |
+| `FFH + 01H` | `00H` | 255 + 1 = 256, overflow | -1 + 1 = 0, correct | 1 | 0 |
+| `7FH + 01H` | `80H` | 127 + 1 = 128, correct | 127 + 1 gives -128, overflow | 0 | 1 |
+| `80H + 80H` | `00H` | 128 + 128 = 256, overflow | -128 + -128 gives 0, overflow | 1 | 1 |
+
+One example in binary
+```
+     0111 1111   (7FH = +127)
+   + 0000 0001   (01H = +1)
+   -----------
+     1000 0000   (80H = -128 as signed)
+
+ Carry into MSB = 1, carry out of MSB = 0
+ OF = 1 XOR 0 = 1  -> signed overflow
+ CF = 0            -> no unsigned overflow
+ SF = 1, ZF = 0
+```
+
+How a program uses these flags
+```
+ ADD AL, BL
+ JC  UNSIGNED_ERROR    ; jump if CF = 1 (unsigned numbers)
+ JO  SIGNED_ERROR      ; jump if OF = 1 (signed numbers)
+```
+
+Points to note
+- `CF` and `OF` are independent. Any of the four combinations can happen.
+- Adding a positive and a negative number can never cause signed overflow.
+- `INC` and `DEC` do not change `CF`, but they do change `OF`.
+
+### 8. 8086 Microprocessor এর দুটি Hardware Interrupt এবং দুটি Flag Register এর নাম লিখুন। *[Jalalabad Gas Transmission and Distribution System Ltd Sub Assistant Engineer (Computer) 17.09.2021 (ET: BUET)]*
+
+Answer: (Answered in English, as required for IT topics.) The two hardware interrupts of the 8086 are NMI (Non-Maskable Interrupt) and INTR (Interrupt Request). Two flags of its flag register are the Carry Flag (CF) and the Zero Flag (ZF).
+
+(i) Two hardware interrupts
+
+A hardware interrupt is a signal that an outside device sends to a pin of the processor to get its attention.
+
+| Point | NMI | INTR |
+|---|---|---|
+| Full name | Non-Maskable Interrupt | Interrupt Request |
+| Can it be disabled? | No | Yes, by clearing the Interrupt Flag (`CLI`) |
+| Priority | Higher | Lower |
+| Trigger | Edge triggered (low to high) | Level triggered (high) |
+| Vector | Fixed: type 2 | Type number is given by the device during `INTA` |
+| Used for | Serious events: power failure, memory parity error | Normal devices: keyboard, printer, timer |
+
+```
+Power failure circuit ----> NMI  |
+                                 | 8086
+8259A (many devices)  ----> INTR |
+                      <---- INTA |
+```
+
+(ii) Two flags
+
+- Carry Flag (CF): becomes 1 when an addition gives a carry out of the highest bit or a subtraction needs a borrow.
+- Zero Flag (ZF): becomes 1 when the result of an operation is zero.
+
+Example
+```
+MOV AL, FFH
+ADD AL, 01H      ; FFH + 01H = 100H, so AL = 00H
+                 ; CF = 1 (carry out), ZF = 1 (result is zero)
+```
+
+All nine flags of the 8086
+
+| Type | Flags |
+|---|---|
+| Status flags (6) | CF (Carry), PF (Parity), AF (Auxiliary Carry), ZF (Zero), SF (Sign), OF (Overflow) |
+| Control flags (3) | TF (Trap), IF (Interrupt), DF (Direction) |
+
+Points to note
+- The 8086 has only one flag register. It is 16 bits wide and uses 9 bits. So "two flag registers" in the question means two flags inside it. Any two of the nine are correct.
+- `INT n` instructions are software interrupts, not hardware interrupts.
+
+## CPU, ALU & Control Unit (7)
 
 ### 1. ALU কী? এর কার্যপদ্ধতি চিত্রসহ বর্ণনা করুন। *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 CMPCT 405 (ET: N/A)]*
 
@@ -1093,7 +889,753 @@ Answer: The `central processing unit (CPU)` executes the instructions of a progr
 
    *Note what the diagram implies: instructions and data share **one** memory and **one** bus, which is why the processor can starve waiting for memory — the von Neumann bottleneck. (Diagram: GeeksforGeeks, "Von Neumann Architecture".)*
 
-## Microprocessor Definition & Functions (4)
+### 6. Write Functions of the CPU in short *[Bangladesh Bank Data Entry/Control Operator 07.02.2020]*
+
+Answer: The CPU (Central Processing Unit) is the brain of the computer. Its main functions are to fetch instructions from memory, decode them, execute them (arithmetic and logic work), store the results, and control and coordinate all other parts of the computer.
+
+Main functions of the CPU
+- Fetch: the CPU reads the next instruction from main memory. The address of that instruction is kept in the `Program Counter (PC)`.
+- Decode: the `Control Unit (CU)` works out what the instruction means (for example "add two numbers") and what data it needs.
+- Execute: the `ALU` (Arithmetic Logic Unit) does the work: arithmetic (+, -, x, /) or logic (AND, OR, NOT, compare).
+- Store: the result is written back to a `register` or to memory.
+- Control: the CU sends control and timing signals to memory, input and output devices, so every part works in the right order.
+- Temporary storage: the CPU keeps the data it is working on in very fast `registers` (Accumulator, Instruction Register, MAR, MDR).
+- Data transfer: it moves data between memory and input/output devices through the system bus.
+- Decision making: by comparing values it can choose which instruction to run next (for example in `if` and loops).
+
+```
+   +-------+     +--------+     +---------+     +-------+
+   | FETCH | --> | DECODE | --> | EXECUTE | --> | STORE |
+   +-------+     +--------+     +---------+     +-------+
+       ^                                            |
+       +------------- next instruction -------------+
+```
+
+This repeating loop is called the `instruction cycle` (fetch-decode-execute cycle). It runs from start-up until the computer is switched off.
+
+Parts that do these jobs
+
+| Part | Function |
+|---|---|
+| ALU | Arithmetic and logical operations |
+| Control Unit | Fetches, decodes and controls the execution of instructions |
+| Registers | Hold data, instructions and addresses for a very short time |
+
+Points to note
+- The CU does not do calculations itself; it only directs. The ALU calculates.
+- CPU speed is measured in GHz (billions of clock cycles per second).
+
+### 7. Briefly describe computer architecture with diagram. *[BPSC Technical (Computer technology) 2025 (ET: BPSC)]*
+
+Answer: Computer architecture is the design of a computer: what parts it has, how they are connected, and how they work together to run instructions. Most computers are based on the Von Neumann (stored-program) architecture, where the program and its data stay in the same memory.
+
+Diagram
+```
+                 +--------------------------------+
+                 |              CPU               |
+                 |  +--------------+  +--------+  |
+                 |  | Control Unit |  |  ALU   |  |
+                 |  +--------------+  +--------+  |
+                 |      Registers (PC, IR, ...)   |
+                 +---------------|----------------+
+                                 |
+   ============ System bus (address, data, control) ============
+        |                        |                       |
+  +-------------+        +---------------+       +---------------+
+  | Input unit  |        | Main memory   |       | Output unit   |
+  | keyboard,   |        | (program and  |       | monitor,      |
+  | mouse       |        |  data)        |       | printer       |
+  +-------------+        +---------------+       +---------------+
+                                 |
+                        +-------------------+
+                        | Secondary storage |
+                        | SSD, HDD          |
+                        +-------------------+
+```
+
+Main parts
+
+| Part | Work |
+|---|---|
+| Input unit | Takes data and commands from the user |
+| Control Unit (CU) | Reads instructions and sends control signals to all other parts |
+| ALU | Does arithmetic (+, -) and logic (AND, OR, compare) |
+| Registers | Very small, very fast storage inside the CPU |
+| Main memory | Keeps the running program and its data |
+| Secondary storage | Keeps files permanently |
+| Output unit | Shows the result |
+| System bus | Carries addresses, data and control signals between the parts |
+
+How it works (instruction cycle)
+```
+Fetch    : the CPU reads the next instruction from memory (address is in PC)
+Decode   : the control unit finds out what the instruction means
+Execute  : the ALU or another unit does the work
+Store    : the result goes to a register or memory; then the next fetch begins
+```
+
+Example: for `C = A + B`, the CPU brings A and B from memory into registers, the ALU adds them, and the sum is stored in C.
+
+Points to note
+- Instructions and data share one path to memory, so the CPU sometimes waits. This is called the Von Neumann bottleneck. Cache memory reduces it.
+- Harvard architecture uses separate memories for instructions and data, so both can be read at the same time.
+- Architecture is what the programmer sees (instruction set, registers). Organization is how the hardware builds it.
+
+## Microprocessor vs Microcontroller (6)
+
+### 1. Differentiate between a microprocessor and a microcontroller. *[BUET Msc 03.10.2026 CMPCT 1465 (ET: BUET)], [46th BCS Computer Science (971) (ET: BPSC)]*
+
+   Answer: Both contain a CPU, but a **microprocessor is only the CPU**, while a **microcontroller is a whole small computer on one chip**.
+
+   ```
+   MICROPROCESSOR                       MICROCONTROLLER
+   +--------------+                     +----------------------------------+
+   |     CPU      |                     |  CPU   RAM   ROM/Flash           |
+   +--------------+                     |  Timers  I/O ports  ADC          |
+      |   |   |                         |  Serial port  Interrupt ctrl     |
+      v   v   v                         +----------------------------------+
+    RAM ROM I/O   <- all EXTERNAL chips      everything on ONE chip
+   ```
+
+| Point | **Microprocessor** | **Microcontroller** |
+|---|---|---|
+| **Definition** | the **CPU on a single chip** | **CPU + RAM + ROM + I/O + timers** on a single chip |
+| Also called | the "brain" of a computer | a "computer on a chip", or an embedded controller |
+| **Memory and I/O** | **external** chips are required | **built in** |
+| Purpose | **general purpose** — runs any program | **a specific, fixed task** |
+| **Architecture** | usually **Von Neumann** (one bus, shared code and data memory) | usually **Harvard** (separate code and data buses, so fetch and execute overlap) |
+| **Speed** | high — GHz range | lower — typically MHz |
+| **Cost** | higher, and the external chips add more | **lower** — one chip is the whole system |
+| **Power** | higher | **very low**; usually has sleep modes |
+| Instruction set | large and complex (CISC) | small and simple, often RISC |
+| Bit width | 32 or 64 bit | 8, 16 or 32 bit |
+| Operating system | normally runs one (Windows, Linux) | usually **bare metal** or a small RTOS |
+| Board size | large — needs a motherboard | tiny — often the whole product |
+| **Example** | Intel Core i7, AMD Ryzen — in a **laptop** | 8051, AVR, PIC, ARM Cortex-M, ESP32 — in a **washing machine**, a microwave, a car's engine controller |
+
+   The difference that explains all the others
+   - A microprocessor is built for **maximum performance on unknown future work**, so it is fast, expensive, power-hungry and needs outside memory.
+   - A microcontroller is built for **one known job, cheaply and reliably**, so it trades speed for **integration, low cost and low power**.
+
+   Points to note
+   - The Harvard architecture is not a detail: separate instruction and data buses let a microcontroller **fetch the next instruction while executing the current one**, which is why an 8-bit controller at 16 MHz can still meet real-time deadlines.
+   - A **Raspberry Pi** uses a microprocessor and boots Linux; an **Arduino** uses a microcontroller and runs one program forever. That pair is the clearest everyday illustration.
+   - Modern **SoCs** (System on Chip) blur the line — a phone chip has a powerful CPU *plus* GPU, memory controller and radios on one die.
+
+### 2. What exactly is a microcontroller? What distinguishes a microprocessor from a microcontroller? Mention the differences between RISC and CISC microprocessors. *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 323 (ET: BIBM)]*
+
+Answer: What a microcontroller is
+   - A `microcontroller (MCU)` is a complete small computer on a single chip. It contains a CPU, `RAM`, `ROM/Flash`, `I/O ports`, `timers`, `ADC` and serial interfaces, all in one package.
+   - It is designed for `embedded` control — running one fixed program that reads sensors and drives outputs — in washing machines, microwave ovens, cars, medical devices and IoT nodes.
+   - Examples: Intel 8051, Atmel AVR (ATmega328 in Arduino), Microchip PIC, ARM Cortex-M, ESP32.
+
+   Microprocessor versus microcontroller
+   ```
+      Microprocessor : CPU only. RAM, ROM and I/O must be added externally.
+      Microcontroller: CPU + RAM + ROM + I/O + timers, all on one chip.
+   ```
+
+   | Point | Microprocessor | Microcontroller |
+   |---|---|---|
+   | Contains | CPU only | CPU + memory + I/O + timers |
+   | External components | RAM, ROM, I/O chips all needed | Few or none |
+   | Cost of a system | High | Low |
+   | Board size | Large | Very small |
+   | Power consumption | High (watts) | Very low (milliwatts) |
+   | Clock speed | Very high (GHz) | Low (MHz) |
+   | Memory capacity | Large — gigabytes | Small — kilobytes |
+   | Architecture | Usually von Neumann | Usually Harvard |
+   | Purpose | General purpose | One dedicated task |
+   | Operating system | Runs Windows, Linux | Bare metal or an RTOS |
+   | Real-time response | Not guaranteed | Precise and predictable |
+   | Examples | Intel Core i7, AMD Ryzen | 8051, ATmega328, PIC, ARM Cortex-M |
+
+   - Simple way to state it: a microprocessor is the `brain` and needs a body built around it; a microcontroller is `brain plus body` already on one chip.
+
+   RISC versus CISC
+
+   `RISC` (Reduced Instruction Set Computer) — a small set of simple, fixed-length instructions, each completing in about one clock cycle, in a `load-store` architecture (only LOAD and STORE touch memory); many registers, hardwired control, easy pipelining. Examples: ARM, RISC-V, MIPS, SPARC, PowerPC.
+
+   `CISC` (Complex Instruction Set Computer) — a large set of powerful, variable-length instructions, some taking many clock cycles and able to operate directly on memory; fewer registers, complex microcoded control. Examples: Intel x86, AMD64, Motorola 68000.
+
+   | Point | RISC | CISC |
+   |---|---|---|
+   | Instruction set | Small and simple | Large and complex |
+   | Instruction length | Fixed | Variable |
+   | Cycles per instruction | Mostly 1 | Many |
+   | Memory access | Only LOAD and STORE | Most instructions can |
+   | Registers | Many (32 or more) | Few (8 to 16) |
+   | Control unit | Hardwired | Microprogrammed |
+   | Pipelining | Easy and efficient | Difficult |
+   | Code size | Larger | Smaller |
+   | Compiler work | Higher | Lower |
+   | Power consumption | Low | Higher |
+   | Used in | Mobile, embedded, Apple M-series | Desktop and server x86 |
+
+   - Practical note: the line has blurred. Modern x86 processors decode their CISC instructions internally into RISC-like `micro-operations`, so they are CISC on the outside and RISC on the inside. RISC still wins clearly on power efficiency, which is why every phone uses ARM.
+
+   What is on the chip
+   ![A computer's main components — processor, memory and input-output units — connected by the system bus](images/computer-components-gfg.webp)
+
+   *A **microprocessor** is only the CPU: memory, timers and I/O are separate chips on a board around it, which makes the system powerful and expandable. A **microcontroller** puts CPU, RAM, ROM, timers, I/O ports and ADC on **one** chip — less powerful, but cheap, small and low-power, which is why it runs washing machines and not desktops. (Diagram: GeeksforGeeks, "Basic Computer Components".)*
+
+### 3. (ক) Microprocessor এবং Microcontroller এর মাঝে দুইটি পার্থক্য লিখুন। *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
+
+Answer: (Answered in English, as required for IT topics.) A `microprocessor` contains only the CPU — the ALU, control unit and registers. A `microcontroller` contains the CPU `plus` memory, I/O ports and timers, all on one chip.
+
+   Two main differences
+
+   1. What is on the chip
+   ```
+      Microprocessor : CPU only.
+                       RAM, ROM, I/O ports and timers must all be added
+                       as separate chips on the board.
+
+      Microcontroller: CPU + RAM + ROM/Flash + I/O ports + timers + ADC
+                       + serial interfaces, all inside one package.
+                       Very few external components are needed.
+   ```
+
+   2. Purpose and the resulting design
+   ```
+      Microprocessor : general purpose. It runs an operating system and any
+                       program the user loads, so it needs large memory, a high
+                       clock speed and a lot of power.
+
+      Microcontroller: one dedicated embedded task, running a single fixed
+                       program. It needs little memory, runs at a low clock speed
+                       and consumes very little power, but must respond in
+                       real time and predictably.
+   ```
+
+   Fuller comparison
+
+   | Point | Microprocessor | Microcontroller |
+   |---|---|---|
+   | Contents | CPU only | CPU + RAM + ROM + I/O + timers |
+   | External parts | Many required | Few or none |
+   | System cost | High | Low |
+   | Board size | Large | Very small |
+   | Power | Watts | Milliwatts |
+   | Clock speed | GHz | MHz |
+   | Memory | Gigabytes | Kilobytes |
+   | Architecture | Von Neumann | Harvard |
+   | Real-time response | Not guaranteed | Precise |
+   | Runs an OS | Yes — Windows, Linux | Bare metal or an RTOS |
+   | Examples | Intel Core i7, AMD Ryzen | 8051, ATmega328, PIC, ARM Cortex-M |
+   | Used in | PC, laptop, server | Washing machine, car ECU, IoT device |
+
+   - The simplest way to say it in an exam: a `microprocessor is the brain and needs a body built around it`; a `microcontroller is brain plus body already on one chip`.
+
+### 4. Difference between Microprocessor and Microcontroller. *[SPCBL Assistant Maintenance Engineer 20.11.2021 CMPCT 870 (ET: N/A)]*
+
+Answer: A `microprocessor` contains only the CPU — the ALU, control unit and registers. A `microcontroller` contains the CPU together with memory, I/O ports and timers on the same chip.
+
+    Microprocessor
+    - RAM, ROM, I/O ports and timers must all be added as separate chips on the board.
+    - General purpose: it runs an operating system and any program loaded into it, so it needs large memory and a high clock speed.
+    - Examples: Intel 8085, 8086, Core i7, AMD Ryzen.
+
+    Microcontroller
+    - A complete small computer on one chip — CPU, RAM, Flash, I/O ports, timers, ADC and serial interfaces.
+    - Built for one dedicated embedded task, running a single fixed program.
+    - Examples: Intel 8051, ATmega328, PIC, ARM Cortex-M, ESP32.
+
+    ```
+       Microprocessor system              Microcontroller
+       +-------+  +-----+  +-----+        +----------------------+
+       |  CPU  |--| RAM |--| ROM |        | CPU + RAM + ROM      |
+       +-------+  +-----+  +-----+        | + I/O + Timer + ADC  |
+           |         |        |           +----------------------+
+       +-------+  +-------+                  all on ONE chip
+       |  I/O  |  | Timer |
+       +-------+  +-------+
+    ```
+
+    Difference
+
+    | Point | Microprocessor | Microcontroller |
+    |---|---|---|
+    | Contents | CPU only | CPU + RAM + ROM + I/O + timers |
+    | External components | Many required | Few or none |
+    | System cost | High | Low |
+    | Board size | Large | Very small |
+    | Power consumption | Watts | Milliwatts |
+    | Clock speed | GHz | MHz |
+    | Memory | Gigabytes | Kilobytes |
+    | Architecture | Von Neumann | Harvard |
+    | Instruction set | Usually CISC | Usually RISC |
+    | Buses | Brought out to pins | Internal |
+    | Real-time response | Not guaranteed | Precise and predictable |
+    | Operating system | Windows, Linux | Bare metal or an RTOS |
+    | Purpose | General purpose | One dedicated task |
+    | Used in | PC, laptop, server | Washing machine, car ECU, IoT device |
+
+    - The clearest one-line statement: a `microprocessor is the brain alone and needs a body built around it`; a `microcontroller is brain plus body already on a single chip`.
+
+   Separate chips or one chip
+   ![The components of a computer system — CPU, memory and I/O — joined by buses](images/computer-components-gfg.webp)
+
+   *Microprocessor = **CPU alone** (a computer on a board); microcontroller = **a whole computer on a chip**. (Diagram: GeeksforGeeks, "Basic Computer Components".)*
+
+### 5. Microcontroller এবং Microprocessor এর মধ্যে Hardware Related পার্থক্য গুলো লিখুন। *[NWPGCL Assistant Manager(ICT) 2020 CMPCT 1041 (ET: DPI)]*
+
+Answer: (Answered in English, as required for IT topics.) The hardware differences all follow from one fact: a `microprocessor` is only a CPU, while a `microcontroller` has the CPU plus memory, I/O and timers on the same chip.
+
+    1. What is inside the chip
+    ```
+       Microprocessor : ALU + control unit + registers only
+
+       Microcontroller: ALU + control unit + registers
+                        + RAM
+                        + ROM / Flash program memory
+                        + I/O ports
+                        + timers and counters
+                        + ADC / DAC
+                        + serial interfaces (UART, SPI, I2C)
+                        + interrupt controller and watchdog timer
+    ```
+
+    2. External components needed
+    - A microprocessor system needs separate RAM chips, ROM chips, an I/O interface such as the 8255, a timer such as the 8253 and an address decoder. The board is large and has many chips.
+    - A microcontroller usually needs nothing more than a crystal, a few capacitors and a power supply.
+
+    3. Bus structure
+    - A microprocessor brings its `address, data and control buses out to the pins`, because it must reach external memory. Many pins are therefore taken up by buses.
+    - A microcontroller keeps its buses `inside the chip`, so almost all its pins are available as general-purpose I/O.
+
+    4. Memory architecture
+    ```
+       Microprocessor : von Neumann - one memory holds both code and data
+       Microcontroller: Harvard - separate program and data memory, with
+                        separate buses, so an instruction and its data can be
+                        fetched in the same cycle
+    ```
+
+    5. Memory size
+    ```
+       Microprocessor : gigabytes of external RAM
+       Microcontroller: kilobytes of on-chip RAM (a few hundred bytes to 512 KB)
+    ```
+
+    6. Clock speed and power
+    ```
+       Microprocessor : GHz , watts , needs a heat sink and a fan
+       Microcontroller: MHz , milliwatts , no cooling at all, and sleep modes
+                        down to microamperes
+    ```
+
+    7. Pin count and package
+    - A microprocessor has hundreds or thousands of pins in a large LGA or BGA package that must sit in a socket.
+    - A microcontroller may have 8 to 100 pins in a small DIP or QFP package soldered straight to the board.
+
+    8. Cost and board size
+    ```
+       Microprocessor system : expensive, large multi-chip board
+       Microcontroller       : a few dollars or less, a board the size of a stamp
+    ```
+
+    Summary
+
+    | Hardware point | Microprocessor | Microcontroller |
+    |---|---|---|
+    | On-chip memory | None | RAM + Flash/ROM |
+    | On-chip I/O ports | None | Yes, several |
+    | On-chip timers, ADC | None | Yes |
+    | Buses | Brought out to pins | Internal |
+    | Architecture | Von Neumann | Harvard |
+    | External chips needed | Many | Few or none |
+    | Pins usable as I/O | Very few | Almost all |
+    | Clock | GHz | MHz |
+    | Power | Watts | Milliwatts |
+    | Cooling | Heat sink and fan | None |
+    | Board size | Large | Very small |
+    | Cost of the system | High | Low |
+    | Examples | Intel Core i7, 8086 | 8051, ATmega328, PIC, ARM Cortex-M |
+
+    - One line for the exam: the microprocessor is `a CPU that needs a system built around it`, and the microcontroller is `a whole system already on one chip`.
+
+### 6. Difference between microprocessor and micro-controller. *[Multiple Ministry Assistant Programmer 2017 CMPCT 1233 (ET: N/A)]*
+
+Answer: A `microprocessor` contains only the CPU — the ALU, control unit and registers. A `microcontroller` contains the CPU together with memory, I/O ports and timers on the same chip.
+
+    Microprocessor
+    - RAM, ROM, I/O ports and timers must all be added as separate chips on the board.
+    - General purpose: it runs an operating system and any program loaded into it, so it needs large memory and a high clock speed.
+    - Examples: Intel 8085, 8086, Core i7, AMD Ryzen.
+
+    Microcontroller
+    - A complete small computer on one chip — CPU, RAM, Flash, I/O ports, timers, ADC and serial interfaces.
+    - Built for one dedicated embedded task, running a single fixed program.
+    - Examples: Intel 8051, ATmega328, PIC, ARM Cortex-M, ESP32.
+
+    ```
+       Microprocessor system              Microcontroller
+       +-------+  +-----+  +-----+        +----------------------+
+       |  CPU  |--| RAM |--| ROM |        | CPU + RAM + ROM      |
+       +-------+  +-----+  +-----+        | + I/O + Timer + ADC  |
+           |         |        |           +----------------------+
+       +-------+  +-------+                  all on ONE chip
+       |  I/O  |  | Timer |
+       +-------+  +-------+
+    ```
+
+    Difference
+
+    | Point | Microprocessor | Microcontroller |
+    |---|---|---|
+    | Contents | CPU only | CPU + RAM + ROM + I/O + timers |
+    | External components | Many required | Few or none |
+    | System cost | High | Low |
+    | Board size | Large | Very small |
+    | Power consumption | Watts | Milliwatts |
+    | Clock speed | GHz | MHz |
+    | Memory | Gigabytes | Kilobytes |
+    | Architecture | Von Neumann | Harvard |
+    | Instruction set | Usually CISC | Usually RISC |
+    | Buses | Brought out to pins | Internal |
+    | Real-time response | Not guaranteed | Precise and predictable |
+    | Operating system | Windows, Linux | Bare metal or an RTOS |
+    | Purpose | General purpose | One dedicated task |
+    | Used in | PC, laptop, server | Washing machine, car ECU, IoT device |
+
+    - The clearest one-line statement: a `microprocessor is the brain alone and needs a body built around it`; a `microcontroller is brain plus body already on a single chip`.
+
+## 8086/8088 Architecture (6)
+
+### 1. 8086 microprocessor সম্বলিত একটি ডায়াগ্রাম বা ফিগার হতে ২টি পার্ট এর নাম উল্লেখ কর? *[BTCL Junior Assistant Manager 2022 CMPCT 640 (ET: BUET)]*
+
+   ![Block diagram of the 8086 microprocessor split into the Execution Unit on the left and the Bus Interface Unit on the right; Part-A marks the general purpose, pointer and index register block, Part-B marks the segment and instruction pointer register block, and Part-C marks the ALU feeding the flags](images/btcl-2022-8086-architecture-part-abc.jpg)
+
+   | প্রশ্নঃ | |
+   |---|---|
+   | Part-A? | |
+   | Part-B? | |
+   | Part-C? | |
+
+   *The printed figure marks three blocks with arrows and asks you to name them.*
+
+Answer: (Answered in English, as required for IT topics.) The figure is the standard 8086 block diagram, split down the middle into the `Execution Unit (EU)` on the left and the `Bus Interface Unit (BIU)` on the right. The three marked blocks are:
+
+    The three parts
+    ```
+       Part-A  =  General Purpose Registers of the Execution Unit
+                  (AX, BX, CX, DX  +  SP, BP  +  SI, DI)
+
+       Part-B  =  Segment Registers + Instruction Pointer of the Bus Interface Unit
+                  (CS, DS, SS, ES  +  IP)
+
+       Part-C  =  ALU  -  the 16-bit Arithmetic Logic Unit of the Execution Unit
+                  (the trapezoid that feeds the Flag register)
+    ```
+
+    How to identify each one on the diagram
+    - `Part-A` is the tall stack of eight boxes on the left, grouped by the labels `Data Register`, `Pointer Register` and `Index Register`. Those are the 8086's general purpose registers. `AX, BX, CX, DX` hold data (each can also be used as two 8-bit halves such as `AH` and `AL`); `SP` and `BP` point into the stack; `SI` and `DI` are used as source and destination pointers in string operations.
+    - `Part-B` is the stack of five boxes on the right, inside the BIU. Four of them are the `segment registers` — `CS` (code), `DS` (data), `SS` (stack) and `ES` (extra) — and the fifth is the `IP` (instruction pointer), which holds the offset of the next instruction.
+    - `Part-C` is the trapezoid shape sitting below the temporary registers, with an arrow running from it down to the `Flags` box. A trapezoid is the standard symbol for an `ALU`, and the fact that it drives the flags confirms it: every arithmetic or logic result sets the carry, zero, sign, parity, overflow and auxiliary-carry flags.
+
+    The two halves the figure is divided into
+    ```
+       +--------------------------------------------------+
+       |                    8086 CPU                      |
+       |                                                  |
+       |   EXECUTION UNIT (EU)        |  BUS INTERFACE UNIT (BIU)
+       |   +----------------------+   |  +----------------------+
+       |   | AX BX CX DX  <- Part-A|  |  | CS DS SS ES  <- Part-B|
+       |   | SP BP SI DI          |   |  | IP                   |
+       |   | Temporary registers  |   |  | Address adder        |
+       |   | ALU   <- Part-C      |   |  | 6-byte instruction   |
+       |   | Flags                |   |  |   QUEUE              |
+       |   | Control unit/decoder |   |  | Bus control logic    |
+       |   +----------------------+   |  +----------------------+
+       |        (no outside bus)      |     drives the external bus
+       +--------------------------------------------------+
+    ```
+
+    Bus Interface Unit (BIU) — the right half
+    - Handles all communication with memory and I/O: it drives the address, data and control buses.
+    - Holds the four `segment registers` and the `instruction pointer` (`Part-B`).
+    - Calculates the 20-bit physical address:
+    ```
+       Physical address = segment register x 16 + offset
+    ```
+    - Holds a `6-byte instruction queue`. While the EU is busy, the BIU fetches the next instructions in advance and fills this queue. This is `pipelining`, and it is the main reason the 8086 is faster than the 8085.
+
+    Execution Unit (EU) — the left half
+    - Takes instructions out of the queue, decodes them and executes them.
+    - Holds the general purpose registers (`Part-A`), the temporary registers, the 16-bit `ALU` (`Part-C`), the `flag register` and the control unit.
+    - It has no connection to the outside buses at all; whenever it needs data it asks the BIU.
+
+    Why the split matters
+    ```
+       Without the split : fetch, decode, execute, fetch, decode, execute ...
+       With the split    : the BIU fetches the NEXT instruction while the EU
+                           executes the CURRENT one -> the two overlap
+
+       Result : the bus is kept busy, idle time falls, and throughput rises.
+    ```
+    - The queue is flushed whenever a jump, call or interrupt changes the flow, because the prefetched bytes are then no longer the right ones.
+
+    Points to note
+    - If the question only asks for **two** parts of the 8086, the answer is the `Bus Interface Unit (BIU)` and the `Execution Unit (EU)` — those are the two units the whole architecture is divided into.
+    - A quick way to tell the two register groups apart: `AX BX CX DX SP BP SI DI` are **general purpose** and live in the EU; `CS DS SS ES IP` are **segment/pointer** registers and live in the BIU.
+    - The trapezoid symbol always means an ALU in a CPU block diagram, so `Part-C` can be identified from its shape alone.
+
+### 2. What are the difference between 8086 and 8088 microprocessors? Mention the flags of 8086 micriprocessor. *[Bangladesh Bank Assistant Maintenance Engineer 2011 CMPCT 1273-1275 (ET: N/A)]*
+
+Answer: Differences between the 8086 and 8088
+
+    Both were released by Intel in 1978-79 and are `software compatible` — the same machine code runs on either. The differences are all in the hardware interface.
+
+    | Point | 8086 | 8088 |
+    |---|---|---|
+    | External data bus | 16 bits (D0-D15) | `8 bits` (D0-D7) |
+    | Internal architecture | 16-bit | 16-bit (identical) |
+    | Instruction queue | `6 bytes` | `4 bytes` |
+    | Memory access | One 16-bit word per cycle | Two cycles needed for a 16-bit word |
+    | Speed | Faster | Slower, because of the narrow bus |
+    | Address bus | 20 bits, 1 MB | 20 bits, 1 MB (same) |
+    | Address/data multiplexing | AD0-AD15 | AD0-AD7; A8-A15 are address only |
+    | Memory organisation | Two banks, even and odd, selected by `BHE'` and A0 | A single bank; no BHE' pin |
+    | Pin 28 | `M/IO'` (high for memory) | `IO/M'` (inverted sense) |
+    | Pin 34 | `BHE'` (bank high enable) | `SSO` (status line) |
+    | Hardware cost | Higher — needs a 16-bit board | Lower — 8-bit peripherals could be reused |
+    | Used in | Later PCs and clones | The original IBM PC (1981) |
+
+    - IBM chose the 8088 for the first PC because its 8-bit external bus let them reuse cheap, widely available 8-bit support chips and memory boards, accepting the performance loss for lower cost; its queue is only 4 bytes because an 8-bit bus can't fill a 6-byte queue fast enough to justify one.
+
+    Flags of the 8086
+
+    The flag register is `16 bits` wide, of which `9` are used — 6 status flags and 3 control flags.
+    ```
+       Bit  15 14 13 12 11 10  9  8  7  6  5  4  3  2  1  0
+             -  -  -  -  OF DF IF TF SF ZF  - AF  - PF  - CF
+    ```
+
+    Status flags — set by the ALU to report the result
+    ```
+       CF (bit 0)  Carry     : carry out of, or borrow into, the MSB
+       PF (bit 2)  Parity    : 1 if the low byte has an EVEN number of 1s
+       AF (bit 4)  Auxiliary : carry from bit 3 to bit 4, used in BCD arithmetic
+       ZF (bit 6)  Zero      : 1 if the result is zero
+       SF (bit 7)  Sign      : copies the MSB; 1 means negative
+       OF (bit 11) Overflow  : 1 if a signed result is out of range
+    ```
+
+    Control flags — set by the programmer to control the CPU
+    ```
+       TF (bit 8)  Trap      : 1 = single-step mode, used by debuggers
+       IF (bit 9)  Interrupt : 1 enables maskable interrupts (STI / CLI)
+       DF (bit 10) Direction : 0 = forward, 1 = backward for string
+                               instructions (CLD / STD)
+    ```
+
+    - The register is saved/restored by `PUSHF`/`POPF` and pushed automatically on an interrupt, so flags survive an ISR; `status flags are set BY the processor to report a result, control flags are set BY the programmer to control it`.
+
+   The 8086 block diagram
+   ![The Intel 8086 architecture showing the Bus Interface Unit with segment registers and the instruction queue alongside the Execution Unit with its ALU, general-purpose registers and flags](images/8086-architecture-gfg.jpg)
+
+   *8086 and 8088 are the **same internally**; only the external data bus differs — 16 bits on the 8086, 8 bits on the 8088, with a 4-byte queue instead of 6. The flag register is 16 bits wide and holds six status flags and three control flags. (Diagram: GeeksforGeeks, "Architecture of 8086".)*
+
+### 3. 5(a) Discuss the roles of different segment registers and offset registers of 8086 microprocessor with examples. *[47th BCS Computer Science (971) (ET: BPSC)]*
+
+Answer: The 8086 divides its 1 MB memory into 64 KB segments. A segment register (CS, DS, SS, ES) holds the start (base) of a segment, and an offset register (IP, SP, BP, SI, DI, BX) holds the distance of a byte from that start. Together they make the 20-bit physical address: Physical Address = Segment x 10H + Offset.
+
+Why segments and offsets are needed
+- The 8086 has a 20-bit address bus, so it can reach 2^20 = 1 MB of memory.
+- But all its registers are only 16 bits (max 64 KB).
+- So it uses two 16-bit values: the segment register is shifted left by 4 bits (multiplied by 10H) and the offset is added.
+
+Segment registers (in the BIU, Bus Interface Unit)
+
+| Register | Name | Role |
+|---|---|---|
+| `CS` | Code Segment | Base of the segment that holds the program's instructions |
+| `DS` | Data Segment | Base of the segment that holds variables and data |
+| `SS` | Stack Segment | Base of the stack (used by PUSH, POP, CALL, RET) |
+| `ES` | Extra Segment | Extra data segment; the destination of string instructions |
+
+Offset registers and their default segment
+
+| Offset register | Default segment | Used for |
+|---|---|---|
+| `IP` (Instruction Pointer) | `CS` | Address of the next instruction to fetch |
+| `SP` (Stack Pointer) | `SS` | Top of the stack |
+| `BP` (Base Pointer) | `SS` | Reading parameters and local data in the stack |
+| `SI` (Source Index) | `DS` | Source data, and the source of string operations |
+| `DI` (Destination Index) | `DS` (`ES` in string instructions) | Destination data and string destination |
+| `BX` (Base register) | `DS` | Base address of data in memory |
+
+![Block diagram of the 8086 microprocessor showing the Bus Interface Unit with the segment registers CS, SS, DS, ES and IP and the adder that forms the physical address, and the Execution Unit with the general purpose, pointer and index registers](images/8086-architecture-gfg.jpg)
+
+*The adder in the BIU forms the physical address as Segment x 10H + Offset; the pointer and index registers (SP, BP, SI, DI) sit in the Execution Unit.*
+
+Examples
+```
+Instruction fetch:  CS = 2000H, IP = 0020H
+  PA = 2000H x 10H + 0020H = 20000H + 0020H = 20020H
+
+Data access:  MOV AL, [SI]   with DS = 3000H, SI = 1234H
+  PA = 30000H + 1234H = 31234H
+
+Stack push:   SS = 4000H, SP = FFFEH
+  PA = 40000H + FFFEH = 4FFFEH
+
+String move:  MOVSB copies DS:SI  ->  ES:DI
+```
+
+Points to note
+- Each segment is up to 64 KB and starts on a 16-byte boundary (a paragraph).
+- One physical address can be reached by many segment:offset pairs (segments may overlap).
+- A segment override prefix changes the default segment, e.g. `MOV AX, ES:[BX]`.
+- Segmentation lets a program be relocated: change only the segment register, not every address.
+
+### 4. Write different parts of 8086 micropreocessor: *[BGDCL Assistant Manager (CSE) 15.03.2024 (ET: BUET)]*
+
+![](images/microprocessor-and-computer-architecture-8086-block-diagram-parts-a-to-e.webp)
+
+Answer: A = Bus Interface Unit (BIU), B = Execution Unit (EU), C = Arithmetic Logic Unit (ALU), D = C-Bus (internal bus of the BIU), E = Execution Unit Control System (control unit).
+
+| Part | Name | Work |
+|---|---|---|
+| A | Bus Interface Unit (BIU) | Upper block. Makes the memory address, fetches instructions, and reads and writes data |
+| B | Execution Unit (EU) | Lower block. Decodes and executes the instructions |
+| C | Arithmetic Logic Unit (ALU) | 16-bit unit that does arithmetic (add, subtract) and logic (AND, OR) work |
+| D | C-Bus | Carries the fetched bytes from the memory interface to the instruction queue and the BIU registers |
+| E | EU control system (control unit) | Takes instruction bytes from the queue, decodes them and controls the EU |
+
+How to identify each part from the figure
+- Block A has the segment registers `ES, CS, SS, DS`, the instruction pointer `IP`, the adder `Σ` and the 6-byte queue. All of these belong to the BIU.
+- Block B has the general registers `AX, BX, CX, DX`, the pointer and index registers `SP, BP, SI, DI`, and the flags. These belong to the EU.
+- Shape C has two inputs from the A-Bus and sends its result to the flags and back to the bus. So it is the ALU.
+- D is the path that joins the memory interface with the queue. The other two internal buses, A-Bus and B-Bus, are already named in the figure.
+- E receives the output of the instruction queue. So it is the control system that decodes instructions.
+
+How the two units work together
+```
+Memory --> BIU (fetch) --> 6-byte queue --> EU (decode, execute)
+```
+- While the EU executes one instruction, the BIU fetches the next bytes. This overlap is called pipelining, and it saves time.
+
+Points to note
+- `Σ` makes the 20-bit physical address: `Physical address = segment x 10H + offset`.
+- Example: `CS = 1000H`, `IP = 0020H` gives `10000H + 0020H = 10020H`.
+- The queue is 6 bytes in the 8086 and 4 bytes in the 8088.
+
+### 5. 5(b) How are the byte and word data read from odd addresses and even addresses of 8086 microprocessor? Discuss with examples. *[47th BCS Computer Science (971) (ET: BPSC)]*
+
+Answer: The 8086 divides its 1 MB memory into an even bank (data lines `D0-D7`) and an odd bank (data lines `D8-D15`). It uses the address line `A0` and the signal `BHE` (Bus High Enable, active low) to choose the bank. A byte at any address and a word at an even address need one bus cycle, but a word at an odd address needs two bus cycles.
+
+The two memory banks
+```
+          ODD (high) BANK, 512 KB        EVEN (low) BANK, 512 KB
+          addresses 00001H, 00003H ...   addresses 00000H, 00002H ...
+          +----------------------+       +----------------------+
+          |                      |       |                      |
+          +----------+-----------+       +----------+-----------+
+ Selected by         |                              |
+ BHE = 0         D8 - D15                       A0 = 0, D0 - D7
+                     |                              |
+                     +--------> 8086 CPU <----------+
+```
+
+Bank selection
+
+| BHE | A0 | What is transferred | Data lines |
+|---|---|---|---|
+| 0 | 0 | One word from an even address | `D0-D15` |
+| 0 | 1 | One byte from an odd address | `D8-D15` |
+| 1 | 0 | One byte from an even address | `D0-D7` |
+| 1 | 1 | Nothing | None |
+
+The four cases, with examples
+
+Let `DS = 2000H`, so the physical address = `20000H` + offset. The memory holds:
+
+| Address | 20004H | 20005H | 20006H |
+|---|---|---|---|
+| Data | 11H | 22H | 33H |
+
+(a) Byte from an even address: `MOV AL, [0004H]`
+- `A0 = 0`, `BHE = 1`. The even bank sends the byte on `D0-D7`.
+- Result: `AL = 11H`, in 1 bus cycle.
+
+(b) Byte from an odd address: `MOV AL, [0005H]`
+- `A0 = 1`, `BHE = 0`. The odd bank sends the byte on `D8-D15`. The CPU then moves it inside to `AL`.
+- Result: `AL = 22H`, in 1 bus cycle.
+
+(c) Word from an even address: `MOV AX, [0004H]`
+- `A0 = 0`, `BHE = 0`. Both banks work together and send 16 bits at once.
+- Result: `AX = 2211H`, in 1 bus cycle.
+
+(d) Word from an odd address: `MOV AX, [0005H]`
+```
+ Cycle 1: address 20005H, A0 = 1, BHE = 0 -> 22H comes on D8-D15 (low byte, AL)
+ Cycle 2: address 20006H, A0 = 0, BHE = 1 -> 33H comes on D0-D7  (high byte, AH)
+```
+- Result: `AX = 3322H`, in 2 bus cycles.
+- The two bytes are in different rows of the banks (`20005H` and `20006H`), so one address cannot select both.
+
+Summary
+
+| Data | Address | A0 | BHE | Bus cycles |
+|---|---|---|---|---|
+| Byte | Even | 0 | 1 | 1 |
+| Byte | Odd | 1 | 0 | 1 |
+| Word | Even | 0 | 0 | 1 |
+| Word | Odd | 1, then 0 | 0, then 1 | 2 |
+
+Points to note
+- One bus cycle takes 4 clock states (T1 to T4), so a word at an odd address costs 4 extra clock states.
+- For speed, words should start at even addresses. The assembler directive `EVEN` does this.
+- The 8086 is little endian: the low byte is at the lower address, so `11H` goes to `AL` and `22H` goes to `AH`.
+
+### 6. 4(b) What is the purpose of CS, DS, SS and ES registers in 8086 microprocessor? 4 *[BPSC (Ministry) Assistant Maintenance Engineer 2022 (ET: BPSC)]*
+
+Answer: CS, DS, SS and ES are the four 16-bit segment registers of the 8086. Each one holds the starting (base) address of one memory segment of up to 64 KB. Together with an offset, they let the 16-bit 8086 reach 1 MB of memory (20-bit address).
+
+Purpose of each register
+
+| Register | Full name | Points to | Default offset |
+|---|---|---|---|
+| CS | Code Segment | The program's instructions | `IP` |
+| DS | Data Segment | The program's normal data (variables) | `BX`, `SI`, `DI` or a direct address |
+| SS | Stack Segment | The stack: return addresses, `PUSH`/`POP` data | `SP`, `BP` |
+| ES | Extra Segment | Extra data, mainly the destination of string instructions | `DI` (string destination) |
+
+How the physical address is made
+```
+Physical address = Segment register x 10H + Offset
+```
+The registers are 16-bit, so one alone can address only 64 KB. Multiplying by 10H (adding one hex zero) gives a 20-bit address.
+
+Example
+```
+CS = 2000H, IP = 0100H
+Address of the next instruction = 20000H + 0100H = 20100H
+
+SS = 3000H, SP = 0050H
+Top of the stack                = 30000H + 0050H = 30050H
+```
+
+Use in instructions
+```
+MOV AX, [BX]     ; data comes from DS:BX
+PUSH AX          ; data goes to SS:SP
+MOVSB            ; copies one byte from DS:SI to ES:DI
+MOV AX, ES:[BX]  ; segment override: use ES in place of DS
+```
+
+Why segments are useful
+- Code, data and stack stay in separate areas of memory.
+- A program can be moved to another place in memory by changing only the segment registers.
+
+Points to note
+- All four segment registers are in the Bus Interface Unit (BIU).
+- `CS` is not loaded with `MOV`. It changes through a far jump, far call, far return or interrupt.
+- Segments may overlap.
+
+## Microprocessor Definition & Functions (5)
 
 ### 1. ছোট প্রসেসরের (Microprocessor) কাজ এক নজরে এবং কী কী? *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
 
@@ -1304,6 +1846,40 @@ Answer: (Answered in English, as required for IT topics.) What a microprocessor 
     - New risks: cybercrime, privacy loss, the digital divide, e-waste, and dependence on foreign chip supply chains.
 
     - Summary: the microprocessor turned computing from a rare institutional resource into a cheap component usable anywhere — the PC, the Internet, mobile phones, embedded automation and AI all followed from that one change.
+
+### 5. (১) (খ) মাইক্রো কম্পিউটার ও মাইক্রো প্রসেসরের মধ্যে পার্থক্য লিখুন। ৬ *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+Answer: (Answered in English, as required for IT topics.) A microprocessor is a single chip (IC) that works as the CPU of a computer. A microcomputer is a complete small computer built around a microprocessor, with memory, input/output devices and storage. So the microprocessor is one part, and the microcomputer is the whole machine.
+
+```
+ +------------------- Microcomputer --------------------+
+ |                                                      |
+ |  Input  ---> +----------------+ ---> Output          |
+ |  devices     | Microprocessor |      devices         |
+ |              |     (CPU)      |                      |
+ |              +-------+--------+                      |
+ |                      |                               |
+ |            Memory (RAM, ROM) + Storage               |
+ +------------------------------------------------------+
+```
+
+| Point | Microprocessor | Microcomputer |
+|---|---|---|
+| What it is | A CPU on one chip | A complete computer system |
+| Main parts | ALU, control unit, registers | Microprocessor, RAM, ROM, I/O devices, storage |
+| Work | Runs instructions: calculates, compares and controls | Takes input, processes, stores and gives output |
+| Can it work alone? | No, it needs memory and I/O | Yes, it is ready to use |
+| Relation | A part of the microcomputer | Contains the microprocessor |
+| Memory | Only registers and cache inside | RAM, ROM and disk |
+| Software | Runs machine instructions only | Runs an operating system and application programs |
+| Size and price | Small chip, lower price | Bigger, higher price |
+| Example | Intel 8086, Intel Core i5, AMD Ryzen | Desktop PC, laptop |
+
+Example: when you buy a laptop, you buy a microcomputer. The Intel Core i5 chip inside it is the microprocessor.
+
+Points to note
+- Do not mix these with a microcontroller. A microcontroller has the CPU, memory and I/O ports on one chip and does one fixed job, for example in a washing machine.
+- "Micro" here means small size. A microcomputer is generally used by one person at a time.
 
 ## Bus Architecture (System/Data/USB) (4)
 
@@ -1807,141 +2383,7 @@ Answer: The `data bus width` is how many bits the processor transfers at once. T
 
     - The point to state clearly: the `data bus` decides how much information moves per transfer, and therefore the speed; the `address bus` decides how much memory the processor can reach, and therefore the capacity. The two are independent — the 8085 has an 8-bit data bus but a 16-bit address bus.
 
-## GPU (3)
-
-### 1. b) Compare and contrast between CPU and GPU. *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1342 (ET: N/A)]*
-
-Answer: A `CPU` is a general-purpose processor built to run a few complex tasks quickly, one after another. A `GPU` is built to run thousands of simple, identical tasks at the same time.
-
-   CPU (Central Processing Unit)
-   - A `few powerful cores` — typically 4 to 16 — each with a large instruction set, deep pipelines, branch prediction and out-of-order execution.
-   - Large caches (L1, L2, L3) and a very high clock speed.
-   - Optimised for `low latency`: finish one task as fast as possible.
-   - Good at branching, decision-making and irregular code — anything with lots of `if` statements.
-
-   GPU (Graphics Processing Unit)
-   - `Thousands of simple cores` — an RTX-class chip has over 10,000. Each is weak on its own.
-   - Small caches, lower clock speed, but very wide memory bandwidth.
-   - Optimised for `high throughput`: run the same instruction on thousands of data items at once. This is the `SIMD` model.
-   - Poor at branching, because the cores in a group must all execute the same instruction.
-
-   ```
-      CPU                            GPU
-      +------+------+                +--+--+--+--+--+--+--+--+
-      | Core | Core |                |c |c |c |c |c |c |c |c |
-      +------+------+                +--+--+--+--+--+--+--+--+
-      | Core | Core |                |c |c |c |c |c |c |c |c |
-      +------+------+                +--+--+--+--+--+--+--+--+
-      +-------------+                |c |c |c |c |c |c |c |c |
-      |  large cache|                +--+--+--+--+--+--+--+--+
-      +-------------+                    (many small cores)
-
-      few strong cores               many weak cores
-   ```
-
-   Comparison
-
-   | Point | CPU | GPU |
-   |---|---|---|
-   | Number of cores | Few (4 to 64) | Thousands |
-   | Core strength | Very powerful | Simple and weak |
-   | Optimised for | Low latency | High throughput |
-   | Execution model | Sequential, task parallel | Massively parallel, SIMD |
-   | Cache | Large | Small per core |
-   | Memory bandwidth | Moderate (~50-100 GB/s) | Very high (~500-1000 GB/s) |
-   | Branching | Handles it well | Handles it badly |
-   | Clock speed | Higher (3-5 GHz) | Lower (1-2 GHz) |
-   | Power per chip | 65-150 W | 200-450 W |
-   | Best for | OS, applications, databases, logic | Graphics, matrix maths, AI training, video encoding |
-
-   Why the GPU wins on parallel work
-   ```
-      Adding two arrays of one million elements :
-
-      CPU : loop one million times on a few cores       -> slow
-      GPU : launch one million threads, run thousands
-            of them simultaneously                       -> far faster
-   ```
-   - This is exactly the shape of matrix multiplication, which is why the GPU became the standard hardware for `deep learning`. Training a neural network is billions of independent multiply-and-add operations.
-
-   - They are used `together`, not as alternatives: the CPU runs the operating system and the program logic and decides what to do, then hands the heavy uniform number-crunching to the GPU. The CPU is the manager, the GPU is the workforce.
-
-   Why a GPU looks so different
-   ![A CPU with a few large powerful cores shown beside a GPU with thousands of small simple cores arranged in a grid](images/gpu-cores-gfg.webp)
-
-   *A **CPU** has a few very capable cores optimised for **latency** — finishing one complicated task quickly. A **GPU** has thousands of simple cores optimised for **throughput** — doing the same simple operation on thousands of data items at once. That is why graphics, matrix maths and deep learning run on GPUs. (Diagram: GeeksforGeeks, "Difference between CPU and GPU".)*
-
-### 2. GPU stands for __________? *[BARI Assistant Maintenance Engineer 10.05.2024 CMPCT 1461 (ET: N/A)]*
-
-Answer: `GPU` stands for `Graphics Processing Unit`.
-
-   - It is a specialised processor built to perform many simple calculations at the same time. It was originally designed to render images, video and 3D graphics for the display.
-   - A GPU has `thousands of small cores`, against a CPU's handful of powerful ones, so it excels at doing the same operation on thousands of data items simultaneously — the `SIMD` model.
-   ```
-      CPU : few strong cores  -> low latency, good at logic and branching
-      GPU : many weak cores   -> high throughput, good at uniform parallel maths
-   ```
-
-   Types
-   ```
-      Integrated GPU : built into the CPU chip, shares system RAM,
-                       low power, adequate for office work
-      Dedicated GPU  : a separate card with its own high-speed VRAM,
-                       used for gaming, design and AI
-   ```
-
-   Modern uses beyond graphics
-   - `Deep learning` — training a neural network is billions of independent multiply-and-add operations, exactly the shape a GPU is built for. This is why NVIDIA GPUs dominate AI.
-   - `Scientific computing` — weather models, molecular dynamics, finite element analysis. Known as `GPGPU`, general-purpose computing on a GPU.
-   - `Video encoding and decoding`, image processing, and cryptocurrency mining.
-
-   - Manufacturers: `NVIDIA` (GeForce, RTX, Tesla), `AMD` (Radeon), `Intel` (Arc, and the integrated UHD graphics).
-
-### 3. What is the function of GPU? *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 676 (ET: N/A)]*
-
-Answer: A `GPU (Graphics Processing Unit)` is a specialised processor with thousands of small cores, built to perform many simple calculations at the same time.
-
-    Original function — graphics rendering
-    - `Geometry processing` — transforming 3D vertex coordinates, applying rotation, scaling and perspective projection.
-    - `Rasterization` — converting the resulting triangles into pixels on the screen.
-    - `Shading and texturing` — computing the colour of every pixel, applying textures, lighting, shadows and reflections. This is the heaviest work, and it is identical for millions of pixels, which is exactly what a GPU is built for.
-    - `Frame buffer output` — assembling the finished image and sending it to the display, 60 or more times a second.
-    - `Video decoding and encoding` — dedicated hardware blocks for H.264, H.265 and AV1, so video playback costs almost no CPU time.
-
-    Modern function — general-purpose parallel computing (GPGPU)
-    - `Deep learning` — training and running a neural network is billions of independent multiply-and-add operations on matrices, which maps perfectly onto a GPU. This is why GPUs became the standard hardware for AI.
-    - `Scientific computing` — weather simulation, computational fluid dynamics, molecular dynamics, finite element analysis, genome sequencing.
-    - `Image and signal processing` — filtering, convolution, medical image reconstruction.
-    - `Cryptography and mining` — hashing is highly parallel.
-    - `Physics simulation` in games — cloth, fluid, particle systems.
-    - Programmed with `CUDA` (NVIDIA) or `OpenCL` (open standard).
-
-    Why it is good at this
-    ```
-       CPU : a few powerful cores  -> optimised for LOW LATENCY, one task fast
-       GPU : thousands of small cores -> optimised for HIGH THROUGHPUT,
-                                         the same operation on many data items
-
-       Adding two arrays of a million elements :
-          CPU loops a million times on a few cores
-          GPU launches a million threads and runs thousands at once
-    ```
-    - The model is `SIMD` — Single Instruction, Multiple Data. Its weakness is branching: cores in a group must all execute the same instruction, so heavy `if` logic wastes most of them.
-
-    Types
-    ```
-       Integrated GPU : inside the CPU package, shares system RAM, low power
-       Dedicated GPU  : a separate card with its own fast VRAM, far more powerful
-    ```
-
-    - The CPU and GPU work `together`: the CPU runs the operating system and decides what to do, then hands the large uniform number-crunching to the GPU.
-
-   What the many cores are for
-   ![A GPU's grid of many small cores contrasted with a CPU's handful of large cores](images/gpu-cores-gfg.webp)
-
-   *The GPU renders graphics by computing millions of pixels in parallel — and the same parallelism serves video encoding, scientific simulation, cryptocurrency mining and AI training. (Diagram: GeeksforGeeks, "Difference between CPU and GPU".)*
-
-## I/O & Peripheral Interfacing (DMA, PPI, SPI) (3)
+## I/O & Peripheral Interfacing (DMA, PPI, SPI) (4)
 
 ### 1. Explain the necessary steps to communicate through a programmable peripheral interfacing device (8255 Microprocessor). *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CMPCT 672 (ET: N/A)]*
 
@@ -2165,141 +2607,184 @@ Answer: What SPI is
 
     - Compared with `I2C`: SPI is faster and full duplex but needs more pins; I2C needs only 2 wires and addresses up to 127 devices, but is slower and half duplex. SPI is used for SD cards, displays, ADCs and flash memory; I2C for slow sensors and EEPROMs.
 
-## 8086/8088 Architecture (2)
+### 4. 4(c) Explain the purpose of interrupt vector? 4 *[BPSC (Ministry) Assistant Maintenance Engineer 2022 (ET: BPSC)]*
 
-### 1. 8086 microprocessor সম্বলিত একটি ডায়াগ্রাম বা ফিগার হতে ২টি পার্ট এর নাম উল্লেখ কর? *[BTCL Junior Assistant Manager 2022 CMPCT 640 (ET: BUET)]*
+Answer: An interrupt vector is the memory address of an Interrupt Service Routine (ISR). Its purpose is to tell the CPU where to jump when an interrupt comes, so that the right routine starts quickly for each device or event.
 
-   ![Block diagram of the 8086 microprocessor split into the Execution Unit on the left and the Bus Interface Unit on the right; Part-A marks the general purpose, pointer and index register block, Part-B marks the segment and instruction pointer register block, and Part-C marks the ALU feeding the flags](images/btcl-2022-8086-architecture-part-abc.jpg)
+In simple words: think of a phone book. The interrupt number is the name, and the vector is the phone number. The CPU looks up the number and "calls" the right routine.
 
-   | প্রশ্নঃ | |
-   |---|---|
-   | Part-A? | |
-   | Part-B? | |
-   | Part-C? | |
+Why it is needed
+- Many sources can interrupt the CPU: keyboard, timer, disk, divide-by-zero error. Each one needs a different ISR.
+- Without vectors, one common routine would have to ask every device one by one (polling) to find the source. That is slow.
+- With vectors, the address is found directly from the interrupt number.
+- An ISR can be moved or replaced by changing only its vector, not the hardware.
 
-   *The printed figure marks three blocks with arrows and asks you to name them.*
+How it works
+```
+Interrupt number N arrives
+   -> the CPU finishes the current instruction
+   -> saves the flags, CS and IP on the stack
+   -> reads the vector of N from the interrupt vector table (IVT)
+   -> jumps to that address and runs the ISR
+   -> IRET brings back the saved values; the main program continues
+```
 
-Answer: (Answered in English, as required for IT topics.) The figure is the standard 8086 block diagram, split down the middle into the `Execution Unit (EU)` on the left and the `Bus Interface Unit (BIU)` on the right. The three marked blocks are:
+Example: the 8086
+- All vectors are kept in the interrupt vector table at the start of memory, `00000H` to `003FFH`.
+- There are 256 vectors. Each uses 4 bytes: 2 bytes for `IP` and 2 bytes for `CS`. Total = 256 x 4 = 1024 bytes (1 KB).
+```
+Address of the vector = interrupt number x 4
 
-    The three parts
+INT 21H :  21H x 4 = 84H
+           00084H-00085H -> new IP
+           00086H-00087H -> new CS
+```
+
+| Type | Used for |
+|---|---|
+| 0 | Divide error |
+| 1 | Single step |
+| 2 | NMI (non-maskable interrupt) |
+| 3 | Breakpoint |
+| 4 | Overflow |
+
+Points to note
+- The vector is only the address. The ISR is the program at that address.
+- The table must be filled with correct addresses before interrupts are used. A wrong vector sends the CPU to a wrong place and the system may crash.
+
+## GPU (3)
+
+### 1. b) Compare and contrast between CPU and GPU. *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1342 (ET: N/A)]*
+
+Answer: A `CPU` is a general-purpose processor built to run a few complex tasks quickly, one after another. A `GPU` is built to run thousands of simple, identical tasks at the same time.
+
+   CPU (Central Processing Unit)
+   - A `few powerful cores` — typically 4 to 16 — each with a large instruction set, deep pipelines, branch prediction and out-of-order execution.
+   - Large caches (L1, L2, L3) and a very high clock speed.
+   - Optimised for `low latency`: finish one task as fast as possible.
+   - Good at branching, decision-making and irregular code — anything with lots of `if` statements.
+
+   GPU (Graphics Processing Unit)
+   - `Thousands of simple cores` — an RTX-class chip has over 10,000. Each is weak on its own.
+   - Small caches, lower clock speed, but very wide memory bandwidth.
+   - Optimised for `high throughput`: run the same instruction on thousands of data items at once. This is the `SIMD` model.
+   - Poor at branching, because the cores in a group must all execute the same instruction.
+
+   ```
+      CPU                            GPU
+      +------+------+                +--+--+--+--+--+--+--+--+
+      | Core | Core |                |c |c |c |c |c |c |c |c |
+      +------+------+                +--+--+--+--+--+--+--+--+
+      | Core | Core |                |c |c |c |c |c |c |c |c |
+      +------+------+                +--+--+--+--+--+--+--+--+
+      +-------------+                |c |c |c |c |c |c |c |c |
+      |  large cache|                +--+--+--+--+--+--+--+--+
+      +-------------+                    (many small cores)
+
+      few strong cores               many weak cores
+   ```
+
+   Comparison
+
+   | Point | CPU | GPU |
+   |---|---|---|
+   | Number of cores | Few (4 to 64) | Thousands |
+   | Core strength | Very powerful | Simple and weak |
+   | Optimised for | Low latency | High throughput |
+   | Execution model | Sequential, task parallel | Massively parallel, SIMD |
+   | Cache | Large | Small per core |
+   | Memory bandwidth | Moderate (~50-100 GB/s) | Very high (~500-1000 GB/s) |
+   | Branching | Handles it well | Handles it badly |
+   | Clock speed | Higher (3-5 GHz) | Lower (1-2 GHz) |
+   | Power per chip | 65-150 W | 200-450 W |
+   | Best for | OS, applications, databases, logic | Graphics, matrix maths, AI training, video encoding |
+
+   Why the GPU wins on parallel work
+   ```
+      Adding two arrays of one million elements :
+
+      CPU : loop one million times on a few cores       -> slow
+      GPU : launch one million threads, run thousands
+            of them simultaneously                       -> far faster
+   ```
+   - This is exactly the shape of matrix multiplication, which is why the GPU became the standard hardware for `deep learning`. Training a neural network is billions of independent multiply-and-add operations.
+
+   - They are used `together`, not as alternatives: the CPU runs the operating system and the program logic and decides what to do, then hands the heavy uniform number-crunching to the GPU. The CPU is the manager, the GPU is the workforce.
+
+   Why a GPU looks so different
+   ![A CPU with a few large powerful cores shown beside a GPU with thousands of small simple cores arranged in a grid](images/gpu-cores-gfg.webp)
+
+   *A **CPU** has a few very capable cores optimised for **latency** — finishing one complicated task quickly. A **GPU** has thousands of simple cores optimised for **throughput** — doing the same simple operation on thousands of data items at once. That is why graphics, matrix maths and deep learning run on GPUs. (Diagram: GeeksforGeeks, "Difference between CPU and GPU".)*
+
+### 2. GPU stands for __________? *[BARI Assistant Maintenance Engineer 10.05.2024 CMPCT 1461 (ET: N/A)]*
+
+Answer: `GPU` stands for `Graphics Processing Unit`.
+
+   - It is a specialised processor built to perform many simple calculations at the same time. It was originally designed to render images, video and 3D graphics for the display.
+   - A GPU has `thousands of small cores`, against a CPU's handful of powerful ones, so it excels at doing the same operation on thousands of data items simultaneously — the `SIMD` model.
+   ```
+      CPU : few strong cores  -> low latency, good at logic and branching
+      GPU : many weak cores   -> high throughput, good at uniform parallel maths
+   ```
+
+   Types
+   ```
+      Integrated GPU : built into the CPU chip, shares system RAM,
+                       low power, adequate for office work
+      Dedicated GPU  : a separate card with its own high-speed VRAM,
+                       used for gaming, design and AI
+   ```
+
+   Modern uses beyond graphics
+   - `Deep learning` — training a neural network is billions of independent multiply-and-add operations, exactly the shape a GPU is built for. This is why NVIDIA GPUs dominate AI.
+   - `Scientific computing` — weather models, molecular dynamics, finite element analysis. Known as `GPGPU`, general-purpose computing on a GPU.
+   - `Video encoding and decoding`, image processing, and cryptocurrency mining.
+
+   - Manufacturers: `NVIDIA` (GeForce, RTX, Tesla), `AMD` (Radeon), `Intel` (Arc, and the integrated UHD graphics).
+
+### 3. What is the function of GPU? *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 676 (ET: N/A)]*
+
+Answer: A `GPU (Graphics Processing Unit)` is a specialised processor with thousands of small cores, built to perform many simple calculations at the same time.
+
+    Original function — graphics rendering
+    - `Geometry processing` — transforming 3D vertex coordinates, applying rotation, scaling and perspective projection.
+    - `Rasterization` — converting the resulting triangles into pixels on the screen.
+    - `Shading and texturing` — computing the colour of every pixel, applying textures, lighting, shadows and reflections. This is the heaviest work, and it is identical for millions of pixels, which is exactly what a GPU is built for.
+    - `Frame buffer output` — assembling the finished image and sending it to the display, 60 or more times a second.
+    - `Video decoding and encoding` — dedicated hardware blocks for H.264, H.265 and AV1, so video playback costs almost no CPU time.
+
+    Modern function — general-purpose parallel computing (GPGPU)
+    - `Deep learning` — training and running a neural network is billions of independent multiply-and-add operations on matrices, which maps perfectly onto a GPU. This is why GPUs became the standard hardware for AI.
+    - `Scientific computing` — weather simulation, computational fluid dynamics, molecular dynamics, finite element analysis, genome sequencing.
+    - `Image and signal processing` — filtering, convolution, medical image reconstruction.
+    - `Cryptography and mining` — hashing is highly parallel.
+    - `Physics simulation` in games — cloth, fluid, particle systems.
+    - Programmed with `CUDA` (NVIDIA) or `OpenCL` (open standard).
+
+    Why it is good at this
     ```
-       Part-A  =  General Purpose Registers of the Execution Unit
-                  (AX, BX, CX, DX  +  SP, BP  +  SI, DI)
+       CPU : a few powerful cores  -> optimised for LOW LATENCY, one task fast
+       GPU : thousands of small cores -> optimised for HIGH THROUGHPUT,
+                                         the same operation on many data items
 
-       Part-B  =  Segment Registers + Instruction Pointer of the Bus Interface Unit
-                  (CS, DS, SS, ES  +  IP)
+       Adding two arrays of a million elements :
+          CPU loops a million times on a few cores
+          GPU launches a million threads and runs thousands at once
+    ```
+    - The model is `SIMD` — Single Instruction, Multiple Data. Its weakness is branching: cores in a group must all execute the same instruction, so heavy `if` logic wastes most of them.
 
-       Part-C  =  ALU  -  the 16-bit Arithmetic Logic Unit of the Execution Unit
-                  (the trapezoid that feeds the Flag register)
+    Types
+    ```
+       Integrated GPU : inside the CPU package, shares system RAM, low power
+       Dedicated GPU  : a separate card with its own fast VRAM, far more powerful
     ```
 
-    How to identify each one on the diagram
-    - `Part-A` is the tall stack of eight boxes on the left, grouped by the labels `Data Register`, `Pointer Register` and `Index Register`. Those are the 8086's general purpose registers. `AX, BX, CX, DX` hold data (each can also be used as two 8-bit halves such as `AH` and `AL`); `SP` and `BP` point into the stack; `SI` and `DI` are used as source and destination pointers in string operations.
-    - `Part-B` is the stack of five boxes on the right, inside the BIU. Four of them are the `segment registers` — `CS` (code), `DS` (data), `SS` (stack) and `ES` (extra) — and the fifth is the `IP` (instruction pointer), which holds the offset of the next instruction.
-    - `Part-C` is the trapezoid shape sitting below the temporary registers, with an arrow running from it down to the `Flags` box. A trapezoid is the standard symbol for an `ALU`, and the fact that it drives the flags confirms it: every arithmetic or logic result sets the carry, zero, sign, parity, overflow and auxiliary-carry flags.
+    - The CPU and GPU work `together`: the CPU runs the operating system and decides what to do, then hands the large uniform number-crunching to the GPU.
 
-    The two halves the figure is divided into
-    ```
-       +--------------------------------------------------+
-       |                    8086 CPU                      |
-       |                                                  |
-       |   EXECUTION UNIT (EU)        |  BUS INTERFACE UNIT (BIU)
-       |   +----------------------+   |  +----------------------+
-       |   | AX BX CX DX  <- Part-A|  |  | CS DS SS ES  <- Part-B|
-       |   | SP BP SI DI          |   |  | IP                   |
-       |   | Temporary registers  |   |  | Address adder        |
-       |   | ALU   <- Part-C      |   |  | 6-byte instruction   |
-       |   | Flags                |   |  |   QUEUE              |
-       |   | Control unit/decoder |   |  | Bus control logic    |
-       |   +----------------------+   |  +----------------------+
-       |        (no outside bus)      |     drives the external bus
-       +--------------------------------------------------+
-    ```
+   What the many cores are for
+   ![A GPU's grid of many small cores contrasted with a CPU's handful of large cores](images/gpu-cores-gfg.webp)
 
-    Bus Interface Unit (BIU) — the right half
-    - Handles all communication with memory and I/O: it drives the address, data and control buses.
-    - Holds the four `segment registers` and the `instruction pointer` (`Part-B`).
-    - Calculates the 20-bit physical address:
-    ```
-       Physical address = segment register x 16 + offset
-    ```
-    - Holds a `6-byte instruction queue`. While the EU is busy, the BIU fetches the next instructions in advance and fills this queue. This is `pipelining`, and it is the main reason the 8086 is faster than the 8085.
-
-    Execution Unit (EU) — the left half
-    - Takes instructions out of the queue, decodes them and executes them.
-    - Holds the general purpose registers (`Part-A`), the temporary registers, the 16-bit `ALU` (`Part-C`), the `flag register` and the control unit.
-    - It has no connection to the outside buses at all; whenever it needs data it asks the BIU.
-
-    Why the split matters
-    ```
-       Without the split : fetch, decode, execute, fetch, decode, execute ...
-       With the split    : the BIU fetches the NEXT instruction while the EU
-                           executes the CURRENT one -> the two overlap
-
-       Result : the bus is kept busy, idle time falls, and throughput rises.
-    ```
-    - The queue is flushed whenever a jump, call or interrupt changes the flow, because the prefetched bytes are then no longer the right ones.
-
-    Points to note
-    - If the question only asks for **two** parts of the 8086, the answer is the `Bus Interface Unit (BIU)` and the `Execution Unit (EU)` — those are the two units the whole architecture is divided into.
-    - A quick way to tell the two register groups apart: `AX BX CX DX SP BP SI DI` are **general purpose** and live in the EU; `CS DS SS ES IP` are **segment/pointer** registers and live in the BIU.
-    - The trapezoid symbol always means an ALU in a CPU block diagram, so `Part-C` can be identified from its shape alone.
-
-### 2. What are the difference between 8086 and 8088 microprocessors? Mention the flags of 8086 micriprocessor. *[Bangladesh Bank Assistant Maintenance Engineer 2011 CMPCT 1273-1275 (ET: N/A)]*
-
-Answer: Differences between the 8086 and 8088
-
-    Both were released by Intel in 1978-79 and are `software compatible` — the same machine code runs on either. The differences are all in the hardware interface.
-
-    | Point | 8086 | 8088 |
-    |---|---|---|
-    | External data bus | 16 bits (D0-D15) | `8 bits` (D0-D7) |
-    | Internal architecture | 16-bit | 16-bit (identical) |
-    | Instruction queue | `6 bytes` | `4 bytes` |
-    | Memory access | One 16-bit word per cycle | Two cycles needed for a 16-bit word |
-    | Speed | Faster | Slower, because of the narrow bus |
-    | Address bus | 20 bits, 1 MB | 20 bits, 1 MB (same) |
-    | Address/data multiplexing | AD0-AD15 | AD0-AD7; A8-A15 are address only |
-    | Memory organisation | Two banks, even and odd, selected by `BHE'` and A0 | A single bank; no BHE' pin |
-    | Pin 28 | `M/IO'` (high for memory) | `IO/M'` (inverted sense) |
-    | Pin 34 | `BHE'` (bank high enable) | `SSO` (status line) |
-    | Hardware cost | Higher — needs a 16-bit board | Lower — 8-bit peripherals could be reused |
-    | Used in | Later PCs and clones | The original IBM PC (1981) |
-
-    - IBM chose the 8088 for the first PC because its 8-bit external bus let them reuse cheap, widely available 8-bit support chips and memory boards, accepting the performance loss for lower cost; its queue is only 4 bytes because an 8-bit bus can't fill a 6-byte queue fast enough to justify one.
-
-    Flags of the 8086
-
-    The flag register is `16 bits` wide, of which `9` are used — 6 status flags and 3 control flags.
-    ```
-       Bit  15 14 13 12 11 10  9  8  7  6  5  4  3  2  1  0
-             -  -  -  -  OF DF IF TF SF ZF  - AF  - PF  - CF
-    ```
-
-    Status flags — set by the ALU to report the result
-    ```
-       CF (bit 0)  Carry     : carry out of, or borrow into, the MSB
-       PF (bit 2)  Parity    : 1 if the low byte has an EVEN number of 1s
-       AF (bit 4)  Auxiliary : carry from bit 3 to bit 4, used in BCD arithmetic
-       ZF (bit 6)  Zero      : 1 if the result is zero
-       SF (bit 7)  Sign      : copies the MSB; 1 means negative
-       OF (bit 11) Overflow  : 1 if a signed result is out of range
-    ```
-
-    Control flags — set by the programmer to control the CPU
-    ```
-       TF (bit 8)  Trap      : 1 = single-step mode, used by debuggers
-       IF (bit 9)  Interrupt : 1 enables maskable interrupts (STI / CLI)
-       DF (bit 10) Direction : 0 = forward, 1 = backward for string
-                               instructions (CLD / STD)
-    ```
-
-    - The register is saved/restored by `PUSHF`/`POPF` and pushed automatically on an interrupt, so flags survive an ISR; `status flags are set BY the processor to report a result, control flags are set BY the programmer to control it`.
-
-   The 8086 block diagram
-   ![The Intel 8086 architecture showing the Bus Interface Unit with segment registers and the instruction queue alongside the Execution Unit with its ALU, general-purpose registers and flags](images/8086-architecture-gfg.jpg)
-
-   *8086 and 8088 are the **same internally**; only the external data bus differs — 16 bits on the 8086, 8 bits on the 8088, with a 4-byte queue instead of 6. The flag register is 16 bits wide and holds six status flags and three control flags. (Diagram: GeeksforGeeks, "Architecture of 8086".)*
+   *The GPU renders graphics by computing millions of pixels in parallel — and the same parallelism serves video encoding, scientific simulation, cryptocurrency mining and AI training. (Diagram: GeeksforGeeks, "Difference between CPU and GPU".)*
 
 ## Cache Memory (1)
 
@@ -2328,7 +2813,7 @@ Answer:
 
    *Cache is a small, very fast memory that keeps copies of frequently used main-memory blocks. Levels are numbered by distance from the core: **L1** (smallest and fastest, per core), **L2**, then **L3** (largest, usually shared). (Diagram: GeeksforGeeks, "Cache Memory in Computer Organization".)*
 
-# Memory Hierarchy & Storage (27)
+# Memory Hierarchy & Storage (35)
 
 ## 1. The CPU is fast, but the RAM is slow, causing the CPU to wait for memory access and resulting in slow response time. *[ICB Securities Trading Company Limited Assistant Programmer 27.06.2026 debug it (ET: N/A)]*
    * **a.** To improve response time, should the CPU or RAM be upgraded? Explain.
@@ -2704,7 +3189,7 @@ Answer: `RAM` is the computer's working memory — fast, read/write and volatile
 
    - How they work together at start-up: the CPU can execute nothing without instructions, and RAM is empty at power-on. So the processor begins by fetching from `ROM`, which runs the BIOS, tests the hardware, and loads the operating system from disk into `RAM`. From that point the machine runs out of RAM.
 
-## 11. (গ) Primary Memory and Secondary Memory এর উদাহরণসহ তুলনামূলক আলোচনা করুন। *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 CMPCT 705 (ET: N/A)]*
+## 11. (গ) Primary Memory and Secondary Memory এর উদাহরণসহ তুলনামূলক আলোচনা করুন। *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 CMPCT 705 (ET: N/A)], [15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
 
 Answer: (Answered in English, as required for IT topics.) Primary memory
     - The memory the CPU can `address directly`. A program must be loaded here before it can run.
@@ -2754,7 +3239,7 @@ Answer: (Answered in English, as required for IT topics.) Primary memory
     ```
     - The reason for the split is economic: fast memory is expensive, so a computer uses a small amount of it for the work in hand and a large amount of cheap slow storage for everything else.
 
-## 12. What is the difference between Dynamic RAM and Static RAM? *[NPCBL Junior Assistant Manager (ICT) 2022 CMPCT 642 (ET: BUET)]*
+## 12. What is the difference between Dynamic RAM and Static RAM? *[NPCBL Junior Assistant Manager (ICT) 2022 CMPCT 642 (ET: BUET)], [Nuclear Powerplant Company Bangladesh Limited (NPCBL) Junior Executive Trainee 2022 (ET: IBA)]*
 
 Answer: Both are volatile read/write memories. The difference is the `cell design`, and everything else follows from it.
 
@@ -3532,7 +4017,345 @@ Answer: `ROM` holds permanent firmware — non-volatile and normally read only. 
 
     - How they cooperate at start-up: RAM is empty when the power comes on, so the CPU begins fetching instructions from `ROM`. The BIOS there tests the hardware and loads the operating system from disk into `RAM`, and from that moment the machine runs out of RAM.
 
-# RAID Architecture & Storage (16)
+## 28. Write are the parameters that are being used to evaluate the performance of memory? *[Sonali and Developement Bank Senior Officer (IT) 03.11.2020]*
+
+Answer: Memory performance is measured with three main parameters: access time (latency), memory cycle time, and transfer rate (bandwidth). Capacity and cost per bit are usually compared together with them.
+
+Access time (latency)
+- For random-access memory (RAM): the time from the moment an address is given to the moment the data is read out or written.
+- For non-random-access memory (disk, tape): the time needed to move the read/write head to the required location.
+- Example: DRAM access time is about tens of nanoseconds; a hard disk needs several milliseconds.
+
+Memory cycle time
+- Used mainly for RAM.
+- Access time plus the extra time needed before the next access can start (for example to let signals settle or to restore data in DRAM).
+- So cycle time is usually larger than access time.
+
+Transfer rate (bandwidth)
+- The rate at which data can be moved into or out of the memory unit.
+- For random-access memory:
+```
+Transfer rate R = 1 / (cycle time)
+```
+- For non-random-access memory:
+```
+T_N = T_A + N / R
+
+T_N = average time to read or write N bits
+T_A = average access time
+N   = number of bits
+R   = transfer rate in bits per second
+```
+
+Example
+```
+Cycle time = 10 ns
+R = 1 / (10 x 10^-9 s) = 10^8 transfers per second
+If each transfer moves 8 bytes: 8 x 10^8 bytes/s = 800 MB/s
+```
+
+Other factors that are compared
+
+| Parameter | Meaning | Better when |
+|---|---|---|
+| Access time | Delay to reach the data | Smaller |
+| Cycle time | Minimum gap between two accesses | Smaller |
+| Transfer rate | Data moved per second | Larger |
+| Capacity | Total storage (bytes or words) | Larger |
+| Cost per bit | Price of storing one bit | Lower |
+| Hit ratio (cache) | Share of accesses found in the faster level | Higher |
+
+Points to note
+- These parameters pull against each other: faster memory costs more per bit, and bigger memory is usually slower. That is why computers use a memory hierarchy (registers, cache, RAM, disk).
+- Do not confuse access time with cycle time; cycle time = access time + recovery time.
+
+## 29. Draw 16*8 RAM using 16*4 RAM. *[Combined Bank ( Sonali, Janata, RAKUB) Senior Officer (IT) 2020]*
+
+Answer: Connect two `16 x 4` RAM chips in parallel. Both chips get the same address and control lines. One chip gives the lower 4 data bits and the other gives the upper 4 data bits, so together they form a `16 x 8` RAM.
+
+Step 1: Read the sizes
+
+| RAM | Words | Bits per word | Address lines | Total bits |
+|---|---|---|---|---|
+| Given: 16 x 4 | 16 | 4 | 4 (because 2^4 = 16) | 64 |
+| Needed: 16 x 8 | 16 | 8 | 4 (because 2^4 = 16) | 128 |
+
+Step 2: Number of chips
+```
+Chips = (16 x 8) / (16 x 4) = 128 / 64 = 2
+```
+- The number of words is the same (16), so no extra address line and no decoder is needed.
+- Only the word size grows from 4 bits to 8 bits. This is called word-size (bit) expansion.
+
+Step 3: Diagram
+```
+              A3-A0, CS, R/W  (common to both chips)
+                             |
+             +---------------+---------------+
+             |                               |
+             v                               v
+    +-----------------+             +-----------------+
+    |      RAM 1      |             |      RAM 0      |
+    |     16 x 4      |             |     16 x 4      |
+    | A3-A0  CS  R/W  |             | A3-A0  CS  R/W  |
+    +--------+--------+             +--------+--------+
+             | 4 bits                        | 4 bits
+             v                               v
+          D7 - D4                         D3 - D0
+       (upper 4 bits)                  (lower 4 bits)
+             |                               |
+             +---------------+---------------+
+                             v
+                    D7 - D0 (8-bit data)
+```
+
+How it works
+- The CPU puts an address on `A3-A0`. Both chips select the same word number.
+- `CS` (chip select) is common, so both chips work at the same time.
+- Read: RAM 1 gives `D7-D4` and RAM 0 gives `D3-D0`. Write: each chip stores its own half.
+
+Example: write `1010 0110` at address `0101`
+```
+RAM 1, word 5 stores 1010
+RAM 0, word 5 stores 0110
+Reading address 0101 gives back 1010 0110
+```
+
+Points to note
+- More bits per word: connect the chips in parallel with a common `CS`.
+- More words (for example 32 x 4 from 16 x 4): an extra address line and a decoder or NOT gate must select one chip at a time.
+
+## 30. A system has a very fast CPU but slow main memory, explain how memory hierarchy helps reduce the performance gap between CPU and memory. *[Combined Bank Assistant Engineer (IT) / AME 24.01.2026]*
+
+Answer: Memory hierarchy puts small, very fast memories (registers and cache) between the fast CPU and the slow main memory. Most of the data the CPU needs is found in these fast levels, so the CPU rarely waits for the slow main memory and the speed gap becomes much smaller.
+
+The problem: CPU-memory speed gap
+- A 3 GHz CPU finishes one clock cycle in about 0.33 ns.
+- One main memory (DRAM) access takes about 50 to 100 ns, which is 150 to 300 CPU cycles.
+- Without help, the CPU would sit idle for most of the time.
+
+The levels of memory
+
+![Memory hierarchy pyramid with CPU registers at the top, then cache, main memory, magnetic disk, optical disk and magnetic tape at the bottom; cost per bit rises towards the top and capacity and access time rise towards the bottom](images/memory-hierarchy-gfg.webp)
+
+*Going up, memory is faster but smaller and costlier. Going down, it is slower but bigger and cheaper. (Diagram: GeeksforGeeks, "Memory Hierarchy Design".)*
+
+| Level | Typical access time | Typical size |
+|---|---|---|
+| Registers | less than 1 ns | a few hundred bytes to a few KB |
+| L1 cache | about 1 ns | tens of KB |
+| L2 / L3 cache | about 3 to 20 ns | hundreds of KB to tens of MB |
+| Main memory (RAM) | about 50 to 100 ns | several GB |
+| SSD | tens of microseconds | hundreds of GB and more |
+
+Why it works: locality of reference
+- Temporal locality: data used now will probably be used again soon. So it is kept in the cache.
+- Spatial locality: data near the current address will probably be used next. So a whole block is copied to the cache, not just one word.
+
+How an access works
+```
+CPU asks for data
+   |
+   v
+Is it in cache? -- yes (hit)  --> data given at once
+   |
+   no (miss)
+   v
+Bring the block from RAM to cache, then give it to the CPU
+```
+
+Example with numbers
+
+Cache time = 2 ns, main memory time = 100 ns, hit ratio = 95%.
+```
+Average time = cache time + miss ratio x memory time
+             = 2 + 0.05 x 100
+             = 7 ns
+```
+- Without cache every access takes 100 ns. With cache the average is only 7 ns, about 14 times faster.
+
+Points to note
+- The CPU sees a memory that is almost as fast as cache and as large as RAM or disk, at a low cost.
+- A higher hit ratio gives a smaller average time.
+- Hierarchy reduces the average access time. The main memory itself does not become faster, so a program with poor locality gains little.
+
+## 31. A computer's RAM has been upgraded from 8 GB to 16 GB, and its SSD capacity has been increased from 256 GB to 512 GB. Which upgrade allows the computer to run more applications simultaneously, and which upgrade allows it to store more data? *[Bangladesh Bank Data Entry Operator 16.10.2026]*
+
+Answer: The RAM upgrade (8 GB to 16 GB) lets the computer run more applications at the same time. The SSD upgrade (256 GB to 512 GB) lets it store more data.
+
+Why RAM helps to run more applications
+- RAM is the working memory. Every open program and its data stay in RAM while it runs.
+- With more RAM, more programs fit in memory together, so the computer does not slow down.
+- When RAM is full, the system moves some data to the SSD (called swap or virtual memory). The SSD is much slower than RAM, so the computer becomes slow.
+
+Why the SSD helps to store more data
+- The SSD is permanent storage. It keeps the operating system, installed programs, photos, videos and documents.
+- More SSD space means more files and more installed software.
+- The data stays even when the power is off.
+
+| Point | RAM upgrade (8 GB to 16 GB) | SSD upgrade (256 GB to 512 GB) |
+|---|---|---|
+| Benefit | More applications run together | More data can be stored |
+| Type of memory | Volatile (lost when power is off) | Non-volatile (kept) |
+| Role | Working memory | Permanent storage |
+
+Simple example
+- RAM is like your study table: a bigger table holds more open books.
+- The SSD is like your bookshelf: a bigger shelf keeps more books.
+
+Points to note
+- A bigger SSD does not let you run more programs at once, and more RAM does not give more space for files.
+
+## 32. 4 (b) What are the limitations of Dynamic RAM? Why should one prefer static RAM? 5 marks *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+Answer: Dynamic RAM (DRAM) stores each bit as charge in a tiny capacitor. The charge leaks away, so DRAM must be refreshed again and again, and it is slower. Static RAM (SRAM) stores each bit in a flip-flop, needs no refresh and is faster. So SRAM is preferred where speed matters most, such as cache memory.
+
+Limitations of Dynamic RAM
+- Needs refresh: the capacitor loses its charge, so every row must be refreshed, commonly within 64 ms.
+- Refresh takes time: during a refresh the CPU may have to wait to use that part of the memory.
+- Slower access: sensing a tiny charge takes time, so DRAM is several times slower than SRAM.
+- Destructive read: reading a cell drains its charge, so the data must be written back after each read.
+- Extra circuit: a refresh controller is needed, so the memory system is more complex.
+- Uses power even when idle, because refresh never stops.
+- Volatile: data is lost when power goes off (this is also true for SRAM).
+
+Why one should prefer Static RAM
+
+| Point | DRAM | SRAM |
+|---|---|---|
+| Storage cell | 1 transistor + 1 capacitor | Usually 6 transistors (flip-flop) |
+| Refresh | Needed | Not needed |
+| Speed | Slower | Faster |
+| Reading | Destructive, needs write-back | Not destructive |
+| Cost per bit | Low | High |
+| Density | High | Low |
+| Use | Main memory | Cache memory, small fast memory |
+
+- The CPU is much faster than main memory. SRAM can supply data almost at CPU speed, so the CPU does not sit idle.
+- With no refresh, the access time is steady. This is useful in real-time systems.
+- No refresh circuit is needed, so it is simple to connect.
+
+Points to note
+- SRAM is not better for everything. It is costly and takes more chip area, so large main memory is still made with DRAM.
+- "Static" means no refresh is needed. It does not mean the data stays after power off.
+
+## 33. Which memory uses flip-flops? *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: SRAM (Static Random Access Memory) uses flip-flops. Each bit is stored in one flip-flop (latch).
+
+- A flip-flop is a circuit with two stable states, 0 and 1. It keeps its state as long as the power is on.
+- A normal SRAM cell has 6 transistors: 4 make the latch (two inverters connected in a loop) and 2 connect the cell to the read/write lines.
+- SRAM needs no refresh, so it is very fast. It is used for cache memory (L1, L2, L3).
+
+| Point | SRAM | DRAM |
+|---|---|---|
+| Storage element | Flip-flop | Capacitor |
+| Parts for one bit | 6 transistors | 1 transistor + 1 capacitor |
+| Refresh | Not needed | Needed again and again |
+| Speed | Faster | Slower |
+| Cost per bit | High | Low |
+| Used as | Cache memory | Main memory |
+
+Points to note
+- "Static" means the data stays without refresh. It does not mean permanent: SRAM is still volatile and loses its data when the power goes off.
+- CPU registers are also made of flip-flops, but the memory type asked here is SRAM.
+
+## 34. Hits ratio 75%, RAM time 10 ns , SSD time 10 ms for each instruction. Calcualte access time. *[Combined 3 Bank AE (IT)/ AHME/ SO 24.12.2021 (ET: ANZA)]*
+
+Answer: The average (effective) access time is about 2.5 ms (2,500,010 ns), when the RAM is checked first and the SSD is read only after a miss.
+
+Given
+- Hit ratio H = 75% = 0.75, so miss ratio = 1 - 0.75 = 0.25
+- RAM access time = 10 ns
+- SSD access time = 10 ms = 10 x 10^6 ns = 10,000,000 ns
+
+In simple words
+- Hit: the data is found in RAM. Time needed = RAM time.
+- Miss: the data is not in RAM. We lose the RAM time and then also need the SSD time.
+
+Formula
+```
+Access time = H x T_RAM + (1 - H) x (T_RAM + T_SSD)
+```
+
+Calculation
+```
+= 0.75 x 10 + 0.25 x (10 + 10,000,000)
+= 7.5 + 0.25 x 10,000,010
+= 7.5 + 2,500,002.5
+= 2,500,010 ns
+= 2.50001 ms  (about 2.5 ms)
+```
+
+Final answer: access time = 2,500,010 ns, that is about 2.5 ms.
+
+If RAM and SSD are searched at the same time
+```
+Access time = H x T_RAM + (1 - H) x T_SSD
+            = 0.75 x 10 + 0.25 x 10,000,000
+            = 2,500,007.5 ns  (about 2.5 ms)
+```
+Both methods give almost the same answer, because the SSD time is very large compared with the RAM time.
+
+Points to note
+- Change both times to the same unit first. 1 ms = 1,000,000 ns. This is the most common mistake here.
+- The result is close to 25% of the SSD time. So the slow device decides the average, even when 75% of the requests are hits.
+- To make the system faster, the hit ratio must be increased. With a 99% hit ratio the time would be about 0.1 ms.
+- The question gives 10 ms for the SSD. A real SSD is much faster (around 0.1 ms); 10 ms is typical of a hard disk. The answer uses the printed value.
+
+## 35. Write short notes on ROM, RAM and Cache. *[BPSC Technical (Computer technology) 2025 (ET: BPSC)]*
+
+Answer: ROM, RAM and cache are three kinds of fast memory that the CPU uses directly. ROM keeps start-up programs permanently, RAM holds the programs and data in use now, and cache keeps the most used data very close to the CPU.
+
+ROM (Read Only Memory)
+- ROM is non-volatile: it keeps its data when the power is off.
+- In normal work the CPU only reads it. Writing needs a special process.
+- It stores firmware, such as the BIOS/UEFI program that starts a computer.
+- Types:
+  - PROM: written once by the user.
+  - EPROM: erased by ultraviolet light and written again.
+  - EEPROM: erased and written by electricity. Flash memory is a kind of EEPROM.
+
+RAM (Random Access Memory)
+- RAM is the main working memory. It is volatile: the data is lost when the power is off.
+- The CPU can read and write any location directly.
+- It holds the running operating system, programs and their data. More RAM lets more programs run together.
+- Types:
+  - SRAM: made of flip-flops, very fast, costly, needs no refresh. Used in cache.
+  - DRAM: made of capacitors, slower, cheaper, needs refresh again and again. Used as main memory (DDR4, DDR5).
+
+Cache memory
+- Cache is a small and very fast memory between the CPU and RAM. It is made of SRAM.
+- It keeps copies of recently used data and instructions, so the CPU does not wait for the slow RAM.
+- Cache hit: the data is found in the cache. Cache miss: it is not found and must come from RAM.
+- Levels: L1 (smallest and fastest), L2, and L3 (largest, usually shared by all cores).
+
+```
+ CPU <----> Cache (SRAM) <----> RAM (DRAM) <----> SSD / Hard disk
+     fastest, smallest                     slowest, largest
+
+ ROM (BIOS/UEFI) ---> starts the computer and loads the OS into RAM
+```
+
+![A memory hierarchy pyramid with CPU registers at the top, then cache, main memory and disk storage, where size and access time grow as we go down](images/memory-hierarchy-gfg.webp)
+
+*Cache is faster and costlier than main memory (RAM), but much smaller.*
+
+Comparison
+
+| Point | ROM | RAM | Cache |
+|---|---|---|---|
+| Volatile? | No | Yes | Yes |
+| Read / write | Mainly read | Read and write | Read and write |
+| Speed | Slower than RAM | Fast | Fastest of the three |
+| Usual size | A few MB | 4 GB to 64 GB | KB to tens of MB |
+| Main use | Start-up firmware | Running programs | Most used data |
+
+Points to note
+- Data in RAM is lost when the power goes off, so work must be saved to a disk.
+- Cache is managed by hardware. The programmer does not normally see it.
+
+# RAID Architecture & Storage (20)
 
 ## 1. Define RAID. Explain RAID 0, RAID 1, RAID 5, and RAID 10, highlighting their working principles, advantages, and disadvantages. *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
@@ -4333,7 +5156,187 @@ Answer: A `RAID level` defines how data is arranged across the disks of an array
 
     - Remember the caveat: `RAID is not a backup`. It survives disk failure alone; deletion, corruption, ransomware and fire reach every disk at once.
 
-# Cache Memory (15)
+## 17. Explain the basic idea of RAID. Why do servers use multiple hard drives instead of one big drive? If you have six drives of 2 TB each in a RAID 6 setup, calculate the total usable storage space. *[Senior Officer (IT) (Job ID: 10225) 22.05.2026 (ET: N/A)]*
+
+Answer: RAID (Redundant Array of Independent Disks) joins several hard drives so that the system sees them as one logical drive, to get better speed, safety from disk failure, or both. With six 2 TB drives in RAID 6, the usable space is (6 − 2) × 2 TB = 8 TB.
+
+Basic idea of RAID
+- Data is spread over many disks using three tricks:
+- Striping: a file is cut into blocks and written on several disks at the same time, so reading and writing are faster.
+- Mirroring: the same data is copied on two disks, so one disk can fail safely.
+- Parity: extra check data is stored, so lost data can be rebuilt after a disk fails.
+- Different RAID levels (0, 1, 5, 6, 10) mix these tricks in different ways.
+
+![RAID 5 striping with distributed parity: data blocks and parity blocks are spread across all the disks](images/raid-5-gfg.png)
+
+*Parity blocks are spread over the disks. RAID 6 works the same way but keeps two parity blocks in each stripe.*
+
+Why servers use many drives instead of one big drive
+- No single point of failure: if one big drive dies, all data is lost. In RAID, the data survives one (or two) disk failures.
+- Uptime: a failed disk can be replaced (often hot-swapped) and rebuilt while the server keeps running.
+- Speed: many disks read and write in parallel, so input/output is faster than one disk.
+- Growth: capacity can be increased by adding disks.
+- Cost: several normal drives are often cheaper than one very large, fast drive.
+
+RAID 6 calculation
+- RAID 6 uses striping with double distributed parity. The space of two drives is used for parity.
+- Formula: usable capacity = (N − 2) × S, where N = number of drives, S = size of one drive.
+
+```
+  N = 6 drives, S = 2 TB
+  Raw capacity    = 6 x 2 TB       = 12 TB
+  Parity space    = 2 x 2 TB       =  4 TB
+  Usable capacity = (6 - 2) x 2 TB =  8 TB
+  Efficiency      = 8 / 12         = 66.7 %
+```
+
+Final answer: 8 TB usable storage, and the array survives the failure of any 2 drives at the same time.
+
+Points to note
+- RAID 6 needs at least 4 drives.
+- If drives have different sizes, S is the size of the smallest drive.
+- RAID is not a backup. Deleting a file or a ransomware attack affects all disks, so a separate backup is still needed.
+- The OS may show a bit less (about 7.28 TiB), because 1 TB = 10^12 bytes but 1 TiB = 2^40 bytes.
+
+## 18. A bank plans to upgrade its storage system for transaction processing. The system must continue operating even if a single hard drive fails while efficiently utilizing available storage capacity. Which RAID level would you recommend, how does it work, and why is it suitable for this scenario? *[Combined Bank Assistant Database Administrator 08.05.2026]*
+
+Answer: RAID 5 is the best fit. It stripes data with distributed parity across at least three disks, keeps working if any one disk fails, and loses only one disk's worth of space for protection (usable capacity = (N - 1) disks).
+
+How RAID 5 works
+- Striping: data is split into blocks and spread across all disks, so reads use many disks in parallel.
+- Parity: for each stripe, one block holds parity = XOR of the data blocks in that stripe.
+- Distributed: the parity block moves to a different disk in each stripe, so no single disk becomes a bottleneck.
+
+![RAID 5 layout: data blocks striped across the disks, with the parity block for each stripe stored on a different disk](images/raid-5-gfg.png)
+
+*RAID 5 spreads both data and parity across all disks.*
+
+Rebuilding after one disk fails (XOR example)
+
+```
+ Stripe:  D1 = 1010   D2 = 0110   P = D1 XOR D2 = 1100
+ Disk with D2 fails:
+          D2 = D1 XOR P = 1010 XOR 1100 = 0110   (recovered)
+```
+
+The array keeps serving data in "degraded mode" and rebuilds the lost disk onto a new disk.
+
+Why it suits this bank
+
+| Requirement | How RAID 5 meets it |
+|---|---|
+| Keep running if one disk fails | Parity lets the system rebuild any one disk; no downtime |
+| Use storage efficiently | Only 1 disk of N is used for parity (4 disks = 75 % usable; RAID 1 gives only 50 %) |
+| Fast transaction reads | Striping reads from all disks in parallel |
+| Cost | Needs only 3+ disks; cheaper per usable GB than mirroring |
+
+Comparison with other levels
+
+| Level | Survives | Usable capacity (4 x 1 TB) | Note |
+|---|---|---|---|
+| RAID 0 | 0 disk failures | 4 TB | No protection, not suitable |
+| RAID 1 | 1 disk | 1 TB (2-disk mirror) | Safe but wastes 50 % |
+| RAID 5 | 1 disk | 3 TB | Best balance here |
+| RAID 6 | 2 disks | 2 TB | Safer for very large arrays |
+| RAID 10 | 1 per mirror pair | 2 TB | Fastest writes, but 50 % space |
+
+Points to note
+- Write penalty: each small write must read old data and old parity, then write new data and new parity (4 I/Os). For a very write-heavy OLTP system, RAID 10 gives better write speed at a higher cost.
+- During a rebuild the array is not protected; a second failure loses data. Use a hot spare and keep backups, because RAID is not a backup.
+
+## 19. A maintenance engineer is setting up a RAID 5 array with five hard drives, each having a capacity of 4 TB. What is the total usable storage capacity, and why is it not 20 TB? *[Combined Bank Assistant Engineer (IT) / AME 08.05.2026]*
+
+Answer: The usable capacity is 16 TB. It is not 20 TB because RAID 5 uses the space of one full drive (4 TB) to store parity, which is needed to rebuild the data when a drive fails.
+
+Calculation
+```
+Formula : usable capacity = (N - 1) x S
+          N = number of drives, S = size of one drive
+
+N = 5, S = 4 TB
+Raw capacity    = 5 x 4 TB       = 20 TB
+Parity space    = 1 x 4 TB       =  4 TB
+Usable capacity = (5 - 1) x 4 TB = 16 TB
+Efficiency      = 16 / 20        = 80%
+```
+
+Final answer: 16 TB usable storage.
+
+Why it is not 20 TB
+- RAID 5 cuts the data into blocks and spreads them over all the drives. This is called striping.
+- In every stripe, one block is not user data. It is a parity block, made by XOR of the other blocks in that stripe.
+- So with 5 drives, each stripe has 4 data blocks and 1 parity block. One fifth of the total space is used for parity.
+- 20 TB would be available only in RAID 0, which has no parity and loses all data if one drive fails.
+
+Layout of the five drives (D = data, P = parity)
+
+| Stripe | Drive 1 | Drive 2 | Drive 3 | Drive 4 | Drive 5 |
+|---|---|---|---|---|---|
+| 1 | D1 | D2 | D3 | D4 | P1 |
+| 2 | D5 | D6 | D7 | P2 | D8 |
+| 3 | D9 | D10 | P3 | D11 | D12 |
+| 4 | D13 | P4 | D14 | D15 | D16 |
+| 5 | P5 | D17 | D18 | D19 | D20 |
+
+- Parity is spread over all the drives. No drive is a "parity drive", but the total parity space equals one drive.
+
+How parity saves the data
+```
+D1 = 1010   D2 = 0110   D3 = 0011   D4 = 1000
+P1 = D1 XOR D2 XOR D3 XOR D4 = 0111
+
+If Drive 2 fails:
+D2 = D1 XOR D3 XOR D4 XOR P1 = 0110   (recovered)
+```
+
+Points to note
+- RAID 5 needs at least 3 drives and survives the failure of only one drive.
+- If the drives have different sizes, the smallest size is used for S.
+- The operating system may show about 14.55 TiB, because 1 TB is 10^12 bytes but 1 TiB is 2^40 bytes.
+- RAID is not a backup. A separate backup is still needed.
+
+## 20. You have 4 Hard Drives of 2TB each. Calculate usable storage for RAID 0, RAID 5, RAID 10. *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
+
+Answer: With four 2 TB drives, the usable storage is 8 TB in RAID 0, 6 TB in RAID 5, and 4 TB in RAID 10.
+
+Given: number of drives N = 4, size of each drive S = 2 TB, raw capacity = 4 x 2 = 8 TB.
+
+Calculation
+```
+RAID 0  : usable = N x S       = 4 x 2       = 8 TB
+RAID 5  : usable = (N - 1) x S = (4 - 1) x 2 = 6 TB
+RAID 10 : usable = (N / 2) x S = (4 / 2) x 2 = 4 TB
+```
+
+Why the results are different
+- RAID 0 (striping): data is only divided over the drives. No space is used for safety, so all 8 TB can be used.
+- RAID 5 (striping with parity): the space of one drive is used for parity, so 2 TB is lost. The parity is spread over all four drives.
+- RAID 10 (mirroring and striping): the drives work in two pairs. Each pair keeps two copies of the same data, so half of the space is lost.
+
+How the data is placed (A, B, C ... are data blocks, P is parity, ' is a copy)
+
+| Level | Drive 1 | Drive 2 | Drive 3 | Drive 4 |
+|---|---|---|---|---|
+| RAID 0 | A | B | C | D |
+| RAID 5 | A | B | C | P |
+| RAID 10 | A | A' | B | B' |
+
+Summary
+
+| Level | Usable | Used for safety | Efficiency | Drives that can fail |
+|---|---|---|---|---|
+| RAID 0 | 8 TB | 0 TB | 100% | 0 |
+| RAID 5 | 6 TB | 2 TB | 75% | 1 |
+| RAID 10 | 4 TB | 4 TB | 50% | 1 (2 if they are in different pairs) |
+
+Final answer: RAID 0 = 8 TB, RAID 5 = 6 TB, RAID 10 = 4 TB.
+
+Points to note
+- RAID 5 needs at least 3 drives, and RAID 10 needs at least 4 drives (an even number).
+- RAID 0 is fastest but unsafe. RAID 5 gives a good balance. RAID 10 is fast and safe but costs more space.
+- If the drives have different sizes, the smallest size is used in the formula.
+
+# Cache Memory (18)
 
 ## 1. A processor has a cache hit ratio of 90%, a cache access time of 5 ns, and a main-memory access time of 80 ns. Calculate the average memory access time, assuming a cache miss requires an additional main-memory access after the cache lookup. *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
@@ -5152,7 +6155,174 @@ Answer: The cache increases processing speed by making sure the CPU almost never
 
    *Without cache the CPU would idle for most of every memory access. With it, the great majority of accesses are hits and the processor keeps working. (Diagram: GeeksforGeeks, "Cache Memory in Computer Organization".)*
 
-# Secondary Storage (HDD vs SSD) (10)
+## 16. 5 (c) Draw the organization of the cache memory in a microprocessor system. Explain how it speeds up the execution process of instructions of a computer. 6 *[46th BCS Computer Science (971) (ET: BPSC)]*
+
+Answer: Cache memory is a small and very fast memory (SRAM) placed between the CPU and main memory. It keeps copies of recently used instructions and data. The CPU finds most of what it needs there, so it does not wait for the slow main memory.
+
+Organization of cache memory in a microprocessor system
+```
+ +------------------ Microprocessor chip ------------------+
+ |   +-------------------- Core ---------------------+     |
+ |   |        Registers + ALU + Control unit         |     |
+ |   |            |                    |             |     |
+ |   |   L1 instruction cache    L1 data cache       |     |
+ |   |            |                    |             |     |
+ |   |            +------ L2 cache ----+             |     |
+ |   +----------------------|------------------------+     |
+ |              L3 cache (shared by all cores)             |
+ +--------------------------|------------------------------+
+                            |  memory bus
+                   Main memory (DRAM)
+                            |
+                 Secondary storage (SSD / HDD)
+
+ From top to bottom: bigger, slower, cheaper per byte
+```
+
+Inside a cache
+- The cache is divided into lines. Each line has a `valid bit`, a `tag` and a `data block`.
+- The CPU address is divided into three fields:
+```
+ |     Tag      |    Index     |    Offset    |
+  which block?    which line?    which byte?
+```
+
+How a memory request works
+```
+CPU sends an address
+   -> the index selects a cache line
+   -> compare the stored tag with the address tag, check the valid bit
+        match    -> CACHE HIT : the word goes to the CPU at once
+        no match -> CACHE MISS: the block is copied from main memory into
+                    the cache, then the word goes to the CPU
+```
+
+How it speeds up execution
+- Every instruction must be fetched from memory, and many also read or write data. A fast cache makes both steps quick.
+- Temporal locality: what is used now will likely be used again soon (instructions in a loop). The second time it is a hit.
+- Spatial locality: nearby addresses are likely to be used next (array items, the next instruction). A miss brings a whole block, so the next accesses are hits.
+- Separate L1 instruction and data caches let the CPU fetch an instruction and read data at the same time, so the pipeline does not stop.
+
+Example
+```
+Average access time = hit time + miss rate x miss penalty
+Cache hit time = 2 ns, main memory penalty = 100 ns, hit rate = 95%
+Average = 2 + 0.05 x 100 = 7 ns
+Without cache = 100 ns, so memory access is about 14 times faster
+```
+
+Points to note
+- Cache works because of locality. It does not add more memory space.
+- L1 is the smallest and fastest level. L3 is the largest and slowest cache level.
+- The mapping methods are direct, fully associative and set-associative.
+
+## 17. Given, Hit- 1 nano second *[PGCB Assistant Engineer (CSE) 17.05.2024 (ET: BUET)]*
+
+Miss- 25 ns
+1% instruction miss
+5℅ data miss
+Total input data 15% Find the average access time
+
+Answer: The average access time is 1.4 ns, taking 15% of all memory accesses as data accesses and the other 85% as instruction fetches.
+
+Given
+```
+Hit time                 = 1 ns
+Miss penalty             = 25 ns
+Instruction miss rate    = 1%  = 0.01
+Data miss rate           = 5%  = 0.05
+Data accesses            = 15% = 0.15
+Instruction accesses     = 100% - 15% = 85% = 0.85
+```
+
+Formula
+```
+AMAT = Hit time + Miss rate x Miss penalty
+
+For separate instruction and data parts:
+AMAT = %instruction x (Hit time + Instruction miss rate x Miss penalty)
+     + %data        x (Hit time + Data miss rate x Miss penalty)
+```
+
+Step 1: Time for one instruction access
+```
+= 1 + 0.01 x 25
+= 1 + 0.25
+= 1.25 ns
+```
+
+Step 2: Time for one data access
+```
+= 1 + 0.05 x 25
+= 1 + 1.25
+= 2.25 ns
+```
+
+Step 3: Weighted average
+```
+AMAT = 0.85 x 1.25 + 0.15 x 2.25
+     = 1.0625 + 0.3375
+     = 1.4 ns
+```
+
+Final answer: Average access time = 1.4 ns
+
+Check with the overall miss rate
+```
+Overall miss rate = 0.85 x 0.01 + 0.15 x 0.05 = 0.0085 + 0.0075 = 0.016 (1.6%)
+AMAT              = 1 + 0.016 x 25 = 1 + 0.4 = 1.4 ns      (same result)
+```
+
+Points to note
+- 25 ns is taken as the miss penalty, that is, the extra time after the 1 ns cache check. If a question says 25 ns is the total time of a miss, use `hit rate x 1 + miss rate x 25`, which gives 1.384 ns.
+- If the 15% means "15% of the instructions are load/store", then there are 1.15 accesses per instruction and the average is `(1.25 + 0.15 x 2.25) / 1.15 = 1.38 ns`. State your assumption in the exam.
+- Data miss rate is usually higher than instruction miss rate, because instructions run one after another and in loops (good locality).
+
+## 18. 6(c) Calculate the effective memory access time of a computer where L1 cache hit ratio is 90%, L1 cache access time is 1 ns, L2 cache hit ratio is 80%, L2 cache access time is 10 ns, and main memory access time is 80 ns. *[47th BCS Computer Science (971) (ET: BPSC)]*
+
+Answer: The effective memory access time is 3.6 ns (the CPU checks L1 first, then L2, then main memory).
+
+Given
+```
+L1 hit ratio = 90%  -> L1 miss ratio = 0.10     L1 time = 1 ns
+L2 hit ratio = 80%  -> L2 miss ratio = 0.20     L2 time = 10 ns
+Main memory time = 80 ns
+```
+
+Formula
+```
+EMAT = T1 + (L1 miss) x [ T2 + (L2 miss) x Tm ]
+```
+- Every access spends `T1` in L1.
+- 10% of the accesses miss L1 and also spend `T2` in L2.
+- 20% of those miss L2 as well and also spend `Tm` in main memory.
+
+Calculation
+```
+EMAT = 1 + 0.10 x [ 10 + 0.20 x 80 ]
+     = 1 + 0.10 x [ 10 + 16 ]
+     = 1 + 0.10 x 26
+     = 1 + 2.6
+     = 3.6 ns
+```
+
+Check by adding the three cases
+
+| Case | Share of accesses | Time | Share x Time |
+|---|---|---|---|
+| Found in L1 | 0.90 | 1 ns | 0.90 |
+| Found in L2 | 0.10 x 0.80 = 0.08 | 1 + 10 = 11 ns | 0.88 |
+| Found in main memory | 0.10 x 0.20 = 0.02 | 1 + 10 + 80 = 91 ns | 1.82 |
+| Total | 1.00 | | 3.60 ns |
+
+Final answer: EMAT = 3.6 ns.
+
+Points to note
+- The 80% is the local hit ratio of L2: 80% of the accesses that reach L2, not 80% of all accesses.
+- Some books assume that all levels are searched at the same time. Then the answer is `0.9 x 1 + 0.08 x 10 + 0.02 x 80 = 3.3 ns`. The question does not say this, so use the level-by-level method and write your assumption.
+- Without cache every access would take 80 ns, so the two caches make memory about 22 times faster.
+
+# Secondary Storage (HDD vs SSD) (15)
 
 ## 1. Storage technology selection directly impacts banking operations. Server A will host the Core Banking Database. Server B will host 10 years of immutable archive data. Compare Hard Disk Drives (HDD) and Solid State Drives (SSD). *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
 
@@ -5802,7 +6972,256 @@ Answer: (Answered in English, as required for IT topics.) An `optical disc` — 
 
     - Advantages: cheap to duplicate, removable, immune to magnetic fields, and long-lived if stored properly. Disadvantages: slow (1-22 MB/s), small capacity by modern standards, and easily damaged by scratches — which is why optical media has largely been replaced by pen drives and cloud storage.
 
-# Instruction Pipelining & Hazards (10)
+## 11. ৭) (খ) একটি হার্ড ডিস্ক বিবেচনা করুন যার ২০ টি সারফেস, ১৫০ টি ট্র্যাক, ৩০ টি সেক্টর এবং প্রতিটি সেক্টরে ২০০ বাইট করে ডাটা রাখা যায়। হার্ড ডিস্কের টোটাল ধারণক্ষমতা কত? *[Nuclear Powerplant Company Bangladesh Limited (NPCBL) Junior Executive Trainee 2022 (ET: IBA)]*
+
+Answer: (Answered in English, as required for IT topics.) Total capacity = 20 x 150 x 30 x 200 = 18,000,000 bytes, which is 18 MB (about 17.17 MiB).
+
+The disk structure in simple words
+- A hard disk has one or more platters. Each side of a platter is a `surface`, and each surface has its own read/write head.
+- Each surface is divided into circles called `tracks`.
+- Each track is divided into small pieces called `sectors`.
+- Each sector holds a fixed number of bytes.
+- So the total capacity is just a multiplication of these four numbers.
+
+Given
+```
+Surfaces            = 20
+Tracks per surface  = 150
+Sectors per track   = 30
+Bytes per sector    = 200
+```
+- The question says "30 sectors". As usual in such questions, this means 30 sectors on each track, and 150 tracks on each surface.
+
+Formula
+```
+Capacity = surfaces x tracks per surface x sectors per track x bytes per sector
+```
+
+Step by step
+```
+Total tracks   = 20 x 150        = 3,000 tracks
+Total sectors  = 3,000 x 30      = 90,000 sectors
+Total bytes    = 90,000 x 200    = 18,000,000 bytes
+```
+
+Check another way
+```
+One track holds    = 30 x 200        = 6,000 bytes
+One surface holds  = 150 x 6,000     = 900,000 bytes
+Whole disk holds   = 20 x 900,000    = 18,000,000 bytes      (same result)
+```
+
+Converting the unit
+```
+18,000,000 bytes = 18,000 KB  = 18 MB          (1 KB = 1000 bytes)
+18,000,000 bytes = 17,578.125 KiB = 17.17 MiB  (1 KiB = 1024 bytes)
+```
+
+Final answer: The total capacity of the hard disk is 18,000,000 bytes = 18 MB (about 17.17 MiB).
+
+Points to note
+- Count surfaces, not platters. If a question gives platters, multiply by 2 first (each platter has two surfaces).
+- This is the raw (unformatted) capacity. After formatting, some bytes of each sector go to headers and error-checking codes, so the usable space is a little less.
+- Write the answer in bytes first, then convert. State whether you used 1000 or 1024 for KB and MB.
+
+## 12. (২) (ক) হার্ডডিস্ক কী? হার্ডডিস্ক ও ফ্লপি ডিস্কের মধ্যে পার্থক্য লিখুন। ৫ *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+Answer: A hard disk (Hard Disk Drive, HDD) is a non-volatile magnetic secondary storage device that stores data on rigid spinning platters, while a floppy disk is a small, removable, flexible magnetic disk with a very small capacity (1.44 MB for the common 3.5-inch disk).
+
+(Answered in English, as required for IT topics.)
+
+What is a hard disk
+
+A hard disk is the main permanent storage of a computer. It keeps the operating system, programs and user files. Data stays even when the power is off (non-volatile).
+
+How it is built
+- Platters: one or more rigid disks of aluminium alloy or glass, coated with magnetic material on both sides.
+- Spindle motor: spins all platters together at high speed (5,400 or 7,200 rpm in PCs, up to 15,000 rpm in servers).
+- Read/write heads: one head for each surface. They fly a tiny distance above the platter and never touch it in normal work.
+- Actuator arm: moves the heads to the right track.
+- Tracks and sectors: each surface is divided into circles (tracks), and each track into small blocks (sectors). Same-numbered tracks on all surfaces form a cylinder.
+- Sealed case: keeps dust out, because even a dust particle can damage the surface.
+
+```
+        Side view of a hard disk
+
+        spindle
+           |      actuator arm     read/write head
+           |    +================[>
+       ====|======= platter 1 ======
+           |    +================[>
+           |    +================[>
+       ====|======= platter 2 ======
+           |    +================[>
+           |
+       [ spindle motor ]  spins 5400 / 7200 rpm
+```
+
+Difference between hard disk and floppy disk
+
+| Point | Hard disk | Floppy disk |
+|---|---|---|
+| Disk material | Rigid metal (aluminium) or glass platters | Thin, flexible plastic (Mylar) disk |
+| Number of disks | Usually several platters (disk pack) | Only one disk |
+| Capacity | Very large: hundreds of GB to many TB | Very small: 360 KB to 1.44 MB (2.88 MB at most) |
+| Speed (rotation) | 5,400 to 15,000 rpm, spins all the time | About 300 rpm, spins only while reading or writing |
+| Access time | Fast (a few milliseconds) | Slow (more than 100 ms) |
+| Head position | Head flies above the surface, no contact | Head touches the disk surface |
+| Location | Fixed inside the computer, sealed case | Removable, carried from one PC to another |
+| Portability | Not easy to carry (internal) | Very easy to carry |
+| Reliability | High, sealed from dust | Low, easily damaged by dust, heat and magnets |
+| Cost per byte | Very low | High (tiny capacity) |
+| Current use | Still widely used as main secondary storage | Obsolete, replaced by USB flash drives |
+
+Example
+A common 3.5-inch high-density floppy has 2 sides, 80 tracks per side, 18 sectors per track and 512 bytes per sector:
+
+```
+Capacity = 2 x 80 x 18 x 512 = 1,474,560 bytes
+         = 1,440 KB  (called "1.44 MB")
+```
+
+A normal 1 TB hard disk can hold about 678,000 such floppies.
+
+Points to note
+- Both are magnetic and non-volatile storage, and both use tracks and sectors.
+- The hard disk is fixed and fast; the floppy disk is removable, slow and tiny.
+- "1.44 MB" floppy really means 1,440 KB (1,474,560 bytes), a common exam trap.
+
+## 13. What is block and page? Draw simple block and page diagram in SSD (Solid State Drive). *[Sonali and Developement Bank Senior Officer (IT) 03.11.2020]*
+
+Answer: In an SSD, a page is the smallest unit that can be read or written. A block is a group of many pages, and it is the smallest unit that can be erased.
+
+| Point | Page | Block |
+|---|---|---|
+| Meaning | Smallest read/write unit | Smallest erase unit |
+| Made of | Many NAND flash memory cells | Many pages |
+| Typical size | 4 KB to 16 KB | A few hundred KB to several MB |
+| Operation | Read, write (program) | Erase |
+
+Diagram of blocks and pages in an SSD
+```
+                     NAND FLASH CHIP
++--------------------------+  +--------------------------+
+|         BLOCK 0          |  |         BLOCK 1          |
+|  +--------------------+  |  |  +--------------------+  |
+|  | Page 0    (16 KB)  |  |  |  | Page 0    (16 KB)  |  |
+|  +--------------------+  |  |  +--------------------+  |
+|  | Page 1    (16 KB)  |  |  |  | Page 1    (16 KB)  |  |
+|  +--------------------+  |  |  +--------------------+  |
+|  | ...                |  |  |  | ...                |  |
+|  +--------------------+  |  |  +--------------------+  |
+|  | Page 255  (16 KB)  |  |  |  | Page 255  (16 KB)  |  |
+|  +--------------------+  |  |  +--------------------+  |
++--------------------------+  +--------------------------+
+   read / write : one page       erase : one whole block
+```
+
+Size example
+```
+Page size       = 16 KB
+Pages per block = 256
+Block size      = 256 x 16 KB = 4096 KB = 4 MB
+```
+
+What happens when data is changed
+- A page that already has data cannot be written over directly. It must be erased first.
+- But the SSD can erase only a full block, not one page.
+- So the SSD writes the new data to a free page and marks the old page as invalid.
+- Later, garbage collection copies the good pages to another block and erases the whole old block.
+
+Simple example: a page is like one page of a notebook written in permanent ink. You can write on a blank page, but to clean one page you must clean the full notebook.
+
+Points to note
+- Sizes differ from model to model. Older SSDs used 4 KB pages with 128 or 256 KB blocks.
+- Each block can be erased only a limited number of times, so the SSD spreads the writes over all blocks (wear levelling).
+
+## 14. Consider a hard disk with: 4 surfaces, 64 tracks/surface, 128 sectors/track, 256 ytes/sector, what is the capacity of the hard disk? *[Janata Bank Assistant System Administrator 2021 (ET: N/A)]*
+
+Answer: The capacity of the hard disk is 8,388,608 bytes, which is 8 MB.
+
+Given
+- Surfaces = 4
+- Tracks per surface = 64
+- Sectors per track = 128
+- Bytes per sector = 256 (the question prints "ytes/sector", which means bytes/sector)
+
+Formula
+```
+Capacity = surfaces x tracks per surface x sectors per track x bytes per sector
+```
+
+Why we multiply: a disk has surfaces, each surface has tracks, each track has sectors, and each sector stores a fixed number of bytes.
+
+Step by step
+```
+Bytes in one track   = 128 x 256          = 32,768 bytes      (32 KB)
+Bytes in one surface = 64 x 32,768        = 2,097,152 bytes   (2 MB)
+Bytes in the disk    = 4 x 2,097,152      = 8,388,608 bytes   (8 MB)
+```
+
+Quick check with powers of 2
+```
+4 x 64 x 128 x 256 = 2^2 x 2^6 x 2^7 x 2^8
+                   = 2^(2+6+7+8)
+                   = 2^23 bytes
+                   = 2^3 x 2^20 bytes
+                   = 8 MB
+```
+
+Final answer: 8,388,608 bytes = 8 MB
+
+Points to note
+- Here 1 MB = 2^20 = 1,048,576 bytes. With 1 MB = 10^6 bytes, the answer is about 8.39 MB.
+- Use the number of surfaces, not the number of platters. If a question gives double-sided platters, surfaces = platters x 2.
+- Powers of 2 are the fastest way to do this sum in the exam: just add the powers.
+
+## 15. Consider a disk with a sector size of 512 bytes, 2000 tracks pér surface, 50 sectors per track, five double-sided platters, and average seek time of 10 msec. What is the capacity of a track in bytes? What is the capacity of each surface? What is the capacity of the disk? *[Combined Bank Senior Officer (IT) 31.01.2022]*
+
+Answer: The capacity of a track is 25,600 bytes, the capacity of each surface is 51,200,000 bytes, and the capacity of the disk is 512,000,000 bytes (512 MB).
+
+Given
+- Sector size = 512 bytes
+- Tracks per surface = 2000
+- Sectors per track = 50
+- Platters = 5, double-sided, so surfaces = 5 x 2 = 10
+- Average seek time = 10 msec (not needed for capacity)
+
+Capacity of a track
+```
+Track capacity = bytes per sector x sectors per track
+               = 512 x 50
+               = 25,600 bytes  (25 KB, with 1 KB = 1024 bytes)
+```
+
+Capacity of each surface
+```
+Surface capacity = track capacity x tracks per surface
+                 = 25,600 x 2000
+                 = 51,200,000 bytes  (51.2 MB)
+```
+
+Capacity of the disk
+```
+Disk capacity = surface capacity x number of surfaces
+              = 51,200,000 x (5 x 2)
+              = 512,000,000 bytes  (512 MB)
+```
+
+Final answer
+
+| Part | Bytes | In KB (1 KB = 1024 bytes) |
+|---|---|---|
+| Track | 25,600 | 25 KB |
+| Surface | 51,200,000 | 50,000 KB |
+| Disk | 512,000,000 | 500,000 KB |
+
+Points to note
+- MB values above use 1 MB = 10^6 bytes. With 1 MB = 2^20 bytes, the surface is about 48.83 MB and the disk is about 488.28 MB.
+- "Double-sided" means both sides of a platter store data. Forgetting to multiply by 2 is the most common mistake.
+- The seek time is extra information here. It is used for access time (seek time + rotational delay + transfer time), not for capacity.
+
+# Instruction Pipelining & Hazards (12)
 
 ## 1. Why do modern processor designs favor a multi-stage pipelined approach over a single-cycle implementation? [SO IT 25-07-2026]
 
@@ -6134,7 +7553,7 @@ Answer: Multiprocessor versus multicomputer system
    ```
    - Hazards limit the gain: `structural` (two stages want the same unit), `data` (a result is not ready yet — fixed by forwarding or a stall) and `control` (a branch changes the flow — fixed by branch prediction).
 
-## 5. 6.1 Why do modern processor designs favor a multi-stage pipelined approach over a single-cycle implementation? *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
+## 5. 6.1 Why do modern processor designs favor a multi-stage pipelined approach over a single-cycle implementation? *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)], [Combined Bank Assistant Engineer (IT) / AME 24.01.2026]*
 
 Answer: A `single-cycle` design completes one whole instruction per clock cycle, so the clock period must cover the `slowest` instruction. A `pipelined` design splits the instruction into stages and overlaps consecutive instructions, so the clock period need only cover the `slowest stage`.
 
@@ -6603,7 +8022,132 @@ Answer: What pipelining is
 
    *An instruction in machine code splits into an **opcode** (what to do) and **operands** (what to do it to). The pipeline decodes that split in the ID stage. (Diagram: GeeksforGeeks, "Instruction Pipelining".)*
 
-# Assembly Language & Addressing Modes (8)
+## 11. Explain the graphical representation of instruction pipeline in computer architecture. How does pipelining improve CPU performance? Illustrate with a labeled diagram. *[Dutch Bangla Bank MTO Card Operation 16.02.2024 (ET: BUET)]*
+
+Answer: An instruction pipeline splits the work of an instruction into stages and runs a different instruction in each stage at the same time. Its graphical form is the space-time diagram, which shows the stages on one side and the clock cycles on the other. Pipelining improves CPU performance because, once the pipe is full, one instruction finishes in every clock cycle.
+
+The four common stages
+- IF (Instruction Fetch): read the instruction from memory.
+- ID (Instruction Decode): understand the instruction and read the registers.
+- EX (Execute): the ALU does the work.
+- WB (Write Back): save the result in a register.
+
+Block diagram
+```
+               Stage 1      Stage 2      Stage 3      Stage 4
+               +------+     +------+     +------+     +------+
+ Instruction   |      |     |      |     |      |     |      |
+ memory -----> |  IF  |-[R]-|  ID  |-[R]-|  EX  |-[R]-|  WB  |---> Result
+               |      |     |      |     |      |     |      |
+               +------+     +------+     +------+     +------+
+                         ^            ^            ^
+                         |            |            |
+ Clock ------------------+------------+------------+
+
+ [R] = pipeline register: holds the output of one stage for the next stage
+```
+
+Space-time diagram (5 instructions, 4 stages)
+```
+ Clock cycle ->  1    2    3    4    5    6    7    8
+ I1              IF   ID   EX   WB
+ I2                   IF   ID   EX   WB
+ I3                        IF   ID   EX   WB
+ I4                             IF   ID   EX   WB
+ I5                                  IF   ID   EX   WB
+                                ^
+                                pipe is full from cycle 4:
+                                one instruction finishes in every cycle
+```
+- Read across a row to follow one instruction through its stages.
+- Read down a column to see what the CPU does in one cycle. In cycle 4, it writes back I1, executes I2, decodes I3 and fetches I4.
+
+![Two charts comparing pipelined execution, where two instructions finish in five clock cycles, with non-pipelined execution, where they need eight](images/pipelining-gfg.webp)
+
+*With pipelining, two instructions finish in 5 cycles. Without it, they need 8 cycles.*
+
+How pipelining improves performance
+```
+ k = number of stages,  n = number of instructions
+
+ Without pipeline = n x k        cycles
+ With pipeline    = k + (n - 1)  cycles
+ Speed-up         = (n x k) / (k + n - 1)
+```
+
+| Instructions (k = 4) | Without pipeline | With pipeline | Speed-up |
+|---|---|---|---|
+| n = 5 | 20 cycles | 8 cycles | 2.5 times |
+| n = 100 | 400 cycles | 103 cycles | 3.88 times |
+
+- Higher throughput: more instructions finish per second.
+- Better use of hardware: the fetch unit, decoder and ALU do not sit idle.
+- Shorter clock cycle: each stage does a small job, so the clock can run faster.
+- For a very large `n`, the speed-up comes close to `k`, the number of stages.
+
+Points to note
+- Pipelining does not make a single instruction faster. It increases the number of instructions finished per unit of time.
+- Real speed-up is lower because of hazards: structural (two stages need the same hardware), data (a result is not ready yet) and control (a branch changes the path).
+
+## 12. 4(a)What do you mean by pipelining? Describe briefly different kinds of hazards that decrease the performance of a pipelined processor. 3+5=8 *[BPSC (Ministry) Assistant Maintenance Engineer 2022 (ET: BPSC)]*
+
+Answer: Pipelining is a technique where the CPU works on several instructions at the same time by dividing each instruction into small stages. When one instruction moves to the next stage, another instruction enters behind it. A hazard is a situation that stops the next instruction from running in its proper clock cycle. There are three kinds: structural, data and control hazards.
+
+Pipelining
+- Common five stages: `IF` (instruction fetch), `ID` (decode), `EX` (execute), `MEM` (memory access), `WB` (write back).
+```
+Cycle :   1    2    3    4    5    6    7
+I1    :  IF   ID   EX   MEM  WB
+I2    :       IF   ID   EX   MEM  WB
+I3    :            IF   ID   EX   MEM  WB
+```
+- 3 instructions finish in 7 cycles. Without a pipeline they need 3 x 5 = 15 cycles.
+- Pipelining does not make one instruction faster. It increases throughput (instructions finished per unit time).
+
+Hazards
+
+(a) Structural hazard
+- Two instructions need the same hardware in the same cycle.
+- Example: one memory is used for both code and data. I1 reads data in `MEM` while I4 wants to fetch in `IF`.
+- Solution: separate instruction and data caches, more hardware units, or a stall.
+
+(b) Data hazard
+- An instruction needs a result that an earlier instruction has not written yet.
+```
+ADD R1, R2, R3     ; R1 = R2 + R3
+SUB R4, R1, R5     ; needs the new R1 too early
+```
+
+| Type | Meaning | What goes wrong |
+|---|---|---|
+| RAW (read after write) | True dependency, the most common | I2 reads before I1 writes |
+| WAR (write after read) | Anti dependency | I2 writes before I1 reads |
+| WAW (write after write) | Output dependency | I2 writes before I1 writes |
+
+- WAR and WAW do not occur in the simple five-stage pipeline. They appear when instructions finish out of order.
+- Solution: forwarding (bypassing), stall, instruction reordering, register renaming (for WAR and WAW).
+
+(c) Control (branch) hazard
+- After a branch or jump, the CPU does not yet know which instruction comes next. Wrongly fetched instructions must be thrown away.
+```
+BEQ R1, R2, L1     ; is the branch taken or not?
+ADD R3, R4, R5     ; already fetched, may be wrong
+```
+- Solution: branch prediction, delayed branch, early branch decision.
+
+How hazards decrease performance
+```
+Speedup = number of stages / (1 + stall cycles per instruction)
+
+5 stages, no stall                          : 5 / 1    = 5
+5 stages, 0.25 stall cycle per instruction  : 5 / 1.25 = 4
+```
+- Every stall (bubble) is a lost cycle, so the real speedup is less than the number of stages.
+
+Points to note
+- A load followed at once by an instruction that uses the loaded value needs one stall even with forwarding.
+
+# Assembly Language & Addressing Modes (9)
 
 ## 1. (a) চয়ন করুন: (i) Propagation delay; (ii) Transmission delay;
    (b) SIMD instruction এর সংক্ষিপ্ত বর্ণনা লিখুন: MOV AX, A334H এবং MOV AX, [A334H] *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
@@ -7268,6 +8812,61 @@ Answer: LDS — Load pointer using DS
    | `TEST` | Logical compare | dest AND src, result discarded | SF, ZF, PF set; CF, OF cleared |
    | `CLD` | Clear direction flag | DF <- 0, string ops go forward | DF only |
 
+## 9. 5 (b)What is an addressing mode? Describe the following addressing modes: 6 *[46th BCS Computer Science (971) (ET: BPSC)]*
+**(i) Immediate**
+**(ii) Direct**
+**(ii) Indirect**
+**(iv) Register**
+**(v) Indexed**
+
+Answer: An addressing mode is the way an instruction tells the CPU where its operand (data) is. The operand may be inside the instruction, in a register, or in memory. The final memory address of the operand is called the effective address (EA).
+
+To compare the five modes, use this small machine state:
+```
+Register R1 = 400      Index register XR = 100
+Memory: M[400] = 700   M[500] = 800   M[700] = 900
+Address field of the instruction = 400
+```
+
+(i) Immediate addressing
+- The operand itself is written in the instruction.
+- Example: `LOAD #25` puts the number 25 in the accumulator.
+- No memory access is needed for the data, so it is fast. But the value is fixed and its size is limited. It is used for constants.
+
+(ii) Direct addressing
+- The instruction holds the memory address of the operand. `EA = A`.
+- Example: `LOAD 400` loads `M[400] = 700`.
+- One memory access is needed. It is simple, but the address field limits the memory range.
+
+(iii) Indirect addressing
+- The instruction holds the address of a place that contains the real address. `EA = M[A]`.
+- Example: `LOAD (400)`. First read `M[400] = 700`, then read `M[700] = 900`. The operand is 900.
+- Two memory accesses are needed, so it is slower. But it can reach a large memory and is used for pointers.
+
+(iv) Register addressing
+- The operand is in a CPU register.
+- Example: `LOAD R1` copies 400 (the value in `R1`).
+- No memory access, so it is very fast. But the number of registers is small.
+
+(v) Indexed addressing
+- The address field and an index register are added. `EA = A + XR`.
+- Example: `LOAD 400(XR)`. `EA = 400 + 100 = 500`, so the operand is `M[500] = 800`.
+- Used for arrays: keep the base address fixed and increase the index.
+
+Summary
+
+| Mode | Effective address | Operand in the example | Memory accesses for data |
+|---|---|---|---|
+| Immediate | none (data in the instruction) | 25 | 0 |
+| Direct | A | 700 | 1 |
+| Indirect | M[A] | 900 | 2 |
+| Register | none (data in register R) | 400 | 0 |
+| Indexed | A + XR | 800 | 1 |
+
+Points to note
+- The question prints "(ii)" twice; the second one is (iii) Indirect.
+- The 8086 has no memory-indirect mode for data. It uses register indirect, such as `MOV AX, [BX]`, where the register holds the address and one memory access is needed.
+
 # CPU Performance & Instruction Cycle (8)
 
 ## 1. A processor operates at a clock frequency of 500 MHz. The instruction mix for a benchmark program is given below. (i) Calculate the total CPU execution time. (ii) Calculate the processor performance in Million Instructions Per Second (MIPS). *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
@@ -7770,7 +9369,7 @@ Answer: Microprocessor speed depends on several factors together, not clock freq
 
    - Summary: `Speed = clock x IPC x cores`, all bounded by how fast the cache/memory can feed the processor.
 
-# Multi-Core & Multi-Threading (5)
+# Multi-Core & Multi-Threading (7)
 
 ## 1. Core vs thread in networking? *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 CMPCT 1450 (ET: N/A)]*
 
@@ -7851,7 +9450,7 @@ Answer: (Answered in English, as required for IT topics.) The `i5` and `i7` labe
    - More cores/threads give real parallelism (biggest factor for encoding, compiling, virtualisation); hyper-threading adds ~20-30% by keeping execution units busy during memory stalls; a larger L3 raises the hit ratio (an L3 hit costs ~40 cycles vs ~200 for main memory), and the higher TDP funds the extra cores/clocks but needs better cooling.
    - Two warnings: the tier is `not a generation` — a newer i5 usually beats an older i7, so the generation digits (e.g. `i5-13600K`) matter more than the tier; and exact figures vary by generation, but the principle holds — i7 means more cores, threads, cache and clock, at higher power and price.
 
-## 3. What is Hyper threading? What is the use of it? *[BOF Assistant Programmer 2022 CMPCT 733 (ET: MIST)]*
+## 3. What is Hyper threading? What is the use of it? *[BOF Assistant Programmer 2022 CMPCT 733 (ET: MIST)], [Pubali Bank Limited Hardware Engineer 18.03.2023 (ET: N/A)]*
 
 Answer: What hyper-threading is
    - `Hyper-Threading (HTT)` is Intel's implementation of `Simultaneous Multithreading (SMT)`. One physical core presents itself to the OS as `two logical processors`, interleaving two threads at once — only the architectural state (registers, PC) is duplicated; the ALUs, FPU, cache and branch predictor are shared.
@@ -7999,7 +9598,109 @@ Answer: (Answered in English, as required for IT topics.) An Intel `Core i7` pro
 
    - The point to state clearly: the `generation number matters more than the tier`. An `i7-4770` (4th generation, 2013) is comfortably beaten by an `i5-13600` (13th generation, 2022), because a decade of architectural improvement outweighs the tier difference. When comparing processors, always read the generation digits first.
 
-# RISC vs CISC Architecture (4)
+## 6. (৩)(খ) অ্যারে প্রসেসর কি? এর বৈশিষ্ট্য সমূহ এবং প্রকারভেদ আলোচনা করুন। *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+Answer: (Answered in English, as required for IT topics.) An array processor is a processor that does the same calculation on a large array (vector or matrix) of data at the same time, using many processing elements that work in parallel. It has two types: the attached array processor and the SIMD array processor.
+
+In simple words: a normal CPU adds two arrays one pair at a time. An array processor gives each pair to a separate small processor, so all the additions happen together, for example `C[i] = A[i] + B[i]` for every `i` in one step.
+
+Features of an array processor
+- Works on `vectors` and `matrices`: one instruction acts on many data items.
+- Has many identical `processing elements (PEs)` working in `parallel`.
+- Each PE has its own ALU, floating-point unit, registers and `local memory`.
+- A common control unit sends the same instruction to all PEs (`SIMD` style).
+- Very fast for numerical work such as matrix multiplication, image and signal processing, weather simulation.
+- Can be a separate unit attached to a host computer, or built into the computer itself.
+- Not useful for ordinary programs that cannot be written in vector or matrix form.
+
+Type 1: Attached array processor
+- An extra processor connected to a general-purpose host computer to speed up numerical jobs.
+- The host sees it as an external I/O device; it is a "back-end" machine controlled by the host.
+- It has an I/O interface to the host and its own fast local memory linked to main memory.
+- Many functional units inside it work in parallel (often pipelined).
+
+```
++---------------------+           +----------------------------+
+| General-purpose     |   I/O     | Attached array processor   |
+| host computer (CPU) |<--------->| (parallel functional units)|
++----------+----------+ interface +-------------+--------------+
+           |                                   |
+     +-----+------+   high-speed bus    +------+------+
+     | Main memory|<------------------->| Local memory|
+     +------------+                     +-------------+
+```
+
+Type 2: SIMD array processor
+- SIMD = `Single Instruction, Multiple Data`.
+- One `master control unit` decodes each instruction and sends the same control signal to all PEs.
+- Each PE takes its own operands from its local memory and runs the same instruction on different data.
+- Scalar and program-control instructions are done by the master control unit itself.
+- Best-known example: ILLIAC IV.
+
+```
+              +------------------------+
+              |  Master control unit   |
+              +-----------+------------+
+                          | same instruction
+      +---------+---------+---------+---------+
+      |         |         |         |         |
+    +---+     +---+     +---+     +---+
+    |PE1|     |PE2|     |PE3| ... |PEn|
+    +---+     +---+     +---+     +---+
+      |         |         |         |
+    +---+     +---+     +---+     +---+
+    |M1 |     |M2 |     |M3 | ... |Mn |   (local memories)
+    +---+     +---+     +---+     +---+
+```
+
+| Point | Attached array processor | SIMD array processor |
+|---|---|---|
+| Position | Separate unit beside a host computer | A complete computer of many PEs |
+| Control | Driven by the host CPU | Driven by its own master control unit |
+| Parallelism | Parallel/pipelined functional units | Many identical PEs on different data |
+| Example use | Speeding up numerical jobs of a host | Vector and matrix computing (ILLIAC IV) |
+
+Points to note
+- Array processor = SIMD in Flynn's classification.
+- A vector processor uses deep pipelines on one unit; an array processor uses many PEs side by side.
+
+## 7. Why Heterogeneous Multicore Processor (HMP) gaining more popularity? *[Sonali and Developement Bank Senior Officer (IT) 03.11.2020]*
+
+Answer: A Heterogeneous Multicore Processor (HMP) puts different kinds of cores on one chip, for example a few fast "big" cores and several slow but power-saving "LITTLE" cores. It is becoming popular because each task can run on the core that suits it, so the chip gives high performance when needed and saves a lot of power the rest of the time.
+
+What is an HMP
+- A homogeneous multicore chip has identical cores (all cores the same).
+- A heterogeneous multicore chip has cores of different size, speed or type, for example `big` cores + `LITTLE` cores (ARM big.LITTLE), or `P-cores` (performance) + `E-cores` (efficiency) in Intel hybrid chips. A CPU + GPU + NPU on one chip is also heterogeneous.
+- The operating system `scheduler` sends heavy tasks (gaming, video editing) to big cores, and light tasks (music, notifications, background sync) to LITTLE cores.
+
+```
++--------------------------- One chip (SoC) ---------------------------+
+|  +--------+ +--------+        +------+ +------+ +------+ +------+     |
+|  | big    | | big    |        |LITTLE| |LITTLE| |LITTLE| |LITTLE|     |
+|  | core   | | core   |        | core | | core | | core | | core |     |
+|  +--------+ +--------+        +------+ +------+ +------+ +------+     |
+|   fast, high power             slow, very low power                  |
+|                 shared cache / memory, OS scheduler                  |
++----------------------------------------------------------------------+
+```
+
+Why it is gaining popularity
+- Power saving: most of the time a phone or laptop does light work. Running it on LITTLE cores saves a lot of energy; ARM reports CPU power savings of 50% or more for many tasks.
+- Longer battery life: users want more performance, but battery capacity grows slowly. HMP closes this gap, so almost every modern smartphone uses it.
+- High peak performance: big cores are still there for heavy work, so speed is not lost.
+- Less heat (thermal limit): a chip can only get rid of a limited amount of heat. Using small cores for small jobs keeps the chip cool and avoids throttling.
+- Better performance per watt and per chip area: small cores give more work per unit of power and silicon.
+- Right core for the right job: special cores (GPU, NPU for AI, DSP) do their own jobs much faster and more efficiently than general cores.
+- Wide support: Android, iOS, Windows 11 and Linux schedulers now understand mixed cores, so software can use HMP without changes.
+
+Example
+- While you read a web page, only LITTLE cores run. When you open a 3D game, the scheduler moves the game to big cores. When you close it, work moves back to LITTLE cores and the big cores sleep.
+
+Points to note
+- Homogeneous = same cores; heterogeneous = different cores on one chip.
+- Main challenge: the scheduler must decide well which task goes to which core; a bad decision wastes power or slows the task.
+
+# RISC vs CISC Architecture (5)
 
 ## 1. RISC stand for __________? Write two characteristics of it's? *[BARI Assistant Maintenance Engineer 10.05.2024 CMPCT 1462 (ET: N/A)]*
 
@@ -8057,7 +9758,7 @@ Answer: `RISC` stands for `Reduced Instruction Set Computer`.
 
    *"Reduced" refers to the **complexity of each instruction**, not to their number. Two defining characteristics: a **load/store architecture** (only those two instructions touch memory) and **fixed-length instructions** that decode in one cycle. (Diagram: GeeksforGeeks, "Computer Organization | RISC and CISC".)*
 
-## 2. Difference between RISC and CISC. *[NPCBL Executive Trainee (IT) 2022 CMPCT 644 (ET: BUET)]*
+## 2. Difference between RISC and CISC. *[NPCBL Executive Trainee (IT) 2022 CMPCT 644 (ET: BUET)], [47th BCS Computer Science (971) (ET: BPSC)]*
 
 Answer: `RISC` (Reduced Instruction Set Computer) uses a small set of simple, uniform instructions; `CISC` (Complex Instruction Set Computer) uses a large set of powerful, varied ones.
 
@@ -8181,6 +9882,51 @@ Answer: `CISC` and `RISC` are the two design philosophies for a processor's inst
    ![A table-style comparison of RISC and CISC processor characteristics](images/risc-vs-cisc-gfg.webp)
 
    *Modern reality blurs the line: x86 chips are CISC on the outside but translate instructions into RISC-like micro-operations internally. (Diagram: GeeksforGeeks, "Computer Organization | RISC and CISC".)*
+
+## 5. A cloud service provider must choose between ARM-based processors and x86 processors for a new data center deployment. Compare the RISC and CISC architectures and recommend the most suitable option for large-scale cloud infrastructure. *[Combined Bank Assistant Database Administrator 08.05.2026]*
+
+Answer: ARM processors use the RISC design (small set of simple instructions), and x86 processors use the CISC design (large set of complex instructions). For large-scale cloud infrastructure, ARM-based (RISC) processors are the recommended main choice, because they give more work per watt and lower running cost. A smaller group of x86 servers should be kept for old software that runs only on x86.
+
+RISC and CISC in simple words
+- RISC (Reduced Instruction Set Computer): each instruction does one small job. A big job needs more instructions, but each one is fast and easy to pipeline.
+- CISC (Complex Instruction Set Computer): one instruction can do several jobs, such as read from memory, add, and write back. The program is shorter, but the hardware is more complex.
+
+![CISC control unit with micro-program memory beside a RISC control unit with a simple instruction decoder](images/risc-vs-cisc-gfg.webp)
+
+*CISC breaks an instruction into micro-instructions, while RISC decodes simple instructions directly.*
+
+Comparison
+
+| Point | RISC (ARM) | CISC (x86) |
+|---|---|---|
+| Instructions | Few and simple | Many and complex |
+| Instruction length | Fixed (4 bytes in 64-bit ARM) | Variable (1 to 15 bytes) |
+| Memory access | Only load and store instructions use memory | Many instructions can use memory directly |
+| Registers | More (31 general registers in 64-bit ARM) | Fewer (16 in x86-64) |
+| Control unit | Mostly hardwired, simple decoder | Micro-program for complex instructions, complex decoder |
+| Power use | Usually lower | Usually higher |
+| Software support | Growing fast (Linux, containers, Java, Python) | Widest, including old and Windows software |
+| Cloud examples | AWS Graviton, Azure Cobalt, Google Axion | Intel Xeon, AMD EPYC |
+
+Why ARM (RISC) suits a large cloud data center
+- Lower power: thousands of servers run all day. Less power per server means a smaller electricity bill and less cooling.
+- Better price for performance: AWS states that its ARM-based Graviton servers give up to 40% better price-performance than similar x86 servers.
+- More cores: simple cores are small, so many can be put on one chip. This suits web servers, microservices and containers.
+- Own design: a cloud company can license ARM and design its own chip.
+
+When x86 is still needed
+- Old or closed software that is available only for x86.
+- Windows-based or special applications that are tuned for x86.
+
+Recommendation
+- Use ARM servers as the main platform for web, microservice, container and open-source database workloads.
+- Keep an x86 pool for old applications.
+- Test the real workload on both before buying, and rebuild the software for ARM64.
+
+Points to note
+- Software compiled for x86 does not run directly on ARM. It must be recompiled, or a multi-architecture container image must be used.
+- Modern x86 chips change complex instructions into small RISC-like micro-operations inside, so the difference today is smaller than before.
+- The 40% figure is the seller's claim. The real result depends on the workload.
 
 # 8085 Microprocessor & Edge Computing (3)
 

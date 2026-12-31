@@ -1,7 +1,7 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 83 questions
+**Table of Contents** — 7 subtopics · 84 questions
 
-- [HTML, XML & Web Fundamentals (28)](#html-xml--web-fundamentals-28)
+- [HTML, XML & Web Fundamentals (29)](#html-xml--web-fundamentals-29)
 - [PHP & Server-Side (12)](#php--server-side-12)
 - [Scripting & JavaScript (11)](#scripting--javascript-11)
 - [Web Services & APIs (11)](#web-services--apis-11)
@@ -17,7 +17,7 @@
 
 ---
 
-## HTML, XML & Web Fundamentals (28)
+## HTML, XML & Web Fundamentals (29)
 
 1. **Which HTML tag is used to create a hyperlink?** *[Combined Bank Assistant Programmer 31.10.2026 NPU PreliAna 768]*  
    (a) \<link>  
@@ -1080,6 +1080,59 @@
    | Errors | browser forgives | must be well-formed |
 
    - XML is checked against a **DTD** or **XML Schema (XSD)**; it is transformed with **XSLT** and queried with **XPath / XQuery**.
+
+   </blockquote>
+   </details>
+
+29. **What is the full form of HTML?** *[Combined Bank Officer (IT) 27.07.2026 (ET: BIBM)]*  
+   A) Hyper Transfer Markup Language  
+   B) Hyperlink Text Management Language  
+   C) High Text Markup Language  
+   D) HyperText Markup Language
+
+   answer: D — HyperText Markup Language  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: D) HyperText Markup Language.** HTML stands for **HyperText Markup Language**. It is the standard language used to build the structure of a web page.
+
+   **What each word means**
+
+   | Word | Meaning |
+   |---|---|
+   | **HyperText** | Text that holds links (hyperlinks) to other pages or files. You click it and jump to another place. |
+   | **Markup** | Tags such as `<p>`, `<h1>`, `<a>` that "mark" each part of the content (paragraph, heading, link). |
+   | **Language** | A fixed set of rules (tags and attributes) that the browser understands. |
+
+   **Simple explanation**
+
+   - HTML tells the browser **what** each part of a page is: this is a heading, this is a paragraph, this is an image, this is a link.
+   - HTML is a **markup language**, not a programming language. It has no loops, no conditions and no calculations.
+   - **CSS** decides how the page looks (colour, size, layout). **JavaScript** adds behaviour (clicks, pop-ups, live changes).
+   - **Tim Berners-Lee** created HTML at CERN around 1989-1991, along with HTTP and the URL. The current version is the **HTML5 Living Standard**, kept by WHATWG.
+
+   A tiny example:
+
+   ```html
+   <h1>Welcome</h1>
+   <p>Visit our <a href="https://example.com">site</a>.</p>
+   ```
+
+   **Why the other options are wrong**
+
+   - **A) Hyper Transfer Markup Language** - "Transfer" belongs to **HTTP** (HyperText Transfer Protocol), not to HTML. Mixing these two is a common exam trap.
+   - **B) Hyperlink Text Management Language** - not a real expansion. HTML is not about "management".
+   - **C) High Text Markup Language** - "High" is wrong; the H stands for **Hyper** (meaning "linked").
+
+   **Remember for the exam**
+
+   - HTML = HyperText **Markup** Language (structure of a page).
+   - HTTP = HyperText **Transfer** Protocol (carries the page from server to browser, port 80; HTTPS port 443).
+   - XML = eXtensible Markup Language; XHTML = eXtensible HyperText Markup Language.
+   - CSS = Cascading Style Sheets; URL = Uniform Resource Locator; WWW = World Wide Web.
+   - HTML files end in `.html` or `.htm`; every page starts with `<!DOCTYPE html>`.
 
    </blockquote>
    </details>

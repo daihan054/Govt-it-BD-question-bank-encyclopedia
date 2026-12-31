@@ -1,9 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 132 questions
+**Table of Contents** — 10 subtopics · 144 questions
 
-- [OOP Concepts (Inheritance & Polymorphism) (56)](#oop-concepts-inheritance--polymorphism-56)
-- [Java Programming & Methods (19)](#java-programming--methods-19)
-  - [Java/C# Coding Exercises (12)](#javac-coding-exercises-12)
+- [OOP Concepts (Inheritance & Polymorphism) (63)](#oop-concepts-inheritance--polymorphism-63)
+- [Java Programming & Methods (21)](#java-programming--methods-21)
+  - [Java/C# Coding Exercises (14)](#javac-coding-exercises-14)
   - [Java Platform Concepts (JVM/JDK/JRE/GC) (7)](#java-platform-concepts-jvmjdkjregc-7)
 - [Class Design & Object-Oriented Modeling (12)](#class-design--object-oriented-modeling-12)
 - [OOP Concepts (Inheritance, Polymorphism, Encapsulation) (11)](#oop-concepts-inheritance-polymorphism-encapsulation-11)
@@ -12,17 +12,17 @@
   - [Math & Aptitude Problems (2)](#math--aptitude-problems-2)
   - [General English Essay (1)](#general-english-essay-1)
 - [Output Tracing & Recursion (10)](#output-tracing--recursion-10)
-- [Constructors & Destructors (8)](#constructors--destructors-8)
-- [Encapsulation & Access Modifiers (7)](#encapsulation--access-modifiers-7)
+- [Constructors & Destructors (9)](#constructors--destructors-9)
+- [Encapsulation & Access Modifiers (8)](#encapsulation--access-modifiers-8)
 - [Exception Handling (4)](#exception-handling-4)
-- [C++ OOP Concepts & Friend Functions (3)](#c-oop-concepts--friend-functions-3)
+- [C++ OOP Concepts & Friend Functions (4)](#c-oop-concepts--friend-functions-4)
 - [Interfaces & Abstract Classes (2)](#interfaces--abstract-classes-2)
 
 <!-- TOC END -->
 
 ---
 
-# OOP Concepts (Inheritance & Polymorphism) (56)
+# OOP Concepts (Inheritance & Polymorphism) (63)
 
 ## 1. What is compile-time polymorphism in Object-Oriented Programming (OOP)? Explain how it is achieved and illustrate the concept with a suitable code example. *[BUET Msc 03.10.2026 CMPCT 1465 (ET: BUET)]*
 
@@ -187,7 +187,7 @@ Answer: Inheritance
    | Inheritance | Not needed | Required |
    | Also called | Static / early binding | Dynamic / late binding |
 
-## 3. Difference between Compile time polymorphism & Run time polymorphism. *[RAKUB Assistant Network Engineer 05-06-2026]*
+## 3. Difference between Compile time polymorphism & Run time polymorphism. *[RAKUB Assistant Network Engineer 05-06-2026], [Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
 
     Answer: Both are **polymorphism** — one name taking many forms. The difference is **when the decision is made**: by the compiler, or by the runtime.
 
@@ -2765,7 +2765,7 @@ Answer: The example below models a bank's payment system, in which each payment 
     - `@Override` is not required by the compiler, but it makes it report an error if the signature is mistyped, which would otherwise silently create an overload instead.
     - Adding a new payment type, say `ChequePayment`, requires no change at all to `main` — the `open-closed principle`.
 
-## 32. (b) What is function overloading and operator overloading. Give example. *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CMPCT 892 (ET: N/A)]*
+## 32. (b) What is function overloading and operator overloading. Give example. *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CMPCT 892 (ET: N/A)], [NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
 
 Answer: Function overloading
     - Defining two or more functions with the `same name` in the same scope, distinguished by their `parameter lists`. The compiler chooses which to call from the arguments supplied.
@@ -2878,7 +2878,7 @@ Answer: Function overloading
 
     - Both are `compile-time polymorphism`. Java deliberately omits operator overloading, on the grounds that it is frequently misused and makes code harder to read.
 
-## 33. Explain method overloading and Method overriding with example. *[RAKUB Programmer (PO) 12.10.2021 CMPCT 850-851 (ET: N/A)]*
+## 33. Explain method overloading and Method overriding with example. *[RAKUB Programmer (PO) 12.10.2021 CMPCT 850-851 (ET: N/A)], [Combined 3 Bank AE (IT)/ AHME/ SO 24.12.2021 (ET: ANZA)]*
 
 Answer: Both are forms of polymorphism, but they occur in different places and are resolved at different times.
 
@@ -5158,9 +5158,473 @@ Answer: What polymorphism is
 
    *Overloading: **same class**, same name, different parameter list. Overriding: **parent and child**, same name, same parameter list, new body. (Diagram: GeeksforGeeks, "Polymorphism in Java".)*
 
-# Java Programming & Methods (19)
+## 57. What is programming? Give 4 example. Difference between structured and OOP programming *[Sonali Bank Assistant Database Administrator 09.01.2026]*
 
-## Java/C# Coding Exercises (12)
+Answer: Programming is the process of writing a set of step-by-step instructions (code) in a programming language so that a computer can carry out a task or solve a problem. Four examples of programming languages are C, Java, Python and JavaScript. Structured programming builds a program from functions and simple control blocks, while OOP builds it from objects that keep data and functions together.
+
+What is programming
+- A computer cannot think. It only follows instructions.
+- Programming means writing those instructions in a language the computer can understand after translation (by a `compiler` or an `interpreter`).
+- The written instructions are called `code` or a `program`.
+
+Simple example: a program that reads two numbers, adds them and prints the sum. Every step (read, add, print) is an instruction written by the programmer.
+
+Four examples (programming languages)
+
+| Language | Style | Common use |
+|---|---|---|
+| `C` | Structured / procedural | Operating systems, embedded systems |
+| `Java` | Object-oriented | Banking software, Android apps |
+| `Python` | Multi-paradigm (supports both) | Data science, automation, AI |
+| `JavaScript` | Multi-paradigm (scripting) | Web pages, web apps |
+
+Structured programming
+- It is a form of procedural programming.
+- The program is split into small `functions` (modules).
+- Code uses only three control structures: `sequence`, `selection` (if/else) and `iteration` (loops). It avoids `goto` jumps.
+- Design is `top-down`: break the big problem into smaller tasks.
+- Examples: C, Pascal, ALGOL.
+
+Object-oriented programming (OOP)
+- The program is split into `objects`. Each object holds its own data and the methods that work on that data.
+- It supports `encapsulation`, `abstraction`, `inheritance` and `polymorphism`.
+- Design is `bottom-up`: first find the objects (Account, Customer), then build the system from them.
+- Examples: Java, C++, C#.
+
+Difference
+
+| Point | Structured programming | OOP |
+|---|---|---|
+| Program is divided into | Functions | Objects (classes) |
+| Main focus | Steps and functions (the process) | Data and the objects that own it |
+| Data and functions | Kept separate | Bound together in a class |
+| Data security | Low: data is often global | High: data hiding with `private` |
+| Design approach | Top-down | Bottom-up |
+| Code reuse | Harder: copy or call functions | Easier: inheritance and composition |
+| Inheritance, polymorphism | Not supported | Supported |
+| Changing a large program | Harder | Easier, changes stay inside a class |
+| Best for | Small and medium programs | Large, long-living systems |
+| Examples | C, Pascal | Java, C++, C# |
+
+Small example
+```c
+/* Structured (C): data and function are separate */
+struct Account { int balance; };
+void deposit(struct Account *a, int amt) { a->balance += amt; }
+```
+```java
+// OOP (Java): data and method live inside one class
+class Account {
+    private int balance;
+    void deposit(int amt) { balance += amt; }
+}
+```
+
+Points to note
+- "Structured" and "procedural" are close terms. Structured programming is procedural programming with clean blocks and no `goto`.
+- C++ and Python can be used in both styles. The difference is in how the program is designed, not only in the language.
+- A common mistake is to say C supports classes. It does not; only `struct` without methods.
+
+## 58. What is the difference between object oriented programming and procedural object programming. *[Combined 3 Bank AE (IT)/ AHME/ SO 24.12.2021 (ET: ANZA)]*
+
+Answer: Procedural programming builds a program as a set of functions (procedures) that work on shared data, step by step from top to bottom. Object-oriented programming (OOP) builds a program from objects, where each object keeps its own data and the functions (methods) that work on that data together.
+
+The question says "procedural object programming". It means procedural (procedure-oriented) programming, often called POP.
+
+In simple words: in POP the focus is on "what steps to do". In OOP the focus is on "which objects exist and what each one can do".
+
+| Point | Procedural programming (POP) | Object-oriented programming (OOP) |
+|---|---|---|
+| Main unit | Function / procedure | Object (made from a class) |
+| Focus | Steps (algorithm) | Data and its behaviour together |
+| Program design | Top-down: a big task is split into smaller functions | Bottom-up: classes are built first, then joined |
+| Data | Mostly global and shared; any function can change it | Hidden inside objects (encapsulation) |
+| Data security | Less secure, no access control | More secure, with `private`, `protected`, `public` |
+| Reuse of code | Limited; functions are copied or called again | High, through `inheritance` |
+| Polymorphism / overloading | Not supported | Supported |
+| Adding new features | Hard: many functions may need changes | Easy: add a new class or extend one |
+| Best for | Small and simple programs | Large and complex programs |
+| Examples | C, Pascal, FORTRAN | C++, Java, C#, Python |
+
+Example
+A bank account in two styles:
+```
+POP (C style)                         OOP (Java style)
+-------------                         ----------------
+float balance;            /* data */  class Account {
+void deposit(float x)                     private double balance;
+{ balance = balance + x; }                public void deposit(double x)
+void withdraw(float x)                    { balance = balance + x; }
+{ balance = balance - x; }            }
+                                      Account a = new Account();
+deposit(500);                         a.deposit(500);
+```
+In POP, `balance` is open, so any function can change it by mistake. In OOP, `balance` is `private`, so only the methods of `Account` can change it.
+
+Points to note
+- The four pillars of OOP are encapsulation, abstraction, inheritance and polymorphism. POP has none of them as built-in features.
+- OOP programs are easier to maintain, but they can be larger and use a little more memory.
+- Many languages (C++, Python) support both styles.
+
+## 59. Explain the concept of inheritance in Object-Oriented Programming. Name and briefly describe three common types of inheritance used in OOP. *[Combined Bank Assistant Programmer 17.01.2026]*
+
+Answer: Inheritance is an OOP feature in which a new class (child or derived class) gets the data and methods of an existing class (parent or base class). The child can use the parent's code again, add new members and change old methods. Three common types are single, multilevel and hierarchical inheritance.
+
+Main idea
+- It shows an "is-a" relation: a Car is a Vehicle, a Dog is an Animal.
+- Common code is written once in the parent. All children reuse it.
+- The child can also give its own version of a parent method. This is called method overriding.
+
+Three common types
+```
+ 1) Single          2) Multilevel         3) Hierarchical
+
+   Vehicle             Vehicle                 Vehicle
+      ^                   ^                    ^     ^
+      |                   |                   /       \
+     Car                 Car                Car       Bus
+                          ^
+                          |
+                      SportsCar
+```
+(The arrow goes from the child to the parent.)
+
+| Type | Meaning | Example |
+|---|---|---|
+| Single | One child class inherits from one parent class | `Car` from `Vehicle` |
+| Multilevel | A child becomes the parent of another class, like grandfather, father, son | `SportsCar` from `Car`, `Car` from `Vehicle` |
+| Hierarchical | Two or more child classes inherit from the same parent | `Car` and `Bus` from `Vehicle` |
+
+Example in Java
+```java
+class Vehicle {                          // parent
+    void start() { System.out.println("Vehicle starts"); }
+}
+class Car extends Vehicle {              // single inheritance
+    void drive() { System.out.println("Car drives"); }
+}
+class SportsCar extends Car {            // multilevel inheritance
+    void race() { System.out.println("SportsCar races"); }
+}
+class Bus extends Vehicle {              // Car and Bus together: hierarchical
+    void carry() { System.out.println("Bus carries passengers"); }
+}
+public class Main {
+    public static void main(String[] args) {
+        SportsCar s = new SportsCar();
+        s.start();     // from Vehicle
+        s.drive();     // from Car
+        s.race();      // its own method
+        Bus b = new Bus();
+        b.start();     // from Vehicle
+    }
+}
+```
+Output
+```
+Vehicle starts
+Car drives
+SportsCar races
+Vehicle starts
+```
+- `SportsCar` has no `start()` or `drive()` of its own. It gets them through inheritance, so we did not write that code again.
+
+Points to note
+- Benefits: less repeated code, easier changes, and support for runtime polymorphism.
+- Two other types are multiple (one child, many parents) and hybrid (a mix of types). C++ allows them with classes. Java and C# do not allow multiple inheritance with classes; they use interfaces for it.
+- Private members of the parent are not directly accessible in the child.
+
+## 60. 1 (c) What is polymorphism? Write a Java program to demonstrate the compile time and run time polymorphisms. 5 *[46th BCS Computer Science (971) (ET: BPSC)]*
+
+Answer: Polymorphism means "many forms". In OOP, the same method name can do different work, depending on the arguments or on the object. Java has two types: compile time polymorphism (method overloading) and run time polymorphism (method overriding).
+
+![Polymorphism drawn as two branches: method overloading decided at compile time and method overriding decided at run time](images/polymorphism-gfg.webp)
+
+*Overloading is decided by the compiler. Overriding is decided by the JVM when the program runs.*
+
+| Point | Compile time | Run time |
+|---|---|---|
+| Done by | Method overloading | Method overriding |
+| Where | Usually in one class | In a parent class and a child class |
+| Parameters | Must be different | Must be the same |
+| Decided by | Compiler, from the arguments | JVM, from the real object |
+| Other name | Static (early) binding | Dynamic (late) binding |
+
+Java program
+```java
+class Calculator {                       // compile time polymorphism
+    int add(int a, int b) { return a + b; }
+    double add(double a, double b) { return a + b; }
+    int add(int a, int b, int c) { return a + b + c; }
+}
+
+class Animal {                           // run time polymorphism
+    void sound() { System.out.println("Animal makes a sound"); }
+}
+
+class Dog extends Animal {
+    @Override
+    void sound() { System.out.println("Dog barks"); }
+}
+
+class Cat extends Animal {
+    @Override
+    void sound() { System.out.println("Cat meows"); }
+}
+
+public class PolyDemo {
+    public static void main(String[] args) {
+        Calculator c = new Calculator();
+        System.out.println(c.add(2, 3));        // int, int
+        System.out.println(c.add(2.5, 3.5));    // double, double
+        System.out.println(c.add(1, 2, 3));     // three ints
+
+        Animal a = new Dog();                   // parent reference, child object
+        a.sound();
+        a = new Cat();
+        a.sound();
+    }
+}
+```
+
+Output
+```
+5
+6.0
+6
+Dog barks
+Cat meows
+```
+
+How it works
+- `add` has three versions. The compiler looks at the number and type of the arguments and fixes the correct version before the program runs.
+- `a` is an `Animal` reference. First it holds a `Dog` object and then a `Cat` object. The JVM checks the real object at run time and calls its own `sound()`. This is called dynamic method dispatch.
+
+Points to note
+- Changing only the return type is not overloading. It gives a compile error.
+- `static`, `final` and `private` methods cannot be overridden.
+- Java does not let the programmer overload operators, so overloading here means only method (and constructor) overloading.
+
+## 61. 2(b) Distinguish between function overloading and operator overloading with necessary examples. 8 *[BPSC (Ministry) Assistant Maintenance Engineer 2022 (ET: BPSC)]*
+
+Answer: Function overloading means writing several functions with the same name but different parameters. Operator overloading means giving an existing operator (such as `+`) a new meaning for objects of a user-defined class. Both are compile time polymorphism.
+
+| Point | Function overloading | Operator overloading |
+|---|---|---|
+| What is overloaded | A function name | An operator symbol such as `+`, `-`, `==`, `<<` |
+| How it is written | Same name, different number, type or order of parameters | A special function with the keyword `operator`, such as `operator+` |
+| Main purpose | One name for similar tasks | Lets objects be used like built-in types: `c = a + b` |
+| Need of a class object | Not needed, works with `int`, `double` etc. | At least one operand must be a user-defined type |
+| Number of parameters | Free to choose | Fixed by the operator (unary 1, binary 2) |
+| Can new names be made? | Yes, any function name | No, only existing C++ operators |
+| Limits | Cannot differ by return type only | `::`, `.`, `.*`, `?:` and `sizeof` cannot be overloaded; precedence does not change |
+| How it is called | `area(5)` | `a + b`, which means `a.operator+(b)` |
+| In Java | Supported (method overloading) | Not supported for the programmer |
+
+Example of both in one C++ program
+```cpp
+#include <iostream>
+using namespace std;
+
+// Function overloading: same name, different parameters
+int area(int side) { return side * side; }
+int area(int length, int width) { return length * width; }
+double area(double radius) { return 3.1416 * radius * radius; }
+
+// Operator overloading: + for Complex objects
+class Complex {
+    int real, imag;
+public:
+    Complex(int r = 0, int i = 0) : real(r), imag(i) {}
+    Complex operator+(const Complex &c) const {
+        return Complex(real + c.real, imag + c.imag);
+    }
+    void show() const { cout << real << " + " << imag << "i" << endl; }
+};
+
+int main() {
+    cout << area(5) << endl;       // square
+    cout << area(4, 6) << endl;    // rectangle
+    cout << area(2.0) << endl;     // circle
+
+    Complex a(2, 3), b(4, 5);
+    Complex c = a + b;             // calls a.operator+(b)
+    c.show();
+    return 0;
+}
+```
+
+Output
+```
+25
+24
+12.5664
+6 + 8i
+```
+
+How it works
+- `area(5)` matches the version with one `int`, `area(4, 6)` the version with two `int`s, and `area(2.0)` the version with one `double`. The compiler decides this from the arguments.
+- Without `operator+`, the line `a + b` gives a compile error, because C++ does not know how to add two `Complex` objects.
+- Working of `a + b`: real part `2 + 4 = 6`, imaginary part `3 + 5 = 8`.
+
+Points to note
+- An overloaded operator is really a function with a special name. So operator overloading is a special kind of function overloading.
+- For a binary operator, a member function takes 1 parameter (the left object is `this`), and a non-member function takes 2.
+- Do not change the natural meaning. `+` should still mean some kind of adding.
+
+## 62. 7 (a) Give example of Encapsulation and Polymorphism in an object-oriented programming language. 5 marks *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+Answer: Encapsulation means keeping data and the methods that use it together in one class, and hiding the data from outside. Polymorphism means one method name works in different ways for different objects. The examples below are in Java.
+
+(a) Example of encapsulation
+
+A bank account must not let anyone change the balance directly. So `balance` is `private`, and it can be changed only through `deposit()`.
+```java
+class BankAccount {
+    private double balance;                 // hidden data
+
+    public void deposit(double amount) {    // controlled way to change it
+        if (amount > 0) balance += amount;
+    }
+
+    public double getBalance() { return balance; }
+}
+```
+- `acc.balance = -500;` from another class gives a compile error.
+- `acc.deposit(-100);` is ignored, because the method checks the amount. So wrong data cannot enter.
+
+(b) Example of polymorphism
+
+Every shape has an area, but the formula is different. The method name `area()` is the same for all.
+```java
+abstract class Shape {
+    abstract double area();
+}
+
+class Circle extends Shape {
+    private double r;
+    Circle(double r) { this.r = r; }
+    double area() { return 3.14 * r * r; }
+}
+
+class Rectangle extends Shape {
+    private double w, h;
+    Rectangle(double w, double h) { this.w = w; this.h = h; }
+    double area() { return w * h; }
+}
+```
+
+Using both
+```java
+public class OopDemo {
+    public static void main(String[] args) {
+        BankAccount acc = new BankAccount();
+        acc.deposit(500);
+        acc.deposit(-100);                       // rejected
+        System.out.println("Balance = " + acc.getBalance());
+
+        Shape[] shapes = { new Circle(2), new Rectangle(3, 4) };
+        for (Shape s : shapes)
+            System.out.println("Area = " + s.area());
+    }
+}
+```
+
+Output
+```
+Balance = 500.0
+Area = 12.56
+Area = 12.0
+```
+- The loop calls the same `s.area()` each time. Java checks the real object at run time: for `Circle` it uses `3.14 × 2 × 2 = 12.56`, for `Rectangle` it uses `3 × 4 = 12`.
+- This is run time polymorphism (method overriding). Overloading, such as `add(int, int)` and `add(double, double)`, is compile time polymorphism.
+
+| Point | Encapsulation | Polymorphism |
+|---|---|---|
+| Main idea | Hide and protect data | One name, many forms |
+| Done by | `private` data + `public` methods | Overloading and overriding |
+| Benefit | Safe data, easy to change the inside of a class | Same code works for many types, easy to add a new type |
+
+Points to note
+- A real-life picture of encapsulation is a medicine capsule. For polymorphism, think of one person who is a teacher in school and a parent at home.
+- To add a `Triangle`, only a new class is needed. The loop in `main` does not change.
+
+## 63. (৯) C++ একটি অবজেক্ট ওরিয়েন্টেড প্রোগ্রামিং- ব্যাখ্যা করুন ।৫ *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+Answer: (Answered in English, as required for IT topics.) C++ is called an object-oriented programming (OOP) language because we can build a program from classes and objects, and it supports all the main OOP ideas: encapsulation, abstraction, inheritance and polymorphism. Bjarne Stroustrup made it by adding classes to C, so its first name was "C with Classes".
+
+What object-oriented means
+
+In procedural programming (C), a program is a list of functions, and data is kept separately. In object-oriented programming, data and the functions that work on that data are kept together inside an object.
+
+How C++ supports each OOP feature
+
+| Feature | Simple meaning | How C++ gives it |
+|---|---|---|
+| Class | A design or plan | `class` keyword |
+| Object | A real thing made from the class | `Account a(500);` |
+| Encapsulation | Keep data and functions together and protect the data | `private`, `protected`, `public` |
+| Abstraction | Show only what is needed, hide the inside work | public functions, abstract classes |
+| Inheritance | A new class reuses an old class | `class Savings : public Account` |
+| Polymorphism | One name, many forms | function and operator overloading, `virtual` functions |
+
+Example
+```cpp
+#include <iostream>
+#include <string>
+using namespace std;
+
+class Account {                       // class + abstraction
+private:
+    double balance;                   // hidden data (encapsulation)
+public:
+    Account(double b) : balance(b) {}
+    double getBalance() { return balance; }
+    virtual void show() {             // can be overridden
+        cout << "Account: " << balance << endl;
+    }
+    virtual ~Account() {}
+};
+
+class Savings : public Account {      // inheritance
+public:
+    Savings(double b) : Account(b) {}
+    void show() override {            // polymorphism
+        cout << "Savings: " << getBalance() << endl;
+    }
+};
+
+int main() {
+    Account a(500);                   // object
+    Savings s(1000);
+    Account *p = &a;  p->show();
+    p = &s;           p->show();      // calls Savings::show()
+    return 0;
+}
+```
+Output
+```
+Account: 500
+Savings: 1000
+```
+- `balance` is private, so code outside the class cannot change it directly. This is encapsulation.
+- `Savings` gets everything of `Account` without writing it again. This is inheritance.
+- The same call `p->show()` gives two different results, depending on the object. This is run-time polymorphism.
+
+Is C++ purely object-oriented?
+
+No. It is a multi-paradigm language (it supports both procedural and object-oriented styles), because
+- a program can be written without any class, and `main()` itself is outside every class;
+- basic types such as `int` and `char` are not objects;
+- global variables and `friend` functions can go around data hiding.
+
+Points to note
+- C++ is an object-oriented language, but not a pure one. Smalltalk is a common example of a pure one.
+- The four pillars to write in the exam: encapsulation, abstraction, inheritance, polymorphism.
+
+# Java Programming & Methods (21)
+
+## Java/C# Coding Exercises (14)
 
 ### 1. Write a program in C++ / Java using method overriding to calculate electricity bills for Residential and Commercial customers. Create a base class Customer with a method calculateBill(int units) and override it in the Residential class to charge 6 TK per unit and in the Commercial class to charge 10 TK per unit. In the main method, create objects of both classes, calculate the bills for given units, and display the results. *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
 
@@ -6609,6 +7073,211 @@ Answer: `Camel case` writes the first word in lower case and capitalises the fir
             (ElectricityBill), which is why this conversion is a common
             interview question.
     ```
+
+### 13. Question: 2 Develop a program using object-oriented programming principles. *[ICB Securities Trading Company Limited Assistant Programmer (Ap. Test) 11.07.2026 (ET: DU CSE)]*
+
+Requirements
+(a) (4 Marks) Create a base class named Employee with the private/protected data members Employee ID, Employee Name, and Basic Salary. In addition, this class should include a constructor to initialize the data members and a method to display employee information.
+
+(b) (5 Marks) Create a derived class named PermanentEmployee that inherits from Employee. It should have methods to calculate a 20% allowance based on the basic salary, to calculate the total salary, and to display the total salary along with the employee information.
+
+(c) (4 Marks) In the main() method:
+(i) Create objects for three PermanentEmployee.
+(ii) Display the details and total salary of each employee.
+(iii) Display the employee with the highest total salary.
+
+Answer: The Java program below has a base class `Employee`, a derived class `PermanentEmployee` (it inherits with `extends`), and a `main()` method that makes three objects and finds the highest total salary.
+
+Formula
+```
+Allowance    = 20% of basic salary = basicSalary x 0.20
+Total salary = basicSalary + allowance
+```
+
+Class design
+```
++-----------------------------+
+| Employee                    |
+|-----------------------------|
+| - employeeId : int          |
+| - employeeName : String     |
+| # basicSalary : double      |
+|-----------------------------|
+| + displayInfo()             |
++-----------------------------+
+              ^
+              | extends
++-----------------------------+
+| PermanentEmployee           |
+|-----------------------------|
+| + calculateAllowance()      |
+| + calculateTotalSalary()    |
+| + displayInfo()             |
++-----------------------------+
+```
+
+Program
+```java
+class Employee {
+    private int employeeId;
+    private String employeeName;
+    protected double basicSalary;
+
+    public Employee(int employeeId, String employeeName, double basicSalary) {
+        this.employeeId = employeeId;
+        this.employeeName = employeeName;
+        this.basicSalary = basicSalary;
+    }
+
+    public void displayInfo() {
+        System.out.println("Employee ID   : " + employeeId);
+        System.out.println("Employee Name : " + employeeName);
+        System.out.println("Basic Salary  : " + basicSalary);
+    }
+}
+
+class PermanentEmployee extends Employee {
+    private static final double ALLOWANCE_RATE = 0.20;
+
+    public PermanentEmployee(int id, String name, double basicSalary) {
+        super(id, name, basicSalary);
+    }
+
+    public double calculateAllowance() {
+        return basicSalary * ALLOWANCE_RATE;
+    }
+
+    public double calculateTotalSalary() {
+        return basicSalary + calculateAllowance();
+    }
+
+    @Override
+    public void displayInfo() {
+        super.displayInfo();
+        System.out.println("Allowance     : " + calculateAllowance());
+        System.out.println("Total Salary  : " + calculateTotalSalary());
+        System.out.println();
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        PermanentEmployee[] list = {
+            new PermanentEmployee(101, "Rahim", 30000),
+            new PermanentEmployee(102, "Karim", 45000),
+            new PermanentEmployee(103, "Salma", 40000)
+        };
+
+        PermanentEmployee highest = list[0];
+        for (PermanentEmployee e : list) {
+            e.displayInfo();
+            if (e.calculateTotalSalary() > highest.calculateTotalSalary()) {
+                highest = e;
+            }
+        }
+
+        System.out.println("Employee with the highest total salary:");
+        highest.displayInfo();
+    }
+}
+```
+
+How it works
+- (a) `Employee` keeps the ID and name `private` and the basic salary `protected`, so the child class can use the salary. The constructor sets all three values.
+- (b) `PermanentEmployee` calls the parent constructor with `super(...)`. Its `displayInfo()` first calls the parent method and then prints the allowance and the total.
+- (c) The three objects are kept in an array. The loop displays each one and remembers the object with the biggest total.
+
+Working for the sample data
+
+| Name | Basic | Allowance (20%) | Total |
+|---|---|---|---|
+| Rahim | 30000 | 6000 | 36000 |
+| Karim | 45000 | 9000 | 54000 (highest) |
+| Salma | 40000 | 8000 | 48000 |
+
+Last part of the output
+```
+Employee with the highest total salary:
+Employee ID   : 102
+Employee Name : Karim
+Basic Salary  : 45000.0
+Allowance     : 9000.0
+Total Salary  : 54000.0
+```
+
+OOP principles used
+- Encapsulation: `private` data with `public` methods.
+- Inheritance: `PermanentEmployee extends Employee`.
+- Polymorphism: `displayInfo()` is overridden in the child class.
+
+Points to note
+- `super(...)` must be the first statement of the child constructor.
+- Start `highest` with the first object, not with 0 or null.
+- If two employees have the same highest total, this code shows the first one.
+
+### 14. 3 (c) Write a Java program to find the frequency of a character in a string. 5 marks *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+Answer: We read a string and a character. Then we check every position of the string with `charAt(i)`. Each time the character matches, we add 1 to a counter. At the end, the counter is the frequency.
+
+Program
+```java
+import java.util.Scanner;
+
+public class CharFrequency {
+
+    static int countChar(String text, char ch) {
+        int count = 0;
+        for (int i = 0; i < text.length(); i++) {
+            if (text.charAt(i) == ch) {
+                count++;
+            }
+        }
+        return count;
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter a string: ");
+        String text = sc.nextLine();
+
+        System.out.print("Enter a character: ");
+        char ch = sc.next().charAt(0);
+
+        System.out.println("Frequency of '" + ch + "' = " + countChar(text, ch));
+        sc.close();
+    }
+}
+```
+
+Sample input and output
+```
+Enter a string: programming
+Enter a character: m
+Frequency of 'm' = 2
+```
+
+How the code works
+- `text.length()` gives the number of characters. The valid positions are `0` to `length() - 1`, so the loop condition is `i < text.length()`.
+- `text.charAt(i)` gives the character at position `i`.
+- `char` is a primitive type, so we compare with `==`. We do not use `equals()` here.
+
+Dry run for the text `programming` and the character `m`
+
+| i | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| `charAt(i)` | p | r | o | g | r | a | m | m | i | n | g |
+| Match with `m`? | no | no | no | no | no | no | yes | yes | no | no | no |
+| `count` | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 2 | 2 | 2 | 2 |
+
+Complexity
+- Time is `O(n)`, because each of the `n` characters is checked once.
+- Extra space is `O(1)`, because only one counter is used.
+
+Points to note
+- The match is case-sensitive: `B` and `b` are different. To ignore case, first change both to lower case with `toLowerCase()`.
+- Use `nextLine()` for the string, not `next()`. `next()` stops at the first space.
+- Do not write `i <= text.length()`. It gives a `StringIndexOutOfBoundsException`.
 
 ## Java Platform Concepts (JVM/JDK/JRE/GC) (7)
 
@@ -10593,7 +11262,7 @@ class Test {
                           this, so the same program is undefined there.
    ```
 
-# Constructors & Destructors (8)
+# Constructors & Destructors (9)
 
 ## 1. What is constructor function? Write the properties of it. *[WZPGCL Assistant Engineer (CSE) 27.05.2023 CMPCT 505 (ET: N/A)]*
 
@@ -11474,7 +12143,87 @@ Answer: The main difference is `purpose and timing`: a constructor `builds` an o
    ```
    - `try-with-resources` gives the deterministic cleanup that a C++ destructor provides, without the risk of forgetting it.
 
-# Encapsulation & Access Modifiers (7)
+## 9. 3 (a) Can you call one constructor from another if a class has multiple constructors in Java? Briefly explain. 3 marks *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+Answer: Yes. In Java, one constructor can call another constructor of the same class with `this(...)`. This is called constructor chaining. Java calls the statement an explicit constructor invocation.
+
+In simple words: we write the main work in one constructor. The other constructors only pass default values to it. So we do not repeat the same code.
+
+How it works
+- `this()` calls the no-argument constructor, and `this(a, b)` calls the constructor that takes two arguments.
+- The compiler picks the constructor by the number and types of the arguments, the same as in overloading.
+- The called constructor finishes first. Then the rest of the calling constructor runs.
+
+Example
+```java
+class Student {
+    String name;
+    int roll;
+    String dept;
+
+    Student() {
+        this("Unknown");                  // calls Student(String)
+        System.out.println("0-argument constructor");
+    }
+
+    Student(String name) {
+        this(name, 0, "CSE");             // calls Student(String, int, String)
+        System.out.println("1-argument constructor");
+    }
+
+    Student(String name, int roll, String dept) {
+        this.name = name;                 // the real work is only here
+        this.roll = roll;
+        this.dept = dept;
+        System.out.println("3-argument constructor");
+    }
+}
+
+public class ConstructorDemo {
+    public static void main(String[] args) {
+        Student s = new Student();
+        System.out.println(s.name + " " + s.roll + " " + s.dept);
+    }
+}
+```
+
+Output
+```
+3-argument constructor
+1-argument constructor
+0-argument constructor
+Unknown 0 CSE
+```
+
+The chain of calls
+```
+new Student()
+     |
+     v
+Student()                  runs this("Unknown")
+     |
+     v
+Student(name)              runs this(name, 0, "CSE")
+     |
+     v
+Student(name, roll, dept)  sets the three fields
+```
+
+Rules
+
+| Rule | Meaning |
+|---|---|
+| Use `this(...)`, not the class name | Writing `Student("Rahim");` inside a constructor does not call the constructor. It is a compile error. |
+| Must be the first statement | This is the rule in every version before Java 25. From Java 25, some statements may come before it, but they must not use the object being created. |
+| Only one call | A constructor can have one `this(...)` or one `super(...)`, not both. |
+| No loop of calls | If constructor A calls B and B calls A, the compiler gives a "recursive constructor invocation" error. |
+| Only inside a constructor | A normal method cannot call `this(...)`. |
+
+Points to note
+- `this(...)` calls a constructor of the same class. `super(...)` calls a constructor of the parent class.
+- Only one object is created, even when three constructors run.
+
+# Encapsulation & Access Modifiers (8)
 
 ## 1. You have three access specifiers in java object oriented language. You have to find which access specifiers are worked with Public, Private and Protected Mode. If yes you have to right Y and if No you have to write N. *[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 CMPCT 1456 (ET: BUET)]*
 
@@ -12141,6 +12890,95 @@ Answer: Abstraction
 
    ***Encapsulation* is the **implementation** of that idea — private fields plus public getters and setters. Abstraction hides complexity; encapsulation hides data. (Diagram: GeeksforGeeks, "Encapsulation in Java".)*
 
+## 8. 5(a) What are the purpose of keyword "protected" with respect to object-oriented programming. Give suitable example. *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 (ET: N/A)]*
+
+Answer: The keyword `protected` is an access modifier. Its purpose is to let a class share its members with its child classes, but hide them from unrelated outside code. So it is a middle level between `private` and `public`.
+
+Why we use it
+- To support inheritance: a child class can directly use and change the inherited member.
+- To keep encapsulation: unrelated classes outside still cannot touch the member.
+- To let a child class override a method that is not meant for public use.
+
+Who can access a member
+
+| Modifier (Java) | Same class | Same package | Subclass in another package | Everyone else |
+|---|---|---|---|---|
+| `private` | Yes | No | No | No |
+| no modifier (default) | Yes | Yes | No | No |
+| `protected` | Yes | Yes | Yes | No |
+| `public` | Yes | Yes | Yes | Yes |
+
+- In C++ there is no package. A `protected` member is open only to the class itself, its derived classes and its friends.
+
+Example (Java)
+
+File `bank/Account.java`
+```java
+package bank;
+
+public class Account {
+    private String pin = "1234";          // only inside Account
+    protected double balance;             // Account, its package and its subclasses
+
+    public Account(double balance) {
+        this.balance = balance;
+    }
+
+    protected void showBalance() {
+        System.out.println("Balance: " + balance);
+    }
+}
+```
+
+File `app/SavingsAccount.java`
+```java
+package app;
+
+import bank.Account;
+
+public class SavingsAccount extends Account {
+
+    public SavingsAccount(double balance) {
+        super(balance);
+    }
+
+    public void addInterest(double rate) {
+        balance = balance + balance * rate / 100;   // OK: inherited protected field
+        showBalance();                              // OK: inherited protected method
+        // System.out.println(pin);                 // ERROR: pin is private
+    }
+}
+```
+
+File `app/Main.java`
+```java
+package app;
+
+public class Main {
+    public static void main(String[] args) {
+        SavingsAccount s = new SavingsAccount(1000);
+        s.addInterest(5);
+        // s.balance = 999999;   // ERROR: Main is not a subclass of Account
+        // s.showBalance();      // ERROR: same reason
+    }
+}
+```
+
+Output
+```
+Balance: 1050.0
+```
+
+How the example shows the purpose
+- `SavingsAccount` is in another package, but it is a child of `Account`. So it can use `balance` and `showBalance()`.
+- `Main` is not a child of `Account` and is in another package. So it cannot change the balance directly.
+- `pin` is `private`, so even the child class cannot see it.
+
+Points to note
+- In Java, `protected` also gives access to all classes of the same package. Many students forget this.
+- In another package, the child class must use the member through its own type. It cannot use it through a plain `Account` object.
+- If the data must be fully safe, keep it `private` and give a `protected` or `public` method to use it.
+
 # Exception Handling (4)
 
 ## 1. (b) What is exception? Explain how it can be used for debugging a program. *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 CMPCT 695 (ET: N/A)]*
@@ -12647,7 +13485,7 @@ Answer: `throw` and `throws` look alike but do entirely different jobs. The sing
 
    - Memory aid: `throw` is an action taken now; `throws` is a warning about what might happen.
 
-# C++ OOP Concepts & Friend Functions (3)
+# C++ OOP Concepts & Friend Functions (4)
 
 ## 1. (b) What is friend function? Given the following class, show how to add a friend function, named isneg() that takes one parameter of type myclass and return true if num is negative and false otherwise. *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1355 (ET: N/A)]*
 ```cpp
@@ -12912,6 +13750,83 @@ Answer: (Answered in English, as required for IT topics.) What a friend function
    ```
 
    - The guideline: use `friend` only where a member function genuinely cannot do the job — chiefly `operator<<` and `operator>>`, and operations that span two classes. Everywhere else, a public accessor is the better answer.
+
+## 4. What is Friend function? *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 (ET: N/A)]*
+
+Answer: A `friend function` in C++ is a function that is **not a member** of a class, but the class gives it permission to use its `private` and `protected` members. The class marks it with the keyword `friend` inside the class body.
+
+Simple idea
+- Normally, private data of a class can be used only by the class's own member functions.
+- Sometimes an outside function needs that private data, for example a function that works on two objects of different classes.
+- The class can then say "this function is my friend". Only the class itself can give this permission; a function cannot make itself a friend.
+
+Syntax
+```cpp
+class ClassName {
+    friend ReturnType functionName(ClassName &obj);   // declaration inside the class
+};
+
+ReturnType functionName(ClassName &obj) {           // definition outside, no 'friend' word
+    // can use obj's private and protected members
+}
+```
+
+Example
+```cpp
+#include <iostream>
+using namespace std;
+
+class Box {
+private:
+    int length;
+public:
+    Box(int l) { length = l; }
+    friend void showLength(Box b);   // showLength is a friend of Box
+};
+
+void showLength(Box b) {             // a normal function, not Box::showLength
+    cout << "Length = " << b.length << endl;   // private member is allowed here
+}
+
+int main() {
+    Box b1(10);
+    showLength(b1);                  // called like a normal function, no b1.showLength()
+    return 0;
+}
+```
+Output
+```
+Length = 10
+```
+- `length` is private, so `main()` cannot read `b1.length`.
+- `showLength()` can read it, because `Box` declared it as a `friend`.
+
+Characteristics of a friend function
+
+| Point | What it means |
+|---|---|
+| Not a member | It is not in the class's scope, so it is not called with `obj.` or `obj->` |
+| Called like a normal function | `showLength(b1);` and the object is passed as an argument |
+| Uses objects to reach data | It cannot use member names directly; it writes `b.length`, not `length` |
+| Declared anywhere in the class | It may sit in the `private`, `protected` or `public` part; the access label does not change it |
+| Declared with `friend` only once | The keyword is used in the class declaration, not in the definition outside |
+| Can be a friend of many classes | One function can be a friend of two classes and use the private data of both |
+
+Advantages
+- It lets a function work on the private data of two or more classes together.
+- It is needed for some operator overloading, such as `<<` with `cout`, where the left operand is not an object of our class.
+
+Disadvantages
+- It breaks data hiding (encapsulation) a little, because an outside function can now touch private data.
+- Too many friends make the class harder to maintain.
+
+Points to note
+- Friendship is **given**, not taken: the class decides who its friends are.
+- Friendship is **not inherited**: a friend of a base class is not a friend of the derived class.
+- Friendship is **not mutual**: if A makes B a friend, B does not automatically make A a friend.
+- Friendship is **not transitive**: a friend of a friend is not a friend.
+- A whole class can also be made a friend (`friend class B;`); then all member functions of `B` get access. This is called a `friend class`.
+- Java and C# have no friend functions; this is a C++ feature.
 
 # Interfaces & Abstract Classes (2)
 

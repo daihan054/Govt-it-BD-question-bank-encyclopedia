@@ -1,21 +1,21 @@
 <!-- TOC START -->
-**Table of Contents** — 9 subtopics · 42 questions
+**Table of Contents** — 9 subtopics · 49 questions
 
-- [Cloud Service Models (14)](#cloud-service-models-14)
-- [Virtualization & Containers (VM vs Container) (9)](#virtualization--containers-vm-vs-container-9)
-- [Cloud Storage & Fundamentals (7)](#cloud-storage--fundamentals-7)
+- [Cloud Service Models (15)](#cloud-service-models-15)
+- [Virtualization & Containers (VM vs Container) (10)](#virtualization--containers-vm-vs-container-10)
+- [Cloud Storage & Fundamentals (10)](#cloud-storage--fundamentals-10)
 - [Cluster, Grid & Distributed Computing (4)](#cluster-grid--distributed-computing-4)
 - [Scalability (Horizontal & Vertical Scaling) (3)](#scalability-horizontal--vertical-scaling-3)
 - [Edge Computing & Fog Computing (2)](#edge-computing--fog-computing-2)
+- [High Availability & System Redundancy (2)](#high-availability--system-redundancy-2)
+- [Cloud Security & Compliance (2)](#cloud-security--compliance-2)
 - [Virtualization & Resource Allocation (1)](#virtualization--resource-allocation-1)
-- [High Availability & System Redundancy (1)](#high-availability--system-redundancy-1)
-- [Cloud Security & Compliance (1)](#cloud-security--compliance-1)
 
 <!-- TOC END -->
 
 ---
 
-# Cloud Service Models (14)
+# Cloud Service Models (15)
 
 ## 1. Define Cloud Computing. Explain its major service models and discuss their applications and potential uses in the banking sector. *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
@@ -35,7 +35,7 @@
    - **Rapid FinTech & Mobile App Development (PaaS):** Development teams can build and update mobile banking apps, payment APIs, and fraud-detection tools faster.
    - **Collaboration, CRM & Compliance (SaaS):** Branch staff use cloud email, CRM, and HR tools securely from anywhere while reducing local IT maintenance costs.
 
-## 2. A startup company wants to launch a new web application. They do not want to manage any underlying hardware, operating systems, or even the runtime environment; they only want to focus on writing and deploying their code. Based on your understanding of Cloud Service Models, which model (IaaS, PaaS, or SaaS) is most appropriate for them? Provide two real-world examples of platforms that provide this specific type of service. [SO IT 25-07-2026]
+## 2. A startup company wants to launch a new web application. They do not want to manage any underlying hardware, operating systems, or even the runtime environment; they only want to focus on writing and deploying their code. Based on your understanding of Cloud Service Models, which model (IaaS, PaaS, or SaaS) is most appropriate for them? Provide two real-world examples of platforms that provide this specific type of service. [SO IT 25-07-2026] *[Combined Bank Senior Officer (IT) 25.07.2026]*
 
 Answer: PaaS (Platform as a Service) is the right model.
 
@@ -228,7 +228,7 @@ Answer: Multi-tenancy means a single instance of an application and its supporti
 
    - Multi-tenancy is what makes the low subscription prices of SaaS possible at all.
 
-## 9. (c) What are the three types of services provided by the cloud? *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CMPCT 888 (ET: N/A)]*
+## 9. (c) What are the three types of services provided by the cloud? *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CMPCT 888 (ET: N/A)], [Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
 
 Answer: The cloud provides **three** service models. They differ in **how much the provider manages and how much you manage** — the higher the model, the less you control and the less you have to look after.
 
@@ -417,7 +417,31 @@ Answer:
 
    *Architecturally a cloud has a **front end** (the client's browser or app), a **back end** (the provider's servers, storage, databases and management layer) and the **network** between them. (Diagram: GeeksforGeeks, "Architecture of Cloud Computing".)*
 
-# Virtualization & Containers (VM vs Container) (9)
+## 15. Which cloud service model is mainly used by software developers? (IaaS, PaaS, SaaS) *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: PaaS (Platform as a Service). It is the model made mainly for software developers.
+
+Why PaaS
+- `PaaS` gives a ready platform: the operating system, runtime (for example Java, Python, Node.js), database, web server and development tools.
+- The developer only writes the code and deploys it. The provider manages the servers, storage, OS updates and scaling.
+- So developers can build, test and run apps fast, without setting up any hardware.
+- Examples: Google App Engine, Heroku, Microsoft Azure App Service, AWS Elastic Beanstalk.
+
+Why not the other two
+- `IaaS` (Infrastructure as a Service) gives raw virtual machines, storage and network. It is used mainly by system and network administrators, who must install and manage the OS themselves. Examples: Amazon EC2, Google Compute Engine.
+- `SaaS` (Software as a Service) gives finished software over the internet. It is used by end users, who only use the app. Examples: Gmail, Google Docs, Microsoft 365.
+
+| Model | Main user | What you manage |
+|---|---|---|
+| IaaS | System / network admin | OS, runtime, apps, data |
+| PaaS | Software developer | Only the app code and data |
+| SaaS | End user | Nothing, just use it |
+
+Points to note
+- Easy way to remember: IaaS = admins, PaaS = developers, SaaS = end users.
+- A developer can also use IaaS, but then they must manage much more themselves.
+
+# Virtualization & Containers (VM vs Container) (10)
 
 ## 1. Define Virtualization. Describe the working principles of Type 1 and Type 2 Hypervisors with examples. *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
@@ -759,7 +783,51 @@ Answer: A hypervisor, or Virtual Machine Monitor, is the software that creates a
    | Installation | Complex, needs dedicated hardware | Simple, like any application |
    | Typical use | Production servers, cloud | Personal computers, labs |
 
-# Cloud Storage & Fundamentals (7)
+## 10. Define Virtualization. Explain the role of the hypervisor and the difference between a Virtual Machine and a Container. *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
+
+Answer: Virtualization is a technology that lets one physical computer run many virtual computers at the same time. A software layer called the hypervisor makes this possible. A virtual machine (VM) has its own full operating system, but a container shares the kernel of the host operating system.
+
+Role of the hypervisor
+- It is also called the Virtual Machine Monitor (VMM). It sits between the hardware and the VMs.
+- Creates, starts, stops and deletes VMs.
+- Shares CPU, memory, storage and network among the VMs.
+- Isolates the VMs, so a crash or virus in one VM does not normally affect the others.
+- Gives virtual hardware to each VM, so different operating systems can run on one machine.
+- Supports snapshots and moving a VM from one host to another.
+
+Types of hypervisor
+
+| Type | Runs on | Examples |
+|---|---|---|
+| Type 1 (bare-metal) | Directly on the hardware | VMware ESXi, Microsoft Hyper-V |
+| Type 2 (hosted) | On top of a normal operating system | VirtualBox, VMware Workstation |
+
+Virtual Machine vs Container
+
+![Virtual machines versus containers: each virtual machine carries a full guest operating system on top of the hypervisor, while containers share the host operating system kernel and package only the application and its libraries](images/vm-vs-container.png)
+
+*Each VM has its own guest OS. Containers have no guest OS and share the host kernel.*
+
+| Point | Virtual Machine | Container |
+|---|---|---|
+| What is virtualized | The hardware | The operating system |
+| Operating system | Full guest OS in every VM | Shares the host kernel |
+| Managed by | Hypervisor | Container engine (for example Docker) |
+| Size | Large, usually GBs | Small, usually MBs |
+| Start time | Slow, because an OS must boot | Very fast, often under a second |
+| Isolation | Strong | Weaker, because the kernel is shared |
+| Different OS on one host | Yes (Windows VM on a Linux host) | Needs the same kernel type as the host |
+| Best for | Running different OSs, strong security | Microservices, quick deployment, scaling |
+
+Example
+- A bank can run its Windows mail server and Linux database server as two VMs on one physical server.
+- It can run 50 small copies of a web service as containers on one Linux server.
+
+Points to note
+- VMs and containers are often used together: containers run inside VMs in most clouds.
+- A flaw in the shared kernel can affect all containers on that host, so the host must be kept updated.
+
+# Cloud Storage & Fundamentals (10)
 
 ## 1. A server processes 2 million requests per day, with each request generating 1 KB of data. An additional 20% storage overhead is required for metadata and indexing. If the system maintains 3 copies of the data for redundancy, calculate the total storage capacity required to store the data for 30 days. *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
@@ -949,6 +1017,122 @@ Answer: Cloud computing is the delivery of IT resources — computing power, sto
    - Legal and compliance risk when data is stored in another country.
 
    - Practical guidance: use the cloud for variable or fast-growing workloads, and keep highly sensitive or strictly regulated data in a private or hybrid arrangement.
+
+## 8. An increasing number of organizations in industry and business sectors adopt" cloud computing. List 5 key enabling technologies of cloud computing. *[Combined Bank Assistant Engineer (IT) / AME 24.01.2026]*
+
+Answer: Five key enabling technologies of cloud computing are: virtualization, service-oriented architecture (SOA) and web services, multi-tenancy, broadband networks and data centers, and grid/utility computing with automation (orchestration).
+
+Five key enabling technologies
+
+- Virtualization: one physical server is divided into many virtual machines (VMs) by a hypervisor. Each VM runs its own OS. This lets a cloud provider share hardware among many customers and create servers in minutes. It is the most important enabler of IaaS.
+- Service-Oriented Architecture (SOA) and web services: software is built as small services that talk through standard interfaces (REST, SOAP, HTTP, JSON/XML). This lets users call cloud services through APIs from anywhere, whatever language or vendor they use.
+- Multi-tenancy: one copy of an application or platform serves many customers (tenants), while each tenant's data stays separate. This keeps cost low and is the base of SaaS (for example Gmail, Salesforce).
+- High-speed broadband networks and large data centers: fast, reliable Internet and huge data centers make it possible to reach remote computing power as if it were local. Without good networks, "anytime, anywhere access" is not possible.
+- Grid and utility computing with automation: grid computing joins many computers to work as one pool; utility computing sells computing like electricity (pay per use). Automation and orchestration tools then provide, scale and release resources by themselves (self-service, elastic scaling).
+
+![Cloud computing architecture: front-end clients connect over the Internet to back-end cloud services, applications, storage and management running on virtualized infrastructure](images/cloud-architecture-gfg.png)
+
+*Clients reach virtualized back-end resources over the Internet through service interfaces.*
+
+| Technology | What it gives the cloud |
+|---|---|
+| Virtualization | Sharing of hardware, fast creation of VMs |
+| SOA / Web services | Access through standard APIs |
+| Multi-tenancy | Low cost by sharing one software instance |
+| Broadband and data centers | Remote access at scale |
+| Grid/utility computing and automation | Resource pooling, pay-per-use, elasticity |
+
+Points to note
+- Other enablers often listed: containers (Docker, Kubernetes), Web 2.0, distributed storage.
+- Virtualization is called the backbone of cloud computing.
+- An enabling technology is not a service model: do not answer IaaS, PaaS, SaaS here.
+
+## 9. (ii) Cloud Computing Classification *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+Answer: Cloud computing is classified in two ways: by deployment model (public, private, hybrid and community cloud) and by service model (IaaS, PaaS and SaaS).
+
+(The question is part (ii) of a "write short notes" question.)
+
+`Cloud computing` means using computing resources (servers, storage, databases, software) over the internet, on demand, and paying only for what you use.
+
+(a) By deployment model (who owns and uses the cloud)
+
+| Model | Meaning | Example |
+|---|---|---|
+| `Public cloud` | Owned by a provider and shared by everyone over the internet | AWS, Microsoft Azure, Google Cloud |
+| `Private cloud` | Used by only one organization, on its own site or hosted | A bank's own data center cloud |
+| `Hybrid cloud` | A mix of private and public cloud joined together; data and apps can move between them | Sensitive data in private cloud, website on public cloud |
+| `Community cloud` | Shared by several organizations with the same needs (security, policy) | A cloud shared by government ministries |
+
+(b) By service model (what the provider gives you)
+
+| Model | Provider gives | User manages | Example |
+|---|---|---|---|
+| `IaaS` (Infrastructure as a Service) | Virtual servers, storage, network | OS, runtime, apps, data | Amazon EC2, Google Compute Engine |
+| `PaaS` (Platform as a Service) | Ready platform: OS, runtime, database, tools | Only own app and data | Google App Engine, Heroku |
+| `SaaS` (Software as a Service) | Complete ready software | Only uses it | Gmail, Google Docs, Microsoft 365 |
+
+![IaaS, PaaS and SaaS shown as three layers with the provider-managed and customer-managed portions of the stack marked for each](images/cloud-service-models-gfg.webp)
+
+*Going from IaaS to SaaS, the provider manages more of the stack and the user manages less.*
+
+Points to note
+- The standard (NIST) definition lists 4 deployment models and 3 service models.
+- IaaS is for system administrators, PaaS for developers, SaaS for end users.
+- Some books also add newer service types such as FaaS (serverless) and DaaS, but the exam answer is the 4 + 3 above.
+
+## 10. A bank wants to migrate its entire data center to the Cloud. Sketch a strategy and implementation plan for carrying out this migration. *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 (ET: BIBM)]*
+
+Answer: The bank should move in phases: first assess every system and set the rules (regulation, security, cost), then choose a cloud model and a migration strategy (one of the "7 Rs") for each application, build a secure landing zone, migrate in waves starting with low-risk systems, test and cut over with a rollback plan, and finally optimise and monitor. Core banking and customer data move last, after the pilot waves succeed.
+
+Cloud migration in simple words
+- Cloud migration means moving servers, applications and data from the bank's own data center to a cloud provider's infrastructure.
+- A bank cannot "lift everything in one night". It handles money and customer data, so the plan must keep services running and follow Bangladesh Bank rules (for example the Guidelines on Cloud Computing, 2023, and the ICT Security Guideline).
+
+Strategy: choosing the cloud model
+- Private or hybrid cloud is usually chosen for core banking and sensitive customer data, because the bank keeps more control.
+- Public cloud can be used for less sensitive systems: email, HR, websites, test and development, analytics.
+- Data residency, encryption, the right to audit and an exit plan must be written into the contract (SLA) with the provider.
+
+Strategy: the 7 Rs (decide one for each application)
+
+| Strategy | Meaning | Bank example |
+|---|---|---|
+| Rehost (lift and shift) | Move as it is to cloud VMs | Branch file servers |
+| Replatform | Small changes, e.g. use a managed database | Internet banking database |
+| Refactor / Re-architect | Rebuild as cloud-native (microservices, containers) | Mobile app back end |
+| Repurchase | Replace with a SaaS product | Email, HRM |
+| Relocate | Move whole virtualised platform (e.g. VMware) | Existing VM clusters |
+| Retain | Keep on-premises for now | Core banking, SWIFT, HSM |
+| Retire | Switch off unused systems | Old reporting tools |
+
+Implementation plan (phases)
+```
+Phase 1  Assess        -> inventory, dependencies, risk, cost (TCO), regulatory check
+Phase 2  Plan/Design   -> cloud model, 7R per app, landing zone, security design
+Phase 3  Pilot         -> migrate 1-2 low-risk apps, test, learn
+Phase 4  Migrate waves -> move apps in groups; sync data; test; cut over
+Phase 5  Validate      -> performance, security, DR tests, user acceptance
+Phase 6  Optimise      -> right-size, cost control, monitoring, decommission old DC
+```
+
+- Phase 1 Assess: list every server, application, database and network link; find which systems depend on which; classify data (public, internal, confidential); get approval from the board and inform Bangladesh Bank as required.
+- Phase 2 Plan and design: build a "landing zone": network (VPN or dedicated link to the cloud), identity and access (IAM, MFA), encryption with bank-controlled keys, logging, backup and a disaster recovery (DR) design in another region or site.
+- Phase 3 Pilot: move a non-critical system first, such as the test environment, and check speed, cost and security.
+- Phase 4 Migrate in waves: copy data with replication tools, keep old and new systems in sync, cut over in a low-traffic window (for example a holiday night), and keep a rollback plan ready.
+- Phase 5 Validate: run functional tests, load tests, penetration tests and a DR drill; check RTO/RPO targets.
+- Phase 6 Optimise and operate: monitor with a SOC/SIEM, control cost, patch regularly, train staff, then shut down the old hardware securely.
+
+Key risks and controls
+- Data breach: encryption at rest and in transit, MFA, least privilege.
+- Downtime: phased cutover, rollback plan, high availability.
+- Vendor lock-in: open standards and a written exit plan.
+- Compliance: regular audits and reports to the regulator.
+
+Points to note
+- Move in waves, never everything at once.
+- Every application gets its own "R" decision; not all of them go to the cloud.
+- Security and regulation are part of the design from day one, not added later.
 
 # Cluster, Grid & Distributed Computing (4)
 
@@ -1262,46 +1446,7 @@ Answer: Edge computing is a distributed model in which data is processed near th
 
    - Limitations: an edge node has far less compute and storage than a data centre, many distributed nodes are harder to manage and update, and physical security of remote nodes is a real concern.
 
-# Virtualization & Resource Allocation (1)
-
-## 1. A physical server has 32 CPU cores, 96\text{ GB} RAM, and 4\text{ TB} storage. Each virtual machine (VM) requires 4 CPU cores, 16\text{ GB} RAM, and 500\text{ GB} storage. Calculate the maximum number of VMs that can be hosted on the server without overcommitting resources. Identify which hardware resource limits the number of VMs. *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
-
-Answer:
-
-   Given
-
-   | Resource | Available on server | Required per VM |
-   |---|---|---|
-   | CPU cores | 32 | 4 |
-   | RAM | 96 GB | 16 GB |
-   | Storage | 4 TB = 4096 GB | 500 GB |
-
-   Step 1 - VMs allowed by each resource
-   - By CPU: `32 ÷ 4 = 8 VMs`
-   - By RAM: `96 ÷ 16 = 6 VMs`
-   - By storage: `4096 ÷ 500 = 8.19` → `8 VMs` (a partial VM is not possible)
-
-   Step 2 - take the minimum
-   - Without overcommitting, every resource must be sufficient at the same time.
-   - `Maximum VMs = min(8, 6, 8) = 6`
-
-   Final answer
-   - Maximum number of VMs = 6
-   - The limiting resource is RAM. It allows only 6 VMs while CPU and storage each allow 8.
-
-   Step 3 - resources left unused with 6 VMs
-
-   | Resource | Used by 6 VMs | Remaining |
-   |---|---|---|
-   | CPU cores | 6 × 4 = 24 | 8 cores idle |
-   | RAM | 6 × 16 = 96 GB | 0 GB — fully consumed |
-   | Storage | 6 × 500 = 3000 GB | 1096 GB free |
-
-   - The bottleneck is clear: RAM is exactly exhausted while 8 CPU cores and about 1 TB of disk sit idle.
-   - To reach the CPU and storage limit of 8 VMs, the server would need `8 × 16 = 128 GB` of RAM, so adding 32 GB more would balance the machine.
-   - Note that RAM is the one resource hypervisors overcommit most cautiously, because unlike CPU time it cannot be time-shared without heavy swapping.
-
-# High Availability & System Redundancy (1)
+# High Availability & System Redundancy (2)
 
 ## 1. High-Availability Design: [BSCCPL AME 21-08-2026 (BUET)] A submarine cable operator wants to ensure that a DNS service remains available even if one physical server fails. where VM/container technology helps and where network redundancy is required.
 
@@ -1361,7 +1506,70 @@ Answer: High availability means the service keeps running even when a component 
 
    *High availability is built from three ideas: **redundancy** (no component without a twin), **failure detection** (health checks), and **automatic failover** (traffic rerouted before users notice). The load balancer provides all three for the server tier; equivalents exist for links, power and sites. (Diagram: GeeksforGeeks, "Load Balancing".)*
 
-# Cloud Security & Compliance (1)
+## 2. A bank's ATM network experiences an average of 4 hours of downtime every 30 days due to server maintenance and network glitches. Calculate the System Availability percentage for the month. If the bank processes an average of 500 transactions per hour with an average fee of Taka 0.50 per transaction, calculate the total revenue loss during this downtime. *[Combined Bank Assistant Engineer (IT) / AME 24.01.2026]*
+
+Answer: The system availability is about 99.44% for the month, and the revenue loss during the 4 hours of downtime is Tk 1,000.
+
+`Availability` is the share of total time a system is up and usable. It is written as a percentage.
+
+Formula
+```
+Availability (%) = Uptime / Total time x 100
+                 = (Total time - Downtime) / Total time x 100
+```
+
+Step 1: Total time in the month
+```
+Total time = 30 days x 24 hours = 720 hours
+```
+
+Step 2: Uptime
+```
+Uptime = Total time - Downtime = 720 - 4 = 716 hours
+```
+
+Step 3: Availability
+```
+Availability = 716 / 720 x 100
+             = 0.994444 x 100
+             = 99.44 %   (about)
+```
+Check: downtime share = 4 / 720 x 100 = 0.56%. And 99.44% + 0.56% = 100%.
+
+Step 4: Transactions lost during downtime
+```
+Lost transactions = Downtime x Transactions per hour
+                  = 4 x 500
+                  = 2,000 transactions
+```
+
+Step 5: Revenue loss
+```
+Revenue loss = Lost transactions x Fee per transaction
+             = 2,000 x 0.50
+             = Tk 1,000
+```
+
+Final answer:
+- System availability for the month = 99.44% (716 of 720 hours up).
+- Total revenue loss during the downtime = Tk 1,000.
+
+| Item | Value |
+|---|---|
+| Total hours (30 days) | 720 |
+| Downtime | 4 hours |
+| Uptime | 716 hours |
+| Availability | 99.44% |
+| Transactions lost | 2,000 |
+| Revenue lost | Tk 1,000 |
+
+Points to note
+- 99.44% sounds high, but it is only between "two nines" (99%) and "three nines" (99.9%). A 99.9% target allows only about 43 minutes of downtime in 720 hours.
+- The fee loss is only the direct loss. Unhappy customers, extra branch load and reputation damage cost more.
+- Some SLAs do not count planned maintenance as downtime. Here the question counts all 4 hours, so we use them all.
+- Ways to cut downtime: redundant servers and links, failover, and doing maintenance at low-traffic hours.
+
+# Cloud Security & Compliance (2)
 
 ## 1. How do assessment and audit reports help detect vulnerabilities and ensure compliance to cloud security posture? *[Bangladesh Satellite Company Limited Assistant Engineer (CSE) 23.08.2025 CMPCT 1431 (ET: BUET)]*
 
@@ -1411,3 +1619,94 @@ Answer: Assessment and audit reports turn the cloud's invisible configuration in
    *It is a **loop, not a project**. A cloud environment changes every day — new instances, new permissions, new services — so a posture that was clean last month is not clean today. That is exactly why continuous **CSPM** (Cloud Security Posture Management) tooling has replaced the annual audit.*
 
    - Limitation worth stating: a report is only a snapshot unless the scanning is continuous. In a cloud where a developer can create a public bucket in seconds, annual audits are far too slow — continuous automated assessment is what actually maintains the security posture.
+
+## 2. A bank hosts its online banking platform on a public cloud infrastructure. Due to a cloud service outage, customers are unable to access services for several hours. Discuss the technical and legal responsibilities of both the cloud service provider and the bank. *[Combined Bank Assistant Database Administrator 08.05.2026]*
+
+Answer: Under the cloud `shared responsibility model`, the cloud service provider (CSP) must keep its infrastructure running as promised in the `SLA` and restore it quickly, while the bank must design a resilient system, keep a business continuity plan and stay fully accountable to its customers and the regulator. Outsourcing moves the work to the CSP, but it does not move the bank's legal responsibility.
+
+What happened
+- The bank's online banking app runs on a public cloud (for example AWS, Azure, Google Cloud).
+- The CSP had an outage, so customers could not log in or pay for several hours.
+- Two parties are involved, and each has its own duties.
+
+Shared responsibility model
+```
+ +------------------------------------------------------+
+ | BANK (customer)  - responsible IN the cloud          |
+ |  application, data, user access, backups,            |
+ |  multi-zone design, DR plan, customer service        |
+ +------------------------------------------------------+
+ | CSP (provider)   - responsible FOR the cloud         |
+ |  data centres, power, hardware, network,             |
+ |  hypervisor, platform services, physical security    |
+ +------------------------------------------------------+
+```
+
+Responsibilities of the cloud service provider
+
+| Type | Responsibility |
+|---|---|
+| Technical | Keep servers, network, power and storage running to the promised uptime (for example 99.95%). |
+| Technical | Offer redundancy: several availability zones and regions, so one failure does not stop everything. |
+| Technical | Detect the outage fast, fix it, and restore service within the agreed recovery time. |
+| Technical | Inform the bank at once through status pages and alerts, and later give a root-cause analysis (RCA) report. |
+| Legal | Honour the `SLA`: if uptime falls below the promise, pay `service credits` (a refund or discount). |
+| Legal | Follow the contract: data protection, confidentiality, data location, and the right of the bank and the regulator to audit. |
+| Legal | Report security or data incidents within the time set in the contract. |
+
+Responsibilities of the bank
+
+| Type | Responsibility |
+|---|---|
+| Technical | Design for failure: run the app in more than one availability zone or region, or use a second cloud or an on-premises backup site. |
+| Technical | Keep a tested `Business Continuity Plan (BCP)` and `Disaster Recovery (DR)` plan with clear `RTO` (how fast to recover) and `RPO` (how much data may be lost). |
+| Technical | Keep its own backups, monitoring and failover, and keep data consistent after recovery (no double or lost transactions). |
+| Legal | Stay fully accountable to customers and to the regulator (Bangladesh Bank). Outsourcing does not move this duty to the CSP. |
+| Legal | Do due diligence before signing, and put strong terms in the contract: SLA, exit plan, audit rights, data inside approved locations. |
+| Legal | Report the incident to the regulator on time, tell customers clearly, handle complaints, and compensate customers if rules require it. |
+| Legal | Protect customer data and privacy during and after the outage. |
+
+Points to note
+- Key idea for the exam: "You can outsource the service, but not the responsibility."
+- The SLA usually gives only service credits. It rarely covers the bank's full business loss, so the bank must reduce risk itself with a resilient design.
+- Relying on one provider and one region is called `concentration risk`. Multi-region or multi-cloud design reduces it.
+- After the outage, both sides should review the RCA and fix the weak points.
+
+# Virtualization & Resource Allocation (1)
+
+## 1. A physical server has 32 CPU cores, 96\text{ GB} RAM, and 4\text{ TB} storage. Each virtual machine (VM) requires 4 CPU cores, 16\text{ GB} RAM, and 500\text{ GB} storage. Calculate the maximum number of VMs that can be hosted on the server without overcommitting resources. Identify which hardware resource limits the number of VMs. *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
+
+Answer:
+
+   Given
+
+   | Resource | Available on server | Required per VM |
+   |---|---|---|
+   | CPU cores | 32 | 4 |
+   | RAM | 96 GB | 16 GB |
+   | Storage | 4 TB = 4096 GB | 500 GB |
+
+   Step 1 - VMs allowed by each resource
+   - By CPU: `32 ÷ 4 = 8 VMs`
+   - By RAM: `96 ÷ 16 = 6 VMs`
+   - By storage: `4096 ÷ 500 = 8.19` → `8 VMs` (a partial VM is not possible)
+
+   Step 2 - take the minimum
+   - Without overcommitting, every resource must be sufficient at the same time.
+   - `Maximum VMs = min(8, 6, 8) = 6`
+
+   Final answer
+   - Maximum number of VMs = 6
+   - The limiting resource is RAM. It allows only 6 VMs while CPU and storage each allow 8.
+
+   Step 3 - resources left unused with 6 VMs
+
+   | Resource | Used by 6 VMs | Remaining |
+   |---|---|---|
+   | CPU cores | 6 × 4 = 24 | 8 cores idle |
+   | RAM | 6 × 16 = 96 GB | 0 GB — fully consumed |
+   | Storage | 6 × 500 = 3000 GB | 1096 GB free |
+
+   - The bottleneck is clear: RAM is exactly exhausted while 8 CPU cores and about 1 TB of disk sit idle.
+   - To reach the CPU and storage limit of 8 VMs, the server would need `8 × 16 = 128 GB` of RAM, so adding 32 GB more would balance the machine.
+   - Note that RAM is the one resource hypervisors overcommit most cautiously, because unlike CPU time it cannot be time-shared without heavy swapping.

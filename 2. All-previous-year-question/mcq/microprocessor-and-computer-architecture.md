@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 9 subtopics · 158 questions
+**Table of Contents** — 9 subtopics · 159 questions
 
 - [CPU & Registers (59)](#cpu--registers-59)
   - [CPU Architecture, ALU & Registers (35)](#cpu-architecture-alu--registers-35)
@@ -10,7 +10,7 @@
 - [Secondary Storage (HDD & Disk Organization) (14)](#secondary-storage-hdd--disk-organization-14)
 - [Assembly Language & Machine Code (7)](#assembly-language--machine-code-7)
 - [Interrupts & I/O (6)](#interrupts--io-6)
-- [Intel 8085 & 8086 Microprocessors (3)](#intel-8085--8086-microprocessors-3)
+- [Intel 8085 & 8086 Microprocessors (4)](#intel-8085--8086-microprocessors-4)
 - [Addressing Modes & Instruction Formats (2)](#addressing-modes--instruction-formats-2)
 - [Parallel Processing & Pipelining (1)](#parallel-processing--pipelining-1)
 
@@ -979,7 +979,7 @@
    (c) uses more memory  
    (d) requires fewer devices
 
-## Intel 8085 & 8086 Microprocessors (3)
+## Intel 8085 & 8086 Microprocessors (4)
 
 1. **Which of the following is used to transfer an instruction from 8086 to 8087?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NPU PreliAna 851]*  
    (a) INT 3  
@@ -998,6 +998,12 @@
    (b) 0FFFFH  
    (c) 00000H  
    (d) 00001H
+
+4. **The Intel 8086 microprocessor is a ______ bit microprocessor.** *[Combined Bank Officer (IT) 27.07.2026 (ET: BIBM)]*  
+   A) 8-bit  
+   B) 16-bit  
+   C) 32-bit  
+   D) 64-bit
 
 ## Addressing Modes & Instruction Formats (2)
 

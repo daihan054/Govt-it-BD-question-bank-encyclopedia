@@ -1,11 +1,11 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 124 questions
+**Table of Contents** — 8 subtopics · 139 questions
 
-- [Focus Writing (42)](#focus-writing-42)
-- [English Grammar (31)](#english-grammar-31)
-- [Translation (20)](#translation-20)
-- [Idioms & Phrases (10)](#idioms--phrases-10)
-- [English Vocabulary & Antonyms (7)](#english-vocabulary--antonyms-7)
+- [Focus Writing (48)](#focus-writing-48)
+- [English Grammar (33)](#english-grammar-33)
+- [Translation (23)](#translation-23)
+- [Idioms & Phrases (11)](#idioms--phrases-11)
+- [English Vocabulary & Antonyms (10)](#english-vocabulary--antonyms-10)
 - [Letter & Application Writing (7)](#letter--application-writing-7)
 - [Reading Comprehension (6)](#reading-comprehension-6)
 - [English Literature & Authors (1)](#english-literature--authors-1)
@@ -14,7 +14,7 @@
 
 ---
 
-## Focus Writing (42)
+## Focus Writing (48)
 
 1. **Write an essay on: Impacts of Cashless Society** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
@@ -52,7 +52,7 @@
 
 17. **Focus Writing in English: The Importance of Digital Literacy in Expanding Cashless Transactions in Bangladesh: Discuss how digital skills influence financial inclusion, the adoption of digital payment systems, and the challenges of building a cashless economy.** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
 
-18. **Focus writing in English: Metro Rail Equal Opportunity** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CMPCT 559 (ET: BIBM)]*
+18. **Focus writing in English: Metro Rail Equal Opportunity** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CMPCT 559 (ET: BIBM)], [RAKUB Assistant Network System Engineer 03.11.2023 (ET: BIBM)]*
 
 19. **Write an essay on 'Women's Empowerment and Gender Equality in Bangladesh' within 200 (+/- 10%) words.** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 CMPCT 530 (ET: MIST)]*
 
@@ -103,7 +103,21 @@
 42. **Write an essay on “Visiting Natural Beauties in Bangladesh”.** *[BPSC Assistant Programmer 08-12-2026]*
 [Hints: Introduction – The main natural attractions in Bangladesh – Challenges for tourist facilities – how to improve the tourist facilities in Bangladesh – Conclusion]
 
-## English Grammar (31)
+43. **English focus: Earthquake Risk management and mitigation** *[Sonali Bank Assistant Database Administrator 09.01.2026]*
+
+44. **Write a paragraph on: Street food culture in Dhaka.** *[Combined Bank Assistant Programmer 17.01.2026]*
+
+45. **Focus Writing in English (10 Marks)** *[Combined Bank Senior Officer (IT) 17.10.2025]*
+
+   Why are data privacy and regulatory compliance (such as AML, KYC, and international data- protection standards) vital for the stability and credibility of the banking sector in Bangladesh? Discuss with examples and practical recommendations.
+
+46. **Write an Essay in English: Online Banking** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
+
+47. **"Data is the new compute in today's Al era." Critically analyze this statement in the context of modem Al applications. Your answer should demonstrate clarity of thought, coherence, and relevance to the topic.** *[Combined Bank Assistant Engineer (IT) / AME 24.01.2026]*
+
+48. **Painful memories should removable through medical technology. Good/bad** *[RAKUB Assistant Network Engineer 05-06-2026]*
+
+## English Grammar (33)
 
 1. **Write only the correct answers:** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
    a) Choose the correct option: By the time we arrived, the film _________ (started / had started / has started)
@@ -214,7 +228,21 @@ c) I was taken back – my bed.
 d) Hang your coat up – the hook.
 e) How many students were – the lecture?
 
-## Translation (20)
+32. **From the parentheses in each sentence, write only the correct answer.** *[Combined Bank Assistant Programmer 17.01.2026]*
+   A. If the department had allocated more funds, the project (would succeed / would have succeeded).
+   B. By next month, the university (will have completed/ will complete) the accreditation process.
+   C. Hardly (did the presentation begin/ had the presentation begun) when the technical problem occurred.
+   D. The committee, as well as its sub-groups, (meets/meet) regularly to discuss policy matters.
+   E. He had better (leave/left) the station before it's too late.
+   F. The methodology section is comprehensive; (for example / however), the discussion lacks critical depth.
+   G. The research team arrived at (a / an) unanimous conclusion after extensive discussion.
+   H. The students were warned that any breach of conduct could result (in / to) suspension.
+   I. She is one of the scholars who (advocates / advocate) a critical pedagogy approach.
+   J. The researcher insisted that the data (be / is) analyzed before publication.
+
+33. **Bread made ___ wheat.** *[BKKB Assistant Programmer 21.08.2026]*
+
+## Translation (23)
 
 1. Translate the following passage into English:
 "এক কুখ্যাত চোর একটি আঙুর ক্ষেতের পাশ দিয়ে যাচ্ছিল। উঁচুতে ঝুলানো আঙুর দেখে সে তা খাওয়ার চেষ্টা করল, কিন্তু বারবার চেষ্টা করেও ব্যর্থ হলো। অবশেষে সে হতাশ হয়ে চলে গেল। যাওয়ার সময় বলল, আঙুরগুলো আসলেও টক।" *[Officer (IT) 31 Jul 2026 bscs 01 (ET: N/A)]*
@@ -241,7 +269,7 @@ e) How many students were – the lecture?
 10. **Translate the following passage into English:** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
 “কথায় আছে, সময়ের এক ফোঁড় অসময়ের দশ ফোঁড়। অথচ আমরা আজ করব কাল করব বলে কাজ ফেলে রেখে ভাগ্যের দোহাই দিতে পছন্দ করি। আকাশকুসুম কল্পনা করে জীবনে রাতারাতি সফল হওয়া যায় না। যে জাতি যত বেশি পরিশ্রমী, সে জাতি তত বেশি উন্নত। তাই কথায় কথায় অজুহাত না দেখিয়ে আমাদের এখনই কাজে নেমে পড়া উচিত।”
 
-11. **Translate Bangla to English:** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CMPCT 559 (ET: BIBM)]*
+11. **Translate Bangla to English:** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CMPCT 559 (ET: BIBM)], [RAKUB Assistant Network System Engineer 03.11.2023 (ET: BIBM)]*
 
 12. **Translation (Bangla to English)**
     **যুব উন্নয়ন বিষয়ক......** *[Combined Bank Senior Officer (IT) 13.10.2023 CMPCT 521 (ET: MIST)]*
@@ -263,7 +291,19 @@ e) How many students were – the lecture?
 20. **Translate the following passage into English.** *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
 করোনার টিকা বাজারে এলে দেশের সবার জন্য তা সংগ্রহ করতে চায় সরকার। ধারণা করা হচ্ছে, সবার জন্য টিকা সংগ্রহে ১৭ হাজার কোটি টাকার প্রয়োজন হবে। এই অর্থ সংগ্রহে উন্নয়ন সহযোগীদের সহায়তা চাওয়ার সিদ্ধান্ত নিয়েছে সরকার। ধারণা করা হচ্ছে, জনপ্রতি দুই ডোজ টিকার প্রয়োজন হতে পারে। এর দাম পড়তে পারে ১০ থেকে ১২ ডলার বা কমবেশি এক হাজার টাকা। পরিসংখ্যান ব্যুরো (বিবিএস) তথ্য অনুযায়ী দেশের জনসংখ্যা এখন ১৬ কোটি ৫০ লাখ। সে হিসাবে মোট ১৭ হাজার ২০০ কোটি টাকার প্রয়োজন হবে। স্বাস্থ্য মন্ত্রণালয় থেকে প্রাথমিক এই হিসাব করা হয়েছে বলে ইতোমধ্যে সূত্র জানিয়েছে। এই অর্থের চাহিদা মাথায় রেখেই উন্নয়ন সহযোগীদের সহায়তা চাওয়া হচ্ছে।
 
-## Idioms & Phrases (10)
+21. **Translate into English:** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
+
+   বর্তমান ডিজিটাল যুগে গুগল ড্রাইভ এখন শুধু একটি ফাইল সংরক্ষণের জায়গা নয়, বরং এটি পড়াশোনা, অফিসের কাজ ও ব্যক্তিগত নথি ব্যবস্থাপনার একটি গুরুত্বপূর্ণ ডিজিটাল মাধ্যম। প্রতিদিনই কোটি কোটি মানুষ এ ক্লাউড স্টোরেজ সেবার ওপর নির্ভর করছে। তবে নিয়মিত ব্যবহার করলেও অনেকেই জানেন না, গুগল ড্রাইভে এমন কিছু লুকানো ফিচার রয়েছে, যা ব্যবহারকারীর কাজকে আরো সহজ, দ্রুততর ও কার্যকর করে তুলতে পারে। ই-মেইলে বড় ফাইল পাঠানোর ক্ষেত্রে অ্যাটাচমেন্ট সাইজ একটি বড় সমস্যা। তবে জিমেইল ব্যবহারকারীরা গুগল ড্রাইভ থেকে সরাসরি ফাইল যুক্ত করে সহজেই বড় ফাইল পাঠাতে পারেন।
+
+22. **Translation : Bangla to English (10 Marks)** *[Combined Bank Senior Officer (IT) 17.10.2025]*
+
+   বাংলাদেশের তরুণ জনগোষ্ঠীর একটি বড় অংশ বর্তমানে শিক্ষা, কর্মসংস্থান বা প্রশিক্ষণ-এই তিনটির কোনো ক্ষেত্রেই সক্রিয় নয়। এই শ্রেণির তরুণ-তরুণীরা না পড়াশোনায় যুক্ত, না কোনো আযমূলক কাজে নিয়োজিত, আবার কোনো প্রশিক্ষণমূলক কর্মসূচিতেও অংশ নিচ্ছে না। ফলে দেশের বিপুল জনশক্তির একটি অংশ অকেজো থেকে যাচ্ছে, যা অর্থনৈতিক ও সামাজিক উভয় ক্ষেত্রেই উদ্বেগজনক । এই সমস্যার প্রধান কারণ হলো শিক্ষার সঙ্গে কর্মক্ষেত্রের প্রয়োজনের সামঞ্জস্যহীনতা, দক্ষতার ঘাটতি, কর্মসংস্থানের অভাব, সামাজিক বাধা এবং মানসিক অনুপ্রেরণার অভাব। বিশেষ করে নারী ও গ্রামীণ এলাকার তরুণদের মধ্যে এই সমস্যা বেশি লক্ষ করা যায়।
+
+23. **1) Translate into English** *[Bangladesh Bank Data Entry Operator (IT) 2020 (ET: N/A)]*
+
+   গত দুই দশকে বিশ্বজুড়ে তথ্যপ্রযুক্তিতে ঘটেছে অভাবনীয় সব পরিবর্তন ও সাফল্য। তথ্যপ্রযুক্তি সময় ও দূরত্বকে জয় করেছে। বাংলাদেশও তথ্যপ্রযুক্তির স্পর্শে জেগে উঠেছে। দেশে সম্প্রতি তথ্যপ্রযুক্তির উল্লেখযোগ্য বিকাশ ঘটেছে। বাংলাদেশে টেলিযোগাযোগসহ কষি, শিক্ষা, স্বাস্থ্য, আমদানি-রপ্তানি, সরকারি-বেসরকারিসহ অনেক কর্মকাও নিয়ন্ত্রিত হচ্ছে অটোমেটেড ডিজিটাল পদ্ধতিতে। ইতিমধ্যেই চট্টগ্রাম বন্দরে চালু হয়েছে অটোমেশন। অনলাইনে শেয়ার বাজার ও ব্যাংকিং কর্মকাণ্ডসহ বিশ্ববিদ্যালয় গুলোতে ভর্তির জন্য আবেদনপত্র সংগ্রহ ও জমা দেয়ার পাশাপাশি ওয়েবসাইটে পাওয়া যাচ্ছে পরীক্ষার ফলাফল। ফলে অপারেটর, প্রোগ্রামার, হার্ডওয়্যার-সফটওয়্যার ইঞ্জিনিয়ার পদে বহুলোকের কর্মসংস্থানেও সৃষ্টি হয়েছে।
+
+## Idioms & Phrases (11)
 
 1. **What is the meaning of “see eye to eye”?** *[BCC Assistant Programmer 11.11.2023 CMPCT 548 (ET: N/A)]*
 
@@ -286,7 +326,9 @@ e) How many students were – the lecture?
 10. **Write a sentence with each of the idioms and phrases:** *[BPSC Assistant Programmer 08-12-2026]*
 (a) Irony of fate (b) Black and white (c) Cats and dogs (d) At the eleventh hour (e) Hard up
 
-## English Vocabulary & Antonyms (7)
+11. **What does “Break a leg” mean?** *[BKKB Assistant Programmer 21.08.2026]*
+
+## English Vocabulary & Antonyms (10)
 
 1. **What is the Opposite word of Transparent?** *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 402 (ET: BUET)]*
 
@@ -301,6 +343,14 @@ e) How many students were – the lecture?
 6. **১. What is the synonym of Certainly?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 945 (ET: N/A)]*
 
 7. **৫. Spelling Correction: Tsunami, Commission, Laughping, hetarogineous.** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 945 (ET: N/A)]*
+
+8. **What is the antonym of “Imprudent”?** *[BKKB Assistant Programmer 21.08.2026]*
+
+9. **Make meaningful sentences with the following words. Do not change the grammatical category of the word.** *[Combined Bank Assistant Programmer 17.01.2026]*
+
+   Judicious, condone. Fabricate, accentuate, multifaceted
+
+10. **What are the synonyms of “Smiling”?** *[BKKB Assistant Programmer 21.08.2026]*
 
 ## Letter & Application Writing (7)
 

@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 150 questions
+**Table of Contents** — 7 subtopics · 151 questions
 
 - [Java Programming (59)](#java-programming-59)
 - [Polymorphism & Overloading (25)](#polymorphism--overloading-25)
@@ -7,7 +7,7 @@
   - [Abstract Classes (3)](#abstract-classes-3)
   - [Destructors (2)](#destructors-2)
 - [OOP Concepts & Principles (23)](#oop-concepts--principles-23)
-- [Inheritance (15)](#inheritance-15)
+- [Inheritance (16)](#inheritance-16)
 - [Encapsulation & Access Modifiers (13)](#encapsulation--access-modifiers-13)
 - [Constructors & Destructors (8)](#constructors--destructors-8)
 - [Exception Handling (7)](#exception-handling-7)
@@ -756,7 +756,7 @@ public class main\{
    C. Interface Segregation Principle  
    D. Open/Closed Principle
 
-## Inheritance (15)
+## Inheritance (16)
 
 1. **Which OOP concept allows a subclass to provide its own implementation of a method inherited from a superclass?** *[Combined Bank Assistant Programmer 31.10.2026 NPU PreliAna 776]*  
    (a) Encapsulation  
@@ -841,6 +841,12 @@ public class main\{
    B. Encapsulation  
    C. Inheritance  
    D. Abstraction
+
+16. **Suppose that a class A is defined with two variables name1, name2 and three methods with arguments int f1(int), void f2(String) and String f3(String, int). Then choose which one of the following cannot be asked in a class B which is extended from A?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 (ET: N/A)]*  
+   A) int f1(int)  
+   B) int f1(String)  
+   C) int f2(String)  
+   D) int f2(int)
 
 ## Encapsulation & Access Modifiers (13)
 

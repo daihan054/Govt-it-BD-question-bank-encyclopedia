@@ -1,29 +1,29 @@
 <!-- TOC START -->
-**Table of Contents** — 15 subtopics · 212 questions
+**Table of Contents** — 15 subtopics · 245 questions
 
-- [Social Engineering & Cyber Attacks (36)](#social-engineering--cyber-attacks-36)
+- [Social Engineering & Cyber Attacks (39)](#social-engineering--cyber-attacks-39)
   - [Network & Infrastructure Attacks (MITM, Spoofing, DoS/DDoS, MAC/DNS/DHCP attacks) (21)](#network--infrastructure-attacks-mitm-spoofing-dosddos-macdnsdhcp-attacks-21)
-  - [Cyber Attack Overview & Classification (11)](#cyber-attack-overview--classification-11)
-  - [Social Engineering Attacks (Phishing & Pharming) (4)](#social-engineering-attacks-phishing--pharming-4)
-- [Cryptography (32)](#cryptography-32)
-- [Firewalls & Network Defense (22)](#firewalls--network-defense-22)
-- [Malware & Security Threats (21)](#malware--security-threats-21)
-- [Web Security Vulnerabilities (21)](#web-security-vulnerabilities-21)
-- [Authentication & Access Control (18)](#authentication--access-control-18)
+  - [Cyber Attack Overview & Classification (13)](#cyber-attack-overview--classification-13)
+  - [Social Engineering Attacks (Phishing & Pharming) (5)](#social-engineering-attacks-phishing--pharming-5)
+- [Cryptography (37)](#cryptography-37)
+- [Firewalls & Network Defense (28)](#firewalls--network-defense-28)
+- [Malware & Security Threats (26)](#malware--security-threats-26)
+- [Web Security Vulnerabilities (22)](#web-security-vulnerabilities-22)
+- [Authentication & Access Control (19)](#authentication--access-control-19)
   - [Two-Factor / Multi-Factor Authentication (9)](#two-factor--multi-factor-authentication-9)
   - [Digital Signatures & Certificates (7)](#digital-signatures--certificates-7)
-  - [Other (LDAP, Password Protection) (2)](#other-ldap-password-protection-2)
+  - [Other (LDAP, Password Protection) (3)](#other-ldap-password-protection-3)
+- [Security Principles (CIA Triad) (15)](#security-principles-cia-triad-15)
 - [Cryptography & Network Security (14)](#cryptography--network-security-14)
   - [GK / English Essay Questions (Off-topic) (6)](#gk--english-essay-questions-off-topic-6)
   - [Cryptography & Network Security Core (5)](#cryptography--network-security-core-5)
   - [Operating System Questions (Misplaced) (2)](#operating-system-questions-misplaced-2)
   - [Software Release Security Practices (1)](#software-release-security-practices-1)
-- [Security Protocols (SSL/TLS, HTTPS) (12)](#security-protocols-ssltls-https-12)
-- [Cyber Crime & Security (10)](#cyber-crime--security-10)
-- [Security Principles (CIA Triad) (9)](#security-principles-cia-triad-9)
-- [VPN & Tunneling Protocols (IPsec, SSL VPN) (7)](#vpn--tunneling-protocols-ipsec-ssl-vpn-7)
+- [Security Protocols (SSL/TLS, HTTPS) (14)](#security-protocols-ssltls-https-14)
+- [Cyber Crime & Security (12)](#cyber-crime--security-12)
+- [VPN & Tunneling Protocols (IPsec, SSL VPN) (8)](#vpn--tunneling-protocols-ipsec-ssl-vpn-8)
+- [Cryptography & Network Security Scenarios (4)](#cryptography--network-security-scenarios-4)
 - [Critical Information Infrastructure (CII) & Cyber Governance (3)](#critical-information-infrastructure-cii--cyber-governance-3)
-- [Cryptography & Network Security Scenarios (3)](#cryptography--network-security-scenarios-3)
 - [Email & Messaging Security (Spam, Phishing) (3)](#email--messaging-security-spam-phishing-3)
 - [Buffer Overflow & Software Vulnerabilities (1)](#buffer-overflow--software-vulnerabilities-1)
 
@@ -31,7 +31,7 @@
 
 ---
 
-# Social Engineering & Cyber Attacks (36)
+# Social Engineering & Cyber Attacks (39)
 
 ## Network & Infrastructure Attacks (MITM, Spoofing, DoS/DDoS, MAC/DNS/DHCP attacks) (21)
 
@@ -605,7 +605,7 @@ Answer: ARP spoofing is an attack in which forged ARP reply messages are sent on
 
    *ARP spoofing is the standard way to get **into the middle**. Once both the victim and the gateway have poisoned caches, the attacker sits on the path in both directions and can read, change or drop anything that is not encrypted — which is exactly the position a man-in-the-middle attack needs. (Diagram: GeeksforGeeks, "ARP Spoofing".)*
 
-### 17. Difference between spoofing and sniffing *[Combined 4 Banks Assistant Programmer 2020 CMPCT 1002 (ET: DU)]*
+### 17. Difference between spoofing and sniffing *[Combined 4 Banks Assistant Programmer 2020 CMPCT 1002 (ET: DU)], [Sonali and Developement Bank Senior Officer (IT) 03.11.2020]*
 
 Answer:
 
@@ -754,7 +754,7 @@ Answer: MAC flooding is an attack that overflows a switch's CAM (MAC address) ta
     - Port security — limit MAC addresses per port with a violation action of shutdown or restrict. This is the direct fix.
     - Sticky MAC binding, 802.1X authentication, VLAN segmentation, disabling unused ports, monitoring CAM table size, and encryption so that captured traffic is unreadable.
 
-## Cyber Attack Overview & Classification (11)
+## Cyber Attack Overview & Classification (13)
 
    What DAI inspects
    ![ARP spoofing: forged ARP replies redirect a victim's traffic through the attacker](images/arp-spoofing-gfg.png)
@@ -1151,7 +1151,81 @@ Points to note
 - DoS and DDoS attack **availability**; phishing and MITM mostly attack **confidentiality**; SQL injection can attack all three.
 - In the exam, do not just list names — give one line for each, as in the table above. A bare list of ten names scores less than five names with a short explanation.
 
-## Social Engineering Attacks (Phishing & Pharming) (4)
+### 12. 6 (b) In the case of data transaction over the internet, what are security and privacy risks? Show example each risk. 5 marks *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+Answer: When data moves over the internet (online payment, login, form submission), the main risks are eavesdropping, man-in-the-middle attacks, phishing and fake sites, data breaches on the server, identity theft and fraud (security risks), and tracking, over-collection and misuse or sale of personal data (privacy risks). Each one can be shown with a simple example.
+
+Security risks
+
+| Risk | What happens | Example |
+|---|---|---|
+| Eavesdropping (sniffing) | An attacker reads data travelling on the network | On free café Wi-Fi, a hacker captures a password sent to an `http://` (not https) site |
+| Man-in-the-middle (MITM) | Attacker sits between user and server, reads or changes data | A fake Wi-Fi hotspot changes the receiver's account number in a money transfer |
+| Phishing / fake website | User is tricked into giving login or card details | An SMS says "your bKash account is blocked, click here", and the link opens a fake login page |
+| Data breach on the server | Hackers break into the company's database | An online shop's customer table with card numbers is stolen and sold |
+| Identity theft and fraud | Stolen details are used to buy or transfer money | A stolen card number is used for online shopping abroad |
+| Malware on the device | Keyloggers or banking trojans steal what the user types | A pirated app installs a keylogger that records the internet banking password |
+| Replay / session hijacking | Attacker reuses a captured session cookie or request | A stolen session cookie lets the attacker stay logged in as the user |
+
+![A man-in-the-middle attack, where the attacker intercepts and may alter the traffic passing between two parties who believe they are talking directly to each other](images/mitm-attack-gfg.jpg)
+
+*A man-in-the-middle attack on an online transaction.*
+
+Privacy risks
+
+| Risk | What happens | Example |
+|---|---|---|
+| Tracking cookies and profiling | Sites follow your activity to build a profile | After searching for a phone, ads for that phone follow you on every site |
+| Over-collection of data | More data is taken than the transaction needs | A shopping app asks for contacts and location to sell a T-shirt |
+| Sharing or selling data | Data goes to third parties without consent | A site sells customers' phone numbers to marketing companies, causing spam calls |
+| Data retention | Data is kept longer than needed and leaks later | Old order records with addresses leak years later |
+
+How to reduce the risks
+- Use `HTTPS` (TLS encryption) and check the lock icon; avoid public Wi-Fi for payments or use a VPN.
+- Use OTP / multi-factor authentication and never share PIN or OTP.
+- Shops should encrypt stored data, follow PCI DSS for cards, and patch servers.
+- Read privacy settings, block third-party cookies, and give only needed data.
+
+Points to note
+- Security risk = data is stolen or changed. Privacy risk = data is used in ways the user did not agree to.
+- Encryption protects data in transit; it does not stop a phishing site the user visits by choice.
+
+### 13. 7. (a) Briefly describe the relationship among threat, vulnerability, and attack. Give examples. *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 (ET: N/A)]*
+
+Answer: A vulnerability is a weakness in a system. A threat is anything that could use (exploit) that weakness to cause harm. An attack is the actual action in which a threat agent exploits the vulnerability. So: a threat exploits a vulnerability, and when it really happens, it is an attack.
+
+The three terms
+- `Vulnerability`: a weakness or flaw in software, hardware, settings or people. Example: a web form that does not check its input.
+- `Threat`: a possible danger that can exploit a vulnerability. It may be a person (hacker), malware, or even an accident or a flood. Example: a hacker who knows SQL injection.
+- `Attack`: a real, deliberate attempt to break security by exploiting a vulnerability. Example: the hacker types `' OR '1'='1` into the form and reads the customer table.
+
+How they are related
+
+```
+ Threat agent  ---exploits--->  Vulnerability  ---results in--->  Attack  --->  Harm (loss of C, I or A)
+ (hacker, malware)              (weak point)                      (actual event)
+```
+
+- A vulnerability alone does no harm. It needs a threat.
+- A threat alone does no harm. It needs a vulnerability to use.
+- When a threat actually uses a vulnerability, an attack happens.
+- Security controls (patches, firewalls, training) remove vulnerabilities or block threats, so attacks fail.
+
+Examples
+
+| Vulnerability | Threat | Attack |
+|---|---|---|
+| Unpatched Windows SMB flaw | Ransomware worm | WannaCry encrypts the files (2017) |
+| Weak password "123456" | Password cracker | Brute-force login to the account |
+| No input validation on a web form | Hacker | SQL injection steals data |
+| Staff not trained | Phisher | Phishing email steals login details |
+| Server room with no lock | Thief | Server is stolen |
+
+Points to note
+- Risk is the chance that a threat exploits a vulnerability, times the damage: Risk = Threat x Vulnerability x Impact.
+- Not every threat becomes an attack, and not every attack succeeds. It depends on how weak the system is and what controls are in place.
+
+## Social Engineering Attacks (Phishing & Pharming) (5)
 
    DNS poisoning, drawn
    ![A DNS spoofing attack: the attacker injects a forged DNS response so the victim's browser resolves a legitimate domain name to the attacker's IP address](images/dns-spoofing-gfg.png)
@@ -1295,7 +1369,53 @@ Answer:
 
    *আক্রমণকারী বিশ্বাসযোগ্য প্রতিষ্ঠানের (ব্যাংক, অফিস, কুরিয়ার) ছদ্মবেশে ইমেইল বা SMS পাঠায়, তাতে থাকে নকল ওয়েবসাইটের লিংক। ব্যবহারকারী সেখানে ইউজারনেম-পাসওয়ার্ড বা কার্ডের তথ্য দিলে তা সরাসরি আক্রমণকারীর কাছে চলে যায়। ক্ষতি — অ্যাকাউন্ট দখল, আর্থিক ক্ষতি, প্রতিষ্ঠানের নেটওয়ার্কে প্রবেশ (ransomware-এর প্রথম ধাপ প্রায়ই phishing), এবং সুনামহানি। (Diagram: GeeksforGeeks, "Phishing in Cyber Security".)*
 
-# Cryptography (32)
+### 5. What is Phishing? Describe different type of phishing attack *[Sonali Bank Assistant Database Administrator 09.01.2026]*
+
+Answer: Phishing is a cyber attack in which the attacker pretends to be a trusted person or organisation, such as a bank, to trick people into giving secret information (password, OTP, card number) or installing malware.
+
+How it works
+```
+Attacker sends a fake message ("Your account will be closed, click here")
+        |
+        v
+Victim clicks the link and sees a fake page that looks like the bank's site
+        |
+        v
+Victim types user ID, password, OTP
+        |
+        v
+Attacker uses them to log in and steal money or data
+```
+
+![Phishing methods: a malicious file carries malware, a fake Wi-Fi hotspot allows data interception, a fake social profile gains trust to collect information, and a fake link leads to a phishing website for credential theft](images/phishing-gfg.webp)
+
+*Common ways a phishing attack reaches the victim.*
+
+Types of phishing attack
+
+| Type | How it is done | Example |
+|---|---|---|
+| Email phishing | The same fake email goes to thousands of people | "Verify your account within 24 hours" |
+| Spear phishing | Aimed at one person or group, using their real details | A mail to a bank's system admin with his name and project |
+| Whaling | Spear phishing against top people (CEO, MD, CFO) | A fake letter from a regulator asking for a payment |
+| Smishing | Through SMS or chat messages | "You won a prize, click the link" |
+| Vishing | Through a voice call | A caller says he is from the bank and asks for the OTP |
+| Clone phishing | A copy of a real email, with the link or file changed | "Resending the invoice", now with malware |
+| Angler phishing | A fake customer-care account on social media | A fake bank page replies to your complaint |
+| Quishing | Through a QR code | A fake payment QR code pasted on a shop wall |
+| Pharming | The victim is sent to a fake site even after typing the right address | DNS settings of the router are changed |
+
+Signs of a phishing message
+- It creates hurry or fear.
+- The sender address or link has a small spelling change, such as `paypa1.com`.
+- It asks for a password, PIN or OTP. A real bank never asks for these.
+
+Points to note
+- Phishing is a social engineering attack. It attacks the person, not the computer.
+- Spear phishing is more dangerous than email phishing, because the message looks personal and real.
+- Pharming needs no click on a fake link, so some books count it as a separate attack.
+
+# Cryptography (37)
 
 ## 1. Write the differences among encryption, hashing, and digital signatures. Mention their uses in cybersecurity. *[NPCBL Sub-Assistant Engineer (Cyber Security Analyst) 11.07.2026 (ET: N/A)]*
 
@@ -2404,7 +2524,225 @@ Points to note
 - Real systems use **both**. In HTTPS, asymmetric cryptography is used once to exchange a fresh symmetric key safely, then fast symmetric encryption (AES) protects all the actual data.
 - With n people, symmetric cryptography needs n(n-1)/2 secret keys (one per pair), while asymmetric needs only n key pairs. This is why asymmetric scales better for key distribution.
 
-# Firewalls & Network Defense (22)
+## 33. i. For securing a bank's sensitive customer data, what is the fundamental difference in the specific technologies used to protect "Data in Transit versus "Data at Rest? *[Combined Bank Assistant Engineer (IT) / AME 08.05.2026]*
+
+ii. What defines a "Zero-Day" vulnerability, and why do traditional signature-based antivirus solutions fail to protect a bank's servers against them?
+
+Answer: (i) Data in transit is protected by encrypting the network connection (mainly `TLS`/`HTTPS`, plus `VPN`/`IPsec`), while data at rest is protected by encrypting the storage itself (for example `AES-256` disk, database `TDE` or file encryption with keys kept in an `HSM`/KMS). (ii) A zero-day vulnerability is a security flaw that the vendor does not yet know about, so no patch exists; signature-based antivirus fails because it can only catch threats whose signature is already in its database, and a zero-day exploit has no known signature.
+
+(i) Data in transit vs data at rest
+- Data in transit: data moving over a network. Example: a customer's login and fund-transfer request going from the mobile app to the bank server, or data moving between two data centres.
+- Data at rest: data stored and not moving. Example: customer records in the core banking database, backups on tape, files on a server disk.
+- The threat is different, so the technology is different. In transit, the risk is someone listening on the line (sniffing, Man-in-the-Middle). At rest, the risk is someone stealing the disk, the backup or the database file.
+
+| Point | Data in transit | Data at rest |
+|---|---|---|
+| Where the data is | Moving on a network | Stored on disk, database, backup |
+| Main threat | Sniffing, Man-in-the-Middle, session hijack | Stolen disk/laptop, stolen backup, insider copy |
+| Main technology | `TLS 1.2/1.3` (`HTTPS`), `VPN` (`IPsec`, SSL VPN), `SSH`/`SFTP` | `AES-256` full-disk encryption, database `TDE` (Transparent Data Encryption), column/file encryption |
+| Keys | Session keys made fresh for each connection (key exchange with RSA/ECDHE) | Long-life keys kept in an `HSM` or key management system |
+| Extra checks | Digital certificates, certificate pinning, message integrity (MAC) | Access control, key rotation, secure backup |
+
+- Simple rule: encrypting one does not protect the other. A bank must do both.
+
+(ii) Zero-day vulnerability
+- A zero-day is a hole in software, hardware or firmware that the vendor does not know about yet. The vendor has had "zero days" to fix it.
+- A zero-day exploit is the attack code that uses this hole. It is very dangerous because no patch exists when it is used.
+
+Why signature-based antivirus fails
+- A signature is a known pattern (for example a hash or byte string) taken from malware that was already found and analysed.
+- The antivirus compares every file with its list of signatures. If there is no match, the file is treated as clean.
+- A zero-day attack is new, so its signature is not in the list yet. The antivirus simply does not recognise it.
+- Attackers also change (obfuscate, pack, encrypt) their code so that it does not match old signatures.
+- Some attacks are fileless: they run only in memory, so there is no file to scan.
+
+How a bank protects its servers instead
+- Behaviour-based detection (EDR/XDR): watch what a program does (strange privilege escalation, mass file encryption) rather than what it looks like.
+- Fast patching once a fix is released, plus virtual patching with an IPS/WAF.
+- Network segmentation and least privilege, so one hacked server cannot reach everything.
+- Application whitelisting, sandboxing of attachments, and 24x7 SOC monitoring with a SIEM.
+
+Points to note
+- `TLS` protects data only while it travels; once stored, it needs at-rest encryption.
+- Antivirus signatures work well for known malware but are reactive; zero-days need proactive (behaviour and anomaly) defence.
+
+## 34. Encrypt the message "THIS IS A" using a shift cipher with a key of 20. Ignore the space between words. Decrypt the message to get the original plaintext. *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 (ET: N/A)]*
+
+Answer: Ciphertext = NBCMCMU. Decrypting NBCMCMU with the same key 20 gives back THISISA ("THIS IS A").
+
+Formulas
+```
+Letters as numbers: A = 0, B = 1, ..., Z = 25
+Encryption: C = (P + K) mod 26
+Decryption: P = (C - K) mod 26        (add 26 if the result is negative)
+Key K = 20
+```
+
+Plaintext without spaces: THISISA
+
+Encryption
+| Plain | P | P + 20 | (P + 20) mod 26 | Cipher |
+|---|---|---|---|---|
+| T | 19 | 39 | 13 | N |
+| H | 7 | 27 | 1 | B |
+| I | 8 | 28 | 2 | C |
+| S | 18 | 38 | 12 | M |
+| I | 8 | 28 | 2 | C |
+| S | 18 | 38 | 12 | M |
+| A | 0 | 20 | 20 | U |
+
+Ciphertext: NBCMCMU
+
+Decryption
+| Cipher | C | C - 20 | (C - 20) mod 26 | Plain |
+|---|---|---|---|---|
+| N | 13 | -7 | 19 | T |
+| B | 1 | -19 | 7 | H |
+| C | 2 | -18 | 8 | I |
+| M | 12 | -8 | 18 | S |
+| C | 2 | -18 | 8 | I |
+| M | 12 | -8 | 18 | S |
+| U | 20 | 0 | 0 | A |
+
+Plaintext: THISISA, read as "THIS IS A".
+
+Check: -7 mod 26 = -7 + 26 = 19, which is T. Every negative value is fixed the same way.
+
+Final answer: Encrypted text = NBCMCMU; decrypted text = THISISA.
+
+Points to note
+- Shifting by 20 forward is the same as shifting by 6 backward (20 = 26 - 6). So decryption with key 20 equals encryption with key 6.
+- The same letter always gives the same cipher letter (I -> C, S -> M). This pattern is why shift ciphers are easy to break.
+- Only 25 useful keys exist, so a brute-force attack tries them all in seconds.
+
+## 35. 10(c) Explain how “Diffie Hellman Key Exchange” establishes a shared secret. *[47th BCS Computer Science (971) (ET: BPSC)]*
+
+Answer: In Diffie-Hellman key exchange, two people agree on public numbers `p` (a large prime) and `g` (a generator). Each one picks a private number, sends only `g^private mod p` to the other, and then raises the received value to their own private number. Both get the same value `g^(ab) mod p`, which becomes the shared secret key. The private numbers never travel on the network.
+
+Steps
+
+```text
+Public (everyone can see):  prime p,  generator g
+
+Alice                                         Bob
+picks secret a                                picks secret b
+A = g^a mod p   ------------- A -------------->
+                <------------ B ---------------  B = g^b mod p
+K = B^a mod p                                 K = A^b mod p
+       both get  K = g^(a*b) mod p  (the shared secret)
+```
+
+Why both get the same key
+- Alice computes `B^a = (g^b)^a = g^(ab) mod p`.
+- Bob computes `A^b = (g^a)^b = g^(ab) mod p`.
+- Same value, because `(g^b)^a = (g^a)^b`.
+
+Worked example (small numbers)
+- Public: `p = 23`, `g = 5`.
+- Alice picks `a = 6`: `A = 5^6 mod 23 = 15625 mod 23 = 8`. She sends `8`.
+- Bob picks `b = 15`: `B = 5^15 mod 23 = 19`. He sends `19`.
+- Alice: `K = 19^6 mod 23 = 2`.
+- Bob: `K = 8^15 mod 23 = 2`.
+- Final answer: shared secret `K = 2`.
+
+Why an eavesdropper cannot find the key
+- The attacker sees `p`, `g`, `A` and `B`.
+- To get the key, she must find `a` from `A = g^a mod p`. This is the `discrete logarithm problem`. For a very large `p` (2048 bits or more) it is practically impossible to solve.
+
+Points to note
+- Diffie-Hellman only agrees on a key. It does not encrypt the message itself. The shared key is then used by a symmetric cipher such as `AES`.
+- Plain Diffie-Hellman has no authentication, so it is open to a man-in-the-middle attack. Real protocols (TLS, IPsec) sign the exchange with certificates or digital signatures.
+- Small numbers like 23 are only for learning. Real systems use 2048-bit primes or the elliptic-curve version (`ECDH`).
+
+## 36. 7 (b) Explain the example of public key and private key encryption. State the application of each in daily life. 5 marks *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+Answer: Public key (asymmetric) encryption uses a pair of keys: the public key, which anyone may have, locks (encrypts) the data, and only the matching private key, kept secret by the owner, can unlock (decrypt) it. The private key can also be used to sign data, and anyone can check the signature with the public key. Daily-life uses: HTTPS websites, secure email, mobile banking apps, digital signatures, SSH logins and WhatsApp messages.
+
+How the two keys work
+- The two keys are made together as a pair (for example by `RSA` or `ECC`). They are linked by maths, but the private key cannot be worked out from the public key.
+- Data locked with one key can only be opened with the other key of the same pair.
+- `Public key`: shared openly (on a website certificate, in an email directory).
+- `Private key`: never shared; kept only by its owner.
+
+Example 1: keeping a message secret (encryption)
+
+```
+Alice                                         Bob (owns the key pair)
+"Pay 500"  --encrypt with Bob's PUBLIC key-->  X9#kq!...  --decrypt with Bob's PRIVATE key-->  "Pay 500"
+```
+
+- Anyone can send Bob a secret message, because his public key is open to all.
+- An attacker who catches `X9#kq!...` cannot read it, because only Bob has the private key.
+
+Example 2: proving who sent it (digital signature)
+
+```
+Bob signs a hash of the file with his PRIVATE key  -->  signature
+Anyone checks the signature with Bob's PUBLIC key  -->  valid = it really came from Bob and was not changed
+```
+
+Applications in daily life
+
+| Use | Public key does | Private key does |
+|---|---|---|
+| HTTPS (padlock in the browser) | The browser uses the site's public key from its certificate to set up a secret session key | The website server proves its identity and completes the key exchange |
+| Online and mobile banking | The app checks the bank server's certificate | The bank signs and decrypts sensitive data |
+| Secure email (PGP, S/MIME) | The sender encrypts mail for the receiver | The receiver decrypts it; the sender signs it |
+| Digital signature on e-documents (e-Tender, e-Return) | Anyone verifies the signature | The signer signs the document |
+| SSH login to a server | The server stores the user's public key | The user proves identity without a password |
+| WhatsApp / Signal end-to-end chat | Used to agree a shared key with the other phone | Stays only on the user's phone |
+| Cryptocurrency wallet | The wallet address comes from it; others verify payments | Signs (authorizes) each payment |
+
+Points to note
+- Public key = for encrypting to someone and for verifying their signature. Private key = for decrypting and for signing.
+- Public key encryption is slow, so in practice (for example HTTPS) it is used only to exchange a short symmetric key; the bulk data is then encrypted with fast symmetric encryption like AES.
+
+## 37. 6. (a) সিমেট্ৰিক কী তে কয় ধরনের কী আছে? এসিমেট্রিক কী ব্যবহার করে এলিস তার বন্ধু বব'কে চিঠি পাঠাবে। এক্ষেত্রে এলিস কোন কী ব্যবহার করে চিঠি Encrypt করবে এবং বব কোন কী ব্যবহার করে চিঠি Decrypt করবে? *[EGCB Sub-Assistant Engineer (ICT) 2022 (ET: BUET)]*
+
+Answer: (Answered in English, as required for IT topics.) Symmetric key encryption has only one kind of key: a single secret key that both sides share. In asymmetric encryption, Alice encrypts the letter with Bob's public key, and Bob decrypts it with his own private key.
+
+(a) Keys in symmetric encryption
+- There is one key. It is called the secret key or shared key.
+- The same key is used to encrypt and to decrypt.
+- Alice and Bob must both have this key before they start, and they must keep it secret.
+- Examples: AES, DES, 3DES.
+
+(b) Keys in asymmetric encryption
+- Each person has two keys that belong together: a public key and a private key.
+- The public key can be given to everyone. The private key is kept only by its owner.
+- What is encrypted with one key of the pair can be decrypted only with the other key.
+- Example: RSA.
+
+How Alice sends the letter to Bob
+
+![Public key encryption: the sender encrypts with the receiver's public key and only the receiver's private key can decrypt the message](images/public-key-encryption-gfg.jpg)
+
+*The letter is locked with Bob's public key and opened with Bob's private key.*
+```
+Step 1: Bob makes his key pair and gives his PUBLIC key to Alice.
+Step 2: Alice encrypts the letter with Bob's PUBLIC key  -> ciphertext
+Step 3: The ciphertext is sent through the network.
+Step 4: Bob decrypts it with his own PRIVATE key         -> original letter
+```
+
+| Work | Who does it | Key used |
+|---|---|---|
+| Encrypt | Alice | Bob's public key |
+| Decrypt | Bob | Bob's private key |
+
+Why it is safe: a thief may copy the ciphertext and may also know Bob's public key. But the public key cannot open the letter. Only Bob's private key can, and only Bob has it.
+
+| Point | Symmetric | Asymmetric |
+|---|---|---|
+| Number of keys | 1 shared secret key | 2 keys (public and private) for each person |
+| Speed | Fast | Slow |
+| Main problem | Sharing the key safely | More calculation |
+
+Points to note
+- Common mistake: Alice does not use her own keys to hide the letter. If she encrypts with her own private key, everybody can open it with her public key. That is the idea of a digital signature, not of secrecy.
+- In real systems (such as HTTPS) both are used: asymmetric keys to agree on a secret key, then the fast symmetric key for the data.
+
+# Firewalls & Network Defense (28)
 
 ## 1. Define Firewall. Explain its major functions and differentiate between Proxy Firewall and Next-Generation Firewall (NGFW). *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
@@ -2429,7 +2767,7 @@ Points to note
    | App & User Awareness | Limited to specific proxy protocols | Identifies exact apps (e.g., Skype, Tor) and links rules to Active Directory users |
    | Performance | Higher latency due to connection splitting | High throughput designed for modern enterprise networks |
 
-## 2. Differentiate between a Firewall, an Intrusion Detection System (IDS), and an Intrusion Prevention System (IPS). *[Combined Bank Assistant Network Engineer 16-10-2026]*
+## 2. Differentiate between a Firewall, an Intrusion Detection System (IDS), and an Intrusion Prevention System (IPS). *[Combined Bank Assistant Network Engineer 16-10-2026], [47th BCS Computer Science (971) (ET: BPSC)]*
 
     Answer: A Firewall controls and filters network traffic based on predefined IP and port rules, an IDS passively monitors and alerts on suspicious traffic, and an IPS actively inspects inline traffic to detect and block threats in real time.
 
@@ -3183,7 +3521,249 @@ Answer: A DMZ (Demilitarized Zone) is a separate network segment placed between 
     - DMZ → LAN: deny by default; permit only one narrowly defined path if the application genuinely requires it.
     - LAN → DMZ and LAN → Internet: allowed under policy.
 
-# Malware & Security Threats (21)
+## 23. 5. (a) What is a proxy server? How does it protect a computer network? (5 marks) *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
+
+Answer: A proxy server is a computer that sits between the users of a network and the internet, and sends their requests out on their behalf. It protects the network by hiding the inside IP addresses, filtering and blocking bad traffic and websites, scanning content for malware, controlling who can go online, and logging all requests.
+
+What a proxy server is
+- A user's request (for example, open a web page) first goes to the proxy, not straight to the website.
+- The proxy sends the request to the website using its own IP address.
+- The reply comes back to the proxy. The proxy checks it and then passes it to the user.
+- So the outside world talks only to the proxy, never to the inside computers.
+
+![A proxy server sits between the user's device and the internet; it masks the IP address, can bypass geo-blocks and helps secure data](images/proxy-server-gfg.webp)
+
+*The device talks to the internet only through the proxy server.*
+
+How it protects a computer network
+- Hides internal IP addresses: outside servers see only the proxy's IP. An attacker cannot easily map or target inside machines.
+- Content and URL filtering: the admin can block harmful, phishing or unwanted websites, and block file types such as `.exe`.
+- Malware scanning: many proxies scan downloads and web pages for viruses before they reach the user.
+- Access control: only signed-in, allowed users can go out to the internet, and only at allowed times.
+- Logging and monitoring: every request is recorded. The security team can audit use and spot attacks or data leaks.
+- Single controlled exit point: all web traffic goes through one place, so it is easy to watch and to apply security rules.
+- Reverse proxy (in front of servers): it hides the real web servers, can stop some DDoS traffic and spreads load across servers.
+- Caching: it keeps copies of often-used pages. This saves bandwidth and speeds up access (a performance gain, not a security one).
+
+Example
+In an office, all PCs use the proxy `10.0.0.5:8080`. A user clicks a phishing link. The proxy finds the site on its block list and shows "Access denied", so the PC never reaches the fake site.
+
+Points to note
+- A normal proxy does not encrypt traffic. A VPN encrypts it; a proxy mainly hides and filters.
+- Forward proxy protects clients; reverse proxy protects servers.
+
+## 24. সংক্ষেপে লিখ : (ক) Firewall *[Gas Transmission Company Limited Sub Assistant Engineer (CSE) 26.11.2021 (ET: BUET)]*
+
+Answer: (Answered in English, as required for IT topics.) A firewall is a network security device or software that sits between a trusted network (our LAN) and an untrusted network (the Internet) and allows or blocks traffic according to a set of security rules.
+
+![A firewall placed between the internal LAN and the Internet, filtering the traffic that passes between them](images/firewall-gfg.webp)
+
+*Every packet between the internal network and the Internet must pass through the firewall.*
+
+How it works
+- The administrator writes rules, for example "allow TCP port 443 (HTTPS)", "block port 23 (Telnet)".
+- The firewall checks each packet: source IP, destination IP, port number, protocol, and sometimes the content.
+- If the packet matches an allow rule, it passes. Otherwise it is dropped.
+- A good firewall ends with a "deny all" rule, so anything not allowed is blocked.
+
+Main types
+- Packet-filtering firewall: checks only header fields (IP, port, protocol). Fast but simple.
+- Stateful inspection firewall: remembers open connections, so it allows only replies that belong to a real session.
+- Proxy (application-level) firewall: stands in the middle; the client talks to the proxy, and the proxy talks to the server. It can read application data.
+- Next-Generation Firewall (NGFW): adds deep packet inspection, application awareness and intrusion prevention (IPS).
+- By form: hardware firewall (a box at the network edge) or software firewall (on one PC, like Windows Defender Firewall).
+
+Functions
+- Blocks unauthorized access from outside.
+- Controls which services users can reach (for example blocking social media in an office).
+- Hides internal addresses (often with NAT).
+- Logs traffic for monitoring and audit.
+
+Example
+A bank allows only HTTPS (port 443) from the Internet to its web server in the DMZ and blocks all direct traffic to its database server.
+
+Points to note
+- A firewall does not remove viruses inside files; that is the job of antivirus.
+- It cannot stop attacks that come from inside the network or through allowed ports.
+- Rules are checked from top to bottom; the first match wins.
+
+## 25. What is firewall? Difference between stateful inspection and new technology firewall (NTFW) *[Sonali Bank Assistant Database Administrator 09.01.2026]*
+
+Answer: A firewall is a security device or software that sits between a trusted network and an untrusted network (like the internet) and allows or blocks traffic according to a set of rules. A stateful inspection firewall decides by checking packet headers and the state of each connection (layers 3–4), while a next-generation firewall (NGFW, written "NTFW" in the question) does all of that and also looks inside the data (deep packet inspection), knows the application and user, and has a built-in intrusion prevention system (IPS).
+
+What is a firewall
+- It works like a security guard at a gate: every packet is checked against the rules.
+- Rules use source IP, destination IP, port and protocol (for example "allow TCP port 443 to the web server, deny everything else").
+- It can be hardware (a box between the router and the LAN) or software (Windows Defender Firewall).
+
+```
+ Internet  --->  [ Firewall ]  --->  Bank LAN
+ (untrusted)      allow / deny        (trusted)
+```
+
+Stateful inspection firewall
+- It keeps a state table of every active connection (source/destination IP, ports, TCP state).
+- A reply packet is allowed only if it belongs to a connection that was started from inside.
+- So it stops fake packets that do not belong to any real session.
+- But it does not read the data inside the packet, so it cannot tell Facebook from a banking app if both use port 443.
+
+Next-generation firewall (NGFW)
+- It includes stateful inspection, plus:
+- Deep packet inspection (DPI): reads the payload to find malware or attacks.
+- Application awareness: identifies the app (YouTube, Skype, Torrent) whatever port it uses.
+- User identity: rules by user or group (from Active Directory), not only by IP.
+- Built-in IPS, URL filtering, SSL/TLS inspection and threat-intelligence feeds.
+
+| Point | Stateful inspection firewall | Next-generation firewall (NGFW) |
+|---|---|---|
+| OSI layers checked | Layers 3–4 (network, transport) | Layers 3–7 (up to application) |
+| What it checks | IP, port, protocol, connection state | All of that + payload content |
+| Application awareness | No (knows ports only) | Yes (knows the actual app) |
+| User-based rules | No | Yes |
+| Intrusion prevention (IPS) | No | Built in |
+| Malware / URL filtering | No | Yes |
+| Encrypted traffic inspection | No | Yes (SSL/TLS inspection) |
+| Speed and cost | Faster, cheaper | Needs more CPU, costlier |
+| Example | Basic router ACL with state table, `iptables` with conntrack | Palo Alto, Fortinet FortiGate, Cisco Firepower |
+
+Points to note
+- An NGFW is not a different idea; it is a stateful firewall with many extra security features in one box.
+- Stateful firewalls protect against spoofed packets, but they miss attacks hidden inside allowed traffic (for example malware over port 443). That is the main reason banks use NGFWs.
+
+## 26. Firewall rules Rules 1: A source destain B port is 89. Rules 2: A source destain B less than 443; Rules 3: A source destain B port is 443. So when a packet come form 443 is it accept or rejected the procedure “First inspection rules” explain it *[Sonali Bank Assistant Database Administrator 09.01.2026]*
+
+Answer: Under first-match ("first inspection") processing, the firewall checks the rules from top to bottom and applies the first rule that matches. A packet from A to B on port 443 does not match Rule 1 (port 89) or Rule 2 (port less than 443, and 443 is not less than 443), so it matches Rule 3 (port 443). The packet gets Rule 3's action: if Rule 3 is an allow rule (the usual rule for HTTPS), the packet is accepted.
+
+How "first match" works
+- Rules are read in order: Rule 1, then Rule 2, then Rule 3.
+- As soon as one rule matches, its action (accept or reject) is taken and checking stops.
+- If no rule matches, the last hidden rule, the implicit deny ("deny all"), rejects the packet.
+
+The rules in the question
+```
+Rule 1 : Source A -> Destination B, port = 89
+Rule 2 : Source A -> Destination B, port < 443   (0 to 442)
+Rule 3 : Source A -> Destination B, port = 443
+(hidden) : anything else -> DENY
+```
+
+Checking the packet (A -> B, port 443)
+
+| Order | Rule | Condition | 443 matches? | Result |
+|---|---|---|---|---|
+| 1 | Rule 1 | port = 89 | No | go to next rule |
+| 2 | Rule 2 | port < 443 | No (443 is not less than 443) | go to next rule |
+| 3 | Rule 3 | port = 443 | Yes | apply Rule 3's action, stop |
+
+- So Rule 3 decides the packet.
+- Port 443 is HTTPS, and in practice Rule 3 is written as an allow rule, so the packet is accepted.
+- If Rule 3 were a deny rule, the same procedure would reject the packet.
+- The question does not print the action (accept/deny) of each rule, so the answer is stated as "the action of Rule 3".
+
+Why the rule order matters
+- Suppose Rule 2 were written as `port <= 443` and set to deny. Then Rule 2 would match first, and the HTTPS packet would be rejected even though Rule 3 allows it. Rule 3 would never be reached (a "shadowed" rule).
+- So specific rules (one exact port) should be placed above general rules (a range of ports).
+
+Points to note
+- First match wins; later rules are not checked.
+- 443 is not "less than 443": watch the boundary in range rules.
+- A packet that matches no rule is dropped by the implicit deny at the end.
+- "Packet from 443" here is read as traffic from A to B on port 443 (the rules are about the port B listens on).
+
+## 27. Write Short note: NAT, Ransomware, and Firewall. *[The Security Printing Corporation (Bangladesh) Ltd. Sub Assistant Maintenance Engineer 15.01.2022]*
+
+Answer: NAT changes private IP addresses into a public IP address at the router, ransomware is malware that locks files and asks for money, and a firewall is a security system that allows or blocks network traffic by rules.
+
+(a) NAT (Network Address Translation)
+- Computers in an office use private IP addresses, such as `192.168.1.10`. These addresses cannot be used on the internet.
+- The router replaces the private address with its public address when a packet goes out. It changes the address back when the reply comes in.
+- The router remembers each change in a NAT table.
+
+```
+ PC 192.168.1.10 ---> [ Router with NAT ] ---> Internet
+                      192.168.1.10 becomes 103.10.20.5
+```
+
+- Types: static NAT (one private to one public), dynamic NAT (a public address is taken from a pool), and PAT (many private addresses share one public address by using port numbers).
+- Benefits: it saves public IPv4 addresses and hides the inside network.
+
+(b) Ransomware
+- Ransomware is a type of malware. It encrypts the files of a computer, so the owner cannot open them.
+- Then it shows a message that asks for a ransom (money), usually in cryptocurrency, to give the key back.
+- It enters through phishing email attachments, unsafe downloads, weak passwords, or software that is not updated. Example: WannaCry (2017).
+- Prevention: keep an offline backup and test it, update the system, use antivirus and multi-factor authentication, and do not open unknown attachments.
+- After an attack: disconnect the computer from the network at once and restore the files from a clean backup. Paying does not guarantee that the files will come back.
+
+(c) Firewall
+- A firewall is hardware or software that stands between a trusted inside network and an untrusted outside network, such as the internet.
+- It checks every packet against a set of rules and then allows or blocks it.
+
+![A firewall placed between the internal network and the internet, checking the traffic against its rules](images/firewall-gfg.webp)
+
+*Only the traffic that matches an "allow" rule passes through the firewall.*
+
+| Type of firewall | What it checks |
+|---|---|
+| Packet filtering | IP address, port and protocol of each packet |
+| Stateful inspection | Also whether the packet belongs to an open connection |
+| Proxy (application) | The content of the application data, such as HTTP |
+| Next-generation (NGFW) | Applications, users and known attacks (built-in IPS) |
+
+- Example rule: allow port 443 (HTTPS) and block port 23 (Telnet).
+
+Points to note
+- NAT hides inside addresses, but it is not a full firewall.
+- A firewall alone cannot stop ransomware that a user opens from an email. Backup and user awareness are also needed.
+
+## 28. Write down firewalls role and browser cookies role. *[Sonali Bank Ltd. Officer IT 2021 (ET: N/A)]*
+
+Answer: A firewall protects a network or computer by checking all incoming and outgoing traffic and allowing only what the security rules permit. Browser cookies are small pieces of data that a website stores in the browser so that the site can remember the user.
+
+Role of a firewall
+
+![A firewall placed between the internal network and the internet, allowing or blocking traffic by its rules](images/firewall-gfg.webp)
+
+- Traffic filtering: it checks each packet's IP address, port number and protocol against the rules, then allows or blocks it.
+- Barrier: it stands between the trusted internal network and the untrusted internet.
+- Stops unauthorised access: outsiders cannot reach closed ports or internal servers.
+- Controls outgoing traffic: it can stop users from opening banned sites and stop malware from sending data out.
+- Logging: it keeps a record of allowed and blocked traffic, which helps to find an attack.
+
+Example of rules
+```
+ALLOW  any       -> web server   port 443   (HTTPS)
+DENY   any       -> database     port 3306  (MySQL)
+DENY   everything else
+```
+
+Role of browser cookies
+
+HTTP is stateless, which means the server does not remember the earlier request. Cookies solve this.
+```
+Browser  -- login request ----------------->  Server
+Browser  <-- Set-Cookie: session_id=abc123 -- Server
+Browser  -- Cookie: session_id=abc123 ----->  Server   (user is remembered)
+```
+- Session management: keeps the user logged in and keeps items in the shopping cart.
+- Personalisation: remembers choices such as language and dark mode.
+- Tracking: records which pages a user visits, for analysis and advertisements.
+
+Difference in one view
+
+| Point | Firewall | Browser cookie |
+|---|---|---|
+| What it is | Hardware or software security system | Small text data (about 4 KB each) |
+| Main work | Blocks unwanted traffic | Remembers user information |
+| Where it stays | At the network edge or in the operating system | In the user's browser |
+| Made by | Network administrator sets the rules | Website, through the `Set-Cookie` header |
+| Security effect | Increases security | Can be a risk if stolen |
+
+Points to note
+- A cookie is data, not a program, so it cannot run or spread like a virus. But a stolen session cookie lets an attacker enter the account.
+- Safe cookies use `HttpOnly` (JavaScript cannot read it), `Secure` (sent only over HTTPS) and `SameSite` (limits sending from other sites).
+- A firewall does not replace antivirus. It checks traffic, not every file inside the computer.
+
+# Malware & Security Threats (26)
 
 ## 1. Ransomware Incident Response: If a bank's branches experience a ransomware attack, outline the step-by-step actions an IT personnel / cybersecurity administrator should take. *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
@@ -3498,7 +4078,7 @@ Answer: The described behaviour — self-copying to neighbouring computers on th
     - This is why **user awareness is the primary defence** against Trojans. A firewall and antivirus help, but the attack succeeds at the moment a person chooses to run the file — install only from official sources, and never from a cracked-software site.
     - If the question wants only **one** characteristic, say: *it pretends to be legitimate software and relies on the user running it, and it cannot replicate itself.*
 
-## 13. Malware বলতে কী বুঝানো হয়? উদাহরণসহ সংক্ষেপে বর্ণনা করুন। *[41th BCS 2021 CMPCT 883 (ET: N/A)]*
+## 13. Malware বলতে কী বুঝানো হয়? উদাহরণসহ সংক্ষেপে বর্ণনা করুন। *[41th BCS 2021 CMPCT 883 (ET: N/A)], [BPSC Sub-Assistant Maintenance Engineer 13.10.2022 (ET: N/A)]*
 
 Answer: Malware (malicious software) is any program or code deliberately written to damage, disrupt or gain unauthorised access to a computer system, network or data.
 
@@ -3795,7 +4375,196 @@ Answer:
     - Quarantine and removal of infected files.
     - Web and email protection, blocking malicious sites and attachments before they reach the user.
 
-# Web Security Vulnerabilities (21)
+## 22. What is the difference between virus and ransomeware? 5 *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
+Answer: Both are malware (malicious software). A virus attaches itself to a host file and spreads by copying itself to damage or change data. Ransomware locks or encrypts the victim's files and demands money (a ransom) to give them back.
+
+Virus
+- A virus is malicious code that attaches itself to a program or document.
+- It runs when the user opens that host file.
+- Then it copies itself into other files and drives. This is called self-replication.
+- Its damage varies: deleting files, corrupting data, slowing the system.
+- Example: ILOVEYOU (2000), CIH (Chernobyl) virus.
+
+Ransomware
+- Ransomware is malware made for extortion.
+- It encrypts the victim's files (or locks the whole screen).
+- A ransom note asks for payment, usually in cryptocurrency, for the decryption key.
+- Modern groups also steal the data first and threaten to publish it (double extortion).
+- Example: WannaCry (2017), Ryuk, LockBit.
+
+| Point | Virus | Ransomware |
+|---|---|---|
+| Main goal | Damage, change or destroy data | Earn money by extortion |
+| How it acts | Infects and corrupts files | Encrypts or locks files |
+| Self-replication | Yes, copies itself to other files | Usually no; spreads by phishing, exploits or a worm part |
+| Needs a host file | Yes | No; it is a standalone program |
+| Visibility | Often hides quietly | Announces itself with a ransom note |
+| Payment demand | No | Yes |
+| Recovery | Antivirus can clean files | Restore from a clean backup; decryption is often impossible |
+
+Simple example
+- A virus in a pirated game infects other `.exe` files on your PC.
+- Ransomware turns `report.docx` into `report.docx.locked` and shows "Pay 0.1 BTC in 72 hours".
+
+Points to note
+- Ransomware is a type of malware, not a type of virus. Some ransomware uses a virus or worm to spread (WannaCry used a worm).
+- Best defence against ransomware: regular offline backups, patching, email filtering.
+- Paying the ransom does not guarantee the key, so it is not advised.
+
+## 23. ৪(গ) কম্পিউটার ভাইরাস কী? কম্পিউটার ভাইরাস আক্রান্ত হওয়ার লক্ষন সমূহ লিখুন । ১+৪=৫ *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+Answer: (Answered in English, as required for IT topics.) A computer virus is a small harmful program that attaches itself to a normal file or program, copies itself into other files when that file runs, and damages data or disturbs the system. An infected computer shows signs such as slow speed, crashes, strange pop-ups, missing files and disabled antivirus.
+
+What a computer virus is (1 mark)
+- A virus is a type of `malware` (malicious software).
+- It needs a `host`: it hides inside a normal file (`.exe`, a Word macro, the boot sector).
+- It does nothing until the user runs that host file. Then it becomes active and copies itself into other files (`self-replication`).
+- It spreads through USB drives, email attachments, pirated software and downloads.
+- Example: a cracked game carries a virus. When you run the game, the virus infects other `.exe` files on the disk.
+
+```
+  infected file runs
+          |
+          v
+  virus code loads into memory
+          |
+     +----+-----------------+
+     v                      v
+  copies itself          runs its payload
+  into other files       (delete, corrupt, slow down)
+```
+
+Symptoms of a virus-infected computer (4 marks)
+- Slow performance: the computer starts and runs much slower than before, because the virus runs hidden processes that use CPU and RAM.
+- Frequent crashes and freezes: programs stop responding, or the system restarts or shows a blue screen by itself.
+- Unwanted pop-ups and fake alerts: advertisements or fake "your PC is infected" messages appear again and again.
+- Browser changes: the homepage or default search engine changes, new toolbars appear, or the browser opens sites you did not ask for.
+- Missing or damaged files: files disappear, cannot be opened, change size, or get strange new names or extensions.
+- Unknown programs: new programs or icons appear that you never installed, or programs start on their own.
+- Antivirus stops working: the antivirus or firewall is turned off, or its updates fail.
+- High disk and network activity: the hard disk light blinks and the internet is busy even when you are doing nothing.
+- Low free space: storage fills up quickly because the virus makes copies of itself.
+- Strange messages from your account: friends get emails or messages you never sent.
+
+Points to note
+- One symptom alone may have a normal cause (an old disk, a full drive). Several symptoms together point strongly to a virus.
+- No symptom does not always mean no virus. Some malware hides very well.
+- What to do: disconnect from the network, run a full antivirus scan (in Safe Mode if needed), and restore from a clean backup.
+- VIRUS is often expanded as "Vital Information Resources Under Seize".
+
+## 24. Suppose your workstation affect ransomware attack so what five step you take to mitigate this problem *[Sonali Bank Assistant Database Administrator 09.01.2026]*
+
+Answer: First isolate the infected workstation from the network, then report the incident, identify the ransomware and how far it has spread, remove it and restore the data from a clean backup, and finally fix the weakness that let it in. Never pay the ransom as the first choice.
+
+Ransomware is malware that encrypts (locks) the files on a computer and demands money, usually in cryptocurrency, to give the decryption key.
+
+Five steps to mitigate the attack
+
+Step 1: Isolate the workstation
+- Pull out the network cable and turn off Wi-Fi and Bluetooth at once.
+- This stops the ransomware from spreading to shared folders, servers and other PCs.
+- Do not switch the PC off or restart it if you can avoid it: memory holds evidence, and some ransomware does more damage on restart.
+
+Step 2: Report and inform
+- Tell the IT security team or incident response team and your manager immediately.
+- In a bank, the incident is also reported to the bank's CISO and, if required, to Bangladesh Bank and the national CERT (BGD e-GOV CIRT).
+- Note the ransom message, time, file names and what you were doing.
+
+Step 3: Identify and contain
+- Find the ransomware type from the ransom note or file extension (the "ID Ransomware" service or the No More Ransom site helps).
+- Check other systems and logs to see if it spread. Reset passwords of accounts used on that PC.
+- Block the attacker's IP addresses or domains at the firewall.
+
+Step 4: Remove and recover
+- Wipe the disk or reinstall the operating system; a "cleaned" PC may still hide malware.
+- Restore files from the latest clean, offline backup. Scan the backup before restoring.
+- Check for a free decryptor first (the No More Ransom project) if no backup exists.
+
+Step 5: Fix the cause and prevent a repeat
+- Patch the operating system and software, update antivirus/EDR.
+- Find the entry point (phishing email, weak RDP password, infected USB) and close it.
+- Train users, keep regular offline backups (3-2-1 rule), and give users least privilege.
+
+Summary flow
+```
+Isolate  ->  Report  ->  Identify & contain  ->  Remove & restore  ->  Patch & prevent
+```
+
+Points to note
+- Paying the ransom does not guarantee the key and funds more crime.
+- Offline (air-gapped) backups are the best defence, because ransomware cannot encrypt what it cannot reach.
+
+## 25. Which software steals data and sends it to a remote user? *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: Spyware. It is malicious software that hides on a computer, secretly collects the user's data and sends it to a remote person (the attacker) without the user's knowledge.
+
+What spyware does
+- Records keystrokes (a keylogger), so it can steal passwords and PINs.
+- Takes screenshots, reads browsing history, emails and files.
+- Can switch on the camera or microphone.
+- Sends all the collected data over the internet to the attacker's server.
+
+How it gets in
+- Free software or cracked apps that hide spyware inside.
+- Phishing emails and fake links.
+- Malicious browser extensions.
+
+Related malware
+
+| Malware | Main action |
+|---|---|
+| Spyware | Secretly collects data and sends it out |
+| Keylogger | Records keystrokes (a type of spyware) |
+| Trojan horse | Looks useful but opens a hidden backdoor |
+| Adware | Shows unwanted ads, may track the user |
+| Ransomware | Encrypts files and asks for money |
+
+Points to note
+- A Remote Access Trojan (RAT) can also steal data, but the software whose main job is spying and sending data out is spyware.
+- Protection: anti-malware software, updates, no cracked software, care with links and attachments.
+
+## 26. What is computer virus? Write three antivirus software names? *[The Security Printing Corporation (Bangladesh) Ltd. Sub Assistant Maintenance Engineer 15.01.2022]*
+
+Answer: A computer virus is a harmful program that attaches itself to a normal file or program, makes copies of itself and spreads to other files and computers when that file is run. Three antivirus software names are Kaspersky, Bitdefender and Microsoft Defender.
+
+What a computer virus is
+- It is a type of malware (malicious software).
+- It needs a host, such as an `.exe` file, a Word document with macros or the boot sector of a disk.
+- It stays inactive until the user opens or runs the infected file.
+- After that it copies itself into other files. This is called self-replication.
+
+How it spreads
+- USB drives and other removable disks.
+- Email attachments.
+- Pirated software and files from unsafe websites.
+- Shared folders in a network.
+
+What harm it does
+- Deletes or damages files.
+- Makes the computer slow or makes it crash again and again.
+- Steals data or opens the way for other malware.
+
+Three antivirus software
+
+| Name | Note |
+|---|---|
+| Kaspersky | Paid security software for home and office use |
+| Bitdefender | Has free and paid versions |
+| Microsoft Defender | Built into Windows 10 and Windows 11 |
+
+Other correct names: Norton, Avast, AVG, McAfee, ESET NOD32.
+
+How an antivirus works
+- It scans files and compares them with a list of known virus patterns (signatures).
+- It watches how programs behave, so it can also catch new viruses.
+- It moves an infected file to quarantine, or cleans or deletes it.
+
+Points to note
+- An antivirus must be updated regularly, because new viruses appear every day.
+- A virus needs a host file and a user action. A worm needs neither; it spreads through the network by itself.
+
+# Web Security Vulnerabilities (22)
 
 ## 1. A login page constructs SQL queries by directly concatenating user-supplied usernames and passwords into SQL statements. Identify and explain the potential security vulnerability, demonstrate with an example how it can be exploited to bypass authentication, and recommend measures to prevent the vulnerability and store passwords securely. *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
@@ -3914,7 +4683,7 @@ Answer:
 
    ***Stored (persistent) XSS** — the script is saved in the database (a comment, a profile field) and runs for **every** user who opens that page; the most dangerous kind. **Reflected XSS** — the script travels in the request itself, usually a crafted URL, and is echoed straight back in the response, so it only affects the one victim who clicks the link. A third kind, **DOM-based XSS**, never reaches the server at all: client-side JavaScript writes the untrusted value into the page. (Diagram: GeeksforGeeks, "Cross Site Scripting (XSS)".)*
 
-## 4. Explain the vulnerability of SQL Injection. How can it be prevented? *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
+## 4. Explain the vulnerability of SQL Injection. How can it be prevented? *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)], [47th BCS Computer Science (971) (ET: BPSC)]*
 
 Answer:
 
@@ -3958,7 +4727,7 @@ Answer:
 
    *The vulnerability is **not in SQL** — it is in concatenating untrusted text into a query. A prepared statement sends the query shape and the data **separately**, so input can never change the structure of the statement, however it is written. That single change removes the whole class of attack. (Diagram: GeeksforGeeks, "SQL Injection".)*
 
-## 5. What is SQL Injection? How to Prevent against SQL Injection Attacks? *[RAKUB Programmer (PO) 12.10.2021 CMPCT 853-854 (ET: N/A)], [RAKUB Maintenance Engineer (PO) 05.10.2021 CMPCT 857 (ET: N/A)], [Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 CMPCT 1439 (ET: BUET)]*
+## 5. What is SQL Injection? How to Prevent against SQL Injection Attacks? *[RAKUB Programmer (PO) 12.10.2021 CMPCT 853-854 (ET: N/A)], [RAKUB Maintenance Engineer (PO) 05.10.2021 CMPCT 857 (ET: N/A)], [Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 CMPCT 1439 (ET: BUET)], [46th BCS Computer Science (971) (ET: BPSC)]*
 
 Answer: SQL injection is a web attack in which malicious SQL statements are inserted into an application's input fields and executed by the backend database, allowing an attacker to view, modify or delete data they should not be able to reach.
 
@@ -4641,7 +5410,87 @@ Answer:
 
     - Underlying principle: defence in depth plus default deny — remove everything not needed, permit only what is required, and monitor everything that remains.
 
-# Authentication & Access Control (18)
+## 22. Explain the problems with possible solutions- Session hijacking and SQL injection. *[Combined Bank Senior Officer (IT) 31.01.2022]*
+
+Answer: Session hijacking is an attack where a hacker steals or guesses a user's valid session ID and uses it to act as that user. SQL injection is an attack where a hacker puts SQL code into an input field so that the database runs the hacker's command. The main fixes are secure, random session IDs sent only over HTTPS (for hijacking) and parameterized queries (for SQL injection).
+
+(a) Session hijacking
+
+What it is
+- After you log in, the server gives your browser a `session ID` (usually in a cookie). For every next request, this ID proves who you are.
+- If an attacker gets this ID, the server thinks the attacker is you. No password is needed.
+
+```text
+User  --login-->  Server : "here is session ID = 8f3a..."
+User  --request + 8f3a-->  Server        (normal)
+Attacker steals 8f3a
+Attacker --request + 8f3a--> Server      (server thinks it is the user)
+```
+
+The problems (how the ID is stolen)
+- Session sniffing: the attacker reads the cookie from unencrypted `HTTP` traffic, for example on public Wi-Fi.
+- Cross-site scripting (`XSS`): a malicious script on the page reads `document.cookie` and sends it to the attacker.
+- Session prediction: the ID is short or follows a pattern, so the attacker can guess it.
+- Session fixation: the attacker gives the victim a known ID before login, and the site keeps the same ID after login.
+- Man-in-the-middle (`MITM`): the attacker sits between user and server and copies the traffic.
+
+Possible solutions
+- Use `HTTPS` (TLS) for the whole site, not just the login page. Add `HSTS`.
+- Set cookie flags: `Secure` (sent only over HTTPS), `HttpOnly` (JavaScript cannot read it), `SameSite=Strict` or `Lax`.
+- Make session IDs long and random, made by a secure random generator (at least 64 bits of randomness).
+- Create a new session ID right after login or any privilege change. This stops session fixation.
+- Use timeouts: an idle timeout and an absolute timeout. Destroy the session on the server at logout.
+- Stop XSS by encoding output and using a Content Security Policy.
+
+(b) SQL injection
+
+What it is
+- The application builds an SQL query by joining user input directly into the query string.
+- The attacker types SQL code instead of normal data, and the database runs it.
+
+Example (unsafe code)
+```sql
+SELECT * FROM users WHERE username = '<input>' AND password = '<input>';
+```
+If the attacker types `' OR '1'='1' --` as the username, the query becomes:
+```sql
+SELECT * FROM users WHERE username = '' OR '1'='1' --' AND password = '';
+```
+`'1'='1'` is always true and `--` comments out the password check, so the attacker logs in without a password.
+
+The problems it causes
+- Login bypass without a password.
+- Reading secret data (customer accounts, card numbers).
+- Changing or deleting data (`UPDATE`, `DROP TABLE`).
+- Sometimes full control of the database server.
+
+Possible solutions
+- Use parameterized queries (prepared statements). The query shape is fixed first, and user input is sent only as data:
+```java
+PreparedStatement ps = con.prepareStatement(
+    "SELECT * FROM users WHERE username = ? AND password = ?");
+ps.setString(1, user);
+ps.setString(2, pass);
+```
+- Use stored procedures that do not build dynamic SQL inside.
+- Validate input with an allow-list (for example, only digits for an account number).
+- Least privilege: the application's database account gets only the rights it needs, never `admin`/`sa`.
+- Do not show raw database errors to users. Use a Web Application Firewall (`WAF`) as an extra layer.
+
+Summary table
+
+| Point | Session hijacking | SQL injection |
+|---|---|---|
+| Target | The user's session ID | The application's database |
+| How | Sniffing, XSS, guessing, fixation, MITM | Malicious SQL typed into input fields |
+| Result | Attacker acts as the logged-in user | Data theft, login bypass, data loss |
+| Main fix | HTTPS + secure cookie flags + new random ID after login | Parameterized queries + input validation |
+
+Points to note
+- `HttpOnly` stops scripts from reading the cookie, but it does not fix XSS itself. Fix XSS too.
+- Escaping quotes by hand is not a safe fix for SQL injection. Prepared statements are the main defence.
+
+# Authentication & Access Control (19)
 
 ## Two-Factor / Multi-Factor Authentication (9)
 
@@ -5156,7 +6005,7 @@ Answer: A Certification Authority (CA) is a trusted third party that issues, man
 
    *Without a CA, nothing stops an attacker publishing a public key under someone else's name. The **Certification Authority** verifies the identity before issuing the certificate, signs that certificate with its own key, publishes revocation information (CRL/OCSP), and acts as the trusted third party both sides already rely on. The whole chain of trust in PKI ends at a root CA your system already trusts. (Diagram: GeeksforGeeks, "Digital Signatures".)*
 
-## Other (LDAP, Password Protection) (2)
+## Other (LDAP, Password Protection) (3)
 
 ### 1. Write down the full form of LDAP? *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
 
@@ -5232,6 +6081,590 @@ Answer: The method used to protect passwords is hashing with a salt — commonly
 
     Supporting measures
     - Strong password policy, account lockout after failed attempts, multi-factor authentication, and never transmitting passwords except over TLS.
+
+### 3. A new employee joins the bank. Describe the process of creating a new user account for them, focusing on security best practices (e.g., password policies). *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
+
+Answer: The account is created only after an approved request from HR. The IT admin then makes a unique user ID, gives only the access the job needs (least privilege), sets a temporary password that must be changed at first login, turns on multi-factor authentication (MFA), and records everything.
+
+Process
+```
+HR confirms joining
+      |
+      v
+Written request + approval by the branch or department manager
+      |
+      v
+Create a unique user ID (for example in Active Directory)
+      |
+      v
+Add the user to a role group (for example "Teller")  -> least privilege
+      |
+      v
+Set a random temporary password + "must change at next logon"
+      |
+      v
+Enrol MFA, give the password safely, train the user
+      |
+      v
+Test the login, record it in the log, review access regularly
+```
+
+Main steps
+- Verify: check the employee ID, post and branch with HR. Never create an account from a phone call only.
+- Unique ID: one person, one account. No shared or generic accounts, so every action can be traced to a person.
+- Role-based access: give rights through a role group. A teller gets the teller screen, not loan approval or admin rights. Do not copy the rights of an old colleague.
+- Safe handover: give the user ID and the temporary password by two different ways, never together in one email.
+- Training: the user signs the IT security policy and learns about phishing.
+
+Password policy
+
+| Rule | Good practice |
+|---|---|
+| Length | At least 15 characters if the password is used alone, at least 8 with MFA (NIST SP 800-63B, Revision 4) |
+| Blocked passwords | Reject common, leaked and easy ones such as `Bank@123` or the user's name |
+| Change | At first login, and at once if it may be leaked |
+| Reuse | Do not use the same password on other systems |
+| Lockout | Lock or slow down after a few wrong tries |
+| Storage | Save only a salted hash, never plain text |
+| Sharing | Never share it or write it on paper |
+
+Other security settings
+- MFA for all users, especially for core banking, VPN and email.
+- Automatic screen lock after a few idle minutes.
+- Login only in office hours or from bank computers, where possible.
+- Save login logs and watch for unusual activity.
+
+Points to note
+- Maker-checker: one officer creates the account and another approves it.
+- Update the rights when the person changes post, and disable the account on the last working day.
+- Many banks still ask for mixed characters and a change every 60 to 90 days. New NIST guidance does not ask for this. It prefers long passwords, a blocklist and MFA. Follow the bank's own policy.
+
+# Security Principles (CIA Triad) (15)
+
+## 1. Person A gives Person B access to an account. Person B discovers a weakness and subsequently sends an unauthorized or malicious request that appears to originate from Person A. Answer the following: *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
+(i) Which property of the CIA triad is violated when an unauthorized person modifies data? (ii) What is the attack called when someone pretends to be another user? (iii) What security mechanism should be used to verify the identity of the person making a request? (iv) What security problem arises when multiple people share the same user account? (v) What measures should an organization implement to prevent this problem and maintain accountability?
+
+   Answer (i): Integrity. Integrity means data may be changed only by an authorized person in an authorized way, so an unauthorized modification breaks it. (Confidentiality = no unauthorized reading, Availability = the service stays usable.)
+
+   Answer (ii): Impersonation, also called a spoofing or masquerade attack. Here the request only looks as if it came from Person A, so it is identity spoofing; when a victim session is abused to send such a request it is called request forgery (CSRF).
+
+   Answer (iii): Authentication - proving that the requester really is who they claim to be.
+   - Multi-factor authentication: password (something you know) + OTP or hardware token (something you have) + biometric (something you are).
+   - Digital signature or certificate on the request, which also gives non-repudiation.
+   - After authentication, authorization (access control) decides what that identity is allowed to do.
+
+   Answer (iv): A shared account destroys accountability. Every action appears under one user ID, so the audit log cannot say who actually did it, non-repudiation is lost, forensic investigation after an incident fails, and access cannot be revoked for one person without disturbing all the others.
+
+   Answer (v): Measures that restore accountability
+   - Give every person a unique user ID and forbid credential sharing in the security policy.
+   - Enforce multi-factor authentication and a strong password policy with periodic change.
+   - Apply role-based access control with least privilege, so an ID holds only the rights its job needs.
+   - Keep tamper-proof audit logs (who, what, when, from where) and review them regularly.
+   - Use privileged access management for admin accounts: check-out, time limit and session recording.
+   - Revoke access on transfer or exit, and run periodic access reviews.
+
+## 2. (a) What is the CIA triad of information system? Briefly describe its each component. *[NPCBL Sub-Assistant Engineer (Cyber Security Analyst) 11.07.2026 (ET: N/A)]*
+
+Answer: The CIA triad is the foundational model of information security, defining the three properties every security control ultimately serves.
+
+   ![The CIA triad drawn as a triangle with confidentiality, integrity and availability at its three corners, each supporting the others as the foundation of information security](images/cia-triad-gfg.webp)
+
+   *All three are needed together. Data that is perfectly secret but unavailable is useless, and data that is available but has been altered is worse than useless. (Diagram: GeeksforGeeks, "The CIA Triad in Cryptography".)*
+
+   (a) Confidentiality
+   - Prevents unauthorised disclosure of information.
+   - Achieved by: encryption at rest and in transit, strong authentication, role-based access control, least privilege, data classification and labelling, physical security.
+   - Threats: data breach, eavesdropping, phishing, insider disclosure, stolen device.
+   - Banking example: a customer's account balance must be visible only to that customer and authorised staff.
+
+   (b) Integrity
+   - Ensures data is accurate, complete and modified only by authorised parties in authorised ways.
+   - Achieved by: cryptographic hashing, digital signatures, message authentication codes, checksums, database constraints, audit trails, version control, maker-checker approval.
+   - Threats: unauthorised modification, man-in-the-middle tampering, malware corruption, human error.
+   - Banking example: a transfer of 5,000 taka must not become 50,000 taka in transit or in storage.
+
+   (c) Availability
+   - Ensures authorised users can access systems and data whenever required.
+   - Achieved by: redundancy and clustering, load balancing, backups with tested restores, DR site, UPS and generators, DDoS protection, capacity planning, patching.
+   - Threats: DDoS, ransomware, hardware failure, power outage, natural disaster.
+   - Banking example: ATMs and internet banking must work at 2 a.m. on a holiday.
+
+   - Two further principles are often added to the triad: Authenticity (the data really is from who it claims) and Non-repudiation (the sender cannot deny sending it). Together these five are sometimes called the Parkerian or extended model.
+
+## 3. What does CIA stand for in information security? Explain each component briefly. *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
+
+Answer: CIA stands for Confidentiality, Integrity and Availability — the three fundamental goals of information security, known as the CIA triad.
+
+   Confidentiality
+   - Ensures that information is accessible only to those authorised to see it.
+   - Protects against unauthorised disclosure.
+   - Controls: encryption, access control, authentication, least privilege, data classification.
+   - Violated by: data breach, eavesdropping, shoulder surfing, stolen credentials.
+
+   Integrity
+   - Ensures that information is accurate, complete and has not been altered by anyone unauthorised.
+   - Protects against unauthorised modification.
+   - Controls: hashing, digital signatures, checksums, version control, access control, audit logs.
+   - Violated by: unauthorised modification of records, man-in-the-middle alteration, malware corruption.
+
+   Availability
+   - Ensures that information and systems are accessible to authorised users whenever needed.
+   - Protects against disruption of access.
+   - Controls: redundancy, backups, failover clusters, DDoS protection, UPS and generators, disaster recovery.
+   - Violated by: DDoS attack, ransomware, hardware failure, natural disaster.
+
+   How they interact
+   - The three often pull against each other. Heavy encryption and strict access control strengthen confidentiality but can reduce availability. A completely open system is highly available but has no confidentiality.
+   - Security design is therefore about BALANCE, chosen according to the data's sensitivity. A hospital emergency system prioritises availability; a classified document prioritises confidentiality.
+
+   The three goals
+   ![The CIA triad of information security: confidentiality, integrity and availability, drawn as the three sides of one triangle](images/cia-triad-gfg.webp)
+
+   ***Confidentiality** — only authorised people can read the data; enforced by encryption, access control and authentication. **Integrity** — the data cannot be changed without detection; enforced by hashing, digital signatures, checksums and version control. **Availability** — the data and service are there when needed; enforced by redundancy, backups, DDoS protection and disaster recovery. Security means all three at once: a perfectly confidential system nobody can reach has still failed. (Diagram: GeeksforGeeks, "The CIA Triad in Cryptography".)*
+
+## 4. What is authentication and authorization? What is the CIA triad in cyber security? How does it work? *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
+
+Answer:
+
+   (a) Authentication vs Authorisation
+
+   | Point | Authentication | Authorisation |
+   |---|---|---|
+   | Question answered | Who are you? | What are you allowed to do? |
+   | Purpose | Verify identity | Grant or deny permissions |
+   | Order | Comes first | Comes after authentication |
+   | Method | Password, OTP, biometrics, certificate | Access control lists, roles, permissions |
+   | Visible to user | Yes — the user actively proves identity | Usually invisible, enforced silently |
+   | Example | Logging into internet banking | Being allowed to view your own account but not another customer's |
+
+   - Related terms: identification (claiming an identity) precedes authentication; accounting/auditing (recording what was done) follows authorisation. Together they form AAA.
+
+   (b) The CIA triad
+   - Confidentiality — only authorised people can access the information.
+   - Integrity — the information is accurate and unaltered.
+   - Availability — the information is accessible when needed.
+
+   (c) How it works in practice — an online banking example
+   - Confidentiality is enforced by TLS encrypting the session, by the password and OTP restricting access, and by the account being visible only to its owner.
+   - Integrity is enforced by the transaction being hashed and signed, so the amount cannot be altered in transit, and by audit logs recording every change.
+   - Availability is enforced by redundant servers, a DR site, DDoS protection and 24/7 monitoring, so the service is reachable when the customer needs it.
+
+   - Each control usually serves one leg of the triad primarily, and a complete security design must address all three deliberately rather than assuming one covers the others.
+
+   Where the triad fits
+   ![Confidentiality, integrity and availability shown as the three components of the CIA triad](images/cia-triad-gfg.webp)
+
+   ***Authentication** answers "who are you?" — password, OTP, biometric, certificate. **Authorisation** answers "what are you allowed to do?" — roles and permissions, checked after authentication. The two together deliver **confidentiality** and support **integrity**; the third leg, availability, comes from redundancy and resilience. (Diagram: GeeksforGeeks, "The CIA Triad in Cryptography".)*
+
+## 5. Describe how the principles of Confidentiality, Integrity, and Availability work together to protect organizational data, and provide one real-world example of a security breach where one or more of these principles were compromised. *[Combined Bank Senior Officer (IT) 17.10.2025 CMPCT 1428 (ET: E-Zone)]*
+
+Answer:
+
+   (a) How the three work together
+   - All three are required simultaneously. Protecting only one leaves the data effectively unprotected.
+   - Confidentiality without availability is useless — data encrypted so thoroughly that nobody can retrieve it serves no business purpose.
+   - Availability without confidentiality is dangerous — a database open to everyone is always available and completely insecure.
+   - Integrity underpins both — data that is available and secret but WRONG causes decisions to fail. A bank whose balances are accurate is more important than one whose balances are merely secret.
+
+   The balance is set by context
+   - A hospital emergency system weights availability highest — a doctor must reach the record instantly.
+   - A classified intelligence document weights confidentiality highest — better inaccessible than disclosed.
+   - A banking ledger weights integrity highest — a wrong balance is worse than a slow one.
+
+   Layered controls serve all three at once
+   - Encryption serves confidentiality; hashing and signatures serve integrity; redundancy and backups serve availability. Access control and monitoring serve all three.
+
+   (b) Real-world example — the Bangladesh Bank heist, February 2016
+   - Attackers compromised the bank's SWIFT terminal and issued 35 fraudulent transfer instructions totalling about USD 951 million, of which USD 81 million reached accounts in the Philippines.
+
+   Which principles were compromised
+   - Confidentiality — attackers obtained SWIFT operator credentials and had read access to the payment system and internal network for weeks beforehand.
+   - Integrity — fraudulent payment instructions were INJECTED into the system and appeared legitimate. Malware also altered the SWIFT software's database checks so the fraudulent messages passed validation.
+   - Availability — malware manipulated the printer that produced confirmation slips, so staff did not see the transactions. The attack was also timed across a weekend and holidays to delay detection.
+
+   Contributing weaknesses
+   - Flat network with no segmentation between the SWIFT terminal and the general network, weak second-hand network equipment, no multi-factor authentication on critical systems, and insufficient monitoring.
+
+   - The lesson: the attack succeeded not by breaking cryptography but by breaching all three principles through ordinary control failures — segmentation, authentication, monitoring and logging.
+
+   The three working together
+   ![The CIA triad with confidentiality, integrity and availability as the three sides of information security](images/cia-triad-gfg.webp)
+
+   *Take a bank's transaction record. **Confidentiality** keeps the balance visible only to the account holder and authorised staff. **Integrity** guarantees the amount is exactly what was authorised and that no one has altered it. **Availability** means the customer can reach the account at 2 a.m. on a holiday. Lose any one and the other two lose their value. (Diagram: GeeksforGeeks, "The CIA Triad in Cryptography".)*
+
+## 6. Preserving confidentiality integrity and availability of data is a restatement of the concern over falsification, interception, masquerade and denial of service. Explain how the first three concepts relate to the last four. *[Bangladesh Bank Assistant Programmer 03.02.2023 CMPCT 435 (ET: BIBM)]*
+
+Answer: Each of the four threats attacks one or more of the three principles. The mapping is as follows.
+
+   | Threat | Principle violated | Explanation |
+   |---|---|---|
+   | Interception | Confidentiality | An unauthorised party gains access to data in transit or at rest. Nothing is changed and nothing stops working — only secrecy is lost. This is a passive attack |
+   | Falsification | Integrity | Data is created, altered or deleted without authorisation, so it is no longer accurate. An active attack |
+   | Masquerade | Confidentiality AND Integrity | An attacker impersonates a legitimate entity. Posing as a valid user gives them access to data they should not see (confidentiality) and lets them issue instructions as that user (integrity). It also violates authenticity |
+   | Denial of Service | Availability | Legitimate users are prevented from accessing the system. No data is read or altered — only access is destroyed |
+
+   Detailed relationships
+
+   Confidentiality ← Interception and Masquerade
+   - Interception breaks confidentiality directly, by reading data in transit. Countermeasure: encryption.
+   - Masquerade breaks it indirectly, by obtaining authorised access under a false identity. Countermeasure: strong authentication and MFA.
+
+   Integrity ← Falsification and Masquerade
+   - Falsification is the direct attack — modifying a payment amount or a database record. Countermeasure: hashing, digital signatures, audit trails.
+   - Masquerade enables it, because an attacker acting as an authorised user can make changes that appear legitimate. Countermeasure: authentication plus segregation of duties and maker-checker approval.
+
+   Availability ← Denial of Service
+   - The only one of the four that attacks availability. Countermeasure: redundancy, DDoS protection, capacity planning, backups.
+
+   Grouping by attack nature
+   - Passive — interception only. Hard to detect, easy to prevent with encryption.
+   - Active — falsification, masquerade and DoS. Harder to prevent, easier to detect with integrity checks and monitoring.
+
+   - The statement in the question is therefore accurate: the three positive goals (C, I, A) and the four negative threats describe the same security problem from opposite directions — what we want to preserve, and what would destroy it.
+
+   What the statement restates
+   ![Confidentiality, integrity and availability as the three sides of the CIA triad](images/cia-triad-gfg.webp)
+
+   *"Preserving confidentiality, integrity and availability of data" is the textbook definition of **computer security** (information security) itself — it is the CIA triad stated in words. (Diagram: GeeksforGeeks, "The CIA Triad in Cryptography".)*
+
+## 7. What is CIA Triad? *[EGCB Sub-Divisional Engineer (ICT) 28.01.2023 CMPCT 563 (ET: BUET)], [Teletalk Assistant Manager (IT) 2023 CMPCT 465 (ET: N/A)]*
+
+Answer: The CIA triad is the core model of information security, consisting of three principles that every security control exists to protect.
+
+   | Principle | Meaning | Achieved by | Violated by |
+   |---|---|---|---|
+   | Confidentiality | Only authorised people can access the data | Encryption, access control, authentication, least privilege | Data breach, eavesdropping, phishing |
+   | Integrity | Data is accurate and unaltered | Hashing, digital signatures, checksums, audit logs | Unauthorised modification, MITM tampering |
+   | Availability | Data and systems are accessible when needed | Redundancy, backups, DR site, DDoS protection | DDoS, ransomware, hardware failure |
+
+   Why the triad matters
+   - It gives a complete framework for assessing security. Every threat can be classified by which leg it attacks, and every control by which leg it protects.
+   - It forces balance. Strengthening one leg often weakens another, so the design must be deliberate rather than accidental.
+
+   Extended model
+   - Two further properties are commonly added: Authenticity (the data genuinely originates from the claimed source) and Non-repudiation (the originator cannot later deny it).
+
+   Mapping attacks to the triad
+
+   | Attack | Principle violated |
+   |---|---|
+   | Eavesdropping, data theft | Confidentiality |
+   | Data tampering, MITM modification | Integrity |
+   | DDoS, ransomware | Availability |
+
+   The triad
+   ![The three principles of the CIA triad — confidentiality, integrity and availability](images/cia-triad-gfg.webp)
+
+   *The CIA triad is the three-part definition of information security: keep data **secret** from those who should not see it, keep it **accurate and unaltered**, and keep it **accessible** to those who should have it. Every control you can name serves one of the three. (Diagram: GeeksforGeeks, "The CIA Triad in Cryptography".)*
+
+## 8. Information System কী? Information Syetem -এর সুরক্ষায় প্রয়োজনীয় পদক্ষেপ সংক্ষেপে বর্ণনা করুন? *[41th BCS 2021 CMPCT 883-884 (ET: N/A)]*
+
+Answer:
+
+   (a) Information System
+   - An organised combination of people, hardware, software, data, networks and procedures that collects, processes, stores and distributes information to support decision making and operations in an organisation.
+
+   Five components
+   - Hardware — servers, computers, network devices, storage.
+   - Software — operating systems, databases, applications.
+   - Data — the raw facts and the information produced from them.
+   - People — users, operators, analysts, administrators.
+   - Procedures — the documented rules for operating the system.
+
+   Types
+   - TPS (transaction processing), MIS (management reporting), DSS (decision support), ESS (executive support), ERP, CRM.
+
+   (b) Necessary steps to secure an information system
+
+   Technical measures
+   - Access control — strong authentication, multi-factor authentication, role-based permissions, least privilege.
+   - Encryption of data at rest and in transit.
+   - Firewall, IPS and network segmentation to contain any breach.
+   - Antivirus and EDR on every endpoint.
+   - Patch management — the single most effective technical control.
+   - Backup following the 3-2-1 rule, with tested restores.
+   - Logging and monitoring through a SIEM.
+
+   Physical measures
+   - Controlled access to server rooms with biometrics and CCTV, UPS and generator, fire detection and clean-agent suppression, environmental monitoring.
+
+   Administrative measures
+   - Written security policy and acceptable use policy.
+   - Security awareness training for all staff, with simulated phishing.
+   - Incident response plan and business continuity / DR plan, both tested.
+   - Segregation of duties and maker-checker approval for financial operations.
+   - Regular audit and VAPT.
+   - Vendor risk assessment and background verification at recruitment.
+
+   Legal and compliance
+   - Compliance with the Bangladesh Bank ICT Security Guideline, ISO 27001 and applicable data protection law.
+
+   - Guiding principle: defence in depth — technical, physical and administrative layers together, since no single control is sufficient.
+
+## 9. What is non-repudiation in network security? Give a proper example. *[Bangladesh Water Development Board Assistant Programmer 2018 CMPCT 1189 (ET: N/A)]*
+
+Answer: Non-repudiation is the assurance that someone cannot later DENY having sent a message or performed an action. It provides undeniable proof of origin and of delivery.
+
+   Why it is needed
+   - Authentication proves who someone is at the time of the transaction. Non-repudiation proves it AFTERWARDS, to a third party such as a court or auditor, even if the person now denies it.
+
+   How it is achieved
+   - Digital signatures — the primary mechanism. The sender signs with their PRIVATE key, which only they possess. Anyone can verify it with the public key, so the sender cannot credibly claim someone else produced it.
+   - Digital certificates from a trusted CA, binding that key to a verified identity.
+   - Audit logs and timestamps, ideally from a trusted timestamping authority.
+   - Blockchain, where records are immutable and publicly verifiable.
+
+   Proper example — a bank payment instruction
+   - A corporate customer sends an instruction to transfer 50 lakh taka, signed with their private key.
+   - The bank verifies the signature with the customer's public key from their certificate and executes the transfer.
+   - Later the customer claims they never authorised it and demands a refund.
+   - The bank produces the signed instruction. Since only the customer holds that private key, the signature could not have been produced by anyone else. The customer cannot repudiate the transaction.
+   - Without a digital signature, the bank would have only its own logs, which the customer could argue were fabricated.
+
+   Second example — email
+   - A digitally signed email proves the sender wrote it. An ordinary unsigned email proves nothing, because the From address is trivially forged.
+
+   Where non-repudiation sits
+   - It is not part of the original CIA triad; it is added in the extended model alongside authenticity. It is the property that makes electronic contracts, e-tendering and digital banking legally workable, and it is why the ICT Act 2006 gives digital signatures legal recognition in Bangladesh.
+
+## 10. Explain Confidentiality and integrity. Can you have integrity without confidentiality? Justify your answer. *[Combined 3 Bank AE (IT)/ AHME/ SO 24.12.2021 (ET: ANZA)]*
+
+Answer: Confidentiality means only authorised people can read the information. Integrity means the information is not changed or destroyed in an unauthorised way, and any change can be detected. Yes, we can have integrity without confidentiality: data can be open for everyone to read and still be protected against tampering.
+
+![The CIA triad drawn as a triangle with confidentiality, integrity and availability as its three parts](images/cia-triad-gfg.webp)
+
+*Confidentiality and integrity are two of the three goals of the CIA triad; availability is the third.*
+
+Confidentiality
+- It keeps information secret from people who are not allowed to see it.
+- How we get it: `encryption`, `access control`, strong authentication, least privilege.
+- Breach example: an attacker sniffs unencrypted network traffic and reads a customer's account balance.
+
+Integrity
+- It keeps information accurate, complete and genuine. Only authorised people can change it, in authorised ways.
+- How we get it: `hash functions`, `MAC` (message authentication code), `digital signatures`, checksums, audit logs.
+- Breach example: a transfer of 5,000 taka is changed to 50,000 taka on its way to the bank server.
+
+| Point | Confidentiality | Integrity |
+|---|---|---|
+| Protects against | Unauthorised reading or disclosure | Unauthorised changing or deleting |
+| Question it answers | Who can see the data? | Is the data still correct and genuine? |
+| Main tools | Encryption, access control | Hashing, MAC, digital signature |
+| Attack that breaks it | Eavesdropping, data leak | Tampering, man-in-the-middle modification |
+
+Can you have integrity without confidentiality?
+
+Yes. The two goals are independent. Integrity only asks "has the data been changed?". It does not care who reads the data.
+
+Example
+- A software company publishes an update file in plain form and signs it with its private key. Anyone can download and read the file, so there is no confidentiality.
+- Before installing, the user's computer checks the signature with the company's public key. If even one byte was changed, the check fails and the change is caught. That is integrity.
+- Other examples: a digitally signed but unencrypted email; an exam result or gazette published on a public website with a digital signature; a public blockchain, where anyone can read every transaction but nobody can change an old block without being noticed.
+
+Points to note
+- A plain hash printed on the same web page is weak protection: an attacker who replaces the file can replace the hash too. A digital signature or MAC uses a key, so the attacker cannot forge it.
+- The opposite is also true: encryption alone gives confidentiality but not integrity. An attacker may flip encrypted bits without knowing the key. That is why modern protocols use authenticated encryption (for example AES-GCM), which gives both.
+- A digital signature gives integrity, authentication and non-repudiation, but never confidentiality.
+
+## 11. What is Two-Factor Authentication (2FA)? Define the CIA Triad. *[Bangladesh Bank Data Entry Operator 16.10.2026]*
+
+Answer: Two-Factor Authentication (2FA) is a login method that asks for two different kinds of proof of identity before giving access, for example a password plus a one-time code on your phone. The CIA Triad is the basic model of information security: Confidentiality, Integrity and Availability.
+
+Two-Factor Authentication (2FA)
+- Authentication means proving that you are really the user you claim to be.
+- A password alone is one factor. If it is stolen, the attacker gets in.
+- 2FA adds a second factor from a different category. Two passwords are not 2FA, because both are "something you know".
+
+| Factor type | Meaning | Examples |
+|---|---|---|
+| Knowledge | Something you know | Password, PIN, security question |
+| Possession | Something you have | Mobile phone (SMS OTP, authenticator app), smart card, hardware token |
+| Inherence | Something you are | Fingerprint, face, iris |
+
+Example
+- At an ATM you insert the card (something you have) and type the PIN (something you know).
+- In internet banking you type the password, then the OTP sent to your phone.
+
+Why it helps: even if a hacker steals the password, they still need your phone or fingerprint, so the account stays safe.
+
+CIA Triad
+
+![The CIA triad: confidentiality, integrity and availability shown as the three sides of a triangle](images/cia-triad-gfg.webp)
+
+*The three goals every security control tries to protect.*
+
+| Part | Meaning | How it is protected | Bank example |
+|---|---|---|---|
+| Confidentiality | Only authorised people can read the data | Encryption, access control, 2FA | Only the account holder sees the balance |
+| Integrity | Data is correct and not changed without permission | Hashing, digital signatures, checksums, audit logs | A transfer amount cannot be altered on the way |
+| Availability | Data and services are ready when needed | Backups, redundant servers, UPS, DDoS protection | ATM and online banking work 24/7 |
+
+Points to note
+- 2FA mainly protects confidentiality, because it stops unauthorised logins.
+- An attack usually breaks one part of the triad: data theft breaks confidentiality, tampering breaks integrity, and a DDoS attack breaks availability.
+
+## 12. Explain the basic concepts of internet security. *[BPSC Technical (Computer technology) 2025 (ET: BPSC)]*
+
+Answer: Internet security is the set of rules, tools and practices that protect computers, networks and data from attacks that come through the internet. Its basic concepts are the CIA triad (confidentiality, integrity, availability), authentication and access control, encryption, firewalls, malware protection, secure protocols such as HTTPS, and safe user behaviour.
+
+![The CIA triad: confidentiality, integrity and availability as the three goals of information security](images/cia-triad-gfg.webp)
+
+*The three goals every internet security measure tries to protect.*
+
+The CIA triad (the goals)
+- `Confidentiality`: only authorised people can read the data. Example: your bank balance is seen only by you.
+- `Integrity`: data is not changed without permission. Example: a Tk 500 transfer cannot be changed to Tk 50,000 on the way.
+- `Availability`: the system and data are ready when users need them. Example: the bank website stays up during a DDoS attack.
+
+Main concepts (the tools)
+- Authentication: checking who you are, by password, PIN, OTP, fingerprint. `Multi-factor authentication (MFA)` uses two or more of these.
+- Authorization and access control: deciding what an authenticated user may do (read, write, delete).
+- Encryption: turning readable data (plaintext) into unreadable data (ciphertext) with a key. Symmetric uses one key (AES); asymmetric uses a public and private key pair (RSA).
+- Secure protocols: `HTTPS` (HTTP over SSL/TLS) encrypts web traffic. `VPN` makes an encrypted tunnel over the public internet.
+- Firewall: hardware or software that checks incoming and outgoing traffic and blocks what breaks the rules.
+- Antivirus / anti-malware: finds and removes viruses, worms, trojans, ransomware and spyware.
+- Digital certificates and signatures: prove that a website or a message really comes from who it claims.
+- Patching and updates: fix known security holes in the OS and software.
+- Backup: keeps a copy of data so it can be restored after an attack.
+
+Common internet threats
+- Malware, phishing (fake emails and sites), man-in-the-middle attacks, DoS/DDoS, password attacks, and SQL injection on websites.
+
+```
+ User ---[strong password + OTP]---> Login (authentication)
+   |
+   | HTTPS / TLS (encrypted channel)
+   v
+ Firewall ---> Web server (patched) ---> Database (encrypted, backed up)
+```
+
+Points to note
+- Security works in layers (`defense in depth`): if one layer fails, the next one still protects.
+- The user is often the weakest link. Never share passwords or OTPs, and check for `https://` and the lock icon.
+- Internet security is a part of the wider field of cyber security.
+
+## 13. 6. (b) কম্পিউটার সিকিউরিটিতে Authentication ও Authorization বলতে কি বুঝায়? *[EGCB Sub-Assistant Engineer (ICT) 2022 (ET: BUET)]*
+
+Answer: (Answered in English, as required for IT topics.) Authentication means checking who the user is (proving identity). Authorization means deciding what that verified user is allowed to do (which files, pages or actions they may use). Authentication always comes first, then authorization.
+
+Authentication
+- It answers the question "Who are you?".
+- The system checks a credential against what it has stored.
+- Three kinds of factors are used:
+- Something you know: password, PIN.
+- Something you have: OTP on mobile, smart card, security token.
+- Something you are: fingerprint, face, iris (biometrics).
+- Using two or more of these together is called multi-factor authentication (MFA).
+- Example: you type your username and password and an OTP to log in to internet banking.
+
+Authorization
+- It answers the question "What are you allowed to do?".
+- After login, the system checks the user's permissions, role or access list.
+- It is usually done with access control models such as RBAC (role-based access control) or ACL (access control list).
+- Example: after login, a bank teller can view customer accounts but cannot approve a large loan; a manager can approve it.
+
+Simple example (office building)
+- Showing your ID card at the gate is authentication.
+- Your card opening only your own floor and not the server room is authorization.
+
+| Point | Authentication | Authorization |
+|---|---|---|
+| Question | Who are you? | What can you do? |
+| Purpose | Verify identity | Give permission |
+| Order | First | After authentication |
+| Based on | Password, OTP, biometrics | Roles, policies, access rights |
+| Seen by user? | Yes, user gives credentials | Mostly no, decided by the system |
+| Example technology | Login, MFA, OpenID Connect | RBAC, ACL, OAuth 2.0 scopes |
+| Failure message | "Invalid username or password" (401) | "Access denied" (403) |
+
+Points to note
+- A user can be authenticated but still not authorized for a resource.
+- Both are part of AAA: Authentication, Authorization and Accounting (logging what the user did).
+- Do not mix them up: OAuth 2.0 is for authorization; OpenID Connect adds authentication on top of it.
+
+## 14. Explain three fundamental principles of information security. *[Bangladesh Bank Data Entry Operator 16.10.2026]*
+
+Answer: The three fundamental principles of information security are Confidentiality, Integrity and Availability. Together they are called the CIA triad. They keep information secret from outsiders, correct, and ready for use when it is needed.
+
+![The CIA triad drawn as a triangle with confidentiality, integrity and availability as the three parts of information security](images/cia-triad-gfg.webp)
+
+*A system is secure only when all three principles are met together.*
+
+Confidentiality
+- Only authorised people can see the information.
+- Simple example: only you and the authorised bank staff can see your account balance.
+- Broken by: password theft, phishing, eavesdropping, data leak.
+- Protected by: encryption, strong passwords, two-factor authentication, access control.
+
+Integrity
+- The information stays correct and complete. Nobody can change it without permission.
+- Simple example: a transfer of Tk 5,000 must not become Tk 50,000 on the way.
+- Broken by: unauthorised editing, malware, a man-in-the-middle attack, a typing mistake.
+- Protected by: hashing, digital signatures, input checks, audit logs, maker-checker approval.
+
+Availability
+- Authorised users can use the information and the system whenever they need it.
+- Simple example: ATMs and internet banking must work at night and on holidays.
+- Broken by: DDoS attack, ransomware, power failure, hardware failure.
+- Protected by: backups, spare (redundant) servers, UPS and generators, DDoS protection, regular updates.
+
+Summary
+
+| Principle | Main question | Opposite (the threat) | Common control |
+|---|---|---|---|
+| Confidentiality | Who can see it? | Disclosure | Encryption, access control |
+| Integrity | Is it correct? | Alteration | Hashing, digital signature |
+| Availability | Can we use it now? | Destruction or denial | Backup, redundancy |
+
+Example for a data entry operator
+- Do not share your password or show customer data to others (confidentiality).
+- Check every entry before saving it (integrity).
+- Save and back up the work regularly (availability).
+
+Points to note
+- Here CIA does not mean the Central Intelligence Agency.
+- Authenticity (the data really comes from the claimed person) and non-repudiation (the sender cannot deny it later) are often added, but the three basic principles are confidentiality, integrity and availability.
+
+## 15. 6 (c) What are the differences between message confidentiality and integrity? Can you have one without the other? *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 (ET: N/A)]*
+
+Answer: Message confidentiality means only the sender and the intended receiver can read the message. Message integrity means the receiver can check that the message was not changed on the way. They are different goals, so yes, you can have one without the other.
+
+Differences
+
+| Point | Confidentiality | Integrity |
+|---|---|---|
+| Question it answers | Can anyone else read it? | Has anyone changed it? |
+| Protects against | Eavesdropping (passive attack) | Modification (active attack) |
+| Main technique | Encryption: AES, RSA | Hash with a key (HMAC), digital signature |
+| What an attacker sees | Only ciphertext | May see the message, but cannot change it unnoticed |
+| If it fails | Secret information is leaked | The receiver trusts wrong data |
+| Example | Hiding a card number | Checking that an amount of 500 was not made 5000 |
+
+Can you have one without the other? Yes.
+
+(a) Confidentiality without integrity
+- The message is only encrypted, with no check value.
+- An attacker cannot read it, but can change some bits of the ciphertext. The receiver decrypts it and gets a changed message without knowing it.
+```
+Stream cipher:  ciphertext = message XOR key
+The attacker flips one bit of the ciphertext
+   -> the same bit of the message is flipped after decryption
+   -> no error is shown
+```
+
+(b) Integrity without confidentiality
+- The message is sent as plain text together with an HMAC or a digital signature.
+- Anyone can read it, but any change is found when the receiver checks the value.
+```
+Sender   : sends  message + HMAC(key, message)
+Receiver : calculates HMAC(key, message) again and compares
+           same -> not changed      different -> reject
+```
+- Example: a signed software update or a public notice. It is not secret, but it must be genuine.
+
+Points to note
+- Real systems use both together. TLS (HTTPS) uses authenticated encryption such as AES-GCM, which gives both.
+- A plain hash without a key is not enough against an attacker, because he can change the message and also calculate a new hash.
 
 # Cryptography & Network Security (14)
 
@@ -5731,7 +7164,7 @@ Answer: Before deploying software to production, a programmer must execute the f
     - Cryptographic Implementation: Confirm that sensitive data at rest is encrypted with standard algorithms (AES-256) and passwords are hashed using salted functions like bcrypt or Argon2.
     - Error Handling and Logging: Ensure detailed system error traces and stack traces are suppressed in user responses while audit logs are securely recorded.
 
-# Security Protocols (SSL/TLS, HTTPS) (12)
+# Security Protocols (SSL/TLS, HTTPS) (14)
 
 ## 1. Which client is used to security cannot to a remote server? *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1452 (ET: N/A)]*
 
@@ -6109,7 +7542,72 @@ Answer:
 
    *Keep the three terms apart: a **threat** is a possible source of harm (a hacker, a flood, a careless employee); a **vulnerability** is a weakness that the threat could use (an unpatched server, a weak password); and **risk** is the combination — the likelihood that a threat exploits a vulnerability, times the impact. No vulnerability, no risk, however many threats exist. (Diagram: GeeksforGeeks, "SSL/TLS Handshake".)*
 
-# Cyber Crime & Security (10)
+## 13. 2. (a) একজন ইউজার Remote Server ব্যবহার করে একবার SSH ও একবার Telnet ব্যাবহার করে Web Server এ Login করলেন। উভয়ক্ষেত্রের Login এর মধ্যে পার্থক্য কি? *[EGCB Sub-Assistant Engineer (ICT) 2022 (ET: BUET)]*
+
+Answer: (Answered in English, as required for IT topics.) With SSH the whole login, including the username and password, travels encrypted, so nobody on the path can read it. With Telnet everything, including the password, travels as plain text, so anyone who captures the packets can read the password and the whole session.
+
+What happens in each login
+
+SSH login (port 22)
+- The client and the web server first set up a secure channel. They agree on encryption keys (for example with Diffie-Hellman key exchange).
+- The server proves who it is with its host key, so the user knows it is the real server.
+- Only then does the user send the username and password (or use a public/private key pair). They travel encrypted.
+- Every command and reply after that is also encrypted and checked for changes.
+
+Telnet login (port 23)
+- The client opens a plain TCP connection to the server.
+- The server asks "login:" and "password:"; the user's answers are sent as clear text, one character at a time.
+- Every command and reply is also clear text. A packet sniffer such as Wireshark can read the password directly.
+- There is no check that the server is genuine.
+
+```
+SSH   : user --[ encrypted: "admin" / "P@ss123" / commands ]--> web server
+Telnet: user --[ plain   : "admin" / "P@ss123" / commands ]--> web server
+                          ^ attacker sniffing here can read it all
+```
+
+| Point | SSH login | Telnet login |
+|---|---|---|
+| Full form | Secure Shell | Teletype Network |
+| Default port | TCP `22` | TCP `23` |
+| Password on the network | Encrypted | Plain text |
+| Session data | Encrypted | Plain text |
+| Server identity check | Yes (host key) | No |
+| Login methods | Password, public key, multi-factor | Username and password only |
+| Risk | Safe on the internet | Sniffing, session hijacking, man-in-the-middle |
+| Use today | Standard for remote admin of servers | Only in closed labs or for old devices; also to test if a port is open |
+
+Points to note
+- Both give the same remote command-line access; the difference is security.
+- SSH is the secure replacement for Telnet, rlogin and rsh.
+- On a web server, Telnet should be disabled and SSH (with key login) used.
+
+## 14. Which protocol is used for secure data transfer? (HTTP, HTTPS, TCP) *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: HTTPS (HyperText Transfer Protocol Secure) is used for secure data transfer.
+
+Why HTTPS
+- `HTTPS` is HTTP running inside an encrypted `TLS` (Transport Layer Security) connection.
+- Encryption keeps the data secret, so an attacker on the network cannot read passwords or card numbers.
+- A digital certificate proves the website is real (authentication).
+- Integrity checks make sure the data is not changed on the way.
+- It uses port `443`; the browser shows a padlock and the URL starts with `https://`.
+
+Why not the other two
+- `HTTP` sends data as plain text on port `80`. Anyone who captures the packets can read it.
+- `TCP` is a transport-layer protocol. It gives reliable, in-order delivery, but it does not encrypt anything.
+
+| Protocol | Layer | Encrypted? | Port |
+|---|---|---|---|
+| HTTP | Application | No | 80 |
+| HTTPS | Application (HTTP over TLS) | Yes | 443 |
+| TCP | Transport | No | - |
+
+Points to note
+- HTTPS still uses TCP underneath; TLS adds the security.
+- Other secure protocols: `SFTP`/`FTPS` for files, `SSH` for remote login.
+
+# Cyber Crime & Security (12)
 
 ## 1. সাইবার অপরাধের প্রকারভেদ পরিবেশের স্থায়িত্ব বর্ণনা করুন। *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
 
@@ -6451,295 +7949,83 @@ Answer: Broadly yes — but with a qualification: employees are the largest risk
 
     - Conclusion: agree the employee is the single greatest risk vector, but the fix is better control design and training, not distrust of staff.
 
-# Security Principles (CIA Triad) (9)
-
-## 1. Person A gives Person B access to an account. Person B discovers a weakness and subsequently sends an unauthorized or malicious request that appears to originate from Person A. Answer the following: *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
-(i) Which property of the CIA triad is violated when an unauthorized person modifies data? (ii) What is the attack called when someone pretends to be another user? (iii) What security mechanism should be used to verify the identity of the person making a request? (iv) What security problem arises when multiple people share the same user account? (v) What measures should an organization implement to prevent this problem and maintain accountability?
-
-   Answer (i): Integrity. Integrity means data may be changed only by an authorized person in an authorized way, so an unauthorized modification breaks it. (Confidentiality = no unauthorized reading, Availability = the service stays usable.)
-
-   Answer (ii): Impersonation, also called a spoofing or masquerade attack. Here the request only looks as if it came from Person A, so it is identity spoofing; when a victim session is abused to send such a request it is called request forgery (CSRF).
-
-   Answer (iii): Authentication - proving that the requester really is who they claim to be.
-   - Multi-factor authentication: password (something you know) + OTP or hardware token (something you have) + biometric (something you are).
-   - Digital signature or certificate on the request, which also gives non-repudiation.
-   - After authentication, authorization (access control) decides what that identity is allowed to do.
-
-   Answer (iv): A shared account destroys accountability. Every action appears under one user ID, so the audit log cannot say who actually did it, non-repudiation is lost, forensic investigation after an incident fails, and access cannot be revoked for one person without disturbing all the others.
-
-   Answer (v): Measures that restore accountability
-   - Give every person a unique user ID and forbid credential sharing in the security policy.
-   - Enforce multi-factor authentication and a strong password policy with periodic change.
-   - Apply role-based access control with least privilege, so an ID holds only the rights its job needs.
-   - Keep tamper-proof audit logs (who, what, when, from where) and review them regularly.
-   - Use privileged access management for admin accounts: check-out, time limit and session recording.
-   - Revoke access on transfer or exit, and run periodic access reviews.
-
-## 2. (a) What is the CIA triad of information system? Briefly describe its each component. *[NPCBL Sub-Assistant Engineer (Cyber Security Analyst) 11.07.2026 (ET: N/A)]*
-
-Answer: The CIA triad is the foundational model of information security, defining the three properties every security control ultimately serves.
-
-   ![The CIA triad drawn as a triangle with confidentiality, integrity and availability at its three corners, each supporting the others as the foundation of information security](images/cia-triad-gfg.webp)
-
-   *All three are needed together. Data that is perfectly secret but unavailable is useless, and data that is available but has been altered is worse than useless. (Diagram: GeeksforGeeks, "The CIA Triad in Cryptography".)*
-
-   (a) Confidentiality
-   - Prevents unauthorised disclosure of information.
-   - Achieved by: encryption at rest and in transit, strong authentication, role-based access control, least privilege, data classification and labelling, physical security.
-   - Threats: data breach, eavesdropping, phishing, insider disclosure, stolen device.
-   - Banking example: a customer's account balance must be visible only to that customer and authorised staff.
-
-   (b) Integrity
-   - Ensures data is accurate, complete and modified only by authorised parties in authorised ways.
-   - Achieved by: cryptographic hashing, digital signatures, message authentication codes, checksums, database constraints, audit trails, version control, maker-checker approval.
-   - Threats: unauthorised modification, man-in-the-middle tampering, malware corruption, human error.
-   - Banking example: a transfer of 5,000 taka must not become 50,000 taka in transit or in storage.
-
-   (c) Availability
-   - Ensures authorised users can access systems and data whenever required.
-   - Achieved by: redundancy and clustering, load balancing, backups with tested restores, DR site, UPS and generators, DDoS protection, capacity planning, patching.
-   - Threats: DDoS, ransomware, hardware failure, power outage, natural disaster.
-   - Banking example: ATMs and internet banking must work at 2 a.m. on a holiday.
-
-   - Two further principles are often added to the triad: Authenticity (the data really is from who it claims) and Non-repudiation (the sender cannot deny sending it). Together these five are sometimes called the Parkerian or extended model.
-
-## 3. What does CIA stand for in information security? Explain each component briefly. *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
-
-Answer: CIA stands for Confidentiality, Integrity and Availability — the three fundamental goals of information security, known as the CIA triad.
-
-   Confidentiality
-   - Ensures that information is accessible only to those authorised to see it.
-   - Protects against unauthorised disclosure.
-   - Controls: encryption, access control, authentication, least privilege, data classification.
-   - Violated by: data breach, eavesdropping, shoulder surfing, stolen credentials.
-
-   Integrity
-   - Ensures that information is accurate, complete and has not been altered by anyone unauthorised.
-   - Protects against unauthorised modification.
-   - Controls: hashing, digital signatures, checksums, version control, access control, audit logs.
-   - Violated by: unauthorised modification of records, man-in-the-middle alteration, malware corruption.
-
-   Availability
-   - Ensures that information and systems are accessible to authorised users whenever needed.
-   - Protects against disruption of access.
-   - Controls: redundancy, backups, failover clusters, DDoS protection, UPS and generators, disaster recovery.
-   - Violated by: DDoS attack, ransomware, hardware failure, natural disaster.
-
-   How they interact
-   - The three often pull against each other. Heavy encryption and strict access control strengthen confidentiality but can reduce availability. A completely open system is highly available but has no confidentiality.
-   - Security design is therefore about BALANCE, chosen according to the data's sensitivity. A hospital emergency system prioritises availability; a classified document prioritises confidentiality.
-
-   The three goals
-   ![The CIA triad of information security: confidentiality, integrity and availability, drawn as the three sides of one triangle](images/cia-triad-gfg.webp)
-
-   ***Confidentiality** — only authorised people can read the data; enforced by encryption, access control and authentication. **Integrity** — the data cannot be changed without detection; enforced by hashing, digital signatures, checksums and version control. **Availability** — the data and service are there when needed; enforced by redundancy, backups, DDoS protection and disaster recovery. Security means all three at once: a perfectly confidential system nobody can reach has still failed. (Diagram: GeeksforGeeks, "The CIA Triad in Cryptography".)*
-
-## 4. What is authentication and authorization? What is the CIA triad in cyber security? How does it work? *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
-
-Answer:
-
-   (a) Authentication vs Authorisation
-
-   | Point | Authentication | Authorisation |
-   |---|---|---|
-   | Question answered | Who are you? | What are you allowed to do? |
-   | Purpose | Verify identity | Grant or deny permissions |
-   | Order | Comes first | Comes after authentication |
-   | Method | Password, OTP, biometrics, certificate | Access control lists, roles, permissions |
-   | Visible to user | Yes — the user actively proves identity | Usually invisible, enforced silently |
-   | Example | Logging into internet banking | Being allowed to view your own account but not another customer's |
-
-   - Related terms: identification (claiming an identity) precedes authentication; accounting/auditing (recording what was done) follows authorisation. Together they form AAA.
-
-   (b) The CIA triad
-   - Confidentiality — only authorised people can access the information.
-   - Integrity — the information is accurate and unaltered.
-   - Availability — the information is accessible when needed.
-
-   (c) How it works in practice — an online banking example
-   - Confidentiality is enforced by TLS encrypting the session, by the password and OTP restricting access, and by the account being visible only to its owner.
-   - Integrity is enforced by the transaction being hashed and signed, so the amount cannot be altered in transit, and by audit logs recording every change.
-   - Availability is enforced by redundant servers, a DR site, DDoS protection and 24/7 monitoring, so the service is reachable when the customer needs it.
-
-   - Each control usually serves one leg of the triad primarily, and a complete security design must address all three deliberately rather than assuming one covers the others.
-
-   Where the triad fits
-   ![Confidentiality, integrity and availability shown as the three components of the CIA triad](images/cia-triad-gfg.webp)
-
-   ***Authentication** answers "who are you?" — password, OTP, biometric, certificate. **Authorisation** answers "what are you allowed to do?" — roles and permissions, checked after authentication. The two together deliver **confidentiality** and support **integrity**; the third leg, availability, comes from redundancy and resilience. (Diagram: GeeksforGeeks, "The CIA Triad in Cryptography".)*
-
-## 5. Describe how the principles of Confidentiality, Integrity, and Availability work together to protect organizational data, and provide one real-world example of a security breach where one or more of these principles were compromised. *[Combined Bank Senior Officer (IT) 17.10.2025 CMPCT 1428 (ET: E-Zone)]*
-
-Answer:
-
-   (a) How the three work together
-   - All three are required simultaneously. Protecting only one leaves the data effectively unprotected.
-   - Confidentiality without availability is useless — data encrypted so thoroughly that nobody can retrieve it serves no business purpose.
-   - Availability without confidentiality is dangerous — a database open to everyone is always available and completely insecure.
-   - Integrity underpins both — data that is available and secret but WRONG causes decisions to fail. A bank whose balances are accurate is more important than one whose balances are merely secret.
-
-   The balance is set by context
-   - A hospital emergency system weights availability highest — a doctor must reach the record instantly.
-   - A classified intelligence document weights confidentiality highest — better inaccessible than disclosed.
-   - A banking ledger weights integrity highest — a wrong balance is worse than a slow one.
-
-   Layered controls serve all three at once
-   - Encryption serves confidentiality; hashing and signatures serve integrity; redundancy and backups serve availability. Access control and monitoring serve all three.
-
-   (b) Real-world example — the Bangladesh Bank heist, February 2016
-   - Attackers compromised the bank's SWIFT terminal and issued 35 fraudulent transfer instructions totalling about USD 951 million, of which USD 81 million reached accounts in the Philippines.
-
-   Which principles were compromised
-   - Confidentiality — attackers obtained SWIFT operator credentials and had read access to the payment system and internal network for weeks beforehand.
-   - Integrity — fraudulent payment instructions were INJECTED into the system and appeared legitimate. Malware also altered the SWIFT software's database checks so the fraudulent messages passed validation.
-   - Availability — malware manipulated the printer that produced confirmation slips, so staff did not see the transactions. The attack was also timed across a weekend and holidays to delay detection.
-
-   Contributing weaknesses
-   - Flat network with no segmentation between the SWIFT terminal and the general network, weak second-hand network equipment, no multi-factor authentication on critical systems, and insufficient monitoring.
-
-   - The lesson: the attack succeeded not by breaking cryptography but by breaching all three principles through ordinary control failures — segmentation, authentication, monitoring and logging.
-
-   The three working together
-   ![The CIA triad with confidentiality, integrity and availability as the three sides of information security](images/cia-triad-gfg.webp)
-
-   *Take a bank's transaction record. **Confidentiality** keeps the balance visible only to the account holder and authorised staff. **Integrity** guarantees the amount is exactly what was authorised and that no one has altered it. **Availability** means the customer can reach the account at 2 a.m. on a holiday. Lose any one and the other two lose their value. (Diagram: GeeksforGeeks, "The CIA Triad in Cryptography".)*
-
-## 6. Preserving confidentiality integrity and availability of data is a restatement of the concern over falsification, interception, masquerade and denial of service. Explain how the first three concepts relate to the last four. *[Bangladesh Bank Assistant Programmer 03.02.2023 CMPCT 435 (ET: BIBM)]*
-
-Answer: Each of the four threats attacks one or more of the three principles. The mapping is as follows.
-
-   | Threat | Principle violated | Explanation |
-   |---|---|---|
-   | Interception | Confidentiality | An unauthorised party gains access to data in transit or at rest. Nothing is changed and nothing stops working — only secrecy is lost. This is a passive attack |
-   | Falsification | Integrity | Data is created, altered or deleted without authorisation, so it is no longer accurate. An active attack |
-   | Masquerade | Confidentiality AND Integrity | An attacker impersonates a legitimate entity. Posing as a valid user gives them access to data they should not see (confidentiality) and lets them issue instructions as that user (integrity). It also violates authenticity |
-   | Denial of Service | Availability | Legitimate users are prevented from accessing the system. No data is read or altered — only access is destroyed |
-
-   Detailed relationships
-
-   Confidentiality ← Interception and Masquerade
-   - Interception breaks confidentiality directly, by reading data in transit. Countermeasure: encryption.
-   - Masquerade breaks it indirectly, by obtaining authorised access under a false identity. Countermeasure: strong authentication and MFA.
-
-   Integrity ← Falsification and Masquerade
-   - Falsification is the direct attack — modifying a payment amount or a database record. Countermeasure: hashing, digital signatures, audit trails.
-   - Masquerade enables it, because an attacker acting as an authorised user can make changes that appear legitimate. Countermeasure: authentication plus segregation of duties and maker-checker approval.
-
-   Availability ← Denial of Service
-   - The only one of the four that attacks availability. Countermeasure: redundancy, DDoS protection, capacity planning, backups.
-
-   Grouping by attack nature
-   - Passive — interception only. Hard to detect, easy to prevent with encryption.
-   - Active — falsification, masquerade and DoS. Harder to prevent, easier to detect with integrity checks and monitoring.
-
-   - The statement in the question is therefore accurate: the three positive goals (C, I, A) and the four negative threats describe the same security problem from opposite directions — what we want to preserve, and what would destroy it.
-
-   What the statement restates
-   ![Confidentiality, integrity and availability as the three sides of the CIA triad](images/cia-triad-gfg.webp)
-
-   *"Preserving confidentiality, integrity and availability of data" is the textbook definition of **computer security** (information security) itself — it is the CIA triad stated in words. (Diagram: GeeksforGeeks, "The CIA Triad in Cryptography".)*
-
-## 7. What is CIA Triad? *[EGCB Sub-Divisional Engineer (ICT) 28.01.2023 CMPCT 563 (ET: BUET)], [Teletalk Assistant Manager (IT) 2023 CMPCT 465 (ET: N/A)]*
-
-Answer: The CIA triad is the core model of information security, consisting of three principles that every security control exists to protect.
-
-   | Principle | Meaning | Achieved by | Violated by |
-   |---|---|---|---|
-   | Confidentiality | Only authorised people can access the data | Encryption, access control, authentication, least privilege | Data breach, eavesdropping, phishing |
-   | Integrity | Data is accurate and unaltered | Hashing, digital signatures, checksums, audit logs | Unauthorised modification, MITM tampering |
-   | Availability | Data and systems are accessible when needed | Redundancy, backups, DR site, DDoS protection | DDoS, ransomware, hardware failure |
-
-   Why the triad matters
-   - It gives a complete framework for assessing security. Every threat can be classified by which leg it attacks, and every control by which leg it protects.
-   - It forces balance. Strengthening one leg often weakens another, so the design must be deliberate rather than accidental.
-
-   Extended model
-   - Two further properties are commonly added: Authenticity (the data genuinely originates from the claimed source) and Non-repudiation (the originator cannot later deny it).
-
-   Mapping attacks to the triad
-
-   | Attack | Principle violated |
-   |---|---|
-   | Eavesdropping, data theft | Confidentiality |
-   | Data tampering, MITM modification | Integrity |
-   | DDoS, ransomware | Availability |
-
-   The triad
-   ![The three principles of the CIA triad — confidentiality, integrity and availability](images/cia-triad-gfg.webp)
-
-   *The CIA triad is the three-part definition of information security: keep data **secret** from those who should not see it, keep it **accurate and unaltered**, and keep it **accessible** to those who should have it. Every control you can name serves one of the three. (Diagram: GeeksforGeeks, "The CIA Triad in Cryptography".)*
-
-## 8. Information System কী? Information Syetem -এর সুরক্ষায় প্রয়োজনীয় পদক্ষেপ সংক্ষেপে বর্ণনা করুন? *[41th BCS 2021 CMPCT 883-884 (ET: N/A)]*
-
-Answer:
-
-   (a) Information System
-   - An organised combination of people, hardware, software, data, networks and procedures that collects, processes, stores and distributes information to support decision making and operations in an organisation.
-
-   Five components
-   - Hardware — servers, computers, network devices, storage.
-   - Software — operating systems, databases, applications.
-   - Data — the raw facts and the information produced from them.
-   - People — users, operators, analysts, administrators.
-   - Procedures — the documented rules for operating the system.
-
-   Types
-   - TPS (transaction processing), MIS (management reporting), DSS (decision support), ESS (executive support), ERP, CRM.
-
-   (b) Necessary steps to secure an information system
-
-   Technical measures
-   - Access control — strong authentication, multi-factor authentication, role-based permissions, least privilege.
-   - Encryption of data at rest and in transit.
-   - Firewall, IPS and network segmentation to contain any breach.
-   - Antivirus and EDR on every endpoint.
-   - Patch management — the single most effective technical control.
-   - Backup following the 3-2-1 rule, with tested restores.
-   - Logging and monitoring through a SIEM.
-
-   Physical measures
-   - Controlled access to server rooms with biometrics and CCTV, UPS and generator, fire detection and clean-agent suppression, environmental monitoring.
-
-   Administrative measures
-   - Written security policy and acceptable use policy.
-   - Security awareness training for all staff, with simulated phishing.
-   - Incident response plan and business continuity / DR plan, both tested.
-   - Segregation of duties and maker-checker approval for financial operations.
-   - Regular audit and VAPT.
-   - Vendor risk assessment and background verification at recruitment.
-
-   Legal and compliance
-   - Compliance with the Bangladesh Bank ICT Security Guideline, ISO 27001 and applicable data protection law.
-
-   - Guiding principle: defence in depth — technical, physical and administrative layers together, since no single control is sufficient.
-
-## 9. What is non-repudiation in network security? Give a proper example. *[Bangladesh Water Development Board Assistant Programmer 2018 CMPCT 1189 (ET: N/A)]*
-
-Answer: Non-repudiation is the assurance that someone cannot later DENY having sent a message or performed an action. It provides undeniable proof of origin and of delivery.
-
-   Why it is needed
-   - Authentication proves who someone is at the time of the transaction. Non-repudiation proves it AFTERWARDS, to a third party such as a court or auditor, even if the person now denies it.
-
-   How it is achieved
-   - Digital signatures — the primary mechanism. The sender signs with their PRIVATE key, which only they possess. Anyone can verify it with the public key, so the sender cannot credibly claim someone else produced it.
-   - Digital certificates from a trusted CA, binding that key to a verified identity.
-   - Audit logs and timestamps, ideally from a trusted timestamping authority.
-   - Blockchain, where records are immutable and publicly verifiable.
-
-   Proper example — a bank payment instruction
-   - A corporate customer sends an instruction to transfer 50 lakh taka, signed with their private key.
-   - The bank verifies the signature with the customer's public key from their certificate and executes the transfer.
-   - Later the customer claims they never authorised it and demands a refund.
-   - The bank produces the signed instruction. Since only the customer holds that private key, the signature could not have been produced by anyone else. The customer cannot repudiate the transaction.
-   - Without a digital signature, the bank would have only its own logs, which the customer could argue were fabricated.
-
-   Second example — email
-   - A digitally signed email proves the sender wrote it. An ordinary unsigned email proves nothing, because the From address is trivially forged.
-
-   Where non-repudiation sits
-   - It is not part of the original CIA triad; it is added in the extended model alongside authenticity. It is the property that makes electronic contracts, e-tendering and digital banking legally workable, and it is why the ICT Act 2006 gives digital signatures legal recognition in Bangladesh.
-
-# VPN & Tunneling Protocols (IPsec, SSL VPN) (7)
+## 11. Explain the importance of cyber security law. *[BPSC Technical (Computer technology) 2025 (ET: BPSC)]*
+
+Answer: A cyber security law is a set of legal rules that defines crimes done with computers and networks, protects digital systems and personal data, and sets punishments and procedures for investigation. It is important because it deters cyber criminals, protects citizens, businesses and critical infrastructure, gives police and courts the power to act, and builds the trust needed for digital banking, e-commerce and e-government.
+
+In simple words: technology alone cannot stop hackers. The law tells everyone what is a crime online and what will happen to the criminal.
+
+Why cyber security law is important
+- Defines cyber crimes: it clearly names offences such as hacking (illegal access), spreading malware, online fraud, identity theft, cyber terrorism and online harassment. Without a definition, nobody can be punished.
+- Deters criminals: fines and jail terms make attackers think twice before attacking.
+- Protects people and their data: it protects personal information, privacy and online reputation, and gives victims a way to complain and get justice.
+- Protects critical information infrastructure (CII): banks, power grids, telecom and government systems must follow security rules, so one attack does not shut down the country.
+- Gives power to investigate: it allows lawful search, seizure of devices, collection of digital evidence and the use of that evidence in court.
+- Builds trust in digital services: people use mobile banking, e-commerce and e-services only when they feel safe. Law creates that confidence and helps the digital economy grow.
+- Sets duties for organisations: companies must protect systems, report incidents, and keep logs. This raises the overall security level.
+- Supports international cooperation: cyber crime crosses borders. Laws allow a country to work with others to trace and extradite criminals.
+- Protects children and women: rules against online sexual harassment, child abuse content and blackmail protect vulnerable groups.
+- Balances security and rights: a good law protects freedom of expression and privacy, and limits misuse of power.
+
+Bangladesh context (as of 2026)
+- ICT Act 2006 was the first law on electronic records and cyber offences.
+- The Digital Security Act 2018 was replaced by the Cyber Security Act 2023.
+- In May 2025 the Cyber Security Act 2023 was repealed and the Cyber Security Ordinance 2025 was issued. It dropped several controversial speech-related sections and added offences such as online sexual harassment.
+- The National Cyber Security Agency and BGD e-GOV CIRT handle national cyber security and incident response.
+
+Points to note
+- Law, technology and awareness work together. A strong law without trained investigators and aware users is weak.
+- Key exam words: deterrence, digital evidence, data protection, critical information infrastructure, international cooperation.
+
+## 12. সাইবার ক্রাইম কি? কিভাবে ইহা নিরূপণ করা যায় আলোচনা করুন। *[Nuclear Powerplant Company Bangladesh Limited (NPCBL) Junior Executive Trainee 2022 (ET: IBA)]*
+
+Answer: (Answered in English, as required for IT topics.) Cyber crime is any illegal act done by using a computer, a mobile phone or the internet, or done against them. It is identified by watching systems for unusual activity, collecting digital evidence and analysing that evidence (digital forensics) to find what happened and who did it.
+
+Common types of cyber crime
+
+| Target | Examples |
+|---|---|
+| Person | Online harassment, identity theft, fake profile, blackmail |
+| Money | Phishing, card fraud, mobile banking (OTP) fraud |
+| Organization | Hacking, data theft, ransomware, DDoS attack |
+| State and society | Attack on government sites, cyber terrorism, spreading rumours |
+
+How cyber crime can be identified
+
+(i) Notice the signs
+- Login from an unknown place or device, or many failed logins.
+- Money transfer or password change that the user did not make.
+- Files suddenly encrypted, the system very slow, or very high network traffic.
+- Complaints from users or customers.
+
+(ii) Detect with tools
+- IDS/IPS: raises an alert when traffic looks like an attack.
+- SIEM and log analysis: collects logs from servers, firewalls and applications and finds suspicious patterns.
+- Antivirus/EDR: finds malware on a computer.
+- Fraud detection system: finds unusual bank transactions, often with AI.
+
+(iii) Investigate with digital forensics
+```
+Identify ---> Preserve ---> Collect ---> Analyse ---> Document ---> Present
+(which       (do not       (disk image,  (find who,   (write the    (report to
+ device?)     change data)  logs, RAM)    when, how)   report)       court)
+```
+- Preserve: make an exact copy (disk image) and check it with a hash value, so nobody can say the evidence was changed.
+- Analyse: recover deleted files, read e-mail headers, check browser history and match times in the logs.
+- Trace: find the IP address, then ask the ISP or the mobile operator who used it at that time.
+- Keep a chain of custody, that is, a written record of who handled the evidence and when.
+
+(iv) Report
+- In Bangladesh a victim can go to the nearest police station, the cyber units of the police (such as the CID Cyber Police Centre) or call 999.
+- Keep screenshots, links, phone numbers and transaction IDs as proof.
+
+Example: a bank customer reports a transfer he did not make. The log shows a login from a new device 5 minutes after he clicked a false link. The IP address and the receiver's account lead the police to the criminal. So the crime is identified as phishing.
+
+Points to note
+- An IP address alone does not prove who the criminal is. He may use a VPN or another person's Wi-Fi, so more evidence is needed.
+- Do not switch off, format or reinstall an affected computer before the evidence is saved.
+
+# VPN & Tunneling Protocols (IPsec, SSL VPN) (8)
 
 ## 1. Define Virtual Private Network (VPN). Explain how VPN works and distinguish between Site-to-Site VPN and Remote Access VPN with suitable examples in a banking network. *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
@@ -6990,116 +8276,38 @@ Answer:
 
    *কারণগুলো — পাবলিক নেটওয়ার্কে (বিশেষত খোলা Wi-Fi-তে) ট্রাফিক এনক্রিপ্ট করে গোপনীয়তা রক্ষা, দূর থেকে অফিসের অভ্যন্তরীণ সার্ভারে নিরাপদে প্রবেশ, শাখা অফিসগুলোকে এক নেটওয়ার্কে যুক্ত করা, প্রকৃত IP ঠিকানা আড়াল করা, এবং ভাড়া করা লিজড লাইনের তুলনায় অনেক কম খরচে ব্যক্তিগত সংযোগ পাওয়া। (Diagram: GeeksforGeeks, "Virtual Private Network (VPN)".)*
 
-# Critical Information Infrastructure (CII) & Cyber Governance (3)
+## 8. 2. (a) What are the advantages of using a VPN? (4 marks) *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
 
-## 1. What is CII? How many CII organizations? Name 10 CII organization name. *[BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
+Answer: A VPN (Virtual Private Network) builds an encrypted tunnel over a public network such as the Internet. Its main advantages are secure (encrypted) data transfer, safe remote access to an office network, privacy of the user's IP address and activity, low cost compared with leased lines, and easy scaling.
 
-Answer:
+How it gives these advantages
+- The VPN client and the VPN server (or gateway) agree on keys. Every packet is encrypted and put inside another packet (tunnelling), using protocols such as IPsec, SSL/TLS or WireGuard.
+- Anyone in the middle (on public Wi-Fi or at the ISP) sees only scrambled data going to the VPN server.
 
-   (a) What CII is
-   - **Critical Information Infrastructure (CII)** means the computer systems, networks and data whose **destruction or disruption would have a debilitating effect on national security, the economy, public health or public safety**.
-   - The idea is that some IT systems are not merely important to their owner — if they stop, the country stops. A bank's ledger, the national ID database, the power-grid control system and the passport system are in that class.
-   - In Bangladesh a CII is **declared by government gazette**, issued by the ICT Division, and once declared the organisation carries stricter legal obligations for security, audit and incident reporting.
-   - Sectors typically covered: government administration, banking and finance, energy and power, telecommunications, health, transport, water and defence.
+```
+ Home PC ==== encrypted tunnel over Internet ==== VPN gateway ---- Office LAN
+ (VPN client)                                     (firewall)        (servers)
+```
 
-   (b) How many CII organisations in Bangladesh
-   - The **first gazette, on 21 September 2022**, declared **29 organisations** under section 15 of the Digital Security Act 2018.
-   - The list has been **extended by later gazettes**. Reports through 2023–2026 give the running total as 34, then 36; the gazette of **31 August 2026**, issued under the 2026 cyber law, added **Chattogram Port Authority**, which press reports place at **37**.
-   - **State the number with its date.** Because the list is extended by gazette whenever a new organisation is added, there is no permanent figure — the safe exam answer is *"29 in the original 2022 gazette, extended since; around 37 as of 2026"*, and the current number should be checked against the latest ICT Division notification.
+Advantages of using a VPN
+- Data security: traffic is encrypted, so passwords and files cannot be read even if packets are captured.
+- Safe use of public Wi-Fi: at a cafe or airport, attackers on the same network cannot sniff the data.
+- Secure remote access: staff working from home can reach office servers as if they were inside the office (remote-access VPN).
+- Branch connectivity at low cost: site-to-site VPN joins branch offices over the normal Internet instead of costly leased lines or MPLS.
+- Privacy: websites see the VPN server's IP address, not the user's real one; the ISP cannot see which sites are visited.
+- Data integrity and authentication: IPsec checks that packets are not changed on the way and that both ends are genuine.
+- Scalability: new users or branches can be added just by giving them VPN access.
+- Access control: the company can allow only VPN users into sensitive systems.
 
-   (c) Ten CII organisations
-   - President's Office
-   - Prime Minister's Office
-   - Bangladesh Bank
-   - National Board of Revenue (NBR)
-   - Bangladesh Data Center Company Limited (BDCCL)
-   - Election Commission Secretariat (NID Wing)
-   - Bangladesh Telecommunication Regulatory Commission (BTRC)
-   - Bangladesh Computer Council (BCC)
-   - Bangladesh Power Development Board (BPDB)
-   - Department of Immigration and Passports
+Example
+A bank officer at home connects to the bank's VPN with username, password and OTP. Then she can open the core banking system safely, even though she is using her home Internet.
 
-   - Others on the list include the Ministry of Foreign Affairs, Bangladesh Railway, Biman Bangladesh Airlines, Chattogram Port Authority, Titas Gas and several state-owned banks.
+Points to note
+- A VPN can slow the connection a little because of encryption and the extra trip to the VPN server.
+- A VPN does not stop malware or phishing; antivirus and user care are still needed.
+- Two main types: remote-access VPN (one user to network) and site-to-site VPN (network to network).
 
-   Obligations placed on a CII organisation
-   - Appoint a **designated security officer**.
-   - Conduct **regular security audits and VAPT** (vulnerability assessment and penetration testing).
-   - **Report incidents** to the national CIRT within the prescribed time.
-   - Implement the **prescribed security controls** and maintain a **disaster recovery and business continuity plan**.
-   - Submit to inspection by the regulator.
-
-   Points to note
-   - Declaring an organisation a CII also **restricts what may be published about its systems**, which is why Transparency International Bangladesh and journalists' bodies criticised the 2022 list as being too broad and in tension with the Right to Information Act.
-   - Unauthorised access to a CII carries much heavier penalties than access to an ordinary system — that heavier penalty is the main legal effect of the declaration.
-
-## 2. CTC কী? কী কাজে ব্যবহার হয়? *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
-
-Answer: **The abbreviation "CTC" as printed is ambiguous** — it has several established meanings and the question gives no context sentence to settle it. The honest answer states the most probable reading and then lists the alternatives.
-
-   Most probable reading in this paper: **Counter Terrorism and Transnational Crime (CTTC)**
-   - The **CTTC unit of the Dhaka Metropolitan Police** handles terrorism, transnational organised crime and **cybercrime**.
-   - Its **Cyber Crime Investigation Division** investigates online fraud, hacking, account takeover, cyberbullying, blackmail using private images, and online radicalisation. It is the unit a citizen deals with when reporting a cybercrime in Dhaka.
-   - Why this is the likely intended answer: the question appears in a **cyber security** section of a paper set by the **Department of Immigration and Passports**, and CTTC is the agency that links those two subjects.
-
-   The other possible readings
-
-| Expansion | Field | Used for |
-|---|---|---|
-| **Counter Terrorism Centre / CTTC** | law enforcement | terrorism and cybercrime investigation — **most likely here** |
-| **Certificate of Travel / Travel Clearance Certificate** | immigration | a one-time travel document issued in place of a passport, for example to return a citizen who has lost their passport abroad |
-| **Cost To Company** | human resources | the total annual cost of employing a person — salary plus every benefit |
-| **Centralised Traffic Control** | railways | signalling control of a whole rail section from one centre |
-| **Click Through Conversion** | digital marketing | a conversion counted after an ad click |
-
-   How to answer a question like this in an exam
-   - Say plainly that the abbreviation has more than one meaning, give the one that fits the paper's subject, explain its function, and list the main alternatives in one line each. That is a complete answer; guessing one meaning silently is not.
-
-   Points to note
-   - Related Bangladeshi bodies worth naming alongside CTTC: the **Cyber Crime Investigation Division of CID**, the **BGD e-GOV CIRT** (the national computer incident response team), and the **Digital Security Agency** created under the cyber-security legislation.
-
-## 3. (c) Briefly write about the cybersecurity laws of Bangladesh. *[NPCBL Sub-Assistant Engineer (Cyber Security Analyst) 11.07.2026 (ET: N/A)]*
-
-Answer: Bangladesh's cyber law has been rewritten repeatedly, so the **sequence** is what the question is really testing.
-
-   (a) ICT Act 2006 — Information and Communication Technology Act
-   - The **first comprehensive law**. It gave legal recognition to **electronic records and digital signatures**, established the **Controller of Certifying Authorities (CCA)**, and created offences for hacking, data theft and publishing obscene material electronically.
-   - Its **section 57** was heavily criticised for restricting free expression, and it was eventually repealed.
-
-   (b) Digital Security Act 2018 (DSA)
-   - Replaced the controversial provisions of the ICT Act.
-   - Created the **Digital Security Agency**, the national **Computer Incident Response Team (CIRT)** and a **Digital Security Council**.
-   - **Section 15** provided for declaring **Critical Information Infrastructure**; 29 organisations were gazetted under it in 2022.
-   - Covered illegal access, digital forgery, identity fraud, cyber terrorism and defamation.
-   - Drew sustained criticism from journalists and rights groups for vaguely defined speech offences and non-bailable provisions.
-
-   (c) Cyber Security Act 2023
-   - Enacted **13 September 2023**, replacing the DSA. It kept the CII framework and the CIRT, made several offences **bailable** and reduced some penalties — but critics argued the core speech provisions were carried over largely unchanged.
-
-   (d) Cyber Security Ordinance 2025
-   - Gazetted on **21 May 2025**, the interim government **repealed the Cyber Security Act 2023** and replaced it with this ordinance. Around **nine of the most criticised speech-related sections were dropped**, and a very large share of pending cases lapsed as a result.
-   - Some sources call the same instrument the **Cyber Protection Ordinance 2025** or the Cyber Safety Ordinance; the gazette name is Cyber Security Ordinance, 2025.
-
-   (e) The 2026 Act
-   - In **2026 the ordinance was replaced by an Act of Parliament**, and a further **amendment bill was under review** later the same year.
-   - **Honest caution for the exam:** press and official sources use **different names** for this instrument — "Cyber Security Act, 2026" and "Cyber Protection Act, 2026" both appear, with different enactment dates reported. Write the sequence **ICT Act 2006 → DSA 2018 → CSA 2023 → Ordinance 2025 → the 2026 Act**, and say that the current instrument should be confirmed against the Bangladesh Gazette or `bdlaws.minlaw.gov.bd`, rather than stating a name and number you cannot verify.
-
-   Other relevant instruments
-
-| Law / instrument | What it covers |
-|---|---|
-| **Bangladesh Telecommunication Regulation Act 2001** | telecom and internet service regulation, licensing, lawful interception |
-| **Bangladesh Bank ICT Security Guideline** | mandatory security standards for banks and financial institutions — data centres, access control, incident reporting, disaster recovery |
-| **Pornography Control Act 2012** | production and distribution of pornographic content, including online |
-| **Right to Information Act 2009** | citizens' access to public information; it sits in tension with the CII secrecy provisions |
-| **Evidence (Amendment) Act 2022** | admissibility of digital evidence in court |
-| **Data protection law** | still in draft after several years; Bangladesh has **no** comprehensive personal-data-protection statute yet |
-
-   Points to note
-   - The pattern across all four rewrites is the same tension: **genuine cyber-security need on one side, freedom of expression on the other.** Each new law narrowed the speech offences a little further.
-   - The institutions are more stable than the statutes: the **CCA**, the **Digital Security Agency** and **BGD e-GOV CIRT** have survived every change of name.
-   - *(Position as of 2026.)*
-
-# Cryptography & Network Security Scenarios (3)
+# Cryptography & Network Security Scenarios (4)
 
 ## 1. Cryptography and Network Security Scenario: [BSCCPL AME 21-08-2026 (BUET)] Cox's Bazar wants to send confidential information to Kuakata through an insecure network. Cox's Bazar first generates a hash value using a Hash Function (H). The message, hash value, and routing data are combined and encrypted using Kuakata's Public Key (Ku). The encrypted ciphertext is transmitted through the network. During transmission, an attacker positioned between Cox's Bazar and Kuakata intercepts the encrypted data. The attacker captures the ciphertext and deliberately blocks it so that Kuakata never receives the message. However, the attacker is unable to read or decrypt the original message because Kuakata's Private Key (\text{Ku}^{-1}) is not available to the attacker. Kuakata is expected to decrypt the received ciphertext using its Private Key (\text{Ku}^{-1}) and verify the integrity of the message using the hash value whenever the message is successfully delivered. Questions: (a) Is there any digital signature? (b) Identify attack. (c) How to identify origin of the? (d) How to manage the attack. (e) Does the described communication provide a Digital Signature? Give reasons. If not, explain how Cox's Bazar can add a Digital Signature using Cox's Bazar's Private Key (\text{Kc}^{-1}) and verification using Cox's Bazar's Public Key (\text{Kc}). (f) Which security services are provided by the system among Confidentiality, Integrity, Authentication, Non-repudiation, and Availability? (g) Suggest suitable techniques or mechanisms to protect the communication against the attack identified in question (b). (h) Draw a complete communication diagram showing \text{Message} \to \text{Hash} \to \text{Routing Data} \to \text{Encryption with Ku} \to \text{Attacker} \to \text{Kuakata} \to \text{Decryption with } \text{Ku}^{-1}, and indicate the keys used in each stage.
 
@@ -7269,6 +8477,148 @@ Answer: The design combines secret sharing / message splitting with multipath ro
    | Replay protection | Nonce and timestamp per share |
 
    - This mirrors how onion routing (Tor), multipath TCP and distributed storage handle the same problem; the cost is added latency/complexity, so it suits high-value, low-volume traffic.
+
+## 4. A server suddenly starts sending abnormal traffic to external systems. Analyze the possible cause and suggest immediate actions. *[Combined Bank Assistant Engineer (IT) / AME 08.05.2026]*
+
+Answer: Sudden abnormal outbound traffic from a server most often means the server is compromised: malware or a botnet agent is using it to attack others, to talk to a command-and-control (C2) server, or to steal (exfiltrate) data. The immediate action is to confirm it, contain the server (isolate it from the network), preserve evidence, find the root cause, and then clean or rebuild the server.
+
+Possible causes
+- Botnet / DDoS agent: the server was infected and now floods other systems with traffic on an attacker's order.
+- Data exfiltration: an attacker is copying databases or files out to an external host (large uploads, odd hours, unknown IPs, sometimes hidden inside DNS or HTTPS).
+- Command-and-control beaconing: malware "calls home" to a C2 server at regular intervals.
+- Spam relay or cryptomining malware: the server sends bulk email or mining traffic.
+- Misconfiguration or a buggy application: a wrong backup job, a sync loop or an open proxy/relay can also create heavy traffic. This is the non-malicious cause to rule out first.
+
+Immediate actions (step by step)
+- Confirm: check monitoring (firewall, NetFlow, IDS alerts). Is this traffic normal for this server? Which destination IPs and ports?
+- Identify the process: on the server use `netstat -ano` (Windows) or `ss -tunp` / `lsof -i` (Linux) to map each connection to a process. Record the process name, path, owner and start time.
+- Contain: isolate the server. Move it to a quarantine VLAN or block it at the firewall. Block the suspicious destination IPs and domains. Do not just switch it off; memory evidence would be lost.
+- Preserve evidence: save logs (system, application, firewall, proxy), take a memory dump and a disk image for forensics.
+- Change credentials: reset passwords and keys used on or stored on that server, because they may be stolen.
+- Eradicate and recover: remove the malware, patch the hole it used, or better, rebuild the server from a clean image and restore data from a known-good backup. Watch the traffic closely after it returns.
+- Report: inform the security team / management, and the regulator (for a bank, as required) if customer data may have leaked.
+
+Simple view of the response
+
+```
+ Detect -> Confirm -> Contain -> Preserve evidence -> Eradicate -> Recover -> Lessons learned
+ (alert)  (process,  (isolate,   (logs, memory,      (remove,     (rebuild,  (fix root
+           dest IP)   block IPs)  disk image)          patch)       monitor)   cause)
+```
+
+Points to note
+- Blocking one IP alone is not enough. The attacker can switch to another IP; the root cause (how the malware got in) must be found and fixed.
+- Use egress filtering (allow only needed outbound ports) and an IDS/IPS so such traffic is caught early.
+- Keep logs long enough; without them, the cause of the incident may never be known.
+
+# Critical Information Infrastructure (CII) & Cyber Governance (3)
+
+## 1. What is CII? How many CII organizations? Name 10 CII organization name. *[BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
+
+Answer:
+
+   (a) What CII is
+   - **Critical Information Infrastructure (CII)** means the computer systems, networks and data whose **destruction or disruption would have a debilitating effect on national security, the economy, public health or public safety**.
+   - The idea is that some IT systems are not merely important to their owner — if they stop, the country stops. A bank's ledger, the national ID database, the power-grid control system and the passport system are in that class.
+   - In Bangladesh a CII is **declared by government gazette**, issued by the ICT Division, and once declared the organisation carries stricter legal obligations for security, audit and incident reporting.
+   - Sectors typically covered: government administration, banking and finance, energy and power, telecommunications, health, transport, water and defence.
+
+   (b) How many CII organisations in Bangladesh
+   - The **first gazette, on 21 September 2022**, declared **29 organisations** under section 15 of the Digital Security Act 2018.
+   - The list has been **extended by later gazettes**. Reports through 2023–2026 give the running total as 34, then 36; the gazette of **31 August 2026**, issued under the 2026 cyber law, added **Chattogram Port Authority**, which press reports place at **37**.
+   - **State the number with its date.** Because the list is extended by gazette whenever a new organisation is added, there is no permanent figure — the safe exam answer is *"29 in the original 2022 gazette, extended since; around 37 as of 2026"*, and the current number should be checked against the latest ICT Division notification.
+
+   (c) Ten CII organisations
+   - President's Office
+   - Prime Minister's Office
+   - Bangladesh Bank
+   - National Board of Revenue (NBR)
+   - Bangladesh Data Center Company Limited (BDCCL)
+   - Election Commission Secretariat (NID Wing)
+   - Bangladesh Telecommunication Regulatory Commission (BTRC)
+   - Bangladesh Computer Council (BCC)
+   - Bangladesh Power Development Board (BPDB)
+   - Department of Immigration and Passports
+
+   - Others on the list include the Ministry of Foreign Affairs, Bangladesh Railway, Biman Bangladesh Airlines, Chattogram Port Authority, Titas Gas and several state-owned banks.
+
+   Obligations placed on a CII organisation
+   - Appoint a **designated security officer**.
+   - Conduct **regular security audits and VAPT** (vulnerability assessment and penetration testing).
+   - **Report incidents** to the national CIRT within the prescribed time.
+   - Implement the **prescribed security controls** and maintain a **disaster recovery and business continuity plan**.
+   - Submit to inspection by the regulator.
+
+   Points to note
+   - Declaring an organisation a CII also **restricts what may be published about its systems**, which is why Transparency International Bangladesh and journalists' bodies criticised the 2022 list as being too broad and in tension with the Right to Information Act.
+   - Unauthorised access to a CII carries much heavier penalties than access to an ordinary system — that heavier penalty is the main legal effect of the declaration.
+
+## 2. CTC কী? কী কাজে ব্যবহার হয়? *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
+
+Answer: **The abbreviation "CTC" as printed is ambiguous** — it has several established meanings and the question gives no context sentence to settle it. The honest answer states the most probable reading and then lists the alternatives.
+
+   Most probable reading in this paper: **Counter Terrorism and Transnational Crime (CTTC)**
+   - The **CTTC unit of the Dhaka Metropolitan Police** handles terrorism, transnational organised crime and **cybercrime**.
+   - Its **Cyber Crime Investigation Division** investigates online fraud, hacking, account takeover, cyberbullying, blackmail using private images, and online radicalisation. It is the unit a citizen deals with when reporting a cybercrime in Dhaka.
+   - Why this is the likely intended answer: the question appears in a **cyber security** section of a paper set by the **Department of Immigration and Passports**, and CTTC is the agency that links those two subjects.
+
+   The other possible readings
+
+| Expansion | Field | Used for |
+|---|---|---|
+| **Counter Terrorism Centre / CTTC** | law enforcement | terrorism and cybercrime investigation — **most likely here** |
+| **Certificate of Travel / Travel Clearance Certificate** | immigration | a one-time travel document issued in place of a passport, for example to return a citizen who has lost their passport abroad |
+| **Cost To Company** | human resources | the total annual cost of employing a person — salary plus every benefit |
+| **Centralised Traffic Control** | railways | signalling control of a whole rail section from one centre |
+| **Click Through Conversion** | digital marketing | a conversion counted after an ad click |
+
+   How to answer a question like this in an exam
+   - Say plainly that the abbreviation has more than one meaning, give the one that fits the paper's subject, explain its function, and list the main alternatives in one line each. That is a complete answer; guessing one meaning silently is not.
+
+   Points to note
+   - Related Bangladeshi bodies worth naming alongside CTTC: the **Cyber Crime Investigation Division of CID**, the **BGD e-GOV CIRT** (the national computer incident response team), and the **Digital Security Agency** created under the cyber-security legislation.
+
+## 3. (c) Briefly write about the cybersecurity laws of Bangladesh. *[NPCBL Sub-Assistant Engineer (Cyber Security Analyst) 11.07.2026 (ET: N/A)]*
+
+Answer: Bangladesh's cyber law has been rewritten repeatedly, so the **sequence** is what the question is really testing.
+
+   (a) ICT Act 2006 — Information and Communication Technology Act
+   - The **first comprehensive law**. It gave legal recognition to **electronic records and digital signatures**, established the **Controller of Certifying Authorities (CCA)**, and created offences for hacking, data theft and publishing obscene material electronically.
+   - Its **section 57** was heavily criticised for restricting free expression, and it was eventually repealed.
+
+   (b) Digital Security Act 2018 (DSA)
+   - Replaced the controversial provisions of the ICT Act.
+   - Created the **Digital Security Agency**, the national **Computer Incident Response Team (CIRT)** and a **Digital Security Council**.
+   - **Section 15** provided for declaring **Critical Information Infrastructure**; 29 organisations were gazetted under it in 2022.
+   - Covered illegal access, digital forgery, identity fraud, cyber terrorism and defamation.
+   - Drew sustained criticism from journalists and rights groups for vaguely defined speech offences and non-bailable provisions.
+
+   (c) Cyber Security Act 2023
+   - Enacted **13 September 2023**, replacing the DSA. It kept the CII framework and the CIRT, made several offences **bailable** and reduced some penalties — but critics argued the core speech provisions were carried over largely unchanged.
+
+   (d) Cyber Security Ordinance 2025
+   - Gazetted on **21 May 2025**, the interim government **repealed the Cyber Security Act 2023** and replaced it with this ordinance. Around **nine of the most criticised speech-related sections were dropped**, and a very large share of pending cases lapsed as a result.
+   - Some sources call the same instrument the **Cyber Protection Ordinance 2025** or the Cyber Safety Ordinance; the gazette name is Cyber Security Ordinance, 2025.
+
+   (e) The 2026 Act
+   - In **2026 the ordinance was replaced by an Act of Parliament**, and a further **amendment bill was under review** later the same year.
+   - **Honest caution for the exam:** press and official sources use **different names** for this instrument — "Cyber Security Act, 2026" and "Cyber Protection Act, 2026" both appear, with different enactment dates reported. Write the sequence **ICT Act 2006 → DSA 2018 → CSA 2023 → Ordinance 2025 → the 2026 Act**, and say that the current instrument should be confirmed against the Bangladesh Gazette or `bdlaws.minlaw.gov.bd`, rather than stating a name and number you cannot verify.
+
+   Other relevant instruments
+
+| Law / instrument | What it covers |
+|---|---|
+| **Bangladesh Telecommunication Regulation Act 2001** | telecom and internet service regulation, licensing, lawful interception |
+| **Bangladesh Bank ICT Security Guideline** | mandatory security standards for banks and financial institutions — data centres, access control, incident reporting, disaster recovery |
+| **Pornography Control Act 2012** | production and distribution of pornographic content, including online |
+| **Right to Information Act 2009** | citizens' access to public information; it sits in tension with the CII secrecy provisions |
+| **Evidence (Amendment) Act 2022** | admissibility of digital evidence in court |
+| **Data protection law** | still in draft after several years; Bangladesh has **no** comprehensive personal-data-protection statute yet |
+
+   Points to note
+   - The pattern across all four rewrites is the same tension: **genuine cyber-security need on one side, freedom of expression on the other.** Each new law narrowed the speech offences a little further.
+   - The institutions are more stable than the statutes: the **CCA**, the **Digital Security Agency** and **BGD e-GOV CIRT** have survived every change of name.
+   - *(Position as of 2026.)*
 
 # Email & Messaging Security (Spam, Phishing) (3)
 

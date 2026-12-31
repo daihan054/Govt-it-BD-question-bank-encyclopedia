@@ -1,7 +1,7 @@
 <!-- TOC START -->
-**Table of Contents** — 3 subtopics · 37 questions
+**Table of Contents** — 3 subtopics · 38 questions
 
-- [Cloud Computing Fundamentals (21)](#cloud-computing-fundamentals-21)
+- [Cloud Computing Fundamentals (22)](#cloud-computing-fundamentals-22)
 - [Cloud Service Models (9)](#cloud-service-models-9)
 - [Containers & Virtualization (7)](#containers--virtualization-7)
 
@@ -9,7 +9,7 @@
 
 ---
 
-## Cloud Computing Fundamentals (21)
+## Cloud Computing Fundamentals (22)
 
 1. **Which concept refers to the ability to move applications between cloud environments with minimal modification?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Scalability  
@@ -136,6 +136,12 @@
    B. Availability  
    C. Reliability  
    D. Scalability
+
+22. **Cloud computing provides:** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) Hardware only  
+   B) Software only  
+   C) On-demand resources  
+   D) Offline services
 
 ## Cloud Service Models (9)
 

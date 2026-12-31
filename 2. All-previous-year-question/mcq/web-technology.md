@@ -1,7 +1,7 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 83 questions
+**Table of Contents** — 7 subtopics · 84 questions
 
-- [HTML, XML & Web Fundamentals (28)](#html-xml--web-fundamentals-28)
+- [HTML, XML & Web Fundamentals (29)](#html-xml--web-fundamentals-29)
 - [PHP & Server-Side (12)](#php--server-side-12)
 - [Scripting & JavaScript (11)](#scripting--javascript-11)
 - [Web Services & APIs (11)](#web-services--apis-11)
@@ -17,7 +17,7 @@
 
 ---
 
-## HTML, XML & Web Fundamentals (28)
+## HTML, XML & Web Fundamentals (29)
 
 1. **Which HTML tag is used to create a hyperlink?** *[Combined Bank Assistant Programmer 31.10.2026 NPU PreliAna 768]*  
    (a) \<link>  
@@ -184,6 +184,12 @@
    b. XML is suited to using webpage as frontend to database  
    c. XML was designed for portable phone  
    d. XML is simpler to learn than html
+
+29. **What is the full form of HTML?** *[Combined Bank Officer (IT) 27.07.2026 (ET: BIBM)]*  
+   A) Hyper Transfer Markup Language  
+   B) Hyperlink Text Management Language  
+   C) High Text Markup Language  
+   D) HyperText Markup Language
 
 ## PHP & Server-Side (12)
 

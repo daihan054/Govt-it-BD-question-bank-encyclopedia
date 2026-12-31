@@ -1,9 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 581 questions
+**Table of Contents** — 7 subtopics · 590 questions
 
-- [Bangladesh Affairs (222)](#bangladesh-affairs-222)
-- [International Affairs (168)](#international-affairs-168)
-- [Everyday Science (99)](#everyday-science-99)
+- [Bangladesh Affairs (227)](#bangladesh-affairs-227)
+- [International Affairs (171)](#international-affairs-171)
+- [Everyday Science (100)](#everyday-science-100)
 - [Geography & Environment (35)](#geography--environment-35)
 - [Power Sector & Energy (Bangladesh) (28)](#power-sector--energy-bangladesh-28)
 - [Sports (28)](#sports-28)
@@ -13,7 +13,7 @@
 
 ---
 
-## Bangladesh Affairs (222)
+## Bangladesh Affairs (227)
 
 1. **In 1997, UNESCO declared the 'Sundarbans' as the-** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 NPU PreliAna 892], [Combined Bank Senior Officer (IT) 04.10.2024 BTBX 498 (ET: ANZA)]*  
    (a) 798th World Heritage Site  
@@ -1296,7 +1296,37 @@
    C. Estonia  
    D. Japan
 
-## International Affairs (168)
+223. **Which organization first led the Language Movement?** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) East Pakistan Muslim League  
+   B) Tamaddun Majlish  
+   C) All-Party Central Language Action Committee  
+   D) Dhaka University Language Action Committee
+
+224. **বাংলাদেশ গড়ার স্তম্ভ কয়টি?** *[Combined Bank Senior Officer (IT) 25.07.2026]*  
+   A) ৩টি  
+   B) ৪টি  
+   C) ৫টি  
+   D) ৬টি
+
+225. **Where is the Ethnic Cultural Academy Birisini situated?** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) Rangamati  
+   B) Habiganj  
+   C) Netrokona  
+   D) Mymensingh
+
+226. **In which district is the Tin Bigha Corridor located?** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) Nilphamari  
+   B) Lalmonirhat  
+   C) Rangpur  
+   D) Kurigram
+
+227. **Where did artist Hamidur Rahman create his mural titled "Borak Duldul"?** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) TSC  
+   B) Bangla Academy  
+   C) Curzon Hall  
+   D) Dhaka University Library
+
+## International Affairs (171)
 
 1. **** *[BREB Assistant Programmer 21.12.2025 BTBX 316]*  
    (ক) হাওয়াই দ্বীপপুঞ্জ কোন রাষ্ট্রের অংশ?  
@@ -2272,7 +2302,25 @@
    C. Rage bait  
    D. Postliterate
 
-## Everyday Science (99)
+157. **Which of the following is a buffer state?** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) Bangladesh  
+   B) Pakistan  
+   C) Maldives  
+   D) Bhutan
+
+158. **Which country introduced the AI-powered, document-free immigration corridor?** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) United States  
+   B) United Arab Emirates  
+   C) United Kingdom  
+   D) Singapore
+
+159. **The International Literacy Day is observed on—** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) 4 October  
+   B) 4 September  
+   C) 8 September  
+   D) 8 November
+
+## Everyday Science (100)
 
 1. **কোন গ্রহকে লাল গ্রহ বলা হয়?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) মঙ্গল  
@@ -2962,6 +3010,12 @@
    B. Saturn  
    C. Jupiter  
    D. Neptune
+
+100. **Which Bengali scientist is famous for inventing Mercurous Nitrite?** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) Satyendra Nath Bose  
+   B) Jagadish Chandra Bose  
+   C) Muhammad Qudrat-I-Khuda  
+   D) Prafulla Chandra Roy
 
 ## Geography & Environment (35)
 

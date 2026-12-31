@@ -1,45 +1,46 @@
 <!-- TOC START -->
-**Table of Contents** — 15 subtopics · 107 questions
+**Table of Contents** — 16 subtopics · 127 questions
 
-- [Arithmetic & Algebra Problems (20)](#arithmetic--algebra-problems-20)
-  - [Word Problems (Linear Equations, Ages, Population, Loans) (9)](#word-problems-linear-equations-ages-population-loans-9)
-  - [Algebraic Identities (x + 1/x family) (5)](#algebraic-identities-x--1x-family-5)
+- [Arithmetic & Algebra Problems (23)](#arithmetic--algebra-problems-23)
+  - [Word Problems (Linear Equations, Ages, Population, Loans) (11)](#word-problems-linear-equations-ages-population-loans-11)
+  - [Algebraic Identities (x + 1/x family) (6)](#algebraic-identities-x--1x-family-6)
   - [Surds & Logarithms (3)](#surds--logarithms-3)
   - [Number Series & Sequences (2)](#number-series--sequences-2)
   - [Magic Square (1)](#magic-square-1)
-- [Set Theory & Discrete Math (14)](#set-theory--discrete-math-14)
-  - [Set Theory (8)](#set-theory-8)
+- [Set Theory & Discrete Math (18)](#set-theory--discrete-math-18)
+  - [Set Theory (12)](#set-theory-12)
   - [Propositional & Predicate Logic (6)](#propositional--predicate-logic-6)
-- [Percentage, Profit & Loss, Simple & Compound Interest (12)](#percentage-profit--loss-simple--compound-interest-12)
-- [Basic Arithmetic & Average (11)](#basic-arithmetic--average-11)
-  - [Number Theory (GCD, LCM, Primes, Divisibility) (6)](#number-theory-gcd-lcm-primes-divisibility-6)
+- [Percentage, Profit & Loss, Simple & Compound Interest (13)](#percentage-profit--loss-simple--compound-interest-13)
+- [Basic Arithmetic & Average (12)](#basic-arithmetic--average-12)
+  - [Number Theory (GCD, LCM, Primes, Divisibility) (7)](#number-theory-gcd-lcm-primes-divisibility-7)
   - [Averages (4)](#averages-4)
   - [Number Series (1)](#number-series-1)
-- [Geometry & Coordinate Geometry (10)](#geometry--coordinate-geometry-10)
-- [Permutations & Combinations (6)](#permutations--combinations-6)
-- [Probability & Statistics (6)](#probability--statistics-6)
-  - [Probability (5)](#probability-5)
+- [Geometry & Coordinate Geometry (11)](#geometry--coordinate-geometry-11)
+- [Permutations & Combinations (7)](#permutations--combinations-7)
+- [Probability & Statistics (7)](#probability--statistics-7)
+  - [Probability (6)](#probability-6)
   - [Statistics (Mean, Median, Mode) (1)](#statistics-mean-median-mode-1)
-- [Ratio, Proportion & Mixtures (6)](#ratio-proportion--mixtures-6)
-  - [Ratio, Proportion & Mixtures (4)](#ratio-proportion--mixtures-4)
+- [Ratio, Proportion & Mixtures (7)](#ratio-proportion--mixtures-7)
+  - [Ratio, Proportion & Mixtures (5)](#ratio-proportion--mixtures-5)
   - [Time & Work (2)](#time--work-2)
+- [Numerical Methods & Root Finding (7)](#numerical-methods--root-finding-7)
+- [Speed, Time, Distance & Boats (6)](#speed-time-distance--boats-6)
 - [Propositional Logic & Logical Equivalence (5)](#propositional-logic--logical-equivalence-5)
-- [Speed, Time, Distance & Boats (5)](#speed-time-distance--boats-5)
 - [Discrete Mathematics & Recurrence Relations (3)](#discrete-mathematics--recurrence-relations-3)
   - [Mathematical Induction (2)](#mathematical-induction-2)
   - [Recurrence Relations (1)](#recurrence-relations-1)
 - [Analytical Ability & Logical Reasoning (3)](#analytical-ability--logical-reasoning-3)
 - [Calculus & Integration (2)](#calculus--integration-2)
 - [Comprehensive Math Problems (2)](#comprehensive-math-problems-2)
-- [Numerical Methods & Root Finding (2)](#numerical-methods--root-finding-2)
+- [Matrix & Determinant (1)](#matrix--determinant-1)
 
 <!-- TOC END -->
 
 ---
 
-# Arithmetic & Algebra Problems (20)
+# Arithmetic & Algebra Problems (23)
 
-## Word Problems (Linear Equations, Ages, Population, Loans) (9)
+## Word Problems (Linear Equations, Ages, Population, Loans) (11)
 
 ### 1. The product of two consecutive positive odd numbers is 143. Find the numbers. *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
@@ -194,7 +195,7 @@ Answer: ৩ বছর পর জনসংখ্যা হবে প্রায�
 - **জনসংখ্যা কমার ক্ষেত্রে** সূত্র হবে $A = P(1 - r)^n$।
 - বাস্তবে জনসংখ্যা বৃদ্ধির হার = **জন্মহার − মৃত্যুহার ± অভিবাসন**। প্রশ্নে শুধু জন্মহার দেওয়া আছে বলে সেটিকেই নিট বৃদ্ধির হার ধরা হয়েছে।
 
-### 6. A man could buy a certain number of notebooks for Rs.300. If each notebook cost is Rs.5 more, he could have bought 10 notebooks less for the same amount. Find the price of each notebook? *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CMPCT 559 (ET: BIBM)]*
+### 6. A man could buy a certain number of notebooks for Rs.300. If each notebook cost is Rs.5 more, he could have bought 10 notebooks less for the same amount. Find the price of each notebook? *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CMPCT 559 (ET: BIBM)], [RAKUB Assistant Network System Engineer 03.11.2023 (ET: BIBM)]*
 
 Answer: Each notebook costs **Rs. 10**.
 
@@ -367,7 +368,95 @@ Answer: সংখ্যা দুইটি **৮৪০** এবং **২৮০**
 - **‘কার $\frac{2}{3}$ অংশ’ সেটি খেয়াল করুন** — এখানে বড় সংখ্যার, ছোট সংখ্যার নয়, আর যোগফলেরও নয়। অংশটি ভুল সংখ্যার ওপর ধরলেই উত্তর বদলে যায়।
 - সমষ্টি ও অন্তর জানা থাকলে সরাসরি: বড় সংখ্যা $= \dfrac{\text{সমষ্টি} + \text{অন্তর}}{2} = \dfrac{1120+560}{2} = 840$, ছোট সংখ্যা $= \dfrac{1120-560}{2} = 280$।
 
-## Algebraic Identities (x + 1/x family) (5)
+### 10. If 2 < x < 5 and 3 < y < 5, find the value of x-y in-terms of inequality? *[Combined Bank Assistant Programmer 17.01.2026]*
+
+Answer: $\mathbf{-3 < x - y < 2}$
+
+**মূল ধারণা**
+
+- দুটি অসমতা একই দিকের হলে সরাসরি **যোগ** করা যায়, কিন্তু সরাসরি **বিয়োগ** করা যায় না।
+- তাই $x - y$ কে $x + (-y)$ হিসেবে লিখি। আগে $-y$ এর সীমা বের করি, তারপর যোগ করি।
+- অসমতাকে $-1$ দিয়ে গুণ করলে চিহ্নের দিক উল্টে যায়।
+
+**ধাপে ধাপে সমাধান**
+
+```
+দেওয়া আছে :   2 < x < 5      ... (1)
+              3 < y < 5      ... (2)
+
+(2) কে -1 দিয়ে গুণ করি:
+             -3 > -y > -5
+অর্থাৎ        -5 < -y < -3   ... (3)
+
+(1) ও (3) যোগ করি:
+          2 + (-5) < x + (-y) < 5 + (-3)
+                -3 < x - y < 2
+```
+
+**যাচাই (শেষ সীমা দিয়ে)**
+
+| কী চাই | কখন হয় | মান |
+|---|---|---|
+| $x - y$ এর সবচেয়ে ছোট সীমা | $x$ সবচেয়ে ছোট, $y$ সবচেয়ে বড় | $2 - 5 = -3$ |
+| $x - y$ এর সবচেয়ে বড় সীমা | $x$ সবচেয়ে বড়, $y$ সবচেয়ে ছোট | $5 - 3 = 2$ |
+
+উদাহরণ: $x = 4,\ y = 4.5$ হলে $x - y = -0.5$, যা $-3$ ও $2$ এর মধ্যে আছে।
+
+**মনে রাখার মতো বিষয়**
+
+- $x$ ও $y$ প্রান্তের মানগুলো নিতে পারে না (চিহ্ন $<$, $\le$ নয়), তাই $x - y$ কখনো ঠিক $-3$ বা ঠিক $2$ হবে না।
+- সাধারণ ভুল: $2 - 3 < x - y < 5 - 5$ লিখে $-1 < x - y < 0$ বলা। এটি ভুল, কারণ $x = 4.9,\ y = 3.1$ হলে $x - y = 1.8$ হয়।
+
+### 11. (03)ক) বার্ষিক বনভোজন অনুষ্ঠান আয়োজনের জন্য নবোদয় সমিতির সদস্যরা ৪৫,০০০ টাকা বাজেট করলেন এবং সিদ্ধান্ত নিলেন যে, প্রত্যেক সদস্যই সমান চাঁদা দিবেন। কিন্তু ৫ জন সদস্য চাঁদা না দেয়ায় বাকি সদস্যদের মাথাপিছু ১৫ টাকা চাঁদা বৃদ্ধি পেল। নবোদয় সমিতির সদস্য সংখ্যা কত? *[Bangladesh Bank Data Entry Operator (IT) 2020 (ET: N/A)]*
+
+Answer: নবোদয় সমিতির সদস্য সংখ্যা **১২৫ জন**।
+
+**মূল ধারণা**
+
+- মোট বাজেট সব সময় একই থাকে: ৪৫,০০০ টাকা।
+- মাথাপিছু চাঁদা $= \dfrac{\text{মোট টাকা}}{\text{সদস্য সংখ্যা}}$
+- ৫ জন চাঁদা না দিলে বাকিদের মাথাপিছু চাঁদা ১৫ টাকা বাড়ে।
+
+**ধাপে ধাপে সমাধান**
+
+ধরি, সদস্য সংখ্যা $x$ জন।
+
+- সবাই দিলে মাথাপিছু চাঁদা $= \dfrac{45000}{x}$ টাকা
+- ৫ জন না দিলে মাথাপিছু চাঁদা $= \dfrac{45000}{x-5}$ টাকা
+
+শর্তমতে,
+
+$$\frac{45000}{x-5} - \frac{45000}{x} = 15$$
+
+```
+45000 [x - (x - 5)] = 15 x (x - 5)
+      45000 * 5     = 15 (x^2 - 5x)
+        225000      = 15 (x^2 - 5x)
+         15000      = x^2 - 5x
+
+x^2 - 5x - 15000        = 0
+x^2 - 125x + 120x - 15000 = 0
+x(x - 125) + 120(x - 125) = 0
+(x - 125)(x + 120)      = 0
+```
+
+সুতরাং $x = 125$ অথবা $x = -120$। সদস্য সংখ্যা ঋণাত্মক হতে পারে না, তাই $x = 125$।
+
+**যাচাই**
+
+| অবস্থা | হিসাব | মাথাপিছু চাঁদা |
+|---|---|---|
+| সবাই চাঁদা দিলে | $45000 \div 125$ | ৩৬০ টাকা |
+| ৫ জন না দিলে | $45000 \div 120$ | ৩৭৫ টাকা |
+
+বৃদ্ধি $= 375 - 360 = 15$ টাকা, শর্ত মিলেছে।
+
+**মনে রাখার মতো বিষয়**
+
+- দ্রুত করার উপায়: $x(x-5) = \dfrac{45000 \times 5}{15} = 15000$। এখন এমন দুটি সংখ্যা খুঁজি যাদের পার্থক্য ৫ ও গুণফল ১৫০০০। সংখ্যা দুটি ১২৫ ও ১২০।
+- সাধারণ ভুল: উত্তরে ১২০ লেখা। ১২০ জন চাঁদা দিয়েছেন, কিন্তু মোট সদস্য ১২৫ জন।
+
+## Algebraic Identities (x + 1/x family) (6)
 
 ### 1. If $a + b + c = 6$ and $a^2 + b^2 + c^2 = 14$, find the value of $(a - b)^2 + (b - c)^2 + (c - a)^2$. *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
@@ -533,6 +622,34 @@ Answer: $x^3 + \dfrac{1}{x^3} = \mathbf{0}$।
 - **সাধারণীকরণ:** $x + \dfrac1x = \sqrt3$ হলে $x^3 + \dfrac1{x^3} = 0$ — পরীক্ষায় এটি একটি পরিচিত ‘সুন্দর’ ফল, মুখস্থ রাখলে সময় বাঁচে।
 - একইভাবে $x + \dfrac1x = 1$ হলে $x^3 + \dfrac1{x^3} = 1 - 3 = -2$, আর $x + \dfrac1x = 2$ হলে $x^3 + \dfrac1{x^3} = 8 - 6 = 2$।
 - **সাধারণ ভুল:** $(\sqrt3)^3$-কে $9$ বা $3$ লিখে ফেলা। সঠিক মান $3\sqrt3 \approx 5.196$।
+
+### 6. If a − 1/a = 2, find a⁴ + 1/a⁴. *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: নির্ণেয় মান ৩৪।
+
+দেওয়া আছে, $a - \frac{1}{a} = 2$
+
+যে সূত্র লাগবে
+- $x^2 + y^2 = (x - y)^2 + 2xy$
+- $x^2 + y^2 = (x + y)^2 - 2xy$
+- $x = a$ এবং $y = \frac{1}{a}$ ধরলে $xy = a \cdot \frac{1}{a} = 1$ হয়। তাই মাঝের পদটি সবসময় শুধু ২।
+
+ধাপ ১: $a^2 + \frac{1}{a^2}$ বের করি
+$$a^2 + \frac{1}{a^2} = \left(a - \frac{1}{a}\right)^2 + 2 = 2^2 + 2 = 6$$
+
+ধাপ ২: আবার বর্গ করি
+$$a^4 + \frac{1}{a^4} = \left(a^2 + \frac{1}{a^2}\right)^2 - 2 = 6^2 - 2 = 34$$
+
+উত্তর: $a^4 + \frac{1}{a^4} = 34$
+
+যাচাই
+- $a - \frac{1}{a} = 2$ থেকে $a^2 - 2a - 1 = 0$, অর্থাৎ $a = 1 + \sqrt{2}$ (প্রায় ২.৪১৪২)।
+- $a^4$ প্রায় ৩৩.৯৭০৬ এবং $\frac{1}{a^4}$ প্রায় ০.০২৯৪। যোগফল ৩৪, মিলে গেছে।
+
+মনে রাখার মতো
+- $a - \frac{1}{a} = k$ দেওয়া থাকলে প্রথম ধাপে ২ যোগ হয়: $a^2 + \frac{1}{a^2} = k^2 + 2$।
+- $a + \frac{1}{a} = k$ দেওয়া থাকলে প্রথম ধাপে ২ বিয়োগ হয়: $a^2 + \frac{1}{a^2} = k^2 - 2$।
+- দ্বিতীয় ধাপে (চতুর্থ ঘাতে) দুই ক্ষেত্রেই ২ বিয়োগ হয়। এই চিহ্নেই সবচেয়ে বেশি ভুল হয়।
 
 ## Surds & Logarithms (3)
 
@@ -773,9 +890,9 @@ Answer: তিন ক্রমের (3 × 3) ম্যাজিক সংখ্
 - অন্য ক্রমের ম্যাজিক সংখ্যা: $n = 4 \to 34$, $n = 5 \to 65$, $n = 6 \to 111$, $n = 7 \to 175$।
 - **সাধারণ ভুল:** সূত্রে $n^2$-এর বদলে $n$ বসিয়ে ফেলা, অথবা ২ দিয়ে ভাগ করতে ভুলে যাওয়া।
 
-# Set Theory & Discrete Math (14)
+# Set Theory & Discrete Math (18)
 
-## Set Theory (8)
+## Set Theory (12)
 
 ### 1. A class consists of 120 students, of whom 70 take Physics, 55 take Mathematics, and 15 take neither subject. Find the number of students taking both subjects and the probability that a randomly selected student takes exactly one subject. *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
@@ -919,7 +1036,7 @@ Answer: **৫০টি** সংখ্যা ৩ বা ৪ কোনোটি �
 - $\lfloor \; \rfloor$ চিহ্নটি **নিচের দিকে পূর্ণসংখ্যা** বোঝায়: $\frac{100}{3} = 33.33 \to 33$।
 - **সাধারণ ভুল:** $n(A \cap B)$ বিয়োগ করতে ভুলে গিয়ে $33 + 25 = 58$ ধরা।
 
-### 5. Math: Set related (72%, 40% and both 30%) *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 299 (ET: BIBM)]*
+### 5. Math: Set related (72%, 40% and both 30%) *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 299 (ET: BIBM)], [Dutch Bangla Bank MTO Card Operation 16.02.2024 (ET: BUET)]*
 
 Answer: **18%** belong to neither group.
 
@@ -1074,6 +1191,211 @@ total families                         : 10
 - **The trick in the wording:** "six families have dogs" means **all** dog-owning families, including those that also own cats. It does **not** mean "dogs only."
 - Why an overlap must exist here: $6 + 4 = 10$ pet-owning slots must fit into only 8 pet-owning families, so at least 2 families are counted twice.
 - **The general template for this question type:** $\text{Total} = \text{only A} + \text{only B} + \text{both} + \text{neither}$.
+
+### 9. (৩)(ক) নিচ্ছেদ সেট কী? যেকোন সেট A, B, C এর জন্য দেখান যে, A×(BUC) = (A×B) U(AxC). ৭ *[16th NTRCA Lecturer (ICT) (CSE): 2019 (ET: N/A)]*
+
+Answer: যে দুটি সেটের মধ্যে কোনো সাধারণ উপাদান নেই, অর্থাৎ $A \cap B = \varnothing$, তাদেরকে নিশ্ছেদ সেট (Disjoint sets) বলে। আর কার্তেসীয় গুণজের সংজ্ঞা দিয়ে দুই দিকের উপসেট-সম্পর্ক দেখালেই $A \times (B \cup C) = (A \times B) \cup (A \times C)$ প্রমাণ হয়।
+
+(প্রশ্নে "নিচ্ছেদ" শব্দটি ছাপার ভুল, সঠিক শব্দ "নিশ্ছেদ"। একইভাবে প্রশ্নের "U" মানে সংযোগ চিহ্ন $\cup$, আর "x" মানে কার্তেসীয় গুণজ চিহ্ন $\times$।)
+
+নিশ্ছেদ সেট (Disjoint sets)
+- সংজ্ঞা: দুটি সেট $A$ ও $B$-এর ছেদ যদি ফাঁকা সেট হয়, অর্থাৎ $A \cap B = \varnothing$, তবে $A$ ও $B$ পরস্পর নিশ্ছেদ সেট।
+- সহজ কথায়: একটি উপাদানও যদি দুটি সেটে একসঙ্গে না থাকে, তবে সেট দুটি নিশ্ছেদ।
+- উদাহরণ: $A = \{2, 4, 6\}$ ও $B = \{1, 3, 5\}$ হলে $A \cap B = \varnothing$, তাই $A$ ও $B$ নিশ্ছেদ।
+- বিপরীত উদাহরণ: $\{1, 2, 3\}$ ও $\{3, 4, 5\}$ নিশ্ছেদ নয়, কারণ $3$ দুটি সেটেই আছে।
+
+প্রমাণের জন্য দরকারি সংজ্ঞা: কার্তেসীয় গুণজ (Cartesian product)
+
+$$A \times B = \{(x, y) : x \in A \text{ এবং } y \in B\}$$
+
+অর্থাৎ প্রথম উপাদান $A$ থেকে আর দ্বিতীয় উপাদান $B$ থেকে নিয়ে যত ক্রমজোড় (ordered pair) বানানো যায়, সেগুলোর সেট।
+
+প্রমাণের কৌশল: দুটি সেট সমান দেখাতে হলে দেখাতে হয় বাম পক্ষ $\subseteq$ ডান পক্ষ, এবং ডান পক্ষ $\subseteq$ বাম পক্ষ।
+
+ধাপ ১: $A \times (B \cup C) \subseteq (A \times B) \cup (A \times C)$
+
+- ধরি, $(x, y) \in A \times (B \cup C)$ যেকোনো একটি ক্রমজোড়।
+- $\Rightarrow x \in A$ এবং $y \in B \cup C$ (কার্তেসীয় গুণজের সংজ্ঞা)
+- $\Rightarrow x \in A$ এবং ($y \in B$ অথবা $y \in C$) (সংযোগের সংজ্ঞা)
+- $\Rightarrow$ ($x \in A$ এবং $y \in B$) অথবা ($x \in A$ এবং $y \in C$) ("এবং"-কে "অথবা"-র ওপর বণ্টন)
+- $\Rightarrow (x, y) \in A \times B$ অথবা $(x, y) \in A \times C$
+- $\Rightarrow (x, y) \in (A \times B) \cup (A \times C)$
+- সুতরাং বাম পক্ষের প্রতিটি উপাদান ডান পক্ষে আছে।
+
+ধাপ ২: $(A \times B) \cup (A \times C) \subseteq A \times (B \cup C)$
+
+- ধরি, $(x, y) \in (A \times B) \cup (A \times C)$।
+- $\Rightarrow (x, y) \in A \times B$ অথবা $(x, y) \in A \times C$
+- $\Rightarrow$ ($x \in A$ এবং $y \in B$) অথবা ($x \in A$ এবং $y \in C$)
+- $\Rightarrow x \in A$ এবং ($y \in B$ অথবা $y \in C$)
+- $\Rightarrow x \in A$ এবং $y \in B \cup C$
+- $\Rightarrow (x, y) \in A \times (B \cup C)$
+- সুতরাং ডান পক্ষের প্রতিটি উপাদান বাম পক্ষে আছে।
+
+সিদ্ধান্ত: ধাপ ১ ও ধাপ ২ থেকে পাই
+
+$$A \times (B \cup C) = (A \times B) \cup (A \times C) \quad \text{(প্রমাণিত)}$$
+
+উদাহরণ দিয়ে যাচাই: ধরি $A = \{1, 2\}$, $B = \{a\}$, $C = \{b\}$।
+
+```
+B u C           = {a, b}
+A x (B u C)     = {(1,a), (1,b), (2,a), (2,b)}
+
+A x B           = {(1,a), (2,a)}
+A x C           = {(1,b), (2,b)}
+(AxB) u (AxC)   = {(1,a), (2,a), (1,b), (2,b)}
+
+দুই পক্ষে একই 4টি ক্রমজোড়, তাই দুই পক্ষ সমান।
+```
+
+মনে রাখার মতো বিষয়
+- প্রমাণের মূল ধাপ হলো যুক্তিবিদ্যার বণ্টন সূত্র: $p \land (q \lor r) \equiv (p \land q) \lor (p \land r)$।
+- একই পদ্ধতিতে $A \times (B \cap C) = (A \times B) \cap (A \times C)$-ও প্রমাণ করা যায়।
+- সাধারণভাবে $A \times B \neq B \times A$, কারণ ক্রমজোড়ে ক্রম গুরুত্বপূর্ণ: $(1, a) \neq (a, 1)$।
+- $n(A \times B) = n(A) \times n(B)$। ওপরের উদাহরণে $n(A \times (B \cup C)) = 2 \times 2 = 4$।
+- নিশ্ছেদ সেটের সঙ্গে যোগসূত্র: $B$ ও $C$ নিশ্ছেদ হলে $A \times B$ ও $A \times C$-ও নিশ্ছেদ। তখন $n(A \times (B \cup C)) = n(A \times B) + n(A \times C)$। উদাহরণে $4 = 2 + 2$।
+- সাধারণ ভুল: শুধু একটি উদাহরণ দিয়ে "প্রমাণ" করা। উদাহরণ শুধু যাচাই, প্রমাণের জন্য যেকোনো $(x, y)$ নিয়ে দুই দিক দেখাতে হয়।
+
+### 10. 3(a) Consider you are given two sets -A = {2, 3, 5, 9}, B ={5, 7, 9, 11} *[46th BCS Computer Science (971) (ET: BPSC)]*
+
+What will be the output for the following set operations?
+**(i) A∪B**
+**(ii) A∩ B**
+**(iii) A - B**
+
+Answer: দেওয়া আছে $A = \{2, 3, 5, 9\}$ এবং $B = \{5, 7, 9, 11\}$।
+
+| অপারেশন | ফলাফল |
+|---|---|
+| (i) $A \cup B$ | $\{2, 3, 5, 7, 9, 11\}$ |
+| (ii) $A \cap B$ | $\{5, 9\}$ |
+| (iii) $A - B$ | $\{2, 3\}$ |
+
+**(i) $A \cup B$ (সংযোগ বা union)**
+
+- অর্থ: যে উপাদান $A$-তে আছে, অথবা $B$-তে আছে, অথবা দুটিতেই আছে, সবগুলো।
+- $A$-এর সব উপাদান: 2, 3, 5, 9। $B$ থেকে নতুন আসে: 7, 11। 5 ও 9 দুই সেটেই আছে, কিন্তু একবারই লিখতে হয়।
+- তাই $A \cup B = \{2, 3, 5, 7, 9, 11\}$।
+
+**(ii) $A \cap B$ (ছেদ বা intersection)**
+
+- অর্থ: যে উপাদান দুই সেটেই আছে।
+- 5 ও 9 দুই সেটেই আছে। তাই $A \cap B = \{5, 9\}$।
+
+**(iii) $A - B$ (অন্তর বা difference)**
+
+- অর্থ: যে উপাদান $A$-তে আছে কিন্তু $B$-তে নেই।
+- $A$ থেকে 5 ও 9 বাদ দিলে থাকে 2, 3। তাই $A - B = \{2, 3\}$।
+
+**ভেন চিত্রে তিনটি অংশ**
+
+```
+        A                          B
+  +-------------+-------------+-------------+
+  |    2, 3     |    5, 9     |    7, 11    |
+  |   (A - B)   |   (A n B)   |   (B - A)   |
+  +-------------+-------------+-------------+
+  |<----------------- A u B --------------->|
+```
+
+**যাচাই:** $n(A \cup B) = n(A) + n(B) - n(A \cap B) = 4 + 4 - 2 = 6$, আর $A \cup B$-তে ঠিক ৬টি উপাদান আছে।
+
+**মনে রাখার মতো বিষয়**
+
+- $A \cup B = B \cup A$ এবং $A \cap B = B \cap A$, কিন্তু $A - B \ne B - A$। এখানে $B - A = \{7, 11\}$।
+- সেটে একই উপাদান দুবার লেখা হয় না, আর উপাদানের ক্রমের কোনো গুরুত্ব নেই।
+
+### 11. 2 (a) Suppose among 32 people who save paper or bottles (or both) for recycling, there are 30 who save paper and 14 who save bottles. Find the number ‘m’ of people who (i) save both (ii) save only paper (iii) save only bottles. 5 marks *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+Answer: (i) দুটোই জমায় **12 জন**, (ii) শুধু paper জমায় **18 জন**, (iii) শুধু bottle জমায় **2 জন**।
+
+ধরে নেওয়া যাক
+- $P$ = যারা paper জমায় তাদের সেট, $n(P) = 30$
+- $B$ = যারা bottle জমায় তাদের সেট, $n(B) = 14$
+- সবাই paper বা bottle বা দুটোই জমায়, তাই $n(P \cup B) = 32$
+
+সূত্র (Inclusion-Exclusion principle)
+$$n(P \cup B) = n(P) + n(B) - n(P \cap B)$$
+
+যারা দুটোই জমায়, তারা $n(P)$ ও $n(B)$ দুই জায়গাতেই একবার করে গোনা হয়। তাই একবার বিয়োগ করতে হয়।
+
+(i) দুটোই জমায়
+```
+m = n(P ∩ B) = n(P) + n(B) - n(P ∪ B)
+             = 30 + 14 - 32
+             = 12
+```
+
+(ii) শুধু paper জমায়
+```
+n(P) - n(P ∩ B) = 30 - 12 = 18
+```
+
+(iii) শুধু bottle জমায়
+```
+n(B) - n(P ∩ B) = 14 - 12 = 2
+```
+
+Venn diagram
+```
+        P (30)              B (14)
+   +----------------+-----------------+
+   |                |        |        |
+   |  only paper    |  both  |  only  |
+   |      18        |   12   | bottle |
+   |                |        |   2    |
+   +----------------+--------+--------+
+              total = 32
+```
+
+যাচাই: $18 + 12 + 2 = 32$, অর্থাৎ মোট লোকসংখ্যার সমান।
+
+Final answer: (i) $m = 12$, (ii) $18$, (iii) $2$
+
+মনে রাখার বিষয়
+- "30 who save paper" মানে শুধু paper নয়; যারা দুটোই জমায় তারাও এর মধ্যে আছে।
+- $30 + 14 = 44$, যা মোট 32-এর চেয়ে 12 বেশি। এই অতিরিক্ত 12-ই দুইবার গোনা লোকের সংখ্যা।
+
+### 12. 5.(b) ১ হতে বড় ১০০০ এর মধ্যে কতগুলো সংখ্যা আছে যারা ১৬ দ্বারা বিভাজ্য নয় কিন্তু ৩০ দ্বারা বিভাজ্য? *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 (ET: BUET)]*
+
+Answer: এমন সংখ্যা ২৯টি।
+
+ভাবনাটা
+- আগে ৩০ দ্বারা বিভাজ্য সব সংখ্যা গুনি।
+- তারপর তাদের মধ্যে যেগুলো ১৬ দ্বারাও বিভাজ্য, সেগুলো বাদ দিই।
+
+ধাপ ১: ৩০ দ্বারা বিভাজ্য সংখ্যা
+```
+১০০০ ÷ ৩০ = ৩৩.৩৩...   ->  ৩৩টি
+(৩০, ৬০, ৯০, ..., ৯৯০)
+```
+
+ধাপ ২: ৩০ ও ১৬ উভয় দ্বারা বিভাজ্য সংখ্যা
+- যে সংখ্যা দুটি দিয়েই বিভাজ্য, সেটি তাদের ল.সা.গু. দিয়েও বিভাজ্য।
+```
+৩০ = ২ × ৩ × ৫
+১৬ = ২ × ২ × ২ × ২
+ল.সা.গু. = ১৬ × ৩ × ৫ = ২৪০
+
+১০০০ ÷ ২৪০ = ৪.১৬...   ->  ৪টি
+(২৪০, ৪৮০, ৭২০, ৯৬০)
+```
+
+ধাপ ৩: বিয়োগ
+```
+৩৩ - ৪ = ২৯
+```
+
+উত্তর: ২৯টি
+
+সেটের ভাষায়
+- A = ৩০ দ্বারা বিভাজ্য সংখ্যার সেট, B = ১৬ দ্বারা বিভাজ্য সংখ্যার সেট।
+- চাওয়া হয়েছে $n(A \setminus B) = n(A) - n(A \cap B) = 33 - 4 = 29$
+
+মনে রাখার মতো
+- দুটি শর্ত একসঙ্গে থাকলে গুণফল নয়, ল.সা.গু. নিতে হয়। ৩০ × ১৬ = ৪৮০ ধরলে মাত্র ২টি সংখ্যা বাদ যেত এবং ভুল উত্তর ৩১ আসত।
+- "১ হতে বড়" কথাটি এখানে কোনো প্রভাব ফেলে না, কারণ ১ সংখ্যাটি ৩০ দ্বারা বিভাজ্য নয়।
 
 ## Propositional & Predicate Logic (6)
 
@@ -1334,9 +1656,9 @@ Answer: Both are branches of mathematical logic, but one works with **whole stat
 
    *ছবিটি মনে রাখলেই যথেষ্ট — মাঝের অংশ **A ∩ B**, বাঁ দিকের শুধু-A অংশ **A − B**, ডান দিকের শুধু-B অংশ **B − A**। তাই `A = (A − B) ∪ (A ∩ B)` এবং `B = (B − A) ∪ (A ∩ B)`। (Diagram: GeeksforGeeks, "Set Operations".)*
 
-# Percentage, Profit & Loss, Simple & Compound Interest (12)
+# Percentage, Profit & Loss, Simple & Compound Interest (13)
 
-## 1. Math: Interest realated *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 299 (ET: BIBM)]*
+## 1. Math: Interest realated *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 299 (ET: BIBM)], [Dutch Bangla Bank MTO Card Operation 16.02.2024 (ET: BUET)]*
 
 Answer: The question only says *"interest related"*, so here are the two interest formulas every exam uses, worked on one common example — **Principal P = Tk. 10,000, rate r = 10% per year, time t = 3 years**.
 
@@ -1771,9 +2093,75 @@ Answer: মোট সম্পত্তির পরিমাণ **২,৪০,�
 - **ধাপটি কখনো এড়াবেন না:** আগে *‘টাকাটা কোন শতাংশের’* সেটি নির্ণয় করুন, তারপরেই ভাগ করুন।
 - **সাধারণ ভুল:** $72000 \times \frac{30}{100}$ করে ফেলা। শতাংশ থেকে মোটে যেতে হলে **ভাগ** করতে হয়, গুণ নয়।
 
-# Basic Arithmetic & Average (11)
+## 13. খ) কোনো আসল ৩ বছরে মুনাফা-আসলে ৫,৫০০ টাকা হয়। মুনাফা আসলের অংশ হলে, আসল ও মুনাফার হার নির্ণয় কর।1 *[Bangladesh Bank Data Entry Operator (IT) 2020 (ET: N/A)]*
 
-## Number Theory (GCD, LCM, Primes, Divisibility) (6)
+Photo of the printed paper (may hold more questions):
+
+![Photo of the printed Bangladesh Bank Data Entry/Control Operator (IT) 2020 question paper; question 3(kha) shows that the interest is 3/8 of the principal](images/math-bb-data-entry-operator-2020-question-paper.jpg)
+
+Answer: আসল ৪০০০ টাকা এবং মুনাফার হার বার্ষিক ১২.৫% (অর্থাৎ ১২½%)।
+
+(টাইপ করা প্রশ্নে ভগ্নাংশটি বাদ পড়েছে। ছাপা প্রশ্নপত্রের ছবিতে লেখা আছে: "মুনাফা, আসলের ৩/৮ অংশ হলে"। তাই মুনাফা = আসলের ৩/৮ ধরে সমাধান করা হলো।)
+
+দেওয়া আছে
+
+- মুনাফা-আসল = ৫৫০০ টাকা
+- সময়, n = ৩ বছর
+- মুনাফা = আসলের ৩/৮ অংশ
+
+সূত্র
+
+```
+মুনাফা-আসল = আসল + মুনাফা
+মুনাফা, I = P × n × r / ১০০     (P = আসল, r = বার্ষিক মুনাফার হার)
+```
+
+ধাপ ১: আসল নির্ণয়
+
+```
+ধরি, আসল = P টাকা
+তাহলে মুনাফা = (৩/৮)P টাকা
+
+P + (৩/৮)P = ৫৫০০
+(১১/৮)P    = ৫৫০০
+P          = ৫৫০০ × ৮ / ১১
+P          = ৪০০০ টাকা
+```
+
+ধাপ ২: মুনাফা নির্ণয়
+
+```
+মুনাফা = ৫৫০০ − ৪০০০ = ১৫০০ টাকা
+(মিলিয়ে দেখি: ৪০০০ × ৩/৮ = ১৫০০)
+```
+
+ধাপ ৩: মুনাফার হার নির্ণয়
+
+```
+r = (১০০ × I) / (P × n)
+  = (১০০ × ১৫০০) / (৪০০০ × ৩)
+  = ১৫০০০০ / ১২০০০
+  = ১২.৫
+```
+
+যাচাই
+
+```
+৪০০০ টাকার ১২.৫% হারে ৩ বছরের মুনাফা = ৪০০০ × ৩ × ১২.৫ / ১০০ = ১৫০০ টাকা
+মুনাফা-আসল = ৪০০০ + ১৫০০ = ৫৫০০ টাকা  (প্রশ্নের সাথে মিলে গেছে)
+```
+
+Final answer: আসল ৪০০০ টাকা, মুনাফার হার ১২.৫%
+
+Points to note
+
+- ৫৫০০ টাকার ৩/৮ নেওয়া যাবে না। ৫৫০০ হলো মুনাফা-আসল, কিন্তু ভগ্নাংশটি শুধু আসলের।
+- দ্রুত উপায়: আসল : মুনাফা = ৮ : ৩, মোট ১১ ভাগ। এক ভাগ = ৫৫০০ ÷ ১১ = ৫০০। তাই আসল = ৮ × ৫০০ = ৪০০০ এবং মুনাফা = ৩ × ৫০০ = ১৫০০।
+- এখানে সরল মুনাফা ধরা হয়েছে, কারণ প্রশ্নে চক্রবৃদ্ধির কথা বলা নেই।
+
+# Basic Arithmetic & Average (12)
+
+## Number Theory (GCD, LCM, Primes, Divisibility) (7)
 
 ### 1. What is the largest two-digit natural number (a part of the number system, which includes all positive integers from 1 to infinity)? *[BCC Assistant Programmer 11.11.2023 CMPCT 547 (ET: N/A)]*
 
@@ -1965,6 +2353,64 @@ Answer: ১ থেকে ৩০ পর্যন্ত মৌলিক সংখ�
 - গুরুত্বপূর্ণ গণনাগুলো মুখস্থ রাখুন: ১–১০ এ **৪টি**, ১–২০ এ **৮টি**, ১–৩০ এ **১০টি**, ১–৫০ এ **১৫টি**, ১–১০০ এ **২৫টি** মৌলিক সংখ্যা।
 - **সহ-মৌলিক (co-prime)** মানে আলাদা বিষয় — দুটি সংখ্যার গ.সা.গু. ১ হলে তারা সহ-মৌলিক, যেমন ৮ ও ৯ (যদিও কোনোটিই মৌলিক নয়)।
 
+### 7. 5. (a) What are the solutions of the linear congruence 3x = 4(mod 7)? (4 marks) *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
+
+Answer: সমাধান হলো x ≡ 6 (mod 7)। অর্থাৎ যেসব পূর্ণসংখ্যাকে 7 দিয়ে ভাগ করলে ভাগশেষ 6 থাকে, সবগুলোই সমাধান: x = 7k + 6 (k যেকোনো পূর্ণসংখ্যা), যেমন ..., −8, −1, 6, 13, 20, ...
+
+(প্রশ্নে `=` ছাপা হয়েছে। আসলে এখানে congruence চিহ্ন `≡` হবে: 3x ≡ 4 (mod 7)।)
+
+Linear congruence কী
+
+- ax ≡ b (mod m) আকারের সমীকরণকে `linear congruence` বলে।
+- এর মানে: (ax − b) সংখ্যাটি m দিয়ে নিঃশেষে বিভাজ্য। সহজ কথায়, ax আর b-কে m দিয়ে ভাগ করলে একই ভাগশেষ থাকে।
+- যদি gcd(a, m) = 1 হয়, তবে mod m-এ ঠিক একটি সমাধান থাকে। সেটি পেতে a-এর `modular inverse` দিয়ে দুই পাশ গুণ করতে হয়।
+
+ধাপে ধাপে সমাধান
+
+```
+Step 1: gcd(3, 7) = 1
+        -> তাই mod 7-এ ঠিক একটি সমাধান আছে।
+
+Step 2: 3-এর inverse (mod 7) বের করি, অর্থাৎ এমন y যাতে 3y ≡ 1 (mod 7)
+        3 × 5 = 15 = 2 × 7 + 1  ->  15 ≡ 1 (mod 7)
+        -> inverse = 5
+        (Euclid দিয়েও পাওয়া যায়: 7 = 2 × 3 + 1, তাই 1 = 7 − 2 × 3,
+         ফলে −2 একটি inverse, আর −2 ≡ 5 (mod 7))
+
+Step 3: দুই পাশকে 5 দিয়ে গুণ করি
+        5 × 3x ≡ 5 × 4 (mod 7)
+        15x ≡ 20 (mod 7)
+        যেহেতু 15 ≡ 1 এবং 20 = 2 × 7 + 6 ≡ 6,
+        x ≡ 6 (mod 7)
+
+Step 4: যাচাই
+        3 × 6 = 18 = 2 × 7 + 4  ->  18 ≡ 4 (mod 7)  ✓
+```
+
+টেবিল দিয়ে যাচাই (x = 0 থেকে 6 পর্যন্ত সব ভাগশেষ পরীক্ষা)
+
+| x | 0 | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|---|---|
+| 3x | 0 | 3 | 6 | 9 | 12 | 15 | 18 |
+| 3x mod 7 | 0 | 3 | 6 | 2 | 5 | 1 | 4 |
+
+শুধু x = 6 হলে 3x mod 7 = 4 হয়। তাই mod 7-এ সমাধান একটিই: 6।
+
+সব সমাধান
+
+- x = 7k + 6, যেখানে k = ..., −2, −1, 0, 1, 2, ...
+- ধনাত্মক দিকে: 6, 13, 20, 27, ...
+- ঋণাত্মক দিকে: −1, −8, −15, ...
+
+Final answer: x ≡ 6 (mod 7), অর্থাৎ x = 7k + 6।
+
+Points to note
+
+- প্রশ্নে "solutions" (বহুবচন) চাওয়া হয়েছে। তাই শুধু 6 না লিখে পুরো সেট x = 7k + 6 লিখুন।
+- সাধারণ ভুল: x = 4/3 লেখা। modular arithmetic-এ সরাসরি ভাগ চলে না। 3-এর inverse (এখানে 5) দিয়ে গুণ করতে হয়।
+- যদি gcd(a, m) = d > 1 হয়: d যদি b-কে ভাগ করে, তবে mod m-এ d-টি সমাধান থাকে; না করলে কোনো সমাধান নেই।
+- উত্তর সবসময় মূল congruence-এ বসিয়ে যাচাই করুন।
+
 ## Averages (4)
 
 ### 1. What is the Average of 1 to 49 numbers? *[BARI Assistant Maintenance Engineer 10.05.2024 CMPCT 1462 (ET: N/A)]*
@@ -2134,7 +2580,7 @@ Answer: যোগফল **৪১৭০**।
 - ১ থেকে $n$ পর্যন্ত যোগফল $= \dfrac{n(n+1)}{2}$ — এটি মুখস্থ থাকলে বিয়োগ পদ্ধতিটি সবচেয়ে দ্রুত।
 - **সাধারণ ভুল:** পদসংখ্যা ৫৯ ধরা (শেষের +১ ভুলে যাওয়া) — তাতে উত্তর আসে ভুল।
 
-# Geometry & Coordinate Geometry (10)
+# Geometry & Coordinate Geometry (11)
 
 ## 1. একটি বৃত্তের সমীকরণ দেয়া ছিল এবং একটি বিন্দুতে স্পর্শক এর সমীকরণ চাওয়া হয়েছিল *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 402 (ET: BUET)]*
 
@@ -2232,7 +2678,7 @@ AD নির্ণয় : ক্ষেত্রফল(ADE) = (1/2) x AE x AD
 - **কৌশল:** ভেতরের চতুর্ভুজ সরাসরি হিসাব না করে **বাইরের টুকরোগুলো বিয়োগ** করাই সব সময় সহজ।
 - আয়তের **একই ভূমির ওপর দাঁড়ানো** ত্রিভুজের উচ্চতা সব সময় আয়তের প্রস্থের সমান — এই পর্যবেক্ষণই হিসাব সহজ করে দেয়।
 
-## 3. Math : Geometry *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 299 (ET: BIBM)]*
+## 3. Math : Geometry *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 299 (ET: BIBM)], [Dutch Bangla Bank MTO Card Operation 16.02.2024 (ET: BUET)]*
 
 Answer: *প্রশ্নে কেবল “Math: Geometry” লেখা আছে, নির্দিষ্ট সমস্যাটি সংগ্রহ করা যায়নি। তাই ব্যাংক ও সরকারি পরীক্ষায় জ্যামিতি থেকে যে সূত্রগুলো বারবার আসে, সেগুলো কাজে লাগার উদাহরণসহ নিচে গুছিয়ে দেওয়া হলো।*
 
@@ -2284,7 +2730,7 @@ Answer: *প্রশ্নে কেবল “Math: Geometry” লেখা �
 - **শতকরা পরিবর্তন:** বাহু $r\%$ বাড়লে ক্ষেত্রফল বাড়ে $\left(2r + \frac{r^2}{100}\right)\%$ এবং আয়তন বাড়ে প্রায় তিন গুণ হারে।
 - **জটিল আকৃতি:** আকৃতিটিকে **চেনা অংশে ভেঙে** (ত্রিভুজ + আয়ত + অর্ধবৃত্ত) আলাদা ক্ষেত্রফল যোগ বা বিয়োগ করুন।
 
-## 4. Two sides of a plot 32m and 24m and the angle between them a perfect right angle. The other two sides measure 25m each and the other three angles are not right angles. What is the area of the plot? *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CMPCT 559 (ET: BIBM)]*
+## 4. Two sides of a plot 32m and 24m and the angle between them a perfect right angle. The other two sides measure 25m each and the other three angles are not right angles. What is the area of the plot? *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CMPCT 559 (ET: BIBM)], [RAKUB Assistant Network System Engineer 03.11.2023 (ET: BIBM)]*
 
 Answer: The area of the plot is **684 m²**.
 
@@ -2590,7 +3036,42 @@ Answer: অতিভুজের মান **৫**।
 - **সাধারণ ভুল:** $3 + 4 = 7$ লিখে ফেলা। বাহু যোগ হয় না, **বাহুর বর্গ** যোগ হয়।
 - এই উপপাদ্যটি কেবল **সমকোণী** ত্রিভুজেই খাটে; অন্য ত্রিভুজে লাগে **কোসাইন সূত্র**: $c^2 = a^2 + b^2 - 2ab\cos C$।
 
-# Permutations & Combinations (6)
+## 11. A rectangle and a square have the same area. The square has a perimeter of 32 meter and the width of the rectangle is 4 meter. Find the length of the rectangle (in meter). *[Combined Bank Assistant Programmer 17.01.2026]*
+
+Answer: আয়তক্ষেত্রটির দৈর্ঘ্য **১৬ মিটার**।
+
+**মূল ধারণা**
+
+- বর্গের পরিসীমা $= 4 \times$ বাহু, বর্গের ক্ষেত্রফল $=$ বাহু$^2$
+- আয়তক্ষেত্রের ক্ষেত্রফল $=$ দৈর্ঘ্য $\times$ প্রস্থ
+- প্রশ্নে বলা আছে, আয়তক্ষেত্র ও বর্গের **ক্ষেত্রফল সমান**।
+
+**ধাপে ধাপে সমাধান**
+
+```
+ধাপ ১:  বর্গের বাহু      = 32 / 4    = 8 মিটার
+ধাপ ২:  বর্গের ক্ষেত্রফল  = 8 x 8     = 64 বর্গমিটার
+ধাপ ৩:  আয়তের ক্ষেত্রফল = 64 বর্গমিটার   (দুটি সমান)
+ধাপ ৪:  আয়তের দৈর্ঘ্য    = 64 / 4    = 16 মিটার
+```
+
+সুতরাং আয়তক্ষেত্রের দৈর্ঘ্য $= 16$ মিটার।
+
+**যাচাই**
+
+| ক্ষেত্র | হিসাব | ক্ষেত্রফল |
+|---|---|---|
+| আয়তক্ষেত্র | $16 \times 4$ | ৬৪ বর্গমিটার |
+| বর্গক্ষেত্র | $8 \times 8$ | ৬৪ বর্গমিটার |
+
+দুটি ক্ষেত্রফল সমান, তাই উত্তর সঠিক।
+
+**মনে রাখার মতো বিষয়**
+
+- ক্ষেত্রফল সমান হলেও পরিসীমা সমান হয় না। এখানে বর্গের পরিসীমা ৩২ মিটার, কিন্তু আয়তক্ষেত্রের পরিসীমা $2(16+4) = 40$ মিটার।
+- সাধারণ ভুল: পরিসীমা ৩২-কে ক্ষেত্রফল ধরে ফেলা। আগে ৪ দিয়ে ভাগ করে বাহু বের করতে হবে।
+
+# Permutations & Combinations (7)
 
 ## 1. CARBON word permutations that vowel must occupy odd positions? *[BCIC Assistant Programmer 14.02.2025 CMPCT 1329 (ET: BUET)]*
 
@@ -2780,7 +3261,7 @@ Answer: *প্রশ্নটির মূল পাঠ সংগ্রহ ক�
 - **MTBF** (Mean Time Between Failures) বেশি মানে নির্ভরযোগ্যতা বেশি; $R(t) = e^{-\lambda t}$, যেখানে $\lambda$ ব্যর্থতার হার।
 - ক্রম গুরুত্বপূর্ণ কি না — এই একটি প্রশ্নের উত্তরেই ঠিক হয় $P$ লাগবে না $C$ লাগবে।
 
-## 6. If 10 people meet each other and each shakes hands only once with each of the others, how many handshakes will there be? *[Pubali Bank Ltd. Senior Officer (SD) 2018 CMPCT 1173 (ET: N/A)]*
+## 6. If 10 people meet each other and each shakes hands only once with each of the others, how many handshakes will there be? *[Pubali Bank Ltd. Senior Officer (SD) 2018 CMPCT 1173 (ET: N/A)], [Combined Bank Assistant Engineer (IT) / AME 24.01.2026]*
 
 Answer: **45 handshakes**.
 
@@ -2817,9 +3298,32 @@ formula            : 4 x 3 / 2 = 6     <- matches
 - **A closely related trap:** the number of **diagonals** of an $n$-sided polygon is $\frac{n(n-3)}{2}$, because the $n$ sides must be removed from the $\binom{n}{2}$ pairs.
 - **If order mattered** — for example, each person sending a letter to each other person — the answer would be $^{10}P_2 = 90$, double the handshake count.
 
-# Probability & Statistics (6)
+## 7. 3(e) Consider that a produces 10 different types of cookies. If you want to make boxes with 6 different types of cookies, in how many ways, you can make such boxes? 3 *[46th BCS Computer Science (971) (ET: BPSC)]*
 
-## Probability (5)
+Answer: **210** ভাবে বাক্স তৈরি করা যায়।
+
+কেন Combination
+- মোট ভিন্ন ধরনের cookie আছে $n = 10$টি।
+- প্রতিটি বাক্সে $r = 6$টি ভিন্ন ধরনের cookie থাকবে, অর্থাৎ একই ধরন দুবার নেওয়া যাবে না।
+- বাক্সে কোনটি আগে আর কোনটি পরে রাখা হলো, তাতে বাক্স বদলায় না। তাই ক্রম (order) গুরুত্বপূর্ণ নয়, শুধু বাছাই গুরুত্বপূর্ণ।
+
+সূত্র
+$$^{n}C_{r} = \frac{n!}{r!\,(n-r)!}$$
+
+হিসাব
+$$^{10}C_{6} = \frac{10!}{6! \times 4!} = \frac{10 \times 9 \times 8 \times 7}{4 \times 3 \times 2 \times 1} = \frac{5040}{24} = 210$$
+
+Final answer: **210 উপায়**
+
+মনে রাখার বিষয়
+- $^{10}C_{6} = {}^{10}C_{4} = 210$। কারণ ৬টি ধরন বেছে নেওয়া মানে ৪টি ধরন বাদ দেওয়া।
+- ক্রম গুরুত্বপূর্ণ হলে Permutation হতো: $^{10}P_{6} = 151200$। এখানে সেটি ভুল।
+- প্রশ্নে "different types" না থাকলে, অর্থাৎ একই ধরনের cookie বারবার নেওয়া গেলে, সূত্র হতো $^{n+r-1}C_{r} = {}^{15}C_{6} = 5005$।
+- প্রশ্নে "a produces" অংশে একটি শব্দ বাদ পড়েছে (সম্ভবত company বা bakery)। এতে হিসাবের কোনো পরিবর্তন হয় না।
+
+# Probability & Statistics (7)
+
+## Probability (6)
 
 ### 1. In a survey of 500 people, 180 are smokers, 90 have lung cancer, and 54 are both smokers and diagnosed with lung cancer. Determine the probability that a randomly selected smoker has lung cancer. Determine the probability, P(Lung Cancer | Smoker). *[BUET Msc 03.10.2026 CMPCT 1465 (ET: BUET)]*
 
@@ -3021,6 +3525,57 @@ P(all 10 bits are 1) = (1/2)^10 = 1/1024
 - **A useful variation:** the probability of getting **exactly** $k$ ones out of 10 bits is $\dfrac{\binom{10}{k}}{1024}$. For $k = 5$ that is $\frac{252}{1024} \approx 0.246$ — far more likely than all ones, because many more patterns qualify.
 - This is the same calculation as "ten fair coins all land heads."
 
+### 6. A machine produces defective items at a rate of 25% IT items are selected, what is the probability that at least one item is defective? *[Combined Bank Assistant Engineer (IT) / AME 24.01.2026]*
+
+Answer: n টি পণ্য বাছাই করলে অন্তত একটি ত্রুটিপূর্ণ হওয়ার সম্ভাবনা = 1 − (0.75)ⁿ। 10 টি পণ্য বাছাই করলে উত্তর প্রায় 0.9437, অর্থাৎ 94.37%।
+
+(প্রশ্নের "IT items" অংশটি ছাপার ভুল। বাছাই করা পণ্যের সংখ্যা এখানে স্পষ্ট নয়। সবচেয়ে সম্ভাব্য পাঠ হলো "25%. 10 items are selected", তাই n = 10 ধরে হিসাব করা হলো। সংখ্যাটি অন্য হলে নিচের সূত্রে সেই n বসালেই উত্তর পাওয়া যাবে।)
+
+দেওয়া আছে
+
+- একটি পণ্য ত্রুটিপূর্ণ (defective) হওয়ার সম্ভাবনা, p = 25% = 0.25
+- একটি পণ্য ভালো হওয়ার সম্ভাবনা, q = 1 − 0.25 = 0.75
+- বাছাই করা পণ্যের সংখ্যা, n = 10
+
+সহজ কৌশল
+
+- "অন্তত একটি ত্রুটিপূর্ণ" মানে 1টি, 2টি, 3টি, ... বা 10টিই ত্রুটিপূর্ণ হতে পারে। সবগুলো আলাদা করে বের করা অনেক লম্বা কাজ।
+- এর ঠিক উল্টো ঘটনা একটিই: "একটিও ত্রুটিপূর্ণ নয়", অর্থাৎ সব পণ্য ভালো।
+- তাই আগে উল্টো ঘটনার সম্ভাবনা বের করে 1 থেকে বিয়োগ দিই।
+
+```
+P(অন্তত একটি ত্রুটিপূর্ণ) = 1 − P(একটিও ত্রুটিপূর্ণ নয়) = 1 − qⁿ
+```
+
+ধাপে ধাপে সমাধান
+
+```
+P(সব 10টি ভালো) = 0.75 × 0.75 × ... (10 বার)
+               = (0.75)^10
+               = 0.0563 (প্রায়)
+
+P(অন্তত একটি ত্রুটিপূর্ণ) = 1 − 0.0563
+                        = 0.9437 (প্রায়)
+                        = 94.37%
+```
+
+একটি পণ্যের ফল অন্য পণ্যের ওপর নির্ভর করে না, তাই সম্ভাবনাগুলো গুণ করা হয়েছে।
+
+n-এর অন্য মানের জন্য
+
+| n | (0.75)ⁿ | 1 − (0.75)ⁿ |
+|---|---|---|
+| 2 | 0.5625 | 0.4375 |
+| 5 | 0.2373 | 0.7627 |
+| 10 | 0.0563 | 0.9437 |
+
+Final answer: 1 − (0.75)^10 ≈ 0.9437 (n = 10 ধরে)
+
+Points to note
+
+- "at least one" দেখলেই 1 − P(none) সূত্রটি ব্যবহার করুন।
+- সাধারণ ভুল: 10 × 0.25 = 2.5 লেখা। সম্ভাবনা কখনো 1-এর বেশি হয় না।
+
 ## Statistics (Mean, Median, Mode) (1)
 
 ### 1. (b) Find out the mean, median, mode from the following sequence: 24, 24, 23, 25, 28, 30, 22, 12. *[Bangladesh Submarine Cables PLC (BSCPLC) Assistant Manager (Engineering) 13.12.2024 CMPCT 433 (ET: BUET)]*
@@ -3072,9 +3627,9 @@ frequency :  1   1   1   2   1   1   1
 - A data set can have **no mode** (all values distinct), **one mode**, or **several modes** (bimodal, multimodal).
 - **Empirical relation** for a moderately skewed distribution: $\text{Mode} \approx 3\,\text{Median} - 2\,\text{Mean}$. Here $3(24) - 2(23.5) = 72 - 47 = 25$ — close to the actual mode of 24, as expected from an approximation on a tiny sample.
 
-# Ratio, Proportion & Mixtures (6)
+# Ratio, Proportion & Mixtures (7)
 
-## Ratio, Proportion & Mixtures (4)
+## Ratio, Proportion & Mixtures (5)
 
 ### 1. The amount of money held by A, B, and C satisfy A:B = 3:4 and B:C = 5:6. If A gives Tk 5,000 to B, the ratio of their amount becomes 1:2. Find the total amount of money originally held by all three. *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
@@ -3168,7 +3723,7 @@ LCM(3, 5, 7) = 105       <- take each jar as 105 units
 - Milk is roughly $\frac{122}{315} \approx 38.7\%$ of the mixture.
 - **Where the LCM trick helps most:** any "mix several ratios" problem. Pick the LCM of the ratio totals and all fractions disappear.
 
-### 4. Math : Gold purity *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 299 (ET: BIBM)]*
+### 4. Math : Gold purity *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 299 (ET: BIBM)], [Dutch Bangla Bank MTO Card Operation 16.02.2024 (ET: BUET)]*
 
 Answer: *প্রশ্নে কেবল “Math: Gold purity” লেখা আছে; নির্দিষ্ট সমস্যাটি সংগ্রহ করা যায়নি। তাই সোনার বিশুদ্ধতা ও মিশ্রণ সংক্রান্ত যে হিসাবগুলো ব্যাংক পরীক্ষায় আসে, সেগুলো উদাহরণসহ নিচে দেওয়া হলো।*
 
@@ -3223,6 +3778,44 @@ W1 : W2 = (24 - 22) : (22 - 18) = 2 : 4 = 1 : 2
 - **গয়নায় ২৪K ব্যবহার হয় না**, কারণ খাঁটি সোনা অত্যন্ত নরম; শক্ত করতে তামা-রুপা মেশানো হয়।
 - অ্যালিগেশন কেবল সোনায় নয় — দুধ-পানি, দুই দামের চাল, দুই হারের সুদ — সব মিশ্রণেই একই নিয়মে খাটে।
 
+### 5. In a class, the number of boys is 35% more than that of the girls. The total number of students of the class is 94. If 6 more boys are admitted to the class, calculate the ratio of the number of boys to that of the girls. *[Combined Bank Assistant Programmer 17.01.2026]*
+
+Answer: নতুন অনুপাত, ছাত্র : ছাত্রী $= \mathbf{3 : 2}$
+
+**মূল ধারণা**
+
+- "ছাত্র ছাত্রীর চেয়ে ৩৫% বেশি" মানে ছাত্রী ১০০ জন হলে ছাত্র ১৩৫ জন।
+- তাই ছাত্র : ছাত্রী $= 135 : 100 = 27 : 20$
+
+**ধাপে ধাপে সমাধান**
+
+```
+ধাপ ১:  অনুপাতের যোগফল      = 27 + 20       = 47
+ধাপ ২:  শুরুতে ছাত্র         = 94 x 27 / 47   = 54 জন
+ধাপ ৩:  শুরুতে ছাত্রী        = 94 x 20 / 47   = 40 জন
+ধাপ ৪:  আরও ৬ জন ছাত্র এলে   = 54 + 6         = 60 জন
+ধাপ ৫:  নতুন অনুপাত          = 60 : 40        = 3 : 2
+```
+
+**বীজগণিতের নিয়মে**
+
+ধরি, ছাত্রী $x$ জন। তাহলে ছাত্র $1.35x$ জন।
+
+$$x + 1.35x = 94 \;\Rightarrow\; 2.35x = 94 \;\Rightarrow\; x = 40$$
+
+অর্থাৎ ছাত্রী ৪০ জন, ছাত্র $94 - 40 = 54$ জন। একই ফল পাওয়া গেল।
+
+**যাচাই**
+
+- $54 + 40 = 94$, মোট ঠিক আছে।
+- ৪০-এর ৩৫% $= 14$, আর $40 + 14 = 54$, শর্তও মিলেছে।
+
+**মনে রাখার মতো বিষয়**
+
+- "৩৫% বেশি" হিসাবটি **ছাত্রীর সংখ্যার** ওপর, মোট শিক্ষার্থীর ওপর নয়।
+- নতুন ৬ জনই ছাত্র, তাই ছাত্রীর সংখ্যা ৪০-ই থাকে।
+- প্রশ্নে boys to girls চাওয়া হয়েছে, তাই উত্তর ৩ : ২ (২ : ৩ লিখলে ভুল হবে)।
+
 ## Time & Work (2)
 
 ### 1. Pipe A can fill a tank in 10 hours and pipe B in 15 hours. Pipe C can empty the full tank in 12 hours. If all three are opened together, how long will it take to fill the tank? *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
@@ -3275,6 +3868,650 @@ Answer: ১৮ জন লোক কাজটি **৬ দিনে** শেষ �
 - **বিস্তৃত সূত্র:** $\dfrac{M_1 D_1 H_1}{W_1} = \dfrac{M_2 D_2 H_2}{W_2}$ — যেখানে $H$ দৈনিক কর্মঘণ্টা ও $W$ কাজের পরিমাণ। প্রশ্নে ঘণ্টা বা কাজের পরিমাণ বদলালে এই রূপটি লাগবে।
 - **সাধারণ ভুল:** সমানুপাতে ভেবে $\frac{18 \times 9}{12} = 13.5$ দিন লিখে ফেলা। লোক বাড়লে সময় **কমবে**, বাড়বে না — উত্তর লেখার আগে এটুকু যাচাই করে নিন।
 - **একক কাজের পদ্ধতি:** ১ জনের ১ দিনের কাজ $= \frac{1}{108}$ অংশ; ১৮ জনের ১ দিনের কাজ $= \frac{18}{108} = \frac16$ অংশ; তাই পুরো কাজ শেষ হতে ৬ দিন।
+
+# Numerical Methods & Root Finding (7)
+
+## 1. Determine the root of the given equation x^2 - 3 = 0 for x \in [1, 2] *[BIWTA Assistant Engineer (CSE) 24.02.2023 CMPCT 458 (ET: BUET)]*
+
+Answer: The root is $x \approx \mathbf{1.732}$, that is $\sqrt{3}$.
+
+**Step 1 — confirm a root exists in [1, 2]**
+
+   Let $f(x) = x^2 - 3$.
+   $$f(1) = 1 - 3 = -2 < 0, \qquad f(2) = 4 - 3 = 1 > 0$$
+
+   Since $f$ is continuous and $f(1)\cdot f(2) < 0$, the **Intermediate Value Theorem** guarantees at least one root in $[1, 2]$.
+
+**Step 2 — the Bisection Method**
+
+   Repeatedly halve the interval, always keeping the half where the sign changes.
+
+```
+iter  a         b         c=(a+b)/2   f(c)        new interval
+ 1    1.000000  2.000000  1.500000    -0.750000   [1.5,      2.0     ]
+ 2    1.500000  2.000000  1.750000    +0.062500   [1.5,      1.75    ]
+ 3    1.500000  1.750000  1.625000    -0.359375   [1.625,    1.75    ]
+ 4    1.625000  1.750000  1.687500    -0.152344   [1.6875,   1.75    ]
+ 5    1.687500  1.750000  1.718750    -0.045898   [1.71875,  1.75    ]
+ 6    1.718750  1.750000  1.734375    +0.008057   [1.71875,  1.734375]
+
+after 6 iterations : x = 1.734375   (true value 1.7320508)
+```
+
+   Each step **halves** the error, so the error after $n$ steps is at most $\dfrac{b-a}{2^n} = \dfrac{1}{2^n}$.
+
+**Step 3 — Newton-Raphson, which converges much faster**
+
+   $$x_{n+1} = x_n - \frac{f(x_n)}{f'(x_n)} = x_n - \frac{x_n^2-3}{2x_n} = \frac{x_n^2+3}{2x_n}$$
+
+```
+x0 = 1.5
+x1 = (2.25 + 3) / 3.0      = 1.750000
+x2 = (3.0625 + 3) / 3.5    = 1.732143
+x3 = (3.000319 + 3)/3.464286 = 1.7320508   <- correct to 7 decimal places
+```
+
+   Three iterations beat twenty bisection steps. Newton-Raphson **roughly doubles the number of correct digits each step** (quadratic convergence), while bisection gains only about one **bit** per step.
+
+**Step 4 — check the answer**
+
+   $$1.7320508^2 = 2.99999997 \approx 3 \quad \checkmark$$
+
+**Points to note**
+
+- **Bisection:** always converges if the starting signs are opposite, but it is slow. It needs no derivative.
+- **Newton-Raphson:** very fast, but it needs $f'(x)$, needs a good starting guess, and fails if $f'(x_n) = 0$ or if it wanders away from the root.
+- **The other root** is $x = -\sqrt3 \approx -1.732$, which lies outside the given interval $[1, 2]$.
+- This iteration $x_{n+1} = \frac{x_n^2 + a}{2x_n}$ is the classical **Babylonian method** for computing square roots.
+
+## 2. (ক) কোন একটি সমীকরণের মূল নির্ণয়ের জন্য নিউমেরিক্যাল এনালাইসিসে ব্যবহৃত বিভিন্ন পদ্ধতির নাম লিখুন এবং বাইসেকশান পদ্ধতি ব্যবহার করে সমীকরণটির মূল নির্ণয়ের পদ্ধতি ব্যাখ্যা করুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 CMPCT 1073 (ET: N/A)]*
+
+Answer:
+
+**মূল নির্ণয়ের প্রধান নিউমেরিক্যাল পদ্ধতিসমূহ**
+
+| পদ্ধতি | ভিত্তি | সূত্র | বৈশিষ্ট্য |
+|---|---|---|---|
+| **বাইসেকশন (Bisection)** | ব্র্যাকেটিং | $c = \frac{a+b}{2}$ | ধীর কিন্তু **নিশ্চিত** |
+| **রেগুলা-ফলসি (False Position)** | ব্র্যাকেটিং | $c = \frac{af(b)-bf(a)}{f(b)-f(a)}$ | বাইসেকশনের চেয়ে দ্রুত |
+| **নিউটন-র‌্যাফসন** | ওপেন | $x_{n+1} = x_n - \frac{f(x_n)}{f'(x_n)}$ | সবচেয়ে দ্রুত; অন্তরজ লাগে |
+| **সেক্যান্ট (Secant)** | ওপেন | $x_{n+1} = x_n - f(x_n)\frac{x_n-x_{n-1}}{f(x_n)-f(x_{n-1})}$ | অন্তরজ লাগে না |
+| **ফিক্সড পয়েন্ট ইটারেশন** | ওপেন | $x_{n+1} = g(x_n)$ | সরল, তবে অভিসৃতির শর্ত আছে |
+
+**বাইসেকশন পদ্ধতির কার্যপ্রণালী**
+
+   **মূলনীতি — মধ্যবর্তী মান উপপাদ্য (Intermediate Value Theorem):** $f(x)$ যদি $[a, b]$ ব্যবধিতে অবিচ্ছিন্ন হয় এবং $f(a) \cdot f(b) < 0$ হয় (অর্থাৎ দুই প্রান্তে চিহ্ন বিপরীত), তবে $a$ ও $b$-এর মাঝে অন্তত একটি মূল অবশ্যই আছে।
+
+```
+ধাপ 1 : a ও b এমনভাবে বাছুন যেন f(a) x f(b) < 0 হয়
+ধাপ 2 : মধ্যবিন্দু নির্ণয় করুন  c = (a + b) / 2
+ধাপ 3 : f(c) নির্ণয় করে সিদ্ধান্ত নিন -
+          f(c) = 0            ->  c-ই নির্ণেয় মূল, কাজ শেষ
+          f(a) x f(c) < 0     ->  মূল আছে [a, c] এ  ->  b = c
+          f(c) x f(b) < 0     ->  মূল আছে [c, b] এ  ->  a = c
+ধাপ 4 : |b - a| < epsilon (কাঙ্ক্ষিত নির্ভুলতা) না হওয়া পর্যন্ত
+          ধাপ 2 ও 3 পুনরাবৃত্তি করুন
+```
+
+**উদাহরণ — $f(x) = x^3 - x - 1$, ব্যবধি $[1, 2]$**
+
+```
+f(1) = 1 - 1 - 1 = -1 < 0
+f(2) = 8 - 2 - 1 =  5 > 0     ->  মূল আছে [1, 2] এ
+
+iter   a        b        c        f(c)       নতুন ব্যবধি
+ 1     1.0000   2.0000   1.5000   +0.8750    [1.0000, 1.5000]
+ 2     1.0000   1.5000   1.2500   -0.2969    [1.2500, 1.5000]
+ 3     1.2500   1.5000   1.3750   +0.2246    [1.2500, 1.3750]
+ 4     1.2500   1.3750   1.3125   -0.0515    [1.3125, 1.3750]
+ 5     1.3125   1.3750   1.3438   +0.0826    [1.3125, 1.3438]
+
+প্রকৃত মূল ~ 1.3247  (ধাপ বাড়ালে আরও কাছে যাবে)
+```
+
+**ত্রুটির হিসাব**
+
+   প্রতি ধাপে ব্যবধি ঠিক **অর্ধেক** হয়, তাই $n$ ধাপ পরে সর্বোচ্চ ত্রুটি:
+   $$E_n \le \frac{b-a}{2^n}$$
+
+   অর্থাৎ $\epsilon$ নির্ভুলতা পেতে প্রয়োজনীয় ধাপসংখ্যা $n \ge \log_2\left(\frac{b-a}{\epsilon}\right)$।
+
+**সুবিধা ও অসুবিধা**
+
+| সুবিধা | অসুবিধা |
+|---|---|
+| অভিসৃতি **সব সময় নিশ্চিত** | **ধীরগতি** — প্রতি ধাপে মাত্র ১ বিট নির্ভুলতা |
+| অন্তরজ $f'(x)$ লাগে না | প্রারম্ভিক ব্র্যাকেট $[a,b]$ খুঁজে বের করতে হয় |
+| ত্রুটির সীমা আগেই জানা যায় | জোড় ঘাতের (double) মূল ধরতে পারে না, কারণ সেখানে চিহ্ন বদলায় না |
+| বাস্তবায়ন খুব সহজ | একাধিক মূল থাকলে কোনটি পাবে তা অনিশ্চিত |
+
+**মনে রাখার মতো বিষয়**
+
+- **ব্র্যাকেটিং বনাম ওপেন পদ্ধতি:** বাইসেকশন ও রেগুলা-ফলসি মূলকে দুই প্রান্তে ঘিরে রাখে, তাই সব সময় কাজ করে; নিউটন-র‌্যাফসন ও সেক্যান্ট দ্রুত, কিন্তু ব্যর্থ হতে পারে।
+- বাস্তব সফটওয়্যারে প্রায়ই **হাইব্রিড** পদ্ধতি (যেমন ব্রেন্টের পদ্ধতি) ব্যবহার করা হয় — নিউটনের গতি ও বাইসেকশনের নিশ্চয়তা একসঙ্গে পেতে।
+- $f(a) \cdot f(b) > 0$ হলে ওই ব্যবধিতে **জোড় সংখ্যক** (সম্ভবত শূন্যটি) মূল আছে — বাইসেকশন তখন প্রয়োগই করা যাবে না।
+
+## 3. 3 (c) What are absolute error and relative error? Describe them with an example. *[46th BCS Computer Science (971) (ET: BPSC)]*
+
+Answer: কোনো রাশির প্রকৃত মান (true value) আর আসন্ন মান (approximate value)-এর পার্থক্যের পরম মানকে Absolute error (পরম ত্রুটি) বলে। আর Absolute error-কে প্রকৃত মানের পরম মান দিয়ে ভাগ করলে যে অনুপাত পাওয়া যায়, তাকে Relative error (আপেক্ষিক ত্রুটি) বলে। Relative error-কে ১০০ দিয়ে গুণ করলে Percentage error পাওয়া যায়।
+
+সূত্র
+
+```text
+ধরি, প্রকৃত মান = X,  আসন্ন মান = X'
+
+Absolute error      Ea = |X - X'|
+Relative error      Er = |X - X'| / |X|        (X ≠ 0)
+Percentage error    Ep = Er × 100 %
+```
+
+সহজ ভাষায়
+- Absolute error বলে, উত্তর কত একক ভুল হয়েছে। এর একক মূল রাশির এককের মতোই (যেমন মিটার, টাকা)।
+- Relative error বলে, মূল মানের তুলনায় ভুলটা কত বড়। এর কোনো একক নেই।
+
+উদাহরণ ১: π-এর মান 3.14 ধরা হলো
+
+```text
+X  = π = 3.14159265...
+X' = 3.14
+
+Ea = |3.14159265 - 3.14| = 0.00159265
+Er = 0.00159265 / 3.14159265 = 0.000507
+Ep = 0.000507 × 100 = 0.0507 %
+```
+
+উদাহরণ ২: কেন Relative error দরকার
+
+| মাপা হচ্ছে | প্রকৃত মান | আসন্ন মান | Absolute error | Relative error |
+|---|---|---|---|---|
+| একটি খাতা | 10 cm | 9 cm | 1 cm | 1/10 = 0.1 (10%) |
+| একটি রাস্তা | 1000 m | 999 m | 1 m | 1/1000 = 0.001 (0.1%) |
+
+দুই ক্ষেত্রেই Absolute error 1 একক। কিন্তু খাতার মাপে ভুল 10%, রাস্তার মাপে মাত্র 0.1%। তাই কোন মাপ বেশি নির্ভুল, তা Relative error দিয়েই বোঝা যায়।
+
+মনে রাখার বিষয়
+- Absolute error-এর একক আছে; Relative error ও Percentage error এককবিহীন।
+- প্রকৃত মান শূন্য হলে Relative error নির্ণয় করা যায় না।
+- বাস্তবে প্রকৃত মান প্রায়ই অজানা থাকে, তখন ত্রুটির একটি ঊর্ধ্বসীমা (error bound) ব্যবহার করা হয়।
+- Numerical method-এ (যেমন Bisection, Newton-Raphson) iteration কখন থামবে, তা সাধারণত Relative error একটি নির্দিষ্ট সীমার নিচে নামলেই ঠিক করা হয়।
+
+## 4. 3 (b) What is interpolation? Why it is required in engineering? 3 *[46th BCS Computer Science (971) (ET: BPSC)]*
+
+Answer: Interpolation is the method of estimating an unknown value of a function between two or more known data points. It is needed in engineering because measured or tabulated data are known only at certain points, but engineers often need values in between.
+
+What it means
+- Suppose we know `y` at `x0, x1, ..., xn` (from a table or an experiment), but not the formula `y = f(x)`.
+- Interpolation builds a simple function (a straight line or a polynomial) that passes exactly through these points.
+- We then use it to find `y` at a new `x` that lies inside the range `[x0, xn]`.
+- Estimating outside the range is called extrapolation, and it is less reliable.
+
+Common methods
+
+| Method | Idea | Used when |
+|---|---|---|
+| Linear interpolation | Straight line between two neighbouring points | Points are close; quick estimate |
+| Newton forward / backward difference | Polynomial built from a difference table | Points are equally spaced |
+| Newton divided difference | Polynomial built from divided differences | Points are unequally spaced; easy to add a point |
+| Lagrange interpolation | Weighted sum of the data values | Equal or unequal spacing |
+| Spline interpolation | Small smooth curves joined piece by piece | Many points; avoid wiggly high-degree curves |
+
+Linear interpolation formula
+```
+y = y0 + (x - x0) * (y1 - y0) / (x1 - x0)
+```
+
+Example: a table gives `f(2) = 4` and `f(3) = 9`. Estimate `f(2.5)`.
+```
+y = 4 + (2.5 - 2) * (9 - 4) / (3 - 2)
+  = 4 + 0.5 * 5
+  = 6.5
+```
+- The true function here is `x²`, so the exact value is `6.25`. The small error (`0.25`) comes from using a straight line for a curve. A higher-degree (quadratic) interpolation would reduce it.
+
+Why interpolation is required in engineering
+- Reading tables: steam tables, material property tables, and standard design charts give values only at fixed steps (for example, every 10 °C). Interpolation gives the value at 25 °C.
+- Experimental data: sensors measure at fixed time steps. Interpolation fills the gaps and helps draw smooth curves.
+- Replacing a complex function: a hard formula can be replaced by a simple polynomial that is easy to compute, differentiate or integrate (used in numerical integration such as the trapezoidal and Simpson's rules).
+- Signal and image processing: resampling audio, resizing and rotating images (bilinear and bicubic interpolation).
+- CAD, graphics and robotics: smooth curves and paths through given points (splines).
+
+Points to note
+- Interpolation passes exactly through the data points; curve fitting (regression) only follows the general trend.
+- Using too many points with one high-degree polynomial can make the curve oscillate near the ends (Runge's phenomenon), so splines are preferred for large data sets.
+
+## 5. 3(a) Discuss how floating point representation contributes to rounding errors. *[47th BCS Computer Science (971) (ET: BPSC)]*
+
+Answer: Floating point পদ্ধতিতে একটি সংখ্যা রাখার জন্য বিটের সংখ্যা নির্দিষ্ট। তাই বেশির ভাগ বাস্তব সংখ্যা হুবহু রাখা যায় না; কম্পিউটার সবচেয়ে কাছের রাখার মতো সংখ্যাটি রাখে। আসল মান ও রাখা মানের এই পার্থক্যই rounding error (round-off error)।
+
+**Floating point সংখ্যা কীভাবে রাখা হয় (IEEE 754)**
+
+$$x = (-1)^{s} \times 1.f \times 2^{e}$$
+
+| অংশ | কাজ | Single (32 bit) | Double (64 bit) |
+|---|---|---|---|
+| Sign ($s$) | ধনাত্মক না ঋণাত্মক | 1 bit | 1 bit |
+| Exponent | সংখ্যাটি কত বড় বা ছোট | 8 bit | 11 bit |
+| Fraction / mantissa ($f$) | অঙ্কগুলো (নির্ভুলতা) | 23 bit | 52 bit |
+| প্রায় কত দশমিক অঙ্ক নির্ভুল | | 7 | 15-16 |
+
+Mantissa-র বিট সীমিত বলেই rounding error তৈরি হয়।
+
+**যেভাবে rounding error তৈরি হয়**
+
+- **সংখ্যাটি binary-তে শেষ হয় না:** দশমিকের $0.1$ binary-তে $0.000110011001100\ldots$, যা অসীম পর্যন্ত চলে। ২৩ বা ৫২ বিটের পরে কেটে round করতে হয়।
+
+```
+0.1 (single)  ->  0.100000001490116...
+0.1 (double)  ->  0.100000000000000005551...
+0.1 + 0.2     ->  0.30000000000000004     (0.3 নয়)
+```
+
+- **পাশাপাশি দুটি সংখ্যার মাঝে ফাঁক থাকে:** 1-এর পরের সংখ্যাটির দূরত্বকে machine epsilon বলে: single-এ $2^{-23} \approx 1.19 \times 10^{-7}$, double-এ $2^{-52} \approx 2.22 \times 10^{-16}$। সংখ্যা যত বড়, ফাঁকও তত বড়। Round-to-nearest করলে আপেক্ষিক ত্রুটি সর্বোচ্চ machine epsilon-এর অর্ধেক।
+
+- **বড় সংখ্যার সাথে ছোট সংখ্যা যোগ (absorption):** যোগের আগে exponent সমান করতে হয়, তখন ছোট সংখ্যার শেষের অঙ্কগুলো হারিয়ে যায়।
+
+```
+double:  (10^16 + 1) - 10^16  =  0      (সঠিক উত্তর 1)
+```
+
+- **প্রায় সমান দুটি সংখ্যার বিয়োগ (loss of significance):** সামনের মিল থাকা অঙ্কগুলো কেটে যায়, পড়ে থাকে মূলত আগের rounding error। যেমন ৫ অঙ্কের হিসাবে $x = 0.001$ হলে $\sqrt{x^2+1} - 1 = 1.0000 - 1 = 0$, অথচ সঠিক মান প্রায় $5 \times 10^{-7}$।
+
+- **ত্রুটি জমতে থাকে (accumulation):** প্রতিটি যোগ-গুণের ফল আবার round হয়। হাজার হাজার ধাপে ছোট ত্রুটি যোগ হয়ে বড় হয়। যেমন double-এ $0.1$ দশবার যোগ করলে $1$ নয়, $0.9999999999999999$ আসে।
+
+**ত্রুটি কমানোর উপায়**
+
+- বেশি বিট (double precision) ব্যবহার করা।
+- সূত্র বদলে প্রায় সমান সংখ্যার বিয়োগ এড়ানো, যেমন $\sqrt{x^2+1}-1 = \dfrac{x^2}{\sqrt{x^2+1}+1}$।
+- ছোট সংখ্যাগুলো আগে যোগ করা, তারপর বড়গুলো।
+- `a == b` না লিখে `fabs(a - b) < tolerance` দিয়ে তুলনা করা।
+
+**মনে রাখার মতো বিষয়**
+
+- Rounding error আসে সীমিত বিট থেকে; truncation error আসে অসীম ধারা বা পদ্ধতি মাঝপথে থামালে। দুটি এক নয়।
+- $0.5$, $0.25$, $0.75$-এর মতো সংখ্যা (যেগুলো ২-এর ঘাতের যোগফল) হুবহু রাখা যায়, তাই সেখানে rounding error নেই।
+
+## 6. 3(b) Through Newton-Raphson method, determine a root of the equation f(x) = cos x − x, where x₀ = 0.5 *[47th BCS Computer Science (971) (ET: BPSC)]*
+
+Answer: মূলটি $x \approx \mathbf{0.7391}$ (আরও নির্ভুলভাবে $0.739085$, রেডিয়ানে)।
+
+**সূত্র**
+
+$$x_{n+1} = x_n - \frac{f(x_n)}{f'(x_n)}$$
+
+এখানে
+
+$$f(x) = \cos x - x, \qquad f'(x) = -\sin x - 1$$
+
+$$x_{n+1} = x_n + \frac{\cos x_n - x_n}{\sin x_n + 1}$$
+
+**মূল আছে কি না দেখা**
+
+$f(0) = 1 > 0$ এবং $f(1) = 0.5403 - 1 = -0.4597 < 0$। চিহ্ন বদলেছে, তাই $0$ ও $1$-এর মাঝে একটি মূল আছে। $x_0 = 0.5$ ভালো শুরু।
+
+**ধাপে ধাপে হিসাব (ক্যালকুলেটর radian mode-এ)**
+
+প্রথম ধাপ:
+
+```
+f(0.5)  = cos(0.5) - 0.5  = 0.877583 - 0.5  =  0.377583
+f'(0.5) = -sin(0.5) - 1   = -0.479426 - 1   = -1.479426
+
+x1 = 0.5 - (0.377583 / -1.479426) = 0.5 + 0.255222 = 0.755222
+```
+
+দ্বিতীয় ধাপ:
+
+```
+f(0.755222)  = -0.027103
+f'(0.755222) = -1.685451
+
+x2 = 0.755222 - (-0.027103 / -1.685451) = 0.755222 - 0.016081 = 0.739142
+```
+
+সব ধাপ একসাথে:
+
+| $n$ | $x_n$ | $f(x_n)$ | $f'(x_n)$ | $x_{n+1}$ |
+|---|---|---|---|---|
+| 0 | 0.500000 | 0.377583 | −1.479426 | 0.755222 |
+| 1 | 0.755222 | −0.027103 | −1.685451 | 0.739142 |
+| 2 | 0.739142 | −0.000095 | −1.673654 | 0.739085 |
+| 3 | 0.739085 | ≈ 0 | −1.673612 | 0.739085 |
+
+$x_3$ ও $x_4$ ছয় দশমিক ঘর পর্যন্ত একই, তাই থামা যায়। মূল $\approx 0.739085$।
+
+**যাচাই:** $\cos(0.739085) = 0.739085$, অর্থাৎ $\cos x = x$ মিলে গেছে।
+
+**মনে রাখার মতো বিষয়**
+
+- ক্যালকুলেটর অবশ্যই **radian mode**-এ রাখতে হবে; degree mode-এ উত্তর সম্পূর্ণ ভুল আসবে।
+- Newton-Raphson দ্রুত (quadratic convergence): প্রতি ধাপে সঠিক অঙ্কের সংখ্যা প্রায় দ্বিগুণ হয়। এখানে মাত্র ৩ ধাপেই ৬ ঘর মিলেছে।
+- $f'(x_n) = 0$ হলে পদ্ধতিটি কাজ করে না। এখানে $f'(x) = -(1 + \sin x)$, যা মূলের কাছে শূন্য নয়।
+
+## 7. 3 (d) Solve the following system using Gauss-Jordan method: 8 *[46th BCS Computer Science (971) (ET: BPSC)]*
+
+**2x<sub>1</sub> + 4x<sub>2</sub> - 6x<sub>3</sub> = - 8**
+**x<sub>1</sub>+3x<sub>2</sub>+x<sub>3</sub> = 10**
+**2x<sub>1</sub>-4x<sub>2</sub> - 2x<sub>3</sub> = - 12**
+
+Answer: সমাধান $x_1 = 1,\ x_2 = 2,\ x_3 = 3$।
+
+Gauss-Jordan পদ্ধতি কী
+
+সমীকরণগুলোর সহগ ও ধ্রুবক নিয়ে একটি augmented matrix `[A | B]` লেখা হয়। তারপর row operation দিয়ে বাম পাশকে identity matrix (`I`) বানানো হয়। তখন ডান পাশের কলামেই সরাসরি উত্তর পাওয়া যায়।
+
+যে তিনটি row operation করা যায়
+- দুটি সারি অদলবদল করা।
+- একটি সারিকে শূন্য নয় এমন সংখ্যা দিয়ে গুণ বা ভাগ করা।
+- একটি সারির সাথে অন্য সারির গুণিতক যোগ বা বিয়োগ করা।
+
+ধাপ ১: augmented matrix লেখা
+```
+[ 2   4  -6 |  -8 ]
+[ 1   3   1 |  10 ]
+[ 2  -4  -2 | -12 ]
+```
+
+ধাপ ২: R1 ও R2 অদলবদল, যাতে প্রথম pivot 1 হয়
+```
+R1 <-> R2
+
+[ 1   3   1 |  10 ]
+[ 2   4  -6 |  -8 ]
+[ 2  -4  -2 | -12 ]
+```
+
+ধাপ ৩: প্রথম কলামের বাকি ঘর 0 করা
+```
+R2 -> R2 - 2R1
+R3 -> R3 - 2R1
+
+[ 1    3    1 |  10 ]
+[ 0   -2   -8 | -28 ]
+[ 0  -10   -4 | -32 ]
+```
+
+ধাপ ৪: দ্বিতীয় pivot 1 করা
+```
+R2 -> R2 / (-2)
+
+[ 1    3    1 |  10 ]
+[ 0    1    4 |  14 ]
+[ 0  -10   -4 | -32 ]
+```
+
+ধাপ ৫: দ্বিতীয় কলামে pivot-এর উপরে ও নিচে 0 করা
+```
+R1 -> R1 - 3R2
+R3 -> R3 + 10R2
+
+[ 1   0  -11 | -32 ]
+[ 0   1    4 |  14 ]
+[ 0   0   36 | 108 ]
+```
+
+ধাপ ৬: তৃতীয় pivot 1 করা
+```
+R3 -> R3 / 36
+
+[ 1   0  -11 | -32 ]
+[ 0   1    4 |  14 ]
+[ 0   0    1 |   3 ]
+```
+
+ধাপ ৭: তৃতীয় কলামে pivot-এর উপরে 0 করা
+```
+R1 -> R1 + 11R3      ( -32 + 33 = 1 )
+R2 -> R2 - 4R3       (  14 - 12 = 2 )
+
+[ 1   0   0 | 1 ]
+[ 0   1   0 | 2 ]
+[ 0   0   1 | 3 ]
+```
+
+Final answer: $x_1 = 1,\ x_2 = 2,\ x_3 = 3$
+
+যাচাই
+```
+2(1) + 4(2) - 6(3) = 2 + 8 - 18  = -8     ঠিক আছে
+1 + 3(2) + 3       = 1 + 6 + 3   = 10     ঠিক আছে
+2(1) - 4(2) - 2(3) = 2 - 8 - 6   = -12    ঠিক আছে
+```
+
+মনে রাখার বিষয়
+- Gauss elimination-এ শুধু pivot-এর নিচে 0 করা হয়, পরে back substitution লাগে। Gauss-Jordan-এ pivot-এর উপরে ও নিচে দুই দিকেই 0 করা হয়, তাই back substitution লাগে না।
+- প্রতিটি ধাপে ডান পাশের ধ্রুবকেও একই operation করতে হয়। এটি ভুলে যাওয়াই সবচেয়ে সাধারণ ভুল।
+- কোনো সারি `0 0 0 | c` (c শূন্য নয়) হলে সমাধান নেই। `0 0 0 | 0` হলে (তিন চলকের তিন সমীকরণে) একক সমাধান থাকে না।
+
+# Speed, Time, Distance & Boats (6)
+
+## 1. A car A starts travelling from a certain point at 8:00 AM with a speed of 60 km/h. Another car B starts from the same point in the same direction at 9:30 AM with a speed of 80 km/h. At what time will car B catch up with car A? *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
+
+   Answer: Car B will catch up with Car A at **2:00 PM**.
+
+   Step-by-Step Solution
+   - **Step 1 — Find the head start of Car A:**
+     - Car A starts at `8:00 AM` and Car B starts at `9:30 AM`, so Car A travels alone for $1\text{ hour } 30\text{ minutes} = 1.5\text{ hours}$.
+     - $\text{Distance covered by Car A} = 60\text{ km/h} \times 1.5\text{ h} = 90\text{ km}$.
+   - **Step 2 — Find the relative speed:**
+     - Since both cars move in the same direction, Car B closes the gap at:
+       $$\text{Relative speed} = 80 - 60 = 20\text{ km/h}$$
+   - **Step 3 — Find the time for Car B to catch up:**
+     - $\text{Time} = \frac{\text{Gap}}{\text{Relative speed}} = \frac{90}{20} = 4.5\text{ hours} = 4\text{ hours } 30\text{ minutes}$.
+   - **Step 4 — Add to Car B's start time:**
+     - $9:30\text{ AM} + 4\text{ hours } 30\text{ minutes} = \mathbf{2:00\text{ PM}}$.
+
+## 2. A boat travels 15 km upstream and 22 km downstream in 5 hr. find out the speed of the stream. *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CMPCT 312 (ET: BIBM)]*
+
+Answer: The speed of the stream is **3 km/h** (and the boat's speed in still water is 8 km/h).
+
+**The two standard formulas**
+
+```
+downstream speed = u + v   (stream helps)
+upstream speed   = u - v   (stream resists)
+   where u = speed of the boat in still water
+         v = speed of the stream
+```
+
+**Step 1 — form the time equation**
+
+   Time $= \dfrac{\text{distance}}{\text{speed}}$, and the two journeys together take 5 hours:
+   $$\frac{15}{u-v} + \frac{22}{u+v} = 5$$
+
+**Step 2 — solve it**
+
+   *A note on the question:* one equation with two unknowns does not have a unique solution in general. The standard exam reading is that **both speeds are whole numbers**, and the numbers 15 and 22 have been chosen to make that work. Under that assumption, $u - v$ should divide 15 and $u + v$ should divide 22. Trying the natural pair:
+
+```
+let u - v = 5   ->  15 / 5  = 3 hours upstream
+    u + v = 11  ->  22 / 11 = 2 hours downstream
+    total = 3 + 2 = 5 hours      <- matches the question exactly
+```
+
+**Step 3 — recover u and v**
+
+   $$u + v = 11, \qquad u - v = 5$$
+
+   Adding: $2u = 16 \implies u = 8$. Subtracting: $2v = 6 \implies \mathbf{v = 3}$.
+
+**Check:**
+
+```
+upstream speed   = 8 - 3 =  5 km/h  ->  15 km takes 3 hours
+downstream speed = 8 + 3 = 11 km/h  ->  22 km takes 2 hours
+total time = 5 hours                    correct
+```
+
+**Points to note**
+
+- **The two reverse formulas** are just as important:
+  $$u = \frac{\text{downstream} + \text{upstream}}{2}, \qquad v = \frac{\text{downstream} - \text{upstream}}{2}$$
+  Here $u = \frac{11+5}{2} = 8$ and $v = \frac{11-5}{2} = 3$.
+- **The boat must be faster than the stream** ($u > v$), otherwise it can never move upstream. Any solution with $u \le v$ must be rejected.
+- The same formulas apply to an aeroplane with a tailwind or headwind.
+
+## 3. An aeroplane started 30 minutes later than the scheduled time from a place 1500 km away from its destination. To reach the destination at the scheduled time the pilot had to increase the speed by 250 km/h. What was the speed of the aeroplane per hour during the journey? *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CMPCT 559 (ET: BIBM)]*
+
+Answer: The speed during the journey was **1000 km/h** (the usual scheduled speed being 750 km/h).
+
+**Step 1 — name the unknown carefully**
+
+   Let the **usual (scheduled) speed** be $x$ km/h. Because the plane left 30 minutes late, it had to fly at $(x + 250)$ km/h to arrive on time.
+
+**Step 2 — build the equation from the lost half hour**
+
+   The faster flight saves exactly the 30 minutes that were lost:
+   $$\frac{1500}{x} - \frac{1500}{x+250} = \frac{1}{2}$$
+
+   *Reading it:* (usual time) − (actual time) $= \frac12$ hour.
+
+**Step 3 — clear the fractions**
+
+   $$1500\left(\frac{(x+250) - x}{x(x+250)}\right) = \frac{1}{2}$$
+   $$\frac{1500 \times 250}{x(x+250)} = \frac{1}{2}$$
+   $$x(x+250) = 2 \times 375000 = 750000$$
+   $$x^2 + 250x - 750000 = 0$$
+
+**Step 4 — solve the quadratic**
+
+   Two numbers with product $-750000$ and sum $+250$: these are $+1000$ and $-750$.
+   $$(x + 1000)(x - 750) = 0 \implies x = -1000 \ \text{or} \ x = 750$$
+
+   Speed cannot be negative, so $x = 750$ km/h.
+
+**Step 5 — answer what was actually asked**
+
+   The question asks for the speed **during the journey**, not the scheduled speed:
+   $$x + 250 = 750 + 250 = \mathbf{1000} \text{ km/h}$$
+
+**Check:**
+
+```
+at the usual 750 km/h : 1500 / 750  = 2.0 hours
+at the actual 1000 km/h: 1500 / 1000 = 1.5 hours
+time saved = 2.0 - 1.5 = 0.5 hour = 30 minutes     correct
+```
+
+**Points to note**
+
+- **The biggest trap in this question** is stopping at 750. Read the final sentence again — it asks for the speed *during the journey*.
+- **Watch the units:** 30 minutes must become $\frac12$ hour, since the distance is in km and the speed in km/h.
+- **Which time is larger?** The slower (usual) speed takes longer, so it must come first in the subtraction. Reversing the order gives a negative result.
+
+## 4. A boat covers 143 km upstream in 13 hours and the same distance downstream in 11 hours. What is the speed (in km/hr) of the boat in still (without stream) water? *[BARC Programmer 04.08.2023 CMPCT 597 (ET: N/A)]*
+
+Answer: The speed of the boat in still water is **12 km/h**.
+
+**Step 1 — find the two journey speeds**
+
+   $$\text{Upstream speed} = \frac{143}{13} = 11 \text{ km/h}$$
+   $$\text{Downstream speed} = \frac{143}{11} = 13 \text{ km/h}$$
+
+   *Note the pleasing design of the numbers:* $143 = 11 \times 13$, so both divisions come out whole.
+
+**Step 2 — use the averaging formula**
+
+   $$u = \frac{\text{downstream} + \text{upstream}}{2} = \frac{13 + 11}{2} = \mathbf{12} \text{ km/h}$$
+
+**Why the average works**
+
+```
+downstream = u + v = 13
+upstream   = u - v = 11
+adding     : 2u = 24  ->  u = 12   (the stream cancels out)
+subtracting:  2v =  2  ->  v =  1   (the boat cancels out)
+```
+
+**Check:** with $u = 12$ and $v = 1$ — downstream $13$ km/h covers 143 km in 11 h; upstream $11$ km/h covers 143 km in 13 h. Both match the question.
+
+**Points to note**
+
+- **The two formulas to memorise:**
+  $$\text{Boat speed } u = \frac{D + U}{2}, \qquad \text{Stream speed } v = \frac{D - U}{2}$$
+- **A shortcut when the distance is the same both ways:** speeds are inversely proportional to the times. Here the times are $13 : 11$, so the speeds are $11 : 13$ — you can read off the ratio without dividing at all.
+- **Common mistake:** averaging the **times** instead of the **speeds**. Speed is not linear in time, so that gives the wrong answer.
+- The **average speed for the whole round trip** is not 12 either; it is the harmonic mean $\frac{2 \times 13 \times 11}{13 + 11} = \frac{286}{24} \approx 11.92$ km/h.
+
+## 5. নৌকার গতিবেগ ঘন্টায় ১৫কিমি ও স্রোতের গতিবেগ ঘন্টায় ৫কিমি। ৩০কিমি গিয়ে ফিরে আসতে মোট সময় কত? *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CMPCT 923 (ET: N/A)]*
+
+Answer: মোট সময় লাগবে **৪.৫ ঘণ্টা** (৪ ঘণ্টা ৩০ মিনিট)।
+
+**ধাপ ১ — দুই দিকের কার্যকর গতিবেগ**
+
+```
+স্থির পানিতে নৌকার বেগ  u = 15 কিমি/ঘণ্টা
+স্রোতের বেগ            v =  5 কিমি/ঘণ্টা
+
+অনুকূলে (downstream)  = u + v = 15 + 5 = 20 কিমি/ঘণ্টা
+প্রতিকূলে (upstream)   = u - v = 15 - 5 = 10 কিমি/ঘণ্টা
+```
+
+**ধাপ ২ — প্রতিটি পথের সময়**
+
+   $$t_1 = \frac{30}{20} = 1.5 \text{ ঘণ্টা (যাওয়ার সময়, অনুকূলে)}$$
+   $$t_2 = \frac{30}{10} = 3 \text{ ঘণ্টা (ফেরার সময়, প্রতিকূলে)}$$
+
+**ধাপ ৩ — মোট সময়**
+
+   $$t = 1.5 + 3 = \mathbf{4.5} \text{ ঘণ্টা} = 4 \text{ ঘণ্টা } 30 \text{ মিনিট}$$
+
+**একটি গুরুত্বপূর্ণ পর্যবেক্ষণ**
+
+   স্রোত না থাকলে ৬০ কিমি যেতে লাগত $\frac{60}{15} = 4$ ঘণ্টা। স্রোত থাকায় লাগছে **৪.৫ ঘণ্টা** — অর্থাৎ **স্রোত সাহায্য করলেও মোট যাত্রায় সময় বেড়ে যায়**। কারণ ধীরগতির প্রতিকূল পথে বেশি সময় কাটে, আর দ্রুতগতির অনুকূল পথে সেই সময়টা পুরোপুরি পুষিয়ে ওঠে না।
+
+**গড় গতিবেগ (হারমোনিক গড়)**
+
+   $$\bar{s} = \frac{2 \times 20 \times 10}{20 + 10} = \frac{400}{30} = 13.33 \text{ কিমি/ঘণ্টা}$$
+
+   লক্ষ্য করুন, এটি $\frac{20+10}{2} = 15$ নয় — **সমান দূরত্বের ক্ষেত্রে গড় গতিবেগ সরল গড় নয়, হারমোনিক গড়**। যাচাই: $\frac{60}{13.33} = 4.5$ ঘণ্টা ✔
+
+**মনে রাখার মতো বিষয়**
+
+- **সরাসরি সূত্র:** সমান দূরত্ব $d$ যাওয়া-আসার মোট সময় $= \dfrac{d}{u+v} + \dfrac{d}{u-v} = \dfrac{2ud}{u^2 - v^2}$। এখানে $\frac{2 \times 15 \times 30}{225-25} = \frac{900}{200} = 4.5$ ঘণ্টা।
+- **সাধারণ ভুল:** দুই গতিবেগের সরল গড় (১৫) নিয়ে $\frac{60}{15} = 4$ ঘণ্টা লিখে ফেলা।
+- **নৌকা স্রোতের চেয়ে ধীর হলে** ($u \le v$) প্রতিকূলে এগোনোই সম্ভব নয় — উত্তরে এটি যাচাই করে নিন।
+
+## 6. A man can row 12 kmph in still water. It takes him thrice as long to row up as to row down the river. Find the rate of the stream. *[Combined Bank Assistant Programmer 17.01.2026]*
+
+Answer: স্রোতের গতিবেগ **৬ কিমি/ঘণ্টা**।
+
+**মূল ধারণা**
+
+- স্থির পানিতে নৌকার (মাঝির) বেগ $u = 12$ কিমি/ঘণ্টা, স্রোতের বেগ ধরি $v$ কিমি/ঘণ্টা।
+- স্রোতের অনুকূলে (downstream) বেগ $= u + v = 12 + v$
+- স্রোতের প্রতিকূলে (upstream) বেগ $= u - v = 12 - v$
+- একই দূরত্বে সময় ও বেগ ব্যস্তানুপাতিক: সময় ৩ গুণ লাগলে বেগ ৩ ভাগের ১ ভাগ।
+
+**ধাপে ধাপে সমাধান**
+
+ধরি, নদীপথের দূরত্ব $d$ কিমি। প্রতিকূলে যেতে সময় লাগে অনুকূলের ৩ গুণ:
+
+$$\frac{d}{12 - v} = 3 \times \frac{d}{12 + v}$$
+
+উভয় পক্ষ থেকে $d$ বাদ দিয়ে আড়গুণন করলে:
+
+```
+12 + v = 3(12 - v)
+12 + v = 36 - 3v
+    4v = 24
+     v = 6
+```
+
+সুতরাং স্রোতের বেগ $= 6$ কিমি/ঘণ্টা।
+
+**যাচাই**
+
+| দিক | বেগ | ১৮ কিমি যেতে সময় |
+|---|---|---|
+| অনুকূলে | $12 + 6 = 18$ কিমি/ঘণ্টা | ১ ঘণ্টা |
+| প্রতিকূলে | $12 - 6 = 6$ কিমি/ঘণ্টা | ৩ ঘণ্টা |
+
+প্রতিকূলের সময় ঠিক ৩ গুণ, তাই উত্তর সঠিক।
+
+**মনে রাখার মতো বিষয়**
+
+- শর্টকাট: প্রতিকূলের সময় অনুকূলের $k$ গুণ হলে $v = u \times \dfrac{k-1}{k+1}$। এখানে $12 \times \dfrac{3-1}{3+1} = 6$।
+- "thrice as long" মানে সময় ৩ গুণ, বেগ ৩ গুণ নয়। বেগের অনুপাত উল্টে যায় (প্রতিকূল : অনুকূল = ১ : ৩)।
 
 # Propositional Logic & Logical Equivalence (5)
 
@@ -3495,195 +4732,6 @@ A -> B                : false only when A = T and B = F
 
 - **$2^n$ rows** for $n$ variables — two variables means four rows, and the rows should be written in a fixed order (TT, TF, FT, FF) so nothing is missed.
 - **Implication is false in exactly one case:** True $\to$ False. Memorising that single fact makes most of these tables quick.
-
-# Speed, Time, Distance & Boats (5)
-
-## 1. A car A starts travelling from a certain point at 8:00 AM with a speed of 60 km/h. Another car B starts from the same point in the same direction at 9:30 AM with a speed of 80 km/h. At what time will car B catch up with car A? *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
-
-   Answer: Car B will catch up with Car A at **2:00 PM**.
-
-   Step-by-Step Solution
-   - **Step 1 — Find the head start of Car A:**
-     - Car A starts at `8:00 AM` and Car B starts at `9:30 AM`, so Car A travels alone for $1\text{ hour } 30\text{ minutes} = 1.5\text{ hours}$.
-     - $\text{Distance covered by Car A} = 60\text{ km/h} \times 1.5\text{ h} = 90\text{ km}$.
-   - **Step 2 — Find the relative speed:**
-     - Since both cars move in the same direction, Car B closes the gap at:
-       $$\text{Relative speed} = 80 - 60 = 20\text{ km/h}$$
-   - **Step 3 — Find the time for Car B to catch up:**
-     - $\text{Time} = \frac{\text{Gap}}{\text{Relative speed}} = \frac{90}{20} = 4.5\text{ hours} = 4\text{ hours } 30\text{ minutes}$.
-   - **Step 4 — Add to Car B's start time:**
-     - $9:30\text{ AM} + 4\text{ hours } 30\text{ minutes} = \mathbf{2:00\text{ PM}}$.
-
-## 2. A boat travels 15 km upstream and 22 km downstream in 5 hr. find out the speed of the stream. *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CMPCT 312 (ET: BIBM)]*
-
-Answer: The speed of the stream is **3 km/h** (and the boat's speed in still water is 8 km/h).
-
-**The two standard formulas**
-
-```
-downstream speed = u + v   (stream helps)
-upstream speed   = u - v   (stream resists)
-   where u = speed of the boat in still water
-         v = speed of the stream
-```
-
-**Step 1 — form the time equation**
-
-   Time $= \dfrac{\text{distance}}{\text{speed}}$, and the two journeys together take 5 hours:
-   $$\frac{15}{u-v} + \frac{22}{u+v} = 5$$
-
-**Step 2 — solve it**
-
-   *A note on the question:* one equation with two unknowns does not have a unique solution in general. The standard exam reading is that **both speeds are whole numbers**, and the numbers 15 and 22 have been chosen to make that work. Under that assumption, $u - v$ should divide 15 and $u + v$ should divide 22. Trying the natural pair:
-
-```
-let u - v = 5   ->  15 / 5  = 3 hours upstream
-    u + v = 11  ->  22 / 11 = 2 hours downstream
-    total = 3 + 2 = 5 hours      <- matches the question exactly
-```
-
-**Step 3 — recover u and v**
-
-   $$u + v = 11, \qquad u - v = 5$$
-
-   Adding: $2u = 16 \implies u = 8$. Subtracting: $2v = 6 \implies \mathbf{v = 3}$.
-
-**Check:**
-
-```
-upstream speed   = 8 - 3 =  5 km/h  ->  15 km takes 3 hours
-downstream speed = 8 + 3 = 11 km/h  ->  22 km takes 2 hours
-total time = 5 hours                    correct
-```
-
-**Points to note**
-
-- **The two reverse formulas** are just as important:
-  $$u = \frac{\text{downstream} + \text{upstream}}{2}, \qquad v = \frac{\text{downstream} - \text{upstream}}{2}$$
-  Here $u = \frac{11+5}{2} = 8$ and $v = \frac{11-5}{2} = 3$.
-- **The boat must be faster than the stream** ($u > v$), otherwise it can never move upstream. Any solution with $u \le v$ must be rejected.
-- The same formulas apply to an aeroplane with a tailwind or headwind.
-
-## 3. An aeroplane started 30 minutes later than the scheduled time from a place 1500 km away from its destination. To reach the destination at the scheduled time the pilot had to increase the speed by 250 km/h. What was the speed of the aeroplane per hour during the journey? *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CMPCT 559 (ET: BIBM)]*
-
-Answer: The speed during the journey was **1000 km/h** (the usual scheduled speed being 750 km/h).
-
-**Step 1 — name the unknown carefully**
-
-   Let the **usual (scheduled) speed** be $x$ km/h. Because the plane left 30 minutes late, it had to fly at $(x + 250)$ km/h to arrive on time.
-
-**Step 2 — build the equation from the lost half hour**
-
-   The faster flight saves exactly the 30 minutes that were lost:
-   $$\frac{1500}{x} - \frac{1500}{x+250} = \frac{1}{2}$$
-
-   *Reading it:* (usual time) − (actual time) $= \frac12$ hour.
-
-**Step 3 — clear the fractions**
-
-   $$1500\left(\frac{(x+250) - x}{x(x+250)}\right) = \frac{1}{2}$$
-   $$\frac{1500 \times 250}{x(x+250)} = \frac{1}{2}$$
-   $$x(x+250) = 2 \times 375000 = 750000$$
-   $$x^2 + 250x - 750000 = 0$$
-
-**Step 4 — solve the quadratic**
-
-   Two numbers with product $-750000$ and sum $+250$: these are $+1000$ and $-750$.
-   $$(x + 1000)(x - 750) = 0 \implies x = -1000 \ \text{or} \ x = 750$$
-
-   Speed cannot be negative, so $x = 750$ km/h.
-
-**Step 5 — answer what was actually asked**
-
-   The question asks for the speed **during the journey**, not the scheduled speed:
-   $$x + 250 = 750 + 250 = \mathbf{1000} \text{ km/h}$$
-
-**Check:**
-
-```
-at the usual 750 km/h : 1500 / 750  = 2.0 hours
-at the actual 1000 km/h: 1500 / 1000 = 1.5 hours
-time saved = 2.0 - 1.5 = 0.5 hour = 30 minutes     correct
-```
-
-**Points to note**
-
-- **The biggest trap in this question** is stopping at 750. Read the final sentence again — it asks for the speed *during the journey*.
-- **Watch the units:** 30 minutes must become $\frac12$ hour, since the distance is in km and the speed in km/h.
-- **Which time is larger?** The slower (usual) speed takes longer, so it must come first in the subtraction. Reversing the order gives a negative result.
-
-## 4. A boat covers 143 km upstream in 13 hours and the same distance downstream in 11 hours. What is the speed (in km/hr) of the boat in still (without stream) water? *[BARC Programmer 04.08.2023 CMPCT 597 (ET: N/A)]*
-
-Answer: The speed of the boat in still water is **12 km/h**.
-
-**Step 1 — find the two journey speeds**
-
-   $$\text{Upstream speed} = \frac{143}{13} = 11 \text{ km/h}$$
-   $$\text{Downstream speed} = \frac{143}{11} = 13 \text{ km/h}$$
-
-   *Note the pleasing design of the numbers:* $143 = 11 \times 13$, so both divisions come out whole.
-
-**Step 2 — use the averaging formula**
-
-   $$u = \frac{\text{downstream} + \text{upstream}}{2} = \frac{13 + 11}{2} = \mathbf{12} \text{ km/h}$$
-
-**Why the average works**
-
-```
-downstream = u + v = 13
-upstream   = u - v = 11
-adding     : 2u = 24  ->  u = 12   (the stream cancels out)
-subtracting:  2v =  2  ->  v =  1   (the boat cancels out)
-```
-
-**Check:** with $u = 12$ and $v = 1$ — downstream $13$ km/h covers 143 km in 11 h; upstream $11$ km/h covers 143 km in 13 h. Both match the question.
-
-**Points to note**
-
-- **The two formulas to memorise:**
-  $$\text{Boat speed } u = \frac{D + U}{2}, \qquad \text{Stream speed } v = \frac{D - U}{2}$$
-- **A shortcut when the distance is the same both ways:** speeds are inversely proportional to the times. Here the times are $13 : 11$, so the speeds are $11 : 13$ — you can read off the ratio without dividing at all.
-- **Common mistake:** averaging the **times** instead of the **speeds**. Speed is not linear in time, so that gives the wrong answer.
-- The **average speed for the whole round trip** is not 12 either; it is the harmonic mean $\frac{2 \times 13 \times 11}{13 + 11} = \frac{286}{24} \approx 11.92$ km/h.
-
-## 5. নৌকার গতিবেগ ঘন্টায় ১৫কিমি ও স্রোতের গতিবেগ ঘন্টায় ৫কিমি। ৩০কিমি গিয়ে ফিরে আসতে মোট সময় কত? *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CMPCT 923 (ET: N/A)]*
-
-Answer: মোট সময় লাগবে **৪.৫ ঘণ্টা** (৪ ঘণ্টা ৩০ মিনিট)।
-
-**ধাপ ১ — দুই দিকের কার্যকর গতিবেগ**
-
-```
-স্থির পানিতে নৌকার বেগ  u = 15 কিমি/ঘণ্টা
-স্রোতের বেগ            v =  5 কিমি/ঘণ্টা
-
-অনুকূলে (downstream)  = u + v = 15 + 5 = 20 কিমি/ঘণ্টা
-প্রতিকূলে (upstream)   = u - v = 15 - 5 = 10 কিমি/ঘণ্টা
-```
-
-**ধাপ ২ — প্রতিটি পথের সময়**
-
-   $$t_1 = \frac{30}{20} = 1.5 \text{ ঘণ্টা (যাওয়ার সময়, অনুকূলে)}$$
-   $$t_2 = \frac{30}{10} = 3 \text{ ঘণ্টা (ফেরার সময়, প্রতিকূলে)}$$
-
-**ধাপ ৩ — মোট সময়**
-
-   $$t = 1.5 + 3 = \mathbf{4.5} \text{ ঘণ্টা} = 4 \text{ ঘণ্টা } 30 \text{ মিনিট}$$
-
-**একটি গুরুত্বপূর্ণ পর্যবেক্ষণ**
-
-   স্রোত না থাকলে ৬০ কিমি যেতে লাগত $\frac{60}{15} = 4$ ঘণ্টা। স্রোত থাকায় লাগছে **৪.৫ ঘণ্টা** — অর্থাৎ **স্রোত সাহায্য করলেও মোট যাত্রায় সময় বেড়ে যায়**। কারণ ধীরগতির প্রতিকূল পথে বেশি সময় কাটে, আর দ্রুতগতির অনুকূল পথে সেই সময়টা পুরোপুরি পুষিয়ে ওঠে না।
-
-**গড় গতিবেগ (হারমোনিক গড়)**
-
-   $$\bar{s} = \frac{2 \times 20 \times 10}{20 + 10} = \frac{400}{30} = 13.33 \text{ কিমি/ঘণ্টা}$$
-
-   লক্ষ্য করুন, এটি $\frac{20+10}{2} = 15$ নয় — **সমান দূরত্বের ক্ষেত্রে গড় গতিবেগ সরল গড় নয়, হারমোনিক গড়**। যাচাই: $\frac{60}{13.33} = 4.5$ ঘণ্টা ✔
-
-**মনে রাখার মতো বিষয়**
-
-- **সরাসরি সূত্র:** সমান দূরত্ব $d$ যাওয়া-আসার মোট সময় $= \dfrac{d}{u+v} + \dfrac{d}{u-v} = \dfrac{2ud}{u^2 - v^2}$। এখানে $\frac{2 \times 15 \times 30}{225-25} = \frac{900}{200} = 4.5$ ঘণ্টা।
-- **সাধারণ ভুল:** দুই গতিবেগের সরল গড় (১৫) নিয়ে $\frac{60}{15} = 4$ ঘণ্টা লিখে ফেলা।
-- **নৌকা স্রোতের চেয়ে ধীর হলে** ($u \le v$) প্রতিকূলে এগোনোই সম্ভব নয় — উত্তরে এটি যাচাই করে নিন।
 
 # Discrete Mathematics & Recurrence Relations (3)
 
@@ -4244,124 +5292,60 @@ Answer: *প্রশ্নপত্রে কেবল “Math: 3 × 5 = 15 Mar
 - **সময় বণ্টন:** ১৫ নম্বরের জন্য সাধারণত ১৫–২০ মিনিট; একটি প্রশ্নে আটকে গেলে পরেরটিতে চলে যান।
 - **যাচাই করুন:** উত্তরটি প্রশ্নের শর্তে ফিরিয়ে বসিয়ে মিলিয়ে নিলে বড় ভুল ধরা পড়ে যায়।
 
-# Numerical Methods & Root Finding (2)
+# Matrix & Determinant (1)
 
-## 1. Determine the root of the given equation x^2 - 3 = 0 for x \in [1, 2] *[BIWTA Assistant Engineer (CSE) 24.02.2023 CMPCT 458 (ET: BUET)]*
+## 1. (৩)(খ) \( A = \begin{bmatrix} 1 & 2 & 3 \\ 1 & 3 & 4 \\ 1 & 4 & 3 \end{bmatrix} \)হলে A<sup>-1</sup> এর মান নির্ণয় করুন। ৮ *[16th NTRCA Lecturer (ICT) (CSE): 2019 (ET: N/A)]*
 
-Answer: The root is $x \approx \mathbf{1.732}$, that is $\sqrt{3}$.
+অথবা
 
-**Step 1 — confirm a root exists in [1, 2]**
+Answer: $A^{-1} = \dfrac{1}{2}\begin{bmatrix} 7 & -6 & 1 \\ -1 & 0 & 1 \\ -1 & 2 & -1 \end{bmatrix}$
 
-   Let $f(x) = x^2 - 3$.
-   $$f(1) = 1 - 3 = -2 < 0, \qquad f(2) = 4 - 3 = 1 > 0$$
+সূত্র
 
-   Since $f$ is continuous and $f(1)\cdot f(2) < 0$, the **Intermediate Value Theorem** guarantees at least one root in $[1, 2]$.
+$$A^{-1} = \frac{1}{|A|}\,\text{adj}(A), \qquad |A| \neq 0$$
 
-**Step 2 — the Bisection Method**
+এখানে $\text{adj}(A)$ হলো সহগুণক (cofactor) ম্যাট্রিক্সের ট্রান্সপোজ। অর্থাৎ আগে নির্ণায়ক, তারপর সহগুণক, তারপর ট্রান্সপোজ, শেষে নির্ণায়ক দিয়ে ভাগ।
 
-   Repeatedly halve the interval, always keeping the half where the sign changes.
+ধাপ ১: নির্ণায়ক $|A|$
 
-```
-iter  a         b         c=(a+b)/2   f(c)        new interval
- 1    1.000000  2.000000  1.500000    -0.750000   [1.5,      2.0     ]
- 2    1.500000  2.000000  1.750000    +0.062500   [1.5,      1.75    ]
- 3    1.500000  1.750000  1.625000    -0.359375   [1.625,    1.75    ]
- 4    1.625000  1.750000  1.687500    -0.152344   [1.6875,   1.75    ]
- 5    1.687500  1.750000  1.718750    -0.045898   [1.71875,  1.75    ]
- 6    1.718750  1.750000  1.734375    +0.008057   [1.71875,  1.734375]
+$$|A| = 1(3\cdot3 - 4\cdot4) - 2(1\cdot3 - 4\cdot1) + 3(1\cdot4 - 3\cdot1)$$
 
-after 6 iterations : x = 1.734375   (true value 1.7320508)
-```
+$$= 1(-7) - 2(-1) + 3(1) = -7 + 2 + 3 = -2$$
 
-   Each step **halves** the error, so the error after $n$ steps is at most $\dfrac{b-a}{2^n} = \dfrac{1}{2^n}$.
+$|A| = -2 \neq 0$, তাই $A^{-1}$ আছে।
 
-**Step 3 — Newton-Raphson, which converges much faster**
+ধাপ ২: সহগুণক নির্ণয়
 
-   $$x_{n+1} = x_n - \frac{f(x_n)}{f'(x_n)} = x_n - \frac{x_n^2-3}{2x_n} = \frac{x_n^2+3}{2x_n}$$
+প্রতিটি উপাদানের সারি ও কলাম বাদ দিয়ে যে $2 \times 2$ নির্ণায়ক থাকে, তার সাথে $(-1)^{i+j}$ চিহ্ন গুণ করতে হয়।
 
-```
-x0 = 1.5
-x1 = (2.25 + 3) / 3.0      = 1.750000
-x2 = (3.0625 + 3) / 3.5    = 1.732143
-x3 = (3.000319 + 3)/3.464286 = 1.7320508   <- correct to 7 decimal places
-```
+| সহগুণক | হিসাব | মান |
+|---|---|---|
+| $A_{11}$ | $+(3\cdot3 - 4\cdot4)$ | $-7$ |
+| $A_{12}$ | $-(1\cdot3 - 4\cdot1)$ | $1$ |
+| $A_{13}$ | $+(1\cdot4 - 3\cdot1)$ | $1$ |
+| $A_{21}$ | $-(2\cdot3 - 3\cdot4)$ | $6$ |
+| $A_{22}$ | $+(1\cdot3 - 3\cdot1)$ | $0$ |
+| $A_{23}$ | $-(1\cdot4 - 2\cdot1)$ | $-2$ |
+| $A_{31}$ | $+(2\cdot4 - 3\cdot3)$ | $-1$ |
+| $A_{32}$ | $-(1\cdot4 - 3\cdot1)$ | $-1$ |
+| $A_{33}$ | $+(1\cdot3 - 2\cdot1)$ | $1$ |
 
-   Three iterations beat twenty bisection steps. Newton-Raphson **roughly doubles the number of correct digits each step** (quadratic convergence), while bisection gains only about one **bit** per step.
+ধাপ ৩: ট্রান্সপোজ করে $\text{adj}(A)$
 
-**Step 4 — check the answer**
+$$\text{adj}(A) = \begin{bmatrix} -7 & 1 & 1 \\ 6 & 0 & -2 \\ -1 & -1 & 1 \end{bmatrix}^{T} = \begin{bmatrix} -7 & 6 & -1 \\ 1 & 0 & -1 \\ 1 & -2 & 1 \end{bmatrix}$$
 
-   $$1.7320508^2 = 2.99999997 \approx 3 \quad \checkmark$$
+ধাপ ৪: নির্ণায়ক দিয়ে ভাগ
 
-**Points to note**
+$$A^{-1} = \frac{1}{-2}\begin{bmatrix} -7 & 6 & -1 \\ 1 & 0 & -1 \\ 1 & -2 & 1 \end{bmatrix} = \begin{bmatrix} \frac{7}{2} & -3 & \frac{1}{2} \\ -\frac{1}{2} & 0 & \frac{1}{2} \\ -\frac{1}{2} & 1 & -\frac{1}{2} \end{bmatrix}$$
 
-- **Bisection:** always converges if the starting signs are opposite, but it is slow. It needs no derivative.
-- **Newton-Raphson:** very fast, but it needs $f'(x)$, needs a good starting guess, and fails if $f'(x_n) = 0$ or if it wanders away from the root.
-- **The other root** is $x = -\sqrt3 \approx -1.732$, which lies outside the given interval $[1, 2]$.
-- This iteration $x_{n+1} = \frac{x_n^2 + a}{2x_n}$ is the classical **Babylonian method** for computing square roots.
+যাচাই
 
-## 2. (ক) কোন একটি সমীকরণের মূল নির্ণয়ের জন্য নিউমেরিক্যাল এনালাইসিসে ব্যবহৃত বিভিন্ন পদ্ধতির নাম লিখুন এবং বাইসেকশান পদ্ধতি ব্যবহার করে সমীকরণটির মূল নির্ণয়ের পদ্ধতি ব্যাখ্যা করুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 CMPCT 1073 (ET: N/A)]*
+$$A \cdot \text{adj}(A) = \begin{bmatrix} -2 & 0 & 0 \\ 0 & -2 & 0 \\ 0 & 0 & -2 \end{bmatrix} = |A|\,I$$
 
-Answer:
+তাই $A \cdot A^{-1} = I$, অর্থাৎ উত্তর সঠিক।
 
-**মূল নির্ণয়ের প্রধান নিউমেরিক্যাল পদ্ধতিসমূহ**
-
-| পদ্ধতি | ভিত্তি | সূত্র | বৈশিষ্ট্য |
-|---|---|---|---|
-| **বাইসেকশন (Bisection)** | ব্র্যাকেটিং | $c = \frac{a+b}{2}$ | ধীর কিন্তু **নিশ্চিত** |
-| **রেগুলা-ফলসি (False Position)** | ব্র্যাকেটিং | $c = \frac{af(b)-bf(a)}{f(b)-f(a)}$ | বাইসেকশনের চেয়ে দ্রুত |
-| **নিউটন-র‌্যাফসন** | ওপেন | $x_{n+1} = x_n - \frac{f(x_n)}{f'(x_n)}$ | সবচেয়ে দ্রুত; অন্তরজ লাগে |
-| **সেক্যান্ট (Secant)** | ওপেন | $x_{n+1} = x_n - f(x_n)\frac{x_n-x_{n-1}}{f(x_n)-f(x_{n-1})}$ | অন্তরজ লাগে না |
-| **ফিক্সড পয়েন্ট ইটারেশন** | ওপেন | $x_{n+1} = g(x_n)$ | সরল, তবে অভিসৃতির শর্ত আছে |
-
-**বাইসেকশন পদ্ধতির কার্যপ্রণালী**
-
-   **মূলনীতি — মধ্যবর্তী মান উপপাদ্য (Intermediate Value Theorem):** $f(x)$ যদি $[a, b]$ ব্যবধিতে অবিচ্ছিন্ন হয় এবং $f(a) \cdot f(b) < 0$ হয় (অর্থাৎ দুই প্রান্তে চিহ্ন বিপরীত), তবে $a$ ও $b$-এর মাঝে অন্তত একটি মূল অবশ্যই আছে।
-
-```
-ধাপ 1 : a ও b এমনভাবে বাছুন যেন f(a) x f(b) < 0 হয়
-ধাপ 2 : মধ্যবিন্দু নির্ণয় করুন  c = (a + b) / 2
-ধাপ 3 : f(c) নির্ণয় করে সিদ্ধান্ত নিন -
-          f(c) = 0            ->  c-ই নির্ণেয় মূল, কাজ শেষ
-          f(a) x f(c) < 0     ->  মূল আছে [a, c] এ  ->  b = c
-          f(c) x f(b) < 0     ->  মূল আছে [c, b] এ  ->  a = c
-ধাপ 4 : |b - a| < epsilon (কাঙ্ক্ষিত নির্ভুলতা) না হওয়া পর্যন্ত
-          ধাপ 2 ও 3 পুনরাবৃত্তি করুন
-```
-
-**উদাহরণ — $f(x) = x^3 - x - 1$, ব্যবধি $[1, 2]$**
-
-```
-f(1) = 1 - 1 - 1 = -1 < 0
-f(2) = 8 - 2 - 1 =  5 > 0     ->  মূল আছে [1, 2] এ
-
-iter   a        b        c        f(c)       নতুন ব্যবধি
- 1     1.0000   2.0000   1.5000   +0.8750    [1.0000, 1.5000]
- 2     1.0000   1.5000   1.2500   -0.2969    [1.2500, 1.5000]
- 3     1.2500   1.5000   1.3750   +0.2246    [1.2500, 1.3750]
- 4     1.2500   1.3750   1.3125   -0.0515    [1.3125, 1.3750]
- 5     1.3125   1.3750   1.3438   +0.0826    [1.3125, 1.3438]
-
-প্রকৃত মূল ~ 1.3247  (ধাপ বাড়ালে আরও কাছে যাবে)
-```
-
-**ত্রুটির হিসাব**
-
-   প্রতি ধাপে ব্যবধি ঠিক **অর্ধেক** হয়, তাই $n$ ধাপ পরে সর্বোচ্চ ত্রুটি:
-   $$E_n \le \frac{b-a}{2^n}$$
-
-   অর্থাৎ $\epsilon$ নির্ভুলতা পেতে প্রয়োজনীয় ধাপসংখ্যা $n \ge \log_2\left(\frac{b-a}{\epsilon}\right)$।
-
-**সুবিধা ও অসুবিধা**
-
-| সুবিধা | অসুবিধা |
-|---|---|
-| অভিসৃতি **সব সময় নিশ্চিত** | **ধীরগতি** — প্রতি ধাপে মাত্র ১ বিট নির্ভুলতা |
-| অন্তরজ $f'(x)$ লাগে না | প্রারম্ভিক ব্র্যাকেট $[a,b]$ খুঁজে বের করতে হয় |
-| ত্রুটির সীমা আগেই জানা যায় | জোড় ঘাতের (double) মূল ধরতে পারে না, কারণ সেখানে চিহ্ন বদলায় না |
-| বাস্তবায়ন খুব সহজ | একাধিক মূল থাকলে কোনটি পাবে তা অনিশ্চিত |
-
-**মনে রাখার মতো বিষয়**
-
-- **ব্র্যাকেটিং বনাম ওপেন পদ্ধতি:** বাইসেকশন ও রেগুলা-ফলসি মূলকে দুই প্রান্তে ঘিরে রাখে, তাই সব সময় কাজ করে; নিউটন-র‌্যাফসন ও সেক্যান্ট দ্রুত, কিন্তু ব্যর্থ হতে পারে।
-- বাস্তব সফটওয়্যারে প্রায়ই **হাইব্রিড** পদ্ধতি (যেমন ব্রেন্টের পদ্ধতি) ব্যবহার করা হয় — নিউটনের গতি ও বাইসেকশনের নিশ্চয়তা একসঙ্গে পেতে।
-- $f(a) \cdot f(b) > 0$ হলে ওই ব্যবধিতে **জোড় সংখ্যক** (সম্ভবত শূন্যটি) মূল আছে — বাইসেকশন তখন প্রয়োগই করা যাবে না।
+মনে রাখুন
+- $|A| = 0$ হলে ম্যাট্রিক্সটি singular (ব্যতিক্রমী), তখন বিপরীত ম্যাট্রিক্স থাকে না।
+- চিহ্নের নিয়ম: $+\;-\;+$, তারপর $-\;+\;-$, তারপর $+\;-\;+$।
+- সবচেয়ে বেশি ভুল হয় ট্রান্সপোজ না করলে। সহগুণক ম্যাট্রিক্সের সারিগুলো $\text{adj}(A)$-তে কলাম হয়।
+- প্রশ্নের শেষের "অথবা" শব্দটি প্রশ্নপত্রের বিকল্প প্রশ্নের চিহ্ন, এটি এই অঙ্কের অংশ নয়।

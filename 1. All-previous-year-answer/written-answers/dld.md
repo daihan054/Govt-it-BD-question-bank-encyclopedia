@@ -1,23 +1,23 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 161 questions
+**Table of Contents** — 10 subtopics · 198 questions
 
-- [Logic Gates & Universal Gates (36)](#logic-gates--universal-gates-36)
-  - [Universal Gates (NAND & NOR) Proofs & Implementation (23)](#universal-gates-nand--nor-proofs--implementation-23)
-  - [Basic Logic Gates, Boolean Circuits & Digital Fundamentals (13)](#basic-logic-gates-boolean-circuits--digital-fundamentals-13)
-- [Number Systems & Base Conversions (26)](#number-systems--base-conversions-26)
-- [Karnaugh Map (K-Map) (24)](#karnaugh-map-k-map-24)
-  - [Karnaugh Map Simplification (21)](#karnaugh-map-simplification-21)
+- [Logic Gates & Universal Gates (42)](#logic-gates--universal-gates-42)
+  - [Universal Gates (NAND & NOR) Proofs & Implementation (28)](#universal-gates-nand--nor-proofs--implementation-28)
+  - [Basic Logic Gates, Boolean Circuits & Digital Fundamentals (14)](#basic-logic-gates-boolean-circuits--digital-fundamentals-14)
+- [Combinational Circuits (Adders, Encoders, MUX) (34)](#combinational-circuits-adders-encoders-mux-34)
+  - [Multiplexers, Decoders & Displays (18)](#multiplexers-decoders--displays-18)
+  - [Adders & Custom Combinational Logic Design (16)](#adders--custom-combinational-logic-design-16)
+- [Number Systems & Base Conversions (31)](#number-systems--base-conversions-31)
+- [Karnaugh Map (K-Map) (29)](#karnaugh-map-k-map-29)
+  - [Karnaugh Map Simplification (26)](#karnaugh-map-simplification-26)
   - [Miscellaneous Off-Topic Content (3)](#miscellaneous-off-topic-content-3)
-- [Combinational Circuits (Adders, Encoders, MUX) (24)](#combinational-circuits-adders-encoders-mux-24)
-  - [Adders & Custom Combinational Logic Design (12)](#adders--custom-combinational-logic-design-12)
-  - [Multiplexers, Decoders & Displays (12)](#multiplexers-decoders--displays-12)
-- [Boolean Algebra & De Morgan’s Theorem (19)](#boolean-algebra--de-morgans-theorem-19)
-- [Sequential Circuits (Latches & Flip-Flops) (18)](#sequential-circuits-latches--flip-flops-18)
-  - [Counters & Clock Circuits (8)](#counters--clock-circuits-8)
-  - [Latch vs Flip-Flop Fundamentals (7)](#latch-vs-flip-flop-fundamentals-7)
+- [Boolean Algebra & De Morgan’s Theorem (24)](#boolean-algebra--de-morgans-theorem-24)
+- [Sequential Circuits (Latches & Flip-Flops) (21)](#sequential-circuits-latches--flip-flops-21)
+  - [Counters & Clock Circuits (10)](#counters--clock-circuits-10)
+  - [Latch vs Flip-Flop Fundamentals (8)](#latch-vs-flip-flop-fundamentals-8)
   - [Combinational vs Sequential Circuits Comparison (3)](#combinational-vs-sequential-circuits-comparison-3)
-- [Logic Families (TTL vs CMOS) (6)](#logic-families-ttl-vs-cmos-6)
-- [2's Complement & Binary Arithmetic (4)](#2s-complement--binary-arithmetic-4)
+- [Logic Families (TTL vs CMOS) (7)](#logic-families-ttl-vs-cmos-7)
+- [2's Complement & Binary Arithmetic (6)](#2s-complement--binary-arithmetic-6)
 - [Number Systems & Codes (3)](#number-systems--codes-3)
 - [Finite State Machines (FSM) (1)](#finite-state-machines-fsm-1)
 
@@ -25,9 +25,9 @@
 
 ---
 
-# Logic Gates & Universal Gates (36)
+# Logic Gates & Universal Gates (42)
 
-## Universal Gates (NAND & NOR) Proofs & Implementation (23)
+## Universal Gates (NAND & NOR) Proofs & Implementation (28)
 
 ### 1. Draw the circuit schematic diagrams to build an Exclusive-OR (XOR) logic function using only universal NAND gates. *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
 
@@ -1524,7 +1524,305 @@ Answer:
 
 - **Why NAND matters:** NAND is a **universal gate** — any logic function (NOT, AND, OR, XOR, flip-flops) can be built using only NAND gates, so being able to build NAND from basic components means any digital circuit can be built.
 
-## Basic Logic Gates, Boolean Circuits & Digital Fundamentals (13)
+### 24. 3.(b) ডিজিটাল লজিক ডিজাইনের ক্ষেত্রে ২ টি ইউনিভার্সাল গেইটের নাম লিখুন । *[EGCB Sub-Assistant Engineer (ICT) 2022 (ET: BUET)]*
+
+Answer: (Answered in English, as required for IT topics.) The two universal gates are the `NAND` gate and the `NOR` gate.
+
+A `universal gate` is a gate that can build every other logic gate (NOT, AND, OR, XOR, XNOR) by itself. So a whole digital circuit can be made with only NAND gates, or with only NOR gates.
+
+The two universal gates
+
+| Gate | Meaning | Boolean expression | Output is 1 when |
+|---|---|---|---|
+| `NAND` | NOT + AND | `Y = (A . B)'` | at least one input is 0 |
+| `NOR` | NOT + OR | `Y = (A + B)'` | all inputs are 0 |
+
+Truth table
+
+```
+ A  B | NAND  NOR
+ -----+-----------
+ 0  0 |  1     1
+ 0  1 |  1     0
+ 1  0 |  1     0
+ 1  1 |  0     0
+```
+
+Why they are called universal
+- With one gate type we can make `NOT`, `AND` and `OR`. Every Boolean function can be written with these three, so every circuit can be built.
+- Example: tie both inputs of a NAND together and it becomes a NOT gate: `(A . A)' = A'`. The same trick works with NOR: `(A + A)' = A'`.
+
+Points to note
+- `AND`, `OR` and `NOT` are the basic gates. They are not universal, because none of them alone can make all the others.
+- Chip makers like NAND and NOR because one gate type is cheap and easy to fabricate in large numbers.
+
+### 25. What is a Universal Gate? Prove that the NAND Gate is a Universal Gate. *[Combined Bank Assistant Programmer 17.01.2026]*
+
+Answer: A universal gate is a logic gate that can build every other gate, so any Boolean function can be made with this one type of gate only. NAND and NOR are the two universal gates.
+
+What we have to prove
+- Every Boolean function can be written with only three operations: NOT, AND and OR.
+- So if NAND alone can make NOT, AND and OR, then NAND can make any circuit. That is the whole proof.
+
+The NAND gate
+```
+Y = (A . B)'          output is 0 only when both inputs are 1
+```
+
+(i) NOT gate from NAND (1 gate)
+
+Join the two inputs together.
+```
+Y = (A . A)' = A'
+
+A ---+---|‾‾\
+     |   |   )o--- A'
+     +---|__/
+```
+
+(ii) AND gate from NAND (2 gates)
+
+Make NAND first, then invert it with a second NAND.
+```
+Y = ((A . B)')' = A . B
+
+A ---|‾‾\   (A.B)'  +--|‾‾\
+     |   )o---------|  |   )o--- A . B
+B ---|__/           +--|__/
+```
+
+(iii) OR gate from NAND (3 gates)
+
+Invert both inputs, then NAND them. De Morgan's law gives OR.
+```
+Y = (A' . B')' = (A')' + (B')' = A + B
+
+A ---+--|‾‾\
+     |  |   )o--- A' ---|‾‾\
+     +--|__/            |   )o--- A + B
+B ---+--|‾‾\            |  |
+     |  |   )o--- B' ---|__/
+     +--|__/
+```
+
+Check with a truth table
+
+| A | B | A' = (A.A)' | B' = (B.B)' | ((A.B)')' = AND | (A'.B')' = OR |
+|---|---|---|---|---|---|
+| 0 | 0 | 1 | 1 | 0 | 0 |
+| 0 | 1 | 1 | 0 | 0 | 1 |
+| 1 | 0 | 0 | 1 | 0 | 1 |
+| 1 | 1 | 0 | 0 | 1 | 1 |
+
+The last two columns are exactly the AND and OR truth tables. So NOT, AND and OR are all made from NAND only. Hence NAND is a universal gate (proved).
+
+Points to note
+- Gates needed: NOT = 1, AND = 2, OR = 3, NOR = 4, XOR = 4 NAND gates.
+- Any sum-of-products circuit (AND-OR) can be changed directly to NAND-NAND. Example: `AB + CD = ((AB)' . (CD)')'`.
+- Benefit: a factory or a chip needs only one type of gate, so the design is simpler and cheaper.
+- AND, OR and NOT are basic gates. No single one of them is universal: AND and OR cannot invert, and NOT cannot join two inputs.
+
+### 26. 2 (b)Explain properties of universal gates. How an XOR gate can be implemented using NAND gates? Explain with the appropriate figures. 6 *[46th BCS Computer Science (971) (ET: BPSC)]*
+
+Answer: A universal gate is a gate that can make every other logic gate by itself. NAND and NOR are the two universal gates. An XOR gate can be made with four 2-input NAND gates.
+
+Properties of universal gates
+- Functionally complete: any Boolean function can be built with only NAND gates or only NOR gates.
+- They can make the three basic gates NOT, AND and OR, so they can make everything else.
+- Tying the two inputs together makes a NOT gate: `(A·A)' = A'` and `(A+A)' = A'`.
+- They are commutative, `(A·B)' = (B·A)'`, but not associative, `((A·B)'·C)'` is not equal to `(A·(B·C)')'`.
+- Only one type of IC is needed for a full circuit, so the design is cheaper and simpler to build.
+
+Basic gates from NAND
+```
+NOT :  A --+--[NAND]-- A'              (both inputs are A)
+           +
+AND :  A, B --[NAND]-- (AB)' --[NAND as NOT]-- AB
+OR  :  A --[NAND as NOT]-- A' --+
+                                [NAND]-- (A'·B')' = A + B
+       B --[NAND as NOT]-- B' --+
+```
+
+XOR using NAND gates
+
+The XOR function is `F = A ⊕ B = AB' + A'B`.
+```
+ A ---+-------------------+
+      |                   [NAND 2]--- P ---+
+      |            +------+                |
+      +--[NAND 1]--+  N                    [NAND 4]--- F = A XOR B
+      +--          |                       |
+      |            +------+                |
+      |                   [NAND 3]--- Q ---+
+ B ---+-------------------+
+```
+NAND 1 takes A and B. Its output N goes to both NAND 2 and NAND 3.
+
+Working
+```
+N = (A·B)'
+P = (A·N)'
+Q = (B·N)'
+F = (P·Q)' = P' + Q'
+           = A·N + B·N
+           = A·(A' + B') + B·(A' + B')
+           = AB' + A'B  = A XOR B
+```
+
+Truth table
+
+| A | B | N = (AB)' | P = (AN)' | Q = (BN)' | F = (PQ)' |
+|---|---|---|---|---|---|
+| 0 | 0 | 1 | 1 | 1 | 0 |
+| 0 | 1 | 1 | 1 | 0 | 1 |
+| 1 | 0 | 1 | 0 | 1 | 1 |
+| 1 | 1 | 0 | 1 | 1 | 0 |
+
+The last column is the XOR output: it is 1 only when A and B are different.
+
+Points to note
+- XOR needs 4 NAND gates. XNOR needs one more NAND as a NOT, so 5.
+- XOR itself is not a universal gate.
+- Name the outputs N, P, Q in the figure and show each step, because the marks are for the proof as well as the figure.
+
+### 27. What are universal gates? Draw AND, OR and NOT gates by using universal gates. *[BPSC Technical (Computer technology) 2025 (ET: BPSC)]*
+
+Answer: A universal gate is a gate that can make every other logic gate without the help of any other type of gate. `NAND` and `NOR` are the two universal gates.
+
+Why they are called universal
+- Any Boolean function can be written with only AND, OR and NOT.
+- NAND alone can make AND, OR and NOT. NOR alone can also make all three.
+- So with only NAND gates (or only NOR gates) we can build any digital circuit.
+
+(a) Using NAND gates only
+
+NOT gate: join the two inputs together (1 NAND)
+```
+A ---+---+------+
+     |   | NAND |o---- (A.A)' = A'
+     +---+------+
+```
+
+AND gate: NAND followed by a NAND used as NOT (2 NANDs)
+```
+A -------+------+            +---+------+
+         | NAND |o-- (AB)' --+   | NAND |o---- ((AB)')' = AB
+B -------+------+            +---+------+
+```
+
+OR gate: invert both inputs, then NAND them (3 NANDs)
+```
+A ---+---+------+
+     |   | NAND |o--- A' ---+------+
+     +---+------+           |      |
+                            | NAND |o---- (A'.B')' = A + B
+B ---+---+------+           |      |
+     |   | NAND |o--- B' ---+------+
+     +---+------+
+```
+
+(b) Using NOR gates only
+
+NOT gate: join the two inputs together (1 NOR)
+```
+A ---+---+-----+
+     |   | NOR |o---- (A + A)' = A'
+     +---+-----+
+```
+
+OR gate: NOR followed by a NOR used as NOT (2 NORs)
+```
+A -------+-----+              +---+-----+
+         | NOR |o-- (A+B)' ---+   | NOR |o---- ((A+B)')' = A + B
+B -------+-----+              +---+-----+
+```
+
+AND gate: invert both inputs, then NOR them (3 NORs)
+```
+A ---+---+-----+
+     |   | NOR |o--- A' ---+-----+
+     +---+-----+           |     |
+                           | NOR |o---- (A' + B')' = A.B
+B ---+---+-----+           |     |
+     |   | NOR |o--- B' ---+-----+
+     +---+-----+
+```
+(`o` at the output means the small inversion bubble.)
+
+Number of gates needed
+
+| Gate to make | NAND gates | NOR gates |
+|---|---|---|
+| NOT | 1 | 1 |
+| AND | 2 | 3 |
+| OR | 3 | 2 |
+
+Proof of the OR (from NAND) and AND (from NOR): De Morgan's law
+```
+(A'.B')'   = A'' + B'' = A + B
+(A' + B')' = A''.B''   = A.B
+```
+
+Points to note
+- XOR and XNOR are not universal, because they alone cannot make AND or OR.
+- Universal gates are useful in practice because a factory can make a whole circuit from one type of gate, which is cheaper and simpler.
+
+### 28. ৪(খ) NAND gate এর সার্বজনীনতা প্রমাণ করুন ৪ *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+Answer: (Answered in English, as required for IT topics.) A gate is universal if every logic circuit can be built with that gate alone. Any circuit can be made from NOT, AND and OR. So if we build these three with only NAND gates, the NAND gate is proved universal.
+
+NAND gate: `Y = (A.B)'`
+
+| A | B | (A.B)' |
+|---|---|---|
+| 0 | 0 | 1 |
+| 0 | 1 | 1 |
+| 1 | 0 | 1 |
+| 1 | 1 | 0 |
+
+(i) NOT gate from NAND (1 gate)
+```
+        +------+
+ A --+--|      |
+     |  | NAND |o---- Y = (A.A)' = A'
+     +--|      |
+        +------+
+```
+- Join both inputs together. Because `A.A = A`, the output is `A'`.
+
+(ii) AND gate from NAND (2 gates)
+```
+ A ----|      |  (A.B)'     |      |
+       | NAND |o---------+--| NAND |o---- Y = ((A.B)')' = A.B
+ B ----|      |          +--|      |
+```
+- The first gate gives `(A.B)'`. The second gate works as NOT and removes the bar.
+
+(iii) OR gate from NAND (3 gates)
+```
+ A --+--| NAND |o---- A' ----|      |
+     +--|      |             | NAND |o---- Y = (A'.B')' = A + B
+ B --+--| NAND |o---- B' ----|      |
+     +--|      |
+```
+- First invert `A` and `B`, then NAND them. By De Morgan's law, `(A'.B')' = A + B`.
+
+Check with a truth table
+
+| A | B | NOT: (A.A)' | AND: ((A.B)')' | OR: (A'.B')' |
+|---|---|---|---|---|
+| 0 | 0 | 1 | 0 | 0 |
+| 0 | 1 | 1 | 0 | 1 |
+| 1 | 0 | 0 | 0 | 1 |
+| 1 | 1 | 0 | 1 | 1 |
+
+The columns match NOT A, `A.B` and `A + B`. So NOT, AND and OR can all be made from NAND alone, and any circuit can be made from these three. Hence NAND is a universal gate (proved).
+
+Points to note
+- Number of NAND gates: NOT = 1, AND = 2, OR = 3, XOR = 4, NOR = 4.
+- NOR is the other universal gate. AND, OR and NOT are not universal alone.
+
+## Basic Logic Gates, Boolean Circuits & Digital Fundamentals (14)
 
 ### 1. NOR গেইট এর দুটি ইনপুট a, b হলে আউটপুট x কত? *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
 
@@ -2285,7 +2583,2277 @@ Answer:
 
 **One-line summary:** digital systems are **more accurate, noise-resistant, programmable, easy to store and integrate**, which is why almost all modern electronics is digital, while analog circuits remain at the input and output ends.
 
-# Number Systems & Base Conversions (26)
+### 14. (৩)(ক) মৌলিক লজিক গেইট সমূহ চিত্রসহ বর্ণনা করুন। *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+Answer: (Answered in English, as required for IT topics.) A logic gate is an electronic circuit that takes one or more binary inputs (0 or 1) and gives one binary output. There are three basic logic gates: `AND`, `OR` and `NOT`. All other gates can be made from these three.
+
+(a) OR gate
+- Work: the output is 1 if any one input is 1. The output is 0 only when all inputs are 0.
+- Equation: `Y = A + B` (logical addition).
+- Like two switches in parallel: the lamp is on if any one switch is on.
+```
+        ___                     A  B | Y
+ A ----\   \                    -----+---
+        \   \                   0  0 | 0
+         |   >---- Y = A + B    0  1 | 1
+        /   /                   1  0 | 1
+ B ----/___/                    1  1 | 1
+
+ Switch circuit:      +---[A]---+
+        Battery ------+         +------ Lamp
+                      +---[B]---+
+```
+
+(b) AND gate
+- Work: the output is 1 only when all inputs are 1. If any input is 0, the output is 0.
+- Equation: `Y = A . B` (logical multiplication).
+- Like two switches in series: the lamp is on only if both switches are on.
+```
+       +-----.                  A  B | Y
+ A ----|      \                 -----+---
+       |       )---- Y = A.B    0  0 | 0
+ B ----|      /                 0  1 | 0
+       +-----'                  1  0 | 0
+                                1  1 | 1
+
+ Switch circuit:  Battery ---[A]---[B]--- Lamp
+```
+
+(c) NOT gate (inverter)
+- Work: the output is the opposite of the input. It has only one input.
+- Equation: `Y = A'` (A bar, complement).
+```
+       |\                       A | Y
+ A ----| >o---- Y = A'          --+---
+       |/                       0 | 1
+                                1 | 0
+
+ The small circle (o) means "inverted".
+```
+
+Comparison
+
+| Point | OR | AND | NOT |
+|---|---|---|---|
+| Number of inputs | 2 or more | 2 or more | Only 1 |
+| Equation | `A + B` | `A . B` | `A'` |
+| Output is 1 when | At least one input is 1 | All inputs are 1 | The input is 0 |
+| Switch circuit | Parallel | Series | Switch across the lamp |
+| Common TTL chip | 7432 | 7408 | 7404 |
+
+Example: a bank vault opens only if the manager's key AND the officer's key are both turned (AND gate). A fire alarm rings if the smoke sensor OR the heat sensor is on (OR gate).
+
+Points to note
+- `NAND` and `NOR` are called universal gates, not basic gates. `XOR` and `XNOR` are special gates.
+- For n inputs the truth table has 2^n rows. A 3-input gate has 8 rows.
+
+# Combinational Circuits (Adders, Encoders, MUX) (34)
+
+## Multiplexers, Decoders & Displays (18)
+
+### 1. What is the difference between a Multiplexer and a Demultiplexer? Explain one practical application of each in digital systems. *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
+
+Answer: A `multiplexer (MUX)` selects one of many inputs and sends it to a single output. A `demultiplexer (DEMUX)` takes one input and sends it to one of many outputs. They are exact opposites, and both are controlled by `select lines`.
+
+   Multiplexer — many to one
+   ```
+      I0 ---|\
+      I1 ---| \
+      I2 ---|  |--- Y        Y = one of I0..I3, chosen by S1 S0
+      I3 ---| /
+            |/
+             |  |
+            S1  S0
+
+      For n select lines : 2^n data inputs, 1 output
+   ```
+   ```
+   Y = S1'S0'.I0 + S1'S0.I1 + S1S0'.I2 + S1S0.I3
+   ```
+   ```
+   S1  S0 | Y
+   -------+----
+   0   0  | I0
+   0   1  | I1
+   1   0  | I2
+   1   1  | I3
+   ```
+
+   Demultiplexer — one to many
+   ```
+                 /|--- Y0
+                / |--- Y1
+      D -------|  |--- Y2      D goes to ONE output, chosen by S1 S0
+                \ |--- Y3
+                 \|
+             |  |
+            S1  S0
+
+      For n select lines : 1 input, 2^n outputs
+   ```
+   ```
+   Y0 = S1'S0'.D    Y1 = S1'S0.D    Y2 = S1S0'.D    Y3 = S1S0.D
+   ```
+
+   Difference
+
+   | Point | Multiplexer | Demultiplexer |
+   |---|---|---|
+   | Function | Many inputs to one output | One input to many outputs |
+   | Data lines | 2^n inputs, 1 output | 1 input, 2^n outputs |
+   | Also called | Data selector | Data distributor |
+   | Select lines | Choose which input passes | Choose which output receives |
+   | Common types | 2:1, 4:1, 8:1, 16:1 | 1:2, 1:4, 1:8, 1:16 |
+   | Converts | Parallel to serial | Serial to parallel |
+   | Equivalent to | — | A decoder with an enable line |
+
+   Practical applications
+   - `Multiplexer` — in telephone/data communication, many subscriber lines share one trunk line; the MUX picks one channel at a time onto it. Inside a CPU it selects which register feeds the ALU.
+   - `Demultiplexer` — at the far end of that trunk line, it sends each channel back to the correct subscriber; in a computer it (as a decoder) takes an address and enables exactly one memory chip.
+
+   ```
+   A MULTIPLEXER and a DEMULTIPLEXER are always used as a pair
+
+     D0 --\                                                  /-- Y0
+     D1 ---\                                                /--- Y1
+     D2 ---/   [ MUX ]  ==== ONE shared line ====  [ DEMUX ] \--- Y2
+     D3 --/      4:1                                   1:4    \-- Y3
+                   ^                                      ^
+                   |                                      |
+              select S1 S0                           select S1 S0
+                   |                                      |
+                   +-------- same select value -----------+
+
+   4 sources   ->   one line   ->   4 destinations
+   ```
+
+   - The pair is always used together: the **MUX combines** many channels onto one line, and the **DEMUX separates** them again at the other end. Both must be given the **same select value at the same time**, or the data arrives at the wrong destination.
+   - The pair is always used together: the MUX combines many channels onto one line, and the DEMUX separates them again at the other end. Both must be given the same select value at the same time.
+
+   What a multiplexer does
+   ![A multiplexer with several data inputs, a set of select lines and one output, the select lines choosing which input is connected through to the output](images/multiplexer-gfg.webp)
+
+   *A **MUX** is many-to-one: 2ⁿ data inputs, n select lines, one output. A **DEMUX** is the mirror image — one input, n select lines, 2ⁿ outputs. MUX gathers, DEMUX distributes. (Diagram: GeeksforGeeks, "Multiplexers in Digital Logic".)*
+
+### 2. Multiplexing: *[Titas Gas Assistant Engineer (CSE) 24.05.2024 CMPCT 418 (ET: BUET)]*
+```
+          +-----------+
+    A ---|>|---| I_3       |
+          | I_2  4x1  |--- F(A, B, C)
+    1 --------| I_1  MUX  |
+    0 --------| I_0       |
+          +-----------+
+                 |  |
+                 B  C
+                 |  |
+                S_1 S_0
+```
+
+   Answer: The circuit is a `4x1 multiplexer` with
+   ```
+      S1 = B  ,  S0 = C          (the two selection lines)
+      I0 = 0
+      I1 = 1
+      I2 = A'      (A through an inverter)
+      I3 = A'
+   ```
+
+   The general 4x1 MUX equation
+   ```
+   F = S1'S0'.I0 + S1'S0.I1 + S1S0'.I2 + S1S0.I3
+   ```
+
+   Substituting the given connections
+   ```
+   F = B'C'.(0) + B'C.(1) + BC'.(A') + BC.(A')
+
+     = 0 + B'C + A'BC' + A'BC
+
+     = B'C + A'B(C' + C)
+
+     = B'C + A'B                    since C' + C = 1
+   ```
+   ```
+   F(A, B, C) = B'C + A'B
+   ```
+
+   Truth table
+   ```
+   A  B  C | selected input | F
+   --------+----------------+---
+   0  0  0 | I0 = 0         | 0
+   0  0  1 | I1 = 1         | 1
+   0  1  0 | I2 = A' = 1    | 1
+   0  1  1 | I3 = A' = 1    | 1
+   1  0  0 | I0 = 0         | 0
+   1  0  1 | I1 = 1         | 1
+   1  1  0 | I2 = A' = 0    | 0
+   1  1  1 | I3 = A' = 0    | 0
+   ```
+   ```
+   F = Sigma m(1, 2, 3, 5)
+   ```
+
+   Check against the simplified expression
+   ```
+   B'C  is 1 at rows 001 and 101  -> m1, m5
+   A'B  is 1 at rows 010 and 011  -> m2, m3
+
+   F = m1 + m2 + m3 + m5           matches the table
+   ```
+
+   - How to read any MUX-based circuit: the `select lines carry the higher-order variables`, and the data inputs are the residues of the function for each select combination — 0, 1, the remaining variable, or its complement. Writing the four residues down and expanding the standard MUX equation gives the function in one step. <!-- verify -->
+
+### 3. একটি 2:4 ডিকোডার ও একটি OR গেট ব্যবহার করে একটি হাফ এডার ডিজাইন কর। *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 CMPCT 382 (ET: BUET)]*
+
+Answer: (Answered in English, as required for IT topics.) A `half adder` adds two bits A and B, producing
+   ```
+   Sum   = A (+) B = A'B + AB'   = Sigma m(1, 2)
+   Carry = A . B                  = Sigma m(3)
+   ```
+
+   A `2:4 decoder` takes 2 inputs and activates exactly one of its 4 outputs — each output is one minterm of the two inputs.
+   ```
+      A  B | D0    D1    D2    D3
+      -----+-----------------------
+      0  0 |  1     0     0     0        D0 = A'B'
+      0  1 |  0     1     0     0        D1 = A'B
+      1  0 |  0     0     1     0        D2 = AB'
+      1  1 |  0     0     0     1        D3 = AB
+   ```
+
+   Design
+   - Since the decoder already produces every minterm, the function is built simply by OR-ing the minterms it needs.
+   ```
+   Sum   = m1 + m2 = D1 + D2        -> one OR gate
+   Carry = m3      = D3             -> taken directly, no gate needed
+   ```
+
+   Circuit
+   ```
+                +-----------------+
+                |                 |--- D0 = A'B'   (not used)
+      A --------|                 |
+                |   2:4 Decoder   |--- D1 = A'B  ---+
+      B --------|                 |                 |---|\
+                |                 |--- D2 = AB'  ---+   | )--- Sum
+                |                 |                     |/
+                |                 |--- D3 = AB  ------------- Carry
+                +-----------------+
+   ```
+
+   Verification
+   ```
+   A  B | D0 D1 D2 D3 | Sum = D1+D2 | Carry = D3
+   -----+-------------+-------------+-----------
+   0  0 |  1  0  0  0 |      0      |     0
+   0  1 |  0  1  0  0 |      1      |     0
+   1  0 |  0  0  1  0 |      1      |     0
+   1  1 |  0  0  0  1 |      0      |     1
+   ```
+   - This matches the half adder truth table exactly.
+
+   - Points to note: a decoder is a `minterm generator`, so any combinational function of n variables can be built from an n-to-2^n decoder plus one OR gate per output. Only `one OR gate` was needed here because the Carry is a single minterm.
+   - If the decoder has `active-low` outputs, a NAND gate is used in place of the OR gate.
+
+### 4. Design 6 \times 1 MUX by using 2 \times 1 MUX *[BIWTA Assistant Engineer (CSE) 24.02.2023 CMPCT 460 (ET: BUET)]*
+
+Answer: A `6x1 MUX` selects one of six inputs. It needs `3 select lines` (since 2^2 = 4 is too few and 2^3 = 8 covers 6), of which two combinations stay unused.
+
+   Requirement
+   ```
+      Inputs      : I0 I1 I2 I3 I4 I5
+      Select lines: S2 S1 S0
+      Output      : Y
+   ```
+
+   Design using a tree of 2x1 MUX gates
+   ```
+   Stage 1 : pair the inputs, both controlled by S0
+   Stage 2 : pair those results, controlled by S1
+   Stage 3 : pick between the two halves, controlled by S2
+   ```
+   ```
+      I0 ---|\
+            | M1 |--- P0 ---|\
+      I1 ---|/              | M4 |--- Q0 ---|\
+             S0             |/               |
+      I2 ---|\              S1               | M6 |--- Y
+            | M2 |--- P1 ---|                |/
+      I3 ---|/                               |
+             S0                              |
+                                             |
+      I4 ---|\                               |
+            | M3 |--- Q1 --------------------+
+      I5 ---|/                              S2
+             S0
+   ```
+   - `M1, M2, M3` are stage-1 2x1 MUX gates, all selected by `S0`.
+   - `M4` is a 2x1 MUX selected by `S1`, choosing between P0 and P1.
+   - `M6` is the final 2x1 MUX selected by `S2`, choosing between Q0 (the first four inputs) and Q1 (the last two).
+
+   Selection table
+   ```
+   S2 S1 S0 | selected input
+   ---------+---------------
+    0  0  0 |   I0
+    0  0  1 |   I1
+    0  1  0 |   I2
+    0  1  1 |   I3
+    1  x  0 |   I4
+    1  x  1 |   I5
+   ```
+   - When `S2 = 1`, S1 is a don't-care, because only I4 and I5 remain and S0 alone distinguishes them.
+
+   Gate count
+   ```
+      Stage 1 : 3 MUX  (M1, M2, M3)
+      Stage 2 : 1 MUX  (M4)
+      Stage 3 : 1 MUX  (M6)
+      -----------------------
+      Total   : 5 two-to-one multiplexers
+   ```
+
+   - General rule: an `N x 1` MUX built from 2x1 MUX gates needs `N - 1` of them, so 6 - 1 = 5, which matches.
+   - The same tree, extended by one more 2x1 MUX in stage 2, gives a full 8x1 MUX using 7 two-to-one multiplexers.
+
+### 5. একটি 4:1 Multiplexer এর Logic Diagram অঙ্কন করে দেখান? *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 CMPCT 697 (ET: DPI)]*
+
+Answer: (Answered in English, as required for IT topics.) A `4:1 multiplexer` has four data inputs `I0-I3`, two selection lines `S1 S0`, and one output `Y`. The select value decides which input reaches the output.
+
+    Boolean expression
+    ```
+    Y = S1'S0'.I0 + S1'S0.I1 + S1S0'.I2 + S1S0.I3
+    ```
+
+    Function table
+    ```
+    S1  S0 |  Y
+    -------+-----
+     0   0 |  I0
+     0   1 |  I1
+     1   0 |  I2
+     1   1 |  I3
+    ```
+
+    Logic diagram
+    ```
+       I0 -------------------|‾‾\
+       S1' ------------------|    )----- S1'S0'I0 ---+
+       S0' ------------------|___/                   |
+                                                     |
+       I1 -------------------|‾‾\                    |
+       S1' ------------------|    )----- S1'S0 I1 ---+
+       S0  ------------------|___/                   |
+                                                     |---|\
+       I2 -------------------|‾‾\                    |   | )--- Y
+       S1  ------------------|    )----- S1 S0'I2 ---+---|/
+       S0' ------------------|___/                   |  (4-input OR)
+                                                     |
+       I3 -------------------|‾‾\                    |
+       S1  ------------------|    )----- S1 S0 I3 ---+
+       S0  ------------------|___/
+
+       S1 ---|>o--- S1'          S0 ---|>o--- S0'
+    ```
+
+    Symbol
+    ```
+       I0 ---|\
+       I1 ---| \
+       I2 ---|  |--- Y
+       I3 ---| /
+             |/
+              |  |
+             S1  S0
+    ```
+
+    Components
+    ```
+       2 inverters        : produce S1' and S0'
+       4 three-input AND  : one per data input, enabled by its select combination
+       1 four-input OR    : combines them, since only one AND can be 1 at a time
+    ```
+
+    How it works
+    - The two inverters give both true and complemented select signals.
+    - Each AND gate is enabled by exactly one combination of `S1 S0`. For `S1S0 = 10`, only the third AND gate has both select conditions satisfied, so it passes I2 while the other three AND gates output 0.
+    - The OR gate therefore carries whichever single input was selected.
+
+    - Uses: data selection in a CPU, sharing one transmission line among several sources, parallel-to-serial conversion, and implementing any Boolean function of 3 variables directly from its truth table.
+
+   4:1 মাল্টিপ্লেক্সার
+   ![A multiplexer with four data inputs, two select lines and a single output, the select combination deciding which input reaches the output](images/multiplexer-gfg.webp)
+
+   *দুটি সিলেকশন লাইনের চারটি সমন্বয় (00, 01, 10, 11) চারটি ইনপুটের ঠিক একটিকে আউটপুটে পাঠায়। সূত্র: Y = S̄₁S̄₀I₀ + S̄₁S₀I₁ + S₁S̄₀I₂ + S₁S₀I₃। (Diagram: GeeksforGeeks, "Multiplexers in Digital Logic".)*
+
+### 6. Design a 8\times 1 MUX and explain working procedure. *[Microcredit Regulatory Authority (MRA) Assistant Maintenance Engineer 2022 CMPCT 720 (ET: N/A)]*
+
+Answer: An `8x1 multiplexer` selects one of eight data inputs `I0-I7` and passes it to a single output `Y`. It needs `3 selection lines` `S2 S1 S0`, since 2^3 = 8.
+
+    Boolean expression
+    ```
+    Y = S2'S1'S0'.I0 + S2'S1'S0.I1 + S2'S1S0'.I2 + S2'S1S0.I3
+      + S2S1'S0'.I4  + S2S1'S0.I5  + S2S1S0'.I6  + S2S1S0.I7
+    ```
+
+    Function table
+    ```
+    S2 S1 S0 | Y
+    ---------+----
+     0  0  0 | I0
+     0  0  1 | I1
+     0  1  0 | I2
+     0  1  1 | I3
+     1  0  0 | I4
+     1  0  1 | I5
+     1  1  0 | I6
+     1  1  1 | I7
+    ```
+
+    Logic diagram
+    ```
+       I0 ---|‾‾\
+       S2'---|    )--- T0 ---+
+       S1'---|    |          |
+       S0'---|___/           |
+                             |
+       I1 ---|‾‾\            |
+       S2'---|    )--- T1 ---+
+       S1'---|    |          |
+       S0 ---|___/           |
+                             |
+            ( ... six more    |---|\
+              4-input AND     |   | )--- Y
+              gates, one per  +---|/
+              select value )  |   (8-input OR)
+                             |
+       I7 ---|‾‾\            |
+       S2 ---|    )--- T7 ---+
+       S1 ---|    |
+       S0 ---|___/
+
+       S2 ---|>o--- S2'      S1 ---|>o--- S1'      S0 ---|>o--- S0'
+    ```
+
+    Symbol
+    ```
+       I0 ---|\
+       I1 ---| \
+       I2 ---|  \
+       I3 ---|   |
+       I4 ---|   |--- Y
+       I5 ---|  /
+       I6 ---| /
+       I7 ---|/
+              |  |  |
+             S2 S1 S0
+    ```
+
+    Working procedure
+    - The three inverters give both true and complemented forms of each select line. Each of the eight AND gates is wired to one unique combination of these signals — e.g. for `S2S1S0=101` only the gate wired to `S2,S1',S0` is satisfied, passing I5 while the rest output 0. The OR gate therefore carries exactly the selected input, with no conflict possible.
+    - With an `enable` input the MUX can be switched off, and two 8x1 chips plus one extra select line cascade into a 16x1 MUX.
+
+    Components
+    ```
+       3 inverters
+       8 four-input AND gates
+       1 eight-input OR gate
+    ```
+
+    - Uses: selecting one of eight registers in a CPU, sharing one line among eight sources in communication, parallel-to-serial conversion, and implementing any Boolean function of 4 variables (three on the select lines, the fourth fed to the data inputs).
+
+   The 8:1 multiplexer
+   ![A multiplexer routing one of several inputs to its single output under the control of its select lines](images/multiplexer-gfg.webp)
+
+   *An 8×1 MUX needs **three** select lines, because 2³ = 8. In general n select lines handle 2ⁿ inputs. (Diagram: GeeksforGeeks, "Multiplexers in Digital Logic".)*
+
+### 7. Circuit of the following figure uses 4:1 Multiplexer, what is output of the function f? *[RAKUB Maintenance Engineer (PO) 05.10.2021 CMPCT 857 (ET: N/A)]*
+
+Answer: The question is `incomplete` — the figure showing which signals are wired to the MUX inputs and select lines is not present. The method for reading any such circuit is set out below with a worked example.
+
+    The 4:1 MUX equation
+    ```
+       f = S1'S0'.I0 + S1'S0.I1 + S1S0'.I2 + S1S0.I3
+
+       S1 S0 | output
+       ------+--------
+        0  0 |  I0
+        0  1 |  I1
+        1  0 |  I2
+        1  1 |  I3
+    ```
+
+    How to read a MUX-based circuit
+    ```
+       1. Note which variables are wired to the SELECT lines. They are
+          normally the HIGHER-ORDER variables of the function.
+
+       2. Note what is wired to each DATA input. Each will be one of only
+          four things :  0 , 1 , the remaining variable , or its complement.
+
+       3. Substitute into the standard equation above.
+
+       4. Simplify, and build the truth table to check.
+    ```
+
+    Worked example
+    ```
+       Given :  S1 = B , S0 = C
+                I0 = 0 , I1 = 1 , I2 = A' , I3 = A'
+
+       f = B'C'.(0) + B'C.(1) + BC'.(A') + BC.(A')
+
+         = 0 + B'C + A'BC' + A'BC
+
+         = B'C + A'B(C' + C)
+
+         = B'C + A'B                    since C' + C = 1
+    ```
+    Truth table check
+    ```
+       A B C | selected input | f
+       0 0 0 | I0 = 0         | 0
+       0 0 1 | I1 = 1         | 1
+       0 1 0 | I2 = A' = 1    | 1
+       0 1 1 | I3 = A' = 1    | 1
+       1 0 0 | I0 = 0         | 0
+       1 0 1 | I1 = 1         | 1
+       1 1 0 | I2 = A' = 0    | 0
+       1 1 1 | I3 = A' = 0    | 0
+
+       f = Sigma m(1, 2, 3, 5)
+    ```
+    ```
+       B'C is 1 at rows 001 and 101  -> m1 , m5
+       A'B is 1 at rows 010 and 011  -> m2 , m3       - the table agrees
+    ```
+
+    - A `2^n:1` MUX can realise any function of `n+1` variables directly from its truth table (n select lines + 1 remaining variable fed to data inputs), with no gates beyond inverters — which is why a MUX is called a `universal combinational circuit`.
+
+### 8. For 7 segments display the input is abcdefg. When a decimal digit or value is display then its equivalent segment is high. (i) Draw logic circuit for 2-to-4 Line Decoder/De-Multiplexer *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 CMPCT 927-928 (ET: CTI)]*
+
+Answer: A `2-to-4 line decoder` takes 2 input lines and activates exactly one of its 4 output lines. Each output corresponds to one `minterm` of the inputs. The same circuit with an added data line works as a `1-to-4 demultiplexer`.
+
+    Truth table (with enable E)
+    ```
+    E  A  B | D0  D1  D2  D3
+    --------+----------------
+    0  x  x |  0   0   0   0        disabled, all outputs low
+    1  0  0 |  1   0   0   0        D0 = E.A'B'
+    1  0  1 |  0   1   0   0        D1 = E.A'B
+    1  1  0 |  0   0   1   0        D2 = E.AB'
+    1  1  1 |  0   0   0   1        D3 = E.AB
+    ```
+
+    Logic circuit
+    ```
+       A ---+---|>o--- A' ---+
+            |                |
+       B ---+---|>o--- B' ---+
+            |                |
+            |    A'  B'  E   |
+            |     |   |   |
+            |    |‾‾‾‾‾‾‾\
+            +----|        )------- D0 = E A'B'
+                 |_______/
+
+                 A'  B   E
+                 |   |   |
+                |‾‾‾‾‾‾‾\
+                |        )-------- D1 = E A'B
+                |_______/
+
+                 A   B'  E
+                 |   |   |
+                |‾‾‾‾‾‾‾\
+                |        )-------- D2 = E AB'
+                |_______/
+
+                 A   B   E
+                 |   |   |
+                |‾‾‾‾‾‾‾\
+                |        )-------- D3 = E AB
+                |_______/
+    ```
+
+    Components
+    ```
+       2 inverters            : produce A' and B'
+       4 three-input AND gates: one per output line
+    ```
+
+    Used as a 1-to-4 demultiplexer
+    - Replace the enable line `E` with the `data` line `D`. The select lines A and B then decide which output the data reaches.
+    ```
+       D0 = D.A'B'    D1 = D.A'B    D2 = D.AB'    D3 = D.AB
+    ```
+    - A decoder and a demultiplexer are therefore the `same circuit`; only the role of the extra input differs. That is why chips are sold as "decoder/demultiplexer".
+
+    Symbol
+    ```
+            +-----------------+
+       A ---|                 |--- D0
+            |   2-to-4        |--- D1
+       B ---|   Decoder       |--- D2
+            |                 |--- D3
+       E ---|                 |
+            +-----------------+
+    ```
+
+    Uses
+    - `Address decoding` — selecting one memory chip or one I/O device from an address.
+    - `Minterm generation` — any Boolean function can be built from a decoder plus one OR gate per output, since every minterm is already available.
+    - `Seven-segment display driving` — a 4-to-16 (or BCD-to-7-segment) decoder turns a binary digit into the segment pattern.
+    - Many real decoders have `active-low` outputs; then a NAND gate replaces each AND gate and the selected line goes to 0 while the rest stay at 1.
+
+### 9. 4:1 MUX এর লজিক ডায়াগ্রাম ডিজাইন করুন এবং Selection Line দুটির কাজ লিখুন। *[NWPGCL Assistant Manager(ICT) 2020 CMPCT 1041 (ET: DPI)]*
+
+Answer: (Answered in English, as required for IT topics.) A `4:1 multiplexer` has four data inputs `I0-I3`, two selection lines `S1 S0`, and one output `Y`.
+
+    Boolean expression
+    ```
+    Y = S1'S0'.I0 + S1'S0.I1 + S1S0'.I2 + S1S0.I3
+    ```
+
+    Logic diagram
+    ```
+       I0 -------------------|‾‾\
+       S1' ------------------|    )----- S1'S0'I0 ---+
+       S0' ------------------|___/                   |
+                                                     |
+       I1 -------------------|‾‾\                    |
+       S1' ------------------|    )----- S1'S0 I1 ---+
+       S0  ------------------|___/                   |
+                                                     |---|\
+       I2 -------------------|‾‾\                    |   | )--- Y
+       S1  ------------------|    )----- S1 S0'I2 ---+---|/
+       S0' ------------------|___/                   |  (4-input OR)
+                                                     |
+       I3 -------------------|‾‾\                    |
+       S1  ------------------|    )----- S1 S0 I3 ---+
+       S0  ------------------|___/
+
+       S1 ---|>o--- S1'          S0 ---|>o--- S0'
+    ```
+
+    Components
+    ```
+       2 inverters         : produce S1' and S0'
+       4 three-input AND   : one per data input
+       1 four-input OR     : combines them
+    ```
+
+    Work of the two selection lines
+    - The selection lines form a `2-bit address` that names which data input is to be connected to the output. With 2 lines there are 2^2 = 4 addresses, which is exactly the number of data inputs.
+    ```
+    S1  S0 | address | selected input
+    -------+---------+---------------
+     0   0 |    0    |  I0
+     0   1 |    1    |  I1
+     1   0 |    2    |  I2
+     1   1 |    3    |  I3
+    ```
+    - `S1` is the more significant bit: it chooses between the lower pair (I0, I1) and the upper pair (I2, I3).
+    - `S0` is the less significant bit: within the chosen pair, it picks the first or the second.
+    - Each AND gate receives one unique combination of the true and complemented select signals, so exactly `one` AND gate is enabled at a time and the other three output 0. The OR gate therefore carries only the selected value, and no conflict can occur.
+    - The general rule: `n selection lines control 2^n data inputs`, so 3 lines give an 8:1 MUX and 4 lines a 16:1 MUX.
+
+    - Uses: choosing one register in a CPU, sharing one transmission line among several sources, parallel-to-serial conversion, and building any Boolean function of three variables straight from its truth table.
+
+   সিলেকশন লাইনের কাজ
+   ![A four-input multiplexer with two select lines determining which of the four inputs is passed to the output](images/multiplexer-gfg.webp)
+
+   *সিলেকশন লাইনগুলোই ঠিক করে কোন ইনপুটটি আউটপুটে যাবে — এরা ঠিকানা (address) হিসেবে কাজ করে। (Diagram: GeeksforGeeks, "Multiplexers in Digital Logic".)*
+
+### 10. (খ) Multiplexer কি? চিত্রসহ একটি Multiplexer এর গঠন ও কাজ বর্ণনা করুন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1098 (ET: N/A)]*
+
+Answer: (Answered in English, as required for IT topics.) A `multiplexer (MUX)` is a combinational circuit that has `many data inputs and one output`. Selection lines decide which input is connected to the output at that moment. It is also called a `data selector`.
+
+    - With `n` selection lines it can handle `2^n` data inputs, so 2 lines give a 4:1 MUX and 3 lines an 8:1 MUX.
+
+    Structure of a 4:1 MUX
+    ```
+       I0 -------------------|‾‾\
+       S1' ------------------|    )----- S1'S0'I0 ---+
+       S0' ------------------|___/                   |
+                                                     |
+       I1 -------------------|‾‾\                    |
+       S1' ------------------|    )----- S1'S0 I1 ---+
+       S0  ------------------|___/                   |
+                                                     |---|\
+       I2 -------------------|‾‾\                    |   | )--- Y
+       S1  ------------------|    )----- S1 S0'I2 ---+---|/
+       S0' ------------------|___/                   |  (4-input OR)
+                                                     |
+       I3 -------------------|‾‾\                    |
+       S1  ------------------|    )----- S1 S0 I3 ---+
+       S0  ------------------|___/
+
+       S1 ---|>o--- S1'          S0 ---|>o--- S0'
+    ```
+    ```
+    Y = S1'S0'.I0 + S1'S0.I1 + S1S0'.I2 + S1S0.I3
+    ```
+
+    Components
+    ```
+       2 inverters         : produce the complemented select signals
+       4 three-input AND   : one per data input
+       1 four-input OR     : combines them
+    ```
+
+    Working
+    ```
+    S1  S0 |  Y
+    -------+-----
+     0   0 |  I0
+     0   1 |  I1
+     1   0 |  I2
+     1   1 |  I3
+    ```
+    - Each AND gate is wired to one unique combination of select signals, so exactly one is enabled at a time (e.g. S1S0=10 enables only the gate passing I2); the OR gate then carries only that value with no conflict.
+    - Many MUX chips also have an `enable` line that forces the output low, allowing several chips to be cascaded into a larger MUX.
+
+    Symbol
+    ```
+       I0 ---|\
+       I1 ---| \
+       I2 ---|  |--- Y
+       I3 ---| /
+             |/
+              |  |
+             S1  S0
+    ```
+
+    Applications: selecting one of several registers to feed the ALU, sharing one transmission line among many sources, `parallel-to-serial` conversion, and implementing any Boolean function directly from its truth table (a MUX is a universal combinational circuit). Its reverse, the `demultiplexer`, takes one input to many outputs.
+
+   মাল্টিপ্লেক্সারের গঠন
+   ![A multiplexer block with multiple data inputs, select lines and one output](images/multiplexer-gfg.webp)
+
+   *মাল্টিপ্লেক্সারকে বলা হয় **ডেটা সিলেক্টর** — অনেকগুলো লাইনের মধ্য থেকে একটিকে বেছে নিয়ে একটিমাত্র লাইনে পাঠায়, ফলে দামি ট্রান্সমিশন লাইনের সংখ্যা কমে। (Diagram: GeeksforGeeks, "Multiplexers in Digital Logic".)*
+
+### 11. চিত্রে প্রদর্শিত 7 segment display দেওয়া আছে এখন 7 ও 2 display এর জন্য কোন LED High হবে? *[NPCBL Junior Technical Engineer 2019 CMPCT 1149 (ET: BUET)]*
+
+Answer: (Answered in English, as required for IT topics.) A `seven segment display` has seven LEDs named `a` to `g`. In a common-cathode display, a segment lights when its input is `HIGH (1)`.
+
+    Segment layout
+    ```
+             a
+          -------
+         |       |
+       f |       | b
+         |   g   |
+          -------
+         |       |
+       e |       | c
+         |       |
+          -------
+             d
+    ```
+
+    For the digit 7
+    ```
+             a
+          -------
+                 |
+                 | b
+                 |
+          (blank)
+                 |
+                 | c
+                 |
+          (blank)
+    ```
+    ```
+       HIGH (1) : a , b , c
+       LOW  (0) : d , e , f , g
+    ```
+    ```
+       a b c d e f g
+       1 1 1 0 0 0 0
+    ```
+
+    For the digit 2
+    ```
+             a
+          -------
+                 |
+                 | b
+             g   |
+          -------
+         |
+       e |
+         |
+          -------
+             d
+    ```
+    ```
+       HIGH (1) : a , b , d , e , g
+       LOW  (0) : c , f
+    ```
+    ```
+       a b c d e f g
+       1 1 0 1 1 0 1
+    ```
+
+    Full reference table (common cathode, active high)
+    ```
+    Digit | a  b  c  d  e  f  g
+    ------+---------------------
+      0   | 1  1  1  1  1  1  0
+      1   | 0  1  1  0  0  0  0
+      2   | 1  1  0  1  1  0  1
+      3   | 1  1  1  1  0  0  1
+      4   | 0  1  1  0  0  1  1
+      5   | 1  0  1  1  0  1  1
+      6   | 1  0  1  1  1  1  1
+      7   | 1  1  1  0  0  0  0
+      8   | 1  1  1  1  1  1  1
+      9   | 1  1  1  1  0  1  1
+    ```
+
+    - Note: the two digits share segments `a` and `b`; digit 7 needs only 3 segments. In a `common anode` display the logic is reversed (LOW lights a segment). A `BCD-to-seven-segment decoder` (7447/7448) generates these signals automatically.
+
+### 12. Design $4\times1$ MUX with two selection line & 4 input (A,B,C,D) of the following sum of product (0,3,4,5,6,7) and CD as a selection line. *[BTCL Assistant Manager (Technical) 2017 CMPCT 1253-1254 (ET: N/A)], [BTCL Assistant Engineer (CSE) 10.01.2017]*
+
+Answer: The function is
+    ```
+    F(A, B, C, D) = Sigma m(0, 3, 4, 5, 6, 7)
+    ```
+    - The selection lines are `C` and `D` (S1 = C, S0 = D), so the data inputs of the 4x1 MUX must be functions of the remaining variables A and B.
+
+    Step 1 — truth table
+    ```
+    m   A B C D | F        m    A B C D | F
+    ------------+---       -------------+---
+     0  0 0 0 0 | 1         8   1 0 0 0 | 0
+     1  0 0 0 1 | 0         9   1 0 0 1 | 0
+     2  0 0 1 0 | 0        10   1 0 1 0 | 0
+     3  0 0 1 1 | 1        11   1 0 1 1 | 0
+     4  0 1 0 0 | 1        12   1 1 0 0 | 0
+     5  0 1 0 1 | 1        13   1 1 0 1 | 0
+     6  0 1 1 0 | 1        14   1 1 1 0 | 0
+     7  0 1 1 1 | 1        15   1 1 1 1 | 0
+    ```
+    - Every listed minterm has `A = 0`, so F is 0 whenever A = 1.
+
+    Step 2 — implementation table, grouped by the select value CD
+    ```
+       CD = 00 :  rows m0(A=0,B=0)=1 , m4(A=0,B=1)=1 , m8(A=1,B=0)=0 , m12(A=1,B=1)=0
+                  F = 1 exactly when A = 0            ->  I0 = A'
+
+       CD = 01 :  m1=0 , m5=1 , m9=0 , m13=0
+                  F = 1 only when A=0 and B=1          ->  I1 = A'B
+
+       CD = 10 :  m2=0 , m6=1 , m10=0 , m14=0
+                  F = 1 only when A=0 and B=1          ->  I2 = A'B
+
+       CD = 11 :  m3=1 , m7=1 , m11=0 , m15=0
+                  F = 1 exactly when A = 0            ->  I3 = A'
+    ```
+
+    Step 3 — the MUX connections
+    ```
+       I0 = A'       I1 = A'B       I2 = A'B       I3 = A'
+       S1 = C        S0 = D
+    ```
+
+    Circuit
+    ```
+       A ---|>o--- A' ---+-----------------|\
+                         |                 | I0
+                         |                 |
+       A' --|‾‾\         |                 |
+            |    )--- A'B ----------------| I1   4x1
+       B ---|__/         |                 |     MUX  |--- F
+                         |                 |
+            A'B ---------------------------| I2
+                         |                 |
+                         +-----------------| I3
+                                           |/
+                                            |  |
+                                            C  D
+                                           S1  S0
+    ```
+
+    Verification of the MUX equation
+    ```
+    F = C'D'.I0 + C'D.I1 + CD'.I2 + CD.I3 = A'(C'D'+CD) + A'B(C'D+CD')
+    Check m5 (A=0,B=1,C=0,D=1): A'B=1, CD'-term -> F=1  correct
+    Check m9 (A=1,...)       : A'=0 everywhere  -> F=0  correct
+    ```
+    - Method: put the higher-order variables on the select lines, split the truth table into one block per select value, and read off the remaining-variable pattern (`0`, `1`, a variable, or its complement) as each MUX input.
+
+### 13. For 7 segments display the input is abcdefg. When a decimal digit or value is display then its equivalent segment is high. *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 (ET: N/A)]*
+(i) Find out the logical expression in Sum of product for 2bit binary input.
+
+Answer: With a 2-bit binary input AB we can show the digits 0, 1, 2 and 3. Writing a segment as 1 (high) when it is ON, the Sum of Products expressions are:
+```
+   a = A + B'        b = 1           c = A' + B
+   d = A + B'        e = B'          f = A'B'
+   g = A
+```
+
+How a 7-segment display shows a digit
+```
+        a
+      -----
+   f |     | b
+     |  g  |
+      -----
+   e |     | c
+     |     |
+      -----
+        d
+```
+- It has seven LED segments named a to g.
+- The question says a segment is high (1) when it must glow, so this is a common-cathode style display.
+
+Step 1: Truth table for a 2-bit input (A is the MSB)
+
+| A | B | Digit | a | b | c | d | e | f | g |
+|---|---|---|---|---|---|---|---|---|---|
+| 0 | 0 | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 0 |
+| 0 | 1 | 1 | 0 | 1 | 1 | 0 | 0 | 0 | 0 |
+| 1 | 0 | 2 | 1 | 1 | 0 | 1 | 1 | 0 | 1 |
+| 1 | 1 | 3 | 1 | 1 | 1 | 1 | 0 | 0 | 1 |
+
+Step 2: Sum of Products (take the rows where the segment is 1, then simplify)
+```
+   a = A'B' + AB' + AB      = B'(A' + A) + AB   = B' + AB  = A + B'
+   b = A'B' + A'B + AB' + AB                                = 1
+   c = A'B' + A'B + AB      = A'(B' + B) + AB   = A' + AB  = A' + B
+   d = A'B' + AB' + AB      (same rows as a)                = A + B'
+   e = A'B' + AB'           = B'(A' + A)                    = B'
+   f = A'B'                                                 = A'B'
+   g = AB' + AB             = A(B' + B)                     = A
+```
+
+Check one digit: for digit 2 (A=1, B=0): a = 1, b = 1, c = 0 + 0 = 0, d = 1, e = 1, f = 0, g = 1. Segments a, b, d, e, g glow, which is the shape of "2".
+
+Points to note
+- Segment b is ON for all four digits, so it is simply tied to logic 1 (Vcc).
+- The rule `X + X'Y = X + Y` is used to shorten a, c and d.
+- For a common-anode display the segments are active low, so every expression would be complemented.
+
+### 14. 5 (a) Design a 4×16 Decoder using 3×8 decoders and basic gates. 5 marks *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+Answer: Use two 3×8 decoders and one NOT gate. The three lower bits go to both decoders. The highest bit `A3` works as the enable signal: when `A3 = 0` the first decoder is ON, and when `A3 = 1` the second decoder is ON.
+
+How many decoders are needed
+```
+Outputs needed           = 16
+Outputs of one 3x8       = 8
+Decoders needed          = 16 / 8 = 2
+Extra gate               = 1 NOT gate (to make A3')
+```
+
+How it works
+- A 4×16 decoder has 4 inputs (`A3 A2 A1 A0`) and 16 outputs (`D0` to `D15`). Only one output is 1 at a time.
+- `A2`, `A1`, `A0` are connected to the inputs of both 3×8 decoders.
+- `A3` passes through the NOT gate and goes to the enable pin `E` of decoder 1. This decoder gives `D0` to `D7`.
+- `A3` goes directly to the enable pin `E` of decoder 2. This decoder gives `D8` to `D15`.
+- A decoder that is not enabled keeps all of its outputs at 0. So the two decoders never disturb each other.
+
+Circuit (enable is active HIGH)
+```
+                         +---------------+
+ A0 ----+--------------->| I0            |
+ A1 ----|-+------------->| I1    3x8     |---> D0
+ A2 ----|-|-+----------->| I2  Decoder 1 |---> D1
+        | | |            |               |      :
+ A3 -+--|-|-|--[NOT]---->| E             |---> D7
+     |  | | |            +---------------+
+     |  | | |
+     |  | | |            +---------------+
+     |  +-|-|----------->| I0            |
+     |    +-|----------->| I1    3x8     |---> D8
+     |      +----------->| I2  Decoder 2 |---> D9
+     |                   |               |      :
+     +------------------>| E             |---> D15
+                         +---------------+
+```
+
+Truth table (short form)
+
+| A3 | A2 A1 A0 | Decoder 1 | Decoder 2 | Output that is 1 |
+|---|---|---|---|---|
+| 0 | 000 to 111 | ON | OFF | `D0` to `D7` |
+| 1 | 000 to 111 | OFF | ON | `D8` to `D15` |
+
+Example
+- Input `A3 A2 A1 A0 = 1011` (decimal 11). `A3 = 1`, so decoder 2 is ON. Its input is `011` = 3, so its output number 3 is 1. That output is `D(8+3) = D11`.
+- Input `0101` (decimal 5). `A3 = 0`, so decoder 1 is ON and `D5` is 1.
+
+Points to note
+- Each output is one minterm. For example `D11 = A3 A2' A1 A0`.
+- If the decoder has an active LOW enable, swap the two connections: `A3` goes directly to decoder 1 and `A3'` goes to decoder 2.
+- Common mistake: connecting `A3` to both enable pins without the NOT gate. Then two outputs become 1 together.
+
+### 15. (a) What is the purpose of priority encoder in digital systems? State the operation of Decimal to BCD encoder. (2+4 marks) *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
+
+Answer: A priority encoder gives the binary code of the highest-priority active input, even when two or more inputs are active at the same time. A decimal to BCD encoder takes one of ten decimal inputs (0 to 9) and gives its 4-bit BCD code.
+
+Purpose of a priority encoder
+
+A normal encoder works correctly only when exactly one input is 1. If two inputs are 1 together, it gives a wrong code. For example, if `D3` and `D5` are both 1, the outputs mix as `011 OR 101 = 111`, which means 7. A priority encoder solves this problem.
+
+- It gives each input a priority. Usually the highest-numbered input wins.
+- It ignores all the lower inputs, so the output is always the code of one real input.
+- It has a valid bit `V`. `V = 0` means no input is active, so "no input" is not confused with "input 0".
+- Uses: interrupt handling in a CPU (which device is served first), keyboards when two keys are pressed, and flash ADCs.
+
+Truth table of a 4-to-2 priority encoder (`D3` has the highest priority, X = don't care)
+
+| D3 | D2 | D1 | D0 | Y1 | Y0 | V |
+|---|---|---|---|---|---|---|
+| 0 | 0 | 0 | 0 | X | X | 0 |
+| 0 | 0 | 0 | 1 | 0 | 0 | 1 |
+| 0 | 0 | 1 | X | 0 | 1 | 1 |
+| 0 | 1 | X | X | 1 | 0 | 1 |
+| 1 | X | X | X | 1 | 1 | 1 |
+
+```
+Y1 = D3 + D2        Y0 = D3 + D2'D1        V = D3 + D2 + D1 + D0
+```
+
+Operation of the decimal to BCD encoder
+
+It is also called a 10-line to 4-line encoder. It has 10 inputs (`D0` to `D9`) and 4 outputs (`A3 A2 A1 A0`, where `A3` is the highest bit).
+
+| Active input | A3 | A2 | A1 | A0 |
+|---|---|---|---|---|
+| D0 | 0 | 0 | 0 | 0 |
+| D1 | 0 | 0 | 0 | 1 |
+| D2 | 0 | 0 | 1 | 0 |
+| D3 | 0 | 0 | 1 | 1 |
+| D4 | 0 | 1 | 0 | 0 |
+| D5 | 0 | 1 | 0 | 1 |
+| D6 | 0 | 1 | 1 | 0 |
+| D7 | 0 | 1 | 1 | 1 |
+| D8 | 1 | 0 | 0 | 0 |
+| D9 | 1 | 0 | 0 | 1 |
+
+An output is 1 when any input that has a 1 in that column is active. So each output is one OR gate.
+```
+ D8, D9 ------------------>[OR]---> A3 = D8 + D9
+ D4, D5, D6, D7 ---------->[OR]---> A2 = D4 + D5 + D6 + D7
+ D2, D3, D6, D7 ---------->[OR]---> A1 = D2 + D3 + D6 + D7
+ D1, D3, D5, D7, D9 ------>[OR]---> A0 = D1 + D3 + D5 + D7 + D9
+```
+
+Example: key 6 is pressed on a keypad. `D6 = 1` and all the others are 0. `D6` is in the OR gates of `A2` and `A1` only, so the output is `0110`, which is the BCD code of 6.
+
+Points to note
+- `D0` is not connected to any OR gate, because its code is `0000`.
+- The IC 74147 is a decimal to BCD priority encoder. Its inputs and outputs are active LOW.
+
+### 16. 7. (a) Construct a 16-input MUX, using two 8-input MUX, one Inverter and one OR gate with diagram. (6 marks) *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
+
+Answer: Give the three lower select lines `S2 S1 S0` to both 8-input MUXes. Use the highest select line `S3` to enable only one of them: through the inverter for the first MUX and directly for the second. Then join the two outputs with the OR gate.
+
+What a 16-input MUX needs
+```
+Data inputs  : I0 to I15         (16)
+Select lines : S3 S2 S1 S0       (2^4 = 16)
+Output       : Y
+```
+
+Connections
+- `I0` to `I7` go to MUX 1, and `I8` to `I15` go to MUX 2.
+- `S2`, `S1`, `S0` go to the select pins of both MUXes.
+- The enable pin `E` of each MUX is active HIGH here. A MUX works when `E = 1` and gives 0 when `E = 0`.
+- `S3` goes through the inverter to MUX 1, so MUX 1 works when `S3 = 0`.
+- `S3` goes directly to MUX 2, so MUX 2 works when `S3 = 1`.
+- The outputs `Y1` and `Y2` go to the OR gate: `Y = Y1 + Y2`.
+
+Diagram
+```
+                            +-----------+
+  I0 to I7 ================>| data      |
+  S2 S1 S0 =======+========>| select    |--- Y1 ---+
+                  |         |   MUX 1   |          |
+  S3 ---+--[NOT]--|-------->| E   (8:1) |          |    +------+
+        |         |         +-----------+          +--->|      |
+        |         |                                     |  OR  |---> Y
+        |         |         +-----------+          +--->|      |
+  I8 to I15 ===== | =======>| data      |          |    +------+
+        |         +========>| select    |--- Y2 ---+
+        |                   |   MUX 2   |
+        +------------------>| E   (8:1) |
+                            +-----------+
+```
+
+Function table
+
+| S3 | S2 S1 S0 | MUX 1 | MUX 2 | Output Y |
+|---|---|---|---|---|
+| 0 | 000 | ON | OFF (`Y2 = 0`) | `I0` |
+| 0 | 001 | ON | OFF | `I1` |
+| 0 | ... | ON | OFF | ... |
+| 0 | 111 | ON | OFF | `I7` |
+| 1 | 000 | OFF (`Y1 = 0`) | ON | `I8` |
+| 1 | 001 | OFF | ON | `I9` |
+| 1 | ... | OFF | ON | ... |
+| 1 | 111 | OFF | ON | `I15` |
+
+Why the OR gate works: the MUX that is OFF gives 0, and `0 + X = X`. So the OR gate simply passes the output of the MUX that is ON.
+```
+Y = S3' . (data chosen by MUX 1) + S3 . (data chosen by MUX 2)
+```
+
+Example: `S3 S2 S1 S0 = 1101` (decimal 13). `S3 = 1`, so MUX 2 is ON. Its select value is `101` = 5, so it passes its input number 5, which is `I(8+5) = I13`. So `Y = I13`.
+
+Points to note
+- Many real ICs have an active LOW enable (strobe). Then swap the two connections: `S3` goes directly to MUX 1 and `S3'` goes to MUX 2.
+- Do not join the two outputs directly by a wire. Two outputs must not drive one line, so the OR gate is needed.
+
+### 17. Design a three-input XOR gate with the output function X=A⊕B⊕C using 2-input multiplexers. *[Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 (ET: BUET)]*
+
+Answer: Use the fact that `A ⊕ B ⊕ C = (A ⊕ B) ⊕ C`. One 2:1 MUX makes one 2-input XOR, so two 2:1 MUXes in a chain make the three-input XOR. Two more 2:1 MUXes work as inverters to give `B'` and `C'`, so the full circuit uses only multiplexers.
+
+Step 1 - A 2:1 MUX as an XOR gate
+
+The output of a 2:1 MUX with select `S` and data inputs `I0`, `I1` is
+```
+Y = S'.I0 + S.I1
+```
+Put `S = A`, `I0 = B`, `I1 = B'`:
+```
+Y = A'.B + A.B' = A ⊕ B
+```
+- When `A = 0`, the MUX passes `B`.
+- When `A = 1`, the MUX passes `B'`.
+
+Step 2 - A 2:1 MUX as a NOT gate
+
+Put `S = B`, `I0 = 1`, `I1 = 0`:
+```
+Y = B'.1 + B.0 = B'
+```
+
+Step 3 - Connect the stages
+
+| MUX | Select S | I0 | I1 | Output |
+|---|---|---|---|---|
+| M1 (inverter) | B | 1 | 0 | `B'` |
+| M2 (first XOR) | A | B | B' | `P = A ⊕ B` |
+| M3 (inverter) | C | 1 | 0 | `C'` |
+| M4 (second XOR) | P | C | C' | `X = P ⊕ C` |
+
+Circuit
+```
+             +-------+                      +-------+
+   B ------->| I0    |            C ------->| I0    |
+             |  M2   |                      |  M4   |
+   B' ------>| I1    |---- P      C' ------>| I1    |-----> X = A ⊕ B ⊕ C
+             +---S---+     |                +---S---+
+                 |         |                    |
+                 A         +--------------------+
+
+             +-------+                      +-------+
+   1 ------->| I0    |            1 ------->| I0    |
+             |  M1   |---- B'               |  M3   |---- C'
+   0 ------->| I1    |            0 ------->| I1    |
+             +---S---+                      +---S---+
+                 |                              |
+                 B                              C
+```
+
+Step 4 - Check with the output equation and truth table
+```
+X = P'.C + P.C'          where P = A ⊕ B
+  = P ⊕ C
+  = A ⊕ B ⊕ C
+```
+
+| A | B | C | P = A ⊕ B | M4 passes | X |
+|---|---|---|---|---|---|
+| 0 | 0 | 0 | 0 | C | 0 |
+| 0 | 0 | 1 | 0 | C | 1 |
+| 0 | 1 | 0 | 1 | C' | 1 |
+| 0 | 1 | 1 | 1 | C' | 0 |
+| 1 | 0 | 0 | 1 | C' | 1 |
+| 1 | 0 | 1 | 1 | C' | 0 |
+| 1 | 1 | 0 | 0 | C | 0 |
+| 1 | 1 | 1 | 0 | C | 1 |
+
+`X` is 1 only when an odd number of inputs are 1. This is exactly the three-input XOR.
+
+Points to note
+- If `B'` and `C'` are already available, only two multiplexers (M2 and M4) are needed.
+- "2-input multiplexer" means a 2:1 MUX: two data inputs and one select line.
+- Common mistake: giving `B` to `I1` and `B'` to `I0`. That makes XNOR, not XOR.
+
+### 18. Draw and write the output equation for 8 × 1 multiplexer: *[Combined Bank ( Sonali, Janata, RAKUB) Senior Officer (IT) 2020]*
+
+   | E | S2 | S1 | S0 | Output |
+   |---|---|---|---|---|
+   | L | L | L | L | 0 |
+   | H | H | H | H | D7 |
+   | H | H | H | L | D6 |
+   | H | H | L | H | D5 |
+   | H | H | L | L | D4 |
+   | H | L | H | H | D3 |
+   | H | L | H | L | D2 |
+   | H | L | L | H | D1 |
+   | H | L | L | L | D0 |
+
+Answer: An 8 × 1 multiplexer has 8 data inputs (D0 to D7), 3 select lines (S2, S1, S0), an enable input E and one output Y. When E is HIGH, the select lines choose one input and send it to Y; when E is LOW, Y = 0. Its output equation is:
+
+```
+Y = E . ( S2' S1' S0' D0 + S2' S1' S0 D1 + S2' S1 S0' D2 + S2' S1 S0 D3
+        + S2  S1' S0' D4 + S2  S1' S0 D5 + S2  S1 S0' D6 + S2  S1 S0 D7 )
+```
+
+(Here `'` means NOT, `.` means AND, `+` means OR. L = 0 and H = 1 in the given table.)
+
+How the equation comes from the table
+- When E = L (0), every term is multiplied by 0, so Y = 0. This is row 1 of the table.
+- When E = H (1), each combination of S2 S1 S0 selects one input. For example S2 S1 S0 = H L H = 101 (decimal 5) gives Y = D5.
+- So each data input Di is ANDed with the select pattern for the number i, and all 8 terms are ORed.
+
+Logic diagram (8 AND gates of 5 inputs each, 3 NOT gates, 1 OR gate)
+
+```
+ S2 --+--[NOT]-- S2'     S1 --+--[NOT]-- S1'     S0 --+--[NOT]-- S0'
+
+ D0 , S2', S1', S0', E --->[AND 0]--+
+ D1 , S2', S1', S0 , E --->[AND 1]--+
+ D2 , S2', S1 , S0', E --->[AND 2]--+
+ D3 , S2', S1 , S0 , E --->[AND 3]--+---->[ 8-input OR ]----> Y
+ D4 , S2 , S1', S0', E --->[AND 4]--+
+ D5 , S2 , S1', S0 , E --->[AND 5]--+
+ D6 , S2 , S1 , S0', E --->[AND 6]--+
+ D7 , S2 , S1 , S0 , E --->[AND 7]--+
+```
+
+Block symbol
+
+```
+          +----------+
+   D0 --->|          |
+   D1 --->|          |
+   D2 --->|          |
+   D3 --->|  8 x 1   |----> Y
+   D4 --->|   MUX    |
+   D5 --->|          |
+   D6 --->|          |
+   D7 --->|          |
+          +----------+
+            |  |  |  |
+           S2 S1 S0  E
+```
+
+Working example
+- E = 1, S2 S1 S0 = 0 1 1. Only AND 3 gets all its select inputs = 1, so Y = D3. If D3 = 1 then Y = 1; if D3 = 0 then Y = 0.
+
+Points to note
+- Number of select lines n = log2(8) = 3, since 2^3 = 8 inputs.
+- Each AND gate needs 5 inputs: one data line, three select terms and E.
+- Some ICs (like 74151) use an active-LOW enable (E'); then the MUX works when E' = 0. In this table the enable is active-HIGH.
+
+## Adders & Custom Combinational Logic Design (16)
+
+### 1. A 3-bit input (ABC) is given to a combinational logic circuit. The output (D) should be 1 when the number of 1s in the input combination (ABC) is odd; otherwise, (D) should be 0. Construct the truth table and determine the Boolean expression for the output (D). *[BUET Msc 03.10.2026 CMPCT 1465 (ET: BUET)]*
+
+Answer: This is an odd-parity circuit. Truth table:
+| A | B | C | D |
+|---|---|---|---|
+| 0 | 0 | 0 | 0 |
+| 0 | 0 | 1 | 1 |
+| 0 | 1 | 0 | 1 |
+| 0 | 1 | 1 | 0 |
+| 1 | 0 | 0 | 1 |
+| 1 | 0 | 1 | 0 |
+| 1 | 1 | 0 | 0 |
+| 1 | 1 | 1 | 1 |
+- D = 1 for minterms 1, 2, 4, 7
+- D = A'B'C + A'BC' + AB'C' + ABC
+- Group: D = A'(B'C + BC') + A(B'C' + BC) = A'(B xor C) + A(B xor C)'
+- So D = A xor B xor C
+- The K-map is a checkerboard, so no grouping is possible; the XOR form is the simplest.
+```
+   A --\
+        XOR --- X --\
+   B --/             XOR --- D
+   C ---------------/
+```
+- Two XOR gates are enough: X = A xor B, then D = X xor C.
+
+### 2. What is half adder? *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 CMPCT 1450 (ET: N/A)]*
+
+Answer: A `half adder` is a combinational circuit that adds `two` one-bit binary numbers and produces two outputs — a `Sum` and a `Carry`.
+
+   - It is called "half" because it cannot accept a carry coming in from a previous stage. That is why it can only be used for the least significant bit of an addition.
+
+   Truth table
+   ```
+   A  B | Sum | Carry
+   -----+-----+------
+   0  0 |  0  |  0
+   0  1 |  1  |  0
+   1  0 |  1  |  0
+   1  1 |  0  |  1        1 + 1 = 10 in binary : sum 0, carry 1
+   ```
+
+   Boolean expressions
+   ```
+   Sum   = A'B + AB' = A (+) B          XOR gate
+   Carry = A . B                         AND gate
+   ```
+
+   Logic circuit
+   ```
+      A ---+-----|\
+           |     | ))--- Sum = A (+) B
+      B ---+--+--|/
+           |  |
+           |  |
+           +--+--|‾‾\
+                 |    )--- Carry = A . B
+                 |___/
+   ```
+
+   Block diagram
+   ```
+           +-------------+
+      A ---|             |--- Sum
+           | Half Adder  |
+      B ---|             |--- Carry
+           +-------------+
+   ```
+
+   Points to note
+   - Only `two gates` are needed: one XOR and one AND.
+   - Built from NAND gates alone it takes 5 gates.
+   - Limitation: it has no `carry-in`, so half adders cannot be chained to add multi-bit numbers. Two half adders plus one OR gate make a `full adder`, which does accept a carry-in and can be chained.
+   - Uses: the least significant stage of an adder, incrementers, and inside ALUs.
+
+### 3. Design a Full Adder circuit using basic logic gates (AND, OR, NOT). Draw the truth table, derive the Boolean expressions for the Sum (S) and Carry (C_{out}), and draw the complete circuit diagram. *[Combined Bank Senior Officer (IT) 17.10.2025 CMPCT 1423 (ET: E-Zone)]*
+
+Answer: A `full adder` adds three one-bit inputs — A, B and a carry from the previous stage, `Cin` — and produces two outputs, a `Sum` and a `carry out`, `Cout`.
+
+   Truth table
+   ```
+   A  B  Cin | Sum | Cout
+   ----------+-----+-----
+   0  0   0  |  0  |  0
+   0  0   1  |  1  |  0
+   0  1   0  |  1  |  0
+   0  1   1  |  0  |  1
+   1  0   0  |  1  |  0
+   1  0   1  |  0  |  1
+   1  1   0  |  0  |  1
+   1  1   1  |  1  |  1
+   ```
+
+   Boolean expressions from the truth table
+   ```
+   Sum  = Sigma m(1, 2, 4, 7)
+        = A'B'Cin + A'BCin' + AB'Cin' + ABCin
+
+   Cout = Sigma m(3, 5, 6, 7)
+        = A'BCin + AB'Cin + ABCin' + ABCin
+   ```
+
+   Simplify Sum
+   ```
+   Sum = Cin'(A'B + AB') + Cin(A'B' + AB)
+       = Cin'(A (+) B) + Cin(A (+) B)'
+       = A (+) B (+) Cin              a three-input XOR
+   ```
+   - Sum cannot be reduced further — it is 1 when an `odd` number of inputs are 1.
+
+   Simplify Cout with a K-map
+   ```
+      AB\Cin   0     1
+       00      0     0
+       01      0     1
+       11      1     1
+       10      0     1
+
+   Groups of two :
+      ABCin' + ABCin  -> AB
+      A'BCin + ABCin  -> BCin
+      AB'Cin + ABCin  -> ACin
+
+   Cout = AB + BCin + ACin
+   ```
+   - Cout is the `majority function`: it is 1 when two or more inputs are 1.
+
+   Circuit using AND, OR and NOT only
+   ```
+      A ---+--|>o-- A' --+
+           |             |---|‾‾\
+      B ---+--|>o-- B' --+---|    )--- A'B'Cin ---+
+           |             |   |___/                |
+      Cin -+-------------+                        |
+                                                  |
+           (three more 3-input AND gates, one per minterm of Sum)
+                                                  |---|\
+      A'BCin' --------------------------------+   |   | )--- Sum
+      AB'Cin' --------------------------------+---+   |/
+      ABCin   --------------------------------+      (4-input OR)
+
+      A ---+---|‾‾\
+           |   |    )--- A.B -----+
+      B ---+---|___/              |
+           |                      |
+      B ---+---|‾‾\               |---|\
+           |   |    )--- B.Cin ---+   | )--- Cout
+      Cin -+---|___/              |   |/
+           |                      |  (3-input OR)
+      A ---+---|‾‾\               |
+           |   |    )--- A.Cin ---+
+      Cin -+---|___/
+   ```
+
+   - Gate count with basic gates: 3 inverters + 4 three-input AND + 3 two-input AND + 1 four-input OR + 1 three-input OR = 12 gates. (In practice a smaller 5-gate XOR-based design — `Sum = A⊕B⊕Cin`, `Cout = AB + Cin(A⊕B)` — is used instead, since it has a shorter carry path.)
+
+   The full adder circuit
+   ![A full adder built from two XOR gates, two AND gates and an OR gate, taking inputs A, B and Carry-in and producing Sum and Carry-out](images/full-adder-gfg.webp)
+
+   *Sum = A ⊕ B ⊕ Cin, Carry = AB + Cin(A ⊕ B). Read the circuit and you can see those two expressions in the wiring. (Diagram: GeeksforGeeks, "Full Adder in Digital Logic".)*
+
+### 4. Design a full adder using NAND gates only. *[Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 CMPCT 1439 (ET: BUET)]*
+
+Answer: A full adder needs `9 NAND gates`. The design is two NAND half adders plus one extra NAND to combine the carries.
+
+   Required functions
+   ```
+   Sum  = A (+) B (+) Cin
+   Cout = AB + Cin(A (+) B)
+   ```
+
+   Step 1 — XOR from 4 NAND gates
+   ```
+      A ---+-------------------|\
+           |                   | )o--- G2 = (A.X)' ---+
+           |         +---------|/                     |
+           +---|\    |                                |---|\
+               | )o--+--- X = (A.B)'                  |   | )o--- A (+) B
+           +---|/    |                                |---|/
+           |  (G1)   |                                |
+      B ---+---------+--------|\                      |
+                              | )o--- G3 = (B.X)' ----+
+      B ----------------------|/
+   ```
+
+   Step 2 — the complete 9-gate circuit
+   ```
+      First half adder  (gates 1-4)
+         A, B  ---->  H1 = A (+) B
+         the internal node X1 = (A.B)' is kept
+
+      Second half adder (gates 5-8)
+         H1, Cin ---->  Sum = H1 (+) Cin = A (+) B (+) Cin
+         the internal node X2 = (H1.Cin)' is kept
+
+      Carry combiner   (gate 9)
+         Cout = (X1 . X2)'
+   ```
+   ```
+           +---------------+                +---------------+
+      A ---| NAND half     |--- H1 ---------| NAND half     |--- Sum
+      B ---| adder (4 gts) |                | adder (4 gts) |
+           |               |--- X1 --+      |               |--- X2 --+
+           +---------------+         |      +---------------+         |
+                                     |   Cin ---^                     |
+                                     |                                |
+                                     +-------|\                       |
+                                             | )o--- Cout             |
+                                     +-------|/                       |
+                                     |      (gate 9)                  |
+                                     +--------------------------------+
+   ```
+
+   Why gate 9 gives the correct carry
+   ```
+      X1 = (A.B)'         so  X1' = A.B
+      X2 = (H1.Cin)'      so  X2' = (A (+) B).Cin
+
+      Cout = (X1 . X2)' = X1' + X2'          De Morgan
+           = A.B + (A (+) B).Cin             the standard carry expression
+   ```
+
+   Verification
+   ```
+   A  B  Cin | H1=A(+)B | X1=(AB)' | X2=(H1.Cin)' | Sum | Cout=(X1.X2)'
+   ----------+----------+----------+--------------+-----+--------------
+   0  0   0  |    0     |    1     |      1       |  0  |      0
+   0  0   1  |    0     |    1     |      1       |  1  |      0
+   0  1   0  |    1     |    1     |      1       |  1  |      0
+   0  1   1  |    1     |    1     |      0       |  0  |      1
+   1  0   0  |    1     |    1     |      1       |  1  |      0
+   1  0   1  |    1     |    1     |      0       |  0  |      1
+   1  1   0  |    0     |    0     |      1       |  0  |      1
+   1  1   1  |    0     |    0     |      1       |  1  |      1
+   ```
+   - The Sum and Cout columns match the full adder truth table exactly. The gate-saving trick is `reusing the internal NAND node` of each half adder instead of a separate OR gate — building XOR/AND/OR separately from NAND would need far more than 9 gates.
+
+### 5. Design a full adder using two half adders and an OR gate? *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CMPCT 1339 (ET: N/A)], [Sonali and Developement Bank Senior Officer (IT) 03.11.2020]*
+
+Answer: A `full adder` adds three bits — A, B and `Cin` — giving a `Sum` and a `Cout`. A `half adder` adds only two bits. Two half adders and one OR gate build a full adder.
+
+   Half adder recap
+   ```
+   Sum   = A (+) B          XOR gate
+   Carry = A . B            AND gate
+   ```
+
+   Construction
+   ```
+           +-------------+                 +-------------+
+      A ---|   Half      |--- S1 ----------|   Half      |--- Sum
+           |   Adder 1   |                 |   Adder 2   |
+      B ---|             |--- C1 --+  Cin -|             |--- C2 --+
+           +-------------+         |       +-------------+         |
+                                   |                               |
+                                   +----------|\                   |
+                                              | )--- Cout          |
+                                   +----------|/                   |
+                                   |         (OR)                  |
+                                   +-------------------------------+
+   ```
+   - Half adder 1 adds A and B, giving `S1 = A (+) B` and `C1 = A.B`.
+   - Half adder 2 adds S1 and Cin, giving `Sum = S1 (+) Cin` and `C2 = S1.Cin`.
+   - The OR gate combines the two carries: `Cout = C1 + C2`.
+
+   Gate-level view
+   ```
+      A ---|\                    S1
+           | ))-----+------------|\
+      B ---|/       |            | ))--- Sum = A (+) B (+) Cin
+                    |    Cin ----|/
+                    |     |
+                    |     |
+                    +--|‾‾\
+                       |    )--- C2 = S1.Cin ---|\
+      Cin -------------|__/                     | )--- Cout
+                                                |/
+      A ---|‾‾\                                 |
+           |    )--- C1 = A.B --------------- --+
+      B ---|__/
+   ```
+
+   Proof of the expressions
+   ```
+   Sum  = S1 (+) Cin = (A (+) B) (+) Cin = A (+) B (+) Cin        correct
+
+   Cout = C1 + C2
+        = A.B + (A (+) B).Cin
+        = A.B + (A'B + AB').Cin
+        = AB + A'BCin + AB'Cin
+        = AB + BCin + ACin                                        correct
+   ```
+   - The last step uses `AB + A'BCin = B(A + A'Cin) = B(A + Cin)`, giving `AB + BCin`, and the same for A.
+
+   Verification
+   ```
+   A  B  Cin | S1 | C1 | Sum | C2 | Cout = C1+C2
+   ----------+----+----+-----+----+-------------
+   0  0   0  | 0  | 0  |  0  | 0  |      0
+   0  0   1  | 0  | 0  |  1  | 0  |      0
+   0  1   0  | 1  | 0  |  1  | 0  |      0
+   0  1   1  | 1  | 0  |  0  | 1  |      1
+   1  0   0  | 1  | 0  |  1  | 0  |      0
+   1  0   1  | 1  | 0  |  0  | 1  |      1
+   1  1   0  | 0  | 1  |  0  | 0  |      1
+   1  1   1  | 0  | 1  |  1  | 0  |      1
+   ```
+   - Matches the full adder truth table exactly. Note: `C1 and C2 can never both be 1` (C1=1 needs A=B=1, which forces S1=0 hence C2=0), so the OR gate could equally be an XOR gate.
+
+   Full adder from two half adders
+   ![A full adder drawn as two half adders in series with an OR gate combining their carry outputs](images/full-adder-gfg.webp)
+
+   *The first half adder adds A and B; the second adds that partial sum to Cin; the OR gate collects the two carries, because a carry can be produced by either stage but never by both. (Diagram: GeeksforGeeks, "Full Adder in Digital Logic".)*
+
+### 6. Truth Table from the following circuit (2-bit input A, B full adder with carry bit C_{in}). *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 CMPCT 314 (ET: N/A)]*
+
+Answer: A `full adder` adds three one-bit inputs — A, B and the carry from the previous stage, `Cin` — and produces a `Sum` and a `carry out`, `Cout`.
+
+   Circuit
+   ```
+      A ---|\                    S1
+           | ))-----+------------|\
+      B ---|/       |            | ))--- Sum
+                    |    Cin ----|/
+                    |     |
+                    +--|‾‾\
+                       |    )--- C2 ---|\
+      Cin -------------|__/            | )--- Cout
+                                       |/
+      A ---|‾‾\                        |
+           |    )--- C1 ---------------+
+      B ---|__/
+   ```
+
+   Boolean expressions
+   ```
+   Sum  = A (+) B (+) Cin
+   Cout = A.B + B.Cin + A.Cin
+   ```
+
+   Truth table
+   ```
+   A  B  Cin | A+B+Cin | Sum | Cout   | meaning
+   ----------+---------+-----+--------+-------------------
+   0  0   0  |    0    |  0  |   0    | 0 = binary 00
+   0  0   1  |    1    |  1  |   0    | 1 = binary 01
+   0  1   0  |    1    |  1  |   0    | 1 = binary 01
+   0  1   1  |    2    |  0  |   1    | 2 = binary 10
+   1  0   0  |    1    |  1  |   0    | 1 = binary 01
+   1  0   1  |    2    |  0  |   1    | 2 = binary 10
+   1  1   0  |    2    |  0  |   1    | 2 = binary 10
+   1  1   1  |    3    |  1  |   1    | 3 = binary 11
+   ```
+
+   How to read it
+   - The right-hand column shows what the circuit is actually doing: it counts how many of the three inputs are 1 and writes that count as a two-bit number, `Cout Sum`.
+   - `Sum` is 1 when an `odd` number of inputs are 1 — that is exactly the three-input XOR.
+   - `Cout` is 1 when `two or more` inputs are 1 — the majority function.
+
+   Minterm form
+   ```
+   Sum  = Sigma m(1, 2, 4, 7)
+   Cout = Sigma m(3, 5, 6, 7)
+   ```
+
+   - Point worth noting: `n` full adders chained together, each one's Cout feeding the next one's Cin, form an `n-bit ripple carry adder`. The carry has to travel through every stage, which is why the ripple adder is slow and why carry-look-ahead adders were invented.
+
+### 7. What is Half Adder circuit? Expalin with block diagram with logic circuit. *[Bangladesh Livestock Research Institute Assistant Maintenance Engineer 20.05.2023 CMPCT 497 (ET: N/A)]*
+
+Answer: A `half adder` is a combinational circuit that adds two one-bit binary numbers A and B, producing a `Sum` bit and a `Carry` bit.
+
+    - It is called "half" because it has no input for a carry coming from the previous stage. Two half adders plus an OR gate make a `full adder`, which does have one.
+
+    Truth table
+    ```
+    A  B | Sum | Carry
+    -----+-----+------
+    0  0 |  0  |  0
+    0  1 |  1  |  0
+    1  0 |  1  |  0
+    1  1 |  0  |  1        1 + 1 = 10 in binary
+    ```
+
+    Boolean expressions
+    ```
+    Sum   = A'B + AB' = A (+) B          XOR gate
+    Carry = A . B                         AND gate
+    ```
+
+    Block diagram
+    ```
+            +-------------------+
+       A ---|                   |--- Sum   = A (+) B
+            |    Half Adder     |
+       B ---|                   |--- Carry = A . B
+            +-------------------+
+    ```
+
+    Logic circuit
+    ```
+       A ---+-----|\
+            |     | ))--- Sum = A (+) B
+       B ---+--+--|/
+            |  |
+            +--+--|‾‾\
+                  |    )--- Carry = A . B
+                  |___/
+    ```
+
+    Implementation with basic gates only (no XOR available)
+    ```
+       A ---|>o--- A' ---|‾‾\
+                         |    )--- A'B ---|\
+       B ---------------|__/               | )--- Sum
+                                           |/
+       A ---------------|‾‾\               |
+                        |    )--- AB' -----+
+       B ---|>o--- B' --|__/
+
+       A ---|‾‾\
+            |    )--- Carry
+       B ---|__/
+    ```
+
+    Points to note
+    - Only `two gates` are needed with XOR available: one XOR and one AND. From NAND gates alone it takes 5.
+    - Limitation: no carry-in, so half adders cannot be chained to add multi-bit numbers.
+    - Uses: the least significant stage of an adder, binary incrementers, and inside the ALU of a processor.
+
+### 8. Desugn a logic circuit that counts the number of 1s in 3 inputs (A, B, C) and outputs a two-bit binary number representing that count of 1s? *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 683 (ET: N/A)]*
+
+Answer: The circuit counts how many of A, B, C are 1 and writes that count as a 2-bit number `Y1 Y0`. The count can be 0, 1, 2 or 3, which needs exactly two output bits.
+
+    Truth table
+    ```
+    A  B  C | count | Y1 | Y0
+    --------+-------+----+----
+    0  0  0 |   0   | 0  | 0
+    0  0  1 |   1   | 0  | 1
+    0  1  0 |   1   | 0  | 1
+    0  1  1 |   2   | 1  | 0
+    1  0  0 |   1   | 0  | 1
+    1  0  1 |   2   | 1  | 0
+    1  1  0 |   2   | 1  | 0
+    1  1  1 |   3   | 1  | 1
+    ```
+
+    Boolean expressions
+    ```
+    Y0 = Sigma m(1, 2, 4, 7)
+    Y1 = Sigma m(3, 5, 6, 7)
+    ```
+
+    Simplify Y0
+    ```
+    Y0 = A'B'C + A'BC' + AB'C' + ABC
+       = C'(A'B + AB') + C(A'B' + AB)
+       = C'(A (+) B) + C(A (+) B)'
+       = A (+) B (+) C                  three-input XOR
+    ```
+    - Y0 is 1 when an `odd` number of inputs are 1 — which is exactly the parity of the count.
+
+    Simplify Y1 with a K-map
+    ```
+       AB\C    0     1
+        00     0     0
+        01     0     1
+        11     1     1
+        10     0     1
+
+    Groups of two :  AB , BC , AC
+
+    Y1 = AB + BC + AC
+    ```
+    - Y1 is 1 when `two or more` inputs are 1 — the majority function.
+
+    Circuit
+    ```
+       A ---|\
+            | ))--- (A(+)B) ---|\
+       B ---|/                 | ))--- Y0 = A (+) B (+) C
+                         C ----|/
+
+       A ---|‾‾\
+            |    )--- AB ------+
+       B ---|__/               |
+                               |---|\
+       B ---|‾‾\               |   | )--- Y1 = AB + BC + AC
+            |    )--- BC ------+---|/
+       C ---|__/               |  (3-input OR)
+                               |
+       A ---|‾‾\               |
+            |    )--- AC ------+
+       C ---|__/
+    ```
+
+    Gate count
+    ```
+       2 XOR gates, 3 AND gates, 1 three-input OR gate = 6 gates
+    ```
+
+    - Note: this circuit is exactly a `full adder` (Y0=Sum, Y1=Cout). Any circuit counting 1s in its inputs is a `population counter`, of which the 3-input case is the full adder.
+
+### 9. How do you design a logic circuit that has three inputs A, B, C and whose output will be high only when majority of the inputs are high. (a) Find truth table and (b) Show SOP and POS equation. *[EGCB Assistant Engineer (CSE) 2022 CMPCT 715 (ET: BUET)]*
+
+Answer: The output is high when a `majority` of the three inputs are high — that is, when two or three of them are 1.
+
+    (a) Truth table
+    ```
+    A  B  C | number of 1s | F
+    --------+--------------+---
+    0  0  0 |      0       | 0
+    0  0  1 |      1       | 0
+    0  1  0 |      1       | 0
+    0  1  1 |      2       | 1
+    1  0  0 |      1       | 0
+    1  0  1 |      2       | 1
+    1  1  0 |      2       | 1
+    1  1  1 |      3       | 1
+    ```
+
+    (b) SOP equation — collect the rows where F = 1
+    ```
+    F = Sigma m(3, 5, 6, 7)
+      = A'BC + AB'C + ABC' + ABC
+    ```
+
+    Simplify with a K-map
+    ```
+       AB\C    0     1
+        00     0     0
+        01     0     1
+        11     1     1
+        10     0     1
+
+    Groups of two :
+       ABC' + ABC  -> AB
+       A'BC + ABC  -> BC
+       AB'C + ABC  -> AC
+    ```
+    ```
+    F(SOP) = AB + BC + AC
+    ```
+
+    (b) POS equation — collect the rows where F = 0
+    ```
+    F = Pi M(0, 1, 2, 4)
+      = (A + B + C)(A + B + C')(A + B' + C)(A' + B + C)
+    ```
+
+    Simplify — group the maxterms in pairs
+    ```
+    (A + B + C)(A + B + C')  = A + B          (C disappears)
+    (A + B + C)(A + B' + C)  = A + C          (B disappears)
+    (A + B + C)(A' + B + C)  = B + C          (A disappears)
+    ```
+    - The maxterm `(A+B+C)` can be reused in each pair, since `X.X = X`.
+    ```
+    F(POS) = (A + B)(B + C)(A + C)
+    ```
+
+    Circuit from the SOP form
+    ```
+       A ---|‾‾\
+            |    )--- AB -----+
+       B ---|__/              |
+                              |---|\
+       B ---|‾‾\              |   | )--- F
+            |    )--- BC -----+---|/
+       C ---|__/              |  (3-input OR)
+                              |
+       A ---|‾‾\              |
+            |    )--- AC -----+
+       C ---|__/
+    ```
+
+    Check that the two forms agree
+    ```
+    A  B  C | AB+BC+AC | (A+B)(B+C)(A+C)
+    --------+----------+-----------------
+    0  1  1 |    1     |  1 . 1 . 1 = 1
+    1  0  1 |    1     |  1 . 1 . 1 = 1
+    1  1  0 |    1     |  1 . 1 . 1 = 1
+    0  0  1 |    0     |  0 . 1 . 1 = 0
+    ```
+    - Both forms need 3 two-input gates plus one 3-input gate, so neither is cheaper here.
+
+    - Point worth noting: this majority function is exactly the `carry-out` of a full adder, and it is also used in triple modular redundancy, where three copies of a circuit vote so that one failure is masked.
+
+### 10. (a) Draw the logic diagram of Half-Adder the truth table of Full-Adder and use half Adder (S) and basic gates to build a Full-Adder. *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 CMPCT 797 (ET: N/A)]*
+
+Answer: Half adder — logic diagram
+    - A half adder adds two bits A and B.
+    ```
+    Sum   = A (+) B          XOR gate
+    Carry = A . B            AND gate
+    ```
+    ```
+       A ---+-----|\
+            |     | ))--- Sum = A (+) B
+       B ---+--+--|/
+            |  |
+            +--+--|‾‾\
+                  |    )--- Carry = A . B
+                  |___/
+    ```
+    ```
+    A  B | Sum | Carry
+    -----+-----+------
+    0  0 |  0  |  0
+    0  1 |  1  |  0
+    1  0 |  1  |  0
+    1  1 |  0  |  1
+    ```
+
+    Full adder — truth table
+    - A full adder adds three bits: A, B and the carry-in `Cin`.
+    ```
+    A  B  Cin | Sum | Cout
+    ----------+-----+-----
+    0  0   0  |  0  |  0
+    0  0   1  |  1  |  0
+    0  1   0  |  1  |  0
+    0  1   1  |  0  |  1
+    1  0   0  |  1  |  0
+    1  0   1  |  0  |  1
+    1  1   0  |  0  |  1
+    1  1   1  |  1  |  1
+    ```
+    ```
+    Sum  = A (+) B (+) Cin
+    Cout = AB + BCin + ACin
+    ```
+
+    Full adder from two half adders and one OR gate
+    ```
+            +-------------+                 +-------------+
+       A ---|   Half      |--- S1 ----------|   Half      |--- Sum
+            |   Adder 1   |                 |   Adder 2   |
+       B ---|             |--- C1 --+  Cin -|             |--- C2 --+
+            +-------------+         |       +-------------+         |
+                                    |                               |
+                                    +----------|\                   |
+                                               | )--- Cout          |
+                                    +----------|/                   |
+                                    |         (OR)                  |
+                                    +-------------------------------+
+    ```
+    - Half adder 1 adds A and B, giving `S1 = A (+) B` and `C1 = A.B`.
+    - Half adder 2 adds S1 and Cin, giving `Sum = S1 (+) Cin` and `C2 = S1.Cin`.
+    - The basic OR gate combines the two carries: `Cout = C1 + C2`.
+
+    Proof
+    ```
+    Sum  = (A (+) B) (+) Cin = A (+) B (+) Cin              correct
+
+    Cout = A.B + (A (+) B).Cin
+         = AB + (A'B + AB')Cin
+         = AB + A'BCin + AB'Cin
+         = AB + BCin + ACin                                 correct
+    ```
+
+    - Point worth noting: `C1 and C2 can never both be 1` — C1 = 1 requires A = B = 1, which forces S1 = 0 and hence C2 = 0. So the OR gate could equally be an XOR gate without changing the result.
+
+   Half adder inside the full adder
+   ![A full adder constructed from two half-adder blocks and an OR gate, with A, B and Carry-in as inputs and Sum and Carry-out as outputs](images/full-adder-gfg.webp)
+
+   *A half adder has **two** inputs and cannot accept a carry from a previous stage; a full adder has **three** and can, which is why only full adders can be chained into a multi-bit adder. (Diagram: GeeksforGeeks, "Full Adder in Digital Logic".)*
+
+### 11. Half adder এর সাহায্যে Full adder বাস্তবায়ন করুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 CMPCT 1080 (ET: N/A)], [Gas Transmission Company Limited Sub Assistant Engineer (CSE) 26.11.2021 (ET: BUET)]*
+
+Answer: (Answered in English, as required for IT topics.) A `full adder` adds three bits — A, B and a carry-in `Cin` — while a `half adder` (Sum=A⊕B, Carry=A.B) adds only two. Two half adders and one OR gate build a full adder.
+
+    Construction
+    ```
+            +-------------+                 +-------------+
+       A ---|   Half      |--- S1 ----------|   Half      |--- Sum
+            |   Adder 1   |                 |   Adder 2   |
+       B ---|             |--- C1 --+  Cin -|             |--- C2 --+
+            +-------------+         |       +-------------+         |
+                                    |                               |
+                                    +----------|\                   |
+                                               | )--- Cout          |
+                                    +----------|/                   |
+                                    |         (OR)                  |
+                                    +-------------------------------+
+    ```
+
+    - Half adder 1 (inputs A, B) gives `S1 = A⊕B`, `C1 = A.B`. Half adder 2 (inputs S1, Cin) gives `Sum = S1⊕Cin = A⊕B⊕Cin`, `C2 = S1.Cin`. The OR gate gives `Cout = C1 + C2`.
+
+    Gate-level circuit
+    ```
+       A ---|\                    S1
+            | ))-----+------------|\
+       B ---|/       |            | ))--- Sum = A (+) B (+) Cin
+                     |    Cin ----|/
+                     |     |
+                     +--|‾‾\
+                        |    )--- C2 ---|\
+       Cin -------------|__/            | )--- Cout
+                                        |/
+       A ---|‾‾\                        |
+            |    )--- C1 ---------------+
+       B ---|__/
+    ```
+
+    Verification
+    ```
+    A  B  Cin | S1 | C1 | Sum | C2 | Cout
+    ----------+----+----+-----+----+------
+    0  0   0  | 0  | 0  |  0  | 0  |  0
+    0  0   1  | 0  | 0  |  1  | 0  |  0
+    0  1   0  | 1  | 0  |  1  | 0  |  0
+    0  1   1  | 1  | 0  |  0  | 1  |  1
+    1  0   0  | 1  | 0  |  1  | 0  |  0
+    1  0   1  | 1  | 0  |  0  | 1  |  1
+    1  1   0  | 0  | 1  |  0  | 0  |  1
+    1  1   1  | 0  | 1  |  1  | 0  |  1
+    ```
+    - The Sum and Cout columns match the full adder truth table exactly. Note: `C1 and C2 are never both 1` (C1=1 needs A=B=1, forcing S1=0 hence C2=0), so the OR gate could equally be an XOR gate.
+
+   দুটি হাফ অ্যাডার দিয়ে ফুল অ্যাডার
+   ![A full adder formed by cascading two half adders and combining their carry outputs with an OR gate](images/full-adder-gfg.webp)
+
+   *প্রথম হাফ অ্যাডার A ও B যোগ করে; দ্বিতীয়টি সেই যোগফলের সঙ্গে Cin যোগ করে; দুটি ক্যারি OR গেইটে মিলিয়ে চূড়ান্ত Cout পাওয়া যায়। (Diagram: GeeksforGeeks, "Full Adder in Digital Logic".)*
+
+### 12. দুটি 1-bit full adder এর মাধ্যমে 2-bit full adder তৈরি করুন। *[NPCBL Junior Technical Engineer 2019 CMPCT 1149 (ET: BUET)]*
+
+Answer: (Answered in English, as required for IT topics.) A 2-bit adder adds two 2-bit numbers `A1A0` and `B1B0`, with a carry-in `C0`, giving a 2-bit sum `S1S0` and a carry-out `C2`. Two 1-bit full adders chained together do this. The result is a `ripple carry adder`.
+
+    Connection
+    ```
+            A1 B1                          A0 B0
+             |  |                           |  |
+          +--v--v----+                   +--v--v----+
+          |   Full   |<--- C1 -----------|   Full   |<--- C0  (carry in, usually 0)
+     C2 <-|  Adder 1 |                   |  Adder 0 |
+          +----------+                   +----------+
+                |                              |
+                S1                             S0
+    ```
+    - `Full Adder 0` adds the least significant bits A0, B0 and C0. Its carry out `C1` becomes the carry `in` of the next stage.
+    - `Full Adder 1` adds A1, B1 and C1, giving S1 and the final carry out C2.
+    - The carry has to `ripple` from the right-hand stage to the left, which is why the circuit is named this way.
+
+    Equations
+    ```
+    Stage 0 :  S0 = A0 (+) B0 (+) C0
+               C1 = A0B0 + B0C0 + A0C0
+
+    Stage 1 :  S1 = A1 (+) B1 (+) C1
+               C2 = A1B1 + B1C1 + A1C1
+    ```
+
+    Worked example — 11 + 01 with C0 = 0
+    ```
+            A = 1 1   (3)
+            B = 0 1   (1)
+           ---------
+       result = 1 0 0 (4)
+
+    Stage 0 : A0=1, B0=1, C0=0  ->  S0 = 0 , C1 = 1
+    Stage 1 : A1=1, B1=0, C1=1  ->  S1 = 0 , C2 = 1
+
+       C2 S1 S0 = 1 0 0 = 4        correct
+    ```
+
+    - `n` full adders in a chain make an `n-bit ripple carry adder` (four form the 7483 IC), but delay grows with bit count since each stage waits for the previous carry — solved in wide adders by `carry look-ahead` logic. Setting `C0=1` with B complemented turns the same circuit into a subtractor (`A-B = A+B'+1`).
+
+### 13. Construct a Truth Table for a system that triggers an Alarm (Output 1) if: (Motion is Detected AND it is Night Time) OR (Panic Button is Pressed). *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
+
+Answer: Let M = Motion detected, N = Night time, P = Panic button pressed and A = Alarm. The rule gives A = (M AND N) OR P, that is A = MN + P. The alarm is 1 in 5 of the 8 input cases.
+
+Step 1: Name the inputs and output
+- `M` = 1 when motion is detected, else 0.
+- `N` = 1 when it is night time, else 0.
+- `P` = 1 when the panic button is pressed, else 0.
+- `A` = 1 when the alarm rings.
+
+Step 2: Write the Boolean expression
+The words "(Motion AND Night) OR Panic" map straight to gates:
+
+A = M · N + P
+
+Step 3: Truth table (3 inputs, so 2^3 = 8 rows)
+
+| M | N | P | M·N | A = M·N + P |
+|---|---|---|---|---|
+| 0 | 0 | 0 | 0 | 0 |
+| 0 | 0 | 1 | 0 | 1 |
+| 0 | 1 | 0 | 0 | 0 |
+| 0 | 1 | 1 | 0 | 1 |
+| 1 | 0 | 0 | 0 | 0 |
+| 1 | 0 | 1 | 0 | 1 |
+| 1 | 1 | 0 | 1 | 1 |
+| 1 | 1 | 1 | 1 | 1 |
+
+How to read it
+- Every row with P = 1 gives A = 1. The panic button alone always rings the alarm.
+- When P = 0, the alarm rings only in the row M = 1, N = 1 (motion at night).
+- Motion in the day (M = 1, N = 0, P = 0) gives A = 0.
+
+Sum of minterms check
+A = Σm(1, 3, 5, 6, 7). Simplifying gives A = MN + P again, so the expression is already minimal.
+
+Logic circuit
+
+```
+M ----\
+       AND ----\
+N ----/         OR ---- A (Alarm)
+P -------------/
+```
+
+Points to note
+- One 2-input AND gate and one 2-input OR gate are enough.
+- Keep the brackets: (M AND N) OR P is not the same as M AND (N OR P). The second would not let the panic button work alone.
+
+### 14. 1. (b) Explain the operations of serial adder and parallel adder with examples. (5 marks) *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
+
+Answer: A serial adder adds two binary numbers one bit pair per clock pulse, using only one full adder, two shift registers and a D flip-flop that stores the carry. A parallel adder adds all bit pairs at the same time, using n full adders connected in a chain, so the carry moves (ripples) from one stage to the next.
+
+Serial adder: how it works
+- Numbers A and B are kept in two shift registers. The least significant bits (LSB) come out first.
+- On each clock pulse, the full adder adds bit Ai, bit Bi and the old carry (from the D flip-flop).
+- The sum bit is shifted into the result register. The new carry is stored in the D flip-flop for the next pulse.
+- n-bit numbers need n clock pulses. It is a sequential circuit.
+
+```
+  Shift reg A --Ai-->+------------+--S--> Shift reg (sum)
+                     | Full adder |
+  Shift reg B --Bi-->|            |--Cout--+
+                     +------------+        |
+                           ^ Cin           v
+                           +------- D flip-flop <-- Clock
+```
+
+Example: 0101 (5) + 0011 (3), LSB first
+
+| Clock | Ai | Bi | Carry in | Sum bit | Carry out |
+|---|---|---|---|---|---|
+| 1 | 1 | 1 | 0 | 0 | 1 |
+| 2 | 0 | 1 | 1 | 0 | 1 |
+| 3 | 1 | 0 | 1 | 0 | 1 |
+| 4 | 0 | 0 | 1 | 1 | 0 |
+
+Result read from clock 4 to 1 = 1000 = 8. Correct, since 5 + 3 = 8.
+
+Parallel adder: how it works
+- For n bits, n full adders are placed side by side. All bits of A and B enter at the same time.
+- The carry out of each full adder goes to the carry in of the next one (ripple carry adder).
+- It is a combinational circuit (no clock is needed).
+
+```
+   A3 B3      A2 B2      A1 B1      A0 B0
+    |  |       |  |       |  |       |  |
+  +------+   +------+   +------+   +------+
+C4| FA3  |<C3| FA2  |<C2| FA1  |<C1| FA0  |<-- C0 = 0
+  +------+   +------+   +------+   +------+
+     |          |          |          |
+     S3         S2         S1         S0
+```
+
+Example: 0101 + 0011. All four full adders work together; after the carry passes through the chain, S3 S2 S1 S0 = 1000 and C4 = 0.
+
+| Point | Serial adder | Parallel adder |
+|---|---|---|
+| Bits added | One pair per clock | All pairs at once |
+| Full adders | 1 | n |
+| Circuit type | Sequential (needs clock, shift registers, flip-flop) | Combinational |
+| Speed | Slow (n clock cycles) | Fast (only carry delay) |
+| Hardware cost | Low | High for large n |
+| Used in | Low-cost, slow devices | CPUs, ALUs |
+
+Points to note
+- In a ripple carry parallel adder, the sum is ready only after the carry has passed all stages. A carry look-ahead adder removes this delay.
+- In the serial adder, the D flip-flop must be cleared to 0 before the first bit.
+
+### 15. 2(c) For determining 2’s complement of 4-bit binary numbers, design a combinational logic circuit using necessary gates. *[47th BCS Computer Science (971) (ET: BPSC)]*
+
+Answer: The circuit has 4 inputs (A3 A2 A1 A0) and 4 outputs (B3 B2 B1 B0). It needs three XOR gates and two OR gates: `B0 = A0`, `B1 = A1 ⊕ A0`, `B2 = A2 ⊕ (A1 + A0)`, `B3 = A3 ⊕ (A2 + A1 + A0)`.
+
+Idea
+- The 2's complement of a number is its 1's complement plus 1.
+- Shortcut: start from the right. Keep every bit up to and including the first 1. Invert all the bits after it.
+- So a bit is inverted only if there is at least one 1 on its right side. An OR gate finds this, and an XOR gate does the inverting (`x ⊕ 1 = x'`, `x ⊕ 0 = x`).
+
+Truth table
+
+| A3 A2 A1 A0 | B3 B2 B1 B0 | A3 A2 A1 A0 | B3 B2 B1 B0 |
+|---|---|---|---|
+| 0000 | 0000 | 1000 | 1000 |
+| 0001 | 1111 | 1001 | 0111 |
+| 0010 | 1110 | 1010 | 0110 |
+| 0011 | 1101 | 1011 | 0101 |
+| 0100 | 1100 | 1100 | 0100 |
+| 0101 | 1011 | 1101 | 0011 |
+| 0110 | 1010 | 1110 | 0010 |
+| 0111 | 1001 | 1111 | 0001 |
+
+Simplified equations (from the K-maps of the table)
+```
+B0 = A0
+B1 = A1'A0 + A1A0'                              = A1 XOR A0
+B2 = A2'A1 + A2'A0 + A2A1'A0'                   = A2 XOR (A1 + A0)
+B3 = A3'A2 + A3'A1 + A3'A0 + A3A2'A1'A0'        = A3 XOR (A2 + A1 + A0)
+```
+
+Circuit
+```
+A0 ---------------------------------------------> B0
+
+A1 ----------------------+
+                         XOR -------------------> B1
+A0 ----------------------+
+
+A0 ---+
+      OR1 ---- (A1+A0) --+
+A1 ---+                  XOR -------------------> B2
+A2 ----------------------+
+
+(A1+A0) from OR1 ---+
+                    OR2 --- (A2+A1+A0) ---+
+A2 -----------------+                     XOR --> B3
+A3 ---------------------------------------+
+```
+
+Check with an example: A = 0110 (6)
+```
+B0 = 0
+B1 = 1 XOR 0           = 1
+B2 = 1 XOR (1 + 0)     = 0
+B3 = 0 XOR (1 + 1 + 0) = 1
+Output = 1010, which is -6 in 4-bit 2's complement (6 + 10 = 16).
+```
+
+Points to note
+- 0000 gives 0000, and 1000 (-8) gives 1000 again, because +8 does not fit in 4-bit signed numbers.
+- Another design is four NOT gates and a 4-bit adder with 1 as the carry in. It works, but it needs more gates.
+
+### 16. (৩)(খ) অ্যাডার কি? দুটি হাফ অ্যাডারের সাহায্যে একটি ফুল অ্যাডার বাস্তবায়ন করুন। *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+Answer: (Answered in English, as required for IT topics.) An `adder` is a combinational logic circuit that adds binary numbers and gives a Sum and a Carry. A full adder can be built with two half adders and one OR gate.
+
+What an adder is
+- It is the basic part of the ALU of a CPU.
+- Half adder: adds 2 bits (`A`, `B`). It has no input for a previous carry.
+- Full adder: adds 3 bits (`A`, `B` and the carry-in `Cin`).
+
+| Circuit | Inputs | Sum | Carry |
+|---|---|---|---|
+| Half adder | A, B | A ⊕ B | A.B |
+| Full adder | A, B, Cin | A ⊕ B ⊕ Cin | A.B + Cin.(A ⊕ B) |
+
+Idea of the design
+- First half adder adds `A` and `B`. It gives `S1 = A ⊕ B` and `C1 = A.B`.
+- Second half adder adds `S1` and `Cin`. It gives `Sum = S1 ⊕ Cin` and `C2 = S1.Cin`.
+- An OR gate joins the two carries: `Cout = C1 + C2`.
+
+Circuit
+```
+          +--------+  S1 = A⊕B   +--------+
+ A ------>|  Half  |------------>|  Half  |------------> Sum = A⊕B⊕Cin
+          | Adder  |             | Adder  |
+ B ------>|   1    |--+   Cin ->|   2    |--+
+          +--------+  |          +--------+  |
+                      |                      | C2 = Cin.(A⊕B)
+                      | C1 = A.B             |
+                      |                 +----v----+
+                      +---------------->| OR gate |-----> Cout = C1 + C2
+                                        +---------+
+```
+
+Proof with equations
+```
+Sum  = S1 ⊕ Cin = A ⊕ B ⊕ Cin
+Cout = C1 + C2  = A.B + Cin.(A ⊕ B)
+```
+Both are exactly the equations of a full adder.
+
+Truth table
+
+| A | B | Cin | S1 | C1 | C2 | Sum | Cout |
+|---|---|---|---|---|---|---|---|
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 0 | 0 | 1 | 0 | 0 | 0 | 1 | 0 |
+| 0 | 1 | 0 | 1 | 0 | 0 | 1 | 0 |
+| 0 | 1 | 1 | 1 | 0 | 1 | 0 | 1 |
+| 1 | 0 | 0 | 1 | 0 | 0 | 1 | 0 |
+| 1 | 0 | 1 | 1 | 0 | 1 | 0 | 1 |
+| 1 | 1 | 0 | 0 | 1 | 0 | 0 | 1 |
+| 1 | 1 | 1 | 0 | 1 | 0 | 1 | 1 |
+
+Points to note
+- `C1` and `C2` are never 1 together, so a simple OR gate is enough to join them.
+- Gates needed: 2 XOR + 2 AND + 1 OR.
+
+# Number Systems & Base Conversions (31)
 
 ## 1. ডেসিমেল ৬১ এর বাইনারি মান কত? *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1450 (ET: N/A)]*
 
@@ -3542,9 +6110,245 @@ Answer: Binary number system
 
    *A computer can only store two voltage levels, so internally everything is binary. Humans count in decimal, and programmers read long binary strings as hex because one hex digit is exactly four bits. Conversion is simply the translation between those three habits. (Diagram: GeeksforGeeks, "Number System and Base Conversions".)*
 
-# Karnaugh Map (K-Map) (24)
+## 27. 2(a) Convert the numbers (16A.6)<sub>16</sub> and (72.3)<sub>8</sub> in binary format and show their summation in Hexadecimal format. 4 *[46th BCS Computer Science (971) (ET: BPSC)]*
 
-## Karnaugh Map Simplification (21)
+Answer: (16A.6)<sub>16</sub> = (0001 0110 1010.0110)<sub>2</sub>, (72.3)<sub>8</sub> = (111 010.011)<sub>2</sub>, and their sum is (1A4.C)<sub>16</sub>.
+
+Step 1: (16A.6)<sub>16</sub> to binary. Write 4 bits for each hexadecimal digit.
+```
+   1     6     A    .   6
+ 0001  0110  1010   .  0110
+
+(16A.6)16 = (101101010.011)2
+```
+
+Step 2: (72.3)<sub>8</sub> to binary. Write 3 bits for each octal digit.
+```
+   7    2   .   3
+  111  010  .  011
+
+(72.3)8 = (111010.011)2
+```
+
+Step 3: add the two binary numbers. Keep the binary points in one line.
+```
+    1 0110 1010 . 0110
+  + 0 0011 1010 . 0110
+  ---------------------
+    1 1010 0100 . 1100
+```
+
+Step 4: change the sum to hexadecimal. Make groups of 4 bits from the binary point.
+```
+  0001  1010  0100  .  1100
+    1     A     4   .    C
+```
+
+Final answer: (16A.6)<sub>16</sub> + (72.3)<sub>8</sub> = (1A4.C)<sub>16</sub>
+
+Check in decimal
+```
+(16A.6)16 = 1x256 + 6x16 + 10 + 6/16 = 362.375
+(72.3)8   = 7x8 + 2 + 3/8            =  58.375
+Sum                                  = 420.75
+(1A4.C)16 = 1x256 + 10x16 + 4 + 12/16 = 420.75   (matches)
+```
+
+Points to note
+- In the whole part, add extra zeros on the left. In the fraction part, add them on the right: `.011` becomes `.0110`, which is 6 in hexadecimal, not 3.
+- One hexadecimal digit is 4 bits and one octal digit is 3 bits. Do not add the digits before both numbers are in the same base.
+
+## 28. 5(b) Convert the following number numbers into decimal: (i) (101101.11)<sub>2</sub> (ii) (234.5)<sub>8</sub> (iii) (ABCD)<sub>16</sub> 5 marks *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+Answer: (i) `(101101.11)₂ = (45.75)₁₀`, (ii) `(234.5)₈ = (156.625)₁₀`, (iii) `(ABCD)₁₆ = (43981)₁₀`.
+
+Rule: multiply each digit by its place value and add all the results. The place value is a power of the base. The powers are 0, 1, 2, ... to the left of the point and -1, -2, ... to the right of the point.
+```
+Decimal value = sum of ( digit x base^position )
+```
+
+(i) `(101101.11)₂`, base = 2
+```
+= 1x2^5 + 0x2^4 + 1x2^3 + 1x2^2 + 0x2^1 + 1x2^0 + 1x2^-1 + 1x2^-2
+= 32    + 0     + 8     + 4     + 0     + 1     + 0.5    + 0.25
+= 45.75
+```
+Final answer: `(101101.11)₂ = (45.75)₁₀`
+
+(ii) `(234.5)₈`, base = 8
+```
+= 2x8^2 + 3x8^1 + 4x8^0 + 5x8^-1
+= 128   + 24    + 4     + 0.625
+= 156.625
+```
+Final answer: `(234.5)₈ = (156.625)₁₀`
+
+(iii) `(ABCD)₁₆`, base = 16
+
+In hexadecimal, `A = 10`, `B = 11`, `C = 12`, `D = 13`.
+```
+= 10x16^3   + 11x16^2  + 12x16^1 + 13x16^0
+= 10x4096   + 11x256   + 12x16   + 13x1
+= 40960     + 2816     + 192     + 13
+= 43981
+```
+Final answer: `(ABCD)₁₆ = (43981)₁₀`
+
+Quick check of (i)
+```
+Integer part : 45 = 32 + 8 + 4 + 1  -> 101101
+Fraction     : 0.75 x 2 = 1.5 -> 1
+               0.50 x 2 = 1.0 -> 1  -> .11
+```
+The number comes back as `101101.11`, so the answer is right.
+
+Points to note
+- The first digit to the left of the point has power 0, not 1. This is the most common mistake.
+- Digits after the point use negative powers: `2^-1 = 0.5`, `2^-2 = 0.25`, `8^-1 = 0.125`.
+- An octal digit can only be 0 to 7, and a binary digit only 0 or 1.
+
+## 29. Convert binary 101011 into decimal. *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: (101011)₂ = (43)₁₀.
+
+Method: in a binary number each position has a weight that is a power of 2. The rightmost bit has weight 2⁰ = 1, and the weight doubles at each step to the left. Multiply each bit by its weight and add the results.
+
+| Bit | 1 | 0 | 1 | 0 | 1 | 1 |
+|---|---|---|---|---|---|---|
+| Power of 2 | 2⁵ | 2⁴ | 2³ | 2² | 2¹ | 2⁰ |
+| Weight | 32 | 16 | 8 | 4 | 2 | 1 |
+| Bit × weight | 32 | 0 | 8 | 0 | 2 | 1 |
+
+```
+(101011)2 = 1x32 + 0x16 + 1x8 + 0x4 + 1x2 + 1x1
+          = 32 + 0 + 8 + 0 + 2 + 1
+          = 43
+```
+
+Check by going back (divide 43 by 2 and keep the remainders)
+```
+43 / 2 = 21  remainder 1   (last bit)
+21 / 2 = 10  remainder 1
+10 / 2 =  5  remainder 0
+ 5 / 2 =  2  remainder 1
+ 2 / 2 =  1  remainder 0
+ 1 / 2 =  0  remainder 1   (first bit)
+
+Read from bottom to top: 101011   -> correct
+```
+
+Points to note
+- Only the positions that hold a 1 add to the sum: 32 + 8 + 2 + 1.
+- Quick check: if the last bit is 1, the decimal number must be odd. 43 is odd.
+- Start the powers from 0 at the right side, not from 1. Starting from 1 doubles the answer (86), which is a common mistake.
+
+## 30. (৭) ( 73.75)10 কে বাইনারী ও হেক্সাডেসিম্যাল প্রকাশ করুন।৫ *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+Answer: (Answered in English, as required for IT topics.) `(73.75)10 = (1001001.11)2 = (49.C)16`.
+
+Rule
+- Whole part: divide by the new base again and again, and read the remainders from bottom to top.
+- Fraction part: multiply by the new base again and again, and read the whole digits from top to bottom.
+
+(i) Decimal to binary
+
+Whole part, 73
+```
+73 / 2 = 36   remainder 1   ^
+36 / 2 = 18   remainder 0   |
+18 / 2 =  9   remainder 0   |
+ 9 / 2 =  4   remainder 1   |  read upwards
+ 4 / 2 =  2   remainder 0   |
+ 2 / 2 =  1   remainder 0   |
+ 1 / 2 =  0   remainder 1   |
+
+73 = (1001001)2
+```
+
+Fraction part, 0.75
+```
+0.75 x 2 = 1.50   ->  1   |
+0.50 x 2 = 1.00   ->  1   v  read downwards
+
+0.75 = (.11)2
+```
+So `(73.75)10 = (1001001.11)2`.
+
+(ii) Decimal to hexadecimal
+```
+73 / 16 = 4   remainder 9
+ 4 / 16 = 0   remainder 4        ->  73 = (49)16
+
+0.75 x 16 = 12.00  ->  12 = C    ->  0.75 = (.C)16
+```
+So `(73.75)10 = (49.C)16`.
+
+Check by grouping the binary number in 4 bits
+```
+0100 1001 . 1100
+  4    9  .   C      ->  (49.C)16   matches
+```
+
+Final answer: `(1001001.11)2` and `(49.C)16`
+
+Points to note
+- When grouping, add zeros on the left of the whole part and on the right of the fraction part. So `.11` becomes `.1100 = C`, not `.0011 = 3`.
+- Hex digits after 9: A = 10, B = 11, C = 12, D = 13, E = 14, F = 15.
+
+## 31. (৩)(গ) কোড কী? BCD কোড, ASCII কোড এবং EBCDIC কোড এর বর্ণনা করুন। *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+Answer: (Answered in English, as required for IT topics.) A code is a fixed group of bits (0 and 1) used to stand for a digit, a letter or a symbol. A computer understands only 0 and 1, so every character must be changed into a code first. BCD is a code for decimal digits, while ASCII and EBCDIC are codes for all characters (letters, digits and symbols).
+
+BCD code (Binary Coded Decimal)
+- Each decimal digit (0 to 9) is written separately with 4 bits. The place values are 8, 4, 2, 1, so it is also called the 8421 code.
+- Only `0000` to `1001` are used. The six patterns `1010` to `1111` are not valid.
+- Uses: digital clocks, calculators, 7-segment displays, digital meters.
+```
+Example: (259) in BCD
+
+   2      5      9
+ 0010   0101   1001      ->  0010 0101 1001
+```
+- An older 6-bit form of BCD could also show capital letters and some symbols (2^6 = 64 characters). EBCDIC was made by extending it.
+
+ASCII code (American Standard Code for Information Interchange)
+- It is a 7-bit code, so it can show 2^7 = 128 characters. It was first published in 1963.
+- It has capital letters, small letters, digits, symbols and control characters (such as Enter and Tab).
+- It is usually stored in 8 bits (1 byte). The extra bit was used for parity or to make extended sets of 256 characters.
+- Uses: personal computers, keyboards, the internet. Unicode keeps the same first 128 codes.
+```
+'A' = 65 = 100 0001       'a' = 97 = 110 0001       '1' = 49 = 011 0001
+```
+
+EBCDIC code (Extended Binary Coded Decimal Interchange Code)
+- It is an 8-bit code, so it has 2^8 = 256 code places. IBM made it in 1963-64 for its System/360 computers.
+- The 8 bits are divided into two parts: 4 zone bits and 4 digit bits.
+- Its letters are not in one continuous line: there are gaps after I and after R.
+- Uses: IBM mainframe computers.
+```
+'A' = 1100 0001 (C1 hex)       '1' = 1111 0001 (F1 hex)
+       zone digit                     zone digit
+```
+
+Comparison
+
+| Point | BCD | ASCII | EBCDIC |
+|---|---|---|---|
+| Full form | Binary Coded Decimal | American Standard Code for Information Interchange | Extended Binary Coded Decimal Interchange Code |
+| Bits | 4 (per digit) | 7 (stored in 8) | 8 |
+| Number of codes | 10 digits | 128 | 256 |
+| What it shows | Only digits 0-9 | Letters, digits, symbols, controls | Letters, digits, symbols, controls |
+| Code of `A` | None in 4-bit BCD | 65 (41 hex) | 193 (C1 hex) |
+| Mainly used in | Displays, calculators | PCs and the internet | IBM mainframes |
+
+Points to note
+- In ASCII, digits come before capital letters, and capital letters come before small letters. In EBCDIC the order is the opposite: small letters, capital letters, then digits.
+- ASCII and EBCDIC give different codes for the same letter, so a file must be converted when it moves between a PC and an IBM mainframe.
+- None of these codes can show Bangla. For Bangla we use Unicode.
+
+# Karnaugh Map (K-Map) (29)
+
+## Karnaugh Map Simplification (26)
 
 ### 1. Simplify the following boolean expression using 4 variable K-map: F(A,B,C,D) = ∑ m(0,3,5,7,8,10,11,12,13,14,15). Draw the K-map grid, clearly show your groupings (loops), and write the final simplified Sum-of-Products (SOP) expression. [SO IT 25-07-2026]
 
@@ -3871,7 +6675,7 @@ Answer: f(A,B,C) = A'B'C' + A'B'C + A'BC + A'BC' + ABC' + ABC
    - Six product terms of three literals each have reduced to two literals and one OR gate. That saving is exactly what a K-map is for.
    - Note that `C` disappears completely: the output does not depend on it at all.
 
-### 5. Simplify using K-Map/SOP F = \Sigma(1,3,5,9,11,12,13,14) *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 CMPCT 398 (ET: JOCL)]*
+### 5. Simplify using K-Map/SOP F = \Sigma(1,3,5,9,11,12,13,14) *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 CMPCT 398 (ET: JOCL)], [BPDB Assistant Engineer (CSE) 10.05.2024 (ET: BUET)]*
 
     Answer: $F(A,B,C,D) = \Sigma m(1, 3, 5, 9, 11, 12, 13, 14)$
 
@@ -4031,7 +6835,7 @@ Answer: F(A,B,C,D) = Sigma(2, 8, 9, 11, 13, 15)
     - `A` disappears from the answer entirely. That is a real result, not an oversight: the map's top and bottom halves are identical, so the output does not depend on `A` at all.
     - Groups **may overlap** — minterms 0 and 8 appear in two groups here, which is perfectly allowed and often necessary.
 
-### 8. 6.8 Simplify the following boolean expression using 4 variable K-map: F(A,B,C,D)= \sum m(0,3,5,7,8,10,11,12,13,14,15). Draw the K-map grid, clearly show your groupings (loops), and write the final simplified Sum-of-Products (SOP) expression. *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
+### 8. 6.8 Simplify the following boolean expression using 4 variable K-map: F(A,B,C,D)= \sum m(0,3,5,7,8,10,11,12,13,14,15). Draw the K-map grid, clearly show your groupings (loops), and write the final simplified Sum-of-Products (SOP) expression. *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)], [Combined Bank Assistant Engineer (IT) / AME 08.05.2026], [Combined Bank Assistant Engineer (IT) / AME 24.01.2026]*
 
 Answer: F(A,B,C,D) = Sigma m(0, 3, 5, 7, 8, 10, 11, 12, 13, 14, 15)
 
@@ -5097,6 +7901,303 @@ Answer: F(A, B, C, D) = ACD + AB + D' + AC'D
     ```
     - The whole expression reduces to `one inverter and one OR gate`. B and C disappear completely — the output does not depend on them at all.
 
+### 22. 7 segment display, a segment consists of BCD code that represent by ABCD, a segment is on by 2,3,5,6,7,8,9. Write the Boolean expression in SOP form and simplify with Kmap. *[Combined Bank ( Sonali, Janata, RAKUB) Senior Officer (IT) 2020]*
+
+Answer: Here the segment is ON for the digits 2, 3, 5, 6, 7, 8 and 9, and the BCD codes 10 to 15 never occur (don't care). So `a = Σm(2,3,5,6,7,8,9) + d(10,11,12,13,14,15)`, and the K-map gives `a = A + C + BD`.
+
+Step 1: Truth table (A is the most significant bit, D is the least)
+
+| Digit | A B C D | a |
+|---|---|---|
+| 0 | 0 0 0 0 | 0 |
+| 1 | 0 0 0 1 | 0 |
+| 2 | 0 0 1 0 | 1 |
+| 3 | 0 0 1 1 | 1 |
+| 4 | 0 1 0 0 | 0 |
+| 5 | 0 1 0 1 | 1 |
+| 6 | 0 1 1 0 | 1 |
+| 7 | 0 1 1 1 | 1 |
+| 8 | 1 0 0 0 | 1 |
+| 9 | 1 0 0 1 | 1 |
+| 10 to 15 | not valid in BCD | X |
+
+Step 2: Boolean expression in SOP form
+
+Write one product term for each row where `a = 1`.
+```
+a = A'B'CD' + A'B'CD + A'BC'D + A'BCD' + A'BCD + AB'C'D' + AB'C'D
+      (2)      (3)      (5)      (6)      (7)      (8)       (9)
+```
+
+Step 3: K-map (rows AB, columns CD, both in Gray code order)
+```
+ AB\CD   00   01   11   10
+  00      0    0    1    1        m0   m1   m3   m2
+  01      0    1    1    1        m4   m5   m7   m6
+  11      X    X    X    X        m12  m13  m15  m14
+  10      1    1    X    X        m8   m9   m11  m10
+```
+
+Step 4: Grouping (use X as 1 when it makes a bigger group)
+
+| Group | Cells | Term |
+|---|---|---|
+| 8 cells: two lower rows (AB = 11, 10) | 8, 9, 10, 11, 12, 13, 14, 15 | A |
+| 8 cells: two right columns (CD = 11, 10) | 2, 3, 6, 7, 10, 11, 14, 15 | C |
+| 4 cells: middle square | 5, 7, 13, 15 | BD |
+
+Final answer:
+```
+a = A + C + BD
+```
+
+Circuit
+```
+B ---|‾‾\
+     |   )--- BD ---\‾‾\
+D ---|__/            \   \
+A --------------------)   )--- a
+C -------------------/___/
+      (one 2-input AND, one 3-input OR)
+```
+
+Check: digit 1 (0001) gives 0 + 0 + 0 = 0, digit 4 (0100) gives 0, digit 5 (0101) gives BD = 1, digit 8 gives A = 1. All rows match.
+
+Points to note
+- On a real 7-segment display the top segment `a` is also ON for the digit 0. The question does not list 0, so we followed the question. If 0 is included, the four corner cells (0, 2, 8, 10) make one more group and `a = A + C + BD + B'D'`.
+- Without the don't-care cells the answer would be longer: `a = A'C + A'BD + AB'C'`.
+- Always put 10 to 15 as X for a BCD input. This is what makes the expression short.
+
+### 23. Solve the following function using K-map. F (w, x, y, z)= ∑(0,4,5,6,12,14,15) *[Combined Bank Senior Officer (IT) 31.01.2022]*
+
+Answer: F(w, x, y, z) = xz' + w'xy' + w'y'z' + wxy
+
+We place a 1 in the K-map for every given minterm, group the 1s in blocks of 2, 4 or 8, and write one term for each group.
+
+K-map (rows `wx`, columns `yz`, both in Gray code order)
+```
+   wx\yz   00    01    11    10
+    00      1     0     0     0       m0   m1   m3   m2
+    01      1     1     0     1       m4   m5   m7   m6
+    11      1     0     1     1       m12  m13  m15  m14
+    10      0     0     0     0       m8   m9   m11  m10
+```
+
+Groups
+
+| Group | Cells | What stays the same | Term |
+|---|---|---|---|
+| 1 | m4, m6, m12, m14 | x = 1, z = 0 | `xz'` |
+| 2 | m4, m5 | w = 0, x = 1, y = 0 | `w'xy'` |
+| 3 | m0, m4 | w = 0, y = 0, z = 0 | `w'y'z'` |
+| 4 | m14, m15 | w = 1, x = 1, y = 1 | `wxy` |
+
+- Group 1 has four cells. The columns `00` and `10` are neighbours because the map wraps around from left to right.
+- m4 is used in three groups and m14 in two groups. This is allowed, because a 1 may be used again to make a group bigger.
+
+Why all four groups are needed
+
+| Cell | Only group that can cover it |
+|---|---|
+| m0 | `w'y'z'` |
+| m5 | `w'xy'` |
+| m15 | `wxy` |
+| m6 and m12 | `xz'` |
+
+Each term is an essential prime implicant, so no term can be removed.
+
+Final answer: `F = xz' + w'xy' + w'y'z' + wxy`
+
+Points to note
+- Write the rows and columns as 00, 01, 11, 10 (not 00, 01, 10, 11). Otherwise neighbouring cells will not differ by only one bit.
+- Check: the four terms cover exactly 0, 4, 5, 6, 12, 14 and 15, and no 0 cell is covered.
+
+### 24. Make a boolean expression using Karnaugh map: ∑m = (3,5,7,9,11,13,14,15) *[Combined 3 Bank AE (IT)/ AHME/ SO 24.12.2021 (ET: ANZA)]*
+
+Answer: F(A, B, C, D) = AD + BD + CD + ABC
+
+The largest minterm is 15, so the function has 4 variables. The question does not name them, so we use A, B, C, D (A is the most significant bit).
+
+K-map (rows `AB`, columns `CD`, both in Gray code order)
+```
+   AB\CD   00    01    11    10
+    00      0     0     1     0       m0   m1   m3   m2
+    01      0     1     1     0       m4   m5   m7   m6
+    11      0     1     1     1       m12  m13  m15  m14
+    10      0     1     1     0       m8   m9   m11  m10
+```
+
+Groups
+
+| Group | Cells | What stays the same | Term |
+|---|---|---|---|
+| 1 | m3, m7, m11, m15 | C = 1, D = 1 | `CD` |
+| 2 | m5, m7, m13, m15 | B = 1, D = 1 | `BD` |
+| 3 | m9, m11, m13, m15 | A = 1, D = 1 | `AD` |
+| 4 | m14, m15 | A = 1, B = 1, C = 1 | `ABC` |
+
+Why all four groups are needed
+- m3 can be covered only by `CD`.
+- m5 can be covered only by `BD`.
+- m9 can be covered only by `AD`.
+- m14 can be covered only by `ABC`.
+
+So every term is an essential prime implicant and the answer is minimal.
+
+Final answer: `F = AD + BD + CD + ABC`
+
+It can also be written as `F = D(A + B + C) + ABC`.
+
+Points to note
+- m15 is used in all four groups. A 1 may be used more than once to make bigger groups.
+- m14 has only one neighbour with a 1 (m15), so its group has two cells and its term has three letters.
+- A bigger group gives a shorter term: 2 cells give 3 letters, 4 cells give 2 letters, 8 cells give 1 letter (for 4 variables).
+
+### 25. 3. (a) নিচের ফাংশনটিকে কে-ম্যাপে উল্লেখ করুন ও ফাংশনটি সিমপ্লিফাই করুন। *[EGCB Sub-Assistant Engineer (ICT) 2022 (ET: BUET)]*
+
+f(A, B, C) = $\overline{A}\,\overline{B}\,\overline{C} + \overline{A}C + \overline{A}B + BC$
+
+Answer: (Answered in English, as required for IT topics.) The simplified function is `f(A, B, C) = A' + BC`. We first write the function as minterms, then put the 1s in a 3-variable K-map, and then make the largest groups.
+
+Step 1: Find the minterms
+
+A missing variable can be 0 or 1, so a two-variable term covers two cells.
+
+| Term | Values of ABC | Minterms |
+|---|---|---|
+| `A'B'C'` | 000 | m0 |
+| `A'C` | 001, 011 | m1, m3 |
+| `A'B` | 010, 011 | m2, m3 |
+| `BC` | 011, 111 | m3, m7 |
+
+So `f(A, B, C) = Σm(0, 1, 2, 3, 7)`.
+
+Step 2: Draw the K-map
+
+The columns are in Gray code order (00, 01, 11, 10), so two neighbour cells differ in only one variable.
+
+| A \ BC | 00 | 01 | 11 | 10 |
+|---|---|---|---|---|
+| 0 | 1 (m0) | 1 (m1) | 1 (m3) | 1 (m2) |
+| 1 | 0 (m4) | 0 (m5) | 1 (m7) | 0 (m6) |
+
+Step 3: Make the groups
+
+```
+ A\BC    00    01    11    10
+       +-----------------------+
+  0    |  1     1     1     1  |   Group 1 (quad): m0, m1, m3, m2
+       +-----------------------+
+  1       0     0     1     0
+
+  Group 2 (pair): m3 and m7, the column BC = 11
+```
+
+| Group | Cells | What stays the same | What changes | Term |
+|---|---|---|---|---|
+| 1 | m0, m1, m2, m3 | A = 0 | B and C | `A'` |
+| 2 | m3, m7 | B = 1, C = 1 | A | `BC` |
+
+- The cell m3 is used in both groups. This is allowed, because a bigger group gives a shorter term.
+
+Step 4: Write the result
+```
+f(A, B, C) = A' + BC
+```
+
+Check by Boolean algebra
+```
+f = A'B'C' + A'C + A'B + BC
+  = A'(B'C' + C + B) + BC
+  = A'(B'C' + (B + C)) + BC
+  = A'((B + C)' + (B + C)) + BC      De Morgan: B'C' = (B + C)'
+  = A'(1) + BC
+  = A' + BC
+```
+
+Check by truth table
+
+| A | B | C | Given f | A' + BC |
+|---|---|---|---|---|
+| 0 | 0 | 0 | 1 | 1 |
+| 0 | 0 | 1 | 1 | 1 |
+| 0 | 1 | 0 | 1 | 1 |
+| 0 | 1 | 1 | 1 | 1 |
+| 1 | 0 | 0 | 0 | 0 |
+| 1 | 0 | 1 | 0 | 0 |
+| 1 | 1 | 0 | 0 | 0 |
+| 1 | 1 | 1 | 1 | 1 |
+
+Final answer: `f(A, B, C) = A' + BC`
+
+Points to note
+- A group must have 1, 2, 4 or 8 cells. A group of 4 removes two variables, and a group of 2 removes one variable.
+- Do not write the column order as 00, 01, 10, 11. Then the neighbour cells are wrong and the groups are wrong.
+- Do not take m7 alone. Pairing it with m3 gives `BC` instead of `ABC`.
+
+### 26. 1. (c) Simplify the following expression using K-Map for 5 Variables Σm (0, 2, 4, 7, 8, 10, 12, 16, 18, 20, 23, 24, 25, 26, 27, 28). (5 marks) *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
+
+Answer: With variables A, B, C, D, E (A is the most significant bit), the minimal result is `F = C'E' + D'E' + B'CDE + ABC'`.
+
+Step 1 - Draw the map
+
+Five variables need `2^5 = 32` cells. We draw two 4-variable maps, one for `A = 0` (minterms 0 to 15) and one for `A = 1` (minterms 16 to 31). Each cell shows its value and its minterm number.
+
+Map for A = 0
+```
+  BC\DE  00     01     11     10
+   00    1 m0   0 m1   0 m3   1 m2
+   01    1 m4   0 m5   1 m7   0 m6
+   11    1 m12  0 m13  0 m15  0 m14
+   10    1 m8   0 m9   0 m11  1 m10
+```
+
+Map for A = 1
+```
+  BC\DE  00     01     11     10
+   00    1 m16  0 m17  0 m19  1 m18
+   01    1 m20  0 m21  1 m23  0 m22
+   11    1 m28  0 m29  0 m31  0 m30
+   10    1 m24  1 m25  1 m27  1 m26
+```
+
+Think of the two maps as lying one on top of the other. A cell is also adjacent to the cell in the same position on the other map (the numbers differ by 16). If a group covers the same cells in both maps, `A` disappears from the term.
+
+Step 2 - Make the groups
+
+| Group | Minterms covered | Cells | Common values | Term |
+|---|---|---|---|---|
+| 1 | 0, 2, 8, 10, 16, 18, 24, 26 | 8 (both maps) | C = 0, E = 0 | `C'E'` |
+| 2 | 0, 4, 8, 12, 16, 20, 24, 28 | 8 (both maps) | D = 0, E = 0 | `D'E'` |
+| 3 | 7, 23 | 2 (both maps) | B = 0, C = 1, D = 1, E = 1 | `B'CDE` |
+| 4 | 24, 25, 26, 27 | 4 (only A = 1 map) | A = 1, B = 1, C = 0 | `ABC'` |
+
+- Group 1 is the four corners of both maps. The top and bottom rows are adjacent, and so are the left and right columns.
+- Group 2 is the full first column (`DE = 00`) of both maps.
+- Group 3 is one cell in each map in the same position, so only `A` is removed.
+- Group 4 is the full last row (`BC = 10`) of the `A = 1` map.
+
+Step 3 - Check that every group is needed
+
+| Minterm | Covered only by |
+|---|---|
+| 2 | `C'E'` |
+| 4 | `D'E'` |
+| 7 | `B'CDE` |
+| 25 | `ABC'` |
+
+Each group covers at least one minterm that no other group covers. So all four are essential prime implicants, and together they cover all 16 minterms.
+
+Final answer:
+```
+F(A,B,C,D,E) = C'E' + D'E' + B'CDE + ABC'
+```
+
+Points to note
+- A group of 8 cells removes 3 variables, 4 cells remove 2, and 2 cells remove 1.
+- The column order is Gray code: 00, 01, 11, 10. Writing 00, 01, 10, 11 is the usual mistake.
+- `C'E' + D'E'` can also be written as `E'(C' + D')`, but the sum-of-products form above is the standard K-map answer.
+
 ## Miscellaneous Off-Topic Content (3)
 
 ### 1. Sentence correction -5 *[Bangladesh Bridge Authority Assistant Programmer 12.07.2025 BTBX 92 (ET: IBA)]*
@@ -5129,7 +8230,7 @@ Answer:
     - বিক্রয়মূল্য $31$ টাকা বেশি হলে ক্রয়মূল্য $= \frac{100 \times 31}{15.5} = \frac{100 \times 310}{155} = 200$ টাকা।
     - উত্তর: দ্রব্যটির ক্রয়মূল্য ২০০ টাকা।
 
-### 2. Traversing the tree and calculate Pre-order and post-order from below Tree. *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 CMPCT 397 (ET: JOCL)]*
+### 2. Traversing the tree and calculate Pre-order and post-order from below Tree. *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 CMPCT 397 (ET: JOCL)], [BPDB Assistant Engineer (CSE) 10.05.2024 (ET: BUET)]*
 
     Answer: (This is a data-structures question that appears inside the digital-logic file. **The tree figure was not captured with the question**, so the standard tree below is used to show the method — substitute your paper's tree and the procedure is identical.)
 
@@ -5249,1616 +8350,7 @@ Answer:
     - The decisive technique is **expected monetary value**: `Σ (probability × cost)` for each branch, then choose the smallest. Quoting the headline 30 lakh for option (b) without weighting it by the 70% failure risk is the trap this question sets.
     - Expected value is the right criterion only when the amounts are **survivable**. For a one-off decision that could bankrupt the company, the **worst case** matters more than the average.
 
-# Combinational Circuits (Adders, Encoders, MUX) (24)
-
-## Adders & Custom Combinational Logic Design (12)
-
-### 1. A 3-bit input (ABC) is given to a combinational logic circuit. The output (D) should be 1 when the number of 1s in the input combination (ABC) is odd; otherwise, (D) should be 0. Construct the truth table and determine the Boolean expression for the output (D). *[BUET Msc 03.10.2026 CMPCT 1465 (ET: BUET)]*
-
-Answer: This is an odd-parity circuit. Truth table:
-| A | B | C | D |
-|---|---|---|---|
-| 0 | 0 | 0 | 0 |
-| 0 | 0 | 1 | 1 |
-| 0 | 1 | 0 | 1 |
-| 0 | 1 | 1 | 0 |
-| 1 | 0 | 0 | 1 |
-| 1 | 0 | 1 | 0 |
-| 1 | 1 | 0 | 0 |
-| 1 | 1 | 1 | 1 |
-- D = 1 for minterms 1, 2, 4, 7
-- D = A'B'C + A'BC' + AB'C' + ABC
-- Group: D = A'(B'C + BC') + A(B'C' + BC) = A'(B xor C) + A(B xor C)'
-- So D = A xor B xor C
-- The K-map is a checkerboard, so no grouping is possible; the XOR form is the simplest.
-```
-   A --\
-        XOR --- X --\
-   B --/             XOR --- D
-   C ---------------/
-```
-- Two XOR gates are enough: X = A xor B, then D = X xor C.
-
-### 2. What is half adder? *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 CMPCT 1450 (ET: N/A)]*
-
-Answer: A `half adder` is a combinational circuit that adds `two` one-bit binary numbers and produces two outputs — a `Sum` and a `Carry`.
-
-   - It is called "half" because it cannot accept a carry coming in from a previous stage. That is why it can only be used for the least significant bit of an addition.
-
-   Truth table
-   ```
-   A  B | Sum | Carry
-   -----+-----+------
-   0  0 |  0  |  0
-   0  1 |  1  |  0
-   1  0 |  1  |  0
-   1  1 |  0  |  1        1 + 1 = 10 in binary : sum 0, carry 1
-   ```
-
-   Boolean expressions
-   ```
-   Sum   = A'B + AB' = A (+) B          XOR gate
-   Carry = A . B                         AND gate
-   ```
-
-   Logic circuit
-   ```
-      A ---+-----|\
-           |     | ))--- Sum = A (+) B
-      B ---+--+--|/
-           |  |
-           |  |
-           +--+--|‾‾\
-                 |    )--- Carry = A . B
-                 |___/
-   ```
-
-   Block diagram
-   ```
-           +-------------+
-      A ---|             |--- Sum
-           | Half Adder  |
-      B ---|             |--- Carry
-           +-------------+
-   ```
-
-   Points to note
-   - Only `two gates` are needed: one XOR and one AND.
-   - Built from NAND gates alone it takes 5 gates.
-   - Limitation: it has no `carry-in`, so half adders cannot be chained to add multi-bit numbers. Two half adders plus one OR gate make a `full adder`, which does accept a carry-in and can be chained.
-   - Uses: the least significant stage of an adder, incrementers, and inside ALUs.
-
-### 3. Design a Full Adder circuit using basic logic gates (AND, OR, NOT). Draw the truth table, derive the Boolean expressions for the Sum (S) and Carry (C_{out}), and draw the complete circuit diagram. *[Combined Bank Senior Officer (IT) 17.10.2025 CMPCT 1423 (ET: E-Zone)]*
-
-Answer: A `full adder` adds three one-bit inputs — A, B and a carry from the previous stage, `Cin` — and produces two outputs, a `Sum` and a `carry out`, `Cout`.
-
-   Truth table
-   ```
-   A  B  Cin | Sum | Cout
-   ----------+-----+-----
-   0  0   0  |  0  |  0
-   0  0   1  |  1  |  0
-   0  1   0  |  1  |  0
-   0  1   1  |  0  |  1
-   1  0   0  |  1  |  0
-   1  0   1  |  0  |  1
-   1  1   0  |  0  |  1
-   1  1   1  |  1  |  1
-   ```
-
-   Boolean expressions from the truth table
-   ```
-   Sum  = Sigma m(1, 2, 4, 7)
-        = A'B'Cin + A'BCin' + AB'Cin' + ABCin
-
-   Cout = Sigma m(3, 5, 6, 7)
-        = A'BCin + AB'Cin + ABCin' + ABCin
-   ```
-
-   Simplify Sum
-   ```
-   Sum = Cin'(A'B + AB') + Cin(A'B' + AB)
-       = Cin'(A (+) B) + Cin(A (+) B)'
-       = A (+) B (+) Cin              a three-input XOR
-   ```
-   - Sum cannot be reduced further — it is 1 when an `odd` number of inputs are 1.
-
-   Simplify Cout with a K-map
-   ```
-      AB\Cin   0     1
-       00      0     0
-       01      0     1
-       11      1     1
-       10      0     1
-
-   Groups of two :
-      ABCin' + ABCin  -> AB
-      A'BCin + ABCin  -> BCin
-      AB'Cin + ABCin  -> ACin
-
-   Cout = AB + BCin + ACin
-   ```
-   - Cout is the `majority function`: it is 1 when two or more inputs are 1.
-
-   Circuit using AND, OR and NOT only
-   ```
-      A ---+--|>o-- A' --+
-           |             |---|‾‾\
-      B ---+--|>o-- B' --+---|    )--- A'B'Cin ---+
-           |             |   |___/                |
-      Cin -+-------------+                        |
-                                                  |
-           (three more 3-input AND gates, one per minterm of Sum)
-                                                  |---|\
-      A'BCin' --------------------------------+   |   | )--- Sum
-      AB'Cin' --------------------------------+---+   |/
-      ABCin   --------------------------------+      (4-input OR)
-
-      A ---+---|‾‾\
-           |   |    )--- A.B -----+
-      B ---+---|___/              |
-           |                      |
-      B ---+---|‾‾\               |---|\
-           |   |    )--- B.Cin ---+   | )--- Cout
-      Cin -+---|___/              |   |/
-           |                      |  (3-input OR)
-      A ---+---|‾‾\               |
-           |   |    )--- A.Cin ---+
-      Cin -+---|___/
-   ```
-
-   - Gate count with basic gates: 3 inverters + 4 three-input AND + 3 two-input AND + 1 four-input OR + 1 three-input OR = 12 gates. (In practice a smaller 5-gate XOR-based design — `Sum = A⊕B⊕Cin`, `Cout = AB + Cin(A⊕B)` — is used instead, since it has a shorter carry path.)
-
-   The full adder circuit
-   ![A full adder built from two XOR gates, two AND gates and an OR gate, taking inputs A, B and Carry-in and producing Sum and Carry-out](images/full-adder-gfg.webp)
-
-   *Sum = A ⊕ B ⊕ Cin, Carry = AB + Cin(A ⊕ B). Read the circuit and you can see those two expressions in the wiring. (Diagram: GeeksforGeeks, "Full Adder in Digital Logic".)*
-
-### 4. Design a full adder using NAND gates only. *[Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 CMPCT 1439 (ET: BUET)]*
-
-Answer: A full adder needs `9 NAND gates`. The design is two NAND half adders plus one extra NAND to combine the carries.
-
-   Required functions
-   ```
-   Sum  = A (+) B (+) Cin
-   Cout = AB + Cin(A (+) B)
-   ```
-
-   Step 1 — XOR from 4 NAND gates
-   ```
-      A ---+-------------------|\
-           |                   | )o--- G2 = (A.X)' ---+
-           |         +---------|/                     |
-           +---|\    |                                |---|\
-               | )o--+--- X = (A.B)'                  |   | )o--- A (+) B
-           +---|/    |                                |---|/
-           |  (G1)   |                                |
-      B ---+---------+--------|\                      |
-                              | )o--- G3 = (B.X)' ----+
-      B ----------------------|/
-   ```
-
-   Step 2 — the complete 9-gate circuit
-   ```
-      First half adder  (gates 1-4)
-         A, B  ---->  H1 = A (+) B
-         the internal node X1 = (A.B)' is kept
-
-      Second half adder (gates 5-8)
-         H1, Cin ---->  Sum = H1 (+) Cin = A (+) B (+) Cin
-         the internal node X2 = (H1.Cin)' is kept
-
-      Carry combiner   (gate 9)
-         Cout = (X1 . X2)'
-   ```
-   ```
-           +---------------+                +---------------+
-      A ---| NAND half     |--- H1 ---------| NAND half     |--- Sum
-      B ---| adder (4 gts) |                | adder (4 gts) |
-           |               |--- X1 --+      |               |--- X2 --+
-           +---------------+         |      +---------------+         |
-                                     |   Cin ---^                     |
-                                     |                                |
-                                     +-------|\                       |
-                                             | )o--- Cout             |
-                                     +-------|/                       |
-                                     |      (gate 9)                  |
-                                     +--------------------------------+
-   ```
-
-   Why gate 9 gives the correct carry
-   ```
-      X1 = (A.B)'         so  X1' = A.B
-      X2 = (H1.Cin)'      so  X2' = (A (+) B).Cin
-
-      Cout = (X1 . X2)' = X1' + X2'          De Morgan
-           = A.B + (A (+) B).Cin             the standard carry expression
-   ```
-
-   Verification
-   ```
-   A  B  Cin | H1=A(+)B | X1=(AB)' | X2=(H1.Cin)' | Sum | Cout=(X1.X2)'
-   ----------+----------+----------+--------------+-----+--------------
-   0  0   0  |    0     |    1     |      1       |  0  |      0
-   0  0   1  |    0     |    1     |      1       |  1  |      0
-   0  1   0  |    1     |    1     |      1       |  1  |      0
-   0  1   1  |    1     |    1     |      0       |  0  |      1
-   1  0   0  |    1     |    1     |      1       |  1  |      0
-   1  0   1  |    1     |    1     |      0       |  0  |      1
-   1  1   0  |    0     |    0     |      1       |  0  |      1
-   1  1   1  |    0     |    0     |      1       |  1  |      1
-   ```
-   - The Sum and Cout columns match the full adder truth table exactly. The gate-saving trick is `reusing the internal NAND node` of each half adder instead of a separate OR gate — building XOR/AND/OR separately from NAND would need far more than 9 gates.
-
-### 5. Design a full adder using two half adders and an OR gate? *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CMPCT 1339 (ET: N/A)]*
-
-Answer: A `full adder` adds three bits — A, B and `Cin` — giving a `Sum` and a `Cout`. A `half adder` adds only two bits. Two half adders and one OR gate build a full adder.
-
-   Half adder recap
-   ```
-   Sum   = A (+) B          XOR gate
-   Carry = A . B            AND gate
-   ```
-
-   Construction
-   ```
-           +-------------+                 +-------------+
-      A ---|   Half      |--- S1 ----------|   Half      |--- Sum
-           |   Adder 1   |                 |   Adder 2   |
-      B ---|             |--- C1 --+  Cin -|             |--- C2 --+
-           +-------------+         |       +-------------+         |
-                                   |                               |
-                                   +----------|\                   |
-                                              | )--- Cout          |
-                                   +----------|/                   |
-                                   |         (OR)                  |
-                                   +-------------------------------+
-   ```
-   - Half adder 1 adds A and B, giving `S1 = A (+) B` and `C1 = A.B`.
-   - Half adder 2 adds S1 and Cin, giving `Sum = S1 (+) Cin` and `C2 = S1.Cin`.
-   - The OR gate combines the two carries: `Cout = C1 + C2`.
-
-   Gate-level view
-   ```
-      A ---|\                    S1
-           | ))-----+------------|\
-      B ---|/       |            | ))--- Sum = A (+) B (+) Cin
-                    |    Cin ----|/
-                    |     |
-                    |     |
-                    +--|‾‾\
-                       |    )--- C2 = S1.Cin ---|\
-      Cin -------------|__/                     | )--- Cout
-                                                |/
-      A ---|‾‾\                                 |
-           |    )--- C1 = A.B --------------- --+
-      B ---|__/
-   ```
-
-   Proof of the expressions
-   ```
-   Sum  = S1 (+) Cin = (A (+) B) (+) Cin = A (+) B (+) Cin        correct
-
-   Cout = C1 + C2
-        = A.B + (A (+) B).Cin
-        = A.B + (A'B + AB').Cin
-        = AB + A'BCin + AB'Cin
-        = AB + BCin + ACin                                        correct
-   ```
-   - The last step uses `AB + A'BCin = B(A + A'Cin) = B(A + Cin)`, giving `AB + BCin`, and the same for A.
-
-   Verification
-   ```
-   A  B  Cin | S1 | C1 | Sum | C2 | Cout = C1+C2
-   ----------+----+----+-----+----+-------------
-   0  0   0  | 0  | 0  |  0  | 0  |      0
-   0  0   1  | 0  | 0  |  1  | 0  |      0
-   0  1   0  | 1  | 0  |  1  | 0  |      0
-   0  1   1  | 1  | 0  |  0  | 1  |      1
-   1  0   0  | 1  | 0  |  1  | 0  |      0
-   1  0   1  | 1  | 0  |  0  | 1  |      1
-   1  1   0  | 0  | 1  |  0  | 0  |      1
-   1  1   1  | 0  | 1  |  1  | 0  |      1
-   ```
-   - Matches the full adder truth table exactly. Note: `C1 and C2 can never both be 1` (C1=1 needs A=B=1, which forces S1=0 hence C2=0), so the OR gate could equally be an XOR gate.
-
-   Full adder from two half adders
-   ![A full adder drawn as two half adders in series with an OR gate combining their carry outputs](images/full-adder-gfg.webp)
-
-   *The first half adder adds A and B; the second adds that partial sum to Cin; the OR gate collects the two carries, because a carry can be produced by either stage but never by both. (Diagram: GeeksforGeeks, "Full Adder in Digital Logic".)*
-
-### 6. Truth Table from the following circuit (2-bit input A, B full adder with carry bit C_{in}). *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 CMPCT 314 (ET: N/A)]*
-
-Answer: A `full adder` adds three one-bit inputs — A, B and the carry from the previous stage, `Cin` — and produces a `Sum` and a `carry out`, `Cout`.
-
-   Circuit
-   ```
-      A ---|\                    S1
-           | ))-----+------------|\
-      B ---|/       |            | ))--- Sum
-                    |    Cin ----|/
-                    |     |
-                    +--|‾‾\
-                       |    )--- C2 ---|\
-      Cin -------------|__/            | )--- Cout
-                                       |/
-      A ---|‾‾\                        |
-           |    )--- C1 ---------------+
-      B ---|__/
-   ```
-
-   Boolean expressions
-   ```
-   Sum  = A (+) B (+) Cin
-   Cout = A.B + B.Cin + A.Cin
-   ```
-
-   Truth table
-   ```
-   A  B  Cin | A+B+Cin | Sum | Cout   | meaning
-   ----------+---------+-----+--------+-------------------
-   0  0   0  |    0    |  0  |   0    | 0 = binary 00
-   0  0   1  |    1    |  1  |   0    | 1 = binary 01
-   0  1   0  |    1    |  1  |   0    | 1 = binary 01
-   0  1   1  |    2    |  0  |   1    | 2 = binary 10
-   1  0   0  |    1    |  1  |   0    | 1 = binary 01
-   1  0   1  |    2    |  0  |   1    | 2 = binary 10
-   1  1   0  |    2    |  0  |   1    | 2 = binary 10
-   1  1   1  |    3    |  1  |   1    | 3 = binary 11
-   ```
-
-   How to read it
-   - The right-hand column shows what the circuit is actually doing: it counts how many of the three inputs are 1 and writes that count as a two-bit number, `Cout Sum`.
-   - `Sum` is 1 when an `odd` number of inputs are 1 — that is exactly the three-input XOR.
-   - `Cout` is 1 when `two or more` inputs are 1 — the majority function.
-
-   Minterm form
-   ```
-   Sum  = Sigma m(1, 2, 4, 7)
-   Cout = Sigma m(3, 5, 6, 7)
-   ```
-
-   - Point worth noting: `n` full adders chained together, each one's Cout feeding the next one's Cin, form an `n-bit ripple carry adder`. The carry has to travel through every stage, which is why the ripple adder is slow and why carry-look-ahead adders were invented.
-
-### 7. What is Half Adder circuit? Expalin with block diagram with logic circuit. *[Bangladesh Livestock Research Institute Assistant Maintenance Engineer 20.05.2023 CMPCT 497 (ET: N/A)]*
-
-Answer: A `half adder` is a combinational circuit that adds two one-bit binary numbers A and B, producing a `Sum` bit and a `Carry` bit.
-
-    - It is called "half" because it has no input for a carry coming from the previous stage. Two half adders plus an OR gate make a `full adder`, which does have one.
-
-    Truth table
-    ```
-    A  B | Sum | Carry
-    -----+-----+------
-    0  0 |  0  |  0
-    0  1 |  1  |  0
-    1  0 |  1  |  0
-    1  1 |  0  |  1        1 + 1 = 10 in binary
-    ```
-
-    Boolean expressions
-    ```
-    Sum   = A'B + AB' = A (+) B          XOR gate
-    Carry = A . B                         AND gate
-    ```
-
-    Block diagram
-    ```
-            +-------------------+
-       A ---|                   |--- Sum   = A (+) B
-            |    Half Adder     |
-       B ---|                   |--- Carry = A . B
-            +-------------------+
-    ```
-
-    Logic circuit
-    ```
-       A ---+-----|\
-            |     | ))--- Sum = A (+) B
-       B ---+--+--|/
-            |  |
-            +--+--|‾‾\
-                  |    )--- Carry = A . B
-                  |___/
-    ```
-
-    Implementation with basic gates only (no XOR available)
-    ```
-       A ---|>o--- A' ---|‾‾\
-                         |    )--- A'B ---|\
-       B ---------------|__/               | )--- Sum
-                                           |/
-       A ---------------|‾‾\               |
-                        |    )--- AB' -----+
-       B ---|>o--- B' --|__/
-
-       A ---|‾‾\
-            |    )--- Carry
-       B ---|__/
-    ```
-
-    Points to note
-    - Only `two gates` are needed with XOR available: one XOR and one AND. From NAND gates alone it takes 5.
-    - Limitation: no carry-in, so half adders cannot be chained to add multi-bit numbers.
-    - Uses: the least significant stage of an adder, binary incrementers, and inside the ALU of a processor.
-
-### 8. Desugn a logic circuit that counts the number of 1s in 3 inputs (A, B, C) and outputs a two-bit binary number representing that count of 1s? *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 683 (ET: N/A)]*
-
-Answer: The circuit counts how many of A, B, C are 1 and writes that count as a 2-bit number `Y1 Y0`. The count can be 0, 1, 2 or 3, which needs exactly two output bits.
-
-    Truth table
-    ```
-    A  B  C | count | Y1 | Y0
-    --------+-------+----+----
-    0  0  0 |   0   | 0  | 0
-    0  0  1 |   1   | 0  | 1
-    0  1  0 |   1   | 0  | 1
-    0  1  1 |   2   | 1  | 0
-    1  0  0 |   1   | 0  | 1
-    1  0  1 |   2   | 1  | 0
-    1  1  0 |   2   | 1  | 0
-    1  1  1 |   3   | 1  | 1
-    ```
-
-    Boolean expressions
-    ```
-    Y0 = Sigma m(1, 2, 4, 7)
-    Y1 = Sigma m(3, 5, 6, 7)
-    ```
-
-    Simplify Y0
-    ```
-    Y0 = A'B'C + A'BC' + AB'C' + ABC
-       = C'(A'B + AB') + C(A'B' + AB)
-       = C'(A (+) B) + C(A (+) B)'
-       = A (+) B (+) C                  three-input XOR
-    ```
-    - Y0 is 1 when an `odd` number of inputs are 1 — which is exactly the parity of the count.
-
-    Simplify Y1 with a K-map
-    ```
-       AB\C    0     1
-        00     0     0
-        01     0     1
-        11     1     1
-        10     0     1
-
-    Groups of two :  AB , BC , AC
-
-    Y1 = AB + BC + AC
-    ```
-    - Y1 is 1 when `two or more` inputs are 1 — the majority function.
-
-    Circuit
-    ```
-       A ---|\
-            | ))--- (A(+)B) ---|\
-       B ---|/                 | ))--- Y0 = A (+) B (+) C
-                         C ----|/
-
-       A ---|‾‾\
-            |    )--- AB ------+
-       B ---|__/               |
-                               |---|\
-       B ---|‾‾\               |   | )--- Y1 = AB + BC + AC
-            |    )--- BC ------+---|/
-       C ---|__/               |  (3-input OR)
-                               |
-       A ---|‾‾\               |
-            |    )--- AC ------+
-       C ---|__/
-    ```
-
-    Gate count
-    ```
-       2 XOR gates, 3 AND gates, 1 three-input OR gate = 6 gates
-    ```
-
-    - Note: this circuit is exactly a `full adder` (Y0=Sum, Y1=Cout). Any circuit counting 1s in its inputs is a `population counter`, of which the 3-input case is the full adder.
-
-### 9. How do you design a logic circuit that has three inputs A, B, C and whose output will be high only when majority of the inputs are high. (a) Find truth table and (b) Show SOP and POS equation. *[EGCB Assistant Engineer (CSE) 2022 CMPCT 715 (ET: BUET)]*
-
-Answer: The output is high when a `majority` of the three inputs are high — that is, when two or three of them are 1.
-
-    (a) Truth table
-    ```
-    A  B  C | number of 1s | F
-    --------+--------------+---
-    0  0  0 |      0       | 0
-    0  0  1 |      1       | 0
-    0  1  0 |      1       | 0
-    0  1  1 |      2       | 1
-    1  0  0 |      1       | 0
-    1  0  1 |      2       | 1
-    1  1  0 |      2       | 1
-    1  1  1 |      3       | 1
-    ```
-
-    (b) SOP equation — collect the rows where F = 1
-    ```
-    F = Sigma m(3, 5, 6, 7)
-      = A'BC + AB'C + ABC' + ABC
-    ```
-
-    Simplify with a K-map
-    ```
-       AB\C    0     1
-        00     0     0
-        01     0     1
-        11     1     1
-        10     0     1
-
-    Groups of two :
-       ABC' + ABC  -> AB
-       A'BC + ABC  -> BC
-       AB'C + ABC  -> AC
-    ```
-    ```
-    F(SOP) = AB + BC + AC
-    ```
-
-    (b) POS equation — collect the rows where F = 0
-    ```
-    F = Pi M(0, 1, 2, 4)
-      = (A + B + C)(A + B + C')(A + B' + C)(A' + B + C)
-    ```
-
-    Simplify — group the maxterms in pairs
-    ```
-    (A + B + C)(A + B + C')  = A + B          (C disappears)
-    (A + B + C)(A + B' + C)  = A + C          (B disappears)
-    (A + B + C)(A' + B + C)  = B + C          (A disappears)
-    ```
-    - The maxterm `(A+B+C)` can be reused in each pair, since `X.X = X`.
-    ```
-    F(POS) = (A + B)(B + C)(A + C)
-    ```
-
-    Circuit from the SOP form
-    ```
-       A ---|‾‾\
-            |    )--- AB -----+
-       B ---|__/              |
-                              |---|\
-       B ---|‾‾\              |   | )--- F
-            |    )--- BC -----+---|/
-       C ---|__/              |  (3-input OR)
-                              |
-       A ---|‾‾\              |
-            |    )--- AC -----+
-       C ---|__/
-    ```
-
-    Check that the two forms agree
-    ```
-    A  B  C | AB+BC+AC | (A+B)(B+C)(A+C)
-    --------+----------+-----------------
-    0  1  1 |    1     |  1 . 1 . 1 = 1
-    1  0  1 |    1     |  1 . 1 . 1 = 1
-    1  1  0 |    1     |  1 . 1 . 1 = 1
-    0  0  1 |    0     |  0 . 1 . 1 = 0
-    ```
-    - Both forms need 3 two-input gates plus one 3-input gate, so neither is cheaper here.
-
-    - Point worth noting: this majority function is exactly the `carry-out` of a full adder, and it is also used in triple modular redundancy, where three copies of a circuit vote so that one failure is masked.
-
-### 10. (a) Draw the logic diagram of Half-Adder the truth table of Full-Adder and use half Adder (S) and basic gates to build a Full-Adder. *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 CMPCT 797 (ET: N/A)]*
-
-Answer: Half adder — logic diagram
-    - A half adder adds two bits A and B.
-    ```
-    Sum   = A (+) B          XOR gate
-    Carry = A . B            AND gate
-    ```
-    ```
-       A ---+-----|\
-            |     | ))--- Sum = A (+) B
-       B ---+--+--|/
-            |  |
-            +--+--|‾‾\
-                  |    )--- Carry = A . B
-                  |___/
-    ```
-    ```
-    A  B | Sum | Carry
-    -----+-----+------
-    0  0 |  0  |  0
-    0  1 |  1  |  0
-    1  0 |  1  |  0
-    1  1 |  0  |  1
-    ```
-
-    Full adder — truth table
-    - A full adder adds three bits: A, B and the carry-in `Cin`.
-    ```
-    A  B  Cin | Sum | Cout
-    ----------+-----+-----
-    0  0   0  |  0  |  0
-    0  0   1  |  1  |  0
-    0  1   0  |  1  |  0
-    0  1   1  |  0  |  1
-    1  0   0  |  1  |  0
-    1  0   1  |  0  |  1
-    1  1   0  |  0  |  1
-    1  1   1  |  1  |  1
-    ```
-    ```
-    Sum  = A (+) B (+) Cin
-    Cout = AB + BCin + ACin
-    ```
-
-    Full adder from two half adders and one OR gate
-    ```
-            +-------------+                 +-------------+
-       A ---|   Half      |--- S1 ----------|   Half      |--- Sum
-            |   Adder 1   |                 |   Adder 2   |
-       B ---|             |--- C1 --+  Cin -|             |--- C2 --+
-            +-------------+         |       +-------------+         |
-                                    |                               |
-                                    +----------|\                   |
-                                               | )--- Cout          |
-                                    +----------|/                   |
-                                    |         (OR)                  |
-                                    +-------------------------------+
-    ```
-    - Half adder 1 adds A and B, giving `S1 = A (+) B` and `C1 = A.B`.
-    - Half adder 2 adds S1 and Cin, giving `Sum = S1 (+) Cin` and `C2 = S1.Cin`.
-    - The basic OR gate combines the two carries: `Cout = C1 + C2`.
-
-    Proof
-    ```
-    Sum  = (A (+) B) (+) Cin = A (+) B (+) Cin              correct
-
-    Cout = A.B + (A (+) B).Cin
-         = AB + (A'B + AB')Cin
-         = AB + A'BCin + AB'Cin
-         = AB + BCin + ACin                                 correct
-    ```
-
-    - Point worth noting: `C1 and C2 can never both be 1` — C1 = 1 requires A = B = 1, which forces S1 = 0 and hence C2 = 0. So the OR gate could equally be an XOR gate without changing the result.
-
-   Half adder inside the full adder
-   ![A full adder constructed from two half-adder blocks and an OR gate, with A, B and Carry-in as inputs and Sum and Carry-out as outputs](images/full-adder-gfg.webp)
-
-   *A half adder has **two** inputs and cannot accept a carry from a previous stage; a full adder has **three** and can, which is why only full adders can be chained into a multi-bit adder. (Diagram: GeeksforGeeks, "Full Adder in Digital Logic".)*
-
-### 11. Half adder এর সাহায্যে Full adder বাস্তবায়ন করুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 CMPCT 1080 (ET: N/A)]*
-
-Answer: (Answered in English, as required for IT topics.) A `full adder` adds three bits — A, B and a carry-in `Cin` — while a `half adder` (Sum=A⊕B, Carry=A.B) adds only two. Two half adders and one OR gate build a full adder.
-
-    Construction
-    ```
-            +-------------+                 +-------------+
-       A ---|   Half      |--- S1 ----------|   Half      |--- Sum
-            |   Adder 1   |                 |   Adder 2   |
-       B ---|             |--- C1 --+  Cin -|             |--- C2 --+
-            +-------------+         |       +-------------+         |
-                                    |                               |
-                                    +----------|\                   |
-                                               | )--- Cout          |
-                                    +----------|/                   |
-                                    |         (OR)                  |
-                                    +-------------------------------+
-    ```
-
-    - Half adder 1 (inputs A, B) gives `S1 = A⊕B`, `C1 = A.B`. Half adder 2 (inputs S1, Cin) gives `Sum = S1⊕Cin = A⊕B⊕Cin`, `C2 = S1.Cin`. The OR gate gives `Cout = C1 + C2`.
-
-    Gate-level circuit
-    ```
-       A ---|\                    S1
-            | ))-----+------------|\
-       B ---|/       |            | ))--- Sum = A (+) B (+) Cin
-                     |    Cin ----|/
-                     |     |
-                     +--|‾‾\
-                        |    )--- C2 ---|\
-       Cin -------------|__/            | )--- Cout
-                                        |/
-       A ---|‾‾\                        |
-            |    )--- C1 ---------------+
-       B ---|__/
-    ```
-
-    Verification
-    ```
-    A  B  Cin | S1 | C1 | Sum | C2 | Cout
-    ----------+----+----+-----+----+------
-    0  0   0  | 0  | 0  |  0  | 0  |  0
-    0  0   1  | 0  | 0  |  1  | 0  |  0
-    0  1   0  | 1  | 0  |  1  | 0  |  0
-    0  1   1  | 1  | 0  |  0  | 1  |  1
-    1  0   0  | 1  | 0  |  1  | 0  |  0
-    1  0   1  | 1  | 0  |  0  | 1  |  1
-    1  1   0  | 0  | 1  |  0  | 0  |  1
-    1  1   1  | 0  | 1  |  1  | 0  |  1
-    ```
-    - The Sum and Cout columns match the full adder truth table exactly. Note: `C1 and C2 are never both 1` (C1=1 needs A=B=1, forcing S1=0 hence C2=0), so the OR gate could equally be an XOR gate.
-
-   দুটি হাফ অ্যাডার দিয়ে ফুল অ্যাডার
-   ![A full adder formed by cascading two half adders and combining their carry outputs with an OR gate](images/full-adder-gfg.webp)
-
-   *প্রথম হাফ অ্যাডার A ও B যোগ করে; দ্বিতীয়টি সেই যোগফলের সঙ্গে Cin যোগ করে; দুটি ক্যারি OR গেইটে মিলিয়ে চূড়ান্ত Cout পাওয়া যায়। (Diagram: GeeksforGeeks, "Full Adder in Digital Logic".)*
-
-### 12. দুটি 1-bit full adder এর মাধ্যমে 2-bit full adder তৈরি করুন। *[NPCBL Junior Technical Engineer 2019 CMPCT 1149 (ET: BUET)]*
-
-Answer: (Answered in English, as required for IT topics.) A 2-bit adder adds two 2-bit numbers `A1A0` and `B1B0`, with a carry-in `C0`, giving a 2-bit sum `S1S0` and a carry-out `C2`. Two 1-bit full adders chained together do this. The result is a `ripple carry adder`.
-
-    Connection
-    ```
-            A1 B1                          A0 B0
-             |  |                           |  |
-          +--v--v----+                   +--v--v----+
-          |   Full   |<--- C1 -----------|   Full   |<--- C0  (carry in, usually 0)
-     C2 <-|  Adder 1 |                   |  Adder 0 |
-          +----------+                   +----------+
-                |                              |
-                S1                             S0
-    ```
-    - `Full Adder 0` adds the least significant bits A0, B0 and C0. Its carry out `C1` becomes the carry `in` of the next stage.
-    - `Full Adder 1` adds A1, B1 and C1, giving S1 and the final carry out C2.
-    - The carry has to `ripple` from the right-hand stage to the left, which is why the circuit is named this way.
-
-    Equations
-    ```
-    Stage 0 :  S0 = A0 (+) B0 (+) C0
-               C1 = A0B0 + B0C0 + A0C0
-
-    Stage 1 :  S1 = A1 (+) B1 (+) C1
-               C2 = A1B1 + B1C1 + A1C1
-    ```
-
-    Worked example — 11 + 01 with C0 = 0
-    ```
-            A = 1 1   (3)
-            B = 0 1   (1)
-           ---------
-       result = 1 0 0 (4)
-
-    Stage 0 : A0=1, B0=1, C0=0  ->  S0 = 0 , C1 = 1
-    Stage 1 : A1=1, B1=0, C1=1  ->  S1 = 0 , C2 = 1
-
-       C2 S1 S0 = 1 0 0 = 4        correct
-    ```
-
-    - `n` full adders in a chain make an `n-bit ripple carry adder` (four form the 7483 IC), but delay grows with bit count since each stage waits for the previous carry — solved in wide adders by `carry look-ahead` logic. Setting `C0=1` with B complemented turns the same circuit into a subtractor (`A-B = A+B'+1`).
-
-## Multiplexers, Decoders & Displays (12)
-
-### 1. What is the difference between a Multiplexer and a Demultiplexer? Explain one practical application of each in digital systems. *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
-
-Answer: A `multiplexer (MUX)` selects one of many inputs and sends it to a single output. A `demultiplexer (DEMUX)` takes one input and sends it to one of many outputs. They are exact opposites, and both are controlled by `select lines`.
-
-   Multiplexer — many to one
-   ```
-      I0 ---|\
-      I1 ---| \
-      I2 ---|  |--- Y        Y = one of I0..I3, chosen by S1 S0
-      I3 ---| /
-            |/
-             |  |
-            S1  S0
-
-      For n select lines : 2^n data inputs, 1 output
-   ```
-   ```
-   Y = S1'S0'.I0 + S1'S0.I1 + S1S0'.I2 + S1S0.I3
-   ```
-   ```
-   S1  S0 | Y
-   -------+----
-   0   0  | I0
-   0   1  | I1
-   1   0  | I2
-   1   1  | I3
-   ```
-
-   Demultiplexer — one to many
-   ```
-                 /|--- Y0
-                / |--- Y1
-      D -------|  |--- Y2      D goes to ONE output, chosen by S1 S0
-                \ |--- Y3
-                 \|
-             |  |
-            S1  S0
-
-      For n select lines : 1 input, 2^n outputs
-   ```
-   ```
-   Y0 = S1'S0'.D    Y1 = S1'S0.D    Y2 = S1S0'.D    Y3 = S1S0.D
-   ```
-
-   Difference
-
-   | Point | Multiplexer | Demultiplexer |
-   |---|---|---|
-   | Function | Many inputs to one output | One input to many outputs |
-   | Data lines | 2^n inputs, 1 output | 1 input, 2^n outputs |
-   | Also called | Data selector | Data distributor |
-   | Select lines | Choose which input passes | Choose which output receives |
-   | Common types | 2:1, 4:1, 8:1, 16:1 | 1:2, 1:4, 1:8, 1:16 |
-   | Converts | Parallel to serial | Serial to parallel |
-   | Equivalent to | — | A decoder with an enable line |
-
-   Practical applications
-   - `Multiplexer` — in telephone/data communication, many subscriber lines share one trunk line; the MUX picks one channel at a time onto it. Inside a CPU it selects which register feeds the ALU.
-   - `Demultiplexer` — at the far end of that trunk line, it sends each channel back to the correct subscriber; in a computer it (as a decoder) takes an address and enables exactly one memory chip.
-
-   ```
-   A MULTIPLEXER and a DEMULTIPLEXER are always used as a pair
-
-     D0 --\                                                  /-- Y0
-     D1 ---\                                                /--- Y1
-     D2 ---/   [ MUX ]  ==== ONE shared line ====  [ DEMUX ] \--- Y2
-     D3 --/      4:1                                   1:4    \-- Y3
-                   ^                                      ^
-                   |                                      |
-              select S1 S0                           select S1 S0
-                   |                                      |
-                   +-------- same select value -----------+
-
-   4 sources   ->   one line   ->   4 destinations
-   ```
-
-   - The pair is always used together: the **MUX combines** many channels onto one line, and the **DEMUX separates** them again at the other end. Both must be given the **same select value at the same time**, or the data arrives at the wrong destination.
-   - The pair is always used together: the MUX combines many channels onto one line, and the DEMUX separates them again at the other end. Both must be given the same select value at the same time.
-
-   What a multiplexer does
-   ![A multiplexer with several data inputs, a set of select lines and one output, the select lines choosing which input is connected through to the output](images/multiplexer-gfg.webp)
-
-   *A **MUX** is many-to-one: 2ⁿ data inputs, n select lines, one output. A **DEMUX** is the mirror image — one input, n select lines, 2ⁿ outputs. MUX gathers, DEMUX distributes. (Diagram: GeeksforGeeks, "Multiplexers in Digital Logic".)*
-
-### 2. Multiplexing: *[Titas Gas Assistant Engineer (CSE) 24.05.2024 CMPCT 418 (ET: BUET)]*
-```
-          +-----------+
-    A ---|>|---| I_3       |
-          | I_2  4x1  |--- F(A, B, C)
-    1 --------| I_1  MUX  |
-    0 --------| I_0       |
-          +-----------+
-                 |  |
-                 B  C
-                 |  |
-                S_1 S_0
-```
-
-   Answer: The circuit is a `4x1 multiplexer` with
-   ```
-      S1 = B  ,  S0 = C          (the two selection lines)
-      I0 = 0
-      I1 = 1
-      I2 = A'      (A through an inverter)
-      I3 = A'
-   ```
-
-   The general 4x1 MUX equation
-   ```
-   F = S1'S0'.I0 + S1'S0.I1 + S1S0'.I2 + S1S0.I3
-   ```
-
-   Substituting the given connections
-   ```
-   F = B'C'.(0) + B'C.(1) + BC'.(A') + BC.(A')
-
-     = 0 + B'C + A'BC' + A'BC
-
-     = B'C + A'B(C' + C)
-
-     = B'C + A'B                    since C' + C = 1
-   ```
-   ```
-   F(A, B, C) = B'C + A'B
-   ```
-
-   Truth table
-   ```
-   A  B  C | selected input | F
-   --------+----------------+---
-   0  0  0 | I0 = 0         | 0
-   0  0  1 | I1 = 1         | 1
-   0  1  0 | I2 = A' = 1    | 1
-   0  1  1 | I3 = A' = 1    | 1
-   1  0  0 | I0 = 0         | 0
-   1  0  1 | I1 = 1         | 1
-   1  1  0 | I2 = A' = 0    | 0
-   1  1  1 | I3 = A' = 0    | 0
-   ```
-   ```
-   F = Sigma m(1, 2, 3, 5)
-   ```
-
-   Check against the simplified expression
-   ```
-   B'C  is 1 at rows 001 and 101  -> m1, m5
-   A'B  is 1 at rows 010 and 011  -> m2, m3
-
-   F = m1 + m2 + m3 + m5           matches the table
-   ```
-
-   - How to read any MUX-based circuit: the `select lines carry the higher-order variables`, and the data inputs are the residues of the function for each select combination — 0, 1, the remaining variable, or its complement. Writing the four residues down and expanding the standard MUX equation gives the function in one step. <!-- verify -->
-
-### 3. একটি 2:4 ডিকোডার ও একটি OR গেট ব্যবহার করে একটি হাফ এডার ডিজাইন কর। *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 CMPCT 382 (ET: BUET)]*
-
-Answer: (Answered in English, as required for IT topics.) A `half adder` adds two bits A and B, producing
-   ```
-   Sum   = A (+) B = A'B + AB'   = Sigma m(1, 2)
-   Carry = A . B                  = Sigma m(3)
-   ```
-
-   A `2:4 decoder` takes 2 inputs and activates exactly one of its 4 outputs — each output is one minterm of the two inputs.
-   ```
-      A  B | D0    D1    D2    D3
-      -----+-----------------------
-      0  0 |  1     0     0     0        D0 = A'B'
-      0  1 |  0     1     0     0        D1 = A'B
-      1  0 |  0     0     1     0        D2 = AB'
-      1  1 |  0     0     0     1        D3 = AB
-   ```
-
-   Design
-   - Since the decoder already produces every minterm, the function is built simply by OR-ing the minterms it needs.
-   ```
-   Sum   = m1 + m2 = D1 + D2        -> one OR gate
-   Carry = m3      = D3             -> taken directly, no gate needed
-   ```
-
-   Circuit
-   ```
-                +-----------------+
-                |                 |--- D0 = A'B'   (not used)
-      A --------|                 |
-                |   2:4 Decoder   |--- D1 = A'B  ---+
-      B --------|                 |                 |---|\
-                |                 |--- D2 = AB'  ---+   | )--- Sum
-                |                 |                     |/
-                |                 |--- D3 = AB  ------------- Carry
-                +-----------------+
-   ```
-
-   Verification
-   ```
-   A  B | D0 D1 D2 D3 | Sum = D1+D2 | Carry = D3
-   -----+-------------+-------------+-----------
-   0  0 |  1  0  0  0 |      0      |     0
-   0  1 |  0  1  0  0 |      1      |     0
-   1  0 |  0  0  1  0 |      1      |     0
-   1  1 |  0  0  0  1 |      0      |     1
-   ```
-   - This matches the half adder truth table exactly.
-
-   - Points to note: a decoder is a `minterm generator`, so any combinational function of n variables can be built from an n-to-2^n decoder plus one OR gate per output. Only `one OR gate` was needed here because the Carry is a single minterm.
-   - If the decoder has `active-low` outputs, a NAND gate is used in place of the OR gate.
-
-### 4. Design 6 \times 1 MUX by using 2 \times 1 MUX *[BIWTA Assistant Engineer (CSE) 24.02.2023 CMPCT 460 (ET: BUET)]*
-
-Answer: A `6x1 MUX` selects one of six inputs. It needs `3 select lines` (since 2^2 = 4 is too few and 2^3 = 8 covers 6), of which two combinations stay unused.
-
-   Requirement
-   ```
-      Inputs      : I0 I1 I2 I3 I4 I5
-      Select lines: S2 S1 S0
-      Output      : Y
-   ```
-
-   Design using a tree of 2x1 MUX gates
-   ```
-   Stage 1 : pair the inputs, both controlled by S0
-   Stage 2 : pair those results, controlled by S1
-   Stage 3 : pick between the two halves, controlled by S2
-   ```
-   ```
-      I0 ---|\
-            | M1 |--- P0 ---|\
-      I1 ---|/              | M4 |--- Q0 ---|\
-             S0             |/               |
-      I2 ---|\              S1               | M6 |--- Y
-            | M2 |--- P1 ---|                |/
-      I3 ---|/                               |
-             S0                              |
-                                             |
-      I4 ---|\                               |
-            | M3 |--- Q1 --------------------+
-      I5 ---|/                              S2
-             S0
-   ```
-   - `M1, M2, M3` are stage-1 2x1 MUX gates, all selected by `S0`.
-   - `M4` is a 2x1 MUX selected by `S1`, choosing between P0 and P1.
-   - `M6` is the final 2x1 MUX selected by `S2`, choosing between Q0 (the first four inputs) and Q1 (the last two).
-
-   Selection table
-   ```
-   S2 S1 S0 | selected input
-   ---------+---------------
-    0  0  0 |   I0
-    0  0  1 |   I1
-    0  1  0 |   I2
-    0  1  1 |   I3
-    1  x  0 |   I4
-    1  x  1 |   I5
-   ```
-   - When `S2 = 1`, S1 is a don't-care, because only I4 and I5 remain and S0 alone distinguishes them.
-
-   Gate count
-   ```
-      Stage 1 : 3 MUX  (M1, M2, M3)
-      Stage 2 : 1 MUX  (M4)
-      Stage 3 : 1 MUX  (M6)
-      -----------------------
-      Total   : 5 two-to-one multiplexers
-   ```
-
-   - General rule: an `N x 1` MUX built from 2x1 MUX gates needs `N - 1` of them, so 6 - 1 = 5, which matches.
-   - The same tree, extended by one more 2x1 MUX in stage 2, gives a full 8x1 MUX using 7 two-to-one multiplexers.
-
-### 5. একটি 4:1 Multiplexer এর Logic Diagram অঙ্কন করে দেখান? *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 CMPCT 697 (ET: DPI)]*
-
-Answer: (Answered in English, as required for IT topics.) A `4:1 multiplexer` has four data inputs `I0-I3`, two selection lines `S1 S0`, and one output `Y`. The select value decides which input reaches the output.
-
-    Boolean expression
-    ```
-    Y = S1'S0'.I0 + S1'S0.I1 + S1S0'.I2 + S1S0.I3
-    ```
-
-    Function table
-    ```
-    S1  S0 |  Y
-    -------+-----
-     0   0 |  I0
-     0   1 |  I1
-     1   0 |  I2
-     1   1 |  I3
-    ```
-
-    Logic diagram
-    ```
-       I0 -------------------|‾‾\
-       S1' ------------------|    )----- S1'S0'I0 ---+
-       S0' ------------------|___/                   |
-                                                     |
-       I1 -------------------|‾‾\                    |
-       S1' ------------------|    )----- S1'S0 I1 ---+
-       S0  ------------------|___/                   |
-                                                     |---|\
-       I2 -------------------|‾‾\                    |   | )--- Y
-       S1  ------------------|    )----- S1 S0'I2 ---+---|/
-       S0' ------------------|___/                   |  (4-input OR)
-                                                     |
-       I3 -------------------|‾‾\                    |
-       S1  ------------------|    )----- S1 S0 I3 ---+
-       S0  ------------------|___/
-
-       S1 ---|>o--- S1'          S0 ---|>o--- S0'
-    ```
-
-    Symbol
-    ```
-       I0 ---|\
-       I1 ---| \
-       I2 ---|  |--- Y
-       I3 ---| /
-             |/
-              |  |
-             S1  S0
-    ```
-
-    Components
-    ```
-       2 inverters        : produce S1' and S0'
-       4 three-input AND  : one per data input, enabled by its select combination
-       1 four-input OR    : combines them, since only one AND can be 1 at a time
-    ```
-
-    How it works
-    - The two inverters give both true and complemented select signals.
-    - Each AND gate is enabled by exactly one combination of `S1 S0`. For `S1S0 = 10`, only the third AND gate has both select conditions satisfied, so it passes I2 while the other three AND gates output 0.
-    - The OR gate therefore carries whichever single input was selected.
-
-    - Uses: data selection in a CPU, sharing one transmission line among several sources, parallel-to-serial conversion, and implementing any Boolean function of 3 variables directly from its truth table.
-
-   4:1 মাল্টিপ্লেক্সার
-   ![A multiplexer with four data inputs, two select lines and a single output, the select combination deciding which input reaches the output](images/multiplexer-gfg.webp)
-
-   *দুটি সিলেকশন লাইনের চারটি সমন্বয় (00, 01, 10, 11) চারটি ইনপুটের ঠিক একটিকে আউটপুটে পাঠায়। সূত্র: Y = S̄₁S̄₀I₀ + S̄₁S₀I₁ + S₁S̄₀I₂ + S₁S₀I₃। (Diagram: GeeksforGeeks, "Multiplexers in Digital Logic".)*
-
-### 6. Design a 8\times 1 MUX and explain working procedure. *[Microcredit Regulatory Authority (MRA) Assistant Maintenance Engineer 2022 CMPCT 720 (ET: N/A)]*
-
-Answer: An `8x1 multiplexer` selects one of eight data inputs `I0-I7` and passes it to a single output `Y`. It needs `3 selection lines` `S2 S1 S0`, since 2^3 = 8.
-
-    Boolean expression
-    ```
-    Y = S2'S1'S0'.I0 + S2'S1'S0.I1 + S2'S1S0'.I2 + S2'S1S0.I3
-      + S2S1'S0'.I4  + S2S1'S0.I5  + S2S1S0'.I6  + S2S1S0.I7
-    ```
-
-    Function table
-    ```
-    S2 S1 S0 | Y
-    ---------+----
-     0  0  0 | I0
-     0  0  1 | I1
-     0  1  0 | I2
-     0  1  1 | I3
-     1  0  0 | I4
-     1  0  1 | I5
-     1  1  0 | I6
-     1  1  1 | I7
-    ```
-
-    Logic diagram
-    ```
-       I0 ---|‾‾\
-       S2'---|    )--- T0 ---+
-       S1'---|    |          |
-       S0'---|___/           |
-                             |
-       I1 ---|‾‾\            |
-       S2'---|    )--- T1 ---+
-       S1'---|    |          |
-       S0 ---|___/           |
-                             |
-            ( ... six more    |---|\
-              4-input AND     |   | )--- Y
-              gates, one per  +---|/
-              select value )  |   (8-input OR)
-                             |
-       I7 ---|‾‾\            |
-       S2 ---|    )--- T7 ---+
-       S1 ---|    |
-       S0 ---|___/
-
-       S2 ---|>o--- S2'      S1 ---|>o--- S1'      S0 ---|>o--- S0'
-    ```
-
-    Symbol
-    ```
-       I0 ---|\
-       I1 ---| \
-       I2 ---|  \
-       I3 ---|   |
-       I4 ---|   |--- Y
-       I5 ---|  /
-       I6 ---| /
-       I7 ---|/
-              |  |  |
-             S2 S1 S0
-    ```
-
-    Working procedure
-    - The three inverters give both true and complemented forms of each select line. Each of the eight AND gates is wired to one unique combination of these signals — e.g. for `S2S1S0=101` only the gate wired to `S2,S1',S0` is satisfied, passing I5 while the rest output 0. The OR gate therefore carries exactly the selected input, with no conflict possible.
-    - With an `enable` input the MUX can be switched off, and two 8x1 chips plus one extra select line cascade into a 16x1 MUX.
-
-    Components
-    ```
-       3 inverters
-       8 four-input AND gates
-       1 eight-input OR gate
-    ```
-
-    - Uses: selecting one of eight registers in a CPU, sharing one line among eight sources in communication, parallel-to-serial conversion, and implementing any Boolean function of 4 variables (three on the select lines, the fourth fed to the data inputs).
-
-   The 8:1 multiplexer
-   ![A multiplexer routing one of several inputs to its single output under the control of its select lines](images/multiplexer-gfg.webp)
-
-   *An 8×1 MUX needs **three** select lines, because 2³ = 8. In general n select lines handle 2ⁿ inputs. (Diagram: GeeksforGeeks, "Multiplexers in Digital Logic".)*
-
-### 7. Circuit of the following figure uses 4:1 Multiplexer, what is output of the function f? *[RAKUB Maintenance Engineer (PO) 05.10.2021 CMPCT 857 (ET: N/A)]*
-
-Answer: The question is `incomplete` — the figure showing which signals are wired to the MUX inputs and select lines is not present. The method for reading any such circuit is set out below with a worked example.
-
-    The 4:1 MUX equation
-    ```
-       f = S1'S0'.I0 + S1'S0.I1 + S1S0'.I2 + S1S0.I3
-
-       S1 S0 | output
-       ------+--------
-        0  0 |  I0
-        0  1 |  I1
-        1  0 |  I2
-        1  1 |  I3
-    ```
-
-    How to read a MUX-based circuit
-    ```
-       1. Note which variables are wired to the SELECT lines. They are
-          normally the HIGHER-ORDER variables of the function.
-
-       2. Note what is wired to each DATA input. Each will be one of only
-          four things :  0 , 1 , the remaining variable , or its complement.
-
-       3. Substitute into the standard equation above.
-
-       4. Simplify, and build the truth table to check.
-    ```
-
-    Worked example
-    ```
-       Given :  S1 = B , S0 = C
-                I0 = 0 , I1 = 1 , I2 = A' , I3 = A'
-
-       f = B'C'.(0) + B'C.(1) + BC'.(A') + BC.(A')
-
-         = 0 + B'C + A'BC' + A'BC
-
-         = B'C + A'B(C' + C)
-
-         = B'C + A'B                    since C' + C = 1
-    ```
-    Truth table check
-    ```
-       A B C | selected input | f
-       0 0 0 | I0 = 0         | 0
-       0 0 1 | I1 = 1         | 1
-       0 1 0 | I2 = A' = 1    | 1
-       0 1 1 | I3 = A' = 1    | 1
-       1 0 0 | I0 = 0         | 0
-       1 0 1 | I1 = 1         | 1
-       1 1 0 | I2 = A' = 0    | 0
-       1 1 1 | I3 = A' = 0    | 0
-
-       f = Sigma m(1, 2, 3, 5)
-    ```
-    ```
-       B'C is 1 at rows 001 and 101  -> m1 , m5
-       A'B is 1 at rows 010 and 011  -> m2 , m3       - the table agrees
-    ```
-
-    - A `2^n:1` MUX can realise any function of `n+1` variables directly from its truth table (n select lines + 1 remaining variable fed to data inputs), with no gates beyond inverters — which is why a MUX is called a `universal combinational circuit`.
-
-### 8. For 7 segments display the input is abcdefg. When a decimal digit or value is display then its equivalent segment is high. (i) Draw logic circuit for 2-to-4 Line Decoder/De-Multiplexer *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 CMPCT 927-928 (ET: CTI)]*
-
-Answer: A `2-to-4 line decoder` takes 2 input lines and activates exactly one of its 4 output lines. Each output corresponds to one `minterm` of the inputs. The same circuit with an added data line works as a `1-to-4 demultiplexer`.
-
-    Truth table (with enable E)
-    ```
-    E  A  B | D0  D1  D2  D3
-    --------+----------------
-    0  x  x |  0   0   0   0        disabled, all outputs low
-    1  0  0 |  1   0   0   0        D0 = E.A'B'
-    1  0  1 |  0   1   0   0        D1 = E.A'B
-    1  1  0 |  0   0   1   0        D2 = E.AB'
-    1  1  1 |  0   0   0   1        D3 = E.AB
-    ```
-
-    Logic circuit
-    ```
-       A ---+---|>o--- A' ---+
-            |                |
-       B ---+---|>o--- B' ---+
-            |                |
-            |    A'  B'  E   |
-            |     |   |   |
-            |    |‾‾‾‾‾‾‾\
-            +----|        )------- D0 = E A'B'
-                 |_______/
-
-                 A'  B   E
-                 |   |   |
-                |‾‾‾‾‾‾‾\
-                |        )-------- D1 = E A'B
-                |_______/
-
-                 A   B'  E
-                 |   |   |
-                |‾‾‾‾‾‾‾\
-                |        )-------- D2 = E AB'
-                |_______/
-
-                 A   B   E
-                 |   |   |
-                |‾‾‾‾‾‾‾\
-                |        )-------- D3 = E AB
-                |_______/
-    ```
-
-    Components
-    ```
-       2 inverters            : produce A' and B'
-       4 three-input AND gates: one per output line
-    ```
-
-    Used as a 1-to-4 demultiplexer
-    - Replace the enable line `E` with the `data` line `D`. The select lines A and B then decide which output the data reaches.
-    ```
-       D0 = D.A'B'    D1 = D.A'B    D2 = D.AB'    D3 = D.AB
-    ```
-    - A decoder and a demultiplexer are therefore the `same circuit`; only the role of the extra input differs. That is why chips are sold as "decoder/demultiplexer".
-
-    Symbol
-    ```
-            +-----------------+
-       A ---|                 |--- D0
-            |   2-to-4        |--- D1
-       B ---|   Decoder       |--- D2
-            |                 |--- D3
-       E ---|                 |
-            +-----------------+
-    ```
-
-    Uses
-    - `Address decoding` — selecting one memory chip or one I/O device from an address.
-    - `Minterm generation` — any Boolean function can be built from a decoder plus one OR gate per output, since every minterm is already available.
-    - `Seven-segment display driving` — a 4-to-16 (or BCD-to-7-segment) decoder turns a binary digit into the segment pattern.
-    - Many real decoders have `active-low` outputs; then a NAND gate replaces each AND gate and the selected line goes to 0 while the rest stay at 1.
-
-### 9. 4:1 MUX এর লজিক ডায়াগ্রাম ডিজাইন করুন এবং Selection Line দুটির কাজ লিখুন। *[NWPGCL Assistant Manager(ICT) 2020 CMPCT 1041 (ET: DPI)]*
-
-Answer: (Answered in English, as required for IT topics.) A `4:1 multiplexer` has four data inputs `I0-I3`, two selection lines `S1 S0`, and one output `Y`.
-
-    Boolean expression
-    ```
-    Y = S1'S0'.I0 + S1'S0.I1 + S1S0'.I2 + S1S0.I3
-    ```
-
-    Logic diagram
-    ```
-       I0 -------------------|‾‾\
-       S1' ------------------|    )----- S1'S0'I0 ---+
-       S0' ------------------|___/                   |
-                                                     |
-       I1 -------------------|‾‾\                    |
-       S1' ------------------|    )----- S1'S0 I1 ---+
-       S0  ------------------|___/                   |
-                                                     |---|\
-       I2 -------------------|‾‾\                    |   | )--- Y
-       S1  ------------------|    )----- S1 S0'I2 ---+---|/
-       S0' ------------------|___/                   |  (4-input OR)
-                                                     |
-       I3 -------------------|‾‾\                    |
-       S1  ------------------|    )----- S1 S0 I3 ---+
-       S0  ------------------|___/
-
-       S1 ---|>o--- S1'          S0 ---|>o--- S0'
-    ```
-
-    Components
-    ```
-       2 inverters         : produce S1' and S0'
-       4 three-input AND   : one per data input
-       1 four-input OR     : combines them
-    ```
-
-    Work of the two selection lines
-    - The selection lines form a `2-bit address` that names which data input is to be connected to the output. With 2 lines there are 2^2 = 4 addresses, which is exactly the number of data inputs.
-    ```
-    S1  S0 | address | selected input
-    -------+---------+---------------
-     0   0 |    0    |  I0
-     0   1 |    1    |  I1
-     1   0 |    2    |  I2
-     1   1 |    3    |  I3
-    ```
-    - `S1` is the more significant bit: it chooses between the lower pair (I0, I1) and the upper pair (I2, I3).
-    - `S0` is the less significant bit: within the chosen pair, it picks the first or the second.
-    - Each AND gate receives one unique combination of the true and complemented select signals, so exactly `one` AND gate is enabled at a time and the other three output 0. The OR gate therefore carries only the selected value, and no conflict can occur.
-    - The general rule: `n selection lines control 2^n data inputs`, so 3 lines give an 8:1 MUX and 4 lines a 16:1 MUX.
-
-    - Uses: choosing one register in a CPU, sharing one transmission line among several sources, parallel-to-serial conversion, and building any Boolean function of three variables straight from its truth table.
-
-   সিলেকশন লাইনের কাজ
-   ![A four-input multiplexer with two select lines determining which of the four inputs is passed to the output](images/multiplexer-gfg.webp)
-
-   *সিলেকশন লাইনগুলোই ঠিক করে কোন ইনপুটটি আউটপুটে যাবে — এরা ঠিকানা (address) হিসেবে কাজ করে। (Diagram: GeeksforGeeks, "Multiplexers in Digital Logic".)*
-
-### 10. (খ) Multiplexer কি? চিত্রসহ একটি Multiplexer এর গঠন ও কাজ বর্ণনা করুন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1098 (ET: N/A)]*
-
-Answer: (Answered in English, as required for IT topics.) A `multiplexer (MUX)` is a combinational circuit that has `many data inputs and one output`. Selection lines decide which input is connected to the output at that moment. It is also called a `data selector`.
-
-    - With `n` selection lines it can handle `2^n` data inputs, so 2 lines give a 4:1 MUX and 3 lines an 8:1 MUX.
-
-    Structure of a 4:1 MUX
-    ```
-       I0 -------------------|‾‾\
-       S1' ------------------|    )----- S1'S0'I0 ---+
-       S0' ------------------|___/                   |
-                                                     |
-       I1 -------------------|‾‾\                    |
-       S1' ------------------|    )----- S1'S0 I1 ---+
-       S0  ------------------|___/                   |
-                                                     |---|\
-       I2 -------------------|‾‾\                    |   | )--- Y
-       S1  ------------------|    )----- S1 S0'I2 ---+---|/
-       S0' ------------------|___/                   |  (4-input OR)
-                                                     |
-       I3 -------------------|‾‾\                    |
-       S1  ------------------|    )----- S1 S0 I3 ---+
-       S0  ------------------|___/
-
-       S1 ---|>o--- S1'          S0 ---|>o--- S0'
-    ```
-    ```
-    Y = S1'S0'.I0 + S1'S0.I1 + S1S0'.I2 + S1S0.I3
-    ```
-
-    Components
-    ```
-       2 inverters         : produce the complemented select signals
-       4 three-input AND   : one per data input
-       1 four-input OR     : combines them
-    ```
-
-    Working
-    ```
-    S1  S0 |  Y
-    -------+-----
-     0   0 |  I0
-     0   1 |  I1
-     1   0 |  I2
-     1   1 |  I3
-    ```
-    - Each AND gate is wired to one unique combination of select signals, so exactly one is enabled at a time (e.g. S1S0=10 enables only the gate passing I2); the OR gate then carries only that value with no conflict.
-    - Many MUX chips also have an `enable` line that forces the output low, allowing several chips to be cascaded into a larger MUX.
-
-    Symbol
-    ```
-       I0 ---|\
-       I1 ---| \
-       I2 ---|  |--- Y
-       I3 ---| /
-             |/
-              |  |
-             S1  S0
-    ```
-
-    Applications: selecting one of several registers to feed the ALU, sharing one transmission line among many sources, `parallel-to-serial` conversion, and implementing any Boolean function directly from its truth table (a MUX is a universal combinational circuit). Its reverse, the `demultiplexer`, takes one input to many outputs.
-
-   মাল্টিপ্লেক্সারের গঠন
-   ![A multiplexer block with multiple data inputs, select lines and one output](images/multiplexer-gfg.webp)
-
-   *মাল্টিপ্লেক্সারকে বলা হয় **ডেটা সিলেক্টর** — অনেকগুলো লাইনের মধ্য থেকে একটিকে বেছে নিয়ে একটিমাত্র লাইনে পাঠায়, ফলে দামি ট্রান্সমিশন লাইনের সংখ্যা কমে। (Diagram: GeeksforGeeks, "Multiplexers in Digital Logic".)*
-
-### 11. চিত্রে প্রদর্শিত 7 segment display দেওয়া আছে এখন 7 ও 2 display এর জন্য কোন LED High হবে? *[NPCBL Junior Technical Engineer 2019 CMPCT 1149 (ET: BUET)]*
-
-Answer: (Answered in English, as required for IT topics.) A `seven segment display` has seven LEDs named `a` to `g`. In a common-cathode display, a segment lights when its input is `HIGH (1)`.
-
-    Segment layout
-    ```
-             a
-          -------
-         |       |
-       f |       | b
-         |   g   |
-          -------
-         |       |
-       e |       | c
-         |       |
-          -------
-             d
-    ```
-
-    For the digit 7
-    ```
-             a
-          -------
-                 |
-                 | b
-                 |
-          (blank)
-                 |
-                 | c
-                 |
-          (blank)
-    ```
-    ```
-       HIGH (1) : a , b , c
-       LOW  (0) : d , e , f , g
-    ```
-    ```
-       a b c d e f g
-       1 1 1 0 0 0 0
-    ```
-
-    For the digit 2
-    ```
-             a
-          -------
-                 |
-                 | b
-             g   |
-          -------
-         |
-       e |
-         |
-          -------
-             d
-    ```
-    ```
-       HIGH (1) : a , b , d , e , g
-       LOW  (0) : c , f
-    ```
-    ```
-       a b c d e f g
-       1 1 0 1 1 0 1
-    ```
-
-    Full reference table (common cathode, active high)
-    ```
-    Digit | a  b  c  d  e  f  g
-    ------+---------------------
-      0   | 1  1  1  1  1  1  0
-      1   | 0  1  1  0  0  0  0
-      2   | 1  1  0  1  1  0  1
-      3   | 1  1  1  1  0  0  1
-      4   | 0  1  1  0  0  1  1
-      5   | 1  0  1  1  0  1  1
-      6   | 1  0  1  1  1  1  1
-      7   | 1  1  1  0  0  0  0
-      8   | 1  1  1  1  1  1  1
-      9   | 1  1  1  1  0  1  1
-    ```
-
-    - Note: the two digits share segments `a` and `b`; digit 7 needs only 3 segments. In a `common anode` display the logic is reversed (LOW lights a segment). A `BCD-to-seven-segment decoder` (7447/7448) generates these signals automatically.
-
-### 12. Design $4\times1$ MUX with two selection line & 4 input (A,B,C,D) of the following sum of product (0,3,4,5,6,7) and CD as a selection line. *[BTCL Assistant Manager (Technical) 2017 CMPCT 1253-1254 (ET: N/A)], [BTCL Assistant Engineer (CSE) 10.01.2017]*
-
-Answer: The function is
-    ```
-    F(A, B, C, D) = Sigma m(0, 3, 4, 5, 6, 7)
-    ```
-    - The selection lines are `C` and `D` (S1 = C, S0 = D), so the data inputs of the 4x1 MUX must be functions of the remaining variables A and B.
-
-    Step 1 — truth table
-    ```
-    m   A B C D | F        m    A B C D | F
-    ------------+---       -------------+---
-     0  0 0 0 0 | 1         8   1 0 0 0 | 0
-     1  0 0 0 1 | 0         9   1 0 0 1 | 0
-     2  0 0 1 0 | 0        10   1 0 1 0 | 0
-     3  0 0 1 1 | 1        11   1 0 1 1 | 0
-     4  0 1 0 0 | 1        12   1 1 0 0 | 0
-     5  0 1 0 1 | 1        13   1 1 0 1 | 0
-     6  0 1 1 0 | 1        14   1 1 1 0 | 0
-     7  0 1 1 1 | 1        15   1 1 1 1 | 0
-    ```
-    - Every listed minterm has `A = 0`, so F is 0 whenever A = 1.
-
-    Step 2 — implementation table, grouped by the select value CD
-    ```
-       CD = 00 :  rows m0(A=0,B=0)=1 , m4(A=0,B=1)=1 , m8(A=1,B=0)=0 , m12(A=1,B=1)=0
-                  F = 1 exactly when A = 0            ->  I0 = A'
-
-       CD = 01 :  m1=0 , m5=1 , m9=0 , m13=0
-                  F = 1 only when A=0 and B=1          ->  I1 = A'B
-
-       CD = 10 :  m2=0 , m6=1 , m10=0 , m14=0
-                  F = 1 only when A=0 and B=1          ->  I2 = A'B
-
-       CD = 11 :  m3=1 , m7=1 , m11=0 , m15=0
-                  F = 1 exactly when A = 0            ->  I3 = A'
-    ```
-
-    Step 3 — the MUX connections
-    ```
-       I0 = A'       I1 = A'B       I2 = A'B       I3 = A'
-       S1 = C        S0 = D
-    ```
-
-    Circuit
-    ```
-       A ---|>o--- A' ---+-----------------|\
-                         |                 | I0
-                         |                 |
-       A' --|‾‾\         |                 |
-            |    )--- A'B ----------------| I1   4x1
-       B ---|__/         |                 |     MUX  |--- F
-                         |                 |
-            A'B ---------------------------| I2
-                         |                 |
-                         +-----------------| I3
-                                           |/
-                                            |  |
-                                            C  D
-                                           S1  S0
-    ```
-
-    Verification of the MUX equation
-    ```
-    F = C'D'.I0 + C'D.I1 + CD'.I2 + CD.I3 = A'(C'D'+CD) + A'B(C'D+CD')
-    Check m5 (A=0,B=1,C=0,D=1): A'B=1, CD'-term -> F=1  correct
-    Check m9 (A=1,...)       : A'=0 everywhere  -> F=0  correct
-    ```
-    - Method: put the higher-order variables on the select lines, split the truth table into one block per select value, and read off the remaining-variable pattern (`0`, `1`, a variable, or its complement) as each MUX input.
-
-# Boolean Algebra & De Morgan’s Theorem (19)
+# Boolean Algebra & De Morgan’s Theorem (24)
 
 ## 1. (a) State De-Morgan’s law with an appropriate example. *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CMPCT 488 (ET: N/A)]*
 
@@ -8024,9 +9516,293 @@ Answer: The function is
 
     - Point worth noting: writing the function as `X (+) Y` first, then filling in X and Y column by column, is far faster and safer than expanding all sixteen minterms by hand. The output is 1 in ten of the sixteen rows, so the SOP form is long while the gate-level form stays tiny.
 
-# Sequential Circuits (Latches & Flip-Flops) (18)
+## 20. 4: (iii) DeMorgan's Duality Formula লিখ এবং উদাহরণ দাও। *[Dhaka Electric Supply Company PLC Sub- Assistant Engineer (Computer) 15.05.2026]*
 
-## Counters & Clock Circuits (8)
+Answer: (Answered in English, as required for IT topics.) De Morgan's theorem has two laws: `(A + B)' = A' . B'` and `(A . B)' = A' + B'`. The two laws are duals of each other: if we swap AND with OR in one law, we get the other law.
+
+De Morgan's two laws
+```
+Law 1 :  (A + B)' = A' . B'
+         The complement of a sum (OR) = the product (AND) of the complements.
+
+Law 2 :  (A . B)' = A' + B'
+         The complement of a product (AND) = the sum (OR) of the complements.
+```
+- Easy rule to remember: `break the bar, change the sign`. The bar over the whole term breaks into a bar over each variable, and `+` becomes `.` (or `.` becomes `+`).
+- In gate language: a NOR gate = an AND gate with inverted inputs, and a NAND gate = an OR gate with inverted inputs.
+
+What is the duality principle?
+- The `dual` of a Boolean expression is made by swapping `+` (OR) with `.` (AND), and swapping `0` with `1`.
+- The variables and their complements (the bars) stay exactly as they are.
+- `Duality principle`: if a Boolean equation is true, its dual is also true. So we prove one form and get the other form free.
+
+| Change | In the expression | In its dual |
+|---|---|---|
+| OR / AND | `+` | `.` |
+| AND / OR | `.` | `+` |
+| Constants | `0` / `1` | `1` / `0` |
+| Variables and bars | `A`, `A'` | unchanged |
+
+Why De Morgan's laws are a dual pair
+```
+Law 1 :  (A + B)' = A' . B'
+          swap + and .   (bars stay)
+Law 2 :  (A . B)' = A' + B'
+```
+- So once Law 1 is proved, Law 2 is true by duality. This is why the two laws together are often called De Morgan's duality.
+
+Proof of Law 1 by truth table
+```
+A  B | A+B | (A+B)' | A' | B' | A'.B'
+-----+-----+--------+----+----+------
+0  0 |  0  |   1    | 1  | 1  |   1
+0  1 |  1  |   0    | 1  | 0  |   0
+1  0 |  1  |   0    | 0  | 1  |   0
+1  1 |  1  |   0    | 0  | 0  |   0
+```
+- The columns `(A+B)'` and `A'.B'` match in every row, so Law 1 is true. Law 2 follows by duality (its own table also matches).
+
+Extension to more variables
+```
+(A + B + C + ...)' = A' . B' . C' ...
+(A . B . C . ...)' = A' + B' + C' ...
+```
+
+Example 1: simplify using De Morgan's laws
+```
+F  = (A + B'C)'
+   = A' . (B'C)'        Law 1  (complement of a sum)
+   = A' . (B + C')      Law 2  (complement of a product), and B'' = B
+   = A'B + A'C'
+```
+
+Example 2: dual of an equation
+```
+Equation :  A + A'B = A + B
+Dual     :  A . (A' + B) = A . B
+```
+- Check the dual: `A(A' + B) = AA' + AB = 0 + AB = AB`. It is true, as the duality principle says.
+
+Example 3: complement of a function using duality
+- De Morgan and duality together give a quick rule: the complement `F'` = the dual of `F` with every literal complemented.
+```
+F            = A + B'C
+Dual of F    = A . (B' + C)
+Complement   = A' . (B + C')        (complement each literal)
+```
+- This matches Example 1, where `(A + B'C)'` also came out as `A'(B + C')`.
+
+Points to note
+- In a dual, only the operators and the constants change. Never complement the variables while taking a dual; that is the most common mistake.
+- Dual and complement are different: the complement also flips every variable.
+- De Morgan's laws are why NAND and NOR are universal gates.
+- Keep the original brackets when taking a dual: `A + BC` becomes `A . (B + C)`, not `A . B + C`.
+
+## 21. (৭) নিচের সমীকরনটির সরল করুন ও বর্তণী অংকন করুন।৫ S= ABCi+ABCi+ABCi+ABCi *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+Answer: This is the SUM output of a full adder. With its complement bars restored, `S = A'B'Ci + A'BCi' + AB'Ci' + ABCi`, and it simplifies to `S = A ⊕ B ⊕ Ci` (A XOR B XOR Ci). The circuit is two 2-input XOR gates.
+
+A note on the printed expression
+- On the source the bars (complements) over the letters are lost, so all four terms read `ABCi`. Taken literally, `ABCi + ABCi + ABCi + ABCi = ABCi` by the idempotent law (`X + X = X`), and the circuit would be one 3-input AND gate.
+- Four product terms with `A`, `B` and the carry-in `Ci`, named `S`, is the standard full-adder sum. So the question means the four minterms where an ODD number of inputs is 1:
+```
+S = A'B'Ci + A'BCi' + AB'Ci' + ABCi        ( ' means NOT, the bar )
+```
+
+Step-by-step simplification
+```
+S = A'B'Ci + A'BCi' + AB'Ci' + ABCi
+
+  = Ci (A'B' + AB)  +  Ci' (A'B + AB')        group by Ci and Ci'
+
+  A'B + AB'  = A ⊕ B                          definition of XOR
+  A'B' + AB  = (A ⊕ B)'                       definition of XNOR
+
+  = Ci (A ⊕ B)'  +  Ci' (A ⊕ B)
+
+  Let X = A ⊕ B:
+  = X'Ci + XCi'  = X ⊕ Ci                     XOR again
+
+S = A ⊕ B ⊕ Ci
+```
+
+Check with the truth table
+```
+A  B  Ci | number of 1s | S
+---------+--------------+---
+0  0  0  |      0       | 0
+0  0  1  |      1       | 1   A'B'Ci
+0  1  0  |      1       | 1   A'BCi'
+0  1  1  |      2       | 0
+1  0  0  |      1       | 1   AB'Ci'
+1  0  1  |      2       | 0
+1  1  0  |      2       | 0
+1  1  1  |      3       | 1   ABCi
+```
+- S is 1 exactly when an odd number of inputs is 1. That is the rule of a 3-input XOR, so `S = A ⊕ B ⊕ Ci` matches every row.
+
+Circuit (বর্তনী)
+```
+         +-------+
+A ------>|       |
+         | XOR 1 |---- A ⊕ B ----+
+B ------>|       |               |    +-------+
+         +-------+               +--->|       |
+                                      | XOR 2 |----> S = A ⊕ B ⊕ Ci
+Ci ---------------------------------->|       |
+                                      +-------+
+```
+- Gate 1: XOR of `A` and `B` gives `A ⊕ B`.
+- Gate 2: XOR of that result and `Ci` gives `S`.
+- Without simplification the same function needs 3 NOT gates, four 3-input AND gates and one 4-input OR gate. The simplified form needs only 2 XOR gates.
+
+Points to note
+- `Ci` = carry in; `S` = sum bit of a full adder. The carry out is `Co = AB + Ci(A ⊕ B)`.
+- `A'B + AB' = A ⊕ B` (XOR) and `A'B' + AB = (A ⊕ B)'` (XNOR) are the two identities used.
+- If the expression is read exactly as printed (no bars), the answer is simply `S = ABCi`, a single 3-input AND gate.
+
+## 22. 2 (c) Simplify the following circuit: 4 *[46th BCS Computer Science (971) (ET: BPSC)]*
+
+F = A'B'C + AB'C + ABC' + ABC
+
+Answer: The simplified function is `F = AB + B'C`. The original needs four 3-input AND gates and one 4-input OR gate. The simplified one needs only two 2-input AND gates, one OR gate and one NOT gate.
+
+A note on the question: it says "circuit", but what is printed is the output equation of the circuit. So we simplify the equation and then draw the smaller circuit.
+
+Step-by-step simplification
+```
+F = A'B'C + AB'C + ABC' + ABC
+
+  = B'C(A' + A) + AB(C' + C)      take out the common parts
+  = B'C . 1     + AB . 1          because X + X' = 1
+  = AB + B'C
+```
+
+Check with a K-map
+```
+          BC
+        00   01   11   10
+A = 0    0    1    0    0
+A = 1    0    1    1    1
+
+Group 1: column 01 (A'B'C and AB'C)      -> B'C
+Group 2: row A = 1, columns 11 and 10    -> AB
+```
+- The two 1s in cells `101` and `111` could also make a pair, `AC`. But both cells are already covered, so `AC` is redundant (this is the consensus theorem) and we leave it out.
+
+Check with a truth table
+
+| A | B | C | Original F | AB | B'C | AB + B'C |
+|---|---|---|---|---|---|---|
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 0 | 0 | 1 | 1 | 0 | 1 | 1 |
+| 0 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 0 | 1 | 1 | 0 | 0 | 0 | 0 |
+| 1 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 1 | 0 | 1 | 1 | 0 | 1 | 1 |
+| 1 | 1 | 0 | 1 | 1 | 0 | 1 |
+| 1 | 1 | 1 | 1 | 1 | 0 | 1 |
+
+The two columns match in all 8 rows, so the answer is correct.
+
+Simplified circuit
+```
+A ----------------+-----+
+                  | AND |---- AB ----+
+B ---+------------+-----+            |   +----+
+     |                               +---| OR |---- F = AB + B'C
+     +--[NOT]-- B'--+-----+          +---|    |
+                    | AND |-- B'C ---+   +----+
+C ------------------+-----+
+```
+
+Points to note
+- `F = AB + B'C` works like a 2-to-1 multiplexer with B as the select line: when `B = 1` the output is `A`, and when `B = 0` the output is `C`.
+- Always check that every 1 of the K-map is covered, then remove any group that covers nothing new.
+
+## 23. Simplify: (A + AB)(B + AB) *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: (A + AB)(B + AB) = AB.
+
+The rule used is the absorption law: X + XY = X. It holds because X + XY = X(1 + Y) = X · 1 = X.
+
+Step by step
+```
+F = (A + AB)(B + AB)
+
+First bracket :  A + AB = A(1 + B) = A . 1 = A
+Second bracket:  B + AB = B(1 + A) = B . 1 = B
+
+F = A . B = AB
+```
+
+Check by multiplying out
+```
+(A + AB)(B + AB) = AB + A.AB + AB.B + AB.AB
+                 = AB + AB + AB + AB        (since X.X = X)
+                 = AB                       (since X + X = X)
+```
+
+Truth table
+
+| A | B | AB | A + AB | B + AB | (A + AB)(B + AB) |
+|---|---|---|---|---|---|
+| 0 | 0 | 0 | 0 | 0 | 0 |
+| 0 | 1 | 0 | 0 | 1 | 0 |
+| 1 | 0 | 0 | 1 | 0 | 0 |
+| 1 | 1 | 1 | 1 | 1 | 1 |
+
+The last column is the same as the AB column, so the answer is right.
+
+Points to note
+- The whole circuit needs only one 2-input AND gate. The original form needs two OR gates and more than one AND gate.
+- Laws used: distributive (X + XY = X(1 + Y)), null (1 + Y = 1) and identity (X · 1 = X).
+
+## 24. (h) h. X+X'Y=? *[CAAB Assistant Programmer (AP) 2022 (ET: N/A)]*
+
+Answer: `X + X'Y = X + Y`
+
+Proof by Boolean algebra
+```
+X + X'Y
+= (X + X')(X + Y)        distributive law:  A + BC = (A + B)(A + C)
+= 1 . (X + Y)            complement law:    X + X' = 1
+= X + Y                  identity law:      1 . A = A
+```
+
+Another way
+```
+X + X'Y
+= X(1 + Y) + X'Y         because 1 + Y = 1
+= X + XY + X'Y
+= X + Y(X + X')
+= X + Y . 1
+= X + Y
+```
+
+Check with the truth table
+
+| X | Y | X' | X'Y | X + X'Y | X + Y |
+|---|---|---|---|---|---|
+| 0 | 0 | 1 | 0 | 0 | 0 |
+| 0 | 1 | 1 | 1 | 1 | 1 |
+| 1 | 0 | 0 | 0 | 1 | 1 |
+| 1 | 1 | 0 | 0 | 1 | 1 |
+
+The last two columns are the same in every row, so the answer is correct.
+
+In simple words: if `X` is 1, the result is 1 already. If `X` is 0, then `X' = 1`, so the result is simply `Y`. Both cases together are `X OR Y`.
+
+Final answer: `X + Y`
+
+Points to note
+- The result needs only one OR gate. The first form needs a NOT, an AND and an OR gate.
+- The dual rule is `X(X' + Y) = XY`.
+- Do not mix it with the absorption law `X + XY = X`. The bar on the second `X` makes the difference.
+
+# Sequential Circuits (Latches & Flip-Flops) (21)
+
+## Counters & Clock Circuits (10)
 
 ### 1. (b) Design a 4-bit ring counter using flip-flops. Write down its working principle using. *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CMPCT 687 (ET: N/A)]*
 
@@ -8503,7 +10279,180 @@ Answer:
 - So if noise or power-up puts the counter in 010 or 101, it **gets stuck in the 010 ↔ 101 loop** (lock-out); this design is **not self-correcting**.
 - **Fix:** use $J_1 = Q_0\,\overline{Q_2}$ instead of $J_1 = Q_0$. The main sequence is unchanged (in every valid state with $Q_1 = 0$ and $Q_0 = 1$, $Q_2$ is 0), but now 101 → **000** and 010 → 101 → **000**, so the counter always returns to the main sequence.
 
-## Latch vs Flip-Flop Fundamentals (7)
+### 9. 2 (d) Draw the circuit diagram of a mod-12 ripple counter and explain its operation. 6 *[46th BCS Computer Science (971) (ET: BPSC)]*
+
+Answer: A `mod-12 ripple counter` is an asynchronous counter that counts from 0 (`0000`) to 11 (`1011`) and then goes back to 0, so it has 12 states. It is built from `4 JK flip-flops` in toggle mode and one `NAND gate` that clears all flip-flops the moment the count reaches 12 (`1100`).
+
+In simple words: four flip-flops can count 0 to 15. We cut the count short, so the counter restarts after 11.
+
+Number of flip-flops
+```
+Rule : 2^n >= N  (N = modulus = 12)
+
+2^3 = 8   -> too few
+2^4 = 16  -> enough, so n = 4 flip-flops
+
+Unwanted states: 12, 13, 14, 15  (removed by the reset logic)
+```
+
+Circuit diagram
+```
+      J=K=1        J=K=1        J=K=1        J=K=1
+       | |          | |          | |          | |
+   +---v-v---+  +---v-v---+  +---v-v---+  +---v-v---+
+   | J K  Q0 |->| J K  Q1 |->| J K  Q2 |->| J K  Q3 |--> Q3 (MSB)
+   |         |  |         |  |         |  |         |
+   |   FF0   |  |   FF1   |  |   FF2   |  |   FF3   |
+   |  CLR'   |  |  CLR'   |  |  CLR'   |  |  CLR'   |
+   +--^---^--+  +--^---^--+  +--^---^--+  +--^---^--+
+      |   |        |   |        |   |        |   |
+     CLK  |       Q0   |       Q1   |       Q2   |
+          |            |            |            |
+          +------------+------------+------------+
+                              |
+                      +-------+-------+
+                      |     NAND      |
+                      +--^---------^--+
+                         |         |
+                        Q3        Q2
+```
+- `J = K = 1` on every flip-flop, so each one `toggles` (changes 0 to 1 or 1 to 0) on its clock edge.
+- The flip-flops are `negative-edge triggered`: they act when their clock input falls from 1 to 0.
+- Only `FF0` gets the external clock. `Q0` clocks FF1, `Q1` clocks FF2 and `Q2` clocks FF3. This chain is the `ripple` connection, so the circuit is `asynchronous`.
+- The NAND output goes to the active-LOW `CLEAR` (`CLR'`) input of all four flip-flops.
+
+Reset logic
+```
+The counter must clear as soon as the count becomes 12
+
+12 = 1100  ->  Q3 Q2 Q1 Q0 = 1 1 0 0
+
+CLR' = (Q3 . Q2)'
+```
+- Only `Q3` and `Q2` go to the NAND gate. In the counts 0 to 11, Q3 and Q2 are never 1 together (8 = `1000`, 9 = `1001`, 10 = `1010`, 11 = `1011`). So `1100` is the first state where both are 1.
+- Q1 and Q0 are `don't care` inputs here, so a 2-input NAND is enough.
+
+Operation
+- At the start all flip-flops are cleared, so `Q3 Q2 Q1 Q0 = 0000`.
+- Each falling clock edge toggles FF0. When Q0 falls from 1 to 0, FF1 toggles. When Q1 falls, FF2 toggles, and so on. The change "ripples" from FF0 to FF3, and the outputs count up in binary.
+- From the 1st to the 11th clock pulse the count goes `0001, 0010, ... , 1011` (1 to 11). The NAND output stays HIGH, so CLEAR is not active.
+- On the 12th clock pulse the count changes from `1011` to `1100`. Now Q3 = Q2 = 1, so the NAND output goes LOW.
+- The LOW signal clears all four flip-flops at once. The counter goes back to `0000` within a few nanoseconds, and the NAND output goes HIGH again.
+- So the outputs show 0 to 11 and then repeat. That is 12 states, which is why it is called mod-12.
+
+```
+Clock | Q3 Q2 Q1 Q0 | decimal
+------+-------------+--------
+init  |  0  0  0  0 |   0
+  1   |  0  0  0  1 |   1
+  2   |  0  0  1  0 |   2
+  3   |  0  0  1  1 |   3
+  4   |  0  1  0  0 |   4
+  5   |  0  1  0  1 |   5
+  6   |  0  1  1  0 |   6
+  7   |  0  1  1  1 |   7
+  8   |  1  0  0  0 |   8
+  9   |  1  0  0  1 |   9
+ 10   |  1  0  1  0 |  10
+ 11   |  1  0  1  1 |  11
+ 12   |  1  1  0  0 |  12 -> NAND output LOW, CLEAR fires
+      |  0  0  0  0 |   0   (back to zero)
+```
+
+Output pattern (one column per clock pulse)
+```
+Count : 0  1  2  3  4  5  6  7  8  9 10 11  0
+Q0    : 0  1  0  1  0  1  0  1  0  1  0  1  0
+Q1    : 0  0  1  1  0  0  1  1  0  0  1  1  0
+Q2    : 0  0  0  0  1  1  1  1  0  0  0  0  0
+Q3    : 0  0  0  0  0  0  0  0  1  1  1  1  0
+```
+
+Points to note
+- The state `1100` exists only for a very short time before the clear acts. This short wrong state is a `glitch`, so the outputs must not be decoded at that instant.
+- The counter is also a `divide-by-12` frequency divider: Q3 gives one pulse for every 12 clock pulses, so `f(Q3) = f(CLK) / 12`. Q3 is HIGH for 4 of the 12 counts, so its duty cycle is not 50%.
+- The delays of the flip-flops add up. The clock period must be at least `4 x t_pd(FF) + t_pd(NAND)`. Example: with 60 ns flip-flops and a 25 ns NAND, the period must be at least 265 ns, so the clock must be at most about 3.77 MHz.
+- General rule for any mod-N ripple counter: use n flip-flops with `2^n >= N`, and feed the NAND gate with the outputs that are 1 in the binary value of N.
+
+### 10. 5(c) Design a mod-6 Counter using T flip-flops. *[BPSC (Ministry) Assistant Maintenance Engineer 2022 (ET: BPSC)]*
+
+Answer: A mod-6 counter has 6 states and counts `0, 1, 2, 3, 4, 5` and then goes back to `0`. It needs 3 T flip-flops, with inputs `T0 = 1`, `T1 = Q2'Q0` and `T2 = Q0(Q1 + Q2)`. All three flip-flops get the same clock, so it is a synchronous counter.
+
+Step 1: number of flip-flops
+```
+2^n >= 6   ->   n = 3   (2^2 = 4 is too small, 2^3 = 8 is enough)
+States used : 000, 001, 010, 011, 100, 101
+Not used    : 110, 111   -> don't care (X)
+```
+
+Step 2: excitation rule of a T flip-flop
+```
+T = 0 : output does not change
+T = 1 : output toggles          so  T = Q(now) XOR Q(next)
+```
+
+Step 3: state and excitation table
+
+| Q2 Q1 Q0 (now) | Q2 Q1 Q0 (next) | T2 | T1 | T0 |
+|---|---|---|---|---|
+| 0 0 0 | 0 0 1 | 0 | 0 | 1 |
+| 0 0 1 | 0 1 0 | 0 | 1 | 1 |
+| 0 1 0 | 0 1 1 | 0 | 0 | 1 |
+| 0 1 1 | 1 0 0 | 1 | 1 | 1 |
+| 1 0 0 | 1 0 1 | 0 | 0 | 1 |
+| 1 0 1 | 0 0 0 | 1 | 0 | 1 |
+| 1 1 0 | X X X | X | X | X |
+| 1 1 1 | X X X | X | X | X |
+
+Step 4: K-maps
+```
+T2        Q1Q0                      T1        Q1Q0
+       00  01  11  10                      00  01  11  10
+Q2=0    0   0   1   0               Q2=0    0   1   1   0
+Q2=1    0   1   X   X               Q2=1    0   0   X   X
+
+T2 = Q1Q0 + Q2Q0 = Q0(Q1 + Q2)      T1 = Q2'Q0
+
+T0 : every used cell is 1, so T0 = 1
+```
+
+Step 5: circuit
+```
+          Logic 1        Q2' --+-----+          Q1 --+----+
+             |                 | AND |          Q2 --| OR |--+-----+
+             |           Q0 ---+-----+               +----+  | AND |
+             |                    |             Q0 ----------+-----+
+             |                    |                             |
+          +--+---+             +--+---+                      +--+---+
+          |  T0  |             |  T1  |                      |  T2  |
+          |      |--- Q0       |      |--- Q1                |      |--- Q2
+          | FF0  |             | FF1  |                      | FF2  |
+          |      |             |      |--- Q1'               |      |--- Q2'
+          |  >   |             |  >   |                      |  >   |
+          +--+---+             +--+---+                      +--+---+
+             |                    |                             |
+CLK ---------+--------------------+-----------------------------+
+```
+
+Step 6: check the count
+```
+Clock pulse :  0    1    2    3    4    5    6
+Q2 Q1 Q0    : 000  001  010  011  100  101  000   (repeats)
+```
+
+What happens in an unused state
+```
+110 : T2 = 0, T1 = 0, T0 = 1  ->  111
+111 : T2 = 1, T1 = 0, T0 = 1  ->  010   (a used state)
+```
+So even if noise puts the counter in 110 or 111, it comes back to the right sequence by itself. This is called a self-starting counter.
+
+Points to note
+- Q2 is the most significant bit (MSB) and Q0 is the least significant bit (LSB).
+- There is also an asynchronous (ripple) way: use a 3-bit ripple counter with all `T = 1` and clear it with `(Q2.Q1)'` when it reaches 110. It is simpler, but it has a short glitch and more delay.
+- The output Q2 completes one cycle for every 6 clock pulses, so a mod-6 counter also works as a divide-by-6 circuit.
+
+## Latch vs Flip-Flop Fundamentals (8)
 
 ### 1. What is Multiplexer? Difference between D latch and D flip-flop? *[BCIC Assistant Programmer 14.02.2025 CMPCT 1328 (ET: BUET)]*
 
@@ -8894,6 +10843,64 @@ Answer: Both store one bit of data. The difference is `when` each responds to it
     - Why flip-flops dominate practical design: a latch stays open for a whole half-cycle, so a new value can race forward through several stages in one clock period, giving unpredictable results. The flip-flop's edge trigger allows exactly one stage of movement per cycle, which is what makes a synchronous system analysable.
     - Latches are still used where area and power matter more than timing safety, for example in low-power pipelines — and every flip-flop is itself made of two of them.
 
+### 8. 2(c) What is flip-fllop? What are the various kinds of register? 2 *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
+Answer: A flip-flop is a clocked circuit that stores one bit (0 or 1). A register is a group of flip-flops that stores one binary word; registers are grouped by how data moves in and out (SISO, SIPO, PISO, PIPO) and, inside a CPU, by the job they do (PC, IR, AC, MAR, MDR and so on).
+
+(The question prints "flip-fllop"; it means flip-flop.)
+
+(a) Flip-flop
+
+- A `flip-flop` is a `bistable` circuit: it has two stable states, `Q = 1` and `Q = 0`.
+- It keeps its state until a `clock` edge tells it to change. So it works as a 1-bit memory cell.
+- It has two outputs, `Q` and `Q'`, which are always opposite.
+- Common types: `SR`, `D`, `JK` and `T` flip-flops. The `D` flip-flop is the one used to build registers.
+
+```
+        +----------+
+   D ---| D      Q |--- Q
+        |          |
+  CLK --|>      Q' |--- Q'
+        +----------+
+   On each clock edge: Q(next) = D
+```
+
+(b) Kinds of register
+
+A `register` is a set of n flip-flops that share one clock. It stores an n-bit word. For example, 8 flip-flops make an 8-bit register.
+
+By how data enters and leaves (shift registers):
+
+| Type | Data in | Data out | Main use |
+|---|---|---|---|
+| `SISO` (Serial In Serial Out) | 1 bit per clock | 1 bit per clock | delay line |
+| `SIPO` (Serial In Parallel Out) | 1 bit per clock | all bits at once | serial to parallel conversion |
+| `PISO` (Parallel In Serial Out) | all bits at once | 1 bit per clock | parallel to serial conversion |
+| `PIPO` (Parallel In Parallel Out) | all bits at once | all bits at once | fast temporary storage (buffer) |
+
+Two more kinds are the `bidirectional` shift register (shifts left or right) and the `universal` shift register (shifts both ways and also loads in parallel).
+
+![A 4-bit serial-in serial-out shift register made of four D flip-flops sharing one clock, where each flip-flop's Q output feeds the D input of the next one](images/shift-register-gfg.png)
+
+*A 4-bit SISO shift register: four D flip-flops in a chain, so on every clock pulse each bit moves one place to the right.*
+
+By job inside the CPU:
+
+| Register | What it holds |
+|---|---|
+| `PC` (Program Counter) | address of the next instruction |
+| `IR` (Instruction Register) | the instruction being decoded and run |
+| `AC` (Accumulator) | data and results of ALU work |
+| `MAR` (Memory Address Register) | address of the memory location being read or written |
+| `MDR` (Memory Data Register) | data just read from, or about to be written to, memory |
+| General-purpose registers | any temporary data the program needs |
+| Flag / status register | result conditions such as zero, carry, sign |
+
+Points to note
+- One flip-flop stores 1 bit; an n-bit register needs n flip-flops.
+- A latch is level-triggered; a flip-flop is edge-triggered. Do not mix the two words.
+- PIPO does no shifting; some books call it a plain "buffer register" rather than a shift register.
+
 ## Combinational vs Sequential Circuits Comparison (3)
 
 ### 1. Difference between combinational and sequential circuits. *[Bangladesh Livestock Research Institute Assistant Maintenance Engineer 20.05.2023 CMPCT 498 (ET: N/A)]*
@@ -9071,7 +11078,7 @@ Answer: The main difference is `memory`. A combinational circuit has none; a seq
 
    *Feedback through memory → sequential. (Diagram: GeeksforGeeks, "Difference between Combinational and Sequential Circuit".)*
 
-# Logic Families (TTL vs CMOS) (6)
+# Logic Families (TTL vs CMOS) (7)
 
 ## 1. (c) Compare TTL and CMOS logic family in terms of- *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1351 (ET: N/A)]*
  * **(i) Speed**
@@ -9280,7 +11287,53 @@ Answer: What an IC is
    - `CMOS technology` — one of the complementary transistor pair is always off, so static current is almost zero; power is drawn mainly during switching.
    - Result: a discrete gate may dissipate tens of milliwatts, while an equivalent CMOS gate on-chip dissipates nanowatts idle — this is what makes battery-powered devices possible.
 
-# 2's Complement & Binary Arithmetic (4)
+## 7. 2(d) Describe advantages of using CMOS over TTL in modern VLSI design. *[47th BCS Computer Science (971) (ET: BPSC)]*
+
+Answer: CMOS is preferred over TTL in modern VLSI design because it uses almost no power when idle, takes very little chip area, resists noise well, works at low voltage and becomes better as transistors are made smaller. So millions or billions of gates can fit on one chip without too much heat.
+
+- CMOS (Complementary Metal Oxide Semiconductor) uses PMOS and NMOS transistors in pairs.
+- TTL (Transistor-Transistor Logic) uses bipolar transistors (BJT) and resistors.
+
+Why CMOS saves power
+```
+        VDD
+         |
+      [ PMOS ]   <- ON when input = 0
+         |
+ IN -----+----- OUT
+         |
+      [ NMOS ]   <- ON when input = 1
+         |
+        GND
+
+In a steady state one of the two is always OFF,
+so there is no direct path from VDD to GND.
+```
+
+Advantages of CMOS over TTL
+
+| Advantage | CMOS | TTL |
+|---|---|---|
+| Static power | Almost zero | About 10 mW per standard gate |
+| Packing density | Very high: small transistors, no resistors | Low: BJTs and resistors take more area |
+| Noise margin | High, about 30% of the supply (about 1.5 V at 5 V) | Low, about 0.4 V |
+| Supply voltage | Wide range; modern chips use about 1 V or less | Fixed at 5 V |
+| Output swing | Full, 0 V to VDD | About 0.2 V to 3.4 V |
+| Input current | Almost zero, so high fan-out | Needs input current; fan-out about 10 |
+| Scaling | Smaller transistors are faster and use less power | Hard to scale down |
+
+Why these matter in VLSI
+- Less heat: with TTL, 1 million gates x 10 mW = 10,000 W, which no chip can handle. CMOS makes large chips possible.
+- More functions fit on one chip, so the cost per gate is low.
+- Low power gives long battery life in phones and laptops.
+- Analog, digital and memory circuits can be made on the same chip.
+
+Points to note
+- CMOS uses power mainly when it switches: `P = C x V^2 x f`. So its power rises with frequency, and lowering the voltage saves a lot of power.
+- Very small modern transistors also have some leakage current, so static power is small but not exactly zero.
+- Weak point: CMOS inputs are easily damaged by static electricity (ESD).
+
+# 2's Complement & Binary Arithmetic (6)
 
 ## 1. 2-এর পরিপূরক পদ্ধতি কী? 2-এর পরিপূরক পদ্ধতি ব্যবহার করে (-15)_{10} থেকে (+11)_{10} বিয়োগ করুন। *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 CMPCT 406 (ET: N/A)]*
 
@@ -9518,6 +11571,103 @@ Answer: The number of bit positions in which two numbers differ is called their 
 
    - Point worth noting: this is exactly how `Hamming distance` is defined in coding theory. An error-correcting code keeps a minimum distance `d` between valid codewords so that up to `d-1` errors can be detected and up to `(d-1)/2` corrected.
 
+## 5. ৬ (খ) BCD পদ্ধতিতে যোগ করুনঃ 010001010000+010000010111 *[Nuclear Powerplant Company Bangladesh Limited (NPCBL) Junior Executive Trainee 2022 (ET: IBA)]*
+
+Answer: `010001010000 + 010000010111 = 100001100111` in BCD, which is `450 + 417 = 867` in decimal. (Answered in English, as required for IT topics.)
+
+In BCD (Binary Coded Decimal) each decimal digit is written with its own 4 bits. So first split the numbers into groups of 4 bits.
+```
+0100 0101 0000   =  4 5 0
+0100 0001 0111   =  4 1 7
+```
+
+Rule of BCD addition
+- Add each 4-bit group like normal binary, starting from the right.
+- If the sum of a group is 9 (`1001`) or less and there is no carry out, the group is correct.
+- If the sum is more than 9, or there is a carry out of the group, add 6 (`0110`) to that group and send the carry to the next group on the left.
+
+Working
+```
+              Hundreds   Tens    Units
+  450    =      0100     0101     0000
+  417    =    + 0100     0001     0111
+              -------------------------
+  Sum    =      1000     0110     0111
+  Digit  =        8        6        7
+```
+
+| Group | Binary sum | Decimal | More than 9, or carry? | Add 0110? |
+|---|---|---|---|---|
+| Units | 0000 + 0111 = 0111 | 7 | No | No |
+| Tens | 0101 + 0001 = 0110 | 6 | No | No |
+| Hundreds | 0100 + 0100 = 1000 | 8 | No | No |
+
+No group needs the correction, so the sum is already a valid BCD number.
+
+Check: `450 + 417 = 867`, and `867` in BCD is `1000 0110 0111`. It matches.
+
+Final answer: `1000 0110 0111` (BCD) = `867`
+
+When the correction is needed (short example)
+```
+  8 + 5 :   1000 + 0101 = 1101     (13 is more than 9, not valid BCD)
+            1101 + 0110 = 1 0011   -> 0001 0011 = 13
+```
+
+Points to note
+- The codes `1010` to `1111` are not valid in BCD. If one of them appears in a sum, add `0110`.
+- 6 is added because 4 bits can hold 16 values, but BCD uses only 10 of them. So 6 codes must be skipped.
+- Write in the answer that you checked every group and no correction was needed.
+
+## 6. (৬) ২ এর পরিপূরক পদ্ধতি ব্যবহার করে ( 32 )<sub>10</sub> থেকে (18)<sub>10</sub> বিয়োগ করুন।৫ *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+Answer: (Answered in English, as required for IT topics.) `(32)10 - (18)10 = (14)10 = (00001110)2`. We add the 2's complement of 18 to 32 and drop the final carry.
+
+Rule
+```
+A - B = A + (2's complement of B)
+2's complement of B = (invert every bit of B) + 1
+```
+
+Step 1: Write both numbers in 8-bit binary
+```
+32 = 0010 0000
+18 = 0001 0010
+```
+
+Step 2: Find the 2's complement of 18
+```
+18              = 0001 0010
+1's complement  = 1110 1101
+add 1           =         1
+                  ---------
+2's complement  = 1110 1110      (this is -18)
+```
+
+Step 3: Add it to 32
+```
+     0010 0000     ( 32)
+  +  1110 1110     (-18)
+  -------------
+   1 0000 1110
+   ^
+   end carry, discard it
+```
+
+Step 4: Read the result
+```
+0000 1110 = 8 + 4 + 2 = 14
+```
+- The sign bit (leftmost bit) is 0, so the result is positive.
+- Check: `32 - 18 = 14`, correct.
+
+Final answer: `(14)10 = (00001110)2`
+
+Points to note
+- End carry present: the result is positive, and we discard the carry.
+- No end carry: the result is negative. Then take the 2's complement of the result and put a minus sign before it.
+- Use the same number of bits for both numbers before inverting. Here 32 needs 6 bits plus a sign bit, so 7 bits are the minimum and 8 bits is the usual choice.
+
 # Number Systems & Codes (3)
 
 ## 1. X = 00110, Y = 11100 are represented in 5-bit signed 2's complement system. Then their sum X + Y in 6-bit signed 2's complemented representation is? (05) *[BREB Assistant Programmer 21.12.2025 BTBX 310]*
@@ -9636,7 +11786,7 @@ Answer: 2's complement is the standard way computers store negative numbers. The
    - An 8-bit 2's complement register holds the range `-128 to +127`.
    - 2's complement is used because subtraction becomes addition — the same adder circuit handles both — and because it has only one representation of zero, unlike 1's complement and sign-magnitude.
 
-## 3. Convert the following octal number into decimal and hexadecimal: (651.124)_8. *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 CMPCT 397 (ET: JOCL)]*
+## 3. Convert the following octal number into decimal and hexadecimal: (651.124)_8. *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 CMPCT 397 (ET: JOCL)], [BPDB Assistant Engineer (CSE) 10.05.2024 (ET: BUET)]*
 
     Answer: Convert **(651.124)₈** to decimal and to hexadecimal.
 

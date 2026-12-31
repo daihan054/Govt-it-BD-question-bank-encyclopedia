@@ -1,26 +1,26 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 104 questions
+**Table of Contents** — 10 subtopics · 124 questions
 
-- [Tree (28)](#tree-28)
-- [Stack (20)](#stack-20)
-  - [Stack Operations & Expression Conversion (15)](#stack-operations--expression-conversion-15)
+- [Tree (31)](#tree-31)
+- [Stack (23)](#stack-23)
+  - [Stack Operations & Expression Conversion (18)](#stack-operations--expression-conversion-18)
   - [Stack vs Queue / LIFO vs FIFO Comparison (5)](#stack-vs-queue--lifo-vs-fifo-comparison-5)
-- [Linked List (15)](#linked-list-15)
-  - [Linked List Fundamentals & Operations (9)](#linked-list-fundamentals--operations-9)
+- [Linked List (18)](#linked-list-18)
+  - [Linked List Fundamentals & Operations (12)](#linked-list-fundamentals--operations-12)
   - [Array vs Linked List Comparison (6)](#array-vs-linked-list-comparison-6)
-- [Binary Search Tree (BST) (10)](#binary-search-tree-bst-10)
-- [Priority Queues & Heaps (Min/Max Heap) (8)](#priority-queues--heaps-minmax-heap-8)
-- [Hashing & Hash Tables (7)](#hashing--hash-tables-7)
-- [Queue (6)](#queue-6)
-- [Data Structure Fundamentals (6)](#data-structure-fundamentals-6)
-- [Tree Data Structures (BST, AVL, B-Tree, Heaps) (2)](#tree-data-structures-bst-avl-b-tree-heaps-2)
+- [Binary Search Tree (BST) (13)](#binary-search-tree-bst-13)
+- [Priority Queues & Heaps (Min/Max Heap) (10)](#priority-queues--heaps-minmax-heap-10)
+- [Data Structure Fundamentals (9)](#data-structure-fundamentals-9)
+- [Hashing & Hash Tables (8)](#hashing--hash-tables-8)
+- [Queue (7)](#queue-7)
+- [Tree Data Structures (BST, AVL, B-Tree, Heaps) (3)](#tree-data-structures-bst-avl-b-tree-heaps-3)
 - [Linear Data Structures (Arrays, Stacks, Queues, Linked Lists) (2)](#linear-data-structures-arrays-stacks-queues-linked-lists-2)
 
 <!-- TOC END -->
 
 ---
 
-## Tree (28)
+## Tree (31)
 
 1. **Given the following traversal sequences of a binary tree - Postorder: 4, 3, 5, 1, 7, 6, 2 and Reference (Inorder) Order: 4, 3, 1, 5, 2, 7, 6 - construct the binary tree using the given Postorder and Reference Order sequences.** *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
 
@@ -82,9 +82,20 @@
 
 28. **Evaluate the prefix and postfix notation with binary tree evaluation and find out its final value.** *[DESCO Assistant Engineer (CSE) 2019 CMPCT 1119 (ET: BUET)]*
 
-## Stack (20)
+29. **Pre-order and Post-order are given bellow, draw the graph.** *[Combined Bank Senior Officer (IT) 31.01.2022]*
 
-### Stack Operations & Expression Conversion (15)
+   Pre-order: a, b, e, j, k, n, o, p ,f, c, d, g ,l, m ,h,i;
+   Post-order: j, n, o, p, k, é, f, b, c, l, m, g, h, i, d, a;
+
+30. **2. (b) Develop a tree from this inorder sequence DBEAFC. Also construct preorder sequence from the constructed tree. (3+5 marks)** *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
+
+31. **4(c)Construct an expression tree for the following expression : 4** *[46th BCS Computer Science (971) (ET: BPSC)]*
+
+   (a+b)/(a*b-c)+d
+
+## Stack (23)
+
+### Stack Operations & Expression Conversion (18)
 
 1. **Explain the push and pop operations of the stack.** *[Cadet College (Combined) Lecturer ICT 11.05.2025 CMPCT 1448 (ET: N/A)]*
 
@@ -122,6 +133,12 @@ Output: Not Balanced
 
 15. **Write prefix and postfix notations from the statement like $((A+B)*C-(D-E)^F)$** *[Bangladesh Bank Assistant Programmer 2016 CMPCT 1264 (ET: N/A)]*
 
+16. **4(b) With the help of a stack, convert the following Infix Expression to Postfix Expression. Show stack contents at each step. (A+B) * (C-D) / E** *[47th BCS Computer Science (971) (ET: BPSC)]*
+
+17. **3. (a) Stepwise show the transformation of the following infix expression into postfix expression by applying stack: ((5+6)*2)/(9-3). (5 marks)** *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
+
+18. **Reverse polish notation এর মাধ্যমে গাণিতিক বিশ্লেষণ করঃ (7+1)*(6+(3-2)).** *[Jalalabad Gas Transmission and Distribution System Ltd Sub Assistant Engineer (Computer) 17.09.2021 (ET: BUET)]*
+
 ### Stack vs Queue / LIFO vs FIFO Comparison (5)
 
 1. **(খ) Stack ও Queue এর মধ্যে পার্থক্য লিখুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CMPCT 410 (ET: N/A)]*
@@ -134,9 +151,9 @@ Output: Not Balanced
 
 5. **Difference between LIFO and FIFO in data structure.** *[SPCB Sub-Assistant Programmer 2022 CMPCT 740 (ET: N/A)]*
 
-## Linked List (15)
+## Linked List (18)
 
-### Linked List Fundamentals & Operations (9)
+### Linked List Fundamentals & Operations (12)
 
 1. **Explain with proper example of singly linked list.** *[DESCO Sub-Assistant Engineer 20.06.2025 CMPCT 1358 (ET: BUET)]*
 
@@ -156,6 +173,12 @@ Output: Not Balanced
 
 9. **(খ) Linked list কী?** *[16th NTRCA Lecturer (ICT) (CSE): 2019 CMPCT 1076 (ET: N/A)]*
 
+10. **4. (b) Write a simple program to delete an arbitrary node from a list. (6 marks)** *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
+
+11. **1 (b) Explain insertion of an item into a singly linked list data structure. 5 marks** *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+12. **2. (a) Distinguish between Circular Linked List and Stack with necessary examples. (4 marks)** *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
+
 ### Array vs Linked List Comparison (6)
 
 1. **(a) Compare array and linked list with necessary diagram.** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CMPCT 485 (ET: N/A)]*
@@ -164,13 +187,13 @@ Output: Not Balanced
 
 3. **(b) Explain the advantages and disadvantages of Linked lists over arrays.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 CMPCT 692 (ET: N/A)]*
 
-4. **(a) What are the differences between linked list and array data structure?** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CMPCT 887 (ET: N/A)]*
+4. **(a) What are the differences between linked list and array data structure?** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CMPCT 887 (ET: N/A)], [Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
 
 5. **(a) Computer and contrast between array and linked list.** *[BPSC Workshop Maintenance Engineer (CSE) 2021 CMPCT 792 (ET: N/A)]*
 
 6. **(ii) For which data structure operations, Linked List is better than Array? (Insert, Delete, Search).** *[NESCO Assistant Manager (ICT) 2021 CMPCT 908 (ET: BUET)]*
 
-## Binary Search Tree (BST) (10)
+## Binary Search Tree (BST) (13)
 
 1. **Given the following sequence of integers, construct a Binary Search Tree (BST) by inserting the elements in the order given: 50, 30, 70, 20, 40, 60, 80, 35. Draw the resulting BST and determine its inorder, preorder, and postorder traversal sequences.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
@@ -192,7 +215,18 @@ Output: Not Balanced
 
 10. **What is Binary Search Tree? Explain the complexity of BST?** *[Bangladesh Development Bank Senior Officer (IT) 2017 CMPCT 1217 (ET: N/A)]*
 
-## Priority Queues & Heaps (Min/Max Heap) (8)
+11. **Explain operation of Binary Search Tree.** *[Sonali and Developement Bank Senior Officer (IT) 03.11.2020]*
+
+12. **For BST of 1D which represented by an array, insert a data by using int insertData (const int *arr, int x); Write a function insert node in bst.** *[NPCBL Executive Trainee (IT) 2022 (ET: BUET)]*
+
+13. **Answer the following question:** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 (ET: N/A)]*
+
+   In-order: 10, 20, 40, 50, 60, 70, 90, 100
+   Pre-order: 50, 20, 10, 40, 70, 60, 90, 100
+   (i) Construct a BST from the following sequence.
+   (ii) Write pseudocode the sum of all nodes.
+
+## Priority Queues & Heaps (Min/Max Heap) (10)
 
 1. **Max Heap Operation [a-j] show heap.** *[Combined Bank Assistant Programmer 09.06.2023 CMPCT 497 (ET: N/A)]*
 
@@ -210,37 +244,15 @@ Output: Not Balanced
 
 8. **Draw (max/min) heap binay tree using 11 nodes.** *[DESCO Sub-Assistant Engineer (CSE) 2019 CMPCT 1121 (ET: BUET)]*
 
-## Hashing & Hash Tables (7)
+9. **4(d) Construct a min-heap for the following array of numbers.** *[46th BCS Computer Science (971) (ET: BPSC)]*
 
-1. **(b) What is hash table? What are the advantages of using hash table.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 BTBX 65-66 (ET: BPSC)]*
+      | 0 | 1 | 2 | 3 | 4 | 5 |
+      |---|---|---|---|---|---|
+      | 7 | 2 | 9 | 4 | 5 | 3 |
 
-2. **(b) What is hash table? What are the advantages of using hash table?** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1356 (ET: N/A)]*
+10. **1(a)What is heap? Explain how heap property is maintained in binary tree. 3+5 = 8** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 (ET: BPSC)]*
 
-3. **Consider a hash table of size 13 strong entries with integer keys. Suppose the hash function is h(k) = k \bmod 13. Insert in the given order entries with keys 10, 3, 6, 16, 17, 19 in to the hash table using linear probing to resolve collisions. Show all the work.** *[Bangladesh Bank Assistant Programmer 03.02.2023 CMPCT 434 (ET: BIBM)]*
-
-4. **অথবা, Hashing বলতে কী বোঝায়? Hash ফাংশন গঠনের জন্যে যে কোনো তিনটি পদ্ধতি বিস্তারিত লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 623 (ET: N/A)]*
-
-5. **Separate chaining hash function math.** *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 CMPCT 663 (ET: N/A)]*
-
-6. **Given Hash function h(x) = x\%11. Find the location of keys 22, 44, 73, 55, 18, 8, 31, 32. Use linear probing as collision resolution technique.** *[JGTDSL Assistant Engineer (CSE) 08.10.2021 CMPCT 859 (ET: N/A)]*
-
-7. **You are giving to store a set of objects and you want to use a data structure. Where the expected running time to search an item is O(1). Which data structure is suitable to serve your purpose?** *[BCC Assistant Programmer 12.02.2021 CMPCT 815 (ET: BUET)]*
-
-## Queue (6)
-
-1. Why is a **Circular Queue** preferred over a **Linear Queue** in many operating systems? Explain with one example. [SO IT 25-07-2026]
-
-2. **FIFO is used which data structure?** *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1452 (ET: N/A)]*
-
-3. **6.6 Why is a Circular Queue preferred over a Linear Queue in many operating systems? Explain with one example.** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
-
-4. **What is a Circular Queue? Describe its implementation.** *[BDCCL Assistant Engineer (Network) 2022 CMPCT 743 (ET: N/A)]*
-
-5. **Circular Queue and Priority Queue কীভাবে কাজ করে?** *[NESCO Junior Assistant Manager (ICT) 2021 CMPCT 912-913 (ET: BUET)]*
-
-6. **Queue is an abstract data structure. A queue is open at both its ends. One end is always used to insert data (enqueue) and the other is used to remove data (dequeue). Write the steps of Enqueue Operation of Queue.** *[Sonali & Janata Bank Officer (IT) 2020 CMPCT 983 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
-
-## Data Structure Fundamentals (6)
+## Data Structure Fundamentals (9)
 
 1. **(ক) ডাটা স্ট্রাকচার কী? Linear এবং non-linear data structures উদাহরণসহ ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 621 (ET: N/A)]*
 
@@ -258,11 +270,57 @@ Output: Not Balanced
 
 6. **Difference between linear and nonlinear data structure.** *[Palli Sanchay Bank Assistant Database Administrator 2018 CMPCT 1169 (ET: N/A)]*
 
-## Tree Data Structures (BST, AVL, B-Tree, Heaps) (2)
+7. **4(a) Differentiate between linear and non-linear data structures. Explain their use cases. 3** *[46th BCS Computer Science (971) (ET: BPSC)]*
+
+8. **4 (b) Consider a 2-D array, A stored with row-major organization. If its base address starts with value 1000, and every element of that array requires 4 bytes of space. answer the following questions: 9** *[46th BCS Computer Science (971) (ET: BPSC)]*
+
+      i) Write a formula to calculate the address of the element A [1] [1], where i is row and j is column.
+      ii) What will be the address of the element if f = 2 and 3 in a 5 x 8 array.
+      iii) Transform the equation if the array is organized in the column-major way.
+
+9. **3 (b) Suppose you are given an array of 100 integer elements in a 16-bit processor. The base address of the array is 2000H (say). Now answer the following: (i) Find the amount of memory space required in order to store the array. (ii) Find the address of 50th element of the array. 4 marks** *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+## Hashing & Hash Tables (8)
+
+1. **(b) What is hash table? What are the advantages of using hash table.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 BTBX 65-66 (ET: BPSC)]*
+
+2. **(b) What is hash table? What are the advantages of using hash table?** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1356 (ET: N/A)]*
+
+3. **Consider a hash table of size 13 strong entries with integer keys. Suppose the hash function is h(k) = k \bmod 13. Insert in the given order entries with keys 10, 3, 6, 16, 17, 19 in to the hash table using linear probing to resolve collisions. Show all the work.** *[Bangladesh Bank Assistant Programmer 03.02.2023 CMPCT 434 (ET: BIBM)]*
+
+4. **অথবা, Hashing বলতে কী বোঝায়? Hash ফাংশন গঠনের জন্যে যে কোনো তিনটি পদ্ধতি বিস্তারিত লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 623 (ET: N/A)]*
+
+5. **Separate chaining hash function math.** *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 CMPCT 663 (ET: N/A)]*
+
+6. **Given Hash function h(x) = x\%11. Find the location of keys 22, 44, 73, 55, 18, 8, 31, 32. Use linear probing as collision resolution technique.** *[JGTDSL Assistant Engineer (CSE) 08.10.2021 CMPCT 859 (ET: N/A)]*
+
+7. **You are giving to store a set of objects and you want to use a data structure. Where the expected running time to search an item is O(1). Which data structure is suitable to serve your purpose?** *[BCC Assistant Programmer 12.02.2021 CMPCT 815 (ET: BUET)]*
+
+8. **4.(b) হ্যাশিং কি? তিনটি হ্যাশিং টেকনিকের নাম লিখ।** *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 (ET: BUET)]*
+
+## Queue (7)
+
+1. Why is a **Circular Queue** preferred over a **Linear Queue** in many operating systems? Explain with one example. [SO IT 25-07-2026]
+
+2. **FIFO is used which data structure?** *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1452 (ET: N/A)]*
+
+3. **6.6 Why is a Circular Queue preferred over a Linear Queue in many operating systems? Explain with one example.** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
+
+4. **What is a Circular Queue? Describe its implementation.** *[BDCCL Assistant Engineer (Network) 2022 CMPCT 743 (ET: N/A)]*
+
+5. **Circular Queue and Priority Queue কীভাবে কাজ করে?** *[NESCO Junior Assistant Manager (ICT) 2021 CMPCT 912-913 (ET: BUET)]*
+
+6. **Queue is an abstract data structure. A queue is open at both its ends. One end is always used to insert data (enqueue) and the other is used to remove data (dequeue). Write the steps of Enqueue Operation of Queue.** *[Sonali & Janata Bank Officer (IT) 2020 CMPCT 983 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
+
+7. **You have two stacks. Explain the logic required to implement a Queue (FIFO) using only these two stacks.** *[Combined Bank Assistant Programmer 17.01.2026]*
+
+## Tree Data Structures (BST, AVL, B-Tree, Heaps) (3)
 
 1. **Compare an Interface and an Abstract Class in OOP. (05)** *[BREB Assistant Programmer 21.12.2025 BTBX 314]*
 
 2. **Explain Abstraction with a simple code example.** *[Senior Officer (IT) 17.10.2015 BTBX 228-229]*
+
+3. **In a B+ tree, each node can have a maximum of 4 child pointers (order m = 4).From height 0 to height 2 (where height 0 is the root), what is the maximum number of keys that can be stored across all nodes in the tree?** *[Combined Bank Assistant Programmer 22.05.2026]*
 
 ## Linear Data Structures (Arrays, Stacks, Queues, Linked Lists) (2)
 

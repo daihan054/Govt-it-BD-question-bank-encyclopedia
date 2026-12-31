@@ -1,9 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 5 subtopics · 7 questions
+**Table of Contents** — 5 subtopics · 9 questions
 
-- [Computer Graphics (Vector & Raster) (3)](#computer-graphics-vector--raster-3)
+- [Computer Graphics (Vector & Raster) (4)](#computer-graphics-vector--raster-4)
+- [Frequency Domain Filtering (2)](#frequency-domain-filtering-2)
 - [Color Models (1)](#color-models-1)
-- [Frequency Domain Filtering (1)](#frequency-domain-filtering-1)
 - [Edge Detection (1)](#edge-detection-1)
 - [Morphological Operations (1)](#morphological-operations-1)
 
@@ -11,7 +11,7 @@
 
 ---
 
-# Computer Graphics (Vector & Raster) (3)
+# Computer Graphics (Vector & Raster) (4)
 
 ## 1. (ক) Vector এবং Raster graphics- এর সংজ্ঞাসহ পার্থক্য লিখুন। *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
@@ -133,33 +133,59 @@ Answer: (Answered in English, as required for IT topics.) A `raster image` is an
 
    *যে ছবি সারি ও কলামে সাজানো অসংখ্য **পিক্সেলের** সমষ্টি, তাকে raster বা bitmap image বলে। প্রতিটি পিক্সেলে একটি রঙের মান থাকে, আর ছবির মান নির্ভর করে **resolution**-এর উপর (যেমন ১৯২০ × ১০৮০)। ক্যামেরার তোলা সব ছবিই raster। (Diagram: GeeksforGeeks, "Vector vs Raster Graphics".)*
 
-# Color Models (1)
+## 4. (৮) ইলুমিনেশন ও শ্যাডিং কী? ইলুমিনেশন এর প্রধান দুইটি অংশ এবং বিভিন্ন প্রকার লাইটিং সোর্স বর্ণনা করুন।২+৩=৫ *[16th NTRCA Lecturer (ICT) (CSE): 2019 (ET: N/A)]*
 
-## 1. (ক) বিভিন্ন Color model-এর নাম লিখুন। CMY color model-এর ব্যবহার কী? *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
+Answer: (Answered in English, as required for IT topics.) Illumination is the light energy that reaches a point on a surface from the light sources. Shading is the way we use that light to give a color to every pixel of the surface, so that a 3D object looks real on a flat screen. The two main parts of illumination are the light source and the surface property.
 
-Answer: (Answered in English, as required for IT topics.) A `colour model` is a mathematical way of describing a colour as a set of numbers, so a computer can store, transmit and reproduce it.
+In simple words: illumination tells us "how much light is at this point", and shading tells us "what color to paint this pixel".
 
-   Names of the main colour models
-   - `RGB` (Red, Green, Blue) — additive; light is added, so full gives white, none gives black. Used by monitors, TVs, cameras, projectors (anything that emits light).
-   - `CMY/CMYK` (Cyan, Magenta, Yellow, Key=black) — subtractive; wavelengths are removed with ink. Used by printers.
-   - `HSV/HSI/HSB` (Hue, Saturation, Value/Intensity) — describes colour as people do; used in editing tools and colour pickers.
-   - `YUV/YCbCr/YIQ` — separates luminance (Y, brightness) from chrominance (colour); used in TV broadcasting, JPEG/MPEG compression since the eye is more sensitive to brightness than colour.
-   - `CIE XYZ / CIE Lab` — device-independent, based on human eye response; `Lab` is perceptually uniform; used as the reference for colour management.
-   - `Grayscale` — a single intensity value (0-255) per pixel; used in medical imaging and document scanning.
+Two main parts of illumination
 
-   Use of the CMY colour model
-   - Ink does not emit light; it `absorbs` some wavelengths and reflects the rest, so mixing is subtractive — its purpose is `colour printing`.
-   ```
-      Cyan    absorbs RED     ->  reflects green + blue
-      Magenta absorbs GREEN   ->  reflects red + blue
-      Yellow  absorbs BLUE    ->  reflects red + green
+| Part | What it means | What we need to know |
+|---|---|---|
+| Light source | The object that gives out light (sun, bulb) | Color and strength of the light, its position or shape, its direction, how it gets weaker with distance |
+| Surface property | How the object reacts to the light | Color it reflects, how smooth or rough it is, which way it faces (normal), how much light it absorbs |
 
-      Conversion from RGB:  C = 1-R,  M = 1-G,  Y = 1-B   (values normalised 0-1)
-   ```
-   - Printers actually use `CMYK`, not CMY: mixing all three inks gives a muddy dark brown rather than true black, wastes costly colour ink, and blurs black text needing perfect registration. A separate `K` (black) ink is added instead — cheaper and genuinely black (`black generation`/`under-colour removal`).
-   - Consequence: a design bright on an RGB monitor looks duller printed, because the CMYK `gamut` is smaller than RGB's — so designers work in CMYK for print.
+How the light comes back from a surface (Phong illumination model)
+```
+I = Ia.ka  +  Ip.kd.(N.L)  +  Ip.ks.(R.V)^n
+    ambient    diffuse          specular
 
-# Frequency Domain Filtering (1)
+N = surface normal      L = direction to the light
+R = reflected ray       V = direction to the viewer
+```
+- Ambient: soft light that comes from everywhere. It has no direction.
+- Diffuse: light spread equally in all directions by a rough surface, such as paper.
+- Specular: the bright spot on a shiny surface, such as metal or glass.
+
+Types of lighting source
+```
+ Point light        Directional light      Spotlight         Area light
+
+    \ | /             |  |  |  |             (*)            ==========
+   -- * --            |  |  |  |             /|\            | | | | | |
+    / | \             v  v  v  v            / | \           v v v v v v
+ all directions     parallel rays         only a cone      a wide surface
+```
+
+| Source | How it gives light | Example |
+|---|---|---|
+| Ambient light | Same light everywhere, no fixed position | A room with light bouncing from the walls |
+| Point light | From one point to all directions; weaker with distance | Small bulb |
+| Directional light | Very far away, so the rays are parallel | Sun |
+| Spotlight | From one point, but only inside a cone | Torch, stage light |
+| Area (distributed) light | From a wide surface; makes soft shadows | Tube light, light panel |
+
+Main shading methods
+- Flat shading: one color for the whole polygon. It is fast, but the edges are visible.
+- Gouraud shading: find the color at each corner and mix the colors inside the polygon. It is smooth, but can miss bright spots.
+- Phong shading: mix the normals inside the polygon and find the light at every pixel. It gives the best highlights, but is the slowest.
+
+Points to note
+- The Phong illumination model (the formula) and Phong shading (mixing the normals) are two different things.
+- Some books divide illumination into local (only direct light) and global (also light bouncing between objects, as in ray tracing). That is a way to classify models, not the two parts asked here.
+
+# Frequency Domain Filtering (2)
 
 ## 1. How does Butterworth High pass Filter works? *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CMPCT 674 (ET: N/A)]*
 
@@ -236,6 +262,76 @@ Answer: A `high-pass filter` in the frequency domain keeps the `high frequencies
    - Sharpening and edge enhancement, removing slow illumination variation, medical/satellite image enhancement, and `homomorphic filtering`.
 
    - Since the DC term is zero, output loses average brightness and looks dark; a `high-frequency emphasis` filter (`H' = a + b.H(u,v)`) fixes this by retaining some low frequencies.
+
+## 2. 7. (b) How does FFT modify an image? (4 marks) *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
+
+Answer: The FFT (Fast Fourier Transform) does not change the image by itself. It turns the image from the spatial domain (pixels) into the frequency domain (a spectrum of frequencies). We then change chosen frequencies with a filter, and the inverse FFT turns the result back into a modified image: removing high frequencies blurs and smooths it, removing low frequencies sharpens it and shows edges.
+
+What FFT is
+- `FFT` is a fast algorithm to compute the Discrete Fourier Transform (`DFT`). It cuts the work from O(N^2) to O(N log N).
+- Low frequencies = slow changes in brightness (smooth areas, overall shape).
+- High frequencies = fast changes (edges, fine detail, noise).
+
+How an image is modified with FFT
+
+```
+Input image f(x,y)
+      |  FFT
+      v
+Spectrum F(u,v)   (shift so low frequencies sit in the centre)
+      |  multiply by filter H(u,v)
+      v
+G(u,v) = H(u,v) . F(u,v)
+      |  inverse FFT
+      v
+Output image g(x,y)
+```
+
+- Step 1: take the 2-D FFT of the image to get its spectrum.
+- Step 2: multiply the spectrum by a filter mask (keep some frequencies, cut others).
+- Step 3: take the inverse FFT to get the new image.
+
+What changes in the image
+
+| Filter in frequency domain | What it keeps | Effect on the image |
+|---|---|---|
+| Low-pass (ideal, Butterworth, Gaussian) | Low frequencies | Smooths, blurs, removes noise |
+| High-pass | High frequencies | Sharpens, shows edges and fine detail |
+| Band-reject / notch | All but chosen bands | Removes periodic noise (repeating stripes) |
+
+Other uses
+- Image compression: drop small high-frequency values and keep the rest (the idea behind JPEG, which uses the related DCT).
+- Fast convolution: a big filter is faster as a multiplication in the frequency domain.
+
+Points to note
+- Multiplying in the frequency domain equals convolution in the spatial domain (the convolution theorem).
+- An ideal (sharp-cut) low-pass filter causes "ringing" ripples around edges; Butterworth and Gaussian filters reduce this.
+
+# Color Models (1)
+
+## 1. (ক) বিভিন্ন Color model-এর নাম লিখুন। CMY color model-এর ব্যবহার কী? *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
+
+Answer: (Answered in English, as required for IT topics.) A `colour model` is a mathematical way of describing a colour as a set of numbers, so a computer can store, transmit and reproduce it.
+
+   Names of the main colour models
+   - `RGB` (Red, Green, Blue) — additive; light is added, so full gives white, none gives black. Used by monitors, TVs, cameras, projectors (anything that emits light).
+   - `CMY/CMYK` (Cyan, Magenta, Yellow, Key=black) — subtractive; wavelengths are removed with ink. Used by printers.
+   - `HSV/HSI/HSB` (Hue, Saturation, Value/Intensity) — describes colour as people do; used in editing tools and colour pickers.
+   - `YUV/YCbCr/YIQ` — separates luminance (Y, brightness) from chrominance (colour); used in TV broadcasting, JPEG/MPEG compression since the eye is more sensitive to brightness than colour.
+   - `CIE XYZ / CIE Lab` — device-independent, based on human eye response; `Lab` is perceptually uniform; used as the reference for colour management.
+   - `Grayscale` — a single intensity value (0-255) per pixel; used in medical imaging and document scanning.
+
+   Use of the CMY colour model
+   - Ink does not emit light; it `absorbs` some wavelengths and reflects the rest, so mixing is subtractive — its purpose is `colour printing`.
+   ```
+      Cyan    absorbs RED     ->  reflects green + blue
+      Magenta absorbs GREEN   ->  reflects red + blue
+      Yellow  absorbs BLUE    ->  reflects red + green
+
+      Conversion from RGB:  C = 1-R,  M = 1-G,  Y = 1-B   (values normalised 0-1)
+   ```
+   - Printers actually use `CMYK`, not CMY: mixing all three inks gives a muddy dark brown rather than true black, wastes costly colour ink, and blurs black text needing perfect registration. A separate `K` (black) ink is added instead — cheaper and genuinely black (`black generation`/`under-colour removal`).
+   - Consequence: a design bright on an RGB monitor looks duller printed, because the CMYK `gamut` is smaller than RGB's — so designers work in CMYK for print.
 
 # Edge Detection (1)
 

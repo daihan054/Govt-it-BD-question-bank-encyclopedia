@@ -1,19 +1,19 @@
 <!-- TOC START -->
-**Table of Contents** — 13 subtopics · 467 questions
+**Table of Contents** — 13 subtopics · 476 questions
 
-- [Application Layer Protocols (95)](#application-layer-protocols-95)
+- [Application Layer Protocols (96)](#application-layer-protocols-96)
 - [Networking Fundamentals & Terminology (82)](#networking-fundamentals--terminology-82)
   - [Core Networking Concepts & Protocols (70)](#core-networking-concepts--protocols-70)
   - [Network Types & Topology (12)](#network-types--topology-12)
-- [Network Devices & Configuration (61)](#network-devices--configuration-61)
-- [Subnetting & IP Addressing (51)](#subnetting--ip-addressing-51)
-- [OSI & TCP-IP Model (32)](#osi--tcp-ip-model-32)
-- [Wireless & Mobile Communication (29)](#wireless--mobile-communication-29)
-- [Multiplexing & Data Rate (27)](#multiplexing--data-rate-27)
+- [Network Devices & Configuration (63)](#network-devices--configuration-63)
+- [Subnetting & IP Addressing (52)](#subnetting--ip-addressing-52)
+- [OSI & TCP-IP Model (33)](#osi--tcp-ip-model-33)
+- [Wireless & Mobile Communication (30)](#wireless--mobile-communication-30)
+- [Multiplexing & Data Rate (28)](#multiplexing--data-rate-28)
 - [Physical Layer & Transmission Media (26)](#physical-layer--transmission-media-26)
 - [Data Transmission & Modes (19)](#data-transmission--modes-19)
 - [IPv6 Addressing (19)](#ipv6-addressing-19)
-- [Routing Protocols (17)](#routing-protocols-17)
+- [Routing Protocols (19)](#routing-protocols-19)
 - [Error Detection & Correction (5)](#error-detection--correction-5)
 - [Switching Techniques (4)](#switching-techniques-4)
 
@@ -21,7 +21,7 @@
 
 ---
 
-## Application Layer Protocols (95)
+## Application Layer Protocols (96)
 
 1. **What is the default port number of HTTPS?** *[Assistant Maintenance Engineer 28-11-2026], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    A) 22  
@@ -589,6 +589,12 @@
    C. NAT  
    D. ARP
 
+96. **Which protocol is primarily used to securely transfer files over the internet?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 (ET: DU)]*  
+   A) FTP  
+   B) HTTP  
+   C) SFTP  
+   D) SMTP
+
 ## Networking Fundamentals & Terminology (82)
 
 ### Core Networking Concepts & Protocols (70)
@@ -1082,7 +1088,7 @@
    (c) VLAN tag can distinguish traffic  
    (d) Increases network management complexity
 
-## Network Devices & Configuration (61)
+## Network Devices & Configuration (63)
 
 1. **Which device regenerates network signals to extend a transmission distance?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Router  
@@ -1469,7 +1475,19 @@
    C. Weighted Round Robin  
    D. Round Robin
 
-## Subnetting & IP Addressing (51)
+61. **Which of the following describes a router’s functions?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 (ET: N/A)]*  
+   A) Packet Switching  
+   B) Packet Filtering  
+   C) Internet Communication  
+   D) All of the above
+
+62. **Suppose, 10 users are plugged into a hub running 10Mbps half-duplex. There is a server connected to the switch running 10 Mbps half-duplex as well. How much bandwidth does each host have to the server?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 (ET: N/A)]*  
+   A) 100 kbps  
+   B) 1 Mbps  
+   C) 2 Mbps  
+   D) 10 Mbps
+
+## Subnetting & IP Addressing (52)
 
 1. **How many usable host addresses are available in a conventional IPv4 /27 subnet?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) 14  
@@ -1788,7 +1806,13 @@
    (c) 2048  
    (d) 65536
 
-## OSI & TCP-IP Model (32)
+52. **In the IPv4 addressing format, the number of networks allowed under Class C addresses is –** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 (ET: N/A)]*  
+   A) 2^14  
+   B) 2^17  
+   C) 2^21  
+   D) 2^24
+
+## OSI & TCP-IP Model (33)
 
 1. **Which OSI layer is responsible for logical addressing and routing?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Data Link layer  
@@ -1982,7 +2006,13 @@
    C. Network layer  
    D. Physical layer
 
-## Wireless & Mobile Communication (29)
+33. **What is the purpose of flow control?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 (ET: N/A)]*  
+   A) To ensure the data in retransmitted if an acknowledgement is not received  
+   B) To assignable segments in the correct order at the destination device  
+   C) To provide a means for the receiver to govern the amount of data sent by the sender  
+   D) To regulate the size of each segment
+
+## Wireless & Mobile Communication (30)
 
 1. **____ is the modulation technique used in the GSM system.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NPU PreliAna 856]*  
    (a) MSK  
@@ -2156,7 +2186,13 @@
    C. NFC  
    D. Zigbee
 
-## Multiplexing & Data Rate (27)
+30. **What is the frequency range of the IEEE 802.11a standard?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 (ET: N/A)]*  
+   A) 2.4Gbps  
+   B) 5 Gbps  
+   C) 2.4 GHz  
+   D) 5 GHz
+
+## Multiplexing & Data Rate (28)
 
 1. **An analog speech signal has a maximum frequency component of 3.4 kHz. If the signal is sampled at 8 kHz and quantized using 8 bits per ample, what is the resulting PCM bit rate?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 NPU PreliAna 795]*  
    (a) 27.2 kbps  
@@ -2314,6 +2350,12 @@
    (b) TDM  
    (c) WDM  
    (d) SDM
+
+28. **Determine the maximum length of the cable (in km) for transmitting data at a rate of 500 Mbps in an Ethernet LAN with frames of size 10,000 bits. Assume the signal speed in the cable to be 2,00,000 km/s.** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 (ET: N/A)]*  
+   A) 1  
+   B) 2  
+   C) 2.5  
+   D) 5
 
 ## Physical Layer & Transmission Media (26)
 
@@ -2693,7 +2735,7 @@
    C. RARP (Reverse Address Resolution Protocol)  
    D. MLD (Multicast Listener Discovery)
 
-## Routing Protocols (17)
+## Routing Protocols (19)
 
 1. **In telecommunications, what does BGP stand for?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 NPU PreliAna 783]*  
    (a) Basic Gateway Protocol  
@@ -2796,6 +2838,18 @@
    b. ISIS  
    c. BGP  
    d. EIGRP
+
+18. **What is route poisoning?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 (ET: N/A)]*  
+   A) It sends back the protocol received from a router as a poison pill, which stops the regular updates.  
+   B) It is information received from a router that can’t be sent back to the originating router.  
+   C) It prevents regular update messages from reinstalling a route that has just come up.  
+   D) It describes when a router sets the metric for a downed link to infinity.
+
+19. **What is the split horizon?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 (ET: N/A)]*  
+   A) Information about a route should not be sent back in the direction from which the original update came  
+   B) It splits the traffic when you have a large bus (horizon) physical network  
+   C) It prevents regular update messages from reinstalling a route that has gone down.  
+   D) It holds the regular updates from broadcasting to a downed link.
 
 ## Error Detection & Correction (5)
 

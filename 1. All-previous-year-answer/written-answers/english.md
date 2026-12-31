@@ -1,11 +1,11 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 124 questions
+**Table of Contents** — 8 subtopics · 139 questions
 
-- [Focus Writing (42)](#focus-writing-42)
-- [English Grammar (31)](#english-grammar-31)
-- [Translation (20)](#translation-20)
-- [Idioms & Phrases (10)](#idioms--phrases-10)
-- [English Vocabulary & Antonyms (7)](#english-vocabulary--antonyms-7)
+- [Focus Writing (48)](#focus-writing-48)
+- [English Grammar (33)](#english-grammar-33)
+- [Translation (23)](#translation-23)
+- [Idioms & Phrases (11)](#idioms--phrases-11)
+- [English Vocabulary & Antonyms (10)](#english-vocabulary--antonyms-10)
 - [Letter & Application Writing (7)](#letter--application-writing-7)
 - [Reading Comprehension (6)](#reading-comprehension-6)
 - [English Literature & Authors (1)](#english-literature--authors-1)
@@ -14,7 +14,7 @@
 
 ---
 
-# Focus Writing (42)
+# Focus Writing (48)
 
 ## 1. Write an essay on: Impacts of Cashless Society *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
@@ -608,7 +608,7 @@
 
     ★ Build the network, but teach the people — a cashless economy is made of confident users.
 
-## 18. Focus writing in English: Metro Rail Equal Opportunity *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CMPCT 559 (ET: BIBM)]*
+## 18. Focus writing in English: Metro Rail Equal Opportunity *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CMPCT 559 (ET: BIBM)], [RAKUB Assistant Network System Engineer 03.11.2023 (ET: BIBM)]*
 
     Answer: **Metro Rail and Equal Opportunity**
 
@@ -1676,7 +1676,207 @@ Answer:
 - A 15-mark essay should follow the hint points exactly as paragraph headings; examiners check that every hint is covered.
 - Name real places with one specific fact each (longest beach, largest mangrove forest) — specific facts earn more marks than general praise.
 
-# English Grammar (31)
+## 43. English focus: Earthquake Risk management and mitigation *[Sonali Bank Assistant Database Administrator 09.01.2026]*
+
+Answer: Earthquake Risk Management and Mitigation in Bangladesh
+
+Introduction
+An earthquake is a sudden shaking of the ground caused by the movement of rocks along a fault. We cannot stop an earthquake, and we cannot predict its exact time. But we can reduce the damage. Earthquake risk management means finding the risk, reducing it before the quake (mitigation), getting ready to respond, and recovering after it.
+
+Why Bangladesh is at risk
+- Bangladesh lies near the meeting point of three tectonic plates: the Indian, the Eurasian and the Burma plates.
+- Active faults such as the Dauki fault, the Madhupur fault and the Chittagong–Myanmar plate boundary are close to big cities.
+- The Great Indian Earthquake of 1897 (about magnitude 8) shook this region badly.
+- On 21 November 2025, a magnitude 5.7 earthquake (BMD) hit Madhabdi, Narsingdi, about 25 km from Dhaka. About 10 people died and hundreds were injured, mostly from falling walls and railings.
+- Dhaka is one of the most crowded cities in the world. RAJUK has listed hundreds of highly risky buildings, mostly in Old Dhaka, and a RAJUK study warns that a strong quake on the Madhupur fault could collapse or badly damage several lakh buildings.
+
+Main causes of high risk
+- Many buildings do not follow the Bangladesh National Building Code (BNBC 2020).
+- Unplanned, very dense buildings on narrow roads, so rescue vehicles cannot enter.
+- Buildings on filled-up soft land and wetlands, which can liquefy during shaking.
+- Old gas, power and water lines that can cause fire after a quake.
+- Low public awareness and few drills.
+
+Risk management cycle
+
+| Stage | What is done |
+|---|---|
+| Risk assessment | Seismic hazard maps, building surveys, list of risky buildings |
+| Mitigation | Building code, retrofitting, land-use planning |
+| Preparedness | Drills, volunteers, emergency kits, early warning |
+| Response | Search and rescue, first aid, temporary shelter |
+| Recovery | Rebuilding safer ("build back better") |
+
+Mitigation measures
+- Strictly enforce BNBC 2020 for every new building; no plan approval without a structural design check.
+- Retrofit (strengthen) old hospitals, schools, fire stations and other risky buildings; demolish those that cannot be saved.
+- Keep open spaces, parks and wide roads in city plans as safe gathering places.
+- Do soil tests before building on filled land.
+- Install automatic gas and power cut-off systems.
+
+Preparedness and response
+- Hold regular earthquake drills in schools, offices and banks.
+- Train urban volunteers and equip the Fire Service and Civil Defence with modern rescue tools.
+- Teach "Drop, Cover and Hold On" during shaking.
+- Keep an emergency kit: water, dry food, torch, first-aid box, whistle and important papers.
+- Make hospital emergency plans and keep spare blood and medicine.
+
+Role of banks and technology
+- Banks can ask for building-code compliance before giving housing loans.
+- Banks should keep off-site data backup and a disaster recovery (DR) site in a different seismic zone, so services continue after a quake.
+- Mobile alerts, GIS mapping and drones help in warning and rescue.
+
+Conclusion
+Earthquakes do not kill people; weak buildings do. Bangladesh cannot avoid earthquakes, but it can avoid a disaster through strict building rules, safer cities, trained volunteers and public awareness. Preparing today costs far less than rebuilding tomorrow.
+
+## 44. Write a paragraph on: Street food culture in Dhaka. *[Combined Bank Assistant Programmer 17.01.2026]*
+
+Answer: Street Food Culture in Dhaka
+
+Street food is one of the liveliest parts of life in Dhaka. In the afternoon, almost every footpath, school gate, university area and market corner turns into a small food court. Vendors push carts or sit behind small stalls and sell fuchka, chotpoti, jhalmuri, chola-muri, piyaju, beguni, singara, samosa, chicken fry and fresh sugarcane juice. Fuchka and chotpoti are the city's favourite pair; where one is sold, the other is almost always found. Old Dhaka adds its own taste with bakarkhani, kebabs, and the famous iftar bazaar of Chawkbazar during Ramadan, while newer areas now have food carts selling momo, shawarma and burgers. This culture is popular because the food is cheap, tasty, quick and easy to find, and because people of every class, from students to office workers, stand side by side and eat together. Street food also gives jobs to thousands of small vendors and supports their families. However, it has a serious problem: hygiene. Many vendors use unsafe water, reuse cooking oil and keep food open to dust and flies, and studies supported by the Bangladesh Food Safety Authority have found harmful bacteria in several common items. So the authorities should train and register vendors, ensure safe water and clean carts, and monitor food quality regularly, while buyers should choose clean stalls. If it is made safe, Dhaka's street food can remain both a source of joy for city people and an attraction for tourists.
+
+## 45. Focus Writing in English (10 Marks) *[Combined Bank Senior Officer (IT) 17.10.2025]*
+
+Why are data privacy and regulatory compliance (such as AML, KYC, and international data- protection standards) vital for the stability and credibility of the banking sector in Bangladesh? Discuss with examples and practical recommendations.
+
+Answer: Data Privacy and Regulatory Compliance: The Foundation of Trust in Banking
+
+Introduction
+A bank runs on trust. People give a bank their money and also their most private information: NID number, income, address, fingerprints and transaction history. Data privacy means keeping this information safe and using it only for the right purpose. Regulatory compliance means obeying the rules made by the state and by international bodies. Together they protect the customer, the bank and the whole economy of Bangladesh.
+
+Key terms
+- AML (Anti-Money Laundering): rules that stop criminals from turning illegal money into "clean" money. In Bangladesh the main law is the Money Laundering Prevention Act, 2012, and the Bangladesh Financial Intelligence Unit (BFIU) supervises it.
+- KYC (Know Your Customer): checking who the customer is and where the money comes from before and after opening an account.
+- International data-protection standards: GDPR of the European Union, PCI DSS for card data and ISO/IEC 27001 for information security.
+
+Why they are vital for stability
+- They stop financial crime. Proper KYC and transaction monitoring block fake accounts, terror financing and money sent abroad illegally. In FY2024-25 the BFIU received 30,199 suspicious reports, and about 95 percent of them came from banks. This shows that banks are the first line of defence.
+- They reduce loss. A data breach or cyber attack causes direct loss, legal cost and service failure.
+- They prevent panic. If customers fear that their money or data is not safe, they may withdraw deposits together, and this can shake the whole sector.
+
+Why they are vital for credibility
+- Customers use mobile and internet banking only when they feel safe.
+- Foreign banks keep correspondent relations and open letters of credit only with compliant banks. Weak compliance makes import, export and remittance slower and more costly.
+- A good record in the international mutual evaluation on money laundering improves the image of the country and attracts investors.
+
+Examples
+- In February 2016, hackers used false SWIFT messages and stole 81 million US dollars from the reserve account of Bangladesh Bank. The money passed through accounts at RCBC bank in the Philippines, and that bank was later fined a record one billion pesos. One event shows both failures: weak cyber security on one side and weak control of suspicious accounts on the other.
+- Mobile banking fraud, where a cheat collects the OTP or PIN by phone, shows how leaked personal data turns into stolen money.
+
+Challenges in Bangladesh
+- Old software and a shortage of skilled cyber security staff.
+- Poor-quality KYC data and pressure from influential borrowers.
+- Low digital awareness among customers.
+- A data-protection law that is still new and needs strong enforcement.
+
+Practical recommendations
+- Use e-KYC with NID and face matching, and update customer data regularly.
+- Use automatic (AI-based) monitoring to find unusual transactions and report them to the BFIU quickly.
+- Encrypt data, use multi-factor authentication and give each employee only the access he needs.
+- Follow Bangladesh Bank's ICT Security Guideline and Cybersecurity Framework, and do an independent audit every year.
+- Appoint a data protection officer, take clear consent from customers and inform them soon after a breach.
+- Train employees and run awareness campaigns: never share a PIN or an OTP.
+- Punish violations equally, whoever is involved.
+
+Conclusion
+Compliance is not a burden or mere paperwork. It is an investment in trust. A bank that protects data and refuses dirty money earns the confidence of its customers and of the world. If banks, regulators and customers act together, Bangladesh can build a banking sector that is stable, modern and respected.
+
+## 46. Write an Essay in English: Online Banking *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
+
+Answer: Online Banking
+
+Introduction
+Online banking, also called internet banking or e-banking, means using a bank's services through the internet on a computer or a smartphone. A customer can check the balance, send money, pay bills and open a deposit without going to a branch. It has turned the bank into a service that is open 24 hours a day, 7 days a week.
+
+How it works
+The customer logs in to the bank's website or mobile app with a user ID and password. For each money transfer the bank sends a one-time password (OTP) to the customer's phone. This is called two-factor authentication. All data travels over an encrypted HTTPS connection, so outsiders cannot read it.
+
+Common services
+- Balance enquiry and account statement.
+- Fund transfer inside the same bank, and to other banks through NPSB, BEFTN and RTGS.
+- Utility bill payment (electricity, gas, water, internet) and mobile recharge.
+- Credit card bill payment, fixed deposit and DPS opening.
+- Adding money to mobile wallets such as bKash and Nagad.
+- E-commerce payments and QR code payments.
+
+Benefits
+- Convenience: banking from home or office at any time.
+- Saving time and money: no queue, no travel cost.
+- Speed: transfers through NPSB reach other banks within seconds.
+- Lower cost for banks: fewer branches and less paperwork.
+- Financial inclusion: people far from a branch can still use bank services.
+- Transparency: every transaction leaves a digital record, which helps to reduce corruption.
+
+Online banking in Bangladesh
+Bangladesh has moved fast towards digital banking. Almost every bank now offers an internet banking website and a mobile app. Bangladesh Bank data show that monthly internet banking transactions crossed Tk 1 trillion for the first time in January 2025 and kept growing after that. The interbank switch NPSB, the Bangla QR system and the link between bank accounts and mobile wallets have made online payments easy.
+
+Challenges
+- Cyber crime: phishing messages, fake websites and OTP fraud trick customers into giving away their secrets.
+- Low digital literacy: many people, especially in rural areas, do not know how to use apps safely.
+- Weak internet in some areas and the cost of smartphones and data.
+- Lack of trust: many people still prefer cash.
+- Risk of system failure or cyber attack on the bank itself.
+
+Ways forward
+- Banks must use strong security: multi-factor authentication, encryption, fraud monitoring and regular security audits.
+- Customers must never share their PIN, password or OTP with anyone.
+- Bangla-language, easy-to-use apps and wide awareness campaigns are needed.
+- Faster and cheaper internet across the country will widen the use of online banking.
+
+Conclusion
+Online banking has made banking faster, cheaper and closer to people. It is a key step towards a cashless economy and a smart Bangladesh. If security and customer awareness grow together, online banking can bring every citizen into the formal financial system.
+
+## 47. "Data is the new compute in today's Al era." Critically analyze this statement in the context of modem Al applications. Your answer should demonstrate clarity of thought, coherence, and relevance to the topic. *[Combined Bank Assistant Engineer (IT) / AME 24.01.2026]*
+
+Answer: **Data: The New Compute?**
+
+For years, progress in Artificial Intelligence (AI) was measured in computing power. Whoever owned more chips could train a bigger model. The statement "Data is the new compute" says that this has changed: data is now the resource that decides who wins. The claim is largely true, but it is not the whole truth.
+
+There is strong support for it. First, powerful chips can now be rented from the cloud, and many good models are free to download. When everyone can use the same tools, the real difference comes from the data an organization owns. A bank's own transaction records, for example, can train a far better fraud detector than any public dataset. Second, research on large language models has shown that a smaller model trained on much more text can beat a larger model that used the same computing power. Third, quality matters as much as quantity. A few hundred clean and correctly labelled examples may teach a model more than thousands of careless ones. Finally, researchers warn that good public text written by humans may run short within some years, which makes fresh data even more valuable.
+
+However, data cannot replace compute. Raw data is like crude oil: it has no use until it is refined, and refining needs processors, electricity and skilled people. The largest AI models still need thousands of costly chips, which only a few companies and countries can afford. Data also brings its own dangers. Biased data produces unfair decisions, and personal data collected without consent breaks privacy. Data made by AI itself can help, but too much of it may lower the quality of later models.
+
+For Bangladesh, the lesson is practical. We may not build giant data centres soon, but we can build clean Bangla datasets and well-kept records in banking, health and agriculture, protected by strong privacy rules.
+
+In short, data is not a substitute for compute but its equal partner. Compute is the engine and data is the fuel; modern AI moves forward only when it has both, along with sound algorithms and responsible people.
+
+Points to note
+- "modem Al" in the question is a misprint of "modern AI", and "Al era" of "AI era".
+- "Critically analyze" asks for both sides: support for the statement, its limits, and then your own judgement.
+
+## 48. Painful memories should removable through medical technology. Good/bad *[RAKUB Assistant Network Engineer 05-06-2026]*
+
+Answer: Should Painful Memories Be Removed by Medical Technology?
+
+Introduction
+Everyone has memories that hurt: an accident, the death of a loved one, violence or failure. Science is now trying to weaken such memories with medicine and therapy. If a painful memory could be removed like a bad tooth, would that be good or bad? My view is that it is good as a treatment for serious patients, but bad as an easy escape from ordinary sadness.
+
+What science can do today
+No medicine can yet delete one chosen memory safely. Researchers have tested a drug called propranolol, given while the patient recalls the event. The aim is not to erase the facts but to reduce the fear joined to them. The results are mixed: some studies found benefit, while others could not repeat it. So full memory removal is still an idea for the future.
+
+Why it may be good
+- It can reduce suffering. A soldier, a rape survivor or an earthquake victim may live with post-traumatic stress disorder (PTSD), with nightmares and fear every day.
+- It can give back a normal life. A person free from constant fear can work, study and care for a family again.
+- It is close to what medicine already does. We treat physical pain, so treating extreme mental pain is also reasonable.
+
+Why it may be bad
+- Memories make us who we are. If we remove them, we may lose a part of our own identity.
+- Pain teaches. A mistake that hurts us stops us from repeating it.
+- Justice may suffer. A victim or witness who forgets a crime cannot give evidence.
+- It can be misused. A criminal, an employer or a state may want people to forget a wrong.
+- Grief is natural. Sadness after a loss is a sign of love, not a disease.
+
+A balanced way
+- Use it only for serious illness, after a doctor's careful examination.
+- Take the free and informed consent of the patient.
+- Reduce the pain of the memory rather than delete the memory itself.
+- Try counselling and family support first.
+- Make strict laws against forced or secret use.
+
+Conclusion
+Technology should heal people, not make them empty. For a patient whose life is destroyed by trauma, softening a painful memory is an act of kindness. For everyday sorrow, time, family and courage are better medicine. We should remove the unbearable pain, but keep the lesson.
+
+# English Grammar (33)
 
 ## 1. Write only the correct answers: *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
    a) Choose the correct option: By the time we arrived, the film _________ (started / had started / has started)
@@ -3033,7 +3233,128 @@ Answer:
 - `among` is used with three or more; `between` with two. That is why the space is "**between** the wall and the table".
 - In (a) some books accept "behind" or "in", but "into" is the best answer because "dropped" shows movement.
 
-# Translation (20)
+## 32. From the parentheses in each sentence, write only the correct answer. *[Combined Bank Assistant Programmer 17.01.2026]*
+   A. If the department had allocated more funds, the project (would succeed / would have succeeded).
+   B. By next month, the university (will have completed/ will complete) the accreditation process.
+   C. Hardly (did the presentation begin/ had the presentation begun) when the technical problem occurred.
+   D. The committee, as well as its sub-groups, (meets/meet) regularly to discuss policy matters.
+   E. He had better (leave/left) the station before it's too late.
+   F. The methodology section is comprehensive; (for example / however), the discussion lacks critical depth.
+   G. The research team arrived at (a / an) unanimous conclusion after extensive discussion.
+   H. The students were warned that any breach of conduct could result (in / to) suspension.
+   I. She is one of the scholars who (advocates / advocate) a critical pedagogy approach.
+   J. The researcher insisted that the data (be / is) analyzed before publication.
+
+Answer: A. would have succeeded, B. will have completed, C. had the presentation begun, D. meets, E. leave, F. however, G. a, H. in, I. advocate, J. be.
+
+| Sentence | Correct answer | Rule in one line |
+|---|---|---|
+| A | **would have succeeded** | Third conditional: *If + had + V3*, then *would have + V3* |
+| B | **will have completed** | *By + a future time* → future perfect |
+| C | **had the presentation begun** | *Hardly* at the start → inversion + past perfect, then *when* |
+| D | **meets** | *as well as* does not join subjects; the verb follows *The committee* (singular) |
+| E | **leave** | *had better* + base verb (bare infinitive) |
+| F | **however** | The two parts show contrast, not an example |
+| G | **a** | *unanimous* begins with a "yoo" sound (a consonant sound) |
+| H | **in** | The phrasal verb is *result in* (cause something) |
+| I | **advocate** | In *one of the + plural noun + who*, the verb agrees with the plural noun |
+| J | **be** | After *insist that*, English uses the subjunctive (base form) |
+
+**The rule behind each answer**
+
+**A. would have succeeded (third conditional).** The *if* part uses the past perfect (*had allocated*). That is the sign of the **third conditional**, which talks about an unreal past (the money was not given, so the project did not succeed). Its main clause takes **would have + past participle**.
+
+```
+If + had + V3 ...,  S + would have + V3
+If the department had allocated more funds, the project would have succeeded.
+```
+
+*Would succeed* belongs to the second conditional (*If the department allocated more funds, the project would succeed*), which talks about the present or future.
+
+**B. will have completed (future perfect).** *By next month* points to a moment in the future, and the action will be finished **before** that moment. That is the job of the **future perfect**: *will have + V3*.
+
+```
+By next month, the university will have completed the accreditation process.
+By 2030, they will have built the bridge.
+```
+
+**C. had the presentation begun (Hardly ... when).** *Hardly* is a negative adverb. When it starts a sentence, the auxiliary comes **before** the subject (inversion). The fixed pattern is:
+
+```
+Hardly + had + subject + V3 + when + past simple
+Hardly had the presentation begun when the technical problem occurred.
+```
+
+*Did the presentation begin* has inversion but the wrong tense: the first action must be in the past perfect. Remember the partner word: *Hardly / Scarcely ... when*, but *No sooner ... than*.
+
+**D. meets (as well as).** Words joined by *as well as, along with, together with, in addition to* are **not** part of the subject. Only *and* makes a plural subject. So the real subject is *The committee*, which here acts as one body, and it takes a singular verb.
+
+```
+The committee, as well as its sub-groups, meets regularly.     correct
+The teacher, along with the students, is coming.               correct
+```
+
+**E. leave (had better).** *Had better* gives strong advice and is followed by the **bare infinitive** (base verb, no *to*, no past form), even though *had* looks like a past tense.
+
+```
+He had better leave the station before it's too late.   correct
+He had better left / to leave ...                        wrong
+```
+
+**F. however (contrast).** The first part praises the methodology section; the second part points out a weakness. Two opposite ideas need a contrast word: *however*. *For example* only introduces an example of the first idea. After a semicolon, *however* is followed by a comma, as printed.
+
+**G. a (a / an by sound).** The choice between *a* and *an* depends on the first **sound**, not the first letter. *Unanimous* is said "yoo-NAN-i-mous", which begins with a consonant sound (/j/), so it takes **a**. Same group: *a university, a uniform, a useful tool, a European*. But *an umbrella, an hour, an honest man* (vowel sound).
+
+**H. in (result in).** *Result in* means "cause" or "lead to". *Result from* means "be caused by". There is no *result to*.
+
+```
+Any breach of conduct could result in suspension.     (breach -> causes -> suspension)
+The suspension resulted from a breach of conduct.     (suspension <- caused by <- breach)
+```
+
+**I. advocate (one of the ... who).** In *one of the scholars who ...*, the word *who* refers to *the scholars* (many people who advocate this approach), and she is one of them. So the verb in the *who*-clause is **plural**. Grammar guides such as the Chicago Manual of Style give this rule. (The main verb *is* stays singular because its subject is *one*.)
+
+```
+She is one of the scholars who advocate a critical pedagogy approach.
+He is one of the students who have finished.
+But: She is the only one of the scholars who advocates it.   (only one -> singular)
+```
+
+**J. be (subjunctive after insist).** Verbs of demand or suggestion (*insist, demand, suggest, recommend, propose, require*) and phrases such as *it is essential that* are followed by a *that*-clause with the **base form** of the verb for every subject. This is called the subjunctive.
+
+```
+The researcher insisted that the data be analyzed before publication.
+The doctor suggested that he take rest.      (not "takes")
+```
+
+- **Points to note:** almost every answer here has a trigger word: *had + V3 in the if-clause* → *would have*; *by + future time* → *will have*; *Hardly* → *had + subject*; *as well as* → ignore the second noun; *had better* → base verb; *one of the ... who* → plural; *insist that* → base form.
+- **Exam traps:** *Hardly ... than* and *No sooner ... when* are wrong pairs; *an unanimous* and *an university* are wrong; *result to* does not exist.
+
+## 33. Bread made ___ wheat. *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: Bread is made from wheat. The blank takes the preposition "from".
+
+Why "from"
+- We use "made from" when the raw material changes its form and we can no longer see it in the final product.
+- Wheat is ground into flour, mixed with water and baked. We cannot see wheat in the bread, so "from" is correct.
+
+Compare the prepositions after "made"
+
+| Phrase | Use | Example |
+|---|---|---|
+| made from | The material changes completely | Paper is made from wood. |
+| made of | The material does not change; we can still see it | The table is made of wood. |
+| made with | One of the ingredients (food and drink) | The cake is made with eggs. |
+| made by | The person or company who makes it | The bread was made by my mother. |
+| made in | The place or time | This shirt was made in Bangladesh. |
+| made into | The raw material becomes the product | Wheat is made into bread. |
+
+Points to note
+- The sentence is printed without the verb "is". The full correct sentence is "Bread is made from wheat."
+- Easy rule: physical change only = "of"; full (chemical) change = "from".
+- Common exam pairs: butter is made from milk, wine is made from grapes, the ring is made of gold.
+
+# Translation (23)
 
 ## 1. Translate the following passage into English:
 "এক কুখ্যাত চোর একটি আঙুর ক্ষেতের পাশ দিয়ে যাচ্ছিল। উঁচুতে ঝুলানো আঙুর দেখে সে তা খাওয়ার চেষ্টা করল, কিন্তু বারবার চেষ্টা করেও ব্যর্থ হলো। অবশেষে সে হতাশ হয়ে চলে গেল। যাওয়ার সময় বলল, আঙুরগুলো আসলেও টক।" *[Officer (IT) 31 Jul 2026 bscs 01 (ET: N/A)]*
@@ -3417,7 +3738,7 @@ English: THE MORE hardworking a nation is, THE MORE developed it becomes.
 - **‘আজ করব কাল করব’** — ইংরেজিতে এর নির্দিষ্ট প্রতিশব্দ **procrastination** (গড়িমসি)। পুরো বাক্যটি এক শব্দে লেখা যেত: *we prefer to procrastinate and blame our fate* — এটিও চমৎকার অনুবাদ।
 - **মনে রাখার মতো বিষয়:** প্রবাদের অনুবাদে **আক্ষরিক অনুবাদ সবচেয়ে বড় ভুল**। ‘সময়ের এক ফোঁড়’-কে *"one stitch of time"* লিখলে কোনো অর্থই দাঁড়ায় না। ইংরেজির **সমতুল্য প্রবাদ** মুখস্থ রাখাই একমাত্র উপায়।
 
-## 11. Translate Bangla to English: *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CMPCT 559 (ET: BIBM)]*
+## 11. Translate Bangla to English: *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CMPCT 559 (ET: BIBM)], [RAKUB Assistant Network System Engineer 03.11.2023 (ET: BIBM)]*
 
 Answer:
 
@@ -3854,7 +4175,94 @@ Ministry  of  Women  and  Children  Affairs
 
 - **মনে রাখার মতো বিষয়:** সংবাদ-অনুচ্ছেদের অনুবাদে **সংখ্যাগুলো হুবহু ঠিক রাখা** সবচেয়ে জরুরি — একটি শূন্য এদিক-ওদিক হলে পুরো অর্থ বদলে যায়। অনুবাদ শেষে সংখ্যাগুলো মিলিয়ে নিন।
 
-# Idioms & Phrases (10)
+## 21. Translate into English: *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
+
+বর্তমান ডিজিটাল যুগে গুগল ড্রাইভ এখন শুধু একটি ফাইল সংরক্ষণের জায়গা নয়, বরং এটি পড়াশোনা, অফিসের কাজ ও ব্যক্তিগত নথি ব্যবস্থাপনার একটি গুরুত্বপূর্ণ ডিজিটাল মাধ্যম। প্রতিদিনই কোটি কোটি মানুষ এ ক্লাউড স্টোরেজ সেবার ওপর নির্ভর করছে। তবে নিয়মিত ব্যবহার করলেও অনেকেই জানেন না, গুগল ড্রাইভে এমন কিছু লুকানো ফিচার রয়েছে, যা ব্যবহারকারীর কাজকে আরো সহজ, দ্রুততর ও কার্যকর করে তুলতে পারে। ই-মেইলে বড় ফাইল পাঠানোর ক্ষেত্রে অ্যাটাচমেন্ট সাইজ একটি বড় সমস্যা। তবে জিমেইল ব্যবহারকারীরা গুগল ড্রাইভ থেকে সরাসরি ফাইল যুক্ত করে সহজেই বড় ফাইল পাঠাতে পারেন।
+
+Answer: In today's digital age, Google Drive is no longer just a place for storing files; rather, it has become an important digital medium for studies, office work and the management of personal documents. Every day, millions upon millions of people depend on this cloud storage service. However, although they use it regularly, many people do not know that Google Drive has some hidden features that can make their work easier, faster and more effective. When sending large files by e-mail, the attachment size is a major problem. However, Gmail users can easily send large files by adding them directly from Google Drive.
+
+Key words
+
+| Bangla | English |
+|---|---|
+| বর্তমান ডিজিটাল যুগে | in today's digital age |
+| শুধু ... নয়, বরং | not just ... but / rather |
+| ব্যক্তিগত নথি ব্যবস্থাপনা | management of personal documents |
+| কোটি কোটি মানুষ | millions upon millions of people |
+| নির্ভর করছে | depend on / rely on |
+| লুকানো ফিচার | hidden features |
+| কার্যকর | effective |
+| সরাসরি ফাইল যুক্ত করে | by adding files directly |
+
+Grammar points
+- "নিয়মিত ব্যবহার করলেও" shows contrast, so we write "although they use it regularly". Do not write "although ... but" in one sentence.
+- "করে তুলতে পারে" becomes "can make + object + adjective": can make their work easier, faster and more effective. All three adjectives are in the same (comparative) form.
+- "পাঠানোর ক্ষেত্রে" becomes "when sending" or "in sending".
+
+Points to note
+- "কোটি কোটি" is not one exact number, so "millions upon millions" is natural English. "Crores of people" is used only in South Asian English.
+- Use "depend on", not "depend in". After "by" use the -ing form: "by adding".
+
+## 22. Translation : Bangla to English (10 Marks) *[Combined Bank Senior Officer (IT) 17.10.2025]*
+
+বাংলাদেশের তরুণ জনগোষ্ঠীর একটি বড় অংশ বর্তমানে শিক্ষা, কর্মসংস্থান বা প্রশিক্ষণ-এই তিনটির কোনো ক্ষেত্রেই সক্রিয় নয়। এই শ্রেণির তরুণ-তরুণীরা না পড়াশোনায় যুক্ত, না কোনো আযমূলক কাজে নিয়োজিত, আবার কোনো প্রশিক্ষণমূলক কর্মসূচিতেও অংশ নিচ্ছে না। ফলে দেশের বিপুল জনশক্তির একটি অংশ অকেজো থেকে যাচ্ছে, যা অর্থনৈতিক ও সামাজিক উভয় ক্ষেত্রেই উদ্বেগজনক । এই সমস্যার প্রধান কারণ হলো শিক্ষার সঙ্গে কর্মক্ষেত্রের প্রয়োজনের সামঞ্জস্যহীনতা, দক্ষতার ঘাটতি, কর্মসংস্থানের অভাব, সামাজিক বাধা এবং মানসিক অনুপ্রেরণার অভাব। বিশেষ করে নারী ও গ্রামীণ এলাকার তরুণদের মধ্যে এই সমস্যা বেশি লক্ষ করা যায়।
+
+Answer: A large portion of the young population of Bangladesh is currently not active in any of these three areas: education, employment or training. The young men and women of this group are neither engaged in studies nor involved in any income-generating work, nor are they taking part in any training programme. As a result, a part of the country's huge human resources remains idle, which is alarming both economically and socially. The main causes of this problem are the mismatch between education and the needs of the workplace, the lack of skills, the shortage of employment, social barriers and the lack of mental motivation. This problem is seen more among women and among young people in rural areas.
+
+Key words
+
+| Bangla | English |
+|---|---|
+| তরুণ জনগোষ্ঠী | young population |
+| কর্মসংস্থান | employment |
+| আয়মূলক কাজ | income-generating work |
+| প্রশিক্ষণমূলক কর্মসূচি | training programme |
+| বিপুল জনশক্তি | huge human resources / manpower |
+| অকেজো থেকে যাওয়া | to remain idle / unused |
+| উদ্বেগজনক | alarming / worrying |
+| সামঞ্জস্যহীনতা | mismatch |
+| দক্ষতার ঘাটতি | lack of skills / skills gap |
+| সামাজিক বাধা | social barriers |
+| মানসিক অনুপ্রেরণার অভাব | lack of mental motivation |
+
+Grammar points
+- "না ... না ... আবার ... ও না" becomes "neither ... nor ... nor". After the last "nor", the helping verb comes before the subject: "nor are they taking part".
+- The subject "a large portion of the young population" is singular here, so we write "is".
+- "ফলে" becomes "as a result" or "consequently".
+- In the list of causes, every item is a noun phrase. This keeps the sentence parallel.
+
+Points to note
+- This group is called NEET in English: Not in Education, Employment or Training. You may write "(NEET)" after the first sentence.
+- The passage prints "আযমূলক", which is a misprint of "আয়মূলক" (income-generating).
+- Do not write "manpowers" or "employments". These nouns are uncountable.
+
+## 23. 1) Translate into English *[Bangladesh Bank Data Entry Operator (IT) 2020 (ET: N/A)]*
+
+গত দুই দশকে বিশ্বজুড়ে তথ্যপ্রযুক্তিতে ঘটেছে অভাবনীয় সব পরিবর্তন ও সাফল্য। তথ্যপ্রযুক্তি সময় ও দূরত্বকে জয় করেছে। বাংলাদেশও তথ্যপ্রযুক্তির স্পর্শে জেগে উঠেছে। দেশে সম্প্রতি তথ্যপ্রযুক্তির উল্লেখযোগ্য বিকাশ ঘটেছে। বাংলাদেশে টেলিযোগাযোগসহ কষি, শিক্ষা, স্বাস্থ্য, আমদানি-রপ্তানি, সরকারি-বেসরকারিসহ অনেক কর্মকাও নিয়ন্ত্রিত হচ্ছে অটোমেটেড ডিজিটাল পদ্ধতিতে। ইতিমধ্যেই চট্টগ্রাম বন্দরে চালু হয়েছে অটোমেশন। অনলাইনে শেয়ার বাজার ও ব্যাংকিং কর্মকাণ্ডসহ বিশ্ববিদ্যালয় গুলোতে ভর্তির জন্য আবেদনপত্র সংগ্রহ ও জমা দেয়ার পাশাপাশি ওয়েবসাইটে পাওয়া যাচ্ছে পরীক্ষার ফলাফল। ফলে অপারেটর, প্রোগ্রামার, হার্ডওয়্যার-সফটওয়্যার ইঞ্জিনিয়ার পদে বহুলোকের কর্মসংস্থানেও সৃষ্টি হয়েছে।
+
+Answer: In the last two decades, information technology has seen unbelievable changes and success all over the world. It has conquered time and distance. Bangladesh, too, has woken up at the touch of information technology. Recently, the country has seen remarkable growth in this field. In Bangladesh, many activities, including telecommunications, agriculture, education, health, import and export, and other government and private work, are now being controlled by automated digital systems. Automation has already been introduced at Chattogram Port. Besides online share market and banking activities, universities collect and receive admission application forms online, and examination results are also available on websites. As a result, jobs have been created for many people as operators, programmers, and hardware and software engineers.
+
+Key words
+
+| Bangla | English |
+|---|---|
+| দুই দশক | two decades |
+| অভাবনীয় | unbelievable, unimaginable |
+| জয় করেছে | has conquered |
+| উল্লেখযোগ্য বিকাশ | remarkable growth |
+| আমদানি-রপ্তানি | import and export |
+| নিয়ন্ত্রিত হচ্ছে | is being controlled |
+| কর্মকাণ্ড | activities |
+| আবেদনপত্র | application form |
+| কর্মসংস্থান | employment, jobs |
+
+Points to note
+- "ঘটেছে" and "জেগে উঠেছে" show work that is finished but still important now, so we use the present perfect tense ("has seen", "has woken up").
+- "নিয়ন্ত্রিত হচ্ছে" is going on now, so we use the present continuous passive ("are being controlled").
+- The long sentence about online services is easier to read when it is written in clear parts joined by "and".
+- The printed passage has small misprints: "কষি" should be "কৃষি" (agriculture) and "কর্মকাও" should be "কর্মকাণ্ড" (activities). "Chattogram" is the present official spelling; "Chittagong" is the older one.
+
+# Idioms & Phrases (11)
 
 ## 1. What is the meaning of “see eye to eye”? *[BCC Assistant Programmer 11.11.2023 CMPCT 548 (ET: N/A)]*
 
@@ -4235,7 +4643,32 @@ Answer:
 - "Cats and dogs" is normally used only with **rain** ("rain cats and dogs"). It can also describe people who always quarrel ("They fight like cats and dogs"), but the rain meaning is the standard exam answer.
 - Do not change the fixed words of an idiom: "at the eleventh hour", not "in the eleventh hour".
 
-# English Vocabulary & Antonyms (7)
+## 11. What does “Break a leg” mean? *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: "Break a leg" means "good luck". People say it to a performer just before he or she goes on stage or does something important. (Bangla: শুভকামনা / তোমার সাফল্য কামনা করি।)
+
+How it is used
+- It is informal and friendly.
+- It is most common in the theatre, for actors, singers and dancers. Today people also say it before an exam, an interview or a presentation.
+- It is usually said alone, as a complete wish: "Break a leg!"
+
+Example sentences
+```
+"Break a leg!" the director told the actors before the show.
+You have your job interview today. Break a leg!
+```
+
+Where it comes from
+- The exact origin is not certain.
+- The most common explanation is a theatre superstition: actors believed that wishing "good luck" directly brings bad luck, so they said the opposite.
+- The phrase became known in the theatre in the first half of the 20th century.
+
+Points to note
+- It is an idiom, so do not take it literally. It does not wish an injury.
+- Similar expressions: "good luck", "best of luck", "all the best", "fingers crossed".
+- Do not confuse it with "break one's leg" (He broke his leg), which has the real, literal meaning.
+
+# English Vocabulary & Antonyms (10)
 
 ## 1. What is the Opposite word of Transparent? *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 402 (ET: BUET)]*
 
@@ -4451,6 +4884,83 @@ remember      : it is -geneous, NOT -genious (that is "genius")
 
 - **In a spelling-correction question, always check whether a word is already correct.** Changing a correct word loses marks.
 - **Use word roots.** Most "difficult" English spellings become easy once the Greek or Latin parts are visible — *hetero/homo*, *geo*, *bio*, *tele*, *graph*, *photo*.
+
+## 8. What is the antonym of “Imprudent”? *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: The antonym of "imprudent" is "prudent".
+
+What the words mean
+
+| Word | Part of speech | Meaning |
+|---|---|---|
+| Imprudent | adjective | not wise or sensible; acting without careful thought about the results |
+| Prudent | adjective | wise, careful and sensible, especially about the future and about money |
+
+How the word is built
+- im- (a form of in-, meaning "not") + prudent = imprudent, "not prudent".
+- So removing the prefix gives the exact opposite.
+
+Examples
+```
+It was imprudent of him to lend all his savings to a stranger.
+A prudent manager keeps some money for emergencies.
+```
+
+Other words with a similar meaning
+- Synonyms of imprudent: unwise, rash, careless, reckless, injudicious, ill-advised.
+- Other antonyms of imprudent: wise, careful, sensible, judicious, cautious.
+
+Points to note
+- The best one-word answer is "prudent"; "wise" or "sensible" are also accepted.
+- Noun forms: imprudence and prudence.
+- Do not confuse prudent with "prudish" (too worried about modesty), which has a different meaning.
+
+## 9. Make meaningful sentences with the following words. Do not change the grammatical category of the word. *[Combined Bank Assistant Programmer 17.01.2026]*
+
+Judicious, condone. Fabricate, accentuate, multifaceted
+
+Answer: Each word is used below in its own part of speech (adjective stays adjective, verb stays verb).
+
+| Word | Part of speech | Meaning |
+|---|---|---|
+| Judicious | adjective | showing good judgement; wise and sensible |
+| Condone | verb | to accept or allow wrong behaviour to continue |
+| Fabricate | verb | to invent something false (a story, evidence); also to make or build |
+| Accentuate | verb | to make something more noticeable; to emphasise |
+| Multifaceted | adjective | having many sides, parts or abilities |
+
+Sentences
+- Judicious: The bank made a judicious decision to check every loan file before approval.
+- Condone: A good teacher never condones cheating in the examination hall.
+- Fabricate: The witness fabricated a story to save his friend from punishment.
+- Accentuate: The bright lights accentuate the beauty of the old palace at night.
+- Multifaceted: Rabindranath Tagore was a multifaceted genius: a poet, a novelist, a composer and a painter.
+
+Points to note
+- "Condone", "fabricate" and "accentuate" are verbs, so each sentence uses them as the main verb (condones, fabricated, accentuate).
+- "Judicious" and "multifaceted" are adjectives, so each one describes a noun (decision, genius).
+- Do not change the form to judiciously (adverb) or accentuation (noun); the question forbids changing the grammatical category.
+
+## 10. What are the synonyms of “Smiling”? *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: Synonyms of "smiling" are "grinning" and "beaming". (Also acceptable: smirking, simpering, though these have a slightly different feeling.)
+
+What the word means
+- "Smiling" means making a happy or friendly expression by turning up the corners of the mouth.
+- It is the -ing form of the verb "smile". It can also work as an adjective: a smiling child.
+
+| Synonym | Shade of meaning | Example |
+|---|---|---|
+| Grinning | smiling widely, often showing the teeth | The boy was grinning after winning the prize. |
+| Beaming | smiling with great joy | The mother stood beaming at her son. |
+| Smirking | smiling in a proud or unkind way | He was smirking at my mistake. |
+| Simpering | smiling in a silly, unnatural way | She gave a simpering reply. |
+
+Points to note
+- "Beaming" and "grinning" are the safest answers, because both carry a happy meaning.
+- "Laughing" is not an exact synonym. Laughing makes a sound; smiling does not.
+- Antonyms: frowning, scowling.
+- Keep the same form in the answer: "smiling" needs "grinning", not "grin".
 
 # Letter & Application Writing (7)
 

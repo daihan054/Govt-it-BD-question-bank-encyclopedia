@@ -1,20 +1,20 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 154 questions
+**Table of Contents** — 8 subtopics · 157 questions
 
-- [Stack & Queue (49)](#stack--queue-49)
+- [Stack & Queue (51)](#stack--queue-51)
 - [Tree & Binary Search Tree (39)](#tree--binary-search-tree-39)
 - [Data Structure Basics (27)](#data-structure-basics-27)
 - [Linked List (13)](#linked-list-13)
 - [Data Structures & Algorithms (8)](#data-structures--algorithms-8)
 - [Graphs & Graph Theory (8)](#graphs--graph-theory-8)
-- [Priority Queue & Heap (6)](#priority-queue--heap-6)
+- [Priority Queue & Heap (7)](#priority-queue--heap-7)
 - [Hashing & Hash Tables (4)](#hashing--hash-tables-4)
 
 <!-- TOC END -->
 
 ---
 
-## Stack & Queue (49)
+## Stack & Queue (51)
 
 1. **What data structure would you mostly likely see in non recursive implementation of a recursive algorithm?** *[Combined Bank Assistant Programmer 31.10.2026 NPU PreliAna 775]*  
    (a) Stack  
@@ -1943,6 +1943,93 @@
    - Time complexity of evaluating postfix: O(n) for n tokens.
    - Example practice: `5 6 2 + * 12 4 / -` = 5 × 8 − 3 = 37.
    - Other stack applications: function calls (call stack), undo, bracket matching, DFS, backtracking.
+
+   </blockquote>
+   </details>
+
+50. **Which of the following is an application of Queue data structure?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 (ET: DU)]*  
+   A) Expression evaluation  
+   B) Function call management  
+   C) CPU scheduling  
+   D) Undo operation
+
+   answer: C — CPU scheduling
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: C) CPU scheduling.** The operating system keeps the processes that wait for the CPU in a *ready queue*, and serves them in turn, which is exactly how a queue works.
+
+   A *queue* is a linear data structure that follows **FIFO** (First In, First Out). The item that comes in first goes out first, like people standing in a line at a bank counter. New items join at the **rear** (enqueue) and items leave from the **front** (dequeue).
+
+   In simple words: when many programs want the CPU at the same time, the OS puts them in a line (the ready queue). The scheduler takes the process at the front, gives it the CPU, and the next one waits for its turn. In Round Robin scheduling, a process that uses up its time slice goes back to the end of the queue.
+
+   **Why the other options are wrong**
+   - **A) Expression evaluation:** uses a **stack**. Converting infix to postfix and evaluating postfix both push and pop operands and operators (LIFO).
+   - **B) Function call management:** uses the **call stack**. The last function called is the first to return, so it is LIFO, not FIFO.
+   - **D) Undo operation:** uses a **stack**. The most recent action is undone first.
+
+   So A, B and D are all classic stack (LIFO) applications. Only C is a queue (FIFO) application.
+
+   **Remember for the exam**
+
+   | Stack (LIFO) applications | Queue (FIFO) applications |
+   |---|---|
+   | Function calls and recursion | CPU scheduling (ready queue), Round Robin |
+   | Undo / Redo in editors | Disk scheduling and I/O buffers |
+   | Expression evaluation, infix to postfix | Printer spooling (print jobs in order) |
+   | Balanced parentheses check | Breadth First Search (BFS) of a graph |
+   | Depth First Search (DFS), backtracking | Handling requests on a web server, call centre lines |
+   | Browser back button | Keyboard buffer, data packets in a router |
+
+   - Queue operations: `enqueue` (add at rear), `dequeue` (remove from front), `peek`/`front`. Each is O(1).
+   - A *circular queue* reuses empty slots at the front of the array; a *deque* allows insert and delete at both ends.
+   - A *priority queue* serves the item with the highest priority first, not the oldest; it is used in priority scheduling, Dijkstra and Huffman coding.
+
+   </blockquote>
+   </details>
+
+51. **Which data structure is best suited for implementing a scheduler in an operating system?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 (ET: DU)]*  
+   A) Stack  
+   B) Queue  
+   C) Heap  
+   D) Tree
+
+   answer: B — Queue
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: B) Queue.** An OS scheduler keeps waiting processes in *scheduling queues* (job queue, ready queue, device queues) and picks the next process from the front of the ready queue.
+
+   A *scheduler* is the part of the operating system that decides which process gets the CPU next. Processes that are ready to run wait in the **ready queue**. A process waiting for a disk or a printer waits in that device's **I/O queue**. When the CPU becomes free, the short-term scheduler takes a process from the front of the ready queue.
+
+   In simple words: the scheduler works like a token line at a bank. Whoever is first in the line is served first (FIFO). In Round Robin, a process that finishes its time slice goes back to the end of the line, so every process gets a fair turn.
+
+   **Why the other options are wrong**
+   - **A) Stack:** LIFO. The newest process would always run first and old processes could wait forever (starvation). It does not give fair, in-order service.
+   - **C) Heap:** a heap is used to build a *priority queue*, for example in priority scheduling or SJF (shortest job first). But it is a special case. The general structure the question asks about is the queue itself; a heap is only one way to order a priority queue.
+   - **D) Tree:** trees store hierarchical data (file systems, indexes). Some modern schedulers use a balanced tree internally (Linux CFS uses a red-black tree), but the standard textbook answer for a scheduler is a queue.
+
+   **Remember for the exam**
+
+   | Scheduling queue | What waits in it |
+   |---|---|
+   | Job queue | All processes in the system |
+   | Ready queue | Processes in main memory, ready to run, waiting for the CPU |
+   | Device (I/O) queue | Processes waiting for a particular I/O device |
+
+   | Scheduling algorithm | Data structure behind it |
+   |---|---|
+   | FCFS | Simple FIFO queue |
+   | Round Robin | Circular FIFO queue |
+   | Priority / SJF | Priority queue (often a min-heap) |
+   | Multilevel queue | Several queues, one per priority class |
+
+   - The ready queue is usually stored as a linked list of PCBs (Process Control Blocks).
+   - Short-term scheduler = CPU scheduler (picks from the ready queue); long-term scheduler = job scheduler (decides which jobs enter memory).
 
    </blockquote>
    </details>
@@ -5722,7 +5809,7 @@
    </blockquote>
    </details>
 
-## Priority Queue & Heap (6)
+## Priority Queue & Heap (7)
 
 1. **Which data structure is most suitable for implementing a priority queue efficiently?** *[Combined Bank Assistant Programmer 31.10.2026 NPU PreliAna 777]*  
    (a) Heap  
@@ -5965,6 +6052,46 @@
    - Java: `PriorityQueue` (min-heap by default); C++: `std::priority_queue` (max-heap by default); Python: `heapq` (min-heap).
    - Fibonacci heap: decrease-key in O(1) amortized, used to speed up Dijkstra to O(E + V log V).
    - Do not confuse heap data structure with "heap memory" (dynamic memory area used by `malloc`/`new`).
+
+   </blockquote>
+   </details>
+
+7. **A priority queue is best implemented using a:** *[49th Special BCS (Computer Science) (ET: BPSC)]*  
+   A) Stack  
+   B) Linked list  
+   C) Array  
+   D) Heap
+
+   answer: D — Heap
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: D) Heap.** A binary heap gives both insert and delete-highest-priority in O(log n) time, and it shows the top item in O(1), so it is the most efficient way to build a priority queue.
+
+   A *priority queue* is a queue where each item has a priority. The item with the highest priority (or lowest, in a min priority queue) always leaves first, no matter when it came in. For example, in a hospital emergency room the most serious patient is treated first.
+
+   A *binary heap* is a complete binary tree with one rule: every parent is greater than (max-heap) or smaller than (min-heap) its children. So the top-priority item always sits at the root. After an insert or a delete, the heap fixes itself by moving one item up or down one path of the tree, which takes about log n steps.
+
+   **Why the other options are wrong**
+
+   | Implementation | Insert | Remove highest priority | Problem |
+   |---|---|---|---|
+   | Unsorted array / linked list | O(1) | O(n) | must scan every item to find the top |
+   | Sorted array / linked list | O(n) | O(1) | must find the right place for every insert |
+   | Binary heap | O(log n) | O(log n) | balanced, best overall |
+
+   - **A) Stack:** gives only the last pushed item (LIFO). It cannot order items by priority.
+   - **B) Linked list:** works, but either insert or delete becomes O(n).
+   - **C) Array:** same trade-off as a linked list. (A heap is usually *stored* in an array, but a plain array alone is not the answer.)
+
+   **Remember for the exam**
+   - Heap in an array (0-based index i): left child = 2i + 1, right child = 2i + 2, parent = (i − 1) / 2 rounded down.
+   - Peek (find max/min): O(1). Insert: O(log n). Extract max/min: O(log n). Build a heap from n items: O(n).
+   - Heap sort uses a heap and runs in O(n log n).
+   - Uses of a priority queue: Dijkstra's shortest path, Prim's MST, Huffman coding, priority CPU scheduling, event simulation.
+   - Max-heap → max priority queue; min-heap → min priority queue.
 
    </blockquote>
    </details>

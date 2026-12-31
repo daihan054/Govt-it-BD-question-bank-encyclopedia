@@ -1,24 +1,24 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 81 questions
+**Table of Contents** — 7 subtopics · 97 questions
 
-- [HTML & Web Fundamentals (32)](#html--web-fundamentals-32)
-  - [HTML & Web Fundamentals (30)](#html--web-fundamentals-30)
+- [HTML & Web Fundamentals (37)](#html--web-fundamentals-37)
+  - [HTML & Web Fundamentals (35)](#html--web-fundamentals-35)
   - [Web Services (SOAP vs REST) (1)](#web-services-soap-vs-rest-1)
   - [General English Translation (1)](#general-english-translation-1)
-- [JavaScript & jQuery (DOM & Validation) (16)](#javascript--jquery-dom--validation-16)
-- [HTTP Protocol (11)](#http-protocol-11)
+- [HTTP Protocol (19)](#http-protocol-19)
+- [JavaScript & jQuery (DOM & Validation) (17)](#javascript--jquery-dom--validation-17)
+- [Full Stack & Backend Web Development (9)](#full-stack--backend-web-development-9)
 - [Web Services & APIs (SOAP vs REST) (8)](#web-services--apis-soap-vs-rest-8)
-- [Full Stack & Backend Web Development (8)](#full-stack--backend-web-development-8)
-- [CSS & Styling (Inline, Internal, External) (4)](#css--styling-inline-internal-external-4)
+- [CSS & Styling (Inline, Internal, External) (5)](#css--styling-inline-internal-external-5)
 - [Web Security & Browser Same-Origin Policy (Iframe) (2)](#web-security--browser-same-origin-policy-iframe-2)
 
 <!-- TOC END -->
 
 ---
 
-# HTML & Web Fundamentals (32)
+# HTML & Web Fundamentals (37)
 
-## HTML & Web Fundamentals (30)
+## HTML & Web Fundamentals (35)
 
 ### 1. What is HTML Image tag? *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
 
@@ -2802,6 +2802,203 @@ Answer: The minimum HTML tags used in a web page
 
    *The smallest valid page needs `<!DOCTYPE html>`, `<html>`, `<head>` with `<title>`, and `<body>`. Comments are written `<!-- like this -->` and are ignored by the browser. (Diagram: GeeksforGeeks, "DOM (Document Object Model)".)*
 
+### 31. Whate are the major differences between HTML and XHTML? 5 *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
+Answer: HTML is the standard markup language for web pages and has relaxed syntax. XHTML (Extensible HTML) is HTML rewritten under the strict rules of XML, so every document must be well-formed.
+
+In simple words: XHTML = HTML + XML rules. The tags are almost the same. The difference is how strictly you must write them.
+
+| Point | HTML | XHTML |
+|---|---|---|
+| Full form | HyperText Markup Language | Extensible HyperText Markup Language |
+| Based on | SGML (HTML4); its own parsing rules (HTML5) | XML |
+| Syntax | Flexible; browser forgives errors | Strict; the document must be well-formed |
+| Closing tags | Some may be left out (`<p>`, `<li>`) | Every element must be closed |
+| Empty elements | `<br>`, `<img src="a.png">` | `<br />`, `<img src="a.png" />` |
+| Case | Not case-sensitive (`<P>` = `<p>`) | Tags and attributes in lowercase |
+| Attribute values | Quotes optional (`width=100`) | Always in quotes (`width="100"`) |
+| Attribute minimisation | Allowed (`checked`) | Not allowed (`checked="checked"`) |
+| Nesting | Wrong nesting often tolerated | Must be properly nested |
+| DOCTYPE / root | DOCTYPE optional in practice | DOCTYPE and `xmlns` on `<html>` required |
+| Error handling | Page still shows | A strict XML parser stops at the first error |
+| MIME type | `text/html` | `application/xhtml+xml` |
+| File extension | `.html`, `.htm` | `.xhtml` (or `.html`) |
+
+Example
+
+HTML (accepted):
+```html
+<P>Hello<BR>
+<input type=checkbox checked>
+```
+
+XHTML (required form):
+```html
+<p>Hello<br /></p>
+<input type="checkbox" checked="checked" />
+```
+
+Points to note
+- XHTML 1.0 has the same elements as HTML 4.01. Only the writing rules differ.
+- Because XHTML is XML, other XML tools can read and process it.
+- Today HTML5 is the main standard. Its XML form is still called XHTML (or "XML syntax of HTML").
+
+### 32. 5(c) What is the difference between HTML and XML? 2 *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
+Answer: HTML is a markup language that shows (displays) data in a web browser, while XML is a markup language that stores and carries data. HTML has fixed, predefined tags; XML lets you make your own tags.
+
+| Point | HTML | XML |
+|---|---|---|
+| Full form | HyperText Markup Language | eXtensible Markup Language |
+| Main purpose | Display data and design web pages | Store and transport data |
+| Tags | Predefined (`<p>`, `<h1>`, `<table>`) | User-defined (`<student>`, `<price>`) |
+| Case | Not case sensitive | Case sensitive |
+| Closing tags | Some can be left open (`<br>`, `<p>`) | Every tag must be closed |
+| Errors | Browser ignores small errors | Strict: one error stops the parser |
+| Focus | How data looks | What the data is |
+
+Example
+```html
+<p>Rice: 50 kg</p>
+```
+```xml
+<item>
+  <name>Rice</name>
+  <quantity unit="kg">50</quantity>
+</item>
+```
+
+Points to note
+- XML does not replace HTML; they are used together (for example, XML data shown on an HTML page).
+
+### 33. (d)Write the HTML Code to add Google URL. *[CAAB Assistant Programmer (AP) 2022 (ET: N/A)]*
+
+Answer: We add a URL (web address) to a page with the anchor tag `<a>`. Its `href` attribute holds the address, and the text between the tags is what the user clicks:
+
+```html
+<a href="https://www.google.com">Go to Google</a>
+```
+
+How it works
+- `<a>` stands for anchor. It makes a `hyperlink`.
+- `href` (hypertext reference) is the address the link goes to. Here it is Google's URL, `https://www.google.com`.
+- `Go to Google` is the link text. The browser shows it, usually blue and underlined.
+- When the user clicks the text, the browser opens Google.
+
+A full page with the link
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Google Link</title>
+</head>
+<body>
+  <h2>Search Engine</h2>
+  <p>Click the link to visit Google:</p>
+  <a href="https://www.google.com" target="_blank" rel="noopener noreferrer">Visit Google</a>
+</body>
+</html>
+```
+
+Output in the browser
+
+```text
+Search Engine
+Click the link to visit Google:
+Visit Google        <- clickable link; opens google.com in a new tab
+```
+
+Useful attributes of `<a>`
+
+| Attribute | Example | What it does |
+|---|---|---|
+| `href` | `href="https://www.google.com"` | The URL to open (required for a link) |
+| `target` | `target="_blank"` | `_blank` opens a new tab; `_self` (the default) opens in the same tab |
+| `rel` | `rel="noopener noreferrer"` | Safety: the new tab cannot control our page through `window.opener` |
+| `title` | `title="Google Search"` | Shows a small tooltip on mouse hover |
+
+Variation: an image (Google logo) as the link
+
+```html
+<a href="https://www.google.com">
+  <img src="google-logo.png" alt="Google" width="120">
+</a>
+```
+
+Points to note
+- Always write the full URL with `https://`. Without it, `href="www.google.com"` is treated as a file inside our own site, and the link breaks.
+- Write the URL inside quotes.
+- If the question asks only to "show" the URL as text, write it inside the link text too: `<a href="https://www.google.com">https://www.google.com</a>`.
+
+### 34. Identify and explain the three main components of the following URL: *[Bangladesh Bank Data Entry Operator 16.10.2026]*
+
+`https://www.bb.org.bd/index.php`
+
+Answer: The three main components are the scheme (protocol) `https`, the domain name (host) `www.bb.org.bd`, and the path `/index.php`.
+
+A URL (Uniform Resource Locator) is the address of a resource on the web. It tells the browser how to fetch the resource, from which server, and which file.
+
+```
+ https://www.bb.org.bd/index.php
+ \___/   \___________/\________/
+   |           |           |
+ scheme   domain name     path
+(protocol)  (host)     (resource)
+```
+
+| Component | Value | Meaning |
+|---|---|---|
+| Scheme / protocol | `https` | The rule used to talk to the server. HTTPS = HTTP over TLS, so data is encrypted. The `://` separates it from the host. |
+| Domain name / host | `www.bb.org.bd` | The name of the web server. DNS turns it into an IP address. |
+| Path | `/index.php` | The exact resource on that server: the file `index.php` in the root folder. |
+
+The domain name in more detail
+- `bd` = country-code top-level domain (Bangladesh).
+- `org` = second-level label (organisation).
+- `bb` = the organisation's own name (Bangladesh Bank).
+- `www` = the subdomain/host name for the web server.
+
+The path in more detail
+- It starts with `/` (the root of the website).
+- `index.php` is a PHP page. The server runs the PHP code and sends back HTML.
+
+Points to note
+- No port is written, so HTTPS uses its default port `443` (HTTP uses `80`).
+- Optional parts not present here: port (`:8080`), query string (`?id=5`), fragment (`#top`).
+- The scheme and domain are not case-sensitive; the path can be case-sensitive.
+
+### 35. Discuss Different Parts of https://www.bb.org.bd *[Bangladesh Bank Data Entry Operator (IT) 2020 (ET: N/A)]*
+
+Answer: `https://www.bb.org.bd` is a URL (Uniform Resource Locator), that is, the web address of Bangladesh Bank. It has two main parts: the protocol (`https`) and the domain name (`www.bb.org.bd`). The domain name is again made of `www`, `bb`, `org` and `bd`.
+
+```
+  https   ://   www   .   bb   .   org   .   bd
+    |            |        |         |        |
+ protocol    subdomain   name of   type of  country
+ (scheme)     (host)     the site  site     code
+```
+
+| Part | Name | Meaning |
+|---|---|---|
+| `https` | Protocol (scheme) | HyperText Transfer Protocol Secure. It is the rule used by the browser and the server to talk. The data is encrypted with TLS. |
+| `://` | Separator | Separates the protocol from the domain name |
+| `www` | Subdomain (host name) | World Wide Web. It usually points to the web server of the organisation. |
+| `bb` | Name of the organisation | The name registered for Bangladesh Bank |
+| `org` | Second-level label | Shows the type of the site: organisation |
+| `bd` | Top-level domain (ccTLD) | The country code of Bangladesh |
+
+How the browser uses it
+- The browser reads the domain name and asks DNS for its IP address.
+- It connects to that IP address on port `443`, the default port of HTTPS.
+- It asks for the home page, because no path is written after the domain name.
+- The server sends the page and the browser shows it.
+
+Points to note
+- A domain name is read from right to left in the DNS tree: `bd`, then `org`, then `bb`, then `www`.
+- A longer URL can also have a port (`:8080`), a path (`/index.php`), a query string (`?id=5`) and a fragment (`#top`). They are not present here.
+- `http` uses port 80 and is not encrypted. `https` uses port 443 and is encrypted, so it is needed for a bank site.
+
 ## Web Services (SOAP vs REST) (1)
 
 ### 1. What are SOAP and RESTful APIs? Discuss the differences between them in terms of architecture, format, and usage. *[Senior Officer (IT) 17.10.2015 BTBX 223]*
@@ -2836,7 +3033,1476 @@ Answer:
     অনুবাদ (বঙ্গানুবাদ):
     ব্যাংকিং খাতে সক্ষমতা উন্নয়ন অত্যন্ত গুরুত্বপূর্ণ, কারণ দ্রুত পরিবর্তনশীল প্রেক্ষাপটে এ শিল্প প্রতিনিয়ত নতুন নতুন চ্যালেঞ্জ ও সম্ভাবনার মুখোমুখি হচ্ছে। জটিল আর্থিক পরিবেশকে কার্যকরভাবে পরিচালনার লক্ষ্যে ব্যাংকিং পেশাজীবীদের জ্ঞান, দক্ষতা ও সামর্থ্য বৃদ্ধি করাই এর মূল লক্ষ্য। এর অন্তর্ভুক্ত রয়েছে আর্থিক সাক্ষরতা, ঝুঁকি ব্যবস্থাপনা, আইনি ও নীতিগত বাধ্যবাধকতা পরিপালন এবং প্রযুক্তিগত দক্ষতার মতো ক্ষেত্রসমূহে প্রশিক্ষণ প্রদান। ব্যাংকসমূহ যখন উন্নত প্রযুক্তি ও ডিজিটাল ব্যাংকিং সলিউশন সমন্বিত করছে, তখন পরিচালনগত দক্ষতা বৃদ্ধি এবং গ্রাহকসেবার মানোন্নয়নে এসব প্রযুক্তি ব্যবহারের জন্য বিশেষায়িত দক্ষতার প্রয়োজনীয়তা ক্রমাগত বাড়ছে। সক্ষমতা উন্নয়নমূলক উদ্যোগসমূহ নেতৃত্ব বিকাশের ওপরও গুরুত্বারোপ করে, যা অর্থনৈতিক অনিশ্চয়তা ও প্রতিযোগিতামূলক চাপের মধ্য দিয়ে ব্যাংকগুলোকে পরিচালিত করতে ঊর্ধ্বতন নির্বাহীদের কৌশলগত চিন্তাভাবনা ও সিদ্ধান্ত গ্রহণের সক্ষমতা বৃদ্ধি করে।
 
-# JavaScript & jQuery (DOM & Validation) (16)
+# HTTP Protocol (19)
+
+## 1. What is the difference between HTTP and HTTPS? Explain the HTTP request-response cycle and common HTTP methods. *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
+
+   Answer: `HTTP (HyperText Transfer Protocol)` is the protocol web browsers and servers use to exchange web pages and data in plain text. `HTTPS (HTTP Secure)` is the encrypted version of HTTP that uses `SSL/TLS` to protect data in transit.
+
+   HTTP vs HTTPS
+
+   | Feature | HTTP | HTTPS |
+   |---|---|---|
+   | Security | Unencrypted (plain text) | Encrypted using SSL/TLS |
+   | Default Port | Port `80` | Port `443` |
+   | Certificate | Not required | Requires an SSL/TLS certificate |
+   | Safety | Vulnerable to eavesdropping | Protects passwords and bank data |
+
+   ![Flow diagram of an HTTP request sent from a client browser to a web server and the HTTP response returned back](images/http-request-response.webp)
+
+   *The HTTP client-server request-response flow. (Diagram: GeeksforGeeks, "HTTP Request-Response Cycle".)*
+
+   The HTTP Request-Response Cycle
+   - **1. DNS Lookup:** You type a URL in the browser. The browser asks a `DNS` server to turn the domain name into an IP address.
+   - **2. Connection Setup:** The browser opens a `TCP` connection with the server (and completes a `TLS handshake` if using HTTPS).
+   - **3. HTTP Request:** The browser sends a request containing a method (`GET`, `POST`, etc.), target path, headers (like `Host` and cookies), and an optional body.
+   - **4. Server Processing & Response:** The server processes the request and sends back a status code (such as `200 OK` or `404 Not Found`), response headers, and the body (HTML, JSON, or an image).
+   - **5. Rendering:** The browser displays the page to the user.
+
+   Common HTTP Methods
+   - **GET:** Fetches data from the server without changing anything (read-only).
+   - **POST:** Sends new data to the server to create a resource or submit a form.
+   - **PUT:** Replaces an entire existing resource with updated data.
+   - **PATCH:** Updates only specific fields of an existing resource.
+   - **DELETE:** Removes a resource from the server.
+
+## 2. Describe any two key differences between the HTTP GET and HTTP POST methods used for communication between a web browser and a web server. *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
+
+Answer: Two key differences between `GET` and `POST`.
+
+   1. Where the data is carried
+   ```
+      GET   sends the data in the URL, as a QUERY STRING :
+
+           GET /search?name=rahim&city=dhaka HTTP/1.1
+
+           - the data is VISIBLE in the address bar
+           - it is stored in the browser HISTORY and in server LOGS
+           - it can be BOOKMARKED and shared as a link
+           - it is limited in length - about 2,000 characters in
+             practice
+
+      POST  sends the data in the REQUEST BODY :
+
+           POST /login HTTP/1.1
+           Content-Type: application/x-www-form-urlencoded
+
+           username=rahim&password=secret
+
+           - the data is NOT in the URL
+           - not in the address bar, not in history, not bookmarkable
+           - NO practical size limit
+           - it can carry a FILE UPLOAD, which GET cannot
+   ```
+
+   2. Effect on the server — safe against unsafe
+   ```
+      GET is meant to be SAFE and IDEMPOTENT.
+           It should only READ data and change nothing. Repeating a
+           GET has the same effect as making it once, so the browser
+           may CACHE it, PREFETCH it, or repeat it on a refresh
+           without warning.
+
+      POST is NOT safe and NOT idempotent.
+           It is meant to CHANGE something - create a record, make
+           a payment, submit a form. The browser will NOT repeat it
+           silently ; it asks "Confirm form resubmission ?" on a
+           refresh, precisely because repeating it might charge the
+           customer twice.
+   ```
+   ```
+      THE PRACTICAL CONSEQUENCE
+
+      Using GET for an action that changes data is a real
+      vulnerability :
+
+           <a href="/deleteUser?id=5">Delete</a>
+
+      A search engine crawler following that link deletes the user.
+      And a page on another site can trigger it with a hidden
+      image :
+           <img src="https://bank.com/transfer?to=attacker&amt=5000">
+      This is CSRF, and it works because a GET is fired
+      automatically with the victim's cookies.
+
+      Any action that CHANGES STATE must use POST, PUT or DELETE,
+      with a CSRF token.
+   ```
+
+   The full comparison
+
+   | Point | GET | POST |
+   |---|---|---|
+   | Data location | In the `URL` (query string) | In the request `body` |
+   | Visible in address bar | `Yes` | `No` |
+   | Size limit | About `2,000` characters | Practically `unlimited` |
+   | Bookmarkable | `Yes` | No |
+   | In browser history | `Yes` | No |
+   | Cached by the browser | `Yes` | No |
+   | Safe on refresh | Yes | Asks to `resubmit` |
+   | Idempotent | `Yes` | `No` |
+   | File upload | No | `Yes` |
+   | Default for `<form>` | `Yes` | Must be specified |
+   | Use for | `Reading` — search, filter, view | `Changing` — login, submit, pay |
+
+   When to use each
+   ```
+      USE GET when
+           the request only READS data
+           the URL should be shareable or bookmarkable
+           the parameters are not sensitive
+           -> search results , a filtered product list , a report
+              by date range
+
+      USE POST when
+           the request CHANGES something
+           the data is SENSITIVE - a password
+           the data is LARGE, or is a FILE
+           -> login , registration , payment , file upload ,
+              deleting a record
+   ```
+   - One point that must be stated plainly: `POST is not encryption`. The data is hidden from the address bar but travels as plain text on the wire exactly as a GET does. Only `HTTPS` protects it. A password sent by POST over plain HTTP is just as readable to anyone on the network.
+
+   A request and its reply
+   ![An HTTP exchange in which the browser sends a request containing a method, a path and headers, and the server returns a response with a status code, headers and a body](images/http-request-response.webp)
+
+   ***GET** puts the data in the URL's query string — visible, bookmarkable, length-limited, and therefore wrong for passwords. **POST** puts it in the request body — not visible in the URL, no practical length limit, and not cached or re-sent by a simple refresh. (Diagram: GeeksforGeeks, "HTTP Full Form".)*
+
+## 3. What do the following specific HTTP status codes mean? Write down the exact standard text phrase for each: (a) 200 (b) 403 (c) 503 [SO IT 25-07-2026]
+
+Answer: The three status codes, with their exact standard reason phrases.
+   ```
+      (a) 200  ->  OK
+      (b) 403  ->  Forbidden
+      (c) 503  ->  Service Unavailable
+   ```
+
+   What each one means
+
+   (a) `200 OK`
+   - The request `succeeded`. This is the normal response for a successful `GET`, `POST` or `HEAD`. For a `GET` the requested resource is in the body of the response.
+   ```
+      Class 2xx = SUCCESS.
+      Other members : 201 Created , 202 Accepted , 204 No Content
+   ```
+
+   (b) `403 Forbidden`
+   - The server `understood` the request and `refuses to fulfil it`. The client is `identified` but does `not have permission`. Repeating the request will not help, and authenticating again will not help either.
+   ```
+      Causes : file or directory permissions are wrong ; directory
+           listing is disabled ; the user's role does not allow the
+           action ; access blocked by IP.
+
+      403 vs 401 - the distinction that is examined :
+
+           401 Unauthorized  "I do not know WHO you are."
+                Authentication is MISSING or INVALID. Log in and
+                try again. The server sends a WWW-Authenticate
+                header.
+
+           403 Forbidden     "I know who you are, and you are NOT
+                ALLOWED." Authentication succeeded ; AUTHORISATION
+                failed. Logging in again changes nothing.
+
+      Class 4xx = CLIENT ERROR - the fault is at the client's end.
+   ```
+
+   (c) `503 Service Unavailable`
+   - The server is `temporarily unable` to handle the request — it is overloaded, or it is down for maintenance. The condition is `temporary`, and the server may send a `Retry-After` header saying when to try again.
+   ```
+      Causes : the server is overloaded ; scheduled maintenance ;
+           the application pool has stopped ; a backend service is
+           unreachable.
+
+      503 vs 500 :
+           500 Internal Server Error  the code CRASHED - a bug, an
+                unhandled exception. The problem is in the
+                application.
+           503 Service Unavailable    the server is UP but cannot
+                serve right now. Nothing is broken ; it is
+                temporarily unavailable.
+
+      Class 5xx = SERVER ERROR - the fault is at the server's end.
+   ```
+
+   The five classes of status code
+   ```
+      1xx  INFORMATIONAL   the request was received, processing
+           100 Continue , 101 Switching Protocols
+
+      2xx  SUCCESS
+           200 OK , 201 Created , 204 No Content
+
+      3xx  REDIRECTION     further action is needed
+           301 Moved Permanently , 302 Found ,
+           304 Not Modified
+
+      4xx  CLIENT ERROR
+           400 Bad Request , 401 Unauthorized , 403 Forbidden ,
+           404 Not Found , 405 Method Not Allowed ,
+           429 Too Many Requests
+
+      5xx  SERVER ERROR
+           500 Internal Server Error , 502 Bad Gateway ,
+           503 Service Unavailable , 504 Gateway Timeout
+   ```
+   - The first digit is what carries the meaning, and it is worth remembering as a rule: `2 = it worked`, `3 = look elsewhere`, `4 = your mistake`, `5 = our mistake`.
+
+## 4. 6.7 What do the following specific HTTP status codes mean? Write down the exact standard text phrase for each: (a) 200 (b) 403 (c) 503 *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
+
+Answer: The three codes with their exact standard reason phrases.
+   ```
+      (a) 200  ->  OK
+      (b) 403  ->  Forbidden
+      (c) 503  ->  Service Unavailable
+   ```
+
+   (a) `200 OK`
+   - The request `succeeded`. This is the normal reply to a successful `GET`, `POST` or `HEAD`; for a `GET` the requested resource is in the response body.
+   ```
+      Class 2xx = SUCCESS
+      Also : 201 Created , 202 Accepted , 204 No Content
+   ```
+
+   (b) `403 Forbidden`
+   - The server `understood` the request and `refuses to fulfil it`. The client is identified but does `not have permission`. Re-authenticating will not help.
+   ```
+      Causes : wrong file or directory permissions ; directory
+           listing disabled ; the user's role does not allow the
+           action ; blocked by IP address.
+
+      401 vs 403 - the distinction that is examined :
+
+           401 Unauthorized   "I do not know WHO you are."
+                Authentication is MISSING or INVALID. The server
+                sends a WWW-Authenticate header. Logging in fixes
+                it.
+           403 Forbidden      "I know who you are, and you are NOT
+                ALLOWED." Authentication succeeded ; AUTHORISATION
+                failed. Logging in again changes nothing.
+
+      Class 4xx = CLIENT ERROR
+   ```
+
+   (c) `503 Service Unavailable`
+   - The server is `temporarily unable` to handle the request — overloaded, or down for maintenance. The condition is temporary, and a `Retry-After` header may say when to try again.
+   ```
+      Causes : overload ; scheduled maintenance ; the application
+           pool has stopped ; a backend service is unreachable.
+
+      500 vs 503 :
+           500 Internal Server Error  the code CRASHED - a bug or an
+                unhandled exception. The application is broken.
+           503 Service Unavailable    the server is UP but cannot
+                serve right now. Nothing is broken.
+
+      Class 5xx = SERVER ERROR
+   ```
+
+   The five classes
+   ```
+      1xx  INFORMATIONAL  100 Continue , 101 Switching Protocols
+      2xx  SUCCESS        200 OK , 201 Created , 204 No Content
+      3xx  REDIRECTION    301 Moved Permanently , 302 Found ,
+                          304 Not Modified
+      4xx  CLIENT ERROR   400 Bad Request , 401 Unauthorized ,
+                          403 Forbidden , 404 Not Found ,
+                          405 Method Not Allowed ,
+                          429 Too Many Requests
+      5xx  SERVER ERROR   500 Internal Server Error ,
+                          502 Bad Gateway ,
+                          503 Service Unavailable ,
+                          504 Gateway Timeout
+   ```
+   - The first digit carries the meaning, and the rule is worth remembering directly: `2 = it worked`, `3 = look elsewhere`, `4 = your mistake`, `5 = our mistake`.
+   - One practical note: `403` is sometimes returned deliberately in place of `404` so that an attacker cannot tell whether a resource exists. Conversely, some sites return `404` where `403` would be correct, for the same reason — hiding the existence of a resource is itself a security measure.
+
+## 5. (ক) ফর্ম জমা দেয়ার পদ্ধতি GET এবং POST এর মধ্যে পার্থক্য কী, কখন কোন পদ্ধতি ব্যবহার করতে হয় উদাহরণসহ ব্যাখ্যা করুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 623 (ET: N/A)]*
+
+Answer: (Answered in English, as required for IT topics.) Difference between the GET and POST form submission methods
+
+   | Point | GET | POST |
+   |---|---|---|
+   | Data location | In the `URL` as a query string | In the request `body` |
+   | Visible in address bar | `Yes` | `No` |
+   | Size limit | About `2,000` characters | Practically `unlimited` |
+   | Bookmarkable | `Yes` | No |
+   | Stored in browser history | `Yes` | No |
+   | Cached by the browser | `Yes` | No |
+   | Behaviour on refresh | Repeats silently | Asks "`resubmit` the form?" |
+   | Idempotent | `Yes` — repeating changes nothing | `No` |
+   | File upload | Not possible | `Possible` |
+   | Default for `<form>` | `Yes` | Must be specified |
+   | Intended for | `Reading` data | `Changing` data |
+
+   What each request looks like
+   ```
+      GET
+           GET /search?name=rahim&city=dhaka HTTP/1.1
+           Host: example.com
+
+           The data is IN THE URL, after the ? , with pairs
+           separated by & .
+
+      POST
+           POST /login HTTP/1.1
+           Host: example.com
+           Content-Type: application/x-www-form-urlencoded
+
+           username=rahim&password=secret
+
+           The data is in the BODY, after the headers.
+   ```
+
+   The HTML
+   ```html
+      <!-- GET - a search form -->
+      <form action="search.php" method="get">
+          <input type="text" name="q">
+          <button type="submit">Search</button>
+      </form>
+      <!-- submits to :  search.php?q=laptop  -->
+
+      <!-- POST - a login form -->
+      <form action="login.php" method="post">
+          <input type="text"     name="username">
+          <input type="password" name="password">
+          <button type="submit">Login</button>
+      </form>
+
+      <!-- POST with a file upload - enctype is REQUIRED -->
+      <form action="upload.php" method="post"
+            enctype="multipart/form-data">
+          <input type="file" name="photo">
+          <button type="submit">Upload</button>
+      </form>
+   ```
+
+   When to use GET
+   ```
+      The request only READS data and changes nothing, and the URL
+      should be shareable.
+
+      EXAMPLES
+        a SEARCH form            search.php?q=laptop
+        a FILTERED product list  products.php?category=phone&max=20000
+        a report by date range   report.php?from=2026-01-01
+        pagination               list.php?page=3
+
+      WHY GET IS RIGHT HERE : the result can be BOOKMARKED, sent as
+      a link, and CACHED. A search result page that cannot be shared
+      as a URL is a worse product.
+   ```
+
+   When to use POST
+   ```
+      The request CHANGES something, or the data is sensitive,
+      large, or a file.
+
+      EXAMPLES
+        LOGIN                    the password must not be in the URL
+        REGISTRATION
+        PAYMENT and fund transfer
+        FILE UPLOAD              GET cannot carry a file at all
+        DELETING or updating a record
+        a long comment or article
+   ```
+
+   The rule that must be stated
+   ```
+      NEVER USE GET FOR AN ACTION THAT CHANGES DATA.
+
+           <a href="/deleteUser?id=5">Delete</a>
+
+      A search-engine crawler following that link DELETES THE USER.
+      And another site can fire it from a hidden image :
+           <img src="https://bank.com/transfer?to=attacker&amt=5000">
+      which sends it automatically with the victim's cookies. This
+      is CSRF.
+
+      Any state-changing action must use POST (or PUT / DELETE),
+      with a CSRF TOKEN.
+   ```
+   - One point candidates often get wrong: `POST is not encryption`. It merely keeps the data out of the address bar; on the wire it travels as plain text exactly as a GET does. Only `HTTPS` protects it, so a password sent by POST over plain HTTP is just as readable to anyone on the network.
+
+   GET ও POST
+   ![An HTTP request message with its method, URL and headers, and the server's response with status code, headers and body](images/http-request-response.webp)
+
+   ***GET** — ডেটা URL-এর সঙ্গে যায় (`?name=value`), তাই ঠিকানায় দেখা যায় ও বুকমার্ক করা যায়; অনুসন্ধান বা পেজ আনার জন্য। **POST** — ডেটা request body-তে যায়, URL-এ দেখা যায় না; লগইন, ফাইল আপলোড বা ডেটা পরিবর্তনের জন্য। (Diagram: GeeksforGeeks, "HTTP Full Form".)*
+
+## 6. (গ) URL কী? একটি URL ক্লিক করার পর Web Page Show করার পূর্ব পর্যন্ত যে কয়টি Step হয় সেগুলির নাম লিখুন। *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 CMPCT 705 (ET: N/A)]*
+
+Answer: (Answered in English, as required for IT topics.) What a URL is
+   - `URL` stands for `Uniform Resource Locator`. It is the complete address saying `where a resource is and how to fetch it`.
+   ```
+      https://www.example.com:443/products/list.php?id=25#top
+      |____|   |_____________| |_| |______________| |_____| |_|
+      scheme      domain      port      path         query  frag
+
+      SCHEME    https  - the protocol to use
+      DOMAIN    www.example.com - which server
+      PORT      443 - optional ; 80 for http , 443 for https
+      PATH      /products/list.php - which resource
+      QUERY     ?id=25 - parameters
+      FRAGMENT  #top - a position within the page ; handled by the
+                BROWSER and never sent to the server
+   ```
+
+   The steps from clicking a URL to seeing the page
+   ```
+   What happens between clicking a URL and seeing the page
+
+    1. URL PARSED           -> scheme, host, port, path, query are separated
+             |
+    2. BROWSER CACHE        -> is a fresh copy already stored? if yes, stop here
+             |
+    3. DNS LOOKUP           -> domain name turned into an IP address
+             |                 (browser cache -> OS cache -> resolver ->
+             |                  root -> TLD -> authoritative server)
+    4. TCP HANDSHAKE        -> SYN, SYN-ACK, ACK  : the connection opens
+             |
+    5. TLS HANDSHAKE        -> only if HTTPS: certificate checked, session key agreed
+             |
+    6. HTTP REQUEST SENT    -> GET /path HTTP/1.1  + headers + cookies
+             |
+    7. SERVER PROCESSES     -> static file returned, or server-side code runs
+             |                 and queries the database
+    8. HTTP RESPONSE        -> status code + headers + the HTML body
+             |
+    9. BROWSER PARSES HTML  -> builds the DOM; finds <link>, <script>, <img>
+             |
+   10. FETCHES RESOURCES    -> CSS, JavaScript, images, fonts (often in parallel)
+             |
+   11. CSSOM + RENDER TREE  -> DOM + CSSOM combined
+             |
+   12. LAYOUT then PAINT    -> positions computed, pixels drawn
+             |
+   13. JAVASCRIPT RUNS      -> the page becomes interactive
+   ```
+   ```
+      1. URL PARSING
+           The browser splits the URL into scheme, host, port,
+           path, query and fragment, and normalises it.
+
+      2. CACHE CHECK
+           Browser cache -> OS cache -> router cache -> ISP cache.
+           If a valid cached copy exists, the page can be shown
+           with no network request at all.
+
+      3. DNS RESOLUTION
+           The DOMAIN NAME must be turned into an IP ADDRESS.
+           browser cache -> OS hosts file -> local DNS resolver ->
+           root server -> TLD server (.com) -> authoritative
+           server -> returns 93.184.216.34
+
+      4. TCP CONNECTION - the THREE-WAY HANDSHAKE
+                browser --SYN-----> server
+                browser <--SYN-ACK- server
+                browser --ACK-----> server
+           A reliable connection now exists on port 80 or 443.
+
+      5. TLS HANDSHAKE - only for HTTPS
+           The server sends its CERTIFICATE ; the browser verifies
+           it against a trusted CA ; a symmetric SESSION KEY is
+           agreed. Everything afterwards is encrypted.
+
+      6. HTTP REQUEST SENT
+                GET /products/list.php?id=25 HTTP/1.1
+                Host: www.example.com
+                User-Agent: ...
+                Cookie: sessionId=abc123
+                Accept: text/html
+
+      7. THE SERVER PROCESSES IT
+           The web server routes the path ; for a dynamic page it
+           runs PHP or Java code, which QUERIES THE DATABASE and
+           builds the HTML.
+
+      8. HTTP RESPONSE RETURNED
+                HTTP/1.1 200 OK
+                Content-Type: text/html; charset=UTF-8
+                Content-Length: 4823
+
+                <!DOCTYPE html> ...
+
+      9. HTML PARSED, DOM BUILT
+           The browser reads the HTML and builds the DOM TREE.
+
+     10. SUB-RESOURCES FETCHED
+           Every <link>, <script>, <img> triggers a FURTHER request
+           - repeating steps 3 to 8 for each, though the connection
+           is reused. CSS becomes the CSSOM. A blocking <script>
+           stops parsing until it has run.
+
+     11. RENDER : the DOM and CSSOM are combined into the RENDER
+           TREE ; LAYOUT computes the position and size of every
+           box ; PAINT draws the pixels ; COMPOSITE puts the layers
+           together on screen.
+
+     12. THE FRAGMENT is applied - the browser scrolls to #top.
+           JavaScript's DOMContentLoaded and then load events fire.
+   ```
+
+   The short answer, if only the names of the steps are wanted
+   ```
+      1. Parse the URL
+      2. Check the cache
+      3. DNS lookup - domain to IP
+      4. TCP three-way handshake
+      5. TLS handshake (HTTPS only)
+      6. Send the HTTP request
+      7. Server processes and queries the database
+      8. Receive the HTTP response
+      9. Parse the HTML, build the DOM
+     10. Fetch CSS, JavaScript and images
+     11. Build the render tree, lay out, paint
+     12. Page displayed ; events fire
+   ```
+   - Where the time actually goes: `DNS` and the `TCP/TLS handshakes` cost a full network round trip each, which is why `keep-alive`, `HTTP/2` connection reuse and a `CDN` — which shortens the distance — make a far larger difference than optimising the server code. And step 10 is usually the slowest of all: a page requesting eighty images is limited by the number of parallel connections, not by the server.
+
+   From URL to rendered page
+   ![A DNS query resolving a domain name to an IP address through the root, TLD and authoritative name servers](images/dns-resolution.webp)
+
+   ***Step 1 — resolve the name.** The browser checks its cache, then the OS cache, then asks a DNS resolver, which walks the root → TLD → authoritative chain. (Diagram: GeeksforGeeks, "Domain Name System (DNS)".)*
+
+   ![An HTTP request sent to the resolved server and the response carrying the page back](images/http-request-response.webp)
+
+   ***Steps 2–4 — connect, request, render.** TCP handshake (plus TLS for HTTPS), then the HTTP request, then the response — and the browser parses the HTML into a DOM tree, fetches the CSS, JS and images, and paints the page. (Diagram: GeeksforGeeks, "HTTP Full Form".)*
+
+## 7. What is the difference between http and https? *[MGMCL Assistant Manager (ICT) 20.05.2022 CMPCT 648 (ET: BUET)], [BPSC Workshop Maintenance Engineer (CSE) 2021 CMPCT 796 (ET: N/A)]*
+
+Answer: Difference between HTTP and HTTPS
+
+   | Point | HTTP | HTTPS |
+   |---|---|---|
+   | Full form | `HyperText Transfer Protocol` | `HTTP Secure` |
+   | Encryption | `None` — plain text | `Encrypted` with TLS |
+   | Default port | `80` | `443` |
+   | URL prefix | `http://` | `https://` |
+   | Certificate | Not needed | `SSL/TLS certificate` required |
+   | Browser indication | "Not secure" warning | `Padlock` icon |
+   | Data interception | Readable by anyone on the path | `Unreadable` |
+   | Server identity | `Not verified` | `Verified` by a Certificate Authority |
+   | Speed | Marginally faster | Slightly slower — negligible with HTTP/2 |
+   | Search ranking | Penalised | `Preferred` by Google |
+   | Required for | — | Payments, logins, HTTP/2, service workers |
+
+   What HTTPS adds
+   ```
+      HTTPS is HTTP running inside a TLS tunnel. It provides three
+      things :
+
+      1. CONFIDENTIALITY - ENCRYPTION
+           Nobody between the browser and the server can read the
+           traffic. Over plain HTTP, anyone on the same Wi-Fi, the
+           ISP, or an attacker at any router can read passwords,
+           card numbers and cookies in plain text.
+
+      2. INTEGRITY
+           The data cannot be MODIFIED in transit without
+           detection. Over HTTP an intermediary can inject
+           advertisements, or alter a downloaded file.
+
+      3. AUTHENTICATION
+           The CERTIFICATE proves the server really is the site it
+           claims to be, because a Certificate Authority has
+           verified it. This is what prevents a fake bank site
+           from impersonating the real one.
+   ```
+
+   How the TLS handshake works
+   ```
+   The TLS handshake that turns HTTP into HTTPS
+
+   Browser                                               Server
+      |                                                     |
+      |--- 1. ClientHello ----------------------------------|
+      |      TLS versions + cipher suites I support         |
+      |                                                     |
+      |<-- 2. ServerHello + CERTIFICATE --------------------|
+      |      chosen cipher + the server's public key,       |
+      |      signed by a trusted CA                         |
+      |                                                     |
+      | 3. verify the certificate                           |
+      |    - signed by a CA I trust?                        |
+      |    - not expired? not revoked?                      |
+      |    - does the name match the site I asked for?      |
+      |                                                     |
+      |--- 4. key exchange --------------------------------->|
+      |      both sides now derive the SAME session key      |
+      |                                                     |
+      |<== 5. encrypted application data (AES) ============>|
+      |      URL, headers, cookies, form data, response      |
+
+   An eavesdropper still sees : the IP address, the server name (SNI),
+                                the timing and the volume of traffic.
+   An eavesdropper CANNOT see : the URL path, headers, cookies, passwords,
+                                form data or the response body.
+   ```
+   ```
+      1. The browser asks for a secure connection and lists the
+         TLS versions and ciphers it supports.
+      2. The server replies with its CERTIFICATE, which contains
+         its PUBLIC KEY.
+      3. The browser VERIFIES the certificate - is it signed by a
+         trusted CA, is it for this domain, has it expired ?
+      4. A SESSION KEY is agreed, protected by the server's public
+         key.
+      5. Everything after that is encrypted with the SYMMETRIC
+         session key, which is far faster than public-key
+         encryption.
+
+      So HTTPS uses ASYMMETRIC encryption to agree a key, and then
+      SYMMETRIC encryption for the data. This is the point most
+      often asked.
+   ```
+
+   What HTTPS does and does not protect
+   ```
+      ENCRYPTED
+           the URL PATH and query string
+           the request and response BODIES
+           all HEADERS, including cookies
+
+      NOT HIDDEN
+           the DOMAIN NAME - visible through DNS and SNI, so an
+                observer knows you visited bank.com, but not which
+                page
+           the IP ADDRESS
+           the SIZE and TIMING of the traffic
+   ```
+   - Two points that are widely misunderstood. First, `HTTPS does not mean the site is trustworthy` — it means the connection is private and the domain is verified. A phishing site can obtain a free certificate and show a padlock, so the padlock proves `who you are talking to`, not `that they are honest`. Second, `HTTPS is now effectively mandatory`: browsers mark HTTP pages "Not secure", `HTTP/2`, geolocation and service workers refuse to work without it, and free certificates from `Let's Encrypt` remove the old cost objection entirely.
+   - The related mechanism worth naming: `HSTS` (HTTP Strict Transport Security), a response header that tells the browser to use HTTPS for that domain in future and refuse to fall back — closing the window in which a first plain-HTTP request could be intercepted.
+
+   The same protocol, one layer added
+   ![The HTTP request-response cycle between a browser and a web server](images/http-request-response.webp)
+
+   *HTTPS **is** HTTP — with TLS underneath it. The request and response are encrypted, the server's certificate proves its identity, and the default port moves from **80** to **443**. (Diagram: GeeksforGeeks, "HTTP Full Form".)*
+
+## 8. What is cookie? What is its purpose? *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 CMPCT 637 (ET: N/A)], [Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
+Answer: What a cookie is
+   - A `cookie` is a small piece of data — a name and a value, usually under `4 KB` — that a web server sends to the browser, and that the browser then `stores and sends back with every subsequent request` to that site.
+   ```
+      HOW IT WORKS
+
+      1. The server sends it in a response header :
+           Set-Cookie: sessionId=abc123; Path=/; HttpOnly; Secure
+
+      2. The browser STORES it.
+
+      3. On every later request to that site the browser sends it
+         back AUTOMATICALLY :
+           Cookie: sessionId=abc123
+
+      The programmer does nothing at step 3 - the browser attaches
+      it by itself. That automatic behaviour is the whole point of
+      a cookie, and it is also the reason CSRF attacks are
+      possible.
+   ```
+
+   Its purpose
+   ```
+      1. SESSION MANAGEMENT - the main purpose
+           HTTP is STATELESS : each request is independent and the
+           server remembers nothing. A cookie carrying a SESSION ID
+           is what lets the server recognise the same user across
+           requests - so a login persists from page to page.
+           Without cookies, a user would be logged out on every
+           click.
+
+      2. PERSONALISATION
+           Language , theme , currency , font size , "last viewed"
+           items - remembered between visits.
+
+      3. TRACKING AND ANALYTICS
+           Counting visitors, measuring how long they stay, and
+           which pages they read. THIRD-PARTY cookies follow a user
+           across different sites for advertising - which is why
+           consent banners exist and why browsers now block them.
+
+      4. SHOPPING CART
+           Keeping items in the cart for a visitor who has not
+           logged in.
+
+      5. "REMEMBER ME"
+           A long-lived cookie so the user need not log in again.
+   ```
+
+   Types of cookie
+   ```
+      BY LIFETIME
+        SESSION cookie     no Expires attribute. Deleted when the
+             browser closes. Used for the login session.
+        PERSISTENT cookie  has Expires or Max-Age. Survives a
+             restart. Used for preferences and "remember me".
+
+      BY ORIGIN
+        FIRST-PARTY   set by the site being visited.
+        THIRD-PARTY   set by another domain whose content the page
+             includes - an advertiser. Now blocked by default in
+             most browsers.
+   ```
+
+   The security attributes — the part that matters
+   ```
+      Set-Cookie: sessionId=abc123; HttpOnly; Secure;
+                  SameSite=Strict; Path=/; Max-Age=3600
+
+      HttpOnly     JAVASCRIPT CANNOT READ IT. This is what limits
+           the damage of an XSS flaw - a stolen script cannot read
+           document.cookie and take the session.
+
+      Secure       sent ONLY over HTTPS, never over plain HTTP.
+
+      SameSite     Strict | Lax | None. Controls whether the cookie
+           is sent on a request coming from ANOTHER SITE, which is
+           the main defence against CSRF.
+
+      Path , Domain   limit which URLs and hosts receive it.
+      Max-Age / Expires   when it should be deleted.
+   ```
+
+   Reading and writing a cookie
+   ```javascript
+      // JavaScript
+      document.cookie = "theme=dark; max-age=86400; path=/";
+      console.log(document.cookie);   // all readable cookies
+   ```
+   ```php
+      // PHP
+      setcookie("theme", "dark", time() + 86400, "/");
+      echo $_COOKIE["theme"];
+   ```
+
+   The limits and cautions
+   ```
+      SIZE      about 4 KB per cookie , and roughly 20 to 50
+           cookies per domain
+      OVERHEAD  every cookie is sent with EVERY request to that
+           domain, including requests for images and stylesheets -
+           so large cookies slow the site down
+      NOT SECURE STORAGE  a cookie is stored in plain text on the
+           user's machine and can be read and edited by the user.
+           NEVER store a password, a card number or an amount in a
+           cookie, and never trust its value without verifying it
+           on the server
+      PRIVACY   the user may delete or block cookies at any time,
+           so the application must cope with their absence
+   ```
+   - The distinction from `Web Storage`: `localStorage` and `sessionStorage` hold far more (5–10 MB) and are `never sent to the server`. That makes them better for client-side preferences, but useless for session authentication — only a `cookie` is transmitted automatically, and only a cookie can be marked `HttpOnly`, which is exactly why sessions still use cookies.
+
+## 9. (c) Explain the difference between Stateless and Stateful protocols. Which type of protocol http is? *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CMPCT 885-886 (ET: N/A)]*
+
+Answer: Stateless and stateful protocols
+
+   | Point | Stateless protocol | Stateful protocol |
+   |---|---|---|
+   | Server memory | Remembers `nothing` between requests | `Remembers` the client's state |
+   | Each request | `Independent` and self-contained | Depends on `earlier` requests |
+   | Server resources | `Low` — nothing stored per client | `High` — a session is held per client |
+   | Scalability | `Excellent` — any server can serve any request | `Poor` — the client is tied to one server |
+   | Crash recovery | `Easy` — nothing was lost | Hard — the session state is lost |
+   | Complexity | `Simple` | Complex |
+   | Examples | `HTTP`, HTTPS, UDP, DNS, IP | `FTP`, Telnet, SSH, TCP, SMTP |
+
+   Stateless
+   ```
+      Every request must carry EVERYTHING the server needs. The
+      server answers it and FORGETS the client completely.
+
+      Request 1 : "give me page A"     -> served , forgotten
+      Request 2 : "give me page B"     -> served , forgotten
+                                          (the server does not know
+                                           this is the same client)
+
+      ADVANTAGES
+        any server in a cluster can answer any request - so a LOAD
+             BALANCER can send requests anywhere, and servers can
+             be added freely
+        no memory is consumed per client
+        a server crash loses nothing
+        requests can be CACHED
+
+      DISADVANTAGE
+        the client must resend its identity every time, so more
+        data travels with each request
+   ```
+
+   Stateful
+   ```
+      The server keeps a RECORD of the conversation, so a request
+      can depend on what came before.
+
+      FTP example :
+           USER rahim          -> the server remembers the user
+           PASS secret         -> now authenticated
+           CWD /reports        -> the server remembers the CURRENT
+                                  DIRECTORY
+           GET data.csv        -> fetched FROM that directory
+
+      The GET only makes sense because the server remembered the
+      earlier commands. That memory IS the state.
+   ```
+
+   Which type is HTTP?
+   ```
+      HTTP IS A STATELESS PROTOCOL.
+
+      Each HTTP request is independent and complete in itself. The
+      server does not, by the protocol, remember anything about a
+      previous request from the same browser.
+   ```
+   - Why HTTP was designed that way: the web had to serve an unbounded number of clients from a limited number of servers. Statelessness is what makes that possible — any server can answer any request, load balancing is trivial, and no memory is consumed for a visitor who has gone away.
+
+   How state is added on top of a stateless HTTP
+   ```
+      Since login and shopping carts obviously DO need state, it is
+      layered ON TOP of the protocol rather than built into it :
+
+      COOKIES         a small value the browser returns with every
+           request. The commonest mechanism.
+      SESSIONS        the server stores the data and gives the
+           browser only a SESSION ID in a cookie.
+      TOKENS          a JWT held by the client and sent in an
+           Authorization header - stateless on the SERVER, because
+           the token itself carries the identity.
+      HIDDEN FORM FIELDS and URL PARAMETERS
+      localStorage / sessionStorage
+      HTTP KEEP-ALIVE reuses the TCP CONNECTION, but this is
+           transport efficiency, NOT application state.
+   ```
+   ```
+      THE DISTINCTION THAT MATTERS
+
+           THE PROTOCOL is stateless.
+           THE APPLICATION built on it can be stateful.
+
+      Saying "HTTP is stateful because of cookies" is wrong.
+      Cookies are a WORKAROUND that adds state at the application
+      layer ; the protocol itself still treats each request as
+      independent.
+   ```
+   - The modern design preference follows the same logic: `REST` deliberately requires each request to be `self-contained`, because that is what allows a service to be scaled by simply adding servers. `Stateful` protocols such as `FTP` and `SSH` are used where a genuine ongoing session is needed — a file transfer or an interactive shell — and they pay for it in scalability.
+
+   Why HTTP is stateless
+   ![A browser sending an HTTP request and receiving a response, each exchange independent of the last](images/http-request-response.webp)
+
+   *HTTP keeps no memory between requests — every request must carry everything the server needs. Cookies, sessions and tokens exist precisely to bolt state onto a stateless protocol. (Diagram: GeeksforGeeks, "HTTP Full Form".)*
+
+## 10. What is the difference between http session and http cookies? *[NESCO Junior Assistant Manager (ICT) 2021 CMPCT 911 (ET: BUET)]*
+
+Answer: Difference between an HTTP session and HTTP cookies
+
+   | Point | Cookie | Session |
+   |---|---|---|
+   | Stored on | The `client` — the browser | The `server` |
+   | What the client holds | The `actual data` | Only a `session ID` |
+   | Size limit | About `4 KB` | Limited only by server memory or disk |
+   | Lifetime | Until its `Expires` date, or browser close | Until `timeout` or logout — typically 20–30 min |
+   | Security | `Weaker` — the user can read and edit it | `Stronger` — the data never leaves the server |
+   | Readable by the user | `Yes` | `No` |
+   | Survives browser close | Yes, if persistent | `No` — the session cookie is lost |
+   | Server load | `None` | `Consumes` memory per user |
+   | Scalability | Easy | Harder — needs shared session storage |
+   | Data type | `Strings` only | Any object the language supports |
+   | Depends on the other? | No | `Yes` — a session normally needs a cookie for its ID |
+
+   How they work together — the point of the question
+   ```
+      1. The user logs in.
+      2. The SERVER creates a SESSION and stores the data in it :
+                session["user_id"]  = 5
+                session["username"] = "rahim"
+                session["role"]     = "admin"
+      3. The server generates a random SESSION ID :  abc123xyz
+      4. That ID - and ONLY that ID - is sent to the browser IN A
+         COOKIE :
+                Set-Cookie: PHPSESSID=abc123xyz; HttpOnly; Secure
+      5. On every later request the browser returns the cookie :
+                Cookie: PHPSESSID=abc123xyz
+      6. The server looks up abc123xyz and recovers the user's data.
+   ```
+   ```
+   How a session and a cookie work together
+
+   Browser                                           Server
+      |                                                 |
+      |--- POST /login  (username, password) ---------->|
+      |                                                 | verify the credentials,
+      |                                                 | CREATE A SESSION and store
+      |                                                 | the user's data IN SERVER
+      |                                                 | MEMORY or a session store
+      |                                                 |
+      |<-- 200 OK   Set-Cookie: SESSIONID=abc123 -------|
+      |                                                 |
+      | the browser stores ONLY the id "abc123"          |
+      | - no name, no role, no balance                   |
+      |                                                 |
+      |--- GET /dashboard   Cookie: SESSIONID=abc123 -->|
+      |                                                 | look up abc123 in the
+      |                                                 | session store -> finds
+      |                                                 | the user's real data
+      |<-- the personalised page -----------------------|
+
+   COOKIE  : a small file ON THE CLIENT. Here it carries only the id.
+   SESSION : the actual data, held ON THE SERVER, found by that id.
+   ```
+   ```
+      SO THEY ARE NOT ALTERNATIVES.
+
+      The COOKIE is the TRANSPORT - it carries the session ID
+           between browser and server on every request.
+      The SESSION is the STORAGE - the actual data kept on the
+           server.
+
+      A session without a cookie has no way to identify the client ;
+      a cookie without a session can hold only small, non-sensitive
+      values.
+   ```
+
+   Why sensitive data goes in the session, not the cookie
+   ```
+      IN A COOKIE (bad)
+           Set-Cookie: user_id=5; role=admin
+
+           The user can OPEN THE BROWSER'S DEVELOPER TOOLS and
+           change role=admin to anything they like. The next
+           request arrives claiming to be an administrator.
+
+      IN A SESSION (correct)
+           Set-Cookie: PHPSESSID=abc123xyz
+
+           The ID is a random string that means nothing on its own.
+           The role is held on the SERVER, where the user cannot
+           reach it. Changing the cookie only produces an invalid
+           session ID.
+   ```
+
+   The code
+   ```php
+      // SESSION - PHP
+      session_start();
+      $_SESSION["user_id"] = 5;         // stored on the SERVER
+      echo $_SESSION["user_id"];
+      session_destroy();                // logout
+
+      // COOKIE - PHP
+      setcookie("theme", "dark", time() + 86400, "/");
+      echo $_COOKIE["theme"];           // stored in the BROWSER
+   ```
+
+   Which to use for what
+   ```
+      USE A COOKIE for
+           small, non-sensitive preferences - theme, language,
+           "remember me", "do not show this banner again"
+           anything that must survive the browser closing
+
+      USE A SESSION for
+           the logged-in user's identity and role
+           anything SENSITIVE
+           anything larger than 4 KB
+           a shopping cart for a logged-in user
+   ```
+   - Two security attributes the session cookie must carry: `HttpOnly`, so JavaScript cannot read it — this is what limits the damage of an XSS flaw — and `Secure`, so it is sent only over HTTPS. Adding `SameSite=Strict` is the main defence against `CSRF`.
+   - The scalability problem worth naming: because the session lives on `one` server, a load balancer must send that user's requests back to the same machine (`sticky sessions`), or the sessions must be held in shared storage such as `Redis`. The alternative modern approach is a `JWT` — a signed token the client holds, which carries the identity itself, so the server keeps no session at all.
+
+## 11. It is a small price of data stored on a user's computer by the web browser while browsing a website. What we are talking about? *[Sadharan Bima Corporation Programmer/ Assistant Programmer/Assistant Maintenance Engineer 2020 CMPCT 1002 (ET: DU)], [BSEC Assistant Director (MIS) 2021 CMPCT 938 (ET: IBA)]*
+
+Answer: The answer is a `cookie` — more precisely an `HTTP cookie`, also called a web cookie or browser cookie.
+    ```
+       DEFINITION
+       A cookie is a small piece of data - typically under 4 KB -
+       that a website sends to the browser, and that the browser
+       STORES ON THE USER'S COMPUTER and sends back with every
+       subsequent request to that site.
+    ```
+
+    How it works
+    ```
+       1. The server sends it in a response header :
+            Set-Cookie: sessionId=abc123; Path=/; HttpOnly; Secure
+
+       2. The BROWSER STORES IT on the user's machine.
+
+       3. On every later request to that site the browser returns it
+          AUTOMATICALLY :
+            Cookie: sessionId=abc123
+
+       Step 3 needs no code at all - the browser attaches it by
+       itself. That automatic behaviour is the point of a cookie,
+       and it is also why CSRF attacks are possible.
+    ```
+
+    What cookies are used for
+    ```
+       SESSION MANAGEMENT   the main purpose. HTTP is STATELESS, so
+            a cookie carrying a SESSION ID is what lets the server
+            recognise the same user across requests - which is what
+            keeps a login alive from page to page.
+       PERSONALISATION      language , theme , currency , font size
+       TRACKING and ANALYTICS   visitor counts , time on site ;
+            THIRD-PARTY cookies follow a user across different sites
+            for advertising
+       SHOPPING CART        for a visitor who has not logged in
+       "REMEMBER ME"        a long-lived cookie so the user need not
+            log in again
+    ```
+
+    Types
+    ```
+       BY LIFETIME
+         SESSION cookie     no expiry date ; deleted when the
+              browser closes
+         PERSISTENT cookie  has Expires or Max-Age ; survives a
+              restart
+
+       BY ORIGIN
+         FIRST-PARTY   set by the site being visited
+         THIRD-PARTY   set by another domain included in the page -
+              an advertiser. Now blocked by default in most browsers
+    ```
+
+    The security attributes
+    ```
+       Set-Cookie: sessionId=abc123; HttpOnly; Secure;
+                   SameSite=Strict; Max-Age=3600
+
+       HttpOnly   JavaScript CANNOT read it - this limits the damage
+            of an XSS flaw
+       Secure     sent only over HTTPS
+       SameSite   controls whether it is sent on a request from
+            another site - the main CSRF defence
+    ```
+
+    The related terms, so the answer is not confused with them
+    ```
+       COOKIE          up to ~4 KB , SENT TO THE SERVER with every
+            request , has an expiry date
+       localStorage    5-10 MB , NEVER sent to the server ,
+            no expiry
+       sessionStorage  5-10 MB , never sent , cleared when the TAB
+            closes
+       CACHE           stored copies of FILES - images, CSS - not
+            key-value data
+       SESSION         the data itself, stored ON THE SERVER ; the
+            cookie only carries its ID
+    ```
+    - If the question's wording — "stored on a user's computer by the web browser while browsing a website" — is matched term by term: `stored on the user's computer` and `by the browser` rule out a session, which lives on the server; `small piece of data` rules out the cache, which holds whole files. The answer is a `cookie`.
+
+## 12. What are HTTP Cookies? How can cookies be a security risk? *[Combined Bank Assistant Engineer (IT) / AME 24.01.2026]*
+
+Answer: An HTTP cookie is a small piece of data (name = value, about 4 KB at most) that a web server sends to the browser; the browser stores it and sends it back with every later request to the same site. Cookies are a security risk because they often carry the session ID, so anyone who steals or misuses a cookie can act as the logged-in user.
+
+What is an HTTP cookie?
+
+HTTP is stateless. The server does not remember one request after the next. A cookie gives the server a "memory" about the user.
+
+How it works
+```
+Browser                                Server
+   | ---- POST /login (user, pass) --->  |
+   | <--- 200 OK                         |
+   |      Set-Cookie: sid=a3fWa; Secure; HttpOnly
+   |                                     |
+   | ---- GET /account                   |
+   |      Cookie: sid=a3fWa  ----------> |  server finds session a3fWa
+   | <--- 200 OK (your account page)     |  and knows who you are
+```
+
+- The server sends the cookie in the `Set-Cookie` response header.
+- The browser returns it in the `Cookie` request header.
+- JavaScript can also read cookies with `document.cookie` (unless `HttpOnly` is set).
+
+Main uses
+- Session management: login status, shopping cart.
+- Personalisation: language, theme and other preferences.
+- Tracking: recording what pages a user visits.
+
+Types
+- Session cookie: no expiry date, deleted when the browser closes.
+- Persistent cookie: has `Expires` or `Max-Age`, stays on disk until that time.
+- First-party cookie: set by the site you are visiting.
+- Third-party cookie: set by another domain (an ad or embedded widget) on that page.
+
+How cookies can be a security risk
+
+| Risk | What happens | Protection |
+|---|---|---|
+| Session hijacking | An attacker steals the session cookie and uses it to log in as the victim, without a password. | Use HTTPS, short cookie lifetime, log out and expire sessions on the server. |
+| Sniffing / Man-in-the-middle | On plain HTTP or open Wi-Fi, the cookie travels in clear text and can be captured. | `Secure` flag: the cookie is sent only over HTTPS. |
+| XSS cookie theft | Injected JavaScript reads `document.cookie` and sends it to the attacker. | `HttpOnly` flag: JavaScript cannot read the cookie. Also validate input and encode output. |
+| CSRF (Cross-Site Request Forgery) | The browser automatically attaches cookies to a request made from an evil site, so the bank sees a "valid" request, e.g. a money transfer. | `SameSite=Strict` or `Lax`, plus CSRF tokens. |
+| Session fixation | The attacker gives the victim a known session ID before login, then uses it after the victim logs in. | Create a new session ID after every login. |
+| Cookie tampering | Cookie values can be seen and changed by the user. If a cookie says `role=user`, it can be changed to `role=admin`. | Store only a random, opaque ID; keep real data on the server; sign or encrypt cookie values. |
+| Privacy / tracking | Third-party cookies build a profile of a user across many websites. | Block third-party cookies; follow consent laws such as GDPR. |
+
+Example of a safe cookie
+```
+Set-Cookie: __Host-sid=a3fWa; Secure; HttpOnly; SameSite=Strict; Path=/; Max-Age=1800
+```
+
+Points to note
+- A cookie is stored on the client side; a session is stored on the server side. The cookie usually only holds the session ID.
+- Never store a password, card number or other sensitive data inside a cookie.
+- `Secure` protects the cookie on the network, `HttpOnly` protects it from scripts, and `SameSite` protects it from cross-site requests. A good answer names all three.
+- Common mistake: thinking `HttpOnly` stops CSRF. It does not; CSRF needs `SameSite` or a CSRF token.
+
+## 13. Read the three real-world web development scenarios below. For each scenario, identify the single most appropriate HTTP Status Code from the provided list that the server should return. *[Combined Bank Assistant Engineer (IT) / AME 08.05.2026]*
+
+Codes to choose from: 204, 301, 400, 403, 503
+·**i. Scenario A:** A client sends a POST request to create a new user, but the JSON payload is malformed and missing a required bracket, making it impossible for the server to parse the data.
+
+· **ii. Scenario B:** A user is successfully logged in, but they attempt to access a /admin/settings endpoint. They only have standard user privileges, not administrator rights.
+
+· **iii. Scenario C:** A client successfully sends a DELETE request to remove a photo. The photo is deleted, and the server needs to acknowledge the success but has no actual data or message to send back in the response body.
+
+Answer: Scenario A = `400 Bad Request`, Scenario B = `403 Forbidden`, Scenario C = `204 No Content`.
+
+| Scenario | Status code | Why this code |
+|---|---|---|
+| A: broken JSON in a POST | `400 Bad Request` | The client sent a request the server cannot parse. It is the client's mistake. |
+| B: normal user opens `/admin/settings` | `403 Forbidden` | The server knows who the user is, but the user has no permission for this page. |
+| C: DELETE worked, nothing to return | `204 No Content` | The request succeeded, and the response has no body. |
+
+How status codes are grouped
+- `2xx` = success, `3xx` = redirection, `4xx` = client error, `5xx` = server error.
+- So a broken request (A) and a missing permission (B) are `4xx`. A successful delete (C) is `2xx`.
+
+Scenario A: 400 Bad Request
+- The JSON is missing a bracket, so the server cannot read it at all.
+- `400` means "the server will not process this request because the client sent something wrong" (bad syntax, bad format).
+- The fix must come from the client: send valid JSON.
+
+Scenario B: 403 Forbidden
+- The user is logged in, so authentication is fine. The problem is authorization (rights).
+- `403` means "I know who you are, but you are not allowed here."
+- Do not confuse it with `401 Unauthorized`, which means "you are not logged in / your identity is not proven."
+
+Scenario C: 204 No Content
+- The photo was deleted, so the request succeeded.
+- There is no data or message to send back, so the body is empty.
+- `204` tells the client "success, nothing to show." The browser or app stays where it is.
+
+Why the other codes do not fit
+- `301 Moved Permanently`: used when a URL has moved for ever to a new address. No scenario talks about a moved URL.
+- `503 Service Unavailable`: used when the server is down for maintenance or overloaded. In all three scenarios the server is working.
+
+Points to note
+- `401` = not authenticated (who are you?); `403` = authenticated but not allowed.
+- `200 OK` with a message body is also valid after a DELETE; `204` is the right choice when there is no body, as Scenario C says.
+- `400` is a client error, so retrying the same broken request gives the same error.
+
+## 14. Just indicate which statement will be true/false: *[Combined Bank ( Sonali, Janata, RAKUB) Senior Officer (IT) 2020]*
+
+(i) A user requests a web page that consists of some text and three images. For this page, the client will send one request message and receive four response messages.
+(ii) Two distinct web pages (for example, google.com and facebook.com) can be sent over the same persistent connection.
+(iii) With non-persistent connections between browser and origin server, it is possible for a single TCP segment to carry two distinct HTTP messages.
+(iv) HTTP response messages never have an empty message body.
+
+Answer: All four statements are false.
+
+| Statement | True / False | Reason in short |
+|---|---|---|
+| (i) One request, four responses | False | Each object needs its own request |
+| (ii) google.com and facebook.com on one persistent connection | False | They are on two different servers |
+| (iii) One TCP segment with two HTTP messages, non-persistent | False | One connection carries only one request and one response |
+| (iv) Response never has an empty body | False | `204`, `304` and replies to `HEAD` have no body |
+
+(i) False
+- HTTP works as one request, one response.
+- The page has 1 HTML file + 3 images = 4 objects. So the client sends 4 request messages and gets 4 response messages.
+```
+Client                          Server
+  | -- GET page.html  -------->  |
+  | <------- page.html --------  |
+  | -- GET image1  ----------->  |   (the browser finds the image
+  | <------- image1 -----------  |    links only after reading the HTML)
+  |    ... same for image2, image3
+```
+
+(ii) False
+- A persistent connection stays open after a response, so many objects or pages of the same server can use it.
+- But a TCP connection joins one client to one server. `google.com` and `facebook.com` are different servers, so they need separate connections.
+- It would be true for two pages of the same site, such as `site.com/a.html` and `site.com/b.html`.
+
+(iii) False
+- In a non-persistent connection the server closes the TCP connection after sending one response.
+- So a second HTTP message needs a new TCP connection. Two different requests (or two different responses) can never be in the same segment.
+
+(iv) False
+- Some responses carry only a status line and headers:
+
+| Response | Why the body is empty |
+|---|---|
+| `204 No Content` | Success, but there is nothing to send |
+| `304 Not Modified` | The browser should use its cached copy |
+| Any reply to `HEAD` | The client asked only for the headers |
+| `1xx` (for example `100 Continue`) | It is only an interim message |
+
+Points to note
+- HTTP/1.0 uses non-persistent connections by default. HTTP/1.1 uses persistent connections by default.
+- Persistent does not mean fewer requests. It only saves the time of opening a new TCP connection for each object.
+
+## 15. How HTTP works? How many HTTP requests would be needed for a given situation? *[Combined Bank Senior Officer (IT) 31.01.2022]*
+
+Answer: HTTP (HyperText Transfer Protocol) works by request and response: the browser (client) sends a request, and the web server sends back a response. To load one page, the browser needs one request for the HTML file plus one request for each other file (object) that the page uses.
+
+(The exact "given situation" was not printed on the source. The general rule and a worked example are given below.)
+
+How HTTP works
+```
+ Browser                                      Web server
+    |  1. DNS: find the IP address of the site     |
+    |  2. Open a TCP connection (port 80,          |
+    |     or 443 with TLS for HTTPS)               |
+    |--------------------------------------------->|
+    |  3. Request : GET /index.html HTTP/1.1       |
+    |--------------------------------------------->|
+    |  4. Response: HTTP/1.1 200 OK + HTML         |
+    |<---------------------------------------------|
+    |  5. Read the HTML, then ask for each image,  |
+    |     CSS and JS file with its own request     |
+    |--------------------------------------------->|
+    |  6. Show the page; close or reuse connection |
+```
+
+![A client browser sends an HTTP request to the server side, where the web server works with a database, and an HTTP response comes back to the browser](images/http-request-response.webp)
+
+*One request always gets one response.*
+
+- A request has a method (`GET`, `POST`), a path, headers and sometimes a body.
+- A response has a status code (`200 OK`, `404 Not Found`), headers and a body.
+- HTTP is stateless: the server does not remember the earlier request. Cookies are used to remember the user.
+
+How many requests are needed
+```
+Number of requests = 1 (HTML file) + number of embedded objects
+```
+
+Example: a page `index.html` uses 5 images, 2 CSS files and 1 JavaScript file.
+```
+Requests = 1 + (5 + 2 + 1) = 9
+```
+
+The number of requests is 9 for every connection type, but the time is different (RTT = time for a small packet to go and come back):
+
+| Connection type | TCP connections | Time (without file transfer time) |
+|---|---|---|
+| Non-persistent (HTTP/1.0), one by one | 9 | 9 x 2 RTT = 18 RTT |
+| Persistent (HTTP/1.1), one by one | 1 | 1 RTT + 9 x 1 RTT = 10 RTT |
+| Persistent with pipelining | 1 | 1 (connect) + 1 (HTML) + 1 (all objects) = 3 RTT |
+
+Points to note
+- Objects already in the browser cache may need no new request, so the second visit is faster.
+- A redirect (`301`, `302`) adds one more request.
+- If the same image is used many times on a page, it is normally fetched only once.
+
+## 16. 4 (a) Explain the architectural framework of WWW with diagram. Write the steps that occur when an URL is selected in the browser with an example www.psc.gov.bd. 5 marks *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+Answer: The World Wide Web (WWW) is a client-server system on the internet. The client is a web browser, the server is a web server that keeps web pages, and they talk with the HTTP or HTTPS protocol. Each page has its own address, called a URL.
+
+Architecture of WWW
+```
+        CLIENT (browser)                               SERVER (web server)
+ +-----------------------------+                    +----------------------+
+ |  Controller                 |   HTTP request     |  Server program      |
+ |  (takes keyboard / mouse)   | -----------------> |  (listens on port    |
+ |        |            |       |   GET / HTTP/1.1   |   80 or 443)         |
+ |        v            v       |                    |        |             |
+ |  Interpreter    Protocol    |   HTTP response    |        v             |
+ |  HTML, CSS,     HTTP, HTTPS | <----------------- |  Web pages, scripts, |
+ |  JavaScript                 |   200 OK + HTML    |  images, database    |
+ +-----------------------------+                    +----------------------+
+               |
+               |  "What is the IP of www.psc.gov.bd ?"
+               v
+        +--------------+
+        |  DNS server  |
+        +--------------+
+```
+
+| Part | Work |
+|---|---|
+| Browser (client) | Asks for a page and shows it. It has a controller, protocol programs and interpreters |
+| Web server | Stores the pages and sends them when asked |
+| URL | The address of a page: protocol, host name, path |
+| HTTP / HTTPS | The rules for request and response. HTTPS is the encrypted form |
+| HTML | The language in which the page is written |
+| DNS | Changes the host name into an IP address |
+
+Steps when the URL `www.psc.gov.bd` is selected
+```
+Step 1 : The browser reads the URL. Host = www.psc.gov.bd, page = "/" (home page).
+         If no protocol is written, the browser adds http:// or https://.
+Step 2 : The browser looks for the IP address in its cache and in the OS cache.
+         If it is not found, it asks the DNS server.
+Step 3 : DNS replies with the IP address of the web server.
+Step 4 : The browser opens a TCP connection to that IP by the 3-way handshake
+         (SYN, SYN-ACK, ACK). Port 80 is for HTTP and port 443 is for HTTPS.
+Step 5 : For HTTPS, a TLS handshake is done. The certificate is checked and
+         encryption keys are made.
+Step 6 : The browser sends the request:   GET / HTTP/1.1
+                                          Host: www.psc.gov.bd
+Step 7 : The server finds or builds the page and replies:  HTTP/1.1 200 OK + HTML.
+Step 8 : The browser reads the HTML. It sends more requests for the images,
+         CSS and JavaScript files that the page needs.
+Step 9 : The browser draws the full page on the screen.
+Step 10: The TCP connection is closed, or kept open for some time for new requests.
+```
+
+Points to note
+- WWW and the internet are not the same. The internet is the network, and WWW is one service that runs on it.
+- DNS is needed because routers work with IP addresses, not with names.
+- HTTP is stateless: the server does not remember the last request. Cookies are used to remember a user.
+
+## 17. What does HTTP 404 mean? *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: HTTP 404 means "Not Found". The browser reached the web server, but the server could not find the page or file that was asked for.
+
+What the number tells us
+- 404 is an HTTP status code: a three-digit number the server sends back with every response.
+- The first digit 4 means a client error (4xx): the server is working, but the request has a problem, such as a wrong address.
+
+Example
+```
+Request  : GET /old-notice.html HTTP/1.1
+           Host: example.com
+
+Response : HTTP/1.1 404 Not Found
+           Content-Type: text/html
+```
+
+Common causes
+- The URL is typed wrongly.
+- The page was deleted.
+- The page was moved or renamed without a redirect.
+- A link on another page is old (a broken or dead link).
+
+How to fix it
+- User: check the spelling of the URL, refresh, go to the home page, or use the site's search.
+- Website owner: correct the broken link, or send a 301 redirect from the old address to the new one, and show a helpful custom 404 page.
+
+404 and similar codes
+
+| Code | Meaning |
+|---|---|
+| 200 OK | The page was found and sent |
+| 301 Moved Permanently | The page has a new address |
+| 403 Forbidden | The server refuses to give access |
+| 404 Not Found | The page is not found; it may be missing for a time or for ever |
+| 410 Gone | The page was removed permanently |
+| 500 Internal Server Error | The server itself has a problem |
+
+Points to note
+- A 404 is not a network failure. If the server could not be reached at all, there would be no status code.
+- 404 does not say whether the page is missing for a short time or permanently. For a permanent removal, 410 is the exact code.
+
+## 18. A mobile banking application successfully connects to a server and attempts to upload a customer document, but the server rejects the request because the uploaded file format is not supported. Which HTTP status code should be returned and why? *[Combined Bank Assistant Database Administrator 08.05.2026]*
+
+Answer: The server should return `415 Unsupported Media Type`. This code means that the server refuses the request because the format of the data sent by the client is not supported.
+
+Why 415 is correct
+- The app connected to the server, so there is no network problem.
+- The server is working and gave a clear decision, so it is not a server error (5xx).
+- The mistake is in the client's request: the file type is wrong. So the code must be from the 4xx group (client error).
+- In the 4xx group, 415 is made exactly for a wrong or unsupported data format. The server can find this from the `Content-Type` header or by checking the file itself.
+
+Example
+
+The bank accepts only PDF and JPEG, but the app uploads a `.bmp` file.
+```
+ Mobile app                                        Bank server
+     |                                                  |
+     |  POST /documents                                 |
+     |  Content-Type: image/bmp                         |
+     |------------------------------------------------->|
+     |                                                  | checks the type:
+     |                                                  | bmp is not allowed
+     |  HTTP/1.1 415 Unsupported Media Type             |
+     |  {"error": "Only PDF and JPEG are allowed"}      |
+     |<-------------------------------------------------|
+```
+The app can now show a clear message: "Please upload a PDF or JPEG file."
+
+Why not another code
+
+| Code | Meaning | Why it does not fit |
+|---|---|---|
+| `400 Bad Request` | The request is badly formed | Too general; the request form is correct |
+| `401 Unauthorized` | Login is needed | The problem is not login |
+| `403 Forbidden` | No permission | The user may upload, only the format is wrong |
+| `413 Content Too Large` | The file is too big | The problem is the type, not the size |
+| `422 Unprocessable Content` | The format is supported, but the content breaks a rule | Here the format itself is not supported |
+| `500 Internal Server Error` | The server failed | The server worked correctly |
+
+Points to note
+- After a 415, sending the same file again will fail again. The client must change the file format first.
+- A good server tells the client which formats are allowed, in the message or in the `Accept-Post` header.
+- For safety, a bank should check the real content of the file and not only its extension, because a harmful file can be renamed to `.pdf`.
+
+## 19. In web technology what do the following status code categories represent? Give some specific example for each. i. 2xx 11. 4xx iii. 5xx *[Combined Bank Assistant Engineer (IT) / AME 24.01.2026]*
+
+Answer: An HTTP status code is a 3-digit number that a web server sends to tell the result of a request. The first digit shows the category: 2xx means success, 4xx means an error made by the client, and 5xx means an error on the server.
+
+```
+ Browser (client) ------ request ------> Web server
+                  <--- status code ----
+                        2xx : done
+                        4xx : your request has a problem
+                        5xx : the server has a problem
+```
+
+(i) 2xx: Success
+
+The server received, understood and accepted the request.
+
+| Code | Name | When it is used |
+|---|---|---|
+| 200 | OK | A page opens normally |
+| 201 | Created | A new account or record is created |
+| 202 | Accepted | The request is taken and will be processed later |
+| 204 | No Content | The work is done, but there is nothing to show, such as after a delete |
+
+(ii) 4xx: Client error
+
+The request has a mistake or is not allowed. The client usually must change something before trying again.
+
+| Code | Name | When it is used |
+|---|---|---|
+| 400 | Bad Request | The request is wrongly written |
+| 401 | Unauthorized | The user has not logged in |
+| 403 | Forbidden | The user is known but has no permission |
+| 404 | Not Found | The page or file does not exist |
+| 405 | Method Not Allowed | For example, `POST` is sent where only `GET` is allowed |
+| 429 | Too Many Requests | The user sent too many requests in a short time |
+
+(iii) 5xx: Server error
+
+The request may be correct, but the server failed to complete it.
+
+| Code | Name | When it is used |
+|---|---|---|
+| 500 | Internal Server Error | A bug or crash in the server program |
+| 502 | Bad Gateway | A gateway got a bad reply from another server |
+| 503 | Service Unavailable | The server is overloaded or under maintenance |
+| 504 | Gateway Timeout | A gateway got no reply in time |
+
+Quick comparison
+
+| Category | Meaning | Whose problem? | Who should fix it? |
+|---|---|---|---|
+| 2xx | Success | Nobody's | Nothing to fix |
+| 4xx | Client error | The client | The user or the app developer |
+| 5xx | Server error | The server | The server administrator or developer |
+
+Points to note
+- 401 means "we do not know who you are". 403 means "we know you, but you are not allowed".
+- The other two categories are 1xx (information) and 3xx (redirection), for example 301 Moved Permanently.
+- The question prints "11. 4xx". It is a misprint of "ii. 4xx".
+
+# JavaScript & jQuery (DOM & Validation) (17)
 
 ## 1. Jquery for email validation *[DPDC Assistant Engineer (CSE) 17.10.2025 CMPCT 1453 (ET: N/A)]*
 
@@ -4802,1765 +6468,81 @@ Answer: What AJAX is
 
    *The point of AJAX is the words **asynchronous** and **partial**: the request goes out in the background, the user keeps working, and when the data comes back only the affected part of the page is redrawn. No full reload, so no flicker. (Diagram: GeeksforGeeks, "What is AJAX?".)*
 
-# HTTP Protocol (11)
-
-## 1. What is the difference between HTTP and HTTPS? Explain the HTTP request-response cycle and common HTTP methods. *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
-
-   Answer: `HTTP (HyperText Transfer Protocol)` is the protocol web browsers and servers use to exchange web pages and data in plain text. `HTTPS (HTTP Secure)` is the encrypted version of HTTP that uses `SSL/TLS` to protect data in transit.
-
-   HTTP vs HTTPS
-
-   | Feature | HTTP | HTTPS |
-   |---|---|---|
-   | Security | Unencrypted (plain text) | Encrypted using SSL/TLS |
-   | Default Port | Port `80` | Port `443` |
-   | Certificate | Not required | Requires an SSL/TLS certificate |
-   | Safety | Vulnerable to eavesdropping | Protects passwords and bank data |
-
-   ![Flow diagram of an HTTP request sent from a client browser to a web server and the HTTP response returned back](images/http-request-response.webp)
-
-   *The HTTP client-server request-response flow. (Diagram: GeeksforGeeks, "HTTP Request-Response Cycle".)*
-
-   The HTTP Request-Response Cycle
-   - **1. DNS Lookup:** You type a URL in the browser. The browser asks a `DNS` server to turn the domain name into an IP address.
-   - **2. Connection Setup:** The browser opens a `TCP` connection with the server (and completes a `TLS handshake` if using HTTPS).
-   - **3. HTTP Request:** The browser sends a request containing a method (`GET`, `POST`, etc.), target path, headers (like `Host` and cookies), and an optional body.
-   - **4. Server Processing & Response:** The server processes the request and sends back a status code (such as `200 OK` or `404 Not Found`), response headers, and the body (HTML, JSON, or an image).
-   - **5. Rendering:** The browser displays the page to the user.
-
-   Common HTTP Methods
-   - **GET:** Fetches data from the server without changing anything (read-only).
-   - **POST:** Sends new data to the server to create a resource or submit a form.
-   - **PUT:** Replaces an entire existing resource with updated data.
-   - **PATCH:** Updates only specific fields of an existing resource.
-   - **DELETE:** Removes a resource from the server.
-
-## 2. Describe any two key differences between the HTTP GET and HTTP POST methods used for communication between a web browser and a web server. *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
-
-Answer: Two key differences between `GET` and `POST`.
-
-   1. Where the data is carried
-   ```
-      GET   sends the data in the URL, as a QUERY STRING :
-
-           GET /search?name=rahim&city=dhaka HTTP/1.1
-
-           - the data is VISIBLE in the address bar
-           - it is stored in the browser HISTORY and in server LOGS
-           - it can be BOOKMARKED and shared as a link
-           - it is limited in length - about 2,000 characters in
-             practice
-
-      POST  sends the data in the REQUEST BODY :
-
-           POST /login HTTP/1.1
-           Content-Type: application/x-www-form-urlencoded
-
-           username=rahim&password=secret
-
-           - the data is NOT in the URL
-           - not in the address bar, not in history, not bookmarkable
-           - NO practical size limit
-           - it can carry a FILE UPLOAD, which GET cannot
-   ```
-
-   2. Effect on the server — safe against unsafe
-   ```
-      GET is meant to be SAFE and IDEMPOTENT.
-           It should only READ data and change nothing. Repeating a
-           GET has the same effect as making it once, so the browser
-           may CACHE it, PREFETCH it, or repeat it on a refresh
-           without warning.
-
-      POST is NOT safe and NOT idempotent.
-           It is meant to CHANGE something - create a record, make
-           a payment, submit a form. The browser will NOT repeat it
-           silently ; it asks "Confirm form resubmission ?" on a
-           refresh, precisely because repeating it might charge the
-           customer twice.
-   ```
-   ```
-      THE PRACTICAL CONSEQUENCE
-
-      Using GET for an action that changes data is a real
-      vulnerability :
-
-           <a href="/deleteUser?id=5">Delete</a>
-
-      A search engine crawler following that link deletes the user.
-      And a page on another site can trigger it with a hidden
-      image :
-           <img src="https://bank.com/transfer?to=attacker&amt=5000">
-      This is CSRF, and it works because a GET is fired
-      automatically with the victim's cookies.
-
-      Any action that CHANGES STATE must use POST, PUT or DELETE,
-      with a CSRF token.
-   ```
-
-   The full comparison
-
-   | Point | GET | POST |
-   |---|---|---|
-   | Data location | In the `URL` (query string) | In the request `body` |
-   | Visible in address bar | `Yes` | `No` |
-   | Size limit | About `2,000` characters | Practically `unlimited` |
-   | Bookmarkable | `Yes` | No |
-   | In browser history | `Yes` | No |
-   | Cached by the browser | `Yes` | No |
-   | Safe on refresh | Yes | Asks to `resubmit` |
-   | Idempotent | `Yes` | `No` |
-   | File upload | No | `Yes` |
-   | Default for `<form>` | `Yes` | Must be specified |
-   | Use for | `Reading` — search, filter, view | `Changing` — login, submit, pay |
-
-   When to use each
-   ```
-      USE GET when
-           the request only READS data
-           the URL should be shareable or bookmarkable
-           the parameters are not sensitive
-           -> search results , a filtered product list , a report
-              by date range
-
-      USE POST when
-           the request CHANGES something
-           the data is SENSITIVE - a password
-           the data is LARGE, or is a FILE
-           -> login , registration , payment , file upload ,
-              deleting a record
-   ```
-   - One point that must be stated plainly: `POST is not encryption`. The data is hidden from the address bar but travels as plain text on the wire exactly as a GET does. Only `HTTPS` protects it. A password sent by POST over plain HTTP is just as readable to anyone on the network.
-
-   A request and its reply
-   ![An HTTP exchange in which the browser sends a request containing a method, a path and headers, and the server returns a response with a status code, headers and a body](images/http-request-response.webp)
-
-   ***GET** puts the data in the URL's query string — visible, bookmarkable, length-limited, and therefore wrong for passwords. **POST** puts it in the request body — not visible in the URL, no practical length limit, and not cached or re-sent by a simple refresh. (Diagram: GeeksforGeeks, "HTTP Full Form".)*
-
-## 3. What do the following specific HTTP status codes mean? Write down the exact standard text phrase for each: (a) 200 (b) 403 (c) 503 [SO IT 25-07-2026]
-
-Answer: The three status codes, with their exact standard reason phrases.
-   ```
-      (a) 200  ->  OK
-      (b) 403  ->  Forbidden
-      (c) 503  ->  Service Unavailable
-   ```
-
-   What each one means
-
-   (a) `200 OK`
-   - The request `succeeded`. This is the normal response for a successful `GET`, `POST` or `HEAD`. For a `GET` the requested resource is in the body of the response.
-   ```
-      Class 2xx = SUCCESS.
-      Other members : 201 Created , 202 Accepted , 204 No Content
-   ```
-
-   (b) `403 Forbidden`
-   - The server `understood` the request and `refuses to fulfil it`. The client is `identified` but does `not have permission`. Repeating the request will not help, and authenticating again will not help either.
-   ```
-      Causes : file or directory permissions are wrong ; directory
-           listing is disabled ; the user's role does not allow the
-           action ; access blocked by IP.
-
-      403 vs 401 - the distinction that is examined :
-
-           401 Unauthorized  "I do not know WHO you are."
-                Authentication is MISSING or INVALID. Log in and
-                try again. The server sends a WWW-Authenticate
-                header.
-
-           403 Forbidden     "I know who you are, and you are NOT
-                ALLOWED." Authentication succeeded ; AUTHORISATION
-                failed. Logging in again changes nothing.
-
-      Class 4xx = CLIENT ERROR - the fault is at the client's end.
-   ```
-
-   (c) `503 Service Unavailable`
-   - The server is `temporarily unable` to handle the request — it is overloaded, or it is down for maintenance. The condition is `temporary`, and the server may send a `Retry-After` header saying when to try again.
-   ```
-      Causes : the server is overloaded ; scheduled maintenance ;
-           the application pool has stopped ; a backend service is
-           unreachable.
-
-      503 vs 500 :
-           500 Internal Server Error  the code CRASHED - a bug, an
-                unhandled exception. The problem is in the
-                application.
-           503 Service Unavailable    the server is UP but cannot
-                serve right now. Nothing is broken ; it is
-                temporarily unavailable.
-
-      Class 5xx = SERVER ERROR - the fault is at the server's end.
-   ```
-
-   The five classes of status code
-   ```
-      1xx  INFORMATIONAL   the request was received, processing
-           100 Continue , 101 Switching Protocols
-
-      2xx  SUCCESS
-           200 OK , 201 Created , 204 No Content
-
-      3xx  REDIRECTION     further action is needed
-           301 Moved Permanently , 302 Found ,
-           304 Not Modified
-
-      4xx  CLIENT ERROR
-           400 Bad Request , 401 Unauthorized , 403 Forbidden ,
-           404 Not Found , 405 Method Not Allowed ,
-           429 Too Many Requests
-
-      5xx  SERVER ERROR
-           500 Internal Server Error , 502 Bad Gateway ,
-           503 Service Unavailable , 504 Gateway Timeout
-   ```
-   - The first digit is what carries the meaning, and it is worth remembering as a rule: `2 = it worked`, `3 = look elsewhere`, `4 = your mistake`, `5 = our mistake`.
-
-## 4. 6.7 What do the following specific HTTP status codes mean? Write down the exact standard text phrase for each: (a) 200 (b) 403 (c) 503 *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
-
-Answer: The three codes with their exact standard reason phrases.
-   ```
-      (a) 200  ->  OK
-      (b) 403  ->  Forbidden
-      (c) 503  ->  Service Unavailable
-   ```
-
-   (a) `200 OK`
-   - The request `succeeded`. This is the normal reply to a successful `GET`, `POST` or `HEAD`; for a `GET` the requested resource is in the response body.
-   ```
-      Class 2xx = SUCCESS
-      Also : 201 Created , 202 Accepted , 204 No Content
-   ```
-
-   (b) `403 Forbidden`
-   - The server `understood` the request and `refuses to fulfil it`. The client is identified but does `not have permission`. Re-authenticating will not help.
-   ```
-      Causes : wrong file or directory permissions ; directory
-           listing disabled ; the user's role does not allow the
-           action ; blocked by IP address.
-
-      401 vs 403 - the distinction that is examined :
-
-           401 Unauthorized   "I do not know WHO you are."
-                Authentication is MISSING or INVALID. The server
-                sends a WWW-Authenticate header. Logging in fixes
-                it.
-           403 Forbidden      "I know who you are, and you are NOT
-                ALLOWED." Authentication succeeded ; AUTHORISATION
-                failed. Logging in again changes nothing.
-
-      Class 4xx = CLIENT ERROR
-   ```
-
-   (c) `503 Service Unavailable`
-   - The server is `temporarily unable` to handle the request — overloaded, or down for maintenance. The condition is temporary, and a `Retry-After` header may say when to try again.
-   ```
-      Causes : overload ; scheduled maintenance ; the application
-           pool has stopped ; a backend service is unreachable.
-
-      500 vs 503 :
-           500 Internal Server Error  the code CRASHED - a bug or an
-                unhandled exception. The application is broken.
-           503 Service Unavailable    the server is UP but cannot
-                serve right now. Nothing is broken.
-
-      Class 5xx = SERVER ERROR
-   ```
-
-   The five classes
-   ```
-      1xx  INFORMATIONAL  100 Continue , 101 Switching Protocols
-      2xx  SUCCESS        200 OK , 201 Created , 204 No Content
-      3xx  REDIRECTION    301 Moved Permanently , 302 Found ,
-                          304 Not Modified
-      4xx  CLIENT ERROR   400 Bad Request , 401 Unauthorized ,
-                          403 Forbidden , 404 Not Found ,
-                          405 Method Not Allowed ,
-                          429 Too Many Requests
-      5xx  SERVER ERROR   500 Internal Server Error ,
-                          502 Bad Gateway ,
-                          503 Service Unavailable ,
-                          504 Gateway Timeout
-   ```
-   - The first digit carries the meaning, and the rule is worth remembering directly: `2 = it worked`, `3 = look elsewhere`, `4 = your mistake`, `5 = our mistake`.
-   - One practical note: `403` is sometimes returned deliberately in place of `404` so that an attacker cannot tell whether a resource exists. Conversely, some sites return `404` where `403` would be correct, for the same reason — hiding the existence of a resource is itself a security measure.
-
-## 5. (ক) ফর্ম জমা দেয়ার পদ্ধতি GET এবং POST এর মধ্যে পার্থক্য কী, কখন কোন পদ্ধতি ব্যবহার করতে হয় উদাহরণসহ ব্যাখ্যা করুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 623 (ET: N/A)]*
-
-Answer: (Answered in English, as required for IT topics.) Difference between the GET and POST form submission methods
-
-   | Point | GET | POST |
-   |---|---|---|
-   | Data location | In the `URL` as a query string | In the request `body` |
-   | Visible in address bar | `Yes` | `No` |
-   | Size limit | About `2,000` characters | Practically `unlimited` |
-   | Bookmarkable | `Yes` | No |
-   | Stored in browser history | `Yes` | No |
-   | Cached by the browser | `Yes` | No |
-   | Behaviour on refresh | Repeats silently | Asks "`resubmit` the form?" |
-   | Idempotent | `Yes` — repeating changes nothing | `No` |
-   | File upload | Not possible | `Possible` |
-   | Default for `<form>` | `Yes` | Must be specified |
-   | Intended for | `Reading` data | `Changing` data |
-
-   What each request looks like
-   ```
-      GET
-           GET /search?name=rahim&city=dhaka HTTP/1.1
-           Host: example.com
-
-           The data is IN THE URL, after the ? , with pairs
-           separated by & .
-
-      POST
-           POST /login HTTP/1.1
-           Host: example.com
-           Content-Type: application/x-www-form-urlencoded
-
-           username=rahim&password=secret
-
-           The data is in the BODY, after the headers.
-   ```
-
-   The HTML
-   ```html
-      <!-- GET - a search form -->
-      <form action="search.php" method="get">
-          <input type="text" name="q">
-          <button type="submit">Search</button>
-      </form>
-      <!-- submits to :  search.php?q=laptop  -->
-
-      <!-- POST - a login form -->
-      <form action="login.php" method="post">
-          <input type="text"     name="username">
-          <input type="password" name="password">
-          <button type="submit">Login</button>
-      </form>
-
-      <!-- POST with a file upload - enctype is REQUIRED -->
-      <form action="upload.php" method="post"
-            enctype="multipart/form-data">
-          <input type="file" name="photo">
-          <button type="submit">Upload</button>
-      </form>
-   ```
-
-   When to use GET
-   ```
-      The request only READS data and changes nothing, and the URL
-      should be shareable.
-
-      EXAMPLES
-        a SEARCH form            search.php?q=laptop
-        a FILTERED product list  products.php?category=phone&max=20000
-        a report by date range   report.php?from=2026-01-01
-        pagination               list.php?page=3
-
-      WHY GET IS RIGHT HERE : the result can be BOOKMARKED, sent as
-      a link, and CACHED. A search result page that cannot be shared
-      as a URL is a worse product.
-   ```
-
-   When to use POST
-   ```
-      The request CHANGES something, or the data is sensitive,
-      large, or a file.
-
-      EXAMPLES
-        LOGIN                    the password must not be in the URL
-        REGISTRATION
-        PAYMENT and fund transfer
-        FILE UPLOAD              GET cannot carry a file at all
-        DELETING or updating a record
-        a long comment or article
-   ```
-
-   The rule that must be stated
-   ```
-      NEVER USE GET FOR AN ACTION THAT CHANGES DATA.
-
-           <a href="/deleteUser?id=5">Delete</a>
-
-      A search-engine crawler following that link DELETES THE USER.
-      And another site can fire it from a hidden image :
-           <img src="https://bank.com/transfer?to=attacker&amt=5000">
-      which sends it automatically with the victim's cookies. This
-      is CSRF.
-
-      Any state-changing action must use POST (or PUT / DELETE),
-      with a CSRF TOKEN.
-   ```
-   - One point candidates often get wrong: `POST is not encryption`. It merely keeps the data out of the address bar; on the wire it travels as plain text exactly as a GET does. Only `HTTPS` protects it, so a password sent by POST over plain HTTP is just as readable to anyone on the network.
-
-   GET ও POST
-   ![An HTTP request message with its method, URL and headers, and the server's response with status code, headers and body](images/http-request-response.webp)
-
-   ***GET** — ডেটা URL-এর সঙ্গে যায় (`?name=value`), তাই ঠিকানায় দেখা যায় ও বুকমার্ক করা যায়; অনুসন্ধান বা পেজ আনার জন্য। **POST** — ডেটা request body-তে যায়, URL-এ দেখা যায় না; লগইন, ফাইল আপলোড বা ডেটা পরিবর্তনের জন্য। (Diagram: GeeksforGeeks, "HTTP Full Form".)*
-
-## 6. (গ) URL কী? একটি URL ক্লিক করার পর Web Page Show করার পূর্ব পর্যন্ত যে কয়টি Step হয় সেগুলির নাম লিখুন। *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 CMPCT 705 (ET: N/A)]*
-
-Answer: (Answered in English, as required for IT topics.) What a URL is
-   - `URL` stands for `Uniform Resource Locator`. It is the complete address saying `where a resource is and how to fetch it`.
-   ```
-      https://www.example.com:443/products/list.php?id=25#top
-      |____|   |_____________| |_| |______________| |_____| |_|
-      scheme      domain      port      path         query  frag
-
-      SCHEME    https  - the protocol to use
-      DOMAIN    www.example.com - which server
-      PORT      443 - optional ; 80 for http , 443 for https
-      PATH      /products/list.php - which resource
-      QUERY     ?id=25 - parameters
-      FRAGMENT  #top - a position within the page ; handled by the
-                BROWSER and never sent to the server
-   ```
-
-   The steps from clicking a URL to seeing the page
-   ```
-   What happens between clicking a URL and seeing the page
-
-    1. URL PARSED           -> scheme, host, port, path, query are separated
-             |
-    2. BROWSER CACHE        -> is a fresh copy already stored? if yes, stop here
-             |
-    3. DNS LOOKUP           -> domain name turned into an IP address
-             |                 (browser cache -> OS cache -> resolver ->
-             |                  root -> TLD -> authoritative server)
-    4. TCP HANDSHAKE        -> SYN, SYN-ACK, ACK  : the connection opens
-             |
-    5. TLS HANDSHAKE        -> only if HTTPS: certificate checked, session key agreed
-             |
-    6. HTTP REQUEST SENT    -> GET /path HTTP/1.1  + headers + cookies
-             |
-    7. SERVER PROCESSES     -> static file returned, or server-side code runs
-             |                 and queries the database
-    8. HTTP RESPONSE        -> status code + headers + the HTML body
-             |
-    9. BROWSER PARSES HTML  -> builds the DOM; finds <link>, <script>, <img>
-             |
-   10. FETCHES RESOURCES    -> CSS, JavaScript, images, fonts (often in parallel)
-             |
-   11. CSSOM + RENDER TREE  -> DOM + CSSOM combined
-             |
-   12. LAYOUT then PAINT    -> positions computed, pixels drawn
-             |
-   13. JAVASCRIPT RUNS      -> the page becomes interactive
-   ```
-   ```
-      1. URL PARSING
-           The browser splits the URL into scheme, host, port,
-           path, query and fragment, and normalises it.
-
-      2. CACHE CHECK
-           Browser cache -> OS cache -> router cache -> ISP cache.
-           If a valid cached copy exists, the page can be shown
-           with no network request at all.
-
-      3. DNS RESOLUTION
-           The DOMAIN NAME must be turned into an IP ADDRESS.
-           browser cache -> OS hosts file -> local DNS resolver ->
-           root server -> TLD server (.com) -> authoritative
-           server -> returns 93.184.216.34
-
-      4. TCP CONNECTION - the THREE-WAY HANDSHAKE
-                browser --SYN-----> server
-                browser <--SYN-ACK- server
-                browser --ACK-----> server
-           A reliable connection now exists on port 80 or 443.
-
-      5. TLS HANDSHAKE - only for HTTPS
-           The server sends its CERTIFICATE ; the browser verifies
-           it against a trusted CA ; a symmetric SESSION KEY is
-           agreed. Everything afterwards is encrypted.
-
-      6. HTTP REQUEST SENT
-                GET /products/list.php?id=25 HTTP/1.1
-                Host: www.example.com
-                User-Agent: ...
-                Cookie: sessionId=abc123
-                Accept: text/html
-
-      7. THE SERVER PROCESSES IT
-           The web server routes the path ; for a dynamic page it
-           runs PHP or Java code, which QUERIES THE DATABASE and
-           builds the HTML.
-
-      8. HTTP RESPONSE RETURNED
-                HTTP/1.1 200 OK
-                Content-Type: text/html; charset=UTF-8
-                Content-Length: 4823
-
-                <!DOCTYPE html> ...
-
-      9. HTML PARSED, DOM BUILT
-           The browser reads the HTML and builds the DOM TREE.
-
-     10. SUB-RESOURCES FETCHED
-           Every <link>, <script>, <img> triggers a FURTHER request
-           - repeating steps 3 to 8 for each, though the connection
-           is reused. CSS becomes the CSSOM. A blocking <script>
-           stops parsing until it has run.
-
-     11. RENDER : the DOM and CSSOM are combined into the RENDER
-           TREE ; LAYOUT computes the position and size of every
-           box ; PAINT draws the pixels ; COMPOSITE puts the layers
-           together on screen.
-
-     12. THE FRAGMENT is applied - the browser scrolls to #top.
-           JavaScript's DOMContentLoaded and then load events fire.
-   ```
-
-   The short answer, if only the names of the steps are wanted
-   ```
-      1. Parse the URL
-      2. Check the cache
-      3. DNS lookup - domain to IP
-      4. TCP three-way handshake
-      5. TLS handshake (HTTPS only)
-      6. Send the HTTP request
-      7. Server processes and queries the database
-      8. Receive the HTTP response
-      9. Parse the HTML, build the DOM
-     10. Fetch CSS, JavaScript and images
-     11. Build the render tree, lay out, paint
-     12. Page displayed ; events fire
-   ```
-   - Where the time actually goes: `DNS` and the `TCP/TLS handshakes` cost a full network round trip each, which is why `keep-alive`, `HTTP/2` connection reuse and a `CDN` — which shortens the distance — make a far larger difference than optimising the server code. And step 10 is usually the slowest of all: a page requesting eighty images is limited by the number of parallel connections, not by the server.
-
-   From URL to rendered page
-   ![A DNS query resolving a domain name to an IP address through the root, TLD and authoritative name servers](images/dns-resolution.webp)
-
-   ***Step 1 — resolve the name.** The browser checks its cache, then the OS cache, then asks a DNS resolver, which walks the root → TLD → authoritative chain. (Diagram: GeeksforGeeks, "Domain Name System (DNS)".)*
-
-   ![An HTTP request sent to the resolved server and the response carrying the page back](images/http-request-response.webp)
-
-   ***Steps 2–4 — connect, request, render.** TCP handshake (plus TLS for HTTPS), then the HTTP request, then the response — and the browser parses the HTML into a DOM tree, fetches the CSS, JS and images, and paints the page. (Diagram: GeeksforGeeks, "HTTP Full Form".)*
-
-## 7. What is the difference between http and https? *[MGMCL Assistant Manager (ICT) 20.05.2022 CMPCT 648 (ET: BUET)], [BPSC Workshop Maintenance Engineer (CSE) 2021 CMPCT 796 (ET: N/A)]*
-
-Answer: Difference between HTTP and HTTPS
-
-   | Point | HTTP | HTTPS |
-   |---|---|---|
-   | Full form | `HyperText Transfer Protocol` | `HTTP Secure` |
-   | Encryption | `None` — plain text | `Encrypted` with TLS |
-   | Default port | `80` | `443` |
-   | URL prefix | `http://` | `https://` |
-   | Certificate | Not needed | `SSL/TLS certificate` required |
-   | Browser indication | "Not secure" warning | `Padlock` icon |
-   | Data interception | Readable by anyone on the path | `Unreadable` |
-   | Server identity | `Not verified` | `Verified` by a Certificate Authority |
-   | Speed | Marginally faster | Slightly slower — negligible with HTTP/2 |
-   | Search ranking | Penalised | `Preferred` by Google |
-   | Required for | — | Payments, logins, HTTP/2, service workers |
-
-   What HTTPS adds
-   ```
-      HTTPS is HTTP running inside a TLS tunnel. It provides three
-      things :
-
-      1. CONFIDENTIALITY - ENCRYPTION
-           Nobody between the browser and the server can read the
-           traffic. Over plain HTTP, anyone on the same Wi-Fi, the
-           ISP, or an attacker at any router can read passwords,
-           card numbers and cookies in plain text.
-
-      2. INTEGRITY
-           The data cannot be MODIFIED in transit without
-           detection. Over HTTP an intermediary can inject
-           advertisements, or alter a downloaded file.
-
-      3. AUTHENTICATION
-           The CERTIFICATE proves the server really is the site it
-           claims to be, because a Certificate Authority has
-           verified it. This is what prevents a fake bank site
-           from impersonating the real one.
-   ```
-
-   How the TLS handshake works
-   ```
-   The TLS handshake that turns HTTP into HTTPS
-
-   Browser                                               Server
-      |                                                     |
-      |--- 1. ClientHello ----------------------------------|
-      |      TLS versions + cipher suites I support         |
-      |                                                     |
-      |<-- 2. ServerHello + CERTIFICATE --------------------|
-      |      chosen cipher + the server's public key,       |
-      |      signed by a trusted CA                         |
-      |                                                     |
-      | 3. verify the certificate                           |
-      |    - signed by a CA I trust?                        |
-      |    - not expired? not revoked?                      |
-      |    - does the name match the site I asked for?      |
-      |                                                     |
-      |--- 4. key exchange --------------------------------->|
-      |      both sides now derive the SAME session key      |
-      |                                                     |
-      |<== 5. encrypted application data (AES) ============>|
-      |      URL, headers, cookies, form data, response      |
-
-   An eavesdropper still sees : the IP address, the server name (SNI),
-                                the timing and the volume of traffic.
-   An eavesdropper CANNOT see : the URL path, headers, cookies, passwords,
-                                form data or the response body.
-   ```
-   ```
-      1. The browser asks for a secure connection and lists the
-         TLS versions and ciphers it supports.
-      2. The server replies with its CERTIFICATE, which contains
-         its PUBLIC KEY.
-      3. The browser VERIFIES the certificate - is it signed by a
-         trusted CA, is it for this domain, has it expired ?
-      4. A SESSION KEY is agreed, protected by the server's public
-         key.
-      5. Everything after that is encrypted with the SYMMETRIC
-         session key, which is far faster than public-key
-         encryption.
-
-      So HTTPS uses ASYMMETRIC encryption to agree a key, and then
-      SYMMETRIC encryption for the data. This is the point most
-      often asked.
-   ```
-
-   What HTTPS does and does not protect
-   ```
-      ENCRYPTED
-           the URL PATH and query string
-           the request and response BODIES
-           all HEADERS, including cookies
-
-      NOT HIDDEN
-           the DOMAIN NAME - visible through DNS and SNI, so an
-                observer knows you visited bank.com, but not which
-                page
-           the IP ADDRESS
-           the SIZE and TIMING of the traffic
-   ```
-   - Two points that are widely misunderstood. First, `HTTPS does not mean the site is trustworthy` — it means the connection is private and the domain is verified. A phishing site can obtain a free certificate and show a padlock, so the padlock proves `who you are talking to`, not `that they are honest`. Second, `HTTPS is now effectively mandatory`: browsers mark HTTP pages "Not secure", `HTTP/2`, geolocation and service workers refuse to work without it, and free certificates from `Let's Encrypt` remove the old cost objection entirely.
-   - The related mechanism worth naming: `HSTS` (HTTP Strict Transport Security), a response header that tells the browser to use HTTPS for that domain in future and refuse to fall back — closing the window in which a first plain-HTTP request could be intercepted.
-
-   The same protocol, one layer added
-   ![The HTTP request-response cycle between a browser and a web server](images/http-request-response.webp)
-
-   *HTTPS **is** HTTP — with TLS underneath it. The request and response are encrypted, the server's certificate proves its identity, and the default port moves from **80** to **443**. (Diagram: GeeksforGeeks, "HTTP Full Form".)*
-
-## 8. What is cookie? What is its purpose? *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 CMPCT 637 (ET: N/A)]*
-
-Answer: What a cookie is
-   - A `cookie` is a small piece of data — a name and a value, usually under `4 KB` — that a web server sends to the browser, and that the browser then `stores and sends back with every subsequent request` to that site.
-   ```
-      HOW IT WORKS
-
-      1. The server sends it in a response header :
-           Set-Cookie: sessionId=abc123; Path=/; HttpOnly; Secure
-
-      2. The browser STORES it.
-
-      3. On every later request to that site the browser sends it
-         back AUTOMATICALLY :
-           Cookie: sessionId=abc123
-
-      The programmer does nothing at step 3 - the browser attaches
-      it by itself. That automatic behaviour is the whole point of
-      a cookie, and it is also the reason CSRF attacks are
-      possible.
-   ```
-
-   Its purpose
-   ```
-      1. SESSION MANAGEMENT - the main purpose
-           HTTP is STATELESS : each request is independent and the
-           server remembers nothing. A cookie carrying a SESSION ID
-           is what lets the server recognise the same user across
-           requests - so a login persists from page to page.
-           Without cookies, a user would be logged out on every
-           click.
-
-      2. PERSONALISATION
-           Language , theme , currency , font size , "last viewed"
-           items - remembered between visits.
-
-      3. TRACKING AND ANALYTICS
-           Counting visitors, measuring how long they stay, and
-           which pages they read. THIRD-PARTY cookies follow a user
-           across different sites for advertising - which is why
-           consent banners exist and why browsers now block them.
-
-      4. SHOPPING CART
-           Keeping items in the cart for a visitor who has not
-           logged in.
-
-      5. "REMEMBER ME"
-           A long-lived cookie so the user need not log in again.
-   ```
-
-   Types of cookie
-   ```
-      BY LIFETIME
-        SESSION cookie     no Expires attribute. Deleted when the
-             browser closes. Used for the login session.
-        PERSISTENT cookie  has Expires or Max-Age. Survives a
-             restart. Used for preferences and "remember me".
-
-      BY ORIGIN
-        FIRST-PARTY   set by the site being visited.
-        THIRD-PARTY   set by another domain whose content the page
-             includes - an advertiser. Now blocked by default in
-             most browsers.
-   ```
-
-   The security attributes — the part that matters
-   ```
-      Set-Cookie: sessionId=abc123; HttpOnly; Secure;
-                  SameSite=Strict; Path=/; Max-Age=3600
-
-      HttpOnly     JAVASCRIPT CANNOT READ IT. This is what limits
-           the damage of an XSS flaw - a stolen script cannot read
-           document.cookie and take the session.
-
-      Secure       sent ONLY over HTTPS, never over plain HTTP.
-
-      SameSite     Strict | Lax | None. Controls whether the cookie
-           is sent on a request coming from ANOTHER SITE, which is
-           the main defence against CSRF.
-
-      Path , Domain   limit which URLs and hosts receive it.
-      Max-Age / Expires   when it should be deleted.
-   ```
-
-   Reading and writing a cookie
-   ```javascript
-      // JavaScript
-      document.cookie = "theme=dark; max-age=86400; path=/";
-      console.log(document.cookie);   // all readable cookies
-   ```
-   ```php
-      // PHP
-      setcookie("theme", "dark", time() + 86400, "/");
-      echo $_COOKIE["theme"];
-   ```
-
-   The limits and cautions
-   ```
-      SIZE      about 4 KB per cookie , and roughly 20 to 50
-           cookies per domain
-      OVERHEAD  every cookie is sent with EVERY request to that
-           domain, including requests for images and stylesheets -
-           so large cookies slow the site down
-      NOT SECURE STORAGE  a cookie is stored in plain text on the
-           user's machine and can be read and edited by the user.
-           NEVER store a password, a card number or an amount in a
-           cookie, and never trust its value without verifying it
-           on the server
-      PRIVACY   the user may delete or block cookies at any time,
-           so the application must cope with their absence
-   ```
-   - The distinction from `Web Storage`: `localStorage` and `sessionStorage` hold far more (5–10 MB) and are `never sent to the server`. That makes them better for client-side preferences, but useless for session authentication — only a `cookie` is transmitted automatically, and only a cookie can be marked `HttpOnly`, which is exactly why sessions still use cookies.
-
-## 9. (c) Explain the difference between Stateless and Stateful protocols. Which type of protocol http is? *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CMPCT 885-886 (ET: N/A)]*
-
-Answer: Stateless and stateful protocols
-
-   | Point | Stateless protocol | Stateful protocol |
-   |---|---|---|
-   | Server memory | Remembers `nothing` between requests | `Remembers` the client's state |
-   | Each request | `Independent` and self-contained | Depends on `earlier` requests |
-   | Server resources | `Low` — nothing stored per client | `High` — a session is held per client |
-   | Scalability | `Excellent` — any server can serve any request | `Poor` — the client is tied to one server |
-   | Crash recovery | `Easy` — nothing was lost | Hard — the session state is lost |
-   | Complexity | `Simple` | Complex |
-   | Examples | `HTTP`, HTTPS, UDP, DNS, IP | `FTP`, Telnet, SSH, TCP, SMTP |
-
-   Stateless
-   ```
-      Every request must carry EVERYTHING the server needs. The
-      server answers it and FORGETS the client completely.
-
-      Request 1 : "give me page A"     -> served , forgotten
-      Request 2 : "give me page B"     -> served , forgotten
-                                          (the server does not know
-                                           this is the same client)
-
-      ADVANTAGES
-        any server in a cluster can answer any request - so a LOAD
-             BALANCER can send requests anywhere, and servers can
-             be added freely
-        no memory is consumed per client
-        a server crash loses nothing
-        requests can be CACHED
-
-      DISADVANTAGE
-        the client must resend its identity every time, so more
-        data travels with each request
-   ```
-
-   Stateful
-   ```
-      The server keeps a RECORD of the conversation, so a request
-      can depend on what came before.
-
-      FTP example :
-           USER rahim          -> the server remembers the user
-           PASS secret         -> now authenticated
-           CWD /reports        -> the server remembers the CURRENT
-                                  DIRECTORY
-           GET data.csv        -> fetched FROM that directory
-
-      The GET only makes sense because the server remembered the
-      earlier commands. That memory IS the state.
-   ```
-
-   Which type is HTTP?
-   ```
-      HTTP IS A STATELESS PROTOCOL.
-
-      Each HTTP request is independent and complete in itself. The
-      server does not, by the protocol, remember anything about a
-      previous request from the same browser.
-   ```
-   - Why HTTP was designed that way: the web had to serve an unbounded number of clients from a limited number of servers. Statelessness is what makes that possible — any server can answer any request, load balancing is trivial, and no memory is consumed for a visitor who has gone away.
-
-   How state is added on top of a stateless HTTP
-   ```
-      Since login and shopping carts obviously DO need state, it is
-      layered ON TOP of the protocol rather than built into it :
-
-      COOKIES         a small value the browser returns with every
-           request. The commonest mechanism.
-      SESSIONS        the server stores the data and gives the
-           browser only a SESSION ID in a cookie.
-      TOKENS          a JWT held by the client and sent in an
-           Authorization header - stateless on the SERVER, because
-           the token itself carries the identity.
-      HIDDEN FORM FIELDS and URL PARAMETERS
-      localStorage / sessionStorage
-      HTTP KEEP-ALIVE reuses the TCP CONNECTION, but this is
-           transport efficiency, NOT application state.
-   ```
-   ```
-      THE DISTINCTION THAT MATTERS
-
-           THE PROTOCOL is stateless.
-           THE APPLICATION built on it can be stateful.
-
-      Saying "HTTP is stateful because of cookies" is wrong.
-      Cookies are a WORKAROUND that adds state at the application
-      layer ; the protocol itself still treats each request as
-      independent.
-   ```
-   - The modern design preference follows the same logic: `REST` deliberately requires each request to be `self-contained`, because that is what allows a service to be scaled by simply adding servers. `Stateful` protocols such as `FTP` and `SSH` are used where a genuine ongoing session is needed — a file transfer or an interactive shell — and they pay for it in scalability.
-
-   Why HTTP is stateless
-   ![A browser sending an HTTP request and receiving a response, each exchange independent of the last](images/http-request-response.webp)
-
-   *HTTP keeps no memory between requests — every request must carry everything the server needs. Cookies, sessions and tokens exist precisely to bolt state onto a stateless protocol. (Diagram: GeeksforGeeks, "HTTP Full Form".)*
-
-## 10. What is the difference between http session and http cookies? *[NESCO Junior Assistant Manager (ICT) 2021 CMPCT 911 (ET: BUET)]*
-
-Answer: Difference between an HTTP session and HTTP cookies
-
-   | Point | Cookie | Session |
-   |---|---|---|
-   | Stored on | The `client` — the browser | The `server` |
-   | What the client holds | The `actual data` | Only a `session ID` |
-   | Size limit | About `4 KB` | Limited only by server memory or disk |
-   | Lifetime | Until its `Expires` date, or browser close | Until `timeout` or logout — typically 20–30 min |
-   | Security | `Weaker` — the user can read and edit it | `Stronger` — the data never leaves the server |
-   | Readable by the user | `Yes` | `No` |
-   | Survives browser close | Yes, if persistent | `No` — the session cookie is lost |
-   | Server load | `None` | `Consumes` memory per user |
-   | Scalability | Easy | Harder — needs shared session storage |
-   | Data type | `Strings` only | Any object the language supports |
-   | Depends on the other? | No | `Yes` — a session normally needs a cookie for its ID |
-
-   How they work together — the point of the question
-   ```
-      1. The user logs in.
-      2. The SERVER creates a SESSION and stores the data in it :
-                session["user_id"]  = 5
-                session["username"] = "rahim"
-                session["role"]     = "admin"
-      3. The server generates a random SESSION ID :  abc123xyz
-      4. That ID - and ONLY that ID - is sent to the browser IN A
-         COOKIE :
-                Set-Cookie: PHPSESSID=abc123xyz; HttpOnly; Secure
-      5. On every later request the browser returns the cookie :
-                Cookie: PHPSESSID=abc123xyz
-      6. The server looks up abc123xyz and recovers the user's data.
-   ```
-   ```
-   How a session and a cookie work together
-
-   Browser                                           Server
-      |                                                 |
-      |--- POST /login  (username, password) ---------->|
-      |                                                 | verify the credentials,
-      |                                                 | CREATE A SESSION and store
-      |                                                 | the user's data IN SERVER
-      |                                                 | MEMORY or a session store
-      |                                                 |
-      |<-- 200 OK   Set-Cookie: SESSIONID=abc123 -------|
-      |                                                 |
-      | the browser stores ONLY the id "abc123"          |
-      | - no name, no role, no balance                   |
-      |                                                 |
-      |--- GET /dashboard   Cookie: SESSIONID=abc123 -->|
-      |                                                 | look up abc123 in the
-      |                                                 | session store -> finds
-      |                                                 | the user's real data
-      |<-- the personalised page -----------------------|
-
-   COOKIE  : a small file ON THE CLIENT. Here it carries only the id.
-   SESSION : the actual data, held ON THE SERVER, found by that id.
-   ```
-   ```
-      SO THEY ARE NOT ALTERNATIVES.
-
-      The COOKIE is the TRANSPORT - it carries the session ID
-           between browser and server on every request.
-      The SESSION is the STORAGE - the actual data kept on the
-           server.
-
-      A session without a cookie has no way to identify the client ;
-      a cookie without a session can hold only small, non-sensitive
-      values.
-   ```
-
-   Why sensitive data goes in the session, not the cookie
-   ```
-      IN A COOKIE (bad)
-           Set-Cookie: user_id=5; role=admin
-
-           The user can OPEN THE BROWSER'S DEVELOPER TOOLS and
-           change role=admin to anything they like. The next
-           request arrives claiming to be an administrator.
-
-      IN A SESSION (correct)
-           Set-Cookie: PHPSESSID=abc123xyz
-
-           The ID is a random string that means nothing on its own.
-           The role is held on the SERVER, where the user cannot
-           reach it. Changing the cookie only produces an invalid
-           session ID.
-   ```
-
-   The code
-   ```php
-      // SESSION - PHP
-      session_start();
-      $_SESSION["user_id"] = 5;         // stored on the SERVER
-      echo $_SESSION["user_id"];
-      session_destroy();                // logout
-
-      // COOKIE - PHP
-      setcookie("theme", "dark", time() + 86400, "/");
-      echo $_COOKIE["theme"];           // stored in the BROWSER
-   ```
-
-   Which to use for what
-   ```
-      USE A COOKIE for
-           small, non-sensitive preferences - theme, language,
-           "remember me", "do not show this banner again"
-           anything that must survive the browser closing
-
-      USE A SESSION for
-           the logged-in user's identity and role
-           anything SENSITIVE
-           anything larger than 4 KB
-           a shopping cart for a logged-in user
-   ```
-   - Two security attributes the session cookie must carry: `HttpOnly`, so JavaScript cannot read it — this is what limits the damage of an XSS flaw — and `Secure`, so it is sent only over HTTPS. Adding `SameSite=Strict` is the main defence against `CSRF`.
-   - The scalability problem worth naming: because the session lives on `one` server, a load balancer must send that user's requests back to the same machine (`sticky sessions`), or the sessions must be held in shared storage such as `Redis`. The alternative modern approach is a `JWT` — a signed token the client holds, which carries the identity itself, so the server keeps no session at all.
-
-## 11. It is a small price of data stored on a user's computer by the web browser while browsing a website. What we are talking about? *[Sadharan Bima Corporation Programmer/ Assistant Programmer/Assistant Maintenance Engineer 2020 CMPCT 1002 (ET: DU)], [BSEC Assistant Director (MIS) 2021 CMPCT 938 (ET: IBA)]*
-
-Answer: The answer is a `cookie` — more precisely an `HTTP cookie`, also called a web cookie or browser cookie.
-    ```
-       DEFINITION
-       A cookie is a small piece of data - typically under 4 KB -
-       that a website sends to the browser, and that the browser
-       STORES ON THE USER'S COMPUTER and sends back with every
-       subsequent request to that site.
-    ```
-
-    How it works
-    ```
-       1. The server sends it in a response header :
-            Set-Cookie: sessionId=abc123; Path=/; HttpOnly; Secure
-
-       2. The BROWSER STORES IT on the user's machine.
-
-       3. On every later request to that site the browser returns it
-          AUTOMATICALLY :
-            Cookie: sessionId=abc123
-
-       Step 3 needs no code at all - the browser attaches it by
-       itself. That automatic behaviour is the point of a cookie,
-       and it is also why CSRF attacks are possible.
-    ```
-
-    What cookies are used for
-    ```
-       SESSION MANAGEMENT   the main purpose. HTTP is STATELESS, so
-            a cookie carrying a SESSION ID is what lets the server
-            recognise the same user across requests - which is what
-            keeps a login alive from page to page.
-       PERSONALISATION      language , theme , currency , font size
-       TRACKING and ANALYTICS   visitor counts , time on site ;
-            THIRD-PARTY cookies follow a user across different sites
-            for advertising
-       SHOPPING CART        for a visitor who has not logged in
-       "REMEMBER ME"        a long-lived cookie so the user need not
-            log in again
-    ```
-
-    Types
-    ```
-       BY LIFETIME
-         SESSION cookie     no expiry date ; deleted when the
-              browser closes
-         PERSISTENT cookie  has Expires or Max-Age ; survives a
-              restart
-
-       BY ORIGIN
-         FIRST-PARTY   set by the site being visited
-         THIRD-PARTY   set by another domain included in the page -
-              an advertiser. Now blocked by default in most browsers
-    ```
-
-    The security attributes
-    ```
-       Set-Cookie: sessionId=abc123; HttpOnly; Secure;
-                   SameSite=Strict; Max-Age=3600
-
-       HttpOnly   JavaScript CANNOT read it - this limits the damage
-            of an XSS flaw
-       Secure     sent only over HTTPS
-       SameSite   controls whether it is sent on a request from
-            another site - the main CSRF defence
-    ```
-
-    The related terms, so the answer is not confused with them
-    ```
-       COOKIE          up to ~4 KB , SENT TO THE SERVER with every
-            request , has an expiry date
-       localStorage    5-10 MB , NEVER sent to the server ,
-            no expiry
-       sessionStorage  5-10 MB , never sent , cleared when the TAB
-            closes
-       CACHE           stored copies of FILES - images, CSS - not
-            key-value data
-       SESSION         the data itself, stored ON THE SERVER ; the
-            cookie only carries its ID
-    ```
-    - If the question's wording — "stored on a user's computer by the web browser while browsing a website" — is matched term by term: `stored on the user's computer` and `by the browser` rule out a session, which lives on the server; `small piece of data` rules out the cache, which holds whole files. The answer is a `cookie`.
-
-# Web Services & APIs (SOAP vs REST) (8)
-
-## 1. What is API? *[BCC Assistant Programmer 18.10.2025 CMPCT 1442 (ET: BCC)]*
-
-Answer: What an API is
-   - `API` stands for `Application Programming Interface`. It is a defined set of rules through which `one piece of software communicates with another` — stating what requests may be made, in what format, and what will be returned, while `hiding how the work is done`.
-   ```
-      An API is a CONTRACT. The caller needs to know only WHAT to
-      send and WHAT comes back, never HOW it is produced. The
-      provider may rewrite the internals completely, and as long as
-      the contract holds, nothing breaks.
-   ```
-
-   The analogy
-   ```
-      You (client)  ->  the WAITER (API)  ->  the KITCHEN (server)
-
-      You order from the MENU in the expected form. You never enter
-      the kitchen. Change the chef or the recipe - the menu still
-      works.
-   ```
-
-   Example
-   ```
-      REQUEST
-           GET https://api.weather.com/v1/current?city=Dhaka
-           Authorization: Bearer <api-key>
-
-      RESPONSE
-           { "city": "Dhaka", "temperature": 32, "humidity": 78 }
-
-      The application shows 32 degrees, knowing nothing about how
-      the figure was obtained.
-   ```
-
-   Types
-   ```
-      WEB API      over HTTP , between systems : REST , SOAP ,
-                   GraphQL
-      LIBRARY API  the functions a library exposes : printf() ,
-                   ArrayList
-      OS API       system calls : open() , read() , Win32
-      DATABASE API JDBC , ODBC
-      HARDWARE API a device driver interface
-   ```
-
-   Why APIs are used
-   ```
-      REUSE          use a service someone else built
-      ABSTRACTION    the internals may change without breaking the
-           caller
-      INTEGRATION    systems in different languages, written by
-           different companies, work together
-      SECURITY       only what the API exposes is reachable ; the
-           database is never touched directly
-      PARALLEL WORK  front-end and back-end teams agree the
-           interface first, then work at the same time
-   ```
-
-   Everyday examples
-   ```
-      Google Maps API      a map inside another application
-      bKash / SSLCOMMERZ   taking a payment without handling card
-           data
-      NID verification     a bank checking an applicant's NID
-      SMS gateway          sending an OTP
-      Facebook Login       signing in without storing a password
-   ```
-   - The security point worth stating: an API endpoint is a `public URL`. Anyone can call it directly with `curl`, without your application, so `authentication` (an API key or `OAuth 2.0`), `authorisation`, `input validation` and `rate limiting` all have to be enforced on the `server`.
-
-   What an API does
-   ![A client application sending an HTTP request to a REST API endpoint on a server, which returns the requested data as JSON](images/rest-api-gfg.webp)
-
-   *An **API** is a contract between two pieces of software: "send me a request in this shape and I will send back a response in that shape." The caller never sees the database or the code behind it — only the agreed interface. (Diagram: GeeksforGeeks, "REST API Introduction".)*
-
-## 2. What are SOAP and RESTful APIs in web services? State one main difference between SOAP and REST in terms of how they exchange data. *[Combined Bank Senior Officer (IT) 17.10.2025 CMPCT 1426 (ET: E-Zone)]*
-
-Answer: What SOAP is
-   - `SOAP (Simple Object Access Protocol)` is a `protocol` for exchanging structured messages between applications. Every message is an `XML envelope` with a strictly defined format, and the service is described by a `WSDL` file.
-   ```xml
-      <?xml version="1.0"?>
-      <soap:Envelope
-          xmlns:soap="http://www.w3.org/2003/05/soap-envelope">
-          <soap:Header>
-              <auth:Credentials>...</auth:Credentials>
-          </soap:Header>
-          <soap:Body>
-              <getBalance>
-                  <accountNo>1234567890</accountNo>
-              </getBalance>
-          </soap:Body>
-      </soap:Envelope>
-   ```
-
-   What a RESTful API is
-   - `REST (Representational State Transfer)` is an `architectural style`, not a protocol. Resources are identified by `URLs`, and the standard `HTTP methods` operate on them. The data is usually `JSON`.
-   ```
-      GET    /api/accounts/1234567890            read it
-      POST   /api/accounts                       create one
-      PUT    /api/accounts/1234567890            replace it
-      PATCH  /api/accounts/1234567890            update part of it
-      DELETE /api/accounts/1234567890            delete it
-
-      Response :
-           { "accountNo": "1234567890",
-             "balance": 45000,
-             "currency": "BDT" }
-   ```
-
-   The one main difference in how they exchange data
-   ```
-      SOAP  must use XML, wrapped in a mandatory SOAP ENVELOPE with
-            a Header and a Body, and the format is fixed by the
-            WSDL contract.
-
-      REST  can use ANY format - JSON , XML , plain text , HTML -
-            and JSON is normal in practice. There is no envelope :
-            the data is sent as the plain HTTP body.
-   ```
-   - Stated in one sentence: `SOAP is XML-only inside a rigid envelope; REST sends plain data — usually JSON — in the HTTP body with no envelope at all`. That is why a REST response is a fraction of the size of the equivalent SOAP response, and why REST is the choice for mobile applications and public web APIs.
-
-   The fuller comparison
-
-   | Point | SOAP | REST |
-   |---|---|---|
-   | Nature | A `protocol`, with strict rules | An architectural `style` |
-   | Data format | `XML` only | `JSON`, XML, text — usually JSON |
-   | Envelope | `Required` | None |
-   | Message size | `Large` — verbose | `Small` |
-   | Transport | HTTP, SMTP, TCP, JMS | `HTTP only` |
-   | Contract | `WSDL` — formal and machine-readable | OpenAPI / Swagger, optional |
-   | Operations | Named methods — `getBalance()` | `HTTP verbs` on URLs |
-   | Caching | Not cacheable | `GET is cacheable` |
-   | Security | `WS-Security` — message-level, end to end | HTTPS/TLS, OAuth 2.0 — transport-level |
-   | Transactions | `Built in` — WS-AtomicTransaction | Not built in |
-   | Error reporting | A `SOAP Fault` element | `HTTP status codes` |
-   | Learning curve | `Steep` | Gentle |
-
-   Where each is used
-   ```
-      SOAP is still used where the requirements are formal :
-           BANKING and payment systems - ISO 20022 messaging
-           telecom provisioning
-           government and enterprise integration
-           anywhere ACID TRANSACTIONS, message-level security or a
-                guaranteed contract is required
-
-      REST is used almost everywhere else :
-           public web APIs , mobile application back ends ,
-           microservices , cloud services
-   ```
-   - The reason banks still run SOAP: `WS-Security` signs and encrypts the `message` rather than the connection, so it stays protected as it passes through intermediaries, and `WS-AtomicTransaction` gives a distributed two-phase commit. REST has no equivalent of either, and for a funds transfer crossing several systems those guarantees are what matter.
-
-## 3. What is an API? *[BBA Assistant Programmer 12.07.2025 CMPCT 1432 (ET: BUET)]*
-
-Answer: What an API is
-   - `API` stands for `Application Programming Interface`. It is a defined set of rules through which `one piece of software communicates with another` — stating what requests may be made, in what format, and what will be returned, while `hiding how the work is done`.
-   ```
-      An API is a CONTRACT. The caller needs to know only WHAT to
-      send and WHAT comes back, never HOW it is computed. The
-      provider may rewrite the internals entirely and, as long as
-      the contract holds, nothing breaks.
-   ```
-
-   The restaurant analogy
-   ```
-      You (the client)  ->  the WAITER (the API)  ->  the KITCHEN
-                                                      (the server)
-
-      You order from the MENU in the expected form. You never enter
-      the kitchen or learn the recipes. Change the chef or the
-      stove - the menu still works.
-   ```
-
-   Example
-   ```
-      REQUEST
-           GET https://api.exchangerate.com/v1/latest?base=USD
-           Authorization: Bearer <api-key>
-
-      RESPONSE
-           {
-             "base": "USD",
-             "date": "2026-09-04",
-             "rates": { "BDT": 121.50, "EUR": 0.92 }
-           }
-
-      The application displays the rate. It has no idea which
-      markets were consulted or how the figure was derived.
-   ```
-
-   Types of API
-   ```
-      WEB API      over HTTP , between systems : REST , SOAP ,
-                   GraphQL
-      LIBRARY API  the functions a library exposes : printf() ,
-                   ArrayList
-      OS API       system calls : open() , read() , Win32
-      DATABASE API JDBC , ODBC
-      HARDWARE API a device driver interface
-   ```
-   ```
-      BY ACCESS
-        PUBLIC / OPEN    anyone may use it - Google Maps
-        PARTNER          only for approved business partners
-        PRIVATE          internal to one organisation
-        COMPOSITE        one call that combines several services
-   ```
-
-   Why APIs are used
-   ```
-      REUSE          use a service someone else built
-      ABSTRACTION    the internals can change without breaking the
-           caller
-      INTEGRATION    systems in different languages, by different
-           companies, can work together
-      SECURITY       only what the API exposes is reachable ; the
-           database is never touched directly
-      PARALLEL WORK  front-end and back-end teams agree the
-           interface first, then work simultaneously
-   ```
-
-   Everyday examples
-   ```
-      Google Maps API        a map inside another application
-      bKash / SSLCOMMERZ     taking a payment without handling card
-           data
-      NID verification API   a bank checking an applicant's NID
-      SMS gateway API        sending an OTP
-      Facebook Login         signing in without storing a password
-   ```
-   - The security point that must be stated: an API endpoint is a `public URL`. Anyone can call it directly with `curl`, without your application. So `authentication` (an API key or `OAuth 2.0`), `authorisation`, `input validation` and `rate limiting` all have to be enforced `on the server` — the fact that only your own app is meant to call it proves nothing.
-
-## 4. Write difference between REST API and SOAP API. *[BKSP Assistant Programmer 13.07.2024 CMPCT 1460 (ET: N/A)]*
-
-Answer: Difference between a REST API and a SOAP API
-
-   | Point | SOAP API | REST API |
-   |---|---|---|
-   | Full form | `Simple Object Access Protocol` | `Representational State Transfer` |
-   | Nature | A `protocol` with strict rules | An architectural `style` |
-   | Data format | `XML` only | `JSON`, XML, text — usually JSON |
-   | Envelope | `Required` — Header and Body | `None` |
-   | Message size | `Large` — verbose | `Small` |
-   | Transport | HTTP, SMTP, TCP, JMS | `HTTP only` |
-   | Contract | `WSDL` — formal, machine-readable | OpenAPI / Swagger, optional |
-   | Operations | Named methods — `getBalance()` | `HTTP verbs` on resource URLs |
-   | Caching | `Not cacheable` | `GET is cacheable` |
-   | Security | `WS-Security` — message-level, end to end | HTTPS/TLS, OAuth 2.0 — transport-level |
-   | Transactions | `Built in` — WS-AtomicTransaction | Not built in |
-   | Errors reported by | A `SOAP Fault` element | `HTTP status codes` |
-   | Statelessness | Can be stateful | `Stateless` by design |
-   | Performance | Slower — XML parsing | `Faster` |
-   | Learning curve | `Steep` | Gentle |
-   | Browser-friendly | No | `Yes` — callable from JavaScript |
-
-   SOAP — a request
-   ```xml
-      POST /BankService HTTP/1.1
-      Content-Type: text/xml
-
-      <?xml version="1.0"?>
-      <soap:Envelope
-          xmlns:soap="http://www.w3.org/2003/05/soap-envelope">
-          <soap:Header>
-              <auth:Credentials>...</auth:Credentials>
-          </soap:Header>
-          <soap:Body>
-              <getBalance>
-                  <accountNo>1234567890</accountNo>
-              </getBalance>
-          </soap:Body>
-      </soap:Envelope>
-   ```
-
-   REST — the same operation
-   ```
-      GET /api/accounts/1234567890 HTTP/1.1
-      Authorization: Bearer <token>
-
-      RESPONSE
-      { "accountNo": "1234567890", "balance": 45000,
-        "currency": "BDT" }
-   ```
-   ```
-      THE FULL SET OF REST OPERATIONS
-
-      GET    /api/accounts          list them
-      GET    /api/accounts/123      read one
-      POST   /api/accounts          create one
-      PUT    /api/accounts/123      replace it
-      PATCH  /api/accounts/123      update part of it
-      DELETE /api/accounts/123      delete it
-
-      The URL names the RESOURCE ; the HTTP VERB names the action.
-      A URL such as /api/getAccount?id=123 is a common mistake -
-      it puts the verb in the URL, which is not REST.
-   ```
-
-   Where each is used
-   ```
-      SOAP is still used where the requirements are formal :
-           BANKING and payment systems - ISO 20022 messaging
-           telecom provisioning
-           government and enterprise integration
-           anywhere ACID TRANSACTIONS, message-level security or a
-                guaranteed machine-readable contract is required
-
-      REST is used almost everywhere else :
-           public web APIs , mobile back ends , microservices ,
-           cloud services , anything called from a browser
-   ```
-   - Why banks still run SOAP: `WS-Security` signs and encrypts the `message` itself rather than the connection, so it remains protected while passing through intermediaries; and `WS-AtomicTransaction` provides a distributed two-phase commit. REST has no equivalent of either, and for a funds transfer crossing several systems those guarantees are the whole point.
-   - The third option worth naming: `GraphQL`, where the client specifies exactly which fields it wants in a single request. It removes REST's problems of `over-fetching` (receiving fields you do not need) and `under-fetching` (having to make several calls), at the cost of losing simple HTTP caching.
-
-   REST in one picture
-   ![A REST API exchange: an HTTP request naming a resource and a method, and a JSON response returned by the server](images/rest-api-gfg.webp)
-
-   ***REST** is an architectural style over plain HTTP — resources in the URL, verbs as HTTP methods (GET, POST, PUT, DELETE), usually JSON, stateless, light. **SOAP** is a strict protocol — XML only, a WSDL contract, built-in standards for security and transactions, heavier but stronger guarantees. (Diagram: GeeksforGeeks, "REST API Introduction".)*
-
-## 5. What is API? Explain with example. *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 679 (ET: N/A)]*
-
-Answer: What an API is
-   - `API` stands for `Application Programming Interface`. It is a defined set of rules through which `one piece of software talks to another` — stating what requests may be made, in what format, and what will be returned, while `hiding how the work is done`.
-   ```
-      An API is a CONTRACT. The caller needs to know only WHAT to
-      send and WHAT comes back, never HOW it is produced. The
-      provider may rewrite the internals completely and, as long as
-      the contract holds, nothing breaks.
-   ```
-
-   The analogy
-   ```
-      A RESTAURANT
-
-           You (client) -> the WAITER (API) -> the KITCHEN (server)
-
-      You order from the MENU in the expected form. You never enter
-      the kitchen or learn the recipes. Change the chef, the stove
-      or the recipe - the menu still works.
-   ```
-
-   Example 1 — a payment gateway API, the case a bank exam wants
-   ```
-      An e-commerce site must take payment by bKash. It does NOT
-      build a payment system ; it CALLS the bKash API.
-
-      REQUEST
-           POST https://api.bkash.com/v1/payment/create
-           Authorization: Bearer <token>
-           Content-Type: application/json
-
-           {
-             "amount": 1500,
-             "currency": "BDT",
-             "merchantInvoiceNumber": "INV-2026-0912"
-           }
-
-      RESPONSE
-           {
-             "paymentID": "TR0011abc456",
-             "bkashURL": "https://pay.bkash.com/TR0011abc456",
-             "status": "Initiated"
-           }
-
-      The site redirects the customer to bkashURL. The customer
-      enters their PIN ON BKASH'S OWN PAGE, so the shop never sees
-      it. When payment completes, bKash calls the shop back.
-
-      WHAT THE API GAVE
-        the shop handles NO PIN and NO card data - so it needs no
-             PCI-DSS certification for them
-        bKash can change its internal system freely
-        the shop wrote no payment logic at all
-   ```
-
-   Example 2 — a library API
-   ```java
-      // Java Collections API
-      List<String> names = new ArrayList<>();
-      names.add("Rahim");            // an API method
-      names.sort(null);              // another
-      int n = names.size();
-
-      You call add() without knowing whether an ArrayList uses an
-      array, how it grows, or how the sort is implemented. The
-      METHOD SIGNATURES are the API.
-   ```
-
-   Example 3 — a weather API
-   ```
-      REQUEST   GET https://api.weather.com/v1/current?city=Dhaka
-
-      RESPONSE  { "city": "Dhaka", "temperature": 32,
-                  "humidity": 78 }
-
-      The application shows 32 degrees. It has no idea where the
-      satellites are or how the forecast is computed.
-   ```
-
-   Types of API
-   ```
-      WEB API      over HTTP : REST , SOAP , GraphQL
-      LIBRARY API  the functions a library exposes
-      OS API       system calls : open() , read() , Win32
-      DATABASE API JDBC , ODBC
-      HARDWARE API a device driver interface
-   ```
-
-   Why APIs are used
-   ```
-      REUSE          use a service someone else built
-      ABSTRACTION    the internals may change without breaking the
-           caller
-      INTEGRATION    different languages, different companies, one
-           working system
-      SECURITY       only what the API exposes is reachable
-      PARALLEL WORK  front-end and back-end teams agree the
-           interface, then work simultaneously
-   ```
-   - The security point: an API endpoint is a `public URL`. Anyone can call it directly with `curl`, without your application, so `authentication` (an API key or `OAuth 2.0`), `authorisation`, `input validation` and `rate limiting` must all be enforced on the `server`.
-
-   An API in action
-   ![A client calling a REST endpoint over HTTP and receiving a JSON response from the server](images/rest-api-gfg.webp)
-
-   *A everyday example: a weather app calls `GET /weather?city=Dhaka` on a weather service and receives `{"temp": 31, "humidity": 78}`. The app knows nothing about how that number was produced. (Diagram: GeeksforGeeks, "REST API Introduction".)*
-
-## 6. What is the two prime advantages of RESTful API? *[Pubali Bank Limited; Assistant Engineer (SD) 2022 CMPCT 756 (ET: N/A)]*
-
-Answer: The two prime advantages of a RESTful API are `statelessness`, which gives scalability, and its `uniform interface over standard HTTP`, which gives simplicity and interoperability.
-
-   1. Statelessness — and therefore scalability
-   ```
-      Every request carries EVERYTHING the server needs. The server
-      stores NO session for the client and forgets it immediately
-      after answering.
-
-      WHY THIS IS THE PRIME ADVANTAGE
-
-           Request 1 -> may be answered by SERVER A
-           Request 2 -> may be answered by SERVER B
-           Request 3 -> may be answered by SERVER C
-
-           None of them needs to know what the others did.
-
-      CONSEQUENCES
-        a LOAD BALANCER may send any request to any server -
-             no sticky sessions, no shared session store
-        capacity is increased by simply ADDING SERVERS -
-             HORIZONTAL SCALING
-        a server crash loses NOTHING, because it held nothing
-        responses to GET are CACHEABLE, so a CDN or a proxy can
-             answer without touching the server at all
-        no memory is consumed for a client who has gone away
-
-      This is why REST underpins large-scale services. A stateful
-      design ties each user to one machine, and that is what limits
-      how far it can grow.
-   ```
-
-   2. A uniform interface over standard HTTP — simplicity and interoperability
-   ```
-      REST uses what the web already has : URLs to name resources,
-      and the standard HTTP VERBS to act on them.
-
-           GET    /api/accounts/123     read
-           POST   /api/accounts         create
-           PUT    /api/accounts/123     replace
-           PATCH  /api/accounts/123     update part
-           DELETE /api/accounts/123     delete
-
-      Plus standard HTTP STATUS CODES for the outcome :
-           200 OK , 201 Created , 400 Bad Request ,
-           401 Unauthorized , 404 Not Found , 500 Server Error
-
-      CONSEQUENCES
-        ANY client in ANY language can call it - a browser, a
-             mobile app, a Python script, curl
-        no special library and no WSDL contract is needed
-        it is testable from a browser address bar
-        JSON keeps the payload SMALL, which matters on a mobile
-             network
-        it uses HTTP CACHING, PROXIES and COMPRESSION for free,
-             because it is ordinary HTTP
-        a new developer can learn the whole API from a few example
-             URLs
-   ```
-
-   The other advantages, in brief
-   ```
-      LIGHTWEIGHT      JSON instead of a verbose XML envelope, so
-           a REST response is a fraction of the SOAP equivalent
-      LANGUAGE and PLATFORM INDEPENDENT
-      SEPARATION of CLIENT and SERVER - either may be rewritten
-           independently
-      LAYERED - a gateway, a cache or a load balancer may sit
-           between client and server without either knowing
-      EASY TO EVOLVE - a new resource is a new URL
-   ```
-
-   What REST does not provide, and should be mentioned
-   ```
-      NO BUILT-IN TRANSACTIONS   there is no equivalent of
-           WS-AtomicTransaction, so a multi-step operation
-           spanning services must be handled by the application
-      TRANSPORT-LEVEL SECURITY ONLY   HTTPS protects the
-           CONNECTION ; SOAP's WS-Security protects the MESSAGE,
-           so it stays protected through intermediaries
-      NO FORMAL CONTRACT by default - OpenAPI or Swagger has to be
-           added
-      OVER-FETCHING and UNDER-FETCHING - a fixed response may
-           return more fields than needed, or force several calls.
-           GraphQL exists to solve exactly this
-   ```
-   - If only `two` are to be named, `statelessness` and the `uniform HTTP interface` are the right answer, because every other benefit follows from them: caching, horizontal scaling and crash resilience all come from statelessness, and language independence, testability and small payloads all come from using plain HTTP and JSON.
-
-   Why REST won on the web
-   ![A client-server REST exchange over HTTP returning JSON](images/rest-api-gfg.webp)
-
-   *Two advantages above all: it is **light and fast** (JSON over ordinary HTTP, no envelope), and it is **stateless and cacheable**, so it scales horizontally without sticky sessions. (Diagram: GeeksforGeeks, "REST API Introduction".)*
-
-## 7. What is API? *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 CMPCT 865 (ET: BUET)]*
-
-Answer: What an API is
-   - `API` stands for `Application Programming Interface`. It is a defined set of rules through which `one piece of software communicates with another` — stating what requests may be made, in what format, and what will be returned, while `hiding how the work is done`.
-   ```
-      An API is a CONTRACT. The caller needs to know only WHAT to
-      send and WHAT comes back, never HOW it is produced. The
-      provider may rewrite the internals completely, and as long as
-      the contract holds, nothing breaks.
-   ```
-
-   The analogy
-   ```
-      You (client)  ->  the WAITER (API)  ->  the KITCHEN (server)
-
-      You order from the MENU in the expected form. You never enter
-      the kitchen. Change the chef or the recipe - the menu still
-      works.
-   ```
-
-   Example
-   ```
-      REQUEST
-           GET https://api.weather.com/v1/current?city=Dhaka
-           Authorization: Bearer <api-key>
-
-      RESPONSE
-           { "city": "Dhaka", "temperature": 32, "humidity": 78 }
-
-      The application shows 32 degrees, knowing nothing about how
-      the figure was obtained.
-   ```
-
-   Types
-   ```
-      WEB API      over HTTP , between systems : REST , SOAP ,
-                   GraphQL
-      LIBRARY API  the functions a library exposes : printf() ,
-                   ArrayList
-      OS API       system calls : open() , read() , Win32
-      DATABASE API JDBC , ODBC
-      HARDWARE API a device driver interface
-   ```
-
-   Why APIs are used
-   ```
-      REUSE          use a service someone else built
-      ABSTRACTION    the internals may change without breaking the
-           caller
-      INTEGRATION    systems in different languages, written by
-           different companies, work together
-      SECURITY       only what the API exposes is reachable ; the
-           database is never touched directly
-      PARALLEL WORK  front-end and back-end teams agree the
-           interface first, then work at the same time
-   ```
-
-   Everyday examples
-   ```
-      Google Maps API      a map inside another application
-      bKash / SSLCOMMERZ   taking a payment without handling card
-           data
-      NID verification     a bank checking an applicant's NID
-      SMS gateway          sending an OTP
-      Facebook Login       signing in without storing a password
-   ```
-   - The security point worth stating: an API endpoint is a `public URL`. Anyone can call it directly with `curl`, without your application, so `authentication` (an API key or `OAuth 2.0`), `authorisation`, `input validation` and `rate limiting` all have to be enforced on the `server`.
-
-## 8. What is SOAP? *[Bangladesh Bank Assistant Programmer 2019 CMPCT 1157 (ET: DU)]*
-
-Answer: What SOAP is
-   - `SOAP` stands for `Simple Object Access Protocol`. It is a `W3C standard protocol` for exchanging structured information between applications. Every message is an `XML document` wrapped in a mandatory `envelope`, and the service is described by a `WSDL` file.
-   ```
-      SOAP is a PROTOCOL, not a style. Its message format, error
-      format and processing rules are all fixed by the standard -
-      which is exactly why it is used where a formal, verifiable
-      contract is required.
-   ```
-
-   The message structure
-   ```xml
-      <?xml version="1.0"?>
-      <soap:Envelope
-          xmlns:soap="http://www.w3.org/2003/05/soap-envelope">
-
-          <soap:Header>
-              <auth:Credentials>
-                  <auth:Username>bankuser</auth:Username>
-                  <auth:Token>xyz789</auth:Token>
-              </auth:Credentials>
-          </soap:Header>
-
-          <soap:Body>
-              <getBalance xmlns="http://bank.example.com/">
-                  <accountNo>1234567890</accountNo>
-              </getBalance>
-          </soap:Body>
-
-      </soap:Envelope>
-   ```
-   ```
-      THE FOUR PARTS
-
-      ENVELOPE   REQUIRED. The root element. It identifies the
-           document as a SOAP message.
-      HEADER     OPTIONAL. Metadata - authentication credentials,
-           transaction IDs, routing information. This is where
-           WS-Security places its signatures.
-      BODY       REQUIRED. The actual request or response data.
-      FAULT      OPTIONAL, inside the Body. The standard error
-           format :
-                <soap:Fault>
-                    <faultcode>soap:Client</faultcode>
-                    <faultstring>Invalid account number</faultstring>
-                </soap:Fault>
-   ```
-
-   The supporting standards
-   ```
-      WSDL  Web Services Description Language
-           An XML file describing every operation, its parameters
-           and its return types. A client STUB can be GENERATED
-           automatically from it, in any language. This is SOAP's
-           real strength - a machine-readable contract.
-
-      UDDI  Universal Description, Discovery and Integration -
-           a directory of services. Largely unused now.
-
-      WS-* the extension family :
-           WS-Security          message-level signing and
-                encryption
-           WS-AtomicTransaction distributed two-phase commit
-           WS-ReliableMessaging guaranteed delivery
-           WS-Addressing        routing information
-   ```
-
-   Features
-   ```
-      PLATFORM and LANGUAGE INDEPENDENT - everything is XML
-      TRANSPORT INDEPENDENT - it can run over HTTP, SMTP, TCP or
-           JMS, unlike REST which is HTTP only
-      EXTENSIBLE through the WS-* standards
-      STRONGLY TYPED - the WSDL fixes every type
-      BUILT-IN ERROR HANDLING through SOAP Fault
-      MESSAGE-LEVEL SECURITY, not merely transport-level
-   ```
-
-   Advantages and disadvantages
-   ```
-      ADVANTAGES
-        a FORMAL, machine-readable CONTRACT (WSDL) , so client code
-             can be generated
-        WS-SECURITY signs and encrypts the MESSAGE itself, so it
-             stays protected through intermediaries - HTTPS only
-             protects the connection
-        BUILT-IN TRANSACTIONS - a genuine two-phase commit across
-             services
-        RELIABLE MESSAGING with guaranteed delivery
-        works over transports other than HTTP
-
-      DISADVANTAGES
-        VERBOSE - the XML envelope makes messages several times
-             larger than the equivalent JSON
-        SLOWER - XML must be parsed
-        COMPLEX - a steep learning curve
-        NOT CACHEABLE
-        awkward to call from a browser or a mobile app
-   ```
-
-   Where it is still used
-   ```
-      BANKING and payment systems - ISO 20022 messaging
-      telecom provisioning
-      government and large enterprise integration
-      anywhere ACID TRANSACTIONS, message-level security or a
-           guaranteed contract is mandatory
-   ```
-   - Why SOAP survives despite REST: for a funds transfer crossing several institutions, `WS-Security` and `WS-AtomicTransaction` provide guarantees REST has no equivalent of. Where those guarantees are not needed — a public web API, a mobile back end, a microservice — `REST` with JSON is smaller, faster and far simpler, which is why it has taken over everywhere else.
-
-# Full Stack & Backend Web Development (8)
+## 17. 5. (a) HTML ও Javascript এর সাহায্যে নিচের টেবিলটির জন্য কোড লিখুন। যেনো "Click Me" অপশনে ক্লিক করলে রেজাল্ট আসে "You Have Passed". *[EGCB Sub-Assistant Engineer (ICT) 2022 (ET: BUET)]*
+
+| **Welcome to Electricity Generation Company of Bangladesh '** <br> **Search Your Result** <br> **[Click Me]** |
+|---|
+
+Answer: (Answered in English, as required for IT topics.) We make a one-cell table with HTML. The `Click Me` button calls a JavaScript function through its `onclick` event, and the function writes "You Have Passed" on the page.
+
+Code
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>EGCB Result</title>
+    <style>
+        table   { border-collapse: collapse; margin: 40px auto; }
+        td      { border: 1px solid black; padding: 12px; text-align: center; }
+        #result { color: green; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+<table>
+    <tr>
+        <td>
+            <b>Welcome to Electricity Generation Company of Bangladesh</b><br><br>
+            <b>Search Your Result</b><br><br>
+            <button type="button" onclick="showResult()">Click Me</button>
+            <p id="result"></p>
+        </td>
+    </tr>
+</table>
+
+<script>
+    function showResult() {
+        document.getElementById("result").textContent = "You Have Passed";
+    }
+</script>
+
+</body>
+</html>
+```
+
+Output after the click
+```
+ +-----------------------------------------------------------+
+ |  Welcome to Electricity Generation Company of Bangladesh  |
+ |                                                           |
+ |                    Search Your Result                     |
+ |                                                           |
+ |                        [Click Me]                         |
+ |                                                           |
+ |                      You Have Passed                      |
+ +-----------------------------------------------------------+
+```
+Before the click, the last line is empty.
+
+How it works
+- `<table>`, `<tr>` and `<td>` make the table, one row and one cell.
+- `<button onclick="showResult()">` runs the function when the user clicks the button.
+- `<p id="result">` is an empty place for the result. The `id` lets JavaScript find it.
+- `document.getElementById("result")` finds that paragraph.
+- `.textContent = "You Have Passed"` puts the text inside it.
+
+Another way: show the result in a pop-up box
+```html
+<button type="button" onclick="alert('You Have Passed')">Click Me</button>
+```
+
+Points to note
+- JavaScript is case-sensitive: `getElementById` is correct, `getElementByID` is wrong.
+- The `id` in HTML and the `id` in JavaScript must be exactly the same.
+- `textContent` is safer than `innerHTML` for plain text.
+- The question prints an extra `'` after "Bangladesh". It is a misprint, so it is left out of the code.
+
+# Full Stack & Backend Web Development (9)
 
 ## 1. A web application has 120,000 users, of whom 20% are active during peak hours. Each active user generates 5 requests per minute. Each application server handles 800 requests per second, and each request generates 2 database queries. Each database server can process 1,000 queries per second. Calculate the minimum number of application and database servers required. *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
@@ -7481,7 +7463,751 @@ Answer: Three-tier architecture of web technology
 
    *Three separate layers, each replaceable without touching the others: **presentation** (what the user sees), **application** (the rules and processing), **data** (storage and retrieval). The browser never talks to the database directly, which is both a security boundary and a scaling boundary. (Diagram: GeeksforGeeks, "Three-Tier Architecture".)*
 
-# CSS & Styling (Inline, Internal, External) (4)
+## 9. ৫. বাখরাবাদের যেকোন গ্রাহকের সকল তথ্য পেতে একটি ওয়েবসাইট বানাতে কি কি Software ও Service এর প্রয়োজন হবে? *[Bakhrabad Gas Distribution Company Limited Sub Assistant Engineer (CSE) 19.11.2021 (ET: BUET)]*
+
+Answer: (Answered in English, as required for IT topics.) To build a website where Bakhrabad Gas staff (or the customer) can see all information of any customer, we need software for the front end, back end and database, plus services such as a domain name, hosting server, SSL certificate, SMS/email and backup. Because the data is private, a secure login and access control are a must.
+
+How the website works
+- A user types a customer number in the browser.
+- The web server runs back-end code that checks the user's login and fetches the customer's record from the database.
+- The page shows the customer's details: name, address, meter number, connection type, bills, payments and dues.
+
+```
+ Browser (HTML/CSS/JS)
+        |  HTTPS (SSL/TLS)
+        v
+ Web server (Nginx / Apache)  --->  Back-end app (PHP-Laravel / Python-Django / Node.js)
+                                          |
+                                          v
+                                 Database server (MySQL / PostgreSQL / Oracle)
+                                 customers, meters, bills, payments
+```
+
+Software needed
+- Front end: `HTML`, `CSS`, `JavaScript` (with a framework such as Bootstrap or React) to build the pages and search forms.
+- Back end: a server-side language and framework, for example `PHP (Laravel)`, `Python (Django)`, `Java (Spring Boot)` or `Node.js`, to handle login, search and reports.
+- Database (DBMS): `MySQL`, `PostgreSQL` or `Oracle` to store customer, meter, billing and payment tables.
+- Web server software: `Apache` or `Nginx` to serve the site.
+- Server operating system: usually `Linux` (Ubuntu, RHEL) or Windows Server.
+- Development tools: a code editor/IDE (VS Code), `Git` for version control, a database tool (phpMyAdmin, pgAdmin).
+- Security software: firewall, antivirus on the server, a web application firewall (WAF).
+
+Services needed
+- Domain name: an address such as `customer.bgdcl.gov.bd`, registered through the domain registrar (BTCL for `.gov.bd`).
+- Hosting / server service: a data-center server, VPS or cloud (for example the National Data Center or a cloud provider) to run the site 24/7.
+- SSL/TLS certificate: gives `https://` so passwords and customer data travel encrypted.
+- Internet bandwidth from an ISP for the server.
+- Authentication service: user login, roles (admin, officer, customer), OTP by SMS for customers.
+- SMS and email gateway: to send bill alerts, OTPs and notices.
+- Payment gateway (optional): to let customers pay gas bills online (bKash, Nagad, cards).
+- Backup and monitoring service: daily database backup and uptime monitoring.
+- Maintenance and support: updates, security patches, technical support team.
+
+Points to note
+- Customer data is personal data: use strong passwords, role-based access, HTTPS and regular backups.
+- The database is the heart of the system; design tables (customer, meter, bill, payment) with proper keys before coding.
+
+# Web Services & APIs (SOAP vs REST) (8)
+
+## 1. What is API? *[BCC Assistant Programmer 18.10.2025 CMPCT 1442 (ET: BCC)]*
+
+Answer: What an API is
+   - `API` stands for `Application Programming Interface`. It is a defined set of rules through which `one piece of software communicates with another` — stating what requests may be made, in what format, and what will be returned, while `hiding how the work is done`.
+   ```
+      An API is a CONTRACT. The caller needs to know only WHAT to
+      send and WHAT comes back, never HOW it is produced. The
+      provider may rewrite the internals completely, and as long as
+      the contract holds, nothing breaks.
+   ```
+
+   The analogy
+   ```
+      You (client)  ->  the WAITER (API)  ->  the KITCHEN (server)
+
+      You order from the MENU in the expected form. You never enter
+      the kitchen. Change the chef or the recipe - the menu still
+      works.
+   ```
+
+   Example
+   ```
+      REQUEST
+           GET https://api.weather.com/v1/current?city=Dhaka
+           Authorization: Bearer <api-key>
+
+      RESPONSE
+           { "city": "Dhaka", "temperature": 32, "humidity": 78 }
+
+      The application shows 32 degrees, knowing nothing about how
+      the figure was obtained.
+   ```
+
+   Types
+   ```
+      WEB API      over HTTP , between systems : REST , SOAP ,
+                   GraphQL
+      LIBRARY API  the functions a library exposes : printf() ,
+                   ArrayList
+      OS API       system calls : open() , read() , Win32
+      DATABASE API JDBC , ODBC
+      HARDWARE API a device driver interface
+   ```
+
+   Why APIs are used
+   ```
+      REUSE          use a service someone else built
+      ABSTRACTION    the internals may change without breaking the
+           caller
+      INTEGRATION    systems in different languages, written by
+           different companies, work together
+      SECURITY       only what the API exposes is reachable ; the
+           database is never touched directly
+      PARALLEL WORK  front-end and back-end teams agree the
+           interface first, then work at the same time
+   ```
+
+   Everyday examples
+   ```
+      Google Maps API      a map inside another application
+      bKash / SSLCOMMERZ   taking a payment without handling card
+           data
+      NID verification     a bank checking an applicant's NID
+      SMS gateway          sending an OTP
+      Facebook Login       signing in without storing a password
+   ```
+   - The security point worth stating: an API endpoint is a `public URL`. Anyone can call it directly with `curl`, without your application, so `authentication` (an API key or `OAuth 2.0`), `authorisation`, `input validation` and `rate limiting` all have to be enforced on the `server`.
+
+   What an API does
+   ![A client application sending an HTTP request to a REST API endpoint on a server, which returns the requested data as JSON](images/rest-api-gfg.webp)
+
+   *An **API** is a contract between two pieces of software: "send me a request in this shape and I will send back a response in that shape." The caller never sees the database or the code behind it — only the agreed interface. (Diagram: GeeksforGeeks, "REST API Introduction".)*
+
+## 2. What are SOAP and RESTful APIs in web services? State one main difference between SOAP and REST in terms of how they exchange data. *[Combined Bank Senior Officer (IT) 17.10.2025 CMPCT 1426 (ET: E-Zone)]*
+
+Answer: What SOAP is
+   - `SOAP (Simple Object Access Protocol)` is a `protocol` for exchanging structured messages between applications. Every message is an `XML envelope` with a strictly defined format, and the service is described by a `WSDL` file.
+   ```xml
+      <?xml version="1.0"?>
+      <soap:Envelope
+          xmlns:soap="http://www.w3.org/2003/05/soap-envelope">
+          <soap:Header>
+              <auth:Credentials>...</auth:Credentials>
+          </soap:Header>
+          <soap:Body>
+              <getBalance>
+                  <accountNo>1234567890</accountNo>
+              </getBalance>
+          </soap:Body>
+      </soap:Envelope>
+   ```
+
+   What a RESTful API is
+   - `REST (Representational State Transfer)` is an `architectural style`, not a protocol. Resources are identified by `URLs`, and the standard `HTTP methods` operate on them. The data is usually `JSON`.
+   ```
+      GET    /api/accounts/1234567890            read it
+      POST   /api/accounts                       create one
+      PUT    /api/accounts/1234567890            replace it
+      PATCH  /api/accounts/1234567890            update part of it
+      DELETE /api/accounts/1234567890            delete it
+
+      Response :
+           { "accountNo": "1234567890",
+             "balance": 45000,
+             "currency": "BDT" }
+   ```
+
+   The one main difference in how they exchange data
+   ```
+      SOAP  must use XML, wrapped in a mandatory SOAP ENVELOPE with
+            a Header and a Body, and the format is fixed by the
+            WSDL contract.
+
+      REST  can use ANY format - JSON , XML , plain text , HTML -
+            and JSON is normal in practice. There is no envelope :
+            the data is sent as the plain HTTP body.
+   ```
+   - Stated in one sentence: `SOAP is XML-only inside a rigid envelope; REST sends plain data — usually JSON — in the HTTP body with no envelope at all`. That is why a REST response is a fraction of the size of the equivalent SOAP response, and why REST is the choice for mobile applications and public web APIs.
+
+   The fuller comparison
+
+   | Point | SOAP | REST |
+   |---|---|---|
+   | Nature | A `protocol`, with strict rules | An architectural `style` |
+   | Data format | `XML` only | `JSON`, XML, text — usually JSON |
+   | Envelope | `Required` | None |
+   | Message size | `Large` — verbose | `Small` |
+   | Transport | HTTP, SMTP, TCP, JMS | `HTTP only` |
+   | Contract | `WSDL` — formal and machine-readable | OpenAPI / Swagger, optional |
+   | Operations | Named methods — `getBalance()` | `HTTP verbs` on URLs |
+   | Caching | Not cacheable | `GET is cacheable` |
+   | Security | `WS-Security` — message-level, end to end | HTTPS/TLS, OAuth 2.0 — transport-level |
+   | Transactions | `Built in` — WS-AtomicTransaction | Not built in |
+   | Error reporting | A `SOAP Fault` element | `HTTP status codes` |
+   | Learning curve | `Steep` | Gentle |
+
+   Where each is used
+   ```
+      SOAP is still used where the requirements are formal :
+           BANKING and payment systems - ISO 20022 messaging
+           telecom provisioning
+           government and enterprise integration
+           anywhere ACID TRANSACTIONS, message-level security or a
+                guaranteed contract is required
+
+      REST is used almost everywhere else :
+           public web APIs , mobile application back ends ,
+           microservices , cloud services
+   ```
+   - The reason banks still run SOAP: `WS-Security` signs and encrypts the `message` rather than the connection, so it stays protected as it passes through intermediaries, and `WS-AtomicTransaction` gives a distributed two-phase commit. REST has no equivalent of either, and for a funds transfer crossing several systems those guarantees are what matter.
+
+## 3. What is an API? *[BBA Assistant Programmer 12.07.2025 CMPCT 1432 (ET: BUET)]*
+
+Answer: What an API is
+   - `API` stands for `Application Programming Interface`. It is a defined set of rules through which `one piece of software communicates with another` — stating what requests may be made, in what format, and what will be returned, while `hiding how the work is done`.
+   ```
+      An API is a CONTRACT. The caller needs to know only WHAT to
+      send and WHAT comes back, never HOW it is computed. The
+      provider may rewrite the internals entirely and, as long as
+      the contract holds, nothing breaks.
+   ```
+
+   The restaurant analogy
+   ```
+      You (the client)  ->  the WAITER (the API)  ->  the KITCHEN
+                                                      (the server)
+
+      You order from the MENU in the expected form. You never enter
+      the kitchen or learn the recipes. Change the chef or the
+      stove - the menu still works.
+   ```
+
+   Example
+   ```
+      REQUEST
+           GET https://api.exchangerate.com/v1/latest?base=USD
+           Authorization: Bearer <api-key>
+
+      RESPONSE
+           {
+             "base": "USD",
+             "date": "2026-09-04",
+             "rates": { "BDT": 121.50, "EUR": 0.92 }
+           }
+
+      The application displays the rate. It has no idea which
+      markets were consulted or how the figure was derived.
+   ```
+
+   Types of API
+   ```
+      WEB API      over HTTP , between systems : REST , SOAP ,
+                   GraphQL
+      LIBRARY API  the functions a library exposes : printf() ,
+                   ArrayList
+      OS API       system calls : open() , read() , Win32
+      DATABASE API JDBC , ODBC
+      HARDWARE API a device driver interface
+   ```
+   ```
+      BY ACCESS
+        PUBLIC / OPEN    anyone may use it - Google Maps
+        PARTNER          only for approved business partners
+        PRIVATE          internal to one organisation
+        COMPOSITE        one call that combines several services
+   ```
+
+   Why APIs are used
+   ```
+      REUSE          use a service someone else built
+      ABSTRACTION    the internals can change without breaking the
+           caller
+      INTEGRATION    systems in different languages, by different
+           companies, can work together
+      SECURITY       only what the API exposes is reachable ; the
+           database is never touched directly
+      PARALLEL WORK  front-end and back-end teams agree the
+           interface first, then work simultaneously
+   ```
+
+   Everyday examples
+   ```
+      Google Maps API        a map inside another application
+      bKash / SSLCOMMERZ     taking a payment without handling card
+           data
+      NID verification API   a bank checking an applicant's NID
+      SMS gateway API        sending an OTP
+      Facebook Login         signing in without storing a password
+   ```
+   - The security point that must be stated: an API endpoint is a `public URL`. Anyone can call it directly with `curl`, without your application. So `authentication` (an API key or `OAuth 2.0`), `authorisation`, `input validation` and `rate limiting` all have to be enforced `on the server` — the fact that only your own app is meant to call it proves nothing.
+
+## 4. Write difference between REST API and SOAP API. *[BKSP Assistant Programmer 13.07.2024 CMPCT 1460 (ET: N/A)]*
+
+Answer: Difference between a REST API and a SOAP API
+
+   | Point | SOAP API | REST API |
+   |---|---|---|
+   | Full form | `Simple Object Access Protocol` | `Representational State Transfer` |
+   | Nature | A `protocol` with strict rules | An architectural `style` |
+   | Data format | `XML` only | `JSON`, XML, text — usually JSON |
+   | Envelope | `Required` — Header and Body | `None` |
+   | Message size | `Large` — verbose | `Small` |
+   | Transport | HTTP, SMTP, TCP, JMS | `HTTP only` |
+   | Contract | `WSDL` — formal, machine-readable | OpenAPI / Swagger, optional |
+   | Operations | Named methods — `getBalance()` | `HTTP verbs` on resource URLs |
+   | Caching | `Not cacheable` | `GET is cacheable` |
+   | Security | `WS-Security` — message-level, end to end | HTTPS/TLS, OAuth 2.0 — transport-level |
+   | Transactions | `Built in` — WS-AtomicTransaction | Not built in |
+   | Errors reported by | A `SOAP Fault` element | `HTTP status codes` |
+   | Statelessness | Can be stateful | `Stateless` by design |
+   | Performance | Slower — XML parsing | `Faster` |
+   | Learning curve | `Steep` | Gentle |
+   | Browser-friendly | No | `Yes` — callable from JavaScript |
+
+   SOAP — a request
+   ```xml
+      POST /BankService HTTP/1.1
+      Content-Type: text/xml
+
+      <?xml version="1.0"?>
+      <soap:Envelope
+          xmlns:soap="http://www.w3.org/2003/05/soap-envelope">
+          <soap:Header>
+              <auth:Credentials>...</auth:Credentials>
+          </soap:Header>
+          <soap:Body>
+              <getBalance>
+                  <accountNo>1234567890</accountNo>
+              </getBalance>
+          </soap:Body>
+      </soap:Envelope>
+   ```
+
+   REST — the same operation
+   ```
+      GET /api/accounts/1234567890 HTTP/1.1
+      Authorization: Bearer <token>
+
+      RESPONSE
+      { "accountNo": "1234567890", "balance": 45000,
+        "currency": "BDT" }
+   ```
+   ```
+      THE FULL SET OF REST OPERATIONS
+
+      GET    /api/accounts          list them
+      GET    /api/accounts/123      read one
+      POST   /api/accounts          create one
+      PUT    /api/accounts/123      replace it
+      PATCH  /api/accounts/123      update part of it
+      DELETE /api/accounts/123      delete it
+
+      The URL names the RESOURCE ; the HTTP VERB names the action.
+      A URL such as /api/getAccount?id=123 is a common mistake -
+      it puts the verb in the URL, which is not REST.
+   ```
+
+   Where each is used
+   ```
+      SOAP is still used where the requirements are formal :
+           BANKING and payment systems - ISO 20022 messaging
+           telecom provisioning
+           government and enterprise integration
+           anywhere ACID TRANSACTIONS, message-level security or a
+                guaranteed machine-readable contract is required
+
+      REST is used almost everywhere else :
+           public web APIs , mobile back ends , microservices ,
+           cloud services , anything called from a browser
+   ```
+   - Why banks still run SOAP: `WS-Security` signs and encrypts the `message` itself rather than the connection, so it remains protected while passing through intermediaries; and `WS-AtomicTransaction` provides a distributed two-phase commit. REST has no equivalent of either, and for a funds transfer crossing several systems those guarantees are the whole point.
+   - The third option worth naming: `GraphQL`, where the client specifies exactly which fields it wants in a single request. It removes REST's problems of `over-fetching` (receiving fields you do not need) and `under-fetching` (having to make several calls), at the cost of losing simple HTTP caching.
+
+   REST in one picture
+   ![A REST API exchange: an HTTP request naming a resource and a method, and a JSON response returned by the server](images/rest-api-gfg.webp)
+
+   ***REST** is an architectural style over plain HTTP — resources in the URL, verbs as HTTP methods (GET, POST, PUT, DELETE), usually JSON, stateless, light. **SOAP** is a strict protocol — XML only, a WSDL contract, built-in standards for security and transactions, heavier but stronger guarantees. (Diagram: GeeksforGeeks, "REST API Introduction".)*
+
+## 5. What is API? Explain with example. *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 679 (ET: N/A)]*
+
+Answer: What an API is
+   - `API` stands for `Application Programming Interface`. It is a defined set of rules through which `one piece of software talks to another` — stating what requests may be made, in what format, and what will be returned, while `hiding how the work is done`.
+   ```
+      An API is a CONTRACT. The caller needs to know only WHAT to
+      send and WHAT comes back, never HOW it is produced. The
+      provider may rewrite the internals completely and, as long as
+      the contract holds, nothing breaks.
+   ```
+
+   The analogy
+   ```
+      A RESTAURANT
+
+           You (client) -> the WAITER (API) -> the KITCHEN (server)
+
+      You order from the MENU in the expected form. You never enter
+      the kitchen or learn the recipes. Change the chef, the stove
+      or the recipe - the menu still works.
+   ```
+
+   Example 1 — a payment gateway API, the case a bank exam wants
+   ```
+      An e-commerce site must take payment by bKash. It does NOT
+      build a payment system ; it CALLS the bKash API.
+
+      REQUEST
+           POST https://api.bkash.com/v1/payment/create
+           Authorization: Bearer <token>
+           Content-Type: application/json
+
+           {
+             "amount": 1500,
+             "currency": "BDT",
+             "merchantInvoiceNumber": "INV-2026-0912"
+           }
+
+      RESPONSE
+           {
+             "paymentID": "TR0011abc456",
+             "bkashURL": "https://pay.bkash.com/TR0011abc456",
+             "status": "Initiated"
+           }
+
+      The site redirects the customer to bkashURL. The customer
+      enters their PIN ON BKASH'S OWN PAGE, so the shop never sees
+      it. When payment completes, bKash calls the shop back.
+
+      WHAT THE API GAVE
+        the shop handles NO PIN and NO card data - so it needs no
+             PCI-DSS certification for them
+        bKash can change its internal system freely
+        the shop wrote no payment logic at all
+   ```
+
+   Example 2 — a library API
+   ```java
+      // Java Collections API
+      List<String> names = new ArrayList<>();
+      names.add("Rahim");            // an API method
+      names.sort(null);              // another
+      int n = names.size();
+
+      You call add() without knowing whether an ArrayList uses an
+      array, how it grows, or how the sort is implemented. The
+      METHOD SIGNATURES are the API.
+   ```
+
+   Example 3 — a weather API
+   ```
+      REQUEST   GET https://api.weather.com/v1/current?city=Dhaka
+
+      RESPONSE  { "city": "Dhaka", "temperature": 32,
+                  "humidity": 78 }
+
+      The application shows 32 degrees. It has no idea where the
+      satellites are or how the forecast is computed.
+   ```
+
+   Types of API
+   ```
+      WEB API      over HTTP : REST , SOAP , GraphQL
+      LIBRARY API  the functions a library exposes
+      OS API       system calls : open() , read() , Win32
+      DATABASE API JDBC , ODBC
+      HARDWARE API a device driver interface
+   ```
+
+   Why APIs are used
+   ```
+      REUSE          use a service someone else built
+      ABSTRACTION    the internals may change without breaking the
+           caller
+      INTEGRATION    different languages, different companies, one
+           working system
+      SECURITY       only what the API exposes is reachable
+      PARALLEL WORK  front-end and back-end teams agree the
+           interface, then work simultaneously
+   ```
+   - The security point: an API endpoint is a `public URL`. Anyone can call it directly with `curl`, without your application, so `authentication` (an API key or `OAuth 2.0`), `authorisation`, `input validation` and `rate limiting` must all be enforced on the `server`.
+
+   An API in action
+   ![A client calling a REST endpoint over HTTP and receiving a JSON response from the server](images/rest-api-gfg.webp)
+
+   *A everyday example: a weather app calls `GET /weather?city=Dhaka` on a weather service and receives `{"temp": 31, "humidity": 78}`. The app knows nothing about how that number was produced. (Diagram: GeeksforGeeks, "REST API Introduction".)*
+
+## 6. What is the two prime advantages of RESTful API? *[Pubali Bank Limited; Assistant Engineer (SD) 2022 CMPCT 756 (ET: N/A)]*
+
+Answer: The two prime advantages of a RESTful API are `statelessness`, which gives scalability, and its `uniform interface over standard HTTP`, which gives simplicity and interoperability.
+
+   1. Statelessness — and therefore scalability
+   ```
+      Every request carries EVERYTHING the server needs. The server
+      stores NO session for the client and forgets it immediately
+      after answering.
+
+      WHY THIS IS THE PRIME ADVANTAGE
+
+           Request 1 -> may be answered by SERVER A
+           Request 2 -> may be answered by SERVER B
+           Request 3 -> may be answered by SERVER C
+
+           None of them needs to know what the others did.
+
+      CONSEQUENCES
+        a LOAD BALANCER may send any request to any server -
+             no sticky sessions, no shared session store
+        capacity is increased by simply ADDING SERVERS -
+             HORIZONTAL SCALING
+        a server crash loses NOTHING, because it held nothing
+        responses to GET are CACHEABLE, so a CDN or a proxy can
+             answer without touching the server at all
+        no memory is consumed for a client who has gone away
+
+      This is why REST underpins large-scale services. A stateful
+      design ties each user to one machine, and that is what limits
+      how far it can grow.
+   ```
+
+   2. A uniform interface over standard HTTP — simplicity and interoperability
+   ```
+      REST uses what the web already has : URLs to name resources,
+      and the standard HTTP VERBS to act on them.
+
+           GET    /api/accounts/123     read
+           POST   /api/accounts         create
+           PUT    /api/accounts/123     replace
+           PATCH  /api/accounts/123     update part
+           DELETE /api/accounts/123     delete
+
+      Plus standard HTTP STATUS CODES for the outcome :
+           200 OK , 201 Created , 400 Bad Request ,
+           401 Unauthorized , 404 Not Found , 500 Server Error
+
+      CONSEQUENCES
+        ANY client in ANY language can call it - a browser, a
+             mobile app, a Python script, curl
+        no special library and no WSDL contract is needed
+        it is testable from a browser address bar
+        JSON keeps the payload SMALL, which matters on a mobile
+             network
+        it uses HTTP CACHING, PROXIES and COMPRESSION for free,
+             because it is ordinary HTTP
+        a new developer can learn the whole API from a few example
+             URLs
+   ```
+
+   The other advantages, in brief
+   ```
+      LIGHTWEIGHT      JSON instead of a verbose XML envelope, so
+           a REST response is a fraction of the SOAP equivalent
+      LANGUAGE and PLATFORM INDEPENDENT
+      SEPARATION of CLIENT and SERVER - either may be rewritten
+           independently
+      LAYERED - a gateway, a cache or a load balancer may sit
+           between client and server without either knowing
+      EASY TO EVOLVE - a new resource is a new URL
+   ```
+
+   What REST does not provide, and should be mentioned
+   ```
+      NO BUILT-IN TRANSACTIONS   there is no equivalent of
+           WS-AtomicTransaction, so a multi-step operation
+           spanning services must be handled by the application
+      TRANSPORT-LEVEL SECURITY ONLY   HTTPS protects the
+           CONNECTION ; SOAP's WS-Security protects the MESSAGE,
+           so it stays protected through intermediaries
+      NO FORMAL CONTRACT by default - OpenAPI or Swagger has to be
+           added
+      OVER-FETCHING and UNDER-FETCHING - a fixed response may
+           return more fields than needed, or force several calls.
+           GraphQL exists to solve exactly this
+   ```
+   - If only `two` are to be named, `statelessness` and the `uniform HTTP interface` are the right answer, because every other benefit follows from them: caching, horizontal scaling and crash resilience all come from statelessness, and language independence, testability and small payloads all come from using plain HTTP and JSON.
+
+   Why REST won on the web
+   ![A client-server REST exchange over HTTP returning JSON](images/rest-api-gfg.webp)
+
+   *Two advantages above all: it is **light and fast** (JSON over ordinary HTTP, no envelope), and it is **stateless and cacheable**, so it scales horizontally without sticky sessions. (Diagram: GeeksforGeeks, "REST API Introduction".)*
+
+## 7. What is API? *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 CMPCT 865 (ET: BUET)]*
+
+Answer: What an API is
+   - `API` stands for `Application Programming Interface`. It is a defined set of rules through which `one piece of software communicates with another` — stating what requests may be made, in what format, and what will be returned, while `hiding how the work is done`.
+   ```
+      An API is a CONTRACT. The caller needs to know only WHAT to
+      send and WHAT comes back, never HOW it is produced. The
+      provider may rewrite the internals completely, and as long as
+      the contract holds, nothing breaks.
+   ```
+
+   The analogy
+   ```
+      You (client)  ->  the WAITER (API)  ->  the KITCHEN (server)
+
+      You order from the MENU in the expected form. You never enter
+      the kitchen. Change the chef or the recipe - the menu still
+      works.
+   ```
+
+   Example
+   ```
+      REQUEST
+           GET https://api.weather.com/v1/current?city=Dhaka
+           Authorization: Bearer <api-key>
+
+      RESPONSE
+           { "city": "Dhaka", "temperature": 32, "humidity": 78 }
+
+      The application shows 32 degrees, knowing nothing about how
+      the figure was obtained.
+   ```
+
+   Types
+   ```
+      WEB API      over HTTP , between systems : REST , SOAP ,
+                   GraphQL
+      LIBRARY API  the functions a library exposes : printf() ,
+                   ArrayList
+      OS API       system calls : open() , read() , Win32
+      DATABASE API JDBC , ODBC
+      HARDWARE API a device driver interface
+   ```
+
+   Why APIs are used
+   ```
+      REUSE          use a service someone else built
+      ABSTRACTION    the internals may change without breaking the
+           caller
+      INTEGRATION    systems in different languages, written by
+           different companies, work together
+      SECURITY       only what the API exposes is reachable ; the
+           database is never touched directly
+      PARALLEL WORK  front-end and back-end teams agree the
+           interface first, then work at the same time
+   ```
+
+   Everyday examples
+   ```
+      Google Maps API      a map inside another application
+      bKash / SSLCOMMERZ   taking a payment without handling card
+           data
+      NID verification     a bank checking an applicant's NID
+      SMS gateway          sending an OTP
+      Facebook Login       signing in without storing a password
+   ```
+   - The security point worth stating: an API endpoint is a `public URL`. Anyone can call it directly with `curl`, without your application, so `authentication` (an API key or `OAuth 2.0`), `authorisation`, `input validation` and `rate limiting` all have to be enforced on the `server`.
+
+## 8. What is SOAP? *[Bangladesh Bank Assistant Programmer 2019 CMPCT 1157 (ET: DU)]*
+
+Answer: What SOAP is
+   - `SOAP` stands for `Simple Object Access Protocol`. It is a `W3C standard protocol` for exchanging structured information between applications. Every message is an `XML document` wrapped in a mandatory `envelope`, and the service is described by a `WSDL` file.
+   ```
+      SOAP is a PROTOCOL, not a style. Its message format, error
+      format and processing rules are all fixed by the standard -
+      which is exactly why it is used where a formal, verifiable
+      contract is required.
+   ```
+
+   The message structure
+   ```xml
+      <?xml version="1.0"?>
+      <soap:Envelope
+          xmlns:soap="http://www.w3.org/2003/05/soap-envelope">
+
+          <soap:Header>
+              <auth:Credentials>
+                  <auth:Username>bankuser</auth:Username>
+                  <auth:Token>xyz789</auth:Token>
+              </auth:Credentials>
+          </soap:Header>
+
+          <soap:Body>
+              <getBalance xmlns="http://bank.example.com/">
+                  <accountNo>1234567890</accountNo>
+              </getBalance>
+          </soap:Body>
+
+      </soap:Envelope>
+   ```
+   ```
+      THE FOUR PARTS
+
+      ENVELOPE   REQUIRED. The root element. It identifies the
+           document as a SOAP message.
+      HEADER     OPTIONAL. Metadata - authentication credentials,
+           transaction IDs, routing information. This is where
+           WS-Security places its signatures.
+      BODY       REQUIRED. The actual request or response data.
+      FAULT      OPTIONAL, inside the Body. The standard error
+           format :
+                <soap:Fault>
+                    <faultcode>soap:Client</faultcode>
+                    <faultstring>Invalid account number</faultstring>
+                </soap:Fault>
+   ```
+
+   The supporting standards
+   ```
+      WSDL  Web Services Description Language
+           An XML file describing every operation, its parameters
+           and its return types. A client STUB can be GENERATED
+           automatically from it, in any language. This is SOAP's
+           real strength - a machine-readable contract.
+
+      UDDI  Universal Description, Discovery and Integration -
+           a directory of services. Largely unused now.
+
+      WS-* the extension family :
+           WS-Security          message-level signing and
+                encryption
+           WS-AtomicTransaction distributed two-phase commit
+           WS-ReliableMessaging guaranteed delivery
+           WS-Addressing        routing information
+   ```
+
+   Features
+   ```
+      PLATFORM and LANGUAGE INDEPENDENT - everything is XML
+      TRANSPORT INDEPENDENT - it can run over HTTP, SMTP, TCP or
+           JMS, unlike REST which is HTTP only
+      EXTENSIBLE through the WS-* standards
+      STRONGLY TYPED - the WSDL fixes every type
+      BUILT-IN ERROR HANDLING through SOAP Fault
+      MESSAGE-LEVEL SECURITY, not merely transport-level
+   ```
+
+   Advantages and disadvantages
+   ```
+      ADVANTAGES
+        a FORMAL, machine-readable CONTRACT (WSDL) , so client code
+             can be generated
+        WS-SECURITY signs and encrypts the MESSAGE itself, so it
+             stays protected through intermediaries - HTTPS only
+             protects the connection
+        BUILT-IN TRANSACTIONS - a genuine two-phase commit across
+             services
+        RELIABLE MESSAGING with guaranteed delivery
+        works over transports other than HTTP
+
+      DISADVANTAGES
+        VERBOSE - the XML envelope makes messages several times
+             larger than the equivalent JSON
+        SLOWER - XML must be parsed
+        COMPLEX - a steep learning curve
+        NOT CACHEABLE
+        awkward to call from a browser or a mobile app
+   ```
+
+   Where it is still used
+   ```
+      BANKING and payment systems - ISO 20022 messaging
+      telecom provisioning
+      government and large enterprise integration
+      anywhere ACID TRANSACTIONS, message-level security or a
+           guaranteed contract is mandatory
+   ```
+   - Why SOAP survives despite REST: for a funds transfer crossing several institutions, `WS-Security` and `WS-AtomicTransaction` provide guarantees REST has no equivalent of. Where those guarantees are not needed — a public web API, a mobile back end, a microservice — `REST` with JSON is smaller, faster and far simpler, which is why it has taken over everywhere else.
+
+# CSS & Styling (Inline, Internal, External) (5)
 
 ## 1. (ক) CSS কী? CSS এর প্রকারভেদসমূহ উদাহরণসহ আলোচনা করুন। *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CMPCT 411 (ET: N/A)]*
 
@@ -7924,6 +8650,65 @@ Answer: (Answered in English, as required for IT topics.) What CSS is
    ![Concentric layers of the CSS box model: content, padding, border and margin](images/css-box-model-gfg.png)
 
    *CSS প্রয়োগের তিনটি উপায় — **Inline** (ট্যাগের ভেতরে `style=""`), **Internal** (`<head>`-এ `<style>`), **External** (আলাদা `.css` ফাইল, `<link>` দিয়ে যুক্ত)। অগ্রাধিকার: Inline > Internal > External। (Diagram: GeeksforGeeks, "CSS Box Model".)*
+
+## 5. Explain the role of CSS Media Queries and the Viewport Meta Tag in creating responsive applications. What is the "Mobile-First" approach? *[Combined Bank Assistant Engineer (IT) / AME 24.01.2026]*
+
+Answer: The viewport meta tag tells the browser to use the real width of the device. CSS media queries then apply different styles for different screen widths. "Mobile-first" means writing the CSS for small screens first and then adding styles for bigger screens with `min-width`.
+
+(1) Role of the viewport meta tag
+```html
+<meta name="viewport" content="width=device-width, initial-scale=1">
+```
+- It goes inside the `<head>` of the page.
+- `width=device-width` makes the page as wide as the device screen.
+- `initial-scale=1` sets the starting zoom to 100%.
+- Without it, a phone browser draws the page on a wide virtual screen (usually about 980 px) and shrinks it. The text becomes tiny, and the media queries for small screens do not run.
+
+(2) Role of CSS media queries
+- A media query applies a CSS rule only when a condition is true, such as the screen width.
+```css
+@media (max-width: 600px) {
+    .menu { display: none; }     /* only on small screens */
+}
+```
+- Uses: change the number of columns, font size and menu style, or hide a part of the page.
+- They can also check other things, for example `orientation: landscape` or `prefers-color-scheme: dark`.
+- The width where the layout changes is called a breakpoint.
+
+How the two work together
+```
+Viewport meta tag  -->  gives the true screen width
+Media query        -->  uses that width to choose the layout
+```
+
+(3) The mobile-first approach
+- First write the simple one-column CSS for phones, with no media query.
+- Then add more columns for tablets and desktops using `min-width`.
+```css
+.card { width: 100%; }                 /* phone: 1 column */
+
+@media (min-width: 768px) {
+    .card { width: 50%; }              /* tablet: 2 columns */
+}
+@media (min-width: 1024px) {
+    .card { width: 33.33%; }           /* desktop: 3 columns */
+}
+```
+
+| Point | Mobile-first | Desktop-first |
+|---|---|---|
+| Base CSS is for | Small screens | Large screens |
+| Media query used | `min-width` | `max-width` |
+| Work | Add features for bigger screens | Remove features for smaller screens |
+
+Benefits of mobile-first
+- Simple and light CSS for phones, which often have slower networks.
+- The designer thinks about the most important content first.
+
+Points to note
+- Media queries without the viewport meta tag do not work properly on phones. Use both.
+- Choose breakpoints where the content needs them, not for one phone model.
+- Avoid `user-scalable=no`; it stops users from zooming and hurts accessibility.
 
 # Web Security & Browser Same-Origin Policy (Iframe) (2)
 

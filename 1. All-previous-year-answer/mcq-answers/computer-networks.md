@@ -1,19 +1,19 @@
 <!-- TOC START -->
-**Table of Contents** — 13 subtopics · 467 questions
+**Table of Contents** — 13 subtopics · 476 questions
 
-- [Application Layer Protocols (95)](#application-layer-protocols-95)
+- [Application Layer Protocols (96)](#application-layer-protocols-96)
 - [Networking Fundamentals & Terminology (82)](#networking-fundamentals--terminology-82)
   - [Core Networking Concepts & Protocols (70)](#core-networking-concepts--protocols-70)
   - [Network Types & Topology (12)](#network-types--topology-12)
-- [Network Devices & Configuration (61)](#network-devices--configuration-61)
-- [Subnetting & IP Addressing (51)](#subnetting--ip-addressing-51)
-- [OSI & TCP-IP Model (32)](#osi--tcp-ip-model-32)
-- [Wireless & Mobile Communication (29)](#wireless--mobile-communication-29)
-- [Multiplexing & Data Rate (27)](#multiplexing--data-rate-27)
+- [Network Devices & Configuration (63)](#network-devices--configuration-63)
+- [Subnetting & IP Addressing (52)](#subnetting--ip-addressing-52)
+- [OSI & TCP-IP Model (33)](#osi--tcp-ip-model-33)
+- [Wireless & Mobile Communication (30)](#wireless--mobile-communication-30)
+- [Multiplexing & Data Rate (28)](#multiplexing--data-rate-28)
 - [Physical Layer & Transmission Media (26)](#physical-layer--transmission-media-26)
 - [Data Transmission & Modes (19)](#data-transmission--modes-19)
 - [IPv6 Addressing (19)](#ipv6-addressing-19)
-- [Routing Protocols (17)](#routing-protocols-17)
+- [Routing Protocols (19)](#routing-protocols-19)
 - [Error Detection & Correction (5)](#error-detection--correction-5)
 - [Switching Techniques (4)](#switching-techniques-4)
 
@@ -21,7 +21,7 @@
 
 ---
 
-## Application Layer Protocols (95)
+## Application Layer Protocols (96)
 
 1. **What is the default port number of HTTPS?** *[Assistant Maintenance Engineer 28-11-2026], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    A) 22  
@@ -3191,6 +3191,55 @@
    </blockquote>
    </details>
 
+96. **Which protocol is primarily used to securely transfer files over the internet?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 (ET: DU)]*  
+   A) FTP  
+   B) HTTP  
+   C) SFTP  
+   D) SMTP
+
+   answer: C — SFTP  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: C) SFTP.** SFTP (SSH File Transfer Protocol) moves files over an **encrypted SSH connection**, so passwords and file data cannot be read by anyone on the path.
+
+   **What is SFTP?**
+
+   SFTP is a file transfer protocol that runs inside **SSH (Secure Shell)**. SSH first builds an encrypted tunnel and checks the server's identity (host key). Then SFTP uploads, downloads, renames and deletes files through that tunnel.
+
+   - Uses **one port: TCP 22** (the SSH port).
+   - Encrypts **both** the login (username/password or SSH key) and the file data.
+   - Works well through firewalls, because there is no separate data port.
+   - SFTP is **not** "FTP plus security". It is a different protocol, part of SSH.
+
+   **Why the other options are wrong**
+
+   - **A) FTP** - File Transfer Protocol moves files, but sends the username, password and data as **plain text**. Anyone sniffing the network can read them. It uses port 21 (control) and port 20 or a random high port (data).
+   - **B) HTTP** - carries web pages between browser and server (port 80), in plain text. It is not the protocol made for secure file transfer.
+   - **D) SMTP** - sends email (port 25/587). It does not transfer files between computers.
+
+   **FTP vs FTPS vs SFTP**
+
+   | Protocol | Security | Port |
+   |---|---|---|
+   | FTP | None (plain text) | 21 (+20 / high data ports) |
+   | FTPS | FTP + SSL/TLS | 21 (explicit) or 990 (implicit) |
+   | SFTP | Runs over SSH, encrypted | 22 |
+   | SCP | Copy over SSH, encrypted | 22 |
+   | TFTP | No login, no security, UDP | 69 |
+
+   **Remember for the exam**
+
+   - "Secure file transfer" in an MCQ = **SFTP** (or FTPS / SCP if SFTP is not an option).
+   - SSH = port 22; Telnet (insecure remote login) = port 23.
+   - HTTPS (port 443) secures web pages; SFTP secures file transfer.
+   - Banks use SFTP to exchange files such as payment batches and reports, because the data stays encrypted.
+
+   </blockquote>
+   </details>
+
 ## Networking Fundamentals & Terminology (82)
 
 ### Core Networking Concepts & Protocols (70)
@@ -6120,7 +6169,7 @@
    </blockquote>
    </details>
 
-## Network Devices & Configuration (61)
+## Network Devices & Configuration (63)
 
 1. **Which device regenerates network signals to extend a transmission distance?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Router  
@@ -8319,7 +8368,103 @@
    </blockquote>
    </details>
 
-## Subnetting & IP Addressing (51)
+61. **Which of the following describes a router’s functions?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 (ET: N/A)]*  
+   A) Packet Switching  
+   B) Packet Filtering  
+   C) Internet Communication  
+   D) All of the above
+
+   answer: D — All of the above  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: (D) All of the above.** A router switches packets from one interface to another, can filter packets with access lists, and lets different networks communicate, so all three are router functions.
+
+   **What is a router?**
+
+   A **router** is a Layer 3 (Network layer) device. It joins two or more **different networks** and forwards IP packets between them by looking at the **destination IP address** and its **routing table**.
+
+   **The main functions of a router**
+
+   | Function | What it means in easy words |
+   |---|---|
+   | **Path selection** (routing) | Finds the best path to the destination network, using routing protocols such as RIP, OSPF and BGP. |
+   | **Packet switching** (forwarding) | Takes a packet in on one interface and sends it out on the right outgoing interface. |
+   | **Packet filtering** | Allows or blocks packets by IP address, protocol or port, using access control lists (ACLs). This is a basic firewall job. |
+   | **Internetwork communication** | Connects separate networks (LAN to LAN, LAN to WAN, the Internet) so they can talk to each other. |
+   | Broadcast control | Does not forward broadcasts, so each router interface is a separate broadcast domain. |
+
+   **Why each option is a router function**
+
+   - **(A) Packet Switching** – yes. Cisco describes packet forwarding as two jobs: **path determination** and **switching** the packet to the exit interface.
+   - **(B) Packet Filtering** – yes. Routers use ACLs to permit or deny traffic; a packet-filtering firewall works at the Network layer, the same layer as a router.
+   - **(C) Internet Communication** – yes. Connecting different networks (internetworking, including the Internet) is the very reason a router exists. The usual textbook wording is "Internetwork communication"; the printed "Internet Communication" means the same thing here.
+   - Because A, B and C are all true, **(D) All of the above** is the answer.
+
+   **Remember for the exam**
+
+   - Router = **Layer 3**, uses **IP (logical) addresses**; switch = **Layer 2**, uses **MAC addresses**; hub/repeater = **Layer 1**.
+   - A router **breaks broadcast domains** and collision domains; a switch breaks only collision domains.
+   - A popular Cisco question asks "Which describe router functions? (Choose four)": the answer is **packet switching, packet filtering, internetwork communication, path selection**. Collision prevention, broadcast domain enlargement and broadcast forwarding are NOT router functions.
+
+   </blockquote>
+   </details>
+
+62. **Suppose, 10 users are plugged into a hub running 10Mbps half-duplex. There is a server connected to the switch running 10 Mbps half-duplex as well. How much bandwidth does each host have to the server?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 (ET: N/A)]*  
+   A) 100 kbps  
+   B) 1 Mbps  
+   C) 2 Mbps  
+   D) 10 Mbps
+
+   answer: D — 10 Mbps  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: (D) 10 Mbps.** This is the textbook answer (Todd Lammle's CCNA book, also IndiaBix): "Each device has 10 Mbps to the server." On a 10 Mbps half-duplex hub, only one device sends at a time, and the one that sends uses the whole 10 Mbps.
+
+   **Key words first**
+
+   - **Hub** — a Layer 1 device. It copies every signal it receives out of all its other ports. All devices on a hub share **one collision domain** and **one 10 Mbps channel**.
+   - **Switch** — a Layer 2 device. Each port is its own collision domain, and each port gets its own full speed.
+   - **Half duplex** — data goes both ways, but **only one way at a time** (like a walkie-talkie). On a shared hub, only **one device can transmit at any instant**; the others wait (CSMA/CD).
+   - **Bandwidth** — the maximum data rate of the link, here **10 Mbps**.
+
+   **Why the book says 10 Mbps**
+
+   - The link speed of every port (each host and the server) is 10 Mbps.
+   - With half duplex on a shared medium, the host that is talking to the server talks **alone**, at the full **10 Mbps** of the wire.
+   - So the bandwidth "each host has to the server" is the full link speed, 10 Mbps.
+
+   **The common objection (1 Mbps)**
+
+   Many students divide: 10 Mbps ÷ 10 users = **1 Mbps**. That is the *average share* each host gets **if all ten are busy at the same time**, because a hub's 10 Mbps is shared over time. It is a fair real-world estimate, but it is not what the textbook asks: the question asks for the bandwidth each host has on its connection, and the book's key is **10 Mbps**. (A newer edition of the book even rewords the question as "10 hosts plus a server connected to a switch, each device running 10 Mbps half-duplex", which makes the 10 Mbps answer clearer.)
+
+   **Why the other options are wrong**
+
+   - **(A) 100 kbps** — no calculation in the question gives this number (10 Mbps ÷ 100).
+   - **(B) 1 Mbps** — this is the average share when all ten hosts send at once, not the bandwidth of each host's link; not the keyed answer.
+   - **(C) 2 Mbps** — no logical basis in the question.
+
+   **Remember for the exam**
+
+   | Device | Bandwidth per port | Collision domains | Broadcast domains |
+   |---|---|---|---|
+   | Hub (10 Mbps, n ports) | shared 10 Mbps | 1 | 1 |
+   | Switch (10 Mbps, n ports) | dedicated 10 Mbps each | n | 1 |
+   | Router (n interfaces) | dedicated per interface | n | n |
+
+   - Hub = shared bandwidth, one collision domain, half duplex only.
+   - Switch = dedicated bandwidth per port, full duplex possible, no collisions in full duplex.
+   - Full duplex on a switch port doubles the usable throughput (10 Mbps each way).
+
+   </blockquote>
+   </details>
+
+## Subnetting & IP Addressing (52)
 
 1. **How many usable host addresses are available in a conventional IPv4 /27 subnet?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) 14  
@@ -10212,7 +10357,59 @@
    </blockquote>
    </details>
 
-## OSI & TCP-IP Model (32)
+52. **In the IPv4 addressing format, the number of networks allowed under Class C addresses is –** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 (ET: N/A)]*  
+   A) 2^14  
+   B) 2^17  
+   C) 2^21  
+   D) 2^24
+
+   answer: C — 2^21  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: C) 2^21.** A Class C address has 24 network bits, but its first 3 bits are always fixed as `110`. Only the remaining **21 bits** can change, so there are $2^{21}$ = 2,097,152 Class C networks.
+
+   **What is classful addressing?** In the old (classful) IPv4 scheme, every 32-bit address is split into two parts:
+
+   - **Network ID**: tells which network.
+   - **Host ID**: tells which device on that network.
+
+   The class decides where the split happens. The first few bits of the address decide the class, and these fixed bits are **not** free to count networks.
+
+   **How to count the networks (simple method)**
+
+   - Number of networks = $2^{(\text{network bits} - \text{fixed leading bits})}$
+   - Class C: network bits = 24, fixed leading bits = 3 (`110`), so free bits = 24 − 3 = 21.
+   - Networks = $2^{21}$ = 2,097,152.
+   - Each Class C network has 8 host bits, so $2^8 - 2$ = 254 usable hosts.
+
+   | Class | Leading bits | Network bits | Free network bits | Number of networks | Usable hosts per network |
+   |---|---|---|---|---|---|
+   | A | `0` | 8 | 7 | $2^7$ = 128 (126 usable) | $2^{24} - 2$ |
+   | B | `10` | 16 | 14 | $2^{14}$ = 16,384 | $2^{16} - 2$ = 65,534 |
+   | C | `110` | 24 | 21 | $2^{21}$ = 2,097,152 | $2^8 - 2$ = 254 |
+
+   **Why the other options are wrong**
+
+   - A) 2^14: this is the number of **Class B** networks (16 − 2 fixed bits = 14).
+   - B) 2^17: no class gives 17 free network bits; it is a distractor.
+   - D) 2^24: this is the number of **host addresses** in one Class A network (24 host bits), not a count of Class C networks. It also wrongly uses all 24 Class C network bits without removing the 3 fixed bits.
+
+   **Remember for the exam**
+
+   - Class A: first octet 1 – 126, Class B: 128 – 191, Class C: 192 – 223, Class D (multicast): 224 – 239, Class E (reserved): 240 – 255.
+   - Networks: A = $2^7$, B = $2^{14}$, C = $2^{21}$.
+   - Hosts per network: A = $2^{24} - 2$, B = $2^{16} - 2$, C = $2^{8} - 2$.
+   - Classful addressing is now replaced by CIDR (1993), but exams still ask these counts.
+
+   *Sources: Wikipedia "Classful network"; Oracle "System Administration Guide: IP Services" (IPv4 address classes).*
+
+   </blockquote>
+   </details>
+
+## OSI & TCP-IP Model (33)
 
 1. **Which OSI layer is responsible for logical addressing and routing?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Data Link layer  
@@ -11314,7 +11511,54 @@
    </blockquote>
    </details>
 
-## Wireless & Mobile Communication (29)
+33. **What is the purpose of flow control?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 (ET: N/A)]*  
+   A) To ensure the data in retransmitted if an acknowledgement is not received  
+   B) To assignable segments in the correct order at the destination device  
+   C) To provide a means for the receiver to govern the amount of data sent by the sender  
+   D) To regulate the size of each segment
+
+   answer: C — To provide a means for the receiver to govern the amount of data sent by the sender  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: C) To provide a means for the receiver to govern the amount of data sent by the sender.** Flow control lets the receiver tell the sender how much data it can accept, so a fast sender does not overflow a slow receiver.
+
+   **What is flow control?** Flow control is a technique that matches the sender's speed to the receiver's capacity. The receiver has a limited **buffer** (memory). If the sender sends faster than the receiver can process, the buffer fills up and data is lost.
+
+   **How TCP does it (sliding window)**
+
+   - In every acknowledgement (ACK), the receiver advertises a **window size** (`rwnd`): "I can take this many more bytes."
+   - The sender never has more unacknowledged data in flight than this window.
+   - If the window becomes 0, the sender stops and waits until the receiver opens the window again.
+
+   So the **receiver controls** how much the sender sends. That is exactly what option C says.
+
+   **Why the other options are wrong**
+
+   | Option | What it really describes |
+   |---|---|
+   | A) Retransmit data if an ACK is not received | **Reliability / error recovery** (retransmission with timers and acknowledgements). |
+   | B) Assemble segments in the correct order at the destination | **Sequencing** (sequence numbers used to reorder segments). |
+   | D) Regulate the size of each segment | **Segmentation** (MSS decides segment size), not flow control. |
+
+   Note: options A and B are printed with typos ("data in retransmitted", "To assignable segments"); the meanings are "data is retransmitted" and "To assemble segments".
+
+   **Remember for the exam**
+
+   - Flow control = protect the **receiver** (end to end, sender vs receiver).
+   - Congestion control = protect the **network** (routers and links in between).
+   - TCP flow control uses the **sliding window** and the advertised receive window.
+   - At the data link layer, simple flow-control methods are **Stop-and-Wait** and **Sliding Window** (Go-Back-N, Selective Repeat).
+   - Flow control is a function of the **transport layer** (and also the data link layer) in the OSI model.
+
+   *Sources: TechTarget "What is flow control?"; Baeldung "TCP Flow Control vs Congestion Control"; Rutgers CS 352 lecture "Transport: flow control".*
+
+   </blockquote>
+   </details>
+
+## Wireless & Mobile Communication (30)
 
 1. **____ is the modulation technique used in the GSM system.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NPU PreliAna 856]*  
    (a) MSK  
@@ -12311,7 +12555,56 @@
    </blockquote>
    </details>
 
-## Multiplexing & Data Rate (27)
+30. **What is the frequency range of the IEEE 802.11a standard?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 (ET: N/A)]*  
+   A) 2.4Gbps  
+   B) 5 Gbps  
+   C) 2.4 GHz  
+   D) 5 GHz
+
+   answer: D — 5 GHz  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: (D) 5 GHz.** IEEE 802.11a works in the **5 GHz** band (about 5.15 to 5.825 GHz) and gives up to 54 Mbps using OFDM.
+
+   **What is IEEE 802.11a?**
+
+   IEEE 802.11 is the family of standards for Wi-Fi (wireless LAN). 802.11a came out in 1999, at the same time as 802.11b.
+
+   - Frequency band: **5 GHz** (the U-NII bands, roughly 5.15 to 5.35 GHz and 5.725 to 5.825 GHz in the USA).
+   - Maximum data rate: **54 Mbps** (it also falls back to 48, 36, 24, 18, 12, 9 and 6 Mbps when the signal is weak).
+   - Modulation: **OFDM** with 52 subcarriers.
+   - The 5 GHz band is less crowded than 2.4 GHz, so there is less interference. But a 5 GHz signal has a **shorter range** and goes through walls less well.
+   - 802.11a cannot talk to 802.11b, because they use different bands (unless the device is dual-band).
+
+   **Why the other options are wrong**
+
+   - **(A) 2.4Gbps** – "Gbps" (gigabits per second) is a unit of **data rate**, not of frequency. Also, 2.4 belongs to the band of 802.11b/g, not 802.11a.
+   - **(B) 5 Gbps** – again a data-rate unit, not a frequency. The number 5 is right but the unit is wrong. 802.11a is only 54 Mbps.
+   - **(C) 2.4 GHz** – this is the band of 802.11b, 802.11g and (one of the bands of) 802.11n, not 802.11a.
+
+   **Remember for the exam**
+
+   | Standard | Wi-Fi name | Year | Band | Max speed |
+   |---|---|---|---|---|
+   | 802.11 (legacy) | – | 1997 | 2.4 GHz | 2 Mbps |
+   | 802.11b | Wi-Fi 1 | 1999 | 2.4 GHz | 11 Mbps |
+   | 802.11a | Wi-Fi 2 | 1999 | 5 GHz | 54 Mbps |
+   | 802.11g | Wi-Fi 3 | 2003 | 2.4 GHz | 54 Mbps |
+   | 802.11n | Wi-Fi 4 | 2009 | 2.4 / 5 GHz | 600 Mbps |
+   | 802.11ac | Wi-Fi 5 | 2013 | 5 GHz | about 6.9 Gbps |
+   | 802.11ax | Wi-Fi 6/6E | 2019 | 2.4 / 5 / 6 GHz | about 9.6 Gbps |
+
+   - Trick to remember: **"a" = 5 GHz, "b" and "g" = 2.4 GHz**; both a and g give 54 Mbps.
+   - Hz (hertz) measures **frequency**; bps measures **speed of data**. Do not mix the units.
+   - Higher frequency = less crowded, faster, but shorter range.
+
+   </blockquote>
+   </details>
+
+## Multiplexing & Data Rate (28)
 
 1. **An analog speech signal has a maximum frequency component of 3.4 kHz. If the signal is sampled at 8 kHz and quantized using 8 bits per ample, what is the resulting PCM bit rate?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 NPU PreliAna 795]*  
    (a) 27.2 kbps  
@@ -13414,6 +13707,53 @@
 
    - Synchronous TDM: fixed slots, may waste empty slots.
    - Statistical TDM: slots only for senders with data; each slot carries an address.
+
+   </blockquote>
+   </details>
+
+28. **Determine the maximum length of the cable (in km) for transmitting data at a rate of 500 Mbps in an Ethernet LAN with frames of size 10,000 bits. Assume the signal speed in the cable to be 2,00,000 km/s.** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 (ET: N/A)]*  
+   A) 1  
+   B) 2  
+   C) 2.5  
+   D) 5
+
+   answer: B — 2  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: (B) 2.** In Ethernet (CSMA/CD) a frame must still be sending when a collision signal comes back, so transmission time ≥ 2 × propagation time. This gives a maximum cable length of 2 km.
+
+   **The rule behind it (CSMA/CD)**
+
+   Classic Ethernet uses **CSMA/CD** (Carrier Sense Multiple Access with Collision Detection). A station can detect a collision only **while it is still transmitting**. In the worst case, the collision happens at the far end of the cable, and the "collision news" needs one more trip back. So the frame must last at least one full **round trip**:
+
+   $$T_{transmission} \ge 2 \times T_{propagation}$$
+
+   **Step-by-step calculation**
+
+   - Frame size L = 10,000 bits, data rate B = 500 Mbps = $500 \times 10^6$ bps.
+   - Transmission time = L ÷ B = $10{,}000 \div (500 \times 10^6) = 20 \times 10^{-6}$ s = **20 µs**.
+   - So the one-way propagation time can be at most 20 ÷ 2 = **10 µs**.
+   - Signal speed v = 2,00,000 km/s = $2 \times 10^5$ km/s (the source writes 2,00,000 in the Indian/Bangladeshi digit grouping; it means 200,000).
+   - Maximum length = v × propagation time = $2 \times 10^5 \times 10 \times 10^{-6}$ = **2 km**.
+
+   Short formula: $d_{max} = \dfrac{L \times v}{2B} = \dfrac{10{,}000 \times 200{,}000}{2 \times 500 \times 10^6} = 2$ km.
+
+   **Why the other options are wrong**
+
+   - **(A) 1 km** – a 1 km cable would work, but it is not the **maximum**. The round trip is only 10 µs, so the cable could be longer.
+   - **(C) 2.5 km** – round trip = 2 × 2.5 ÷ 200,000 s = 25 µs, which is more than the 20 µs frame time. A collision could be missed.
+   - **(D) 5 km** – this comes from forgetting the factor 2 (using $T_t = T_p$). Round trip would be 50 µs, far too long.
+
+   **Remember for the exam**
+
+   - CSMA/CD condition: $T_t \ge 2T_p$, which means **minimum frame size** $L_{min} = 2 \times T_p \times B$.
+   - Keep the frame size fixed and **raise the data rate**, and the maximum cable length **falls** (that is why Fast Ethernet allows a much shorter collision domain than 10 Mbps Ethernet).
+   - Classic 10 Mbps Ethernet: minimum frame 64 bytes = 512 bits = 51.2 µs.
+   - Transmission time depends on size and bandwidth; propagation time depends on distance and signal speed.
+   - This is a well-known GATE CS 2013 question.
 
    </blockquote>
    </details>
@@ -15831,7 +16171,7 @@
    </blockquote>
    </details>
 
-## Routing Protocols (17)
+## Routing Protocols (19)
 
 1. **In telecommunications, what does BGP stand for?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 NPU PreliAna 783]*  
    (a) Basic Gateway Protocol  
@@ -16454,6 +16794,111 @@
    - BGP best-path order (Cisco, simplified): highest **weight** -> highest **local preference** -> locally originated -> **shortest AS-path** -> lowest origin -> lowest MED -> eBGP over iBGP.
    - BGP = path-vector, inter-domain, TCP port 179.
    - Weight is Cisco-only and local to one router; local preference is shared inside the AS.
+
+   </blockquote>
+   </details>
+
+18. **What is route poisoning?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 (ET: N/A)]*  
+   A) It sends back the protocol received from a router as a poison pill, which stops the regular updates.  
+   B) It is information received from a router that can’t be sent back to the originating router.  
+   C) It prevents regular update messages from reinstalling a route that has just come up.  
+   D) It describes when a router sets the metric for a downed link to infinity.
+
+   answer: D — It describes when a router sets the metric for a downed link to infinity.  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: D) It describes when a router sets the metric for a downed link to infinity.** Route poisoning means a router advertises a failed route with an "infinite" metric, so every other router learns at once that the route is dead.
+
+   **What is route poisoning?** It is a loop-prevention method used by **distance-vector** routing protocols such as RIP. When a link goes down, the router does not just stop advertising the route (which would make neighbours wait until the route times out). Instead, it actively sends an update that says "this network is now at distance infinity".
+
+   - In RIP the maximum valid hop count is 15, so **16 = infinity** (unreachable).
+   - A router that receives a route with metric 16 removes it from use. This stops the **count-to-infinity** problem and routing loops.
+   - It is usually used together with **triggered updates** (send the bad news immediately) and **hold-down timers**.
+
+   **Simple example**
+
+   - Router A is directly connected to network 10.0.0.0. The link fails.
+   - A sends to B: "10.0.0.0, hop count 16".
+   - B marks 10.0.0.0 as unreachable instead of believing an old, longer path.
+
+   **Why the other options are wrong**
+
+   | Option | What it really describes |
+   |---|---|
+   | A) "poison pill" that stops regular updates | Not a real routing mechanism; poisoning does not stop regular updates. |
+   | B) Information that can't be sent back to the originating router | This is **split horizon**: never advertise a route back out of the interface it was learned on. |
+   | C) Prevents regular updates from reinstalling a route that has just gone down | This is the job of **hold-down timers**. (The option says "has just come up", which is also not right.) |
+
+   **Remember for the exam**
+
+   - Route poisoning: advertise the dead route with an infinite metric (RIP: 16).
+   - Poison reverse: a router sends a poisoned route (metric infinity) back to the neighbour it learned it from; it is split horizon with poisoning.
+   - Split horizon: do not send a route back where it came from.
+   - Hold-down timer: for a while, ignore updates that would bring back a route that just failed.
+   - All of these fix the count-to-infinity problem of distance-vector routing. Link-state protocols (OSPF) do not need them.
+
+   *Sources: GeeksforGeeks "Route Poisoning and Count to infinity problem in Routing"; Wikipedia "Route poisoning"; TechTarget "The purpose of route poisoning in networking".*
+
+   </blockquote>
+   </details>
+
+19. **What is the split horizon?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 (ET: N/A)]*  
+   A) Information about a route should not be sent back in the direction from which the original update came  
+   B) It splits the traffic when you have a large bus (horizon) physical network  
+   C) It prevents regular update messages from reinstalling a route that has gone down.  
+   D) It holds the regular updates from broadcasting to a downed link.
+
+   answer: A — Information about a route should not be sent back in the direction from which the original update came  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: A) Information about a route should not be sent back in the direction from which the original update came.** Split horizon is a loop-prevention rule of distance-vector routing: a router never advertises a route back out of the interface (to the neighbour) it learned that route from.
+
+   **What is split horizon?**
+
+   Distance-vector protocols such as **RIP** and **EIGRP** learn routes "by rumour": each router only knows what its neighbours tell it. This can create a **routing loop** and the **count-to-infinity** problem.
+
+   Simple example:
+
+   - Router A is connected to network X. A tells router B: "I can reach X in 1 hop".
+   - B stores: "X is 2 hops away, via A".
+   - Now the link from A to X goes down.
+   - Without split horizon, B may still tell A: "I can reach X in 2 hops". A believes it, and thinks X is 3 hops away via B.
+   - A and B keep sending the packet for X to each other and keep raising the hop count (3, 4, 5 ... up to 16 in RIP). This is count-to-infinity.
+
+   With **split horizon**, B is not allowed to send the route to X back to A, because B learned it from A. So A never hears the false "2 hops" news, and the loop does not form.
+
+   The rule in one line: **"Never tell a neighbour about a route you learned from that same neighbour."**
+
+   **Why the other options are wrong**
+
+   - **B) It splits the traffic on a large bus (horizon) network:** wrong. Split horizon does not split or balance traffic, and it has nothing to do with a bus topology. The word "horizon" is only a name.
+   - **C) It prevents regular update messages from reinstalling a route that has gone down:** this describes the **hold-down timer**. After a route goes down, the router puts it in hold-down and ignores ordinary updates about it for a while, so that old (bad) news does not bring the dead route back.
+   - **D) It holds the regular updates from broadcasting to a downed link:** this is also a hold-down-style idea, not split horizon.
+
+   **Loop-prevention tools in distance-vector routing**
+
+   | Technique | What it does |
+   |---|---|
+   | Split horizon | Does not advertise a route back out of the interface it was learned on |
+   | Poison reverse | Advertises the route back, but with an infinite metric (16 in RIP), so the neighbour will not use it |
+   | Route poisoning | When a route fails, the router advertises it at once with an infinite metric (16 in RIP) |
+   | Hold-down timer | For some time, ignores ordinary updates about a route that has just gone down |
+   | Triggered update | Sends an update at once when something changes, without waiting for the 30-second RIP timer |
+   | Maximum hop count | RIP counts to at most 15; 16 means "unreachable", so count-to-infinity stops at 16 |
+
+   **Remember for the exam**
+
+   - Split horizon is used by **distance-vector** protocols (RIP, EIGRP), not mainly by link-state protocols such as OSPF.
+   - It stops **routing loops between two neighbouring routers**; it is not enough when the loop has three or more routers.
+   - **Split horizon with poison reverse** = send the route back, but mark it as unreachable (metric 16 in RIP).
+   - Hold-down timer = "do not trust ordinary updates about a dead route for a while" (option C).
+   - The problem these tools fight is called **count-to-infinity**.
 
    </blockquote>
    </details>

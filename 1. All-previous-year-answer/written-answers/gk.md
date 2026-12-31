@@ -1,31 +1,31 @@
 <!-- TOC START -->
-**Table of Contents** — 4 subtopics · 231 questions
+**Table of Contents** — 4 subtopics · 252 questions
 
-- [Bangladesh Affairs (119)](#bangladesh-affairs-119)
+- [Bangladesh Affairs (124)](#bangladesh-affairs-124)
   - [Liberation War & Bangabandhu History (39)](#liberation-war--bangabandhu-history-39)
-  - [Geography & Natural Resources (16)](#geography--natural-resources-16)
+  - [Geography & Natural Resources (17)](#geography--natural-resources-17)
   - [Constitution, Politics & Governance (14)](#constitution-politics--governance-14)
   - [Economy, Banking & Institutions (13)](#economy-banking--institutions-13)
+  - [Current Affairs & Miscellaneous (12)](#current-affairs--miscellaneous-12)
   - [Culture, Literature & Awards (10)](#culture-literature--awards-10)
-  - [Current Affairs & Miscellaneous (10)](#current-affairs--miscellaneous-10)
   - [ICT & Digital Bangladesh (9)](#ict--digital-bangladesh-9)
-  - [Energy & Power Sector (6)](#energy--power-sector-6)
+  - [Energy & Power Sector (8)](#energy--power-sector-8)
   - [Sports (2)](#sports-2)
-- [International Affairs (78)](#international-affairs-78)
-  - [International Organizations & Abbreviations (23)](#international-organizations--abbreviations-23)
+- [International Affairs (86)](#international-affairs-86)
+  - [International Organizations & Abbreviations (27)](#international-organizations--abbreviations-27)
+  - [World Geography (15)](#world-geography-15)
+  - [History, Civilization & Personalities (14)](#history-civilization--personalities-14)
   - [Global Economy & Development (13)](#global-economy--development-13)
-  - [History, Civilization & Personalities (13)](#history-civilization--personalities-13)
-  - [World Geography (12)](#world-geography-12)
   - [Current Conflicts & Geopolitics (10)](#current-conflicts--geopolitics-10)
   - [Sports (7)](#sports-7)
-- [Everyday Science & Environment (26)](#everyday-science--environment-26)
+- [Everyday Science & Environment (34)](#everyday-science--environment-34)
 - [Banking & ICT Abbreviations (8)](#banking--ict-abbreviations-8)
 
 <!-- TOC END -->
 
 ---
 
-# Bangladesh Affairs (119)
+# Bangladesh Affairs (124)
 
 ## Liberation War & Bangabandhu History (39)
 
@@ -388,7 +388,7 @@ Answer: **মুজিব বর্ষ** (১৭ মার্চ ২০২০ �
 - **৩. সোলার ইরিগেশন পাম্প সম্প্রসারণ:** প্রত্যন্ত ও অফ-গ্রিড এলাকায় **সৌরচালিত সেচ পাম্প** স্থাপন, যাতে ডিজেলের খরচ ও কার্বন নিঃসরণ দুটোই কমে।
 - **৪. স্বচ্ছ বিলিং ও প্রিপেইড মিটার:** হয়রানি ও দুর্নীতিমুক্ত **প্রিপেইড/স্মার্ট মিটার** স্থাপন, অনলাইন বিল পরিশোধ এবং গ্রাহকসেবা অ্যাপ চালুর মাধ্যমে সেবা সহজীকরণ।
 
-## Geography & Natural Resources (16)
+## Geography & Natural Resources (17)
 
 ### 1. Where is the Shaat Gombuj Mosque (ষাট গম্বুজ মসজিদ) located in Bangladesh? *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
@@ -554,6 +554,20 @@ Answer: **৯৪তম** — মোট আয়তন **১,৪৭,৫৭০ �
 - সীমান্ত: **ভারতের সঙ্গে প্রায় ৪,১৫৬ কিমি** এবং **মিয়ানমারের সঙ্গে প্রায় ২৭১ কিমি** স্থলসীমান্ত; দক্ষিণে **বঙ্গোপসাগর**।
 - সমুদ্রসীমা: ITLOS (২০১২) ও PCA (২০১৪) রায়ের পর বাংলাদেশ **১,১৮,৮১৩ বর্গ কিলোমিটার** সামুদ্রিক এলাকার অধিকার পেয়েছে — যা দেশের স্থল আয়তনের প্রায় ৮০ শতাংশ।
 - **সতর্কতা:** সূত্রভেদে আয়তনের ক্রম সামান্য ভিন্ন হতে পারে (৯২তম–৯৫তম), কারণ কোন কোন অঞ্চলকে ‘দেশ’ ধরা হচ্ছে তার ওপর তা নির্ভর করে। পরীক্ষায় **৯৪তম** ও **১,৪৭,৫৭০ বর্গ কিমি** লেখাই প্রচলিত উত্তর।
+
+### 17. দেশে প্রথম বাণিজ্যিকভাবে পেয়ারা চাষ কোথায় শুরু হয়? *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: দেশে প্রথম বাণিজ্যিকভাবে পেয়ারা চাষ শুরু হয় পিরোজপুর জেলার স্বরূপকাঠি (বর্তমান নেছারাবাদ) উপজেলার আটঘর-কুড়িয়ানা এলাকায়।
+
+সহজ কথায়
+- আটঘর-কুড়িয়ানা ও আশপাশের গ্রামগুলোতে শত বছরেরও বেশি সময় ধরে বাগান করে বিক্রির জন্য পেয়ারা চাষ হয়ে আসছে।
+- পিরোজপুরের নেছারাবাদ, ঝালকাঠি সদর ও বরিশালের বানারীপাড়া মিলে এই অঞ্চলকে "পেয়ারার রাজ্য" বলা হয়।
+- এখানে খালের ওপর নৌকায় বসে "ভাসমান পেয়ারার হাট" বসে; আটঘর-কুড়িয়ানা ও ঝালকাঠির ভীমরুলীর ভাসমান হাট পর্যটকদের কাছেও জনপ্রিয়।
+- এখানকার পেয়ারা "স্বরূপকাঠির পেয়ারা" নামে পরিচিত।
+
+Points to note
+- পেয়ারার জন্য বিখ্যাত জেলা হিসেবে পিরোজপুর ও ঝালকাঠি দুটোই আসে; "প্রথম বাণিজ্যিক চাষ" প্রশ্নে স্বরূপকাঠি (পিরোজপুর) লেখাই প্রচলিত উত্তর।
+- পেয়ারা ভিটামিন C-এর খুব ভালো উৎস।
 
 ## Constitution, Politics & Governance (14)
 
@@ -937,103 +951,7 @@ Answer: **MOWCA — Ministry of Women and Children Affairs** (মহিলা �
 - অধীনস্থ প্রতিষ্ঠান: **মহিলাবিষয়ক অধিদপ্তর**, **জাতীয় মহিলা সংস্থা**, **বাংলাদেশ শিশু একাডেমি**, এবং **জাতীয় শিশু-কিশোর একাডেমি**।
 - সংশ্লিষ্ট পূর্ণরূপ যেগুলো একসঙ্গে আসে: **MOEF** — Ministry of Environment and Forests; **MOPA** — Ministry of Public Administration; **MOF** — Ministry of Finance; **MOHFW** — Ministry of Health and Family Welfare; **MOSICT** — Ministry of Science and ICT.
 
-## Culture, Literature & Awards (10)
-
-### 1. জাতীয় সংগীত এর প্রথম কত লাইন পরিবেশন করা হয়? *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1450 (ET: N/A)]*
-
-Answer: রাষ্ট্রীয় ও আনুষ্ঠানিক পরিবেশনায় জাতীয় সংগীতের **প্রথম ১০ লাইন** গাওয়া হয়; আর **সামরিক বাদ্যযন্ত্রে (instrumental)** পরিবেশনের ক্ষেত্রে **প্রথম ৪ লাইন** বাজানো হয়।
-
-- বাংলাদেশের জাতীয় সংগীত **‘আমার সোনার বাংলা’** রচনা ও সুরারোপ করেন **রবীন্দ্রনাথ ঠাকুর** (১৯০৫ সালে, বঙ্গভঙ্গ আন্দোলনের সময়)। **মূল গানটিতে ২৫ লাইন** রয়েছে।
-- ১৯৭২ সালের **‘Bangladesh National Anthem, Flag and Emblem Order’** অনুযায়ী প্রথম **১০ লাইন** আনুষ্ঠানিক জাতীয় সংগীত হিসেবে গৃহীত।
-- গানটি প্রথম **জাতীয় সংগীত হিসেবে গাওয়া হয় ১৭ এপ্রিল ১৯৭১** তারিখে, মুজিবনগর সরকারের শপথ অনুষ্ঠানে।
-- সুরটি **গগন হরকরা**-র বাউল গান **‘আমি কোথায় পাব তারে’**-র সুরে অনুপ্রাণিত।
-- পরীক্ষায় সাধারণত প্রত্যাশিত উত্তর **১০ লাইন**।
-
-### 2. ২০২৫ সালে প্রতিবাদী তারুণ্য ক্ষেত্রে "স্বাধীনতা পুরস্কার" কাকে প্রদান করা হয়? *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1349 (ET: N/A)]*
-
-Answer: **আবরার ফাহাদ**-কে, **মরণোত্তরভাবে**।
-
-- **২০২৫ সালের স্বাধীনতা পুরস্কার** প্রদান করা হয় **২৫ মার্চ ২০২৫** তারিখে, ঢাকার **ওসমানী স্মৃতি মিলনায়তনে**; পুরস্কার তুলে দেন প্রধান উপদেষ্টা **ড. মুহাম্মদ ইউনূস**।
-- ওই বছর **‘প্রতিবাদী তারুণ্য’** একটি **নতুন সংযোজিত ক্যাটাগরি** ছিল, এবং এতে মরণোত্তর পুরস্কার পান **বুয়েটের শিক্ষার্থী আবরার ফাহাদ**, যিনি ২০১৯ সালে ছাত্রাবাসে নির্যাতনে নিহত হন।
-- সেবার মোট **৭ জন** ব্যক্তি/প্রতিষ্ঠান স্বাধীনতা পুরস্কার পান, যাঁদের **৬ জনই মরণোত্তর**।
-- **স্বাধীনতা পুরস্কার** বাংলাদেশের **সর্বোচ্চ রাষ্ট্রীয় বেসামরিক সম্মাননা**; এটি প্রবর্তিত হয় **১৯৭৭ সালে** এবং প্রতিবছর **২৬ মার্চ স্বাধীনতা দিবস** উপলক্ষে ঘোষণা করা হয়। দ্বিতীয় সর্বোচ্চ সম্মাননা **একুশে পদক** (প্রবর্তন ১৯৭৬)।
-
-### 3. What is the name of the first Bangladeshi film at the Oscars? *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CMPCT 430 (ET: BIBM)]*
-
-Answer: **"Matir Moina" (The Clay Bird, 2002)**, directed by **Tareque Masud**.
-
-- It was the **first Bangladeshi film submitted to the Academy Awards (Oscars)**, entered in the **Best Foreign Language Film** category for the 2003 Oscars. It was **not nominated**, but the submission itself was a first for Bangladesh.
-- The film is **semi-autobiographical**, set in the **1960s** in the run-up to the Liberation War. It follows a boy sent to a madrasa by his devout father, and through that family's division it shows the wider political and religious tension of East Pakistan.
-- At the **Cannes Film Festival 2002** it won the **FIPRESCI International Critics' Prize** in the Directors' Fortnight section — the first major international award for a Bangladeshi film.
-- **Tareque Masud** also made the documentary **"Muktir Gaan"** (Song of Freedom, 1995) about the Liberation War. He died in a road accident in **2011**.
-
-### 4. American poet and activist Allen Ginsberg wrote a poem, inspired by the plight of the East Bengali refugees from the 1971 Bangladesh Liberation War. What is the name of the poem? *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CMPCT 430 (ET: BIBM)]*
-
-Answer: **"September on Jessore Road"**.
-
-- The American Beat poet **Allen Ginsberg** visited the refugee camps along the **Jessore Road** on the Bangladesh–India border in **1971**, where millions of East Bengali refugees had fled after the Pakistani crackdown.
-- The poem describes the hunger, disease and death he saw there, with its repeated anguished line **"How many children are we who are dying?"**. It is one of the most powerful pieces of international literature written about the Liberation War.
-- Ginsberg later set the poem to music and performed it with **Bob Dylan** at the **Concert for Bangladesh (1 August 1971)** era benefit events, which helped bring world attention and funds to the refugee crisis.
-- Other notable international support for the cause: the **Concert for Bangladesh** at Madison Square Garden, organised by **George Harrison** and **Pandit Ravi Shankar**.
-
-### 5. What is Padma Shri Award? Mention the name of Renowned Bangladeshi singer who has recently got the Padma Shri Award. *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 322 (ET: BIBM)]*
-
-Answer:
-
-- **Padma Shri** is the **fourth-highest civilian award** of the **Republic of India**, given for distinguished service in any field — arts, education, literature, science, sport, medicine, social work, public affairs, civil service, trade and industry. It was instituted in **1954** and is announced every year on **Republic Day (26 January)**.
-- India's civilian honours in order: **Bharat Ratna** (highest) → **Padma Vibhushan** → **Padma Bhushan** → **Padma Shri**.
-- **The Bangladeshi recipient:** **Rezwana Choudhury Bannya**, the renowned **Rabindra Sangeet** exponent, received the **Padma Shri in 2024** in the **Arts** category.
-- She is the founder of the music school **Shurer Dhara** and is widely regarded as the leading Rabindra Sangeet artist of Bangladesh.
-- Earlier Bangladeshis so honoured include **Sanjida Khatun** (Padma Shri 2021) and the late **Ustad Rashid Khan**-linked cultural figures; the award to a foreign national is a recognition of cultural ties between the two countries.
-
-### 6. Who was awarded the Meril-Prothom Alo Lifetime Award 2022? *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 CMPCT 530 (ET: MIST)]*
-
-Answer: Playback singer **Syed Abdul Hadi** and actress **Rozina**.
-
-- The **Meril–Prothom Alo Award** is one of Bangladesh's most popular entertainment awards, started in **1998**. It is jointly organised by the daily **Prothom Alo** and the brand **Meril**.
-- It has two kinds of prize: **Critics' Choice awards**, decided by a jury of specialists, and **Popular/Readers' Choice awards**, decided by public votes sent in by readers.
-- The **Lifetime Achievement Award (আজীবন সম্মাননা)** is given for a whole career's contribution to film, music, television or theatre.
-- **Syed Abdul Hadi** is among the most celebrated playback singers of Bangladesh, known for songs such as *"Jodi Kichhu Amare Shudhao"*. **Rozina** was a leading film actress of the 1970s and 1980s and a National Film Award winner.
-- **Caution:** the recipients change every year, so confirm the names for the year named in the question.
-
-### 7. Who got independence award 2023? *[Sonali & Janata Bank Officer (IT) 14.10.2023 CMPCT 529 (ET: MIST)]*
-
-Answer: In **2023**, the **Independence Award (স্বাধীনতা পুরস্কার)** went to **nine individuals and one institution** — ten recipients in all.
-
-- Among the individuals were freedom fighters and public figures recognised in categories such as the **Liberation War**, **public service**, **science and technology**, **literature**, **culture** and **social service**.
-- The **institution** honoured was the **Fire Service and Civil Defence Directorate**, for its service in disaster response.
-- **About the award:** the **Independence Award** is Bangladesh's **highest state civilian honour**, instituted in **1977**. It is announced every year around **26 March, Independence Day**, and is conferred by the head of government.
-- The categories are fixed by policy: Liberation War, language movement, education, literature, culture, science and technology, medicine, social service, sports, agriculture, public service and research. The second-highest civilian honour is the **Ekushey Padak** (instituted 1976), announced on 21 February.
-- **Caution:** the list of recipients changes every year, so confirm the names for the specific year asked.
-
-### 8. জাতীয় যুব দিবস কবে? *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CMPCT 508 (ET: N/A)]*
-
-Answer: **১ নভেম্বর।**
-
-- **জাতীয় যুব দিবস** প্রতিবছর **১ নভেম্বর** পালিত হয়। আয়োজক **যুব ও ক্রীড়া মন্ত্রণালয়** এবং **যুব উন্নয়ন অধিদপ্তর**।
-- দিবসটির উদ্দেশ্য: যুবসমাজকে **দক্ষতা উন্নয়ন, আত্মকর্মসংস্থান ও উদ্যোক্তা** হিসেবে গড়ে তোলার বার্তা ছড়িয়ে দেওয়া এবং জাতীয় উন্নয়নে তাদের ভূমিকাকে স্বীকৃতি দেওয়া। এদিন সফল আত্মকর্মী ও যুব সংগঠনকে **জাতীয় যুব পুরস্কার** দেওয়া হয়।
-- **যুবনীতি অনুযায়ী বাংলাদেশে ‘যুব’ বলতে ১৮–৩৫ বছর বয়সীদের** বোঝানো হয়। দেশের জনসংখ্যার প্রায় এক-তৃতীয়াংশ এই বয়সসীমায় — একে বলা হয় **‘ডেমোগ্রাফিক ডিভিডেন্ড’**।
-- পাশাপাশি মনে রাখুন: **আন্তর্জাতিক যুব দিবস ১২ আগস্ট** (জাতিসংঘ ঘোষিত)।
-
-### 9. বাংলাদেশের জাতীয় পতাকার ডিজাইনার কে? *[Ministry of Land Assistant Maintenance Engineer 2023 CMPCT 597 (ET: N/A)]*
-
-Answer: **শিল্পী কামরুল হাসান** — বর্তমান জাতীয় পতাকার চূড়ান্ত নকশাকার।
-
-- **প্রাথমিক পতাকা (১৯৭১):** সবুজ জমিনে লাল বৃত্ত, এবং বৃত্তের ভেতরে **সোনালি রঙে বাংলাদেশের মানচিত্র**। এর নকশা করেন **শিব নারায়ণ দাস** ও তাঁর সহযোগীরা। এই পতাকা প্রথম উত্তোলন করা হয় **২ মার্চ ১৯৭১** তারিখে ঢাকা বিশ্ববিদ্যালয়ের কলাভবনে, উত্তোলন করেন **আ স ম আবদুর রব**।
-- **চূড়ান্ত পতাকা (১৯৭২):** স্বাধীনতার পর **শিল্পী কামরুল হাসান** মানচিত্রটি বাদ দিয়ে নকশাটি সরল করেন — কারণ মানচিত্র আঁকা কঠিন এবং পতাকার উল্টো দিকে তা বিপরীত দেখায়। এই নকশাই **১৭ জানুয়ারি ১৯৭২** থেকে কার্যকর।
-- **পতাকার বিবরণ:** অনুপাত **১০ : ৬** (দৈর্ঘ্য : প্রস্থ); লাল বৃত্তের ব্যাস পতাকার দৈর্ঘ্যের **এক-পঞ্চমাংশ**; বৃত্তের কেন্দ্র দৈর্ঘ্যের দিকে **ঠিক মাঝখান থেকে একটু বাঁ দিকে (৯/২০ অংশে)** — যাতে উড়ন্ত অবস্থায় বৃত্তটি মাঝখানে দেখায়।
-- **প্রতীক:** **সবুজ** — বাংলার সবুজ প্রকৃতি ও তারুণ্য; **লাল বৃত্ত** — উদীয়মান সূর্য এবং মুক্তিযুদ্ধে শহীদদের রক্ত।
-
-### 10. ৪. সম্প্রতি প্রধানমন্ত্রী শেখ হাসিনা কি পুরস্কারে ভূষিত হয়েছেন? কারা প্রদান করেছে সেই পুরস্কার? *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 943 (ET: N/A)]*
-
-Answer: **‘এসডিজি প্রগ্রেস অ্যাওয়ার্ড’ (SDG Progress Award)** — প্রদান করে জাতিসংঘের **সাসটেইনেবল ডেভেলপমেন্ট সলিউশনস নেটওয়ার্ক (SDSN)**।
-
-- পুরস্কারটি তৎকালীন প্রধানমন্ত্রী **শেখ হাসিনা**-কে দেওয়া হয় **২০২১ সালের সেপ্টেম্বরে**, জাতিসংঘ সাধারণ পরিষদের অধিবেশনের ফাঁকে নিউইয়র্কে।
-- **কারণ:** **টেকসই উন্নয়ন অভীষ্ট (SDG)** অর্জনে বাংলাদেশের উল্লেখযোগ্য অগ্রগতির স্বীকৃতিস্বরূপ — বিশেষত দারিদ্র্য হ্রাস, খাদ্য নিরাপত্তা, শিক্ষায় লিঙ্গসমতা, শিশু ও মাতৃমৃত্যু হ্রাস এবং টিকাদান কর্মসূচিতে সাফল্য।
-- **SDSN** হলো জাতিসংঘের উদ্যোগে ২০১২ সালে গঠিত একটি বৈশ্বিক গবেষণা ও নীতি-নেটওয়ার্ক, যার সভাপতি অর্থনীতিবিদ **জেফরি স্যাক্স**। এটি প্রতিবছর **Sustainable Development Report** প্রকাশ করে।
-- তাঁর প্রাপ্ত অন্যান্য আন্তর্জাতিক স্বীকৃতির মধ্যে রয়েছে **‘চ্যাম্পিয়নস অব দ্য আর্থ’** (জাতিসংঘ পরিবেশ কর্মসূচি, ২০১৫) এবং **‘ভ্যাকসিন হিরো’** (গ্যাভি, ২০১৯)।
-
-## Current Affairs & Miscellaneous (10)
+## Current Affairs & Miscellaneous (12)
 
 ### 1. FTR এবং TIP এর পার্থক্য উল্লেখ করে এদের মধ্যে পার্থক্য কি? *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
 
@@ -1203,6 +1121,193 @@ Answer:
 
 - **মনে রাখার বিষয়:** সংখ্যাগুলো (প্রায় ১২ লক্ষ, ২০১৭ সালের আগস্ট, ১৯৮২ সালের নাগরিকত্ব আইন, ICJ-তে গাম্বিয়ার মামলা ২০১৯) উত্তরে ব্যবহার করলে উত্তর তথ্যনির্ভর ও বিশ্বাসযোগ্য হয়।
 
+### 11. জুলাই স্মৃতি জাদুঘর কবে উদ্বোধন করা হয়? *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: জুলাই স্মৃতি জাদুঘর (জুলাই গণঅভ্যুত্থান স্মৃতি জাদুঘর) উদ্বোধন করা হয় ৫ আগস্ট ২০২৬।
+
+মূল তথ্য
+
+| বিষয় | তথ্য |
+|---|---|
+| পুরো নাম | জুলাই গণঅভ্যুত্থান স্মৃতি জাদুঘর |
+| উদ্বোধন | ৫ আগস্ট ২০২৬ (বুধবার) |
+| উদ্বোধক | প্রধানমন্ত্রী তারেক রহমান |
+| অবস্থান | সাবেক গণভবন, শেরেবাংলা নগর, ঢাকা |
+| বিষয়বস্তু | ২০২৪ সালের জুলাই-আগস্টের ছাত্র-জনতার গণঅভ্যুত্থানের স্মৃতি |
+
+কেন ৫ আগস্ট
+- ২০২৪ সালের ৫ আগস্ট ছাত্র-জনতার গণঅভ্যুত্থানের মুখে তৎকালীন প্রধানমন্ত্রী শেখ হাসিনা পদত্যাগ করে দেশ ছাড়েন।
+- সেদিন মানুষ তাঁর সরকারি বাসভবন গণভবনে ঢুকে পড়ে। পরে এই ভবনটিকেই জাদুঘর বানানোর সিদ্ধান্ত হয়।
+- তাই অভ্যুত্থানের দ্বিতীয় বার্ষিকীতে জাদুঘরটি উদ্বোধন করা হয়।
+
+Points to note
+- দুটি তারিখ গুলিয়ে ফেলবেন না: অভ্যুত্থানের বিজয় ৫ আগস্ট ২০২৪, আর জাদুঘর উদ্বোধন ৫ আগস্ট ২০২৬।
+- ৫ আগস্ট `জুলাই গণঅভ্যুত্থান দিবস` হিসেবে পালিত হয়, আর ১৬ জুলাই `জুলাই শহীদ দিবস`।
+
+### 12. Non Department(50) *[Sonali Bank Ltd. Officer IT 2021 (ET: N/A)]*
+
+   1. Focus Writing on: The Role of Telecommunication in Economic Development growth of Bangladesh.
+   2. দক্ষ মানবসম্পদ উন্নয়নে আমাদের শিক্ষা ব্যবস্থার ভূমিকা।
+   3. অনুবাদ B2E
+   4. অনুবাদ: E2B
+
+   5.Five Short Question:
+
+   1. Who is the Actor as Harry in Horry porter movie's.
+   2. In Kosovo, Which is the Ethnic Minority Group ----
+   3. Which colour used in signal for Ship in sea port?
+   4. Which month is leap year according to new calculated bangla calendar.
+   5. Which planet is the most hottest in the Solar system.
+
+Answer: পাঁচটি সংক্ষিপ্ত প্রশ্নের উত্তর: (১) Daniel Radcliffe, (২) সার্ব (Serbs), (৩) লাল ও সবুজ, (৪) ফাল্গুন, (৫) শুক্র (Venus)। দুটি Focus Writing-এর উত্তর নিচে দেওয়া হলো। অনুবাদ দুটির মূল অনুচ্ছেদ উৎসে নেই, তাই সেগুলোর উত্তর দেওয়া সম্ভব নয়।
+
+**(৫) পাঁচটি সংক্ষিপ্ত প্রশ্ন**
+
+| প্রশ্ন | উত্তর | ব্যাখ্যা |
+|---|---|---|
+| ১. হ্যারি চরিত্রের অভিনেতা | **Daniel Radcliffe** | ২০০১ থেকে ২০১১ সাল পর্যন্ত আটটি সিনেমায় অভিনয় করেন; মূল বইয়ের লেখক J. K. Rowling |
+| ২. কসোভোর জাতিগত সংখ্যালঘু | **সার্ব (Serbs)** | সংখ্যাগরিষ্ঠ আলবেনীয়, প্রায় ৯০%; সার্বরা সবচেয়ে বড় সংখ্যালঘু |
+| ৩. জাহাজের সংকেতের রং | **লাল ও সবুজ** | জাহাজের বাঁ (port) পাশে লাল, ডান (starboard) পাশে সবুজ বাতি; পেছনে সাদা |
+| ৪. নতুন বাংলা বর্ষপঞ্জিতে অধিবর্ষের মাস | **ফাল্গুন** | সাধারণ বছরে ২৯ দিন, অধিবর্ষে ৩০ দিন (অক্টোবর ২০১৯ থেকে কার্যকর) |
+| ৫. সবচেয়ে উত্তপ্ত গ্রহ | **শুক্র (Venus)** | তাপমাত্রা প্রায় ৪৬৭° সেলসিয়াস; ঘন কার্বন ডাই-অক্সাইডের বায়ুমণ্ডল তাপ আটকে রাখে |
+
+- বুধ (Mercury) সূর্যের সবচেয়ে কাছে, কিন্তু সবচেয়ে গরম নয়। বুধের প্রায় কোনো বায়ুমণ্ডল নেই, তাই তাপ ধরে রাখতে পারে না।
+- নতুন বাংলা বর্ষপঞ্জিতে বৈশাখ থেকে আশ্বিন ৩১ দিন; কার্তিক, অগ্রহায়ণ, পৌষ, মাঘ ও চৈত্র ৩০ দিন; ফাল্গুন ২৯ দিন।
+- ৩ নম্বর প্রশ্নটি স্পষ্ট নয়, কারণ কোন সংকেতের কথা বলা হয়েছে তা লেখা নেই। এখানে জাহাজের নৌ-বাতির আন্তর্জাতিক নিয়ম অনুযায়ী উত্তর দেওয়া হয়েছে।
+
+**(১) The Role of Telecommunication in Economic Development growth of Bangladesh**
+
+Telecommunication means sending voice, data and pictures over a distance by mobile phone, internet and satellite. Today it is a basic need of the economy, like roads and electricity.
+
+The sector has grown very fast. In September 2026 Bangladesh had about 191 million mobile connections, and in June 2026 about 136 million internet connections. The direct share of the sector in GDP is below 1%, but with the services that depend on it, the share is said to be close to 6%.
+
+How it helps the economy
+- Mobile banking: services such as bKash and Nagad bring people without a bank account into the financial system.
+- Business: e-commerce and f-commerce let small sellers reach buyers in the whole country.
+- Jobs: call centres, freelancing, software and mobile shops give work to many young people.
+- Farming: farmers get weather news and market prices on the phone, so they lose less.
+- Government income: licence fees, spectrum fees and taxes from operators.
+- Services: online education, telemedicine and e-government save time and money.
+
+There are problems too: slow internet in villages, high taxes, costly smartphones and cyber crime. The government should lower the cost of data and devices, extend fibre to every union and make the networks safe. Then telecommunication will help every part of the country to grow.
+
+**(২) দক্ষ মানবসম্পদ উন্নয়নে আমাদের শিক্ষা ব্যবস্থার ভূমিকা**
+
+জনসংখ্যা তখনই সম্পদ, যখন তা শিক্ষা ও প্রশিক্ষণে দক্ষ হয়। দক্ষ মানবসম্পদ তৈরির প্রধান কারখানা হলো শিক্ষা ব্যবস্থা।
+
+ভূমিকা
+- প্রাথমিক শিক্ষা পড়া, লেখা ও হিসাবের ভিত্তি গড়ে।
+- মাধ্যমিক শিক্ষা চিন্তা, ভাষা ও ডিজিটাল দক্ষতা তৈরি করে।
+- কারিগরি ও বৃত্তিমূলক শিক্ষা সরাসরি কাজের দক্ষতা দেয়।
+- উচ্চশিক্ষা গবেষক, প্রকৌশলী, চিকিৎসক ও দক্ষ প্রশাসক তৈরি করে।
+- শিক্ষা সততা, শৃঙ্খলা ও নেতৃত্বের মতো গুণও গড়ে তোলে।
+
+সমস্যা: আমাদের শিক্ষা এখনো অনেকটা মুখস্থনির্ভর ও সনদমুখী। শিল্পের চাহিদার সঙ্গে পাঠ্যক্রমের মিল কম। ফলে উচ্চশিক্ষিত তরুণদের মধ্যে বেকারত্বের হার বেশি; ২০২৪ সালে তা ছিল প্রায় ১৩.৫%। দক্ষ শিক্ষক, গবেষণাগার ও গবেষণায় বরাদ্দেরও ঘাটতি আছে।
+
+করণীয়
+- পাঠ্যক্রমে হাতে-কলমে কাজ, আইসিটি ও ভাষা শিক্ষায় জোর দেওয়া।
+- কারিগরি শিক্ষার মান ও সামাজিক মর্যাদা বাড়ানো।
+- শিল্পপ্রতিষ্ঠানের সঙ্গে মিলে ইন্টার্নশিপ ও প্রশিক্ষণ চালু করা।
+- শিক্ষকদের নিয়মিত প্রশিক্ষণ ও শিক্ষায় বাজেট বাড়ানো।
+
+যুগের উপযোগী শিক্ষা ব্যবস্থা গড়তে পারলেই বাংলাদেশের বিশাল তরুণ জনগোষ্ঠী দক্ষ মানবসম্পদে পরিণত হবে।
+
+## Culture, Literature & Awards (10)
+
+### 1. জাতীয় সংগীত এর প্রথম কত লাইন পরিবেশন করা হয়? *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1450 (ET: N/A)]*
+
+Answer: রাষ্ট্রীয় ও আনুষ্ঠানিক পরিবেশনায় জাতীয় সংগীতের **প্রথম ১০ লাইন** গাওয়া হয়; আর **সামরিক বাদ্যযন্ত্রে (instrumental)** পরিবেশনের ক্ষেত্রে **প্রথম ৪ লাইন** বাজানো হয়।
+
+- বাংলাদেশের জাতীয় সংগীত **‘আমার সোনার বাংলা’** রচনা ও সুরারোপ করেন **রবীন্দ্রনাথ ঠাকুর** (১৯০৫ সালে, বঙ্গভঙ্গ আন্দোলনের সময়)। **মূল গানটিতে ২৫ লাইন** রয়েছে।
+- ১৯৭২ সালের **‘Bangladesh National Anthem, Flag and Emblem Order’** অনুযায়ী প্রথম **১০ লাইন** আনুষ্ঠানিক জাতীয় সংগীত হিসেবে গৃহীত।
+- গানটি প্রথম **জাতীয় সংগীত হিসেবে গাওয়া হয় ১৭ এপ্রিল ১৯৭১** তারিখে, মুজিবনগর সরকারের শপথ অনুষ্ঠানে।
+- সুরটি **গগন হরকরা**-র বাউল গান **‘আমি কোথায় পাব তারে’**-র সুরে অনুপ্রাণিত।
+- পরীক্ষায় সাধারণত প্রত্যাশিত উত্তর **১০ লাইন**।
+
+### 2. ২০২৫ সালে প্রতিবাদী তারুণ্য ক্ষেত্রে "স্বাধীনতা পুরস্কার" কাকে প্রদান করা হয়? *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1349 (ET: N/A)]*
+
+Answer: **আবরার ফাহাদ**-কে, **মরণোত্তরভাবে**।
+
+- **২০২৫ সালের স্বাধীনতা পুরস্কার** প্রদান করা হয় **২৫ মার্চ ২০২৫** তারিখে, ঢাকার **ওসমানী স্মৃতি মিলনায়তনে**; পুরস্কার তুলে দেন প্রধান উপদেষ্টা **ড. মুহাম্মদ ইউনূস**।
+- ওই বছর **‘প্রতিবাদী তারুণ্য’** একটি **নতুন সংযোজিত ক্যাটাগরি** ছিল, এবং এতে মরণোত্তর পুরস্কার পান **বুয়েটের শিক্ষার্থী আবরার ফাহাদ**, যিনি ২০১৯ সালে ছাত্রাবাসে নির্যাতনে নিহত হন।
+- সেবার মোট **৭ জন** ব্যক্তি/প্রতিষ্ঠান স্বাধীনতা পুরস্কার পান, যাঁদের **৬ জনই মরণোত্তর**।
+- **স্বাধীনতা পুরস্কার** বাংলাদেশের **সর্বোচ্চ রাষ্ট্রীয় বেসামরিক সম্মাননা**; এটি প্রবর্তিত হয় **১৯৭৭ সালে** এবং প্রতিবছর **২৬ মার্চ স্বাধীনতা দিবস** উপলক্ষে ঘোষণা করা হয়। দ্বিতীয় সর্বোচ্চ সম্মাননা **একুশে পদক** (প্রবর্তন ১৯৭৬)।
+
+### 3. What is the name of the first Bangladeshi film at the Oscars? *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CMPCT 430 (ET: BIBM)]*
+
+Answer: **"Matir Moina" (The Clay Bird, 2002)**, directed by **Tareque Masud**.
+
+- It was the **first Bangladeshi film submitted to the Academy Awards (Oscars)**, entered in the **Best Foreign Language Film** category for the 2003 Oscars. It was **not nominated**, but the submission itself was a first for Bangladesh.
+- The film is **semi-autobiographical**, set in the **1960s** in the run-up to the Liberation War. It follows a boy sent to a madrasa by his devout father, and through that family's division it shows the wider political and religious tension of East Pakistan.
+- At the **Cannes Film Festival 2002** it won the **FIPRESCI International Critics' Prize** in the Directors' Fortnight section — the first major international award for a Bangladeshi film.
+- **Tareque Masud** also made the documentary **"Muktir Gaan"** (Song of Freedom, 1995) about the Liberation War. He died in a road accident in **2011**.
+
+### 4. American poet and activist Allen Ginsberg wrote a poem, inspired by the plight of the East Bengali refugees from the 1971 Bangladesh Liberation War. What is the name of the poem? *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CMPCT 430 (ET: BIBM)]*
+
+Answer: **"September on Jessore Road"**.
+
+- The American Beat poet **Allen Ginsberg** visited the refugee camps along the **Jessore Road** on the Bangladesh–India border in **1971**, where millions of East Bengali refugees had fled after the Pakistani crackdown.
+- The poem describes the hunger, disease and death he saw there, with its repeated anguished line **"How many children are we who are dying?"**. It is one of the most powerful pieces of international literature written about the Liberation War.
+- Ginsberg later set the poem to music and performed it with **Bob Dylan** at the **Concert for Bangladesh (1 August 1971)** era benefit events, which helped bring world attention and funds to the refugee crisis.
+- Other notable international support for the cause: the **Concert for Bangladesh** at Madison Square Garden, organised by **George Harrison** and **Pandit Ravi Shankar**.
+
+### 5. What is Padma Shri Award? Mention the name of Renowned Bangladeshi singer who has recently got the Padma Shri Award. *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 322 (ET: BIBM)]*
+
+Answer:
+
+- **Padma Shri** is the **fourth-highest civilian award** of the **Republic of India**, given for distinguished service in any field — arts, education, literature, science, sport, medicine, social work, public affairs, civil service, trade and industry. It was instituted in **1954** and is announced every year on **Republic Day (26 January)**.
+- India's civilian honours in order: **Bharat Ratna** (highest) → **Padma Vibhushan** → **Padma Bhushan** → **Padma Shri**.
+- **The Bangladeshi recipient:** **Rezwana Choudhury Bannya**, the renowned **Rabindra Sangeet** exponent, received the **Padma Shri in 2024** in the **Arts** category.
+- She is the founder of the music school **Shurer Dhara** and is widely regarded as the leading Rabindra Sangeet artist of Bangladesh.
+- Earlier Bangladeshis so honoured include **Sanjida Khatun** (Padma Shri 2021) and the late **Ustad Rashid Khan**-linked cultural figures; the award to a foreign national is a recognition of cultural ties between the two countries.
+
+### 6. Who was awarded the Meril-Prothom Alo Lifetime Award 2022? *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 CMPCT 530 (ET: MIST)]*
+
+Answer: Playback singer **Syed Abdul Hadi** and actress **Rozina**.
+
+- The **Meril–Prothom Alo Award** is one of Bangladesh's most popular entertainment awards, started in **1998**. It is jointly organised by the daily **Prothom Alo** and the brand **Meril**.
+- It has two kinds of prize: **Critics' Choice awards**, decided by a jury of specialists, and **Popular/Readers' Choice awards**, decided by public votes sent in by readers.
+- The **Lifetime Achievement Award (আজীবন সম্মাননা)** is given for a whole career's contribution to film, music, television or theatre.
+- **Syed Abdul Hadi** is among the most celebrated playback singers of Bangladesh, known for songs such as *"Jodi Kichhu Amare Shudhao"*. **Rozina** was a leading film actress of the 1970s and 1980s and a National Film Award winner.
+- **Caution:** the recipients change every year, so confirm the names for the year named in the question.
+
+### 7. Who got independence award 2023? *[Sonali & Janata Bank Officer (IT) 14.10.2023 CMPCT 529 (ET: MIST)]*
+
+Answer: In **2023**, the **Independence Award (স্বাধীনতা পুরস্কার)** went to **nine individuals and one institution** — ten recipients in all.
+
+- Among the individuals were freedom fighters and public figures recognised in categories such as the **Liberation War**, **public service**, **science and technology**, **literature**, **culture** and **social service**.
+- The **institution** honoured was the **Fire Service and Civil Defence Directorate**, for its service in disaster response.
+- **About the award:** the **Independence Award** is Bangladesh's **highest state civilian honour**, instituted in **1977**. It is announced every year around **26 March, Independence Day**, and is conferred by the head of government.
+- The categories are fixed by policy: Liberation War, language movement, education, literature, culture, science and technology, medicine, social service, sports, agriculture, public service and research. The second-highest civilian honour is the **Ekushey Padak** (instituted 1976), announced on 21 February.
+- **Caution:** the list of recipients changes every year, so confirm the names for the specific year asked.
+
+### 8. জাতীয় যুব দিবস কবে? *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CMPCT 508 (ET: N/A)]*
+
+Answer: **১ নভেম্বর।**
+
+- **জাতীয় যুব দিবস** প্রতিবছর **১ নভেম্বর** পালিত হয়। আয়োজক **যুব ও ক্রীড়া মন্ত্রণালয়** এবং **যুব উন্নয়ন অধিদপ্তর**।
+- দিবসটির উদ্দেশ্য: যুবসমাজকে **দক্ষতা উন্নয়ন, আত্মকর্মসংস্থান ও উদ্যোক্তা** হিসেবে গড়ে তোলার বার্তা ছড়িয়ে দেওয়া এবং জাতীয় উন্নয়নে তাদের ভূমিকাকে স্বীকৃতি দেওয়া। এদিন সফল আত্মকর্মী ও যুব সংগঠনকে **জাতীয় যুব পুরস্কার** দেওয়া হয়।
+- **যুবনীতি অনুযায়ী বাংলাদেশে ‘যুব’ বলতে ১৮–৩৫ বছর বয়সীদের** বোঝানো হয়। দেশের জনসংখ্যার প্রায় এক-তৃতীয়াংশ এই বয়সসীমায় — একে বলা হয় **‘ডেমোগ্রাফিক ডিভিডেন্ড’**।
+- পাশাপাশি মনে রাখুন: **আন্তর্জাতিক যুব দিবস ১২ আগস্ট** (জাতিসংঘ ঘোষিত)।
+
+### 9. বাংলাদেশের জাতীয় পতাকার ডিজাইনার কে? *[Ministry of Land Assistant Maintenance Engineer 2023 CMPCT 597 (ET: N/A)]*
+
+Answer: **শিল্পী কামরুল হাসান** — বর্তমান জাতীয় পতাকার চূড়ান্ত নকশাকার।
+
+- **প্রাথমিক পতাকা (১৯৭১):** সবুজ জমিনে লাল বৃত্ত, এবং বৃত্তের ভেতরে **সোনালি রঙে বাংলাদেশের মানচিত্র**। এর নকশা করেন **শিব নারায়ণ দাস** ও তাঁর সহযোগীরা। এই পতাকা প্রথম উত্তোলন করা হয় **২ মার্চ ১৯৭১** তারিখে ঢাকা বিশ্ববিদ্যালয়ের কলাভবনে, উত্তোলন করেন **আ স ম আবদুর রব**।
+- **চূড়ান্ত পতাকা (১৯৭২):** স্বাধীনতার পর **শিল্পী কামরুল হাসান** মানচিত্রটি বাদ দিয়ে নকশাটি সরল করেন — কারণ মানচিত্র আঁকা কঠিন এবং পতাকার উল্টো দিকে তা বিপরীত দেখায়। এই নকশাই **১৭ জানুয়ারি ১৯৭২** থেকে কার্যকর।
+- **পতাকার বিবরণ:** অনুপাত **১০ : ৬** (দৈর্ঘ্য : প্রস্থ); লাল বৃত্তের ব্যাস পতাকার দৈর্ঘ্যের **এক-পঞ্চমাংশ**; বৃত্তের কেন্দ্র দৈর্ঘ্যের দিকে **ঠিক মাঝখান থেকে একটু বাঁ দিকে (৯/২০ অংশে)** — যাতে উড়ন্ত অবস্থায় বৃত্তটি মাঝখানে দেখায়।
+- **প্রতীক:** **সবুজ** — বাংলার সবুজ প্রকৃতি ও তারুণ্য; **লাল বৃত্ত** — উদীয়মান সূর্য এবং মুক্তিযুদ্ধে শহীদদের রক্ত।
+
+### 10. ৪. সম্প্রতি প্রধানমন্ত্রী শেখ হাসিনা কি পুরস্কারে ভূষিত হয়েছেন? কারা প্রদান করেছে সেই পুরস্কার? *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 943 (ET: N/A)]*
+
+Answer: **‘এসডিজি প্রগ্রেস অ্যাওয়ার্ড’ (SDG Progress Award)** — প্রদান করে জাতিসংঘের **সাসটেইনেবল ডেভেলপমেন্ট সলিউশনস নেটওয়ার্ক (SDSN)**।
+
+- পুরস্কারটি তৎকালীন প্রধানমন্ত্রী **শেখ হাসিনা**-কে দেওয়া হয় **২০২১ সালের সেপ্টেম্বরে**, জাতিসংঘ সাধারণ পরিষদের অধিবেশনের ফাঁকে নিউইয়র্কে।
+- **কারণ:** **টেকসই উন্নয়ন অভীষ্ট (SDG)** অর্জনে বাংলাদেশের উল্লেখযোগ্য অগ্রগতির স্বীকৃতিস্বরূপ — বিশেষত দারিদ্র্য হ্রাস, খাদ্য নিরাপত্তা, শিক্ষায় লিঙ্গসমতা, শিশু ও মাতৃমৃত্যু হ্রাস এবং টিকাদান কর্মসূচিতে সাফল্য।
+- **SDSN** হলো জাতিসংঘের উদ্যোগে ২০১২ সালে গঠিত একটি বৈশ্বিক গবেষণা ও নীতি-নেটওয়ার্ক, যার সভাপতি অর্থনীতিবিদ **জেফরি স্যাক্স**। এটি প্রতিবছর **Sustainable Development Report** প্রকাশ করে।
+- তাঁর প্রাপ্ত অন্যান্য আন্তর্জাতিক স্বীকৃতির মধ্যে রয়েছে **‘চ্যাম্পিয়নস অব দ্য আর্থ’** (জাতিসংঘ পরিবেশ কর্মসূচি, ২০১৫) এবং **‘ভ্যাকসিন হিরো’** (গ্যাভি, ২০১৯)।
+
 ## ICT & Digital Bangladesh (9)
 
 ### 1. What is the name of the first submarine communications cable system that Bangladesh is connected to? [SO IT 25-07-2026]
@@ -1310,7 +1415,7 @@ Answer: **২০০৫ সালে** — **SEA-ME-WE 4** সাবমেরি�
 - পরিচালনাকারী সংস্থা: **বাংলাদেশ সাবমেরিন কেবল কোম্পানি লিমিটেড (BSCCL)**।
 - বিশ্বের **৯৫ শতাংশের বেশি** আন্তর্জাতিক ইন্টারনেট ট্র্যাফিক সমুদ্রতলের ফাইবার-অপটিক কেবল দিয়েই যায়।
 
-## Energy & Power Sector (6)
+## Energy & Power Sector (8)
 
 ### 1. In which year did the first coal-fired Ultra Super Critical Thermal Power Plant start the commercial power supply to the national grid of Bangladesh? *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CMPCT 429 (ET: BIBM)]*
 
@@ -1385,6 +1490,61 @@ Answer: বাংলাদেশে বিদ্যুৎ বিতরণকা�
 - **BREB** গ্রাহকসংখ্যার দিক থেকে সবচেয়ে বড় — দেশের অধিকাংশ গ্রাহকই পল্লী বিদ্যুতের।
 - **বিভ্রান্তি এড়ান:** বিতরণ (distribution) আলাদা, আর **সঞ্চালন (transmission)** করে একটিমাত্র সংস্থা — **PGCB (Power Grid Company of Bangladesh)**। উৎপাদনে রয়েছে BPDB, APSCL, EGCB, NWPGCL, RPCL ও বেসরকারি IPP-গুলো।
 
+### 7. 7: Rooppur Nuclear Power Plant কোন ধরনের জ্বালানি ব্যবহার করে? *[Dhaka Electric Supply Company PLC Sub- Assistant Engineer (Computer) 15.05.2026]*
+
+Answer: রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্র জ্বালানি হিসেবে সমৃদ্ধ ইউরেনিয়াম (Enriched Uranium) ব্যবহার করে। এই জ্বালানি হলো ইউরেনিয়াম ডাই-অক্সাইডের (UO2) ছোট ছোট পেলেট, যেখানে ইউরেনিয়াম-২৩৫ প্রায় ৫% পর্যন্ত সমৃদ্ধ করা থাকে।
+
+সহজ ভাষায় ব্যাখ্যা
+- প্রাকৃতিক ইউরেনিয়ামে ইউরেনিয়াম-২৩৫ থাকে মাত্র প্রায় ০.৭%। চুল্লিতে চেইন রিঅ্যাকশন চালাতে একে বাড়িয়ে প্রায় ৫% করা হয়। একেই বলে সমৃদ্ধকরণ (enrichment)।
+- ইউরেনিয়াম-২৩৫ এর নিউক্লিয়াস ভেঙে (nuclear fission) প্রচুর তাপ তৈরি হয়। সেই তাপে পানি বাষ্প হয়, বাষ্প টারবাইন ঘোরায়, আর জেনারেটর বিদ্যুৎ তৈরি করে।
+- পেলেটগুলো জিরকোনিয়াম সংকর ধাতুর নলের ভেতরে রেখে জ্বালানি দণ্ড (fuel rod) বানানো হয়। অনেক দণ্ড মিলে একটি ফুয়েল অ্যাসেম্বলি হয়।
+
+এক নজরে রূপপুর
+
+| বিষয় | তথ্য |
+|---|---|
+| অবস্থান | ঈশ্বরদী, পাবনা |
+| চুল্লির ধরন | VVER-1200 (রাশিয়ার নকশার চাপযুক্ত পানির চুল্লি, Generation III+) |
+| ক্ষমতা | ২টি ইউনিট × ১,২০০ মেগাওয়াট = ২,৪০০ মেগাওয়াট |
+| জ্বালানি সরবরাহকারী | রাশিয়ার Rosatom-এর প্রতিষ্ঠান TVEL |
+| প্রথম জ্বালানি হস্তান্তর | অক্টোবর ২০২৩ |
+| প্রথম লোডে ফুয়েল অ্যাসেম্বলি | প্রতি চুল্লিতে ১৬৩টি |
+| ব্যবহৃত জ্বালানি | চুক্তি অনুযায়ী রাশিয়ায় ফেরত পাঠানো হবে |
+
+মনে রাখার বিষয়
+- রূপপুর বাংলাদেশের প্রথম পারমাণবিক বিদ্যুৎকেন্দ্র; এতে গ্যাস, কয়লা বা তেল পোড়ানো হয় না।
+- পারমাণবিক কেন্দ্র সাধারণত বেস লোড কেন্দ্র হিসেবে সারাদিন একটানা চলে।
+- উত্তরে শুধু "ইউরেনিয়াম" না লিখে "সমৃদ্ধ ইউরেনিয়াম (U-235)" লেখা ভালো। *(তথ্য হালনাগাদ: ২০২৬।)*
+
+### 8. 9: Solar Power Plant এর ২টি সুবিধা লিখ। *[Dhaka Electric Supply Company PLC Sub- Assistant Engineer (Computer) 15.05.2026]*
+
+Answer: সৌর বিদ্যুৎকেন্দ্রের দুটি প্রধান সুবিধা হলো (১) এটি পরিবেশবান্ধব ও নবায়নযোগ্য এবং (২) এর জ্বালানি খরচ নেই, পরিচালনার খরচও কম।
+
+(১) পরিবেশবান্ধব ও নবায়নযোগ্য
+- সূর্যের আলো থেকে বিদ্যুৎ তৈরি হয়, যা কখনো ফুরায় না।
+- বিদ্যুৎ তৈরির সময় কিছু পোড়াতে হয় না। তাই কার্বন ডাই-অক্সাইড, ধোঁয়া বা ছাই বের হয় না।
+
+(২) জ্বালানি খরচ নেই, পরিচালনার খরচ কম
+- সূর্যের আলো বিনামূল্যে পাওয়া যায়। কয়লা, তেল বা LNG আমদানি করতে হয় না, ফলে বৈদেশিক মুদ্রা বাঁচে।
+- সৌর প্যানেলে ঘূর্ণায়মান যন্ত্র নেই, তাই রক্ষণাবেক্ষণ সহজ। প্যানেল সাধারণত ২৫ বছর বা তার বেশি চলে।
+
+```
+সূর্যের আলো ---> সৌর প্যানেল (DC) ---> ইনভার্টার (AC) ---> গ্রিড বা গ্রাহক
+```
+
+সুবিধা ও সীমাবদ্ধতা
+
+| সুবিধা | সীমাবদ্ধতা |
+|---|---|
+| দূষণ নেই | রাতে ও মেঘলা দিনে উৎপাদন হয় না বা কমে |
+| জ্বালানি খরচ নেই | শুরুতে বসানোর খরচ বেশি |
+| দুর্গম এলাকা ও ছাদেও বসানো যায় | বড় কেন্দ্রের জন্য অনেক জমি লাগে |
+
+Points to note
+- অন্য গ্রহণযোগ্য সুবিধা: শব্দ নেই, দ্রুত বসানো যায়, গ্রিড না থাকা এলাকায়ও বিদ্যুৎ দেওয়া যায়।
+- সৌরকোষ (solar cell) সাধারণত সিলিকন দিয়ে তৈরি; এটি আলোক শক্তিকে সরাসরি বিদ্যুৎ শক্তিতে রূপান্তর করে।
+- বাংলাদেশের উদাহরণ: টেকনাফ (কক্সবাজার) ও সরিষাবাড়ী (জামালপুর) সৌর বিদ্যুৎকেন্দ্র।
+
 ## Sports (2)
 
 ### 1. বাংলাদেশ কত সালে টেস্ট ক্রিকেটের মর্যাদা পায়? *[Ministry of Land Assistant Maintenance Engineer 2023 CMPCT 597 (ET: N/A)]*
@@ -1406,9 +1566,9 @@ Answer: **৩টি ম্যাচ** — **২০২৪ টি-টোয়ে�
 - **প্রেক্ষাপট:** টি-টোয়েন্টি বিশ্বকাপে বাংলাদেশের মূল পর্বে জয় বরাবরই কম; ২০০৭ সালের প্রথম আসরে **ওয়েস্ট ইন্ডিজকে** হারানো ছিল প্রথম বড় জয়।
 - **সতর্কতা:** এটি একটি **সময়-নির্ভর পরিসংখ্যান** — প্রতিটি নতুন বিশ্বকাপে সংখ্যা বদলায়। প্রশ্নে **কোন আসর** বোঝানো হচ্ছে তা দেখে নিতে হবে। *(তথ্য হালনাগাদ: ২০২৬।)*
 
-# International Affairs (78)
+# International Affairs (86)
 
-## International Organizations & Abbreviations (23)
+## International Organizations & Abbreviations (27)
 
 ### 1. What is the name of the international organization that monitors global health standards and coordinates the response to pandemics? *[Officer (IT) 31 Jul 2026 bscs 01 (ET: N/A)]*
 
@@ -1708,6 +1868,588 @@ Answer:
 - **মনে রাখার কৌশল:** **জেনেভায় সবচেয়ে বেশি (৫টি: ILO, ITU, WHO, WIPO, WMO)**; রোমে ২টি (FAO, IFAD); ওয়াশিংটনে ২টি (IMF, World Bank)।
 - **সর্বশেষ সংযোজন:** **UNWTO** ২০০৩ সালে বিশেষায়িত সংস্থার মর্যাদা পায় এবং ২০২৪ সালে নাম বদলে **UN Tourism** হয়।
 
+### 24. NATO কোন ধরনের সংগঠন? *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: NATO একটি **আন্তঃসরকারি সামরিক জোট** (intergovernmental military alliance)। এটি সদস্য দেশগুলোর **যৌথ প্রতিরক্ষার (collective defence)** জন্য গঠিত একটি আঞ্চলিক সামরিক ও রাজনৈতিক সংগঠন।
+
+সহজ কথায়: NATO-র কোনো সদস্য দেশ আক্রান্ত হলে বাকি সব সদস্য তাকে রক্ষায় এগিয়ে আসবে — এই অঙ্গীকারের ওপর জোটটি দাঁড়িয়ে আছে।
+
+```
+   পূর্ণরূপ        :  North Atlantic Treaty Organization
+                     (উত্তর আটলান্টিক চুক্তি সংস্থা)
+   ধরন            :  আন্তঃসরকারি সামরিক (প্রতিরক্ষা) জোট
+   প্রতিষ্ঠা        :  ৪ এপ্রিল ১৯৪৯ (ওয়াশিংটন চুক্তি)
+   সদর দপ্তর      :  ব্রাসেলস, বেলজিয়াম
+   সামরিক সদর দপ্তর :  SHAPE, মন্স (Mons), বেলজিয়াম
+   প্রতিষ্ঠাতা সদস্য  :  ১২টি দেশ
+   বর্তমান সদস্য     :  ৩২টি দেশ (৩০টি ইউরোপের, ২টি উত্তর আমেরিকার)
+```
+
+কেন একে সামরিক জোট বলা হয়
+- মূল ভিত্তি **অনুচ্ছেদ ৫ (Article 5)**: একটি সদস্যের ওপর সশস্ত্র আক্রমণকে সব সদস্যের ওপর আক্রমণ হিসেবে ধরা হয়।
+- এটি গঠিত হয়েছিল স্নায়ুযুদ্ধের সময় সোভিয়েত ইউনিয়নের প্রভাব ঠেকাতে। এর পাল্টা জোট ছিল **ওয়ারশ চুক্তি (১৯৫৫)**।
+- অনুচ্ছেদ ৫ এখন পর্যন্ত একবারই প্রয়োগ হয়েছে — ২০০১ সালের ১১ সেপ্টেম্বর যুক্তরাষ্ট্রে হামলার পর।
+
+সাম্প্রতিক সদস্য
+- **ফিনল্যান্ড** — ৩১তম সদস্য (৪ এপ্রিল ২০২৩)।
+- **সুইডেন** — ৩২তম ও সর্বশেষ সদস্য (৭ মার্চ ২০২৪)।
+
+Points to note
+- NATO জাতিসংঘের অঙ্গসংগঠন নয়; এটি একটি স্বাধীন আঞ্চলিক জোট।
+- NATO অর্থনৈতিক বা বাণিজ্যিক সংগঠন নয়; এর মূল কাজ প্রতিরক্ষা।
+- সদস্য সংখ্যা ২০২৬ সালের হিসাবে ৩২।
+
+### 25. ৭. (ঘ) বিমসটেক এর চেয়ারম্যান কোন দেশ এবং এর সদস্য সংখ্যা কয়টি? *[BBA Assistant Maintenance Engineer 12.07.2025 (ET: BUET)], [Bangladesh Bridge Authority Assistant Programmer 12.07.2025 (ET: IBA)]*
+
+Answer: বিমসটেকের বর্তমান চেয়ারম্যান (সভাপতি দেশ) বাংলাদেশ, আর এর সদস্য সংখ্যা ৭টি।
+
+বিমসটেক (BIMSTEC) মানে Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation — বঙ্গোপসাগরের তীরবর্তী দেশগুলোর একটি আঞ্চলিক সহযোগিতা সংস্থা। এটি দক্ষিণ এশিয়া ও দক্ষিণ-পূর্ব এশিয়ার মধ্যে সেতুর কাজ করে।
+
+চেয়ারম্যান (সভাপতি দেশ)
+- ২০২৫ সালের ৪ এপ্রিল থাইল্যান্ডের ব্যাংককে অনুষ্ঠিত ৬ষ্ঠ বিমসটেক শীর্ষ সম্মেলনে থাইল্যান্ড সভাপতির দায়িত্ব বাংলাদেশের কাছে হস্তান্তর করে।
+- এই প্রশ্নের পরীক্ষা (১২ জুলাই ২০২৫) হয়েছিল বাংলাদেশের সভাপতিত্বকালেই। ২০২৬ সালেও বাংলাদেশ সভাপতি দেশ; পরবর্তী (৭ম) শীর্ষ সম্মেলন বাংলাদেশেই হওয়ার কথা, এবং মেয়াদ ২০২৭ পর্যন্ত চলবে বলে জানানো হয়েছে।
+- নিয়ম: সভাপতি দেশ শীর্ষ সম্মেলন আয়োজন করে, তারপর ইংরেজি বর্ণানুক্রমে পরের সদস্য দেশের কাছে দায়িত্ব হস্তান্তর করে।
+
+সদস্য সংখ্যা: ৭টি
+
+| অঞ্চল | সদস্য দেশ |
+|---|---|
+| দক্ষিণ এশিয়া (৫) | বাংলাদেশ, ভারত, ভুটান, নেপাল, শ্রীলঙ্কা |
+| দক্ষিণ-পূর্ব এশিয়া (২) | মিয়ানমার, থাইল্যান্ড |
+
+সংক্ষিপ্ত তথ্য
+- প্রতিষ্ঠা: ৬ জুন ১৯৯৭, ব্যাংকক ঘোষণার মাধ্যমে (শুরুতে BIST-EC নামে ৪ দেশ)।
+- স্থায়ী সচিবালয়: ঢাকা, বাংলাদেশ (২০১৪)।
+- বিমসটেক সনদ (Charter) গৃহীত হয় ৫ম শীর্ষ সম্মেলনে, কলম্বো, ২০২২।
+
+মনে রাখার বিষয়
+- সার্কে পাকিস্তান আছে, বিমসটেকে নেই; বিমসটেকে মিয়ানমার ও থাইল্যান্ড আছে, সার্কে নেই।
+- সভাপতি দেশ সময়ের সঙ্গে বদলায়, তাই উত্তরে সময় উল্লেখ করা ভালো (এখানে: ২০২৫ থেকে বাংলাদেশ)।
+
+### 26. মানবাধিকার দিবস কবে? *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: মানবাধিকার দিবস প্রতি বছর ১০ ডিসেম্বর পালিত হয়।
+
+কেন ১০ ডিসেম্বর
+- ১৯৪৮ সালের ১০ ডিসেম্বর জাতিসংঘ সাধারণ পরিষদ ফ্রান্সের প্যারিসে `মানবাধিকারের সর্বজনীন ঘোষণাপত্র` (Universal Declaration of Human Rights, UDHR) গ্রহণ করে।
+- সেই দিনটিকে স্মরণীয় রাখতে ১৯৫০ সালে জাতিসংঘ ১০ ডিসেম্বরকে মানবাধিকার দিবস ঘোষণা করে।
+
+ঘোষণাপত্রের মূল কথা
+- এতে মোট ৩০টি অনুচ্ছেদ আছে।
+- প্রথম অনুচ্ছেদের বক্তব্য: সব মানুষ স্বাধীনভাবে এবং সমান মর্যাদা ও অধিকার নিয়ে জন্মগ্রহণ করে।
+- জীবন, স্বাধীনতা, শিক্ষা, মত প্রকাশ ও আইনের চোখে সমতার অধিকার এতে স্বীকৃত।
+
+কাছাকাছি কিছু দিবস
+
+| তারিখ | দিবস |
+|---|---|
+| ২৪ অক্টোবর | জাতিসংঘ দিবস |
+| ১ ডিসেম্বর | বিশ্ব এইডস দিবস |
+| ৩ ডিসেম্বর | আন্তর্জাতিক প্রতিবন্ধী দিবস |
+| ৯ ডিসেম্বর | আন্তর্জাতিক দুর্নীতিবিরোধী দিবস |
+| ১০ ডিসেম্বর | মানবাধিকার দিবস |
+
+Points to note
+- জাতিসংঘের মানবাধিকার পরিষদ (UNHRC) এবং মানবাধিকার হাইকমিশনারের দপ্তর (OHCHR) দুটিই সুইজারল্যান্ডের জেনেভায়।
+- নোবেল শান্তি পুরস্কারও ১০ ডিসেম্বর দেওয়া হয়, তবে সেটি আলফ্রেড নোবেলের মৃত্যুবার্ষিকী উপলক্ষে।
+
+### 27. সার্ক (SAARC) কবে প্রতিষ্ঠিত হয়? *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: সার্ক (SAARC) প্রতিষ্ঠিত হয় ৮ ডিসেম্বর ১৯৮৫, ঢাকায় অনুষ্ঠিত প্রথম শীর্ষ সম্মেলনে।
+
+মূল তথ্য
+
+| বিষয় | তথ্য |
+|---|---|
+| পূর্ণরূপ | South Asian Association for Regional Cooperation |
+| প্রতিষ্ঠা | ৮ ডিসেম্বর ১৯৮৫, ঢাকা |
+| স্বপ্নদ্রষ্টা | রাষ্ট্রপতি জিয়াউর রহমান |
+| সদর দপ্তর | কাঠমান্ডু, নেপাল (১৯৮৭ সালে চালু) |
+| প্রতিষ্ঠাতা সদস্য | ৭টি |
+| বর্তমান সদস্য | ৮টি |
+| প্রথম মহাসচিব | আবুল আহসান (বাংলাদেশ) |
+
+সদস্য দেশ
+- প্রতিষ্ঠাতা ৭ দেশ: বাংলাদেশ, ভারত, পাকিস্তান, নেপাল, ভুটান, শ্রীলঙ্কা ও মালদ্বীপ।
+- অষ্টম সদস্য আফগানিস্তান যোগ দেয় ২০০৭ সালে, নয়াদিল্লির ১৪তম শীর্ষ সম্মেলনে।
+
+উদ্দেশ্য
+- দক্ষিণ এশিয়ার মানুষের জীবনমান উন্নত করা।
+- সদস্য দেশগুলোর মধ্যে অর্থনৈতিক, সামাজিক, সাংস্কৃতিক ও কারিগরি সহযোগিতা বাড়ানো।
+
+Points to note
+- ৮ ডিসেম্বর `সার্ক সনদ দিবস` হিসেবে পালিত হয়।
+- মিয়ানমার সার্কের সদস্য নয়, পর্যবেক্ষক।
+- ২০১৪ সালে কাঠমান্ডুতে ১৮তম সম্মেলনের পর আর কোনো শীর্ষ সম্মেলন হয়নি (২০২৬ সাল পর্যন্ত)।
+
+## World Geography (15)
+
+### 1. The Durand Line separates which two countries? *[Combined Bank Assistant Network Engineer 16-10-2026]*
+
+    Answer: The **Durand Line** separates **Afghanistan** and **Pakistan**.
+
+    - It was drawn in **1893** by an agreement between **Sir Mortimer Durand**, foreign secretary of **British India**, and the Afghan Amir **Abdur Rahman Khan**. Its length is about **2,670 kilometres (1,660 miles)**.
+    - **Why it is disputed:** the line **cut through Pashtun tribal areas**, dividing the same ethnic group between two states. **Afghanistan has never formally recognised it** as an international border, while Pakistan treats it as settled — a source of friction ever since Pakistan's creation in 1947.
+    - Other famous boundary lines worth remembering together:
+
+| Line | Separates |
+|---|---|
+| **Durand Line** | Afghanistan – Pakistan |
+| **Radcliffe Line** | India – Pakistan (and India – Bangladesh), drawn 1947 |
+| **McMahon Line** | India – China (Arunachal Pradesh) |
+| **Line of Control (LoC)** | India – Pakistan, in Kashmir |
+| **38th Parallel** | North Korea – South Korea |
+| **17th Parallel** | former North and South Vietnam |
+| **49th Parallel** | United States – Canada |
+| **Maginot Line** | French fortification facing Germany |
+| **Hindenburg Line** | German defensive line, First World War |
+
+### 2. Which country has the world's longest coastline? *[Officer (IT) 31 Jul 2026 bscs 01 (ET: N/A)]*
+
+Answer: **Canada**, with a coastline of about **202,080 kilometres** — far longer than any other country.
+
+- Canada's coastline is so long because it touches **three oceans — the Atlantic, Pacific and Arctic** — and because the Canadian Arctic Archipelago contains **tens of thousands of islands**, each adding its own shoreline.
+- The next longest belong to **Norway** (its fjords), **Indonesia** and the **Philippines** (both archipelagos), and **Russia**.
+- **Note on measurement:** coastline length depends on the scale of the map used — the finer the measuring unit, the longer the result. This is the famous **"coastline paradox"**, which is why published figures differ between sources.
+- **Related facts:** the country with the **largest area** is **Russia**; with the **most neighbours**, **China and Russia** (14 each); and the largest **landlocked** country is **Kazakhstan**.
+
+### 3. পৃথিবীর সর্ববৃহৎ দ্বীপটির নাম কী? এটি কোথায় অবস্থিত এবং কোন দেশের নিয়ন্ত্রণাধীন? *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1349 (ET: N/A)]*
+
+Answer:
+
+- **নাম:** **গ্রিনল্যান্ড (Greenland)** — আয়তন প্রায় **২১,৬৬,০৮৬ বর্গ কিলোমিটার**।
+- **অবস্থান:** **উত্তর আটলান্টিক ও আর্কটিক মহাসাগরের** মধ্যবর্তী অঞ্চলে, উত্তর আমেরিকা মহাদেশের উত্তর-পূর্ব প্রান্তে।
+- **নিয়ন্ত্রণ:** **ডেনমার্কের** একটি **স্বায়ত্তশাসিত অঞ্চল (autonomous territory)** — ১৯৭৯ সাল থেকে স্বায়ত্তশাসন, ২০০৯ সাল থেকে আরও বর্ধিত স্বশাসন। প্রতিরক্ষা ও পররাষ্ট্রনীতি এখনো ডেনমার্কের হাতে।
+
+- **উল্লেখযোগ্য তথ্য:**
+  - গ্রিনল্যান্ড **ভৌগোলিকভাবে উত্তর আমেরিকায়**, কিন্তু **রাজনৈতিকভাবে ইউরোপের** সঙ্গে যুক্ত।
+  - এর প্রায় **৮০ শতাংশ বরফে ঢাকা**; জনসংখ্যা মাত্র **৫৬ হাজারের** মতো — ফলে এটি বিশ্বের **সবচেয়ে কম জনঘনত্বের** অঞ্চল।
+  - **অস্ট্রেলিয়াকে ‘দ্বীপ’ ধরা হয় না**, বরং একটি **মহাদেশ** — তাই গ্রিনল্যান্ডই বৃহত্তম দ্বীপ।
+  - এর পরের বড় দ্বীপগুলো: **নিউ গিনি**, **বোর্নিও**, **মাদাগাস্কার**, **বাফিন দ্বীপ**।
+  - আর্কটিকের বরফ গলায় নতুন নৌপথ ও খনিজ সম্পদের সম্ভাবনা তৈরি হওয়ায় গ্রিনল্যান্ড সাম্প্রতিক বছরগুলোতে **ভূরাজনৈতিকভাবে** গুরুত্বপূর্ণ হয়ে উঠেছে।
+
+### 4. বিশ্ব অর্থনীতিতে হরমুজ প্রণালির গুরুত্ব কী? *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
+
+Answer: **হরমুজ প্রণালি (Strait of Hormuz)** বিশ্বের **সবচেয়ে গুরুত্বপূর্ণ জ্বালানি চোকপয়েন্ট** — একে বলা হয় **‘বিশ্বের তেলের ধমনি’**।
+
+- **অবস্থান:** **পারস্য উপসাগর** ও **ওমান উপসাগরের** মধ্যে; উত্তরে **ইরান**, দক্ষিণে **ওমান ও সংযুক্ত আরব আমিরাত**। সবচেয়ে সরু জায়গায় প্রস্থ মাত্র **৩৩ কিলোমিটার**, আর জাহাজ চলাচলের লেন মাত্র **৩ কিলোমিটার করে**।
+
+- **অর্থনৈতিক গুরুত্ব:**
+  - **বৈশ্বিক জ্বালানি করিডোর:** বিশ্বের **সমুদ্রবাহিত তেলের প্রায় ২০–২৫ শতাংশ** এবং বিপুল পরিমাণ **এলএনজি** এই প্রণালি দিয়ে যায়। দৈনিক প্রায় **২ কোটি ব্যারেল** তেল পরিবাহিত হয়।
+  - **প্রধান রপ্তানিকারকদের একমাত্র পথ:** **সৌদি আরব, ইরান, ইরাক, কুয়েত, সংযুক্ত আরব আমিরাত ও কাতার** — ওপেকের বেশিরভাগ রপ্তানি এখান দিয়েই যায়। কাতারের প্রায় পুরো এলএনজি রপ্তানি এই পথেই।
+  - **বিকল্পের অভাব:** সৌদি আরব ও আমিরাতের কিছু পাইপলাইন থাকলেও সেগুলো মোট রপ্তানির ছোট অংশই বহন করতে পারে — অর্থাৎ **বাস্তব বিকল্প নেই**।
+  - **মূল্য নিয়ন্ত্রণ:** এখানে যেকোনো সামরিক উত্তেজনা বা অবরোধের হুমকি মুহূর্তে **আন্তর্জাতিক বাজারে তেলের দাম** বাড়িয়ে দেয় এবং বৈশ্বিক সরবরাহ-শৃঙ্খলে ধাক্কা দেয়।
+- **বাংলাদেশের জন্য প্রাসঙ্গিকতা:** আমাদের আমদানি করা জ্বালানির বড় অংশ মধ্যপ্রাচ্য থেকে আসে, তাই হরমুজে সংকট মানে দেশে **জ্বালানি ব্যয় ও মূল্যস্ফীতি বৃদ্ধি**।
+- অন্যান্য গুরুত্বপূর্ণ চোকপয়েন্ট: **সুয়েজ খাল**, **বাব-এল-মান্দেব**, **মালাক্কা প্রণালি**, **পানামা খাল**, **বসফরাস প্রণালি**।
+
+### 5. কোন প্রণালী এশিয়া আফ্রিকাকে পৃথক করেছে? *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CMPCT 508 (ET: N/A)]*
+
+Answer: **বাব-এল-মান্দেব প্রণালি (Bab-el-Mandeb Strait)।**
+
+- এটি **এশিয়া (ইয়েমেন)** ও **আফ্রিকা (জিবুতি ও ইরিত্রিয়া)**-কে পৃথক করেছে এবং **লোহিত সাগর**কে **এডেন উপসাগর** তথা **ভারত মহাসাগরের** সঙ্গে যুক্ত করেছে।
+- নামের অর্থ আরবিতে **‘অশ্রুর তোরণ’ (Gate of Tears)** — এখানকার বিপজ্জনক নৌচলাচলের কারণে এ নাম।
+- প্রস্থ সবচেয়ে সরু জায়গায় প্রায় **২৯ কিলোমিটার**।
+- **কৌশলগত গুরুত্ব:** এটি **সুয়েজ খাল হয়ে ইউরোপ-এশিয়া বাণিজ্যপথের** অপরিহার্য অংশ। এখানে অস্থিরতা দেখা দিলে জাহাজগুলোকে **আফ্রিকা ঘুরে উত্তমাশা অন্তরীপ** দিয়ে যেতে হয়, যাতে সময় ও খরচ অনেক বেড়ে যায়।
+- **সতর্কতা:** **সুয়েজ খাল**ও এশিয়া ও আফ্রিকাকে পৃথক করেছে বলে ধরা হয়, এবং অনেক বইয়ে সেটিই উত্তর হিসেবে আসে। তবে **প্রণালি (strait)** বলতে চাইলে উত্তর **বাব-এল-মান্দেব**, কারণ সুয়েজ একটি **খাল (canal)**, প্রণালি নয়।
+
+### 6. ১২. ইউক্রেনের ৩টি সমুদ্রবন্দরের নাম লিখুন। *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CMPCT 670 (ET: N/A)]*
+
+Answer: ইউক্রেনের তিনটি প্রধান সমুদ্রবন্দর —
+
+| # | বন্দর | অবস্থান ও বৈশিষ্ট্য |
+|---|---|---|
+| ১ | **ওডেসা (Odesa)** | কৃষ্ণসাগরের তীরে ইউক্রেনের **বৃহত্তম ও প্রধান বন্দর**; শস্য রপ্তানির প্রধান কেন্দ্র |
+| ২ | **মারিউপোল (Mariupol)** | **আজভ সাগরের** তীরে; ইস্পাত ও কয়লা রপ্তানির বন্দর। ২০২২ সালে দীর্ঘ অবরোধ ও ধ্বংসযজ্ঞের পর রুশ নিয়ন্ত্রণে যায় |
+| ৩ | **চোরনোমোরস্ক (Chornomorsk)** | ওডেসার কাছেই কৃষ্ণসাগরের তীরে; কন্টেইনার ও ফেরি টার্মিনাল |
+
+- অন্যান্য উল্লেখযোগ্য বন্দর: **পিভদেনি (Pivdennyi)**, **মাইকোলাইভ**, **খেরসন**, **বেরদিয়ানস্ক**।
+- **কেন গুরুত্বপূর্ণ:** ইউক্রেন বিশ্বের অন্যতম বড় **গম, ভুট্টা ও সূর্যমুখী তেল** রপ্তানিকারক, এবং এর প্রায় পুরোটাই এই বন্দরগুলো দিয়ে যায়। ২০২২ সালে রুশ অবরোধে রপ্তানি বন্ধ হলে বিশ্বজুড়ে খাদ্যসংকটের আশঙ্কা দেখা দেয়।
+- পরে জাতিসংঘ ও তুরস্কের মধ্যস্থতায় **‘ব্ল্যাক সি গ্রেইন ইনিশিয়েটিভ’** চুক্তির আওতায় **ওডেসা, চোরনোমোরস্ক ও পিভদেনি** দিয়ে শস্য রপ্তানির নিরাপদ করিডোর খোলা হয়।
+
+### 7. ১৩. নিম্নলিখিত দেশগুলির রাজধানীর নাম লিখুন: লিবিয়া, হন্ডুরাস, লাটভিয়া। *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CMPCT 670 (ET: N/A)]*
+
+Answer:
+
+| দেশ | রাজধানী | মহাদেশ |
+|---|---|---|
+| **লিবিয়া** | **ত্রিপোলি (Tripoli)** | আফ্রিকা |
+| **হন্ডুরাস** | **তেগুসিগালপা (Tegucigalpa)** | উত্তর আমেরিকা (মধ্য আমেরিকা) |
+| **লাটভিয়া** | **রিগা (Riga)** | ইউরোপ |
+
+- **লিবিয়া** — ভূমধ্যসাগরের তীরে উত্তর আফ্রিকার দেশ; মুদ্রা **লিবীয় দিনার**। ২০১১ সালে গাদ্দাফির পতনের পর থেকে রাজনৈতিকভাবে অস্থির।
+- **হন্ডুরাস** — মধ্য আমেরিকার দেশ; মুদ্রা **লেম্পিরা**; প্রধান রপ্তানি কফি ও কলা।
+- **লাটভিয়া** — **বাল্টিক** অঞ্চলের তিন দেশের একটি (অন্য দুটি **এস্তোনিয়া ও লিথুয়ানিয়া**); সাবেক সোভিয়েত প্রজাতন্ত্র, বর্তমানে **ইউরোপীয় ইউনিয়ন ও ন্যাটোর** সদস্য; মুদ্রা **ইউরো**।
+- মনে রাখার মতো আরও কিছু কম-পরিচিত রাজধানী: অস্ট্রেলিয়া — **ক্যানবেরা**; কানাডা — **অটোয়া**; ব্রাজিল — **ব্রাসিলিয়া**; তুরস্ক — **আঙ্কারা**; সুইজারল্যান্ড — **বার্ন**; মিয়ানমার — **নেপিদো**; নিউজিল্যান্ড — **ওয়েলিংটন**।
+
+### 8. সুয়েজ খাল কোন ২টি সাগরকে যুক্ত করেছে। *[BWMRI Assistant Maintenance Engineer 2022 CMPCT 737 (ET: N/A)]*
+
+Answer: **ভূমধ্যসাগর (Mediterranean Sea)** এবং **লোহিত সাগর (Red Sea)**-কে।
+
+- **সুয়েজ খাল** **মিশরে** অবস্থিত, দৈর্ঘ্য প্রায় **১৯৩ কিলোমিটার**। এটি **ভূমধ্যসাগরের পোর্ট সাইদ** থেকে **লোহিত সাগরের সুয়েজ** পর্যন্ত বিস্তৃত।
+- **নির্মাণ:** ফরাসি প্রকৌশলী **ফার্দিনান্দ দ্য লেসেপ্স**-এর তত্ত্বাবধানে; উদ্বোধন **১৭ নভেম্বর ১৮৬৯**। **১৯৫৬ সালে** মিশরের প্রেসিডেন্ট **গামাল আবদেল নাসের** খালটি **জাতীয়করণ** করেন, যা সুয়েজ সংকটের জন্ম দেয়।
+- **গুরুত্ব:** এটি ইউরোপ ও এশিয়ার মধ্যে সবচেয়ে সংক্ষিপ্ত নৌপথ। এর আগে জাহাজগুলোকে **আফ্রিকা ঘুরে উত্তমাশা অন্তরীপ** দিয়ে যেতে হতো — সুয়েজ সেই যাত্রাপথ প্রায় **৭,০০০ কিলোমিটার** কমিয়ে দেয়। বিশ্ব বাণিজ্যের প্রায় **১২ শতাংশ** এই খাল দিয়ে যায়।
+- **বিশেষত্ব:** এটি **লকবিহীন (lock-free)** খাল, কারণ দুই সাগরের পানির উচ্চতা প্রায় সমান। (তুলনায় **পানামা খালে লক আছে**, কারণ সেখানে উচ্চতার পার্থক্য রয়েছে।)
+- **পানামা খাল** যুক্ত করেছে **আটলান্টিক ও প্রশান্ত মহাসাগর**-কে — দুটি গুলিয়ে ফেলা যাবে না।
+
+### 9. আয়তন ও জনসংখ্যায় এশিয়া মহাদেশের ক্ষুদ্রতম দেশ কোনটি? *[BWMRI Assistant Maintenance Engineer 2022 CMPCT 737 (ET: N/A)]*
+
+Answer: **মালদ্বীপ (Maldives)** — আয়তন ও জনসংখ্যা **উভয় দিক থেকেই** এশিয়ার ক্ষুদ্রতম দেশ।
+
+- **আয়তন:** মাত্র **২৯৮ বর্গ কিলোমিটার**। **জনসংখ্যা:** প্রায় **৫ লক্ষ**।
+- এটি **ভারত মহাসাগরে** অবস্থিত একটি **দ্বীপরাষ্ট্র** — প্রায় **১,২০০টি প্রবাল দ্বীপ** নিয়ে গঠিত, যার মধ্যে প্রায় ২০০টিতে মানুষ বাস করে। রাজধানী **মালে**।
+- এটি বিশ্বের **সবচেয়ে নিচু দেশ** — গড় উচ্চতা সমুদ্রপৃষ্ঠ থেকে মাত্র **১.৫ মিটার**, সর্বোচ্চ বিন্দু প্রায় ২.৪ মিটার। ফলে **সমুদ্রপৃষ্ঠের উচ্চতা বৃদ্ধিতে এটি বিশ্বের সবচেয়ে ঝুঁকিপূর্ণ দেশ**।
+- অর্থনীতি প্রায় পুরোটাই **পর্যটন ও মৎস্য** নির্ভর। এটি **সার্ক (SAARC)**-এর সদস্য।
+- তুলনার জন্য: **বিশ্বের ক্ষুদ্রতম দেশ ভ্যাটিকান সিটি** (০.৪৯ বর্গ কিমি, ইউরোপে); **আফ্রিকার ক্ষুদ্রতম সিশেলস**; এশিয়ার **বৃহত্তম দেশ চীন** (আয়তনে) ও **ভারত** (জনসংখ্যায়)।
+
+### 10. ৩. আফগানিস্তান এর মুদ্রার নাম কি? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 946 (ET: N/A)]*
+
+Answer: **আফগানি (Afghani — AFN)।**
+
+- এটি **আফগানিস্তানের** মুদ্রা; এক আফগানি **১০০ পুলে (pul)** বিভক্ত। রাজধানী **কাবুল**।
+- আফগানিস্তান **স্থলবেষ্টিত (landlocked)** দেশ; সীমান্ত রয়েছে **পাকিস্তান, ইরান, তুর্কমেনিস্তান, উজবেকিস্তান, তাজিকিস্তান ও চীনের** সঙ্গে।
+- পাকিস্তানের সঙ্গে এর সীমান্তরেখার নাম **ডুরান্ড লাইন** (১৮৯৩), যা আফগানিস্তান কখনো আনুষ্ঠানিকভাবে স্বীকার করেনি।
+- দক্ষিণ এশিয়ার মুদ্রাগুলো একসঙ্গে মনে রাখুন:
+
+| দেশ | মুদ্রা |
+|---|---|
+| **আফগানিস্তান** | **আফগানি** |
+| বাংলাদেশ | টাকা |
+| ভারত, পাকিস্তান, শ্রীলঙ্কা, নেপাল | রুপি / রুপিয়া |
+| ভুটান | গুলট্রাম (Ngultrum) |
+| মালদ্বীপ | রুফিয়া (Rufiyaa) |
+| মিয়ানমার | কিয়াত (Kyat) |
+
+### 11. ৪. হোয়াইট হল কোথায় অবস্থিত? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 946 (ET: N/A)]*
+
+Answer: **লন্ডন, যুক্তরাজ্য** — ওয়েস্টমিনস্টার এলাকায়।
+
+- **হোয়াইটহল (Whitehall)** হলো লন্ডনের একটি রাস্তা, যা **ট্রাফালগার স্কয়ার** থেকে **পার্লামেন্ট স্কয়ার** পর্যন্ত বিস্তৃত। এর দুই পাশে ব্রিটিশ সরকারের প্রধান মন্ত্রণালয় ও দপ্তরগুলো অবস্থিত।
+- এ কারণেই **‘হোয়াইটহল’ শব্দটি যুক্তরাজ্যের কেন্দ্রীয় সরকার ও আমলাতন্ত্রের প্রতিশব্দ** হিসেবে ব্যবহৃত হয় — যেমন আমেরিকায় ‘হোয়াইট হাউস’ বা ‘পেন্টাগন’।
+- এখানেই রয়েছে **১০ ডাউনিং স্ট্রিট** (প্রধানমন্ত্রীর বাসভবন), **প্রতিরক্ষা মন্ত্রণালয়**, **পররাষ্ট্র দপ্তর**, **ট্রেজারি** এবং **সেনোটাফ** স্মৃতিস্তম্ভ।
+- নামটি এসেছে পুরোনো **হোয়াইটহল প্রাসাদ** থেকে, যা ১৫৩০ থেকে ১৬৯৮ সাল পর্যন্ত ইংল্যান্ডের রাজাদের প্রধান বাসভবন ছিল; ১৬৯৮ সালে এটি আগুনে পুড়ে যায়।
+- অনুরূপ প্রতিশব্দ: **ক্যাপিটল হিল** (মার্কিন কংগ্রেস), **ক্রেমলিন** (রুশ সরকার), **এলিসি প্রাসাদ** (ফরাসি প্রেসিডেন্ট), **সাউথ ব্লক** (ভারতের পররাষ্ট্র ও প্রতিরক্ষা মন্ত্রণালয়)।
+
+### 12. ৭. সোয়াজিল্যান্ড কোন মহাদেশে অবস্থিত? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 946 (ET: N/A)]*
+
+Answer: **আফ্রিকা মহাদেশে।** দেশটির বর্তমান নাম **এসওয়াতিনি রাজ্য (Kingdom of Eswatini)**।
+
+- **নাম পরিবর্তন:** ২০১৮ সালের **১৯ এপ্রিল**, স্বাধীনতার **৫০তম বার্ষিকীতে**, রাজা **তৃতীয় এমসোয়াতি** দেশের নাম **সোয়াজিল্যান্ড** থেকে **এসওয়াতিনি** করার ঘোষণা দেন। কারণ হিসেবে বলা হয় — ‘সোয়াজিল্যান্ড’ নামটি ঔপনিবেশিক আমলের, এবং বিদেশে প্রায়ই **‘সুইজারল্যান্ড’**-এর সঙ্গে গুলিয়ে ফেলা হতো।
+- **অবস্থান:** দক্ষিণ আফ্রিকা মহাদেশে, **দক্ষিণ আফ্রিকা ও মোজাম্বিকের** মধ্যে ঘেরা একটি **স্থলবেষ্টিত (landlocked)** ছোট দেশ। রাজধানী **এমবাবানে** (প্রশাসনিক) ও **লোবাম্বা** (আইনসভা)।
+- এটি আফ্রিকার **অল্প কয়েকটি পূর্ণ রাজতন্ত্রের** একটি।
+- নাম পরিবর্তন করা অন্যান্য দেশ একসঙ্গে মনে রাখুন: **বার্মা → মিয়ানমার**, **সিলোন → শ্রীলঙ্কা**, **পারস্য → ইরান**, **জায়ার → কঙ্গো গণতান্ত্রিক প্রজাতন্ত্র**, **হল্যান্ড → নেদারল্যান্ডস**, **মেসিডোনিয়া → উত্তর মেসিডোনিয়া**, **তুরস্ক (Turkey) → Türkiye**।
+
+### 13. এশিয়ার বৃহত্তম নদী কোনটি? *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: এশিয়ার বৃহত্তম নদী চীনের `ইয়াংসিকিয়াং` (Yangtze), চীনা নাম `চাং জিয়াং` (Chang Jiang)। এর দৈর্ঘ্য প্রায় ৬,৩০০ কিলোমিটার। দৈর্ঘ্য আর পানির পরিমাণ, দুই দিক থেকেই এটি এশিয়ার সবচেয়ে বড় নদী।
+
+সহজ কথায়
+- উৎপত্তি: তিব্বত মালভূমি।
+- গতিপথ: পুরো চীনের ভেতর দিয়ে পূর্ব দিকে বয়ে সাংহাইয়ের কাছে পূর্ব চীন সাগরে পড়েছে।
+- নদীটি শুধু একটি দেশের (চীন) ভেতরে বয়ে গেছে। এক দেশের ভেতরে থাকা নদীর মধ্যে এটিই বিশ্বের দীর্ঘতম।
+- দৈর্ঘ্যে বিশ্বে তৃতীয়, নীলনদ ও আমাজনের পরে।
+- এই নদীর ওপরেই `থ্রি গর্জেস বাঁধ` (Three Gorges Dam)। স্থাপিত ক্ষমতায় (২২,৫০০ মেগাওয়াট) এটি বিশ্বের বৃহত্তম জলবিদ্যুৎ কেন্দ্র।
+
+এশিয়ার দীর্ঘ নদী (প্রথম তিনটি)
+
+| নদী | দেশ | দৈর্ঘ্য (প্রায়) |
+|---|---|---|
+| ইয়াংসিকিয়াং | চীন | ৬,৩০০ কিমি |
+| হোয়াংহো (পীত নদী) | চীন | ৫,৪৬৪ কিমি |
+| মেকং | চীন, মিয়ানমার, লাওস, থাইল্যান্ড, কম্বোডিয়া, ভিয়েতনাম | ৪,৯০৯ কিমি |
+
+Points to note
+- বিশ্বের দীর্ঘতম নদী `নীলনদ`; পানির পরিমাণে বিশ্বের বৃহত্তম নদী `আমাজন`। কিছু গবেষণায় আমাজনকে দীর্ঘতমও বলা হয়, তবে পরীক্ষায় দীর্ঘতম হিসেবে নীলনদ লেখাই প্রচলিত।
+- হোয়াংহো চীনের দ্বিতীয় দীর্ঘতম নদী; একে ইয়াংসিকিয়াং ভেবে ভুল করবেন না।
+- দৈর্ঘ্যের সংখ্যা উৎসভেদে একটু আলাদা (৬,৩০০ থেকে ৬,৩৮০ কিমি), কারণ নদীর উৎস কোথা থেকে মাপা হবে তা নিয়ে মতভেদ আছে।
+
+### 14. Country entirely above 1000 meter elevation, which element heights melting point, longest River BD, deepest point in earth oceans, SI unit of electrical conductance. *[RAKUB Assistant Network Engineer 05-06-2026]*
+
+Answer: লেসোথো; টাংস্টেন; সুরমা–মেঘনা; চ্যালেঞ্জার ডিপ (মারিয়ানা ট্রেঞ্চ); সিমেন্স (S)।
+
+| প্রশ্ন | উত্তর | মনে রাখার তথ্য |
+|---|---|---|
+| সম্পূর্ণ ভূখণ্ড ১০০০ মিটারের ওপরে এমন দেশ | লেসোথো (Lesotho) | সর্বনিম্ন স্থানও প্রায় ১,৪০০ মিটার উঁচু |
+| সর্বোচ্চ গলনাঙ্কের মৌল | টাংস্টেন (W) | প্রায় ৩,৪২২° সেলসিয়াস |
+| বাংলাদেশের দীর্ঘতম নদী | সুরমা–মেঘনা | নদীব্যবস্থার দৈর্ঘ্য প্রায় ৬৬৯ কিমি |
+| মহাসাগরের গভীরতম স্থান | চ্যালেঞ্জার ডিপ, মারিয়ানা ট্রেঞ্চ | প্রায় ১০,৯৩৫ মিটার গভীর |
+| তড়িৎ পরিবাহিতার (conductance) এসআই একক | সিমেন্স (S) | ১ S = ১/Ω |
+
+লেসোথো
+- দক্ষিণ আফ্রিকা দিয়ে চারদিকে ঘেরা একটি স্থলবেষ্টিত দেশ। রাজধানী মাসেরু।
+- একে "আকাশের রাজ্য" (Kingdom in the Sky) বলা হয়।
+
+টাংস্টেন
+- এর রাসায়নিক প্রতীক W, পারমাণবিক সংখ্যা ৭৪। গলনাঙ্ক খুব বেশি বলে বাল্বের ফিলামেন্টে এটি ব্যবহার করা হয়।
+- কার্বন আরও বেশি তাপ সহ্য করে, কিন্তু সাধারণ চাপে কার্বন গলে না, সরাসরি বাষ্প হয় (ঊর্ধ্বপাতন)। তাই গলনাঙ্কের উত্তর টাংস্টেন।
+
+বাংলাদেশের দীর্ঘতম নদী
+- বাংলাপিডিয়া অনুযায়ী সুরমা–মেঘনা দেশের দীর্ঘতম নদীব্যবস্থা। পরীক্ষায় সাধারণত উত্তর হিসেবে মেঘনা বা সুরমা–মেঘনা ধরা হয়।
+- একক নদী ধরলে মতভেদ আছে। জাতীয় নদী রক্ষা কমিশনের এক তালিকায় ইছামতী (৩৩৪ কিমি), আবার ২০২৩ সালের বইয়ে পদ্মাকে দীর্ঘতম বলা হয়েছে।
+
+চ্যালেঞ্জার ডিপ
+- এটি পশ্চিম প্রশান্ত মহাসাগরে, গুয়াম দ্বীপের কাছে মারিয়ানা ট্রেঞ্চে অবস্থিত।
+- মাপার পদ্ধতিভেদে গভীরতা প্রায় ১০,৯২০ থেকে ১০,৯৮৪ মিটার পর্যন্ত বলা হয়।
+
+সিমেন্স
+- পরিবাহিতা হলো রোধের বিপরীত: G = ১/R। রোধ ৫ Ω হলে পরিবাহিতা ০.২ S।
+- এর পুরোনো নাম মো (mho, ℧)।
+
+মনে রাখার মতো
+- রোধের একক ওহম (Ω), পরিবাহিতার একক সিমেন্স (S), আর পরিবাহকত্বের (conductivity) একক S/m। শেষ দুটি গুলিয়ে ফেলা সাধারণ ভুল।
+
+### 15. পশ্চিম তীর কোন নদীর তীরে অবস্থিত? *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: পশ্চিম তীর (West Bank) জর্ডান নদীর পশ্চিম তীরে অবস্থিত। নদীর পশ্চিম পাশে বলেই এর নাম পশ্চিম তীর।
+
+মূল তথ্য
+- এটি ফিলিস্তিনের একটি অংশ। ফিলিস্তিনের অন্য অংশ গাজা উপত্যকা, যা ভূমধ্যসাগরের তীরে।
+- পূর্বে জর্ডান নদী ও মৃত সাগর; উত্তর, পশ্চিম ও দক্ষিণে ইসরায়েল।
+- প্রধান শহর: রামাল্লা, হেবরন, নাবলুস, জেরিকো ও বেথলেহেম।
+- ১৯৬৭ সালের ছয় দিনের যুদ্ধে ইসরায়েল জর্ডানের কাছ থেকে এলাকাটি দখল করে।
+
+```
+ ভূমধ্যসাগর | ইসরায়েল | পশ্চিম তীর | জর্ডান নদী | জর্ডান (দেশ)
+   পশ্চিম  <------------------------------------>  পূর্ব
+```
+
+পশ্চিম তীর ও গাজা
+
+| বিষয় | পশ্চিম তীর | গাজা উপত্যকা |
+|---|---|---|
+| অবস্থান | জর্ডান নদীর পশ্চিমে | ভূমধ্যসাগরের পূর্ব উপকূলে |
+| সীমান্ত | জর্ডান ও ইসরায়েল | মিসর ও ইসরায়েল |
+| প্রশাসন | ফিলিস্তিনি কর্তৃপক্ষ (আংশিক), কেন্দ্র রামাল্লা | ২০০৭ থেকে হামাসের নিয়ন্ত্রণ, পরে যুদ্ধে পরিস্থিতি বদলেছে |
+
+Points to note
+- জর্ডান নদী গিয়ে পড়েছে মৃত সাগরে, যা পৃথিবীর স্থলভাগের সবচেয়ে নিচু জায়গা।
+- জর্ডান নদী ও জর্ডান দেশ এক নয়; নদীর নামেই দেশটির নাম।
+
+## History, Civilization & Personalities (14)
+
+### 1. Which city was the first paperless city in the world? *[Combined Bank Assistant Network Engineer 16-10-2026]*
+
+    Answer: **Dubai, in the United Arab Emirates.** In **December 2021** Dubai announced that its government had become **100% paperless** — the first city government in the world to do so.
+
+    - **How it was done:** through the **Dubai Paperless Strategy**, launched in 2018 by the **Digital Dubai** authority (originally Smart Dubai) under Sheikh Hamdan bin Mohammed. It ran in five phases, bringing every government department online one group at a time.
+    - **What it means in practice:** all **internal** government work and all **external** services to citizens, residents and businesses are handled digitally through the **DubaiNow** app and linked platforms. No customer needs to submit or receive a paper document to deal with the government.
+    - **Reported results:** more than **336 million sheets of paper** saved each year, roughly **14 million man-hours** of staff time freed, and savings of about **1.3 billion dirhams**. It also avoided cutting an estimated 130,000 trees.
+    - **Why it is an exam favourite:** it is a standard example of **e-governance** and **digital transformation** — the practical end-point of taking an entire administration online.
+    - **Careful with the wording:** Dubai is the first **city/government** to go fully paperless, not the first paperless *country*. **Estonia** is the usual example of the world's most advanced **digital/e-government** nation, and the first to offer **e-residency** and nationwide internet voting.
+
+### 2. Who was Sir David Attenborough? *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 402 (ET: BUET)]*
+
+Answer: **Sir David Attenborough** is a British broadcaster, naturalist and film-maker — the best-known voice in natural-history television anywhere in the world.
+
+- **Born 8 May 1926**, so he turned **100 in May 2026**. He joined the **BBC in 1952** and was Controller of BBC Two in the 1960s, where he introduced colour television to Britain, before returning full time to making programmes.
+- **Landmark series:** *Life on Earth* (1979) — the series that defined the genre — followed by *The Living Planet*, *The Trials of Life*, *The Blue Planet*, *Planet Earth*, *Frozen Planet*, *Our Planet*, *A Life on Our Planet* and *Blue Planet II*.
+- **Why he matters beyond television:** his programmes turned wildlife film-making into serious science communication, and in later life he became a powerful campaigner on **climate change, plastic pollution and biodiversity loss**. *Blue Planet II* is widely credited with pushing governments and companies to act on single-use plastic.
+- **Honours:** knighted in **1985**; holds a **BAFTA in black-and-white, colour, HD, 3D and 4K** — a record spanning the whole history of television; addressed the UN Security Council and COP climate summits on behalf of the natural world.
+- He is also the brother of the late actor and director **Lord Richard Attenborough**, who directed *Gandhi*.
+- Note on the wording: the question says *"was"*, but as of 2026 he is still alive.
+
+### 3. পেট্রা শহরটি কোথায় অবস্থিত এবং এটি কারা নির্মাণ করে? *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 402 (ET: BUET)]*
+
+Answer:
+
+- **অবস্থান:** পেট্রা (Petra) বর্তমান **জর্ডানের** দক্ষিণাঞ্চলে, **মা'আন (Ma'an) প্রদেশে**, আরাবা উপত্যকার পাশে পাহাড়ি এলাকায় অবস্থিত।
+- **নির্মাতা:** প্রাচীন আরব যাযাবর জাতি **নাবাতিয়ানরা (Nabataeans)** — খ্রিস্টপূর্ব প্রায় **৪র্থ শতক** থেকে তারা এটিকে নিজেদের রাজধানী হিসেবে গড়ে তোলে।
+
+- **কীভাবে তৈরি:** শহরটি ইট-পাথর গেঁথে বানানো নয় — **গোলাপি-লাল বেলেপাথরের পাহাড় কেটে ভেতরেই** মন্দির, সমাধি ও ঘরবাড়ি খোদাই করা হয়েছে। এ কারণেই এর ডাকনাম **‘রোজ সিটি’ (Rose City)** বা **‘গোলাপি শহর’**। স্থানীয় আরবি নাম **আল-বাত্‌রা**।
+- **কেন গুরুত্বপূর্ণ ছিল:** এটি ছিল আরব, মিশর, সিরিয়া ও ভূমধ্যসাগরের মধ্যে **মসলা, ধূপ ও সিল্ক রুটের** একটি প্রধান বাণিজ্যকেন্দ্র। মরুভূমির মাঝে পানি ধরে রাখার জন্য নাবাতিয়ানরা অসাধারণ **বাঁধ, খাল ও জলাধারের** ব্যবস্থা তৈরি করেছিল — এটিই ছিল তাদের সবচেয়ে বড় প্রকৌশল কৃতিত্ব।
+- **পতন:** ১০৬ খ্রিস্টাব্দে রোমানরা দখল করে; পরে ভূমিকম্প ও বাণিজ্যপথ সরে যাওয়ায় শহরটি পরিত্যক্ত হয় এবং শতাব্দীর পর শতাব্দী বিস্মৃত থাকে। **১৮১২ সালে** সুইস পর্যটক **ইয়োহান লুডভিগ বুর্কহার্ট** এটি পুনরাবিষ্কার করেন।
+- **স্বীকৃতি:** **১৯৮৫ সালে ইউনেস্কো বিশ্ব ঐতিহ্যের** তালিকাভুক্ত এবং **২০০৭ সালে ‘বিশ্বের নতুন সাত আশ্চর্যের’** একটি নির্বাচিত। এর সবচেয়ে বিখ্যাত স্থাপনা **আল-খাজনেহ (The Treasury)**।
+
+### 4. বাংলাদেশের কোন নাগরিক লন্ডনের মেয়র নির্বাচিত হয়েছে এবং তিনি কতবার হয়েছে? *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 402 (ET: BUET)]*
+
+Answer: প্রশ্নটির দুটি ভাগ আলাদা করে বোঝা দরকার, কারণ ‘লন্ডনের মেয়র’ বলতে দুটি আলাদা পদ বোঝায়।
+
+| পদ | কে | কতবার |
+|---|---|---|
+| **মেয়র অব লন্ডন** (পুরো গ্রেটার লন্ডনের নির্বাহী মেয়র) | **সাদিক খান** — **পাকিস্তানি** বংশোদ্ভূত ব্রিটিশ নাগরিক | **৩ বার** — ২০১৬, ২০২১, ২০২৪ |
+| **টাওয়ার হ্যামলেটসের নির্বাহী মেয়র** (লন্ডনের একটি বরো) | **লুৎফুর রহমান** — **বাংলাদেশি** বংশোদ্ভূত (সিলেটের বালাগঞ্জে জন্ম) | **৪ বার নির্বাচিত** — ২০১০, ২০১৪, ২০২২, ২০২৬ |
+
+- **সঠিক উত্তরটি কী:** গোটা লন্ডনের মেয়র পদে **কোনো বাংলাদেশি বংশোদ্ভূত ব্যক্তি আজ পর্যন্ত নির্বাচিত হননি**। বাংলাদেশি বংশোদ্ভূত হিসেবে যিনি লন্ডনে মেয়র হয়েছেন, তিনি **লুৎফুর রহমান** — লন্ডনের **টাওয়ার হ্যামলেটস** বরোর মেয়র।
+- **লুৎফুর রহমান সম্পর্কে:** ২০১০ সালে তিনি **ব্রিটেনের প্রথম সরাসরি নির্বাচিত মুসলিম নির্বাহী মেয়র** হন। ২০১৪ সালেও জেতেন, তবে ২০১৫ সালে নির্বাচনী আদালত সেই ফল বাতিল করে তাঁকে পাঁচ বছরের জন্য নিষিদ্ধ করে। নিষেধাজ্ঞা শেষে **অ্যাসপায়ার (Aspire)** দলের হয়ে **২০২২** সালে এবং আবার **২০২৬** সালে মেয়র নির্বাচিত হন।
+- **টাওয়ার হ্যামলেটস** লন্ডনের সেই এলাকা যেখানে বাংলাদেশি কমিউনিটি সবচেয়ে বড় — ব্রিক লেন ও বাংলাটাউন এখানেই।
+- পরীক্ষায় প্রশ্নটি প্রায়ই **সাদিক খান (৩ বার)** উত্তর হিসেবে চাওয়া হয়; তবে তিনি **বাংলাদেশি নন, পাকিস্তানি বংশোদ্ভূত** — এটি মনে রাখা জরুরি।
+
+*(তথ্য হালনাগাদ: ২০২৬।)*
+
+### 5. Mention the day and month of celebration of International Mother's Day. *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 322 (ET: BIBM)]*
+
+Answer: **International Mother's Day is celebrated on the second Sunday of May** every year. The date therefore changes each year — for example **10 May 2026**.
+
+- **Origin:** the modern observance began in the **United States**. **Anna Jarvis** held the first Mother's Day service in **Grafton, West Virginia, in 1908**, in memory of her own mother. President **Woodrow Wilson** made it an official national holiday in **1914**, fixing it on the second Sunday of May.
+- **How it is marked:** children honour their mothers with cards, flowers (the **white carnation** is the traditional flower), gifts and meals.
+- **Not a fixed world date:** many countries celebrate on other days — the **UK and Ireland** keep *Mothering Sunday*, the fourth Sunday of Lent in March; several Arab countries mark it on **21 March**. **Bangladesh and India follow the second Sunday of May.**
+- **Do not confuse it with:**
+
+| Day | Date |
+|---|---|
+| **Mother's Day** | second Sunday of **May** |
+| **Father's Day** | third Sunday of **June** |
+| **International Women's Day** | **8 March** |
+| **International Mother Language Day** | **21 February** |
+
+### 6. Concept of Westminster Government? *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 CMPCT 313 (ET: N/A)]*
+
+Answer: The **Westminster system** is a form of **parliamentary democracy** that grew up in Britain and is named after the **Palace of Westminster**, the home of the UK Parliament. Its central idea is that the **executive comes out of the legislature and stays answerable to it**.
+
+**Main features:**
+
+- **A ceremonial head of state.** A monarch or a president who reigns but does not rule. Real power lies with the elected government. (UK — the King; Bangladesh and India — the President.)
+- **A Prime Minister and Cabinet drawn from Parliament.** Ministers must be sitting members of the legislature, so there is **no separation of persons** between executive and legislature.
+- **Collective responsibility.** The Cabinet speaks with one voice in public. If a minister cannot support a Cabinet decision, they resign. The whole Cabinet falls if it loses the confidence of the lower house.
+- **Individual ministerial responsibility.** Each minister answers personally to Parliament for their ministry.
+- **A confidence rule.** The government survives only while it holds a majority in the lower house; a **no-confidence vote** removes it.
+- **An official Opposition** with a recognised leader and a **shadow cabinet**, whose job is to question the government and offer an alternative.
+- **A politically neutral, permanent civil service** that serves whichever party is in power.
+- **Question Hour / Prime Minister's Questions**, where ministers face direct questioning.
+
+**Contrast with the presidential system (USA):** there the president is elected separately, is both head of state and head of government, is not a member of Congress, and serves a fixed term regardless of whether the legislature agrees with them.
+
+- **Countries that use it:** the UK, Canada, Australia, New Zealand, India, **Bangladesh**, Pakistan, Malaysia and most Commonwealth states.
+- **Bangladesh** switched from a presidential to a Westminster-style parliamentary system through the **Twelfth Amendment, 1991**.
+
+### 7. বিজ্ঞানে নোবেল বিজয়ী ২০২৩ পেয়েছে কোন বিষয়ের উপরে? *[BCC Assistant Programmer 11.11.2023 CMPCT 547 (ET: N/A)]*
+
+Answer: ২০২৩ সালে বিজ্ঞানের তিনটি শাখায় নোবেল পুরস্কার যে বিষয়গুলোর ওপর দেওয়া হয়েছে —
+
+| শাখা | বিষয় | বিজয়ী |
+|---|---|---|
+| **চিকিৎসাবিজ্ঞান** | **নিউক্লিওসাইড বেস পরিবর্তন** সংক্রান্ত আবিষ্কার, যা কার্যকর **mRNA কোভিড-১৯ টিকা** তৈরি সম্ভব করেছে | **কাতালিন কারিকো** ও **ড্রু ওয়াইসম্যান** |
+| **পদার্থবিজ্ঞান** | পদার্থের ভেতরে **ইলেকট্রনের গতি** পর্যবেক্ষণের জন্য **অ্যাটোসেকেন্ড আলোক স্পন্দন** তৈরির পরীক্ষামূলক পদ্ধতি | **পিয়েরে অ্যাগোস্তিনি**, **ফেরেন্স ক্রাউস**, **আন লুইলিয়ে** |
+| **রসায়ন** | **কোয়ান্টাম ডট (Quantum Dots)** আবিষ্কার ও সংশ্লেষণ | **মুঙ্গি বাওয়েন্ডি**, **লুই ব্রুস**, **আলেক্সেই একিমভ** |
+
+- **চিকিৎসা:** কারিকো ও ওয়াইসম্যান দেখান যে mRNA-এর একটি ক্ষারক (ইউরিডিন) সামান্য বদলে দিলে শরীরের রোগপ্রতিরোধ ব্যবস্থা অযথা প্রদাহ তৈরি করে না — এই আবিষ্কারের ওপর ভিত্তি করেই ফাইজার ও মডার্নার টিকা তৈরি হয়।
+- **পদার্থ:** এক অ্যাটোসেকেন্ড মানে সেকেন্ডের ১০⁻¹⁸ ভাগ — এত ছোট সময়ের আলোক স্পন্দন দিয়েই প্রথমবার পরমাণুর ভেতরে ইলেকট্রনের নড়াচড়া ‘ছবি তোলা’ সম্ভব হয়।
+- **রসায়ন:** কোয়ান্টাম ডট হলো ন্যানো-আকারের কণা, যাদের **আকার বদলালেই রঙ বদলে যায়**। এগুলো এখন QLED টিভির পর্দা, LED বাতি ও ক্যানসার শনাক্তকরণে ব্যবহৃত হয়।
+
+### 8. Who is the inventor of IR 4.00? *[BCC Assistant Programmer 11.11.2023 CMPCT 548 (ET: N/A)]*
+
+Answer: **প্রফেসর ক্লাউস শোয়াব (Klaus Schwab)** — জার্মান প্রকৌশলী ও অর্থনীতিবিদ, **ওয়ার্ল্ড ইকোনমিক ফোরাম (WEF)**-এর প্রতিষ্ঠাতা।
+
+- তিনি **‘চতুর্থ শিল্প বিপ্লব’ (Fourth Industrial Revolution / IR 4.0)** ধারণাটি জনপ্রিয় করেন **২০১৬ সালের দাভোস সম্মেলনে** এবং একই নামে একটি বই প্রকাশ করেন। অর্থাৎ তিনি এটির **‘আবিষ্কারক’ নন, ধারণাটির প্রবক্তা ও নামকরণকারী**।
+- **IR 4.0 কী:** ভৌত, ডিজিটাল ও জৈব জগতের সীমারেখা মুছে যাওয়া — যার মূল প্রযুক্তিগুলো হলো **কৃত্রিম বুদ্ধিমত্তা (AI), ইন্টারনেট অব থিংস (IoT), বিগ ডেটা, রোবোটিক্স, ক্লাউড কম্পিউটিং, থ্রিডি প্রিন্টিং, ব্লকচেইন ও বায়োটেকনোলজি**।
+- **চারটি শিল্প বিপ্লব একসঙ্গে মনে রাখুন:**
+
+| বিপ্লব | সময় | চালিকা শক্তি |
+|---|---|---|
+| **১ম** | ১৭৮৪ | বাষ্পীয় ইঞ্জিন, যান্ত্রিক উৎপাদন |
+| **২য়** | ১৮৭০ | বিদ্যুৎ, গণ-উৎপাদন, অ্যাসেম্বলি লাইন |
+| **৩য়** | ১৯৬৯ | কম্পিউটার, ইলেকট্রনিক্স, অটোমেশন (ডিজিটাল বিপ্লব) |
+| **৪র্থ** | বর্তমান | AI, IoT, সাইবার-ফিজিক্যাল সিস্টেম, বিগ ডেটা |
+
+- শব্দটির জার্মান পূর্বসূরি **‘Industrie 4.0’**, যা ২০১১ সালে জার্মান সরকারের একটি উৎপাদনবিষয়ক কর্মসূচিতে প্রথম ব্যবহৃত হয়।
+
+### 9. Who won the Nobel Prize in Physics in 2023? *[Combined Bank Senior Officer (IT) 13.10.2023 CMPCT 521 (ET: MIST)]*
+
+Answer: The **2023 Nobel Prize in Physics** was shared equally by three scientists — **Pierre Agostini**, **Ferenc Krausz** and **Anne L'Huillier**.
+
+- **For what:** *"for experimental methods that generate **attosecond pulses of light** for the study of electron dynamics in matter."*
+- **What an attosecond is:** one **attosecond = 10⁻¹⁸ second** — a billionth of a billionth of a second. There are about as many attoseconds in one second as there have been seconds since the universe began. Electrons move inside atoms on exactly this timescale, so before these pulses existed, electron motion was simply too fast to photograph.
+- **What each contributed:**
+  - **Anne L'Huillier (1987)** discovered that passing infrared laser light through a noble gas produces many **overtones (high harmonics)** of the light — the physical effect that makes attosecond pulses possible.
+  - **Pierre Agostini (2001)** produced and measured a **train of consecutive light pulses**, each lasting 250 attoseconds.
+  - **Ferenc Krausz (2001)** isolated a **single pulse** lasting 650 attoseconds.
+- **Why it matters:** these ultra-short flashes act like a camera with an unimaginably fast shutter, letting scientists watch electrons move and change energy. Applications include **electronics, molecular diagnostics and materials science**.
+- **Affiliations:** L'Huillier — Lund University, Sweden (only the **fifth woman** ever to win the physics Nobel); Agostini — Ohio State University, USA; Krausz — Max Planck Institute of Quantum Optics, Germany.
+
+### 10. মেসোপটেমিয়া কোন দেশের সভ্যতা। *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CMPCT 508 (ET: N/A)]*
+
+Answer: **ইরাক।** আধুনিক ইরাকের ভূখণ্ডেই মেসোপটেমীয় সভ্যতা গড়ে উঠেছিল (এর কিছু অংশ আজকের সিরিয়া, তুরস্ক ও ইরানের সীমানাতেও পড়েছে)।
+
+- **নামের অর্থ:** গ্রিক শব্দ **‘মেসোপটেমিয়া’** মানে **‘দুই নদীর মধ্যবর্তী ভূমি’** — নদী দুটি **টাইগ্রিস (দজলা)** ও **ইউফ্রেটিস (ফোরাত)**। উর্বর পলিমাটির কারণে একে **‘উর্বর অর্ধচন্দ্র (Fertile Crescent)’**-এর কেন্দ্র বলা হয়।
+- **কেন গুরুত্বপূর্ণ:** এটিকে বলা হয় **‘সভ্যতার সূতিকাগার’ (Cradle of Civilization)** — পৃথিবীর প্রাচীনতম নগরসভ্যতা এখানেই গড়ে ওঠে।
+- **প্রধান পর্যায়গুলো:** **সুমেরীয় → আক্কাদীয় → ব্যাবিলনীয় → অ্যাসিরীয় → ক্যালডীয় (নব্য-ব্যাবিলনীয়)**।
+- **প্রধান অবদান:**
+  - **কিউনিফর্ম (Cuneiform)** — সুমেরীয়দের তৈরি পৃথিবীর প্রাচীনতম লিখন পদ্ধতি।
+  - **চাকার আবিষ্কার** ও লাঙলের ব্যবহার।
+  - **হাম্মুরাবির আইনসংহিতা** — লিখিত আইনের প্রাচীনতম নিদর্শনগুলোর একটি (ব্যাবিলন)।
+  - **৬০-ভিত্তিক গণনা পদ্ধতি** — এখান থেকেই ঘণ্টায় ৬০ মিনিট ও বৃত্তে ৩৬০ ডিগ্রি।
+  - **ব্যাবিলনের শূন্যোদ্যান** — প্রাচীন বিশ্বের সপ্তাশ্চর্যের একটি।
+  - **গিলগামেশের মহাকাব্য** — পৃথিবীর প্রাচীনতম সাহিত্যকর্মগুলোর একটি।
+- অন্য নদীকেন্দ্রিক সভ্যতা মনে রাখুন: **মিশরীয় → নীলনদ**, **সিন্ধু → সিন্ধু নদ**, **চীনা → হোয়াংহো**।
+
+### 11. একজন বিখ্যাত ব্যক্তির নাম লিখুন যিনি কৃষিতে গবেষণা করে শান্তিতে নোবেল পুরষ্কার জয় লাভ করেন? *[BWMRI Assistant Maintenance Engineer 2022 CMPCT 737 (ET: N/A)]*
+
+Answer: **ড. নরম্যান আর্নেস্ট বোরলগ (Dr. Norman Ernest Borlaug)** — মার্কিন কৃষিবিজ্ঞানী, যিনি **১৯৭০ সালে শান্তিতে নোবেল পুরস্কার** পান।
+
+- **কেন পেলেন:** গম নিয়ে তাঁর গবেষণা বিশ্বজুড়ে খাদ্য উৎপাদন বহুগুণ বাড়িয়ে **কোটি কোটি মানুষকে দুর্ভিক্ষের হাত থেকে বাঁচিয়েছিল**। নোবেল কমিটির যুক্তি ছিল — **খাদ্যই শান্তির প্রথম শর্ত**, কারণ ক্ষুধা থেকেই অস্থিরতা ও সংঘাত জন্ম নেয়।
+- **তাঁর মূল আবিষ্কার:** মেক্সিকোতে গবেষণা করে তিনি **খাটো কাণ্ডের (semi-dwarf), রোগ-প্রতিরোধী ও উচ্চফলনশীল গমের জাত** উদ্ভাবন করেন। লম্বা গাছ বেশি ফলনের ভারে নুয়ে পড়ত; খাটো কাণ্ড সেই সমস্যা দূর করে এবং সার ও সেচের সঙ্গে মিলে ফলন কয়েক গুণ বাড়িয়ে দেয়।
+- **সবুজ বিপ্লব:** তাঁকে বলা হয় **‘সবুজ বিপ্লবের জনক’ (Father of the Green Revolution)**। ষাট ও সত্তরের দশকে **মেক্সিকো, ভারত ও পাকিস্তান** তাঁর জাত ব্যবহার করে খাদ্যে স্বয়ংসম্পূর্ণ হয়ে ওঠে — ভারত তখন আসন্ন দুর্ভিক্ষের মুখে দাঁড়িয়ে ছিল।
+- **অন্যান্য সম্মান:** মার্কিন **প্রেসিডেনশিয়াল মেডেল অব ফ্রিডম** ও **কংগ্রেশনাল গোল্ড মেডেল**ও পেয়েছেন — মাত্র কয়েকজন ব্যক্তির ঝুলিতেই নোবেলসহ এই তিনটি একসঙ্গে আছে।
+- **সমালোচনা:** সবুজ বিপ্লবে রাসায়নিক সার, কীটনাশক ও সেচের অতিরিক্ত ব্যবহার পরবর্তীতে মাটি, ভূগর্ভস্থ পানি ও জীববৈচিত্র্যের ক্ষতি করেছে — এ নিয়ে আজও বিতর্ক রয়েছে।
+
+### 12. জার্মানির প্রধানমন্ত্রী সমমর্যাদার পদ কোনটি ও সর্বপ্রথম মহিলার নাম কি? *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CMPCT 923 (ET: N/A)]*
+
+Answer:
+
+- **সমমর্যাদার পদ:** **ফেডারেল চ্যান্সেলর** — জার্মান ভাষায় **বুন্ডেসকানৎসলার (Bundeskanzler)**। ইনিই জার্মানির **সরকারপ্রধান**, অর্থাৎ অন্য দেশের প্রধানমন্ত্রীর সমতুল্য।
+- **প্রথম নারী চ্যান্সেলর:** **আঙ্গেলা মেরকেল (Angela Merkel)** — দায়িত্ব পালন করেন **২০০৫ থেকে ২০২১ সাল** পর্যন্ত, টানা **১৬ বছর**।
+
+- **জার্মানির শাসনকাঠামো:**
+
+| পদ | ভূমিকা |
+|---|---|
+| **ফেডারেল প্রেসিডেন্ট** (Bundespräsident) | রাষ্ট্রপ্রধান, মূলত **আনুষ্ঠানিক/প্রতীকী** |
+| **ফেডারেল চ্যান্সেলর** (Bundeskanzler) | **সরকারপ্রধান**, প্রকৃত নির্বাহী ক্ষমতার অধিকারী |
+| **বুন্ডেসটাগ** (Bundestag) | নির্বাচিত আইনসভার নিম্নকক্ষ — চ্যান্সেলরকে নির্বাচিত করে |
+| **বুন্ডেসরাট** (Bundesrat) | অঙ্গরাজ্যগুলোর প্রতিনিধিত্বকারী উচ্চকক্ষ |
+
+- **মেরকেল সম্পর্কে:** পূর্ব জার্মানিতে বেড়ে ওঠা, পেশায় **কোয়ান্টাম রসায়নবিদ** (পিএইচডি)। তিনি ছিলেন **প্রথম নারী চ্যান্সেলর** এবং **প্রথম পূর্ব জার্মান বংশোদ্ভূত চ্যান্সেলর**। ২০০৮-এর বৈশ্বিক আর্থিক সংকট, ইউরো সংকট ও ২০১৫ সালের শরণার্থী সংকটে নেতৃত্ব দেওয়ায় তাঁকে বহু বছর **ইউরোপের সবচেয়ে ক্ষমতাধর নেতা** বলা হতো; ফোর্বস তাঁকে বারবার বিশ্বের সবচেয়ে ক্ষমতাধর নারী হিসেবে তালিকাভুক্ত করে।
+- **সতর্কতা:** অস্ট্রিয়াতেও সরকারপ্রধানের পদের নাম **চ্যান্সেলর**; কিন্তু **সুইজারল্যান্ডে ‘চ্যান্সেলর’ একটি প্রশাসনিক পদ**, সরকারপ্রধান নয় — গুলিয়ে ফেলা যাবে না।
+
+### 13. দ্বিতীয় বিশ্বযুদ্ধে মিত্র এবং অক্ষ শক্তিসমূহের নাম লিখুন। *[BPSC Assistant Programmer 08-12-2026]*
+
+Answer:
+
+দ্বিতীয় বিশ্বযুদ্ধ (**১৯৩৯–১৯৪৫**) দুটি প্রধান জোটের মধ্যে সংঘটিত হয়েছিল — **মিত্রশক্তি (Allied Powers)** এবং **অক্ষশক্তি (Axis Powers)**।
+
+| | **মিত্রশক্তি (Allies)** | **অক্ষশক্তি (Axis)** |
+|---|---|---|
+| **প্রধান দেশ** | **যুক্তরাজ্য (ব্রিটেন), সোভিয়েত ইউনিয়ন, যুক্তরাষ্ট্র, চীন** — এই চারটিকে “**Big Four**” বলা হয়; এর সঙ্গে **ফ্রান্স** | **জার্মানি, ইতালি ও জাপান** — একে “**রোম-বার্লিন-টোকিও অক্ষ**” বলা হয় |
+| **অন্যান্য সদস্য** | পোল্যান্ড, কানাডা, অস্ট্রেলিয়া, নিউজিল্যান্ড, দক্ষিণ আফ্রিকা, ভারত (ব্রিটিশ উপনিবেশ হিসেবে), নেদারল্যান্ডস, বেলজিয়াম, নরওয়ে, গ্রিস, যুগোস্লাভিয়া, ব্রাজিল প্রমুখ | **হাঙ্গেরি, রোমানিয়া, বুলগেরিয়া** (১৯৪০–৪১ সালে যোগ দেয়); সহযোগী হিসেবে ফিনল্যান্ড ও থাইল্যান্ড |
+| **প্রধান নেতা** | **উইনস্টন চার্চিল** (যুক্তরাজ্য), **জোসেফ স্ট্যালিন** (সোভিয়েত ইউনিয়ন), **ফ্রাঙ্কলিন ডি. রুজভেল্ট** (যুক্তরাষ্ট্র), **চিয়াং কাই-শেক** (চীন), **শার্ল দ্য গল** (মুক্ত ফ্রান্স) | **অ্যাডলফ হিটলার** (জার্মানি), **বেনিতো মুসোলিনি** (ইতালি), **সম্রাট হিরোহিতো ও হিদেকি তোজো** (জাপান) |
+| **জোট গঠনের ভিত্তি** | **আটলান্টিক সনদ (১৯৪১)** ও **জাতিসংঘ ঘোষণা (১ জানুয়ারি ১৯৪২)** | **ত্রিপক্ষীয় চুক্তি (Tripartite Pact), ২৭ সেপ্টেম্বর ১৯৪০** |
+| **ফলাফল** | **বিজয়ী** | **পরাজিত** — ইতালি ১৯৪৩, জার্মানি ৮ মে ১৯৪৫, জাপান ২ সেপ্টেম্বর ১৯৪৫ সালে আত্মসমর্পণ করে |
+
+- **গুরুত্বপূর্ণ তথ্য:**
+  - যুদ্ধ শুরু হয় **১ সেপ্টেম্বর ১৯৩৯**, জার্মানির **পোল্যান্ড আক্রমণের** মাধ্যমে।
+  - **সোভিয়েত ইউনিয়ন** শুরুতে জার্মানির সঙ্গে অনাক্রমণ চুক্তিতে ছিল; **১৯৪১ সালের জুনে জার্মানি সোভিয়েত ইউনিয়ন আক্রমণ** করলে সে মিত্রশক্তিতে যোগ দেয়।
+  - **যুক্তরাষ্ট্র** যুদ্ধে যোগ দেয় **৭ ডিসেম্বর ১৯৪১** জাপানের **পার্ল হারবার** আক্রমণের পর।
+  - **ইতালি** ১৯৪৩ সালে আত্মসমর্পণ করে পরে মিত্রশক্তির পক্ষে চলে আসে।
+  - যুদ্ধ শেষ হয় **হিরোশিমা (৬ আগস্ট) ও নাগাসাকিতে (৯ আগস্ট ১৯৪৫) পারমাণবিক বোমা** নিক্ষেপের পর জাপানের আত্মসমর্পণের মাধ্যমে।
+  - যুদ্ধের পর **১৯৪৫ সালের ২৪ অক্টোবর জাতিসংঘ** প্রতিষ্ঠিত হয়; মিত্রশক্তির পাঁচ প্রধান দেশ (যুক্তরাষ্ট্র, যুক্তরাজ্য, সোভিয়েত ইউনিয়ন/রাশিয়া, চীন, ফ্রান্স) **নিরাপত্তা পরিষদের স্থায়ী সদস্য** হয়।
+
+- **মনে রাখার কৌশল:** অক্ষশক্তি = “**জাই-জা**” — **জা**র্মানি, **ই**তালি, **জা**পান। মিত্রশক্তির “Big Four” = **ব্রিটেন, রাশিয়া (সোভিয়েত), আমেরিকা, চীন**, আর এদের সঙ্গে **ফ্রান্স** মিলে নিরাপত্তা পরিষদের ৫ স্থায়ী সদস্য।
+
+### 14. What is the name of the Parliament of Japan? *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: জাপানের পার্লামেন্টের নাম **ডায়েট** (National Diet)। জাপানি ভাষায় একে বলে **কোক্কাই** (Kokkai)।
+
+সহজ কথায়: ডায়েট হলো জাপানের জাতীয় আইনসভা। এখানে আইন তৈরি হয়, বাজেট পাস হয় এবং প্রধানমন্ত্রী মনোনীত হন। এটি দ্বিকক্ষবিশিষ্ট, অর্থাৎ এর দুটি কক্ষ আছে।
+
+| কক্ষ | নাম | আসন | মেয়াদ |
+|---|---|---|---|
+| নিম্নকক্ষ | হাউস অব রিপ্রেজেন্টেটিভস (প্রতিনিধি সভা) | ৪৬৫ | ৪ বছর (আগেও ভেঙে দেওয়া যায়) |
+| উচ্চকক্ষ | হাউস অব কাউন্সিলরস | ২৪৮ | ৬ বছর (প্রতি ৩ বছরে অর্ধেক আসনে নির্বাচন) |
+
+মোট আসন ৭১৩টি (২০২৬ সালের হিসাবে)। ডায়েট ভবন রাজধানী টোকিওতে অবস্থিত।
+
+আরও কয়েকটি দেশের আইনসভার নাম
+
+| দেশ | আইনসভা |
+|---|---|
+| বাংলাদেশ | জাতীয় সংসদ |
+| যুক্তরাষ্ট্র | কংগ্রেস |
+| যুক্তরাজ্য | পার্লামেন্ট |
+| ভারত | সংসদ (লোকসভা ও রাজ্যসভা) |
+
+Points to note
+- দুই কক্ষের মধ্যে নিম্নকক্ষ বেশি ক্ষমতাশালী।
+- জাপানে সম্রাট রাষ্ট্রের প্রতীক, আর প্রধানমন্ত্রী সরকারপ্রধান।
+
 ## Global Economy & Development (13)
 
 ### 1. সবুজ গ্রিন হাউস গ্যাসের প্রভাবের LDC এর ভূমিকা কী? *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
@@ -1914,362 +2656,6 @@ Answer: ২০২২ সালে শ্রীলঙ্কা স্বাধী
 - **পরিণতি:** টানা বিদ্যুৎ বিভ্রাট, জ্বালানির দীর্ঘ লাইন, ব্যাপক গণআন্দোলন (*আরাগালয়া*), প্রেসিডেন্ট গোতাবায়া রাজাপাকসের পদত্যাগ ও দেশত্যাগ, এবং পরে **আইএমএফের বেলআউট** কর্মসূচি।
 - **বাংলাদেশের জন্য শিক্ষা:** ঋণ নিতে হবে **উৎপাদনশীল প্রকল্পে**, রাজস্ব আয়ের ভিত্তি শক্ত রাখতে হবে, রপ্তানি ও রেমিট্যান্সের উৎস বহুমুখী করতে হবে, এবং রিজার্ভ দিয়ে কৃত্রিমভাবে মুদ্রার মান ধরে রাখা চলবে না।
 
-## History, Civilization & Personalities (13)
-
-### 1. Which city was the first paperless city in the world? *[Combined Bank Assistant Network Engineer 16-10-2026]*
-
-    Answer: **Dubai, in the United Arab Emirates.** In **December 2021** Dubai announced that its government had become **100% paperless** — the first city government in the world to do so.
-
-    - **How it was done:** through the **Dubai Paperless Strategy**, launched in 2018 by the **Digital Dubai** authority (originally Smart Dubai) under Sheikh Hamdan bin Mohammed. It ran in five phases, bringing every government department online one group at a time.
-    - **What it means in practice:** all **internal** government work and all **external** services to citizens, residents and businesses are handled digitally through the **DubaiNow** app and linked platforms. No customer needs to submit or receive a paper document to deal with the government.
-    - **Reported results:** more than **336 million sheets of paper** saved each year, roughly **14 million man-hours** of staff time freed, and savings of about **1.3 billion dirhams**. It also avoided cutting an estimated 130,000 trees.
-    - **Why it is an exam favourite:** it is a standard example of **e-governance** and **digital transformation** — the practical end-point of taking an entire administration online.
-    - **Careful with the wording:** Dubai is the first **city/government** to go fully paperless, not the first paperless *country*. **Estonia** is the usual example of the world's most advanced **digital/e-government** nation, and the first to offer **e-residency** and nationwide internet voting.
-
-### 2. Who was Sir David Attenborough? *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 402 (ET: BUET)]*
-
-Answer: **Sir David Attenborough** is a British broadcaster, naturalist and film-maker — the best-known voice in natural-history television anywhere in the world.
-
-- **Born 8 May 1926**, so he turned **100 in May 2026**. He joined the **BBC in 1952** and was Controller of BBC Two in the 1960s, where he introduced colour television to Britain, before returning full time to making programmes.
-- **Landmark series:** *Life on Earth* (1979) — the series that defined the genre — followed by *The Living Planet*, *The Trials of Life*, *The Blue Planet*, *Planet Earth*, *Frozen Planet*, *Our Planet*, *A Life on Our Planet* and *Blue Planet II*.
-- **Why he matters beyond television:** his programmes turned wildlife film-making into serious science communication, and in later life he became a powerful campaigner on **climate change, plastic pollution and biodiversity loss**. *Blue Planet II* is widely credited with pushing governments and companies to act on single-use plastic.
-- **Honours:** knighted in **1985**; holds a **BAFTA in black-and-white, colour, HD, 3D and 4K** — a record spanning the whole history of television; addressed the UN Security Council and COP climate summits on behalf of the natural world.
-- He is also the brother of the late actor and director **Lord Richard Attenborough**, who directed *Gandhi*.
-- Note on the wording: the question says *"was"*, but as of 2026 he is still alive.
-
-### 3. পেট্রা শহরটি কোথায় অবস্থিত এবং এটি কারা নির্মাণ করে? *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 402 (ET: BUET)]*
-
-Answer:
-
-- **অবস্থান:** পেট্রা (Petra) বর্তমান **জর্ডানের** দক্ষিণাঞ্চলে, **মা'আন (Ma'an) প্রদেশে**, আরাবা উপত্যকার পাশে পাহাড়ি এলাকায় অবস্থিত।
-- **নির্মাতা:** প্রাচীন আরব যাযাবর জাতি **নাবাতিয়ানরা (Nabataeans)** — খ্রিস্টপূর্ব প্রায় **৪র্থ শতক** থেকে তারা এটিকে নিজেদের রাজধানী হিসেবে গড়ে তোলে।
-
-- **কীভাবে তৈরি:** শহরটি ইট-পাথর গেঁথে বানানো নয় — **গোলাপি-লাল বেলেপাথরের পাহাড় কেটে ভেতরেই** মন্দির, সমাধি ও ঘরবাড়ি খোদাই করা হয়েছে। এ কারণেই এর ডাকনাম **‘রোজ সিটি’ (Rose City)** বা **‘গোলাপি শহর’**। স্থানীয় আরবি নাম **আল-বাত্‌রা**।
-- **কেন গুরুত্বপূর্ণ ছিল:** এটি ছিল আরব, মিশর, সিরিয়া ও ভূমধ্যসাগরের মধ্যে **মসলা, ধূপ ও সিল্ক রুটের** একটি প্রধান বাণিজ্যকেন্দ্র। মরুভূমির মাঝে পানি ধরে রাখার জন্য নাবাতিয়ানরা অসাধারণ **বাঁধ, খাল ও জলাধারের** ব্যবস্থা তৈরি করেছিল — এটিই ছিল তাদের সবচেয়ে বড় প্রকৌশল কৃতিত্ব।
-- **পতন:** ১০৬ খ্রিস্টাব্দে রোমানরা দখল করে; পরে ভূমিকম্প ও বাণিজ্যপথ সরে যাওয়ায় শহরটি পরিত্যক্ত হয় এবং শতাব্দীর পর শতাব্দী বিস্মৃত থাকে। **১৮১২ সালে** সুইস পর্যটক **ইয়োহান লুডভিগ বুর্কহার্ট** এটি পুনরাবিষ্কার করেন।
-- **স্বীকৃতি:** **১৯৮৫ সালে ইউনেস্কো বিশ্ব ঐতিহ্যের** তালিকাভুক্ত এবং **২০০৭ সালে ‘বিশ্বের নতুন সাত আশ্চর্যের’** একটি নির্বাচিত। এর সবচেয়ে বিখ্যাত স্থাপনা **আল-খাজনেহ (The Treasury)**।
-
-### 4. বাংলাদেশের কোন নাগরিক লন্ডনের মেয়র নির্বাচিত হয়েছে এবং তিনি কতবার হয়েছে? *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 402 (ET: BUET)]*
-
-Answer: প্রশ্নটির দুটি ভাগ আলাদা করে বোঝা দরকার, কারণ ‘লন্ডনের মেয়র’ বলতে দুটি আলাদা পদ বোঝায়।
-
-| পদ | কে | কতবার |
-|---|---|---|
-| **মেয়র অব লন্ডন** (পুরো গ্রেটার লন্ডনের নির্বাহী মেয়র) | **সাদিক খান** — **পাকিস্তানি** বংশোদ্ভূত ব্রিটিশ নাগরিক | **৩ বার** — ২০১৬, ২০২১, ২০২৪ |
-| **টাওয়ার হ্যামলেটসের নির্বাহী মেয়র** (লন্ডনের একটি বরো) | **লুৎফুর রহমান** — **বাংলাদেশি** বংশোদ্ভূত (সিলেটের বালাগঞ্জে জন্ম) | **৪ বার নির্বাচিত** — ২০১০, ২০১৪, ২০২২, ২০২৬ |
-
-- **সঠিক উত্তরটি কী:** গোটা লন্ডনের মেয়র পদে **কোনো বাংলাদেশি বংশোদ্ভূত ব্যক্তি আজ পর্যন্ত নির্বাচিত হননি**। বাংলাদেশি বংশোদ্ভূত হিসেবে যিনি লন্ডনে মেয়র হয়েছেন, তিনি **লুৎফুর রহমান** — লন্ডনের **টাওয়ার হ্যামলেটস** বরোর মেয়র।
-- **লুৎফুর রহমান সম্পর্কে:** ২০১০ সালে তিনি **ব্রিটেনের প্রথম সরাসরি নির্বাচিত মুসলিম নির্বাহী মেয়র** হন। ২০১৪ সালেও জেতেন, তবে ২০১৫ সালে নির্বাচনী আদালত সেই ফল বাতিল করে তাঁকে পাঁচ বছরের জন্য নিষিদ্ধ করে। নিষেধাজ্ঞা শেষে **অ্যাসপায়ার (Aspire)** দলের হয়ে **২০২২** সালে এবং আবার **২০২৬** সালে মেয়র নির্বাচিত হন।
-- **টাওয়ার হ্যামলেটস** লন্ডনের সেই এলাকা যেখানে বাংলাদেশি কমিউনিটি সবচেয়ে বড় — ব্রিক লেন ও বাংলাটাউন এখানেই।
-- পরীক্ষায় প্রশ্নটি প্রায়ই **সাদিক খান (৩ বার)** উত্তর হিসেবে চাওয়া হয়; তবে তিনি **বাংলাদেশি নন, পাকিস্তানি বংশোদ্ভূত** — এটি মনে রাখা জরুরি।
-
-*(তথ্য হালনাগাদ: ২০২৬।)*
-
-### 5. Mention the day and month of celebration of International Mother's Day. *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 322 (ET: BIBM)]*
-
-Answer: **International Mother's Day is celebrated on the second Sunday of May** every year. The date therefore changes each year — for example **10 May 2026**.
-
-- **Origin:** the modern observance began in the **United States**. **Anna Jarvis** held the first Mother's Day service in **Grafton, West Virginia, in 1908**, in memory of her own mother. President **Woodrow Wilson** made it an official national holiday in **1914**, fixing it on the second Sunday of May.
-- **How it is marked:** children honour their mothers with cards, flowers (the **white carnation** is the traditional flower), gifts and meals.
-- **Not a fixed world date:** many countries celebrate on other days — the **UK and Ireland** keep *Mothering Sunday*, the fourth Sunday of Lent in March; several Arab countries mark it on **21 March**. **Bangladesh and India follow the second Sunday of May.**
-- **Do not confuse it with:**
-
-| Day | Date |
-|---|---|
-| **Mother's Day** | second Sunday of **May** |
-| **Father's Day** | third Sunday of **June** |
-| **International Women's Day** | **8 March** |
-| **International Mother Language Day** | **21 February** |
-
-### 6. Concept of Westminster Government? *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 CMPCT 313 (ET: N/A)]*
-
-Answer: The **Westminster system** is a form of **parliamentary democracy** that grew up in Britain and is named after the **Palace of Westminster**, the home of the UK Parliament. Its central idea is that the **executive comes out of the legislature and stays answerable to it**.
-
-**Main features:**
-
-- **A ceremonial head of state.** A monarch or a president who reigns but does not rule. Real power lies with the elected government. (UK — the King; Bangladesh and India — the President.)
-- **A Prime Minister and Cabinet drawn from Parliament.** Ministers must be sitting members of the legislature, so there is **no separation of persons** between executive and legislature.
-- **Collective responsibility.** The Cabinet speaks with one voice in public. If a minister cannot support a Cabinet decision, they resign. The whole Cabinet falls if it loses the confidence of the lower house.
-- **Individual ministerial responsibility.** Each minister answers personally to Parliament for their ministry.
-- **A confidence rule.** The government survives only while it holds a majority in the lower house; a **no-confidence vote** removes it.
-- **An official Opposition** with a recognised leader and a **shadow cabinet**, whose job is to question the government and offer an alternative.
-- **A politically neutral, permanent civil service** that serves whichever party is in power.
-- **Question Hour / Prime Minister's Questions**, where ministers face direct questioning.
-
-**Contrast with the presidential system (USA):** there the president is elected separately, is both head of state and head of government, is not a member of Congress, and serves a fixed term regardless of whether the legislature agrees with them.
-
-- **Countries that use it:** the UK, Canada, Australia, New Zealand, India, **Bangladesh**, Pakistan, Malaysia and most Commonwealth states.
-- **Bangladesh** switched from a presidential to a Westminster-style parliamentary system through the **Twelfth Amendment, 1991**.
-
-### 7. বিজ্ঞানে নোবেল বিজয়ী ২০২৩ পেয়েছে কোন বিষয়ের উপরে? *[BCC Assistant Programmer 11.11.2023 CMPCT 547 (ET: N/A)]*
-
-Answer: ২০২৩ সালে বিজ্ঞানের তিনটি শাখায় নোবেল পুরস্কার যে বিষয়গুলোর ওপর দেওয়া হয়েছে —
-
-| শাখা | বিষয় | বিজয়ী |
-|---|---|---|
-| **চিকিৎসাবিজ্ঞান** | **নিউক্লিওসাইড বেস পরিবর্তন** সংক্রান্ত আবিষ্কার, যা কার্যকর **mRNA কোভিড-১৯ টিকা** তৈরি সম্ভব করেছে | **কাতালিন কারিকো** ও **ড্রু ওয়াইসম্যান** |
-| **পদার্থবিজ্ঞান** | পদার্থের ভেতরে **ইলেকট্রনের গতি** পর্যবেক্ষণের জন্য **অ্যাটোসেকেন্ড আলোক স্পন্দন** তৈরির পরীক্ষামূলক পদ্ধতি | **পিয়েরে অ্যাগোস্তিনি**, **ফেরেন্স ক্রাউস**, **আন লুইলিয়ে** |
-| **রসায়ন** | **কোয়ান্টাম ডট (Quantum Dots)** আবিষ্কার ও সংশ্লেষণ | **মুঙ্গি বাওয়েন্ডি**, **লুই ব্রুস**, **আলেক্সেই একিমভ** |
-
-- **চিকিৎসা:** কারিকো ও ওয়াইসম্যান দেখান যে mRNA-এর একটি ক্ষারক (ইউরিডিন) সামান্য বদলে দিলে শরীরের রোগপ্রতিরোধ ব্যবস্থা অযথা প্রদাহ তৈরি করে না — এই আবিষ্কারের ওপর ভিত্তি করেই ফাইজার ও মডার্নার টিকা তৈরি হয়।
-- **পদার্থ:** এক অ্যাটোসেকেন্ড মানে সেকেন্ডের ১০⁻¹⁸ ভাগ — এত ছোট সময়ের আলোক স্পন্দন দিয়েই প্রথমবার পরমাণুর ভেতরে ইলেকট্রনের নড়াচড়া ‘ছবি তোলা’ সম্ভব হয়।
-- **রসায়ন:** কোয়ান্টাম ডট হলো ন্যানো-আকারের কণা, যাদের **আকার বদলালেই রঙ বদলে যায়**। এগুলো এখন QLED টিভির পর্দা, LED বাতি ও ক্যানসার শনাক্তকরণে ব্যবহৃত হয়।
-
-### 8. Who is the inventor of IR 4.00? *[BCC Assistant Programmer 11.11.2023 CMPCT 548 (ET: N/A)]*
-
-Answer: **প্রফেসর ক্লাউস শোয়াব (Klaus Schwab)** — জার্মান প্রকৌশলী ও অর্থনীতিবিদ, **ওয়ার্ল্ড ইকোনমিক ফোরাম (WEF)**-এর প্রতিষ্ঠাতা।
-
-- তিনি **‘চতুর্থ শিল্প বিপ্লব’ (Fourth Industrial Revolution / IR 4.0)** ধারণাটি জনপ্রিয় করেন **২০১৬ সালের দাভোস সম্মেলনে** এবং একই নামে একটি বই প্রকাশ করেন। অর্থাৎ তিনি এটির **‘আবিষ্কারক’ নন, ধারণাটির প্রবক্তা ও নামকরণকারী**।
-- **IR 4.0 কী:** ভৌত, ডিজিটাল ও জৈব জগতের সীমারেখা মুছে যাওয়া — যার মূল প্রযুক্তিগুলো হলো **কৃত্রিম বুদ্ধিমত্তা (AI), ইন্টারনেট অব থিংস (IoT), বিগ ডেটা, রোবোটিক্স, ক্লাউড কম্পিউটিং, থ্রিডি প্রিন্টিং, ব্লকচেইন ও বায়োটেকনোলজি**।
-- **চারটি শিল্প বিপ্লব একসঙ্গে মনে রাখুন:**
-
-| বিপ্লব | সময় | চালিকা শক্তি |
-|---|---|---|
-| **১ম** | ১৭৮৪ | বাষ্পীয় ইঞ্জিন, যান্ত্রিক উৎপাদন |
-| **২য়** | ১৮৭০ | বিদ্যুৎ, গণ-উৎপাদন, অ্যাসেম্বলি লাইন |
-| **৩য়** | ১৯৬৯ | কম্পিউটার, ইলেকট্রনিক্স, অটোমেশন (ডিজিটাল বিপ্লব) |
-| **৪র্থ** | বর্তমান | AI, IoT, সাইবার-ফিজিক্যাল সিস্টেম, বিগ ডেটা |
-
-- শব্দটির জার্মান পূর্বসূরি **‘Industrie 4.0’**, যা ২০১১ সালে জার্মান সরকারের একটি উৎপাদনবিষয়ক কর্মসূচিতে প্রথম ব্যবহৃত হয়।
-
-### 9. Who won the Nobel Prize in Physics in 2023? *[Combined Bank Senior Officer (IT) 13.10.2023 CMPCT 521 (ET: MIST)]*
-
-Answer: The **2023 Nobel Prize in Physics** was shared equally by three scientists — **Pierre Agostini**, **Ferenc Krausz** and **Anne L'Huillier**.
-
-- **For what:** *"for experimental methods that generate **attosecond pulses of light** for the study of electron dynamics in matter."*
-- **What an attosecond is:** one **attosecond = 10⁻¹⁸ second** — a billionth of a billionth of a second. There are about as many attoseconds in one second as there have been seconds since the universe began. Electrons move inside atoms on exactly this timescale, so before these pulses existed, electron motion was simply too fast to photograph.
-- **What each contributed:**
-  - **Anne L'Huillier (1987)** discovered that passing infrared laser light through a noble gas produces many **overtones (high harmonics)** of the light — the physical effect that makes attosecond pulses possible.
-  - **Pierre Agostini (2001)** produced and measured a **train of consecutive light pulses**, each lasting 250 attoseconds.
-  - **Ferenc Krausz (2001)** isolated a **single pulse** lasting 650 attoseconds.
-- **Why it matters:** these ultra-short flashes act like a camera with an unimaginably fast shutter, letting scientists watch electrons move and change energy. Applications include **electronics, molecular diagnostics and materials science**.
-- **Affiliations:** L'Huillier — Lund University, Sweden (only the **fifth woman** ever to win the physics Nobel); Agostini — Ohio State University, USA; Krausz — Max Planck Institute of Quantum Optics, Germany.
-
-### 10. মেসোপটেমিয়া কোন দেশের সভ্যতা। *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CMPCT 508 (ET: N/A)]*
-
-Answer: **ইরাক।** আধুনিক ইরাকের ভূখণ্ডেই মেসোপটেমীয় সভ্যতা গড়ে উঠেছিল (এর কিছু অংশ আজকের সিরিয়া, তুরস্ক ও ইরানের সীমানাতেও পড়েছে)।
-
-- **নামের অর্থ:** গ্রিক শব্দ **‘মেসোপটেমিয়া’** মানে **‘দুই নদীর মধ্যবর্তী ভূমি’** — নদী দুটি **টাইগ্রিস (দজলা)** ও **ইউফ্রেটিস (ফোরাত)**। উর্বর পলিমাটির কারণে একে **‘উর্বর অর্ধচন্দ্র (Fertile Crescent)’**-এর কেন্দ্র বলা হয়।
-- **কেন গুরুত্বপূর্ণ:** এটিকে বলা হয় **‘সভ্যতার সূতিকাগার’ (Cradle of Civilization)** — পৃথিবীর প্রাচীনতম নগরসভ্যতা এখানেই গড়ে ওঠে।
-- **প্রধান পর্যায়গুলো:** **সুমেরীয় → আক্কাদীয় → ব্যাবিলনীয় → অ্যাসিরীয় → ক্যালডীয় (নব্য-ব্যাবিলনীয়)**।
-- **প্রধান অবদান:**
-  - **কিউনিফর্ম (Cuneiform)** — সুমেরীয়দের তৈরি পৃথিবীর প্রাচীনতম লিখন পদ্ধতি।
-  - **চাকার আবিষ্কার** ও লাঙলের ব্যবহার।
-  - **হাম্মুরাবির আইনসংহিতা** — লিখিত আইনের প্রাচীনতম নিদর্শনগুলোর একটি (ব্যাবিলন)।
-  - **৬০-ভিত্তিক গণনা পদ্ধতি** — এখান থেকেই ঘণ্টায় ৬০ মিনিট ও বৃত্তে ৩৬০ ডিগ্রি।
-  - **ব্যাবিলনের শূন্যোদ্যান** — প্রাচীন বিশ্বের সপ্তাশ্চর্যের একটি।
-  - **গিলগামেশের মহাকাব্য** — পৃথিবীর প্রাচীনতম সাহিত্যকর্মগুলোর একটি।
-- অন্য নদীকেন্দ্রিক সভ্যতা মনে রাখুন: **মিশরীয় → নীলনদ**, **সিন্ধু → সিন্ধু নদ**, **চীনা → হোয়াংহো**।
-
-### 11. একজন বিখ্যাত ব্যক্তির নাম লিখুন যিনি কৃষিতে গবেষণা করে শান্তিতে নোবেল পুরষ্কার জয় লাভ করেন? *[BWMRI Assistant Maintenance Engineer 2022 CMPCT 737 (ET: N/A)]*
-
-Answer: **ড. নরম্যান আর্নেস্ট বোরলগ (Dr. Norman Ernest Borlaug)** — মার্কিন কৃষিবিজ্ঞানী, যিনি **১৯৭০ সালে শান্তিতে নোবেল পুরস্কার** পান।
-
-- **কেন পেলেন:** গম নিয়ে তাঁর গবেষণা বিশ্বজুড়ে খাদ্য উৎপাদন বহুগুণ বাড়িয়ে **কোটি কোটি মানুষকে দুর্ভিক্ষের হাত থেকে বাঁচিয়েছিল**। নোবেল কমিটির যুক্তি ছিল — **খাদ্যই শান্তির প্রথম শর্ত**, কারণ ক্ষুধা থেকেই অস্থিরতা ও সংঘাত জন্ম নেয়।
-- **তাঁর মূল আবিষ্কার:** মেক্সিকোতে গবেষণা করে তিনি **খাটো কাণ্ডের (semi-dwarf), রোগ-প্রতিরোধী ও উচ্চফলনশীল গমের জাত** উদ্ভাবন করেন। লম্বা গাছ বেশি ফলনের ভারে নুয়ে পড়ত; খাটো কাণ্ড সেই সমস্যা দূর করে এবং সার ও সেচের সঙ্গে মিলে ফলন কয়েক গুণ বাড়িয়ে দেয়।
-- **সবুজ বিপ্লব:** তাঁকে বলা হয় **‘সবুজ বিপ্লবের জনক’ (Father of the Green Revolution)**। ষাট ও সত্তরের দশকে **মেক্সিকো, ভারত ও পাকিস্তান** তাঁর জাত ব্যবহার করে খাদ্যে স্বয়ংসম্পূর্ণ হয়ে ওঠে — ভারত তখন আসন্ন দুর্ভিক্ষের মুখে দাঁড়িয়ে ছিল।
-- **অন্যান্য সম্মান:** মার্কিন **প্রেসিডেনশিয়াল মেডেল অব ফ্রিডম** ও **কংগ্রেশনাল গোল্ড মেডেল**ও পেয়েছেন — মাত্র কয়েকজন ব্যক্তির ঝুলিতেই নোবেলসহ এই তিনটি একসঙ্গে আছে।
-- **সমালোচনা:** সবুজ বিপ্লবে রাসায়নিক সার, কীটনাশক ও সেচের অতিরিক্ত ব্যবহার পরবর্তীতে মাটি, ভূগর্ভস্থ পানি ও জীববৈচিত্র্যের ক্ষতি করেছে — এ নিয়ে আজও বিতর্ক রয়েছে।
-
-### 12. জার্মানির প্রধানমন্ত্রী সমমর্যাদার পদ কোনটি ও সর্বপ্রথম মহিলার নাম কি? *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CMPCT 923 (ET: N/A)]*
-
-Answer:
-
-- **সমমর্যাদার পদ:** **ফেডারেল চ্যান্সেলর** — জার্মান ভাষায় **বুন্ডেসকানৎসলার (Bundeskanzler)**। ইনিই জার্মানির **সরকারপ্রধান**, অর্থাৎ অন্য দেশের প্রধানমন্ত্রীর সমতুল্য।
-- **প্রথম নারী চ্যান্সেলর:** **আঙ্গেলা মেরকেল (Angela Merkel)** — দায়িত্ব পালন করেন **২০০৫ থেকে ২০২১ সাল** পর্যন্ত, টানা **১৬ বছর**।
-
-- **জার্মানির শাসনকাঠামো:**
-
-| পদ | ভূমিকা |
-|---|---|
-| **ফেডারেল প্রেসিডেন্ট** (Bundespräsident) | রাষ্ট্রপ্রধান, মূলত **আনুষ্ঠানিক/প্রতীকী** |
-| **ফেডারেল চ্যান্সেলর** (Bundeskanzler) | **সরকারপ্রধান**, প্রকৃত নির্বাহী ক্ষমতার অধিকারী |
-| **বুন্ডেসটাগ** (Bundestag) | নির্বাচিত আইনসভার নিম্নকক্ষ — চ্যান্সেলরকে নির্বাচিত করে |
-| **বুন্ডেসরাট** (Bundesrat) | অঙ্গরাজ্যগুলোর প্রতিনিধিত্বকারী উচ্চকক্ষ |
-
-- **মেরকেল সম্পর্কে:** পূর্ব জার্মানিতে বেড়ে ওঠা, পেশায় **কোয়ান্টাম রসায়নবিদ** (পিএইচডি)। তিনি ছিলেন **প্রথম নারী চ্যান্সেলর** এবং **প্রথম পূর্ব জার্মান বংশোদ্ভূত চ্যান্সেলর**। ২০০৮-এর বৈশ্বিক আর্থিক সংকট, ইউরো সংকট ও ২০১৫ সালের শরণার্থী সংকটে নেতৃত্ব দেওয়ায় তাঁকে বহু বছর **ইউরোপের সবচেয়ে ক্ষমতাধর নেতা** বলা হতো; ফোর্বস তাঁকে বারবার বিশ্বের সবচেয়ে ক্ষমতাধর নারী হিসেবে তালিকাভুক্ত করে।
-- **সতর্কতা:** অস্ট্রিয়াতেও সরকারপ্রধানের পদের নাম **চ্যান্সেলর**; কিন্তু **সুইজারল্যান্ডে ‘চ্যান্সেলর’ একটি প্রশাসনিক পদ**, সরকারপ্রধান নয় — গুলিয়ে ফেলা যাবে না।
-
-### 13. দ্বিতীয় বিশ্বযুদ্ধে মিত্র এবং অক্ষ শক্তিসমূহের নাম লিখুন। *[BPSC Assistant Programmer 08-12-2026]*
-
-Answer:
-
-দ্বিতীয় বিশ্বযুদ্ধ (**১৯৩৯–১৯৪৫**) দুটি প্রধান জোটের মধ্যে সংঘটিত হয়েছিল — **মিত্রশক্তি (Allied Powers)** এবং **অক্ষশক্তি (Axis Powers)**।
-
-| | **মিত্রশক্তি (Allies)** | **অক্ষশক্তি (Axis)** |
-|---|---|---|
-| **প্রধান দেশ** | **যুক্তরাজ্য (ব্রিটেন), সোভিয়েত ইউনিয়ন, যুক্তরাষ্ট্র, চীন** — এই চারটিকে “**Big Four**” বলা হয়; এর সঙ্গে **ফ্রান্স** | **জার্মানি, ইতালি ও জাপান** — একে “**রোম-বার্লিন-টোকিও অক্ষ**” বলা হয় |
-| **অন্যান্য সদস্য** | পোল্যান্ড, কানাডা, অস্ট্রেলিয়া, নিউজিল্যান্ড, দক্ষিণ আফ্রিকা, ভারত (ব্রিটিশ উপনিবেশ হিসেবে), নেদারল্যান্ডস, বেলজিয়াম, নরওয়ে, গ্রিস, যুগোস্লাভিয়া, ব্রাজিল প্রমুখ | **হাঙ্গেরি, রোমানিয়া, বুলগেরিয়া** (১৯৪০–৪১ সালে যোগ দেয়); সহযোগী হিসেবে ফিনল্যান্ড ও থাইল্যান্ড |
-| **প্রধান নেতা** | **উইনস্টন চার্চিল** (যুক্তরাজ্য), **জোসেফ স্ট্যালিন** (সোভিয়েত ইউনিয়ন), **ফ্রাঙ্কলিন ডি. রুজভেল্ট** (যুক্তরাষ্ট্র), **চিয়াং কাই-শেক** (চীন), **শার্ল দ্য গল** (মুক্ত ফ্রান্স) | **অ্যাডলফ হিটলার** (জার্মানি), **বেনিতো মুসোলিনি** (ইতালি), **সম্রাট হিরোহিতো ও হিদেকি তোজো** (জাপান) |
-| **জোট গঠনের ভিত্তি** | **আটলান্টিক সনদ (১৯৪১)** ও **জাতিসংঘ ঘোষণা (১ জানুয়ারি ১৯৪২)** | **ত্রিপক্ষীয় চুক্তি (Tripartite Pact), ২৭ সেপ্টেম্বর ১৯৪০** |
-| **ফলাফল** | **বিজয়ী** | **পরাজিত** — ইতালি ১৯৪৩, জার্মানি ৮ মে ১৯৪৫, জাপান ২ সেপ্টেম্বর ১৯৪৫ সালে আত্মসমর্পণ করে |
-
-- **গুরুত্বপূর্ণ তথ্য:**
-  - যুদ্ধ শুরু হয় **১ সেপ্টেম্বর ১৯৩৯**, জার্মানির **পোল্যান্ড আক্রমণের** মাধ্যমে।
-  - **সোভিয়েত ইউনিয়ন** শুরুতে জার্মানির সঙ্গে অনাক্রমণ চুক্তিতে ছিল; **১৯৪১ সালের জুনে জার্মানি সোভিয়েত ইউনিয়ন আক্রমণ** করলে সে মিত্রশক্তিতে যোগ দেয়।
-  - **যুক্তরাষ্ট্র** যুদ্ধে যোগ দেয় **৭ ডিসেম্বর ১৯৪১** জাপানের **পার্ল হারবার** আক্রমণের পর।
-  - **ইতালি** ১৯৪৩ সালে আত্মসমর্পণ করে পরে মিত্রশক্তির পক্ষে চলে আসে।
-  - যুদ্ধ শেষ হয় **হিরোশিমা (৬ আগস্ট) ও নাগাসাকিতে (৯ আগস্ট ১৯৪৫) পারমাণবিক বোমা** নিক্ষেপের পর জাপানের আত্মসমর্পণের মাধ্যমে।
-  - যুদ্ধের পর **১৯৪৫ সালের ২৪ অক্টোবর জাতিসংঘ** প্রতিষ্ঠিত হয়; মিত্রশক্তির পাঁচ প্রধান দেশ (যুক্তরাষ্ট্র, যুক্তরাজ্য, সোভিয়েত ইউনিয়ন/রাশিয়া, চীন, ফ্রান্স) **নিরাপত্তা পরিষদের স্থায়ী সদস্য** হয়।
-
-- **মনে রাখার কৌশল:** অক্ষশক্তি = “**জাই-জা**” — **জা**র্মানি, **ই**তালি, **জা**পান। মিত্রশক্তির “Big Four” = **ব্রিটেন, রাশিয়া (সোভিয়েত), আমেরিকা, চীন**, আর এদের সঙ্গে **ফ্রান্স** মিলে নিরাপত্তা পরিষদের ৫ স্থায়ী সদস্য।
-
-## World Geography (12)
-
-### 1. The Durand Line separates which two countries? *[Combined Bank Assistant Network Engineer 16-10-2026]*
-
-    Answer: The **Durand Line** separates **Afghanistan** and **Pakistan**.
-
-    - It was drawn in **1893** by an agreement between **Sir Mortimer Durand**, foreign secretary of **British India**, and the Afghan Amir **Abdur Rahman Khan**. Its length is about **2,670 kilometres (1,660 miles)**.
-    - **Why it is disputed:** the line **cut through Pashtun tribal areas**, dividing the same ethnic group between two states. **Afghanistan has never formally recognised it** as an international border, while Pakistan treats it as settled — a source of friction ever since Pakistan's creation in 1947.
-    - Other famous boundary lines worth remembering together:
-
-| Line | Separates |
-|---|---|
-| **Durand Line** | Afghanistan – Pakistan |
-| **Radcliffe Line** | India – Pakistan (and India – Bangladesh), drawn 1947 |
-| **McMahon Line** | India – China (Arunachal Pradesh) |
-| **Line of Control (LoC)** | India – Pakistan, in Kashmir |
-| **38th Parallel** | North Korea – South Korea |
-| **17th Parallel** | former North and South Vietnam |
-| **49th Parallel** | United States – Canada |
-| **Maginot Line** | French fortification facing Germany |
-| **Hindenburg Line** | German defensive line, First World War |
-
-### 2. Which country has the world's longest coastline? *[Officer (IT) 31 Jul 2026 bscs 01 (ET: N/A)]*
-
-Answer: **Canada**, with a coastline of about **202,080 kilometres** — far longer than any other country.
-
-- Canada's coastline is so long because it touches **three oceans — the Atlantic, Pacific and Arctic** — and because the Canadian Arctic Archipelago contains **tens of thousands of islands**, each adding its own shoreline.
-- The next longest belong to **Norway** (its fjords), **Indonesia** and the **Philippines** (both archipelagos), and **Russia**.
-- **Note on measurement:** coastline length depends on the scale of the map used — the finer the measuring unit, the longer the result. This is the famous **"coastline paradox"**, which is why published figures differ between sources.
-- **Related facts:** the country with the **largest area** is **Russia**; with the **most neighbours**, **China and Russia** (14 each); and the largest **landlocked** country is **Kazakhstan**.
-
-### 3. পৃথিবীর সর্ববৃহৎ দ্বীপটির নাম কী? এটি কোথায় অবস্থিত এবং কোন দেশের নিয়ন্ত্রণাধীন? *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1349 (ET: N/A)]*
-
-Answer:
-
-- **নাম:** **গ্রিনল্যান্ড (Greenland)** — আয়তন প্রায় **২১,৬৬,০৮৬ বর্গ কিলোমিটার**।
-- **অবস্থান:** **উত্তর আটলান্টিক ও আর্কটিক মহাসাগরের** মধ্যবর্তী অঞ্চলে, উত্তর আমেরিকা মহাদেশের উত্তর-পূর্ব প্রান্তে।
-- **নিয়ন্ত্রণ:** **ডেনমার্কের** একটি **স্বায়ত্তশাসিত অঞ্চল (autonomous territory)** — ১৯৭৯ সাল থেকে স্বায়ত্তশাসন, ২০০৯ সাল থেকে আরও বর্ধিত স্বশাসন। প্রতিরক্ষা ও পররাষ্ট্রনীতি এখনো ডেনমার্কের হাতে।
-
-- **উল্লেখযোগ্য তথ্য:**
-  - গ্রিনল্যান্ড **ভৌগোলিকভাবে উত্তর আমেরিকায়**, কিন্তু **রাজনৈতিকভাবে ইউরোপের** সঙ্গে যুক্ত।
-  - এর প্রায় **৮০ শতাংশ বরফে ঢাকা**; জনসংখ্যা মাত্র **৫৬ হাজারের** মতো — ফলে এটি বিশ্বের **সবচেয়ে কম জনঘনত্বের** অঞ্চল।
-  - **অস্ট্রেলিয়াকে ‘দ্বীপ’ ধরা হয় না**, বরং একটি **মহাদেশ** — তাই গ্রিনল্যান্ডই বৃহত্তম দ্বীপ।
-  - এর পরের বড় দ্বীপগুলো: **নিউ গিনি**, **বোর্নিও**, **মাদাগাস্কার**, **বাফিন দ্বীপ**।
-  - আর্কটিকের বরফ গলায় নতুন নৌপথ ও খনিজ সম্পদের সম্ভাবনা তৈরি হওয়ায় গ্রিনল্যান্ড সাম্প্রতিক বছরগুলোতে **ভূরাজনৈতিকভাবে** গুরুত্বপূর্ণ হয়ে উঠেছে।
-
-### 4. বিশ্ব অর্থনীতিতে হরমুজ প্রণালির গুরুত্ব কী? *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
-
-Answer: **হরমুজ প্রণালি (Strait of Hormuz)** বিশ্বের **সবচেয়ে গুরুত্বপূর্ণ জ্বালানি চোকপয়েন্ট** — একে বলা হয় **‘বিশ্বের তেলের ধমনি’**।
-
-- **অবস্থান:** **পারস্য উপসাগর** ও **ওমান উপসাগরের** মধ্যে; উত্তরে **ইরান**, দক্ষিণে **ওমান ও সংযুক্ত আরব আমিরাত**। সবচেয়ে সরু জায়গায় প্রস্থ মাত্র **৩৩ কিলোমিটার**, আর জাহাজ চলাচলের লেন মাত্র **৩ কিলোমিটার করে**।
-
-- **অর্থনৈতিক গুরুত্ব:**
-  - **বৈশ্বিক জ্বালানি করিডোর:** বিশ্বের **সমুদ্রবাহিত তেলের প্রায় ২০–২৫ শতাংশ** এবং বিপুল পরিমাণ **এলএনজি** এই প্রণালি দিয়ে যায়। দৈনিক প্রায় **২ কোটি ব্যারেল** তেল পরিবাহিত হয়।
-  - **প্রধান রপ্তানিকারকদের একমাত্র পথ:** **সৌদি আরব, ইরান, ইরাক, কুয়েত, সংযুক্ত আরব আমিরাত ও কাতার** — ওপেকের বেশিরভাগ রপ্তানি এখান দিয়েই যায়। কাতারের প্রায় পুরো এলএনজি রপ্তানি এই পথেই।
-  - **বিকল্পের অভাব:** সৌদি আরব ও আমিরাতের কিছু পাইপলাইন থাকলেও সেগুলো মোট রপ্তানির ছোট অংশই বহন করতে পারে — অর্থাৎ **বাস্তব বিকল্প নেই**।
-  - **মূল্য নিয়ন্ত্রণ:** এখানে যেকোনো সামরিক উত্তেজনা বা অবরোধের হুমকি মুহূর্তে **আন্তর্জাতিক বাজারে তেলের দাম** বাড়িয়ে দেয় এবং বৈশ্বিক সরবরাহ-শৃঙ্খলে ধাক্কা দেয়।
-- **বাংলাদেশের জন্য প্রাসঙ্গিকতা:** আমাদের আমদানি করা জ্বালানির বড় অংশ মধ্যপ্রাচ্য থেকে আসে, তাই হরমুজে সংকট মানে দেশে **জ্বালানি ব্যয় ও মূল্যস্ফীতি বৃদ্ধি**।
-- অন্যান্য গুরুত্বপূর্ণ চোকপয়েন্ট: **সুয়েজ খাল**, **বাব-এল-মান্দেব**, **মালাক্কা প্রণালি**, **পানামা খাল**, **বসফরাস প্রণালি**।
-
-### 5. কোন প্রণালী এশিয়া আফ্রিকাকে পৃথক করেছে? *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CMPCT 508 (ET: N/A)]*
-
-Answer: **বাব-এল-মান্দেব প্রণালি (Bab-el-Mandeb Strait)।**
-
-- এটি **এশিয়া (ইয়েমেন)** ও **আফ্রিকা (জিবুতি ও ইরিত্রিয়া)**-কে পৃথক করেছে এবং **লোহিত সাগর**কে **এডেন উপসাগর** তথা **ভারত মহাসাগরের** সঙ্গে যুক্ত করেছে।
-- নামের অর্থ আরবিতে **‘অশ্রুর তোরণ’ (Gate of Tears)** — এখানকার বিপজ্জনক নৌচলাচলের কারণে এ নাম।
-- প্রস্থ সবচেয়ে সরু জায়গায় প্রায় **২৯ কিলোমিটার**।
-- **কৌশলগত গুরুত্ব:** এটি **সুয়েজ খাল হয়ে ইউরোপ-এশিয়া বাণিজ্যপথের** অপরিহার্য অংশ। এখানে অস্থিরতা দেখা দিলে জাহাজগুলোকে **আফ্রিকা ঘুরে উত্তমাশা অন্তরীপ** দিয়ে যেতে হয়, যাতে সময় ও খরচ অনেক বেড়ে যায়।
-- **সতর্কতা:** **সুয়েজ খাল**ও এশিয়া ও আফ্রিকাকে পৃথক করেছে বলে ধরা হয়, এবং অনেক বইয়ে সেটিই উত্তর হিসেবে আসে। তবে **প্রণালি (strait)** বলতে চাইলে উত্তর **বাব-এল-মান্দেব**, কারণ সুয়েজ একটি **খাল (canal)**, প্রণালি নয়।
-
-### 6. ১২. ইউক্রেনের ৩টি সমুদ্রবন্দরের নাম লিখুন। *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CMPCT 670 (ET: N/A)]*
-
-Answer: ইউক্রেনের তিনটি প্রধান সমুদ্রবন্দর —
-
-| # | বন্দর | অবস্থান ও বৈশিষ্ট্য |
-|---|---|---|
-| ১ | **ওডেসা (Odesa)** | কৃষ্ণসাগরের তীরে ইউক্রেনের **বৃহত্তম ও প্রধান বন্দর**; শস্য রপ্তানির প্রধান কেন্দ্র |
-| ২ | **মারিউপোল (Mariupol)** | **আজভ সাগরের** তীরে; ইস্পাত ও কয়লা রপ্তানির বন্দর। ২০২২ সালে দীর্ঘ অবরোধ ও ধ্বংসযজ্ঞের পর রুশ নিয়ন্ত্রণে যায় |
-| ৩ | **চোরনোমোরস্ক (Chornomorsk)** | ওডেসার কাছেই কৃষ্ণসাগরের তীরে; কন্টেইনার ও ফেরি টার্মিনাল |
-
-- অন্যান্য উল্লেখযোগ্য বন্দর: **পিভদেনি (Pivdennyi)**, **মাইকোলাইভ**, **খেরসন**, **বেরদিয়ানস্ক**।
-- **কেন গুরুত্বপূর্ণ:** ইউক্রেন বিশ্বের অন্যতম বড় **গম, ভুট্টা ও সূর্যমুখী তেল** রপ্তানিকারক, এবং এর প্রায় পুরোটাই এই বন্দরগুলো দিয়ে যায়। ২০২২ সালে রুশ অবরোধে রপ্তানি বন্ধ হলে বিশ্বজুড়ে খাদ্যসংকটের আশঙ্কা দেখা দেয়।
-- পরে জাতিসংঘ ও তুরস্কের মধ্যস্থতায় **‘ব্ল্যাক সি গ্রেইন ইনিশিয়েটিভ’** চুক্তির আওতায় **ওডেসা, চোরনোমোরস্ক ও পিভদেনি** দিয়ে শস্য রপ্তানির নিরাপদ করিডোর খোলা হয়।
-
-### 7. ১৩. নিম্নলিখিত দেশগুলির রাজধানীর নাম লিখুন: লিবিয়া, হন্ডুরাস, লাটভিয়া। *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CMPCT 670 (ET: N/A)]*
-
-Answer:
-
-| দেশ | রাজধানী | মহাদেশ |
-|---|---|---|
-| **লিবিয়া** | **ত্রিপোলি (Tripoli)** | আফ্রিকা |
-| **হন্ডুরাস** | **তেগুসিগালপা (Tegucigalpa)** | উত্তর আমেরিকা (মধ্য আমেরিকা) |
-| **লাটভিয়া** | **রিগা (Riga)** | ইউরোপ |
-
-- **লিবিয়া** — ভূমধ্যসাগরের তীরে উত্তর আফ্রিকার দেশ; মুদ্রা **লিবীয় দিনার**। ২০১১ সালে গাদ্দাফির পতনের পর থেকে রাজনৈতিকভাবে অস্থির।
-- **হন্ডুরাস** — মধ্য আমেরিকার দেশ; মুদ্রা **লেম্পিরা**; প্রধান রপ্তানি কফি ও কলা।
-- **লাটভিয়া** — **বাল্টিক** অঞ্চলের তিন দেশের একটি (অন্য দুটি **এস্তোনিয়া ও লিথুয়ানিয়া**); সাবেক সোভিয়েত প্রজাতন্ত্র, বর্তমানে **ইউরোপীয় ইউনিয়ন ও ন্যাটোর** সদস্য; মুদ্রা **ইউরো**।
-- মনে রাখার মতো আরও কিছু কম-পরিচিত রাজধানী: অস্ট্রেলিয়া — **ক্যানবেরা**; কানাডা — **অটোয়া**; ব্রাজিল — **ব্রাসিলিয়া**; তুরস্ক — **আঙ্কারা**; সুইজারল্যান্ড — **বার্ন**; মিয়ানমার — **নেপিদো**; নিউজিল্যান্ড — **ওয়েলিংটন**।
-
-### 8. সুয়েজ খাল কোন ২টি সাগরকে যুক্ত করেছে। *[BWMRI Assistant Maintenance Engineer 2022 CMPCT 737 (ET: N/A)]*
-
-Answer: **ভূমধ্যসাগর (Mediterranean Sea)** এবং **লোহিত সাগর (Red Sea)**-কে।
-
-- **সুয়েজ খাল** **মিশরে** অবস্থিত, দৈর্ঘ্য প্রায় **১৯৩ কিলোমিটার**। এটি **ভূমধ্যসাগরের পোর্ট সাইদ** থেকে **লোহিত সাগরের সুয়েজ** পর্যন্ত বিস্তৃত।
-- **নির্মাণ:** ফরাসি প্রকৌশলী **ফার্দিনান্দ দ্য লেসেপ্স**-এর তত্ত্বাবধানে; উদ্বোধন **১৭ নভেম্বর ১৮৬৯**। **১৯৫৬ সালে** মিশরের প্রেসিডেন্ট **গামাল আবদেল নাসের** খালটি **জাতীয়করণ** করেন, যা সুয়েজ সংকটের জন্ম দেয়।
-- **গুরুত্ব:** এটি ইউরোপ ও এশিয়ার মধ্যে সবচেয়ে সংক্ষিপ্ত নৌপথ। এর আগে জাহাজগুলোকে **আফ্রিকা ঘুরে উত্তমাশা অন্তরীপ** দিয়ে যেতে হতো — সুয়েজ সেই যাত্রাপথ প্রায় **৭,০০০ কিলোমিটার** কমিয়ে দেয়। বিশ্ব বাণিজ্যের প্রায় **১২ শতাংশ** এই খাল দিয়ে যায়।
-- **বিশেষত্ব:** এটি **লকবিহীন (lock-free)** খাল, কারণ দুই সাগরের পানির উচ্চতা প্রায় সমান। (তুলনায় **পানামা খালে লক আছে**, কারণ সেখানে উচ্চতার পার্থক্য রয়েছে।)
-- **পানামা খাল** যুক্ত করেছে **আটলান্টিক ও প্রশান্ত মহাসাগর**-কে — দুটি গুলিয়ে ফেলা যাবে না।
-
-### 9. আয়তন ও জনসংখ্যায় এশিয়া মহাদেশের ক্ষুদ্রতম দেশ কোনটি? *[BWMRI Assistant Maintenance Engineer 2022 CMPCT 737 (ET: N/A)]*
-
-Answer: **মালদ্বীপ (Maldives)** — আয়তন ও জনসংখ্যা **উভয় দিক থেকেই** এশিয়ার ক্ষুদ্রতম দেশ।
-
-- **আয়তন:** মাত্র **২৯৮ বর্গ কিলোমিটার**। **জনসংখ্যা:** প্রায় **৫ লক্ষ**।
-- এটি **ভারত মহাসাগরে** অবস্থিত একটি **দ্বীপরাষ্ট্র** — প্রায় **১,২০০টি প্রবাল দ্বীপ** নিয়ে গঠিত, যার মধ্যে প্রায় ২০০টিতে মানুষ বাস করে। রাজধানী **মালে**।
-- এটি বিশ্বের **সবচেয়ে নিচু দেশ** — গড় উচ্চতা সমুদ্রপৃষ্ঠ থেকে মাত্র **১.৫ মিটার**, সর্বোচ্চ বিন্দু প্রায় ২.৪ মিটার। ফলে **সমুদ্রপৃষ্ঠের উচ্চতা বৃদ্ধিতে এটি বিশ্বের সবচেয়ে ঝুঁকিপূর্ণ দেশ**।
-- অর্থনীতি প্রায় পুরোটাই **পর্যটন ও মৎস্য** নির্ভর। এটি **সার্ক (SAARC)**-এর সদস্য।
-- তুলনার জন্য: **বিশ্বের ক্ষুদ্রতম দেশ ভ্যাটিকান সিটি** (০.৪৯ বর্গ কিমি, ইউরোপে); **আফ্রিকার ক্ষুদ্রতম সিশেলস**; এশিয়ার **বৃহত্তম দেশ চীন** (আয়তনে) ও **ভারত** (জনসংখ্যায়)।
-
-### 10. ৩. আফগানিস্তান এর মুদ্রার নাম কি? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 946 (ET: N/A)]*
-
-Answer: **আফগানি (Afghani — AFN)।**
-
-- এটি **আফগানিস্তানের** মুদ্রা; এক আফগানি **১০০ পুলে (pul)** বিভক্ত। রাজধানী **কাবুল**।
-- আফগানিস্তান **স্থলবেষ্টিত (landlocked)** দেশ; সীমান্ত রয়েছে **পাকিস্তান, ইরান, তুর্কমেনিস্তান, উজবেকিস্তান, তাজিকিস্তান ও চীনের** সঙ্গে।
-- পাকিস্তানের সঙ্গে এর সীমান্তরেখার নাম **ডুরান্ড লাইন** (১৮৯৩), যা আফগানিস্তান কখনো আনুষ্ঠানিকভাবে স্বীকার করেনি।
-- দক্ষিণ এশিয়ার মুদ্রাগুলো একসঙ্গে মনে রাখুন:
-
-| দেশ | মুদ্রা |
-|---|---|
-| **আফগানিস্তান** | **আফগানি** |
-| বাংলাদেশ | টাকা |
-| ভারত, পাকিস্তান, শ্রীলঙ্কা, নেপাল | রুপি / রুপিয়া |
-| ভুটান | গুলট্রাম (Ngultrum) |
-| মালদ্বীপ | রুফিয়া (Rufiyaa) |
-| মিয়ানমার | কিয়াত (Kyat) |
-
-### 11. ৪. হোয়াইট হল কোথায় অবস্থিত? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 946 (ET: N/A)]*
-
-Answer: **লন্ডন, যুক্তরাজ্য** — ওয়েস্টমিনস্টার এলাকায়।
-
-- **হোয়াইটহল (Whitehall)** হলো লন্ডনের একটি রাস্তা, যা **ট্রাফালগার স্কয়ার** থেকে **পার্লামেন্ট স্কয়ার** পর্যন্ত বিস্তৃত। এর দুই পাশে ব্রিটিশ সরকারের প্রধান মন্ত্রণালয় ও দপ্তরগুলো অবস্থিত।
-- এ কারণেই **‘হোয়াইটহল’ শব্দটি যুক্তরাজ্যের কেন্দ্রীয় সরকার ও আমলাতন্ত্রের প্রতিশব্দ** হিসেবে ব্যবহৃত হয় — যেমন আমেরিকায় ‘হোয়াইট হাউস’ বা ‘পেন্টাগন’।
-- এখানেই রয়েছে **১০ ডাউনিং স্ট্রিট** (প্রধানমন্ত্রীর বাসভবন), **প্রতিরক্ষা মন্ত্রণালয়**, **পররাষ্ট্র দপ্তর**, **ট্রেজারি** এবং **সেনোটাফ** স্মৃতিস্তম্ভ।
-- নামটি এসেছে পুরোনো **হোয়াইটহল প্রাসাদ** থেকে, যা ১৫৩০ থেকে ১৬৯৮ সাল পর্যন্ত ইংল্যান্ডের রাজাদের প্রধান বাসভবন ছিল; ১৬৯৮ সালে এটি আগুনে পুড়ে যায়।
-- অনুরূপ প্রতিশব্দ: **ক্যাপিটল হিল** (মার্কিন কংগ্রেস), **ক্রেমলিন** (রুশ সরকার), **এলিসি প্রাসাদ** (ফরাসি প্রেসিডেন্ট), **সাউথ ব্লক** (ভারতের পররাষ্ট্র ও প্রতিরক্ষা মন্ত্রণালয়)।
-
-### 12. ৭. সোয়াজিল্যান্ড কোন মহাদেশে অবস্থিত? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 946 (ET: N/A)]*
-
-Answer: **আফ্রিকা মহাদেশে।** দেশটির বর্তমান নাম **এসওয়াতিনি রাজ্য (Kingdom of Eswatini)**।
-
-- **নাম পরিবর্তন:** ২০১৮ সালের **১৯ এপ্রিল**, স্বাধীনতার **৫০তম বার্ষিকীতে**, রাজা **তৃতীয় এমসোয়াতি** দেশের নাম **সোয়াজিল্যান্ড** থেকে **এসওয়াতিনি** করার ঘোষণা দেন। কারণ হিসেবে বলা হয় — ‘সোয়াজিল্যান্ড’ নামটি ঔপনিবেশিক আমলের, এবং বিদেশে প্রায়ই **‘সুইজারল্যান্ড’**-এর সঙ্গে গুলিয়ে ফেলা হতো।
-- **অবস্থান:** দক্ষিণ আফ্রিকা মহাদেশে, **দক্ষিণ আফ্রিকা ও মোজাম্বিকের** মধ্যে ঘেরা একটি **স্থলবেষ্টিত (landlocked)** ছোট দেশ। রাজধানী **এমবাবানে** (প্রশাসনিক) ও **লোবাম্বা** (আইনসভা)।
-- এটি আফ্রিকার **অল্প কয়েকটি পূর্ণ রাজতন্ত্রের** একটি।
-- নাম পরিবর্তন করা অন্যান্য দেশ একসঙ্গে মনে রাখুন: **বার্মা → মিয়ানমার**, **সিলোন → শ্রীলঙ্কা**, **পারস্য → ইরান**, **জায়ার → কঙ্গো গণতান্ত্রিক প্রজাতন্ত্র**, **হল্যান্ড → নেদারল্যান্ডস**, **মেসিডোনিয়া → উত্তর মেসিডোনিয়া**, **তুরস্ক (Turkey) → Türkiye**।
-
 ## Current Conflicts & Geopolitics (10)
 
 ### 1. Which is China's first domestically developed aircraft carrier? *[Combined Bank Assistant Network Engineer 16-10-2026]*
@@ -2474,7 +2860,7 @@ Answer: **Hangzhou**, capital of China's **Zhejiang** province, hosted the **19t
 - **Bangladesh** did not win any medal at these Games.
 - **For the exam:** the Asian Games are held every **four years** and organised by the **Olympic Council of Asia (OCA)**. The first Asian Games were held in **New Delhi, India, in 1951**. The **20th Asian Games (2026)** were hosted by **Aichi–Nagoya, Japan**.
 
-# Everyday Science & Environment (26)
+# Everyday Science & Environment (34)
 
 ## 1. In which continent was COP30 held? *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
@@ -2995,6 +3381,226 @@ Answer:
 - **অন্যান্য কারণ (অতিরিক্ত তথ্য):** কৃষি ও পশুপালন থেকে **মিথেন (CH₄)** ও রাসায়নিক সার থেকে **নাইট্রাস অক্সাইড (N₂O)** নিঃসরণ, **CFC** ব্যবহার, শিল্পায়ন ও নগরায়ন।
 
 - **উত্তর লেখার কৌশল:** “প্রধান দুটি কারণ” চাইলে **জীবাশ্ম জ্বালানি পোড়ানো** এবং **বন উজাড়** — এই দুটিই সবচেয়ে প্রতিষ্ঠিত উত্তর। প্রতিটি কারণের সঙ্গে **CO₂ কীভাবে বাড়ে** তা এক লাইনে ব্যাখ্যা করলে পূর্ণ নম্বর পাওয়া যায়।
+
+## 27. গ্রিনহাউজ গ্যাস কোনগুলো? *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: প্রধান গ্রিনহাউজ গ্যাসগুলো হলো **কার্বন ডাই-অক্সাইড (CO₂), মিথেন (CH₄), নাইট্রাস অক্সাইড (N₂O), জলীয় বাষ্প (H₂O), ওজোন (O₃)** এবং **ফ্লোরিনযুক্ত গ্যাস** — যেমন CFC, HFC, PFC, সালফার হেক্সাফ্লোরাইড (SF₆) ও নাইট্রোজেন ট্রাইফ্লোরাইড (NF₃)।
+
+**গ্রিনহাউজ গ্যাস কী:** যে গ্যাস সূর্যের তাপে গরম হওয়া পৃথিবী থেকে ফিরে যাওয়া **অবলোহিত রশ্মি (infrared)** শোষণ করে বায়ুমণ্ডলে তাপ আটকে রাখে, তাকে গ্রিনহাউজ গ্যাস বলে। এর ফলে পৃথিবী গরম হওয়াকে **গ্রিনহাউজ প্রভাব** বলে।
+
+| গ্যাস | প্রধান উৎস |
+|---|---|
+| **কার্বন ডাই-অক্সাইড (CO₂)** | কয়লা, তেল, গ্যাস পোড়ানো, বন উজাড়, সিমেন্ট শিল্প — মানুষের তৈরি সবচেয়ে বড় গ্রিনহাউজ গ্যাস |
+| **মিথেন (CH₄)** | ধানক্ষেত, গবাদিপশু, ময়লার ভাগাড়, প্রাকৃতিক গ্যাস ও কয়লা উত্তোলন |
+| **নাইট্রাস অক্সাইড (N₂O)** | রাসায়নিক সার, কৃষিকাজ, জ্বালানি পোড়ানো |
+| **জলীয় বাষ্প (H₂O)** | প্রাকৃতিক বাষ্পীভবন — প্রাকৃতিক গ্রিনহাউজ গ্যাসের মধ্যে সবচেয়ে বেশি পরিমাণে |
+| **ওজোন (O₃)** (ভূপৃষ্ঠের কাছের) | যানবাহন ও কারখানার ধোঁয়া থেকে সূর্যালোকে তৈরি হয় |
+| **ফ্লোরিনযুক্ত গ্যাস (CFC, HFC, PFC, SF₆, NF₃)** | রেফ্রিজারেটর ও এসি, স্প্রে, বিদ্যুৎ সরঞ্জাম, ইলেকট্রনিক শিল্প — পরিমাণে কম, কিন্তু তাপ ধরে রাখার ক্ষমতা হাজার গুণ বেশি |
+
+**কিয়োটো প্রটোকলের তালিকা**
+
+- **কিয়োটো প্রটোকল (১৯৯৭)** ছয়টি গ্যাস নিয়ন্ত্রণের আওতায় আনে: **CO₂, CH₄, N₂O, HFC, PFC ও SF₆**।
+- **দোহা সংশোধনী (২০১২)** এতে সপ্তম গ্যাস হিসেবে **NF₃** যোগ করে।
+- জলীয় বাষ্প প্রাকৃতিক গ্রিনহাউজ গ্যাস হলেও এই তালিকায় নেই, কারণ মানুষ সরাসরি এর নির্গমন নিয়ন্ত্রণ করে না।
+
+**মনে রাখার মতো বিষয়**
+
+- বায়ুর প্রধান দুই গ্যাস **নাইট্রোজেন (N₂) ও অক্সিজেন (O₂)** গ্রিনহাউজ গ্যাস **নয়** — এরা অবলোহিত রশ্মি শোষণ করে না।
+- **CFC** একই সঙ্গে গ্রিনহাউজ গ্যাস এবং **ওজোন স্তর ক্ষয়ের** প্রধান কারণ।
+
+## 28. কাচের প্রধান উপাদান কী? *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: কাচের প্রধান উপাদান **সিলিকা বা সিলিকন ডাই-অক্সাইড (SiO₂)**, যা সাধারণ **বালিতে** পাওয়া যায়।
+
+সাধারণ জানালা ও বোতলের কাচকে বলে **সোডা-লাইম কাচ**। এর প্রায় **৭০–৭৪%** সিলিকা। বালির সঙ্গে আরও দুটি কাঁচামাল মিশিয়ে উচ্চ তাপে গলিয়ে কাচ তৈরি হয়।
+
+| কাঁচামাল | রাসায়নিক রূপ | কাজ |
+|---|---|---|
+| **বালি (সিলিকা)** | SiO₂ | কাচের মূল কাঠামো তৈরি করে |
+| **সোডা অ্যাশ** | Na₂CO₃ (সোডিয়াম কার্বনেট) | বিশুদ্ধ সিলিকার গলনাঙ্ক খুব বেশি (প্রায় ১৭০০°C); সোডা গলনাঙ্ক কমায় |
+| **চুনাপাথর** | CaCO₃ (ক্যালসিয়াম কার্বনেট) | কাচকে শক্ত ও টেকসই করে, পানিতে দ্রবীভূত হতে দেয় না |
+
+**বিভিন্ন কাচ ও বিশেষ উপাদান**
+
+- **বোরোসিলিকেট কাচ (পাইরেক্স):** বোরন অক্সাইড মেশানো হয়; তাপ সহ্য করতে পারে, তাই ল্যাবরেটরি ও রান্নার পাত্রে ব্যবহৃত হয়।
+- **লেড কাচ (ফ্লিন্ট কাচ):** লেড অক্সাইড মেশানো হয়; ঝকঝকে, তাই লেন্স ও শৌখিন জিনিসে ব্যবহৃত হয়।
+- **রঙিন কাচ:** ধাতব অক্সাইড মেশালে রং আসে — যেমন কোবাল্ট অক্সাইডে নীল।
+
+**মনে রাখার মতো বিষয়:** কাচ কেলাসহীন বা **অনিয়তাকার (amorphous) কঠিন** পদার্থ; এর অণুগুলো নির্দিষ্ট নিয়মে সাজানো থাকে না।
+
+## 29. রক্তের গ্রুপ কয় ধরনের? *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: ABO পদ্ধতি অনুযায়ী মানুষের রক্তের গ্রুপ **৪ ধরনের — A, B, AB ও O**। এর সঙ্গে Rh ফ্যাক্টর (পজিটিভ বা নেগেটিভ) মিলিয়ে ধরলে মোট **৮টি** রক্তের গ্রুপ হয়।
+
+রক্তের গ্রুপ কী: লোহিত রক্তকণিকার গায়ে কোন **অ্যান্টিজেন** আছে, তার ওপর ভিত্তি করে রক্তকে ভাগ করাকে রক্তের গ্রুপ বলে।
+
+ABO পদ্ধতি (আবিষ্কারক: **কার্ল ল্যান্ডস্টেইনার, ১৯০১**)
+
+| রক্তের গ্রুপ | লোহিত কণিকায় অ্যান্টিজেন | প্লাজমায় অ্যান্টিবডি |
+|---|---|---|
+| A | A | anti-B |
+| B | B | anti-A |
+| AB | A ও B দুটোই | কোনোটিই নেই |
+| O | কোনোটিই নেই | anti-A ও anti-B দুটোই |
+
+Rh পদ্ধতি
+- লোহিত কণিকায় **Rh (D) অ্যান্টিজেন** থাকলে Rh পজিটিভ (+), না থাকলে Rh নেগেটিভ (−)।
+- ABO-এর ৪টি গ্রুপ × Rh-এর ২টি অবস্থা = ৮টি গ্রুপ: **A+, A−, B+, B−, AB+, AB−, O+, O−**।
+- Rh ফ্যাক্টর আবিষ্কার করেন ল্যান্ডস্টেইনার ও উইনার (১৯৪০)।
+
+মনে রাখার মতো বিষয়
+- **সর্বজনীন দাতা (universal donor): O−** — এর লোহিত কণিকায় A, B বা Rh কোনো অ্যান্টিজেন নেই।
+- **সর্বজনীন গ্রহীতা (universal recipient): AB+** — এর প্লাজমায় anti-A বা anti-B নেই।
+- ১৯০১ সালে ল্যান্ডস্টেইনার প্রথমে A, B ও O গ্রুপ পান; AB গ্রুপ পাওয়া যায় ১৯০২ সালে (ডেকাস্তেলো ও স্টার্লি)।
+- রক্তের গ্রুপ আবিষ্কারের জন্য ল্যান্ডস্টেইনার ১৯৩০ সালে নোবেল পুরস্কার পান।
+
+## 30. শ্বেত ও লোহিত রক্তকণিকার অনুপাত কত? *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: মানুষের রক্তে শ্বেত রক্তকণিকা ও লোহিত রক্তকণিকার অনুপাত প্রায় ১ : ৭০০। অর্থাৎ প্রতি ১টি শ্বেত রক্তকণিকার বিপরীতে প্রায় ৭০০টি লোহিত রক্তকণিকা থাকে।
+
+সহজ হিসাব
+- প্রতি ঘন মিলিমিটার রক্তে লোহিত রক্তকণিকা থাকে গড়ে প্রায় ৫০ লাখ।
+- প্রতি ঘন মিলিমিটার রক্তে শ্বেত রক্তকণিকা থাকে গড়ে প্রায় ৭ হাজার (স্বাভাবিক সীমা ৪ থেকে ১১ হাজার)।
+- ৫০,০০,০০০ ÷ ৭,০০০ ≈ ৭১৪, অর্থাৎ প্রায় ৭০০।
+
+দুই রক্তকণিকার তুলনা
+
+| বিষয় | লোহিত রক্তকণিকা (RBC) | শ্বেত রক্তকণিকা (WBC) |
+|---|---|---|
+| অন্য নাম | এরিথ্রোসাইট | লিউকোসাইট |
+| কাজ | অক্সিজেন ও কার্বন ডাই-অক্সাইড পরিবহন | জীবাণু ধ্বংস করে দেহকে রক্ষা |
+| হিমোগ্লোবিন | আছে, তাই রং লাল | নেই, তাই বর্ণহীন |
+| নিউক্লিয়াস | পরিণত অবস্থায় থাকে না | থাকে |
+| আয়ু | প্রায় ১২০ দিন | কয়েক ঘণ্টা থেকে কয়েক দিন (কিছু কোষ অনেক দিন বাঁচে) |
+
+Points to note
+- অনুপাতটি আনুমানিক। কিছু বইয়ে ১ : ৬০০ বা ১ : ৫০০ লেখা থাকে, কারণ বয়স, লিঙ্গ ও শারীরিক অবস্থাভেদে সংখ্যা বদলায়।
+- প্রশ্নে ক্রম খেয়াল করুন: শ্বেত : লোহিত = ১ : ৭০০, কিন্তু লোহিত : শ্বেত = ৭০০ : ১।
+- শ্বেত রক্তকণিকা অস্বাভাবিকভাবে বেড়ে গেলে ব্লাড ক্যান্সার (লিউকেমিয়া) হতে পারে।
+
+## 31. পানিতে Ca বেশি থাকলে কী সৃষ্টি হয়? *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: পানিতে ক্যালসিয়াম (Ca) বেশি থাকলে পানির খরতা সৃষ্টি হয়। এমন পানিকে খর পানি (Hard water) বলে।
+
+সহজ ব্যাখ্যা
+- পানিতে ক্যালসিয়াম ও ম্যাগনেসিয়ামের লবণ (বাইকার্বনেট, ক্লোরাইড, সালফেট) দ্রবীভূত থাকলে পানি খর হয়।
+- খর পানিতে সাবানের সহজে ফেনা হয় না। সাবান ক্যালসিয়ামের সাথে মিশে অদ্রবণীয় সাদা গাদ তৈরি করে।
+
+খরতার দুই প্রকার
+
+| বিষয় | অস্থায়ী খরতা | স্থায়ী খরতা |
+|---|---|---|
+| কারণ | ক্যালসিয়াম ও ম্যাগনেসিয়ামের বাইকার্বনেট | ক্যালসিয়াম ও ম্যাগনেসিয়ামের ক্লোরাইড ও সালফেট |
+| ফোটালে দূর হয়? | হ্যাঁ | না |
+| দূর করার উপায় | ফোটানো বা চুন মেশানো | সোডা (সোডিয়াম কার্বনেট) মেশানো, আয়ন বিনিময় পদ্ধতি |
+
+ফোটালে যা ঘটে
+```
+Ca(HCO3)2  --তাপ-->  CaCO3 (তলানি) + H2O + CO2
+```
+
+খর পানির অসুবিধা
+- কাপড় কাচতে সাবান বেশি খরচ হয়।
+- কেটলি, বয়লার ও পাইপের ভেতরে শক্ত স্তর (scale) জমে। এতে জ্বালানি বেশি লাগে, বয়লার ফেটেও যেতে পারে।
+
+Points to note
+- যে পানিতে সাবানের সহজে ফেনা হয় তাকে মৃদু পানি (Soft water) বলে।
+- খর পানি পান করা সাধারণত ক্ষতিকর নয়; এতে শরীর কিছু ক্যালসিয়াম পায়।
+
+## 32. ১ কুইন্টাল লোহার ওজন কত পাউন্ড? *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: ১ কুইন্টাল লোহার ওজন প্রায় ২২০.৪৬ পাউন্ড।
+
+হিসাব
+```
+১ কুইন্টাল    = ১০০ কেজি
+১ কেজি       = ২.২০৪৬ পাউন্ড (প্রায়)
+
+১ কুইন্টাল    = ১০০ × ২.২০৪৬ পাউন্ড
+             = ২২০.৪৬ পাউন্ড
+```
+
+"লোহা" কথাটি কেন দেওয়া
+- এটি শুধু বিভ্রান্ত করার জন্য। কুইন্টাল নিজেই ওজনের (ভরের) একক।
+- তাই ১ কুইন্টাল লোহা, ১ কুইন্টাল তুলা বা ১ কুইন্টাল চাল, সবার ওজনই সমান: ২২০.৪৬ পাউন্ড। পার্থক্য হয় শুধু আয়তনে।
+
+ওজনের দরকারি রূপান্তর
+
+| একক | সমান |
+|---|---|
+| ১ কুইন্টাল | ১০০ কেজি |
+| ১ মেট্রিক টন | ১০ কুইন্টাল = ১০০০ কেজি |
+| ১ কেজি | ২.২০৪৬ পাউন্ড (প্রায়) |
+| ১ পাউন্ড | ০.৪৫৩৬ কেজি (প্রায়) |
+| ১ মণ | ৪০ সের = ৩৭.৩২ কেজি (প্রায়) |
+
+মনে রাখার মতো
+- কেজি থেকে পাউন্ডে নিতে ২.২০৪৬ দিয়ে গুণ, আর পাউন্ড থেকে কেজিতে নিতে ২.২০৪৬ দিয়ে ভাগ করতে হয়।
+- সংক্ষেপে ১ কেজি = ২.২ পাউন্ড ধরলে উত্তর হয় ২২০ পাউন্ড। সেটিও আসন্ন মান হিসেবে চলে।
+
+## 33. 8: Coal Power Plant এর ২টি পরিবেশগত প্রভাব লিখ। *[Dhaka Electric Supply Company PLC Sub- Assistant Engineer (Computer) 15.05.2026]*
+
+Answer: কয়লাভিত্তিক বিদ্যুৎকেন্দ্রের দুটি প্রধান পরিবেশগত প্রভাব হলো (১) বায়ুদূষণ ও বৈশ্বিক উষ্ণায়ন এবং (২) ছাই ও বর্জ্য থেকে পানি ও মাটির দূষণ।
+
+(১) বায়ুদূষণ ও বৈশ্বিক উষ্ণায়ন
+- কয়লা পোড়ালে প্রচুর কার্বন ডাই-অক্সাইড (CO2) বের হয়। এটি প্রধান গ্রিনহাউস গ্যাস, যা পৃথিবীর তাপমাত্রা বাড়ায়।
+- সালফার ডাই-অক্সাইড (SO2) ও নাইট্রোজেন অক্সাইড (NOx) বের হয়ে বৃষ্টির পানির সাথে মিশে এসিড বৃষ্টি ঘটায়। এতে ফসল, বন ও দালানের ক্ষতি হয়।
+- সূক্ষ্ম ধূলিকণা (PM2.5) শ্বাসকষ্ট ও ফুসফুসের রোগ বাড়ায়।
+
+(২) পানি ও মাটির দূষণ
+- কয়লা পোড়ানোর পর বিপুল পরিমাণ ছাই (fly ash) থাকে। এতে পারদ, আর্সেনিক, সিসা ও ক্যাডমিয়ামের মতো বিষাক্ত উপাদান থাকে।
+- ছাইয়ের পুকুর থেকে এগুলো চুঁইয়ে ভূগর্ভস্থ পানি, নদী ও কৃষিজমিতে মেশে।
+- কেন্দ্র ঠান্ডা রাখার গরম পানি নদীতে ছাড়লে পানির তাপমাত্রা বাড়ে, ফলে মাছ ও জলজ প্রাণীর ক্ষতি হয়।
+
+```
+কয়লা পোড়ানো ---> গ্যাস (CO2, SO2, NOx) ---> উষ্ণায়ন, এসিড বৃষ্টি
+             ---> ছাই (পারদ, আর্সেনিক)   ---> পানি ও মাটির দূষণ
+```
+
+ক্ষতি কমানোর উপায়
+- ছাই ধরতে ESP (Electrostatic Precipitator) এবং SO2 কমাতে FGD (Flue Gas Desulfurization) ব্যবহার।
+- আল্ট্রা সুপারক্রিটিক্যাল প্রযুক্তি ব্যবহার, যাতে কম কয়লায় বেশি বিদ্যুৎ হয়।
+- সিমেন্ট ও ইট তৈরিতে ছাই কাজে লাগানো।
+
+Points to note
+- পরীক্ষায় ২টি চাইলে শিরোনাম দুটি ও প্রতিটির এক-দুই লাইন ব্যাখ্যাই যথেষ্ট।
+- বাংলাদেশের উদাহরণ: বড়পুকুরিয়া, পায়রা, রামপাল, মাতারবাড়ী।
+
+## 34. রক্তশূন্যতা (Anemia) বলতে কী বোঝায়? *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: রক্তে লোহিত রক্তকণিকার সংখ্যা বা **হিমোগ্লোবিনের পরিমাণ** স্বাভাবিকের চেয়ে কমে গেলে তাকে **রক্তশূন্যতা (Anemia)** বলে। এতে রক্ত শরীরের কোষে যথেষ্ট অক্সিজেন পৌঁছাতে পারে না।
+
+সহজ কথায়: রক্তশূন্যতা মানে শরীরে রক্ত একেবারে নেই, তা নয়। রক্তে অক্সিজেন বহনকারী উপাদান হিমোগ্লোবিন কম আছে।
+
+হিমোগ্লোবিন কত কম হলে রক্তশূন্যতা (WHO)
+
+| কার ক্ষেত্রে | হিমোগ্লোবিন এর নিচে হলে |
+|---|---|
+| প্রাপ্তবয়স্ক পুরুষ | ১৩ গ্রাম/ডেসিলিটার |
+| প্রাপ্তবয়স্ক নারী (গর্ভবতী নন) | ১২ গ্রাম/ডেসিলিটার |
+| গর্ভবতী নারী | ১১ গ্রাম/ডেসিলিটার (দ্বিতীয় তিন মাসে ১০.৫) |
+
+প্রধান কারণ
+- **আয়রনের (লৌহ) অভাব** — সবচেয়ে সাধারণ কারণ, কারণ হিমোগ্লোবিন তৈরিতে আয়রন লাগে।
+- **ভিটামিন বি১২ ও ফলিক অ্যাসিডের** অভাব।
+- রক্তক্ষরণ: দুর্ঘটনা, প্রসব, অতিরিক্ত মাসিক।
+- কৃমি, ম্যালেরিয়া ও অন্যান্য সংক্রমণ।
+- বংশগত রোগ, যেমন **থ্যালাসেমিয়া** ও সিকল সেল।
+
+লক্ষণ
+- দুর্বলতা ও সহজে ক্লান্ত হওয়া।
+- মাথা ঘোরা, মাথাব্যথা।
+- ত্বক, চোখের ভেতরের পাতা ও নখ ফ্যাকাশে হওয়া।
+- অল্প পরিশ্রমে শ্বাসকষ্ট ও বুক ধড়ফড় করা।
+
+প্রতিরোধ ও প্রতিকার
+- আয়রনযুক্ত খাবার: কলিজা, মাংস, মাছ, ডাল, কচুশাকসহ গাঢ় সবুজ শাক।
+- সঙ্গে ভিটামিন সি (লেবু, আমলকী, পেয়ারা) খেলে আয়রন ভালো শোষিত হয়।
+- খাবারের সঙ্গে চা-কফি না খাওয়া, কৃমির চিকিৎসা, আর চিকিৎসকের পরামর্শে আয়রন ও ফলিক অ্যাসিড ট্যাবলেট খাওয়া।
+
+মনে রাখার মতো বিষয়
+- হিমোগ্লোবিন লোহিত রক্তকণিকায় থাকে, এটি অক্সিজেন বহন করে এবং রক্তকে লাল রং দেয়।
+- WHO-এর হিসাবে বিশ্বে ৬-৫৯ মাস বয়সী শিশুদের প্রায় ৪০%, গর্ভবতী নারীদের ৩৭% এবং ১৫-৪৯ বছর বয়সী নারীদের ৩০% রক্তশূন্যতায় ভোগেন (২০১৯ সালের তথ্য)।
 
 # Banking & ICT Abbreviations (8)
 

@@ -1,13 +1,13 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 132 questions
+**Table of Contents** — 8 subtopics · 134 questions
 
 - [Cyber Attacks & Threats (42)](#cyber-attacks--threats-42)
   - [Cyber Attacks & Threats (27)](#cyber-attacks--threats-27)
   - [Security Devices & Firewalls (15)](#security-devices--firewalls-15)
 - [Cryptography (26)](#cryptography-26)
-- [Security Principles (CIA Triad) (19)](#security-principles-cia-triad-19)
+- [Security Principles (CIA Triad) (20)](#security-principles-cia-triad-20)
 - [Security Protocols (18)](#security-protocols-18)
-- [Malware & Security Threats (11)](#malware--security-threats-11)
+- [Malware & Security Threats (12)](#malware--security-threats-12)
 - [Web Security Vulnerabilities (7)](#web-security-vulnerabilities-7)
 - [Cyber Ethics & Cyber Law (7)](#cyber-ethics--cyber-law-7)
 - [Email Security & Spam (2)](#email-security--spam-2)
@@ -2442,7 +2442,7 @@
    </blockquote>
    </details>
 
-## Security Principles (CIA Triad) (19)
+## Security Principles (CIA Triad) (20)
 
 1. **Which mechanism determines what an authenticated user is allowed to do?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Authentication  
@@ -3165,6 +3165,49 @@
    </blockquote>
    </details>
 
+20. **What does CIA stand for in Cyber Security?** *[Officer (IT) 31 Jul 2026 (ET: BIBM)]*  
+   A) Confidentiality, Integrity, Availability  
+   B) Confidentiality, Identity, Authentication  
+   C) Communication, Integrity, Authorization  
+   D) Control, Identity, Access
+
+   answer: A — Confidentiality, Integrity, Availability  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: A) Confidentiality, Integrity, Availability.** In cyber security, CIA is the "CIA Triad", the three basic goals that every security control tries to protect. It has nothing to do with the US intelligence agency.
+
+   **What is the CIA Triad?**
+
+   The CIA Triad is the most basic model of information security. Any attack or defence can be explained by which of its three goals it hurts or protects. Some books call it the **AIC triad** to avoid confusion with the agency.
+
+   | Letter | Goal | Simple meaning | Typical threat | Typical control |
+   |---|---|---|---|---|
+   | C | **Confidentiality** | Only authorized people can see the data | Eavesdropping, sniffing, data leak | Encryption, access control, authentication |
+   | I | **Integrity** | Data stays correct and is not changed without permission | Tampering, man-in-the-middle change | Hashing (SHA), checksums, digital signatures |
+   | A | **Availability** | Systems and data are ready when authorized users need them | DoS / DDoS, hardware failure | Backups, redundancy (RAID, failover), patching |
+
+   Example from a bank: a customer's balance must be secret (confidentiality), must not be changed by a hacker (integrity), and the ATM or app must work when the customer needs it (availability).
+
+   **Why the other options are wrong**
+
+   - **B) Confidentiality, Identity, Authentication**: only the first word is right. Identity and authentication are about proving *who* a user is; authentication is a tool that helps confidentiality, not a goal of the triad.
+   - **C) Communication, Integrity, Authorization**: only the middle word is right. Communication is not a security goal, and authorization (deciding *what* a user may do) is a control, not a CIA letter.
+   - **D) Control, Identity, Access**: none of the three words is right. These words describe access control, which is one way to protect confidentiality.
+
+   **Remember for the exam**
+
+   - C = Confidentiality, I = Integrity, A = Availability. Three goals, in this order.
+   - Encryption mainly protects **confidentiality**; hashing and digital signatures protect **integrity**; backups and DoS protection support **availability**.
+   - A DoS / DDoS attack breaks **availability**; changing a bank record breaks **integrity**; sniffing a password breaks **confidentiality**.
+   - The opposite model is **DAD**: Disclosure, Alteration, Destruction.
+   - Goals often added to the triad: **Authentication** and **Non-repudiation** (the sender cannot deny sending; given by digital signatures). The triad itself has only C, I and A.
+
+   </blockquote>
+   </details>
+
 ## Security Protocols (18)
 
 1. **Which VPN protocol uses UDP-based tunneling and modern cryptography with a relatively small codebase?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -3810,7 +3853,7 @@
    </blockquote>
    </details>
 
-## Malware & Security Threats (11)
+## Malware & Security Threats (12)
 
 1. **Which malware encrypts files and demands payment?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Spyware  
@@ -4205,6 +4248,50 @@
    - Trojan = disguised program that does not copy itself.
    - Antivirus software (Norton, McAfee, Kaspersky, Avast) detects and removes viruses.
    - Common virus types: boot sector, file infector, macro, polymorphic, stealth, resident.
+
+   </blockquote>
+   </details>
+
+12. **What is a Computer Virus?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 (ET: N/A)]*  
+   A) Hardware  
+   B) Software  
+   C) Microorganism  
+   D) Non-living cell
+
+   answer: B — Software  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: B) Software.** A computer virus is a program, that is, a piece of software. It is harmful (malicious) software that copies itself into other files or programs.
+
+   **What is a computer virus?**
+
+   A computer virus is a type of **malware** (malicious software). Like any other software, a person writes it as code. It attaches itself to a *host*, such as an `.exe` file, a document macro or the boot sector of a disk. When the user opens or runs the host, the virus code runs too. It then copies itself into other files and may do its harmful work (its *payload*), such as deleting files, slowing the computer or showing messages.
+
+   It is called a "virus" only because it behaves like a biological virus: both need a host, and both spread from one host to another. But a computer virus is not alive; it is only a set of instructions.
+
+   **Why the other options are wrong**
+
+   - **A) Hardware**: hardware is the physical part of a computer (keyboard, RAM, hard disk) that you can touch. A virus is code stored *on* hardware, not hardware itself.
+   - **C) Microorganism**: a microorganism (bacteria, a biological virus) is a living thing. A computer virus only borrows the name; it cannot infect people.
+   - **D) Non-living cell**: a cell is a unit of a living body. A computer virus is not a cell of any kind; it is a program.
+
+   **Remember for the exam**
+
+   | Malware | How it spreads | Needs a host file? |
+   |---|---|---|
+   | Virus | Copies itself into other files when the host runs | Yes |
+   | Worm | Spreads by itself over a network | No |
+   | Trojan horse | Looks like useful software; does not copy itself | No |
+   | Ransomware | Encrypts files and asks for money | No |
+
+   - VIRUS is often expanded as "Vital Information Resources Under Siege" (a popular backronym, not an official name).
+   - A virus needs a host file and usually a user action; a worm does not.
+   - Common virus types: boot sector, file infector, macro, polymorphic, stealth, resident.
+   - Antivirus software (Norton, McAfee, Kaspersky, Avast) detects and removes viruses.
+   - The term "computer virus" was made popular by Fred Cohen in 1983-84.
 
    </blockquote>
    </details>

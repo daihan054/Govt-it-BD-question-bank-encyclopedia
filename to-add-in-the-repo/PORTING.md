@@ -14,7 +14,8 @@ The folder may hold two kinds of question, and each goes to its own pair of fold
 Step 3b decides which kind a question is.
 
 Reserved files in this folder (never ported, never deleted): `README.md`, `PORTING.md`, `check_bank.py`.
-Everything else in the folder (images, screenshots, `.md`, `.txt` notes) is input.
+Everything else in the folder (images, screenshots, `.md`, `.txt` notes) is input. What is still in an input file is
+what is still to be ported: a finished question is deleted from it, and an empty file is deleted (step 10).
 
 ---
 
@@ -257,8 +258,12 @@ Report to the user (chat language per their global rules):
 
 Then **ask before committing**. The user's approval of the port is also approval to publish it. After the
 user approves:
-- delete each fully ported input file from this folder (`git rm` if tracked, otherwise move it to the macOS
-  Trash); files that were skipped stay here;
+- clear the input, question by question: a question whose porting is finished (added as new, or merged into one
+  already in the bank) is deleted from its input file. A skipped question stays there with a short reason. When no
+  question is left in a file, delete the whole file, and its images with it. An image or page file is deleted when
+  every question on it is finished. Use `git rm` if the file is tracked, otherwise move it to the macOS Trash;
+- delete from the input only after step 9 has passed, and in the same commit that adds the questions, so a stopped
+  port never loses one;
 - run the checks of step 9 once more, then `npm test` in `live-it-mcq-website/`;
 - commit using the repo's usual style (`git log -5` for the current format) and push to `main`
   (`git push origin HEAD:main`; if the current branch is not main, push it to main the same way);

@@ -1,9 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 132 questions
+**Table of Contents** — 10 subtopics · 144 questions
 
-- [OOP Concepts (Inheritance & Polymorphism) (56)](#oop-concepts-inheritance--polymorphism-56)
-- [Java Programming & Methods (19)](#java-programming--methods-19)
-  - [Java/C# Coding Exercises (12)](#javac-coding-exercises-12)
+- [OOP Concepts (Inheritance & Polymorphism) (63)](#oop-concepts-inheritance--polymorphism-63)
+- [Java Programming & Methods (21)](#java-programming--methods-21)
+  - [Java/C# Coding Exercises (14)](#javac-coding-exercises-14)
   - [Java Platform Concepts (JVM/JDK/JRE/GC) (7)](#java-platform-concepts-jvmjdkjregc-7)
 - [Class Design & Object-Oriented Modeling (12)](#class-design--object-oriented-modeling-12)
 - [OOP Concepts (Inheritance, Polymorphism, Encapsulation) (11)](#oop-concepts-inheritance-polymorphism-encapsulation-11)
@@ -12,23 +12,23 @@
   - [Math & Aptitude Problems (2)](#math--aptitude-problems-2)
   - [General English Essay (1)](#general-english-essay-1)
 - [Output Tracing & Recursion (10)](#output-tracing--recursion-10)
-- [Constructors & Destructors (8)](#constructors--destructors-8)
-- [Encapsulation & Access Modifiers (7)](#encapsulation--access-modifiers-7)
+- [Constructors & Destructors (9)](#constructors--destructors-9)
+- [Encapsulation & Access Modifiers (8)](#encapsulation--access-modifiers-8)
 - [Exception Handling (4)](#exception-handling-4)
-- [C++ OOP Concepts & Friend Functions (3)](#c-oop-concepts--friend-functions-3)
+- [C++ OOP Concepts & Friend Functions (4)](#c-oop-concepts--friend-functions-4)
 - [Interfaces & Abstract Classes (2)](#interfaces--abstract-classes-2)
 
 <!-- TOC END -->
 
 ---
 
-## OOP Concepts (Inheritance & Polymorphism) (56)
+## OOP Concepts (Inheritance & Polymorphism) (63)
 
 1. **What is compile-time polymorphism in Object-Oriented Programming (OOP)? Explain how it is achieved and illustrate the concept with a suitable code example.** *[BUET Msc 03.10.2026 CMPCT 1465 (ET: BUET)]*
 
 2. Explain the concepts of Inheritance and Polymorphism in Java. Write a Java program to demonstrate method overriding. *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
 
-3. **Difference between Compile time polymorphism & Run time polymorphism.** *[RAKUB Assistant Network Engineer 05-06-2026]*
+3. **Difference between Compile time polymorphism & Run time polymorphism.** *[RAKUB Assistant Network Engineer 05-06-2026], [Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
 
 4. **What is Object-Oriented Programming (OOP)? What are the main principles of OOP? What is the difference between Method Overloading and Method Overriding?** *[Senior Officer (IT) (Job ID: 10225) 22.05.2026 (ET: N/A)]*
 
@@ -89,9 +89,9 @@
 
 31. **Write a Java code with a case where you have to mentioned functionalities with override method.** *[Pubali Bank Limited; Assistant Engineer (SD) 2022 CMPCT 757 (ET: N/A)]*
 
-32. **(b) What is function overloading and operator overloading. Give example.** *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CMPCT 892 (ET: N/A)]*
+32. **(b) What is function overloading and operator overloading. Give example.** *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CMPCT 892 (ET: N/A)], [NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
 
-33. **Explain method overloading and Method overriding with example.** *[RAKUB Programmer (PO) 12.10.2021 CMPCT 850-851 (ET: N/A)]*
+33. **Explain method overloading and Method overriding with example.** *[RAKUB Programmer (PO) 12.10.2021 CMPCT 850-851 (ET: N/A)], [Combined 3 Bank AE (IT)/ AHME/ SO 24.12.2021 (ET: ANZA)]*
 
 34. **OOP problem (Inheritance related) [হুবহু প্রশ্ন সংগ্রহ করা সম্ভব হয়নি]** *[RAKUB Maintenance Engineer (PO) 05.10.2021 CMPCT 857 (ET: N/A)]*
 
@@ -170,9 +170,23 @@ public class main{
 
 56. **What is polymorphism? What is the difference between method overriding and method overloading?** *[Bangladesh Bank Assistant Programmer 2016 CMPCT 1265 (ET: N/A)]*
 
-## Java Programming & Methods (19)
+57. **What is programming? Give 4 example. Difference between structured and OOP programming** *[Sonali Bank Assistant Database Administrator 09.01.2026]*
 
-### Java/C# Coding Exercises (12)
+58. **What is the difference between object oriented programming and procedural object programming.** *[Combined 3 Bank AE (IT)/ AHME/ SO 24.12.2021 (ET: ANZA)]*
+
+59. **Explain the concept of inheritance in Object-Oriented Programming. Name and briefly describe three common types of inheritance used in OOP.** *[Combined Bank Assistant Programmer 17.01.2026]*
+
+60. **1 (c) What is polymorphism? Write a Java program to demonstrate the compile time and run time polymorphisms. 5** *[46th BCS Computer Science (971) (ET: BPSC)]*
+
+61. **2(b) Distinguish between function overloading and operator overloading with necessary examples. 8** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 (ET: BPSC)]*
+
+62. **7 (a) Give example of Encapsulation and Polymorphism in an object-oriented programming language. 5 marks** *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+63. **(৯) C++ একটি অবজেক্ট ওরিয়েন্টেড প্রোগ্রামিং- ব্যাখ্যা করুন ।৫** *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+## Java Programming & Methods (21)
+
+### Java/C# Coding Exercises (14)
 
 1. **Write a program in C++ / Java using method overriding to calculate electricity bills for Residential and Commercial customers. Create a base class Customer with a method calculateBill(int units) and override it in the Residential class to charge 6 TK per unit and in the Commercial class to charge 10 TK per unit. In the main method, create objects of both classes, calculate the bills for given units, and display the results.** *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
 
@@ -219,6 +233,20 @@ Public class class B extends class A {
 ```
 
 12. **Write simple Java program to convert string into camel case and display camel case string.** *[Bangladesh Water Development Board Assistant Programmer 2018 CMPCT 1191-1192 (ET: N/A)]*
+
+13. **Question: 2 Develop a program using object-oriented programming principles.** *[ICB Securities Trading Company Limited Assistant Programmer (Ap. Test) 11.07.2026 (ET: DU CSE)]*
+
+   Requirements
+   (a) (4 Marks) Create a base class named Employee with the private/protected data members Employee ID, Employee Name, and Basic Salary. In addition, this class should include a constructor to initialize the data members and a method to display employee information.
+
+   (b) (5 Marks) Create a derived class named PermanentEmployee that inherits from Employee. It should have methods to calculate a 20% allowance based on the basic salary, to calculate the total salary, and to display the total salary along with the employee information.
+
+   (c) (4 Marks) In the main() method:
+   (i) Create objects for three PermanentEmployee.
+   (ii) Display the details and total salary of each employee.
+   (iii) Display the employee with the highest total salary.
+
+14. **3 (c) Write a Java program to find the frequency of a character in a string. 5 marks** *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
 
 ### Java Platform Concepts (JVM/JDK/JRE/GC) (7)
 
@@ -488,7 +516,7 @@ class Test {
 ```
 [SO IT 25-07-2026]
 
-## Constructors & Destructors (8)
+## Constructors & Destructors (9)
 
 1. **What is constructor function? Write the properties of it.** *[WZPGCL Assistant Engineer (CSE) 27.05.2023 CMPCT 505 (ET: N/A)]*
 
@@ -506,7 +534,9 @@ class Test {
 
 8. **What is main difference Destructor and constructor with example?** *[Palli Sanchay Bank Programmer 2018 CMPCT 1171 (ET: N/A)]*
 
-## Encapsulation & Access Modifiers (7)
+9. **3 (a) Can you call one constructor from another if a class has multiple constructors in Java? Briefly explain. 3 marks** *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+## Encapsulation & Access Modifiers (8)
 
 1. **You have three access specifiers in java object oriented language. You have to find which access specifiers are worked with Public, Private and Protected Mode. If yes you have to right Y and if No you have to write N.** *[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 CMPCT 1456 (ET: BUET)]*
 
@@ -522,6 +552,8 @@ class Test {
 
 7. **Briefly Describe Abstraction, Encapsulation.** *[Bangladesh Competition Commission Programmer 2019 CMPCT 1059-1060 (ET: DU)]*
 
+8. **5(a) What are the purpose of keyword "protected" with respect to object-oriented programming. Give suitable example.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 (ET: N/A)]*
+
 ## Exception Handling (4)
 
 1. **(b) What is exception? Explain how it can be used for debugging a program.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 CMPCT 695 (ET: N/A)]*
@@ -532,7 +564,7 @@ class Test {
 
 4. **Write the difference between throw and throws using Exception handling?** *[Pubali Bank Ltd. Senior Officer (SD) 2018 CMPCT 1172-1173 (ET: N/A)]*
 
-## C++ OOP Concepts & Friend Functions (3)
+## C++ OOP Concepts & Friend Functions (4)
 
 1. **(b) What is friend function? Given the following class, show how to add a friend function, named isneg() that takes one parameter of type myclass and return true if num is negative and false otherwise.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1355 (ET: N/A)]*
 ```cpp
@@ -546,6 +578,8 @@ public:
 2. **(ক) Friend Function কী? উহার সুবিধা অসুবিধাগুলো লিখুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CMPCT 408 (ET: N/A)]*
 
 3. **(খ) Friend Function কী? উহার সুবিধা ও অসুবিধা গুলো লিখুন?** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1086 (ET: N/A)]*
+
+4. **What is Friend function?** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 (ET: N/A)]*
 
 ## Interfaces & Abstract Classes (2)
 

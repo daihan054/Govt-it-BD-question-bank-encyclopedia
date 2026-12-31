@@ -1,7 +1,8 @@
 <!-- TOC START -->
-**Table of Contents** — 1 subtopics · 1 questions
+**Table of Contents** — 2 subtopics · 2 questions
 
 - [MS Excel (1)](#ms-excel-1)
+- [MS Office & Shortcuts (1)](#ms-office--shortcuts-1)
 
 <!-- TOC END -->
 
@@ -73,3 +74,31 @@ Answer: The task is to average the `three largest` of the four values in A1:A4 �
    =(SUM(A1:A4)-MIN(A1:A4))/(COUNT(A1:A4)-1)
    ```
    - If two plants are tied at the lowest value, all these formulas still behave correctly, because only one instance of the minimum is removed.
+
+# MS Office & Shortcuts (1)
+
+## 1. Write shortcut command for following work? *[The Security Printing Corporation (Bangladesh) Ltd. Sub Assistant Maintenance Engineer 15.01.2022]*
+   i. Printing a document
+   ii. Ppt Slide start & exit.
+   iii. Increase font size
+
+Answer: Printing a document: `Ctrl + P`. Start a PowerPoint slide show: `F5` (from the first slide) or `Shift + F5` (from the current slide); exit the slide show: `Esc`. Increase font size: `Ctrl + Shift + >`.
+
+A keyboard shortcut is a key or key combination that does a task without the mouse. These shortcuts are for Microsoft Office on Windows. On a Mac, use `Cmd` in place of `Ctrl`.
+
+| Work | Shortcut | What happens |
+|---|---|---|
+| i. Printing a document | `Ctrl + P` | Opens the Print screen. Choose the printer and click Print. |
+| ii. Start a slide show (from the beginning) | `F5` | The show starts from slide 1. |
+| ii. Start a slide show (from the current slide) | `Shift + F5` | The show starts from the slide you are on. |
+| ii. Exit (end) the slide show | `Esc` | The show closes and you return to the normal view. |
+| iii. Increase font size | `Ctrl + Shift + >` | The selected text grows to the next size in the font size list. |
+
+Example
+In Word, select a heading and press `Ctrl + Shift + >` two times. The size goes from 11 to 12 and then to 14 (the next steps in the font size list).
+
+Points to note
+- `Ctrl + ]` increases the font size by exactly 1 point. `Ctrl + Shift + >` jumps to the next standard size.
+- `Ctrl + Shift + <` and `Ctrl + [` decrease the font size.
+- `Ctrl + P` prints in Word, Excel and PowerPoint alike.
+- `Alt + F5` starts the slide show in Presenter View.

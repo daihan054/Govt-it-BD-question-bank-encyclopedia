@@ -1,33 +1,33 @@
 <!-- TOC START -->
-**Table of Contents** — 20 subtopics · 319 questions
+**Table of Contents** — 20 subtopics · 371 questions
 
-- [SQL Queries (103)](#sql-queries-103)
-  - [SQL Query Writing Practice (89)](#sql-query-writing-practice-89)
-  - [SQL Output Analysis & Query Tracing (8)](#sql-output-analysis--query-tracing-8)
+- [SQL Queries (116)](#sql-queries-116)
+  - [SQL Query Writing Practice (101)](#sql-query-writing-practice-101)
+  - [SQL Output Analysis & Query Tracing (9)](#sql-output-analysis--query-tracing-9)
   - [Views, DDL & Relational Algebra Concepts (6)](#views-ddl--relational-algebra-concepts-6)
-- [Keys in DBMS (34)](#keys-in-dbms-34)
-- [DBMS Architecture & Features (26)](#dbms-architecture--features-26)
-  - [DBMS Fundamentals & Advantages (13)](#dbms-fundamentals--advantages-13)
+- [Keys in DBMS (38)](#keys-in-dbms-38)
+- [DBMS Architecture & Features (30)](#dbms-architecture--features-30)
+  - [DBMS Fundamentals & Advantages (17)](#dbms-fundamentals--advantages-17)
   - [Database Administrator Roles & Responsibilities (6)](#database-administrator-roles--responsibilities-6)
   - [DBMS Architecture (3-Tier, Client-Server, Data Independence, Schema) (4)](#dbms-architecture-3-tier-client-server-data-independence-schema-4)
   - [Table vs View & Materialized View (3)](#table-vs-view--materialized-view-3)
-- [ER Diagram & Database Design (26)](#er-diagram--database-design-26)
-- [Normalization & Database Design (23)](#normalization--database-design-23)
-  - [Normalization Concepts (1NF/2NF/3NF/BCNF, Functional Dependency) (22)](#normalization-concepts-1nf2nf3nfbcnf-functional-dependency-22)
+- [ER Diagram & Database Design (30)](#er-diagram--database-design-30)
+- [Normalization & Database Design (25)](#normalization--database-design-25)
+  - [Normalization Concepts (1NF/2NF/3NF/BCNF, Functional Dependency) (24)](#normalization-concepts-1nf2nf3nfbcnf-functional-dependency-24)
   - [Off-topic / Misplaced (duplicate ER-diagram question) (1)](#off-topic--misplaced-duplicate-er-diagram-question-1)
-- [SQL Commands (DDL, DML, DCL, TCL) (19)](#sql-commands-ddl-dml-dcl-tcl-19)
-- [Transaction Management & ACID Properties (17)](#transaction-management--acid-properties-17)
-- [Relational Data Model & ER Relationships (14)](#relational-data-model--er-relationships-14)
-- [Indexing & Query Optimization (B-Tree, B+ Tree) (10)](#indexing--query-optimization-b-tree-b-tree-10)
-- [Data Warehousing, Data Mining & Business Intelligence (9)](#data-warehousing-data-mining--business-intelligence-9)
+- [SQL Commands (DDL, DML, DCL, TCL) (25)](#sql-commands-ddl-dml-dcl-tcl-25)
+- [Transaction Management & ACID Properties (23)](#transaction-management--acid-properties-23)
+- [Relational Data Model & ER Relationships (17)](#relational-data-model--er-relationships-17)
+- [Data Warehousing, Data Mining & Business Intelligence (13)](#data-warehousing-data-mining--business-intelligence-13)
+- [Indexing & Query Optimization (B-Tree, B+ Tree) (11)](#indexing--query-optimization-b-tree-b-tree-11)
 - [Database Backup & Disaster Recovery (9)](#database-backup--disaster-recovery-9)
-- [PL/SQL & Database Triggers (7)](#plsql--database-triggers-7)
-- [SQL Joins & Operations (7)](#sql-joins--operations-7)
+- [PL/SQL & Database Triggers (9)](#plsql--database-triggers-9)
+- [SQL Joins & Operations (8)](#sql-joins--operations-8)
 - [Distributed & Parallel Databases (5)](#distributed--parallel-databases-5)
 - [Database Design & Data Types (3)](#database-design--data-types-3)
-- [NoSQL, NewSQL & Modern Databases (2)](#nosql-newsql--modern-databases-2)
+- [NoSQL, NewSQL & Modern Databases (3)](#nosql-newsql--modern-databases-3)
 - [Database Connectivity (JDBC) (2)](#database-connectivity-jdbc-2)
-- [Relational Keys (Candidate, Super, Primary, Foreign Key) (1)](#relational-keys-candidate-super-primary-foreign-key-1)
+- [Relational Keys (Candidate, Super, Primary, Foreign Key) (2)](#relational-keys-candidate-super-primary-foreign-key-2)
 - [Indexing in DBMS (1)](#indexing-in-dbms-1)
 - [Keys, Constraints & Database Objects (1)](#keys-constraints--database-objects-1)
 
@@ -35,9 +35,9 @@
 
 ---
 
-# SQL Queries (103)
+# SQL Queries (116)
 
-## SQL Query Writing Practice (89)
+## SQL Query Writing Practice (101)
 
 ### 1. Write an SQL query to retrieve employees whose salary is greater than the average salary of their respective department from an employees table (Columns: employee_id, name, salary, department). *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
@@ -1895,7 +1895,7 @@ WHERE  c.pid = 10
   AND  c.price = (SELECT MIN(price) FROM Catalog WHERE pid = 10);
 ```
 
-### 27. Let a database has two tables, Customers and Orders. The following figure shows the partial data of these two tables. Based on this partial data, explain Inner, Left, Right and Full join. Show the result set of each join operation.
+### 27. Let a database has two tables, Customers and Orders. The following figure shows the partial data of these two tables. Based on this partial data, explain Inner, Left, Right and Full join. Show the result set of each join operation. *[Combined Bank Senior Officer (IT) 17.05.2024 (ET: BIBM)]*
 
 **Table: Customers**
 | ID | First name |
@@ -2270,7 +2270,7 @@ Answer:
     WHERE seller.city = c.city;
     ```
 
-### 32. Database query:
+### 32. Database query: *[Dutch Bangla Bank MTO Card Operation 16.02.2024 (ET: BUET)]*
    * **(i) Group by**
    * **(ii) Average Salary** *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 299 (ET: BIBM)]*
 
@@ -6657,7 +6657,889 @@ Answer: The modifier used to remove duplicate rows is `DISTINCT`.
    Points to note
    - Put a condition in `WHERE` whenever it is about a **single row**, and in `HAVING` only when it is about an **aggregate of the group**. Filtering early in `WHERE` is faster, because fewer rows reach the grouping stage.
 
-## SQL Output Analysis & Query Tracing (8)
+### 90. Write those sql commands. Employees (ename, street, city), Works (ename, cname, salary, joindate), Company (cname, city), Manages (ename, mname). *[Combined Bank ( Sonali, Janata, RAKUB) Senior Officer (IT) 2020]*
+(i) Find name, street, city, who work for first Corporation bank and earn more than 3000.
+(ii) Find name of all employees, who live in the same city and company for which they works.
+(iii) Give all employees of first Corporation bank 10 percent salary raise.
+(iv) Find the company with payroll less then 100000.
+
+Answer: Parts (i) and (ii) are `SELECT` queries with joins, part (iii) is an `UPDATE` on `Works`, and part (iv) is a `GROUP BY` with `HAVING SUM(salary) < 100000`.
+
+Which table holds what
+- `Employees` holds where a person lives (`street`, `city`).
+- `Works` links a person to a company and holds the `salary`. It is the bridge table.
+- `Company` holds the city of each company.
+- `Manages` is not needed for these four queries.
+
+```
+Employees (ename, street, city)
+Works     (ename, cname, salary, joindate)
+Company   (cname, city)
+Manages   (ename, mname)
+
+Employees.ename = Works.ename      Works.cname = Company.cname
+```
+
+(i) Name, street and city of people who work for First Corporation Bank and earn more than 3000
+
+```sql
+SELECT e.ename, e.street, e.city
+FROM   Employees e
+JOIN   Works w ON e.ename = w.ename
+WHERE  w.cname  = 'First Corporation Bank'
+  AND  w.salary > 3000;
+```
+
+- The address is in `Employees`, but the company and the salary are in `Works`. So we join the two tables on `ename`.
+- Both conditions sit in `WHERE`, joined with `AND`, because a row must pass both.
+
+(ii) Employees who live in the same city as the company they work for
+
+```sql
+SELECT e.ename
+FROM   Employees e
+JOIN   Works   w ON e.ename = w.ename
+JOIN   Company c ON w.cname = c.cname
+WHERE  e.city = c.city;
+```
+
+- We need two cities: the person's city (from `Employees`) and the company's city (from `Company`).
+- `Works` connects the person to the company, so three tables are joined.
+
+(iii) Give all employees of First Corporation Bank a 10 percent salary raise
+
+```sql
+UPDATE Works
+SET    salary = salary * 1.10
+WHERE  cname = 'First Corporation Bank';
+```
+
+- The salary is stored in `Works`, so we update `Works`.
+- `salary * 1.10` means old salary + 10 percent.
+- Never forget the `WHERE`. Without it, every employee of every company gets the raise.
+
+(iv) Companies whose payroll is less than 100000
+
+```sql
+SELECT   cname, SUM(salary) AS payroll
+FROM     Works
+GROUP BY cname
+HAVING   SUM(salary) < 100000;
+```
+
+- Payroll means the total salary a company pays to all its employees.
+- `GROUP BY cname` makes one group per company, and `SUM(salary)` adds the salaries in each group.
+- The condition is on a total, so it goes in `HAVING`, not in `WHERE`. `WHERE` filters single rows before grouping. `HAVING` filters the groups after grouping.
+
+Example
+
+Sample data:
+
+```
+Employees                          Company
+ename   street   city              cname                    city
+Rahim   Road 5   Dhaka             First Corporation Bank   Dhaka
+Salma   Road 2   Sylhet            Small Bank               Khulna
+Karim   Road 9   Khulna            Big Bank                 Chattogram
+Tanvir  Road 1   Dhaka
+
+Works
+ename   cname                    salary
+Rahim   First Corporation Bank     4500
+Salma   First Corporation Bank     2800
+Karim   Small Bank                 2500
+Tanvir  Big Bank                 120000
+```
+
+Results:
+
+```
+(i)   Rahim | Road 5 | Dhaka          (Salma earns only 2800)
+(ii)  Rahim, Karim                    (Tanvir lives in Dhaka, Big Bank is in Chattogram)
+(iii) Rahim 4500 -> 4950, Salma 2800 -> 3080
+(iv)  First Corporation Bank 8030     (after the raise)
+      Small Bank             2500
+      (Big Bank is left out: its payroll is 120000)
+```
+
+Points to note
+- The question prints "Employees" as the table name, so the queries use `Employees`. Some versions of this textbook question call it `Employee`; the logic is the same.
+- In (iv), putting `SUM(salary) < 100000` in `WHERE` is a common mistake. An aggregate function cannot be used in `WHERE`.
+- In (ii), comparing `e.city = w.cname` is wrong. A city must be compared with a city, so the `Company` table is needed.
+- Company names are text, so they go inside single quotes and must match the stored value exactly.
+
+### 91. We have two relation Depositor and Borrower. Now write a SQL command to Find customers with an account but not a loan. *[Jalalabad Gas Transmission and Distribution System Ltd Sub Assistant Engineer (Computer) 17.09.2021 (ET: BUET)]*
+
+Answer: Take every customer name from `Depositor` and remove the names that also appear in `Borrower`. This is a set difference, written with `EXCEPT` (called `MINUS` in Oracle):
+
+```sql
+SELECT customer_name FROM Depositor
+EXCEPT
+SELECT customer_name FROM Borrower;
+```
+
+The two relations (the standard bank schema used in textbooks)
+
+```
+Depositor (customer_name, account_number)   -> who owns which account
+Borrower  (customer_name, loan_number)      -> who took which loan
+```
+
+How the query works
+- The first `SELECT` gives all customers who have an account.
+- The second `SELECT` gives all customers who have a loan.
+- `EXCEPT` keeps only the rows of the first result that are not in the second result.
+- `EXCEPT` removes duplicate names by itself, so a customer with two accounts is shown once.
+
+Other correct ways (useful when the database has no `EXCEPT`)
+
+Using `NOT IN`:
+```sql
+SELECT DISTINCT customer_name
+FROM   Depositor
+WHERE  customer_name NOT IN (SELECT customer_name FROM Borrower);
+```
+
+Using `NOT EXISTS` (a correlated sub-query):
+```sql
+SELECT DISTINCT d.customer_name
+FROM   Depositor d
+WHERE  NOT EXISTS (SELECT *
+                   FROM   Borrower b
+                   WHERE  b.customer_name = d.customer_name);
+```
+
+Using `LEFT JOIN`:
+```sql
+SELECT DISTINCT d.customer_name
+FROM   Depositor d
+LEFT JOIN Borrower b ON d.customer_name = b.customer_name
+WHERE  b.customer_name IS NULL;
+```
+
+Example
+
+```
+Depositor                     Borrower
+customer_name | account_no    customer_name | loan_no
+--------------+-----------    --------------+--------
+Hayes         | A-102         Hayes         | L-15
+Johnson       | A-101         Jones         | L-17
+Johnson       | A-201         Smith         | L-23
+Smith         | A-215         Williams      | L-17
+Turner        | A-305
+
+Depositor names : Hayes, Johnson, Smith, Turner
+Borrower names  : Hayes, Jones, Smith, Williams
+Depositor - Borrower = Johnson, Turner
+
+Result
+customer_name
+-------------
+Johnson
+Turner
+```
+
+Points to note
+- `EXCEPT` is not symmetric. `Borrower EXCEPT Depositor` would give the opposite list: customers with a loan but no account (Jones, Williams).
+- Both `SELECT`s must return the same number of columns with matching data types (union compatible).
+- Oracle uses `MINUS` instead of `EXCEPT`. MySQL supports `EXCEPT` only from version 8.0.31; on older MySQL use `NOT IN`, `NOT EXISTS` or `LEFT JOIN`.
+- If `Borrower.customer_name` can be `NULL`, `NOT IN` returns no rows at all. `NOT EXISTS` is safe in that case.
+- In relational algebra the same query is: Π customer_name (Depositor) − Π customer_name (Borrower).
+
+### 92. A developer writes the SQL statement SELECT EmployeeName, Salary FROM Employees WHERE Salary > AVG(Salary);, but the query generates an error. Identify the problem and write a corrected SQL query. *[Combined Bank Assistant Database Administrator 08.05.2026]*
+
+Answer: The error happens because an aggregate function (`AVG`) is used directly in the `WHERE` clause. `WHERE` filters single rows before any grouping, so the average is not known yet. The fix is to compute the average in a subquery.
+
+Why it fails
+- SQL runs the clauses in this logical order: `FROM` -> `WHERE` -> `GROUP BY` -> `HAVING` -> `SELECT` -> `ORDER BY`.
+- `WHERE` looks at one row at a time. `AVG(Salary)` needs all rows, so it cannot be used there.
+- Typical errors: "Invalid use of group function" (MySQL), "aggregate functions are not allowed in WHERE" (PostgreSQL), "group function is not allowed here" (Oracle).
+
+Corrected query (scalar subquery)
+
+```sql
+SELECT EmployeeName, Salary
+FROM Employees
+WHERE Salary > (SELECT AVG(Salary) FROM Employees);
+```
+
+How it works
+- The inner query `SELECT AVG(Salary) FROM Employees` runs first and returns one number, for example 50,000.
+- The outer query then becomes `WHERE Salary > 50000` and returns every employee above the overall average.
+
+Example
+
+| EmployeeName | Salary |
+|---|---|
+| Rahim | 40,000 |
+| Karim | 60,000 |
+| Salma | 50,000 |
+
+Average = (40,000 + 60,000 + 50,000) / 3 = 50,000. Output: Karim, 60,000.
+
+Variation: above the average of their own department (correlated subquery)
+
+```sql
+SELECT e.EmployeeName, e.Salary
+FROM Employees e
+WHERE e.Salary > (SELECT AVG(d.Salary)
+                  FROM Employees d
+                  WHERE d.Department = e.Department);
+```
+
+Points to note
+- `HAVING` can use aggregates, but it filters groups made by `GROUP BY`, not single employees. So `HAVING` is not the right fix for this question.
+- Rule to remember: aggregate condition on groups -> `HAVING`; comparing each row with an aggregate -> subquery in `WHERE`.
+
+### 93. You have tables EMPLOYEES (ID, Name, DeptID) and DEPARTMENTS (DeptID, DeptName). Write pseudo-SQL logic to get employee names who work in 'IT'. *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
+
+Answer: Join the two tables on `DeptID` and keep only the rows where `DeptName = 'IT'`:
+
+```sql
+SELECT E.Name
+FROM EMPLOYEES E
+INNER JOIN DEPARTMENTS D
+        ON E.DeptID = D.DeptID
+WHERE D.DeptName = 'IT';
+```
+
+Line by line
+- `SELECT E.Name`: show only the employee name.
+- `FROM EMPLOYEES E`: start from the employee table; `E` is a short alias.
+- `INNER JOIN DEPARTMENTS D ON E.DeptID = D.DeptID`: match every employee with his department using the common column `DeptID`.
+- `WHERE D.DeptName = 'IT'`: keep only the employees whose department name is IT.
+
+Pseudo logic
+```
+   for each employee e in EMPLOYEES
+       find department d in DEPARTMENTS where d.DeptID = e.DeptID
+       if d.DeptName = 'IT' then output e.Name
+```
+
+Sample data and output
+```
+   EMPLOYEES                    DEPARTMENTS
+   ID  Name    DeptID           DeptID  DeptName
+   1   Rahim   10               10      IT
+   2   Karim   20               20      HR
+   3   Sumi    10
+
+   Output:
+   Name
+   Rahim
+   Sumi
+```
+
+Another way (subquery)
+```sql
+SELECT Name
+FROM EMPLOYEES
+WHERE DeptID IN (SELECT DeptID
+                 FROM DEPARTMENTS
+                 WHERE DeptName = 'IT');
+```
+
+Points to note
+- Put the text value in single quotes: `'IT'`.
+- Use `INNER JOIN`, so employees with no department (NULL DeptID) are not shown.
+- Without the join condition, the query becomes a Cartesian product and gives wrong rows.
+
+### 94. Answer the following question based on the following table in DBMS: *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 (ET: N/A)]*
+
+Employee (emp_id, emp_name, street, emp_city, join_date)
+Works (emp_id, comp_name, leaves, salary, dept, man_id)
+Company (comp_id, comp_name, comp_city)
+Manager (man_id, emp_id, man_name)
+
+(i) Write a SQL query to find employee details from the employee table who's Salary is between 5000 and 8000.
+(ii) Find all employees who earn more than the average salary of all employees of that department.
+(iii) Calculate the number of leaves taken by an employee.
+(iv) List the managers and the number of employees working for those managers.
+
+Answer: The salary, leaves, department and manager id are all in the `Works` table, so each query joins `Works` with `Employee` or `Manager`. Query (ii) needs a correlated sub-query, and (iii) and (iv) need `GROUP BY`.
+
+(i) Employees whose salary is between 5000 and 8000
+```sql
+SELECT E.*
+FROM Employee E
+JOIN Works W ON E.emp_id = W.emp_id
+WHERE W.salary BETWEEN 5000 AND 8000;
+```
+- `Employee` has no salary column, so we join it with `Works` on `emp_id`.
+- `BETWEEN` includes both ends: 5000 and 8000 are also selected.
+
+(ii) Employees who earn more than the average salary of their own department
+```sql
+SELECT E.emp_id, E.emp_name, W.dept, W.salary
+FROM Employee E
+JOIN Works W ON E.emp_id = W.emp_id
+WHERE W.salary > (SELECT AVG(W2.salary)
+                  FROM Works W2
+                  WHERE W2.dept = W.dept);
+```
+- The inner query uses `W.dept` from the outer row, so it finds the average of that employee's own department. This is called a correlated sub-query.
+
+(iii) Number of leaves taken by an employee
+```sql
+SELECT E.emp_id, E.emp_name, SUM(W.leaves) AS total_leaves
+FROM Employee E
+JOIN Works W ON E.emp_id = W.emp_id
+GROUP BY E.emp_id, E.emp_name;
+```
+- For one employee only, add `WHERE E.emp_id = 101` before `GROUP BY`.
+
+(iv) Managers and the number of employees working for them
+```sql
+SELECT M.man_id, M.man_name, COUNT(W.emp_id) AS total_employees
+FROM Manager M
+LEFT JOIN Works W ON M.man_id = W.man_id
+GROUP BY M.man_id, M.man_name;
+```
+- `LEFT JOIN` keeps a manager who has no employee and shows 0 for him.
+
+Example (sample rows of `Works`)
+
+| emp_id | emp_name (from Employee) | leaves | salary | dept | man_id |
+|---|---|---|---|---|---|
+| 1 | Rahim | 5 | 6000 | IT | 11 |
+| 2 | Karim | 2 | 9000 | IT | 11 |
+| 3 | Sumi | 7 | 5000 | HR | 12 |
+| 4 | Nila | 3 | 4000 | HR | 12 |
+| 5 | Tuhin | 1 | 12000 | IT | 11 |
+
+Suppose `Manager` has 11 (Tuhin), 12 (Sumi) and 13 (Karim).
+
+| Query | Result |
+|---|---|
+| (i) | Rahim (6000), Sumi (5000) |
+| (ii) | Tuhin (IT average is 9000), Sumi (HR average is 4500) |
+| (iii) | Rahim 5, Karim 2, Sumi 7, Nila 3, Tuhin 1 |
+| (iv) | Tuhin 3, Sumi 2, Karim 0 |
+
+Points to note
+- An aggregate function such as `AVG()` cannot be written directly in `WHERE`. It must be inside a sub-query (or in `HAVING`).
+- In (iv) use `COUNT(W.emp_id)`, not `COUNT(*)`. With `LEFT JOIN`, `COUNT(*)` would give 1 for a manager with no employee.
+
+### 95. 7(a) Consider the following Bank database, where the Primary keys are underlined: *[47th BCS Computer Science (971) (ET: BPSC)]*
+
+- branch (branch_name, branch_city, assets);
+- customer (customer_name, customer_street, customer_city);
+- loan (loan_number, branch_name, amount);
+- borrower (customer_name, loan_number);
+- account (account_number, branch_name, balance);
+- depositor (customer_name, account_number).
+
+For the above database, write the following SQL queries:
+(i) A query to prepare a list of all customers who have an account at all the branches located in Dhaka.
+(ii) A query to find out the total loan amount of a branch.
+(iii) A query to prepare a list of all branches that have assets greater than the asset of at least one branch located in Dhaka.
+(iv) A query to find out the total loan amount of a customer.
+
+Answer: The four queries are written below in standard SQL. Query (i) is a "for all" (division) query, so it uses `NOT EXISTS ... EXCEPT`. Query (iii) compares with "at least one" Dhaka branch, so it uses a self-join (or `> SOME`).
+
+Schema used
+```
+branch    (branch_name, branch_city, assets)
+customer  (customer_name, customer_street, customer_city)
+loan      (loan_number, branch_name, amount)
+borrower  (customer_name, loan_number)
+account   (account_number, branch_name, balance)
+depositor (customer_name, account_number)
+```
+
+(i) Customers who have an account at all the branches located in Dhaka
+```sql
+SELECT DISTINCT D.customer_name
+FROM depositor AS D
+WHERE NOT EXISTS (
+        SELECT branch_name
+        FROM branch
+        WHERE branch_city = 'Dhaka'
+    EXCEPT
+        SELECT A.branch_name
+        FROM depositor AS T, account AS A
+        WHERE T.account_number = A.account_number
+          AND T.customer_name = D.customer_name
+);
+```
+- The first inner query gives all Dhaka branches.
+- The second gives all branches where this customer has an account.
+- `EXCEPT` leaves the Dhaka branches where the customer has no account. If nothing is left (`NOT EXISTS`), the customer has an account at every Dhaka branch.
+
+(ii) Total loan amount of a branch
+```sql
+SELECT branch_name, SUM(amount) AS total_loan
+FROM loan
+GROUP BY branch_name;
+```
+- For one branch only, add a filter: `WHERE branch_name = 'Motijheel'`.
+
+(iii) Branches whose assets are greater than the assets of at least one branch in Dhaka
+```sql
+SELECT DISTINCT T.branch_name
+FROM branch AS T, branch AS S
+WHERE T.assets > S.assets
+  AND S.branch_city = 'Dhaka';
+```
+Same result with a sub-query:
+```sql
+SELECT branch_name
+FROM branch
+WHERE assets > SOME (SELECT assets
+                     FROM branch
+                     WHERE branch_city = 'Dhaka');
+```
+- "Greater than at least one" means greater than the smallest Dhaka value, so `> SOME` (or `> (SELECT MIN(assets) ...)`) is correct. `> ALL` would mean "greater than every Dhaka branch".
+
+(iv) Total loan amount of a customer
+```sql
+SELECT B.customer_name, SUM(L.amount) AS total_loan
+FROM borrower AS B, loan AS L
+WHERE B.loan_number = L.loan_number
+GROUP BY B.customer_name;
+```
+
+Check with small sample data
+
+| Table | Rows |
+|---|---|
+| branch | (Motijheel, Dhaka, 900), (Gulshan, Dhaka, 700), (Agrabad, Chattogram, 800), (Zinda, Sylhet, 500) |
+| account / depositor | Rahim: Motijheel, Gulshan; Karim: Motijheel, Agrabad |
+| loan / borrower | Rahim: L1 Motijheel 100, L3 Agrabad 70; Karim: L2 Motijheel 50 |
+
+| Query | Result |
+|---|---|
+| (i) | Rahim (Karim has no Gulshan account) |
+| (ii) | Agrabad 70, Motijheel 150 |
+| (iii) | Motijheel, Agrabad (both are above Gulshan's 700) |
+| (iv) | Karim 50, Rahim 170 |
+
+Points to note
+- In MySQL, `EXCEPT` works from version 8.0.31. In older versions write (i) with two `NOT EXISTS` (double negation) instead.
+- `GROUP BY` is needed with `SUM()` whenever the result shows one row per branch or per customer.
+
+### 96. Write SQL query for the following: *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
+Consider the table: Employee (empno, deptno, ename, salary, designation, joining_date. DoB, city)
+(i) Display name of employess whose experience is more than 10 years,
+(ii) Display age of employees,
+(iii) Display average salary of all employees,
+(iv) Display name of employee who earned highest salary. 5
+
+Answer: The queries below use MySQL. `CURDATE()` gives today's date, and `TIMESTAMPDIFF(YEAR, a, b)` gives the full years between two dates.
+
+(i) Name of employees whose experience is more than 10 years
+```sql
+SELECT ename
+FROM Employee
+WHERE joining_date < DATE_SUB(CURDATE(), INTERVAL 10 YEAR);
+```
+- `DATE_SUB(CURDATE(), INTERVAL 10 YEAR)` is the date 10 years ago.
+- Anyone who joined before that date has more than 10 years of experience.
+
+(ii) Age of employees
+```sql
+SELECT ename,
+       TIMESTAMPDIFF(YEAR, DoB, CURDATE()) AS age
+FROM Employee;
+```
+- It counts only completed years, so the age is right even if this year's birthday has not come yet.
+
+(iii) Average salary of all employees
+```sql
+SELECT AVG(salary) AS average_salary
+FROM Employee;
+```
+- No `GROUP BY` is needed because we want one value for the whole table.
+
+(iv) Name of the employee who earned the highest salary
+```sql
+SELECT ename
+FROM Employee
+WHERE salary = (SELECT MAX(salary) FROM Employee);
+```
+- The inner query finds the highest salary. The outer query finds who gets it.
+- If two employees share the highest salary, both names are shown.
+
+Check with sample data (suppose today is 29-11-2022)
+
+| ename | salary | joining_date | DoB |
+|---|---|---|---|
+| Rahim | 50000 | 2010-01-15 | 1985-03-10 |
+| Karim | 30000 | 2018-06-01 | 1992-12-20 |
+| Salma | 40000 | 2012-05-20 | 1988-07-05 |
+
+| Query | Result |
+|---|---|
+| (i) | Rahim, Salma |
+| (ii) | Rahim 37, Karim 29, Salma 34 |
+| (iii) | 40000 |
+| (iv) | Rahim |
+
+Points to note
+- `WHERE salary = MAX(salary)` is wrong. An aggregate function cannot be used directly in `WHERE`; use a sub-query.
+- In Oracle write (i) as `WHERE joining_date < ADD_MONTHS(SYSDATE, -120)` and (ii) as `TRUNC(MONTHS_BETWEEN(SYSDATE, DoB) / 12)`.
+- The table in the question is printed with a full stop after `joining_date`; it is read as a comma between two columns.
+
+### 97. SQL Query: *[EGCB Assistant Engineer (ICT) 2022 (ET: BUET)]*
+
+```
+Product (product_id, unit_cost, -----)
+Manufacture (product_id, -----)
+Order (product_id, order_id, -----)
+```
+Two primary tables Product & Manufacture and Order is a Foreign table.
+10(i). এমন কোম্পানির নাম দেখাও যাদের unit cost কমপক্ষে ২০০০০ ।
+10(ii). এমন কত গুলো কোম্পানির নাম দেখাও যাদের order কমপক্ষে ২০০০০০।
+
+Answer: (Answered in English, as required for IT topics.) The question asks for (i) the companies whose product has a unit cost of at least 20,000 and (ii) the companies whose total order is at least 200,000. Both need a join on `product_id`. The words "at least" mean `>=`.
+
+Tables used
+
+The question hides some columns (`-----`). We assume `company_name` is in `Manufacture` and the ordered amount is `quantity` in `Order`.
+```
+Product     (product_id, unit_cost)
+Manufacture (product_id, company_name)
+Order       (order_id, product_id, quantity)
+```
+
+10(i) Companies whose unit cost is at least 20,000
+```sql
+SELECT DISTINCT M.company_name
+FROM   Manufacture M
+JOIN   Product P ON M.product_id = P.product_id
+WHERE  P.unit_cost >= 20000;
+```
+- `JOIN` puts each company beside its product.
+- `WHERE` keeps only products that cost 20,000 or more.
+- `DISTINCT` stops a company from showing twice when it makes several such products.
+
+10(ii) Companies whose order is at least 200,000
+```sql
+SELECT M.company_name, SUM(O.quantity) AS total_order
+FROM   Manufacture M
+JOIN   "Order" O ON M.product_id = O.product_id
+GROUP  BY M.company_name
+HAVING SUM(O.quantity) >= 200000;
+```
+- `GROUP BY` makes one group for each company, and `SUM` adds its orders.
+- `HAVING` filters the groups. `WHERE` cannot be used here, because `WHERE` runs before `SUM`.
+
+If only the number of such companies is wanted ("how many"), count the result:
+```sql
+SELECT COUNT(*) AS total_company
+FROM (
+    SELECT M.company_name
+    FROM   Manufacture M
+    JOIN   "Order" O ON M.product_id = O.product_id
+    GROUP  BY M.company_name
+    HAVING SUM(O.quantity) >= 200000
+) AS T;
+```
+
+Check with sample data
+
+| Company | product_id | unit_cost | Orders |
+|---|---|---|---|
+| Walton | 1 | 25000 | 150000 + 70000 = 220000 |
+| Jamuna | 2 | 15000 | 250000 |
+| Singer | 3 | 40000 | 50000 |
+
+| Query | Result |
+|---|---|
+| 10(i) | Walton, Singer |
+| 10(ii) | Walton (220000), Jamuna (250000) |
+| Count | 2 |
+
+Points to note
+- `ORDER` is a reserved word in SQL (`ORDER BY`). So the table name is quoted: `"Order"` in standard SQL, Oracle and PostgreSQL, a backtick pair in MySQL, `[Order]` in SQL Server.
+- `product_id` in `Order` is the foreign key that connects an order to its product.
+- If the condition is on each single order and not on the total, use `WHERE O.quantity >= 200000` and no `GROUP BY`.
+
+### 98. 3. (a) Write a SQL query to locate those salespeople who do not live in the same city where their customers live and have received a commission of more than 12% from the company. Return Customer Name, customer city, Salesman, salesman city, commission. *[BCIC Assistant Programmer 2022 (ET: BUET)]*
+
+Answer: Join the `customer` and `salesman` tables on `salesman_id`, then keep only the rows where the two cities are different and the commission is more than 12% (0.12):
+
+```sql
+SELECT c.cust_name  AS "Customer Name",
+       c.city       AS "customer city",
+       s.name       AS "Salesman",
+       s.city       AS "salesman city",
+       s.commission
+FROM   customer c
+INNER JOIN salesman s
+       ON c.salesman_id = s.salesman_id
+WHERE  c.city <> s.city
+  AND  s.commission > 0.12;
+```
+
+The tables were not printed with the question, so the usual schema for this well-known exercise is used:
+
+```
+salesman (salesman_id, name, city, commission)
+customer (customer_id, cust_name, city, grade, salesman_id)
+```
+
+`customer.salesman_id` is a foreign key that points to `salesman.salesman_id` (each customer is served by one salesman).
+
+Line-by-line
+- `SELECT ... AS "..."`: picks the five columns asked for and gives them the names in the question.
+- `FROM customer c INNER JOIN salesman s`: joins the two tables; `c` and `s` are short aliases.
+- `ON c.salesman_id = s.salesman_id`: matches each customer with their own salesman.
+- `WHERE c.city <> s.city`: keeps a pair only if the salesman does not live in the customer's city. `<>` means "not equal" (`!=` also works in most databases).
+- `AND s.commission > 0.12`: keeps only salesmen whose commission is above 12%. Commission is stored as a fraction, so 12% = `0.12`.
+
+Sample data and output
+
+| salesman_id | name | city | commission |
+|---|---|---|---|
+| 5001 | James Hoog | New York | 0.15 |
+| 5002 | Nail Knite | Paris | 0.13 |
+| 5005 | Pit Alex | London | 0.11 |
+| 5006 | Mc Lyon | Paris | 0.14 |
+| 5007 | Paul Adam | Rome | 0.13 |
+| 5003 | Lauson Hen | San Jose | 0.12 |
+
+| cust_name | city | salesman_id |
+|---|---|---|
+| Nick Rimando | New York | 5001 |
+| Brad Davis | New York | 5001 |
+| Graham Zusi | California | 5002 |
+| Julian Green | London | 5002 |
+| Fabian Johnson | Paris | 5006 |
+| Geoff Cameron | Berlin | 5003 |
+| Jozy Altidor | Moscow | 5007 |
+| Brad Guzan | London | 5005 |
+
+Result:
+
+| Customer Name | customer city | Salesman | salesman city | commission |
+|---|---|---|---|---|
+| Graham Zusi | California | Nail Knite | Paris | 0.13 |
+| Julian Green | London | Nail Knite | Paris | 0.13 |
+| Jozy Altidor | Moscow | Paul Adam | Rome | 0.13 |
+
+Why the other rows are dropped
+- James Hoog (0.15): his customers live in New York, the same city as him.
+- Mc Lyon (0.14): his customer Fabian Johnson lives in Paris, the same city.
+- Lauson Hen (0.12): 0.12 is not more than 0.12.
+- Pit Alex (0.11): commission too low.
+
+Variation (old join style, same result)
+```sql
+SELECT c.cust_name, c.city, s.name, s.city, s.commission
+FROM   customer c, salesman s
+WHERE  c.salesman_id = s.salesman_id
+  AND  c.city <> s.city
+  AND  s.commission > 0.12;
+```
+
+Points to note
+- Use `> 0.12`, not `>= 0.12`: "more than 12%" excludes exactly 12%.
+- If commission were stored as a whole number (12, 13, 15), the condition becomes `s.commission > 12`.
+- Always qualify `city` with the alias (`c.city`, `s.city`); both tables have a `city` column, so a bare `city` gives an "ambiguous column" error.
+
+### 99. A database contains a table named Hospital(HospitalID, HospitalName, Specialization, PatientCount). Write an SQL query to display the names of the five hospitals that specialize in accident treatment and have treated the highest number of patients. *[Combined Bank Assistant Database Administrator 08.05.2026]*
+
+Answer: Filter the accident hospitals with `WHERE`, sort them by `PatientCount` from high to low with `ORDER BY ... DESC`, and keep only the first five rows with `LIMIT 5`.
+
+```sql
+SELECT HospitalName
+FROM   Hospital
+WHERE  Specialization = 'Accident'
+ORDER  BY PatientCount DESC
+LIMIT  5;
+```
+
+Line by line
+- `SELECT HospitalName` shows only the hospital names, as asked.
+- `FROM Hospital` reads the Hospital table.
+- `WHERE Specialization = 'Accident'` keeps only hospitals that treat accidents.
+- `ORDER BY PatientCount DESC` puts the hospital with the most patients first.
+- `LIMIT 5` returns only the top five rows.
+
+Example
+
+```
+Hospital
++----+----------------+----------------+--------------+
+| ID | HospitalName   | Specialization | PatientCount |
++----+----------------+----------------+--------------+
+|  1 | City Trauma    | Accident       | 9200         |
+|  2 | Green Life     | Cardiac        | 9900         |
+|  3 | Road Care      | Accident       | 7100         |
+|  4 | Life Line      | Accident       | 8800         |
+|  5 | Rapid Aid      | Accident       | 6400         |
+|  6 | Safe Hands     | Accident       | 5100         |
+|  7 | First Response | Accident       | 3000         |
++----+----------------+----------------+--------------+
+
+Result
++--------------+
+| HospitalName |
++--------------+
+| City Trauma  |
+| Life Line    |
+| Road Care    |
+| Rapid Aid    |
+| Safe Hands   |
++--------------+
+```
+Green Life has the most patients but is not an accident hospital, so `WHERE` removes it. First Response is the sixth accident hospital, so `LIMIT 5` drops it.
+
+Same query in other databases
+
+| Database | Top-5 syntax |
+|---|---|
+| MySQL, PostgreSQL, SQLite | `... ORDER BY PatientCount DESC LIMIT 5;` |
+| SQL Server | `SELECT TOP 5 HospitalName FROM Hospital WHERE ... ORDER BY PatientCount DESC;` |
+| Oracle 12c+ | `... ORDER BY PatientCount DESC FETCH FIRST 5 ROWS ONLY;` |
+
+Points to note
+- `ORDER BY` must come before `LIMIT`; without `ORDER BY` the "top five" are random rows.
+- If the column may hold text such as 'Accident Treatment', use `WHERE Specialization LIKE '%Accident%'`.
+- To include ties for fifth place in SQL Server, use `TOP 5 WITH TIES`.
+
+### 100. Write a query to change the type of Book name 'Science' to 'Computer Science' which branch name is 'Dhaka' city *[Sonali Bank Ltd. Officer IT 2021 (ET: N/A)]*
+
+Answer: Use an `UPDATE` statement. It changes the book type from `Science` to `Computer Science`, and a subquery in the `WHERE` clause limits the change to books kept in branches in Dhaka city.
+
+Tables used
+
+The tables were not printed with this question, so we assume a common library schema:
+```
+Book   (book_id, book_name, book_type)
+Branch (branch_id, branch_name, city)
+Copies (book_id, branch_id, no_of_copies)
+```
+
+Query
+```sql
+UPDATE Book
+SET    book_type = 'Computer Science'
+WHERE  book_type = 'Science'
+  AND  book_id IN (
+           SELECT C.book_id
+           FROM   Copies C
+           JOIN   Branch B ON C.branch_id = B.branch_id
+           WHERE  B.city = 'Dhaka'
+       );
+```
+
+How it works
+- `UPDATE Book` names the table to change.
+- `SET` gives the new value.
+- `book_type = 'Science'` picks only the Science books.
+- The subquery finds the `book_id` of every book kept in a Dhaka branch.
+- `IN` keeps only the books found by the subquery.
+
+Check with sample data
+
+| book_id | book_name | Branch city | Type before | Type after |
+|---|---|---|---|---|
+| 1 | Database System | Dhaka | Science | Computer Science |
+| 2 | Organic Chemistry | Chattogram | Science | Science |
+| 3 | World History | Dhaka | Arts | Arts |
+
+Only book 1 meets both conditions, so only one row changes.
+
+If the tables are different
+- If the branch is a column of the `Book` table itself, no subquery is needed:
+```sql
+UPDATE Book
+SET    book_type = 'Computer Science'
+WHERE  book_type = 'Science' AND branch_name = 'Dhaka';
+```
+- If the question means the name of the book and not its type, write `book_name` in place of `book_type`.
+
+Points to note
+- `UPDATE` changes the data in rows. `ALTER TABLE` changes the structure of a table, so it is wrong here.
+- Never forget the `WHERE` clause. Without it, every row of the table changes.
+- Run the condition as a `SELECT` first to see which rows will change.
+
+### 101. 8. Consider the following Schemas *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 (ET: N/A)]*
+
+Movies (title, year, length, genre, studio, ProducerName, total Income)
+Stars In (title, year, starName)
+MovieExec (name, address, cert, netWorth)
+Movie Star (StarName, address, gender, date of Birth)
+Producer (producerName, address, net worth)
+Write SQL queries for the following:
+a) Find all the animation movies released in 2017 by Marvel.
+b) List the number of movies produced by Stan Lee with the total number of different movie stars in those movies.
+c) List the movie which contributes more than 25% of the net income of its producer.
+
+Answer: The three queries are written below in standard SQL. (a) needs only a `WHERE` filter, (b) counts movies and different stars separately, and (c) joins `Movies` with `Producer` and compares the income.
+
+Schema used (names with a space are written as one word)
+```
+Movies   (title, year, length, genre, studio, producerName, totalIncome)
+StarsIn  (title, year, starName)
+Producer (producerName, address, netWorth)
+```
+- A movie is identified by `title` and `year` together, because two movies can have the same title in different years.
+
+a) Animation movies released in 2017 by Marvel
+```sql
+SELECT title
+FROM   Movies
+WHERE  genre  = 'animation'
+  AND  year   = 2017
+  AND  studio = 'Marvel';
+```
+
+b) Number of movies produced by Stan Lee, with the total number of different stars in those movies
+```sql
+SELECT
+    (SELECT COUNT(*)
+     FROM   Movies
+     WHERE  producerName = 'Stan Lee') AS total_movies,
+    (SELECT COUNT(DISTINCT S.starName)
+     FROM   Movies M
+     JOIN   StarsIn S ON M.title = S.title AND M.year = S.year
+     WHERE  M.producerName = 'Stan Lee') AS total_stars;
+```
+- `DISTINCT` counts a star only once, even if the star is in several of the movies.
+- The movies are counted in a separate sub-query. If we join first and then use `COUNT(*)`, a movie with 5 stars is counted 5 times.
+
+c) Movies that contribute more than 25% of the net income of their producer
+```sql
+SELECT M.title, M.year, M.producerName
+FROM   Movies M
+JOIN   Producer P ON M.producerName = P.producerName
+WHERE  M.totalIncome > 0.25 * P.netWorth;
+```
+- The schema has no column called "net income". The closest column is `net worth` of `Producer`, so it is used here.
+- If "net income" means the total income from all movies of that producer, use this query:
+```sql
+SELECT M.title, M.year, M.producerName
+FROM   Movies M
+WHERE  M.totalIncome > 0.25 * (SELECT SUM(X.totalIncome)
+                               FROM   Movies X
+                               WHERE  X.producerName = M.producerName);
+```
+
+Check with small sample data
+
+| title | year | genre | studio | producerName | totalIncome |
+|---|---|---|---|---|---|
+| M1 | 2017 | animation | Marvel | Stan Lee | 300 |
+| M2 | 2017 | action | Marvel | Stan Lee | 100 |
+
+Stars: M1 has A and B, M2 has B and C. Stan Lee's net worth is 1000.
+
+| Query | Result |
+|---|---|
+| a | M1 |
+| b | total_movies = 2, total_stars = 3 (A, B, C) |
+| c (net worth) | M1, because 300 > 250 |
+
+Points to note
+- Join `Movies` and `StarsIn` on both `title` and `year`. Joining on `title` alone can mix two different movies.
+- Text values need single quotes in SQL, and numbers do not.
+
+## SQL Output Analysis & Query Tracing (9)
 
 ### 1. Given the following two tables (Students and Marks) in a database, write down the output of the given SQL queries and write down the SQL queries for the outputs: *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1344 (ET: N/A)]*
 
@@ -7311,6 +8193,60 @@ SELECT *FROM students ORDER BY ID, NAME DESC
     - Sorting by column position is also legal but discouraged: `ORDER BY 1, 2 DESC` means the first and second selected columns.
     - NULL ordering differs by system: MySQL and PostgreSQL place NULLs first in ascending order by default, Oracle places them last. `NULLS FIRST` or `NULLS LAST` makes it explicit where supported.
 
+### 9. What happened after executing the following SQL Statement: *[Combined Bank Senior Officer (IT) 31.01.2022]*
+```
+CREATE TABLE t (Val INT);
+INSERT INTO t(val) VALUES (1,2,2,3,
+"null", "null",4,5);
+SELECT COUNT (val)
+FROM t;
+SELECT COUNT DISTICT (val)
+FROM t;
+```
+
+Answer: The intended answer is: `COUNT(val)` returns `6` and `COUNT(DISTINCT val)` returns `5`, because the table holds 1, 2, 2, 3, NULL, NULL, 4, 5 and `COUNT(column)` skips NULL values, while `DISTINCT` also counts the repeated 2 only once. Run exactly as printed, the statements fail: the `INSERT` puts 8 values into one column (error), so `COUNT(val)` returns `0` on the empty table, and `COUNT DISTICT (val)` is a syntax error.
+
+Step 1: what the table should contain
+- The question wants 8 rows in column `val`: `1, 2, 2, 3, NULL, NULL, 4, 5`.
+- Correct way to insert one value per row:
+```sql
+INSERT INTO t(val) VALUES (1),(2),(2),(3),(NULL),(NULL),(4),(5);
+```
+
+Step 2: SELECT COUNT(val)
+- `COUNT(column)` counts only the rows where that column is not NULL.
+- Non-NULL values: 1, 2, 2, 3, 4, 5 = 6 rows.
+- Result: `6`.
+
+Step 3: SELECT COUNT(DISTINCT val)
+- Correct syntax is `COUNT(DISTINCT val)`.
+- It removes duplicates and NULLs: {1, 2, 3, 4, 5}.
+- Result: `5`.
+
+```
+val        COUNT(val)      COUNT(DISTINCT val)    COUNT(*)
+1          counted         1                      counted
+2          counted         2                      counted
+2          counted         (duplicate, skipped)   counted
+3          counted         3                      counted
+NULL       skipped         skipped                counted
+NULL       skipped         skipped                counted
+4          counted         4                      counted
+5          counted         5                      counted
+Total      6               5                      8
+```
+
+What happens if the code is run exactly as printed
+- `VALUES (1,2,2,3,"null","null",4,5)` is one row with 8 values, but the table has only 1 column. The database gives an error such as "Column count doesn't match value count". No row is inserted.
+- `"null"` in quotes is a text string, not the `NULL` value. In an `INT` column it is not NULL (strict mode rejects it).
+- So `SELECT COUNT(val) FROM t;` gives `0` (the table is empty).
+- `SELECT COUNT DISTICT (val)` is a syntax error: `DISTINCT` is misspelt and must be inside the brackets.
+
+Points to note
+- `COUNT(*)` counts all rows including NULLs (here 8); `COUNT(column)` skips NULLs (6).
+- `NULL` is a keyword; `'null'` or `"null"` is just a string.
+- Write `COUNT(DISTINCT col)`, with `DISTINCT` inside the brackets.
+
 ## Views, DDL & Relational Algebra Concepts (6)
 
 ### 1. $\Pi_{\text{s.name, s.id}}(\sigma_{\text{d.name='ECE'}}(\text{Student } s \bowtie_{\text{s.dept\_id=d.dept\_id}} \text{Department } d))$ Write the equivalent SQL query for the given relational algebra expression. *[BUET Msc 03.10.2026 CMPCT 1465 (ET: BUET)]*
@@ -7767,7 +8703,7 @@ Answer:
 
     - The general translation rule: `σ` becomes `WHERE`, `π` becomes the `SELECT` list, `⋈` becomes `JOIN`, and `G` becomes `GROUP BY` with an aggregate. Aggregate conditions become `HAVING`, as in part (i). <!-- verify -->
 
-# Keys in DBMS (34)
+# Keys in DBMS (38)
 
 ## 1. Difference Between Primary Key, Foreign Key, Candidate Key. *[BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
 
@@ -9317,9 +10253,237 @@ SELECT salary FROM (
 - Use `DENSE_RANK`, not `ROW_NUMBER`, when duplicate salaries should share the same rank.
 - If every employee earns the same salary, all three queries correctly return `NULL` or no row, because no second-highest value exists.
 
-# DBMS Architecture & Features (26)
+## 35. A database has a Managers table and an Employees table. The Employees table references the Managers table using a Foreign Key. The database is set to ON DELETE CASCADE. (a) Explain what ON DELETE CASCADE means in simple English. (b) If you delete one Manager from the database, what will automatically happen to all Employees under that manager? (c) Explain why this is very dangerous in a real banking system. What is the best practice and how does it fix this danger? *[Combined Bank Senior Officer (IT) 22.05.2026]*
 
-## DBMS Fundamentals & Advantages (13)
+Answer: `ON DELETE CASCADE` tells the database: "when a parent row is deleted, delete every child row that points to it as well". So deleting one manager silently deletes all of that manager's employees. In a bank this can wipe out staff, audit and customer-linked records by mistake. The best practice is `ON DELETE RESTRICT` (or `NO ACTION`) plus a `soft delete`: the database refuses to delete a manager who still has employees, and a "deleted" manager is only marked inactive.
+
+(a) What ON DELETE CASCADE means
+
+- `Managers` is the **parent** table. `Employees` is the **child** table, because each employee row has a foreign key `manager_id` that points to a manager.
+- A `foreign key` protects `referential integrity`: an employee must never point to a manager who does not exist.
+- `ON DELETE CASCADE` is the rule that keeps this true in a drastic way. When a parent row is deleted, the delete "flows down" (cascades) to all matching child rows, and they are deleted automatically.
+
+In simple words: delete the parent, and the database deletes the children for you, without asking.
+
+```sql
+CREATE TABLE Employees (
+    emp_id     INT PRIMARY KEY,
+    name       VARCHAR(50),
+    manager_id INT,
+    FOREIGN KEY (manager_id) REFERENCES Managers(manager_id)
+        ON DELETE CASCADE
+);
+```
+
+(b) What happens when one manager is deleted
+
+```
+   Managers                      Employees
+   manager_id | name             emp_id | name   | manager_id
+   -----------+-------           -------+--------+-----------
+       1      | Karim             101   | Rahim  |    1
+       2      | Salma             102   | Nasrin |    1
+                                  103   | Jamal  |    2
+
+   DELETE FROM Managers WHERE manager_id = 1;
+
+   Result:
+   Manager 1 (Karim) is deleted.
+   Employees 101 and 102 are deleted automatically.
+   Only employee 103 (manager 2) is left.
+```
+
+- One `DELETE` statement removed three rows. No error, no warning.
+- If other tables (salary, attendance, loan approvals) also reference `Employees` with `CASCADE`, their rows are deleted too. One delete can run down a whole chain of tables.
+
+(c) Why this is very dangerous in a banking system
+
+- **Silent mass data loss:** a manager leaves, someone deletes the manager row, and every employee under that manager disappears. Nobody intended that.
+- **Broken audit trail:** banks must keep records of who approved a loan or a transaction. If the employee rows are gone, the approvals and logs linked to them are also lost or become meaningless.
+- **Legal and regulatory risk:** a bank must keep staff and transaction history for years (central bank rules, audits, fraud investigations). Deleted records can mean fines and failed audits.
+- **Hard to undo:** the delete is committed in one go. Getting the rows back needs a backup restore, which is slow and may also lose newer data.
+- **Easy to trigger by mistake:** a wrong `WHERE` clause, a script bug or a careless admin can start it. The cascade is invisible in the query, so the person may not even know it happened.
+
+Best practice and how it fixes the danger
+
+| Practice | What it does | How it removes the danger |
+|---|---|---|
+| `ON DELETE RESTRICT` / `NO ACTION` | The database rejects deleting a manager who still has employees | Nothing is deleted by accident; the error forces a person to deal with the employees first |
+| Reassign first | Move the employees to a new manager (`UPDATE ... SET manager_id = 2`), then delete or retire the old manager | Employees and their history stay safe |
+| `Soft delete` | Do not delete the row; set a flag such as `is_active = 0` or a `deleted_at` date | The record and all links stay for audits and can be restored at once |
+| Least privilege + backups | Only a few DBA accounts may run `DELETE`; take regular backups and keep audit logs | Limits who can cause damage and allows recovery |
+
+```sql
+FOREIGN KEY (manager_id) REFERENCES Managers(manager_id)
+    ON DELETE RESTRICT;
+
+UPDATE Managers SET is_active = 0 WHERE manager_id = 1;
+```
+
+Points to note
+- `CASCADE` is safe only for child rows that have no meaning without the parent (for example the lines of one invoice). Employees, accounts and transactions are not like that.
+- `ON DELETE SET NULL` keeps the employees but leaves them with no manager; it fails if `manager_id` is declared `NOT NULL`.
+- In banking, data is normally **never physically deleted**. It is archived or marked inactive.
+
+## 36. 8 (b) Consider the following relational schema and the set of functional dependencies. List all super key(s) for this relation. Which of these super keys form a key (i.e., a minimal super key) for the relation? Justify your answer in the terms of functional dependencies and closures. R(A,B,C,D,E) with functional dependencies AB → E and D → C. 6 marks *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+Answer: The super keys are `ABD`, `ABCD`, `ABDE` and `ABCDE`. Only `ABD` is a key (minimal super key, also called a candidate key).
+
+Definitions
+- Closure `X+`: all attributes that can be found from `X` using the functional dependencies (FDs).
+- Super key: a set `X` whose closure `X+` contains every attribute of R.
+- Key: a super key from which no attribute can be removed.
+
+Step 1: attributes that every key must have
+```
+FDs :  AB -> E ,  D -> C
+Right-hand sides :  E , C
+
+A, B, D never appear on a right-hand side,
+so no FD can produce them.
+=> every super key must contain A, B and D
+```
+
+Step 2: closure of ABD
+```
+{A,B,D}+  = {A,B,D}
+AB -> E   : {A,B,D,E}
+D  -> C   : {A,B,C,D,E}  = all of R
+=> ABD is a super key
+```
+
+Step 3: list all super keys
+
+Add the left-over attributes C and E to ABD in every possible way.
+
+| Set | Closure | Super key? | Key (minimal)? |
+|---|---|---|---|
+| ABD | ABCDE | Yes | Yes |
+| ABCD | ABCDE | Yes | No, C is extra |
+| ABDE | ABCDE | Yes | No, E is extra |
+| ABCDE | ABCDE | Yes | No, C and E are extra |
+
+Number of super keys = `2^2 = 4`, because C and E can each be in or out.
+
+Step 4: prove that ABD is minimal
+
+| Remove | Closure of what is left | Missing |
+|---|---|---|
+| D | {A,B}+ = {A,B,E} | C, D |
+| B | {A,D}+ = {A,C,D} | B, E |
+| A | {B,D}+ = {B,C,D} | A, E |
+
+No smaller set reaches all of R, so ABD is minimal. The other three super keys contain ABD, so they are not minimal.
+
+Final answer: super keys = {ABD, ABCD, ABDE, ABCDE}; key = {ABD}.
+
+Points to note
+- Every key is a super key, but every super key is not a key.
+- Quick trick: attributes that are on no right-hand side are always part of every key. If their closure is all of R, they form the only candidate key.
+
+## 37. 4(b) What do you mean by super key, candidate key, primary key and foreign key in a database? 4 *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
+Answer: Keys are one or more columns used to identify rows or to connect tables. A super key identifies a row uniquely, a candidate key is a minimal super key, the primary key is the one candidate key we choose for the table, and a foreign key is a column that points to a key of another table.
+
+Example tables
+
+Student
+
+| StudentID | NID | Name | DeptID |
+|---|---|---|---|
+| 101 | 5501 | Rahim | 10 |
+| 102 | 5502 | Karim | 20 |
+| 103 | 5503 | Rahim | 10 |
+
+Department
+
+| DeptID | DeptName |
+|---|---|
+| 10 | CSE |
+| 20 | EEE |
+
+Here `StudentID` is unique for every student, and `NID` is also unique.
+
+Super key
+- Any column or set of columns that can identify every row uniquely. It may hold extra columns that are not needed.
+- Examples: `{StudentID}`, `{NID}`, `{StudentID, Name}`, `{NID, DeptID}`.
+- `{Name}` is not a super key, because two students are named Rahim.
+
+Candidate key
+- A super key with no extra column. If we remove any column from it, it can no longer identify the row.
+- Examples: `{StudentID}` and `{NID}`.
+- `{StudentID, Name}` is not a candidate key, because `Name` can be removed.
+
+Primary key
+- The one candidate key that the designer chooses as the main identifier of the table.
+- It must be unique, it cannot be `NULL`, and a table has only one primary key.
+- Example: `StudentID`. The candidate keys that are not chosen (`NID`) are called alternate keys.
+
+Foreign key
+- A column in one table that refers to the primary key (or another unique key) of another table. It links the two tables.
+- Example: `Student.DeptID` refers to `Department.DeptID`.
+- It may repeat and may be `NULL`. The database rejects a value that does not exist in the parent table. This rule is called referential integrity.
+
+![Three nested ovals showing that the primary key is one of the candidate keys and that every candidate key is also a super key](images/dbms-keys-relation.jpg)
+
+*The primary key is chosen from the candidate keys, and every candidate key is a super key.*
+
+In SQL
+```sql
+CREATE TABLE Department (
+    DeptID   INT PRIMARY KEY,
+    DeptName VARCHAR(50)
+);
+
+CREATE TABLE Student (
+    StudentID INT PRIMARY KEY,
+    NID       VARCHAR(20) NOT NULL UNIQUE,
+    Name      VARCHAR(50),
+    DeptID    INT,
+    FOREIGN KEY (DeptID) REFERENCES Department(DeptID)
+);
+```
+
+Comparison
+
+| Point | Super key | Candidate key | Primary key | Foreign key |
+|---|---|---|---|---|
+| Main job | Identify a row | Identify a row with the fewest columns | Main identifier of the table | Link two tables |
+| Extra columns allowed? | Yes | No | No | Not applicable |
+| How many in a table | Many | One or more | Only one | Zero or more |
+| Unique values? | Yes | Yes | Yes | Not required |
+| NULL allowed? | Possible in non-key columns | Should not | Never | Yes, unless declared `NOT NULL` |
+
+Points to note
+- Every candidate key is a super key, but every super key is not a candidate key.
+- A key can have more than one column. It is then called a composite key.
+
+## 38. Which uniquely identifies a tuple in a relation? *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: A key uniquely identifies a tuple (row) in a relation. In particular, the primary key is the key chosen to identify each tuple uniquely; in general any super key (and so every candidate key) also does this.
+
+Keys that identify a tuple
+- Super key: any set of attributes whose values are never repeated in two rows. Example: `{RollNo}`, `{RollNo, Name}`.
+- Candidate key: a minimal super key (no attribute can be removed). Example: `{RollNo}`, `{Email}`.
+- Primary key: the one candidate key that the designer picks. It must be unique and cannot be `NULL`.
+
+Example: `Student(RollNo, Name, Email, Dept)`
+
+| RollNo | Name | Email | Dept |
+|---|---|---|---|
+| 101 | Rahim | rahim@x.com | CSE |
+| 102 | Karim | karim@x.com | CSE |
+
+- `RollNo` is the primary key: knowing 101 gives exactly one row.
+- `Dept` is not a key: "CSE" matches two rows.
+
+Points to note
+- The candidate keys not chosen as primary key are called alternate keys.
+- A foreign key does not identify a tuple of its own table; it links to the primary key of another table.
+
+# DBMS Architecture & Features (30)
+
+## DBMS Fundamentals & Advantages (17)
 
 ### 1. (a) DBMS এর মূল বৈশিষ্ট্য লিখুন। (b) HTTP ও HTTPS প্রোটোকলের মধ্যে সুরক্ষার দিক থেকে পার্থক্য ব্যাখ্যা করুন। *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
 
@@ -9766,6 +10930,189 @@ Points to note
    ![A three-level DBMS architecture with user views above, the conceptual schema in the middle and physical storage below](images/dbms-3tier.webp)
 
    *A database is an organised, shared collection of related data. Its importance lies in what the DBMS adds around it: no uncontrolled duplication, enforced integrity, safe concurrent access, recovery after failure, and independence between how data is stored and how programs use it. (Diagram: GeeksforGeeks, "DBMS Three Level Architecture".)*
+
+### 14. What is Database? What are the Uses of Database in Office Administration? *[Bangladesh Bank Data Entry Operator (IT) 2020 (ET: N/A)]*
+
+Answer: A database is an organised collection of related data that is stored in a computer so that it can be easily found, updated and managed. In office administration it is used to keep employee, payroll, leave, file, stock and customer records in one place and to make reports quickly.
+
+What is a database
+- The data is usually kept in tables. A row is one record and a column is one field.
+- The software that controls it is called a DBMS (Database Management System). Examples: MySQL, Oracle, Microsoft SQL Server, MS Access.
+
+Example: a small `Employee` table
+
+| emp_id | name | designation | joining_date |
+|---|---|---|---|
+| 101 | Rahim | Officer | 01-01-2018 |
+| 102 | Sumi | Data Entry Operator | 07-02-2020 |
+
+Uses of a database in office administration
+
+| Use | What is stored | How it helps |
+|---|---|---|
+| Employee records | Name, post, address, joining date | Find any employee's details in seconds |
+| Payroll | Salary, allowance, tax, deductions | Correct salary sheets and pay slips every month |
+| Attendance and leave | In and out time, leave taken | Shows the leave balance |
+| File and letter tracking | Letter number, date, sender, present desk | A file is not lost and its position is known |
+| Inventory | Computers, furniture, stationery | Shows what is in stock and what to buy |
+| Accounts and budget | Bills, vouchers, expenses | Easy to check spending against the budget |
+| Customer or citizen service | Applications, complaints, contacts | Faster service |
+| Reports | Data from all the tables | Monthly and yearly reports for decision making |
+
+Why an office uses a database instead of paper files
+- Fast search: a query finds one record among thousands.
+- Less duplication: a fact is stored once and shared by all departments.
+- Sharing: many users can work on the same data at the same time.
+- Security: each user gets only the access he needs. For example, only the accounts section can see salaries.
+- Backup: data can be restored after a computer failure.
+
+Points to note
+- Data is raw facts, a database is the organised store of data, and a DBMS is the software that manages it.
+- A spreadsheet is fine for a small list, but a database is better when many users need the same large data.
+
+### 15. 8(a) What is a DBMS? Explain the advantages and disadvantages of DBMS. 4 *[46th BCS Computer Science (971) (ET: BPSC)]*
+
+Answer: A DBMS (Database Management System) is software that stores, organises and manages data in a database and lets users and programs create, read, update and delete that data in a controlled way. Examples: MySQL, Oracle, PostgreSQL, SQL Server.
+
+What a DBMS does
+- Stores data in an organised form (tables in a relational DBMS).
+- Gives a query language (SQL) to work with the data.
+- Controls who can see or change data, keeps data correct, and recovers it after a failure.
+
+```
+ Users / Applications
+         |
+         v
+ +------------------+
+ |       DBMS       |  query processing, security,
+ |  (MySQL, Oracle) |  concurrency, backup & recovery
+ +------------------+
+         |
+         v
+ +------------------+
+ |  Database files  |
+ +------------------+
+```
+
+Advantages of DBMS
+
+| Advantage | Simple meaning |
+|---|---|
+| Less data redundancy | The same data is stored once, not in many separate files |
+| Data consistency | One copy means no conflicting versions |
+| Data sharing | Many users and programs can use the same data at the same time |
+| Security | Users get only the access they are allowed (GRANT/REVOKE, passwords) |
+| Data integrity | Constraints (primary key, foreign key, CHECK) keep data valid |
+| Concurrency control | Many users can update safely without corrupting data |
+| Backup and recovery | Data can be restored after a crash |
+| Easy access | SQL queries replace writing a new program for every report |
+| Data independence | Changing storage does not force changes in application programs |
+
+Disadvantages of DBMS
+
+| Disadvantage | Simple meaning |
+|---|---|
+| High cost | Software licences, powerful hardware and training cost money |
+| Complexity | Design and administration need skilled people (a DBA) |
+| Large size | Needs a lot of disk space and memory |
+| Performance overhead | For a very small, simple job, a plain file can be faster |
+| Single point of failure | If the central database fails, every application that uses it stops |
+| Upgrade and conversion cost | Moving from old files to a DBMS takes time and money |
+
+Points to note
+- The advantages are exactly the problems of the old file-processing system (redundancy, inconsistency, poor security) solved.
+- For small, single-user data (a personal list), a DBMS may be more than needed.
+
+### 16. Name and define the major tasks that a DBMS enables users to do. *[BPSC Technical (Computer technology) 2025 (ET: BPSC)]*
+
+Answer: A DBMS (Database Management System) is software that lets users create, use and control a database. The major tasks it enables are defining, constructing, manipulating and sharing the database, along with protecting and maintaining it.
+
+```
+ Users and application programs
+              |
+              v
+ +---------------------------------+
+ |              DBMS               |
+ |  define   construct  manipulate |
+ |  share    protect    maintain   |
+ +---------------------------------+
+              |
+              v
+ Stored data + metadata (data about data)
+```
+
+The major tasks
+
+| Task | Definition | Example |
+|---|---|---|
+| Defining | Giving the structure of the database: tables, columns, data types and constraints. The DBMS keeps this description as metadata | `CREATE TABLE Student (...)` |
+| Constructing | Storing the first data on a storage device controlled by the DBMS | `INSERT INTO Student ...` |
+| Manipulating | Retrieving data by queries, changing data (insert, update, delete) and making reports | `SELECT`, `UPDATE`, `DELETE` |
+| Sharing | Letting many users and programs use the database at the same time without conflict | Two bank officers open the same account safely |
+| Protecting | Guarding data against system failure and unauthorised access | `GRANT`, passwords, backup and recovery |
+| Maintaining | Changing and tuning the database as needs change over time | `ALTER TABLE`, adding an index |
+
+Simple example: a student database
+```sql
+CREATE TABLE Student (                              -- define
+    Roll INT PRIMARY KEY,
+    Name VARCHAR(50),
+    CGPA DECIMAL(3,2)
+);
+INSERT INTO Student VALUES (1, 'Rahim', 3.50);      -- construct
+SELECT Name FROM Student WHERE CGPA >= 3.00;        -- manipulate: retrieve
+UPDATE Student SET CGPA = 3.60 WHERE Roll = 1;      -- manipulate: change
+GRANT SELECT ON Student TO teacher;                 -- share and protect
+ALTER TABLE Student ADD Phone VARCHAR(15);          -- maintain
+```
+
+The same tasks in MIS books
+- Some management books use other names: database development (define and build), database interrogation (ask questions by query and get reports), database maintenance (keep the data up to date) and application development (make programs that use the database).
+
+Points to note
+- The four words to remember are define, construct, manipulate and share.
+- Defining uses DDL commands, and manipulating uses DML commands.
+
+### 17. (২) (ক) ডেটাবেজ ম্যানেজমেন্ট সিস্টেমের প্রাথমিক কাজগুলো বর্ণনা করুন। ৫ *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+Answer: (Answered in English, as required for IT topics.) A DBMS (Database Management System) is software that creates, stores and controls a database. Its primary functions are defining data, storing and changing data, finding data, keeping data safe and correct, controlling many users at the same time, and backup and recovery.
+
+```
+Users / Application programs
+          |
+          v
++--------------------------------------------+
+|                   DBMS                     |
+| define | store | query | secure | recover  |
++--------------------------------------------+
+          |
+          v
+      Database (on disk)
+```
+
+Primary functions
+- Data definition: creates the structure of the database, such as tables, columns, data types and keys. Example: `CREATE TABLE`.
+- Data storage: decides how and where the data is kept on the disk. The user does not need to know the details.
+- Data manipulation: inserts, updates and deletes data. Example: `INSERT`, `UPDATE`, `DELETE`.
+- Data retrieval: finds the needed data with a query. Example: `SELECT`.
+- Data dictionary management: keeps information about the data (metadata), such as table names and data types.
+- Security: only permitted users can see or change data, through user names, passwords and rights. Example: `GRANT`, `REVOKE`.
+- Data integrity: keeps data correct with rules such as primary key, foreign key and `CHECK`.
+- Concurrency control: many users can work at the same time without spoiling each other's data.
+- Transaction management: a group of operations is done fully or not at all.
+- Backup and recovery: brings the data back after a power failure, crash or mistake.
+
+Example: in a college database
+```sql
+CREATE TABLE Student (roll INT PRIMARY KEY, name VARCHAR(50));  -- definition
+INSERT INTO Student VALUES (1, 'Rahim');                        -- manipulation
+SELECT name FROM Student WHERE roll = 1;                        -- retrieval
+GRANT SELECT ON Student TO teacher;                             -- security
+```
+- If someone tries to insert roll 1 again, the DBMS refuses it, because the primary key must be unique. This is integrity.
+
+Points to note
+- The database is the stored data. The DBMS is the software that manages it. Examples of DBMS: MySQL, Oracle, SQL Server, PostgreSQL.
 
 ## Database Administrator Roles & Responsibilities (6)
 
@@ -10339,7 +11686,7 @@ Points to note
 - Oracle and PostgreSQL support materialized views directly. MySQL does not, so the usual workaround is a real summary table refreshed by a scheduled job or a trigger.
 - Note that a plain view containing `GROUP BY`, as `branch_totals` does, is **non-updatable** — you cannot `INSERT` or `UPDATE` through it.
 
-# ER Diagram & Database Design (26)
+# ER Diagram & Database Design (30)
 
 ## 1. Given the entities: Course (c_id, c_name, total_credit) and Program (prog_no, prog_name). Assuming a relationship where a Course can be part of multiple Programs, but a Program contains only one Course: *[BUET Msc 03.10.2026 CMPCT 1465 (ET: BUET)]*
 (a) Draw an ER Diagram (ERD).
@@ -10607,7 +11954,7 @@ Points to note
    Points to note
    - If one worker could be assigned to the **same** building more than once on different dates, `(Worker_ID, Building_ID)` would no longer be unique and `Start_Date` would have to join the primary key.
 
-## 5. Consider the Schema employee(id, name, salary), equipment(id, name, price), hire(employee_id, equipment_id). (i) Draw the ERD digram for the relation (ii) Write the SQL query to show the name of employee who borrow the maximum equipment? *[BAPEX Assistant General Manager (ICT) 20.01.2023 CMPCT 462 (ET: BUET)]*
+## 5. Consider the Schema employee(id, name, salary), equipment(id, name, price), hire(employee_id, equipment_id). (i) Draw the ERD digram for the relation (ii) Write the SQL query to show the name of employee who borrow the maximum equipment? *[BAPEX Assistant General Manager (ICT) 20.01.2023 CMPCT 462 (ET: BUET)], [46th BCS Computer Science (971) (ET: BPSC)]*
 
    Answer: **(i) ER diagram**
 
@@ -12037,9 +13384,394 @@ GROUP BY s.student_id;
 Points to note
 - A fuller design adds an `OPTION(option_id, question_id, option_text)` table rather than four columns on `QUESTION`, so a question can carry any number of choices. Four fixed columns would be a repeating group and would break 1NF in spirit.
 
-# Normalization & Database Design (23)
+## 27. Draw an ER diagram for Hospital management system. Use Doctor, Patient, Hospital and Medical records as entities. Identify primary and foreign key. 5 *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
 
-## Normalization Concepts (1NF/2NF/3NF/BCNF, Functional Dependency) (22)
+Answer: The design has four entities: Hospital, Doctor, Patient and Medical_Record. A hospital has many doctors and many patients. Each medical record belongs to one patient and is written by one doctor.
+
+ER diagram
+```
+                     +--------------------+
+                     |      HOSPITAL      |
+                     |--------------------|
+                     | PK hospital_id     |
+                     |    name            |
+                     |    address         |
+                     |    phone           |
+                     +--------------------+
+                       | 1            | 1
+                 <employs>          <admits>
+                       | N            | N
+     +--------------------+        +--------------------+
+     |       DOCTOR       |        |      PATIENT       |
+     |--------------------|        |--------------------|
+     | PK doctor_id       |        | PK patient_id      |
+     |    name            |        |    name            |
+     |    specialization  |        |    date_of_birth   |
+     |    phone           |        |    gender, phone   |
+     | FK hospital_id     |        | FK hospital_id     |
+     +--------------------+        +--------------------+
+                       | 1            | 1
+                  <writes>           <has>
+                       | N            | N
+                     +--------------------+
+                     |   MEDICAL_RECORD   |
+                     |--------------------|
+                     | PK record_id       |
+                     |    visit_date      |
+                     |    diagnosis       |
+                     |    treatment       |
+                     | FK patient_id      |
+                     | FK doctor_id       |
+                     +--------------------+
+```
+
+Primary and foreign keys
+
+| Entity | Primary key | Foreign key |
+|---|---|---|
+| Hospital | hospital_id | none |
+| Doctor | doctor_id | hospital_id -> Hospital |
+| Patient | patient_id | hospital_id -> Hospital |
+| Medical_Record | record_id | patient_id -> Patient, doctor_id -> Doctor |
+
+Relationships
+
+| Relationship | Type | Meaning |
+|---|---|---|
+| Hospital employs Doctor | 1 : N | One hospital has many doctors |
+| Hospital admits Patient | 1 : N | One hospital has many patients |
+| Patient has Medical_Record | 1 : N | One patient has many records |
+| Doctor writes Medical_Record | 1 : N | One doctor writes many records |
+
+Points to note
+- Doctor and Patient are really many-to-many (a doctor sees many patients, a patient may see many doctors). Medical_Record breaks this M:N into two 1:N relationships.
+- In a 1:N relationship the foreign key always goes on the N side.
+- Assumption: a doctor works in one hospital and a patient is registered in one hospital. If a patient can visit many hospitals, put `hospital_id` in Medical_Record instead.
+
+## 28. Question: 3 (15 Marks) A bank introduces a Digital Gold Banking System that allows customers to maintain both conventional bank accounts and digital gold investments. A customer may open one or more accounts, but each account belongs to only one customer and is maintained by a specific branch. Customers may deposit, withdraw, or transfer money between accounts. Every transaction is processed by an employee and is assigned a unique reference number with its date and time. *[ICB Securities Trading Company Limited Assistant Programmer (Ap. Test) 11.07.2026 (ET: DU CSE)]*
+
+Customers can also buy or sell digital gold using money from one of their accounts. Since the market price of gold changes throughout the day, the bank records every price update with its effective timestamp. When a gold transaction occurs, the transaction must permanently store the price that was applicable at that moment, even if the market price changes later. A customer cannot sell more gold than the amount currently owned.
+
+Now, design and implement the database with necessary tables with relevant constraints.
+
+Answer: The design uses eight tables: `branch`, `employee`, `customer`, `account`, `bank_transaction`, `gold_price`, `gold_holding` and `gold_transaction`. Every price change is a new row in `gold_price`, and each gold transaction stores its own copy of the price, so an old transaction never changes.
+
+Rule in the story and how the design keeps it
+
+| Rule | How it is kept |
+|---|---|
+| A customer has many accounts, an account has one customer | `customer_id NOT NULL` foreign key in `account` |
+| An account belongs to one branch | `branch_id NOT NULL` foreign key in `account` |
+| Deposit, withdraw, transfer | `txn_type`, `from_account`, `to_account` with a `CHECK` |
+| Each transaction has an employee, a unique reference, date and time | `employee_id NOT NULL`, `ref_no` primary key, `txn_time` |
+| Every price update is recorded with its time | new row in `gold_price` with `effective_from` |
+| The price of that moment is stored for ever | `price_per_gram` copied into `gold_transaction` |
+| Cannot sell more gold than owned | `CHECK (gold_gram >= 0)` in `gold_holding` |
+
+Relationships
+```
+branch   1 ---- N employee            customer 1 ---- N account
+branch   1 ---- N account             customer 1 ---- 1 gold_holding
+account  1 ---- N bank_transaction    account  1 ---- N gold_transaction
+employee 1 ---- N bank_transaction    employee 1 ---- N gold_transaction
+gold_price 1 ---- N gold_transaction
+```
+
+Tables with constraints
+```sql
+CREATE TABLE branch (
+    branch_id    INT PRIMARY KEY,
+    branch_name  VARCHAR(60) NOT NULL UNIQUE
+);
+
+CREATE TABLE employee (
+    employee_id  INT PRIMARY KEY,
+    emp_name     VARCHAR(80) NOT NULL,
+    branch_id    INT NOT NULL,
+    FOREIGN KEY (branch_id) REFERENCES branch(branch_id)
+);
+
+CREATE TABLE customer (
+    customer_id  INT PRIMARY KEY,
+    cust_name    VARCHAR(80) NOT NULL,
+    nid          VARCHAR(20) NOT NULL UNIQUE
+);
+
+CREATE TABLE account (
+    account_no   INT PRIMARY KEY,
+    customer_id  INT NOT NULL,
+    branch_id    INT NOT NULL,
+    balance      DECIMAL(15,2) NOT NULL DEFAULT 0,
+    FOREIGN KEY (customer_id) REFERENCES customer(customer_id),
+    FOREIGN KEY (branch_id)   REFERENCES branch(branch_id),
+    CHECK (balance >= 0)
+);
+
+CREATE TABLE bank_transaction (
+    ref_no       VARCHAR(20) PRIMARY KEY,
+    txn_type     VARCHAR(10) NOT NULL,
+    from_account INT,
+    to_account   INT,
+    amount       DECIMAL(15,2) NOT NULL,
+    employee_id  INT NOT NULL,
+    txn_time     TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (from_account) REFERENCES account(account_no),
+    FOREIGN KEY (to_account)   REFERENCES account(account_no),
+    FOREIGN KEY (employee_id)  REFERENCES employee(employee_id),
+    CHECK (amount > 0),
+    CHECK (
+        (txn_type = 'DEPOSIT'  AND from_account IS NULL     AND to_account IS NOT NULL) OR
+        (txn_type = 'WITHDRAW' AND from_account IS NOT NULL AND to_account IS NULL)     OR
+        (txn_type = 'TRANSFER' AND from_account IS NOT NULL AND to_account IS NOT NULL
+                               AND from_account <> to_account)
+    )
+);
+
+CREATE TABLE gold_price (
+    price_id        INT PRIMARY KEY,
+    price_per_gram  DECIMAL(12,2) NOT NULL,
+    effective_from  TIMESTAMP NOT NULL UNIQUE,
+    CHECK (price_per_gram > 0)
+);
+
+CREATE TABLE gold_holding (
+    customer_id  INT PRIMARY KEY,
+    gold_gram    DECIMAL(12,4) NOT NULL DEFAULT 0,
+    FOREIGN KEY (customer_id) REFERENCES customer(customer_id),
+    CHECK (gold_gram >= 0)
+);
+
+CREATE TABLE gold_transaction (
+    ref_no          VARCHAR(20) PRIMARY KEY,
+    account_no      INT NOT NULL,
+    txn_type        VARCHAR(4) NOT NULL,
+    gram            DECIMAL(12,4) NOT NULL,
+    price_id        INT NOT NULL,
+    price_per_gram  DECIMAL(12,2) NOT NULL,
+    employee_id     INT NOT NULL,
+    txn_time        TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (account_no)  REFERENCES account(account_no),
+    FOREIGN KEY (price_id)    REFERENCES gold_price(price_id),
+    FOREIGN KEY (employee_id) REFERENCES employee(employee_id),
+    CHECK (txn_type IN ('BUY', 'SELL')),
+    CHECK (gram > 0),
+    CHECK (price_per_gram > 0)
+);
+```
+
+Example: customer 1 sells 2 grams and the money goes to account 5001. All steps run in one database transaction.
+```sql
+START TRANSACTION;
+
+UPDATE gold_holding
+SET    gold_gram = gold_gram - 2
+WHERE  customer_id = 1 AND gold_gram >= 2;      -- 0 rows changed: not enough gold, ROLLBACK
+
+INSERT INTO gold_transaction (ref_no, account_no, txn_type, gram, price_id, price_per_gram, employee_id)
+SELECT 'G-1001', 5001, 'SELL', 2, price_id, price_per_gram, 11
+FROM   gold_price
+WHERE  effective_from <= CURRENT_TIMESTAMP
+ORDER  BY effective_from DESC
+LIMIT  1;                                       -- the latest price at this moment
+
+UPDATE account
+SET    balance = balance + (SELECT gram * price_per_gram
+                            FROM gold_transaction WHERE ref_no = 'G-1001')
+WHERE  account_no = 5001;
+
+COMMIT;
+```
+- A BUY is the reverse: take the money from `account` first (`balance >= 0` stops overspending), then add the grams to `gold_holding`.
+
+Points to note
+- Never overwrite the price in `gold_price`. Insert a new row, so the full price history stays.
+- `price_per_gram` is repeated in `gold_transaction` on purpose. It is a record of history, not careless redundancy.
+- `ref_no` is unique inside each table. Use different prefixes (such as `T-` and `G-`) so it is also unique across the bank.
+- MySQL enforces `CHECK` only from version 8.0.16. In older versions use a trigger.
+
+## 29. 5: DESCO System এ Customer Information, Prepaid Meter Information, Payment Information ও Complaint Records আছে। এদের জন্য একটি Database Schema অঙ্কন কর। *[Dhaka Electric Supply Company PLC Sub- Assistant Engineer (Computer) 15.05.2026]*
+
+Answer: (Answered in English, as required for IT topics.) The DESCO system needs four main tables: `Customer`, `PrepaidMeter`, `Payment` and `Complaint`. They are joined by primary keys (PK) and foreign keys (FK) as shown below.
+
+Schema diagram
+```
++----------------------+            +------------------------+
+| CUSTOMER             | 1        N | PREPAID_METER          |
++----------------------+------------+------------------------+
+| customer_id  (PK)    |    has     | meter_no      (PK)     |
+| name                 |            | customer_id   (FK)     |
+| nid                  |            | meter_type             |
+| phone                |            | tariff_category        |
+| email                |            | sanctioned_load_kw     |
+| address              |            | install_date           |
+| connection_type      |            | balance                |
++----------------------+            | status                 |
+        | 1                         +------------------------+
+        |                                   | 1
+        | makes                             | receives
+        | N                                 | N
++----------------------+            +------------------------+
+| COMPLAINT            |            | PAYMENT                |
++----------------------+            +------------------------+
+| complaint_id (PK)    |            | payment_id    (PK)     |
+| customer_id  (FK)    |            | meter_no      (FK)     |
+| meter_no     (FK)    |            | amount                 |
+| category             |            | method                 |
+| description          |            | token_no               |
+| complaint_date       |            | units_kwh              |
+| status               |            | payment_date           |
+| resolved_date        |            +------------------------+
++----------------------+
+```
+
+Relationships
+
+| Relation | Type | How it is joined |
+|---|---|---|
+| Customer - PrepaidMeter | 1 : N (one customer can have many meters) | `customer_id` in PrepaidMeter |
+| PrepaidMeter - Payment | 1 : N (one meter is recharged many times) | `meter_no` in Payment |
+| Customer - Complaint | 1 : N (one customer can complain many times) | `customer_id` in Complaint |
+| PrepaidMeter - Complaint | 1 : N, optional (a complaint may be about a meter) | `meter_no` in Complaint, can be NULL |
+
+The same schema in SQL
+```sql
+CREATE TABLE Customer (
+    customer_id     INT PRIMARY KEY,
+    name            VARCHAR(100) NOT NULL,
+    nid             VARCHAR(17) UNIQUE,
+    phone           VARCHAR(15) NOT NULL,
+    email           VARCHAR(100),
+    address         VARCHAR(200) NOT NULL,
+    connection_type VARCHAR(20)
+);
+
+CREATE TABLE PrepaidMeter (
+    meter_no           VARCHAR(20) PRIMARY KEY,
+    customer_id        INT NOT NULL,
+    meter_type         VARCHAR(20),
+    tariff_category    VARCHAR(20),
+    sanctioned_load_kw DECIMAL(6,2),
+    install_date       DATE,
+    balance            DECIMAL(10,2) DEFAULT 0,
+    status             VARCHAR(15) DEFAULT 'Active',
+    FOREIGN KEY (customer_id) REFERENCES Customer(customer_id)
+);
+
+CREATE TABLE Payment (
+    payment_id   INT PRIMARY KEY,
+    meter_no     VARCHAR(20) NOT NULL,
+    amount       DECIMAL(10,2) NOT NULL CHECK (amount > 0),
+    method       VARCHAR(20),
+    token_no     VARCHAR(30) UNIQUE,
+    units_kwh    DECIMAL(8,2),
+    payment_date DATETIME NOT NULL,
+    FOREIGN KEY (meter_no) REFERENCES PrepaidMeter(meter_no)
+);
+
+CREATE TABLE Complaint (
+    complaint_id   INT PRIMARY KEY,
+    customer_id    INT NOT NULL,
+    meter_no       VARCHAR(20),
+    category       VARCHAR(50),
+    description    VARCHAR(500),
+    complaint_date DATETIME NOT NULL,
+    status         VARCHAR(15) DEFAULT 'Open',
+    resolved_date  DATETIME,
+    FOREIGN KEY (customer_id) REFERENCES Customer(customer_id),
+    FOREIGN KEY (meter_no) REFERENCES PrepaidMeter(meter_no)
+);
+```
+
+Points to note
+- `Payment` does not need `customer_id`. We can find the customer through `meter_no`. This avoids storing the same fact twice (3NF).
+- The foreign key always goes to the "many" side.
+- Create the tables in this order: Customer, PrepaidMeter, Payment, Complaint, because a foreign key needs its parent table first.
+
+## 30. Assume we have the following application that models soccer teams, the games they play, and the players in each team. In the design, we want to capture the following: *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 (ET: N/A)]*
+
+- We have a set of teams, each team has an ID (unique identifier), name, main stadium, and to which city this team belongs.
+- Each team has many players, and each player belongs to one team. Each player has a number (unique identifier), name, DOB, start year, and shirt number that he uses.
+- Teams play matches, in each match there is a host team and a guest team. The match takes place in the stadium of the host team.
+- For each match we need to keep track of the following: the date on which the game is played, the final result of the match and the players participated in the match. For each player, how many goals he scored, whether or not he took yellow card, and whether or not he took red card.
+
+Design an ER diagram to capture the above requirements. Make sure cardinalities and primary keys are clear.
+
+Answer: The design has three entity sets (TEAM, PLAYER, MATCH) and four relationships (Belongs to, Hosts, Visits, Participates). The goals and cards are attributes of the Participates relationship, because they depend on both the player and the match.
+
+Entities and primary keys
+
+| Entity | Attributes (primary key in bold) |
+|---|---|
+| TEAM | **Team_ID**, Name, Main_Stadium, City |
+| PLAYER | **Player_Number**, Name, DOB, Start_Year, Shirt_Number |
+| MATCH | **Match_ID**, Match_Date, Host_Score, Guest_Score |
+
+- The question gives no key for a match, so Match_ID is added. (Host team + date would also work, because a team plays at most one match a day.)
+- The final result is stored as two numbers, Host_Score and Guest_Score.
+
+ER diagram
+```
+                 +-----------------------+
+                 |         TEAM          |
+                 |-----------------------|
+                 | Team_ID (PK)          |
+                 | Name                  |
+                 | Main_Stadium          |
+                 | City                  |
+                 +-----------------------+
+                   | 1       | 1      | 1
+                   |         |        |
+             <Belongs to>  <Hosts>  <Visits>
+                   |         |        |
+                   | N       | N      | N
+ +--------------------+    +-----------------------+
+ |       PLAYER       |    |         MATCH         |
+ |--------------------|    |-----------------------|
+ | Player_Number (PK) |    | Match_ID (PK)         |
+ | Name               |    | Match_Date            |
+ | DOB                |    | Host_Score            |
+ | Start_Year         |    | Guest_Score           |
+ | Shirt_Number       |    |                       |
+ +--------------------+    +-----------------------+
+           | M                        | N
+           |                          |
+           +------<Participates>------+
+                        |
+         Goals, Yellow_Card, Red_Card
+```
+
+Relationships and cardinalities
+
+| Relationship | Between | Cardinality | Meaning |
+|---|---|---|---|
+| Belongs to | TEAM and PLAYER | 1 : N | A team has many players; each player belongs to exactly one team |
+| Hosts | TEAM and MATCH | 1 : N | A team hosts many matches; each match has exactly one host team |
+| Visits | TEAM and MATCH | 1 : N | A team is the guest in many matches; each match has exactly one guest team |
+| Participates | PLAYER and MATCH | M : N | A player plays in many matches; a match has many players |
+
+- PLAYER has total participation in Belongs to, and MATCH has total participation in Hosts and Visits. In Chen's notation these sides are drawn with a double line.
+- Participates has three attributes: Goals (a number), Yellow_Card (yes/no) and Red_Card (yes/no).
+
+Tables made from the diagram
+```
+Team   (Team_ID PK, Name, Main_Stadium, City)
+Player (Player_Number PK, Name, DOB, Start_Year, Shirt_Number,
+        Team_ID FK -> Team)
+Match  (Match_ID PK, Match_Date, Host_Score, Guest_Score,
+        Host_Team_ID FK -> Team, Guest_Team_ID FK -> Team)
+Participates (Player_Number FK -> Player, Match_ID FK -> Match,
+        Goals, Yellow_Card, Red_Card,
+        PRIMARY KEY (Player_Number, Match_ID))
+```
+
+Points to note
+- The stadium is not stored in MATCH. The match is always played in the host team's stadium, so it comes from TEAM through Hosts. Storing it again would be redundant.
+- Shirt_Number is not a key: two players of different teams can both wear number 10.
+- Rules such as "the host and the guest must be different teams" cannot be shown in the diagram; write them as a constraint (Host_Team_ID <> Guest_Team_ID).
+
+# Normalization & Database Design (25)
+
+## Normalization Concepts (1NF/2NF/3NF/BCNF, Functional Dependency) (24)
 
 ### 1. What is Normalization? How do 1NF and 2NF work in a database? Give examples. *[Senior Officer (IT) (Job ID: 10225) 22.05.2026 (ET: N/A)]*
 
@@ -13111,7 +14843,7 @@ Answer:
 
     - The next step is `2NF`, which removes partial dependency on a composite key.
 
-### 16. (b) What is normalization? Why is it needed? *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CMPCT 895 (ET: N/A)]*
+### 16. (b) What is normalization? Why is it needed? *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CMPCT 895 (ET: N/A)], [Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
 
 Answer:
 
@@ -13666,6 +15398,113 @@ Answer: The properties a database gains from normalisation are the guarantees th
 
     - The practical conclusion: aim for a decomposition that is `lossless` above all, `dependency-preserving` where possible, and normalised to `3NF or BCNF`.
 
+### 23. A relation R(A, B, C) is decomposed into R1(A, B) and R2(B, C). Explain whether the decomposition is lossless and describe the conditions required for a lossless join decomposition. *[Combined Bank Assistant Database Administrator 08.05.2026]*
+
+Answer: The decomposition of R(A, B, C) into R1(A, B) and R2(B, C) is lossless only if the common attribute B is a key of at least one of the two parts, that is, if `B → C` or `B → A` holds. No functional dependency is given in the question, so the decomposition is not guaranteed to be lossless; it can be lossy.
+
+What lossless join means
+- A decomposition is `lossless` when we can join the smaller tables back (`R1 ⋈ R2`) and get exactly the original table R, with no extra (spurious) rows and no missing rows.
+- If the join gives extra rows, the decomposition is `lossy`: we have lost the information of which values really belonged together.
+
+Conditions for a lossless join decomposition (R into R1 and R2)
+- Condition 1: `R1 ∪ R2 = R` (every attribute of R appears in R1 or R2).
+- Condition 2: `R1 ∩ R2 ≠ ∅` (the two parts must share at least one attribute).
+- Condition 3: the common attributes must be a super key of R1 or of R2:
+```
+   (R1 ∩ R2) → R1    or    (R1 ∩ R2) → R2
+```
+
+Apply it to this question
+```
+   R1 ∩ R2 = {A, B} ∩ {B, C} = {B}
+
+   Lossless if   B → AB   (B → A)    or    B → BC   (B → C)
+```
+- If `B → C` holds (for example, B = DeptID and C = DeptName), then B is a key of R2 and the decomposition is lossless.
+- If neither `B → A` nor `B → C` holds, the decomposition is lossy.
+
+Example of a lossy case (no dependency on B)
+```
+   R (A, B, C)          R1 (A, B)     R2 (B, C)
+   1   x   p            1   x         x   p
+   2   x   q            2   x         x   q
+
+   R1 ⋈ R2 on B:
+   1   x   p    (original)
+   1   x   q    (spurious)
+   2   x   p    (spurious)
+   2   x   q    (original)
+```
+The join gives 4 rows instead of the original 2, so information is lost.
+
+Example of a lossless case (`B → C` holds)
+```
+   R (A, B, C)          R1 (A, B)     R2 (B, C)
+   1   x   p            1   x         x   p
+   2   x   p            2   x
+   3   y   q            3   y         y   q
+
+   R1 ⋈ R2 on B gives back exactly (1,x,p), (2,x,p), (3,y,q)
+```
+
+Points to note
+- Lossless join is a must for every decomposition in normalization; dependency preservation is desirable but not always possible (for example in some BCNF splits).
+- "Lossy" does not mean rows are lost; it means extra wrong rows appear after the join.
+
+### 24. 8 (d) Compare and contrast among the following normalization: 8 *[46th BCS Computer Science (971) (ET: BPSC)]*
+
+**2NF, 3NF and BCNF.**
+
+Answer: 2NF, 3NF and BCNF are steps of normalization. 2NF removes partial dependency, 3NF removes transitive dependency, and BCNF goes further: every determinant must be a candidate key (super key). Each one is stricter than the one before: BCNF ⊂ 3NF ⊂ 2NF.
+
+Key terms
+- Functional dependency `X → Y`: the value of `X` decides the value of `Y`.
+- Prime attribute: an attribute that is part of some candidate key.
+- Partial dependency: a non-prime attribute depends on only part of a composite key.
+- Transitive dependency: a non-prime attribute depends on another non-prime attribute (`A → B → C`).
+
+The three forms
+- 2NF: the table is in 1NF and no non-prime attribute depends on part of a candidate key.
+- 3NF: the table is in 2NF and no non-prime attribute depends transitively on a key. Formal test: for every `X → Y`, `X` is a super key or `Y` is a prime attribute.
+- BCNF: for every non-trivial `X → Y`, `X` must be a super key. The "or `Y` is prime" escape of 3NF is removed.
+
+Examples
+
+2NF violation: `Enrol(StudentID, CourseID, StudentName, Grade)`, key `(StudentID, CourseID)`
+- `StudentID → StudentName` is a partial dependency.
+- Fix: `Student(StudentID, StudentName)` and `Enrol(StudentID, CourseID, Grade)`.
+
+3NF violation: `Employee(EmpID, DeptID, DeptName)`, key `EmpID`
+- `EmpID → DeptID → DeptName` is transitive.
+- Fix: `Employee(EmpID, DeptID)` and `Department(DeptID, DeptName)`.
+
+In 3NF but not BCNF: `Teach(Student, Subject, Teacher)`
+- Each teacher teaches one subject: `Teacher → Subject`. Candidate keys: `(Student, Subject)` and `(Student, Teacher)`.
+- All attributes are prime, so it is in 3NF. But `Teacher` is not a super key, so it breaks BCNF.
+- Fix: `TeacherSubject(Teacher, Subject)` and `StudentTeacher(Student, Teacher)`.
+
+Compare and contrast
+
+| Point | 2NF | 3NF | BCNF |
+|---|---|---|---|
+| Pre-condition | In 1NF | In 2NF | In 3NF |
+| Removes | Partial dependency | Transitive dependency | Any dependency whose left side is not a super key |
+| Rule for `X → Y` | Non-prime `Y` must depend on the whole key | `X` is a super key OR `Y` is prime | `X` must be a super key |
+| Strictness | Weakest of the three | Medium | Strongest |
+| Redundancy left | Can still be high | Small | Least (for functional dependencies) |
+| Lossless decomposition | Always possible | Always possible | Always possible |
+| Dependency preservation | Always possible | Always possible | Not always possible |
+| Matters when | Composite primary key exists | Non-key attributes depend on each other | Several overlapping candidate keys |
+
+Similarities
+- All three aim to reduce redundancy and the insert, update and delete anomalies.
+- All are achieved by splitting (decomposing) a table without losing information.
+- If a table has a single-attribute key, it is automatically in 2NF.
+
+Points to note
+- Every BCNF table is in 3NF, and every 3NF table is in 2NF, but not the other way round.
+- In practice, most designs stop at 3NF because BCNF may lose some dependencies.
+
 ## Off-topic / Misplaced (duplicate ER-diagram question) (1)
 
 ### 1. (a) Draw an E-R diagram of a Library Management System. Where *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 BTBX 74 (ET: BPSC)]*
@@ -13722,7 +15561,7 @@ Answer:
     - `BOOK` to `BOOK_COPY`: One-to-Many (1:N) relationship (each book ISBN possesses multiple physical copies).
     - `BOOK_COPY` to `MEMBER` via `LOAN`: Many-to-Many resolved through loan issue records.
 
-# SQL Commands (DDL, DML, DCL, TCL) (19)
+# SQL Commands (DDL, DML, DCL, TCL) (25)
 
 ## 1. Example Query of DDL, DML, DCL. *[BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
 
@@ -14591,7 +16430,276 @@ Points to note
 - TCL exists precisely because DML is **not** auto-committed — a bank transfer must either finish both updates or neither.
 - Easy way to remember: DDL = the **container**, DML = the **contents**, DCL = the **keys to the door**.
 
-# Transaction Management & ACID Properties (17)
+## 20. What is the purpose of the SELECT command in SQL? *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: The `SELECT` command is used to read (retrieve) data from one or more tables of a database. It returns the rows and columns we ask for as a new temporary table called the `result set`, and it never changes the stored data.
+
+In simple words: `SELECT` is the "ask a question" command of SQL. We tell the database which columns we want, from which table, and which rows. The database answers with a table of results.
+
+Basic syntax
+```sql
+SELECT column1, column2
+FROM table_name
+WHERE condition;
+```
+- `SELECT` names the columns we want (`*` means all columns).
+- `FROM` names the table.
+- `WHERE` (optional) keeps only the rows that match a condition.
+
+What SELECT is used for
+- Choose columns: show only `name` and `salary`, not the whole table.
+- Choose rows: `WHERE dept = 'IT'` keeps only IT staff.
+- Sort the output: `ORDER BY salary DESC`.
+- Summarise data: `COUNT`, `SUM`, `AVG`, `MAX`, `MIN` with `GROUP BY`; `HAVING` filters the groups.
+- Remove repeated values: `SELECT DISTINCT dept`.
+- Combine related tables: `JOIN`.
+- Calculate new values: `SELECT salary * 12 AS yearly_salary`.
+
+Example
+
+Table `employees`:
+
+| emp_id | name | dept | salary |
+|---|---|---|---|
+| 1 | Rahim | IT | 50000 |
+| 2 | Karim | HR | 40000 |
+| 3 | Salma | IT | 60000 |
+
+```sql
+SELECT name, salary
+FROM employees
+WHERE dept = 'IT'
+ORDER BY salary DESC;
+```
+
+Output (result set):
+
+| name | salary |
+|---|---|
+| Salma | 60000 |
+| Rahim | 50000 |
+
+The table itself is unchanged. `SELECT` only showed us part of it.
+
+Points to note
+- `SELECT` is the DQL (Data Query Language) command. Many textbooks list it under DML, so both answers are seen in exams.
+- It is read-only. To add, change or remove rows we use `INSERT`, `UPDATE` and `DELETE`.
+- `SELECT *` is fine for a quick look, but in real programs name the columns you need. It is faster and clearer.
+- The clauses are written in the order `SELECT`, `FROM`, `WHERE`, `GROUP BY`, `HAVING`, `ORDER BY`. But the database works out `FROM` and `WHERE` first and `SELECT` later. So a column alias made in `SELECT` cannot be used in `WHERE`.
+- A user needs the `SELECT` permission on a table to read it. The admin gives it with `GRANT SELECT ON employees TO user_name;`.
+
+## 21. What is the input/output of an aggregate function? *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: An aggregate function takes a set (column) of values from many rows as its input and returns one single value as its output. For example, `SUM(salary)` reads the salary of every row and returns one total.
+
+In simple words
+- Normal (scalar) functions work row by row: one input row gives one output value.
+- Aggregate functions work on a group of rows: many inputs give one summary result.
+- With `GROUP BY`, the function returns one value for each group.
+
+Common aggregate functions
+
+| Function | Input | Output |
+|---|---|---|
+| `COUNT(*)` | all rows | number of rows |
+| `COUNT(col)` | values of a column | number of non-NULL values |
+| `SUM(col)` | numeric values | total |
+| `AVG(col)` | numeric values | average |
+| `MIN(col)` | values | smallest value |
+| `MAX(col)` | values | largest value |
+
+Example
+```
+Employee
++----+-------+--------+
+| id | dept  | salary |
++----+-------+--------+
+|  1 | IT    | 50000  |
+|  2 | IT    | 60000  |
+|  3 | HR    | 40000  |
++----+-------+--------+
+
+SELECT SUM(salary) FROM Employee;
+-> 150000                       (3 values in, 1 value out)
+
+SELECT dept, AVG(salary) FROM Employee GROUP BY dept;
+-> IT  55000
+-> HR  40000                    (one value per group)
+```
+
+Points to note
+- Aggregate functions ignore NULL values; only `COUNT(*)` counts every row.
+- On an empty set, `COUNT` returns 0 and the others return NULL.
+- A condition on an aggregate result goes in `HAVING`, not in `WHERE`.
+
+## 22. 2 (b) SQL commands are mainly classified into some categories such as DDL; DML; DCL. Your task is to group the following commands into above mentioned categories. *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+GRANT, CREATE, UPDATE, DROP, ALTER, DELETE, TRUNCATE, REVOKE, COMMENT, RENAME, INSERT5 marks
+
+Answer: DDL (Data Definition Language) commands build or change the structure of the database. DML (Data Manipulation Language) commands work on the rows inside the tables. DCL (Data Control Language) commands give or take back access rights.
+
+| Category | Commands from the list |
+|---|---|
+| DDL | CREATE, ALTER, DROP, TRUNCATE, COMMENT, RENAME |
+| DML | INSERT, UPDATE, DELETE |
+| DCL | GRANT, REVOKE |
+
+What each command does
+
+| Command | Category | Work |
+|---|---|---|
+| CREATE | DDL | Makes a new table, view, index or database |
+| ALTER | DDL | Changes a table, for example adds a column |
+| DROP | DDL | Removes the whole table (structure and data) |
+| TRUNCATE | DDL | Removes all rows at once but keeps the table |
+| COMMENT | DDL | Saves a note about a table or column in the data dictionary |
+| RENAME | DDL | Changes the name of a table |
+| INSERT | DML | Adds new rows |
+| UPDATE | DML | Changes values in existing rows |
+| DELETE | DML | Removes selected rows (with `WHERE`) or all rows |
+| GRANT | DCL | Gives a permission to a user |
+| REVOKE | DCL | Takes a permission back from a user |
+
+Example
+```sql
+CREATE TABLE food (id INT PRIMARY KEY, name VARCHAR(30));   -- DDL
+INSERT INTO food VALUES (1, 'Rice');                        -- DML
+UPDATE food SET name = 'Fine Rice' WHERE id = 1;            -- DML
+GRANT SELECT ON food TO rahim;                              -- DCL
+REVOKE SELECT ON food FROM rahim;                           -- DCL
+```
+
+Points to note
+- TRUNCATE is the common trap. It removes rows like DELETE, but it is DDL: it takes no `WHERE`, and in Oracle and MySQL it commits by itself, so a normal ROLLBACK cannot undo it.
+- DELETE is DML, so it can be rolled back before COMMIT.
+- Oracle's own manual lists GRANT and REVOKE under DDL. The question asks for three groups, so in the exam they go under DCL.
+
+## 23. 1. (b) SQL এর ক্ষেত্রে DDL বলতে কি বুঝায়? DDL এর ৩ টি SQL কমান্ডের নাম লিখুন। *[EGCB Sub-Assistant Engineer (ICT) 2022 (ET: BUET)]*
+
+Answer: (Answered in English, as required for IT topics.) DDL means Data Definition Language. It is the part of SQL that creates, changes and removes the structure of database objects such as tables, views and indexes. Three DDL commands are `CREATE`, `ALTER` and `DROP`.
+
+In simple words: DDL works on the table itself, not on the rows inside it. It decides which columns a table has, what data type each column uses, and which rules (constraints) it follows.
+
+Three DDL commands
+
+| Command | Work | Example |
+|---|---|---|
+| `CREATE` | Makes a new object | `CREATE TABLE Student (...);` |
+| `ALTER` | Changes an existing object | `ALTER TABLE Student ADD email VARCHAR(50);` |
+| `DROP` | Removes the object with all its data | `DROP TABLE Student;` |
+
+Example
+```sql
+CREATE TABLE Student (
+    roll  INT PRIMARY KEY,
+    name  VARCHAR(50) NOT NULL
+);
+
+ALTER TABLE Student ADD email VARCHAR(50);
+
+DROP TABLE Student;
+```
+- After `CREATE`, the table has 2 columns: `roll` and `name`.
+- After `ALTER`, it has 3 columns: `roll`, `name` and `email`.
+- After `DROP`, the table no longer exists.
+
+Points to note
+- `TRUNCATE` (removes all rows, keeps the structure) and `RENAME` are also DDL commands. Any three of these can be written.
+- `INSERT`, `UPDATE` and `DELETE` are not DDL. They change rows, so they are DML.
+- In Oracle and MySQL a DDL command commits automatically, so it cannot be undone with `ROLLBACK`.
+
+## 24. Which one is a DCL command? (INSERT, GRANT, SELECT) *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: `GRANT` is the DCL command. `INSERT` is DML and `SELECT` is DQL (often counted under DML).
+
+DCL (Data Control Language) controls who may do what in the database. It has two main commands:
+- `GRANT`: gives a privilege to a user or role.
+- `REVOKE`: takes a privilege back.
+
+Example
+
+```sql
+GRANT SELECT, INSERT ON Employee TO rahim;
+REVOKE INSERT ON Employee FROM rahim;
+```
+
+| Command | Group | Job |
+|---|---|---|
+| `INSERT` | DML (Data Manipulation Language) | Adds new rows |
+| `GRANT` | DCL (Data Control Language) | Gives permissions |
+| `SELECT` | DQL / DML | Reads data |
+
+Points to note
+- Other groups: DDL (`CREATE`, `ALTER`, `DROP`, `TRUNCATE`) and TCL (`COMMIT`, `ROLLBACK`, `SAVEPOINT`).
+- Some systems such as SQLite have no DCL, because they have no user accounts.
+
+## 25. ২ (খ) কুয়েরি ল্যাংগুয়েজ বলতে কী বুঝেন? SQL এর Clause কয়টি ও কী কী বর্ণনা করুন। *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+Answer: (Answered in English, as required for IT topics.) A query language is a computer language used to ask a database for data and to change that data. SQL (Structured Query Language) is the most used one. A SQL query has six main clauses: `SELECT`, `FROM`, `WHERE`, `GROUP BY`, `HAVING` and `ORDER BY`.
+
+Query language
+- With a query language the user writes a request (a query), and the DBMS finds the answer.
+- A non-procedural (declarative) language says only what data is needed. SQL is like this.
+- A procedural language also says how to get it, step by step. Relational algebra is like this.
+
+What a clause is: a clause is one part of a SQL statement that starts with a keyword and does one job.
+
+| Clause | Work | Needed? |
+|---|---|---|
+| `SELECT` | Tells which columns to show | Yes |
+| `FROM` | Tells which table the data comes from | Yes, when data is read from a table |
+| `WHERE` | Keeps only the rows that match a condition | Optional |
+| `GROUP BY` | Makes groups of rows that have the same value | Optional |
+| `HAVING` | Keeps only the groups that match a condition | Optional |
+| `ORDER BY` | Sorts the result (`ASC` or `DESC`) | Optional |
+
+Example table `Employee`
+
+| id | name | dept | salary |
+|---|---|---|---|
+| 1 | Rahim | IT | 40000 |
+| 2 | Karim | IT | 50000 |
+| 3 | Salma | HR | 30000 |
+| 4 | Nila | HR | 35000 |
+| 5 | Jamal | Accounts | 15000 |
+
+One query with all six clauses
+```sql
+SELECT   dept, AVG(salary) AS avg_salary
+FROM     Employee
+WHERE    salary > 20000
+GROUP BY dept
+HAVING   AVG(salary) > 30000
+ORDER BY avg_salary DESC;
+```
+
+Step by step
+- `FROM` takes the 5 rows of `Employee`.
+- `WHERE` removes Jamal (15000 is not more than 20000). 4 rows stay.
+- `GROUP BY` makes two groups: IT (40000, 50000) and HR (30000, 35000).
+- `HAVING` checks the averages: IT 45000 and HR 32500. Both are more than 30000, so both stay.
+- `SELECT` shows the department and its average.
+- `ORDER BY` puts the bigger average first.
+
+Result
+
+| dept | avg_salary |
+|---|---|
+| IT | 45000 |
+| HR | 32500 |
+
+Order of writing and order of working
+```
+Written : SELECT -> FROM -> WHERE -> GROUP BY -> HAVING -> ORDER BY
+Works   : FROM -> WHERE -> GROUP BY -> HAVING -> SELECT -> ORDER BY
+```
+
+Points to note
+- `WHERE` filters rows before grouping. `HAVING` filters groups after grouping.
+- An aggregate function such as `AVG()` cannot be written in `WHERE`.
+- Some books count more clauses, such as `LIMIT` / `TOP`, `DISTINCT` and `JOIN ... ON`. The six above are the standard main ones, so write these in the exam.
+
+# Transaction Management & ACID Properties (23)
 
 ## 1. A banking transaction debits money from one account but fails to credit it to the recipient's account. Which ACID property is violated, and how can the database system handle this situation to ensure transaction consistency? *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
@@ -15281,7 +17389,7 @@ Answer: The SQL statements that end a transaction are `COMMIT` and `ROLLBACK`. `
     - Many client tools run in `autocommit` mode, where every statement is its own transaction. Explicit `BEGIN` turns that off for the duration.
     - After `COMMIT` there is no way back, which is why an important change should be verified with a `SELECT` while the transaction is still open.
 
-## 14. Describe Database ACID properties. *[RAKUB Assistant Database Administrator 2020 CMPCT 1012 (ET: E-Zone)]*
+## 14. Describe Database ACID properties. *[RAKUB Assistant Database Administrator 2020 CMPCT 1012 (ET: E-Zone)], [Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 (ET: CTI)]*
 
 Answer: A `transaction` is one logical unit of work — a group of SQL statements that must succeed or fail together. `ACID` is the set of four properties the DBMS guarantees for every transaction.
 
@@ -15390,7 +17498,7 @@ Answer: Part 1 — the ACID properties
 
    *A **deadlock** occurs when transaction T1 holds a lock on A and wants B, while T2 holds B and wants A — a cycle in the **wait-for graph**, and neither can proceed. Handling it: **prevention** (wait-die / wound-wait ordering), **avoidance** (timestamps), or **detection and recovery** — build the wait-for graph, find the cycle, and abort the cheapest victim. (Diagram: GeeksforGeeks, "Deadlock in DBMS".)*
 
-## 16. Describe the ACID properties of database. *[Bangladesh Development Bank Senior Officer (IT) 2017 CMPCT 1219 (ET: N/A)]*
+## 16. Describe the ACID properties of database. *[Bangladesh Development Bank Senior Officer (IT) 2017 CMPCT 1219 (ET: N/A)], [Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
 
 Answer: A `transaction` is one logical unit of work whose statements must all succeed or all fail. `ACID` is the four guarantees a DBMS gives every transaction, proposed by Härder and Reuter in 1983.
 
@@ -15460,7 +17568,290 @@ Answer:
 
    *ACID is what distinguishes a database from a file. A file system will happily leave you with half a write; a transactional database will not. (Diagram: GeeksforGeeks, "ACID Properties in DBMS".)*
 
-# Relational Data Model & ER Relationships (14)
+## 18. When does a Deadlock occur and how do you prevent it in a database? *[Sonali and Developement Bank Senior Officer (IT) 03.11.2020]*
+
+Answer: A deadlock occurs when two or more transactions each hold a lock that the other one needs, so they all wait forever. We prevent it by breaking one of its four conditions, for example by taking locks in a fixed order, by the timestamp schemes `Wait-Die` and `Wound-Wait`, or by lock timeouts.
+
+What a deadlock is
+
+A `transaction` locks a row or a table before it changes it. Another transaction must wait for that `lock`. A `deadlock` is a closed circle of waiting: nobody can move, so no transaction can finish.
+
+Example
+
+```
+T1 (transfer)                      T2 (loan update)
+LOCK Account row   -> granted
+                                   LOCK Loan row     -> granted
+request LOCK Loan  -> waits for T2
+                                   request LOCK Account -> waits for T1
+
+T1 waits for T2, T2 waits for T1  =  DEADLOCK
+```
+
+When it occurs: all four conditions hold at the same time
+- `Mutual exclusion`: a lock can be held by only one transaction at a time.
+- `Hold and wait`: a transaction keeps the locks it has and asks for more.
+- `No preemption`: the system cannot take a lock away from a transaction by force.
+- `Circular wait`: T1 waits for T2, T2 waits for T3, ... and the last one waits for T1.
+
+If even one condition is missing, a deadlock cannot happen. Prevention works by breaking one of them.
+
+How to prevent it
+
+| Method | How it works | Condition it breaks |
+|---|---|---|
+| Lock ordering | Every transaction locks items in the same fixed order (for example always Account, then Loan) | Circular wait |
+| Lock everything at the start | A transaction gets all its locks before it begins, or gets none | Hold and wait |
+| `Wait-Die` (non-preemptive) | Each transaction gets a timestamp. An older transaction may wait for a younger one. A younger one that asks for an older one's lock "dies": it is rolled back and restarted later with the same timestamp | Circular wait |
+| `Wound-Wait` (preemptive) | An older transaction "wounds" a younger lock holder: the younger one is rolled back. A younger transaction that asks for an older one's lock waits | No preemption |
+| Lock timeout | A transaction that waits longer than a set time is rolled back | Breaks the endless wait |
+
+In both timestamp schemes the younger transaction is the one rolled back. It keeps its old timestamp when it restarts, so it gets older and finally gets its turn (no `starvation`).
+
+Detection and recovery (what real DBMSs mostly do)
+
+![A deadlock in a DBMS, where two transactions each hold a lock the other needs and both wait forever, shown as a cycle in the wait-for graph](images/deadlock-dbms.png)
+
+*Two transactions each hold one item and wait for the other's item. In the wait-for graph this is a cycle, which means deadlock.*
+
+- The DBMS draws a `wait-for graph`: one node per transaction, and an edge Ti -> Tj when Ti waits for a lock held by Tj.
+- A cycle in this graph means a deadlock.
+- The DBMS picks a `victim` (usually the transaction that has done the least work), rolls it back and frees its locks. The others then continue. The application should catch the error and retry.
+
+Points to note
+- Keep transactions short and lock as few rows as possible. Short transactions hold locks for less time, so deadlocks become rare.
+- Do not mix up the two schemes: Wait-Die = "old waits for young"; Wound-Wait = "young waits for old".
+- Deadlock is not the same as starvation. In starvation one transaction keeps losing its turn; in a deadlock nobody can move.
+
+## 19. Why is "Atomicity" specifically critical for an Inter-Bank Fund Transfer? *[Combined Bank Assistant Engineer (IT) / AME 24.01.2026]*
+
+Answer: Atomicity means a transaction is "all or nothing": either every step of it is done, or none of it is done. In an inter-bank fund transfer, money is debited from one account and credited to another. Atomicity makes sure money is never taken from the sender without reaching the receiver, so no money is lost or created.
+
+![The four ACID properties of a DBMS transaction: Atomicity means all or nothing, Consistency means a valid state is kept, Isolation means transactions do not affect each other, Durability means changes are permanent after commit](images/acid-properties.webp)
+
+*Atomicity is the "A" of ACID: the transaction runs completely or not at all.*
+
+What happens in a transfer
+```
+   Transfer 10,000 Tk from Bank A (Karim) to Bank B (Rahim)
+
+   BEGIN TRANSACTION
+      Step 1: Debit  Karim's account at Bank A   -10,000
+      Step 2: Credit Rahim's account at Bank B   +10,000
+   COMMIT        <- only if both steps succeed
+   ROLLBACK      <- if any step fails, undo Step 1 too
+```
+
+Why it is critical
+- Two separate updates: a transfer is at least two writes, often in two different banks' systems. A failure can happen between them (power cut, network drop, server crash, insufficient balance check at the other end).
+- No lost money: without atomicity, Step 1 can finish while Step 2 fails. Karim loses 10,000 Tk and Rahim gets nothing.
+- No created money: if only the credit happens, the bank pays money that was never taken from anyone.
+- Correct total: atomicity keeps the total money of both accounts the same before and after the transfer. This supports the Consistency property.
+- Trust and law: banks must give customers and regulators an exact record. A half-finished transfer causes complaints, reconciliation work and audit problems.
+
+How the system makes it atomic
+- `ROLLBACK`: the DBMS keeps an undo log. If any step fails, it uses the log to undo all finished steps.
+- `COMMIT`: changes become final only when every step succeeds.
+- Across two banks: the systems use a protocol such as `two-phase commit` (2PC) or a clearing/settlement switch, so both banks either commit or both cancel.
+
+Points to note
+- Atomicity is about "all or nothing". Do not confuse it with Isolation (transactions running at the same time do not disturb each other).
+- After a crash, the recovery system rolls back any transaction that did not commit.
+
+## 20. What does the Consistency property in ACID guarantee during a bank fund transfer transaction? You are designing the schema for a Savings_Accounts table. Write the specific SQL constraint clause to ensure that the current_balance column can never drop below zero. *[Combined Bank Assistant Engineer (IT) / AME 08.05.2026]*
+
+Answer: Consistency guarantees that a transaction moves the database from one valid state to another valid state: after the fund transfer, every rule (constraint) of the database still holds and the total money is unchanged. The constraint for the balance is `CHECK (current_balance >= 0)`.
+
+Part 1: Consistency in a fund transfer
+- Consistency means a transaction must never leave the data breaking any rule: `CHECK`, `NOT NULL`, `UNIQUE`, `PRIMARY KEY`, `FOREIGN KEY`, triggers, and business rules.
+- Example: transfer 5,000 Tk from account A to account B.
+
+```
+ Before:  A = 20,000   B = 10,000   Total = 30,000
+ Debit A: A = 15,000
+ Credit B:              B = 15,000
+ After:   A = 15,000   B = 15,000   Total = 30,000   (same total = consistent)
+```
+
+- If a step would break a rule (for example A has only 3,000 Tk and the debit makes it -2,000), the DBMS rejects the statement and the whole transaction is rolled back. The database stays in its old valid state.
+- Consistency works together with Atomicity (all steps or none) and Isolation (other transactions do not see half-done work).
+
+Part 2: SQL constraint so the balance never goes below zero
+
+```sql
+CREATE TABLE Savings_Accounts (
+    account_id      INT PRIMARY KEY,
+    customer_name   VARCHAR(100) NOT NULL,
+    current_balance DECIMAL(15,2) NOT NULL,
+    CONSTRAINT chk_balance_non_negative CHECK (current_balance >= 0)
+);
+```
+
+The specific clause is:
+
+```sql
+CONSTRAINT chk_balance_non_negative CHECK (current_balance >= 0)
+```
+
+For an existing table:
+
+```sql
+ALTER TABLE Savings_Accounts
+ADD CONSTRAINT chk_balance_non_negative CHECK (current_balance >= 0);
+```
+
+What happens in a transfer
+
+```sql
+BEGIN TRANSACTION;
+UPDATE Savings_Accounts SET current_balance = current_balance - 5000 WHERE account_id = 101;
+UPDATE Savings_Accounts SET current_balance = current_balance + 5000 WHERE account_id = 202;
+COMMIT;
+```
+
+- If account 101 has less than 5,000 Tk, the first `UPDATE` fails with a CHECK constraint violation, and the transaction is rolled back. No money is lost or created.
+
+Points to note
+- `NOT NULL` is added too, because a NULL balance would pass the CHECK (a CHECK only fails when the condition is FALSE, not UNKNOWN).
+- Naming the constraint (`chk_balance_non_negative`) makes the error message clear and makes it easy to drop or change later.
+- Older MySQL versions (before 8.0.16) parsed but ignored CHECK; MySQL 8.0.16+ enforces it.
+
+## 21. Consider a concurrent transaction schedule involving two data items, X and Y: *[Combined Bank Assistant Programmer 22.05.2026]*
+
+Transaction 1 (T1): Read(X), Write(X), Read(Y), Write(Y)
+Transaction 2 (T2): Read(Y), Write(Y), Read(X), Write(X)
+
+Describe how the standard Two-Phase Locking (2PL) protocol treats these transactions if they execute concurrently, identifying the exact operational state (hazard) the system will enter.
+Contrast this outcome with how the Strict 2PL protocol alters the lock release timeline.
+
+Answer: Under basic 2PL, T1 locks X and T2 locks Y, then each waits for the lock the other holds, so the system enters a `deadlock`. Strict 2PL does not remove this deadlock (it also locks in growing order); it only changes the release time: all exclusive (write) locks are held until commit or abort, which avoids dirty reads and cascading rollbacks.
+
+Two-Phase Locking (2PL)
+- Growing phase: a transaction may get locks but may not release any.
+- Shrinking phase: after its first release, it may not get any new lock.
+- 2PL guarantees conflict-serializable schedules.
+
+How 2PL runs T1 and T2 together
+
+| Step | T1 | T2 | Lock state |
+|---|---|---|---|
+| 1 | X-lock(X), Read(X), Write(X) | | T1 holds X |
+| 2 | | X-lock(Y), Read(Y), Write(Y) | T2 holds Y |
+| 3 | requests X-lock(Y) -> WAIT | | Y held by T2 |
+| 4 | | requests X-lock(X) -> WAIT | X held by T1 |
+
+- T1 cannot release X yet: under 2PL it must first get Y (still in the growing phase). T2 is in the same position with Y.
+- So T1 waits for T2 and T2 waits for T1: a circular wait.
+
+```
+        holds X              holds Y
+   T1 ----------> waits for Y (held by T2)
+   T2 ----------> waits for X (held by T1)
+
+   Wait-for graph:   T1  --->  T2
+                      ^         |
+                      +---------+      cycle = DEADLOCK
+```
+
+- The hazard is a deadlock. The DBMS must detect it (cycle in the wait-for graph) and abort one transaction (the victim), roll it back and restart it later. Or it prevents it with timeouts, wait-die / wound-wait, or by making both transactions lock X and Y in the same order.
+
+What Strict 2PL changes
+
+| Point | Basic 2PL | Strict 2PL |
+|---|---|---|
+| When locks are released | Any time in the shrinking phase, even before commit | Exclusive (write) locks only at commit or abort |
+| Other transactions can read uncommitted data? | Yes, after an early release | No |
+| Cascading rollback | Possible | Not possible |
+| Recoverable / cascadeless schedule | Not guaranteed | Guaranteed |
+| Deadlock possible? | Yes | Yes (the same deadlock happens here) |
+
+- In this example, even with Strict 2PL, T1 holds X and T2 holds Y and both wait, so the deadlock still happens. After the DBMS aborts the victim (say T2), T2 releases Y on abort, T1 gets Y, finishes, commits and only then releases X and Y.
+- Rigorous 2PL goes further and holds shared locks until commit too.
+
+Points to note
+- 2PL ensures serializability, not freedom from deadlock. This is a common exam trap.
+- Strict 2PL solves cascading rollback, not deadlock.
+
+## 22. Classify the failure of Database Management. *[Sonali and Developement Bank Senior Officer (IT) 03.11.2020]*
+
+Answer: Failures in a database system are classified into three main types: transaction failure, system crash, and disk (media) failure. A failure is any event that stops the database from working correctly or that can leave its data in a wrong state.
+
+```
+                 Database failure
+                        |
+     +------------------+------------------+
+     |                  |                  |
+ Transaction        System crash      Disk failure
+  failure                              (media failure)
+     |
+ +---+-----------+
+ |               |
+ Logical       System
+ error         error
+```
+
+Transaction failure
+- One transaction cannot finish, but the rest of the system keeps running.
+- Logical error: the transaction itself has a problem. Examples: wrong input, data not found, divide by zero, or an integrity constraint is broken.
+- System error: the DBMS stops the transaction. Example: two transactions are in a deadlock, so the DBMS aborts one of them.
+
+System crash
+- The whole system stops because of a power cut, a hardware fault, or a bug in the operating system or DBMS.
+- Data in RAM (volatile storage) is lost. Data on the disk is normally safe. This is called the fail-stop assumption.
+
+Disk failure
+- A part or all of the disk data is lost. Causes: head crash, bad sectors, or the disk cannot be reached.
+- This is the most serious type, because the stored data itself is damaged.
+
+Comparison and recovery
+
+| Type | What is lost | How the DBMS recovers |
+|---|---|---|
+| Transaction failure | Work of one transaction | Rollback (undo) using the log |
+| System crash | Data in main memory | Restart; undo unfinished and redo committed transactions from the log |
+| Disk failure | Data on the disk | Restore the last backup, then redo committed work from the log |
+
+Example: a transfer of 500 taka takes money from account A, but the power goes out before it is added to account B. This is a system crash. After restart, the log shows that the transaction did not commit, so the DBMS undoes it and A gets its 500 taka back.
+
+Points to note
+- The log is written to the disk before the data is changed (write-ahead logging), so recovery is possible after a crash.
+- Some books also list communication (network) failure as a separate type in a distributed database.
+- Recovery protects the atomicity and durability properties of ACID.
+
+## 23. Or 7. In how many propertise of a transaction? *[BREB Assistant Programmer (AP) 21.02.2025 (ET: N/A)]*
+
+Answer: A transaction has four properties. They are Atomicity, Consistency, Isolation and Durability, together called the ACID properties.
+
+A transaction is a group of database operations that is treated as one single unit of work. Example: sending 500 taka from account A to account B needs two updates, one debit and one credit.
+
+The four properties
+
+| Property | Simple meaning | In the money transfer | Kept by |
+|---|---|---|---|
+| Atomicity | All operations happen, or none | If the credit fails, the debit is undone | Transaction and recovery manager (undo log) |
+| Consistency | Data moves from one valid state to another | Total of A + B stays the same | Constraints and correct program logic |
+| Isolation | Parallel transactions do not disturb each other | No other user sees the half-done transfer | Concurrency control (locks, MVCC) |
+| Durability | After `COMMIT` the change is permanent | The transfer stays even after a power cut | Recovery manager (redo log on disk) |
+
+Example
+```sql
+START TRANSACTION;
+UPDATE Account SET balance = balance - 500 WHERE acc_no = 'A';
+UPDATE Account SET balance = balance + 500 WHERE acc_no = 'B';
+COMMIT;
+```
+```
+Before : A = 1000, B = 2000   (total 3000)
+After  : A =  500, B = 2500   (total 3000)
+If an error comes between the two updates -> ROLLBACK -> A = 1000, B = 2000
+```
+
+Points to note
+- The printed word "propertise" is a misprint of "properties".
+- Do not mix this with transaction states. States are five: active, partially committed, committed, failed and aborted.
+- Memory aid: A = all or nothing, C = correct data, I = independent, D = does not disappear.
+
+# Relational Data Model & ER Relationships (17)
 
 ## 1. What are the different types of relationships in a relational database? Explain each with examples. *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
 
@@ -16209,7 +18600,693 @@ Points to note
 - A simple way to remember: **cardinality is the maximum, modality is the minimum.**
 - Modality decides whether the foreign key column is `NOT NULL`. That single decision is where modality actually shows up in the finished database.
 
-# Indexing & Query Optimization (B-Tree, B+ Tree) (10)
+## 15. 4(a) What do you mean by relational database ? Why does the term "relation" used? *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
+Answer: A relational database is a database that keeps all its data in tables (called relations), where each row is one record and each column is one attribute, and the tables are linked to each other through common key values. The word "relation" is used because E. F. Codd built this model on set theory: in mathematics a relation is a set of tuples taken from the Cartesian product of some sets (domains), and a table is exactly such a set of rows.
+
+(a) Relational database
+
+- Data is stored in two-dimensional tables. Each table describes one kind of thing, for example `STUDENT` or `COURSE`.
+- Each row (`tuple`) is one record. Each column (`attribute`) holds one kind of value.
+- Every column takes its values from a fixed set called its `domain` (for example, AGE takes whole numbers).
+- Each row is identified by a `primary key`. Tables are joined through `foreign keys`.
+- We read and change the data with `SQL`. Examples of RDBMS: MySQL, Oracle, PostgreSQL, SQL Server.
+
+![A STUDENT relation: the table is the relation, each column (ROLL_NO, NAME, CITY, PHONE, AGE) is an attribute drawn from its own domain, each row is a tuple, the number of columns is the degree and the number of rows is the cardinality](images/relational-model.webp)
+
+*The parts of a relation: domains feed the attributes (columns), rows are tuples, ROLL_NO is the primary key.*
+
+(b) Why the term "relation" is used
+
+- In 1970 E. F. Codd (IBM) wrote the paper "A Relational Model of Data for Large Shared Data Banks". He took the word from mathematics.
+- In set theory, if D1, D2, ..., Dn are sets, their Cartesian product D1 × D2 × ... × Dn is the set of all possible n-tuples. Any subset of it is called an n-ary relation.
+- A table is such a subset. Each column has a domain, and each row is one tuple chosen from the product of those domains. So the whole table "is" a relation.
+- So the name does not come from the links between tables. It comes from the math meaning of the word.
+- Because a relation is a set, it follows set rules: no two rows are exactly the same, and the order of rows does not matter.
+
+Simple example
+Domains: ROLL = {1, 2, 3}, NAME = {Rahim, Karim}. The product ROLL × NAME has 6 pairs. The table STUDENT = {(1, Rahim), (2, Karim)} is a subset of it, so it is a relation of degree 2 and cardinality 2.
+
+| Math term | Table term |
+|---|---|
+| Relation | Table |
+| Tuple | Row / record |
+| Attribute | Column / field |
+| Domain | Set of allowed values of a column |
+| Degree | Number of columns |
+| Cardinality | Number of rows |
+
+Points to note
+- The name comes from the set-theory relation, not from "relationship" (the link between tables in an ER diagram). Students often mix these up.
+- Since a relation is a set of tuples, duplicate rows are not allowed and row order has no meaning.
+
+## 16. You are designing a database for a Library. Explain the relationship between a "Book" table and a "Borrower" table. Is it 1-to-1, 1-to-Many, or Many-to-Many? Justify your answer. *[Combined Bank Assistant Programmer 17.01.2026]*
+
+Answer: The relationship between Book and Borrower is Many-to-Many (M:N). One borrower can borrow many books, and one book can be borrowed by many borrowers (over time, one after another). In tables, it is stored with a third junction table, for example `Loan` (or `Borrows`).
+
+Justification
+- One Borrower → many Books: a member can borrow several books at the same time, and many books over months.
+- One Book → many Borrowers: the same book is borrowed by Rahim this week, returned, and then borrowed by Karim next week. The library keeps all these records.
+- Both sides are "many", so the relationship is Many-to-Many.
+- It is not 1-to-1, because a borrower is not limited to only one book.
+- It would be 1-to-Many (one borrower, many books) only if we track only the current loan of each physical copy and keep no history. A library needs the history, so M:N is the correct model.
+
+ER diagram
+```
+   +--------+        +-----------+        +----------+
+   |  BOOK  |--- M --|  BORROWS  |-- N ---| BORROWER |
+   +--------+        +-----------+        +----------+
+                     (IssueDate, DueDate, ReturnDate)
+```
+
+Tables (the M:N relationship becomes a junction table)
+```
+   Book     (BookID PK, Title, Author, ISBN)
+   Borrower (BorrowerID PK, Name, Phone)
+   Loan     (LoanID PK,
+             BookID FK -> Book,
+             BorrowerID FK -> Borrower,
+             IssueDate, DueDate, ReturnDate)
+```
+
+Example data in Loan
+
+| LoanID | BookID | BorrowerID | IssueDate |
+|---|---|---|---|
+| 1 | B10 | R1 | 2026-01-02 |
+| 2 | B11 | R1 | 2026-01-02 |
+| 3 | B10 | R2 | 2026-01-20 |
+
+Here borrower R1 has two books (B10, B11), and book B10 has two borrowers (R1, R2).
+
+Points to note
+- A relational database cannot store M:N directly; it is always split into two 1:N relationships through a junction table.
+- Attributes that belong to the borrowing event (issue date, due date, fine) go in the junction table, not in Book or Borrower.
+
+## 17. (২) (খ)রিলেশনশীপ কী? উদাহরণসহ One to One এবং Many to Many রিলেশন বর্ণনা করুন। *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+Answer: (Answered in English, as required for IT topics.) A relationship is a link or association between two (or more) entities or tables in a database, made through a common key. In a One to One relationship one row of a table is linked to at most one row of another table; in a Many to Many relationship many rows of one table are linked to many rows of another table, and this needs a third (junction) table.
+
+What is a relationship
+- In an ER diagram, a relationship is drawn as a diamond between two entity rectangles, for example `Student --< Enrolls >-- Course`.
+- In tables, a relationship is made with a `foreign key`: a column in one table that refers to the `primary key` of another table.
+- `Cardinality` says how many rows on each side can be linked: one to one (1:1), one to many (1:N), many to one (N:1), many to many (M:N).
+
+(a) One to One (1:1)
+
+One row in table A is linked with only one row in table B, and the other way round.
+
+Example: one person has one passport, and one passport belongs to one person.
+
+```
+Person (person_id PK, name)
+Passport (passport_no PK, issue_date, person_id FK UNIQUE)
+
+ Person                    Passport
++-----------+------+      +-------------+-----------+
+| person_id | name |      | passport_no | person_id |
++-----------+------+      +-------------+-----------+
+| 1         | Rahim| ---> | A1234567    | 1         |
+| 2         | Karim| ---> | B7654321    | 2         |
++-----------+------+      +-------------+-----------+
+```
+
+- The foreign key `person_id` is made `UNIQUE`, so one person cannot get two passports.
+- Other examples: one country has one capital; one employee has one company laptop.
+
+(b) Many to Many (M:N)
+
+Many rows in table A can be linked with many rows in table B.
+
+Example: one student takes many courses, and one course has many students.
+
+- A relational table cannot store this directly. So we make a third table, called a `junction` (bridge or associative) table.
+- The junction table holds the primary keys of both tables as foreign keys. Together they form its primary key.
+- The M:N relationship is now split into two 1:N relationships.
+
+```
+Student (student_id PK, name)
+Course  (course_id PK, title)
+Enrollment (student_id FK, course_id FK, PRIMARY KEY (student_id, course_id))
+
+ Student          Enrollment                 Course
++----+------+    +------------+-----------+  +-------+---------+
+| id | name |    | student_id | course_id |  | id    | title   |
++----+------+    +------------+-----------+  +-------+---------+
+| 1  | Rahim|    | 1          | CSE101    |  | CSE101| C prog. |
+| 2  | Karim|    | 1          | CSE102    |  | CSE102| DBMS    |
++----+------+    | 2          | CSE101    |  +-------+---------+
+                 +------------+-----------+
+```
+
+Here Rahim takes two courses, and CSE101 has two students.
+
+| Point | One to One | Many to Many |
+|---|---|---|
+| Rows linked | 1 row to 1 row | Many rows to many rows |
+| Symbol | 1:1 | M:N |
+| How it is built | Foreign key with a UNIQUE constraint (or shared primary key) | A third junction table with two foreign keys |
+| Example | Person and Passport | Student and Course |
+
+Points to note
+- A many to many relationship always needs a junction table in a relational database.
+- For 1:N (one to many), the foreign key goes on the "many" side; for 1:1 it can go on either side but must be unique.
+
+# Data Warehousing, Data Mining & Business Intelligence (13)
+
+## 1. Differentiate among Database, Data Warehouse and Data Mining with real world example. *[Combined Bank Senior Officer (IT) 13.10.2023 CMPCT 517 (ET: MIST)]*
+
+   Answer: The three belong to different stages of the same journey — a `database` **runs** the business, a `data warehouse` **stores its history**, and `data mining` **finds patterns** in that history.
+
+   | Point | Database | Data Warehouse | Data Mining |
+   |---|---|---|---|
+   | What it is | Software storing current operational data | A central repository integrating data from many sources | A **process** that discovers patterns in large datasets |
+   | Purpose | Run day-to-day transactions | Support reporting and analysis | Support prediction and discovery |
+   | Data held | Current, detailed | Current **and historical**, cleaned and integrated | Uses the warehouse as input |
+   | Optimised for | Fast `INSERT`, `UPDATE`, `DELETE` | Complex read queries | Algorithms, not storage |
+   | Typical operation | `SELECT balance WHERE acc_no = 123` | "total deposits per branch per quarter, last 5 years" | "which customers are likely to default?" |
+   | Is it a thing or an activity? | A **system** | A **system** | An **activity** |
+
+   A real-world example — one bank
+   ```
+      DATABASE (the core banking system)
+         Rahim withdraws Tk 5,000 from his account right now.
+         The balance drops from 50,000 to 45,000.
+         -> only the CURRENT value matters; speed is everything.
+
+      DATA WAREHOUSE
+         Every transaction from all 200 branches, for the last 10 years,
+         is extracted, cleaned and loaded in each night.
+         -> "show deposits per branch per quarter since 2015"
+            is answerable in seconds. No single database could do
+            this without slowing down the live system.
+
+      DATA MINING
+         Algorithms run over that warehouse and find:
+         "customers who reduce their average balance for three
+          consecutive months and stop using the card are 7 times
+          more likely to close the account."
+         -> the bank now phones those customers before they leave.
+   ```
+
+   How they connect
+   ```
+      Operational Databases  ---ETL--->  Data Warehouse  ---mining--->  Patterns
+      (what is happening now)            (what happened)               (what will happen)
+   ```
+
+   Points to note
+   - The key distinction in one line: a database and a warehouse are **places where data sits**; data mining is **something you do to data**.
+   - The warehouse exists because running heavy analytical queries on the live transaction database would slow down real customers. Separating them is the whole point.
+
+## 2. Discuss different tools and techniques to develop a Business Intelligence Dashboard for a bank. How can data be captured and aggregated from various sources within the bank to monitor the business performance? *[Combined Bank Senior Officer (IT) 13.10.2023 CMPCT 519 (ET: MIST)]*
+
+   Answer:
+
+   Tools and techniques for a BI dashboard
+   - ETL tools (Informatica, Talend, SSIS) extract data from core banking, CRM and loan systems, transform it into a common format, and load it into a data warehouse.
+   - A data warehouse or data mart (Oracle, SQL Server, Snowflake) stores the integrated, historical data used for reporting.
+   - OLAP cubes summarise data along dimensions such as branch, product and time, so users can drill down or roll up quickly.
+   - Visualisation tools (Power BI, Tableau, QlikView) turn the summarised data into charts, KPIs and dashboards for management.
+
+   Capturing and aggregating data across the bank
+   - Each source system (core banking, ATM network, mobile banking, CRM) exports data on a schedule.
+   - An ETL pipeline extracts this data, cleans and standardises it (currency, date formats, account IDs), and loads it into the central warehouse.
+   - Fact tables (transactions, loans disbursed) are linked to dimension tables (branch, customer, time, product) so the dashboard can aggregate metrics like total deposits by branch by month.
+   - The dashboard refreshes on a schedule (daily/hourly) and presents KPIs such as NPL ratio, deposit growth and branch profitability to management in near real time.
+
+## 3. Software scenario question- Business Intelligence Model *[Combined Bank Senior Officer (IT) 13.10.2023 CMPCT 521 (ET: MIST)]*
+
+   Answer: A `Business Intelligence (BI) model` is the design that turns raw operational data into information managers can act on. The scenario in such a question is always the same shape: data sits in several unconnected systems, and management needs one reliable picture.
+
+   The standard BI architecture
+   ```
+      OPERATIONAL SOURCES        ETL           WAREHOUSE        PRESENTATION
+      +-----------------+                   +-------------+
+      | Core banking DB |---+               |             |   +---------------+
+      | Card system     |---+--> Extract -->|  DATA       |-->| OLAP / BI     |
+      | Loan system     |---+    Transform  |  WAREHOUSE  |   | tools         |
+      | External feeds  |---+    Load       |             |   +---------------+
+      +-----------------+                   +-------------+          |
+                                                   |                 v
+                                                   +--> Data Marts   Dashboards
+                                                        (per dept)   & Reports
+   ```
+
+   The layers, one by one
+   - **Data sources** — the operational systems, databases and external feeds that supply the raw data.
+   - **ETL process** — `Extract` the data from each source, `Transform` it into a common, clean format (fixing formats, removing duplicates, resolving conflicting codes), and `Load` it into the warehouse. This is where most of the real work lies.
+   - **Data warehouse** — the central store of cleaned, transformed data, usually organised multidimensionally so analytical queries are fast.
+   - **Metadata** — describes the structure, source and usage of the warehouse data, so analysts know what each figure actually means.
+   - **Data marts** — smaller, focused repositories derived from the warehouse, one per business area (retail banking, cards, loans).
+   - **OLAP tools** — enable multidimensional analysis and complex queries: slicing by branch, by product, by quarter.
+   - **End-user access tools** — dashboards and BI tools that let business users query and generate reports without writing SQL.
+
+   A worked scenario — a bank
+   ```
+      Problem  : the MD asks "which branches are losing deposits?"
+                 Nobody can answer - the figures live in four systems
+                 that disagree with each other.
+
+      Model    : nightly ETL pulls from core banking, cards and loans
+                 -> warehouse keeps 10 years of daily balances
+                 -> a Retail data mart holds branch-level summaries
+                 -> an OLAP cube lets the MD slice by branch x quarter
+                 -> the dashboard shows a red arrow on falling branches
+
+      Result   : one number, one source of truth, answered in seconds.
+   ```
+
+   Points to note
+   - The hardest part of any BI model is **not the dashboard, it is the ETL**. If two systems define "active customer" differently, the dashboard will be confidently wrong.
+   - Separating the warehouse from the operational database is essential: heavy analytical queries on the live system would slow down real customers at the counter.
+
+## 4. (খ) Big data বলতে কি বুঝায়? Big data এর বৈশিষ্ট্যগুলো লিখুন। *[BPSC Assistant Programmer (ICT Ministry) 2021 CMPCT 766 (ET: N/A)]*
+
+   Answer: `Big Data` বলতে এমন বিশাল ও জটিল dataset বোঝায় যা প্রচলিত tool দিয়ে দক্ষভাবে প্রক্রিয়া করা যায় না। এই data আসে ডিজিটাল ডিভাইস, সেন্সর, অ্যাপ্লিকেশন ও অনলাইন প্ল্যাটফর্ম থেকে।
+
+   **Big Data-এর বৈশিষ্ট্য — 5 V's**
+
+   | V | অর্থ | ব্যাখ্যা |
+   |---|---|---|
+   | `Volume` | পরিমাণ | data-র আকার বিশাল — terabyte থেকে petabyte |
+   | `Velocity` | গতি | data অত্যন্ত দ্রুত তৈরি ও আসতে থাকে, প্রায়ই real-time-এ |
+   | `Variety` | বৈচিত্র্য | নানা রকম রূপ — টেবিল, ছবি, ভিডিও, লেখা, log |
+   | `Veracity` | নির্ভরযোগ্যতা | data কতটা সঠিক ও বিশ্বাসযোগ্য; অনেক data অসম্পূর্ণ বা ভুল থাকে |
+   | `Value` | উপযোগিতা | এত data থেকে আসলে কাজের তথ্য বের করা যায় কিনা — এটাই মূল উদ্দেশ্য |
+
+   **Big Data-এর প্রকারভেদ**
+   - `Structured` — সারি ও কলামে সাজানো, সাধারণত relational database-এ। উদাহরণ: গ্রাহকের রেকর্ড, বিক্রয় লেনদেন, কর্মচারীর তথ্য।
+   - `Semi-structured` — নির্দিষ্ট টেবিল আকারে নয়, কিন্তু tag, key বা metadata আছে। উদাহরণ: `JSON`, `XML`, ইমেইল।
+   - `Unstructured` — কোনো পূর্বনির্ধারিত কাঠামো নেই। উদাহরণ: ছবি, ভিডিও, অডিও, সোশ্যাল মিডিয়া পোস্ট, ডকুমেন্ট।
+
+   **প্রযুক্তি**
+   - `Hadoop` — বিশাল dataset-এর জন্য distributed storage ও batch processing।
+   - `Apache Spark` — দ্রুত distributed processing ও analytics, প্রায়ই in-memory হিসাব করে।
+   - `NoSQL database` — scalable ও নমনীয় সংরক্ষণ। উদাহরণ: MongoDB, Cassandra।
+   - অন্যান্য: `Apache Kafka` (real-time streaming), `Hive` ও `Pig` (Hadoop-এ query), এবং `data lake` (কাঁচা data রাখার জায়গা)।
+
+   **প্রয়োগক্ষেত্র**
+   - **খুচরা ব্যবসা:** Amazon ও Daraz কেনাকাটা ও ব্রাউজিং-এর ইতিহাস বিশ্লেষণ করে পণ্যের সুপারিশ দেয়।
+   - **অর্থ ও ব্যাংকিং:** লেনদেন বিশ্লেষণ করে সম্ভাব্য প্রতারণা শনাক্ত করা হয়।
+   - **স্বাস্থ্যসেবা:** রোগীর রেকর্ড বিশ্লেষণ করে স্বাস্থ্য প্রবণতা ও চিকিৎসার সিদ্ধান্তে সহায়তা।
+   - **পরিবহন:** Uber ও Pathao GPS ও ট্রাফিক data দিয়ে রুট ও সময় নির্ধারণ করে।
+
+   Points to note
+   - প্রচলিত relational database এই data সামলাতে পারে না মূলত দুটি কারণে — আকার একটি মেশিনে আঁটে না, আর unstructured data টেবিলে বসানো যায় না। এজন্যই `NoSQL` ও `Hadoop`-এর মতো horizontally scalable প্রযুক্তি দরকার হয়।
+
+## 5. Write down different stage of data mining? *[Combined 5 Banks Assistant Maintenance Engineer 2019 CMPCT 1055 (ET: AUST)]*
+   a) Data Purification
+   b) Data Integration
+   c) Data Selection
+   d) Data Transformation
+   e) Data Mining (The Final Stage)
+   f) Pattern Evaluation
+   g) Knowledge Representation
+
+   Answer: The stages given in the question form the standard Knowledge Discovery in Databases (KDD) pipeline.
+
+   - a) Data Cleaning/Purification — removes noise, missing values and inconsistent data.
+   - b) Data Integration — combines data coming from multiple heterogeneous sources into one consistent store.
+   - c) Data Selection — retrieves only the data relevant to the analysis task from the integrated store.
+   - d) Data Transformation — converts data into a form suitable for mining, e.g., normalisation or aggregation.
+   - e) Data Mining — applies algorithms (clustering, classification, association rules) to extract patterns.
+   - f) Pattern Evaluation — identifies the genuinely interesting, useful patterns among everything the mining step produced.
+   - g) Knowledge Representation — presents the discovered knowledge to the user through visualisation, reports or dashboards.
+
+## 6. Database tuning and database mining বলতে কী বোঝেন? *[16th NTRCA Lecturer (ICT) (CSE): 2019 CMPCT 1077 (ET: N/A)]*
+
+   Answer: দুটি সম্পূর্ণ আলাদা কাজ — `Database tuning` ডাটাবেজকে **দ্রুত** করে, আর `Data mining` ডাটাবেজ থেকে **জ্ঞান** বের করে।
+
+   **Database Tuning**
+
+   ডাটাবেজের কর্মক্ষমতা (performance) বাড়ানোর প্রক্রিয়া — অর্থাৎ query যেন দ্রুত চলে এবং resource যেন কম লাগে।
+
+   কী কী করা হয়
+   - `Index tuning` — প্রয়োজনীয় column-এ index যোগ করা, অপ্রয়োজনীয় index বাদ দেওয়া। সবচেয়ে বড় প্রভাব এখানেই।
+   - `Query tuning` — ধীরগতির query খুঁজে বের করে নতুন করে লেখা; `EXPLAIN` দিয়ে execution plan পড়া।
+   - `Schema tuning` — প্রয়োজনে denormalization করে join কমানো, সঠিক data type বাছাই করা।
+   - `Hardware ও configuration tuning` — memory buffer, cache size, disk বিন্যাস ঠিক করা।
+   - `Statistics হালনাগাদ রাখা`, যাতে query optimizer সঠিক পরিকল্পনা বেছে নিতে পারে।
+   ```
+      Tuning-এর আগে : SELECT * FROM Employee WHERE dept_id = 10;
+                      index নেই -> full table scan, ১০ লক্ষ row পড়া
+
+      Tuning-এর পরে : CREATE INDEX idx_emp_dept ON Employee(dept_id);
+                      -> B+ tree lookup, প্রায় ৪টি block read
+   ```
+
+   **Data Mining**
+
+   বিশাল dataset থেকে আগে অজানা, কাজে লাগার মতো **প্যাটার্ন, নিয়ম ও সম্পর্ক** আবিষ্কারের প্রক্রিয়া, যাতে ব্যবসায়িক সিদ্ধান্ত নেওয়া যায়।
+
+   প্রধান কৌশলগুলো
+   - `Classification` — কোন শ্রেণিতে পড়বে তা পূর্বাভাস দেওয়া (ঋণ ফেরত দেবে কি দেবে না)। Bayes, rule-based, KNN।
+   - `Clustering` — মিল থাকা জিনিস দলবদ্ধ করা (গ্রাহক segmentation)। k-means, hierarchical।
+   - `Regression` — সংখ্যামান পূর্বাভাস (আগামী মাসের বিক্রয়)।
+   - `Association rule mining` — কোন জিনিসের সাথে কোনটি কেনা হয় (market basket analysis)। Apriori, FP-Growth।
+
+   পার্থক্য এক নজরে
+
+   | Point | Database Tuning | Data Mining |
+   |---|---|---|
+   | উদ্দেশ্য | গতি ও কর্মক্ষমতা বাড়ানো | লুকানো প্যাটার্ন খুঁজে বের করা |
+   | কাজ করে | ডাটাবেজ **সিস্টেমের** উপর | ডাটাবেজের **data**-র উপর |
+   | কে করে | DBA | ডেটা বিশ্লেষক / ডেটা সায়েন্টিস্ট |
+   | ফলাফল | একই উত্তর, কিন্তু দ্রুত | সম্পূর্ণ নতুন তথ্য |
+   | উদাহরণ | query ২ মিনিট থেকে ২ সেকেন্ডে নামানো | "এই গ্রাহকেরা অ্যাকাউন্ট বন্ধ করে দিতে পারেন" |
+
+   Points to note
+   - নাম দুটিতে "database" থাকলেও সম্পর্ক নেই। মনে রাখার সহজ উপায়: **tuning ইঞ্জিন ঠিক করে, mining সোনা খোঁজে।**
+
+## 7. (ক) Data Mining and Data Warehousing বলতে কী বোঝায়? এদের মধ্যে সম্পর্ক কী? এদের উপকারিতা কী? *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1095-1096 (ET: N/A)]*
+
+   Answer: **Data Warehousing কী**
+
+   `Data Warehouse` হলো একটি কেন্দ্রীয় ভাণ্ডার, যা একাধিক উৎস থেকে data সংগ্রহ করে একত্র করে। এটি প্রতিষ্ঠানকে বিপুল পরিমাণ **বর্তমান ও ঐতিহাসিক** data সংরক্ষণ ও বিশ্লেষণ করতে দেয়, query ও reporting-এর জন্য। এর মূল উদ্দেশ্য — পরিষ্কার, সামঞ্জস্যপূর্ণ ও সময়োপযোগী data দিয়ে **সিদ্ধান্ত গ্রহণে সহায়তা করা**।
+
+   এর গঠন
+   - `Data sources` — operational সিস্টেম, ডাটাবেজ ও বাইরের feed যা কাঁচা data দেয়।
+   - `ETL process` — উৎস থেকে data বের করে (Extract), উপযুক্ত রূপে বদলে (Transform), warehouse-এ ঢোকায় (Load)।
+   - `Data warehouse database` — পরিষ্কার ও রূপান্তরিত data-র কেন্দ্রীয় ভাণ্ডার, সাধারণত multidimensional ভাবে সাজানো।
+   - `Metadata` — warehouse-এর data-র গঠন, উৎস ও ব্যবহার বর্ণনা করে।
+   - `Data marts` — warehouse থেকে তৈরি ছোট, নির্দিষ্ট বিভাগভিত্তিক ভাণ্ডার।
+   - `OLAP tools` — multidimensional বিশ্লেষণ ও জটিল query চালায়।
+   - `End-user access tools` — dashboard ও BI tool, যা দিয়ে ব্যবসায়িক ব্যবহারকারী নিজেই রিপোর্ট বের করেন।
+
+   **Data Mining কী**
+
+   বিশাল dataset থেকে আগে অজানা, অর্থবহ **প্যাটার্ন ও সম্পর্ক** আবিষ্কারের প্রক্রিয়া। প্রধান কৌশল: `classification` ও `prediction`, `regression analysis`, `clustering`, এবং `association rule mining` (market basket analysis, Apriori, FP-Growth)।
+
+   **এদের মধ্যে সম্পর্ক**
+   ```
+      Operational DB  --ETL-->  DATA WAREHOUSE  --mining-->  প্যাটার্ন ও জ্ঞান
+      (যা এখন ঘটছে)              (যা ঘটেছে)                  (যা ঘটতে পারে)
+   ```
+   - Data warehouse হলো **জায়গা**, data mining হলো **কাজ**। Warehouse গুদাম, mining সেই গুদামে খোঁজাখুঁজি।
+   - Mining-এর জন্য পরিষ্কার, একত্রিত ও ঐতিহাসিক data দরকার — warehouse ঠিক সেটিই সরবরাহ করে। Warehouse ছাড়া mining চালাতে হলে প্রতিবার আলাদা আলাদা সিস্টেম থেকে data জোড়া লাগাতে হতো।
+   - অর্থাৎ warehouse mining-কে **সম্ভব ও নির্ভরযোগ্য** করে তোলে।
+
+   **উপকারিতা**
+
+   Data warehouse-এর উপকারিতা
+   - কেন্দ্রীভূত data থেকে দ্রুত ও উন্নত সিদ্ধান্ত।
+   - শক্তিশালী business intelligence ও পরিচালন অন্তর্দৃষ্টি।
+   - উচ্চ data গুণমান ও সামঞ্জস্য।
+   - বিশাল ও বর্ধনশীল dataset সামলানোর ক্ষমতা (scalability)।
+
+   Data mining-এর উপকারিতা
+   - গ্রাহক আচরণ বোঝা ও segmentation।
+   - প্রতারণা শনাক্তকরণ ও ঝুঁকি নিরূপণ।
+   - বিক্রয় ও চাহিদার পূর্বাভাস।
+   - পণ্যের সুপারিশ ও লক্ষ্যভিত্তিক বিপণন।
+
+   Points to note
+   - Warehouse-এর অসুবিধাও আছে — খরচ বেশি, দক্ষ লোকবল লাগে, তৈরি হতে সময় লাগে এবং বিভিন্ন উৎস যুক্ত করা কঠিন।
+
+## 8. What is Data warehouse? Why We Need Data Warehouse? Advantages of Data warehousing. *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 CMPCT 1162 (ET: N/A)]*
+
+   Answer: A `data warehouse` is a **central repository that collects and integrates data from multiple sources**. It lets an organisation store and analyse large volumes of current **and historical** data for querying and reporting. Its main goal is to support decision-making with clean, consistent and timely data.
+
+   **Why we need a data warehouse**
+
+   The problem it solves
+   ```
+      Without a warehouse - a bank with four systems:
+         Core banking DB : current balances
+         Card system     : card transactions
+         Loan system     : loan records
+         Branch files    : local spreadsheets
+
+      The MD asks "which branches are losing deposits?"
+         - the four systems disagree on what a "customer" is
+         - none of them keeps data older than 2 years
+         - running the query on the live system slows down the counter
+         -> nobody can answer.
+   ```
+   - **Operational databases are built for transactions, not analysis.** They are optimised for fast `INSERT` and `UPDATE` on current data, and they keep little history.
+   - **Running heavy analytical queries on the live database slows down real customers.** Separating the two is the main practical reason warehouses exist.
+   - **Data is scattered and inconsistent** across systems. The warehouse gives a single, unified view.
+   - **History is needed for trend analysis.** The warehouse keeps years of data that the operational system has long since archived.
+
+   How it is built
+   ```
+      Operational sources ---> ETL ---> DATA WAREHOUSE ---> OLAP / BI tools
+                            Extract           |            Dashboards, reports
+                            Transform         +--> Data marts (per department)
+                            Load
+   ```
+   - `ETL` extracts data from each source, transforms it into a common clean format, and loads it into the warehouse.
+   - `Metadata` describes the structure, source and usage of the data.
+   - `Data marts` are smaller, focused subsets for one business area.
+
+   **Advantages of data warehousing**
+   - **Better, faster decisions**, because all the data sits in one place.
+   - **Strong business intelligence** and operational insight.
+   - **High data quality and consistency** — the ETL step cleans and reconciles conflicting values.
+   - **Scalability** for large and growing datasets.
+   - **Historical analysis** — trends over years become visible.
+   - **The live system stays fast**, because analysts query the warehouse instead.
+
+   The costs, for balance
+   - High cost, the need for skilled staff, long setup time, and real difficulty integrating different source systems.
+
+   Points to note
+   - A one-line distinction worth remembering: a **database** holds what is happening *now* and is optimised for writing; a **data warehouse** holds what has happened *over years* and is optimised for reading.
+
+## 9. Explain data warehouse with figure. Describe fact table and dimension table with example. *[ICT Ministry Assistant Programmer 2017 CMPCT 1243-1244 (ET: N/A)]*
+
+   Answer:
+
+   ![Data warehouse architecture diagram showing operational source systems feeding an ETL layer, which loads the central data warehouse, with data marts and OLAP tools above it serving end-user reporting](images/data-warehouse-architecture.webp)
+
+   *Source systems feed ETL, which loads the warehouse; OLAP and BI tools read from it. (Diagram: GeeksforGeeks, "Data Warehousing".)*
+
+   ```
+      Operational Source 1 ---+
+      Operational Source 2 ---+--->  ETL  --->  [ DATA WAREHOUSE ]
+      External Data        ---+    Extract            |
+                                   Transform          +--> Data Marts
+                                   Load               |
+                                                      +--> OLAP / BI Tools
+                                                              |
+                                                              v
+                                                     Dashboards & Reports
+   ```
+
+   Fact table
+   - Holds the measurable, numeric business facts — the "what happened" — such as `sale_amount`, `quantity_sold`. It also stores foreign keys pointing to the related dimension tables.
+   - Example: `Sales_Fact(product_id, store_id, date_id, quantity_sold, sale_amount)`.
+
+   Dimension table
+   - Holds the descriptive context around a fact — the "who, what, where, when" — such as product name, store location or calendar date.
+   - Example: `Product_Dim(product_id, product_name, category, brand)`, `Store_Dim(store_id, city, region)`, `Date_Dim(date_id, day, month, year)`.
+
+   - Together they form a star schema: one central fact table surrounded by its dimension tables, which is the standard layout for a data warehouse.
+
+## 10. You have been hired as a Cloud Data Engineer to design a big data analytes pipeline for an e-commerce company. The company needs to: Ingest millions of real-time web server logs, Store and manage petabytes of raw and structured data, Process data for batch and stream analytics, Provide near real-time product recommendations, Run machine learning models at scale, *[Combined Bank Assistant Engineer (IT) / AME 24.01.2026]*
+
+Answer: Use a layered cloud big-data pipeline (a Lambda-style design): a streaming ingestion layer (Apache Kafka or a cloud service such as Amazon Kinesis), a data lake on object storage (Amazon S3, Azure Data Lake or HDFS) for petabytes of raw and structured data, Apache Spark (batch and Structured Streaming) or Flink for processing, a data warehouse for analytics, a machine learning platform for training models at scale, and a low-latency serving store for near real-time recommendations.
+
+(The question text ends with a comma, so the list on the source may be cut short; this answer designs a pipeline for the five needs given.)
+
+Pipeline design
+```
+   Web servers / apps / mobile
+             |  (millions of log events per second)
+             v
+   [1] Ingestion        Kafka / Kinesis / Event Hubs
+             |
+      +------+--------------------------+
+      |                                 |
+      v                                 v
+   [3a] Stream processing           [2] Data lake (S3 / ADLS / HDFS)
+   Spark Structured Streaming /         raw zone -> cleaned zone -> curated zone
+   Flink (seconds)                      (Parquet / Delta / Iceberg files)
+      |                                 |
+      |                                 v
+      |                          [3b] Batch processing (Spark, hourly/daily)
+      |                                 |
+      |                   +-------------+-------------+
+      |                   v                           v
+      |          [4] Data warehouse            [5] ML platform
+      |          (BigQuery / Redshift /        (Spark MLlib, SageMaker,
+      |           Snowflake) -> BI dashboards   Vertex AI): train models
+      |                                               |
+      v                                               v
+   [6] Serving store (Redis / Cassandra / DynamoDB) <- model + features
+             |
+             v
+   Website shows "Recommended for you" in near real time
+```
+
+How each need is met
+
+| Need | Component | Why |
+|---|---|---|
+| Ingest millions of real-time logs | Kafka / Kinesis | Distributed, partitioned log; handles very high write rates and keeps data for replay |
+| Store petabytes of raw and structured data | Data lake on object storage, with a table format (Delta Lake / Iceberg) | Cheap, almost unlimited storage; keeps raw data; table format adds schema and ACID |
+| Batch and stream analytics | Spark (batch + Structured Streaming) or Flink; warehouse for SQL | One engine for both modes; warehouse gives fast SQL for analysts |
+| Near real-time recommendations | Stream job updates user features; model scores are kept in Redis / Cassandra | Millisecond reads when a page loads |
+| ML at scale | Spark MLlib / managed ML platform with GPUs and auto-scaling | Trains on the full data lake; models are versioned and redeployed regularly |
+
+Supporting parts
+- Orchestration: Apache Airflow schedules and monitors batch jobs.
+- Data catalog and governance: a catalog (for example AWS Glue Catalog) keeps schemas; access control and encryption protect customer data.
+- Monitoring: track lag in Kafka, job failures and data quality.
+- Scaling: use managed, auto-scaling services so the cluster grows with traffic and shrinks at night.
+
+Points to note
+- Lambda architecture = a batch layer (accurate, complete) + a speed layer (fast, recent). Kappa architecture uses only the stream path and replays the log when needed.
+- Keep raw data unchanged in the lake, so jobs can be re-run when logic changes.
+
+## 11. A financial services provider needs to handle massive streaming and historical log data to perform fraud analytics and ML-driven maintenance prediction. Identify five Hadoop ecosystem technologies appropriate for this use case and describe their roles. *[Combined Bank Assistant Engineer (IT) / AME 08.05.2026]*
+
+Answer: Five suitable technologies are Apache Kafka (collects the live stream), HDFS (stores the history), Apache Spark (processes the data and runs the ML models), Apache HBase (gives fast lookup for each customer or machine) and Apache Hive (SQL analysis and reports on old data).
+
+What the work needs
+- Streaming data: card payments, ATM and mobile transactions, server and ATM sensor logs arriving every second.
+- Historical data: years of old transactions and logs, used to train the models.
+- Two results: a fraud alert within seconds, and an early warning that a machine (for example, an ATM) is likely to fail.
+
+The five technologies and their roles
+
+| Technology | What it is | Role in this system |
+|---|---|---|
+| Apache Kafka | Distributed event-streaming platform | Takes in transactions and logs from many sources in real time, keeps them safely in topics and passes them to Spark |
+| HDFS | Hadoop Distributed File System | Stores huge historical logs cheaply on many machines; keeps 3 copies of each block by default, so a disk failure loses no data |
+| Apache Spark | Fast in-memory processing engine | Structured Streaming scores each live transaction; MLlib trains the fraud model and the failure-prediction model on old data |
+| Apache HBase | NoSQL column database on top of HDFS | Gives quick read and write of one record, such as a customer's usual spending pattern or the last state of an ATM |
+| Apache Hive | Data warehouse with SQL-like language (HiveQL) | Analysts run reports and prepare training data from the history without writing Java code |
+
+How the data flows
+```
+ Transactions, ATM sensors, logs
+              |
+              v
+           [Kafka] ------------------> [HDFS]  history
+              |                           |
+              v                           v
+   [Spark Streaming] <--- model --- [Spark MLlib]   [Hive] reports
+              |
+              v
+          [HBase]  customer / machine profile
+              |
+              v
+   Fraud alert, maintenance alert
+```
+
+Example: fraud
+- A card is used in Dhaka, and two minutes later in another country.
+- Kafka delivers the event, and Spark reads the customer's profile from HBase.
+- The ML model gives a high risk score, so the payment is blocked and an alert is sent.
+
+Example: predictive maintenance
+- MLlib learns from old logs that rising temperature and repeated cash-jam errors come before an ATM failure.
+- When live logs show the same pattern, an engineer is sent before the ATM stops.
+
+Points to note
+- YARN works under these tools. It shares the CPU and memory of the cluster among the jobs.
+- Flume can be named in place of Kafka for collecting log files into HDFS.
+- Plain MapReduce is batch processing and reads from disk, so it is too slow for live fraud detection. That is why Spark is chosen.
+
+## 12. Design a scalable big data analytics pipeline for an e-commerce platform that ingests real-time logs, stores petabyte-scale data, supports batch and stream processing, delivers near real-time recommendations, and runs large-scale machine learning models; from the following Hadoop ecosystem components - MapReduce, HDFS, YARN, HBase, ZooKeeper, Pig, Hive, Mahout, Chukwa, Cassandra, Avro, Oozie, Flume, Sqoop - select any five and explain the role of each component in this system. *[Combined Bank Assistant Engineer (IT) / AME 08.05.2026]*
+
+Answer: We can build the pipeline with these five components: Flume (collect logs), HDFS (store the data), MapReduce (batch processing), HBase (serve recommendations quickly) and Mahout (machine learning).
+
+Pipeline
+```
+ Web / app servers (clicks, searches, orders)
+        |  real-time logs
+        v
+ [1] FLUME  - collects the log stream
+        |
+        +-------------------------------+
+        | all raw logs                  | newest events
+        v                               v
+ [2] HDFS - petabyte storage      [4] HBASE - fast read/write tables
+        |                               ^            |
+        v                               |            v
+ [3] MAPREDUCE - clean, join, count     |      Website shows
+        |                               |      "Recommended for you"
+        v                               |
+ [5] MAHOUT - trains the model ---------+
+              (saves recommendations)
+```
+
+Role of each component
+
+| Component | Role in this system | How it helps |
+|---|---|---|
+| Flume | Ingestion | Agents on the web servers collect log events and send them on as a continuous stream. Its path is source → channel → sink. The channel holds events until they are delivered, so logs are not easily lost |
+| HDFS | Storage | Splits big files into blocks and keeps copies on many cheap machines. We add more machines when data grows to petabytes, and a failed disk does not lose data |
+| MapReduce | Batch processing | Runs one job on many machines in parallel. It cleans the logs, removes duplicates and counts what each user viewed or bought |
+| HBase | Real-time serving | A NoSQL table store on top of HDFS with fast random read and write. It keeps each user's latest actions and the ready recommendation list |
+| Mahout | Machine learning | Gives scalable algorithms for recommendation (collaborative filtering), clustering and classification. It learns "users who bought this also bought that" |
+
+How one recommendation is made
+- A customer opens a phone page. Flume sends this event to HDFS and to HBase.
+- At night, MapReduce prepares the full history and Mahout updates the model. The results are saved in HBase.
+- On the next page load, the website reads the list from HBase by user ID and shows it at once.
+
+How the design scales
+- Storage, processing and HBase all grow by adding more ordinary machines (horizontal scaling).
+- YARN works under MapReduce. It shares the CPU and memory of the cluster among the jobs.
+
+Points to note
+- Any five components are accepted if each one has a clear job. Hive (SQL reports), Oozie (job scheduling) and Sqoop (import from RDBMS) are other good choices.
+- The given list has no true stream-processing engine. Flume moves the stream and HBase serves it, but for heavy stream calculation we add Spark Streaming or Flink on YARN.
+- HDFS alone is not good for real-time reading of single records. This is why HBase is needed.
+
+## 13. From the following Hadoop ecosystem components: MapReduce, HDFS, YARN, HBase, ZooKeeper, Pig, Hive, Mahout, Chukwa, Cassandra, Avro, Oozie, Flume, Sqoop Identify five components from the list that you would use to design this pipeline. Justify the role of each chosen component in this scenario, focusing on its functionality. *[Combined Bank Assistant Engineer (IT) / AME 24.01.2026]*
+
+Answer: The five components are Flume, HDFS, MapReduce, HBase and Mahout. Together they cover the full pipeline: collect, store, process, serve and learn.
+
+("This pipeline" means the e-commerce big data pipeline in the question before it in the same exam: real-time web logs, petabytes of data, batch and stream analytics, near real-time product recommendations and machine learning at scale.)
+
+```
+ Web server logs --> FLUME --> HDFS --> MAPREDUCE --> MAHOUT --> HBASE --> Website
+                    (collect)  (store)   (process)     (learn)   (serve)
+                       |                                            ^
+                       +------------- newest events ----------------+
+```
+
+Flume: for collecting real-time logs
+- What it does: Flume agents run near the web servers. They read new log events and send them on without stopping (source → channel → sink).
+- Why we choose it: it is made for moving large amounts of log data. Sqoop is not suitable here, because Sqoop moves bulk data between an RDBMS and Hadoop, not live logs.
+
+HDFS: for storing petabytes of data
+- What it does: it cuts each file into large blocks and keeps copies of each block (3 by default) on different machines.
+- Why we choose it: it stores raw and structured files at low cost, grows by adding machines, and keeps the data safe when one machine fails.
+
+MapReduce: for batch processing
+- What it does: the Map step works on many blocks at the same time, and the Reduce step joins the results.
+- Why we choose it: jobs such as cleaning logs, making user sessions and counting product views need the full data set. The program goes to the machine where the data is, so less data moves on the network.
+
+HBase: for near real-time recommendations
+- What it does: it is a NoSQL, column-based table store on HDFS. It finds one row by its key very fast.
+- Why we choose it: the website must read the recommendation list for one user quickly. HDFS and Hive are made for long scans of big files, not for reading one small record.
+
+Mahout: for machine learning at scale
+- What it does: it is a library of scalable algorithms for recommendation, clustering and classification.
+- Why we choose it: product recommendation needs collaborative filtering, and Mahout has it ready. It works on data that is too big for one computer.
+
+Need and component together
+
+| Company need | Component |
+|---|---|
+| Ingest millions of real-time logs | Flume |
+| Store petabytes of raw and structured data | HDFS |
+| Batch analytics | MapReduce |
+| Newest events and near real-time recommendations | Flume + HBase |
+| Machine learning models at scale | Mahout |
+
+Points to note
+- YARN gives CPU and memory to these jobs, and ZooKeeper is needed by HBase for coordination. They work in the background even when we do not count them in the five.
+- None of the listed tools is a full stream-processing engine. In a real project we add Spark Streaming or Flink for heavy stream analytics.
+- The marks are for the reason. Always connect each component to one need of the company.
+
+# Indexing & Query Optimization (B-Tree, B+ Tree) (11)
 
 ## 1. How indexing improve query performance? *[Bangladesh Satellite Company Limited Assistant Engineer (CSE) 23.08.2025 CMPCT 1431 (ET: BUET)]*
 
@@ -16255,7 +19332,7 @@ Points to note
 
    *Without an index the engine performs a **full table scan** — every row read from disk. With a B+ tree index the keys are sorted and the tree is shallow and wide, so even a million-row table is reached in three or four node reads. The cost is extra storage and slower **writes**, because every insert, update and delete must maintain the index too. (Diagram: GeeksforGeeks, "Introduction of B-Tree".)*
 
-## 2. Briefly describe primary key, foreign key and indexing in relational database and their relationship. Do you think database indexing always makes applications faster? Explain your answer.
+## 2. Briefly describe primary key, foreign key and indexing in relational database and their relationship. Do you think database indexing always makes applications faster? Explain your answer. *[Combined Bank Senior Officer (IT) 17.05.2024 (ET: BIBM)]*
 
    Answer: These three work together but do different jobs: keys are about **correctness**, indexing is about **speed**.
 
@@ -16693,337 +19770,59 @@ Hashing vs ordered indexing
 Points to note
 - This is why most database indexes default to a **B+ tree**, not a hash: a B+ tree is almost as fast for equality and far better for everything else. Hash indexes are used only where the workload is known to be pure equality lookup.
 
-# Data Warehousing, Data Mining & Business Intelligence (9)
-
-## 1. Differentiate among Database, Data Warehouse and Data Mining with real world example. *[Combined Bank Senior Officer (IT) 13.10.2023 CMPCT 517 (ET: MIST)]*
-
-   Answer: The three belong to different stages of the same journey — a `database` **runs** the business, a `data warehouse` **stores its history**, and `data mining` **finds patterns** in that history.
-
-   | Point | Database | Data Warehouse | Data Mining |
-   |---|---|---|---|
-   | What it is | Software storing current operational data | A central repository integrating data from many sources | A **process** that discovers patterns in large datasets |
-   | Purpose | Run day-to-day transactions | Support reporting and analysis | Support prediction and discovery |
-   | Data held | Current, detailed | Current **and historical**, cleaned and integrated | Uses the warehouse as input |
-   | Optimised for | Fast `INSERT`, `UPDATE`, `DELETE` | Complex read queries | Algorithms, not storage |
-   | Typical operation | `SELECT balance WHERE acc_no = 123` | "total deposits per branch per quarter, last 5 years" | "which customers are likely to default?" |
-   | Is it a thing or an activity? | A **system** | A **system** | An **activity** |
-
-   A real-world example — one bank
-   ```
-      DATABASE (the core banking system)
-         Rahim withdraws Tk 5,000 from his account right now.
-         The balance drops from 50,000 to 45,000.
-         -> only the CURRENT value matters; speed is everything.
-
-      DATA WAREHOUSE
-         Every transaction from all 200 branches, for the last 10 years,
-         is extracted, cleaned and loaded in each night.
-         -> "show deposits per branch per quarter since 2015"
-            is answerable in seconds. No single database could do
-            this without slowing down the live system.
-
-      DATA MINING
-         Algorithms run over that warehouse and find:
-         "customers who reduce their average balance for three
-          consecutive months and stop using the card are 7 times
-          more likely to close the account."
-         -> the bank now phones those customers before they leave.
-   ```
-
-   How they connect
-   ```
-      Operational Databases  ---ETL--->  Data Warehouse  ---mining--->  Patterns
-      (what is happening now)            (what happened)               (what will happen)
-   ```
-
-   Points to note
-   - The key distinction in one line: a database and a warehouse are **places where data sits**; data mining is **something you do to data**.
-   - The warehouse exists because running heavy analytical queries on the live transaction database would slow down real customers. Separating them is the whole point.
-
-## 2. Discuss different tools and techniques to develop a Business Intelligence Dashboard for a bank. How can data be captured and aggregated from various sources within the bank to monitor the business performance? *[Combined Bank Senior Officer (IT) 13.10.2023 CMPCT 519 (ET: MIST)]*
-
-   Answer:
-
-   Tools and techniques for a BI dashboard
-   - ETL tools (Informatica, Talend, SSIS) extract data from core banking, CRM and loan systems, transform it into a common format, and load it into a data warehouse.
-   - A data warehouse or data mart (Oracle, SQL Server, Snowflake) stores the integrated, historical data used for reporting.
-   - OLAP cubes summarise data along dimensions such as branch, product and time, so users can drill down or roll up quickly.
-   - Visualisation tools (Power BI, Tableau, QlikView) turn the summarised data into charts, KPIs and dashboards for management.
-
-   Capturing and aggregating data across the bank
-   - Each source system (core banking, ATM network, mobile banking, CRM) exports data on a schedule.
-   - An ETL pipeline extracts this data, cleans and standardises it (currency, date formats, account IDs), and loads it into the central warehouse.
-   - Fact tables (transactions, loans disbursed) are linked to dimension tables (branch, customer, time, product) so the dashboard can aggregate metrics like total deposits by branch by month.
-   - The dashboard refreshes on a schedule (daily/hourly) and presents KPIs such as NPL ratio, deposit growth and branch profitability to management in near real time.
-
-## 3. Software scenario question- Business Intelligence Model *[Combined Bank Senior Officer (IT) 13.10.2023 CMPCT 521 (ET: MIST)]*
-
-   Answer: A `Business Intelligence (BI) model` is the design that turns raw operational data into information managers can act on. The scenario in such a question is always the same shape: data sits in several unconnected systems, and management needs one reliable picture.
-
-   The standard BI architecture
-   ```
-      OPERATIONAL SOURCES        ETL           WAREHOUSE        PRESENTATION
-      +-----------------+                   +-------------+
-      | Core banking DB |---+               |             |   +---------------+
-      | Card system     |---+--> Extract -->|  DATA       |-->| OLAP / BI     |
-      | Loan system     |---+    Transform  |  WAREHOUSE  |   | tools         |
-      | External feeds  |---+    Load       |             |   +---------------+
-      +-----------------+                   +-------------+          |
-                                                   |                 v
-                                                   +--> Data Marts   Dashboards
-                                                        (per dept)   & Reports
-   ```
-
-   The layers, one by one
-   - **Data sources** — the operational systems, databases and external feeds that supply the raw data.
-   - **ETL process** — `Extract` the data from each source, `Transform` it into a common, clean format (fixing formats, removing duplicates, resolving conflicting codes), and `Load` it into the warehouse. This is where most of the real work lies.
-   - **Data warehouse** — the central store of cleaned, transformed data, usually organised multidimensionally so analytical queries are fast.
-   - **Metadata** — describes the structure, source and usage of the warehouse data, so analysts know what each figure actually means.
-   - **Data marts** — smaller, focused repositories derived from the warehouse, one per business area (retail banking, cards, loans).
-   - **OLAP tools** — enable multidimensional analysis and complex queries: slicing by branch, by product, by quarter.
-   - **End-user access tools** — dashboards and BI tools that let business users query and generate reports without writing SQL.
-
-   A worked scenario — a bank
-   ```
-      Problem  : the MD asks "which branches are losing deposits?"
-                 Nobody can answer - the figures live in four systems
-                 that disagree with each other.
-
-      Model    : nightly ETL pulls from core banking, cards and loans
-                 -> warehouse keeps 10 years of daily balances
-                 -> a Retail data mart holds branch-level summaries
-                 -> an OLAP cube lets the MD slice by branch x quarter
-                 -> the dashboard shows a red arrow on falling branches
-
-      Result   : one number, one source of truth, answered in seconds.
-   ```
-
-   Points to note
-   - The hardest part of any BI model is **not the dashboard, it is the ETL**. If two systems define "active customer" differently, the dashboard will be confidently wrong.
-   - Separating the warehouse from the operational database is essential: heavy analytical queries on the live system would slow down real customers at the counter.
-
-## 4. (খ) Big data বলতে কি বুঝায়? Big data এর বৈশিষ্ট্যগুলো লিখুন। *[BPSC Assistant Programmer (ICT Ministry) 2021 CMPCT 766 (ET: N/A)]*
-
-   Answer: `Big Data` বলতে এমন বিশাল ও জটিল dataset বোঝায় যা প্রচলিত tool দিয়ে দক্ষভাবে প্রক্রিয়া করা যায় না। এই data আসে ডিজিটাল ডিভাইস, সেন্সর, অ্যাপ্লিকেশন ও অনলাইন প্ল্যাটফর্ম থেকে।
-
-   **Big Data-এর বৈশিষ্ট্য — 5 V's**
-
-   | V | অর্থ | ব্যাখ্যা |
-   |---|---|---|
-   | `Volume` | পরিমাণ | data-র আকার বিশাল — terabyte থেকে petabyte |
-   | `Velocity` | গতি | data অত্যন্ত দ্রুত তৈরি ও আসতে থাকে, প্রায়ই real-time-এ |
-   | `Variety` | বৈচিত্র্য | নানা রকম রূপ — টেবিল, ছবি, ভিডিও, লেখা, log |
-   | `Veracity` | নির্ভরযোগ্যতা | data কতটা সঠিক ও বিশ্বাসযোগ্য; অনেক data অসম্পূর্ণ বা ভুল থাকে |
-   | `Value` | উপযোগিতা | এত data থেকে আসলে কাজের তথ্য বের করা যায় কিনা — এটাই মূল উদ্দেশ্য |
-
-   **Big Data-এর প্রকারভেদ**
-   - `Structured` — সারি ও কলামে সাজানো, সাধারণত relational database-এ। উদাহরণ: গ্রাহকের রেকর্ড, বিক্রয় লেনদেন, কর্মচারীর তথ্য।
-   - `Semi-structured` — নির্দিষ্ট টেবিল আকারে নয়, কিন্তু tag, key বা metadata আছে। উদাহরণ: `JSON`, `XML`, ইমেইল।
-   - `Unstructured` — কোনো পূর্বনির্ধারিত কাঠামো নেই। উদাহরণ: ছবি, ভিডিও, অডিও, সোশ্যাল মিডিয়া পোস্ট, ডকুমেন্ট।
-
-   **প্রযুক্তি**
-   - `Hadoop` — বিশাল dataset-এর জন্য distributed storage ও batch processing।
-   - `Apache Spark` — দ্রুত distributed processing ও analytics, প্রায়ই in-memory হিসাব করে।
-   - `NoSQL database` — scalable ও নমনীয় সংরক্ষণ। উদাহরণ: MongoDB, Cassandra।
-   - অন্যান্য: `Apache Kafka` (real-time streaming), `Hive` ও `Pig` (Hadoop-এ query), এবং `data lake` (কাঁচা data রাখার জায়গা)।
-
-   **প্রয়োগক্ষেত্র**
-   - **খুচরা ব্যবসা:** Amazon ও Daraz কেনাকাটা ও ব্রাউজিং-এর ইতিহাস বিশ্লেষণ করে পণ্যের সুপারিশ দেয়।
-   - **অর্থ ও ব্যাংকিং:** লেনদেন বিশ্লেষণ করে সম্ভাব্য প্রতারণা শনাক্ত করা হয়।
-   - **স্বাস্থ্যসেবা:** রোগীর রেকর্ড বিশ্লেষণ করে স্বাস্থ্য প্রবণতা ও চিকিৎসার সিদ্ধান্তে সহায়তা।
-   - **পরিবহন:** Uber ও Pathao GPS ও ট্রাফিক data দিয়ে রুট ও সময় নির্ধারণ করে।
-
-   Points to note
-   - প্রচলিত relational database এই data সামলাতে পারে না মূলত দুটি কারণে — আকার একটি মেশিনে আঁটে না, আর unstructured data টেবিলে বসানো যায় না। এজন্যই `NoSQL` ও `Hadoop`-এর মতো horizontally scalable প্রযুক্তি দরকার হয়।
-
-## 5. Write down different stage of data mining? *[Combined 5 Banks Assistant Maintenance Engineer 2019 CMPCT 1055 (ET: AUST)]*
-   a) Data Purification
-   b) Data Integration
-   c) Data Selection
-   d) Data Transformation
-   e) Data Mining (The Final Stage)
-   f) Pattern Evaluation
-   g) Knowledge Representation
-
-   Answer: The stages given in the question form the standard Knowledge Discovery in Databases (KDD) pipeline.
-
-   - a) Data Cleaning/Purification — removes noise, missing values and inconsistent data.
-   - b) Data Integration — combines data coming from multiple heterogeneous sources into one consistent store.
-   - c) Data Selection — retrieves only the data relevant to the analysis task from the integrated store.
-   - d) Data Transformation — converts data into a form suitable for mining, e.g., normalisation or aggregation.
-   - e) Data Mining — applies algorithms (clustering, classification, association rules) to extract patterns.
-   - f) Pattern Evaluation — identifies the genuinely interesting, useful patterns among everything the mining step produced.
-   - g) Knowledge Representation — presents the discovered knowledge to the user through visualisation, reports or dashboards.
-
-## 6. Database tuning and database mining বলতে কী বোঝেন? *[16th NTRCA Lecturer (ICT) (CSE): 2019 CMPCT 1077 (ET: N/A)]*
-
-   Answer: দুটি সম্পূর্ণ আলাদা কাজ — `Database tuning` ডাটাবেজকে **দ্রুত** করে, আর `Data mining` ডাটাবেজ থেকে **জ্ঞান** বের করে।
-
-   **Database Tuning**
-
-   ডাটাবেজের কর্মক্ষমতা (performance) বাড়ানোর প্রক্রিয়া — অর্থাৎ query যেন দ্রুত চলে এবং resource যেন কম লাগে।
-
-   কী কী করা হয়
-   - `Index tuning` — প্রয়োজনীয় column-এ index যোগ করা, অপ্রয়োজনীয় index বাদ দেওয়া। সবচেয়ে বড় প্রভাব এখানেই।
-   - `Query tuning` — ধীরগতির query খুঁজে বের করে নতুন করে লেখা; `EXPLAIN` দিয়ে execution plan পড়া।
-   - `Schema tuning` — প্রয়োজনে denormalization করে join কমানো, সঠিক data type বাছাই করা।
-   - `Hardware ও configuration tuning` — memory buffer, cache size, disk বিন্যাস ঠিক করা।
-   - `Statistics হালনাগাদ রাখা`, যাতে query optimizer সঠিক পরিকল্পনা বেছে নিতে পারে।
-   ```
-      Tuning-এর আগে : SELECT * FROM Employee WHERE dept_id = 10;
-                      index নেই -> full table scan, ১০ লক্ষ row পড়া
-
-      Tuning-এর পরে : CREATE INDEX idx_emp_dept ON Employee(dept_id);
-                      -> B+ tree lookup, প্রায় ৪টি block read
-   ```
-
-   **Data Mining**
-
-   বিশাল dataset থেকে আগে অজানা, কাজে লাগার মতো **প্যাটার্ন, নিয়ম ও সম্পর্ক** আবিষ্কারের প্রক্রিয়া, যাতে ব্যবসায়িক সিদ্ধান্ত নেওয়া যায়।
-
-   প্রধান কৌশলগুলো
-   - `Classification` — কোন শ্রেণিতে পড়বে তা পূর্বাভাস দেওয়া (ঋণ ফেরত দেবে কি দেবে না)। Bayes, rule-based, KNN।
-   - `Clustering` — মিল থাকা জিনিস দলবদ্ধ করা (গ্রাহক segmentation)। k-means, hierarchical।
-   - `Regression` — সংখ্যামান পূর্বাভাস (আগামী মাসের বিক্রয়)।
-   - `Association rule mining` — কোন জিনিসের সাথে কোনটি কেনা হয় (market basket analysis)। Apriori, FP-Growth।
-
-   পার্থক্য এক নজরে
-
-   | Point | Database Tuning | Data Mining |
-   |---|---|---|
-   | উদ্দেশ্য | গতি ও কর্মক্ষমতা বাড়ানো | লুকানো প্যাটার্ন খুঁজে বের করা |
-   | কাজ করে | ডাটাবেজ **সিস্টেমের** উপর | ডাটাবেজের **data**-র উপর |
-   | কে করে | DBA | ডেটা বিশ্লেষক / ডেটা সায়েন্টিস্ট |
-   | ফলাফল | একই উত্তর, কিন্তু দ্রুত | সম্পূর্ণ নতুন তথ্য |
-   | উদাহরণ | query ২ মিনিট থেকে ২ সেকেন্ডে নামানো | "এই গ্রাহকেরা অ্যাকাউন্ট বন্ধ করে দিতে পারেন" |
-
-   Points to note
-   - নাম দুটিতে "database" থাকলেও সম্পর্ক নেই। মনে রাখার সহজ উপায়: **tuning ইঞ্জিন ঠিক করে, mining সোনা খোঁজে।**
-
-## 7. (ক) Data Mining and Data Warehousing বলতে কী বোঝায়? এদের মধ্যে সম্পর্ক কী? এদের উপকারিতা কী? *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1095-1096 (ET: N/A)]*
-
-   Answer: **Data Warehousing কী**
-
-   `Data Warehouse` হলো একটি কেন্দ্রীয় ভাণ্ডার, যা একাধিক উৎস থেকে data সংগ্রহ করে একত্র করে। এটি প্রতিষ্ঠানকে বিপুল পরিমাণ **বর্তমান ও ঐতিহাসিক** data সংরক্ষণ ও বিশ্লেষণ করতে দেয়, query ও reporting-এর জন্য। এর মূল উদ্দেশ্য — পরিষ্কার, সামঞ্জস্যপূর্ণ ও সময়োপযোগী data দিয়ে **সিদ্ধান্ত গ্রহণে সহায়তা করা**।
-
-   এর গঠন
-   - `Data sources` — operational সিস্টেম, ডাটাবেজ ও বাইরের feed যা কাঁচা data দেয়।
-   - `ETL process` — উৎস থেকে data বের করে (Extract), উপযুক্ত রূপে বদলে (Transform), warehouse-এ ঢোকায় (Load)।
-   - `Data warehouse database` — পরিষ্কার ও রূপান্তরিত data-র কেন্দ্রীয় ভাণ্ডার, সাধারণত multidimensional ভাবে সাজানো।
-   - `Metadata` — warehouse-এর data-র গঠন, উৎস ও ব্যবহার বর্ণনা করে।
-   - `Data marts` — warehouse থেকে তৈরি ছোট, নির্দিষ্ট বিভাগভিত্তিক ভাণ্ডার।
-   - `OLAP tools` — multidimensional বিশ্লেষণ ও জটিল query চালায়।
-   - `End-user access tools` — dashboard ও BI tool, যা দিয়ে ব্যবসায়িক ব্যবহারকারী নিজেই রিপোর্ট বের করেন।
-
-   **Data Mining কী**
-
-   বিশাল dataset থেকে আগে অজানা, অর্থবহ **প্যাটার্ন ও সম্পর্ক** আবিষ্কারের প্রক্রিয়া। প্রধান কৌশল: `classification` ও `prediction`, `regression analysis`, `clustering`, এবং `association rule mining` (market basket analysis, Apriori, FP-Growth)।
-
-   **এদের মধ্যে সম্পর্ক**
-   ```
-      Operational DB  --ETL-->  DATA WAREHOUSE  --mining-->  প্যাটার্ন ও জ্ঞান
-      (যা এখন ঘটছে)              (যা ঘটেছে)                  (যা ঘটতে পারে)
-   ```
-   - Data warehouse হলো **জায়গা**, data mining হলো **কাজ**। Warehouse গুদাম, mining সেই গুদামে খোঁজাখুঁজি।
-   - Mining-এর জন্য পরিষ্কার, একত্রিত ও ঐতিহাসিক data দরকার — warehouse ঠিক সেটিই সরবরাহ করে। Warehouse ছাড়া mining চালাতে হলে প্রতিবার আলাদা আলাদা সিস্টেম থেকে data জোড়া লাগাতে হতো।
-   - অর্থাৎ warehouse mining-কে **সম্ভব ও নির্ভরযোগ্য** করে তোলে।
-
-   **উপকারিতা**
-
-   Data warehouse-এর উপকারিতা
-   - কেন্দ্রীভূত data থেকে দ্রুত ও উন্নত সিদ্ধান্ত।
-   - শক্তিশালী business intelligence ও পরিচালন অন্তর্দৃষ্টি।
-   - উচ্চ data গুণমান ও সামঞ্জস্য।
-   - বিশাল ও বর্ধনশীল dataset সামলানোর ক্ষমতা (scalability)।
-
-   Data mining-এর উপকারিতা
-   - গ্রাহক আচরণ বোঝা ও segmentation।
-   - প্রতারণা শনাক্তকরণ ও ঝুঁকি নিরূপণ।
-   - বিক্রয় ও চাহিদার পূর্বাভাস।
-   - পণ্যের সুপারিশ ও লক্ষ্যভিত্তিক বিপণন।
-
-   Points to note
-   - Warehouse-এর অসুবিধাও আছে — খরচ বেশি, দক্ষ লোকবল লাগে, তৈরি হতে সময় লাগে এবং বিভিন্ন উৎস যুক্ত করা কঠিন।
-
-## 8. What is Data warehouse? Why We Need Data Warehouse? Advantages of Data warehousing. *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 CMPCT 1162 (ET: N/A)]*
-
-   Answer: A `data warehouse` is a **central repository that collects and integrates data from multiple sources**. It lets an organisation store and analyse large volumes of current **and historical** data for querying and reporting. Its main goal is to support decision-making with clean, consistent and timely data.
-
-   **Why we need a data warehouse**
-
-   The problem it solves
-   ```
-      Without a warehouse - a bank with four systems:
-         Core banking DB : current balances
-         Card system     : card transactions
-         Loan system     : loan records
-         Branch files    : local spreadsheets
-
-      The MD asks "which branches are losing deposits?"
-         - the four systems disagree on what a "customer" is
-         - none of them keeps data older than 2 years
-         - running the query on the live system slows down the counter
-         -> nobody can answer.
-   ```
-   - **Operational databases are built for transactions, not analysis.** They are optimised for fast `INSERT` and `UPDATE` on current data, and they keep little history.
-   - **Running heavy analytical queries on the live database slows down real customers.** Separating the two is the main practical reason warehouses exist.
-   - **Data is scattered and inconsistent** across systems. The warehouse gives a single, unified view.
-   - **History is needed for trend analysis.** The warehouse keeps years of data that the operational system has long since archived.
-
-   How it is built
-   ```
-      Operational sources ---> ETL ---> DATA WAREHOUSE ---> OLAP / BI tools
-                            Extract           |            Dashboards, reports
-                            Transform         +--> Data marts (per department)
-                            Load
-   ```
-   - `ETL` extracts data from each source, transforms it into a common clean format, and loads it into the warehouse.
-   - `Metadata` describes the structure, source and usage of the data.
-   - `Data marts` are smaller, focused subsets for one business area.
-
-   **Advantages of data warehousing**
-   - **Better, faster decisions**, because all the data sits in one place.
-   - **Strong business intelligence** and operational insight.
-   - **High data quality and consistency** — the ETL step cleans and reconciles conflicting values.
-   - **Scalability** for large and growing datasets.
-   - **Historical analysis** — trends over years become visible.
-   - **The live system stays fast**, because analysts query the warehouse instead.
-
-   The costs, for balance
-   - High cost, the need for skilled staff, long setup time, and real difficulty integrating different source systems.
-
-   Points to note
-   - A one-line distinction worth remembering: a **database** holds what is happening *now* and is optimised for writing; a **data warehouse** holds what has happened *over years* and is optimised for reading.
-
-## 9. Explain data warehouse with figure. Describe fact table and dimension table with example. *[ICT Ministry Assistant Programmer 2017 CMPCT 1243-1244 (ET: N/A)]*
-
-   Answer:
-
-   ![Data warehouse architecture diagram showing operational source systems feeding an ETL layer, which loads the central data warehouse, with data marts and OLAP tools above it serving end-user reporting](images/data-warehouse-architecture.webp)
-
-   *Source systems feed ETL, which loads the warehouse; OLAP and BI tools read from it. (Diagram: GeeksforGeeks, "Data Warehousing".)*
-
-   ```
-      Operational Source 1 ---+
-      Operational Source 2 ---+--->  ETL  --->  [ DATA WAREHOUSE ]
-      External Data        ---+    Extract            |
-                                   Transform          +--> Data Marts
-                                   Load               |
-                                                      +--> OLAP / BI Tools
-                                                              |
-                                                              v
-                                                     Dashboards & Reports
-   ```
-
-   Fact table
-   - Holds the measurable, numeric business facts — the "what happened" — such as `sale_amount`, `quantity_sold`. It also stores foreign keys pointing to the related dimension tables.
-   - Example: `Sales_Fact(product_id, store_id, date_id, quantity_sold, sale_amount)`.
-
-   Dimension table
-   - Holds the descriptive context around a fact — the "who, what, where, when" — such as product name, store location or calendar date.
-   - Example: `Product_Dim(product_id, product_name, category, brand)`, `Store_Dim(store_id, city, region)`, `Date_Dim(date_id, day, month, year)`.
-
-   - Together they form a star schema: one central fact table surrounded by its dimension tables, which is the standard layout for a data warehouse.
+## 11. (২) (গ) ডেটাবেজ ইনডেক্সিং কী? ইনডেক্সিং এর সুবিধা অসুবিধা বর্ণনা করুন। ১+৪ = ৫ *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+Answer: (Answered in English, as required for IT topics.) Database indexing is a way to find rows quickly without reading the whole table. An index is a small extra structure that keeps the values of a column in order, with a pointer to the row where each value is stored.
+
+Simple example: to find a topic in a book, we do not read every page. We look at the index at the back, get the page number and go there. A database index works in the same way.
+
+```
+   Index on Roll                      Student table (on disk)
+ +------+---------+             +-----+------+---------+-------+
+ | Roll | Pointer |             | Row | Roll | Name    | Dept  |
+ +------+---------+             +-----+------+---------+-------+
+ | 101  |  row 3  |----+        |  1  | 105  | Karim   | CSE   |
+ | 102  |  row 4  |    |        |  2  | 103  | Salma   | EEE   |
+ | 103  |  row 2  |    +------->|  3  | 101  | Rahim   | CSE   |
+ | 105  |  row 1  |             |  4  | 102  | Nadia   | ICT   |
+ +------+---------+             +-----+------+---------+-------+
+```
+
+```sql
+CREATE INDEX idx_roll ON Student(Roll);
+
+SELECT Name FROM Student WHERE Roll = 101;   -- now uses the index
+```
+- Without the index, the DBMS checks every row (full table scan).
+- With a B+ tree index, it goes from the root to the leaf in a few steps, takes the pointer and reads only that row. For 1,000,000 rows it needs only a few page reads.
+
+Advantages
+- Fast search: `SELECT` with `WHERE` becomes much faster.
+- Fast sorting: `ORDER BY` and `GROUP BY` can use the order that is already in the index.
+- Fast joins: matching rows of two tables are found quickly when the join column has an index.
+- Range search: a B+ tree index finds values such as `Roll BETWEEN 101 AND 110` easily.
+- No duplicate values: a unique index stops the same value from being entered twice.
+- Less disk reading, so the load on the server is lower.
+
+Disadvantages
+- Extra storage: each index takes its own disk space.
+- Slow writing: on every `INSERT`, `DELETE`, or `UPDATE` of an indexed column, the index must also be changed.
+- More maintenance: indexes can become scattered (fragmented) and may need to be rebuilt.
+- Not always useful: on a small table, or a column with very few different values (such as Gender), a full scan can be just as good.
+- Too many indexes make it harder for the DBMS to choose the best one and slow down data entry.
+
+When to use it
+
+| Make an index | Avoid an index |
+|---|---|
+| Large table | Very small table |
+| Column used often in `WHERE`, `JOIN`, `ORDER BY` | Column that is rarely searched |
+| Column with many different values | Column with only 2 or 3 different values |
+| Table that is read much more than it is changed | Table with very frequent insert and update |
+
+Points to note
+- In short: an index makes reading faster, but costs extra space and slower writing.
+- Most DBMSs make an index on the primary key by themselves.
 
 # Database Backup & Disaster Recovery (9)
 
@@ -17412,7 +20211,7 @@ Points to note
 - **Replication is not a backup.** It protects against hardware and site failure, but it faithfully copies human error and malware. Both layers are required.
 - A transaction still in flight when the server dies was never committed, so losing it is correct — that is `atomicity` working as designed. Zero data loss refers only to **committed** transactions.
 
-# PL/SQL & Database Triggers (7)
+# PL/SQL & Database Triggers (9)
 
 ## 1. Explain Database Trigger with example. *[DPDC Assistant Engineer (CSE) 17.10.2025 CMPCT 1453 (ET: N/A)]*
 
@@ -17908,7 +20707,127 @@ Points to note
    - `Employee.salary%TYPE` makes the variable take the column's exact data type. If the column is later widened, the code still compiles — a habit worth keeping.
    - For a large table, Method 1 is far faster: one SQL statement instead of a row-by-row loop. The PL/SQL version is shown because the question asks for a *program*, and because it demonstrates cursors and exception handling.
 
-# SQL Joins & Operations (7)
+## 8. 8 (b) Why do we use a trigger? Write a trigger that inserts the timestamp in another table as soon as an insert or update is done in a table. 4 *[46th BCS Computer Science (971) (ET: BPSC)]*
+
+Answer: A trigger is a stored block of code that the database runs automatically when a given event (INSERT, UPDATE or DELETE) happens on a table. We use triggers to do a job automatically every time, such as keeping an audit log, enforcing a business rule or updating related data.
+
+Why we use a trigger
+- Auditing: record who changed what and when.
+- Enforcing rules that simple constraints cannot (for example, "salary cannot go down").
+- Keeping derived data in step (update a stock total when a sale is inserted).
+- The application does not need extra code; the database does it every time, so nothing is forgotten.
+
+Trigger: store a timestamp in another table after every insert or update (MySQL)
+```sql
+CREATE TABLE employee (
+    emp_id  INT PRIMARY KEY,
+    name    VARCHAR(50),
+    salary  DECIMAL(10,2)
+);
+
+CREATE TABLE employee_log (
+    log_id     INT AUTO_INCREMENT PRIMARY KEY,
+    emp_id     INT,
+    action     VARCHAR(10),
+    changed_at TIMESTAMP
+);
+
+DELIMITER $$
+
+CREATE TRIGGER trg_employee_insert
+AFTER INSERT ON employee
+FOR EACH ROW
+BEGIN
+    INSERT INTO employee_log (emp_id, action, changed_at)
+    VALUES (NEW.emp_id, 'INSERT', NOW());
+END$$
+
+CREATE TRIGGER trg_employee_update
+AFTER UPDATE ON employee
+FOR EACH ROW
+BEGIN
+    INSERT INTO employee_log (emp_id, action, changed_at)
+    VALUES (NEW.emp_id, 'UPDATE', NOW());
+END$$
+
+DELIMITER ;
+```
+
+How it works
+- `AFTER INSERT` / `AFTER UPDATE`: the trigger fires after the row is saved.
+- `FOR EACH ROW`: it fires once for every row inserted or updated.
+- `NEW.emp_id`: the value of the new (or updated) row.
+- `NOW()`: the current date and time, stored in `changed_at`.
+- `DELIMITER $$` lets the `;` inside the body stay part of the trigger. MySQL allows only one event per trigger, so we write one for INSERT and one for UPDATE.
+
+Test
+```sql
+INSERT INTO employee VALUES (1, 'Rahim', 30000);
+UPDATE employee SET salary = 35000 WHERE emp_id = 1;
+SELECT * FROM employee_log;
+```
+```
+log_id | emp_id | action | changed_at
+1      | 1      | INSERT | 2026-12-31 10:15:02
+2      | 1      | UPDATE | 2026-12-31 10:16:40
+```
+
+Points to note
+- In Oracle, one trigger can handle both events: `AFTER INSERT OR UPDATE ON employee FOR EACH ROW`, using `:NEW.emp_id` and `SYSTIMESTAMP`.
+- Too many triggers slow down inserts and make bugs hard to find, because they run silently.
+
+## 9. What is trigger? When it is used? Write down some advantages of trigger. *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 (ET: CTI)]*
+
+Answer: A trigger is a block of SQL code stored in the database that runs automatically when a certain event, such as INSERT, UPDATE or DELETE, happens on a table. It is used when some work must be done every time the data changes.
+
+Parts of a trigger
+
+| Part | Meaning | Example |
+|---|---|---|
+| Event | What starts the trigger | `UPDATE` on the `account` table |
+| Timing | Before or after the event | `BEFORE`, `AFTER` |
+| Action | The SQL code that runs | Insert a row in the log table |
+
+When a trigger is used
+- To keep an audit log: who changed which data, and when.
+- To check data before saving it, when the rule is too complex for a `CHECK` constraint.
+- To fill or update a value automatically, for example to reduce the stock after a sale.
+- To stop a wrong or unsafe change, for example a withdrawal larger than the balance.
+- To keep a second table up to date with the first one.
+
+Example (MySQL): save every balance change of a bank account
+```sql
+CREATE TRIGGER trg_balance_log
+AFTER UPDATE ON account
+FOR EACH ROW
+INSERT INTO account_log (acc_no, old_balance, new_balance, changed_at)
+VALUES (OLD.acc_no, OLD.balance, NEW.balance, NOW());
+```
+```sql
+UPDATE account SET balance = 7000 WHERE acc_no = 101;
+```
+```
+account_log after the update (the old balance was 5000)
+
+acc_no | old_balance | new_balance | changed_at
+101    | 5000        | 7000        | 2022-03-01 10:15:00
+```
+Nobody wrote an INSERT for the log table. The trigger did it.
+
+Advantages of a trigger
+- It is automatic: no user or program has to call it.
+- The rule is kept in one place and works for every application that uses the table.
+- It helps to keep data correct (data integrity).
+- It gives an automatic history of changes for security and audit.
+- It reduces repeated code in the applications.
+- It can stop an invalid transaction before the data is saved.
+
+Points to note
+- `OLD` means the row before the change and `NEW` means the row after the change.
+- A trigger cannot be called by hand like a stored procedure.
+- Too many triggers make INSERT and UPDATE slower and are hard to debug. For simple rules, use `NOT NULL`, `UNIQUE`, `CHECK` or a foreign key.
+
+# SQL Joins & Operations (8)
 
 ## 1. Which join is used for including not matching all records with output? *[BCC Assistant Programmer 11.11.2023 CMPCT 548 (ET: N/A)]*
 
@@ -18406,6 +21325,99 @@ Points to note
    - MySQL has no `FULL OUTER JOIN`. Simulate it with `LEFT JOIN ... UNION ... RIGHT JOIN`.
    - The `OUTER` keyword is optional everywhere: `LEFT JOIN` = `LEFT OUTER JOIN`.
 
+## 8. What is the difference among Inner join, Left outer join and right outer join? 5 *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
+Answer: An `INNER JOIN` returns only the rows that match in both tables. A `LEFT OUTER JOIN` returns all rows of the left table plus the matching rows of the right table, putting `NULL` where the right side has no match. A `RIGHT OUTER JOIN` returns all rows of the right table plus the matching rows of the left table, putting `NULL` where the left side has no match.
+
+A `JOIN` combines rows of two tables using a related column (a join condition such as `E.dept_id = D.dept_id`).
+
+Example tables
+
+Employee
+
+| emp_id | name | dept_id |
+|---|---|---|
+| 1 | Rahim | 10 |
+| 2 | Karim | 20 |
+| 3 | Salma | NULL |
+
+Department
+
+| dept_id | dept_name |
+|---|---|
+| 10 | IT |
+| 20 | HR |
+| 30 | Finance |
+
+(a) Inner join
+
+![Inner join Venn diagram: only the overlapping part of table A and table B is returned](images/sql-join-inner.webp)
+
+```sql
+SELECT E.name, D.dept_name
+FROM Employee E
+INNER JOIN Department D ON E.dept_id = D.dept_id;
+```
+
+| name | dept_name |
+|---|---|
+| Rahim | IT |
+| Karim | HR |
+
+Salma (no department) and Finance (no employee) are dropped.
+
+(b) Left outer join
+
+![Left outer join Venn diagram: all of table A plus the overlapping part with table B](images/sql-join-left.webp)
+
+```sql
+SELECT E.name, D.dept_name
+FROM Employee E
+LEFT OUTER JOIN Department D ON E.dept_id = D.dept_id;
+```
+
+| name | dept_name |
+|---|---|
+| Rahim | IT |
+| Karim | HR |
+| Salma | NULL |
+
+Every employee is kept. Salma gets `NULL` for the department.
+
+(c) Right outer join
+
+![Right outer join Venn diagram: all of table B plus the overlapping part with table A](images/sql-join-right.webp)
+
+```sql
+SELECT E.name, D.dept_name
+FROM Employee E
+RIGHT OUTER JOIN Department D ON E.dept_id = D.dept_id;
+```
+
+| name | dept_name |
+|---|---|
+| Rahim | IT |
+| Karim | HR |
+| NULL | Finance |
+
+Every department is kept. Finance gets `NULL` for the employee name.
+
+Difference table
+
+| Point | Inner join | Left outer join | Right outer join |
+|---|---|---|---|
+| Rows returned | Only matching rows | All left rows + matches | All right rows + matches |
+| Unmatched left rows | Dropped | Kept, right columns `NULL` | Dropped |
+| Unmatched right rows | Dropped | Dropped | Kept, left columns `NULL` |
+| Result size (example) | 2 rows | 3 rows | 3 rows |
+| Typical use | Records that exist in both | "All employees, with department if any" | "All departments, with employees if any" |
+
+Points to note
+- `LEFT JOIN` = `LEFT OUTER JOIN`, and `RIGHT JOIN` = `RIGHT OUTER JOIN`; the word OUTER is optional.
+- `A RIGHT JOIN B` gives the same rows as `B LEFT JOIN A`. MySQL supports both; SQLite added RIGHT JOIN only in version 3.39.
+- To find unmatched rows, use a left join with `WHERE D.dept_id IS NULL`.
+- A `WHERE` filter on the right table's column removes the `NULL` rows and turns a left join back into an inner join.
+
 # Distributed & Parallel Databases (5)
 
 ## 1. (খ) Speedup এবং Scaleup চিত্রসহ ব্যাখ্যা করুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 613 (ET: N/A)]*
@@ -18801,7 +21813,7 @@ ALTER TABLE Student ALTER COLUMN age TYPE age_domain;
 MySQL does not support `CREATE DOMAIN`, so a `CHECK` constraint on the column is the usual way there.
 - Name your constraints (`chk_age`). It makes the error message readable and lets you drop the constraint by name later.
 
-# NoSQL, NewSQL & Modern Databases (2)
+# NoSQL, NewSQL & Modern Databases (3)
 
 ## 1. What are the limitations of DBMS and how to related newsql with SQL and No-SQL. *[Islami Bank PLC Quality Assurance (QA) Engineer 14.03.2025 CMPCT 1332 (ET: BUET)]*
 
@@ -18899,6 +21911,52 @@ MySQL does not support `CREATE DOMAIN`, so a `CHECK` constraint on the column is
    ![The CAP theorem triangle showing consistency, availability and partition tolerance, with the rule that a distributed system can guarantee only two of the three](images/cap-theorem.webp)
 
    *The **CAP theorem** is why the two families differ. A relational database chooses **consistency** and gives ACID, fixed schemas, SQL and joins — ideal for banking. A NoSQL store usually chooses **availability** and gives BASE semantics, flexible or schema-less documents, horizontal scaling and no joins — ideal for huge, fast-changing, loosely structured data. Neither is better; they sit on different corners of the triangle. (Diagram: GeeksforGeeks, "CAP Theorem".)*
+
+## 3. A bank is considering replacing its relational database system with MongoDB for its core banking application. Discuss whether this is an appropriate decision and justify why an RDBMS or NoSQL database would be more suitable. *[Combined Bank Assistant Database Administrator 08.05.2026]*
+
+Answer: Replacing the RDBMS with MongoDB for the core banking system is usually not a good decision. Core banking handles money (accounts, balances, transfers, the general ledger), and it needs strict ACID transactions, a fixed schema, strong constraints and complex reporting. An RDBMS gives all of these by design, so it is the better choice for the core. MongoDB (NoSQL) fits better in the side systems of the bank.
+
+What a core banking system needs
+- Strong consistency: every balance must be exactly right at every moment.
+- ACID transactions across many records: a transfer debits one account and credits another as one unit.
+- Fixed, well-defined structure: account, customer, transaction and ledger tables do not change shape often.
+- Integrity rules: primary keys, foreign keys, `CHECK` constraints (for example balance cannot go below the limit).
+- Complex queries and reports: joins, aggregations, end-of-day and regulatory reports with SQL.
+- Audit trail and regulator acceptance.
+
+RDBMS vs MongoDB for core banking
+
+| Point | RDBMS (Oracle, PostgreSQL, SQL Server) | MongoDB (NoSQL document database) |
+|---|---|---|
+| Data model | Tables with a fixed schema | JSON-like documents with a flexible schema |
+| Transactions | Full ACID is the default and is mature | ACID for multi-document transactions is supported (since version 4.0), but it is extra work and has limits on size and time |
+| Integrity | Foreign keys and constraints are enforced by the database | No foreign keys; integrity is left to the application code |
+| Joins and reporting | Strong SQL joins and aggregations | `$lookup` exists, but complex joins are slower and harder |
+| Scaling | Mostly vertical; horizontal is harder | Easy horizontal scaling with sharding |
+| Best for | Money, ledgers, accounts, strict records | Large, fast-changing or semi-structured data |
+
+Justification
+- Money data is highly structured and must never be inconsistent, so the strict schema and constraints of an RDBMS are a strength, not a weakness.
+- In an RDBMS a bug in the application cannot break a foreign key or a check constraint; in MongoDB the application must enforce these rules itself, which adds risk.
+- Banking reports (trial balance, statements, regulatory returns) need many joins. SQL does this naturally.
+- Moving a working core system means a full data migration, retraining staff, rewriting code and new audits. The cost and risk are high and the gain is small.
+
+Where MongoDB is a good choice in a bank
+- Customer 360 view, mobile app data and user profiles.
+- Logs, clickstream, chat and notification history.
+- Product catalogue, documents and KYC images metadata.
+- Read-heavy caches of transaction history for internet banking.
+
+Recommended design (polyglot persistence)
+```
+   Core banking (accounts, ledger, transfers)  -->  RDBMS
+   Digital channels, logs, analytics data       -->  MongoDB / NoSQL
+   The two are linked by APIs or change-data-capture (CDC)
+```
+
+Points to note
+- The decision is not "NoSQL is bad". It is about the right tool for the workload.
+- If the bank still wants MongoDB in the core, it must use multi-document transactions, majority write concern and a separate, strictly controlled ledger service, and test it heavily.
 
 # Database Connectivity (JDBC) (2)
 
@@ -19075,7 +22133,7 @@ Points to note
 - Embedded SQL is largely historical now — modern applications use call-level APIs such as `JDBC` and `ODBC`, which need no precompiler and work with any database through a driver. Oracle's `Pro*C` and PostgreSQL's `ECPG` are the surviving examples.
 - In dynamic embedded SQL, never build the statement by joining strings with user input — that is exactly how `SQL injection` happens.
 
-# Relational Keys (Candidate, Super, Primary, Foreign Key) (1)
+# Relational Keys (Candidate, Super, Primary, Foreign Key) (2)
 
 ## 1. Employee table( NID, Company_ID, Name, Mobile Number). Assume every record has a unique Mobile number. Find the number of super key, candidate key. And give example of two candidate key. *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 399 (ET: BUET)]*
 
@@ -19094,6 +22152,59 @@ Points to note
    - Total super keys = `8 + 8 - 4 = 12`. <!-- verify -->
 
    - Out of these 12, only the 2 minimal ones (`{NID}` and `{Mobile Number}`) are candidate keys; the rest are super keys but not candidate keys because they carry extra, unnecessary attributes.
+
+## 2. Given the relation Employee(EmployeeID, NationalID, Email, Name, Department), where EmployeeID, NationalID, and Email are unique, identify the super keys, candidate keys, and the most appropriate primary key with justification. *[Combined Bank Assistant Database Administrator 08.05.2026]*
+
+Answer: Candidate keys are `{EmployeeID}`, `{NationalID}` and `{Email}`. Any set of attributes that contains at least one of these three is a super key (28 super keys in all). The best primary key is `EmployeeID`.
+
+Definitions
+- Super key: any set of one or more attributes that uniquely identifies each row.
+- Candidate key: a minimal super key (remove any attribute and it no longer identifies rows uniquely).
+- Primary key: the one candidate key chosen to identify rows; it cannot be NULL. The other candidate keys become alternate keys.
+
+Relation: `Employee(EmployeeID, NationalID, Email, Name, Department)`. Given: EmployeeID, NationalID and Email are each unique. Name and Department can repeat.
+
+Super keys
+- Single attributes: `{EmployeeID}`, `{NationalID}`, `{Email}`.
+- Any of these with extra attributes, for example `{EmployeeID, Name}`, `{NationalID, Department}`, `{EmployeeID, Email}`, `{Email, Name, Department}`, and the whole set `{EmployeeID, NationalID, Email, Name, Department}`.
+- Not super keys: `{Name}`, `{Department}`, `{Name, Department}` (two people can share both).
+
+Counting them
+
+```
+ All non-empty subsets of 5 attributes          = 2^5 - 1 = 31
+ Subsets made only of {Name, Department}
+ (these cannot identify rows)                   = 2^2 - 1 = 3
+ Super keys                                     = 31 - 3  = 28
+```
+
+Candidate keys
+- `{EmployeeID}`, `{NationalID}`, `{Email}`: each is a single attribute, so it is already minimal.
+- `{EmployeeID, Name}` is a super key but not a candidate key, because `Name` is extra.
+
+Primary key choice: `EmployeeID`
+
+| Candidate key | Good points | Problems as primary key |
+|---|---|---|
+| `EmployeeID` | Short, numeric, made by the company, never changes, never NULL | None |
+| `NationalID` | Unique per person | Sensitive personal data; long; a new foreign employee may not have one |
+| `Email` | Unique | Can change (name change, new domain); long text makes slower joins |
+
+- `NationalID` and `Email` stay as alternate keys and get `UNIQUE` constraints.
+
+```sql
+CREATE TABLE Employee (
+    EmployeeID  INT PRIMARY KEY,
+    NationalID  VARCHAR(17) UNIQUE NOT NULL,
+    Email       VARCHAR(100) UNIQUE NOT NULL,
+    Name        VARCHAR(100),
+    Department  VARCHAR(50)
+);
+```
+
+Points to note
+- Every candidate key is a super key, but not every super key is a candidate key.
+- A good primary key is unique, not NULL, stable (does not change) and small.
 
 # Indexing in DBMS (1)
 

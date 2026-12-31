@@ -1,25 +1,25 @@
 <!-- TOC START -->
-**Table of Contents** — 9 subtopics · 42 questions
+**Table of Contents** — 9 subtopics · 49 questions
 
-- [Cloud Service Models (14)](#cloud-service-models-14)
-- [Virtualization & Containers (VM vs Container) (9)](#virtualization--containers-vm-vs-container-9)
-- [Cloud Storage & Fundamentals (7)](#cloud-storage--fundamentals-7)
+- [Cloud Service Models (15)](#cloud-service-models-15)
+- [Virtualization & Containers (VM vs Container) (10)](#virtualization--containers-vm-vs-container-10)
+- [Cloud Storage & Fundamentals (10)](#cloud-storage--fundamentals-10)
 - [Cluster, Grid & Distributed Computing (4)](#cluster-grid--distributed-computing-4)
 - [Scalability (Horizontal & Vertical Scaling) (3)](#scalability-horizontal--vertical-scaling-3)
 - [Edge Computing & Fog Computing (2)](#edge-computing--fog-computing-2)
+- [High Availability & System Redundancy (2)](#high-availability--system-redundancy-2)
+- [Cloud Security & Compliance (2)](#cloud-security--compliance-2)
 - [Virtualization & Resource Allocation (1)](#virtualization--resource-allocation-1)
-- [High Availability & System Redundancy (1)](#high-availability--system-redundancy-1)
-- [Cloud Security & Compliance (1)](#cloud-security--compliance-1)
 
 <!-- TOC END -->
 
 ---
 
-## Cloud Service Models (14)
+## Cloud Service Models (15)
 
 1. **Define Cloud Computing. Explain its major service models and discuss their applications and potential uses in the banking sector.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
-2. A startup company wants to launch a new web application. They do not want to manage any underlying hardware, operating systems, or even the runtime environment; they only want to focus on writing and deploying their code. Based on your understanding of Cloud Service Models, which model (IaaS, PaaS, or SaaS) is most appropriate for them? Provide two real-world examples of platforms that provide this specific type of service. [SO IT 25-07-2026]
+2. A startup company wants to launch a new web application. They do not want to manage any underlying hardware, operating systems, or even the runtime environment; they only want to focus on writing and deploying their code. Based on your understanding of Cloud Service Models, which model (IaaS, PaaS, or SaaS) is most appropriate for them? Provide two real-world examples of platforms that provide this specific type of service. [SO IT 25-07-2026] *[Combined Bank Senior Officer (IT) 25.07.2026]*
 
 3. What is cloud computing? Mention its service models. *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
 
@@ -33,7 +33,7 @@
 
 8. **What do you mean by multi-tenancy in the cloud? Why is it beneficial for cloud service providers?** *[BDCCL Assistant Manager (Cloud) 14.10.2022 CMPCT 749 (ET: N/A)]*
 
-9. **(c) What are the three types of services provided by the cloud?** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CMPCT 888 (ET: N/A)]*
+9. **(c) What are the three types of services provided by the cloud?** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CMPCT 888 (ET: N/A)], [Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
 
 10. **(ক) Cloud Computing এর সার্ভিসগুলো লিখুন।** *[BPSC Assistant Programmer (ICT Ministry) 2021 CMPCT 770 (ET: N/A)]*
 
@@ -50,7 +50,9 @@
 
 14. **What is cloud computing? Mention five advantages threat of cloud computing. Describe IaaS, PaaS and SaaS.** *[Combined 3 Banks Assistant Programmer 2018 CMPCT 1196 (ET: N/A)]*
 
-## Virtualization & Containers (VM vs Container) (9)
+15. **Which cloud service model is mainly used by software developers? (IaaS, PaaS, SaaS)** *[BKKB Assistant Programmer 21.08.2026]*
+
+## Virtualization & Containers (VM vs Container) (10)
 
 1. **Define Virtualization. Describe the working principles of Type 1 and Type 2 Hypervisors with examples.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
@@ -73,7 +75,9 @@ A submarine cable connects Bangladesh to an international data center. At the ca
 
 9. **Explain Type 1 and Type 2 hypervisors in virtual machine operating system with figure.** *[Agrani Bank Ltd. Senior Officer (IT) 2017 CMPCT 1220 (ET: N/A)]*
 
-## Cloud Storage & Fundamentals (7)
+10. **Define Virtualization. Explain the role of the hypervisor and the difference between a Virtual Machine and a Container.** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
+
+## Cloud Storage & Fundamentals (10)
 
 1. **A server processes 2 million requests per day, with each request generating 1 KB of data. An additional 20% storage overhead is required for metadata and indexing. If the system maintains 3 copies of the data for redundancy, calculate the total storage capacity required to store the data for 30 days.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
@@ -88,6 +92,12 @@ A submarine cable connects Bangladesh to an international data center. At the ca
 6. **Describe the cloud base database briefly.** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 677 (ET: N/A)]*
 
 7. **What is Cloud Computing? Write its adventages and Disadventages?** *[NPCBL Junior Assistant Manager (ICT) 2022 CMPCT 642 (ET: BUET)]*
+
+8. **An increasing number of organizations in industry and business sectors adopt" cloud computing. List 5 key enabling technologies of cloud computing.** *[Combined Bank Assistant Engineer (IT) / AME 24.01.2026]*
+
+9. **(ii) Cloud Computing Classification** *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+10. **A bank wants to migrate its entire data center to the Cloud. Sketch a strategy and implementation plan for carrying out this migration.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 (ET: BIBM)]*
 
 ## Cluster, Grid & Distributed Computing (4)
 
@@ -113,14 +123,18 @@ A submarine cable connects Bangladesh to an international data center. At the ca
 
 2. **(গ) Edge Computing এর ধারণা সংক্ষেপে উপস্থাপন করুন।** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
-## Virtualization & Resource Allocation (1)
-
-1. A physical server has 32 CPU cores, 96\text{ GB} RAM, and 4\text{ TB} storage. Each virtual machine (VM) requires 4 CPU cores, 16\text{ GB} RAM, and 500\text{ GB} storage. Calculate the maximum number of VMs that can be hosted on the server without overcommitting resources. Identify which hardware resource limits the number of VMs. *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
-
-## High Availability & System Redundancy (1)
+## High Availability & System Redundancy (2)
 
 1. High-Availability Design: [BSCCPL AME 21-08-2026 (BUET)] A submarine cable operator wants to ensure that a DNS service remains available even if one physical server fails. where VM/container technology helps and where network redundancy is required.
 
-## Cloud Security & Compliance (1)
+2. **A bank's ATM network experiences an average of 4 hours of downtime every 30 days due to server maintenance and network glitches. Calculate the System Availability percentage for the month. If the bank processes an average of 500 transactions per hour with an average fee of Taka 0.50 per transaction, calculate the total revenue loss during this downtime.** *[Combined Bank Assistant Engineer (IT) / AME 24.01.2026]*
+
+## Cloud Security & Compliance (2)
 
 1. **How do assessment and audit reports help detect vulnerabilities and ensure compliance to cloud security posture?** *[Bangladesh Satellite Company Limited Assistant Engineer (CSE) 23.08.2025 CMPCT 1431 (ET: BUET)]*
+
+2. **A bank hosts its online banking platform on a public cloud infrastructure. Due to a cloud service outage, customers are unable to access services for several hours. Discuss the technical and legal responsibilities of both the cloud service provider and the bank.** *[Combined Bank Assistant Database Administrator 08.05.2026]*
+
+## Virtualization & Resource Allocation (1)
+
+1. A physical server has 32 CPU cores, 96\text{ GB} RAM, and 4\text{ TB} storage. Each virtual machine (VM) requires 4 CPU cores, 16\text{ GB} RAM, and 500\text{ GB} storage. Calculate the maximum number of VMs that can be hosted on the server without overcommitting resources. Identify which hardware resource limits the number of VMs. *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*

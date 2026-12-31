@@ -12,7 +12,6 @@ import {
 const R = reporter();
 const snap = JSON.parse(SNAPSHOT);
 const enc = encodeURIComponent;
-const SUB = 'NoSQL, NewSQL & Modern Databases';
 
 const index = dataJson('index.json');
 const topics = index.written.topics.map(t => t.topic);
@@ -52,14 +51,16 @@ async function layout(p, name) {
 }
 
 const db = W.database;
-const nosql = db.filter(q => q.sub === SUB);
+/* a Database subtopic with exactly two questions, taken from the data: ported questions make the subtopics grow */
+const SUB = [...new Set(db.map(q => q.sub))].find(s => db.filter(q => q.sub === s).length === 2);
+const pair = db.filter(q => q.sub === SUB);
 const sql = db.filter(q => q.sub === 'SQL Queries');
 const ms = W['ms-office'];
-R.check('data: the NoSQL subtopic has 2 questions', nosql.length === 2, String(nosql.length));
+R.check('data: a Database subtopic with 2 questions exists', pair.length === 2, String(SUB));
 
 /* subjects page: rows, groups, ticks and "X / Y subjects memorized" */
 async function subjects(browser, view, tag) {
-  const p = await seeded(browser, state([...nosql.map(q => q.id), ...ms.map(q => q.id), sql[0].id]), view);
+  const p = await seeded(browser, state([...pair.map(q => q.id), ...ms.map(q => q.id), sql[0].id]), view);
   await openV4(p, 'written/read');
   await p.waitForSelector('[data-testid="read-progress"]', { timeout: 15000 }).catch(() => {});
   const ids = (await rowIds(p, 'wr-topic-')).map(id => id.slice('wr-topic-'.length));
@@ -91,7 +92,7 @@ async function subjects(browser, view, tag) {
 
 /* subject page: subtopics biggest first, their ticks, the subject meter */
 async function subject(browser, view, tag) {
-  const p = await seeded(browser, state([...nosql.map(q => q.id), sql[0].id]), view);
+  const p = await seeded(browser, state([...pair.map(q => q.id), sql[0].id]), view);
   await openV4(p, 'written/read/database');
   await p.waitForSelector('[data-testid="wr-sub-0"]', { timeout: 15000 }).catch(() => {});
   const n = new Map();
@@ -123,8 +124,8 @@ async function subtopic(browser, view, tag) {
   const p = await seeded(browser, state(), view);
   await openV4(p, `written/read/database/${enc(SUB)}`);
   await p.waitForSelector('[data-testid="wr-memo1"]', { timeout: 15000 }).catch(() => {});
-  R.check(`${tag} sub: one card per question`, await count(p, '[data-testid^="wr-q"][data-memo]') === nosql.length);
-  R.check(`${tag} sub: exam tags from the data`, await count(p, '[data-testid="wr-exam"]') === nosql.reduce((a, q) => a + Math.min(3, (q.exams || []).length), 0));
+  R.check(`${tag} sub: one card per question`, await count(p, '[data-testid^="wr-q"][data-memo]') === pair.length);
+  R.check(`${tag} sub: exam tags from the data`, await count(p, '[data-testid="wr-exam"]') === pair.reduce((a, q) => a + Math.min(3, (q.exams || []).length), 0));
   const crumbs = await p.$$eval('[data-testid="crumb"]', l => l.map(e => e.innerText.trim()));
   R.check(`${tag} sub: crumbs Home › Written Reading mode › Database › subtopic`, crumbs.length === 4 && crumbs[3] === SUB, crumbs.join(' › '));
   R.check(`${tag} sub: the answer starts closed`, !(await has(p, 'wr-model0')));
@@ -164,7 +165,7 @@ async function subtopic(browser, view, tag) {
   R.check(`${tag} sub: a toast confirms`, await until(p, () => /Marked as memorized/.test(document.body.innerText)));
   await wait(400);
   let m = await memoOf();
-  R.check(`${tag} sub: saved in the progress state`, m[nosql[0].id] > 0 && !(nosql[1].id in m), JSON.stringify(m));
+  R.check(`${tag} sub: saved in the progress state`, m[pair[0].id] > 0 && !(pair[1].id in m), JSON.stringify(m));
   await p.reload({ waitUntil: 'domcontentloaded' });
   await p.waitForSelector('[data-testid="memo-count"]', { timeout: 15000 }).catch(() => {});
   R.check(`${tag} sub: kept after a reload`, await until(p, () => document.querySelector('[data-testid="memo-count"]')?.innerText === '1 / 2 memorized')
@@ -189,11 +190,11 @@ async function subtopic(browser, view, tag) {
   R.check(`${tag} sub: unmarking counts down`, await until(p, () => document.querySelector('[data-testid="memo-count"]')?.innerText === '1 / 2 memorized'), await memoCount());
   await wait(400);
   m = await memoOf();
-  R.check(`${tag} sub: an unmark is kept as a negative time`, m[nosql[1].id] < 0 && m[nosql[0].id] > 0, JSON.stringify(m));
-  R.check(`${tag} sub: Subject Care link`, (await p.$eval('[data-testid="v3w-care"]', e => e.getAttribute('href'))).endsWith(`/v4/written/care/database/${enc(SUB)}`));
+  R.check(`${tag} sub: an unmark is kept as a negative time`, m[pair[1].id] < 0 && m[pair[0].id] > 0, JSON.stringify(m));
+  R.check(`${tag} sub: Subject Care link`, decodeURIComponent(await p.$eval('[data-testid="v3w-care"]', e => e.getAttribute('href'))).endsWith(`/v4/written/care/database/${SUB}`));
   await p.$eval('[data-testid="wr-star0"]', e => e.click());
   await wait(300);
-  R.check(`${tag} sub: the star bookmarks the question`, (JSON.parse((await readKey(p, LS_KEY)) || '{}').bookmarks || []).includes(nosql[0].id));
+  R.check(`${tag} sub: the star bookmarks the question`, (JSON.parse((await readKey(p, LS_KEY)) || '{}').bookmarks || []).includes(pair[0].id));
   await layout(p, `${tag} sub`);
   const misses = await focusRing(p, 8);
   R.check(`${tag} sub: keyboard focus shows a ring`, !misses.length, misses.join(', '));

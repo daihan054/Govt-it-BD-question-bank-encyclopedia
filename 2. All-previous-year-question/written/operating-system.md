@@ -1,22 +1,22 @@
 <!-- TOC START -->
-**Table of Contents** — 15 subtopics · 220 questions
+**Table of Contents** — 15 subtopics · 255 questions
 
-- [Linux / Unix Commands & Administration (53)](#linux--unix-commands--administration-53)
-- [CPU Scheduling Algorithms (27)](#cpu-scheduling-algorithms-27)
-- [OS Concepts & System Software (25)](#os-concepts--system-software-25)
-- [Deadlock & Resource Allocation (24)](#deadlock--resource-allocation-24)
-- [Memory Management & Paging (18)](#memory-management--paging-18)
-- [Virtual Memory & Page Replacement (Thrashing) (16)](#virtual-memory--page-replacement-thrashing-16)
-- [Process Management & Process States (12)](#process-management--process-states-12)
-- [Concurrency, Threads & Synchronization (12)](#concurrency-threads--synchronization-12)
+- [Linux / Unix Commands & Administration (57)](#linux--unix-commands--administration-57)
+- [CPU Scheduling Algorithms (30)](#cpu-scheduling-algorithms-30)
+- [Deadlock & Resource Allocation (30)](#deadlock--resource-allocation-30)
+- [OS Concepts & System Software (29)](#os-concepts--system-software-29)
+- [Memory Management & Paging (23)](#memory-management--paging-23)
+- [Virtual Memory & Page Replacement (Thrashing) (19)](#virtual-memory--page-replacement-thrashing-19)
+- [Process Management & Process States (14)](#process-management--process-states-14)
+- [Concurrency, Threads & Synchronization (13)](#concurrency-threads--synchronization-13)
+- [Windows & System Administration (10)](#windows--system-administration-10)
 - [File Systems & Disk Management (7)](#file-systems--disk-management-7)
 - [OS Concepts & Process Management (7)](#os-concepts--process-management-7)
   - [Process States & Multithreading (3)](#process-states--multithreading-3)
   - [Hardware & Microprocessor Comparisons (3)](#hardware--microprocessor-comparisons-3)
   - [Software Engineering Challenges (1)](#software-engineering-challenges-1)
-- [CPU Scheduling (6)](#cpu-scheduling-6)
-- [Windows & System Administration (6)](#windows--system-administration-6)
-- [Process Synchronization & Concurrency (4)](#process-synchronization--concurrency-4)
+- [CPU Scheduling (7)](#cpu-scheduling-7)
+- [Process Synchronization & Concurrency (6)](#process-synchronization--concurrency-6)
 - [Deadlock & Concurrency Control (2)](#deadlock--concurrency-control-2)
 - [Linux, Shell & System Commands (1)](#linux-shell--system-commands-1)
 
@@ -24,7 +24,7 @@
 
 ---
 
-# Linux / Unix Commands & Administration (53)
+# Linux / Unix Commands & Administration (57)
 
 ## 1. Explain what the command chmod 750 means in terms of permissions. *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
@@ -173,7 +173,29 @@
    vii) nslookup
    viii) mkdir
 
-# CPU Scheduling Algorithms (27)
+## 54. ৬) Linux এ Mount point কি? fdisk কেন ব্যবহার করা হয়? *[Bakhrabad Gas Distribution Company Limited Sub Assistant Engineer (CSE) 19.11.2021 (ET: BUET)]*
+
+## 55. 8(d) How can we create a file and a directory using Linux commands *[47th BCS Computer Science (971) (ET: BPSC)]*
+
+## 56. Write Linux Bash Shell command for the below action: *[BR-Powergen Assistant Engineer 29.03.2024 (ET: BUET)]*
+
+|  |  |
+|---|---|
+| To change permission of a file |  |
+| Show the active processes |  |
+| To link up process |  |
+| To trace the connection |  |
+| To download from internet directly |  |
+
+## 57. 6.(a) Write the Linux/Unix commands: *[DPDC Assistant Engineer (CSE) 17.10.2025 (ET: N/A)]*
+
+- Compress a file
+- Check network connectivity
+- Remove files/directories recursively
+- Kill a process
+- Change user password
+
+# CPU Scheduling Algorithms (30)
 
 ## 1. Consider the following processes with their CPU burst times. Assume that all processes arrive at time t = 0 and are scheduled using the Non-Preemptive Shortest Job First (SJF) scheduling algorithm. *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
 (i) Calculate the completion time of each process (P1, P2, P3 and P4). (ii) Calculate the waiting time of each process and the average waiting time.
@@ -280,7 +302,91 @@ ii) উপরের উভয় algorithm এর জন্য প্রত্�
 
 ## 27. What is turnaround time of a process? Difference between FAT32 and NTFS? *[Bangladesh Bank Assistant Maintenance Engineer 2011 CMPCT 1279 (ET: N/A)]*
 
-# OS Concepts & System Software (25)
+## 28. What is the time taken for a job to be processed? *[BKKB Assistant Programmer 21.08.2026]*
+
+## 29. Operating System Round Robin: (Quantum number =3), 4 job (job1, job2, job3, job4), Arrival time: 0,2,8,5; Burst time: 9, 7, 2, 3. What is the average waiting time? *[Combined 3 Bank AE (IT)/ AHME/ SO 24.12.2021 (ET: ANZA)]*
+
+## 30. 7(d) Consider that the following processes appeared according to the table below: Considering the given information, produce Gantt charts for the following schedules - 9 *[46th BCS Computer Science (971) (ET: BPSC)]*
+
+| Process | Burst Time (ms) | Priority |
+|---|---|---|
+| P1 | 10 | 3 |
+| P2 | 3 | 4 |
+| P3 | 1 | 1 |
+| P4 | 3 | 2 |
+| P5 | 5 | 2 |
+
+**(i) FCFS**
+**(ii) Non-preemptive (low value means higher priority)**
+**(iii) RR (Quantum value =1)**
+
+# Deadlock & Resource Allocation (30)
+
+## 1. What is deadlock in an operating system? Explain its necessary conditions and methods of handling deadlocks. *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
+
+## 2. The four conditions that are necessary for a resource deadlock to occur are mutual exclusion, hold and wait, no preemption and circular wait. Give an example to show that these conditions are not sufficient for a resource deadlock to occur. *[DPDC Assistant Manager (ICT) 27.06.2025 CMPCT 1364 (ET: BUET)]*
+
+## 3. What is Deadlock? Write Conditions for Deadlock and also write Deadlock. *[BUET Assistant Programmer 21.06.2025 CMPCT 1434 (ET: BUET)]*
+
+## 4. (a) Define operating system. Why resource allocation graph used for deadlock detection? *[Cadet College (Combined) Lecturer ICT 11.05.2025 CMPCT 1446 (ET: N/A)]*
+
+## 5. Banker's Algorithm: 5 processes P_0 through P_4; 3 resource types A (10 instances), B (5 instances), and C (7 instances). *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CMPCT 1321 (ET: DU)]*
+   * (a) Need matrix
+   * (b) Safe state or Unsafe
+   Snapshot at time T_0:
+The content of the matrix. Need is defined to be Max – Allocation.
+
+## 6. What is Deadlock? Given a scenery and find out the process is face deadlock sitiation? *[IFIC Bank Officer IT 2025 CMPCT 1448 (ET: IFIC)]*
+
+## 7. Give the necessary conditions for deadlock to occur. Is it possible to have deadlock involving only a single process? Explain your answer. *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CMPCT 422 (ET: BIBM)]*
+
+## 8. What is deadlock? Draw its diagram. *[BKSP Assistant Programmer 13.07.2024 CMPCT 1457 (ET: N/A)]*
+
+## 9. (ক) Deadlock কী? Deadlock Handling করার বিভিন্ন উপায়সমূহ আলোচনা করুন। *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CMPCT 413 (ET: N/A)]*
+
+## 10. (a) Explain Circular wait deadlock. *[Titas Gas Assistant Engineer (CSE) 24.05.2024 CMPCT 415 (ET: BUET)]*
+
+## 11. Deadlock এর চারটি শর্ত লিখ। *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 CMPCT 381 (ET: BUET)]*
+
+## 12. (a) What is deadlock in operating system (OS)? What are the four necessary and sufficient conditions behind deadlock? *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CMPCT 490 (ET: N/A)], [46th BCS Computer Science (971) (ET: BPSC)]*
+
+## 13. (b) A system has P processes each needing a maximum of m resources and a total of r resources available. Which conditions must hold to make the system deadlock free? *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CMPCT 492 (ET: N/A)]*
+
+## 14. What are the four necessary condition of deadlock in an operating system? *[Milk Vita Assistant Manager (CSE/MIS) 2023 CMPCT 472 (ET: N/A)]*
+
+## 15. (b) What are the conditions for deadlock situations? Explain briefly. *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CMPCT 688 (ET: N/A)]*
+
+## 16. Name and define characteristics properties of the Deadlock situation in a computer system. *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 677 (ET: N/A)]*
+
+## 17. (a) What is Artificial Intelligence (AI)? What are the necessary conditions for a deadlock in an operating system? *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CMPCT 890 (ET: N/A)]*
+
+## 18. Banker's Algorithm: 5 processes P_0 through P_4; 3 resource types A (10 instances), B (5 instances), and C (7 instances). Snapshot at time T_0. The content of the matrix. Need is defined to be \text{Max} - \text{Allocation}. Check that \text{Request} \le \text{Available}. Executing safety algorithm shows that sequence \langle P_1, P_3, P_4, P_0, P_2 \rangle satisfies safety requirement. *[RAKUB Maintenance Engineer (PO) 05.10.2021 CMPCT 855 (ET: N/A)]*
+
+## 19. What is Deadlock? Explain two situations where deadlock condition occurs. *[Janata Bank Assistant System Administrator 2021 CMPCT 938 (ET: N/A)]*
+
+## 20. A, B two resources. Two processes (P1 and P2) share these resources. When a process request for a resources, if that resource is free then it will be allocated with that resources. If the resources are not free then the process will halt. Now the scenario is: *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 CMPCT 973 (ET: BUET)]*
+
+## 21. What is Operating Systems Deadlock? কীভাবে Deadlock দূর করা যায়? *[BPSC Assistant Maintenance Engineer (CSE) 2020 CMPCT 1019 (ET: N/A)]*
+
+## 22. (d) Define Deadlock. Write down the necessary conditions for deadlock. *[BPSC Assistant Maintenance Engineer (ICT) 2020 CMPCT 1026 (ET: N/A)]*
+
+## 23. Four condition of deadlock in Operating System. Suppose, n processes, \text{P}_1, \text{P}_2\dots \text{P}_n share m identical esource units which can be reserved and released one at a time. The maximum resources request of process \text{P}_i is \text{S}_i, where \text{S}_i>0. Which one is sufficient condition for ensuring that deadlock doesn't occur? (Full প্রশ্ন সংগ্রহ করা সম্ভব হয়নি) *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CMPCT 1036 (ET: BUET)]*
+
+## 24. (b) What are the conditions for a deadlock situation? *[BPSC Assistant Programmer (CSE) 2019 CMPCT 1130 (ET: N/A)]*
+
+## 25. What are the four necessary conditions for a deadlock to occur? Briefly explain "Circular Wait." *[Combined Bank Assistant Engineer (IT) / AME 24.01.2026]*
+
+## 26. Briefly explain Circular Wait. In a Resource Allocation Graph (RAG), if a cycle exists, does it absolutely guarantee that a Deadlock has occurred? Explain briefly. *[Combined Bank Assistant Engineer (IT) / AME 08.05.2026]*
+
+## 27. 8(c) What is meant by deadlock in the context of operating systems? How can we detect and prevent deadlock? *[47th BCS Computer Science (971) (ET: BPSC)]*
+
+## 28. 3(b)What is deadlock? What are the necessary conditions for a deadlock? What are the ways to prevent it? 2+4+2=8 *[BPSC (Ministry) Assistant Maintenance Engineer 2022 (ET: BPSC)]*
+
+## 29. 6(b) Draw the diagram process scheduling . Mention the necessary conditions for happening a deadlock. *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
+## 30. 6 (b) Describe how deadlock is possible with the dining-philosophers problem. *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 (ET: N/A)]*
+
+# OS Concepts & System Software (29)
 
 ## 1. Differentiate between Multitasking, Multiprogramming, Multithreading, and Multiprocessing in an Operating System with suitable examples. *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
@@ -332,61 +438,15 @@ ii) উপরের উভয় algorithm এর জন্য প্রত্�
 
 ## 25. Explain the functionalities of operating system. *[ICT Ministry Assistant Programmer 2017 CMPCT 1239-1240 (ET: N/A)]*
 
-# Deadlock & Resource Allocation (24)
+## 26. (১)(খ)সুপারভাইজার প্রোগ্রাম কী? মাল্টিপ্রোগ্রামিং ও মাল্টি প্রসেসিং সিস্টেমের মধ্যে পার্থক্য লিখুন। ১+৪=৫ *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
 
-## 1. What is deadlock in an operating system? Explain its necessary conditions and methods of handling deadlocks. *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
+## 27. (i) The Operating system *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
 
-## 2. The four conditions that are necessary for a resource deadlock to occur are mutual exclusion, hold and wait, no preemption and circular wait. Give an example to show that these conditions are not sufficient for a resource deadlock to occur. *[DPDC Assistant Manager (ICT) 27.06.2025 CMPCT 1364 (ET: BUET)]*
+## 28. Define Context switching in os and tlb. *[MGMCL Assistant Manager (ICT) 20.05.2022 (ET: BUET)]*
 
-## 3. What is Deadlock? Write Conditions for Deadlock and also write Deadlock. *[BUET Assistant Programmer 21.06.2025 CMPCT 1434 (ET: BUET)]*
+## 29. (১)(ক) সোয়াপিং কী? উদাহরণসহ রিয়েল টাইম অপারেটিং সিস্টেম বর্ণনা করুন। ১+৪=৫ *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
 
-## 4. (a) Define operating system. Why resource allocation graph used for deadlock detection? *[Cadet College (Combined) Lecturer ICT 11.05.2025 CMPCT 1446 (ET: N/A)]*
-
-## 5. Banker's Algorithm: 5 processes P_0 through P_4; 3 resource types A (10 instances), B (5 instances), and C (7 instances). *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CMPCT 1321 (ET: DU)]*
-   * (a) Need matrix
-   * (b) Safe state or Unsafe
-   Snapshot at time T_0:
-The content of the matrix. Need is defined to be Max – Allocation.
-
-## 6. What is Deadlock? Given a scenery and find out the process is face deadlock sitiation? *[IFIC Bank Officer IT 2025 CMPCT 1448 (ET: IFIC)]*
-
-## 7. Give the necessary conditions for deadlock to occur. Is it possible to have deadlock involving only a single process? Explain your answer. *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CMPCT 422 (ET: BIBM)]*
-
-## 8. What is deadlock? Draw its diagram. *[BKSP Assistant Programmer 13.07.2024 CMPCT 1457 (ET: N/A)]*
-
-## 9. (ক) Deadlock কী? Deadlock Handling করার বিভিন্ন উপায়সমূহ আলোচনা করুন। *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CMPCT 413 (ET: N/A)]*
-
-## 10. (a) Explain Circular wait deadlock. *[Titas Gas Assistant Engineer (CSE) 24.05.2024 CMPCT 415 (ET: BUET)]*
-
-## 11. Deadlock এর চারটি শর্ত লিখ। *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 CMPCT 381 (ET: BUET)]*
-
-## 12. (a) What is deadlock in operating system (OS)? What are the four necessary and sufficient conditions behind deadlock? *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CMPCT 490 (ET: N/A)]*
-
-## 13. (b) A system has P processes each needing a maximum of m resources and a total of r resources available. Which conditions must hold to make the system deadlock free? *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CMPCT 492 (ET: N/A)]*
-
-## 14. What are the four necessary condition of deadlock in an operating system? *[Milk Vita Assistant Manager (CSE/MIS) 2023 CMPCT 472 (ET: N/A)]*
-
-## 15. (b) What are the conditions for deadlock situations? Explain briefly. *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CMPCT 688 (ET: N/A)]*
-
-## 16. Name and define characteristics properties of the Deadlock situation in a computer system. *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 677 (ET: N/A)]*
-
-## 17. (a) What is Artificial Intelligence (AI)? What are the necessary conditions for a deadlock in an operating system? *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CMPCT 890 (ET: N/A)]*
-
-## 18. Banker's Algorithm: 5 processes P_0 through P_4; 3 resource types A (10 instances), B (5 instances), and C (7 instances). Snapshot at time T_0. The content of the matrix. Need is defined to be \text{Max} - \text{Allocation}. Check that \text{Request} \le \text{Available}. Executing safety algorithm shows that sequence \langle P_1, P_3, P_4, P_0, P_2 \rangle satisfies safety requirement. *[RAKUB Maintenance Engineer (PO) 05.10.2021 CMPCT 855 (ET: N/A)]*
-
-## 19. What is Deadlock? Explain two situations where deadlock condition occurs. *[Janata Bank Assistant System Administrator 2021 CMPCT 938 (ET: N/A)]*
-
-## 20. A, B two resources. Two processes (P1 and P2) share these resources. When a process request for a resources, if that resource is free then it will be allocated with that resources. If the resources are not free then the process will halt. Now the scenario is: *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 CMPCT 973 (ET: BUET)]*
-
-## 21. What is Operating Systems Deadlock? কীভাবে Deadlock দূর করা যায়? *[BPSC Assistant Maintenance Engineer (CSE) 2020 CMPCT 1019 (ET: N/A)]*
-
-## 22. (d) Define Deadlock. Write down the necessary conditions for deadlock. *[BPSC Assistant Maintenance Engineer (ICT) 2020 CMPCT 1026 (ET: N/A)]*
-
-## 23. Four condition of deadlock in Operating System. Suppose, n processes, \text{P}_1, \text{P}_2\dots \text{P}_n share m identical esource units which can be reserved and released one at a time. The maximum resources request of process \text{P}_i is \text{S}_i, where \text{S}_i>0. Which one is sufficient condition for ensuring that deadlock doesn't occur? (Full প্রশ্ন সংগ্রহ করা সম্ভব হয়নি) *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CMPCT 1036 (ET: BUET)]*
-
-## 24. (b) What are the conditions for a deadlock situation? *[BPSC Assistant Programmer (CSE) 2019 CMPCT 1130 (ET: N/A)]*
-
-# Memory Management & Paging (18)
+# Memory Management & Paging (23)
 
 ## 1. The __________ swaps process in and out of the memory. *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
 
@@ -436,7 +496,17 @@ Physical memory (RAM): 4 GB, Page size: 4 KB, Virtual address space: 32 bits, Pa
 
 ## 18. What is Thrashing? How does it impact CPU performance and system efficiency? *[Senior Officer (IT) 17.10.2015 BTBX 228]*
 
-# Virtual Memory & Page Replacement (Thrashing) (16)
+## 19. Consider a machine with 64 MB physical memory and a 32 bit virtual address space. If the page size is 4 KB, what is the approximate size of the page table. *[Combined 3 Bank AE (IT)/ AHME/ SO 24.12.2021 (ET: ANZA)]*
+
+## 20. What is Swapping from virtual memory in the primary memory. *[Combined 3 Bank AE (IT)/ AHME/ SO 24.12.2021 (ET: ANZA)]*
+
+## 21. A system utilizes a 32-bit logical address space and a page size of 2<sup>20</sup> bytes. If each entry (block) in the Translation Lookaside Buffer (TLB) requires 6 bytes, calculate the total memory required for the TLB to map the entire logical address space. *[Combined Bank Assistant Programmer 22.05.2026]*
+
+## 22. Differentiate between Logical Address and Physical Address in context of Operating System. *[Combined Bank Assistant Engineer (IT) / AME 24.01.2026]*
+
+## 23. 8. (b) What are the basic functions of paging in an operating system? How does swapping result in better memory management? (2+4 marks) *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
+
+# Virtual Memory & Page Replacement (Thrashing) (19)
 
 ## 1. Consider the following page reference string: 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 1, 2, 0, 1, 7, 0, 1. Assuming a system with 3 page frames initially empty, calculate the number of page faults using the following page replacement algorithms: (i) FIFO (First-In, First-Out), (ii) LRU (Least Recently Used), and (iii) Optimal Page Replacement. [BSCCPL AME 21-08-2026 (BUET)]
 
@@ -454,7 +524,7 @@ Physical memory (RAM): 4 GB, Page size: 4 KB, Virtual address space: 32 bits, Pa
 
 ## 8. Why virtual memory needed? *[Dhaka Mass Transit Company Limited (DMTCL) Assistant Engineer (ICT) 27.01.2023 CMPCT 477 (ET: N/A)]*
 
-## 9. What is page fault in computing systems? What does it occur? *[BICIC Assistant Programmer 2022 CMPCT 632 (ET: BUET)]*
+## 9. What is page fault in computing systems? What does it occur? *[BICIC Assistant Programmer 2022 CMPCT 632 (ET: BUET)], [Titas Gas Assistant Engineer (CSE) 24.05.2024 (ET: BUET)]*
 
 ## 10. Write short note on Virtual Memory and Cache memory. *[SPCB Sub-Assistant Programmer 2022 CMPCT 738 (ET: N/A)]*
 
@@ -470,7 +540,13 @@ Physical memory (RAM): 4 GB, Page size: 4 KB, Virtual address space: 32 bits, Pa
 
 ## 16. (খ) Virtual Memory বলতে কী বোঝায়? এর কার্যপদ্ধতি সংক্ষেপে বর্ণনা করুন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1093 (ET: N/A)]*
 
-# Process Management & Process States (12)
+## 17. 3(a) When does a page fault occur? Describe the actions taken by an oprating system when a page fault occurs. 3+5 = 8 *[BPSC (Ministry) Assistant Maintenance Engineer 2022 (ET: BPSC)]*
+
+## 18. 6 (a) Explain the operation of 'Least Recently Used Page Replacement' algorithm used in memory management. 5 marks *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+## 19. What are the difference between Cache memory and Virtual Memory? 5 *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
+# Process Management & Process States (14)
 
 ## 1. (b) What is process? Describe different states of a process. *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1352 (ET: N/A)]*
 
@@ -496,7 +572,11 @@ Physical memory (RAM): 4 GB, Page size: 4 KB, Virtual address space: 32 bits, Pa
 
 ## 12. (b) What are the difference between process and thread? *[BPSC Assistant Programmer (ICT) 2019 CMPCT 1139 (ET: N/A)]*
 
-# Concurrency, Threads & Synchronization (12)
+## 13. Explain the fundamental difference between a Process and a Thread. Provide two distinct advantages of using threads over processes. *[Combined Bank Assistant Programmer 17.01.2026]*
+
+## 14. 7 (b) Draw and explain the process state transition diagram of an operating system. 5 *[46th BCS Computer Science (971) (ET: BPSC)]*
+
+# Concurrency, Threads & Synchronization (13)
 
 ## 1. Differentiate process from a thread regarding memory space allocation. *[RAKUB Assistant Network Engineer 05-06-2026]*
 
@@ -532,7 +612,7 @@ int main(int argc, char *argv[]){
 
 ## 7. Write down the thread life cycle. *[BDCCL Assistant Manager (Cyber Security) 14.10.2022 CMPCT 755 (ET: N/A)]*
 
-## 8. (d) Differentiate between thread and process. *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CMPCT 891 (ET: N/A)]*
+## 8. (d) Differentiate between thread and process. *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CMPCT 891 (ET: N/A)], [46th BCS Computer Science (971) (ET: BPSC)]*
 
 ## 9. (c) What is thread? Give some benefits of multi-threaded programming. *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CMPCT 889-890 (ET: N/A)]*
 
@@ -541,6 +621,31 @@ int main(int argc, char *argv[]){
 ## 11. What is multitasking and multithreading? What are the advantage threads over process? *[Bangladesh Competition Commission Programmer 2019 CMPCT 1060 (ET: DU)]*
 
 ## 12. Define thread cancellation, target thread. Enumerate the different RAID level. *[Sonali & Janata Bank Officer (IT/ICT) 2019 CMPCT 1106-1107 (ET: AUST)]*
+
+## 13. 6. (a) List four important attributes that an operating system maintains to keep track of information of a thread. *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 (ET: N/A)]*
+
+# Windows & System Administration (10)
+
+## 1. What is Active Directory? Mention its major components and explain its working process in a bank. *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
+
+## 2. How to check the IP address in the Windows Command Prompt? *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
+
+## 3. Assume that an office has three departments and each department has 50 to 70 employees who are using computers with Windows operating systems. The office space is designed in such a way that an employee can use any computer within a department. Once an employee logs in from a computer, he/she will get access to his files from the server. Let you are planning for network and server setup for this company.
+   * **(a) What is Active Directory? Do you need an Active Directory for such an office? If yes, briefly explain its use under this circumstance.** *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 323 (ET: BIBM)]*
+
+## 4. Describe the booting process in windows system. *[Pubali Bank Limited Hardware Engineer 18.03.2023 CMPCT 565 (ET: N/A)]*
+
+## 5. ১৯. বর্তমানে উইন্ডোজ অপারেটিং সিস্টেম এর কত তম ভার্সন বাজারজাত করা হয়েছে? *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 942 (ET: N/A)]*
+
+## 6. What is main difference between Domain and Workgroup? *[Bangladesh Bank Assistant Programmer 2016 CMPCT 1265 (ET: N/A)]*
+
+## 7. An administrator installed a utility in his pc. But the utility does not open automatically when the computer starts. What will be the solution for the problem? *[The Security Printing Corporation (Bangladesh) Ltd. Sub Assistant Maintenance Engineer 15.01.2022]*
+
+## 8. (i) Write the latest codename and version of windows. *[CAAB Assistant Maintenance Engineer (AME) 2022 (ET: N/A)]*
+
+## 9. You friend device is slow performing so what should you take step in your task manager *[Sonali Bank Assistant Database Administrator 09.01.2026]*
+
+## 10. Based on the information given, Can User X write to Folder 1? Explain the precedence logic (Explicit Deny vs Explicit Allow). Access Logic: User X belongs to Group A and Group B. Folder 1 grants 'Read' to Group A. Folder 1 has an 'Explicit Deny Write' for Group B. Folder 1 grants 'Write' to User X individually. *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
 
 # File Systems & Disk Management (7)
 
@@ -580,7 +685,7 @@ int main(int argc, char *argv[]){
 
 ### 1. What are the major challenges faced by software engineers during software development? Explain with examples how these challenges affect the development process and how they can be mitigated. *[Combined Bank Assistant Programmer 15.02.2024 BTBX 356 (ET: ANZA)]*
 
-# CPU Scheduling (6)
+# CPU Scheduling (7)
 
 ## 1. A system has three processes with the following arrival times and CPU burst times:
 
@@ -635,22 +740,19 @@ Using the First-Come, First-Served (FCFS) CPU scheduling algorithm calculate the
 
 ## 6. (খ) CPU Scheduling কী? যে যে কারণে CPU Scheduling করতে হয় সেগুলো লিখুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 624 (ET: N/A)]*
 
-# Windows & System Administration (6)
+## 7. Consider the set of 5 processes whose arrival time and burst time are given below *[BCIC Assistant Programmer 14.02.2025 (ET: BUET)]*
 
-## 1. What is Active Directory? Mention its major components and explain its working process in a bank. *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
+| Process Id | Arrival time | Burst time |
+|---|---|---|
+| P1 | 0 | 5 |
+| P2 | 1 | 3 |
+| P3 | 2 | 1 |
+| P4 | 3 | 2 |
+| P5 | 4 | 3 |
 
-## 2. How to check the IP address in the Windows Command Prompt? *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
+If the CPU scheduling policy is Round Robin with time quantum = 2 unit, calculate the average waiting time and average turn around time.
 
-## 3. Assume that an office has three departments and each department has 50 to 70 employees who are using computers with Windows operating systems. The office space is designed in such a way that an employee can use any computer within a department. Once an employee logs in from a computer, he/she will get access to his files from the server. Let you are planning for network and server setup for this company.
-   * **(a) What is Active Directory? Do you need an Active Directory for such an office? If yes, briefly explain its use under this circumstance.** *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 323 (ET: BIBM)]*
-
-## 4. Describe the booting process in windows system. *[Pubali Bank Limited Hardware Engineer 18.03.2023 CMPCT 565 (ET: N/A)]*
-
-## 5. ১৯. বর্তমানে উইন্ডোজ অপারেটিং সিস্টেম এর কত তম ভার্সন বাজারজাত করা হয়েছে? *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 942 (ET: N/A)]*
-
-## 6. What is main difference between Domain and Workgroup? *[Bangladesh Bank Assistant Programmer 2016 CMPCT 1265 (ET: N/A)]*
-
-# Process Synchronization & Concurrency (4)
+# Process Synchronization & Concurrency (6)
 
 ## 1. Two independent applications running concurrently attempt to update the same file located at a same file location. Both applications may read and modify the file at nearly the same time, creating a possibility of race conditions, lost updates, or inconsistent data. What type of consistency problem can occur in this situation, and which synchronization technique(s) should be used to ensure that only one application can safely update the file at a time? Explain the mechanism and justify the most appropriate solution. [BSCCPL AME 21-08-2026 (BUET)]
 
@@ -658,7 +760,23 @@ Using the First-Come, First-Served (FCFS) CPU scheduling algorithm calculate the
 
 ## 3. (গ) Process Synchronization এর ক্ষেত্রে Race condition ব্যাখ্যা করুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 624 (ET: N/A)]*
 
-## 4. (ক) Critical Section Problem কী? ইহা কীভাবে সমাধান করা যায়? *[Software Assistant Programmer 13.10.2022 CMPCT 710 (ET: N/A)]*
+## 4. (ক) Critical Section Problem কী? ইহা কীভাবে সমাধান করা যায়? *[Software Assistant Programmer 13.10.2022 CMPCT 710 (ET: N/A)], [Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
+## 5. Two separate threads are initialized with the exact same instance of CounterSubsystem and run concurrently to completion. State definitively whether the final value of transactionCounter is guaranteed to be exactly 2000. Name the specific multithreading hazard that occurs here and explain the low-level mechanical steps that cause this behavior. *[Combined Bank Assistant Programmer 22.05.2026]*
+
+```java
+class CounterSubsystem implements Runnable {
+public int transactionCounter = 0;
+@Override
+public void run() {
+for (int i = 0; i < 1000; i++) {
+transactionCounter++;
+}
+}
+}
+```
+
+## 6. Explain the "Producer-Consumer" problem in operating systems. What specific synchronization issue must be solved? *[Combined Bank Assistant Programmer 17.01.2026]*
 
 # Deadlock & Concurrency Control (2)
 

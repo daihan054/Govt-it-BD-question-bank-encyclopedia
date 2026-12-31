@@ -1,22 +1,22 @@
 <!-- TOC START -->
-**Table of Contents** — 15 subtopics · 220 questions
+**Table of Contents** — 15 subtopics · 255 questions
 
-- [Linux / Unix Commands & Administration (53)](#linux--unix-commands--administration-53)
-- [CPU Scheduling Algorithms (27)](#cpu-scheduling-algorithms-27)
-- [OS Concepts & System Software (25)](#os-concepts--system-software-25)
-- [Deadlock & Resource Allocation (24)](#deadlock--resource-allocation-24)
-- [Memory Management & Paging (18)](#memory-management--paging-18)
-- [Virtual Memory & Page Replacement (Thrashing) (16)](#virtual-memory--page-replacement-thrashing-16)
-- [Process Management & Process States (12)](#process-management--process-states-12)
-- [Concurrency, Threads & Synchronization (12)](#concurrency-threads--synchronization-12)
+- [Linux / Unix Commands & Administration (57)](#linux--unix-commands--administration-57)
+- [CPU Scheduling Algorithms (30)](#cpu-scheduling-algorithms-30)
+- [Deadlock & Resource Allocation (30)](#deadlock--resource-allocation-30)
+- [OS Concepts & System Software (29)](#os-concepts--system-software-29)
+- [Memory Management & Paging (23)](#memory-management--paging-23)
+- [Virtual Memory & Page Replacement (Thrashing) (19)](#virtual-memory--page-replacement-thrashing-19)
+- [Process Management & Process States (14)](#process-management--process-states-14)
+- [Concurrency, Threads & Synchronization (13)](#concurrency-threads--synchronization-13)
+- [Windows & System Administration (10)](#windows--system-administration-10)
 - [File Systems & Disk Management (7)](#file-systems--disk-management-7)
 - [OS Concepts & Process Management (7)](#os-concepts--process-management-7)
   - [Process States & Multithreading (3)](#process-states--multithreading-3)
   - [Hardware & Microprocessor Comparisons (3)](#hardware--microprocessor-comparisons-3)
   - [Software Engineering Challenges (1)](#software-engineering-challenges-1)
-- [CPU Scheduling (6)](#cpu-scheduling-6)
-- [Windows & System Administration (6)](#windows--system-administration-6)
-- [Process Synchronization & Concurrency (4)](#process-synchronization--concurrency-4)
+- [CPU Scheduling (7)](#cpu-scheduling-7)
+- [Process Synchronization & Concurrency (6)](#process-synchronization--concurrency-6)
 - [Deadlock & Concurrency Control (2)](#deadlock--concurrency-control-2)
 - [Linux, Shell & System Commands (1)](#linux-shell--system-commands-1)
 
@@ -24,7 +24,7 @@
 
 ---
 
-# Linux / Unix Commands & Administration (53)
+# Linux / Unix Commands & Administration (57)
 
 ## 1. Explain what the command chmod 750 means in terms of permissions. *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
@@ -3988,7 +3988,220 @@ Answer: (Answered in English, as required for IT topics.) Several commands creat
     | `ping` | Test network connectivity |
     | `su` | Switch to another user |
 
-# CPU Scheduling Algorithms (27)
+## 54. ৬) Linux এ Mount point কি? fdisk কেন ব্যবহার করা হয়? *[Bakhrabad Gas Distribution Company Limited Sub Assistant Engineer (CSE) 19.11.2021 (ET: BUET)]*
+
+Answer: (Answered in English, as required for IT topics.) A mount point is an empty directory in the Linux file tree where a storage device or partition is attached, so its files can be used through that directory. fdisk is a command-line tool used to view, create, delete and change disk partitions (the partition table) of a hard disk or SSD.
+
+Mount point
+- Linux has one single directory tree starting at `/` (root). There are no drive letters like C: or D:.
+- To use a partition, pen drive or CD, we attach (mount) it to a directory. That directory is the mount point.
+- After mounting, the device's files appear inside that directory. When we unmount, the directory becomes empty again.
+- Common mount points: `/` (root partition), `/home`, `/boot`, `/mnt`, `/media/usb`.
+
+Example
+```
+sudo mkdir /mnt/usb              # create an empty directory (mount point)
+sudo mount /dev/sdb1 /mnt/usb    # attach partition sdb1 to it
+ls /mnt/usb                      # now shows the pen drive files
+sudo umount /mnt/usb             # detach it
+```
+- Permanent mounts at boot are listed in the file `/etc/fstab`.
+- `df -h` or `lsblk` shows which device is mounted where.
+
+Why fdisk is used
+- fdisk ("fixed disk") is a dialog-driven tool for creating and changing the partition table of a disk.
+- It supports both MBR (DOS) and GPT partition tables.
+- Uses:
+  - List all disks and partitions: `sudo fdisk -l`
+  - Create a new partition on a new disk.
+  - Delete an old partition.
+  - Change a partition's type (for example Linux, Linux swap, LVM).
+  - Check disk size, sector size and partition layout before installing an OS or adding storage.
+
+| fdisk key (inside `fdisk /dev/sdb`) | Action |
+|---|---|
+| `m` | Show help menu |
+| `p` | Print the partition table |
+| `n` | Create a new partition |
+| `d` | Delete a partition |
+| `t` | Change partition type |
+| `w` | Write changes to disk and exit |
+| `q` | Quit without saving |
+
+Typical steps to add a new disk
+```
+sudo fdisk /dev/sdb            # make partition sdb1 (n, then w)
+sudo mkfs.ext4 /dev/sdb1       # format it with a file system
+sudo mount /dev/sdb1 /data     # mount it on /data
+```
+
+Points to note
+- fdisk only makes partitions; it does not format them (use `mkfs`) and does not mount them (use `mount`).
+- Changes are saved only when you press `w`, so `q` is a safe way out of a mistake.
+
+## 55. 8(d) How can we create a file and a directory using Linux commands *[47th BCS Computer Science (971) (ET: BPSC)]*
+
+Answer: Use `touch` to create an empty file and `mkdir` to create a directory.
+```bash
+touch notes.txt      # creates an empty file
+mkdir project        # creates a directory
+```
+
+Ways to create a file
+
+| Command | What it does |
+|---|---|
+| `touch notes.txt` | Makes an empty file |
+| `touch a.txt b.txt` | Makes many files at once |
+| `echo "Hello" > notes.txt` | Makes a file with one line of text |
+| `cat > notes.txt` | Type the text, then press Ctrl+D on a new line to save |
+| `nano notes.txt` or `vi notes.txt` | Opens an editor; the file is made when you save |
+
+Ways to create a directory
+
+| Command | What it does |
+|---|---|
+| `mkdir project` | Makes one directory |
+| `mkdir dir1 dir2` | Makes many directories |
+| `mkdir -p office/2025/reports` | Makes the parent directories too if they do not exist |
+| `mkdir -m 755 public` | Makes a directory with the given permission |
+
+Complete example
+```bash
+mkdir -p office/reports            # make the directories
+cd office/reports                  # go inside
+touch january.txt                  # empty file
+echo "Total sale: 500" > feb.txt   # file with text
+ls -l                              # check the result
+```
+```
+Output of ls (names only):
+feb.txt   january.txt
+```
+
+Points to note
+- `>` overwrites a file that already exists. Use `>>` to add text at the end.
+- If the file already exists, `touch` does not delete its data; it only updates its time.
+- `mkdir` gives the error "File exists" if the directory is already there. With `-p` there is no error.
+- You need write permission in the parent directory.
+
+## 56. Write Linux Bash Shell command for the below action: *[BR-Powergen Assistant Engineer 29.03.2024 (ET: BUET)]*
+
+|  |  |
+|---|---|
+| To change permission of a file |  |
+| Show the active processes |  |
+| To link up process |  |
+| To trace the connection |  |
+| To download from internet directly |  |
+
+Answer: The commands are `chmod`, `ps`, `ln`, `traceroute` and `wget`.
+
+| Action | Command | Example |
+|---|---|---|
+| To change permission of a file | `chmod` | `chmod 755 file.txt` |
+| Show the active processes | `ps` (or `top`) | `ps -ef` |
+| To link up process | `ln` (link a file); a pipe links two processes | `ln -s file.txt link.txt` |
+| To trace the connection | `traceroute` | `traceroute google.com` |
+| To download from internet directly | `wget` (or `curl -O`) | `wget https://example.com/file.zip` |
+
+Explanation
+
+(i) Change permission
+```bash
+chmod 755 file.txt      # owner rwx, group r-x, others r-x
+chmod u+x file.txt      # add execute permission for the owner
+```
+- r = 4, w = 2, x = 1. So 7 = rwx, 5 = r-x.
+
+(ii) Active processes
+```bash
+ps -ef                  # list of all processes with PID
+top                     # live view, updated every few seconds
+```
+
+(iii) Link
+```bash
+ln -s /home/user/file.txt link.txt     # symbolic (soft) link, like a shortcut
+ln file.txt hard.txt                   # hard link
+ps -ef | grep nginx                    # pipe: output of ps goes to grep
+```
+
+(iv) Trace the connection
+```bash
+traceroute google.com   # shows every router (hop) on the path
+```
+- `tracepath` works in the same way. In Windows the command is `tracert`.
+
+(v) Download from the internet
+```bash
+wget https://example.com/file.zip
+curl -O https://example.com/file.zip
+```
+
+Points to note
+- The words "link up process" are not clear in the question. `ln` is the Linux command for making a link, and the pipe `|` is how two processes are joined. Write both in the exam with one line each.
+- `ping` only checks whether a host answers. `traceroute` shows the whole path.
+
+## 57. 6.(a) Write the Linux/Unix commands: *[DPDC Assistant Engineer (CSE) 17.10.2025 (ET: N/A)]*
+
+- Compress a file
+- Check network connectivity
+- Remove files/directories recursively
+- Kill a process
+- Change user password
+
+Answer: The commands are `gzip`, `ping`, `rm -r`, `kill` and `passwd`.
+
+| Task | Command | Example |
+|---|---|---|
+| Compress a file | `gzip` (or `zip`, `tar -czf`) | `gzip report.txt` |
+| Check network connectivity | `ping` | `ping -c 4 google.com` |
+| Remove files/directories recursively | `rm -r` | `rm -r oldfolder` |
+| Kill a process | `kill` | `kill 1234` |
+| Change user password | `passwd` | `passwd rahim` |
+
+Explanation
+
+(i) Compress a file
+```bash
+gzip report.txt                  # makes report.txt.gz and removes the original
+gunzip report.txt.gz             # gets the file back
+tar -czf backup.tar.gz folder/   # compress a whole folder
+```
+
+(ii) Check network connectivity
+```bash
+ping -c 4 google.com             # send 4 packets and see the replies
+```
+- A reply with a time (ms) means the host is reachable. "100% packet loss" means there is no reply.
+
+(iii) Remove recursively
+```bash
+rm -r oldfolder                  # delete the folder and everything inside it
+rm -rf oldfolder                 # same, without asking (be careful)
+```
+
+(iv) Kill a process
+```bash
+ps -ef | grep firefox            # find the process ID (PID)
+kill 1234                        # ask process 1234 to stop (SIGTERM)
+kill -9 1234                     # force it to stop (SIGKILL)
+```
+
+(v) Change password
+```bash
+passwd                           # change your own password
+sudo passwd rahim                # administrator changes rahim's password
+```
+
+Points to note
+- Files removed by `rm` do not go to a recycle bin. Check the path before using `rm -rf`.
+- Try `kill` first and use `kill -9` only if the process does not stop, because it gives the program no time to save its work.
+- `pkill firefox` or `killall firefox` stops a process by name.
+- `ping` needs `-c` in Linux, otherwise it continues until you press `Ctrl + C`.
+
+# CPU Scheduling Algorithms (30)
 
 ## 1. Consider the following processes with their CPU burst times. Assume that all processes arrive at time t = 0 and are scheduled using the Non-Preemptive Shortest Job First (SJF) scheduling algorithm. *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
 (i) Calculate the completion time of each process (P1, P2, P3 and P4). (ii) Calculate the waiting time of each process and the average waiting time.
@@ -6131,7 +6344,1721 @@ Answer: Turnaround time
                permissions, journaling and large files are needed
     ```
 
-# OS Concepts & System Software (25)
+## 28. What is the time taken for a job to be processed? *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: Turnaround time. It is the total time from the moment a job is submitted to the moment it is completed.
+
+Formula
+```
+Turnaround time = Completion time - Arrival time
+                = Waiting time + Burst time
+```
+
+Simple example: a job arrives at 2 ms, waits 3 ms and then runs for 5 ms.
+```
+Completion time = 2 + 3 + 5 = 10 ms
+Turnaround time = 10 - 2    = 8 ms
+Check           : 3 + 5     = 8 ms
+```
+
+Do not mix it with these terms
+
+| Term | Meaning |
+|---|---|
+| Turnaround time | Submission to completion of a job |
+| Burst (execution) time | Only the time the job uses the CPU |
+| Waiting time | Time the job waits in the ready queue |
+| Response time | Submission to the first response |
+| Throughput | Number of jobs completed per unit time |
+
+Points to note
+- A good scheduling algorithm keeps the average turnaround time low.
+- If the examiner clearly means only the CPU's working time, the term is burst time (execution time). For "time taken for a job to be processed", the usual answer is turnaround time.
+
+## 29. Operating System Round Robin: (Quantum number =3), 4 job (job1, job2, job3, job4), Arrival time: 0,2,8,5; Burst time: 9, 7, 2, 3. What is the average waiting time? *[Combined 3 Bank AE (IT)/ AHME/ SO 24.12.2021 (ET: ANZA)]*
+
+Answer: The average waiting time is 8.5 time units.
+
+Given (time quantum = 3)
+
+| Job | Arrival time | Burst time |
+|---|---|---|
+| job1 | 0 | 9 |
+| job2 | 2 | 7 |
+| job3 | 8 | 2 |
+| job4 | 5 | 3 |
+
+Rule: each job runs for at most 3 units. If it is not finished, it goes to the end of the ready queue. If a new job arrives during a slot, it enters the queue before the job whose slot has just ended.
+
+Gantt chart
+```
+| job1 | job2 | job1 | job4 | job2 | job3 | job1 | job2 |
+0      3      6      9      12     15     17     20     21
+```
+
+Step by step
+
+| Time | Running | Remaining after the slot | Ready queue after the slot |
+|---|---|---|---|
+| 0 - 3 | job1 | 6 | job2, job1 |
+| 3 - 6 | job2 | 4 | job1, job4, job2 |
+| 6 - 9 | job1 | 3 | job4, job2, job3, job1 |
+| 9 - 12 | job4 | 0 (finished) | job2, job3, job1 |
+| 12 - 15 | job2 | 1 | job3, job1, job2 |
+| 15 - 17 | job3 | 0 (finished) | job1, job2 |
+| 17 - 20 | job1 | 0 (finished) | job2 |
+| 20 - 21 | job2 | 0 (finished) | empty |
+
+Formula
+```
+Turnaround time = Completion time - Arrival time
+Waiting time    = Turnaround time - Burst time
+```
+
+| Job | Arrival | Burst | Completion | Turnaround | Waiting |
+|---|---|---|---|---|---|
+| job1 | 0 | 9 | 20 | 20 | 11 |
+| job2 | 2 | 7 | 21 | 19 | 12 |
+| job3 | 8 | 2 | 17 | 9 | 7 |
+| job4 | 5 | 3 | 12 | 7 | 4 |
+
+```
+Average waiting time = (11 + 12 + 7 + 4) / 4 = 34 / 4 = 8.5
+```
+
+Final answer: average waiting time = 8.5 time units (average turnaround time = 55 / 4 = 13.75).
+
+Points to note
+- job4 arrives (at 5) before job3 (at 8), so job4 gets the CPU first. Do not follow the job numbers.
+- A job that finishes early leaves the CPU at once. job3 needs only 2 units, so its slot ends at 17, not 18.
+- Check: the total of all burst times is 9 + 7 + 2 + 3 = 21, which is the end of the Gantt chart.
+
+## 30. 7(d) Consider that the following processes appeared according to the table below: Considering the given information, produce Gantt charts for the following schedules - 9 *[46th BCS Computer Science (971) (ET: BPSC)]*
+
+| Process | Burst Time (ms) | Priority |
+|---|---|---|
+| P1 | 10 | 3 |
+| P2 | 3 | 4 |
+| P3 | 1 | 1 |
+| P4 | 3 | 2 |
+| P5 | 5 | 2 |
+
+**(i) FCFS**
+**(ii) Non-preemptive (low value means higher priority)**
+**(iii) RR (Quantum value =1)**
+
+Answer: All processes are taken to arrive at time 0 in the order P1, P2, P3, P4, P5, because no arrival time is given. The total burst time is `10 + 3 + 1 + 3 + 5 = 22 ms`, so every Gantt chart must end at 22.
+
+(i) FCFS (First Come First Served)
+
+The processes run in the order of arrival, each until it finishes.
+```
+|        P1        |  P2  | P3 |  P4  |    P5    |
+0                 10     13   14     17         22
+```
+
+(ii) Non-preemptive priority (low value = higher priority)
+
+Order by priority: P3 (1), P4 (2), P5 (2), P1 (3), P2 (4).
+```
+| P3 |  P4  |    P5    |        P1        |  P2  |
+0    1      4          9                 19     22
+```
+- P4 and P5 have the same priority 2. The tie is broken by FCFS, so P4 runs first.
+
+(iii) Round Robin (quantum = 1)
+
+Each process gets 1 ms and then goes to the end of the queue.
+```
+|P1|P2|P3|P4|P5|P1|P2|P4|P5|P1|P2|P4|P5|P1|P5|P1|P5|P1|P1|P1|P1|P1|
+0  1  2  3  4  5  6  7  8  9  10 11 12 13 14 15 16 17 18 19 20 21 22
+```
+
+Working for Round Robin
+
+| Round | Time | Order of running | Finished in this round |
+|---|---|---|---|
+| First | 0 - 5 | P1, P2, P3, P4, P5 | P3 at 3 |
+| Second | 5 - 9 | P1, P2, P4, P5 | none |
+| Third | 9 - 13 | P1, P2, P4, P5 | P2 at 11, P4 at 12 |
+| Fourth | 13 - 15 | P1, P5 | none |
+| Fifth | 15 - 17 | P1, P5 | P5 at 17 |
+| Last | 17 - 22 | P1 only | P1 at 22 |
+
+Completion times read from the charts
+
+| Process | FCFS | Priority | RR |
+|---|---|---|---|
+| P1 | 10 | 19 | 22 |
+| P2 | 13 | 22 | 11 |
+| P3 | 14 | 1 | 3 |
+| P4 | 17 | 4 | 12 |
+| P5 | 22 | 9 | 17 |
+
+Points to note
+- Check the Round Robin chart by counting the boxes: P1 = 10, P2 = 3, P3 = 1, P4 = 3, P5 = 5. The total is 22.
+- From 17 to 22 only P1 is left, so it runs without a break. You may draw it as one box from 17 to 22.
+
+# Deadlock & Resource Allocation (30)
+
+## 1. What is deadlock in an operating system? Explain its necessary conditions and methods of handling deadlocks. *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
+
+   Answer: A `deadlock` is a state where two or more processes are blocked forever because each process holds a resource and waits for another resource held by a different process in the same group. Neither can finish or release what it holds.
+
+   ![Four processes or resources stuck in a cycle illustrating how deadlock happens](images/deadlock-dbms.png)
+
+   *A circular wait where each process holds one resource and waits for another. (Diagram: GeeksforGeeks, "Deadlock in OS".)*
+
+   Four Necessary Conditions for Deadlock
+   All four conditions must hold at the same time for a deadlock to happen:
+   - **Mutual Exclusion:** At least one resource cannot be shared; only one process can use it at a time (e.g., a printer).
+   - **Hold and Wait:** A process holds at least one resource while waiting to get another resource held by someone else.
+   - **No Preemption:** The OS cannot forcibly take a resource away from a process; the process must release it voluntarily after finishing.
+   - **Circular Wait:** A closed chain exists where $P_0$ waits for $P_1$, $P_1$ waits for $P_2$, ..., and $P_n$ waits for $P_0$.
+
+   Methods of Handling Deadlocks
+   - **1. Deadlock Prevention:** Design the system so at least one of the four conditions can never happen. For example, require a process to request all needed resources upfront (breaks Hold and Wait), or number resources and force processes to request them in increasing order (breaks Circular Wait).
+   - **2. Deadlock Avoidance:** The OS checks each resource request in advance and grants it only if the system stays in a `safe state` (a state where all processes can still finish in some order). The `Banker's Algorithm` is the classic method for this.
+   - **3. Deadlock Detection and Recovery:** Let deadlocks happen, run a periodic check (using a `Resource Allocation Graph` or wait-for graph) to find cycles, and recover by terminating one or more deadlocked processes or preempting resources from them.
+   - **4. Deadlock Ignorance (Ostrich Algorithm):** Ignore the problem completely and assume deadlocks are rare. If one happens, the user or admin restarts the program or machine (used by Windows and Linux for general tasks).
+
+## 2. The four conditions that are necessary for a resource deadlock to occur are mutual exclusion, hold and wait, no preemption and circular wait. Give an example to show that these conditions are not sufficient for a resource deadlock to occur. *[DPDC Assistant Manager (ICT) 27.06.2025 CMPCT 1364 (ET: BUET)]*
+
+   Answer: The four conditions — **mutual exclusion, hold and wait, no preemption and circular wait** — must **all hold at the same time** for a deadlock to occur. Remove any one of them and deadlock becomes impossible. That is exactly the idea behind **deadlock prevention**.
+
+   | # | Condition | What it means | How to break it |
+   |---|---|---|---|
+   | 1 | **Mutual exclusion** | At least one resource can be used by only **one** process at a time | Make resources **sharable** where possible (a read-only file can be shared). Use **spooling** — e.g. no process owns the printer; everyone writes to a queue |
+   | 2 | **Hold and wait** | A process holds at least one resource while waiting for another | Require a process to **request everything at once**, before it starts. Or require it to **release all it holds** before asking for more |
+   | 3 | **No preemption** | A resource cannot be forcibly taken away; it is released only voluntarily | Allow **preemption** — if a process asks for something unavailable, make it release everything it already holds and try again later |
+   | 4 | **Circular wait** | A closed chain exists: P1 waits for P2, P2 waits for P3, …, Pn waits for P1 | Impose a **total ordering** on resources and require that every process request them in **increasing order** only |
+
+   Why ordering kills circular wait — the clearest of the four
+   ```
+      Number the resources :  R1 < R2 < R3
+
+      Rule : a process may only request a HIGHER-numbered
+             resource than the highest it already holds.
+
+      Now a cycle is impossible. To close a circle, somewhere
+      a process would have to hold R3 and ask for R1 - which
+      the rule forbids.
+   ```
+
+   Which ones are practical in a real system
+
+   | Condition | Can it realistically be removed? |
+   |---|---|
+   | Mutual exclusion | **Usually not.** A printer or a write lock simply cannot be shared |
+   | Hold and wait | Possible, but wasteful — a process reserves resources it may not need for hours, and it can starve waiting for everything to be free at once |
+   | No preemption | Possible for things whose state can be saved (CPU, memory) — **not** for a printer halfway through a page |
+   | **Circular wait** | **Yes, and this is the one real systems actually use.** Ordering locks is standard practice in operating systems and databases |
+
+   Points to note
+   - The four conditions are **necessary and sufficient together**: all four → deadlock is possible; any one missing → deadlock is impossible.
+   - Prevention is only one of four strategies. The others are **avoidance** (Banker's Algorithm — grant a request only if the system stays in a safe state), **detection and recovery** (let it happen, find the cycle, then kill a process or preempt a resource), and **ignorance** (the "ostrich algorithm" — assume it is rare and just reboot; this is what Windows and Linux actually do).
+
+## 3. What is Deadlock? Write Conditions for Deadlock and also write Deadlock. *[BUET Assistant Programmer 21.06.2025 CMPCT 1434 (ET: BUET)]*
+
+   Answer:
+
+   **What is deadlock**
+   - A `deadlock` is a state in which a set of processes are each waiting for a resource held by another process in the same set, so **none of them can ever proceed**.
+
+   **The four necessary conditions**
+
+   | # | Condition | Meaning |
+   |---|---|---|
+   | 1 | **Mutual exclusion** | At least one resource is non-sharable — only one process can use it at a time |
+   | 2 | **Hold and wait** | A process is holding at least one resource while waiting to acquire another |
+   | 3 | **No preemption** | A resource cannot be forcibly taken from a process; it must be released voluntarily |
+   | 4 | **Circular wait** | A closed chain of processes exists, each waiting for a resource held by the next |
+
+   All four must hold **simultaneously**. Break any one and deadlock cannot occur.
+
+   **Deadlock handling — the four strategies**
+
+   | Strategy | Idea | Cost |
+   |---|---|---|
+   | **1. Prevention** | Design the system so that at least one of the four conditions can **never** happen | Low resource utilisation; restrictive |
+   | **2. Avoidance** | Allow the conditions, but grant a request **only if the system stays in a safe state** — the **Banker's Algorithm** | Needs to know every process's maximum need in advance; heavy computation |
+   | **3. Detection and recovery** | Let deadlock happen, detect it with a graph or matrix check, then recover | Recovery means killing processes or preempting resources — work is lost |
+   | **4. Ignorance (Ostrich Algorithm)** | Assume deadlock is rare; do nothing, and let the user reboot | Zero overhead — which is why **Windows and Linux actually do this** |
+
+   The Banker's Algorithm in one idea
+   ```
+      Before granting a request, pretend you granted it.
+      Then ask: "is there still some order in which ALL
+      processes can finish?"
+
+         Yes -> the state is SAFE   -> grant the request
+         No  -> the state is UNSAFE -> make the process wait
+   ```
+
+   Recovery methods, once deadlock is detected
+   - **Process termination** — kill all deadlocked processes, or kill them one at a time until the cycle breaks.
+   - **Resource preemption** — take a resource from one process and give it to another, then **roll back** the victim to a safe checkpoint.
+   - Choosing the victim uses cost factors: how long it has run, how much it has left, how many resources it holds, and whether it can be rolled back safely.
+
+   Points to note
+   - An **unsafe state is not the same as a deadlock**. Unsafe means deadlock *might* happen; the system may still get lucky. Avoidance is conservative — it refuses to enter an unsafe state at all.
+   - The one condition real systems actually attack is **circular wait**, by requiring locks to be taken in a fixed global order. The other three are too expensive or impossible to remove.
+
+   The four conditions, drawn
+   ![A resource allocation graph with processes and resources as nodes, assignment and request edges between them, and a cycle indicating deadlock](images/resource-allocation-graph.webp)
+
+   *All **four** conditions must hold at once: **mutual exclusion** (a resource cannot be shared), **hold and wait** (a process holds one resource while requesting another), **no preemption** (a resource cannot be forcibly taken), and **circular wait** (a closed chain of processes each waiting on the next). Break any one and deadlock becomes impossible — which is exactly how prevention works. (Diagram: GeeksforGeeks, "Deadlock Detection and Recovery".)*
+
+## 4. (a) Define operating system. Why resource allocation graph used for deadlock detection? *[Cadet College (Combined) Lecturer ICT 11.05.2025 CMPCT 1446 (ET: N/A)]*
+
+   Answer:
+
+   **Part 1 — Definition of an operating system**
+   - An `operating system` is the system software that acts as an **intermediary between the computer hardware and the user**. It manages all the machine's resources — CPU, memory, files and devices — and provides a controlled, convenient environment in which programs can run.
+   - Examples: Windows, Linux, macOS, Unix, Android, iOS.
+
+   **Part 2 — Why a Resource Allocation Graph is used for deadlock detection**
+
+   A `Resource Allocation Graph` (RAG) turns the whole allocation state of the system into a **picture**, so that deadlock becomes a simple question: *is there a cycle?*
+
+   ![Resource allocation graph showing processes drawn as circles and resources drawn as squares, with request edges pointing from a process to a resource it is waiting for and assignment edges pointing from a resource to the process currently holding it](images/resource-allocation-graph.webp)
+
+   *Follow the arrows. A request edge points from a process to what it wants; an assignment edge points from a resource back to whoever holds it. If you can follow the arrows and return to where you started, the processes in that loop are each waiting on one another. (Diagram: GeeksforGeeks, "Resource Allocation Graph (RAG) in Operating System".)*
+
+   What the graph is made of
+
+   | Element | Drawn as | Meaning |
+   |---|---|---|
+   | **Process** | A **circle** | A running process |
+   | **Resource** | A **square** (with a dot per instance) | A resource type |
+   | **Request edge** | Arrow **process → resource** | The process is **waiting** for it |
+   | **Assignment edge** | Arrow **resource → process** | The process currently **holds** it |
+
+   Why it works for detection
+   ```
+      Deadlock means circular wait.
+      Circular wait means: following "who waits for whom"
+      brings you back to where you started.
+      In a graph, that is exactly a CYCLE.
+
+      So:  detect deadlock  ==  detect a cycle
+   ```
+
+   The rule, stated carefully
+
+   | Situation | Conclusion |
+   |---|---|
+   | **No cycle** | **No deadlock** — guaranteed, in every case |
+   | Cycle, and every resource has a **single instance** | **Deadlock, definitely.** A cycle is necessary *and* sufficient |
+   | Cycle, but resources have **multiple instances** | **Deadlock is possible but not certain.** A cycle is necessary but not sufficient — check further with allocation and request matrices |
+
+   Why multiple instances change things
+   ```
+      If resource R has 2 instances and one of them is held by
+      a process OUTSIDE the cycle, that process may finish and
+      release its instance - which frees somebody in the cycle
+      and the loop breaks on its own.
+
+      With only 1 instance there is no such escape.
+   ```
+
+   Points to note
+   - The RAG is used for **detection**, not prevention. The system lets allocation happen, then periodically checks the graph for a cycle.
+   - It is also a very effective teaching and exam tool, because it converts an abstract waiting relationship into something you can literally trace with a finger.
+
+## 5. Banker's Algorithm: 5 processes P_0 through P_4; 3 resource types A (10 instances), B (5 instances), and C (7 instances). (a) Need matrix (b) Safe state or Unsafe. Snapshot at time T_0. *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CMPCT 1321 (ET: DU)]*
+
+   Answer: The exact snapshot numbers were not printed with the question, so the standard textbook Banker's Algorithm example (Silberschatz) is used to show the method.
+
+   Allocation, Max and Need (Need = Max − Allocation)
+
+   | Process | Allocation (A B C) | Max (A B C) | Need (A B C) |
+   |---|---|---|---|
+   | P0 | 0 1 0 | 7 5 3 | 7 4 3 |
+   | P1 | 2 0 0 | 3 2 2 | 1 2 2 |
+   | P2 | 3 0 2 | 9 0 2 | 6 0 0 |
+   | P3 | 2 1 1 | 2 2 2 | 0 1 1 |
+   | P4 | 0 0 2 | 4 3 3 | 4 3 1 |
+
+   Available = (3, 3, 2) (Total resources 10,5,7 minus the sum of each Allocation column)
+
+   (b) Safety check
+   - P1: Need(1,2,2) ≤ Available(3,3,2)? Yes. Release P1 → Available = (5,3,2).
+   - P3: Need(0,1,1) ≤ (5,3,2)? Yes. Release P3 → Available = (7,4,3).
+   - P0: Need(7,4,3) ≤ (7,4,3)? Yes. Release P0 → Available = (7,5,3).
+   - P2: Need(6,0,0) ≤ (7,5,3)? Yes. Release P2 → Available = (10,5,5).
+   - P4: Need(4,3,1) ≤ (10,5,5)? Yes.
+
+   - Safe sequence found: `<P1, P3, P0, P2, P4>`, so the system is in a `safe state` — no deadlock.
+
+## 6. What is Deadlock? Given a scenery and find out the process is face deadlock sitiation? *[IFIC Bank Officer IT 2025 CMPCT 1448 (ET: IFIC)]*
+
+   Answer: A `deadlock` is a state in which a set of processes are **each waiting for a resource held by another process in the same set**, so none of them can ever move forward. They wait forever.
+
+   The everyday picture
+   ```
+      Two cars meet on a one-lane bridge, facing each other.
+
+      Car A cannot pass until Car B reverses.
+      Car B cannot pass until Car A reverses.
+      Neither reverses.
+
+      Nothing moves, ever. That is a deadlock.
+   ```
+
+   **A scenario — work out whether these processes are deadlocked**
+   ```
+      Time 1 : P1 requests R1   ->  free, so P1 is given R1
+      Time 2 : P2 requests R2   ->  free, so P2 is given R2
+      Time 3 : P1 requests R2   ->  held by P2, so P1 WAITS
+      Time 4 : P2 requests R1   ->  held by P1, so P2 WAITS
+   ```
+
+   Drawing the Resource Allocation Graph
+   ```
+         P1 ---- requests ----> R2
+         ^                       |
+         |                   assigned to
+      assigned to                |
+         |                       v
+         R1 <--- requests ---- P2
+
+      Follow the arrows:  P1 -> R2 -> P2 -> R1 -> P1
+
+      That is a CYCLE, and with single-instance resources
+      a cycle means DEADLOCK.
+   ```
+
+   **Verdict: yes, P1 and P2 are deadlocked.** P1 cannot continue until P2 releases R2, and P2 cannot continue until P1 releases R1. Neither will ever release, because neither can finish.
+
+   Checking the four conditions against this scenario
+
+   | Condition | Present here? |
+   |---|---|
+   | **Mutual exclusion** | Yes — R1 and R2 can be held by only one process at a time |
+   | **Hold and wait** | Yes — P1 holds R1 while waiting for R2 |
+   | **No preemption** | Yes — the OS cannot forcibly take R1 away from P1 |
+   | **Circular wait** | Yes — P1 → P2 → P1 |
+
+   All four hold at once, which is exactly what deadlock requires.
+
+   Points to note
+   - A **cycle** in a resource allocation graph proves deadlock **only when every resource has a single instance**. With multiple instances a cycle is necessary but not sufficient — you must check further with the Banker's Algorithm or the detection matrices.
+   - Deadlock is not the same as `starvation`. In deadlock nobody can ever proceed; in starvation the system runs fine but one unlucky low-priority process keeps being passed over.
+
+## 7. Give the necessary conditions for deadlock to occur. Is it possible to have deadlock involving only a single process? Explain your answer. *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CMPCT 422 (ET: BIBM)]*
+
+   Answer:
+
+   **Part 1 — The four necessary conditions**
+
+   | # | Condition | Meaning |
+   |---|---|---|
+   | 1 | **Mutual exclusion** | At least one resource is non-sharable — only one process may use it at a time |
+   | 2 | **Hold and wait** | A process holds at least one resource while waiting for another |
+   | 3 | **No preemption** | A resource cannot be forcibly taken away; it is released only voluntarily |
+   | 4 | **Circular wait** | A closed chain of waiting processes exists |
+
+   All four must hold **at the same time**.
+
+   **Part 2 — Is deadlock possible with only a single process?**
+
+   **No — not under the standard definition.** The reason is the **circular wait** condition.
+   ```
+      Circular wait requires a CHAIN of processes:
+         P0 waits for P1, P1 waits for P2, ... Pn waits for P0
+
+      With only one process there is no second process for it
+      to wait on, so no chain can close.
+      -> circular wait is impossible
+      -> deadlock (by the four-condition definition) is impossible
+   ```
+
+   The case people raise, and why it is not deadlock
+   ```
+      A single process locks a non-reentrant mutex twice:
+
+         lock(M);
+         lock(M);     <- blocks forever, waiting for ITSELF
+
+      The process is permanently stuck, and this is a real bug
+      called SELF-DEADLOCK or RECURSIVE DEADLOCK.
+   ```
+   - Some textbooks treat this as a **degenerate circular wait of length one** — a cycle `P → M → P` in the resource allocation graph — and so call it deadlock.
+   - Most textbooks, and the standard exam answer, say **no**: deadlock is defined over a *set* of processes, and a set of one cannot form a circular wait.
+
+   How to answer it in an exam
+   ```
+      "No. Circular wait requires at least two processes, so a
+       single process cannot deadlock under the standard
+       four-condition definition.
+
+       The one exception sometimes cited is self-deadlock,
+       where a process locks a non-reentrant resource it
+       already holds - a cycle of length one. It is a genuine
+       bug, but it is not deadlock in the classical sense."
+   ```
+   Writing both halves is the safest answer, because it shows you know the definition *and* the edge case.
+
+   Points to note
+   - The practical fix for self-deadlock is a **reentrant (recursive) mutex**, which lets the same thread lock it more than once and keeps a count.
+   - Deadlock always needs **at least two processes and at least two resources**. With one resource, a process either gets it or waits — no cycle can form.
+
+## 8. What is deadlock? Draw its diagram. *[BKSP Assistant Programmer 13.07.2024 CMPCT 1457 (ET: N/A)]*
+
+   Answer: A `deadlock` is a permanent blocking state in which **each process in a set is waiting for a resource held by another process in the same set**, so none of them can ever proceed.
+
+   **Diagram — the Resource Allocation Graph**
+   ```
+      Circles = processes        Squares = resources
+
+           +------------------- requests ------------------+
+           |                                               |
+           v                                               |
+        +-----+                                        +-------+
+        | R1  |                                        |  P1   |
+        +-----+                                        +-------+
+           |                                               ^
+           |                                               |
+        assigned to                                     assigned to
+           |                                               |
+           v                                               |
+        +-------+                                      +-----+
+        |  P2   | -------------- requests ------------> | R2  |
+        +-------+                                      +-----+
+
+      Trace the arrows :
+
+         P1 --requests--> R2 --assigned to--> P2
+         P2 --requests--> R1 --assigned to--> P1
+
+      -> back to P1. That is a CYCLE, so P1 and P2 are deadlocked.
+   ```
+
+   The same thing drawn more compactly
+   ```
+         P1  ----- wants ----->  R2
+          ^                       |
+          |                    held by
+       held by                    |
+          |                       v
+         R1  <---- wants -----   P2
+   ```
+
+   What the diagram tells us
+
+   | Element | Symbol | Meaning |
+   |---|---|---|
+   | Process | Circle | A running process |
+   | Resource | Square | A resource type |
+   | **Request edge** | Arrow process → resource | The process is **waiting** for it |
+   | **Assignment edge** | Arrow resource → process | The process currently **holds** it |
+   | **Cycle** | A closed loop of arrows | Circular wait — deadlock (for single-instance resources) |
+
+   Reading the rule correctly
+   - **No cycle → no deadlock**, always.
+   - **Cycle + single-instance resources → deadlock, certainly.**
+   - **Cycle + multiple-instance resources → deadlock is possible but not certain**, because a process outside the loop holding a spare instance may finish and release it, breaking the loop on its own.
+
+   Points to note
+   - This two-process, two-resource picture is the **minimum possible deadlock**. You need at least two processes and two resources; one of either cannot form a cycle.
+   - Deadlock requires all four conditions at once — mutual exclusion, hold and wait, no preemption, and the circular wait that the cycle above makes visible.
+
+## 9. (ক) Deadlock কী? Deadlock Handling করার বিভিন্ন উপায়সমূহ আলোচনা করুন। *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CMPCT 413 (ET: N/A)]*
+
+   Answer:
+
+   **Deadlock কী**
+   - `Deadlock` হলো এমন একটি অবস্থা, যেখানে একদল প্রসেসের **প্রত্যেকে সেই দলেরই অন্য একটি প্রসেসের দখলে থাকা সম্পদের জন্য অপেক্ষা করছে** — ফলে কেউই আর কখনো এগোতে পারে না।
+   ```
+      P1 প্রিন্টার ধরে আছে, স্ক্যানার চায়
+      P2 স্ক্যানার ধরে আছে, প্রিন্টার চায়
+      -> দুজনেই চিরকাল অপেক্ষা করবে
+   ```
+
+   **Deadlock Handling-এর চারটি উপায়**
+
+   | উপায় | মূল ধারণা | খরচ/সীমাবদ্ধতা |
+   |---|---|---|
+   | **১. Prevention (প্রতিরোধ)** | চারটি শর্তের অন্তত একটি যেন **কখনোই** না ঘটে, এমনভাবে সিস্টেম ডিজাইন করা | সম্পদের ব্যবহার কমে যায়, নিয়ম কড়া হয় |
+   | **২. Avoidance (এড়ানো)** | শর্তগুলো থাকতে দেওয়া, কিন্তু অনুরোধ মঞ্জুর করা **কেবল তখনই যখন সিস্টেম safe state-এ থাকে** — **Banker's Algorithm** | প্রতিটি প্রসেসের সর্বোচ্চ চাহিদা আগে থেকে জানতে হয়; হিসাব ভারী |
+   | **৩. Detection & Recovery (সনাক্ত ও উদ্ধার)** | deadlock ঘটতে দেওয়া, তারপর গ্রাফ বা ম্যাট্রিক্স দিয়ে সনাক্ত করে উদ্ধার করা | উদ্ধারে প্রসেস মারতে হয় — কাজ নষ্ট হয় |
+   | **৪. Ignorance (উপেক্ষা)** | "Ostrich Algorithm" — ধরে নেওয়া deadlock বিরল, কিছুই না করা | কোনো overhead নেই — **Windows ও Linux বাস্তবে এটিই করে** |
+
+   **১. Prevention — চারটি শর্তের একটি ভাঙা**
+
+   | শর্ত | ভাঙার উপায় | বাস্তবে সম্ভব? |
+   |---|---|---|
+   | Mutual exclusion | সম্পদ ভাগযোগ্য করা, spooling | সাধারণত না |
+   | Hold and wait | শুরুতেই সব সম্পদ একসাথে চাওয়া | সম্ভব, কিন্তু অপচয়ী |
+   | No preemption | জোর করে কেড়ে নেওয়ার অনুমতি | CPU/মেমরিতে সম্ভব, প্রিন্টারে নয় |
+   | **Circular wait** | সম্পদে ক্রমিক নম্বর দিয়ে ক্রমবর্ধমান ক্রমে চাওয়া বাধ্যতামূলক করা | **হ্যাঁ, বাস্তবে এটিই ব্যবহৃত** |
+
+   **২. Avoidance — Banker's Algorithm**
+   ```
+      অনুরোধ মঞ্জুর করার আগে ভান করুন মঞ্জুর করে দিয়েছেন।
+      তারপর প্রশ্ন করুন :
+         "এখনো কি এমন কোনো ক্রম আছে, যেখানে সব প্রসেস
+          একে একে শেষ করতে পারবে?"
+
+         হ্যাঁ  ->  SAFE state   ->  অনুরোধ মঞ্জুর করুন
+         না   ->  UNSAFE state ->  প্রসেসকে অপেক্ষা করান
+   ```
+
+   **৩. Detection & Recovery**
+   - **সনাক্তকরণ** — Resource Allocation Graph-এ চক্র (cycle) খোঁজা, অথবা একাধিক ইনস্ট্যান্স থাকলে detection matrix চালানো।
+   - **উদ্ধার দুই উপায়ে**:
+     - **Process termination** — সব deadlocked প্রসেস মেরে ফেলা, অথবা একটি একটি করে মারা যতক্ষণ না চক্র ভাঙে।
+     - **Resource preemption** — একটি প্রসেসের কাছ থেকে সম্পদ কেড়ে নিয়ে অন্যকে দেওয়া, এবং ভুক্তভোগী প্রসেসকে নিরাপদ checkpoint-এ **rollback** করা।
+   - কাকে "শিকার" (victim) বানানো হবে তা ঠিক হয় — কত সময় চলেছে, আর কতটুকু বাকি, কতগুলো সম্পদ ধরে আছে, rollback করা যাবে কিনা — এসব বিবেচনা করে।
+
+   Points to note
+   - **Unsafe state আর deadlock এক নয়।** Unsafe মানে deadlock *হতে পারে*; হয়তো হবে না। Avoidance সতর্ক — সে unsafe state-এ ঢুকতেই দেয় না।
+   - বাস্তবে সাধারণ অপারেটিং সিস্টেম deadlock নিয়ে মাথা ঘামায় না (উপায় ৪), কিন্তু **ডেটাবেস সিস্টেম অবশ্যই ঘামায়** — তারা নিয়মিত deadlock সনাক্ত করে একটি লেনদেন বাতিল (rollback) করে দেয়।
+
+   ডেডলক সামলানোর উপায়
+   ![A resource allocation graph with processes, resources and a waiting cycle](images/resource-allocation-graph.webp)
+
+   *চারটি পদ্ধতি — **Prevention** (চারটি শর্তের একটি ভেঙে দেওয়া), **Avoidance** (Banker's algorithm দিয়ে নিরাপদ অবস্থা যাচাই করে তবেই সম্পদ দেওয়া), **Detection & Recovery** (হতে দিয়ে পরে চক্র খুঁজে একটি প্রসেস বাতিল করা), এবং **Ostrich algorithm** (উপেক্ষা করা — বাস্তবে বেশিরভাগ সাধারণ OS এটিই করে)। (Diagram: GeeksforGeeks, "Deadlock Detection and Recovery".)*
+
+## 10. (a) Explain Circular wait deadlock. *[Titas Gas Assistant Engineer (CSE) 24.05.2024 CMPCT 415 (ET: BUET)]*
+
+   Answer: `Circular wait` is the fourth necessary condition for deadlock. It means a **closed chain of processes exists, where each process is waiting for a resource held by the next one in the chain** — and the last one is waiting on the first.
+
+   The formal statement
+   ```
+      There exists a set of waiting processes {P0, P1, ..., Pn}
+      such that
+
+         P0 is waiting for a resource held by P1
+         P1 is waiting for a resource held by P2
+         ...
+         Pn is waiting for a resource held by P0
+
+      The chain closes on itself, so nobody at the front of the
+      queue can ever move.
+   ```
+
+   A picture with three processes
+   ```
+              holds R1              holds R2
+         P1 ----------+        P2 ----------+
+          ^           |         ^           |
+          |           v         |           v
+          |          waits      |          waits
+          |         for R2      |         for R3
+          |           |         |           |
+          +-----------+---------+-----------+
+                           |
+                           v
+                      P3 holds R3, waits for R1
+
+      Trace it :  P1 -> P2 -> P3 -> P1       A CLOSED LOOP
+   ```
+
+   The everyday picture
+   ```
+      Four cars arrive at a four-way crossing at the same
+      moment, and each one moves forward just far enough to
+      block the car on its left.
+
+      Every driver is waiting for the car in front to move.
+      The car in front is waiting for the car in front of IT.
+      The chain closes. Nobody can move. - Gridlock.
+   ```
+
+   **How circular wait is broken — resource ordering**
+
+   This is the condition real systems actually attack, because it is the only one that can be removed cheaply.
+   ```
+      Step 1 : Give every resource type a number
+                  R1 = 1,  R2 = 2,  R3 = 3
+
+      Step 2 : Rule - a process may request a resource only if
+               its number is HIGHER than the highest it already
+               holds.
+
+      Now trace what a cycle would need :
+         somebody in the loop must hold a high-numbered
+         resource and request a LOWER-numbered one.
+         The rule forbids exactly that.
+         -> a cycle can never form.
+   ```
+
+   Worked example of the rule in action
+   ```
+      WITHOUT ordering (deadlock):
+         P1 : lock(A) then lock(B)
+         P2 : lock(B) then lock(A)       <- opposite order
+         Result : P1 holds A wants B, P2 holds B wants A. Stuck.
+
+      WITH ordering (A < B, both must take A first):
+         P1 : lock(A) then lock(B)
+         P2 : lock(A) then lock(B)       <- same order
+         Result : whoever gets A first finishes; the other
+                  simply waits for A and never holds B. Safe.
+   ```
+
+   Points to note
+   - Circular wait **implies** hold-and-wait, but the reverse is not true. A process can hold and wait without any circle forming, and then there is no deadlock.
+   - In a resource allocation graph, circular wait is literally a **cycle**. With single-instance resources a cycle proves deadlock; with multiple instances it only makes deadlock possible.
+   - This ordering rule is standard advice in real programming: **always acquire your mutexes in the same global order**. It is the single most effective way to avoid deadlock in multithreaded code.
+
+## 11. Deadlock এর চারটি শর্ত লিখ। *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 CMPCT 381 (ET: BUET)]*
+
+   Answer: Deadlock-এর চারটি শর্ত — এই চারটিই **একসাথে** সত্য হলে তবেই deadlock ঘটতে পারে।
+
+   | # | শর্ত | অর্থ |
+   |---|---|---|
+   | ১ | **Mutual Exclusion** (পারস্পরিক বর্জন) | অন্তত একটি সম্পদ এমন, যা **একবারে একটিমাত্র** প্রসেস ব্যবহার করতে পারে — ভাগাভাগি করা যায় না |
+   | ২ | **Hold and Wait** (ধরে রেখে অপেক্ষা) | একটি প্রসেস অন্তত একটি সম্পদ **ধরে রেখে** আরেকটি সম্পদের জন্য **অপেক্ষা** করছে |
+   | ৩ | **No Preemption** (জোর করে কেড়ে নেওয়া যায় না) | কোনো প্রসেসের কাছ থেকে সম্পদ **জোর করে নেওয়া যায় না**; সে নিজে ছাড়লে তবেই ছাড়বে |
+   | ৪ | **Circular Wait** (চক্রাকার অপেক্ষা) | প্রসেসগুলোর একটি **বদ্ধ শৃঙ্খল** তৈরি হয় — P1 অপেক্ষা করে P2-র জন্য, P2 অপেক্ষা করে P3-র জন্য, … শেষেরটি অপেক্ষা করে P1-র জন্য |
+
+   উদাহরণ দিয়ে চারটিই দেখা
+   ```
+      P1 প্রিন্টার ধরে আছে, স্ক্যানার চায়
+      P2 স্ক্যানার ধরে আছে, প্রিন্টার চায়
+
+      1. Mutual exclusion : প্রিন্টার একসাথে দুজন ব্যবহার করতে পারে না  ✓
+      2. Hold and wait    : P1 প্রিন্টার ধরে রেখে স্ক্যানারের অপেক্ষায়     ✓
+      3. No preemption    : OS জোর করে P1-র কাছ থেকে প্রিন্টার নিতে পারে না ✓
+      4. Circular wait    : P1 -> P2 -> P1                              ✓
+
+      চারটিই সত্য  ->  DEADLOCK
+   ```
+
+   প্রতিটি শর্ত ভাঙার উপায় (Deadlock Prevention)
+
+   | শর্ত | কীভাবে ভাঙা যায় | বাস্তবে সম্ভব? |
+   |---|---|---|
+   | Mutual exclusion | সম্পদকে ভাগযোগ্য করা, spooling ব্যবহার | **সাধারণত না** — প্রিন্টার ভাগ করা যায় না |
+   | Hold and wait | শুরুতেই সব সম্পদ একসাথে চাইতে বাধ্য করা | সম্ভব, কিন্তু অপচয়ী |
+   | No preemption | জোর করে সম্পদ কেড়ে নেওয়ার অনুমতি দেওয়া | CPU ও মেমরির জন্য সম্ভব, প্রিন্টারের জন্য নয় |
+   | **Circular wait** | সম্পদগুলোকে ক্রমিক নম্বর দিয়ে **ক্রমবর্ধমান ক্রমে** চাইতে বাধ্য করা | **হ্যাঁ — বাস্তবে এটিই ব্যবহৃত হয়** |
+
+   Points to note
+   - মনে রাখার সহজ সূত্র: **M-H-N-C** — Mutual exclusion, Hold and wait, No preemption, Circular wait।
+   - চারটির **যেকোনো একটি** না থাকলেই deadlock অসম্ভব। এই নীতির উপরই দাঁড়িয়ে আছে deadlock prevention।
+
+## 12. (a) What is deadlock in operating system (OS)? What are the four necessary and sufficient conditions behind deadlock? *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CMPCT 490 (ET: N/A)], [46th BCS Computer Science (971) (ET: BPSC)]*
+
+   Answer:
+
+   **Part 1 — What is deadlock?**
+   - A `deadlock` in an operating system is a state where a set of processes are **each waiting for a resource held by another process in the same set**, so none of them can ever proceed. They remain blocked permanently.
+   ```
+      P1 holds R1 and requests R2
+      P2 holds R2 and requests R1
+
+      Neither will release what it holds, because neither can
+      finish. Both wait forever.
+   ```
+
+   **Part 2 — The four necessary and sufficient conditions**
+
+   | # | Condition | Meaning | Why it matters |
+   |---|---|---|---|
+   | 1 | **Mutual exclusion** | At least one resource can be used by only one process at a time | If everything were sharable, nobody would ever have to wait |
+   | 2 | **Hold and wait** | A process holds a resource while waiting for another | If a process held nothing while waiting, its wait would block nobody else |
+   | 3 | **No preemption** | A resource cannot be forcibly taken away | If the OS could snatch resources back, it could always break a jam |
+   | 4 | **Circular wait** | A closed chain of waiting processes exists | Without a closed loop, somebody at the end of the chain can always finish |
+
+   Why all four are needed **together**
+   ```
+      All four hold simultaneously  ->  deadlock CAN occur
+      Any single one is absent      ->  deadlock CANNOT occur
+
+      This is the whole basis of deadlock PREVENTION -
+      attack one condition and the problem disappears.
+   ```
+
+   Breaking each one in practice
+
+   | Condition | How to break it | Realistic? |
+   |---|---|---|
+   | Mutual exclusion | Make resources sharable; use **spooling** so no process owns the printer | Usually **not** possible |
+   | Hold and wait | Require all resources to be requested at once, before starting | Possible but wasteful, and can starve a process |
+   | No preemption | Make a blocked process release everything it holds and retry later | Works for CPU and memory, not for a printer mid-page |
+   | **Circular wait** | Number the resources; require requests in **increasing order** only | **Yes — this is what real systems use** |
+
+   Points to note
+   - Different textbooks say "necessary" and "necessary and sufficient". The safest exam answer names the four, says they must hold **simultaneously**, and adds that removing any one prevents deadlock.
+   - Keep deadlock separate from **starvation**: in deadlock nobody in the set can ever proceed; in starvation the system runs normally but one low-priority process is repeatedly passed over. Starvation can be fixed by **ageing**; deadlock cannot.
+
+   The necessary conditions
+   ![Processes and resources drawn as a resource allocation graph, with request and assignment edges forming a cycle](images/resource-allocation-graph.webp)
+
+   *With one instance per resource type, a **cycle in the graph means deadlock**. With several instances per type a cycle is only a *possibility* of deadlock, and the Banker's algorithm is needed to decide. (Diagram: GeeksforGeeks, "Deadlock Detection and Recovery".)*
+
+## 13. (b) A system has P processes each needing a maximum of m resources and a total of r resources available. Which conditions must hold to make the system deadlock free? *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CMPCT 492 (ET: N/A)]*
+
+   Answer: The system is **guaranteed deadlock-free** when
+
+   ```
+      r  >=  P x (m - 1) + 1
+   ```
+
+   where `P` = number of processes, `m` = maximum resources any one process needs, and `r` = total resources available.
+
+   **Why this works — the worst case argument**
+   ```
+      Think of the WORST possible situation the system can
+      reach without anybody finishing:
+
+      Every one of the P processes has grabbed (m - 1)
+      resources - that is, one short of what it needs.
+      Nobody can finish. Everybody waits.
+
+      Resources tied up in that worst case :
+
+            P x (m - 1)
+
+      Now add just ONE more resource to the system.
+      That spare resource must go to SOME process.
+      Whoever gets it now holds m resources - its full
+      maximum - so it CAN finish.
+
+      When it finishes it releases all m of its resources,
+      which frees the next process, and so on down the line.
+
+      -> Deadlock is impossible.
+      -> Minimum safe total :   r = P x (m - 1) + 1
+   ```
+
+   **A worked example**
+   ```
+      P = 3 processes,  m = 4 resources needed by each
+
+      Condition :  r >= 3 x (4 - 1) + 1 = 3 x 3 + 1 = 10
+
+      Check with r = 9 (one short) :
+         P1 holds 3, P2 holds 3, P3 holds 3   -> all 9 used
+         Each needs a 4th. None is free. DEADLOCK.
+
+      Check with r = 10 :
+         P1 holds 3, P2 holds 3, P3 holds 3   -> 9 used
+         1 resource still free -> give it to P1
+         P1 now has 4, finishes, releases all 4
+         -> 5 free, P2 finishes, then P3.  SAFE.
+   ```
+
+   **The general form, when processes need different amounts**
+
+   If process `Pi` has maximum need `Si`, the sufficient condition becomes
+   ```
+      Sum of all Si   <   m + n
+
+      equivalently     Sum of Si  <=  m + n - 1
+
+      where m = total resource units, n = number of processes
+   ```
+   - The reasoning is identical: it guarantees that at least one process can always reach its full maximum, finish, and release everything.
+
+   Points to note
+   - This is a **sufficient** condition, not a necessary one. A system with fewer resources may still avoid deadlock if the processes happen to request politely — but with `r ≥ P(m−1)+1` it is **guaranteed** safe no matter what order requests arrive in.
+   - The logic is the same one behind the **Banker's Algorithm**: make sure at least one process can always be fully satisfied, so the system can always unwind itself.
+
+## 14. What are the four necessary condition of deadlock in an operating system? *[Milk Vita Assistant Manager (CSE/MIS) 2023 CMPCT 472 (ET: N/A)]*
+
+   Answer: The four necessary conditions are **mutual exclusion, hold and wait, no preemption and circular wait**. All four must hold **at the same time** for deadlock to occur.
+
+   | # | Condition | Meaning | Example |
+   |---|---|---|---|
+   | 1 | **Mutual exclusion** | At least one resource is non-sharable — only one process can use it at a time | A printer cannot print two documents at once |
+   | 2 | **Hold and wait** | A process holds at least one resource while waiting to acquire another | P1 holds the printer and waits for the scanner |
+   | 3 | **No preemption** | A resource cannot be forcibly taken from a process; it must be released voluntarily | The OS cannot snatch the printer back mid-page |
+   | 4 | **Circular wait** | A closed chain exists: P1 waits for P2, P2 waits for P3, …, Pn waits for P1 | P1 → P2 → P1 |
+
+   All four shown together in one scenario
+   ```
+      P1 holds the PRINTER, wants the SCANNER
+      P2 holds the SCANNER, wants the PRINTER
+
+      1. Mutual exclusion : neither device can be shared       ✓
+      2. Hold and wait    : P1 holds one while waiting for the other ✓
+      3. No preemption    : the OS cannot take either back     ✓
+      4. Circular wait    : P1 -> P2 -> P1                     ✓
+
+      All four hold  ->  DEADLOCK
+   ```
+
+   Why "necessary" matters
+   ```
+      All four present  ->  deadlock is POSSIBLE
+      Any one missing   ->  deadlock is IMPOSSIBLE
+
+      This is exactly the basis of deadlock PREVENTION:
+      design the system so one condition can never occur.
+   ```
+
+   A memory aid
+   ```
+      M - Mutual exclusion
+      H - Hold and wait
+      N - No preemption
+      C - Circular wait
+
+      "MHNC"  -  or remember the printer/scanner story,
+                 which contains all four at once.
+   ```
+
+   Points to note
+   - Strictly, the four conditions are **necessary**, and together with the right request pattern they are **sufficient** — which is why some papers say "necessary and sufficient conditions". Both wordings appear in exams; the list of four is the same either way.
+   - The only one that real systems remove cheaply is **circular wait**, by numbering resources and requiring them to be requested in increasing order.
+
+## 15. (b) What are the conditions for deadlock situations? Explain briefly. *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CMPCT 688 (ET: N/A)]*
+
+   Answer: Four conditions must hold **simultaneously** for a deadlock to occur.
+
+   | # | Condition | Brief explanation |
+   |---|---|---|
+   | 1 | **Mutual exclusion** | At least one resource is non-sharable. Only one process can use it at a time; everyone else waits. *(A printer cannot print two jobs at once.)* |
+   | 2 | **Hold and wait** | A process keeps the resources it already has while asking for more. *(P1 holds the printer and waits for the scanner.)* |
+   | 3 | **No preemption** | A resource cannot be snatched back. The holding process must give it up voluntarily. *(The OS cannot take the printer mid-page.)* |
+   | 4 | **Circular wait** | A closed chain of waiting processes exists. *(P1 waits on P2, P2 waits on P1.)* |
+
+   Put together
+   ```
+      P1 holds PRINTER, wants SCANNER
+      P2 holds SCANNER, wants PRINTER
+
+      1 ✓ neither is sharable
+      2 ✓ each holds one while wanting the other
+      3 ✓ neither can be taken back
+      4 ✓ P1 -> P2 -> P1
+
+      -> all four at once -> DEADLOCK
+   ```
+
+   The key rule
+   ```
+      All four present  ->  deadlock is possible
+      Any one absent    ->  deadlock is IMPOSSIBLE
+   ```
+   This is the whole idea behind **deadlock prevention**: make sure, by design, that one of the four can never occur.
+
+   Which one is actually removed in practice
+   - **Circular wait**, by giving every resource a number and requiring that a process may only request resources in **increasing order**. A cycle would need somebody to hold a high number and request a lower one, which the rule forbids.
+   - The other three are too costly or impossible: a printer cannot be made sharable, demanding all resources up front wastes them, and a half-printed page cannot be preempted.
+
+   Points to note
+   - Remember them as **M-H-N-C** — Mutual exclusion, Hold and wait, No preemption, Circular wait.
+   - "Acquire your locks in the same global order" is this exact rule applied to real multithreaded programming, and it is the single most effective deadlock cure a programmer has.
+
+   Drawing the conditions
+   ![A resource allocation graph showing which processes hold which resources and which are waiting, with the cycle that indicates deadlock](images/resource-allocation-graph.webp)
+
+   *Mutual exclusion, hold and wait, no preemption, circular wait — four conditions, all required simultaneously. (Diagram: GeeksforGeeks, "Deadlock Detection and Recovery".)*
+
+## 16. Name and define characteristics properties of the Deadlock situation in a computer system. *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 677 (ET: N/A)]*
+
+   Answer: The characteristic properties of a deadlock situation are the **four necessary conditions**. A system is in deadlock only when all four are present **at the same time**.
+
+   | # | Property | Definition |
+   |---|---|---|
+   | 1 | **Mutual exclusion** | At least one resource is held in a non-sharable mode — only one process may use it at a time, and any other process must wait |
+   | 2 | **Hold and wait** | A process is holding at least one resource and is simultaneously waiting to acquire additional resources held by others |
+   | 3 | **No preemption** | Resources cannot be forcibly removed from a process; they are released only voluntarily, after the process has finished with them |
+   | 4 | **Circular wait** | A set of waiting processes {P0, P1, …, Pn} exists such that P0 waits for a resource held by P1, P1 for one held by P2, …, and Pn for one held by P0 |
+
+   All four shown in one example
+   ```
+      P1 holds the PRINTER and requests the SCANNER
+      P2 holds the SCANNER and requests the PRINTER
+
+      Mutual exclusion : neither device is sharable          ✓
+      Hold and wait    : each holds one while wanting another ✓
+      No preemption    : the OS cannot take either back       ✓
+      Circular wait    : P1 -> P2 -> P1                       ✓
+
+      -> DEADLOCK
+   ```
+
+   Two further observable properties of a deadlocked system
+   - **It is permanent.** Unlike an ordinary wait, a deadlock never resolves itself. No amount of waiting helps, because the event each process waits for can never happen.
+   - **It spreads.** Any process that later requests a resource held by a deadlocked process joins the deadlock, so the blocked set grows over time.
+
+   Deadlock compared with its two look-alikes
+
+   | | Deadlock | Starvation | Livelock |
+   |---|---|---|---|
+   | Can the process ever proceed? | **Never** | Eventually, perhaps | Never, but it is not blocked |
+   | Is the process blocked? | Yes, blocked | Ready, but never scheduled | **Running**, but making no progress |
+   | Cause | Circular wait | Unfair priority scheduling | Processes politely yielding to each other forever |
+   | Cure | Prevention, avoidance, detection | **Ageing** (slowly raise priority) | Randomised back-off |
+
+   Points to note
+   - Remember the four as **M-H-N-C**: Mutual exclusion, Hold and wait, No preemption, Circular wait.
+   - The practical consequence of "all four, simultaneously" is **deadlock prevention** — remove any one condition by design and deadlock becomes impossible. The one real systems remove is circular wait, by numbering resources and requiring requests in increasing order.
+
+## 17. (a) What is Artificial Intelligence (AI)? What are the necessary conditions for a deadlock in an operating system? *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CMPCT 890 (ET: N/A)]*
+
+   Answer:
+
+   **Part 1 — What is Artificial Intelligence?**
+   - `Artificial Intelligence` (AI) is the branch of computer science that builds machines able to perform tasks that normally require **human intelligence** — learning from experience, reasoning, understanding language, recognising images and making decisions.
+   - Main sub-fields: **Machine Learning** (learning patterns from data), **Deep Learning** (neural networks with many layers), **Natural Language Processing**, **Computer Vision**, **Robotics** and **Expert Systems**.
+   - Examples: ChatGPT, Google Translate, face unlock, self-driving cars, spam filters, recommendation systems.
+   - Types by capability: **Narrow AI** (good at one task — all AI today), **General AI** (human-level across all tasks — not yet achieved), **Super AI** (beyond human — hypothetical).
+
+   **Part 2 — The four necessary conditions for deadlock**
+
+   | # | Condition | Meaning |
+   |---|---|---|
+   | 1 | **Mutual exclusion** | At least one resource is non-sharable — only one process may use it at a time |
+   | 2 | **Hold and wait** | A process holds at least one resource while waiting to acquire another |
+   | 3 | **No preemption** | A resource cannot be forcibly taken; it is released only voluntarily |
+   | 4 | **Circular wait** | A closed chain of waiting processes exists — P1 waits on P2, P2 on P3, …, Pn on P1 |
+
+   All four together
+   ```
+      P1 holds R1 and wants R2
+      P2 holds R2 and wants R1
+
+      Mutual exclusion ✓   Hold and wait ✓
+      No preemption   ✓   Circular wait ✓   ->  DEADLOCK
+   ```
+
+   The rule to state in the exam
+   ```
+      All four must hold SIMULTANEOUSLY.
+      Remove any one and deadlock becomes impossible.
+   ```
+
+   Points to note
+   - *(The two parts of this question are unrelated — the paper combined an AI definition with an OS question. Answer each briefly and separately; do not try to connect them.)*
+   - For deadlock, remember **M-H-N-C**. For AI, the safest one-line definition is "machines performing tasks that normally require human intelligence".
+
+## 18. Banker's Algorithm: 5 processes P_0 through P_4; 3 resource types A (10 instances), B (5 instances), and C (7 instances). Snapshot at time T_0. Check that Request ≤ Available. Executing safety algorithm shows that sequence ⟨P_1, P_3, P_4, P_0, P_2⟩ satisfies safety requirement. *[RAKUB Maintenance Engineer (PO) 05.10.2021 CMPCT 855 (ET: N/A)]*
+
+   Answer: *(The snapshot numbers were not printed with the question, so the standard textbook snapshot — the same one used in Q5 above — is used to verify the sequence the question gives.)*
+
+   **The snapshot at time T₀**
+
+   | Process | Allocation (A B C) | Max (A B C) | **Need = Max − Allocation** |
+   |---|---|---|---|
+   | P0 | 0 1 0 | 7 5 3 | **7 4 3** |
+   | P1 | 2 0 0 | 3 2 2 | **1 2 2** |
+   | P2 | 3 0 2 | 9 0 2 | **6 0 0** |
+   | P3 | 2 1 1 | 2 2 2 | **0 1 1** |
+   | P4 | 0 0 2 | 4 3 3 | **4 3 1** |
+
+   ```
+      Total resources : A = 10 , B = 5 , C = 7
+      Total allocated : A = 7  , B = 2 , C = 5
+      ---------------------------------------------
+      AVAILABLE       : A = 3  , B = 3 , C = 2
+   ```
+
+   **Step 1 — check that Request ≤ Available**
+
+   Before the safety algorithm runs at all, the Banker's Algorithm makes two checks on any incoming request:
+   ```
+      1. Request_i <= Need_i       (is the process asking for more
+                                    than it ever declared it would?)
+                                    If not -> ERROR, the process lied.
+
+      2. Request_i <= Available    (are the resources there right now?)
+                                    If not -> the process must WAIT.
+
+      Only if BOTH pass does the system pretend to grant it and run
+      the SAFETY ALGORITHM.
+   ```
+
+   **Step 2 — verify the sequence ⟨P1, P3, P4, P0, P2⟩**
+
+   | Step | Process | Need | Available before | Need ≤ Available? | Available after it releases |
+   |---|---|---|---|---|---|
+   | 1 | **P1** | 1 2 2 | **3 3 2** | ✓ Yes | 3+2, 3+0, 2+0 = **5 3 2** |
+   | 2 | **P3** | 0 1 1 | **5 3 2** | ✓ Yes | 5+2, 3+1, 2+1 = **7 4 3** |
+   | 3 | **P4** | 4 3 1 | **7 4 3** | ✓ Yes | 7+0, 4+0, 3+2 = **7 4 5** |
+   | 4 | **P0** | 7 4 3 | **7 4 5** | ✓ Yes | 7+0, 4+1, 5+0 = **7 5 5** |
+   | 5 | **P2** | 6 0 0 | **7 5 5** | ✓ Yes | 7+3, 5+0, 5+2 = **10 5 7** |
+
+   ```
+      Every process's Need was covered by Available at its turn,
+      and at the end Available returns to the full total (10, 5, 7).
+
+      ->  the sequence <P1, P3, P4, P0, P2> IS a safe sequence
+      ->  the system is in a SAFE STATE
+   ```
+
+   Note the release step
+   ```
+      When a process finishes it gives back everything it HELD -
+      its ALLOCATION row, not its Need row.
+
+      P1 held (2,0,0), so Available 3,3,2  ->  5,3,2
+   ```
+   Forgetting this and adding the Need instead is the commonest mistake in this question.
+
+   **A system can have more than one safe sequence**
+   - Q5 found `⟨P1, P3, P0, P2, P4⟩` and this question gives `⟨P1, P3, P4, P0, P2⟩`. **Both are valid.** The safety algorithm only has to find **one** safe sequence; it does not matter which.
+
+   Points to note
+   - **Safe state ≠ no deadlock is possible ever.** It means *there exists an order in which every process can finish*. An **unsafe** state is not a deadlock either — it merely means the system can no longer guarantee a way out, so the Banker's Algorithm refuses to enter it.
+   - The algorithm's limitation is that **every process must declare its maximum need in advance**, which is unrealistic for most real programs. That is why real operating systems do not use it, while database and resource-allocation systems sometimes do.
+
+## 19. What is Deadlock? Explain two situations where deadlock condition occurs. *[Janata Bank Assistant System Administrator 2021 CMPCT 938 (ET: N/A)]*
+
+   Answer:
+
+   **What is deadlock**
+   - A `deadlock` is a state in which a set of processes are each waiting for a resource held by another process in the same set, so **none of them can ever proceed**.
+
+   **Situation 1 — Two processes, two resources (the classic case)**
+   ```
+      Process P1 : lock(Printer)  ...  then asks for Scanner
+      Process P2 : lock(Scanner)  ...  then asks for Printer
+
+      Timeline :
+         t1 : P1 gets the Printer
+         t2 : P2 gets the Scanner
+         t3 : P1 asks for the Scanner  ->  blocked, P2 has it
+         t4 : P2 asks for the Printer  ->  blocked, P1 has it
+
+      Neither will release, because neither can finish.
+      Circular wait :  P1 -> P2 -> P1
+   ```
+   - This is the commonest real-world deadlock, and it is caused by the two processes taking the **same two locks in opposite order**.
+
+   **Situation 2 — Database transactions on two rows**
+   ```
+      Transaction T1 : UPDATE accounts SET bal=bal-500 WHERE id=1;
+                       UPDATE accounts SET bal=bal+500 WHERE id=2;
+
+      Transaction T2 : UPDATE accounts SET bal=bal-200 WHERE id=2;
+                       UPDATE accounts SET bal=bal+200 WHERE id=1;
+
+      T1 locks row 1, then wants row 2.
+      T2 locks row 2, then wants row 1.
+
+      -> Both wait forever.
+   ```
+   - Databases handle this differently from operating systems: a DBMS **detects** the cycle and automatically **rolls back** one transaction (the "victim"), so the other can proceed. The application just sees a "deadlock detected, transaction aborted" error and retries.
+
+   **A third situation worth knowing — the dining philosophers**
+   ```
+      Five philosophers sit around a table with five chopsticks,
+      one between each pair. Each needs BOTH neighbouring
+      chopsticks to eat.
+
+      If every philosopher picks up the chopstick on their left
+      at the same moment, each holds one and waits for the one
+      on their right - which their neighbour is holding.
+
+      -> a perfect circular wait among five processes.
+   ```
+
+   How both situations are cured
+   - **Order the resources.** If both P1 and P2 are required to take the printer *before* the scanner, no cycle can form — whoever gets the printer first simply finishes.
+   - In databases, the same rule applies: **always update rows in a fixed order** (for example, by ascending primary key).
+
+   Points to note
+   - Every one of these examples is really the same bug: **two parties acquiring the same two resources in opposite order**. Spotting that pattern is enough to spot deadlock in real code.
+   - Ordinary operating systems usually ignore deadlock and let the user reboot. **Databases cannot** — they detect it and roll back, because losing a transaction is far better than freezing the bank.
+
+## 20. A, B two resources. Two processes (P1 and P2) share these resources. When a process request for a resources, if that resource is free then it will be allocated with that resources. If the resources are not free then the process will halt. Now the scenario is: *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 CMPCT 973 (ET: BUET)]*
+
+   Answer: *(The exact request sequence was not printed with the question, so the standard two-process, two-resource scenario that this question describes is worked through below.)*
+
+   The rules given in the question
+   ```
+      - A process requests a resource
+      - If the resource is FREE    -> it is allocated
+      - If the resource is NOT free -> the process HALTS and waits
+      - Resources A and B are shared by P1 and P2
+   ```
+
+   **The deadlock sequence**
+   ```
+      Time   Event                                  Result
+      ----   ------------------------------------   ---------------------
+      t1     P1 requests A                          A is free  -> granted
+      t2     P2 requests B                          B is free  -> granted
+      t3     P1 requests B                          B held by P2 -> P1 HALTS
+      t4     P2 requests A                          A held by P1 -> P2 HALTS
+
+      Now:  P1 holds A, waiting for B
+            P2 holds B, waiting for A
+
+      Neither can continue, and neither will release what it
+      holds, because releasing only happens when a process
+      finishes.  ->  DEADLOCK
+   ```
+
+   The resource allocation graph
+   ```
+         P1 ---- wants ----> B
+          ^                  |
+          |               held by
+       held by               |
+          |                  v
+          A <--- wants ---- P2
+
+      Cycle :  P1 -> B -> P2 -> A -> P1     ->  deadlock confirmed
+   ```
+
+   **A sequence that does NOT deadlock, for comparison**
+   ```
+      t1     P1 requests A      -> granted
+      t2     P1 requests B      -> granted   (P1 now has both)
+      t3     P2 requests A      -> held by P1, P2 waits
+      t4     P1 finishes, releases A and B
+      t5     P2 gets A, then B, and finishes
+
+      P2 waited, but it was never stuck - P1 could always
+      finish. This is a WAIT, not a deadlock.
+   ```
+   - The lesson: **waiting is not deadlock**. Deadlock only exists when the wait can never end.
+
+   How to prevent it here
+   - **Order the resources**: require every process to request **A before B**. Then P2 can never hold B while wanting A, so the cycle cannot form.
+   - Or **request both at once**: a process gets A and B together or neither, which removes hold-and-wait.
+
+   Points to note
+   - Checking for deadlock is mechanical: write down who **holds** what and who **wants** what, draw the arrows, and look for a closed loop.
+   - With single-instance resources like A and B here, **a cycle is proof of deadlock** — no further checking is needed.
+
+## 21. What is Operating Systems Deadlock? কীভাবে Deadlock দূর করা যায়? *[BPSC Assistant Maintenance Engineer (CSE) 2020 CMPCT 1019 (ET: N/A)]*
+
+   Answer:
+
+   **Deadlock কী**
+   - অপারেটিং সিস্টেমে `deadlock` হলো এমন অবস্থা, যেখানে একদল প্রসেসের প্রত্যেকে সেই দলেরই অন্য একটি প্রসেসের দখলে থাকা সম্পদের অপেক্ষায় আটকে আছে — কেউই আর কখনো এগোতে পারে না।
+   ```
+      P1 প্রিন্টার ধরে আছে, স্ক্যানার চায়
+      P2 স্ক্যানার ধরে আছে, প্রিন্টার চায়
+      -> দুজনেই চিরকাল অপেক্ষা করবে
+   ```
+   - এর জন্য চারটি শর্ত **একসাথে** থাকতে হয় — Mutual Exclusion, Hold and Wait, No Preemption, Circular Wait।
+
+   **কীভাবে Deadlock দূর করা যায়**
+
+   **১. Prevention — চারটি শর্তের একটি ভেঙে দেওয়া**
+
+   | শর্ত | ভাঙার উপায় |
+   |---|---|
+   | Mutual exclusion | সম্পদকে ভাগযোগ্য করা; প্রিন্টারের জন্য **spooling** — কেউ প্রিন্টার দখল করে না, সবাই কিউতে লেখে |
+   | Hold and wait | প্রসেস শুরুর আগেই **সব সম্পদ একসাথে** চাইতে বাধ্য করা, অথবা নতুন কিছু চাওয়ার আগে হাতে থাকা সব ছেড়ে দিতে বাধ্য করা |
+   | No preemption | কোনো প্রসেস আটকে গেলে তার হাতের সব সম্পদ **জোর করে নিয়ে নেওয়া**, পরে আবার চেষ্টা করতে দেওয়া |
+   | **Circular wait** | সম্পদগুলোকে **ক্রমিক নম্বর** দিয়ে কেবল **ক্রমবর্ধমান ক্রমে** চাইতে বাধ্য করা — বাস্তবে এটিই ব্যবহৃত হয় |
+
+   **২. Avoidance — Banker's Algorithm**
+   ```
+      প্রতিটি অনুরোধের আগে ভান করুন মঞ্জুর করেছেন, তারপর দেখুন
+      সব প্রসেস শেষ করার মতো কোনো নিরাপদ ক্রম (safe sequence)
+      এখনো আছে কিনা।
+
+         আছে   ->  SAFE   ->  মঞ্জুর করুন
+         নেই   ->  UNSAFE ->  অপেক্ষা করান
+   ```
+
+   **৩. Detection & Recovery**
+   - **সনাক্তকরণ** — Resource Allocation Graph-এ **চক্র (cycle)** খোঁজা; একাধিক ইনস্ট্যান্স থাকলে detection matrix চালানো।
+   - **উদ্ধার**:
+     - **Process termination** — সব deadlocked প্রসেস মেরে ফেলা, অথবা একটি একটি করে মারা যতক্ষণ না চক্র ভাঙে।
+     - **Resource preemption** — একটি প্রসেস থেকে সম্পদ কেড়ে নিয়ে অন্যকে দেওয়া, এবং ভুক্তভোগীকে নিরাপদ checkpoint-এ **rollback** করা।
+
+   **৪. Ignorance (Ostrich Algorithm)**
+   - ধরে নেওয়া হয় deadlock খুব বিরল, তাই কিছুই করা হয় না — হলে ব্যবহারকারী রিবুট করবেন। কোনো overhead নেই বলেই **Windows ও Linux বাস্তবে এটিই করে**।
+
+   Points to note
+   - সবচেয়ে ব্যবহারিক সমাধান **circular wait ভাঙা** — অর্থাৎ সব প্রোগ্রামকে একই নির্দিষ্ট ক্রমে lock নিতে বাধ্য করা। মাল্টিথ্রেডেড প্রোগ্রামিংয়ে এটিই সবচেয়ে কার্যকর পরামর্শ।
+   - **ডেটাবেস কখনো deadlock উপেক্ষা করে না** — তারা চক্র সনাক্ত করে একটি লেনদেন স্বয়ংক্রিয়ভাবে rollback করে দেয়, কারণ ব্যাংকের সিস্টেম জমে যাওয়ার চেয়ে একটি লেনদেন বাতিল করা অনেক ভালো।
+
+## 22. (d) Define Deadlock. Write down the necessary conditions for deadlock. *[BPSC Assistant Maintenance Engineer (ICT) 2020 CMPCT 1026 (ET: N/A)]*
+
+   Answer:
+
+   **Definition**
+   - A `deadlock` is a state in which a set of processes are **each waiting for a resource held by another process in the same set**, so none of them can ever proceed. The waiting is permanent, because the event each one waits for can never happen.
+
+   **The four necessary conditions**
+
+   | # | Condition | Meaning |
+   |---|---|---|
+   | 1 | **Mutual exclusion** | At least one resource is non-sharable — only one process may use it at a time |
+   | 2 | **Hold and wait** | A process holds at least one resource while waiting to acquire another |
+   | 3 | **No preemption** | A resource cannot be forcibly taken from a process; it is released only voluntarily |
+   | 4 | **Circular wait** | A closed chain of waiting processes exists: P0 waits on P1, P1 on P2, …, Pn on P0 |
+
+   All four must hold **at the same time**.
+
+   One example containing all four
+   ```
+      P1 holds the PRINTER and requests the SCANNER
+      P2 holds the SCANNER and requests the PRINTER
+
+      1 ✓ neither device is sharable
+      2 ✓ each holds one while waiting for the other
+      3 ✓ the OS cannot take either back
+      4 ✓ P1 -> P2 -> P1
+
+      -> DEADLOCK
+   ```
+
+   The consequence worth stating
+   ```
+      All four present  ->  deadlock is possible
+      Any one missing   ->  deadlock is IMPOSSIBLE
+
+      This is exactly the basis of deadlock PREVENTION.
+   ```
+
+   Points to note
+   - Remember the four as **M-H-N-C**.
+   - The one condition real systems remove is **circular wait**, by numbering resources and requiring every process to request them in **increasing order**. A cycle would need somebody to hold a high number and ask for a lower one, which the rule forbids.
+
+   The graph that shows it
+   ![Processes and resources with allocation and request edges, forming a circular wait](images/resource-allocation-graph.webp)
+
+   *Define deadlock as a set of processes each **holding** a resource and **waiting** for one held by another, so none can ever proceed. (Diagram: GeeksforGeeks, "Deadlock Detection and Recovery".)*
+
+## 23. Four condition of deadlock in Operating System. Suppose, n processes, P_1, P_2...P_n share m identical resource units which can be reserved and released one at a time. The maximum resources request of process P_i is S_i, where S_i>0. Which one is sufficient condition for ensuring that deadlock doesn't occur? *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CMPCT 1036 (ET: BUET)]*
+
+   Answer:
+
+   **Part 1 — The four conditions of deadlock**
+
+   | # | Condition | Meaning |
+   |---|---|---|
+   | 1 | **Mutual exclusion** | At least one resource is non-sharable |
+   | 2 | **Hold and wait** | A process holds a resource while waiting for another |
+   | 3 | **No preemption** | A resource cannot be forcibly taken away |
+   | 4 | **Circular wait** | A closed chain of waiting processes exists |
+
+   **Part 2 — The sufficient condition for this scenario**
+
+   Given `n` processes `P1 … Pn` sharing `m` identical resource units, where process `Pi` has maximum need `Si > 0`, the system is **guaranteed deadlock-free** when
+
+   ```
+      S1 + S2 + ... + Sn   <   m + n
+
+      equivalently         Sum of Si   <=   m + n - 1
+   ```
+
+   **Why this works**
+   ```
+      Think of the worst case the system can reach with
+      nobody able to finish:
+
+      Every process Pi holds (Si - 1) units - one short of
+      what it needs. Nobody can complete.
+
+      Units tied up in that worst case :
+
+         Sum of (Si - 1)  =  Sum of Si  -  n
+
+      For this deadlocked state to be REACHABLE, the system
+      must actually have that many units:
+
+         m  >=  Sum of Si  -  n
+
+      So deadlock becomes IMPOSSIBLE exactly when
+
+         m  <  Sum of Si  -  n   is FALSE
+         i.e. when   Sum of Si  <  m + n
+
+      Then at least one process must receive its full Si,
+      finish, and release everything - which unblocks the
+      next, and so on.
+   ```
+
+   **A worked example**
+   ```
+      n = 3 processes,  S1 = S2 = S3 = 4,  so Sum of Si = 12
+
+      Condition :  12 < m + 3   ->   m > 9   ->   m >= 10
+
+      Check m = 9 (one short) :
+         P1 holds 3, P2 holds 3, P3 holds 3  -> all 9 used
+         each needs a 4th, none is free      -> DEADLOCK
+
+      Check m = 10 :
+         P1 holds 3, P2 holds 3, P3 holds 3  -> 9 used
+         1 unit still free -> give it to P1
+         P1 reaches 4, finishes, releases all 4
+         -> 5 free, P2 finishes, then P3.      SAFE
+   ```
+
+   The special case when every process needs the same amount
+   ```
+      If every Si = m_max, the formula reduces to the familiar
+
+         r  >=  n x (m_max - 1) + 1
+
+      which is the same statement written the other way round.
+   ```
+
+   Points to note
+   - This is a **sufficient** condition, not a necessary one. A system with fewer units may still avoid deadlock if requests happen to arrive in a lucky order — but above the threshold it is **guaranteed** safe for every possible order.
+   - The reasoning is the same one behind the **Banker's Algorithm**: as long as at least one process can always be fully satisfied, the system can always unwind itself.
+
+## 24. (b) What are the conditions for a deadlock situation? *[BPSC Assistant Programmer (CSE) 2019 CMPCT 1130 (ET: N/A)]*
+
+   Answer: Four conditions must hold **simultaneously** for a deadlock to occur.
+
+   | # | Condition | Meaning | Everyday example |
+   |---|---|---|---|
+   | 1 | **Mutual exclusion** | At least one resource is non-sharable — only one process may use it at a time | A printer cannot print two jobs at once |
+   | 2 | **Hold and wait** | A process holds resources it already has while requesting more | P1 holds the printer and waits for the scanner |
+   | 3 | **No preemption** | A resource cannot be snatched back; the holder must release it voluntarily | The OS cannot take the printer back mid-page |
+   | 4 | **Circular wait** | A closed chain of waiting processes exists | P1 waits on P2, and P2 waits on P1 |
+
+   The complete picture in one scenario
+   ```
+      P1 holds the PRINTER, wants the SCANNER
+      P2 holds the SCANNER, wants the PRINTER
+
+      1 ✓  2 ✓  3 ✓  4 ✓   ->  all four at once  ->  DEADLOCK
+   ```
+
+   The rule that matters
+   ```
+      All four present  ->  deadlock is possible
+      Any one absent    ->  deadlock is IMPOSSIBLE
+   ```
+   This is the foundation of **deadlock prevention** — remove one condition by design and the problem cannot arise.
+
+   Points to note
+   - Memory aid: **M-H-N-C** — Mutual exclusion, Hold and wait, No preemption, Circular wait.
+   - In practice only **circular wait** is removed, by numbering resources and requiring requests in increasing order. Mutual exclusion usually cannot be removed, requesting everything up front wastes resources, and a half-finished print job cannot be preempted.
+
+## 25. What are the four necessary conditions for a deadlock to occur? Briefly explain "Circular Wait." *[Combined Bank Assistant Engineer (IT) / AME 24.01.2026]*
+
+Answer: A deadlock can occur only when four conditions hold at the same time: `mutual exclusion`, `hold and wait`, `no preemption` and `circular wait` (the Coffman conditions). `Circular wait` means a closed chain of processes, where each process waits for a resource that the next process in the chain is holding.
+
+Deadlock is a state where a set of processes are all blocked forever. Each one waits for something that only another blocked process can give. These four conditions are called "necessary" because if even one of them is missing, a deadlock cannot happen.
+
+The four necessary conditions
+
+| Condition | Simple meaning | Example |
+|---|---|---|
+| `Mutual exclusion` | A resource can be used by only one process at a time. Others must wait. | Only one process can print on a printer at a time. |
+| `Hold and wait` | A process holds at least one resource and waits to get more resources held by others. | P1 holds the printer and waits for the scanner. |
+| `No preemption` | A resource cannot be taken away by force. The process must release it by itself. | The OS cannot pull the printer away from P1 in the middle of a job. |
+| `Circular wait` | The waiting processes form a closed loop. Each waits for the next one. | P1 waits for P2, P2 waits for P1. |
+
+All four must be true together. Mutual exclusion, hold and wait and no preemption only set the stage. Circular wait is the moment the trap closes.
+
+Circular wait explained
+
+In simple words: imagine a set of waiting processes `{P0, P1, ..., Pn}`.
+
+- `P0` waits for a resource held by `P1`.
+- `P1` waits for a resource held by `P2`.
+- ... and so on ...
+- `Pn` waits for a resource held by `P0`.
+
+The chain comes back to where it started. Nobody in the chain can move, because everyone is waiting for someone else in the same chain.
+
+```
+        holds R1                  holds R2
+   +-------------+           +-------------+
+   |     P1      | --waits-->|     P2      |
+   |             |  for R2   |             |
+   +-------------+           +-------------+
+          ^                         |
+          |                         | waits for R3
+     waits for R1                   v
+          |                  +-------------+
+          +----------------- |     P3      |
+                             |  holds R3   |
+                             +-------------+
+
+   Trace:  P1 -> P2 -> P3 -> P1      (a closed loop = circular wait)
+```
+
+In a resource allocation graph, circular wait shows up as a cycle. If every resource has only one instance, a cycle means a deadlock for sure.
+
+Simple example
+
+Two threads and two locks:
+
+```
+Thread T1:  lock(A);  lock(B);   // holds A, waits for B
+Thread T2:  lock(B);  lock(A);   // holds B, waits for A
+```
+
+T1 waits for T2 and T2 waits for T1. That is a circular wait of length two, so both threads stop forever.
+
+How circular wait is prevented
+
+Give every resource a number and make every process ask for resources only in increasing order (for example, always lock `A` before `B`). With this rule, no process can hold a high-numbered resource and wait for a lower one, so a loop can never form. This "resource ordering" is the most common way real systems prevent deadlock.
+
+Points to note
+- All four conditions are needed together. Break any one, and deadlock is impossible.
+- Circular wait = a cycle in the wait-for chain of processes.
+- A cycle in the resource allocation graph always means deadlock when each resource has a single instance. With several instances, a cycle means deadlock is only possible, not certain.
+- Common mistake: saying that "hold and wait" and "circular wait" are the same thing. Hold and wait is about one process. Circular wait is about a loop of many processes.
+
+## 26. Briefly explain Circular Wait. In a Resource Allocation Graph (RAG), if a cycle exists, does it absolutely guarantee that a Deadlock has occurred? Explain briefly. *[Combined Bank Assistant Engineer (IT) / AME 08.05.2026]*
+
+Answer: Circular wait is a closed chain of processes in which each process waits for a resource held by the next process in the chain. No, a cycle in a Resource Allocation Graph does not always mean deadlock. A cycle guarantees deadlock only when every resource type in it has a single instance.
+
+Circular wait
+
+There is a set of waiting processes `{P1, P2, ..., Pn}` such that
+```
+P1 waits for a resource held by P2
+P2 waits for a resource held by P3
+...
+Pn waits for a resource held by P1      (the chain closes)
+```
+- Example: P1 holds the printer and wants the scanner. P2 holds the scanner and wants the printer. Neither can move.
+- It is one of the four necessary conditions of deadlock. The other three are mutual exclusion, hold and wait, and no preemption.
+
+What a cycle in the graph tells us
+
+A RAG has two kinds of edge: `P -> R` means "P requests R" and `R -> P` means "R is given to P".
+
+| Case | Is there a deadlock? |
+|---|---|
+| No cycle | No, never |
+| Cycle, each resource type has one instance | Yes, always |
+| Cycle, some resource type has more than one instance | Maybe; it must be checked |
+
+So a cycle is a necessary condition for deadlock, but it is not sufficient when resources have multiple instances.
+
+Example: a cycle but no deadlock
+
+R1 has 2 instances and R2 has 2 instances.
+```
+P1 -> R1        P1 requests R1
+R1 -> P2        one R1 is held by P2
+R1 -> P3        the other R1 is held by P3
+P3 -> R2        P3 requests R2
+R2 -> P1        one R2 is held by P1
+R2 -> P4        the other R2 is held by P4
+
+Cycle:  P1 -> R1 -> P3 -> R2 -> P1
+```
+- P2 and P4 are not waiting for anything. They will finish.
+- When P4 finishes, it releases one R2. P3 gets it, finishes and releases R1.
+- Then P1 gets R1 and finishes. The cycle breaks, so there is no deadlock.
+
+Example: a cycle with deadlock
+
+If P2 and P4 did not exist and each resource had only one instance, `P1 -> R1 -> P3 -> R2 -> P1` would be a real deadlock, because nobody outside the cycle could release R1 or R2.
+
+Points to note
+- Short exam line: no cycle means no deadlock; a cycle with single instances means deadlock; a cycle with multiple instances means deadlock is possible.
+- For multiple instances, the system runs a deadlock detection algorithm (like the Banker's algorithm safety check) to be sure.
+
+## 27. 8(c) What is meant by deadlock in the context of operating systems? How can we detect and prevent deadlock? *[47th BCS Computer Science (971) (ET: BPSC)]*
+
+Answer: A deadlock is a situation where two or more processes wait for each other's resources forever, so none of them can continue. We detect it by looking for a cycle in the resource allocation graph (or wait-for graph). We prevent it by breaking at least one of its four necessary conditions.
+
+Example
+```
+   P1 holds R1 and waits for R2
+   P2 holds R2 and waits for R1
+
+      R1 -----> P1
+      ^          |
+      |          v
+      P2 <----- R2
+
+   (R -> P : resource is held by P)
+   (P -> R : P is waiting for R)
+```
+- The arrows form a cycle, so both processes wait forever.
+
+Four necessary conditions (all must be true together)
+- Mutual exclusion: only one process can use a resource at a time.
+- Hold and wait: a process holds one resource and waits for another.
+- No preemption: a resource cannot be taken away by force.
+- Circular wait: P1 waits for P2, P2 waits for P3, ..., and the last one waits for P1.
+
+How to detect deadlock
+
+| Situation | Method |
+|---|---|
+| One instance of each resource | Make a wait-for graph (only processes). A cycle means deadlock |
+| Many instances of a resource | Use a detection algorithm like Banker's: compare Available, Allocation and Request. Processes that can never finish are deadlocked |
+
+- The OS runs the check from time to time, or when CPU use falls very low.
+- After detection it recovers: it stops one or more processes, or takes a resource back and rolls the process back to a safe point.
+
+How to prevent deadlock
+
+| Condition to break | How |
+|---|---|
+| Mutual exclusion | Make resources sharable where possible, such as read-only files; use spooling for a printer |
+| Hold and wait | A process must ask for all its resources at once, or release what it holds before asking for more |
+| No preemption | If a request fails, take back the resources the process already holds |
+| Circular wait | Number all resources and always request them in increasing order |
+
+Points to note
+- Breaking circular wait by ordering the resources is the most practical method.
+- Prevention is not avoidance. Prevention removes a condition; avoidance (Banker's algorithm) checks each request and allows it only if the system stays in a safe state.
+- With many instances of a resource, a cycle means deadlock is possible, not certain.
+
+## 28. 3(b)What is deadlock? What are the necessary conditions for a deadlock? What are the ways to prevent it? 2+4+2=8 *[BPSC (Ministry) Assistant Maintenance Engineer 2022 (ET: BPSC)]*
+
+Answer: A deadlock is a situation where two or more processes wait for each other forever, because each one holds a resource that another one needs. It needs four conditions together: mutual exclusion, hold and wait, no preemption and circular wait. To prevent deadlock, we make sure that at least one of these conditions can never happen.
+
+What is deadlock?
+```
+              waits for R2 (held by P2)
+      +------------------------------------+
+      |                                    v
+ +------------+                      +------------+
+ | Process P1 |                      | Process P2 |
+ | holds R1   |                      | holds R2   |
+ +------------+                      +------------+
+      ^                                    |
+      +------------------------------------+
+              waits for R1 (held by P1)
+
+ Neither can move, so both wait forever.
+```
+- Simple example: P1 has the printer (R1) and wants the scanner (R2). P2 has the scanner and wants the printer.
+
+Necessary conditions
+
+| Condition | Meaning | In the example |
+|---|---|---|
+| Mutual exclusion | Only one process can use the resource at a time | One process uses the printer at a time |
+| Hold and wait | A process keeps one resource while it waits for another | P1 keeps the printer and waits for the scanner |
+| No preemption | A resource cannot be taken away by force | The OS cannot take the printer from P1 |
+| Circular wait | The processes wait in a circle | P1 waits for P2, and P2 waits for P1 |
+
+All four must be true at the same time. If even one is false, no deadlock can occur.
+
+Ways to prevent deadlock
+
+| Break this condition | How | Problem |
+|---|---|---|
+| Mutual exclusion | Make the resource sharable (read-only files), or use spooling for a printer | Many resources cannot be shared |
+| Hold and wait | A process must ask for all its resources at the start, or release what it holds before asking for more | Resources stay unused; a process may starve |
+| No preemption | If a process cannot get a new resource, take back the ones it holds and give them later | Works only when the state can be saved, such as CPU registers and memory |
+| Circular wait | Give every resource a number. Processes must ask in increasing order | A fixed order can be inconvenient |
+
+Example of resource ordering
+```
+ Order: R1 = 1, R2 = 2     (always lock the smaller number first)
+
+ P1: lock(R1) then lock(R2)
+ P2: lock(R1) then lock(R2)   <- not R2 first
+
+ P2 waits for R1 while it holds nothing, so no circle can form.
+```
+
+Points to note
+- Prevention is not the same as avoidance. Prevention breaks one of the four conditions. Avoidance (Banker's algorithm) checks each request and allows it only if the system stays in a safe state.
+- Breaking circular wait by resource ordering is usually the most practical method.
+
+## 29. 6(b) Draw the diagram process scheduling . Mention the necessary conditions for happening a deadlock. *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
+Answer: Process scheduling is the work of choosing which process gets the CPU next. Its diagram shows how processes move between the ready queue, the CPU and the waiting (device) queues. A deadlock can happen only when four conditions are true at the same time: mutual exclusion, hold and wait, no preemption and circular wait.
+
+Diagram of process scheduling
+```
+ New        Long-term      +-------------+   dispatch    +-----+
+ process -> scheduler ---> | Ready queue | ------------> | CPU | ----> Exit
+                           +-------------+  short-term   +-----+
+                             ^   ^   ^      scheduler       |
+                             |   |   |                      |
+                             |   |   +-- time slice ends ---+
+                             |   |                          |
+                             |   +-- I/O done -- [ I/O queue ] <-- I/O request
+                             |                              |
+                             +-- event done -- [ Waiting for child / interrupt ] <-- wait
+```
+- Ready queue: processes that are in memory and ready to run.
+- I/O (device) queue: processes waiting for a device. Each device has its own queue.
+- A running process leaves the CPU when it asks for I/O, its time slice ends, it waits for an event, or it finishes.
+
+| Scheduler | Work |
+|---|---|
+| Long-term | Selects which jobs enter the ready queue |
+| Short-term | Selects the next ready process for the CPU; runs very often |
+| Medium-term | Swaps processes out of memory and back in |
+
+Necessary conditions for a deadlock
+- Mutual exclusion: at least one resource can be used by only one process at a time.
+- Hold and wait: a process holds one resource and waits for another.
+- No preemption: a resource cannot be taken away by force. Only the holder can release it.
+- Circular wait: each process waits for a resource held by the next one, and the last waits for the first.
+
+Example
+```
+P1 holds the printer and waits for the scanner
+P2 holds the scanner and waits for the printer
+
+P1 --> scanner --> P2 --> printer --> P1      (a circle, so deadlock)
+```
+
+Points to note
+- All four conditions must hold together. If we break any one of them, deadlock cannot happen.
+
+## 30. 6 (b) Describe how deadlock is possible with the dining-philosophers problem. *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 (ET: N/A)]*
+
+Answer: In the dining-philosophers problem, deadlock happens when all five philosophers become hungry at the same time and each one picks up the left fork first. Now every fork is taken, and each philosopher waits for the right fork, which is held by the neighbour. Nobody can eat and nobody puts a fork down, so all wait forever.
+
+The problem
+- Five philosophers sit around a table. There is one fork between each two of them, so there are 5 forks.
+- A philosopher only thinks or eats. To eat, he needs both the left and the right fork.
+- Philosophers are like processes. Forks are like shared resources.
+
+```
+          P0
+      F0      F1
+   P4            P1
+   F4            F2
+      P3      P2
+          F3
+
+ Pi's left fork = Fi,  Pi's right fork = F((i+1) mod 5)
+```
+
+Simple program that can deadlock
+```c
+semaphore fork[5] = {1, 1, 1, 1, 1};
+
+void philosopher(int i) {
+    while (1) {
+        think();
+        wait(fork[i]);              /* take the left fork  */
+        wait(fork[(i + 1) % 5]);    /* take the right fork */
+        eat();
+        signal(fork[i]);
+        signal(fork[(i + 1) % 5]);
+    }
+}
+```
+
+How the deadlock occurs
+```
+P0 takes F0, waits for F1 (held by P1)
+P1 takes F1, waits for F2 (held by P2)
+P2 takes F2, waits for F3 (held by P3)
+P3 takes F3, waits for F4 (held by P4)
+P4 takes F4, waits for F0 (held by P0)   <- the circle is complete
+```
+
+All four deadlock conditions are true
+
+| Condition | Here |
+|---|---|
+| Mutual exclusion | One fork is used by one philosopher at a time |
+| Hold and wait | Each holds the left fork and waits for the right one |
+| No preemption | Nobody can take a fork from another by force |
+| Circular wait | P0 -> P1 -> P2 -> P3 -> P4 -> P0 |
+
+How to avoid it (break any one condition)
+- Allow at most four philosophers to try at the same time.
+- Let a philosopher take both forks together or none.
+- Let one philosopher take the right fork first, or number the forks and always take the lower number first. This breaks the circular wait.
+
+Points to note
+- Deadlock is possible, not certain. It needs this unlucky timing.
+- A solution should also avoid starvation, where one philosopher never gets a chance to eat.
+
+# OS Concepts & System Software (29)
 
 ## 1. Differentiate between Multitasking, Multiprogramming, Multithreading, and Multiprocessing in an Operating System with suitable examples. *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
@@ -7199,1234 +9126,233 @@ Answer: Turnaround time
 
    *Six functions worth listing: **process management** (creation, scheduling, termination), **memory management** (allocation, paging, protection), **file management** (storage, directories, access rights), **device management** (drivers, buffering, spooling), **security and protection**, and the **user interface**. (Diagram: GeeksforGeeks, "Functions of Operating System".)*
 
-# Deadlock & Resource Allocation (24)
-
-## 1. What is deadlock in an operating system? Explain its necessary conditions and methods of handling deadlocks. *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
-
-   Answer: A `deadlock` is a state where two or more processes are blocked forever because each process holds a resource and waits for another resource held by a different process in the same group. Neither can finish or release what it holds.
-
-   ![Four processes or resources stuck in a cycle illustrating how deadlock happens](images/deadlock-dbms.png)
-
-   *A circular wait where each process holds one resource and waits for another. (Diagram: GeeksforGeeks, "Deadlock in OS".)*
-
-   Four Necessary Conditions for Deadlock
-   All four conditions must hold at the same time for a deadlock to happen:
-   - **Mutual Exclusion:** At least one resource cannot be shared; only one process can use it at a time (e.g., a printer).
-   - **Hold and Wait:** A process holds at least one resource while waiting to get another resource held by someone else.
-   - **No Preemption:** The OS cannot forcibly take a resource away from a process; the process must release it voluntarily after finishing.
-   - **Circular Wait:** A closed chain exists where $P_0$ waits for $P_1$, $P_1$ waits for $P_2$, ..., and $P_n$ waits for $P_0$.
-
-   Methods of Handling Deadlocks
-   - **1. Deadlock Prevention:** Design the system so at least one of the four conditions can never happen. For example, require a process to request all needed resources upfront (breaks Hold and Wait), or number resources and force processes to request them in increasing order (breaks Circular Wait).
-   - **2. Deadlock Avoidance:** The OS checks each resource request in advance and grants it only if the system stays in a `safe state` (a state where all processes can still finish in some order). The `Banker's Algorithm` is the classic method for this.
-   - **3. Deadlock Detection and Recovery:** Let deadlocks happen, run a periodic check (using a `Resource Allocation Graph` or wait-for graph) to find cycles, and recover by terminating one or more deadlocked processes or preempting resources from them.
-   - **4. Deadlock Ignorance (Ostrich Algorithm):** Ignore the problem completely and assume deadlocks are rare. If one happens, the user or admin restarts the program or machine (used by Windows and Linux for general tasks).
-
-## 2. The four conditions that are necessary for a resource deadlock to occur are mutual exclusion, hold and wait, no preemption and circular wait. Give an example to show that these conditions are not sufficient for a resource deadlock to occur. *[DPDC Assistant Manager (ICT) 27.06.2025 CMPCT 1364 (ET: BUET)]*
-
-   Answer: The four conditions — **mutual exclusion, hold and wait, no preemption and circular wait** — must **all hold at the same time** for a deadlock to occur. Remove any one of them and deadlock becomes impossible. That is exactly the idea behind **deadlock prevention**.
-
-   | # | Condition | What it means | How to break it |
-   |---|---|---|---|
-   | 1 | **Mutual exclusion** | At least one resource can be used by only **one** process at a time | Make resources **sharable** where possible (a read-only file can be shared). Use **spooling** — e.g. no process owns the printer; everyone writes to a queue |
-   | 2 | **Hold and wait** | A process holds at least one resource while waiting for another | Require a process to **request everything at once**, before it starts. Or require it to **release all it holds** before asking for more |
-   | 3 | **No preemption** | A resource cannot be forcibly taken away; it is released only voluntarily | Allow **preemption** — if a process asks for something unavailable, make it release everything it already holds and try again later |
-   | 4 | **Circular wait** | A closed chain exists: P1 waits for P2, P2 waits for P3, …, Pn waits for P1 | Impose a **total ordering** on resources and require that every process request them in **increasing order** only |
-
-   Why ordering kills circular wait — the clearest of the four
-   ```
-      Number the resources :  R1 < R2 < R3
-
-      Rule : a process may only request a HIGHER-numbered
-             resource than the highest it already holds.
-
-      Now a cycle is impossible. To close a circle, somewhere
-      a process would have to hold R3 and ask for R1 - which
-      the rule forbids.
-   ```
-
-   Which ones are practical in a real system
-
-   | Condition | Can it realistically be removed? |
-   |---|---|
-   | Mutual exclusion | **Usually not.** A printer or a write lock simply cannot be shared |
-   | Hold and wait | Possible, but wasteful — a process reserves resources it may not need for hours, and it can starve waiting for everything to be free at once |
-   | No preemption | Possible for things whose state can be saved (CPU, memory) — **not** for a printer halfway through a page |
-   | **Circular wait** | **Yes, and this is the one real systems actually use.** Ordering locks is standard practice in operating systems and databases |
-
-   Points to note
-   - The four conditions are **necessary and sufficient together**: all four → deadlock is possible; any one missing → deadlock is impossible.
-   - Prevention is only one of four strategies. The others are **avoidance** (Banker's Algorithm — grant a request only if the system stays in a safe state), **detection and recovery** (let it happen, find the cycle, then kill a process or preempt a resource), and **ignorance** (the "ostrich algorithm" — assume it is rare and just reboot; this is what Windows and Linux actually do).
-
-## 3. What is Deadlock? Write Conditions for Deadlock and also write Deadlock. *[BUET Assistant Programmer 21.06.2025 CMPCT 1434 (ET: BUET)]*
-
-   Answer:
-
-   **What is deadlock**
-   - A `deadlock` is a state in which a set of processes are each waiting for a resource held by another process in the same set, so **none of them can ever proceed**.
-
-   **The four necessary conditions**
-
-   | # | Condition | Meaning |
-   |---|---|---|
-   | 1 | **Mutual exclusion** | At least one resource is non-sharable — only one process can use it at a time |
-   | 2 | **Hold and wait** | A process is holding at least one resource while waiting to acquire another |
-   | 3 | **No preemption** | A resource cannot be forcibly taken from a process; it must be released voluntarily |
-   | 4 | **Circular wait** | A closed chain of processes exists, each waiting for a resource held by the next |
-
-   All four must hold **simultaneously**. Break any one and deadlock cannot occur.
-
-   **Deadlock handling — the four strategies**
-
-   | Strategy | Idea | Cost |
-   |---|---|---|
-   | **1. Prevention** | Design the system so that at least one of the four conditions can **never** happen | Low resource utilisation; restrictive |
-   | **2. Avoidance** | Allow the conditions, but grant a request **only if the system stays in a safe state** — the **Banker's Algorithm** | Needs to know every process's maximum need in advance; heavy computation |
-   | **3. Detection and recovery** | Let deadlock happen, detect it with a graph or matrix check, then recover | Recovery means killing processes or preempting resources — work is lost |
-   | **4. Ignorance (Ostrich Algorithm)** | Assume deadlock is rare; do nothing, and let the user reboot | Zero overhead — which is why **Windows and Linux actually do this** |
-
-   The Banker's Algorithm in one idea
-   ```
-      Before granting a request, pretend you granted it.
-      Then ask: "is there still some order in which ALL
-      processes can finish?"
-
-         Yes -> the state is SAFE   -> grant the request
-         No  -> the state is UNSAFE -> make the process wait
-   ```
-
-   Recovery methods, once deadlock is detected
-   - **Process termination** — kill all deadlocked processes, or kill them one at a time until the cycle breaks.
-   - **Resource preemption** — take a resource from one process and give it to another, then **roll back** the victim to a safe checkpoint.
-   - Choosing the victim uses cost factors: how long it has run, how much it has left, how many resources it holds, and whether it can be rolled back safely.
-
-   Points to note
-   - An **unsafe state is not the same as a deadlock**. Unsafe means deadlock *might* happen; the system may still get lucky. Avoidance is conservative — it refuses to enter an unsafe state at all.
-   - The one condition real systems actually attack is **circular wait**, by requiring locks to be taken in a fixed global order. The other three are too expensive or impossible to remove.
-
-   The four conditions, drawn
-   ![A resource allocation graph with processes and resources as nodes, assignment and request edges between them, and a cycle indicating deadlock](images/resource-allocation-graph.webp)
-
-   *All **four** conditions must hold at once: **mutual exclusion** (a resource cannot be shared), **hold and wait** (a process holds one resource while requesting another), **no preemption** (a resource cannot be forcibly taken), and **circular wait** (a closed chain of processes each waiting on the next). Break any one and deadlock becomes impossible — which is exactly how prevention works. (Diagram: GeeksforGeeks, "Deadlock Detection and Recovery".)*
-
-## 4. (a) Define operating system. Why resource allocation graph used for deadlock detection? *[Cadet College (Combined) Lecturer ICT 11.05.2025 CMPCT 1446 (ET: N/A)]*
-
-   Answer:
-
-   **Part 1 — Definition of an operating system**
-   - An `operating system` is the system software that acts as an **intermediary between the computer hardware and the user**. It manages all the machine's resources — CPU, memory, files and devices — and provides a controlled, convenient environment in which programs can run.
-   - Examples: Windows, Linux, macOS, Unix, Android, iOS.
-
-   **Part 2 — Why a Resource Allocation Graph is used for deadlock detection**
-
-   A `Resource Allocation Graph` (RAG) turns the whole allocation state of the system into a **picture**, so that deadlock becomes a simple question: *is there a cycle?*
-
-   ![Resource allocation graph showing processes drawn as circles and resources drawn as squares, with request edges pointing from a process to a resource it is waiting for and assignment edges pointing from a resource to the process currently holding it](images/resource-allocation-graph.webp)
-
-   *Follow the arrows. A request edge points from a process to what it wants; an assignment edge points from a resource back to whoever holds it. If you can follow the arrows and return to where you started, the processes in that loop are each waiting on one another. (Diagram: GeeksforGeeks, "Resource Allocation Graph (RAG) in Operating System".)*
-
-   What the graph is made of
-
-   | Element | Drawn as | Meaning |
-   |---|---|---|
-   | **Process** | A **circle** | A running process |
-   | **Resource** | A **square** (with a dot per instance) | A resource type |
-   | **Request edge** | Arrow **process → resource** | The process is **waiting** for it |
-   | **Assignment edge** | Arrow **resource → process** | The process currently **holds** it |
-
-   Why it works for detection
-   ```
-      Deadlock means circular wait.
-      Circular wait means: following "who waits for whom"
-      brings you back to where you started.
-      In a graph, that is exactly a CYCLE.
-
-      So:  detect deadlock  ==  detect a cycle
-   ```
-
-   The rule, stated carefully
-
-   | Situation | Conclusion |
-   |---|---|
-   | **No cycle** | **No deadlock** — guaranteed, in every case |
-   | Cycle, and every resource has a **single instance** | **Deadlock, definitely.** A cycle is necessary *and* sufficient |
-   | Cycle, but resources have **multiple instances** | **Deadlock is possible but not certain.** A cycle is necessary but not sufficient — check further with allocation and request matrices |
-
-   Why multiple instances change things
-   ```
-      If resource R has 2 instances and one of them is held by
-      a process OUTSIDE the cycle, that process may finish and
-      release its instance - which frees somebody in the cycle
-      and the loop breaks on its own.
-
-      With only 1 instance there is no such escape.
-   ```
-
-   Points to note
-   - The RAG is used for **detection**, not prevention. The system lets allocation happen, then periodically checks the graph for a cycle.
-   - It is also a very effective teaching and exam tool, because it converts an abstract waiting relationship into something you can literally trace with a finger.
-
-## 5. Banker's Algorithm: 5 processes P_0 through P_4; 3 resource types A (10 instances), B (5 instances), and C (7 instances). (a) Need matrix (b) Safe state or Unsafe. Snapshot at time T_0. *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CMPCT 1321 (ET: DU)]*
-
-   Answer: The exact snapshot numbers were not printed with the question, so the standard textbook Banker's Algorithm example (Silberschatz) is used to show the method.
-
-   Allocation, Max and Need (Need = Max − Allocation)
-
-   | Process | Allocation (A B C) | Max (A B C) | Need (A B C) |
-   |---|---|---|---|
-   | P0 | 0 1 0 | 7 5 3 | 7 4 3 |
-   | P1 | 2 0 0 | 3 2 2 | 1 2 2 |
-   | P2 | 3 0 2 | 9 0 2 | 6 0 0 |
-   | P3 | 2 1 1 | 2 2 2 | 0 1 1 |
-   | P4 | 0 0 2 | 4 3 3 | 4 3 1 |
-
-   Available = (3, 3, 2) (Total resources 10,5,7 minus the sum of each Allocation column)
-
-   (b) Safety check
-   - P1: Need(1,2,2) ≤ Available(3,3,2)? Yes. Release P1 → Available = (5,3,2).
-   - P3: Need(0,1,1) ≤ (5,3,2)? Yes. Release P3 → Available = (7,4,3).
-   - P0: Need(7,4,3) ≤ (7,4,3)? Yes. Release P0 → Available = (7,5,3).
-   - P2: Need(6,0,0) ≤ (7,5,3)? Yes. Release P2 → Available = (10,5,5).
-   - P4: Need(4,3,1) ≤ (10,5,5)? Yes.
-
-   - Safe sequence found: `<P1, P3, P0, P2, P4>`, so the system is in a `safe state` — no deadlock.
-
-## 6. What is Deadlock? Given a scenery and find out the process is face deadlock sitiation? *[IFIC Bank Officer IT 2025 CMPCT 1448 (ET: IFIC)]*
-
-   Answer: A `deadlock` is a state in which a set of processes are **each waiting for a resource held by another process in the same set**, so none of them can ever move forward. They wait forever.
-
-   The everyday picture
-   ```
-      Two cars meet on a one-lane bridge, facing each other.
-
-      Car A cannot pass until Car B reverses.
-      Car B cannot pass until Car A reverses.
-      Neither reverses.
-
-      Nothing moves, ever. That is a deadlock.
-   ```
-
-   **A scenario — work out whether these processes are deadlocked**
-   ```
-      Time 1 : P1 requests R1   ->  free, so P1 is given R1
-      Time 2 : P2 requests R2   ->  free, so P2 is given R2
-      Time 3 : P1 requests R2   ->  held by P2, so P1 WAITS
-      Time 4 : P2 requests R1   ->  held by P1, so P2 WAITS
-   ```
-
-   Drawing the Resource Allocation Graph
-   ```
-         P1 ---- requests ----> R2
-         ^                       |
-         |                   assigned to
-      assigned to                |
-         |                       v
-         R1 <--- requests ---- P2
-
-      Follow the arrows:  P1 -> R2 -> P2 -> R1 -> P1
-
-      That is a CYCLE, and with single-instance resources
-      a cycle means DEADLOCK.
-   ```
-
-   **Verdict: yes, P1 and P2 are deadlocked.** P1 cannot continue until P2 releases R2, and P2 cannot continue until P1 releases R1. Neither will ever release, because neither can finish.
-
-   Checking the four conditions against this scenario
-
-   | Condition | Present here? |
-   |---|---|
-   | **Mutual exclusion** | Yes — R1 and R2 can be held by only one process at a time |
-   | **Hold and wait** | Yes — P1 holds R1 while waiting for R2 |
-   | **No preemption** | Yes — the OS cannot forcibly take R1 away from P1 |
-   | **Circular wait** | Yes — P1 → P2 → P1 |
-
-   All four hold at once, which is exactly what deadlock requires.
-
-   Points to note
-   - A **cycle** in a resource allocation graph proves deadlock **only when every resource has a single instance**. With multiple instances a cycle is necessary but not sufficient — you must check further with the Banker's Algorithm or the detection matrices.
-   - Deadlock is not the same as `starvation`. In deadlock nobody can ever proceed; in starvation the system runs fine but one unlucky low-priority process keeps being passed over.
-
-## 7. Give the necessary conditions for deadlock to occur. Is it possible to have deadlock involving only a single process? Explain your answer. *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CMPCT 422 (ET: BIBM)]*
-
-   Answer:
-
-   **Part 1 — The four necessary conditions**
-
-   | # | Condition | Meaning |
-   |---|---|---|
-   | 1 | **Mutual exclusion** | At least one resource is non-sharable — only one process may use it at a time |
-   | 2 | **Hold and wait** | A process holds at least one resource while waiting for another |
-   | 3 | **No preemption** | A resource cannot be forcibly taken away; it is released only voluntarily |
-   | 4 | **Circular wait** | A closed chain of waiting processes exists |
-
-   All four must hold **at the same time**.
-
-   **Part 2 — Is deadlock possible with only a single process?**
-
-   **No — not under the standard definition.** The reason is the **circular wait** condition.
-   ```
-      Circular wait requires a CHAIN of processes:
-         P0 waits for P1, P1 waits for P2, ... Pn waits for P0
-
-      With only one process there is no second process for it
-      to wait on, so no chain can close.
-      -> circular wait is impossible
-      -> deadlock (by the four-condition definition) is impossible
-   ```
-
-   The case people raise, and why it is not deadlock
-   ```
-      A single process locks a non-reentrant mutex twice:
-
-         lock(M);
-         lock(M);     <- blocks forever, waiting for ITSELF
-
-      The process is permanently stuck, and this is a real bug
-      called SELF-DEADLOCK or RECURSIVE DEADLOCK.
-   ```
-   - Some textbooks treat this as a **degenerate circular wait of length one** — a cycle `P → M → P` in the resource allocation graph — and so call it deadlock.
-   - Most textbooks, and the standard exam answer, say **no**: deadlock is defined over a *set* of processes, and a set of one cannot form a circular wait.
-
-   How to answer it in an exam
-   ```
-      "No. Circular wait requires at least two processes, so a
-       single process cannot deadlock under the standard
-       four-condition definition.
-
-       The one exception sometimes cited is self-deadlock,
-       where a process locks a non-reentrant resource it
-       already holds - a cycle of length one. It is a genuine
-       bug, but it is not deadlock in the classical sense."
-   ```
-   Writing both halves is the safest answer, because it shows you know the definition *and* the edge case.
-
-   Points to note
-   - The practical fix for self-deadlock is a **reentrant (recursive) mutex**, which lets the same thread lock it more than once and keeps a count.
-   - Deadlock always needs **at least two processes and at least two resources**. With one resource, a process either gets it or waits — no cycle can form.
-
-## 8. What is deadlock? Draw its diagram. *[BKSP Assistant Programmer 13.07.2024 CMPCT 1457 (ET: N/A)]*
-
-   Answer: A `deadlock` is a permanent blocking state in which **each process in a set is waiting for a resource held by another process in the same set**, so none of them can ever proceed.
-
-   **Diagram — the Resource Allocation Graph**
-   ```
-      Circles = processes        Squares = resources
-
-           +------------------- requests ------------------+
-           |                                               |
-           v                                               |
-        +-----+                                        +-------+
-        | R1  |                                        |  P1   |
-        +-----+                                        +-------+
-           |                                               ^
-           |                                               |
-        assigned to                                     assigned to
-           |                                               |
-           v                                               |
-        +-------+                                      +-----+
-        |  P2   | -------------- requests ------------> | R2  |
-        +-------+                                      +-----+
-
-      Trace the arrows :
-
-         P1 --requests--> R2 --assigned to--> P2
-         P2 --requests--> R1 --assigned to--> P1
-
-      -> back to P1. That is a CYCLE, so P1 and P2 are deadlocked.
-   ```
-
-   The same thing drawn more compactly
-   ```
-         P1  ----- wants ----->  R2
-          ^                       |
-          |                    held by
-       held by                    |
-          |                       v
-         R1  <---- wants -----   P2
-   ```
-
-   What the diagram tells us
-
-   | Element | Symbol | Meaning |
-   |---|---|---|
-   | Process | Circle | A running process |
-   | Resource | Square | A resource type |
-   | **Request edge** | Arrow process → resource | The process is **waiting** for it |
-   | **Assignment edge** | Arrow resource → process | The process currently **holds** it |
-   | **Cycle** | A closed loop of arrows | Circular wait — deadlock (for single-instance resources) |
-
-   Reading the rule correctly
-   - **No cycle → no deadlock**, always.
-   - **Cycle + single-instance resources → deadlock, certainly.**
-   - **Cycle + multiple-instance resources → deadlock is possible but not certain**, because a process outside the loop holding a spare instance may finish and release it, breaking the loop on its own.
-
-   Points to note
-   - This two-process, two-resource picture is the **minimum possible deadlock**. You need at least two processes and two resources; one of either cannot form a cycle.
-   - Deadlock requires all four conditions at once — mutual exclusion, hold and wait, no preemption, and the circular wait that the cycle above makes visible.
-
-## 9. (ক) Deadlock কী? Deadlock Handling করার বিভিন্ন উপায়সমূহ আলোচনা করুন। *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CMPCT 413 (ET: N/A)]*
-
-   Answer:
-
-   **Deadlock কী**
-   - `Deadlock` হলো এমন একটি অবস্থা, যেখানে একদল প্রসেসের **প্রত্যেকে সেই দলেরই অন্য একটি প্রসেসের দখলে থাকা সম্পদের জন্য অপেক্ষা করছে** — ফলে কেউই আর কখনো এগোতে পারে না।
-   ```
-      P1 প্রিন্টার ধরে আছে, স্ক্যানার চায়
-      P2 স্ক্যানার ধরে আছে, প্রিন্টার চায়
-      -> দুজনেই চিরকাল অপেক্ষা করবে
-   ```
-
-   **Deadlock Handling-এর চারটি উপায়**
-
-   | উপায় | মূল ধারণা | খরচ/সীমাবদ্ধতা |
-   |---|---|---|
-   | **১. Prevention (প্রতিরোধ)** | চারটি শর্তের অন্তত একটি যেন **কখনোই** না ঘটে, এমনভাবে সিস্টেম ডিজাইন করা | সম্পদের ব্যবহার কমে যায়, নিয়ম কড়া হয় |
-   | **২. Avoidance (এড়ানো)** | শর্তগুলো থাকতে দেওয়া, কিন্তু অনুরোধ মঞ্জুর করা **কেবল তখনই যখন সিস্টেম safe state-এ থাকে** — **Banker's Algorithm** | প্রতিটি প্রসেসের সর্বোচ্চ চাহিদা আগে থেকে জানতে হয়; হিসাব ভারী |
-   | **৩. Detection & Recovery (সনাক্ত ও উদ্ধার)** | deadlock ঘটতে দেওয়া, তারপর গ্রাফ বা ম্যাট্রিক্স দিয়ে সনাক্ত করে উদ্ধার করা | উদ্ধারে প্রসেস মারতে হয় — কাজ নষ্ট হয় |
-   | **৪. Ignorance (উপেক্ষা)** | "Ostrich Algorithm" — ধরে নেওয়া deadlock বিরল, কিছুই না করা | কোনো overhead নেই — **Windows ও Linux বাস্তবে এটিই করে** |
-
-   **১. Prevention — চারটি শর্তের একটি ভাঙা**
-
-   | শর্ত | ভাঙার উপায় | বাস্তবে সম্ভব? |
-   |---|---|---|
-   | Mutual exclusion | সম্পদ ভাগযোগ্য করা, spooling | সাধারণত না |
-   | Hold and wait | শুরুতেই সব সম্পদ একসাথে চাওয়া | সম্ভব, কিন্তু অপচয়ী |
-   | No preemption | জোর করে কেড়ে নেওয়ার অনুমতি | CPU/মেমরিতে সম্ভব, প্রিন্টারে নয় |
-   | **Circular wait** | সম্পদে ক্রমিক নম্বর দিয়ে ক্রমবর্ধমান ক্রমে চাওয়া বাধ্যতামূলক করা | **হ্যাঁ, বাস্তবে এটিই ব্যবহৃত** |
-
-   **২. Avoidance — Banker's Algorithm**
-   ```
-      অনুরোধ মঞ্জুর করার আগে ভান করুন মঞ্জুর করে দিয়েছেন।
-      তারপর প্রশ্ন করুন :
-         "এখনো কি এমন কোনো ক্রম আছে, যেখানে সব প্রসেস
-          একে একে শেষ করতে পারবে?"
-
-         হ্যাঁ  ->  SAFE state   ->  অনুরোধ মঞ্জুর করুন
-         না   ->  UNSAFE state ->  প্রসেসকে অপেক্ষা করান
-   ```
-
-   **৩. Detection & Recovery**
-   - **সনাক্তকরণ** — Resource Allocation Graph-এ চক্র (cycle) খোঁজা, অথবা একাধিক ইনস্ট্যান্স থাকলে detection matrix চালানো।
-   - **উদ্ধার দুই উপায়ে**:
-     - **Process termination** — সব deadlocked প্রসেস মেরে ফেলা, অথবা একটি একটি করে মারা যতক্ষণ না চক্র ভাঙে।
-     - **Resource preemption** — একটি প্রসেসের কাছ থেকে সম্পদ কেড়ে নিয়ে অন্যকে দেওয়া, এবং ভুক্তভোগী প্রসেসকে নিরাপদ checkpoint-এ **rollback** করা।
-   - কাকে "শিকার" (victim) বানানো হবে তা ঠিক হয় — কত সময় চলেছে, আর কতটুকু বাকি, কতগুলো সম্পদ ধরে আছে, rollback করা যাবে কিনা — এসব বিবেচনা করে।
-
-   Points to note
-   - **Unsafe state আর deadlock এক নয়।** Unsafe মানে deadlock *হতে পারে*; হয়তো হবে না। Avoidance সতর্ক — সে unsafe state-এ ঢুকতেই দেয় না।
-   - বাস্তবে সাধারণ অপারেটিং সিস্টেম deadlock নিয়ে মাথা ঘামায় না (উপায় ৪), কিন্তু **ডেটাবেস সিস্টেম অবশ্যই ঘামায়** — তারা নিয়মিত deadlock সনাক্ত করে একটি লেনদেন বাতিল (rollback) করে দেয়।
-
-   ডেডলক সামলানোর উপায়
-   ![A resource allocation graph with processes, resources and a waiting cycle](images/resource-allocation-graph.webp)
-
-   *চারটি পদ্ধতি — **Prevention** (চারটি শর্তের একটি ভেঙে দেওয়া), **Avoidance** (Banker's algorithm দিয়ে নিরাপদ অবস্থা যাচাই করে তবেই সম্পদ দেওয়া), **Detection & Recovery** (হতে দিয়ে পরে চক্র খুঁজে একটি প্রসেস বাতিল করা), এবং **Ostrich algorithm** (উপেক্ষা করা — বাস্তবে বেশিরভাগ সাধারণ OS এটিই করে)। (Diagram: GeeksforGeeks, "Deadlock Detection and Recovery".)*
-
-## 10. (a) Explain Circular wait deadlock. *[Titas Gas Assistant Engineer (CSE) 24.05.2024 CMPCT 415 (ET: BUET)]*
-
-   Answer: `Circular wait` is the fourth necessary condition for deadlock. It means a **closed chain of processes exists, where each process is waiting for a resource held by the next one in the chain** — and the last one is waiting on the first.
-
-   The formal statement
-   ```
-      There exists a set of waiting processes {P0, P1, ..., Pn}
-      such that
-
-         P0 is waiting for a resource held by P1
-         P1 is waiting for a resource held by P2
-         ...
-         Pn is waiting for a resource held by P0
-
-      The chain closes on itself, so nobody at the front of the
-      queue can ever move.
-   ```
-
-   A picture with three processes
-   ```
-              holds R1              holds R2
-         P1 ----------+        P2 ----------+
-          ^           |         ^           |
-          |           v         |           v
-          |          waits      |          waits
-          |         for R2      |         for R3
-          |           |         |           |
-          +-----------+---------+-----------+
-                           |
-                           v
-                      P3 holds R3, waits for R1
-
-      Trace it :  P1 -> P2 -> P3 -> P1       A CLOSED LOOP
-   ```
-
-   The everyday picture
-   ```
-      Four cars arrive at a four-way crossing at the same
-      moment, and each one moves forward just far enough to
-      block the car on its left.
-
-      Every driver is waiting for the car in front to move.
-      The car in front is waiting for the car in front of IT.
-      The chain closes. Nobody can move. - Gridlock.
-   ```
-
-   **How circular wait is broken — resource ordering**
-
-   This is the condition real systems actually attack, because it is the only one that can be removed cheaply.
-   ```
-      Step 1 : Give every resource type a number
-                  R1 = 1,  R2 = 2,  R3 = 3
-
-      Step 2 : Rule - a process may request a resource only if
-               its number is HIGHER than the highest it already
-               holds.
-
-      Now trace what a cycle would need :
-         somebody in the loop must hold a high-numbered
-         resource and request a LOWER-numbered one.
-         The rule forbids exactly that.
-         -> a cycle can never form.
-   ```
-
-   Worked example of the rule in action
-   ```
-      WITHOUT ordering (deadlock):
-         P1 : lock(A) then lock(B)
-         P2 : lock(B) then lock(A)       <- opposite order
-         Result : P1 holds A wants B, P2 holds B wants A. Stuck.
-
-      WITH ordering (A < B, both must take A first):
-         P1 : lock(A) then lock(B)
-         P2 : lock(A) then lock(B)       <- same order
-         Result : whoever gets A first finishes; the other
-                  simply waits for A and never holds B. Safe.
-   ```
-
-   Points to note
-   - Circular wait **implies** hold-and-wait, but the reverse is not true. A process can hold and wait without any circle forming, and then there is no deadlock.
-   - In a resource allocation graph, circular wait is literally a **cycle**. With single-instance resources a cycle proves deadlock; with multiple instances it only makes deadlock possible.
-   - This ordering rule is standard advice in real programming: **always acquire your mutexes in the same global order**. It is the single most effective way to avoid deadlock in multithreaded code.
-
-## 11. Deadlock এর চারটি শর্ত লিখ। *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 CMPCT 381 (ET: BUET)]*
-
-   Answer: Deadlock-এর চারটি শর্ত — এই চারটিই **একসাথে** সত্য হলে তবেই deadlock ঘটতে পারে।
-
-   | # | শর্ত | অর্থ |
-   |---|---|---|
-   | ১ | **Mutual Exclusion** (পারস্পরিক বর্জন) | অন্তত একটি সম্পদ এমন, যা **একবারে একটিমাত্র** প্রসেস ব্যবহার করতে পারে — ভাগাভাগি করা যায় না |
-   | ২ | **Hold and Wait** (ধরে রেখে অপেক্ষা) | একটি প্রসেস অন্তত একটি সম্পদ **ধরে রেখে** আরেকটি সম্পদের জন্য **অপেক্ষা** করছে |
-   | ৩ | **No Preemption** (জোর করে কেড়ে নেওয়া যায় না) | কোনো প্রসেসের কাছ থেকে সম্পদ **জোর করে নেওয়া যায় না**; সে নিজে ছাড়লে তবেই ছাড়বে |
-   | ৪ | **Circular Wait** (চক্রাকার অপেক্ষা) | প্রসেসগুলোর একটি **বদ্ধ শৃঙ্খল** তৈরি হয় — P1 অপেক্ষা করে P2-র জন্য, P2 অপেক্ষা করে P3-র জন্য, … শেষেরটি অপেক্ষা করে P1-র জন্য |
-
-   উদাহরণ দিয়ে চারটিই দেখা
-   ```
-      P1 প্রিন্টার ধরে আছে, স্ক্যানার চায়
-      P2 স্ক্যানার ধরে আছে, প্রিন্টার চায়
-
-      1. Mutual exclusion : প্রিন্টার একসাথে দুজন ব্যবহার করতে পারে না  ✓
-      2. Hold and wait    : P1 প্রিন্টার ধরে রেখে স্ক্যানারের অপেক্ষায়     ✓
-      3. No preemption    : OS জোর করে P1-র কাছ থেকে প্রিন্টার নিতে পারে না ✓
-      4. Circular wait    : P1 -> P2 -> P1                              ✓
-
-      চারটিই সত্য  ->  DEADLOCK
-   ```
-
-   প্রতিটি শর্ত ভাঙার উপায় (Deadlock Prevention)
-
-   | শর্ত | কীভাবে ভাঙা যায় | বাস্তবে সম্ভব? |
-   |---|---|---|
-   | Mutual exclusion | সম্পদকে ভাগযোগ্য করা, spooling ব্যবহার | **সাধারণত না** — প্রিন্টার ভাগ করা যায় না |
-   | Hold and wait | শুরুতেই সব সম্পদ একসাথে চাইতে বাধ্য করা | সম্ভব, কিন্তু অপচয়ী |
-   | No preemption | জোর করে সম্পদ কেড়ে নেওয়ার অনুমতি দেওয়া | CPU ও মেমরির জন্য সম্ভব, প্রিন্টারের জন্য নয় |
-   | **Circular wait** | সম্পদগুলোকে ক্রমিক নম্বর দিয়ে **ক্রমবর্ধমান ক্রমে** চাইতে বাধ্য করা | **হ্যাঁ — বাস্তবে এটিই ব্যবহৃত হয়** |
-
-   Points to note
-   - মনে রাখার সহজ সূত্র: **M-H-N-C** — Mutual exclusion, Hold and wait, No preemption, Circular wait।
-   - চারটির **যেকোনো একটি** না থাকলেই deadlock অসম্ভব। এই নীতির উপরই দাঁড়িয়ে আছে deadlock prevention।
-
-## 12. (a) What is deadlock in operating system (OS)? What are the four necessary and sufficient conditions behind deadlock? *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CMPCT 490 (ET: N/A)]*
-
-   Answer:
-
-   **Part 1 — What is deadlock?**
-   - A `deadlock` in an operating system is a state where a set of processes are **each waiting for a resource held by another process in the same set**, so none of them can ever proceed. They remain blocked permanently.
-   ```
-      P1 holds R1 and requests R2
-      P2 holds R2 and requests R1
-
-      Neither will release what it holds, because neither can
-      finish. Both wait forever.
-   ```
-
-   **Part 2 — The four necessary and sufficient conditions**
-
-   | # | Condition | Meaning | Why it matters |
-   |---|---|---|---|
-   | 1 | **Mutual exclusion** | At least one resource can be used by only one process at a time | If everything were sharable, nobody would ever have to wait |
-   | 2 | **Hold and wait** | A process holds a resource while waiting for another | If a process held nothing while waiting, its wait would block nobody else |
-   | 3 | **No preemption** | A resource cannot be forcibly taken away | If the OS could snatch resources back, it could always break a jam |
-   | 4 | **Circular wait** | A closed chain of waiting processes exists | Without a closed loop, somebody at the end of the chain can always finish |
-
-   Why all four are needed **together**
-   ```
-      All four hold simultaneously  ->  deadlock CAN occur
-      Any single one is absent      ->  deadlock CANNOT occur
-
-      This is the whole basis of deadlock PREVENTION -
-      attack one condition and the problem disappears.
-   ```
-
-   Breaking each one in practice
-
-   | Condition | How to break it | Realistic? |
-   |---|---|---|
-   | Mutual exclusion | Make resources sharable; use **spooling** so no process owns the printer | Usually **not** possible |
-   | Hold and wait | Require all resources to be requested at once, before starting | Possible but wasteful, and can starve a process |
-   | No preemption | Make a blocked process release everything it holds and retry later | Works for CPU and memory, not for a printer mid-page |
-   | **Circular wait** | Number the resources; require requests in **increasing order** only | **Yes — this is what real systems use** |
-
-   Points to note
-   - Different textbooks say "necessary" and "necessary and sufficient". The safest exam answer names the four, says they must hold **simultaneously**, and adds that removing any one prevents deadlock.
-   - Keep deadlock separate from **starvation**: in deadlock nobody in the set can ever proceed; in starvation the system runs normally but one low-priority process is repeatedly passed over. Starvation can be fixed by **ageing**; deadlock cannot.
-
-   The necessary conditions
-   ![Processes and resources drawn as a resource allocation graph, with request and assignment edges forming a cycle](images/resource-allocation-graph.webp)
-
-   *With one instance per resource type, a **cycle in the graph means deadlock**. With several instances per type a cycle is only a *possibility* of deadlock, and the Banker's algorithm is needed to decide. (Diagram: GeeksforGeeks, "Deadlock Detection and Recovery".)*
-
-## 13. (b) A system has P processes each needing a maximum of m resources and a total of r resources available. Which conditions must hold to make the system deadlock free? *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CMPCT 492 (ET: N/A)]*
-
-   Answer: The system is **guaranteed deadlock-free** when
-
-   ```
-      r  >=  P x (m - 1) + 1
-   ```
-
-   where `P` = number of processes, `m` = maximum resources any one process needs, and `r` = total resources available.
-
-   **Why this works — the worst case argument**
-   ```
-      Think of the WORST possible situation the system can
-      reach without anybody finishing:
-
-      Every one of the P processes has grabbed (m - 1)
-      resources - that is, one short of what it needs.
-      Nobody can finish. Everybody waits.
-
-      Resources tied up in that worst case :
-
-            P x (m - 1)
-
-      Now add just ONE more resource to the system.
-      That spare resource must go to SOME process.
-      Whoever gets it now holds m resources - its full
-      maximum - so it CAN finish.
-
-      When it finishes it releases all m of its resources,
-      which frees the next process, and so on down the line.
-
-      -> Deadlock is impossible.
-      -> Minimum safe total :   r = P x (m - 1) + 1
-   ```
-
-   **A worked example**
-   ```
-      P = 3 processes,  m = 4 resources needed by each
-
-      Condition :  r >= 3 x (4 - 1) + 1 = 3 x 3 + 1 = 10
-
-      Check with r = 9 (one short) :
-         P1 holds 3, P2 holds 3, P3 holds 3   -> all 9 used
-         Each needs a 4th. None is free. DEADLOCK.
-
-      Check with r = 10 :
-         P1 holds 3, P2 holds 3, P3 holds 3   -> 9 used
-         1 resource still free -> give it to P1
-         P1 now has 4, finishes, releases all 4
-         -> 5 free, P2 finishes, then P3.  SAFE.
-   ```
-
-   **The general form, when processes need different amounts**
-
-   If process `Pi` has maximum need `Si`, the sufficient condition becomes
-   ```
-      Sum of all Si   <   m + n
-
-      equivalently     Sum of Si  <=  m + n - 1
-
-      where m = total resource units, n = number of processes
-   ```
-   - The reasoning is identical: it guarantees that at least one process can always reach its full maximum, finish, and release everything.
-
-   Points to note
-   - This is a **sufficient** condition, not a necessary one. A system with fewer resources may still avoid deadlock if the processes happen to request politely — but with `r ≥ P(m−1)+1` it is **guaranteed** safe no matter what order requests arrive in.
-   - The logic is the same one behind the **Banker's Algorithm**: make sure at least one process can always be fully satisfied, so the system can always unwind itself.
-
-## 14. What are the four necessary condition of deadlock in an operating system? *[Milk Vita Assistant Manager (CSE/MIS) 2023 CMPCT 472 (ET: N/A)]*
-
-   Answer: The four necessary conditions are **mutual exclusion, hold and wait, no preemption and circular wait**. All four must hold **at the same time** for deadlock to occur.
-
-   | # | Condition | Meaning | Example |
-   |---|---|---|---|
-   | 1 | **Mutual exclusion** | At least one resource is non-sharable — only one process can use it at a time | A printer cannot print two documents at once |
-   | 2 | **Hold and wait** | A process holds at least one resource while waiting to acquire another | P1 holds the printer and waits for the scanner |
-   | 3 | **No preemption** | A resource cannot be forcibly taken from a process; it must be released voluntarily | The OS cannot snatch the printer back mid-page |
-   | 4 | **Circular wait** | A closed chain exists: P1 waits for P2, P2 waits for P3, …, Pn waits for P1 | P1 → P2 → P1 |
-
-   All four shown together in one scenario
-   ```
-      P1 holds the PRINTER, wants the SCANNER
-      P2 holds the SCANNER, wants the PRINTER
-
-      1. Mutual exclusion : neither device can be shared       ✓
-      2. Hold and wait    : P1 holds one while waiting for the other ✓
-      3. No preemption    : the OS cannot take either back     ✓
-      4. Circular wait    : P1 -> P2 -> P1                     ✓
-
-      All four hold  ->  DEADLOCK
-   ```
-
-   Why "necessary" matters
-   ```
-      All four present  ->  deadlock is POSSIBLE
-      Any one missing   ->  deadlock is IMPOSSIBLE
-
-      This is exactly the basis of deadlock PREVENTION:
-      design the system so one condition can never occur.
-   ```
-
-   A memory aid
-   ```
-      M - Mutual exclusion
-      H - Hold and wait
-      N - No preemption
-      C - Circular wait
-
-      "MHNC"  -  or remember the printer/scanner story,
-                 which contains all four at once.
-   ```
-
-   Points to note
-   - Strictly, the four conditions are **necessary**, and together with the right request pattern they are **sufficient** — which is why some papers say "necessary and sufficient conditions". Both wordings appear in exams; the list of four is the same either way.
-   - The only one that real systems remove cheaply is **circular wait**, by numbering resources and requiring them to be requested in increasing order.
-
-## 15. (b) What are the conditions for deadlock situations? Explain briefly. *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CMPCT 688 (ET: N/A)]*
-
-   Answer: Four conditions must hold **simultaneously** for a deadlock to occur.
-
-   | # | Condition | Brief explanation |
-   |---|---|---|
-   | 1 | **Mutual exclusion** | At least one resource is non-sharable. Only one process can use it at a time; everyone else waits. *(A printer cannot print two jobs at once.)* |
-   | 2 | **Hold and wait** | A process keeps the resources it already has while asking for more. *(P1 holds the printer and waits for the scanner.)* |
-   | 3 | **No preemption** | A resource cannot be snatched back. The holding process must give it up voluntarily. *(The OS cannot take the printer mid-page.)* |
-   | 4 | **Circular wait** | A closed chain of waiting processes exists. *(P1 waits on P2, P2 waits on P1.)* |
-
-   Put together
-   ```
-      P1 holds PRINTER, wants SCANNER
-      P2 holds SCANNER, wants PRINTER
-
-      1 ✓ neither is sharable
-      2 ✓ each holds one while wanting the other
-      3 ✓ neither can be taken back
-      4 ✓ P1 -> P2 -> P1
-
-      -> all four at once -> DEADLOCK
-   ```
-
-   The key rule
-   ```
-      All four present  ->  deadlock is possible
-      Any one absent    ->  deadlock is IMPOSSIBLE
-   ```
-   This is the whole idea behind **deadlock prevention**: make sure, by design, that one of the four can never occur.
-
-   Which one is actually removed in practice
-   - **Circular wait**, by giving every resource a number and requiring that a process may only request resources in **increasing order**. A cycle would need somebody to hold a high number and request a lower one, which the rule forbids.
-   - The other three are too costly or impossible: a printer cannot be made sharable, demanding all resources up front wastes them, and a half-printed page cannot be preempted.
-
-   Points to note
-   - Remember them as **M-H-N-C** — Mutual exclusion, Hold and wait, No preemption, Circular wait.
-   - "Acquire your locks in the same global order" is this exact rule applied to real multithreaded programming, and it is the single most effective deadlock cure a programmer has.
-
-   Drawing the conditions
-   ![A resource allocation graph showing which processes hold which resources and which are waiting, with the cycle that indicates deadlock](images/resource-allocation-graph.webp)
-
-   *Mutual exclusion, hold and wait, no preemption, circular wait — four conditions, all required simultaneously. (Diagram: GeeksforGeeks, "Deadlock Detection and Recovery".)*
-
-## 16. Name and define characteristics properties of the Deadlock situation in a computer system. *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 677 (ET: N/A)]*
-
-   Answer: The characteristic properties of a deadlock situation are the **four necessary conditions**. A system is in deadlock only when all four are present **at the same time**.
-
-   | # | Property | Definition |
-   |---|---|---|
-   | 1 | **Mutual exclusion** | At least one resource is held in a non-sharable mode — only one process may use it at a time, and any other process must wait |
-   | 2 | **Hold and wait** | A process is holding at least one resource and is simultaneously waiting to acquire additional resources held by others |
-   | 3 | **No preemption** | Resources cannot be forcibly removed from a process; they are released only voluntarily, after the process has finished with them |
-   | 4 | **Circular wait** | A set of waiting processes {P0, P1, …, Pn} exists such that P0 waits for a resource held by P1, P1 for one held by P2, …, and Pn for one held by P0 |
-
-   All four shown in one example
-   ```
-      P1 holds the PRINTER and requests the SCANNER
-      P2 holds the SCANNER and requests the PRINTER
-
-      Mutual exclusion : neither device is sharable          ✓
-      Hold and wait    : each holds one while wanting another ✓
-      No preemption    : the OS cannot take either back       ✓
-      Circular wait    : P1 -> P2 -> P1                       ✓
-
-      -> DEADLOCK
-   ```
-
-   Two further observable properties of a deadlocked system
-   - **It is permanent.** Unlike an ordinary wait, a deadlock never resolves itself. No amount of waiting helps, because the event each process waits for can never happen.
-   - **It spreads.** Any process that later requests a resource held by a deadlocked process joins the deadlock, so the blocked set grows over time.
-
-   Deadlock compared with its two look-alikes
-
-   | | Deadlock | Starvation | Livelock |
-   |---|---|---|---|
-   | Can the process ever proceed? | **Never** | Eventually, perhaps | Never, but it is not blocked |
-   | Is the process blocked? | Yes, blocked | Ready, but never scheduled | **Running**, but making no progress |
-   | Cause | Circular wait | Unfair priority scheduling | Processes politely yielding to each other forever |
-   | Cure | Prevention, avoidance, detection | **Ageing** (slowly raise priority) | Randomised back-off |
-
-   Points to note
-   - Remember the four as **M-H-N-C**: Mutual exclusion, Hold and wait, No preemption, Circular wait.
-   - The practical consequence of "all four, simultaneously" is **deadlock prevention** — remove any one condition by design and deadlock becomes impossible. The one real systems remove is circular wait, by numbering resources and requiring requests in increasing order.
-
-## 17. (a) What is Artificial Intelligence (AI)? What are the necessary conditions for a deadlock in an operating system? *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CMPCT 890 (ET: N/A)]*
-
-   Answer:
-
-   **Part 1 — What is Artificial Intelligence?**
-   - `Artificial Intelligence` (AI) is the branch of computer science that builds machines able to perform tasks that normally require **human intelligence** — learning from experience, reasoning, understanding language, recognising images and making decisions.
-   - Main sub-fields: **Machine Learning** (learning patterns from data), **Deep Learning** (neural networks with many layers), **Natural Language Processing**, **Computer Vision**, **Robotics** and **Expert Systems**.
-   - Examples: ChatGPT, Google Translate, face unlock, self-driving cars, spam filters, recommendation systems.
-   - Types by capability: **Narrow AI** (good at one task — all AI today), **General AI** (human-level across all tasks — not yet achieved), **Super AI** (beyond human — hypothetical).
-
-   **Part 2 — The four necessary conditions for deadlock**
-
-   | # | Condition | Meaning |
-   |---|---|---|
-   | 1 | **Mutual exclusion** | At least one resource is non-sharable — only one process may use it at a time |
-   | 2 | **Hold and wait** | A process holds at least one resource while waiting to acquire another |
-   | 3 | **No preemption** | A resource cannot be forcibly taken; it is released only voluntarily |
-   | 4 | **Circular wait** | A closed chain of waiting processes exists — P1 waits on P2, P2 on P3, …, Pn on P1 |
-
-   All four together
-   ```
-      P1 holds R1 and wants R2
-      P2 holds R2 and wants R1
-
-      Mutual exclusion ✓   Hold and wait ✓
-      No preemption   ✓   Circular wait ✓   ->  DEADLOCK
-   ```
-
-   The rule to state in the exam
-   ```
-      All four must hold SIMULTANEOUSLY.
-      Remove any one and deadlock becomes impossible.
-   ```
-
-   Points to note
-   - *(The two parts of this question are unrelated — the paper combined an AI definition with an OS question. Answer each briefly and separately; do not try to connect them.)*
-   - For deadlock, remember **M-H-N-C**. For AI, the safest one-line definition is "machines performing tasks that normally require human intelligence".
-
-## 18. Banker's Algorithm: 5 processes P_0 through P_4; 3 resource types A (10 instances), B (5 instances), and C (7 instances). Snapshot at time T_0. Check that Request ≤ Available. Executing safety algorithm shows that sequence ⟨P_1, P_3, P_4, P_0, P_2⟩ satisfies safety requirement. *[RAKUB Maintenance Engineer (PO) 05.10.2021 CMPCT 855 (ET: N/A)]*
-
-   Answer: *(The snapshot numbers were not printed with the question, so the standard textbook snapshot — the same one used in Q5 above — is used to verify the sequence the question gives.)*
-
-   **The snapshot at time T₀**
-
-   | Process | Allocation (A B C) | Max (A B C) | **Need = Max − Allocation** |
-   |---|---|---|---|
-   | P0 | 0 1 0 | 7 5 3 | **7 4 3** |
-   | P1 | 2 0 0 | 3 2 2 | **1 2 2** |
-   | P2 | 3 0 2 | 9 0 2 | **6 0 0** |
-   | P3 | 2 1 1 | 2 2 2 | **0 1 1** |
-   | P4 | 0 0 2 | 4 3 3 | **4 3 1** |
-
-   ```
-      Total resources : A = 10 , B = 5 , C = 7
-      Total allocated : A = 7  , B = 2 , C = 5
-      ---------------------------------------------
-      AVAILABLE       : A = 3  , B = 3 , C = 2
-   ```
-
-   **Step 1 — check that Request ≤ Available**
-
-   Before the safety algorithm runs at all, the Banker's Algorithm makes two checks on any incoming request:
-   ```
-      1. Request_i <= Need_i       (is the process asking for more
-                                    than it ever declared it would?)
-                                    If not -> ERROR, the process lied.
-
-      2. Request_i <= Available    (are the resources there right now?)
-                                    If not -> the process must WAIT.
-
-      Only if BOTH pass does the system pretend to grant it and run
-      the SAFETY ALGORITHM.
-   ```
-
-   **Step 2 — verify the sequence ⟨P1, P3, P4, P0, P2⟩**
-
-   | Step | Process | Need | Available before | Need ≤ Available? | Available after it releases |
-   |---|---|---|---|---|---|
-   | 1 | **P1** | 1 2 2 | **3 3 2** | ✓ Yes | 3+2, 3+0, 2+0 = **5 3 2** |
-   | 2 | **P3** | 0 1 1 | **5 3 2** | ✓ Yes | 5+2, 3+1, 2+1 = **7 4 3** |
-   | 3 | **P4** | 4 3 1 | **7 4 3** | ✓ Yes | 7+0, 4+0, 3+2 = **7 4 5** |
-   | 4 | **P0** | 7 4 3 | **7 4 5** | ✓ Yes | 7+0, 4+1, 5+0 = **7 5 5** |
-   | 5 | **P2** | 6 0 0 | **7 5 5** | ✓ Yes | 7+3, 5+0, 5+2 = **10 5 7** |
-
-   ```
-      Every process's Need was covered by Available at its turn,
-      and at the end Available returns to the full total (10, 5, 7).
-
-      ->  the sequence <P1, P3, P4, P0, P2> IS a safe sequence
-      ->  the system is in a SAFE STATE
-   ```
-
-   Note the release step
-   ```
-      When a process finishes it gives back everything it HELD -
-      its ALLOCATION row, not its Need row.
-
-      P1 held (2,0,0), so Available 3,3,2  ->  5,3,2
-   ```
-   Forgetting this and adding the Need instead is the commonest mistake in this question.
-
-   **A system can have more than one safe sequence**
-   - Q5 found `⟨P1, P3, P0, P2, P4⟩` and this question gives `⟨P1, P3, P4, P0, P2⟩`. **Both are valid.** The safety algorithm only has to find **one** safe sequence; it does not matter which.
-
-   Points to note
-   - **Safe state ≠ no deadlock is possible ever.** It means *there exists an order in which every process can finish*. An **unsafe** state is not a deadlock either — it merely means the system can no longer guarantee a way out, so the Banker's Algorithm refuses to enter it.
-   - The algorithm's limitation is that **every process must declare its maximum need in advance**, which is unrealistic for most real programs. That is why real operating systems do not use it, while database and resource-allocation systems sometimes do.
-
-## 19. What is Deadlock? Explain two situations where deadlock condition occurs. *[Janata Bank Assistant System Administrator 2021 CMPCT 938 (ET: N/A)]*
-
-   Answer:
-
-   **What is deadlock**
-   - A `deadlock` is a state in which a set of processes are each waiting for a resource held by another process in the same set, so **none of them can ever proceed**.
-
-   **Situation 1 — Two processes, two resources (the classic case)**
-   ```
-      Process P1 : lock(Printer)  ...  then asks for Scanner
-      Process P2 : lock(Scanner)  ...  then asks for Printer
-
-      Timeline :
-         t1 : P1 gets the Printer
-         t2 : P2 gets the Scanner
-         t3 : P1 asks for the Scanner  ->  blocked, P2 has it
-         t4 : P2 asks for the Printer  ->  blocked, P1 has it
-
-      Neither will release, because neither can finish.
-      Circular wait :  P1 -> P2 -> P1
-   ```
-   - This is the commonest real-world deadlock, and it is caused by the two processes taking the **same two locks in opposite order**.
-
-   **Situation 2 — Database transactions on two rows**
-   ```
-      Transaction T1 : UPDATE accounts SET bal=bal-500 WHERE id=1;
-                       UPDATE accounts SET bal=bal+500 WHERE id=2;
-
-      Transaction T2 : UPDATE accounts SET bal=bal-200 WHERE id=2;
-                       UPDATE accounts SET bal=bal+200 WHERE id=1;
-
-      T1 locks row 1, then wants row 2.
-      T2 locks row 2, then wants row 1.
-
-      -> Both wait forever.
-   ```
-   - Databases handle this differently from operating systems: a DBMS **detects** the cycle and automatically **rolls back** one transaction (the "victim"), so the other can proceed. The application just sees a "deadlock detected, transaction aborted" error and retries.
-
-   **A third situation worth knowing — the dining philosophers**
-   ```
-      Five philosophers sit around a table with five chopsticks,
-      one between each pair. Each needs BOTH neighbouring
-      chopsticks to eat.
-
-      If every philosopher picks up the chopstick on their left
-      at the same moment, each holds one and waits for the one
-      on their right - which their neighbour is holding.
-
-      -> a perfect circular wait among five processes.
-   ```
-
-   How both situations are cured
-   - **Order the resources.** If both P1 and P2 are required to take the printer *before* the scanner, no cycle can form — whoever gets the printer first simply finishes.
-   - In databases, the same rule applies: **always update rows in a fixed order** (for example, by ascending primary key).
-
-   Points to note
-   - Every one of these examples is really the same bug: **two parties acquiring the same two resources in opposite order**. Spotting that pattern is enough to spot deadlock in real code.
-   - Ordinary operating systems usually ignore deadlock and let the user reboot. **Databases cannot** — they detect it and roll back, because losing a transaction is far better than freezing the bank.
-
-## 20. A, B two resources. Two processes (P1 and P2) share these resources. When a process request for a resources, if that resource is free then it will be allocated with that resources. If the resources are not free then the process will halt. Now the scenario is: *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 CMPCT 973 (ET: BUET)]*
-
-   Answer: *(The exact request sequence was not printed with the question, so the standard two-process, two-resource scenario that this question describes is worked through below.)*
-
-   The rules given in the question
-   ```
-      - A process requests a resource
-      - If the resource is FREE    -> it is allocated
-      - If the resource is NOT free -> the process HALTS and waits
-      - Resources A and B are shared by P1 and P2
-   ```
-
-   **The deadlock sequence**
-   ```
-      Time   Event                                  Result
-      ----   ------------------------------------   ---------------------
-      t1     P1 requests A                          A is free  -> granted
-      t2     P2 requests B                          B is free  -> granted
-      t3     P1 requests B                          B held by P2 -> P1 HALTS
-      t4     P2 requests A                          A held by P1 -> P2 HALTS
-
-      Now:  P1 holds A, waiting for B
-            P2 holds B, waiting for A
-
-      Neither can continue, and neither will release what it
-      holds, because releasing only happens when a process
-      finishes.  ->  DEADLOCK
-   ```
-
-   The resource allocation graph
-   ```
-         P1 ---- wants ----> B
-          ^                  |
-          |               held by
-       held by               |
-          |                  v
-          A <--- wants ---- P2
-
-      Cycle :  P1 -> B -> P2 -> A -> P1     ->  deadlock confirmed
-   ```
-
-   **A sequence that does NOT deadlock, for comparison**
-   ```
-      t1     P1 requests A      -> granted
-      t2     P1 requests B      -> granted   (P1 now has both)
-      t3     P2 requests A      -> held by P1, P2 waits
-      t4     P1 finishes, releases A and B
-      t5     P2 gets A, then B, and finishes
-
-      P2 waited, but it was never stuck - P1 could always
-      finish. This is a WAIT, not a deadlock.
-   ```
-   - The lesson: **waiting is not deadlock**. Deadlock only exists when the wait can never end.
-
-   How to prevent it here
-   - **Order the resources**: require every process to request **A before B**. Then P2 can never hold B while wanting A, so the cycle cannot form.
-   - Or **request both at once**: a process gets A and B together or neither, which removes hold-and-wait.
-
-   Points to note
-   - Checking for deadlock is mechanical: write down who **holds** what and who **wants** what, draw the arrows, and look for a closed loop.
-   - With single-instance resources like A and B here, **a cycle is proof of deadlock** — no further checking is needed.
-
-## 21. What is Operating Systems Deadlock? কীভাবে Deadlock দূর করা যায়? *[BPSC Assistant Maintenance Engineer (CSE) 2020 CMPCT 1019 (ET: N/A)]*
-
-   Answer:
-
-   **Deadlock কী**
-   - অপারেটিং সিস্টেমে `deadlock` হলো এমন অবস্থা, যেখানে একদল প্রসেসের প্রত্যেকে সেই দলেরই অন্য একটি প্রসেসের দখলে থাকা সম্পদের অপেক্ষায় আটকে আছে — কেউই আর কখনো এগোতে পারে না।
-   ```
-      P1 প্রিন্টার ধরে আছে, স্ক্যানার চায়
-      P2 স্ক্যানার ধরে আছে, প্রিন্টার চায়
-      -> দুজনেই চিরকাল অপেক্ষা করবে
-   ```
-   - এর জন্য চারটি শর্ত **একসাথে** থাকতে হয় — Mutual Exclusion, Hold and Wait, No Preemption, Circular Wait।
-
-   **কীভাবে Deadlock দূর করা যায়**
-
-   **১. Prevention — চারটি শর্তের একটি ভেঙে দেওয়া**
-
-   | শর্ত | ভাঙার উপায় |
-   |---|---|
-   | Mutual exclusion | সম্পদকে ভাগযোগ্য করা; প্রিন্টারের জন্য **spooling** — কেউ প্রিন্টার দখল করে না, সবাই কিউতে লেখে |
-   | Hold and wait | প্রসেস শুরুর আগেই **সব সম্পদ একসাথে** চাইতে বাধ্য করা, অথবা নতুন কিছু চাওয়ার আগে হাতে থাকা সব ছেড়ে দিতে বাধ্য করা |
-   | No preemption | কোনো প্রসেস আটকে গেলে তার হাতের সব সম্পদ **জোর করে নিয়ে নেওয়া**, পরে আবার চেষ্টা করতে দেওয়া |
-   | **Circular wait** | সম্পদগুলোকে **ক্রমিক নম্বর** দিয়ে কেবল **ক্রমবর্ধমান ক্রমে** চাইতে বাধ্য করা — বাস্তবে এটিই ব্যবহৃত হয় |
-
-   **২. Avoidance — Banker's Algorithm**
-   ```
-      প্রতিটি অনুরোধের আগে ভান করুন মঞ্জুর করেছেন, তারপর দেখুন
-      সব প্রসেস শেষ করার মতো কোনো নিরাপদ ক্রম (safe sequence)
-      এখনো আছে কিনা।
-
-         আছে   ->  SAFE   ->  মঞ্জুর করুন
-         নেই   ->  UNSAFE ->  অপেক্ষা করান
-   ```
-
-   **৩. Detection & Recovery**
-   - **সনাক্তকরণ** — Resource Allocation Graph-এ **চক্র (cycle)** খোঁজা; একাধিক ইনস্ট্যান্স থাকলে detection matrix চালানো।
-   - **উদ্ধার**:
-     - **Process termination** — সব deadlocked প্রসেস মেরে ফেলা, অথবা একটি একটি করে মারা যতক্ষণ না চক্র ভাঙে।
-     - **Resource preemption** — একটি প্রসেস থেকে সম্পদ কেড়ে নিয়ে অন্যকে দেওয়া, এবং ভুক্তভোগীকে নিরাপদ checkpoint-এ **rollback** করা।
-
-   **৪. Ignorance (Ostrich Algorithm)**
-   - ধরে নেওয়া হয় deadlock খুব বিরল, তাই কিছুই করা হয় না — হলে ব্যবহারকারী রিবুট করবেন। কোনো overhead নেই বলেই **Windows ও Linux বাস্তবে এটিই করে**।
-
-   Points to note
-   - সবচেয়ে ব্যবহারিক সমাধান **circular wait ভাঙা** — অর্থাৎ সব প্রোগ্রামকে একই নির্দিষ্ট ক্রমে lock নিতে বাধ্য করা। মাল্টিথ্রেডেড প্রোগ্রামিংয়ে এটিই সবচেয়ে কার্যকর পরামর্শ।
-   - **ডেটাবেস কখনো deadlock উপেক্ষা করে না** — তারা চক্র সনাক্ত করে একটি লেনদেন স্বয়ংক্রিয়ভাবে rollback করে দেয়, কারণ ব্যাংকের সিস্টেম জমে যাওয়ার চেয়ে একটি লেনদেন বাতিল করা অনেক ভালো।
-
-## 22. (d) Define Deadlock. Write down the necessary conditions for deadlock. *[BPSC Assistant Maintenance Engineer (ICT) 2020 CMPCT 1026 (ET: N/A)]*
-
-   Answer:
-
-   **Definition**
-   - A `deadlock` is a state in which a set of processes are **each waiting for a resource held by another process in the same set**, so none of them can ever proceed. The waiting is permanent, because the event each one waits for can never happen.
-
-   **The four necessary conditions**
-
-   | # | Condition | Meaning |
-   |---|---|---|
-   | 1 | **Mutual exclusion** | At least one resource is non-sharable — only one process may use it at a time |
-   | 2 | **Hold and wait** | A process holds at least one resource while waiting to acquire another |
-   | 3 | **No preemption** | A resource cannot be forcibly taken from a process; it is released only voluntarily |
-   | 4 | **Circular wait** | A closed chain of waiting processes exists: P0 waits on P1, P1 on P2, …, Pn on P0 |
-
-   All four must hold **at the same time**.
-
-   One example containing all four
-   ```
-      P1 holds the PRINTER and requests the SCANNER
-      P2 holds the SCANNER and requests the PRINTER
-
-      1 ✓ neither device is sharable
-      2 ✓ each holds one while waiting for the other
-      3 ✓ the OS cannot take either back
-      4 ✓ P1 -> P2 -> P1
-
-      -> DEADLOCK
-   ```
-
-   The consequence worth stating
-   ```
-      All four present  ->  deadlock is possible
-      Any one missing   ->  deadlock is IMPOSSIBLE
-
-      This is exactly the basis of deadlock PREVENTION.
-   ```
-
-   Points to note
-   - Remember the four as **M-H-N-C**.
-   - The one condition real systems remove is **circular wait**, by numbering resources and requiring every process to request them in **increasing order**. A cycle would need somebody to hold a high number and ask for a lower one, which the rule forbids.
-
-   The graph that shows it
-   ![Processes and resources with allocation and request edges, forming a circular wait](images/resource-allocation-graph.webp)
-
-   *Define deadlock as a set of processes each **holding** a resource and **waiting** for one held by another, so none can ever proceed. (Diagram: GeeksforGeeks, "Deadlock Detection and Recovery".)*
-
-## 23. Four condition of deadlock in Operating System. Suppose, n processes, P_1, P_2...P_n share m identical resource units which can be reserved and released one at a time. The maximum resources request of process P_i is S_i, where S_i>0. Which one is sufficient condition for ensuring that deadlock doesn't occur? *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CMPCT 1036 (ET: BUET)]*
-
-   Answer:
-
-   **Part 1 — The four conditions of deadlock**
-
-   | # | Condition | Meaning |
-   |---|---|---|
-   | 1 | **Mutual exclusion** | At least one resource is non-sharable |
-   | 2 | **Hold and wait** | A process holds a resource while waiting for another |
-   | 3 | **No preemption** | A resource cannot be forcibly taken away |
-   | 4 | **Circular wait** | A closed chain of waiting processes exists |
-
-   **Part 2 — The sufficient condition for this scenario**
-
-   Given `n` processes `P1 … Pn` sharing `m` identical resource units, where process `Pi` has maximum need `Si > 0`, the system is **guaranteed deadlock-free** when
-
-   ```
-      S1 + S2 + ... + Sn   <   m + n
-
-      equivalently         Sum of Si   <=   m + n - 1
-   ```
-
-   **Why this works**
-   ```
-      Think of the worst case the system can reach with
-      nobody able to finish:
-
-      Every process Pi holds (Si - 1) units - one short of
-      what it needs. Nobody can complete.
-
-      Units tied up in that worst case :
-
-         Sum of (Si - 1)  =  Sum of Si  -  n
-
-      For this deadlocked state to be REACHABLE, the system
-      must actually have that many units:
-
-         m  >=  Sum of Si  -  n
-
-      So deadlock becomes IMPOSSIBLE exactly when
-
-         m  <  Sum of Si  -  n   is FALSE
-         i.e. when   Sum of Si  <  m + n
-
-      Then at least one process must receive its full Si,
-      finish, and release everything - which unblocks the
-      next, and so on.
-   ```
-
-   **A worked example**
-   ```
-      n = 3 processes,  S1 = S2 = S3 = 4,  so Sum of Si = 12
-
-      Condition :  12 < m + 3   ->   m > 9   ->   m >= 10
-
-      Check m = 9 (one short) :
-         P1 holds 3, P2 holds 3, P3 holds 3  -> all 9 used
-         each needs a 4th, none is free      -> DEADLOCK
-
-      Check m = 10 :
-         P1 holds 3, P2 holds 3, P3 holds 3  -> 9 used
-         1 unit still free -> give it to P1
-         P1 reaches 4, finishes, releases all 4
-         -> 5 free, P2 finishes, then P3.      SAFE
-   ```
-
-   The special case when every process needs the same amount
-   ```
-      If every Si = m_max, the formula reduces to the familiar
-
-         r  >=  n x (m_max - 1) + 1
-
-      which is the same statement written the other way round.
-   ```
-
-   Points to note
-   - This is a **sufficient** condition, not a necessary one. A system with fewer units may still avoid deadlock if requests happen to arrive in a lucky order — but above the threshold it is **guaranteed** safe for every possible order.
-   - The reasoning is the same one behind the **Banker's Algorithm**: as long as at least one process can always be fully satisfied, the system can always unwind itself.
-
-## 24. (b) What are the conditions for a deadlock situation? *[BPSC Assistant Programmer (CSE) 2019 CMPCT 1130 (ET: N/A)]*
-
-   Answer: Four conditions must hold **simultaneously** for a deadlock to occur.
-
-   | # | Condition | Meaning | Everyday example |
-   |---|---|---|---|
-   | 1 | **Mutual exclusion** | At least one resource is non-sharable — only one process may use it at a time | A printer cannot print two jobs at once |
-   | 2 | **Hold and wait** | A process holds resources it already has while requesting more | P1 holds the printer and waits for the scanner |
-   | 3 | **No preemption** | A resource cannot be snatched back; the holder must release it voluntarily | The OS cannot take the printer back mid-page |
-   | 4 | **Circular wait** | A closed chain of waiting processes exists | P1 waits on P2, and P2 waits on P1 |
-
-   The complete picture in one scenario
-   ```
-      P1 holds the PRINTER, wants the SCANNER
-      P2 holds the SCANNER, wants the PRINTER
-
-      1 ✓  2 ✓  3 ✓  4 ✓   ->  all four at once  ->  DEADLOCK
-   ```
-
-   The rule that matters
-   ```
-      All four present  ->  deadlock is possible
-      Any one absent    ->  deadlock is IMPOSSIBLE
-   ```
-   This is the foundation of **deadlock prevention** — remove one condition by design and the problem cannot arise.
-
-   Points to note
-   - Memory aid: **M-H-N-C** — Mutual exclusion, Hold and wait, No preemption, Circular wait.
-   - In practice only **circular wait** is removed, by numbering resources and requiring requests in increasing order. Mutual exclusion usually cannot be removed, requesting everything up front wastes resources, and a half-finished print job cannot be preempted.
-
-# Memory Management & Paging (18)
+## 26. (১)(খ)সুপারভাইজার প্রোগ্রাম কী? মাল্টিপ্রোগ্রামিং ও মাল্টি প্রসেসিং সিস্টেমের মধ্যে পার্থক্য লিখুন। ১+৪=৫ *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+Answer: A supervisor program is the core part of the operating system that always stays in main memory and controls how every other program runs. Multiprogramming keeps several programs in memory and lets one CPU switch between them, while multiprocessing uses two or more CPUs that run programs truly at the same time.
+
+(Answered in English, as required for IT topics.)
+
+Part 1: Supervisor program
+
+A supervisor program (also called the supervisor, monitor or executive) is the control program of the operating system. The name comes from IBM mainframe systems such as OS/360. Most other systems call the same part the `kernel`.
+
+In simple words: the supervisor is the "manager" of the computer. User programs are the workers. The manager decides who works next, gives out the tools, and handles problems.
+
+It is resident. This means it is loaded into main memory when the computer starts and stays there until shutdown. Less important parts of the OS (utilities, compilers) are transient: they are loaded only when needed.
+
+```
+   Main memory (RAM)
+   +------------------------------+
+   |  Supervisor program          |  <- always resident
+   |  (scheduling, I/O, memory,   |
+   |   interrupts, errors)        |
+   +------------------------------+
+   |  User program A              |
+   +------------------------------+
+   |  User program B              |  <- loaded / removed
+   +------------------------------+     under supervisor control
+   |  Free space                  |
+   +------------------------------+
+```
+
+Main jobs of the supervisor
+- Job scheduling: decides which program gets the CPU next.
+- Loading: brings programs from disk into memory and starts them.
+- I/O control: handles every input/output request through device routines.
+- Memory and resource allocation: gives memory, files and devices to programs.
+- Interrupt and error handling: takes control when an interrupt or error occurs.
+- Protection: runs in supervisor (kernel) mode, so a user program cannot touch hardware directly. It must make a supervisor call (system call).
+
+Part 2: Multiprogramming vs Multiprocessing
+
+Multiprogramming: several programs are kept in main memory at the same time on one CPU. When the running program waits for I/O, the CPU switches to another program, so the CPU is never idle.
+
+Multiprocessing: the computer has two or more CPUs (processors or cores) that share memory and devices. Different programs, or parts of one program, run on different CPUs at the same moment.
+
+```
+Multiprogramming (1 CPU)            Multiprocessing (2+ CPUs)
+
+  Memory: [OS][P1][P2][P3]            Memory: [OS][P1][P2][P3]
+               |                              |     |     |
+            +-----+                        +-----+ +-----+ +-----+
+            | CPU |                        |CPU 1| |CPU 2| |CPU 3|
+            +-----+                        +-----+ +-----+ +-----+
+  time: P1 -> P2 -> P1 -> P3          P1, P2, P3 run at the same time
+  (interleaved, one at a time)        (true parallel execution)
+```
+
+| Point | Multiprogramming | Multiprocessing |
+|---|---|---|
+| Basic idea | Many programs in memory share one CPU | Many CPUs work in one system |
+| Number of CPUs | One | Two or more |
+| Execution | One program runs at a time; others wait (interleaved, concurrent) | Several programs run at the same instant (parallel) |
+| Main goal | Keep the CPU busy (better CPU use) | More speed and throughput |
+| When switching happens | When the running program waits for I/O | Each CPU runs its own work; little switching is needed |
+| Job finishing time | Longer | Shorter |
+| Synchronization | Little needed | Needed, because CPUs share memory and data |
+| Reliability | One CPU fails, the whole system stops | One CPU fails, others can keep working |
+| Cost and hardware | Cheap, simple hardware | Costly, complex hardware |
+| Example | Early batch systems, a single-core PC running several programs | Multi-core desktop, servers with many processors |
+
+Example
+- Multiprogramming: on a single-core PC, a print job waits for the printer. Meanwhile the CPU runs a calculation program.
+- Multiprocessing: on a quad-core PC, a video export runs on one core while a browser runs on another core, at the same time.
+
+Points to note
+- Multiprogramming gives concurrency (looks parallel), not real parallelism. Only multiprocessing gives real parallel execution.
+- Both can work together: a multiprocessor system also keeps many programs in memory.
+- Do not mix up multiprocessing (many CPUs) with multitasking (time-sharing of one CPU among user tasks).
+
+## 27. (i) The Operating system *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+Answer: (This is one part of a "write short notes" question.) An operating system (OS) is the main system software of a computer. It works between the user and the hardware, manages all the resources, and gives other programs a place to run. Examples: Windows, Linux, macOS, Android, iOS.
+
+Position of the OS
+```
+        User
+         |
+ Application programs  (browser, MS Word)
+         |
+   OPERATING SYSTEM    (shell + kernel)
+         |
+      Hardware         (CPU, RAM, disk, I/O devices)
+```
+- Kernel: the core part. It stays in memory and controls the hardware.
+- Shell: the part that takes commands from the user, through text (CLI) or windows and icons (GUI).
+
+Main functions
+
+| Function | What the OS does |
+|---|---|
+| Process management | Creates, schedules and ends processes; shares the CPU among them |
+| Memory management | Gives RAM to programs and takes it back; handles virtual memory |
+| File management | Creates, stores, names and protects files and folders |
+| Device management | Controls printers, disks and other devices through drivers |
+| Security | Uses passwords and permissions to stop unauthorised use |
+| User interface | Lets the user give commands easily |
+| Networking | Connects the computer with other computers |
+
+![A chart of the functions of an operating system: process, memory, file, device, network, security and secondary storage management, and the command interpreter](images/os-functions-gfg.webp)
+
+*The main jobs of an operating system.*
+
+Types of operating system
+
+| Type | Simple meaning | Use |
+|---|---|---|
+| Batch | Similar jobs run in groups without user interaction | Payroll, old mainframes |
+| Multiprogramming / time-sharing | Many programs or users share the CPU in small time slices | Unix, Linux servers |
+| Real-time | Must respond within a fixed time | Medical machines, robots |
+| Distributed | Many computers work together as one system | Clusters |
+| Mobile | Made for phones and tablets | Android, iOS |
+
+Points to note
+- The OS is system software. MS Word is application software.
+- When the computer starts, the BIOS/UEFI starts a boot loader, which loads the OS into RAM.
+
+## 28. Define Context switching in os and tlb. *[MGMCL Assistant Manager (ICT) 20.05.2022 (ET: BUET)]*
+
+Answer: Context switching is the work of saving the state of the running process and loading the saved state of another process, so that one CPU can be shared by many processes. TLB (Translation Lookaside Buffer) is a small, very fast cache inside the MMU that keeps recently used page-number to frame-number translations.
+
+Context switching
+
+The state (context) of a process is its program counter, CPU registers, process state and memory information. It is saved in the PCB (Process Control Block).
+```
+ Process P0            Operating system            Process P1
+ running
+    |---- interrupt --->
+                       save state in PCB0
+                       choose the next process
+                       load state from PCB1
+                             ------------------->  running
+                       save state in PCB1  <------ interrupt
+                       load state from PCB0
+ running again <-------
+```
+- It happens when the time slice ends, when a process waits for I/O, when an interrupt comes, or when a higher-priority process is ready.
+- It is pure overhead: the CPU does no useful user work during the switch.
+
+TLB
+
+The page table is kept in RAM. Without a TLB, every memory access needs two RAM accesses: one for the page table and one for the data. The TLB removes the first one most of the time.
+
+![A logical address is split into page number and offset; the page number is looked up in the TLB and the page table to get the frame number, which is joined with the offset to make the physical address](images/page-table-tlb.webp)
+
+*On a hit the frame number comes from the TLB. On a miss it comes from the page table.*
+
+- TLB hit: the page number is found in the TLB, so the frame number is ready at once.
+- TLB miss: the page table is read, and the new translation is put in the TLB.
+
+Example: TLB time 10 ns, RAM time 100 ns, hit ratio 90%
+```
+Hit  = 10 + 100       = 110 ns
+Miss = 10 + 100 + 100 = 210 ns
+Average = 0.9 x 110 + 0.1 x 210 = 120 ns   (without TLB: 200 ns)
+```
+
+How the two are connected
+- Each process has its own page table. After a context switch, the old TLB entries are wrong for the new process.
+- So the OS clears (flushes) the TLB, and the new process gets many TLB misses at first. This makes a context switch more costly.
+- Many modern CPUs add an address space ID (ASID or PCID) to each TLB entry, so a full flush is not needed.
+
+Points to note
+- A thread switch inside the same process is cheaper, because the page table does not change.
+- A TLB miss is not a page fault. In a TLB miss the page can still be in RAM; in a page fault the page is not in RAM.
+
+## 29. (১)(ক) সোয়াপিং কী? উদাহরণসহ রিয়েল টাইম অপারেটিং সিস্টেম বর্ণনা করুন। ১+৪=৫ *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+Answer: (Answered in English, as required for IT topics.) Swapping is a memory management method in which the OS moves a process out of RAM to the disk and later brings it back to run. A real time operating system (RTOS) is an OS that must finish each task within a fixed time limit, called the deadline.
+
+(a) Swapping
+
+- RAM is limited. When it is full, the OS moves a waiting or low-priority process from RAM to a special disk area called swap space. This is swap out.
+- When the process has to run again, the OS brings it back to RAM. This is swap in.
+```
+   RAM                                 Disk (swap space)
+ +-----------+     swap out          +-----------+
+ | Process A | --------------------> | Process A |
+ | Process B | <-------------------- | Process B |
+ +-----------+     swap in           +-----------+
+```
+- Benefit: more processes can be kept active than the RAM can hold.
+- Problem: the disk is much slower than RAM, so too much swapping makes the computer slow.
+
+(b) Real time operating system
+
+In a normal OS a small delay is not a big problem. In a real time system, a correct result that comes late can be useless or even dangerous. So an RTOS gives importance to finishing in time, not only to speed.
+
+How it works
+```
+Sensor --> Interrupt --> RTOS scheduler --> Highest-priority task runs --> Output
+                                            (before its deadline)
+```
+
+Types with examples
+
+| Type | If the deadline is missed | Example |
+|---|---|---|
+| Hard real time | System failure or danger to life | Car airbag, anti-lock brake (ABS), aircraft control |
+| Firm real time | The late result is useless, but no disaster | A quality-check camera on a factory line |
+| Soft real time | Quality becomes lower, but the system works | Video call, live streaming, online game |
+
+Example: car airbag
+- A sensor feels a crash and sends an interrupt.
+- The RTOS stops the less important tasks at once and runs the airbag task.
+- The airbag must open within a few hundredths of a second. If it opens one second later, it cannot save the driver. So this is a hard real time system.
+
+Features of an RTOS
+- Quick and predictable response to an event.
+- Priority-based preemptive scheduling: an important task can stop a less important one.
+- Small size, few resources and high reliability.
+- Hard real time systems normally avoid swapping and virtual memory, because disk access takes an uncertain amount of time.
+
+Examples of RTOS: VxWorks, QNX, FreeRTOS, RTLinux.
+
+Points to note
+- Real time does not mean "very fast". It means "always within the deadline".
+- Windows and normal Linux are general-purpose systems, not hard real time systems.
+
+# Memory Management & Paging (23)
 
 ## 1. The __________ swaps process in and out of the memory. *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
 
@@ -9489,7 +10415,240 @@ Answer:
     - Working Set Model: Ensure that a process is allocated sufficient frames to hold its active working set before dispatching.
     - Page Fault Frequency (PFF): Dynamically monitor page fault rates; allocate frames if PFF is too high, or suspend processes if memory is saturated.
 
-# Virtual Memory & Page Replacement (Thrashing) (16)
+## 19. Consider a machine with 64 MB physical memory and a 32 bit virtual address space. If the page size is 4 KB, what is the approximate size of the page table. *[Combined 3 Bank AE (IT)/ AHME/ SO 24.12.2021 (ET: ANZA)]*
+
+Answer: The page table has `2^20` entries and each entry needs about `2 bytes`, so its size is about `2^20 × 2 B = 2 MB`.
+
+A `page table` keeps one entry for every virtual page. Each entry stores the `frame number` where that page sits in physical memory, plus a few `control bits` (valid, dirty, protection). So:
+
+```
+Page table size = (number of virtual pages) × (size of one entry)
+```
+
+Given
+```
+Virtual address space = 32 bits   -> 2^32 bytes = 4 GB
+Page size             = 4 KB      -> 2^12 bytes
+Physical memory       = 64 MB     -> 2^26 bytes
+```
+
+Step 1: Number of entries (one per virtual page)
+```
+Number of pages = 2^32 / 2^12 = 2^(32 - 12) = 2^20 = 1,048,576 entries
+```
+
+Step 2: Size of one entry
+```
+Number of frames = 64 MB / 4 KB = 2^26 / 2^12 = 2^14 = 16,384 frames
+
+Bits for frame number = log2(2^14) = 14 bits
+Add the control bits (valid, dirty, protection ...)  -> about 16 bits
+
+Entry size ≈ 16 bits = 2 bytes
+```
+
+Step 3: Page table size
+```
+Page table size = 2^20 × 2 bytes
+                = 2^21 bytes
+                = 2,097,152 bytes
+                = 2 MB
+```
+
+Final answer: The approximate size of the page table is `2 MB`.
+
+How the 32-bit virtual address is split
+```
++------------------------------+----------------+
+|   virtual page number (20)   |  offset (12)   |
++------------------------------+----------------+
+        index into the            byte inside
+        page table                the page
+```
+
+Points to note
+- The number of entries comes from the `virtual` address space. The physical memory size only decides how wide each entry is.
+- If a book assumes a 4-byte (32-bit) entry, the same steps give `2^20 × 4 B = 4 MB`. With 64 MB of RAM, 14 bits of frame number plus control bits fit in 2 bytes, so `2 MB` is the standard answer (GATE CS 2001).
+- This table is needed for every process. That is why real systems use `multi-level` or `inverted` page tables to save memory.
+
+## 20. What is Swapping from virtual memory in the primary memory. *[Combined 3 Bank AE (IT)/ AHME/ SO 24.12.2021 (ET: ANZA)]*
+
+Answer: Swapping is the operating system's method of moving a process (or its pages) out of primary memory (RAM) to a reserved area on disk, called the swap space or backing store, when RAM is full, and bringing it back into RAM when it is needed again. It lets the system run more and bigger programs than the physical RAM alone could hold.
+
+In simple words: RAM is small and fast. The disk is big and slow. When RAM gets full, the OS moves an idle process to the disk to make room, and brings it back later.
+
+```
+       PRIMARY MEMORY (RAM)                 DISK (swap space / backing store)
+      +-------------------+                 +-------------------+
+      |  OS               |                 |                   |
+      +-------------------+   swap out      +-------------------+
+      |  Process P1 (idle)| --------------> |  Process P1       |
+      +-------------------+                 +-------------------+
+      |  Process P2       | <-------------- |  Process P3       |
+      +-------------------+   swap in       +-------------------+
+```
+
+Two operations
+- `Swap out` (roll out): copy a process from RAM to the swap space and free its RAM.
+- `Swap in` (roll in): copy the process back from the swap space into RAM so it can run again.
+
+How it works
+- The `medium-term scheduler` (swapper) picks a process that is idle or has low priority.
+- Its memory image is written to the swap space. The process goes to a `suspended` state.
+- A ready process or a high-priority process gets the freed RAM.
+- Later the swapped-out process is brought back. With run-time address binding it can be loaded into any free place in RAM.
+- In modern systems with virtual memory, the OS usually swaps single `pages`, not whole processes. A page is brought in when a `page fault` happens (demand paging).
+
+Where the swap space lives
+- Linux: a swap partition or a swap file.
+- Windows: the page file (`pagefile.sys`).
+
+Advantages
+- More processes can be kept running at once (higher degree of multiprogramming).
+- Programs larger than free RAM can still run.
+- Better use of RAM, since idle processes do not hold it.
+
+Disadvantages
+- Disk is much slower than RAM, so swapping takes time (high swap time).
+- Too much swapping causes `thrashing`: the CPU spends more time moving pages than running programs.
+- A process with pending I/O should not be swapped out.
+
+Points to note
+- Swapping happens between primary memory and secondary memory (disk). It is done by the OS and is invisible to the program.
+- Total swap time grows with the size of the process being moved.
+
+## 21. A system utilizes a 32-bit logical address space and a page size of 2<sup>20</sup> bytes. If each entry (block) in the Translation Lookaside Buffer (TLB) requires 6 bytes, calculate the total memory required for the TLB to map the entire logical address space. *[Combined Bank Assistant Programmer 22.05.2026]*
+
+Answer: The TLB needs `4096` entries of 6 bytes each, so its size is `24,576 bytes = 24 KB`.
+
+Key terms
+- Page: a fixed-size block of the logical address space.
+- TLB (Translation Lookaside Buffer): a small, very fast cache inside the MMU. It keeps page number to frame number pairs, so address translation is quick.
+- To map the entire logical address space, the TLB must hold one entry for every page.
+
+Given
+```
+Logical address      = 32 bits   ->  address space = 2^32 bytes = 4 GB
+Page size            = 2^20 bytes = 1 MB
+Size of one entry    = 6 bytes
+```
+
+Formula
+```
+Number of pages = Logical address space / Page size
+TLB size        = Number of pages x Size of one entry
+```
+
+Step 1: Number of pages
+```
+2^32 / 2^20 = 2^(32 - 20) = 2^12 = 4096 pages
+```
+
+Step 2: TLB size
+```
+4096 x 6 bytes = 24,576 bytes
+24,576 / 1024  = 24 KB
+```
+
+Final answer: `24,576 bytes (24 KB)`
+
+How the 32-bit address is divided
+```
+ |<------ 12 bits ------>|<---------- 20 bits ---------->|
+ +-----------------------+-------------------------------+
+ |      Page number      |          Page offset          |
+ +-----------------------+-------------------------------+
+   selects 1 of 4096       selects 1 of 2^20 bytes
+   pages (TLB entry)       inside the page
+```
+
+Points to note
+- The page size decides the offset bits (20). The remaining bits (12) are the page number. So the number of pages is `2^12`.
+- A real TLB is much smaller (often 64 to 1024 entries). It keeps only recently used pages, and the full map stays in the page table in main memory.
+- A common mistake is to multiply the page size by 6. Multiply the number of pages by 6.
+
+## 22. Differentiate between Logical Address and Physical Address in context of Operating System. *[Combined Bank Assistant Engineer (IT) / AME 24.01.2026]*
+
+Answer: A logical address is the address made by the CPU while a program runs. A physical address is the real location in main memory (RAM). The Memory Management Unit (MMU) changes the logical address into the physical address.
+
+How the translation works
+```
+ +-----+  logical   +-------------------+  physical   +--------+
+ | CPU | ---------> |        MMU        | ----------> |  RAM   |
+ +-----+  address   | logical + base    |  address    |        |
+          346       | (relocation reg.) |  14346      +--------+
+                    | base = 14000      |
+                    +-------------------+
+```
+- The program uses address `346`. The relocation (base) register holds `14000`.
+- Physical address = `14000 + 346 = 14346`.
+- The program never sees `14346`. It only knows `346`.
+
+Difference
+
+| Point | Logical Address | Physical Address |
+|---|---|---|
+| Meaning | Address generated by the CPU | Real address in the memory unit |
+| Other name | Virtual address | Real address |
+| Visible to the user program | Yes | No |
+| Set of all addresses | Logical address space | Physical address space |
+| Made by | The CPU during execution | The MMU, from the logical address |
+| Does it exist in RAM | No, it is only a reference | Yes, it is a real location |
+| Can it change | It stays the same if the program is moved in RAM | It changes if the program is moved |
+| Size limit | Can be larger than RAM (virtual memory) | Limited by the installed RAM |
+
+Example with paging: page size 1000, logical address `2050`
+```
+Page number = 2050 / 1000 = 2,  offset = 50
+Page table  : page 2 -> frame 7
+Physical address = 7 x 1000 + 50 = 7050
+```
+
+Points to note
+- With compile-time and load-time binding, the logical and physical addresses are the same. They differ with execution-time binding.
+- Logical addresses protect memory: the MMU checks a limit register, so one process cannot touch the memory of another.
+- Programs can be placed anywhere in RAM without changing their code.
+
+## 23. 8. (b) What are the basic functions of paging in an operating system? How does swapping result in better memory management? (2+4 marks) *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
+
+Answer: Paging divides a process into fixed-size pages and physical memory into frames of the same size, so that any page can be placed in any free frame. Swapping moves a waiting process from RAM to the disk and brings it back later. This frees RAM for processes that are ready to run.
+
+(a) Basic functions of paging
+- Divides logical memory into pages and physical memory into frames of equal size (for example, 4 KB).
+- Allows non-contiguous allocation: the pages of one process can stay in different places in RAM.
+- Translates addresses: the page table changes a logical address (page number + offset) into a physical address (frame number + offset).
+- Removes external fragmentation, because any free frame can be used.
+- Gives protection and sharing: each page table entry has permission bits, and two processes can share the same read-only page.
+- Supports virtual memory: only the needed pages are loaded, and the others stay on the disk.
+
+Example of address translation
+```
+Page size = 4 KB = 4096 bytes. The page table says page 2 -> frame 5.
+
+Logical address 8300  = page 2, offset 108      (2 x 4096 + 108)
+Physical address      = 5 x 4096 + 108 = 20588
+```
+
+(b) How swapping results in better memory management
+```
+              swap out (idle process)
+   RAM  ------------------------------->  Disk (swap space)
+        <-------------------------------
+              swap in (when needed again)
+```
+- Frees RAM: a blocked or low-priority process does not hold memory for nothing.
+- Runs more processes: the total size of all processes can be more than the RAM, so the degree of multiprogramming increases.
+- Better CPU use: ready processes get the free space, so the CPU has work to do.
+- Controls overload: when memory is too full and page faults are high, the OS swaps out some processes and reduces thrashing.
+
+Example: RAM is 4 GB. P1 (2 GB) and P2 (2 GB) are loaded, and P1 is waiting for input. P3 (2 GB) arrives. The OS swaps out P1, loads P3 and runs it. P1 comes back when its input is ready.
+
+Points to note
+- Paging can waste some space in the last page of a process (internal fragmentation).
+- Swapping is slow because the disk is slow. Too much swapping makes the system slower, not better.
+- Modern systems mostly swap single pages, not whole processes.
+
+# Virtual Memory & Page Replacement (Thrashing) (19)
 
 ## 1. Consider the following page reference string: 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 1, 2, 0, 1, 7, 0, 1. Assuming a system with 3 page frames initially empty, calculate the number of page faults using the following page replacement algorithms: (i) FIFO (First-In, First-Out), (ii) LRU (Least Recently Used), and (iii) Optimal Page Replacement. *[BSCCPL Assistant Maintenance Engineer 21-08-2026 (BUET)]*
 
@@ -9845,7 +11004,7 @@ Answer:
    - On Windows the disk area used is the **pagefile**; on Linux it is the **swap partition** or swap file. Both are the same idea.
    - **Hard real-time systems deliberately switch virtual memory off.** A page fault takes an unpredictable amount of time, and unpredictable timing is exactly what a real-time system cannot tolerate.
 
-## 9. What is page fault in computing systems? What does it occur? *[BICIC Assistant Programmer 2022 CMPCT 632 (ET: BUET)]*
+## 9. What is page fault in computing systems? What does it occur? *[BICIC Assistant Programmer 2022 CMPCT 632 (ET: BUET)], [Titas Gas Assistant Engineer (CSE) 24.05.2024 (ET: BUET)]*
 
    Answer: A `page fault` is a **trap raised by the hardware (the MMU) when a process accesses a page that is not currently in a physical RAM frame**. It is not an error — it is the normal mechanism by which demand paging brings pages in.
 
@@ -10300,7 +11459,148 @@ Answer:
 
    *প্রোগ্রামের পুরোটা RAM-এ রাখার দরকার নেই — যে পৃষ্ঠাগুলো এখন লাগছে কেবল সেগুলোই থাকে, বাকিগুলো ডিস্কে। দরকার পড়লে **page fault** হয়, OS সেই পৃষ্ঠা এনে page table হালনাগাদ করে এবং নির্দেশটি আবার চালায়। ফলে RAM-এর চেয়ে বড় প্রোগ্রামও চালানো যায়। (Diagram: GeeksforGeeks, "Virtual Memory in Operating System".)*
 
-# Process Management & Process States (12)
+## 17. 3(a) When does a page fault occur? Describe the actions taken by an oprating system when a page fault occurs. 3+5 = 8 *[BPSC (Ministry) Assistant Maintenance Engineer 2022 (ET: BPSC)]*
+
+Answer: A page fault occurs when a running process tries to use a page that is not in the main memory (RAM) at that moment. The hardware (MMU) finds that the valid bit of the page is 0 and sends a trap to the operating system. The OS then brings the page from the disk and runs the same instruction again.
+
+When a page fault occurs
+- The process uses the page for the first time (demand paging loads a page only when it is needed).
+- The page was in RAM before, but it was moved out to the disk to make space.
+- The address is wrong or not allowed. This also causes a trap, but the OS then stops the process.
+
+Actions taken by the operating system
+```
+ Process uses a page
+        |
+        v
+ MMU checks the page table ---- valid bit = 1 ----> use the frame in RAM
+        |
+   valid bit = 0
+        v
+ PAGE FAULT: trap to the OS
+        |
+        v
+ Is the address legal? ---- No ----> terminate the process
+        |
+       Yes
+        v
+ Is a frame free? ---- No ----> choose a victim page (LRU, FIFO ...)
+        |                       and write it to disk if it was changed
+       Yes                              |
+        |<------------------------------+
+        v
+ Read the page from disk into the frame
+        |
+        v
+ Update the page table (frame number, valid bit = 1)
+        |
+        v
+ Restart the instruction that caused the fault
+```
+
+| Step | Action | What happens |
+|---|---|---|
+| 1 | Trap | The CPU goes to kernel mode, and the state of the process is saved |
+| 2 | Check | The OS checks whether the address is legal. If not, the process is terminated |
+| 3 | Find a frame | The OS takes a free frame. If there is none, a page replacement algorithm picks a victim page |
+| 4 | Save the victim | If the victim page was modified (dirty bit = 1), it is written to the disk |
+| 5 | Read the page | The OS starts a disk read. The process waits, and the CPU runs another process |
+| 6 | Update the table | The frame number is written and the valid bit is set to 1 |
+| 7 | Restart | The saved state is restored and the same instruction runs again. Now it finds the page |
+
+Simple example
+- A process uses page 3, but only pages 0, 1 and 2 are in RAM.
+- The OS puts page 3 from the disk into a free frame, say frame 5, and writes "page 3 -> frame 5, valid" in the page table.
+- The instruction runs again and works normally.
+
+Points to note
+- A page fault is a normal event in demand paging. It is not a program error.
+- Reading from the disk is far slower than reading from RAM, so too many page faults make the system very slow. This is called thrashing.
+
+## 18. 6 (a) Explain the operation of 'Least Recently Used Page Replacement' algorithm used in memory management. 5 marks *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+Answer: Least Recently Used (LRU) is a page replacement algorithm. When a new page is needed and all frames are full, it removes the page that has not been used for the longest time. The idea is that a page used recently will probably be used again soon, and a page not used for a long time will probably not be needed.
+
+How it works
+```
+ For each page in the reference string:
+
+   Is the page already in a frame?
+     Yes -> HIT. Mark this page as the most recently used.
+     No  -> PAGE FAULT.
+              Is a frame free?
+                Yes -> put the page in the free frame.
+                No  -> remove the least recently used page,
+                       and put the new page in its frame.
+              Mark the new page as the most recently used.
+```
+
+Example: reference string `7, 0, 1, 2, 0, 3, 0, 4` with 3 frames
+
+| Page | Pages in memory (oldest use -> latest use) | Result | Page removed |
+|---|---|---|---|
+| 7 | 7 | Fault | - |
+| 0 | 7, 0 | Fault | - |
+| 1 | 7, 0, 1 | Fault | - |
+| 2 | 0, 1, 2 | Fault | 7 |
+| 0 | 1, 2, 0 | Hit | - |
+| 3 | 2, 0, 3 | Fault | 1 |
+| 0 | 2, 3, 0 | Hit | - |
+| 4 | 3, 0, 4 | Fault | 2 |
+
+Total page faults = 6, hits = 2
+
+- When page 3 comes, the memory holds 1, 2 and 0. Page 1 was used the longest time ago, so page 1 is removed.
+- Page 0 stays, because it was used just before.
+
+How the OS can keep track of use
+- Counter method: each page table entry stores the time of its last use. The page with the smallest time is removed. Every replacement needs a search.
+- Stack method: page numbers are kept in a doubly linked list. A used page moves to the top, so the page at the bottom is the LRU page. No search is needed, but each memory access must update the list.
+
+Advantages and disadvantages
+
+| Advantages | Disadvantages |
+|---|---|
+| Usually gives fewer page faults than FIFO | Needs extra hardware or extra work on every memory access |
+| Does not suffer from Belady's anomaly | Costly to implement exactly, so real systems use an approximation (reference bit, clock algorithm) |
+
+Points to note
+- LRU looks at the past use of pages. The Optimal algorithm looks at future use, which is not possible in practice.
+- FIFO removes the page that came into memory first. LRU removes the page whose last use is the oldest. Do not mix up the two.
+
+## 19. What are the difference between Cache memory and Virtual Memory? 5 *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
+Answer: Cache memory is a small, very fast physical memory that sits between the CPU and main memory (RAM). It makes memory access faster. Virtual memory is a technique that uses part of the disk as if it were RAM. It lets us run programs bigger than the real RAM.
+
+```
+CPU <--> Cache <--> Main memory (RAM) <--> Disk
+        |______________|        |___________|
+        cache works here        virtual memory works here
+        (gives speed)           (gives space)
+```
+
+| Point | Cache memory | Virtual memory |
+|---|---|---|
+| What it is | Real hardware (SRAM) | A memory management technique |
+| Main purpose | To increase speed | To increase usable memory space |
+| Place | Between CPU and RAM | Between RAM and disk |
+| Size | Small: KB to some MB | Large: can be many GB |
+| Speed | Very fast (a few ns) | Slow when the data must come from disk |
+| Managed by | Hardware (cache controller) | Operating system, with help from the MMU |
+| Unit of transfer | Block or cache line (often 64 bytes) | Page (often 4 KB) |
+| When data is not found | Cache miss: the block is brought from RAM | Page fault: the page is brought from disk |
+| Mapping | Direct, associative, set-associative | Page table (and TLB) |
+| Can the user change its size? | No, fixed in the chip | Yes, by changing the page file or swap size |
+
+Example
+- A loop runs 1000 times. Its instructions stay in the cache, so the CPU gets them quickly. This is the work of cache.
+- A computer has 4 GB RAM but the open programs need 6 GB. The OS keeps the active pages in RAM and the rest on the disk. This is the work of virtual memory.
+
+Points to note
+- Both use the same idea: keep the data in use in the faster memory. Both depend on locality of reference.
+- Too many page faults make the system very slow. This is called thrashing.
+
+# Process Management & Process States (14)
 
 ## 1. (b) What is process? Describe different states of a process. *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1352 (ET: N/A)]*
 
@@ -10926,7 +12226,107 @@ Answer:
    - The one-line answer: **a process means isolation; a thread means sharing.** Every other difference follows from that.
    - A thread is sometimes called a **lightweight process (LWP)**, because it has its own execution context but none of the memory overhead.
 
-# Concurrency, Threads & Synchronization (12)
+## 13. Explain the fundamental difference between a Process and a Thread. Provide two distinct advantages of using threads over processes. *[Combined Bank Assistant Programmer 17.01.2026]*
+
+Answer: A process is a program in execution with its own separate memory and resources, while a thread is a smaller unit of execution inside a process that shares the process's memory and resources with the other threads of that process. Two advantages of threads: they are much cheaper to create and switch between, and they can share data directly through common memory without slow inter-process communication.
+
+The fundamental difference
+- A process is an independent program with its own address space (code, data, heap), open files and a `PCB` (Process Control Block).
+- A thread lives inside a process. Threads of the same process share code, data, heap and open files. Each thread has only its own `program counter`, `registers` and `stack`.
+- So a process is the unit of resource ownership; a thread is the unit of CPU scheduling.
+
+```text
+          Process (one address space)
+ +-------------------------------------------+
+ |  Code  |  Data  |  Heap  |  Open files     |   <- shared by all threads
+ +-------------------------------------------+
+ | Thread 1      | Thread 2      | Thread 3      |
+ | PC, regs,     | PC, regs,     | PC, regs,     |   <- private to each thread
+ | stack         | stack         | stack         |
+ +-------------------------------------------+
+```
+
+| Point | Process | Thread |
+|---|---|---|
+| Memory | Own separate address space | Shares the process's address space |
+| Weight | Heavyweight | Lightweight |
+| Creation and termination | Slow | Fast |
+| Context switch | Slow (memory map must change) | Fast (same memory map) |
+| Communication | Needs IPC (pipes, message queues, shared memory) | Direct, through shared variables |
+| Isolation | A crash usually does not affect other processes | A bug in one thread can crash the whole process |
+
+Two advantages of threads over processes
+
+(a) Lower cost and faster switching
+- Creating a thread does not need a new address space, so it is much faster than creating a process.
+- Switching between threads of one process does not change the memory map, so the CPU wastes less time in context switches.
+
+(b) Easy and fast sharing of data
+- Threads already share memory, so they can work on the same data without IPC.
+- Example: in a web server, many threads serve different clients and all read the same cache in memory.
+
+Other benefits (good to mention)
+- Responsiveness: one thread can handle the user interface while another does a long download.
+- Better use of multi-core CPUs: threads of one process can run in parallel on different cores.
+
+Points to note
+- Because threads share memory, shared data must be protected with `mutex` or `semaphore` to avoid race conditions.
+- In a word processor, one process can have separate threads for typing, spell-checking and auto-saving.
+
+## 14. 7 (b) Draw and explain the process state transition diagram of an operating system. 5 *[46th BCS Computer Science (971) (ET: BPSC)]*
+
+Answer: A process state tells what a process is doing now. During its life a process moves through five states: New, Ready, Running, Waiting (Blocked) and Terminated. The process state transition diagram shows these states and the events that move a process from one state to another.
+
+Process state transition diagram
+```
+  +-------+  admit   +-------+  dispatch   +---------+  exit   +------------+
+  |  NEW  |--------->| READY |------------>| RUNNING |-------->| TERMINATED |
+  +-------+          +-------+             +---------+         +------------+
+                       ^   ^                 |     |
+                       |   |    interrupt /  |     |
+                       |   +---- time out ---+     |
+                       |                           |
+                       | I/O or event              | I/O or event
+                       | completed                 | wait
+                       |        +---------+        |
+                       +--------| WAITING |<-------+
+                                +---------+
+```
+
+The five states
+
+| State | Meaning |
+|---|---|
+| New | The process is being created |
+| Ready | It is in main memory and waits only for the CPU |
+| Running | The CPU is executing its instructions |
+| Waiting (Blocked) | It waits for an I/O operation or some event |
+| Terminated | It has finished; the OS takes back its resources |
+
+The transitions
+
+| From -> To | Cause |
+|---|---|
+| New -> Ready | Admit: the OS accepts the process and puts it in the ready queue |
+| Ready -> Running | Dispatch: the CPU scheduler selects the process |
+| Running -> Ready | Interrupt: the time slice ends or a higher-priority process comes |
+| Running -> Waiting | The process asks for I/O or waits for an event |
+| Waiting -> Ready | The I/O or event is completed |
+| Running -> Terminated | Exit: the process finishes or is stopped by the OS |
+
+Simple example: a program that asks for your name
+- You start the program: New, then Ready.
+- It gets the CPU: Running.
+- It waits for you to type: Waiting.
+- You press Enter: Ready, then Running again.
+- It prints the result and ends: Terminated.
+
+Points to note
+- A process never goes directly from Waiting to Running. It must go to Ready first.
+- On one CPU core only one process is Running at a time, but many can be Ready or Waiting.
+- Some systems add two more states, Suspended Ready and Suspended Blocked, for processes moved to the disk.
+
+# Concurrency, Threads & Synchronization (13)
 
 ## 1. Differentiate process from a thread regarding memory space allocation. *[RAKUB Assistant Network Engineer 05-06-2026]*
 
@@ -11243,7 +12643,7 @@ Answer: A process is allocated an independent, isolated virtual memory address s
    - A terminated thread **cannot be restarted**. To run the same work again you must create a new thread object.
    - The states mirror the process states almost exactly, because a thread is simply a lighter unit of the same kind of scheduling.
 
-## 8. (d) Differentiate between thread and process. *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CMPCT 891 (ET: N/A)]*
+## 8. (d) Differentiate between thread and process. *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CMPCT 891 (ET: N/A)], [46th BCS Computer Science (971) (ET: BPSC)]*
 
    Answer: A `process` is a running program with its **own isolated memory**; a `thread` is a unit of execution **inside** a process that **shares** that memory.
 
@@ -11458,6 +12858,451 @@ RAID levels
 - RAID 5 — block-level striping with distributed parity, tolerates one disk failure.
 - RAID 6 — like RAID 5 but with double distributed parity, tolerates two disk failures.
 - RAID 10 (1+0) — a stripe of mirrors, combining RAID 1's redundancy with RAID 0's performance.
+
+## 13. 6. (a) List four important attributes that an operating system maintains to keep track of information of a thread. *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 (ET: N/A)]*
+
+Answer: The operating system keeps the information of each thread in a small record called the Thread Control Block (TCB). Four important attributes in it are the thread ID, the thread state, the program counter with the CPU registers, and the stack pointer.
+
+| Attribute | What it keeps | Why it is needed |
+|---|---|---|
+| Thread ID | A unique number of the thread | To identify the thread |
+| Thread state | New, ready, running, waiting or terminated | To know whether the thread can run now |
+| Program counter and CPU registers | The address of the next instruction and the register values | To continue from the same point after a context switch |
+| Stack pointer | The place of the thread's own stack | The stack keeps local variables and return addresses of its functions |
+
+Other attributes that may also be kept
+- Scheduling information such as priority.
+- A pointer to the PCB of the process that owns the thread.
+
+Example of use
+```
+Thread T1 is running  -> its time slice ends
+   -> the OS saves T1's PC, registers and stack pointer in T1's TCB, state = ready
+   -> the OS loads the saved values of T2 from T2's TCB, state = running
+   -> later T1 is loaded again and continues from the same instruction
+```
+
+Points to note
+- Code, global data and open files are shared by all threads of a process. They are kept once for the process (in the PCB), not in each TCB.
+- A TCB is smaller than a PCB, so switching between threads of one process is faster than switching between processes.
+
+# Windows & System Administration (10)
+
+## 1. What is Active Directory? Mention its major components and explain its working process in a bank. *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
+
+   Answer: `Active Directory (AD)` is a centralized directory service developed by Microsoft for Windows networks. It acts like a secure digital phonebook and security guard that stores information about users, computers, printers, and groups, and controls who can log in and what resources they can access.
+
+   ```
+   Forest (bank.local)
+     +-- Domain (dhaka.bank.local)
+           +-- Domain Controller (NTDS.DIT + Kerberos)
+           +-- Organizational Units (OUs)
+                 |-- Branch-Staff (Users, Teller PCs)
+                 +-- IT-Admins    (Admins, Servers)
+   ```
+
+   Major Components of Active Directory
+   - **Domain Controller (DC):** The main server running AD that stores the directory database (`NTDS.DIT`), checks user logins, and enforces security rules.
+   - **Objects:** Individual items inside AD, such as employee accounts, teller PCs, ATM servers, and printers.
+   - **Organizational Units (OUs):** Folders inside a domain used to group objects (e.g., `Branch-Staff`, `IT-Admins`) so policies can be applied cleanly.
+   - **Domain, Tree, and Forest:** A `Domain` is a group of objects sharing one security boundary; a `Tree` is connected domains sharing a name; a `Forest` is the top-level container holding one or more trees.
+   - **Group Policy Object (GPO):** Rules pushed automatically to users and computers (e.g., password complexity, screen lock time, USB port blocking).
+
+   How Active Directory Works in a Bank
+   - **1. Centralized Login (Authentication):** When a bank teller turns on a PC and enters their username and password, the PC uses `DNS` to find the nearest `Domain Controller` and verifies the login using the `Kerberos` protocol (issuing a secure ticket instead of sending raw passwords repeatedly).
+   - **2. Role-Based Access (Authorization):** Once logged in, AD checks the employee's security group—so a teller can open teller software, while only IT admins can access server rooms or core database tools.
+   - **3. Policy Enforcement & Branch Replication:** GPOs automatically lock idle screens and block unauthorized USB drives across all branches. Changes made on the head-office DC (like disabling an employee's account when they resign) replicate automatically to branch DCs (often `Read-Only Domain Controllers` for branch security).
+
+## 2. How to check the IP address in the Windows Command Prompt? *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
+
+   Answer: Open Command Prompt (`Win + R`, type `cmd`, press Enter) and run:
+   ```
+      ipconfig
+   ```
+
+   What it shows
+   ```
+      C:\> ipconfig
+
+      Windows IP Configuration
+
+      Ethernet adapter Ethernet:
+         Connection-specific DNS Suffix  . : local
+         IPv4 Address. . . . . . . . . . . : 192.168.1.15
+         Subnet Mask . . . . . . . . . . . : 255.255.255.0
+         Default Gateway . . . . . . . . . : 192.168.1.1
+   ```
+   - For **every** network adapter it lists the IPv4 and IPv6 address, the subnet mask and the default gateway.
+
+   The useful variations
+
+   | Command | What it does |
+   |---|---|
+   | `ipconfig` | Basic address information for every adapter |
+   | **`ipconfig /all`** | Everything — **MAC address**, DNS servers, DHCP server, lease times |
+   | `ipconfig /release` | Give up the current DHCP address |
+   | `ipconfig /renew` | Ask the DHCP server for a new address |
+   | `ipconfig /flushdns` | Clear the DNS cache — the standard fix when a site resolves to the wrong address |
+   | `ipconfig /displaydns` | Show what is currently in the DNS cache |
+
+   Finding the **public** IP address instead
+   - `ipconfig` shows the **private** address your router gave you (`192.168.x.x`, `10.x.x.x`). That is not the address the internet sees.
+   ```
+      C:\> curl ifconfig.me
+      103.230.104.22          <- the PUBLIC address, after NAT
+   ```
+
+   The equivalent commands elsewhere
+
+   | System | Command |
+   |---|---|
+   | **Windows** | `ipconfig` |
+   | **Linux (modern)** | `ip addr show` or `ip a` |
+   | Linux (older) | `ifconfig` |
+   | macOS | `ifconfig` or `ipconfig getifaddr en0` |
+
+   Points to note
+   - A very common exam trap: **`ipconfig` is Windows, `ifconfig` is Unix.** The two names differ by a single letter and are easy to swap by mistake.
+   - `ipconfig /all` is the one to remember, because it is the only form that shows the **MAC (physical) address**.
+
+## 3. Assume that an office has three departments and each department has 50 to 70 employees who are using computers with Windows operating systems... (a) What is Active Directory? Do you need an Active Directory for such an office? If yes, briefly explain its use under this circumstance. *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 323 (ET: BIBM)]*
+
+   Answer: **Active Directory (AD)** is Microsoft's **directory service** — a central database that stores information about every user, computer, printer and group on a Windows network, and controls who is allowed to access what.
+
+   - It runs on a Windows Server machine called a **domain controller (DC)**, and it uses `LDAP` for lookups and `Kerberos` for authentication.
+
+   **Is Active Directory needed for this office? — Yes.**
+
+   The office has three departments with **150 to 210 employees**. Without AD, every one of those ~200 computers would be an island: each with its own local accounts, its own passwords, and its own settings to configure by hand.
+
+   | Problem without AD | How AD solves it |
+   |---|---|
+   | An employee needs a separate account on every machine they use | **Single sign-on** — one identity works on every computer in the domain |
+   | Resetting a forgotten password means visiting the machine | Reset once, centrally, on the domain controller |
+   | Security settings must be configured on ~200 machines individually | **Group Policy** pushes settings to every machine automatically |
+   | An employee's files live only on the one PC they used | **Roaming profiles / folder redirection** keep files on the server, so the same files appear on any authorised computer |
+   | When someone leaves, their account must be removed from every machine | Disable one account centrally and all access stops at once |
+   | Departments need different access rules | **Organisational Units (OUs)** — one per department, each with its own policies |
+
+   How it would be organised here
+   ```
+      Domain : office.local
+         |
+         +-- OU : Accounts Department
+         |      +-- users, computers, shared folder permissions
+         |
+         +-- OU : Sales Department
+         |      +-- users, computers, its own Group Policy
+         |
+         +-- OU : IT Department
+                +-- users, computers, administrative rights
+   ```
+   - Each `OU` can be given its own Group Policy — for example, the Accounts department's machines might block USB storage, while the IT department's do not.
+
+   What a user experiences
+   ```
+      Employee sits at ANY computer in their department
+            |
+            v
+      Logs in with their single domain username and password
+            |
+            v
+      The domain controller authenticates them (Kerberos)
+            |
+            v
+      Their own desktop, documents and mapped drives appear,
+      exactly as on the machine they used yesterday
+   ```
+
+   Points to note
+   - The alternative, a **Workgroup**, is peer-to-peer and has no central control. It is fine for about ten computers; at 200 it becomes unmanageable, which is precisely why this office needs a domain.
+   - AD also provides **DNS integration**, **certificate services**, and a central place to publish shared printers and folders — so it is usually the backbone of the whole office network, not just a login system.
+
+## 4. Describe the booting process in windows system. *[Pubali Bank Limited Hardware Engineer 18.03.2023 CMPCT 565 (ET: N/A)]*
+
+   Answer: The Windows boot process runs through a fixed sequence, from the moment the power button is pressed to the appearance of the desktop. Nothing of Windows itself is in memory until well into the sequence — everything before that is firmware doing its work.
+
+   ![Block diagram of the boot process showing power on, the CPU executing the BIOS or UEFI firmware, the Power-On Self-Test checking the hardware, the firmware locating the boot device, the bootloader being loaded from disk, and the bootloader loading the operating system kernel into RAM](images/boot-process-gfg.webp)
+
+   *Read it from the top down. Everything above the bootloader step is firmware on the motherboard; only at the last step does the operating system itself begin to run. That is why a machine with a failed hard disk still reaches a BIOS screen. (Diagram: GeeksforGeeks, "Basic Input/Output System (BIOS)".)*
+
+   **The steps in detail**
+
+   | # | Step | What happens |
+   |---|---|---|
+   | 1 | **Power on** | The PSU stabilises its voltages and sends the **"Power Good"** signal. Until it arrives, the CPU is held in reset |
+   | 2 | **CPU starts the firmware** | The CPU jumps to the **reset vector**, a fixed address that points into the BIOS/UEFI chip. This firmware is the first code ever executed |
+   | 3 | **POST** | The *Power-On Self-Test* checks CPU, RAM, keyboard, display and storage. A failure gives **beep codes** or an error, and the boot stops |
+   | 4 | **Find the boot device** | The firmware reads its settings from **CMOS** and tries each device in the configured boot order |
+   | 5 | **Load the bootloader** | On a BIOS/MBR system, sector 0 (the **MBR**) is read into RAM. On a UEFI/GPT system, the firmware reads the **EFI System Partition** directly |
+   | 6 | **Windows Boot Manager** (`bootmgr`) | It reads the **BCD** (Boot Configuration Data) store and shows the boot menu if more than one OS is installed |
+   | 7 | **`winload.exe`** | The Windows OS loader loads the kernel, **`ntoskrnl.exe`**, and the hardware abstraction layer `hal.dll` into RAM |
+   | 8 | **Kernel initialisation** | The kernel starts, loads the boot-start **device drivers**, and initialises the Executive subsystems |
+   | 9 | **Session Manager** (`smss.exe`) | Creates the paging file, initialises the registry, and starts the Windows subsystem |
+   | 10 | **`winlogon.exe`** | The logon screen appears; `lsass.exe` authenticates the user |
+   | 11 | **Desktop loads** | `userinit.exe` runs, the shell `explorer.exe` starts, startup programs launch |
+
+   Compressed into one line
+   ```
+      Power -> POST -> BIOS/UEFI -> Boot Manager -> winload.exe
+            -> ntoskrnl.exe (kernel) -> smss.exe -> winlogon.exe
+            -> explorer.exe (desktop)
+   ```
+
+   **BIOS versus UEFI boot**
+
+   | Point | BIOS (legacy) | UEFI |
+   |---|---|---|
+   | Partition scheme | **MBR** | **GPT** |
+   | Disk size limit | 2 TB | Far beyond 2 TB |
+   | Where the loader lives | Sector 0 of the disk | The **EFI System Partition** |
+   | Speed | Slower | **Faster** |
+   | Security | None | **Secure Boot** — refuses unsigned bootloaders |
+
+   Points to note
+   - The order **POST → bootloader → kernel → login** is the part examiners actually test. Learn that chain first, and fill in the file names afterwards.
+   - A boot that stops **before** the Windows logo is a firmware or hardware problem; one that stops **after** it is a driver or operating-system problem. Knowing where the handover happens is how the fault is located.
+
+## 5. ১৯. বর্তমানে উইন্ডোজ অপারেটিং সিস্টেম এর কত তম ভার্সন বাজারজাত করা হয়েছে? *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 942 (ET: N/A)]*
+
+   Answer: বর্তমানে বাজারজাত করা উইন্ডোজের সর্বশেষ প্রধান সংস্করণ **Windows 11** (২০২১ সালে প্রকাশিত)।
+
+   প্রধান সংস্করণগুলোর ধারাবাহিকতা
+
+   | সংস্করণ | সাল |
+   |---|---|
+   | Windows 95 | ১৯৯৫ |
+   | Windows 98 | ১৯৯৮ |
+   | Windows XP | ২০০১ |
+   | Windows Vista | ২০০৭ |
+   | Windows 7 | ২০০৯ |
+   | Windows 8 / 8.1 | ২০১২ / ২০১৩ |
+   | Windows 10 | ২০১৫ |
+   | **Windows 11** | **২০২১** |
+
+   **"Windows 9" নেই কেন**
+   - Microsoft Windows 8.1-এর পর সরাসরি **Windows 10** নামকরণ করে; Windows 9 নামে কোনো সংস্করণ কখনো প্রকাশিত হয়নি।
+   - প্রচলিত ব্যাখ্যা — বহু পুরোনো সফটওয়্যার সংস্করণ যাচাই করত `if version.startsWith("Windows 9")` দিয়ে, যা Windows 95 ও 98-কে বোঝাত। "Windows 9" নাম দিলে সেই সব প্রোগ্রাম ভুল করত। তবে Microsoft আনুষ্ঠানিকভাবে কারণটি কখনো নিশ্চিত করেনি।
+
+   Windows 11-এর উল্লেখযোগ্য দিক
+   - কেন্দ্রস্থ করা Start মেনু ও টাস্কবার, গোলাকার কোণের নতুন নকশা।
+   - **TPM 2.0** ও **Secure Boot** বাধ্যতামূলক — এ কারণেই বহু পুরোনো কম্পিউটারে এটি ইনস্টল করা যায় না।
+   - Snap Layouts, Android অ্যাপ সমর্থন, এবং Copilot (AI সহকারী)।
+
+   Points to note
+   - *(এটি একটি সময়-নির্ভর প্রশ্ন। উত্তর দেওয়ার সময় সালসহ লিখুন — যেমন "Windows 11 (২০২১)" — তাহলে পরে নতুন সংস্করণ এলেও উত্তরটি স্পষ্ট থাকে।)*
+   - সার্ভারের জন্য আলাদা ধারা আছে — **Windows Server 2016, 2019, 2022** — এগুলো ডেস্কটপ সংস্করণের সাথে গুলিয়ে ফেলবেন না।
+
+## 6. What is main difference between Domain and Workgroup? *[Bangladesh Bank Assistant Programmer 2016 CMPCT 1265 (ET: N/A)]*
+
+   Answer: A `Workgroup` is a **peer-to-peer** arrangement where every computer manages itself. A `Domain` is a **client-server** arrangement where a central server — the **domain controller** running **Active Directory** — manages all of them.
+
+   | Point | Workgroup | Domain |
+   |---|---|---|
+   | **Management** | **Decentralised** — each computer keeps its own accounts | **Centralised** — a domain controller holds all accounts |
+   | **Model** | Peer-to-peer | Client-server |
+   | **Scale** | Small — practical up to about 10–20 computers | Large — hundreds or thousands |
+   | **Login** | A separate account is needed on **every** computer | **Single sign-on** works on every computer in the domain |
+   | **Security policy** | Set by hand, machine by machine | Set **once** centrally and pushed by **Group Policy** |
+   | **Server required?** | **No** | **Yes** — Windows Server with Active Directory |
+   | **Administrator** | Each user administers their own machine | A central administrator controls everything |
+   | **Location** | All machines must be on the same local network | Machines can be anywhere, including across sites |
+   | **Password changes** | Must be changed on each machine separately | Changed once, applies everywhere |
+   | **Typical use** | Home or a very small office | Company, bank, university, government office |
+
+   The structural difference
+   ```
+      WORKGROUP (peer-to-peer)
+
+         PC1 <----> PC2 <----> PC3 <----> PC4
+         each holds its own user accounts
+         no machine is in charge
+
+      DOMAIN (client-server)
+
+                  +------------------------+
+                  |  DOMAIN CONTROLLER     |
+                  |  (Active Directory)    |
+                  |  all accounts, all     |
+                  |  policies live here    |
+                  +------------------------+
+                    /       |       |     \
+                 PC1      PC2     PC3    PC4
+                 every machine authenticates here
+   ```
+
+   Why the difference matters in practice
+   ```
+      An office of 200 computers using a WORKGROUP:
+         - 200 machines x each user needing an account
+         - a password reset means walking to the machine
+         - a security setting must be applied 200 times
+         - an employee leaving means cleaning 200 machines
+
+      The same office as a DOMAIN:
+         - one account per employee, works everywhere
+         - reset once, centrally
+         - one Group Policy reaches all 200 machines
+         - disable one account and all access stops
+   ```
+
+   Points to note
+   - The practical rule of thumb: **under about 10 computers, a workgroup is fine; above that, a domain pays for itself.** The cost of a domain is a Windows Server licence and an administrator; the cost of a workgroup is repeated manual work that grows with every machine.
+   - A third option exists on modern Windows — **Azure AD / Microsoft Entra ID**, which gives domain-style central management from the cloud without an on-site server.
+
+## 7. An administrator installed a utility in his pc. But the utility does not open automatically when the computer starts. What will be the solution for the problem? *[The Security Printing Corporation (Bangladesh) Ltd. Sub Assistant Maintenance Engineer 15.01.2022]*
+
+Answer: The utility must be added to the Windows startup list. The administrator can turn it on in Settings > Apps > Startup or in the Startup apps tab of Task Manager, or put a shortcut of the utility in the Startup folder (`shell:startup`). Then Windows opens it automatically every time a user signs in.
+
+Why it happens
+Installing a program does not make it start with Windows. Only programs that are registered as startup apps open by themselves after sign-in. The utility is either not registered, or it is registered but disabled.
+
+Solution 1: Turn it on in Settings (Windows 10/11)
+- Open Start > Settings > Apps > Startup.
+- Find the utility and set its toggle to On.
+
+Solution 2: Enable it in Task Manager
+- Right-click Start and open Task Manager (or press `Ctrl + Shift + Esc`).
+- Open the Startup apps tab (Startup in Windows 10).
+- Select the utility. If its status is Disabled, click Enable.
+
+Solution 3: Put a shortcut in the Startup folder
+Use this when the utility is not in the list at all.
+- Press `Win + R`, type `shell:startup` and press Enter. This opens the current user's Startup folder.
+- Create or copy a shortcut of the utility's `.exe` file into this folder.
+- To start it for every user of the PC, use `shell:common startup` instead.
+
+```
+Current user : %userprofile%\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup
+All users    : %ProgramData%\Microsoft\Windows\Start Menu\Programs\Startup
+```
+
+Solution 4 (for administrators): Registry Run key or Task Scheduler
+- Add a string value with the full path of the utility under the Run key. Windows runs every program listed there at each logon.
+```
+Current user : HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run
+All users    : HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Run
+```
+- Or open Task Scheduler, create a task with the trigger "At log on" and the action "Start a program" that points to the utility.
+
+Check after the change
+- Restart the PC and sign in. The utility should open by itself.
+- If it still does not open, run it by hand once. If it fails even then, the problem is in the utility itself (reinstall or repair it), not in the startup setting.
+
+Points to note
+- The Run key and the Startup folder work at user sign-in, not before it.
+- Back up the registry before editing it.
+- Too many startup apps make the PC boot slowly, so enable only the ones you need.
+
+## 8. (i) Write the latest codename and version of windows. *[CAAB Assistant Maintenance Engineer (AME) 2022 (ET: N/A)]*
+
+Answer: As of December 2026, the latest Windows is Windows 11, version 26H2 (the "Windows 11 2026 Update", build 26300), released on 29 September 2026. It is built on the platform codenamed "Germanium", the same core used by versions 24H2 and 25H2. When this question was set (2022), the answer was Windows 11 version 22H2, codenamed "Sun Valley 2" (platform "Nickel").
+
+What a codename and a version mean
+- A `codename` is the private working name Microsoft uses while a product is still being built. Marketing gives the public name later.
+- A `version` number tells you which feature update you have. Windows 11 uses the pattern `YYH1` / `YYH2`: the year, then the half of the year. So `26H2` means "second half of 2026".
+- Since 2024, Microsoft gives two names. The `platform` (the core of the OS, for example "Germanium") and the yearly feature update built on it.
+
+Windows 11 releases and their codenames
+
+| Version | Public name | Released | Codename (update / platform) |
+|---|---|---|---|
+| 21H2 | Windows 11 (first release) | Oct 2021 | Sun Valley / Cobalt |
+| 22H2 | Windows 11 2022 Update | Sep 2022 | Sun Valley 2 / Nickel |
+| 23H2 | Windows 11 2023 Update | Oct 2023 | Sun Valley 3 |
+| 24H2 | Windows 11 2024 Update | Oct 2024 | Hudson Valley / Germanium |
+| 25H2 | Windows 11 2025 Update | Sep 2025 | Germanium |
+| 26H2 | Windows 11 2026 Update | Sep 2026 | Germanium (build 26300) |
+
+How to check it on your own PC
+- Press `Win + R`, type `winver` and press Enter. A box shows the version (for example `26H2`) and the OS build number.
+
+Points to note
+- 24H2, 25H2 and 26H2 share one core, so 25H2 and 26H2 come as a tiny `enablement package`: the new features are already on the PC and the package only switches them on.
+- A different branch, version 26H1, exists only for some new ARM chips (such as Snapdragon X2). It is not the general release.
+- "Latest" changes every year. In the exam, write the version that is current on the exam date and mention its codename.
+- Windows 10 reached end of support on 14 October 2025. Windows 11 is the only supported desktop Windows now.
+
+## 9. You friend device is slow performing so what should you take step in your task manager *[Sonali Bank Assistant Database Administrator 09.01.2026]*
+
+Answer: Open Task Manager, find the programs that use the most CPU, memory (RAM) or disk, close the unneeded ones with End task, turn off heavy programs in the Startup tab, check the Performance tab to see which resource is the bottleneck, and then scan for malware or upgrade hardware if the problem stays.
+
+(The question prints "You friend"; it means "Your friend".)
+
+`Task Manager` is a Windows tool that shows the running programs (processes), how much CPU, memory, disk and network each one uses, and the programs that start with Windows.
+
+Steps to follow
+
+- Step 1, open Task Manager: press `Ctrl + Shift + Esc` (or `Ctrl + Alt + Del` and choose Task Manager, or right-click the taskbar).
+- Step 2, Processes tab: click the `CPU`, `Memory` and `Disk` column headings to sort. The programs at the top are using the most resources.
+- Step 3, End unwanted tasks: select a heavy program that is not needed (for example an extra browser with many tabs, a stuck app showing "Not responding") and click `End task`. Save work first, because unsaved data is lost. Do not end Windows system processes.
+- Step 4, Startup tab (Startup apps in Windows 11): look at the `Startup impact` column. Right-click programs with "High" impact that are not needed at start-up and choose `Disable`. This makes the next boot faster. It does not uninstall the program.
+- Step 5, Performance tab: see which resource is near 100%.
+  - CPU always high: a program or malware is busy in the background.
+  - Memory (RAM) always high: too many programs; close some or add more RAM.
+  - Disk at 100%: a slow hard disk, updates or indexing; an SSD helps a lot.
+- Step 6, check unknown processes: if a process name is strange and uses a lot of CPU, right-click it, choose `Search online` or `Open file location`, and check whether it is malware.
+- Step 7, after Task Manager: run a full antivirus scan (Windows Security), uninstall unused software, free disk space (Disk Cleanup), install Windows updates, and restart the computer.
+
+```
+Ctrl+Shift+Esc
+   |
+   +--> Processes  : sort by CPU / Memory / Disk -> End task (unneeded apps)
+   +--> Startup    : Disable high-impact apps
+   +--> Performance: find the bottleneck (CPU, RAM, Disk)
+   +--> Details    : check unknown processes -> scan for malware
+```
+
+Points to note
+- Never end system processes such as `System`, `csrss.exe` or `winlogon.exe`; Windows may crash.
+- If memory or disk is always full even after cleaning, the fix is hardware: more RAM or an SSD.
+
+## 10. Based on the information given, Can User X write to Folder 1? Explain the precedence logic (Explicit Deny vs Explicit Allow). Access Logic: User X belongs to Group A and Group B. Folder 1 grants 'Read' to Group A. Folder 1 has an 'Explicit Deny Write' for Group B. Folder 1 grants 'Write' to User X individually. *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
+
+Answer: No, User X cannot write to Folder 1. User X has an explicit "Allow Write", but he is also a member of Group B, which has an explicit "Deny Write". When both are set directly on the same folder, the explicit Deny wins over the explicit Allow.
+
+Permissions that reach User X
+
+| Source | Read | Write |
+|---|---|---|
+| Group A (member) | Allow | - |
+| Group B (member) | - | Explicit Deny |
+| User X (direct) | - | Explicit Allow |
+| Effective permission | Allowed | Denied |
+
+So User X can read the files in Folder 1, but he cannot create or change a file there.
+
+Precedence logic
+- First, the system collects all the permissions of the user and of every group he belongs to.
+- Allow permissions are added together. If there were no Deny, User X would have Read + Write.
+- Deny entries are checked before Allow entries of the same level. When a Deny matches the request, access is refused and the Allow is not used.
+- It does not matter that the Allow was given to the user personally and the Deny came from a group. A user entry is not stronger than a group entry.
+
+Order of precedence (Windows NTFS)
+```
+ Highest   Explicit Deny       <- Group B: Deny Write (this decides)
+    |      Explicit Allow      <- User X: Allow Write, Group A: Allow Read
+    |      Inherited Deny
+ Lowest    Inherited Allow
+
+ No matching entry at all  ->  access is denied (implicit deny)
+```
+
+Step by step for a "Write" request by User X
+```
+ Is there an explicit Deny Write for User X or his groups?
+        |
+       YES (Group B)  ---->  ACCESS DENIED, stop checking
+```
+
+How to let User X write
+- Remove User X from Group B, or
+- Remove the Deny Write entry of Group B. If Group B only should not get write access, simply do not give it Allow Write.
+
+Points to note
+- An explicit permission is set directly on the folder. An inherited permission comes from the parent folder.
+- An explicit Allow can win over an inherited Deny. But here both are explicit, so Deny wins.
+- Deny should be used only in special cases, because it is hard to trace later. The better way is to give only the needed Allow permissions (least privilege).
 
 # File Systems & Disk Management (7)
 
@@ -12254,7 +14099,7 @@ Answer:
    - The common thread in almost all of these is **communication**, not technology. Most failed projects fail because the right people did not agree on the right thing early enough.
    - Classic reading on this is Fred Brooks's *The Mythical Man-Month*, which is where Brooks's Law and the "no silver bullet" argument come from.
 
-# CPU Scheduling (6)
+# CPU Scheduling (7)
 
 ## 1. A system has three processes with the following arrival times and CPU burst times: *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
 
@@ -12590,271 +14435,76 @@ Answer:
    - লক্ষ্যগুলো পরস্পরবিরোধী — CPU ব্যবহার ১০০% করতে চাইলে response time খারাপ হয়; throughput বাড়াতে ছোট কাজ আগে দিলে বড় কাজ starve করে। তাই **কোনো একটি অ্যালগরিদম সব ক্ষেত্রে সেরা নয়**।
    - **Starvation-এর সমাধান হলো `ageing`** — যে প্রসেস যত বেশিক্ষণ অপেক্ষা করছে, তার অগ্রাধিকার ধীরে ধীরে বাড়িয়ে দেওয়া।
 
-# Windows & System Administration (6)
+## 7. Consider the set of 5 processes whose arrival time and burst time are given below *[BCIC Assistant Programmer 14.02.2025 (ET: BUET)]*
 
-## 1. What is Active Directory? Mention its major components and explain its working process in a bank. *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
+| Process Id | Arrival time | Burst time |
+|---|---|---|
+| P1 | 0 | 5 |
+| P2 | 1 | 3 |
+| P3 | 2 | 1 |
+| P4 | 3 | 2 |
+| P5 | 4 | 3 |
 
-   Answer: `Active Directory (AD)` is a centralized directory service developed by Microsoft for Windows networks. It acts like a secure digital phonebook and security guard that stores information about users, computers, printers, and groups, and controls who can log in and what resources they can access.
+If the CPU scheduling policy is Round Robin with time quantum = 2 unit, calculate the average waiting time and average turn around time.
 
-   ```
-   Forest (bank.local)
-     +-- Domain (dhaka.bank.local)
-           +-- Domain Controller (NTDS.DIT + Kerberos)
-           +-- Organizational Units (OUs)
-                 |-- Branch-Staff (Users, Teller PCs)
-                 +-- IT-Admins    (Admins, Servers)
-   ```
+Answer: The average waiting time is `5.8` units and the average turnaround time is `8.6` units.
 
-   Major Components of Active Directory
-   - **Domain Controller (DC):** The main server running AD that stores the directory database (`NTDS.DIT`), checks user logins, and enforces security rules.
-   - **Objects:** Individual items inside AD, such as employee accounts, teller PCs, ATM servers, and printers.
-   - **Organizational Units (OUs):** Folders inside a domain used to group objects (e.g., `Branch-Staff`, `IT-Admins`) so policies can be applied cleanly.
-   - **Domain, Tree, and Forest:** A `Domain` is a group of objects sharing one security boundary; a `Tree` is connected domains sharing a name; a `Forest` is the top-level container holding one or more trees.
-   - **Group Policy Object (GPO):** Rules pushed automatically to users and computers (e.g., password complexity, screen lock time, USB port blocking).
+Idea: in Round Robin, each process gets the CPU for at most 2 units (the time quantum). If it is not finished, it goes to the end of the ready queue.
 
-   How Active Directory Works in a Bank
-   - **1. Centralized Login (Authentication):** When a bank teller turns on a PC and enters their username and password, the PC uses `DNS` to find the nearest `Domain Controller` and verifies the login using the `Kerberos` protocol (issuing a secure ticket instead of sending raw passwords repeatedly).
-   - **2. Role-Based Access (Authorization):** Once logged in, AD checks the employee's security group—so a teller can open teller software, while only IT admins can access server rooms or core database tools.
-   - **3. Policy Enforcement & Branch Replication:** GPOs automatically lock idle screens and block unauthorized USB drives across all branches. Changes made on the head-office DC (like disabling an employee's account when they resign) replicate automatically to branch DCs (often `Read-Only Domain Controllers` for branch security).
+Formulas
+```
+Turnaround time (TAT) = Completion time (CT) - Arrival time (AT)
+Waiting time (WT)     = Turnaround time - Burst time (BT)
+```
 
-## 2. How to check the IP address in the Windows Command Prompt? *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
+Step 1: run the processes and follow the ready queue
 
-   Answer: Open Command Prompt (`Win + R`, type `cmd`, press Enter) and run:
-   ```
-      ipconfig
-   ```
+| Time | Running | Time left after it | Ready queue after this step |
+|---|---|---|---|
+| 0-2 | P1 | 3 | P2, P3, P1 |
+| 2-4 | P2 | 1 | P3, P1, P4, P5, P2 |
+| 4-5 | P3 | 0 (done) | P1, P4, P5, P2 |
+| 5-7 | P1 | 1 | P4, P5, P2, P1 |
+| 7-9 | P4 | 0 (done) | P5, P2, P1 |
+| 9-11 | P5 | 1 | P2, P1, P5 |
+| 11-12 | P2 | 0 (done) | P1, P5 |
+| 12-13 | P1 | 0 (done) | P5 |
+| 13-14 | P5 | 0 (done) | empty |
 
-   What it shows
-   ```
-      C:\> ipconfig
+- When a new process arrives at the same moment that a running process is stopped, the new one enters the queue first. For example, at time 2, P3 enters before P1.
 
-      Windows IP Configuration
+Step 2: Gantt chart
+```
+| P1 | P2 | P3 | P1 | P4 | P5 | P2 | P1 | P5 |
+0    2    4    5    7    9    11   12   13   14
+```
 
-      Ethernet adapter Ethernet:
-         Connection-specific DNS Suffix  . : local
-         IPv4 Address. . . . . . . . . . . : 192.168.1.15
-         Subnet Mask . . . . . . . . . . . : 255.255.255.0
-         Default Gateway . . . . . . . . . : 192.168.1.1
-   ```
-   - For **every** network adapter it lists the IPv4 and IPv6 address, the subnet mask and the default gateway.
+Step 3: completion, turnaround and waiting time
 
-   The useful variations
+| Process | AT | BT | CT | TAT = CT - AT | WT = TAT - BT |
+|---|---|---|---|---|---|
+| P1 | 0 | 5 | 13 | 13 | 8 |
+| P2 | 1 | 3 | 12 | 11 | 8 |
+| P3 | 2 | 1 | 5 | 3 | 2 |
+| P4 | 3 | 2 | 9 | 6 | 4 |
+| P5 | 4 | 3 | 14 | 10 | 7 |
+| Total | | 14 | | 43 | 29 |
 
-   | Command | What it does |
-   |---|---|
-   | `ipconfig` | Basic address information for every adapter |
-   | **`ipconfig /all`** | Everything — **MAC address**, DNS servers, DHCP server, lease times |
-   | `ipconfig /release` | Give up the current DHCP address |
-   | `ipconfig /renew` | Ask the DHCP server for a new address |
-   | `ipconfig /flushdns` | Clear the DNS cache — the standard fix when a site resolves to the wrong address |
-   | `ipconfig /displaydns` | Show what is currently in the DNS cache |
+Step 4: averages
+```
+Average turnaround time = 43 / 5 = 8.6 units
+Average waiting time    = 29 / 5 = 5.8 units
+```
 
-   Finding the **public** IP address instead
-   - `ipconfig` shows the **private** address your router gave you (`192.168.x.x`, `10.x.x.x`). That is not the address the internet sees.
-   ```
-      C:\> curl ifconfig.me
-      103.230.104.22          <- the PUBLIC address, after NAT
-   ```
+Check: the total burst time is 5 + 3 + 1 + 2 + 3 = 14, and the Gantt chart also ends at 14. The CPU is never idle, so the chart is correct.
 
-   The equivalent commands elsewhere
+Final answer: average waiting time = 5.8 units, average turnaround time = 8.6 units.
 
-   | System | Command |
-   |---|---|
-   | **Windows** | `ipconfig` |
-   | **Linux (modern)** | `ip addr show` or `ip a` |
-   | Linux (older) | `ifconfig` |
-   | macOS | `ifconfig` or `ipconfig getifaddr en0` |
+Points to note
+- P3 needs only 1 unit, so it leaves the CPU early. It does not use the full quantum, and the next process starts at once.
+- A common mistake is to put P1 before P3 in the queue at time 2. That changes the order and gives a wrong average.
 
-   Points to note
-   - A very common exam trap: **`ipconfig` is Windows, `ifconfig` is Unix.** The two names differ by a single letter and are easy to swap by mistake.
-   - `ipconfig /all` is the one to remember, because it is the only form that shows the **MAC (physical) address**.
-
-## 3. Assume that an office has three departments and each department has 50 to 70 employees who are using computers with Windows operating systems... (a) What is Active Directory? Do you need an Active Directory for such an office? If yes, briefly explain its use under this circumstance. *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 323 (ET: BIBM)]*
-
-   Answer: **Active Directory (AD)** is Microsoft's **directory service** — a central database that stores information about every user, computer, printer and group on a Windows network, and controls who is allowed to access what.
-
-   - It runs on a Windows Server machine called a **domain controller (DC)**, and it uses `LDAP` for lookups and `Kerberos` for authentication.
-
-   **Is Active Directory needed for this office? — Yes.**
-
-   The office has three departments with **150 to 210 employees**. Without AD, every one of those ~200 computers would be an island: each with its own local accounts, its own passwords, and its own settings to configure by hand.
-
-   | Problem without AD | How AD solves it |
-   |---|---|
-   | An employee needs a separate account on every machine they use | **Single sign-on** — one identity works on every computer in the domain |
-   | Resetting a forgotten password means visiting the machine | Reset once, centrally, on the domain controller |
-   | Security settings must be configured on ~200 machines individually | **Group Policy** pushes settings to every machine automatically |
-   | An employee's files live only on the one PC they used | **Roaming profiles / folder redirection** keep files on the server, so the same files appear on any authorised computer |
-   | When someone leaves, their account must be removed from every machine | Disable one account centrally and all access stops at once |
-   | Departments need different access rules | **Organisational Units (OUs)** — one per department, each with its own policies |
-
-   How it would be organised here
-   ```
-      Domain : office.local
-         |
-         +-- OU : Accounts Department
-         |      +-- users, computers, shared folder permissions
-         |
-         +-- OU : Sales Department
-         |      +-- users, computers, its own Group Policy
-         |
-         +-- OU : IT Department
-                +-- users, computers, administrative rights
-   ```
-   - Each `OU` can be given its own Group Policy — for example, the Accounts department's machines might block USB storage, while the IT department's do not.
-
-   What a user experiences
-   ```
-      Employee sits at ANY computer in their department
-            |
-            v
-      Logs in with their single domain username and password
-            |
-            v
-      The domain controller authenticates them (Kerberos)
-            |
-            v
-      Their own desktop, documents and mapped drives appear,
-      exactly as on the machine they used yesterday
-   ```
-
-   Points to note
-   - The alternative, a **Workgroup**, is peer-to-peer and has no central control. It is fine for about ten computers; at 200 it becomes unmanageable, which is precisely why this office needs a domain.
-   - AD also provides **DNS integration**, **certificate services**, and a central place to publish shared printers and folders — so it is usually the backbone of the whole office network, not just a login system.
-
-## 4. Describe the booting process in windows system. *[Pubali Bank Limited Hardware Engineer 18.03.2023 CMPCT 565 (ET: N/A)]*
-
-   Answer: The Windows boot process runs through a fixed sequence, from the moment the power button is pressed to the appearance of the desktop. Nothing of Windows itself is in memory until well into the sequence — everything before that is firmware doing its work.
-
-   ![Block diagram of the boot process showing power on, the CPU executing the BIOS or UEFI firmware, the Power-On Self-Test checking the hardware, the firmware locating the boot device, the bootloader being loaded from disk, and the bootloader loading the operating system kernel into RAM](images/boot-process-gfg.webp)
-
-   *Read it from the top down. Everything above the bootloader step is firmware on the motherboard; only at the last step does the operating system itself begin to run. That is why a machine with a failed hard disk still reaches a BIOS screen. (Diagram: GeeksforGeeks, "Basic Input/Output System (BIOS)".)*
-
-   **The steps in detail**
-
-   | # | Step | What happens |
-   |---|---|---|
-   | 1 | **Power on** | The PSU stabilises its voltages and sends the **"Power Good"** signal. Until it arrives, the CPU is held in reset |
-   | 2 | **CPU starts the firmware** | The CPU jumps to the **reset vector**, a fixed address that points into the BIOS/UEFI chip. This firmware is the first code ever executed |
-   | 3 | **POST** | The *Power-On Self-Test* checks CPU, RAM, keyboard, display and storage. A failure gives **beep codes** or an error, and the boot stops |
-   | 4 | **Find the boot device** | The firmware reads its settings from **CMOS** and tries each device in the configured boot order |
-   | 5 | **Load the bootloader** | On a BIOS/MBR system, sector 0 (the **MBR**) is read into RAM. On a UEFI/GPT system, the firmware reads the **EFI System Partition** directly |
-   | 6 | **Windows Boot Manager** (`bootmgr`) | It reads the **BCD** (Boot Configuration Data) store and shows the boot menu if more than one OS is installed |
-   | 7 | **`winload.exe`** | The Windows OS loader loads the kernel, **`ntoskrnl.exe`**, and the hardware abstraction layer `hal.dll` into RAM |
-   | 8 | **Kernel initialisation** | The kernel starts, loads the boot-start **device drivers**, and initialises the Executive subsystems |
-   | 9 | **Session Manager** (`smss.exe`) | Creates the paging file, initialises the registry, and starts the Windows subsystem |
-   | 10 | **`winlogon.exe`** | The logon screen appears; `lsass.exe` authenticates the user |
-   | 11 | **Desktop loads** | `userinit.exe` runs, the shell `explorer.exe` starts, startup programs launch |
-
-   Compressed into one line
-   ```
-      Power -> POST -> BIOS/UEFI -> Boot Manager -> winload.exe
-            -> ntoskrnl.exe (kernel) -> smss.exe -> winlogon.exe
-            -> explorer.exe (desktop)
-   ```
-
-   **BIOS versus UEFI boot**
-
-   | Point | BIOS (legacy) | UEFI |
-   |---|---|---|
-   | Partition scheme | **MBR** | **GPT** |
-   | Disk size limit | 2 TB | Far beyond 2 TB |
-   | Where the loader lives | Sector 0 of the disk | The **EFI System Partition** |
-   | Speed | Slower | **Faster** |
-   | Security | None | **Secure Boot** — refuses unsigned bootloaders |
-
-   Points to note
-   - The order **POST → bootloader → kernel → login** is the part examiners actually test. Learn that chain first, and fill in the file names afterwards.
-   - A boot that stops **before** the Windows logo is a firmware or hardware problem; one that stops **after** it is a driver or operating-system problem. Knowing where the handover happens is how the fault is located.
-
-## 5. ১৯. বর্তমানে উইন্ডোজ অপারেটিং সিস্টেম এর কত তম ভার্সন বাজারজাত করা হয়েছে? *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 942 (ET: N/A)]*
-
-   Answer: বর্তমানে বাজারজাত করা উইন্ডোজের সর্বশেষ প্রধান সংস্করণ **Windows 11** (২০২১ সালে প্রকাশিত)।
-
-   প্রধান সংস্করণগুলোর ধারাবাহিকতা
-
-   | সংস্করণ | সাল |
-   |---|---|
-   | Windows 95 | ১৯৯৫ |
-   | Windows 98 | ১৯৯৮ |
-   | Windows XP | ২০০১ |
-   | Windows Vista | ২০০৭ |
-   | Windows 7 | ২০০৯ |
-   | Windows 8 / 8.1 | ২০১২ / ২০১৩ |
-   | Windows 10 | ২০১৫ |
-   | **Windows 11** | **২০২১** |
-
-   **"Windows 9" নেই কেন**
-   - Microsoft Windows 8.1-এর পর সরাসরি **Windows 10** নামকরণ করে; Windows 9 নামে কোনো সংস্করণ কখনো প্রকাশিত হয়নি।
-   - প্রচলিত ব্যাখ্যা — বহু পুরোনো সফটওয়্যার সংস্করণ যাচাই করত `if version.startsWith("Windows 9")` দিয়ে, যা Windows 95 ও 98-কে বোঝাত। "Windows 9" নাম দিলে সেই সব প্রোগ্রাম ভুল করত। তবে Microsoft আনুষ্ঠানিকভাবে কারণটি কখনো নিশ্চিত করেনি।
-
-   Windows 11-এর উল্লেখযোগ্য দিক
-   - কেন্দ্রস্থ করা Start মেনু ও টাস্কবার, গোলাকার কোণের নতুন নকশা।
-   - **TPM 2.0** ও **Secure Boot** বাধ্যতামূলক — এ কারণেই বহু পুরোনো কম্পিউটারে এটি ইনস্টল করা যায় না।
-   - Snap Layouts, Android অ্যাপ সমর্থন, এবং Copilot (AI সহকারী)।
-
-   Points to note
-   - *(এটি একটি সময়-নির্ভর প্রশ্ন। উত্তর দেওয়ার সময় সালসহ লিখুন — যেমন "Windows 11 (২০২১)" — তাহলে পরে নতুন সংস্করণ এলেও উত্তরটি স্পষ্ট থাকে।)*
-   - সার্ভারের জন্য আলাদা ধারা আছে — **Windows Server 2016, 2019, 2022** — এগুলো ডেস্কটপ সংস্করণের সাথে গুলিয়ে ফেলবেন না।
-
-## 6. What is main difference between Domain and Workgroup? *[Bangladesh Bank Assistant Programmer 2016 CMPCT 1265 (ET: N/A)]*
-
-   Answer: A `Workgroup` is a **peer-to-peer** arrangement where every computer manages itself. A `Domain` is a **client-server** arrangement where a central server — the **domain controller** running **Active Directory** — manages all of them.
-
-   | Point | Workgroup | Domain |
-   |---|---|---|
-   | **Management** | **Decentralised** — each computer keeps its own accounts | **Centralised** — a domain controller holds all accounts |
-   | **Model** | Peer-to-peer | Client-server |
-   | **Scale** | Small — practical up to about 10–20 computers | Large — hundreds or thousands |
-   | **Login** | A separate account is needed on **every** computer | **Single sign-on** works on every computer in the domain |
-   | **Security policy** | Set by hand, machine by machine | Set **once** centrally and pushed by **Group Policy** |
-   | **Server required?** | **No** | **Yes** — Windows Server with Active Directory |
-   | **Administrator** | Each user administers their own machine | A central administrator controls everything |
-   | **Location** | All machines must be on the same local network | Machines can be anywhere, including across sites |
-   | **Password changes** | Must be changed on each machine separately | Changed once, applies everywhere |
-   | **Typical use** | Home or a very small office | Company, bank, university, government office |
-
-   The structural difference
-   ```
-      WORKGROUP (peer-to-peer)
-
-         PC1 <----> PC2 <----> PC3 <----> PC4
-         each holds its own user accounts
-         no machine is in charge
-
-      DOMAIN (client-server)
-
-                  +------------------------+
-                  |  DOMAIN CONTROLLER     |
-                  |  (Active Directory)    |
-                  |  all accounts, all     |
-                  |  policies live here    |
-                  +------------------------+
-                    /       |       |     \
-                 PC1      PC2     PC3    PC4
-                 every machine authenticates here
-   ```
-
-   Why the difference matters in practice
-   ```
-      An office of 200 computers using a WORKGROUP:
-         - 200 machines x each user needing an account
-         - a password reset means walking to the machine
-         - a security setting must be applied 200 times
-         - an employee leaving means cleaning 200 machines
-
-      The same office as a DOMAIN:
-         - one account per employee, works everywhere
-         - reset once, centrally
-         - one Group Policy reaches all 200 machines
-         - disable one account and all access stops
-   ```
-
-   Points to note
-   - The practical rule of thumb: **under about 10 computers, a workgroup is fine; above that, a domain pays for itself.** The cost of a domain is a Windows Server licence and an administrator; the cost of a workgroup is repeated manual work that grows with every machine.
-   - A third option exists on modern Windows — **Azure AD / Microsoft Entra ID**, which gives domain-style central management from the cloud without an on-site server.
-
-# Process Synchronization & Concurrency (4)
+# Process Synchronization & Concurrency (6)
 
 ## 1. Two independent applications running concurrently attempt to update the same file located at the same file location. Both applications may read and modify the file at nearly the same time, creating a possibility of race conditions, lost updates, or inconsistent data. What type of consistency problem can occur in this situation, and which synchronization technique(s) should be used to ensure that only one application can safely update the file at a time? Explain the mechanism and justify the most appropriate solution. *[BSCCPL Assistant Maintenance Engineer 21-08-2026 (BUET)]*
 
@@ -12963,7 +14613,7 @@ Answer:
    - Race condition-এর সবচেয়ে বিপজ্জনক দিক হলো এটি **মাঝে মাঝে ঘটে**। পরীক্ষায় হাজারবার চালিয়ে ধরা না-ও পড়তে পারে, কিন্তু উৎপাদনে ভারী লোডে ঘটে যায়।
    - অতিরিক্ত lock ব্যবহার করলে আবার **deadlock**-এর ঝুঁকি তৈরি হয়। তাই নিয়ম — **যতটুকু দরকার ততটুকুই lock করুন, এবং সব জায়গায় একই ক্রমে lock নিন**।
 
-## 4. (ক) Critical Section Problem কী? ইহা কীভাবে সমাধান করা যায়? *[Software Assistant Programmer 13.10.2022 CMPCT 710 (ET: N/A)]*
+## 4. (ক) Critical Section Problem কী? ইহা কীভাবে সমাধান করা যায়? *[Software Assistant Programmer 13.10.2022 CMPCT 710 (ET: N/A)], [Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
 
    Answer: The critical section problem is the challenge of designing a protocol that lets multiple concurrent processes safely access a shared resource, so that at most one process executes its "critical section" (the code that touches the shared resource) at any time.
 
@@ -12976,6 +14626,135 @@ Answer:
    - Software: Peterson's algorithm (two processes, using turn and flag variables).
    - Hardware: atomic instructions such as `Test-and-Set` or `Compare-and-Swap`.
    - OS-provided: mutex locks and semaphores, which are the standard, practical solution used in real systems.
+
+## 5. Two separate threads are initialized with the exact same instance of CounterSubsystem and run concurrently to completion. State definitively whether the final value of transactionCounter is guaranteed to be exactly 2000. Name the specific multithreading hazard that occurs here and explain the low-level mechanical steps that cause this behavior. *[Combined Bank Assistant Programmer 22.05.2026]*
+
+```java
+class CounterSubsystem implements Runnable {
+public int transactionCounter = 0;
+@Override
+public void run() {
+for (int i = 0; i < 1000; i++) {
+transactionCounter++;
+}
+}
+}
+```
+
+Answer: No. The final value is not guaranteed to be 2000; it is usually less. The hazard is a `race condition` (a lost update): `transactionCounter++` is not atomic, so the two threads overwrite each other's increments.
+
+Why both threads touch the same variable
+- Both threads were created with the same `CounterSubsystem` object, for example `new Thread(cs)` twice.
+- `transactionCounter` is an instance field, so it lives once in the heap, inside that one object. Both threads read and write this same field.
+- The field has no `synchronized`, lock or atomic class around it.
+
+The low-level steps of `transactionCounter++`
+One line of Java becomes three separate steps (in bytecode: `getfield`, `iconst_1` + `iadd`, `putfield`):
+
+```
+ 1) READ   : load transactionCounter from memory into a CPU register
+ 2) MODIFY : add 1 in the register
+ 3) WRITE  : store the register back to memory
+```
+
+The thread scheduler can switch threads between any two steps, and on a multi-core CPU both threads can run at the same moment.
+
+How an update is lost (example interleaving)
+
+| Time | Thread 1 | Thread 2 | Counter in memory |
+|---|---|---|---|
+| t1 | READ 41 | | 41 |
+| t2 | | READ 41 | 41 |
+| t3 | ADD -> 42 | | 41 |
+| t4 | | ADD -> 42 | 41 |
+| t5 | WRITE 42 | | 42 |
+| t6 | | WRITE 42 | 42 (should be 43) |
+
+Two increments happened, but the counter grew by only 1. This can happen many times in 2000 increments, so the result is usually below 2000 and changes from run to run. It can never be above 2000.
+
+Other low-level causes
+- Each core may keep the value in its own register or cache, so one thread may not see the other's latest write (a visibility problem).
+- The section of code that touches shared data (`transactionCounter++`) is a `critical section` with no mutual exclusion.
+
+How to fix it
+
+```java
+private final java.util.concurrent.atomic.AtomicInteger transactionCounter =
+        new java.util.concurrent.atomic.AtomicInteger(0);
+public void run() {
+    for (int i = 0; i < 1000; i++) {
+        transactionCounter.incrementAndGet();
+    }
+}
+```
+
+or make the increment mutually exclusive:
+
+```java
+synchronized (this) {
+    transactionCounter++;
+}
+```
+
+Points to note
+- `volatile` alone does not fix it. It gives visibility, not atomicity; `count++` is still three steps.
+- With the fix and after both threads `join()`, the value is always exactly 2000.
+
+## 6. Explain the "Producer-Consumer" problem in operating systems. What specific synchronization issue must be solved? *[Combined Bank Assistant Programmer 17.01.2026]*
+
+Answer: In the Producer-Consumer problem, a producer process puts items into a shared buffer of fixed size and a consumer process takes items out of it. The issue to solve is synchronization: only one of them may change the buffer at a time (mutual exclusion), the producer must wait when the buffer is full, and the consumer must wait when it is empty.
+
+It is also called the bounded-buffer problem.
+
+```
+ +----------+   put item   +---+---+---+---+---+   take item   +----------+
+ | Producer | -----------> | A | B | C |   |   | ------------> | Consumer |
+ +----------+              +---+---+---+---+---+               +----------+
+                             shared buffer, size N
+```
+Simple example: a program sends pages to a print queue (producer) and the printer takes pages from the queue (consumer).
+
+The synchronization issues
+
+| Issue | What goes wrong | What is needed |
+|---|---|---|
+| Race condition | Both change the buffer or `count` at the same time, so data is lost or wrong | Mutual exclusion |
+| Buffer full (overflow) | The producer overwrites an item that is not yet used | The producer waits |
+| Buffer empty (underflow) | The consumer reads an item that does not exist | The consumer waits |
+
+Example of the race condition, `count = 5`
+```
+Producer: reads count = 5, adds 1       -> has 6, not yet written
+Consumer: reads count = 5, subtracts 1  -> writes 4
+Producer: writes 6
+Result  : count = 6, but the correct value is 5
+```
+
+Solution with semaphores
+```
+mutex = 1     // only one process inside the buffer
+empty = N     // number of empty slots
+full  = 0     // number of filled slots
+
+Producer                          Consumer
+while (true) {                    while (true) {
+    produce item                      wait(full)
+    wait(empty)                       wait(mutex)
+    wait(mutex)                       take item from buffer
+    put item in buffer                signal(mutex)
+    signal(mutex)                     signal(empty)
+    signal(full)                      consume item
+}                                 }
+```
+
+How it works
+- `mutex` protects the buffer (the critical section).
+- `wait(empty)` stops the producer when there is no empty slot.
+- `wait(full)` stops the consumer when there is no item.
+
+Points to note
+- The order matters. If the producer calls `wait(mutex)` before `wait(empty)` and the buffer is full, it sleeps while holding the lock. The consumer can never enter, so a deadlock happens.
+- A waiting process sleeps, so it does not waste CPU time in a busy loop.
 
 # Deadlock & Concurrency Control (2)
 

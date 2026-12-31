@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 9 subtopics · 158 questions
+**Table of Contents** — 9 subtopics · 159 questions
 
 - [CPU & Registers (59)](#cpu--registers-59)
   - [CPU Architecture, ALU & Registers (35)](#cpu-architecture-alu--registers-35)
@@ -10,7 +10,7 @@
 - [Secondary Storage (HDD & Disk Organization) (14)](#secondary-storage-hdd--disk-organization-14)
 - [Assembly Language & Machine Code (7)](#assembly-language--machine-code-7)
 - [Interrupts & I/O (6)](#interrupts--io-6)
-- [Intel 8085 & 8086 Microprocessors (3)](#intel-8085--8086-microprocessors-3)
+- [Intel 8085 & 8086 Microprocessors (4)](#intel-8085--8086-microprocessors-4)
 - [Addressing Modes & Instruction Formats (2)](#addressing-modes--instruction-formats-2)
 - [Parallel Processing & Pipelining (1)](#parallel-processing--pipelining-1)
 
@@ -5572,7 +5572,7 @@
    </blockquote>
    </details>
 
-## Intel 8085 & 8086 Microprocessors (3)
+## Intel 8085 & 8086 Microprocessors (4)
 
 1. **Which of the following is used to transfer an instruction from 8086 to 8087?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NPU PreliAna 851]*  
    (a) INT 3  
@@ -5684,6 +5684,53 @@
    | Interrupt vector table | 00000H to 003FFH (256 vectors × 4 bytes) |
    | 8085 after RESET | PC = 0000H, so it starts at 0000H |
    | 80286 / 80386+ reset address | FFFFF0H / FFFFFFF0H |
+
+   </blockquote>
+   </details>
+
+4. **The Intel 8086 microprocessor is a ______ bit microprocessor.** *[Combined Bank Officer (IT) 27.07.2026 (ET: BIBM)]*  
+   A) 8-bit  
+   B) 16-bit  
+   C) 32-bit  
+   D) 64-bit
+
+   answer: B — 16-bit  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: B) 16-bit.** The Intel 8086 is a 16-bit microprocessor. Its registers, its ALU and its data bus all work on 16 bits at a time.
+
+   **What does "N-bit processor" mean?** It is the number of data bits the processor can handle in one operation. This is normally the same as the width of its general registers, its ALU and its data bus.
+
+   **The 8086 in short**
+
+   - Intel launched the 8086 in **1978**. It was Intel's first 16-bit processor and the first chip of the **x86** family that PCs still use today.
+   - **Data bus:** 16 bits (D0–D15). It moves 16 bits (one word) in one go.
+   - **Registers:** 16 bits. AX, BX, CX and DX can also be used as two 8-bit halves (AH/AL, BH/BL, CH/CL, DH/DL), but the processor itself is 16-bit.
+   - **Address bus:** 20 bits (A0–A19), so it can reach $2^{20}$ = 1,048,576 bytes = **1 MB** of memory.
+   - To make a 20-bit address from 16-bit registers, it uses **segmentation**: physical address = segment × 10H + offset.
+   - The low 16 address pins are shared (multiplexed) with the 16 data pins (AD0–AD15).
+
+   **Why the other options are wrong**
+
+   - **A) 8-bit** – this is the older **8085** (and 8080). The 8086 only has 8-bit *halves* of its registers; it is not an 8-bit chip. The **8088** is an 8086 with an 8-bit *external* data bus, but inside it is still 16-bit.
+   - **C) 32-bit** – Intel's first 32-bit x86 chip was the **80386** (1985).
+   - **D) 64-bit** – modern x86-64 processors (for example Intel Core and AMD Ryzen).
+
+   **Remember for the exam**
+
+   | Processor | Year | Data size | Address bus | Memory |
+   |---|---|---|---|---|
+   | Intel 4004 | 1971 | 4-bit | 12-bit | 4 KB |
+   | Intel 8085 | 1976 | 8-bit | 16-bit | 64 KB |
+   | Intel 8086 | 1978 | 16-bit | 20-bit | 1 MB |
+   | Intel 8088 | 1979 | 16-bit inside, 8-bit external bus | 20-bit | 1 MB |
+   | Intel 80386 | 1985 | 32-bit | 32-bit | 4 GB |
+
+   - Do not mix up the 8086's **data width (16 bits)** with its **address bus (20 bits)**.
+   - 8086 has 40 pins and works in two parts: the **BIU** (Bus Interface Unit, with a 6-byte instruction queue) and the **EU** (Execution Unit).
 
    </blockquote>
    </details>

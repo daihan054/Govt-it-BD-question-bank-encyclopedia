@@ -1,19 +1,19 @@
 <!-- TOC START -->
-**Table of Contents** — 12 subtopics · 56 questions
+**Table of Contents** — 12 subtopics · 61 questions
 
-- [Electrical Circuits & Protection Devices (19)](#electrical-circuits--protection-devices-19)
+- [Electrical Circuits & Protection Devices (21)](#electrical-circuits--protection-devices-21)
   - [Circuit Analysis & Theorems (R, I, Norton calculations) (6)](#circuit-analysis--theorems-r-i-norton-calculations-6)
   - [Power Systems & Frequency (5)](#power-systems--frequency-5)
+  - [Protection Devices (Fuse, MCB, Relay, Breaker) (5)](#protection-devices-fuse-mcb-relay-breaker-5)
   - [AC-DC Conversion & Transformers (4)](#ac-dc-conversion--transformers-4)
-  - [Protection Devices (Fuse, MCB, Relay, Breaker) (3)](#protection-devices-fuse-mcb-relay-breaker-3)
   - [Component Comparison (Battery vs Capacitor) (1)](#component-comparison-battery-vs-capacitor-1)
 - [Transistors (BJT & FET) (11)](#transistors-bjt--fet-11)
 - [Semiconductor Devices & Diodes (6)](#semiconductor-devices--diodes-6)
+- [Operational Amplifiers (Op-Amp) (5)](#operational-amplifiers-op-amp-5)
 - [Digital-to-Analog & Analog-to-Digital Converters (DAC/ADC) (4)](#digital-to-analog--analog-to-digital-converters-dacadc-4)
 - [AC Circuits & Power Analysis (4)](#ac-circuits--power-analysis-4)
-- [Operational Amplifiers (Op-Amp) (3)](#operational-amplifiers-op-amp-3)
+- [Circuit Theorems (Thevenin, Norton, Superposition) (3)](#circuit-theorems-thevenin-norton-superposition-3)
 - [Sensor Circuits & Automated Control Systems (2)](#sensor-circuits--automated-control-systems-2)
-- [Circuit Theorems (Thevenin, Norton, Superposition) (2)](#circuit-theorems-thevenin-norton-superposition-2)
 - [Electrical Machines (Motors & Alternators) (2)](#electrical-machines-motors--alternators-2)
 - [Electrostatics (Coulomb's & Gauss's Law) (1)](#electrostatics-coulombs--gausss-law-1)
 - [Control Systems (Transfer Function & Gain in dB) (1)](#control-systems-transfer-function--gain-in-db-1)
@@ -23,7 +23,7 @@
 
 ---
 
-# Electrical Circuits & Protection Devices (19)
+# Electrical Circuits & Protection Devices (21)
 
 ## Circuit Analysis & Theorems (R, I, Norton calculations) (6)
 
@@ -569,6 +569,154 @@ $$N_p = \frac{I_{\text{required}}}{I_{\text{cell}}} = \frac{200\ \text{mA}}{60\ 
 - **Common features:** **MPPT (Maximum Power Point Tracking)** to get the most power from the panels, overload and short-circuit protection, and anti-islanding protection in grid-tie inverters.
 - **Opposite device:** a **rectifier** converts AC to DC.
 
+## Protection Devices (Fuse, MCB, Relay, Breaker) (5)
+
+### 1. Differentiate between a Fuse and a Miniature Circuit Breaker (MCB). Which one is more suitable for modern office electrical installations and why? *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
+
+Answer: Both protect a circuit from `overcurrent`, but differ in how they act and whether they survive the event.
+
+   - `Fuse` — a thin wire/strip that `melts` on overcurrent, breaking the circuit. A `one-time` device that must be replaced after it blows. Very fast on a large short-circuit current, cheap, no moving parts, but gives no indication of which circuit failed.
+   - `MCB` — an electromechanical switch that `trips` and is `reset` by hand. Has two sensing elements: thermal (bimetallic strip — sustained overload, with a delay) and magnetic (solenoid — short circuit, almost instant). The tripped handle shows which circuit faulted and the breaker also serves as an isolating switch.
+
+   | Point | Fuse | MCB |
+   |---|---|---|
+   | Operation | Wire melts | Mechanical contacts trip open |
+   | Reusable | No — replace after every fault | Yes — reset the handle |
+   | Reset time | Minutes; a spare must be at hand | Seconds |
+   | Fault indication | Poor; must be inspected | Clear — the handle drops |
+   | Sensing | One characteristic only | Separate thermal and magnetic |
+   | Acts as a switch | No | Yes, doubles as an isolator |
+   | Cost | Low initial, recurring replacement | Higher initial, one-time |
+   | Life | Single use | Thousands of operations |
+
+   Which suits a modern office — the `MCB`
+   - Resets in seconds, so work is not held up waiting for a spare fuse, and its rating cannot be tampered with by fitting a thicker wire.
+   - The tripped handle gives instant fault diagnosis and also isolates the circuit safely for maintenance.
+   - A type-C MCB tolerates the `inrush current` of computers/UPS at switch-on without nuisance tripping, and pairs with an RCCB/RCD for earth-leakage protection — the standard modern arrangement.
+   - Fuses (especially HRC types) remain the better choice in main incomers and high-fault-level industrial supplies, where their faster short-circuit clearing outperforms an MCB.
+
+### 2. Write down the function of Relay, Fuse and Circuit Breaker. *[SPCBL Assistant Maintenance Engineer 20.11.2021 CMPCT 874 (ET: N/A)]*
+
+Answer: All three are protection or control devices, but each does a different job.
+
+   `Relay` — an electrically operated switch: a small coil current creates a magnetic field that closes (or opens) a separate set of contacts, switching a much larger current elsewhere.
+   ```
+           control side              switched side
+      +-------------------+      +------------------+
+      |   coil  (low      |      |   contacts       |
+      |   current, 5-12 V)|~~~~~>|  (high current,  |
+      |                   |mag   |   220 V, motor)  |
+      +-------------------+      +------------------+
+   ```
+   - Functions: isolation (5 V logic safely switches a 220 V load), amplification, remote control, protection (senses a fault and commands a breaker to trip), and logic (one input switches several contacts). It does `not` break the fault current itself — it detects and signals.
+
+   `Fuse` — a thin wire/strip that `melts` on overcurrent, permanently breaking the circuit.
+   - Functions: overcurrent protection, saves the wiring/appliance from burning, and prevents fire from an overheated cable. A `one-time` device that must be replaced; cheapest, and in HRC form the fastest against a large short-circuit current.
+
+   `Circuit breaker` — an automatic switch that `trips` on a fault and is `reset` by hand, combining thermal (bimetallic strip — delayed overload trip) and magnetic (solenoid — instant short-circuit trip) sensing.
+   - Functions: overcurrent/short-circuit protection like a fuse, but reusable (reset, not replaced), also serves as a manual isolator, and its tripped handle indicates the faulted circuit.
+
+   | Point | Relay | Fuse | Circuit breaker |
+   |---|---|---|---|
+   | Main job | Switch/sense, then command | Break circuit on overcurrent | Break circuit on overcurrent |
+   | Operation | Electromagnetic coil | Melting element | Thermal + magnetic trip |
+   | Reusable | Yes | No | Yes, reset by hand |
+   | Breaks fault current | No (signals only) | Yes | Yes |
+   | Acts as a switch | Yes | No | Yes |
+   | Cost | Low-moderate | Very low | Higher |
+
+   - In practice: a `protective relay` detects the fault, a `circuit breaker` interrupts it, and a `fuse` gives simple backup protection on smaller branches.
+
+### 3. (b) Compare, ACB, OCB, VCB and SF6 circuit breakers in terms of arc excitation, operating speed, maintenance, reliability and applications. *[BPSC Assistant Programmer 08-12-2026]*
+
+Answer:
+
+- **Note on the wording:** "arc excitation" in the question is almost certainly a misprint for **arc extinction** (how the breaker quenches the arc), which is the standard basis for comparing circuit breakers.
+- **Why breakers are compared this way:** when a breaker's contacts open under load, an **electric arc** forms between them. Each breaker type is named after the **medium used to extinguish that arc** — air, oil, vacuum or SF₆ gas.
+
+| Feature | **ACB** (Air Circuit Breaker) | **OCB** (Oil Circuit Breaker) | **VCB** (Vacuum Circuit Breaker) | **SF₆ CB** (Sulphur Hexafluoride) |
+|---|---|---|---|---|
+| **Arc extinction medium / method** | Air at atmospheric pressure; the arc is lengthened, cooled and split by **arc chutes / arc runners** (or an air blast in air-blast CBs). | Mineral (transformer) oil; the arc decomposes oil into **hydrogen gas**, which cools and de-ionises the arc. | **Vacuum** (about $10^{-6}$ torr); there is almost no medium to ionise, so the metal-vapour arc dies at the **first current zero**. | **SF₆ gas**, which is highly **electronegative** — it captures free electrons and quickly de-ionises the arc (dielectric strength about 2.5–3 × air). |
+| **Operating speed** | Moderate to slow | Slow (arc takes several cycles to quench) | **Very fast** (contact gap only a few mm; arc out in about one half-cycle) | **Fast** |
+| **Maintenance** | **High** — contacts and arc chutes need regular inspection | **High** — oil gets carbonised and must be tested, filtered or replaced | **Very low** — sealed interrupter, long contact life (often 10,000–30,000 operations) | **Low**, but needs **gas pressure/leak monitoring** and gas handling equipment |
+| **Reliability** | Good at low voltage | Lower — **fire and explosion risk** from oil | **Very high** — sealed, no fire risk | **Very high** — excellent insulation and interrupting capacity |
+| **Voltage range / applications** | **Low voltage (up to about 1 kV)**: main incomers in buildings, factories, LV distribution panels | **Old installations, 3.3–220 kV** — now largely replaced | **Medium voltage, about 3.3–33 kV**: 11 kV and 33 kV distribution substations, industrial switchgear, mining | **High and extra-high voltage, about 33–800 kV**: transmission substations, **GIS (gas-insulated switchgear)** |
+| **Size** | Large for its rating | Very large and heavy (oil tank) | **Compact** | Compact (especially GIS) |
+| **Environmental / safety issue** | Noisy arc, hot gases | **Fire hazard**, oil disposal | X-rays at very high voltage only (negligible) | SF₆ is a **very strong greenhouse gas** (GWP about 23,500 × CO₂); leaks must be prevented |
+
+**Summary in simple words**
+- **ACB** — simple, for **low-voltage** panels, but needs frequent maintenance.
+- **OCB** — the old technology; oil causes fire risk and high maintenance, so it is being phased out.
+- **VCB** — the **standard choice for 11 kV/33 kV** distribution: fast, compact, nearly maintenance-free.
+- **SF₆** — the standard for **high-voltage transmission** (132 kV, 230 kV, 400 kV), very reliable, but the gas must be handled carefully because of its global-warming effect.
+
+### 4. You need to protect a small heater rated at 2.4 kW connected to a 240 V single- phase supply. What is the minimum current rating of the fuse you should use? *[Combined Bank Assistant Engineer (IT) / AME 24.01.2026]*
+
+Answer: The heater draws `10 A`, so the fuse must be rated at least `10 A`. In practice we use the next standard size above it, which is a `13 A` plug fuse.
+
+Given
+```
+Power   P = 2.4 kW = 2400 W
+Voltage V = 240 V (single-phase)
+```
+
+Formula
+```
+P = V x I x cos(phi)
+```
+- A heater is a resistive load, so the power factor `cos(phi)` is 1. So `I = P / V`.
+
+Calculation
+```
+I = P / V
+  = 2400 / 240
+  = 10 A
+```
+
+Choosing the fuse
+
+| Fuse rating | Result |
+|---|---|
+| 3 A or 5 A | Too small. It melts as soon as the heater is switched on |
+| 10 A | The minimum. It just carries the normal current, with no margin |
+| 13 A | Best practical choice. The next standard plug-fuse size above 10 A |
+| 30 A | Too large. The cable can overheat before the fuse melts |
+
+Final answer: minimum current rating = `10 A` (use the next standard fuse, `13 A`).
+
+Points to note
+- A fuse rating is the current it can carry all the time without melting. So the rating must not be less than the normal load current.
+- The rating must also be below the safe current of the cable, because the fuse mainly protects the cable.
+- Standard sizes differ by country. Where a 13 A fuse is not sold, 15 A or 16 A is the next size, with a cable that can carry it.
+- The fuse is always connected in the live (phase) wire.
+
+### 5. What is the main disadvantage of a fuse compared to a Circuit Breaker? *[Combined Bank Assistant Engineer (IT) / AME 24.01.2026]*
+
+Answer: The main disadvantage of a fuse is that it works only once. When a fault current flows, its wire melts and the fuse must be found and replaced with a new one, while a circuit breaker only trips and can be reset (switched on again) and used many times.
+
+How each one works
+- Fuse: a thin metal wire (or strip) in series with the circuit. Too much current heats it, it melts, and the circuit opens. The fuse is destroyed.
+- Circuit breaker (for example an MCB): a switch with a thermal or magnetic trip. On overload or short circuit it opens its contacts automatically. After the fault is cleared, we push the lever back on.
+
+Why this is a disadvantage
+- Downtime: power stays off until someone brings a new fuse of the correct rating and fits it.
+- Running cost: a new fuse is needed after every fault.
+- Safety risk: people sometimes put in a thicker wire or a higher-rated fuse, so the circuit is no longer protected.
+- No easy test: we cannot test or reuse a blown fuse.
+
+| Point | Fuse | Circuit breaker |
+|---|---|---|
+| After a fault | Melts, must be replaced | Trips, can be reset |
+| Reuse | One-time | Many times |
+| Restoring power | Slow (needs a spare) | Fast (flip the switch) |
+| Works as a switch | No | Yes, can switch the circuit on/off by hand |
+| Cost | Cheap | Higher initial cost |
+| Speed on short circuit | Very fast | Slightly slower |
+
+Points to note
+- A fuse is still useful: it is cheap, simple and very fast for short circuits, so it is used in small electronics and in many appliances.
+- Other fuse drawbacks: it cannot be used as an on/off switch, and it can age (become weak) and blow early.
+
 ## AC-DC Conversion & Transformers (4)
 
 ### 1. Which Transformer is used in computer? *[BRiCM Assistant Maintenance Engineer 24.02.2024 CMPCT 404 (ET: N/A)]*
@@ -772,87 +920,6 @@ Answer: Each HT phase winding is `9 ohm at 20 degree C`, and `10.95 ohm at 75 de
    - For a **star** connected winding the line-to-line reading would be `2 Ra` instead, so `Ra = R_L / 2`. Mixing up the two is the most common mistake in this question.
    - 75 degree C is the standard reference temperature for oil-filled transformers, which is why the question asks for it.
    - The same answer comes out of the equivalent copper formula `R75 = R20 x (234.5 + 75)/(234.5 + 20) = 9 x 1.2161 = 10.95 ohm`, because `alpha = 1/254.5 = 0.00393` is exactly that constant written another way.
-
-## Protection Devices (Fuse, MCB, Relay, Breaker) (3)
-
-### 1. Differentiate between a Fuse and a Miniature Circuit Breaker (MCB). Which one is more suitable for modern office electrical installations and why? *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
-
-Answer: Both protect a circuit from `overcurrent`, but differ in how they act and whether they survive the event.
-
-   - `Fuse` — a thin wire/strip that `melts` on overcurrent, breaking the circuit. A `one-time` device that must be replaced after it blows. Very fast on a large short-circuit current, cheap, no moving parts, but gives no indication of which circuit failed.
-   - `MCB` — an electromechanical switch that `trips` and is `reset` by hand. Has two sensing elements: thermal (bimetallic strip — sustained overload, with a delay) and magnetic (solenoid — short circuit, almost instant). The tripped handle shows which circuit faulted and the breaker also serves as an isolating switch.
-
-   | Point | Fuse | MCB |
-   |---|---|---|
-   | Operation | Wire melts | Mechanical contacts trip open |
-   | Reusable | No — replace after every fault | Yes — reset the handle |
-   | Reset time | Minutes; a spare must be at hand | Seconds |
-   | Fault indication | Poor; must be inspected | Clear — the handle drops |
-   | Sensing | One characteristic only | Separate thermal and magnetic |
-   | Acts as a switch | No | Yes, doubles as an isolator |
-   | Cost | Low initial, recurring replacement | Higher initial, one-time |
-   | Life | Single use | Thousands of operations |
-
-   Which suits a modern office — the `MCB`
-   - Resets in seconds, so work is not held up waiting for a spare fuse, and its rating cannot be tampered with by fitting a thicker wire.
-   - The tripped handle gives instant fault diagnosis and also isolates the circuit safely for maintenance.
-   - A type-C MCB tolerates the `inrush current` of computers/UPS at switch-on without nuisance tripping, and pairs with an RCCB/RCD for earth-leakage protection — the standard modern arrangement.
-   - Fuses (especially HRC types) remain the better choice in main incomers and high-fault-level industrial supplies, where their faster short-circuit clearing outperforms an MCB.
-
-### 2. Write down the function of Relay, Fuse and Circuit Breaker. *[SPCBL Assistant Maintenance Engineer 20.11.2021 CMPCT 874 (ET: N/A)]*
-
-Answer: All three are protection or control devices, but each does a different job.
-
-   `Relay` — an electrically operated switch: a small coil current creates a magnetic field that closes (or opens) a separate set of contacts, switching a much larger current elsewhere.
-   ```
-           control side              switched side
-      +-------------------+      +------------------+
-      |   coil  (low      |      |   contacts       |
-      |   current, 5-12 V)|~~~~~>|  (high current,  |
-      |                   |mag   |   220 V, motor)  |
-      +-------------------+      +------------------+
-   ```
-   - Functions: isolation (5 V logic safely switches a 220 V load), amplification, remote control, protection (senses a fault and commands a breaker to trip), and logic (one input switches several contacts). It does `not` break the fault current itself — it detects and signals.
-
-   `Fuse` — a thin wire/strip that `melts` on overcurrent, permanently breaking the circuit.
-   - Functions: overcurrent protection, saves the wiring/appliance from burning, and prevents fire from an overheated cable. A `one-time` device that must be replaced; cheapest, and in HRC form the fastest against a large short-circuit current.
-
-   `Circuit breaker` — an automatic switch that `trips` on a fault and is `reset` by hand, combining thermal (bimetallic strip — delayed overload trip) and magnetic (solenoid — instant short-circuit trip) sensing.
-   - Functions: overcurrent/short-circuit protection like a fuse, but reusable (reset, not replaced), also serves as a manual isolator, and its tripped handle indicates the faulted circuit.
-
-   | Point | Relay | Fuse | Circuit breaker |
-   |---|---|---|---|
-   | Main job | Switch/sense, then command | Break circuit on overcurrent | Break circuit on overcurrent |
-   | Operation | Electromagnetic coil | Melting element | Thermal + magnetic trip |
-   | Reusable | Yes | No | Yes, reset by hand |
-   | Breaks fault current | No (signals only) | Yes | Yes |
-   | Acts as a switch | Yes | No | Yes |
-   | Cost | Low-moderate | Very low | Higher |
-
-   - In practice: a `protective relay` detects the fault, a `circuit breaker` interrupts it, and a `fuse` gives simple backup protection on smaller branches.
-
-### 3. (b) Compare, ACB, OCB, VCB and SF6 circuit breakers in terms of arc excitation, operating speed, maintenance, reliability and applications. *[BPSC Assistant Programmer 08-12-2026]*
-
-Answer:
-
-- **Note on the wording:** "arc excitation" in the question is almost certainly a misprint for **arc extinction** (how the breaker quenches the arc), which is the standard basis for comparing circuit breakers.
-- **Why breakers are compared this way:** when a breaker's contacts open under load, an **electric arc** forms between them. Each breaker type is named after the **medium used to extinguish that arc** — air, oil, vacuum or SF₆ gas.
-
-| Feature | **ACB** (Air Circuit Breaker) | **OCB** (Oil Circuit Breaker) | **VCB** (Vacuum Circuit Breaker) | **SF₆ CB** (Sulphur Hexafluoride) |
-|---|---|---|---|---|
-| **Arc extinction medium / method** | Air at atmospheric pressure; the arc is lengthened, cooled and split by **arc chutes / arc runners** (or an air blast in air-blast CBs). | Mineral (transformer) oil; the arc decomposes oil into **hydrogen gas**, which cools and de-ionises the arc. | **Vacuum** (about $10^{-6}$ torr); there is almost no medium to ionise, so the metal-vapour arc dies at the **first current zero**. | **SF₆ gas**, which is highly **electronegative** — it captures free electrons and quickly de-ionises the arc (dielectric strength about 2.5–3 × air). |
-| **Operating speed** | Moderate to slow | Slow (arc takes several cycles to quench) | **Very fast** (contact gap only a few mm; arc out in about one half-cycle) | **Fast** |
-| **Maintenance** | **High** — contacts and arc chutes need regular inspection | **High** — oil gets carbonised and must be tested, filtered or replaced | **Very low** — sealed interrupter, long contact life (often 10,000–30,000 operations) | **Low**, but needs **gas pressure/leak monitoring** and gas handling equipment |
-| **Reliability** | Good at low voltage | Lower — **fire and explosion risk** from oil | **Very high** — sealed, no fire risk | **Very high** — excellent insulation and interrupting capacity |
-| **Voltage range / applications** | **Low voltage (up to about 1 kV)**: main incomers in buildings, factories, LV distribution panels | **Old installations, 3.3–220 kV** — now largely replaced | **Medium voltage, about 3.3–33 kV**: 11 kV and 33 kV distribution substations, industrial switchgear, mining | **High and extra-high voltage, about 33–800 kV**: transmission substations, **GIS (gas-insulated switchgear)** |
-| **Size** | Large for its rating | Very large and heavy (oil tank) | **Compact** | Compact (especially GIS) |
-| **Environmental / safety issue** | Noisy arc, hot gases | **Fire hazard**, oil disposal | X-rays at very high voltage only (negligible) | SF₆ is a **very strong greenhouse gas** (GWP about 23,500 × CO₂); leaks must be prevented |
-
-**Summary in simple words**
-- **ACB** — simple, for **low-voltage** panels, but needs frequent maintenance.
-- **OCB** — the old technology; oil causes fire risk and high maintenance, so it is being phased out.
-- **VCB** — the **standard choice for 11 kV/33 kV** distribution: fast, compact, nearly maintenance-free.
-- **SF₆** — the standard for **high-voltage transmission** (132 kV, 230 kV, 400 kV), very reliable, but the gas must be handled carefully because of its global-warming effect.
 
 ## Component Comparison (Battery vs Capacitor) (1)
 
@@ -1689,6 +1756,357 @@ Answer: The output is a triangular wave that rises to `+2.5 V` on the positive h
    - If the divider had produced more than 3 V (for example, with no second 10K resistor the output would be `5 x 10/15 = 3.33 V`), the positive half would also be clipped, flat at `+3 V`.
    - The 5K series resistor is essential: it limits the Zener current and absorbs the difference between the input and the clipped output. Without it the Zener would be destroyed.
 
+# Operational Amplifiers (Op-Amp) (5)
+
+## 1. Assuming Ideal Op Amps, Find The Voltage Gain V_o/V_i of the following circuit. *[BTCL Assistant Manager (Technical) 2021 CMPCT 764 (ET: BUET)]*
+
+   ![Operational amplifier circuit: Vin feeds the op-amp input through a 10K series resistor, a 10K resistor runs from that node to ground, a 100K feedback resistor runs from the output back to the same node, the other op-amp terminal is grounded, and the output Vo is taken at the right](images/btcl-2021-op-amp-voltage-gain-circuit.jpg)
+
+   *Vin reaches the op-amp through a 10K resistor, 10K goes to ground from the same node, and 100K feeds the output back to that node.*
+
+Answer: `V_o / V_i = -100K / 10K = -10`. The gain magnitude is `10` and the minus sign means the output is inverted (180 degree phase shift). The 10K resistor to ground carries no current, so it does not affect the gain.
+
+   Two golden rules for an ideal op-amp
+   ```
+      Rule 1 : no current flows into either input   (input impedance is infinite)
+      Rule 2 : with negative feedback the two inputs sit at the SAME voltage
+               (this is called a VIRTUAL SHORT)
+   ```
+   - Every gain formula below comes from these two rules alone.
+
+   Reading the circuit
+   - One op-amp terminal is tied straight to `ground`, so it sits at `0 V`.
+   - By Rule 2 the other terminal must also sit at `0 V`. It is not physically joined to ground, so it is called a `virtual earth`.
+   - `Vi` reaches that node through the `10K` input resistor, and the `100K` resistor feeds the output back to the same node. That is the standard `inverting amplifier`.
+
+   Step 1 — why the 10K to ground does nothing
+   ```
+      That resistor is connected between the virtual earth node and real ground.
+
+           Voltage at the node   = 0 V
+           Voltage at ground     = 0 V
+           Voltage ACROSS it     = 0 V
+
+           Current through it    = 0 / 10K = 0 A
+   ```
+   - It is a deliberate distractor in the question. Mark it as a zero-current branch and ignore it.
+
+   Step 2 — write the node equation
+   ```
+      Current in through the 10K input resistor :
+
+           I_in = (Vi - 0) / 10K = Vi / 10K
+
+      By Rule 1 none of it enters the op-amp, and by Step 1 none of it
+      goes down the 10K to ground, so ALL of it flows through the 100K :
+
+           I_f = (0 - Vo) / 100K = -Vo / 100K
+   ```
+   ```
+      I_in = I_f
+
+           Vi        -Vo
+         -----  =  -------
+          10K       100K
+
+           Vo        100K
+         -----  =  -  ----  =  -10
+           Vi         10K
+   ```
+
+   Worked numbers
+   ```
+      Vi = +0.5 V   ->   Vo = -5.0 V
+      Vi = -0.2 V   ->   Vo = +2.0 V
+      Vi = 1.0 V sine ->  Vo = 10 V sine, upside down
+   ```
+
+   The two formulas you must know
+   ```
+      Inverting amplifier      :  Av = - Rf / Rin        (input goes to the '-' terminal)
+      Non-inverting amplifier  :  Av = 1 + Rf / Rin      (input goes to the '+' terminal)
+   ```
+   ```
+      Inverting                        Non-inverting
+
+              Rf                             Rf
+        +---/\/\/\---+               +---/\/\/\---+
+        |            |               |            |
+        |    Rin     |          +----+            |
+      Vi---/\/\/\---+---|-\         |             |
+                        |  \       Rin            |
+                        |   >--Vo   |     Vi---|+\ |
+                        |  /       GND          |  >--Vo
+                 GND ---|+/                +----|-/
+   ```
+
+   Points to note
+   - As printed, the scanned figure shows the feedback returning to the terminal marked `+`. An ideal op-amp with feedback to the `+` terminal has **positive feedback** and simply latches at one supply rail — it is a comparator, not an amplifier, and no finite `Vo/Vi` exists. For a gain question the intended circuit is the inverting one above, so the expected answer is `-10`.
+   - If instead `Vi` really went to the `+` terminal and the `10K/100K` pair formed the divider on the `-` side, the answer would be the non-inverting gain `1 + 100/10 = 11`. Write down which terminal you assumed — examiners accept a clearly stated assumption.
+   - Ideal characteristics worth stating alongside the answer: infinite open-loop gain, infinite input impedance, zero output impedance, infinite bandwidth and infinite CMRR. Real devices come close enough that these formulas stay accurate to a fraction of a per cent.
+
+## 2. একটি Operational Amplifier এর প্রধান বৈশিষ্ট কী কী? AC Power কিভাবে DC পাওয়ারে রূপান্তরিত হয়? *[BTRC Sub-Assistant Director (Technical) 2021 CMPCT 809 (ET: IBA)]*
+
+Answer: (Answered in English, as required for IT topics.) Main characteristics of an operational amplifier
+   - An `op-amp` is a high-gain DC-coupled differential amplifier with two inputs — inverting (-) and non-inverting (+) — and one output.
+   ```
+      V1 ---|-\
+            |  \
+            |   >--- Vo = A (V2 - V1)
+            |  /
+      V2 ---|+/
+   ```
+
+   Ideal characteristics (real-world value in brackets)
+   ```
+      Open-loop gain A : infinite (10^5-10^6)       Input impedance Zin : infinite (1M-10^12 ohm)
+      Output impedance Zo : zero (20-100 ohm)       Bandwidth : infinite (limited by GBW)
+      CMRR : infinite (90-120 dB)                   Offset voltage/current, drift : zero
+   ```
+   - Two golden rules used in every analysis: (1) no current flows into either input; (2) with negative feedback, the two inputs sit at the same voltage (`virtual short`).
+   - Practical points: the gain is so high the op-amp is almost never used open loop — negative feedback sets a stable, predictable gain instead; `differential input` rejects any signal common to both inputs (kills common noise); wide supply range (+/-5 to +/-18 V, or single-supply); `slew rate` limits how fast the output can change; `gain-bandwidth product` is constant, so more closed-loop gain means less usable bandwidth.
+   - Common configurations: inverting (Av = -Rf/Rin), non-inverting (Av = 1+Rf/Rin), follower (Av = 1), plus summing, difference, integrator, differentiator, comparator, active filter and oscillator.
+
+   How AC power is converted to DC power
+   - `Rectification`, in four stages: `transformer` (steps 220 V down, isolates from mains) -> `rectifier` -> `filter` -> `regulator`. A `bridge rectifier` of four diodes uses both halves of each cycle:
+   ```
+                 D1        D2
+           +----|>|---+---|<|----+
+           |          |          |
+      AC ~ |          +--- + ----|--- output
+           |          |          |
+           +----|<|---+---|>|----+
+                 D3        D4
+   ```
+   - The `filter` (a large electrolytic capacitor) charges at each peak and discharges slowly between peaks:
+   ```
+      Before filter   /‾\/‾\/‾\      pulsating
+      After filter    ‾‾‾\_/‾‾‾      nearly flat, with a small ripple
+   ```
+   - The `regulator` (a zener diode or an IC such as 7805/7812) then holds the output fixed. Modern equipment uses an `SMPS` instead: rectify, chop at 20-100 kHz, pass through a small ferrite transformer, rectify again — tiny and 80-90% efficient versus 50-60% for a linear supply.
+
+   অপ-অ্যাম্পের পর DC পাওয়ার
+   ![A full-wave bridge rectifier turning both halves of an alternating input into a unidirectional output](images/full-wave-rectifier-gfg.png)
+
+   *আদর্শ Op-Amp-এর প্রধান বৈশিষ্ট্য — অসীম **ওপেন-লুপ গেইন**, অসীম **ইনপুট ইম্পিডেন্স**, শূন্য **আউটপুট ইম্পিডেন্স**, অসীম **ব্যান্ডউইথ** এবং শূন্য **অফসেট ভোল্টেজ**। আর **AC থেকে DC** পেতে চারটি ধাপ লাগে — ট্রান্সফরমার (ভোল্টেজ কমানো) → রেক্টিফায়ার (একমুখী করা) → ফিল্টার (ঢেউ মসৃণ করা) → রেগুলেটর (স্থির রাখা)। (Diagram: GeeksforGeeks, "Full Wave Rectifier".)*
+
+## 3. (b) What is operational amplifier? How does real op-amp differ from ideal op-amp? *[BPSC Assistant Programmer 08-12-2026]*
+Draw the circuit diagram for
+
+(i) Non-inverting (ii) inverting (iii) voltage adder (iv) Low-pass filter (v) High-pass filter using op-amp.
+
+Answer:
+
+**What is an operational amplifier?**
+
+- An **operational amplifier (op-amp)** is a **high-gain, DC-coupled differential voltage amplifier** in IC form (e.g. the classic **µA741**). It has two inputs — **inverting (−)** and **non-inverting (+)** — and one output:
+
+$$V_{out} = A_{OL}\,(V_+ - V_-)$$
+
+- It is called "operational" because it was first used to perform mathematical **operations** (add, subtract, integrate, differentiate) in analog computers. With **negative feedback** its gain is set by external resistors, making it the most versatile analog building block.
+
+**Ideal vs real op-amp**
+
+| Parameter | **Ideal op-amp** | **Real op-amp (e.g. 741)** |
+|---|---|---|
+| Open-loop gain $A_{OL}$ | Infinite | ≈ $2 \times 10^5$ (106 dB) |
+| Input impedance | Infinite (no input current) | ≈ 2 MΩ (BJT input); up to $10^{12}\ \Omega$ for FET input |
+| Output impedance | Zero | ≈ 75 Ω |
+| Bandwidth | Infinite | Limited; gain-bandwidth product ≈ 1 MHz |
+| Slew rate | Infinite | ≈ 0.5 V/µs |
+| Input offset voltage | Zero | ≈ 1–5 mV |
+| Input bias current | Zero | ≈ 80 nA |
+| CMRR | Infinite | ≈ 90 dB |
+| Output swing | Up to the supply rails | 1–2 V below the rails (unless rail-to-rail) |
+| Noise and drift | None | Present; varies with temperature |
+
+- Because the real values are very large or very small, the ideal assumptions (**virtual short: $V_+ = V_-$**, and **no current into the inputs**) give very accurate results for circuit analysis.
+
+**Circuit diagrams**
+
+**(i) Non-inverting amplifier**
+
+```
+                    Rf
+              +---/\/\/\---+
+              |            |
+   R1         |   |\       |
+ GND--/\/\/\--+---|- \     |
+                  |   >----+------ Vout
+ Vin -------------|+ /
+                  |/
+
+        Vout = (1 + Rf / R1) . Vin      (in phase, gain >= 1)
+```
+
+**(ii) Inverting amplifier**
+
+```
+                     Rf
+               +---/\/\/\---+
+         R1    |            |
+ Vin --/\/\/\--+---|\       |
+                   |- \     |
+                   |   >----+------ Vout
+ GND --------------|+ /
+                   |/
+
+        Vout = -(Rf / R1) . Vin         (180 degree phase shift)
+```
+
+**(iii) Voltage adder (inverting summing amplifier)**
+
+```
+          R1
+ V1 ----/\/\/\----+          Rf
+          R2      +-------/\/\/\-----+
+ V2 ----/\/\/\----+                  |
+          R3      |    |\            |
+ V3 ----/\/\/\----+----|- \          |
+                       |   >---------+------ Vout
+ GND ------------------|+ /
+                       |/
+
+        Vout = -Rf (V1/R1 + V2/R2 + V3/R3)
+        With R1 = R2 = R3 = Rf :  Vout = -(V1 + V2 + V3)
+```
+
+**(iv) Active low-pass filter (first order)**
+
+```
+                      C
+               +-----| |-----+
+               |     Rf      |
+               +---/\/\/\----+
+         R1    |             |
+ Vin --/\/\/\--+---|\        |
+                   |- \      |
+                   |   >-----+------ Vout
+ GND --------------|+ /
+                   |/
+
+        Pass-band gain = -Rf / R1 ,  cut-off  fc = 1 / (2 . pi . Rf . C)
+        (C in parallel with Rf: at high frequency C shorts the feedback, so gain falls)
+```
+
+**(v) Active high-pass filter (first order)**
+
+```
+                          Rf
+                   +----/\/\/\----+
+         C    R1   |              |
+ Vin ---| |--/\/\/\+---|\         |
+                       |- \       |
+                       |   >------+------ Vout
+ GND ------------------|+ /
+                       |/
+
+        Pass-band gain = -Rf / R1 ,  cut-off  fc = 1 / (2 . pi . R1 . C)
+        (C in series with the input: it blocks low frequencies and DC)
+```
+
+**Key points**
+- Non-inverting: high input impedance, gain ≥ 1 (a **voltage follower** is the special case $R_f = 0$, $R_1 = \infty$, gain = 1).
+- Inverting: gain can be less than or more than 1; input impedance ≈ $R_1$.
+- Filters above are first-order (−20 dB/decade roll-off); a **Sallen–Key** circuit gives a second-order (−40 dB/decade) response.
+
+## 4. If v<sub>1</sub>= 1V and v<sub>2</sub> = 2V, find v<sub>0</sub> in the op amp circuit: *[BR-Powergen Assistant Engineer 29.03.2024 (ET: BUET)]*
+
+   ![](images/electrical-and-electronics-opamp-two-inverting-summing.webp)
+
+Answer: vo = 8.667 V (26/3 V). Op-amps A and B are inverting amplifiers that give va = −3 V and vb = −4 V; op-amp C is an inverting summing amplifier that gives vo = −(2va + (2/3)vb) = 6 + 2.667 = 8.667 V.
+
+Reading the circuit
+- Op-amp A: input v1 through 2 kΩ to the inverting (−) input, feedback 6 kΩ, (+) input grounded. So it is an inverting amplifier. Its output is node a.
+- Op-amp B: input v2 through 4 kΩ, feedback 8 kΩ, (+) grounded. Also an inverting amplifier. Output is node b.
+- Op-amp C: va through 5 kΩ and vb through 15 kΩ both reach its (−) input, feedback 10 kΩ, (+) grounded. This is an inverting summing amplifier.
+
+Ideal op-amp rules used
+- No current flows into the op-amp inputs.
+- With (+) grounded and negative feedback, the (−) input is also at 0 V (virtual ground).
+
+Step 1: Op-amp A (inverting amplifier)
+- Formula: vout = −(Rf / Rin) × vin
+
+```
+ va = -(6 k / 2 k) x v1 = -3 x 1 V = -3 V
+```
+
+Step 2: Op-amp B (inverting amplifier)
+
+```
+ vb = -(8 k / 4 k) x v2 = -2 x 2 V = -4 V
+```
+
+Step 3: Op-amp C (summing amplifier)
+- Formula: vo = −( (Rf/R1) va + (Rf/R2) vb )
+- Why: by KCL at the virtual ground, va/5k + vb/15k + vo/10k = 0.
+
+```
+ vo = -( (10 k / 5 k) x va + (10 k / 15 k) x vb )
+    = -( 2 x (-3)          + (2/3) x (-4)        )
+    = -( -6  - 2.667 )
+    = 8.667 V
+```
+
+Final answer: vo = 26/3 V ≈ 8.67 V
+
+Check with KCL at C's (−) input
+- Current from a: (−3 − 0)/5k = −0.6 mA
+- Current from b: (−4 − 0)/15k = −0.2667 mA
+- Total = −0.8667 mA must flow on through the 10 kΩ: vo = 0 − (−0.8667 mA × 10 kΩ) = +8.667 V. It matches.
+
+Points to note
+- Two inverting stages in a row make the final sign positive.
+- Common mistake: using 15k/10k instead of 10k/15k. The ratio is always Rf / Rin.
+- Real op-amps can give this only if the supply voltage is higher than about 9 V (for example ±12 V); otherwise the output saturates.
+
+## 5. Find the value of *I<sub>L</sub>*. *[DPDC Assistant Manager (ICT) 27.06.2025 (ET: BUET)]*
+
+![](images/electrical-and-electronics-opamp-voltage-follower-load-current.png)
+
+Answer: `IL = 0.2 mA`. The op-amp is a voltage follower, so `Vo = Vx = 4 V`, and this voltage across the 20 kΩ load gives 0.2 mA.
+
+Reading the circuit
+- 5 V source, then 10 kΩ, then node `Vx`. From `Vx` a 40 kΩ resistor goes to ground.
+- `Vx` goes to the `+` input of the op-amp.
+- The output is joined directly to the `-` input. This is a voltage follower (unity gain buffer).
+- The load is 20 kΩ from `Vo` to ground, and `IL` flows down through it.
+
+Ideal op-amp rules used
+- No current goes into the `+` or `-` input.
+- With negative feedback, the two inputs have the same voltage: `V+ = V-`.
+
+Step 1: find Vx
+
+No current enters the `+` input, so 10 kΩ and 40 kΩ form a simple voltage divider.
+```
+Vx = 5 x 40 / (10 + 40)
+   = 5 x 0.8
+   = 4 V
+```
+
+Step 2: find Vo
+```
+V-  = Vo        (output is joined to the - input)
+V+  = Vx = 4 V
+V-  = V+   =>   Vo = 4 V
+```
+
+Step 3: find IL
+```
+IL = Vo / RL
+   = 4 V / 20 kΩ
+   = 0.2 mA  (200 µA)
+```
+
+Final answer: IL = 0.2 mA, flowing from the output to ground.
+
+Points to note
+- Check: 4 V is inside the supply limits of +12 V and -12 V, so the op-amp does not saturate and the ideal rules are valid.
+- The load current comes from the op-amp's supply, not from the 5 V source.
+- Without the op-amp, the 20 kΩ load would sit in parallel with 40 kΩ (13.33 kΩ), and the voltage would fall to `5 x 13.33 / 23.33 = 2.86 V`. The buffer stops this loading effect, so the voltage stays at 4 V.
+
 # Digital-to-Analog & Analog-to-Digital Converters (DAC/ADC) (4)
 
 ## 1. You are required to convert a 12-bit digital number to an analogue voltage over the voltage range of 0 to 3.3V with a Digital-to-Analogue Converter (DAC). What is the resolution of the analogue output? *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CMPCT 419 (ET: BIBM)]*
@@ -2195,419 +2613,7 @@ Check: $P_s = V_s I_s \cos\theta = 50 \times 7.071 \times \cos 45^\circ = 250$ W
 - Extra: the primary current is $I_p = I_s \times \dfrac{N_s}{N_p} = 3.536\angle -45^\circ$ A, and the primary also supplies 250 W ($100 \times 3.536 \times \cos 45^\circ = 250$ W), as expected for an ideal (lossless) transformer.
 - Note that $|V_L| = 70.71$ V is **larger than the source voltage** of 50 V. This is normal in series RLC circuits: $V_L$ and $V_C$ are in opposite directions and partly cancel, so their phasor sum with $V_R$ still equals $V_s$. Check: $V_R + V_L + V_C = 35.36\angle -45^\circ + 70.71\angle 45^\circ + 35.36\angle -135^\circ = 50\angle 0^\circ$ V.
 
-# Operational Amplifiers (Op-Amp) (3)
-
-## 1. Assuming Ideal Op Amps, Find The Voltage Gain V_o/V_i of the following circuit. *[BTCL Assistant Manager (Technical) 2021 CMPCT 764 (ET: BUET)]*
-
-   ![Operational amplifier circuit: Vin feeds the op-amp input through a 10K series resistor, a 10K resistor runs from that node to ground, a 100K feedback resistor runs from the output back to the same node, the other op-amp terminal is grounded, and the output Vo is taken at the right](images/btcl-2021-op-amp-voltage-gain-circuit.jpg)
-
-   *Vin reaches the op-amp through a 10K resistor, 10K goes to ground from the same node, and 100K feeds the output back to that node.*
-
-Answer: `V_o / V_i = -100K / 10K = -10`. The gain magnitude is `10` and the minus sign means the output is inverted (180 degree phase shift). The 10K resistor to ground carries no current, so it does not affect the gain.
-
-   Two golden rules for an ideal op-amp
-   ```
-      Rule 1 : no current flows into either input   (input impedance is infinite)
-      Rule 2 : with negative feedback the two inputs sit at the SAME voltage
-               (this is called a VIRTUAL SHORT)
-   ```
-   - Every gain formula below comes from these two rules alone.
-
-   Reading the circuit
-   - One op-amp terminal is tied straight to `ground`, so it sits at `0 V`.
-   - By Rule 2 the other terminal must also sit at `0 V`. It is not physically joined to ground, so it is called a `virtual earth`.
-   - `Vi` reaches that node through the `10K` input resistor, and the `100K` resistor feeds the output back to the same node. That is the standard `inverting amplifier`.
-
-   Step 1 — why the 10K to ground does nothing
-   ```
-      That resistor is connected between the virtual earth node and real ground.
-
-           Voltage at the node   = 0 V
-           Voltage at ground     = 0 V
-           Voltage ACROSS it     = 0 V
-
-           Current through it    = 0 / 10K = 0 A
-   ```
-   - It is a deliberate distractor in the question. Mark it as a zero-current branch and ignore it.
-
-   Step 2 — write the node equation
-   ```
-      Current in through the 10K input resistor :
-
-           I_in = (Vi - 0) / 10K = Vi / 10K
-
-      By Rule 1 none of it enters the op-amp, and by Step 1 none of it
-      goes down the 10K to ground, so ALL of it flows through the 100K :
-
-           I_f = (0 - Vo) / 100K = -Vo / 100K
-   ```
-   ```
-      I_in = I_f
-
-           Vi        -Vo
-         -----  =  -------
-          10K       100K
-
-           Vo        100K
-         -----  =  -  ----  =  -10
-           Vi         10K
-   ```
-
-   Worked numbers
-   ```
-      Vi = +0.5 V   ->   Vo = -5.0 V
-      Vi = -0.2 V   ->   Vo = +2.0 V
-      Vi = 1.0 V sine ->  Vo = 10 V sine, upside down
-   ```
-
-   The two formulas you must know
-   ```
-      Inverting amplifier      :  Av = - Rf / Rin        (input goes to the '-' terminal)
-      Non-inverting amplifier  :  Av = 1 + Rf / Rin      (input goes to the '+' terminal)
-   ```
-   ```
-      Inverting                        Non-inverting
-
-              Rf                             Rf
-        +---/\/\/\---+               +---/\/\/\---+
-        |            |               |            |
-        |    Rin     |          +----+            |
-      Vi---/\/\/\---+---|-\         |             |
-                        |  \       Rin            |
-                        |   >--Vo   |     Vi---|+\ |
-                        |  /       GND          |  >--Vo
-                 GND ---|+/                +----|-/
-   ```
-
-   Points to note
-   - As printed, the scanned figure shows the feedback returning to the terminal marked `+`. An ideal op-amp with feedback to the `+` terminal has **positive feedback** and simply latches at one supply rail — it is a comparator, not an amplifier, and no finite `Vo/Vi` exists. For a gain question the intended circuit is the inverting one above, so the expected answer is `-10`.
-   - If instead `Vi` really went to the `+` terminal and the `10K/100K` pair formed the divider on the `-` side, the answer would be the non-inverting gain `1 + 100/10 = 11`. Write down which terminal you assumed — examiners accept a clearly stated assumption.
-   - Ideal characteristics worth stating alongside the answer: infinite open-loop gain, infinite input impedance, zero output impedance, infinite bandwidth and infinite CMRR. Real devices come close enough that these formulas stay accurate to a fraction of a per cent.
-
-## 2. একটি Operational Amplifier এর প্রধান বৈশিষ্ট কী কী? AC Power কিভাবে DC পাওয়ারে রূপান্তরিত হয়? *[BTRC Sub-Assistant Director (Technical) 2021 CMPCT 809 (ET: IBA)]*
-
-Answer: (Answered in English, as required for IT topics.) Main characteristics of an operational amplifier
-   - An `op-amp` is a high-gain DC-coupled differential amplifier with two inputs — inverting (-) and non-inverting (+) — and one output.
-   ```
-      V1 ---|-\
-            |  \
-            |   >--- Vo = A (V2 - V1)
-            |  /
-      V2 ---|+/
-   ```
-
-   Ideal characteristics (real-world value in brackets)
-   ```
-      Open-loop gain A : infinite (10^5-10^6)       Input impedance Zin : infinite (1M-10^12 ohm)
-      Output impedance Zo : zero (20-100 ohm)       Bandwidth : infinite (limited by GBW)
-      CMRR : infinite (90-120 dB)                   Offset voltage/current, drift : zero
-   ```
-   - Two golden rules used in every analysis: (1) no current flows into either input; (2) with negative feedback, the two inputs sit at the same voltage (`virtual short`).
-   - Practical points: the gain is so high the op-amp is almost never used open loop — negative feedback sets a stable, predictable gain instead; `differential input` rejects any signal common to both inputs (kills common noise); wide supply range (+/-5 to +/-18 V, or single-supply); `slew rate` limits how fast the output can change; `gain-bandwidth product` is constant, so more closed-loop gain means less usable bandwidth.
-   - Common configurations: inverting (Av = -Rf/Rin), non-inverting (Av = 1+Rf/Rin), follower (Av = 1), plus summing, difference, integrator, differentiator, comparator, active filter and oscillator.
-
-   How AC power is converted to DC power
-   - `Rectification`, in four stages: `transformer` (steps 220 V down, isolates from mains) -> `rectifier` -> `filter` -> `regulator`. A `bridge rectifier` of four diodes uses both halves of each cycle:
-   ```
-                 D1        D2
-           +----|>|---+---|<|----+
-           |          |          |
-      AC ~ |          +--- + ----|--- output
-           |          |          |
-           +----|<|---+---|>|----+
-                 D3        D4
-   ```
-   - The `filter` (a large electrolytic capacitor) charges at each peak and discharges slowly between peaks:
-   ```
-      Before filter   /‾\/‾\/‾\      pulsating
-      After filter    ‾‾‾\_/‾‾‾      nearly flat, with a small ripple
-   ```
-   - The `regulator` (a zener diode or an IC such as 7805/7812) then holds the output fixed. Modern equipment uses an `SMPS` instead: rectify, chop at 20-100 kHz, pass through a small ferrite transformer, rectify again — tiny and 80-90% efficient versus 50-60% for a linear supply.
-
-   অপ-অ্যাম্পের পর DC পাওয়ার
-   ![A full-wave bridge rectifier turning both halves of an alternating input into a unidirectional output](images/full-wave-rectifier-gfg.png)
-
-   *আদর্শ Op-Amp-এর প্রধান বৈশিষ্ট্য — অসীম **ওপেন-লুপ গেইন**, অসীম **ইনপুট ইম্পিডেন্স**, শূন্য **আউটপুট ইম্পিডেন্স**, অসীম **ব্যান্ডউইথ** এবং শূন্য **অফসেট ভোল্টেজ**। আর **AC থেকে DC** পেতে চারটি ধাপ লাগে — ট্রান্সফরমার (ভোল্টেজ কমানো) → রেক্টিফায়ার (একমুখী করা) → ফিল্টার (ঢেউ মসৃণ করা) → রেগুলেটর (স্থির রাখা)। (Diagram: GeeksforGeeks, "Full Wave Rectifier".)*
-
-## 3. (b) What is operational amplifier? How does real op-amp differ from ideal op-amp? *[BPSC Assistant Programmer 08-12-2026]*
-Draw the circuit diagram for
-
-(i) Non-inverting (ii) inverting (iii) voltage adder (iv) Low-pass filter (v) High-pass filter using op-amp.
-
-Answer:
-
-**What is an operational amplifier?**
-
-- An **operational amplifier (op-amp)** is a **high-gain, DC-coupled differential voltage amplifier** in IC form (e.g. the classic **µA741**). It has two inputs — **inverting (−)** and **non-inverting (+)** — and one output:
-
-$$V_{out} = A_{OL}\,(V_+ - V_-)$$
-
-- It is called "operational" because it was first used to perform mathematical **operations** (add, subtract, integrate, differentiate) in analog computers. With **negative feedback** its gain is set by external resistors, making it the most versatile analog building block.
-
-**Ideal vs real op-amp**
-
-| Parameter | **Ideal op-amp** | **Real op-amp (e.g. 741)** |
-|---|---|---|
-| Open-loop gain $A_{OL}$ | Infinite | ≈ $2 \times 10^5$ (106 dB) |
-| Input impedance | Infinite (no input current) | ≈ 2 MΩ (BJT input); up to $10^{12}\ \Omega$ for FET input |
-| Output impedance | Zero | ≈ 75 Ω |
-| Bandwidth | Infinite | Limited; gain-bandwidth product ≈ 1 MHz |
-| Slew rate | Infinite | ≈ 0.5 V/µs |
-| Input offset voltage | Zero | ≈ 1–5 mV |
-| Input bias current | Zero | ≈ 80 nA |
-| CMRR | Infinite | ≈ 90 dB |
-| Output swing | Up to the supply rails | 1–2 V below the rails (unless rail-to-rail) |
-| Noise and drift | None | Present; varies with temperature |
-
-- Because the real values are very large or very small, the ideal assumptions (**virtual short: $V_+ = V_-$**, and **no current into the inputs**) give very accurate results for circuit analysis.
-
-**Circuit diagrams**
-
-**(i) Non-inverting amplifier**
-
-```
-                    Rf
-              +---/\/\/\---+
-              |            |
-   R1         |   |\       |
- GND--/\/\/\--+---|- \     |
-                  |   >----+------ Vout
- Vin -------------|+ /
-                  |/
-
-        Vout = (1 + Rf / R1) . Vin      (in phase, gain >= 1)
-```
-
-**(ii) Inverting amplifier**
-
-```
-                     Rf
-               +---/\/\/\---+
-         R1    |            |
- Vin --/\/\/\--+---|\       |
-                   |- \     |
-                   |   >----+------ Vout
- GND --------------|+ /
-                   |/
-
-        Vout = -(Rf / R1) . Vin         (180 degree phase shift)
-```
-
-**(iii) Voltage adder (inverting summing amplifier)**
-
-```
-          R1
- V1 ----/\/\/\----+          Rf
-          R2      +-------/\/\/\-----+
- V2 ----/\/\/\----+                  |
-          R3      |    |\            |
- V3 ----/\/\/\----+----|- \          |
-                       |   >---------+------ Vout
- GND ------------------|+ /
-                       |/
-
-        Vout = -Rf (V1/R1 + V2/R2 + V3/R3)
-        With R1 = R2 = R3 = Rf :  Vout = -(V1 + V2 + V3)
-```
-
-**(iv) Active low-pass filter (first order)**
-
-```
-                      C
-               +-----| |-----+
-               |     Rf      |
-               +---/\/\/\----+
-         R1    |             |
- Vin --/\/\/\--+---|\        |
-                   |- \      |
-                   |   >-----+------ Vout
- GND --------------|+ /
-                   |/
-
-        Pass-band gain = -Rf / R1 ,  cut-off  fc = 1 / (2 . pi . Rf . C)
-        (C in parallel with Rf: at high frequency C shorts the feedback, so gain falls)
-```
-
-**(v) Active high-pass filter (first order)**
-
-```
-                          Rf
-                   +----/\/\/\----+
-         C    R1   |              |
- Vin ---| |--/\/\/\+---|\         |
-                       |- \       |
-                       |   >------+------ Vout
- GND ------------------|+ /
-                       |/
-
-        Pass-band gain = -Rf / R1 ,  cut-off  fc = 1 / (2 . pi . R1 . C)
-        (C in series with the input: it blocks low frequencies and DC)
-```
-
-**Key points**
-- Non-inverting: high input impedance, gain ≥ 1 (a **voltage follower** is the special case $R_f = 0$, $R_1 = \infty$, gain = 1).
-- Inverting: gain can be less than or more than 1; input impedance ≈ $R_1$.
-- Filters above are first-order (−20 dB/decade roll-off); a **Sallen–Key** circuit gives a second-order (−40 dB/decade) response.
-
-# Sensor Circuits & Automated Control Systems (2)
-
-## 1. Design and implement an automated street light control system. The system should ensure that the street lights remain off during the presence of sunlight and automatically turn on in the absence of sunlight (i.e., during nighttime or low ambient light conditions). *[DPDC Assistant Manager (ICT) 27.06.2025 CMPCT 1365 (ET: BUET)]*
-
-Answer: The system must turn the street light `off in daylight` and `on in darkness`, automatically. The sensing element is an `LDR` (Light Dependent Resistor), whose resistance falls when light falls on it.
-   ```
-      Bright light  ->  LDR resistance LOW   (about 1 k ohm)
-      Darkness      ->  LDR resistance HIGH  (about 1 M ohm)
-   ```
-
-   Block diagram
-   ```
-   Block diagram of the automatic street-light controller
-
-   +---------+    +-----------------+    +--------------------+
-   |   LDR   |--->| Voltage divider |--->| Comparator /       |
-   | sensor  |    | (LDR + R)       |    | Schmitt trigger    |
-   +---------+    +-----------------+    +--------------------+
-     light in       light -> voltage        voltage -> ON/OFF
-                                                     |
-                                                     v
-                                          +--------------------+
-                                          | Transistor driver  |
-                                          +--------------------+
-                                                     |
-                                                     v
-                                          +--------------------+
-                                          |       Relay        |  isolation
-                                          +--------------------+
-                                                     |
-                                                     v
-                                          +--------------------+
-                                          | Street lamp 220 V  |
-                                          +--------------------+
-
-   Daylight -> LDR resistance LOW  -> divider output HIGH -> comparator OFF -> lamp OFF
-   Darkness -> LDR resistance HIGH -> divider output LOW  -> comparator ON  -> lamp ON
-   ```
-
-   Circuit
-   ```
-           +5V
-            |
-           ###  LDR
-           ###
-            |
-            +-------------------|+\
-            |                   |  \  LM393
-           ###  R1 = 10k        |   >------+
-           ### (fixed)      +---|- /       |
-            |               |   |  /       |
-           GND              |   +-/        |
-                           ###              |
-                preset  ###  RV (threshold) |
-                           ###              |
-                           GND              |
-                                            v
-                                       +---/\/\/\--- base
-                                       |    1k        |
-                                       |             |<  Q1 (BC547)
-                                       |              |
-                                     (from            |
-                                  comparator)        +--- relay coil ---+5V (12V)
-                                                      |     with a flyback
-                                                     GND    diode across it
-
-      Relay contacts (NO) switch the 220 V mains to the street lamp.
-   ```
-
-   How it works: LDR and R1 form a divider whose junction voltage is HIGH in daylight (LDR resistance low) and LOW at night (LDR resistance high). The comparator compares this to a threshold set by preset RV — output LOW (Q1 off) in daylight, output HIGH (Q1 on) at night. Q1 energises the relay, closing its normally-open contacts to feed the lamp; at sunrise the process reverses and the lamp turns off.
-
-   Microcontroller version (Arduino)
-   ```c
-   const int LDR = A0;        // LDR divider output
-   const int RELAY = 8;       // relay drive pin
-   const int THRESHOLD = 400; // set by measurement at dusk
-
-   void setup() {
-       pinMode(RELAY, OUTPUT);
-   }
-
-   void loop() {
-       int light = analogRead(LDR);      // 0 = dark, 1023 = bright
-
-       if (light < THRESHOLD)
-           digitalWrite(RELAY, HIGH);    // dark  -> lamp ON
-       else
-           digitalWrite(RELAY, LOW);     // light -> lamp OFF
-
-       delay(1000);                      // check once per second
-   }
-   ```
-
-   Design points that earn marks
-   - `Hysteresis` (via a Schmitt trigger) prevents flicker at dusk as the light hovers near the threshold — e.g. turn on below 380, turn off above 420.
-   - A `flyback diode` across the relay coil protects the transistor from the inductive spike at switch-off.
-   - A short `delay` before acting avoids false triggers from a passing headlight or lightning.
-   - A `PIR motion sensor` can dim the lamp all night and brighten it only when someone approaches — the standard energy-saving design; an `SSR`/triac can replace the mechanical relay for silent, longer-life operation; and the mains side must stay `isolated` from the low-voltage side (which the relay/opto-triac provides).
-
-## 2. Which signal a sensor could to send the signal to microcontroller if the sensor finds any gas leakage point? *[JGTDSL Assistant Engineer (CSE) 08.10.2021 CMPCT 861 (ET: N/A)]*
-
-Answer: A gas sensor sends the microcontroller either an `analogue voltage` or a `digital HIGH/LOW`, depending on which output pin is used. Almost every gas sensor module — the `MQ` series is the standard — provides `both`.
-
-   The two output signals
-   ```
-      AO (analogue) : voltage that RISES with gas concentration, 0-5 V, read by the ADC — gives the actual level.
-      DO (digital)  : a single bit from an on-board LM393 comparator vs a preset threshold — usually ACTIVE LOW (LOW when gas is detected).
-   ```
-
-   How it works: the MQ-series sensor uses a heated `tin dioxide (SnO2)` element whose resistance is high in clean air and `falls` when a combustible gas (LPG, methane, CO) adsorbs on it; a load resistor converts that change to a voltage — no gas: high resistance, low AO, DO=HIGH; gas leak: low resistance, high AO, DO=LOW.
-
-   Connection
-   ```
-           MQ-6 / MQ-2 module            Microcontroller
-         +---------------+
-         | VCC           |----------------- 5 V
-         | GND           |----------------- GND
-         | AO  (analog)  |----------------- A0   (ADC input)
-         | DO  (digital) |----------------- D2   (interrupt-capable pin)
-         +---------------+
-   ```
-
-   Code
-   ```c
-   const int AO = A0, DO = 2, BUZZER = 8, VALVE = 9;
-   const int THRESHOLD = 300;         // set by calibration
-
-   void setup() {
-       pinMode(DO, INPUT);
-       pinMode(BUZZER, OUTPUT);
-       pinMode(VALVE, OUTPUT);
-       Serial.begin(9600);
-   }
-
-   void loop() {
-       int level = analogRead(AO);            // 0 to 1023, gas concentration
-       int alarm = digitalRead(DO);           // LOW when gas is detected
-
-       if (level > THRESHOLD || alarm == LOW) {
-           digitalWrite(BUZZER, HIGH);        // sound the alarm
-           digitalWrite(VALVE, HIGH);         // close the solenoid valve
-       } else {
-           digitalWrite(BUZZER, LOW);
-       }
-       delay(500);
-   }
-   ```
-
-   | Point | Analogue (AO) | Digital (DO) |
-   |---|---|---|
-   | Signal | Continuous voltage | Single bit, HIGH or LOW |
-   | Information | Actual concentration | Only "gas present / absent" |
-   | Threshold set by | Software, changeable | Hardware preset on the module |
-   | Can trigger an interrupt | No | Yes |
-   | Best for | Monitoring, graded alarms | Simple alarm, waking the MCU from sleep |
-
-   - Best practice: use `both` — wire `DO` to an interrupt so the microcontroller reacts instantly, and read `AO` to log concentration and distinguish a small leak from a dangerous one. MQ sensors need a `warm-up` (20 s to a few minutes), are `not gas-selective`, and drift with temperature/humidity — a real installation calibrates them or uses an industrial `4-20 mA` transmitter instead of a hobby module.
-
-# Circuit Theorems (Thevenin, Norton, Superposition) (2)
+# Circuit Theorems (Thevenin, Norton, Superposition) (3)
 
 ## 1. Find current across 2 \Omega resistor using Thevenin Theorem: *[Titas Gas Assistant Engineer (CSE) 24.05.2024 CMPCT 417 (ET: BUET)]*
 
@@ -2845,6 +2851,220 @@ Answer: The question is `incomplete` — the circuit diagram is not present. Nor
    | Easier when | The load is in series | The load is in parallel |
 
    - Both theorems apply only to `linear` networks, and both replace the network only `as seen from the two chosen terminals` — the internal currents and voltages of the original circuit are not reproduced by the equivalent.
+
+## 3. Obtain the thevenin equivalent circuit from the following figure: *[BR-Powergen Assistant Engineer 29.03.2024 (ET: BUET)]*
+
+![](images/electrical-and-electronics-thevenin-dependent-source-4vx.webp)
+
+Answer: The circuit has no independent source, so `VTh = 0 V`. Using a test source at a-b, `RTh = -7.5 Ω`. The Thevenin equivalent is just a resistance of -7.5 Ω between a and b (no voltage source).
+
+Reading the figure
+- Left branch (from a back to b): the dependent source `4vx` (+ on the left, - on the a side), then the 10 Ω resistor, then the 5 Ω resistor down to b.
+- `vx` is the voltage across the 5 Ω resistor, + at the top.
+- Right branch: 15 Ω directly between a and b.
+
+Step 1: Thevenin voltage
+A dependent source cannot make current by itself. With a and b open, there is no independent source to drive anything, so all currents are 0 and `vx = 0`.
+
+```
+VTh = Voc = 0 V
+```
+
+Step 2: Thevenin resistance (test source method)
+With a dependent source we cannot just "turn sources off and combine resistors". We connect a test source at a-b and find `RTh = Va / I0`.
+
+Let the voltage at a be `Va` and let current `i` flow from a, through the dependent source, the 10 Ω and the 5 Ω, down to b.
+
+```
+ Across 5 Ω:     vx = 5i
+ Left node of
+ the source:     V2 = vx + 10i = 5i + 10i = 15i
+ Source (+ at V2, - at a):
+                 Va = V2 - 4vx = 15i - 4(5i) = -5i
+ So:             i  = -Va / 5
+```
+
+Current into terminal a from the test source:
+
+```
+ I0 = i + Va/15
+    = -Va/5 + Va/15
+    = (-3Va + Va)/15
+    = -2Va/15
+
+ RTh = Va / I0 = Va / (-2Va/15) = -15/2 = -7.5 Ω
+```
+
+Final answer: `VTh = 0 V`, `RTh = -7.5 Ω`.
+
+```
+   a o-----[ -7.5 Ω ]-----+
+                          |
+   b o--------------------+
+```
+
+Points to note
+- A negative RTh is possible only when the circuit has a dependent source. It means the circuit supplies power instead of absorbing it.
+- If there is no independent source, `VTh` (and `IN`) is always 0; only `RTh` must be found.
+- Common mistake: removing the dependent source like an independent one. A dependent source must stay in the circuit while finding RTh.
+
+# Sensor Circuits & Automated Control Systems (2)
+
+## 1. Design and implement an automated street light control system. The system should ensure that the street lights remain off during the presence of sunlight and automatically turn on in the absence of sunlight (i.e., during nighttime or low ambient light conditions). *[DPDC Assistant Manager (ICT) 27.06.2025 CMPCT 1365 (ET: BUET)]*
+
+Answer: The system must turn the street light `off in daylight` and `on in darkness`, automatically. The sensing element is an `LDR` (Light Dependent Resistor), whose resistance falls when light falls on it.
+   ```
+      Bright light  ->  LDR resistance LOW   (about 1 k ohm)
+      Darkness      ->  LDR resistance HIGH  (about 1 M ohm)
+   ```
+
+   Block diagram
+   ```
+   Block diagram of the automatic street-light controller
+
+   +---------+    +-----------------+    +--------------------+
+   |   LDR   |--->| Voltage divider |--->| Comparator /       |
+   | sensor  |    | (LDR + R)       |    | Schmitt trigger    |
+   +---------+    +-----------------+    +--------------------+
+     light in       light -> voltage        voltage -> ON/OFF
+                                                     |
+                                                     v
+                                          +--------------------+
+                                          | Transistor driver  |
+                                          +--------------------+
+                                                     |
+                                                     v
+                                          +--------------------+
+                                          |       Relay        |  isolation
+                                          +--------------------+
+                                                     |
+                                                     v
+                                          +--------------------+
+                                          | Street lamp 220 V  |
+                                          +--------------------+
+
+   Daylight -> LDR resistance LOW  -> divider output HIGH -> comparator OFF -> lamp OFF
+   Darkness -> LDR resistance HIGH -> divider output LOW  -> comparator ON  -> lamp ON
+   ```
+
+   Circuit
+   ```
+           +5V
+            |
+           ###  LDR
+           ###
+            |
+            +-------------------|+\
+            |                   |  \  LM393
+           ###  R1 = 10k        |   >------+
+           ### (fixed)      +---|- /       |
+            |               |   |  /       |
+           GND              |   +-/        |
+                           ###              |
+                preset  ###  RV (threshold) |
+                           ###              |
+                           GND              |
+                                            v
+                                       +---/\/\/\--- base
+                                       |    1k        |
+                                       |             |<  Q1 (BC547)
+                                       |              |
+                                     (from            |
+                                  comparator)        +--- relay coil ---+5V (12V)
+                                                      |     with a flyback
+                                                     GND    diode across it
+
+      Relay contacts (NO) switch the 220 V mains to the street lamp.
+   ```
+
+   How it works: LDR and R1 form a divider whose junction voltage is HIGH in daylight (LDR resistance low) and LOW at night (LDR resistance high). The comparator compares this to a threshold set by preset RV — output LOW (Q1 off) in daylight, output HIGH (Q1 on) at night. Q1 energises the relay, closing its normally-open contacts to feed the lamp; at sunrise the process reverses and the lamp turns off.
+
+   Microcontroller version (Arduino)
+   ```c
+   const int LDR = A0;        // LDR divider output
+   const int RELAY = 8;       // relay drive pin
+   const int THRESHOLD = 400; // set by measurement at dusk
+
+   void setup() {
+       pinMode(RELAY, OUTPUT);
+   }
+
+   void loop() {
+       int light = analogRead(LDR);      // 0 = dark, 1023 = bright
+
+       if (light < THRESHOLD)
+           digitalWrite(RELAY, HIGH);    // dark  -> lamp ON
+       else
+           digitalWrite(RELAY, LOW);     // light -> lamp OFF
+
+       delay(1000);                      // check once per second
+   }
+   ```
+
+   Design points that earn marks
+   - `Hysteresis` (via a Schmitt trigger) prevents flicker at dusk as the light hovers near the threshold — e.g. turn on below 380, turn off above 420.
+   - A `flyback diode` across the relay coil protects the transistor from the inductive spike at switch-off.
+   - A short `delay` before acting avoids false triggers from a passing headlight or lightning.
+   - A `PIR motion sensor` can dim the lamp all night and brighten it only when someone approaches — the standard energy-saving design; an `SSR`/triac can replace the mechanical relay for silent, longer-life operation; and the mains side must stay `isolated` from the low-voltage side (which the relay/opto-triac provides).
+
+## 2. Which signal a sensor could to send the signal to microcontroller if the sensor finds any gas leakage point? *[JGTDSL Assistant Engineer (CSE) 08.10.2021 CMPCT 861 (ET: N/A)]*
+
+Answer: A gas sensor sends the microcontroller either an `analogue voltage` or a `digital HIGH/LOW`, depending on which output pin is used. Almost every gas sensor module — the `MQ` series is the standard — provides `both`.
+
+   The two output signals
+   ```
+      AO (analogue) : voltage that RISES with gas concentration, 0-5 V, read by the ADC — gives the actual level.
+      DO (digital)  : a single bit from an on-board LM393 comparator vs a preset threshold — usually ACTIVE LOW (LOW when gas is detected).
+   ```
+
+   How it works: the MQ-series sensor uses a heated `tin dioxide (SnO2)` element whose resistance is high in clean air and `falls` when a combustible gas (LPG, methane, CO) adsorbs on it; a load resistor converts that change to a voltage — no gas: high resistance, low AO, DO=HIGH; gas leak: low resistance, high AO, DO=LOW.
+
+   Connection
+   ```
+           MQ-6 / MQ-2 module            Microcontroller
+         +---------------+
+         | VCC           |----------------- 5 V
+         | GND           |----------------- GND
+         | AO  (analog)  |----------------- A0   (ADC input)
+         | DO  (digital) |----------------- D2   (interrupt-capable pin)
+         +---------------+
+   ```
+
+   Code
+   ```c
+   const int AO = A0, DO = 2, BUZZER = 8, VALVE = 9;
+   const int THRESHOLD = 300;         // set by calibration
+
+   void setup() {
+       pinMode(DO, INPUT);
+       pinMode(BUZZER, OUTPUT);
+       pinMode(VALVE, OUTPUT);
+       Serial.begin(9600);
+   }
+
+   void loop() {
+       int level = analogRead(AO);            // 0 to 1023, gas concentration
+       int alarm = digitalRead(DO);           // LOW when gas is detected
+
+       if (level > THRESHOLD || alarm == LOW) {
+           digitalWrite(BUZZER, HIGH);        // sound the alarm
+           digitalWrite(VALVE, HIGH);         // close the solenoid valve
+       } else {
+           digitalWrite(BUZZER, LOW);
+       }
+       delay(500);
+   }
+   ```
+
+   | Point | Analogue (AO) | Digital (DO) |
+   |---|---|---|
+   | Signal | Continuous voltage | Single bit, HIGH or LOW |
+   | Information | Actual concentration | Only "gas present / absent" |
+   | Threshold set by | Software, changeable | Hardware preset on the module |
+   | Can trigger an interrupt | No | Yes |
+   | Best for | Monitoring, graded alarms | Simple alarm, waking the MCU from sleep |
+
+   - Best practice: use `both` — wire `DO` to an interrupt so the microcontroller reacts instantly, and read `AO` to log concentration and distinguish a small leak from a dangerous one. MQ sensors need a `warm-up` (20 s to a few minutes), are `not gas-selective`, and drift with temperature/humidity — a real installation calibrates them or uses an industrial `4-20 mA` transmitter instead of a hobby module.
 
 # Electrical Machines (Motors & Alternators) (2)
 

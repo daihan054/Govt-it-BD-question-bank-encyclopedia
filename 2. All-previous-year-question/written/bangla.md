@@ -1,26 +1,26 @@
 <!-- TOC START -->
-**Table of Contents** — 6 subtopics · 148 questions
+**Table of Contents** — 6 subtopics · 169 questions
 
-- [বাংলা ব্যাকরণ ও সাহিত্য (65)](#বাংলা-ব্যাকরণ-ও-সাহিত্য-65)
-  - [বাংলা ব্যাকরণ (Bangla Grammar) (53)](#বাংলা-ব্যাকরণ-bangla-grammar-53)
-  - [বাংলা সাহিত্য (Bangla Literature) (12)](#বাংলা-সাহিত্য-bangla-literature-12)
-- [Focus Writing (43)](#focus-writing-43)
-  - [Essay & Composition Writing (31)](#essay--composition-writing-31)
+- [বাংলা ব্যাকরণ ও সাহিত্য (72)](#বাংলা-ব্যাকরণ-ও-সাহিত্য-72)
+  - [বাংলা ব্যাকরণ (Bangla Grammar) (56)](#বাংলা-ব্যাকরণ-bangla-grammar-56)
+  - [বাংলা সাহিত্য (Bangla Literature) (16)](#বাংলা-সাহিত্য-bangla-literature-16)
+- [Focus Writing (52)](#focus-writing-52)
+  - [Essay & Composition Writing (40)](#essay--composition-writing-40)
   - [General Knowledge (Bangladesh Facts) (8)](#general-knowledge-bangladesh-facts-8)
   - [Reading Comprehension (Bangla Passage) (2)](#reading-comprehension-bangla-passage-2)
   - [Translation (2)](#translation-2)
-- [Translation (20)](#translation-20)
+- [Translation (24)](#translation-24)
 - [পত্র লিখন (8)](#পত্র-লিখন-8)
 - [সারমর্ম / সারাংশ (7)](#সারমর্ম--সারাংশ-7)
-- [এক কথায় প্রকাশ (One Word Substitution) (5)](#এক-কথায়-প্রকাশ-one-word-substitution-5)
+- [এক কথায় প্রকাশ (One Word Substitution) (6)](#এক-কথায়-প্রকাশ-one-word-substitution-6)
 
 <!-- TOC END -->
 
 ---
 
-## বাংলা ব্যাকরণ ও সাহিত্য (65)
+## বাংলা ব্যাকরণ ও সাহিত্য (72)
 
-### বাংলা ব্যাকরণ (Bangla Grammar) (53)
+### বাংলা ব্যাকরণ (Bangla Grammar) (56)
 
 1. **নিচের প্রশ্নগুলোর উত্তর লিখুন:** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1463 (ET: N/A)]*
 (ক) উপস্বর্গাত্নক ধাতুর সংজ্ঞা লিখুন।
@@ -145,7 +145,13 @@
 
 53. **ঘ. সমার্থক শব্দ লিখুন (২টি করে): পৃথিবী, সমুদ্র, সূর্য, চাঁদ** *[BPSC Assistant Programmer 08-12-2026]*
 
-### বাংলা সাহিত্য (Bangla Literature) (12)
+54. **“মুমুক্ষু” শব্দের সঠিক বানান কোনটি?** *[BKKB Assistant Programmer 21.08.2026]*
+
+55. **বাংলা ব্যঞ্জনবর্ণে মাত্রাহীন বর্ণ কয়টি?** *[BKKB Assistant Programmer 21.08.2026]*
+
+56. **ভাষার মৌলিক অংশ কয়টি?** *[BKKB Assistant Programmer 21.08.2026]*
+
+### বাংলা সাহিত্য (Bangla Literature) (16)
 
 1. **রক্তাক্ত প্রান্তরের রচয়িতা কে এবং এর প্রেক্ষাপট কি?** *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 402 (ET: BUET)]*
 
@@ -173,9 +179,17 @@
 
 **৫ টা ম্যাথ, বাংলা ব্যাকরণ, অনুবাদ ইত্যাদি।** *[BRiCM Assistant Maintenance Engineer 24.02.2025 BTBX 42 (ET: BRiCM)]*
 
-## Focus Writing (43)
+13. **“রক্তকরবী” কী?** *[BKKB Assistant Programmer 21.08.2026]*
 
-### Essay & Composition Writing (31)
+14. **চর্যাপদ কবে আবিষ্কৃত হয়?** *[BKKB Assistant Programmer 21.08.2026]*
+
+15. **ময়মনসিংহ গীতিকার সংকলক কে?** *[BKKB Assistant Programmer 21.08.2026]*
+
+16. **মধুসূদনের সাথে কোন নদীটি জড়িত?** *[BKKB Assistant Programmer 21.08.2026]*
+
+## Focus Writing (52)
+
+### Essay & Composition Writing (40)
 
 1. **তথ্য ও প্রযুক্তির ব্যবহারে সচেতনতা বৃদ্ধি ও করণীয়। (১৫ নম্বর)** *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
@@ -239,6 +253,79 @@
 
 31. **প্রবন্ধ লিখুন: বাংলাদেশে কারিগরি শিক্ষার সমস্যা ও সম্ভাবনা** *[BPSC Assistant Programmer 08-12-2026]*
 
+32. **Focus Writing in Bangla: “বাংলাদেশের ব্যাংকিং খাতে খেলাপি ঋণ: কারণ, প্রভাব ও উত্তরণের উপায়”** *[Officer (IT) 31 Jul 2026 (ET: N/A)]*
+
+33. **Bangla focus: নারী উদ্যোক্তা উন্নয়নে সামাজিক যোগাযোগ মাধমের ভূমিকা** *[Sonali Bank Assistant Database Administrator 09.01.2026]*
+
+34. **Write an Essay in Bangla: দুর্নীতিমুক্ত দেশ গঠনে যুবসমাজের ভূমিকা** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
+
+35. **জলবায়ু পরিবর্তন ও বাংলাদেশে এর প্রভাব** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 (ET: N/A)]*
+
+   Role of Information Technology (IT) in the Banking Sector.
+
+36. **1. Social media পড়াশোনায় সাহায্য নাকি ক্ষতি করেছে।** *[RAKUB Assistant Network Engineer 05-06-2026]*
+
+37. **1. Focus writing in Bangla: তথ্য প্রযুক্তির যথাযথ ব্যবহারে সচেতনতা বৃদ্ধিতে করণীয় 15** *[Combined Bank Assistant Network Engineer 16-10-2026]*
+
+      2. Focus writing in English: Data security challenges in banks and protection guidelines 15
+      3. Write only the correct answers. 10
+         A. How many basic pillars does the Constitution of Bangladesh have?
+         B. Which agreement led to an end of the First World War?
+         C. Roscosmos is the aerospace agency of which country?
+         D. The Durand Line is the border between which two countries?
+         E. COP30 was held in which continent?
+         F. Which is the first paperless city in the world?
+         G. What is the name of China's commercial aircraft manufacturer?
+         H. Where is the Shat Gombuj Mosque located?
+         I. How many foreign banks currently operate in Bangladesh?
+         J. In relation to product export, what does DPP stand for?
+
+38. **1. Write an Essay in Bangla: যুক্তরাষ্ট্র ও ইরান উত্তেজনা ও সম্ভাব্য নতুন কৌশল** *[Senior Officer (IT) (Job ID: 10225) 22.05.2026 (ET: N/A)]*
+
+      2. Write an Essay in English: The impact of gig economy in Bangladesh.
+      3. Translate Into English:
+      সুষ্ঠু খাবার গ্রহণ একটি উন্নত জীবন যাপন বজায় রাখার জন্য অত্যন্ত গুরুত্বপূর্ণ।কাঁচা ফলমূল ও শাক সবজি শুধু প্রয়োজনীয় পুষ্টি সরবরাহ করে না, আমাদের সামগ্রিক শক্তি বৃদ্ধি করে। পূর্ণ শস্য দীর্ঘ মেয়াদে শক্তি যোগায় এবং শারীরিক সহনশীলতা ও বিপাকীয় ব্যবস্থার উন্নতি করে। পর্যাপ্ত পানি পান সক্রিয় ও দূর রাখে। সর্বোপরি সুষম খাদ্যাভাস দীর্ঘস্থায়ী সুস্থতা নিশ্চিত করে। দীর্ঘমেয়াদের রোগ প্রতিরোধে সহায়তা করে।
+      4. Translate into Bangla:
+      Studying abroad can feel very different at first. The food tastes unusual compared to home. People speak quickly, and it is hard to follow. Customs and traditions may seem confusing. Over time, these challenges become learning experiences.
+      5. General Knowledge (Write only the correct answer. Do not write the whole sentence):
+      A. Where was the Samatatia Jampadda located?
+      B. How many amendments have been made to the Constitution of Bangladesh so far?
+      C. Which African country is currently experiencing a famine?
+      D. Which five countries officially joined BRICS during its historic expansion?
+      E. In which year did the Bangladesh cricket team win their first Test series against Pakistan?
+
+39. **1. Write an Essay in Bangla: শিক্ষাক্ষেত্রে কৃত্রিম বুদ্ধিমত্তার ভূমিকা।** *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
+
+      2. Write an Essay in English: Current Status of Bangladesh in Sustainable Development Goals
+      3. Translate Into English:
+      বৃক্ষরোপণ আমাদের পরিবেশের ভারসাম্য রক্ষায় এবং জীবন বাঁচাতে অপরিহার্য ভূমিকা পালন করে। গাছ বাতাস থেকে ক্ষতিকারক কার্বন ডাই-অক্সাইড গ্রহণ করে আমাদের বেঁচে থাকার জন্য প্রয়োজনীয় অক্সিজেন সরবরাহ করে। এছাড়া বৃক্ষ মাটির ক্ষয়রোধ করে, অতিবৃষ্টি ও খরার হাত থেকে প্রকৃতিকে রক্ষা করে এবং আমাদের খাদ্য ও ওষুধের জোগান দেয়। বৈশ্বিক উষ্ণায়ন ও জলবায়ু পরিবর্তনের ঝুঁকি কমাতে অধিক পরিমাণে গাছ লাগানোর কোনো বিকল্প নেই। তাই একটি সবুজ ও নিরাপদ পৃথিবী গড়তে আমাদের প্রত্যেকের উচিত পরিকল্পিতভাবে নিয়মিত বৃক্ষরোপণ করা।
+      4. Translate into Bangla:
+      Silicon Valley, located in the southern part of the San Francisco Bay Area, is the world's premier hub for high-tech innovation and social media. The region earned its name from the large number of silicon chip innovators and manufacturers that originally settled there in the mid-20th century. Today, it serves as the global headquarters for tech giants like Apple, Google, and Meta, as well as thousands of ambitious startups. Its unique ecosystem is driven by a powerful combination of venture capital, world-class research universities like Stanford, and a culture that embraces risk-taking. As a result, Silicon Valley continues to be the epicenter of breakthroughs in software, biotechnology, and artificial intelligence that reshape global society.
+      5. General Knowledge (Write only the correct answer. Do not write the whole sentence):
+      A. From which country does Bangladesh import the highest amount of LNG?
+      B. What is the name of the film based on martyr Abu Sayeed in the July mass uprising 2024?
+      C. What is the name of the first political party of the Chittagong Hill Tracts?
+      D. How many types of local government institutions currently exist in Bangladesh?
+      E. How many teams participated in the ICC T20 World Cup 2026?
+      F. Which award was conferred upon footballer Rituparna Chakma for her contribution to women's empowerment in sports?
+      G. What is the meaning of the term "Demarche"?
+      H. Which country ranked first in the World Happiness Index 2026?
+      I. Who is the youngest Prime Minister in the history of India?
+      J. Between which two Asian countries has 'Panda Diplomacy' recently ended?
+
+40. **1. সামগ্রিক প্রবৃদ্ধিতে বহুমুখি অর্থনীতির ভুমিকা।** *[Combined Bank Senior Officer (IT) 31.01.2022]*
+
+      2. Bangladesh and UN Peace-keeping
+      3. B2E Translation
+      4. E2B Translation
+      5. GK
+
+      1. When Bangabandhu satellite was launch?
+      2. Location of Niagara Falls
+      3. Golden crescent countries.
+      4. One city two towns in BD.
+      5. Ibn Battuta was from which country.
+
 ### General Knowledge (Bangladesh Facts) (8)
 
 1. **বাংলাদেশের দীর্ঘতম নদী কোনটি?** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 CMPCT 441 (ET: JOCL)]*
@@ -272,7 +359,7 @@
 2. **Translation [Bangla to English]** *[CMPCT 523]*
 মুক্তিযুদ্ধের ফল সরূপ নীতিগত ভিত্তিতে ব্যাংক খাতের প্রতিষ্ঠানসমূহ জাতীয়করণ করা হয় ১৯৭২ সালে। এ সময়ে ব্যাংক খাতের প্রতিষ্ঠান ও বেসরকারি শেয়ার কেটে নিয়ে সাঙ্গভাবে অর্থনীতির রপ্তানির প্রয়োজনে শিক্ষিতদের নিয়ে একটি প্রস্তাবনার উপর ভিত্তি করে বাংলাদেশ অর্থনৈতিক পুনর্গঠনের মধ্য দিয়ে মৌলিক চাহিদাগুলো মেটাতে একটি সরকার গঠন করে। বাস্তবতায়, জাতীয়করণ কার্যক্রমের আগে ও পরে ব্যাংক ও শিল্পখাতের মধ্যে যথার্থভাবে তত্ব না দেয়ার অবস্থান ছিল। এ অবস্থায় সময়ের বড় একটি ফ্যাক্টর সরকারপ্রধান অর্থে মুক্তিযুদ্ধ ছিল।
 
-## Translation (20)
+## Translation (24)
 
 1. Translate the following passage into Bangla:
 "The boy found a lost wallet on his way to school. Instead of keeping it, he looked for the owner and returned it. The owner, impressed by his honesty, offered him a reward. The boy politely refused, saying that honesty is its own reward." *[Officer (IT) 31 Jul 2026 bscs 01 (ET: N/A)]*
@@ -303,7 +390,7 @@ Words have a lot of power. They can help or hint, bless or curse. Unkind words d
 11. **Translate the following passage into Bangla:** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
 “He decided to pull out of the agreement at the eleventh hour. This sudden move took everyone by surprise and put the entire project at stake. Had he informed the team beforehand, we could have easily made alternative arrangements. Now, we are left with no other choice but to start everything from scratch. It just goes to show that you cannot always take people at their word.”
 
-12. **Translate English to Bangla:** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CMPCT 559 (ET: BIBM)]*
+12. **Translate English to Bangla:** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CMPCT 559 (ET: BIBM)], [RAKUB Assistant Network System Engineer 03.11.2023 (ET: BIBM)]*
 
 13. **Translation (English to Bangla)**
     > Global investment in green economy-related..........
@@ -326,6 +413,25 @@ Honoring three medical scientists with the Nobel Medicine Prize 2020 for their h
 
 20. **বাংলায় অনুবাদ করুন:** *[BPSC Assistant Programmer 08-12-2026]*
 > For your mental health, you have to control your emotions. Without controlling your emotions, you cannot enjoy good mental health. You have to have patience and respect for other people's feeling, without having patience you cannot work properly.
+
+21. **Translate the following sentences into correct and meaningful Bangla. (10)** *[Combined Bank Assistant Engineer (IT) / AME 24.01.2026]*
+   a) Empty vessels sound much.
+   b) Customers are encouraged to use online banking services to reduce transaction time and operational costs.
+   c) The bank has decided to waive the service charge.
+   d) The project is still in its nascent stage
+   e) True greatness lies not in power, but in humility and moral integrity
+
+22. **Translate into Bangla:** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
+
+   From the Aman paddy season to the current winter vegetable cultivation, farmers in many districts have been unable to purchase fertilizers at government-fixed prices. Farmers and government officials allege that dishonest traders are exploiting an "artificial crisis," particularly for non-urea fertilizers, making extra profit. Potato farmers in northern districts are among the worst affected. In many districts, farmers reported paying Tk 200–Tk 600 more per 50kg sack than the government rates for non-urea fertilizers. In response, local administration seized around 12,000 sacks of illegally stockpiled fertilizer.
+
+23. **Translation : English to Bangla (10 Marks)** *[Combined Bank Senior Officer (IT) 17.10.2025]*
+
+   The ongoing war in Gaza has created a serious humanitarian crisis. Continuous bombing and fighting have destroyed thousands of houses, hospitals, and schools. Many innocent people have lost their homes and are living without enough food, clean water, or medicine. Children and women are suffering the most because they have no protection and very little help. Aid workers say that the situation in Gaza is getting worse every day and people may soon face starvation and disease. The Gaza war has become a tragedy that affects the whole world. It shows how war destroys not only buildings but also hope and humanity.
+
+24. **2) Translate into Bangla:** *[Bangladesh Bank Data Entry Operator (IT) 2020 (ET: N/A)]*
+
+   The outbreak of coronavirus in China has caused great concerns around the world including in Bangladesh. As the Wuhan virus cases have been detected in places as far as Australia and the US. those living in the neighborhood have reasons to be more concerned, given the frequent air travel that increase chances of spreading dangerous pathogens. A lot of Bangladeshis, especially businessmen, travel to China and the Chinese nationals visit Bangladesh on a regular basis. So it is essential to deal with this issue with seriousness. There should be proper surveillance at the airports and also other entry points. People need to be advised to remain alert about spread of coronavirus the way some other countries are facing it so far.
 
 ## পত্র লিখন (8)
 
@@ -400,7 +506,7 @@ Honoring three medical scientists with the Nobel Medicine Prize 2020 for their h
 > প্রীতি ও প্রেমের পুণ্য বাঁধনে যবে মিলি পরস্পরে,
 > স্বর্গ আসিয়া দাঁড়ায় তখন আমাদেরি কুঁড়ে ঘরে।
 
-## এক কথায় প্রকাশ (One Word Substitution) (5)
+## এক কথায় প্রকাশ (One Word Substitution) (6)
 
 1. **এক কথায় প্রকাশ: ৫ টি?** *[BREB Assistant Programmer (AP) 21.02.2025 CMPCT 1336 (ET: N/A)]*
 
@@ -411,3 +517,6 @@ Honoring three medical scientists with the Nobel Medicine Prize 2020 for their h
 4. **এক কথায় প্রকাশ: (ক) অল্প অল্প ব্যথা। (খ) যা পূর্বে কখনো দেখা যায়নি। (গ) যার সর্বস্ব হারিয়ে গেছে। (ঘ) পরকে পালন করে যে।** *[BOF Assistant Programmer 2022 CMPCT 735 (ET: MIST)]*
 
 5. **এক কথায় প্রকাশ করুন। (ক) অকাল জাত কুসমান্ড (খ) অগ্র-পশ্চাত না ভেবে কাজ করে যে** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CMPCT 923 (ET: N/A)]*
+
+6. **এক কথায় প্রকাশ করো: (ক) যা অতিক্রম করা যায় না** *[BREB Assistant Programmer 21.12.2025 (ET: BREB)]*
+   (খ) দমন করা কষ্টকর যাকে

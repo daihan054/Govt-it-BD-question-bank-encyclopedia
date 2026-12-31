@@ -10063,7 +10063,7 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    </blockquote>
    </details>
 
-6. **Count to infinity is a problem associated with** *[NPU PreliAna 473]*  
+6. **Count to infinity is a problem associated with** *[NPU PreliAna 473], [Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021]*  
    (a) link state routing protocol  
    (b) distance vector routing protocol  
    (c) DNS while resolving host name  

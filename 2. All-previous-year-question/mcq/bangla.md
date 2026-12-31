@@ -1,18 +1,18 @@
 <!-- TOC START -->
-**Table of Contents** — 9 subtopics · 381 questions
+**Table of Contents** — 9 subtopics · 403 questions
 
-- [বাংলা ব্যাকরণ (192)](#বাংলা-ব্যাকরণ-192)
-  - [শব্দ গঠন, শ্রেণি ও উৎস (Word Formation, Classification & Origin) (46)](#শব্দ-গঠন-শ্রেণি-ও-উৎস-word-formation-classification--origin-46)
-  - [শব্দার্থ, সমার্থক ও বিপরীত শব্দ (Word Meaning, Synonyms & Antonyms) (36)](#শব্দার্থ-সমার্থক-ও-বিপরীত-শব্দ-word-meaning-synonyms--antonyms-36)
-  - [ধ্বনিতত্ত্ব ও ভাষার মৌলিক উপাদান (Phonetics & Language Fundamentals) (30)](#ধ্বনিতত্ত্ব-ও-ভাষার-মৌলিক-উপাদান-phonetics--language-fundamentals-30)
+- [বাংলা ব্যাকরণ (204)](#বাংলা-ব্যাকরণ-204)
+  - [শব্দ গঠন, শ্রেণি ও উৎস (Word Formation, Classification & Origin) (47)](#শব্দ-গঠন-শ্রেণি-ও-উৎস-word-formation-classification--origin-47)
+  - [শব্দার্থ, সমার্থক ও বিপরীত শব্দ (Word Meaning, Synonyms & Antonyms) (40)](#শব্দার্থ-সমার্থক-ও-বিপরীত-শব্দ-word-meaning-synonyms--antonyms-40)
+  - [ধ্বনিতত্ত্ব ও ভাষার মৌলিক উপাদান (Phonetics & Language Fundamentals) (31)](#ধ্বনিতত্ত্ব-ও-ভাষার-মৌলিক-উপাদান-phonetics--language-fundamentals-31)
   - [বাক্য ও বাক্যতত্ত্ব (Sentence Structure & Syntax) (20)](#বাক্য-ও-বাক্যতত্ত্ব-sentence-structure--syntax-20)
-  - [বানান ও শুদ্ধিকরণ (17)](#বানান-ও-শুদ্ধিকরণ-17)
-  - [সমাস (17)](#সমাস-17)
-  - [সন্ধি ও বিচ্ছেদ (14)](#সন্ধি-ও-বিচ্ছেদ-14)
+  - [বানান ও শুদ্ধিকরণ (20)](#বানান-ও-শুদ্ধিকরণ-20)
+  - [সমাস (19)](#সমাস-19)
+  - [সন্ধি ও বিচ্ছেদ (15)](#সন্ধি-ও-বিচ্ছেদ-15)
   - [কারক ও বিভক্তি (12)](#কারক-ও-বিভক্তি-12)
-- [বাংলা সাহিত্য (140)](#বাংলা-সাহিত্য-140)
-- [বাগধারা ও প্রবাদ (22)](#বাগধারা-ও-প্রবাদ-22)
-- [এক কথায় প্রকাশ (11)](#এক-কথায়-প্রকাশ-11)
+- [বাংলা সাহিত্য (144)](#বাংলা-সাহিত্য-144)
+- [বাগধারা ও প্রবাদ (27)](#বাগধারা-ও-প্রবাদ-27)
+- [এক কথায় প্রকাশ (12)](#এক-কথায়-প্রকাশ-12)
 - [বাংলা ভাষা বিষয়ক তথ্য (6)](#বাংলা-ভাষা-বিষয়ক-তথ্য-6)
 - [সন্ধি ও বিচ্ছেদ (3)](#সন্ধি-ও-বিচ্ছেদ-3)
 - [কারক ও বিভক্তি (3)](#কারক-ও-বিভক্তি-3)
@@ -23,9 +23,9 @@
 
 ---
 
-## বাংলা ব্যাকরণ (192)
+## বাংলা ব্যাকরণ (204)
 
-### শব্দ গঠন, শ্রেণি ও উৎস (Word Formation, Classification & Origin) (46)
+### শব্দ গঠন, শ্রেণি ও উৎস (Word Formation, Classification & Origin) (47)
 
 1. **নিচের কোনটি মূল ভাষার অনুসরণে বহুবচন?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
    ক. সাহেবান  
@@ -298,7 +298,13 @@
    (c) আজড়  
    (d) আজাচিত
 
-### শব্দার্থ, সমার্থক ও বিপরীত শব্দ (Word Meaning, Synonyms & Antonyms) (36)
+47. **সে এখন যাবে না। - এই বাক্যে 'না' কোন পদ?** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) বিশেষণ  
+   B) অব্যয়  
+   C) ক্রিয়াবিশেষণ  
+   D) অনুসর্গ
+
+### শব্দার্থ, সমার্থক ও বিপরীত শব্দ (Word Meaning, Synonyms & Antonyms) (40)
 
 1. **'কপর্দকহীন' অর্থ-** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 BTBX 46 (ET: BUET)]*
    ক. বোকা
@@ -503,7 +509,31 @@
    (c) বিহঙ্গ  
    (d) অহি
 
-### ধ্বনিতত্ত্ব ও ভাষার মৌলিক উপাদান (Phonetics & Language Fundamentals) (30)
+37. **অগ্নি'র সমার্থক শব্দ নয় কোনটি?** *[Combined Bank Officer (IT) 27.07.2026 (ET: BIBM)]*  
+   A) অনল  
+   B) পাবক  
+   C) হুতাশন  
+   D) অম্বর
+
+38. **নদী' শব্দের সমার্থক শব্দ কোনটি?** *[Combined Bank Senior Officer (IT) 25.07.2026]*  
+   A) সলিল  
+   B) তটিনী  
+   C) বারিধি  
+   D) মরু
+
+39. **সংশয়'-এর বিপরীত শব্দ কোনটি?** *[Combined Bank Senior Officer (IT) 25.07.2026]*  
+   A) সন্দেহ  
+   B) প্রত্যয়  
+   C) অবিশ্বাস  
+   D) দ্বিধা
+
+40. **প্রত্যয়'-এর বিপরীত শব্দ কী?** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) উপচয়  
+   B) অপচয়  
+   C) সংশয়  
+   D) সন্দেহ
+
+### ধ্বনিতত্ত্ব ও ভাষার মৌলিক উপাদান (Phonetics & Language Fundamentals) (31)
 
 1. **নিচের কোনটি বাগযন্ত্রের সাহায্যে উচ্চারিত হয়?** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 9 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 NPU PreliAna 890], [Combined Bank Senior Officer (IT) 04.10.2024 BTBX 492 (ET: ANZA)]*  
    (a) শব্দ  
@@ -587,7 +617,7 @@
    (d) ঐ, ঔ  
    **Ans: d**
 
-15. **ভাষার মূল উপাদান কী?** *[BPSC Instructor 31.10.2022 CMPCT 67 (ET: N/A)]*  
+15. **ভাষার মূল উপাদান কী?** *[BPSC Instructor 31.10.2022 CMPCT 67 (ET: N/A)], [Combined Bank Senior Officer (IT) 25.07.2026]*  
    (ক) বর্ণ  
    (খ) ধ্বনি  
    (গ) শব্দ  
@@ -618,7 +648,7 @@
    (গ) ই, ও  
    (ঘ) ঐ, ঔ
 
-20. **‘তীক্ষ্ণ’ শব্দের যুক্তব্যঞ্জনের সঠিক বিশ্লেষণ কোনটি?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 121 (ET: N/A)]*  
+20. **‘তীক্ষ্ণ’ শব্দের যুক্তব্যঞ্জনের সঠিক বিশ্লেষণ কোনটি?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 121 (ET: N/A)], [Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
    a. ক+ষঞ্চ  
    b. ক্+ষ্ণ+ন  
    c. ক্+ষ+ম  
@@ -683,6 +713,12 @@
    (b) রাত্রি > রাইত  
    (c) দেশি > দিশি  
    (d) হস্ত > হত্তব
+
+31. **ন্যূনতম' শব্দের উচ্চারণ—** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) নুনোতমো  
+   B) নুনুনোতমো  
+   C) নুনোতম  
+   D) কোনোটিই নয়
 
 ### বাক্য ও বাক্যতত্ত্ব (Sentence Structure & Syntax) (20)
 
@@ -846,7 +882,7 @@
    (c) বিস্ময়সূচক, দাঁড়ি  
    (d) বিস্ময়সূচক, বিস্ময়সূচক
 
-### বানান ও শুদ্ধিকরণ (17)
+### বানান ও শুদ্ধিকরণ (20)
 
 1. **কোনটি শুদ্ধ?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) উপরোক্ত  
@@ -945,7 +981,25 @@
    (গ) আষাঢ়  
    (ঘ) আষাঢ়
 
-### সমাস (17)
+18. **মুমূর্ষু' শব্দের সঠিক বানান কোনটি?** *[Combined Bank Officer (IT) 27.07.2026 (ET: BIBM)]*  
+   A) মুমুর্ষু  
+   B) মুমূর্ষু  
+   C) মুমুষু  
+   D) মুমুরশু
+
+19. **নিচের কোনটি সঠিক বানান?** *[Combined Bank Senior Officer (IT) 25.07.2026]*  
+   A) মুহুর্মুহু  
+   B) মুহূর্মূহূ  
+   C) মুহুরমুহু  
+   D) মুহূর মুহূ
+
+20. **শুদ্ধ বানান গুচ্ছ—** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) পরিষ্কার, পুরস্কার  
+   B) বিকৃত, বিক্রীত  
+   C) স্বীকার, শীক্ষার  
+   D) ধরণ, ধারনা
+
+### সমাস (19)
 
 1. **তৎপুরুষ সমাসের উদাহরণ কোনটি?** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 9 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 NPU PreliAna 890], [Combined Bank Senior Officer (IT) 04.10.2024 BTBX 492 (ET: ANZA)]*  
    (a) বি-ভাত  
@@ -999,7 +1053,7 @@
    (গ) চৌরাস্তা  
    (ঘ) বাচস্পতি
 
-11. **‘কানে-কলম’ কোন সমাসের উদাহরণ?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 121 (ET: N/A)]*  
+11. **‘কানে-কলম’ কোন সমাসের উদাহরণ?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 121 (ET: N/A)], [Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
    a. উপপদ তৎপুরুষ  
    b. অলুক দ্বন্দ্ব  
    c. প্রত্যয়ান্ত বহুব্রীহি  
@@ -1041,7 +1095,19 @@
    (গ) সস্ত্রীক  
    (ঘ) গায়ে হলুদ
 
-### সন্ধি ও বিচ্ছেদ (14)
+18. **নীলপদ্ম' কোন সমাসের উদাহরণ?** *[Combined Bank Officer (IT) 27.07.2026 (ET: BIBM)]*  
+   A) কর্মধারয়  
+   B) দ্বন্দ্ব  
+   C) তৎপুরুষ  
+   D) বহুব্রীহি
+
+19. **সমাস' শব্দের অর্থ কী?** *[Combined Bank Senior Officer (IT) 25.07.2026]*  
+   A) মিলন  
+   B) সংক্ষেপ  
+   C) সমীপ  
+   D) সম্প্রসারণ
+
+### সন্ধি ও বিচ্ছেদ (15)
 
 1. **'গীতাঞ্জলি' কোন সন্ধির উদাহরণ?** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 9 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 NPU PreliAna 890], [Combined Bank Senior Officer (IT) 04.10.2024 BTBX 492 (ET: ANZA)]*  
    (a) সংস্কৃতি স্বরসন্ধি  
@@ -1120,6 +1186,12 @@
    (গ) বাক্য তত্ত্ব  
    (ঘ) বাগার্থ তত্ত্ব
 
+15. **রত্নাকর' শব্দের সন্ধি কোনটি?** *[Combined Bank Senior Officer (IT) 25.07.2026]*  
+   A) রত্ন + আকর  
+   B) রতন + আকর  
+   C) রত্ন + কর  
+   D) রত্না + আকর
+
 ### কারক ও বিভক্তি (12)
 
 1. **'আপন পাঠেতে করহ নিবেশ', বাক্যে 'পাঠাতে' শব্দটি কোন কারকে কোন বিভক্তি?** *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 18 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 BTBX 341 (ET: ANZA)]*  
@@ -1192,7 +1264,7 @@
    (c) অধিকরণে পঞ্চমী  
    (d) কর্মে সপ্তমী
 
-## বাংলা সাহিত্য (140)
+## বাংলা সাহিত্য (144)
 
 1. **কোন কবিকে 'নির্জনতার কবি' বলা হয়?** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 9 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 NPU PreliAna 890], [Combined Bank Senior Officer (IT) 04.10.2024 BTBX 492 (ET: ANZA)]*  
    (a) বুদ্ধদেব বসু  
@@ -1473,7 +1545,7 @@
 49. **কাজী নজরুল ইসলাম সম্পাদিত সাহিত্য পত্রিকা কোনটি?** *[BREB Assistant Programmer 2023 CMPCT 33 (ET: N/A)]*  
    **Ans:** ধূমকেতু
 
-50. **বাংলা সাহিত্যের প্রথম মুসলিম কবি কে?** *[BREB Assistant Programmer 2023 CMPCT 33 (ET: N/A)]*  
+50. **বাংলা সাহিত্যের প্রথম মুসলিম কবি কে?** *[BREB Assistant Programmer 2023 CMPCT 33 (ET: N/A)], [BKKB Assistant Programmer 21.08.2026]*  
    **Ans:** শাহ মুহম্মদ সগীর
 
 51. **চাচা কাহিনীর লেখক কে?** *[BREB Assistant Programmer 2023 CMPCT 33 (ET: N/A)]*  
@@ -2019,7 +2091,31 @@
    (c) সময় অসময়ের বৃত্তান্ত  
    (d) চিহ্ন
 
-## বাগধারা ও প্রবাদ (22)
+141. **কবর' কবিতার রচয়িতা কে?** *[Combined Bank Officer (IT) 27.07.2026 (ET: BIBM)]*  
+   A) জসীমউদ্দীন  
+   B) কাজী নজরুল ইসলাম  
+   C) রবীন্দ্রনাথ ঠাকুর  
+   D) জীবনানন্দ দাশ
+
+142. **কবর' নাটকের রচয়িতা কে?** *[Combined Bank Senior Officer (IT) 25.07.2026]*  
+   A) জসীমউদ্দীন  
+   B) মুনীর চৌধুরী  
+   C) সৈয়দ শামসুল হক  
+   D) শওকত ওসমান
+
+143. **কাজী নজরুল ইসলামের প্রথম কাব্যগ্রন্থ কোনটি?** *[Combined Bank Senior Officer (IT) 25.07.2026]*  
+   A) অগ্নিবীণা  
+   B) বিষের বাঁশী  
+   C) সর্বহারা  
+   D) সঞ্চিতা
+
+144. **রবীন্দ্রনাথ ঠাকুর কত সালে নোবেল পুরস্কার লাভ করেন?** *[Officer (IT) 31 Jul 2026 (ET: BIBM)]*  
+   A) 1911  
+   B) 1912  
+   C) 1913  
+   D) 1914
+
+## বাগধারা ও প্রবাদ (27)
 
 1. **"ইতর-বিশেষ" বলতে বুঝায়?** *[Combined Bank Senior Officer (ICT) 17.05.2024 CMPCT 405 (ET: ANZA)]*  
    ক. দুর্বৃত্ত  
@@ -2148,7 +2244,37 @@
    (c) চেনা বামুনের পৈতা লাগে না  
    (d) উলুবনে মুক্তা ছড়ানো
 
-## এক কথায় প্রকাশ (11)
+23. **আষাঢ়ে গল্প' বাগধারাটির অর্থ কী?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+   A) অসম্ভব গল্প  
+   B) আষাঢ় মাসের গল্প  
+   C) বড় গল্প  
+   D) উপন্যাস
+
+24. **অরণ্যে রোদন' বাগধারার অর্থ কী?** *[Combined Bank Officer (IT) 27.07.2026 (ET: BIBM)]*  
+   A) নির্জনে কান্না করা  
+   B) বৃথা আবেদন করা  
+   C) জঙ্গলে বসবাস করা  
+   D) উচ্চস্বরে কথা বলা
+
+25. **অর্ধচন্দ্র' বাগধারার অর্থ কী?** *[Combined Bank Senior Officer (IT) 25.07.2026]*  
+   A) সম্মান করা  
+   B) গলাধাক্কা দেওয়া  
+   C) তিরস্কার করা  
+   D) আঘাত করা
+
+26. **অক্কা পাওয়া' বাগধারায় ফারসি 'অক্কা' শব্দের অর্থ কী?** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) প্রভু  
+   B) মৃত্যু  
+   C) বেহেশত  
+   D) আত্মা
+
+27. **Empty vessels sound much—এর সঠিক বঙ্গানুবাদ কোনটি?** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) যত কথা তত কাজ।  
+   B) অসারের তর্জন গর্জনই সার।  
+   C) মুখে বুলি লম্বা, কাজে অষ্টরম্ভা।  
+   D) এক মাঘে শীত যায় না।
+
+## এক কথায় প্রকাশ (12)
 
 1. **‘যা নিবারণ করা যায় না’-এক কথায় কী বলে?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) দুর্নিবার  
@@ -2195,7 +2321,7 @@
 8. **এককথায় প্রকাশ করুন: যে ভবিষ্যৎ না ভেবে কাজ করে:** *[RPGCL Assistant Engineer 2022 CMPCT 37 (ET: MIST)]*  
    **Ans:** অবিমৃষ্যকারী
 
-9. **এক কথায় প্রকাশ করুন: অক্ষির অভিমুখে—** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 121 (ET: N/A)]*  
+9. **এক কথায় প্রকাশ করুন: অক্ষির অভিমুখে—** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 121 (ET: N/A)], [Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
    a. প্রত্যক্ষ  
    b. পরোক্ষ  
    c. সমক্ষ  
@@ -2212,6 +2338,12 @@
    (b) কৃতবিদ্য  
    (c) কৃতবিদ্যান  
    (d) কৃতবিদ্দান
+
+12. **কর্মে যার ক্লান্তি নাই—এক কথায় কী বলে?** *[Combined Bank Senior Officer (IT) 25.07.2026]*  
+   A) অক্লান্তকর্মী  
+   B) কর্মঠ  
+   C) নিরলস  
+   D) ক্লান্তিহীন
 
 ## বাংলা ভাষা বিষয়ক তথ্য (6)
 

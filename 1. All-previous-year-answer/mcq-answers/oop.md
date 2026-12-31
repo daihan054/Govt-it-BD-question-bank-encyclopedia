@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 150 questions
+**Table of Contents** — 7 subtopics · 151 questions
 
 - [Java Programming (59)](#java-programming-59)
 - [Polymorphism & Overloading (25)](#polymorphism--overloading-25)
@@ -7,7 +7,7 @@
   - [Abstract Classes (3)](#abstract-classes-3)
   - [Destructors (2)](#destructors-2)
 - [OOP Concepts & Principles (23)](#oop-concepts--principles-23)
-- [Inheritance (15)](#inheritance-15)
+- [Inheritance (16)](#inheritance-16)
 - [Encapsulation & Access Modifiers (13)](#encapsulation--access-modifiers-13)
 - [Constructors & Destructors (8)](#constructors--destructors-8)
 - [Exception Handling (7)](#exception-handling-7)
@@ -4624,7 +4624,7 @@
    </blockquote>
    </details>
 
-## Inheritance (15)
+## Inheritance (16)
 
 1. **Which OOP concept allows a subclass to provide its own implementation of a method inherited from a superclass?** *[Combined Bank Assistant Programmer 31.10.2026 NPU PreliAna 776]*  
    (a) Encapsulation  
@@ -5328,6 +5328,68 @@
    - Generalization = moving common features up to a parent; specialization = creating a more specific child.
    - Every Java class inherits from `java.lang.Object` (methods like `toString()`, `equals()`, `hashCode()`).
    - UML shows inheritance with a solid line and a hollow triangle arrow pointing to the parent.
+
+   </blockquote>
+   </details>
+
+16. **Suppose that a class A is defined with two variables name1, name2 and three methods with arguments int f1(int), void f2(String) and String f3(String, int). Then choose which one of the following cannot be asked in a class B which is extended from A?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 (ET: N/A)]*  
+   A) int f1(int)  
+   B) int f1(String)  
+   C) int f2(String)  
+   D) int f2(int)
+
+   answer: C — int f2(String)  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: C) int f2(String).** Class B already inherits `void f2(String)` from A. A new method with the same name and the same parameter list but a different return type (`int`) is a compile-time error in Java.
+
+   **What the question asks**
+
+   Class `A` has these methods:
+
+   ```java
+   class A {
+       String name1, name2;
+       int f1(int x) { ... }
+       void f2(String s) { ... }
+       String f3(String s, int n) { ... }
+   }
+   class B extends A {
+       // which method can NOT be written here?
+   }
+   ```
+
+   `B` inherits every method of `A`. So any method we write in `B` is either an **override** (same name, same parameters) or an **overload** (same name, different parameters).
+
+   **Two rules to remember**
+
+   - **Method signature** in Java = method name + parameter list (number, type and order). The **return type is NOT part of the signature**.
+   - **Overriding:** same name, same parameters, and the **same return type** (or a subtype of it, called a *covariant return type*, which is only possible for object types, not for `void` or `int`).
+   - **Overloading:** same name but a **different parameter list**. The return type can be anything.
+
+   **Checking each option**
+
+   | Option | Same parameters as an A method? | What it is | Allowed? |
+   |---|---|---|---|
+   | A) `int f1(int)` | Yes, same as `int f1(int)` | Override, same return type | Yes |
+   | B) `int f1(String)` | No (`String` instead of `int`) | Overload of `f1` | Yes |
+   | C) `int f2(String)` | Yes, same as `void f2(String)` | Override attempt, but return type `int` is not `void` | **No, compile error** |
+   | D) `int f2(int)` | No (`int` instead of `String`) | Overload of `f2` | Yes |
+
+   - **A)** is a normal override: name, parameters and return type all match.
+   - **B)** and **D)** change the parameter type, so they are new overloaded methods. A different return type is fine for an overload.
+   - **C)** has the same name and the same parameter (`String`) as the inherited `void f2(String)`. Java treats it as an override, but `int` is not compatible with `void`. The compiler stops with an error like *"f2(String) in B cannot override f2(String) in A; return type int is not compatible with void"*.
+
+   **Remember for the exam**
+
+   - Two methods that differ **only in return type** can never live together in one class (own or inherited).
+   - Overloading needs a different **parameter list**; the return type alone does not count.
+   - An override may return a **subtype** (covariant return, Java 5+), for example `Object get()` in A and `String get()` in B. Primitive types and `void` must match exactly.
+   - An override cannot reduce access (`public` cannot become `private`) and cannot throw new or broader checked exceptions.
+   - `static` methods are hidden, not overridden; `final` and `private` methods cannot be overridden.
 
    </blockquote>
    </details>

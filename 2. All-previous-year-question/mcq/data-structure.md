@@ -1,20 +1,20 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 154 questions
+**Table of Contents** — 8 subtopics · 157 questions
 
-- [Stack & Queue (49)](#stack--queue-49)
+- [Stack & Queue (51)](#stack--queue-51)
 - [Tree & Binary Search Tree (39)](#tree--binary-search-tree-39)
 - [Data Structure Basics (27)](#data-structure-basics-27)
 - [Linked List (13)](#linked-list-13)
 - [Data Structures & Algorithms (8)](#data-structures--algorithms-8)
 - [Graphs & Graph Theory (8)](#graphs--graph-theory-8)
-- [Priority Queue & Heap (6)](#priority-queue--heap-6)
+- [Priority Queue & Heap (7)](#priority-queue--heap-7)
 - [Hashing & Hash Tables (4)](#hashing--hash-tables-4)
 
 <!-- TOC END -->
 
 ---
 
-## Stack & Queue (49)
+## Stack & Queue (51)
 
 1. **What data structure would you mostly likely see in non recursive implementation of a recursive algorithm?** *[Combined Bank Assistant Programmer 31.10.2026 NPU PreliAna 775]*  
    (a) Stack  
@@ -308,6 +308,18 @@
    B. 15  
    C. -9  
    D. 9
+
+50. **Which of the following is an application of Queue data structure?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 (ET: DU)]*  
+   A) Expression evaluation  
+   B) Function call management  
+   C) CPU scheduling  
+   D) Undo operation
+
+51. **Which data structure is best suited for implementing a scheduler in an operating system?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 (ET: DU)]*  
+   A) Stack  
+   B) Queue  
+   C) Heap  
+   D) Tree
 
 ## Tree & Binary Search Tree (39)
 
@@ -869,7 +881,7 @@
    (c) 3  
    (d) 4
 
-## Priority Queue & Heap (6)
+## Priority Queue & Heap (7)
 
 1. **Which data structure is most suitable for implementing a priority queue efficiently?** *[Combined Bank Assistant Programmer 31.10.2026 NPU PreliAna 777]*  
    (a) Heap  
@@ -906,6 +918,12 @@
    B. Priority Queue  
    C. Hash Table  
    D. Circular Queue
+
+7. **A priority queue is best implemented using a:** *[49th Special BCS (Computer Science) (ET: BPSC)]*  
+   A) Stack  
+   B) Linked list  
+   C) Array  
+   D) Heap
 
 ## Hashing & Hash Tables (4)
 

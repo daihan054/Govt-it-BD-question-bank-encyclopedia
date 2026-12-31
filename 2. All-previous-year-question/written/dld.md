@@ -1,23 +1,23 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 161 questions
+**Table of Contents** — 10 subtopics · 198 questions
 
-- [Logic Gates & Universal Gates (36)](#logic-gates--universal-gates-36)
-  - [Universal Gates (NAND & NOR) Proofs & Implementation (23)](#universal-gates-nand--nor-proofs--implementation-23)
-  - [Basic Logic Gates, Boolean Circuits & Digital Fundamentals (13)](#basic-logic-gates-boolean-circuits--digital-fundamentals-13)
-- [Number Systems & Base Conversions (26)](#number-systems--base-conversions-26)
-- [Karnaugh Map (K-Map) (24)](#karnaugh-map-k-map-24)
-  - [Karnaugh Map Simplification (21)](#karnaugh-map-simplification-21)
+- [Logic Gates & Universal Gates (42)](#logic-gates--universal-gates-42)
+  - [Universal Gates (NAND & NOR) Proofs & Implementation (28)](#universal-gates-nand--nor-proofs--implementation-28)
+  - [Basic Logic Gates, Boolean Circuits & Digital Fundamentals (14)](#basic-logic-gates-boolean-circuits--digital-fundamentals-14)
+- [Combinational Circuits (Adders, Encoders, MUX) (34)](#combinational-circuits-adders-encoders-mux-34)
+  - [Multiplexers, Decoders & Displays (18)](#multiplexers-decoders--displays-18)
+  - [Adders & Custom Combinational Logic Design (16)](#adders--custom-combinational-logic-design-16)
+- [Number Systems & Base Conversions (31)](#number-systems--base-conversions-31)
+- [Karnaugh Map (K-Map) (29)](#karnaugh-map-k-map-29)
+  - [Karnaugh Map Simplification (26)](#karnaugh-map-simplification-26)
   - [Miscellaneous Off-Topic Content (3)](#miscellaneous-off-topic-content-3)
-- [Combinational Circuits (Adders, Encoders, MUX) (24)](#combinational-circuits-adders-encoders-mux-24)
-  - [Adders & Custom Combinational Logic Design (12)](#adders--custom-combinational-logic-design-12)
-  - [Multiplexers, Decoders & Displays (12)](#multiplexers-decoders--displays-12)
-- [Boolean Algebra & De Morgan’s Theorem (19)](#boolean-algebra--de-morgans-theorem-19)
-- [Sequential Circuits (Latches & Flip-Flops) (18)](#sequential-circuits-latches--flip-flops-18)
-  - [Counters & Clock Circuits (8)](#counters--clock-circuits-8)
-  - [Latch vs Flip-Flop Fundamentals (7)](#latch-vs-flip-flop-fundamentals-7)
+- [Boolean Algebra & De Morgan’s Theorem (24)](#boolean-algebra--de-morgans-theorem-24)
+- [Sequential Circuits (Latches & Flip-Flops) (21)](#sequential-circuits-latches--flip-flops-21)
+  - [Counters & Clock Circuits (10)](#counters--clock-circuits-10)
+  - [Latch vs Flip-Flop Fundamentals (8)](#latch-vs-flip-flop-fundamentals-8)
   - [Combinational vs Sequential Circuits Comparison (3)](#combinational-vs-sequential-circuits-comparison-3)
-- [Logic Families (TTL vs CMOS) (6)](#logic-families-ttl-vs-cmos-6)
-- [2's Complement & Binary Arithmetic (4)](#2s-complement--binary-arithmetic-4)
+- [Logic Families (TTL vs CMOS) (7)](#logic-families-ttl-vs-cmos-7)
+- [2's Complement & Binary Arithmetic (6)](#2s-complement--binary-arithmetic-6)
 - [Number Systems & Codes (3)](#number-systems--codes-3)
 - [Finite State Machines (FSM) (1)](#finite-state-machines-fsm-1)
 
@@ -25,9 +25,9 @@
 
 ---
 
-# Logic Gates & Universal Gates (36)
+# Logic Gates & Universal Gates (42)
 
-## Universal Gates (NAND & NOR) Proofs & Implementation (23)
+## Universal Gates (NAND & NOR) Proofs & Implementation (28)
 
 ### 1. Draw the circuit schematic diagrams to build an Exclusive-OR (XOR) logic function using only universal NAND gates. *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
 
@@ -77,7 +77,17 @@
 
 ### 23. (b) Design a NAND gate using analog devices. *[BPSC Assistant Programmer 08-12-2026]*
 
-## Basic Logic Gates, Boolean Circuits & Digital Fundamentals (13)
+### 24. 3.(b) ডিজিটাল লজিক ডিজাইনের ক্ষেত্রে ২ টি ইউনিভার্সাল গেইটের নাম লিখুন । *[EGCB Sub-Assistant Engineer (ICT) 2022 (ET: BUET)]*
+
+### 25. What is a Universal Gate? Prove that the NAND Gate is a Universal Gate. *[Combined Bank Assistant Programmer 17.01.2026]*
+
+### 26. 2 (b)Explain properties of universal gates. How an XOR gate can be implemented using NAND gates? Explain with the appropriate figures. 6 *[46th BCS Computer Science (971) (ET: BPSC)]*
+
+### 27. What are universal gates? Draw AND, OR and NOT gates by using universal gates. *[BPSC Technical (Computer technology) 2025 (ET: BPSC)]*
+
+### 28. ৪(খ) NAND gate এর সার্বজনীনতা প্রমাণ করুন ৪ *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+## Basic Logic Gates, Boolean Circuits & Digital Fundamentals (14)
 
 ### 1. NOR গেইট এর দুটি ইনপুট a, b হলে আউটপুট x কত? *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
 
@@ -106,7 +116,108 @@
 
 ### 13. (a) What are the merits of digital system compared to Analog system? *[BPSC Assistant Programmer 08-12-2026]*
 
-# Number Systems & Base Conversions (26)
+### 14. (৩)(ক) মৌলিক লজিক গেইট সমূহ চিত্রসহ বর্ণনা করুন। *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+# Combinational Circuits (Adders, Encoders, MUX) (34)
+
+## Multiplexers, Decoders & Displays (18)
+
+### 1. What is the difference between a Multiplexer and a Demultiplexer? Explain one practical application of each in digital systems. *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
+
+### 2. Multiplexing: *[Titas Gas Assistant Engineer (CSE) 24.05.2024 CMPCT 418 (ET: BUET)]*
+```
+          +-----------+
+    A ---|>|---| I_3       |
+          | I_2  4x1  |--- F(A, B, C)
+    1 --------| I_1  MUX  |
+    0 --------| I_0       |
+          +-----------+
+                 |  |
+                 B  C
+                 |  |
+                S_1 S_0
+```
+
+### 3. একটি 2:4 ডিকোডার ও একটি OR গেট ব্যবহার করে একটি হাফ এডার ডিজাইন কর। *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 CMPCT 382 (ET: BUET)]*
+
+### 4. Design 6 \times 1 MUX by using 2 \times 1 MUX *[BIWTA Assistant Engineer (CSE) 24.02.2023 CMPCT 460 (ET: BUET)]*
+
+### 5. একটি 4:1 Multiplexer এর Logic Diagram অঙ্কন করে দেখান? *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 CMPCT 697 (ET: DPI)]*
+
+### 6. Design a 8\times 1 MUX and explain working procedure. *[Microcredit Regulatory Authority (MRA) Assistant Maintenance Engineer 2022 CMPCT 720 (ET: N/A)]*
+
+### 7. Circuit of the following figure uses 4:1 Multiplexer, what is output of the function f? *[RAKUB Maintenance Engineer (PO) 05.10.2021 CMPCT 857 (ET: N/A)]*
+
+### 8. For 7 segments display the input is abcdefg. When a decimal digit or value is display then its equivalent segment is high. (i) Draw logic circuit for 2-to-4 Line Decoder/De-Multiplexer *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 CMPCT 927-928 (ET: CTI)]*
+
+### 9. 4:1 MUX এর লজিক ডায়াগ্রাম ডিজাইন করুন এবং Selection Line দুটির কাজ লিখুন। *[NWPGCL Assistant Manager(ICT) 2020 CMPCT 1041 (ET: DPI)]*
+
+### 10. (খ) Multiplexer কি? চিত্রসহ একটি Multiplexer এর গঠন ও কাজ বর্ণনা করুন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1098 (ET: N/A)]*
+
+### 11. চিত্রে প্রদর্শিত 7 segment display দেওয়া আছে এখন 7 ও 2 display এর জন্য কোন LED High হবে? *[NPCBL Junior Technical Engineer 2019 CMPCT 1149 (ET: BUET)]*
+
+### 12. Design $4\times1$ MUX with two selection line & 4 input (A,B,C,D) of the following sum of product (0,3,4,5,6,7) and CD as a selection line. *[BTCL Assistant Manager (Technical) 2017 CMPCT 1253-1254 (ET: N/A)], [BTCL Assistant Engineer (CSE) 10.01.2017]*
+
+### 13. For 7 segments display the input is abcdefg. When a decimal digit or value is display then its equivalent segment is high. *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 (ET: N/A)]*
+(i) Find out the logical expression in Sum of product for 2bit binary input.
+
+### 14. 5 (a) Design a 4×16 Decoder using 3×8 decoders and basic gates. 5 marks *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+### 15. (a) What is the purpose of priority encoder in digital systems? State the operation of Decimal to BCD encoder. (2+4 marks) *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
+
+### 16. 7. (a) Construct a 16-input MUX, using two 8-input MUX, one Inverter and one OR gate with diagram. (6 marks) *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
+
+### 17. Design a three-input XOR gate with the output function X=A⊕B⊕C using 2-input multiplexers. *[Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 (ET: BUET)]*
+
+### 18. Draw and write the output equation for 8 × 1 multiplexer: *[Combined Bank ( Sonali, Janata, RAKUB) Senior Officer (IT) 2020]*
+
+   | E | S2 | S1 | S0 | Output |
+   |---|---|---|---|---|
+   | L | L | L | L | 0 |
+   | H | H | H | H | D7 |
+   | H | H | H | L | D6 |
+   | H | H | L | H | D5 |
+   | H | H | L | L | D4 |
+   | H | L | H | H | D3 |
+   | H | L | H | L | D2 |
+   | H | L | L | H | D1 |
+   | H | L | L | L | D0 |
+
+## Adders & Custom Combinational Logic Design (16)
+
+### 1. A 3-bit input (ABC) is given to a combinational logic circuit. The output (D) should be 1 when the number of 1s in the input combination (ABC) is odd; otherwise, (D) should be 0. Construct the truth table and determine the Boolean expression for the output (D). *[BUET Msc 03.10.2026 CMPCT 1465 (ET: BUET)]*
+
+### 2. What is half adder? *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 CMPCT 1450 (ET: N/A)]*
+
+### 3. Design a Full Adder circuit using basic logic gates (AND, OR, NOT). Draw the truth table, derive the Boolean expressions for the Sum (S) and Carry (C_{out}), and draw the complete circuit diagram. *[Combined Bank Senior Officer (IT) 17.10.2025 CMPCT 1423 (ET: E-Zone)]*
+
+### 4. Design a full adder using NAND gates only. *[Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 CMPCT 1439 (ET: BUET)]*
+
+### 5. Design a full adder using two half adders and an OR gate? *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CMPCT 1339 (ET: N/A)], [Sonali and Developement Bank Senior Officer (IT) 03.11.2020]*
+
+### 6. Truth Table from the following circuit (2-bit input A, B full adder with carry bit C_{in}). *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 CMPCT 314 (ET: N/A)]*
+
+### 7. What is Half Adder circuit? Expalin with block diagram with logic circuit. *[Bangladesh Livestock Research Institute Assistant Maintenance Engineer 20.05.2023 CMPCT 497 (ET: N/A)]*
+
+### 8. Desugn a logic circuit that counts the number of 1s in 3 inputs (A, B, C) and outputs a two-bit binary number representing that count of 1s? *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 683 (ET: N/A)]*
+
+### 9. How do you design a logic circuit that has three inputs A, B, C and whose output will be high only when majority of the inputs are high. (a) Find truth table and (b) Show SOP and POS equation. *[EGCB Assistant Engineer (CSE) 2022 CMPCT 715 (ET: BUET)]*
+
+### 10. (a) Draw the logic diagram of Half-Adder the truth table of Full-Adder and use half Adder (S) and basic gates to build a Full-Adder. *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 CMPCT 797 (ET: N/A)]*
+
+### 11. Half adder এর সাহায্যে Full adder বাস্তবায়ন করুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 CMPCT 1080 (ET: N/A)], [Gas Transmission Company Limited Sub Assistant Engineer (CSE) 26.11.2021 (ET: BUET)]*
+
+### 12. দুটি 1-bit full adder এর মাধ্যমে 2-bit full adder তৈরি করুন। *[NPCBL Junior Technical Engineer 2019 CMPCT 1149 (ET: BUET)]*
+
+### 13. Construct a Truth Table for a system that triggers an Alarm (Output 1) if: (Motion is Detected AND it is Night Time) OR (Panic Button is Pressed). *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
+
+### 14. 1. (b) Explain the operations of serial adder and parallel adder with examples. (5 marks) *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
+
+### 15. 2(c) For determining 2’s complement of 4-bit binary numbers, design a combinational logic circuit using necessary gates. *[47th BCS Computer Science (971) (ET: BPSC)]*
+
+### 16. (৩)(খ) অ্যাডার কি? দুটি হাফ অ্যাডারের সাহায্যে একটি ফুল অ্যাডার বাস্তবায়ন করুন। *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+# Number Systems & Base Conversions (31)
 
 ## 1. ডেসিমেল ৬১ এর বাইনারি মান কত? *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1450 (ET: N/A)]*
 
@@ -166,9 +277,19 @@
    ii. $(\text{AB8C})_{16}$ to Decimal number
    iii. $(1101111010)_2$ to Hexadecimal
 
-# Karnaugh Map (K-Map) (24)
+## 27. 2(a) Convert the numbers (16A.6)<sub>16</sub> and (72.3)<sub>8</sub> in binary format and show their summation in Hexadecimal format. 4 *[46th BCS Computer Science (971) (ET: BPSC)]*
 
-## Karnaugh Map Simplification (21)
+## 28. 5(b) Convert the following number numbers into decimal: (i) (101101.11)<sub>2</sub> (ii) (234.5)<sub>8</sub> (iii) (ABCD)<sub>16</sub> 5 marks *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+## 29. Convert binary 101011 into decimal. *[BKKB Assistant Programmer 21.08.2026]*
+
+## 30. (৭) ( 73.75)10 কে বাইনারী ও হেক্সাডেসিম্যাল প্রকাশ করুন।৫ *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+## 31. (৩)(গ) কোড কী? BCD কোড, ASCII কোড এবং EBCDIC কোড এর বর্ণনা করুন। *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+# Karnaugh Map (K-Map) (29)
+
+## Karnaugh Map Simplification (26)
 
 ### 1. Simplify the following boolean expression using 4 variable K-map: F(A,B,C,D) = ∑ m(0,3,5,7,8,10,11,12,13,14,15). Draw the K-map grid, clearly show your groupings (loops), and write the final simplified Sum-of-Products (SOP) expression. [SO IT 25-07-2026]
 
@@ -180,13 +301,13 @@
 
 ### 4. b) Use the Karnaugh Map to simplify the following function. f(A,B,C) = A'B'C' + A'B'C + A'BC + A'BC' + ABC' + ABC *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1343 (ET: N/A)]*
 
-### 5. Simplify using K-Map/SOP F = \\Sigma(1,3,5,9,11,12,13,14) *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 CMPCT 398 (ET: JOCL)]*
+### 5. Simplify using K-Map/SOP F = \\Sigma(1,3,5,9,11,12,13,14) *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 CMPCT 398 (ET: JOCL)], [BPDB Assistant Engineer (CSE) 10.05.2024 (ET: BUET)]*
 
 ### 6. Show minimal function using K-Map: F(A, B, C, D) = \sum(2, 8, 9, 11, 13, 15). *[BPDB Assistant Engineer (CSE) 10.05.2024 CMPCT 391 (ET: BUET)], [BICIC Assistant Programmer 2022 CMPCT 632 (ET: BUET)]*
 
 ### 7. Using a Karnaugh map, simplify the function (A,B,C,D) = \\Sigma 0,1,2,5,7,8,9,10,13,15 into Sum of Products form. *[BR-Powergen Assistant Engineer 29.03.2024 BTBX 385 (ET: BUET)]*
 
-### 8. 6.8 Simplify the following boolean expression using 4 variable K-map: F(A,B,C,D)= \sum m(0,3,5,7,8,10,11,12,13,14,15). Draw the K-map grid, clearly show your groupings (loops), and write the final simplified Sum-of-Products (SOP) expression. *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
+### 8. 6.8 Simplify the following boolean expression using 4 variable K-map: F(A,B,C,D)= \sum m(0,3,5,7,8,10,11,12,13,14,15). Draw the K-map grid, clearly show your groupings (loops), and write the final simplified Sum-of-Products (SOP) expression. *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)], [Combined Bank Assistant Engineer (IT) / AME 08.05.2026], [Combined Bank Assistant Engineer (IT) / AME 24.01.2026]*
 
 ### 9. (b) Simplify the following Boolean function using K-map. *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CMPCT 489 (ET: N/A)]*
 
@@ -215,6 +336,18 @@
 
 ### 21. (a) Simplify $F(A,B,C,D) = ACD+AB+\bar{D}+A\bar{C}D$ using K-map and draw the simplified circuit diagram. *[BPSC Assistant Programmer (CSE) 2019 CMPCT 1132-1134 (ET: N/A)]*
 
+### 22. 7 segment display, a segment consists of BCD code that represent by ABCD, a segment is on by 2,3,5,6,7,8,9. Write the Boolean expression in SOP form and simplify with Kmap. *[Combined Bank ( Sonali, Janata, RAKUB) Senior Officer (IT) 2020]*
+
+### 23. Solve the following function using K-map. F (w, x, y, z)= ∑(0,4,5,6,12,14,15) *[Combined Bank Senior Officer (IT) 31.01.2022]*
+
+### 24. Make a boolean expression using Karnaugh map: ∑m = (3,5,7,9,11,13,14,15) *[Combined 3 Bank AE (IT)/ AHME/ SO 24.12.2021 (ET: ANZA)]*
+
+### 25. 3. (a) নিচের ফাংশনটিকে কে-ম্যাপে উল্লেখ করুন ও ফাংশনটি সিমপ্লিফাই করুন। *[EGCB Sub-Assistant Engineer (ICT) 2022 (ET: BUET)]*
+
+f(A, B, C) = $\overline{A}\,\overline{B}\,\overline{C} + \overline{A}C + \overline{A}B + BC$
+
+### 26. 1. (c) Simplify the following expression using K-Map for 5 Variables Σm (0, 2, 4, 7, 8, 10, 12, 16, 18, 20, 23, 24, 25, 26, 27, 28). (5 marks) *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
+
 ## Miscellaneous Off-Topic Content (3)
 
 ### 1. Sentence correction -5 *[Bangladesh Bridge Authority Assistant Programmer 12.07.2025 BTBX 92 (ET: IBA)]*
@@ -222,78 +355,12 @@
 
 খ) একজন দোকানদার ৭ ১/২% ক্ষতিতে একটি দ্রব্য বিক্রয় করল যদি দ্রব্যটির ক্রয়মূল্য ১০% কম হতো এবংবিক্রয়মূল্য ৩১ টাকা বেশি হতো তাহলে ২০% লাভ হতো। দ্রব্যটির ক্রয়মূল্য কত? __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks: 40) [BTBX 161]__
 
-### 2. Traversing the tree and calculate Pre-order and post-order from below Tree. *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 CMPCT 397 (ET: JOCL)]*
+### 2. Traversing the tree and calculate Pre-order and post-order from below Tree. *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 CMPCT 397 (ET: JOCL)], [BPDB Assistant Engineer (CSE) 10.05.2024 (ET: BUET)]*
 
 ### 3. If you are CEO of a software company. You need a software from following three options: *[North-West Power Generation Company Limited Assistant Manager (ICT) 24.02.2024 BTBX 372 (ET: BUET)]*
 (a) Buy: Buy a software with cost 50 Lakh. (b) Building: Developed by developer cost 30 lakhs, possibility is 30% to develop complete software. (c) Modification: Buy and small modifications cost 30 lakh, for large modifications cost 80% increase.
 
-# Combinational Circuits (Adders, Encoders, MUX) (24)
-
-## Adders & Custom Combinational Logic Design (12)
-
-### 1. A 3-bit input (ABC) is given to a combinational logic circuit. The output (D) should be 1 when the number of 1s in the input combination (ABC) is odd; otherwise, (D) should be 0. Construct the truth table and determine the Boolean expression for the output (D). *[BUET Msc 03.10.2026 CMPCT 1465 (ET: BUET)]*
-
-### 2. What is half adder? *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 CMPCT 1450 (ET: N/A)]*
-
-### 3. Design a Full Adder circuit using basic logic gates (AND, OR, NOT). Draw the truth table, derive the Boolean expressions for the Sum (S) and Carry (C_{out}), and draw the complete circuit diagram. *[Combined Bank Senior Officer (IT) 17.10.2025 CMPCT 1423 (ET: E-Zone)]*
-
-### 4. Design a full adder using NAND gates only. *[Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 CMPCT 1439 (ET: BUET)]*
-
-### 5. Design a full adder using two half adders and an OR gate? *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CMPCT 1339 (ET: N/A)]*
-
-### 6. Truth Table from the following circuit (2-bit input A, B full adder with carry bit C_{in}). *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 CMPCT 314 (ET: N/A)]*
-
-### 7. What is Half Adder circuit? Expalin with block diagram with logic circuit. *[Bangladesh Livestock Research Institute Assistant Maintenance Engineer 20.05.2023 CMPCT 497 (ET: N/A)]*
-
-### 8. Desugn a logic circuit that counts the number of 1s in 3 inputs (A, B, C) and outputs a two-bit binary number representing that count of 1s? *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 683 (ET: N/A)]*
-
-### 9. How do you design a logic circuit that has three inputs A, B, C and whose output will be high only when majority of the inputs are high. (a) Find truth table and (b) Show SOP and POS equation. *[EGCB Assistant Engineer (CSE) 2022 CMPCT 715 (ET: BUET)]*
-
-### 10. (a) Draw the logic diagram of Half-Adder the truth table of Full-Adder and use half Adder (S) and basic gates to build a Full-Adder. *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 CMPCT 797 (ET: N/A)]*
-
-### 11. Half adder এর সাহায্যে Full adder বাস্তবায়ন করুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 CMPCT 1080 (ET: N/A)]*
-
-### 12. দুটি 1-bit full adder এর মাধ্যমে 2-bit full adder তৈরি করুন। *[NPCBL Junior Technical Engineer 2019 CMPCT 1149 (ET: BUET)]*
-
-## Multiplexers, Decoders & Displays (12)
-
-### 1. What is the difference between a Multiplexer and a Demultiplexer? Explain one practical application of each in digital systems. *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
-
-### 2. Multiplexing: *[Titas Gas Assistant Engineer (CSE) 24.05.2024 CMPCT 418 (ET: BUET)]*
-```
-          +-----------+
-    A ---|>|---| I_3       |
-          | I_2  4x1  |--- F(A, B, C)
-    1 --------| I_1  MUX  |
-    0 --------| I_0       |
-          +-----------+
-                 |  |
-                 B  C
-                 |  |
-                S_1 S_0
-```
-
-### 3. একটি 2:4 ডিকোডার ও একটি OR গেট ব্যবহার করে একটি হাফ এডার ডিজাইন কর। *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 CMPCT 382 (ET: BUET)]*
-
-### 4. Design 6 \times 1 MUX by using 2 \times 1 MUX *[BIWTA Assistant Engineer (CSE) 24.02.2023 CMPCT 460 (ET: BUET)]*
-
-### 5. একটি 4:1 Multiplexer এর Logic Diagram অঙ্কন করে দেখান? *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 CMPCT 697 (ET: DPI)]*
-
-### 6. Design a 8\times 1 MUX and explain working procedure. *[Microcredit Regulatory Authority (MRA) Assistant Maintenance Engineer 2022 CMPCT 720 (ET: N/A)]*
-
-### 7. Circuit of the following figure uses 4:1 Multiplexer, what is output of the function f? *[RAKUB Maintenance Engineer (PO) 05.10.2021 CMPCT 857 (ET: N/A)]*
-
-### 8. For 7 segments display the input is abcdefg. When a decimal digit or value is display then its equivalent segment is high. (i) Draw logic circuit for 2-to-4 Line Decoder/De-Multiplexer *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 CMPCT 927-928 (ET: CTI)]*
-
-### 9. 4:1 MUX এর লজিক ডায়াগ্রাম ডিজাইন করুন এবং Selection Line দুটির কাজ লিখুন। *[NWPGCL Assistant Manager(ICT) 2020 CMPCT 1041 (ET: DPI)]*
-
-### 10. (খ) Multiplexer কি? চিত্রসহ একটি Multiplexer এর গঠন ও কাজ বর্ণনা করুন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1098 (ET: N/A)]*
-
-### 11. চিত্রে প্রদর্শিত 7 segment display দেওয়া আছে এখন 7 ও 2 display এর জন্য কোন LED High হবে? *[NPCBL Junior Technical Engineer 2019 CMPCT 1149 (ET: BUET)]*
-
-### 12. Design $4\times1$ MUX with two selection line & 4 input (A,B,C,D) of the following sum of product (0,3,4,5,6,7) and CD as a selection line. *[BTCL Assistant Manager (Technical) 2017 CMPCT 1253-1254 (ET: N/A)], [BTCL Assistant Engineer (CSE) 10.01.2017]*
-
-# Boolean Algebra & De Morgan’s Theorem (19)
+# Boolean Algebra & De Morgan’s Theorem (24)
 
 ## 1. (a) State De-Morgan’s law with an appropriate example. *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CMPCT 488 (ET: N/A)]*
 
@@ -333,9 +400,21 @@
 
 ## 19. Trouth table construction for $f(A,B,C,D) = (A+B) \oplus (CD)$ *[DESCO Assistant Engineer (CSE) 2016 CMPCT 1268 (ET: N/A)]*
 
-# Sequential Circuits (Latches & Flip-Flops) (18)
+## 20. 4: (iii) DeMorgan's Duality Formula লিখ এবং উদাহরণ দাও। *[Dhaka Electric Supply Company PLC Sub- Assistant Engineer (Computer) 15.05.2026]*
 
-## Counters & Clock Circuits (8)
+## 21. (৭) নিচের সমীকরনটির সরল করুন ও বর্তণী অংকন করুন।৫ S= ABCi+ABCi+ABCi+ABCi *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+## 22. 2 (c) Simplify the following circuit: 4 *[46th BCS Computer Science (971) (ET: BPSC)]*
+
+F = A'B'C + AB'C + ABC' + ABC
+
+## 23. Simplify: (A + AB)(B + AB) *[BKKB Assistant Programmer 21.08.2026]*
+
+## 24. (h) h. X+X'Y=? *[CAAB Assistant Programmer (AP) 2022 (ET: N/A)]*
+
+# Sequential Circuits (Latches & Flip-Flops) (21)
+
+## Counters & Clock Circuits (10)
 
 ### 1. (b) Design a 4-bit ring counter using flip-flops. Write down its working principle using. *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CMPCT 687 (ET: N/A)]*
 
@@ -356,7 +435,11 @@
 
 Draw the state diagram, excitation table and logic circuit.
 
-## Latch vs Flip-Flop Fundamentals (7)
+### 9. 2 (d) Draw the circuit diagram of a mod-12 ripple counter and explain its operation. 6 *[46th BCS Computer Science (971) (ET: BPSC)]*
+
+### 10. 5(c) Design a mod-6 Counter using T flip-flops. *[BPSC (Ministry) Assistant Maintenance Engineer 2022 (ET: BPSC)]*
+
+## Latch vs Flip-Flop Fundamentals (8)
 
 ### 1. What is Multiplexer? Difference between D latch and D flip-flop? *[BCIC Assistant Programmer 14.02.2025 CMPCT 1328 (ET: BUET)]*
 
@@ -372,6 +455,8 @@ Draw the state diagram, excitation table and logic circuit.
 
 ### 7. What is the difference between latch and flip-flop? *[Bangladesh Bank Assistant Maintenance Engineer 2017 CMPCT 1227 (ET: N/A)]*
 
+### 8. 2(c) What is flip-fllop? What are the various kinds of register? 2 *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
 ## Combinational vs Sequential Circuits Comparison (3)
 
 ### 1. Difference between combinational and sequential circuits. *[Bangladesh Livestock Research Institute Assistant Maintenance Engineer 20.05.2023 CMPCT 498 (ET: N/A)]*
@@ -380,7 +465,7 @@ Draw the state diagram, excitation table and logic circuit.
 
 ### 3. Main difference between Combinational and Sequential circuits. *[WZPDCL Assistant Engineer (CSE) 2019 CMPCT 1151 (ET: KUET)]*
 
-# Logic Families (TTL vs CMOS) (6)
+# Logic Families (TTL vs CMOS) (7)
 
 ## 1. (c) Compare TTL and CMOS logic family in terms of- *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1351 (ET: N/A)]*
  * **(i) Speed**
@@ -397,7 +482,9 @@ Draw the state diagram, excitation table and logic circuit.
 
 ## 6. What is IC? Advantages of IC over discrete component circuit. Why do IC's need small power for their operation? *[BTRC Assistant Director (Technical) 2019 CMPCT 1147 (ET: N/A)]*
 
-# 2's Complement & Binary Arithmetic (4)
+## 7. 2(d) Describe advantages of using CMOS over TTL in modern VLSI design. *[47th BCS Computer Science (971) (ET: BPSC)]*
+
+# 2's Complement & Binary Arithmetic (6)
 
 ## 1. 2-এর পরিপূরক পদ্ধতি কী? 2-এর পরিপূরক পদ্ধতি ব্যবহার করে (-15)_{10} থেকে (+11)_{10} বিয়োগ করুন। *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 CMPCT 406 (ET: N/A)]*
 
@@ -407,13 +494,17 @@ Draw the state diagram, excitation table and logic circuit.
 
 ## 4. How many bits have to change to convert int A to int B. Sample A=31 and B=14. *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 CMPCT 1164 (ET: N/A)]*
 
+## 5. ৬ (খ) BCD পদ্ধতিতে যোগ করুনঃ 010001010000+010000010111 *[Nuclear Powerplant Company Bangladesh Limited (NPCBL) Junior Executive Trainee 2022 (ET: IBA)]*
+
+## 6. (৬) ২ এর পরিপূরক পদ্ধতি ব্যবহার করে ( 32 )<sub>10</sub> থেকে (18)<sub>10</sub> বিয়োগ করুন।৫ *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
 # Number Systems & Codes (3)
 
 ## 1. X = 00110, Y = 11100 are represented in 5-bit signed 2's complement system. Then their sum X + Y in 6-bit signed 2's complemented representation is? (05) *[BREB Assistant Programmer 21.12.2025 BTBX 310]*
 
 ## 2. (b) Represent - 25 in 8 bit binary using 2's complement. *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 BTBX 76 (ET: BPSC)]*
 
-## 3. Convert the following octal number into decimal and hexadecimal: (651.124)_8. *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 CMPCT 397 (ET: JOCL)]*
+## 3. Convert the following octal number into decimal and hexadecimal: (651.124)_8. *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 CMPCT 397 (ET: JOCL)], [BPDB Assistant Engineer (CSE) 10.05.2024 (ET: BUET)]*
 
 # Finite State Machines (FSM) (1)
 

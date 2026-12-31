@@ -1,20 +1,20 @@
 <!-- TOC START -->
-**Table of Contents** — 18 subtopics · 346 questions
+**Table of Contents** — 18 subtopics · 361 questions
 
-- [Algebra (76)](#algebra-76)
-- [Percentage, Profit & Loss (46)](#percentage-profit--loss-46)
-- [Geometry (39)](#geometry-39)
+- [Algebra (82)](#algebra-82)
+- [Percentage, Profit & Loss (47)](#percentage-profit--loss-47)
+- [Geometry (41)](#geometry-41)
 - [Basic Arithmetic (25)](#basic-arithmetic-25)
 - [Analytical Reasoning (23)](#analytical-reasoning-23)
 - [Arithmetic & Number Series (21)](#arithmetic--number-series-21)
 - [Set Theory (17)](#set-theory-17)
+- [Speed, Time & Distance (14)](#speed-time--distance-14)
 - [Ratio & Proportion (13)](#ratio--proportion-13)
 - [Average & Age Problems (13)](#average--age-problems-13)
+- [Probability & Statistics (13)](#probability--statistics-13)
 - [Permutation & Combination (12)](#permutation--combination-12)
-- [Probability & Statistics (12)](#probability--statistics-12)
+- [Time & Work (12)](#time--work-12)
 - [Time, Work & Distance (11)](#time-work--distance-11)
-- [Speed, Time & Distance (11)](#speed-time--distance-11)
-- [Time & Work (10)](#time--work-10)
 - [Trigonometry (6)](#trigonometry-6)
 - [Numerical Methods (6)](#numerical-methods-6)
 - [Mathematical Logic (3)](#mathematical-logic-3)
@@ -24,7 +24,7 @@
 
 ---
 
-## Algebra (76)
+## Algebra (82)
 
 1. **If x = 2 and y = 3, what is the value of 2x^2 + 3y^2? [ যদি x = 2 এবং y = 3, তাহলে 2x^2 + 3y^2 কত হবে?]** *[Combined Bank Senior Officer (IT) 17.10.2025 BTBX 219]*  
    (a) 25  
@@ -484,7 +484,43 @@
    C. 18  
    D. 19
 
-## Percentage, Profit & Loss (46)
+76. **If 3^x = 81, what is the value of x?** *[Combined Bank Senior Officer (IT) 25.07.2026]*  
+   A) 3  
+   B) 4  
+   C) 5  
+   D) 6
+
+77. **x + 1/x = 7. What is the value of x² + 1/x²?** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) 14  
+   B) 21  
+   C) 47  
+   D) 49
+
+78. **Which is the largest listed value of k for which x² − 5x + k = 0 has two distinct real roots?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026]*  
+   A) 3  
+   B) 9  
+   C) 6  
+   D) 12
+
+79. **Which two values of x satisfy the equation (x + 3)² = x + 5?** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) 1, 4  
+   B) 1, -4  
+   C) -1, -4  
+   D) -1, 4
+
+80. **The factors of 4x⁴ + 1 are—** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) (2x² + 2x − 1)(2x² − 2x + 1)  
+   B) (2x² + 2x + 1)(2x² − 2x − 1)  
+   C) (2x² + 2x − 1)(2x² − 2x − 1)  
+   D) (2x² + 2x + 1)(2x² − 2x + 1)
+
+81. **How many real linear factors, counted with multiplicity, does 8 + 4x + 6x² + 3x³ − 2x⁴ − x⁵ have?** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) 0  
+   B) 1  
+   C) 2  
+   D) 3
+
+## Percentage, Profit & Loss (47)
 
 1. **A man bought some eggs of which 10% are rotten. He gives 80% of the remainder to his neighbors. Now he is left with 36 eggs. How many eggs he bought?[ একজন ব্যক্তি কিছু ডিম কিনেছে, যার মধ্যে ১০% নষ্ট। অবশিষ্ট ডিমের ৮০% তিনি প্রতিবেশীদের দেয়। শেষপর্যন্ত তার কাছে ৩৬ ডিম রয়ে যায়। মোট কত ডিম তিনি কিনেছিলেন? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 BTBX 496 (ET: ANZA)], [Combined Bank Officer (IT) 04.10.2024 CMPCT 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 NPU PreliAna 891]*  
    (a) 40  
@@ -649,7 +685,7 @@
    c. Tk. 745  
    d. Tk. 756
 
-29. **A restaurant makes 20% profit after selling a set menu at a discount of 20%. What is the percentage increase of marked price?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 123 (ET: N/A)]*  
+29. **A restaurant makes 20% profit after selling a set menu at a discount of 20%. What is the percentage increase of marked price?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 123 (ET: N/A)], [Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
    a. 30%  
    b. 20%  
    c. 40%  
@@ -757,7 +793,13 @@
    C. Tk 800  
    D. Tk 1250
 
-## Geometry (39)
+46. **The price of a shirt is increased by 20% and then decreased by 20%. What is the net change in price?** *[Combined Bank Senior Officer (IT) 25.07.2026]*  
+   A) 0%  
+   B) 4% increase  
+   C) 4% decrease  
+   D) 2% decrease
+
+## Geometry (41)
 
 1. **The area of a rectangle R with width 4 feet is equal to the area of a square S, which has a perimeter of 24 feet. The perimeter of the rectangle R is-** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 NPU PreliAna 892], [Combined Bank Senior Officer (IT) 04.10.2024 BTBX 497 (ET: ANZA)]*  
    (a) 9 ft  
@@ -925,7 +967,7 @@
    c. 40  
    d. 80
 
-29. **A ladder against a wall that tis perpendicular to the ground. If the bottom of the ladder is 4m away from the bottom of the wall, while the tip of the ladders is at a height of 3m, what is the length of the ladder?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 124 (ET: N/A)]*  
+29. **A ladder against a wall that tis perpendicular to the ground. If the bottom of the ladder is 4m away from the bottom of the wall, while the tip of the ladders is at a height of 3m, what is the length of the ladder?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 124 (ET: N/A)], [Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
    a. 7 m  
    b. 35 m  
    c. 5 m  
@@ -992,6 +1034,18 @@
    (b) 20  
    (c) 22  
    (d) 21
+
+40. **A box has height 2 m, length 10 m, and width 7 m, with the top lid open. What is the surface area of the box?** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) 138  
+   B) 118  
+   C) 104  
+   D) 208
+
+41. **The sum of the interior angles of a hexagon is:** *[Combined Bank Senior Officer (IT) 25.07.2026]*  
+   A) 540°  
+   B) 720°  
+   C) 780°  
+   D) 900°
 
 ## Basic Arithmetic (25)
 
@@ -1413,7 +1467,7 @@
    c. 138  
    d. 139
 
-16. **The H.S.F and L.C.M of two number are 12 and 288 respectively. If one of the numbers is 96, find the other.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 124 (ET: N/A)]*  
+16. **The H.S.F and L.C.M of two number are 12 and 288 respectively. If one of the numbers is 96, find the other.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 124 (ET: N/A)], [Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
    a. 34  
    b. 36  
    c. 38  
@@ -1551,6 +1605,92 @@
    (b) Reflexive and transitive  
    (c) Symmetric and transitive  
    (d) Reflexive, symmetric and transitive
+
+## Speed, Time & Distance (14)
+
+1. **ঘণ্টায় ৬০ কিলোমিটার বেগে ১০০ মিটার দীর্ঘ একটি ট্রেন ৩০০ মিটার দীর্ঘ একটি প্ল্যাটফর্ম অতিক্রম করতে কত সময় লাগবে?** *[CAAB Assistant programmer 04-12-26]*  
+   ক) ২৪ সেকেন্ড  
+   খ) ২৬ সেকেন্ড  
+   গ) ২৮ সেকেন্ড  
+   ঘ) ৩০ সেকেন্ড
+
+2. **Two trains travel in the same direction at 72 km/h and 54 km/h. The faster train passes a person sitting in the slower train in 40 seconds. Find the length of the faster train.** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) 200 m  
+   B) 150 m  
+   C) 180 m  
+   D) 250 m
+
+3. **A trawler on the Meghna River covers 72 km downstream in 4 hours and 48 km upstream in 6 hours. What is its speed in still water?** *[Combined Bank Assistant Programmer 31.10.2026 NPU PreliAna 780]*  
+   (a) 10 km/h  
+   (b) 12 km/h  
+   (c) 15 km/h  
+   (d) 13 km/h
+
+4. **A boat can travel 60 km downstream in 5 hours and 42 km upstream in 6 hours. Find the speed of the boat in still?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 NPU PreliAna 796]*  
+   (a) 5.2 km/h  
+   (b) 2.9 km/h  
+   (c) 9.5 km/h  
+   (d) 2.5 km
+
+5. **Between 7 and 8 o'clock, at what time will the hour and minute hands lie on the same straight line but point in opposite directions?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
+   ক. 7 hours 5 minutes 27 seconds  
+   খ. 7 hours 10 minutes 55 seconds  
+   গ. 7 hours 16 minutes 22 seconds  
+   ঘ. 7 hours 21 minutes 49 seconds
+
+6. **A man walking at a speed of 5 km/hr crosses a bridge in 15 minutes. What is the length of the bridge?** *[Combined Bank Officer (IT) 27.07.2026 NPU PreliAna 800]*  
+   (a) 1000 meters  
+   (b) 1250 meters  
+   (c) 1500 meters  
+   (d) 1750 meters
+
+7. **A boat goes 24 km upstream and 28 km downstream in 6 hours. It goes 30 km upstream and 21 km downstream in 6 hours. What is the speed of the boat in still water?** *[Combined Bank Senior Officer (IT) 25.07.2026 NPU PreliAna 815]*  
+   (a) 5 km/h  
+   (b) 4 km/h  
+   (c) 8 km/h  
+   (d) 6 km/h
+
+8. **সান্দ্রতা (Viscosity) কী?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 BTBX 46 (ET: BUET)]*  
+   ক. তরলের প্রবাহের মসৃণতা  
+   খ. তরলের প্রবাহের আপেক্ষিক গতি  
+   গ. তরলের প্রবাহে বাধা দেওয়ার ধর্ম  
+   ঘ. সবকটি
+
+**একজন ব্যক্তি ১০ ঘণ্টায় একটি যাত্রা সম্পন্ন করেন। তিনি যাত্রার প্রথম অর্ধেক ২১ কি.মি./ঘণ্টা গতিতে এবং দ্বিতীয় অর্ধেক ২৪ কিমি./ঘণ্টা গতিতে অতিক্রম করেন। সম্পূর্ণ যাত্রার দৈর্ঘ্য কত কিমি?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 BTBX 47 (ET: BUET)]*
+   ক. ২২০ কি.মি.
+   খ. ২২৪ কি.মি.
+   গ. ২৩০ কি.মি.
+   ঘ. ২৩৪ কি.মি.
+
+9. **When the speed is increased by 4 km per hour, it takes 4 hours less to cover a distance of 32 km. Find the previous speed.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 NPU PreliAna 959]*  
+   (a) 8 km/h  
+   (b) 4 km/h  
+   (c) 12 km/h  
+   (d) 2 km/h
+
+10. **150 মিটার দীর্ঘ একটি ট্রেন 450 মিটার দীর্ঘ প্লাটফর্ম 40 সেকেন্ডে অতিক্রম করে। ট্রেনটির গতিবেগ ঘন্টায় কত কিলোমিটার?** *[Combined Bank Officer (IT) 2020 NPU PreliAna 961]*  
+   (a) 25  
+   (b) 54  
+   (c) 45  
+   (d) 75
+
+11. **A train 150 meters long is running at a speed of 60 km/h. How much time will it take to cross a man standing at a point?** *[Combined Bank Senior Officer (IT) 25.07.2026]*  
+   A) 5 s  
+   B) 6 s  
+   C) 9 s  
+   D) 15 s
+
+12. **A train 220 m long moves at 45 km/h. How long does it take to cross a tunnel 260 m long?** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) 25.4 sec  
+   B) 35.4 sec  
+   C) 38.4 sec  
+   D) 40.4 sec
+
+13. **Two trucks 300 km apart travel towards each other at 70 km/h and 50 km/h. How long does it take for them to meet?** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) 5 hrs  
+   B) 3 hrs  
+   C) 2.5 hrs  
+   D) 6 hrs
 
 ## Ratio & Proportion (13)
 
@@ -1713,78 +1853,7 @@
    C. 3 years  
    D. 9 years
 
-## Permutation & Combination (12)
-
-1. **A meeting is attended by several people, and everyone shakes hands with everyone else exactly once. If the total number of handshakes is 36, how many people attended the meeting?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
-   ক. 8  
-   খ. 9  
-   গ. 10  
-   ঘ. 12
-
-2. **(a) Let A= \{1,2,3,4,5,6,7,8\}. If five integers are selected from A, prove that at least one pair of the selected integers has a sum of 9. Use the Pigeonhole Principle.** *[DPDC Assistant Engineer (ICT) 17.10.2025 BTBX 231]*
-
-3. **If |A| = m, |B| = n then the number of injective functions A → B (m \<= n) is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NPU PreliAna 848]*  
-   (a) P(n, m)  
-   (b) C(n, m)  
-   (c) nm  
-   (d) m
-
-4. **In how many ways can a group of 5 men and 2 women be made out of a total of 7 men and 3 women?** *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 19 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 BTBX 345 (ET: ANZA)]*  
-   (a) 45  
-   (b) 90  
-   (c) 63  
-   (d) 126
-
-5. **In a class there are 4 boys and 4 girls. Two students are selected at random, what is the probability that both will be girls?** *[Petrobangla; Assistant Engineer 16/12/2022 CMPCT 73 (ET: N/A)]*  
-   (a) \frac{1}{2}  
-   (b) \frac{3}{7}  
-   (c) \frac{3}{4}  
-   (d) \frac{3}{14}  
-   **Ans: d**
-
-6. **১০ টি বইয়ের মধ্যে ৪টি বই কত প্রকারে বাছাই করা যায়, যাতে নির্দিষ্ট দুইটি বই সর্বদা বাদ থাকে?** *[BTRC Sub-Assistant Director (Tech.) 2021 CMPCT 147 (ET: IBA)]*  
-   A. 210  
-   B. 70  
-   C. 45  
-   D. 360
-
-7. **DIGITAL শব্দটি বর্ণগুলিকে কত প্রকারে সাজানো যায় যাতে স্বরবর্ণগুলি একত্রে থাকে?** *[BTRC Sub-Assistant Director (Tech.) 2021 CMPCT 148 (ET: IBA)]*  
-   A. 320  
-   B. 430  
-   C. 210  
-   D. 360
-
-8. **How many positive integers less than 500 can be formed using the digits 1, 2, 3 and 5 (digits may repeat)?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 NPU PreliAna 959]*  
-   (a) 48  
-   (b) 56  
-   (c) 62  
-   (d) 68
-
-9. **There is a group of 100 people sitting in a hall room. Among the following choices, what is the minimum number of people that must be selected to guarantee that at least 4 of the selected persons were born in the same month?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 NPU PreliAna 978], [Sonali & Janata Bank Ltd. Officer (IT) 2020 NPU PreliAna 1008]*  
-   (a) 38  
-   (b) 48  
-   (c) 5  
-   (d) 13
-
-10. **How many bits string of length 4 bit possible such that they contain 2 ones and 2 zeros?** *[Combined 3 Bank Assistant Programmer 2018 CMPCT 229 (ET: N/A)]*  
-   A) 4  
-   B) 2  
-   C) 5  
-   D) 6
-
-11. **How many bit strings of length 4 are possible such that they contain two 1s and two 0s?** *[Combined 3 Bank Assistant Programmer 2018 NPU PreliAna 1018]*  
-   (a) 4  
-   (b) 2  
-   (c) 5  
-   (d) 6
-
-12. **The number of binary strings of length 5 is:** *[49th Special BCS (Computer Science) NPU PreliAna 842]*  
-   (a) 10  
-   (b) 25  
-   (c) 32  
-   (d) 64
-
-## Probability & Statistics (12)
+## Probability & Statistics (13)
 
 1. **10, 17, 19, 25, 30, 32 এর মধ্যক কত?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 CMPCT 448 (ET: BUET)]*  
    ক) ১৯  
@@ -1864,6 +1933,157 @@
    C. 6/25  
    D. 2/25
 
+13. **Two fair dice are rolled together. What is the probability that the sum of the numbers is 9?** *[Combined Bank Senior Officer (IT) 25.07.2026]*  
+   A) 1/12  
+   B) 1/6  
+   C) 1/9  
+   D) 1/18
+
+## Permutation & Combination (12)
+
+1. **A meeting is attended by several people, and everyone shakes hands with everyone else exactly once. If the total number of handshakes is 36, how many people attended the meeting?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
+   ক. 8  
+   খ. 9  
+   গ. 10  
+   ঘ. 12
+
+2. **(a) Let A= \{1,2,3,4,5,6,7,8\}. If five integers are selected from A, prove that at least one pair of the selected integers has a sum of 9. Use the Pigeonhole Principle.** *[DPDC Assistant Engineer (ICT) 17.10.2025 BTBX 231]*
+
+3. **If |A| = m, |B| = n then the number of injective functions A → B (m \<= n) is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NPU PreliAna 848]*  
+   (a) P(n, m)  
+   (b) C(n, m)  
+   (c) nm  
+   (d) m
+
+4. **In how many ways can a group of 5 men and 2 women be made out of a total of 7 men and 3 women?** *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 19 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 BTBX 345 (ET: ANZA)]*  
+   (a) 45  
+   (b) 90  
+   (c) 63  
+   (d) 126
+
+5. **In a class there are 4 boys and 4 girls. Two students are selected at random, what is the probability that both will be girls?** *[Petrobangla; Assistant Engineer 16/12/2022 CMPCT 73 (ET: N/A)]*  
+   (a) \frac{1}{2}  
+   (b) \frac{3}{7}  
+   (c) \frac{3}{4}  
+   (d) \frac{3}{14}  
+   **Ans: d**
+
+6. **১০ টি বইয়ের মধ্যে ৪টি বই কত প্রকারে বাছাই করা যায়, যাতে নির্দিষ্ট দুইটি বই সর্বদা বাদ থাকে?** *[BTRC Sub-Assistant Director (Tech.) 2021 CMPCT 147 (ET: IBA)]*  
+   A. 210  
+   B. 70  
+   C. 45  
+   D. 360
+
+7. **DIGITAL শব্দটি বর্ণগুলিকে কত প্রকারে সাজানো যায় যাতে স্বরবর্ণগুলি একত্রে থাকে?** *[BTRC Sub-Assistant Director (Tech.) 2021 CMPCT 148 (ET: IBA)]*  
+   A. 320  
+   B. 430  
+   C. 210  
+   D. 360
+
+8. **How many positive integers less than 500 can be formed using the digits 1, 2, 3 and 5 (digits may repeat)?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 NPU PreliAna 959]*  
+   (a) 48  
+   (b) 56  
+   (c) 62  
+   (d) 68
+
+9. **There is a group of 100 people sitting in a hall room. Among the following choices, what is the minimum number of people that must be selected to guarantee that at least 4 of the selected persons were born in the same month?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 NPU PreliAna 978], [Sonali & Janata Bank Ltd. Officer (IT) 2020 NPU PreliAna 1008]*  
+   (a) 38  
+   (b) 48  
+   (c) 5  
+   (d) 13
+
+10. **How many bits string of length 4 bit possible such that they contain 2 ones and 2 zeros?** *[Combined 3 Bank Assistant Programmer 2018 CMPCT 229 (ET: N/A)]*  
+   A) 4  
+   B) 2  
+   C) 5  
+   D) 6
+
+11. **How many bit strings of length 4 are possible such that they contain two 1s and two 0s?** *[Combined 3 Bank Assistant Programmer 2018 NPU PreliAna 1018]*  
+   (a) 4  
+   (b) 2  
+   (c) 5  
+   (d) 6
+
+12. **The number of binary strings of length 5 is:** *[49th Special BCS (Computer Science) NPU PreliAna 842]*  
+   (a) 10  
+   (b) 25  
+   (c) 32  
+   (d) 64
+
+## Time & Work (12)
+
+1. **দুটি নল একটি চৌবাচ্চা যথাক্রমে ১০ ও ১৫ ঘণ্টায় পূর্ণ করে। নল দুটি একত্রে খোলা রাখলে কত সময়ে পূর্ণ হবে?** *[CAAB Assistant programmer 04-12-26]*  
+   ক) ৪ ঘণ্টায়  
+   খ) ৫ ঘণ্টায়  
+   গ) ৬ ঘণ্টায়  
+   ঘ) ৭ ঘণ্টায়
+
+2. **A is twice as efficient as B. Together they finish a job in 14 days. How long would A alone take?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) 18 days  
+   B) 28 days  
+   C) 42 days  
+   D) 21 days
+
+3. **A job can be finished in 40 days by either 3 men or 5 boys. How long will 6 men and 10 boys take to finish it together?** *[Combined Bank Assistant Programmer 31.10.2026 NPU PreliAna 780]*  
+   (a) 10 days  
+   (b) 8 days  
+   (c) 12 days  
+   (d) 15 days
+
+4. **A pipe can fill a water tank in 20 minutes, and a second pipe can fill the tank in 30 minutes. If both pipes are opened together, how long will it take to fill the tank?** *[Combined Bank Officer (IT) 27.07.2026 NPU PreliAna 801]*  
+   (a) 10 minutes  
+   (b) 12 minutes  
+   (c) 15 minutes  
+   (d) 25 minutes
+
+5. **যদি ৬ জন পুরুষ ও ৮ জন ছেলে একটি কাজ ১০ দিনে শেষ করতে পারে, এবং ২৬ জন পুরুষ ও ৪৮ জন ছেলে সেই একই কাজ ২ দিনে শেষ করতে পারে, তবে ১৫ জন পুরুষ ও ২০ জন ছেলে ঐ কাজ কত দিনে শেষ করতে পারবে?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 BTBX 47 (ET: BUET)]*  
+   ক. ৪ দিন  
+   খ. ৫ দিন  
+   গ. ৬ দিন  
+   ঘ. ৭ দিন
+
+**পাইপ A একটি ট্যাঙ্ক ২০ মিনিটে ভর্তি করতে পারে, পাইপ B ৩০ মিনিটে ভর্তি করতে পারে এবং পাইপ C সেই ট্যাঙ্কটি ৪০ মিনিটে খালি করতে পারে। যদি এই তিনটি পাইপ একসাথে চালু করা হয়, তাহলে ট্যাঙ্কটি ভর্তি হতে কত সময় লাগবে?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 BTBX 48 (ET: BUET)]*
+   ক. ১৭.১৪ মিনিট
+   খ. ২০ মিনিট
+   গ. ৮ মিনিট
+   ঘ. কোনোটিই নয়
+
+6. **A man borrowed some money for 120 days. He asked the banker for the money and the banker charged Tk. 360 interest @ 6% per annum. What is the amount he borrowed?[ একজন ব্যক্তি ১২০ দিনের জন্য কিছু টাকা ধার নিলেন। ব্যাংক 6% বার্ষিক হারে 360 টাকা সুদ চার্জ করল। তিনি কত টাকা ধার নিয়েছিলেন? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 BTBX 496 (ET: ANZA)]*  
+   (a) Tk.  
+   18. 000  
+   (b) Tk. 16,000  
+   (c) Tk. 15,000  
+   (d) None of these
+
+7. **Math: 15 marks** *[Bangladesh Institute of Development Studies (BIDS) Programmer 06.07.2024 BTBX 486 (ET: BUET)]*  
+   i. যদি x^a = y^b = z^c এবং xyz = 1 হয় তবে ab + bc + ca এর মান নির্ণয় করুন।  
+   ii. একটি বৃত্তের ব্যাসার্ধ ২ সেমি ঐ বৃত্তের অন্তস্থ বর্গের ক্ষেত্রফল কত?  
+   iii. কোন একটি গ্রামের জনসংখ্যার ৯০% পুরুষ ৫০% যদি ৩০% পুরুষ বিবাহিত তাহলে ঐ গ্রামের মোট জনসংখ্যার কত ভাগ মহিলা অবিবাহিত।
+
+8. **A takes three times as long as B to do a piece of work. A and B together can finish the work in 15 days. A alone can do it in-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 NPU PreliAna 949]*  
+   (a) 15 days  
+   (b) 25 days  
+   (c) 45 days  
+   (d) 60 days
+
+9. **One pipe fills a tank in 6 hours and another fills it in 12 hours. How long will they take to fill it together?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. 4 hours  
+   B. 18 hours  
+   C. 3 hours  
+   D. 9 hours
+
+10. **One person can complete a job in 6 days and another in 10 days. How many days will they take together?** *[Combined Bank Officer (IT) 27.07.2026 (ET: BIBM)]*  
+   A) 3.5  
+   B) 3.75  
+   C) 4  
+   D) 5
+
+11. **A can complete a piece of work in 10 days and B can complete the same work in 15 days. How many days will they take to complete the work together?** *[Combined Bank Senior Officer (IT) 25.07.2026]*  
+   A) 5 days  
+   B) 6 days  
+   C) 7 days  
+   D) 10 days
+
 ## Time, Work & Distance (11)
 
 1. **A pipe can fill a tank in 4 hours, and another pipe can fill it in 6 hours. How much time will they take to fill the tank together?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CMPCT xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 NPU PreliAna 888]*  
@@ -1931,136 +2151,6 @@
    (b) 325 m  
    (c) 365 m  
    (d) 312 m
-
-## Speed, Time & Distance (11)
-
-1. **ঘণ্টায় ৬০ কিলোমিটার বেগে ১০০ মিটার দীর্ঘ একটি ট্রেন ৩০০ মিটার দীর্ঘ একটি প্ল্যাটফর্ম অতিক্রম করতে কত সময় লাগবে?** *[CAAB Assistant programmer 04-12-26]*  
-   ক) ২৪ সেকেন্ড  
-   খ) ২৬ সেকেন্ড  
-   গ) ২৮ সেকেন্ড  
-   ঘ) ৩০ সেকেন্ড
-
-2. **Two trains travel in the same direction at 72 km/h and 54 km/h. The faster train passes a person sitting in the slower train in 40 seconds. Find the length of the faster train.** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) 200 m  
-   B) 150 m  
-   C) 180 m  
-   D) 250 m
-
-3. **A trawler on the Meghna River covers 72 km downstream in 4 hours and 48 km upstream in 6 hours. What is its speed in still water?** *[Combined Bank Assistant Programmer 31.10.2026 NPU PreliAna 780]*  
-   (a) 10 km/h  
-   (b) 12 km/h  
-   (c) 15 km/h  
-   (d) 13 km/h
-
-4. **A boat can travel 60 km downstream in 5 hours and 42 km upstream in 6 hours. Find the speed of the boat in still?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 NPU PreliAna 796]*  
-   (a) 5.2 km/h  
-   (b) 2.9 km/h  
-   (c) 9.5 km/h  
-   (d) 2.5 km
-
-5. **Between 7 and 8 o'clock, at what time will the hour and minute hands lie on the same straight line but point in opposite directions?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
-   ক. 7 hours 5 minutes 27 seconds  
-   খ. 7 hours 10 minutes 55 seconds  
-   গ. 7 hours 16 minutes 22 seconds  
-   ঘ. 7 hours 21 minutes 49 seconds
-
-6. **A man walking at a speed of 5 km/hr crosses a bridge in 15 minutes. What is the length of the bridge?** *[Combined Bank Officer (IT) 27.07.2026 NPU PreliAna 800]*  
-   (a) 1000 meters  
-   (b) 1250 meters  
-   (c) 1500 meters  
-   (d) 1750 meters
-
-7. **A boat goes 24 km upstream and 28 km downstream in 6 hours. It goes 30 km upstream and 21 km downstream in 6 hours. What is the speed of the boat in still water?** *[Combined Bank Senior Officer (IT) 25.07.2026 NPU PreliAna 815]*  
-   (a) 5 km/h  
-   (b) 4 km/h  
-   (c) 8 km/h  
-   (d) 6 km/h
-
-8. **সান্দ্রতা (Viscosity) কী?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 BTBX 46 (ET: BUET)]*  
-   ক. তরলের প্রবাহের মসৃণতা  
-   খ. তরলের প্রবাহের আপেক্ষিক গতি  
-   গ. তরলের প্রবাহে বাধা দেওয়ার ধর্ম  
-   ঘ. সবকটি
-
-**একজন ব্যক্তি ১০ ঘণ্টায় একটি যাত্রা সম্পন্ন করেন। তিনি যাত্রার প্রথম অর্ধেক ২১ কি.মি./ঘণ্টা গতিতে এবং দ্বিতীয় অর্ধেক ২৪ কিমি./ঘণ্টা গতিতে অতিক্রম করেন। সম্পূর্ণ যাত্রার দৈর্ঘ্য কত কিমি?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 BTBX 47 (ET: BUET)]*
-   ক. ২২০ কি.মি.
-   খ. ২২৪ কি.মি.
-   গ. ২৩০ কি.মি.
-   ঘ. ২৩৪ কি.মি.
-
-9. **When the speed is increased by 4 km per hour, it takes 4 hours less to cover a distance of 32 km. Find the previous speed.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 NPU PreliAna 959]*  
-   (a) 8 km/h  
-   (b) 4 km/h  
-   (c) 12 km/h  
-   (d) 2 km/h
-
-10. **150 মিটার দীর্ঘ একটি ট্রেন 450 মিটার দীর্ঘ প্লাটফর্ম 40 সেকেন্ডে অতিক্রম করে। ট্রেনটির গতিবেগ ঘন্টায় কত কিলোমিটার?** *[Combined Bank Officer (IT) 2020 NPU PreliAna 961]*  
-   (a) 25  
-   (b) 54  
-   (c) 45  
-   (d) 75
-
-## Time & Work (10)
-
-1. **দুটি নল একটি চৌবাচ্চা যথাক্রমে ১০ ও ১৫ ঘণ্টায় পূর্ণ করে। নল দুটি একত্রে খোলা রাখলে কত সময়ে পূর্ণ হবে?** *[CAAB Assistant programmer 04-12-26]*  
-   ক) ৪ ঘণ্টায়  
-   খ) ৫ ঘণ্টায়  
-   গ) ৬ ঘণ্টায়  
-   ঘ) ৭ ঘণ্টায়
-
-2. **A is twice as efficient as B. Together they finish a job in 14 days. How long would A alone take?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) 18 days  
-   B) 28 days  
-   C) 42 days  
-   D) 21 days
-
-3. **A job can be finished in 40 days by either 3 men or 5 boys. How long will 6 men and 10 boys take to finish it together?** *[Combined Bank Assistant Programmer 31.10.2026 NPU PreliAna 780]*  
-   (a) 10 days  
-   (b) 8 days  
-   (c) 12 days  
-   (d) 15 days
-
-4. **A pipe can fill a water tank in 20 minutes, and a second pipe can fill the tank in 30 minutes. If both pipes are opened together, how long will it take to fill the tank?** *[Combined Bank Officer (IT) 27.07.2026 NPU PreliAna 801]*  
-   (a) 10 minutes  
-   (b) 12 minutes  
-   (c) 15 minutes  
-   (d) 25 minutes
-
-5. **যদি ৬ জন পুরুষ ও ৮ জন ছেলে একটি কাজ ১০ দিনে শেষ করতে পারে, এবং ২৬ জন পুরুষ ও ৪৮ জন ছেলে সেই একই কাজ ২ দিনে শেষ করতে পারে, তবে ১৫ জন পুরুষ ও ২০ জন ছেলে ঐ কাজ কত দিনে শেষ করতে পারবে?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 BTBX 47 (ET: BUET)]*  
-   ক. ৪ দিন  
-   খ. ৫ দিন  
-   গ. ৬ দিন  
-   ঘ. ৭ দিন
-
-**পাইপ A একটি ট্যাঙ্ক ২০ মিনিটে ভর্তি করতে পারে, পাইপ B ৩০ মিনিটে ভর্তি করতে পারে এবং পাইপ C সেই ট্যাঙ্কটি ৪০ মিনিটে খালি করতে পারে। যদি এই তিনটি পাইপ একসাথে চালু করা হয়, তাহলে ট্যাঙ্কটি ভর্তি হতে কত সময় লাগবে?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 BTBX 48 (ET: BUET)]*
-   ক. ১৭.১৪ মিনিট
-   খ. ২০ মিনিট
-   গ. ৮ মিনিট
-   ঘ. কোনোটিই নয়
-
-6. **A man borrowed some money for 120 days. He asked the banker for the money and the banker charged Tk. 360 interest @ 6% per annum. What is the amount he borrowed?[ একজন ব্যক্তি ১২০ দিনের জন্য কিছু টাকা ধার নিলেন। ব্যাংক 6% বার্ষিক হারে 360 টাকা সুদ চার্জ করল। তিনি কত টাকা ধার নিয়েছিলেন? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 BTBX 496 (ET: ANZA)]*  
-   (a) Tk.  
-   18. 000  
-   (b) Tk. 16,000  
-   (c) Tk. 15,000  
-   (d) None of these
-
-7. **Math: 15 marks** *[Bangladesh Institute of Development Studies (BIDS) Programmer 06.07.2024 BTBX 486 (ET: BUET)]*  
-   i. যদি x^a = y^b = z^c এবং xyz = 1 হয় তবে ab + bc + ca এর মান নির্ণয় করুন।  
-   ii. একটি বৃত্তের ব্যাসার্ধ ২ সেমি ঐ বৃত্তের অন্তস্থ বর্গের ক্ষেত্রফল কত?  
-   iii. কোন একটি গ্রামের জনসংখ্যার ৯০% পুরুষ ৫০% যদি ৩০% পুরুষ বিবাহিত তাহলে ঐ গ্রামের মোট জনসংখ্যার কত ভাগ মহিলা অবিবাহিত।
-
-8. **A takes three times as long as B to do a piece of work. A and B together can finish the work in 15 days. A alone can do it in-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 NPU PreliAna 949]*  
-   (a) 15 days  
-   (b) 25 days  
-   (c) 45 days  
-   (d) 60 days
-
-9. **One pipe fills a tank in 6 hours and another fills it in 12 hours. How long will they take to fill it together?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
-   A. 4 hours  
-   B. 18 hours  
-   C. 3 hours  
-   D. 9 hours
 
 ## Trigonometry (6)
 

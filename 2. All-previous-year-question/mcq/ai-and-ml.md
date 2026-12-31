@@ -1,13 +1,13 @@
 <!-- TOC START -->
-**Table of Contents** — 1 subtopics · 66 questions
+**Table of Contents** — 1 subtopics · 68 questions
 
-- [Machine Learning & AI Concepts (66)](#machine-learning--ai-concepts-66)
+- [Machine Learning & AI Concepts (68)](#machine-learning--ai-concepts-68)
 
 <!-- TOC END -->
 
 ---
 
-## Machine Learning & AI Concepts (66)
+## Machine Learning & AI Concepts (68)
 
 1. **Which metric is the harmonic mean of precision and recall?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) ROC  
@@ -392,3 +392,15 @@
    B. Qwen  
    C. Doubao  
    D. Hunyuan
+
+67. **What is the primary function of a neural network?** *[Combined Bank Officer (IT) 27.07.2026 (ET: BIBM)]*  
+   A) Store data permanently  
+   B) Encrypt files  
+   C) Learn patterns from data for prediction or classification  
+   D) Compress files
+
+68. **Which ML model employs backpropagation?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 (ET: BPSC)]*  
+   A) MLP  
+   B) CNN  
+   C) RNN  
+   D) All of the above

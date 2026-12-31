@@ -1,56 +1,56 @@
 <!-- TOC START -->
-**Table of Contents** — 33 subtopics · 571 questions
+**Table of Contents** — 33 subtopics · 649 questions
 
-- [Subnetting & IP Addressing (126)](#subnetting--ip-addressing-126)
-  - [Subnetting & CIDR Calculations (86)](#subnetting--cidr-calculations-86)
-  - [IP Address Classes & Public/Private Ranges (28)](#ip-address-classes--publicprivate-ranges-28)
-  - [IP Addressing Fundamentals & Special Addresses (12)](#ip-addressing-fundamentals--special-addresses-12)
-- [OSI & TCP/IP Reference Model (59)](#osi--tcpip-reference-model-59)
-  - [OSI Model (31)](#osi-model-31)
+- [Subnetting & IP Addressing (137)](#subnetting--ip-addressing-137)
+  - [Subnetting & CIDR Calculations (95)](#subnetting--cidr-calculations-95)
+  - [IP Address Classes & Public/Private Ranges (29)](#ip-address-classes--publicprivate-ranges-29)
+  - [IP Addressing Fundamentals & Special Addresses (13)](#ip-addressing-fundamentals--special-addresses-13)
+- [OSI & TCP/IP Reference Model (61)](#osi--tcpip-reference-model-61)
+  - [OSI Model (32)](#osi-model-32)
   - [TCP/IP Model (12)](#tcpip-model-12)
-  - [OSI vs TCP/IP Comparison (7)](#osi-vs-tcpip-comparison-7)
+  - [OSI vs TCP/IP Comparison (8)](#osi-vs-tcpip-comparison-8)
   - [Off-topic / Misplaced Content (5)](#off-topic--misplaced-content-5)
   - [Networking Protocols & PDU Concepts (4)](#networking-protocols--pdu-concepts-4)
-- [Networking Fundamentals & Terminology (33)](#networking-fundamentals--terminology-33)
-- [Application Layer Protocols & Troubleshooting (DNS, DHCP, HTTPS) (26)](#application-layer-protocols--troubleshooting-dns-dhcp-https-26)
-- [Networking Devices (24)](#networking-devices-24)
-  - [Networking Devices (Hub, Switch, Router, Bridge, Gateway) (19)](#networking-devices-hub-switch-router-bridge-gateway-19)
+- [Networking Fundamentals & Terminology (36)](#networking-fundamentals--terminology-36)
+- [Application Layer Protocols & Troubleshooting (DNS, DHCP, HTTPS) (34)](#application-layer-protocols--troubleshooting-dns-dhcp-https-34)
+- [Networking Devices (28)](#networking-devices-28)
+  - [Networking Devices (Hub, Switch, Router, Bridge, Gateway) (23)](#networking-devices-hub-switch-router-bridge-gateway-23)
   - [Off-topic / Misplaced (4)](#off-topic--misplaced-4)
   - [Network Topology (1)](#network-topology-1)
-- [Transport Layer (TCP & UDP) (22)](#transport-layer-tcp--udp-22)
-- [Routing Protocols & Route Configuration (22)](#routing-protocols--route-configuration-22)
-  - [Routing Protocols & Route Configuration (21)](#routing-protocols--route-configuration-21)
+- [Wireless Networks & IoT (mmWave) (27)](#wireless-networks--iot-mmwave-27)
+- [Transport Layer (TCP & UDP) (24)](#transport-layer-tcp--udp-24)
+- [Routing Protocols & Route Configuration (24)](#routing-protocols--route-configuration-24)
+  - [Routing Protocols & Route Configuration (23)](#routing-protocols--route-configuration-23)
   - [Off-topic Math Problem (1)](#off-topic-math-problem-1)
-- [Physical Layer & Transmission Media (Cables & Wiring) (21)](#physical-layer--transmission-media-cables--wiring-21)
-  - [Physical Layer & Transmission Media (15)](#physical-layer--transmission-media-15)
+- [Physical Layer & Transmission Media (Cables & Wiring) (24)](#physical-layer--transmission-media-cables--wiring-24)
+  - [Physical Layer & Transmission Media (18)](#physical-layer--transmission-media-18)
   - [Off-topic / Misplaced (6)](#off-topic--misplaced-6)
-- [Wireless Networks & IoT (mmWave) (19)](#wireless-networks--iot-mmwave-19)
-- [Multiplexing & Bandwidth (19)](#multiplexing--bandwidth-19)
-  - [Multiplexing & Bandwidth Calculations (18)](#multiplexing--bandwidth-calculations-18)
-  - [Off-topic Math Problem (1)](#off-topic-math-problem-1)
-- [Network Address Translation (NAT) (18)](#network-address-translation-nat-18)
-  - [NAT & PAT (14)](#nat--pat-14)
+- [Multiplexing & Bandwidth (22)](#multiplexing--bandwidth-22)
+  - [Multiplexing & Bandwidth Calculations (21)](#multiplexing--bandwidth-calculations-21)
+  - [Off-topic Math Problem (1)](#off-topic-math-problem-1-1)
+- [Communication System & Transmission Modes (22)](#communication-system--transmission-modes-22)
+- [Network Address Translation (NAT) (19)](#network-address-translation-nat-19)
+  - [NAT & PAT (15)](#nat--pat-15)
   - [Off-topic (English/GK/math) (4)](#off-topic-englishgkmath-4)
-- [Communication System & Transmission Modes (17)](#communication-system--transmission-modes-17)
-- [Data Rate & Channel Capacity (Nyquist, Shannon) (16)](#data-rate--channel-capacity-nyquist-shannon-16)
-- [Error Detection & Data Communication (CRC, Throughput) (15)](#error-detection--data-communication-crc-throughput-15)
-- [Network Topologies (15)](#network-topologies-15)
-- [IPv6 Addressing (15)](#ipv6-addressing-15)
-- [Flow Control & Data Link Layer (Stop-and-Wait) (15)](#flow-control--data-link-layer-stop-and-wait-15)
+- [Data Rate & Channel Capacity (Nyquist, Shannon) (19)](#data-rate--channel-capacity-nyquist-shannon-19)
+- [Error Detection & Data Communication (CRC, Throughput) (18)](#error-detection--data-communication-crc-throughput-18)
+- [IPv6 Addressing (18)](#ipv6-addressing-18)
+- [Flow Control & Data Link Layer (Stop-and-Wait) (18)](#flow-control--data-link-layer-stop-and-wait-18)
+- [Network Topologies (16)](#network-topologies-16)
+- [Email Architecture & Protocols (SMTP, POP3, IMAP) (15)](#email-architecture--protocols-smtp-pop3-imap-15)
 - [Physical Layer & Optical Fiber (Attenuation & Power Budget) (14)](#physical-layer--optical-fiber-attenuation--power-budget-14)
+- [Digital Modulation & Signal Processing (BPSK, QPSK) (12)](#digital-modulation--signal-processing-bpsk-qpsk-12)
 - [Network Services (DHCP, NAT) (11)](#network-services-dhcp-nat-11)
-- [Digital Modulation & Signal Processing (BPSK, QPSK) (11)](#digital-modulation--signal-processing-bpsk-qpsk-11)
-- [Email Architecture & Protocols (SMTP, POP3, IMAP) (10)](#email-architecture--protocols-smtp-pop3-imap-10)
+- [Pulse Code Modulation (PCM) & Signal Processing (7)](#pulse-code-modulation-pcm--signal-processing-7)
 - [Application Layer & Well-Known Port Numbers (6)](#application-layer--well-known-port-numbers-6)
-- [Pulse Code Modulation (PCM) & Signal Processing (6)](#pulse-code-modulation-pcm--signal-processing-6)
-- [Switching Techniques (Circuit vs Packet Switching) (5)](#switching-techniques-circuit-vs-packet-switching-5)
-- [WAN Technologies (SONET/SDH, ATM, WDM) (5)](#wan-technologies-sonetsdh-atm-wdm-5)
-- [Network Layer (Packet Fragmentation & Tunneling) (4)](#network-layer-packet-fragmentation--tunneling-4)
+- [Switching Techniques (Circuit vs Packet Switching) (6)](#switching-techniques-circuit-vs-packet-switching-6)
+- [WAN Technologies (SONET/SDH, ATM, WDM) (6)](#wan-technologies-sonetsdh-atm-wdm-6)
+- [Network Layer (Packet Fragmentation & Tunneling) (6)](#network-layer-packet-fragmentation--tunneling-6)
 - [Satellite Communication (4)](#satellite-communication-4)
+- [Address Resolution (ARP & RARP) (4)](#address-resolution-arp--rarp-4)
 - [Analog Modulation & Radio Receivers (3)](#analog-modulation--radio-receivers-3)
 - [Spread Spectrum & Multiple Access (CDMA, FHSS, DSSS) (3)](#spread-spectrum--multiple-access-cdma-fhss-dsss-3)
 - [Line Coding & Digital Encoding (2)](#line-coding--digital-encoding-2)
-- [Address Resolution (ARP & RARP) (2)](#address-resolution-arp--rarp-2)
 - [VLANs & Subnetting Comparison (2)](#vlans--subnetting-comparison-2)
 - [High Availability & Redundancy Protocols (VRRP, HSRP) (1)](#high-availability--redundancy-protocols-vrrp-hsrp-1)
 
@@ -58,9 +58,9 @@
 
 ---
 
-# Subnetting & IP Addressing (126)
+# Subnetting & IP Addressing (137)
 
-## Subnetting & CIDR Calculations (86)
+## Subnetting & CIDR Calculations (95)
 
 ### 1. Divide the network 192.168.10.0/24 into four equal-sized subnets and determine the following for each subnet: *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
    - Network address
@@ -3657,7 +3657,7 @@ Answer: Given 172.16.20.0/25, to be shared by four departments — CSE, EEE, IPE
    - **The subnet count depends on the class default, the host count does not.** If the same /27 were applied to a Class C network, there would be only 2³ = 8 subnets — but still 30 hosts each.
    - Modern CIDR-based networks usually ignore the "number of subnets" question entirely, since the default mask is no longer meaningful. It survives in exams because the classful model is still taught.
 
-### 74. Given IP address 172.16.128.120/25 what is the subnet mask, network address, broadcast address and total usable host in this network? *[NACTAR Assistant Instructor (ICT) 2020 CMPCT 991 (ET: N/A)]*
+### 74. Given IP address 172.16.128.120/25 what is the subnet mask, network address, broadcast address and total usable host in this network? *[NACTAR Assistant Instructor (ICT) 2020 CMPCT 991 (ET: N/A)], [46th BCS Computer Science (971) (ET: BPSC)]*
 
    Answer:
 
@@ -3713,7 +3713,7 @@ Answer: Given 172.16.20.0/25, to be shared by four departments — CSE, EEE, IPE
    - A `/25` borrows exactly **one bit**, splitting a /24 into two halves. It is the gentlest possible subnetting.
    - Do not let the **third octet 128** confuse you with the **block size 128**. They are unrelated: the /25 boundary is inside the fourth octet, so the third octet is just copied.
 
-### 75. Given IP address is 172.168.10.0/24, administrator wants to create 32 subnets, then find out sub netmask, number of address of each subnet, first and last address of subnet 1, first and last address of subnet 32. *[Combined 4 Banks Assistant Programmer 2020 CMPCT 1012 (ET: DU)]*
+### 75. Given IP address is 172.168.10.0/24, administrator wants to create 32 subnets, then find out sub netmask, number of address of each subnet, first and last address of subnet 1, first and last address of subnet 32. *[Combined 4 Banks Assistant Programmer 2020 CMPCT 1012 (ET: DU)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 (ET: N/A)]*
 
 Answer: Given 172.168.10.0/24, the administrator wants **32 subnets**.
 
@@ -4459,7 +4459,446 @@ Answer: The address 172.16.2.1/22 is a **host** address. The first job is to fin
    - The block size is simply `256 - (last octet of the mask)`: `256 - 128 = 128`, `256 - 192 = 64`. Subnet addresses then count up in steps of that block size.
    - Do not forget the "-2" in `2^h - 2`. With `h = 6` the subnet has 64 addresses but only **62** usable hosts.
 
-## IP Address Classes & Public/Private Ranges (28)
+### 87. An ISP has been assigned the networks 192.168.0.0/24, 192.168.1.0/24, 192.168.2.0/24, and 192.168.3.0/24. To reduce routing table entries, the network engineer decides to use CIDR-based route aggregation. Determine the supernet address and explain how supernetting improves routing efficiency. *[Combined Bank Assistant Database Administrator 08.05.2026]*
+
+Answer: The supernet address is `192.168.0.0/22` (mask `255.255.252.0`). It covers 192.168.0.0 to 192.168.3.255, so the four /24 routes become one route, which makes routing tables smaller and routing faster.
+
+Supernetting (route aggregation) means joining several contiguous smaller networks into one bigger network with a shorter prefix.
+
+Finding the supernet
+
+Step 1: The first two octets (192.168) are the same. Write the third octet in binary.
+
+```
+192.168.0.0  ->  ... .000000|00.00000000
+192.168.1.0  ->  ... .000000|01.00000000
+192.168.2.0  ->  ... .000000|10.00000000
+192.168.3.0  ->  ... .000000|11.00000000
+```
+
+Step 2: Common bits = 16 (first two octets) + 6 (third octet) = `22`.
+
+Step 3: Keep the common bits and set the rest to 0: `192.168.0.0/22`.
+
+Check
+- 4 networks = 2^2, so we borrow back 2 bits: /24 - 2 = /22.
+- The first network (third octet 0) is divisible by 4, so the block starts on a correct boundary.
+- Mask `/22` = `255.255.252.0`. Block size = 256 - 252 = 4. Range = `192.168.0.0` - `192.168.3.255` (1024 addresses).
+
+| Item | Value |
+|---|---|
+| Supernet address | `192.168.0.0/22` |
+| Subnet mask | `255.255.252.0` |
+| First address | `192.168.0.0` |
+| Last address | `192.168.3.255` |
+| Total addresses | 1024 |
+
+How supernetting improves routing efficiency
+- Fewer routing table entries: other routers keep 1 route instead of 4. On the Internet this saves thousands of entries.
+- Faster lookup: a smaller table means quicker route lookup for each packet, and less router memory and CPU.
+- Fewer routing updates: the ISP advertises one route. If one inside /24 link flaps, the summary stays the same, so the change does not spread to the whole network (more stability).
+- Less bandwidth used by routing protocol messages.
+
+Points to note
+- Rules: the networks must be contiguous, their count must be a power of 2, and the first network must be on the block boundary.
+- Routers and routing protocols must support CIDR (classless routing), for example OSPF, EIGRP, BGP, RIPv2.
+- Do not aggregate addresses you do not own; a too-wide summary sends traffic the wrong way.
+
+### 88. Differentiate between IPv4 and IPv6. Given the IP address 192.168.10.0/24, calculate. Number of subnets if borrowed bits = 3 and hosts per subnet. *[Combined Bank Assistant Engineer (IT) / AME 24.01.2026]*
+
+Answer: IPv4 uses 32-bit addresses and IPv6 uses 128-bit addresses (more differences in the table). For 192.168.10.0/24 with 3 borrowed bits, we get 8 subnets and 30 usable hosts per subnet (new mask /27 = 255.255.255.224).
+
+(a) IPv4 vs IPv6
+
+| Point | IPv4 | IPv6 |
+|---|---|---|
+| Address size | 32 bits | 128 bits |
+| Number of addresses | 2^32 (about 4.3 billion) | 2^128 (practically unlimited) |
+| Written as | Dotted decimal, `192.168.1.1` | Hexadecimal with colons, `2001:db8::1` |
+| Header | 20 to 60 bytes, with a checksum | Fixed 40 bytes, no checksum (simpler, faster) |
+| Broadcast | Yes | No broadcast; uses multicast and anycast |
+| Address setup | Manual or DHCP | Manual, DHCPv6 or `SLAAC` (the host builds its own address) |
+| Fragmentation | By the sender and by routers | Only by the sender |
+| Security (IPsec) | Optional add-on | Built into the design |
+| NAT | Widely needed to save addresses | Not needed |
+
+(b) Subnetting 192.168.10.0/24 with 3 borrowed bits
+
+Formula:
+```
+   Number of subnets         = 2^(borrowed bits)
+   Host bits                 = 32 - new prefix
+   Usable hosts per subnet   = 2^(host bits) - 2
+```
+Put in the numbers:
+```
+   New prefix        = /24 + 3 = /27
+   Subnet mask       = 11111111.11111111.11111111.11100000
+                     = 255.255.255.224
+   Number of subnets = 2^3 = 8
+   Host bits         = 32 - 27 = 5
+   Hosts per subnet  = 2^5 - 2 = 32 - 2 = 30
+   Block size        = 256 - 224 = 32
+```
+
+| Subnet | Network address | First host | Last host | Broadcast |
+|---|---|---|---|---|
+| 1 | `192.168.10.0` | `192.168.10.1` | `192.168.10.30` | `192.168.10.31` |
+| 2 | `192.168.10.32` | `192.168.10.33` | `192.168.10.62` | `192.168.10.63` |
+| 3 | `192.168.10.64` | `192.168.10.65` | `192.168.10.94` | `192.168.10.95` |
+| 4 | `192.168.10.96` | `192.168.10.97` | `192.168.10.126` | `192.168.10.127` |
+| 5 | `192.168.10.128` | `192.168.10.129` | `192.168.10.158` | `192.168.10.159` |
+| 6 | `192.168.10.160` | `192.168.10.161` | `192.168.10.190` | `192.168.10.191` |
+| 7 | `192.168.10.192` | `192.168.10.193` | `192.168.10.222` | `192.168.10.223` |
+| 8 | `192.168.10.224` | `192.168.10.225` | `192.168.10.254` | `192.168.10.255` |
+
+Check: 8 subnets × 32 addresses = 256 addresses, which is exactly the whole /24.
+
+Final answer: 8 subnets, 30 usable hosts per subnet, subnet mask 255.255.255.224 (/27).
+
+Points to note
+- We subtract 2 from the host count because the first address is the network address and the last is the broadcast address.
+- We do not subtract 2 from the subnet count; with modern (classless) routing all 2^n subnets are usable.
+
+### 89. Given IP address 192.168.1.0 and divided four subnets in equal size: A) find the new subnet mask (CIDR) B) find out first usable host address of subnetting *[Sonali Bank Assistant Database Administrator 09.01.2026]*
+
+Answer: (A) The new subnet mask is `255.255.255.192`, which is `/26` in CIDR. (B) The first usable host addresses of the four subnets are `192.168.1.1`, `192.168.1.65`, `192.168.1.129` and `192.168.1.193`.
+
+Given
+- `192.168.1.0` is a Class C address, so its default mask is `/24` (`255.255.255.0`). The question gives no prefix, so we take `/24`.
+- We need 4 equal subnets.
+
+Step 1: bits to borrow
+```
+Formula: 2^n >= number of subnets
+2^n >= 4   ->   n = 2 bits
+New prefix = 24 + 2 = /26
+```
+
+Step 2: new subnet mask (part A)
+```
+/26 = 11111111.11111111.11111111.11000000
+    = 255.255.255.192
+```
+
+Step 3: block size and hosts
+```
+Block size  = 256 - 192 = 64
+Host bits   = 32 - 26 = 6
+Usable hosts per subnet = 2^6 - 2 = 62
+```
+
+Step 4: the four subnets (part B)
+
+| Subnet | Network address | First usable host | Last usable host | Broadcast |
+|---|---|---|---|---|
+| 1 | `192.168.1.0/26` | `192.168.1.1` | `192.168.1.62` | `192.168.1.63` |
+| 2 | `192.168.1.64/26` | `192.168.1.65` | `192.168.1.126` | `192.168.1.127` |
+| 3 | `192.168.1.128/26` | `192.168.1.129` | `192.168.1.190` | `192.168.1.191` |
+| 4 | `192.168.1.192/26` | `192.168.1.193` | `192.168.1.254` | `192.168.1.255` |
+
+- First usable host = network address + 1.
+- Check: 4 subnets × 64 addresses = 256 addresses, which is exactly one `/24`.
+
+Final answer:
+- A) New subnet mask = `/26` = `255.255.255.192`
+- B) First usable hosts = `192.168.1.1`, `192.168.1.65`, `192.168.1.129`, `192.168.1.193` (the first subnet's first usable host is `192.168.1.1`)
+
+Points to note
+- The network address (`.0`, `.64`, …) and the broadcast address (`.63`, `.127`, …) can never be given to a host.
+- Common mistake: borrowing bits with `2^n - 2 >= 4`. That old rule is not used for subnets now; `2^n >= 4` is correct.
+
+### 90. Given an IP address 10.10.250.0/24. Find total number of computer connected in a network and list of network ID *[Dutch Bangla Bank MTO Card Operation 16.02.2024 (ET: BUET)]*
+
+Answer: In 10.10.250.0/24, 24 bits are the network part and 8 bits are the host part. So the network has 2^8 = 256 addresses, and 256 - 2 = 254 computers (hosts) can be connected. The network ID is 10.10.250.0 and the broadcast address is 10.10.250.255.
+
+Step 1: Subnet mask
+```
+/24 = 11111111.11111111.11111111.00000000
+    = 255.255.255.0
+```
+
+Step 2: Host bits and number of hosts
+```
+Host bits      h = 32 - 24 = 8
+Total addresses  = 2^h = 2^8 = 256
+Usable hosts     = 2^h - 2 = 256 - 2 = 254
+```
+Two addresses are reserved: the all-0 host part (network ID) and the all-1 host part (broadcast).
+
+Step 3: Network ID, host range and broadcast
+
+| Item | Value |
+|---|---|
+| Network ID | 10.10.250.0 |
+| Subnet mask | 255.255.255.0 |
+| First usable host | 10.10.250.1 |
+| Last usable host | 10.10.250.254 |
+| Broadcast address | 10.10.250.255 |
+| Usable hosts (computers) | 254 |
+
+Check: AND the address with the mask.
+```
+10.10.250.0 AND 255.255.255.0 = 10.10.250.0   (network ID)
+```
+
+List of network IDs if the 10.0.0.0 block is cut into /24 networks
+- 10.x.x.x is a Class A private block (10.0.0.0/8, RFC 1918).
+- Using /24 instead of the default /8 borrows 24 - 8 = 16 bits, so it makes 2^16 = 65,536 networks of 254 hosts each.
+```
+10.0.0.0/24, 10.0.1.0/24, 10.0.2.0/24, ... , 10.0.255.0/24,
+10.1.0.0/24, ... , 10.10.249.0/24, 10.10.250.0/24 (the given one),
+10.10.251.0/24, ... , 10.255.255.0/24
+```
+- Block size = 256 - 255 = 1 in the third octet, so each next network ID adds 1 to the third octet.
+
+Final answer: 254 computers can be connected; network ID = 10.10.250.0 (broadcast 10.10.250.255, hosts 10.10.250.1 to 10.10.250.254).
+
+Points to note
+- Do not count the network ID and broadcast address as hosts; 256 is the total number of addresses, not hosts.
+- If the router (gateway) uses one address, 253 addresses remain for the other computers.
+- 10.10.250.0/24 is a private address, so these computers reach the internet through NAT.
+
+### 91. Using this IP 172.16.16.137/22 find the answer of the following question. *[Combined Bank Senior Officer (IT) 31.01.2022]*
+
+i. Subnet Mask
+ii. Block Size.
+iii. Network Address
+iv. Broadcast Address
+v. Total valid Host.
+
+Answer: For `172.16.16.137/22`: subnet mask `255.255.252.0`, block size `4` (in the third octet), network address `172.16.16.0`, broadcast address `172.16.19.255`, total valid hosts `1022`.
+
+Step 1: Subnet mask
+- `/22` means 22 network bits: `8 + 8 + 6`.
+```
+11111111.11111111.11111100.00000000
+   255  .   255  .   252  .    0
+```
+- Subnet mask = `255.255.252.0`
+
+Step 2: Block size
+- The "interesting" octet is the third one (mask value 252).
+- Block size = `256 − 252 = 4`. Subnets in the third octet start at 0, 4, 8, 12, 16, 20, ...
+
+Step 3: Network address
+- The third octet of the IP is 16. The block that contains 16 starts at 16 (16 is a multiple of 4) and ends at 19.
+- Check by binary AND of the third octet: `16 = 00010000`, `252 = 11111100`, AND gives `00010000 = 16`. Fourth octet: mask 0, so 0.
+- Network address = `172.16.16.0`
+
+Step 4: Broadcast address
+- Next network starts at `172.16.20.0`, so the broadcast is one less.
+- Broadcast address = `172.16.19.255`
+
+Step 5: Total valid hosts
+- Host bits = `32 − 22 = 10`.
+- Valid hosts = `2^10 − 2 = 1024 − 2 = 1022`.
+- Usable range: `172.16.16.1` to `172.16.19.254`.
+
+| Item | Value |
+|---|---|
+| (i) Subnet mask | `255.255.252.0` |
+| (ii) Block size | 4 (third octet) |
+| (iii) Network address | `172.16.16.0` |
+| (iv) Broadcast address | `172.16.19.255` |
+| (v) Total valid hosts | 1022 |
+
+Final answer: mask `255.255.252.0`, block size 4, network `172.16.16.0`, broadcast `172.16.19.255`, 1022 hosts.
+
+Points to note
+- Subtract 2 for hosts (network and broadcast addresses cannot be given to a host).
+- Common mistake: using block size in the fourth octet. For /17 to /24 the block size is counted in the third octet.
+
+### 92. A Classless IP Address is: 105.38.89.230/20. Find out the answer of the following question. *[Combined 3 Bank AE (IT)/ AHME/ SO 24.12.2021 (ET: ANZA)]*
+
+(i) What is Net id and Host id?
+(ii) What is network address and broadcast address?
+(ii) What is network size?
+(iv) If this classless IP address is used to classfull IP address what will be the class?
+
+Answer: For `105.38.89.230/20`: the net id is the first 20 bits (`105.38.80`, with mask `255.255.240.0`) and the host id is the last 12 bits (`0.0.9.230`). The network address is `105.38.80.0`, the broadcast address is `105.38.95.255`, the network size is `2^12 = 4096` addresses (`4094` usable hosts), and as a classful address it is Class A.
+
+Note: the source prints the third sub-part as "(ii)" again; it is the third part, network size.
+
+Step 1: the mask
+- `/20` means 20 network bits and `32 - 20 = 12` host bits.
+- Mask = `11111111.11111111.11110000.00000000` = `255.255.240.0`.
+- The "interesting" octet is the third one (mask 240). Block size = `256 - 240 = 16`.
+
+Step 2: write the IP in binary (third octet is where the split happens)
+
+```text
+IP    105      .38       .89        .230
+      01101001 .00100110 .0101|1001 .11100110
+Mask  11111111 .11111111 .1111|0000 .00000000
+           20 network bits | 12 host bits
+```
+
+(i) Net id and host id
+- Net id = the first 20 bits = `105.38.80` (written as the network `105.38.80.0`). The third octet keeps `0101` and the rest becomes 0: `0101 0000` = 80.
+- Host id = the last 12 bits = `1001 11100110` = `0.0.9.230` (`9 x 256 + 230 = 2534` in decimal).
+
+(ii) Network address and broadcast address
+- Third octet 89 lies in the block `80 to 95` (multiples of 16: 64, 80, 96).
+- Network address: host bits all 0 = `105.38.80.0`.
+- Broadcast address: host bits all 1 = `105.38.95.255`.
+
+(iii) Network size
+- Total addresses = `2^12 = 4096`.
+- Usable hosts = `4096 - 2 = 4094` (network and broadcast addresses cannot be given to hosts).
+
+| Item | Value |
+|---|---|
+| Subnet mask | `255.255.240.0` |
+| Network address | `105.38.80.0` |
+| First usable host | `105.38.80.1` |
+| Last usable host | `105.38.95.254` |
+| Broadcast address | `105.38.95.255` |
+| Total addresses / usable hosts | `4096` / `4094` |
+
+(iv) Class in classful addressing
+- In classful addressing the class depends only on the first octet: `105` is between `1` and `126`.
+- So it is a Class A address, with default mask `255.0.0.0` (`/8`), net id `105` and host id `38.89.230`.
+
+Check
+- `80 + 16 - 1 = 95`, so the block `105.38.80.0` to `105.38.95.255` holds exactly `16 x 256 = 4096` addresses.
+
+Points to note
+- In CIDR, the prefix (`/20`), not the first octet, decides the net id. The class is only asked about the old classful view.
+- A common mistake is to take `89` as the network's third octet. Always round down to the block start (80).
+
+### 93. 2. (b) Consider the IPv4 address 172.16.68.230, the original subnet mask 255.255.0.0, and new subnet mask 255.255.240.0. Using those parameters, determine the following: *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
+
+   (i) Number of subnets that will be created
+   (ii) Number of hosts per subnet
+   (iii)Broadcast address in the network of the current IP address.(6 marks)
+
+Answer: (i) 16 subnets, (ii) 4094 usable hosts per subnet, (iii) the broadcast address of the subnet that holds 172.16.68.230 is 172.16.79.255.
+
+Given
+- IP address: `172.16.68.230`
+- Original mask: `255.255.0.0` = /16
+- New mask: `255.255.240.0` = /20
+
+Masks in binary
+
+```
+ 255.255.0.0   = 11111111.11111111.00000000.00000000   (/16)
+ 255.255.240.0 = 11111111.11111111.11110000.00000000   (/20)
+                                     ^^^^
+                              4 borrowed subnet bits
+```
+
+(i) Number of subnets
+- Borrowed bits s = 20 − 16 = 4
+- Subnets = 2^s = 2^4 = 16
+
+(ii) Number of hosts per subnet
+- Host bits h = 32 − 20 = 12
+- Usable hosts = 2^h − 2 = 2^12 − 2 = 4096 − 2 = 4094
+- We subtract 2 for the network address and the broadcast address.
+
+(iii) Broadcast address of the current network
+- Block size in the 3rd octet = 256 − 240 = 16. So subnets start at 0, 16, 32, 48, 64, 80, ...
+- The 3rd octet of the IP is 68. It lies between 64 and 79, so the subnet starts at 64.
+- AND check: 68 = 01000100, 240 = 11110000, so 68 AND 240 = 01000000 = 64.
+
+| Item | Value |
+|---|---|
+| Network address | 172.16.64.0/20 |
+| First usable host | 172.16.64.1 |
+| Last usable host | 172.16.79.254 |
+| Broadcast address | 172.16.79.255 |
+| Next subnet | 172.16.80.0 |
+
+- Broadcast = next subnet − 1 = 172.16.80.0 − 1 = 172.16.79.255 (all 12 host bits set to 1).
+
+Final answer: 16 subnets; 4094 hosts per subnet; broadcast address 172.16.79.255.
+
+Points to note
+- 172.16.0.0/16 is a private Class B block, so the original mask /16 is its default mask.
+- Common mistake: writing the broadcast as 172.16.68.255. With a /20 mask the host part also covers 4 bits of the 3rd octet.
+
+### 94. 5(a) You are assigned to a subnet 199.2.1.0/24. You have to assign subnets into five floors each. Now determine the range of ip address with a subnet? *[BR-Powergen Assistant Engineer 29.03.2024 (ET: BUET)]*
+
+Answer: Five floors need 5 subnets. We borrow 3 bits (2^3 = 8 >= 5), so the new mask is `/27` (`255.255.255.224`). Each subnet has 32 addresses and 30 usable hosts. Floors 1-5 get 199.2.1.0/27, .32/27, .64/27, .96/27 and .128/27; three subnets stay spare.
+
+(The question is read as "divide 199.2.1.0/24 into one subnet for each of five floors".)
+
+Step 1: Bits to borrow
+- Formula: `2^n >= number of subnets`.
+- 2^2 = 4 is too small, 2^3 = 8 is enough, so n = 3.
+- New prefix = 24 + 3 = `/27`. Mask = `255.255.255.224`.
+
+Step 2: Hosts per subnet
+- Host bits = 32 - 27 = 5.
+- Addresses = 2^5 = 32. Usable hosts = 2^5 - 2 = `30` (minus network and broadcast).
+
+Step 3: Block size
+- Block size = 256 - 224 = `32`. Subnets start at 0, 32, 64, 96, 128, 160, 192, 224.
+
+Step 4: Ranges
+
+| Floor | Subnet (network) | Usable host range | Broadcast |
+|---|---|---|---|
+| Floor 1 | `199.2.1.0/27` | 199.2.1.1 - 199.2.1.30 | 199.2.1.31 |
+| Floor 2 | `199.2.1.32/27` | 199.2.1.33 - 199.2.1.62 | 199.2.1.63 |
+| Floor 3 | `199.2.1.64/27` | 199.2.1.65 - 199.2.1.94 | 199.2.1.95 |
+| Floor 4 | `199.2.1.96/27` | 199.2.1.97 - 199.2.1.126 | 199.2.1.127 |
+| Floor 5 | `199.2.1.128/27` | 199.2.1.129 - 199.2.1.158 | 199.2.1.159 |
+| Spare | `199.2.1.160/27` | 199.2.1.161 - 199.2.1.190 | 199.2.1.191 |
+| Spare | `199.2.1.192/27` | 199.2.1.193 - 199.2.1.222 | 199.2.1.223 |
+| Spare | `199.2.1.224/27` | 199.2.1.225 - 199.2.1.254 | 199.2.1.255 |
+
+Check: 8 subnets x 32 addresses = 256 = the whole /24.
+
+Final answer: mask `255.255.255.224` (/27), 30 hosts per floor, ranges as in the table (floors 1-5).
+
+Points to note
+- The first usable host is usually given to the floor's router (default gateway), for example 199.2.1.1 for floor 1.
+- If a floor needs more than 30 hosts, /27 is too small; use VLSM and give that floor a /26 (62 hosts).
+- Common mistake: borrowing only 2 bits (4 subnets) for 5 floors.
+
+### 95. 5(b) 20.20.2.1/20 how many possible host in this ip address ? *[BR-Powergen Assistant Engineer 29.03.2024 (ET: BUET)]*
+
+Answer: A /20 leaves 12 host bits, so the network has 2^12 - 2 = `4094` usable hosts. The address 20.20.2.1 belongs to network `20.20.0.0/20` (hosts 20.20.0.1 to 20.20.15.254).
+
+Formula
+- Host bits `h = 32 - prefix`.
+- Usable hosts = `2^h - 2` (we remove the network address and the broadcast address).
+
+Step 1: Host bits
+```
+h = 32 - 20 = 12
+```
+
+Step 2: Hosts
+```
+Total addresses = 2^12 = 4096
+Usable hosts    = 4096 - 2 = 4094
+```
+
+Step 3: Which network is it? (check)
+- `/20` mask = `255.255.240.0`. The interesting octet is the third one.
+- Block size = 256 - 240 = 16. Blocks in the third octet: 0, 16, 32 ...
+- Third octet of the IP is 2, which lies in block 0-15.
+
+| Item | Value |
+|---|---|
+| Subnet mask | `255.255.240.0` |
+| Network address | `20.20.0.0` |
+| First usable host | `20.20.0.1` |
+| Last usable host | `20.20.15.254` |
+| Broadcast address | `20.20.15.255` |
+| Usable hosts | `4094` |
+
+Final answer: `4094` possible hosts.
+
+Points to note
+- The answer depends only on the prefix (/20), not on the IP itself; the IP only tells which /20 block it is in.
+- Do not forget the "- 2". 4096 is the number of addresses, not of usable hosts.
+
+## IP Address Classes & Public/Private Ranges (29)
 
 ### 1. (a) IP address এবং MAC/MU এর পার্থক্য লেখ।
    (b) Classfull এবং Classless IP address এর মধ্যে পার্থক্য লেখ।
@@ -5573,7 +6012,43 @@ Answer: A subnet mask is used because an IP address alone does not say where the
 
    *Without the mask an address is just 32 bits — the mask is what turns it into "this network, that host". (Diagram: GeeksforGeeks, "Introduction of Classful IP Addressing".)*
 
-## IP Addressing Fundamentals & Special Addresses (12)
+### 29. 6. (c) An MAC address is stated a 183.125.67.13; what do you understand by this address. 4 marks *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
+
+Answer: 183.125.67.13 is not a MAC address. It is written in dotted-decimal form with four numbers from 0 to 255, so it is an IPv4 address (32 bits). It is a Class B, public, unicast address: network part 183.125, host part 67.13, default mask 255.255.0.0.
+
+Why it cannot be a MAC address
+- A MAC address is 48 bits, written as 6 pairs of hexadecimal digits, for example `00:1A:2B:3C:4D:5E`.
+- 183.125.67.13 has only 4 decimal numbers (4 × 8 = 32 bits), which is the IPv4 format.
+- So the question's "MAC address" is really an IP address (a mix-up in the question). We read it as an IPv4 address.
+
+What the address tells us
+
+| Item | Value | Reason |
+|---|---|---|
+| Version | IPv4 | 4 octets, dotted decimal |
+| Class | B | First octet 183 lies in 128 to 191 |
+| First bits | 10 | 183 = 10110111 in binary |
+| Default mask | 255.255.0.0 (/16) | Class B default |
+| Network ID | 183.125.0.0 | First 2 octets |
+| Host ID | 0.0.67.13 | Last 2 octets |
+| Broadcast (default) | 183.125.255.255 | All host bits = 1 |
+| Type | Public, unicast | Not 172.16.0.0 to 172.31.255.255 (private Class B) |
+
+- A Class B network can hold 2^16 − 2 = 65,534 hosts.
+
+Binary form
+
+```
+ 183      . 125      . 67       . 13
+ 10110111 . 01111101 . 01000011 . 00001101
+ |<---- network ---->| |<----- host ----->|
+```
+
+Points to note
+- IP address = logical address, works at layer 3, can change. MAC address = physical address, burnt into the network card, works at layer 2.
+- ARP is used to find the MAC address that belongs to an IP address like this on a LAN.
+
+## IP Addressing Fundamentals & Special Addresses (13)
 
 ### 1. Complete the following table by identifying the source IP address and destination IP address of each packet (P1-P5) based on the network diagram. *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
 
@@ -5966,11 +6441,49 @@ Answer: The Domain Name System (DNS) is a hierarchical, decentralized naming sys
 
    *The hierarchy is walked only on a cache miss. Each answer carries a TTL, and until it expires the resolver answers from memory. (Diagram: GeeksforGeeks, "Domain Name System (DNS)".)*
 
-# OSI & TCP/IP Reference Model (59)
+### 13. What is Subnet mask and Localhost IP address? *[The Security Printing Corporation (Bangladesh) Ltd. Sub Assistant Maintenance Engineer 15.01.2022]*
+
+Answer: A subnet mask is a 32-bit number that shows which part of an IP address is the network part and which part is the host part. The localhost IP address is `127.0.0.1`, the loopback address a computer uses to talk to itself.
+
+Subnet mask
+- Written like an IP address, for example `255.255.255.0`, or in short `/24`.
+- The 1-bits mark the network part; the 0-bits mark the host part.
+- The device does a bitwise AND of its IP address and the mask to find its network address. It uses this to decide if another device is on the same network (send directly) or on another network (send to the default gateway).
+
+Example: IP `192.168.1.10`, mask `255.255.255.0`
+```
+IP      : 11000000.10101000.00000001.00001010   192.168.1.10
+Mask    : 11111111.11111111.11111111.00000000   255.255.255.0
+AND     : 11000000.10101000.00000001.00000000   192.168.1.0  (network)
+Host part = last 8 bits -> 2^8 - 2 = 254 usable hosts
+```
+
+Default masks
+
+| Class | Default mask | CIDR |
+|---|---|---|
+| A | `255.0.0.0` | /8 |
+| B | `255.255.0.0` | /16 |
+| C | `255.255.255.0` | /24 |
+
+Localhost IP address
+- `localhost` is the name of your own computer. It maps to `127.0.0.1` (IPv4) and `::1` (IPv6).
+- The whole block `127.0.0.0/8` is reserved for loopback, but `127.0.0.1` is the one normally used.
+- Packets sent to it never leave the computer; they loop back inside the network software.
+
+Uses of localhost
+- Testing a web server or database on your own PC, for example `http://localhost:8080`.
+- Checking that the TCP/IP stack works: `ping 127.0.0.1`.
+
+Points to note
+- A subnet mask is never used alone; it always goes with an IP address.
+- `127.0.0.1` cannot be reached from another computer.
+
+# OSI & TCP/IP Reference Model (61)
 
 > Best Tutorial: [GeeksforGeeks - Open Systems Interconnection Model (OSI)](https://www.geeksforgeeks.org/computer-networks/open-systems-interconnection-model-osi/)
 
-## OSI Model (31)
+## OSI Model (32)
 
 ### 1. Explain the OSI reference model and the functions of its seven layers. *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
@@ -6963,7 +7476,7 @@ The OSI layers
 
    *Note what the unit of data is called at each stage — **data** at the top three layers, **segment** at Transport, **packet** at Network, **frame** at Data Link and **bits** at Physical. Exam questions very often ask for exactly that sequence. (Diagram: GeeksforGeeks, "Layers of OSI Model".)*
 
-### 29. OSI model এর layer গুলোর নাম লিখ। *[NPCBL Junior Technical Engineer 2019 CMPCT 1148 (ET: BUET)]*
+### 29. OSI model এর layer গুলোর নাম লিখ। *[NPCBL Junior Technical Engineer 2019 CMPCT 1148 (ET: BUET)], [Gas Transmission Company Limited Sub Assistant Engineer (CSE) 26.11.2021 (ET: BUET)]*
 
    Answer: *(Answered in English, as required for IT topics.)*
 
@@ -7092,6 +7605,35 @@ Answer:
    Points to note
    - Keep the PDUs in order: **bit (L1) → frame (L2) → packet (L3) → segment (L4)**.
    - The Data Link layer only **detects** errors with its CRC; it does not usually correct them. Recovery is left to retransmission, either here or at the Transport layer.
+
+### 32. OSI model এর চারটি ধাপ লিখুন । *[Jalalabad Gas Transmission and Distribution System Ltd Sub Assistant Engineer (Computer) 17.09.2021 (ET: BUET)]*
+
+Answer: The OSI model has seven layers (steps). Any four of them are: Physical layer, Data Link layer, Network layer and Transport layer. The full order from bottom to top is Physical, Data Link, Network, Transport, Session, Presentation, Application.
+
+(Answered in English, as required for IT topics.)
+
+![The seven OSI layers from Application at the top to Physical at the bottom, with the job of each layer written beside it](images/osi-seven-layers.png)
+
+*The OSI model splits network communication into seven layers; each layer serves the layer above it.*
+
+Four layers of the OSI model
+
+| Layer | Name | Main job | Example |
+|---|---|---|---|
+| 1 | Physical | Sends raw bits (0 and 1) as electrical, light or radio signals | Cable, hub, connector |
+| 2 | Data Link | Puts bits into `frames` and moves them hop to hop; uses MAC addresses; detects errors | Switch, Ethernet |
+| 3 | Network | Moves `packets` from source to destination across networks; logical (IP) addressing and routing | Router, IP |
+| 4 | Transport | End-to-end (process to process) delivery; splits data into `segments`; flow and error control | TCP, UDP |
+
+The other three layers
+- Layer 5, Session: opens, manages and closes the session between two applications.
+- Layer 6, Presentation: translation, encryption and compression of data.
+- Layer 7, Application: gives network services to the user, for example HTTP, FTP, SMTP, DNS.
+
+Points to note
+- OSI stands for Open Systems Interconnection. It was published by ISO in 1984 (ISO 7498).
+- An easy way to remember the order from bottom to top: "Please Do Not Throw Sausage Pizza Away".
+- If the examiner meant the four layers of the TCP/IP model, they are: Network Access (Link), Internet, Transport and Application.
 
 ## TCP/IP Model (12)
 
@@ -7290,7 +7832,7 @@ Answer:
 
    *Match each protocol to its layer as you revise: Ethernet and Wi-Fi at Network Access, IP and ICMP at Internet, TCP and UDP at Transport, HTTP, FTP, SMTP and DNS at Application. (Diagram: GeeksforGeeks, "TCP/IP Model".)*
 
-### 7. What is TCP/IP model? Briefly explain TCP/IP model. *[RAKUB Network System Engineer (PO) 10.10.2021 CMPCT 837 (ET: N/A)], [EGCB Sub-Divisional Engineer (ICT) 28.01.2023 CMPCT 563 (ET: BUET)]*
+### 7. What is TCP/IP model? Briefly explain TCP/IP model. *[RAKUB Network System Engineer (PO) 10.10.2021 CMPCT 837 (ET: N/A)], [EGCB Sub-Divisional Engineer (ICT) 28.01.2023 CMPCT 563 (ET: BUET)], [46th BCS Computer Science (971) (ET: BPSC)]*
 
 Answer:
 
@@ -7416,7 +7958,7 @@ Answer: (Answered in English, as required for IT topics.) The TCP/IP protocol su
 
    - Together: the application hands data to TCP, TCP makes it reliable and adds ports, IP adds addresses and finds the path, and the link layer physically moves it. The result is that any two hosts on earth can exchange data.
 
-## OSI vs TCP/IP Comparison (7)
+## OSI vs TCP/IP Comparison (8)
 
 ### 1. Differentiate between OSI Model and TCP/IP Model. Draw the diagram of 4 Layers of TCP/IP Model including the main function of each layer and related protocols. List some basic functions performed at MAC layer. *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 CMPCT 530 (ET: MIST)]*
 
@@ -7701,6 +8243,49 @@ Mapping and comparison
    ![A side-by-side comparison of the seven-layer OSI reference model and the four-layer TCP/IP protocol suite, with the corresponding layers aligned](images/osi-vs-tcpip.webp)
 
    *ISO is the organisation, OSI is the model it published, and TCP/IP is the suite the internet really runs on — keep the three names apart in the answer. (Diagram: GeeksforGeeks, "Difference between OSI and TCP/IP Model".)*
+
+### 8. What is OSI model? Describe briefly about OSI model layer? Difference between OSI and TCP IP layer? *[The Security Printing Corporation (Bangladesh) Ltd. Sub Assistant Maintenance Engineer 15.01.2022]*
+
+Answer: The OSI (Open Systems Interconnection) model is a 7-layer reference model made by ISO that explains how data moves from one computer to another over a network. Each layer does one job and serves the layer above it. TCP/IP is the 4-layer model that the Internet actually uses.
+
+What is the OSI model
+- It is a conceptual guide, not a real protocol. It splits network communication into 7 layers.
+- When data is sent, it goes down the layers on the sender (each layer adds its header) and up the layers on the receiver.
+
+The seven layers (top to bottom)
+
+| No. | Layer | Main job | Data unit | Examples |
+|---|---|---|---|---|
+| 7 | Application | Gives network services to the user's programs | Data | HTTP, FTP, SMTP, DNS |
+| 6 | Presentation | Translation, encryption, compression of data | Data | SSL/TLS, JPEG, ASCII |
+| 5 | Session | Opens, manages and closes sessions between two programs | Data | NetBIOS, RPC |
+| 4 | Transport | End-to-end delivery, segmentation, flow and error control, port numbers | Segment | TCP, UDP |
+| 3 | Network | Logical (IP) addressing and routing between networks | Packet | IP, ICMP, routers |
+| 2 | Data Link | Framing, MAC addressing, error detection on one link | Frame | Ethernet, PPP, switches |
+| 1 | Physical | Sends raw bits as signals over the cable or air | Bit | Cables, hubs, NIC signals |
+
+Memory trick (bottom to top): "Please Do Not Throw Sausage Pizza Away".
+
+Difference between OSI and TCP/IP
+
+![OSI model on the left with seven layers and TCP/IP model on the right with four layers, showing application, presentation and session mapped to the TCP/IP application layer and data link plus physical mapped to network access](images/osi-vs-tcpip.webp)
+
+*How the 7 OSI layers map to the 4 TCP/IP layers.*
+
+| Point | OSI model | TCP/IP model |
+|---|---|---|
+| Layers | 7 | 4 (Application, Transport, Internet, Network Access) |
+| Made by | ISO | US Department of Defense (DoD) |
+| Type | Reference (theoretical) model | Practical model used on the Internet |
+| Upper layers | Application, Presentation, Session are separate | All three merged into one Application layer |
+| Lower layers | Data Link and Physical are separate | Merged into Network Access (Link) layer |
+| Development | Model came first, protocols later | Protocols came first, model described them |
+| Transport | Connection-oriented and connectionless | TCP (connection-oriented) and UDP (connectionless) |
+| Usage | Teaching and troubleshooting | Real networks |
+
+Points to note
+- Routers work at layer 3, switches at layer 2, hubs at layer 1.
+- The Internet layer of TCP/IP equals the OSI Network layer.
 
 ## Off-topic / Misplaced Content (5)
 
@@ -8103,7 +8688,7 @@ Answer: PDU stands for `Protocol Data Unit` — the name given to a unit of data
    - The Data Link layer works with MAC addresses only; ARP supplies the mapping so the frame can be addressed.
    - HTTP is an application-layer protocol that runs over TCP, because a web page must arrive complete and in order.
 
-# Networking Fundamentals & Terminology (33)
+# Networking Fundamentals & Terminology (36)
 
 ## 1. Define Computer Network. Describe different types of Computer Networks. *[Senior Officer (IT) (Job ID: 10225) 22.05.2026 (ET: N/A)]*
 
@@ -9009,7 +9594,118 @@ Answer: (Answered in English, as required for IT topics.)
 
 - **Note:** A **web browser** (Chrome, Firefox) is different from a **search engine** (Google, Bing). The browser is the software that opens web pages; the search engine is a website/service you open inside the browser to find pages.
 
-# Application Layer Protocols & Troubleshooting (DNS, DHCP, HTTPS) (26)
+## 34. Describe Internet Exchange (IX) national and international level data communication function. *[Sonali and Developement Bank Senior Officer (IT) 03.11.2020]*
+
+Answer: An Internet Exchange (IX or IXP) is a shared place where many networks (ISPs, mobile operators, content and data-center networks) connect their routers to one switch and exchange traffic directly with each other. At national level it keeps local traffic inside the country; at international level the traffic that must go abroad is carried by international gateways (in Bangladesh, IIGs) over submarine cables and terrestrial links.
+
+How an IX works
+- Each member network brings its router to the IX and connects to a common `Layer 2 switch` fabric.
+- Members set up `BGP peering` (exchange of routes) with each other, often free of charge ("settlement-free peering").
+- Traffic between two members goes straight through the IX switch instead of going to a far-away upstream provider.
+
+National level function (local traffic)
+- Keeps domestic traffic local: a user of ISP A in Dhaka visiting a server hosted by ISP B in Dhaka gets the data through the local IX, not through Singapore or India.
+- Lower latency: fewer hops and shorter distance, so pages, video and online banking feel faster.
+- Lower cost: local traffic does not use expensive international bandwidth.
+- Better resilience: if international links fail, local services can still work.
+- Example in Bangladesh: BDIX (Bangladesh Internet Exchange), the country's first IX, plus others such as BTCL IX and NIX operators; many local cache and content servers sit behind them.
+
+International level function (global traffic)
+- Traffic for foreign destinations is handed to international gateways. In Bangladesh these are the IIGs (International Internet Gateways), which buy bandwidth from submarine cables (SEA-ME-WE 4, SEA-ME-WE 5) and cross-border terrestrial links (ITC).
+- Large international IXs (for example in Singapore, Frankfurt, Amsterdam) let IIGs and global networks peer with big content providers, so foreign traffic also takes a shorter, cheaper path.
+- Content providers often place caches (Google, Facebook, Netflix) in the country, so even "international" content is served locally through the IX.
+
+```
+   Users --> ISP A --+                      +--> ISP B --> Users
+                     |    National IX       |
+   Local servers ----+--> (BDIX / NIX) <----+---- Content caches
+                               |
+                     International gateway (IIG)
+                               |
+             Submarine cable / terrestrial link (ITC)
+                               |
+                  Global Internet (foreign IXs, servers)
+```
+
+| Point | National level | International level |
+|---|---|---|
+| Traffic | Within the country | To and from other countries |
+| Path | Local IX switch | IIG + submarine/terrestrial cable |
+| Cost | Low | High (international bandwidth) |
+| Delay | Low | Higher |
+
+Points to note
+- An IX does not sell Internet access; it is only a meeting point where networks swap traffic.
+- More local peering at the IX = less international bandwidth needed = cheaper and faster Internet.
+
+## 35. 5 (a) For each of the following pairs of terms, explain them: (i) DNS and ARP (ii) IPv4 address and MAC address 4 marks *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+Answer: DNS turns a domain name into an IP address, while ARP turns an IP address into a MAC address. An IPv4 address is a 32-bit logical address that shows where a device is in the network and can change; a MAC address is a 48-bit physical address burned into the network card that identifies the device on the local link.
+
+(i) DNS and ARP
+
+- `DNS` (Domain Name System): an application-layer service. You type `www.example.com`; DNS servers answer with its IP, for example `93.184.216.34`. It works over the whole internet, using UDP/TCP port 53.
+- `ARP` (Address Resolution Protocol): works between Layer 3 and Layer 2 inside one LAN. A host knows the IP of the next device (say `192.168.1.1`) but needs its MAC to build the Ethernet frame. It broadcasts "Who has 192.168.1.1?", and that device replies with its MAC. The answer is kept in the ARP cache.
+
+```
+Name  --DNS-->  IP address  --ARP-->  MAC address  --> frame sent on the LAN
+www.abc.com     192.168.1.20          AA:BB:CC:11:22:33
+```
+
+| Point | DNS | ARP |
+|---|---|---|
+| Converts | Domain name to IP | IP to MAC |
+| Layer | Application | Between Network and Data Link |
+| Scope | Whole internet | One local network only |
+| Message type | Query to a DNS server | Broadcast request, unicast reply |
+| Stored in | DNS cache | ARP table (cache) |
+
+(ii) IPv4 address and MAC address
+
+- `IPv4 address`: 32 bits, written as four decimal numbers, for example `192.168.10.5`. It is given by the network admin or DHCP, so it changes when the device moves to another network. Routers use it to send packets between networks.
+- `MAC address`: 48 bits, written in hexadecimal, for example `00:1A:2B:3C:4D:5E`. It is set by the maker on the network interface card (NIC). The first 24 bits (OUI) show the maker. Switches use it to deliver frames inside a LAN.
+
+| Point | IPv4 address | MAC address |
+|---|---|---|
+| Size | 32 bits | 48 bits |
+| Format | Dotted decimal | Hexadecimal pairs |
+| Type | Logical | Physical (hardware) |
+| OSI layer | Network (Layer 3) | Data Link (Layer 2) |
+| Given by | Admin / DHCP / ISP | NIC maker |
+| Changes? | Yes, by network | Normally fixed |
+| Used by | Routers | Switches |
+
+Points to note
+- A device needs both: the IP address to reach the right network, the MAC address to reach the right card on that network.
+- DNS and ARP are often used one after the other when you open a website.
+
+## 36. Which network is suitable for approximately 100 km coverage? (MAN, WAN, PAN) *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: MAN (Metropolitan Area Network). A MAN covers a city or a large town area, from a few kilometres up to about 100 km.
+
+Why MAN
+- A MAN is bigger than a LAN but smaller than a WAN.
+- It links many LANs across a city, for example all branches of a bank in Dhaka city, or a city cable TV network.
+- It is usually built with fibre-optic cable, and owned by a city authority, an ISP or a big organisation.
+
+Network types by area
+
+| Network | Full form | Typical coverage | Example |
+|---|---|---|---|
+| PAN | Personal Area Network | About 10 m around a person | Bluetooth phone and earbuds |
+| LAN | Local Area Network | A room, building or campus (up to about 1–2 km) | Office network |
+| MAN | Metropolitan Area Network | A city (about 5 km to 100 km) | City-wide bank or cable network |
+| WAN | Wide Area Network | A country, continent or the whole world | Internet |
+
+Why not the other two
+- PAN covers only a few metres.
+- WAN is for country-wide or world-wide distances, far larger than one city.
+
+Points to note
+- Books give slightly different limits for a MAN (many say 5–50 km, some up to about 100 km), but a city-size network of about 100 km is a MAN in exam answers.
+- The Internet is the largest WAN.
+
+# Application Layer Protocols & Troubleshooting (DNS, DHCP, HTTPS) (34)
 
 ## 1. A bank branch can communicate with its local network devices but cannot connect to the central server. Identify the possible causes of the problem and suggest appropriate troubleshooting steps to resolve it. *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
@@ -9724,9 +10420,354 @@ Answer:
    - Components: the Mail User Agent (the client program), the Mail Transfer Agent (Postfix, Sendmail, Exchange) and the Mail Delivery Agent that puts the message in the mailbox.
    - Weakness: SMTP by itself does not verify the sender, which is why spam and spoofing are possible. SPF, DKIM and DMARC were added to authenticate the sending domain.
 
-# Networking Devices (24)
+## 27. Write short notes on DNS, Cloud server and Firewall. *[BPSC Technical (Computer technology) 2025 (ET: BPSC)]*
 
-## Networking Devices (Hub, Switch, Router, Bridge, Gateway) (19)
+Answer: DNS is the internet's phone book that changes a domain name into an IP address; a cloud server is a virtual server rented from a cloud provider over the internet; a firewall is a security system that checks network traffic and allows or blocks it using rules.
+
+(a) DNS (Domain Name System)
+
+- `DNS` is a distributed, hierarchical system that translates a human-friendly name such as `www.google.com` into a machine address such as `142.250.193.4`.
+- Computers talk using IP addresses, but people remember names. DNS connects the two.
+- It works mainly on `UDP port 53` (TCP port 53 for zone transfers and large replies).
+- Hierarchy: root servers (`.`) then TLD servers (`.com`, `.bd`) then authoritative servers (`google.com`).
+- Common records: `A` (IPv4), `AAAA` (IPv6), `CNAME` (alias), `MX` (mail server), `NS` (name server).
+
+```
+Browser --> Local DNS resolver --> Root server   ("ask .com server")
+                               --> .com TLD server ("ask google.com server")
+                               --> Authoritative server ("IP is 142.250.193.4")
+Browser <-- IP address (also stored in cache for next time)
+```
+
+(b) Cloud server
+
+- A `cloud server` is a virtual server that runs in a cloud provider's data center and is used over the internet.
+- A `hypervisor` divides one big physical server into many virtual servers (VMs). Each VM has its own CPU, RAM, storage and OS.
+- Users rent it on demand and pay as they use. They can increase or decrease CPU, RAM and storage in minutes.
+- Examples: Amazon EC2, Microsoft Azure Virtual Machines, Google Compute Engine.
+- Benefits: no need to buy hardware, fast setup, easy scaling, high availability, backup by the provider.
+- Drawbacks: needs a good internet connection, monthly cost, data is kept by a third party.
+
+(c) Firewall
+
+- A `firewall` is a hardware device or software that sits between a trusted network (inside) and an untrusted network (the internet).
+- It checks every packet against a set of rules (IP address, port, protocol) and then allows or blocks it.
+- Types: packet-filtering firewall, stateful inspection firewall, proxy (application-level) firewall, next-generation firewall (NGFW).
+- Uses: blocks hackers and unwanted traffic, stops some malware, controls which services users can reach.
+
+![A firewall placed between a private internal network and the public internet, allowing permitted traffic and blocking unauthorised traffic](images/firewall-gfg.webp)
+
+*The firewall stands at the gate between the inside network and the internet and checks traffic in both directions.*
+
+Points to note
+- DNS port is `53`; it uses UDP for normal queries.
+- A cloud server is virtual; a physical dedicated server is called bare metal.
+- A firewall controls traffic by rules; it does not replace antivirus software.
+
+## 28. ৩. নিচের Network Administrator গুলোর কাজ লিখ। *[Bakhrabad Gas Distribution Company Limited Sub Assistant Engineer (CSE) 19.11.2021 (ET: BUET)]*
+
+i.config ii.Arp-a iii.nslookup iv.natestat V. traceroute
+
+Answer: (Answered in English, as required for IT topics.) These are network administration commands. `ipconfig` shows the computer's IP settings, `arp -a` shows the IP-to-MAC table, `nslookup` asks DNS for a name's IP, `netstat` shows open connections and ports, and `traceroute` shows the path (every router hop) to a destination.
+
+(The printed "i.config" is read as `ipconfig` and "natestat" as `netstat`; these are misprints in the question.)
+
+| Command | Job | Example |
+|---|---|---|
+| `ipconfig` (Windows) / `ifconfig`, `ip addr` (Linux) | Shows IP address, subnet mask, default gateway of each network adapter. `/all` also shows MAC and DNS server; `/release`, `/renew` get a new DHCP address; `/flushdns` clears the DNS cache | `ipconfig /all` |
+| `arp -a` | Shows the ARP cache: the list of IP addresses and their MAC addresses that this computer talked to recently | `arp -a` |
+| `nslookup` | Queries a DNS server to find the IP address of a domain name (or the name of an IP). Used to check DNS problems | `nslookup www.bgdcl.org.bd` |
+| `netstat` | Shows active TCP/UDP connections, listening ports and the routing table (`-r`). `-ano` also shows the process ID | `netstat -ano` |
+| `traceroute` (Linux) / `tracert` (Windows) | Lists every router (hop) a packet passes to reach a host, with the delay at each hop. Shows where a connection breaks | `tracert 8.8.8.8` |
+
+Simple example output
+
+```
+C:\> arp -a
+  Internet Address      Physical Address      Type
+  192.168.1.1           a4-2b-b0-11-22-33     dynamic
+
+C:\> nslookup www.google.com
+  Name:    www.google.com
+  Address: 142.250.193.100
+```
+
+How an admin uses them together
+- `ipconfig`: does my PC have a correct IP and gateway?
+- `arp -a`: can my PC see the gateway's MAC address on the LAN?
+- `nslookup`: is DNS turning the name into an IP?
+- `tracert` / `traceroute`: at which router does the path stop?
+- `netstat`: which ports and connections are open on this PC?
+
+Points to note
+- `traceroute` works by sending packets with `TTL` 1, 2, 3 ... Each router that drops a packet sends back an `ICMP Time Exceeded` message, so we learn its address.
+- `ipconfig` is Windows; `ifconfig` is Unix/Linux. Do not mix them up.
+
+## 29. Troubleshooting Internet Connection through Ethernet *[Bangladesh Bank Data Entry Operator (IT) 2020 (ET: N/A)]*
+
+Answer: To fix a wired (Ethernet) internet problem, check from the bottom layer up: first the cable and link light, then the network adapter, then the IP address from DHCP, then the default gateway, then the internet with a public IP, and finally DNS. The first step that fails shows where the fault is.
+
+Why we go layer by layer
+- The internet connection depends on many parts: cable → network card (NIC) → IP settings → router/gateway → ISP → DNS.
+- If we test them in order, we quickly find the broken part instead of guessing.
+
+Step-by-step troubleshooting
+
+| Step | What to check | Tool / action | If it fails |
+|---|---|---|---|
+| 1. Physical | Cable plugged in at both ends, link/activity LED on the port | Look at LEDs, try another cable or switch port | Replace cable (`RJ-45`, Cat5e/Cat6) or use another port |
+| 2. Adapter | NIC is enabled and driver works | Device Manager / Network Connections | Enable adapter, update or reinstall driver |
+| 3. IP address | PC got a valid IP, mask, gateway, DNS | `ipconfig /all` | An address like `169.254.x.x` means no DHCP reply: run `ipconfig /release` and `ipconfig /renew`, check the DHCP server/router |
+| 4. Own stack | TCP/IP works inside the PC | `ping 127.0.0.1` | Reset stack: `netsh int ip reset`, restart |
+| 5. Gateway | PC can reach the router | `ping <default gateway>` | Check switch, VLAN, router port, IP conflict |
+| 6. Internet | Router can reach outside | `ping 8.8.8.8`, `tracert 8.8.8.8` | Restart modem/router, check WAN link, call the ISP |
+| 7. DNS | Names turn into IPs | `ping google.com`, `nslookup google.com` | Run `ipconfig /flushdns`, set a working DNS (for example `8.8.8.8`) |
+| 8. Other | Proxy, firewall, browser | Check proxy settings, firewall rules, try another browser | Remove wrong proxy, allow the traffic |
+
+How to read the results
+- No link light: a physical problem (cable, port, NIC).
+- IP is `169.254.x.x` (APIPA): the PC could not get an address from DHCP.
+- Can ping the gateway but not `8.8.8.8`: the problem is at the router or ISP side.
+- Can ping `8.8.8.8` but not `google.com`: only DNS is broken; the internet itself works.
+
+Example
+```
+C:\> ipconfig
+   IPv4 Address . . . : 192.168.1.25
+   Default Gateway  . : 192.168.1.1
+C:\> ping 192.168.1.1      -> Reply      (LAN is fine)
+C:\> ping 8.8.8.8          -> Reply      (internet is fine)
+C:\> ping google.com       -> could not find host
+Diagnosis: DNS problem. Fix: ipconfig /flushdns and set a correct DNS server.
+```
+
+Points to note
+- Always start with the simplest check (cable and light) before changing settings.
+- Change one thing at a time, then test again.
+- Windows also has a built-in "Network troubleshooter" that runs many of these checks automatically.
+- Some firewalls block ping, so use `tracert` if ping gives no reply.
+
+## 30. What is DNS? How DNS work? *[Sonali Bank Assistant Database Administrator 09.01.2026]*
+
+Answer: DNS (Domain Name System) is the internet's phone book: it turns a human-friendly domain name such as `www.sonalibank.com.bd` into the IP address that computers use. When we type a name, our computer asks a DNS resolver, which finds the answer by asking the root server, then the top-level domain (TLD) server, then the domain's authoritative server, and then sends the IP back; the answer is cached to make the next lookup fast.
+
+What is DNS
+- Computers talk using IP addresses (for example `142.250.183.100`); people remember names (`google.com`).
+- DNS is a distributed, hierarchical database spread over many servers worldwide.
+- It works at the application layer and mainly uses UDP port `53` (TCP port `53` for large replies and zone transfers).
+
+DNS hierarchy
+```
+                 . (root)
+        /         |          \
+     .com        .bd         .org        <- TLD servers
+       |          |
+  google.com    .com.bd                  <- authoritative servers
+                  |
+           sonalibank.com.bd
+```
+
+How DNS works (resolving `www.example.com`)
+```
+ Browser/PC ---(1)---> Recursive resolver (ISP / 8.8.8.8)
+                          |--(2)--> Root server     : "ask .com TLD"
+                          |--(3)--> .com TLD server : "ask example.com's NS"
+                          |--(4)--> Authoritative NS: "IP = 93.184.216.34"
+ Browser/PC <--(5)-------  resolver returns IP (and caches it)
+ Browser ---(6)---> connects to 93.184.216.34
+```
+- Step 0 (cache check): the browser and the operating system first look in their own cache and the `hosts` file. If the IP is there, no query is sent.
+- Step 1: the PC sends the question to the recursive resolver (usually the ISP's DNS server).
+- Step 2: the resolver asks a root server. The root does not know the IP but points to the `.com` TLD server.
+- Step 3: the TLD server points to the authoritative name server of `example.com`.
+- Step 4: the authoritative server gives the real record (an `A` record with the IPv4 address).
+- Step 5: the resolver sends the IP to the PC and stores it for the time set by the TTL (time to live).
+- Step 6: the browser opens a connection to that IP and loads the page.
+
+Common DNS records
+
+| Record | Meaning |
+|---|---|
+| `A` | Name to IPv4 address |
+| `AAAA` | Name to IPv6 address |
+| `CNAME` | Alias of another name |
+| `MX` | Mail server of the domain |
+| `NS` | Name servers of the domain |
+| `PTR` | IP to name (reverse lookup) |
+
+Points to note
+- The PC makes a recursive query (it wants the final answer); the resolver makes iterative queries to root, TLD and authoritative servers.
+- Caching at browser, OS and resolver level makes most lookups take only a few milliseconds.
+- If DNS fails, `ping 8.8.8.8` works but `ping google.com` does not.
+
+## 31. DNS uses UDP rather than TCP. Justify your answer. *[Dutch Bangla Bank MTO Card Operation 16.02.2024 (ET: BUET)]*
+
+Answer: A normal DNS lookup is one small question and one small answer. UDP sends them in a single packet each, with no connection setup, so it is much faster and lighter than TCP. If a reply is lost, the client simply asks again. That is why DNS queries use UDP port 53. TCP (also port 53) is used only when reliability or size demands it, such as zone transfers and large replies.
+
+Justification
+
+- Speed: UDP needs no 3-way handshake. With TCP, a lookup needs SYN, SYN-ACK, ACK before the query, and a FIN exchange after it. Every web page starts with DNS lookups, so this saving matters.
+```
+UDP:  query --------------------------------> reply      (1 round trip)
+TCP:  SYN -> SYN-ACK -> ACK -> query -> reply -> FIN...   (2+ round trips)
+```
+- Small messages: a typical query and reply fit in one packet. Classic DNS limits a UDP message to 512 bytes; EDNS(0) allows larger UDP replies.
+- Low server load: a DNS server answers millions of clients. UDP keeps no connection state, so the server uses less memory and CPU.
+- Reliability is handled by the application: the resolver sets a timeout and retries, or asks another server. TCP's built-in retransmission is not needed for one short packet.
+- Stateless request-reply: each query is independent, so there is no need for an ordered byte stream.
+
+When DNS uses TCP
+
+| Situation | Why TCP |
+|---|---|
+| Zone transfer (AXFR/IXFR) between primary and secondary servers | Large data, must arrive complete and in order |
+| Reply bigger than the UDP limit (TC = truncated flag set) | Client repeats the query over TCP |
+| DNSSEC replies with large keys/signatures (when they do not fit in UDP) | Size |
+| DNS over TLS (port 853) | Encryption runs on TCP |
+
+UDP vs TCP for DNS
+
+| Point | UDP | TCP |
+|---|---|---|
+| Connection setup | None | 3-way handshake |
+| Header size | 8 bytes | 20+ bytes |
+| Speed for one lookup | Fast | Slower |
+| Server state | Stateless | One state per connection |
+| DNS use | Normal queries | Zone transfers, large replies |
+
+Points to note
+- DNS uses port 53 for both UDP and TCP. Blocking TCP 53 on a firewall breaks large replies and zone transfers.
+- Saying "DNS uses only UDP" is wrong; it uses UDP by default and TCP when needed.
+
+## 32. Web-caching, is it available for every user request? Why or why not? *[Combined Bank Senior Officer (IT) 31.01.2022]*
+
+Answer: No. Web caching cannot serve every user request. A cache can answer only when it already holds a fresh, shareable copy of the requested object. New, changed, personal, secure or dynamic content must still come from the origin server.
+
+What web caching is
+- A web cache (proxy cache, browser cache or CDN) keeps copies of web objects it has fetched before.
+- When the same object is asked for again, the cache sends its copy. This is a cache hit: faster for the user, less load on the server and the Internet link.
+- If it has no usable copy, it is a cache miss: the request goes to the origin server.
+
+![A proxy server sitting between client computers and the Internet, forwarding requests and returning responses](images/proxy-server-gfg.webp)
+
+*A proxy cache sits between users and the web servers and answers repeated requests itself.*
+
+Why it is not available for every request
+
+| Case | Why the cache cannot answer |
+|---|---|
+| First request for an object | Nothing is stored yet (compulsory miss) |
+| Expired or changed object | The copy may be stale; the cache must check with the server (conditional GET with `If-Modified-Since`) |
+| Dynamic pages | Search results, live prices, account balances change on every request |
+| Personal data | Responses marked `Cache-Control: private` must not be kept in a shared cache |
+| Forbidden by the server | `Cache-Control: no-store` tells every cache not to keep the response |
+| POST requests and forms | Requests that change data on the server are normally not cached |
+| HTTPS traffic | A shared proxy cannot read encrypted content, so it cannot cache it (unless it is a CDN or an inspecting proxy) |
+| Limited space | Old objects are removed (for example, by LRU), so later requests miss |
+
+Example
+- The bank's logo image is cached and served to all users.
+- A customer's account statement page is personal and secure, so every request goes to the bank server.
+
+Points to note
+- Caching works best for static, popular content: images, CSS, JavaScript, videos.
+- The server controls caching with HTTP headers such as `Cache-Control`, `Expires`, `ETag` and `Last-Modified`.
+
+## 33. 5. (c) What is the purpose of ICMP protocol? Why is FTP server used? (5 marks) *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
+
+Answer: ICMP (Internet Control Message Protocol) is used by routers and hosts to report errors and to send diagnostic (test) messages about IP delivery. An FTP server is used to store files centrally and let users upload, download and manage them over a network using the File Transfer Protocol.
+
+Purpose of ICMP
+- IP itself has no way to tell the sender when something goes wrong. ICMP fills this gap. It works with IP at the network layer (IP protocol number 1).
+- Error reporting: when a packet cannot be delivered, a router or host sends an ICMP message back to the source. Examples:
+- Destination Unreachable (type 3): the network, host or port cannot be reached.
+- Time Exceeded (type 11): the packet's TTL became 0, so it was dropped (stops endless loops).
+- Redirect (type 5): a router tells a host to use a better next-hop router.
+- Diagnostics (query messages):
+- Echo Request (type 8) and Echo Reply (type 0): used by `ping` to check if a host is alive and to measure round-trip time.
+- `traceroute` / `tracert` uses Time Exceeded replies to show every router on the path.
+
+Example
+
+```
+C:\> ping 8.8.8.8
+Reply from 8.8.8.8: bytes=32 time=35ms TTL=117
+```
+
+Here the PC sent ICMP Echo Requests and got Echo Replies.
+
+Why an FTP server is used
+- Central file storage: one place where many users or branches keep and share files.
+- Upload and download of large files, which is hard by email.
+- File management: users can list, rename, delete files and create folders remotely.
+- Access control: the server gives each user a username, password and permission (read only, read-write). Anonymous FTP allows public downloads.
+- Website and backup work: developers upload web pages to a web server, and admins move backups and software updates.
+
+How FTP works
+- FTP uses TCP and two separate connections: a control connection on port 21 (commands such as `USER`, `RETR`, `STOR`) and a data connection (port 20 in active mode, or a high port in passive mode) for the file itself.
+
+![FTP client and server connected by a control channel for commands and a separate data channel for the file transfer](images/ftp-channels.webp)
+
+*Commands go on the control channel; the file contents go on the data channel.*
+
+Points to note
+- ICMP does not carry user data and does not fix errors; it only reports them.
+- Many firewalls block ICMP, so a failed `ping` does not always mean the host is down.
+- Plain FTP sends passwords as clear text. Use SFTP (over SSH, port 22) or FTPS (FTP over TLS) for security.
+
+## 34. 4(b) traceroute to reach marketplace.com where the traceroute sequence is given bellow, *[Titas Gas Assistant Engineer (CSE) 24.05.2024 (ET: BUET)]*
+
+   1. gateway.titasgas.gov.bd ip time
+   2. backup.titasgas.gov.bd ip time
+   .
+   .
+   8. global.com ip time
+   9.***
+   10.***
+   11.***
+   12. marketplace.com
+   How many hops are required to reach 12? what will be in line 9 to 11? Explain.
+
+Answer: 12 hops are needed, because marketplace.com is shown on line 12 and every traceroute line is one hop (one router or the final host). Lines 9 to 11 will show `* * *`: the packets did pass those three routers, but the routers did not send a reply back to traceroute within the time limit.
+
+How traceroute works
+- Traceroute sends probe packets with TTL (Time To Live) = 1, then 2, then 3, and so on.
+- Each router lowers TTL by 1. When TTL reaches 0, that router drops the packet and sends back an ICMP "Time Exceeded" message.
+- So the reply to TTL = n comes from the n-th router. Traceroute prints its name, IP address and the time taken (usually 3 probes per hop).
+- When the destination itself replies, traceroute stops.
+
+How many hops?
+- Line number = TTL value = hop number.
+- marketplace.com answers at line 12, so the path is 12 hops long: 11 routers in between plus the destination.
+
+What is in lines 9 to 11?
+
+```
+  9   *  *  *
+ 10   *  *  *
+ 11   *  *  *
+ 12   marketplace.com (ip)  time
+```
+
+- Each `*` means "no reply came back for this probe before the timeout (about 5 seconds)". Three probes, so three stars.
+- Why no reply? Common reasons:
+- The router is set (or its firewall is set) not to send ICMP Time Exceeded messages, often for security.
+- The router rate-limits ICMP replies or is too busy, so it gives low priority to them.
+- An ISP or firewall on the way blocks ICMP or the UDP probe ports.
+
+Why the path is not broken
+- Line 12 (marketplace.com) did reply. A packet with TTL = 12 had to go through hops 9, 10 and 11 to reach it.
+- So those routers are forwarding traffic normally. They only stay silent towards traceroute.
+- If the stars continued to the end and the destination never replied, then the path or the host would really be down.
+
+Points to note
+- On Windows the command is `tracert marketplace.com`; on Linux/macOS it is `traceroute marketplace.com`.
+- Linux traceroute sends UDP probes by default; Windows tracert sends ICMP Echo Requests. Using a different probe type (`traceroute -I` or `-T`) can sometimes reveal the silent hops.
+- Default maximum is 30 hops.
+
+# Networking Devices (28)
+
+## Networking Devices (Hub, Switch, Router, Bridge, Gateway) (23)
 
 ### 1. Describe the functions of a Switch and a Router and explain two key differences between these networking devices. *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
 
@@ -10183,7 +11224,7 @@ Answer:
    ```
    - A hub would sit where the switch is, but would share bandwidth and let every PC see every frame — which is why it is no longer used.
 
-### 18. Difference between Router and Switch. *[WZPDCL Assistant Engineer (CSE) 2019 CMPCT 1151 (ET: KUET)]*
+### 18. Difference between Router and Switch. *[WZPDCL Assistant Engineer (CSE) 2019 CMPCT 1151 (ET: KUET)], [NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
 
 Answer:
 
@@ -10243,6 +11284,164 @@ Answer:
    ![A network layout showing a hub connecting a small group of computers, a switch connecting several such groups, and a router connecting the whole network to another network](images/network-devices-interconnect.jpg)
 
    *Hub broadcasts to everyone, switch sends only to the right port, router chooses the path to another network — that one line answers most hub/switch/router questions. (Diagram: GeeksforGeeks, "Network Devices".)*
+
+### 20. (১০) মডেম কী? মডেমের ব্যবহার লিখুন।৫ *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+Answer: (Answered in English, as required for IT topics.) A modem (MOdulator-DEModulator) is a device that converts the computer's digital signal into an analog signal that can travel over a telephone line, cable or radio link, and converts the received analog signal back into digital form. It is mainly used to connect a computer or a home network to the internet.
+
+What a modem does
+- A computer works with digital data: 0s and 1s.
+- Telephone lines, TV cables and radio waves carry analog signals (continuous waves).
+- `Modulation`: the modem puts the digital bits onto a carrier wave (digital to analog) before sending.
+- `Demodulation`: the modem at the other end takes the bits back out of the wave (analog to digital).
+
+```
+ Computer A          Modem A                          Modem B          Computer B
+ (digital)  ---->  modulates  ~~~~ analog signal ~~~~>  demodulates ---->  (digital)
+            <----  demodulates <~~~ telephone/cable ~~~  modulates  <----
+```
+
+Common types
+- Dial-up modem: uses the ordinary telephone line (up to 56 kbps).
+- DSL / ADSL modem: uses the telephone line but gives broadband speed.
+- Cable modem: uses the cable TV coaxial line.
+- Fibre modem / ONT: used with fibre-optic internet (FTTH).
+- Wireless (3G/4G/5G) modem: a USB dongle or pocket router that uses the mobile network.
+
+Uses of a modem
+- Internet connection: connects a home or office to the Internet Service Provider (ISP).
+- Data transfer over long distance: sends computer data over existing telephone or cable lines.
+- Mobile internet: a 4G/5G modem gives internet to a laptop in places with no wired line.
+- Fax and voice: fax machines and some old systems send documents and calls through modems.
+- Remote access: lets a user connect to an office computer or a server from far away.
+- Banking and business: ATMs, POS (card) machines and branch networks in remote areas often connect through modems.
+- Error checking and compression: modern modems also detect errors and compress data for faster transfer.
+
+Points to note
+- Modem works at the `Physical layer` of the OSI model.
+- Speed is measured in bits per second (bps), for example 56 kbps for dial-up.
+- A modem is different from a router: the modem connects you to the ISP, the router shares that connection among many devices. Many home devices combine both.
+
+### 21. 9(c) Differentiate between Switch and Router. If you need to block a particular site in your network, which device can be used for this purpose? 5 *[46th BCS Computer Science (971) (ET: BPSC)]*
+
+Answer: A switch connects devices inside one network and forwards frames using MAC addresses (Layer 2), while a router connects different networks and forwards packets using IP addresses (Layer 3). To block a particular website, use the router (with an access control list or its URL/DNS filter), or better a firewall or proxy server placed at the network edge; a plain Layer 2 switch cannot do it because it does not look at IP addresses or domain names.
+
+(a) Switch vs Router
+
+| Point | Switch | Router |
+|---|---|---|
+| OSI layer | Data Link layer (Layer 2) | Network layer (Layer 3) |
+| Address used | MAC address | IP address |
+| Data unit | Frame | Packet |
+| Job | Connects devices within the same LAN | Connects different networks (LAN to LAN, LAN to internet) |
+| Table used | MAC address table (CAM table) | Routing table |
+| Broadcast domain | One broadcast domain (all ports) | Each port is a separate broadcast domain |
+| Collision domain | Each port is a separate collision domain | Each port is a separate collision domain |
+| Path selection | No; forwards to the port of the destination MAC | Yes; chooses the best path using routing protocols (OSPF, RIP, BGP) |
+| Extra features | VLAN, port security | NAT, DHCP, ACL, firewall, VPN |
+| Speed | Very fast, hardware switching inside LAN | Slower than a switch, does more processing |
+| Example | 24-port office switch | Home Wi-Fi router, ISP edge router |
+
+```
+ PC1 ---+
+ PC2 ---+--- SWITCH --- ROUTER --- Internet (other networks)
+ PC3 ---+   (MAC, Layer 2)  (IP, Layer 3)
+```
+
+(b) Which device blocks a particular site?
+- A site is reached by its domain name (e.g. `www.example.com`) and IP address. Blocking needs a device that reads Layer 3 or higher information.
+- Router: can block with an `Access Control List (ACL)` that denies the site's IP address, or with the URL / keyword filter that most office and home routers have.
+- Firewall (best choice): a network or next-generation firewall can block by IP, by domain name, by URL category, and even inside HTTPS traffic.
+- Proxy server / web filter: all web requests go through it, so it can deny the chosen URL.
+- DNS filtering: the local DNS server returns no answer (or a block page) for that domain.
+
+Example ACL on a Cisco router (block the site's IP for all inside users):
+```
+access-list 101 deny ip any host 203.0.113.10
+access-list 101 permit ip any any
+interface g0/0
+ ip access-group 101 in
+```
+
+Points to note
+- A Layer 2 switch cannot block a website. A Layer 3 switch can use an ACL, but this is mainly a router or firewall job.
+- Blocking by IP alone can fail when the site uses many IPs or a CDN; domain or URL filtering on a firewall or proxy is more reliable.
+
+### 22. (iii) Switch and Router in network *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+Answer: A switch connects devices inside one local network (LAN) and forwards frames to the right device using MAC addresses (Layer 2). A router connects different networks (for example the office LAN and the internet) and forwards packets between them using IP addresses (Layer 3).
+
+(This is a short-note item of the question "Write short notes on the following".)
+
+Switch
+- Works at the Data Link layer (Layer 2) of the OSI model.
+- Learns the MAC address of each device on each port and keeps it in a `MAC address table`.
+- Sends a frame only to the port where the receiver is, not to all ports (unlike a hub). This saves bandwidth.
+- Each port is its own collision domain, and it can work in full duplex.
+- Example: a 24-port switch connecting all PCs and printers on one office floor.
+
+Router
+- Works at the Network layer (Layer 3).
+- Reads the destination IP address and picks the best path using its `routing table`.
+- Joins different networks or subnets, for example `192.168.1.0/24` and the ISP network.
+- Breaks broadcast domains: broadcasts do not cross a router.
+- Often also does NAT, DHCP and firewall jobs.
+- Example: the home Wi-Fi router that links the home LAN to the internet.
+
+```
+ PC1   PC2   PC3
+   \    |    /
+    [ SWITCH ]  (one LAN, uses MAC)
+        |
+    [ ROUTER ]  (uses IP, picks the path)
+        |
+     Internet
+```
+
+| Point | Switch | Router |
+|---|---|---|
+| OSI layer | Layer 2 (Data Link) | Layer 3 (Network) |
+| Address used | MAC address | IP address |
+| Data unit | Frame | Packet |
+| Table | MAC address table | Routing table |
+| Job | Connects devices in one network | Connects different networks |
+| Broadcast domain | One (does not break it) | Breaks it |
+| Extra features | VLAN | NAT, DHCP, firewall, routing protocols |
+
+Points to note
+- A Layer 3 switch can also route between VLANs, but a normal switch cannot connect two different IP networks.
+- Easy line to remember: switch = inside the LAN by MAC; router = between networks by IP.
+
+### 23. Which device uses MAC addresses for forwarding? (Switch, Router, Hub) *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: A switch uses MAC addresses to forward frames.
+
+How a switch uses MAC addresses
+- A switch works at layer 2 (data link layer) of the OSI model.
+- It keeps a MAC address table (CAM table) that maps each MAC address to a port.
+- It learns the table by reading the source MAC address of every frame that comes in.
+- When a frame arrives, it reads the destination MAC address and sends the frame only to the matching port.
+- If the destination is not in the table yet, it floods the frame to all ports (except the incoming one).
+
+```
+MAC address table
+MAC address          Port
+AA:AA:AA:AA:AA:01    1
+BB:BB:BB:BB:BB:02    2
+Frame to BB:..:02  -> sent only out of port 2
+```
+
+Why not the other two
+
+| Device | OSI layer | Forwards using |
+|---|---|---|
+| Hub | Layer 1 (physical) | No address; repeats bits to all ports |
+| Switch | Layer 2 (data link) | MAC address |
+| Router | Layer 3 (network) | IP address (routing table) |
+
+Points to note
+- A bridge also forwards by MAC address; a switch is a multi-port bridge.
+- A layer-3 switch can also route using IP addresses, but a normal switch uses MAC addresses.
 
 ## Off-topic / Misplaced (4)
 
@@ -10427,7 +11626,818 @@ Comparison of Network Topologies:
 
    *Compare the four by asking two questions of each: what happens when one cable breaks, and how much cable is needed in total. (Diagram: GeeksforGeeks, "Types of Network Topology".)*
 
-# Transport Layer (TCP & UDP) (22)
+# Wireless Networks & IoT (mmWave) (27)
+
+## 1. Describe Wi-Fi, Bluetooth, and WiMAX. *[NPCBL Sub-Assistant Engineer (Cyber Security Analyst) 11.07.2026 (ET: N/A)]*
+
+Answer:
+
+   Wi-Fi — IEEE 802.11
+   - A wireless LAN technology that connects devices to a network through an access point, usually within a home, office or campus.
+   - Works in the 2.4 GHz, 5 GHz and 6 GHz unlicensed bands; range about 30–100 m indoors.
+   - Uses CSMA/CA for medium access. Speeds range from 11 Mbps (802.11b) to several Gbps (802.11ax / Wi-Fi 6).
+
+   Bluetooth — IEEE 802.15.1
+   - A short-range wireless personal area network (WPAN) technology for connecting one device directly to another, such as a phone to a headset.
+   - Works in the 2.4 GHz ISM band using frequency hopping spread spectrum; range about 10 m for Class 2 devices.
+   - Low power and low data rate (1–3 Mbps classic, about 2 Mbps for BLE). Devices form a small network called a piconet, with one master and up to seven active slaves.
+
+   WiMAX — IEEE 802.16
+   - A wireless broadband technology for metropolitan area networks, used to deliver last-mile internet where cable or fibre is not available.
+   - Works in 2–11 GHz (non line of sight) and 10–66 GHz (line of sight); range up to about 50 km from one base station.
+   - Uses OFDM/OFDMA with MIMO, supports point-to-multipoint service and gives quality-of-service guarantees per connection.
+
+Summary
+
+| Point | Bluetooth | Wi-Fi | WiMAX |
+|---|---|---|---|
+| Standard | 802.15.1 | 802.11 | 802.16 |
+| Network type | PAN | LAN | MAN |
+| Typical range | 10 m | 100 m | 50 km |
+| Power use | Very low | Medium | High |
+
+## 2. What is the use of mmWave in IoT? *[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 CMPCT 1454 (ET: BUET)]*
+
+Answer:
+
+   - mmWave means millimetre wave — radio frequencies from 24 GHz to 100 GHz, where the wavelength is only a few millimetres. It is the high band of 5G.
+   - Very wide bandwidth is available at these frequencies, so an IoT device can get multi-gigabit speed and very low latency. This supports data-heavy IoT such as self-driving cars, industrial robots and HD video sensors.
+   - Because the wavelength is tiny, the antenna is tiny too. A whole antenna array fits inside a small sensor, and beamforming can aim the signal at one device.
+   - mmWave radar is used as a sensor itself: it detects motion, distance, speed and even breathing, and it works through thin walls, smoke and darkness where a camera fails. This is used in occupancy sensing, fall detection, traffic counting and industrial safety.
+   - It supports very high device density, which suits smart factories and smart cities where thousands of sensors sit in a small area.
+   - Limitation to mention: range is only a few hundred metres and the signal is easily blocked by walls, rain and even a human body, so mmWave needs many small cells and line of sight.
+
+## 3. What is IoT? Brefly explain. *[Mongla Port Authority Assistant Programmer 2023 CMPCT 571 (ET: N/A)]*
+
+Answer:
+
+   - IoT (Internet of Things) is a network of physical objects — sensors, machines, vehicles, home appliances — that have electronics and network connectivity built in, so they can collect data and exchange it over the internet without human help.
+   - The idea is simple: put a sensor on an ordinary object, give it an IP address, and it becomes a data source that a remote application can read and control.
+   - Working flow: sensor collects data → a gateway sends it over the network → a cloud server stores and analyses it → the result is shown to the user or sent back as a command to an actuator.
+   - Examples: smart electricity meter, fitness band, smart traffic light, agricultural soil-moisture sensor, remote patient monitor.
+   - Benefits are automation, real-time monitoring and better decisions from data. The main concerns are security, privacy and the cost of managing a very large number of devices.
+
+   The layers of an IoT system
+   ![The architecture of an Internet of Things system drawn in layers: sensing devices at the bottom, a network and gateway layer above them, a data processing layer, and the application layer on top](images/iot-architecture.webp)
+
+   *Four layers, bottom to top: **sense** the physical world, **carry** the readings over a network, **process** them, and **present** them to a user or an automated action. (Diagram: GeeksforGeeks, "IoT Architecture".)*
+
+## 4. How to work WiMax technology? *[Mongla Port Authority Assistant Programmer 2023 CMPCT 571 (ET: N/A)]*
+
+Answer:
+
+   - WiMAX (Worldwide Interoperability for Microwave Access) is the IEEE 802.16 standard for wireless broadband over a metropolitan area. It replaces the last-mile cable between the ISP and the subscriber.
+   - It has two main parts: a WiMAX base station (tower), and subscriber stations — an outdoor antenna or an indoor CPE modem at the user end.
+
+   Working steps
+   - The base station connects to the ISP core network by fibre or microwave backhaul.
+   - The base station broadcasts over a licensed band and the subscriber station registers with it, after which the two authenticate and negotiate a connection.
+   - Data is carried using OFDM/OFDMA, which splits the channel into many narrow orthogonal subcarriers; this survives multipath fading, so non line of sight operation is possible.
+   - MIMO antennas and adaptive modulation (QPSK, 16-QAM, 64-QAM) are used — the modulation is lowered automatically when the signal weakens, so the link stays up.
+   - The MAC layer is connection-oriented and grants bandwidth by scheduling, so each connection can be given a guaranteed QoS class.
+
+   Modes
+   - Fixed WiMAX (802.16d) — line of sight, 10–66 GHz, fixed rooftop antenna.
+   - Mobile WiMAX (802.16e) — non line of sight, 2–11 GHz, supports handover while moving.
+
+## 5. (a) Write down the features of 4G wireless networks. *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 CMPCT 695 (ET: N/A)]*
+
+Answer: 4G is the fourth generation of mobile networks, defined against the ITU's **IMT-Advanced** targets and delivered in practice by **LTE** and **LTE-Advanced**.
+
+   Main features
+
+   - **Fully packet-switched, all-IP network.** There is no separate circuit-switched part at all. Even a voice call is carried as IP packets, which is what **VoLTE** (Voice over LTE) means. In 2G and 3G, voice used a circuit-switched path and data used a separate packet path.
+   - **High data rate.** The IMT-Advanced target is about **100 Mbps for a moving user** and up to **1 Gbps for a stationary user**. Plain LTE reaches roughly 300 Mbps down and 75 Mbps up; LTE-Advanced is what actually reaches 1 Gbps.
+   - **OFDMA on the downlink and SC-FDMA on the uplink.** OFDMA splits the band into many narrow sub-carriers and hands groups of them to different users, which resists fading. SC-FDMA is used upward because it has a lower peak-to-average power ratio, so the handset battery lasts longer.
+   - **MIMO antennas.** Several antennas at each end send parallel data streams in the same band, multiplying throughput without extra spectrum. LTE supports up to 4×4, LTE-Advanced up to 8×8.
+   - **Flexible channel bandwidth** — 1.4, 3, 5, 10, 15 and 20 MHz — so an operator can deploy 4G in whatever spectrum it owns. **Carrier aggregation** in LTE-Advanced joins several of these carriers to act as one wide pipe.
+   - **Low latency**, roughly **10–50 ms**, against 100–500 ms on 3G. This is what makes video calling, cloud gaming and real-time apps usable.
+   - **Flat, simplified architecture.** Only two main nodes — the eNodeB and the EPC core — sit between the handset and the internet, instead of the long chain used in 3G. Fewer hops means less delay and lower cost.
+   - **Seamless handover and global roaming**, with backward compatibility so a call falls back to 3G or 2G where 4G is not available.
+   - **Better spectral efficiency** (more bits per hertz) and **stronger security**, with mutual authentication between handset and network and stronger encryption than 3G.
+
+   Quick comparison
+
+| | 3G | 4G / LTE |
+|---|---|---|
+| Switching | circuit + packet | all-IP packet |
+| Peak rate | up to ~42 Mbps | 100 Mbps mobile, up to 1 Gbps fixed |
+| Latency | 100–500 ms | 10–50 ms |
+| Access | CDMA / WCDMA | OFDMA down, SC-FDMA up |
+| Voice | circuit-switched | VoLTE over IP |
+
+   Points to note
+   - LTE Release 8 did not fully meet the IMT-Advanced target, which is why it is sometimes called 3.9G; **LTE-Advanced (Release 10)** is the release that does.
+   - Compared with 5G, 4G lacks mmWave bands, network slicing and the ~1 ms ultra-low latency used for industrial control.
+
+## 6. How can you define IoT? What are the basic components of IoT? *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 680 (ET: N/A)]*
+
+Answer:
+
+   Definition
+   - IoT is a system of interconnected physical devices fitted with sensors, software and network connectivity, which collect data and exchange it over the internet with little or no human involvement.
+
+   Basic components
+   - Sensors and actuators — sensors read the physical world (temperature, motion, humidity); actuators act on it (open a valve, switch a motor).
+   - Device or thing — the embedded board with a microcontroller that runs the sensor and holds the device identity.
+   - Connectivity — the network that carries the data: Wi-Fi, Bluetooth, Zigbee, LoRa, NB-IoT or 5G.
+   - Gateway — collects data from many local devices, does protocol translation and basic filtering, and forwards it to the cloud.
+   - Cloud / data storage and processing — stores the incoming data, runs analytics and machine learning on it.
+   - User interface — a mobile app or dashboard where the user sees the data and sends control commands.
+   - Security layer — device authentication, encryption and firmware update, which must run across all the layers above.
+
+   The components in place
+   ![An IoT architecture showing the sensor and device layer, the connectivity and gateway layer, the data processing layer and the application layer](images/iot-architecture.webp)
+
+   *The basic components map straight onto those layers — sensors and actuators, connectivity, a gateway, cloud processing, analytics, and the user application. (Diagram: GeeksforGeeks, "IoT Architecture".)*
+
+## 7. Briefly describe the basis structure at a mobile cellular system with a proper figure. *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CMPCT 676 (ET: N/A)]*
+
+Answer:
+
+   A cellular system divides the service area into small hexagonal cells. Each cell has its own base station, and the same frequency is reused in cells that are far enough apart. This frequency reuse is what lets a limited spectrum serve millions of users.
+
+```
+      GSM NETWORK ARCHITECTURE
+
+      +---------+      +------------------------+
+      |   MS    |----->|  BTS                   |
+      | Mobile  |      |  Base Transceiver      |
+      | Station |      |  Station               |
+      +---------+      |  (the antenna of ONE   |
+                       |   cell)                |
+                       +------------------------+
+                                  |
+                                  v
+                       +------------------------+
+                       |  BSC                   |
+                       |  Base Station          |
+                       |  Controller            |
+                       |  (controls MANY BTS)   |
+                       +------------------------+
+                                  |
+                                  v
+                       +------------------------+
+                       |  MSC                   |
+                       |  Mobile Switching      |
+                       |  Centre                |
+                       |  (switching + handover)|
+                       +------------------------+
+                           |                |
+                           v                v
+                 +------------------+  +------------------+
+                 |  HLR / VLR       |  |  PSTN / Internet |
+                 |  subscriber      |  |                  |
+                 |  databases       |  |                  |
+                 +------------------+  +------------------+
+```
+
+   - MS (Mobile Station) — the handset plus its SIM, which holds the subscriber identity.
+   - BTS (Base Transceiver Station) — the antenna and radio equipment serving one cell; it is the radio link to the handset.
+   - BSC (Base Station Controller) — controls a group of BTSs, allocates radio channels and manages handover between them.
+   - MSC (Mobile Switching Centre) — the switching core; it sets up and releases calls, routes traffic to other networks and handles handover between BSCs.
+   - HLR (Home Location Register) — permanent database of all subscribers of that operator. VLR (Visitor Location Register) — temporary record of subscribers currently in the area.
+   - AUC and EIR are added for authentication and for blocking stolen handsets.
+
+## 8. 5G প্রথম কত সালে ও কোথায় চালু হয়? *[BWMRI Assistant Maintenance Engineer 2022 CMPCT 736 (ET: N/A)]*
+
+   Answer: ৫জি প্রথম বাণিজ্যিকভাবে চালু হয় **২০১৯ সালে**, এবং প্রথম দেশ **দক্ষিণ কোরিয়া**।
+
+   | বিষয় | তথ্য |
+   |---|---|
+   | **সাল** | **২০১৯** |
+   | **প্রথম দেশ** | **দক্ষিণ কোরিয়া** |
+   | তারিখ | **৩ এপ্রিল ২০১৯** |
+   | অপারেটর | SK Telecom, KT, LG U+ |
+   | ধরন | বিশ্বের প্রথম **দেশব্যাপী** বাণিজ্যিক ৫জি সেবা |
+
+   - একই সময়ে যুক্তরাষ্ট্রে **Verizon** শিকাগো ও মিনিয়াপোলিসে ৫জি চালু করে, তবে সেটি ছিল কয়েকটি শহরে সীমিত — দেশব্যাপী নয়।
+
+   মোবাইল প্রজন্মের ধারাবাহিকতা
+
+   | প্রজন্ম | সাল | মূল বৈশিষ্ট্য | গতি |
+   |---|---|---|---|
+   | **1G** | ১৯৮০-র দশক | অ্যানালগ কণ্ঠ | — |
+   | **2G** | ১৯৯১ | ডিজিটাল কণ্ঠ, **SMS** (GSM) | ৬৪ kbps |
+   | **3G** | ২০০১ | মোবাইল ইন্টারনেট, ভিডিও কল | ২ Mbps |
+   | **4G (LTE)** | ২০০৯ | পুরোপুরি IP-ভিত্তিক, HD ভিডিও | ১০০ Mbps–১ Gbps |
+   | **5G** | **২০১৯** | অতি কম latency, IoT, mmWave | **১০–২০ Gbps** |
+
+   ৫জি-র তিনটি প্রধান বৈশিষ্ট্য
+   ```
+      eMBB   (enhanced Mobile Broadband)
+             -> অতি দ্রুত ইন্টারনেট, 4K/8K ভিডিও
+
+      URLLC  (Ultra-Reliable Low-Latency Communication)
+             -> ১ মিলিসেকেন্ডের কম latency
+             -> স্বচালিত গাড়ি, দূর থেকে অস্ত্রোপচার
+
+      mMTC   (massive Machine-Type Communication)
+             -> প্রতি বর্গকিলোমিটারে ১০ লক্ষ যন্ত্র
+             -> IoT সেন্সরের জাল
+   ```
+
+   Points to note
+   - বাংলাদেশে ৫জি-র পরীক্ষামূলক উদ্বোধন হয় **১২ ডিসেম্বর ২০২১**, টেলিটকের মাধ্যমে কয়েকটি নির্দিষ্ট এলাকায়।
+   - **mmWave** (২৪ GHz-এর উপরে) ৫জি-কে বিপুল গতি দেয়, কিন্তু এর পাল্লা খুব কম এবং দেয়াল ভেদ করতে পারে না — তাই অনেক বেশি small cell বসাতে হয়।
+
+## 9. (c) Difference between broadband Wi-Fi and Wi-Max communication technology. *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CMPCT 896 (ET: N/A)]*
+
+Answer:
+
+| Point | Broadband Wi-Fi | WiMAX |
+|---|---|---|
+| Standard | IEEE 802.11 | IEEE 802.16 |
+| Network scope | LAN — home, office, hotspot | MAN — city-wide last-mile broadband |
+| Range | about 30–100 m indoors | up to about 50 km from the base station |
+| Spectrum | Unlicensed 2.4 / 5 / 6 GHz | Mostly licensed 2–11 GHz and 10–66 GHz |
+| Access method | CSMA/CA — contention based, no guarantee | Scheduled and connection oriented, bandwidth granted by the base station |
+| Quality of service | Best effort, degrades as users are added | Built-in QoS classes per connection |
+| Line of sight | Non line of sight only, short distance | Both line of sight and non line of sight modes |
+| Mobility | Limited, roaming between access points | Mobile WiMAX (802.16e) supports handover at vehicle speed |
+| Typical use | Wireless internet inside a building | ISP delivering broadband to homes where cable is not available |
+
+## 10. Wi-Fi, Bluetooth, Wi-Max, Cellure network এইগুলোকে দূরত্বের ক্রমানুসারে ছোট থেকে বড় এর দিক অনুসারে লিখ? *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 CMPCT 867 (ET: BUET)]*
+
+   Answer: ছোট থেকে বড় পাল্লার ক্রমে:
+
+   ```
+      Bluetooth  ->  Wi-Fi  ->  WiMAX  ->  Cellular network
+   ```
+
+   | ক্রম | প্রযুক্তি | মানদণ্ড | নেটওয়ার্কের ধরন | সাধারণ পাল্লা |
+   |---|---|---|---|---|
+   | ১ | **Bluetooth** | IEEE 802.15.1 | **PAN** | ~১০ মিটার |
+   | ২ | **Wi-Fi** | IEEE 802.11 | **LAN** | ~১০০ মিটার |
+   | ৩ | **WiMAX** | IEEE 802.16 | **MAN** | ~৫০ কিলোমিটার |
+   | ৪ | **Cellular** | GSM / LTE / 5G | **WAN** | **কয়েক কিলোমিটার থেকে দেশব্যাপী** |
+
+   পাল্লার ছবিটি
+   ```
+      Bluetooth   Wi-Fi          WiMAX                 Cellular
+      |-|         |----|         |---------------|     |------------------>
+      ১০ মি       ১০০ মি          ৫০ কিমি               দেশব্যাপী
+
+      PAN         LAN            MAN                   WAN
+   ```
+
+   প্রতিটির সংক্ষিপ্ত পরিচয়
+
+   | প্রযুক্তি | ব্যবহার | গতি |
+   |---|---|---|
+   | **Bluetooth** | হেডফোন, মাউস, স্মার্টওয়াচ, ফাইল আদান-প্রদান | ১–৩ Mbps (BLE আরও কম) |
+   | **Wi-Fi** | বাড়ি ও অফিসের ওয়্যারলেস ইন্টারনেট | ৫৪ Mbps – কয়েক Gbps |
+   | **WiMAX** | শেষ-মাইল ব্রডব্যান্ড, শহরজুড়ে সংযোগ | ৩০–৪০ Mbps |
+   | **Cellular** | মোবাইল কণ্ঠ ও ডেটা, সর্বত্র সংযোগ | 2G ৬৪ kbps → 5G ২০ Gbps |
+
+   Points to note
+   - **নেটওয়ার্কের ধরনের ক্রম আর পাল্লার ক্রম একই** — PAN → LAN → MAN → WAN। এটি মনে রাখলে এই ধরনের যেকোনো প্রশ্নের উত্তর সাজানো সহজ হয়ে যায়।
+   - **WiMAX** একসময় 4G-র প্রতিদ্বন্দ্বী ছিল এবং বাংলাদেশেও ব্যবহৃত হয়েছিল, কিন্তু **LTE**-র কাছে বাজারে হেরে যায়। পাল্লার হিসেবে এটি এখনো MAN শ্রেণিরই।
+
+## 11. (ক) Wi-Fi Network সম্পর্কে সংক্ষিপ্ত বিবরণ দিন। Wi-Fi Sensor Network এবং Ad Hoc Network এর মধ্যে পার্থক্য লিখুন। *[BPSC Assistant Programmer (ICT Ministry) 2021 CMPCT 769 (ET: N/A)]*
+
+Answer:
+
+   Wi-Fi network
+   - Wi-Fi is a wireless LAN technology based on IEEE 802.11 that connects devices to a network using radio waves instead of cables.
+   - Devices join through an access point, which bridges the wireless side to the wired LAN. This arrangement is called infrastructure mode; the group of devices under one access point is a BSS, and several linked BSSs form an ESS.
+   - It uses the 2.4 GHz, 5 GHz and 6 GHz unlicensed bands and CSMA/CA for medium access, since a radio cannot detect collisions while transmitting.
+   - Security is provided by WPA2 or WPA3. Typical indoor range is 30–100 m.
+
+   Difference
+
+| Point | Wireless sensor network | Ad hoc network |
+|---|---|---|
+| Purpose | Sense the environment and report data to a sink | General peer-to-peer data communication |
+| Nodes | Many small, cheap sensor nodes, often hundreds | Fewer, general-purpose devices such as laptops and phones |
+| Power | Battery only, energy saving is the first design goal | Usually rechargeable, power is less critical |
+| Traffic pattern | Mostly many-to-one, towards the base station or sink | Any-to-any between peers |
+| Data rate | Very low | Moderate to high |
+| Topology | Usually fixed after deployment | Changes constantly as nodes move |
+| Example | Soil moisture monitoring in a field | Laptops sharing files directly with no router |
+
+   Wi-Fi in infrastructure mode
+   ![A Wi-Fi basic service set in infrastructure mode: several wireless stations associated with one access point, which connects them onward to the wired network](images/wifi-infrastructure-bss.png)
+
+   *এটিই **infrastructure mode** — সব স্টেশন অ্যাক্সেস পয়েন্টের মাধ্যমে কথা বলে। **Ad hoc** মোডে কোনো অ্যাক্সেস পয়েন্ট থাকে না, ডিভাইসগুলো সরাসরি একে অপরের সঙ্গে যুক্ত হয়। (Diagram: GeeksforGeeks, "Wireless LAN (WLAN)".)*
+
+## 12. Call Drop কী? এর কারণ গুলো উল্লেখ করুন। *[BTRC Sub-Assistant Director (Technical) 2021 CMPCT 810 (ET: IBA)]*
+
+Answer:
+
+    Definition
+    - A call drop is when an already connected call is disconnected by the network before either user ends it. The Call Drop Rate (CDR) is the percentage of established calls that end this way, and regulators such as BTRC set a maximum allowed limit.
+
+    Causes
+    - Weak signal or poor coverage — the user moves into a coverage hole, a basement or a lift, and the received signal falls below the minimum usable level.
+    - Handover failure — the mobile crosses into a new cell but the handover does not complete in time, so the old link is released before the new one is ready.
+    - Network congestion — no free traffic channel in the target cell during busy hours, so the handover request is rejected.
+    - Interference — co-channel and adjacent-channel interference, or poor frequency planning, raises the noise floor and the call becomes unusable.
+    - Equipment and transmission faults — BTS hardware failure, power cut at the tower, or a broken backhaul link.
+    - Antenna and planning problems — wrong tilt, wrong azimuth, overshooting cells, or too few sites for the subscriber load.
+    - Handset side issues — low battery, faulty antenna, SIM problem, or very high speed of the user such as in a fast train.
+    - Environmental causes — heavy rain fading, tall buildings and hills blocking the path, or dense foliage.
+
+## 13. LTE কী? এর এডভান্সড প্রযুক্তির নাম লিখুন। *[BTRC Sub-Assistant Director (Technical) 2021 CMPCT 811 (ET: IBA)]*
+
+Answer: (Answered in English, as required for IT topics.)
+
+   What LTE is
+   - **LTE** stands for **Long Term Evolution**. It is the 3GPP standard for high-speed wireless broadband, marketed as **4G**.
+   - "Long Term Evolution" describes its purpose: it is the planned next step beyond the older GSM and UMTS/3G families, not a completely unrelated system.
+   - It is an **all-IP, fully packet-switched** network. There is no circuit-switched core at all, so voice is carried as IP packets — that is **VoLTE**.
+   - Radio access uses **OFDMA on the downlink** and **SC-FDMA on the uplink** (SC-FDMA is easier on the handset battery because of its lower peak-to-average power ratio), together with **MIMO** antennas.
+   - Channel bandwidth is flexible: 1.4, 3, 5, 10, 15 or 20 MHz.
+   - Architecture: the radio network is **E-UTRAN** (its base station is the **eNodeB**) and the core is the **EPC**, the Evolved Packet Core. The design is deliberately flat — few nodes, so low latency.
+   - Typical performance: about 300 Mbps down and 75 Mbps up, with 10–50 ms latency.
+
+   Names of the advanced technology
+
+| Name | 3GPP release | What it added |
+|---|---|---|
+| **LTE-Advanced** | Release 10 (and 11, 12) | **Carrier aggregation** (joining several carriers into one wide pipe), higher-order **MIMO up to 8×8**, **relay nodes**, and **CoMP** (coordinated multipoint, where neighbouring cells cooperate instead of interfering). This is the release that actually meets the ITU **IMT-Advanced** 1 Gbps target. |
+| **LTE-Advanced Pro** | Release 13 onward | Also called **4.5G**. Adds **LAA** (licensed assisted access, using unlicensed 5 GHz spectrum), massive carrier aggregation, and **NB-IoT** and **LTE-M** for low-power machine-to-machine devices. |
+
+   Points to note
+   - Plain LTE (Release 8) did not meet the full IMT-Advanced target, so it is sometimes called **3.9G**; LTE-Advanced is the true 4G.
+   - LTE is a **radio** standard; VoLTE is the service that runs voice over it through the IMS core.
+   - The successor is **5G NR** (New Radio), which adds mmWave bands, network slicing and about 1 ms latency.
+
+## 14. What is wireless network system? Why CSMA/CA used instead of CSMA/CD? *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CMPCT 922-923 (ET: N/A)]*
+
+Answer:
+
+    Wireless network system
+    - A network in which devices communicate by radio waves or infrared through free space, with no physical cable between them.
+    - Types by coverage: WPAN (Bluetooth), WLAN (Wi-Fi), WMAN (WiMAX) and WWAN (cellular).
+    - Main parts are the wireless NIC in each device, an access point or base station, and the antenna. Advantages are mobility and easy installation; drawbacks are lower security, interference and shared bandwidth.
+
+    Why CSMA/CA and not CSMA/CD
+    - A radio cannot detect a collision while it is transmitting. Its own transmitted signal is millions of times stronger than a distant incoming signal, so the weak collision is completely masked. Collision detection is therefore impossible.
+    - A wireless NIC is normally half duplex on one channel — it cannot send and listen at the same time, which CSMA/CD requires.
+    - The hidden terminal problem: two stations A and C may both be in range of the access point but not of each other. They cannot hear each other's transmission, so they collide at the access point without ever detecting it. RTS/CTS in CSMA/CA solves this.
+    - A collision in radio is expensive — the whole frame is lost and must be retransmitted — so avoiding collisions is better than detecting them.
+
+    How CSMA/CA avoids collisions
+    - Sense the channel; if busy, wait.
+    - If idle, wait for a DIFS interval and then a random backoff time before transmitting.
+    - Optionally exchange RTS and CTS to reserve the medium.
+    - The receiver sends an explicit ACK, since the sender cannot tell by itself whether the frame arrived.
+
+   The wireless cell
+   ![Wireless stations associated with a single access point forming one basic service set, with the access point bridging them to the wired LAN](images/wifi-infrastructure-bss.png)
+
+   *CSMA/CD needs to **hear** a collision while transmitting, which a radio cannot do on its own frequency; and the hidden-terminal problem means two stations may not hear each other at all. So wireless avoids collisions in advance with CSMA/CA instead of detecting them. (Diagram: GeeksforGeeks, "Wireless LAN (WLAN)".)*
+
+## 15. Write about 5G disadvantages: (a) Increased High Costs (b) Draining Battery of devices. (c) Increased infrastructure development cost *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 CMPCT 928 (ET: CTI)]*
+
+Answer:
+
+    (a) Increased high costs
+    - Licensed 5G spectrum is sold at auction for very large sums, and operators pass that cost on in higher tariffs.
+    - 5G handsets need extra mmWave antenna modules and a more complex modem, so device prices rise.
+    - Existing 4G devices cannot be upgraded by software, so the whole user base has to buy new hardware.
+
+    (b) Draining battery of devices
+    - A 5G modem processes a far wider bandwidth and drives multiple antennas, which consumes much more power than a 4G modem.
+    - mmWave signals are weak, so the handset raises its transmit power and constantly re-does beam search when the user moves.
+    - The phone often keeps both 4G and 5G radios active in non-standalone mode, so two radios draw power at once. The result is faster battery drain and more heat.
+
+    (c) Increased infrastructure development cost
+    - mmWave covers only a few hundred metres, so operators must install a very large number of small cells instead of a few big towers.
+    - Every small cell needs fibre backhaul, mains power, a rooftop or pole rental and municipal permission, which is slow and expensive.
+    - The core must also be upgraded for network slicing and edge computing, so the investment is not limited to the radio side.
+    - As a result, rollout starts in dense cities and rural areas are left behind, which widens the digital divide.
+
+## 16. Make a list of LTE Network elements. *[Sonali & Janata Bank Officer (IT) 2020 CMPCT 988 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
+
+Answer:
+
+    LTE has two parts — the radio access network E-UTRAN, and the core network EPC.
+
+    E-UTRAN (radio side)
+    - UE (User Equipment) — the handset or data device with its USIM.
+    - eNodeB (Evolved Node B) — the base station. It handles the radio link, scheduling, and also the radio resource control and handover decisions that a separate controller used to do in 3G. There is no RNC in LTE.
+
+    EPC (Evolved Packet Core)
+    - MME (Mobility Management Entity) — the control-plane brain: authentication, bearer setup, tracking area update, paging and handover signalling.
+    - S-GW (Serving Gateway) — anchors the user-plane data and forwards packets during handover between eNodeBs.
+    - PDN-GW / P-GW (Packet Data Network Gateway) — the exit to the internet; allocates the IP address, enforces policy and does charging.
+    - HSS (Home Subscriber Server) — the master subscriber database with the authentication keys; it replaces the HLR/AUC.
+    - PCRF (Policy and Charging Rules Function) — decides QoS and charging rules per service.
+
+```
+      LTE (4G) NETWORK ARCHITECTURE
+
+      +------+        +-------------+
+      |  UE  |------->|   eNodeB    |
+      | user |        | (base       |
+      | equip|        |  station)   |
+      +------+        +-------------+
+                         |        |
+         control plane   |        |   user-data plane
+                         v        v
+                  +---------+  +---------+
+                  |   MME   |  |  S-GW   |
+                  | control |  | serving |
+                  +---------+  +---------+
+                       |            |
+                       v            v
+                  +---------+  +---------+      +------------+
+                  |   HSS   |  | PDN-GW  |----->|  Internet  |
+                  | subscr. |  |         |      +------------+
+                  | database|  |         |
+                  +---------+  +---------+
+                                    |
+                                    v
+                               +---------+
+                               |  PCRF   |  policy & charging
+                               +---------+
+
+      The CONTROL path (MME, HSS) and the USER-DATA path
+      (S-GW, PDN-GW) are kept separate - that separation is
+      the main architectural change from 3G to 4G.
+```
+
+## 17. Explain Bluetooth, Wi-Fi and Cellular Network. *[BPSC Assistant Maintenance Engineer (ICT) 2020 CMPCT 1023 (ET: N/A)]*
+
+Answer:
+
+    Bluetooth
+    - A short-range personal area network technology (IEEE 802.15.1) for connecting two devices directly, such as a phone to a speaker or a car kit.
+    - Works at 2.4 GHz with frequency hopping over 79 channels, which reduces interference. Range is about 10 m for a normal Class 2 device.
+    - Devices pair once and then reconnect automatically. A master plus up to seven active slaves form a piconet. Bluetooth Low Energy is the version used by IoT sensors and wearables.
+
+    Wi-Fi
+    - A wireless LAN technology (IEEE 802.11) that gives internet access inside a building through an access point.
+    - Works at 2.4 / 5 / 6 GHz, range about 30–100 m indoors, speeds from 11 Mbps up to several Gbps in Wi-Fi 6.
+    - Uses CSMA/CA, and secures traffic with WPA2 or WPA3. Bandwidth is shared, so performance falls as more users join one access point.
+
+    Cellular network
+    - A wide area wireless network that divides the whole coverage area into cells, each served by a base station, and reuses the same frequency in distant cells.
+    - It is run by a licensed operator over licensed spectrum, and supports both voice and data with nationwide coverage and handover while moving.
+    - Generations: 2G (GSM, voice and SMS), 3G (UMTS, mobile data), 4G (LTE, all-IP broadband), 5G (very high speed, low latency, massive IoT).
+
+    Comparison in one line: Bluetooth covers a room, Wi-Fi covers a building, cellular covers a country.
+
+## 18. (b) How cellular networks handoff works? *[BPSC Assistant Programmer (ICT) 2019 CMPCT 1142 (ET: N/A)]*
+
+Answer:
+
+    Handoff (handover) is the process of transferring an ongoing call or data session from one base station to another as the user moves, without dropping the connection.
+
+    How it works
+    - The mobile continuously measures the signal strength of its serving cell and of the neighbouring cells, and reports these measurements to the network.
+    - When the serving signal falls below a threshold and a neighbour is better by a set margin, the network decides a handover is needed. A hysteresis margin and a time-to-trigger are used so that the mobile does not bounce between two cells.
+    - Preparation — the network asks the target cell to reserve a channel and resources for this user.
+    - Execution — the target accepts, the network sends a handover command to the mobile, and the mobile tunes to the new cell and synchronises with it.
+    - Completion — the mobile confirms on the new cell, the data path is switched to the new base station, and the old cell releases its resources.
+
+```
+      HANDOVER SEQUENCE
+
+      Mobile            Source cell          Target cell
+        |                    |                     |
+        |-- 1. Measurement ->|                     |
+        |      report        |                     |
+        |                    |-- 2. Handover ----->|
+        |                    |      request        |
+        |                    |                     |
+        |                    |<- 3. Handover ------|
+        |                    |      request ACK    |
+        |                    |                     |
+        |<- 4. Handover -----|                     |
+        |      command       |                     |
+        |                    |                     |
+        |-------- 5. Synchronise and confirm ----->|
+        |                    |                     |
+        |                    |<- 6. Release old ---|
+        |                    |      resources      |
+
+      Steps 1-3 happen while the mobile is still talking to the
+      SOURCE cell, so the switch in step 5 takes only a few
+      milliseconds and the call is not dropped.
+```
+
+    Types
+    - Hard handoff — break before make; the old link is released before the new one is made. Used in GSM and LTE.
+    - Soft handoff — make before break; the mobile talks to two base stations at once. Used in CDMA.
+    - Intra-cell, inter-cell, inter-MSC and inter-system handover, depending on how far the move is.
+
+## 19. Write the basic function of GGSN and SGSN. Describe LTE radio technology. *[BTRC Assistant Director (Technical) 2019 CMPCT 1145 (ET: N/A)]*
+
+Answer:
+
+    SGSN — Serving GPRS Support Node
+    - The serving node for packet data in 2G/3G. It sits between the radio network and the GGSN.
+    - Keeps track of the location of the mobile and manages mobility as the user moves between routing areas.
+    - Performs authentication, ciphering and access control for the packet session.
+    - Delivers packets to and from the mobiles in its service area, and does session management and charging records.
+
+    GGSN — Gateway GPRS Support Node
+    - The gateway between the operator's packet core and external networks such as the internet.
+    - Allocates the IP address to the mobile and acts as the anchor point of the session.
+    - Converts GPRS packets to and from the external network format, and tunnels them to the correct SGSN using GTP.
+    - Applies policy, firewall rules and charging for internet traffic.
+    - In LTE these two roles are taken over by the S-GW and the PDN-GW.
+
+    LTE radio technology
+    - Downlink uses OFDMA — the 20 MHz channel is split into many narrow orthogonal subcarriers of 15 kHz, and the scheduler gives different groups of subcarriers to different users. This resists multipath fading and gives high spectral efficiency.
+    - Uplink uses SC-FDMA, a single-carrier variant. It is used because it has a much lower peak-to-average power ratio than OFDMA, which saves handset battery and allows a cheaper power amplifier.
+    - MIMO with multiple transmit and receive antennas gives spatial multiplexing and diversity; LTE-Advanced supports up to 8×8.
+    - Adaptive modulation and coding switches between QPSK, 16-QAM and 64-QAM according to channel quality.
+    - Scalable bandwidth of 1.4, 3, 5, 10, 15 and 20 MHz, with carrier aggregation in LTE-Advanced to combine several carriers.
+    - The smallest scheduling unit is the resource block — 12 subcarriers for 0.5 ms — and scheduling happens every 1 ms.
+
+## 20. Precision agriculture uses which technology? *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: Precision agriculture mainly uses `IoT` (Internet of Things) sensors together with `GPS`, `GIS`, remote sensing (satellite and drone images) and data analytics/AI. If the exam wants one technology, the usual answer is IoT; GPS is the core positioning technology behind it.
+
+Precision agriculture (also called smart farming or site-specific crop management) is a way of farming where each part of a field gets exactly the water, seed, fertilizer or pesticide it needs, not the same amount everywhere. To do this, the farmer must measure the field and act on the data. Technology does both jobs.
+
+![Four-layer IoT architecture: sensing layer with sensors and actuators, network layer with gateways, data processing layer with analytics, and application layer with smart applications.](images/iot-architecture.webp)
+
+*IoT in a smart farm: field sensors collect data, the network sends it, software analyses it, and the farm app or machine acts on it.*
+
+| Technology | What it does in the field |
+|---|---|
+| IoT sensors | Measure soil moisture, temperature, pH, humidity and plant stress, and send the data over the internet |
+| GPS | Gives the exact position of a tractor, sensor or soil sample |
+| GIS | Stores and shows the field data as maps (yield map, soil map) |
+| Remote sensing (satellite, drone) | Takes images of the crop to find weak or diseased areas |
+| VRT (Variable Rate Technology) | Machines change the amount of seed or fertilizer automatically, spot by spot |
+| AI / data analytics | Predicts yield, disease and the best time to irrigate |
+
+Example
+
+A soil-moisture sensor reports that one corner of a field is dry. The GPS-guided irrigation system waters only that corner. The rest of the field gets no extra water.
+
+Points to note
+- Goal: right input, right amount, right place, right time.
+- Benefits: less waste of water and fertilizer, lower cost, higher yield and less harm to the environment.
+- It is part of Agriculture 4.0 (smart farming).
+
+## 21. (iv) 5-G versus Wi-Fi *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+Answer: 5G is the fifth generation of mobile (cellular) network, run by mobile operators over wide areas on licensed spectrum, so it gives coverage while moving. Wi-Fi is a wireless LAN (IEEE 802.11) that covers a small area such as a home or office on free, unlicensed spectrum, so it is cheap but short-range.
+
+(This is a short-note item of the question "Write short notes on the following".)
+
+5G
+- Built by 3GPP; run by telecom operators using base stations (cell towers).
+- Uses licensed bands: low band (below 1 GHz), mid band (for example 3.5 GHz) and high band mmWave (24 GHz and above).
+- Peak speed up to about 10-20 Gbps; very low latency (about 1-10 ms).
+- Works while moving fast (cars, trains) with handover from cell to cell.
+- Needs a SIM and a data plan.
+- Uses: mobile internet, IoT, self-driving cars, remote surgery, smart cities.
+
+Wi-Fi
+- Based on IEEE 802.11 (Wi-Fi 6 = 802.11ax, Wi-Fi 7 = 802.11be).
+- Uses unlicensed bands: 2.4 GHz, 5 GHz and 6 GHz. Anyone can set up an access point.
+- Range about 30-50 m indoors; speed up to several Gbps (Wi-Fi 6 up to about 9.6 Gbps).
+- Cheap: one router is enough, no license fee.
+- Uses: home and office internet, hotspots in cafes and campuses.
+
+| Point | 5G | Wi-Fi |
+|---|---|---|
+| Type of network | Cellular, wide area (WAN) | Wireless local area (WLAN) |
+| Standard | 3GPP 5G NR | IEEE 802.11 |
+| Spectrum | Licensed (paid by operator) | Unlicensed (free) |
+| Coverage | Kilometres, nationwide | About 30-50 m indoors |
+| Mobility | High; works in moving vehicles | Low; within one place |
+| Latency | Very low, steady (about 1-10 ms) | Low but can vary with interference |
+| Cost to user | Data plan, SIM | Mostly fixed broadband bill |
+| Set up by | Mobile operator | Anyone with a router |
+| Best for | Outdoors, on the move | Indoors, homes and offices |
+
+Points to note
+- They work together, not against each other: phones switch to Wi-Fi indoors and to 5G outdoors.
+- 5G mmWave is very fast but short-range, so it needs many small cells; low-band 5G reaches far but is slower.
+
+## 22. 6. (a) What are the different frequency range and data range of IEEE 802.11 wireless LAN? (3 marks) *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
+
+Answer: IEEE 802.11 wireless LANs work in the unlicensed 2.4 GHz, 5 GHz and (from Wi-Fi 6E) 6 GHz bands. Data rates grow from 2 Mbps in the first 802.11 standard to 11 Mbps (802.11b), 54 Mbps (802.11a/g), 600 Mbps (802.11n), about 6.9 Gbps (802.11ac) and about 9.6 Gbps (802.11ax).
+
+| Standard | Wi-Fi name | Year | Frequency band | Maximum data rate |
+|---|---|---|---|---|
+| 802.11 (legacy) | - | 1997 | 2.4 GHz | 1 to 2 Mbps |
+| 802.11b | Wi-Fi 1 | 1999 | 2.4 GHz | 11 Mbps |
+| 802.11a | Wi-Fi 2 | 1999 | 5 GHz | 54 Mbps |
+| 802.11g | Wi-Fi 3 | 2003 | 2.4 GHz | 54 Mbps |
+| 802.11n | Wi-Fi 4 | 2009 | 2.4 GHz and 5 GHz | 600 Mbps |
+| 802.11ac | Wi-Fi 5 | 2013 | 5 GHz | about 6.9 Gbps |
+| 802.11ax | Wi-Fi 6 / 6E | 2019 / 2020 | 2.4, 5 GHz (6E adds 6 GHz) | about 9.6 Gbps |
+
+Frequency ranges (approximate)
+- 2.4 GHz band: 2.400 to 2.4835 GHz. Longer range, passes walls better, but only 3 non-overlapping channels (1, 6, 11) and more interference (Bluetooth, microwave ovens).
+- 5 GHz band: about 5.15 to 5.85 GHz. Many more channels and higher speed, but shorter range.
+- 6 GHz band: 5.925 to 7.125 GHz (Wi-Fi 6E, depending on country). Very clean, wide channels.
+
+Why the rates went up
+- Better modulation (from DSSS to OFDM, then 256-QAM and 1024-QAM).
+- Wider channels (20 MHz to 40, 80 and 160 MHz).
+- MIMO: several antennas send several streams at once (up to 4 in 802.11n, 8 in 802.11ac/ax).
+
+Points to note
+- The rates are theoretical maximums; real throughput is often about half or less.
+- 802.11a and 802.11b came out in the same year; 802.11a uses 5 GHz, 802.11b uses 2.4 GHz.
+
+## 23. ১ (খ) IoT , *[Gas Transmission Company Limited Sub Assistant Engineer (CSE) 26.11.2021 (ET: BUET)]*
+
+Answer: IoT (Internet of Things) is a network of physical objects, such as sensors, machines, home appliances and vehicles, that have small computers and network connections inside them, so they can collect data and share it over the Internet without a person doing it by hand.
+
+(Answered in English, as required for IT topics. The question is part (খ) of "সংক্ষেপে লিখ" (write short notes), so this is a short note.)
+
+![Four-stage IoT architecture: the sensing layer with sensors and actuators, the network layer with gateways, the data processing layer with analytics, and the application layer with smart applications](images/iot-architecture.webp)
+
+*Data flows up from the sensors to the applications, and commands flow back down to the actuators.*
+
+How IoT works
+- Sensing: `sensors` read the real world (temperature, gas pressure, motion). `Actuators` do physical work (open a valve, switch on a light).
+- Connectivity: the device sends the data through Wi-Fi, Bluetooth, Zigbee, LoRa or cellular (4G/5G), usually through an IoT `gateway`.
+- Processing: a cloud or edge server stores and analyses the data.
+- Application: the user sees the data on a phone or dashboard and can send commands back.
+
+Examples
+- Smart home: a phone app turns on the AC before you reach home.
+- Gas and power sector: smart meters send meter readings automatically; pipeline sensors report a gas leak.
+- Health: a smart watch sends heart-rate data to a doctor.
+- Agriculture: soil-moisture sensors switch irrigation pumps on and off.
+
+Advantages and problems
+- Advantages: automation, real-time monitoring, less manual work, better decisions from data.
+- Problems: security and privacy risks, many devices to manage, need for a stable network and power.
+
+Points to note
+- Each IoT device needs an address; the huge number of devices is one reason IPv6 is needed.
+- The term "Internet of Things" was coined by Kevin Ashton in 1999.
+
+## 24. (৩)(গ) GPRS কী? GPRS এর বৈশিষ্ট্য ও সুবিধা সমূহ লিখুন। *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+Answer: (Answered in English, as required for IT topics.) GPRS (General Packet Radio Service) is a packet-switched mobile data service added on top of the 2G GSM network. It lets a mobile phone stay connected to the internet all the time and send data in packets, and it is known as 2.5G technology.
+
+What is GPRS
+- Old GSM sent data by `circuit switching`: a full channel was kept for the user during the whole call, even when no data was moving.
+- GPRS uses `packet switching`: data is cut into packets, and the radio channel is used only when packets are actually being sent. Many users share the same channel.
+- It adds new nodes to the GSM network: `SGSN` (Serving GPRS Support Node) and `GGSN` (Gateway GPRS Support Node, the link to the internet).
+- It is the step between 2G (GSM) and 3G, so it is called `2.5G`. EDGE (2.75G) is its faster upgrade.
+
+```
+Mobile phone --> BTS --> BSC --> SGSN --> GGSN --> Internet
+                (GSM radio part)   (GPRS packet core)
+```
+
+Features (characteristics)
+- Packet switching: radio resources are shared and used only while data flows.
+- Always-on connection: no dial-up is needed; the phone stays online and data can be sent at once.
+- Speed: up to about 171.2 kbps in theory (all 8 time slots); in practice about 30 to 80 kbps.
+- Uses the existing GSM network, with only the extra packet core added.
+- Supports IP, so the phone can use internet services such as web, email and chat.
+- Volume-based billing: users pay for the amount of data, not for connection time.
+- Best-effort service: speed changes with the number of users in the cell.
+
+Advantages (benefits)
+- Cheaper: you pay only for the data used, not for the time online.
+- Efficient use of the radio spectrum, because many users share one channel.
+- Instant, always-on access to email, web browsing, WAP and MMS.
+- Faster than old GSM circuit-switched data (9.6 kbps).
+- Easy for operators to add, because it reuses the GSM network.
+- Supports machine-to-machine uses such as POS terminals, vehicle tracking and smart meters.
+
+Points to note
+- GPRS = 2.5G, EDGE = 2.75G, UMTS = 3G.
+- The theoretical 171.2 kbps comes from 8 time slots x 21.4 kbps (CS-4 coding).
+- Some class B phones pause GPRS data during a voice call.
+
+## 25. What is GGSN? Write main function of GGSN. *[Sonali and Developement Bank Senior Officer (IT) 03.11.2020]*
+
+Answer: GGSN means Gateway GPRS Support Node. It is the gateway router of a 2G/3G mobile network. It connects the operator's packet network with outside packet networks such as the internet.
+
+In simple words: when you use mobile data on 2G or 3G, your packets go out to the internet, and come back, through the GGSN. The outside network sees it as a normal IP router, so it does not know about the mobile network behind it.
+
+Position in the network
+```
+ Mobile --> Base station --> SGSN ==== GTP tunnel ====> GGSN ----> Internet /
+            and BSC/RNC            (Gn interface)            (Gi)   company network
+```
+- SGSN (Serving GPRS Support Node) serves the mobiles of one area.
+- GGSN stands at the edge of the network, next to the internet.
+
+Main functions of GGSN
+
+| Function | What it does |
+|---|---|
+| Gateway / routing | Sends packets from the mobile to the internet, and packets from the internet to the correct SGSN |
+| IP address allocation | Gives an IP address to the mobile (from its own pool, DHCP or RADIUS) |
+| PDP context management | Creates, changes and deletes the data session (PDP context) of each user |
+| Tunnelling | Carries user packets to and from the SGSN inside GTP (GPRS Tunnelling Protocol) |
+| Mobility anchor | When the user moves to another SGSN, the GGSN and the IP address stay the same, so the session does not break |
+| Authentication and security | Helps to check the user (for example with a RADIUS server) and filters packets |
+| Charging | Counts the data used and makes records for the bill |
+| QoS control | Applies the speed and quality that the user's package allows |
+
+How it works (example: opening a website by mobile data)
+- The mobile asks the SGSN to start a data session.
+- The SGSN finds the GGSN from the APN (Access Point Name) and sends it a request.
+- The GGSN creates the PDP context and gives the mobile an IP address.
+- The mobile's packets now go through the GTP tunnel to the GGSN, and then to the internet.
+- The reply comes to the GGSN. It finds the user's current SGSN and sends the packet there.
+
+Points to note
+- The main difference: the SGSN looks after the mobile user (location, access), and the GGSN looks after the connection to outside networks.
+- In 4G (LTE) the work of the GGSN is done by the PDN Gateway (P-GW).
+
+## 26. (৯) Wi-Max কী? Wi-Max এর সুবিধা ও অসুবিধা গুলো লিখুন। *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+অথবা
+
+Answer: (Answered in English, as required for IT topics.) WiMAX stands for Worldwide Interoperability for Microwave Access. It is a wireless broadband technology, based on the IEEE 802.16 standard, that gives high-speed internet over a large area such as a whole city.
+
+In simple words: Wi-Fi covers a room or a building, but WiMAX covers many kilometres from one tower.
+
+How it is arranged
+```
+ Internet ----- WiMAX base station (tower)
+                   )   )   )        radio waves
+                  /    |    \
+             House   Office   Mobile user
+           (receiver)(receiver) (device)
+```
+- The base station sends radio signals from a tower.
+- The user has a receiver: an outdoor antenna, an indoor modem or a USB device.
+- Fixed WiMAX (802.16d, 2004) serves homes and offices. Mobile WiMAX (802.16e) also serves moving users.
+
+Main figures
+
+| Point | Value |
+|---|---|
+| Standard | IEEE 802.16 |
+| Network type | MAN (Metropolitan Area Network) |
+| Range | up to about 50 km in ideal conditions; usually below 10 km in practice |
+| Speed | up to about 70 Mbps, shared by the users of the cell |
+| Frequency | 2 to 11 GHz (non line of sight), 10 to 66 GHz (line of sight) |
+
+Advantages of WiMAX
+- Wide coverage: one base station serves a large area.
+- One base station can serve hundreds of users.
+- No cable is needed to each house, so it is useful in villages and remote areas.
+- High speed compared with the older dial-up and 2G connections.
+- Quick to set up compared with digging roads for cable.
+- Supports voice, video and data with quality of service (QoS), and supports encryption.
+
+Disadvantages of WiMAX
+- Speed falls when the user is far from the tower or when many users share the cell.
+- Far users and high frequencies need a clear line of sight.
+- Rain and bad weather can weaken the signal.
+- Towers and equipment cost a lot at the start, and licensed spectrum must be bought.
+- It uses more power.
+- It is not compatible with older mobile networks, so 4G LTE took over its market. In Bangladesh, WiMAX operators such as Qubee and Banglalion have closed.
+
+Points to note
+- Wi-Fi is IEEE 802.11 (a LAN technology); WiMAX is IEEE 802.16 (a MAN technology).
+- The highest speed and the longest range do not happen together. The user near the tower gets the best speed.
+
+## 27. (৮) ডিজিটাল টেলিফোন ও মোবাইল ফোনের মধ্যে পার্থক্য লিখুন। *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+অথবা
+
+Answer: (Answered in English, as required for IT topics.) A digital telephone is a fixed phone joined to a digital exchange by a cable, so it works only in one place. A mobile phone is joined to the nearest base station by radio waves, so the user can talk while moving anywhere inside the network.
+
+How each one connects
+```
+Digital telephone:
+Phone ---cable---> Digital exchange ---> PSTN ---> other phone
+
+Mobile phone:
+Phone ~~~radio~~~> Base station (BTS) ---> BSC ---> MSC ---> PSTN / other mobile
+```
+
+Differences
+
+| Point | Digital telephone | Mobile phone |
+|---|---|---|
+| Connection | By wire (copper or optical fibre) | Wireless (radio waves) |
+| Mobility | Fixed in a home or office | Can be used while moving |
+| Main network part | Digital telephone exchange | Cells with base stations, BSC and MSC |
+| Identity | Number belongs to the line | Number belongs to the SIM card |
+| Handover | Not needed | Needed when the user moves from one cell to another |
+| Power | From the exchange or an adapter | From its own rechargeable battery |
+| Call quality | Steady, little affected by weather | Depends on signal strength; calls may drop |
+| Services | Voice, fax, broadband on the same line | Voice, SMS, internet, apps, camera, mobile banking |
+| Security | Harder to tap without touching the wire | Radio signal is in the air, so encryption is needed |
+| If lost | Low risk, as it stays in one place | Can be stolen or lost, with the data in it |
+| Example | BTCL land phone | Grameenphone, Robi, Banglalink, Teletalk |
+
+Similarities
+- Both networks carry the voice as digital signals (0 and 1).
+- Both allow two-way talk at the same time (full duplex).
+- Both can call each other, because the mobile network is joined to the PSTN.
+
+Points to note
+- An analog telephone network sends the voice as a continuous electric signal. A digital network sends it as bits (64 Kbps for one voice channel with PCM), so there is less noise.
+- A cordless phone at home is not a mobile phone. Its handset is wireless only up to its own base, which is still joined to the telephone line.
+
+# Transport Layer (TCP & UDP) (24)
 
 ## 1. A client needs to send 4000\text{ bytes} of data to a database server. The client divides the data into packets of 500\text{ bytes} each. The sequence number of the first packet is 3001. After 2500\text{ bytes} have been successfully sent, 2 packets are lost/failed. Assuming TCP cumulative ACK, complete the following table: [BSCCPL AME 21-08-2026 (BUET)]
 
@@ -10656,7 +12666,7 @@ Services that use UDP
    - DNS — UDP 53 for normal queries, TCP 53 for zone transfers and responses over 512 bytes.
    - HTTP/3 — runs over QUIC, which is built on UDP but adds its own reliability.
 
-## 8. a) Explain Three-Way Handshaking in TCP Protocol. *[NSDA Assistant Programmer 10.03.2024 BTBX 379 (ET: NSDA)]*
+## 8. a) Explain Three-Way Handshaking in TCP Protocol. *[NSDA Assistant Programmer 10.03.2024 BTBX 379 (ET: NSDA)], [BRiCM Assistant Programmer 24.02.2025 (ET: BRiCM)]*
 
 Answer:
    The TCP Three-Way Handshake is the connection establishment mechanism used by TCP to synchronize sequence numbers and establish a reliable, full-duplex communication channel between client and server before data transmission begins.
@@ -11047,7 +13057,7 @@ Answer: The primary function of TCP is to provide reliable, ordered, error-check
    Also commonly listed
    - Multiplexing with port numbers, so many applications share one IP address; and full-duplex operation, with independent data flow and sequence numbering in each direction.
 
-## 18. What is a TCP Three-way handshaking step? *[Sonali Bank Ltd. Officer IT 2021 CMPCT 909 (ET: N/A)]*
+## 18. What is a TCP Three-way handshaking step? *[Sonali Bank Ltd. Officer IT 2021 CMPCT 909 (ET: N/A)], [NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
 
 Answer: The TCP three-way handshake has three steps and is used to open a connection before any data is transferred.
 
@@ -11246,9 +13256,99 @@ Protocols that run over UDP
 | RTP | dynamic | Voice and video streams |
 | QUIC | 443 | The transport under HTTP/3 |
 
-# Routing Protocols & Route Configuration (22)
+## 23. Difference between TCP and UDP, HTTP and HTTPs. *[The Security Printing Corporation (Bangladesh) Ltd. Sub Assistant Maintenance Engineer 15.01.2022]*
 
-## Routing Protocols & Route Configuration (21)
+Answer: TCP is a connection-oriented, reliable transport protocol, while UDP is a connectionless, fast but unreliable one. HTTP sends web data as plain text on port 80, while HTTPS sends the same HTTP inside an encrypted TLS connection on port 443.
+
+(a) TCP vs UDP
+
+TCP (Transmission Control Protocol) and UDP (User Datagram Protocol) both work at the transport layer. They carry data between two programs, identified by port numbers.
+
+In simple words: TCP is like a registered parcel. It is tracked, and a lost one is sent again. UDP is like dropping a letter in a post box. It is quick, but nobody checks that it arrived.
+
+![A timing diagram of the TCP three-way handshake: the client sends SYN, the server replies with SYN-ACK, and the client answers with ACK, after which the connection is open](images/tcp-three-way-handshake.png)
+
+*TCP opens a connection with this three-way handshake before any data moves. UDP has no handshake at all.*
+
+| Point | TCP | UDP |
+|---|---|---|
+| Connection | Connection-oriented: three-way handshake (SYN, SYN-ACK, ACK) first | Connectionless: sends data at once |
+| Reliability | Reliable: acknowledgements, lost data is sent again | Unreliable: no acknowledgement, no resend |
+| Order of data | Kept in order with sequence numbers | Not guaranteed |
+| Flow and congestion control | Yes | No |
+| Header size | 20 bytes minimum (up to 60 with options) | Fixed 8 bytes |
+| Speed and overhead | Slower, more overhead | Faster, very little overhead |
+| Data unit | Segment | Datagram |
+| Broadcast / multicast | Not supported | Supported |
+| Used by | HTTP, HTTPS, FTP, SMTP, SSH | DNS, DHCP, VoIP, video streaming, online games |
+
+(b) HTTP vs HTTPS
+
+HTTP (HyperText Transfer Protocol) is the protocol a browser uses to ask a web server for pages. HTTPS (HyperText Transfer Protocol Secure) is the same HTTP, but carried inside a TLS (Transport Layer Security, the newer form of SSL) connection. TLS encrypts the data and checks the server's certificate.
+
+![The TLS handshake that HTTPS performs before any HTTP request is sent](images/ssl-handshake-gfg.webp)
+
+*Before HTTPS sends any request, the browser and server run this TLS handshake. They check the certificate and agree on a secret key.*
+
+| Point | HTTP | HTTPS |
+|---|---|---|
+| Full form | HyperText Transfer Protocol | HyperText Transfer Protocol Secure |
+| Default port | 80 | 443 |
+| Encryption | None: data travels as plain text | Encrypted with SSL/TLS |
+| Certificate | Not needed | SSL/TLS certificate from a Certificate Authority (CA) needed |
+| Server authentication | No: a fake server cannot be detected | Yes: the certificate proves the server's identity |
+| Data integrity | Data can be changed on the way | Any change on the way is detected |
+| Browser sign | "Not secure" warning | Padlock icon |
+| Use | Old or non-sensitive sites | Banking, login, shopping, all modern sites |
+
+Example
+When you log in to an online banking site over HTTP, anyone on the same Wi-Fi can capture your password with a sniffer tool. Over HTTPS, the same person sees only scrambled bytes.
+
+Points to note
+- TCP and UDP are transport-layer protocols. HTTP and HTTPS are application-layer protocols.
+- HTTP and HTTPS both run on top of TCP (HTTP/3 is the exception: it runs over QUIC, which uses UDP).
+- HTTPS is not a different protocol from HTTP. It is HTTP + TLS.
+- Common mistake: saying UDP is "bad". UDP is chosen on purpose when speed matters more than a few lost packets, such as live video or voice calls.
+
+## 24. Compare TCP and UDP in terms of connection, reliability, and speed. Give one real-life use case of UDP. *[Combined Bank Assistant Programmer 22.05.2026]*
+
+Answer: TCP is connection-oriented and reliable but slower. UDP is connectionless and faster but does not guarantee delivery. A real-life use of UDP is a live video or voice call, such as a WhatsApp or Zoom call.
+
+Comparison
+
+| Point | TCP (Transmission Control Protocol) | UDP (User Datagram Protocol) |
+|---|---|---|
+| Connection | Connection-oriented. A 3-way handshake (SYN, SYN-ACK, ACK) is done before data is sent. | Connectionless. Data is sent at once, without a handshake. |
+| Reliability | Reliable. It uses sequence numbers, acknowledgements and retransmission. Lost data is sent again. | Not reliable. No acknowledgement and no retransmission. A lost packet stays lost. |
+| Order | Data reaches the application in the right order | Packets can arrive in any order |
+| Speed | Slower, because of the handshake, acknowledgements, and flow and congestion control | Faster, because it has very little extra work |
+| Header size | 20 to 60 bytes | 8 bytes (fixed) |
+| Used in | Web pages (HTTP/HTTPS), email, file transfer (FTP) | Video calls, live streaming, online games, DNS |
+
+```
+      TCP                              UDP
+ Client        Server            Client        Server
+   |--- SYN ---->|                 |--- data --->|
+   |<- SYN-ACK --|                 |--- data --->|
+   |--- ACK ---->|                 |--- data --->|
+   |--- data --->|                 (no handshake,
+   |<-- ACK -----|                  no ACK)
+```
+
+Real-life use case of UDP: video or voice call
+- In a call, the sound and picture must arrive at once. A late packet is useless.
+- If one packet is lost, we hear or see a very small break, and the call goes on.
+- With TCP, the call would stop and wait for the lost packet to be sent again, so there would be a delay.
+- So speed is more important than perfect delivery here, and UDP is the better choice.
+
+Points to note
+- TCP is like a registered letter with a receipt. UDP is like a normal postcard.
+- UDP has a checksum to find damaged data, but it does not repair or resend it.
+- An application can add its own reliability over UDP. Example: QUIC, used by HTTP/3.
+
+# Routing Protocols & Route Configuration (24)
+
+## Routing Protocols & Route Configuration (23)
 
 ### 1. OSPF & Dijkstra Algorithm: What is Link-State Advertisement (LSA) used for in OSPF? How does Dijkstra's shortest path algorithm work in OSPF routing? *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
@@ -12007,6 +14107,93 @@ Answer:
 
    *Distance-vector routers know only what their neighbours tell them (RIP, hop count); link-state routers build a full map of the area and run Dijkstra on it (OSPF, cost). (Diagram: GeeksforGeeks, "What is Routing?".)*
 
+### 22. At which layer of the OSI model does a standard Router primarily operate, and what is the specific name of the Protocol Data Unit (PDU) at this layer? A router has four contiguous /24 routing table entries: 10.1.0.0/24, 10.1.1.0/24, 10.1.2.0/24, and 10.1.3.0/24. If you summarize these into a single route, what will be the new CIDR notation? *[Combined Bank Assistant Engineer (IT) / AME 08.05.2026]*
+
+Answer: A router works mainly at Layer 3, the `Network layer`, and the PDU at this layer is called a `packet`. The four routes 10.1.0.0/24 to 10.1.3.0/24 summarize into one route: `10.1.0.0/22`.
+
+Part 1: Router layer and PDU
+- A router reads the destination IP address in each packet and picks the best path to the next network. IP addresses and routing belong to Layer 3, so the router is a Layer 3 device.
+- The data unit at Layer 3 is the `packet` (also called a datagram in IP).
+
+| OSI layer | PDU name | Device |
+|---|---|---|
+| 4 Transport | Segment (TCP) / Datagram (UDP) | - |
+| 3 Network | Packet | Router |
+| 2 Data Link | Frame | Switch, bridge |
+| 1 Physical | Bit | Hub, repeater |
+
+Part 2: Route summarization
+Route summarization (also called route aggregation or supernetting) joins many contiguous networks into one shorter-prefix route.
+
+Step 1: write the third octet in binary (the first two octets `10.1` are the same in all four).
+
+```
+10.1.0.0   -> 00001010.00000001.000000|00.00000000
+10.1.1.0   -> 00001010.00000001.000000|01.00000000
+10.1.2.0   -> 00001010.00000001.000000|10.00000000
+10.1.3.0   -> 00001010.00000001.000000|11.00000000
+                 8 bits  +  8 bits  + 6 bits = 22 common bits
+```
+
+Step 2: count the common bits from the left: 8 + 8 + 6 = `22`.
+
+Step 3: keep the common bits, set the rest to 0. That gives network `10.1.0.0`, prefix `/22`.
+
+Check
+- Mask: `/22` = `255.255.252.0`.
+- Block size in the third octet = 256 - 252 = 4, so the range is `10.1.0.0` to `10.1.3.255`. This covers exactly the four /24 networks (4 x 256 = 1024 addresses = 2^10).
+
+Final answer: Layer 3 (Network layer), PDU = packet; summary route = `10.1.0.0/22`.
+
+Points to note
+- Summarization works cleanly only when the networks are contiguous and the first one starts on a block boundary (0 is divisible by 4 here).
+- A summary must not cover networks you do not own; otherwise traffic for them is sent the wrong way.
+- Benefit: a smaller routing table, less memory and CPU on the router, and fewer routing updates.
+
+### 23. Apply the concept of IP addressing and routing to explain how packets are delivered across networks using Open Shortest Path First (OSPF) at the network layer. *[Combined Bank Assistant Programmer 17.01.2026]*
+
+Answer: OSPF is a link-state interior routing protocol. Every router learns the full map of the network (from link-state advertisements), runs Dijkstra's shortest path first (SPF) algorithm to find the lowest-cost path to every IP network, and puts the result in its routing table. Each router then forwards a packet hop by hop by looking up the packet's destination IP address in that table.
+
+Two parts work together
+- IP addressing: every network has a network address (for example `10.1.1.0/24`) and every host has an IP address in it. The destination IP in the packet header tells routers where the packet must go.
+- Routing (OSPF): fills each router's routing table with "to reach network X, send to next hop Y through interface Z".
+
+How OSPF builds the routing table
+- Neighbours: routers send `Hello` packets (to multicast `224.0.0.5`) to find OSPF neighbours on each link.
+- LSA flooding: each router sends `Link-State Advertisements (LSAs)` that describe its links, their IP networks and their cost. LSAs are flooded to all routers in the area.
+- LSDB: every router in the area stores the same `Link-State Database` (a complete map of the area).
+- SPF: each router runs Dijkstra's algorithm with itself as the root and finds the lowest total cost path to every network. Cost is based on bandwidth (`cost = reference bandwidth / interface bandwidth`, default 100 Mbps reference).
+- Routing table: the best path to each network goes into the table.
+
+How a packet is delivered (example)
+
+```
+ Host A                                                  Host B
+ 10.1.1.10/24                                            10.3.3.20/24
+   |                                                        |
+  [R1] ---- cost 10 ---- [R2] ---- cost 10 ---- [R3] -------+
+    \                                          /
+     +------------- cost 100 ----------------+
+
+ R1 routing table (built by OSPF):
+   10.3.3.0/24  via R2   total cost 20   (chosen)
+   10.3.3.0/24  via R3   total cost 100  (not chosen)
+```
+
+- Host A sees that 10.3.3.20 is not in its own network (it compares with its subnet mask), so it sends the packet to its default gateway R1.
+- R1 reads the destination IP 10.3.3.20 and finds the longest matching prefix `10.3.3.0/24` in its routing table. Next hop = R2.
+- R1 decrements the TTL, puts the packet in a new frame for R2 and sends it.
+- R2 does the same lookup and forwards to R3.
+- R3 sees 10.3.3.0/24 is directly connected, finds Host B's MAC with ARP and delivers the packet.
+
+If a link fails
+- The routers next to the failure flood new LSAs. All routers rerun SPF and pick a new best path within seconds (fast convergence).
+
+Points to note
+- OSPF works at the network layer: it runs directly over IP as protocol number `89` (no TCP/UDP).
+- It supports VLSM and CIDR, and areas (backbone = Area 0) to keep large networks scalable.
+- OSPF only builds the table; the actual packet forwarding is done by IP using longest prefix match.
+
 ## Off-topic Math Problem (1)
 
 ### 1. The trip from Dhata to Rajshahi takes 4\frac{1}{2} hours when travelling at a constant speed of 70 miles per hour. How long, in hours, does the trip take when travelling at a constant speed of 60 miles per hour. *[Combined Bank Assistant Programmer 15.02.2024 BTBX 357 (ET: ANZA)]*
@@ -12042,9 +14229,9 @@ Answer: (This is an arithmetic question that appears inside the networks paper.)
    - Convert the mixed fraction first: $4\frac{1}{2} = 4.5$, not 4.12.
    - The answer is wanted **in hours**, so 5.25 is the answer; writing "5 hours 15 minutes" alongside it is safe.
 
-# Physical Layer & Transmission Media (Cables & Wiring) (21)
+# Physical Layer & Transmission Media (Cables & Wiring) (24)
 
-## Physical Layer & Transmission Media (15)
+## Physical Layer & Transmission Media (18)
 
 ### 1. IEEE __________ Standard used Ethernet LAN? *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
 
@@ -12531,6 +14718,131 @@ Comparison
 | Cost | High | Medium | Low |
 | Status | Obsolete | Obsolete | Superseded by 100BASE-TX and gigabit |
 
+### 16. A network administrator is connecting hosts A and B directly through their Ethernet interfaces, as shown in the illustration. Ping attempts between the hosts are unsuccessful. What can be done to provide connectivity between the hosts? Write some reason how the problem will identify? *[The Security Printing Corporation (Bangladesh) Ltd. Sub Assistant Maintenance Engineer 15.01.2022]*
+
+![](images/computer-networks-hosts-direct-straight-through-cable.webp)
+
+Answer: There are two faults. First, two PCs (same type of device) are joined with a straight-through cable, so a crossover cable must be used (or NICs with Auto-MDIX). Second, with mask `255.255.255.240` (`/28`), `192.168.1.20` and `192.168.1.201` fall in different subnets, so one host's IP must be changed to the other's subnet (for example host B to `192.168.1.21`), or both masks changed to `255.255.255.0`.
+
+Problem 1: wrong cable
+- A PC sends data on pins 1-2 and receives on pins 3-6.
+- With a straight-through cable, PC A's send pins meet PC B's send pins. Nobody receives anything.
+- Like devices (PC-PC, switch-switch, router-router, PC-router) need a `crossover cable`, which swaps the send and receive pairs.
+- Fix: use a crossover cable. Many modern NICs have `Auto-MDIX` and fix this by themselves, but the exam answer is the crossover cable.
+
+Problem 2: hosts in different subnets
+```
+Mask 255.255.255.240 -> /28 -> block size = 256 - 240 = 16
+
+Host A: 192.168.1.20  -> network 192.168.1.16, hosts .17 - .30, broadcast .31
+Host B: 192.168.1.201 -> network 192.168.1.192, hosts .193 - .206, broadcast .207
+```
+- The two hosts are in different networks. With no router between them, they cannot talk.
+- Fix (any one):
+  - Change host B to an address from `192.168.1.17` to `192.168.1.30` (not `.20`), for example `192.168.1.21/28`.
+  - Or change host A to an address from `192.168.1.193` to `192.168.1.206`.
+  - Or set both masks to `255.255.255.0` (`/24`), which puts both in `192.168.1.0/24`.
+
+How the problem can be identified
+- Check the link lights: no LED light on the NIC ports shows a cable or physical problem.
+- Look at the cable ends: if both RJ-45 ends have the same colour order (T568B-T568B), it is straight-through. A crossover cable has T568A on one end and T568B on the other.
+- Run `ipconfig` (Windows) or `ip addr` / `ifconfig` (Linux) on both hosts and compare IP address and mask.
+- Calculate the network address of each host (IP AND mask). Different network addresses mean different subnets.
+- Ping your own address and `127.0.0.1` first. If that works, the NIC and TCP/IP stack are fine, so the fault is the cable or the addressing.
+- Check `arp -a`: if there is no entry for the other host, the ARP request never got an answer.
+- Use a cable tester to confirm the pin mapping.
+
+Points to note
+- Like devices = crossover. Unlike devices (PC-switch, switch-router) = straight-through.
+- Two hosts can talk directly only when their network addresses are the same.
+- Fix both faults. Fixing only one still leaves ping failing.
+
+### 17. Write connection type? *[The Security Printing Corporation (Bangladesh) Ltd. Sub Assistant Maintenance Engineer 15.01.2022]*
+
+i. Router to Router
+ii. Router to switch
+iii. Computer to computer
+iv. Hub to Switch
+
+Answer: Similar devices are joined with a crossover cable and different devices with a straight-through cable. So router to router: crossover; router to switch: straight-through; computer to computer: crossover; hub to switch: crossover.
+
+The rule
+- A straight-through cable has the same pin order at both ends (T568B to T568B). It joins unlike devices: a PC or router to a switch or hub.
+- A crossover cable swaps the transmit and receive pairs (T568A at one end, T568B at the other). It joins like devices, where both ends would otherwise send on the same pins.
+- Group 1 (send on pins 1, 2): PC, router, server. Group 2 (send on pins 3, 6): switch, hub. Same group = crossover; different group = straight-through.
+
+| Connection | Cable type | Reason |
+|---|---|---|
+| (i) Router to Router | Crossover | Both are the same kind of device |
+| (ii) Router to Switch | Straight-through | Different kinds of device |
+| (iii) Computer to Computer | Crossover | Both are the same kind of device |
+| (iv) Hub to Switch | Crossover | Both are layer-1/2 connecting devices of the same group |
+
+Pin pairs
+```
+Straight-through        Crossover
+ 1 ---------- 1          1 ---------- 3
+ 2 ---------- 2          2 ---------- 6
+ 3 ---------- 3          3 ---------- 1
+ 6 ---------- 6          6 ---------- 2
+```
+
+Points to note
+- Many modern switches, routers and NICs support Auto-MDIX. They detect the cable and swap pairs by themselves, so either cable works.
+- A rollover (console) cable is a third type, used from a PC to the console port of a router or switch.
+
+### 18. 2(b) What is Ethernet? Briefly describe technical specifications of 100 Base-T and Gigabit Ethernet standards. *[47th BCS Computer Science (971) (ET: BPSC)]*
+
+Answer: Ethernet is the most common wired LAN technology. It is defined by the IEEE 802.3 standard and tells how devices on a LAN put data into frames and send them over a cable. 100Base-T (Fast Ethernet) works at 100 Mbps and Gigabit Ethernet works at 1000 Mbps (1 Gbps).
+
+About Ethernet
+- It works in the physical layer and the data link layer of the OSI model.
+- Each device has a 48-bit MAC address. Data travels in frames of 64 to 1518 bytes.
+- Old Ethernet with a hub used CSMA/CD to handle collisions. Today we use switches with full-duplex links, so there is no collision.
+
+What the name means
+```
+  100   Base   T
+   |     |     +--- T = twisted-pair cable
+   |     +--------- Baseband = one digital signal uses the whole cable
+   +--------------- speed in Mbps
+```
+
+100Base-T (Fast Ethernet)
+- Standard: IEEE 802.3u (1995). Speed: 100 Mbps.
+- Topology: star, with a hub or switch in the centre. Connector: RJ-45.
+- Maximum length of one copper segment: 100 m.
+
+| Type | Cable | Encoding | Maximum length |
+|---|---|---|---|
+| 100Base-TX (most used) | 2 pairs of Cat 5 UTP | 4B/5B with MLT-3 | 100 m |
+| 100Base-T4 | 4 pairs of Cat 3 UTP | 8B/6T | 100 m |
+| 100Base-FX (fibre form of Fast Ethernet) | 2 multimode fibres | 4B/5B with NRZI | 412 m half duplex, 2 km full duplex |
+
+Gigabit Ethernet
+- Standards: IEEE 802.3z (1998, fibre and short copper) and IEEE 802.3ab (1999, twisted pair). Speed: 1000 Mbps.
+- It keeps the same frame format as older Ethernet, so old and new networks can work together.
+
+| Type | Cable | Encoding | Maximum length |
+|---|---|---|---|
+| 1000Base-T | 4 pairs of Cat 5 / 5e UTP, all used in both directions | PAM-5 | 100 m |
+| 1000Base-CX | Shielded copper | 8B/10B | 25 m |
+| 1000Base-SX | Multimode fibre (short wavelength) | 8B/10B | about 550 m |
+| 1000Base-LX | Single-mode fibre (long wavelength) | 8B/10B | 5 km |
+
+Main difference
+
+| Point | 100Base-TX | 1000Base-T |
+|---|---|---|
+| Speed | 100 Mbps | 1000 Mbps |
+| Pairs used | 2 | 4 |
+| Signal levels | 3 (MLT-3) | 5 (PAM-5) |
+| Standard | IEEE 802.3u | IEEE 802.3ab |
+
+Points to note
+- Both copper types reach 100 m. The gigabit speed comes from using all 4 pairs and more signal levels, not from a shorter cable.
+- Do not mix the standard numbers: 802.3u is Fast Ethernet, 802.3z is gigabit over fibre, 802.3ab is gigabit over twisted pair.
+
 ## Off-topic / Misplaced (6)
 
 ### 1. Consider the following C Program. (05) *[BREB Assistant Programmer 21.12.2025 BTBX 310]*
@@ -12783,532 +15095,9 @@ Answer: (This is a recursion question that appears inside the networks paper.)
    - An **iterative** loop, or recursion with **memoisation**, gives the same answer in **O(n)** time and is what should be written in real code.
    - Watch the indexing. With F(0) = 0, the 10th term F(10) is 55. Some books start at F(1) = 1, F(2) = 1, which shifts every answer by one — always state which convention you used.
 
-# Wireless Networks & IoT (mmWave) (19)
+# Multiplexing & Bandwidth (22)
 
-## 1. Describe Wi-Fi, Bluetooth, and WiMAX. *[NPCBL Sub-Assistant Engineer (Cyber Security Analyst) 11.07.2026 (ET: N/A)]*
-
-Answer:
-
-   Wi-Fi — IEEE 802.11
-   - A wireless LAN technology that connects devices to a network through an access point, usually within a home, office or campus.
-   - Works in the 2.4 GHz, 5 GHz and 6 GHz unlicensed bands; range about 30–100 m indoors.
-   - Uses CSMA/CA for medium access. Speeds range from 11 Mbps (802.11b) to several Gbps (802.11ax / Wi-Fi 6).
-
-   Bluetooth — IEEE 802.15.1
-   - A short-range wireless personal area network (WPAN) technology for connecting one device directly to another, such as a phone to a headset.
-   - Works in the 2.4 GHz ISM band using frequency hopping spread spectrum; range about 10 m for Class 2 devices.
-   - Low power and low data rate (1–3 Mbps classic, about 2 Mbps for BLE). Devices form a small network called a piconet, with one master and up to seven active slaves.
-
-   WiMAX — IEEE 802.16
-   - A wireless broadband technology for metropolitan area networks, used to deliver last-mile internet where cable or fibre is not available.
-   - Works in 2–11 GHz (non line of sight) and 10–66 GHz (line of sight); range up to about 50 km from one base station.
-   - Uses OFDM/OFDMA with MIMO, supports point-to-multipoint service and gives quality-of-service guarantees per connection.
-
-Summary
-
-| Point | Bluetooth | Wi-Fi | WiMAX |
-|---|---|---|---|
-| Standard | 802.15.1 | 802.11 | 802.16 |
-| Network type | PAN | LAN | MAN |
-| Typical range | 10 m | 100 m | 50 km |
-| Power use | Very low | Medium | High |
-
-## 2. What is the use of mmWave in IoT? *[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 CMPCT 1454 (ET: BUET)]*
-
-Answer:
-
-   - mmWave means millimetre wave — radio frequencies from 24 GHz to 100 GHz, where the wavelength is only a few millimetres. It is the high band of 5G.
-   - Very wide bandwidth is available at these frequencies, so an IoT device can get multi-gigabit speed and very low latency. This supports data-heavy IoT such as self-driving cars, industrial robots and HD video sensors.
-   - Because the wavelength is tiny, the antenna is tiny too. A whole antenna array fits inside a small sensor, and beamforming can aim the signal at one device.
-   - mmWave radar is used as a sensor itself: it detects motion, distance, speed and even breathing, and it works through thin walls, smoke and darkness where a camera fails. This is used in occupancy sensing, fall detection, traffic counting and industrial safety.
-   - It supports very high device density, which suits smart factories and smart cities where thousands of sensors sit in a small area.
-   - Limitation to mention: range is only a few hundred metres and the signal is easily blocked by walls, rain and even a human body, so mmWave needs many small cells and line of sight.
-
-## 3. What is IoT? Brefly explain. *[Mongla Port Authority Assistant Programmer 2023 CMPCT 571 (ET: N/A)]*
-
-Answer:
-
-   - IoT (Internet of Things) is a network of physical objects — sensors, machines, vehicles, home appliances — that have electronics and network connectivity built in, so they can collect data and exchange it over the internet without human help.
-   - The idea is simple: put a sensor on an ordinary object, give it an IP address, and it becomes a data source that a remote application can read and control.
-   - Working flow: sensor collects data → a gateway sends it over the network → a cloud server stores and analyses it → the result is shown to the user or sent back as a command to an actuator.
-   - Examples: smart electricity meter, fitness band, smart traffic light, agricultural soil-moisture sensor, remote patient monitor.
-   - Benefits are automation, real-time monitoring and better decisions from data. The main concerns are security, privacy and the cost of managing a very large number of devices.
-
-   The layers of an IoT system
-   ![The architecture of an Internet of Things system drawn in layers: sensing devices at the bottom, a network and gateway layer above them, a data processing layer, and the application layer on top](images/iot-architecture.webp)
-
-   *Four layers, bottom to top: **sense** the physical world, **carry** the readings over a network, **process** them, and **present** them to a user or an automated action. (Diagram: GeeksforGeeks, "IoT Architecture".)*
-
-## 4. How to work WiMax technology? *[Mongla Port Authority Assistant Programmer 2023 CMPCT 571 (ET: N/A)]*
-
-Answer:
-
-   - WiMAX (Worldwide Interoperability for Microwave Access) is the IEEE 802.16 standard for wireless broadband over a metropolitan area. It replaces the last-mile cable between the ISP and the subscriber.
-   - It has two main parts: a WiMAX base station (tower), and subscriber stations — an outdoor antenna or an indoor CPE modem at the user end.
-
-   Working steps
-   - The base station connects to the ISP core network by fibre or microwave backhaul.
-   - The base station broadcasts over a licensed band and the subscriber station registers with it, after which the two authenticate and negotiate a connection.
-   - Data is carried using OFDM/OFDMA, which splits the channel into many narrow orthogonal subcarriers; this survives multipath fading, so non line of sight operation is possible.
-   - MIMO antennas and adaptive modulation (QPSK, 16-QAM, 64-QAM) are used — the modulation is lowered automatically when the signal weakens, so the link stays up.
-   - The MAC layer is connection-oriented and grants bandwidth by scheduling, so each connection can be given a guaranteed QoS class.
-
-   Modes
-   - Fixed WiMAX (802.16d) — line of sight, 10–66 GHz, fixed rooftop antenna.
-   - Mobile WiMAX (802.16e) — non line of sight, 2–11 GHz, supports handover while moving.
-
-## 5. (a) Write down the features of 4G wireless networks. *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 CMPCT 695 (ET: N/A)]*
-
-Answer: 4G is the fourth generation of mobile networks, defined against the ITU's **IMT-Advanced** targets and delivered in practice by **LTE** and **LTE-Advanced**.
-
-   Main features
-
-   - **Fully packet-switched, all-IP network.** There is no separate circuit-switched part at all. Even a voice call is carried as IP packets, which is what **VoLTE** (Voice over LTE) means. In 2G and 3G, voice used a circuit-switched path and data used a separate packet path.
-   - **High data rate.** The IMT-Advanced target is about **100 Mbps for a moving user** and up to **1 Gbps for a stationary user**. Plain LTE reaches roughly 300 Mbps down and 75 Mbps up; LTE-Advanced is what actually reaches 1 Gbps.
-   - **OFDMA on the downlink and SC-FDMA on the uplink.** OFDMA splits the band into many narrow sub-carriers and hands groups of them to different users, which resists fading. SC-FDMA is used upward because it has a lower peak-to-average power ratio, so the handset battery lasts longer.
-   - **MIMO antennas.** Several antennas at each end send parallel data streams in the same band, multiplying throughput without extra spectrum. LTE supports up to 4×4, LTE-Advanced up to 8×8.
-   - **Flexible channel bandwidth** — 1.4, 3, 5, 10, 15 and 20 MHz — so an operator can deploy 4G in whatever spectrum it owns. **Carrier aggregation** in LTE-Advanced joins several of these carriers to act as one wide pipe.
-   - **Low latency**, roughly **10–50 ms**, against 100–500 ms on 3G. This is what makes video calling, cloud gaming and real-time apps usable.
-   - **Flat, simplified architecture.** Only two main nodes — the eNodeB and the EPC core — sit between the handset and the internet, instead of the long chain used in 3G. Fewer hops means less delay and lower cost.
-   - **Seamless handover and global roaming**, with backward compatibility so a call falls back to 3G or 2G where 4G is not available.
-   - **Better spectral efficiency** (more bits per hertz) and **stronger security**, with mutual authentication between handset and network and stronger encryption than 3G.
-
-   Quick comparison
-
-| | 3G | 4G / LTE |
-|---|---|---|
-| Switching | circuit + packet | all-IP packet |
-| Peak rate | up to ~42 Mbps | 100 Mbps mobile, up to 1 Gbps fixed |
-| Latency | 100–500 ms | 10–50 ms |
-| Access | CDMA / WCDMA | OFDMA down, SC-FDMA up |
-| Voice | circuit-switched | VoLTE over IP |
-
-   Points to note
-   - LTE Release 8 did not fully meet the IMT-Advanced target, which is why it is sometimes called 3.9G; **LTE-Advanced (Release 10)** is the release that does.
-   - Compared with 5G, 4G lacks mmWave bands, network slicing and the ~1 ms ultra-low latency used for industrial control.
-
-## 6. How can you define IoT? What are the basic components of IoT? *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 680 (ET: N/A)]*
-
-Answer:
-
-   Definition
-   - IoT is a system of interconnected physical devices fitted with sensors, software and network connectivity, which collect data and exchange it over the internet with little or no human involvement.
-
-   Basic components
-   - Sensors and actuators — sensors read the physical world (temperature, motion, humidity); actuators act on it (open a valve, switch a motor).
-   - Device or thing — the embedded board with a microcontroller that runs the sensor and holds the device identity.
-   - Connectivity — the network that carries the data: Wi-Fi, Bluetooth, Zigbee, LoRa, NB-IoT or 5G.
-   - Gateway — collects data from many local devices, does protocol translation and basic filtering, and forwards it to the cloud.
-   - Cloud / data storage and processing — stores the incoming data, runs analytics and machine learning on it.
-   - User interface — a mobile app or dashboard where the user sees the data and sends control commands.
-   - Security layer — device authentication, encryption and firmware update, which must run across all the layers above.
-
-   The components in place
-   ![An IoT architecture showing the sensor and device layer, the connectivity and gateway layer, the data processing layer and the application layer](images/iot-architecture.webp)
-
-   *The basic components map straight onto those layers — sensors and actuators, connectivity, a gateway, cloud processing, analytics, and the user application. (Diagram: GeeksforGeeks, "IoT Architecture".)*
-
-## 7. Briefly describe the basis structure at a mobile cellular system with a proper figure. *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CMPCT 676 (ET: N/A)]*
-
-Answer:
-
-   A cellular system divides the service area into small hexagonal cells. Each cell has its own base station, and the same frequency is reused in cells that are far enough apart. This frequency reuse is what lets a limited spectrum serve millions of users.
-
-```
-      GSM NETWORK ARCHITECTURE
-
-      +---------+      +------------------------+
-      |   MS    |----->|  BTS                   |
-      | Mobile  |      |  Base Transceiver      |
-      | Station |      |  Station               |
-      +---------+      |  (the antenna of ONE   |
-                       |   cell)                |
-                       +------------------------+
-                                  |
-                                  v
-                       +------------------------+
-                       |  BSC                   |
-                       |  Base Station          |
-                       |  Controller            |
-                       |  (controls MANY BTS)   |
-                       +------------------------+
-                                  |
-                                  v
-                       +------------------------+
-                       |  MSC                   |
-                       |  Mobile Switching      |
-                       |  Centre                |
-                       |  (switching + handover)|
-                       +------------------------+
-                           |                |
-                           v                v
-                 +------------------+  +------------------+
-                 |  HLR / VLR       |  |  PSTN / Internet |
-                 |  subscriber      |  |                  |
-                 |  databases       |  |                  |
-                 +------------------+  +------------------+
-```
-
-   - MS (Mobile Station) — the handset plus its SIM, which holds the subscriber identity.
-   - BTS (Base Transceiver Station) — the antenna and radio equipment serving one cell; it is the radio link to the handset.
-   - BSC (Base Station Controller) — controls a group of BTSs, allocates radio channels and manages handover between them.
-   - MSC (Mobile Switching Centre) — the switching core; it sets up and releases calls, routes traffic to other networks and handles handover between BSCs.
-   - HLR (Home Location Register) — permanent database of all subscribers of that operator. VLR (Visitor Location Register) — temporary record of subscribers currently in the area.
-   - AUC and EIR are added for authentication and for blocking stolen handsets.
-
-## 8. 5G প্রথম কত সালে ও কোথায় চালু হয়? *[BWMRI Assistant Maintenance Engineer 2022 CMPCT 736 (ET: N/A)]*
-
-   Answer: ৫জি প্রথম বাণিজ্যিকভাবে চালু হয় **২০১৯ সালে**, এবং প্রথম দেশ **দক্ষিণ কোরিয়া**।
-
-   | বিষয় | তথ্য |
-   |---|---|
-   | **সাল** | **২০১৯** |
-   | **প্রথম দেশ** | **দক্ষিণ কোরিয়া** |
-   | তারিখ | **৩ এপ্রিল ২০১৯** |
-   | অপারেটর | SK Telecom, KT, LG U+ |
-   | ধরন | বিশ্বের প্রথম **দেশব্যাপী** বাণিজ্যিক ৫জি সেবা |
-
-   - একই সময়ে যুক্তরাষ্ট্রে **Verizon** শিকাগো ও মিনিয়াপোলিসে ৫জি চালু করে, তবে সেটি ছিল কয়েকটি শহরে সীমিত — দেশব্যাপী নয়।
-
-   মোবাইল প্রজন্মের ধারাবাহিকতা
-
-   | প্রজন্ম | সাল | মূল বৈশিষ্ট্য | গতি |
-   |---|---|---|---|
-   | **1G** | ১৯৮০-র দশক | অ্যানালগ কণ্ঠ | — |
-   | **2G** | ১৯৯১ | ডিজিটাল কণ্ঠ, **SMS** (GSM) | ৬৪ kbps |
-   | **3G** | ২০০১ | মোবাইল ইন্টারনেট, ভিডিও কল | ২ Mbps |
-   | **4G (LTE)** | ২০০৯ | পুরোপুরি IP-ভিত্তিক, HD ভিডিও | ১০০ Mbps–১ Gbps |
-   | **5G** | **২০১৯** | অতি কম latency, IoT, mmWave | **১০–২০ Gbps** |
-
-   ৫জি-র তিনটি প্রধান বৈশিষ্ট্য
-   ```
-      eMBB   (enhanced Mobile Broadband)
-             -> অতি দ্রুত ইন্টারনেট, 4K/8K ভিডিও
-
-      URLLC  (Ultra-Reliable Low-Latency Communication)
-             -> ১ মিলিসেকেন্ডের কম latency
-             -> স্বচালিত গাড়ি, দূর থেকে অস্ত্রোপচার
-
-      mMTC   (massive Machine-Type Communication)
-             -> প্রতি বর্গকিলোমিটারে ১০ লক্ষ যন্ত্র
-             -> IoT সেন্সরের জাল
-   ```
-
-   Points to note
-   - বাংলাদেশে ৫জি-র পরীক্ষামূলক উদ্বোধন হয় **১২ ডিসেম্বর ২০২১**, টেলিটকের মাধ্যমে কয়েকটি নির্দিষ্ট এলাকায়।
-   - **mmWave** (২৪ GHz-এর উপরে) ৫জি-কে বিপুল গতি দেয়, কিন্তু এর পাল্লা খুব কম এবং দেয়াল ভেদ করতে পারে না — তাই অনেক বেশি small cell বসাতে হয়।
-
-## 9. (c) Difference between broadband Wi-Fi and Wi-Max communication technology. *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CMPCT 896 (ET: N/A)]*
-
-Answer:
-
-| Point | Broadband Wi-Fi | WiMAX |
-|---|---|---|
-| Standard | IEEE 802.11 | IEEE 802.16 |
-| Network scope | LAN — home, office, hotspot | MAN — city-wide last-mile broadband |
-| Range | about 30–100 m indoors | up to about 50 km from the base station |
-| Spectrum | Unlicensed 2.4 / 5 / 6 GHz | Mostly licensed 2–11 GHz and 10–66 GHz |
-| Access method | CSMA/CA — contention based, no guarantee | Scheduled and connection oriented, bandwidth granted by the base station |
-| Quality of service | Best effort, degrades as users are added | Built-in QoS classes per connection |
-| Line of sight | Non line of sight only, short distance | Both line of sight and non line of sight modes |
-| Mobility | Limited, roaming between access points | Mobile WiMAX (802.16e) supports handover at vehicle speed |
-| Typical use | Wireless internet inside a building | ISP delivering broadband to homes where cable is not available |
-
-## 10. Wi-Fi, Bluetooth, Wi-Max, Cellure network এইগুলোকে দূরত্বের ক্রমানুসারে ছোট থেকে বড় এর দিক অনুসারে লিখ? *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 CMPCT 867 (ET: BUET)]*
-
-   Answer: ছোট থেকে বড় পাল্লার ক্রমে:
-
-   ```
-      Bluetooth  ->  Wi-Fi  ->  WiMAX  ->  Cellular network
-   ```
-
-   | ক্রম | প্রযুক্তি | মানদণ্ড | নেটওয়ার্কের ধরন | সাধারণ পাল্লা |
-   |---|---|---|---|---|
-   | ১ | **Bluetooth** | IEEE 802.15.1 | **PAN** | ~১০ মিটার |
-   | ২ | **Wi-Fi** | IEEE 802.11 | **LAN** | ~১০০ মিটার |
-   | ৩ | **WiMAX** | IEEE 802.16 | **MAN** | ~৫০ কিলোমিটার |
-   | ৪ | **Cellular** | GSM / LTE / 5G | **WAN** | **কয়েক কিলোমিটার থেকে দেশব্যাপী** |
-
-   পাল্লার ছবিটি
-   ```
-      Bluetooth   Wi-Fi          WiMAX                 Cellular
-      |-|         |----|         |---------------|     |------------------>
-      ১০ মি       ১০০ মি          ৫০ কিমি               দেশব্যাপী
-
-      PAN         LAN            MAN                   WAN
-   ```
-
-   প্রতিটির সংক্ষিপ্ত পরিচয়
-
-   | প্রযুক্তি | ব্যবহার | গতি |
-   |---|---|---|
-   | **Bluetooth** | হেডফোন, মাউস, স্মার্টওয়াচ, ফাইল আদান-প্রদান | ১–৩ Mbps (BLE আরও কম) |
-   | **Wi-Fi** | বাড়ি ও অফিসের ওয়্যারলেস ইন্টারনেট | ৫৪ Mbps – কয়েক Gbps |
-   | **WiMAX** | শেষ-মাইল ব্রডব্যান্ড, শহরজুড়ে সংযোগ | ৩০–৪০ Mbps |
-   | **Cellular** | মোবাইল কণ্ঠ ও ডেটা, সর্বত্র সংযোগ | 2G ৬৪ kbps → 5G ২০ Gbps |
-
-   Points to note
-   - **নেটওয়ার্কের ধরনের ক্রম আর পাল্লার ক্রম একই** — PAN → LAN → MAN → WAN। এটি মনে রাখলে এই ধরনের যেকোনো প্রশ্নের উত্তর সাজানো সহজ হয়ে যায়।
-   - **WiMAX** একসময় 4G-র প্রতিদ্বন্দ্বী ছিল এবং বাংলাদেশেও ব্যবহৃত হয়েছিল, কিন্তু **LTE**-র কাছে বাজারে হেরে যায়। পাল্লার হিসেবে এটি এখনো MAN শ্রেণিরই।
-
-## 11. (ক) Wi-Fi Network সম্পর্কে সংক্ষিপ্ত বিবরণ দিন। Wi-Fi Sensor Network এবং Ad Hoc Network এর মধ্যে পার্থক্য লিখুন। *[BPSC Assistant Programmer (ICT Ministry) 2021 CMPCT 769 (ET: N/A)]*
-
-Answer:
-
-   Wi-Fi network
-   - Wi-Fi is a wireless LAN technology based on IEEE 802.11 that connects devices to a network using radio waves instead of cables.
-   - Devices join through an access point, which bridges the wireless side to the wired LAN. This arrangement is called infrastructure mode; the group of devices under one access point is a BSS, and several linked BSSs form an ESS.
-   - It uses the 2.4 GHz, 5 GHz and 6 GHz unlicensed bands and CSMA/CA for medium access, since a radio cannot detect collisions while transmitting.
-   - Security is provided by WPA2 or WPA3. Typical indoor range is 30–100 m.
-
-   Difference
-
-| Point | Wireless sensor network | Ad hoc network |
-|---|---|---|
-| Purpose | Sense the environment and report data to a sink | General peer-to-peer data communication |
-| Nodes | Many small, cheap sensor nodes, often hundreds | Fewer, general-purpose devices such as laptops and phones |
-| Power | Battery only, energy saving is the first design goal | Usually rechargeable, power is less critical |
-| Traffic pattern | Mostly many-to-one, towards the base station or sink | Any-to-any between peers |
-| Data rate | Very low | Moderate to high |
-| Topology | Usually fixed after deployment | Changes constantly as nodes move |
-| Example | Soil moisture monitoring in a field | Laptops sharing files directly with no router |
-
-   Wi-Fi in infrastructure mode
-   ![A Wi-Fi basic service set in infrastructure mode: several wireless stations associated with one access point, which connects them onward to the wired network](images/wifi-infrastructure-bss.png)
-
-   *এটিই **infrastructure mode** — সব স্টেশন অ্যাক্সেস পয়েন্টের মাধ্যমে কথা বলে। **Ad hoc** মোডে কোনো অ্যাক্সেস পয়েন্ট থাকে না, ডিভাইসগুলো সরাসরি একে অপরের সঙ্গে যুক্ত হয়। (Diagram: GeeksforGeeks, "Wireless LAN (WLAN)".)*
-
-## 12. Call Drop কী? এর কারণ গুলো উল্লেখ করুন। *[BTRC Sub-Assistant Director (Technical) 2021 CMPCT 810 (ET: IBA)]*
-
-Answer:
-
-    Definition
-    - A call drop is when an already connected call is disconnected by the network before either user ends it. The Call Drop Rate (CDR) is the percentage of established calls that end this way, and regulators such as BTRC set a maximum allowed limit.
-
-    Causes
-    - Weak signal or poor coverage — the user moves into a coverage hole, a basement or a lift, and the received signal falls below the minimum usable level.
-    - Handover failure — the mobile crosses into a new cell but the handover does not complete in time, so the old link is released before the new one is ready.
-    - Network congestion — no free traffic channel in the target cell during busy hours, so the handover request is rejected.
-    - Interference — co-channel and adjacent-channel interference, or poor frequency planning, raises the noise floor and the call becomes unusable.
-    - Equipment and transmission faults — BTS hardware failure, power cut at the tower, or a broken backhaul link.
-    - Antenna and planning problems — wrong tilt, wrong azimuth, overshooting cells, or too few sites for the subscriber load.
-    - Handset side issues — low battery, faulty antenna, SIM problem, or very high speed of the user such as in a fast train.
-    - Environmental causes — heavy rain fading, tall buildings and hills blocking the path, or dense foliage.
-
-## 13. LTE কী? এর এডভান্সড প্রযুক্তির নাম লিখুন। *[BTRC Sub-Assistant Director (Technical) 2021 CMPCT 811 (ET: IBA)]*
-
-Answer: (Answered in English, as required for IT topics.)
-
-   What LTE is
-   - **LTE** stands for **Long Term Evolution**. It is the 3GPP standard for high-speed wireless broadband, marketed as **4G**.
-   - "Long Term Evolution" describes its purpose: it is the planned next step beyond the older GSM and UMTS/3G families, not a completely unrelated system.
-   - It is an **all-IP, fully packet-switched** network. There is no circuit-switched core at all, so voice is carried as IP packets — that is **VoLTE**.
-   - Radio access uses **OFDMA on the downlink** and **SC-FDMA on the uplink** (SC-FDMA is easier on the handset battery because of its lower peak-to-average power ratio), together with **MIMO** antennas.
-   - Channel bandwidth is flexible: 1.4, 3, 5, 10, 15 or 20 MHz.
-   - Architecture: the radio network is **E-UTRAN** (its base station is the **eNodeB**) and the core is the **EPC**, the Evolved Packet Core. The design is deliberately flat — few nodes, so low latency.
-   - Typical performance: about 300 Mbps down and 75 Mbps up, with 10–50 ms latency.
-
-   Names of the advanced technology
-
-| Name | 3GPP release | What it added |
-|---|---|---|
-| **LTE-Advanced** | Release 10 (and 11, 12) | **Carrier aggregation** (joining several carriers into one wide pipe), higher-order **MIMO up to 8×8**, **relay nodes**, and **CoMP** (coordinated multipoint, where neighbouring cells cooperate instead of interfering). This is the release that actually meets the ITU **IMT-Advanced** 1 Gbps target. |
-| **LTE-Advanced Pro** | Release 13 onward | Also called **4.5G**. Adds **LAA** (licensed assisted access, using unlicensed 5 GHz spectrum), massive carrier aggregation, and **NB-IoT** and **LTE-M** for low-power machine-to-machine devices. |
-
-   Points to note
-   - Plain LTE (Release 8) did not meet the full IMT-Advanced target, so it is sometimes called **3.9G**; LTE-Advanced is the true 4G.
-   - LTE is a **radio** standard; VoLTE is the service that runs voice over it through the IMS core.
-   - The successor is **5G NR** (New Radio), which adds mmWave bands, network slicing and about 1 ms latency.
-
-## 14. What is wireless network system? Why CSMA/CA used instead of CSMA/CD? *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CMPCT 922-923 (ET: N/A)]*
-
-Answer:
-
-    Wireless network system
-    - A network in which devices communicate by radio waves or infrared through free space, with no physical cable between them.
-    - Types by coverage: WPAN (Bluetooth), WLAN (Wi-Fi), WMAN (WiMAX) and WWAN (cellular).
-    - Main parts are the wireless NIC in each device, an access point or base station, and the antenna. Advantages are mobility and easy installation; drawbacks are lower security, interference and shared bandwidth.
-
-    Why CSMA/CA and not CSMA/CD
-    - A radio cannot detect a collision while it is transmitting. Its own transmitted signal is millions of times stronger than a distant incoming signal, so the weak collision is completely masked. Collision detection is therefore impossible.
-    - A wireless NIC is normally half duplex on one channel — it cannot send and listen at the same time, which CSMA/CD requires.
-    - The hidden terminal problem: two stations A and C may both be in range of the access point but not of each other. They cannot hear each other's transmission, so they collide at the access point without ever detecting it. RTS/CTS in CSMA/CA solves this.
-    - A collision in radio is expensive — the whole frame is lost and must be retransmitted — so avoiding collisions is better than detecting them.
-
-    How CSMA/CA avoids collisions
-    - Sense the channel; if busy, wait.
-    - If idle, wait for a DIFS interval and then a random backoff time before transmitting.
-    - Optionally exchange RTS and CTS to reserve the medium.
-    - The receiver sends an explicit ACK, since the sender cannot tell by itself whether the frame arrived.
-
-   The wireless cell
-   ![Wireless stations associated with a single access point forming one basic service set, with the access point bridging them to the wired LAN](images/wifi-infrastructure-bss.png)
-
-   *CSMA/CD needs to **hear** a collision while transmitting, which a radio cannot do on its own frequency; and the hidden-terminal problem means two stations may not hear each other at all. So wireless avoids collisions in advance with CSMA/CA instead of detecting them. (Diagram: GeeksforGeeks, "Wireless LAN (WLAN)".)*
-
-## 15. Write about 5G disadvantages: (a) Increased High Costs (b) Draining Battery of devices. (c) Increased infrastructure development cost *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 CMPCT 928 (ET: CTI)]*
-
-Answer:
-
-    (a) Increased high costs
-    - Licensed 5G spectrum is sold at auction for very large sums, and operators pass that cost on in higher tariffs.
-    - 5G handsets need extra mmWave antenna modules and a more complex modem, so device prices rise.
-    - Existing 4G devices cannot be upgraded by software, so the whole user base has to buy new hardware.
-
-    (b) Draining battery of devices
-    - A 5G modem processes a far wider bandwidth and drives multiple antennas, which consumes much more power than a 4G modem.
-    - mmWave signals are weak, so the handset raises its transmit power and constantly re-does beam search when the user moves.
-    - The phone often keeps both 4G and 5G radios active in non-standalone mode, so two radios draw power at once. The result is faster battery drain and more heat.
-
-    (c) Increased infrastructure development cost
-    - mmWave covers only a few hundred metres, so operators must install a very large number of small cells instead of a few big towers.
-    - Every small cell needs fibre backhaul, mains power, a rooftop or pole rental and municipal permission, which is slow and expensive.
-    - The core must also be upgraded for network slicing and edge computing, so the investment is not limited to the radio side.
-    - As a result, rollout starts in dense cities and rural areas are left behind, which widens the digital divide.
-
-## 16. Make a list of LTE Network elements. *[Sonali & Janata Bank Officer (IT) 2020 CMPCT 988 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
-
-Answer:
-
-    LTE has two parts — the radio access network E-UTRAN, and the core network EPC.
-
-    E-UTRAN (radio side)
-    - UE (User Equipment) — the handset or data device with its USIM.
-    - eNodeB (Evolved Node B) — the base station. It handles the radio link, scheduling, and also the radio resource control and handover decisions that a separate controller used to do in 3G. There is no RNC in LTE.
-
-    EPC (Evolved Packet Core)
-    - MME (Mobility Management Entity) — the control-plane brain: authentication, bearer setup, tracking area update, paging and handover signalling.
-    - S-GW (Serving Gateway) — anchors the user-plane data and forwards packets during handover between eNodeBs.
-    - PDN-GW / P-GW (Packet Data Network Gateway) — the exit to the internet; allocates the IP address, enforces policy and does charging.
-    - HSS (Home Subscriber Server) — the master subscriber database with the authentication keys; it replaces the HLR/AUC.
-    - PCRF (Policy and Charging Rules Function) — decides QoS and charging rules per service.
-
-```
-      LTE (4G) NETWORK ARCHITECTURE
-
-      +------+        +-------------+
-      |  UE  |------->|   eNodeB    |
-      | user |        | (base       |
-      | equip|        |  station)   |
-      +------+        +-------------+
-                         |        |
-         control plane   |        |   user-data plane
-                         v        v
-                  +---------+  +---------+
-                  |   MME   |  |  S-GW   |
-                  | control |  | serving |
-                  +---------+  +---------+
-                       |            |
-                       v            v
-                  +---------+  +---------+      +------------+
-                  |   HSS   |  | PDN-GW  |----->|  Internet  |
-                  | subscr. |  |         |      +------------+
-                  | database|  |         |
-                  +---------+  +---------+
-                                    |
-                                    v
-                               +---------+
-                               |  PCRF   |  policy & charging
-                               +---------+
-
-      The CONTROL path (MME, HSS) and the USER-DATA path
-      (S-GW, PDN-GW) are kept separate - that separation is
-      the main architectural change from 3G to 4G.
-```
-
-## 17. Explain Bluetooth, Wi-Fi and Cellular Network. *[BPSC Assistant Maintenance Engineer (ICT) 2020 CMPCT 1023 (ET: N/A)]*
-
-Answer:
-
-    Bluetooth
-    - A short-range personal area network technology (IEEE 802.15.1) for connecting two devices directly, such as a phone to a speaker or a car kit.
-    - Works at 2.4 GHz with frequency hopping over 79 channels, which reduces interference. Range is about 10 m for a normal Class 2 device.
-    - Devices pair once and then reconnect automatically. A master plus up to seven active slaves form a piconet. Bluetooth Low Energy is the version used by IoT sensors and wearables.
-
-    Wi-Fi
-    - A wireless LAN technology (IEEE 802.11) that gives internet access inside a building through an access point.
-    - Works at 2.4 / 5 / 6 GHz, range about 30–100 m indoors, speeds from 11 Mbps up to several Gbps in Wi-Fi 6.
-    - Uses CSMA/CA, and secures traffic with WPA2 or WPA3. Bandwidth is shared, so performance falls as more users join one access point.
-
-    Cellular network
-    - A wide area wireless network that divides the whole coverage area into cells, each served by a base station, and reuses the same frequency in distant cells.
-    - It is run by a licensed operator over licensed spectrum, and supports both voice and data with nationwide coverage and handover while moving.
-    - Generations: 2G (GSM, voice and SMS), 3G (UMTS, mobile data), 4G (LTE, all-IP broadband), 5G (very high speed, low latency, massive IoT).
-
-    Comparison in one line: Bluetooth covers a room, Wi-Fi covers a building, cellular covers a country.
-
-## 18. (b) How cellular networks handoff works? *[BPSC Assistant Programmer (ICT) 2019 CMPCT 1142 (ET: N/A)]*
-
-Answer:
-
-    Handoff (handover) is the process of transferring an ongoing call or data session from one base station to another as the user moves, without dropping the connection.
-
-    How it works
-    - The mobile continuously measures the signal strength of its serving cell and of the neighbouring cells, and reports these measurements to the network.
-    - When the serving signal falls below a threshold and a neighbour is better by a set margin, the network decides a handover is needed. A hysteresis margin and a time-to-trigger are used so that the mobile does not bounce between two cells.
-    - Preparation — the network asks the target cell to reserve a channel and resources for this user.
-    - Execution — the target accepts, the network sends a handover command to the mobile, and the mobile tunes to the new cell and synchronises with it.
-    - Completion — the mobile confirms on the new cell, the data path is switched to the new base station, and the old cell releases its resources.
-
-```
-      HANDOVER SEQUENCE
-
-      Mobile            Source cell          Target cell
-        |                    |                     |
-        |-- 1. Measurement ->|                     |
-        |      report        |                     |
-        |                    |-- 2. Handover ----->|
-        |                    |      request        |
-        |                    |                     |
-        |                    |<- 3. Handover ------|
-        |                    |      request ACK    |
-        |                    |                     |
-        |<- 4. Handover -----|                     |
-        |      command       |                     |
-        |                    |                     |
-        |-------- 5. Synchronise and confirm ----->|
-        |                    |                     |
-        |                    |<- 6. Release old ---|
-        |                    |      resources      |
-
-      Steps 1-3 happen while the mobile is still talking to the
-      SOURCE cell, so the switch in step 5 takes only a few
-      milliseconds and the call is not dropped.
-```
-
-    Types
-    - Hard handoff — break before make; the old link is released before the new one is made. Used in GSM and LTE.
-    - Soft handoff — make before break; the mobile talks to two base stations at once. Used in CDMA.
-    - Intra-cell, inter-cell, inter-MSC and inter-system handover, depending on how far the move is.
-
-## 19. Write the basic function of GGSN and SGSN. Describe LTE radio technology. *[BTRC Assistant Director (Technical) 2019 CMPCT 1145 (ET: N/A)]*
-
-Answer:
-
-    SGSN — Serving GPRS Support Node
-    - The serving node for packet data in 2G/3G. It sits between the radio network and the GGSN.
-    - Keeps track of the location of the mobile and manages mobility as the user moves between routing areas.
-    - Performs authentication, ciphering and access control for the packet session.
-    - Delivers packets to and from the mobiles in its service area, and does session management and charging records.
-
-    GGSN — Gateway GPRS Support Node
-    - The gateway between the operator's packet core and external networks such as the internet.
-    - Allocates the IP address to the mobile and acts as the anchor point of the session.
-    - Converts GPRS packets to and from the external network format, and tunnels them to the correct SGSN using GTP.
-    - Applies policy, firewall rules and charging for internet traffic.
-    - In LTE these two roles are taken over by the S-GW and the PDN-GW.
-
-    LTE radio technology
-    - Downlink uses OFDMA — the 20 MHz channel is split into many narrow orthogonal subcarriers of 15 kHz, and the scheduler gives different groups of subcarriers to different users. This resists multipath fading and gives high spectral efficiency.
-    - Uplink uses SC-FDMA, a single-carrier variant. It is used because it has a much lower peak-to-average power ratio than OFDMA, which saves handset battery and allows a cheaper power amplifier.
-    - MIMO with multiple transmit and receive antennas gives spatial multiplexing and diversity; LTE-Advanced supports up to 8×8.
-    - Adaptive modulation and coding switches between QPSK, 16-QAM and 64-QAM according to channel quality.
-    - Scalable bandwidth of 1.4, 3, 5, 10, 15 and 20 MHz, with carrier aggregation in LTE-Advanced to combine several carriers.
-    - The smallest scheduling unit is the resource block — 12 subcarriers for 0.5 ms — and scheduling happens every 1 ms.
-
-# Multiplexing & Bandwidth (19)
-
-## Multiplexing & Bandwidth Calculations (18)
+## Multiplexing & Bandwidth Calculations (21)
 
 ### 1. Five channels, each with a 100-kHz bandwidth, are to be multiplexed together. What is the minimum bandwidth of the link if there is a need for a guard band of 10 kHz between the channels to prevent interference? [SO IT 25-07-2026]
 
@@ -14002,6 +15791,133 @@ Answer: The figure was not printed with the question. The standard version of th
 
    - The pattern to remember: the frame rate always equals the input bit rate, and the output bit rate is always n times one input rate. <!-- verify -->
 
+### 19. How long does it take to send a file of 640,000 bits from host A to host B over a circuit-switched network? *[Combined 3 Bank AE (IT)/ AHME/ SO 24.12.2021 (ET: ANZA)]*
+
+- All links are 1.536 Mbps
+- Each link uses TDM with 24 slots/sec
+- 500msec to establish end to end circuit.
+
+Answer: It takes 10.5 seconds: 0.5 s to set up the circuit plus 10 s to send the file at the circuit's rate of 64 kbps.
+
+Note: "24 slots/sec" in the question means each TDM frame has 24 slots (24 circuits share the link). It is not a rate per second.
+
+The idea
+- In circuit switching with TDM, the link is shared by 24 circuits in turn.
+- Our circuit gets only one slot of every frame, so it gets only `1/24` of the link rate.
+- Before any data moves, the circuit must be set up end to end (500 ms).
+
+Formula
+```text
+Circuit rate        = link rate / number of slots
+Transmission time   = file size / circuit rate
+Total time          = setup time + transmission time
+```
+
+Step by step
+```text
+Circuit rate      = 1.536 Mbps / 24 = 1,536,000 / 24 = 64,000 bps = 64 kbps
+Transmission time = 640,000 bits / 64,000 bps = 10 s
+Setup time        = 500 ms = 0.5 s
+Total time        = 0.5 s + 10 s = 10.5 s
+```
+
+Final answer: 10.5 seconds.
+
+Points to note
+- The most common mistake is to divide by the full 1.536 Mbps (which gives about 0.42 s). A circuit in TDM never gets the whole link; it gets one slot per frame.
+- In circuit switching the transmission time does not depend on the number of links between A and B, because the bits flow through the reserved circuit without being stored at each switch. Propagation delay is ignored here.
+
+### 20. 1. (a) Assume that a voice channel occupies a bandwidth of 4KHz. We need to multiplex 10 voice channels with guard bands of 500 Hz using FDM. Calculate the required bandwidth. (5 marks) *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
+
+Answer: The required bandwidth is 44.5 kHz. Ten channels need 10 × 4 kHz = 40 kHz, and the 9 guard bands between them need 9 × 0.5 kHz = 4.5 kHz.
+
+Idea
+- In FDM (Frequency Division Multiplexing) each channel gets its own frequency slot on the link.
+- A guard band is a small unused gap between two neighbouring slots, so the signals do not overlap (no interference).
+- With n channels placed side by side, there are only n − 1 gaps between them.
+
+Formula
+
+```
+  Total bandwidth = (n x B) + (n - 1) x G
+
+  n = number of channels   = 10
+  B = bandwidth of one     = 4 kHz
+  G = guard band           = 500 Hz = 0.5 kHz
+```
+
+Step by step
+- Bandwidth for the channels = 10 × 4 kHz = 40 kHz
+- Number of guard bands = 10 − 1 = 9
+- Bandwidth for guard bands = 9 × 0.5 kHz = 4.5 kHz
+- Total = 40 + 4.5 = 44.5 kHz
+
+```
+ | Ch1 |g| Ch2 |g| Ch3 |g| ... |g| Ch10 |
+  4kHz .5 4kHz .5 4kHz .5      .5  4kHz
+
+ 10 channel slots + 9 guard bands = 44.5 kHz
+```
+
+Final answer: Required bandwidth = 44.5 kHz (44,500 Hz).
+
+Check
+- Without guard bands it would be exactly 40 kHz. The extra 4.5 kHz (about 10%) is the cost of preventing interference.
+
+Points to note
+- Common mistake: using 10 guard bands (giving 45 kHz). Guard bands sit only between channels, so there are n − 1 of them.
+- If the question says guard bands are also needed at both edges, then n + 1 guard bands are used; read the question carefully.
+
+### 21. What is multiplexing? Describe different type of multiplexing? *[The Security Printing Corporation (Bangladesh) Ltd. Sub Assistant Maintenance Engineer 15.01.2022]*
+
+Answer: Multiplexing is a technique that sends several signals at the same time over one shared link. The main types are frequency division (FDM), wavelength division (WDM), time division (TDM) and code division (CDM) multiplexing.
+
+- The device that joins the signals is called a multiplexer (MUX).
+- The device that separates them at the other end is called a demultiplexer (DEMUX).
+- We use multiplexing because one cable or radio link has more capacity than one user needs. Sharing it saves cost.
+
+![Several inputs enter a multiplexer, travel over one link with n channels, and are separated by a demultiplexer into n outputs](images/multiplexing-mux-demux.png)
+
+*Many lines share one link with the help of a MUX and a DEMUX.*
+
+Frequency Division Multiplexing (FDM)
+- The bandwidth of the link is divided into frequency bands. Each user gets one band and all users send at the same time.
+- A small empty gap, called a guard band, is kept between two bands to stop interference.
+- It is used for analog signals. Example: FM radio, cable TV.
+
+Wavelength Division Multiplexing (WDM)
+- It is the same idea as FDM, but it works with light in optical fiber.
+- Each signal uses a different wavelength (colour) of light. Example: long-distance and submarine fiber links.
+
+Time Division Multiplexing (TDM)
+- Each user gets the full bandwidth, but only for a short time slot, one after another.
+- Synchronous TDM: every user has a fixed slot. If a user has no data, the slot is wasted.
+- Statistical (asynchronous) TDM: slots are given only to users who have data, so the link is used better.
+- It is used for digital signals. Example: T1 and E1 telephone lines.
+
+```
+ Synchronous TDM   (B has no data) :  | A | - | C | A | - | C |
+ Statistical TDM   (B has no data) :  | A | C | A | C |
+```
+
+Code Division Multiplexing (CDM)
+- All users send at the same time on the same frequency, but each uses a different code.
+- The receiver uses the same code to take out the right signal. Example: 3G mobile (CDMA).
+
+Comparison
+
+| Point | FDM | WDM | TDM | CDM |
+|---|---|---|---|---|
+| What is shared | Frequency | Wavelength of light | Time | Code |
+| Signal | Analog | Optical | Digital | Digital |
+| Users send at the same time? | Yes | Yes | No, in turns | Yes |
+| Extra need | Guard band | Prism or grating | Synchronisation | Unique codes |
+| Example | FM radio, cable TV | Optical fiber backbone | T1/E1 line | 3G mobile |
+
+Points to note
+- FDM divides the frequency and TDM divides the time.
+- Dense WDM (DWDM) puts many close wavelengths in one fiber and gives a very high data rate.
+
 ## Off-topic Math Problem (1)
 
 ### 1. What are the propagation time and the transmission time for a 2.5-Kbyte message and if the bandwidth of the network is 1Gbps? Assume that the distance between the sender and the receiver is 12,000 km and that light travels at 2.4*10^8 m/s. *[ICB Asset Management Company Ltd. Assistant Programmer 01.01.2024 BTBX 317 (ET: FBS, DU)]*
@@ -14025,9 +15941,813 @@ Answer:
    - Propagation Time = 50 ms (or $0.05\text{ s}$)
    - Transmission Time = 0.02048 ms (or $20.48\text{ }\mu\text{s}$)
 
-# Network Address Translation (NAT) (18)
+# Communication System & Transmission Modes (22)
 
-## NAT & PAT (14)
+## 1. What is a communication system? Describe the different types of transmission modes with examples. *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
+
+Answer:
+
+   Communication system
+   - A communication system is the set of hardware, software and medium that carries a message from a source to a destination in a form the destination can understand.
+   - Its job is to move information reliably, so it must also handle coding, signalling and error control, not just carry the signal.
+
+   Transmission modes — direction of flow
+
+   Simplex
+   - Data flows in one direction only. One device only sends, the other only receives.
+   - Example: keyboard to computer, computer to monitor, radio and television broadcast.
+
+   Half duplex
+   - Both devices can send and receive, but only one at a time. The whole channel capacity is given to whichever side is transmitting.
+   - Example: walkie-talkie, CB radio, a hub-based Ethernet segment.
+
+   Full duplex
+   - Both devices can send and receive at the same time. The link is either two separate paths or one path divided by frequency.
+   - Example: telephone call, modern switched Ethernet, mobile phone conversation.
+
+| Point | Simplex | Half duplex | Full duplex |
+|---|---|---|---|
+| Direction | One way | Two way, one at a time | Two way, at the same time |
+| Channel use | Full capacity, one way | Full capacity, alternating | Capacity shared between two directions |
+| Performance | Lowest | Medium | Highest |
+| Example | Keyboard to CPU | Walkie-talkie | Telephone |
+
+   The three transmission modes
+   ![Simplex, half-duplex and full-duplex transmission drawn as arrows between two devices: one arrow in a single direction, two arrows that take turns, and two arrows running at the same time](images/transmission-modes.webp)
+
+   *Simplex is a one-way street, half-duplex is a one-lane bridge taking turns, and full-duplex is a two-lane road with traffic in both directions at once. (Diagram: GeeksforGeeks, "Transmission Modes in Computer Networks".)*
+
+## 2. How many types of modes are used in data transferring through networks? Briefly explain those modes. Differentiate between TCP vs UDP. *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 338 (ET: BIBM)]*
+
+Answer:
+
+   Transmission modes are classified in two ways.
+
+   By direction of flow — three types
+   - Simplex — one direction only, such as keyboard to computer.
+   - Half duplex — both directions but one at a time, such as a walkie-talkie.
+   - Full duplex — both directions at the same time, such as a telephone call.
+
+   By number of wires used — two types
+   - Serial — bits are sent one after another on a single line. Cheap and suitable for long distance; used by USB, Ethernet and RS-232.
+   - Parallel — several bits are sent at once on separate lines. Fast but expensive and limited to short distance because of skew and crosstalk; used by the old printer port.
+
+   TCP vs UDP
+
+| Point | TCP | UDP |
+|---|---|---|
+| Connection | Connection oriented, three-way handshake first | Connectionless, sends immediately |
+| Reliability | Reliable — acknowledgement and retransmission | Unreliable — no acknowledgement, no retransmission |
+| Ordering | Delivers data in order using sequence numbers | No ordering, packets may arrive out of order |
+| Flow and congestion control | Yes, both | No |
+| Header size | 20 bytes minimum | 8 bytes |
+| Speed | Slower because of the extra control | Faster, very low overhead |
+| Use | Web, email, file transfer, bank transaction | Video streaming, VoIP, online games, DNS |
+
+## 3. What is the difference between Synchronous and Asynchronous transmission? *[CAAB Assistant Maintenance Engineer (AME) 2022 CMPCT 723 (ET: N/A)], [RAKUB Assistant Network System Engineer 03.11.2023 CMPCT 550 (ET: BIBM)]*
+
+Answer:
+
+| Point | Asynchronous transmission | Synchronous transmission |
+|---|---|---|
+| Unit sent | One character or byte at a time | A continuous block or frame of many bytes |
+| Framing | Each character carries a start bit and one or two stop bits | The block is framed by sync characters or a flag, no per-character bits |
+| Clock | No common clock, the receiver resynchronises on each start bit | Sender and receiver share a common clock, or the clock is recovered from the data |
+| Gap between units | Gaps are allowed and may be of any length | No gaps, the stream is continuous |
+| Overhead | High, about 2–3 extra bits for every 5–8 data bits | Low, a few bytes for a whole block |
+| Speed and efficiency | Slower, less efficient | Faster, much more efficient for bulk data |
+| Cost | Cheap and simple | More complex hardware |
+| Example | Keyboard input, RS-232 serial port | Ethernet frames, SONET/SDH, disk and memory transfers |
+
+## 4. (b) Name and define five components of Data communication system with necessary diagram. *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CMPCT 487 (ET: N/A)], [Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)], [Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
+Answer:
+
+```
+      THE FIVE COMPONENTS OF A DATA COMMUNICATION SYSTEM
+
+                         4. MESSAGE (the data)
+                                |
+                                v
+      +-----------+   3. Transmission medium   +-----------+
+      | 1. SENDER |--------------------------->| 2. RECEIVER|
+      +-----------+                            +-----------+
+            ^                                        ^
+            |                                        |
+            +------- 5. PROTOCOL (agreed rules) -----+
+
+      1. Sender   - the device that originates the message
+      2. Receiver - the device the message is meant for
+      3. Medium   - the physical path (cable, fibre, radio)
+      4. Message  - the information itself
+      5. Protocol - the rules BOTH sides agree to follow;
+                    without it the two devices are connected
+                    but cannot understand each other
+```
+
+   - Message — the information to be communicated. It may be text, number, image, audio or video.
+   - Sender — the device that creates and sends the message, such as a computer, phone or camera.
+   - Receiver — the device that accepts the message, such as a computer, printer or television.
+   - Transmission medium — the physical path the message travels on. It may be guided such as twisted pair, coaxial cable or optical fibre, or unguided such as radio, microwave or infrared.
+   - Protocol — the set of rules both sides agree on. Without a common protocol two connected devices still cannot understand each other, in the same way that two people speaking different languages cannot talk.
+
+   The five components
+   ![The five components of a data communication system — message, sender, receiver, transmission medium and protocol — drawn as a sender and receiver joined by a medium carrying a message under an agreed protocol](images/data-communication-components.png)
+
+   *Remember all five, because the protocol is the one candidates forget: without an agreed set of rules the other four are useless. (Diagram: GeeksforGeeks, "Components of Data Communication System".)*
+
+## 5. (a) Differentiate between half-duplex and full duplex transmission. *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CMPCT 489 (ET: N/A)]*
+
+Answer:
+
+| Point | Half duplex | Full duplex |
+|---|---|---|
+| Direction | Both directions, but only one at a time | Both directions at the same time |
+| Channel capacity | Whole capacity goes to the side that is transmitting | Capacity is split between the two directions |
+| Waiting | A device must wait for the other to finish | No waiting |
+| Performance | Lower throughput | Roughly double the throughput |
+| Collision | Possible, so CSMA/CD or a turn-taking rule is needed | No collision on a switched link |
+| Implementation | One shared path | Two separate paths, or one path split by frequency |
+| Example | Walkie-talkie, hub-based Ethernet | Telephone, switched Ethernet |
+
+   - Short version: half duplex is a one-lane bridge where cars take turns; full duplex is a two-lane road where both directions move together.
+
+## 6. (গ) উদাহরণসহ Simplex, half-duplex এবং duplex কমিউনিকেশন সিস্টেমের পার্থক্য লিখুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 628 (ET: N/A)]*
+
+Answer:
+
+| Point | Simplex | Half duplex | Full duplex |
+|---|---|---|---|
+| Direction of data | One way only | Two way, one at a time | Two way, simultaneously |
+| Roles | One device is always the sender, the other always the receiver | Both devices act as sender and receiver by turns | Both act as sender and receiver together |
+| Channel capacity | Whole capacity used in one direction | Whole capacity used by the active side | Capacity shared by both directions |
+| Throughput | Lowest | Medium | Highest |
+| Example | Keyboard to CPU, TV and radio broadcast, printer | Walkie-talkie, CB radio, hub-based Ethernet | Telephone call, mobile call, switched Ethernet |
+
+   - Note on terminology: duplex means two-way. Half duplex is two-way but alternating; full duplex is two-way at the same time. When a question says only duplex, it normally means full duplex.
+
+   তিন ধরনের মোড
+   ![Simplex, half-duplex and full-duplex communication shown as directional arrows between two devices](images/transmission-modes.webp)
+
+   *সিমপ্লেক্স — কেবল একদিকে (টিভি সম্প্রচার); হাফ-ডুপ্লেক্স — দুদিকে, তবে পালা করে (ওয়াকিটকি); ফুল-ডুপ্লেক্স — একই সঙ্গে দুদিকে (টেলিফোন)। (Diagram: GeeksforGeeks, "Transmission Modes in Computer Networks".)*
+
+## 7. (ক) Data Communication System এর পাঁচটি প্রধান Component এর চিত্রসহকারে বর্ণনা দিন। *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 CMPCT 704 (ET: N/A)]*
+
+Answer:
+
+```
+      +----------+      Message      +----------------------+
+      |  SENDER  |------------------>| Transmission medium  |
+      +----------+                   +----------------------+
+            ^                                   |
+            |                                   |  Message
+            |                                   v
+            |                            +------------+
+            |                            |  RECEIVER  |
+            |                            +------------+
+            |                                   ^
+            |                                   |
+            +---- PROTOCOL : rules followed ----+
+                      by BOTH sides
+
+      The protocol is not a device - it is the agreement that
+      makes the exchange meaningful. Two machines on the same
+      wire with different protocols cannot communicate at all.
+```
+
+    - Message — the information itself. It may be text, numbers, pictures, audio or video.
+    - Sender — the device that creates the message and puts it on the medium.
+    - Receiver — the device that takes the message off the medium and uses it.
+    - Transmission medium — the physical channel between them. Guided media are twisted pair, coaxial cable and optical fibre; unguided media are radio wave, microwave and infrared.
+    - Protocol — the common set of rules. It fixes the syntax (format of the data), the semantics (meaning of each field) and the timing (when and how fast to send). Two devices connected by a wire still cannot communicate if they do not follow the same protocol.
+
+   পাঁচটি উপাদান
+   ![The five components of a data communication system: message, sender, receiver, transmission medium and protocol](images/data-communication-components.png)
+
+   *বার্তা, প্রেরক, প্রাপক, মাধ্যম ও প্রোটোকল — এই পাঁচটির একটি বাদ গেলেই যোগাযোগ সম্ভব নয়। (Diagram: GeeksforGeeks, "Components of Data Communication System".)*
+
+## 8. (খ) Data Communication কত প্রকার? উদাহরণসহ সংক্ষিপ্ত বর্ণনা দিন। *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 CMPCT 704 (ET: N/A)]*
+
+Answer: (Answered in English, as required for IT topics.) Data communication is classified in **two** different ways, and the exam usually wants both.
+
+   A. By the **direction** of data flow — three types
+
+| Type | Direction | Picture | Example |
+|---|---|---|---|
+| **Simplex** | one way only | `A ----> B` | keyboard to CPU, monitor, radio and TV broadcast |
+| **Half duplex** | both ways, but one at a time | `A <---> B` (take turns) | walkie-talkie, old coaxial Ethernet with a hub |
+| **Full duplex** | both ways at the same time | `A <===> B` (two channels) | telephone call, modern switched Ethernet |
+
+   - **Simplex** — the receiver can never reply, not even to acknowledge. The whole capacity of the link is used in the one direction. Cheapest and simplest.
+   - **Half duplex** — both ends can send, but they must take turns on one shared channel. Capacity is shared, and turn-taking adds delay. A collision rule such as CSMA/CD is needed.
+   - **Full duplex** — separate channels (or the bandwidth split in two), so both ends talk at once. Fastest, but needs more hardware and more bandwidth.
+
+   B. By the **way bits are placed on the line** — two types
+
+| Type | How | Speed | Distance | Cost | Example |
+|---|---|---|---|---|---|
+| **Serial** | one bit at a time on a single line | slower per line, but can be clocked very fast | good for long distance | cheap (one wire pair) | USB, Ethernet, RS-232 |
+| **Parallel** | several bits at once on parallel lines | fast | short distance only | costly (n wires) | old printer port, internal system bus |
+
+   - **Serial** is further split into:
+     - **Asynchronous** — each character is sent on its own with a start bit and a stop bit; no shared clock. Simple and cheap, but the extra bits are overhead. Example: RS-232 keyboard input.
+     - **Synchronous** — a continuous block of bits is sent with the sender and receiver locked to the same clock. No start/stop overhead, so it is much faster. Example: Ethernet, SONET.
+   - **Parallel** is fast over a few centimetres but suffers from **skew** (bits of the same group arriving at slightly different times) and crosstalk over distance, which is why long links are all serial today.
+
+   Points to note
+   - "Data communication কত প্রকার" has two valid answers depending on the basis: **3** by direction, **2** by bit placement. Write both bases and you cannot lose marks.
+   - Simplex is not the same as half duplex — in simplex the receiver has no transmitter at all.
+
+## 9. Write down the Data Communication elements. *[BARI Assistant Maintenance Engineer 26.08.2022 CMPCT 702 (ET: N/A)]*
+
+   Answer: A data communication system has **five** elements.
+
+   | # | Element | What it is |
+   |---|---|---|
+   | 1 | **Message** | The information being exchanged — text, number, image, audio or video |
+   | 2 | **Sender** | The device that sends the message — computer, phone, sensor |
+   | 3 | **Receiver** | The device the message is for — computer, printer, server |
+   | 4 | **Transmission medium** | The physical path — twisted pair, coaxial, fibre, radio |
+   | 5 | **Protocol** | The agreed rules both sides follow |
+
+   ```
+                         MESSAGE (the data)
+                              |
+                              v
+      +----------+   TRANSMISSION MEDIUM   +------------+
+      |  SENDER  |------------------------>|  RECEIVER  |
+      +----------+                         +------------+
+            ^                                     ^
+            |                                     |
+            +---------- PROTOCOL -----------------+
+                   (rules followed by BOTH)
+   ```
+
+   **Why the protocol is listed as an element at all**
+   ```
+      Without an agreed protocol the two devices are
+      physically connected but cannot understand each other -
+      like two people on a phone line speaking different
+      languages.
+
+      A protocol has THREE parts :
+
+         SYNTAX    - the FORMAT : which bits mean what,
+                     in what order
+         SEMANTICS - the MEANING of each field, and what
+                     action to take
+         TIMING    - WHEN data may be sent, and HOW FAST
+   ```
+
+   The five characteristics a good system must have
+
+   | Characteristic | Meaning |
+   |---|---|
+   | **Delivery** | The data reaches the correct destination |
+   | **Accuracy** | It arrives without alteration |
+   | **Timeliness** | It arrives in time to be useful — critical for live audio and video |
+   | **Jitter** | Uneven delay between packets stays small |
+
+   Points to note
+   - Some books list only **three** elements — sender, receiver and medium — treating the message and protocol as given. The **five-element** list is the standard exam answer; mention the three-element version in one line if you wish.
+   - The medium is the only **physical** element; the protocol is the only purely **logical** one.
+
+## 10. Describe the data communication system with necessary diagram. *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 679 (ET: N/A)]*
+
+Answer:
+
+   A data communication system is an arrangement of hardware and software that exchanges data between two devices through a transmission medium. Its effectiveness is judged by four things — delivery to the correct destination, accuracy, timeliness, and low jitter.
+
+```
+      +-------------+     +-------------+     +------------------+
+      |   SOURCE    |---->| TRANSMITTER |---->| TRANSMISSION     |
+      | (computer)  |     | (modem/NIC) |     | MEDIUM           |
+      +-------------+     +-------------+     | (cable / radio)  |
+                                              +------------------+
+                                                       |
+                                                       v
+      +-------------+     +-------------+     +------------------+
+      | DESTINATION |<----|  RECEIVER   |<----|                  |
+      | (computer)  |     | (modem/NIC) |     |                  |
+      +-------------+     +-------------+     +------------------+
+
+      The transmitter converts the data into signals the medium
+      can carry; the receiver converts them back.
+```
+
+   - Source — produces the data to be sent.
+   - Transmitter — converts the data into a signal that suits the medium, for example a modem turning bits into an analog signal.
+   - Transmission medium — the physical path, guided (twisted pair, coaxial, fibre) or unguided (radio, microwave, satellite).
+   - Receiver — converts the received signal back into data.
+   - Destination — takes the data and uses it.
+   - The five components in the standard five-part answer are message, sender, receiver, medium and protocol; the block model above shows how they are connected in practice.
+
+   The system drawn out
+   ![A data communication system showing the message travelling from sender to receiver across a transmission medium, governed by a protocol understood by both ends](images/data-communication-components.png)
+
+   *Message, sender, receiver, medium, protocol — five parts, and the diagram is worth as many marks as the description. (Diagram: GeeksforGeeks, "Components of Data Communication System".)*
+
+## 11. Briefly mention the main रणनीति impairments in telecommunication channel. Considering these impairments explain which communication is better between analog and digital communication systems? *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CMPCT 674 (ET: N/A)]*
+
+Answer:
+
+   Main transmission impairments
+
+   Attenuation
+   - Loss of signal strength as the signal travels through the medium, because energy is absorbed by the medium and converted to heat. It is measured in decibels.
+   - Remedy: amplifiers for analog, repeaters for digital.
+
+   Distortion
+   - Change in the shape of the signal. A composite signal has many frequency components and each travels at a slightly different speed, so they arrive with different delays and the received waveform no longer matches the sent one.
+   - This spreads the pulses and causes intersymbol interference. Remedy: equalisation and limiting the bandwidth.
+
+   Noise
+   - Unwanted energy added to the signal. Types are thermal noise from random electron motion, induced noise from motors and appliances, crosstalk from a neighbouring wire, and impulse noise from lightning or power spikes.
+   - Measured as signal-to-noise ratio (SNR). Remedy: shielding, twisting, better SNR and error-correcting codes.
+
+   Which is better — digital
+
+   - An amplifier boosts the analog signal and the accumulated noise together. After several hops the noise is amplified so many times that the signal becomes unusable, and the damage is permanent.
+   - A digital repeater does not amplify; it decides whether the incoming voltage is a 0 or a 1 and generates a brand new clean pulse. So noise picked up on one hop is removed and does not accumulate.
+   - Digital also allows error detection and correction with CRC and Hamming code, encryption, compression and multiplexing, none of which is easy in analog.
+   - Conclusion: because of attenuation, distortion and noise, digital communication is better for long distance and for reliable data, which is why the whole telecom network has moved to digital.
+
+## 12. Define full duplex with an example. *[CAAB Assistant Programmer (AP) 2022 CMPCT 726 (ET: N/A)]*
+
+   Answer: **Full duplex** is a transmission mode in which **both devices can send and receive at the same time**. The link carries traffic in both directions simultaneously.
+
+   ```
+      FULL DUPLEX
+
+         A  <================>  B
+            both directions at once
+
+      A can talk while B is talking, and both are heard.
+   ```
+
+   **Example: a telephone call**
+   - Both people can speak and listen at the same moment. Neither has to wait for the other to finish — that is exactly what full duplex means.
+   - Other examples: **modern Ethernet with a switch**, mobile phone calls, video calls.
+
+   How it is achieved
+   ```
+      1. TWO SEPARATE PATHS - one wire pair for each direction.
+         This is how switched Ethernet works : a UTP cable has
+         four pairs, and full-duplex Ethernet dedicates one
+         pair to transmit and another to receive.
+
+      2. ONE PATH, SPLIT BY FREQUENCY - the channel's capacity
+         is divided between the two directions.
+   ```
+
+   **The three transmission modes compared**
+
+   | Mode | Direction | At the same time? | Example |
+   |---|---|---|---|
+   | **Simplex** | One way only | — | Keyboard → computer, TV broadcast, a mouse |
+   | **Half duplex** | Both ways, but **one at a time** | **No** | **Walkie-talkie**, old Ethernet with a hub |
+   | **Full duplex** | Both ways | **Yes** | **Telephone**, switched Ethernet |
+
+   ```
+      SIMPLEX        A  ================>  B
+
+      HALF DUPLEX    A  <===============>  B
+                     but only one direction at any moment
+
+      FULL DUPLEX    A  <===============>  B
+                     both directions at the same moment
+   ```
+
+   Points to note
+   - Replacing a **hub** with a **switch** is what turned Ethernet from half duplex into full duplex — and it doubled the effective throughput while removing collisions entirely.
+   - "Duplex" on its own usually means **full** duplex. The walkie-talkie is the classic half-duplex example and appears in almost every exam on this topic.
+
+## 13. Which communication mode use serial communication? (a) Duplex (b) Half Duplex (c) Simplex (d) All *[BCC Assistant Programmer 12.02.2021 CMPCT 812 (ET: BUET)]*
+
+   Answer: **(d) All**
+
+   Why
+   ```
+      SERIAL communication means sending ONE BIT AT A TIME over
+      a single line. That is a statement about HOW the bits are
+      placed on the wire.
+
+      SIMPLEX, HALF DUPLEX and FULL DUPLEX are statements about
+      DIRECTION - who may send, and when.
+
+      The two ideas are INDEPENDENT. Every direction mode can
+      be, and is, implemented serially.
+   ```
+
+   The two classifications are separate
+
+   | Classification | Asks | Values |
+   |---|---|---|
+   | **Serial vs parallel** | **How** are the bits sent? | One bit at a time, or several at once |
+   | **Simplex / half / full duplex** | **Which direction**, and when? | One way, alternating, or both at once |
+
+   Serial examples of each mode
+   ```
+      SIMPLEX serial      :  a serial keyboard, a sensor feed
+      HALF DUPLEX serial  :  RS-485, a walkie-talkie
+      FULL DUPLEX serial  :  RS-232 (separate Tx and Rx lines),
+                             switched Ethernet, USB
+   ```
+
+   **Serial versus parallel**
+
+   | Point | Serial | Parallel |
+   |---|---|---|
+   | Bits at a time | **One** | Several (8, 16, 32) |
+   | Wires needed | Few | Many |
+   | Cost over distance | **Low** | High |
+   | Long-distance use | **Yes** | No |
+   | Problem at high speed | — | **Crosstalk and clock skew** between wires |
+   | Examples | USB, Ethernet, SATA, RS-232 | Old printer ports, PATA, internal buses |
+
+   ```
+      Why nearly everything is SERIAL today :
+
+      In a parallel cable the bits must arrive together. At
+      high speed, tiny differences in wire length make them
+      arrive at slightly different times - CLOCK SKEW - and
+      neighbouring wires interfere with each other.
+
+      Serial has none of that, so it can be clocked far
+      faster. SATA replaced PATA and USB replaced the
+      parallel port for exactly this reason.
+   ```
+
+   Points to note
+   - The question is really testing whether you see that these are **two independent properties**. Any of the three direction modes can be serial, so the answer is **all**.
+   - A useful fact for MCQs: **serial is slower per clock but far faster overall**, because it can be clocked so much higher.
+
+## 14. (c) Illustrate a communication model in simplified form. *[BPSC Assistant Maintenance Engineer (ICT) 2020 CMPCT 1027-1028 (ET: N/A)]*
+
+Answer:
+
+```
+      +--------+    +-------------+    +--------------+    +----------+    +-------------+
+      | SOURCE |--->| TRANSMITTER |--->| TRANSMISSION |--->| RECEIVER |--->| DESTINATION |
+      |        |    |             |    |    SYSTEM    |    |          |    |             |
+      +--------+    +-------------+    +--------------+    +----------+    +-------------+
+
+      The five blocks of a data communication model.
+      Source and destination are the end devices; the
+      transmitter and receiver convert between data and signals.
+```
+
+    - Source — generates the data to be transmitted, for example a computer or a telephone.
+    - Transmitter — encodes and converts the data into a signal suitable for the medium, for example a modem converting a bit stream into an analog signal.
+    - Transmission system — the medium and any intermediate equipment, from a single cable up to a complex network.
+    - Receiver — converts the received signal back into a form the destination can handle, for example a modem converting the analog signal back to bits.
+    - Destination — accepts the incoming data and uses it.
+    - The simplified form is often written as: Source → Transmitter → Channel → Receiver → Destination, with noise acting on the channel.
+
+## 15. (a) Draw a general model of communication system. Discuss different modes of communications. *[BPSC Assistant Programmer (ICT) 2019 CMPCT 1141-1142 (ET: N/A)]*
+
+Answer:
+
+```
+      +--------+    +--------------------+    +------------+
+      | SOURCE |--->|    TRANSMITTER     |--->|  CHANNEL   |
+      |        |    | encoder/modulator  |    | (medium)   |
+      +--------+    +--------------------+    +------------+
+                                                     ^
+                                                     |
+                                              +-------------+
+                                              |    NOISE    |
+                                              +-------------+
+                                                     |
+                                                     v
+      +-------------+    +--------------------+    +------------+
+      | DESTINATION |<---|     RECEIVER       |<---|            |
+      |             |    | demodulator/decoder|    |            |
+      +-------------+    +--------------------+    +------------+
+
+      NOISE enters at the channel. Everything the receiver does -
+      filtering, equalising, error correction - exists to undo
+      what the noise did.
+```
+
+    Modes of communication
+
+    By direction
+    - Simplex — one direction only. Example: television broadcast.
+    - Half duplex — both directions but alternately. Example: walkie-talkie.
+    - Full duplex — both directions at once. Example: telephone.
+
+    By how bits are placed on the line
+    - Serial — one bit at a time; cheap, used for long distance.
+    - Parallel — many bits at once; fast but short distance only.
+
+    By synchronisation
+    - Asynchronous — one character at a time with start and stop bits; simple but high overhead.
+    - Synchronous — continuous blocks with a shared clock; efficient for bulk data.
+
+    By number of receivers
+    - Unicast — one to one. Multicast — one to a group. Broadcast — one to all.
+
+   A general model
+   ![A general communication model with a source, transmitter, transmission system, receiver and destination arranged in a line](images/data-communication-components.png)
+
+   *Draw the chain first, then hang the three transmission modes off it — that structure answers both halves of the question. (Diagram: GeeksforGeeks, "Components of Data Communication System".)*
+
+## 16. Write down the problem of asynchronous data transmission? How to solve this Problem using synchronous data transmission? *[WZPDCL Assistant Engineer (CSE) 2019 CMPCT 1152 (ET: KUET)]*
+
+Answer:
+
+    Problems of asynchronous transmission
+    - High overhead. Every character of 5–8 data bits must carry a start bit, one or two stop bits and often a parity bit. So 2–3 extra bits are spent on every character, which can waste 20–30 percent of the capacity.
+    - Low speed and low efficiency, which makes it unsuitable for bulk data such as a file transfer.
+    - Idle gaps of any length are allowed between characters, so the line stays under-used.
+    - The receiver resynchronises on every start bit, so a small clock drift within a long character can still cause a framing error.
+    - No error control beyond a single parity bit, which cannot detect an even number of errors.
+
+    How synchronous transmission solves it
+    - Data is sent as a continuous block or frame of many bytes instead of one character at a time, so start and stop bits per character disappear and the overhead drops to a few bytes for the whole block.
+    - The sender and receiver share a common clock, or the receiver recovers the clock from the data stream using line coding such as Manchester encoding, so timing stays locked for the whole block.
+    - There are no gaps between bytes; the line is used continuously, which raises throughput sharply.
+    - The block carries a strong error check such as CRC covering the whole frame, which is far better than one parity bit per character.
+    - The cost is more complex and more expensive hardware, so asynchronous is still used for slow, bursty inputs such as a keyboard.
+
+## 17. What is data communication? Define Simplex, half duplex and full duplex. *[ICT Ministry Assistant Programmer 2017 CMPCT 1239 (ET: N/A)]*
+
+Answer:
+
+    Data communication
+    - Data communication is the exchange of data between two devices through some form of transmission medium, such as a cable or radio link.
+    - For it to work the devices must be part of a communication system made of hardware and software, and must follow a common protocol.
+    - Its quality is judged by delivery to the right destination, accuracy, timeliness and low jitter.
+
+    Simplex
+    - Data flows in one direction only; one device sends and the other only receives. Example: keyboard to computer, radio broadcast.
+
+    Half duplex
+    - Both devices can send and receive, but only one at a time. The full capacity of the channel goes to whichever side is currently transmitting. Example: walkie-talkie.
+
+    Full duplex
+    - Both devices can send and receive at the same time, using either two separate paths or one path split by frequency. The capacity is shared between the two directions. Example: telephone call, switched Ethernet.
+
+   Simplex, half duplex and full duplex
+   ![The three transmission modes shown as arrows: one-way for simplex, alternating two-way for half duplex, simultaneous two-way for full duplex](images/transmission-modes.webp)
+
+   *Everyday examples fix them in memory: keyboard to computer, walkie-talkie, telephone. (Diagram: GeeksforGeeks, "Transmission Modes in Computer Networks".)*
+
+## 18. ক) Serial ও Parallel Transmission এর মধ্যে পার্থক্য লিখ । *[Bakhrabad Gas Distribution Company Limited Sub Assistant Engineer (CSE) 19.11.2021 (ET: BUET)]*
+
+Answer: In serial transmission the bits of data go one after another over a single line. In parallel transmission a group of bits (for example all 8 bits of a byte) goes at the same moment over several lines, one line for each bit.
+
+(Answered in English, as required for IT topics.)
+
+Serial transmission
+- Only one bit moves on each clock pulse, over one data wire.
+- Inside the computer data is parallel, so the sender changes it into a bit stream (a shift register or UART does this) and the receiver changes it back.
+- Examples: USB, Ethernet, the RS-232 serial port, SATA, PCIe lanes.
+
+Parallel transmission
+- n bits move together on each clock pulse, over n data wires.
+- No conversion is needed, because the data is already in parallel form.
+- Examples: the old printer (Centronics, 25-pin) port, the IDE/PATA hard-disk cable, the data bus inside a CPU.
+
+| Point | Serial transmission | Parallel transmission |
+|---|---|---|
+| Bits per clock pulse | 1 bit | n bits (8 bits of a byte on 8 wires) |
+| Number of data wires | One (so the cable is thin) | One wire per bit (so the cable is thick) |
+| Speed at the same clock rate | Slower | Faster, about n times |
+| Cost | Low | High, more wires and connector pins |
+| Distance | Good for long distance | Only short distance |
+| Skew (bits arriving at different times) | No skew, all bits use the same wire | Skew appears, because each wire has a slightly different delay |
+| Crosstalk (one wire disturbing the next) | Very little | High, many wires run side by side |
+| Converter | Needs parallel-to-serial and serial-to-parallel conversion | No converter needed |
+| Circuit | Simple | More complex |
+| Typical use | USB, Ethernet, SATA, RS-232 | Printer port, IDE, internal CPU bus |
+
+Example: sending the byte `10110010`
+```
+Serial  : 1 data wire, 8 clock pulses
+
+  Sender ==[ 1 0 1 1 0 0 1 0 ]==> Receiver
+             (one bit after another)
+
+Parallel: 8 data wires, 1 clock pulse
+
+  Sender --1--> Receiver   (wire D7)
+         --0-->            (wire D6)
+         --1-->            (wire D5)
+         --1-->            (wire D4)
+         --0-->            (wire D3)
+         --0-->            (wire D2)
+         --1-->            (wire D1)
+         --0-->            (wire D0)
+```
+
+Points to note
+- Parallel looks faster, but at a high clock rate skew and crosstalk get worse, so the clock has to slow down. That is why modern links (USB, SATA, PCIe) moved to fast serial lines.
+- A PCIe x16 slot is still serial: it uses 16 independent serial lanes side by side.
+- Serial transmission can be synchronous or asynchronous; parallel transmission always uses a shared clock or strobe line.
+
+## 19. ৫ খ) Asynchronous ও Synchronous Communication এর সুবিধা ও অসুবিধা গুলো লিখুন। *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+Answer: Synchronous communication is fast and efficient for big blocks of data but needs a shared clock and costs more. Asynchronous communication is simple and cheap and needs no shared clock, but it is slower because every character carries extra start and stop bits.
+
+(Answered in English, as required for IT topics.)
+
+What they mean
+- `Synchronous`: sender and receiver run on the same clock. Data goes as a long block (frame) with sync characters at the start. There is no gap between characters.
+- `Asynchronous`: no common clock. Data goes one character (byte) at a time. Each character has a `start bit` (0) before it and a `stop bit` (1) after it. Gaps between characters can be of any length.
+
+```
+Asynchronous:  [start|8 data bits|stop]  gap  [start|8 data bits|stop]  gap ...
+Synchronous:   [SYNC|SYNC| byte byte byte byte byte ... byte |CRC]
+```
+
+(a) Synchronous communication
+
+Advantages
+- High speed: no start/stop bits and no idle gaps, so almost every bit is real data.
+- Low overhead, so good use of the bandwidth.
+- Good for large blocks of data and real-time data (video, links between computers).
+- Errors can be checked over the whole block (for example with CRC).
+
+Disadvantages
+- Sender and receiver clocks must stay in step. This needs extra clock circuits, so the hardware is complex and costly.
+- If the clocks drift, the whole block can be lost and must be sent again.
+- The receiver must wait for synchronization before data starts, which adds start-up delay.
+- Not suitable for data that comes in small, irregular bursts.
+
+(b) Asynchronous communication
+
+Advantages
+- Simple and cheap: no shared clock line is needed.
+- Each character is in step by itself, so a timing error damages only one character.
+- Good for data that comes at random times, like key presses.
+- Easy to set up (for example the serial port / UART, keyboard, mouse).
+
+Disadvantages
+- Slow: each 8-bit character needs at least 10 bits (1 start + 8 data + 1 stop), so about 20% is overhead.
+- Gaps between characters waste line time.
+- Not good for large blocks of data or high-speed links.
+
+| Point | Synchronous | Asynchronous |
+|---|---|---|
+| Clock | Shared | Not shared |
+| Unit of data | Block / frame | One character |
+| Start/stop bits | No | Yes |
+| Speed | High | Low |
+| Cost and complexity | High | Low |
+| Example | Ethernet, links between computers | Keyboard, RS-232 serial port |
+
+Points to note
+- Overhead example: sending 1 byte asynchronously needs 10 bits, so the efficiency is 8/10 = 80%.
+- Do not confuse these with simplex/half-duplex/full-duplex. Those are about the direction of flow, not timing.
+
+## 20. 5(a) Distinguish between baseband and broadband transmission. *[BPSC (Ministry) Assistant Maintenance Engineer 2022 (ET: BPSC)]*
+
+Answer: In baseband transmission the whole bandwidth of the cable carries one digital signal at a time, without a carrier wave. In broadband transmission the bandwidth is divided into many frequency channels, and many analog (modulated) signals travel at the same time.
+
+Baseband transmission
+- The signal is sent in its original form (no modulation), usually as digital pulses.
+- One signal uses the full capacity of the medium at one time.
+- Many users share it by taking turns (`TDM`, time division multiplexing).
+- Example: Ethernet LAN (`10BASE-T`, `100BASE-TX`; "BASE" means baseband).
+
+Broadband transmission
+- The data is put on carrier waves (modulation). Each carrier has its own frequency band.
+- Many signals travel at the same time on different frequencies (`FDM`, frequency division multiplexing).
+- Example: cable TV, cable internet (DOCSIS), ADSL.
+
+```
+Baseband  : |=========== one signal uses the whole channel ===========|
+
+Broadband : |-- ch 1 --|-- ch 2 --|-- ch 3 --|-- ch 4 --|-- ch 5 --|
+              (TV)       (TV)      (data up) (data down) (voice)
+```
+
+| Point | Baseband | Broadband |
+|---|---|---|
+| Signal type | Digital | Analog (modulated carrier) |
+| Use of bandwidth | Whole bandwidth for one signal | Bandwidth split into many channels |
+| Signals at a time | One | Many, at the same time |
+| Multiplexing | TDM | FDM |
+| Modulation | Not needed | Needed (modem) |
+| Direction | Usually bidirectional on the same medium | Usually unidirectional per channel (separate bands for up and down) |
+| Distance | Short, the signal weakens quickly | Long, can use amplifiers |
+| Signal regeneration | Repeaters | Amplifiers |
+| Typical media | Twisted pair, coaxial cable | Coaxial cable, optical fiber, radio |
+| Example | Ethernet LAN | Cable TV, cable or DSL internet |
+
+Points to note
+- The TDM-with-baseband and FDM-with-broadband pairing is the textbook rule; real systems can mix them.
+- The word "BASE" in `10BASE-T` means baseband; "BROAD" in `10BROAD36` means broadband.
+- Do not confuse "broadband" here (a signalling method) with "broadband internet" in daily speech (any fast internet connection).
+
+## 21. A network administrator is replacing a hub-based LAN with a switch-based LAN. Explain the differences between half-duplex and full-duplex communication and discuss how the change affects network performance. *[Combined Bank Assistant Database Administrator 08.05.2026]*
+
+Answer: In half-duplex, a device can send or receive, but not both at the same time; in full-duplex, it sends and receives at the same time. A hub forces half-duplex in one shared collision domain, while a switch gives each port its own collision domain and full-duplex, so replacing the hub with a switch removes collisions and raises throughput a lot.
+
+Half-duplex vs full-duplex
+
+| Point | Half-duplex | Full-duplex |
+|---|---|---|
+| Direction | Both ways, but one at a time | Both ways at the same time |
+| Example | Walkie-talkie | Telephone call |
+| Collisions | Possible on a shared medium | No collisions |
+| Access control | Needs `CSMA/CD` (listen, send, back off on collision) | `CSMA/CD` is turned off |
+| Bandwidth (100 Mbps link) | Up to 100 Mbps total, shared | 100 Mbps each way (200 Mbps total) |
+| Used by | Hub, old shared Ethernet | Switch port with one device |
+
+Hub-based LAN
+
+```
+   PC1   PC2   PC3   PC4
+    |     |     |     |
+   +-----------------------+
+   |          HUB          |   one collision domain
+   +-----------------------+   (all ports share 100 Mbps, half-duplex)
+```
+
+- A hub is a Layer 1 repeater. It copies every bit to every port.
+- All devices share one collision domain and the same bandwidth. Only one can talk at a time.
+- When two talk together, a collision happens; both wait a random time (CSMA/CD back-off) and resend.
+
+Switch-based LAN
+
+```
+   PC1   PC2   PC3   PC4
+    |     |     |     |
+   +-----------------------+
+   |        SWITCH         |   each port = its own collision domain
+   +-----------------------+   (full-duplex, dedicated 100 Mbps per port)
+```
+
+- A switch is a Layer 2 device. It learns MAC addresses and sends a frame only to the port of the destination.
+- Each port is its own collision domain (`microsegmentation`). With one device per port, the link runs full-duplex.
+
+How the change affects performance
+- No collisions: no wasted time on retransmissions and back-off.
+- More bandwidth: each device gets the full port speed, and twice that in full-duplex. Many pairs of devices can talk at the same time.
+- Lower and steadier delay (latency), which helps voice and video.
+- Better security: other PCs no longer see every frame, as they did with a hub.
+- Note: broadcasts still reach all ports, because a switch is one broadcast domain. VLANs or routers are needed to split broadcast domains.
+
+Points to note
+- A duplex mismatch (one end full, other half) causes many errors and slow speed; set both ends to auto-negotiate or to the same setting.
+- A hub port can never run full-duplex.
+
+## 22. ১. খ) 8-bitএর Serial ও Parallel Transmission এর diagram আঁক। *[Bakhrabad Gas Distribution Company Limited Sub Assistant Engineer (CSE) 19.11.2021 (ET: BUET)]*
+
+Answer: In 8-bit serial transmission the 8 bits go one after another on one data line, so it takes 8 clock pulses. In 8-bit parallel transmission the 8 bits go together on 8 data lines, so it takes 1 clock pulse.
+
+(Answered in English, as required for IT topics.)
+
+We send the 8-bit data `10110010` in both diagrams. D7 is the leftmost bit (MSB) and D0 is the rightmost bit (LSB).
+
+| Bit | D7 | D6 | D5 | D4 | D3 | D2 | D1 | D0 |
+|---|---|---|---|---|---|---|---|---|
+| Value | 1 | 0 | 1 | 1 | 0 | 0 | 1 | 0 |
+
+(a) Serial transmission: 1 data line, 8 clock pulses
+```
+ +--------+                 one data line                  +----------+
+ |        |                                                |          |
+ | Sender |===[ 1  0  1  1  0  0  1  0 ]==================>| Receiver |
+ |        |    D7 D6 D5 D4 D3 D2 D1 D0                     |          |
+ |        |                         (D0 goes first)        |          |
+ |        |------------------ ground --------------------->|          |
+ +--------+                                                +----------+
+
+ Clock pulse :  1    2    3    4    5    6    7    8
+ Bit sent    :  D0   D1   D2   D3   D4   D5   D6   D7
+ Value       :  0    1    0    0    1    1    0    1
+```
+
+(b) Parallel transmission: 8 data lines, 1 clock pulse
+```
+ +--------+                          +----------+
+ |        |--- D7 = 1 -------------->|          |
+ |        |--- D6 = 0 -------------->|          |
+ |        |--- D5 = 1 -------------->|          |
+ | Sender |--- D4 = 1 -------------->| Receiver |
+ |        |--- D3 = 0 -------------->|          |
+ |        |--- D2 = 0 -------------->|          |
+ |        |--- D1 = 1 -------------->|          |
+ |        |--- D0 = 0 -------------->|          |
+ |        |--- clock / strobe ------>|          |
+ |        |--- ground -------------->|          |
+ +--------+                          +----------+
+
+ Clock pulse 1 : all 8 bits move together
+```
+
+Points to note
+- Serial ports (UART, RS-232) send the LSB (D0) first. Some other serial links send the MSB first.
+- In asynchronous serial transmission a start bit (0) is added before the 8 bits and a stop bit (1) after them, so 10 bits are sent for one byte.
+- Label the number of lines and the number of clock pulses in the figure. These two things show the difference between the two methods.
+
+# Network Address Translation (NAT) (19)
+
+## NAT & PAT (15)
 
 ### 1. What is Port Address Translation (PAT) and how does it work? *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
@@ -14594,9 +17314,60 @@ Translation table structure
 
    *Trace one packet across the box in each direction and the whole idea becomes obvious: out goes private→public, back comes public→private, with the table as the memory in between. (Diagram: GeeksforGeeks, "Network Address Translation (NAT)".)*
 
+### 15. What is NAT? Why we used it and how NAT translate? *[Combined 3 Bank AE (IT)/ AHME/ SO 24.12.2021 (ET: ANZA)]*
+
+Answer: NAT (Network Address Translation) is a method in which a router changes the private IP address in a packet into a public IP address (and back) when the packet moves between a private network and the internet. We use it mainly to save public IPv4 addresses and to hide the inside network. The router does this with a NAT translation table.
+
+In simple words
+- Computers in an office use private addresses such as `192.168.1.10`. These addresses cannot travel on the internet.
+- The router has one (or a few) public addresses given by the ISP.
+- NAT swaps the private address for the public one on the way out, and swaps it back on the way in.
+
+```text
+ Inside (private)                 NAT router                  Outside (internet)
+ PC1 192.168.1.10 --\        inside      outside
+ PC2 192.168.1.11 ----> [ 192.168.1.1 | 103.10.20.5 ] ------>  Server 142.250.4.100
+ PC3 192.168.1.12 --/
+```
+
+Why we use NAT
+- Save IPv4 addresses: there are not enough public IPv4 addresses. With NAT, a whole office shares one public address.
+- Security and privacy: outside hosts see only the router's public address. Inside addresses stay hidden, and outside hosts cannot start a connection to an inside PC unless a rule allows it.
+- Easy change of ISP: only the router's public address changes. Inside addresses stay the same.
+- Lets private address ranges (`10.0.0.0/8`, `172.16.0.0/12`, `192.168.0.0/16`) reach the internet.
+
+How NAT translates (step by step, with PAT)
+- PC1 (`192.168.1.10`, port `5000`) sends a packet to a web server `142.250.4.100:80`.
+- The router replaces the source address with its public address and, if needed, a new port: `103.10.20.5:1024`.
+- It writes this mapping in the NAT table.
+- The server replies to `103.10.20.5:1024`.
+- The router looks up `1024` in the table, changes the destination back to `192.168.1.10:5000`, and sends it to PC1.
+
+NAT table
+
+| Inside local (private) | Inside global (public) | Outside (destination) |
+|---|---|---|
+| `192.168.1.10:5000` | `103.10.20.5:1024` | `142.250.4.100:80` |
+| `192.168.1.11:5000` | `103.10.20.5:1025` | `142.250.4.100:80` |
+
+The port numbers let the router tell the two PCs apart, even though both use the same public address.
+
+Types of NAT
+
+| Type | Mapping | Use |
+|---|---|---|
+| Static NAT | One private address to one fixed public address | A server inside that must be reached from outside |
+| Dynamic NAT | Private addresses get a free public address from a pool | When there are several public addresses |
+| PAT (NAT overload) | Many private addresses share one public address, told apart by port number | Home and office routers (most common) |
+
+Points to note
+- Inside local = the host's private address. Inside global = the public address that represents it outside.
+- For outgoing traffic the router routes first and then translates. For incoming traffic it translates first and then routes.
+- NAT is not a full firewall, and it can break protocols that carry IP addresses inside the data (some VoIP, IPsec). IPv6 has enough addresses, so it does not need NAT for address saving.
+
 ## Off-topic (English/GK/math) (4)
 
-### 1. Prove that n^2 < 2^n, for all natural number n \ge 5. *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 CMPCT 398 (ET: JOCL)]*
+### 1. Prove that n^2 < 2^n, for all natural number n \ge 5. *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 CMPCT 398 (ET: JOCL)], [BPDB Assistant Engineer (ICT) 10.05.2024 (ET: BUET)]*
 
 Answer:
    We prove the inequality $n^2 < 2^n$ for all natural numbers $n \ge 5$ by Mathematical Induction.
@@ -14685,560 +17456,7 @@ Answer: (এটি আন্তর্জাতিক বিষয়াবলি
    - বিপরীত জোট ছিল **ওয়ারশ প্যাক্ট (১৯৫৫–১৯৯১)**।
    - বাংলাদেশ ন্যাটোর সদস্য নয়; বাংলাদেশ **জোটনিরপেক্ষ আন্দোলনের (NAM)** সদস্য।
 
-# Communication System & Transmission Modes (17)
-
-## 1. What is a communication system? Describe the different types of transmission modes with examples. *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
-
-Answer:
-
-   Communication system
-   - A communication system is the set of hardware, software and medium that carries a message from a source to a destination in a form the destination can understand.
-   - Its job is to move information reliably, so it must also handle coding, signalling and error control, not just carry the signal.
-
-   Transmission modes — direction of flow
-
-   Simplex
-   - Data flows in one direction only. One device only sends, the other only receives.
-   - Example: keyboard to computer, computer to monitor, radio and television broadcast.
-
-   Half duplex
-   - Both devices can send and receive, but only one at a time. The whole channel capacity is given to whichever side is transmitting.
-   - Example: walkie-talkie, CB radio, a hub-based Ethernet segment.
-
-   Full duplex
-   - Both devices can send and receive at the same time. The link is either two separate paths or one path divided by frequency.
-   - Example: telephone call, modern switched Ethernet, mobile phone conversation.
-
-| Point | Simplex | Half duplex | Full duplex |
-|---|---|---|---|
-| Direction | One way | Two way, one at a time | Two way, at the same time |
-| Channel use | Full capacity, one way | Full capacity, alternating | Capacity shared between two directions |
-| Performance | Lowest | Medium | Highest |
-| Example | Keyboard to CPU | Walkie-talkie | Telephone |
-
-   The three transmission modes
-   ![Simplex, half-duplex and full-duplex transmission drawn as arrows between two devices: one arrow in a single direction, two arrows that take turns, and two arrows running at the same time](images/transmission-modes.webp)
-
-   *Simplex is a one-way street, half-duplex is a one-lane bridge taking turns, and full-duplex is a two-lane road with traffic in both directions at once. (Diagram: GeeksforGeeks, "Transmission Modes in Computer Networks".)*
-
-## 2. How many types of modes are used in data transferring through networks? Briefly explain those modes. Differentiate between TCP vs UDP. *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 338 (ET: BIBM)]*
-
-Answer:
-
-   Transmission modes are classified in two ways.
-
-   By direction of flow — three types
-   - Simplex — one direction only, such as keyboard to computer.
-   - Half duplex — both directions but one at a time, such as a walkie-talkie.
-   - Full duplex — both directions at the same time, such as a telephone call.
-
-   By number of wires used — two types
-   - Serial — bits are sent one after another on a single line. Cheap and suitable for long distance; used by USB, Ethernet and RS-232.
-   - Parallel — several bits are sent at once on separate lines. Fast but expensive and limited to short distance because of skew and crosstalk; used by the old printer port.
-
-   TCP vs UDP
-
-| Point | TCP | UDP |
-|---|---|---|
-| Connection | Connection oriented, three-way handshake first | Connectionless, sends immediately |
-| Reliability | Reliable — acknowledgement and retransmission | Unreliable — no acknowledgement, no retransmission |
-| Ordering | Delivers data in order using sequence numbers | No ordering, packets may arrive out of order |
-| Flow and congestion control | Yes, both | No |
-| Header size | 20 bytes minimum | 8 bytes |
-| Speed | Slower because of the extra control | Faster, very low overhead |
-| Use | Web, email, file transfer, bank transaction | Video streaming, VoIP, online games, DNS |
-
-## 3. What is the difference between Synchronous and Asynchronous transmission? *[CAAB Assistant Maintenance Engineer (AME) 2022 CMPCT 723 (ET: N/A)], [RAKUB Assistant Network System Engineer 03.11.2023 CMPCT 550 (ET: BIBM)]*
-
-Answer:
-
-| Point | Asynchronous transmission | Synchronous transmission |
-|---|---|---|
-| Unit sent | One character or byte at a time | A continuous block or frame of many bytes |
-| Framing | Each character carries a start bit and one or two stop bits | The block is framed by sync characters or a flag, no per-character bits |
-| Clock | No common clock, the receiver resynchronises on each start bit | Sender and receiver share a common clock, or the clock is recovered from the data |
-| Gap between units | Gaps are allowed and may be of any length | No gaps, the stream is continuous |
-| Overhead | High, about 2–3 extra bits for every 5–8 data bits | Low, a few bytes for a whole block |
-| Speed and efficiency | Slower, less efficient | Faster, much more efficient for bulk data |
-| Cost | Cheap and simple | More complex hardware |
-| Example | Keyboard input, RS-232 serial port | Ethernet frames, SONET/SDH, disk and memory transfers |
-
-## 4. (b) Name and define five components of Data communication system with necessary diagram. *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CMPCT 487 (ET: N/A)]*
-
-Answer:
-
-```
-      THE FIVE COMPONENTS OF A DATA COMMUNICATION SYSTEM
-
-                         4. MESSAGE (the data)
-                                |
-                                v
-      +-----------+   3. Transmission medium   +-----------+
-      | 1. SENDER |--------------------------->| 2. RECEIVER|
-      +-----------+                            +-----------+
-            ^                                        ^
-            |                                        |
-            +------- 5. PROTOCOL (agreed rules) -----+
-
-      1. Sender   - the device that originates the message
-      2. Receiver - the device the message is meant for
-      3. Medium   - the physical path (cable, fibre, radio)
-      4. Message  - the information itself
-      5. Protocol - the rules BOTH sides agree to follow;
-                    without it the two devices are connected
-                    but cannot understand each other
-```
-
-   - Message — the information to be communicated. It may be text, number, image, audio or video.
-   - Sender — the device that creates and sends the message, such as a computer, phone or camera.
-   - Receiver — the device that accepts the message, such as a computer, printer or television.
-   - Transmission medium — the physical path the message travels on. It may be guided such as twisted pair, coaxial cable or optical fibre, or unguided such as radio, microwave or infrared.
-   - Protocol — the set of rules both sides agree on. Without a common protocol two connected devices still cannot understand each other, in the same way that two people speaking different languages cannot talk.
-
-   The five components
-   ![The five components of a data communication system — message, sender, receiver, transmission medium and protocol — drawn as a sender and receiver joined by a medium carrying a message under an agreed protocol](images/data-communication-components.png)
-
-   *Remember all five, because the protocol is the one candidates forget: without an agreed set of rules the other four are useless. (Diagram: GeeksforGeeks, "Components of Data Communication System".)*
-
-## 5. (a) Differentiate between half-duplex and full duplex transmission. *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CMPCT 489 (ET: N/A)]*
-
-Answer:
-
-| Point | Half duplex | Full duplex |
-|---|---|---|
-| Direction | Both directions, but only one at a time | Both directions at the same time |
-| Channel capacity | Whole capacity goes to the side that is transmitting | Capacity is split between the two directions |
-| Waiting | A device must wait for the other to finish | No waiting |
-| Performance | Lower throughput | Roughly double the throughput |
-| Collision | Possible, so CSMA/CD or a turn-taking rule is needed | No collision on a switched link |
-| Implementation | One shared path | Two separate paths, or one path split by frequency |
-| Example | Walkie-talkie, hub-based Ethernet | Telephone, switched Ethernet |
-
-   - Short version: half duplex is a one-lane bridge where cars take turns; full duplex is a two-lane road where both directions move together.
-
-## 6. (গ) উদাহরণসহ Simplex, half-duplex এবং duplex কমিউনিকেশন সিস্টেমের পার্থক্য লিখুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 628 (ET: N/A)]*
-
-Answer:
-
-| Point | Simplex | Half duplex | Full duplex |
-|---|---|---|---|
-| Direction of data | One way only | Two way, one at a time | Two way, simultaneously |
-| Roles | One device is always the sender, the other always the receiver | Both devices act as sender and receiver by turns | Both act as sender and receiver together |
-| Channel capacity | Whole capacity used in one direction | Whole capacity used by the active side | Capacity shared by both directions |
-| Throughput | Lowest | Medium | Highest |
-| Example | Keyboard to CPU, TV and radio broadcast, printer | Walkie-talkie, CB radio, hub-based Ethernet | Telephone call, mobile call, switched Ethernet |
-
-   - Note on terminology: duplex means two-way. Half duplex is two-way but alternating; full duplex is two-way at the same time. When a question says only duplex, it normally means full duplex.
-
-   তিন ধরনের মোড
-   ![Simplex, half-duplex and full-duplex communication shown as directional arrows between two devices](images/transmission-modes.webp)
-
-   *সিমপ্লেক্স — কেবল একদিকে (টিভি সম্প্রচার); হাফ-ডুপ্লেক্স — দুদিকে, তবে পালা করে (ওয়াকিটকি); ফুল-ডুপ্লেক্স — একই সঙ্গে দুদিকে (টেলিফোন)। (Diagram: GeeksforGeeks, "Transmission Modes in Computer Networks".)*
-
-## 7. (ক) Data Communication System এর পাঁচটি প্রধান Component এর চিত্রসহকারে বর্ণনা দিন। *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 CMPCT 704 (ET: N/A)]*
-
-Answer:
-
-```
-      +----------+      Message      +----------------------+
-      |  SENDER  |------------------>| Transmission medium  |
-      +----------+                   +----------------------+
-            ^                                   |
-            |                                   |  Message
-            |                                   v
-            |                            +------------+
-            |                            |  RECEIVER  |
-            |                            +------------+
-            |                                   ^
-            |                                   |
-            +---- PROTOCOL : rules followed ----+
-                      by BOTH sides
-
-      The protocol is not a device - it is the agreement that
-      makes the exchange meaningful. Two machines on the same
-      wire with different protocols cannot communicate at all.
-```
-
-    - Message — the information itself. It may be text, numbers, pictures, audio or video.
-    - Sender — the device that creates the message and puts it on the medium.
-    - Receiver — the device that takes the message off the medium and uses it.
-    - Transmission medium — the physical channel between them. Guided media are twisted pair, coaxial cable and optical fibre; unguided media are radio wave, microwave and infrared.
-    - Protocol — the common set of rules. It fixes the syntax (format of the data), the semantics (meaning of each field) and the timing (when and how fast to send). Two devices connected by a wire still cannot communicate if they do not follow the same protocol.
-
-   পাঁচটি উপাদান
-   ![The five components of a data communication system: message, sender, receiver, transmission medium and protocol](images/data-communication-components.png)
-
-   *বার্তা, প্রেরক, প্রাপক, মাধ্যম ও প্রোটোকল — এই পাঁচটির একটি বাদ গেলেই যোগাযোগ সম্ভব নয়। (Diagram: GeeksforGeeks, "Components of Data Communication System".)*
-
-## 8. (খ) Data Communication কত প্রকার? উদাহরণসহ সংক্ষিপ্ত বর্ণনা দিন। *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 CMPCT 704 (ET: N/A)]*
-
-Answer: (Answered in English, as required for IT topics.) Data communication is classified in **two** different ways, and the exam usually wants both.
-
-   A. By the **direction** of data flow — three types
-
-| Type | Direction | Picture | Example |
-|---|---|---|---|
-| **Simplex** | one way only | `A ----> B` | keyboard to CPU, monitor, radio and TV broadcast |
-| **Half duplex** | both ways, but one at a time | `A <---> B` (take turns) | walkie-talkie, old coaxial Ethernet with a hub |
-| **Full duplex** | both ways at the same time | `A <===> B` (two channels) | telephone call, modern switched Ethernet |
-
-   - **Simplex** — the receiver can never reply, not even to acknowledge. The whole capacity of the link is used in the one direction. Cheapest and simplest.
-   - **Half duplex** — both ends can send, but they must take turns on one shared channel. Capacity is shared, and turn-taking adds delay. A collision rule such as CSMA/CD is needed.
-   - **Full duplex** — separate channels (or the bandwidth split in two), so both ends talk at once. Fastest, but needs more hardware and more bandwidth.
-
-   B. By the **way bits are placed on the line** — two types
-
-| Type | How | Speed | Distance | Cost | Example |
-|---|---|---|---|---|---|
-| **Serial** | one bit at a time on a single line | slower per line, but can be clocked very fast | good for long distance | cheap (one wire pair) | USB, Ethernet, RS-232 |
-| **Parallel** | several bits at once on parallel lines | fast | short distance only | costly (n wires) | old printer port, internal system bus |
-
-   - **Serial** is further split into:
-     - **Asynchronous** — each character is sent on its own with a start bit and a stop bit; no shared clock. Simple and cheap, but the extra bits are overhead. Example: RS-232 keyboard input.
-     - **Synchronous** — a continuous block of bits is sent with the sender and receiver locked to the same clock. No start/stop overhead, so it is much faster. Example: Ethernet, SONET.
-   - **Parallel** is fast over a few centimetres but suffers from **skew** (bits of the same group arriving at slightly different times) and crosstalk over distance, which is why long links are all serial today.
-
-   Points to note
-   - "Data communication কত প্রকার" has two valid answers depending on the basis: **3** by direction, **2** by bit placement. Write both bases and you cannot lose marks.
-   - Simplex is not the same as half duplex — in simplex the receiver has no transmitter at all.
-
-## 9. Write down the Data Communication elements. *[BARI Assistant Maintenance Engineer 26.08.2022 CMPCT 702 (ET: N/A)]*
-
-   Answer: A data communication system has **five** elements.
-
-   | # | Element | What it is |
-   |---|---|---|
-   | 1 | **Message** | The information being exchanged — text, number, image, audio or video |
-   | 2 | **Sender** | The device that sends the message — computer, phone, sensor |
-   | 3 | **Receiver** | The device the message is for — computer, printer, server |
-   | 4 | **Transmission medium** | The physical path — twisted pair, coaxial, fibre, radio |
-   | 5 | **Protocol** | The agreed rules both sides follow |
-
-   ```
-                         MESSAGE (the data)
-                              |
-                              v
-      +----------+   TRANSMISSION MEDIUM   +------------+
-      |  SENDER  |------------------------>|  RECEIVER  |
-      +----------+                         +------------+
-            ^                                     ^
-            |                                     |
-            +---------- PROTOCOL -----------------+
-                   (rules followed by BOTH)
-   ```
-
-   **Why the protocol is listed as an element at all**
-   ```
-      Without an agreed protocol the two devices are
-      physically connected but cannot understand each other -
-      like two people on a phone line speaking different
-      languages.
-
-      A protocol has THREE parts :
-
-         SYNTAX    - the FORMAT : which bits mean what,
-                     in what order
-         SEMANTICS - the MEANING of each field, and what
-                     action to take
-         TIMING    - WHEN data may be sent, and HOW FAST
-   ```
-
-   The five characteristics a good system must have
-
-   | Characteristic | Meaning |
-   |---|---|
-   | **Delivery** | The data reaches the correct destination |
-   | **Accuracy** | It arrives without alteration |
-   | **Timeliness** | It arrives in time to be useful — critical for live audio and video |
-   | **Jitter** | Uneven delay between packets stays small |
-
-   Points to note
-   - Some books list only **three** elements — sender, receiver and medium — treating the message and protocol as given. The **five-element** list is the standard exam answer; mention the three-element version in one line if you wish.
-   - The medium is the only **physical** element; the protocol is the only purely **logical** one.
-
-## 10. Describe the data communication system with necessary diagram. *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 679 (ET: N/A)]*
-
-Answer:
-
-   A data communication system is an arrangement of hardware and software that exchanges data between two devices through a transmission medium. Its effectiveness is judged by four things — delivery to the correct destination, accuracy, timeliness, and low jitter.
-
-```
-      +-------------+     +-------------+     +------------------+
-      |   SOURCE    |---->| TRANSMITTER |---->| TRANSMISSION     |
-      | (computer)  |     | (modem/NIC) |     | MEDIUM           |
-      +-------------+     +-------------+     | (cable / radio)  |
-                                              +------------------+
-                                                       |
-                                                       v
-      +-------------+     +-------------+     +------------------+
-      | DESTINATION |<----|  RECEIVER   |<----|                  |
-      | (computer)  |     | (modem/NIC) |     |                  |
-      +-------------+     +-------------+     +------------------+
-
-      The transmitter converts the data into signals the medium
-      can carry; the receiver converts them back.
-```
-
-   - Source — produces the data to be sent.
-   - Transmitter — converts the data into a signal that suits the medium, for example a modem turning bits into an analog signal.
-   - Transmission medium — the physical path, guided (twisted pair, coaxial, fibre) or unguided (radio, microwave, satellite).
-   - Receiver — converts the received signal back into data.
-   - Destination — takes the data and uses it.
-   - The five components in the standard five-part answer are message, sender, receiver, medium and protocol; the block model above shows how they are connected in practice.
-
-   The system drawn out
-   ![A data communication system showing the message travelling from sender to receiver across a transmission medium, governed by a protocol understood by both ends](images/data-communication-components.png)
-
-   *Message, sender, receiver, medium, protocol — five parts, and the diagram is worth as many marks as the description. (Diagram: GeeksforGeeks, "Components of Data Communication System".)*
-
-## 11. Briefly mention the main रणनीति impairments in telecommunication channel. Considering these impairments explain which communication is better between analog and digital communication systems? *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CMPCT 674 (ET: N/A)]*
-
-Answer:
-
-   Main transmission impairments
-
-   Attenuation
-   - Loss of signal strength as the signal travels through the medium, because energy is absorbed by the medium and converted to heat. It is measured in decibels.
-   - Remedy: amplifiers for analog, repeaters for digital.
-
-   Distortion
-   - Change in the shape of the signal. A composite signal has many frequency components and each travels at a slightly different speed, so they arrive with different delays and the received waveform no longer matches the sent one.
-   - This spreads the pulses and causes intersymbol interference. Remedy: equalisation and limiting the bandwidth.
-
-   Noise
-   - Unwanted energy added to the signal. Types are thermal noise from random electron motion, induced noise from motors and appliances, crosstalk from a neighbouring wire, and impulse noise from lightning or power spikes.
-   - Measured as signal-to-noise ratio (SNR). Remedy: shielding, twisting, better SNR and error-correcting codes.
-
-   Which is better — digital
-
-   - An amplifier boosts the analog signal and the accumulated noise together. After several hops the noise is amplified so many times that the signal becomes unusable, and the damage is permanent.
-   - A digital repeater does not amplify; it decides whether the incoming voltage is a 0 or a 1 and generates a brand new clean pulse. So noise picked up on one hop is removed and does not accumulate.
-   - Digital also allows error detection and correction with CRC and Hamming code, encryption, compression and multiplexing, none of which is easy in analog.
-   - Conclusion: because of attenuation, distortion and noise, digital communication is better for long distance and for reliable data, which is why the whole telecom network has moved to digital.
-
-## 12. Define full duplex with an example. *[CAAB Assistant Programmer (AP) 2022 CMPCT 726 (ET: N/A)]*
-
-   Answer: **Full duplex** is a transmission mode in which **both devices can send and receive at the same time**. The link carries traffic in both directions simultaneously.
-
-   ```
-      FULL DUPLEX
-
-         A  <================>  B
-            both directions at once
-
-      A can talk while B is talking, and both are heard.
-   ```
-
-   **Example: a telephone call**
-   - Both people can speak and listen at the same moment. Neither has to wait for the other to finish — that is exactly what full duplex means.
-   - Other examples: **modern Ethernet with a switch**, mobile phone calls, video calls.
-
-   How it is achieved
-   ```
-      1. TWO SEPARATE PATHS - one wire pair for each direction.
-         This is how switched Ethernet works : a UTP cable has
-         four pairs, and full-duplex Ethernet dedicates one
-         pair to transmit and another to receive.
-
-      2. ONE PATH, SPLIT BY FREQUENCY - the channel's capacity
-         is divided between the two directions.
-   ```
-
-   **The three transmission modes compared**
-
-   | Mode | Direction | At the same time? | Example |
-   |---|---|---|---|
-   | **Simplex** | One way only | — | Keyboard → computer, TV broadcast, a mouse |
-   | **Half duplex** | Both ways, but **one at a time** | **No** | **Walkie-talkie**, old Ethernet with a hub |
-   | **Full duplex** | Both ways | **Yes** | **Telephone**, switched Ethernet |
-
-   ```
-      SIMPLEX        A  ================>  B
-
-      HALF DUPLEX    A  <===============>  B
-                     but only one direction at any moment
-
-      FULL DUPLEX    A  <===============>  B
-                     both directions at the same moment
-   ```
-
-   Points to note
-   - Replacing a **hub** with a **switch** is what turned Ethernet from half duplex into full duplex — and it doubled the effective throughput while removing collisions entirely.
-   - "Duplex" on its own usually means **full** duplex. The walkie-talkie is the classic half-duplex example and appears in almost every exam on this topic.
-
-## 13. Which communication mode use serial communication? (a) Duplex (b) Half Duplex (c) Simplex (d) All *[BCC Assistant Programmer 12.02.2021 CMPCT 812 (ET: BUET)]*
-
-   Answer: **(d) All**
-
-   Why
-   ```
-      SERIAL communication means sending ONE BIT AT A TIME over
-      a single line. That is a statement about HOW the bits are
-      placed on the wire.
-
-      SIMPLEX, HALF DUPLEX and FULL DUPLEX are statements about
-      DIRECTION - who may send, and when.
-
-      The two ideas are INDEPENDENT. Every direction mode can
-      be, and is, implemented serially.
-   ```
-
-   The two classifications are separate
-
-   | Classification | Asks | Values |
-   |---|---|---|
-   | **Serial vs parallel** | **How** are the bits sent? | One bit at a time, or several at once |
-   | **Simplex / half / full duplex** | **Which direction**, and when? | One way, alternating, or both at once |
-
-   Serial examples of each mode
-   ```
-      SIMPLEX serial      :  a serial keyboard, a sensor feed
-      HALF DUPLEX serial  :  RS-485, a walkie-talkie
-      FULL DUPLEX serial  :  RS-232 (separate Tx and Rx lines),
-                             switched Ethernet, USB
-   ```
-
-   **Serial versus parallel**
-
-   | Point | Serial | Parallel |
-   |---|---|---|
-   | Bits at a time | **One** | Several (8, 16, 32) |
-   | Wires needed | Few | Many |
-   | Cost over distance | **Low** | High |
-   | Long-distance use | **Yes** | No |
-   | Problem at high speed | — | **Crosstalk and clock skew** between wires |
-   | Examples | USB, Ethernet, SATA, RS-232 | Old printer ports, PATA, internal buses |
-
-   ```
-      Why nearly everything is SERIAL today :
-
-      In a parallel cable the bits must arrive together. At
-      high speed, tiny differences in wire length make them
-      arrive at slightly different times - CLOCK SKEW - and
-      neighbouring wires interfere with each other.
-
-      Serial has none of that, so it can be clocked far
-      faster. SATA replaced PATA and USB replaced the
-      parallel port for exactly this reason.
-   ```
-
-   Points to note
-   - The question is really testing whether you see that these are **two independent properties**. Any of the three direction modes can be serial, so the answer is **all**.
-   - A useful fact for MCQs: **serial is slower per clock but far faster overall**, because it can be clocked so much higher.
-
-## 14. (c) Illustrate a communication model in simplified form. *[BPSC Assistant Maintenance Engineer (ICT) 2020 CMPCT 1027-1028 (ET: N/A)]*
-
-Answer:
-
-```
-      +--------+    +-------------+    +--------------+    +----------+    +-------------+
-      | SOURCE |--->| TRANSMITTER |--->| TRANSMISSION |--->| RECEIVER |--->| DESTINATION |
-      |        |    |             |    |    SYSTEM    |    |          |    |             |
-      +--------+    +-------------+    +--------------+    +----------+    +-------------+
-
-      The five blocks of a data communication model.
-      Source and destination are the end devices; the
-      transmitter and receiver convert between data and signals.
-```
-
-    - Source — generates the data to be transmitted, for example a computer or a telephone.
-    - Transmitter — encodes and converts the data into a signal suitable for the medium, for example a modem converting a bit stream into an analog signal.
-    - Transmission system — the medium and any intermediate equipment, from a single cable up to a complex network.
-    - Receiver — converts the received signal back into a form the destination can handle, for example a modem converting the analog signal back to bits.
-    - Destination — accepts the incoming data and uses it.
-    - The simplified form is often written as: Source → Transmitter → Channel → Receiver → Destination, with noise acting on the channel.
-
-## 15. (a) Draw a general model of communication system. Discuss different modes of communications. *[BPSC Assistant Programmer (ICT) 2019 CMPCT 1141-1142 (ET: N/A)]*
-
-Answer:
-
-```
-      +--------+    +--------------------+    +------------+
-      | SOURCE |--->|    TRANSMITTER     |--->|  CHANNEL   |
-      |        |    | encoder/modulator  |    | (medium)   |
-      +--------+    +--------------------+    +------------+
-                                                     ^
-                                                     |
-                                              +-------------+
-                                              |    NOISE    |
-                                              +-------------+
-                                                     |
-                                                     v
-      +-------------+    +--------------------+    +------------+
-      | DESTINATION |<---|     RECEIVER       |<---|            |
-      |             |    | demodulator/decoder|    |            |
-      +-------------+    +--------------------+    +------------+
-
-      NOISE enters at the channel. Everything the receiver does -
-      filtering, equalising, error correction - exists to undo
-      what the noise did.
-```
-
-    Modes of communication
-
-    By direction
-    - Simplex — one direction only. Example: television broadcast.
-    - Half duplex — both directions but alternately. Example: walkie-talkie.
-    - Full duplex — both directions at once. Example: telephone.
-
-    By how bits are placed on the line
-    - Serial — one bit at a time; cheap, used for long distance.
-    - Parallel — many bits at once; fast but short distance only.
-
-    By synchronisation
-    - Asynchronous — one character at a time with start and stop bits; simple but high overhead.
-    - Synchronous — continuous blocks with a shared clock; efficient for bulk data.
-
-    By number of receivers
-    - Unicast — one to one. Multicast — one to a group. Broadcast — one to all.
-
-   A general model
-   ![A general communication model with a source, transmitter, transmission system, receiver and destination arranged in a line](images/data-communication-components.png)
-
-   *Draw the chain first, then hang the three transmission modes off it — that structure answers both halves of the question. (Diagram: GeeksforGeeks, "Components of Data Communication System".)*
-
-## 16. Write down the problem of asynchronous data transmission? How to solve this Problem using synchronous data transmission? *[WZPDCL Assistant Engineer (CSE) 2019 CMPCT 1152 (ET: KUET)]*
-
-Answer:
-
-    Problems of asynchronous transmission
-    - High overhead. Every character of 5–8 data bits must carry a start bit, one or two stop bits and often a parity bit. So 2–3 extra bits are spent on every character, which can waste 20–30 percent of the capacity.
-    - Low speed and low efficiency, which makes it unsuitable for bulk data such as a file transfer.
-    - Idle gaps of any length are allowed between characters, so the line stays under-used.
-    - The receiver resynchronises on every start bit, so a small clock drift within a long character can still cause a framing error.
-    - No error control beyond a single parity bit, which cannot detect an even number of errors.
-
-    How synchronous transmission solves it
-    - Data is sent as a continuous block or frame of many bytes instead of one character at a time, so start and stop bits per character disappear and the overhead drops to a few bytes for the whole block.
-    - The sender and receiver share a common clock, or the receiver recovers the clock from the data stream using line coding such as Manchester encoding, so timing stays locked for the whole block.
-    - There are no gaps between bytes; the line is used continuously, which raises throughput sharply.
-    - The block carries a strong error check such as CRC covering the whole frame, which is far better than one parity bit per character.
-    - The cost is more complex and more expensive hardware, so asynchronous is still used for slow, bursty inputs such as a keyboard.
-
-## 17. What is data communication? Define Simplex, half duplex and full duplex. *[ICT Ministry Assistant Programmer 2017 CMPCT 1239 (ET: N/A)]*
-
-Answer:
-
-    Data communication
-    - Data communication is the exchange of data between two devices through some form of transmission medium, such as a cable or radio link.
-    - For it to work the devices must be part of a communication system made of hardware and software, and must follow a common protocol.
-    - Its quality is judged by delivery to the right destination, accuracy, timeliness and low jitter.
-
-    Simplex
-    - Data flows in one direction only; one device sends and the other only receives. Example: keyboard to computer, radio broadcast.
-
-    Half duplex
-    - Both devices can send and receive, but only one at a time. The full capacity of the channel goes to whichever side is currently transmitting. Example: walkie-talkie.
-
-    Full duplex
-    - Both devices can send and receive at the same time, using either two separate paths or one path split by frequency. The capacity is shared between the two directions. Example: telephone call, switched Ethernet.
-
-   Simplex, half duplex and full duplex
-   ![The three transmission modes shown as arrows: one-way for simplex, alternating two-way for half duplex, simultaneous two-way for full duplex](images/transmission-modes.webp)
-
-   *Everyday examples fix them in memory: keyboard to computer, walkie-talkie, telephone. (Diagram: GeeksforGeeks, "Transmission Modes in Computer Networks".)*
-
-# Data Rate & Channel Capacity (Nyquist, Shannon) (16)
+# Data Rate & Channel Capacity (Nyquist, Shannon) (19)
 
 ## 1. Nyquist math: See in Data Communication & Networking Chapter *[Bangladesh Livestock Research Institute Assistant Maintenance Engineer 20.05.2023 CMPCT 499 (ET: N/A)]*
 
@@ -15612,7 +17830,7 @@ Answer:
    - With L = 64: C = 2 × 20,000 × log2(64) = 40,000 × 6 = 240 kbps, which is less than needed.
    - So we use 128 signal levels.
 
-## 8. A telephone line normally has a bandwidth of 3000\text{ Hz} (300\text{ to } 3300\text{ Hz}) assigned foe data communications. The signal-to-noise ratio is usually 3162. Calculate the capacity for this channel? *[RPGCL Assistant Manager (ICT) 2022 CMPCT 656 (ET: BUET)]*
+## 8. A telephone line normally has a bandwidth of 3000\text{ Hz} (300\text{ to } 3300\text{ Hz}) assigned foe data communications. The signal-to-noise ratio is usually 3162. Calculate the capacity for this channel? *[RPGCL Assistant Manager (ICT) 2022 CMPCT 656 (ET: BUET)], [Combined Bank Senior Officer (IT) 31.01.2022]*
 
    Answer: **C ≈ 34,881 bps ≈ 35 kbps**
 
@@ -16209,7 +18427,137 @@ Points to note
    - The **2** in Nyquist's formula comes from the sampling theorem — a channel of bandwidth B can carry 2B independent symbols per second.
    - With `L = 2` the formula reduces to **`C = 2B`**, which is the maximum signalling rate of any channel: twice its bandwidth, in symbols per second.
 
-# Error Detection & Data Communication (CRC, Throughput) (15)
+## 17. 5(b) State the Nyquist theorem. Suppose , the audio signal bandwidth is 15 kHz. For telephonic Communication component above 3400 Hz are eliminated by low pass filter. What will be the Nyquist sampling rate of this output audio signal? 2+4 = 6 *[BPSC (Ministry) Assistant Maintenance Engineer 2022 (ET: BPSC)]*
+
+Answer: The Nyquist (sampling) theorem says a band-limited analog signal can be fully recovered from its samples if it is sampled at a rate at least twice its highest frequency (`fs >= 2 fmax`). After the low pass filter removes everything above 3400 Hz, the highest frequency is 3400 Hz, so the Nyquist sampling rate is 2 x 3400 = 6800 samples per second (6.8 kHz).
+
+(a) Nyquist theorem
+- If the highest frequency in a signal is `fmax`, we must sample it at `fs >= 2 fmax`.
+- The minimum rate `2 fmax` is called the `Nyquist rate`.
+- If we sample slower, high frequencies fold back as false low frequencies. This error is called `aliasing`.
+- A low pass filter (anti-aliasing filter) is used before sampling to remove frequencies above `fmax`.
+
+(b) Calculation
+
+Formula
+```
+Nyquist sampling rate  fs = 2 x fmax
+```
+
+Step 1: Find the highest frequency after filtering
+- The original audio has a bandwidth of 15 kHz.
+- The low pass filter removes every component above 3400 Hz.
+- So the filtered output has `fmax = 3400 Hz`. The 15 kHz figure no longer matters.
+
+Step 2: Put in the value
+```
+fs = 2 x 3400 Hz = 6800 Hz = 6800 samples/second = 6.8 kHz
+```
+
+Step 3: Nyquist sampling interval (time between samples)
+```
+Ts = 1 / fs = 1 / 6800 s = 0.147 ms (about 147 microseconds)
+```
+
+Check: had we not filtered, the rate would be 2 x 15 kHz = 30 kHz. Filtering cuts the needed rate by more than 4 times.
+
+Final answer: Nyquist sampling rate = 6800 samples per second (6.8 kHz).
+
+Points to note
+- Use the highest frequency after the filter, not the original bandwidth. This is the main trap in this question.
+- Real telephone systems sample at 8000 samples/s (not 6800) to leave a guard band, because a real filter cannot cut off sharply at exactly 3400 Hz. With 8 bits per sample this gives the standard 64 kbps voice channel.
+
+## 18. 1 (b) What do you mean by transmission speed and Bandwidth? 4 marks *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+Answer: Transmission speed is the number of bits sent through a medium in one second (unit: bps). Bandwidth is the capacity of the medium: the range of frequencies it can carry (unit: Hz), or, in computer networks, the maximum data rate of the link (unit: bps).
+
+Transmission speed (data rate)
+- It tells how fast data is really being sent.
+- Units: bps, Kbps, Mbps, Gbps.
+- Formula: `Transmission speed = number of bits sent / time taken`
+- Example: 100 megabits sent in 2 seconds gives `100 / 2 = 50 Mbps`.
+
+Bandwidth
+- In analog communication: `Bandwidth = highest frequency - lowest frequency`.
+- Example: a telephone voice channel carries 300 Hz to 3400 Hz, so its bandwidth is `3400 - 300 = 3100 Hz`.
+- In computer networks: "a 100 Mbps link" means the link can carry at most 100 million bits per second.
+
+Simple example: a highway
+```
+   Bandwidth          = number of lanes (how much CAN pass)
+   Transmission speed = cars that pass per second (how much DOES pass)
+```
+
+| Point | Transmission speed | Bandwidth |
+|---|---|---|
+| Meaning | Rate at which bits are sent | Capacity of the channel |
+| Unit | bps | Hz (analog) or bps (digital) |
+| Depends on | Bandwidth, signal levels, noise, devices | The medium and the hardware |
+| Nature | Can change with time | Normally fixed for a link |
+
+How they are related
+```
+Noiseless channel (Nyquist):  C = 2 x B x log2(L)
+Noisy channel (Shannon)    :  C = B x log2(1 + S/N)
+
+C = maximum speed in bps, B = bandwidth in Hz, L = signal levels
+```
+- More bandwidth allows a higher transmission speed.
+
+Points to note
+- The transmission speed cannot be more than the capacity of the channel.
+- Mbps means megabits per second; MBps means megabytes per second. 1 byte = 8 bits, so 80 Mbps = 10 MBps.
+
+## 19. ৫. (গ) ডেটা ট্রান্সমিশন স্পিড কী? এর প্রকারভেদ আলোচনা করুন।৫ *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+অথবা
+
+Answer: (Answered in English, as required for IT topics.) Data transmission speed is the amount of data sent from one place to another in one second. It is measured in bits per second (`bps`) and is also called bandwidth. By speed it is of three types: narrowband, voiceband and broadband.
+
+Units
+```
+1 Kbps = 1,000 bps
+1 Mbps = 1,000 Kbps
+1 Gbps = 1,000 Mbps
+
+Speed = amount of data / time
+Example: 10,000 bits sent in 2 seconds = 10,000 / 2 = 5,000 bps = 5 Kbps
+```
+
+Types of data transmission speed
+
+| Type | Speed | Medium | Used in |
+|---|---|---|---|
+| Narrowband | 45 to 300 bps | Telegraph wire | Telegraph, teleprinter |
+| Voiceband | 1200 to 9600 bps | Telephone line | Telephone, old dial-up modem, keyboard and card reader links |
+| Broadband | 1 Mbps and above, up to many Gbps | Optical fibre, coaxial cable, DSL, 4G/5G, satellite | Internet, video, bank and office networks |
+
+(i) Narrowband
+- The slowest type. It carries only a small amount of data, such as short text.
+
+(ii) Voiceband
+- Its speed is enough for the human voice, which needs about 300 to 3400 Hz on a telephone line.
+- It was also used to send computer data over telephone lines with a modem.
+
+(iii) Broadband
+- The fastest type. Voice, video and data can go together.
+- Today almost every internet connection is broadband.
+
+```
+Narrowband  |=|                          45 - 300 bps
+Voiceband   |=====|                      1200 - 9600 bps
+Broadband   |==========================> 1 Mbps and above
+```
+
+Things that affect the speed
+- Type of medium: optical fibre is much faster than copper wire.
+- Distance, noise and number of users on the line.
+
+Points to note
+- The limits above are the ones used in ICT textbooks. Telecom regulators define broadband with higher values, and they raise the value from time to time.
+- Do not mix up `bps` (bits) and `Bps` (bytes). 1 byte = 8 bits, so an 80 Mbps line downloads at most 10 MB per second.
+
+# Error Detection & Data Communication (CRC, Throughput) (18)
 
 ## 1. Networking Related Math: (just figure is given) *[BUET Msc 03.10.2026 CMPCT 1465 (ET: BUET)]*
 
@@ -16974,498 +19322,153 @@ Answer:
 
    *With generator x³+1 the divisor is `1001`, so three zeros are appended to the message before dividing and the three-bit remainder is what gets transmitted. (Diagram: GeeksforGeeks, "Modulo 2 Binary Division (XOR or CRC Division)".)*
 
-# Network Topologies (15)
+## 16. Explain the logic of a "Checksum". How is it used to verify data integrity during file transfer? *[Combined Bank Assistant Programmer 17.01.2026]*
 
-## 1. What is network topology? Define and describe different types of network topology. *[Combined Bank Assistant Network Engineer 16-10-2026]*
+Answer: A checksum is a small value calculated from all the bytes of a block of data. The sender calculates it and sends it with the data. The receiver calculates it again from the data it received. If the two values match, the data is very likely unchanged; if they differ, the data was corrupted or altered.
 
-    Answer: Network topology is the schematic layout and arrangement of network nodes and connecting communication links in a computer network.
+Logic of a checksum
+- Treat the data as a list of numbers (bytes or 16-bit words).
+- Run them through a fixed function: a simple sum, a CRC, or a hash such as SHA-256.
+- The result is short (8 bits to 256 bits) no matter how big the file is.
+- Even a one-bit change in the data almost always gives a different result.
 
-    - Types of Network Topologies:
-      - Star Topology: All nodes are individually connected to a central hub or switch. If a cable fails, only that single node is disconnected. Easy to troubleshoot, but if the central switch fails, the entire network goes down.
-      - Bus Topology: All devices share a single common transmission backbone cable terminated at both ends. Simple and cost-effective for small networks, but cable break stops all communication and collisions increase with nodes.
-      - Ring Topology: Each device is connected to exactly two neighboring devices, forming a circular unidirectional/bidirectional loop (Token Ring). Predictable performance without collisions, but a single link failure can break the whole ring.
-      - Mesh Topology: Every device connects via dedicated point-to-point links to other devices (Full mesh: `n*(n-1)/2` links; Partial mesh). Offers highest redundancy, fault tolerance, and security, but requires expensive cabling.
-      - Tree (Hierarchical) Topology: Combines multiple star topologies connected to a central bus backbone in a parent-child hierarchy. Scalable and easy to manage hierarchically.
-      - Hybrid Topology: Combination of two or more distinct topologies (e.g., Star-Bus or Star-Ring) used in enterprise networks.
-
-   The common topologies
-   ![A bus topology with all nodes attached to a single backbone cable](images/topology-bus-gfg.webp)
-
-   *Bus: one backbone, terminators at both ends, cheap but fragile. (Diagram: GeeksforGeeks, "Types of Network Topology".)*
-
-   ![A ring topology with nodes joined in a closed circular path](images/topology-ring-gfg.webp)
-
-   *Ring: data circulates in one direction; a token often controls who may transmit. (Diagram: GeeksforGeeks, "Types of Network Topology".)*
-
-   ![A star topology with all nodes cabled to one central hub](images/topology-star-gfg.webp)
-
-   *Star: the most common layout in real offices today. (Diagram: GeeksforGeeks, "Types of Network Topology".)*
-
-   ![A mesh topology with a direct link between every pair of nodes](images/topology-mesh-gfg.webp)
-
-   *Mesh: maximum reliability at maximum cost — used for backbones, not for desks. (Diagram: GeeksforGeeks, "Types of Network Topology".)*
-
-   ![A tree topology in which star-connected groups hang from a shared backbone](images/topology-tree-gfg.webp)
-
-   *Tree: a hierarchy of stars, which is how most campus networks are actually built. (Diagram: GeeksforGeeks, "Types of Network Topology".)*
-
-## 2. What is Star vs Mesh Topology? *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 CMPCT 1449 (ET: N/A)]*
-
-Answer:
-
-   Star topology — every device is connected by its own cable to a central device, usually a switch. All traffic passes through that centre.
-
-   Mesh topology — every device has a direct dedicated link to every other device, so traffic never passes through a third node.
-
-| Point | Star | Mesh |
-|---|---|---|
-| Links for n devices | n | n(n − 1) / 2 |
-| Ports per device | 1 | n − 1 |
-| Central device | Needed (hub or switch) | Not needed |
-| Single point of failure | Yes — the central device | No |
-| Cabling cost | Low | Very high |
-| Fault isolation | Easy, a bad cable affects one node | Easy, many alternative paths |
-| Expansion | Very easy, just add a cable | Hard, every new node needs a link to all others |
-| Typical use | Almost all LANs today | Backbone links, WAN cores, wireless mesh |
-
-   - Example: an office LAN with PCs connected to a switch is star. Router-to-router links in an ISP backbone are mesh.
-
-   Star against mesh
-   ![A star topology in which every node connects to one central hub](images/topology-star-gfg.webp)
-
-   *In a star, every device has exactly one cable, running to the central hub or switch — cheap and easy to manage, but the hub is a single point of failure. (Diagram: GeeksforGeeks, "Types of Network Topology".)*
-
-   ![A mesh topology in which every node is connected directly to every other node](images/topology-mesh-gfg.webp)
-
-   *In a full mesh, every device is wired to every other device. It survives any single cable failure, but n devices need n(n−1)/2 links, so the cost grows very fast. (Diagram: GeeksforGeeks, "Types of Network Topology".)*
-
-## 3. (b) Define network topology and classify it. *[Cadet College (Combined) Lecturer ICT 11.05.2025 CMPCT 1446 (ET: N/A)]*
-
-Answer:
-
-   Definition
-   - Network topology is the arrangement of the devices and the links in a network — how the nodes are connected to each other.
-   - Physical topology is the actual cable layout. Logical topology is the path the data actually follows, which can be different. A modern Ethernet LAN is physically a star but logically a bus.
-
-   Classification
-
+Simple example (8-bit sum checksum)
 ```
-                        NETWORK TOPOLOGY
-                               |
-                  +------------+------------+
-                  |                         |
-            +-----------+            +-------------+
-            | PHYSICAL  |            |   LOGICAL   |
-            | how the   |            | how the DATA|
-            | cables    |            | actually    |
-            | are laid  |            | flows       |
-            +-----------+            +-------------+
-                  |
-     +-------+-------+-------+-------+-------+
-     |       |       |       |       |       |
-   +-----+ +-----+ +-----+ +-----+ +-----+ +-------+
-   | BUS | |RING | |STAR | |MESH | |TREE | |HYBRID |
-   +-----+ +-----+ +-----+ +-----+ +-----+ +-------+
+Data bytes : 48 65 6C 6C 6F   ("Hello" in hex)
+Sum        : 72+101+108+108+111 = 500
+Checksum   : 500 mod 256 = 244 = F4 (hex)
 
-      A network can be physically a STAR (every device cabled
-      to a central switch) while being logically a BUS - which
-      is exactly how early Ethernet hubs worked.
+Receiver gets "Hello" + F4, adds the bytes again -> 244 -> match -> OK
+If one byte is changed in transit, the sum changes -> mismatch -> error
 ```
 
-   - Bus — all devices tap into one common backbone cable.
-   - Ring — each device connects to exactly two neighbours, forming a closed loop.
-   - Star — every device connects to one central hub or switch.
-   - Mesh — every device has a dedicated link to every other device.
-   - Tree — several star segments joined to a common backbone, in a hierarchy.
-   - Hybrid — a mixture of two or more of the above, which is what most real networks are.
+Internet checksum (used in IP, TCP, UDP headers)
+- The data is split into 16-bit words.
+- The words are added with one's complement arithmetic (a carry is wrapped back to the right).
+- The checksum is the one's complement (all bits flipped) of that sum.
+- The receiver adds all words plus the checksum. If the result is all 1s (0xFFFF), the segment is accepted.
 
-## 4. Write 4 topology name? *[BARI Assistant Maintenance Engineer 10.05.2024 CMPCT 1461 (ET: N/A)]*
-
-   Answer: The four main network topologies are **Bus, Ring, Star and Mesh**.
-
-   | # | Topology | Shape | One-line summary |
-   |---|---|---|---|
-   | 1 | **Bus** | One shared backbone cable | Cheapest; the backbone is a single point of failure |
-   | 2 | **Ring** | A closed loop | Data travels one way; one break stops everything |
-   | 3 | **Star** | All devices cabled to a central switch | **What almost every real LAN uses today** |
-   | 4 | **Mesh** | Every device linked to every other | Most reliable, most expensive |
-
-   Drawn out
-   ```
-      BUS                          RING
-
-      [T]--+--+--+--+--[T]            (A)---(B)
-           |  |  |  |                  |      |
-           A  B  C  D                 (D)---(C)
-
-      STAR                         MESH (full)
-
-          A                            (A)-------(B)
-          |                             | \     / |
-      D-[SW]-B                          |   \ /   |
-          |                             |   / \   |
-          C                            (D)-------(C)
-   ```
-
-   Two more, when more than four are asked
-   - **Tree (hierarchical)** — stars joined to a backbone, the usual shape of a large campus network.
-   - **Hybrid** — any mixture of the above, which is what nearly every real network actually is.
-
-   Quick comparison
-
-   | Point | Bus | Ring | **Star** | Mesh |
-   |---|---|---|---|---|
-   | Cable needed | Least | Medium | Medium | **Most** |
-   | Cost | Lowest | Medium | Medium | Highest |
-   | Single point of failure | The backbone | Any node | The **central switch** | **None** |
-   | Fault finding | Hard | Hard | **Easy** | Hard |
-   | Adding a device | Disrupts the bus | Breaks the ring | **Trivial** | Needs n−1 new links |
-
-   Points to note
-   - **Physical** topology is how the cables run; **logical** topology is how the data actually flows. Early Ethernet with hubs was physically a **star** but logically a **bus**.
-   - For a full mesh of **n** nodes: **`n(n−1)/2` cables** and `n − 1` ports on every device.
-
-## 5. What is Network Topology? Distinguish between Bus, Ring, Tree and Star topology. Discuss how the Bus topology works. *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 CMPCT 530 (ET: MIST)]*
-
-Answer:
-
-   Network topology
-   - The physical or logical arrangement of nodes and links in a network — that is, how the computers are connected to one another.
-
-   Difference
-
-| Point | Bus | Ring | Tree | Star |
-|---|---|---|---|---|
-| Layout | One backbone cable, all nodes tap in | Closed loop, each node joins two neighbours | Hierarchy of star segments on a backbone | All nodes joined to one central device |
-| Cable needed | Least | One link per node | Medium | One link per node plus a central device |
-| Central device | None | None | Root switch and secondary switches | Hub or switch |
-| Failure of one node | Does not stop the network | Breaks the ring in a single ring | Affects only that branch | Affects only that node |
-| Failure of main cable | Whole network stops | Whole ring stops | The branch below stops | Whole network stops if the switch fails |
-| Fault finding | Very difficult | Difficult | Easy per branch | Very easy |
-| Expansion | Limited by backbone length | Must break the ring to add a node | Very easy, add another branch | Very easy |
-| Data flow | Broadcast on the shared line | Token passes node to node | Down the hierarchy | Through the central device |
-
-   How bus topology works
-   - All nodes attach to a single backbone cable via a drop line and tap; both ends carry a terminator to absorb the signal (stop reflection).
-   - A transmitted signal travels both directions along the backbone and reaches every node; each node checks the destination MAC and only the match keeps the frame.
-   - Since the cable is shared, simultaneous transmissions collide, so bus Ethernet uses CSMA/CD (listen before sending; on collision, stop, random backoff, retry). Only one node transmits at a time, so bandwidth is shared and performance drops as nodes are added — why bus topology is obsolete today.
-
-   The four topologies drawn out
-   ![A bus topology in which all nodes tap into one shared backbone cable](images/topology-bus-gfg.webp)
-
-   *Bus — one shared backbone. Cheapest to lay, but a single break in the backbone takes the whole network down. (Diagram: GeeksforGeeks, "Types of Network Topology".)*
-
-   ![A ring topology in which nodes are connected in a closed loop and data travels from one node to the next](images/topology-ring-gfg.webp)
-
-   *Ring — a closed loop, with data passed from neighbour to neighbour in one direction. (Diagram: GeeksforGeeks, "Types of Network Topology".)*
-
-   ![A star topology in which every node has its own cable to a central hub or switch](images/topology-star-gfg.webp)
-
-   *Star — every node on its own cable to a central device, which is why one failed cable affects only one machine. (Diagram: GeeksforGeeks, "Types of Network Topology".)*
-
-   ![A tree topology in which several star groups are connected to a common backbone, forming a hierarchy](images/topology-tree-gfg.webp)
-
-   *Tree — stars joined to a backbone, giving a hierarchy that scales well across floors and buildings. (Diagram: GeeksforGeeks, "Types of Network Topology".)*
-
-## 6. What is Topology in data communication? What are differences between Bus, Ring, Tree and Star topology? Purpose of IEEE 802.11 committee. *[Combined Bank Senior Officer (IT) 13.10.2023 CMPCT 512 (ET: MIST)]*
-
-Answer:
-
-   Topology
-   - Topology is the way the devices and links in a network are arranged — the geometric layout of the nodes and the cables joining them.
-
-   Difference
-
-| Point | Bus | Ring | Tree | Star |
-|---|---|---|---|---|
-| Structure | Single backbone cable | Closed loop | Hierarchical branches on a backbone | Central hub or switch |
-| Cable cost | Lowest | Low | Medium | Medium |
-| Node failure impact | Network keeps running | Single ring breaks | Only that branch | Only that node |
-| Backbone or centre failure | Whole network down | Whole ring down | Branch below is cut off | Whole network down |
-| Access method | CSMA/CD | Token passing | Depends on the segment | Switched, no contention |
-| Troubleshooting | Hardest | Hard | Moderate | Easiest |
-| Scalability | Poor | Poor | Very good | Good |
-| Used today | Obsolete | Rare, used in FDDI and some MANs | Enterprise and campus networks | Standard for every LAN |
-
-   Purpose of the IEEE 802.11 committee
-   - It is the IEEE working group that writes the standards for Wireless LAN.
-   - It defines the physical layer and the MAC sublayer for wireless networking — the frequency bands, modulation, frame format and the CSMA/CA access method.
-   - It makes equipment from different vendors interoperable, which is what the Wi-Fi brand certifies.
-   - It has produced the family 802.11a, b, g, n (Wi-Fi 4), ac (Wi-Fi 5), ax (Wi-Fi 6) and be (Wi-Fi 7), and the security amendment 802.11i that gave WPA2.
-
-## 7. What is Personal Area Network? What is needed component and explain? *[Mongla Port Authority Assistant Programmer 2023 CMPCT 572 (ET: N/A)]*
-
-Answer:
-
-   Personal Area Network (PAN)
-   - A very small network built around one person, covering about 10 metres, that connects the devices a single user carries or keeps on a desk.
-   - It may be wired (USB, FireWire) or wireless — WPAN using Bluetooth, Zigbee, NFC or infrared.
-   - Example: a phone connected to a smartwatch, a wireless headset and a car audio system at the same time.
-
-   Components needed
-   - End devices — the phone, laptop, smartwatch, headset, printer or sensor that will take part.
-   - Wireless adapter or transceiver in each device — the Bluetooth, Zigbee, NFC or infrared radio chip that sends and receives.
-   - A master or coordinator device — usually the phone or laptop. In Bluetooth the master plus up to seven active slaves form a piconet.
-   - Communication protocol — Bluetooth (IEEE 802.15.1), Zigbee (802.15.4), NFC or IrDA, which defines pairing, addressing and data format.
-   - Cables or connectors when the PAN is wired, such as USB.
-   - Security mechanism — pairing with a PIN, authentication and encryption, since the signal is in the open air.
-   - Optionally a gateway, when the PAN must reach the internet through a phone or router.
-
-## 8. (খ) একটি নেটওয়ার্কে n সংখ্যক ডিভাইসের জন্যে Bus, Mesh এবং Star টপোলজিতে তারের লিংকগুলোর সংখ্যা কত? *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 628 (ET: N/A)]*
-
-Answer:
-
-| Topology | Number of links for n devices | Ports needed per device |
-|---|---|---|
-| Bus | n drop lines on 1 backbone cable | 1 |
-| Star | n | 1 |
-| Mesh | n(n − 1) / 2 | n − 1 |
-
-   Reasoning
-   ```
-   Bus   : one common backbone; each device taps in with one drop line → n drop lines.
-   Star  : each device has one cable to the central switch → n links.
-   Mesh  : each device links to the other (n − 1) devices → n(n − 1) links counted twice,
-           because a link is shared by two devices → n(n − 1) / 2 links.
-   ```
-
-   Example with n = 5
-   ```
-   Bus   : 1 backbone + 5 drop lines
-   Star  : 5 links
-   Mesh  : 5 × 4 / 2 = 10 links, and each device needs 4 ports
-   ```
-
-   - This is why mesh is used only where reliability matters more than cost: the link count grows with the square of n.
-
-## 9. Write down the types of topology. *[BARI Assistant Maintenance Engineer 26.08.2022 CMPCT 702 (ET: N/A)]*
-
-   Answer: Topology is divided into **physical** (how the cables actually run) and **logical** (how the data flows).
-
-   **Physical topology types**
-
-   | # | Topology | Description |
-   |---|---|---|
-   | 1 | **Bus** | All devices share one backbone cable, with a terminator at each end |
-   | 2 | **Ring** | Each device connects to two neighbours, forming a closed loop |
-   | 3 | **Star** | Every device has its own cable to a central switch or hub |
-   | 4 | **Mesh** | Devices interconnect — **full mesh** (every pair) or **partial mesh** (selected pairs) |
-   | 5 | **Tree** | Hierarchical: stars joined to a backbone |
-   | 6 | **Hybrid** | Any combination of the above |
-
-   Drawn out
-   ```
-      BUS                          RING                 STAR
-
-      [T]-+-+-+-[T]                 (A)---(B)              A
-          | | |                      |      |              |
-          A B C                     (D)---(C)          D-[SW]-B
-                                                           |
-                                                           C
-
-      MESH (full)                  TREE
-
-      (A)-------(B)                      [Root switch]
-       | \     / |                        /          \
-       |   \ /   |                   [SW1]            [SW2]
-       |   / \   |                   /   \            /   \
-      (D)-------(C)                 A     B          C     D
-   ```
-
-   Comparison
-
-   | Point | Bus | Ring | **Star** | Mesh | Tree |
-   |---|---|---|---|---|---|
-   | Cable | Least | Medium | Medium | **Most** | High |
-   | Cost | Lowest | Medium | Medium | Highest | High |
-   | Single point of failure | Backbone | Any node | Central device | **None** | Root |
-   | Fault finding | Hard | Hard | **Easy** | Hard | Medium |
-   | Where used | Obsolete | Obsolete / FDDI | **Almost every LAN** | Backbones, critical links | **Campus networks** |
-
-   **Physical versus logical**
-   ```
-      A network can be PHYSICALLY a star and LOGICALLY a bus.
-
-      Early Ethernet with a HUB : every PC cabled to the hub
-      (physical star), but the hub repeated every frame to
-      every port, so all devices shared one collision domain
-      (logical bus).
-
-      Replacing the hub with a SWITCH keeps the physical star
-      but makes each port its own segment.
-   ```
-
-   Points to note
-   - **Star is the standard today** because one failed cable affects only one device and troubleshooting is simple.
-   - Full mesh needs **`n(n−1)/2`** cables, which grows very fast — 10 nodes need 45 links. That is why full mesh is used only for backbones and critical links.
-
-## 10. What is network topology? Write the name all different topology used in computer networking with example, diagram and their activities. *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CMPCT 673 (ET: N/A)]*
-
-Answer:
-
-   Network topology is the arrangement of nodes and links in a network — how the devices are physically or logically connected.
-
+How it verifies a file transfer
 ```
- BUS                           RING
- ---+----+----+----+---         A --- B
-    |    |    |    |            |     |
-    A    B    C    D            D --- C
-
- STAR                          MESH
-      A                          A-----B
-      |                          |\   /|
- B -- SW -- C                    | \ / |
-      |                          | / \ |
-      D                          D-----C
-
- TREE
-        Root switch
-        /         \
-   Switch1      Switch2
-    /   \        /   \
-   A     B      C     D
+ Sender / website                         Receiver
+ ----------------                         --------
+ file.iso --> SHA-256 --> a3f9...c21      file.iso (downloaded)
+         publishes hash  ---------->      SHA-256 --> a3f9...c21 ?
+                                          same  -> file is intact
+                                          different -> corrupted, download again
 ```
+- Step 1: The sender computes the checksum of the original file and publishes it (or sends it).
+- Step 2: The file is transferred (download, FTP, copy).
+- Step 3: The receiver computes the checksum of the received file with the same algorithm.
+- Step 4: Compare the two values. Equal means the file is intact.
+- Commands: `sha256sum file.iso` (Linux), `shasum -a 256 file.iso` (macOS), `Get-FileHash file.iso` (Windows PowerShell).
 
-   - Bus — one backbone cable with terminators at both ends. The signal reaches every node and only the addressed node keeps it. Uses CSMA/CD. Example: old 10Base2 Ethernet.
-   - Ring — a closed loop; data moves node to node in one direction and a token decides who may send. Example: Token Ring, FDDI.
-   - Star — every node has its own cable to a central switch, which forwards each frame only to the destination port. Example: every modern office LAN.
-   - Mesh — every node has a dedicated link to every other node, so there are many alternative paths. Example: ISP backbone routers, wireless mesh.
-   - Tree — star segments connected in a hierarchy to a common backbone, with a root switch at the top. Example: a campus network with a core switch and floor switches.
-   - Hybrid — a mixture, for example a star-bus or star-ring. Example: a large enterprise network.
-
-## 11. Write down the Disadvantages of Bus topology. *[DMLC Assistant Teacher (ICT) 2021 CMPCT 825 (ET: N/A)]*
-
-Answer: In a bus topology every device is tapped onto one shared backbone cable, with a terminator at each end. That single shared cable is the source of almost every disadvantage below.
-
-   ```
-   T--+-------+-------+-------+-------+--T
-      |       |       |       |       |
-     PC1     PC2     PC3     PC4     PC5     (T = terminator)
-   ```
-
-   Disadvantages
-
-   - **Single point of failure.** If the backbone cable breaks anywhere, the whole network goes down — or splits into two halves that cannot see each other. There is no alternative path.
-   - **Fault finding is very hard.** A break, a loose tap or a bad terminator anywhere affects everyone equally, and there is no central device to test from. The technician has to walk the cable.
-   - **Only one node can transmit at a time.** The bandwidth is shared by everyone, so the capacity each machine actually gets falls as more machines are added.
-   - **Frequent collisions.** Because the medium is shared, two nodes can transmit together and corrupt both frames. **CSMA/CD** with random backoff is needed, and under heavy load most of the capacity is spent on collisions and retries instead of data.
-   - **Poor performance and high packet loss under load.** Combined with the point above, a busy bus network slows down sharply — it does not degrade gently.
-   - **Limited cable length and limited number of nodes.** The signal weakens (attenuates) along the backbone and at every tap, so a repeater is needed beyond a certain length.
-   - **Terminators are compulsory at both ends.** Without them the signal reflects back along the cable and interferes with new signals, and the network stops working. A missing or wrong terminator is a classic hard-to-find fault.
-   - **No security or privacy.** Every frame passes every node, so any machine with its card in promiscuous mode can read all the traffic.
-   - **Disruption when working on the cable.** Cutting into the backbone to add or remove a node disturbs the whole segment.
-   - **Not suitable for large networks.** All of the above get worse with size, which is why bus topology has been replaced by star topology with a switch.
-
-   For balance — its advantages
-   - Needs the least cable, so it is cheap; simple to understand and to lay out; works acceptably for a very small network.
-
-   Points to note
-   - The one-line answer examiners look for: **the shared backbone is a single point of failure, and the shared bandwidth causes collisions.**
-   - A modern star with a **switch** fixes both problems: each node has its own cable, and the switch gives each port its own collision-free full-duplex link.
-
-## 12. (b) Define network topologies with features. *[National University Assistant Programmer 2020 CMPCT 977 (ET: DU)]*
-
-Answer:
-
-    Network topology is the physical or logical arrangement of the nodes and links in a network.
-
-    Bus
-    - One shared backbone cable with terminators at both ends. Cheapest and easiest to lay, but a cable break kills the network and troubleshooting is hard.
-
-    Ring
-    - A closed loop where each node connects to two neighbours and data travels in one direction, controlled by a token. Equal access for all nodes and no collision, but one break stops the ring unless a dual ring is used.
-
-    Star
-    - Every node has its own cable to a central switch. Easy to install, easy to expand, and a fault affects only one node. The switch is the single point of failure.
-
-    Mesh
-    - Every node is linked to every other node, giving n(n − 1)/2 links. Highly reliable with many alternative paths and no traffic congestion, but very expensive in cable and ports.
-
-    Tree
-    - Star groups arranged in a hierarchy on a common backbone. Scales well and suits large campuses, but the whole branch fails if the parent node fails.
-
-    Hybrid
-    - A combination of two or more topologies. Flexible and reliable, but complex to design and costly.
-
-## 13. (d) List some various types of Topologies. What are the factors to choose a topology? *[BPSC Assistant Maintenance Engineer (ICT) 2020 CMPCT 1030 (ET: N/A)]*
-
-Answer:
-
-    Types of topology
-    - Bus, Ring, Star, Mesh, Tree and Hybrid.
-
-    Factors to consider when choosing a topology
-    - Cost — cable length, number of ports and the price of central devices. Mesh is the most expensive, bus the cheapest.
-    - Reliability and fault tolerance — how much damage one failed link or node causes, and whether alternative paths exist.
-    - Scalability — how easy it is to add new nodes later without disturbing the existing network.
-    - Size and geography of the area — one room, one floor, a whole campus or several cities.
-    - Number of nodes and expected traffic load, because a shared medium collapses under heavy traffic.
-    - Required bandwidth and performance, including whether dedicated bandwidth per node is needed.
-    - Ease of installation and maintenance, and how quickly a fault can be located.
-    - Security — whether every node should be able to hear all traffic.
-    - Cabling and hardware available, and the type of medium to be used.
-    - Future expansion plan and budget for it.
-
-## 14. (খ) Bus and Ring টপোলজির মধ্যে কোনটি ভালো এবং কেন? *[16th NTRCA Lecturer (ICT) (CSE): 2019 CMPCT 1067 (ET: N/A)]*
-
-Answer:
-
-    Ring topology is generally better than bus topology.
-
-    Reasons
-    - No collision. In a ring only the node holding the token may transmit, so there is no contention. In a bus, collisions rise with load and CSMA/CD wastes capacity.
-    - Predictable and fair access. Every node gets a turn, so the delay has an upper bound. In a bus a busy node can dominate the line.
-    - Better performance under heavy load. Bus performance collapses as traffic grows; ring throughput stays steady.
-    - The signal is regenerated at each node, so a ring can cover a longer distance than a bus, where the signal only weakens.
-    - Fault tolerance can be added with a dual ring, as in FDDI, which heals itself when one link breaks. A bus cannot do this.
-
-    Where bus is better
-    - Cheaper, needs the least cable, and is simpler to install for a very small network.
-
-    Limitation of the ring
-    - In a single ring, one broken link or one failed node stops the whole ring, and adding a node needs the ring to be opened.
-
-    - In practice both are obsolete. Modern networks use star, because a switch gives collision-free full-duplex links plus the easy fault isolation that neither bus nor ring offers.
-
-## 15. Draw Different type of Network topologies and mention their features. *[Sonali & Janata Bank Senior Officer (IT/ICT) 2018 CMPCT 1166 (ET: N/A)]*
-
-Answer:
-
-```
- BUS                              RING
- ===+=====+=====+=====+===         A ---> B
-    |     |     |     |            ^      |
-    A     B     C     D            |      v
- (terminator at both ends)         D <--- C
-
- STAR                             MESH
-        A                           A-------B
-        |                           |\     /|
-   B -- SWITCH -- C                 |  \ /  |
-        |                           |  / \  |
-        D                           D-------C
-
- TREE                             HYBRID
-        Root switch                    Star + Bus
-        /        \                  ===+=======+===
-   Switch1     Switch2                 |       |
-    /   \       /   \                 SW1     SW2
-   A     B     C     D                / \     / \
-                                     A   B   C   D
-```
-
-    Features
-
-| Topology | Main feature | Strength | Weakness |
+| Type | Size | Strength | Used in |
 |---|---|---|---|
-| Bus | One shared backbone, terminators at both ends | Cheapest, least cable | Cable break stops everything, hard to troubleshoot |
-| Ring | Closed loop, token passing | No collision, fair and predictable access | One break stops the ring, hard to add nodes |
-| Star | All nodes joined to a central switch | Easy to install and expand, fault affects one node | Central switch is a single point of failure |
-| Mesh | Dedicated link between every pair, n(n−1)/2 links | Most reliable, no congestion, private links | Very expensive cabling and ports |
-| Tree | Hierarchy of star segments on a backbone | Scales well for large campuses | Whole branch fails if the parent fails |
-| Hybrid | Mixture of two or more topologies | Flexible, reliable, fits real buildings | Complex design and higher cost |
+| Simple / Internet checksum | 8 or 16 bits | Catches common errors, misses some | IP, TCP, UDP headers |
+| CRC-32 | 32 bits | Very good for burst errors | Ethernet, ZIP, PNG |
+| MD5 / SHA-1 | 128 / 160 bits | Accidental errors only; broken for security | Old download pages |
+| SHA-256 | 256 bits | Strong, no known collisions | Software downloads, ISO images |
 
-# IPv6 Addressing (15)
+Points to note
+- A checksum only says "changed or not". It cannot tell where the error is or fix it.
+- A simple checksum or CRC protects against accidental errors, not attackers: an attacker can change the data and recompute it. For tamper detection use a cryptographic hash, and for proof of origin use a digital signature or HMAC.
+- Both sides must use the same algorithm; an MD5 value cannot be compared with a SHA-256 value.
+
+## 17. 3 (a) What is error control? Suppose message M=11100. Find the transmitted code and correct the received code when there is error using Hamming Method with even parity. 6 marks *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+Answer: Error control is the set of methods a data link uses to detect and correct bit errors that occur during transmission (by adding redundant bits, and by retransmitting lost or damaged frames). For M = 11100, the Hamming code with even parity needs 4 parity bits, and the transmitted 9-bit code is `001011000`. If one bit is corrupted, for example bit 6 giving `001010000`, the check bits form the syndrome `0110` = 6, so bit 6 is flipped back to get `001011000` again.
+
+(a) Error control
+- Noise can change a 0 into a 1 or a 1 into a 0 on the way.
+- `Error detection`: find out that an error happened (parity, checksum, CRC).
+- `Error correction`: find which bit is wrong and fix it at the receiver (`forward error correction`, e.g. Hamming code), or ask the sender to send again (`ARQ`: Stop-and-Wait, Go-Back-N, Selective Repeat).
+- It works by adding extra `redundant bits` to the data.
+
+(b) Hamming code for M = 11100
+
+Step 1: Number of parity bits (r)
+```
+Rule: 2^r >= m + r + 1,   m = 5 data bits
+r = 3: 2^3 = 8  >= 5 + 3 + 1 = 9 ?  No
+r = 4: 2^4 = 16 >= 5 + 4 + 1 = 10 ? Yes
+So r = 4, total bits = 5 + 4 = 9
+```
+
+Step 2: Place the bits (parity bits at positions 1, 2, 4, 8; data bits fill the rest, left to right)
+
+| Position | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+|---|---|---|---|---|---|---|---|---|---|
+| Bit | P1 | P2 | D | P4 | D | D | D | P8 | D |
+| Value | ? | ? | 1 | ? | 1 | 1 | 0 | ? | 0 |
+
+Step 3: Find each parity bit (even parity: the group must have an even number of 1s)
+```
+P1 checks positions 1,3,5,7,9 : data bits 1,1,0,0 -> two 1s  -> P1 = 0
+P2 checks positions 2,3,6,7   : data bits 1,1,0   -> two 1s  -> P2 = 0
+P4 checks positions 4,5,6,7   : data bits 1,1,0   -> two 1s  -> P4 = 0
+P8 checks positions 8,9       : data bit  0       -> no 1s   -> P8 = 0
+```
+
+Transmitted code (positions 1 to 9): `0 0 1 0 1 1 0 0 0` = `001011000`
+
+Step 4: Correcting a received code with an error
+The question gives no received word, so take a single-bit error at position 6:
+```
+Sent     : 0 0 1 0 1 1 0 0 0
+Received : 0 0 1 0 1 0 0 0 0     (bit 6 changed 1 -> 0)
+```
+Recheck each group at the receiver:
+```
+C1: positions 1,3,5,7,9 = 0,1,1,0,0 -> two 1s  (even) -> C1 = 0
+C2: positions 2,3,6,7   = 0,1,0,0   -> one 1   (odd)  -> C2 = 1
+C4: positions 4,5,6,7   = 0,1,0,0   -> one 1   (odd)  -> C4 = 1
+C8: positions 8,9       = 0,0       -> no 1s   (even) -> C8 = 0
+Syndrome C8 C4 C2 C1 = 0 1 1 0 = 6
+```
+- A non-zero syndrome means an error, and its value is the position of the wrong bit.
+- Flip bit 6: `001010000` becomes `001011000`.
+- Remove parity bits (positions 1, 2, 4, 8): data = bits 3,5,6,7,9 = `1 1 1 0 0` = 11100. Correct.
+
+Final answer:
+- Transmitted code = `001011000`.
+- Received `001010000` gives syndrome 6, so bit 6 is corrected and the message 11100 is recovered.
+
+Points to note
+- A syndrome of `0000` means no error.
+- Hamming code corrects any single-bit error and detects (but cannot correct) some double errors.
+- Some books number the bits from right to left. The method is the same; only the bit order of the final code changes, so state your convention.
+
+## 18. Which bit is used for error detection when transmitting a byte? *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: The `parity bit` is used for error detection when a byte is transmitted. It is one extra bit that the sender adds to the data bits, so that the total number of 1s becomes even (even parity) or odd (odd parity).
+
+How it works
+- The sender and the receiver first agree to use even parity or odd parity.
+- The sender counts the 1s in the data and adds a 0 or a 1 to follow the rule.
+- The receiver counts the 1s again. If the rule is broken, there is an error, and the data can be sent again.
+
+| Type | Rule | Data `1011001` has four 1s, so the parity bit is |
+|---|---|---|
+| Even parity | Total number of 1s must be even | `0` |
+| Odd parity | Total number of 1s must be odd | `1` |
+
+Example with even parity
+```
+Data              : 1 0 1 1 0 0 1     (four 1s)
+Sent with parity  : 1 0 1 1 0 0 1 0   (four 1s, even)
+
+One bit changes on the way:
+Received          : 1 0 0 1 0 0 1 0   (three 1s, odd)  -> error found
+```
+
+Points to note
+- A parity bit finds an error only when an odd number of bits (1, 3, 5...) have changed. If 2 bits change, the count is still even and the error is missed.
+- It can only detect an error. It cannot say which bit is wrong, so it cannot correct it.
+- For stronger checking, networks use a checksum or CRC. To correct errors, Hamming code is used.
+- Do not mix it up with the start bit and the stop bit. They only mark where a byte begins and ends in serial communication.
+
+# IPv6 Addressing (18)
 
 ## 1. IPv4 vs IPv6: List 3 major differences between IPv4 and IPv6. What is used as a substitute for ARP in IPv6? *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
@@ -17847,7 +19850,146 @@ Answer:
    - Hexadecimal digits are case-insensitive: `FE80::1` and `fe80::1` are the same address.
    - Count carefully — 8 groups × 4 hex digits × 4 bits = 128 bits. A common exam mistake is answering 64 or 256.
 
-# Flow Control & Data Link Layer (Stop-and-Wait) (15)
+## 16. 10(a) Compare between IPv4 and IPv6 headers. *[47th BCS Computer Science (971) (ET: BPSC)]*
+
+Answer: The IPv4 header is variable in size (20 to 60 bytes) with 12 basic fields plus options, while the IPv6 header is a fixed 40-byte base header with only 8 fields. IPv6 removes the header length, checksum and fragmentation fields, renames TTL to Hop Limit and Protocol to Next Header, adds a 20-bit Flow Label, and moves options into extension headers, so routers process it faster.
+
+IPv4 header (20 bytes without options)
+```
+ 0               8               16              24             31
++-------+-------+---------------+-------------------------------+
+|Version|  IHL  | Type of Service|         Total Length         |
++-------+-------+---------------+-----+-------------------------+
+|        Identification         |Flags|     Fragment Offset     |
++---------------+---------------+-----+-------------------------+
+|  Time to Live |    Protocol   |        Header Checksum        |
++---------------+---------------+-------------------------------+
+|                    Source Address (32 bits)                   |
++---------------------------------------------------------------+
+|                 Destination Address (32 bits)                 |
++---------------------------------------------------------------+
+|                    Options + Padding (0-40 bytes)             |
++---------------------------------------------------------------+
+```
+
+IPv6 base header (always 40 bytes)
+```
+ 0               8               16              24             31
++-------+---------------+---------------------------------------+
+|Version| Traffic Class |           Flow Label (20 bits)        |
++-------+---------------+---------------+-----------------------+
+|        Payload Length         |  Next Header  |   Hop Limit   |
++-------------------------------+---------------+---------------+
+|                                                               |
+|                 Source Address (128 bits)                     |
+|                                                               |
++---------------------------------------------------------------+
+|                                                               |
+|               Destination Address (128 bits)                  |
+|                                                               |
++---------------------------------------------------------------+
+```
+
+Comparison
+
+| Point | IPv4 header | IPv6 header |
+|---|---|---|
+| Size | Variable, 20-60 bytes | Fixed 40 bytes (base header) |
+| Number of fields | 12 basic fields + options | 8 fields |
+| Address size | 32-bit source and destination | 128-bit source and destination |
+| Header length field (IHL) | Present | Removed (size is fixed) |
+| Header checksum | Present, recalculated at every hop | Removed (link and transport layers check errors) |
+| Fragmentation fields | Identification, Flags, Fragment Offset in the header | Removed; a Fragment extension header is used, and only the source fragments |
+| Lifetime field | Time to Live (TTL) | Hop Limit |
+| Upper-layer protocol | Protocol | Next Header (also points to extension headers) |
+| QoS field | Type of Service (ToS / DSCP) | Traffic Class |
+| Flow handling | No flow field | 20-bit Flow Label marks packets of one flow |
+| Options | Options field inside the header | Separate extension headers chained by Next Header |
+| Length field | Total Length (header + data) | Payload Length (data after the base header) |
+
+Why the IPv6 header is better
+- A fixed size means routers know where every field is, so hardware can process it quickly.
+- No checksum means routers do not recompute it at every hop.
+- No fragmentation in routers saves router work.
+- Extension headers keep the base header simple; most routers skip them.
+
+Points to note
+- The IPv6 header is bigger (40 bytes vs 20 bytes) only because addresses are 4 times longer; it actually has fewer fields.
+- Fields kept in IPv6: Version, source address and destination address. Fields renamed: TTL to Hop Limit, Protocol to Next Header, ToS to Traffic Class, Total Length to Payload Length.
+
+## 17. ১ (গ) IPv6 *[Gas Transmission Company Limited Sub Assistant Engineer (CSE) 26.11.2021 (ET: BUET)]*
+
+Answer: IPv6 (Internet Protocol version 6) is the newest version of the Internet Protocol. It uses 128-bit addresses instead of the 32-bit addresses of IPv4, so it can give a unique address to almost every device in the world.
+
+(Answered in English, as required for IT topics. The question is part (গ) of "সংক্ষেপে লিখ" (write short notes), so this is a short note.)
+
+Why IPv6 was needed
+- IPv4 has only 2^32 (about 4.3 billion) addresses, and they have run out.
+- IPv6 has 2^128 (about 3.4 × 10^38) addresses, enough for phones, computers and billions of IoT devices.
+
+How an IPv6 address is written
+```
+   Full form   :  2001:0db8:0000:0000:0000:ff00:0042:8329
+   Short form  :  2001:db8::ff00:42:8329
+
+   - 8 groups, each group = 16 bits = 4 hexadecimal digits
+   - groups are separated by a colon ( : )
+   - leading zeros in a group can be dropped
+   - one run of all-zero groups can be replaced by ::
+     (only once in an address)
+```
+
+Main features
+- Bigger address space: 128-bit addresses.
+- Simpler header: a fixed 40-byte header with no checksum, so routers work faster.
+- No broadcast: it uses `unicast`, `multicast` and `anycast` addresses.
+- Auto-configuration: with `SLAAC` a host can make its own address without a DHCP server.
+- Better security: `IPsec` support is part of the design.
+- No need for NAT: there are enough public addresses for every device.
+- Fragmentation is done only by the sender, not by routers.
+
+Points to note
+- Loopback address in IPv6 is `::1` (in IPv4 it is `127.0.0.1`).
+- IPv6 uses NDP (Neighbor Discovery Protocol) in place of ARP.
+
+## 18. What is IPv6? Why IPv6 needed? *[The Security Printing Corporation (Bangladesh) Ltd. Sub Assistant Maintenance Engineer 15.01.2022]*
+
+Answer: IPv6 (Internet Protocol version 6) is the newest version of the Internet Protocol; it gives every device a 128-bit address written in hexadecimal. It is needed mainly because the 32-bit IPv4 address space (about 4.3 billion addresses) has run out, while IPv6 gives about 3.4 × 10^38 addresses and also brings simpler headers, auto-configuration and built-in security support.
+
+What is IPv6
+- It is a network-layer (layer 3) protocol, like IPv4. It decides how packets are addressed and routed.
+- An address has 128 bits, written as 8 groups of 4 hex digits separated by colons.
+
+```
+Full form   : 2001:0db8:0000:0000:0000:ff00:0042:8329
+Short form  : 2001:db8::ff00:42:8329
+              (leading zeros removed, one run of zero groups shown as ::)
+```
+
+Why IPv6 is needed
+- Address shortage: IPv4 has only 2^32 ≈ 4.3 billion addresses. Phones, laptops and IoT devices need far more. IPv6 has 2^128 ≈ 3.4 × 10^38 addresses.
+- No need for NAT: IPv4 hides many devices behind one public IP using NAT. With IPv6, every device can have its own public address, so end-to-end connection is easy.
+- Auto-configuration: with SLAAC, a device can make its own address without a DHCP server.
+- Simpler, faster header: a fixed 40-byte header with no checksum, so routers process packets faster. Routers also do not fragment packets.
+- Better security support: IPsec support is part of the IPv6 standard.
+- Better for mobile devices and real-time traffic (flow label field for QoS).
+
+| Point | IPv4 | IPv6 |
+|---|---|---|
+| Address size | 32 bits | 128 bits |
+| Total addresses | About 4.3 billion | About 3.4 × 10^38 |
+| Written as | Dotted decimal `192.168.1.1` | Hex with colons `2001:db8::1` |
+| Header | 20–60 bytes, has checksum | Fixed 40 bytes, no checksum |
+| Address setup | Manual or DHCP | SLAAC or DHCPv6 |
+| NAT | Common | Not needed |
+| Broadcast | Yes | No (uses multicast) |
+| IPsec | Optional | Built into the standard |
+
+Points to note
+- IPv4 and IPv6 cannot talk directly; dual stack, tunnelling or translation is used during the change-over.
+- `::1` is the IPv6 loopback address (like `127.0.0.1` in IPv4).
+
+# Flow Control & Data Link Layer (Stop-and-Wait) (18)
 
 ## 1. Spanning Tree Protocol (STP): Why is Spanning Tree Protocol used? Why do loops occur in switches, and how does STP work to prevent loops? *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
@@ -18324,6 +20466,1321 @@ Answer:
     - FCS (Frame Check Sequence) — 4 bytes of CRC-32 in the trailer, covering everything from the destination address to the pad. The receiver recomputes it and discards the frame if it does not match.
 
     - Frame size: minimum 64 bytes, maximum 1518 bytes, not counting the preamble and SFD. A jumbo frame extends the data field up to 9000 bytes but is outside the standard.
+
+## 16. 7 (c) Describe CSMA/CD protocol for medium access control. *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 (ET: N/A)]*
+
+Answer: CSMA/CD (Carrier Sense Multiple Access with Collision Detection) is the medium access control method of classic shared Ethernet (IEEE 802.3). A station listens before sending, sends only when the line is free, keeps listening while sending, and if it detects a collision it stops, sends a jam signal, waits a random backoff time and tries again.
+
+Meaning of the name
+- `Carrier Sense`: listen to the cable first. Send only if no one else is sending.
+- `Multiple Access`: many stations share the same cable.
+- `Collision Detection`: while sending, check if another signal has mixed with ours.
+
+Steps of CSMA/CD
+
+```
+Frame ready
+   |
+Sense the channel --busy--> wait (keep sensing)
+   | idle
+Start sending and keep listening
+   |
+Collision? --no--> finish frame --> success
+   | yes
+Stop, send 32-bit JAM signal
+   |
+n = n + 1; if n > 15 --> give up (abort)
+   |
+Wait K x slot time, K random in 0 .. 2^min(n,10) - 1
+   |
+Go back to "Sense the channel"
+```
+
+- Jam signal: a short 32-bit signal that makes sure every station knows a collision has happened.
+- Binary exponential backoff: after the nth collision, wait a random number K of slot times, K from 0 to 2^n - 1 (n capped at 10). Each new collision doubles the range, so stations spread out.
+- Slot time for 10 Mbps Ethernet is 512 bit times = 51.2 µs.
+
+Why a minimum frame size (64 bytes)
+- The sender must still be sending when news of a collision comes back from the far end.
+- So frame transmission time must be at least 2 x the propagation delay.
+- Minimum frame length = 2 x Tp x bandwidth. In 10 Mbps Ethernet this is 512 bits = 64 bytes.
+
+Example
+Station A and B both find the cable idle and start at almost the same time. Their signals collide. Both detect it, send the jam signal and stop. A picks K = 0 and resends at once; B picks K = 1 and waits 51.2 µs, finds the cable busy and waits. A's frame gets through.
+
+Points to note
+- CSMA/CD works on wired, half-duplex links. Modern full-duplex switched Ethernet has no collisions, so it does not need it.
+- Wireless LAN uses CSMA/CA (collision avoidance), because a radio cannot listen while sending.
+
+## 17. How stop and wait ARQ is used for reliable data transfer? *[Combined Bank Senior Officer (IT) 31.01.2022]*
+
+Answer: In Stop-and-Wait ARQ (Automatic Repeat reQuest) the sender sends one frame and then waits for its acknowledgement (ACK). If the ACK does not arrive before a timer expires, the sender sends the same frame again. Sequence numbers 0 and 1 let the receiver throw away duplicate copies. This way every frame reaches the receiver once and in order, so the data transfer is reliable.
+
+How it works
+- The sender keeps a copy of the frame and starts a timer when it sends it.
+- The receiver checks the frame (for example with CRC). If it is correct, it passes it up and sends an ACK naming the next expected frame.
+- When the ACK arrives, the sender stops the timer and sends the next frame.
+- If the frame or the ACK is lost or damaged, the timer runs out and the sender retransmits the saved copy.
+- Frames are numbered alternately 0, 1, 0, 1. One bit is enough, because only one frame is outstanding at a time.
+
+![Stop-and-wait ARQ timeline: frames 0 and 1 are acknowledged, a lost frame is resent after a timeout, and a lost ACK causes a resend that the receiver discards as a duplicate](images/stop-and-wait-arq.png)
+
+*Normal transfer, a lost frame and a lost ACK, all handled by timeout and retransmission.*
+
+How each problem is handled
+
+| Problem | What happens | Result |
+|---|---|---|
+| Frame lost | No ACK comes back; timer expires; sender resends the frame | Frame delivered |
+| Frame damaged | Receiver finds the error and discards it (no ACK); timer expires; resend | Correct frame delivered |
+| ACK lost | Timer expires; sender resends; receiver sees the same sequence number, discards the duplicate and sends the ACK again | No duplicate data |
+| ACK delayed | Sender may resend; the late ACK is matched by its number, so it is not confused with a new one | Order kept |
+
+Why it is reliable
+- Error detection (checksum/CRC) catches damaged frames.
+- Timer plus retransmission recovers lost frames and lost ACKs.
+- Sequence numbers stop duplicates.
+- One frame at a time also gives simple flow control: a fast sender cannot flood a slow receiver.
+
+Drawback
+- The link is idle while the sender waits. Efficiency `= 1 / (1 + 2a)`, where `a = propagation delay / transmission time`. On long or fast links this is very low, so Go-Back-N and Selective Repeat ARQ are used instead.
+
+## 18. 10(b) Elaborate the processes of CSMA/CD and CSMA/CA. *[47th BCS Computer Science (971) (ET: BPSC)]*
+
+Answer: CSMA/CD and CSMA/CA are rules that let many stations share one medium. Both listen before sending (carrier sense). CSMA/CD (Collision Detection) finds a collision while sending and then stops; it was made for wired Ethernet (IEEE 802.3). CSMA/CA (Collision Avoidance) tries to stop a collision before it happens; it is used in Wi-Fi (IEEE 802.11).
+
+Process of CSMA/CD
+```
+ Frame ready
+     |
+     v
+ Is the medium idle? --No--> keep listening
+     | Yes
+     v
+ Send the frame and listen at the same time
+     |
+     v
+ Collision detected? --No--> frame sent, done
+     | Yes
+     v
+ Stop, send a jam signal
+     |
+     v
+ Attempts reached 16? --Yes--> give up, report an error
+     | No
+     v
+ Wait a random (backoff) time, then try again
+```
+- Jam signal: a short signal that tells every station that a collision happened.
+- Binary exponential backoff: after the n-th collision a station waits a random number of slot times from 0 to 2ⁿ − 1 (n stops growing at 10). So the waiting range doubles when the network is busy.
+- A frame must be long enough that the sender is still sending when the collision signal comes back: frame time ≥ 2 × propagation time. This is why Ethernet has a minimum frame of 64 bytes.
+
+Process of CSMA/CA
+```
+ Frame ready
+     |
+     v
+ Is the medium idle for a DIFS time? --No--> wait until it is
+     | Yes
+     v
+ Count down a random backoff time
+ (pause when the medium is busy, continue when idle again)
+     |
+     v
+ Counter = 0 : (optional) send RTS, receive CTS
+     |
+     v
+ Send the whole frame
+     |
+     v
+ Receiver waits SIFS, then sends an ACK
+     |
+     v
+ ACK received? --Yes--> done
+     | No
+     v
+ Double the backoff range and try again
+```
+- DIFS and SIFS are fixed waiting gaps. SIFS is shorter, so an ACK or CTS always goes before new data.
+- RTS/CTS (Request To Send / Clear To Send): a small handshake that reserves the medium. Stations that hear the CTS stay silent, which reduces the hidden terminal problem.
+- ACK is needed because the sender cannot see a collision by itself.
+
+Why Wi-Fi does not use CSMA/CD
+- A radio's own signal is much stronger than the signal it receives, so it cannot hear a collision while sending.
+- Two stations may not hear each other but both reach the same access point (hidden terminal).
+
+Comparison
+
+| Point | CSMA/CD | CSMA/CA |
+|---|---|---|
+| Works | After a collision happens | Before a collision happens |
+| Aim | Detect it and recover fast | Lower the chance of a collision |
+| Medium | Wired | Wireless |
+| Standard | IEEE 802.3 | IEEE 802.11 |
+| Random wait | After a collision | Before sending |
+| Jam signal | Yes | No |
+| ACK for each frame | No | Yes |
+| RTS/CTS | No | Optional |
+| Overhead | Low | Higher (waiting, ACK, RTS/CTS) |
+
+Points to note
+- CSMA/CD is needed only on half-duplex links (hub, old bus). Modern switched Ethernet is full duplex, so there are no collisions and CSMA/CD is not used.
+- CSMA/CA reduces collisions; it does not remove them completely.
+
+# Network Topologies (16)
+
+## 1. What is network topology? Define and describe different types of network topology. *[Combined Bank Assistant Network Engineer 16-10-2026]*
+
+    Answer: Network topology is the schematic layout and arrangement of network nodes and connecting communication links in a computer network.
+
+    - Types of Network Topologies:
+      - Star Topology: All nodes are individually connected to a central hub or switch. If a cable fails, only that single node is disconnected. Easy to troubleshoot, but if the central switch fails, the entire network goes down.
+      - Bus Topology: All devices share a single common transmission backbone cable terminated at both ends. Simple and cost-effective for small networks, but cable break stops all communication and collisions increase with nodes.
+      - Ring Topology: Each device is connected to exactly two neighboring devices, forming a circular unidirectional/bidirectional loop (Token Ring). Predictable performance without collisions, but a single link failure can break the whole ring.
+      - Mesh Topology: Every device connects via dedicated point-to-point links to other devices (Full mesh: `n*(n-1)/2` links; Partial mesh). Offers highest redundancy, fault tolerance, and security, but requires expensive cabling.
+      - Tree (Hierarchical) Topology: Combines multiple star topologies connected to a central bus backbone in a parent-child hierarchy. Scalable and easy to manage hierarchically.
+      - Hybrid Topology: Combination of two or more distinct topologies (e.g., Star-Bus or Star-Ring) used in enterprise networks.
+
+   The common topologies
+   ![A bus topology with all nodes attached to a single backbone cable](images/topology-bus-gfg.webp)
+
+   *Bus: one backbone, terminators at both ends, cheap but fragile. (Diagram: GeeksforGeeks, "Types of Network Topology".)*
+
+   ![A ring topology with nodes joined in a closed circular path](images/topology-ring-gfg.webp)
+
+   *Ring: data circulates in one direction; a token often controls who may transmit. (Diagram: GeeksforGeeks, "Types of Network Topology".)*
+
+   ![A star topology with all nodes cabled to one central hub](images/topology-star-gfg.webp)
+
+   *Star: the most common layout in real offices today. (Diagram: GeeksforGeeks, "Types of Network Topology".)*
+
+   ![A mesh topology with a direct link between every pair of nodes](images/topology-mesh-gfg.webp)
+
+   *Mesh: maximum reliability at maximum cost — used for backbones, not for desks. (Diagram: GeeksforGeeks, "Types of Network Topology".)*
+
+   ![A tree topology in which star-connected groups hang from a shared backbone](images/topology-tree-gfg.webp)
+
+   *Tree: a hierarchy of stars, which is how most campus networks are actually built. (Diagram: GeeksforGeeks, "Types of Network Topology".)*
+
+## 2. What is Star vs Mesh Topology? *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 CMPCT 1449 (ET: N/A)]*
+
+Answer:
+
+   Star topology — every device is connected by its own cable to a central device, usually a switch. All traffic passes through that centre.
+
+   Mesh topology — every device has a direct dedicated link to every other device, so traffic never passes through a third node.
+
+| Point | Star | Mesh |
+|---|---|---|
+| Links for n devices | n | n(n − 1) / 2 |
+| Ports per device | 1 | n − 1 |
+| Central device | Needed (hub or switch) | Not needed |
+| Single point of failure | Yes — the central device | No |
+| Cabling cost | Low | Very high |
+| Fault isolation | Easy, a bad cable affects one node | Easy, many alternative paths |
+| Expansion | Very easy, just add a cable | Hard, every new node needs a link to all others |
+| Typical use | Almost all LANs today | Backbone links, WAN cores, wireless mesh |
+
+   - Example: an office LAN with PCs connected to a switch is star. Router-to-router links in an ISP backbone are mesh.
+
+   Star against mesh
+   ![A star topology in which every node connects to one central hub](images/topology-star-gfg.webp)
+
+   *In a star, every device has exactly one cable, running to the central hub or switch — cheap and easy to manage, but the hub is a single point of failure. (Diagram: GeeksforGeeks, "Types of Network Topology".)*
+
+   ![A mesh topology in which every node is connected directly to every other node](images/topology-mesh-gfg.webp)
+
+   *In a full mesh, every device is wired to every other device. It survives any single cable failure, but n devices need n(n−1)/2 links, so the cost grows very fast. (Diagram: GeeksforGeeks, "Types of Network Topology".)*
+
+## 3. (b) Define network topology and classify it. *[Cadet College (Combined) Lecturer ICT 11.05.2025 CMPCT 1446 (ET: N/A)]*
+
+Answer:
+
+   Definition
+   - Network topology is the arrangement of the devices and the links in a network — how the nodes are connected to each other.
+   - Physical topology is the actual cable layout. Logical topology is the path the data actually follows, which can be different. A modern Ethernet LAN is physically a star but logically a bus.
+
+   Classification
+
+```
+                        NETWORK TOPOLOGY
+                               |
+                  +------------+------------+
+                  |                         |
+            +-----------+            +-------------+
+            | PHYSICAL  |            |   LOGICAL   |
+            | how the   |            | how the DATA|
+            | cables    |            | actually    |
+            | are laid  |            | flows       |
+            +-----------+            +-------------+
+                  |
+     +-------+-------+-------+-------+-------+
+     |       |       |       |       |       |
+   +-----+ +-----+ +-----+ +-----+ +-----+ +-------+
+   | BUS | |RING | |STAR | |MESH | |TREE | |HYBRID |
+   +-----+ +-----+ +-----+ +-----+ +-----+ +-------+
+
+      A network can be physically a STAR (every device cabled
+      to a central switch) while being logically a BUS - which
+      is exactly how early Ethernet hubs worked.
+```
+
+   - Bus — all devices tap into one common backbone cable.
+   - Ring — each device connects to exactly two neighbours, forming a closed loop.
+   - Star — every device connects to one central hub or switch.
+   - Mesh — every device has a dedicated link to every other device.
+   - Tree — several star segments joined to a common backbone, in a hierarchy.
+   - Hybrid — a mixture of two or more of the above, which is what most real networks are.
+
+## 4. Write 4 topology name? *[BARI Assistant Maintenance Engineer 10.05.2024 CMPCT 1461 (ET: N/A)]*
+
+   Answer: The four main network topologies are **Bus, Ring, Star and Mesh**.
+
+   | # | Topology | Shape | One-line summary |
+   |---|---|---|---|
+   | 1 | **Bus** | One shared backbone cable | Cheapest; the backbone is a single point of failure |
+   | 2 | **Ring** | A closed loop | Data travels one way; one break stops everything |
+   | 3 | **Star** | All devices cabled to a central switch | **What almost every real LAN uses today** |
+   | 4 | **Mesh** | Every device linked to every other | Most reliable, most expensive |
+
+   Drawn out
+   ```
+      BUS                          RING
+
+      [T]--+--+--+--+--[T]            (A)---(B)
+           |  |  |  |                  |      |
+           A  B  C  D                 (D)---(C)
+
+      STAR                         MESH (full)
+
+          A                            (A)-------(B)
+          |                             | \     / |
+      D-[SW]-B                          |   \ /   |
+          |                             |   / \   |
+          C                            (D)-------(C)
+   ```
+
+   Two more, when more than four are asked
+   - **Tree (hierarchical)** — stars joined to a backbone, the usual shape of a large campus network.
+   - **Hybrid** — any mixture of the above, which is what nearly every real network actually is.
+
+   Quick comparison
+
+   | Point | Bus | Ring | **Star** | Mesh |
+   |---|---|---|---|---|
+   | Cable needed | Least | Medium | Medium | **Most** |
+   | Cost | Lowest | Medium | Medium | Highest |
+   | Single point of failure | The backbone | Any node | The **central switch** | **None** |
+   | Fault finding | Hard | Hard | **Easy** | Hard |
+   | Adding a device | Disrupts the bus | Breaks the ring | **Trivial** | Needs n−1 new links |
+
+   Points to note
+   - **Physical** topology is how the cables run; **logical** topology is how the data actually flows. Early Ethernet with hubs was physically a **star** but logically a **bus**.
+   - For a full mesh of **n** nodes: **`n(n−1)/2` cables** and `n − 1` ports on every device.
+
+## 5. What is Network Topology? Distinguish between Bus, Ring, Tree and Star topology. Discuss how the Bus topology works. *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 CMPCT 530 (ET: MIST)]*
+
+Answer:
+
+   Network topology
+   - The physical or logical arrangement of nodes and links in a network — that is, how the computers are connected to one another.
+
+   Difference
+
+| Point | Bus | Ring | Tree | Star |
+|---|---|---|---|---|
+| Layout | One backbone cable, all nodes tap in | Closed loop, each node joins two neighbours | Hierarchy of star segments on a backbone | All nodes joined to one central device |
+| Cable needed | Least | One link per node | Medium | One link per node plus a central device |
+| Central device | None | None | Root switch and secondary switches | Hub or switch |
+| Failure of one node | Does not stop the network | Breaks the ring in a single ring | Affects only that branch | Affects only that node |
+| Failure of main cable | Whole network stops | Whole ring stops | The branch below stops | Whole network stops if the switch fails |
+| Fault finding | Very difficult | Difficult | Easy per branch | Very easy |
+| Expansion | Limited by backbone length | Must break the ring to add a node | Very easy, add another branch | Very easy |
+| Data flow | Broadcast on the shared line | Token passes node to node | Down the hierarchy | Through the central device |
+
+   How bus topology works
+   - All nodes attach to a single backbone cable via a drop line and tap; both ends carry a terminator to absorb the signal (stop reflection).
+   - A transmitted signal travels both directions along the backbone and reaches every node; each node checks the destination MAC and only the match keeps the frame.
+   - Since the cable is shared, simultaneous transmissions collide, so bus Ethernet uses CSMA/CD (listen before sending; on collision, stop, random backoff, retry). Only one node transmits at a time, so bandwidth is shared and performance drops as nodes are added — why bus topology is obsolete today.
+
+   The four topologies drawn out
+   ![A bus topology in which all nodes tap into one shared backbone cable](images/topology-bus-gfg.webp)
+
+   *Bus — one shared backbone. Cheapest to lay, but a single break in the backbone takes the whole network down. (Diagram: GeeksforGeeks, "Types of Network Topology".)*
+
+   ![A ring topology in which nodes are connected in a closed loop and data travels from one node to the next](images/topology-ring-gfg.webp)
+
+   *Ring — a closed loop, with data passed from neighbour to neighbour in one direction. (Diagram: GeeksforGeeks, "Types of Network Topology".)*
+
+   ![A star topology in which every node has its own cable to a central hub or switch](images/topology-star-gfg.webp)
+
+   *Star — every node on its own cable to a central device, which is why one failed cable affects only one machine. (Diagram: GeeksforGeeks, "Types of Network Topology".)*
+
+   ![A tree topology in which several star groups are connected to a common backbone, forming a hierarchy](images/topology-tree-gfg.webp)
+
+   *Tree — stars joined to a backbone, giving a hierarchy that scales well across floors and buildings. (Diagram: GeeksforGeeks, "Types of Network Topology".)*
+
+## 6. What is Topology in data communication? What are differences between Bus, Ring, Tree and Star topology? Purpose of IEEE 802.11 committee. *[Combined Bank Senior Officer (IT) 13.10.2023 CMPCT 512 (ET: MIST)]*
+
+Answer:
+
+   Topology
+   - Topology is the way the devices and links in a network are arranged — the geometric layout of the nodes and the cables joining them.
+
+   Difference
+
+| Point | Bus | Ring | Tree | Star |
+|---|---|---|---|---|
+| Structure | Single backbone cable | Closed loop | Hierarchical branches on a backbone | Central hub or switch |
+| Cable cost | Lowest | Low | Medium | Medium |
+| Node failure impact | Network keeps running | Single ring breaks | Only that branch | Only that node |
+| Backbone or centre failure | Whole network down | Whole ring down | Branch below is cut off | Whole network down |
+| Access method | CSMA/CD | Token passing | Depends on the segment | Switched, no contention |
+| Troubleshooting | Hardest | Hard | Moderate | Easiest |
+| Scalability | Poor | Poor | Very good | Good |
+| Used today | Obsolete | Rare, used in FDDI and some MANs | Enterprise and campus networks | Standard for every LAN |
+
+   Purpose of the IEEE 802.11 committee
+   - It is the IEEE working group that writes the standards for Wireless LAN.
+   - It defines the physical layer and the MAC sublayer for wireless networking — the frequency bands, modulation, frame format and the CSMA/CA access method.
+   - It makes equipment from different vendors interoperable, which is what the Wi-Fi brand certifies.
+   - It has produced the family 802.11a, b, g, n (Wi-Fi 4), ac (Wi-Fi 5), ax (Wi-Fi 6) and be (Wi-Fi 7), and the security amendment 802.11i that gave WPA2.
+
+## 7. What is Personal Area Network? What is needed component and explain? *[Mongla Port Authority Assistant Programmer 2023 CMPCT 572 (ET: N/A)]*
+
+Answer:
+
+   Personal Area Network (PAN)
+   - A very small network built around one person, covering about 10 metres, that connects the devices a single user carries or keeps on a desk.
+   - It may be wired (USB, FireWire) or wireless — WPAN using Bluetooth, Zigbee, NFC or infrared.
+   - Example: a phone connected to a smartwatch, a wireless headset and a car audio system at the same time.
+
+   Components needed
+   - End devices — the phone, laptop, smartwatch, headset, printer or sensor that will take part.
+   - Wireless adapter or transceiver in each device — the Bluetooth, Zigbee, NFC or infrared radio chip that sends and receives.
+   - A master or coordinator device — usually the phone or laptop. In Bluetooth the master plus up to seven active slaves form a piconet.
+   - Communication protocol — Bluetooth (IEEE 802.15.1), Zigbee (802.15.4), NFC or IrDA, which defines pairing, addressing and data format.
+   - Cables or connectors when the PAN is wired, such as USB.
+   - Security mechanism — pairing with a PIN, authentication and encryption, since the signal is in the open air.
+   - Optionally a gateway, when the PAN must reach the internet through a phone or router.
+
+## 8. (খ) একটি নেটওয়ার্কে n সংখ্যক ডিভাইসের জন্যে Bus, Mesh এবং Star টপোলজিতে তারের লিংকগুলোর সংখ্যা কত? *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 628 (ET: N/A)]*
+
+Answer:
+
+| Topology | Number of links for n devices | Ports needed per device |
+|---|---|---|
+| Bus | n drop lines on 1 backbone cable | 1 |
+| Star | n | 1 |
+| Mesh | n(n − 1) / 2 | n − 1 |
+
+   Reasoning
+   ```
+   Bus   : one common backbone; each device taps in with one drop line → n drop lines.
+   Star  : each device has one cable to the central switch → n links.
+   Mesh  : each device links to the other (n − 1) devices → n(n − 1) links counted twice,
+           because a link is shared by two devices → n(n − 1) / 2 links.
+   ```
+
+   Example with n = 5
+   ```
+   Bus   : 1 backbone + 5 drop lines
+   Star  : 5 links
+   Mesh  : 5 × 4 / 2 = 10 links, and each device needs 4 ports
+   ```
+
+   - This is why mesh is used only where reliability matters more than cost: the link count grows with the square of n.
+
+## 9. Write down the types of topology. *[BARI Assistant Maintenance Engineer 26.08.2022 CMPCT 702 (ET: N/A)]*
+
+   Answer: Topology is divided into **physical** (how the cables actually run) and **logical** (how the data flows).
+
+   **Physical topology types**
+
+   | # | Topology | Description |
+   |---|---|---|
+   | 1 | **Bus** | All devices share one backbone cable, with a terminator at each end |
+   | 2 | **Ring** | Each device connects to two neighbours, forming a closed loop |
+   | 3 | **Star** | Every device has its own cable to a central switch or hub |
+   | 4 | **Mesh** | Devices interconnect — **full mesh** (every pair) or **partial mesh** (selected pairs) |
+   | 5 | **Tree** | Hierarchical: stars joined to a backbone |
+   | 6 | **Hybrid** | Any combination of the above |
+
+   Drawn out
+   ```
+      BUS                          RING                 STAR
+
+      [T]-+-+-+-[T]                 (A)---(B)              A
+          | | |                      |      |              |
+          A B C                     (D)---(C)          D-[SW]-B
+                                                           |
+                                                           C
+
+      MESH (full)                  TREE
+
+      (A)-------(B)                      [Root switch]
+       | \     / |                        /          \
+       |   \ /   |                   [SW1]            [SW2]
+       |   / \   |                   /   \            /   \
+      (D)-------(C)                 A     B          C     D
+   ```
+
+   Comparison
+
+   | Point | Bus | Ring | **Star** | Mesh | Tree |
+   |---|---|---|---|---|---|
+   | Cable | Least | Medium | Medium | **Most** | High |
+   | Cost | Lowest | Medium | Medium | Highest | High |
+   | Single point of failure | Backbone | Any node | Central device | **None** | Root |
+   | Fault finding | Hard | Hard | **Easy** | Hard | Medium |
+   | Where used | Obsolete | Obsolete / FDDI | **Almost every LAN** | Backbones, critical links | **Campus networks** |
+
+   **Physical versus logical**
+   ```
+      A network can be PHYSICALLY a star and LOGICALLY a bus.
+
+      Early Ethernet with a HUB : every PC cabled to the hub
+      (physical star), but the hub repeated every frame to
+      every port, so all devices shared one collision domain
+      (logical bus).
+
+      Replacing the hub with a SWITCH keeps the physical star
+      but makes each port its own segment.
+   ```
+
+   Points to note
+   - **Star is the standard today** because one failed cable affects only one device and troubleshooting is simple.
+   - Full mesh needs **`n(n−1)/2`** cables, which grows very fast — 10 nodes need 45 links. That is why full mesh is used only for backbones and critical links.
+
+## 10. What is network topology? Write the name all different topology used in computer networking with example, diagram and their activities. *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CMPCT 673 (ET: N/A)]*
+
+Answer:
+
+   Network topology is the arrangement of nodes and links in a network — how the devices are physically or logically connected.
+
+```
+ BUS                           RING
+ ---+----+----+----+---         A --- B
+    |    |    |    |            |     |
+    A    B    C    D            D --- C
+
+ STAR                          MESH
+      A                          A-----B
+      |                          |\   /|
+ B -- SW -- C                    | \ / |
+      |                          | / \ |
+      D                          D-----C
+
+ TREE
+        Root switch
+        /         \
+   Switch1      Switch2
+    /   \        /   \
+   A     B      C     D
+```
+
+   - Bus — one backbone cable with terminators at both ends. The signal reaches every node and only the addressed node keeps it. Uses CSMA/CD. Example: old 10Base2 Ethernet.
+   - Ring — a closed loop; data moves node to node in one direction and a token decides who may send. Example: Token Ring, FDDI.
+   - Star — every node has its own cable to a central switch, which forwards each frame only to the destination port. Example: every modern office LAN.
+   - Mesh — every node has a dedicated link to every other node, so there are many alternative paths. Example: ISP backbone routers, wireless mesh.
+   - Tree — star segments connected in a hierarchy to a common backbone, with a root switch at the top. Example: a campus network with a core switch and floor switches.
+   - Hybrid — a mixture, for example a star-bus or star-ring. Example: a large enterprise network.
+
+## 11. Write down the Disadvantages of Bus topology. *[DMLC Assistant Teacher (ICT) 2021 CMPCT 825 (ET: N/A)]*
+
+Answer: In a bus topology every device is tapped onto one shared backbone cable, with a terminator at each end. That single shared cable is the source of almost every disadvantage below.
+
+   ```
+   T--+-------+-------+-------+-------+--T
+      |       |       |       |       |
+     PC1     PC2     PC3     PC4     PC5     (T = terminator)
+   ```
+
+   Disadvantages
+
+   - **Single point of failure.** If the backbone cable breaks anywhere, the whole network goes down — or splits into two halves that cannot see each other. There is no alternative path.
+   - **Fault finding is very hard.** A break, a loose tap or a bad terminator anywhere affects everyone equally, and there is no central device to test from. The technician has to walk the cable.
+   - **Only one node can transmit at a time.** The bandwidth is shared by everyone, so the capacity each machine actually gets falls as more machines are added.
+   - **Frequent collisions.** Because the medium is shared, two nodes can transmit together and corrupt both frames. **CSMA/CD** with random backoff is needed, and under heavy load most of the capacity is spent on collisions and retries instead of data.
+   - **Poor performance and high packet loss under load.** Combined with the point above, a busy bus network slows down sharply — it does not degrade gently.
+   - **Limited cable length and limited number of nodes.** The signal weakens (attenuates) along the backbone and at every tap, so a repeater is needed beyond a certain length.
+   - **Terminators are compulsory at both ends.** Without them the signal reflects back along the cable and interferes with new signals, and the network stops working. A missing or wrong terminator is a classic hard-to-find fault.
+   - **No security or privacy.** Every frame passes every node, so any machine with its card in promiscuous mode can read all the traffic.
+   - **Disruption when working on the cable.** Cutting into the backbone to add or remove a node disturbs the whole segment.
+   - **Not suitable for large networks.** All of the above get worse with size, which is why bus topology has been replaced by star topology with a switch.
+
+   For balance — its advantages
+   - Needs the least cable, so it is cheap; simple to understand and to lay out; works acceptably for a very small network.
+
+   Points to note
+   - The one-line answer examiners look for: **the shared backbone is a single point of failure, and the shared bandwidth causes collisions.**
+   - A modern star with a **switch** fixes both problems: each node has its own cable, and the switch gives each port its own collision-free full-duplex link.
+
+## 12. (b) Define network topologies with features. *[National University Assistant Programmer 2020 CMPCT 977 (ET: DU)]*
+
+Answer:
+
+    Network topology is the physical or logical arrangement of the nodes and links in a network.
+
+    Bus
+    - One shared backbone cable with terminators at both ends. Cheapest and easiest to lay, but a cable break kills the network and troubleshooting is hard.
+
+    Ring
+    - A closed loop where each node connects to two neighbours and data travels in one direction, controlled by a token. Equal access for all nodes and no collision, but one break stops the ring unless a dual ring is used.
+
+    Star
+    - Every node has its own cable to a central switch. Easy to install, easy to expand, and a fault affects only one node. The switch is the single point of failure.
+
+    Mesh
+    - Every node is linked to every other node, giving n(n − 1)/2 links. Highly reliable with many alternative paths and no traffic congestion, but very expensive in cable and ports.
+
+    Tree
+    - Star groups arranged in a hierarchy on a common backbone. Scales well and suits large campuses, but the whole branch fails if the parent node fails.
+
+    Hybrid
+    - A combination of two or more topologies. Flexible and reliable, but complex to design and costly.
+
+## 13. (d) List some various types of Topologies. What are the factors to choose a topology? *[BPSC Assistant Maintenance Engineer (ICT) 2020 CMPCT 1030 (ET: N/A)]*
+
+Answer:
+
+    Types of topology
+    - Bus, Ring, Star, Mesh, Tree and Hybrid.
+
+    Factors to consider when choosing a topology
+    - Cost — cable length, number of ports and the price of central devices. Mesh is the most expensive, bus the cheapest.
+    - Reliability and fault tolerance — how much damage one failed link or node causes, and whether alternative paths exist.
+    - Scalability — how easy it is to add new nodes later without disturbing the existing network.
+    - Size and geography of the area — one room, one floor, a whole campus or several cities.
+    - Number of nodes and expected traffic load, because a shared medium collapses under heavy traffic.
+    - Required bandwidth and performance, including whether dedicated bandwidth per node is needed.
+    - Ease of installation and maintenance, and how quickly a fault can be located.
+    - Security — whether every node should be able to hear all traffic.
+    - Cabling and hardware available, and the type of medium to be used.
+    - Future expansion plan and budget for it.
+
+## 14. (খ) Bus and Ring টপোলজির মধ্যে কোনটি ভালো এবং কেন? *[16th NTRCA Lecturer (ICT) (CSE): 2019 CMPCT 1067 (ET: N/A)]*
+
+Answer:
+
+    Ring topology is generally better than bus topology.
+
+    Reasons
+    - No collision. In a ring only the node holding the token may transmit, so there is no contention. In a bus, collisions rise with load and CSMA/CD wastes capacity.
+    - Predictable and fair access. Every node gets a turn, so the delay has an upper bound. In a bus a busy node can dominate the line.
+    - Better performance under heavy load. Bus performance collapses as traffic grows; ring throughput stays steady.
+    - The signal is regenerated at each node, so a ring can cover a longer distance than a bus, where the signal only weakens.
+    - Fault tolerance can be added with a dual ring, as in FDDI, which heals itself when one link breaks. A bus cannot do this.
+
+    Where bus is better
+    - Cheaper, needs the least cable, and is simpler to install for a very small network.
+
+    Limitation of the ring
+    - In a single ring, one broken link or one failed node stops the whole ring, and adding a node needs the ring to be opened.
+
+    - In practice both are obsolete. Modern networks use star, because a switch gives collision-free full-duplex links plus the easy fault isolation that neither bus nor ring offers.
+
+## 15. Draw Different type of Network topologies and mention their features. *[Sonali & Janata Bank Senior Officer (IT/ICT) 2018 CMPCT 1166 (ET: N/A)], [Bangladesh Bank Data Entry Operator (IT) 2020 (ET: N/A)]*
+
+Answer:
+
+```
+ BUS                              RING
+ ===+=====+=====+=====+===         A ---> B
+    |     |     |     |            ^      |
+    A     B     C     D            |      v
+ (terminator at both ends)         D <--- C
+
+ STAR                             MESH
+        A                           A-------B
+        |                           |\     /|
+   B -- SWITCH -- C                 |  \ /  |
+        |                           |  / \  |
+        D                           D-------C
+
+ TREE                             HYBRID
+        Root switch                    Star + Bus
+        /        \                  ===+=======+===
+   Switch1     Switch2                 |       |
+    /   \       /   \                 SW1     SW2
+   A     B     C     D                / \     / \
+                                     A   B   C   D
+```
+
+    Features
+
+| Topology | Main feature | Strength | Weakness |
+|---|---|---|---|
+| Bus | One shared backbone, terminators at both ends | Cheapest, least cable | Cable break stops everything, hard to troubleshoot |
+| Ring | Closed loop, token passing | No collision, fair and predictable access | One break stops the ring, hard to add nodes |
+| Star | All nodes joined to a central switch | Easy to install and expand, fault affects one node | Central switch is a single point of failure |
+| Mesh | Dedicated link between every pair, n(n−1)/2 links | Most reliable, no congestion, private links | Very expensive cabling and ports |
+| Tree | Hierarchy of star segments on a backbone | Scales well for large campuses | Whole branch fails if the parent fails |
+| Hybrid | Mixture of two or more topologies | Flexible, reliable, fits real buildings | Complex design and higher cost |
+
+## 16. Which topology is used when one PC relates to two servers, transfer data simultaneously? Justify your answer. *[Dutch Bangla Bank MTO Card Operation 16.02.2024 (ET: BUET)]*
+
+Answer: A mesh topology is used. The PC gets a separate, dedicated point-to-point link to each server, so it can send data to both servers at the same time without one transfer blocking the other.
+
+Diagram
+```
+                 link 1 (dedicated)
+              +----------------------> Server A
+              |                           |
+     PC ------+                           |  link 3 (between
+  (2 network  |                           |  the servers, in
+     ports)   |                           |  a full mesh)
+              +----------------------> Server B
+                 link 2 (dedicated)
+```
+
+Why mesh is the right choice
+- Dedicated links: link 1 carries only the PC - Server A data, and link 2 carries only the PC - Server B data. Each link gives its full speed to its own transfer.
+- Simultaneous transfer: the two transfers use different links, so no transfer has to wait and there is no collision between them.
+- Fault tolerance: if link 1 fails, the PC can still reach Server B, and can reach Server A through Server B if routing is set up.
+- Security and privacy: data on one link is seen only by the two devices at its ends.
+
+Number of links
+
+For 3 devices in a full mesh:
+```
+links = n(n - 1) / 2 = 3 × 2 / 2 = 3
+```
+This is small and cheap. The high cable cost of mesh matters only when there are many devices.
+
+Why the others are weaker here
+
+| Topology | What happens when the PC sends to both servers |
+|---|---|
+| Bus | All devices share one cable, so only one can send at a time |
+| Ring | Data passes through the devices one after another on a shared path |
+| Star | The PC has only one link to the switch, so both transfers share that link; if the switch fails, everything stops |
+| Mesh | Each server has its own link, so both transfers run together at full speed |
+
+Points to note
+- If only the two links PC - A and PC - B are present, without the link between the servers, it is a partial mesh.
+- In real offices a star with a switch is the most common layout, and it also lets a PC talk to two servers. But the two transfers then share the single PC - switch cable. That is why mesh is the better answer for "transfer data simultaneously".
+
+# Email Architecture & Protocols (SMTP, POP3, IMAP) (15)
+
+## 1. Sinthia wants to send an email to her friend (Afsana). He sends the email through application and transport layer. *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CMPCT 1323 (ET: DU)]*
+   * (a) Mention the protocol of application layer and transport layer.
+   * (b) Write down the steps of Mail transfer from Afsana to Sinthia.
+
+Answer:
+
+   (a) Protocols used
+
+| Layer | Protocol | Work it does |
+|---|---|---|
+| Application | SMTP (port 25, 587, 465) | Sends the mail from the client to the server, and from server to server |
+| Application | POP3 (port 110, 995) or IMAP (port 143, 993) | Downloads or reads the mail from the receiver's mailbox |
+| Application | DNS (port 53) | Finds the MX record, which names the mail server of the destination domain |
+| Transport | TCP | Carries all of the above reliably. SMTP, POP3 and IMAP all run over TCP, never UDP |
+
+   - TCP is used because an email must arrive complete and in order. A lost byte would corrupt the message, so the reliability, ordering and retransmission of TCP are essential.
+
+   (b) Steps of mail transfer
+
+```
+      EMAIL DELIVERY PATH
+
+      +----------------+        +------------------------------+
+      |    Afsana      |------->| Afsana's mail server         |
+      |  User Agent    |  SMTP  | (sender side)                |
+      +----------------+        +------------------------------+
+                                        |         ^
+                               DNS query|         | MX record
+                                        v         |
+                                +---------------------------+
+                                | DNS : MX record of        |
+                                | Sinthia's domain          |
+                                +---------------------------+
+                                        |
+                                        | SMTP
+                                        v
+                                +------------------------------+
+                                | Sinthia's mail server        |
+                                | (receiver side)              |
+                                +------------------------------+
+                                        |
+                                        v
+                                +------------------------------+
+                                | Sinthia's mailbox            |
+                                +------------------------------+
+                                        |
+                                        | POP3 / IMAP
+                                        v
+                                +------------------------------+
+                                |  Sinthia's User Agent        |
+                                +------------------------------+
+
+      SMTP PUSHES the mail from sender to the final server.
+      POP3 or IMAP PULLS it from the mailbox to the reader.
+```
+
+   - Step 1 — Afsana composes the mail in her user agent (Gmail app, Outlook or a browser) and presses send.
+   - Step 2 — the user agent opens a TCP connection to Afsana's own mail server and pushes the message to it using SMTP.
+   - Step 3 — Afsana's mail server reads the domain part of Sinthia's address and asks DNS for the MX record of that domain, which returns the name and then the IP address of Sinthia's mail server.
+   - Step 4 — Afsana's server opens a TCP connection on port 25 to Sinthia's mail server and transfers the message with SMTP. If the far server is busy the message waits in a queue and is retried.
+   - Step 5 — Sinthia's mail server accepts the message and places it in Sinthia's mailbox.
+   - Step 6 — when Sinthia opens her mail client, it fetches the message from the mailbox using POP3 (download and usually delete) or IMAP (keep on the server and stay in sync).
+
+   - Note the direction rule: SMTP is a push protocol and is used for every hop up to the receiver's mailbox. POP3 and IMAP are pull protocols and are used only for the last step, from the mailbox to the reader.
+
+   The path an email takes
+   ![An email travelling from the sender's client to the sender's mail server by SMTP, on to the recipient's mail server by SMTP, and finally pulled down to the recipient's client by POP3 or IMAP](images/smtp-model.webp)
+
+   *SMTP pushes mail **out and across**; POP3 and IMAP pull it **down** to the reader. That is why an email needs two different protocols to complete its journey. (Diagram: GeeksforGeeks, "Simple Mail Transfer Protocol (SMTP)".)*
+
+## 2. Which protocol is used for email received? *[BCC Assistant Programmer 11.11.2023 CMPCT 548 (ET: N/A)]*
+
+   Answer: Email is **received** using **POP3** or **IMAP**.
+
+   | Protocol | Full form | Port | Secure port | What it does |
+   |---|---|---|---|---|
+   | **POP3** | Post Office Protocol v3 | **110** | 995 (SSL) | **Downloads** mail to one device and normally deletes it from the server |
+   | **IMAP** | Internet Message Access Protocol | **143** | 993 (SSL) | **Keeps** mail on the server and **syncs** it across all devices |
+
+   **POP3 versus IMAP**
+
+   | Point | POP3 | IMAP |
+   |---|---|---|
+   | Where the mail lives | On the **device** | On the **server** |
+   | Multiple devices | Poor — each downloads separately | **Excellent** — all stay in sync |
+   | Server storage used | Little | More |
+   | Works offline | Yes, fully | Partly (cached copies) |
+   | Folders on the server | No | **Yes** |
+   | Read/unread status shared | No | **Yes** |
+   | Suits | One computer, limited server quota | **Phone + laptop + webmail together** |
+
+   ```
+      POP3 :  server --download--> device , then DELETE from server
+              Read it on your phone, and your laptop never sees it.
+
+      IMAP :  server <--sync--> every device
+              Read it on your phone, and it shows as read on
+              your laptop too. This is why IMAP is the default
+              in every modern mail service.
+   ```
+
+   **The complete picture — all three protocols**
+   ```
+      Sender's client ---SMTP(25)---> Sender's mail server
+                                            |
+                                          SMTP
+                                            v
+                                   Recipient's mail server
+                                            |
+                                   POP3(110) or IMAP(143)
+                                            v
+                                   Recipient's client
+
+      SMTP PUSHES mail out.
+      POP3 and IMAP PULL mail in.
+   ```
+
+   Points to note
+   - The one-line rule: **SMTP sends, POP3 and IMAP receive.** This is the single most examined point in email questions.
+   - SMTP is a **push** protocol and cannot be used to fetch mail — which is exactly why a separate retrieval protocol had to exist at all.
+
+## 3. Difference between: (i) SMTP and SNMP (ii) HTTP and HTTPs *[RAKUB Assistant Network System Engineer 03.11.2023 CMPCT 550 (ET: BIBM)]*
+
+Answer:
+
+   (i) SMTP vs SNMP
+
+| Point | SMTP | SNMP |
+|---|---|---|
+| Full form | Simple Mail Transfer Protocol | Simple Network Management Protocol |
+| Purpose | Sends email between clients and mail servers | Monitors and manages network devices |
+| Transport and port | TCP, port 25 (also 587 and 465) | UDP, port 161 for queries and 162 for traps |
+| Parties involved | Mail client and mail servers | Manager (NMS) and agents on routers, switches, servers |
+| What it carries | The email message itself | Device statistics such as CPU, interface traffic, errors, and alerts |
+| Operations | HELO, MAIL FROM, RCPT TO, DATA, QUIT | GET, GETNEXT, SET, TRAP, INFORM |
+| Reliability | Reliable, since TCP is used | Best effort, since UDP is used, so monitoring never adds load |
+
+   (ii) HTTP vs HTTPS
+
+| Point | HTTP | HTTPS |
+|---|---|---|
+| Full form | HyperText Transfer Protocol | HTTP Secure |
+| Port | 80 | 443 |
+| Encryption | None, data travels in plain text | Encrypted with SSL/TLS |
+| Security | Anyone on the path can read or alter the data | Gives confidentiality, integrity and server authentication |
+| Certificate | Not needed | Needs an SSL/TLS certificate from a CA |
+| Browser display | Marked "Not secure" | Padlock icon |
+| Speed | Slightly faster, no handshake | A small handshake cost, now negligible with TLS 1.3 and HTTP/2 |
+| Use | Obsolete for real sites | Required for login, payment, and in practice for every site today |
+
+   A request and its response
+   ![An HTTP exchange in which the browser sends a request message with a method, a URL and headers, and the server returns a response message with a status code, headers and the page body](images/http-request-response.webp)
+
+   *HTTP is request–response and stateless. **HTTPS is the same protocol wrapped in TLS**, so the request and response are encrypted in transit and the server's certificate proves who it is. (Diagram: GeeksforGeeks, "HTTP Full Form".)*
+
+## 4. (a) Distinguish the purpose of SMTP and IMAP in email communication. *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CMPCT 688 (ET: N/A)]*
+
+Answer:
+
+| Point | SMTP | IMAP |
+|---|---|---|
+| Full form | Simple Mail Transfer Protocol | Internet Message Access Protocol |
+| Purpose | Sending mail — from the client to the server, and from server to server | Reading mail — from the server mailbox to the client |
+| Direction | Push | Pull |
+| Port | 25, and 587 or 465 for client submission | 143, or 993 with SSL |
+| Where mail is stored | Does not store, it only transfers | Mail stays on the server |
+| Multiple devices | Not applicable | Fully synchronised across phone, laptop and web |
+| Folders and flags | No concept of folders | Supports folders, read/unread flags, search on the server |
+| Offline use | Not applicable | Works with a local cache, then syncs |
+
+   - Working relation: SMTP carries the message all the way into the recipient's mailbox; IMAP is used only for the final step when the recipient opens the mailbox and reads it. The two are complementary, not alternatives.
+
+## 5. E-mail পাঠানো এবং রিসিভ করার জন্য একটি করে প্রোটোকলের নাম লিখ? *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 CMPCT 866 (ET: BUET)]*
+
+   Answer:
+
+   | কাজ | প্রোটোকল | পূর্ণরূপ | পোর্ট |
+   |---|---|---|---|
+   | **পাঠানো** | **SMTP** | Simple Mail Transfer Protocol | TCP **25** (নিরাপদে 587) |
+   | **গ্রহণ করা** | **POP3** | Post Office Protocol version 3 | TCP **110** (নিরাপদে 995) |
+   | গ্রহণ করা (বিকল্প) | IMAP | Internet Message Access Protocol | TCP 143 (নিরাপদে 993) |
+
+   সম্পূর্ণ পথটি
+   ```
+      প্রেরকের ক্লায়েন্ট  ---SMTP(25)--->  প্রেরকের মেইল সার্ভার
+                                                  |
+                                                SMTP
+                                                  v
+                                        প্রাপকের মেইল সার্ভার
+                                                  |
+                                        POP3(110) বা IMAP(143)
+                                                  v
+                                        প্রাপকের ক্লায়েন্ট
+
+      SMTP মেইল "ঠেলে দেয়" (push)।
+      POP3 ও IMAP মেইল "টেনে আনে" (pull)।
+   ```
+
+   **POP3 বনাম IMAP**
+
+   | বিষয় | POP3 | IMAP |
+   |---|---|---|
+   | মেইল কোথায় থাকে | **যন্ত্রে** নামিয়ে আনে | **সার্ভারে** থেকে যায় |
+   | একাধিক যন্ত্র | অসুবিধাজনক | **সব যন্ত্রে sync হয়** |
+   | সার্ভারে জায়গা | কম লাগে | বেশি লাগে |
+   | অফলাইনে | পুরোপুরি কাজ করে | আংশিক |
+   | সার্ভারে ফোল্ডার | নেই | **আছে** |
+
+   ```
+      POP3 : ফোনে মেইল পড়লে ল্যাপটপে আর দেখা যাবে না।
+      IMAP : ফোনে পড়লে ল্যাপটপেও "পড়া হয়েছে" দেখাবে।
+
+      এ কারণেই আজকের সব মেইল সেবায় IMAP-ই ডিফল্ট।
+   ```
+
+   Points to note
+   - এক লাইনে মনে রাখুন — **SMTP পাঠায়, POP3/IMAP গ্রহণ করে**। পরীক্ষায় সবচেয়ে বেশি জিজ্ঞাসিত বিষয় এটিই।
+   - SMTP একটি **push** প্রোটোকল, তাই এটি দিয়ে মেইল নামানো যায় না — এ কারণেই আলাদা retrieval প্রোটোকল দরকার হয়েছিল।
+
+## 6. Which of the following is correct email formate? (a) compact@webmail.com (b) compact@webmail@com (c) compact.webmail.com (d) None *[BCC Assistant Programmer 12.02.2021 CMPCT 812 (ET: BUET)]*
+
+   Answer: **(a) `compact@webmail.com`**
+
+   The structure of a valid email address
+   ```
+      compact  @  webmail.com
+      \_____/  |  \_________/
+      local     |   domain
+      part      |
+                exactly ONE @ sign
+
+      LOCAL PART : the mailbox name, chosen by the user
+      @          : the separator - exactly one, never more
+      DOMAIN     : the mail server's domain name, with at
+                   least one dot
+   ```
+
+   Why each option is right or wrong
+
+   | Option | Verdict | Reason |
+   |---|---|---|
+   | **(a) `compact@webmail.com`** | **Correct** | One `@`, a valid local part, a valid domain |
+   | (b) `compact@webmail@com` | Wrong | **Two `@` signs** — only one is allowed |
+   | (c) `compact.webmail.com` | Wrong | **No `@` at all** — this is a domain name, not an email address |
+   | (d) None | Wrong | (a) is valid |
+
+   What is allowed where
+
+   | Part | Allowed | Not allowed |
+   |---|---|---|
+   | Local part | Letters, digits, `. _ - + %` | Spaces; a dot at the start or end; two dots together |
+   | **`@`** | **Exactly one** | Zero or more than one |
+   | Domain | Letters, digits, hyphens, at least one dot | Leading/trailing hyphen; no dot |
+
+   Some valid and invalid examples
+   ```
+      VALID :
+         rahim.ahmed@example.com
+         user+tag@gmail.com          (the +tag is a filter label)
+         info@sub.domain.co.uk
+
+      INVALID :
+         user@@example.com           two @
+         user name@example.com       space
+         .user@example.com           leading dot
+         user@example                no dot in the domain
+   ```
+
+   Points to note
+   - The `@` sign was chosen by **Ray Tomlinson in 1971** for the first network email, because it was the one character on the keyboard that could not appear in a user's name — it reads naturally as "user **at** host".
+   - The **domain part is case-insensitive**; the local part technically is not, though in practice almost every provider treats it as insensitive too.
+
+## 7. Email এর ক্ষেত্রে CC এবং BCC এর অর্থ কি বুঝায়? *[BPSC Computer Operator 2021 CMPCT 780 (ET: N/A)]*
+
+Answer:
+
+   - CC stands for Carbon Copy. A copy of the mail is sent to these addresses, and every recipient can see who was put in the CC field. It is used to keep someone informed when the mail is not directly addressed to them.
+   - BCC stands for Blind Carbon Copy. A copy is also sent to these addresses, but nobody else can see them. Recipients in the To and CC fields do not know that a BCC recipient exists, and BCC recipients cannot see each other.
+
+| Field | Who sees the address | Typical use |
+|---|---|---|
+| To | Everyone | The main recipient, the person expected to act |
+| CC | Everyone | People who need to know but are not expected to act |
+| BCC | Only the sender | Privacy, or sending a notice to a large list |
+
+   - The names come from the carbon paper once placed between sheets in a typewriter to make a duplicate copy.
+   - Practical rule: use BCC when mailing a large list, so that no recipient's address is exposed to the others.
+
+## 8. Which protocol provides e-mail facility amount different hosts? *[BSEC Assistant Director (MIS) 2021 CMPCT 937 (ET: IBA)]*
+
+   Answer: **SMTP — Simple Mail Transfer Protocol.**
+
+   What it does
+   ```
+      SMTP is the application-layer protocol that carries email
+      BETWEEN HOSTS :
+
+         sender's client  --SMTP-->  sender's mail server
+         sender's server  --SMTP-->  recipient's mail server
+
+      It runs over TCP, usually port 25 (or 587 for
+      authenticated submission from a client).
+   ```
+
+   The ports
+
+   | Port | Use |
+   |---|---|
+   | **25** | Server-to-server mail transfer (the classic port) |
+   | **587** | Client submission with authentication (modern standard) |
+   | 465 | SMTPS — SMTP wrapped in SSL/TLS |
+
+   A typical SMTP conversation
+   ```
+      S: 220 mail.example.com ready
+      C: EHLO sender.com
+      S: 250 OK
+      C: MAIL FROM: <afsana@sender.com>
+      S: 250 OK
+      C: RCPT TO: <sinthia@receiver.com>
+      S: 250 OK
+      C: DATA
+      S: 354 start mail input
+      C: ...headers and body, ending with a single "." line
+      S: 250 message accepted
+      C: QUIT
+      S: 221 closing connection
+
+      Reply codes : 2xx success , 3xx send more ,
+                    4xx temporary failure , 5xx permanent failure
+   ```
+
+   **SMTP is push-only**
+   ```
+      SMTP can only PUSH mail towards a destination. It has no
+      way to ask a server "do I have any mail?"
+
+      That is exactly why POP3 and IMAP exist - they PULL mail
+      from the mailbox down to the reader's device.
+   ```
+
+   The three protocols together
+
+   | Protocol | Direction | Port |
+   |---|---|---|
+   | **SMTP** | **Sends** | 25 / 587 |
+   | **POP3** | **Downloads** (and usually deletes from the server) | 110 / 995 |
+   | **IMAP** | **Syncs** (keeps mail on the server) | 143 / 993 |
+
+   Points to note
+   - SMTP by itself has **no authentication and no encryption** — it was designed in 1982 for a trusted network. Modern deployments add **SMTP-AUTH**, **STARTTLS**, and the anti-forgery checks **SPF**, **DKIM** and **DMARC**.
+   - The one-line rule: **SMTP sends, POP3 and IMAP receive.**
+
+## 9. ই-মেইল করার ক্ষেত্রে TO, CC ও BCC কোন ব্যবহার করা হয়? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 945 (ET: N/A)]*
+
+Answer:
+
+   - To — the main recipient of the mail, the person the message is actually addressed to and who is expected to act on it. Everyone can see this field.
+   - CC (Carbon Copy) — people who should be kept informed but are not expected to act. Their addresses are visible to all recipients.
+   - BCC (Blind Carbon Copy) — people who receive a copy without anyone else knowing. Their addresses are hidden from the To and CC recipients and from each other.
+
+| Field | Meaning | Address visible to others | When to use |
+|---|---|---|---|
+| To | Direct recipient | Yes | Action is expected from this person |
+| CC | Carbon copy | Yes | Only to keep informed |
+| BCC | Blind carbon copy | No | Privacy, or a large mailing list |
+
+   - Practical points: replying with Reply All goes to the To and CC recipients but never to the BCC list, and BCC is the correct way to mail many people without exposing their addresses to each other.
+
+## 10. (a) What is SMTP? How SMTP works? *[BPSC Assistant Programmer (ICT) 2019 CMPCT 1143 (ET: N/A)]*
+
+Answer:
+
+    What SMTP is
+    - SMTP stands for Simple Mail Transfer Protocol. It is the application-layer protocol used to send email — from a client to its mail server, and from one mail server to another.
+    - It runs over TCP, on port 25 for server-to-server transfer, and on 587 or 465 for a client submitting mail.
+    - It is a push protocol and text based. It only sends mail; fetching mail from a mailbox is done by POP3 or IMAP.
+
+    How SMTP works
+
+```
+      AN SMTP CONVERSATION
+
+      Client / sending server              Receiving mail server
+              |                                      |
+              |---- TCP connection to port 25 -----> |
+              |                                      |
+              | <--------- 220 service ready ------- |
+              |                                      |
+              |---- EHLO sender.com ---------------> |
+              | <--------- 250 OK ------------------ |
+              |                                      |
+              |---- MAIL FROM: <afsana@sender.com> ->|
+              | <--------- 250 OK ------------------ |
+              |                                      |
+              |---- RCPT TO: <sinthia@receiver.com> >|
+              | <--------- 250 OK ------------------ |
+              |                                      |
+              |---- DATA --------------------------> |
+              | <------ 354 start mail input ------- |
+              |                                      |
+              |---- headers + body ----------------> |
+              |     ending with a single "." line    |
+              | <------ 250 message accepted ------- |
+              |                                      |
+              |---- QUIT --------------------------> |
+              | <------ 221 closing connection ----- |
+
+      Every command gets a THREE-DIGIT reply code.
+      2xx = success , 3xx = send more , 4xx = temporary
+      failure (retry later) , 5xx = permanent failure.
+```
+
+    - Connection — the sender opens a TCP connection to port 25 of the receiving server, which replies with code 220.
+    - Handshake — the sender identifies itself with HELO or EHLO; EHLO also asks which extensions the server supports, such as STARTTLS and AUTH.
+    - Envelope — MAIL FROM gives the sender address and RCPT TO gives each recipient. The server can reject a recipient here.
+    - Message transfer — DATA begins the message; the headers and body follow and are ended by a line containing only a full stop.
+    - Close — the server accepts with code 250 and the sender sends QUIT.
+    - Before all this, the sending server queries DNS for the MX record of the recipient's domain to find which server to contact. If that server is unreachable the mail stays in the queue and delivery is retried for several days.
+
+   How SMTP works
+   ![The SMTP model showing the user agent, the sending mail transfer agent, the receiving mail transfer agent and the recipient's mailbox, with SMTP used on both hops between the servers](images/smtp-model.webp)
+
+   *SMTP is a push protocol and uses port 25 between servers (587 for submission from a client). POP3 uses 110 and IMAP 143, both of them pull protocols. (Diagram: GeeksforGeeks, "Simple Mail Transfer Protocol (SMTP)".)*
+
+## 11. An email mailbox has a storage quota of 2 GB. The following storage is occupied: *[Bangladesh Bank Data Entry Operator 16.10.2026]*
+
+   - Sent Items: 350 MB
+   - Inbox: 1.25 GB
+   - Trash: 900 KB
+   - Drafts: 120 MB
+
+   Given that 1 GB = 1,000 MB and 1 MB = 1,000 KB:
+
+   1. How much mailbox storage is remaining?
+   2. What should the email recipient do to receive a 300 MB file?
+
+Answer: Remaining storage = 279.1 MB. This is 20.9 MB less than the 300 MB file, so the recipient must first free at least 20.9 MB (for example empty Trash and delete Drafts or old Sent Items). Even then, most email services do not accept a 300 MB attachment, so the best way is to ask the sender to share the file as a cloud link (Google Drive, OneDrive, Dropbox).
+
+Step 1: Convert everything to MB
+- Formula: total used = Sent + Inbox + Trash + Drafts (all in the same unit).
+- Quota = 2 GB = 2 x 1,000 = 2,000 MB
+- Sent Items = 350 MB
+- Inbox = 1.25 GB = 1.25 x 1,000 = 1,250 MB
+- Trash = 900 KB = 900 / 1,000 = 0.9 MB
+- Drafts = 120 MB
+
+Step 2: Total used
+- Used = 350 + 1,250 + 0.9 + 120 = 1,720.9 MB
+
+Step 3: Remaining
+- Remaining = Quota - Used = 2,000 - 1,720.9 = 279.1 MB
+
+| Folder | Size (MB) |
+|---|---|
+| Sent Items | 350 |
+| Inbox | 1,250 |
+| Trash | 0.9 |
+| Drafts | 120 |
+| Total used | 1,720.9 |
+| Free (of 2,000) | 279.1 |
+
+Final answer (1): 279.1 MB (about 0.28 GB) of storage is remaining.
+
+Step 4: Can a 300 MB file be received?
+- Space needed - space free = 300 - 279.1 = 20.9 MB short. So the file will bounce back ("mailbox full").
+
+What the recipient should do (2)
+- Free at least 20.9 MB of space:
+  - Empty Trash: frees only 0.9 MB, not enough on its own.
+  - Delete unwanted Drafts (120 MB): free space becomes 279.1 + 120.9 = 400 MB with Trash also emptied, which is more than 300 MB.
+  - Or delete old Sent Items or large attachments in the Inbox (after saving needed files to the computer or cloud).
+- Better still, ask the sender to share a link: most providers limit a single email (Gmail sends up to 25 MB; bigger files are sent as a Google Drive link). A 300 MB attachment is far above this limit, and attachments also grow by about one third when they are encoded for email.
+- Or ask the administrator to increase the mailbox quota.
+
+Points to note
+- Always convert to one unit before adding (here MB, with 1 GB = 1,000 MB as given).
+- Common mistake: using 1 GB = 1,024 MB when the question says 1,000.
+
+## 12. Show different steps of SMTP protocol using block diagram. 5 *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
+Answer: SMTP (Simple Mail Transfer Protocol) sends email from the sender's mail server to the receiver's mail server over TCP port 25, in three phases: connection setup (TCP connect, 220 greeting, HELO/EHLO), mail transfer (MAIL FROM, RCPT TO, DATA, message, ".") and connection termination (QUIT, 221).
+
+Block diagram of the SMTP model
+
+![The basic SMTP model: the sender's user agent puts mail in a queue, the client message transfer agent opens a TCP connection on port 25 to the server message transfer agent, which stores the mail in the user's mailbox for the receiver's user agent](images/smtp-model.webp)
+
+*SMTP works between the two Message Transfer Agents (MTAs) over a TCP connection on port 25.*
+
+Steps of SMTP
+
+```
+ Client (sender MTA)                          Server (receiver MTA)
+ ------------------                          ---------------------
+ TCP connect to port 25  ------------------>
+                         <------------------  220 mail.xyz.com ready
+ HELO abc.com            ------------------>
+                         <------------------  250 OK
+ MAIL FROM:<rahim@abc.com> ---------------->
+                         <------------------  250 OK
+ RCPT TO:<karim@xyz.com> ------------------>
+                         <------------------  250 OK
+ DATA                    ------------------>
+                         <------------------  354 Start mail input
+ Subject: Hi ... message lines ...
+ .                       ------------------>  (a line with only a dot ends the mail)
+                         <------------------  250 OK, queued
+ QUIT                    ------------------>
+                         <------------------  221 Closing
+```
+
+Phase 1: Connection establishment
+- The client opens a TCP connection to port 25 of the server.
+- The server says it is ready with code `220`.
+- The client introduces itself with `HELO` (or `EHLO` for extended SMTP). The server replies `250`.
+
+Phase 2: Mail transfer
+- `MAIL FROM`: gives the sender's address. Reply `250`.
+- `RCPT TO`: gives each receiver's address, one command per receiver. Reply `250` for each.
+- `DATA`: asks to send the message. The server replies `354`.
+- The client sends the header and body line by line and ends with a line holding only a `.`. The server replies `250`.
+
+Phase 3: Connection termination
+- The client sends `QUIT`. The server replies `221` and closes the TCP connection.
+
+Points to note
+- SMTP is a push protocol: it only sends mail. The receiver reads mail from its mailbox with POP3 or IMAP.
+- Port 25 is for server-to-server relay; mail apps usually submit mail on port 587 with STARTTLS.
+- Codes to remember: 220 ready, 250 OK, 354 send data, 221 closing.
+
+## 13. Which protocol is used to send email? *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: SMTP (Simple Mail Transfer Protocol) is used to send email.
+
+How it works
+- `SMTP` pushes the mail from the sender's mail app to the sender's mail server, and then from that server to the receiver's mail server.
+- It works at the application layer and runs over TCP. It uses port `25` between servers, and port `587` (or `465` with SSL/TLS) when a mail app submits mail to its server.
+- The receiver then reads the mail from his own server using `POP3` or `IMAP`.
+
+```
+Sender app --SMTP--> Sender's server --SMTP--> Receiver's server --POP3/IMAP--> Receiver app
+```
+
+| Protocol | Job | Port |
+|---|---|---|
+| SMTP | Send (push) mail | 25 / 587 / 465 |
+| POP3 | Receive: download mail, usually deletes it from the server | 110 / 995 |
+| IMAP | Receive: read mail, keeps it on the server and syncs all devices | 143 / 993 |
+
+Points to note
+- Easy rule: SMTP = "Send Mail To People"; POP3 and IMAP are for receiving.
+- Webmail (Gmail in a browser) uses HTTP/HTTPS between the browser and Gmail, but Gmail's servers still use SMTP to send mail to other servers.
+
+## 14. ৭. Mail এ TO, CC, BCC এর কাজ কি? Mail server এর মধ্যে কি থাকে? *[Bakhrabad Gas Distribution Company Limited Sub Assistant Engineer (CSE) 19.11.2021 (ET: BUET)]*
+
+Answer: (Answered in English, as required for IT topics.) TO, CC and BCC are the three address fields of an email. TO holds the main receiver, CC sends an open copy, and BCC sends a hidden copy. A mail server contains the mail transfer and delivery software, the message queue, the users' mailboxes and accounts, and security filters.
+
+(a) Work of TO, CC and BCC
+
+| Field | Full form | Work | Who can see the address |
+|---|---|---|---|
+| TO | - | Main receiver, who should read and reply | Everyone |
+| CC | Carbon Copy | Copy for people who only need to know | Everyone |
+| BCC | Blind Carbon Copy | Secret copy | Only the sender; other receivers cannot see it |
+
+Example: you mail a report to your manager and also inform your colleague. You also keep the audit officer informed secretly.
+```
+TO : manager@bgdcl.gov.bd
+CC : colleague@bgdcl.gov.bd
+BCC: audit@bgdcl.gov.bd      <- manager and colleague do not see this address
+```
+
+(b) What is inside a mail server
+
+| Part | Work |
+|---|---|
+| MTA (Mail Transfer Agent) | Sends mail to other servers and receives mail from them using `SMTP`. Example: Postfix, Exim |
+| Message queue | Keeps outgoing mail until it is sent; a failed mail is tried again later |
+| MDA (Mail Delivery Agent) | Puts the received mail into the right user's mailbox |
+| Mailbox storage | Stores each user's inbox, sent mail and attachments |
+| POP3 / IMAP service | Lets the user's mail program read the mailbox. Example: Dovecot |
+| User accounts | User names, passwords and mailbox size limits |
+| Security filters | Spam filter, antivirus, TLS encryption |
+
+```
+Sender's mail app --SMTP--> [ Sender's mail server ]
+                                     |  SMTP
+                                     v
+        [ Receiver's mail server: MTA -> MDA -> mailbox ] --POP3/IMAP--> Receiver's mail app
+```
+
+Points to note
+- Use BCC for a large mailing list, so that nobody sees the others' addresses.
+- `SMTP` pushes (sends) mail. `POP3` and `IMAP` pull (read) mail.
+- DNS `MX` records tell the sender which server receives mail for a domain. They are kept in DNS, not in the mail server.
+
+## 15. How many types of email recipients are commonly used? *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: Three types of email recipients are commonly used: `To`, `Cc` and `Bcc`.
+
+| Type | Full form | Who we put here | Can others see the address? |
+|---|---|---|---|
+| `To` | To (primary recipient) | The main person, who should read the mail and act on it | Yes |
+| `Cc` | Carbon Copy | People who only need to know about it | Yes |
+| `Bcc` | Blind Carbon Copy | People who get a hidden copy | No. The `To` and `Cc` people do not see it |
+
+Example: you send a leave application by email.
+```
+To  : manager@bank.com       (he must approve it)
+Cc  : hr@bank.com            (HR should know; the manager can see this)
+Bcc : myself@gmail.com       (a private copy for you; nobody else sees it)
+```
+
+Points to note
+- All three get the same message and the same attachments. Only the role and the visibility are different.
+- Each field can hold many addresses, separated by commas.
+- When we send one mail to a large group of people who do not know each other, we use `Bcc`, so that nobody's address is shown to the others.
+- `Reply` goes only to the sender. `Reply All` goes to the sender and to everyone in `To` and `Cc`, but not to the `Bcc` people.
 
 # Physical Layer & Optical Fiber (Attenuation & Power Budget) (14)
 
@@ -18864,6 +22321,420 @@ Answer:
    - In a long link, add up every gain and loss in dB to get the end-to-end figure: `total dB = (sum of gains) - (sum of losses)`. This is how an optical fibre power budget is calculated.
    - Keep the units straight in (c): `Kbps` here means `1000 bits/s`, and this is transmission time only — propagation delay through the medium is a separate quantity.
 
+# Digital Modulation & Signal Processing (BPSK, QPSK) (12)
+
+## 1. A net link utilizes 16QAM. If the underlying signal system operates at bound rate 2400 Baud. Calculate exact Corresponding data in bps. *[RAKUB Assistant Network Engineer 05-06-2026]*
+
+Answer:
+
+   The idea being tested — baud rate is not bit rate
+   - **Baud rate (symbol rate)** = how many signal changes, or *symbols*, are sent per second.
+   - **Bit rate** = how many *bits* are sent per second.
+   - They are equal only when each symbol carries exactly one bit. The moment a modulation scheme packs several bits into one symbol, the bit rate becomes a multiple of the baud rate.
+   $$\text{Bit rate} = \text{Baud rate} \times \log_2 M$$
+   where **M** is the number of distinct symbol states the scheme uses.
+
+   Given
+   ```
+   Modulation : 16-QAM  ->  M = 16 distinct states
+   Baud rate  : S = 2400 baud (symbols per second)
+   ```
+
+   Step 1 — bits carried by one symbol
+   $$n = \log_2 M = \log_2 16 = 4 \text{ bits per symbol}$$
+   - Check: 4 bits give $2^4 = 16$ different patterns, which is exactly the 16 states available. ✓
+
+   Step 2 — data rate
+   $$R = S \times n = 2400 \times 4 = \mathbf{9600 \text{ bps}}$$
+
+   **Answer: 9600 bps (9.6 kbps).**
+
+   Why 16-QAM gives 4 bits per symbol
+   - QAM varies both the **amplitude** and the **phase** of the carrier. 16-QAM uses 16 distinct amplitude–phase combinations arranged in a 4 × 4 grid (the *constellation*), and each point stands for one 4-bit pattern (0000 to 1111).
+
+   The same baud rate under other schemes
+
+| Scheme | M | Bits per symbol | Bit rate at 2400 baud |
+|---|---|---|---|
+| BPSK / ASK / FSK (2 levels) | 2 | 1 | 2,400 bps |
+| QPSK / 4-QAM | 4 | 2 | 4,800 bps |
+| 8-PSK | 8 | 3 | 7,200 bps |
+| **16-QAM** | **16** | **4** | **9,600 bps** |
+| 64-QAM | 64 | 6 | 14,400 bps |
+
+   Points to note
+   - Bit rate ≥ baud rate always. Writing 2400 bps as the answer is the classic mistake — that would be true only for a 2-state scheme.
+   - Packing more bits per symbol needs a **better signal-to-noise ratio**, because the constellation points sit closer together and noise can push one into its neighbour. That is why 64-QAM is used on clean links and QPSK on noisy ones.
+
+## 2. Draw Bit Error Rate vs Signal to Noise Ratio curve of QPSK and BPSK. *[NWPGCL Assistant Manager (ICT) 12.01.2024 CMPCT 293 (ET: BUET)]*
+
+Answer:
+
+```
+   BER
+   1e-1 |*
+        | *
+        |  *  \
+   1e-2 |   *   \
+        |    *    \
+        |     *     \
+   1e-3 |      *      \
+        |       *       \
+        |        *        \
+   1e-4 |         *         \
+        |          *          \
+   1e-5 |           *           \
+        |            *            \
+   1e-6 |             *             \
+        +---+---+---+---+---+---+---+---+---> Eb/N0 (dB)
+            0   2   4   6   8  10  12  14
+
+   *  = BPSK and QPSK  (the two curves lie on top of each other)
+   \  = a weaker scheme such as non-coherent FSK, shown for comparison
+```
+
+   Key points to state with the graph
+   - The BER of both BPSK and QPSK is given by the same expression:
+   ```
+   Pb = Q( √(2 Eb / N0) )
+   ```
+   - So when BER is plotted against Eb/N0 per bit, the BPSK and QPSK curves are identical and lie exactly on top of each other.
+   - The curve falls very steeply. Around 9.6 dB the BER reaches 10⁻⁵, and one or two more decibels drops it by another order of magnitude. This is called the waterfall shape.
+   - The difference between them is efficiency, not error performance. QPSK carries 2 bits per symbol instead of 1, so it gives double the bit rate in the same bandwidth, for the same energy per bit.
+   - Caution: if the x axis is the symbol SNR (Es/N0) instead of Eb/N0, then QPSK needs 3 dB more than BPSK for the same BER, because each QPSK symbol carries two bits.
+   - Higher schemes such as 8-PSK and 16-QAM sit to the right of these curves — they need more SNR for the same BER, which is the price of packing more bits into a symbol.
+
+## 3. What is baseband and passband frequency? *[Bangladesh Livestock Research Institute Assistant Maintenance Engineer 20.05.2023 CMPCT 499 (ET: N/A)]*
+
+Answer:
+
+   Baseband
+   - Baseband is the original frequency range of the signal as it comes from the source, before any modulation. It starts at or near 0 Hz.
+   - Example: speech occupies about 300 Hz to 3.4 kHz; a digital signal from a computer is a square wave whose spectrum starts at DC.
+   - Baseband transmission sends the signal in this original range directly on the medium, so only one signal can use the medium at a time. Ethernet on UTP is baseband, which is why the standard is called 10BASE-T.
+
+   Passband
+   - Passband is the band of frequencies around a high carrier frequency into which the baseband signal is shifted by modulation.
+   - Example: an FM radio station shifts an audio baseband signal up to 88–108 MHz; Wi-Fi shifts data up to 2.4 GHz.
+   - Passband transmission allows many signals to share the medium at the same time on different carriers, which is frequency division multiplexing. Cable TV and all radio links are passband, or broadband.
+
+| Point | Baseband | Passband |
+|---|---|---|
+| Frequency range | Starts near 0 Hz | Centred on a high carrier frequency |
+| Modulation | Not needed | Required |
+| Channel needed | Low-pass channel | Band-pass channel |
+| Signals on the medium | One at a time | Many at once, on different carriers |
+| Example | Ethernet on UTP, digital data on a cable | FM radio, Wi-Fi, cable TV, mobile |
+
+## 4. অথবা, (ক) Low-pass Channel এবং Band-pass Channel এর মধ্যে উদাহরণসহ পার্থক্য লিখুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 628 (ET: N/A)]*
+
+Answer:
+
+| Point | Low-pass channel | Band-pass channel |
+|---|---|---|
+| Bandwidth range | From 0 Hz up to some frequency f | From f1 to f2, where f1 is well above 0 |
+| Passes | Low frequencies including DC | Only the band between f1 and f2 |
+| Signal sent | Baseband signal, unmodulated | Passband signal, must be modulated onto a carrier |
+| Modulation | Not needed | Compulsory |
+| Number of signals | One signal uses the whole channel | Many signals share the medium on different carriers (FDM) |
+| Example | A dedicated UTP cable in Ethernet, a coaxial cable carrying one digital stream | Telephone line for a dial-up modem (300–3300 Hz), FM radio band, Wi-Fi channel, cable TV |
+
+   - Why modulation becomes compulsory on a band-pass channel: a digital baseband signal has energy at and near 0 Hz, and a band-pass channel blocks that region. Modulation shifts the whole spectrum up into the band the channel actually passes.
+   - Classic example to quote: a telephone line is a band-pass channel from 300 Hz to 3300 Hz. A computer's digital signal cannot go on it directly, so a modem modulates it onto a carrier inside that band, and the modem at the far end demodulates it back.
+
+## 5. What is modulation? Why is it necessary? *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 CMPCT 637 (ET: N/A)]*
+
+Answer:
+
+   What modulation is
+   - Modulation is the process of changing one property of a high-frequency carrier wave — its amplitude, frequency or phase — according to the information signal, so that the information is carried on the carrier.
+   - Analog modulation: AM, FM, PM. Digital modulation: ASK, FSK, PSK, QAM.
+
+   Why it is necessary
+   - Antenna size. An efficient antenna must be about one quarter of the wavelength. A 3 kHz audio signal has a wavelength of 100 km, needing a 25 km antenna, which is impossible. Shifted to 100 MHz the antenna is only about 75 cm.
+   - Long distance transmission. A baseband signal attenuates very quickly. A high-frequency carrier travels much further through the air.
+   - Multiplexing. Many signals can share the same medium at the same time if each is placed on a different carrier frequency. Without modulation all radio stations would overlap and none would be usable.
+   - Matching the channel. A band-pass channel such as a telephone line blocks frequencies near 0 Hz, so a baseband digital signal cannot pass. Modulation moves it into the band the channel allows.
+   - Noise immunity. FM and PSK are far more resistant to amplitude noise than a raw baseband signal.
+   - Higher data rate in the same bandwidth. Multilevel schemes such as QAM pack several bits into one symbol.
+   - Regulatory allocation. Spectrum is licensed in bands, and modulation places each service in its allotted band.
+
+## 6. Amplitude Modulation related problem. (Approximate) *[NPCBL Executive Trainee (IT) 2022 CMPCT 644 (ET: BUET)]*
+
+   Answer: *(The exact problem was not printed. The amplitude-modulation formulas these papers use, with a worked example of each, are given below.)*
+
+   **1. Modulation index**
+   ```
+      mu  =  Am / Ac          (amplitude of message / carrier)
+
+      From a waveform on an oscilloscope :
+
+         mu  =  (Amax - Amin) / (Amax + Amin)
+
+      Example : Amax = 15 V , Amin = 5 V
+
+         mu = (15 - 5) / (15 + 5) = 10 / 20 = 0.5  =  50%
+   ```
+   ```
+      mu < 1   under-modulation   (wastes power)
+      mu = 1   100% modulation    (ideal)
+      mu > 1   OVER-modulation    -> envelope distortion,
+                                     the signal cannot be
+                                     recovered correctly
+   ```
+
+   **2. Power in an AM signal**
+   ```
+      Pt  =  Pc ( 1 + mu^2 / 2 )
+
+      Pt = total power , Pc = carrier power
+
+      Example : Pc = 1000 W , mu = 0.5
+
+         Pt = 1000 (1 + 0.25/2) = 1000 x 1.125 = 1125 W
+
+      Sideband power = Pt - Pc = 125 W
+   ```
+   ```
+      Even at FULL modulation (mu = 1) :
+
+         Pt = Pc x 1.5 , sidebands carry only 1/3 of the total
+
+      TWO THIRDS of the transmitted power sits in the carrier,
+      which carries NO information at all. That inefficiency
+      is exactly why SSB (single sideband) was invented.
+   ```
+
+   **3. Bandwidth**
+   ```
+      BW  =  2 x fm           (twice the highest message frequency)
+
+      Example : an AM broadcast carrying audio up to 5 kHz
+         BW = 2 x 5 = 10 kHz
+
+      That is why AM radio stations in a band are spaced
+      about 10 kHz apart.
+   ```
+
+   **4. Sideband frequencies**
+   ```
+      Lower sideband = fc - fm
+      Upper sideband = fc + fm
+
+      Example : fc = 1000 kHz , fm = 5 kHz
+         LSB = 995 kHz , USB = 1005 kHz
+   ```
+
+   **5. Current relation**
+   ```
+      It  =  Ic x sqrt( 1 + mu^2 / 2 )
+
+      Example : Ic = 10 A , mu = 0.6
+         It = 10 x sqrt(1 + 0.18) = 10 x 1.086 = 10.86 A
+   ```
+
+   Points to note
+   - The modulation index is the quantity nearly every AM question turns on. Learn **both** forms — `Am/Ac` from amplitudes, and `(Amax−Amin)/(Amax+Amin)` from a waveform.
+   - **Over-modulation (μ > 1) is the classic exam trap**: it distorts the envelope so badly that the message cannot be recovered, which is why transmitters are limited to μ ≤ 1.
+
+## 7. Compare between (i) AM and ASK and (ii) FM and FSK considering modulation scheme, bandwith requirement, noise tolerance and circuit complexity. *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CMPCT 675 (ET: N/A)]*
+
+Answer:
+
+   (i) AM vs ASK
+
+| Point | AM (Amplitude Modulation) | ASK (Amplitude Shift Keying) |
+|---|---|---|
+| Modulating signal | Analog and continuous | Digital, only 0 and 1 |
+| Carrier amplitude | Varies continuously with the message | Takes only two fixed levels; often carrier on for 1, off for 0 |
+| Bandwidth | BW = 2 × fm (twice the highest message frequency) | BW = (1 + d) × Nbaud, typically about the baud rate |
+| Noise tolerance | Poor — noise directly changes amplitude | Poor for the same reason, but the receiver only has to decide between two levels, so it survives a little better |
+| Circuit complexity | Simple transmitter and receiver | Simplest of all digital schemes |
+| Typical use | AM broadcast radio | Optical fiber on-off keying, infrared remote, low-cost RF links |
+
+   (ii) FM vs FSK
+
+| Point | FM (Frequency Modulation) | FSK (Frequency Shift Keying) |
+|---|---|---|
+| Modulating signal | Analog and continuous | Digital, only 0 and 1 |
+| Carrier frequency | Varies continuously around the centre frequency | Switches between two fixed frequencies, f1 for 1 and f2 for 0 |
+| Bandwidth | Large; by Carson's rule BW = 2(Δf + fm) | BW ≈ (f2 − f1) + Nbaud, wider than ASK |
+| Noise tolerance | Very good — noise affects amplitude, and the receiver ignores amplitude | Very good, much better than ASK |
+| Circuit complexity | More complex than AM, needs a discriminator or PLL | More complex than ASK, needs two oscillators or a PLL |
+| Typical use | FM broadcast radio, TV sound | Low-speed modems, caller ID, Bluetooth (GFSK), LoRa |
+
+   - The common thread: AM and ASK are cheap but weak against noise, because the information sits in the amplitude, and that is exactly what noise attacks. FM and FSK spend more bandwidth and more circuitry to put the information in the frequency, which noise leaves alone.
+
+## 8. What are the advantages of PSK and explain why coherent detection is necessary for demodulating the PSK signal? *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CMPCT 675 (ET: N/A)]*
+
+Answer:
+
+   Advantages of PSK
+   - Best noise immunity of the basic schemes. The information is in the phase, while most channel noise attacks the amplitude, so PSK gives a much lower BER than ASK at the same SNR.
+   - Constant envelope. The amplitude never changes, so the power amplifier can be driven at saturation, which is efficient and important for battery-powered and satellite transmitters.
+   - Good bandwidth efficiency. It needs less bandwidth than FSK for the same bit rate.
+   - Easy to extend to multilevel. QPSK, 8-PSK and 16-PSK carry 2, 3 and 4 bits per symbol, raising the data rate without extra bandwidth.
+   - BPSK is the most robust digital scheme there is, which is why deep-space and satellite control links use it.
+   - It combines naturally with amplitude to give QAM, the basis of modern Wi-Fi, LTE and cable modems.
+
+   Why coherent detection is necessary
+   - Phase is a relative quantity. There is no absolute reference for "0 degrees" in a received wave, so the receiver cannot tell what the phase is unless it has a reference to measure it against.
+   - Coherent detection means the receiver locally regenerates a carrier that is exactly the same frequency and phase as the transmitter's carrier, usually with a phase-locked loop or a Costas loop, and multiplies the incoming signal by it. Only then does the phase difference become a measurable voltage.
+   - An envelope detector is useless here, because the envelope of a PSK signal is constant — all the information is in the phase, and an amplitude detector sees nothing changing.
+   - Without a correct phase reference the constellation rotates and the decision boundaries move, so the bits are decoded wrongly.
+   - Cost of this: the receiver is more complex, and it suffers from phase ambiguity — the recovered carrier may lock 180° out of phase, inverting every bit.
+   - The practical fix is DPSK (Differential PSK), where the data is encoded in the change of phase from one symbol to the next. The previous symbol becomes the reference, so no absolute carrier recovery is needed. The price is about 1–3 dB worse BER and errors that come in pairs.
+
+## 9. Draw the constellation diagram of QPSK, 8-PSK and 32-QAM. Why these multilevel signals prefereed and what are the challenges for multilevel modulation? *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CMPCT 675 (ET: N/A)]*
+
+Answer:
+
+   Constellation diagrams
+
+```
+ QPSK  (4 points, 2 bits/symbol)      8-PSK  (8 points, 3 bits/symbol)
+          Q                                      Q
+          |                                  *   |   *
+     *    |    *                                \ | /
+          |                               *  ----+----  *
+   -------+------- I                              / | \
+          |                                  *   |   *
+     *    |    *                                     I
+   all points on one circle             all 8 points on one circle,
+   phases 45,135,225,315                phases 45 apart
+
+ 32-QAM  (32 points, 5 bits/symbol) — a 6x6 square with the 4 corners removed
+                    Q
+          .   *  *  *  *   .
+          *   *  *  *  *   *
+          *   *  *  *  *   *
+     -----+------------------+----- I
+          *   *  *  *  *   *
+          *   *  *  *  *   *
+          .   *  *  *  *   .
+      ( .  = corner point removed, so 36 - 4 = 32 points )
+```
+
+   Why multilevel signals are preferred
+   - More bits per symbol. QPSK carries 2, 8-PSK carries 3 and 32-QAM carries 5 bits in one symbol, so the bit rate rises without any extra bandwidth.
+   ```
+   Bit rate = baud rate × log2(L)
+   ```
+   - Bandwidth is expensive and licensed, so squeezing more bits into the same spectrum saves money.
+   - Higher spectral efficiency in bits per second per hertz, which is what modern Wi-Fi, LTE, 5G, DSL and cable modems depend on.
+   - Adaptive modulation becomes possible: the link uses 256-QAM when the signal is strong and falls back to QPSK when it weakens, so the connection stays up instead of dropping.
+
+   Challenges of multilevel modulation
+   - Points sit closer together, so a smaller amount of noise pushes a symbol across the decision boundary. Each step up needs roughly 3–6 dB more SNR for the same BER.
+   - The receiver must recover the carrier phase very accurately, and any phase noise rotates the whole constellation.
+   - QAM has a varying envelope, so the power amplifier must stay linear. A linear amplifier is less efficient and runs hotter, which matters on battery devices.
+   - Sensitive to I/Q imbalance, timing jitter, frequency offset and non-linear distortion, all of which blur the constellation.
+   - Needs strong forward error correction and equalisation to work at a usable BER.
+   - Practical result: high-order QAM works only at short range with a clean signal, which is why a device close to the router sees 256-QAM and one far away falls back to QPSK.
+
+## 10. a) What is QAM? Explain it. *[BPSC Assistant Maintenance Engineer (ICT) 2020 CMPCT 1030 (ET: N/A)]*
+
+Answer:
+
+   - QAM stands for Quadrature Amplitude Modulation. It changes the amplitude AND the phase of the carrier at the same time, so it is a combination of ASK and PSK.
+   - Two carriers of the same frequency but 90 degrees apart are used — one is called I (in-phase, a cosine) and the other Q (quadrature, a sine). Each is amplitude-modulated by half of the data, and the two are added together.
+   ```
+   s(t) = I(t) cos(2πfc t) − Q(t) sin(2πfc t)
+   ```
+   - Because the two carriers are orthogonal, the receiver can separate them again perfectly, so two independent streams travel in the bandwidth of one.
+   - The constellation diagram shows every possible symbol as a point on the I-Q plane. The distance of a point from the origin is its amplitude and the angle is its phase.
+   - Bits per symbol: 16-QAM carries 4 bits, 64-QAM carries 6, 256-QAM carries 8, and 1024-QAM carries 10.
+   ```
+   Bit rate = baud rate × log2(L)
+   ```
+   - Advantage: very high spectral efficiency, so a large data rate fits in a small bandwidth.
+   - Disadvantage: as the order rises the points crowd together and the scheme needs a high SNR and a linear amplifier.
+   - Used in Wi-Fi, LTE and 5G, digital TV (DVB), cable modems (DOCSIS) and ADSL.
+
+## 11. b) Draw diagram for 16 QAM having? (i) 3 amplitudes, 12 phases (ii) 4 amplitudes, 8 phases *[BPSC Assistant Maintenance Engineer (ICT) 2020 CMPCT 1030-1031 (ET: N/A)]*
+
+Answer:
+
+    (i) 16-QAM with 3 amplitudes and 12 phases — the standard rectangular 4 × 4 constellation
+
+```
+                    Q
+            +3  *   *   *   *
+            +1  *   *   *   *
+        --------+---+---+---+-------- I
+            -1  *   *   *   *
+            -3  *   *   *   *
+               -3  -1  +1  +3
+```
+
+    Counting the amplitudes and phases
+    ```
+    The 16 points are at ( ±1, ±1 ), ( ±1, ±3 ), ( ±3, ±1 ), ( ±3, ±3 ).
+
+    Amplitude = √(I² + Q²)
+      4 inner points (±1, ±1)  → √2     ← amplitude 1
+      8 middle points (±1,±3) and (±3,±1) → √10  ← amplitude 2
+      4 outer points (±3, ±3)  → √18    ← amplitude 3
+    So there are 3 distinct amplitudes.
+
+    Phase = tan⁻¹(Q / I)
+      the 4 inner and the 4 outer points share the same 4 phases: 45, 135, 225, 315
+      the 8 middle points give 8 more phases: 18.4, 71.6, 108.4, 161.6, 198.4, 251.6, 288.4, 341.6
+    So there are 4 + 8 = 12 distinct phases.
+    ```
+
+    (ii) 16-QAM with 4 amplitudes and 8 phases — a circular (polar) constellation
+
+```
+                     Q
+              *      *      *
+                \    |    /
+          *  ----+---+---+----  *
+                /    |    \
+              *      *      *
+                     I
+
+      8 radial directions, spaced 45 degrees apart.
+      On each direction two points are placed, at different radii,
+      and across the whole constellation four distinct radii are used.
+      8 phases x 2 points = 16 symbols, with 4 amplitude levels.
+```
+
+    - The first form is used in practice because the rectangular grid is easy to generate with two independent I and Q amplitude modulators, and easy to decide at the receiver.
+    - The second form spreads the points more evenly on the circle, which can help on a channel with phase noise, but it is harder to build.
+    - In both cases 16 symbols means log2(16) = 4 bits per symbol, so with a baud rate of 1000 the bit rate is 4000 bps.
+
+## 12. An analog signal has a bit rate of 8000 bps and a baud rate of 1000 baud. How many data elements are carried by each signal element? How many signal elements are need? *[Sonali Bank Ltd. Officer IT 2021 (ET: N/A)]*
+
+Answer: Each signal element carries `r = 8000 / 1000 = 8` data elements (bits), and we need `L = 2^8 = 256` different signal elements (signal levels).
+
+Key terms
+- Bit rate (`N`): number of data elements (bits) sent per second.
+- Baud rate (`S`): number of signal elements (symbols) sent per second.
+- `r`: number of data elements carried by one signal element.
+- `L`: number of different signal elements (levels) needed. One signal element can carry `log2 L` bits.
+
+Formula
+```text
+N = S x r        so   r = N / S
+r = log2 L       so   L = 2^r
+```
+
+Step by step
+```text
+r = N / S = 8000 bps / 1000 baud = 8 bits per signal element
+L = 2^r   = 2^8 = 256 signal elements
+```
+
+Final answer: 8 data elements per signal element, and 256 signal elements (levels) are needed.
+
+Example of such a scheme
+- 256 different signal elements can be made by changing both amplitude and phase, as in `256-QAM`. Each symbol then stands for one 8-bit pattern.
+
+Points to note
+- Bit rate is never less than baud rate when `r >= 1`: here the bit rate (8000) is 8 times the baud rate (1000).
+- Do not mix up the two answers: `r` (bits per symbol) = 8, but the number of different symbols `L` = 256.
+
 # Network Services (DHCP, NAT) (11)
 
 ## 1. NAT Stands for __________? *[BARI Assistant Maintenance Engineer 10.05.2024 CMPCT 1461 (ET: N/A)]*
@@ -19256,1039 +23127,7 @@ Answer:
     - Acknowledge — the server sends DHCPACK, records the binding and the lease starts.
     - The client renews at half the lease time, and releases the address on shutdown so it can be reused.
 
-# Digital Modulation & Signal Processing (BPSK, QPSK) (11)
-
-## 1. A net link utilizes 16QAM. If the underlying signal system operates at bound rate 2400 Baud. Calculate exact Corresponding data in bps. *[RAKUB Assistant Network Engineer 05-06-2026]*
-
-Answer:
-
-   The idea being tested — baud rate is not bit rate
-   - **Baud rate (symbol rate)** = how many signal changes, or *symbols*, are sent per second.
-   - **Bit rate** = how many *bits* are sent per second.
-   - They are equal only when each symbol carries exactly one bit. The moment a modulation scheme packs several bits into one symbol, the bit rate becomes a multiple of the baud rate.
-   $$\text{Bit rate} = \text{Baud rate} \times \log_2 M$$
-   where **M** is the number of distinct symbol states the scheme uses.
-
-   Given
-   ```
-   Modulation : 16-QAM  ->  M = 16 distinct states
-   Baud rate  : S = 2400 baud (symbols per second)
-   ```
-
-   Step 1 — bits carried by one symbol
-   $$n = \log_2 M = \log_2 16 = 4 \text{ bits per symbol}$$
-   - Check: 4 bits give $2^4 = 16$ different patterns, which is exactly the 16 states available. ✓
-
-   Step 2 — data rate
-   $$R = S \times n = 2400 \times 4 = \mathbf{9600 \text{ bps}}$$
-
-   **Answer: 9600 bps (9.6 kbps).**
-
-   Why 16-QAM gives 4 bits per symbol
-   - QAM varies both the **amplitude** and the **phase** of the carrier. 16-QAM uses 16 distinct amplitude–phase combinations arranged in a 4 × 4 grid (the *constellation*), and each point stands for one 4-bit pattern (0000 to 1111).
-
-   The same baud rate under other schemes
-
-| Scheme | M | Bits per symbol | Bit rate at 2400 baud |
-|---|---|---|---|
-| BPSK / ASK / FSK (2 levels) | 2 | 1 | 2,400 bps |
-| QPSK / 4-QAM | 4 | 2 | 4,800 bps |
-| 8-PSK | 8 | 3 | 7,200 bps |
-| **16-QAM** | **16** | **4** | **9,600 bps** |
-| 64-QAM | 64 | 6 | 14,400 bps |
-
-   Points to note
-   - Bit rate ≥ baud rate always. Writing 2400 bps as the answer is the classic mistake — that would be true only for a 2-state scheme.
-   - Packing more bits per symbol needs a **better signal-to-noise ratio**, because the constellation points sit closer together and noise can push one into its neighbour. That is why 64-QAM is used on clean links and QPSK on noisy ones.
-
-## 2. Draw Bit Error Rate vs Signal to Noise Ratio curve of QPSK and BPSK. *[NWPGCL Assistant Manager (ICT) 12.01.2024 CMPCT 293 (ET: BUET)]*
-
-Answer:
-
-```
-   BER
-   1e-1 |*
-        | *
-        |  *  \
-   1e-2 |   *   \
-        |    *    \
-        |     *     \
-   1e-3 |      *      \
-        |       *       \
-        |        *        \
-   1e-4 |         *         \
-        |          *          \
-   1e-5 |           *           \
-        |            *            \
-   1e-6 |             *             \
-        +---+---+---+---+---+---+---+---+---> Eb/N0 (dB)
-            0   2   4   6   8  10  12  14
-
-   *  = BPSK and QPSK  (the two curves lie on top of each other)
-   \  = a weaker scheme such as non-coherent FSK, shown for comparison
-```
-
-   Key points to state with the graph
-   - The BER of both BPSK and QPSK is given by the same expression:
-   ```
-   Pb = Q( √(2 Eb / N0) )
-   ```
-   - So when BER is plotted against Eb/N0 per bit, the BPSK and QPSK curves are identical and lie exactly on top of each other.
-   - The curve falls very steeply. Around 9.6 dB the BER reaches 10⁻⁵, and one or two more decibels drops it by another order of magnitude. This is called the waterfall shape.
-   - The difference between them is efficiency, not error performance. QPSK carries 2 bits per symbol instead of 1, so it gives double the bit rate in the same bandwidth, for the same energy per bit.
-   - Caution: if the x axis is the symbol SNR (Es/N0) instead of Eb/N0, then QPSK needs 3 dB more than BPSK for the same BER, because each QPSK symbol carries two bits.
-   - Higher schemes such as 8-PSK and 16-QAM sit to the right of these curves — they need more SNR for the same BER, which is the price of packing more bits into a symbol.
-
-## 3. What is baseband and passband frequency? *[Bangladesh Livestock Research Institute Assistant Maintenance Engineer 20.05.2023 CMPCT 499 (ET: N/A)]*
-
-Answer:
-
-   Baseband
-   - Baseband is the original frequency range of the signal as it comes from the source, before any modulation. It starts at or near 0 Hz.
-   - Example: speech occupies about 300 Hz to 3.4 kHz; a digital signal from a computer is a square wave whose spectrum starts at DC.
-   - Baseband transmission sends the signal in this original range directly on the medium, so only one signal can use the medium at a time. Ethernet on UTP is baseband, which is why the standard is called 10BASE-T.
-
-   Passband
-   - Passband is the band of frequencies around a high carrier frequency into which the baseband signal is shifted by modulation.
-   - Example: an FM radio station shifts an audio baseband signal up to 88–108 MHz; Wi-Fi shifts data up to 2.4 GHz.
-   - Passband transmission allows many signals to share the medium at the same time on different carriers, which is frequency division multiplexing. Cable TV and all radio links are passband, or broadband.
-
-| Point | Baseband | Passband |
-|---|---|---|
-| Frequency range | Starts near 0 Hz | Centred on a high carrier frequency |
-| Modulation | Not needed | Required |
-| Channel needed | Low-pass channel | Band-pass channel |
-| Signals on the medium | One at a time | Many at once, on different carriers |
-| Example | Ethernet on UTP, digital data on a cable | FM radio, Wi-Fi, cable TV, mobile |
-
-## 4. অথবা, (ক) Low-pass Channel এবং Band-pass Channel এর মধ্যে উদাহরণসহ পার্থক্য লিখুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 628 (ET: N/A)]*
-
-Answer:
-
-| Point | Low-pass channel | Band-pass channel |
-|---|---|---|
-| Bandwidth range | From 0 Hz up to some frequency f | From f1 to f2, where f1 is well above 0 |
-| Passes | Low frequencies including DC | Only the band between f1 and f2 |
-| Signal sent | Baseband signal, unmodulated | Passband signal, must be modulated onto a carrier |
-| Modulation | Not needed | Compulsory |
-| Number of signals | One signal uses the whole channel | Many signals share the medium on different carriers (FDM) |
-| Example | A dedicated UTP cable in Ethernet, a coaxial cable carrying one digital stream | Telephone line for a dial-up modem (300–3300 Hz), FM radio band, Wi-Fi channel, cable TV |
-
-   - Why modulation becomes compulsory on a band-pass channel: a digital baseband signal has energy at and near 0 Hz, and a band-pass channel blocks that region. Modulation shifts the whole spectrum up into the band the channel actually passes.
-   - Classic example to quote: a telephone line is a band-pass channel from 300 Hz to 3300 Hz. A computer's digital signal cannot go on it directly, so a modem modulates it onto a carrier inside that band, and the modem at the far end demodulates it back.
-
-## 5. What is modulation? Why is it necessary? *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 CMPCT 637 (ET: N/A)]*
-
-Answer:
-
-   What modulation is
-   - Modulation is the process of changing one property of a high-frequency carrier wave — its amplitude, frequency or phase — according to the information signal, so that the information is carried on the carrier.
-   - Analog modulation: AM, FM, PM. Digital modulation: ASK, FSK, PSK, QAM.
-
-   Why it is necessary
-   - Antenna size. An efficient antenna must be about one quarter of the wavelength. A 3 kHz audio signal has a wavelength of 100 km, needing a 25 km antenna, which is impossible. Shifted to 100 MHz the antenna is only about 75 cm.
-   - Long distance transmission. A baseband signal attenuates very quickly. A high-frequency carrier travels much further through the air.
-   - Multiplexing. Many signals can share the same medium at the same time if each is placed on a different carrier frequency. Without modulation all radio stations would overlap and none would be usable.
-   - Matching the channel. A band-pass channel such as a telephone line blocks frequencies near 0 Hz, so a baseband digital signal cannot pass. Modulation moves it into the band the channel allows.
-   - Noise immunity. FM and PSK are far more resistant to amplitude noise than a raw baseband signal.
-   - Higher data rate in the same bandwidth. Multilevel schemes such as QAM pack several bits into one symbol.
-   - Regulatory allocation. Spectrum is licensed in bands, and modulation places each service in its allotted band.
-
-## 6. Amplitude Modulation related problem. (Approximate) *[NPCBL Executive Trainee (IT) 2022 CMPCT 644 (ET: BUET)]*
-
-   Answer: *(The exact problem was not printed. The amplitude-modulation formulas these papers use, with a worked example of each, are given below.)*
-
-   **1. Modulation index**
-   ```
-      mu  =  Am / Ac          (amplitude of message / carrier)
-
-      From a waveform on an oscilloscope :
-
-         mu  =  (Amax - Amin) / (Amax + Amin)
-
-      Example : Amax = 15 V , Amin = 5 V
-
-         mu = (15 - 5) / (15 + 5) = 10 / 20 = 0.5  =  50%
-   ```
-   ```
-      mu < 1   under-modulation   (wastes power)
-      mu = 1   100% modulation    (ideal)
-      mu > 1   OVER-modulation    -> envelope distortion,
-                                     the signal cannot be
-                                     recovered correctly
-   ```
-
-   **2. Power in an AM signal**
-   ```
-      Pt  =  Pc ( 1 + mu^2 / 2 )
-
-      Pt = total power , Pc = carrier power
-
-      Example : Pc = 1000 W , mu = 0.5
-
-         Pt = 1000 (1 + 0.25/2) = 1000 x 1.125 = 1125 W
-
-      Sideband power = Pt - Pc = 125 W
-   ```
-   ```
-      Even at FULL modulation (mu = 1) :
-
-         Pt = Pc x 1.5 , sidebands carry only 1/3 of the total
-
-      TWO THIRDS of the transmitted power sits in the carrier,
-      which carries NO information at all. That inefficiency
-      is exactly why SSB (single sideband) was invented.
-   ```
-
-   **3. Bandwidth**
-   ```
-      BW  =  2 x fm           (twice the highest message frequency)
-
-      Example : an AM broadcast carrying audio up to 5 kHz
-         BW = 2 x 5 = 10 kHz
-
-      That is why AM radio stations in a band are spaced
-      about 10 kHz apart.
-   ```
-
-   **4. Sideband frequencies**
-   ```
-      Lower sideband = fc - fm
-      Upper sideband = fc + fm
-
-      Example : fc = 1000 kHz , fm = 5 kHz
-         LSB = 995 kHz , USB = 1005 kHz
-   ```
-
-   **5. Current relation**
-   ```
-      It  =  Ic x sqrt( 1 + mu^2 / 2 )
-
-      Example : Ic = 10 A , mu = 0.6
-         It = 10 x sqrt(1 + 0.18) = 10 x 1.086 = 10.86 A
-   ```
-
-   Points to note
-   - The modulation index is the quantity nearly every AM question turns on. Learn **both** forms — `Am/Ac` from amplitudes, and `(Amax−Amin)/(Amax+Amin)` from a waveform.
-   - **Over-modulation (μ > 1) is the classic exam trap**: it distorts the envelope so badly that the message cannot be recovered, which is why transmitters are limited to μ ≤ 1.
-
-## 7. Compare between (i) AM and ASK and (ii) FM and FSK considering modulation scheme, bandwith requirement, noise tolerance and circuit complexity. *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CMPCT 675 (ET: N/A)]*
-
-Answer:
-
-   (i) AM vs ASK
-
-| Point | AM (Amplitude Modulation) | ASK (Amplitude Shift Keying) |
-|---|---|---|
-| Modulating signal | Analog and continuous | Digital, only 0 and 1 |
-| Carrier amplitude | Varies continuously with the message | Takes only two fixed levels; often carrier on for 1, off for 0 |
-| Bandwidth | BW = 2 × fm (twice the highest message frequency) | BW = (1 + d) × Nbaud, typically about the baud rate |
-| Noise tolerance | Poor — noise directly changes amplitude | Poor for the same reason, but the receiver only has to decide between two levels, so it survives a little better |
-| Circuit complexity | Simple transmitter and receiver | Simplest of all digital schemes |
-| Typical use | AM broadcast radio | Optical fiber on-off keying, infrared remote, low-cost RF links |
-
-   (ii) FM vs FSK
-
-| Point | FM (Frequency Modulation) | FSK (Frequency Shift Keying) |
-|---|---|---|
-| Modulating signal | Analog and continuous | Digital, only 0 and 1 |
-| Carrier frequency | Varies continuously around the centre frequency | Switches between two fixed frequencies, f1 for 1 and f2 for 0 |
-| Bandwidth | Large; by Carson's rule BW = 2(Δf + fm) | BW ≈ (f2 − f1) + Nbaud, wider than ASK |
-| Noise tolerance | Very good — noise affects amplitude, and the receiver ignores amplitude | Very good, much better than ASK |
-| Circuit complexity | More complex than AM, needs a discriminator or PLL | More complex than ASK, needs two oscillators or a PLL |
-| Typical use | FM broadcast radio, TV sound | Low-speed modems, caller ID, Bluetooth (GFSK), LoRa |
-
-   - The common thread: AM and ASK are cheap but weak against noise, because the information sits in the amplitude, and that is exactly what noise attacks. FM and FSK spend more bandwidth and more circuitry to put the information in the frequency, which noise leaves alone.
-
-## 8. What are the advantages of PSK and explain why coherent detection is necessary for demodulating the PSK signal? *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CMPCT 675 (ET: N/A)]*
-
-Answer:
-
-   Advantages of PSK
-   - Best noise immunity of the basic schemes. The information is in the phase, while most channel noise attacks the amplitude, so PSK gives a much lower BER than ASK at the same SNR.
-   - Constant envelope. The amplitude never changes, so the power amplifier can be driven at saturation, which is efficient and important for battery-powered and satellite transmitters.
-   - Good bandwidth efficiency. It needs less bandwidth than FSK for the same bit rate.
-   - Easy to extend to multilevel. QPSK, 8-PSK and 16-PSK carry 2, 3 and 4 bits per symbol, raising the data rate without extra bandwidth.
-   - BPSK is the most robust digital scheme there is, which is why deep-space and satellite control links use it.
-   - It combines naturally with amplitude to give QAM, the basis of modern Wi-Fi, LTE and cable modems.
-
-   Why coherent detection is necessary
-   - Phase is a relative quantity. There is no absolute reference for "0 degrees" in a received wave, so the receiver cannot tell what the phase is unless it has a reference to measure it against.
-   - Coherent detection means the receiver locally regenerates a carrier that is exactly the same frequency and phase as the transmitter's carrier, usually with a phase-locked loop or a Costas loop, and multiplies the incoming signal by it. Only then does the phase difference become a measurable voltage.
-   - An envelope detector is useless here, because the envelope of a PSK signal is constant — all the information is in the phase, and an amplitude detector sees nothing changing.
-   - Without a correct phase reference the constellation rotates and the decision boundaries move, so the bits are decoded wrongly.
-   - Cost of this: the receiver is more complex, and it suffers from phase ambiguity — the recovered carrier may lock 180° out of phase, inverting every bit.
-   - The practical fix is DPSK (Differential PSK), where the data is encoded in the change of phase from one symbol to the next. The previous symbol becomes the reference, so no absolute carrier recovery is needed. The price is about 1–3 dB worse BER and errors that come in pairs.
-
-## 9. Draw the constellation diagram of QPSK, 8-PSK and 32-QAM. Why these multilevel signals prefereed and what are the challenges for multilevel modulation? *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CMPCT 675 (ET: N/A)]*
-
-Answer:
-
-   Constellation diagrams
-
-```
- QPSK  (4 points, 2 bits/symbol)      8-PSK  (8 points, 3 bits/symbol)
-          Q                                      Q
-          |                                  *   |   *
-     *    |    *                                \ | /
-          |                               *  ----+----  *
-   -------+------- I                              / | \
-          |                                  *   |   *
-     *    |    *                                     I
-   all points on one circle             all 8 points on one circle,
-   phases 45,135,225,315                phases 45 apart
-
- 32-QAM  (32 points, 5 bits/symbol) — a 6x6 square with the 4 corners removed
-                    Q
-          .   *  *  *  *   .
-          *   *  *  *  *   *
-          *   *  *  *  *   *
-     -----+------------------+----- I
-          *   *  *  *  *   *
-          *   *  *  *  *   *
-          .   *  *  *  *   .
-      ( .  = corner point removed, so 36 - 4 = 32 points )
-```
-
-   Why multilevel signals are preferred
-   - More bits per symbol. QPSK carries 2, 8-PSK carries 3 and 32-QAM carries 5 bits in one symbol, so the bit rate rises without any extra bandwidth.
-   ```
-   Bit rate = baud rate × log2(L)
-   ```
-   - Bandwidth is expensive and licensed, so squeezing more bits into the same spectrum saves money.
-   - Higher spectral efficiency in bits per second per hertz, which is what modern Wi-Fi, LTE, 5G, DSL and cable modems depend on.
-   - Adaptive modulation becomes possible: the link uses 256-QAM when the signal is strong and falls back to QPSK when it weakens, so the connection stays up instead of dropping.
-
-   Challenges of multilevel modulation
-   - Points sit closer together, so a smaller amount of noise pushes a symbol across the decision boundary. Each step up needs roughly 3–6 dB more SNR for the same BER.
-   - The receiver must recover the carrier phase very accurately, and any phase noise rotates the whole constellation.
-   - QAM has a varying envelope, so the power amplifier must stay linear. A linear amplifier is less efficient and runs hotter, which matters on battery devices.
-   - Sensitive to I/Q imbalance, timing jitter, frequency offset and non-linear distortion, all of which blur the constellation.
-   - Needs strong forward error correction and equalisation to work at a usable BER.
-   - Practical result: high-order QAM works only at short range with a clean signal, which is why a device close to the router sees 256-QAM and one far away falls back to QPSK.
-
-## 10. a) What is QAM? Explain it. *[BPSC Assistant Maintenance Engineer (ICT) 2020 CMPCT 1030 (ET: N/A)]*
-
-Answer:
-
-   - QAM stands for Quadrature Amplitude Modulation. It changes the amplitude AND the phase of the carrier at the same time, so it is a combination of ASK and PSK.
-   - Two carriers of the same frequency but 90 degrees apart are used — one is called I (in-phase, a cosine) and the other Q (quadrature, a sine). Each is amplitude-modulated by half of the data, and the two are added together.
-   ```
-   s(t) = I(t) cos(2πfc t) − Q(t) sin(2πfc t)
-   ```
-   - Because the two carriers are orthogonal, the receiver can separate them again perfectly, so two independent streams travel in the bandwidth of one.
-   - The constellation diagram shows every possible symbol as a point on the I-Q plane. The distance of a point from the origin is its amplitude and the angle is its phase.
-   - Bits per symbol: 16-QAM carries 4 bits, 64-QAM carries 6, 256-QAM carries 8, and 1024-QAM carries 10.
-   ```
-   Bit rate = baud rate × log2(L)
-   ```
-   - Advantage: very high spectral efficiency, so a large data rate fits in a small bandwidth.
-   - Disadvantage: as the order rises the points crowd together and the scheme needs a high SNR and a linear amplifier.
-   - Used in Wi-Fi, LTE and 5G, digital TV (DVB), cable modems (DOCSIS) and ADSL.
-
-## 11. b) Draw diagram for 16 QAM having? (i) 3 amplitudes, 12 phases (ii) 4 amplitudes, 8 phases *[BPSC Assistant Maintenance Engineer (ICT) 2020 CMPCT 1030-1031 (ET: N/A)]*
-
-Answer:
-
-    (i) 16-QAM with 3 amplitudes and 12 phases — the standard rectangular 4 × 4 constellation
-
-```
-                    Q
-            +3  *   *   *   *
-            +1  *   *   *   *
-        --------+---+---+---+-------- I
-            -1  *   *   *   *
-            -3  *   *   *   *
-               -3  -1  +1  +3
-```
-
-    Counting the amplitudes and phases
-    ```
-    The 16 points are at ( ±1, ±1 ), ( ±1, ±3 ), ( ±3, ±1 ), ( ±3, ±3 ).
-
-    Amplitude = √(I² + Q²)
-      4 inner points (±1, ±1)  → √2     ← amplitude 1
-      8 middle points (±1,±3) and (±3,±1) → √10  ← amplitude 2
-      4 outer points (±3, ±3)  → √18    ← amplitude 3
-    So there are 3 distinct amplitudes.
-
-    Phase = tan⁻¹(Q / I)
-      the 4 inner and the 4 outer points share the same 4 phases: 45, 135, 225, 315
-      the 8 middle points give 8 more phases: 18.4, 71.6, 108.4, 161.6, 198.4, 251.6, 288.4, 341.6
-    So there are 4 + 8 = 12 distinct phases.
-    ```
-
-    (ii) 16-QAM with 4 amplitudes and 8 phases — a circular (polar) constellation
-
-```
-                     Q
-              *      *      *
-                \    |    /
-          *  ----+---+---+----  *
-                /    |    \
-              *      *      *
-                     I
-
-      8 radial directions, spaced 45 degrees apart.
-      On each direction two points are placed, at different radii,
-      and across the whole constellation four distinct radii are used.
-      8 phases x 2 points = 16 symbols, with 4 amplitude levels.
-```
-
-    - The first form is used in practice because the rectangular grid is easy to generate with two independent I and Q amplitude modulators, and easy to decide at the receiver.
-    - The second form spreads the points more evenly on the circle, which can help on a channel with phase noise, but it is harder to build.
-    - In both cases 16 symbols means log2(16) = 4 bits per symbol, so with a baud rate of 1000 the bit rate is 4000 bps.
-
-# Email Architecture & Protocols (SMTP, POP3, IMAP) (10)
-
-## 1. Sinthia wants to send an email to her friend (Afsana). He sends the email through application and transport layer. *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CMPCT 1323 (ET: DU)]*
-   * (a) Mention the protocol of application layer and transport layer.
-   * (b) Write down the steps of Mail transfer from Afsana to Sinthia.
-
-Answer:
-
-   (a) Protocols used
-
-| Layer | Protocol | Work it does |
-|---|---|---|
-| Application | SMTP (port 25, 587, 465) | Sends the mail from the client to the server, and from server to server |
-| Application | POP3 (port 110, 995) or IMAP (port 143, 993) | Downloads or reads the mail from the receiver's mailbox |
-| Application | DNS (port 53) | Finds the MX record, which names the mail server of the destination domain |
-| Transport | TCP | Carries all of the above reliably. SMTP, POP3 and IMAP all run over TCP, never UDP |
-
-   - TCP is used because an email must arrive complete and in order. A lost byte would corrupt the message, so the reliability, ordering and retransmission of TCP are essential.
-
-   (b) Steps of mail transfer
-
-```
-      EMAIL DELIVERY PATH
-
-      +----------------+        +------------------------------+
-      |    Afsana      |------->| Afsana's mail server         |
-      |  User Agent    |  SMTP  | (sender side)                |
-      +----------------+        +------------------------------+
-                                        |         ^
-                               DNS query|         | MX record
-                                        v         |
-                                +---------------------------+
-                                | DNS : MX record of        |
-                                | Sinthia's domain          |
-                                +---------------------------+
-                                        |
-                                        | SMTP
-                                        v
-                                +------------------------------+
-                                | Sinthia's mail server        |
-                                | (receiver side)              |
-                                +------------------------------+
-                                        |
-                                        v
-                                +------------------------------+
-                                | Sinthia's mailbox            |
-                                +------------------------------+
-                                        |
-                                        | POP3 / IMAP
-                                        v
-                                +------------------------------+
-                                |  Sinthia's User Agent        |
-                                +------------------------------+
-
-      SMTP PUSHES the mail from sender to the final server.
-      POP3 or IMAP PULLS it from the mailbox to the reader.
-```
-
-   - Step 1 — Afsana composes the mail in her user agent (Gmail app, Outlook or a browser) and presses send.
-   - Step 2 — the user agent opens a TCP connection to Afsana's own mail server and pushes the message to it using SMTP.
-   - Step 3 — Afsana's mail server reads the domain part of Sinthia's address and asks DNS for the MX record of that domain, which returns the name and then the IP address of Sinthia's mail server.
-   - Step 4 — Afsana's server opens a TCP connection on port 25 to Sinthia's mail server and transfers the message with SMTP. If the far server is busy the message waits in a queue and is retried.
-   - Step 5 — Sinthia's mail server accepts the message and places it in Sinthia's mailbox.
-   - Step 6 — when Sinthia opens her mail client, it fetches the message from the mailbox using POP3 (download and usually delete) or IMAP (keep on the server and stay in sync).
-
-   - Note the direction rule: SMTP is a push protocol and is used for every hop up to the receiver's mailbox. POP3 and IMAP are pull protocols and are used only for the last step, from the mailbox to the reader.
-
-   The path an email takes
-   ![An email travelling from the sender's client to the sender's mail server by SMTP, on to the recipient's mail server by SMTP, and finally pulled down to the recipient's client by POP3 or IMAP](images/smtp-model.webp)
-
-   *SMTP pushes mail **out and across**; POP3 and IMAP pull it **down** to the reader. That is why an email needs two different protocols to complete its journey. (Diagram: GeeksforGeeks, "Simple Mail Transfer Protocol (SMTP)".)*
-
-## 2. Which protocol is used for email received? *[BCC Assistant Programmer 11.11.2023 CMPCT 548 (ET: N/A)]*
-
-   Answer: Email is **received** using **POP3** or **IMAP**.
-
-   | Protocol | Full form | Port | Secure port | What it does |
-   |---|---|---|---|---|
-   | **POP3** | Post Office Protocol v3 | **110** | 995 (SSL) | **Downloads** mail to one device and normally deletes it from the server |
-   | **IMAP** | Internet Message Access Protocol | **143** | 993 (SSL) | **Keeps** mail on the server and **syncs** it across all devices |
-
-   **POP3 versus IMAP**
-
-   | Point | POP3 | IMAP |
-   |---|---|---|
-   | Where the mail lives | On the **device** | On the **server** |
-   | Multiple devices | Poor — each downloads separately | **Excellent** — all stay in sync |
-   | Server storage used | Little | More |
-   | Works offline | Yes, fully | Partly (cached copies) |
-   | Folders on the server | No | **Yes** |
-   | Read/unread status shared | No | **Yes** |
-   | Suits | One computer, limited server quota | **Phone + laptop + webmail together** |
-
-   ```
-      POP3 :  server --download--> device , then DELETE from server
-              Read it on your phone, and your laptop never sees it.
-
-      IMAP :  server <--sync--> every device
-              Read it on your phone, and it shows as read on
-              your laptop too. This is why IMAP is the default
-              in every modern mail service.
-   ```
-
-   **The complete picture — all three protocols**
-   ```
-      Sender's client ---SMTP(25)---> Sender's mail server
-                                            |
-                                          SMTP
-                                            v
-                                   Recipient's mail server
-                                            |
-                                   POP3(110) or IMAP(143)
-                                            v
-                                   Recipient's client
-
-      SMTP PUSHES mail out.
-      POP3 and IMAP PULL mail in.
-   ```
-
-   Points to note
-   - The one-line rule: **SMTP sends, POP3 and IMAP receive.** This is the single most examined point in email questions.
-   - SMTP is a **push** protocol and cannot be used to fetch mail — which is exactly why a separate retrieval protocol had to exist at all.
-
-## 3. Difference between: (i) SMTP and SNMP (ii) HTTP and HTTPs *[RAKUB Assistant Network System Engineer 03.11.2023 CMPCT 550 (ET: BIBM)]*
-
-Answer:
-
-   (i) SMTP vs SNMP
-
-| Point | SMTP | SNMP |
-|---|---|---|
-| Full form | Simple Mail Transfer Protocol | Simple Network Management Protocol |
-| Purpose | Sends email between clients and mail servers | Monitors and manages network devices |
-| Transport and port | TCP, port 25 (also 587 and 465) | UDP, port 161 for queries and 162 for traps |
-| Parties involved | Mail client and mail servers | Manager (NMS) and agents on routers, switches, servers |
-| What it carries | The email message itself | Device statistics such as CPU, interface traffic, errors, and alerts |
-| Operations | HELO, MAIL FROM, RCPT TO, DATA, QUIT | GET, GETNEXT, SET, TRAP, INFORM |
-| Reliability | Reliable, since TCP is used | Best effort, since UDP is used, so monitoring never adds load |
-
-   (ii) HTTP vs HTTPS
-
-| Point | HTTP | HTTPS |
-|---|---|---|
-| Full form | HyperText Transfer Protocol | HTTP Secure |
-| Port | 80 | 443 |
-| Encryption | None, data travels in plain text | Encrypted with SSL/TLS |
-| Security | Anyone on the path can read or alter the data | Gives confidentiality, integrity and server authentication |
-| Certificate | Not needed | Needs an SSL/TLS certificate from a CA |
-| Browser display | Marked "Not secure" | Padlock icon |
-| Speed | Slightly faster, no handshake | A small handshake cost, now negligible with TLS 1.3 and HTTP/2 |
-| Use | Obsolete for real sites | Required for login, payment, and in practice for every site today |
-
-   A request and its response
-   ![An HTTP exchange in which the browser sends a request message with a method, a URL and headers, and the server returns a response message with a status code, headers and the page body](images/http-request-response.webp)
-
-   *HTTP is request–response and stateless. **HTTPS is the same protocol wrapped in TLS**, so the request and response are encrypted in transit and the server's certificate proves who it is. (Diagram: GeeksforGeeks, "HTTP Full Form".)*
-
-## 4. (a) Distinguish the purpose of SMTP and IMAP in email communication. *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CMPCT 688 (ET: N/A)]*
-
-Answer:
-
-| Point | SMTP | IMAP |
-|---|---|---|
-| Full form | Simple Mail Transfer Protocol | Internet Message Access Protocol |
-| Purpose | Sending mail — from the client to the server, and from server to server | Reading mail — from the server mailbox to the client |
-| Direction | Push | Pull |
-| Port | 25, and 587 or 465 for client submission | 143, or 993 with SSL |
-| Where mail is stored | Does not store, it only transfers | Mail stays on the server |
-| Multiple devices | Not applicable | Fully synchronised across phone, laptop and web |
-| Folders and flags | No concept of folders | Supports folders, read/unread flags, search on the server |
-| Offline use | Not applicable | Works with a local cache, then syncs |
-
-   - Working relation: SMTP carries the message all the way into the recipient's mailbox; IMAP is used only for the final step when the recipient opens the mailbox and reads it. The two are complementary, not alternatives.
-
-## 5. E-mail পাঠানো এবং রিসিভ করার জন্য একটি করে প্রোটোকলের নাম লিখ? *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 CMPCT 866 (ET: BUET)]*
-
-   Answer:
-
-   | কাজ | প্রোটোকল | পূর্ণরূপ | পোর্ট |
-   |---|---|---|---|
-   | **পাঠানো** | **SMTP** | Simple Mail Transfer Protocol | TCP **25** (নিরাপদে 587) |
-   | **গ্রহণ করা** | **POP3** | Post Office Protocol version 3 | TCP **110** (নিরাপদে 995) |
-   | গ্রহণ করা (বিকল্প) | IMAP | Internet Message Access Protocol | TCP 143 (নিরাপদে 993) |
-
-   সম্পূর্ণ পথটি
-   ```
-      প্রেরকের ক্লায়েন্ট  ---SMTP(25)--->  প্রেরকের মেইল সার্ভার
-                                                  |
-                                                SMTP
-                                                  v
-                                        প্রাপকের মেইল সার্ভার
-                                                  |
-                                        POP3(110) বা IMAP(143)
-                                                  v
-                                        প্রাপকের ক্লায়েন্ট
-
-      SMTP মেইল "ঠেলে দেয়" (push)।
-      POP3 ও IMAP মেইল "টেনে আনে" (pull)।
-   ```
-
-   **POP3 বনাম IMAP**
-
-   | বিষয় | POP3 | IMAP |
-   |---|---|---|
-   | মেইল কোথায় থাকে | **যন্ত্রে** নামিয়ে আনে | **সার্ভারে** থেকে যায় |
-   | একাধিক যন্ত্র | অসুবিধাজনক | **সব যন্ত্রে sync হয়** |
-   | সার্ভারে জায়গা | কম লাগে | বেশি লাগে |
-   | অফলাইনে | পুরোপুরি কাজ করে | আংশিক |
-   | সার্ভারে ফোল্ডার | নেই | **আছে** |
-
-   ```
-      POP3 : ফোনে মেইল পড়লে ল্যাপটপে আর দেখা যাবে না।
-      IMAP : ফোনে পড়লে ল্যাপটপেও "পড়া হয়েছে" দেখাবে।
-
-      এ কারণেই আজকের সব মেইল সেবায় IMAP-ই ডিফল্ট।
-   ```
-
-   Points to note
-   - এক লাইনে মনে রাখুন — **SMTP পাঠায়, POP3/IMAP গ্রহণ করে**। পরীক্ষায় সবচেয়ে বেশি জিজ্ঞাসিত বিষয় এটিই।
-   - SMTP একটি **push** প্রোটোকল, তাই এটি দিয়ে মেইল নামানো যায় না — এ কারণেই আলাদা retrieval প্রোটোকল দরকার হয়েছিল।
-
-## 6. Which of the following is correct email formate? (a) compact@webmail.com (b) compact@webmail@com (c) compact.webmail.com (d) None *[BCC Assistant Programmer 12.02.2021 CMPCT 812 (ET: BUET)]*
-
-   Answer: **(a) `compact@webmail.com`**
-
-   The structure of a valid email address
-   ```
-      compact  @  webmail.com
-      \_____/  |  \_________/
-      local     |   domain
-      part      |
-                exactly ONE @ sign
-
-      LOCAL PART : the mailbox name, chosen by the user
-      @          : the separator - exactly one, never more
-      DOMAIN     : the mail server's domain name, with at
-                   least one dot
-   ```
-
-   Why each option is right or wrong
-
-   | Option | Verdict | Reason |
-   |---|---|---|
-   | **(a) `compact@webmail.com`** | **Correct** | One `@`, a valid local part, a valid domain |
-   | (b) `compact@webmail@com` | Wrong | **Two `@` signs** — only one is allowed |
-   | (c) `compact.webmail.com` | Wrong | **No `@` at all** — this is a domain name, not an email address |
-   | (d) None | Wrong | (a) is valid |
-
-   What is allowed where
-
-   | Part | Allowed | Not allowed |
-   |---|---|---|
-   | Local part | Letters, digits, `. _ - + %` | Spaces; a dot at the start or end; two dots together |
-   | **`@`** | **Exactly one** | Zero or more than one |
-   | Domain | Letters, digits, hyphens, at least one dot | Leading/trailing hyphen; no dot |
-
-   Some valid and invalid examples
-   ```
-      VALID :
-         rahim.ahmed@example.com
-         user+tag@gmail.com          (the +tag is a filter label)
-         info@sub.domain.co.uk
-
-      INVALID :
-         user@@example.com           two @
-         user name@example.com       space
-         .user@example.com           leading dot
-         user@example                no dot in the domain
-   ```
-
-   Points to note
-   - The `@` sign was chosen by **Ray Tomlinson in 1971** for the first network email, because it was the one character on the keyboard that could not appear in a user's name — it reads naturally as "user **at** host".
-   - The **domain part is case-insensitive**; the local part technically is not, though in practice almost every provider treats it as insensitive too.
-
-## 7. Email এর ক্ষেত্রে CC এবং BCC এর অর্থ কি বুঝায়? *[BPSC Computer Operator 2021 CMPCT 780 (ET: N/A)]*
-
-Answer:
-
-   - CC stands for Carbon Copy. A copy of the mail is sent to these addresses, and every recipient can see who was put in the CC field. It is used to keep someone informed when the mail is not directly addressed to them.
-   - BCC stands for Blind Carbon Copy. A copy is also sent to these addresses, but nobody else can see them. Recipients in the To and CC fields do not know that a BCC recipient exists, and BCC recipients cannot see each other.
-
-| Field | Who sees the address | Typical use |
-|---|---|---|
-| To | Everyone | The main recipient, the person expected to act |
-| CC | Everyone | People who need to know but are not expected to act |
-| BCC | Only the sender | Privacy, or sending a notice to a large list |
-
-   - The names come from the carbon paper once placed between sheets in a typewriter to make a duplicate copy.
-   - Practical rule: use BCC when mailing a large list, so that no recipient's address is exposed to the others.
-
-## 8. Which protocol provides e-mail facility amount different hosts? *[BSEC Assistant Director (MIS) 2021 CMPCT 937 (ET: IBA)]*
-
-   Answer: **SMTP — Simple Mail Transfer Protocol.**
-
-   What it does
-   ```
-      SMTP is the application-layer protocol that carries email
-      BETWEEN HOSTS :
-
-         sender's client  --SMTP-->  sender's mail server
-         sender's server  --SMTP-->  recipient's mail server
-
-      It runs over TCP, usually port 25 (or 587 for
-      authenticated submission from a client).
-   ```
-
-   The ports
-
-   | Port | Use |
-   |---|---|
-   | **25** | Server-to-server mail transfer (the classic port) |
-   | **587** | Client submission with authentication (modern standard) |
-   | 465 | SMTPS — SMTP wrapped in SSL/TLS |
-
-   A typical SMTP conversation
-   ```
-      S: 220 mail.example.com ready
-      C: EHLO sender.com
-      S: 250 OK
-      C: MAIL FROM: <afsana@sender.com>
-      S: 250 OK
-      C: RCPT TO: <sinthia@receiver.com>
-      S: 250 OK
-      C: DATA
-      S: 354 start mail input
-      C: ...headers and body, ending with a single "." line
-      S: 250 message accepted
-      C: QUIT
-      S: 221 closing connection
-
-      Reply codes : 2xx success , 3xx send more ,
-                    4xx temporary failure , 5xx permanent failure
-   ```
-
-   **SMTP is push-only**
-   ```
-      SMTP can only PUSH mail towards a destination. It has no
-      way to ask a server "do I have any mail?"
-
-      That is exactly why POP3 and IMAP exist - they PULL mail
-      from the mailbox down to the reader's device.
-   ```
-
-   The three protocols together
-
-   | Protocol | Direction | Port |
-   |---|---|---|
-   | **SMTP** | **Sends** | 25 / 587 |
-   | **POP3** | **Downloads** (and usually deletes from the server) | 110 / 995 |
-   | **IMAP** | **Syncs** (keeps mail on the server) | 143 / 993 |
-
-   Points to note
-   - SMTP by itself has **no authentication and no encryption** — it was designed in 1982 for a trusted network. Modern deployments add **SMTP-AUTH**, **STARTTLS**, and the anti-forgery checks **SPF**, **DKIM** and **DMARC**.
-   - The one-line rule: **SMTP sends, POP3 and IMAP receive.**
-
-## 9. ই-মেইল করার ক্ষেত্রে TO, CC ও BCC কোন ব্যবহার করা হয়? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 945 (ET: N/A)]*
-
-Answer:
-
-   - To — the main recipient of the mail, the person the message is actually addressed to and who is expected to act on it. Everyone can see this field.
-   - CC (Carbon Copy) — people who should be kept informed but are not expected to act. Their addresses are visible to all recipients.
-   - BCC (Blind Carbon Copy) — people who receive a copy without anyone else knowing. Their addresses are hidden from the To and CC recipients and from each other.
-
-| Field | Meaning | Address visible to others | When to use |
-|---|---|---|---|
-| To | Direct recipient | Yes | Action is expected from this person |
-| CC | Carbon copy | Yes | Only to keep informed |
-| BCC | Blind carbon copy | No | Privacy, or a large mailing list |
-
-   - Practical points: replying with Reply All goes to the To and CC recipients but never to the BCC list, and BCC is the correct way to mail many people without exposing their addresses to each other.
-
-## 10. (a) What is SMTP? How SMTP works? *[BPSC Assistant Programmer (ICT) 2019 CMPCT 1143 (ET: N/A)]*
-
-Answer:
-
-    What SMTP is
-    - SMTP stands for Simple Mail Transfer Protocol. It is the application-layer protocol used to send email — from a client to its mail server, and from one mail server to another.
-    - It runs over TCP, on port 25 for server-to-server transfer, and on 587 or 465 for a client submitting mail.
-    - It is a push protocol and text based. It only sends mail; fetching mail from a mailbox is done by POP3 or IMAP.
-
-    How SMTP works
-
-```
-      AN SMTP CONVERSATION
-
-      Client / sending server              Receiving mail server
-              |                                      |
-              |---- TCP connection to port 25 -----> |
-              |                                      |
-              | <--------- 220 service ready ------- |
-              |                                      |
-              |---- EHLO sender.com ---------------> |
-              | <--------- 250 OK ------------------ |
-              |                                      |
-              |---- MAIL FROM: <afsana@sender.com> ->|
-              | <--------- 250 OK ------------------ |
-              |                                      |
-              |---- RCPT TO: <sinthia@receiver.com> >|
-              | <--------- 250 OK ------------------ |
-              |                                      |
-              |---- DATA --------------------------> |
-              | <------ 354 start mail input ------- |
-              |                                      |
-              |---- headers + body ----------------> |
-              |     ending with a single "." line    |
-              | <------ 250 message accepted ------- |
-              |                                      |
-              |---- QUIT --------------------------> |
-              | <------ 221 closing connection ----- |
-
-      Every command gets a THREE-DIGIT reply code.
-      2xx = success , 3xx = send more , 4xx = temporary
-      failure (retry later) , 5xx = permanent failure.
-```
-
-    - Connection — the sender opens a TCP connection to port 25 of the receiving server, which replies with code 220.
-    - Handshake — the sender identifies itself with HELO or EHLO; EHLO also asks which extensions the server supports, such as STARTTLS and AUTH.
-    - Envelope — MAIL FROM gives the sender address and RCPT TO gives each recipient. The server can reject a recipient here.
-    - Message transfer — DATA begins the message; the headers and body follow and are ended by a line containing only a full stop.
-    - Close — the server accepts with code 250 and the sender sends QUIT.
-    - Before all this, the sending server queries DNS for the MX record of the recipient's domain to find which server to contact. If that server is unreachable the mail stays in the queue and delivery is retried for several days.
-
-   How SMTP works
-   ![The SMTP model showing the user agent, the sending mail transfer agent, the receiving mail transfer agent and the recipient's mailbox, with SMTP used on both hops between the servers](images/smtp-model.webp)
-
-   *SMTP is a push protocol and uses port 25 between servers (587 for submission from a client). POP3 uses 110 and IMAP 143, both of them pull protocols. (Diagram: GeeksforGeeks, "Simple Mail Transfer Protocol (SMTP)".)*
-
-# Application Layer & Well-Known Port Numbers (6)
-
-## 1. Full Form and Port Number – SSH, FTP, SMTP, DNS, IMAP. *[BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
-
-Answer:
-
-| Protocol | Full form | Port | Transport | Work |
-|---|---|---|---|---|
-| SSH | Secure Shell | 22 | TCP | Encrypted remote login and command execution |
-| FTP | File Transfer Protocol | 21 control, 20 data | TCP | Transfers files between client and server |
-| SMTP | Simple Mail Transfer Protocol | 25 (587, 465 for submission) | TCP | Sends email |
-| DNS | Domain Name System | 53 | UDP for queries, TCP for zone transfer and large replies | Translates a domain name into an IP address |
-| IMAP | Internet Message Access Protocol | 143 (993 with SSL) | TCP | Reads email kept on the server |
-
-   - SSH replaced Telnet (port 23) because Telnet sends everything, including the password, in plain text.
-   - FTP is unusual in using two ports: 21 carries the commands and 20 carries the file data in active mode.
-
-## 2. What is the port number used by DNS? *[BBA Assistant Programmer 12.07.2025 CMPCT 1432 (ET: BUET)], [BCC Assistant Programmer 18.10.2025 CMPCT 1442 (ET: BCC)], [BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
-
-   Answer: **DNS uses port 53.**
-
-   | Transport | Port | When it is used |
-   |---|---|---|
-   | **UDP** | **53** | Ordinary queries and replies — the normal case |
-   | **TCP** | **53** | Zone transfers, and any reply too large for one UDP datagram |
-
-   **Why DNS prefers UDP**
-   ```
-      A DNS query and its answer are each ONE SMALL PACKET.
-
-      Setting up a TCP connection first would cost a three-way
-      handshake - three extra packets and a full round trip -
-      before a single byte of the question could be sent.
-
-      With UDP the client simply fires the query off and waits.
-      If no reply comes, it asks again. For a message this
-      small, retrying is far cheaper than handshaking.
-   ```
-
-   **When DNS falls back to TCP**
-   ```
-      1. ZONE TRANSFERS (AXFR) - a secondary name server copying
-         an entire zone file from the primary. That is far too
-         large for a datagram.
-
-      2. Responses larger than 512 bytes - the classic UDP DNS
-         limit. The server sets the TRUNCATED flag and the
-         client retries over TCP.
-         (EDNS0 now allows larger UDP replies, which reduces
-          how often this happens.)
-   ```
-
-   Port numbers worth knowing alongside it
-
-   | Service | Port | Transport |
-   |---|---|---|
-   | FTP | 20 (data), 21 (control) | TCP |
-   | SSH | 22 | TCP |
-   | Telnet | 23 | TCP |
-   | SMTP | 25 | TCP |
-   | **DNS** | **53** | **UDP and TCP** |
-   | DHCP | 67 (server), 68 (client) | UDP |
-   | HTTP | 80 | TCP |
-   | POP3 | 110 | TCP |
-   | IMAP | 143 | TCP |
-   | HTTPS | 443 | TCP |
-
-   Points to note
-   - DNS is one of the very few protocols that uses **the same port number on both UDP and TCP**, which is why it appears so often in exam questions.
-   - Newer encrypted variants use different ports: **DoT** (DNS over TLS) on **853**, and **DoH** (DNS over HTTPS) on **443**.
-
-## 3. HTTPS এর পোর্ট নাম্বার কত? *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
-
-   Answer: **HTTPS uses TCP port 443.**
-
-   | Protocol | Port | Transport | Encrypted? |
-   |---|---|---|---|
-   | **HTTP** | **80** | TCP | **No** — plain text |
-   | **HTTPS** | **443** | TCP | **Yes** — wrapped in TLS |
-
-   **What HTTPS actually is**
-   ```
-      HTTPS  =  HTTP  +  TLS
-
-      It is the SAME HTTP protocol, carried inside an encrypted
-      TLS session. Nothing about the requests and responses
-      changes - only the pipe they travel through.
-
-      HTTP over TCP 80 :   GET /login  (readable by anyone
-                                        on the path)
-
-      HTTPS over TCP 443 : the whole exchange, including the
-                           URL path, headers and cookies, is
-                           encrypted
-   ```
-
-   Why it needs its own port
-   - The server must know **before any data arrives** whether to expect a TLS handshake or a plain HTTP request. A separate port settles that immediately.
-
-   What TLS provides
-
-   | Property | How |
-   |---|---|
-   | **Confidentiality** | Everything is encrypted, so eavesdroppers see only ciphertext |
-   | **Integrity** | A MAC detects any tampering in transit |
-   | **Authentication** | The server's **certificate**, signed by a CA, proves it is who it claims |
-
-   The handshake, in outline
-   ```
-      1. Client -> Server : ClientHello (supported ciphers)
-      2. Server -> Client : ServerHello + CERTIFICATE
-      3. Client verifies the certificate against trusted CAs
-      4. Both derive a shared session key
-      5. All further HTTP traffic is encrypted with that key
-   ```
-
-   Common ports to keep with it
-
-   | Service | Plain | Encrypted |
-   |---|---|---|
-   | Web | HTTP **80** | HTTPS **443** |
-   | Mail send | SMTP 25 | SMTPS 465 / 587 |
-   | Mail fetch | POP3 110 | POP3S 995 |
-   | Mail sync | IMAP 143 | IMAPS 993 |
-   | DNS | 53 | DoT 853 |
-   | Remote login | Telnet 23 | **SSH 22** |
-
-   Points to note
-   - Modern browsers mark plain **HTTP as "Not secure"**, and search engines rank HTTPS sites higher, so HTTPS is now effectively compulsory.
-   - **HTTP/3** still uses port 443, but runs over **QUIC on UDP** rather than TCP — the port number stayed, the transport changed.
-
-## 4. Write the port address of the following applications of data communications. (i) HTTP; (ii) HTTPS; (iii) FTP; (iv) SMTP; (v) POP *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CMPCT 671 (ET: N/A)]*
-
-Answer: A **port number** is a 16-bit number that identifies *which application* on a host a segment belongs to. The IP address finds the machine; the port finds the program on it. Ports **0–1023** are the **well-known ports**, reserved for standard services.
-
-| # | Application | Port | Transport | What it does |
-|---|---|---|---|---|
-| (i) | **HTTP** | **80** | TCP | web pages, unencrypted |
-| (ii) | **HTTPS** | **443** | TCP | web pages secured with TLS |
-| (iii) | **FTP** | **21** (control), **20** (data) | TCP | file transfer — 21 carries the commands, 20 carries the file itself in active mode |
-| (iv) | **SMTP** | **25** | TCP | **sending** mail, server to server |
-| (v) | **POP3** | **110** (995 with SSL) | TCP | **downloading** mail to one device |
-
-   Other well-known ports worth remembering
-
-| Service | Port | Transport |
-|---|---|---|
-| FTP data / control | 20 / 21 | TCP |
-| SSH | 22 | TCP |
-| Telnet | 23 | TCP |
-| SMTP | 25 (587 submission, 465 SMTPS) | TCP |
-| DNS | 53 | UDP (TCP for zone transfer) |
-| DHCP | 67 server / 68 client | UDP |
-| TFTP | 69 | UDP |
-| HTTP | 80 | TCP |
-| POP3 | 110 (995 secure) | TCP |
-| IMAP | 143 (993 secure) | TCP |
-| SNMP | 161, 162 trap | UDP |
-| HTTPS | 443 | TCP |
-
-   Points to note
-   - **FTP is the one with two ports.** 21 is the control connection that stays open for the whole session; 20 is opened separately for each file transfer in active mode.
-   - **SMTP sends, POP3 and IMAP receive.** POP3 normally downloads and deletes from the server; IMAP keeps the mail on the server and syncs across devices.
-   - The three port ranges: **0–1023** well-known, **1024–49151** registered, **49152–65535** dynamic/private (used as the client's own source port).
-
-## 5. Describe TCP/IP protocols and its ports. *[BDCCL Assistant Engineer (Network) 2022 CMPCT 742 (ET: N/A)]*
-
-Answer:
-
-   The TCP/IP model has four layers, and each layer has its own protocols.
-
-| Layer | Main protocols | Work |
-|---|---|---|
-| Application | HTTP, HTTPS, FTP, SMTP, POP3, IMAP, DNS, DHCP, SNMP, Telnet, SSH | Services the user actually uses |
-| Transport | TCP, UDP | End-to-end delivery, port addressing, segmentation |
-| Internet | IP, ICMP, ARP, IGMP | Logical addressing and routing between networks |
-| Network access | Ethernet, Wi-Fi, PPP, HDLC | Framing, MAC addressing, physical transmission |
-
-   TCP and UDP in brief
-   - TCP is connection oriented and reliable. It uses a three-way handshake, sequence numbers, acknowledgements, retransmission, flow control and congestion control. Header is 20 bytes minimum.
-   - UDP is connectionless and unreliable, with an 8-byte header and no acknowledgement. It is used where speed matters more than perfect delivery.
-
-   Well-known ports
-
-| Port | Protocol | Transport |
-|---|---|---|
-| 20, 21 | FTP data, FTP control | TCP |
-| 22 | SSH | TCP |
-| 23 | Telnet | TCP |
-| 25 | SMTP | TCP |
-| 53 | DNS | UDP, and TCP for zone transfer |
-| 67, 68 | DHCP server, DHCP client | UDP |
-| 69 | TFTP | UDP |
-| 80 | HTTP | TCP |
-| 110 | POP3 | TCP |
-| 143 | IMAP | TCP |
-| 161, 162 | SNMP, SNMP trap | UDP |
-| 443 | HTTPS | TCP |
-| 3306 | MySQL | TCP |
-
-   - Port ranges: 0–1023 are well-known ports, 1024–49151 are registered ports, and 49152–65535 are dynamic or ephemeral ports used by clients.
-
-## 6. A server has port number 1223. A user is requesting the server (www.example.com) but it is showing server is not reached. How can you solve this? *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CMPCT 1032 (ET: BUET)]*
-
-Answer:
-
-   Why it fails
-   - The browser assumes port 80 for http:// and port 443 for https://. The service here is listening on port 1223, so the browser knocks on the wrong port and the connection is refused.
-
-   Ways to solve it
-   - Type the port in the URL. The quickest fix for the user:
-   ```
-   http://www.example.com:1223
-   ```
-   - Move the service to the standard port. Configure the web server to listen on 80 or 443, so that plain www.example.com works for everyone.
-   - Use port forwarding or NAT on the router or firewall — map incoming port 80 to internal port 1223, so the outside world uses the normal port.
-   - Put a reverse proxy such as Nginx or Apache in front. The proxy listens on 80 and 443 and forwards the request to 127.0.0.1:1223.
-   - Open the port in the firewall. Check the server firewall (Windows Firewall, iptables, security group) and the network firewall actually allow inbound TCP 1223.
-   - Verify the service is really running and bound to the right interface. A service bound only to 127.0.0.1 will not answer from outside; it must bind to 0.0.0.0.
-   - Check DNS. Confirm that www.example.com resolves to the correct public IP, using nslookup or dig.
-   - Test the path step by step: ping the host, then telnet www.example.com 1223 or use nmap to see whether the port is open, then check the server logs.
-
-# Pulse Code Modulation (PCM) & Signal Processing (6)
+# Pulse Code Modulation (PCM) & Signal Processing (7)
 
 ## 1. A PCM system have step resolution of 2V. Sinusoidal signal amplitude 10V. SNR=? And total number of bits=? *[DPDC Assistant Engineer (CSE) 17.10.2025 CMPCT 1453 (ET: N/A)], [BTCL Assistant Manager (Technical) 2021 CMPCT 765 (ET: BUET)]*
 
@@ -20620,7 +23459,273 @@ Answer:
 
    *Sample → quantise → encode. Sampling must obey Nyquist (at least twice the highest frequency); quantising is where the irreversible error, called quantisation noise, is introduced. (Diagram: GeeksforGeeks, "Pulse Code Modulation (PCM)".)*
 
-# Switching Techniques (Circuit vs Packet Switching) (5)
+## 7. A voice signal is band-limited to 4 kHz. Each sample is quantized using 256 discrete levels. Find the resulting bit rate in a Pulse Code Modulation (PCM) system. *[Combined Bank Assistant Programmer 22.05.2026]*
+
+Answer: The PCM bit rate is `64 kbps` (8000 samples per second x 8 bits per sample).
+
+Formulas
+- Nyquist sampling rate: `fs = 2 x fmax`
+- Bits per sample: `n = log2(L)`, where L = number of quantization levels
+- Bit rate: `Rb = fs x n`
+
+Step 1: Sampling rate
+The highest frequency is fmax = 4 kHz. To rebuild the signal without loss, we must sample at least twice the highest frequency.
+
+```
+fs = 2 x 4 kHz = 8 kHz = 8000 samples/second
+```
+
+Step 2: Bits per sample
+Each sample takes one of L = 256 levels. Each level needs a unique binary code.
+
+```
+n = log2(256) = 8 bits   (because 2^8 = 256)
+```
+
+Step 3: Bit rate
+
+```
+Rb = fs x n = 8000 x 8 = 64,000 bits/second
+```
+
+Final answer: Bit rate = 64,000 bps = `64 kbps`.
+
+How the PCM steps fit together
+
+```
+ Analog voice --> Sampling --> Quantization --> Encoding --> Bit stream
+  (0-4 kHz)       8000/s       256 levels       8 bits each    64 kbps
+```
+
+Points to note
+- This 64 kbps is the standard digital telephone channel (`DS0`, ITU-T `G.711`).
+- Real telephone voice is about 300-3400 Hz, but the 4 kHz limit with 8 kHz sampling is used for a safety margin (guard band).
+- Common mistake: using fmax (4 kHz) as the sampling rate. Always double it (Nyquist).
+- If the levels were 128, n = 7 and the rate would be 56 kbps.
+
+# Application Layer & Well-Known Port Numbers (6)
+
+## 1. Full Form and Port Number – SSH, FTP, SMTP, DNS, IMAP. *[BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
+
+Answer:
+
+| Protocol | Full form | Port | Transport | Work |
+|---|---|---|---|---|
+| SSH | Secure Shell | 22 | TCP | Encrypted remote login and command execution |
+| FTP | File Transfer Protocol | 21 control, 20 data | TCP | Transfers files between client and server |
+| SMTP | Simple Mail Transfer Protocol | 25 (587, 465 for submission) | TCP | Sends email |
+| DNS | Domain Name System | 53 | UDP for queries, TCP for zone transfer and large replies | Translates a domain name into an IP address |
+| IMAP | Internet Message Access Protocol | 143 (993 with SSL) | TCP | Reads email kept on the server |
+
+   - SSH replaced Telnet (port 23) because Telnet sends everything, including the password, in plain text.
+   - FTP is unusual in using two ports: 21 carries the commands and 20 carries the file data in active mode.
+
+## 2. What is the port number used by DNS? *[BBA Assistant Programmer 12.07.2025 CMPCT 1432 (ET: BUET)], [BCC Assistant Programmer 18.10.2025 CMPCT 1442 (ET: BCC)], [BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
+
+   Answer: **DNS uses port 53.**
+
+   | Transport | Port | When it is used |
+   |---|---|---|
+   | **UDP** | **53** | Ordinary queries and replies — the normal case |
+   | **TCP** | **53** | Zone transfers, and any reply too large for one UDP datagram |
+
+   **Why DNS prefers UDP**
+   ```
+      A DNS query and its answer are each ONE SMALL PACKET.
+
+      Setting up a TCP connection first would cost a three-way
+      handshake - three extra packets and a full round trip -
+      before a single byte of the question could be sent.
+
+      With UDP the client simply fires the query off and waits.
+      If no reply comes, it asks again. For a message this
+      small, retrying is far cheaper than handshaking.
+   ```
+
+   **When DNS falls back to TCP**
+   ```
+      1. ZONE TRANSFERS (AXFR) - a secondary name server copying
+         an entire zone file from the primary. That is far too
+         large for a datagram.
+
+      2. Responses larger than 512 bytes - the classic UDP DNS
+         limit. The server sets the TRUNCATED flag and the
+         client retries over TCP.
+         (EDNS0 now allows larger UDP replies, which reduces
+          how often this happens.)
+   ```
+
+   Port numbers worth knowing alongside it
+
+   | Service | Port | Transport |
+   |---|---|---|
+   | FTP | 20 (data), 21 (control) | TCP |
+   | SSH | 22 | TCP |
+   | Telnet | 23 | TCP |
+   | SMTP | 25 | TCP |
+   | **DNS** | **53** | **UDP and TCP** |
+   | DHCP | 67 (server), 68 (client) | UDP |
+   | HTTP | 80 | TCP |
+   | POP3 | 110 | TCP |
+   | IMAP | 143 | TCP |
+   | HTTPS | 443 | TCP |
+
+   Points to note
+   - DNS is one of the very few protocols that uses **the same port number on both UDP and TCP**, which is why it appears so often in exam questions.
+   - Newer encrypted variants use different ports: **DoT** (DNS over TLS) on **853**, and **DoH** (DNS over HTTPS) on **443**.
+
+## 3. HTTPS এর পোর্ট নাম্বার কত? *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
+
+   Answer: **HTTPS uses TCP port 443.**
+
+   | Protocol | Port | Transport | Encrypted? |
+   |---|---|---|---|
+   | **HTTP** | **80** | TCP | **No** — plain text |
+   | **HTTPS** | **443** | TCP | **Yes** — wrapped in TLS |
+
+   **What HTTPS actually is**
+   ```
+      HTTPS  =  HTTP  +  TLS
+
+      It is the SAME HTTP protocol, carried inside an encrypted
+      TLS session. Nothing about the requests and responses
+      changes - only the pipe they travel through.
+
+      HTTP over TCP 80 :   GET /login  (readable by anyone
+                                        on the path)
+
+      HTTPS over TCP 443 : the whole exchange, including the
+                           URL path, headers and cookies, is
+                           encrypted
+   ```
+
+   Why it needs its own port
+   - The server must know **before any data arrives** whether to expect a TLS handshake or a plain HTTP request. A separate port settles that immediately.
+
+   What TLS provides
+
+   | Property | How |
+   |---|---|
+   | **Confidentiality** | Everything is encrypted, so eavesdroppers see only ciphertext |
+   | **Integrity** | A MAC detects any tampering in transit |
+   | **Authentication** | The server's **certificate**, signed by a CA, proves it is who it claims |
+
+   The handshake, in outline
+   ```
+      1. Client -> Server : ClientHello (supported ciphers)
+      2. Server -> Client : ServerHello + CERTIFICATE
+      3. Client verifies the certificate against trusted CAs
+      4. Both derive a shared session key
+      5. All further HTTP traffic is encrypted with that key
+   ```
+
+   Common ports to keep with it
+
+   | Service | Plain | Encrypted |
+   |---|---|---|
+   | Web | HTTP **80** | HTTPS **443** |
+   | Mail send | SMTP 25 | SMTPS 465 / 587 |
+   | Mail fetch | POP3 110 | POP3S 995 |
+   | Mail sync | IMAP 143 | IMAPS 993 |
+   | DNS | 53 | DoT 853 |
+   | Remote login | Telnet 23 | **SSH 22** |
+
+   Points to note
+   - Modern browsers mark plain **HTTP as "Not secure"**, and search engines rank HTTPS sites higher, so HTTPS is now effectively compulsory.
+   - **HTTP/3** still uses port 443, but runs over **QUIC on UDP** rather than TCP — the port number stayed, the transport changed.
+
+## 4. Write the port address of the following applications of data communications. (i) HTTP; (ii) HTTPS; (iii) FTP; (iv) SMTP; (v) POP *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CMPCT 671 (ET: N/A)]*
+
+Answer: A **port number** is a 16-bit number that identifies *which application* on a host a segment belongs to. The IP address finds the machine; the port finds the program on it. Ports **0–1023** are the **well-known ports**, reserved for standard services.
+
+| # | Application | Port | Transport | What it does |
+|---|---|---|---|---|
+| (i) | **HTTP** | **80** | TCP | web pages, unencrypted |
+| (ii) | **HTTPS** | **443** | TCP | web pages secured with TLS |
+| (iii) | **FTP** | **21** (control), **20** (data) | TCP | file transfer — 21 carries the commands, 20 carries the file itself in active mode |
+| (iv) | **SMTP** | **25** | TCP | **sending** mail, server to server |
+| (v) | **POP3** | **110** (995 with SSL) | TCP | **downloading** mail to one device |
+
+   Other well-known ports worth remembering
+
+| Service | Port | Transport |
+|---|---|---|
+| FTP data / control | 20 / 21 | TCP |
+| SSH | 22 | TCP |
+| Telnet | 23 | TCP |
+| SMTP | 25 (587 submission, 465 SMTPS) | TCP |
+| DNS | 53 | UDP (TCP for zone transfer) |
+| DHCP | 67 server / 68 client | UDP |
+| TFTP | 69 | UDP |
+| HTTP | 80 | TCP |
+| POP3 | 110 (995 secure) | TCP |
+| IMAP | 143 (993 secure) | TCP |
+| SNMP | 161, 162 trap | UDP |
+| HTTPS | 443 | TCP |
+
+   Points to note
+   - **FTP is the one with two ports.** 21 is the control connection that stays open for the whole session; 20 is opened separately for each file transfer in active mode.
+   - **SMTP sends, POP3 and IMAP receive.** POP3 normally downloads and deletes from the server; IMAP keeps the mail on the server and syncs across devices.
+   - The three port ranges: **0–1023** well-known, **1024–49151** registered, **49152–65535** dynamic/private (used as the client's own source port).
+
+## 5. Describe TCP/IP protocols and its ports. *[BDCCL Assistant Engineer (Network) 2022 CMPCT 742 (ET: N/A)]*
+
+Answer:
+
+   The TCP/IP model has four layers, and each layer has its own protocols.
+
+| Layer | Main protocols | Work |
+|---|---|---|
+| Application | HTTP, HTTPS, FTP, SMTP, POP3, IMAP, DNS, DHCP, SNMP, Telnet, SSH | Services the user actually uses |
+| Transport | TCP, UDP | End-to-end delivery, port addressing, segmentation |
+| Internet | IP, ICMP, ARP, IGMP | Logical addressing and routing between networks |
+| Network access | Ethernet, Wi-Fi, PPP, HDLC | Framing, MAC addressing, physical transmission |
+
+   TCP and UDP in brief
+   - TCP is connection oriented and reliable. It uses a three-way handshake, sequence numbers, acknowledgements, retransmission, flow control and congestion control. Header is 20 bytes minimum.
+   - UDP is connectionless and unreliable, with an 8-byte header and no acknowledgement. It is used where speed matters more than perfect delivery.
+
+   Well-known ports
+
+| Port | Protocol | Transport |
+|---|---|---|
+| 20, 21 | FTP data, FTP control | TCP |
+| 22 | SSH | TCP |
+| 23 | Telnet | TCP |
+| 25 | SMTP | TCP |
+| 53 | DNS | UDP, and TCP for zone transfer |
+| 67, 68 | DHCP server, DHCP client | UDP |
+| 69 | TFTP | UDP |
+| 80 | HTTP | TCP |
+| 110 | POP3 | TCP |
+| 143 | IMAP | TCP |
+| 161, 162 | SNMP, SNMP trap | UDP |
+| 443 | HTTPS | TCP |
+| 3306 | MySQL | TCP |
+
+   - Port ranges: 0–1023 are well-known ports, 1024–49151 are registered ports, and 49152–65535 are dynamic or ephemeral ports used by clients.
+
+## 6. A server has port number 1223. A user is requesting the server (www.example.com) but it is showing server is not reached. How can you solve this? *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CMPCT 1032 (ET: BUET)]*
+
+Answer:
+
+   Why it fails
+   - The browser assumes port 80 for http:// and port 443 for https://. The service here is listening on port 1223, so the browser knocks on the wrong port and the connection is refused.
+
+   Ways to solve it
+   - Type the port in the URL. The quickest fix for the user:
+   ```
+   http://www.example.com:1223
+   ```
+   - Move the service to the standard port. Configure the web server to listen on 80 or 443, so that plain www.example.com works for everyone.
+   - Use port forwarding or NAT on the router or firewall — map incoming port 80 to internal port 1223, so the outside world uses the normal port.
+   - Put a reverse proxy such as Nginx or Apache in front. The proxy listens on 80 and 443 and forwards the request to 127.0.0.1:1223.
+   - Open the port in the firewall. Check the server firewall (Windows Firewall, iptables, security group) and the network firewall actually allow inbound TCP 1223.
+   - Verify the service is really running and bound to the right interface. A service bound only to 127.0.0.1 will not answer from outside; it must bind to 0.0.0.0.
+   - Check DNS. Confirm that www.example.com resolves to the correct public IP, using nslookup or dig.
+   - Test the path step by step: ping the host, then telnet www.example.com 1223 or use nmap to see whether the port is open, then check the server logs.
+
+# Switching Techniques (Circuit vs Packet Switching) (6)
 
 ## 1. Why is packet switching more suitable for internet communication? *[NPCBL Sub-Assistant Engineer (Cyber Security Analyst) 11.07.2026 (ET: N/A)]*
 
@@ -20757,7 +23862,47 @@ Answer:
    - Priority can be set per packet, so interactive traffic is served before bulk transfer.
    - No set-up delay, which matters because most digital transactions are short.
 
-# WAN Technologies (SONET/SDH, ATM, WDM) (5)
+## 6. Explain packet switching. A packet passes through 4 routers with each router introducing 2 ms processing delay. Transmission delay per link is 5 ms. Calculate total end-to-end delay (ignore propagation). *[Combined Bank Assistant Engineer (IT) / AME 24.01.2026]*
+
+Answer: In packet switching, a message is cut into small packets and each packet is sent on its own through shared links. For the given path, the total end-to-end delay = 5 links × 5 ms + 4 routers × 2 ms = 33 ms.
+
+Packet switching
+
+- `Packet switching` is a way of sending data in which the message is divided into small blocks called `packets`.
+- Each packet has a header with the source address, destination address and a sequence number.
+- No fixed path is reserved. Links are shared by many users.
+- Each router uses `store-and-forward`: it receives the whole packet, checks it, finds the next hop from its routing table and sends it on.
+- Packets may take different routes and may arrive out of order. The receiver puts them back in order using the sequence numbers.
+- Example: the Internet (IP) is a packet-switched network.
+
+Calculation
+
+Formula (no propagation delay, no queuing delay):
+```
+   Number of links      = Number of routers + 1
+   Total delay          = (links x transmission delay per link)
+                        + (routers x processing delay per router)
+```
+The path looks like this:
+```
+   Source --L1--> R1 --L2--> R2 --L3--> R3 --L4--> R4 --L5--> Destination
+```
+Put in the numbers:
+```
+   Number of links      = 4 + 1 = 5
+   Transmission delay   = 5 links x 5 ms   = 25 ms
+   Processing delay     = 4 routers x 2 ms =  8 ms
+   Total delay          = 25 ms + 8 ms     = 33 ms
+```
+Final answer: the total end-to-end delay is 33 ms.
+
+Points to note
+- With 4 routers in the middle there are 5 links, because the packet must also go from the source to the first router and from the last router to the destination.
+- Transmission delay is paid once on every link, because each router stores the full packet before sending it again.
+- Processing delay is paid only at routers, not at the source or the destination.
+- A common mistake is to count only 4 links, which gives 4 × 5 + 4 × 2 = 28 ms. That is wrong for this path.
+
+# WAN Technologies (SONET/SDH, ATM, WDM) (6)
 
 ## 1. White short notes on: (i) SONET/SDH; (ii) IP telephony; (iii) WDM technology; (iv) ATM network *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CMPCT 675 (ET: N/A)]*
 
@@ -20875,7 +24020,48 @@ Answer:
    - UPS or backup power, because unlike a classic telephone line a VoIP phone dies when the power goes.
    - Headsets, and a codec such as G.711, G.729 or Opus running on the endpoints.
 
-# Network Layer (Packet Fragmentation & Tunneling) (4)
+## 6. 6. (b) What are the different data rates of T<sup>1</sup>, T<sup>3</sup>, SONET and SDH? (3 marks) *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
+
+Answer: T1 carries 1.544 Mbps and T3 carries 44.736 Mbps (about 45 Mbps). SONET starts at 51.84 Mbps (STS-1/OC-1) and SDH starts at 155.52 Mbps (STM-1); higher levels are whole-number multiples of these.
+
+T-carrier (North American digital hierarchy, copper/coax)
+- A digital voice channel (DS0) = 64 kbps.
+- T1 (DS1) = 24 DS0 channels + framing = 1.544 Mbps.
+- T3 (DS3) = 28 T1 lines = 44.736 Mbps.
+- (Europe uses E1 = 2.048 Mbps with 32 channels, and E3 = 34.368 Mbps.)
+
+```
+ T1 = 24 x 64 kbps + 8 kbps framing = 1.536 + 0.008 = 1.544 Mbps
+```
+
+SONET (Synchronous Optical Network, North American standard, fibre)
+
+| Electrical level | Optical level | Data rate |
+|---|---|---|
+| STS-1 | OC-1 | 51.84 Mbps |
+| STS-3 | OC-3 | 155.52 Mbps |
+| STS-12 | OC-12 | 622.08 Mbps |
+| STS-48 | OC-48 | 2488.32 Mbps (2.5 Gbps) |
+| STS-192 | OC-192 | 9953.28 Mbps (10 Gbps) |
+
+SDH (Synchronous Digital Hierarchy, ITU international standard, fibre)
+
+| SDH level | Same as SONET | Data rate |
+|---|---|---|
+| STM-1 | OC-3 | 155.52 Mbps |
+| STM-4 | OC-12 | 622.08 Mbps |
+| STM-16 | OC-48 | 2488.32 Mbps |
+| STM-64 | OC-192 | 9953.28 Mbps |
+
+Rule to remember
+- OC-n = n × 51.84 Mbps.
+- STM-n = n × 155.52 Mbps, and STM-n equals OC-3n.
+
+Points to note
+- T1 and T3 are plesiochronous (PDH) lines on copper; SONET/SDH are synchronous and use optical fibre.
+- SONET is used in North America; SDH is used in Europe and most other countries, including Bangladesh.
+
+# Network Layer (Packet Fragmentation & Tunneling) (6)
 
 ## 1. (a) How do you define packet fragmentation? Explain briefly the transparent and non-transparent fragmentation with necessary diagram. *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CMPCT 481 (ET: N/A)]*
 
@@ -21111,6 +24297,125 @@ Answer:
    - The offset tells the receiver where to place each fragment, so they can be reassembled even if they arrive out of order.
    - The last fragment carries bit 0, which tells the receiver that nothing more is coming and reassembly can finish.
 
+## 5. 5 (b) Explain different types of packet fragmentation with necessary diagram. Suppose a 29-byte packet is to be transmitted through a network of MTU-3 byte. The elementary fragment size is 1 byte. Show the segment numbering of the above packet [Packet No-213] 5 marks *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+Answer: There are two types of fragmentation: transparent (the fragments are joined again at the exit gateway of the small-MTU network) and non-transparent (the fragments travel on separately and are joined only at the destination host). For the 29-byte packet with MTU 3 bytes, we get ceiling(29/3) = 10 fragments, numbered (213, 0, 0), (213, 3, 0), ... (213, 24, 0), (213, 27, 1).
+
+(a) Types of packet fragmentation
+
+Fragmentation is needed when a packet is bigger than the MTU (Maximum Transmission Unit) of the next network. The router cuts it into smaller pieces.
+
+Transparent fragmentation
+
+```
+Host A -> G1 [cut into pieces] -> small-MTU network -> G2 [join back] -> next network -> Host B
+```
+
+- The entry gateway G1 cuts the packet. The exit gateway G2 joins the pieces back.
+- Other networks never see the fragments, so it is "transparent" to them.
+- Problem: G2 must wait for and store all pieces, and all pieces must leave through the same G2.
+
+Non-transparent fragmentation
+
+```
+Host A -> G1 [cut into pieces] -> net -> G2 -> net -> G3 -> Host B [join back]
+```
+
+- Pieces are not joined at any gateway. Each piece travels as its own packet and may take a different route.
+- Only the destination host joins them. IP (IPv4) works this way.
+- Problem: every fragment carries its own header, so overhead is higher.
+
+![An IP packet larger than a link's maximum transmission unit being divided into several smaller fragments, each with its own header and offset](images/ip-fragmentation.webp)
+
+*A large packet is cut into fragments that fit the MTU of the next link.*
+
+(b) Segment numbering of the 29-byte packet
+
+Given
+```
+Packet size         = 29 bytes
+MTU                 = 3 bytes per fragment
+Elementary fragment = 1 byte, so the offset counts bytes
+Packet number       = 213
+```
+
+Step 1: number of fragments
+```
+Fragments = ceiling(29 / 3) = 10
+9 fragments x 3 bytes = 27 bytes, and the 10th fragment carries the last 2 bytes
+```
+
+Step 2: label of each fragment (Tanenbaum's scheme)
+```
+(packet number, offset of first elementary fragment, end-of-packet bit)
+end-of-packet bit = 1 only in the last fragment, 0 in all others
+```
+
+Step 3: fragment table
+
+| Fragment | Bytes carried | Label |
+|---|---|---|
+| 1 | 1-3 | (213, 0, 0) |
+| 2 | 4-6 | (213, 3, 0) |
+| 3 | 7-9 | (213, 6, 0) |
+| 4 | 10-12 | (213, 9, 0) |
+| 5 | 13-15 | (213, 12, 0) |
+| 6 | 16-18 | (213, 15, 0) |
+| 7 | 19-21 | (213, 18, 0) |
+| 8 | 22-24 | (213, 21, 0) |
+| 9 | 25-27 | (213, 24, 0) |
+| 10 | 28-29 | (213, 27, 1) |
+
+Check: 9 x 3 + 2 = 29 bytes.
+
+Final answer:
+```
+(213,0,0) (213,3,0) (213,6,0) (213,9,0) (213,12,0) (213,15,0) (213,18,0) (213,21,0) (213,24,0) (213,27,1)
+```
+
+Points to note
+- The same packet number 213 in every fragment tells the receiver they belong together.
+- The offset tells where each piece goes, so they can be joined even if they arrive out of order.
+- Some books use the opposite bit, like IP's MF (More Fragments) flag: 1 means "more follow" and 0 marks the last one. Then the bits are all 1 except the last, which is 0. Say which convention you use.
+
+## 6. 7 (b) Why is IP considered as a best effort protocol? *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 (ET: N/A)]*
+
+Answer: IP is called a best effort protocol because it tries its best to deliver each packet to the destination, but it gives no guarantee. A packet may be lost, delayed, duplicated, damaged or may arrive out of order, and IP does not repair any of these.
+
+In simple words: IP works like ordinary post. The post office tries to deliver your letter, but it does not promise the day of delivery and does not tell you if the letter is lost.
+
+Reasons
+- Connectionless: IP sends packets without first making a connection with the receiver.
+- No acknowledgement: the receiver does not send back "I got it" at the IP layer, so the sender does not know whether the packet arrived.
+- No retransmission: if a router drops a packet (for example, its buffer is full or TTL becomes 0), IP does not send it again.
+- No ordering: each packet is routed separately. Packets of the same message can take different paths and reach out of order.
+- No flow or congestion control: IP does not slow down when the network or the receiver is busy.
+- Limited error check: the IPv4 checksum protects only the header, not the data. A packet with a bad header is simply dropped.
+
+```
+Sender                                             Receiver
+  P1 ---> R1 ---> R2 ------------------------------> P1 (arrives 2nd)
+  P2 ---> R1 ---> R3 ---X  dropped (buffer full)      -- (lost, IP does nothing)
+  P3 ---> R1 ---> R4 ------------------------------> P3 (arrives 1st)
+```
+
+Why IP was designed this way
+- Routers stay simple and fast, because they keep no record of each connection.
+- IP can run over any type of network (Ethernet, Wi-Fi, optical fibre, satellite).
+- Not every application needs reliability. Live voice and video prefer speed.
+
+Who gives the reliability then?
+
+| Layer | Protocol | Service |
+|---|---|---|
+| Network | IP | Best effort, unreliable, connectionless |
+| Transport | TCP | Reliable: acknowledgement, sequence number, retransmission |
+| Transport | UDP | No reliability added; fast |
+
+Points to note
+- "Unreliable" does not mean IP is bad. It only means that delivery is not guaranteed.
+- ICMP can report some errors (such as "destination unreachable" or "time exceeded"), but it does not recover the lost packet.
+
 # Satellite Communication (4)
 
 ## 1. (b) Difference between active and passive satellites. *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 CMPCT 695 (ET: N/A)]*
@@ -21206,6 +24511,177 @@ Answer:
    ![A communication satellite's subsystems — antennas and transponders, power supply, attitude control, and telemetry tracking and command](images/satellite-subsystem.png)
 
    *Three geostationary satellites spaced 120° apart give near-global coverage, leaving only the extreme polar regions uncovered — which is why polar-orbit constellations exist. (Diagram: GeeksforGeeks, "Satellite Communication".)*
+
+# Address Resolution (ARP & RARP) (4)
+
+## 1. (a) Discuss the main role of Address Resolution Protocol (ARP) in the network layer of TCP/IP protocol suite. *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CMPCT 490 (ET: N/A)]*
+
+Answer:
+
+   Main role
+   - ARP maps a known IP address to the MAC address that goes with it on the same local network. It is the bridge between layer 3 addressing and layer 2 delivery.
+   - Why it is needed: a host knows the destination IP address, but the frame that actually goes on the wire must carry a destination MAC address. Without ARP the packet cannot be placed in a frame at all.
+
+   How it works
+   - The sender first checks its ARP cache. If the mapping is there, it is used at once.
+   - If not, the sender broadcasts an ARP Request to FF:FF:FF:FF:FF:FF asking "who has 192.168.1.10, tell 192.168.1.5". Every host on the segment receives it.
+   - Only the host that owns that IP replies with a unicast ARP Reply containing its MAC address.
+   - The sender stores the mapping in its ARP cache for a few minutes and builds the frame.
+
+```
+      ARP REQUEST AND REPLY
+
+      Host A                  All hosts            Host B
+      192.168.1.5             on the LAN           192.168.1.10
+          |                       |                     |
+          |-- ARP REQUEST ------->|                     |
+          |   BROADCAST to        |                     |
+          |   FF:FF:FF:FF:FF:FF   |                     |
+          |   "Who has            |-------------------->|
+          |    192.168.1.10 ?"    |   (every host sees  |
+          |                       |    it; only B       |
+          |                       |    answers)         |
+          |                       |                     |
+          |<------------- ARP REPLY (UNICAST) ----------|
+          |   "192.168.1.10 is at 00:1A:2B:3C:4D:5E"    |
+          |                                             |
+
+      The REQUEST is a broadcast because A does not yet know
+      B's MAC address. The REPLY is a unicast, because B now
+      knows A's MAC from the request it just received.
+
+      A stores the answer in its ARP CACHE, so the next packet
+      to B needs no ARP at all.
+```
+
+   Other points worth stating
+   - If the destination is on a different network, ARP resolves the MAC address of the DEFAULT GATEWAY, not of the final destination. The IP addresses stay the same end to end, while the MAC addresses are rewritten at every hop.
+   - Related protocols: RARP finds an IP from a known MAC (now replaced by DHCP), Proxy ARP lets a router answer on behalf of another host, and Gratuitous ARP announces a host's own mapping after a change.
+   - ARP has no authentication, so ARP spoofing is possible, where an attacker claims to own the gateway's IP and intercepts traffic. Dynamic ARP Inspection and static entries are the defences.
+   - Note on layer: ARP sits between layer 3 and layer 2. It is usually grouped with the network layer in the TCP/IP suite because it serves IP, and IPv6 replaces it with the Neighbor Discovery Protocol.
+
+   How ARP finds a MAC address
+   ![A host broadcasting an ARP request asking which machine owns a given IP address, and the owning machine replying directly with its MAC address](images/arp-overview.webp)
+
+   *The request is a **broadcast** — every machine on the LAN hears it — but the reply is a **unicast** straight back to the asker. The result is stored in the ARP cache so the question need not be asked again for a while. (Diagram: GeeksforGeeks, "What is ARP (Address Resolution Protocol)?".)*
+
+## 2. What is ARP? Briefly explain ARP. *[RAKUB Network System Engineer (PO) 10.10.2021 CMPCT 841-842 (ET: N/A)]*
+
+Answer:
+
+   - ARP stands for Address Resolution Protocol. It finds the MAC (physical) address that belongs to a known IP (logical) address on the same local network.
+   - It is needed because an IP packet can only travel on a LAN inside an Ethernet frame, and that frame must carry a destination MAC address.
+
+   Working steps
+   - The sender looks in its ARP cache first. A hit means no request is needed.
+   - On a miss, it broadcasts an ARP Request to all hosts on the segment, asking who owns that IP address.
+   - The host that owns it sends back a unicast ARP Reply with its MAC address.
+   - The sender caches the result, usually for a few minutes, and then sends the frame.
+   - Command to view the table: `arp -a`.
+
+   Types
+   - Proxy ARP — a router replies on behalf of a host on another segment.
+   - Gratuitous ARP — a host announces its own IP-to-MAC mapping, used to detect duplicate addresses and to update neighbours after a failover.
+   - Reverse ARP (RARP) — the opposite direction, finding an IP from a MAC; replaced by BOOTP and then DHCP.
+   - Inverse ARP — used in Frame Relay to find the IP at the far end of a virtual circuit.
+
+   - Security note: ARP has no authentication, so ARP spoofing or poisoning lets an attacker impersonate the gateway and mount a man-in-the-middle attack. IPv6 does not use ARP; it uses the Neighbor Discovery Protocol instead.
+
+   ARP in one picture
+   ![An ARP request broadcast across a local network and the matching ARP reply returned by the host that owns the requested IP address](images/arp-overview.webp)
+
+   *ARP maps **IP to MAC**; RARP does the reverse and maps MAC to IP. Remember which way round each one goes. (Diagram: GeeksforGeeks, "What is ARP (Address Resolution Protocol)?".)*
+
+## 3. 2(a) What are the purposes of using the protocols ARP and DVR? Explain with examples. *[47th BCS Computer Science (971) (ET: BPSC)]*
+
+Answer: ARP (Address Resolution Protocol) is used to find the MAC address of a device when we know only its IP address on the same local network. DVR (Distance Vector Routing) is used by routers to find the shortest path to every network by sharing their routing tables with their neighbours.
+
+Purpose of ARP
+- A packet carries the destination IP address, but on a LAN the frame is delivered using the MAC address.
+- ARP fills this gap. It maps an IP address (layer 3) to a MAC address (layer 2).
+- The answer is saved in the ARP cache, so the same question is not asked again for a while.
+
+Example of ARP
+- PC A (`192.168.1.5`) wants to send data to PC B (`192.168.1.10`). A does not know B's MAC address.
+- A broadcasts an ARP Request to `FF:FF:FF:FF:FF:FF`: "Who has 192.168.1.10? Tell 192.168.1.5."
+- Every host hears it, but only B answers with a unicast ARP Reply: "192.168.1.10 is at `00:1A:2B:3C:4D:5E`."
+- A stores this in its ARP cache and sends the frame.
+- If B is on another network, A asks ARP for the MAC of its default gateway instead.
+
+![ARP works between the network layer and the data link layer of the OSI model](images/arp-overview.webp)
+
+*ARP links the network layer (IP address) to the data link layer (MAC address).*
+
+Purpose of DVR
+- Each router keeps a table (a "distance vector"): for every destination, the distance (cost, often hop count) and the next hop.
+- Each router sends its whole table only to its direct neighbours, at regular intervals.
+- Using the Bellman-Ford rule, a router picks the neighbour that gives the smallest total cost:
+  `D(x, y) = min over neighbours v of { c(x, v) + D(v, y) }`
+- In this way every router learns the best path to every network without knowing the full map. RIP is the classic DVR protocol.
+
+Example of DVR (cost = hop count)
+
+```
+   A ----1---- B ----1---- C
+```
+
+| Step | A's table for C | Reason |
+|---|---|---|
+| Start | unknown (infinity) | A knows only its neighbour B |
+| B shares its table (B to C = 1) | 1 + 1 = 2, next hop B | cost(A,B) + cost(B,C) |
+
+So A learns "to reach C, send to B, distance 2".
+
+| Point | ARP | DVR |
+|---|---|---|
+| Job | IP address to MAC address | Find best route between networks |
+| Works at | Inside one LAN | Between routers |
+| Message | Broadcast request, unicast reply | Periodic table exchange with neighbours |
+| Example | Finding a PC's or gateway's MAC | RIP routing |
+
+Points to note
+- ARP works only inside one local network; routers do not forward ARP broadcasts.
+- DVR is simple but converges slowly and can suffer from the count-to-infinity problem. Split horizon and poison reverse reduce it.
+- In IPv6, ARP is replaced by Neighbor Discovery Protocol (NDP).
+
+## 4. ARP used in TCP/IP for perform some operation, write the functions of ARP. *[Sonali and Developement Bank Senior Officer (IT) 03.11.2020]*
+
+Answer: ARP (Address Resolution Protocol) finds the MAC (hardware) address of a device when only its IP address is known, inside one local network. Its main functions are to resolve IP to MAC, keep an ARP cache, broadcast requests and send unicast replies, and announce or check addresses with gratuitous ARP.
+
+Why ARP is needed
+- IP addresses are used at the network layer, but on a LAN (Ethernet, Wi-Fi) a frame is delivered using the MAC address.
+- So before sending a packet to `192.168.1.5`, the sender must know the MAC address of that host (or of the default gateway, if the target is outside the LAN).
+- ARP is defined in RFC 826. It works only inside one network segment and is never routed.
+
+Functions of ARP
+- Address resolution: maps a 32-bit IPv4 address to a 48-bit MAC address.
+- ARP request (broadcast): if the mapping is unknown, the host sends "Who has 192.168.1.5? Tell 192.168.1.10" to the broadcast MAC `FF:FF:FF:FF:FF:FF`. Every host receives it, but only the owner of that IP answers.
+- ARP reply (unicast): the owner sends "192.168.1.5 is at AA:BB:CC:DD:EE:FF" directly back to the sender.
+- ARP cache: both hosts store the IP-MAC pair in their ARP table for some time, so they do not ask again for every packet. Entries expire after a timeout.
+- Finding the gateway: for a remote IP, ARP resolves the MAC of the default gateway (router), not of the far host.
+- Gratuitous ARP: a host announces its own IP-MAC pair to update others' caches, and to detect a duplicate IP address on the network.
+- Proxy ARP: a router can answer ARP requests on behalf of hosts on another network.
+
+```
+Host A (192.168.1.10)                         Host B (192.168.1.5)
+   |  ARP Request (broadcast FF:FF:FF:FF:FF:FF)       |
+   |  "Who has 192.168.1.5? Tell 192.168.1.10" ---->  |  (all hosts hear it)
+   |                                                  |
+   |  <---- ARP Reply (unicast)                       |
+   |        "192.168.1.5 is at AA:BB:CC:DD:EE:FF"     |
+   |  A stores B in ARP cache; B stores A too         |
+```
+
+| ARP message | Opcode | Sent as |
+|---|---|---|
+| ARP request | 1 | Broadcast |
+| ARP reply | 2 | Unicast |
+
+Points to note
+- RARP does the reverse (MAC to IP); it is replaced by DHCP today.
+- IPv6 has no ARP; it uses Neighbor Discovery Protocol (NDP).
+- ARP has no authentication, so attackers can send fake replies (ARP spoofing / poisoning).
+- You can see the ARP cache with the command `arp -a`.
 
 # Analog Modulation & Radio Receivers (3)
 
@@ -21501,86 +24977,6 @@ Answer:
    ![Several line coding schemes drawn as voltage waveforms for the same bit stream: unipolar NRZ, polar NRZ-L and NRZ-I, RZ, Manchester and differential Manchester](images/line-coding.png)
 
    *Compare the schemes on three points: is there a DC component, can the receiver recover the clock from the signal, and how much bandwidth does it need. Manchester wins on clock recovery and loses on bandwidth. (Diagram: GeeksforGeeks, "Line Coding".)*
-
-# Address Resolution (ARP & RARP) (2)
-
-## 1. (a) Discuss the main role of Address Resolution Protocol (ARP) in the network layer of TCP/IP protocol suite. *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CMPCT 490 (ET: N/A)]*
-
-Answer:
-
-   Main role
-   - ARP maps a known IP address to the MAC address that goes with it on the same local network. It is the bridge between layer 3 addressing and layer 2 delivery.
-   - Why it is needed: a host knows the destination IP address, but the frame that actually goes on the wire must carry a destination MAC address. Without ARP the packet cannot be placed in a frame at all.
-
-   How it works
-   - The sender first checks its ARP cache. If the mapping is there, it is used at once.
-   - If not, the sender broadcasts an ARP Request to FF:FF:FF:FF:FF:FF asking "who has 192.168.1.10, tell 192.168.1.5". Every host on the segment receives it.
-   - Only the host that owns that IP replies with a unicast ARP Reply containing its MAC address.
-   - The sender stores the mapping in its ARP cache for a few minutes and builds the frame.
-
-```
-      ARP REQUEST AND REPLY
-
-      Host A                  All hosts            Host B
-      192.168.1.5             on the LAN           192.168.1.10
-          |                       |                     |
-          |-- ARP REQUEST ------->|                     |
-          |   BROADCAST to        |                     |
-          |   FF:FF:FF:FF:FF:FF   |                     |
-          |   "Who has            |-------------------->|
-          |    192.168.1.10 ?"    |   (every host sees  |
-          |                       |    it; only B       |
-          |                       |    answers)         |
-          |                       |                     |
-          |<------------- ARP REPLY (UNICAST) ----------|
-          |   "192.168.1.10 is at 00:1A:2B:3C:4D:5E"    |
-          |                                             |
-
-      The REQUEST is a broadcast because A does not yet know
-      B's MAC address. The REPLY is a unicast, because B now
-      knows A's MAC from the request it just received.
-
-      A stores the answer in its ARP CACHE, so the next packet
-      to B needs no ARP at all.
-```
-
-   Other points worth stating
-   - If the destination is on a different network, ARP resolves the MAC address of the DEFAULT GATEWAY, not of the final destination. The IP addresses stay the same end to end, while the MAC addresses are rewritten at every hop.
-   - Related protocols: RARP finds an IP from a known MAC (now replaced by DHCP), Proxy ARP lets a router answer on behalf of another host, and Gratuitous ARP announces a host's own mapping after a change.
-   - ARP has no authentication, so ARP spoofing is possible, where an attacker claims to own the gateway's IP and intercepts traffic. Dynamic ARP Inspection and static entries are the defences.
-   - Note on layer: ARP sits between layer 3 and layer 2. It is usually grouped with the network layer in the TCP/IP suite because it serves IP, and IPv6 replaces it with the Neighbor Discovery Protocol.
-
-   How ARP finds a MAC address
-   ![A host broadcasting an ARP request asking which machine owns a given IP address, and the owning machine replying directly with its MAC address](images/arp-overview.webp)
-
-   *The request is a **broadcast** — every machine on the LAN hears it — but the reply is a **unicast** straight back to the asker. The result is stored in the ARP cache so the question need not be asked again for a while. (Diagram: GeeksforGeeks, "What is ARP (Address Resolution Protocol)?".)*
-
-## 2. What is ARP? Briefly explain ARP. *[RAKUB Network System Engineer (PO) 10.10.2021 CMPCT 841-842 (ET: N/A)]*
-
-Answer:
-
-   - ARP stands for Address Resolution Protocol. It finds the MAC (physical) address that belongs to a known IP (logical) address on the same local network.
-   - It is needed because an IP packet can only travel on a LAN inside an Ethernet frame, and that frame must carry a destination MAC address.
-
-   Working steps
-   - The sender looks in its ARP cache first. A hit means no request is needed.
-   - On a miss, it broadcasts an ARP Request to all hosts on the segment, asking who owns that IP address.
-   - The host that owns it sends back a unicast ARP Reply with its MAC address.
-   - The sender caches the result, usually for a few minutes, and then sends the frame.
-   - Command to view the table: `arp -a`.
-
-   Types
-   - Proxy ARP — a router replies on behalf of a host on another segment.
-   - Gratuitous ARP — a host announces its own IP-to-MAC mapping, used to detect duplicate addresses and to update neighbours after a failover.
-   - Reverse ARP (RARP) — the opposite direction, finding an IP from a MAC; replaced by BOOTP and then DHCP.
-   - Inverse ARP — used in Frame Relay to find the IP at the far end of a virtual circuit.
-
-   - Security note: ARP has no authentication, so ARP spoofing or poisoning lets an attacker impersonate the gateway and mount a man-in-the-middle attack. IPv6 does not use ARP; it uses the Neighbor Discovery Protocol instead.
-
-   ARP in one picture
-   ![An ARP request broadcast across a local network and the matching ARP reply returned by the host that owns the requested IP address](images/arp-overview.webp)
-
-   *ARP maps **IP to MAC**; RARP does the reverse and maps MAC to IP. Remember which way round each one goes. (Diagram: GeeksforGeeks, "What is ARP (Address Resolution Protocol)?".)*
 
 # VLANs & Subnetting Comparison (2)
 

@@ -1,13 +1,13 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 213 questions
+**Table of Contents** — 7 subtopics · 219 questions
 
-- [Hardware Components & Peripherals (73)](#hardware-components--peripherals-73)
-  - [Hardware Components & Peripherals (72)](#hardware-components--peripherals-72)
+- [Hardware Components & Peripherals (75)](#hardware-components--peripherals-75)
+  - [Hardware Components & Peripherals (74)](#hardware-components--peripherals-74)
   - [Off-topic / Misplaced Questions (1)](#off-topic--misplaced-questions-1)
 - [Software Types & Classification (48)](#software-types--classification-48)
-- [Computer Fundamentals & Generations (33)](#computer-fundamentals--generations-33)
-- [ICT & Emerging Technology (29)](#ict--emerging-technology-29)
-- [Acronyms & Abbreviations (21)](#acronyms--abbreviations-21)
+- [Computer Fundamentals & Generations (34)](#computer-fundamentals--generations-34)
+- [ICT & Emerging Technology (30)](#ict--emerging-technology-30)
+- [Acronyms & Abbreviations (23)](#acronyms--abbreviations-23)
 - [Keyboard Shortcuts (7)](#keyboard-shortcuts-7)
 - [Number Systems & Data Representation (2)](#number-systems--data-representation-2)
 
@@ -15,9 +15,9 @@
 
 ---
 
-## Hardware Components & Peripherals (73)
+## Hardware Components & Peripherals (75)
 
-### Hardware Components & Peripherals (72)
+### Hardware Components & Peripherals (74)
 
 1. **Which component regulates the voltage supplied to computer components?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) RAM  
@@ -444,6 +444,18 @@
    গ. printer
    ঘ. Speaker
 
+72. **What type of memory is ROM?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+   A) Non-volatile  
+   B) Volatile  
+   C) Virtual  
+   D) Cache
+
+73. **Which type of printer is commonly used for printing carbon-copy receipts?** *[Officer (IT) 31 Jul 2026 (ET: BIBM)]*  
+   A) Inkjet Printer  
+   B) Laser Printer  
+   C) Dot Matrix Printer  
+   D) Thermal Printer
+
 ### Off-topic / Misplaced Questions (1)
 
 1. **Read the passage and answer the following questions.** *[Bangladesh Institute of Development Studies (BIDS) Programmer 06.07.2024 BTBX 482 (ET: BUET)]*
@@ -738,7 +750,7 @@
    c. BASIC interpreter instructions  
    d. Flowchart instructions
 
-## Computer Fundamentals & Generations (33)
+## Computer Fundamentals & Generations (34)
 
 1. **What is the primary function of POST (Power-On Self-Test)?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Load the operating system  
@@ -934,7 +946,13 @@
    c. Nibble  
    d. Word
 
-## ICT & Emerging Technology (29)
+34. **The first computer in Bangladesh was installed at the ________.** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) Dhaka University Science Library  
+   B) ICDDRB  
+   C) Atomic Energy Center  
+   D) BCSIR
+
+## ICT & Emerging Technology (30)
 
 1. **Which disaster recovery site is ready to operate with minimal delay?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Cold site  
@@ -1096,7 +1114,13 @@
    (c) Meta data  
    (d) Big data
 
-## Acronyms & Abbreviations (21)
+30. **How can you send an email to multiple recipients without revealing their email addresses to each other?** *[Officer (IT) 31 Jul 2026 (ET: BIBM)]*  
+   A) CC  
+   B) Reply All  
+   C) Forward  
+   D) BCC
+
+## Acronyms & Abbreviations (23)
 
 1. **What does DPI stand for in scanner or printer resolution?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Data Per Inch  
@@ -1223,6 +1247,18 @@
    b. Dual Inline Package  
    c. Durable Iclonic Plastic  
    d. Dual Independent
+
+22. **What is the full form of UX?** *[Officer (IT) 31 Jul 2026 (ET: BIBM)]*  
+   A) User Extension  
+   B) Universal Experience  
+   C) User Experience  
+   D) User Execution
+
+23. **What does NPSB stand for in Bangladesh's banking sector?** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) National Payment System of Banks  
+   B) National Payment Switch Bangladesh  
+   C) National Processing Service Bureau  
+   D) Network Payment and Settlement Board
 
 ## Keyboard Shortcuts (7)
 

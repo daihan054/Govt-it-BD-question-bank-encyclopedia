@@ -1,33 +1,33 @@
 <!-- TOC START -->
-**Table of Contents** — 20 subtopics · 319 questions
+**Table of Contents** — 20 subtopics · 371 questions
 
-- [SQL Queries (103)](#sql-queries-103)
-  - [SQL Query Writing Practice (89)](#sql-query-writing-practice-89)
-  - [SQL Output Analysis & Query Tracing (8)](#sql-output-analysis--query-tracing-8)
+- [SQL Queries (116)](#sql-queries-116)
+  - [SQL Query Writing Practice (101)](#sql-query-writing-practice-101)
+  - [SQL Output Analysis & Query Tracing (9)](#sql-output-analysis--query-tracing-9)
   - [Views, DDL & Relational Algebra Concepts (6)](#views-ddl--relational-algebra-concepts-6)
-- [Keys in DBMS (34)](#keys-in-dbms-34)
-- [DBMS Architecture & Features (26)](#dbms-architecture--features-26)
-  - [DBMS Fundamentals & Advantages (13)](#dbms-fundamentals--advantages-13)
+- [Keys in DBMS (38)](#keys-in-dbms-38)
+- [DBMS Architecture & Features (30)](#dbms-architecture--features-30)
+  - [DBMS Fundamentals & Advantages (17)](#dbms-fundamentals--advantages-17)
   - [Database Administrator Roles & Responsibilities (6)](#database-administrator-roles--responsibilities-6)
   - [DBMS Architecture (3-Tier, Client-Server, Data Independence, Schema) (4)](#dbms-architecture-3-tier-client-server-data-independence-schema-4)
   - [Table vs View & Materialized View (3)](#table-vs-view--materialized-view-3)
-- [ER Diagram & Database Design (26)](#er-diagram--database-design-26)
-- [Normalization & Database Design (23)](#normalization--database-design-23)
-  - [Normalization Concepts (1NF/2NF/3NF/BCNF, Functional Dependency) (22)](#normalization-concepts-1nf2nf3nfbcnf-functional-dependency-22)
+- [ER Diagram & Database Design (30)](#er-diagram--database-design-30)
+- [Normalization & Database Design (25)](#normalization--database-design-25)
+  - [Normalization Concepts (1NF/2NF/3NF/BCNF, Functional Dependency) (24)](#normalization-concepts-1nf2nf3nfbcnf-functional-dependency-24)
   - [Off-topic / Misplaced (duplicate ER-diagram question) (1)](#off-topic--misplaced-duplicate-er-diagram-question-1)
-- [SQL Commands (DDL, DML, DCL, TCL) (19)](#sql-commands-ddl-dml-dcl-tcl-19)
-- [Transaction Management & ACID Properties (17)](#transaction-management--acid-properties-17)
-- [Relational Data Model & ER Relationships (14)](#relational-data-model--er-relationships-14)
-- [Indexing & Query Optimization (B-Tree, B+ Tree) (10)](#indexing--query-optimization-b-tree-b-tree-10)
-- [Data Warehousing, Data Mining & Business Intelligence (9)](#data-warehousing-data-mining--business-intelligence-9)
+- [SQL Commands (DDL, DML, DCL, TCL) (25)](#sql-commands-ddl-dml-dcl-tcl-25)
+- [Transaction Management & ACID Properties (23)](#transaction-management--acid-properties-23)
+- [Relational Data Model & ER Relationships (17)](#relational-data-model--er-relationships-17)
+- [Data Warehousing, Data Mining & Business Intelligence (13)](#data-warehousing-data-mining--business-intelligence-13)
+- [Indexing & Query Optimization (B-Tree, B+ Tree) (11)](#indexing--query-optimization-b-tree-b-tree-11)
 - [Database Backup & Disaster Recovery (9)](#database-backup--disaster-recovery-9)
-- [PL/SQL & Database Triggers (7)](#plsql--database-triggers-7)
-- [SQL Joins & Operations (7)](#sql-joins--operations-7)
+- [PL/SQL & Database Triggers (9)](#plsql--database-triggers-9)
+- [SQL Joins & Operations (8)](#sql-joins--operations-8)
 - [Distributed & Parallel Databases (5)](#distributed--parallel-databases-5)
 - [Database Design & Data Types (3)](#database-design--data-types-3)
-- [NoSQL, NewSQL & Modern Databases (2)](#nosql-newsql--modern-databases-2)
+- [NoSQL, NewSQL & Modern Databases (3)](#nosql-newsql--modern-databases-3)
 - [Database Connectivity (JDBC) (2)](#database-connectivity-jdbc-2)
-- [Relational Keys (Candidate, Super, Primary, Foreign Key) (1)](#relational-keys-candidate-super-primary-foreign-key-1)
+- [Relational Keys (Candidate, Super, Primary, Foreign Key) (2)](#relational-keys-candidate-super-primary-foreign-key-2)
 - [Indexing in DBMS (1)](#indexing-in-dbms-1)
 - [Keys, Constraints & Database Objects (1)](#keys-constraints--database-objects-1)
 
@@ -35,9 +35,9 @@
 
 ---
 
-# SQL Queries (103)
+# SQL Queries (116)
 
-## SQL Query Writing Practice (89)
+## SQL Query Writing Practice (101)
 
 ### 1. Write an SQL query to retrieve employees whose salary is greater than the average salary of their respective department from an employees table (Columns: employee_id, name, salary, department). *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
@@ -165,7 +165,7 @@ Write down an SQL query to display the total number of patients under each disea
 * **Supplier** (sid, sname, address)
 * **Product** (pid, pname, etc)
 
-### 27. Let a database has two tables, Customers and Orders. The following figure shows the partial data of these two tables. Based on this partial data, explain Inner, Left, Right and Full join. Show the result set of each join operation.
+### 27. Let a database has two tables, Customers and Orders. The following figure shows the partial data of these two tables. Based on this partial data, explain Inner, Left, Right and Full join. Show the result set of each join operation. *[Combined Bank Senior Officer (IT) 17.05.2024 (ET: BIBM)]*
 
 **Table: Customers**
 | ID | First name |
@@ -284,7 +284,7 @@ a) Write a SQL Query to find the duplicate phone number of employee table. b) Wr
 ### 31. Consider the following schema: *[North-West Power Generation Company Limited Assistant Manager (ICT) 24.02.2024 BTBX 371-372 (ET: BUET)]*
 Product(pid, name, price, category, maker_cid) Purchase(buyer-ssn, seller-ssn, store, pid) Company(cid, name, stock_price, country) Person(ssn, name, phone_number, city) In purchase: buyer-ssn, seller-ssn are foreign keys in person, pid is foreign key in Product; In Product maker-cid is a foreign key in Company. Write the following queries in SQL: (a) Find names of people who bought American Products. (b) Find total numbers and sum of products that are sold in the city where they are manufactured.
 
-### 32. Database query:
+### 32. Database query: *[Dutch Bangla Bank MTO Card Operation 16.02.2024 (ET: BUET)]*
    * **(i) Group by**
    * **(ii) Average Salary** *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 299 (ET: BIBM)]*
 
@@ -425,7 +425,83 @@ Product(pid, name, price, category, maker_cid) Purchase(buyer-ssn, seller-ssn, s
 
 ### 89. Given a table Sales (sales_id, salesman, region, sales_amount, sales_date), Write an SQL query to: Display sales_id, region, and MAX(sales_amount), Where the average sales_amount > 50000 and each region has at least 5 sales. *[Senior Officer (IT) 17.10.2015 BTBX 226]*
 
-## SQL Output Analysis & Query Tracing (8)
+### 90. Write those sql commands. Employees (ename, street, city), Works (ename, cname, salary, joindate), Company (cname, city), Manages (ename, mname). *[Combined Bank ( Sonali, Janata, RAKUB) Senior Officer (IT) 2020]*
+(i) Find name, street, city, who work for first Corporation bank and earn more than 3000.
+(ii) Find name of all employees, who live in the same city and company for which they works.
+(iii) Give all employees of first Corporation bank 10 percent salary raise.
+(iv) Find the company with payroll less then 100000.
+
+### 91. We have two relation Depositor and Borrower. Now write a SQL command to Find customers with an account but not a loan. *[Jalalabad Gas Transmission and Distribution System Ltd Sub Assistant Engineer (Computer) 17.09.2021 (ET: BUET)]*
+
+### 92. A developer writes the SQL statement SELECT EmployeeName, Salary FROM Employees WHERE Salary > AVG(Salary);, but the query generates an error. Identify the problem and write a corrected SQL query. *[Combined Bank Assistant Database Administrator 08.05.2026]*
+
+### 93. You have tables EMPLOYEES (ID, Name, DeptID) and DEPARTMENTS (DeptID, DeptName). Write pseudo-SQL logic to get employee names who work in 'IT'. *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
+
+### 94. Answer the following question based on the following table in DBMS: *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 (ET: N/A)]*
+
+Employee (emp_id, emp_name, street, emp_city, join_date)
+Works (emp_id, comp_name, leaves, salary, dept, man_id)
+Company (comp_id, comp_name, comp_city)
+Manager (man_id, emp_id, man_name)
+
+(i) Write a SQL query to find employee details from the employee table who's Salary is between 5000 and 8000.
+(ii) Find all employees who earn more than the average salary of all employees of that department.
+(iii) Calculate the number of leaves taken by an employee.
+(iv) List the managers and the number of employees working for those managers.
+
+### 95. 7(a) Consider the following Bank database, where the Primary keys are underlined: *[47th BCS Computer Science (971) (ET: BPSC)]*
+
+- branch (branch_name, branch_city, assets);
+- customer (customer_name, customer_street, customer_city);
+- loan (loan_number, branch_name, amount);
+- borrower (customer_name, loan_number);
+- account (account_number, branch_name, balance);
+- depositor (customer_name, account_number).
+
+For the above database, write the following SQL queries:
+(i) A query to prepare a list of all customers who have an account at all the branches located in Dhaka.
+(ii) A query to find out the total loan amount of a branch.
+(iii) A query to prepare a list of all branches that have assets greater than the asset of at least one branch located in Dhaka.
+(iv) A query to find out the total loan amount of a customer.
+
+### 96. Write SQL query for the following: *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
+Consider the table: Employee (empno, deptno, ename, salary, designation, joining_date. DoB, city)
+(i) Display name of employess whose experience is more than 10 years,
+(ii) Display age of employees,
+(iii) Display average salary of all employees,
+(iv) Display name of employee who earned highest salary. 5
+
+### 97. SQL Query: *[EGCB Assistant Engineer (ICT) 2022 (ET: BUET)]*
+
+```
+Product (product_id, unit_cost, -----)
+Manufacture (product_id, -----)
+Order (product_id, order_id, -----)
+```
+Two primary tables Product & Manufacture and Order is a Foreign table.
+10(i). এমন কোম্পানির নাম দেখাও যাদের unit cost কমপক্ষে ২০০০০ ।
+10(ii). এমন কত গুলো কোম্পানির নাম দেখাও যাদের order কমপক্ষে ২০০০০০।
+
+### 98. 3. (a) Write a SQL query to locate those salespeople who do not live in the same city where their customers live and have received a commission of more than 12% from the company. Return Customer Name, customer city, Salesman, salesman city, commission. *[BCIC Assistant Programmer 2022 (ET: BUET)]*
+
+### 99. A database contains a table named Hospital(HospitalID, HospitalName, Specialization, PatientCount). Write an SQL query to display the names of the five hospitals that specialize in accident treatment and have treated the highest number of patients. *[Combined Bank Assistant Database Administrator 08.05.2026]*
+
+### 100. Write a query to change the type of Book name 'Science' to 'Computer Science' which branch name is 'Dhaka' city *[Sonali Bank Ltd. Officer IT 2021 (ET: N/A)]*
+
+### 101. 8. Consider the following Schemas *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 (ET: N/A)]*
+
+Movies (title, year, length, genre, studio, ProducerName, total Income)
+Stars In (title, year, starName)
+MovieExec (name, address, cert, netWorth)
+Movie Star (StarName, address, gender, date of Birth)
+Producer (producerName, address, net worth)
+Write SQL queries for the following:
+a) Find all the animation movies released in 2017 by Marvel.
+b) List the number of movies produced by Stan Lee with the total number of different movie stars in those movies.
+c) List the movie which contributes more than 25% of the net income of its producer.
+
+## SQL Output Analysis & Query Tracing (9)
 
 ### 1. Given the following two tables (Students and Marks) in a database, write down the output of the given SQL queries and write down the SQL queries for the outputs: *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1344 (ET: N/A)]*
 
@@ -509,6 +585,17 @@ SELECT count (*) FROM (
 SELECT *FROM students ORDER BY ID, NAME DESC
 ```
 
+### 9. What happened after executing the following SQL Statement: *[Combined Bank Senior Officer (IT) 31.01.2022]*
+```
+CREATE TABLE t (Val INT);
+INSERT INTO t(val) VALUES (1,2,2,3,
+"null", "null",4,5);
+SELECT COUNT (val)
+FROM t;
+SELECT COUNT DISTICT (val)
+FROM t;
+```
+
 ## Views, DDL & Relational Algebra Concepts (6)
 
 ### 1. $\Pi_{\text{s.name, s.id}}(\sigma_{\text{d.name='ECE'}}(\text{Student } s \bowtie_{\text{s.dept\_id=d.dept\_id}} \text{Department } d))$ Write the equivalent SQL query for the given relational algebra expression. *[BUET Msc 03.10.2026 CMPCT 1465 (ET: BUET)]*
@@ -523,7 +610,7 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 
 ### 6. Consider the Electrical Powr company database which has the following tables: Powerplant(Powerplant_ID, location, type, capacity.unit_price) Customer(Customer_ID, name, address, DoB, monthly_demand) Customer_usage_profile(ID, month_name, Customer_ID, Powrplant_ID) The powerplant relation has attributes powerplan_ID, loation, Type{Thrmal power, hydro power, nuclear power, nuclear power, capacity, and unit_price of power generated by the powerplant. The customer relation has attributes Customer_ID, name, address, date of birth(DoB) and monthly_demand of electrical power. The customer_usesge_profile relation stores the user profile of a customer. A customer more usage hydropower during the rainy season and thermal or nuclear power during the dry season. Write the relational algebra expressions for the following queries: (i) List the customers with a yearly bill of more than taka 5,000. (ii) List the customers who uses nuclear power during December and has a monthly bill less then 500 in December. *[BPDB Assistant Engineer (CSE) 2021 CMPCT 818 (ET: BUET)]*
 
-# Keys in DBMS (34)
+# Keys in DBMS (38)
 
 ## 1. Difference Between Primary Key, Foreign Key, Candidate Key. *[BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
 
@@ -613,9 +700,17 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 
 ## 34. Define ‘integrity rules’ of database systems. Write a SQL query to get the second highest salary from Employee table. *[Bangladesh Bank Assistant Programmer 2016 CMPCT 1265 (ET: N/A)]*
 
-# DBMS Architecture & Features (26)
+## 35. A database has a Managers table and an Employees table. The Employees table references the Managers table using a Foreign Key. The database is set to ON DELETE CASCADE. (a) Explain what ON DELETE CASCADE means in simple English. (b) If you delete one Manager from the database, what will automatically happen to all Employees under that manager? (c) Explain why this is very dangerous in a real banking system. What is the best practice and how does it fix this danger? *[Combined Bank Senior Officer (IT) 22.05.2026]*
 
-## DBMS Fundamentals & Advantages (13)
+## 36. 8 (b) Consider the following relational schema and the set of functional dependencies. List all super key(s) for this relation. Which of these super keys form a key (i.e., a minimal super key) for the relation? Justify your answer in the terms of functional dependencies and closures. R(A,B,C,D,E) with functional dependencies AB → E and D → C. 6 marks *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+## 37. 4(b) What do you mean by super key, candidate key, primary key and foreign key in a database? 4 *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
+## 38. Which uniquely identifies a tuple in a relation? *[BKKB Assistant Programmer 21.08.2026]*
+
+# DBMS Architecture & Features (30)
+
+## DBMS Fundamentals & Advantages (17)
 
 ### 1. (a) DBMS এর মূল বৈশিষ্ট্য লিখুন।
    (b) HTTP ও HTTPS প্রোটোকলের মধ্যে সুরক্ষার দিক থেকে পার্থক্য ব্যাখ্যা করুন। *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
@@ -643,6 +738,14 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 ### 12. What is RDBMS? Why data are stored in database system instead of file? *[ICT Ministry Assistant Programmer 2017 CMPCT 1236 (ET: N/A)]*
 
 ### 13. a) What is a database? Discuss the importance of database. *[Ministry of Finance Programmer 2013 CMPCT 1272 (ET: N/A)]*
+
+### 14. What is Database? What are the Uses of Database in Office Administration? *[Bangladesh Bank Data Entry Operator (IT) 2020 (ET: N/A)]*
+
+### 15. 8(a) What is a DBMS? Explain the advantages and disadvantages of DBMS. 4 *[46th BCS Computer Science (971) (ET: BPSC)]*
+
+### 16. Name and define the major tasks that a DBMS enables users to do. *[BPSC Technical (Computer technology) 2025 (ET: BPSC)]*
+
+### 17. (২) (ক) ডেটাবেজ ম্যানেজমেন্ট সিস্টেমের প্রাথমিক কাজগুলো বর্ণনা করুন। ৫ *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
 
 ## Database Administrator Roles & Responsibilities (6)
 
@@ -676,7 +779,7 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 
 ### 3. Define View, Materialized View. Difference between View and Materialized View and Usage of two. *[RAKUB Assistant Database Administrator 2020 CMPCT 1012-1013 (ET: E-Zone)]*
 
-# ER Diagram & Database Design (26)
+# ER Diagram & Database Design (30)
 
 ## 1. Given the entities: Course (c_id, c_name, total_credit) and Program (prog_no, prog_name). Assuming a relationship where a Course can be part of multiple Programs, but a Program contains only one Course: *[BUET Msc 03.10.2026 CMPCT 1465 (ET: BUET)]*
 (a) Draw an ER Diagram (ERD).
@@ -693,7 +796,7 @@ SELECT *FROM students ORDER BY ID, NAME DESC
    * **Assignment** (Worker ID, Building ID, Start Date, Num Days)
    * **Building** (Building ID, Address, Building Type)
 
-## 5. Consider the Schema employee(id, name, salary), equipment(id, name, price), hire(employee_id, equipment_id)
+## 5. Consider the Schema employee(id, name, salary), equipment(id, name, price), hire(employee_id, equipment_id) *[46th BCS Computer Science (971) (ET: BPSC)]*
    **(i) Draw the ERD digram for the relation**
    **(ii) Write the SQL query to show the name of employee who borrow the maximum equipment?** *[BAPEX Assistant General Manager (ICT) 20.01.2023 CMPCT 462 (ET: BUET)]*
 
@@ -740,9 +843,28 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 
 ## 26. Design ER diagram for Online MCQ examination portal. Your design must contain separate entities for student, examination, question, solution and submission. Ensure that normalization is ful-fill in your design and identify the primary and foreign key. *[Combined 3 Banks Assistant Programmer 2018 CMPCT 1196-1197 (ET: N/A)]*
 
-# Normalization & Database Design (23)
+## 27. Draw an ER diagram for Hospital management system. Use Doctor, Patient, Hospital and Medical records as entities. Identify primary and foreign key. 5 *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
 
-## Normalization Concepts (1NF/2NF/3NF/BCNF, Functional Dependency) (22)
+## 28. Question: 3 (15 Marks) A bank introduces a Digital Gold Banking System that allows customers to maintain both conventional bank accounts and digital gold investments. A customer may open one or more accounts, but each account belongs to only one customer and is maintained by a specific branch. Customers may deposit, withdraw, or transfer money between accounts. Every transaction is processed by an employee and is assigned a unique reference number with its date and time. *[ICB Securities Trading Company Limited Assistant Programmer (Ap. Test) 11.07.2026 (ET: DU CSE)]*
+
+Customers can also buy or sell digital gold using money from one of their accounts. Since the market price of gold changes throughout the day, the bank records every price update with its effective timestamp. When a gold transaction occurs, the transaction must permanently store the price that was applicable at that moment, even if the market price changes later. A customer cannot sell more gold than the amount currently owned.
+
+Now, design and implement the database with necessary tables with relevant constraints.
+
+## 29. 5: DESCO System এ Customer Information, Prepaid Meter Information, Payment Information ও Complaint Records আছে। এদের জন্য একটি Database Schema অঙ্কন কর। *[Dhaka Electric Supply Company PLC Sub- Assistant Engineer (Computer) 15.05.2026]*
+
+## 30. Assume we have the following application that models soccer teams, the games they play, and the players in each team. In the design, we want to capture the following: *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 (ET: N/A)]*
+
+- We have a set of teams, each team has an ID (unique identifier), name, main stadium, and to which city this team belongs.
+- Each team has many players, and each player belongs to one team. Each player has a number (unique identifier), name, DOB, start year, and shirt number that he uses.
+- Teams play matches, in each match there is a host team and a guest team. The match takes place in the stadium of the host team.
+- For each match we need to keep track of the following: the date on which the game is played, the final result of the match and the players participated in the match. For each player, how many goals he scored, whether or not he took yellow card, and whether or not he took red card.
+
+Design an ER diagram to capture the above requirements. Make sure cardinalities and primary keys are clear.
+
+# Normalization & Database Design (25)
+
+## Normalization Concepts (1NF/2NF/3NF/BCNF, Functional Dependency) (24)
 
 ### 1. What is Normalization? How do 1NF and 2NF work in a database? Give examples. *[Senior Officer (IT) (Job ID: 10225) 22.05.2026 (ET: N/A)]*
 
@@ -786,7 +908,7 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 
 ### 15. Why Normalization is used in database? Explain 1^{\text{st}} Normal form using an example. *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CMPCT 665 (ET: N/A)]*
 
-### 16. (b) What is normalization? Why is it needed? *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CMPCT 895 (ET: N/A)]*
+### 16. (b) What is normalization? Why is it needed? *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CMPCT 895 (ET: N/A)], [Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
 
 ### 17. What is DBMS? Write down the purpose of normalization in DBMS. *[SPCBL Assistant Maintenance Engineer 20.11.2021 CMPCT 874 (ET: N/A)]*
 
@@ -803,12 +925,18 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 
 ### 22. What do you mean by Database properties using Normalization? *[Pubali Bank Ltd. Senior Officer (SD) 2018 CMPCT 1174 (ET: N/A)]*
 
+### 23. A relation R(A, B, C) is decomposed into R1(A, B) and R2(B, C). Explain whether the decomposition is lossless and describe the conditions required for a lossless join decomposition. *[Combined Bank Assistant Database Administrator 08.05.2026]*
+
+### 24. 8 (d) Compare and contrast among the following normalization: 8 *[46th BCS Computer Science (971) (ET: BPSC)]*
+
+**2NF, 3NF and BCNF.**
+
 ## Off-topic / Misplaced (duplicate ER-diagram question) (1)
 
 ### 1. (a) Draw an E-R diagram of a Library Management System. Where *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 BTBX 74 (ET: BPSC)]*
 (i) A library has multiple books. (ii) Each book can have multiple copies.
 
-# SQL Commands (DDL, DML, DCL, TCL) (19)
+# SQL Commands (DDL, DML, DCL, TCL) (25)
 
 ## 1. Example Query of DDL, DML, DCL. *[BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
 
@@ -854,7 +982,21 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 
 ## 19. What are the difference among DDL, DML and DCL? *[NWPGCL Assistant Engineer (CSE) 2018 CMPCT 1213 (ET: N/A)]*
 
-# Transaction Management & ACID Properties (17)
+## 20. What is the purpose of the SELECT command in SQL? *[BKKB Assistant Programmer 21.08.2026]*
+
+## 21. What is the input/output of an aggregate function? *[BKKB Assistant Programmer 21.08.2026]*
+
+## 22. 2 (b) SQL commands are mainly classified into some categories such as DDL; DML; DCL. Your task is to group the following commands into above mentioned categories. *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+GRANT, CREATE, UPDATE, DROP, ALTER, DELETE, TRUNCATE, REVOKE, COMMENT, RENAME, INSERT5 marks
+
+## 23. 1. (b) SQL এর ক্ষেত্রে DDL বলতে কি বুঝায়? DDL এর ৩ টি SQL কমান্ডের নাম লিখুন। *[EGCB Sub-Assistant Engineer (ICT) 2022 (ET: BUET)]*
+
+## 24. Which one is a DCL command? (INSERT, GRANT, SELECT) *[BKKB Assistant Programmer 21.08.2026]*
+
+## 25. ২ (খ) কুয়েরি ল্যাংগুয়েজ বলতে কী বুঝেন? SQL এর Clause কয়টি ও কী কী বর্ণনা করুন। *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+# Transaction Management & ACID Properties (23)
 
 ## 1. A banking transaction debits money from one account but fails to credit it to the recipient's account. Which ACID property is violated, and how can the database system handle this situation to ensure transaction consistency? *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
@@ -882,15 +1024,33 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 
 ## 13. A transaction consists of a sequence of query and/or update statements. SQL statement must be required to end the transaction. List the SQL statements, required to end the transaction and also write their functions. *[Sonali & Janata Bank Officer (IT) 2020 CMPCT 984-985 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
 
-## 14. Describe Database ACID properties. *[RAKUB Assistant Database Administrator 2020 CMPCT 1012 (ET: E-Zone)]*
+## 14. Describe Database ACID properties. *[RAKUB Assistant Database Administrator 2020 CMPCT 1012 (ET: E-Zone)], [Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 (ET: CTI)]*
 
 ## 15. Describe the ACID properties in a database. When does a deadlock occur and how do you prevent it, in a database? *[Combined Bank Senior Officer (IT/ICT) 2019 CMPCT 1116 (ET: DU)]*
 
-## 16. Describe the ACID properties of database. *[Bangladesh Development Bank Senior Officer (IT) 2017 CMPCT 1219 (ET: N/A)]*
+## 16. Describe the ACID properties of database. *[Bangladesh Development Bank Senior Officer (IT) 2017 CMPCT 1219 (ET: N/A)], [Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
 
 ## 17. Explain ACID properties in the context of database transactions. *[Senior Officer (IT) 17.10.2015 BTBX 221-222]*
 
-# Relational Data Model & ER Relationships (14)
+## 18. When does a Deadlock occur and how do you prevent it in a database? *[Sonali and Developement Bank Senior Officer (IT) 03.11.2020]*
+
+## 19. Why is "Atomicity" specifically critical for an Inter-Bank Fund Transfer? *[Combined Bank Assistant Engineer (IT) / AME 24.01.2026]*
+
+## 20. What does the Consistency property in ACID guarantee during a bank fund transfer transaction? You are designing the schema for a Savings_Accounts table. Write the specific SQL constraint clause to ensure that the current_balance column can never drop below zero. *[Combined Bank Assistant Engineer (IT) / AME 08.05.2026]*
+
+## 21. Consider a concurrent transaction schedule involving two data items, X and Y: *[Combined Bank Assistant Programmer 22.05.2026]*
+
+Transaction 1 (T1): Read(X), Write(X), Read(Y), Write(Y)
+Transaction 2 (T2): Read(Y), Write(Y), Read(X), Write(X)
+
+Describe how the standard Two-Phase Locking (2PL) protocol treats these transactions if they execute concurrently, identifying the exact operational state (hazard) the system will enter.
+Contrast this outcome with how the Strict 2PL protocol alters the lock release timeline.
+
+## 22. Classify the failure of Database Management. *[Sonali and Developement Bank Senior Officer (IT) 03.11.2020]*
+
+## 23. Or 7. In how many propertise of a transaction? *[BREB Assistant Programmer (AP) 21.02.2025 (ET: N/A)]*
+
+# Relational Data Model & ER Relationships (17)
 
 ## 1. What are the different types of relationships in a relational database? Explain each with examples. *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
 
@@ -920,11 +1080,52 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 
 ## 14. What is cardinality and modality? *[Bangladesh Bank Assistant Programmer 2016 CMPCT 1265-1266 (ET: N/A)]*
 
-# Indexing & Query Optimization (B-Tree, B+ Tree) (10)
+## 15. 4(a) What do you mean by relational database ? Why does the term "relation" used? *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
+## 16. You are designing a database for a Library. Explain the relationship between a "Book" table and a "Borrower" table. Is it 1-to-1, 1-to-Many, or Many-to-Many? Justify your answer. *[Combined Bank Assistant Programmer 17.01.2026]*
+
+## 17. (২) (খ)রিলেশনশীপ কী? উদাহরণসহ One to One এবং Many to Many রিলেশন বর্ণনা করুন। *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+# Data Warehousing, Data Mining & Business Intelligence (13)
+
+## 1. Differentiate among Database, Data Warehouse and Data Mining with real world example. *[Combined Bank Senior Officer (IT) 13.10.2023 CMPCT 517 (ET: MIST)]*
+
+## 2. Discuss different tools and techniques to develop a Business Intelligence Dashboard for a bank. How can data be captured and aggregated from various sources within the bank to monitor the business performance? *[Combined Bank Senior Officer (IT) 13.10.2023 CMPCT 519 (ET: MIST)]*
+
+## 3. Software scenario question- Business Intelligence Model *[Combined Bank Senior Officer (IT) 13.10.2023 CMPCT 521 (ET: MIST)]*
+
+## 4. (খ) Big data বলতে কি বুঝায়? Big data এর বৈশিষ্ট্যগুলো লিখুন। *[BPSC Assistant Programmer (ICT Ministry) 2021 CMPCT 766 (ET: N/A)]*
+
+## 5. Write down different stage of data mining? *[Combined 5 Banks Assistant Maintenance Engineer 2019 CMPCT 1055 (ET: AUST)]*
+   a) Data Purification
+   b) Data Integration
+   c) Data Selection
+   d) Data Transformation
+   e) Data Mining (The Final Stage)
+   f) Pattern Evaluation
+   g) Knowledge Representation
+
+## 6. Database tuning and database mining বলতে কী বোঝেন? *[16th NTRCA Lecturer (ICT) (CSE): 2019 CMPCT 1077 (ET: N/A)]*
+
+## 7. (ক) Data Mining and Data Warehousing বলতে কী বোঝায়? এদের মধ্যে সম্পর্ক কী? এদের উপকারিতা কী? *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1095-1096 (ET: N/A)]*
+
+## 8. What is Data warehouse? Why We Need Data Warehouse? Advantages of Data warehousing. *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 CMPCT 1162 (ET: N/A)]*
+
+## 9. Explain data warehouse with figure. Describe fact table and dimension table with example. *[ICT Ministry Assistant Programmer 2017 CMPCT 1243-1244 (ET: N/A)]*
+
+## 10. You have been hired as a Cloud Data Engineer to design a big data analytes pipeline for an e-commerce company. The company needs to: Ingest millions of real-time web server logs, Store and manage petabytes of raw and structured data, Process data for batch and stream analytics, Provide near real-time product recommendations, Run machine learning models at scale, *[Combined Bank Assistant Engineer (IT) / AME 24.01.2026]*
+
+## 11. A financial services provider needs to handle massive streaming and historical log data to perform fraud analytics and ML-driven maintenance prediction. Identify five Hadoop ecosystem technologies appropriate for this use case and describe their roles. *[Combined Bank Assistant Engineer (IT) / AME 08.05.2026]*
+
+## 12. Design a scalable big data analytics pipeline for an e-commerce platform that ingests real-time logs, stores petabyte-scale data, supports batch and stream processing, delivers near real-time recommendations, and runs large-scale machine learning models; from the following Hadoop ecosystem components - MapReduce, HDFS, YARN, HBase, ZooKeeper, Pig, Hive, Mahout, Chukwa, Cassandra, Avro, Oozie, Flume, Sqoop - select any five and explain the role of each component in this system. *[Combined Bank Assistant Engineer (IT) / AME 08.05.2026]*
+
+## 13. From the following Hadoop ecosystem components: MapReduce, HDFS, YARN, HBase, ZooKeeper, Pig, Hive, Mahout, Chukwa, Cassandra, Avro, Oozie, Flume, Sqoop Identify five components from the list that you would use to design this pipeline. Justify the role of each chosen component in this scenario, focusing on its functionality. *[Combined Bank Assistant Engineer (IT) / AME 24.01.2026]*
+
+# Indexing & Query Optimization (B-Tree, B+ Tree) (11)
 
 ## 1. How indexing improve query performance? *[Bangladesh Satellite Company Limited Assistant Engineer (CSE) 23.08.2025 CMPCT 1431 (ET: BUET)]*
 
-## 2. Briefly describe primary key, foreign key and indexing in relational database and their relationship. Do you think database indexing always makes applications faster? Explain your answer.
+## 2. Briefly describe primary key, foreign key and indexing in relational database and their relationship. Do you think database indexing always makes applications faster? Explain your answer. *[Combined Bank Senior Officer (IT) 17.05.2024 (ET: BIBM)]*
 
 **Table Name: STUDENT**
 | Stu_Id | Stu_Name | Stu_Age |
@@ -962,32 +1163,7 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 
 ## 10. How hashtable is used in database? *[DESCO Assistant Engineer (CSE) 2016 CMPCT 1267 (ET: N/A)]*
 
-# Data Warehousing, Data Mining & Business Intelligence (9)
-
-## 1. Differentiate among Database, Data Warehouse and Data Mining with real world example. *[Combined Bank Senior Officer (IT) 13.10.2023 CMPCT 517 (ET: MIST)]*
-
-## 2. Discuss different tools and techniques to develop a Business Intelligence Dashboard for a bank. How can data be captured and aggregated from various sources within the bank to monitor the business performance? *[Combined Bank Senior Officer (IT) 13.10.2023 CMPCT 519 (ET: MIST)]*
-
-## 3. Software scenario question- Business Intelligence Model *[Combined Bank Senior Officer (IT) 13.10.2023 CMPCT 521 (ET: MIST)]*
-
-## 4. (খ) Big data বলতে কি বুঝায়? Big data এর বৈশিষ্ট্যগুলো লিখুন। *[BPSC Assistant Programmer (ICT Ministry) 2021 CMPCT 766 (ET: N/A)]*
-
-## 5. Write down different stage of data mining? *[Combined 5 Banks Assistant Maintenance Engineer 2019 CMPCT 1055 (ET: AUST)]*
-   a) Data Purification
-   b) Data Integration
-   c) Data Selection
-   d) Data Transformation
-   e) Data Mining (The Final Stage)
-   f) Pattern Evaluation
-   g) Knowledge Representation
-
-## 6. Database tuning and database mining বলতে কী বোঝেন? *[16th NTRCA Lecturer (ICT) (CSE): 2019 CMPCT 1077 (ET: N/A)]*
-
-## 7. (ক) Data Mining and Data Warehousing বলতে কী বোঝায়? এদের মধ্যে সম্পর্ক কী? এদের উপকারিতা কী? *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1095-1096 (ET: N/A)]*
-
-## 8. What is Data warehouse? Why We Need Data Warehouse? Advantages of Data warehousing. *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 CMPCT 1162 (ET: N/A)]*
-
-## 9. Explain data warehouse with figure. Describe fact table and dimension table with example. *[ICT Ministry Assistant Programmer 2017 CMPCT 1243-1244 (ET: N/A)]*
+## 11. (২) (গ) ডেটাবেজ ইনডেক্সিং কী? ইনডেক্সিং এর সুবিধা অসুবিধা বর্ণনা করুন। ১+৪ = ৫ *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
 
 # Database Backup & Disaster Recovery (9)
 
@@ -1009,7 +1185,7 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 
 ## 9. Describe what are the ways for no data loss? *[RAKUB Assistant Database Administrator 2020 CMPCT 1015-1016 (ET: E-Zone)]*
 
-# PL/SQL & Database Triggers (7)
+# PL/SQL & Database Triggers (9)
 
 ## 1. Explain Database Trigger with example. *[DPDC Assistant Engineer (CSE) 17.10.2025 CMPCT 1453 (ET: N/A)]*
 
@@ -1025,7 +1201,11 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 
 ## 7. Write a program in pl/SQL to find the heighest paid employees from employee table and store the data in HighestPaidEmp table. *[Dutch Bangla Bank Ltd. Probationary Officer (Software) 2018 CMPCT 1199 (ET: N/A)]*
 
-# SQL Joins & Operations (7)
+## 8. 8 (b) Why do we use a trigger? Write a trigger that inserts the timestamp in another table as soon as an insert or update is done in a table. 4 *[46th BCS Computer Science (971) (ET: BPSC)]*
+
+## 9. What is trigger? When it is used? Write down some advantages of trigger. *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 (ET: CTI)]*
+
+# SQL Joins & Operations (8)
 
 ## 1. Which join is used for including not matching all records with output? *[BCC Assistant Programmer 11.11.2023 CMPCT 548 (ET: N/A)]*
 
@@ -1040,6 +1220,8 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 ## 6. Define: (i) Left outer join (ii) Right outer join (iii) Full outer join (iv) One to many and (v) Many to many *[Dutch Bangla Bank Ltd. Probationary Officer (Software) 2018 CMPCT 1199 (ET: N/A)]*
 
 ## 7. What join should use when there is no match between two tables? *[DESCO Assistant Engineer (CSE) 2016 CMPCT 1266 (ET: N/A)]*
+
+## 8. What is the difference among Inner join, Left outer join and right outer join? 5 *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
 
 # Distributed & Parallel Databases (5)
 
@@ -1061,11 +1243,13 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 
 ## 3. What is the domain in a relational database? Explain with an example. Show how you would use Alter table SQL command to add a domain on a database table. *[BPSC Assistant Programmer (Ministry of Health) 2021 CMPCT 916 (ET: N/A)]*
 
-# NoSQL, NewSQL & Modern Databases (2)
+# NoSQL, NewSQL & Modern Databases (3)
 
 ## 1. What are the limitations of DBMS and how to related newsql with SQL and No-SQL. *[Islami Bank PLC Quality Assurance (QA) Engineer 14.03.2025 CMPCT 1332 (ET: BUET)]*
 
 ## 2. Write difference between relational database and NoSQL database. *[Sonali Bank Ltd. Officer IT 2021 CMPCT 909 (ET: N/A)]*
+
+## 3. A bank is considering replacing its relational database system with MongoDB for its core banking application. Discuss whether this is an appropriate decision and justify why an RDBMS or NoSQL database would be more suitable. *[Combined Bank Assistant Database Administrator 08.05.2026]*
 
 # Database Connectivity (JDBC) (2)
 
@@ -1073,9 +1257,11 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 
 ## 2. (b) Explain embedded SQL with an appropriate example. *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 CMPCT 693 (ET: N/A)]*
 
-# Relational Keys (Candidate, Super, Primary, Foreign Key) (1)
+# Relational Keys (Candidate, Super, Primary, Foreign Key) (2)
 
 ## 1. Employee table( NID, Company_ID, Name, Mobile Number). Assume every record has a unique Mobile number. Find the number of super key, candidate key. And give example of two candidate key. *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 399 (ET: BUET)]*
+
+## 2. Given the relation Employee(EmployeeID, NationalID, Email, Name, Department), where EmployeeID, NationalID, and Email are unique, identify the super keys, candidate keys, and the most appropriate primary key with justification. *[Combined Bank Assistant Database Administrator 08.05.2026]*
 
 # Indexing in DBMS (1)
 

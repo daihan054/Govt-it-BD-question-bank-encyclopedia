@@ -1,29 +1,29 @@
 <!-- TOC START -->
-**Table of Contents** — 15 subtopics · 212 questions
+**Table of Contents** — 15 subtopics · 245 questions
 
-- [Social Engineering & Cyber Attacks (36)](#social-engineering--cyber-attacks-36)
+- [Social Engineering & Cyber Attacks (39)](#social-engineering--cyber-attacks-39)
   - [Network & Infrastructure Attacks (MITM, Spoofing, DoS/DDoS, MAC/DNS/DHCP attacks) (21)](#network--infrastructure-attacks-mitm-spoofing-dosddos-macdnsdhcp-attacks-21)
-  - [Cyber Attack Overview & Classification (11)](#cyber-attack-overview--classification-11)
-  - [Social Engineering Attacks (Phishing & Pharming) (4)](#social-engineering-attacks-phishing--pharming-4)
-- [Cryptography (32)](#cryptography-32)
-- [Firewalls & Network Defense (22)](#firewalls--network-defense-22)
-- [Malware & Security Threats (21)](#malware--security-threats-21)
-- [Web Security Vulnerabilities (21)](#web-security-vulnerabilities-21)
-- [Authentication & Access Control (18)](#authentication--access-control-18)
+  - [Cyber Attack Overview & Classification (13)](#cyber-attack-overview--classification-13)
+  - [Social Engineering Attacks (Phishing & Pharming) (5)](#social-engineering-attacks-phishing--pharming-5)
+- [Cryptography (37)](#cryptography-37)
+- [Firewalls & Network Defense (28)](#firewalls--network-defense-28)
+- [Malware & Security Threats (26)](#malware--security-threats-26)
+- [Web Security Vulnerabilities (22)](#web-security-vulnerabilities-22)
+- [Authentication & Access Control (19)](#authentication--access-control-19)
   - [Two-Factor / Multi-Factor Authentication (9)](#two-factor--multi-factor-authentication-9)
   - [Digital Signatures & Certificates (7)](#digital-signatures--certificates-7)
-  - [Other (LDAP, Password Protection) (2)](#other-ldap-password-protection-2)
+  - [Other (LDAP, Password Protection) (3)](#other-ldap-password-protection-3)
+- [Security Principles (CIA Triad) (15)](#security-principles-cia-triad-15)
 - [Cryptography & Network Security (14)](#cryptography--network-security-14)
   - [GK / English Essay Questions (Off-topic) (6)](#gk--english-essay-questions-off-topic-6)
   - [Cryptography & Network Security Core (5)](#cryptography--network-security-core-5)
   - [Operating System Questions (Misplaced) (2)](#operating-system-questions-misplaced-2)
   - [Software Release Security Practices (1)](#software-release-security-practices-1)
-- [Security Protocols (SSL/TLS, HTTPS) (12)](#security-protocols-ssltls-https-12)
-- [Cyber Crime & Security (10)](#cyber-crime--security-10)
-- [Security Principles (CIA Triad) (9)](#security-principles-cia-triad-9)
-- [VPN & Tunneling Protocols (IPsec, SSL VPN) (7)](#vpn--tunneling-protocols-ipsec-ssl-vpn-7)
+- [Security Protocols (SSL/TLS, HTTPS) (14)](#security-protocols-ssltls-https-14)
+- [Cyber Crime & Security (12)](#cyber-crime--security-12)
+- [VPN & Tunneling Protocols (IPsec, SSL VPN) (8)](#vpn--tunneling-protocols-ipsec-ssl-vpn-8)
+- [Cryptography & Network Security Scenarios (4)](#cryptography--network-security-scenarios-4)
 - [Critical Information Infrastructure (CII) & Cyber Governance (3)](#critical-information-infrastructure-cii--cyber-governance-3)
-- [Cryptography & Network Security Scenarios (3)](#cryptography--network-security-scenarios-3)
 - [Email & Messaging Security (Spam, Phishing) (3)](#email--messaging-security-spam-phishing-3)
 - [Buffer Overflow & Software Vulnerabilities (1)](#buffer-overflow--software-vulnerabilities-1)
 
@@ -31,7 +31,7 @@
 
 ---
 
-# Social Engineering & Cyber Attacks (36)
+# Social Engineering & Cyber Attacks (39)
 
 ## Network & Infrastructure Attacks (MITM, Spoofing, DoS/DDoS, MAC/DNS/DHCP attacks) (21)
 
@@ -67,7 +67,7 @@
 
 ### 16. Explain ARP Spoofing attack with diagram. Why ARP spoofing attacker used to launch Man-in-the-Middle attack. *[SGFL Assistant General Engineer 2021 CMPCT 936 (ET: BUET)]*
 
-### 17. Difference between spoofing and sniffing *[Combined 4 Banks Assistant Programmer 2020 CMPCT 1002 (ET: DU)]*
+### 17. Difference between spoofing and sniffing *[Combined 4 Banks Assistant Programmer 2020 CMPCT 1002 (ET: DU)], [Sonali and Developement Bank Senior Officer (IT) 03.11.2020]*
 
 ### 18. (d) Explain the principle of man in the middle and session hijacking attack with appropriate diagrams. *[BPSC Assistant Programmer (CSE) 2019 CMPCT 1134-1136 (ET: N/A)]*
 
@@ -77,7 +77,7 @@
 
 ### 21. What is MAC Flood in Switch? How attacker gets benefitted from it? *[BTCL Assistant Manager (Technical) 2017 CMPCT 1255 (ET: N/A)]*
 
-## Cyber Attack Overview & Classification (11)
+## Cyber Attack Overview & Classification (13)
 
 ### 1. Why is a Zero-Day Attack dangerous for ICB? Mention two reasons. *[ICB Securities Trading Company Limited Assistant Programmer 27.06.2026 debug it (ET: N/A)]*
 
@@ -101,7 +101,11 @@
 
 ### 11. Write some name of cyber attack. *[Bangladesh Hi-Tech Park Authority (BHTPA) Assistant Programmer 01.10.2019 (ET: BUET)]*
 
-## Social Engineering Attacks (Phishing & Pharming) (4)
+### 12. 6 (b) In the case of data transaction over the internet, what are security and privacy risks? Show example each risk. 5 marks *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+### 13. 7. (a) Briefly describe the relationship among threat, vulnerability, and attack. Give examples. *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 (ET: N/A)]*
+
+## Social Engineering Attacks (Phishing & Pharming) (5)
 
 ### 1. What is a phishing attack? Explain its types and discuss methods to prevent it. *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
 
@@ -111,7 +115,9 @@
 
 ### 4. Phishing attack এর মাধ্যমে কীভাবে attack করা হয়। উহার কারণে কি ক্ষতি হতে পারে? *[NESCO Junior Assistant Manager (ICT) 2021 CMPCT 913 (ET: BUET)]*
 
-# Cryptography (32)
+### 5. What is Phishing? Describe different type of phishing attack *[Sonali Bank Assistant Database Administrator 09.01.2026]*
+
+# Cryptography (37)
 
 ## 1. Write the differences among encryption, hashing, and digital signatures. Mention their uses in cybersecurity. *[NPCBL Sub-Assistant Engineer (Cyber Security Analyst) 11.07.2026 (ET: N/A)]*
 
@@ -177,11 +183,23 @@
 
 ## 32. Write difference between symmetric and asymmetric cryptography. *[Bangladesh Hi-Tech Park Authority (BHTPA) Assistant Programmer 01.10.2019 (ET: BUET)]*
 
-# Firewalls & Network Defense (22)
+## 33. i. For securing a bank's sensitive customer data, what is the fundamental difference in the specific technologies used to protect "Data in Transit versus "Data at Rest? *[Combined Bank Assistant Engineer (IT) / AME 08.05.2026]*
+
+ii. What defines a "Zero-Day" vulnerability, and why do traditional signature-based antivirus solutions fail to protect a bank's servers against them?
+
+## 34. Encrypt the message "THIS IS A" using a shift cipher with a key of 20. Ignore the space between words. Decrypt the message to get the original plaintext. *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 (ET: N/A)]*
+
+## 35. 10(c) Explain how “Diffie Hellman Key Exchange” establishes a shared secret. *[47th BCS Computer Science (971) (ET: BPSC)]*
+
+## 36. 7 (b) Explain the example of public key and private key encryption. State the application of each in daily life. 5 marks *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+## 37. 6. (a) সিমেট্ৰিক কী তে কয় ধরনের কী আছে? এসিমেট্রিক কী ব্যবহার করে এলিস তার বন্ধু বব'কে চিঠি পাঠাবে। এক্ষেত্রে এলিস কোন কী ব্যবহার করে চিঠি Encrypt করবে এবং বব কোন কী ব্যবহার করে চিঠি Decrypt করবে? *[EGCB Sub-Assistant Engineer (ICT) 2022 (ET: BUET)]*
+
+# Firewalls & Network Defense (28)
 
 ## 1. Define Firewall. Explain its major functions and differentiate between Proxy Firewall and Next-Generation Firewall (NGFW). *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
-## 2. Differentiate between a Firewall, an Intrusion Detection System (IDS), and an Intrusion Prevention System (IPS). *[Combined Bank Assistant Network Engineer 16-10-2026]*
+## 2. Differentiate between a Firewall, an Intrusion Detection System (IDS), and an Intrusion Prevention System (IPS). *[Combined Bank Assistant Network Engineer 16-10-2026], [47th BCS Computer Science (971) (ET: BPSC)]*
 
 ## 3. As a cybersecurity analyst at a nuclear power plant, what IDS strategies and steps are required to prevent cyberattacks? *[NPCBL Sub-Assistant Engineer (Cyber Security Analyst) 11.07.2026 (ET: N/A)]*
 
@@ -230,7 +248,19 @@
 
 ## 22. What is DMZ? Explain with appropriate figure. *[NESCO Manager (Software) 2018 CMPCT 1207 (ET: N/A)]*
 
-# Malware & Security Threats (21)
+## 23. 5. (a) What is a proxy server? How does it protect a computer network? (5 marks) *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
+
+## 24. সংক্ষেপে লিখ : (ক) Firewall *[Gas Transmission Company Limited Sub Assistant Engineer (CSE) 26.11.2021 (ET: BUET)]*
+
+## 25. What is firewall? Difference between stateful inspection and new technology firewall (NTFW) *[Sonali Bank Assistant Database Administrator 09.01.2026]*
+
+## 26. Firewall rules Rules 1: A source destain B port is 89. Rules 2: A source destain B less than 443; Rules 3: A source destain B port is 443. So when a packet come form 443 is it accept or rejected the procedure “First inspection rules” explain it *[Sonali Bank Assistant Database Administrator 09.01.2026]*
+
+## 27. Write Short note: NAT, Ransomware, and Firewall. *[The Security Printing Corporation (Bangladesh) Ltd. Sub Assistant Maintenance Engineer 15.01.2022]*
+
+## 28. Write down firewalls role and browser cookies role. *[Sonali Bank Ltd. Officer IT 2021 (ET: N/A)]*
+
+# Malware & Security Threats (26)
 
 ## 1. Ransomware Incident Response: If a bank's branches experience a ransomware attack, outline the step-by-step actions an IT personnel / cybersecurity administrator should take. *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
@@ -256,7 +286,7 @@
 
 ## 12. ‘Trojan Horse’ এর একটি বৈশিষ্ট্য লিখুন। *[DMLC Assistant Teacher (ICT) 2021 CMPCT 825 (ET: N/A)]*
 
-## 13. Malware বলতে কী বুঝানো হয়? উদাহরণসহ সংক্ষেপে বর্ণনা করুন। *[41th BCS 2021 CMPCT 883 (ET: N/A)]*
+## 13. Malware বলতে কী বুঝানো হয়? উদাহরণসহ সংক্ষেপে বর্ণনা করুন। *[41th BCS 2021 CMPCT 883 (ET: N/A)], [BPSC Sub-Assistant Maintenance Engineer 13.10.2022 (ET: N/A)]*
 
 ## 14. Define component of computer virus. *[BREB Assistant General Manager (IT) 2021 CMPCT 934 (ET: N/A)]*
 
@@ -274,7 +304,17 @@
 
 ## 21. c) What is a computer virus? Name of the two software that are used to prevent the virus. *[Ministry of Finance Programmer 2013 CMPCT 1272 (ET: N/A)]*
 
-# Web Security Vulnerabilities (21)
+## 22. What is the difference between virus and ransomeware? 5 *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
+## 23. ৪(গ) কম্পিউটার ভাইরাস কী? কম্পিউটার ভাইরাস আক্রান্ত হওয়ার লক্ষন সমূহ লিখুন । ১+৪=৫ *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+## 24. Suppose your workstation affect ransomware attack so what five step you take to mitigate this problem *[Sonali Bank Assistant Database Administrator 09.01.2026]*
+
+## 25. Which software steals data and sends it to a remote user? *[BKKB Assistant Programmer 21.08.2026]*
+
+## 26. What is computer virus? Write three antivirus software names? *[The Security Printing Corporation (Bangladesh) Ltd. Sub Assistant Maintenance Engineer 15.01.2022]*
+
+# Web Security Vulnerabilities (22)
 
 ## 1. A login page constructs SQL queries by directly concatenating user-supplied usernames and passwords into SQL statements. Identify and explain the potential security vulnerability, demonstrate with an example how it can be exploited to bypass authentication, and recommend measures to prevent the vulnerability and store passwords securely. *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
@@ -282,9 +322,9 @@
 
 ## 3. What is Cross site scripting? Reflected XSS & stored XSS in terms of how the payload is delivered to the victim. *[RAKUB Assistant Network Engineer 05-06-2026]*
 
-## 4. Explain the vulnerability of SQL Injection. How can it be prevented? *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
+## 4. Explain the vulnerability of SQL Injection. How can it be prevented? *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)], [47th BCS Computer Science (971) (ET: BPSC)]*
 
-## 5. What is SQL Injection? How to Prevent against SQL Injection Attacks? *[RAKUB Programmer (PO) 12.10.2021 CMPCT 853-854 (ET: N/A)], [RAKUB Maintenance Engineer (PO) 05.10.2021 CMPCT 857 (ET: N/A)], [Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 CMPCT 1439 (ET: BUET)]*
+## 5. What is SQL Injection? How to Prevent against SQL Injection Attacks? *[RAKUB Programmer (PO) 12.10.2021 CMPCT 853-854 (ET: N/A)], [RAKUB Maintenance Engineer (PO) 05.10.2021 CMPCT 857 (ET: N/A)], [Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 CMPCT 1439 (ET: BUET)], [46th BCS Computer Science (971) (ET: BPSC)]*
 
 ## 6. What is CSRF and XSS? *[DESCO Sub-Assistant Engineer 20.06.2025 CMPCT 1361 (ET: BUET)]*
 
@@ -318,7 +358,9 @@
 
 ## 21. What are the important steps to secure a web server? *[Bangladesh Bank Assistant Maintenance Engineer 2017 CMPCT 1228 (ET: N/A)]*
 
-# Authentication & Access Control (18)
+## 22. Explain the problems with possible solutions- Session hijacking and SQL injection. *[Combined Bank Senior Officer (IT) 31.01.2022]*
+
+# Authentication & Access Control (19)
 
 ## Two-Factor / Multi-Factor Authentication (9)
 
@@ -356,11 +398,46 @@
 
 ### 7. (b) Write down the purpose of Certification Authority (CA) in Digital Signature. *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 CMPCT 797 (ET: N/A)]*
 
-## Other (LDAP, Password Protection) (2)
+## Other (LDAP, Password Protection) (3)
 
 ### 1. Write down the full form of LDAP? *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
 
 ### 2. ১৮. পাসওয়ার্ড সুরক্ষা জন্য যে পদ্ধতি ব্যবহার করা হয় তার নাম কী? *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 942 (ET: N/A)]*
+
+### 3. A new employee joins the bank. Describe the process of creating a new user account for them, focusing on security best practices (e.g., password policies). *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
+
+# Security Principles (CIA Triad) (15)
+
+## 1. Person A gives Person B access to an account. Person B discovers a weakness and subsequently sends an unauthorized or malicious request that appears to originate from Person A. Answer the following: *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
+(i) Which property of the CIA triad is violated when an unauthorized person modifies data? (ii) What is the attack called when someone pretends to be another user? (iii) What security mechanism should be used to verify the identity of the person making a request? (iv) What security problem arises when multiple people share the same user account? (v) What measures should an organization implement to prevent this problem and maintain accountability?
+
+## 2. (a) What is the CIA triad of information system? Briefly describe its each component. *[NPCBL Sub-Assistant Engineer (Cyber Security Analyst) 11.07.2026 (ET: N/A)]*
+
+## 3. What does CIA stand for in information security? Explain each component briefly. *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
+
+## 4. What is authentication and authorization? What is the CIA triad in cyber security? How does it work? *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
+
+## 5. Describe how the principles of Confidentiality, Integrity, and Availability work together to protect organizational data, and provide one real-world example of a security breach where one or more of these principles were compromised. *[Combined Bank Senior Officer (IT) 17.10.2025 CMPCT 1428 (ET: E-Zone)]*
+
+## 6. Preserving confidentiality integrity and availability of data is a restatement of the concern over falsification, interception, masquerade and denial of service. Explain how the first three concepts relate to the last four. *[Bangladesh Bank Assistant Programmer 03.02.2023 CMPCT 435 (ET: BIBM)]*
+
+## 7. What is CIA Triad? *[EGCB Sub-Divisional Engineer (ICT) 28.01.2023 CMPCT 563 (ET: BUET)], [Teletalk Assistant Manager (IT) 2023 CMPCT 465 (ET: N/A)]*
+
+## 8. Information System কী? Information Syetem -এর সুরক্ষায় প্রয়োজনীয় পদক্ষেপ সংক্ষেপে বর্ণনা করুন? *[41th BCS 2021 CMPCT 883-884 (ET: N/A)]*
+
+## 9. What is non-repudiation in network security? Give a proper example. *[Bangladesh Water Development Board Assistant Programmer 2018 CMPCT 1189 (ET: N/A)]*
+
+## 10. Explain Confidentiality and integrity. Can you have integrity without confidentiality? Justify your answer. *[Combined 3 Bank AE (IT)/ AHME/ SO 24.12.2021 (ET: ANZA)]*
+
+## 11. What is Two-Factor Authentication (2FA)? Define the CIA Triad. *[Bangladesh Bank Data Entry Operator 16.10.2026]*
+
+## 12. Explain the basic concepts of internet security. *[BPSC Technical (Computer technology) 2025 (ET: BPSC)]*
+
+## 13. 6. (b) কম্পিউটার সিকিউরিটিতে Authentication ও Authorization বলতে কি বুঝায়? *[EGCB Sub-Assistant Engineer (ICT) 2022 (ET: BUET)]*
+
+## 14. Explain three fundamental principles of information security. *[Bangladesh Bank Data Entry Operator 16.10.2026]*
+
+## 15. 6 (c) What are the differences between message confidentiality and integrity? Can you have one without the other? *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 (ET: N/A)]*
 
 # Cryptography & Network Security (14)
 
@@ -400,7 +477,7 @@
 
 ### 1. As a programmer when you release a software What security should you check before release your software. *[NSDA Programmer 10.03.2024 BTBX 376-377 (ET: NSDA)]*
 
-# Security Protocols (SSL/TLS, HTTPS) (12)
+# Security Protocols (SSL/TLS, HTTPS) (14)
 
 ## 1. Which client is used to security cannot to a remote server? *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1452 (ET: N/A)]*
 
@@ -433,7 +510,11 @@
 
 ## 12. What is the difference among threat, vulnerability and risk? Explain SSL and TLS. *[Bangladesh Bank Assistant Maintenance Engineer 2019 CMPCT 1050 (ET: BUET)]*
 
-# Cyber Crime & Security (10)
+## 13. 2. (a) একজন ইউজার Remote Server ব্যবহার করে একবার SSH ও একবার Telnet ব্যাবহার করে Web Server এ Login করলেন। উভয়ক্ষেত্রের Login এর মধ্যে পার্থক্য কি? *[EGCB Sub-Assistant Engineer (ICT) 2022 (ET: BUET)]*
+
+## 14. Which protocol is used for secure data transfer? (HTTP, HTTPS, TCP) *[BKKB Assistant Programmer 21.08.2026]*
+
+# Cyber Crime & Security (12)
 
 ## 1. সাইবার অপরাধের প্রকারভেদ পরিবেশের স্থায়িত্ব বর্ণনা করুন। *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
 
@@ -455,28 +536,11 @@
 
 ## 10. Employee causes the most risk of fraud and computer compromises- do you agree with the statement. Justify your answer. *[Combined Bank Senior Officer (IT/ICT) 2019 CMPCT 1113 (ET: DU)]*
 
-# Security Principles (CIA Triad) (9)
+## 11. Explain the importance of cyber security law. *[BPSC Technical (Computer technology) 2025 (ET: BPSC)]*
 
-## 1. Person A gives Person B access to an account. Person B discovers a weakness and subsequently sends an unauthorized or malicious request that appears to originate from Person A. Answer the following: *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
-(i) Which property of the CIA triad is violated when an unauthorized person modifies data? (ii) What is the attack called when someone pretends to be another user? (iii) What security mechanism should be used to verify the identity of the person making a request? (iv) What security problem arises when multiple people share the same user account? (v) What measures should an organization implement to prevent this problem and maintain accountability?
+## 12. সাইবার ক্রাইম কি? কিভাবে ইহা নিরূপণ করা যায় আলোচনা করুন। *[Nuclear Powerplant Company Bangladesh Limited (NPCBL) Junior Executive Trainee 2022 (ET: IBA)]*
 
-## 2. (a) What is the CIA triad of information system? Briefly describe its each component. *[NPCBL Sub-Assistant Engineer (Cyber Security Analyst) 11.07.2026 (ET: N/A)]*
-
-## 3. What does CIA stand for in information security? Explain each component briefly. *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
-
-## 4. What is authentication and authorization? What is the CIA triad in cyber security? How does it work? *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
-
-## 5. Describe how the principles of Confidentiality, Integrity, and Availability work together to protect organizational data, and provide one real-world example of a security breach where one or more of these principles were compromised. *[Combined Bank Senior Officer (IT) 17.10.2025 CMPCT 1428 (ET: E-Zone)]*
-
-## 6. Preserving confidentiality integrity and availability of data is a restatement of the concern over falsification, interception, masquerade and denial of service. Explain how the first three concepts relate to the last four. *[Bangladesh Bank Assistant Programmer 03.02.2023 CMPCT 435 (ET: BIBM)]*
-
-## 7. What is CIA Triad? *[EGCB Sub-Divisional Engineer (ICT) 28.01.2023 CMPCT 563 (ET: BUET)], [Teletalk Assistant Manager (IT) 2023 CMPCT 465 (ET: N/A)]*
-
-## 8. Information System কী? Information Syetem -এর সুরক্ষায় প্রয়োজনীয় পদক্ষেপ সংক্ষেপে বর্ণনা করুন? *[41th BCS 2021 CMPCT 883-884 (ET: N/A)]*
-
-## 9. What is non-repudiation in network security? Give a proper example. *[Bangladesh Water Development Board Assistant Programmer 2018 CMPCT 1189 (ET: N/A)]*
-
-# VPN & Tunneling Protocols (IPsec, SSL VPN) (7)
+# VPN & Tunneling Protocols (IPsec, SSL VPN) (8)
 
 ## 1. Define Virtual Private Network (VPN). Explain how VPN works and distinguish between Site-to-Site VPN and Remote Access VPN with suitable examples in a banking network. *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
@@ -492,6 +556,18 @@
 
 ## 7. What is VPN? Why we use it? *[Sonali Bank Ltd. Officer IT 2021 CMPCT 909 (ET: N/A)]*
 
+## 8. 2. (a) What are the advantages of using a VPN? (4 marks) *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
+
+# Cryptography & Network Security Scenarios (4)
+
+## 1. Cryptography and Network Security Scenario: [BSCCPL AME 21-08-2026 (BUET)] Cox's Bazar wants to send confidential information to Kuakata through an insecure network. Cox's Bazar first generates a hash value using a Hash Function (H). The message, hash value, and routing data are combined and encrypted using Kuakata's Public Key (Ku). The encrypted ciphertext is transmitted through the network. During transmission, an attacker positioned between Cox's Bazar and Kuakata intercepts the encrypted data. The attacker captures the ciphertext and deliberately blocks it so that Kuakata never receives the message. However, the attacker is unable to read or decrypt the original message because Kuakata's Private Key (\text{Ku}^{-1}) is not available to the attacker. Kuakata is expected to decrypt the received ciphertext using its Private Key (\text{Ku}^{-1}) and verify the integrity of the message using the hash value whenever the message is successfully delivered. Questions: (a) Is there any digital signature? (b) Identify attack. (c) How to identify origin of the? (d) How to manage the attack. (e) Does the described communication provide a Digital Signature? Give reasons. If not, explain how Cox's Bazar can add a Digital Signature using Cox's Bazar's Private Key (\text{Kc}^{-1}) and verification using Cox's Bazar's Public Key (\text{Kc}). (f) Which security services are provided by the system among Confidentiality, Integrity, Authentication, Non-repudiation, and Availability? (g) Suggest suitable techniques or mechanisms to protect the communication against the attack identified in question (b). (h) Draw a complete communication diagram showing \text{Message} \to \text{Hash} \to \text{Routing Data} \to \text{Encryption with Ku} \to \text{Attacker} \to \text{Kuakata} \to \text{Decryption with } \text{Ku}^{-1}, and indicate the keys used in each stage.
+
+## 2. Explain Cyber Attack Scenario- *[DPDC Junior Assistant Manager (JAM) 27.06.2025 CMPCT 1441 (ET: BUET)]*
+
+## 3. Imagine yu should design a secure transmission protocol for sending data from one node to another node. You should divide the message in the multiple packets and this packets will be using different path so that any one cannot decrypt the message. *[BDCCL Assistant Manager (Cyber Security) 14.10.2022 CMPCT 756 (ET: N/A)]*
+
+## 4. A server suddenly starts sending abnormal traffic to external systems. Analyze the possible cause and suggest immediate actions. *[Combined Bank Assistant Engineer (IT) / AME 08.05.2026]*
+
 # Critical Information Infrastructure (CII) & Cyber Governance (3)
 
 ## 1. What is CII? How many CII organizations? Name 10 CII organization name. *[BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
@@ -499,14 +575,6 @@
 ## 2. CTC কী? কী কাজে ব্যবহার হয়? *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
 
 ## 3. (c) Briefly write about the cybersecurity laws of Bangladesh. *[NPCBL Sub-Assistant Engineer (Cyber Security Analyst) 11.07.2026 (ET: N/A)]*
-
-# Cryptography & Network Security Scenarios (3)
-
-## 1. Cryptography and Network Security Scenario: [BSCCPL AME 21-08-2026 (BUET)] Cox's Bazar wants to send confidential information to Kuakata through an insecure network. Cox's Bazar first generates a hash value using a Hash Function (H). The message, hash value, and routing data are combined and encrypted using Kuakata's Public Key (Ku). The encrypted ciphertext is transmitted through the network. During transmission, an attacker positioned between Cox's Bazar and Kuakata intercepts the encrypted data. The attacker captures the ciphertext and deliberately blocks it so that Kuakata never receives the message. However, the attacker is unable to read or decrypt the original message because Kuakata's Private Key (\text{Ku}^{-1}) is not available to the attacker. Kuakata is expected to decrypt the received ciphertext using its Private Key (\text{Ku}^{-1}) and verify the integrity of the message using the hash value whenever the message is successfully delivered. Questions: (a) Is there any digital signature? (b) Identify attack. (c) How to identify origin of the? (d) How to manage the attack. (e) Does the described communication provide a Digital Signature? Give reasons. If not, explain how Cox's Bazar can add a Digital Signature using Cox's Bazar's Private Key (\text{Kc}^{-1}) and verification using Cox's Bazar's Public Key (\text{Kc}). (f) Which security services are provided by the system among Confidentiality, Integrity, Authentication, Non-repudiation, and Availability? (g) Suggest suitable techniques or mechanisms to protect the communication against the attack identified in question (b). (h) Draw a complete communication diagram showing \text{Message} \to \text{Hash} \to \text{Routing Data} \to \text{Encryption with Ku} \to \text{Attacker} \to \text{Kuakata} \to \text{Decryption with } \text{Ku}^{-1}, and indicate the keys used in each stage.
-
-## 2. Explain Cyber Attack Scenario- *[DPDC Junior Assistant Manager (JAM) 27.06.2025 CMPCT 1441 (ET: BUET)]*
-
-## 3. Imagine yu should design a secure transmission protocol for sending data from one node to another node. You should divide the message in the multiple packets and this packets will be using different path so that any one cannot decrypt the message. *[BDCCL Assistant Manager (Cyber Security) 14.10.2022 CMPCT 756 (ET: N/A)]*
 
 # Email & Messaging Security (Spam, Phishing) (3)
 

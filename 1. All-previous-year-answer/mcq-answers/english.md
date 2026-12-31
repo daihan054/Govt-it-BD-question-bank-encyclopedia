@@ -1,29 +1,29 @@
 <!-- TOC START -->
-**Table of Contents** — 5 subtopics · 388 questions
+**Table of Contents** — 5 subtopics · 395 questions
 
-- [English Grammar (227)](#english-grammar-227)
-  - [Sentence Correction, Transformation & Structure (39)](#sentence-correction-transformation--structure-39)
+- [English Grammar (233)](#english-grammar-233)
+  - [Sentence Correction, Transformation & Structure (41)](#sentence-correction-transformation--structure-41)
   - [Prepositions (38)](#prepositions-38)
-  - [Tenses, Verb Forms & Conditionals (36)](#tenses-verb-forms--conditionals-36)
+  - [Tenses, Verb Forms & Conditionals (37)](#tenses-verb-forms--conditionals-37)
   - [Idioms, Phrasal Verbs & Vocabulary Usage (25)](#idioms-phrasal-verbs--vocabulary-usage-25)
-  - [Parts of Speech & Sentence Elements (24)](#parts-of-speech--sentence-elements-24)
-  - [Active & Passive Voice (16)](#active--passive-voice-16)
+  - [Parts of Speech & Sentence Elements (25)](#parts-of-speech--sentence-elements-25)
+  - [Active & Passive Voice (17)](#active--passive-voice-17)
   - [Number, Plural & Gender (15)](#number-plural--gender-15)
-  - [Articles & Determiners (14)](#articles--determiners-14)
+  - [Articles & Determiners (15)](#articles--determiners-15)
   - [Narration (Direct & Indirect Speech) (11)](#narration-direct--indirect-speech-11)
   - [Word Formation (Noun, Verb & Adjective Derivatives) (9)](#word-formation-noun-verb--adjective-derivatives-9)
 - [Vocabulary, Synonyms & Antonyms (82)](#vocabulary-synonyms--antonyms-82)
 - [Idioms & Phrases (32)](#idioms--phrases-32)
 - [English Literature (24)](#english-literature-24)
-- [Spelling (23)](#spelling-23)
+- [Spelling (24)](#spelling-24)
 
 <!-- TOC END -->
 
 ---
 
-## English Grammar (227)
+## English Grammar (233)
 
-### Sentence Correction, Transformation & Structure (39)
+### Sentence Correction, Transformation & Structure (41)
 
 1. **Fill in the blanks: (05)** *[BREB Assistant Programmer 21.12.2025 BTBX 316]*  
    (a) You cannot count ________ him to get the job done.  
@@ -1441,6 +1441,99 @@
    </blockquote>
    </details>
 
+40. **The biriyani tastes as good as it looks. Make comparative degree of adjectives.** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) The biriyani looks better than it tastes.  
+   B) The biriyani tastes better than it looks.  
+   C) The biriyani both tastes and looks better.  
+   D) The biriyani tastes no better than it looks.
+
+   answer: D — The biriyani tastes no better than it looks.  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: (D) The biriyani tastes no better than it looks.** It is the only option that keeps the meaning "taste and look are equally good" and uses the comparative pattern *no/not + comparative + than*.
+
+   **What is being asked?** We must change a sentence from the **positive degree** (*as good as*) to the **comparative degree** (*better than*) **without changing its meaning**.
+
+   **The rule (positive → comparative)**
+
+   When the positive sentence says two things are **equal** (*A is as ... as B*), the comparative sentence says that **one is not more than the other**: *not* (or *no*) + comparative + *than*.
+
+   | Positive | Comparative |
+   |---|---|
+   | Rahim is as tall as Karim. | Karim is not taller than Rahim. |
+   | Ram is as good as Shyam. | Shyam is not better than Ram. |
+   | The biriyani tastes as good as it looks. | The biriyani looks no better than it tastes. / The biriyani tastes no better than it looks. |
+
+   - *good* → comparative *better* → superlative *best* (irregular adjective).
+   - **"no + comparative + than"** means "equal, not more". *He is no taller than his brother* = they are the same height.
+   - Grammar books usually also **swap the two sides** (*Karim is not taller than Rahim*). The strict textbook answer would be *The biriyani looks no better than it tastes*. That exact sentence is not printed, so the closest option that keeps the equal meaning is **(D)**.
+
+   **Why the other options are wrong**
+
+   - **(A) looks better than it tastes** — says the look is better than the taste. The original says they are equally good. Meaning changed.
+   - **(B) tastes better than it looks** — says the taste is better than the look. Meaning changed again.
+   - **(C) both tastes and looks better** — better than what? There is no second thing to compare with, so it is not a proper comparison.
+
+   **Remember for the exam**
+
+   - Positive (*as ... as*) → Comparative: use *not/no + comparative + than*, and usually swap the two sides.
+   - Positive with *No other ... as ... as* → Comparative with *... than any other ...*: *No other boy is as tall as Rahim* → *Rahim is taller than any other boy*.
+   - *not so ... as* (negative positive) → *comparative + than* with sides swapped: *Karim is not so tall as Rahim* → *Rahim is taller than Karim*.
+   - Irregular comparatives: good/well → better, bad → worse, many/much → more, little → less.
+
+   </blockquote>
+   </details>
+
+41. **Which sentence follows the conventional exam-style pronoun order when admitting guilt (first person first) and uses the correct verb?** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) I, you and Shuma are guilty.  
+   B) Shuma, you and I are guilty.  
+   C) Shuma, I and you are guilty.  
+   D) I, you and Shuma is guilty.
+
+   answer: A — I, you and Shuma are guilty.  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: (A) I, you and Shuma are guilty.** When a sentence admits a fault or guilt, the speaker names himself first (1-2-3 order), and a subject joined by *and* takes a plural verb (*are*).
+
+   **Person of a pronoun**
+
+   | Person | Who | Pronouns |
+   |---|---|---|
+   | First person (1) | the speaker | I, we |
+   | Second person (2) | the listener | you |
+   | Third person (3) | someone else | he, she, they, a name such as *Shuma* |
+
+   **The two orders used in exams**
+
+   - **Normal or good sense → 2-3-1** (politeness: honour the listener first, mention yourself last): *You, he and I are friends.*
+   - **Admitting a fault, guilt or blame → 1-2-3** (the speaker takes the blame first): *I, you and he are guilty.*
+
+   These orders are a **convention of politeness**, not a strict law of grammar, but Bangladeshi job exams test them as rules. This question clearly asks for the guilt order, with the first person first.
+
+   **Subject-verb agreement:** two or more subjects joined by *and* make a **plural** subject, so the verb is *are*, not *is*.
+
+   **Why the other options are wrong**
+
+   - **(B) Shuma, you and I are guilty** — this is the 3-2-1 order; the speaker does not come first.
+   - **(C) Shuma, I and you are guilty** — a third person name comes first; not the 1-2-3 order.
+   - **(D) I, you and Shuma is guilty** — the order is right but the verb is wrong: a plural subject needs *are*.
+
+   **Remember for the exam**
+
+   - Good work / neutral: **2-3-1** — *You, he and I will go.*
+   - Fault / guilt / blame: **1-2-3** — *I, you and he are to blame.*
+   - Plural pronouns follow the same idea: *We, you and they* for admitting fault; *You, they and we* otherwise.
+   - Subject joined by *and* → plural verb: *You, he and I **are** ...*
+
+   </blockquote>
+   </details>
+
 ### Prepositions (38)
 
 1. **Fill in the blank with right option: 'I am looking forward ___ you.'** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 NPU PreliAna 891], [Combined Bank Senior Officer (IT) 04.10.2024 BTBX 494 (ET: ANZA)]*  
@@ -2612,7 +2705,7 @@
    </blockquote>
    </details>
 
-32. **________ opportunity comes responsibility.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 122 (ET: N/A)]*  
+32. **________ opportunity comes responsibility.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 122 (ET: N/A)], [Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
    a. From  
    b. Before  
    c. without  
@@ -2856,7 +2949,7 @@
    </blockquote>
    </details>
 
-### Tenses, Verb Forms & Conditionals (36)
+### Tenses, Verb Forms & Conditionals (37)
 
 1. **It is high time he (change) his behaviour.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) change  
@@ -3633,7 +3726,7 @@
    </blockquote>
    </details>
 
-23. **Are you sure that you ________ the killer before?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 122 (ET: N/A)]*  
+23. **Are you sure that you ________ the killer before?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 122 (ET: N/A)], [Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
    a. will have seen  
    b. had seen  
    c. would have seen  
@@ -4128,6 +4221,53 @@
    | Second (be) | If I were rich, I would travel. | Were I rich, I would travel. |
    | First (formal) | If you should see him, tell him. | Should you see him, tell him. |
    | Negative | If I had not seen it, ... | Had I not seen it, ... |
+
+   </blockquote>
+   </details>
+
+37. **________ I bought you a new dress, would you be happy?** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) If  
+   B) When  
+   C) As  
+   D) Since
+
+   answer: A — If  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: A) If.** The sentence is a **second conditional**: *If + past simple, ... would + base verb*. It talks about an imagined (unreal or unlikely) situation, so it needs **If**.
+
+   **Why it is right**
+
+   *I bought* (past simple) in the first part and *would you be* in the second part form the classic second-conditional pattern:
+
+   ```
+   If + subject + past simple,  subject + would + base verb
+   If I bought you a new dress, would you be happy?
+   If I were rich, I would travel the world.
+   ```
+
+   The past tense here does not mean past time. It shows that the speaker is only imagining the situation ("suppose I bought you a dress...").
+
+   **Why the other options are wrong**
+
+   - **B) When.** *When* is used for something we expect to happen for sure (*When I buy you a dress, you will be happy*). It does not fit the unreal *past simple + would* pattern. Grammar guides (Grammarly, British Council) explain that *if* shows a possible or imagined event, while *when* shows a time we are sure about.
+   - **C) As.** *As* gives a reason (*As it was raining, we stayed home*) or a comparison. "As I bought you a dress, would you be happy?" makes no sense as a hypothesis.
+   - **D) Since.** *Since* gives a reason or a starting point in time (*since 2020*). It cannot introduce a condition.
+
+   **Remember for the exam: the three main conditionals**
+
+   | Type | If-clause | Main clause | Meaning |
+   |---|---|---|---|
+   | First | present simple | will + V1 | real, likely future: *If it rains, I will stay home.* |
+   | Second | past simple (were for all persons) | would + V1 | unreal present/future: *If I bought you a dress, would you be happy?* |
+   | Third | past perfect (had + V3) | would have + V3 | unreal past: *If I had known, I would have come.* |
+
+   - Never put *would* in the if-clause: *If I would buy...* is wrong.
+   - In the second conditional, *If I were* is the standard exam form (*If I were you, ...*).
+   - *Unless* = *if ... not*: *Unless you work hard, you will fail.*
 
    </blockquote>
    </details>
@@ -4972,7 +5112,7 @@
    </blockquote>
    </details>
 
-### Parts of Speech & Sentence Elements (24)
+### Parts of Speech & Sentence Elements (25)
 
 1. **“Children have no respect for their elders nowadays.” Here “elders” is used as a/an–** *[CAAB Assistant programmer 04-12-26]*  
    ক) verb  
@@ -5835,7 +5975,52 @@
    </blockquote>
    </details>
 
-### Active & Passive Voice (16)
+25. **The man who came here yesterday has applied for the post. The underlined clause is a/an ________ clause.** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) Noun  
+   B) Adjective  
+   C) Adverbial  
+   D) Principal
+
+   answer: B — Adjective  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: B) Adjective.** The clause *who came here yesterday* describes the noun *the man* (it tells us **which** man), so it is an **adjective clause** (also called a relative clause).
+
+   Note: the underline of the original paper is lost in this text. The tested clause is the relative clause *who came here yesterday*; the rest, *The man ... has applied for the post*, is the main clause.
+
+   **How to find the type of a clause**
+
+   Ask what job the clause does in the sentence:
+
+   | Clause type | Job | Usual starters | Example |
+   |---|---|---|---|
+   | Noun clause | works as a noun (subject, object) | that, what, whether, how, why | *I know **that he is honest**.* |
+   | Adjective clause | describes a noun or pronoun | who, whom, whose, which, that, where, when | *The man **who came here yesterday** has applied.* |
+   | Adverbial clause | tells when, why, how, where, on what condition | when, because, if, though, as, since | *He left **because he was ill**.* |
+   | Principal (main) clause | can stand alone as a sentence | — | ***The man has applied for the post.*** |
+
+   Here the clause comes right after the noun *man* and begins with the relative pronoun *who*. Remove it and the sentence still works (*The man has applied for the post*), but we no longer know which man. That is exactly what an adjective does.
+
+   **Why the other options are wrong**
+
+   - **A) Noun.** A noun clause would replace a noun, for example *What he said is true*. Our clause does not act as a subject or an object; it describes *man*.
+   - **C) Adverbial.** An adverbial clause modifies a verb and answers when/why/how. *who came here yesterday* does not tell when he applied; it identifies the man (the word *yesterday* inside the clause is only part of the clause).
+   - **D) Principal.** The principal clause is *The man has applied for the post*. *who came here yesterday* cannot stand alone as a sentence, so it is a subordinate clause.
+
+   **Remember for the exam**
+
+   - *who / which / that* right after a noun → almost always an **adjective clause**.
+   - *that / what / whether* after a verb such as *know, say, think* → **noun clause**.
+   - *when / because / if / though* telling time, reason or condition → **adverbial clause**.
+   - The same word can start different clauses: *I know **when he came*** (noun clause, object of *know*) vs *I was asleep **when he came*** (adverbial clause of time) vs *the day **when he came*** (adjective clause, describes *day*).
+
+   </blockquote>
+   </details>
+
+### Active & Passive Voice (17)
 
 1. **“We shall be taking tea” বাক্যটির passive form হবে–** *[CAAB Assistant programmer 04-12-26]*  
    ক) Tea shall have been taken by us.  
@@ -6487,6 +6672,55 @@
    </blockquote>
    </details>
 
+17. **Pluck me a flower. The correct passive voice form is—** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) Let a flower be plucked by me.  
+   B) Let a flower be plucked for me.  
+   C) Let me a flower be plucked to me.  
+   D) A flower is plucked by me.
+
+   answer: B — Let a flower be plucked for me.  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: B) Let a flower be plucked for me.** "Pluck me a flower" is an imperative (order/request) sentence with two objects, so its passive is *Let + direct object + be + V3 + for + indirect object*.
+
+   **Step by step**
+
+   - Step 1: The sentence starts with a verb and gives a request, so it is **imperative**. The passive of an imperative always starts with **Let**.
+   - Step 2: Find the two objects. *A flower* is the thing plucked (**direct object**). *Me* is the person who gets it (**indirect object**).
+   - Step 3: The direct object becomes the subject after *Let*: *Let a flower*.
+   - Step 4: Add *be* + past participle: *be plucked*.
+   - Step 5: The indirect object goes at the end with **for** (the flower is plucked *for the benefit of* me): *for me*.
+
+   Result: **Let a flower be plucked for me.** Bangladeshi exam-prep sites (for example Satt Academy, which lists this exact question) give the same answer.
+
+   **Why the other options are wrong**
+
+   - **A) Let a flower be plucked by me.** *By me* makes "me" the doer. In the active sentence the doer is the hidden "you" (the listener), not me. So the meaning changes.
+   - **C) Let me a flower be plucked to me.** "me" appears twice and the word order is broken; it is not a sentence.
+   - **D) A flower is plucked by me.** This is a present simple statement, not a request, and the doer is wrong. The imperative form (*Let*) is lost.
+
+   **Remember for the exam: passive of imperative sentences**
+
+   | Active (imperative) | Passive |
+   |---|---|
+   | Open the door. | Let the door be opened. |
+   | Do it at once. | Let it be done at once. |
+   | Pluck me a flower. | Let a flower be plucked for me. |
+   | Give him a pen. | Let a pen be given to him. |
+   | Don't touch the wire. | Let the wire not be touched. / Let not the wire be touched. |
+   | Please help me. | You are requested to help me. |
+   | Obey your parents. | You are ordered (advised) to obey your parents. |
+
+   - *Let* + object + *be* + V3 is the base pattern.
+   - With *pluck, buy, make, bring* (done for someone's benefit), the indirect object takes **for**; with *give, send, tell* (passed to someone), it takes **to**.
+   - A sentence with *please / kindly* usually becomes *You are requested to ...*.
+
+   </blockquote>
+   </details>
+
 ### Number, Plural & Gender (15)
 
 1. **Identify the correct plural form.** *[CAAB Assistant programmer 04-12-26]*  
@@ -7128,7 +7362,7 @@
    </blockquote>
    </details>
 
-### Articles & Determiners (14)
+### Articles & Determiners (15)
 
 1. **_____ sugar do you want in your tea?** *[DPDC Assistant Manager (ICT) 27.06.2025 CMPCT 1 (ET: BUET)]*  
    a) How much  
@@ -7595,6 +7829,45 @@
    - *a/an* for first mention of a singular countable noun.
    - *the* with superlatives and ordinals: *the best, the first*.
    - No article for *go to bed, go to school* (purpose), and for meals (*have lunch*).
+
+   </blockquote>
+   </details>
+
+15. **I want you to understand that worldly gains cannot guarantee ________ everlasting happiness.** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) the  
+   B) an  
+   C) no article  
+   D) a
+
+   answer: C — no article  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: C) no article.** *Happiness* is an abstract, uncountable noun used here in a general sense, so it takes **no article**: *worldly gains cannot guarantee everlasting happiness*.
+
+   **Why it is right**
+
+   - *Happiness* is an **abstract noun** (a feeling, not a thing you can touch) and it is **uncountable**: we do not say *one happiness, two happinesses*.
+   - *A* and *an* mean "one", so they are used only with singular **countable** nouns. They cannot go before an uncountable noun like *happiness, advice, information, honesty*.
+   - When an abstract noun is used in a general sense, it normally takes no article: *Money cannot buy happiness. Honesty is the best policy.*
+   - The adjective *everlasting* in front does not change this. *Everlasting happiness* is still general happiness of a particular quality, not one specific, already-known happiness.
+
+   **Why the other options are wrong**
+
+   - **A) the.** *The* is used when the noun is made specific, usually by a phrase or clause after it: *the happiness **of his family***, *the happiness **that money brings***. Nothing here makes it specific.
+   - **B) an.** *An* goes before a vowel sound (*an hour, an apple*), but it is still "one" and cannot be used with an uncountable noun. *an everlasting happiness* is the common trap: the vowel sound of *everlasting* tempts you to choose *an*.
+   - **D) a.** Wrong for two reasons: *happiness* is uncountable, and *everlasting* begins with a vowel sound.
+
+   **Remember for the exam: articles with abstract and uncountable nouns**
+
+   | Use | Example |
+   |---|---|
+   | General sense → no article | *Happiness is the goal of life.* / *Knowledge is power.* |
+   | Made specific by a phrase or clause → **the** | *The happiness of the poor is short.* / *the knowledge he gained* |
+   | Uncountable nouns never take a/an | *a advice*, *an information*, *a news* are wrong; say *a piece of advice* |
+   | a/an is chosen by sound | *a European, a university, a one-eyed man*; *an hour, an honest man, an MBA* |
 
    </blockquote>
    </details>
@@ -10376,7 +10649,7 @@
    </blockquote>
    </details>
 
-56. **What is the antonym of “Segregate”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 122 (ET: N/A)]*  
+56. **What is the antonym of “Segregate”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 122 (ET: N/A)], [Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
    a. isolate  
    b. combine  
    c. divide  
@@ -13686,7 +13959,7 @@
    </blockquote>
    </details>
 
-## Spelling (23)
+## Spelling (24)
 
 1. **Identify the word with correct spelling from the following options.** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 NPU PreliAna 891], [Combined Bank Senior Officer (IT) 04.10.2024 BTBX 494 (ET: ANZA)]*  
    (a) Counterfet  
@@ -14465,6 +14738,48 @@
    **Remember for the exam**
    - Other **-uous** words: *continuous, strenuous, sumptuous, virtuous, tempestuous, conspicuous, ambiguous*.
    - *sumptuous* (very rich, costly) is often confused with *voluptuous* — both end **-tuous**.
+
+   </blockquote>
+   </details>
+
+24. **Which of the following words is spelt wrong?** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*  
+   A) Commitment  
+   B) Disciplinary  
+   C) Jewelery  
+   D) Absorption
+
+   answer: C — Jewelery  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: (C) Jewelery.** This spelling is wrong. The correct spelling is **jewellery** (British English) or **jewelry** (American English).
+
+   **What the word means.** *Jewellery* means rings, necklaces, earrings, bangles and other ornaments that people wear (গয়না / অলংকার). It comes from the word *jewel* (a precious stone) + the ending *-ry / -lery*.
+
+   **Why "Jewelery" is wrong.** It mixes the two correct forms and matches neither:
+
+   | Form | Spelling | Status |
+   |---|---|---|
+   | British English (also used in Bangladesh) | j-e-w-e-**ll**-e-r-y | Correct |
+   | American English | j-e-w-e-**l**-r-y | Correct |
+   | Option (C) | j-e-w-e-**l**-**e**-r-y | Wrong |
+
+   - The British form has **two L's** (jewe**ll**ery). "Jewelery" drops one L.
+   - The American form has **no E after the L** (jewe**lr**y). "Jewelery" adds an extra E.
+   - So "Jewelery" is a common misspelling in both varieties of English.
+
+   **Why the other options are correct spellings.**
+   - **(A) Commitment** - *commit* + *-ment*. Only **one T** before -ment, because the suffix starts with a consonant (compare *committed, committee*, where the T is doubled before a vowel).
+   - **(B) Disciplinary** - from *discipline*; note the silent-looking **sc** and the ending **-inary**.
+   - **(D) Absorption** - from *absorb*, but the noun changes **b** to **p**: absor**p**tion (like *describe -> description*, *subscribe -> subscription*).
+
+   **Remember for the exam**
+   - Jewellery (UK) = 2 L's, 3 E's; Jewelry (US) = 1 L, 2 E's. "Jewelery" is always wrong.
+   - Same UK/US pattern: *travelled / traveled*, *cancelled / canceled*, *jeweller / jeweler*.
+   - Commitment (one T) but committed, committee (double T).
+   - Absorb -> absor**p**tion; describe -> descri**p**tion; prescribe -> prescri**p**tion.
 
    </blockquote>
    </details>

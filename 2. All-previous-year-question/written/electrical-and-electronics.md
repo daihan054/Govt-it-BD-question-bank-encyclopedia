@@ -1,19 +1,19 @@
 <!-- TOC START -->
-**Table of Contents** — 12 subtopics · 56 questions
+**Table of Contents** — 12 subtopics · 61 questions
 
-- [Electrical Circuits & Protection Devices (19)](#electrical-circuits--protection-devices-19)
+- [Electrical Circuits & Protection Devices (21)](#electrical-circuits--protection-devices-21)
   - [Circuit Analysis & Theorems (R, I, Norton calculations) (6)](#circuit-analysis--theorems-r-i-norton-calculations-6)
   - [Power Systems & Frequency (5)](#power-systems--frequency-5)
+  - [Protection Devices (Fuse, MCB, Relay, Breaker) (5)](#protection-devices-fuse-mcb-relay-breaker-5)
   - [AC-DC Conversion & Transformers (4)](#ac-dc-conversion--transformers-4)
-  - [Protection Devices (Fuse, MCB, Relay, Breaker) (3)](#protection-devices-fuse-mcb-relay-breaker-3)
   - [Component Comparison (Battery vs Capacitor) (1)](#component-comparison-battery-vs-capacitor-1)
 - [Transistors (BJT & FET) (11)](#transistors-bjt--fet-11)
 - [Semiconductor Devices & Diodes (6)](#semiconductor-devices--diodes-6)
+- [Operational Amplifiers (Op-Amp) (5)](#operational-amplifiers-op-amp-5)
 - [Digital-to-Analog & Analog-to-Digital Converters (DAC/ADC) (4)](#digital-to-analog--analog-to-digital-converters-dacadc-4)
 - [AC Circuits & Power Analysis (4)](#ac-circuits--power-analysis-4)
-- [Operational Amplifiers (Op-Amp) (3)](#operational-amplifiers-op-amp-3)
+- [Circuit Theorems (Thevenin, Norton, Superposition) (3)](#circuit-theorems-thevenin-norton-superposition-3)
 - [Sensor Circuits & Automated Control Systems (2)](#sensor-circuits--automated-control-systems-2)
-- [Circuit Theorems (Thevenin, Norton, Superposition) (2)](#circuit-theorems-thevenin-norton-superposition-2)
 - [Electrical Machines (Motors & Alternators) (2)](#electrical-machines-motors--alternators-2)
 - [Electrostatics (Coulomb's & Gauss's Law) (1)](#electrostatics-coulombs--gausss-law-1)
 - [Control Systems (Transfer Function & Gain in dB) (1)](#control-systems-transfer-function--gain-in-db-1)
@@ -23,7 +23,7 @@
 
 ---
 
-# Electrical Circuits & Protection Devices (19)
+# Electrical Circuits & Protection Devices (21)
 
 ## Circuit Analysis & Theorems (R, I, Norton calculations) (6)
 
@@ -71,6 +71,18 @@ Draw a circuit to build a system for output of 24V, 200mA
 
 What are inverters?
 
+## Protection Devices (Fuse, MCB, Relay, Breaker) (5)
+
+### 1. Differentiate between a Fuse and a Miniature Circuit Breaker (MCB). Which one is more suitable for modern office electrical installations and why? *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
+
+### 2. Write down the function of Relay, Fuse and Circuit Breaker. *[SPCBL Assistant Maintenance Engineer 20.11.2021 CMPCT 874 (ET: N/A)]*
+
+### 3. (b) Compare, ACB, OCB, VCB and SF6 circuit breakers in terms of arc excitation, operating speed, maintenance, reliability and applications. *[BPSC Assistant Programmer 08-12-2026]*
+
+### 4. You need to protect a small heater rated at 2.4 kW connected to a 240 V single- phase supply. What is the minimum current rating of the fuse you should use? *[Combined Bank Assistant Engineer (IT) / AME 24.01.2026]*
+
+### 5. What is the main disadvantage of a fuse compared to a Circuit Breaker? *[Combined Bank Assistant Engineer (IT) / AME 24.01.2026]*
+
 ## AC-DC Conversion & Transformers (4)
 
 ### 1. Which Transformer is used in computer? *[BRiCM Assistant Maintenance Engineer 24.02.2024 CMPCT 404 (ET: N/A)]*
@@ -82,14 +94,6 @@ What are inverters?
 ### 4. The measured equivalent DC Resistance between two line for the HT winding of a 11/0.415kv 200kva, 3\phi, \Delta-Y Conductor distribution Transformer is 6 ohm at 20^0 C. Calculate the DC Resistance of each phase winding in the HT Side of Transformer for 75^0C. Where temperature co efficient \alpha = 0.00393/^0C *[BTCL Assistant Manager (Technical) 2021]*
 
    ![Delta connected HT winding of the distribution transformer: three equal phase resistances Ra joined in a triangle, with 6 ohm measured across the two outgoing lines](images/btcl-2021-delta-connected-ht-winding.jpg)
-
-## Protection Devices (Fuse, MCB, Relay, Breaker) (3)
-
-### 1. Differentiate between a Fuse and a Miniature Circuit Breaker (MCB). Which one is more suitable for modern office electrical installations and why? *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
-
-### 2. Write down the function of Relay, Fuse and Circuit Breaker. *[SPCBL Assistant Maintenance Engineer 20.11.2021 CMPCT 874 (ET: N/A)]*
-
-### 3. (b) Compare, ACB, OCB, VCB and SF6 circuit breakers in terms of arc excitation, operating speed, maintenance, reliability and applications. *[BPSC Assistant Programmer 08-12-2026]*
 
 ## Component Comparison (Battery vs Capacitor) (1)
 
@@ -154,6 +158,27 @@ What are their relative merits and demerits?
 
    ![Triangular input waveform Vin swinging between +5 V and -5 V, feeding a circuit with a 5K series resistor, a 10K resistor, a Zener diode and a 10K load across which the output Vo is taken](images/btcl-2021-zener-clipper-circuit-and-input-waveform.jpg)
 
+# Operational Amplifiers (Op-Amp) (5)
+
+## 1. Assuming Ideal Op Amps, Find The Voltage Gain V_o/V_i of the following circuit. *[BTCL Assistant Manager (Technical) 2021 CMPCT 764 (ET: BUET)]*
+
+   ![Non-inverting operational amplifier circuit: Vin feeds the plus input through a 10K series resistor with a 10K resistor to ground, a 100K feedback resistor runs from the output back to the amplifier, and the output Vo is taken at the right](images/btcl-2021-op-amp-voltage-gain-circuit.jpg)
+
+## 2. একটি Operational Amplifier এর প্রধান বৈশিষ্ট কী কী? AC Power কিভাবে DC পাওয়ারে রূপান্তরিত হয়? *[BTRC Sub-Assistant Director (Technical) 2021 CMPCT 809 (ET: IBA)]*
+
+## 3. (b) What is operational amplifier? How does real op-amp differ from ideal op-amp? *[BPSC Assistant Programmer 08-12-2026]*
+Draw the circuit diagram for
+
+(i) Non-inverting (ii) inverting (iii) voltage adder (iv) Low-pass filter (v) High-pass filter using op-amp.
+
+## 4. If v<sub>1</sub>= 1V and v<sub>2</sub> = 2V, find v<sub>0</sub> in the op amp circuit: *[BR-Powergen Assistant Engineer 29.03.2024 (ET: BUET)]*
+
+   ![](images/electrical-and-electronics-opamp-two-inverting-summing.webp)
+
+## 5. Find the value of *I<sub>L</sub>*. *[DPDC Assistant Manager (ICT) 27.06.2025 (ET: BUET)]*
+
+![](images/electrical-and-electronics-opamp-voltage-follower-load-current.png)
+
 # Digital-to-Analog & Analog-to-Digital Converters (DAC/ADC) (4)
 
 ## 1. You are required to convert a 12-bit digital number to an analogue voltage over the voltage range of 0 to 3.3V with a Digital-to-Analogue Converter (DAC). What is the resolution of the analogue output? *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CMPCT 419 (ET: BIBM)]*
@@ -179,30 +204,21 @@ What are their relative merits and demerits?
 
 P_s = power dissipated in the secondary. P_s =?
 
-# Operational Amplifiers (Op-Amp) (3)
+# Circuit Theorems (Thevenin, Norton, Superposition) (3)
 
-## 1. Assuming Ideal Op Amps, Find The Voltage Gain V_o/V_i of the following circuit. *[BTCL Assistant Manager (Technical) 2021 CMPCT 764 (ET: BUET)]*
+## 1. Find current across 2 \Omega resistor using Thevenin Theorem: *[Titas Gas Assistant Engineer (CSE) 24.05.2024 CMPCT 417 (ET: BUET)]*
 
-   ![Non-inverting operational amplifier circuit: Vin feeds the plus input through a 10K series resistor with a 10K resistor to ground, a 100K feedback resistor runs from the output back to the amplifier, and the output Vo is taken at the right](images/btcl-2021-op-amp-voltage-gain-circuit.jpg)
+## 2. Find the Value of I_{ab} using Norton's Theorem. *[BMA Signal Assistant Engineer (Computer) 2021 CMPCT 933 (ET: BUET)]*
 
-## 2. একটি Operational Amplifier এর প্রধান বৈশিষ্ট কী কী? AC Power কিভাবে DC পাওয়ারে রূপান্তরিত হয়? *[BTRC Sub-Assistant Director (Technical) 2021 CMPCT 809 (ET: IBA)]*
+## 3. Obtain the thevenin equivalent circuit from the following figure: *[BR-Powergen Assistant Engineer 29.03.2024 (ET: BUET)]*
 
-## 3. (b) What is operational amplifier? How does real op-amp differ from ideal op-amp? *[BPSC Assistant Programmer 08-12-2026]*
-Draw the circuit diagram for
-
-(i) Non-inverting (ii) inverting (iii) voltage adder (iv) Low-pass filter (v) High-pass filter using op-amp.
+![](images/electrical-and-electronics-thevenin-dependent-source-4vx.webp)
 
 # Sensor Circuits & Automated Control Systems (2)
 
 ## 1. Design and implement an automated street light control system. The system should ensure that the street lights remain off during the presence of sunlight and automatically turn on in the absence of sunlight (i.e., during nighttime or low ambient light conditions). *[DPDC Assistant Manager (ICT) 27.06.2025 CMPCT 1365 (ET: BUET)]*
 
 ## 2. Which signal a sensor could to send the signal to microcontroller if the sensor finds any gas leakage point? *[JGTDSL Assistant Engineer (CSE) 08.10.2021 CMPCT 861 (ET: N/A)]*
-
-# Circuit Theorems (Thevenin, Norton, Superposition) (2)
-
-## 1. Find current across 2 \Omega resistor using Thevenin Theorem: *[Titas Gas Assistant Engineer (CSE) 24.05.2024 CMPCT 417 (ET: BUET)]*
-
-## 2. Find the Value of I_{ab} using Norton's Theorem. *[BMA Signal Assistant Engineer (Computer) 2021 CMPCT 933 (ET: BUET)]*
 
 # Electrical Machines (Motors & Alternators) (2)
 

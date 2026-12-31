@@ -1,13 +1,14 @@
 <!-- TOC START -->
-**Table of Contents** — 15 subtopics · 146 questions
+**Table of Contents** — 15 subtopics · 177 questions
 
-- [Sorting Algorithms & Complexity (40)](#sorting-algorithms--complexity-40)
-- [Graph Traversal Algorithms (BFS & DFS) (17)](#graph-traversal-algorithms-bfs--dfs-17)
-- [Graph Algorithms (Shortest Path & Minimum Spanning Tree) (16)](#graph-algorithms-shortest-path--minimum-spanning-tree-16)
-- [Algorithm Analysis & Asymptotic Complexity (15)](#algorithm-analysis--asymptotic-complexity-15)
-- [Searching Algorithms (14)](#searching-algorithms-14)
+- [Sorting Algorithms & Complexity (53)](#sorting-algorithms--complexity-53)
+- [Graph Algorithms (Shortest Path & Minimum Spanning Tree) (22)](#graph-algorithms-shortest-path--minimum-spanning-tree-22)
+- [Searching Algorithms (19)](#searching-algorithms-19)
+- [Graph Traversal Algorithms (BFS & DFS) (18)](#graph-traversal-algorithms-bfs--dfs-18)
+- [Algorithm Analysis & Asymptotic Complexity (18)](#algorithm-analysis--asymptotic-complexity-18)
 - [Dynamic Programming & Greedy Algorithms (9)](#dynamic-programming--greedy-algorithms-9)
 - [Graph Theory & Isomorphism (7)](#graph-theory--isomorphism-7)
+- [Dynamic Programming (7)](#dynamic-programming-7)
 - [Greedy Algorithms (Fractional Knapsack) (6)](#greedy-algorithms-fractional-knapsack-6)
 - [Searching & Graph Algorithms (6)](#searching--graph-algorithms-6)
   - [Number Theory Programs (Prime Numbers) (2)](#number-theory-programs-prime-numbers-2)
@@ -15,18 +16,17 @@
   - [Searching Algorithms (1)](#searching-algorithms-1)
   - [General Knowledge (1)](#general-knowledge-1)
   - [Binary Search Tree Construction (1)](#binary-search-tree-construction-1)
-- [Dynamic Programming (5)](#dynamic-programming-5)
 - [Graph Representation (Adjacency Matrix vs List) (4)](#graph-representation-adjacency-matrix-vs-list-4)
 - [Divide and Conquer & Matrix Multiplication (3)](#divide-and-conquer--matrix-multiplication-3)
 - [Heap & Priority Queue (2)](#heap--priority-queue-2)
-- [Huffman Coding & Data Compression (1)](#huffman-coding--data-compression-1)
+- [Huffman Coding & Data Compression (2)](#huffman-coding--data-compression-2)
 - [NP-Completeness & Complexity Reduction (1)](#np-completeness--complexity-reduction-1)
 
 <!-- TOC END -->
 
 ---
 
-## Sorting Algorithms & Complexity (40)
+## Sorting Algorithms & Complexity (53)
 
 1. Explain the **QuickSort** algorithm with an example. Analyze its best-case, average-case, and worst-case time complexities. *[Officer (IT) 31 Jul 2026 bscs 03 (ET: N/A)]*
 
@@ -141,43 +141,35 @@ void findDuplicates(int arr[], int n) \{
 
 40. **Explain the Quick Sort algorithm with a suitable example. What is the worst-case time complexity, and in which scenario does it occur?** *[Senior Officer (IT) 17.10.2015 BTBX 220]*
 
-## Graph Traversal Algorithms (BFS & DFS) (17)
+41. **Explain the time complexity of merge sort. Best Case, Average Case, Worst Case.** *[Combined Bank Assistant Programmer 22.05.2026]*
 
-1. **Why DFS better than BFS, Explain?** *[DPDC Assistant Engineer (CSE) 17.10.2025 CMPCT 1453 (ET: N/A)]*
+42. **Explain the logic of "Bubble Sort". Why is it considered inefficient for large datasets compared to Merge Sort?** *[Combined Bank Assistant Programmer 17.01.2026]*
 
-2. **Write an Algorithm to detect a cycle in a directed graph.** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CMPCT 1336 (ET: N/A)]*
+43. **8. a) Why is Merge Sort preferred over Quick Sort in certain applications, despite having higher space complexity?** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 (ET: BPSC)]*
 
-3. **What are the BFS and DFS value for the Binary tree from the following figure?** *[BIWTA Assistant Engineer (CSE) 24.02.2023 CMPCT 459 (ET: BUET)]*
+44. **8. b) Suppose you have a list of items: 41, 25, 87, 57, 80, 79, 19, 36, 42, 7. Using Quick Sort algorithm sort this list. You should explain each step.** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 (ET: BPSC)]*
 
-4. **What are BFS and DFS for Binary Tree?** *[BAPEX Assistant General Manager (ICT) 20.01.2023 CMPCT 464 (ET: BUET)]*
+45. **3. (b) Sort the following list of elements using radix sort strategy: 321, 150, 235, 65, 573, 789, 928, 542. (5 marks)** *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
 
-5. **(খ) BFS ও DFS এর পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 604 (ET: N/A)]*
+46. **3: Bubble Sort কী? এর Best, Average এবং Worst Case Time Complexity লিখ।** *[Dhaka Electric Supply Company PLC Sub- Assistant Engineer (Computer) 15.05.2026]*
 
-6. **অথবা, (ক) BFS অ্যালগরিদম উদাহরণসহ ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 622 (ET: N/A)]*
+47. **৪. নিচের Algorithm গুলোর Worst case Complexity এর লিখ।** *[Bakhrabad Gas Distribution Company Limited Sub Assistant Engineer (CSE) 19.11.2021 (ET: BUET)]*
 
-7. **(খ) Node A থেকে শুরু করে নিম্নোক্ত গ্রাফটির DFS Traversal লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 622 (ET: N/A)]*
+   Bubble Sort, Quick Sort, Merge Sort, Selection Sort, Insertion sort
 
-8. **(b) What are the main limitation of Depth First Search (DFS)? Is there any way to solve these issues?** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CMPCT 687 (ET: N/A)]*
+48. **Which is the fastest sorting algorithm among Bubble, Selection, Quick and Insertion Sort?** *[BKKB Assistant Programmer 21.08.2026]*
 
-9. **Difference between depth first and breadth first search.** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 682 (ET: N/A)]*
+49. **For an ascending order array, which algorithm to use? (Insertion Sort, Selection Sort, Bubble Sort)** *[BCIC Assistant Programmer 14.02.2025 (ET: BUET)]*
 
-10. **DFS complexity (Approximate)** *[Telephone Shilpa Sangstha Ltd. (TSS) Assistant Programmer 2022 CMPCT 718 (ET: N/A)]*
+50. **2(b) Write a bubble sort algorithm to sort a given list in ascending order. 5** *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
 
-11. **(c) Between Depths first search (DFS) and Breath first search (BFS). Which one is faster? Which one requires more memory?** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CMPCT 887 (ET: N/A)]*
+51. **Write Merge short function.** *[Combined 3 Bank AE (IT)/ AHME/ SO 24.12.2021 (ET: ANZA)]*
 
-12. **Draw BFS and DFS tree starting node A-** *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 CMPCT 878 (ET: BUET)]*
+52. **1.(c) বাবল সর্ট, ইনসারশন সর্ট, মার্জ সর্ট, কুইক সর্টের Worst Case Complexity লিখুন।** *[EGCB Sub-Assistant Engineer (ICT) 2022 (ET: BUET)]*
 
-13. **True false (DFS/ Directed graph related) [হুবহু প্রশ্ন সংগ্রহ করা সম্ভব হয়নি]** *[RAKUB Maintenance Engineer (PO) 05.10.2021 CMPCT 858 (ET: N/A)]*
+53. **4(c) For the following values, show step-by-step operations of the quick sort Algorithm. [45, 15, 60, 30, 75, 20]** *[47th BCS Computer Science (971) (ET: BPSC)]*
 
-14. **Follow alphabetical ordering while considering the order of nodes traversed. (Find BFS and DFS)** *[Titas Gas Assistant Engineer (CSE) 2021 CMPCT 823 (ET: BUET)]*
-
-15. **Topological sorting for Directed Acyclic Graph (DAG) is a linear ordering of vertices such that for every directed edge u v, vertex u comes before v in the ordering. Topological Sorting for a graph is not possible if the graph is not a DAG. Now write a C/C++ Program with the following Input and Output. Input: 5 2, 5 0, 4 0, 4 1, 2 3, 3 1 Output: 5 4 2 3 1 0** *[6 Banks & Financial Institutions Assistant Programmer 2021 CMPCT 831-833 (ET: N/A)]*
-
-16. **Find the time and space complexity of BFS which has branch 4 branch and the target at level 5? If cpu can explore 10000 nodes per second find the time required and if the memory 1KB find the required memory.** *[NRCC Assistant Programmer 2021 CMPCT 931 (ET: N/A)]*
-
-17. **Run the BFS algorithm from vertex 1 and draw the BFS tree.** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CMPCT 1033-1034 (ET: BUET)]*
-
-## Graph Algorithms (Shortest Path & Minimum Spanning Tree) (16)
+## Graph Algorithms (Shortest Path & Minimum Spanning Tree) (22)
 
 1. **Which algorithm is used to find the shortest path from a single source vertex to all other vertices in a weighted graph? Which algorithm is used to find the shortest path in a graph containing negative edge weights?** *[BUET Msc 03.10.2026 CMPCT 1465 (ET: BUET)]*
 
@@ -211,51 +203,23 @@ void findDuplicates(int arr[], int n) \{
 
 16. **S1, S2, S3, S4, S5 are five nodes and a value on lines denotes the cost to transmit power. (i) Draw a graph to find the shortest path to transmit power. (ii) Calculates the average cost.** *[NESCO Assistant Manager (MIS & ICT) 2018 CMPCT 1177 (ET: N/A)]*
 
-## Algorithm Analysis & Asymptotic Complexity (15)
+17. **1(b)How can a graph be represented? Explain Prim's algorithm with an example. 4+4 = 8** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 (ET: BPSC)]*
 
-1. **What is a parameterized algorithm, and how does it improve code reusability and efficiency?** *[BUET Msc 03.10.2026 CMPCT 1465 (ET: BUET)]*
+18. **Is bellman ford a greedy algorithm ? Can all pair shortest paths (with negative cycles) be done in O(V<sup>3</sup>)?** *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 (ET: CTI)]*
 
-2. **Analyze the time and space complexity of the following code:**
-```python
-for i in N:
-    for j in M:
+19. **3(c) Write an algorithm to find out the second best minimum spanning tree (MST) from a graph.** *[47th BCS Computer Science (971) (ET: BPSC)]*
 
-```
-*[DPDC Junior Assistant Manager (JAM) 27.06.2025 CMPCT 1440 (ET: BUET)]*
+20. **6(c) Find the minimum spanning tree of the following graph using Prim's algorithm:** *[46th BCS Computer Science (971) (ET: BPSC)]*
 
-3. **What is complexity of Algorithm? Categorize complexity of Algorihm.** *[BKSP Assistant Programmer 13.07.2024 CMPCT 1458 (ET: N/A)]*
+      ![Weighted undirected graph with nine vertices a to i and the edges a-b 4, a-h 8, b-c 8, c-d 7, d-e 9, d-f 14, e-f 10, f-g 2, g-h 1, h-i 5 and i-g 6](images/algorithm-46bcs-prim-mst-graph.webp)
 
-4. **(ক) Algorithm-এর Computational Complexity এর সংজ্ঞা লিখুন।** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
+21. **2. (c) What is a balanced binary tree? How do Dijkstra's algorithms work for the shortest path finding problem? (3+5 marks)** *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
 
-5. **Including Time and Space complexity....** *[RAKUB Assistant Network System Engineer 03.11.2023 CMPCT 553 (ET: BIBM)]*
+22. **4.(a) Find the shortest path from a to z from the given figure.** *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 (ET: BUET)]*
 
-6. **What is complexity? Find the Complexity from code and explain.** *[NPCBL Executive Trainee (Software) 26.05.2023 CMPCT 501 (ET: IBA)]*
+   ![Weighted graph with vertices a, b, c, d, e and z and edge weights ab 4, ac 2, bc 1, bd 5, cd 8, ce 10, de 2, dz 6 and ez 3](images/algorithm-shortest-path-a-to-z-graph.png)
 
-7. **What is Big O and Big Omega?** *[Bangladesh Livestock Research Institute Assistant Maintenance Engineer 20.05.2023 CMPCT 498 (ET: N/A)]*
-
-8. **(খ) অ্যালগরিদমের complexity বলতে কী বোঝায়? কয়েকটি Sorting algorithm এর complexity উল্লেখ করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 606 (ET: N/A)]*
-
-9. **Recurrence equation of binary search and solve it.** *[Petrobangla Assistant Manager (IT) 16.09.2022 CMPCT 714 (ET: BUET)]*
-
-10. **Find out Best case, Worst case complexity of Binary search, Quick sort, Depth First Search.** *[RPGCL Assistant Manager (ICT) 2022 CMPCT 653 (ET: BUET)]*
-
-11. **Data structure: Complexity O(N^2). [Full question collect সম্ভব হয় নি]** *[RAKUB Programmer (PO) 12.10.2021 CMPCT 853 (ET: N/A)]*
-
-12. **Solve the recurrence relation: T(n) = 3T(n-1) + 2, T(1) = 1.** *[BPSC Assistant Programmer (Ministry of Health) 2021 CMPCT 915 (ET: N/A)]*
-
-13. **There are no well-defined standards for writing algorithms. Efficiency of an algorithm depends on several factors. Similarly, complexity of an algorithm also depends of several factors. Describe the algorithm complexity factors.** *[Sonali & Janata Bank Officer (IT) 2020 CMPCT 983-984 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
-
-14. **Write an algorithm which complexity is O(logn).** *[DESCO Sub-Assistant Engineer (CSE) 2019 CMPCT 1122 (ET: BUET)]*
-
-15. **Find time and space complexity like below pseudo code.** *[Bangladesh Bank Assistant Programmer 2016 CMPCT 1266 (ET: N/A)]*
-```c
-for(i=0; i<n;i++)
-for(j=0; j<n;j++)
-for(k=0; k<n;k++)
-count++;
-```
-
-## Searching Algorithms (14)
+## Searching Algorithms (19)
 
 1. An array contains one million sorted integers. Which searching algorithm would you choose to find a given element? Justify your answer. [SO IT 25-07-2026]
 
@@ -284,6 +248,113 @@ count++;
 13. **(ক) Liner search কী? উহার সুবিধা ও অসুবিধা গুলো লিখুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1088-1089 (ET: N/A)]*
 
 14. **What is algorithm? Write down the algorithm to find out the second highest element in an n-element array.** *[ICT Ministry Assistant Programmer 2017 CMPCT 1236 (ET: N/A)]*
+
+15. **Describe step-by-step how Binary Search locates a target value in a sorted array. Why does it fail if the array is unsorted?** *[Combined Bank Assistant Programmer 17.01.2026]*
+
+16. **Linear Search (Searching Algorithm) which is used to find whether a given number is present in an array and if it is present then at what location is occurs (Using any programming language). Or, Write Linear Search implementation program.** *[Sonali and Developement Bank Senior Officer (IT) 03.11.2020]*
+
+17. **Write pseudo code of Binary Search algorithm. 5** *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
+18. **2(a) Write an algorithm for finding the k-th smallest element in an array of n elements. Analyze the complexity of your algorithm. 4+4 = 8** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 (ET: BPSC)]*
+
+19. **What is a Linked List? What is searching? Explain Binary Search.** *[Senior Officer (IT) (Job ID: 10225) 22.05.2026 (ET: N/A)]*
+
+## Graph Traversal Algorithms (BFS & DFS) (18)
+
+1. **Why DFS better than BFS, Explain?** *[DPDC Assistant Engineer (CSE) 17.10.2025 CMPCT 1453 (ET: N/A)]*
+
+2. **Write an Algorithm to detect a cycle in a directed graph.** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CMPCT 1336 (ET: N/A)]*
+
+3. **What are the BFS and DFS value for the Binary tree from the following figure?** *[BIWTA Assistant Engineer (CSE) 24.02.2023 CMPCT 459 (ET: BUET)]*
+
+4. **What are BFS and DFS for Binary Tree?** *[BAPEX Assistant General Manager (ICT) 20.01.2023 CMPCT 464 (ET: BUET)]*
+
+5. **(খ) BFS ও DFS এর পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 604 (ET: N/A)]*
+
+6. **অথবা, (ক) BFS অ্যালগরিদম উদাহরণসহ ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 622 (ET: N/A)]*
+
+7. **(খ) Node A থেকে শুরু করে নিম্নোক্ত গ্রাফটির DFS Traversal লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 622 (ET: N/A)]*
+
+8. **(b) What are the main limitation of Depth First Search (DFS)? Is there any way to solve these issues?** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CMPCT 687 (ET: N/A)]*
+
+9. **Difference between depth first and breadth first search.** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 682 (ET: N/A)], [Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+10. **DFS complexity (Approximate)** *[Telephone Shilpa Sangstha Ltd. (TSS) Assistant Programmer 2022 CMPCT 718 (ET: N/A)]*
+
+11. **(c) Between Depths first search (DFS) and Breath first search (BFS). Which one is faster? Which one requires more memory?** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CMPCT 887 (ET: N/A)]*
+
+12. **Draw BFS and DFS tree starting node A-** *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 CMPCT 878 (ET: BUET)]*
+
+13. **True false (DFS/ Directed graph related) [হুবহু প্রশ্ন সংগ্রহ করা সম্ভব হয়নি]** *[RAKUB Maintenance Engineer (PO) 05.10.2021 CMPCT 858 (ET: N/A)]*
+
+14. **Follow alphabetical ordering while considering the order of nodes traversed. (Find BFS and DFS)** *[Titas Gas Assistant Engineer (CSE) 2021 CMPCT 823 (ET: BUET)]*
+
+15. **Topological sorting for Directed Acyclic Graph (DAG) is a linear ordering of vertices such that for every directed edge u v, vertex u comes before v in the ordering. Topological Sorting for a graph is not possible if the graph is not a DAG. Now write a C/C++ Program with the following Input and Output. Input: 5 2, 5 0, 4 0, 4 1, 2 3, 3 1 Output: 5 4 2 3 1 0** *[6 Banks & Financial Institutions Assistant Programmer 2021 CMPCT 831-833 (ET: N/A)]*
+
+16. **Find the time and space complexity of BFS which has branch 4 branch and the target at level 5? If cpu can explore 10000 nodes per second find the time required and if the memory 1KB find the required memory.** *[NRCC Assistant Programmer 2021 CMPCT 931 (ET: N/A)]*
+
+17. **Run the BFS algorithm from vertex 1 and draw the BFS tree.** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CMPCT 1033-1034 (ET: BUET)]*
+
+18. **Compare BFS & DFS with examples** *[Combined Bank Assistant Programmer 22.05.2026]*
+
+## Algorithm Analysis & Asymptotic Complexity (18)
+
+1. **What is a parameterized algorithm, and how does it improve code reusability and efficiency?** *[BUET Msc 03.10.2026 CMPCT 1465 (ET: BUET)]*
+
+2. **Analyze the time and space complexity of the following code:** *[46th BCS Computer Science (971) (ET: BPSC)]*
+```python
+for i in N:
+    for j in M:
+
+```
+*[DPDC Junior Assistant Manager (JAM) 27.06.2025 CMPCT 1440 (ET: BUET)]*
+
+3. **What is complexity of Algorithm? Categorize complexity of Algorihm.** *[BKSP Assistant Programmer 13.07.2024 CMPCT 1458 (ET: N/A)]*
+
+4. **(ক) Algorithm-এর Computational Complexity এর সংজ্ঞা লিখুন।** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
+
+5. **Including Time and Space complexity....** *[RAKUB Assistant Network System Engineer 03.11.2023 CMPCT 553 (ET: BIBM)]*
+
+6. **What is complexity? Find the Complexity from code and explain.** *[NPCBL Executive Trainee (Software) 26.05.2023 CMPCT 501 (ET: IBA)]*
+
+7. **What is Big O and Big Omega?** *[Bangladesh Livestock Research Institute Assistant Maintenance Engineer 20.05.2023 CMPCT 498 (ET: N/A)]*
+
+8. **(খ) অ্যালগরিদমের complexity বলতে কী বোঝায়? কয়েকটি Sorting algorithm এর complexity উল্লেখ করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 606 (ET: N/A)]*
+
+9. **Recurrence equation of binary search and solve it.** *[Petrobangla Assistant Manager (IT) 16.09.2022 CMPCT 714 (ET: BUET)]*
+
+10. **Find out Best case, Worst case complexity of Binary search, Quick sort, Depth First Search.** *[RPGCL Assistant Manager (ICT) 2022 CMPCT 653 (ET: BUET)]*
+
+11. **Data structure: Complexity O(N^2). [Full question collect সম্ভব হয় নি]** *[RAKUB Programmer (PO) 12.10.2021 CMPCT 853 (ET: N/A)]*
+
+12. **Solve the recurrence relation: T(n) = 3T(n-1) + 2, T(1) = 1.** *[BPSC Assistant Programmer (Ministry of Health) 2021 CMPCT 915 (ET: N/A)]*
+
+13. **There are no well-defined standards for writing algorithms. Efficiency of an algorithm depends on several factors. Similarly, complexity of an algorithm also depends of several factors. Describe the algorithm complexity factors.** *[Sonali & Janata Bank Officer (IT) 2020 CMPCT 983-984 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)], [Sonali and Developement Bank Senior Officer (IT) 03.11.2020]*
+
+14. **Write an algorithm which complexity is O(logn).** *[DESCO Sub-Assistant Engineer (CSE) 2019 CMPCT 1122 (ET: BUET)]*
+
+15. **Find time and space complexity like below pseudo code.** *[Bangladesh Bank Assistant Programmer 2016 CMPCT 1266 (ET: N/A)]*
+```c
+for(i=0; i<n;i++)
+for(j=0; j<n;j++)
+for(k=0; k<n;k++)
+count++;
+```
+
+16. **Determine the time complexity of a given function (nested loop).** *[Combined Bank Senior Officer (IT) 31.01.2022]*
+
+   ```
+   Slow_solution(n){
+   result = 0;
+   for i in to (n){
+   for j in to (i+ 1){
+   result +=1;)
+   return result;}
+   ```
+
+17. **Short higher to lower time complexity n^100 vs 2^n vs logn vs n!** *[EGCB Assistant Engineer (ICT) 2022 (ET: BUET)]*
+
+18. **7 (a) What do you mean by complexity of an algorithm? Briefly explain. 5 marks** *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
 
 ## Dynamic Programming & Greedy Algorithms (9)
 
@@ -324,6 +395,28 @@ count++;
    b) Extra edge in DAG
    c) Strongly connected component
    d) Unique path on different weight on graph
+
+## Dynamic Programming (7)
+
+1. A communication link is established from Cox’s Bazar to Kuakata through a sequence of stations M_1, M_2, M_3, \dots, M_n. Each location can have at most one repeater, and the distance between consecutive locations is given by P_i > 0. For reliable communication, two selected repeater stations must be at least K kilometers apart. Using Dynamic Programming, determine the maximum number of repeaters that can be installed while maintaining the required minimum distance between any two selected stations. [BSCCPL AME 21-08-2026 (BUET)]
+
+2. **The maximum subarray is the task of finding a contiguous subarray with the largest sum within a given one dimentional array of numbers. Suppose the array is: A: [-2, 1, -3, -1, 2, 1, -5, 4]** *[BPDB Assistant Engineer (CSE) 24.02.2023 CMPCT 448 (ET: BUET)]*
+
+3. **What is Dynamic programming? Explain with example.** *[Dhaka Mass Transit Company Limited (DMTCL) Assistant Engineer (ICT) 27.01.2023 CMPCT 474 (ET: N/A)]*
+
+4. **Write down the Algorithm for determining Fibonacci number through dynamic programming.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CMPCT 665 (ET: N/A)]*
+
+5. **What will be the time and space complexity of the above algorithm?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CMPCT 665 (ET: N/A)]*
+
+6. **6(b) What are the required properties to apply dynamic programming? Consider you are given 9 a set of coins of different denominations and an amount in integer. Write an algorithm using dynamic programming that calculates how many coins can make the given amount? If you can not make the amount, the algorithm outputs -1. 9** *[46th BCS Computer Science (971) (ET: BPSC)]*
+
+      for example -
+      Coins = {1, 2, 5}
+      Amount = 11
+      Output = 3,
+      explanation: Coin 5+ 5 + 1 can make 11.
+
+7. **8. (a) Explain the properties of dynamic programming. (4 marks)** *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
 
 ## Greedy Algorithms (Fractional Knapsack) (6)
 
@@ -380,25 +473,13 @@ ii) বস্তুগুলো থলিতে রাখার ক্রম ক
 
 1. **Construct a Binary Search tree using the following set of data: 45, 9, 5, 19, 23, 19, 46, 2, 12, 10.** *[BR-Powergen Assistant Engineer 29.03.2024 BTBX 384 (ET: BUET)]*
 
-## Dynamic Programming (5)
-
-1. A communication link is established from Cox’s Bazar to Kuakata through a sequence of stations M_1, M_2, M_3, \dots, M_n. Each location can have at most one repeater, and the distance between consecutive locations is given by P_i > 0. For reliable communication, two selected repeater stations must be at least K kilometers apart. Using Dynamic Programming, determine the maximum number of repeaters that can be installed while maintaining the required minimum distance between any two selected stations. [BSCCPL AME 21-08-2026 (BUET)]
-
-2. **The maximum subarray is the task of finding a contiguous subarray with the largest sum within a given one dimentional array of numbers. Suppose the array is: A: [-2, 1, -3, -1, 2, 1, -5, 4]** *[BPDB Assistant Engineer (CSE) 24.02.2023 CMPCT 448 (ET: BUET)]*
-
-3. **What is Dynamic programming? Explain with example.** *[Dhaka Mass Transit Company Limited (DMTCL) Assistant Engineer (ICT) 27.01.2023 CMPCT 474 (ET: N/A)]*
-
-4. **Write down the Algorithm for determining Fibonacci number through dynamic programming.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CMPCT 665 (ET: N/A)]*
-
-5. **What will be the time and space complexity of the above algorithm?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CMPCT 665 (ET: N/A)]*
-
 ## Graph Representation (Adjacency Matrix vs List) (4)
 
 1. **Problem solved more efficiently in adjacency list representation then adjacency matrix representation and problem solved more effective in adjacency matrix adjacency list.** *[Combined Bank Assistant Programmer 09.06.2023 CMPCT 495 (ET: N/A)]*
 
 2. **Given an adjacency list representation for a complete binary tree on 7 vertices. Given an equivalent adjacency matrix representation. Assume that vertices are numbered from 1 to 7 as in a binary heap.** *[Bangladesh Bank Assistant Programmer 03.02.2023 CMPCT 437 (ET: BIBM)]*
 
-3. **(b) How a graph can be represented? Explain with example.** *[BPSC Assistant Programmer (CSE) 2019 CMPCT 1125-1127 (ET: N/A)]*
+3. **(b) How a graph can be represented? Explain with example.** *[BPSC Assistant Programmer (CSE) 2019 CMPCT 1125-1127 (ET: N/A)], [NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
 
 4. **নিম্নে উল্লেখিত Graph- এর Adjacency Metrix এবং Adjacency List বের করুন।** *[NPCBL Junior Technical Engineer 2019 CMPCT 1148-1149 (ET: BUET)]*
 
@@ -416,9 +497,11 @@ ii) বস্তুগুলো থলিতে রাখার ক্রম ক
 
 2. **Describe, and estimate the costs of, a procedure to insert a new item into an existing binary max-heap.** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CMPCT 427 (ET: BIBM)]*
 
-## Huffman Coding & Data Compression (1)
+## Huffman Coding & Data Compression (2)
 
 1. **Huffman encoding draw huffman tree. Given word “CONNECTION”.** *[NPCBL Executive Trainee (IT) 2022 CMPCT 645 (ET: BUET)]*
+
+2. **4(a) For the frequencies given below, construct a Huffman Tree and compute Average Code Length. {A:5, B:9, C:12, D:13, E:16, F:45}** *[47th BCS Computer Science (971) (ET: BPSC)]*
 
 ## NP-Completeness & Complexity Reduction (1)
 

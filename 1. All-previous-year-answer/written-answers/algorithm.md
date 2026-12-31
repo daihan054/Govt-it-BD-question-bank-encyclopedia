@@ -1,13 +1,14 @@
 <!-- TOC START -->
-**Table of Contents** — 15 subtopics · 146 questions
+**Table of Contents** — 15 subtopics · 177 questions
 
-- [Sorting Algorithms & Complexity (40)](#sorting-algorithms--complexity-40)
-- [Graph Traversal Algorithms (BFS & DFS) (17)](#graph-traversal-algorithms-bfs--dfs-17)
-- [Graph Algorithms (Shortest Path & Minimum Spanning Tree) (16)](#graph-algorithms-shortest-path--minimum-spanning-tree-16)
-- [Algorithm Analysis & Asymptotic Complexity (15)](#algorithm-analysis--asymptotic-complexity-15)
-- [Searching Algorithms (14)](#searching-algorithms-14)
+- [Sorting Algorithms & Complexity (53)](#sorting-algorithms--complexity-53)
+- [Graph Algorithms (Shortest Path & Minimum Spanning Tree) (22)](#graph-algorithms-shortest-path--minimum-spanning-tree-22)
+- [Searching Algorithms (19)](#searching-algorithms-19)
+- [Graph Traversal Algorithms (BFS & DFS) (18)](#graph-traversal-algorithms-bfs--dfs-18)
+- [Algorithm Analysis & Asymptotic Complexity (18)](#algorithm-analysis--asymptotic-complexity-18)
 - [Dynamic Programming & Greedy Algorithms (9)](#dynamic-programming--greedy-algorithms-9)
 - [Graph Theory & Isomorphism (7)](#graph-theory--isomorphism-7)
+- [Dynamic Programming (7)](#dynamic-programming-7)
 - [Greedy Algorithms (Fractional Knapsack) (6)](#greedy-algorithms-fractional-knapsack-6)
 - [Searching & Graph Algorithms (6)](#searching--graph-algorithms-6)
   - [Number Theory Programs (Prime Numbers) (2)](#number-theory-programs-prime-numbers-2)
@@ -15,18 +16,17 @@
   - [Searching Algorithms (1)](#searching-algorithms-1)
   - [General Knowledge (1)](#general-knowledge-1)
   - [Binary Search Tree Construction (1)](#binary-search-tree-construction-1)
-- [Dynamic Programming (5)](#dynamic-programming-5)
 - [Graph Representation (Adjacency Matrix vs List) (4)](#graph-representation-adjacency-matrix-vs-list-4)
 - [Divide and Conquer & Matrix Multiplication (3)](#divide-and-conquer--matrix-multiplication-3)
 - [Heap & Priority Queue (2)](#heap--priority-queue-2)
-- [Huffman Coding & Data Compression (1)](#huffman-coding--data-compression-1)
+- [Huffman Coding & Data Compression (2)](#huffman-coding--data-compression-2)
 - [NP-Completeness & Complexity Reduction (1)](#np-completeness--complexity-reduction-1)
 
 <!-- TOC END -->
 
 ---
 
-# Sorting Algorithms & Complexity (40)
+# Sorting Algorithms & Complexity (53)
 
 ## 1. Explain the **QuickSort** algorithm with an example. Analyze its best-case, average-case, and worst-case time complexities. *[Officer (IT) 31 Jul 2026 bscs 03 (ET: N/A)]*
 
@@ -1648,640 +1648,812 @@ Answer: Radix sort sorts one digit at a time, starting from the least significan
     - Worst-Case Time Complexity: $O(n^2)$
     - Worst-Case Condition: Occurs when the partitioning is unbalanced at every step—i.e., when the chosen pivot is always the smallest or largest element. This happens when the input array is already sorted in ascending or descending order and the first or last element is consistently chosen as the pivot.
 
-# Graph Traversal Algorithms (BFS & DFS) (17)
+## 41. Explain the time complexity of merge sort. Best Case, Average Case, Worst Case. *[Combined Bank Assistant Programmer 22.05.2026]*
 
-## 1. Why DFS better than BFS, Explain? *[DPDC Assistant Engineer (CSE) 17.10.2025 CMPCT 1453 (ET: N/A)]*
+Answer: Merge sort takes `O(n log n)` time in the best, average and worst case. It always splits the array into two halves (about `log2 n` levels) and at every level it merges all `n` elements once.
 
-Answer: DFS beats BFS in several situations, mainly because it uses far less memory.
+How merge sort works (divide and conquer)
 
-   - Memory — DFS stores only the vertices on the current path, so space is `O(d)` where `d` is the depth. BFS must hold the entire frontier, which is `O(b^d)`. On a wide graph BFS can run out of memory while DFS does not.
-   - Deep solutions — DFS is more suitable when the answer lies far from the source, since it dives straight down one branch. BFS must first expand every shallower level.
-   - Natural fit for certain problems — cycle detection, topological sorting, strongly connected components (Kosaraju, Tarjan), bridges and articulation points all rely on DFS.
-   - Backtracking problems — maze solving, N-Queens, Sudoku and path enumeration are written naturally with DFS recursion.
-   - Simpler code — DFS needs only recursion; BFS needs an explicit queue.
+- Divide: split the array into two halves.
+- Conquer: sort each half by calling merge sort again.
+- Combine: merge the two sorted halves into one sorted array. Merging two lists of total size `n` needs at most `n - 1` comparisons, so it is `O(n)`.
 
-   Where BFS is better instead
-   - BFS always finds the shortest path in an unweighted graph; DFS does not.
-   - BFS is safer on a very deep or infinite graph, since DFS can descend forever.
-   - BFS is better when the target is close to the source.
+![Merge sort on the array 70, 30, 50, 10: the array is divided into single elements, then pairs are merged into 30 70 and 10 50, and finally merged into the sorted array 10 30 50 70.](images/merge-sort-gfg.webp)
 
-   Why DFS is often cheaper
-   ![Depth-first traversal of a graph, following one branch to its end before returning to try another](images/dfs-graph-gfg.webp)
+*Merge sort divides the array down to single elements, then merges sorted pieces back up.*
 
-   *DFS keeps only the current path on the stack, so its memory is proportional to the **depth**; BFS must hold a whole level in the queue, so its memory is proportional to the **width**, which grows exponentially in a branching graph. DFS is also the natural fit for cycle detection, topological sort and connected components. (Diagram: GeeksforGeeks, "Depth First Search or DFS for a Graph".)*
+Deriving the time
 
-## 2. Write an Algorithm to detect a cycle in a directed graph. *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CMPCT 1336 (ET: N/A)]*
+The recurrence (formula):
 
-Answer: A directed graph contains a cycle if DFS ever reaches a vertex that is still on the current recursion path. Such an edge is called a back edge.
+```
+T(n) = 2T(n/2) + cn        (two half-size problems + merging n elements)
+T(1) = c
+```
 
-   ```
-   HasCycle(G)
-     for each vertex v in G
-         visited[v] = false
-         inStack[v] = false
-     for each vertex v in G
-         if visited[v] == false
-             if DFS(v) == true
-                 return true
-     return false
+Expand it step by step:
 
-   DFS(v)
-     visited[v] = true
-     inStack[v] = true                 // v is now on the current path
-     for each neighbour u of v
-         if visited[u] == false
-             if DFS(u) == true
-                 return true
-         else if inStack[u] == true    // back edge found
-             return true
-     inStack[v] = false                // remove v from the path
-     return false
-   ```
+```
+T(n) = 2T(n/2) + cn
+     = 4T(n/4) + cn + cn          = 4T(n/4) + 2cn
+     = 8T(n/8) + 3cn
+     ...
+     = 2^k T(n/2^k) + k*cn
 
-   - `visited[]` marks vertices already explored; `inStack[]` marks vertices on the current DFS path.
-   - Meeting a visited vertex that is NOT in the stack is a cross or forward edge, which is not a cycle. This is why two arrays are needed.
-   - The same idea is often written with three colours: WHITE (unvisited), GRAY (on the current path) and BLACK (fully explored). An edge to a GRAY vertex is a back edge.
-   - Time complexity `O(V + E)`, space `O(V)`.
+Stop when n/2^k = 1, so k = log2 n:
+T(n) = n*T(1) + cn log2 n = cn + cn log2 n = O(n log n)
+```
 
-   Alternative — Kahn's algorithm
-   - Repeatedly remove vertices whose in-degree is 0. If fewer than `V` vertices come out, the remaining ones form a cycle.
-   - Prefer it when a topological order is also wanted, or when the graph is so deep that recursion would overflow the stack.
+In simple words: there are `log2 n` levels, and each level does about `n` work. So total work = `n x log2 n`.
 
-## 3. What are the BFS and DFS value for the Binary tree from the following figure? *[BIWTA Assistant Engineer (CSE) 24.02.2023 CMPCT 459 (ET: BUET)]*
+The three cases
 
-Answer: (**The figure was not printed with this question**, so the standard binary tree below is used to show the method. Substitute your paper's tree and the procedure is identical.)
+| Case | When | Time | Why |
+|---|---|---|---|
+| Best | Array already sorted | `O(n log n)` | It still splits into all `log n` levels and still copies every element while merging. Only the comparisons drop to about `(n/2) log2 n`. |
+| Average | Random order | `O(n log n)` | Same splitting and same merging work at every level. |
+| Worst | Elements interleave, e.g. `1 5 3 7 2 6 4 8` | `O(n log n)` | Each merge needs the most comparisons; total is `n log2 n - n + 1`. |
 
-   ```
-             A
-           /   \
-          B     C
-         / \   / \
-        D   E F   G
-   ```
+Example (n = 8, so log2 8 = 3 levels)
 
-   BFS — Breadth First Search (level order)
-   - Visit **level by level**, left to right, using a **queue** (FIFO).
-   ```
-   Queue [A]        -> visit A, enqueue B, C      -> [B, C]
-   Queue [B, C]     -> visit B, enqueue D, E      -> [C, D, E]
-   Queue [C, D, E]  -> visit C, enqueue F, G      -> [D, E, F, G]
-   visit D, E, F, G -> queue empty, done
-   ```
-   - Level 0: `A` · Level 1: `B, C` · Level 2: `D, E, F, G`
-   - **BFS = `A, B, C, D, E, F, G`**
+- Sorted input `1 2 3 4 5 6 7 8`: 12 comparisons `= (8/2) x 3`.
+- Worst input `1 5 3 7 2 6 4 8`: 17 comparisons `= 8 x 3 - 8 + 1`.
+- Both are of order `n log n`; only the constant changes.
 
-   DFS — Depth First Search
-   - Go as **deep as possible** down one branch first, using a **stack** (LIFO) or recursion. A binary tree gives DFS three standard orders, depending on when the root is visited.
+Points to note
+- Space complexity is `O(n)`, for the temporary array used in merging (plus `O(log n)` recursion stack). Merge sort is not in-place.
+- Merge sort is stable: equal elements keep their original order.
+- Common mistake: giving best case `O(n)` (that is insertion sort or bubble sort with a flag). Merge sort never goes below `n log n`.
+- Unlike quick sort (worst `O(n^2)`), merge sort's time is the same for every input.
 
-| Order | Rule | Result |
+## 42. Explain the logic of "Bubble Sort". Why is it considered inefficient for large datasets compared to Merge Sort? *[Combined Bank Assistant Programmer 17.01.2026]*
+
+Answer: Bubble sort compares every pair of neighbouring elements and swaps them if they are in the wrong order, so after each pass the largest remaining element "bubbles" to the end. It is inefficient for large data because it needs about `n²/2` comparisons (`O(n²)`), while merge sort needs only about `n log n` (`O(n log n)`).
+
+Logic of Bubble Sort
+
+In simple words: walk through the array from left to right, look at two neighbours at a time, and swap them if the left one is bigger. Repeat this walk (a "pass") until no swap is needed.
+
+- Pass 1 puts the largest element in the last position.
+- Pass 2 puts the second largest in the second last position, and so on.
+- After `k` passes, the last `k` elements are in their final place, so each new pass can stop one step earlier.
+- With a `swapped` flag, if a full pass makes no swap, the array is already sorted and we stop early.
+
+![Bubble sort first pass on the array 5, 6, 1, 3: neighbouring pairs are compared, 6 is swapped with 1 and then with 3, and the largest element 6 reaches the last position](images/bubble-sort-gfg.webp)
+
+*In one pass the largest element moves step by step to the right end, like a bubble rising to the top.*
+
+Algorithm
+```
+BubbleSort(A, n)
+for i = 0 to n-2
+    swapped = false
+    for j = 0 to n-2-i
+        if A[j] > A[j+1]
+            swap A[j] and A[j+1]
+            swapped = true
+    if swapped == false
+        break
+```
+
+Example (dry run on `5, 1, 4, 2, 8`)
+
+| Pass | Work done | Array after pass |
 |---|---|---|
-| **Preorder** | Root → Left → Right | `A, B, D, E, C, F, G` |
-| **Inorder** | Left → Root → Right | `D, B, E, A, F, C, G` |
-| **Postorder** | Left → Right → Root | `D, E, B, F, G, C, A` |
+| 1 | swap (5,1), swap (5,4), swap (5,2), no swap (5,8) | `1, 4, 2, 5, 8` |
+| 2 | no swap (1,4), swap (4,2), no swap (4,5) | `1, 2, 4, 5, 8` |
+| 3 | no swap at all, so `swapped = false` and we stop | `1, 2, 4, 5, 8` |
 
-   - When a question says simply "DFS" on a binary tree, **preorder** is the expected answer, because that is the order a plain DFS visits the nodes.
+Why Bubble Sort is inefficient for large datasets
 
-   Comparison
+Number of comparisons in the worst case (reverse-sorted data):
 
-| | BFS | DFS |
+```
+(n-1) + (n-2) + ... + 2 + 1 = n(n-1)/2  ->  O(n²)
+```
+
+- Every pass fixes only one element, so we need up to `n-1` passes.
+- Each pass scans almost the whole unsorted part again.
+- It moves an element only one position per swap. A small element at the far right needs many passes to reach the front.
+- In the worst case it also does `n(n-1)/2` swaps, and each swap is extra memory writing.
+
+Why Merge Sort is faster
+
+Merge sort uses divide and conquer. It splits the array into halves until each piece has one element, and then merges the sorted pieces.
+
+![Merge sort on 70, 30, 50, 10: the array is divided into halves down to single elements, then pairs are merged into 30, 70 and 10, 50, and finally into 10, 30, 50, 70](images/merge-sort-gfg.webp)
+
+*Merge sort halves the problem again and again, so there are only about log n levels, and each level does about n work.*
+
+```
+T(n) = 2T(n/2) + n  ->  about log2(n) levels x n work per level = O(n log n)
+```
+
+How big is the difference?
+
+| n (elements) | Bubble sort, n(n-1)/2 comparisons | Merge sort, about n log2 n |
 |---|---|---|
-| Data structure | **queue** (FIFO) | **stack** (LIFO) or recursion |
-| Order | level by level | branch by branch |
-| Time | `O(n)` | `O(n)` |
-| Space | `O(w)` — `w` = maximum width | `O(h)` — `h` = height |
-| Shortest path (unweighted) | **guaranteed** | not guaranteed |
+| 10 | 45 | about 33 |
+| 1,000 | 499,500 | about 9,966 |
+| 1,000,000 | 499,999,500,000 | about 19,931,569 |
 
-   Points to note
-   - For a **balanced** tree of `n` nodes, `h = log n` but `w ≈ n/2` — so DFS uses far less memory. For a **skewed** tree the reverse is true.
-   - Inorder traversal of a **binary search tree** gives the keys in **sorted order** — the single most useful property of inorder.
-   - Postorder is the order used to **delete** a tree, because children must go before their parent.
+For one million items, bubble sort does about 25,000 times more work.
 
-## 4. What are BFS and DFS for Binary Tree? *[BAPEX Assistant General Manager (ICT) 20.01.2023 CMPCT 464 (ET: BUET)]*
-
-Answer:
-
-   BFS (Breadth First Search)
-   - Visits every node of one level before moving to the next, so it is also called level order traversal.
-   - Works on the FIFO principle using a queue: enqueue the root, then repeatedly dequeue a node, print it, and enqueue its left and right children.
-   - Space `O(w)` where `w` is the widest level — up to `n/2` for the last level of a complete tree.
-
-   DFS (Depth First Search)
-   - Goes down one branch as far as possible, then backtracks. It works on the LIFO principle.
-   - Uses a stack or recursion, and has three forms: preorder, inorder and postorder.
-   - Space `O(h)` where `h` is the height of the tree.
-
-   Example tree
-   ```
-             1
-           /   \
-          2     3
-         / \
-        4   5
-   ```
-   - BFS = `1, 2, 3, 4, 5`
-   - DFS preorder = `1, 2, 4, 5, 3`
-   - DFS inorder = `4, 2, 5, 1, 3`
-   - DFS postorder = `4, 5, 2, 3, 1`
-
-   - Both take `O(n)` time. BFS is used for shortest path and level-wise work; DFS for path finding, tree height and subtree problems.
-
-## 5. (খ) BFS ও DFS এর পার্থক্য লিখুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 604 (ET: N/A)]*
-
-Answer:
-
-   | Point | BFS | DFS |
-   |---|---|---|
-   | Full form | Breadth First Search | Depth First Search |
-   | Data structure | Queue (FIFO) | Stack (LIFO) or recursion |
-   | Order of visit | Level by level | One branch fully, then backtrack |
-   | Tree built | Level by level | Sub-tree by sub-tree |
-   | Space complexity | `O(b^d)` — stores the whole frontier | `O(d)` — stores only the current path |
-   | Time complexity | `O(V + E)` | `O(V + E)` |
-   | Shortest path | Yes, when every edge has the same weight | No |
-   | Suitable when | The target is near the source | The target is far from the source |
-   | Applications | Shortest path, level order, bipartite check, network broadcast | Cycle detection, topological sort, SCC, backtracking |
-
-   - Both visit every vertex and edge once, so the time is identical. The real difference is memory use and the order in which nodes are discovered.
-
-   BFS ও DFS পাশাপাশি
-   ![Breadth-first search visiting all the neighbours of the start vertex before moving outward level by level, using a queue](images/bfs-graph-gfg.webp)
-
-   ***BFS** — স্তরে স্তরে (level by level) ছড়ায়, **Queue** ব্যবহার করে। ওজনহীন গ্রাফে সবচেয়ে কম ধাপের পথ খুঁজে দেয়। (Diagram: GeeksforGeeks, "Breadth First Search or BFS for a Graph".)*
-
-   ![Depth-first search following one path as deep as possible before backtracking, using a stack or recursion](images/dfs-graph-gfg.webp)
-
-   ***DFS** — এক পথ ধরে যতদূর যাওয়া যায় গিয়ে তারপর পিছিয়ে এসে অন্য পথ ধরে, **Stack**/recursion ব্যবহার করে। চক্র শনাক্তকরণ ও টপোলজিক্যাল সর্টে কাজে লাগে। (Diagram: GeeksforGeeks, "Depth First Search or DFS for a Graph".)*
-
-## 6. অথবা, (ক) BFS অ্যালগরিদম উদাহরণসহ ব্যাখ্যা করুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 622 (ET: N/A)]*
-
-Answer: BFS explores a graph level by level. It visits the source, then all its neighbours, then all of their neighbours, using a queue to remember what to visit next.
-
-   ```
-   BFS(G, s)
-     for each vertex v            visited[v] = false
-     visited[s] = true
-     enqueue s into Q
-     while Q is not empty
-         v = dequeue(Q)
-         print v
-         for each neighbour u of v
-             if visited[u] == false
-                 visited[u] = true
-                 enqueue u into Q
-   ```
-
-   Example graph
-   ```
-        A --- B
-        |     |
-        C --- D --- E
-   ```
-
-   Trace starting from A
-   - Queue `[A]`, visit A. Enqueue B, C → queue `[B, C]`
-   - Visit B. Enqueue D → queue `[C, D]`
-   - Visit C. D is already marked → queue `[D]`
-   - Visit D. Enqueue E → queue `[E]`
-   - Visit E. Queue empty, stop.
-   - BFS order = `A, B, C, D, E`
-
-   - Time `O(V + E)`, space `O(V)`.
-   - A vertex is marked visited at the moment it is enqueued, not when it is dequeued. Skipping that causes duplicates in the queue.
-   - Because BFS reaches nodes in increasing order of edge count, it gives the shortest path in an unweighted graph.
-
-   BFS কীভাবে এগোয়
-   ![Breadth-first search visiting the source, then all its neighbours, then their unvisited neighbours, level by level](images/bfs-graph-gfg.webp)
-
-   *শুরুর নোডটি queue-তে রাখুন → queue থেকে একটি নোড বের করে visited চিহ্ন দিন → তার অদেখা প্রতিবেশীদের queue-তে ঢোকান → queue খালি না হওয়া পর্যন্ত চালিয়ে যান। জটিলতা **O(V + E)**। (Diagram: GeeksforGeeks, "Breadth First Search or BFS for a Graph".)*
-
-## 7. (খ) Node A থেকে শুরু করে নিম্নোক্ত গ্রাফটির DFS Traversal লিখুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 622 (ET: N/A)]*
-
-Answer: (Answered in English, as required for IT topics. **The graph figure was not printed with this question**, so the graph below is used to show the method.)
-
-   ```
-        A --- B --- E
-        |     |
-        C --- D --- F
-   ```
-   - Adjacency: `A: B, C` · `B: A, D, E` · `C: A, D` · `D: B, C, F` · `E: B` · `F: D`
-
-   The DFS rule
-   - Visit a vertex, mark it, then go **deep** into its first unvisited neighbour. When a vertex has no unvisited neighbour left, **backtrack** to the previous one.
-   - Neighbours are taken in **alphabetical order** here, so the answer is reproducible.
-
-   Trace from A
-
-| Step | At | Action | Stack | Visited so far |
-|---|---|---|---|---|
-| 1 | — | visit **A** | `[A]` | A |
-| 2 | A | neighbours B, C → go to **B** | `[A, B]` | A, B |
-| 3 | B | neighbours A✓, D, E → go to **D** | `[A, B, D]` | A, B, D |
-| 4 | D | neighbours B✓, C, F → go to **C** | `[A, B, D, C]` | A, B, D, C |
-| 5 | C | neighbours A✓, D✓ → **backtrack** | `[A, B, D]` | — |
-| 6 | D | next unvisited is **F** | `[A, B, D, F]` | A, B, D, C, F |
-| 7 | F | neighbour D✓ → **backtrack** twice to B | `[A, B]` | — |
-| 8 | B | next unvisited is **E** | `[A, B, E]` | A, B, D, C, F, E |
-| 9 | E | neighbour B✓ → backtrack; stack empties | `[ ]` | done |
-
-   - **DFS order = `A, B, D, C, F, E`**
-
-   Algorithm
-   ```
-   DFS(v)
-     mark v as visited
-     print v
-     for each neighbour u of v
-         if u is not visited
-             DFS(u)
-   ```
-
-   Complexity
-   - **Time `O(V + E)`** — each vertex is visited once and each edge inspected once (twice in an undirected graph).
-   - **Space `O(V)`** for the visited array plus the recursion stack, whose depth is at most `V`.
-
-   Points to note
-   - **The traversal order depends on the order the neighbours are listed.** `A, C, D, B, E, F` is equally valid if C is taken before B — which is why the alphabetical rule is stated explicitly before starting.
-   - DFS does **not** give shortest paths. Its uses are cycle detection, topological sorting, finding strongly connected components, and backtracking problems such as maze solving.
-
-## 8. (b) What are the main limitation of Depth First Search (DFS)? Is there any way to solve these issues? *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CMPCT 687 (ET: N/A)]*
-
-Answer:
-
-   Limitations of DFS
-   - Not complete — on an infinite or very deep graph it can keep descending one branch and never reach a goal that exists elsewhere.
-   - Not optimal — the first path it finds may be far longer than the shortest one.
-   - Can loop forever inside a cycle if visited vertices are not marked.
-   - Deep recursion can overflow the call stack.
-   - The result depends on the order in which neighbours are chosen, so the traversal is not unique.
-
-   How these are solved
-   - Cycle trap — keep a `visited[]` array and never re-enter a visited vertex.
-   - Infinite depth — use Depth Limited Search (DLS), which refuses to go beyond a fixed depth `L`.
-   - Choosing the right limit — use Iterative Deepening DFS (IDDFS), which runs DLS with limit 1, 2, 3 and so on. It keeps the low memory of DFS and gains the completeness and optimality of BFS.
-   - Stack overflow — rewrite the recursion as an explicit stack loop.
-   - Need for the shortest path — use BFS on unweighted graphs, or Dijkstra on weighted ones.
-
-   DFS-এর সীমাবদ্ধতা
-   ![A depth-first traversal following a single branch deep into the graph before backtracking](images/dfs-graph-gfg.webp)
-
-   *DFS may dive down a very long or infinite branch and never reach a goal that lies just one step to the side. The usual cures are a **depth limit**, or **iterative deepening**, which repeats a depth-limited DFS with a growing limit and so gains BFS's completeness at DFS's memory cost. (Diagram: GeeksforGeeks, "Depth First Search or DFS for a Graph".)*
-
-## 9. Difference between depth first and breadth first search. *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 682 (ET: N/A)]*
-
-Answer:
-
-| Point | **Depth First Search (DFS)** | **Breadth First Search (BFS)** |
+| Point | Bubble Sort | Merge Sort |
 |---|---|---|
-| Approach | explores one branch to its end, then **backtracks** | explores **all neighbours** before going deeper |
-| Principle | **LIFO** — stack or recursion | **FIFO** — queue |
-| Traversal shape | branch by branch, deep and narrow | level by level, wide and shallow |
-| **Time** | `O(V + E)` | `O(V + E)` |
-| **Space** | `O(h)` or `O(d)` — only the current path | `O(w)` or `O(b^d)` — the whole frontier |
-| Memory in practice | **low** | **high** |
-| **Shortest path (unweighted)** | **not guaranteed** | **guaranteed** |
-| Deep / infinite graphs | can descend forever without finding the goal | safe — it works outward level by level |
-| Wide graphs | works fine | can exhaust memory |
-| Goal near the source | slower | **faster** |
-| Goal far from the source | **faster** | slower |
-| Completeness | not complete on an infinite graph | complete |
-| Implementation | naturally recursive, very short | needs an explicit queue |
-| **Applications** | cycle detection, topological sort, strongly connected components, maze and backtracking problems, path existence | shortest path in an unweighted graph, level-order traversal, peer-to-peer and network broadcasting, web crawling, social-network "degrees of separation", bipartite checking |
+| Best case | `O(n)` (already sorted, with flag) | `O(n log n)` |
+| Average case | `O(n²)` | `O(n log n)` |
+| Worst case | `O(n²)` | `O(n log n)` |
+| Extra space | `O(1)` (in-place) | `O(n)` (temporary arrays) |
+| Stable | Yes | Yes |
+| Good for | small or nearly sorted data, teaching | large data, external (disk) sorting |
 
-   The core difference, in one picture
-   ```
-   Graph:   A - B - D
-            |   |
-            C - E
+Points to note
+- Bubble sort's only real advantages are simplicity and `O(1)` extra memory. Merge sort pays `O(n)` extra memory to get `O(n log n)` speed.
+- The `O(n)` best case of bubble sort is true only with the `swapped` flag. Without the flag, it is `O(n²)` even on sorted data.
+- Common mistake: saying bubble sort is "O(n²) swaps" in every case. On sorted data it does zero swaps; only comparisons are counted there.
+- Merge sort keeps `O(n log n)` even in the worst case, so its time is guaranteed for large inputs.
 
-   DFS from A : A, B, D, E, C      (dive deep, then backtrack)
-   BFS from A : A, B, C, D, E      (finish each level first)
-   ```
+## 43. 8. a) Why is Merge Sort preferred over Quick Sort in certain applications, despite having higher space complexity? *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 (ET: BPSC)]*
 
-   Why the space differs so much
-   - **DFS** stores only the vertices on the **current path** — at most the depth of the graph.
-   - **BFS** stores the whole **current level** in its queue. On a tree with branching factor `b`, level `d` holds `b^d` nodes, which grows explosively.
-   - That is the real trade-off: **BFS spends memory to guarantee the shortest path; DFS gives up that guarantee to run in very little memory.**
+Answer: Merge Sort needs `O(n)` extra memory, while Quick Sort needs only `O(log n)` stack space. Still, Merge Sort is chosen when we need a guaranteed `O(n log n)` time, a stable sort, a sort for linked lists, or a sort for data that is too big for main memory (external sorting). In these cases the extra memory is a fair price.
 
-   Points to note
-   - Both are `O(V + E)` on an **adjacency list** and `O(V²)` on an **adjacency matrix**, because listing one vertex's neighbours then costs `V` steps.
-   - **Iterative Deepening DFS** combines the two: DFS's low memory with BFS's shortest-path guarantee, at the cost of repeating the shallow levels.
+Quick recap of the two
+- Merge Sort: split the array into two halves, sort each half, then merge the two sorted halves. The merge step copies elements into a temporary array of size `n`, so the extra space is `O(n)`.
+- Quick Sort: pick a `pivot`, put smaller elements on its left and larger on its right (partition), then sort both sides. It works in place. It needs only the recursion stack, `O(log n)` on average.
 
-   The two traversals
-   ![Breadth-first search expanding outward one level at a time from the source vertex](images/bfs-graph-gfg.webp)
+Reason 1: guaranteed worst-case time
+- Merge Sort always splits exactly in the middle. So there are `log2 n` levels, and each level does `O(n)` merge work. Best, average and worst case are all `O(n log n)`.
+- Quick Sort depends on the pivot. If the pivot is always the smallest or largest element (for example a sorted array with the last element as pivot), the split is `n-1` and `0`, and time becomes `O(n^2)`.
+- So in real-time systems, or in servers where an attacker could send a "bad" input, Merge Sort is the safe choice: its running time is predictable.
 
-   ***BFS** uses a **queue** and explores by distance, so the first time it reaches a vertex it has used the fewest edges. Space O(width of the graph). (Diagram: GeeksforGeeks, "Breadth First Search or BFS for a Graph".)*
+Reason 2: stability
+- A sort is `stable` when equal keys keep their original order.
+- Merge Sort is stable: on a tie, it takes the element from the left half first. Standard Quick Sort is not stable, because partition swaps far-apart elements.
+- Example: a list of students is already sorted by name. We now sort it by department. A stable sort keeps the names in alphabetical order inside each department.
+- Real use: Java sorts arrays of objects and `Collections.sort` with TimSort (a merge-sort based, stable algorithm), and Python's `sorted()` also uses TimSort. Java uses dual-pivot Quick Sort only for primitive arrays such as `int[]`, where stability does not matter.
 
-   ![Depth-first search descending as far as possible along each branch before backtracking](images/dfs-graph-gfg.webp)
+Reason 3: linked lists
+- Quick Sort needs fast random access (`a[i]`) and many swaps. In a linked list, reaching the i-th node takes `O(n)` time, so Quick Sort becomes slow.
+- Merge Sort only walks forward through the lists and changes `next` pointers. It needs no temporary array, so the extra space drops to `O(1)` (plus the `O(log n)` recursion stack). The "higher space" problem disappears.
 
-   ***DFS** uses a **stack** (or recursion) and explores by depth. Space O(depth), which is usually much smaller — that is DFS's main advantage. (Diagram: GeeksforGeeks, "Depth First Search or DFS for a Graph".)*
+Reason 4: external sorting (huge data)
+- When data does not fit in RAM (for example a 100 GB log file with 8 GB RAM), we sort chunks that fit in memory, write each sorted chunk ("run") to disk, then merge the runs.
+- Merging reads each file from start to end (sequential access), which is fast on disk. Quick Sort jumps randomly across the data, which is very slow on disk.
 
-## 10. DFS complexity (Approximate) *[Telephone Shilpa Sangstha Ltd. (TSS) Assistant Programmer 2022 CMPCT 718 (ET: N/A)]*
+Reason 5: parallel sorting
+- The two halves are independent and equal in size, so they can be sorted on different CPU cores or machines and then merged.
 
-    Answer:
-    - **Time complexity: `O(V + E)`**, where `V` is the number of vertices and `E` the number of edges.
-    - **Space complexity: `O(V)`** for the visited array and the recursion stack.
+![Merge sort on the array 70, 30, 50, 10: the array is divided into halves down to single elements, then the pieces are merged back in sorted order to give 10, 30, 50, 70](images/merge-sort-gfg.webp)
 
-    Why `O(V + E)`
-    - Every vertex is **pushed and popped exactly once** → `O(V)`.
-    - From each vertex, DFS walks its **entire adjacency list** once → the total over all vertices is `O(E)` for a directed graph, or `O(2E) = O(E)` for an undirected one, since each edge appears in two lists.
-    - Adding the two: **`O(V) + O(E) = O(V + E)`**.
+*Merge sort always splits in the middle and merges sorted pieces by reading them from left to right; this fixed split gives the guaranteed O(n log n) time.*
 
-    Why `O(V)` space
-    - `visited[]` array → `O(V)`.
-    - Recursion stack (or the explicit stack) → at most `V` frames, for a path that reaches every vertex → `O(V)`.
-
-    It depends on the graph representation
-
-| Representation | Time | Why |
+| Point | Merge Sort | Quick Sort |
 |---|---|---|
-| **Adjacency list** | **`O(V + E)`** | neighbours are read directly |
-| **Adjacency matrix** | **`O(V²)`** | finding one vertex's neighbours means scanning a whole row of `V` entries, for all `V` vertices |
+| Worst-case time | `O(n log n)` | `O(n^2)` |
+| Extra space (array) | `O(n)` | `O(log n)` average |
+| Stable | Yes | No (standard version) |
+| Linked list | Very good, `O(1)` extra | Poor |
+| Data larger than RAM | Yes (external merge sort) | No |
+| Speed on in-memory arrays | Good | Usually faster (better cache use) |
 
-   - So quoting `O(V + E)` silently assumes an **adjacency list**. Say so — it is worth a mark.
+Points to note
+- Merge Sort is preferred when correctness of order (stability), predictable time, linked lists or huge files matter more than memory.
+- Quick Sort is still the usual choice for in-memory arrays of numbers when memory is tight, because it is in place and cache friendly.
+- Common mistake: saying Merge Sort always needs `O(n)` extra space. That is true for arrays, not for linked lists.
 
-    In search-tree terms (AI textbooks)
-    - Time `O(b^m)` and space `O(b·m)`, where `b` is the branching factor and `m` the maximum depth.
-    - Compare BFS: time `O(b^d)` and space `O(b^d)`. DFS's space advantage is the whole reason it is used for large search spaces.
+## 44. 8. b) Suppose you have a list of items: 41, 25, 87, 57, 80, 79, 19, 36, 42, 7. Using Quick Sort algorithm sort this list. You should explain each step. *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 (ET: BPSC)]*
 
-    Points to note
-    - `O(V + E)` is **linear in the size of the graph**, and it is the best any traversal can do — you cannot know a graph without looking at all of it.
-    - For a **dense** graph `E ≈ V²`, so `O(V + E)` becomes `O(V²)`; for a **sparse** graph `E ≈ V`, so it becomes `O(V)`.
-    - BFS has exactly the same `O(V + E)` time; only the space behaviour differs.
+Answer: The sorted list is `7, 19, 25, 36, 41, 42, 57, 79, 80, 87`. Below, Quick Sort uses the Lomuto partition, where the last element of each part is the pivot.
 
-## 11. (c) Between Depths first search (DFS) and Breath first search (BFS). Which one is faster? Which one requires more memory? *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CMPCT 887 (ET: N/A)]*
+Quick Sort in plain words
+- Pick a `pivot` (here: the last element of the part).
+- Partition: move every element `<= pivot` to the left side, then put the pivot right after them. Now the pivot is in its final place.
+- Repeat the same work on the left part and on the right part, until each part has 0 or 1 element.
 
-    Answer:
+```
+QUICKSORT(A, lo, hi)
+    if lo < hi
+        p = PARTITION(A, lo, hi)
+        QUICKSORT(A, lo, p - 1)
+        QUICKSORT(A, p + 1, hi)
 
-    Which is faster
-    - **In asymptotic terms, neither.** Both are **`O(V + E)`** — each visits every vertex once and inspects every edge once. The order of visiting changes; the total work does not.
-    - **In practice it depends on where the goal lies:**
-      - If the goal is **close to the source**, **BFS** finds it sooner, because it checks the nearest vertices first.
-      - If the goal is **deep** in the graph, **DFS** usually finds it sooner, because it dives straight down one branch instead of exhausting every shallow level first.
-      - If the goal does **not exist**, both must explore the entire graph and take the same time.
+PARTITION(A, lo, hi)
+    pivot = A[hi]
+    i = lo - 1
+    for j = lo to hi - 1
+        if A[j] <= pivot
+            i = i + 1
+            swap A[i] and A[j]
+    swap A[i + 1] and A[hi]      // pivot goes to its final place
+    return i + 1
+```
 
-    Which needs more memory
-    - **BFS needs more memory.**
-    - BFS holds the **entire current level** in its queue. On a tree with branching factor `b`, level `d` holds `b^d` nodes, so its space is **`O(b^d)`** — exponential in the depth.
-    - DFS stores only the vertices on the **current path**, which is **`O(d)`** — linear in the depth.
-    - On a wide graph the difference is enormous. With `b = 10` and `d = 6`: BFS holds about **1,000,000** nodes; DFS holds **6**.
+Index:  `0   1   2   3   4   5   6   7   8   9`
+Start:  `41  25  87  57  80  79  19  36  42  7`
 
-    Summary
+Step 1: PARTITION(0, 9), pivot = `7`
+- Scan 41, 25, 87, 57, 80, 79, 19, 36, 42: all are greater than 7, so nothing moves (`i` stays -1).
+- Final swap of A[0] and A[9]: pivot 7 goes to index 0.
+- Array: `[7] 25 87 57 80 79 19 36 42 41`. 7 is fixed. Left part is empty, right part is index 1 to 9.
 
-| | DFS | BFS |
-|---|---|---|
-| Time | `O(V + E)` | `O(V + E)` — **the same** |
-| Space | **`O(d)`** — the current path | **`O(b^d)`** — the whole frontier |
-| Memory in practice | **much less** | much more |
-| Shortest path (unweighted) | **no** | **yes** |
-| Faster when | the goal is **deep** | the goal is **near** |
+Step 2: PARTITION(1, 9), pivot = `41`
 
-    The honest answer in one sentence
-    - **Same asymptotic speed; BFS spends memory to guarantee the shortest path, and DFS gives up that guarantee to run in very little memory.**
+| j | A[j] | A[j] <= 41? | i | Action | Array (index 1 to 9) |
+|---|---|---|---|---|---|
+| 1 | 25 | Yes | 1 | swap A[1], A[1] (no change) | 25 87 57 80 79 19 36 42 41 |
+| 2 | 87 | No | 1 | - | same |
+| 3 | 57 | No | 1 | - | same |
+| 4 | 80 | No | 1 | - | same |
+| 5 | 79 | No | 1 | - | same |
+| 6 | 19 | Yes | 2 | swap 87 and 19 | 25 19 57 80 79 87 36 42 41 |
+| 7 | 36 | Yes | 3 | swap 57 and 36 | 25 19 36 80 79 87 57 42 41 |
+| 8 | 42 | No | 3 | - | same |
 
-    Points to note
-    - **Iterative Deepening DFS** gets both: DFS's `O(d)` memory and BFS's shortest-path guarantee. It repeats the shallow levels, but because the deepest level dominates the node count, the repeated work adds only a constant factor.
-    - On an **adjacency matrix** both become `O(V²)` instead of `O(V + E)`.
+- Final swap of A[4] (80) and A[9] (41): pivot 41 goes to index 4.
+- Array: `7 | 25 19 36 | [41] | 79 87 57 42 80`. Left part is index 1 to 3, right part is index 5 to 9.
 
-## 12. Draw BFS and DFS tree starting node A- *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 CMPCT 878 (ET: BUET)]*
+Step 3: left part, PARTITION(1, 3), pivot = `36`
+- 25 <= 36 (i = 1), 19 <= 36 (i = 2). No real swap is needed.
+- Final swap puts 36 at index 3: `25 19 [36]`.
 
-Answer: The graph figure was not printed with the question, so this graph is used to show the method.
+Step 4: PARTITION(1, 2), pivot = `19`
+- 25 > 19, so `i` stays 0. Final swap of A[1] and A[2]: `[19] 25`.
+- Array now: `7 19 25 36 41 | 79 87 57 42 80`. Left side is sorted.
 
-    ```
-        A --- B --- D
-        |     |
-        C --- E
-    ```
+Step 5: right part, PARTITION(5, 9), pivot = `80`
 
-    BFS tree from A — only the edges that first discover a new vertex become tree edges
-    ```
-          A
-         / \
-        B   C        tree edges: A-B, A-C, B-D, B-E
-       / \
-      D   E
-    ```
-    - BFS order: `A, B, C, D, E`. The tree has height 2, and every path in it is a shortest path from A.
+| j | A[j] | A[j] <= 80? | i | Action | Array (index 5 to 9) |
+|---|---|---|---|---|---|
+| 5 | 79 | Yes | 5 | no change | 79 87 57 42 80 |
+| 6 | 87 | No | 5 | - | same |
+| 7 | 57 | Yes | 6 | swap 87 and 57 | 79 57 87 42 80 |
+| 8 | 42 | Yes | 7 | swap 87 and 42 | 79 57 42 87 80 |
 
-    DFS tree from A
-    ```
-        A
-        |
-        B            tree edges: A-B, B-D, B-E, E-C
-       / \
-      D   E
-          |
-          C
-    ```
-    - DFS order: `A, B, D, E, C`. The DFS tree is deeper and narrower; the edge A-C becomes a back edge, not a tree edge.
+- Final swap of A[8] (87) and A[9] (80): pivot 80 goes to index 8.
+- Array: `... | 79 57 42 | [80] | 87`. 87 alone is already sorted.
 
-    - Both trees contain all `V` vertices and exactly `V−1` tree edges, and both are built in `O(V + E)` time.
-    - A BFS tree minimises depth; a DFS tree maximises it. That is exactly why BFS gives shortest paths and DFS does not.
+Step 6: PARTITION(5, 7), pivot = `42`
+- 79 > 42 and 57 > 42, so `i` stays 4. Final swap of A[5] and A[7]: `[42] 57 79`.
 
-## 13. True false (DFS/ Directed graph related) [হুবহু প্রশ্ন সংগ্রহ করা সম্ভব হয়নি] *[RAKUB Maintenance Engineer (PO) 05.10.2021 CMPCT 858 (ET: N/A)]*
+Step 7: PARTITION(6, 7), pivot = `79`
+- 57 <= 79, so no change. 79 stays at index 7: `57 [79]`.
 
-Answer: The question is `incomplete` — the paper records that the exact statements could not be collected. The true/false statements typically used about DFS and directed graphs are given below with brief reasons.
+Summary of the pivots
 
-    ```
-     1. DFS uses a STACK (explicit or recursion call stack).            TRUE
-     2. DFS always finds the SHORTEST path in an unweighted graph.      FALSE
-        (that is BFS; DFS finds A path, not the shortest)
-     3. Time complexity of DFS is O(V+E) with an adjacency list.        TRUE
-     4. Space complexity of DFS is O(V).                                TRUE
-     5. DFS visits every vertex exactly once (with a visited array).    TRUE
-     6. One DFS call visits every vertex of a disconnected graph.       FALSE
-        (only its own component; outer loop must restart DFS on
-         each unvisited vertex)
-     7. A directed graph has a CYCLE iff DFS finds a BACK EDGE.         TRUE
-     8. DFS on a directed graph classifies edges into 4 kinds:          TRUE
-        tree (unvisited), back (ancestor -> cycle),
-        forward (finished descendant), cross (other subtree)
-     9. DFS on an undirected graph produces only tree and back edges.   TRUE
-    10. Topological sort is possible for any directed graph.            FALSE
-        (only for a DAG; a cycle makes it impossible)
-    11. Topological sort = reverse of DFS finish order.                 TRUE
-    12. Directed graph is STRONGLY CONNECTED if every vertex reaches
-        every other (tested via Kosaraju's/Tarjan's, both DFS-based).   TRUE
-    13. V vertices and V-1 edges implies a tree.                        FALSE
-        (may be disconnected + cyclic, e.g. a 3-cycle + isolated vertex)
-    14. Reversing every edge preserves strongly connected components.   TRUE
-    ```
+| Call | Pivot | Final position | Array after the call |
+|---|---|---|---|
+| (0, 9) | 7 | 0 | 7 25 87 57 80 79 19 36 42 41 |
+| (1, 9) | 41 | 4 | 7 25 19 36 41 79 87 57 42 80 |
+| (1, 3) | 36 | 3 | 7 25 19 36 41 79 87 57 42 80 |
+| (1, 2) | 19 | 1 | 7 19 25 36 41 79 87 57 42 80 |
+| (5, 9) | 80 | 8 | 7 19 25 36 41 79 57 42 80 87 |
+| (5, 7) | 42 | 5 | 7 19 25 36 41 42 57 79 80 87 |
+| (6, 7) | 79 | 7 | 7 19 25 36 41 42 57 79 80 87 |
 
-## 14. Follow alphabetical ordering while considering the order of nodes traversed. (Find BFS and DFS) *[Titas Gas Assistant Engineer (CSE) 2021 CMPCT 823 (ET: BUET)]*
+Final answer: `7, 19, 25, 36, 41, 42, 57, 79, 80, 87`
 
-Answer: The graph figure was not printed with the question, so this graph is used, with neighbours always taken in alphabetical order.
+Points to note
+- After every partition, the pivot is in its final sorted place. That is the key idea of Quick Sort.
+- The first pivot here (7) was the smallest element, so the split was 0 and 9 elements: a bad split. If this happened at every step, time would be `O(n^2)`. With good splits the time is `O(n log n)`.
+- Another valid way is to use the first element as pivot (Hoare style). The steps change, but the final sorted list is the same.
 
-    ```
-        A --- B --- D
-        |     |     |
-        C --- E --- F
-    ```
+## 45. 3. (b) Sort the following list of elements using radix sort strategy: 321, 150, 235, 65, 573, 789, 928, 542. (5 marks) *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
 
-    BFS from A (queue based)
-    - Visit A, enqueue B, C → output `A`
-    - Visit B, enqueue D, E → output `A, B`
-    - Visit C, E already queued → output `A, B, C`
-    - Visit D, enqueue F → output `A, B, C, D`
-    - Visit E, then F
-    - BFS order = `A, B, C, D, E, F`
+Answer: Radix sort puts the numbers in order one digit at a time, from the units digit to the hundreds digit. Each pass is a stable bucket sort on one digit. The largest number (928) has 3 digits, so we need 3 passes. The sorted list is `65, 150, 235, 321, 542, 573, 789, 928`.
 
-    DFS from A (stack / recursion)
-    - A → B (first alphabetically) → D → F → E → C, then backtrack
-    - DFS order = `A, B, D, F, E, C`
+How radix sort (LSD) works
+- Find the number of digits `d` of the largest number. Here `d = 3`.
+- Make 10 buckets, one for each digit `0` to `9`.
+- In each pass, put every number in the bucket of its current digit. Keep the order in which the numbers arrive (this is called a stable sort).
+- Collect the numbers from bucket 0 to bucket 9. This list goes to the next pass.
+- A short number gets leading zeros. So `65` is read as `065`.
 
-    - The alphabetical rule only fixes which neighbour is picked first; it does not change the complexity, which stays `O(V + E)` for both.
-    - Without such a rule the answer would not be unique, which is why exam questions state it.
+Input: `321, 150, 235, 65, 573, 789, 928, 542`
 
-## 15. Topological sorting for Directed Acyclic Graph (DAG) is a linear ordering of vertices such that for every directed edge u v, vertex u comes before v in the ordering. Topological Sorting for a graph is not possible if the graph is not a DAG. Now write a C/C++ Program with the following Input and Output. Input: 5 2, 5 0, 4 0, 4 1, 2 3, 3 1 Output: 5 4 2 3 1 0 *[6 Banks & Financial Institutions Assistant Programmer 2021 CMPCT 831-833 (ET: N/A)]*
+Pass 1: sort by the units digit
 
-Answer: The DFS method is used — run DFS on every unvisited vertex, and push a vertex onto a stack only after all of its descendants are finished. Popping the stack then gives the topological order.
-
-    ```c
-    #include <stdio.h>
-
-    #define V 6
-    int adj[V][V] = {0};
-    int visited[V] = {0};
-    int stack[V], top = -1;
-
-    void dfs(int v) {
-        int u;
-        visited[v] = 1;
-        for (u = 0; u < V; u++)
-            if (adj[v][u] && !visited[u])
-                dfs(u);
-        stack[++top] = v;          // push only after all descendants are done
-    }
-
-    int main(void) {
-        int i;
-        int edges[6][2] = { {5,2}, {5,0}, {4,0}, {4,1}, {2,3}, {3,1} };
-
-        for (i = 0; i < 6; i++)
-            adj[ edges[i][0] ][ edges[i][1] ] = 1;
-
-        for (i = 0; i < V; i++)
-            if (!visited[i]) dfs(i);
-
-        while (top >= 0) printf("%d ", stack[top--]);
-        return 0;
-    }
-    ```
-
-    Dry run
-    - DFS(0): no outgoing edge → push 0. Stack `[0]`
-    - DFS(1): no outgoing edge → push 1. Stack `[0, 1]`
-    - DFS(2) → DFS(3) → 1 already visited → push 3, then push 2. Stack `[0, 1, 3, 2]`
-    - DFS(4): 0 and 1 already visited → push 4. Stack `[0, 1, 3, 2, 4]`
-    - DFS(5): 2 and 0 already visited → push 5. Stack `[0, 1, 3, 2, 4, 5]`
-    - Popping gives: `5 4 2 3 1 0`
-
-    Output
-    ```
-    5 4 2 3 1 0
-    ```
-
-    - Time complexity `O(V + E)` with an adjacency list; `O(V²)` with the matrix used above. Space `O(V)`.
-    - Kahn's algorithm is the alternative — repeatedly remove vertices of in-degree 0. It also detects whether the graph is really acyclic, because it outputs fewer than `V` vertices when a cycle exists.
-
-   Topological order
-   ![A directed acyclic graph with its vertices arranged in a line so that every edge points from left to right](images/topological-sort-gfg.webp)
-
-   *A topological order exists **only** for a directed acyclic graph — a cycle makes it impossible, because each vertex of the cycle would have to come before the others. Both the DFS finishing-time method and Kahn's in-degree method run in **O(V + E)**. (Diagram: GeeksforGeeks, "Topological Sorting".)*
-
-## 16. Find the time and space complexity of BFS which has branch 4 branch and the target at level 5? If cpu can explore 10000 nodes per second find the time required and if the memory 1KB find the required memory. *[NRCC Assistant Programmer 2021 CMPCT 931 (ET: N/A)]*
-
-    Answer:
-
-    Given
-    ```
-    Branching factor      b = 4
-    Depth of the goal     d = 5
-    Exploration speed       = 10,000 nodes per second
-    Memory per node         = 1 KB
-    ```
-
-    Step 1 — the complexity of BFS
-    - BFS explores level by level and must hold the whole frontier in its queue.
-    - **Time complexity `= O(b^d)`** and **space complexity `= O(b^d)`** — BFS is unusual in that its memory cost is as bad as its time cost, and memory is the limit that bites first.
-
-    Step 2 — number of nodes at the goal level
-    ```
-    b^d = 4^5 = 4 x 4 x 4 x 4 x 4 = 1024 nodes
-    ```
-
-    Step 3 — time required
-    ```
-    Time = nodes / speed
-         = 1024 / 10,000
-         = 0.1024 seconds
-    ```
-
-    Step 4 — memory required
-    ```
-    Memory = nodes x memory per node
-           = 1024 x 1 KB
-           = 1024 KB
-           = 1 MB
-    ```
-
-    Final answer
-
-| Quantity | Value |
+| Bucket | Numbers |
 |---|---|
-| Time complexity | `O(b^d) = O(4⁵)` = **1024 nodes** |
-| **Time required** | **0.1024 second** (about 0.1 s) |
-| Space complexity | `O(b^d)` = 1024 nodes |
-| **Memory required** | **1024 KB = 1 MB** |
+| 0 | 150 |
+| 1 | 321 |
+| 2 | 542 |
+| 3 | 573 |
+| 5 | 235, 65 |
+| 8 | 928 |
+| 9 | 789 |
 
-    A note on the exact count
-    - Counting **every level**, not only the deepest, gives
-    ```
-    1 + 4 + 16 + 64 + 256 + 1024 = 1365 nodes
-    -> 1365 / 10,000 = 0.1365 second
-    -> 1365 KB approximately 1.33 MB
-    ```
-    - The standard `O(b^d)` term counts only the **deepest** level, because it dominates the sum — here 1024 out of 1365, about 75%. Either answer is accepted if the working is shown; state which convention you used.
+After pass 1: `150, 321, 542, 573, 235, 65, 928, 789`
 
-    Points to note
-    - The figures explode quickly. At `d = 10` the same tree has `4¹⁰ ≈ 1,048,576` nodes — about 105 seconds and **1 GB** of memory. **BFS runs out of memory long before it runs out of time**, which is its defining practical weakness.
-    - **DFS** on the same problem would need only `O(b·d) = 4 × 5 = 20` nodes in memory — but it would not guarantee the shortest path.
-    - **Iterative Deepening DFS** gets BFS's shortest-path guarantee with DFS's memory, which is why it is the standard choice for large search trees.
+Pass 2: sort by the tens digit
 
-## 17. Run the BFS algorithm from vertex 1 and draw the BFS tree. *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CMPCT 1033-1034 (ET: BUET)]*
+| Bucket | Numbers |
+|---|---|
+| 2 | 321, 928 |
+| 3 | 235 |
+| 4 | 542 |
+| 5 | 150 |
+| 6 | 65 |
+| 7 | 573 |
+| 8 | 789 |
 
-Answer: The graph figure was not printed with the question, so this graph is used to show the method.
+After pass 2: `321, 928, 235, 542, 150, 65, 573, 789`
 
-    ```
-        1 --- 2 --- 5
-        |     |
-        3 --- 4 --- 6
-    ```
+Pass 3: sort by the hundreds digit (`65` = `065`, so its hundreds digit is 0)
 
-    BFS trace from vertex 1
-    - Queue `[1]`, visit 1. Enqueue 2, 3 → queue `[2, 3]`
-    - Visit 2. Enqueue 4, 5 → queue `[3, 4, 5]`
-    - Visit 3. 4 is already queued → queue `[4, 5]`
-    - Visit 4. Enqueue 6 → queue `[5, 6]`
-    - Visit 5, then 6. Queue empty.
-    - BFS order = `1, 2, 3, 4, 5, 6`
+| Bucket | Numbers |
+|---|---|
+| 0 | 65 |
+| 1 | 150 |
+| 2 | 235 |
+| 3 | 321 |
+| 5 | 542, 573 |
+| 7 | 789 |
+| 9 | 928 |
 
-    BFS tree
-    ```
-            1
-           / \
-          2   3      tree edges: 1-2, 1-3, 2-4, 2-5, 4-6
-         / \
-        4   5
-        |
-        6
-    ```
+After pass 3: `65, 150, 235, 321, 542, 573, 789, 928`
 
-    - Level 0: vertex 1. Level 1: vertices 2 and 3. Level 2: vertices 4 and 5. Level 3: vertex 6.
-    - Each tree edge is the edge that first discovered that vertex, so the path from 1 to any vertex inside this tree is a shortest path.
-    - Edges of the original graph that are not tree edges (here 3-4) are called cross edges.
-    - Time `O(V + E)`, space `O(V)`.
+Final answer: `65, 150, 235, 321, 542, 573, 789, 928`
 
-# Graph Algorithms (Shortest Path & Minimum Spanning Tree) (16)
+Check: in pass 3, `542` and `573` fall in the same bucket (5). They stay in the order fixed by pass 2 (`542` before `573`), because 4 < 7 in the tens digit. This is why each pass must be stable.
+
+Complexity
+- Time: `O(d × (n + b))`, where `n` = number of elements (8), `d` = digits (3), `b` = base (10).
+- Extra space: `O(n + b)` for the buckets.
+
+Points to note
+- Start from the units digit (least significant digit), not from the leftmost digit.
+- Never reorder numbers inside a bucket. A non-stable pass breaks the order made by the earlier passes.
+- Pad short numbers with leading zeros. A common mistake is to put `65` in bucket 6 in pass 3.
+- Radix sort does not compare two numbers with each other. It only looks at digits.
+
+## 46. 3: Bubble Sort কী? এর Best, Average এবং Worst Case Time Complexity লিখ। *[Dhaka Electric Supply Company PLC Sub- Assistant Engineer (Computer) 15.05.2026]*
+
+Answer: (Answered in English, as required for IT topics.) Bubble Sort is a simple comparison-based sorting algorithm. It walks through the list again and again, compares two neighbouring (adjacent) elements, and swaps them if they are in the wrong order. Its time complexity is: best case `O(n)`, average case `O(n²)` and worst case `O(n²)`.
+
+In simple words: after every pass, the largest remaining element "bubbles up" to the end of the list, like an air bubble rising in water. So after pass 1 the largest element is in the last place, after pass 2 the second largest is in place, and so on.
+
+How it works
+- Start from the first element. Compare `A[0]` and `A[1]`. If `A[0] > A[1]`, swap them.
+- Move one step right and compare `A[1]` and `A[2]`. Keep going to the end of the unsorted part. This is one pass.
+- After each pass, one more element is fixed at the end, so the next pass can stop one place earlier.
+- Optimized version: keep a flag `swapped`. If a whole pass makes no swap, the list is already sorted, so stop early.
+
+![Bubble sort first pass on the array 5, 6, 1, 3: neighbouring elements are compared, 6 and 1 are swapped, then 6 and 3 are swapped, so the largest element 6 reaches the last position](images/bubble-sort-gfg.webp)
+
+*In one pass, each out-of-order neighbouring pair is swapped, so the largest element moves to the end of the array.*
+
+Algorithm (with the early-stop flag)
+```
+BubbleSort(A, n)
+    for i = 0 to n-2
+        swapped = false
+        for j = 0 to n-2-i
+            if A[j] > A[j+1]
+                swap A[j] and A[j+1]
+                swapped = true
+        if swapped == false
+            break
+```
+
+Example
+Sort `[5, 1, 4, 2, 8]` in ascending order.
+```
+Pass 1: (5,1) swap -> 1 5 4 2 8
+        (5,4) swap -> 1 4 5 2 8
+        (5,2) swap -> 1 4 2 5 8
+        (5,8) ok   -> 1 4 2 5 8     8 is in its final place
+Pass 2: (1,4) ok   -> 1 4 2 5 8
+        (4,2) swap -> 1 2 4 5 8
+        (4,5) ok   -> 1 2 4 5 8     5 is in its final place
+Pass 3: (1,2) ok, (2,4) ok         no swap, so stop
+Result: 1 2 4 5 8
+```
+
+Time complexity
+
+| Case | Input that causes it | Work done | Time |
+|---|---|---|---|
+| Best case | list is already sorted | one pass, `n − 1` comparisons, no swap, then stop | `O(n)` |
+| Average case | elements in random order | about `n(n − 1)/2` comparisons and about `n(n − 1)/4` swaps | `O(n²)` |
+| Worst case | list is sorted in reverse order | `n(n − 1)/2` comparisons and `n(n − 1)/2` swaps | `O(n²)` |
+
+Why the worst case is `O(n²)`
+```
+Pass 1     : n-1 comparisons
+Pass 2     : n-2 comparisons
+  ...
+Pass n-1   : 1 comparison
+Total      = (n-1) + (n-2) + ... + 1 = n(n-1)/2 = (n^2 - n)/2  ->  O(n^2)
+Check, n=5 : 4 + 3 + 2 + 1 = 10 = 5*4/2
+```
+
+Why the average case is also `O(n²)`
+- Each swap fixes exactly one pair that is out of order (an "inversion").
+- A random list has about `n(n − 1)/4` such pairs on average. That is half of the worst case, but still grows like `n²`.
+
+Points to note
+- The best case `O(n)` exists only in the optimized version with the `swapped` flag. Without the flag, even a sorted list takes all `n(n − 1)/2` comparisons, so it is `O(n²)`.
+- Space complexity is `O(1)`, because it sorts in place and needs only one temporary variable for the swap.
+- Bubble Sort is stable: equal elements keep their original order, because only neighbours are swapped and only when the left one is strictly bigger.
+- Common exam mistake: mixing up comparisons and swaps. In the best case there are `n − 1` comparisons but zero swaps.
+
+## 47. ৪. নিচের Algorithm গুলোর Worst case Complexity এর লিখ। *[Bakhrabad Gas Distribution Company Limited Sub Assistant Engineer (CSE) 19.11.2021 (ET: BUET)]*
+
+Bubble Sort, Quick Sort, Merge Sort, Selection Sort, Insertion sort
+
+Answer: (Answered in English, as required for IT topics.) The worst-case time complexity is `O(n²)` for Bubble Sort, Quick Sort, Selection Sort and Insertion Sort, and `O(n log n)` for Merge Sort.
+
+Worst-case complexity means the largest amount of work an algorithm can ever do for an input of size `n`. It is the guarantee: the algorithm will never be slower than this.
+
+| Algorithm | Worst-case time | When the worst case happens | Extra space |
+|---|---|---|---|
+| Bubble Sort | `O(n²)` | list sorted in reverse order | `O(1)` |
+| Quick Sort | `O(n²)` | pivot is always the smallest or largest element (for example, first-element pivot on an already sorted list) | `O(n)` stack in the worst case |
+| Merge Sort | `O(n log n)` | every input: the list is always split in the middle | `O(n)` |
+| Selection Sort | `O(n²)` | every input: it always scans the whole unsorted part | `O(1)` |
+| Insertion Sort | `O(n²)` | list sorted in reverse order | `O(1)` |
+
+How each value comes
+
+Bubble Sort, Selection Sort and Insertion Sort
+- Each of them does up to `n − 1` rounds. Round 1 does about `n − 1` comparisons, round 2 about `n − 2`, and so on.
+```
+Total = (n-1) + (n-2) + ... + 2 + 1 = n(n-1)/2  ->  O(n^2)
+```
+- Bubble Sort: in reverse order, every comparison also causes a swap.
+- Insertion Sort: in reverse order, each new element must move past all the elements before it.
+- Selection Sort: it must find the minimum of the unsorted part every time, so it does `n(n − 1)/2` comparisons for every input. Its best, average and worst cases are all `O(n²)`.
+
+Quick Sort
+- In the worst case the pivot splits the list into `0` and `n − 1` elements, so each level removes only one element.
+```
+T(n) = T(n-1) + cn
+     = cn + c(n-1) + ... + c
+     = c * n(n+1)/2  ->  O(n^2)
+```
+
+Merge Sort
+- It always splits the list into two equal halves, so there are `log₂ n` levels. Merging at each level touches all `n` elements.
+```
+T(n) = 2T(n/2) + cn
+     = (log2 n levels) x (cn work per level)  ->  O(n log n)
+```
+
+Example
+For `n = 1000` elements:
+```
+n(n-1)/2  = 1000 x 999 / 2 = 499,500   (Bubble, Quick worst, Selection, Insertion)
+n log2 n  = 1000 x 9.97    = about 9,966   (Merge Sort)
+```
+So in the worst case Merge Sort does about 50 times less work here.
+
+Points to note
+- Merge Sort is the only one of these five that is guaranteed `O(n log n)`, but it needs `O(n)` extra memory.
+- Quick Sort's worst case is rare in practice. A random or median-of-three pivot avoids it, and its average case is `O(n log n)`.
+- An already sorted list is the best case for Insertion Sort (`O(n)`) but can be the worst case for Quick Sort with a first-element pivot. Students often mix these up.
+- Selection Sort makes at most `n − 1` swaps, but its comparisons are always `n(n − 1)/2`, so its time is `O(n²)` in every case.
+
+## 48. Which is the fastest sorting algorithm among Bubble, Selection, Quick and Insertion Sort? *[BKKB Assistant Programmer 21.08.2026]*
+
+Answer: Quick Sort is the fastest of the four. Its average time is `O(n log n)`. Bubble, Selection and Insertion Sort all take `O(n²)` time on average.
+
+Why Quick Sort is faster
+- Quick Sort uses divide and conquer. It picks one element as the `pivot`.
+- It puts the smaller elements on the left of the pivot and the bigger ones on the right (this step is called `partition`). Then it sorts the two parts in the same way.
+- One partition pass looks at every element once, so one level costs about `n` steps.
+- With a good pivot the array is cut in half each time, so there are about `log₂ n` levels.
+- Total work = `n × log₂ n`.
+- Bubble, Selection and Insertion Sort put only one element in its place per pass. They need about `n` passes of up to `n` steps each, which is about `n²/2` comparisons.
+
+Comparison of the four
+
+| Algorithm | Best case | Average case | Worst case | Extra space |
+|---|---|---|---|---|
+| Quick Sort | `O(n log n)` | `O(n log n)` | `O(n²)` | `O(log n)` (recursion stack) |
+| Insertion Sort | `O(n)` | `O(n²)` | `O(n²)` | `O(1)` |
+| Bubble Sort | `O(n)` (with a swap flag) | `O(n²)` | `O(n²)` | `O(1)` |
+| Selection Sort | `O(n²)` | `O(n²)` | `O(n²)` | `O(1)` |
+
+Speed order for a large random array: Quick Sort, then Insertion Sort, then Selection Sort, then Bubble Sort (slowest).
+
+Example: how big the gap is
+For `n = 1,000,000` elements:
+- `n²` = 1,000,000,000,000 steps (10¹²)
+- `n log₂ n` ≈ 1,000,000 × 19.93 ≈ 19,900,000 steps (about 2 × 10⁷)
+- So Quick Sort does roughly 50,000 times less work here.
+
+Points to note
+- Quick Sort's worst case is `O(n²)`. It happens when the pivot is always the smallest or the largest element, for example when the first element is taken as pivot on an already sorted array. A random pivot or a median-of-three pivot avoids this in practice.
+- On a very small array (about 10 to 20 elements) or an almost sorted array, Insertion Sort can beat Quick Sort. That is why real library sorts (for example `introsort` in C++) switch to Insertion Sort for small parts.
+- Common mistake: writing that Quick Sort is always `O(n log n)`. Only its best and average cases are.
+- Selection Sort never gets faster on sorted input, because it always scans the whole unsorted part to find the minimum.
+
+## 49. For an ascending order array, which algorithm to use? (Insertion Sort, Selection Sort, Bubble Sort) *[BCIC Assistant Programmer 14.02.2025 (ET: BUET)]*
+
+Answer: Use Insertion Sort. On an array that is already in ascending order it runs in `O(n)` time. It makes only `n − 1` comparisons and moves no element.
+
+Why Insertion Sort is the right choice
+- Insertion Sort takes the next element (the `key`) and compares it with the element just before it.
+- If the element before it is smaller, the key is already in the right place. The inner loop stops at once.
+- In an ascending array this is true for every element. So each element costs 1 comparison and 0 shifts.
+- This is the best case of Insertion Sort. It is called an adaptive sort: the more sorted the input, the faster it runs.
+
+Dry run on `[10, 20, 30, 40, 50]` (n = 5)
+
+| Step | Key | Compared with | Shift needed? | Array after the step |
+|---|---|---|---|---|
+| i = 1 | 20 | 10 | No | 10 20 30 40 50 |
+| i = 2 | 30 | 20 | No | 10 20 30 40 50 |
+| i = 3 | 40 | 30 | No | 10 20 30 40 50 |
+| i = 4 | 50 | 40 | No | 10 20 30 40 50 |
+
+Total: 4 comparisons (that is `n − 1`) and 0 shifts.
+
+How the other two behave on the same sorted array
+- Selection Sort: in every pass it still scans the whole unsorted part to find the minimum. It cannot notice that the array is already sorted. Comparisons = `n(n − 1)/2` = 10 for n = 5, so it stays `O(n²)`.
+- Bubble Sort: the basic version also compares every adjacent pair in every pass, so it makes `n(n − 1)/2` comparisons and is `O(n²)`. Only the improved version, which stops when a pass makes no swap, finishes after one pass in `O(n)`.
+
+| Algorithm | Comparisons on a sorted array of n elements | Real swaps or shifts | Time |
+|---|---|---|---|
+| Insertion Sort | `n − 1` | 0 | `O(n)` |
+| Bubble Sort (basic) | `n(n − 1)/2` | 0 | `O(n²)` |
+| Bubble Sort (with swap flag) | `n − 1` | 0 | `O(n)` |
+| Selection Sort | `n(n − 1)/2` | 0 | `O(n²)` |
+
+Points to note
+- Insertion Sort needs no extra trick to stop early. Its normal inner loop already stops, so it is the standard answer for a sorted or nearly sorted array.
+- For a nearly sorted array Insertion Sort is also the best of the three: its time grows with the number of out-of-order pairs, which is small.
+- Common mistake: saying Bubble Sort is `O(n)` on sorted input without saying "with a swap flag". Without the flag it is `O(n²)`.
+- An already sorted array is the best case for Insertion Sort but the worst case for Quick Sort when the first or last element is the pivot.
+
+## 50. 2(b) Write a bubble sort algorithm to sort a given list in ascending order. 5 *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
+Answer: Bubble sort compares each pair of neighbouring elements and swaps them when the left one is bigger. After every pass the largest remaining element "bubbles up" to the end, so after at most `n − 1` passes the list is in ascending order.
+
+Idea in simple words
+- Walk through the list from left to right.
+- Compare `A[j]` with `A[j+1]`. If `A[j] > A[j+1]`, swap them.
+- At the end of pass 1 the biggest value is in the last place. Pass 2 puts the second biggest in the second-last place, and so on.
+- If a whole pass makes no swap, the list is already sorted, so we can stop early.
+
+Algorithm
+```
+BubbleSort(A, n)          // A[0..n-1] is the list
+Step 1: Start
+Step 2: for i = 0 to n-2              // passes
+Step 3:     swapped = false
+Step 4:     for j = 0 to n-2-i        // last i items are already in place
+Step 5:         if A[j] > A[j+1] then
+                    swap A[j] and A[j+1]
+                    swapped = true
+Step 6:     if swapped = false then exit the loop   // already sorted
+Step 7: Stop  (A is now in ascending order)
+```
+
+C function
+```c
+void bubbleSort(int a[], int n)
+{
+    int i, j, temp, swapped;
+    for (i = 0; i < n - 1; i++) {
+        swapped = 0;
+        for (j = 0; j < n - 1 - i; j++) {
+            if (a[j] > a[j + 1]) {      /* wrong order for ascending */
+                temp = a[j];
+                a[j] = a[j + 1];
+                a[j + 1] = temp;
+                swapped = 1;
+            }
+        }
+        if (swapped == 0)               /* no swap: list is sorted */
+            break;
+    }
+}
+```
+
+![Bubble sort passes, each one pushing the next largest element into its final position at the end of the array](images/bubble-sort-gfg.webp)
+
+*Each pass carries the largest unsorted value to the right end of the list.*
+
+Example (dry run): sort `5, 1, 4, 2, 8`
+
+| Pass | Comparisons and swaps | List after the pass |
+|---|---|---|
+| 1 | (5,1) swap, (5,4) swap, (5,2) swap, (5,8) no swap | 1, 4, 2, 5, 8 |
+| 2 | (1,4) no, (4,2) swap, (4,5) no | 1, 2, 4, 5, 8 |
+| 3 | (1,2) no, (2,4) no | 1, 2, 4, 5, 8 (no swap, so stop) |
+
+Output: `1 2 4 5 8`
+
+Complexity
+- Comparisons in the worst case: `(n−1) + (n−2) + ... + 1 = n(n−1)/2`, so time is `O(n²)`.
+- Best case (list already sorted): one pass with no swap, so `O(n)` thanks to the `swapped` flag.
+- Extra space: `O(1)`, only one `temp` variable. It sorts in place.
+
+Points to note
+- For descending order, change the test to `A[j] < A[j+1]`.
+- Bubble sort is stable: equal values never cross, because we swap only when the left value is strictly bigger.
+- Without the `swapped` flag even a sorted list takes `O(n²)` time.
+
+## 51. Write Merge short function. *[Combined 3 Bank AE (IT)/ AHME/ SO 24.12.2021 (ET: ANZA)]*
+
+Answer: Merge sort is a divide-and-conquer sorting algorithm. It splits the array into two halves, sorts each half by calling itself, and then merges the two sorted halves into one sorted array. Below is the merge sort function (with its `merge` helper) in C.
+
+Note: "Merge short" in the question means merge sort.
+
+How it works
+- Divide: find the middle `m` and split `arr[l..r]` into `arr[l..m]` and `arr[m+1..r]`.
+- Conquer: sort both halves with `mergeSort` (recursion). A part with one element is already sorted.
+- Combine: `merge` the two sorted halves by repeatedly taking the smaller front element.
+
+```c
+#include <stdio.h>
+
+void merge(int arr[], int l, int m, int r) {
+    int n1 = m - l + 1, n2 = r - m;
+    int L[n1], R[n2];                 /* temporary arrays */
+    int i, j, k;
+
+    for (i = 0; i < n1; i++) L[i] = arr[l + i];
+    for (j = 0; j < n2; j++) R[j] = arr[m + 1 + j];
+
+    i = 0; j = 0; k = l;
+    while (i < n1 && j < n2) {        /* take the smaller front element */
+        if (L[i] <= R[j]) arr[k++] = L[i++];
+        else              arr[k++] = R[j++];
+    }
+    while (i < n1) arr[k++] = L[i++]; /* copy what is left */
+    while (j < n2) arr[k++] = R[j++];
+}
+
+void mergeSort(int arr[], int l, int r) {
+    if (l < r) {
+        int m = l + (r - l) / 2;      /* middle, avoids overflow */
+        mergeSort(arr, l, m);         /* sort left half  */
+        mergeSort(arr, m + 1, r);     /* sort right half */
+        merge(arr, l, m, r);          /* merge the halves */
+    }
+}
+
+int main(void) {
+    int a[] = {38, 27, 43, 3, 9, 82, 10};
+    int n = sizeof(a) / sizeof(a[0]), i;
+    mergeSort(a, 0, n - 1);
+    for (i = 0; i < n; i++) printf("%d ", a[i]);
+    return 0;
+}
+```
+
+Dry run for `{38, 27, 43, 3, 9, 82, 10}`
+```text
+split :  [38 27 43 3]           [9 82 10]
+split :  [38 27]   [43 3]       [9 82]   [10]
+split :  [38] [27] [43] [3]     [9] [82] [10]
+merge :  [27 38]   [3 43]       [9 82]   [10]
+merge :  [3 27 38 43]           [9 10 82]
+merge :  [3 9 10 27 38 43 82]
+```
+
+Output
+```text
+3 9 10 27 38 43 82
+```
+
+Complexity
+- Recurrence: `T(n) = 2T(n/2) + n` (two half-size sorts plus a linear merge). It solves to `O(n log n)`: there are `log n` levels and each level does `n` work in total.
+- Time: `O(n log n)` in the best, average and worst case.
+- Extra space: `O(n)` for the temporary arrays.
+
+Points to note
+- Merge sort is stable: `L[i] <= R[j]` takes the left element first on a tie, so equal values keep their order.
+- Use `m = l + (r - l) / 2` instead of `(l + r) / 2` to avoid integer overflow on very large indexes.
+- It is not in-place (needs extra memory), unlike quick sort and heap sort.
+
+## 52. 1.(c) বাবল সর্ট, ইনসারশন সর্ট, মার্জ সর্ট, কুইক সর্টের Worst Case Complexity লিখুন। *[EGCB Sub-Assistant Engineer (ICT) 2022 (ET: BUET)]*
+
+Answer: (Answered in English, as required for IT topics.) Worst-case time complexity: Bubble sort `O(n^2)`, Insertion sort `O(n^2)`, Merge sort `O(n log n)`, Quick sort `O(n^2)`.
+
+| Algorithm | Worst case | When the worst case happens | Extra space |
+|---|---|---|---|
+| Bubble sort | `O(n^2)` | array in reverse order | `O(1)` |
+| Insertion sort | `O(n^2)` | array in reverse order | `O(1)` |
+| Merge sort | `O(n log n)` | every input (always splits in half) | `O(n)` |
+| Quick sort | `O(n^2)` | pivot is always the smallest or largest element (e.g. first-element pivot on a sorted array) | `O(log n)` average, `O(n)` worst |
+
+Why (short derivation)
+
+```
+Bubble sort:    (n-1) + (n-2) + ... + 1 = n(n-1)/2 comparisons  ->  O(n^2)
+
+Insertion sort: element i is shifted past all i earlier elements
+                1 + 2 + ... + (n-1) = n(n-1)/2 shifts          ->  O(n^2)
+
+Merge sort:     T(n) = 2T(n/2) + n
+                log2(n) levels, n work per level              ->  O(n log n)
+
+Quick sort:     bad pivot splits n into (n-1) and 0
+                T(n) = T(n-1) + n = n + (n-1) + ... + 1         ->  O(n^2)
+```
+
+Example: n = 1000
+- `n^2` = 1,000,000 steps (bubble, insertion, worst quick sort).
+- `n log2 n` is about 10,000 steps (merge sort).
+
+Points to note
+- Only merge sort keeps `O(n log n)` in the worst case.
+- Quick sort is `O(n log n)` on average; a random or median-of-three pivot makes the worst case very rare.
+- Bubble sort (with a swapped flag) and insertion sort are `O(n)` in the best case (already sorted input).
+- Bubble, insertion and merge sort are stable; quick sort is not.
+
+## 53. 4(c) For the following values, show step-by-step operations of the quick sort Algorithm. [45, 15, 60, 30, 75, 20] *[47th BCS Computer Science (971) (ET: BPSC)]*
+
+Answer: The sorted array is [15, 20, 30, 45, 60, 75]. Quick sort picks a pivot, puts smaller elements on its left and bigger ones on its right (partition), and then does the same for each side.
+
+Method used here: Lomuto partition with the last element as the pivot.
+- `i` marks the end of the "smaller" part. It starts just before the first index.
+- `j` scans from left to right. If `A[j] <= pivot`, increase `i` and swap `A[i]` with `A[j]`.
+- At the end, swap the pivot with `A[i+1]`. The pivot is now in its final place.
+
+Pass 1: whole array, index 0 to 5, pivot = 20
+```
+Start           : [45, 15, 60, 30, 75, 20]      i = -1
+j=0  45 <= 20 ? No
+j=1  15 <= 20 ? Yes  i=0, swap A[0], A[1]  ->  [15, 45, 60, 30, 75, 20]
+j=2  60 <= 20 ? No
+j=3  30 <= 20 ? No
+j=4  75 <= 20 ? No
+Swap pivot with A[1]                       ->  [15, (20), 60, 30, 75, 45]
+```
+- 20 is fixed at index 1. Left part: [15]. Right part: [60, 30, 75, 45].
+- The left part has one element, so it is already sorted.
+
+Pass 2: right part, index 2 to 5, pivot = 45
+```
+Start           : [60, 30, 75, 45]              i = 1
+j=2  60 <= 45 ? No
+j=3  30 <= 45 ? Yes  i=2, swap A[2], A[3]  ->  [30, 60, 75, 45]
+j=4  75 <= 45 ? No
+Swap pivot with A[3]                       ->  [30, (45), 75, 60]
+Whole array     : [15, 20, 30, 45, 75, 60]
+```
+- 45 is fixed at index 3. Left part: [30] (sorted). Right part: [75, 60].
+
+Pass 3: index 4 to 5, pivot = 60
+```
+Start           : [75, 60]                      i = 3
+j=4  75 <= 60 ? No
+Swap pivot with A[4]                       ->  [(60), 75]
+Whole array     : [15, 20, 30, 45, 60, 75]
+```
+- 60 is fixed at index 4. [75] is a single element, so the sorting is finished.
+
+Recursion tree
+```
+        [45, 15, 60, 30, 75, 20]   pivot 20
+          /                 \
+       [15]        [60, 30, 75, 45]   pivot 45
+                      /        \
+                   [30]     [75, 60]   pivot 60
+                                 \
+                                 [75]
+```
+
+Summary
+
+| Pass | Pivot | Array after the pass |
+|---|---|---|
+| Start | - | 45, 15, 60, 30, 75, 20 |
+| 1 | 20 | 15, 20, 60, 30, 75, 45 |
+| 2 | 45 | 15, 20, 30, 45, 75, 60 |
+| 3 | 60 | 15, 20, 30, 45, 60, 75 |
+
+Points to note
+- The question does not fix the pivot. With the first element (45) as pivot the middle steps change, but the final result is the same. Write clearly which pivot you use.
+- Time: O(n log n) in the best and average case, O(n²) in the worst case (very unbalanced partitions).
+- Quick sort works in place; it needs only the recursion stack as extra space.
+
+# Graph Algorithms (Shortest Path & Minimum Spanning Tree) (22)
 
 ## 1. Which algorithm is used to find the shortest path from a single source vertex to all other vertices in a weighted graph? Which algorithm is used to find the shortest path in a graph containing negative edge weights? *[BUET Msc 03.10.2026 CMPCT 1465 (ET: BUET)]*
 
@@ -2767,540 +2939,451 @@ Answer: The cost values were not printed with the question, so these costs are a
     Final answer
     - Average cost of transmitting power from S1 to the other four substations = `5.75` units.
 
-# Algorithm Analysis & Asymptotic Complexity (15)
+## 17. 1(b)How can a graph be represented? Explain Prim's algorithm with an example. 4+4 = 8 *[BPSC (Ministry) Assistant Maintenance Engineer 2022 (ET: BPSC)]*
 
-## 1. What is a parameterized algorithm, and how does it improve code reusability and efficiency? *[BUET Msc 03.10.2026 CMPCT 1465 (ET: BUET)]*
+Answer: A graph is stored in memory mainly as an adjacency matrix or an adjacency list (an edge list is a third, simpler way). Prim's algorithm is a greedy algorithm that builds a minimum spanning tree (MST) by starting from one vertex and adding, again and again, the cheapest edge that joins the tree to a new vertex.
 
-    Answer: The term has **two distinct meanings**, and the one intended depends on whether the question is about software engineering or about complexity theory. Both are given below.
+Part 1: How a graph can be represented
 
-    Meaning 1 — programming: an algorithm written with parameters instead of hard-coded values
-    - The algorithm takes the data, the size, the **data type**, or even the **comparison rule** as a parameter, so that **one** implementation serves many situations.
-    ```cpp
-    template <typename T>
-    T myMax(T x, T y) { return (x > y) ? x : y; }
-
-    myMax<int>(3, 7);          // 7
-    myMax<double>(3.5, 7.5);   // 7.5
-    myMax<string>("a", "b");   // "b"
-    ```
-    - A stronger example — passing the **rule** as a parameter:
-    ```cpp
-    sort(v.begin(), v.end());                              // ascending
-    sort(v.begin(), v.end(), greater<int>());              // descending
-    sort(v.begin(), v.end(), byLastName);                  // custom order
-    // ONE sort algorithm, three different behaviours
-    ```
-
-    How it improves **reusability**
-    - **Write once, use for any type or size** — int, double, string, or a user-defined class.
-    - **No copy-paste duplicates.** Three near-identical functions mean three places for a bug to hide and three places to fix it; one parameterised function means one.
-    - **Open to extension** — a new behaviour is added by passing a new comparator, without editing the algorithm at all.
-    - It is the basis of every standard library: the C++ **STL**, Java **Generics**, Python's duck typing.
-
-    How it improves **efficiency**
-    - **Tuning one general version improves every call site** at once.
-    - **No run-time cost.** The compiler generates a separate specialised version for each type used (`myMax<int>`, `myMax<double>`) — this is compile-time **monomorphisation**, so the generic version is as fast as a hand-written one.
-    - **Type safe**, unlike the old C alternatives of `void*` pointers (which need casts and lose checking) or macros (which have no type checking at all).
-    - Passing the right parameters avoids unnecessary work — for example a comparator that stops early, or a size hint that avoids repeated reallocation.
-
-    Meaning 2 — complexity theory: a **fixed-parameter tractable (FPT)** algorithm
-    - A different and equally standard use of the term. An algorithm is **parameterized** when its running time is measured against **both** the input size `n` **and** a separate small parameter `k`:
-    $$T(n) = f(k) \times n^{O(1)}$$
-    - The exponential blow-up is confined to **`k` alone**, not to `n`. So if `k` is small, the problem is practical even though it is NP-hard in general.
-    - Classic example: **Vertex Cover** is NP-hard, but there is an algorithm running in `O(2^k · n)` — fast whenever the cover size `k` is small, however large the graph is.
-    - Other examples: `k`-path, feedback vertex set, and treewidth-based algorithms.
-
-    Points to note
-    - For an exam question phrased around **"code reusability"**, meaning 1 is clearly the one wanted — generics and templates. Mention meaning 2 in one line to show you know both.
-    - The underlying idea is the same in both: **move what varies into a parameter**, so the core algorithm stays one piece of code with one well-understood cost.
-
-## 2. Analyze the time and space complexity of the following code:
-```python
-for i in N:
-    for j in M:
+A graph `G = (V, E)` has a set of vertices `V` and a set of edges `E`. To work with it in a program, we must store it in memory. We use this small weighted, undirected graph as the example for both parts.
 
 ```
-*[DPDC Junior Assistant Manager (JAM) 27.06.2025 CMPCT 1440 (ET: BUET)]*
-
-   Answer: The code is two **nested** loops: the outer loop runs `N` times and, for **every one** of those turns, the inner loop runs `M` times from the beginning.
-
-   Time complexity
-   ```
-   outer loop  : N iterations
-   inner loop  : M iterations, for EACH outer iteration
-   total body  : N x M executions
-   ```
-   - **Time complexity = `O(N × M)`.**
-   - If both collections hold the same `n` items, this becomes **`O(n²)`** — the classic quadratic case.
-
-   The rules used
-
-| Structure | Rule | Result |
-|---|---|---|
-| **Nested** loops | **multiply** the counts | `O(N × M)` |
-| **Consecutive** (one after the other) loops | **add** the counts | `O(N + M)` |
-| Loop that **halves** the range each time | logarithmic | `O(log n)` |
-| Loop inside a loop inside a loop | multiply three times | `O(n³)` |
-
-   - Note the difference this makes:
-   ```
-   for i in N:          for i in N:
-       for j in M:          ...
-           ...          for j in M:      -> O(N + M), NOT O(N x M)
-   ```
-
-   Space complexity
-   - Only the two loop counters `i` and `j` are stored, and neither grows with the input size.
-   - **Space complexity = `O(1)`** — constant.
-   - The input collections themselves are **not** counted; space complexity measures the **auxiliary** memory the algorithm adds.
-   - If the loop body stored one result per pair — for example filling an `N × M` matrix — the space would rise to **`O(N × M)`**.
-
-   Points to note
-   - `O(N × M)` is the honest answer when `N` and `M` are **independent**. Writing `O(n²)` is correct only if they are the same size; say which assumption you are making.
-   - The **loop body matters.** The analysis above assumes the body is `O(1)`. If the body itself costs `O(k)`, the total becomes `O(N × M × k)`.
-   - For `N = M = 1000` the body runs **1,000,000** times — which is why quadratic algorithms stop being usable at surprisingly small sizes.
-
-## 3. What is complexity of Algorithm? Categorize complexity of Algorihm. *[BKSP Assistant Programmer 13.07.2024 CMPCT 1458 (ET: N/A)]*
-
-Answer: Complexity of an algorithm is a measure of the resources it needs — how much time it takes and how much memory it uses — written as a function of the input size `n`.
-
-   Two main kinds
-   - Time complexity — how the running time grows as `n` grows.
-   - Space complexity — how much extra memory is needed as `n` grows.
-
-   Categorised by case
-   - Best case (Big Omega, Ω) — the minimum work, on the most favourable input.
-   - Average case (Big Theta, Θ) — the expected work over typical inputs.
-   - Worst case (Big O) — the maximum work. This is the one usually quoted, because it gives a guarantee.
-
-   Categorised by growth rate, from fastest to slowest
-
-   | Notation | Name | Example |
-   |---|---|---|
-   | O(1) | Constant | Array index access |
-   | O(log n) | Logarithmic | Binary search |
-   | O(n) | Linear | Linear search |
-   | O(n log n) | Linearithmic | Merge sort, heap sort |
-   | O(n²) | Quadratic | Bubble sort, selection sort |
-   | O(n³) | Cubic | Naive matrix multiplication |
-   | O(2ⁿ) | Exponential | Naive recursive Fibonacci |
-   | O(n!) | Factorial | Brute-force travelling salesman |
-
-   How growth rates compare
-   ![Common complexity curves plotted against input size: constant, logarithmic, linear, linearithmic, quadratic and exponential, in increasing order of growth](images/big-o-notation-gfg.png)
-
-   *The order that matters: **O(1) < O(log n) < O(n) < O(n log n) < O(n²) < O(2ⁿ) < O(n!)**. The gap is not academic — at n = 10⁶, an O(n log n) algorithm finishes while an O(n²) one is still running days later. (Diagram: GeeksforGeeks, "Big O Notation Tutorial".)*
-
-## 4. (ক) Algorithm-এর Computational Complexity এর সংজ্ঞা লিখুন। *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
-
-Answer: (Answered in English, as required for IT topics.)
-
-   Definition
-   - The **computational complexity** of an algorithm is the amount of **resources — time and memory — that it needs, expressed as a function of the input size `n`**.
-   - It answers *"how does the cost **grow** when the input grows?"*, **not** *"how many seconds does it take on this machine?"*
-
-   Why it is defined that way
-   - Measuring actual seconds is useless for comparing algorithms: the answer would change with the **machine**, the **compiler**, the **language**, and even what else the computer is doing at the time.
-   - Complexity deliberately **ignores all of those**, so the measure is the same everywhere and for all time. This is called **asymptotic analysis**.
-   - The classic illustration: linear search on a fast machine may beat binary search on a slow one for small `n` — but past a crossover point binary search wins **on the slower machine**, and keeps winning for ever after. Only the growth rate matters in the end.
-
-   The two kinds
-
-| | What it counts |
-|---|---|
-| **Time complexity** | the number of **basic operations** — comparisons, assignments, arithmetic — as a function of `n` |
-| **Space complexity** | the **extra memory** used beyond the input itself |
-
-   The notations
-
-| Notation | Meaning | Reads as |
-|---|---|---|
-| **`O(f(n))`** | **upper** bound — it is never worse than this | "at most" — the worst case |
-| **`Ω(f(n))`** | **lower** bound — it is never better than this | "at least" — the best case |
-| **`Θ(f(n))`** | **tight** bound — upper and lower are the same | "exactly this order" |
-
-   The three cases
-   - **Best case** — the most favourable input (linear search: the target is first).
-   - **Average case** — the expected cost over all inputs.
-   - **Worst case** — the least favourable input (linear search: the target is absent). **This is the one normally quoted**, because it is the guarantee.
-
-   Common growth rates, best to worst
-   ```
-   O(1) < O(log n) < O(n) < O(n log n) < O(n^2) < O(n^3) < O(2^n) < O(n!)
-   ```
-
-   Example
-   - **Linear search** on `n` elements makes at most `n` comparisons and stores nothing extra → **time `O(n)`, space `O(1)`**.
-   - **Binary search** halves the range each step → **time `O(log n)`, space `O(1)`**.
-
-   Points to note
-   - Constants and lower-order terms are dropped: `3n² + 5n + 100` is simply `O(n²)`, because for large `n` the `n²` term dominates everything else.
-   - The limitation worth stating: asymptotic analysis **ignores constant factors**, so two `O(n log n)` algorithms can differ several-fold in real speed — which is exactly why quick sort beats merge sort in practice.
-
-## 5. Including Time and Space complexity.... *[RAKUB Assistant Network System Engineer 03.11.2023 CMPCT 553 (ET: BIBM)]*
-
-Answer: The question is `incomplete` — the algorithm whose complexity was to be analysed was cut off. The framework for stating time and space complexity, with standard results, is given below.
-
-   ```
-      TIME complexity  : how the number of basic OPERATIONS grows with n
-      SPACE complexity : EXTRA (auxiliary) memory needed, beyond the input
-   ```
-
-   Asymptotic notations: `O` upper bound (worst case), `Ω` lower bound (best case), `Θ` tight bound.
-
-   Order of growth, best to worst:
-   ```
-      O(1) < O(log n) < O(n) < O(n log n) < O(n^2) < O(n^3) < O(2^n) < O(n!)
-   ```
-
-   Sorting algorithms — common example
-   ```
-      Algorithm       Best        Average     Worst       Space     Stable
-      Bubble sort     O(n)        O(n^2)      O(n^2)      O(1)      Yes
-      Insertion sort  O(n)        O(n^2)      O(n^2)      O(1)      Yes
-      Merge sort      O(n log n)  O(n log n)  O(n log n)  O(n)      Yes
-      Quick sort      O(n log n)  O(n log n)  O(n^2)      O(log n)  No
-      Heap sort       O(n log n)  O(n log n)  O(n log n)  O(1)      No
-   ```
-   - Searching: linear search O(n); binary search O(log n) on a sorted array; hashing O(1) average.
-
-   How to derive a complexity
-   ```
-      1. Count the BASIC OPERATIONS as a function of n.
-      2. Drop constants and lower-order terms: 3n^2+5n+100 -> O(n^2)
-      3. Nested loops MULTIPLY; sequential loops ADD (keep the larger).
-      4. For a recurrence use the MASTER THEOREM, e.g.
-         Merge sort: T(n) = 2T(n/2) + O(n) -> O(n log n)
-   ```
-   - Space-time trade-off: `hashing` gives O(1) lookup at O(n) space; `dynamic programming` beats plain recursion by storing sub-results.
-
-## 6. What is complexity? Find the Complexity from code and explain. *[NPCBL Executive Trainee (Software) 26.05.2023 CMPCT 501 (ET: IBA)]*
-
-Answer: Complexity measures how the time and memory used by an algorithm grow with the input size `n`. The code fragment was not printed with the question, so the standard cases are worked out below.
-
-   Rules used
-   - A loop running `n` times costs `O(n)`.
-   - Nested loops multiply; consecutive loops add.
-   - A loop whose variable is halved or doubled each turn costs `O(log n)`.
-   - Only the fastest-growing term is kept, and constants are dropped.
-
-   Case 1 — single loop
-   ```c
-   for (i = 0; i < n; i++)
-       sum = sum + i;
-   ```
-   - The loop runs `n` times, each turn doing constant work → `O(n)`.
-
-   Case 2 — nested loop
-   ```c
-   for (i = 0; i < n; i++)
-       for (j = 0; j < n; j++)
-           count++;
-   ```
-   - Inner loop runs `n` times for each of the `n` outer turns → `n × n` = `O(n²)`.
-
-   Case 3 — halving loop
-   ```c
-   for (i = 1; i < n; i = i * 2)
-       printf("%d", i);
-   ```
-   - `i` takes values 1, 2, 4, 8, ... so the loop runs `log₂ n` times → `O(log n)`.
-
-   Case 4 — consecutive loops
-   ```c
-   for (i = 0; i < n; i++) a[i] = i;
-   for (j = 0; j < n; j++) b[j] = j;
-   ```
-   - `O(n) + O(n) = O(2n) = O(n)`, because constants are dropped.
-
-   - Space complexity in all four cases is `O(1)`, since only a few counter variables are used.
-
-## 7. What is Big O and Big Omega? *[Bangladesh Livestock Research Institute Assistant Maintenance Engineer 20.05.2023 CMPCT 498 (ET: N/A)]*
-
-Answer: Big O and Big Omega are asymptotic notations. They describe how the running time of an algorithm grows, one from above and one from below.
-
-   Big O (upper bound)
-   - `f(n) = O(g(n))` if there are positive constants `c` and `n₀` such that `0 ≤ f(n) ≤ c·g(n)` for all `n ≥ n₀`.
-   - It says the algorithm will never be slower than this, so it describes the worst case.
-   - It is the notation used most often, because it gives a guarantee.
-   - Example: linear search is `O(n)`; bubble sort is `O(n²)`.
-
-   Big Omega (lower bound)
-   - `f(n) = Ω(g(n))` if there are positive constants `c` and `n₀` such that `0 ≤ c·g(n) ≤ f(n)` for all `n ≥ n₀`.
-   - It says the algorithm will never be faster than this, so it describes the best case.
-   - Example: linear search is `Ω(1)` — the target may be the first element.
-
-   - The third notation, Big Theta `Θ`, holds when both bounds are the same: `0 ≤ c₁·g(n) ≤ f(n) ≤ c₂·g(n)`. Merge sort is `Θ(n log n)` because its best and worst cases are equal.
-
-   What the notations bound
-   ![Asymptotic notations plotted as curves: Big O as an upper bound above the function, Big Omega as a lower bound below it, and Theta as a tight bound sandwiching it](images/asymptotic-notation-gfg.png)
-
-   ***Big O** is the **upper** bound — "no worse than". **Big Omega** is the **lower** bound — "at least this much". **Theta** is both at once, the tight bound. Exam answers quote O because the worst case is what must be guaranteed. (Diagram: GeeksforGeeks, "Asymptotic Notation and Analysis".)*
-
-## 8. (খ) অ্যালগরিদমের complexity বলতে কী বোঝায়? কয়েকটি Sorting algorithm এর complexity উল্লেখ করুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 606 (ET: N/A)]*
-
-Answer: Complexity of an algorithm means the amount of time and memory it needs, written as a function of the input size `n`. It is a way to compare algorithms without depending on any particular computer.
-
-   - Time complexity — growth of the number of basic operations.
-   - Space complexity — growth of the extra memory used.
-   - Written with `O` (worst case), `Ω` (best case) and `Θ` (tight bound).
-
-   Complexity of common sorting algorithms
-
-   | Algorithm | Best | Average | Worst | Space | Stable |
-   |---|---|---|---|---|---|
-   | Bubble sort | O(n) | O(n²) | O(n²) | O(1) | Yes |
-   | Selection sort | O(n²) | O(n²) | O(n²) | O(1) | No |
-   | Insertion sort | O(n) | O(n²) | O(n²) | O(1) | Yes |
-   | Merge sort | O(n log n) | O(n log n) | O(n log n) | O(n) | Yes |
-   | Quick sort | O(n log n) | O(n log n) | O(n²) | O(log n) | No |
-   | Heap sort | O(n log n) | O(n log n) | O(n log n) | O(1) | No |
-
-   - Bubble sort and insertion sort reach `O(n)` in the best case only because they stop early on already sorted data.
-
-   জটিলতার শ্রেণিবিন্যাস
-   ![Growth-rate curves for constant, logarithmic, linear, linearithmic, quadratic and exponential complexity](images/big-o-notation-gfg.png)
-
-   *সাজানোর অ্যালগরিদমগুলোর তুলনা: Bubble/Selection/Insertion — **O(n²)**; Merge/Heap — **O(n log n)** সব ক্ষেত্রেই; Quick — গড়ে **O(n log n)**, worst **O(n²)**; Counting/Radix — **O(n + k)** ধরনের, তবে শর্তসাপেক্ষ। (Diagram: GeeksforGeeks, "Big O Notation Tutorial".)*
-
-## 9. Recurrence equation of binary search and solve it. *[Petrobangla Assistant Manager (IT) 16.09.2022 CMPCT 714 (ET: BUET)]*
-
-Answer:
-
-   Step 1 - form the recurrence
-   - Binary search compares the target with the middle element, which costs constant time `O(1)`.
-   - It then continues on only one half of the array, of size `n/2`.
-   - Recurrence: `T(n) = T(n/2) + c`, with base case `T(1) = c`.
-
-   Step 2 - solve by the iteration (substitution) method
-   - `T(n) = T(n/2) + c`
-   - `= [T(n/4) + c] + c = T(n/4) + 2c`
-   - `= [T(n/8) + c] + 2c = T(n/8) + 3c`
-   - After `k` steps: `T(n) = T(n/2^k) + k·c`
-
-   Step 3 - find where the recursion stops
-   - Recursion ends when `n/2^k = 1`, that is `2^k = n`, so `k = log₂ n`.
-
-   Step 4 - substitute k back
-   - `T(n) = T(1) + c·log₂ n`
-   - `= c + c·log₂ n`
-   - `= O(log n)`
-
-   Cross-check with the Master Theorem
-   - Form `T(n) = aT(n/b) + f(n)` with `a = 1, b = 2, f(n) = O(1)`.
-   - `n^(log_b a) = n^(log₂ 1) = n⁰ = 1`, which equals `f(n)`, so Case 2 applies.
-   - Result: `T(n) = Θ(n⁰ · log n) = Θ(log n)`. Both methods agree.
-
-## 10. Find out Best case, Worst case complexity of Binary search, Quick sort, Depth First Search. *[RPGCL Assistant Manager (ICT) 2022 CMPCT 653 (ET: BUET)]*
-
-Answer:
-
-   | Algorithm | Best case | Worst case | Space |
-   |---|---|---|---|
-   | Binary search | O(1) | O(log n) | O(1) iterative, O(log n) recursive |
-   | Quick sort | O(n log n) | O(n²) | O(log n) average, O(n) worst |
-   | Depth First Search | O(V + E) | O(V + E) | O(V) |
-
-   Binary search
-   - Best case `O(1)` — the target happens to be the middle element on the first comparison.
-   - Worst case `O(log n)` — the target sits at an end or is absent, so the array is halved `log₂ n` times.
-
-   Quick sort
-   - Best case `O(n log n)` — every pivot splits the array into two equal halves.
-   - Worst case `O(n²)` — every pivot is the smallest or largest element, which happens on already sorted data with a first-element pivot.
-
-   Depth First Search
-   - Both cases are `O(V + E)`, because DFS visits every vertex once and looks at every edge once, whatever the shape of the graph.
-   - With an adjacency matrix instead of a list, it becomes `O(V²)`.
-
-   The complexity table in picture form
-   ![Asymptotic notation curves showing upper, lower and tight bounds on a function's growth](images/asymptotic-notation-gfg.png)
-
-   *Binary search O(log n) / O(log n); quick sort O(n log n) average, O(n²) worst; DFS O(V + E) in every case because it touches each vertex and edge once. (Diagram: GeeksforGeeks, "Asymptotic Notation and Analysis".)*
-
-## 11. Data structure: Complexity O(N^2). [Full question collect সম্ভব হয় নি] *[RAKUB Programmer (PO) 12.10.2021 CMPCT 853 (ET: N/A)]*
-
-Answer: The question is `incomplete` — the paper records that the full question could not be collected. It concerns operations of complexity `O(N^2)`, covered below.
-
-    What it means: `Quadratic` growth — doubling the input makes the work four times greater. Practical limit is roughly N = 10,000.
-
-    Where it comes from — nested loops, each running N times:
-    ```java
-       for (i = 0; i < n; i++)
-           for (j = 0; j < n; j++)
-               // O(1) work                          ->  O(n^2)
-    ```
-    A triangular nested loop (`for j = i to n`) is still O(n^2) — half the work, same order, since constants are dropped.
-
-    Common O(N^2) cases
-    ```
-       Bubble / Selection sort         : O(n^2) always
-       Insertion sort                  : O(n^2) worst, O(n) nearly sorted
-       Quick sort                      : O(n^2) worst case (bad pivot)
-       Matrix add / transpose (n x n)  : O(n^2)
-       BFS/DFS/Dijkstra with adjacency MATRIX : O(V^2)
-       Comparing all pairs of elements : O(n^2) pairs
-    ```
-
-    How it is usually improved
-    ```
-       Problem              O(n^2) way          Better way
-       Sorting               Bubble/selection    Merge/heap sort : O(n log n)
-       Finding duplicates    Compare every pair  Hash set        : O(n)
-       Two-sum               Try every pair      Hash map        : O(n)
-       Graph traversal       Adjacency matrix    Adjacency list  : O(V+E)
-    ```
-    - Trade-off is `space for time`: a hash set costs O(n) extra memory but cuts duplicate-checking from O(n²) to O(n).
-    - Examiners look for: O(n²) is fine for small n but unacceptable for large n; standard cures are sorting first, hashing, DP, or a better data structure.
-
-## 12. Solve the recurrence relation: T(n) = 3T(n-1) + 2, T(1) = 1. *[BPSC Assistant Programmer (Ministry of Health) 2021 CMPCT 915 (ET: N/A)]*
-
-Answer: This is a subtract-and-conquer recurrence, so the Master Theorem does not apply. It is solved by iteration (repeated substitution).
-
-    Step 1 - expand the relation
-    - `T(n) = 3T(n-1) + 2`
-    - `= 3[3T(n-2) + 2] + 2 = 3²T(n-2) + 3·2 + 2`
-    - `= 3²[3T(n-3) + 2] + 3·2 + 2 = 3³T(n-3) + 3²·2 + 3·2 + 2`
-
-    Step 2 - write the general pattern after k steps
-    - `T(n) = 3^k · T(n-k) + 2·(3^(k-1) + 3^(k-2) + ... + 3 + 1)`
-
-    Step 3 - stop at the base case
-    - The base case `T(1)` is reached when `n - k = 1`, so `k = n - 1`.
-    - `T(n) = 3^(n-1) · T(1) + 2·(3^(n-2) + 3^(n-3) + ... + 1)`
-
-    Step 4 - sum the geometric series
-    - The series `1 + 3 + 3² + ... + 3^(n-2)` has `n-1` terms with ratio 3.
-    - Sum `= (3^(n-1) - 1) / (3 - 1) = (3^(n-1) - 1) / 2`
-
-    Step 5 - substitute and simplify
-    - `T(n) = 3^(n-1) · 1 + 2 · (3^(n-1) - 1)/2`
-    - `= 3^(n-1) + 3^(n-1) - 1`
-    - `= 2 · 3^(n-1) - 1`
-
-    Verification
-    - `T(1) = 2·3⁰ - 1 = 2 - 1 = 1` ✓
-    - `T(2) = 3(1) + 2 = 5`, formula gives `2·3 - 1 = 5` ✓
-    - `T(3) = 3(5) + 2 = 17`, formula gives `2·9 - 1 = 17` ✓
-
-    Final answer
-    - `T(n) = 2 · 3^(n-1) - 1`, which is `O(3ⁿ)` — exponential growth.
-
-## 13. There are no well-defined standards for writing algorithms. Efficiency of an algorithm depends on several factors. Similarly, complexity of an algorithm also depends of several factors. Describe the algorithm complexity factors. *[Sonali & Janata Bank Officer (IT) 2020 CMPCT 983-984 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
-
-Answer: The complexity of an algorithm is decided by several factors, some belonging to the algorithm itself and some to the environment it runs in.
-
-    (a) Input size (n)
-    - The main factor. Complexity is always written as a function of `n`, because cost grows with the amount of data.
-
-    (b) Nature of the input
-    - Already sorted, reverse sorted or random data can change the case. Quick sort is `O(n log n)` on random data but `O(n²)` on sorted data.
-
-    (c) Number of basic operations
-    - Comparisons, assignments, arithmetic operations and swaps are counted. Loops multiply this count.
-
-    (d) Loop and recursion structure
-    - A single loop gives `O(n)`, nested loops give `O(n²)`, and a halving loop gives `O(log n)`. Recursion depth adds stack cost.
-
-    (e) Data structure used
-    - The same operation costs differently in different structures. Searching is `O(n)` in an array, `O(log n)` in a balanced BST and `O(1)` on average in a hash table.
-
-    (f) Memory and space needs
-    - Extra arrays, recursion stack and auxiliary structures decide the space complexity.
-
-    (g) Environment factors
-    - Processor speed, memory size, cache behaviour, compiler quality and programming language all change the actual running time — but not the asymptotic complexity, which is why they are ignored in `O` notation.
-
-   What "efficiency" means
-   ![An algorithm shown as a finite sequence of well-defined steps transforming an input into an output](images/what-is-algorithm-gfg.webp)
-
-   *An algorithm must be **finite, definite, have input and output, and be effective**. Efficiency is then measured in two currencies — **time** (how many basic operations) and **space** (how much extra memory) — both expressed as a function of the input size n. (Diagram: GeeksforGeeks, "Introduction to Algorithms".)*
-
-## 14. Write an algorithm which complexity is O(logn). *[DESCO Sub-Assistant Engineer (CSE) 2019 CMPCT 1122 (ET: BUET)]*
-
-Answer: Binary search runs in `O(log n)`, because each comparison discards half of the remaining elements.
-
-    ```
-    BinarySearch(A, n, target)
-      low = 0
-      high = n - 1
-      while low <= high
-          mid = low + (high - low) / 2
-          if A[mid] == target
-              return mid
-          else if A[mid] < target
-              low = mid + 1
-          else
-              high = mid - 1
-      return -1
-    ```
-
-    Why it is O(log n)
-    - Search space goes `n → n/2 → n/4 → ... → 1`.
-    - After `k` steps the size is `n / 2^k`. Setting `n / 2^k = 1` gives `k = log₂ n`.
-    - So the loop runs at most `log₂ n` times → `O(log n)`.
-
-    A second example — a loop that doubles its counter
-    ```c
-    for (i = 1; i < n; i = i * 2)
-        printf("%d ", i);
-    ```
-    - `i` takes 1, 2, 4, 8, ... and stops past `n`, so it runs `log₂ n` times → `O(log n)`.
-
-    - Other `O(log n)` operations: search, insert and delete in a balanced BST or AVL tree, and heap insertion.
-
-## 15. Find time and space complexity like below pseudo code. *[Bangladesh Bank Assistant Programmer 2016 CMPCT 1266 (ET: N/A)]*
-```c
-for(i=0; i<n;i++)
-for(j=0; j<n;j++)
-for(k=0; k<n;k++)
-count++;
+        2        3
+    A ----- B ----- C
+    |     / |       |
+   6|   8/  |5      |7
+    |   /   |       |
+    D ----- E -------
+        9
 ```
 
-    Answer: There are **three** loops, each nested inside the previous one, and each runs `n` times.
+Edges: `A-B 2, A-D 6, B-C 3, B-D 8, B-E 5, C-E 7, D-E 9` (5 vertices, 7 edges).
 
-    Time complexity
-    ```
-    outer loop i : runs n times
-    middle loop j: runs n times for EACH i          -> n x n
-    inner loop k : runs n times for EACH j          -> n x n x n
-    ```
-    - Total executions of `count++` = **`n³`**.
-    - **Time complexity = `O(n³)` — cubic.**
+(a) Adjacency matrix
 
-    Written as a sum
-    $$\sum_{i=0}^{n-1}\ \sum_{j=0}^{n-1}\ \sum_{k=0}^{n-1} 1 \;=\; n \times n \times n \;=\; n^3$$
+A `V × V` table. The cell `M[i][j]` holds the weight of edge `i-j` (or 1 for an unweighted graph). It holds 0 when there is no edge.
 
-    Space complexity
-    - Only four variables are stored: the counters `i`, `j`, `k` and the accumulator `count`.
-    - **None of them grows with `n`.**
-    - **Space complexity = `O(1)` — constant.**
+|   | A | B | C | D | E |
+|---|---|---|---|---|---|
+| A | 0 | 2 | 0 | 6 | 0 |
+| B | 2 | 0 | 3 | 8 | 5 |
+| C | 0 | 3 | 0 | 0 | 7 |
+| D | 6 | 8 | 0 | 0 | 9 |
+| E | 0 | 5 | 7 | 9 | 0 |
 
-    The rule confirmed
-    - **Nested loops multiply their counts.** `k` levels of nesting, each running `n` times, give **`O(n^k)`**.
+- Space is `O(V²)`, even when the graph has very few edges.
+- Checking "is there an edge u-v?" takes `O(1)` time.
+- For an undirected graph the matrix is symmetric (`M[i][j] = M[j][i]`).
+- Good for dense graphs (many edges).
 
-| Code shape | Complexity |
+(b) Adjacency list
+
+An array of `V` lists. List `i` holds every neighbour of vertex `i`, with the edge weight.
+
+```
+A -> B(2), D(6)
+B -> A(2), C(3), D(8), E(5)
+C -> B(3), E(7)
+D -> A(6), B(8), E(9)
+E -> B(5), C(7), D(9)
+```
+
+- Space is `O(V + E)`, so a sparse graph (few edges) costs little memory.
+- Checking one edge takes `O(degree)` time, but visiting all neighbours of a vertex is fast.
+- In an undirected graph each edge appears twice (once in each end's list).
+
+(c) Edge list
+
+Just a list of `(u, v, weight)` triples, as written above. Space is `O(E)`. Kruskal's algorithm uses it because it only needs to sort the edges.
+
+![A small graph stored as an adjacency matrix, a V by V grid where a one marks that two vertices are joined by an edge](images/graph-representation-gfg.webp)
+
+*Adjacency matrix: a V × V grid. Edge lookup is O(1), but space is O(V²).*
+
+![The same graph stored as an adjacency list, where every vertex keeps a list of the vertices it is connected to](images/graph-adj-list-gfg.webp)
+
+*Adjacency list: one list per vertex. Space is O(V + E), the usual choice for sparse graphs.*
+
+| Point | Adjacency matrix | Adjacency list |
+|---|---|---|
+| Space | `O(V²)` | `O(V + E)` |
+| Is edge u-v present? | `O(1)` | `O(degree of u)` |
+| Visit all neighbours of u | `O(V)` | `O(degree of u)` |
+| Best for | Dense graphs | Sparse graphs |
+
+Part 2: Prim's algorithm
+
+A spanning tree of a connected graph is a tree that touches every vertex and has exactly `V − 1` edges. A minimum spanning tree (MST) is the spanning tree whose total edge weight is the smallest.
+
+Prim's algorithm finds the MST with a greedy rule. In simple words: grow one tree, one vertex at a time, and always take the cheapest edge that leaves the tree.
+
+Steps of Prim's algorithm
+- Step 1: Pick any start vertex and put it in the tree. The tree has no edges yet.
+- Step 2: Look at all edges that join a vertex inside the tree to a vertex outside it.
+- Step 3: Pick the edge with the smallest weight. Add that edge and its outside vertex to the tree.
+- Step 4: Repeat Steps 2 and 3 until every vertex is in the tree (the tree then has `V − 1` edges).
+
+Because we only pick edges that go to a new vertex, the tree never forms a cycle.
+
+Pseudocode
+```
+PRIM(G, start)
+    inTree = {start}
+    MST = {}
+    while inTree does not hold all vertices:
+        (u, v) = cheapest edge with u in inTree and v not in inTree
+        MST = MST + {(u, v)}
+        inTree = inTree + {v}
+    return MST
+```
+
+Example (the same graph, start at A)
+
+| Step | Vertices in tree | Edges leaving the tree (weight) | Cheapest edge chosen | Vertex added |
+|---|---|---|---|---|
+| 1 | A | A-B 2, A-D 6 | A-B (2) | B |
+| 2 | A, B | A-D 6, B-C 3, B-D 8, B-E 5 | B-C (3) | C |
+| 3 | A, B, C | A-D 6, B-D 8, B-E 5, C-E 7 | B-E (5) | E |
+| 4 | A, B, C, E | A-D 6, B-D 8, E-D 9 | A-D (6) | D |
+
+All 5 vertices are now in the tree, so we stop.
+
+```
+        2        3
+    A ----- B ----- C
+    |       |
+   6|       |5
+    |       |
+    D       E
+```
+
+Final answer:
+- MST edges: `A-B (2), B-C (3), B-E (5), A-D (6)`
+- Total cost = `2 + 3 + 5 + 6 = 16`
+- The MST has `V − 1 = 5 − 1 = 4` edges.
+
+Time complexity
+
+| How the cheapest edge is found | Time |
 |---|---|
-| one loop to `n` | `O(n)` |
-| two nested loops to `n` | `O(n²)` |
-| **three nested loops to `n`** | **`O(n³)`** |
-| three **consecutive** loops to `n` | `O(n)` — they **add**, not multiply |
+| Adjacency matrix + simple linear search | `O(V²)` |
+| Adjacency list + binary heap (priority queue) | `O(E log V)` |
+| Adjacency list + Fibonacci heap | `O(E + V log V)` |
 
-    How fast cubic becomes impractical
+So the graph representation from Part 1 directly decides how fast Prim's algorithm runs. The matrix version is fine for dense graphs. The heap version is better for sparse graphs.
 
-| n | `count++` executions |
-|---|---|
-| 10 | 1,000 |
-| 100 | 1,000,000 |
-| 1,000 | 1,000,000,000 |
-| 10,000 | 10¹² — hours of computation |
+Points to note
+- Prim's algorithm grows a single connected tree. Kruskal's algorithm instead sorts all edges and joins separate pieces (a forest).
+- Prim works on a connected, weighted, undirected graph. On a disconnected graph it gives only the MST of the start vertex's component.
+- The start vertex does not change the total MST cost.
+- Common mistake: picking the cheapest edge in the whole graph at each step. That is Kruskal's rule. Prim only looks at edges that leave the current tree.
+- Uses: designing cable, road, power and computer networks at the lowest cost.
 
-    Points to note
-    - Watch the **loop bounds**. If the inner loops started at `i` and `j` instead of 0, the count would be `n(n+1)(n+2)/6 ≈ n³/6` — still **`O(n³)`**, because Big-O drops the constant `1/6`.
-    - The real-world example of this shape is **naive matrix multiplication** and **Floyd-Warshall**, both `O(n³)`.
-    - Time and space are independent: this algorithm is cubic in time yet constant in space, because it computes a great deal but **stores** almost nothing.
+## 18. Is bellman ford a greedy algorithm ? Can all pair shortest paths (with negative cycles) be done in O(V<sup>3</sup>)? *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 (ET: CTI)]*
 
-# Searching Algorithms (14)
+Answer: No. Bellman-Ford is not greedy; it is a `dynamic programming` algorithm. All-pairs shortest paths can be found in `O(V³)` with the `Floyd-Warshall` algorithm, even with negative edges. But when a negative cycle exists, the shortest paths that pass near that cycle do not exist (they go to `−∞`). Floyd-Warshall can still detect the negative cycle and mark those pairs, in the same `O(V³)` time.
+
+(a) Is Bellman-Ford a greedy algorithm?
+
+A `greedy` algorithm picks the best-looking choice at each step and never changes it later. `Dijkstra` is greedy: once it picks a vertex as "closest", that distance is final.
+
+Bellman-Ford never makes such a final choice early. In simple words:
+- It sets `dist[source] = 0` and every other distance to infinity.
+- It `relaxes` every edge, again and again, `V − 1` times.
+- Relax edge `(u, v)` with weight `w`: if `dist[u] + w < dist[v]`, then set `dist[v] = dist[u] + w`.
+- After round `k`, `dist[v]` is the shortest path to `v` that uses at most `k` edges.
+
+Each round is built from the stored answers of the round before it. Solving small subproblems, storing them and reusing them is exactly `dynamic programming`.
+
+```
+d_0(source) = 0,   d_0(v) = infinity for every other v
+
+d_k(v) = min( d_(k-1)(v),  min over every edge (u,v) of  d_(k-1)(u) + w(u,v) )
+
+A shortest path has at most V-1 edges, so V-1 rounds are enough.
+If round V still lowers some distance -> the graph has a negative cycle.
+```
+
+Example: why the greedy choice fails with a negative edge
+
+```
+A --2--> B
+A --3--> C
+C --(-2)--> B
+```
+
+- Dijkstra fixes `B = 2` first (the smallest label) and never looks at `B` again.
+- The real shortest path is `A → C → B = 3 + (−2) = 1`.
+- Bellman-Ford relaxes `C → B` in a later round and correctly gets `B = 1`.
+
+| Point | Dijkstra | Bellman-Ford |
+|---|---|---|
+| Design method | Greedy | Dynamic programming |
+| Negative edge weights | Not allowed | Allowed |
+| Detects a negative cycle | No | Yes (round `V`) |
+| Time | `O((V + E) log V)` with a min-heap | `O(V · E)` |
+
+(b) All-pairs shortest paths with negative cycles in `O(V³)`?
+
+The `Floyd-Warshall` algorithm finds the shortest path between every pair of vertices. It is also dynamic programming. It tries every vertex `k` as a middle stop:
+
+```
+for k = 1 to V
+    for i = 1 to V
+        for j = 1 to V
+            if d[i][k] + d[k][j] < d[i][j]
+                d[i][j] = d[i][k] + d[k][j]
+```
+
+- Three nested loops of `V` each, so the time is `Θ(V³)` and the space is `Θ(V²)`.
+- It works with negative edges when there is no negative cycle.
+
+What changes when a negative cycle exists
+- A negative cycle is a cycle whose total weight is below 0. Each extra trip around it makes the path cheaper, without end.
+- So for any pair `(i, j)` where `i` can reach the cycle and the cycle can reach `j`, there is no shortest path. Its value is `−∞`. No algorithm can give a finite number for such a pair.
+- Detection: every `d[v][v]` starts at 0. After the run, if some `d[v][v] < 0`, then `v` lies on a negative cycle.
+- Marking: for each pair `(i, j)`, if some vertex `t` has `d[i][t] < ∞`, `d[t][j] < ∞` and `d[t][t] < 0`, set `d[i][j] = −∞`. This extra pass is also `O(V³)`.
+- Pairs that do not touch the cycle keep their correct distances.
+
+Final answer: Bellman-Ford is not greedy (it is dynamic programming). All-pairs shortest paths can be done in `O(V³)` with Floyd-Warshall; with a negative cycle, the affected paths are undefined (`−∞`), but the cycle is detected and those pairs are marked in the same `O(V³)` time.
+
+Points to note
+- Dijkstra = greedy. Bellman-Ford and Floyd-Warshall = dynamic programming.
+- Running Bellman-Ford from every vertex costs `V × O(V·E) = O(V²E)`, which becomes `O(V⁴)` on a dense graph. Floyd-Warshall's `O(V³)` is better there.
+- `Johnson's algorithm` is faster on sparse graphs with negative edges, but it also stops if it finds a negative cycle.
+- With a negative cycle, values can become very negative very fast. Check `d[v][v] < 0` inside the loop, or clamp at `−∞`, to avoid integer overflow.
+- Common mistake: saying "Floyd-Warshall gives correct shortest paths even with negative cycles". It only detects them.
+
+## 19. 3(c) Write an algorithm to find out the second best minimum spanning tree (MST) from a graph. *[47th BCS Computer Science (971) (ET: BPSC)]*
+
+Answer: First build the MST `T`. The second-best MST differs from `T` in exactly one edge. So for every edge `(u, v)` that is not in `T`, add it to `T`, remove the heaviest tree edge on the path from `u` to `v`, and compute the new weight `W(T) + w(u, v) - maxEdge(u, v)`. The smallest such weight gives the second-best MST. With a precomputed `maxEdge` table this takes `O(V^2)` time after the MST is built.
+
+What a second-best MST is
+- A `spanning tree` connects all `V` vertices with `V - 1` edges and no cycle.
+- The `MST` is the spanning tree with the smallest total weight.
+- The second-best MST is the spanning tree with the smallest weight among all spanning trees other than the MST.
+
+Key fact (why one swap is enough)
+- Adding any non-tree edge `(u, v)` to `T` makes exactly one cycle: the edge plus the tree path from `u` to `v`.
+- Removing one edge of that cycle gives a new spanning tree again.
+- To keep the new tree as light as possible, we remove the heaviest edge on that path. (Removing a lighter edge would only make the tree heavier.)
+- It is a known result that some second-best MST differs from the MST by exactly one such swap, so we only need to try every non-tree edge once.
+
+Algorithm
+
+```
+SECOND-BEST-MST(G = (V, E), w)
+    T = MST of G (Kruskal or Prim)
+    W = total weight of T
+
+    // Step A: maxEdge[s][x] = heaviest edge on the tree path s ... x
+    for each vertex s in V
+        maxEdge[s][s] = NIL
+        run BFS (or DFS) on the tree T starting from s
+        when BFS goes from x to a new vertex y by tree edge (x, y):
+            if maxEdge[s][x] is NIL or w(x, y) > w(maxEdge[s][x])
+                maxEdge[s][y] = (x, y)
+            else
+                maxEdge[s][y] = maxEdge[s][x]
+
+    // Step B: try every non-tree edge
+    best = infinity
+    for each edge (u, v) in E that is not in T
+        e = maxEdge[u][v]
+        cost = W + w(u, v) - w(e)
+        if cost < best
+            best = cost
+            add = (u, v) ; remove = e
+
+    if best = infinity
+        return "no second-best MST (G itself is a tree)"
+    return T - {remove} + {add}, best
+```
+
+Time complexity
+- MST: `O(E log V)` with Kruskal.
+- Step A: one BFS on the tree takes `O(V)`. We do it from all `V` vertices, so `O(V^2)`.
+- Step B: each non-tree edge is checked in `O(1)`, so `O(E)`.
+- Total: `O(E log V + V^2)`, which is `O(V^2)` because `E <= V^2`.
+- Simpler (slower) option: remove each MST edge in turn and run Kruskal again on the rest. That is `V - 1` MST runs, `O(V E log V)` in total.
+
+Example
+
+```
+Edges: A-B 1, B-C 2, A-C 3, C-D 4, B-D 6
+
+MST T = {A-B 1, B-C 2, C-D 4},  W = 7
+
+Non-tree edge   Tree path    Heaviest on path   New weight
+A-C (3)         A-B-C        B-C (2)            7 + 3 - 2 = 8
+B-D (6)         B-C-D        C-D (4)            7 + 6 - 4 = 9
+
+Smallest = 8  ->  second-best MST = {A-B 1, A-C 3, C-D 4}, weight 8
+```
+
+Points to note
+- Remove the heaviest edge on the cycle, not the lightest. This is the most common mistake.
+- If the graph has only `V - 1` edges, it is already a tree and no second-best MST exists.
+- When several edges have equal weights, the second-best weight can be equal to the MST weight.
+- For very large graphs, binary lifting on the tree gives `maxEdge(u, v)` in `O(log V)` per query, so the whole method runs in `O(E log V)`.
+
+## 20. 6(c) Find the minimum spanning tree of the following graph using Prim's algorithm: *[46th BCS Computer Science (971) (ET: BPSC)]*
+
+   ![Weighted undirected graph with nine vertices a to i and the edges a-b 4, a-h 8, b-c 8, c-d 7, d-e 9, d-f 14, e-f 10, f-g 2, g-h 1, h-i 5 and i-g 6](images/algorithm-46bcs-prim-mst-graph.webp)
+
+Answer: Starting Prim's algorithm from vertex `a`, the minimum spanning tree has the edges `a-b (4), a-h (8), h-g (1), g-f (2), h-i (5), b-c (8), c-d (7), d-e (9)`, and its total cost is `44`.
+
+Prim's algorithm in plain words
+- It is a `greedy` algorithm that grows one tree.
+- Start from any vertex. At each step, look at all edges that join a vertex inside the tree to a vertex outside it, and add the cheapest one.
+- Stop when all `V` vertices are in the tree. The tree then has `V - 1` edges.
+
+Edges of the graph (from the figure): `a-b 4, a-h 8, b-c 8, c-d 7, d-e 9, d-f 14, e-f 10, f-g 2, g-h 1, h-i 5, i-g 6` (9 vertices, so the MST has 8 edges).
+
+Step-by-step (start at `a`)
+
+| Step | Vertices in tree | Edges leaving the tree (weight) | Chosen edge | Cost so far |
+|---|---|---|---|---|
+| 1 | a | a-b 4, a-h 8 | a-b 4 | 4 |
+| 2 | a, b | a-h 8, b-c 8 | a-h 8 (tie with b-c 8) | 12 |
+| 3 | a, b, h | h-g 1, h-i 5, b-c 8 | h-g 1 | 13 |
+| 4 | a, b, h, g | g-f 2, h-i 5, g-i 6, b-c 8 | g-f 2 | 15 |
+| 5 | a, b, h, g, f | h-i 5, g-i 6, b-c 8, f-e 10, f-d 14 | h-i 5 | 20 |
+| 6 | a, b, h, g, f, i | b-c 8, f-e 10, f-d 14 | b-c 8 | 28 |
+| 7 | a, b, h, g, f, i, c | c-d 7, f-e 10, f-d 14 | c-d 7 | 35 |
+| 8 | a, b, h, g, f, i, c, d | d-e 9, f-e 10 | d-e 9 | 44 |
+
+All 9 vertices are now in the tree, with 8 edges.
+
+The minimum spanning tree
+
+```
+       4        8        7
+   a ------ b ------ c ------ d
+   |                           \ 9
+ 8 |                            e
+   |     5
+   h ------ i
+   |
+ 1 |
+   g ------ f
+       2
+```
+
+Edges not used
+- `i-g 6`: both `i` and `g` were already in the tree, so it would make a cycle.
+- `e-f 10` and `d-f 14`: `d-e 9` was cheaper for reaching `e`, and `f` was already in the tree.
+
+Final answer: MST cost = `4 + 8 + 1 + 2 + 5 + 8 + 7 + 9 = 44`
+
+Points to note
+- At step 2 there is a tie (`a-h 8` and `b-c 8`). Either can be taken first; both end up in the MST, and the cost stays 44.
+- Prim's algorithm never makes a cycle, because it only adds an edge that brings a new vertex into the tree.
+- Kruskal's algorithm on this graph gives the same cost, 44.
+- Time complexity: `O(V^2)` with an adjacency matrix, or `O(E log V)` with a binary heap and adjacency lists.
+
+## 21. 2. (c) What is a balanced binary tree? How do Dijkstra's algorithms work for the shortest path finding problem? (3+5 marks) *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
+
+Answer: A balanced binary tree (height-balanced) is a binary tree in which, at every node, the heights of the left and right subtrees differ by at most 1, so its height stays about log2(n). Dijkstra's algorithm finds the shortest path from one source to all other vertices in a graph with non-negative edge weights: it repeatedly picks the unvisited vertex with the smallest known distance and relaxes (updates) the distances of its neighbours.
+
+(a) Balanced binary tree
+
+- Rule: for every node, |height(left subtree) - height(right subtree)| <= 1.
+- So no branch becomes much longer than another, and the height is O(log n).
+- Search, insert and delete then take O(log n) time. In a skewed tree they can take O(n).
+- Examples: AVL tree, Red-Black tree.
+
+```
+ Balanced                 Not balanced (skewed)
+      10                       10
+     /  \                        \
+    5    15                       15
+   / \     \                        \
+  2   7     20                       20
+ heights differ by <= 1      right side is 2 deeper than left at node 10
+```
+
+(b) How Dijkstra's algorithm works
+
+Steps
+- Set dist[source] = 0 and dist[every other vertex] = infinity. Mark all vertices unvisited.
+- Pick the unvisited vertex u with the smallest dist (use a min priority queue).
+- Mark u visited. Its dist is now final.
+- Relax each edge (u, v) with weight w: if dist[u] + w < dist[v], set dist[v] = dist[u] + w and parent[v] = u.
+- Repeat until all vertices are visited. Follow parent[] back to get each path.
+
+Example graph (source 0): edges 0-1 = 4, 0-2 = 8, 1-4 = 6, 2-3 = 2, 3-4 = 10.
+
+| Step | Vertex picked | dist[0] | dist[1] | dist[2] | dist[3] | dist[4] |
+|---|---|---|---|---|---|---|
+| Start | - | 0 | inf | inf | inf | inf |
+| 1 | 0 | 0 | 4 | 8 | inf | inf |
+| 2 | 1 | 0 | 4 | 8 | inf | 10 |
+| 3 | 2 | 0 | 4 | 8 | 10 | 10 |
+| 4 | 3 | 0 | 4 | 8 | 10 | 10 |
+| 5 | 4 | 0 | 4 | 8 | 10 | 10 |
+
+![Final state of Dijkstra's algorithm on a 5-vertex graph from source 0: the shortest distances are 0, 4, 8, 10 and 10 and the priority queue is empty](images/dijkstra-gfg.webp)
+
+*All vertices are processed; dist[] = [0, 4, 8, 10, 10].*
+
+Shortest paths: 0->1 = 4, 0->2 = 8, 0->2->3 = 10, 0->1->4 = 10.
+
+Complexity
+- With a binary heap: O((V + E) log V). With a simple array: O(V^2).
+
+Points to note
+- Dijkstra is a greedy algorithm. It fails with negative edge weights; use Bellman-Ford then.
+- OSPF routing uses Dijkstra to build its shortest-path tree.
+
+## 22. 4.(a) Find the shortest path from a to z from the given figure. *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 (ET: BUET)]*
+
+![Weighted graph with vertices a, b, c, d, e and z and edge weights ab 4, ac 2, bc 1, bd 5, cd 8, ce 10, de 2, dz 6 and ez 3](images/algorithm-shortest-path-a-to-z-graph.png)
+
+Answer: The shortest path from a to z is a → c → b → d → e → z, and its total cost is 13.
+
+All edge weights are positive, so we use Dijkstra's algorithm. It always picks the unvisited vertex with the smallest distance and then tries to improve the distance of its neighbours.
+
+Edges in the figure
+```
+a-b = 4    a-c = 2    b-c = 1
+b-d = 5    c-d = 8    c-e = 10
+d-e = 2    d-z = 6    e-z = 3
+```
+
+Dijkstra table (each cell is the best known distance from a; the letter shows the previous vertex)
+
+| Step | Vertex picked | a | b | c | d | e | z |
+|---|---|---|---|---|---|---|---|
+| 0 | start | 0 | ∞ | ∞ | ∞ | ∞ | ∞ |
+| 1 | a (0) | 0 | 4 (a) | 2 (a) | ∞ | ∞ | ∞ |
+| 2 | c (2) | 0 | 3 (c) | 2 | 10 (c) | 12 (c) | ∞ |
+| 3 | b (3) | 0 | 3 | 2 | 8 (b) | 12 (c) | ∞ |
+| 4 | d (8) | 0 | 3 | 2 | 8 | 10 (d) | 14 (d) |
+| 5 | e (10) | 0 | 3 | 2 | 8 | 10 | 13 (e) |
+| 6 | z (13) | 0 | 3 | 2 | 8 | 10 | 13 |
+
+Important steps
+- From c, the way to b costs 2 + 1 = 3. This is less than the direct edge a-b (4), so b becomes 3.
+- From b, the way to d costs 3 + 5 = 8, which is less than 10.
+- From d, the way to e costs 8 + 2 = 10, which is less than 12.
+- From e, the way to z costs 10 + 3 = 13, which is less than 14.
+
+Find the path by going back from z
+```
+z <- e <- d <- b <- c <- a
+
+Path : a -> c -> b -> d -> e -> z
+Cost : 2 + 1 + 5 + 2 + 3 = 13
+```
+
+Final answer: shortest path a → c → b → d → e → z, cost = 13
+
+Points to note
+- The path with the fewest edges is not always the shortest. a → b → d → z has only 3 edges but costs 4 + 5 + 6 = 15.
+- Dijkstra's algorithm does not work correctly with negative edge weights. Use Bellman-Ford there.
+
+# Searching Algorithms (19)
 
 ## 1. An array contains one million sorted integers. Which searching algorithm would you choose to find a given element? Justify your answer. [SO IT 25-07-2026]
 
@@ -3903,6 +3986,1825 @@ Answer: An algorithm is a finite, ordered set of unambiguous steps that takes so
     - Time complexity `O(n)` — a single scan. Space `O(1)`.
     - Sorting first and taking `A[n-2]` also works but costs `O(n log n)`, so it is the slower approach.
 
+## 15. Describe step-by-step how Binary Search locates a target value in a sorted array. Why does it fail if the array is unsorted? *[Combined Bank Assistant Programmer 17.01.2026]*
+
+Answer: Binary search finds a target in a sorted array by checking the middle element and throwing away the half where the target cannot be, again and again, until it finds the target or the range becomes empty. It fails on an unsorted array because the rule "smaller values are on the left, larger on the right" is no longer true, so it may throw away the half that holds the target.
+
+Steps of binary search
+
+```
+1. Set low = 0 and high = n - 1.
+2. While low <= high:
+     mid = low + (high - low) / 2
+     if arr[mid] == target  -> found, return mid
+     if arr[mid] <  target  -> target is on the right, low  = mid + 1
+     if arr[mid] >  target  -> target is on the left,  high = mid - 1
+3. If low > high, the target is not in the array -> return -1.
+```
+
+![A sorted array arr of ten elements 2, 5, 8, 12, 16, 23, 38, 56, 72, 91 at indexes 0 to 9, with the key 23 to be found using binary search.](images/binary-search-steps-gfg.webp)
+
+*The starting state: a sorted array of 10 elements and the key 23.*
+
+Dry run: find 23 in `[2, 5, 8, 12, 16, 23, 38, 56, 72, 91]`
+
+| Step | low | high | mid | arr[mid] | Decision |
+|---|---|---|---|---|---|
+| 1 | 0 | 9 | 4 | 16 | 16 < 23, go right: low = 5 |
+| 2 | 5 | 9 | 7 | 56 | 56 > 23, go left: high = 6 |
+| 3 | 5 | 6 | 5 | 23 | Found at index 5 |
+
+Only 3 comparisons were needed for 10 elements.
+
+C code
+
+```c
+int binarySearch(int arr[], int n, int target) {
+    int low = 0, high = n - 1;
+    while (low <= high) {
+        int mid = low + (high - low) / 2;
+        if (arr[mid] == target) return mid;
+        if (arr[mid] < target) low = mid + 1;
+        else high = mid - 1;
+    }
+    return -1;
+}
+```
+
+Why it fails on an unsorted array
+
+Every decision depends on one promise: everything left of `mid` is smaller and everything right of `mid` is larger. In an unsorted array this promise is broken, so the half that is thrown away may hold the target.
+
+Example: find 12 in the unsorted array `[42, 17, 89, 56, 23, 71, 12, 63]` (12 is at index 6).
+
+| Step | low | high | mid | arr[mid] | Decision |
+|---|---|---|---|---|---|
+| 1 | 0 | 7 | 3 | 56 | 12 < 56, go left: high = 2 (index 6 is thrown away) |
+| 2 | 0 | 2 | 1 | 17 | 12 < 17, go left: high = 0 |
+| 3 | 0 | 0 | 0 | 42 | 12 < 42, go left: high = -1 |
+
+The loop ends and returns `-1` ("not found"), but 12 is in the array. There is no error message; the answer is simply wrong.
+
+Points to note
+- Time: `O(log n)`, because each step halves the range. For 1024 elements, at most 11 comparisons (`log2 1024 = 10`, plus 1). Best case `O(1)` when the middle is the target.
+- For unsorted data, either sort first (`O(n log n)`, worth it for many searches) or use linear search (`O(n)`).
+- Binary search needs random access (`arr[mid]`), so it does not suit a linked list.
+- Write `mid = low + (high - low) / 2` to avoid integer overflow of `low + high`.
+
+## 16. Linear Search (Searching Algorithm) which is used to find whether a given number is present in an array and if it is present then at what location is occurs (Using any programming language). Or, Write Linear Search implementation program. *[Sonali and Developement Bank Senior Officer (IT) 03.11.2020]*
+
+Answer: Linear search checks the array elements one by one from the first index. If an element equals the key, it returns that index (the location); if the loop ends without a match, the number is not present. The C program below does this.
+
+Logic in plain words
+- Start from index `0`.
+- Compare the current element with the key.
+- If they are equal, stop and report the index.
+- If not, move to the next element.
+- If we pass the last element, the key is not in the array, so return `-1`.
+
+![Linear search with key 30 on the array 10, 50, 30, 70, 80, 60, 20, 90, 40: the key is compared with each element from the left, index 1 holds 50 which is not equal, so the search moves to the next element](images/linear-search-gfg.webp)
+
+*Linear search moves left to right and compares the key with one element at a time until it finds a match or reaches the end.*
+
+Algorithm
+```
+LinearSearch(A, n, key)
+for i = 0 to n-1
+    if A[i] == key
+        return i        // found at index i
+return -1               // not found
+```
+
+Program (C)
+```c
+#include <stdio.h>
+
+int linearSearch(int arr[], int n, int key) {
+    for (int i = 0; i < n; i++) {
+        if (arr[i] == key) {
+            return i;
+        }
+    }
+    return -1;
+}
+
+int main(void) {
+    int arr[100], n, key, pos;
+
+    printf("Enter number of elements: ");
+    scanf("%d", &n);
+
+    printf("Enter %d numbers: ", n);
+    for (int i = 0; i < n; i++) {
+        scanf("%d", &arr[i]);
+    }
+
+    printf("Enter the number to search: ");
+    scanf("%d", &key);
+
+    pos = linearSearch(arr, n, key);
+
+    if (pos == -1) {
+        printf("%d is not present in the array\n", key);
+    } else {
+        printf("%d is present at index %d (position %d)\n", key, pos, pos + 1);
+    }
+    return 0;
+}
+```
+
+Line by line
+- `linearSearch()` gets the array, its size `n` and the `key`.
+- The `for` loop visits every index from `0` to `n-1`.
+- `if (arr[i] == key)` returns the index as soon as a match is found.
+- `return -1` runs only when no element matched. `-1` is used because it can never be a valid index.
+- `main()` reads the data, calls the function and prints the location. Index starts at `0`, so position = index + 1.
+
+Dry run (array `10, 25, 7, 42, 18`, key `42`)
+
+| i | arr[i] | arr[i] == 42 ? | Action |
+|---|---|---|---|
+| 0 | 10 | No | go on |
+| 1 | 25 | No | go on |
+| 2 | 7 | No | go on |
+| 3 | 42 | Yes | return 3 |
+
+Sample input and output
+```
+Enter number of elements: 5
+Enter 5 numbers: 10 25 7 42 18
+Enter the number to search: 42
+42 is present at index 3 (position 4)
+
+Enter number of elements: 5
+Enter 5 numbers: 10 25 7 42 18
+Enter the number to search: 99
+99 is not present in the array
+```
+
+Complexity
+
+| Case | When | Comparisons | Time |
+|---|---|---|---|
+| Best | key is the first element | 1 | `O(1)` |
+| Average | key is somewhere in the middle | about `n/2` | `O(n)` |
+| Worst | key is the last element or not present | `n` | `O(n)` |
+
+Space complexity is `O(1)`, because only the loop variable is extra.
+
+Same logic in Python
+```python
+def linear_search(arr, key):
+    for i in range(len(arr)):
+        if arr[i] == key:
+            return i
+    return -1
+```
+
+Points to note
+- Linear search works on unsorted data and on linked lists. Binary search needs sorted data with random access.
+- This program returns the first occurrence. To find every occurrence, do not return inside the loop; print each matching index and keep a counter.
+- Common mistake: writing `i <= n` in the loop. It reads `arr[n]`, which is outside the array.
+- Do not confuse index and position: index `3` is the 4th element.
+
+## 17. Write pseudo code of Binary Search algorithm. 5 *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
+Answer: Binary search finds a key in a sorted array. It looks at the middle element, and then throws away the half that cannot hold the key. The pseudo code below returns the index of the key, or -1 when the key is not in the array.
+
+The idea in plain words
+- The array must be sorted (here, in ascending order).
+- Keep two markers: `low` (start of the part still to search) and `high` (end of that part).
+- Look at the middle element `A[mid]`.
+- If it is the key, stop. If the key is bigger, search only the right half. If the key is smaller, search only the left half.
+- If `low` passes `high`, the part is empty, so the key is not there.
+
+Pseudo code (iterative)
+```
+BinarySearch(A, n, key)
+    low  = 0
+    high = n - 1
+    while low <= high
+        mid = low + (high - low) / 2      // integer division, safe from overflow
+        if A[mid] == key
+            return mid                    // found: return its index
+        else if A[mid] < key
+            low = mid + 1                 // key is in the right half
+        else
+            high = mid - 1                // key is in the left half
+    return -1                             // part became empty: not found
+```
+
+Pseudo code (recursive version, same logic)
+```
+BinarySearch(A, low, high, key)
+    if low > high
+        return -1
+    mid = low + (high - low) / 2
+    if A[mid] == key
+        return mid
+    else if A[mid] < key
+        return BinarySearch(A, mid + 1, high, key)
+    else
+        return BinarySearch(A, low, mid - 1, key)
+```
+
+Example (dry run)
+Array `A = [2, 5, 8, 12, 16, 23, 38, 56, 72, 91]` (index 0 to 9), key = `23`.
+
+| Step | low | high | mid | A[mid] | Action |
+|---|---|---|---|---|---|
+| 1 | 0 | 9 | 4 | 16 | 16 < 23, so low = 5 |
+| 2 | 5 | 9 | 7 | 56 | 56 > 23, so high = 6 |
+| 3 | 5 | 6 | 5 | 23 | found, return 5 |
+
+Output: `5`. Only 3 checks were needed for 10 elements.
+
+If the key is `40`, the checks are 16, 56, 23, 38. Then `low = 7` and `high = 6`, so `low > high` and the result is `-1`.
+
+Complexity
+
+| Case | Time | When |
+|---|---|---|
+| Best | `O(1)` | The key is the first middle element |
+| Average | `O(log n)` | The key is somewhere inside |
+| Worst | `O(log n)` | The key is not there, or found at the last check |
+| Space | `O(1)` iterative, `O(log n)` recursive | The recursive version uses the call stack |
+
+Why `O(log n)`: every check cuts the search part in half (`n`, `n/2`, `n/4`, ... , `1`). Halving `n` down to 1 takes about `log2(n)` steps. For `n = 1,000,000` that is only about 20 checks.
+
+Points to note
+- Binary search works only on a sorted array. On an unsorted array it gives wrong answers.
+- Use `mid = low + (high - low) / 2`. The form `(low + high) / 2` can overflow when the indexes are very large.
+- The loop condition is `low <= high`, not `low < high`. With `<` the last single element is never checked.
+- It needs direct access to the middle element, so it is not useful on a linked list.
+
+## 18. 2(a) Write an algorithm for finding the k-th smallest element in an array of n elements. Analyze the complexity of your algorithm. 4+4 = 8 *[BPSC (Ministry) Assistant Maintenance Engineer 2022 (ET: BPSC)]*
+
+Answer: The best-known method is Quickselect. It partitions the array around a pivot, like Quick Sort, but then continues in only ONE side: the side that holds the k-th position. Its average time is O(n) and its worst case is O(n^2).
+
+Idea in simple words
+- After one partition, the pivot sits at its final sorted position `p`.
+- All elements to its left are smaller or equal; all to its right are larger.
+- If `p = k - 1` (0-based index), the pivot itself is the k-th smallest. Stop.
+- If `p > k - 1`, the answer is in the left part. Search only there.
+- If `p < k - 1`, the answer is in the right part. Search only there.
+
+Algorithm (Quickselect)
+```
+KTH-SMALLEST(A, low, high, k)
+    while low <= high
+        p = PARTITION(A, low, high)      // pivot = A[high]
+        if p == k - 1
+            return A[p]                  // found
+        else if p > k - 1
+            high = p - 1                 // go left
+        else
+            low = p + 1                  // go right
+
+PARTITION(A, low, high)
+    pivot = A[high];  i = low - 1
+    for j = low to high - 1
+        if A[j] <= pivot
+            i = i + 1;  swap A[i], A[j]
+    swap A[i + 1], A[high]
+    return i + 1
+```
+
+C implementation
+```c
+int partition(int a[], int low, int high) {
+    int pivot = a[high], i = low - 1, t, j;
+    for (j = low; j < high; j++)
+        if (a[j] <= pivot) { i++; t = a[i]; a[i] = a[j]; a[j] = t; }
+    t = a[i + 1]; a[i + 1] = a[high]; a[high] = t;
+    return i + 1;
+}
+
+int kthSmallest(int a[], int low, int high, int k) {
+    while (low <= high) {
+        int p = partition(a, low, high);
+        if (p == k - 1) return a[p];
+        else if (p > k - 1) high = p - 1;
+        else low = p + 1;
+    }
+    return -1;   /* k is out of range */
+}
+```
+
+Example: A = {7, 10, 4, 3, 20, 15}, k = 3
+
+| Step | Range | Pivot | Array after partition | p | Action |
+|---|---|---|---|---|---|
+| 1 | 0..5 | 15 | 7 10 4 3 15 20 | 4 | 4 > 2, go left |
+| 2 | 0..3 | 3 | 3 10 4 7 15 20 | 0 | 0 < 2, go right |
+| 3 | 1..3 | 7 | 3 4 7 10 15 20 | 2 | 2 = 2, found |
+
+Output: `3-th smallest = 7` (sorted array is 3 4 7 10 15 20, the third is 7).
+
+Complexity analysis
+- One partition of m elements costs about m comparisons, so O(m).
+- Best / average case: a good pivot splits the range roughly in half, and we keep only one half.
+```
+T(n) = T(n/2) + n
+     = n + n/2 + n/4 + ... + 1
+     < 2n
+     = O(n)
+```
+- Worst case: the pivot is always the smallest or largest element (for example a sorted array with the last element as pivot). Each step removes only one element.
+```
+T(n) = T(n-1) + n
+     = n + (n-1) + ... + 1
+     = n(n+1)/2
+     = O(n^2)
+```
+- Space: O(1) extra, because the loop works in place (the recursive version uses O(log n) stack on average).
+
+| Method | Time | Note |
+|---|---|---|
+| Sort, then take A[k-1] | O(n log n) | Simple but does extra work |
+| Min-heap, extract k times | O(n + k log n) | Good when k is small |
+| Quickselect | O(n) average, O(n^2) worst | Fastest in practice |
+| Median of medians | O(n) worst case | Guaranteed linear, larger constant |
+
+Points to note
+- Quickselect recurses into one side only. That is why it is O(n) on average while Quick Sort is O(n log n).
+- A random pivot makes the O(n^2) worst case very unlikely.
+- k is 1-based in the question, but array indexes are 0-based, so compare `p` with `k - 1`.
+- Quickselect changes the order of the array. Copy it first if the original order is needed.
+
+## 19. What is a Linked List? What is searching? Explain Binary Search. *[Senior Officer (IT) (Job ID: 10225) 22.05.2026 (ET: N/A)]*
+
+Answer: A linked list is a linear data structure made of nodes, where each node holds data and a pointer (link) to the next node. Searching is the process of finding whether a given value (the key) is present in a collection and, if so, where. Binary search is a fast searching method for a sorted array: it checks the middle element and throws away half of the remaining elements at every step, so it takes `O(log n)` time.
+
+Linked list
+- Each node has two parts: `data` and `next` (address of the next node).
+- A pointer called `head` points to the first node. The last node's `next` is `NULL`.
+- Nodes are not stored side by side in memory, so the list can grow and shrink at run time.
+
+```text
+head
+ |
+ v
+[10 | *]--->[20 | *]--->[30 | *]--->[40 | NULL]
+```
+
+```c
+struct Node {
+    int data;
+    struct Node *next;
+};
+```
+
+- Types: singly linked list, doubly linked list (`prev` and `next`), circular linked list.
+- Good: easy insertion and deletion (only links change), no fixed size.
+- Bad: no random access (to reach the 5th node you must walk from `head`), extra memory for pointers.
+
+Searching
+- Searching means looking for a key in a list, array, tree or table.
+- If the key is found, we return its position. If not, we report "not found" (often `-1`).
+- Two basic methods: `linear search` (check every element one by one, `O(n)`) and `binary search` (only for sorted data, `O(log n)`).
+
+Binary search
+
+Conditions
+- The data must be sorted.
+- We must reach any element directly by index (an array). So binary search is not suitable for a linked list.
+
+Steps
+- Set `low = 0` and `high = n - 1`.
+- Find `mid = low + (high - low) / 2`.
+- If `arr[mid] == key`, the key is found.
+- If `arr[mid] < key`, the key can only be on the right: set `low = mid + 1`.
+- If `arr[mid] > key`, the key can only be on the left: set `high = mid - 1`.
+- Repeat while `low <= high`. If the range becomes empty, the key is not present.
+
+```c
+int binarySearch(int arr[], int n, int key) {
+    int low = 0, high = n - 1;
+    while (low <= high) {
+        int mid = low + (high - low) / 2;
+        if (arr[mid] == key) return mid;      /* found */
+        if (arr[mid] < key)  low = mid + 1;   /* search right half */
+        else                 high = mid - 1;  /* search left half  */
+    }
+    return -1;                                /* not found */
+}
+```
+
+Example: search `23` in `{2, 5, 8, 12, 16, 23, 38, 56, 72, 91}`
+
+| Step | low | high | mid | arr[mid] | Action |
+|---|---|---|---|---|---|
+| 1 | 0 | 9 | 4 | 16 | 16 < 23, so low = 5 |
+| 2 | 5 | 9 | 7 | 56 | 56 > 23, so high = 6 |
+| 3 | 5 | 6 | 5 | 23 | Found at index 5 |
+
+Only 3 comparisons were needed instead of 6 with linear search.
+
+Complexity
+- Each step halves the range: `n, n/2, n/4, ..., 1`. That is about `log2 n` steps.
+- Time: best `O(1)` (key at the first middle), average and worst `O(log n)`.
+- Space: `O(1)` for the loop version, `O(log n)` for the recursive version (call stack).
+
+Points to note
+- Binary search on unsorted data gives wrong answers. Sort first.
+- For 1,000,000 elements, binary search needs at most about 20 comparisons; linear search may need 1,000,000.
+- Use `mid = low + (high - low) / 2` to avoid integer overflow.
+
+# Graph Traversal Algorithms (BFS & DFS) (18)
+
+## 1. Why DFS better than BFS, Explain? *[DPDC Assistant Engineer (CSE) 17.10.2025 CMPCT 1453 (ET: N/A)]*
+
+Answer: DFS beats BFS in several situations, mainly because it uses far less memory.
+
+   - Memory — DFS stores only the vertices on the current path, so space is `O(d)` where `d` is the depth. BFS must hold the entire frontier, which is `O(b^d)`. On a wide graph BFS can run out of memory while DFS does not.
+   - Deep solutions — DFS is more suitable when the answer lies far from the source, since it dives straight down one branch. BFS must first expand every shallower level.
+   - Natural fit for certain problems — cycle detection, topological sorting, strongly connected components (Kosaraju, Tarjan), bridges and articulation points all rely on DFS.
+   - Backtracking problems — maze solving, N-Queens, Sudoku and path enumeration are written naturally with DFS recursion.
+   - Simpler code — DFS needs only recursion; BFS needs an explicit queue.
+
+   Where BFS is better instead
+   - BFS always finds the shortest path in an unweighted graph; DFS does not.
+   - BFS is safer on a very deep or infinite graph, since DFS can descend forever.
+   - BFS is better when the target is close to the source.
+
+   Why DFS is often cheaper
+   ![Depth-first traversal of a graph, following one branch to its end before returning to try another](images/dfs-graph-gfg.webp)
+
+   *DFS keeps only the current path on the stack, so its memory is proportional to the **depth**; BFS must hold a whole level in the queue, so its memory is proportional to the **width**, which grows exponentially in a branching graph. DFS is also the natural fit for cycle detection, topological sort and connected components. (Diagram: GeeksforGeeks, "Depth First Search or DFS for a Graph".)*
+
+## 2. Write an Algorithm to detect a cycle in a directed graph. *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CMPCT 1336 (ET: N/A)]*
+
+Answer: A directed graph contains a cycle if DFS ever reaches a vertex that is still on the current recursion path. Such an edge is called a back edge.
+
+   ```
+   HasCycle(G)
+     for each vertex v in G
+         visited[v] = false
+         inStack[v] = false
+     for each vertex v in G
+         if visited[v] == false
+             if DFS(v) == true
+                 return true
+     return false
+
+   DFS(v)
+     visited[v] = true
+     inStack[v] = true                 // v is now on the current path
+     for each neighbour u of v
+         if visited[u] == false
+             if DFS(u) == true
+                 return true
+         else if inStack[u] == true    // back edge found
+             return true
+     inStack[v] = false                // remove v from the path
+     return false
+   ```
+
+   - `visited[]` marks vertices already explored; `inStack[]` marks vertices on the current DFS path.
+   - Meeting a visited vertex that is NOT in the stack is a cross or forward edge, which is not a cycle. This is why two arrays are needed.
+   - The same idea is often written with three colours: WHITE (unvisited), GRAY (on the current path) and BLACK (fully explored). An edge to a GRAY vertex is a back edge.
+   - Time complexity `O(V + E)`, space `O(V)`.
+
+   Alternative — Kahn's algorithm
+   - Repeatedly remove vertices whose in-degree is 0. If fewer than `V` vertices come out, the remaining ones form a cycle.
+   - Prefer it when a topological order is also wanted, or when the graph is so deep that recursion would overflow the stack.
+
+## 3. What are the BFS and DFS value for the Binary tree from the following figure? *[BIWTA Assistant Engineer (CSE) 24.02.2023 CMPCT 459 (ET: BUET)]*
+
+Answer: (**The figure was not printed with this question**, so the standard binary tree below is used to show the method. Substitute your paper's tree and the procedure is identical.)
+
+   ```
+             A
+           /   \
+          B     C
+         / \   / \
+        D   E F   G
+   ```
+
+   BFS — Breadth First Search (level order)
+   - Visit **level by level**, left to right, using a **queue** (FIFO).
+   ```
+   Queue [A]        -> visit A, enqueue B, C      -> [B, C]
+   Queue [B, C]     -> visit B, enqueue D, E      -> [C, D, E]
+   Queue [C, D, E]  -> visit C, enqueue F, G      -> [D, E, F, G]
+   visit D, E, F, G -> queue empty, done
+   ```
+   - Level 0: `A` · Level 1: `B, C` · Level 2: `D, E, F, G`
+   - **BFS = `A, B, C, D, E, F, G`**
+
+   DFS — Depth First Search
+   - Go as **deep as possible** down one branch first, using a **stack** (LIFO) or recursion. A binary tree gives DFS three standard orders, depending on when the root is visited.
+
+| Order | Rule | Result |
+|---|---|---|
+| **Preorder** | Root → Left → Right | `A, B, D, E, C, F, G` |
+| **Inorder** | Left → Root → Right | `D, B, E, A, F, C, G` |
+| **Postorder** | Left → Right → Root | `D, E, B, F, G, C, A` |
+
+   - When a question says simply "DFS" on a binary tree, **preorder** is the expected answer, because that is the order a plain DFS visits the nodes.
+
+   Comparison
+
+| | BFS | DFS |
+|---|---|---|
+| Data structure | **queue** (FIFO) | **stack** (LIFO) or recursion |
+| Order | level by level | branch by branch |
+| Time | `O(n)` | `O(n)` |
+| Space | `O(w)` — `w` = maximum width | `O(h)` — `h` = height |
+| Shortest path (unweighted) | **guaranteed** | not guaranteed |
+
+   Points to note
+   - For a **balanced** tree of `n` nodes, `h = log n` but `w ≈ n/2` — so DFS uses far less memory. For a **skewed** tree the reverse is true.
+   - Inorder traversal of a **binary search tree** gives the keys in **sorted order** — the single most useful property of inorder.
+   - Postorder is the order used to **delete** a tree, because children must go before their parent.
+
+## 4. What are BFS and DFS for Binary Tree? *[BAPEX Assistant General Manager (ICT) 20.01.2023 CMPCT 464 (ET: BUET)]*
+
+Answer:
+
+   BFS (Breadth First Search)
+   - Visits every node of one level before moving to the next, so it is also called level order traversal.
+   - Works on the FIFO principle using a queue: enqueue the root, then repeatedly dequeue a node, print it, and enqueue its left and right children.
+   - Space `O(w)` where `w` is the widest level — up to `n/2` for the last level of a complete tree.
+
+   DFS (Depth First Search)
+   - Goes down one branch as far as possible, then backtracks. It works on the LIFO principle.
+   - Uses a stack or recursion, and has three forms: preorder, inorder and postorder.
+   - Space `O(h)` where `h` is the height of the tree.
+
+   Example tree
+   ```
+             1
+           /   \
+          2     3
+         / \
+        4   5
+   ```
+   - BFS = `1, 2, 3, 4, 5`
+   - DFS preorder = `1, 2, 4, 5, 3`
+   - DFS inorder = `4, 2, 5, 1, 3`
+   - DFS postorder = `4, 5, 2, 3, 1`
+
+   - Both take `O(n)` time. BFS is used for shortest path and level-wise work; DFS for path finding, tree height and subtree problems.
+
+## 5. (খ) BFS ও DFS এর পার্থক্য লিখুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 604 (ET: N/A)]*
+
+Answer:
+
+   | Point | BFS | DFS |
+   |---|---|---|
+   | Full form | Breadth First Search | Depth First Search |
+   | Data structure | Queue (FIFO) | Stack (LIFO) or recursion |
+   | Order of visit | Level by level | One branch fully, then backtrack |
+   | Tree built | Level by level | Sub-tree by sub-tree |
+   | Space complexity | `O(b^d)` — stores the whole frontier | `O(d)` — stores only the current path |
+   | Time complexity | `O(V + E)` | `O(V + E)` |
+   | Shortest path | Yes, when every edge has the same weight | No |
+   | Suitable when | The target is near the source | The target is far from the source |
+   | Applications | Shortest path, level order, bipartite check, network broadcast | Cycle detection, topological sort, SCC, backtracking |
+
+   - Both visit every vertex and edge once, so the time is identical. The real difference is memory use and the order in which nodes are discovered.
+
+   BFS ও DFS পাশাপাশি
+   ![Breadth-first search visiting all the neighbours of the start vertex before moving outward level by level, using a queue](images/bfs-graph-gfg.webp)
+
+   ***BFS** — স্তরে স্তরে (level by level) ছড়ায়, **Queue** ব্যবহার করে। ওজনহীন গ্রাফে সবচেয়ে কম ধাপের পথ খুঁজে দেয়। (Diagram: GeeksforGeeks, "Breadth First Search or BFS for a Graph".)*
+
+   ![Depth-first search following one path as deep as possible before backtracking, using a stack or recursion](images/dfs-graph-gfg.webp)
+
+   ***DFS** — এক পথ ধরে যতদূর যাওয়া যায় গিয়ে তারপর পিছিয়ে এসে অন্য পথ ধরে, **Stack**/recursion ব্যবহার করে। চক্র শনাক্তকরণ ও টপোলজিক্যাল সর্টে কাজে লাগে। (Diagram: GeeksforGeeks, "Depth First Search or DFS for a Graph".)*
+
+## 6. অথবা, (ক) BFS অ্যালগরিদম উদাহরণসহ ব্যাখ্যা করুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 622 (ET: N/A)]*
+
+Answer: BFS explores a graph level by level. It visits the source, then all its neighbours, then all of their neighbours, using a queue to remember what to visit next.
+
+   ```
+   BFS(G, s)
+     for each vertex v            visited[v] = false
+     visited[s] = true
+     enqueue s into Q
+     while Q is not empty
+         v = dequeue(Q)
+         print v
+         for each neighbour u of v
+             if visited[u] == false
+                 visited[u] = true
+                 enqueue u into Q
+   ```
+
+   Example graph
+   ```
+        A --- B
+        |     |
+        C --- D --- E
+   ```
+
+   Trace starting from A
+   - Queue `[A]`, visit A. Enqueue B, C → queue `[B, C]`
+   - Visit B. Enqueue D → queue `[C, D]`
+   - Visit C. D is already marked → queue `[D]`
+   - Visit D. Enqueue E → queue `[E]`
+   - Visit E. Queue empty, stop.
+   - BFS order = `A, B, C, D, E`
+
+   - Time `O(V + E)`, space `O(V)`.
+   - A vertex is marked visited at the moment it is enqueued, not when it is dequeued. Skipping that causes duplicates in the queue.
+   - Because BFS reaches nodes in increasing order of edge count, it gives the shortest path in an unweighted graph.
+
+   BFS কীভাবে এগোয়
+   ![Breadth-first search visiting the source, then all its neighbours, then their unvisited neighbours, level by level](images/bfs-graph-gfg.webp)
+
+   *শুরুর নোডটি queue-তে রাখুন → queue থেকে একটি নোড বের করে visited চিহ্ন দিন → তার অদেখা প্রতিবেশীদের queue-তে ঢোকান → queue খালি না হওয়া পর্যন্ত চালিয়ে যান। জটিলতা **O(V + E)**। (Diagram: GeeksforGeeks, "Breadth First Search or BFS for a Graph".)*
+
+## 7. (খ) Node A থেকে শুরু করে নিম্নোক্ত গ্রাফটির DFS Traversal লিখুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 622 (ET: N/A)]*
+
+Answer: (Answered in English, as required for IT topics. **The graph figure was not printed with this question**, so the graph below is used to show the method.)
+
+   ```
+        A --- B --- E
+        |     |
+        C --- D --- F
+   ```
+   - Adjacency: `A: B, C` · `B: A, D, E` · `C: A, D` · `D: B, C, F` · `E: B` · `F: D`
+
+   The DFS rule
+   - Visit a vertex, mark it, then go **deep** into its first unvisited neighbour. When a vertex has no unvisited neighbour left, **backtrack** to the previous one.
+   - Neighbours are taken in **alphabetical order** here, so the answer is reproducible.
+
+   Trace from A
+
+| Step | At | Action | Stack | Visited so far |
+|---|---|---|---|---|
+| 1 | — | visit **A** | `[A]` | A |
+| 2 | A | neighbours B, C → go to **B** | `[A, B]` | A, B |
+| 3 | B | neighbours A✓, D, E → go to **D** | `[A, B, D]` | A, B, D |
+| 4 | D | neighbours B✓, C, F → go to **C** | `[A, B, D, C]` | A, B, D, C |
+| 5 | C | neighbours A✓, D✓ → **backtrack** | `[A, B, D]` | — |
+| 6 | D | next unvisited is **F** | `[A, B, D, F]` | A, B, D, C, F |
+| 7 | F | neighbour D✓ → **backtrack** twice to B | `[A, B]` | — |
+| 8 | B | next unvisited is **E** | `[A, B, E]` | A, B, D, C, F, E |
+| 9 | E | neighbour B✓ → backtrack; stack empties | `[ ]` | done |
+
+   - **DFS order = `A, B, D, C, F, E`**
+
+   Algorithm
+   ```
+   DFS(v)
+     mark v as visited
+     print v
+     for each neighbour u of v
+         if u is not visited
+             DFS(u)
+   ```
+
+   Complexity
+   - **Time `O(V + E)`** — each vertex is visited once and each edge inspected once (twice in an undirected graph).
+   - **Space `O(V)`** for the visited array plus the recursion stack, whose depth is at most `V`.
+
+   Points to note
+   - **The traversal order depends on the order the neighbours are listed.** `A, C, D, B, E, F` is equally valid if C is taken before B — which is why the alphabetical rule is stated explicitly before starting.
+   - DFS does **not** give shortest paths. Its uses are cycle detection, topological sorting, finding strongly connected components, and backtracking problems such as maze solving.
+
+## 8. (b) What are the main limitation of Depth First Search (DFS)? Is there any way to solve these issues? *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CMPCT 687 (ET: N/A)]*
+
+Answer:
+
+   Limitations of DFS
+   - Not complete — on an infinite or very deep graph it can keep descending one branch and never reach a goal that exists elsewhere.
+   - Not optimal — the first path it finds may be far longer than the shortest one.
+   - Can loop forever inside a cycle if visited vertices are not marked.
+   - Deep recursion can overflow the call stack.
+   - The result depends on the order in which neighbours are chosen, so the traversal is not unique.
+
+   How these are solved
+   - Cycle trap — keep a `visited[]` array and never re-enter a visited vertex.
+   - Infinite depth — use Depth Limited Search (DLS), which refuses to go beyond a fixed depth `L`.
+   - Choosing the right limit — use Iterative Deepening DFS (IDDFS), which runs DLS with limit 1, 2, 3 and so on. It keeps the low memory of DFS and gains the completeness and optimality of BFS.
+   - Stack overflow — rewrite the recursion as an explicit stack loop.
+   - Need for the shortest path — use BFS on unweighted graphs, or Dijkstra on weighted ones.
+
+   DFS-এর সীমাবদ্ধতা
+   ![A depth-first traversal following a single branch deep into the graph before backtracking](images/dfs-graph-gfg.webp)
+
+   *DFS may dive down a very long or infinite branch and never reach a goal that lies just one step to the side. The usual cures are a **depth limit**, or **iterative deepening**, which repeats a depth-limited DFS with a growing limit and so gains BFS's completeness at DFS's memory cost. (Diagram: GeeksforGeeks, "Depth First Search or DFS for a Graph".)*
+
+## 9. Difference between depth first and breadth first search. *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 682 (ET: N/A)], [Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+Answer:
+
+| Point | **Depth First Search (DFS)** | **Breadth First Search (BFS)** |
+|---|---|---|
+| Approach | explores one branch to its end, then **backtracks** | explores **all neighbours** before going deeper |
+| Principle | **LIFO** — stack or recursion | **FIFO** — queue |
+| Traversal shape | branch by branch, deep and narrow | level by level, wide and shallow |
+| **Time** | `O(V + E)` | `O(V + E)` |
+| **Space** | `O(h)` or `O(d)` — only the current path | `O(w)` or `O(b^d)` — the whole frontier |
+| Memory in practice | **low** | **high** |
+| **Shortest path (unweighted)** | **not guaranteed** | **guaranteed** |
+| Deep / infinite graphs | can descend forever without finding the goal | safe — it works outward level by level |
+| Wide graphs | works fine | can exhaust memory |
+| Goal near the source | slower | **faster** |
+| Goal far from the source | **faster** | slower |
+| Completeness | not complete on an infinite graph | complete |
+| Implementation | naturally recursive, very short | needs an explicit queue |
+| **Applications** | cycle detection, topological sort, strongly connected components, maze and backtracking problems, path existence | shortest path in an unweighted graph, level-order traversal, peer-to-peer and network broadcasting, web crawling, social-network "degrees of separation", bipartite checking |
+
+   The core difference, in one picture
+   ```
+   Graph:   A - B - D
+            |   |
+            C - E
+
+   DFS from A : A, B, D, E, C      (dive deep, then backtrack)
+   BFS from A : A, B, C, D, E      (finish each level first)
+   ```
+
+   Why the space differs so much
+   - **DFS** stores only the vertices on the **current path** — at most the depth of the graph.
+   - **BFS** stores the whole **current level** in its queue. On a tree with branching factor `b`, level `d` holds `b^d` nodes, which grows explosively.
+   - That is the real trade-off: **BFS spends memory to guarantee the shortest path; DFS gives up that guarantee to run in very little memory.**
+
+   Points to note
+   - Both are `O(V + E)` on an **adjacency list** and `O(V²)` on an **adjacency matrix**, because listing one vertex's neighbours then costs `V` steps.
+   - **Iterative Deepening DFS** combines the two: DFS's low memory with BFS's shortest-path guarantee, at the cost of repeating the shallow levels.
+
+   The two traversals
+   ![Breadth-first search expanding outward one level at a time from the source vertex](images/bfs-graph-gfg.webp)
+
+   ***BFS** uses a **queue** and explores by distance, so the first time it reaches a vertex it has used the fewest edges. Space O(width of the graph). (Diagram: GeeksforGeeks, "Breadth First Search or BFS for a Graph".)*
+
+   ![Depth-first search descending as far as possible along each branch before backtracking](images/dfs-graph-gfg.webp)
+
+   ***DFS** uses a **stack** (or recursion) and explores by depth. Space O(depth), which is usually much smaller — that is DFS's main advantage. (Diagram: GeeksforGeeks, "Depth First Search or DFS for a Graph".)*
+
+## 10. DFS complexity (Approximate) *[Telephone Shilpa Sangstha Ltd. (TSS) Assistant Programmer 2022 CMPCT 718 (ET: N/A)]*
+
+    Answer:
+    - **Time complexity: `O(V + E)`**, where `V` is the number of vertices and `E` the number of edges.
+    - **Space complexity: `O(V)`** for the visited array and the recursion stack.
+
+    Why `O(V + E)`
+    - Every vertex is **pushed and popped exactly once** → `O(V)`.
+    - From each vertex, DFS walks its **entire adjacency list** once → the total over all vertices is `O(E)` for a directed graph, or `O(2E) = O(E)` for an undirected one, since each edge appears in two lists.
+    - Adding the two: **`O(V) + O(E) = O(V + E)`**.
+
+    Why `O(V)` space
+    - `visited[]` array → `O(V)`.
+    - Recursion stack (or the explicit stack) → at most `V` frames, for a path that reaches every vertex → `O(V)`.
+
+    It depends on the graph representation
+
+| Representation | Time | Why |
+|---|---|---|
+| **Adjacency list** | **`O(V + E)`** | neighbours are read directly |
+| **Adjacency matrix** | **`O(V²)`** | finding one vertex's neighbours means scanning a whole row of `V` entries, for all `V` vertices |
+
+   - So quoting `O(V + E)` silently assumes an **adjacency list**. Say so — it is worth a mark.
+
+    In search-tree terms (AI textbooks)
+    - Time `O(b^m)` and space `O(b·m)`, where `b` is the branching factor and `m` the maximum depth.
+    - Compare BFS: time `O(b^d)` and space `O(b^d)`. DFS's space advantage is the whole reason it is used for large search spaces.
+
+    Points to note
+    - `O(V + E)` is **linear in the size of the graph**, and it is the best any traversal can do — you cannot know a graph without looking at all of it.
+    - For a **dense** graph `E ≈ V²`, so `O(V + E)` becomes `O(V²)`; for a **sparse** graph `E ≈ V`, so it becomes `O(V)`.
+    - BFS has exactly the same `O(V + E)` time; only the space behaviour differs.
+
+## 11. (c) Between Depths first search (DFS) and Breath first search (BFS). Which one is faster? Which one requires more memory? *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CMPCT 887 (ET: N/A)]*
+
+    Answer:
+
+    Which is faster
+    - **In asymptotic terms, neither.** Both are **`O(V + E)`** — each visits every vertex once and inspects every edge once. The order of visiting changes; the total work does not.
+    - **In practice it depends on where the goal lies:**
+      - If the goal is **close to the source**, **BFS** finds it sooner, because it checks the nearest vertices first.
+      - If the goal is **deep** in the graph, **DFS** usually finds it sooner, because it dives straight down one branch instead of exhausting every shallow level first.
+      - If the goal does **not exist**, both must explore the entire graph and take the same time.
+
+    Which needs more memory
+    - **BFS needs more memory.**
+    - BFS holds the **entire current level** in its queue. On a tree with branching factor `b`, level `d` holds `b^d` nodes, so its space is **`O(b^d)`** — exponential in the depth.
+    - DFS stores only the vertices on the **current path**, which is **`O(d)`** — linear in the depth.
+    - On a wide graph the difference is enormous. With `b = 10` and `d = 6`: BFS holds about **1,000,000** nodes; DFS holds **6**.
+
+    Summary
+
+| | DFS | BFS |
+|---|---|---|
+| Time | `O(V + E)` | `O(V + E)` — **the same** |
+| Space | **`O(d)`** — the current path | **`O(b^d)`** — the whole frontier |
+| Memory in practice | **much less** | much more |
+| Shortest path (unweighted) | **no** | **yes** |
+| Faster when | the goal is **deep** | the goal is **near** |
+
+    The honest answer in one sentence
+    - **Same asymptotic speed; BFS spends memory to guarantee the shortest path, and DFS gives up that guarantee to run in very little memory.**
+
+    Points to note
+    - **Iterative Deepening DFS** gets both: DFS's `O(d)` memory and BFS's shortest-path guarantee. It repeats the shallow levels, but because the deepest level dominates the node count, the repeated work adds only a constant factor.
+    - On an **adjacency matrix** both become `O(V²)` instead of `O(V + E)`.
+
+## 12. Draw BFS and DFS tree starting node A- *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 CMPCT 878 (ET: BUET)]*
+
+Answer: The graph figure was not printed with the question, so this graph is used to show the method.
+
+    ```
+        A --- B --- D
+        |     |
+        C --- E
+    ```
+
+    BFS tree from A — only the edges that first discover a new vertex become tree edges
+    ```
+          A
+         / \
+        B   C        tree edges: A-B, A-C, B-D, B-E
+       / \
+      D   E
+    ```
+    - BFS order: `A, B, C, D, E`. The tree has height 2, and every path in it is a shortest path from A.
+
+    DFS tree from A
+    ```
+        A
+        |
+        B            tree edges: A-B, B-D, B-E, E-C
+       / \
+      D   E
+          |
+          C
+    ```
+    - DFS order: `A, B, D, E, C`. The DFS tree is deeper and narrower; the edge A-C becomes a back edge, not a tree edge.
+
+    - Both trees contain all `V` vertices and exactly `V−1` tree edges, and both are built in `O(V + E)` time.
+    - A BFS tree minimises depth; a DFS tree maximises it. That is exactly why BFS gives shortest paths and DFS does not.
+
+## 13. True false (DFS/ Directed graph related) [হুবহু প্রশ্ন সংগ্রহ করা সম্ভব হয়নি] *[RAKUB Maintenance Engineer (PO) 05.10.2021 CMPCT 858 (ET: N/A)]*
+
+Answer: The question is `incomplete` — the paper records that the exact statements could not be collected. The true/false statements typically used about DFS and directed graphs are given below with brief reasons.
+
+    ```
+     1. DFS uses a STACK (explicit or recursion call stack).            TRUE
+     2. DFS always finds the SHORTEST path in an unweighted graph.      FALSE
+        (that is BFS; DFS finds A path, not the shortest)
+     3. Time complexity of DFS is O(V+E) with an adjacency list.        TRUE
+     4. Space complexity of DFS is O(V).                                TRUE
+     5. DFS visits every vertex exactly once (with a visited array).    TRUE
+     6. One DFS call visits every vertex of a disconnected graph.       FALSE
+        (only its own component; outer loop must restart DFS on
+         each unvisited vertex)
+     7. A directed graph has a CYCLE iff DFS finds a BACK EDGE.         TRUE
+     8. DFS on a directed graph classifies edges into 4 kinds:          TRUE
+        tree (unvisited), back (ancestor -> cycle),
+        forward (finished descendant), cross (other subtree)
+     9. DFS on an undirected graph produces only tree and back edges.   TRUE
+    10. Topological sort is possible for any directed graph.            FALSE
+        (only for a DAG; a cycle makes it impossible)
+    11. Topological sort = reverse of DFS finish order.                 TRUE
+    12. Directed graph is STRONGLY CONNECTED if every vertex reaches
+        every other (tested via Kosaraju's/Tarjan's, both DFS-based).   TRUE
+    13. V vertices and V-1 edges implies a tree.                        FALSE
+        (may be disconnected + cyclic, e.g. a 3-cycle + isolated vertex)
+    14. Reversing every edge preserves strongly connected components.   TRUE
+    ```
+
+## 14. Follow alphabetical ordering while considering the order of nodes traversed. (Find BFS and DFS) *[Titas Gas Assistant Engineer (CSE) 2021 CMPCT 823 (ET: BUET)]*
+
+Answer: The graph figure was not printed with the question, so this graph is used, with neighbours always taken in alphabetical order.
+
+    ```
+        A --- B --- D
+        |     |     |
+        C --- E --- F
+    ```
+
+    BFS from A (queue based)
+    - Visit A, enqueue B, C → output `A`
+    - Visit B, enqueue D, E → output `A, B`
+    - Visit C, E already queued → output `A, B, C`
+    - Visit D, enqueue F → output `A, B, C, D`
+    - Visit E, then F
+    - BFS order = `A, B, C, D, E, F`
+
+    DFS from A (stack / recursion)
+    - A → B (first alphabetically) → D → F → E → C, then backtrack
+    - DFS order = `A, B, D, F, E, C`
+
+    - The alphabetical rule only fixes which neighbour is picked first; it does not change the complexity, which stays `O(V + E)` for both.
+    - Without such a rule the answer would not be unique, which is why exam questions state it.
+
+## 15. Topological sorting for Directed Acyclic Graph (DAG) is a linear ordering of vertices such that for every directed edge u v, vertex u comes before v in the ordering. Topological Sorting for a graph is not possible if the graph is not a DAG. Now write a C/C++ Program with the following Input and Output. Input: 5 2, 5 0, 4 0, 4 1, 2 3, 3 1 Output: 5 4 2 3 1 0 *[6 Banks & Financial Institutions Assistant Programmer 2021 CMPCT 831-833 (ET: N/A)]*
+
+Answer: The DFS method is used — run DFS on every unvisited vertex, and push a vertex onto a stack only after all of its descendants are finished. Popping the stack then gives the topological order.
+
+    ```c
+    #include <stdio.h>
+
+    #define V 6
+    int adj[V][V] = {0};
+    int visited[V] = {0};
+    int stack[V], top = -1;
+
+    void dfs(int v) {
+        int u;
+        visited[v] = 1;
+        for (u = 0; u < V; u++)
+            if (adj[v][u] && !visited[u])
+                dfs(u);
+        stack[++top] = v;          // push only after all descendants are done
+    }
+
+    int main(void) {
+        int i;
+        int edges[6][2] = { {5,2}, {5,0}, {4,0}, {4,1}, {2,3}, {3,1} };
+
+        for (i = 0; i < 6; i++)
+            adj[ edges[i][0] ][ edges[i][1] ] = 1;
+
+        for (i = 0; i < V; i++)
+            if (!visited[i]) dfs(i);
+
+        while (top >= 0) printf("%d ", stack[top--]);
+        return 0;
+    }
+    ```
+
+    Dry run
+    - DFS(0): no outgoing edge → push 0. Stack `[0]`
+    - DFS(1): no outgoing edge → push 1. Stack `[0, 1]`
+    - DFS(2) → DFS(3) → 1 already visited → push 3, then push 2. Stack `[0, 1, 3, 2]`
+    - DFS(4): 0 and 1 already visited → push 4. Stack `[0, 1, 3, 2, 4]`
+    - DFS(5): 2 and 0 already visited → push 5. Stack `[0, 1, 3, 2, 4, 5]`
+    - Popping gives: `5 4 2 3 1 0`
+
+    Output
+    ```
+    5 4 2 3 1 0
+    ```
+
+    - Time complexity `O(V + E)` with an adjacency list; `O(V²)` with the matrix used above. Space `O(V)`.
+    - Kahn's algorithm is the alternative — repeatedly remove vertices of in-degree 0. It also detects whether the graph is really acyclic, because it outputs fewer than `V` vertices when a cycle exists.
+
+   Topological order
+   ![A directed acyclic graph with its vertices arranged in a line so that every edge points from left to right](images/topological-sort-gfg.webp)
+
+   *A topological order exists **only** for a directed acyclic graph — a cycle makes it impossible, because each vertex of the cycle would have to come before the others. Both the DFS finishing-time method and Kahn's in-degree method run in **O(V + E)**. (Diagram: GeeksforGeeks, "Topological Sorting".)*
+
+## 16. Find the time and space complexity of BFS which has branch 4 branch and the target at level 5? If cpu can explore 10000 nodes per second find the time required and if the memory 1KB find the required memory. *[NRCC Assistant Programmer 2021 CMPCT 931 (ET: N/A)]*
+
+    Answer:
+
+    Given
+    ```
+    Branching factor      b = 4
+    Depth of the goal     d = 5
+    Exploration speed       = 10,000 nodes per second
+    Memory per node         = 1 KB
+    ```
+
+    Step 1 — the complexity of BFS
+    - BFS explores level by level and must hold the whole frontier in its queue.
+    - **Time complexity `= O(b^d)`** and **space complexity `= O(b^d)`** — BFS is unusual in that its memory cost is as bad as its time cost, and memory is the limit that bites first.
+
+    Step 2 — number of nodes at the goal level
+    ```
+    b^d = 4^5 = 4 x 4 x 4 x 4 x 4 = 1024 nodes
+    ```
+
+    Step 3 — time required
+    ```
+    Time = nodes / speed
+         = 1024 / 10,000
+         = 0.1024 seconds
+    ```
+
+    Step 4 — memory required
+    ```
+    Memory = nodes x memory per node
+           = 1024 x 1 KB
+           = 1024 KB
+           = 1 MB
+    ```
+
+    Final answer
+
+| Quantity | Value |
+|---|---|
+| Time complexity | `O(b^d) = O(4⁵)` = **1024 nodes** |
+| **Time required** | **0.1024 second** (about 0.1 s) |
+| Space complexity | `O(b^d)` = 1024 nodes |
+| **Memory required** | **1024 KB = 1 MB** |
+
+    A note on the exact count
+    - Counting **every level**, not only the deepest, gives
+    ```
+    1 + 4 + 16 + 64 + 256 + 1024 = 1365 nodes
+    -> 1365 / 10,000 = 0.1365 second
+    -> 1365 KB approximately 1.33 MB
+    ```
+    - The standard `O(b^d)` term counts only the **deepest** level, because it dominates the sum — here 1024 out of 1365, about 75%. Either answer is accepted if the working is shown; state which convention you used.
+
+    Points to note
+    - The figures explode quickly. At `d = 10` the same tree has `4¹⁰ ≈ 1,048,576` nodes — about 105 seconds and **1 GB** of memory. **BFS runs out of memory long before it runs out of time**, which is its defining practical weakness.
+    - **DFS** on the same problem would need only `O(b·d) = 4 × 5 = 20` nodes in memory — but it would not guarantee the shortest path.
+    - **Iterative Deepening DFS** gets BFS's shortest-path guarantee with DFS's memory, which is why it is the standard choice for large search trees.
+
+## 17. Run the BFS algorithm from vertex 1 and draw the BFS tree. *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CMPCT 1033-1034 (ET: BUET)]*
+
+Answer: The graph figure was not printed with the question, so this graph is used to show the method.
+
+    ```
+        1 --- 2 --- 5
+        |     |
+        3 --- 4 --- 6
+    ```
+
+    BFS trace from vertex 1
+    - Queue `[1]`, visit 1. Enqueue 2, 3 → queue `[2, 3]`
+    - Visit 2. Enqueue 4, 5 → queue `[3, 4, 5]`
+    - Visit 3. 4 is already queued → queue `[4, 5]`
+    - Visit 4. Enqueue 6 → queue `[5, 6]`
+    - Visit 5, then 6. Queue empty.
+    - BFS order = `1, 2, 3, 4, 5, 6`
+
+    BFS tree
+    ```
+            1
+           / \
+          2   3      tree edges: 1-2, 1-3, 2-4, 2-5, 4-6
+         / \
+        4   5
+        |
+        6
+    ```
+
+    - Level 0: vertex 1. Level 1: vertices 2 and 3. Level 2: vertices 4 and 5. Level 3: vertex 6.
+    - Each tree edge is the edge that first discovered that vertex, so the path from 1 to any vertex inside this tree is a shortest path.
+    - Edges of the original graph that are not tree edges (here 3-4) are called cross edges.
+    - Time `O(V + E)`, space `O(V)`.
+
+## 18. Compare BFS & DFS with examples *[Combined Bank Assistant Programmer 22.05.2026]*
+
+Answer: BFS (Breadth First Search) visits a graph level by level using a `queue`. DFS (Depth First Search) goes as deep as possible along one path first and then backtracks, using a `stack` (or recursion). Both visit every vertex once and take `O(V + E)` time.
+
+In simple words: BFS spreads out like ripples in water, nearest nodes first. DFS walks down one corridor of a maze to the end, then comes back and tries the next corridor.
+
+Example graph (start at A, neighbours taken in alphabetical order)
+
+```
+          A
+        /   \
+       B     C
+      / \     \
+     D   E     F
+```
+
+BFS from A (queue)
+
+| Step | Visit | Queue after the step |
+|---|---|---|
+| 1 | A | B, C |
+| 2 | B | C, D, E |
+| 3 | C | D, E, F |
+| 4 | D | E, F |
+| 5 | E | F |
+| 6 | F | empty |
+
+BFS order: `A B C D E F` (level 0, then level 1, then level 2).
+
+DFS from A (stack / recursion)
+
+| Step | Visit | Path kept on the stack |
+|---|---|---|
+| 1 | A | A |
+| 2 | B | A, B |
+| 3 | D | A, B, D (dead end, go back) |
+| 4 | E | A, B, E (dead end, go back to A) |
+| 5 | C | A, C |
+| 6 | F | A, C, F |
+
+DFS order: `A B D E C F` (one full branch first).
+
+Comparison
+
+| Point | BFS | DFS |
+|---|---|---|
+| Full form | Breadth First Search | Depth First Search |
+| Data structure | Queue (FIFO) | Stack (LIFO) or recursion |
+| Order | Level by level | One branch deep, then backtrack |
+| Shortest path (unweighted graph) | Yes, gives the fewest edges | No guarantee |
+| Memory | Keeps a whole level; large for wide graphs | Keeps only the current path; less for wide graphs |
+| Time (adjacency list) | `O(V + E)` | `O(V + E)` |
+| Time (adjacency matrix) | `O(V^2)` | `O(V^2)` |
+| On a tree it is | Level-order traversal | Preorder / inorder / postorder |
+| Typical uses | Shortest path in unweighted graph, web crawler, friends within k links, broadcasting | Cycle detection, topological sort, maze solving, connected components |
+
+Points to note
+- Both need a `visited` array, or a node in a cycle is visited again and again.
+- `O(V + E)` holds for an adjacency list. With an adjacency matrix both become `O(V^2)`.
+- The visiting order depends on the order of the neighbours, so always state the order you use (here alphabetical).
+- Common mistake: saying BFS is faster. Both have the same time complexity; they differ in order and memory.
+
+# Algorithm Analysis & Asymptotic Complexity (18)
+
+## 1. What is a parameterized algorithm, and how does it improve code reusability and efficiency? *[BUET Msc 03.10.2026 CMPCT 1465 (ET: BUET)]*
+
+    Answer: The term has **two distinct meanings**, and the one intended depends on whether the question is about software engineering or about complexity theory. Both are given below.
+
+    Meaning 1 — programming: an algorithm written with parameters instead of hard-coded values
+    - The algorithm takes the data, the size, the **data type**, or even the **comparison rule** as a parameter, so that **one** implementation serves many situations.
+    ```cpp
+    template <typename T>
+    T myMax(T x, T y) { return (x > y) ? x : y; }
+
+    myMax<int>(3, 7);          // 7
+    myMax<double>(3.5, 7.5);   // 7.5
+    myMax<string>("a", "b");   // "b"
+    ```
+    - A stronger example — passing the **rule** as a parameter:
+    ```cpp
+    sort(v.begin(), v.end());                              // ascending
+    sort(v.begin(), v.end(), greater<int>());              // descending
+    sort(v.begin(), v.end(), byLastName);                  // custom order
+    // ONE sort algorithm, three different behaviours
+    ```
+
+    How it improves **reusability**
+    - **Write once, use for any type or size** — int, double, string, or a user-defined class.
+    - **No copy-paste duplicates.** Three near-identical functions mean three places for a bug to hide and three places to fix it; one parameterised function means one.
+    - **Open to extension** — a new behaviour is added by passing a new comparator, without editing the algorithm at all.
+    - It is the basis of every standard library: the C++ **STL**, Java **Generics**, Python's duck typing.
+
+    How it improves **efficiency**
+    - **Tuning one general version improves every call site** at once.
+    - **No run-time cost.** The compiler generates a separate specialised version for each type used (`myMax<int>`, `myMax<double>`) — this is compile-time **monomorphisation**, so the generic version is as fast as a hand-written one.
+    - **Type safe**, unlike the old C alternatives of `void*` pointers (which need casts and lose checking) or macros (which have no type checking at all).
+    - Passing the right parameters avoids unnecessary work — for example a comparator that stops early, or a size hint that avoids repeated reallocation.
+
+    Meaning 2 — complexity theory: a **fixed-parameter tractable (FPT)** algorithm
+    - A different and equally standard use of the term. An algorithm is **parameterized** when its running time is measured against **both** the input size `n` **and** a separate small parameter `k`:
+    $$T(n) = f(k) \times n^{O(1)}$$
+    - The exponential blow-up is confined to **`k` alone**, not to `n`. So if `k` is small, the problem is practical even though it is NP-hard in general.
+    - Classic example: **Vertex Cover** is NP-hard, but there is an algorithm running in `O(2^k · n)` — fast whenever the cover size `k` is small, however large the graph is.
+    - Other examples: `k`-path, feedback vertex set, and treewidth-based algorithms.
+
+    Points to note
+    - For an exam question phrased around **"code reusability"**, meaning 1 is clearly the one wanted — generics and templates. Mention meaning 2 in one line to show you know both.
+    - The underlying idea is the same in both: **move what varies into a parameter**, so the core algorithm stays one piece of code with one well-understood cost.
+
+## 2. Analyze the time and space complexity of the following code: *[46th BCS Computer Science (971) (ET: BPSC)]*
+```python
+for i in N:
+    for j in M:
+
+```
+*[DPDC Junior Assistant Manager (JAM) 27.06.2025 CMPCT 1440 (ET: BUET)]*
+
+   Answer: The code is two **nested** loops: the outer loop runs `N` times and, for **every one** of those turns, the inner loop runs `M` times from the beginning.
+
+   Time complexity
+   ```
+   outer loop  : N iterations
+   inner loop  : M iterations, for EACH outer iteration
+   total body  : N x M executions
+   ```
+   - **Time complexity = `O(N × M)`.**
+   - If both collections hold the same `n` items, this becomes **`O(n²)`** — the classic quadratic case.
+
+   The rules used
+
+| Structure | Rule | Result |
+|---|---|---|
+| **Nested** loops | **multiply** the counts | `O(N × M)` |
+| **Consecutive** (one after the other) loops | **add** the counts | `O(N + M)` |
+| Loop that **halves** the range each time | logarithmic | `O(log n)` |
+| Loop inside a loop inside a loop | multiply three times | `O(n³)` |
+
+   - Note the difference this makes:
+   ```
+   for i in N:          for i in N:
+       for j in M:          ...
+           ...          for j in M:      -> O(N + M), NOT O(N x M)
+   ```
+
+   Space complexity
+   - Only the two loop counters `i` and `j` are stored, and neither grows with the input size.
+   - **Space complexity = `O(1)`** — constant.
+   - The input collections themselves are **not** counted; space complexity measures the **auxiliary** memory the algorithm adds.
+   - If the loop body stored one result per pair — for example filling an `N × M` matrix — the space would rise to **`O(N × M)`**.
+
+   Points to note
+   - `O(N × M)` is the honest answer when `N` and `M` are **independent**. Writing `O(n²)` is correct only if they are the same size; say which assumption you are making.
+   - The **loop body matters.** The analysis above assumes the body is `O(1)`. If the body itself costs `O(k)`, the total becomes `O(N × M × k)`.
+   - For `N = M = 1000` the body runs **1,000,000** times — which is why quadratic algorithms stop being usable at surprisingly small sizes.
+
+## 3. What is complexity of Algorithm? Categorize complexity of Algorihm. *[BKSP Assistant Programmer 13.07.2024 CMPCT 1458 (ET: N/A)]*
+
+Answer: Complexity of an algorithm is a measure of the resources it needs — how much time it takes and how much memory it uses — written as a function of the input size `n`.
+
+   Two main kinds
+   - Time complexity — how the running time grows as `n` grows.
+   - Space complexity — how much extra memory is needed as `n` grows.
+
+   Categorised by case
+   - Best case (Big Omega, Ω) — the minimum work, on the most favourable input.
+   - Average case (Big Theta, Θ) — the expected work over typical inputs.
+   - Worst case (Big O) — the maximum work. This is the one usually quoted, because it gives a guarantee.
+
+   Categorised by growth rate, from fastest to slowest
+
+   | Notation | Name | Example |
+   |---|---|---|
+   | O(1) | Constant | Array index access |
+   | O(log n) | Logarithmic | Binary search |
+   | O(n) | Linear | Linear search |
+   | O(n log n) | Linearithmic | Merge sort, heap sort |
+   | O(n²) | Quadratic | Bubble sort, selection sort |
+   | O(n³) | Cubic | Naive matrix multiplication |
+   | O(2ⁿ) | Exponential | Naive recursive Fibonacci |
+   | O(n!) | Factorial | Brute-force travelling salesman |
+
+   How growth rates compare
+   ![Common complexity curves plotted against input size: constant, logarithmic, linear, linearithmic, quadratic and exponential, in increasing order of growth](images/big-o-notation-gfg.png)
+
+   *The order that matters: **O(1) < O(log n) < O(n) < O(n log n) < O(n²) < O(2ⁿ) < O(n!)**. The gap is not academic — at n = 10⁶, an O(n log n) algorithm finishes while an O(n²) one is still running days later. (Diagram: GeeksforGeeks, "Big O Notation Tutorial".)*
+
+## 4. (ক) Algorithm-এর Computational Complexity এর সংজ্ঞা লিখুন। *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
+
+Answer: (Answered in English, as required for IT topics.)
+
+   Definition
+   - The **computational complexity** of an algorithm is the amount of **resources — time and memory — that it needs, expressed as a function of the input size `n`**.
+   - It answers *"how does the cost **grow** when the input grows?"*, **not** *"how many seconds does it take on this machine?"*
+
+   Why it is defined that way
+   - Measuring actual seconds is useless for comparing algorithms: the answer would change with the **machine**, the **compiler**, the **language**, and even what else the computer is doing at the time.
+   - Complexity deliberately **ignores all of those**, so the measure is the same everywhere and for all time. This is called **asymptotic analysis**.
+   - The classic illustration: linear search on a fast machine may beat binary search on a slow one for small `n` — but past a crossover point binary search wins **on the slower machine**, and keeps winning for ever after. Only the growth rate matters in the end.
+
+   The two kinds
+
+| | What it counts |
+|---|---|
+| **Time complexity** | the number of **basic operations** — comparisons, assignments, arithmetic — as a function of `n` |
+| **Space complexity** | the **extra memory** used beyond the input itself |
+
+   The notations
+
+| Notation | Meaning | Reads as |
+|---|---|---|
+| **`O(f(n))`** | **upper** bound — it is never worse than this | "at most" — the worst case |
+| **`Ω(f(n))`** | **lower** bound — it is never better than this | "at least" — the best case |
+| **`Θ(f(n))`** | **tight** bound — upper and lower are the same | "exactly this order" |
+
+   The three cases
+   - **Best case** — the most favourable input (linear search: the target is first).
+   - **Average case** — the expected cost over all inputs.
+   - **Worst case** — the least favourable input (linear search: the target is absent). **This is the one normally quoted**, because it is the guarantee.
+
+   Common growth rates, best to worst
+   ```
+   O(1) < O(log n) < O(n) < O(n log n) < O(n^2) < O(n^3) < O(2^n) < O(n!)
+   ```
+
+   Example
+   - **Linear search** on `n` elements makes at most `n` comparisons and stores nothing extra → **time `O(n)`, space `O(1)`**.
+   - **Binary search** halves the range each step → **time `O(log n)`, space `O(1)`**.
+
+   Points to note
+   - Constants and lower-order terms are dropped: `3n² + 5n + 100` is simply `O(n²)`, because for large `n` the `n²` term dominates everything else.
+   - The limitation worth stating: asymptotic analysis **ignores constant factors**, so two `O(n log n)` algorithms can differ several-fold in real speed — which is exactly why quick sort beats merge sort in practice.
+
+## 5. Including Time and Space complexity.... *[RAKUB Assistant Network System Engineer 03.11.2023 CMPCT 553 (ET: BIBM)]*
+
+Answer: The question is `incomplete` — the algorithm whose complexity was to be analysed was cut off. The framework for stating time and space complexity, with standard results, is given below.
+
+   ```
+      TIME complexity  : how the number of basic OPERATIONS grows with n
+      SPACE complexity : EXTRA (auxiliary) memory needed, beyond the input
+   ```
+
+   Asymptotic notations: `O` upper bound (worst case), `Ω` lower bound (best case), `Θ` tight bound.
+
+   Order of growth, best to worst:
+   ```
+      O(1) < O(log n) < O(n) < O(n log n) < O(n^2) < O(n^3) < O(2^n) < O(n!)
+   ```
+
+   Sorting algorithms — common example
+   ```
+      Algorithm       Best        Average     Worst       Space     Stable
+      Bubble sort     O(n)        O(n^2)      O(n^2)      O(1)      Yes
+      Insertion sort  O(n)        O(n^2)      O(n^2)      O(1)      Yes
+      Merge sort      O(n log n)  O(n log n)  O(n log n)  O(n)      Yes
+      Quick sort      O(n log n)  O(n log n)  O(n^2)      O(log n)  No
+      Heap sort       O(n log n)  O(n log n)  O(n log n)  O(1)      No
+   ```
+   - Searching: linear search O(n); binary search O(log n) on a sorted array; hashing O(1) average.
+
+   How to derive a complexity
+   ```
+      1. Count the BASIC OPERATIONS as a function of n.
+      2. Drop constants and lower-order terms: 3n^2+5n+100 -> O(n^2)
+      3. Nested loops MULTIPLY; sequential loops ADD (keep the larger).
+      4. For a recurrence use the MASTER THEOREM, e.g.
+         Merge sort: T(n) = 2T(n/2) + O(n) -> O(n log n)
+   ```
+   - Space-time trade-off: `hashing` gives O(1) lookup at O(n) space; `dynamic programming` beats plain recursion by storing sub-results.
+
+## 6. What is complexity? Find the Complexity from code and explain. *[NPCBL Executive Trainee (Software) 26.05.2023 CMPCT 501 (ET: IBA)]*
+
+Answer: Complexity measures how the time and memory used by an algorithm grow with the input size `n`. The code fragment was not printed with the question, so the standard cases are worked out below.
+
+   Rules used
+   - A loop running `n` times costs `O(n)`.
+   - Nested loops multiply; consecutive loops add.
+   - A loop whose variable is halved or doubled each turn costs `O(log n)`.
+   - Only the fastest-growing term is kept, and constants are dropped.
+
+   Case 1 — single loop
+   ```c
+   for (i = 0; i < n; i++)
+       sum = sum + i;
+   ```
+   - The loop runs `n` times, each turn doing constant work → `O(n)`.
+
+   Case 2 — nested loop
+   ```c
+   for (i = 0; i < n; i++)
+       for (j = 0; j < n; j++)
+           count++;
+   ```
+   - Inner loop runs `n` times for each of the `n` outer turns → `n × n` = `O(n²)`.
+
+   Case 3 — halving loop
+   ```c
+   for (i = 1; i < n; i = i * 2)
+       printf("%d", i);
+   ```
+   - `i` takes values 1, 2, 4, 8, ... so the loop runs `log₂ n` times → `O(log n)`.
+
+   Case 4 — consecutive loops
+   ```c
+   for (i = 0; i < n; i++) a[i] = i;
+   for (j = 0; j < n; j++) b[j] = j;
+   ```
+   - `O(n) + O(n) = O(2n) = O(n)`, because constants are dropped.
+
+   - Space complexity in all four cases is `O(1)`, since only a few counter variables are used.
+
+## 7. What is Big O and Big Omega? *[Bangladesh Livestock Research Institute Assistant Maintenance Engineer 20.05.2023 CMPCT 498 (ET: N/A)]*
+
+Answer: Big O and Big Omega are asymptotic notations. They describe how the running time of an algorithm grows, one from above and one from below.
+
+   Big O (upper bound)
+   - `f(n) = O(g(n))` if there are positive constants `c` and `n₀` such that `0 ≤ f(n) ≤ c·g(n)` for all `n ≥ n₀`.
+   - It says the algorithm will never be slower than this, so it describes the worst case.
+   - It is the notation used most often, because it gives a guarantee.
+   - Example: linear search is `O(n)`; bubble sort is `O(n²)`.
+
+   Big Omega (lower bound)
+   - `f(n) = Ω(g(n))` if there are positive constants `c` and `n₀` such that `0 ≤ c·g(n) ≤ f(n)` for all `n ≥ n₀`.
+   - It says the algorithm will never be faster than this, so it describes the best case.
+   - Example: linear search is `Ω(1)` — the target may be the first element.
+
+   - The third notation, Big Theta `Θ`, holds when both bounds are the same: `0 ≤ c₁·g(n) ≤ f(n) ≤ c₂·g(n)`. Merge sort is `Θ(n log n)` because its best and worst cases are equal.
+
+   What the notations bound
+   ![Asymptotic notations plotted as curves: Big O as an upper bound above the function, Big Omega as a lower bound below it, and Theta as a tight bound sandwiching it](images/asymptotic-notation-gfg.png)
+
+   ***Big O** is the **upper** bound — "no worse than". **Big Omega** is the **lower** bound — "at least this much". **Theta** is both at once, the tight bound. Exam answers quote O because the worst case is what must be guaranteed. (Diagram: GeeksforGeeks, "Asymptotic Notation and Analysis".)*
+
+## 8. (খ) অ্যালগরিদমের complexity বলতে কী বোঝায়? কয়েকটি Sorting algorithm এর complexity উল্লেখ করুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 606 (ET: N/A)]*
+
+Answer: Complexity of an algorithm means the amount of time and memory it needs, written as a function of the input size `n`. It is a way to compare algorithms without depending on any particular computer.
+
+   - Time complexity — growth of the number of basic operations.
+   - Space complexity — growth of the extra memory used.
+   - Written with `O` (worst case), `Ω` (best case) and `Θ` (tight bound).
+
+   Complexity of common sorting algorithms
+
+   | Algorithm | Best | Average | Worst | Space | Stable |
+   |---|---|---|---|---|---|
+   | Bubble sort | O(n) | O(n²) | O(n²) | O(1) | Yes |
+   | Selection sort | O(n²) | O(n²) | O(n²) | O(1) | No |
+   | Insertion sort | O(n) | O(n²) | O(n²) | O(1) | Yes |
+   | Merge sort | O(n log n) | O(n log n) | O(n log n) | O(n) | Yes |
+   | Quick sort | O(n log n) | O(n log n) | O(n²) | O(log n) | No |
+   | Heap sort | O(n log n) | O(n log n) | O(n log n) | O(1) | No |
+
+   - Bubble sort and insertion sort reach `O(n)` in the best case only because they stop early on already sorted data.
+
+   জটিলতার শ্রেণিবিন্যাস
+   ![Growth-rate curves for constant, logarithmic, linear, linearithmic, quadratic and exponential complexity](images/big-o-notation-gfg.png)
+
+   *সাজানোর অ্যালগরিদমগুলোর তুলনা: Bubble/Selection/Insertion — **O(n²)**; Merge/Heap — **O(n log n)** সব ক্ষেত্রেই; Quick — গড়ে **O(n log n)**, worst **O(n²)**; Counting/Radix — **O(n + k)** ধরনের, তবে শর্তসাপেক্ষ। (Diagram: GeeksforGeeks, "Big O Notation Tutorial".)*
+
+## 9. Recurrence equation of binary search and solve it. *[Petrobangla Assistant Manager (IT) 16.09.2022 CMPCT 714 (ET: BUET)]*
+
+Answer:
+
+   Step 1 - form the recurrence
+   - Binary search compares the target with the middle element, which costs constant time `O(1)`.
+   - It then continues on only one half of the array, of size `n/2`.
+   - Recurrence: `T(n) = T(n/2) + c`, with base case `T(1) = c`.
+
+   Step 2 - solve by the iteration (substitution) method
+   - `T(n) = T(n/2) + c`
+   - `= [T(n/4) + c] + c = T(n/4) + 2c`
+   - `= [T(n/8) + c] + 2c = T(n/8) + 3c`
+   - After `k` steps: `T(n) = T(n/2^k) + k·c`
+
+   Step 3 - find where the recursion stops
+   - Recursion ends when `n/2^k = 1`, that is `2^k = n`, so `k = log₂ n`.
+
+   Step 4 - substitute k back
+   - `T(n) = T(1) + c·log₂ n`
+   - `= c + c·log₂ n`
+   - `= O(log n)`
+
+   Cross-check with the Master Theorem
+   - Form `T(n) = aT(n/b) + f(n)` with `a = 1, b = 2, f(n) = O(1)`.
+   - `n^(log_b a) = n^(log₂ 1) = n⁰ = 1`, which equals `f(n)`, so Case 2 applies.
+   - Result: `T(n) = Θ(n⁰ · log n) = Θ(log n)`. Both methods agree.
+
+## 10. Find out Best case, Worst case complexity of Binary search, Quick sort, Depth First Search. *[RPGCL Assistant Manager (ICT) 2022 CMPCT 653 (ET: BUET)]*
+
+Answer:
+
+   | Algorithm | Best case | Worst case | Space |
+   |---|---|---|---|
+   | Binary search | O(1) | O(log n) | O(1) iterative, O(log n) recursive |
+   | Quick sort | O(n log n) | O(n²) | O(log n) average, O(n) worst |
+   | Depth First Search | O(V + E) | O(V + E) | O(V) |
+
+   Binary search
+   - Best case `O(1)` — the target happens to be the middle element on the first comparison.
+   - Worst case `O(log n)` — the target sits at an end or is absent, so the array is halved `log₂ n` times.
+
+   Quick sort
+   - Best case `O(n log n)` — every pivot splits the array into two equal halves.
+   - Worst case `O(n²)` — every pivot is the smallest or largest element, which happens on already sorted data with a first-element pivot.
+
+   Depth First Search
+   - Both cases are `O(V + E)`, because DFS visits every vertex once and looks at every edge once, whatever the shape of the graph.
+   - With an adjacency matrix instead of a list, it becomes `O(V²)`.
+
+   The complexity table in picture form
+   ![Asymptotic notation curves showing upper, lower and tight bounds on a function's growth](images/asymptotic-notation-gfg.png)
+
+   *Binary search O(log n) / O(log n); quick sort O(n log n) average, O(n²) worst; DFS O(V + E) in every case because it touches each vertex and edge once. (Diagram: GeeksforGeeks, "Asymptotic Notation and Analysis".)*
+
+## 11. Data structure: Complexity O(N^2). [Full question collect সম্ভব হয় নি] *[RAKUB Programmer (PO) 12.10.2021 CMPCT 853 (ET: N/A)]*
+
+Answer: The question is `incomplete` — the paper records that the full question could not be collected. It concerns operations of complexity `O(N^2)`, covered below.
+
+    What it means: `Quadratic` growth — doubling the input makes the work four times greater. Practical limit is roughly N = 10,000.
+
+    Where it comes from — nested loops, each running N times:
+    ```java
+       for (i = 0; i < n; i++)
+           for (j = 0; j < n; j++)
+               // O(1) work                          ->  O(n^2)
+    ```
+    A triangular nested loop (`for j = i to n`) is still O(n^2) — half the work, same order, since constants are dropped.
+
+    Common O(N^2) cases
+    ```
+       Bubble / Selection sort         : O(n^2) always
+       Insertion sort                  : O(n^2) worst, O(n) nearly sorted
+       Quick sort                      : O(n^2) worst case (bad pivot)
+       Matrix add / transpose (n x n)  : O(n^2)
+       BFS/DFS/Dijkstra with adjacency MATRIX : O(V^2)
+       Comparing all pairs of elements : O(n^2) pairs
+    ```
+
+    How it is usually improved
+    ```
+       Problem              O(n^2) way          Better way
+       Sorting               Bubble/selection    Merge/heap sort : O(n log n)
+       Finding duplicates    Compare every pair  Hash set        : O(n)
+       Two-sum               Try every pair      Hash map        : O(n)
+       Graph traversal       Adjacency matrix    Adjacency list  : O(V+E)
+    ```
+    - Trade-off is `space for time`: a hash set costs O(n) extra memory but cuts duplicate-checking from O(n²) to O(n).
+    - Examiners look for: O(n²) is fine for small n but unacceptable for large n; standard cures are sorting first, hashing, DP, or a better data structure.
+
+## 12. Solve the recurrence relation: T(n) = 3T(n-1) + 2, T(1) = 1. *[BPSC Assistant Programmer (Ministry of Health) 2021 CMPCT 915 (ET: N/A)]*
+
+Answer: This is a subtract-and-conquer recurrence, so the Master Theorem does not apply. It is solved by iteration (repeated substitution).
+
+    Step 1 - expand the relation
+    - `T(n) = 3T(n-1) + 2`
+    - `= 3[3T(n-2) + 2] + 2 = 3²T(n-2) + 3·2 + 2`
+    - `= 3²[3T(n-3) + 2] + 3·2 + 2 = 3³T(n-3) + 3²·2 + 3·2 + 2`
+
+    Step 2 - write the general pattern after k steps
+    - `T(n) = 3^k · T(n-k) + 2·(3^(k-1) + 3^(k-2) + ... + 3 + 1)`
+
+    Step 3 - stop at the base case
+    - The base case `T(1)` is reached when `n - k = 1`, so `k = n - 1`.
+    - `T(n) = 3^(n-1) · T(1) + 2·(3^(n-2) + 3^(n-3) + ... + 1)`
+
+    Step 4 - sum the geometric series
+    - The series `1 + 3 + 3² + ... + 3^(n-2)` has `n-1` terms with ratio 3.
+    - Sum `= (3^(n-1) - 1) / (3 - 1) = (3^(n-1) - 1) / 2`
+
+    Step 5 - substitute and simplify
+    - `T(n) = 3^(n-1) · 1 + 2 · (3^(n-1) - 1)/2`
+    - `= 3^(n-1) + 3^(n-1) - 1`
+    - `= 2 · 3^(n-1) - 1`
+
+    Verification
+    - `T(1) = 2·3⁰ - 1 = 2 - 1 = 1` ✓
+    - `T(2) = 3(1) + 2 = 5`, formula gives `2·3 - 1 = 5` ✓
+    - `T(3) = 3(5) + 2 = 17`, formula gives `2·9 - 1 = 17` ✓
+
+    Final answer
+    - `T(n) = 2 · 3^(n-1) - 1`, which is `O(3ⁿ)` — exponential growth.
+
+## 13. There are no well-defined standards for writing algorithms. Efficiency of an algorithm depends on several factors. Similarly, complexity of an algorithm also depends of several factors. Describe the algorithm complexity factors. *[Sonali & Janata Bank Officer (IT) 2020 CMPCT 983-984 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)], [Sonali and Developement Bank Senior Officer (IT) 03.11.2020]*
+
+Answer: The complexity of an algorithm is decided by several factors, some belonging to the algorithm itself and some to the environment it runs in.
+
+    (a) Input size (n)
+    - The main factor. Complexity is always written as a function of `n`, because cost grows with the amount of data.
+
+    (b) Nature of the input
+    - Already sorted, reverse sorted or random data can change the case. Quick sort is `O(n log n)` on random data but `O(n²)` on sorted data.
+
+    (c) Number of basic operations
+    - Comparisons, assignments, arithmetic operations and swaps are counted. Loops multiply this count.
+
+    (d) Loop and recursion structure
+    - A single loop gives `O(n)`, nested loops give `O(n²)`, and a halving loop gives `O(log n)`. Recursion depth adds stack cost.
+
+    (e) Data structure used
+    - The same operation costs differently in different structures. Searching is `O(n)` in an array, `O(log n)` in a balanced BST and `O(1)` on average in a hash table.
+
+    (f) Memory and space needs
+    - Extra arrays, recursion stack and auxiliary structures decide the space complexity.
+
+    (g) Environment factors
+    - Processor speed, memory size, cache behaviour, compiler quality and programming language all change the actual running time — but not the asymptotic complexity, which is why they are ignored in `O` notation.
+
+   What "efficiency" means
+   ![An algorithm shown as a finite sequence of well-defined steps transforming an input into an output](images/what-is-algorithm-gfg.webp)
+
+   *An algorithm must be **finite, definite, have input and output, and be effective**. Efficiency is then measured in two currencies — **time** (how many basic operations) and **space** (how much extra memory) — both expressed as a function of the input size n. (Diagram: GeeksforGeeks, "Introduction to Algorithms".)*
+
+## 14. Write an algorithm which complexity is O(logn). *[DESCO Sub-Assistant Engineer (CSE) 2019 CMPCT 1122 (ET: BUET)]*
+
+Answer: Binary search runs in `O(log n)`, because each comparison discards half of the remaining elements.
+
+    ```
+    BinarySearch(A, n, target)
+      low = 0
+      high = n - 1
+      while low <= high
+          mid = low + (high - low) / 2
+          if A[mid] == target
+              return mid
+          else if A[mid] < target
+              low = mid + 1
+          else
+              high = mid - 1
+      return -1
+    ```
+
+    Why it is O(log n)
+    - Search space goes `n → n/2 → n/4 → ... → 1`.
+    - After `k` steps the size is `n / 2^k`. Setting `n / 2^k = 1` gives `k = log₂ n`.
+    - So the loop runs at most `log₂ n` times → `O(log n)`.
+
+    A second example — a loop that doubles its counter
+    ```c
+    for (i = 1; i < n; i = i * 2)
+        printf("%d ", i);
+    ```
+    - `i` takes 1, 2, 4, 8, ... and stops past `n`, so it runs `log₂ n` times → `O(log n)`.
+
+    - Other `O(log n)` operations: search, insert and delete in a balanced BST or AVL tree, and heap insertion.
+
+## 15. Find time and space complexity like below pseudo code. *[Bangladesh Bank Assistant Programmer 2016 CMPCT 1266 (ET: N/A)]*
+```c
+for(i=0; i<n;i++)
+for(j=0; j<n;j++)
+for(k=0; k<n;k++)
+count++;
+```
+
+    Answer: There are **three** loops, each nested inside the previous one, and each runs `n` times.
+
+    Time complexity
+    ```
+    outer loop i : runs n times
+    middle loop j: runs n times for EACH i          -> n x n
+    inner loop k : runs n times for EACH j          -> n x n x n
+    ```
+    - Total executions of `count++` = **`n³`**.
+    - **Time complexity = `O(n³)` — cubic.**
+
+    Written as a sum
+    $$\sum_{i=0}^{n-1}\ \sum_{j=0}^{n-1}\ \sum_{k=0}^{n-1} 1 \;=\; n \times n \times n \;=\; n^3$$
+
+    Space complexity
+    - Only four variables are stored: the counters `i`, `j`, `k` and the accumulator `count`.
+    - **None of them grows with `n`.**
+    - **Space complexity = `O(1)` — constant.**
+
+    The rule confirmed
+    - **Nested loops multiply their counts.** `k` levels of nesting, each running `n` times, give **`O(n^k)`**.
+
+| Code shape | Complexity |
+|---|---|
+| one loop to `n` | `O(n)` |
+| two nested loops to `n` | `O(n²)` |
+| **three nested loops to `n`** | **`O(n³)`** |
+| three **consecutive** loops to `n` | `O(n)` — they **add**, not multiply |
+
+    How fast cubic becomes impractical
+
+| n | `count++` executions |
+|---|---|
+| 10 | 1,000 |
+| 100 | 1,000,000 |
+| 1,000 | 1,000,000,000 |
+| 10,000 | 10¹² — hours of computation |
+
+    Points to note
+    - Watch the **loop bounds**. If the inner loops started at `i` and `j` instead of 0, the count would be `n(n+1)(n+2)/6 ≈ n³/6` — still **`O(n³)`**, because Big-O drops the constant `1/6`.
+    - The real-world example of this shape is **naive matrix multiplication** and **Floyd-Warshall**, both `O(n³)`.
+    - Time and space are independent: this algorithm is cubic in time yet constant in space, because it computes a great deal but **stores** almost nothing.
+
+## 16. Determine the time complexity of a given function (nested loop). *[Combined Bank Senior Officer (IT) 31.01.2022]*
+
+```
+Slow_solution(n){
+result = 0;
+for i in to (n){
+for j in to (i+ 1){
+result +=1;)
+return result;}
+```
+
+Answer: The inner loop runs `i + 1` times for each value of `i`. So the statement `result += 1` runs `1 + 2 + ... + n = n(n+1)/2` times. The time complexity is `O(n²)` (quadratic), and the space complexity is `O(1)`.
+
+The printed code has misprints (`for i in to (n)`, `;)` and missing braces). Its clear meaning is "for `i` from 0 to `n−1`, and for `j` from 0 to `i`". Read like this:
+
+```
+Slow_solution(n) {
+    result = 0
+    for i in range(n):            # i = 0, 1, ..., n-1
+        for j in range(i + 1):    # j = 0, 1, ..., i  -> runs i+1 times
+            result += 1
+    return result
+}
+```
+
+Step 1: count how many times the inner loop runs
+
+| Value of `i` | Inner loop runs | Total so far |
+|---|---|---|
+| 0 | 1 time | 1 |
+| 1 | 2 times | 3 |
+| 2 | 3 times | 6 |
+| ... | ... | ... |
+| n − 1 | n times | n(n+1)/2 |
+
+Step 2: add them up
+
+```
+T(n) = 1 + 2 + 3 + ... + n
+     = n(n + 1) / 2
+     = (n² + n) / 2
+```
+
+Step 3: keep the biggest term
+
+- Drop the constant `1/2`.
+- Drop the smaller term `n`, because `n²` grows much faster.
+- So `T(n) = O(n²)`. It is also `Θ(n²)`, because the count is exactly `n(n+1)/2` for every input of size `n`.
+
+Example (n = 4)
+- `i = 0`: 1, `i = 1`: 2, `i = 2`: 3, `i = 3`: 4 runs.
+- Total = `1 + 2 + 3 + 4 = 10 = 4 × 5 / 2`. The function returns 10.
+- For `n = 1000` the body runs `500,500` times.
+
+Space complexity
+- Only `result`, `i` and `j` are stored. Their number does not grow with `n`.
+- So the extra space is `O(1)`.
+
+Final answer: Time complexity = `O(n²)`, Space complexity = `O(1)`.
+
+Points to note
+- Nested loops multiply. Here the inner count depends on `i`, so add the counts `1 + 2 + ... + n` instead of simply writing `n × n`. The result is still `O(n²)`.
+- If the inner loop ran `i` times (not `i + 1`), the total would be `n(n−1)/2`. That is also `O(n²)`.
+- The function only computes `n(n+1)/2`. The formula `result = n * (n + 1) / 2` gives the same value in `O(1)` time. That is why the function is called "Slow_solution".
+
+## 17. Short higher to lower time complexity n^100 vs 2^n vs logn vs n! *[EGCB Assistant Engineer (ICT) 2022 (ET: BUET)]*
+
+Answer: From higher (fastest growing) to lower (slowest growing): `n! > 2^n > n^100 > log n`, that is `O(n!) > O(2^n) > O(n^100) > O(log n)`.
+
+(The word "Short" in the question is a misprint of "Sort". The question asks us to arrange the four functions by how fast they grow.)
+
+Time complexity tells how the running time grows when the input size `n` becomes very large. So we compare the functions for large `n`, not for small `n`.
+
+The four classes
+
+| Function | Name of the class | Simple meaning |
+|---|---|---|
+| `n!` | factorial | `1 × 2 × 3 × ... × n`, grows the fastest |
+| `2^n` | exponential | doubles every time `n` grows by 1 |
+| `n^100` | polynomial | `n` multiplied by itself 100 times |
+| `log n` | logarithmic | grows very slowly; doubling `n` adds only 1 (base 2) |
+
+Why each one is bigger than the next
+
+n! versus 2^n
+- `2^n = 2 × 2 × 2 × ... × 2` (n factors).
+- `n! = 1 × 2 × 3 × ... × n` (n factors). From the third factor on, every factor of `n!` is bigger than 2.
+- So `n!` passes `2^n` very early: `4! = 24 > 2^4 = 16`, and `n! > 2^n` for every `n ≥ 4`.
+
+2^n versus n^100
+- Take log base 2 of both: `log₂(2^n) = n` and `log₂(n^100) = 100 log₂ n`.
+- `n` grows much faster than `100 log₂ n`, so in the end `2^n` wins.
+- Any exponential `a^n` (with `a > 1`) beats any polynomial `n^k`, even when `k` is as big as 100.
+- The crossover is late: `2^n > n^100` for every `n ≥ 997`.
+
+n^100 versus log n
+- Any polynomial grows faster than a logarithm. For `n = 1024`, `log₂ n = 10`, while `n^100` is a number with more than 300 digits.
+
+Example (values written as powers of 10)
+```
+n        log2 n     n^100        2^n             n!
+10       3.32       10^100       10^3.01         10^6.56
+1000     9.97       10^300       10^301.03       10^2567.6
+```
+- At `n = 10`, `n^100` is the biggest. This is why we look only at large `n`.
+- At `n = 1000`, the true order already shows: `n! > 2^n > n^100 > log n`.
+
+Final answer
+```
+Higher to lower :  O(n!)  >  O(2^n)  >  O(n^100)  >  O(log n)
+Lower to higher :  O(log n)  <  O(n^100)  <  O(2^n)  <  O(n!)
+```
+
+Points to note
+- Common mistake: thinking `n^100` is bigger than `2^n` because 100 is a big number. For small `n` it is, but asymptotically `2^n` is always bigger.
+- The standard growth ladder is `log n < n^k < 2^n < n! < n^n`.
+- An algorithm with `O(n^100)` is "polynomial time", while `O(2^n)` and `O(n!)` are "exponential time" and become useless even for moderate `n`.
+
+## 18. 7 (a) What do you mean by complexity of an algorithm? Briefly explain. 5 marks *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+Answer: The complexity of an algorithm is a measure of how much time and how much memory it needs, written as a function of the input size `n`. It lets us compare two algorithms without depending on a particular computer.
+
+In simple words: complexity tells how fast the work grows when the input grows.
+
+Two types of complexity
+
+| Type | What it measures | Example |
+|---|---|---|
+| Time complexity | Number of basic steps the algorithm does | One loop over `n` items: O(n) |
+| Space complexity | Memory it uses (input plus extra memory) | Making a new array of size `n`: O(n) |
+
+Why we count steps, not seconds
+- Seconds change with the CPU, the language and the compiler.
+- The number of steps depends only on the algorithm and the input.
+
+Three cases
+
+| Case | Meaning | Linear search example |
+|---|---|---|
+| Best case | Fewest steps | Item is first: 1 comparison, O(1) |
+| Average case | Expected steps for a usual input | About n/2 comparisons, O(n) |
+| Worst case | Most steps | Item is last or missing: n comparisons, O(n) |
+
+Example: finding the complexity of a code
+```c
+int sum = 0;                    // 1 step
+for (int i = 0; i < n; i++)     // loop runs n times
+    sum = sum + a[i];           // n steps
+```
+```
+The work is proportional to n (some constant x n + some constant)
+Drop the constants -> O(n)
+Extra memory: only sum and i -> O(1)
+```
+
+Order of growth (slow growth to fast growth)
+```
+O(1) < O(log n) < O(n) < O(n log n) < O(n^2) < O(2^n) < O(n!)
+```
+- For `n = 1000`: linear search needs up to 1000 comparisons, but binary search (on sorted data) needs only about 10.
+
+Points to note
+- Big O gives an upper bound. We usually quote the worst case because it is a guarantee.
+- We keep only the biggest term: `3n^2 + 5n + 2` is `O(n^2)`.
+- Often one is traded for the other: using more memory can save time.
+
 # Dynamic Programming & Greedy Algorithms (9)
 
 ## 1. State the Principle of Optimality in Dynamic Programming. How does it distinguish Dynamic Programming from Greedy Algorithms? *[Combined Bank Senior Officer (IT) 17.10.2025 CMPCT 1420 (ET: E-Zone)]*
@@ -4320,6 +6222,384 @@ Answer: The two statements were not printed with the question, so two commonly a
    (d) "A graph with distinct edge weights has a unique minimum spanning tree and unique shortest paths." — True for the MST.
    - When all edge weights are different, the MST is unique, because at every cut there is exactly one cheapest crossing edge and no tie can be broken two ways.
    - Shortest paths are also unique when all weights are distinct and no two different paths happen to add up to the same total. Distinct edge weights alone do not force distinct path sums, so this part must be stated carefully.
+
+# Dynamic Programming (7)
+
+## 1. A communication link is established from Cox’s Bazar to Kuakata through a sequence of stations M_1, M_2, M_3, \dots, M_n. Each location can have at most one repeater, and the distance between consecutive locations is given by P_i > 0. For reliable communication, two selected repeater stations must be at least K kilometers apart. Using Dynamic Programming, determine the maximum number of repeaters that can be installed while maintaining the required minimum distance between any two selected stations. [BSCCPL AME 21-08-2026 (BUET)]
+
+Answer: This is a "maximum number of selections with a minimum gap" problem. Convert the gaps `Pᵢ` into absolute positions first, then apply DP.
+
+   Step 1 - build absolute positions
+   - `pos[1] = 0`
+   - `pos[i] = pos[i-1] + P[i-1]` for `i = 2 to n`
+   - Now the condition becomes: two chosen stations `i` and `j` are valid if `pos[j] − pos[i] ≥ K`.
+
+   Step 2 - define the DP state
+   - `dp[i]` = the maximum number of repeaters that can be installed among stations `1 … i`, with a repeater placed at station `i`.
+
+   Step 3 - recurrence
+   - `dp[i] = 1 + max( dp[j] )` for all `j < i` such that `pos[i] − pos[j] ≥ K`
+   - If no such `j` exists, `dp[i] = 1` (station `i` is the first repeater).
+   - Base case: `dp[1] = 1`.
+
+   Step 4 - answer
+   - `Answer = max( dp[i] )` for `i = 1 to n`
+
+   ```
+   MaxRepeaters(P[], n, K)
+     pos[1] = 0
+     for i = 2 to n
+         pos[i] = pos[i-1] + P[i-1]
+
+     for i = 1 to n
+         dp[i] = 1
+         for j = 1 to i-1
+             if pos[i] - pos[j] >= K and dp[j] + 1 > dp[i]
+                 dp[i] = dp[j] + 1
+
+     return max(dp[1..n])
+   ```
+
+   Example — `pos = 0, 3, 7, 10, 15` and `K = 5`
+   - `dp[1] = 1` (station at 0)
+   - `dp[2] = 1` (3 − 0 = 3 < 5)
+   - `dp[3] = 2` (7 − 0 = 7 ≥ 5, so `dp[1] + 1`)
+   - `dp[4] = 2` (10 − 3 = 7 ≥ 5, so `dp[2] + 1`)
+   - `dp[5] = 3` (15 − 7 = 8 ≥ 5, so `dp[3] + 1`)
+   - Answer = `3` repeaters, at positions 0, 7 and 15.
+
+   - Time complexity `O(n²)`, space `O(n)`.
+   - Because positions are increasing, binary search can find the latest valid `j` and reduce this to `O(n log n)`. A simple greedy (always take the next station that is `K` away) also works here and runs in `O(n)`, but the DP formulation is what the question asks for.
+
+## 2. The maximum subarray is the task of finding a contiguous subarray with the largest sum within a given one dimentional array of numbers. Suppose the array is: A: [-2, 1, -3, -1, 2, 1, -5, 4] *[BPDB Assistant Engineer (CSE) 24.02.2023 CMPCT 448 (ET: BUET)]*
+
+Answer: Kadane's algorithm solves this in one pass. At each index it decides whether to extend the previous subarray or start fresh from the current element.
+
+   ```
+   Kadane(A, n)
+     maxSoFar = A[0]
+     currentMax = A[0]
+     for i = 1 to n-1
+         currentMax = max(A[i], currentMax + A[i])
+         maxSoFar  = max(maxSoFar, currentMax)
+     return maxSoFar
+   ```
+
+   Trace on `A = [-2, 1, -3, -1, 2, 1, -5, 4]`
+
+   | i | A[i] | currentMax = max(A[i], currentMax + A[i]) | maxSoFar |
+   |---|---|---|---|
+   | 0 | −2 | −2 | −2 |
+   | 1 | 1 | max(1, −1) = 1 | 1 |
+   | 2 | −3 | max(−3, −2) = −2 | 1 |
+   | 3 | −1 | max(−1, −3) = −1 | 1 |
+   | 4 | 2 | max(2, 1) = 2 | 2 |
+   | 5 | 1 | max(1, 3) = 3 | 3 |
+   | 6 | −5 | max(−5, −2) = −2 | 3 |
+   | 7 | 4 | max(4, 2) = 4 | 4 |
+
+   Final answer
+   - Maximum subarray sum = `4`
+   - The subarray is `[4]`, the single last element (index 7).
+   - Runner-up is `[2, 1]` with sum 3, which is why `maxSoFar` sat at 3 before the last step.
+   - Time complexity `O(n)`, space `O(1)`. The brute-force method of checking all subarrays would cost `O(n²)`.
+
+## 3. What is Dynamic programming? Explain with example. *[Dhaka Mass Transit Company Limited (DMTCL) Assistant Engineer (ICT) 27.01.2023 CMPCT 474 (ET: N/A)]*
+
+Answer: Dynamic programming is a technique that solves a problem by breaking it into smaller subproblems, solving each subproblem only once, and storing its answer so it is never recomputed.
+
+   Two conditions a problem must satisfy
+   - Optimal substructure — the optimal answer to the whole problem is built from optimal answers to its subproblems.
+   - Overlapping subproblems — the same subproblem appears again and again during recursion.
+
+   Two approaches
+   - Memoization (top-down) — write the natural recursion, but cache each result in a table. Entries are filled only when actually needed. Easy to write by modifying a recursive solution.
+   - Tabulation (bottom-up) — fill the table iteratively from the smallest subproblem upward. No recursion overhead, and better when every subproblem must be solved anyway.
+
+   Example — Fibonacci numbers
+   - Plain recursion `fib(n) = fib(n-1) + fib(n-2)` recomputes `fib(3)` many times and costs `O(2ⁿ)`.
+   - With DP, each `fib(i)` is computed once:
+
+   ```
+   Fib(n)
+     dp[0] = 0
+     dp[1] = 1
+     for i = 2 to n
+         dp[i] = dp[i-1] + dp[i-2]
+     return dp[n]
+   ```
+   - Time drops from `O(2ⁿ)` to `O(n)`, space is `O(n)` — or `O(1)` if only the last two values are kept.
+
+   - Other classic DP problems: 0/1 Knapsack, Longest Common Subsequence, Matrix Chain Multiplication, Floyd-Warshall, coin change, edit distance.
+
+   The two ways of writing DP
+   ![Top-down memoisation with cached recursive calls shown beside bottom-up tabulation filling a table from the smallest subproblem upward](images/dp-memo-vs-tab-gfg.webp)
+
+   *Dynamic programming needs two properties: **overlapping subproblems** and **optimal substructure**. Fibonacci is the standard demonstration — plain recursion recomputes F(3) dozens of times and costs O(2ⁿ), while storing each value once costs O(n). (Diagram: GeeksforGeeks, "Tabulation vs Memoization".)*
+
+## 4. Write down the Algorithm for determining Fibonacci number through dynamic programming. *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CMPCT 665 (ET: N/A)]*
+
+Answer: Fibonacci is the standard illustration of dynamic programming, because it has **both** properties DP requires: **optimal substructure** (`fib(n)` is built from `fib(n−1)` and `fib(n−2)`) and **overlapping subproblems** (the same values are needed again and again).
+
+   Why plain recursion is bad
+   ```
+                fib(5)
+              /        \
+         fib(4)        fib(3)
+         /    \        /    \
+     fib(3) fib(2)  fib(2) fib(1)
+     /    \
+   fib(2) fib(1)
+
+   fib(3) computed twice, fib(2) three times -> cost O(2^n)
+   ```
+   - DP fixes this by **storing each value the first time it is computed**.
+
+   1. Bottom-up (tabulation)
+   ```
+   Fib(n)
+     if n <= 1
+         return n
+     dp[0] = 0
+     dp[1] = 1
+     for i = 2 to n
+         dp[i] = dp[i-1] + dp[i-2]
+     return dp[n]
+   ```
+
+   2. Top-down (memoization)
+   ```
+   Fib(n, memo[])
+     if n <= 1
+         return n
+     if memo[n] != -1
+         return memo[n]                     // already computed: reuse it
+     memo[n] = Fib(n-1, memo) + Fib(n-2, memo)
+     return memo[n]
+   ```
+
+   3. Space-optimised — only the last two values are ever needed
+   ```
+   Fib(n)
+     if n <= 1 return n
+     a = 0 ; b = 1
+     for i = 2 to n
+         c = a + b
+         a = b
+         b = c
+     return b
+   ```
+
+   Trace for `n = 6`
+
+| i | `dp[i-2]` | `dp[i-1]` | `dp[i]` |
+|---|---|---|---|
+| 2 | 0 | 1 | **1** |
+| 3 | 1 | 1 | **2** |
+| 4 | 1 | 2 | **3** |
+| 5 | 2 | 3 | **5** |
+| 6 | 3 | 5 | **8** |
+
+   - Table: `0, 1, 1, 2, 3, 5, 8` → **`Fib(6) = 8`**
+
+   Comparison
+
+| Method | Time | Space |
+|---|---|---|
+| Plain recursion | `O(2ⁿ)` | `O(n)` stack |
+| Memoization | `O(n)` | `O(n)` table + `O(n)` stack |
+| Tabulation | `O(n)` | `O(n)` table |
+| **Space-optimised** | `O(n)` | **`O(1)`** |
+
+   Points to note
+   - **Tabulation vs memoization:** tabulation is iterative and avoids the recursion stack; memoization only computes the values actually needed. Both are `O(n)` here.
+   - The space-optimised version is the one to write in an exam unless the whole sequence is wanted — it is `O(n)` time and `O(1)` space, which cannot be improved for a simple loop.
+   - `fib(n)` grows exponentially in **value**, so `int` overflows around `n = 47`. Use `long long` or big integers for larger `n`.
+
+   Memoised or tabulated
+   ![Memoisation caching the results of recursive calls alongside tabulation building a table iteratively](images/dp-memo-vs-tab-gfg.webp)
+
+   *Top-down memoisation keeps the natural recursive shape and fills the cache lazily; bottom-up tabulation is iterative, uses no call stack and is usually faster. Both turn Fibonacci from exponential into **O(n)** time. (Diagram: GeeksforGeeks, "Tabulation vs Memoization".)*
+
+## 5. What will be the time and space complexity of the above algorithm? *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CMPCT 665 (ET: N/A)]*
+
+Answer: For the dynamic programming Fibonacci algorithm of the previous question:
+
+| Method | Time complexity | Space complexity |
+|---|---|---|
+| Plain recursion (no DP) | **`O(2ⁿ)`** | `O(n)` recursion stack |
+| **Memoization** (top-down) | **`O(n)`** | `O(n)` table + `O(n)` stack |
+| **Tabulation** (bottom-up) | **`O(n)`** | `O(n)` table |
+| **Space-optimised iterative** | **`O(n)`** | **`O(1)`** |
+
+   Time — why `O(n)`
+   - The loop runs from `i = 2` to `n`, so exactly **`n − 1` additions** are performed.
+   - Each `fib(i)` is computed **once** and then simply read from the table. No value is ever recomputed.
+   - So the total work is **linear** in `n`: `T(n) = O(n)`.
+
+   Space — why `O(n)`, and how it becomes `O(1)`
+   - The standard version keeps a `dp[]` array of `n + 1` values → **`O(n)`**.
+   - But `dp[i]` only ever needs `dp[i-1]` and `dp[i-2]`. Everything older is dead weight.
+   - Keeping just **three variables** gives the same answer in **`O(1)`** space:
+   ```
+   a = 0 ; b = 1
+   for i = 2 to n:  c = a + b ; a = b ; b = c
+   return b
+   ```
+
+   The comparison that matters — DP against plain recursion
+   ```
+   Plain recursion: the call tree has about 2^n nodes, because
+                    fib(n-2) is computed by TWO different branches,
+                    fib(n-3) by three, and so on.
+
+   DP:              each value is stored the first time, so the tree
+                    collapses into a single straight walk of n steps.
+   ```
+
+| n | Plain recursion (`2ⁿ` ops) | DP (`n` ops) |
+|---|---|---|
+| 10 | about 1,000 | 10 |
+| 30 | about 10⁹ — a few seconds | 30 |
+| 50 | about 10¹⁵ — **years** | 50 |
+
+   Points to note
+   - **Memoization trades memory for time.** The `O(n)` table is what turns `O(2ⁿ)` into `O(n)` — the single clearest example of that trade-off in the whole subject.
+   - The answer depends on **which version** is being analysed. State it: tabulation `O(n)/O(n)`, space-optimised `O(n)/O(1)`.
+   - A still faster method exists — **matrix exponentiation** gives `fib(n)` in `O(log n)` — but it is outside what this question asks.
+
+## 6. 6(b) What are the required properties to apply dynamic programming? Consider you are given 9 a set of coins of different denominations and an amount in integer. Write an algorithm using dynamic programming that calculates how many coins can make the given amount? If you can not make the amount, the algorithm outputs -1. 9 *[46th BCS Computer Science (971) (ET: BPSC)]*
+
+   for example -
+   Coins = {1, 2, 5}
+   Amount = 11
+   Output = 3,
+   explanation: Coin 5+ 5 + 1 can make 11.
+
+Answer: Dynamic programming can be used when a problem has two properties: optimal substructure and overlapping subproblems. For the coin problem, `dp[x]` stores the minimum number of coins for amount `x`, and `dp[x] = min(dp[x - c] + 1)` over every coin `c <= x`. If `dp[amount]` is never filled, the answer is `-1`. For coins `{1, 2, 5}` and amount `11`, the answer is `3` (`5 + 5 + 1`).
+
+Required properties of dynamic programming
+
+Optimal substructure
+- The best answer of the big problem is built from the best answers of smaller problems.
+- Coin example: if the best way to make 11 uses a 5 as its last coin, then the remaining coins must be the best way to make `11 - 5 = 6`.
+
+Overlapping subproblems
+- The same smaller problem is needed again and again.
+- Coin example: amount 6 is needed while solving 7 (`7 - 1`), 8 (`8 - 2`) and 11 (`11 - 5`). Plain recursion would solve 6 many times. DP solves it once and stores it in a table (`memoization` or `tabulation`).
+
+Algorithm (bottom-up tabulation)
+
+```
+MIN-COINS(coins[1..k], amount)
+    INF = amount + 1                 // larger than any real answer
+    dp[0] = 0                        // 0 coins make amount 0
+    for x = 1 to amount
+        dp[x] = INF
+    for x = 1 to amount
+        for each coin c in coins
+            if c <= x and dp[x - c] + 1 < dp[x]
+                dp[x] = dp[x - c] + 1
+    if dp[amount] = INF
+        return -1                    // amount cannot be made
+    return dp[amount]
+```
+
+The same in C
+
+```
+int minCoins(int coins[], int k, int amount) {
+    int dp[amount + 1];
+    int INF = amount + 1;
+    dp[0] = 0;
+    for (int x = 1; x <= amount; x++) {
+        dp[x] = INF;
+        for (int j = 0; j < k; j++)
+            if (coins[j] <= x && dp[x - coins[j]] + 1 < dp[x])
+                dp[x] = dp[x - coins[j]] + 1;
+    }
+    return (dp[amount] == INF) ? -1 : dp[amount];
+}
+```
+
+Dry run: coins = `{1, 2, 5}`, amount = `11`
+
+| x | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| dp[x] | 0 | 1 | 1 | 2 | 2 | 1 | 2 | 2 | 3 | 3 | 2 | 3 |
+
+How `dp[11]` is found
+- With coin 1: `dp[10] + 1 = 2 + 1 = 3`
+- With coin 2: `dp[9] + 1 = 3 + 1 = 4`
+- With coin 5: `dp[6] + 1 = 2 + 1 = 3`
+- Minimum = `3`. Following the choices back: `11 -> 6 -> 1 -> 0` uses coins `5, 5, 1`.
+
+Output = `3`
+
+Case with no answer
+- coins = `{2}`, amount = `3`: `dp[1] = INF`, `dp[2] = 1`, `dp[3] = dp[1] + 1` is still too big, so `dp[3] = INF` and the output is `-1`.
+
+Complexity
+- Time: `O(amount x k)`, where `k` is the number of coin types. For the example, `11 x 3 = 33` checks.
+- Space: `O(amount)` for the `dp` array.
+
+Points to note
+- Greedy (always take the largest coin) does not always work. For coins `{1, 3, 4}` and amount `6`, greedy gives `4 + 1 + 1` (3 coins) but DP finds `3 + 3` (2 coins).
+- Start `dp[]` with a big value (`amount + 1`), not 0, or the minimum will be wrong.
+- `dp[0] = 0` is the base case; without it nothing can be built.
+
+## 7. 8. (a) Explain the properties of dynamic programming. (4 marks) *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
+
+Answer: Dynamic programming (DP) solves a big problem by breaking it into smaller sub-problems, solving each one once and saving the result. A problem can be solved well by DP when it has two properties: optimal substructure and overlapping sub-problems.
+
+(1) Optimal substructure
+- The best answer of the big problem can be built from the best answers of its smaller sub-problems.
+- Example: if the shortest path from A to C goes through B, then its A-to-B part must also be the shortest path from A to B.
+```
+shortest(A, C) = shortest(A, B) + shortest(B, C)     (path through B)
+```
+- Not every problem has it. The longest simple path problem does not, so normal DP does not work there.
+
+(2) Overlapping sub-problems
+- The same small sub-problem comes again and again.
+- DP solves it the first time, stores the answer in a table and reuses it.
+- Example: Fibonacci, `fib(n) = fib(n-1) + fib(n-2)`
+```
+fib(5)
+|-- fib(4)
+|   |-- fib(3)
+|   |   |-- fib(2)
+|   |   `-- fib(1)
+|   `-- fib(2)      <- repeated
+`-- fib(3)          <- repeated
+    |-- fib(2)      <- repeated
+    `-- fib(1)
+```
+- `fib(3)` is needed 2 times and `fib(2)` 3 times. Plain recursion solves them every time and takes exponential time. DP solves each only once, so it takes O(n).
+
+Two ways to store the results
+
+| Point | Memoization | Tabulation |
+|---|---|---|
+| Direction | Top-down | Bottom-up |
+| Method | Recursion + saved results | Loop that fills a table |
+| Solves | Only the needed sub-problems | All sub-problems from the smallest |
+
+Tabulation example
+```c
+int fib(int n) {              // works for n up to 46 (int limit)
+    int i, f[50];
+    f[0] = 0; f[1] = 1;
+    for (i = 2; i <= n; i++)
+        f[i] = f[i-1] + f[i-2];   // use stored answers
+    return f[n];                  // fib(5) = 5
+}
+```
+
+Points to note
+- Divide and conquer (for example merge sort) has separate sub-problems, so storing results gives no benefit. Overlapping sub-problems are what make DP different.
+- DP uses extra memory to save time.
+- Common DP problems: 0/1 knapsack, longest common subsequence, matrix chain multiplication, Floyd-Warshall.
 
 # Greedy Algorithms (Fractional Knapsack) (6)
 
@@ -4931,251 +7211,6 @@ Answer: Duration is given instead of finish time, so first compute `finish[i] = 
          10
    ```
 
-# Dynamic Programming (5)
-
-## 1. A communication link is established from Cox’s Bazar to Kuakata through a sequence of stations M_1, M_2, M_3, \dots, M_n. Each location can have at most one repeater, and the distance between consecutive locations is given by P_i > 0. For reliable communication, two selected repeater stations must be at least K kilometers apart. Using Dynamic Programming, determine the maximum number of repeaters that can be installed while maintaining the required minimum distance between any two selected stations. [BSCCPL AME 21-08-2026 (BUET)]
-
-Answer: This is a "maximum number of selections with a minimum gap" problem. Convert the gaps `Pᵢ` into absolute positions first, then apply DP.
-
-   Step 1 - build absolute positions
-   - `pos[1] = 0`
-   - `pos[i] = pos[i-1] + P[i-1]` for `i = 2 to n`
-   - Now the condition becomes: two chosen stations `i` and `j` are valid if `pos[j] − pos[i] ≥ K`.
-
-   Step 2 - define the DP state
-   - `dp[i]` = the maximum number of repeaters that can be installed among stations `1 … i`, with a repeater placed at station `i`.
-
-   Step 3 - recurrence
-   - `dp[i] = 1 + max( dp[j] )` for all `j < i` such that `pos[i] − pos[j] ≥ K`
-   - If no such `j` exists, `dp[i] = 1` (station `i` is the first repeater).
-   - Base case: `dp[1] = 1`.
-
-   Step 4 - answer
-   - `Answer = max( dp[i] )` for `i = 1 to n`
-
-   ```
-   MaxRepeaters(P[], n, K)
-     pos[1] = 0
-     for i = 2 to n
-         pos[i] = pos[i-1] + P[i-1]
-
-     for i = 1 to n
-         dp[i] = 1
-         for j = 1 to i-1
-             if pos[i] - pos[j] >= K and dp[j] + 1 > dp[i]
-                 dp[i] = dp[j] + 1
-
-     return max(dp[1..n])
-   ```
-
-   Example — `pos = 0, 3, 7, 10, 15` and `K = 5`
-   - `dp[1] = 1` (station at 0)
-   - `dp[2] = 1` (3 − 0 = 3 < 5)
-   - `dp[3] = 2` (7 − 0 = 7 ≥ 5, so `dp[1] + 1`)
-   - `dp[4] = 2` (10 − 3 = 7 ≥ 5, so `dp[2] + 1`)
-   - `dp[5] = 3` (15 − 7 = 8 ≥ 5, so `dp[3] + 1`)
-   - Answer = `3` repeaters, at positions 0, 7 and 15.
-
-   - Time complexity `O(n²)`, space `O(n)`.
-   - Because positions are increasing, binary search can find the latest valid `j` and reduce this to `O(n log n)`. A simple greedy (always take the next station that is `K` away) also works here and runs in `O(n)`, but the DP formulation is what the question asks for.
-
-## 2. The maximum subarray is the task of finding a contiguous subarray with the largest sum within a given one dimentional array of numbers. Suppose the array is: A: [-2, 1, -3, -1, 2, 1, -5, 4] *[BPDB Assistant Engineer (CSE) 24.02.2023 CMPCT 448 (ET: BUET)]*
-
-Answer: Kadane's algorithm solves this in one pass. At each index it decides whether to extend the previous subarray or start fresh from the current element.
-
-   ```
-   Kadane(A, n)
-     maxSoFar = A[0]
-     currentMax = A[0]
-     for i = 1 to n-1
-         currentMax = max(A[i], currentMax + A[i])
-         maxSoFar  = max(maxSoFar, currentMax)
-     return maxSoFar
-   ```
-
-   Trace on `A = [-2, 1, -3, -1, 2, 1, -5, 4]`
-
-   | i | A[i] | currentMax = max(A[i], currentMax + A[i]) | maxSoFar |
-   |---|---|---|---|
-   | 0 | −2 | −2 | −2 |
-   | 1 | 1 | max(1, −1) = 1 | 1 |
-   | 2 | −3 | max(−3, −2) = −2 | 1 |
-   | 3 | −1 | max(−1, −3) = −1 | 1 |
-   | 4 | 2 | max(2, 1) = 2 | 2 |
-   | 5 | 1 | max(1, 3) = 3 | 3 |
-   | 6 | −5 | max(−5, −2) = −2 | 3 |
-   | 7 | 4 | max(4, 2) = 4 | 4 |
-
-   Final answer
-   - Maximum subarray sum = `4`
-   - The subarray is `[4]`, the single last element (index 7).
-   - Runner-up is `[2, 1]` with sum 3, which is why `maxSoFar` sat at 3 before the last step.
-   - Time complexity `O(n)`, space `O(1)`. The brute-force method of checking all subarrays would cost `O(n²)`.
-
-## 3. What is Dynamic programming? Explain with example. *[Dhaka Mass Transit Company Limited (DMTCL) Assistant Engineer (ICT) 27.01.2023 CMPCT 474 (ET: N/A)]*
-
-Answer: Dynamic programming is a technique that solves a problem by breaking it into smaller subproblems, solving each subproblem only once, and storing its answer so it is never recomputed.
-
-   Two conditions a problem must satisfy
-   - Optimal substructure — the optimal answer to the whole problem is built from optimal answers to its subproblems.
-   - Overlapping subproblems — the same subproblem appears again and again during recursion.
-
-   Two approaches
-   - Memoization (top-down) — write the natural recursion, but cache each result in a table. Entries are filled only when actually needed. Easy to write by modifying a recursive solution.
-   - Tabulation (bottom-up) — fill the table iteratively from the smallest subproblem upward. No recursion overhead, and better when every subproblem must be solved anyway.
-
-   Example — Fibonacci numbers
-   - Plain recursion `fib(n) = fib(n-1) + fib(n-2)` recomputes `fib(3)` many times and costs `O(2ⁿ)`.
-   - With DP, each `fib(i)` is computed once:
-
-   ```
-   Fib(n)
-     dp[0] = 0
-     dp[1] = 1
-     for i = 2 to n
-         dp[i] = dp[i-1] + dp[i-2]
-     return dp[n]
-   ```
-   - Time drops from `O(2ⁿ)` to `O(n)`, space is `O(n)` — or `O(1)` if only the last two values are kept.
-
-   - Other classic DP problems: 0/1 Knapsack, Longest Common Subsequence, Matrix Chain Multiplication, Floyd-Warshall, coin change, edit distance.
-
-   The two ways of writing DP
-   ![Top-down memoisation with cached recursive calls shown beside bottom-up tabulation filling a table from the smallest subproblem upward](images/dp-memo-vs-tab-gfg.webp)
-
-   *Dynamic programming needs two properties: **overlapping subproblems** and **optimal substructure**. Fibonacci is the standard demonstration — plain recursion recomputes F(3) dozens of times and costs O(2ⁿ), while storing each value once costs O(n). (Diagram: GeeksforGeeks, "Tabulation vs Memoization".)*
-
-## 4. Write down the Algorithm for determining Fibonacci number through dynamic programming. *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CMPCT 665 (ET: N/A)]*
-
-Answer: Fibonacci is the standard illustration of dynamic programming, because it has **both** properties DP requires: **optimal substructure** (`fib(n)` is built from `fib(n−1)` and `fib(n−2)`) and **overlapping subproblems** (the same values are needed again and again).
-
-   Why plain recursion is bad
-   ```
-                fib(5)
-              /        \
-         fib(4)        fib(3)
-         /    \        /    \
-     fib(3) fib(2)  fib(2) fib(1)
-     /    \
-   fib(2) fib(1)
-
-   fib(3) computed twice, fib(2) three times -> cost O(2^n)
-   ```
-   - DP fixes this by **storing each value the first time it is computed**.
-
-   1. Bottom-up (tabulation)
-   ```
-   Fib(n)
-     if n <= 1
-         return n
-     dp[0] = 0
-     dp[1] = 1
-     for i = 2 to n
-         dp[i] = dp[i-1] + dp[i-2]
-     return dp[n]
-   ```
-
-   2. Top-down (memoization)
-   ```
-   Fib(n, memo[])
-     if n <= 1
-         return n
-     if memo[n] != -1
-         return memo[n]                     // already computed: reuse it
-     memo[n] = Fib(n-1, memo) + Fib(n-2, memo)
-     return memo[n]
-   ```
-
-   3. Space-optimised — only the last two values are ever needed
-   ```
-   Fib(n)
-     if n <= 1 return n
-     a = 0 ; b = 1
-     for i = 2 to n
-         c = a + b
-         a = b
-         b = c
-     return b
-   ```
-
-   Trace for `n = 6`
-
-| i | `dp[i-2]` | `dp[i-1]` | `dp[i]` |
-|---|---|---|---|
-| 2 | 0 | 1 | **1** |
-| 3 | 1 | 1 | **2** |
-| 4 | 1 | 2 | **3** |
-| 5 | 2 | 3 | **5** |
-| 6 | 3 | 5 | **8** |
-
-   - Table: `0, 1, 1, 2, 3, 5, 8` → **`Fib(6) = 8`**
-
-   Comparison
-
-| Method | Time | Space |
-|---|---|---|
-| Plain recursion | `O(2ⁿ)` | `O(n)` stack |
-| Memoization | `O(n)` | `O(n)` table + `O(n)` stack |
-| Tabulation | `O(n)` | `O(n)` table |
-| **Space-optimised** | `O(n)` | **`O(1)`** |
-
-   Points to note
-   - **Tabulation vs memoization:** tabulation is iterative and avoids the recursion stack; memoization only computes the values actually needed. Both are `O(n)` here.
-   - The space-optimised version is the one to write in an exam unless the whole sequence is wanted — it is `O(n)` time and `O(1)` space, which cannot be improved for a simple loop.
-   - `fib(n)` grows exponentially in **value**, so `int` overflows around `n = 47`. Use `long long` or big integers for larger `n`.
-
-   Memoised or tabulated
-   ![Memoisation caching the results of recursive calls alongside tabulation building a table iteratively](images/dp-memo-vs-tab-gfg.webp)
-
-   *Top-down memoisation keeps the natural recursive shape and fills the cache lazily; bottom-up tabulation is iterative, uses no call stack and is usually faster. Both turn Fibonacci from exponential into **O(n)** time. (Diagram: GeeksforGeeks, "Tabulation vs Memoization".)*
-
-## 5. What will be the time and space complexity of the above algorithm? *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CMPCT 665 (ET: N/A)]*
-
-Answer: For the dynamic programming Fibonacci algorithm of the previous question:
-
-| Method | Time complexity | Space complexity |
-|---|---|---|
-| Plain recursion (no DP) | **`O(2ⁿ)`** | `O(n)` recursion stack |
-| **Memoization** (top-down) | **`O(n)`** | `O(n)` table + `O(n)` stack |
-| **Tabulation** (bottom-up) | **`O(n)`** | `O(n)` table |
-| **Space-optimised iterative** | **`O(n)`** | **`O(1)`** |
-
-   Time — why `O(n)`
-   - The loop runs from `i = 2` to `n`, so exactly **`n − 1` additions** are performed.
-   - Each `fib(i)` is computed **once** and then simply read from the table. No value is ever recomputed.
-   - So the total work is **linear** in `n`: `T(n) = O(n)`.
-
-   Space — why `O(n)`, and how it becomes `O(1)`
-   - The standard version keeps a `dp[]` array of `n + 1` values → **`O(n)`**.
-   - But `dp[i]` only ever needs `dp[i-1]` and `dp[i-2]`. Everything older is dead weight.
-   - Keeping just **three variables** gives the same answer in **`O(1)`** space:
-   ```
-   a = 0 ; b = 1
-   for i = 2 to n:  c = a + b ; a = b ; b = c
-   return b
-   ```
-
-   The comparison that matters — DP against plain recursion
-   ```
-   Plain recursion: the call tree has about 2^n nodes, because
-                    fib(n-2) is computed by TWO different branches,
-                    fib(n-3) by three, and so on.
-
-   DP:              each value is stored the first time, so the tree
-                    collapses into a single straight walk of n steps.
-   ```
-
-| n | Plain recursion (`2ⁿ` ops) | DP (`n` ops) |
-|---|---|---|
-| 10 | about 1,000 | 10 |
-| 30 | about 10⁹ — a few seconds | 30 |
-| 50 | about 10¹⁵ — **years** | 50 |
-
-   Points to note
-   - **Memoization trades memory for time.** The `O(n)` table is what turns `O(2ⁿ)` into `O(n)` — the single clearest example of that trade-off in the whole subject.
-   - The answer depends on **which version** is being analysed. State it: tabulation `O(n)/O(n)`, space-optimised `O(n)/O(1)`.
-   - A still faster method exists — **matrix exponentiation** gives `fib(n)` in `O(log n)` — but it is outside what this question asks.
-
 # Graph Representation (Adjacency Matrix vs List) (4)
 
 ## 1. Problem solved more efficiently in adjacency list representation then adjacency matrix representation and problem solved more effective in adjacency matrix adjacency list. *[Combined Bank Assistant Programmer 09.06.2023 CMPCT 495 (ET: N/A)]*
@@ -5251,7 +7286,7 @@ Answer: In binary-heap numbering, the children of node `i` are `2i` and `2i+1`. 
    - Total 1s in the matrix = 12 = `2 × 6`, matching the 6 edges of a 7-vertex tree (`V − 1 = 6`).
    - Space used: the matrix takes `7 × 7 = 49` cells, while the list stores only 12 entries — a clear illustration of why sparse graphs favour the list.
 
-## 3. (b) How a graph can be represented? Explain with example. *[BPSC Assistant Programmer (CSE) 2019 CMPCT 1125-1127 (ET: N/A)]*
+## 3. (b) How a graph can be represented? Explain with example. *[BPSC Assistant Programmer (CSE) 2019 CMPCT 1125-1127 (ET: N/A)], [NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
 
 Answer: A graph is stored in memory in one of three standard ways.
 
@@ -5500,7 +7535,7 @@ Answer: Insertion into a max-heap has two phases — place the item, then restor
    - Average case: `O(1)`, because most nodes lie near the bottom of the tree and travel only a short distance.
    - Space complexity `O(1)` — the swaps are done in place, and no extra structure is used.
 
-# Huffman Coding & Data Compression (1)
+# Huffman Coding & Data Compression (2)
 
 ## 1. Huffman encoding draw huffman tree. Given word “CONNECTION”. *[NPCBL Executive Trainee (IT) 2022 CMPCT 645 (ET: BUET)]*
 
@@ -5562,6 +7597,79 @@ Answer: Huffman coding is a greedy lossless compression method giving short code
    ![A Huffman tree built by repeatedly combining the two lowest-frequency nodes, with 0 on every left branch and 1 on every right branch, so that frequent characters get short codes](images/huffman-tree-gfg.png)
 
    *Build it bottom-up: take the two **least frequent** nodes, join them under a new node whose frequency is their sum, and repeat. Reading 0 for left and 1 for right from the root gives each character a code, and because every character sits at a **leaf**, no code is a prefix of another. (Diagram: GeeksforGeeks, "Huffman Coding".)*
+
+## 2. 4(a) For the frequencies given below, construct a Huffman Tree and compute Average Code Length. {A:5, B:9, C:12, D:13, E:16, F:45} *[47th BCS Computer Science (971) (ET: BPSC)]*
+
+Answer: The Huffman codes are `F = 0`, `C = 100`, `D = 101`, `E = 111`, `A = 1100`, `B = 1101`. The Average Code Length is `224 / 100 = 2.24` bits per symbol.
+
+What Huffman coding does
+- It is a `greedy`, lossless compression method.
+- Frequent symbols get short codes and rare symbols get long codes.
+- No code is the start (prefix) of another code (`prefix code`), so decoding is never confusing.
+
+Rule to build the tree
+- Put all symbols in a min-priority queue by frequency.
+- Take out the two smallest nodes, join them under a new node whose frequency is their sum, and put the new node back.
+- Repeat until one node (the root) is left. Then mark every left branch 0 and every right branch 1.
+
+Step 1: merge the two smallest each time
+
+| Merge | Two smallest nodes | New node | Queue after the merge |
+|---|---|---|---|
+| 1 | A:5 + B:9 | 14 | C:12, D:13, 14, E:16, F:45 |
+| 2 | C:12 + D:13 | 25 | 14, E:16, 25, F:45 |
+| 3 | 14 + E:16 | 30 | 25, 30, F:45 |
+| 4 | 25 + 30 | 55 | F:45, 55 |
+| 5 | F:45 + 55 | 100 (root) | 100 |
+
+![Part of the Huffman tree after the fourth merge: node 55 has node 25 (c 12, d 13) on the left and node 30 on the right, and node 30 has node 14 (a 5, b 9) and e 16 below it](images/huffman-tree-gfg.png)
+
+*This is the tree after merge 4. The last merge joins this 55 node with F:45 to make the root 100.*
+
+Step 2: the final Huffman tree (left = 0, right = 1)
+
+```
+                 (100)
+               0/     \1
+             F:45     (55)
+                    0/    \1
+                 (25)      (30)
+                0/  \1    0/   \1
+             C:12  D:13  (14)   E:16
+                        0/  \1
+                       A:5   B:9
+```
+
+Step 3: codes and code lengths
+
+| Symbol | Frequency (f) | Code | Length (l) | f x l |
+|---|---|---|---|---|
+| A | 5 | 1100 | 4 | 20 |
+| B | 9 | 1101 | 4 | 36 |
+| C | 12 | 100 | 3 | 36 |
+| D | 13 | 101 | 3 | 39 |
+| E | 16 | 111 | 3 | 48 |
+| F | 45 | 0 | 1 | 45 |
+| Total | 100 | | | 224 |
+
+Step 4: Average Code Length
+
+Formula: `Average Code Length = sum(f x l) / sum(f)`
+
+- `sum(f x l) = 20 + 36 + 36 + 39 + 48 + 45 = 224`
+- `sum(f) = 5 + 9 + 12 + 13 + 16 + 45 = 100`
+- `Average Code Length = 224 / 100 = 2.24` bits per symbol
+
+Final answer: Average Code Length = `2.24` bits per symbol.
+
+Check
+- With a fixed-length code, 6 symbols need `3` bits each (`2^3 = 8 >= 6`), so 100 symbols need 300 bits.
+- Huffman needs only 224 bits, a saving of `(300 - 224) / 300 = about 25%`.
+
+Points to note
+- Always pick the two smallest frequencies, including new internal nodes (merge 3 uses node 14, not C or D).
+- If you swap left and right, the exact 0/1 codes change, but every code length and the 2.24 average stay the same.
+- Time complexity of building the tree is `O(n log n)` with a min-heap, where `n` is the number of symbols.
 
 # NP-Completeness & Complexity Reduction (1)
 

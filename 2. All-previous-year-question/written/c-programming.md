@@ -1,22 +1,22 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 304 questions
+**Table of Contents** — 10 subtopics · 339 questions
 
-- [Basic Programs & Control Statements (136)](#basic-programs--control-statements-136)
-- [Output Tracing & Control Flow (57)](#output-tracing--control-flow-57)
-- [Recursion & Functions (39)](#recursion--functions-39)
-- [Operators, Data Types & Language Concepts (26)](#operators-data-types--language-concepts-26)
-- [Flowcharts & Algorithms (16)](#flowcharts--algorithms-16)
-- [String Manipulation & Algorithms (16)](#string-manipulation--algorithms-16)
+- [Basic Programs & Control Statements (144)](#basic-programs--control-statements-144)
+- [Output Tracing & Control Flow (65)](#output-tracing--control-flow-65)
+- [Recursion & Functions (44)](#recursion--functions-44)
+- [Operators, Data Types & Language Concepts (28)](#operators-data-types--language-concepts-28)
+- [Flowcharts & Algorithms (23)](#flowcharts--algorithms-23)
+- [String Manipulation & Algorithms (17)](#string-manipulation--algorithms-17)
+- [Pointers (7)](#pointers-7)
 - [Formula-Based Series (Practice) (5)](#formula-based-series-practice-5)
-- [File Handling (4)](#file-handling-4)
-- [Pointers (4)](#pointers-4)
+- [File Handling (5)](#file-handling-5)
 - [Command Line Arguments & Basic Programs (1)](#command-line-arguments--basic-programs-1)
 
 <!-- TOC END -->
 
 ---
 
-# Basic Programs & Control Statements (136)
+# Basic Programs & Control Statements (144)
 
 ## 1. Given the following examples, write a program in C, C++, or Java that takes an array of integers as input and determines whether the array is sorted in ascending order, descending order, or is unordered. *[BUET Msc 03.10.2026 CMPCT 1465 (ET: BUET)]*
 arr[] = {-3, -2, -1, 0, 1, 2} -> Ascending order
@@ -111,7 +111,7 @@ What will be the approximation of f(x)?
 
 ## 14. (a) Difference between a while loop and do-while loop. *[Cadet College (Combined) Lecturer ICT 11.05.2025 CMPCT 1446 (ET: N/A)]*
 
-## 15. Write a C/Java program to check Armstrong number or not. *[BREB Assistant General Manager (IT) 2021 CMPCT 934 (ET: N/A)], [BREB Assistant Programmer (AP) 21.02.2025 CMPCT 1334 (ET: N/A)]*
+## 15. Write a C/Java program to check Armstrong number or not. *[BREB Assistant General Manager (IT) 2021 CMPCT 934 (ET: N/A)], [BREB Assistant Programmer (AP) 21.02.2025 CMPCT 1334 (ET: N/A)], [Sonali and Developement Bank Senior Officer (IT) 03.11.2020]*
 
 ## 16. Write a program to print the common element between two arrays and the total number of elements found. *[Bangladesh Bank Assistant Director (ICT) 2025 habib collection 1 (ET: N/A)]*
 
@@ -394,7 +394,7 @@ int main() {
 
 ## 78. (a) Write down a function in C Programming language, that will take an n\times n matrix as parameter and the dimension n as another parameter, then compute the sum of main diagonal elements of the matrix. *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CMPCT 884 (ET: N/A)]*
 
-## 79. Write a programme in C/C++/Java what finds sum of digits of a number until sum becomes single digit, simple input/output is: Input: 12345 Output: 6 *[RAKUB Programmer (PO) 12.10.2021 CMPCT 844 (ET: N/A)], [Sonali Bank Ltd. Officer IT 2021 CMPCT 908 (ET: N/A)]*
+## 79. Write a programme in C/C++/Java what finds sum of digits of a number until sum becomes single digit, simple input/output is: Input: 12345 Output: 6 *[RAKUB Programmer (PO) 12.10.2021 CMPCT 844 (ET: N/A)], [Sonali Bank Ltd. Officer IT 2021 CMPCT 908 (ET: N/A)], [Combined Bank ( Sonali, Janata, RAKUB) Senior Officer (IT) 2020]*
 
 ## 80. Pattern this print using C++ program- *[PGCB Assistant Engineer (CSE) 30.09.2021 CMPCT 862 (ET: BUET)]*
 ```text
@@ -543,7 +543,42 @@ for(a=1; a<=100; a++)
 
 ## 136. Matrix - Check identity matrix. *[Huo Academy Coding Practice Set habib collection 56 (ET: N/A)]*
 
-# Output Tracing & Control Flow (57)
+## 137. Write a C Program to generate the Fibonacci series n number of times. *[Dutch Bangla Bank MTO Card Operation 16.02.2024 (ET: BUET)]*
+
+## 138. Write a program that take input an array with positive and negative number and rearrange this with positive to negative. *[Dutch Bangla Bank MTO Card Operation 16.02.2024 (ET: BUET)]*
+
+## 139. 4. (a) নিচের সি কোডটিকে মডিফাই করুন যাতে করে ট্রাএংলে আকারে আউটপুট দেখায়ঃ *[EGCB Sub-Assistant Engineer (ICT) 2022 (ET: BUET)]*
+
+```c
+int main()
+    {
+        int i, j, k;
+        for(i=1; i<=5; i++)
+            for(j=1; j<=5; j++)
+                printf("- ");
+            for(k=1; k<=i; k++)
+                printf("* ");
+        return 0;
+    }
+```
+
+## 140. library function use না করে তিনটি সংখ্যার মধ্যে দ্বিতীয় বৃহত্তম সংখ্যা নির্ণয়ের একটি জাভা প্রোগ্রাম লিখ। *[Jalalabad Gas Transmission and Distribution System Ltd Sub Assistant Engineer (Computer) 17.09.2021 (ET: BUET)]*
+
+## 141. ২. N সংখ্যাটি Prime number কিনা যাচাই করার জন্য একটি Program (any Language) লিখ। *[Bakhrabad Gas Distribution Company Limited Sub Assistant Engineer (CSE) 19.11.2021 (ET: BUET)]*
+
+## 142. ৫. (খ) সি প্রোগ্রামিং ভাষায় 1 থেকে N-তম সংখ্যার যোগফল বের করার জন্য একটি প্রোগ্রাম লিখুন। ৫ *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+## 143. 3. Suppose you have purchased a book from a book fair. The value of the book(i.e the amount you have to pay) will be calculated on the basis of the following criteria: *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
+(i) 20% discount if the price of the book is above 1500.
+(ii) 20% discount if the price of the book is in between 1000-1500.
+(iii) 10% discount if the price of the book is in between 500-999.
+(iv) No discount if the price of the book is less than 500.
+Write a C/Java program to calculate the price of a given book. 10
+
+## 144. Write a program that takes input for date, month, and year, and verifies if the given date is valid. If valid, display "Valid Date", otherwise display "Invalid Date". Also, explain how leap years are handled in your program. *[Dutch Bangla Bank MTO Card Operation 16.02.2024 (ET: BUET)]*
+
+# Output Tracing & Control Flow (65)
 
 ## 1. C output problem. *[DPDC Assistant Engineer (CSE) 17.10.2025 CMPCT 1453 (ET: N/A)]*
 
@@ -1235,7 +1270,132 @@ int main() {
 }
 ```
 
-# Recursion & Functions (39)
+## 58. Find the output of the following program. *[Sonali Bank Ltd. Officer IT 2021 (ET: N/A)]*
+```
+int main() {
+printf ("%d\t", sizeof (6.5));
+printf ("%d\t", sizeof(90000));
+printf ("%d\t", sizeof ("A"));
+return 0; }
+```
+
+## 59. 2(a) Find the output of the following program *[BREB Assistant Programmer (AP) 21.02.2025 (ET: N/A)]*
+```c
+int main() {
+    for (i=0; i<=5; i++) {
+        continue;
+    }
+    printf("%d", i);
+    return 0;
+}
+```
+
+## 60. (a) Find the output of this program. *[DPDC Assistant Engineer (CSE) 17.10.2025 (ET: N/A)]*
+```c
+#include <stdio.h>
+int main() {
+ int n = 4;
+ for (int i = 1; i <= n; i++) {
+ for (int j = 1; j <= n - i; j++) {
+ printf(" ");
+ }
+ for (int j = 1; j <= i; j++) {
+ printf("*");
+ }
+ printf("\n");
+ }
+ return 0;
+}
+```
+
+## 61. What is the output? *[BKKB Assistant Programmer 21.08.2026]*
+```c
+for(i=0;i<=6;i++) printf("%d", i+2)
+```
+
+## 62. Find the output of the following program. *[Sonali Bank Ltd. Officer IT 2021 (ET: N/A)]*
+
+```
+i=5;
+While (i>=0)
+printf("%d", i);
+i=i-1;
+}
+```
+
+## 63. 1 (b) Consider the following code snippet in a C like Programming language - *[46th BCS Computer Science (971) (ET: BPSC)]*
+
+int a = 5, b= 18, c = 27,
+a=b++ + ++c;
+b = a++ - c --;
+c= a++ + b --;
+
+What will be the output of a, b, and c after execution of the above statements? Explain your answer. 6
+
+## 64. 4. (a) Find the Output from the following Code: *[BCIC Assistant Programmer 2022 (ET: BUET)]*
+
+```cpp
+#include <iostream>
+using namespace std;
+int main() {
+  int kp;
+  bool a = true;
+  bool b = false;
+  int x, y;
+  for( x = 3, y = 8; x <= 5, y <= 10; ++x, ++y)
+  {
+   kp = (x | y) + (a + b);
+   cout << kp << endl;
+   a = b;
+   b = true - a;
+  }
+  return 0;
+}
+```
+
+## 65. What will be the output in C and Java code? *[Combined 4 Banks Assistant Programmer 2020 (ET: DU)]*
+
+(i) C program:
+
+```
+#include<stdio.h>
+int main(){
+    int a[] = {5,3,4,2,1};
+    int i;
+    for(i=0; i<10; i++)
+        printf("%d\n", a[i]);
+}
+```
+
+(ii) Java program:
+
+```
+public class MyFirst {
+    public static void main(String[] args) {
+        MyFirst obj = new MyFirst(n);
+    }
+
+    static int a = 10;
+    static int n;
+    int b = 5;
+    int c;
+
+    public MyFirst(int m) {
+        System.out.println(a + ", " + b + ", " + c + ", " + n + ", " + m);
+    }
+
+    {
+        b = 30;
+        n = 20;
+    }
+
+    static {
+        a = 60;
+    }
+}
+```
+
+# Recursion & Functions (44)
 
 ## 1. (a) Microprocessor এবং Microcontroller এর মধ্যে পার্থক্য লিখুন।
    (b) কোন প্রোগ্রামিং ভাষাকে 'C' programming language বলা হয়? একটি ছোট প্রোগ্রাম লিখুন, যা recursive function ব্যবহার করে ডিসপ্লেতে ৫ এর ফ্যাক্টোরিয়াল গণনা করবে। *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
@@ -1365,7 +1525,17 @@ int main() {
 
 ## 39. Write a program in C with recursive function to compute the value $X^n$ where n is a positive integer and x has real value. *[Multiple Ministry Assistant Programmer 2017 CMPCT 1235-1236 (ET: N/A)]*
 
-# Operators, Data Types & Language Concepts (26)
+## 40. 1 (a) Mention two basic differences between 'call by value' and 'call by Reference'. Write a program in c/c++ Programming language to swap two integer values using 'call by Reference'. ৫ *[46th BCS Computer Science (971) (ET: BPSC)]*
+
+## 41. Write a recursive function that returns a boolean after taking a string as parameter to check if its a palindrome or not. *[Combined Bank Senior Officer (IT) 31.01.2022]*
+
+## 42. 1(c) Write a recursive C function to find out GCD of two integers. Using that function, explain steps of finding GCD of (96, 36) *[47th BCS Computer Science (971) (ET: BPSC)]*
+
+## 43. 5(b) Write down a recursive function to find out number of digits in an integer number(n) *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 (ET: BPSC)]*
+
+## 44. 1(b) How do recursion and iteration exhibit different impacts in terms of stack usage and memory overhead? Explain with examples. *[47th BCS Computer Science (971) (ET: BPSC)]*
+
+# Operators, Data Types & Language Concepts (28)
 
 ## 1. Describe run time error vs compile time error. *[RAKUB Assistant Network Engineer 05-06-2026]*
 
@@ -1387,7 +1557,7 @@ int main() {
 
 ## 10. What is the main difference between structure and array in C programming? Explain with examples. *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 CMPCT 635 (ET: N/A)]*
 
-## 11. Difference between array and structure data type. *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 679 (ET: N/A)]*
+## 11. Difference between array and structure data type. *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 679 (ET: N/A)], [Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
 
 ## 12. Write the syntax of while and do while loop. *[CAAB Assistant Programmer (AP) 2022 CMPCT 726 (ET: N/A)]*
 
@@ -1422,9 +1592,15 @@ int main() {
 
 ## 25. Using examples explain data types used in C language. *[Multiple Ministry Assistant Programmer 2017 CMPCT 1231 (ET: N/A)]*
 
-## 26. Explain in details the different forms of looping statement in C language. *[Multiple Ministry Assistant Programmer 2017 CMPCT 1233-1235 (ET: N/A)]*
+## 26. Explain in details the different forms of looping statement in C language. *[Multiple Ministry Assistant Programmer 2017 CMPCT 1233-1235 (ET: N/A)], [NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
 
-# Flowcharts & Algorithms (16)
+## 27. 1(d) Explain differences between structure and union with examples. *[47th BCS Computer Science (971) (ET: BPSC)]*
+
+## 28. What do you mean by operator precedence in C programming? Rewrite the following operators in ascending order of precedence. 5 *[Ministry of Food Database Manager 29.11.2022 (ET: BPSC)]*
+
++ , (), ==, % , &&
+
+# Flowcharts & Algorithms (23)
 
 ## 1. Draw and clearly describe a step-by-step flowchart for a User Login system. Your login must include: Taking a Username and Password as input. Checking the database. If correct: Granting access. If wrong: Adding 1 to a failed attempt counter. Access denied and block the account if the counter reaches 3. *[Senior Officer (IT) (Job ID: 10225) 22.05.2026 (ET: N/A)]*
 
@@ -1464,7 +1640,21 @@ int main() {
 
 ## 16. Draw flowchart to input five positive numbers and sort them is ascending order. *[Combined 3 Banks Assistant Programmer 2018 CMPCT 1199 (ET: N/A)]*
 
-# String Manipulation & Algorithms (16)
+## 17. ATM pin code flow chart (user input define). decision take (successful, failure) *[Sonali Bank Assistant Database Administrator 09.01.2026]*
+
+## 18. 7 (b) Given three integers A, B and C. Draw a flowchart to determine the largest among them. 5 marks *[Ministry of Food Network/Website Manager 30.11.2022 (ET: BPSC)]*
+
+## 19. ৬) (ক) 1+3+5+......+100 সিরিজটির যোগফল বের করার এলগরিদম ও ফ্লোচার্ট লিখুন। *[Nuclear Powerplant Company Bangladesh Limited (NPCBL) Junior Executive Trainee 2022 (ET: IBA)]*
+
+## 20. (৩) (ক) এলগরিদম ও ফ্লোচার্ট কী? তিনটি সংখ্যার মধ্যে বড় সংখ্যাটি নির্ণয়ের এলগরিদম লিখুন। *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+## 21. Draw or describe a Flowchart to determine the largest of three distinct numbers (A, B, C). *[Combined Bank Assistant Programmer 17.01.2026]*
+
+## 22. ৪(গ) প্রোগ্রাম তৈরির ধাপসমূহ আলোচনা করুন। ৬ *[15th NTRCA Lecturer (Business Management Institute) (Computer Operation ICT) 2019]*
+
+## 23. ৪). একটি সংখ্যা Prime Number কিনা, তার ফ্লোচার্ট অংকন কর। *[Gas Transmission Company Limited Sub Assistant Engineer (CSE) 26.11.2021 (ET: BUET)]*
+
+# String Manipulation & Algorithms (17)
 
 ## 1. Write a function that takes a string as input and changes each alphabetic character to the next character. Non-alphabetic characters should remain unchanged while maintaining case sensitivity. Also mention the time complexity of your solution. *[ICB Securities Trading Company Limited Assistant Programmer 27.06.2026 debug it (ET: N/A)]*
 
@@ -1505,6 +1695,34 @@ int main() {
 
 ## 16. String - Find frequency of each character. *[Huo Academy Coding Practice Set habib collection 60 (ET: N/A)]*
 
+## 17. 3. (b) Write down a program in C/C++ to reverse a string. (4 marks) *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
+
+# Pointers (7)
+
+## 1. অথবা, (ক) Pointer কী? Pointer ব্যবহারের সুবিধাগুলো লিখুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 600 (ET: N/A)]*
+
+## 2. (গ) পয়েন্টার কী? Malloc( ) এবং Calloc( ) এর মধ্যে পার্থক্য লিখুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 619 (ET: N/A)]*
+
+## 3. Describe Dynamic memory allocation in programming in C? *[SPCB Sub-Assistant Programmer 2022 CMPCT 738 (ET: N/A)]*
+
+## 4. (a) What is the difference between array and pointer? *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CMPCT 891-892 (ET: N/A)]*
+
+## 5. Find the output. *[Combined Bank Assistant Programmer 22.05.2026]*
+```c
+#include
+int main() {
+int ledger[5] = {10, 20, 30, 40, 50};
+int *ptr1 = (int *)(&ledger + 1);
+int *ptr2 = (int *)(ledger + 1);
+printf("%d, %d", *(ptr1 - 1), *(ptr2 + 2));
+return 0;
+}
+```
+
+## 6. 1(a) In the case of C programming, how does pointer arithmetic behave? Illustrate with an example. *[47th BCS Computer Science (971) (ET: BPSC)]*
+
+## 7. 4. (a) Why are pointers dangerous in some programming instances? (4 marks) *[NTMC Assistant Maintenance Engineer (AME) 06.06.2022 (ET: BPSC)]*
+
 # Formula-Based Series (Practice) (5)
 
 ## 1. Sum of Cubes — find the sum of the series $1^3 + 2^3 + 3^3 + \dots\dots\dots\dots + n^3$ using its closed-form formula. *[Huo Academy Coding Practice Set habib collection 25 (ET: N/A)]*
@@ -1517,7 +1735,7 @@ int main() {
 
 ## 5. Fibonacci Series Sum — find the sum of the first n terms of the Fibonacci series. *[Huo Academy Coding Practice Set habib collection 31 (ET: N/A)]*
 
-# File Handling (4)
+# File Handling (5)
 
 ## 1. Name Top C 5 File Management Function Name. *[BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
 
@@ -1527,15 +1745,19 @@ int main() {
 
 ## 4. Folder থেকে একটি Image নিয়ে ঐ Image এর নামের .jpeg extention কে .png extention এ convert করার জন্য Python language এর Function লিখুন? *[PGCB Sub-Assistant Engineer (CSE) 2020 CMPCT 1046 (ET: BUET)]*
 
-# Pointers (4)
+## 5. Question: 1 *[ICB Securities Trading Company Limited Assistant Programmer (Ap. Test) 11.07.2026 (ET: DU CSE)]*
 
-## 1. অথবা, (ক) Pointer কী? Pointer ব্যবহারের সুবিধাগুলো লিখুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 600 (ET: N/A)]*
+A file student.txt contains records in the format: StudentID Name Marks1 Marks2 Marks3 Marks4
+Write a program that:
+(a)(3 Marks) Calculates total and average marks.
+(b) (3 Marks) Assigns grades (A+, A, B,C,F). Where,
 
-## 2. (গ) পয়েন্টার কী? Malloc( ) এবং Calloc( ) এর মধ্যে পার্থক্য লিখুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 619 (ET: N/A)]*
+| Marks | ≥80 | ≥70 | ≥60 | ≥50 | <50 |
+|---|---|---|---|---|---|
+| Grade | A+ | A | B | C | F |
 
-## 3. Describe Dynamic memory allocation in programming in C? *[SPCB Sub-Assistant Programmer 2022 CMPCT 738 (ET: N/A)]*
-
-## 4. (a) What is the difference between array and pointer? *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CMPCT 891-892 (ET: N/A)]*
+(c) (3 Marks) Displays the top scored three students.
+(d) (3 Marks) Displays the subject having the highest average mark.
 
 # Command Line Arguments & Basic Programs (1)
 

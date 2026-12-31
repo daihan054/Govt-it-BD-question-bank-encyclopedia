@@ -1,13 +1,13 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 132 questions
+**Table of Contents** — 8 subtopics · 134 questions
 
 - [Cyber Attacks & Threats (42)](#cyber-attacks--threats-42)
   - [Cyber Attacks & Threats (27)](#cyber-attacks--threats-27)
   - [Security Devices & Firewalls (15)](#security-devices--firewalls-15)
 - [Cryptography (26)](#cryptography-26)
-- [Security Principles (CIA Triad) (19)](#security-principles-cia-triad-19)
+- [Security Principles (CIA Triad) (20)](#security-principles-cia-triad-20)
 - [Security Protocols (18)](#security-protocols-18)
-- [Malware & Security Threats (11)](#malware--security-threats-11)
+- [Malware & Security Threats (12)](#malware--security-threats-12)
 - [Web Security Vulnerabilities (7)](#web-security-vulnerabilities-7)
 - [Cyber Ethics & Cyber Law (7)](#cyber-ethics--cyber-law-7)
 - [Email Security & Spam (2)](#email-security--spam-2)
@@ -427,7 +427,7 @@
    C. Anonymity  
    D. Non-repudiation
 
-## Security Principles (CIA Triad) (19)
+## Security Principles (CIA Triad) (20)
 
 1. **Which mechanism determines what an authenticated user is allowed to do?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Authentication  
@@ -543,6 +543,12 @@
    C. Non-repudiation  
    D. Integrity
 
+20. **What does CIA stand for in Cyber Security?** *[Officer (IT) 31 Jul 2026 (ET: BIBM)]*  
+   A) Confidentiality, Integrity, Availability  
+   B) Confidentiality, Identity, Authentication  
+   C) Communication, Integrity, Authorization  
+   D) Control, Identity, Access
+
 ## Security Protocols (18)
 
 1. **Which VPN protocol uses UDP-based tunneling and modern cryptography with a relatively small codebase?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -646,7 +652,7 @@
    C. WPA3  
    D. WEP
 
-## Malware & Security Threats (11)
+## Malware & Security Threats (12)
 
 1. **Which malware encrypts files and demands payment?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Spyware  
@@ -707,6 +713,12 @@
    b. Hardware  
    c. Program  
    d. Machine
+
+12. **What is a Computer Virus?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 (ET: N/A)]*  
+   A) Hardware  
+   B) Software  
+   C) Microorganism  
+   D) Non-living cell
 
 ## Web Security Vulnerabilities (7)
 

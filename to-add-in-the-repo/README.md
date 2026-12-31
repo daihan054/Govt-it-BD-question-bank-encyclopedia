@@ -38,7 +38,8 @@ The step-by-step procedure is in [`PORTING.md`](PORTING.md).
 
 Claude reports what was added and asks before committing. Once you approve, Claude commits and pushes to
 `main`, and the website rebuilds itself from the question folders: the new questions are live a few minutes
-later. Each file that was fully ported is removed from this folder (it is already in git history if it was committed, or in the macOS
-Trash otherwise). Files that could not be ported stay here until you add the missing information.
+later. A question that was ported is deleted from its file here, and a file with no question left is deleted (it is in
+git history if it was committed, or in the macOS Trash otherwise). Questions that could not be ported stay here, with the
+reason, until you add the missing information.
 
 `README.md`, `PORTING.md` and `check_bank.py` are the folder's own files and always stay.
