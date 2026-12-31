@@ -1,5 +1,10 @@
-import { AdminScreen } from '@/features/course/AdminScreen';
+import { Suspense } from 'react';
+import { LazyAdminScreen } from '@/features/course/LazyAdmin';
 
 export default function Admin() {
-  return <AdminScreen />;
+  return (
+    <Suspense fallback={null}>
+      <LazyAdminScreen />
+    </Suspense>
+  );
 }

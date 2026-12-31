@@ -237,7 +237,7 @@ Subtopic and job names can contain `/`, `&` or `%`: always build links with `sub
   - `RoutineScreen.tsx` and `routine.ts`: the study plan.
   - `lessons.ts`: class list (number, title, topics). No video id may be in it or anywhere in `src/` or `public/`: `noVideoIds.test.ts` fails if one comes back.
   - `access.ts`: the course lock. `useCourseAccess()` gives `status` (`loading`, `signed-out`, `none`, `requested`, `granted`), `videos` (only when granted, kept in memory only), `isAdmin`, `local` and `uid`. `parseCourseVideos` is the strict validator of a video list; `requestCourseAccess`, `cancelCourseRequest` and the admin calls (`listCourseRequests`, `grantCourse`, `revokeCourse`, `rejectCourseRequest`, `saveCourseVideos`) write the Firestore documents of section 6.4. `window.__LIVEMCQ_COURSE_FAKE__` replaces Firebase on `localhost`, `127.0.0.1` and `livemcq.test` only.
-  - `AdminScreen.tsx`: the `/admin` page.
+  - `AdminScreen.tsx`: the `/admin` page. Both admin routes load it through `LazyAdmin.tsx` (`React.lazy`), so the owner-only screen stays out of the first bundle.
 - `features/account/`: sign-in menu, settings form, progress backup, stats, badges, heat map.
 - `features/flash/useDeck.ts`: `useDeck()`, the Flashcards deck of this browser's progress (section 14, Flashcards), shared by the Flashcards pages, the home card, the side navigation badge, the MCQ hub row and the result banner.
 
