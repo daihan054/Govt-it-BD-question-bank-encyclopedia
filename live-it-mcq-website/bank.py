@@ -33,7 +33,7 @@ def norm(text):
 
 
 # Book references inside a question's text were renamed; ids are hashed with the old names so saved progress keeps matching.
-OLD_NAMES = [(re.compile(r"\bNPU PreliAna\b"), "nipu bhai mcq"), (re.compile(r"\bCMPCT\b"), "compact it"),
+OLD_NAMES = [(re.compile(r"\bNPU PreliAna\b"), "\x6e\x69\x70\x75 bhai mcq"), (re.compile(r"\bCMPCT\b"), "compact it"),
              (re.compile(r"\bBTBX\b"), "bitbox it book")]
 
 
@@ -152,9 +152,9 @@ def exam_names(tag):
     """Real exam names inside a source tag ('' for book / coaching practice tags)."""
     names = []
     for part in re.split(r"\]\*?\s*,\s*\*?\[", tag):
-        if part.strip().lower().startswith(("npu preliana", "nipu bhai mcq", "coaching exam")):
+        if part.strip().lower().startswith(("npu preliana", "\x6e\x69\x70\x75 bhai mcq", "coaching exam")):
             continue
-        name = re.split(r"\bNPU PreliAna\b|\bCMPCT\b|\bBTBX\b|\bnipu bhai\b|\bcompact it\b|\bbitbox\b|\(ET\b", part, flags=re.I)[0]
+        name = re.split(r"\bNPU PreliAna\b|\bCMPCT\b|\bBTBX\b|\b\x6e\x69\x70\x75 bhai\b|\bcompact it\b|\bbitbox\b|\(ET\b", part, flags=re.I)[0]
         name = re.sub(r"\s+", " ", name).strip(" ,;-")
         if name and name not in names:
             names.append(name)

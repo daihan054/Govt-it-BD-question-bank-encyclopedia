@@ -134,8 +134,8 @@ questions exactly as for previous-year ones):
 
 | Kind | Read first |
 |---|---|
-| Written | `prompts/written-answer-prompt.md` (the full spec for a written answer) |
-| MCQ | `prompts/mcq-answer-verification-prompt.txt` (how to check an answer is right) and `prompts/mcq-answer-explanation-elaboration.txt` (how deep and in what style the explanation goes) |
+| Written | `prompts/written-prompt.md`, Section 1 (the full spec for a written answer) |
+| MCQ | `prompts/mcq-prompt.md`, Section 1 (how to check an answer is right) and Section 2 (how deep and in what style the explanation goes) |
 
 Take only their rules for checking and writing an answer. Ignore their loops over whole folders, old Windows
 paths, multi-agent and commit/push instructions: this procedure decides those. Where a prompt and this file
@@ -173,7 +173,7 @@ non-trivial; official docs/university/well-known tutorial sites for IT). Never w
 - `gk.md`, `math.md`, `bangla.md` explanations are in Bengali; all others in very easy English.
 - Question twin gets the question + options only (no answer, no details block).
 
-**Written** (answer file only): follow `prompts/written-answer-prompt.md` (search → learn → write; easy
+**Written** (answer file only): follow `prompts/written-prompt.md` Section 1 (search → learn → write; easy
 English for IT, Bengali for Bengali non-IT questions; stay inside what is asked; tables, a real diagram image
 reused from `written-answers/images/` or `hand-note/images/` or an ASCII figure in a fence; `Points to note`).
 Shape:
