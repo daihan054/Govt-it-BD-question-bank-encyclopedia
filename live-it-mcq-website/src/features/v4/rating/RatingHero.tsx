@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Platform, View } from 'react-native';
-import { RANKS, streakBonus, type Rating } from '@/lib/rating';
+import { MEMO_DAY, RANKS, streakBonus, type Rating } from '@/lib/rating';
 import { V4_MCQ_CUSTOM } from '@/lib/v4paths';
 import { Btn, Card, Skeleton, T, useDesktop } from '../kit';
 import { rankColor, signed } from './colors';
@@ -8,8 +8,9 @@ import { RankIcon } from './RankIcon';
 import { RankText } from './RankText';
 import { useRating } from './useRating';
 
-/* The rating card of Home: the number and rank, the way to the next rank, peak / last change / exams, and the day streak.
-   Three states of about one height, so the page does not jump: loading, no rated exam yet (an invitation), the rating. */
+/* The rating card of Home: the number and rank, the way to the next rank, peak / last change / exams, the points
+   of memorizing, and the day streak. Three states of about one height, so the page does not jump: loading, nothing has
+   paid points yet (an invitation), the rating. */
 
 const HERO = {
   label: 'Your rating',
@@ -21,8 +22,10 @@ const HERO = {
   toNext: (n: number) => `${n} point${n === 1 ? '' : 's'} to `,
   top: 'You hold the top rank',
   first: 'Take your first exam to start your rating',
-  firstNote: `Every exam pays points into your rating, and harder ones pay more. Climb from ${RANKS[0].name} to ${RANKS[RANKS.length - 1].name}.`,
+  firstNote: `Every exam pays points into your rating, and harder ones pay more. Memorizing questions pays points too. Climb from ${RANKS[0].name} to ${RANKS[RANKS.length - 1].name}.`,
   firstBtn: 'Take an exam',
+  memo: (n: number) => `Memorizing: ${n} of ${MEMO_DAY} points today`,
+  memoExam: 'Take an exam to earn more points by memorizing',
   start: 'Take an exam today to start a streak',
   keep: (n: number) => `Take an exam today to keep your ${n}-day streak`,
   done: (n: number) => `${n}-day streak`,
@@ -90,12 +93,12 @@ export function RatingHero() {
       <Card className={box} testID="rating-hero" aria-busy accessibilityLabel={HERO.loading}>
         <Skeleton width="55%" height={62} />
         <Skeleton height={38} />
-        <Skeleton height={62} />
+        <Skeleton height={86} />
         <Skeleton height={44} />
       </Card>
     );
   }
-  if (!r.exams) {
+  if (!r.started) {
     return (
       <Card className={`${box} justify-center`} testID="rating-hero" role="region" aria-label={HERO.label}>
         {/* the ranks ahead, as a picture: the note names them */}
@@ -110,8 +113,7 @@ export function RatingHero() {
       </Card>
     );
   }
-  const last = r.entries.filter(e => e.rated).pop();
-  const d = last?.delta ?? 0;
+  const d = r.steps[r.steps.length - 1]?.delta ?? 0;
   return (
     <Card className={box} testID="rating-hero" role="region" aria-label={HERO.label}>
       <View className="flex-row items-center gap-3">
@@ -125,19 +127,22 @@ export function RatingHero() {
         </View>
       </View>
       <NextRank r={r} />
-      <View className="flex-row gap-2">
-        <View className="min-w-0 flex-1 rounded-lg bg-soft px-3 py-2" testID="rating-peak">
-          <T v="caption" tone="sub">{HERO.peak}</T>
-          <RankText b rank={r.maxRank.key} className="tabular-nums">{String(r.max)}</RankText>
+      <View className="gap-2">
+        <View className="flex-row gap-2">
+          <View className="min-w-0 flex-1 rounded-lg bg-soft px-3 py-2" testID="rating-peak">
+            <T v="caption" tone="sub">{HERO.peak}</T>
+            <RankText b rank={r.maxRank.key} className="tabular-nums">{String(r.max)}</RankText>
+          </View>
+          <View className="min-w-0 flex-1 rounded-lg bg-soft px-3 py-2" testID="rating-last">
+            <T v="caption" tone="sub">{HERO.last}</T>
+            <T b tone={d > 0 ? 'ok' : d < 0 ? 'no' : 'sub'} className="tabular-nums">{signed(d)}</T>
+          </View>
+          <View className="min-w-0 flex-1 rounded-lg bg-soft px-3 py-2" testID="rating-exams">
+            <T v="caption" tone="sub">{HERO.exams}</T>
+            <T b className="tabular-nums">{String(r.exams)}</T>
+          </View>
         </View>
-        <View className="min-w-0 flex-1 rounded-lg bg-soft px-3 py-2" testID="rating-last">
-          <T v="caption" tone="sub">{HERO.last}</T>
-          <T b tone={d > 0 ? 'ok' : d < 0 ? 'no' : 'sub'} className="tabular-nums">{signed(d)}</T>
-        </View>
-        <View className="min-w-0 flex-1 rounded-lg bg-soft px-3 py-2" testID="rating-exams">
-          <T v="caption" tone="sub">{HERO.exams}</T>
-          <T b className="tabular-nums">{String(r.exams)}</T>
-        </View>
+        <T v="caption" tone="sub" className="tabular-nums" testID="rating-memo">{r.memo.limit === 'exam' ? HERO.memoExam : HERO.memo(r.memo.today)}</T>
       </View>
       <Streak r={r} />
     </Card>

@@ -64,18 +64,20 @@ Unknown `/v4/...` paths show the v4 not-found screen ("This page doesn't exist")
 
 ## Rating (`rating/`)
 
-The user's rating, rank and points. The rules, formulas and rank thresholds are in `src/lib/rating.ts` and ARCHITECTURE.md 8.1. The rating is worked out from the saved results and stored nowhere: never save, sync or copy a rating number, read it from `useRating()`.
+The user's rating, rank and points. The rules, formulas and rank thresholds are in `src/lib/rating.ts` and ARCHITECTURE.md 8.1. The rating is worked out from the saved results and the memorized marks and stored nowhere: never save, sync or copy a rating number, read it from `useRating()`.
+
+Marking a question memorized pays 1 point, at most 20 a day (`MEMO_DAY`) and 100 between two rated exams (`MEMO_BETWEEN`). A question already answered correctly in an exam pays nothing, and unmarking takes the point back. Marks do not count for the streak or as a rated exam.
 
 Import from `../rating`:
 
 | Export | Props / result | Shown in | testIDs |
 |---|---|---|---|
-| `useRating()` | `Rating` or `null` until the progress has loaded: `rating`, `max`, `rank`, `maxRank`, `next`, `progress`, `exams`, `streak`, `today`, `entries` (oldest first), `byFile` (by result file), `known` | | |
+| `useRating()` | `Rating` or `null` until the progress has loaded: `rating`, `max`, `rank`, `maxRank`, `next`, `progress`, `exams`, `started` (a rated exam or a paying mark exists), `memo` (`points`, `today`, `left`, `limit`: `'day'`, `'exam'` or `null`), `streak`, `today`, `entries` (exams only, oldest first), `steps` (`RatingStep[]`: rated exams and days of marks, oldest first), `byFile` (by result file), `known` | | |
 | `useMyName()` | the Profile name, else the Google name | | |
-| `RatingHero` | none | Home, beside Exam History under the greeting (`rating-greeting`, drawn by `Home`): rating, next rank, streak | `rating-hero`, `rating-value`, `rating-next`, `rating-streak` |
+| `RatingHero` | none | Home, beside Exam History under the greeting (`rating-greeting`, drawn by `Home`): rating, next rank, streak, last change (an exam or marks), today's points from memorizing | `rating-hero`, `rating-value`, `rating-next`, `rating-streak`, `rating-memo` |
 | `ExamRatingChip` | `questions`, `topics` (number of subjects), `written?`, `ids` (question ids, for the fresh share) | the running MCQ and written exam | `exam-rating` |
 | `RatingChange` | `file` (the result's file name) | the MCQ and written result; a new rank is celebrated once, right after the exam (kept in memory, not stored) | `rating-change`, `rating-delta`, `rating-promoted`, `rating-why` |
-| `RatingGraph` | `entries`, `height?`, `testID?` | Exam History | `rating-graph` |
+| `RatingGraph` | `steps` (pass `rating.steps`), `height?`, `testID?` | Exam History | `rating-graph` |
 | `RankLadder` | none | Profile: every rank with its threshold | `rank-ladder`, `rank-row-<key>` |
 | `RankIcon` | `rank` (key), `size?` (20), `testID?` | beside a rank or name, such as the left pane's rank line (`acct-rank`) | `rank-icon` |
 | `RankText` | `rank` (key), the `T` props except `tone` | any name, rank title or rating number | |
@@ -83,7 +85,7 @@ Import from `../rating`:
 | `signed(n)` | `+12`, `−5`, `±0` | points, such as those in an Exam History row (`hist-delta`) | |
 
 - Put a rank colour on text only over `bg`, `card`, `soft` or `raised`, where it passes AA; never show a rank by colour alone.
-- With no rated exam (`exams === 0`) show an invitation, not zeros. An entry with `rated: false` did not count.
+- Before anything has counted (`started === false`) show an invitation, not zeros. With marks but no exam the rating is shown, so do not test `exams` for this. An entry with `rated: false` did not count.
 - Motion is short and off under `prefers-reduced-motion`; decorative SVG is `aria-hidden`.
 - Exam History is the first item of the left pane (`v4-nav-history`) and the top left card on Home (`v4-home-history-card`).
 - Suite: `tests/v4-rating.mjs` (`npm run test:v4-rating`).
@@ -137,7 +139,7 @@ Import from `../rating`:
 | `EmptyState` / `ErrorState` | `title`, `note`, `action` / `onRetry` |
 | `SkeletonRows`, `SkeletonPage`, `SkeletonCard`, `SkeletonText`, `Skeleton` | loading placeholders |
 | `toast(text, tone?)`, `ToastHost` | the shell already renders `ToastHost` |
-| `MemoToggle` | `id`, `testID` (default `memo`), `full`, `quiet`; role switch, writes `memo` through `toggleMemo` |
+| `MemoToggle` | `id`, `testID` (default `memo`), `full`, `quiet`; role switch, writes `memo` through `toggleMemo`; its toast says the point earned or taken back, the limit that is met, or a new rank (`quiet`: no toast) |
 | `McqQuestion` | `n`, `question`, `options`, `mode` (`practice exam read review`), `selected`, `answer`, `chosen`, `reveal`, `answerText`, `onSelect`, `topicLabel`, `tags`, `conflict`, `starred`/`onToggleStar`, `imageSizes`, `after`, `footer`, `testID` (options `<id>-opt<i>` with `data-state` none/sel/right/wrong; read mode options are not pressable); on desktop short options stand in two columns |
 | `WrittenQuestion` | `n`, `question`, `tags`, `answer` (node, in a disclosure), `answerLabel`, `open`/`onToggle`, `starred`/`onToggleStar`, `footer`, children, `testID` |
 | tokens | `useLayout()` (`phone tablet desktop`), `useDesktop()`, `BP`, `BAR`, `WIDTH`, `SPACE`, `ELEV`, `TYPE` |
@@ -151,7 +153,7 @@ Shell parts for screens: `PageHeader`, `Crumbs4`, `useCrumbs4`, `ExamFrame` (`ti
 - `tests/v4-kit.mjs`: `PHONE`, `DESKTOP`, `openV4(page, path)`, `noHScroll`, `tapTargets(page, root?)`, `chrome` (bar heights), `timerInView`, `focusRing`, `contrast(page, selectors)`, `isDarkUi`, `h1Count`, `bundleMarks`, `dataJson(file)`, `issues`, `has`, `textOf`, `pathOf`. Use with `harness.mjs` (`launch`, `newPage({ seed, course, ...PHONE })`, `reporter`, `noNativeDialogs`, `dialogOk`).
 - Every suite: phone 390 and desktop 1280, no sideways scroll, tap targets, one H1, title, dark pass, no console errors or failed requests; expected counts from the built `data/*.json`.
 - `tests/v4-width.mjs` (`npm run test:v4-width`): at several desktop widths the content fills the area and nothing overflows its card.
-- `tests/v4-rating.mjs` (`npm run test:v4-rating`): the rating on every screen that shows it.
+- `tests/v4-rating.mjs` (`npm run test:v4-rating`): the rating on every screen that shows it; its part `memo` covers the points from memorizing.
 - `tests/v4-flash.mjs`: Flashcards, its overview and review session, and the Home card, side navigation badge, MCQ hub row and result banner.
 - Scripts exist for `test:v4-shell`, `-mcq`, `-exam`, `-written`, `-wexam`, `-home`, `-library`, `-account`, `-a11y`, `-parity` (create your `tests/v4-<area>.mjs`). Your port: see the plan (8801–8807).
 - `tests/v4-shell.mjs` (foundation) and the `V4` group of `tests/routes.json` cover the shell; `smoke --routes` opens every V4 route too. Phase 1 agents do not edit `routes.json`, `package.json`, `harness.mjs` or `_layout.tsx`.

@@ -28,7 +28,8 @@ export const COPY = {
   error: { title: "Couldn't load this", note: 'Check your connection and try again.', retry: 'Try again' },
   empty: 'Nothing here yet.',
   status: { none: 'Not started', done: 'Done', partial: (pct: number) => `${pct} % done` },
-  memo: { off: 'Mark memorized', on: 'Memorized', marked: 'Marked as memorized', unmarked: 'Memorized mark removed', label: 'Memorized' },
+  /* the texts of its toast: src/lib/memoToast.ts */
+  memo: { off: 'Mark memorized', on: 'Memorized', label: 'Memorized' },
   pager: { prev: 'Previous', next: 'Next', page: (p: number, n: number) => `Page ${p} of ${n}` },
   search: { clear: 'Clear search' },
   source: {

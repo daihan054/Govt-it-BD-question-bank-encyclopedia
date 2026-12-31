@@ -1,7 +1,7 @@
 import './rating.css';
 import { useEffect, useState, type CSSProperties } from 'react';
 import { Platform, View } from 'react-native';
-import { nextRank, rankOf, streakBonus, type Rank, type RankKey, type RatingEntry } from '@/lib/rating';
+import { MEMO_BETWEEN, MEMO_DAY, nextRank, rankOf, streakBonus, type Rank, type RankKey, type RatingEntry } from '@/lib/rating';
 import { useProgress } from '@/state/store';
 import { Card } from '../kit/Card';
 import { Disclosure } from '../kit/Disclosure';
@@ -29,11 +29,16 @@ export function RatingChange({ file }: { file: string }) {
   const e = rating?.byFile.get(file);
   if (!rating || !e) return null;
   const at = rating.entries.indexOf(e);
-  return <Change key={file} e={e} latest={at === rating.entries.length - 1} nth={rating.entries.slice(0, at + 1).filter(x => x.rated).length} />;
+  const rated = rating.entries.slice(0, at + 1).filter(x => x.rated);
+  /* marks made after the last exam move the rating on, so its number is then no longer the user's rating */
+  const latest = at === rating.entries.length - 1 && e.after === rating.rating;
+  /* the marks since the rated exam before this one had earned all they could */
+  const reopens = latest && e.rated && e.fresh > 0 && e.before - (rated.at(-2)?.after ?? 0) >= MEMO_BETWEEN;
+  return <Change key={file} e={e} latest={latest} nth={rated.length} started={rating.started} reopens={reopens} />;
 }
 
-/* nth: which rated exam of the user this is, from 1 */
-function Change({ e, latest, nth }: { e: RatingEntry; latest: boolean; nth: number }) {
+/* nth: which rated exam of the user this is, from 1; started: the user has a rating; reopens: memorizing pays again because of this exam */
+function Change({ e, latest, nth, started, reopens }: { e: RatingEntry; latest: boolean; nth: number; started: boolean; reopens: boolean }) {
   const [fresh] = useState(() => justNow(e));
   const [live] = useState(() => fresh && e.rated && !reducedMotion());
   const [share, setShare] = useState(live ? 0 : 1);
@@ -60,7 +65,7 @@ function Change({ e, latest, nth }: { e: RatingEntry; latest: boolean; nth: numb
   const rank = rankOf(e.after), next = nextRank(e.after);
   const promo = e.promoted
     ? latest ? `You are now ${a(e.promoted.name)} ${e.promoted.name}!` : `This exam made you ${a(e.promoted.name)} ${e.promoted.name}` : '';
-  const note = noteOf(e);
+  const note = noteOf(e, started);
   const summary = e.rated
     ? `${promo ? `${promo} ` : ''}Rating ${e.after}, ${e.delta === 0 ? 'no change' : `${e.delta > 0 ? 'up' : 'down'} ${points(Math.abs(e.delta))}`}. ${promo ? '' : `${rank.name}. `}${toNext(e.after, next)}.`
     : `Rating not changed. ${note}`;
@@ -115,6 +120,7 @@ function Change({ e, latest, nth }: { e: RatingEntry; latest: boolean; nth: numb
       </View>
 
       {note ? <T testID="rating-note">{note}</T> : null}
+      {reopens ? <T testID="rating-reopens">{`Memorizing earns points again: up to ${MEMO_BETWEEN} more, at most ${MEMO_DAY} a day.`}</T> : null}
       {e.rated ? <Disclosure title="Why these points" testID="rating-why"><Why e={e} nth={nth} /></Disclosure> : null}
 
       <View role="status" aria-live="polite" style={{ position: 'absolute', width: 1, height: 1, overflow: 'hidden', opacity: 0 }}><T>{said}</T></View>
@@ -124,11 +130,11 @@ function Change({ e, latest, nth }: { e: RatingEntry; latest: boolean; nth: numb
 }
 
 /* the sentence under the bar: why nothing changed, or a kind word and the next step after a loss; a gain needs none */
-function noteOf(e: RatingEntry): string {
+function noteOf(e: RatingEntry, started: boolean): string {
   if (!e.rated) {
     const why = e.kind === 'written' ? 'No answer earned a mark, so this exam does not count for or against you.'
       : 'Nothing was answered, so this exam does not count for or against you.';
-    return `${why} ${e.after ? 'Your rating stays as it was.' : 'Your next exam can start your rating.'}`;
+    return `${why} ${started ? 'Your rating stays as it was.' : 'Your next exam can start your rating.'}`;
   }
   if (e.fresh === 0) return 'You had already answered every one of these correctly in an exam, so this one is practice: it moves no points. Take an exam with new questions to climb.';
   if (e.delta < 0) return 'Not your best one, and that is fine: a loss costs only half. Go through the answers you missed below, then take another exam to win the points back.';

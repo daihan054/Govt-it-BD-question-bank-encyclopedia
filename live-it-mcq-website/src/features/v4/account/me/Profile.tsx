@@ -4,6 +4,7 @@ import { cn } from '@/components/cn';
 import { Grid } from '@/components/Grid';
 import { accountStatus, Avatar, displayName } from '@/features/account/AccountCard';
 import { useProfileStats, useStatsFailed } from '@/features/account/useStats';
+import { MEMO_DAY } from '@/lib/rating';
 import { V4_ADMIN, V4_MCQ, V4_RESULTS } from '@/lib/v4paths';
 import { progressStore, useProgress, useSettings } from '@/state/store';
 import type { Account } from '@/state/sync/types';
@@ -36,10 +37,10 @@ function NameField({ name, fallback }: { name: string; fallback: string }) {
   );
 }
 
-/* the name in its rank's colour with the crest and title; nothing before the first rated exam */
+/* the name in its rank's colour with the crest and title; nothing until a rated exam or a memorized question has paid */
 function RankedName({ name }: { name: string }) {
   const rating = useRating();
-  if (!rating?.exams) return null;
+  if (!rating?.started) return null;
   const { key, name: title } = rating.rank;
   return (
     <View className="flex-row items-center gap-3" testID="acct-rank">
@@ -96,7 +97,7 @@ function LocalBlock({ name, fallback }: { name: string; fallback: string }) {
 function RatingNow() {
   const rating = useRating();
   if (!rating) return <Skeleton width="100%" height={180} radius={12} />;
-  if (!rating.exams) {
+  if (!rating.started) {
     return (
       <Card className="gap-3" testID="rating-start">
         <Title level={3}>{ME.rating.start}</Title>
@@ -105,7 +106,7 @@ function RatingNow() {
       </Card>
     );
   }
-  const { rank, next, maxRank } = rating;
+  const { rank, next, maxRank, memo } = rating;
   const way = next ? ME.rating.toNext(next.from - rating.rating, next.name) : ME.rating.top;
   const pct = Math.floor(Math.max(0, Math.min(1, rating.progress)) * 100);
   return (
@@ -127,6 +128,7 @@ function RatingNow() {
           <View className="h-full rounded-full" style={{ width: `${pct}%`, backgroundColor: rankColor(rank.key) }} />
         </View>
         <T v="label" tone="sub" testID="acct-next">{way}</T>
+        {memo.points ? <T v="label" tone="sub" testID="acct-memo">{ME.rating.memo(memo.points, memo.today, MEMO_DAY)}</T> : null}
       </View>
     </Card>
   );
@@ -139,10 +141,10 @@ function RatingBlock() {
   const now = (
     <View className="min-w-0 gap-3">
       <RatingNow />
-      {rating?.exams ? (
+      {rating?.started ? (
         <Card className="gap-3">
           <Title level={3}>{ME.rating.graph}</Title>
-          <RatingGraph entries={rating.entries} />
+          <RatingGraph steps={rating.steps} />
         </Card>
       ) : null}
     </View>

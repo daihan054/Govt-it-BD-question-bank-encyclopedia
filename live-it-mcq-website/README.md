@@ -66,6 +66,12 @@ the app makes you attempt it first and then grade yourself honestly — that gra
   are what the examiners actually ask. "বারবার আসা প্রশ্ন" lists the questions that appeared in more than one exam.
 - Drafts you type are kept in `tracker/written-drafts.json`.
 
+## Rating
+Exams and memorized questions pay points into one rating, with a rank from Newbie to Tourist. An exam pays by its
+difficulty and your score, and a poor score can cost points. Marking a question memorized in Reading mode or Job
+Solutions pays 1 point, at most 20 a day and 100 between two exams; a question already answered correctly in an exam
+pays nothing, and unmarking takes the point back.
+
 There is no merit list: this is a single-user app.
 
 ## Online (GitHub Pages)

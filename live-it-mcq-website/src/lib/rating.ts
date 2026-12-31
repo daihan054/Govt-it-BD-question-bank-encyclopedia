@@ -1,10 +1,10 @@
-import type { Result, WrittenResult } from '../state/types';
+import type { Memo, Result, WrittenResult } from '../state/types';
 
 /* The rating system. Every exam has its own rating (its difficulty) and pays points into the user's rating.
 
-   The rating is worked out from the saved results every time, oldest first, and is stored nowhere: it covers the exams
-   taken before the feature existed, is the same on every device, and cannot drift from the history. Deleting a result
-   therefore takes its points back too.
+   The rating is worked out from the saved results and the reading-mode "memorized" marks every time, oldest first, and is
+   stored nowhere: it covers the exams taken before the feature existed, is the same on every device, and cannot drift from
+   the history. Deleting a result or taking a mark back therefore takes its points back too.
 
    1. Exam rating: 700 + 195 per doubling of the size from 5 questions, + up to 260 for mixed subjects, + 150 for a
       written exam, - up to 400 for questions already answered correctly before. A 20 question subtopic is about 1090,
@@ -14,7 +14,11 @@ import type { Result, WrittenResult } from '../state/types';
    3. Points: K x (score - expected). K grows with the exam size (20 questions: 80, 100: 133), counts double fading to
       normal over the first five exams, and counts only the share of questions not yet answered correctly in an exam, so
       retaking a solved exam pays nothing. A gain grows 5 % per day of the streak (30 %
-      at most); a loss is halved, so taking an exam is never a bad bet. Reaching the target (50 % or more) pays at least 1. */
+      at most); a loss is halved, so taking an exam is never a bad bet. Reaching the target (50 % or more) pays at least 1.
+   4. Memorizing: marking a question memorized pays 1 point, at most 20 a day and at most 100 between two
+      rated exams with something new in them. So
+      reading always moves the rating a little, and an exam has to confirm it before reading pays on. A question already
+      answered correctly in an exam pays nothing. A question has one mark, the latest: marking it again never pays twice. */
 
 export const RANKS = [
   { key: 'newbie', name: 'Newbie', from: 0 },
@@ -92,6 +96,34 @@ export function pointsFor(rating: number, s: ExamShape, score: number, opt: { be
 export const maxPoints = (rating: number, s: ExamShape, before: number, streak: number): number =>
   pointsFor(rating, s, 1, { before, streak, cut: 0 });
 
+/* the points of one mark, the most in a day, and the most between two rated exams (a retake of solved questions only
+   does not count as one here, or it would reopen the limit for nothing) */
+export const MEMO_POINT = 1;
+export const MEMO_DAY = 20;
+export const MEMO_BETWEEN = 100;
+
+export interface MemoPoints {
+  /* all points earned with marks */
+  points: number;
+  /* the points earned with marks today */
+  today: number;
+  /* the points marks can still earn now, and which limit is met when that is 0 */
+  left: number;
+  limit: 'day' | 'exam' | null;
+}
+
+/* one point of the rating graph: a rated exam, or the marks of one day that paid (split when an exam comes between them) */
+export interface RatingStep {
+  kind: 'exam' | 'memo';
+  at: string;
+  /* the exam's title; '' for marks */
+  title: string;
+  /* the marks that paid; 0 for an exam */
+  marks: number;
+  delta: number;
+  after: number;
+}
+
 export interface RatingEntry {
   file: string;
   kind: 'mcq' | 'written';
@@ -123,12 +155,17 @@ export interface Rating {
   progress: number;
   /* rated exams */
   exams: number;
+  /* whether anything has paid points or counted yet: a rated exam or a mark (before that no rating is shown) */
+  started: boolean;
+  memo: MemoPoints;
   /* the streak still alive today (0 when neither today nor yesterday has a rated exam) */
   streak: number;
   /* whether a rated exam was taken today */
   today: boolean;
-  /* every exam, oldest first */
+  /* every exam, oldest first; marks between two exams move the rating too, so `before` can be above the last `after` */
   entries: RatingEntry[];
+  /* everything that moved the rating, oldest first */
+  steps: RatingStep[];
   byFile: Map<string, RatingEntry>;
   /* the ids answered correctly in an exam so far (the questions that are no longer fresh) */
   known: Set<string>;
@@ -139,7 +176,11 @@ const dayOf = (t: Date): number => Math.floor((t.getTime() - t.getTimezoneOffset
 
 type Item = { r: Result; kind: 'mcq' } | { r: WrittenResult; kind: 'written' };
 
-export function computeRating(results: Result[], writtenResults: WrittenResult[], cut: number, now: Date = new Date()): Rating {
+/* the marks that are on, oldest first */
+const marksOf = (memo: Memo | null | undefined): { id: string; t: number }[] => Object.entries(memo || {})
+  .filter(([, sec]) => sec > 0).map(([id, sec]) => ({ id, t: sec * 1000 })).sort((a, b) => a.t - b.t || (a.id < b.id ? -1 : 1));
+
+export function computeRating(results: Result[], writtenResults: WrittenResult[], cut: number, now: Date = new Date(), memo: Memo | null = null): Rating {
   const items: (Item & { t: number })[] = [
     ...results.map(r => ({ r, kind: 'mcq' as const, t: Date.parse(r.submitted_at) })),
     ...writtenResults.map(r => ({ r, kind: 'written' as const, t: Date.parse(r.submitted_at) })),
@@ -148,8 +189,33 @@ export function computeRating(results: Result[], writtenResults: WrittenResult[]
 
   const known = new Set<string>();
   const entries: RatingEntry[] = [];
+  const steps: RatingStep[] = [];
   let rating = 0, max = 0, exams = 0, streak = 0, lastDay = -Infinity;
+
+  const today = dayOf(now), marks = marksOf(memo);
+  let at = 0, memoPoints = 0, sinceExam = 0, memoDay = -Infinity, onDay = 0, memoToday = 0, open: RatingStep | null = null;
+  /* pays the marks made before time t */
+  const payMarks = (t: number) => {
+    for (; at < marks.length && marks[at].t < t; at++) {
+      const m = marks[at], day = dayOf(new Date(m.t));
+      if (day !== memoDay) { memoDay = day; onDay = 0; open = null; }
+      if (known.has(m.id) || onDay >= MEMO_DAY || sinceExam >= MEMO_BETWEEN) continue;
+      onDay += MEMO_POINT;
+      if (day === today) memoToday += MEMO_POINT;
+      sinceExam += MEMO_POINT;
+      memoPoints += MEMO_POINT;
+      rating += MEMO_POINT;
+      max = Math.max(max, rating);
+      if (!open) steps.push(open = { kind: 'memo', at: '', title: '', marks: 0, delta: 0, after: 0 });
+      open.at = new Date(m.t).toISOString();
+      open.marks++;
+      open.delta += MEMO_POINT;
+      open.after = rating;
+    }
+  };
+
   for (const it of items) {
+    payMarks(it.t);
     const answers = it.r.answers || [];
     const right = it.kind === 'mcq'
       ? it.r.answers.filter(a => a.status === 'correct') : it.r.answers.filter(a => a.grade === 'ok');
@@ -175,13 +241,20 @@ export function computeRating(results: Result[], writtenResults: WrittenResult[]
         max = rating;
       }
       right.forEach(a => known.add(a.id));
+      if (fresh > 0) sinceExam = 0;
+      open = null;
+      steps.push({ kind: 'exam', at: it.r.submitted_at, title: it.r.exam_title, marks: 0, delta, after: rating });
     }
     entries.push({ file: it.r.file, kind: it.kind, title: it.r.exam_title, at: it.r.submitted_at, rated, exam, score, expected, fresh, streak, before, delta, after: rating, promoted });
   }
-  const today = dayOf(now);
+  payMarks(Infinity);
+  const dayLeft = MEMO_DAY - memoToday, examLeft = MEMO_BETWEEN - sinceExam;
   const rank = rankOf(rating), next = nextRank(rating);
   return {
     rating, max, rank, maxRank: rankOf(max), next, progress: next ? (rating - rank.from) / (next.from - rank.from) : 1, exams,
+    started: exams > 0 || memoPoints > 0,
+    memo: { points: memoPoints, today: memoToday, left: Math.min(dayLeft, examLeft), limit: examLeft <= 0 ? 'exam' : dayLeft <= 0 ? 'day' : null },
+    steps,
     streak: lastDay === today || lastDay === today - 1 ? streak : 0, today: lastDay === today, entries,
     byFile: new Map(entries.map(e => [e.file, e])), known,
   };

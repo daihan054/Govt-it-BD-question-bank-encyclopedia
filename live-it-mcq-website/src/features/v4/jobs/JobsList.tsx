@@ -9,7 +9,7 @@ import { V4_PROFILE, v4McqJob, v4WJob } from '@/lib/v4paths';
 import { BAR, Btn, COPY, EmptyState, ListRow, SearchField, Segmented, SkeletonRows, SourceChip, T, Title, useDesktop } from '../kit';
 import { PageHeader } from '../shell/PageHeader';
 import { JCOPY } from './copy';
-import { FilterRow } from './FilterRow';
+import { FilterSelect } from './FilterSelect';
 import { useJobFilters } from './useJobFilters';
 
 const SORTS: JobSort[] = ['date', 'old', 'added'];
@@ -18,7 +18,7 @@ const SORTS: JobSort[] = ['date', 'old', 'added'];
    and would scroll far down when a filter is cleared */
 const STAY = { disabled: true } as const;
 
-/* /v4/mcq/jobs and /v4/written/jobs: the exams that have questions of one kind. Filters: category, exam year and exam taker (kept in
+/* /v4/mcq/jobs and /v4/written/jobs: the exams that have questions of one kind. Filters: category, exam year and exam taker (dropdowns, kept in
    ?cat=, ?year= and ?by=, each with the number of exams it gives), a text search and the sort (?find=, ?sort=). In date order the
    exams stand under a heading per year (one chosen year needs no heading, one chosen category no name on its rows). One whole-row link per exam with its count (and the date it was added under
    "Recently added"). On desktop two exams share a line when each gets about 400 px, read left to right. */
@@ -46,12 +46,12 @@ export function JobsList({ kind }: { kind: JobKind }) {
           options={SORTS.map(s => ({ value: s, label: JCOPY.sort[s], testID: `sort-${s}` }))} />
       </View>
       {all && all.length ? (
-        <View className="mt-3 gap-1">
-          <FilterRow label={JCOPY.catLabel} value={cat} onChange={v => set({ cat: v as JobCat | '' })} testID="job-cat"
+        <View className="mt-3 flex-row flex-wrap gap-3">
+          <FilterSelect label={JCOPY.catLabel} value={cat} onChange={v => set({ cat: v as JobCat | '' })} testID="job-cat"
             options={[{ value: '', label: JCOPY.chip(JCOPY.allCats, every.cat) }, ...cats.map(c => ({ value: c.value, label: JCOPY.chip(JCOPY.cat[c.value], c.n) }))]} />
-          <FilterRow label={JCOPY.yearLabel} value={year} onChange={v => set({ year: v })} testID="job-year"
+          <FilterSelect label={JCOPY.yearLabel} value={year} onChange={v => set({ year: v })} testID="job-year"
             options={[{ value: '', label: JCOPY.chip(JCOPY.allYears, every.year) }, ...years.map(y => ({ value: y.value, label: JCOPY.chip(JCOPY.year(y.value), y.n) }))]} />
-          <FilterRow label={JCOPY.takerLabel} value={taker} onChange={v => set({ taker: v })} testID="job-by"
+          <FilterSelect label={JCOPY.takerLabel} value={taker} onChange={v => set({ taker: v })} testID="job-by"
             options={[{ value: '', label: JCOPY.chip(JCOPY.allTakers, every.taker) }, ...takers.map(t => ({ value: t.value, label: JCOPY.chip(JCOPY.taker(t.value), t.n) }))]} />
         </View>
       ) : null}

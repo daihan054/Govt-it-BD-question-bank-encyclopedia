@@ -30,14 +30,14 @@ async function waitFor(p, test, timeout = 12000) {
   return false;
 }
 
-/* the chip must promise what the engine pays: hand in this exam with every answer right, on top of the page's own results */
+/* the chip must promise what the engine pays: hand in this exam with every answer right, on top of the page's own results and marks */
 async function ratingChip(label, p) {
   const st = JSON.parse(await readKey(p, LS_KEY));
   const full = {
     file: 'full-score', exam_title: RUN.title, submitted_at: new Date().toISOString(), score: N * RUN.marks.correct, max_score: N * RUN.marks.correct,
     answers: QS.map(q => ({ id: q.id, topic: q.topic, status: 'correct' })),
   };
-  const paid = computeRating([...(st.results || []), full], st.writtenResults || [], st.settings?.cut ?? 50).byFile.get('full-score');
+  const paid = computeRating([...(st.results || []), full], st.writtenResults || [], st.settings?.cut ?? 50, new Date(), st.memo).byFile.get('full-score');
   const chip = ((await textOf(p, 'exam-rating')) || '').replace(/\s+/g, ' ').trim();
   const want = `Exam rating ${paid.exam} up to +${paid.delta} point${paid.delta === 1 ? '' : 's'}`;
   R.check(`${label}: the rating chip shows the exam rating and the points a full score pays`, chip === want, `${chip} vs ${want}`);

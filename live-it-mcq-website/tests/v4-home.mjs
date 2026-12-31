@@ -4,7 +4,7 @@ import { DESKTOP, PHONE, SITE_TITLE, contrast, dataJson, focusRing, h1Count, has
 
 /* The v4 home (/v4, src/features/v4/home): the greeting H1 with the rank and name in the rank's colour; under it Exam
    History (count, last 3 exams with score, points and date) and the rating card, whose numbers must equal the engine's
-   (src/lib/rating.ts) for the stored results; then Continue cards for the running MCQ and written exams with the time left and
+   (src/lib/rating.ts) for the stored results and memorized marks; then Continue cards for the running MCQ and written exams with the time left and
    Resume (P18); the MCQ and Written sections with their Subject Care and Reading mode ticks, Job Solutions and Weakness;
    the Library tiles counted from index.json; Search, and Video course only with
    course access (P19). The MCQ ticks follow the question-source setting: marks and exams on the hidden source tick nothing.
@@ -64,7 +64,7 @@ const mmss = s => { const m = s.match(/(?:(\d+):)?(\d{2}):(\d{2}) left/); return
 
 /* the rating of what the page has stored, by the engine itself (cut 50 is the default target) */
 const stored = p => p.evaluate(k => JSON.parse(localStorage.getItem(k) || '{}'), LS_KEY);
-const ratingFor = s => computeRating(s.results || [], s.writtenResults || [], (s.settings && s.settings.cut) ?? 50);
+const ratingFor = s => computeRating(s.results || [], s.writtenResults || [], (s.settings && s.settings.cut) ?? 50, new Date(), s.memo);
 const signed = n => (n > 0 ? `+${n}` : n < 0 ? `−${-n}` : '±0');
 const norm = t => String(t || '').replace(/\s+/g, ' ').trim();
 /* the colour --rank-<key> gives on this page */
@@ -84,7 +84,6 @@ const recentRows = p => p.$$eval('[data-testid="v4-home-recent"]', l => l.map(e 
 /* the top of the page: greeting, Exam History, rating card */
 async function topRow(p, label, desk) {
   const s = await stored(p), r = ratingFor(s);
-  const all = [...(s.results || []), ...(s.writtenResults || [])];
   R.check(`${label}: the greeting is the H1 inside rating-greeting, with the rank`, await p.evaluate(() => !!document.querySelector('[data-testid="rating-greeting"] [data-testid="v4-h1"]'))
     && norm(await textOf(p, 'v4-h1')).startsWith(`Hi! ${r.rank.name} `), String(await textOf(p, 'v4-h1')));
   const want = await rankCss(p, r.rank.key), got = await colorOf(p, '[data-testid="v4-h1"] > *');
@@ -114,14 +113,14 @@ async function topRow(p, label, desk) {
     rows.length === last.length && !bad.length, short(bad.join(' | '), 300));
 
   const hero = norm(await textOf(p, 'rating-hero'));
-  if (!all.length) {
-    R.check(`${label}: no exam yet: an invitation, no numbers`, hero.includes('Take your first exam to start your rating') && !(await has(p, 'rating-value')) && !(await has(p, 'rating-next'))
+  if (!r.started) {
+    R.check(`${label}: no exam or mark yet: an invitation, no numbers`, hero.includes('Take your first exam to start your rating') && !(await has(p, 'rating-value')) && !(await has(p, 'rating-next'))
       && (await hrefOf(p, 'rating-cta')) === '/v4/mcq/custom', short(hero));
     return;
   }
-  const lastRated = r.entries.filter(e => e.rated).pop();
+  const lastStep = r.steps[r.steps.length - 1];
   R.check(`${label}: the rating card shows the engine's rating, peak, last change and exam count`, norm(await textOf(p, 'rating-value')) === String(r.rating) && hero.includes(r.rank.name)
-    && norm(await textOf(p, 'rating-peak')).endsWith(` ${r.max}`) && norm(await textOf(p, 'rating-last')).endsWith(` ${signed(lastRated.delta)}`)
+    && norm(await textOf(p, 'rating-peak')).endsWith(` ${r.max}`) && norm(await textOf(p, 'rating-last')).endsWith(` ${signed(lastStep.delta)}`)
     && norm(await textOf(p, 'rating-exams')).endsWith(` ${r.exams}`), short(hero, 300));
   const left = r.next && r.next.from - r.rating;
   R.check(`${label}: the way to the next rank`, norm(await textOf(p, 'rating-next')).startsWith(r.next ? `${left} point${left === 1 ? '' : 's'} to ${r.next.name}` : 'You hold the top rank')

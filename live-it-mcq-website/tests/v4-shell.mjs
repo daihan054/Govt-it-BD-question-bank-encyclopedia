@@ -215,7 +215,7 @@ async function account(browser) {
   await p.close();
 }
 
-/* the rank line of the side navigation footer (AccountBox): signed out, the rank from the saved results over the sign-in button */
+/* the rank line of the side navigation footer (AccountBox): signed out, the rank from the saved results and marks over the sign-in button */
 async function rank(browser) {
   const p = await newPage(browser, { seed: ['snapshot'], ...DESKTOP });
   await openV4(p, '');
@@ -253,7 +253,7 @@ async function rank(browser) {
   const n = await newPage(browser, { ...DESKTOP });
   await openV4(n, '');
   await n.waitForSelector('[data-testid="login"]', { timeout: 8000 }).catch(() => {});
-  R.check('rank: no exam yet, the footer has only the sign-in button', await has(n, 'login') && !(await has(n, 'acct-rank')));
+  R.check('rank: no exam or mark yet, the footer has only the sign-in button', await has(n, 'login') && !(await has(n, 'acct-rank')));
   await n.close();
 }
 

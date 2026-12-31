@@ -1,10 +1,11 @@
 /// <reference types="node" />
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { graphSummary, keepInside, layoutGraph, nearestPoint, shortDate, type GraphPoint } from './ratingGraph';
+import type { RatingStep } from './rating';
+import { graphSummary, keepInside, layoutGraph, nearestPoint, shortDate, stepTitle, type GraphPoint } from './ratingGraph';
 
 const day = (i: number) => new Date(2026, 0, 1 + i, 12).toISOString();
-const make = (ratings: number[]): GraphPoint[] => ratings.map((rating, i) => ({ rating, at: day(i) }));
+const make = (ratings: number[]): GraphPoint[] => ratings.map((rating, i) => ({ rating, at: day(i), kind: 'exam' }));
 
 test('one exam: a line from 0 at the left to the rating at the right', () => {
   const g = layoutGraph(make([90]), 360, 220);
@@ -59,9 +60,9 @@ test('the nearest exam is never the start point or past the end', () => {
 
 test('exams on one day show the date once; a broken date is left out', () => {
   const at = day(0);
-  assert.equal(layoutGraph([{ rating: 50, at }, { rating: 90, at }], 360, 220).dates.length, 1);
+  assert.equal(layoutGraph([{ rating: 50, at, kind: 'exam' }, { rating: 90, at, kind: 'memo' }], 360, 220).dates.length, 1);
   assert.equal(shortDate('x'), '');
-  assert.equal(layoutGraph([{ rating: 50, at: 'x' }], 360, 220).dates.length, 0);
+  assert.equal(layoutGraph([{ rating: 50, at: 'x', kind: 'exam' }], 360, 220).dates.length, 0);
 });
 
 test('a label is kept inside its box', () => {
@@ -73,4 +74,22 @@ test('the summary says the count, the dates, the rating now and the highest', ()
   assert.equal(graphSummary(make([500, 390])), 'Rating graph: 2 rated exams, 1 Jan 2026 to 2 Jan 2026. Now 390, Newbie. Highest 500, Pupil.');
   assert.equal(graphSummary(make([90])), 'Rating graph: 1 rated exam, 1 Jan 2026. Now 90, Newbie. Highest 90, Newbie.');
   assert.equal(graphSummary([]), '');
+});
+
+test('the summary counts exams and days of memorizing apart, and leaves out the part that is 0', () => {
+  const memo = (rating: number, i: number): GraphPoint => ({ rating, at: day(i), kind: 'memo' });
+  const exam = (rating: number, i: number): GraphPoint => ({ rating, at: day(i), kind: 'exam' });
+  assert.equal(graphSummary([exam(90, 0), memo(110, 1), exam(420, 2), memo(425, 3), exam(410, 4)]),
+    'Rating graph: 3 rated exams and 2 days of memorizing, 1 Jan 2026 to 5 Jan 2026. Now 410, Pupil. Highest 425, Pupil.');
+  assert.equal(graphSummary([memo(7, 0)]), 'Rating graph: 1 day of memorizing, 1 Jan 2026. Now 7, Newbie. Highest 7, Newbie.');
+  /* the marks before and after an exam of the same day are one day */
+  assert.equal(graphSummary([memo(3, 0), exam(90, 0), memo(95, 0)]),
+    'Rating graph: 1 rated exam and 1 day of memorizing, 1 Jan 2026. Now 95, Newbie. Highest 95, Newbie.');
+});
+
+test('a step is named by its exam or by the number of questions memorized', () => {
+  const step = (s: Partial<RatingStep>): RatingStep => ({ kind: 'memo', at: day(0), title: '', marks: 1, delta: 1, after: 1, ...s });
+  assert.equal(stepTitle(step({})), '1 question memorized');
+  assert.equal(stepTitle(step({ marks: 3, delta: 3, after: 3 })), '3 questions memorized');
+  assert.equal(stepTitle(step({ kind: 'exam', title: 'Bangla 20', marks: 0 })), 'Bangla 20');
 });

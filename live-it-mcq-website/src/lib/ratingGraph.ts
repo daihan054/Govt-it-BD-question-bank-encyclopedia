@@ -1,7 +1,7 @@
-import { rankOf, RANKS, type RankKey } from './rating';
+import { rankOf, RANKS, type RankKey, type RatingStep } from './rating';
 
 /* The geometry of the rating graph (src/features/v4/rating/RatingGraph.tsx). Point 0 is the start at rating 0, point i the
-   rating after the i-th rated exam; the points are evenly spaced, whatever the days between them. */
+   rating after the i-th step (a rated exam, or a day of memorizing); the points are evenly spaced, whatever the days between them. */
 
 /* room around the plot: rating labels on the left, the "Max" label above, dates below */
 export const PAD = { left: 40, right: 12, top: 24, bottom: 24 } as const;
@@ -11,7 +11,7 @@ const LABEL_GAP = 14;
 const DOT_GAP = 11;
 const DATE_GAP = 96;
 
-export interface GraphPoint { rating: number; at: string }
+export interface GraphPoint { rating: number; at: string; kind: RatingStep['kind'] }
 export interface Band { key: RankKey; y: number; height: number }
 export interface Graph {
   plot: { left: number; right: number; top: number; bottom: number };
@@ -43,7 +43,7 @@ export function keepInside(x: number, text: string, lo: number, hi: number): num
 
 const r1 = (n: number) => Math.round(n * 10) / 10;
 
-/* points: the rated exams, oldest first (at least one) */
+/* points: the steps, oldest first (at least one) */
 export function layoutGraph(points: GraphPoint[], width: number, height: number): Graph {
   const n = points.length;
   const plot = { left: PAD.left, right: Math.max(PAD.left + 1, width - PAD.right), top: PAD.top, bottom: Math.max(PAD.top + 1, height - PAD.bottom) };
@@ -67,7 +67,7 @@ export function layoutGraph(points: GraphPoint[], width: number, height: number)
     if (!last || last.y - low >= LABEL_GAP) yLabels.push({ value: r.from, key: r.key, y: low });
   });
 
-  /* dates from the newest back, so the last exam always has its date; one that repeats or would touch is left out */
+  /* dates from the newest back, so the last step always has its date; one that repeats or would touch is left out */
   const dates: Graph['dates'] = [];
   const want = Math.min(n, Math.max(1, Math.floor(w / DATE_GAP)));
   let edge = Infinity;
@@ -89,11 +89,15 @@ export function layoutGraph(points: GraphPoint[], width: number, height: number)
   return { plot, hi, x, y, path: x.map((v, i) => `${i ? 'L' : 'M'}${v} ${y[i]}`).join(''), bands, yLabels, dates, dots, max };
 }
 
-/* the exam (1 to n) nearest to a horizontal position */
+/* the step (1 to n) nearest to a horizontal position */
 export function nearestPoint(g: Graph, px: number): number {
   const n = g.x.length - 1;
   return Math.min(n, Math.max(1, Math.round(((px - g.plot.left) / (g.plot.right - g.plot.left)) * n)));
 }
+
+/* the name of a step in the tooltip */
+export const stepTitle = (s: RatingStep): string =>
+  s.kind === 'exam' ? s.title : `${s.marks} question${s.marks === 1 ? '' : 's'} memorized`;
 
 /* what a screen reader hears for the graph */
 export function graphSummary(points: GraphPoint[]): string {
@@ -102,5 +106,12 @@ export function graphSummary(points: GraphPoint[]): string {
   const now = points[n - 1].rating, top = points.reduce((m, p) => Math.max(m, p.rating), 0);
   const from = shortDate(points[0].at), to = shortDate(points[n - 1].at);
   const span = !from || !to ? '' : from === to ? `, ${to}` : `, ${from} to ${to}`;
-  return `Rating graph: ${n} rated exam${n === 1 ? '' : 's'}${span}. Now ${now}, ${rankOf(now).name}. Highest ${top}, ${rankOf(top).name}.`;
+  const exams = points.filter(p => p.kind === 'exam').length;
+  /* an exam splits the marks of its day into two steps, still one day */
+  const days = new Set(points.filter(p => p.kind === 'memo').map(p => shortDate(p.at))).size;
+  const what = [
+    exams ? `${exams} rated exam${exams === 1 ? '' : 's'}` : '',
+    days ? `${days} day${days === 1 ? '' : 's'} of memorizing` : '',
+  ].filter(Boolean).join(' and ');
+  return `Rating graph: ${what}${span}. Now ${now}, ${rankOf(now).name}. Highest ${top}, ${rankOf(top).name}.`;
 }

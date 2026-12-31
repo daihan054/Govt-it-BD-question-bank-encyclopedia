@@ -1,7 +1,7 @@
 import { memo, useMemo, useState, type KeyboardEvent, type PointerEvent } from 'react';
 import { Platform, View } from 'react-native';
-import { rankOf, type RatingEntry } from '@/lib/rating';
-import { graphSummary, keepInside, layoutGraph, nearestPoint, shortDate, type Graph } from '@/lib/ratingGraph';
+import { rankOf, type RatingStep } from '@/lib/rating';
+import { graphSummary, keepInside, layoutGraph, nearestPoint, shortDate, stepTitle, type Graph, type GraphPoint } from '@/lib/ratingGraph';
 import { T } from '../kit/T';
 import { rankColor, signed } from './colors';
 import { RankText } from './RankText';
@@ -9,8 +9,8 @@ import { RankText } from './RankText';
 const FONT = 'NotoSansBengali_400Regular, system-ui, sans-serif';
 const TIP = 212;
 
-/* everything that stays the same while the pointer moves, so 2000 exams do not redraw on every hover */
-const Plot = memo(function Plot({ g, ratings, width }: { g: Graph; ratings: number[]; width: number }) {
+/* everything that stays the same while the pointer moves, so 2000 steps do not redraw on every hover */
+const Plot = memo(function Plot({ g, ratings, points, width }: { g: Graph; ratings: number[]; points: GraphPoint[]; width: number }) {
   const { left, right } = g.plot;
   const top = `Max ${ratings[g.max]}`;
   return (
@@ -20,7 +20,9 @@ const Plot = memo(function Plot({ g, ratings, width }: { g: Graph; ratings: numb
       {g.yLabels.map(l => <text key={l.key} x={left - 6} y={l.y + 4} textAnchor="end" fontSize={12} fontFamily={FONT} fill="rgb(var(--sub))">{l.value}</text>)}
       {g.dates.map(d => <text key={d.text} x={d.x} y={g.plot.bottom + 18} textAnchor="middle" fontSize={12} fontFamily={FONT} fill="rgb(var(--sub))">{d.text}</text>)}
       <path d={g.path} fill="none" stroke="rgb(var(--sub))" strokeWidth={2} strokeLinejoin="round" strokeLinecap="round" />
-      {g.dots.map(i => i === g.max ? null
+      {/* an exam is a full dot, a day of memorizing a small ring */}
+      {g.dots.map(i => i === g.max ? null : points[i - 1].kind === 'memo'
+        ? <circle key={i} cx={g.x[i]} cy={g.y[i]} r={3} fill="rgb(var(--card))" stroke={rankColor(rankOf(ratings[i]).key)} strokeWidth={2} />
         : <circle key={i} cx={g.x[i]} cy={g.y[i]} r={4} fill={rankColor(rankOf(ratings[i]).key)} stroke="rgb(var(--card))" strokeWidth={1.5} />)}
       {/* the highest point: a ringed dot with its rating */}
       <circle cx={g.x[g.max]} cy={g.y[g.max]} r={8} fill="rgb(var(--card))" stroke={rankColor(rankOf(ratings[g.max]).key)} strokeWidth={2} />
@@ -30,20 +32,21 @@ const Plot = memo(function Plot({ g, ratings, width }: { g: Graph; ratings: numb
   );
 });
 
-/* the rating after every rated exam over the rank bands, like the Codeforces graph; hover, tap or the arrow keys show an exam */
-export function RatingGraph({ entries, height = 220, testID = 'rating-graph' }: { entries: RatingEntry[]; height?: number; testID?: string }) {
+/* the rating after every rated exam and day of memorizing over the rank bands, like the Codeforces graph; hover, tap or the
+   arrow keys show a step */
+export function RatingGraph({ steps, height = 220, testID = 'rating-graph' }: { steps: RatingStep[]; height?: number; testID?: string }) {
   const [width, setWidth] = useState(0);
   const [sel, setSel] = useState(0);
   /* only the keyboard speaks: a pointer moving over the graph would flood a screen reader */
   const [keys, setKeys] = useState(false);
-  const { rated, ratings, points } = useMemo(() => {
-    const list = entries.filter(e => e.rated);
-    return { rated: list, ratings: [0, ...list.map(e => e.after)], points: list.map(e => ({ rating: e.after, at: e.at })) };
-  }, [entries]);
+  const { ratings, points } = useMemo(() => ({
+    ratings: [0, ...steps.map(s => s.after)],
+    points: steps.map((s): GraphPoint => ({ rating: s.after, at: s.at, kind: s.kind })),
+  }), [steps]);
   const g = useMemo(() => (width && points.length ? layoutGraph(points, width, height) : null), [points, width, height]);
-  if (!rated.length) return null;
+  if (!steps.length) return null;
 
-  const n = rated.length;
+  const n = steps.length;
   const at = sel <= n ? sel : 0;
   const pick = (i: number, byKey = false) => { setSel(i); setKeys(byKey); };
   const under = (e: PointerEvent<SVGSVGElement>) => (g ? nearestPoint(g, e.clientX - e.currentTarget.getBoundingClientRect().left) : 0);
@@ -56,7 +59,7 @@ export function RatingGraph({ entries, height = 220, testID = 'rating-graph' }: 
     pick(to, true);
   };
 
-  const cur = at ? rated[at - 1] : null;
+  const cur = at ? steps[at - 1] : null;
   const tipWidth = Math.min(TIP, width);
   /* beside the point, on the side with room, and in the half of the plot the point is not in */
   const tip = g && at ? {
@@ -68,12 +71,12 @@ export function RatingGraph({ entries, height = 220, testID = 'rating-graph' }: 
     <View testID={testID} className="w-full" style={{ height }} onLayout={e => setWidth(Math.floor(e.nativeEvent.layout.width))}>
       {g && Platform.OS === 'web' ? (
         <svg width={width} height={height} viewBox={`0 0 ${width} ${height}`} role="img" tabIndex={0}
-          aria-label={`${graphSummary(points)} Use the left and right arrow keys to go through the exams.`}
+          aria-label={`${graphSummary(points)} Use the left and right arrow keys to go through the rating changes.`}
           style={{ display: 'block', touchAction: 'pan-y', cursor: 'crosshair' }}
           onPointerMove={e => pick(under(e))} onPointerDown={e => pick(under(e))}
           onPointerLeave={e => { if (e.pointerType === 'mouse') pick(0); }}
           onKeyDown={onKey} onBlur={() => pick(0)}>
-          <Plot g={g} ratings={ratings} width={width} />
+          <Plot g={g} ratings={ratings} points={points} width={width} />
           {cur ? (
             <g aria-hidden="true">
               <path d={`M${g.x[at]} ${g.plot.top}V${g.plot.bottom}`} stroke="rgb(var(--sub))" strokeWidth={1} strokeDasharray="3 3" />
@@ -89,7 +92,7 @@ export function RatingGraph({ entries, height = 220, testID = 'rating-graph' }: 
               <RankText rank={rankOf(cur.after).key} v="body" b>{cur.after}</RankText>
               <T v="label" b tone={cur.delta > 0 ? 'ok' : cur.delta < 0 ? 'no' : 'sub'}>{signed(cur.delta)}</T>
             </View>
-            <T v="caption" numberOfLines={2}>{cur.title}</T>
+            <T v="caption" numberOfLines={2}>{stepTitle(cur)}</T>
             <T v="caption" tone="sub">{shortDate(cur.at)}</T>
           </View>
         ) : null}

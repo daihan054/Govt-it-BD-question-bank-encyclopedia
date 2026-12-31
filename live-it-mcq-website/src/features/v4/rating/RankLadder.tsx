@@ -1,6 +1,6 @@
 import { View } from 'react-native';
 import { cn } from '@/components/cn';
-import { expectedScore, examRating, pointsFor, rankIndex, RANKS, type ExamShape, type Rating } from '@/lib/rating';
+import { expectedScore, examRating, MEMO_BETWEEN, MEMO_DAY, MEMO_POINT, pointsFor, rankIndex, RANKS, type ExamShape, type Rating } from '@/lib/rating';
 import { useSettings } from '@/state/store';
 import { Card, Disclosure, Icon, T, Title, useDesktop } from '../kit';
 import { rankColor, signed } from './colors';
@@ -16,7 +16,7 @@ function Row({ i, rating }: { i: number; rating: Rating }) {
   const rank = RANKS[i];
   const here = rank.key === rating.rank.key;
   /* by the peak: a rank once reached stays reached when the rating drops */
-  const reached = rating.exams > 0 && i <= rankIndex(rating.maxRank.key);
+  const reached = rating.started && i <= rankIndex(rating.maxRank.key);
   const state = here ? 'here' : reached ? 'reached' : 'ahead';
   return (
     <View role="listitem" testID={`rank-row-${rank.key}`} {...{ dataSet: { state }, ...(here ? { 'aria-current': 'true' } : {}) } as object}
@@ -31,7 +31,7 @@ function Row({ i, rating }: { i: number; rating: Rating }) {
         </View>
         {here ? (
           <T v="label" testID="ladder-here">
-            <T v="label" b>{rating.exams ? 'You are here' : 'You start here'}</T>
+            <T v="label" b>{rating.started ? 'You are here' : 'You start here'}</T>
             {rating.next ? ` · ${points(rating.next.from - rating.rating)} to ${rating.next.name}` : ' · the highest rank'}
           </T>
         ) : null}
@@ -56,8 +56,9 @@ function HowItWorks() {
     ['Beat the expected score to gain points', `Score more than expected and your rating goes up; score less and it goes down. For example, with a rating of ${ME_AT} in a new ${EXAM.questions} question exam rated ${examRating(EXAM)}, about ${Math.round(expectedScore(ME_AT, examRating(EXAM)) * 100)}% is expected. A score of 80% gives ${example(0.8)} and a score of 30% gives ${example(0.3)}.`],
     ['Bigger exams count more', 'A long exam moves your rating more than a short one. Your first five exams count extra (double at first, then less each time), so you find your level quickly. Only questions you have not yet answered correctly in an exam count, so retaking a solved exam moves no points.'],
     ['Losing is gentle', `A loss is cut in half, and your rating never goes below 0. Reaching ${Math.max(cut, 50)}% in an exam with something new in it always gives at least 1 point.`],
-    ['Come back every day', 'From the second day in a row with an exam, your gains grow by 5% a day, up to 30%. A missed day starts the streak again, but takes no points away.'],
-    ['It always matches your Exam History', 'Your rating is worked out from your saved results, oldest first. If you delete a result, its points go too, and changing your target score can change a few points. An exam with nothing answered, or a written exam with no marks, does not count.'],
+    ['Come back every day', 'From the second day in a row with an exam, your exam gains grow by 5% a day, up to 30%. A missed day starts the streak again, but takes no points away.'],
+    ['Memorizing pays too', `Marking a question as memorized gives ${points(MEMO_POINT)}, up to ${points(MEMO_DAY)} a day. Between two exams, marks can give up to ${points(MEMO_BETWEEN)} in total: an exam shows that you really remember, so take one with new questions to earn more this way. A question you already answered correctly in an exam gives nothing, and removing a mark takes its point back. Marks do not count for the daily streak.`],
+    ['It always matches your exams and marks', 'Your rating is worked out from your Exam History and your memorized marks, oldest first. If you delete a result or remove a mark, its points go too, and changing your target score can change a few points. An exam with nothing answered, or a written exam that scored 0, does not count.'],
   ];
   return (
     <View className="gap-3 pt-1">

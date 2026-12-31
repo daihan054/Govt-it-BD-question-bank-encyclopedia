@@ -11,7 +11,7 @@ import { C } from './copy';
 
 type Menu = { r: HistRow; written: boolean } | null;
 
-/* /v4/results: Exam History (useHistory, as /results). The rating graph on top once an exam is rated. Phone: rows with a ⋯
+/* /v4/results: Exam History (useHistory, as /results). The rating graph on top once an exam is rated or a memorized mark pays. Phone: rows with a ⋯
    menu holding Delete; desktop: a table with Date, Score, Points (what the exam paid into the rating) and
    Delete columns, the weakest topics beside it, or under it when both do not fit.
    Weakest topics open their MCQ Subject Care page. */
@@ -72,16 +72,16 @@ export function HistoryScreen() {
   return (
     <>
       <PageHeader title={C.history.title} />
-      {rating?.exams ? (
+      {rating?.started ? (
         <Section title={C.history.rating} testID="hist-rating">
           <Card className="gap-3">
             <View className="flex-row flex-wrap items-center gap-x-3 gap-y-1">
               <RankIcon rank={rating.rank.key} size={28} />
               <RankText rank={rating.rank.key} v="h1" b>{String(rating.rating)}</RankText>
               <RankText rank={rating.rank.key} v="titleS" b>{rating.rank.name}</RankText>
-              <T v="caption" tone="sub">{C.history.ratingMeta(rating.max, rating.exams)}</T>
+              <T v="caption" tone="sub">{C.history.ratingMeta(rating.max, rating.exams, rating.memo.points)}</T>
             </View>
-            <RatingGraph entries={rating.entries.filter(e => e.rated)} testID="rating-graph" />
+            <RatingGraph steps={rating.steps} testID="rating-graph" />
           </Card>
         </Section>
       ) : null}

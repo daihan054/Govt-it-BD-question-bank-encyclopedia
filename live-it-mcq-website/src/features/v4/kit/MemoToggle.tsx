@@ -1,18 +1,29 @@
 import { Pressable } from 'react-native';
 import { cn } from '@/components/cn';
-import { progressStore, useMemorized } from '@/state/store';
+import { ratingOf } from '@/features/v4/rating/useRating';
+import { memoToast } from '@/lib/memoToast';
+import type { Rating } from '@/lib/rating';
+import { getSettings, progressStore, useMemorized } from '@/state/store';
 import { COPY } from './copy';
 import { Icon } from './Icon';
 import { T } from './T';
 import { toast } from './Toast';
+
+/* read on a press only: a page has many of these switches, so none of them follows the rating */
+const ratingNow = (): Rating | null => {
+  const s = progressStore.getState();
+  return s.hydrated ? ratingOf(s.results, s.writtenResults, getSettings().cut, s.memo) : null;
+};
 
 /* Reading mode's "Memorized" switch (the look of v3 MemoButton, the same behaviour): 44 px, role switch, green when on;
    the roll-ups follow through useMemorized() */
 export function MemoToggle({ id, testID = 'memo', full, quiet }: { id: string; testID?: string; full?: boolean; quiet?: boolean }) {
   const on = useMemorized().has(id);
   const press = () => {
+    const before = quiet ? null : ratingNow();
+    /* the store changes at once; only the saving is async */
     void progressStore.getState().toggleMemo(id, !on);
-    if (!quiet) toast(on ? COPY.memo.unmarked : COPY.memo.marked, 'ok');
+    if (!quiet) toast(memoToast(id, !on, before, ratingNow()), 'ok');
   };
   return (
     <Pressable onPress={press} role="switch" aria-checked={on} accessibilityLabel={COPY.memo.label} testID={testID}

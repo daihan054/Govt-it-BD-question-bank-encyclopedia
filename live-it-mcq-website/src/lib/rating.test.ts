@@ -2,8 +2,8 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { cleanProgress } from '../state/clean';
-import type { Result, WrittenResult } from '../state/types';
-import { computeRating, examRating, expectedScore, maxPoints, nextRank, pointsFor, rankIndex, rankOf, RANKS, streakBonus, type Rating } from './rating';
+import type { Memo, Result, WrittenResult } from '../state/types';
+import { computeRating, examRating, expectedScore, maxPoints, MEMO_BETWEEN, MEMO_DAY, nextRank, pointsFor, rankIndex, rankOf, RANKS, streakBonus, type Rating } from './rating';
 
 process.env.TZ = 'Asia/Dhaka';
 
@@ -320,4 +320,255 @@ test('20,000 results of 50 answers are rated in well under 2 seconds', () => {
   const ms = performance.now() - t;
   assert.equal(r.entries.length, 20_000);
   assert.ok(ms < 2000, `${Math.round(ms)} ms`);
+});
+
+/* ---- memorized marks ---- */
+
+/* `n` marks a second apart, from noon of the day; ids `<prefix>-0`, `<prefix>-1`, ... like the answers of mcq() */
+const marks = (day: number, n: number, prefix = `m${day}`, sec = 0): Memo =>
+  Object.fromEntries(Array.from({ length: n }, (_, i) => [`${prefix}-${i}`, T0 / 1000 + day * DAY / 1000 + sec + i]));
+const unmark = (m: Memo, ...ids: string[]): Memo => ({ ...m, ...Object.fromEntries(ids.map(id => [id, -(Math.abs(m[id]) + 60)])) });
+const rateMemo = (memo: Memo | null | undefined, rs: Result[] = [], day = 0, ws: WrittenResult[] = []) => computeRating(rs, ws, CUT, new Date(at(day, 3_600_000)), memo);
+
+/* what must hold for any marks and exams: the steps are in order and add up to the rating, and the limits are kept */
+function saneMemo(r: Rating) {
+  let rating = 0, max = 0, time = -Infinity, since = 0, paid = 0;
+  const perDay = new Map<string, number>();
+  for (const s of r.steps) {
+    assert.ok(Date.parse(s.at) >= time, `${s.at} is out of order`);
+    time = Date.parse(s.at);
+    rating += s.delta;
+    max = Math.max(max, rating);
+    assert.equal(s.after, rating);
+    if (s.kind === 'exam') { since = 0; assert.equal(s.marks, 0); continue; }
+    assert.ok(s.marks > 0 && s.delta === s.marks && s.title === '');
+    const day = new Date(s.at).toDateString();
+    perDay.set(day, (perDay.get(day) ?? 0) + s.marks);
+    since += s.marks;
+    paid += s.marks;
+    assert.ok(since <= MEMO_BETWEEN && (perDay.get(day) ?? 0) <= MEMO_DAY);
+  }
+  assert.deepEqual([r.rating, r.max, r.memo.points], [rating, max, paid]);
+  assert.deepEqual([r.rank, r.maxRank], [rankOf(rating), rankOf(max)]);
+  const rated = r.entries.filter(e => e.rated);
+  assert.deepEqual(r.steps.filter(s => s.kind === 'exam').map(s => [s.at, s.title, s.delta, s.after]), rated.map(e => [e.at, e.title, e.delta, e.after]));
+  assert.equal(r.exams, rated.length);
+  assert.equal(r.started, r.steps.length > 0);
+  assert.ok(r.memo.left >= 0 && r.memo.left <= MEMO_DAY);
+  assert.equal(r.memo.limit === null, r.memo.left > 0);
+}
+
+test('marks: 1 point each, with no exam needed', () => {
+  const r = rateMemo(marks(0, 7));
+  saneMemo(r);
+  assert.deepEqual([r.rating, r.max, r.started, r.exams, r.entries.length], [7, 7, true, 0, 0]);
+  assert.deepEqual(r.memo, { points: 7, today: 7, left: 13, limit: null });
+  assert.deepEqual(r.steps, [{ kind: 'memo', at: at(0, 6000), title: '', marks: 7, delta: 7, after: 7 }]);
+});
+
+test('marks: 20 a day, and the next day opens again; marks over the limit are not paid later', () => {
+  const today = rateMemo(marks(0, 50));
+  saneMemo(today);
+  assert.deepEqual(today.memo, { points: 20, today: 20, left: 0, limit: 'day' });
+  assert.deepEqual(rateMemo(marks(0, 50), [], 1).memo, { points: 20, today: 0, left: 20, limit: null });
+  const two = rateMemo({ ...marks(0, 50), ...marks(1, 3) }, [], 1);
+  saneMemo(two);
+  assert.deepEqual(two.memo, { points: 23, today: 3, left: 17, limit: null });
+  assert.deepEqual(two.steps.map(s => s.marks), [20, 3]);
+});
+
+test('marks: a day is a day of the user\'s own time zone', () => {
+  /* the same times as in the streak test: 23:30 is one Dhaka day; 00:30 and 23:30 are the next, though two UTC days */
+  const from = (iso: string, p: string): Memo => Object.fromEntries(Array.from({ length: 15 }, (_, i) => [`${p}-${i}`, Date.parse(iso) / 1000 + i]));
+  const memo = { ...from('2026-01-10T17:30:00.000Z', 'a'), ...from('2026-01-10T18:30:00.000Z', 'b'), ...from('2026-01-11T17:30:00.000Z', 'c') };
+  const on = (iso: string) => computeRating([], [], CUT, new Date(iso), memo);
+  const r = on('2026-01-11T17:59:00.000Z');
+  saneMemo(r);
+  assert.deepEqual(r.steps.map(s => s.marks), [15, 20]);
+  assert.deepEqual(r.memo, { points: 35, today: 20, left: 0, limit: 'day' });
+  assert.deepEqual(on('2026-01-11T18:00:00.000Z').memo, { points: 35, today: 0, left: 20, limit: null });
+});
+
+test('marks: 100 between two rated exams; a rated exam opens the next 100, an unrated one does not', () => {
+  const memo = Object.assign({}, ...Array.from({ length: 8 }, (_, d) => marks(d, 20))) as Memo;
+  const none = rateMemo(memo, [], 7);
+  saneMemo(none);
+  assert.deepEqual(none.memo, { points: 100, today: 0, left: 0, limit: 'exam' });
+  const blank = rateMemo(memo, [mcq('blank.json', 5, { right: 0, wrong: 0, at: at(5, -1000) })], 7);
+  saneMemo(blank);
+  assert.deepEqual(blank.memo, none.memo);
+  assert.equal(blank.steps.length, 5);
+  const exam = rateMemo(memo, [mcq('a.json', 6, { right: 10, at: at(6, -1000) })], 7);
+  saneMemo(exam);
+  assert.deepEqual(exam.memo, { points: 140, today: 20, left: 0, limit: 'day' });
+  assert.deepEqual(exam.steps.map(s => s.kind), ['memo', 'memo', 'memo', 'memo', 'memo', 'exam', 'memo', 'memo']);
+  /* a written exam opens it too, and a mark made at the time of an exam counts after it */
+  const same = rateMemo(memo, [], 7, [written('w.json', 7, [10, 5])]);
+  saneMemo(same);
+  /* the first mark of day 7 has the exam's own time and comes after it */
+  assert.deepEqual([same.memo.points, same.steps.at(-2)?.kind], [120, 'exam']);
+});
+
+test('marks: the limit of 100 can leave less than a day, and wins when both are met', () => {
+  const days = (last: number) => rateMemo({ ...marks(0, 20), ...marks(1, 20), ...marks(2, 20), ...marks(3, 20), ...marks(4, 15), ...marks(5, last) }, [], 5).memo;
+  assert.deepEqual(days(0), { points: 95, today: 0, left: 5, limit: null });
+  assert.deepEqual(days(4), { points: 99, today: 4, left: 1, limit: null });
+  assert.deepEqual(days(20), { points: 100, today: 5, left: 0, limit: 'exam' });
+  const both = rateMemo(Object.assign({}, ...[0, 1, 2, 3, 4].map(d => marks(d, 20))) as Memo, [], 4).memo;
+  assert.deepEqual(both, { points: 100, today: 20, left: 0, limit: 'exam' });
+});
+
+test('marks: an exam does not give the day a second 20, and splits the day into two steps', () => {
+  const memo = { ...marks(0, 12, 'a'), ...marks(0, 12, 'b', 1800) };
+  const r = rateMemo(memo, [mcq('x.json', 0, { right: 12, at: at(0, 600_000) })]);
+  saneMemo(r);
+  assert.deepEqual(r.steps.map(s => [s.kind, s.marks]), [['memo', 12], ['exam', 0], ['memo', 8]]);
+  assert.deepEqual(r.memo, { points: 20, today: 20, left: 0, limit: 'day' });
+  assert.equal(r.entries[0].before, 12);
+  /* an unrated exam does not split it */
+  assert.deepEqual(rateMemo(memo, [mcq('x.json', 0, { right: 0, wrong: 0, at: at(0, 600_000) })]).steps.map(s => s.marks), [20]);
+});
+
+test('marks: a question already answered right in an exam pays nothing and uses up no limit; a wrong or skipped one pays', () => {
+  const exam = mcq('a.json', 0, { n: 30, right: 25, wrong: 3 }), alone = rateMemo(null, [exam], 1);
+  const known = rateMemo(marks(1, 25, 'a.json'), [exam], 1);
+  saneMemo(known);
+  assert.deepEqual([known.rating, known.steps.length, known.memo], [alone.rating, 1, { points: 0, today: 0, left: 20, limit: null }]);
+  const all = rateMemo({ ...marks(1, 30, 'a.json'), ...marks(1, 2, 'new', 60) }, [exam], 1);
+  saneMemo(all);
+  assert.deepEqual(all.memo, { points: 7, today: 7, left: 13, limit: null });
+  /* written: only full marks make a question known */
+  const w = rateMemo(marks(1, 3, 'w.json'), [], 1, [written('w.json', 0, [10, 5, 0])]);
+  assert.equal(w.memo.points, 2);
+});
+
+test('marks: a question marked first and answered right later keeps its point, and is still fresh in that exam', () => {
+  const r = rateMemo(marks(0, 5, 'a.json'), [mcq('a.json', 1, { right: 20 })], 1);
+  saneMemo(r);
+  assert.equal(r.memo.points, 5);
+  assert.equal(r.entries[0].fresh, 1);
+  assert.deepEqual([...r.known].length, 20);
+});
+
+test('marks: unmarking takes the point back, marking again counts once at the new time', () => {
+  const memo = marks(0, 5), off = unmark(memo, 'm0-2');
+  assert.equal(rateMemo(off).rating, 4);
+  saneMemo(rateMemo(off));
+  const again = { ...off, 'm0-2': T0 / 1000 + DAY / 1000 };
+  const r = rateMemo(again, [], 1);
+  saneMemo(r);
+  assert.deepEqual([r.rating, r.memo.today, r.steps.map(s => s.marks)], [5, 1, [4, 1]]);
+  /* all off is as if nothing had happened */
+  assert.deepEqual(rateMemo(unmark(memo, ...Object.keys(memo))), rateMemo(null));
+  /* over the day's limit another mark of that day takes the free place */
+  assert.equal(rateMemo(unmark(marks(0, 21), 'm0-0')).rating, 20);
+  assert.equal(rateMemo(unmark(marks(0, 21), 'm0-0', 'm0-1')).rating, 19);
+});
+
+test('marks: they are no exam: not in entries, the streak, today or the placement', () => {
+  const memo = { ...marks(0, 20), ...marks(1, 20), ...marks(2, 20) };
+  const only = rateMemo(memo, [], 2);
+  assert.deepEqual([only.exams, only.streak, only.today, only.entries.length, only.byFile.size, only.known.size], [0, 0, false, 0, 0, 0]);
+  /* exams on day 0 and 3, marks on the days between: no streak across the gap, and the second exam is the second */
+  const rs = [mcq('a.json', 0, { right: 15, at: at(0, 1_800_000) }), mcq('b.json', 3, { right: 15 })];
+  const r = rateMemo(memo, rs, 3), plain = rateMemo(null, rs, 3);
+  saneMemo(r);
+  assert.deepEqual(r.entries.map(e => [e.streak, e.fresh, e.exam]), plain.entries.map(e => [e.streak, e.fresh, e.exam]));
+  assert.deepEqual([r.streak, r.today, r.exams], [1, true, 2]);
+  r.entries.forEach((e, before) => assert.equal(e.delta, pointsFor(e.before, { questions: 20, topics: 1, fresh: 1 }, 0.75, { before, streak: 1, cut: CUT })));
+  assert.equal(r.entries[1].before, r.entries[0].after + 40);
+});
+
+test('marks: they raise the best rating, and a rank first reached with them is not given again to an exam', () => {
+  /* the second exam ends less than 20 points below a rank */
+  const start = mcq('0.json', 0, { n: 100, right: 100, at: at(0, -1000) });
+  const n = Array.from({ length: 200 }, (_, i) => i + 5).find(k => {
+    const x = rate([start, mcq('a.json', 0, { n: k, right: k })]);
+    return x.next && x.next.from - x.rating <= 20 && x.next.from - x.rating > 1;
+  });
+  assert.ok(n);
+  const a = mcq('a.json', 0, { n, right: n }), first = rate([start, a]), up = first.next, need = (up?.from ?? 0) - first.rating;
+  const reached = rateMemo(marks(1, need), [start, a], 1);
+  saneMemo(reached);
+  assert.deepEqual([reached.rating, reached.max, reached.rank, reached.maxRank, reached.progress], [up?.from, up?.from, up, up, 0]);
+  assert.equal(rateMemo(marks(1, need - 1), [start, a], 1).maxRank, first.rank);
+  const b = mcq('b.json', 2, { n: 20, right: 20 });
+  const after = rateMemo(marks(1, need), [start, a, b], 2), plain = rate([start, a, b]);
+  saneMemo(after);
+  assert.ok(after.entries[2].delta > 0);
+  assert.deepEqual([after.entries[2].promoted, after.maxRank], [null, up]);
+  assert.equal(plain.entries[2].promoted, up, 'without the marks the exam reaches it');
+  /* one mark short: the exam is what reaches the rank */
+  assert.equal(rateMemo(marks(1, need - 1), [start, a, b], 2).entries[2].promoted, up);
+});
+
+test('marks: no marks give exactly the result from before marks paid', () => {
+  const rs = [mcq('a.json', 0, { right: 18 }), mcq('b.json', 1, { right: 4 }), mcq('c.json', 1, { right: 15, ids: 'a.json' }), mcq('d.json', 3, { n: 50, right: 30, topics: 5 })];
+  const ws = [written('w.json', 1, [10, 5, 0]), written('v.json', 4, [8, 8])];
+  const want = rate(rs, ws);
+  for (const memo of [null, undefined, {}, { x: -5 }, unmark(marks(0, 30), ...Object.keys(marks(0, 30)))]) assert.deepEqual(computeRating(rs, ws, CUT, NOW, memo), want);
+  saneMemo(want);
+  assert.deepEqual(want.memo, { points: 0, today: 0, left: 20, limit: null });
+  /* the numbers of the version before */
+  assert.deepEqual(want.entries.map(e => e.after), [137, 158, 166, 204, 283, 316]);
+  assert.equal(rateMemo(null).started, false);
+  assert.equal(rateMemo(null, [mcq('blank.json', 0, { right: 0, wrong: 0 })]).started, false);
+});
+
+test('marks: the order of the saved marks does not matter, and the marks given are not changed', () => {
+  const memo = { ...marks(0, 30), ...marks(1, 30), ...marks(0, 10, 'a.json', 5) }, copy = structuredClone(memo);
+  const rs = [mcq('a.json', 0, { right: 9, at: at(0, 12_000) })], want = rateMemo(memo, rs, 1);
+  saneMemo(want);
+  assert.deepEqual(memo, copy);
+  assert.deepEqual(rateMemo(Object.fromEntries(Object.entries(memo).reverse()), rs, 1), want);
+});
+
+test('marks: any mix of marks and exams keeps the steps and the limits right, and unmarking never raises the rating by itself', () => {
+  for (let seed = 1; seed <= 40; seed++) {
+    const rnd = random(seed), int = (n: number) => Math.floor(rnd() * n);
+    const memo: Memo = {};
+    for (let i = 0; i < 400; i++) memo[`s${int(4)}-${int(200)}`] = (rnd() < 0.8 ? 1 : -1) * (T0 / 1000 + int(20 * DAY / 1000));
+    const rs = Array.from({ length: int(12) }, (_, i) => {
+      const n = 5 + int(60), right = int(n + 1);
+      return mcq(`r${i}.json`, 0, { n, right, wrong: rnd() < 0.3 ? 0 : n - right, ids: `s${int(4)}`, at: at(0, int(20 * DAY)) });
+    });
+    const r = rateMemo(memo, rs, 20);
+    saneMemo(r);
+    assert.equal(r.entries.length, rs.length);
+    for (const id of Object.keys(memo).filter(k => memo[k] > 0).slice(0, 25)) {
+      const x = rateMemo({ ...memo, [id]: -memo[id] }, rs, 20).rating;
+      assert.ok(x <= r.rating, `seed ${seed}: ${id} off: ${r.rating} -> ${x}`);
+    }
+  }
+});
+
+test('marks: the largest times cleanProgress lets through do not throw', () => {
+  const memo = cleanProgress({ memo: { aaaaaaaaaaaa: 1, bbbbbbbbbbbb: 1e11 - 1, cccccccccccc: -(1e11 - 1) } })?.memo;
+  const r = rateMemo(memo);
+  saneMemo(r);
+  assert.equal(r.memo.points, 2);
+});
+
+test('50,000 marks over 2,000 exams are rated in well under a second', () => {
+  const memo = Object.assign({}, ...Array.from({ length: 1000 }, (_, d) => marks(d, 50))) as Memo;
+  const rs = Array.from({ length: 2000 }, (_, i) => mcq(`r${i}.json`, i / 2, { right: i % 21, ids: `s${i % 90}` }));
+  const t = performance.now();
+  const r = rateMemo(memo, rs, 999);
+  const ms = performance.now() - t;
+  saneMemo(r);
+  assert.equal(r.memo.points, 20_000);
+  assert.ok(ms < 1000, `${Math.round(ms)} ms`);
+});
+
+test('marks: a retake of solved questions only does not reopen the 100, and a mark dated tomorrow does not hide today', () => {
+  const memo: Record<string, number> = {};
+  const sec = (day: number, i: number) => Math.floor((T0 + day * DAY) / 1000) + i;
+  for (let d = 1; d <= 7; d++) for (let i = 0; i < 20; i++) memo[`m${d}-${i}`] = sec(d, i);
+  const first = mcq('a.json', 0, { right: 20, ids: 'q' }), later = new Date(T0 + 7 * DAY + 3_600_000);
+  const run = (rs: Result[], m = memo) => computeRating(rs, [], CUT, later, m);
+  assert.equal(run([first]).memo.points, 100);
+  assert.equal(run([first, mcq('b.json', 5.5, { right: 20, ids: 'q' })]).memo.points, 100);
+  assert.equal(run([first, mcq('b.json', 5.5, { right: 20 })]).memo.points, 140);
+  const ahead = computeRating([], [], CUT, new Date(T0 + DAY + 3_600_000), Object.fromEntries([...Object.entries(memo).slice(0, 20), ['z', sec(2, 0)]]));
+  assert.deepEqual([ahead.memo.today, ahead.memo.left, ahead.memo.limit], [20, 0, 'day']);
 });

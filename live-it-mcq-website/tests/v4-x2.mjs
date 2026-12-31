@@ -269,8 +269,8 @@ const watchCard = p => p.evaluateOnNewDocument(() => {
 });
 
 async function rating(browser) {
-  const base = computeRating(SNAP.results, SNAP.writtenResults || [], CUT);
-  const more = computeRating([...SNAP.results, ...perfect], SNAP.writtenResults || [], CUT);
+  const base = computeRating(SNAP.results, SNAP.writtenResults || [], CUT, new Date(), SNAP.memo);
+  const more = computeRating([...SNAP.results, ...perfect], SNAP.writtenResults || [], CUT, new Date(), SNAP.memo);
   const rankUp = perfect.map(r => more.byFile.get(r.file)).find(e => e.promoted);
   R.check('rating fixture: the engine rates the snapshot, and an old exam reached a new rank', !!base.byFile.get(MCQ[0].file)?.delta
     && !!base.byFile.get(WR[0].file)?.delta && !!rankUp);

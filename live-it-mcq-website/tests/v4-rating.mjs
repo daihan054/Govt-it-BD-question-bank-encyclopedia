@@ -1,12 +1,14 @@
 import { DARK_KEY, LS_KEY, RUNNING_KEY, clickId, dialogOk, launch, liveMcq, newPage, reporter, short, shutdown, siteData, wait } from './harness.mjs';
 import { DESKTOP, PHONE, contrast, dataJson, has, isDarkUi, issues, noHScroll, openV4, pathOf, tapTargets } from './v4-kit.mjs';
-import { RANKS, computeRating, examRating, maxPoints, pointsFor, rankIndex } from '../src/lib/rating.ts';
+import { MEMO_DAY, RANKS, computeRating, examRating, maxPoints, pointsFor, rankIndex } from '../src/lib/rating.ts';
 
 /* The rating system on every screen that shows it, against the engine itself (src/lib/rating.ts, run here in node on the
    same progress): for each of the 11 ranks a history whose rating lands in it (Home, left pane, Exam History, Profile,
    light and dark, 390 to 1920 px); no exam and a few exams (a gain, a loss, a written one, one with nothing answered);
    and real exams taken to the end: the promised points, a new rank celebrated once, the first exam, a loss, reduced
-   motion, and deleting the exam again. TABS pages run at a time.
+   motion, and deleting the exam again; and questions marked memorized with real clicks on the reading pages: the toast, the
+   stored mark, the rating on every screen, the limits (20 a day, 100 between exams), a new rank, and unmarking. TABS pages
+   run at a time.
    Run: SITE_DIR=<build> PORT=8850 node tests/v4-rating.mjs   (--only=pupil,promotion runs the parts with these words) */
 
 const R = reporter();
@@ -17,7 +19,7 @@ const id = s => `[data-testid="${s}"]`;
 const norm = s => String(s ?? '').replace(/\s+/g, ' ').trim();
 const signed = n => (n > 0 ? `+${n}` : n < 0 ? `−${-n}` : '±0');
 const points = n => `${n} point${n === 1 ? '' : 's'}`;
-const engine = s => computeRating(s.results || [], s.writtenResults || [], (s.settings && s.settings.cut) ?? CUT);
+const engine = s => computeRating(s.results || [], s.writtenResults || [], (s.settings && s.settings.cut) ?? CUT, new Date(), s.memo);
 const stored = p => p.evaluate(k => JSON.parse(localStorage.getItem(k) || '{}'), LS_KEY);
 
 async function waitFor(test, timeout = 10000) {
@@ -37,9 +39,15 @@ function at(days, minutes = 0) {
 }
 
 const TOPICS = siteData('ids').topics;
-const progress = (results = [], writtenResults = []) => ({
-  results, practice: [], written: [], writtenResults, drafts: {}, bookmarks: [], settings: { profileName: NAME, cut: CUT }, course: {},
+const progress = (results = [], writtenResults = [], memo = {}) => ({
+  results, practice: [], written: [], writtenResults, drafts: {}, bookmarks: [], settings: { profileName: NAME, cut: CUT }, course: {}, memo,
 });
+
+/* n marks made at this moment, on questions that are in no bank */
+let made = 0;
+const marks = (n, when) => Object.fromEntries(Array.from({ length: n }, () => [(0xfade00000000 + ++made).toString(16), Math.floor(Date.parse(when) / 1000)]));
+/* a minute ago, but still today */
+const today = () => new Date(Math.max(new Date().setHours(0, 0, 0, 0), Date.now() - 60000)).toISOString();
 
 /* an exam of n questions with `ok` right and `bad` wrong; without `ids` they are in no bank, so every question is fresh */
 function mcqResult(file, when, n, topics, ok, bad = 0, ids = null) {
@@ -105,12 +113,13 @@ const inRank = i => {
 };
 const justBelow = (key, by) => { const from = RANKS[rankIndex(key)].from; return historyFor(from - by, from - 1); };
 
-/* a gain, a written gain, a loss and an exam with nothing answered, on real questions */
+/* a gain, a written gain, a loss, three marks and an exam with nothing answered, on real questions */
 function fewExams() {
-  const ids = siteData('ids'), mcq = ids.mcq.map(x => x[0]), w = ids.written.map(x => x[0]);
+  /* not the questions the memorizing parts mark: one answered right here would pay nothing there */
+  const ids = siteData('ids'), free = l => l.map(x => x[0]).filter(x => !READ.ids.includes(x) && !WREAD.ids.includes(x)), mcq = free(ids.mcq), w = free(ids.written);
   const seed = progress(
     [mcqResult('first', at(6), 20, 1, 18, 2, mcq.slice(0, 20)), mcqResult('loss', at(3), 10, 2, 1, 9, mcq.slice(20, 30)), mcqResult('blank', at(1), 5, 1, 0, 0, mcq.slice(30, 35))],
-    [writtenResult('written', at(4), 5, 2, 4, w.slice(0, 5))]);
+    [writtenResult('written', at(4), 5, 2, 4, w.slice(0, 5))], marks(3, at(2)));
   const e = engine(seed).entries;
   R.check('few exams: the seed has gains, a loss and an unrated exam', e.map(x => (x.rated ? Math.sign(x.delta) : 'x')).join() === '1,1,-1,x', e.map(x => x.delta).join());
   return seed;
@@ -124,7 +133,26 @@ const runOf = n => ({
   scope: { topic: SUBJECT, sub: null },
 });
 
+/* a subtopic of 5 to 20 questions (one reading page) and its questions, in the page's order */
+function readPage(kind) {
+  for (const t of siteData('index')[kind].topics.filter(t => !t.general)) {
+    const size = x => [x.n].flat().reduce((a, b) => a + b, 0), s = (t.subs || []).find(x => size(x) >= 5 && size(x) <= 20 && !/[/%#?]/.test(x.sub));
+    if (s) return { path: `${kind}/read/${encodeURIComponent(t.topic)}/${encodeURIComponent(s.sub)}`, ids: dataJson(`${kind}/${t.topic}.json`).filter(q => q.sub === s.sub).map(q => q.id) };
+  }
+  throw new Error(`no ${kind} subtopic of one page`);
+}
+const READ = readPage('mcq'), WREAD = readPage('written');
+
 /* ---- pages ---- */
+
+/* the text of every toast, in order */
+function watchToasts() {
+  const seen = window.__toasts = [];
+  new MutationObserver(l => l.forEach(m => m.addedNodes.forEach(n => {
+    const t = n.nodeType === 1 && (n.matches('[data-testid="v4-toast"]') ? n : n.querySelector('[data-testid="v4-toast"]'));
+    if (t) seen.push(t.textContent);
+  }))).observe(document, { subtree: true, childList: true });
+}
 
 /* what the change card showed over time, from the first paint: the numbers, the hidden new-rank line, the party, the pops */
 function watchCard() {
@@ -149,6 +177,7 @@ async function open(browser, { seed, run = null, dark = false, reduce = false, v
   await cdp.send('Emulation.setFocusEmulationEnabled', { enabled: true });
   await p.emulateMediaFeatures([{ name: 'prefers-reduced-motion', value: reduce ? 'reduce' : 'no-preference' }]);
   await p.evaluateOnNewDocument(watchCard);
+  await p.evaluateOnNewDocument(watchToasts);
   const values = { [LS_KEY]: JSON.stringify(seed), [DARK_KEY]: dark ? '1' : '' };
   if (run) values[RUNNING_KEY] = JSON.stringify({ ...run, startedAt: Date.now() });
   await p.evaluateOnNewDocument(values => {
@@ -220,7 +249,7 @@ async function leftPane(p, r) {
     return y('v4-nav-history') < y('v4-nav-home');
   });
   const out = [['Exam History first in the left pane', first === 'v4-nav-history' && above, String(first)]];
-  if (!r.exams) return [...out, ['no rank line before the first exam', !(await p.$(line))]];
+  if (!r.started) return [...out, ['no rank line before the first exam or mark', !(await p.$(line))]];
   const text = await textIn(p, line);
   return [...out, ['rank line', text === `${r.rank.name} ${r.rating}`, text],
     ['rank line colour', (await colorOfText(p, line, r.rank.name)) === await rankCss(p, r.rank.key)],
@@ -232,7 +261,7 @@ async function home(p, label, r, phone) {
   await waitFor(() => p.evaluate(() => !document.querySelector('[data-testid="rating-hero"][aria-busy="true"]')));
   const hi = await textIn(p, id('v4-h1')), hero = await textIn(p, id('rating-hero'));
   const list = [];
-  if (r.exams) {
+  if (r.started) {
     const css = await rankCss(p, r.rank.key), full = `${r.rank.name} ${NAME}`, number = `${id('rating-hero')} ${id('rating-value')}`;
     const hiCss = await colorOfText(p, id('v4-h1'), full), value = await textIn(p, number), next = await textIn(p, id('rating-next')), streak = await textIn(p, id('rating-streak'));
     list.push(['greeting', hi === `Hi! ${full}`, hi], ['greeting colour', hiCss === css, `${hiCss}, not ${css}`],
@@ -240,6 +269,9 @@ async function home(p, label, r, phone) {
       ['rating colour', (await colorOfText(p, number, String(r.rating))) === css],
       ['next rank', next.startsWith(r.next ? `${points(r.next.from - r.rating)} to ${r.next.name}` : 'You hold the top rank'), next],
       ['streak', !r.streak || streak.includes(`${r.streak}-day streak`), streak]);
+    const memo = await textIn(p, id('rating-memo')), last = await textIn(p, id('rating-last')), peak = await textIn(p, id('rating-peak'));
+    list.push(['memorizing', memo === (r.memo.limit === 'exam' ? 'Take an exam to earn more points by memorizing' : `Memorizing: ${r.memo.today} of ${MEMO_DAY} points today`), memo],
+      ['last change', last.endsWith(` ${signed(r.steps.at(-1).delta)}`), last], ['peak', peak.endsWith(` ${r.max}`), peak]);
   } else {
     list.push(['invitation', hero.includes('Take your first exam to start your rating'), hero], ['no number', !(await has(p, 'rating-value'))],
       ['name in the greeting', hi.startsWith('Hi! ') && hi.endsWith(NAME), hi]);
@@ -260,27 +292,31 @@ async function home(p, label, r, phone) {
   group(`${label}: greeting, colour, crest, rating card, Exam History first`, list);
 }
 
-/* the graph says and, on the last exam, shows the engine's numbers */
+/* the graph says and, on the last step (an exam or a day of marks), shows the engine's numbers */
 async function graph(p, r) {
   const svg = `${id('rating-graph')} svg`;
   await p.waitForSelector(svg, { timeout: 8000 }).catch(() => {});
   const says = await p.$eval(svg, e => e.getAttribute('aria-label')).catch(() => '');
-  const last = r.entries.filter(e => e.rated).pop();
-  const want = [`${r.exams} rated exam${r.exams === 1 ? '' : 's'}`, `Now ${r.rating}, ${r.rank.name}`, `Highest ${r.max}, ${r.maxRank.name}`];
+  const last = r.steps.at(-1), title = last.kind === 'exam' ? last.title : `${last.marks} question${last.marks === 1 ? '' : 's'} memorized`;
+  /* the marks before and after an exam of the same day are one day */
+  const days = new Set(r.steps.filter(s => s.kind === 'memo').map(s => new Date(s.at).toDateString())).size;
+  const what = [r.exams && `${r.exams} rated exam${r.exams === 1 ? '' : 's'}`, days && `${days} day${days === 1 ? '' : 's'} of memorizing`].filter(Boolean).join(' and ');
+  const want = [`Rating graph: ${what}, `, `Now ${r.rating}, ${r.rank.name}`, `Highest ${r.max}, ${r.maxRank.name}`];
   await p.$eval(svg, e => e.focus()).catch(() => {});
   await p.keyboard.press('End');
   await p.waitForSelector(id('rating-graph-tip'), { timeout: 3000 }).catch(() => {});
   const tip = await textIn(p, id('rating-graph-tip'));
   await p.keyboard.press('Escape');
-  return [['graph', want.every(w => says.includes(w)), says], ['graph at the last exam', tip.startsWith(`${last.after} ${signed(last.delta)}`) && tip.includes(last.title), tip]];
+  return [['graph', want.every(w => says.includes(w)), says], ['graph at the last step', tip.startsWith(`${last.after} ${signed(last.delta)}`) && tip.includes(title), tip]];
 }
 
 async function history(p, label, r, phone) {
   await p.waitForSelector(id('mcqHist'), { timeout: 10000 }).catch(() => {});
   const list = [];
-  if (r.exams) {
+  if (r.started) {
     const top = await textIn(p, id('hist-rating'));
     list.push(['rating on top', top.includes(`${r.rating} ${r.rank.name}`) && top.includes(`Highest ${r.max}`), top],
+      ['points of memorizing', top.includes(`${points(r.memo.points)} from memorizing`) === r.memo.points > 0, top],
       ['colour', (await colorOfText(p, id('hist-rating'), String(r.rating))) === await rankCss(p, r.rank.key)], ...await graph(p, r));
   } else list.push(['no rating yet', !(await has(p, 'hist-rating')) && !(await has(p, 'rating-graph'))]);
   for (const [kind, box] of [['mcq', 'mcqHist'], ['written', 'wHist']]) {
@@ -301,7 +337,7 @@ async function profile(p, label, r, phone) {
     key: e.getAttribute('data-testid').slice(9), state: e.getAttribute('data-state'), text: e.innerText.replace(/\s+/g, ' '), icon: !!e.querySelector('[data-testid="rank-icon"]'),
   })));
   const want = RANKS.map((k, i) => ({
-    key: k.key, state: k.key === r.rank.key ? 'here' : r.exams && i <= rankIndex(r.maxRank.key) ? 'reached' : 'ahead', name: k.name, from: k.from,
+    key: k.key, state: k.key === r.rank.key ? 'here' : r.started && i <= rankIndex(r.maxRank.key) ? 'reached' : 'ahead', name: k.name, from: k.from,
   })).reverse();
   const bad = want.filter((w, i) => {
     const g = rows[i];
@@ -312,10 +348,11 @@ async function profile(p, label, r, phone) {
   for (const k of RANKS) css.push([k.key, await rankCss(p, k.key), await colorOfText(p, id(`rank-row-${k.key}`), k.name)]);
   const off = css.filter(([, a, b]) => a !== b).map(([k]) => k);
   list.push(['ladder colours', !off.length, off.join()], ['11 different colours', new Set(css.map(c => c[1])).size === RANKS.length]);
-  if (r.exams) {
+  if (r.started) {
     const next = await textIn(p, id('acct-next')), name = await textIn(p, `#v4-main ${id('acct-rank')}`);
     const now = await textIn(p, id('acct-rating')), peak = await textIn(p, id('acct-peak'));
-    list.push(['rating', now === String(r.rating), now], ['peak', peak === String(r.max), peak],
+    const memo = await textIn(p, id('acct-memo')), wantMemo = r.memo.points ? `${points(r.memo.points)} from memorizing · ${r.memo.today} of ${MEMO_DAY} today` : '';
+    list.push(['rating', now === String(r.rating), now], ['memorizing', memo === wantMemo, `${memo || 'none'}, not ${wantMemo || 'none'}`], ['peak', peak === String(r.max), peak],
       ['next rank', next === (r.next ? `${points(r.next.from - r.rating)} to ${r.next.name}` : 'You hold the highest rank'), next],
       ['rank by the name', name === `${NAME} ${r.rank.name}`, name], ...await graph(p, r));
   } else list.push(['invitation', (await textIn(p, id('rating-start'))).includes('Take your first exam')], ['no number', !(await has(p, 'acct-rating')) && !(await has(p, 'rating-graph'))]);
@@ -336,7 +373,7 @@ async function card(p, e, r) {
     ['points', delta === (e.rated ? signed(e.delta) : ''), `${delta}, not ${e.rated ? signed(e.delta) : 'none'}`],
     ['next rank', next === (up ? `${points(up.from - e.after)} to ${up.name}` : 'You hold the highest rank'), next],
     ['new rank line', e.promoted ? line.includes(e.promoted.name) : !line, line || 'none'],
-    ['new rank wording', !e.promoted || r.entries.at(-1) !== e || /^You are now an? /.test(line), line]];
+    ['new rank wording', !e.promoted || r.entries.at(-1) !== e || e.after !== r.rating || /^You are now an? /.test(line), line]];
 }
 
 /* ---- the parts ---- */
@@ -460,6 +497,86 @@ async function examPart(browser, name, { seed, n, ok, view, dark = false, reduce
   await p.close();
 }
 
+/* press the Memorized switch of question k of the reading page (written: `kind`), then compare the toast, the stored mark,
+   the switch and the points; `says` and `pays` are written out in the part, not taken from the engine */
+async function press(p, label, kind, k, on, says, pays) {
+  const sw = `${kind === 'written' ? 'wr-memo' : 'memo-'}${k}`, qid = (kind === 'written' ? WREAD : READ).ids[k];
+  const state = () => p.$eval(id(sw), e => e.getAttribute('aria-checked')).catch(() => null);
+  await p.waitForSelector(id(sw), { timeout: 15000 });
+  const ready = await waitFor(async () => (await state()) === String(!on));
+  const was = await stored(p), n = await p.evaluate(() => window.__toasts.length), from = Math.floor(Date.now() / 1000);
+  await clickId(p, sw);
+  await waitFor(async () => (await p.evaluate(() => window.__toasts.length)) > n, 5000);
+  await waitFor(async () => (await stored(p)).memo?.[qid] !== was.memo?.[qid], 5000);
+  const toasts = (await p.evaluate(n => window.__toasts.slice(n), n)).map(norm);
+  const fits = await p.$eval(id('v4-toast'), e => { const b = e.getBoundingClientRect(); return b.left >= 0 && b.right <= innerWidth && e.scrollWidth <= e.clientWidth + 1; }).catch(() => false);
+  const s = await stored(p), t = s.memo?.[qid] ?? 0, a = engine(was).rating, b = engine(s).rating;
+  const others = m => JSON.stringify(Object.entries(m || {}).filter(([x]) => x !== qid).sort());
+  group(`${label}: ${on ? 'marking' : 'unmarking'} question ${k + 1} (${signed(pays)})`, [['the switch before', ready], ['one toast', toasts.join(' | ') === says, `${toasts.join(' | ')}, not ${says}`],
+    ['the toast fits the screen', fits], ['stored mark', (on ? t : -t) >= from, String(t)], ['other marks kept', others(s.memo) === others(was.memo)],
+    ['the switch after', (await state()) === String(on)], ['points', b - a === pays, `${a} to ${b}`]]);
+}
+
+/* acts, in order: [k, on, toast, points] presses a switch on the reading page; 'home' (by a click, in the same visit),
+   'results' and 'profile' look at that screen */
+async function memoPart(browser, name, { seed, view, dark = false, kind = 'mcq', acts }) {
+  const phone = !!view.mobile, label = `memorizing, ${name} (${phone ? 'phone' : 'desktop'} ${dark ? 'dark' : 'light'})`;
+  const p = await open(browser, { seed, view, dark });
+  const pane = async when => { if (!phone) group(`${label}: the left pane of the reading page ${when}`, await leftPane(p, engine(await stored(p)))); };
+  let reading = false;
+  for (const [i, act] of acts.entries()) {
+    if (Array.isArray(act)) {
+      if (!reading) await openV4(p, (kind === 'written' ? WREAD : READ).path);
+      if (!i) await pane('before');
+      reading = true;
+      await press(p, label, kind, ...act);
+      if (!Array.isArray(acts[i + 1])) await pane('follows the marks');
+      continue;
+    }
+    if (act === 'home' && reading) {
+      await clickId(p, phone ? 'v4-tab-home' : 'v4-nav-home');
+      await p.waitForSelector(id('v4-home'), { timeout: 10000 }).catch(() => {});
+      await wait(400);
+    } else await openV4(p, act === 'home' ? '' : act);
+    reading = false;
+    await { home, results: history, profile }[act](p, `${label}: ${act} after ${i} step${i === 1 ? '' : 's'}`, engine(await stored(p)), phone);
+  }
+  R.check(`${label}: no errors`, ...clean(p));
+  await p.close();
+}
+
+const ON = 'Marked as memorized', OFF = 'Memorized mark removed';
+const paid = n => `${ON} · +1 point (${n} of 20 today)`;
+/* no exam: three marks start the rating, taking them back ends it */
+const FROM_ZERO = [[0, true, paid(1), 1], [1, true, paid(2), 1], [2, true, paid(3), 1], 'home', 'results', 'profile',
+  [0, false, `${OFF} · −1 point`, -1], [1, false, `${OFF} · −1 point`, -1], [2, false, `${OFF} · −1 point`, -1], 'home'];
+
+/* 19 points today; the mark after the 20th pays nothing until an earlier one is taken back */
+function dayMemo(few) {
+  return { seed: { ...few, memo: { ...few.memo, ...marks(19, today()) } }, view: DESKTOP,
+    acts: [[0, true, paid(20), 1], [1, true, `${ON} · today's 20 points are earned`, 0], 'home', 'profile', [0, false, OFF, 0], [1, false, `${OFF} · −1 point`, -1]] };
+}
+/* 99 points on five days since the last exam */
+function examMemo() {
+  const memo = Object.assign({}, ...[20, 20, 20, 20, 19].map((n, i) => marks(n, at(9 - i))));
+  return { seed: progress([mcqResult('old', at(10), 20, 1, 18, 2)], [], memo), view: PHONE, dark: true,
+    acts: [[0, true, paid(1), 1], [1, true, `${ON} · take an exam to earn more points`, 0], 'home', 'results', [1, false, OFF, 0]] };
+}
+/* the first four questions of the page are right in an exam, the fifth is not */
+function knownMemo() {
+  return { seed: progress([mcqResult('known', at(1), 4, 1, 4, 0, READ.ids.slice(0, 4))]), view: PHONE,
+    acts: [[0, true, ON, 0], [4, true, paid(1), 1], 'home', [0, false, OFF, 0]] };
+}
+/* exams up to yesterday and marks today that end at 399 */
+function pupilMemo() {
+  const seed = historyFor(385, 399);
+  seed.memo = marks(399 - engine(seed).rating, today());
+  const r = engine(seed);
+  R.check('memorizing: the seed for Pupil rates 399', r.rating === 399 && r.max === 399, `${r.rating}, highest ${r.max}`);
+  return { seed, view: DESKTOP, dark: true,
+    acts: [[0, true, '+1 point · You are now a Pupil!', 1], 'home', 'profile', [0, false, `${OFF} · −1 point`, -1], 'home'] };
+}
+
 const browser = await launch();
 try {
   const none = progress(), few = fewExams();
@@ -469,6 +586,11 @@ try {
     ['promotion still', b => examPart(b, 'promotion', { seed: justBelow('expert', 6), n: 6, ok: 6, view: PHONE, dark: true, reduce: true, promotes: 'expert' })],
     ['first', b => examPart(b, 'first exam', { seed: none, n: 5, ok: 5, view: PHONE })],
     ['loss', b => examPart(b, 'loss', { seed: historyFor(1450, 1550), n: 5, ok: 1, view: DESKTOP, dark: true })],
+    ['memo', b => memoPart(b, 'no exam', { seed: none, view: PHONE, acts: FROM_ZERO })],
+    ['memo', b => memoPart(b, 'no exam', { seed: none, view: DESKTOP, dark: true, acts: FROM_ZERO })],
+    ['memo day', b => memoPart(b, '19 points today', dayMemo(few))], ['memo exam', b => memoPart(b, '99 points since the exam', examMemo())],
+    ['memo pupil', b => memoPart(b, '399 points', pupilMemo())], ['memo known', b => memoPart(b, 'a question right in an exam', knownMemo())],
+    ['memo written', b => memoPart(b, 'a written question', { seed: few, view: DESKTOP, kind: 'written', acts: [[0, true, paid(1), 1], 'home', 'results'] })],
     ...RANKS.map((k, i) => [k.key, b => rankPart(b, i)]).reverse(),
     ['few', b => plainPart(b, 'few exams', few, PHONE, true)], ['few', b => plainPart(b, 'few exams', few, DESKTOP, false)],
     ['none', b => plainPart(b, 'no exam', none, PHONE, false)], ['none', b => plainPart(b, 'no exam', none, DESKTOP, true)],

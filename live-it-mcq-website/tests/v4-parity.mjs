@@ -683,7 +683,7 @@ row('P34', 'exam history: rows, weakest topics', async page => {
   await open4(page, 'v4/results');
   await v4Ok(page, 'P34');
   const byNew = l => [...l].sort((a, b) => (a.submitted_at < b.submitted_at ? 1 : -1));
-  const paid = computeRating(SNAP.results, SNAP.writtenResults, SNAP.settings?.cut ?? 50).byFile;
+  const paid = computeRating(SNAP.results, SNAP.writtenResults, SNAP.settings?.cut ?? 50, new Date(), SNAP.memo).byFile;
   const pts = r => {
     const e = paid.get(r.file), d = e.delta;
     const s = !e.rated ? '' : d > 0 ? `+${d}` : d < 0 ? `−${-d}` : '±0';

@@ -18,10 +18,10 @@ import { RankText } from '../rating/RankText';
 import { useMyName, useRating } from '../rating/useRating';
 import { useShell } from './useShell';
 
-/* the user's rating once an exam has counted; null before that (no rank is shown, not a row of zeros) */
+/* the user's rating once a rated exam or a memorized mark has counted; null before that (no rank is shown, not a row of zeros) */
 export function useRank(): Rating | null {
   const r = useRating();
-  return r && r.exams > 0 ? r : null;
+  return r?.started ? r : null;
 }
 
 /* the signed-in user's name: the one set in Profile, else the Google name, else the email */
