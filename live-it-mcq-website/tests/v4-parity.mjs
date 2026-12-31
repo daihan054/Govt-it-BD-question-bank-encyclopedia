@@ -583,19 +583,29 @@ function jobTruth(kind, sort, find = '') {
   return list.map(j => `${j.name}${sort === 'added' && j.added ? ` Added ${addedOn(j.added)}` : ''} ${j.n} ${kind === 'mcq' ? 'MCQ' : 'written'}`);
 }
 
+/* the rows without their category name, which must be one of the filter's names (which exam goes where: jobGroups.test.ts) */
+const CATS = 'Bank & Finance|BPSC & Ministry|Power|Gas & Oil|Telecom & ICT|NTRCA|Others';
+const CAT_AT = new RegExp(` (?:${CATS})(?= (?:Added \\d\\d\\.\\d\\d\\.\\d{4} )?\\d+ (?:MCQ|written)$)`);
+async function jobRows(page, name) {
+  const got = await rowsOnScreen(page, 'job-row');
+  const bad = got.filter(t => !CAT_AT.test(t));
+  R.check(`${name}: every row names its category`, got.length > 0 && !bad.length, short(bad.slice(0, 2).join(' | ')));
+  return got.map(t => t.replace(CAT_AT, ''));
+}
+
 row('P29', 'job solutions: order per sort, search filter', async page => {
   for (const kind of ['mcq', 'written']) {
     for (const sort of ['', 'old', 'added']) {
       const p = `v4/${kind}/jobs${sort ? '?sort=' + sort : ''}`;
       await open4(page, p);
       await v4Ok(page, `P29 ${p}`);
-      prefixEq(`P29: /${p} rows (names, added dates and counts) in the expected order`, await rowsOnScreen(page, 'job-row'), jobTruth(kind, sort));
+      prefixEq(`P29: /${p} rows (names, added dates and counts) in the expected order`, await jobRows(page, `P29: /${p}`), jobTruth(kind, sort));
     }
     const q = 'BPSC';
     await open4(page, `v4/${kind}/jobs`);
     await page.type(tid('find'), q);
     await wait(600);
-    prefixEq(`P29: ${kind} jobs filtered by "${q}"`, await rowsOnScreen(page, 'job-row'), jobTruth(kind, '', q), 1);
+    prefixEq(`P29: ${kind} jobs filtered by "${q}"`, await jobRows(page, `P29: ${kind} "${q}"`), jobTruth(kind, '', q), 1);
   }
 });
 

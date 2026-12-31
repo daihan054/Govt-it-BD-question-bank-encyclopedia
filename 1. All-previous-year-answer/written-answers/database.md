@@ -9080,49 +9080,90 @@ Points to note
 
 ## 10. Super key and Candidate key finding from table. *[MGMCL Assistant Manager (ICT) 20.05.2022 CMPCT 648 (ET: BUET)]*
 
-   Answer: The exact table was not printed with the question, so the general method is shown below with a worked example.
+Answer: The table has 2 candidate keys, `{Roll_no}` and `{Registration_no}`, and 6 super keys. `Name` alone is not a key.
 
-   The method
-   ```
-      Step 1 - For each attribute set, use the functional dependencies to
-               work out which attributes it determines.
-      Step 2 - If it determines ALL attributes of the relation
-               -> it is a SUPER KEY.
-      Step 3 - If it is a super key AND no proper subset of it is also a
-               super key -> it is a CANDIDATE KEY.
-   ```
+The table
 
-   Worked example from a table
-   ```
-      STUDENT(STUD_NO, SNAME, ADDRESS, PHONE)
+The printed question line leaves the table out; this is the one from the exam paper.
 
-      STUD_NO | SNAME | ADDRESS | PHONE
-      --------+-------+---------+--------
-         1    | Karim | Dhaka   | 0171...
-         2    | Rahim | Khulna  | 0172...
-         3    | Karim | Dhaka   | 0173...     <- SNAME and ADDRESS repeat
+| Roll_no | Name | Registration_no |
+|---|---|---|
+| 1 | Andrew | 895 |
+| 2 | Angel | 564 |
+| 3 | Augusto | 567 |
 
-      Check each column for uniqueness:
-         STUD_NO -> 1, 2, 3        all different  -> unique
-         PHONE   -> all different                 -> unique
-         SNAME   -> "Karim" twice                 -> NOT unique
-         ADDRESS -> "Dhaka" twice                 -> NOT unique
+Two terms
+- `Super key`: a set of one or more columns that identifies every row uniquely. It may hold extra columns.
+- `Candidate key`: a super key with no extra column. If we remove any column from it, it stops being a key.
 
-      CANDIDATE KEYS : {STUD_NO}, {PHONE}
+Step 1: Check each single column
 
-      SUPER KEYS     : every set containing STUD_NO or PHONE -
-                       {STUD_NO}, {PHONE}, {STUD_NO,SNAME},
-                       {STUD_NO,ADDRESS}, {PHONE,SNAME},
-                       {STUD_NO,PHONE,SNAME,ADDRESS} ...
-   ```
+| Column | Can two students have the same value? | Key? |
+|---|---|---|
+| Roll_no | No, each student gets a separate roll number | Yes |
+| Registration_no | No, each student gets a separate registration number | Yes |
+| Name | Yes, two students can both be named Andrew | No |
 
-   A counting shortcut
-   - If a relation has `n` attributes and `{A}` is a candidate key, every subset of the other `n−1` attributes can be added to it. That gives `2^(n-1)` super keys containing A.
-   - Above, n = 4 and `{STUD_NO}` is a candidate key, so **2³ = 8** super keys contain STUD_NO.
+Why Name is not a key
 
-   Points to note
-   - Uniqueness must hold for **all possible data**, not only the rows you can see. `SNAME` might look unique in a small sample, but two students can share a name, so it is never a key.
-   - Every candidate key is a super key; the reverse is true only when the super key cannot be reduced further.
+The three names shown are all different, so `Name` looks unique here. But a key is a rule about all the rows the table may ever hold, not only the rows we see now. Tomorrow a second student named Andrew can join:
+
+| Roll_no | Name | Registration_no |
+|---|---|---|
+| 1 | Andrew | 895 |
+| 4 | Andrew | 901 |
+
+(The row with roll 4 is only an example. It is not in the exam table.)
+
+Now the name Andrew points to two students, so `Name` fails. Roll_no and Registration_no still find exactly one student each.
+
+Step 2: Find the super keys
+
+Three columns give 2³ − 1 = 7 non-empty sets. A set is a super key if it contains Roll_no or Registration_no.
+
+| No. | Attribute set | Super key? | Candidate key? |
+|---|---|---|---|
+| 1 | {Roll_no} | Yes | Yes |
+| 2 | {Registration_no} | Yes | Yes |
+| 3 | {Roll_no, Name} | Yes | No, Name is extra |
+| 4 | {Name, Registration_no} | Yes | No, Name is extra |
+| 5 | {Roll_no, Registration_no} | Yes | No, one of the two is enough |
+| 6 | {Roll_no, Name, Registration_no} | Yes | No, two columns are extra |
+| 7 | {Name} | No | No |
+
+So sets 1 to 6 are the super keys.
+
+Step 3: Choose the primary key
+- Primary key: `Roll_no`. It is short, simple and never empty.
+- Alternate key: `Registration_no`. It is the candidate key that was not chosen.
+
+Registration_no could also be the primary key. The designer chooses one.
+
+Final answer:
+- Candidate keys (2): {Roll_no}, {Registration_no}
+- Super keys (6): {Roll_no}, {Registration_no}, {Roll_no, Name}, {Name, Registration_no}, {Roll_no, Registration_no}, {Roll_no, Name, Registration_no}
+- Primary key: Roll_no. Alternate key: Registration_no
+
+The general method
+- Take an attribute set and see which columns it determines.
+- If it determines all the columns, it is a super key.
+- If no smaller part of it is also a super key, it is a candidate key.
+
+Counting check
+
+With n columns, one single-column candidate key is inside 2ⁿ⁻¹ super keys. With two such keys, we add both counts and subtract the sets counted twice:
+
+```
+Super keys = 2^(n-1) + 2^(n-1) - 2^(n-2)
+           = 2^2 + 2^2 - 2^1        (n = 3)
+           = 4 + 4 - 2
+           = 6
+```
+
+Points to note
+- Every candidate key is a super key, but not every super key is a candidate key.
+- Sample rows can prove that a column is not a key (a repeated value). They cannot prove that it is a key.
+- This answer assumes that a roll number is never repeated in this table. If each class started again from roll 1, Roll_no alone would not be a key.
 
 ## 11. From Functional Dependency for determine candidate key. *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 CMPCT 661 (ET: N/A)]*
 

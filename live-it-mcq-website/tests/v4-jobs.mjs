@@ -4,7 +4,7 @@ import {
 } from './v4-kit.mjs';
 
 /* v4 Job Solutions (src/features/v4/jobs): the MCQ and written job lists (Newest / Oldest / Recently added kept in ?sort=,
-   the text filter, whole-row links with counts and "Added" dates), the MCQ job page (practice, the count sheet, old
+   the text filter, the category and year filters kept in ?cat= and ?year=, whole-row links with counts and "Added" dates), the MCQ job page (practice, the count sheet, old
    names) and the written job page (reading mode with Memorized and its filter), each against the built
    data (the v3 twins now redirect to v4), on a phone (390) and a desktop (1280), light and dark; and the question-source
    settings: lists, counts, job pages and the exam pool hold only questions of the chosen source, or a clear empty state.
@@ -139,6 +139,67 @@ async function list(browser, kind, size, truth) {
   await p.waitForFunction(k => decodeURIComponent(location.pathname).includes(`/v4/${k}/job/`), { timeout: 10000 }, kind).catch(() => {});
   R.check(`${tag} list: a row opens /v4/${kind}/job/<name>`, pathOf(p) === `/v4/${kind}/job/${first[0]}`, pathOf(p));
   ok(`${tag} list: no errors, failed requests or native dialogs`, p);
+  await p.close();
+}
+
+/* the category and year filters: every pill's count is what a click gives, both together, the year headings, ?cat= and
+   ?year= through a reload, Back and Clear filters, the empty state and an unknown value */
+async function filters(browser, kind, size, truth) {
+  const tag = `${size === PHONE ? 'phone' : 'desktop'} ${kind} filters`;
+  const p = await newPage(browser, { seed: ['snapshot'], ...size });
+  await openV4(p, `${kind}/jobs`);
+  await v4Rows(p);
+  const pills = async g => p.$$eval(`[data-testid="${g}"] [aria-pressed]`, l => l.map(e => ({ id: e.getAttribute('data-testid'), on: e.getAttribute('aria-pressed') === 'true', n: Number((e.innerText.match(/\((\d+)\)\s*$/) || [])[1]) })));
+  const found = async () => Number(((await textOf(p, 'jobs-found')) || '').match(/^(\d+) of /)?.[1] ?? NaN);
+  const q = k => new URL(p.url()).searchParams.get(k);
+  const go = async (id, k, v) => { await press(p, id); await p.waitForFunction((a, b) => new URL(location.href).searchParams.get(a) === b, { timeout: 8000 }, k, v).catch(() => {}); await wait(300); };
+  const sum = l => l.slice(1).reduce((a, x) => a + x.n, 0);
+  const cats = await pills('job-cat'), years = await pills('job-year');
+  R.check(`${tag}: "All" is on, its count and the sum of the others are every exam`, cats[0]?.on && years[0]?.on
+    && [cats[0].n, years[0].n, sum(cats), sum(years)].every(n => n === truth.exams), [cats[0]?.n, sum(cats), years[0]?.n, sum(years), truth.exams].join(' / '));
+  const wantYears = {};
+  for (const n of truth.date) { const y = dateKey(n).slice(0, 4) || 'none'; wantYears[y] = (wantYears[y] || 0) + 1; }
+  R.check(`${tag}: a pill per exam year with its count from jobs.json, newest first`, years.slice(1).map(y => `${y.id.replace('job-year-', '')}:${y.n}`).join()
+    === Object.keys(wantYears).sort((a, b) => (a === 'none' ? 1 : b === 'none' ? -1 : b.localeCompare(a))).map(y => `${y}:${wantYears[y]}`).join(), short(years.map(y => y.n).join()));
+  const top = dateKey(truth.date[0]).slice(0, 4);
+  const head = await textOf(p, 'job-year-head');
+  R.check(`${tag}: the list opens under its newest year's heading`, !!head && head.includes(top) && head.includes(`${wantYears[top]} exam`), String(head));
+  R.check(`${tag}: rows name their category`, await has(p, 'job-cat-name'));
+
+  await go('job-cat-bank', 'cat', 'bank');
+  const bank = cats.find(c => c.id === 'job-cat-bank');
+  R.check(`${tag}: a category shows as many exams as its pill said`, await found() === bank.n && q('cat') === 'bank', `${await found()} / ${bank.n}`);
+  const bankYears = await pills('job-year');
+  R.check(`${tag}: the year counts follow the category`, bankYears[0].n === bank.n && sum(bankYears) === bank.n, `${bankYears[0].n} ${sum(bankYears)}`);
+  const y = bankYears[1], yv = y.id.replace('job-year-', '');
+  await go(y.id, 'year', yv);
+  const both = await v4Rows(p);
+  R.check(`${tag}: category and year together`, await found() === y.n && both.length > 0 && both.every(n => dateKey(n).startsWith(yv)), `${await found()} / ${y.n}`);
+  R.check(`${tag}: one chosen year has no heading, one category no name on the rows`, !(await has(p, 'job-year-head')) && !(await has(p, 'job-cat-name')));
+  R.check(`${tag}: no sideways scroll`, await noHScroll(p));
+  const small = await tapTargets(p);
+  R.check(`${tag}: tap targets are at least 44x44`, !small.length, small.join(', '));
+  await p.reload({ waitUntil: 'domcontentloaded' });
+  await p.waitForSelector('[data-testid="jobs-found"]', { timeout: 20000 }).catch(() => {});
+  R.check(`${tag}: a reload keeps both filters`, await found() === y.n && (await pills('job-cat')).find(c => c.id === 'job-cat-bank')?.on === true);
+  await v4Rows(p);
+  await p.$eval('a[data-testid="job-row"]', a => a.click());
+  await p.waitForFunction(k => decodeURIComponent(location.pathname).includes(`/v4/${k}/job/`), { timeout: 10000 }, kind).catch(() => {});
+  await p.goBack();
+  await p.waitForSelector('[data-testid="jobs-found"]', { timeout: 15000 }).catch(() => {});
+  R.check(`${tag}: Back from an exam keeps both filters`, await found() === y.n && q('cat') === 'bank' && q('year') === yv, p.url());
+  await press(p, 'jobs-clear');
+  await p.waitForFunction(() => !location.search.includes('cat='), { timeout: 8000 }).catch(() => {});
+  await wait(300);
+  R.check(`${tag}: Clear filters shows every exam again`, !q('cat') && !q('year') && !(await has(p, 'jobs-found')) && same(await v4Rows(p), truth.date));
+
+  await openV4(p, `${kind}/jobs?cat=ntrca&year=2007`);
+  await p.waitForSelector('[data-testid="v4-empty"]', { timeout: 15000 }).catch(() => {});
+  R.check(`${tag}: nothing in both filters shows the empty state, with both still on`, await has(p, 'v4-empty') && await found() === 0
+    && (await pills('job-cat')).find(c => c.id === 'job-cat-ntrca')?.on === true && (await pills('job-year')).find(c => c.id === 'job-year-2007')?.on === true);
+  await openV4(p, `${kind}/jobs?cat=nope&year=20x6`);
+  R.check(`${tag}: an unknown filter value shows every exam`, same(await v4Rows(p), truth.date) && !(await has(p, 'jobs-found')));
+  ok(`${tag}: no errors, failed requests or native dialogs`, p);
   await p.close();
 }
 
@@ -359,7 +420,7 @@ async function dark(browser) {
     await openV4(p, path);
     await v4Rows(p);
     R.check(`dark ${path}: the page is dark`, await isDarkUi(p));
-    const bad = await contrast(p, ['[data-testid="job-count"]', '[data-testid="job-added"]', '[data-testid="jobs-intro"]', 'a[data-testid="job-row"] [dir="auto"]']);
+    const bad = await contrast(p, ['[data-testid="job-count"]', '[data-testid="job-added"]', '[data-testid="jobs-intro"]', '[data-testid="job-cat"] [dir="auto"]', '[data-testid="job-year"] [dir="auto"]', '[data-testid="job-year-head"] [dir="auto"]', 'a[data-testid="job-row"] [dir="auto"]']);
     R.check(`dark ${path}: text passes AA`, !bad.length, bad.join(' ; '));
   }
   const job = JOBS.find(j => (j.w || []).length > 1);
@@ -382,6 +443,8 @@ try {
       }
     }
   }
+  await Promise.all(['mcq', 'written'].flatMap(kind => [PHONE, DESKTOP].map(size => filters(browser, kind, size, dataTruth(kind))
+    .catch(e => R.check(`${kind} filters: ran to the end`, false, short(e && e.stack || e, 400))))));
   try { await widths(browser, dataTruth('mcq')); } catch (e) { R.check('list widths: ran to the end', false, short(e && e.stack || e, 400)); }
   for (const size of [PHONE, DESKTOP]) {
     for (const t of [mcqJob, wJob]) {

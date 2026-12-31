@@ -1860,91 +1860,111 @@ Answer: (Answered in English, as required for IT topics.) For a two-input NOR ga
 * **(i) Derive the Boolean expression algebraically for T1 through T4. Derive F1 and F2 as function of the three inputs A, B and C.**
  * **(ii) Use K-map to simplify these expressions F1 and F2, and show that they are equivalent to the ones obtained in (i).**
 
-   Answer: The question is `incomplete` — the logic circuit that defines T1 to T4 was printed as a figure and is not present here, so the specific expressions cannot be derived. The method, and the standard circuit this question is taken from, are given below.
+Answer: `F1 = AB + BC` and `F2 = BC`. The K-maps in part (ii) give the same two expressions.
 
-   The standard circuit (Mano, Digital Design)
-   ```
-      A ---+----------------|>o--- T1 = A'
-           |
-      B ---+----|‾‾\
-           |    |    )--- T2 = B + C
-      C ---+----|__/
-           |
-           +----|‾‾\
-                |    )--- T3 = A'B'C  (from A' , B' and C)
-      B --|>o---|    |
-                |__/
-      C --------+
+The printed question line leaves the figure out. This is the circuit from the exam paper.
 
-           |‾‾\
-      A ---|    )--- T4 = AB'  (or similar, from the figure)
-      B'--|__/
+![Logic circuit with inputs A, B and C: T1 is an AND gate fed by A and B, T2 is an OR gate fed by A and B, T3 and T4 are AND gates fed by B and C, output F1 is the OR of T1 and T3, and output F2 is the AND of T2 and T4](images/dld-circuit-t1-t4-f1-f2.webp)
 
-      F1 = T1 + T3  ,  F2 = T2 . T4
-   ```
-   - Without the figure the exact gate connections cannot be reproduced, so the answer below shows the `procedure` on a representative pair of functions.
+*The exam circuit: a dot marks a real connection, and two lines that cross without a dot are not joined.*
 
-   (i) Deriving the expressions algebraically
-   ```
-      Step 1 : label the OUTPUT of every gate T1, T2, T3, T4.
-      Step 2 : write each label in terms of its own inputs.
-      Step 3 : substitute the earlier labels into the later ones until
-               F1 and F2 are expressed in A, B and C alone.
-   ```
-   Representative example
-   ```
-      T1 = A'
-      T2 = B + C
-      T3 = T1 . T2   = A'(B + C)   = A'B + A'C
-      T4 = A . B'
+The inverters on A and B are drawn, but their outputs `A'` and `B'` go to no gate. So no complemented input appears in the answer.
 
-      F1 = T3 + T4   = A'B + A'C + AB'
-      F2 = T3 . T4   = (A'B + A'C)(AB') = 0     since A'.A = 0
-   ```
+(i) Boolean expressions of T1 to T4, F1 and F2
 
-   (ii) Simplifying with a K-map and checking the equivalence
-   ```
-      F1 = A'B + A'C + AB'
+Start from the inputs. Write the output of each gate from the lines that enter it.
 
-      Expand to minterms :
-         A'B  = 010 , 011      -> m2 , m3
-         A'C  = 001 , 011      -> m1 , m3
-         AB'  = 100 , 101      -> m4 , m5
+| Gate output | Gate type | Inputs | Expression |
+|---|---|---|---|
+| T1 | AND | A, B | `T1 = AB` |
+| T2 | OR | A, B | `T2 = A + B` |
+| T3 | AND | B, C | `T3 = BC` |
+| T4 | AND | C, B | `T4 = BC` |
+| F1 | OR | T3, T1 | `F1 = T1 + T3` |
+| F2 | AND | T2, T4 | `F2 = T2 T4` |
 
-      F1 = Sigma m(1, 2, 3, 4, 5)
-   ```
-   ```
-      A\BC   00   01   11   10
-       0      0    1    1    1
-       1      1    1    0    0
-   ```
-   Groups
-   ```
-      Group 1 : A'B  -> m2, m3      row A = 0 , columns BC = 11 and 10
-      Group 2 : A'C  -> m1, m3      row A = 0 , columns BC = 01 and 11
-      Group 3 : AB'  -> m4, m5      row A = 1 , columns BC = 00 and 01
+Now put the T values into F1 and F2.
 
-      F1 = A'B + A'C + AB'
-   ```
-   - The K-map returns the same expression, which is the `equivalence the question asks to be shown`. When the algebraic form is already minimal, the map confirms it; when it is not, the map produces the shorter form and the two are then verified against the truth table.
+```
+F1 = T1 + T3
+   = AB + BC
 
-   The verification step
-   ```
-      Build the truth table of BOTH expressions and compare them
-      row by row. If every row agrees, the two are equivalent.
+F2 = T2 T4
+   = (A + B) BC
+   = ABC + BBC        distributive law
+   = ABC + BC         because BB = B
+   = BC (A + 1)       take BC common
+   = BC               because A + 1 = 1
+```
 
-      A B C | algebraic F1 | K-map F1
-      0 0 0 |      0       |    0
-      0 0 1 |      1       |    1
-      0 1 0 |      1       |    1
-      0 1 1 |      1       |    1
-      1 0 0 |      1       |    1
-      1 0 1 |      1       |    1
-      1 1 0 |      0       |    0
-      1 1 1 |      0       |    0
-   ```
+Truth table
 
-   - The general procedure for any such question: `label every gate output, write each label from its inputs, substitute upward to get F, expand F to minterms, plot them on the K-map, group, and compare the two results`.
+| A | B | C | T1 = AB | T2 = A + B | T3 = BC | T4 = BC | F1 = T1 + T3 | F2 = T2 T4 |
+|---|---|---|---|---|---|---|---|---|
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 0 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 |
+| 0 | 1 | 1 | 0 | 1 | 1 | 1 | 1 | 1 |
+| 1 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 |
+| 1 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 |
+| 1 | 1 | 0 | 1 | 1 | 0 | 0 | 1 | 0 |
+| 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+
+Read the rows where the output is 1. These are the minterms.
+
+```
+F1(A, B, C) = Σm(3, 6, 7)
+F2(A, B, C) = Σm(3, 7)
+```
+
+(ii) K-map simplification
+
+The columns follow the order 00, 01, 11, 10, so only one bit changes between neighbours.
+
+K-map for F1
+
+| A \ BC | 00 | 01 | 11 | 10 |
+|---|---|---|---|---|
+| 0 | 0 | 0 | 1 (m3) | 0 |
+| 1 | 0 | 0 | 1 (m7) | 1 (m6) |
+
+| Group | Cells | What stays the same | What changes | Term |
+|---|---|---|---|---|
+| Pair 1 | m6, m7 | A = 1, B = 1 | C | `AB` |
+| Pair 2 | m3, m7 | B = 1, C = 1 | A | `BC` |
+
+So `F1 = AB + BC`. The cell m7 is used in both pairs, and this is allowed.
+
+K-map for F2
+
+| A \ BC | 00 | 01 | 11 | 10 |
+|---|---|---|---|---|
+| 0 | 0 | 0 | 1 (m3) | 0 |
+| 1 | 0 | 0 | 1 (m7) | 0 |
+
+| Group | Cells | What stays the same | What changes | Term |
+|---|---|---|---|---|
+| Pair 1 | m3, m7 | B = 1, C = 1 | A | `BC` |
+
+So `F2 = BC`.
+
+Showing that the results are equivalent
+
+| Output | From the circuit, part (i) | From the K-map, part (ii) | Output for rows 0 to 7 (both forms) |
+|---|---|---|---|
+| F1 | `AB + BC` | `AB + BC` | 0 0 0 1 0 0 1 1 |
+| F2 | `(A + B) BC = BC` | `BC` | 0 0 0 1 0 0 0 1 |
+
+- F1 is the same expression in both parts. The circuit form was already the minimum sum of products.
+- F2 looks different at first, as `(A + B) BC`. But algebra reduces it to `BC`, which is the K-map result.
+- Both forms give the same output in all 8 rows, so they are equivalent.
+
+Final answer: `T1 = AB`, `T2 = A + B`, `T3 = T4 = BC`, `F1 = AB + BC`, `F2 = BC`.
+
+Points to note
+- `F1 = B(A + C)` is also correct. It is the factored form of `AB + BC`.
+- T3 and T4 are the same function. So F2 needs only one AND gate, and the OR gate T2 is not needed.
+- A common mistake is to write the K-map columns as 00, 01, 10, 11. Then the columns 01 and 10 sit side by side although two bits change between them, so a wrong group can be made.
 
 ### 3. (b) Draw the X-OR and X-NOR gate truth table diagram. *[Cadet College (Combined) Lecturer ICT 11.05.2025 CMPCT 1445 (ET: N/A)]*
 
@@ -6914,76 +6934,111 @@ Answer: F(A,B,C,D) = Sigma m(0, 3, 5, 7, 8, 10, 11, 12, 13, 14, 15)
 
 ### 9. (b) Simplify the following Boolean function using K-map. *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CMPCT 489 (ET: N/A)]*
 
-Answer: The question is `incomplete` — the Boolean function to be simplified is not present. The K-map procedure is set out below with a worked example, so it applies to any function.
+Answer: The simplified function is `Y = B'D' + BC`. The printed question line leaves the function out; the one from the exam paper is this:
 
-   The procedure
-   ```
-      1. Write the function as a sum of minterms.
-      2. Draw the map with rows and columns in GRAY CODE (00, 01, 11, 10).
-      3. Place a 1 in every cell whose minterm is present.
-      4. Group adjacent 1s into blocks of 1, 2, 4, 8 or 16 - as LARGE as
-         possible, overlapping where useful, wrapping round the edges.
-      5. Read each group : keep the variables that stay CONSTANT, drop
-         those that change.
-      6. Sum the group terms. Verify against the truth table.
-   ```
+```
+Y = A'B'C'D' + A'B'CD' + A'BCD' + A'BCD
+  + AB'C'D' + AB'CD' + ABCD' + ABCD
+```
 
-   Worked example
-   ```
-      F(A,B,C,D) = Sigma m(0, 1, 2, 4, 5, 6, 8, 9, 12, 13, 14)
-   ```
-   ```
-      AB\CD   00   01   11   10
-       00      1    1    0    1
-       01      1    1    0    1
-       11      1    1    0    1
-       10      1    1    0    0
-   ```
-   Groups
-   ```
-      Group 1 : C'      -> m0,m1,m4,m5,m8,m9,m12,m13
-                the two whole columns CD = 00 and 01 (EIGHT cells)
-                C = 0 throughout , A, B and D all change  ->  C'
+Step 1: Write the minterm numbers
 
-      Group 2 : BD'     -> m4,m6,m12,m14
-                rows AB = 01 and 11 , columns CD = 00 and 10
-                B = 1 and D = 0 throughout  ->  BD'
+A minterm is a product term that has all the variables. Write 0 for a variable with a bar (`A'`) and 1 for a variable without a bar (`A`). Then read the 4 bits as a decimal number.
 
-      Group 3 : A'D'    -> m0,m2,m4,m6
-                rows AB = 00 and 01 , columns CD = 00 and 10
-                A = 0 and D = 0 throughout  ->  A'D'
-   ```
-   ```
-      F = C' + BD' + A'D'
-   ```
+| Term | A B C D | Minterm |
+|---|---|---|
+| A'B'C'D' | 0 0 0 0 | m0 |
+| A'B'CD' | 0 0 1 0 | m2 |
+| A'BCD' | 0 1 1 0 | m6 |
+| A'BCD | 0 1 1 1 | m7 |
+| AB'C'D' | 1 0 0 0 | m8 |
+| AB'CD' | 1 0 1 0 | m10 |
+| ABCD' | 1 1 1 0 | m14 |
+| ABCD | 1 1 1 1 | m15 |
 
-   Verification of two cells
-   ```
-      m2 = 0010 : C' = 0 (C is 1) , BD' = 0 (B is 0) , A'D' = 1 . 1 = 1
-                  -> F = 1   correct, m2 is in the list
+So `Y(A,B,C,D) = Σm(0, 2, 6, 7, 8, 10, 14, 15)`.
 
-      m3 = 0011 : C' = 0 , BD' = 0 , A'D' = 0 (D is 1)
-                  -> F = 0   correct, m3 is NOT in the list
-   ```
+Step 2: Draw the K-map
 
-   How many variables a group eliminates
-   ```
-      group of  1 cell  -> 0 variables removed ->  4 literals (4-var map)
-      group of  2 cells -> 1 removed           ->  3 literals
-      group of  4 cells -> 2 removed           ->  2 literals
-      group of  8 cells -> 3 removed           ->  1 literal
-      group of 16 cells -> the function is simply 1
-   ```
+The rows and columns are in Gray code order (00, 01, 11, 10), so only one bit changes between two neighbour cells. Each cell shows its value and its minterm number.
 
-   Common mistakes to avoid
-   ```
-      Labelling in binary order 00,01,10,11 instead of GRAY code
-      Forgetting that the map WRAPS AROUND - the four corners form a group
-      Making groups smaller than they could be
-      Forgetting that groups may OVERLAP
-      Leaving a 1 uncovered
-      Treating a don't-care as a compulsory 1
-   ```
+```
+            CD
+             00        01        11        10
+        +---------+---------+---------+---------+
+AB  00  | 1  (m0) | 0  (m1) | 0  (m3) | 1  (m2) |
+        +---------+---------+---------+---------+
+    01  | 0  (m4) | 0  (m5) | 1  (m7) | 1  (m6) |
+        +---------+---------+---------+---------+
+    11  | 0 (m12) | 0 (m13) | 1 (m15) | 1 (m14) |
+        +---------+---------+---------+---------+
+    10  | 1  (m8) | 0  (m9) | 0 (m11) | 1 (m10) |
+        +---------+---------+---------+---------+
+```
+
+Step 3: Make the groups
+
+```
+Group 1: the four corners          Group 2: the 2x2 block
+
+      00  01  11  10                     00  01  11  10
+ 00  [1]  0   0  [1]                00    1   0   0   1
+ 01   0   0   1   1                 01    0   0  [1   1]
+ 11   0   0   1   1                 11    0   0  [1   1]
+ 10  [1]  0   0  [1]                10    1   0   0   1
+```
+
+| Group | Cells | Same in all cells | Changes | Term |
+|---|---|---|---|---|
+| 1 | m0, m2, m8, m10 | B = 0, D = 0 | A, C | B'D' |
+| 2 | m6, m7, m14, m15 | B = 1, C = 1 | A, D | BC |
+
+The four corners are neighbours because the map wraps around: the top row touches the bottom row, and the left column touches the right column.
+
+Step 4: Add the terms
+
+All eight 1s are covered, and no group contains a 0.
+
+Final answer: `Y = B'D' + BC`
+
+Check with the truth table
+
+| Minterms | B C D | B'D' | BC | B'D' + BC | Y in the question |
+|---|---|---|---|---|---|
+| m0, m8 | 0 0 0 | 1 | 0 | 1 | 1 |
+| m1, m9 | 0 0 1 | 0 | 0 | 0 | 0 |
+| m2, m10 | 0 1 0 | 1 | 0 | 1 | 1 |
+| m3, m11 | 0 1 1 | 0 | 0 | 0 | 0 |
+| m4, m12 | 1 0 0 | 0 | 0 | 0 | 0 |
+| m5, m13 | 1 0 1 | 0 | 0 | 0 | 0 |
+| m6, m14 | 1 1 0 | 0 | 1 | 1 | 1 |
+| m7, m15 | 1 1 1 | 0 | 1 | 1 | 1 |
+
+All 16 rows match. Each line holds two rows (A = 0 and A = 1), because A does not change the result.
+
+Is another equally short answer possible?
+
+No. A prime implicant is a group that cannot be made larger. This map has three:
+
+- `B'D'` is essential, because only this group covers m0 and m8.
+- `BC` is essential, because only this group covers m7 and m15.
+- `CD'` (m2, m6, m10, m14, the whole last column) is not needed. The first two groups already cover all its cells.
+
+So `B'D' + BC` is the only minimal sum of products.
+
+General K-map steps
+
+- Write the function as minterms and put a 1 in each of those cells.
+- Keep the rows and columns in Gray code order.
+- Group the 1s in blocks of 1, 2, 4, 8 or 16. Make each block as large as possible. Overlap and wrap-around are allowed.
+- For each group, keep the variables that stay the same and drop the ones that change.
+- Take the essential groups first, add others only if a 1 is still uncovered, then OR the terms.
+
+Points to note
+
+- In a 4-variable map, a group of 2 cells gives 3 literals, a group of 4 gives 2, and a group of 8 gives 1.
+- Common mistake: writing the columns as 00, 01, 10, 11. Then the neighbour cells are wrong.
+- Common mistake: missing the four-corner group, or adding the extra term `CD'`. With `CD'` the answer is still correct, but it is not minimal.
 
 ### 10. Minimize the following function in SOP minimal form using K-map: *[Teletalk Assistant Manager (IT) 2023 CMPCT 465 (ET: N/A)]*
 
@@ -8232,72 +8287,90 @@ Answer:
 
 ### 2. Traversing the tree and calculate Pre-order and post-order from below Tree. *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 CMPCT 397 (ET: JOCL)], [BPDB Assistant Engineer (CSE) 10.05.2024 (ET: BUET)]*
 
-    Answer: (This is a data-structures question that appears inside the digital-logic file. **The tree figure was not captured with the question**, so the standard tree below is used to show the method — substitute your paper's tree and the procedure is identical.)
+Answer:
+- Pre-order: `a, b, e, j, k, n, o, p, f, c, d, g, l, m, h, i`
+- Post-order: `j, n, o, p, k, e, f, b, c, l, m, g, h, i, d, a`
 
-    The three depth-first traversals
-    - All three visit every node exactly once. They differ **only in when the root is visited** relative to its subtrees.
+The printed question line leaves the figure out; this is the tree from the exam paper.
 
-| Traversal | Order | Mnemonic |
+![Tree with root a. The children of a are b, c and d. The children of b are e and f. The children of e are j and k. The children of k are n, o and p. The children of d are g, h and i. The children of g are l and m. The nodes c, f, h, i, j, l, m, n, o and p are leaves.](images/dld-tree-traversal-bpdb-2024.webp)
+
+*The tree has 16 nodes. Some nodes have three children, so it is a general tree, not a binary tree.*
+
+Read the tree first
+
+| Parent | Children (left to right) |
+|---|---|
+| `a` (root) | `b`, `c`, `d` |
+| `b` | `e`, `f` |
+| `e` | `j`, `k` |
+| `k` | `n`, `o`, `p` |
+| `d` | `g`, `h`, `i` |
+| `g` | `l`, `m` |
+
+All other nodes (`c`, `f`, `h`, `i`, `j`, `l`, `m`, `n`, `o`, `p`) are leaves. A leaf is a node with no children.
+
+The two rules
+
+To traverse a tree means to visit every node exactly once. A subtree is a node together with everything below it.
+
+| Traversal | Rule for every node | Easy way to remember |
 |---|---|---|
-| **Pre-order** | **Root** → Left → Right | root **first** |
-| **In-order** | Left → **Root** → Right | root **in the middle** |
-| **Post-order** | Left → Right → **Root** | root **last** |
+| Pre-order | visit the node, then its subtrees from left to right | parent first |
+| Post-order | finish all its subtrees from left to right, then visit the node | parent last |
 
-    Worked example
-    ```
-              A
-            /   \
-           B     C
-          / \   / \
-         D   E F   G
-    ```
+(a) Pre-order: write the parent first
 
-    **Pre-order (Root, Left, Right)**
-    ```
-    visit A                       -> A
-      go left to B: visit B       -> A B
-        go left to D: visit D     -> A B D
-        go right to E: visit E    -> A B D E
-      go right to C: visit C      -> A B D E C
-        go left to F: visit F     -> A B D E C F
-        go right to G: visit G    -> A B D E C F G
-    ```
-    - **Pre-order = `A, B, D, E, C, F, G`**
+Write a node as soon as you reach it. Then go down to its leftmost child. When a branch ends, go back up and take the next child.
 
-    **Post-order (Left, Right, Root)**
-    ```
-    go left to B
-      go left to D: D has no children, visit D   -> D
-      go right to E: visit E                     -> D E
-      now visit B                                -> D E B
-    go right to C
-      go left to F: visit F                      -> D E B F
-      go right to G: visit G                     -> D E B F G
-      now visit C                                -> D E B F G C
-    finally visit the root A                     -> D E B F G C A
-    ```
-    - **Post-order = `D, E, B, F, G, C, A`**
+| Step | What we do | Output so far |
+|---|---|---|
+| 1 | Visit the root `a` | `a` |
+| 2 | Go to `b`, the first child of `a` | `a b` |
+| 3 | Go to `e`, the first child of `b` | `a b e` |
+| 4 | Visit `j`. It is a leaf, so go back to `e` | `a b e j` |
+| 5 | Visit `k`, then its children `n`, `o`, `p` | `a b e j k n o p` |
+| 6 | `e` is finished. Visit `f`, the next child of `b` | `a b e j k n o p f` |
+| 7 | `b` is finished. Visit `c`, the next child of `a` | `a b e j k n o p f c` |
+| 8 | Visit `d`, the last child of `a` | `a b e j k n o p f c d` |
+| 9 | Visit `g`, then its children `l`, `m` | `a b e j k n o p f c d g l m` |
+| 10 | Visit `h` and `i`, the other children of `d` | `a b e j k n o p f c d g l m h i` |
 
-    - For completeness, **In-order = `D, B, E, A, F, C, G`** — and on a **binary search tree** this gives the keys in **sorted order**, which is the most useful property of the three.
+(b) Post-order: write the parent last
 
-    The recursive algorithms
-    ```
-    PreOrder(node):                InOrder(node):               PostOrder(node):
-      if node == NULL: return        if node == NULL: return      if node == NULL: return
-      visit(node)                    InOrder(node.left)           PostOrder(node.left)
-      PreOrder(node.left)            visit(node)                  PostOrder(node.right)
-      PreOrder(node.right)           InOrder(node.right)          visit(node)
-    ```
-    - Notice that only **one line moves**. That is the whole difference between the three.
+Go down to the leftmost leaf first. Write a node only when all its children are already written.
 
-    Complexity
-    - **Time `O(n)`** — every node is visited once.
-    - **Space `O(h)`** for the recursion stack, where `h` is the height: `O(log n)` for a balanced tree, `O(n)` for a skewed one.
+| Step | What we do | Output so far |
+|---|---|---|
+| 1 | Go down `a`, `b`, `e` without writing them. Visit the leaf `j` | `j` |
+| 2 | `k` has children, so visit `n`, `o`, `p` first | `j n o p` |
+| 3 | The children of `k` are done. Visit `k` | `j n o p k` |
+| 4 | `j` and `k` are done. Visit their parent `e` | `j n o p k e` |
+| 5 | Visit the leaf `f` | `j n o p k e f` |
+| 6 | `e` and `f` are done. Visit their parent `b` | `j n o p k e f b` |
+| 7 | Visit the leaf `c` | `j n o p k e f b c` |
+| 8 | Go down `d`, `g` without writing them. Visit `l`, `m` | `j n o p k e f b c l m` |
+| 9 | `l` and `m` are done. Visit their parent `g` | `j n o p k e f b c l m g` |
+| 10 | Visit the leaves `h` and `i` | `j n o p k e f b c l m g h i` |
+| 11 | `g`, `h`, `i` are done. Visit their parent `d` | `j n o p k e f b c l m g h i d` |
+| 12 | `b`, `c`, `d` are done. Visit the root `a` | `j n o p k e f b c l m g h i d a` |
 
-    Points to note
-    - **Pre-order** is used to **copy** a tree and to write a prefix expression; **post-order** is used to **delete** a tree (children must go before their parent) and to evaluate a postfix expression; **in-order** gives sorted output on a BST.
-    - A fourth traversal, **level order**, is breadth-first and uses a **queue**: here it would be `A, B, C, D, E, F, G`.
-    - Given any **two** of pre-order, in-order and post-order you can rebuild the tree uniquely — but pre-order and post-order **alone** are not enough.
+The algorithms
+```
+PreOrder(node):                         PostOrder(node):
+  visit(node)                             for each child, left to right:
+  for each child, left to right:              PostOrder(child)
+      PreOrder(child)                     visit(node)
+```
+
+Only the place of `visit(node)` changes. Each traversal visits every node once, so the time is `O(n)` for `n` nodes.
+
+Points to note
+- Quick check: both lists must have all 16 nodes. The root `a` is first in pre-order and last in post-order.
+- The leaves come in the same order in both lists: `j, n, o, p, f, c, l, m, h, i`.
+- Common mistake: writing `k` before `n`, `o`, `p` in post-order. A parent always comes after all its children.
+- In-order (left, root, right) is not defined in the usual way for a general tree, because a node with three children has no single "middle" place for the root.
+- Use: pre-order helps to copy a tree (parent is made first). Post-order helps to delete a tree (children are removed first).
 
 ### 3. If you are CEO of a software company. You need a software from following three options: *[North-West Power Generation Company Limited Assistant Manager (ICT) 24.02.2024 BTBX 372 (ET: BUET)]*
 (a) Buy: Buy a software with cost 50 Lakh. (b) Building: Developed by developer cost 30 lakhs, possibility is 30% to develop complete software. (c) Modification: Buy and small modifications cost 30 lakh, for large modifications cost 80% increase.

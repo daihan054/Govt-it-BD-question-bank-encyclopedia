@@ -5180,143 +5180,105 @@ Answer: The customer number is `3 uppercase letters` — the district code — f
 
 ## 7. Write HTML and Javascript code of following box. *[EGCB Assistant Engineer (CSE) 2022 CMPCT 716 (ET: BUET)]*
 
-Answer: The question is `incomplete` — the figure of the box was not captured with it, so the exact layout cannot be reproduced. The two forms such a question normally asks for are given below, and either can be adapted to whatever box the figure shows.
+Answer: We make the box with a one-cell HTML table. The `Click Me` button calls a JavaScript function, and the function writes "You Have Passed" inside the box.
 
-   Version 1 — a dialogue box (alert, confirm, prompt)
-   ```html
-   <!DOCTYPE html>
-   <html>
-   <head>
-       <meta charset="UTF-8">
-       <title>Dialogue Boxes</title>
-   </head>
-   <body>
+The printed question line leaves the box out; this is the box from the exam paper.
 
-       <button onclick="showAlert()">Alert Box</button>
-       <button onclick="showConfirm()">Confirm Box</button>
-       <button onclick="showPrompt()">Prompt Box</button>
-       <p id="result"></p>
+| Welcome to Electricity Generation Company of Bangladesh <br> Search Your Result <br> [Click Me] |
+|---|
 
-   <script>
-       function showAlert() {
-           alert("This is an alert box");
-       }
+When the user clicks "Click Me", the page must show "You Have Passed".
 
-       function showConfirm() {
-           var ok = confirm("Do you want to continue ?");
-           document.getElementById("result").innerHTML =
-               ok ? "You pressed OK" : "You pressed Cancel";
-       }
+Code
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>EGCB Result</title>
+    <style>
+        table   { border-collapse: collapse; margin: 40px auto; }
+        td      { border: 1px solid black; padding: 12px; text-align: center; }
+        #result { color: green; font-weight: bold; }
+    </style>
+</head>
+<body>
 
-       function showPrompt() {
-           var name = prompt("Please enter your name", "Rahim");
-           document.getElementById("result").innerHTML =
-               (name === null) ? "You cancelled"
-                               : "Hello " + name;
-       }
-   </script>
+<table>
+    <tr>
+        <td>
+            <p>Welcome to Electricity Generation Company of Bangladesh</p>
+            <p>Search Your Result</p>
+            <button type="button" onclick="showResult()">Click Me</button>
+            <p id="result"></p>
+        </td>
+    </tr>
+</table>
 
-   </body>
-   </html>
-   ```
-   ```
-      THE THREE BUILT-IN BOXES
+<script>
+    function showResult() {
+        document.getElementById("result").textContent = "You Have Passed";
+    }
+</script>
 
-      alert(message)
-           One message and an OK button. Returns nothing.
+</body>
+</html>
+```
 
-      confirm(message)
-           OK and Cancel. Returns TRUE for OK, FALSE for Cancel.
+Before the click
+```
+ +-----------------------------------------------------------+
+ |  Welcome to Electricity Generation Company of Bangladesh  |
+ |                                                           |
+ |                    Search Your Result                     |
+ |                                                           |
+ |                        [Click Me]                         |
+ |                                                           |
+ +-----------------------------------------------------------+
+```
 
-      prompt(message, default)
-           A text box with OK and Cancel. Returns the STRING typed,
-           or NULL if Cancel is pressed.
+After the click
+```
+ +-----------------------------------------------------------+
+ |  Welcome to Electricity Generation Company of Bangladesh  |
+ |                                                           |
+ |                    Search Your Result                     |
+ |                                                           |
+ |                        [Click Me]                         |
+ |                                                           |
+ |                      You Have Passed                      |
+ +-----------------------------------------------------------+
+```
 
-      NOTE : prompt returns a STRING even for a number, so
-      parseInt() or Number() is needed before arithmetic. And
-      Cancel returns null, NOT an empty string - the two must be
-      distinguished.
-   ```
+The code line by line
 
-   Version 2 — an input box with a calculation
-   ```html
-   <!DOCTYPE html>
-   <html>
-   <head>
-       <meta charset="UTF-8">
-       <title>Input Box</title>
-       <style>
-           .box {
-               border: 2px solid #333;
-               border-radius: 8px;
-               padding: 20px;
-               width: 300px;
-               font-family: Arial, sans-serif;
-           }
-           .box h3    { margin-top: 0; }
-           .box input { width: 100%; padding: 6px;
-                        margin-bottom: 10px; }
-           .box button{ padding: 6px 14px; }
-           #out       { font-weight: bold; color: navy; }
-       </style>
-   </head>
-   <body>
+| Line | What it does |
+|---|---|
+| `<!DOCTYPE html>` | Tells the browser that this is an HTML5 page. |
+| `<title>` | Gives the name shown on the browser tab. |
+| `table { ... }` | Joins the borders into one line and puts the table in the middle of the page. |
+| `td { ... }` | Draws the border of the box, adds space inside it and centres the text. |
+| `#result { ... }` | Makes the result text green and bold. `#` means "the element with this id". |
+| `<table>`, `<tr>`, `<td>` | Make the table, one row and one cell. This cell is the box. |
+| First two `<p>` tags | Print the first two lines of the box. |
+| `<button ... onclick="showResult()">` | Makes the button. `onclick` runs `showResult()` when the user clicks it. |
+| `<p id="result"></p>` | An empty paragraph. It keeps a place for the result. |
+| `function showResult()` | The JavaScript function. It does nothing until the button is clicked. |
+| `document.getElementById("result")` | Finds the empty paragraph by its `id`. |
+| `.textContent = "You Have Passed"` | Puts the text inside that paragraph, so it appears on the page. |
 
-   <div class="box">
-       <h3>Simple Calculator</h3>
+Shorter way: a pop-up box
 
-       <label for="n1">First number :</label>
-       <input type="number" id="n1">
+`alert()` shows the message in a small pop-up box with an OK button. Then the `<script>` part and the empty paragraph are not needed. Only the button line changes:
+```html
+<button type="button" onclick="alert('You Have Passed')">Click Me</button>
+```
+The message goes away when the user presses OK. With the first way, the result stays on the page.
 
-       <label for="n2">Second number :</label>
-       <input type="number" id="n2">
-
-       <button onclick="calculate()">Add</button>
-
-       <p>Result : <span id="out">-</span></p>
-   </div>
-
-   <script>
-       function calculate() {
-           var a = document.getElementById("n1").value;
-           var b = document.getElementById("n2").value;
-
-           if (a === "" || b === "") {
-               document.getElementById("out").innerHTML =
-                   "Please fill in both fields";
-               return;
-           }
-
-           // the values are STRINGS, so they must be converted -
-           // "2" + "3" would give "23", not 5
-           var sum = Number(a) + Number(b);
-
-           document.getElementById("out").innerHTML = sum;
-       }
-   </script>
-
-   </body>
-   </html>
-   ```
-   ```
-      +---------------------------------+
-      |  Simple Calculator              |
-      |                                 |
-      |  First number :                 |
-      |  +---------------------------+  |
-      |  |                           |  |
-      |  +---------------------------+  |
-      |  Second number :                |
-      |  +---------------------------+  |
-      |  |                           |  |
-      |  +---------------------------+  |
-      |  [ Add ]                        |
-      |                                 |
-      |  Result : 25                    |
-      +---------------------------------+
-   ```
-   - The mistake this example is designed to show: `input.value is always a string`. Without `Number()` or `parseInt()`, `"2" + "3"` produces `"23"` rather than `5`. Subtraction, multiplication and division convert automatically; only `+` does not, because `+` also means string concatenation.
-   - If the figure showed a `modal` dialogue rather than a plain box, the same HTML is used inside a fixed-position overlay `<div>`, shown and hidden by setting `style.display` — or, in modern HTML, with the `<dialog>` element and its `showModal()` method.
+Points to note
+- The `id` must be the same in both places: `id="result"` in HTML and `getElementById("result")` in JavaScript.
+- JavaScript is case-sensitive. `getElementById` is correct, `getElementByID` is wrong.
+- Inside `onclick="..."` use single quotes for the text, as in `alert('You Have Passed')`. A double quote would end the attribute too early.
+- `type="button"` makes a plain button. Inside a form, a button without a `type` would submit the form.
 
 ## 8. if-else ব্যবহার করে Javascript দিয়ে নিচের কোডটি সম্পন্ন কর, যেন Output ডান পাশের মত আসে। *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 CMPCT 865 (ET: BUET)]*
 ```html

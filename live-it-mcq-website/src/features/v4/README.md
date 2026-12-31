@@ -33,7 +33,7 @@ export const screens: ScreenMap = {
 | `{mcq,written}.{care,read}.subjects` | `/v4/mcq/care` | |
 | `{mcq,written}.{care,read}.subject` | `/v4/mcq/care/<topic>` | `topic` |
 | `{mcq,written}.{care,read}.sub` | `/v4/mcq/care/<topic>/<sub>` | `topic`, `sub` (MCQ: `''` = all; written: `''` = others, `*` = whole subject) |
-| `{mcq,written}.jobs` | `/v4/mcq/jobs?sort=old\|added` | `sort` (`new` default) |
+| `{mcq,written}.jobs` | `/v4/mcq/jobs?sort=old\|added&cat=<JobCat>&year=<yyyy\|none>` | `sort` (`new` default); `cat` and `year` are read by `jobs/useJobFilters.ts` |
 | `{mcq,written}.job` | `/v4/mcq/job/<name>` | `name` (may hold `/`) |
 | `exam.run` (focus) | `/v4/exam` | |
 | `exam.result` / `wexam.result` | `/v4/result/<file>`, `/v4/wresult/<file>` | `file` |

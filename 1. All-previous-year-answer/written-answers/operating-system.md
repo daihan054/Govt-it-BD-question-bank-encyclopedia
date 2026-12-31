@@ -5774,84 +5774,158 @@ Answer: The job table is not printed with the question, so the standard set belo
 
 ## 21. Calculate The Average Waiting Time of SJF scheduling algorithm. *[Janata Bank Assistant System Administrator 2021 CMPCT 940 (ET: N/A)]*
 
-Answer: The process table is not printed with the question, so the standard set below is used. The method applies to any data.
-    ```
-       Process   Arrival Time   Burst Time
-         P1           0             5
-         P2           1             3
-         P3           2             8
-         P4           3             6
-    ```
+Answer: The average waiting time of SJF is `3.0` units in the basic non-preemptive form and `2.2` units in the preemptive form (SRTF). On the same data, FCFS gives `6.6` units and Round Robin with quantum 3 gives `4.8` units.
 
-    How SJF works
-    - At every decision point the scheduler picks the process with the `smallest burst time` among those that have `already arrived`. In its basic form it is `non-preemptive`, so the chosen process runs to completion.
+The printed question line leaves the process table out; this is the table from the exam paper, which asks for FCFS, preemptive SJF and Round Robin (quantum = 3).
 
-    Step-by-step selection
-    ```
-       t = 0  : only P1 has arrived            -> P1 runs 0 to 5
-       t = 5  : ready P2(3) , P3(8) , P4(6)
-                shortest is P2(3)              -> P2 runs 5 to 8
-       t = 8  : ready P3(8) , P4(6)
-                shortest is P4(6)              -> P4 runs 8 to 14
-       t = 14 : only P3 left                   -> P3 runs 14 to 22
-    ```
+| Process | Arrival time | Burst time |
+|---|---|---|
+| P1 | 3 | 10 |
+| P2 | 1 | 1 |
+| P3 | 3 | 2 |
+| P4 | 4 | 1 |
+| P5 | 2 | 5 |
 
-    Gantt chart
-    ```
-       |   P1   |  P2  |    P4    |     P3     |
-       0        5      8         14           22
-    ```
+Formulas
+```
+Turnaround time = Completion time - Arrival time
+Waiting time    = Turnaround time - Burst time
+```
 
-    Calculation
-    ```
-       Turnaround = Completion - Arrival
-       Waiting    = Turnaround - Burst
-    ```
-    ```
-       Process  Arrival  Burst  Completion  Turnaround  Waiting
-         P1        0       5         5           5         0
-         P2        1       3         8           7         4
-         P3        2       8        22          20        12
-         P4        3       6        14          11         5
-                                            ----------  --------
-       Total                                      43        21
-    ```
-    ```
-       Average waiting time    = 21 / 4 = 5.25 units
-       Average turnaround time = 43 / 4 = 10.75 units
-    ```
+Rules used in all four parts
+- No process has arrived at t = 0. The first one is P2 at t = 1. So the CPU is `idle` from 0 to 1.
+- P1 and P3 both arrive at t = 3. In FCFS and Round Robin we take the lower process number first, so P1 goes before P3.
 
-    Comparison with FCFS on the same data
-    ```
-       FCFS order : P1 , P2 , P3 , P4
+(a) Non-preemptive SJF
 
-       |   P1   |  P2  |     P3     |    P4    |
-       0        5      8           16         22
+When the CPU becomes free, we pick the process with the `smallest burst time` among those that have already arrived. It then runs to the end.
 
-       Average waiting time = (0 + 4 + 6 + 13) / 4 = 5.75 units
-    ```
-    ```
-       SJF  = 5.25        FCFS = 5.75
-    ```
-    - SJF wins because it runs the 6-unit P4 before the 8-unit P3, so P4's shorter burst is added to fewer waits.
+| Time | Ready processes (burst) | Chosen | Runs |
+|---|---|---|---|
+| 1 | P2(1) | P2 | 1 to 2 |
+| 2 | P5(5) | P5 | 2 to 7 |
+| 7 | P1(10), P3(2), P4(1) | P4 | 7 to 8 |
+| 8 | P1(10), P3(2) | P3 | 8 to 10 |
+| 10 | P1(10) | P1 | 10 to 20 |
 
-    Points worth stating
-    ```
-       ARRIVAL TIME MATTERS. At t = 0 only P1 exists, so it must run even
-       though P2 is shorter. Choosing P2 first would be wrong - it has not
-       arrived yet. This is the commonest mistake in such questions.
+```
+| idle | P2 |    P5    | P4 | P3 |        P1        |
+0      1    2          7    8    10                 20
+```
 
-       SJF is PROVABLY OPTIMAL for average waiting time when all processes
-       are available together. Running the shortest job first adds the
-       smallest possible delay to everything still waiting.
+| Process | Arrival | Burst | Completion | Turnaround | Waiting |
+|---|---|---|---|---|---|
+| P1 | 3 | 10 | 20 | 17 | 7 |
+| P2 | 1 | 1 | 2 | 1 | 0 |
+| P3 | 3 | 2 | 10 | 7 | 5 |
+| P4 | 4 | 1 | 8 | 4 | 3 |
+| P5 | 2 | 5 | 7 | 5 | 0 |
 
-       Its weaknesses : the burst time must be PREDICTED, which in a real
-       system is done by exponential averaging of past bursts ; and long
-       processes can STARVE, which is cured by AGEING.
+```
+Average waiting time = (7 + 0 + 5 + 3 + 0) / 5 = 15 / 5 = 3.0 units
+```
 
-       The preemptive form is called SRTF (Shortest Remaining Time First),
-       and on this data it does slightly better - 5.00 units.
-    ```
+(b) Preemptive SJF (SRTF, Shortest Remaining Time First)
+
+Each time a new process arrives, we compare the `remaining time` of all ready processes. If the new one needs less time than the running one, it takes the CPU.
+
+| Time | Ready processes (remaining time) | Chosen | Runs |
+|---|---|---|---|
+| 1 | P2(1) | P2 | 1 to 2 |
+| 2 | P5(5) | P5 | 2 to 3 |
+| 3 | P1(10), P3(2), P5(4) | P3, so P5 is preempted | 3 to 4 |
+| 4 | P1(10), P3(1), P4(1), P5(4) | P3 continues, because P4 is equal, not shorter | 4 to 5 |
+| 5 | P1(10), P4(1), P5(4) | P4 | 5 to 6 |
+| 6 | P1(10), P5(4) | P5 | 6 to 10 |
+| 10 | P1(10) | P1 | 10 to 20 |
+
+```
+| idle | P2 | P5 | P3 | P4 |   P5   |        P1        |
+0      1    2    3    5    6        10                 20
+```
+
+| Process | Arrival | Burst | Completion | Turnaround | Waiting |
+|---|---|---|---|---|---|
+| P1 | 3 | 10 | 20 | 17 | 7 |
+| P2 | 1 | 1 | 2 | 1 | 0 |
+| P3 | 3 | 2 | 5 | 2 | 0 |
+| P4 | 4 | 1 | 6 | 2 | 1 |
+| P5 | 2 | 5 | 10 | 8 | 3 |
+
+```
+Average waiting time = (7 + 0 + 0 + 1 + 3) / 5 = 11 / 5 = 2.2 units
+```
+
+(c) FCFS (First Come First Served)
+
+The processes run in order of arrival: P2 (1), P5 (2), P1 (3), P3 (3), P4 (4). There is no preemption.
+
+```
+| idle | P2 |    P5    |        P1        | P3 | P4 |
+0      1    2          7                  17   19   20
+```
+
+| Process | Arrival | Burst | Completion | Turnaround | Waiting |
+|---|---|---|---|---|---|
+| P1 | 3 | 10 | 17 | 14 | 4 |
+| P2 | 1 | 1 | 2 | 1 | 0 |
+| P3 | 3 | 2 | 19 | 16 | 14 |
+| P4 | 4 | 1 | 20 | 16 | 15 |
+| P5 | 2 | 5 | 7 | 5 | 0 |
+
+```
+Average waiting time = (4 + 0 + 14 + 15 + 0) / 5 = 33 / 5 = 6.6 units
+```
+
+(d) Round Robin (quantum = 3)
+
+Each process runs for at most 3 units. If it is not finished, it goes to the back of the ready queue. If a process arrives at the exact moment a quantum ends, we use the common rule: the new arrival enters the queue first, and then the preempted process.
+
+| Time | Ready queue (remaining time), front first | Runs | Remaining after |
+|---|---|---|---|
+| 1 | P2(1) | P2, 1 to 2 | 0, finished |
+| 2 | P5(5) | P5, 2 to 5 | 2 |
+| 5 | P1(10), P3(2), P4(1), P5(2) | P1, 5 to 8 | 7 |
+| 8 | P3(2), P4(1), P5(2), P1(7) | P3, 8 to 10 | 0, finished |
+| 10 | P4(1), P5(2), P1(7) | P4, 10 to 11 | 0, finished |
+| 11 | P5(2), P1(7) | P5, 11 to 13 | 0, finished |
+| 13 | P1(7) | P1, 13 to 16 | 4 |
+| 16 | P1(4) | P1, 16 to 19 | 1 |
+| 19 | P1(1) | P1, 19 to 20 | 0, finished |
+
+```
+| idle | P2 |  P5  |  P1  | P3 | P4 | P5 |  P1  |  P1  | P1 |
+0      1    2      5      8    10   11   13     16     19   20
+```
+
+| Process | Arrival | Burst | Completion | Turnaround | Waiting |
+|---|---|---|---|---|---|
+| P1 | 3 | 10 | 20 | 17 | 7 |
+| P2 | 1 | 1 | 2 | 1 | 0 |
+| P3 | 3 | 2 | 10 | 7 | 5 |
+| P4 | 4 | 1 | 11 | 7 | 6 |
+| P5 | 2 | 5 | 13 | 11 | 6 |
+
+```
+Average waiting time = (7 + 0 + 5 + 6 + 6) / 5 = 24 / 5 = 4.8 units
+```
+
+Final answer:
+
+| Algorithm | Total waiting time | Average waiting time |
+|---|---|---|
+| FCFS | 33 | 6.6 units |
+| SJF, non-preemptive | 15 | 3.0 units |
+| SJF, preemptive (SRTF) | 11 | 2.2 units |
+| Round Robin (quantum = 3) | 24 | 4.8 units |
+
+Points to note
+- `Arrival time matters`. At t = 2 only P5 is ready, so it must start, even though P3 and P4 are shorter. They have not arrived yet. Choosing them early is the most common mistake.
+- SRTF gives the lowest average. The short jobs P3 and P4 do not wait for P5 to finish.
+- FCFS is the worst here. The short jobs P3 and P4 wait behind the 10-unit P1. This is called the `convoy effect`.
+- The tie at t = 3 changes some results. If P3 is taken before P1, FCFS becomes 5.0 and Round Robin becomes 4.2. So write your tie rule in the exam. Both SJF results stay the same.
+- In this data no process arrives at the moment a preempted process goes back to the queue. So the "new arrival first" rule does not change the Round Robin result.
+- SJF needs the burst time in advance, so a real system must predict it. A long process can also `starve` if short ones keep coming. `Ageing` (slowly raising the priority of a waiting process) solves this.
 
 ## 22. (a) Define FCFS, SJF and RR algorithm (Quantum=20). *[National University Assistant Programmer 2020 CMPCT 977-978 (ET: DU)]*
 
@@ -6668,28 +6742,85 @@ Points to note
 
 ## 5. Banker's Algorithm: 5 processes P_0 through P_4; 3 resource types A (10 instances), B (5 instances), and C (7 instances). (a) Need matrix (b) Safe state or Unsafe. Snapshot at time T_0. *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CMPCT 1321 (ET: DU)]*
 
-   Answer: The exact snapshot numbers were not printed with the question, so the standard textbook Banker's Algorithm example (Silberschatz) is used to show the method.
+Answer: (a) Need = Max − Allocation, which gives P0 (0,0,0,0), P1 (0,7,5,0), P2 (1,0,0,2), P3 (0,0,2,0), P4 (0,6,4,2). (b) Yes, the system is in a `safe state`. One safe sequence is `<P0, P2, P3, P4, P1>`.
 
-   Allocation, Max and Need (Need = Max − Allocation)
+The printed question line leaves the snapshot table out, and it says 3 resource types (10, 5, 7), but the table in the exam paper has 4 resource types: A, B, C and D. So the real table is solved first. The 3-resource numbers of the printed line are solved after it.
 
-   | Process | Allocation (A B C) | Max (A B C) | Need (A B C) |
-   |---|---|---|---|
-   | P0 | 0 1 0 | 7 5 3 | 7 4 3 |
-   | P1 | 2 0 0 | 3 2 2 | 1 2 2 |
-   | P2 | 3 0 2 | 9 0 2 | 6 0 0 |
-   | P3 | 2 1 1 | 2 2 2 | 0 1 1 |
-   | P4 | 0 0 2 | 4 3 3 | 4 3 1 |
+Snapshot at time T0
 
-   Available = (3, 3, 2) (Total resources 10,5,7 minus the sum of each Allocation column)
+![Snapshot at time T0 for five processes P0 to P4 and four resource types A, B, C and D, with the Allocation and Max values of each process and Available equal to 1, 5, 2, 0](images/operating-system-bankers-snapshot-bb-ad-2025.webp)
 
-   (b) Safety check
-   - P1: Need(1,2,2) ≤ Available(3,3,2)? Yes. Release P1 → Available = (5,3,2).
-   - P3: Need(0,1,1) ≤ (5,3,2)? Yes. Release P3 → Available = (7,4,3).
-   - P0: Need(7,4,3) ≤ (7,4,3)? Yes. Release P0 → Available = (7,5,3).
-   - P2: Need(6,0,0) ≤ (7,5,3)? Yes. Release P2 → Available = (10,5,5).
-   - P4: Need(4,3,1) ≤ (10,5,5)? Yes.
+*The snapshot from the exam paper: what each process holds now (Allocation), the most it may ever ask for (Max), and what is free now (Available).*
 
-   - Safe sequence found: `<P1, P3, P0, P2, P4>`, so the system is in a `safe state` — no deadlock.
+Check of the totals: total = allocated + available
+
+| | A | B | C | D |
+|---|---|---|---|---|
+| Allocated (sum of the column) | 2 | 9 | 10 | 12 |
+| Available | 1 | 5 | 2 | 0 |
+| Total | 3 | 14 | 12 | 12 |
+
+(a) Need matrix
+
+`Need` is what a process may still ask for. Formula: Need = Max − Allocation, column by column.
+
+| Process | Allocation (A B C D) | Max (A B C D) | Need (A B C D) |
+|---|---|---|---|
+| P0 | 0 0 1 2 | 0 0 1 2 | 0 0 0 0 |
+| P1 | 1 0 0 0 | 1 7 5 0 | 0 7 5 0 |
+| P2 | 1 3 5 4 | 2 3 5 6 | 1 0 0 2 |
+| P3 | 0 6 3 2 | 0 6 5 2 | 0 0 2 0 |
+| P4 | 0 0 1 4 | 0 6 5 6 | 0 6 4 2 |
+
+Example for P2: (2−1, 3−3, 5−5, 6−4) = (1, 0, 0, 2).
+
+(b) Is the system safe?
+
+A state is safe if all processes can finish in some order. The safety algorithm works like this:
+- Start with Work = Available = (1, 5, 2, 0).
+- Find an unfinished process with Need ≤ Work in every column.
+- Let it finish. It gives back what it holds, so new Work = Work + its Allocation.
+- Repeat. If all processes finish, the state is safe.
+
+| Step | Process | Need | Work before | Need ≤ Work? | Work after (Work + Allocation) |
+|---|---|---|---|---|---|
+| 1 | P0 | 0 0 0 0 | 1 5 2 0 | Yes | 1 5 3 2 |
+| 2 | P1 | 0 7 5 0 | 1 5 3 2 | No (B: 7 > 5, C: 5 > 3), wait | 1 5 3 2 |
+| 3 | P2 | 1 0 0 2 | 1 5 3 2 | Yes | 2 8 8 6 |
+| 4 | P3 | 0 0 2 0 | 2 8 8 6 | Yes | 2 14 11 8 |
+| 5 | P4 | 0 6 4 2 | 2 14 11 8 | Yes | 2 14 12 12 |
+| 6 | P1 (again) | 0 7 5 0 | 2 14 12 12 | Yes | 3 14 12 12 |
+
+Justification: every process gets its full Need at its turn and finishes. The last Work (3, 14, 12, 12) is equal to the total resources, so everything has come back. So the system is in a `safe state`, with the safe sequence `<P0, P2, P3, P4, P1>`.
+
+The numbers of the printed line: 3 resource types, A = 10, B = 5, C = 7
+
+The printed line gives only these totals. They match the standard textbook example, so its Allocation and Max values are used here.
+
+| Process | Allocation (A B C) | Max (A B C) | Need (A B C) |
+|---|---|---|---|
+| P0 | 0 1 0 | 7 5 3 | 7 4 3 |
+| P1 | 2 0 0 | 3 2 2 | 1 2 2 |
+| P2 | 3 0 2 | 9 0 2 | 6 0 0 |
+| P3 | 2 1 1 | 2 2 2 | 0 1 1 |
+| P4 | 0 0 2 | 4 3 3 | 4 3 1 |
+
+Available = total − allocated = (10−7, 5−2, 7−5) = (3, 3, 2)
+
+Safety check
+- P1: (1,2,2) ≤ (3,3,2), yes. Work = (5,3,2).
+- P3: (0,1,1) ≤ (5,3,2), yes. Work = (7,4,3).
+- P0: (7,4,3) ≤ (7,4,3), yes. Work = (7,5,3).
+- P2: (6,0,0) ≤ (7,5,3), yes. Work = (10,5,5).
+- P4: (4,3,1) ≤ (10,5,5), yes. Work = (10,5,7), equal to the total.
+
+Safe sequence: `<P1, P3, P0, P2, P4>`, so this state is also safe.
+
+Points to note
+- A state can have more than one safe sequence. For the 4-resource table, `<P0, P2, P1, P3, P4>` is also correct. One valid sequence is enough to prove the state is safe.
+- When a process finishes, add its Allocation to Work, not its Need. This is the most common mistake.
+- Need ≤ Work must be true in every column. P1 fails at first only because of B and C.
+- An unsafe state does not always mean deadlock. It means the system cannot guarantee that all processes will finish.
 
 ## 6. What is Deadlock? Given a scenery and find out the process is face deadlock sitiation? *[IFIC Bank Officer IT 2025 CMPCT 1448 (ET: IFIC)]*
 
@@ -7332,7 +7463,7 @@ Points to note
 
 ## 18. Banker's Algorithm: 5 processes P_0 through P_4; 3 resource types A (10 instances), B (5 instances), and C (7 instances). Snapshot at time T_0. Check that Request ≤ Available. Executing safety algorithm shows that sequence ⟨P_1, P_3, P_4, P_0, P_2⟩ satisfies safety requirement. *[RAKUB Maintenance Engineer (PO) 05.10.2021 CMPCT 855 (ET: N/A)]*
 
-   Answer: *(The snapshot numbers were not printed with the question, so the standard textbook snapshot — the same one used in Q5 above — is used to verify the sequence the question gives.)*
+   Answer: *(The snapshot numbers were not printed with the question, so the standard textbook snapshot — the same one used in the second part of Q5 above (3 resource types) — is used to verify the sequence the question gives.)*
 
    **The snapshot at time T₀**
 
