@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="640" height="300" fill="#fff"/>
+<path d="M345 81.5 A105 105 0 1 0 345 228.5 A105 105 0 0 1 345 81.5 Z" fill="#bbf7d0"/>
+<circle cx="270" cy="155" r="105" fill="none" stroke="#475569" stroke-width="2"/>
+<circle cx="420" cy="155" r="105" fill="none" stroke="#475569" stroke-width="2"/>
+<text x="225" y="30" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">R (French শেখে)</text>
+<text x="465" y="30" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">S (German শেখে)</text>
+<text x="225" y="145" font-size="17" fill="#0f172a" text-anchor="middle">Rina</text>
+<text x="225" y="175" font-size="17" fill="#0f172a" text-anchor="middle">Karim</text>
+<text x="345" y="160" font-size="17" fill="#0f172a" text-anchor="middle">Mitu</text>
+<text x="460" y="160" font-size="17" fill="#0f172a" text-anchor="middle">Jamal</text>
+<text x="320" y="288" font-size="17" fill="#15803d" text-anchor="middle" font-weight="bold">সবুজ অংশ = R − S</text>
+</svg>

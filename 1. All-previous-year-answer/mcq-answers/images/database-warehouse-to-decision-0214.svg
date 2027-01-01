@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="260" viewBox="0 0 860 260" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="860" height="260" fill="#fff"/>
+<rect x="20" y="50" width="110" height="40" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="75.0" y="76.0" font-size="16" fill="#0f172a" text-anchor="middle">Deposit</text>
+<line x1="132" y1="70" x2="188" y2="125" stroke="#475569" stroke-width="2"/>
+<path d="M0 0 L-12 -6 L-12 6 Z" fill="#475569" transform="translate(188 125) rotate(44.5)"/>
+<rect x="20" y="105" width="110" height="40" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="75.0" y="131.0" font-size="16" fill="#0f172a" text-anchor="middle">Loan</text>
+<line x1="132" y1="125" x2="188" y2="125" stroke="#475569" stroke-width="2"/>
+<path d="M0 0 L-12 -6 L-12 6 Z" fill="#475569" transform="translate(188 125) rotate(0.0)"/>
+<rect x="20" y="160" width="110" height="40" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="75.0" y="186.0" font-size="16" fill="#0f172a" text-anchor="middle">Card</text>
+<line x1="132" y1="180" x2="188" y2="125" stroke="#475569" stroke-width="2"/>
+<path d="M0 0 L-12 -6 L-12 6 Z" fill="#475569" transform="translate(188 125) rotate(-44.5)"/>
+<text x="75" y="30" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">দৈনিক system</text>
+<rect x="195" y="95" width="110" height="60" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="250.0" y="131.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">ETL</text>
+<line x1="307" y1="125" x2="358" y2="125" stroke="#475569" stroke-width="2"/>
+<path d="M0 0 L-12 -6 L-12 6 Z" fill="#475569" transform="translate(358 125) rotate(0.0)"/>
+<rect x="365" y="75" width="170" height="100" rx="10" fill="#ede9fe" stroke="#475569" stroke-width="1.5"/>
+<text x="450" y="120" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Data</text>
+<text x="450" y="144" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">warehouse</text>
+<line x1="537" y1="125" x2="598" y2="70" stroke="#475569" stroke-width="2"/>
+<path d="M0 0 L-12 -6 L-12 6 Z" fill="#475569" transform="translate(598 70) rotate(-42.0)"/>
+<rect x="605" y="50" width="120" height="40" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="665.0" y="76.0" font-size="16" fill="#0f172a" text-anchor="middle">Report</text>
+<line x1="537" y1="125" x2="598" y2="125" stroke="#475569" stroke-width="2"/>
+<path d="M0 0 L-12 -6 L-12 6 Z" fill="#475569" transform="translate(598 125) rotate(0.0)"/>
+<rect x="605" y="105" width="120" height="40" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="665.0" y="131.0" font-size="16" fill="#0f172a" text-anchor="middle">OLAP</text>
+<line x1="537" y1="125" x2="598" y2="180" stroke="#475569" stroke-width="2"/>
+<path d="M0 0 L-12 -6 L-12 6 Z" fill="#475569" transform="translate(598 180) rotate(42.0)"/>
+<rect x="605" y="160" width="120" height="40" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="665.0" y="186.0" font-size="16" fill="#0f172a" text-anchor="middle">Data mining</text>
+<text x="665" y="30" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">বিশ্লেষণ</text>
+<line x1="727" y1="125" x2="748" y2="125" stroke="#475569" stroke-width="2"/>
+<path d="M0 0 L-12 -6 L-12 6 Z" fill="#475569" transform="translate(748 125) rotate(0.0)"/>
+<rect x="755" y="90" width="90" height="70" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/>
+<text x="800" y="120" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">সিদ্ধান্ত</text>
+<text x="800" y="144" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">(DSS)</text>
+<text x="430" y="240" font-size="16" fill="#0f172a" text-anchor="middle">ETL = Extract, Transform, Load</text>
+</svg>

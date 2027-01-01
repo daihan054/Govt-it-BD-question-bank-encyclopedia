@@ -10903,36 +10903,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) $\pi_{marks}(\sigma_{marks>80}(student))$.** First select the rows with marks above 80 (σ), then keep only the `marks` column (π).
+   **সঠিক উত্তর: (a) $\pi_{marks}(\sigma_{marks>80}(student))$।** আগে 80-এর বেশি marks-ওয়ালা row বাছা হয়, তারপর সেখান থেকে শুধু `marks` column রাখা হয়।
 
-   **Why.** *Relational algebra* is a set of operations that take tables as input and give a table as output. SQL queries are translated into it.
+   **আগে বেসিকটা বুঝি**
 
-   - **σ (sigma, select)** picks rows that meet a condition. It matches the SQL `WHERE` clause. $\sigma_{marks>80}(student)$ keeps students whose marks are above 80.
-   - **π (pi, project)** picks columns. It matches the column list after SQL `SELECT`. $\pi_{marks}(\dots)$ keeps only the marks column.
+   **Relational algebra** হলো table নিয়ে হিসাব করার ভাষা। সাধারণ অঙ্কে সংখ্যা ঢোকে, সংখ্যা বের হয়; এখানে table ঢোকে, table বের হয়। এই প্রশ্নে দুটি চিহ্ন লাগে:
 
-   Putting them together, the inner operation runs first:
+   - **σ (sigma, select):** শর্ত মেনে **row** বাছে। SQL-এর `WHERE`-এর কাজ।
+   - **π (pi, project):** দরকারি **column** বাছে। SQL-এ `SELECT`-এর পরে লেখা column-তালিকার কাজ।
 
-   ```sql
-   SELECT marks FROM students WHERE marks > 80;
-   ```
+   চিহ্নের নিচে ছোট করে লেখা থাকে শর্ত বা column-এর নাম, আর বন্ধনীর ভেতরে থাকে table। অঙ্কের মতোই ভেতরের বন্ধনীর কাজ আগে হয়।
 
-   becomes $\pi_{marks}(\sigma_{marks>80}(student))$.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong**
-   - (b) Swaps the operators: σ needs a condition, and π needs a column list, not a condition.
-   - (c) Projects "student", which is the table name, not a column.
-   - (d) Projects "student" and also uses "mark" as the table, which is wrong.
+   ![student table থেকে σ দিয়ে marks > 80 এমন দুটি row, তারপর π দিয়ে শুধু marks column: 85 ও 92](images/database-select-then-project-marks-0206.svg)
+   *বাম থেকে ডানে দেখুন: প্রথমে row কমেছে, তারপর column কমেছে।*
 
-   **Remember for the exam**
+   - ধাপ ১: `WHERE MARKS > 80` একটি শর্ত, তাই $\sigma_{marks>80}(student)$।
+   - ধাপ ২: `SELECT marks` একটি column-এর নাম, তাই সামনে বসে $\pi_{marks}$।
+   - ধাপ ৩: জুড়ে দিলে $\pi_{marks}(\sigma_{marks>80}(student))$।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) চিহ্ন দুটি উল্টে গেছে। σ-র নিচে শর্ত লাগে, কিন্তু আছে column; π-র নিচে column লাগে, কিন্তু আছে শর্ত।
+   - (c) $\pi_{student}$ লেখা, অথচ student হলো table-এর নাম, column নয়।
+   - (d) এখানেও $\pi_{student}$, তার উপর table-এর জায়গায় `mark` লেখা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
 
    | SQL | Relational algebra |
    |---|---|
-   | `WHERE` | σ (select) |
-   | column list in `SELECT` | π (project) |
-   | `AS` (rename) | ρ (rename) |
-   | `UNION` / `EXCEPT` / `INTERSECT` | ∪ / − / ∩ |
-   | `CROSS JOIN` | × (Cartesian product) |
-   | `JOIN ... ON` | ⋈ (join) |
+   | `WHERE` | σ (row বাছাই) |
+   | `SELECT`-এর column-তালিকা | π (column বাছাই) |
+   | `AS` | ρ (নাম বদল) |
+   | `CROSS JOIN` | × |
+   | `JOIN ... ON` | ⋈ |
+
+   - ফাঁদ: SQL-এর `SELECT` আর relational algebra-র select (σ) এক জিনিস **নয়**।
+   - π একই মান একবারই রাখে, কারণ relation-এ একই tuple দুবার থাকে না। SQL-এ এর জন্য `DISTINCT` লিখতে হয়।
 
    </blockquote>
    </details>
@@ -10949,29 +10957,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Union.** A *unary* operator works on one relation (table). Union needs two relations, so it is a *binary* operator.
+   **সঠিক উত্তর: (C) Union।** Union দুটি table মেলায়, তাই এটি unary নয়; বাকি তিনটি একটি table নিয়েই কাজ করে।
 
-   **Why.** Relational algebra operators are grouped by how many input tables they take:
+   **আগে বেসিকটা বুঝি**
 
-   - **Unary** (one table): Select (σ) picks rows, Project (π) picks columns, Rename (ρ) gives a new name to a table or column.
-   - **Binary** (two tables): Union (∪) returns all rows that are in either table (duplicates removed). Both tables must be *union-compatible* — the same number of columns with matching domains.
+   **Relational algebra** হলো table-এর উপর করা কাজগুলোর তালিকা। কাজ করতে কয়টি table লাগে, তা দিয়ে operator দুই ভাগ:
 
-   **Why the other options are wrong**
-   - A) Select works on a single relation — unary.
-   - B) Project works on a single relation — unary.
-   - D) Rename works on a single relation — unary.
+   - **Unary** ("uni" মানে এক): একটি table লাগে।
+   - **Binary** ("bi" মানে দুই): দুটি table লাগে।
 
-   **Remember for the exam**
+   অঙ্কেও এমন আছে: $\sqrt{9}$-এ একটি সংখ্যা লাগে, কিন্তু $9 + 4$-এ দুটি।
 
-   | Unary | Binary |
-   |---|---|
-   | Select σ | Union ∪ |
-   | Project π | Set difference − |
-   | Rename ρ | Cartesian product × |
-   | | Intersection ∩, Join ⋈, Division ÷ |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - The six **fundamental** operators: σ, π, ρ, ∪, −, ×. Intersection, join and division can be built from them.
-   - Union, intersection and difference need union-compatible tables.
+   প্রতিটি অপশনে জিজ্ঞেস করি, "কয়টি table দিতে হবে?"
+
+   | Operator | কাজ | Table লাগে |
+   |---|---|---|
+   | Select (σ) | শর্ত মেনে row বাছে | 1 |
+   | Project (π) | column বাছে | 1 |
+   | Rename (ρ) | table বা column-এর নাম বদলায় | 1 |
+   | **Union (∪)** | দুই table-এর সব row এক করে | **2** |
+
+   প্রশ্নে "**not** unary" চাওয়া হয়েছে, তাই উত্তর **Union**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Select, যেমন $\sigma_{marks>80}(student)$: বন্ধনীতে একটিই table।
+   - (B) Project, যেমন $\pi_{name}(student)$: এখানেও একটি।
+   - (D) Rename, যেমন $\rho_{s}(student)$: একটি table-এর নাম বদলে `s` করা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Unary: **σ, π, ρ**। Binary: **∪, −, ×, ∩, ⋈, ÷**।
+   - মৌলিক (fundamental) operator ছয়টি: σ, π, ρ, ∪, −, ×। বাকিগুলো এদের দিয়ে বানানো যায়।
+   - ∪, ∩ ও − করতে দুটি table-কে **union-compatible** হতে হয়: column-এর সংখ্যা সমান এবং মিলিয়ে data type এক ধরনের।
+   - Union-এ দুই table-এই থাকা একই row একবারই আসে।
 
    </blockquote>
    </details>
@@ -10988,38 +11009,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) Set-difference.** The set-difference operation, written $R - S$, gives the tuples (rows) that are in relation *R* but not in relation *S*.
+   **সঠিক উত্তর: (b) Set-difference।** একটি table-এ আছে কিন্তু অন্যটিতে নেই, এমন row বের করে এই operation।
 
-   **Relational algebra** is the formal set of operations used to query relations (tables). Set difference is one of its six *basic* operators. For example, if `FRENCH` holds the students who learn French and `GERMAN` holds those who learn German, then
+   **আগে বেসিকটা বুঝি**
 
-   $\pi_{name}(FRENCH) - \pi_{name}(GERMAN)$
+   - **Relation** মানে table, আর **tuple** মানে তার একটি row।
+   - Relational algebra-তে একটি relation-কে **set** ধরা হয়, অর্থাৎ এমন দল যেখানে একই জিনিস দুবার থাকে না।
+   - সাধারণ অঙ্কে 5 − 2 মানে 5 থেকে 2 বাদ। Set-এও তাই: `R - S` মানে R থেকে সেই row-গুলো বাদ, যেগুলো S-এও আছে।
 
-   gives the students who learn French but not German. Like union, set difference works only on **union-compatible** relations: both must have the same number of attributes, with matching domains (data types). Note that $R - S$ is not the same as $S - R$.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   ![Tree of relational algebra operators: basic operators select, project, union, set difference, Cartesian product, rename; derived operators join, intersection, division](images/database-relational-algebra-operators.webp)
-   *Figure: Basic and derived operators of relational algebra. Source: GeeksforGeeks.*
+   ধরুন R = যারা French শেখে {Rina, Karim, Mitu}, S = যারা German শেখে {Mitu, Jamal}।
 
-   **Why the other options are wrong**
+   ![দুটি বৃত্ত R ও S; Mitu দুটিতেই, Rina ও Karim শুধু R-এ, Jamal শুধু S-এ; সবুজ অংশ R − S](images/database-set-difference-r-minus-s-0208.svg)
+   *শুধু সবুজ অংশটিই `R - S`।*
 
-   - **a) Union** ($\cup$) gives tuples that are in *either* relation, not "in one but not the other".
-   - **c) Difference** sounds close, but the standard textbook name of the `-` operation is *set-difference*; it is the exact term the question (taken from Silberschatz's textbook) expects.
-   - **d) Intersection** ($\cap$) gives tuples that are in *both* relations.
+   - ধাপ ১: R-এর তিনজনকে নিই: Rina, Karim, Mitu।
+   - ধাপ ২: এদের মধ্যে Mitu S-এও আছে, তাই বাদ।
+   - ধাপ ৩: `R - S` = {Rina, Karim}, অর্থাৎ যারা French শেখে কিন্তু German শেখে না।
+   - ধাপ ৪: প্রশ্নের "in one relation but not in another" ঠিক এটিই। নাম **set-difference**।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Operator | Symbol | Basic / derived |
-   |---|---|---|
-   | Select | $\sigma$ | basic (filters rows) |
-   | Project | $\pi$ | basic (chooses columns) |
-   | Union | $\cup$ | basic |
-   | Set difference | $-$ | basic |
-   | Cartesian product | $\times$ | basic |
-   | Rename | $\rho$ | basic |
-   | Intersection | $\cap$ | derived: $R \cap S = R - (R - S)$ |
-   | Join | $\bowtie$ | derived |
-   | Division | $\div$ | derived |
+   - (a) Union (∪) দুই দলের সবাইকে দেয়: Rina, Karim, Mitu, Jamal।
+   - (c) Difference একই জিনিসের সংক্ষিপ্ত নাম, তাই অর্থে ভুল নয়। তবে বইয়ের পুরো নাম **set-difference**, আর সেটি অপশনে আছে। তাই (b) বেশি ঠিক।
+   - (d) Intersection (∩) দেয় যারা দুই দলেই আছে: শুধু Mitu।
 
-   - In SQL, set difference is `EXCEPT` (Oracle: `MINUS`).
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `R - S` আর `S - R` এক নয়। এখানে `S - R` = {Jamal}।
+   - শর্ত: দুই relation **union-compatible**, অর্থাৎ column-এর সংখ্যা সমান ও data type মেলে।
+   - SQL-এ এর নাম `EXCEPT`; Oracle-এ প্রচলিত `MINUS`।
+   - Set-difference একটি মৌলিক operator। Intersection তা থেকে বানানো যায়: $R \cap S = R - (R - S)$।
 
    </blockquote>
    </details>
@@ -11036,24 +11057,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Small-group situation.** A *flat file database* keeps all data in one simple table or plain file with no links between tables. That is easy to set up and fine for a small group with simple data, but it does not scale.
+   **সঠিক উত্তর: (C) Small-group situation।** অল্প মানুষ আর অল্প, সরল data হলে একটি সাধারণ file-ই যথেষ্ট; বড় কাজে এটি সামলাতে পারে না।
 
-   **Why.** A flat file stores every record as one line (for example, a CSV file or one spreadsheet sheet). There are no relationships, no foreign keys and little support for many users at once. So the same data gets repeated (*redundancy*), updates can leave copies out of step (*inconsistency*), and searching gets slow as the file grows. These problems do not matter much for a club member list or a class roster, but they matter a lot for big systems.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - A) Large numbers of users need concurrency control and security, which a flat file lacks.
-   - B) Banking needs transactions, many related tables and strict integrity — a relational DBMS is used.
-   - D) Chain stores share large, related data (stock, branches, sales) across sites, which needs a relational or distributed database.
+   **Flat file database** মানে সব data একটিমাত্র table বা সাধারণ file-এ রাখা, যার সঙ্গে অন্য কোনো table-এর সংযোগ নেই। যেমন একটি CSV file বা এক পাতার spreadsheet:
 
-   **Remember for the exam**
+   ```text
+   name,phone,area
+   Rina,01700000001,Mirpur
+   Karim,01700000002,Uttara
+   ```
 
-   | Flat file | Relational database |
-   |---|---|
-   | one table / plain text file | many related tables |
-   | no keys or relationships | primary and foreign keys |
-   | high redundancy | redundancy reduced by normalization |
-   | good for small, simple data | good for large, multi-user data |
-   | e.g. CSV file, `/etc/passwd` | e.g. MySQL, Oracle |
+   প্রতিটি লাইন একজনের তথ্য। "Flat" বলার কারণ, এতে কোনো স্তর বা সম্পর্ক নেই, সব এক সমতলে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: সুবিধা দেখি। বানানো সহজ, খরচ কম, বিশেষ software ছাড়াই খোলা যায়।
+   - ধাপ ২: অসুবিধা দেখি। একই তথ্য বারবার লিখতে হয়, একসঙ্গে অনেকে বদলাতে গেলে গোলমাল হয়, ভুল data আটকানোর নিয়ম নেই, file বড় হলে খোঁজা ধীর হয়।
+   - ধাপ ৩: ২০ জনের একটি club-এ এই অসুবিধাগুলো প্রায় টেরই পাওয়া যায় না, কিন্তু সুবিধাগুলো কাজে লাগে। তাই উত্তর **Small-group situation**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) অনেক user একসঙ্গে কাজ করলে কার বদল আগে বসবে তা সামলাতে হয়, আর নিরাপত্তাও লাগে। এ কাজ DBMS-এর।
+   - (B) Banking-এ account, customer, লেনদেন, সব table পরস্পর যুক্ত, আর হিসাবে ভুল চলে না। তাই relational DBMS লাগে।
+   - (D) Chain store-এর অনেক শাখা, পণ্য ও বিক্রির data একসঙ্গে মেলাতে হয়। একটি file-এ তা কুলায় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | | Flat file | Relational database |
+   |---|---|---|
+   | গঠন | একটি table বা file | অনেক যুক্ত table |
+   | সম্পর্ক | নেই | primary key ও foreign key দিয়ে |
+   | একই data বারবার | বেশি | কম |
+   | কোথায় মানায় | ছোট, সরল কাজ | বড়, অনেক user-এর কাজ |
+
+   - একই data বারবার থাকাকে বলে **redundancy**; তার এক কপি বদলালে আর অন্যটি না বদলালে হয় **inconsistency**।
 
    </blockquote>
    </details>
@@ -11070,25 +11109,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) tuple.** In a relational database, a row of a table is called a *tuple*. It holds one value for each column and describes one item, such as one student.
+   **সঠিক উত্তর: (b) tuple।** Relational database-এর ভাষায় table-এর একটি row-এর নাম tuple।
 
-   **Why.** The relational model uses its own formal words. A table is a *relation*, a column is an *attribute*, and a row is a *tuple*. In everyday language a row is also called a *record*.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - (a) A variable is a programming term, not a part of a table.
-   - (c) An entity is a real-world object in the ER model; it is stored as a row, but the row itself is called a tuple.
-   - (d) A field is a column, not a row.
+   Relational database-এ data থাকে table-এ। Table-এর দুটি দিক:
 
-   **Remember for the exam** — the same thing has three names:
+   - **Row** পাশাপাশি যায়: একজনের সব তথ্য, যেমন `(101, Rina, CSE)`।
+   - **Column** উপর-নিচে যায়: সবার এক ধরনের তথ্য, যেমন সব `name`।
 
-   | Formal (relational model) | Table view | File view |
-   |---|---|---|
-   | Relation | Table | File |
-   | Tuple | Row | Record |
-   | Attribute | Column | Field |
-   | Domain | allowed values of a column | — |
+   এই model-এর তত্ত্বটি এসেছে অঙ্কের set theory থেকে। সেখানে কয়েকটি মান ক্রমে সাজিয়ে একসঙ্গে লিখলে তাকে **tuple** বলে। `(101, Rina, CSE)` দেখতে ঠিক তেমনই, তাই row-এর এই নাম।
 
-   - Degree = number of attributes; cardinality = number of tuples.
+   **মনে রাখার সহজ উপায়**
+
+   Python জানলে মনে করুন, সেখানেও `(101, "Rina", "CSE")`-কে tuple বলে। গোল বন্ধনীতে পাশাপাশি লেখা মান = একটি row। আর **T**uple = **T**able-এর এক লাইন।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Variable হলো programming-এ মান রাখার নাম; table-এর কোনো অংশ নয়।
+   - (c) Entity হলো বাস্তবের জিনিসটি, যেমন Rina নিজে। তাঁর তথ্য table-এ বসলে যে row হয়, সেটি tuple। ভুল সবচেয়ে বেশি হয় এখানে।
+   - (d) Field হলো column, যেমন `name`।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | তত্ত্বের নাম | চলতি নাম |
+   |---|---|
+   | Relation | table |
+   | Tuple | row, record |
+   | Attribute | column, field |
+   | Domain | column-এ যেসব মান চলতে পারে |
+
+   - Tuple-এর সংখ্যা = **cardinality**; attribute-এর সংখ্যা = **degree**।
 
    </blockquote>
    </details>
@@ -11105,24 +11156,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Category of Information.** A *field* is one column of a table. It holds one kind (category) of data, such as Name or Date of Birth, for every record.
+   **সঠিক উত্তর: (B) Category of Information।** একটি field-এ সবার একই ধরনের তথ্য থাকে, যেমন শুধু নাম বা শুধু জন্মতারিখ।
 
-   **Why.** Data in a table is organized in two directions. Going across, a *record* (row) collects all the facts about one item. Going down, a *field* (column) collects one type of fact for all items. For example, in a Student table, `Name` is a field and every row stores a name in it.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - A) A label is just the caption shown for a field, not the field itself.
-   - C) A group of related records is a **table** (or file).
-   - D) A table of information is the whole **table**, not one field.
+   একটি ফর্ম পূরণের কথা ভাবুন। ফর্মে "নাম", "জন্মতারিখ", "মোবাইল" লেখা আলাদা ঘর থাকে। প্রতিটি ঘর এক এক ধরনের তথ্যের জন্য। Database-এ এমন এক এক ধরনের ঘরই **field**, table-এ যা দেখা যায় **column** হিসেবে।
 
-   **Remember for the exam** — data hierarchy, smallest to largest:
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Level | Meaning |
+   | name | birth_date | mobile |
+   |---|---|---|
+   | Rina | 2001-05-10 | 01700000001 |
+   | Karim | 2000-11-02 | 01700000002 |
+
+   - ধাপ ১: `name` column-এ উপর থেকে নিচে শুধু নামই আছে, কোনো তারিখ নেই।
+   - ধাপ ২: অর্থাৎ এই column একটি নির্দিষ্ট **ধরনের** (category) তথ্যের জায়গা।
+   - ধাপ ৩: তাই field = **Category of Information**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Label হলো field-এর পাশে দেখানো নাম বা শিরোনাম, field নিজে নয়।
+   - (C) Group of related records হলো পুরো **table** বা file। উপরে দুজনের দুটি record মিলে যেমন একটি table।
+   - (D) Table of information-ও পুরো table বোঝায়, তার একটি column নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   ছোট থেকে বড় ক্রমে (**data hierarchy**):
+
+   | স্তর | কী |
    |---|---|
-   | Bit → Byte (character) | smallest units of data |
-   | Field | one category of data, e.g. Name |
-   | Record | related fields about one item (a row) |
-   | File / Table | group of related records |
-   | Database | group of related files/tables |
+   | Bit | 0 বা 1 |
+   | Byte | 8 bit, একটি character |
+   | Field | এক ধরনের তথ্য, যেমন নাম |
+   | Record | একজনের সব field একসঙ্গে |
+   | File / Table | একই ধরনের সব record |
+   | Database | সম্পর্কিত সব file বা table |
+
+   - Field = column = attribute। Record = row = tuple।
 
    </blockquote>
    </details>
@@ -11139,31 +11209,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b. A row or record in a database table.** In the relational model, a **tuple** is one row of a relation (table); it holds the values of one record, such as one student.
+   **সঠিক উত্তর: (b) A row or record in a database table।** Tuple হলো table-এর একটি পুরো লাইন, যেখানে একজনের সব তথ্য থাকে।
 
-   The relational model, proposed by E. F. Codd, uses formal names for the parts of a table. A *relation* is the table, an *attribute* is a column, and a *tuple* is a row. For example, in a STUDENT table, the row `(101, 'Rahim', 21)` is one tuple.
+   **আগে বেসিকটা বুঝি**
 
-   ![STUDENT relation showing domains above each column, attributes, tuples, degree and cardinality](images/database-relational-model-terminology.webp)
-   *Figure: Domains, attributes, tuples, degree and cardinality of a relation. Source: GeeksforGeeks.*
+   1970 সালে E. F. Codd relational model প্রস্তাব করেন। RDBMS (relational database management system), যেমন MySQL ও Oracle, এই ধারণার উপর তৈরি। Codd-এর তত্ত্বে table-এর অংশগুলোর নিজস্ব নাম আছে। ধরুন এই STUDENT table:
 
-   **Why the other options are wrong**
+   | roll | name | age |
+   |---|---|---|
+   | 101 | Rahim | 21 |
+   | 102 | Salma | 22 |
 
-   - **a.** Another name for a table is a **relation**, not a tuple.
-   - **c.** A property attached to a record (a column) is an **attribute**.
-   - **d.** The key that links different tables is a **foreign key**.
+   - পুরো table-টি একটি **relation**।
+   - `roll`, `name`, `age` হলো **attribute** (column)।
+   - `(101, Rahim, 21)` হলো একটি **tuple** (row)।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Relational term | Common term |
-   |---|---|
-   | Relation | Table |
-   | Tuple | Row / record |
-   | Attribute | Column / field |
-   | Domain | Set of allowed values of an attribute |
-   | Degree (arity) | Number of attributes (columns) |
-   | Cardinality | Number of tuples (rows) |
-   | Relation schema | Table name + attribute list |
-   | Relation instance | The rows present at one moment |
+   - ধাপ ১: উপরের table-এ দুটি tuple আছে: Rahim-এর একটি, Salma-র একটি।
+   - ধাপ ২: প্রতিটি tuple-এ সব column-এর একটি করে মান আছে, অর্থাৎ একজনের পুরো record।
+   - ধাপ ৩: অপশনের মধ্যে "row or record" ঠিক এটিই বলে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Table-এর আরেক নাম **relation**।
+   - (c) Record-এর সঙ্গে জোড়া একটি গুণ, যেমন `age`, হলো **attribute**। Tuple একাধিক attribute-এর মান নিয়ে তৈরি।
+   - (d) দুটি table-কে জোড়া দেয় **foreign key**।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Tuple = row = record।
+   - Cardinality = tuple-এর সংখ্যা (উপরে 2); degree = attribute-এর সংখ্যা (উপরে 3)।
+   - **Relation schema** = table-এর নাম ও column-তালিকা, যেমন `STUDENT(roll, name, age)`।
+   - **Relation instance** = এই মুহূর্তে table-এ যে tuple-গুলো আছে।
 
    </blockquote>
    </details>
@@ -11180,24 +11258,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Records/Fields.** In a DBMS table, each **row** is a *record* (all the data about one item) and each **column** is a *field* (one type of data for every item).
+   **সঠিক উত্তর: (b) Records/Fields।** Row-তে থাকে একজনের পুরো record, আর column-এ থাকে এক ধরনের তথ্য, অর্থাৎ field।
 
-   **Why.** Think of a Student table. One row holds everything about one student: roll, name, department — that row is a record. One column, say `Name`, holds the names of all students — that column is a field. In formal relational terms a record is a *tuple* and a field is an *attribute*.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - (a) Reverses the two words: rows are records, not fields.
-   - (c) and (d) "Ranges" is a spreadsheet term (a block of cells), not a DBMS name for columns.
+   **DBMS** (Database Management System) হলো data জমা রাখা ও খোঁজার software। এতে data থাকে table-এ, যেখানে দুটি দিক আছে:
 
-   **Remember for the exam** — the same thing has three names:
+   - **Row** = পাশাপাশি (বাম থেকে ডানে)।
+   - **Column** = উপর-নিচে।
 
-   | Formal (relational model) | Table view | File view |
+   | roll | name | dept |
    |---|---|---|
-   | Relation | Table | File |
-   | Tuple | Row | Record |
-   | Attribute | Column | Field |
-   | Domain | allowed values of a column | — |
+   | 1 | Rina | CSE |
+   | 2 | Karim | EEE |
 
-   - Degree = number of attributes; cardinality = number of tuples.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রথম ফাঁকা ঘর row-এর নাম। পাশাপাশি পড়লে পাই `1, Rina, CSE`, অর্থাৎ Rina-র সব তথ্য। একজনের সব তথ্য = **record**।
+   - ধাপ ২: দ্বিতীয় ফাঁকা ঘর column-এর নাম। উপর-নিচে পড়লে পাই `Rina, Karim`, অর্থাৎ শুধু নাম। এক ধরনের তথ্য = **field**।
+   - ধাপ ৩: প্রশ্নের ক্রম "rows, তারপর columns", তাই **Records/Fields**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) শব্দ দুটি ঠিক, কিন্তু ক্রম উল্টো। তাড়াহুড়ায় এখানেই ভুল হয়।
+   - (c) ও (d)-তে আছে Ranges। এটি spreadsheet-এর শব্দ, যেমন `A1:B5` ঘরগুলো। DBMS-এ column-এর নাম range নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **R**ow = **R**ecord: দুটিই R দিয়ে শুরু।
+   - Row = record = tuple; column = field = attribute; table = relation।
+   - কয়েকটি field মিলে একটি record, অনেক record মিলে একটি table।
 
    </blockquote>
    </details>
@@ -11216,30 +11306,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Decision support system.** A *data warehouse* stores large amounts of cleaned, historical data from many sources so that managers can analyse it and make decisions. That is exactly what a *Decision Support System* (DSS) needs.
+   **সঠিক উত্তর: (c) Decision support system।** Data warehouse-এ বহু বছরের data এক জায়গায় জমানো হয়, যাতে তা বিশ্লেষণ করে সিদ্ধান্ত নেওয়া যায়।
 
-   **Why.** Daily work, such as recording a bank deposit, runs on an *operational* or *transaction* system (OLTP). That data is copied, cleaned and combined into a data warehouse through the ETL process. Managers then run reports, OLAP analysis and data mining on the warehouse to answer questions like "which branch grew fastest in the last five years?". Systems that support such choices are called decision support systems.
+   **আগে বেসিকটা বুঝি**
 
-   ![Data warehouse architecture: operational systems and flat files feed ETL into the data warehouse, which serves OLAP, data mining and reporting](images/database-data-warehouse-architecture.webp)
-   *Figure: Data warehouse architecture — data flows from sources through ETL into the warehouse and out to analysis tools. Source: GeeksforGeeks.*
+   একটি ব্যাংকে দুই ধরনের কাজ হয়:
 
-   **Why the other options are wrong**
-   - (a) Transaction systems handle current day-to-day operations; the warehouse is kept separate from them.
-   - (b) "Logical system" is not a standard use of a data warehouse.
-   - (d) A correct option exists, so "None" is wrong.
+   - **দৈনিক লেনদেন:** টাকা জমা, তোলা, card-এ কেনা। এগুলো চলে **transaction system**-এ।
+   - **সিদ্ধান্ত:** "গত পাঁচ বছরে কোন শাখা সবচেয়ে দ্রুত বেড়েছে?" এমন প্রশ্নের উত্তর খোঁজা। যে system এ কাজে সাহায্য করে, তার নাম **Decision Support System (DSS)**।
 
-   **Remember for the exam** — OLTP vs OLAP:
+   দ্বিতীয় কাজে অনেক পুরোনো data একসঙ্গে লাগে। সেটি লেনদেনের system-এ চালালে দৈনিক কাজ ধীর হয়ে যায়। তাই data-র কপি এনে আলাদা একটি বড় ভান্ডারে রাখা হয়। এই ভান্ডারই **data warehouse**।
 
-   | | OLTP (operational DB) | OLAP (data warehouse) |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ![দৈনিক system থেকে ETL হয়ে data warehouse, সেখান থেকে report, OLAP ও data mining, শেষে সিদ্ধান্ত (DSS)](images/database-warehouse-to-decision-0214.svg)
+   *পথের শেষে দেখুন: warehouse-এর data গিয়ে সিদ্ধান্তে কাজে লাগে।*
+
+   - ধাপ ১: দৈনিক system থেকে data তোলা, পরিষ্কার করা ও warehouse-এ ভরা হয়। এই তিন কাজ মিলে **ETL** (Extract, Transform, Load)।
+   - ধাপ ২: Warehouse-এর উপর report ও বিশ্লেষণ চলে।
+   - ধাপ ৩: সেই ফল দেখে manager সিদ্ধান্ত নেন। তাই ব্যবহার **Decision support system**-এ।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Transaction system চলতি লেনদেন সামলায়। Warehouse সেখান থেকে data নেয়, কিন্তু নিজে সেই কাজ করে না।
+   - (b) Logical system এ বিষয়ে কোনো নির্দিষ্ট system-এর নাম নয়।
+   - (d) সঠিক উত্তর আছে, তাই None নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | | OLTP (লেনদেন) | OLAP (বিশ্লেষণ) |
    |---|---|---|
-   | Purpose | day-to-day transactions | analysis and decision making |
-   | Data | current, detailed | historical, summarized |
-   | Operations | many short inserts/updates | mostly complex reads |
-   | Users | clerks, customers | managers, analysts |
-   | Design | normalized | star / snowflake schema |
+   | Data | চলতি | বহু বছরের |
+   | কাজ | ছোট ছোট insert, update | বড় জটিল read |
+   | কোথায় | operational database | data warehouse |
 
-   - Bill Inmon's definition: a data warehouse is **subject-oriented, integrated, time-variant and non-volatile**.
-   - Data enters through **ETL** — Extract, Transform, Load.
+   - Inmon-এর চারটি বৈশিষ্ট্য: **subject-oriented, integrated, time-variant, non-volatile**।
+   - Non-volatile মানে একবার ঢোকানো data সাধারণত আর বদলানো হয় না।
 
    </blockquote>
    </details>
@@ -11256,27 +11358,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) All of the above.** *Data cleaning* (also called data cleansing) fixes data problems before the data is loaded into a warehouse: it removes noisy data, corrects wrong values and resolves inconsistencies.
+   **সঠিক উত্তর: (d) All of the above।** ভুলভাল মান সরানো, ভুল ঠিক করা আর গরমিল মেটানো, তিনটিই data cleaning-এর কাজ।
 
-   **Why.** Data from many sources is often dirty. Data cleaning is part of the *transform* step in ETL and the first step of data preprocessing. It does three main jobs:
+   **আগে বেসিকটা বুঝি**
 
-   - **Removes noise** — random errors or outliers, e.g. an age of 250.
-   - **Corrects wrong data** through transformations, e.g. fixing a misspelt city name or a wrong format.
-   - **Resolves inconsistencies** — the same thing stored in different ways, e.g. "M" in one source and "Male" in another, or dates in two formats.
+   রান্নার আগে যেমন চাল বেছে ধুয়ে নিতে হয়, data বিশ্লেষণের আগেও data পরিষ্কার করতে হয়। একেই বলে **data cleaning**। না করলে ভুল data থেকে ভুল ফল আসে। সাধারণ ময়লা তিন ধরনের:
 
-   It also fills in *missing values*, for example with the column's average. Since (a), (b) and (c) are all part of data cleaning, (d) is correct.
+   - **Noisy data:** এলোমেলো ভুল বা অস্বাভাবিক মান।
+   - **Wrong data:** বানান বা format-এর ভুল।
+   - **Inconsistent data:** একই জিনিস দুই জায়গায় দুইভাবে লেখা।
 
-   **Remember for the exam** — steps of KDD (Knowledge Discovery in Databases):
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Step | What it does |
-   |---|---|
-   | Data cleaning | remove noise and inconsistent data |
-   | Data integration | combine data from many sources |
-   | Data selection | pick the data relevant to the task |
-   | Data transformation | convert into forms fit for mining (e.g. summarize) |
-   | Data mining | apply intelligent methods to find patterns |
-   | Pattern evaluation | keep only the interesting patterns |
-   | Knowledge presentation | show results with visualization |
+   | name | age | gender | city |
+   |---|---|---|---|
+   | Rina | 250 | F | Dhaka |
+   | Karim | 24 | Male | Dhkaa |
+   | Jamal | 30 | M | Khulna |
+
+   - ধাপ ১: বয়স 250 অসম্ভব। এটি noise, সরাতে বা ঠিক করতে হবে। এটি (a)।
+   - ধাপ ২: `Dhkaa` ভুল বানান। বদলে `Dhaka` করতে হবে। এটি (b)।
+   - ধাপ ৩: এক জায়গায় `Male`, অন্য জায়গায় `M`। এক রকম করতে হবে। এটি (c)।
+   - ধাপ ৪: তিনটিই দরকার, তাই **All of the above**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a), (b), (c) প্রতিটি কথা সত্য, কিন্তু একা একটি বাছলে বাকি দুটি কাজ বাদ পড়ে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Data cleaning-এ **missing value**-ও ভরা হয়, যেমন ফাঁকা ঘরে গড় মান বসানো।
+   - এটি **KDD** (Knowledge Discovery in Databases)-এর প্রথম ধাপ। প্রচলিত ক্রম: cleaning, integration, selection, transformation, data mining, pattern evaluation, knowledge presentation।
+   - Data warehouse-এর **ETL**-এ cleaning হয় সাধারণত Transform অংশে।
+   - **Data integration** আলাদা কাজ: নানা উৎসের data এক জায়গায় জোড়া।
 
    </blockquote>
    </details>
@@ -11293,24 +11407,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Data marts.** A *data mart* is a small, subject-focused part of a data warehouse that serves one department or business area, such as sales, finance or marketing.
+   **সঠিক উত্তর: (b) Data marts।** বড় data warehouse-এর data এক এক বিভাগের জন্য ছোট ছোট ভাগে রাখলে প্রতিটি ভাগকে data mart বলে।
 
-   **Why.** A full data warehouse holds data for the whole organization, which makes it very large. Most users need only their own slice. A data mart keeps just that slice, so it is smaller, faster to query and easier to manage. Data marts can be:
+   **আগে বেসিকটা বুঝি**
 
-   - **Dependent** — built from data already in the central warehouse.
-   - **Independent** — built directly from source systems, without a central warehouse.
-   - **Hybrid** — a mix of both.
+   **Data warehouse** হলো পুরো প্রতিষ্ঠানের বহু বছরের data-র বিশাল ভান্ডার, যা বিশ্লেষণের জন্য বানানো। সমস্যা হলো, Sales বিভাগের একজনের HR-এর data লাগে না। এত বড় ভান্ডারে খুঁজলে সময়ও বেশি লাগে।
 
-   **Why the other options are wrong**
-   - (a) An access layer is the part of the system that users and tools connect to; it is not a unit that holds data.
-   - (c) "Data storage" is a general term, not the name of these small logical units.
-   - (d) Data miners are people or tools that look for patterns, not storage units.
+   পাইকারি গুদামের সঙ্গে পাড়ার দোকানের তুলনা করুন। গুদামে (warehouse) সবই আছে, কিন্তু আপনি যান কাছের ছোট দোকানে (**mart**), যেখানে আপনার দরকারি জিনিসটুকু আছে।
 
-   **Remember for the exam**
-   - Data warehouse: enterprise-wide, many subjects. Data mart: one department, one subject.
-   - **Inmon** approach: top-down — build the warehouse first, then data marts from it.
-   - **Kimball** approach: bottom-up — build data marts first and join them into a warehouse.
-   - **Metadata** is "data about data" and describes what the warehouse contains.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ![পুরো প্রতিষ্ঠানের data warehouse থেকে তিনটি ছোট data mart: Sales, Finance ও HR](images/database-warehouse-and-data-marts-0216.svg)
+   *ডানের তিনটি সবুজ ঘর দেখুন: প্রতিটি একটি বিভাগের জন্য।*
+
+   - ধাপ ১: প্রশ্নে বলা "**small logical units**", অর্থাৎ warehouse-এর ছোট ছোট ভাগ।
+   - ধাপ ২: বিষয় বা বিভাগ ধরে করা এই ভাগের নাম **data mart**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Access layer হলো যে স্তর দিয়ে user data দেখে। এর নাম data রাখার ছোট ভাগ হিসেবে চলে না।
+   - (c) Data storage যেকোনো রকম data রাখার সাধারণ কথা, এই ছোট ভাগের নাম নয়।
+   - (d) Data miner হলো pattern খোঁজার মানুষ বা tool।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Dependent** data mart: data আসে central warehouse থেকে।
+   - **Independent:** data আসে সরাসরি উৎস system থেকে, warehouse ছাড়াই।
+   - **Hybrid:** দুই জায়গা থেকেই।
+   - **Inmon = top-down:** আগে warehouse, পরে data mart। **Kimball = bottom-up:** আগে data mart, সেগুলো জুড়ে warehouse।
+   - Warehouse-এ অনেক বিষয়, data mart-এ একটি বিষয়।
 
    </blockquote>
    </details>
@@ -11327,26 +11452,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Data Mining.** *Data mining* is the essential step of knowledge discovery in which intelligent methods (statistics, machine learning, pattern recognition) are applied to large data sets to extract useful patterns.
+   **সঠিক উত্তর: (b) Data Mining।** বুদ্ধিদীপ্ত পদ্ধতি চালিয়ে data-র ভেতর থেকে pattern বের করার ধাপটির নামই data mining।
 
-   **Why.** Organizations collect huge amounts of data. Data mining searches that data for hidden, useful patterns — for example, "customers who buy bread often buy butter" (*association rules*), or groups of similar customers (*clustering*). It is one step of the larger *KDD* (Knowledge Discovery in Databases) process, which also includes cleaning, integration, selection and transformation of data.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - (a) Warehousing stores and organizes data for analysis; it does not itself discover patterns.
-   - (c) Text mining is a special kind of mining for unstructured text only, not the general process named here.
-   - (d) Data selection only picks the relevant data before mining starts.
+   - **Pattern** মানে বারবার দেখা যায় এমন মিল বা নিয়ম। যেমন "যারা bread কেনে, তাদের অনেকে butter-ও কেনে"।
+   - **Intelligent methods** মানে statistics ও machine learning-এর মতো পদ্ধতি, যা এই মিল নিজে খুঁজে বের করে।
+   - **Mining** মানে খনন। খনিতে টনকে টন মাটি থেকে অল্প সোনা মেলে; এখানে বিশাল data থেকে অল্প কিছু কাজের জ্ঞান মেলে।
 
-   **Remember for the exam** — common data mining tasks:
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Task | What it finds | Example |
-   |---|---|---|
-   | Classification | assigns items to known classes | spam / not spam |
-   | Clustering | groups similar items, no labels given | customer segments |
-   | Association rules | items that occur together | bread → butter (market basket) |
-   | Regression / prediction | predicts a number | next month's sales |
-   | Outlier detection | unusual items | credit card fraud |
+   Data থেকে জ্ঞান পাওয়ার পুরো প্রক্রিয়ার নাম **KDD** (Knowledge Discovery in Databases)। এর ধাপগুলো:
 
-   - Apriori is the classic association rule algorithm; k-means is the classic clustering algorithm.
+   | ধাপ | কাজ |
+   |---|---|
+   | Data cleaning | ভুল ও এলোমেলো মান সরানো |
+   | Data integration | নানা উৎসের data জোড়া |
+   | Data selection | দরকারি data বেছে নেওয়া |
+   | Data transformation | mining-এর উপযোগী রূপ দেওয়া |
+   | **Data mining** | **intelligent method দিয়ে pattern বের করা** |
+   | Pattern evaluation | কোন pattern কাজের তা বিচার |
+   | Knowledge presentation | ফল সুন্দর করে দেখানো |
+
+   প্রশ্নের বাক্যটি হুবহু পঞ্চম ধাপের বর্ণনা, তাই **Data Mining**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Warehousing data জমা ও গুছিয়ে রাখে, pattern খোঁজে না।
+   - (c) Text Mining-ও pattern খোঁজে, তবে শুধু লেখা (unstructured text) থেকে। প্রশ্নে সাধারণভাবে "data patterns" বলা।
+   - (d) Data Selection কেবল কোন data লাগবে তা বাছে; এটি mining-এর আগের ধাপ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Classification:** আগে থেকে জানা দলে ফেলা, যেমন spam বা spam নয়।
+   - **Clustering:** দল জানা নেই, মিল দেখে নিজে দল বানানো; যেমন k-means।
+   - **Association rule:** কী কী একসঙ্গে ঘটে; যেমন Apriori।
+   - **Outlier detection:** অস্বাভাবিক কিছু ধরা, যেমন card জালিয়াতি।
 
    </blockquote>
    </details>
@@ -11363,26 +11504,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Java.** Apache Hadoop, the open-source framework for storing and processing big data on clusters of ordinary computers, is written mainly in Java.
+   **সঠিক উত্তর: (a) Java।** Hadoop-এর মূল code লেখা হয়েছে Java-তে।
 
-   **Why.** Hadoop was created by Doug Cutting and Mike Cafarella and first released in 2006. Its main code — the file system and the processing engine — is in Java, so it runs on the Java Virtual Machine. Some small native parts and scripts use C and shell, but Java is the language of the framework. MapReduce programs are usually written in Java too, though other languages can be used through *Hadoop Streaming*.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - (b) C++ is used only for a few native helper libraries, not the framework.
-   - (c) Pascal is not used in Hadoop.
-   - (d) Kotlin is not used to write Hadoop.
+   কিছু data এত বড় যে একটি computer-এ রাখাই যায় না, পড়তেও কয়েক দিন লাগে। **Apache Hadoop** এর সমাধান: অনেকগুলো সাধারণ computer জুড়ে একটি দল (**cluster**) বানিয়ে data ভাগ করে রাখা, আর সবাইকে দিয়ে একসঙ্গে কাজ করানো। এটি open source, অর্থাৎ বিনা খরচে ব্যবহার করা যায় ও code দেখা যায়।
 
-   **Remember for the exam** — core Hadoop modules:
+   **মনে রাখার সহজ উপায়**
 
-   | Module | Job |
+   - Doug Cutting ও Mike Cafarella আগে **Nutch** নামে একটি web search প্রকল্প বানাচ্ছিলেন। সেখান থেকে 2006 সালে Hadoop আলাদা হয়।
+   - Java program চলে JVM-এর (Java Virtual Machine) উপর, তাই একই program নানা ধরনের computer-এ চলে। নানা machine-এর cluster-এ এটি সুবিধার।
+   - নামটি এসেছে Cutting-এর ছেলের খেলনা হাতি থেকে। তাই Hadoop-এর logo-ও হাতি।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) C++ Hadoop-এর মূল ভাষা নয়; C/C++ লাগে শুধু কিছু সহায়ক native অংশে।
+   - (c) Pascal শেখানোর কাজে বিখ্যাত পুরোনো ভাষা; Hadoop-এ লাগেনি।
+   - (d) Kotlin-ও JVM-এ চলে, তাই ধোঁকা লাগতে পারে। কিন্তু এটি প্রকাশিত হয় Hadoop-এর কয়েক বছর পরে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | অংশ | কাজ |
    |---|---|
-   | HDFS (Hadoop Distributed File System) | stores data in blocks across many machines |
-   | MapReduce | processes data in parallel (map, then reduce) |
-   | YARN (Yet Another Resource Negotiator) | manages cluster resources and schedules jobs |
-   | Hadoop Common | shared libraries and utilities |
+   | HDFS | বড় file টুকরো (block) করে অনেক machine-এ রাখে |
+   | MapReduce | অনেক machine-এ একসঙ্গে হিসাব চালায় |
+   | YARN | কোন কাজ কোন machine পাবে তা ঠিক করে |
+   | Hadoop Common | সবার দরকারি সাধারণ library |
 
-   - HDFS default block size: 128 MB (Hadoop 2 and later); default replication factor: 3.
-   - HDFS master: **NameNode**; workers: **DataNodes**.
+   - HDFS block-এর default size **128 MB**, প্রতিটি block-এর default কপি **3টি**।
+   - HDFS-এ **NameNode** হিসাব রাখে কোন block কোথায়; **DataNode** আসল data রাখে।
+   - YARN এসেছে Hadoop 2 থেকে।
 
    </blockquote>
    </details>
@@ -11399,26 +11550,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) Both standard SQL and extensions to SQL.** Simple BI reports can be written with ordinary SQL (`SELECT`, `GROUP BY`, aggregate functions). For deeper analysis, databases add *SQL extensions* for OLAP, such as `ROLLUP`, `CUBE` and window functions.
+   **সঠিক উত্তর: (d) Both standard SQL and extensions to SQL।** সাধারণ report সাধারণ SQL-এই হয়; জটিল বিশ্লেষণের জন্য SQL-এ বাড়তি সুবিধা যোগ করা আছে। দুটিই ব্যবহার হয়।
 
-   **Why.** *Business Intelligence* (BI) means turning stored data into reports and analysis that help managers decide. A lot of it is just summarizing data — totals, averages and counts — which standard SQL already does well. But analysts also want subtotals at several levels, rankings and running totals. For these, SQL was extended with OLAP features (added to the SQL standard in SQL:1999 and SQL:2003), and vendors add their own extra functions too.
+   **আগে বেসিকটা বুঝি**
+
+   - **Business Intelligence (BI):** জমানো data থেকে report ও বিশ্লেষণ বানানো, যাতে ব্যবসার সিদ্ধান্ত নেওয়া যায়।
+   - **Standard SQL:** চেনা SQL, যেমন `SELECT`, `WHERE`, `GROUP BY`, `SUM()`।
+   - **Extensions to SQL:** বিশ্লেষণ সহজ করতে SQL-এ পরে যোগ হওয়া সুবিধা, যেমন `ROLLUP`, `CUBE` ও window function।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Manager চান "প্রতি region-এ মোট বিক্রি"। সাধারণ `GROUP BY region` দিয়েই হয়।
+   - ধাপ ২: এবার চান প্রতি region ও product-এর বিক্রি, সঙ্গে প্রতি region-এর উপমোট, আর শেষে সর্বমোট। `GROUP BY`-এর extension `ROLLUP` একবারেই দেয়:
 
    ```sql
    SELECT region, product, SUM(amount)
    FROM sales
-   GROUP BY ROLLUP (region, product);   -- subtotals per region plus a grand total
+   GROUP BY ROLLUP (region, product);
    ```
 
-   **Why the other options are wrong**
-   - a) Standard SQL alone cannot easily produce multi-level subtotals and rankings.
-   - b) Extensions alone is too narrow; many reports need only plain SQL.
-   - c) OLAP tools are one way, but BI reporting is also done directly in SQL, so "only" is wrong.
+   | region | product | SUM(amount) | কী |
+   |---|---|---|---|
+   | Dhaka | Pen | 100 | সাধারণ group |
+   | Dhaka | Book | 200 | সাধারণ group |
+   | Dhaka | `NULL` | 300 | Dhaka-র উপমোট |
+   | `NULL` | `NULL` | 300 | সর্বমোট |
 
-   **Remember for the exam**
-   - `ROLLUP` — subtotals along one hierarchy (e.g. year → month) plus a grand total.
-   - `CUBE` — subtotals for **every** combination of the listed columns.
-   - `RANK()`, `ROW_NUMBER()` and `SUM() OVER (...)` are window (analytic) functions.
-   - OLAP operations: roll-up, drill-down, slice, dice, pivot.
+   - ধাপ ৩: অতএব BI-তে **দুটিই** লাগে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) শুধু সাধারণ SQL-এ উপমোট বা rank বের করা যায়, তবে query লম্বা ও ঝামেলার হয়। তাই "only" ঠিক নয়।
+   - (b) সরল report-এ extension লাগেই না, তাই এখানেও "only" ভুল।
+   - (c) OLAP tool একটি উপায়, একমাত্র উপায় নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - অপশনে "**only**" থাকলে সাবধান; প্রায়ই সেটি ভুল হয়।
+   - `ROLLUP`: ধাপে ধাপে উপমোট; n টি column-এ n + 1 স্তর।
+   - `CUBE`: column-গুলোর **সব** combination-এর উপমোট; n টি column-এ $2^n$ রকম।
+   - Window function-এর উদাহরণ: `RANK()`, `ROW_NUMBER()`, `SUM() OVER (...)`।
+   - OLAP-এর কাজ: roll-up, drill-down, slice, dice, pivot।
 
    </blockquote>
    </details>
@@ -11435,28 +11607,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) One-to-many.** In a star schema, one row of a dimension table (for example, one product) is linked to many rows of the fact table (many sales of that product). The fact table holds a foreign key to each dimension.
+   **সঠিক উত্তর: (c) One-to-many।** একটি product অনেকবার বিক্রি হয়, তাই dimension table-এর একটি row-এর সঙ্গে fact table-এর অনেক row যুক্ত থাকে।
 
-   **Why.** A *star schema* is the simplest data warehouse design. It has one central **fact table** that stores measurable numbers (*facts* or *measures*, like quantity or total sales) and several **dimension tables** around it that describe those numbers (product, customer, time, employee). Each fact row points to exactly one row in each dimension through a *foreign key*, while one dimension row can be referenced by many fact rows. That is a one-to-many relationship from dimension to fact. Drawn out, it looks like a star.
+   **আগে বেসিকটা বুঝি**
 
-   ![Star schema with a central SALES fact table linked to Time, Product, Customer and Employee dimension tables](images/database-star-schema-sales.webp)
-   *Figure: Star schema — the SALES fact table in the middle holds foreign keys to the four dimension tables. Source: GeeksforGeeks.*
+   **Star schema** হলো data warehouse-এ table সাজানোর সবচেয়ে সরল উপায়। এতে দুই ধরনের table থাকে:
 
-   **Why the other options are wrong**
-   - a) Many-to-many would need a bridge table; in a basic star schema each fact row has only one value per dimension.
-   - b) One-to-one would mean each product is sold only once, which is not how sales data works.
-   - d) Only one-to-many is correct.
+   - **Fact table** (মাঝখানে): যা ঘটেছে তার মাপ, যেমন কত টাকার বিক্রি। এখানে row অনেক।
+   - **Dimension table** (চারপাশে): কে, কী, কখন, কোথায়, অর্থাৎ বর্ণনা। যেমন `Product`, `Customer`, `Time`, `Store`।
 
-   **Remember for the exam**
+   মাঝে একটি আর চারপাশে কয়েকটি, দেখতে তারার মতো। তাই নাম star।
 
-   | | Star schema | Snowflake schema |
-   |---|---|---|
-   | Dimension tables | denormalized (one table each) | normalized (split into sub-tables) |
-   | Joins needed | fewer, faster queries | more joins |
-   | Redundancy | more | less |
+   ![মাঝে Sales fact table, চারপাশে Product, Customer, Time, Store; dimension-এর পাশে 1, fact-এর পাশে N](images/database-star-schema-one-to-many-0220.svg)
+   *লাল 1 আর N দেখুন: প্রতিটি সংযোগে dimension পাশে 1, fact পাশে N।*
 
-   - **Fact constellation** (galaxy schema): several fact tables share dimension tables.
-   - Fact table: many rows, mostly foreign keys and numbers; dimension tables: fewer rows, descriptive text.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: `Product` table-এ "Pen" একবারই আছে, তার `product_id = 5`।
+   - ধাপ ২: `Sales` table-এ Pen-এর প্রতিটি বিক্রির আলাদা row। 1000 বার বিক্রি হলে 1000টি row-তে `product_id = 5`।
+   - ধাপ ৩: উল্টো দিকে, বিক্রির একটি row একটি product-কেই দেখায়।
+   - ধাপ ৪: তাই dimension থেকে fact = **One-to-many**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Many-to-many হলে একটি `product_id` ঘরে অনেক product লাগত। তার জন্য মাঝে আরেকটি bridge table দরকার হয়।
+   - (b) One-to-one হলে প্রতিটি product জীবনে একবারই বিক্রি হতো।
+   - (d) সঠিক ধরন একটিই, তাই সবগুলো নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - প্রশ্ন "fact থেকে dimension" হলে উত্তর হবে **many-to-one**। দিক খেয়াল করুন।
+   - Fact table-এ থাকে foreign key ও মাপের সংখ্যা; dimension-এ থাকে primary key ও বর্ণনা।
+   - **Star:** dimension ভাঙা হয় না, join কম, query সহজ।
+   - **Snowflake:** dimension normalize করে আরও ছোট table-এ ভাঙা; data-র পুনরাবৃত্তি কম, join বেশি।
+   - **Fact constellation (galaxy):** একাধিক fact table কিছু dimension ভাগ করে ব্যবহার করে।
 
    </blockquote>
    </details>
@@ -11473,28 +11657,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Data warehouse is created with the data generated by data mining for future use.** This is false because the order is reversed: the warehouse is built first, and data mining is then done *on* the warehouse.
+   **সঠিক উত্তর: (c) Data warehouse is created with the data generated by data mining for future use।** এখানে ক্রমটি উল্টে দেওয়া: সাধারণত আগে warehouse বানানো হয়, পরে তার data-তে mining চলে।
 
-   A **data warehouse** is a large central store that collects data from many different sources (sales system, HR system, branches), cleans it, and keeps it in one consistent format for reporting and analysis. The loading process is called **ETL** — Extract, Transform, Load. **Data mining** is the next step: it searches this large store to find hidden patterns, trends and relationships (for example, "customers who buy X also buy Y").
+   **আগে বেসিকটা বুঝি**
 
-   So the flow is: *operational databases → ETL → data warehouse → data mining / reporting*.
+   - **Data warehouse:** নানা উৎসের data এনে, পরিষ্কার করে, এক জায়গায় জমা রাখার ভান্ডার।
+   - **Data mining:** অনেক data-র ভেতর থেকে লুকানো মিল বা pattern খুঁজে বের করা।
 
-   **Why the other options are true (so not the answer)**
-   - **(a)** Data mining is described as extracting useful knowledge from large data sets. True (it extracts patterns, often called "knowledge discovery").
-   - **(b)** A data warehouse pools all relevant data together in one place. True.
-   - **(d)** Wrong, because (c) is false.
+   একটি লাইব্রেরির কথা ভাবুন। আগে বই এনে তাকে সাজানো হয় (warehouse), তারপর কেউ সেই বই পড়ে নতুন কিছু খুঁজে পান (mining)। পড়ে পাওয়া তথ্য দিয়ে লাইব্রেরিটি তৈরি হয় না।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Data warehouse | Data mining |
-   |---|---|
-   | Stores integrated, historical data | Analyses that data |
-   | Built using ETL | Uses classification, clustering, association rules |
-   | Subject-oriented, integrated, time-variant, non-volatile (Inmon) | Also called KDD (Knowledge Discovery in Databases) |
-   | Comes first | Comes after |
+   প্রশ্নে চাওয়া হয়েছে **false** বাক্যটি। তাই প্রতিটি বাক্য যাচাই করি।
 
-   - **OLAP** = analysis on the warehouse; **OLTP** = day-to-day transactions.
-   - A **data mart** is a small warehouse for one department.
+   - ধাপ ১: সাধারণ পথটি হলো: দৈনিক কাজের database, তারপর ETL (তোলা, রূপ বদলানো, ভরা), তারপর data warehouse, তারপর data mining।
+   - ধাপ ২: (a) বলছে বড় data থেকে data বের করা। Mining-এর চলতি সংজ্ঞা, **সত্য** ধরা হয়।
+   - ধাপ ৩: (b) বলছে সব দরকারি data এক জায়গায় আনা। Warehousing-এর কাজ, **সত্য**।
+   - ধাপ ৪: (c) বলছে mining-এর ফল দিয়ে warehouse তৈরি হয়। পথের তীর উল্টো, তাই **মিথ্যা**। এটিই উত্তর।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) বাক্যটি সত্য, তাই উত্তর নয়। আরও ঠিক করে বললে mining শুধু data নয়, pattern বের করে।
+   - (b) এটিও সত্য। সূক্ষ্মভাবে কাজটির নাম data warehous**ing**, আর ভান্ডারটির নাম data warehouse।
+   - (d) (c) মিথ্যা বলে "কোনোটিই মিথ্যা নয়" কথাটি খাটে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - "False", "not" বা "incorrect" শব্দে দাগ দিয়ে তারপর অপশন পড়ুন।
+   - Warehouse-এ data আসে দৈনিক কাজের database ও অন্যান্য উৎস থেকে, **ETL** হয়ে।
+   - Warehouse-এর data পরিষ্কার ও গোছানো বলে mining-এর জন্য সুবিধার। তবে mining সাধারণ database-এও করা যায়।
+   - **Data mart** = এক বিভাগের জন্য ছোট warehouse।
 
    </blockquote>
    </details>
@@ -11511,28 +11703,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Data Mining.** Data mining is the process of finding useful, hidden patterns in a large amount of stored data.
+   **সঠিক উত্তর: (b) Data Mining।** Database-এর data থেকে কাজে লাগার মতো pattern খুঁজে বের করার নামই data mining।
 
-   A database or a data warehouse can hold millions of rows. Nobody can read all of them by eye. **Data mining** uses statistics and machine learning algorithms to dig through this data and pull out patterns that were not known before, such as "customers who buy bread often also buy butter". Data mining is one step of a bigger process called **KDD** (*Knowledge Discovery in Databases*). Because of this, data mining is sometimes simply called "knowledge discovery".
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **(a) Data Visualization** only shows data as charts and graphs. It presents data; it does not search for hidden patterns by itself.
-   - **(c) Data Analytics** is the broad job of examining data to answer business questions. It may use data mining, but the specific name for pattern discovery is data mining.
-   - **(d) All of the above** is wrong because only (b) is the exact term.
+   **Pattern** মানে data-র ভেতরের এমন মিল, যা একটি-দুটি row দেখে বোঝা যায় না, অনেক row একসঙ্গে দেখলে ধরা পড়ে। ধরুন একটি দোকানের পাঁচটি bill:
 
-   **Remember for the exam**
-   - KDD steps: data cleaning → data integration → data selection → data transformation → **data mining** → pattern evaluation → knowledge presentation.
-   - Main data mining tasks:
+   | Bill | কেনা জিনিস |
+   |---|---|
+   | 1 | bread, butter |
+   | 2 | bread, butter, milk |
+   | 3 | rice |
+   | 4 | bread, butter |
+   | 5 | bread, egg |
 
-   | Task | What it does | Example algorithm |
-   |---|---|---|
-   | Classification | puts items into known classes | Decision tree, Naive Bayes |
-   | Clustering | groups similar items, no labels given | k-means |
-   | Association rules | finds items that occur together | Apriori, FP-Growth |
-   | Regression | predicts a number | Linear regression |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - Market basket analysis = association rule mining.
-   - A **data warehouse** stores cleaned historical data; data mining is what you run on it.
+   - ধাপ ১: Bread আছে 4টি bill-এ (1, 2, 4, 5)।
+   - ধাপ ২: তার মধ্যে butter-ও আছে 3টিতে (1, 2, 4)।
+   - ধাপ ৩: অর্থাৎ যারা bread কেনে, তাদের 4 জনে 3 জন, মানে 75%, butter-ও কেনে। এটি একটি কাজের pattern: দোকানদার দুটি পাশাপাশি রাখতে পারেন।
+   - ধাপ ৪: পাঁচটি bill হাতে গোনা যায়, পাঁচ কোটি যায় না। তখন algorithm দিয়ে এ কাজ করা হয়, আর তার নাম **data mining**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Data Visualization data-কে chart বা ছবিতে দেখায়। তা দেখে মানুষ কিছু বুঝতে পারে, কিন্তু খুঁজে বের করার কাজটির নাম এটি নয়।
+   - (c) Data Analytics অনেক বড় ক্ষেত্র: data সংগ্রহ, হিসাব, বিশ্লেষণ, সিদ্ধান্ত। Pattern খোঁজার নির্দিষ্ট নাম data mining।
+   - (d) নির্দিষ্ট নাম একটিই, তাই সবগুলো নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - উপরের উদাহরণটির নাম **market basket analysis**; এতে লাগে association rule। পরিচিত algorithm: Apriori, FP-Growth।
+   - সেখানে 75% হলো **confidence**: bread-ওয়ালা bill-এর কত ভাগে butter আছে।
+   - অন্য কাজ: classification (জানা দলে ফেলা), clustering (নিজে দল বানানো), regression (সংখ্যা অনুমান)।
+   - Data mining হলো **KDD** (Knowledge Discovery in Databases)-এর একটি ধাপ; অনেক বইয়ে দুটিকে একই অর্থে লেখা হয়।
 
    </blockquote>
    </details>
