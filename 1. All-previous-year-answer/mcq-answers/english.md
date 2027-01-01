@@ -3837,32 +3837,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) making.** "Stop + -ing" means to quit an action. The speaker wants the listener to quit making mistakes: "Please stop **making** so many mistakes."
+   **সঠিক উত্তর: (c) making।** কোনো কাজ একেবারে বন্ধ করা বোঝাতে *stop*-এর পরে verb-এর *-ing* রূপ বসে।
 
-   **Why this is right**
+   **আগে বেসিকটা বুঝি**
 
-   "Stop" can be followed by two forms, and each gives a different meaning:
+   বাক্যটির অর্থ: "দয়া করে এত ভুল করা বন্ধ করুন।"
 
-   - **stop + gerund (-ing)**: the action ends. "He stopped smoking" means he no longer smokes.
-   - **stop + to-infinitive**: you pause one activity *in order to* do something else. "He stopped to smoke" means he stopped walking or working so that he could smoke.
+   *Make*-এর সঙ্গে *-ing* যোগ করলে হয় *making* (করা)। যে *-ing* রূপ noun-এর মতো একটি কাজের নাম বোঝায়, তাকে **gerund** বলে। আর *to make* (করতে, করার জন্য) হলো **to-infinitive**।
 
-   The sentence asks the person to give up the habit of making mistakes, so the gerund "making" is correct. (The question also has a typo: "mistake" should be "mistakes" after "so many".)
+   *Stop*-এর পরে দুটিই বসতে পারে, কিন্তু অর্থ বদলে যায়:
 
-   **Why the other options are wrong**
-
-   - (a) to make: "stop to make so many mistakes" would mean "pause in order to make mistakes", which is nonsense.
-   - (b) make: a bare verb cannot follow "stop".
-   - (d) makes: a finite verb with -s cannot follow "stop" directly.
-
-   **Remember for the exam**
-
-   | Verb | + -ing | + to-infinitive |
+   | গঠন | অর্থ | উদাহরণ |
    |---|---|---|
-   | stop | quit an action | pause in order to do something |
-   | remember | recall a past action | not forget a future duty |
-   | forget | forget a past action | fail to do a duty |
-   | try | experiment (try opening the window) | make an effort (try to open it) |
-   | regret | be sorry about the past | be sorry to say now (regret to inform) |
+   | stop + gerund | ওই কাজটাই বন্ধ করা | *He stopped smoking.* (সে ধূমপান ছেড়ে দিল) |
+   | stop + to-infinitive | অন্য কাজ করার জন্য থামা | *He stopped to smoke.* (ধূমপান করার জন্য সে থামল) |
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: বক্তা কী চান? ভুল করার কাজটাই বন্ধ হোক।
+   - ধাপ ২: তাহলে লাগবে *stop + gerund*।
+   - ধাপ ৩: *make*-এর gerund হলো *making*। বাক্য: *Please stop making so many mistakes.*
+
+   প্রশ্নে *mistake* ছাপা আছে। *So many* মানে "এত অনেকগুলো", তাই শুদ্ধ রূপ হবে plural *mistakes*।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *to make* বসালে অর্থ হয় "এত ভুল করার জন্য থামুন", যা অদ্ভুত শোনায়।
+   - (b) *make* হলো verb-এর মূল রূপ। *Stop*-এর ঠিক পরে এটি বসে না।
+   - (d) *makes* বসে *he, she, it*-এর সঙ্গে present tense-এ। এখানে এর কোনো subject নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - *remember + -ing*: আগে করা কাজ মনে থাকা। *remember + to*: করতে হবে, সেটা মনে রাখা।
+   - *forget + to*: কাজটি করতে ভুলে যাওয়া। *I forgot to lock the door.*
+   - *try + -ing*: ফল দেখতে করে দেখা। *try + to*: কঠিন কিছু করার চেষ্টা।
+   - *regret + -ing*: অতীতের কাজ নিয়ে আফসোস। *regret to inform*: দুঃখের সঙ্গে খবর জানানো।
 
    </blockquote>
    </details>
@@ -3879,30 +3888,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) has.** "As well as silver" is an extra phrase, not part of the subject. The real subject is "The price", which is singular, so the verb is "has risen".
+   **সঠিক উত্তর: (c) has।** বাক্যের আসল subject *The price*, যা একটি জিনিস, তাই verb-ও singular।
 
-   **Why this is right**
+   **আগে বেসিকটা বুঝি**
 
-   The verb must agree with its subject in number (singular or plural). Phrases such as *as well as, along with, together with, with, in addition to, besides* only add extra information. They do not join two subjects into one plural subject the way "and" does. So the verb agrees with the first noun.
+   বাক্যটির অর্থ: "রুপার মতো সোনার দামও বেড়েছে।"
 
-   In this sentence the head word of the subject is "price" (not "gold" or "silver"). "Price" is singular, and the sentence is in the present perfect tense, so we use "has" + past participle: "The price of gold as well as silver **has** risen."
+   যার সম্পর্কে বলা হয়, সে-ই **subject**। Subject একবচন (singular) হলে verb singular হয়, বহুবচন (plural) হলে verb plural হয়। এই মিলের নাম **subject-verb agreement**।
 
-   **Why the other options are wrong**
+   *As well as* মানে "এবং সেই সঙ্গে"। অর্থ *and*-এর কাছাকাছি হলেও নিয়ম আলাদা:
 
-   - (a) is: "is risen" is not the normal present perfect form of "rise". We say "has risen".
-   - (b) have: plural verb; the subject "price" is singular.
-   - (d) are: plural, and also wrong form ("are risen").
+   - *A and B*: দুটি মিলে plural subject।
+   - *A as well as B*: *B* শুধু বাড়তি তথ্য। Verb মেলে **প্রথমটির** সঙ্গে।
 
-   **Remember for the exam**
+   ![The price হলো subject, of gold as well as silver বাড়তি অংশ, has risen হলো verb](images/english-as-well-as-agreement-0090.svg)
+   *ধূসর অংশটি ঢেকে পড়ুন: The price has risen।*
 
-   | Subject pattern | Verb agrees with | Example |
-   |---|---|---|
-   | A as well as / with / along with B | A (first subject) | The teacher, as well as the students, **is** here. |
-   | A and B | plural | Rahim and Karim **are** friends. |
-   | Either A or B / Neither A nor B | B (nearer subject) | Neither he nor his friends **were** there. |
-   | Each / Every / Everyone | singular | Every boy **has** a pen. |
-   | The number of + plural noun | singular | The number of students **is** 50. |
-   | A number of + plural noun | plural | A number of students **are** absent. |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: *as well as silver* বাদ দিই। থাকে *The price of gold ___ risen*।
+   - ধাপ ২: *of gold* শুধু বলে কিসের দাম। বেড়েছে কে? *The price*। তাই subject singular।
+   - ধাপ ৩: *risen* হলো *rise*-এর তৃতীয় রূপ (V3)। "বেড়েছে" বোঝাতে *has/have + V3* লাগে।
+   - ধাপ ৪: Singular subject-এর সঙ্গে বসে **has**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *is* singular ঠিকই, কিন্তু "দাম বেড়েছে" বোঝাতে আধুনিক English-এ *has risen* বলা হয়, *is risen* নয়।
+   - (b) *have* plural। *Gold* ও *silver* দুটি দেখে একে বেছে নেওয়াটাই এই প্রশ্নের ফাঁদ।
+   - (d) *are* plural, আবার *are risen* গঠনটিও ঠিক নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - *as well as, along with, together with, in addition to*: verb মেলে প্রথম noun-এর সঙ্গে। *The teacher, along with the students, is here.*
+   - *either A or B, neither A nor B*: verb মেলে কাছের noun, অর্থাৎ B-এর সঙ্গে।
+   - *each, every*: singular verb। *Every boy has a pen.*
+   - *The number of students is 50* (সংখ্যাটি, singular), কিন্তু *A number of students are absent* (অনেক ছাত্র, plural)।
 
    </blockquote>
    </details>
@@ -3919,32 +3939,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) had been doing.** The work was going on over a period of time **before** a past moment (the time of recovery the doctor knew about). The *past perfect continuous* tense, "had been doing", is the tense for that.
+   **সঠিক উত্তর: (d) had been doing।** অতীতের একটি সময়ের আগে কাজটি কিছুদিন ধরে চলছিল, তাই *had been + -ing* লাগবে।
 
-   **Why this is right**
+   **আগে বেসিকটা বুঝি**
 
-   The sentence is in the past: "My doctor **knew** that I would eventually recover and do the kind of work I ___ before." The blank describes work that the speaker had been doing regularly over a period **before** the illness, which is itself in the past. An action that continued for some time before another past point uses the *past perfect continuous*:
+   প্রশ্নে উদ্ধৃতিচিহ্নের ভেতরের *I would be doing* অংশটি বদলে শুদ্ধ রূপ বসাতে হবে। বাক্যটির অর্থ: "আমার ডাক্তার জানতেন যে আমি একসময় সেরে উঠব এবং আগে যে ধরনের কাজ করতাম, তা-ই করব।"
 
-   had + been + verb-ing → "had been doing"
+   এখানে দুটি অতীত আছে:
 
-   So the corrected sentence is: "...and do the kind of work **I had been doing** before."
+   - একটি অতীত: *My doctor knew* (ডাক্তার জানতেন)।
+   - তারও আগের অতীত: অসুস্থ হওয়ার আগে আমি কাজ করতাম।
 
-   (The question text is printed in a confusing way: the quoted words "I would be doing" are the part to be replaced, and "kind of work" should be "the kind of work".)
+   ![সময়রেখা: আগে কাজ চলছিল, পরে ডাক্তার জানতেন, সবশেষে এখন](images/english-had-been-doing-timeline-0091.svg)
+   *সবুজ অংশটি দেখুন: কাজটি চলেছে অতীতের একটি বিন্দুর আগে।*
 
-   **Why the other options are wrong**
+   অতীতের কোনো সময়ের **আগে** কোনো কাজ কিছুকাল ধরে চললে **past perfect continuous** বসে। গঠন: *had + been + verb-ing*।
 
-   - (a) would have been doing: this is a conditional form for an imagined past action ("If I had stayed, I would have been doing..."). Nothing here is imaginary.
-   - (b) would have done: also a conditional form for an unreal past.
-   - (c) had been done: this is passive ("the work had been done by someone"). "I" is the doer, so the active voice is needed.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: *knew* বলছে, মূল সময়টা অতীত।
+   - ধাপ ২: শেষের *before* বলছে, কাজটি তারও আগের।
+   - ধাপ ৩: কাজটি এক মুহূর্তের নয়, নিয়মিত চলত। তাই চলমান রূপ লাগবে।
+   - ধাপ ৪: *do* থেকে পাই *had been doing*। বাক্য: *... do the kind of work I had been doing before.*
 
-   | Tense | Form | Use |
-   |---|---|---|
-   | Past continuous | was/were + -ing | an action in progress at a past moment |
-   | Past perfect | had + V3 | an action finished before another past action |
-   | Past perfect continuous | had been + -ing | an action that continued for a time before another past action |
-   | Future in the past | would + verb | a future seen from a past point ("knew I would recover") |
+   প্রশ্নে *kind of work* ছাপা আছে; শুদ্ধ হলো *the kind of work*।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *would have been doing* মানে "করতে থাকতাম (যদি এমন হতো)"। এটি কল্পিত অতীত, কিন্তু কাজটি সত্যিই করা হতো।
+   - (b) *would have done* মানে "করতাম (কিন্তু করা হয়নি)"। এটিও কল্পিত।
+   - (c) *had been done* হলো passive, মানে "করা হয়েছিল"। এখানে *I* নিজেই কাজ করে, তাই active লাগবে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - *was/were + -ing*: অতীতের ঠিক ওই মুহূর্তে চলছিল।
+   - *had + V3*: অতীতের আরেকটি কাজের আগেই শেষ।
+   - *had been + -ing*: অতীতের আরেকটি সময়ের আগে কিছুকাল ধরে চলছিল।
+   - *know, be*-এর মতো state verb-এ সাধারণত *had known, had been* হয়, *had been knowing* নয়।
 
    </blockquote>
    </details>
@@ -3955,27 +3986,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: *rather have*.** The idiom is *would rather ... than*, and to talk about a past choice it takes *have + past participle*: *I would **rather have** left the job than (stayed on and suffered).*
+   **সঠিক উত্তর: rather have।** পুরো অংশটি হয় *I would rather have left the job than ...*, মানে "বরং চাকরিটা ছেড়ে দেওয়াই আমার পছন্দ হতো"।
 
-   *Would rather* means "would prefer". It is followed by the **base form** of a verb, and the thing we prefer less comes after **than**:
+   **আগে বেসিকটা বুঝি**
 
-   - Present or future preference: *I would rather walk than take a bus.*
-   - Past preference (often a regret): *I would rather have walked than taken the bus.*
+   প্রশ্নটি অসম্পূর্ণ ছাপা হয়েছে; *than*-এর পরের অংশ নেই, অপশনও নেই। তবু দুটি শব্দ থেকে উত্তর ধরা যায়: *would* আর *than*।
 
-   In this question *left* is already a past participle, so the gap must be filled with **rather have**. Writing only *rather* gives *I would rather left*, which is ungrammatical, because *would rather* cannot be followed directly by a past participle.
+   *Would rather ... than* একটি বাঁধা গঠন। এর অর্থ "ওটার চেয়ে বরং এটা পছন্দ করি"। যেটা বেশি পছন্দ, সেটা আগে বসে; যেটা কম পছন্দ, সেটা *than*-এর পরে।
 
-   **Remember for the exam**
+   সময় অনুযায়ী এর দুটি রূপ:
 
-   | Pattern | Example |
-   |---|---|
-   | would rather + V1 + than + V1 | *I'd rather die than beg.* |
-   | would rather + have + V3 | *I'd rather have stayed at home.* |
-   | would rather + subject + V2 (present wish about another person) | *I'd rather you went now.* |
-   | would rather + subject + had + V3 (past) | *I'd rather you had told me.* |
-   | prefer + -ing + to + -ing | *I prefer walking to driving.* |
-   | prefer + to V1 + rather than + V1 | *I prefer to walk rather than drive.* |
+   - এখন বা ভবিষ্যতের পছন্দ: *would rather + verb-এর মূল রূপ*। *I would rather walk than take a bus.* (বাসে ওঠার চেয়ে বরং হাঁটব)
+   - অতীতের পছন্দ: *would rather have + V3*। *I would rather have walked.* (হেঁটে গেলেই ভালো লাগত, কিন্তু হাঁটা হয়নি)
 
-   - *Had better* + V1 = advice: *You had better go.*
+   V3 মানে verb-এর তৃতীয় রূপ, যেমন *leave, left, left*-এর শেষেরটি।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: *than* আছে, তাই *would*-এর পরে লাগবে **rather**।
+   - ধাপ ২: ফাঁকের পরে আছে *left*। এটি মূল রূপ *leave* নয়, এটি V3।
+   - ধাপ ৩: *would rather*-এর পরে V3 বসাতে হলে মাঝখানে **have** লাগে।
+   - ধাপ ৪: তাই ফাঁকে বসে **rather have**। যেমন: *I would rather have left the job than worked there.*
+
+   শুধু *rather* লিখলে হয় *I would rather left*, যা ভুল।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - *would rather + V1 + than + V1*: *I'd rather die than beg.*
+   - *would rather* + অন্য ব্যক্তি + past রূপ: *I'd rather you went now.* (আমি চাই আপনি এখন যান)
+   - *prefer + -ing + to + -ing*: *I prefer walking to driving.* এখানে *than* নয়, **to** বসে।
+   - *had better + V1* মানে পছন্দ নয়, উপদেশ: *You had better go.* (আপনার যাওয়াই ভালো)
 
    </blockquote>
    </details>
@@ -3993,26 +4033,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: option 3, *watched*.** *Last night* names a finished time in the past, so the verb must be in the **simple past**: *I watched an English movie last night.*
+   **সঠিক উত্তর: (গ) watched।** *Last night* (গত রাতে) একটি শেষ হয়ে যাওয়া সময়, তাই সাধারণ past রূপ বসবে।
 
-   The **simple past** (V2) is used for an action that started and ended at a definite time in the past. Time expressions like *yesterday, last night, last week, ago, in 2010* mark a finished past time. The **present perfect** (*have + V3*) links the past to the present and is **never** used with a finished past time expression.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   বাক্যটির অর্থ: "আমি গত রাতে একটি English সিনেমা দেখেছি।"
 
-   - Option 1, *have watch*: incorrect form; the present perfect needs *have watched*, and even that cannot be used with *last night*.
-   - Option 2, *had watched*: the past perfect is only for an action that happened **before another past action**, and the sentence has no second past action.
-   - Option 4, *have been watching*: the present perfect continuous is for an action continuing up to now, which clashes with *last night*.
+   বাংলায় "দেখেছি" শুনে অনেকে *have watched* ভাবেন। English-এ কিন্তু দেখতে হয়, সময়টা শেষ হয়েছে কি না:
 
-   **Remember for the exam**
+   - **Simple past** (*watched*): নির্দিষ্ট ও শেষ হয়ে যাওয়া সময়ের কাজ। সঙ্গে থাকে *yesterday, last night, ago, in 2010*।
+   - **Present perfect** (*have watched*): অতীতের কাজ, কিন্তু কবে ঘটেছে বলা থাকে না, অথবা সময়টা এখনো চলছে। সঙ্গে থাকে *already, just, ever, today*।
 
-   | Signal words | Tense |
-   |---|---|
-   | yesterday, last night, ago, in 2010 | simple past |
-   | already, yet, just, ever, never, so far | present perfect |
-   | since / for (up to now) | present perfect (continuous) |
-   | before / after another past action | past perfect for the earlier one |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - Wrong: *I have seen him yesterday.* Right: *I saw him yesterday.*
+   - ধাপ ১: সময়ের শব্দ খুঁজি: *last night*।
+   - ধাপ ২: গত রাত কি শেষ? হ্যাঁ। তাই simple past।
+   - ধাপ ৩: *watch* একটি regular verb, তাই *-ed* যোগ করে *watched*।
+   - ফল: *I watched an English movie last night.*
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) *have watch*: গঠনই ভুল, *have*-এর পরে V3 *watched* লাগে। শুদ্ধ করলেও *last night*-এর সঙ্গে present perfect চলে না।
+   - (খ) *had watched*: অতীতের আরেকটি কাজের আগে ঘটলে এটি বসে। এখানে দ্বিতীয় কোনো কাজ নেই।
+   - (ঘ) *have been watching*: মানে "এখন পর্যন্ত দেখে চলেছি"। গত রাতের কাজ এখনো চলছে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ভুল: *I have seen him yesterday.* শুদ্ধ: *I saw him yesterday.*
+   - *last night, last week, two days ago, in 2010*: simple past।
+   - *already, yet, just, ever, never, so far*: সাধারণত present perfect।
+   - *since 2020, for two years* (এখনো চলছে): present perfect বা present perfect continuous।
 
    </blockquote>
    </details>
@@ -4024,26 +4074,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: *had been doing*.** The intended sentence is: *My doctor knew that I would eventually recover and **go back** to the kind of work I **had been doing** before.* The work went on for a period **before** a past moment, so we use the past perfect continuous.
+   **সঠিক উত্তর: had been doing।** অসুস্থ হওয়ার আগে কাজটি নিয়মিত চলছিল, তাই অতীতেরও আগের চলমান কাজ বোঝানো রূপটি বসবে।
 
-   The **past perfect continuous** tense (**had been + V-ing**) shows an action that **continued for some time before another point in the past**. In this sentence the main time is already past (*My doctor knew*), and the work had been going on before the illness, which was even earlier. The word *before* at the end is the signal: it places the work earlier than another past time, and the work was ongoing, not a single event, so *had been doing* fits best. (The question text is garbled: *and to kind of work* should read *and go back to the kind of work I*.)
+   **আগে বেসিকটা বুঝি**
 
-   **Why other forms are wrong here**
+   প্রশ্নের বাক্যে কয়েকটি শব্দ বাদ পড়েছে বা ভুল ছাপা হয়েছে। পুরো বাক্যটি সম্ভবত এমন ছিল:
 
-   - *was doing* (past continuous) shows an action in progress **at** a past moment, not before it.
-   - *have been doing* (present perfect continuous) connects to **now**, but the whole sentence is in the past.
-   - *did* (simple past) would not show the long, continuing nature of the work.
+   *My doctor knew that I would eventually recover and do the kind of work I had been doing before.*
 
-   **Remember for the exam**
+   অর্থ: "ডাক্তার জানতেন, আমি একসময় সেরে উঠব এবং আগে যে ধরনের কাজ করতাম, তা করতে পারব।"
 
-   | Tense | Form | Use |
+   ঘটনাগুলো সময়ের ক্রমে সাজাই:
+
+   | ক্রম | ঘটনা | English রূপ |
    |---|---|---|
-   | Past continuous | was/were + V-ing | in progress at a past moment |
-   | Past perfect | had + V3 | completed before another past action |
-   | Past perfect continuous | had been + V-ing | continued up to/before a past moment |
-   | Present perfect continuous | have/has been + V-ing | started in past, still going on now |
+   | সবার আগে | আমি কাজটি করতাম, অনেক দিন ধরে | *had been doing* |
+   | তার পরে | আমি অসুস্থ, ডাক্তার ভরসা দিচ্ছেন | *knew* |
+   | *knew*-এর পরে | আমি সেরে উঠব | *would recover* |
 
-   - *He had been working there for ten years when he retired.*
+   অতীতের একটি সময়ের আগে যা কিছুকাল ধরে চলেছে, তার জন্য **past perfect continuous**: *had been + verb-ing*।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: *knew* আছে, তাই গল্পের সময় অতীত।
+   - ধাপ ২: ফাঁকের পরে *before* (আগে) আছে। মানে কাজটি *knew*-এরও আগের, তাই *had* লাগবে।
+   - ধাপ ৩: কাজটি দিনের পর দিন চলেছে, তাই *been + doing*।
+   - ফল: **had been doing**।
+
+   **কাছাকাছি রূপগুলো কেন নয়**
+
+   - *was doing*: অতীতের ঠিক ওই মুহূর্তে করছিলাম। কিন্তু তখন আমি অসুস্থ।
+   - *have been doing*: এখনো করে চলেছি। গল্পটা তো অতীতের।
+   - *would have done*: করতাম, কিন্তু করা হয়নি। অথচ কাজটি সত্যিই করা হতো।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - *have/has been + -ing*: অতীতে শুরু, **এখন** পর্যন্ত চলছে।
+   - *had been + -ing*: **অতীতের** একটি সময় পর্যন্ত চলছিল। *He had been working there for ten years when he retired.*
+   - অতীত থেকে দেখা ভবিষ্যৎ বোঝাতে *will* বদলে *would* হয়: *He knew I would recover.*
 
    </blockquote>
    </details>
@@ -4060,21 +4128,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) I were you.** The intended sentence is *If I were you, I would not lose my temper.* In an unreal present condition, *be* becomes *were* for all subjects, including *I*. (The question prints *It* by mistake for *If*.)
+   **সঠিক উত্তর: (a) I were you।** *If I were you* মানে "আমি আপনার জায়গায় হলে"। অবাস্তব কল্পনা বলে *I*-এর সঙ্গেও *were* বসে।
 
-   *If I were you* is the standard way to give advice by imagining yourself in the other person's place. Because this is **unreal** (I am not you, and I never can be), it is a **second conditional**: **If + past form, would + V1**. With the verb *be*, formal and exam English uses **were** for every person: *If I were, if he were, if she were.* This *were* is called the **past subjunctive**. The idiom is *lose one's temper*, so the full form is *lose my temper*.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   প্রশ্নে *It* ছাপা হয়েছে, আসলে হবে *If*। পুরো বাক্য: *If I were you, I would not lose my temper.* অর্থ: "আমি আপনার জায়গায় হলে মেজাজ হারাতাম না।" (*lose one's temper* মানে রেগে যাওয়া।)
 
-   - **(b)** *I was you*: *was* is common in casual speech, but exam grammar requires *were* in this unreal condition.
-   - **(c)** *I am not you*: a present real form does not fit the conditional pattern with *would*.
-   - **(d)** *I am you*: a real present statement, and it does not make sense.
+   আমি কখনোই আপনি হতে পারি না। তাই এটি বাস্তব নয়, কেবল কল্পনা। এখনকার অবাস্তব কল্পনার জন্য English-এ যে গঠন, তার নাম **second conditional**:
 
-   **Remember for the exam**
+   *If + past রূপ, would + verb-এর মূল রূপ*
 
-   - *If I were a bird, I would fly.* / *I wish I were rich.* / *He talks as if he were the boss.*
-   - Inverted form: *Were I you, I would not go.*
-   - Second conditional: *If + V2, would + V1*. Third conditional: *If + had V3, would have + V3*.
+   এখানে past রূপ অতীত কাল বোঝায় না, বোঝায় "এটা সত্যি নয়"। *Be* verb-এর বেলায় এই অবাস্তব রূপটি সব subject-এর সঙ্গে **were**: *if I were, if he were, if she were*।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: দ্বিতীয় অংশে আছে *I would not lose*, অর্থাৎ *would + মূল রূপ*। এটি second conditional।
+   - ধাপ ২: তাই *If*-এর অংশে past রূপ চাই। *am* বাদ।
+   - ধাপ ৩: অবাস্তব কথায় *be* হয় *were*।
+   - ফল: *If I were you*।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) *I was you*: কথ্য English-এ শোনা যায়, কিন্তু পরীক্ষা ও শুদ্ধ লেখায় *were* চাই।
+   - (c) *I am not you*: এটি একটি সত্য কথা। *would*-এর সঙ্গে মানানসই কল্পনা নয়।
+   - (d) *I am you*: present রূপ, অর্থও দাঁড়ায় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - *If I were you* উপদেশ দেওয়ার পরিচিত উপায়।
+   - একই *were* বসে *wish* ও *as if*-এর পরে: *I wish I were rich. He talks as if he were the boss.*
+   - *If* বাদ দিলে *were* আগে আসে: *Were I you, I would not go.*
+   - অতীতের কল্পনা হলে: *If I had been there, I would have helped.*
 
    </blockquote>
    </details>
@@ -4091,27 +4175,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) has.** The real subject is *the price*, which is singular; the phrase *as well as silver* does not make it plural. So: *The price of gold as well as silver **has** risen.*
+   **সঠিক উত্তর: (b) has।** বেড়েছে একটিই জিনিস, *the price* (দাম)। তাই singular verb *has*।
 
-   **Subject-verb agreement** means the verb must agree with its subject in number. When two nouns are linked by **as well as, along with, together with, in addition to, with, besides, like**, the verb agrees with the **first** noun only. These phrases add extra information but do not join the nouns into a plural subject the way *and* does. Here the head of the subject is *price* (singular), not *gold* or *silver*, so the verb is singular. *Risen* is a past participle, so it needs the auxiliary *have/has*; with a singular subject that is **has**.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   বাক্যটির অর্থ: "রুপার মতো সোনার দামও বেড়েছে।" বাক্যের টুকরোগুলো দেখি:
 
-   - **(a)** *is risen*: *rise* is intransitive, so it has no passive; the perfect needs *has*, not *is*.
-   - **(c)** *have*: plural, but the subject is singular.
-   - **(d)** *are*: plural, and *are risen* is also the wrong auxiliary.
-
-   **Remember for the exam**
-
-   | Linking word | Verb agrees with |
+   | অংশ | কাজ |
    |---|---|
-   | X as well as / along with / together with Y | X (first noun) |
-   | X and Y | plural |
-   | either X or Y / neither X nor Y | Y (nearer noun) |
-   | not only X but also Y | Y (nearer noun) |
-   | each / every + noun | singular |
-   | the number of + plural noun | singular |
-   | a number of + plural noun | plural |
+   | *The price* | আসল subject, singular |
+   | *of gold* | কিসের দাম, তা বলে |
+   | *as well as silver* | বাড়তি তথ্য |
+   | *___ risen* | verb |
+
+   Verb সব সময় আসল subject-এর সঙ্গে মেলে, মাঝখানের শব্দের সঙ্গে নয়। *As well as* (এবং সেই সঙ্গে) দুটি noun জুড়ে plural বানায় না; সেই কাজ করে *and*।
+
+   আর *risen* হলো *rise* (বাড়া)-র তৃতীয় রূপ: *rise, rose, risen*। এই রূপের আগে *has* বা *have* বসে "বেড়েছে" বোঝায়। এর নাম present perfect।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: মাঝের অংশ ঢেকে পড়ি: *The price ___ risen*।
+   - ধাপ ২: *risen*-এর আগে চাই *has* অথবা *have*।
+   - ধাপ ৩: *The price* singular, তাই **has**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *is*: সংখ্যা মেলে, কিন্তু আধুনিক English-এ দাম বাড়ার কথায় *is risen* বলা হয় না।
+   - (c) *have*: plural subject-এর জন্য। *Prices have risen* হলে ঠিক হতো।
+   - (d) *are*: plural, আবার *are risen* গঠনও ঠিক নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - *as well as, with, along with, together with* দেখলে পরের noun ঢেকে দিন, তারপর verb বাছুন।
+   - *Rahim and Karim are friends* (plural), কিন্তু *Rahim, as well as Karim, is present* (singular)।
+   - *not only A but also B*: verb মেলে B-এর সঙ্গে।
+   - *rise* (নিজে বাড়ে): *rise, rose, risen*। *raise* (কেউ বাড়ায়): *raise, raised, raised*।
 
    </blockquote>
    </details>
@@ -4128,27 +4226,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) has been working.** *For the last two weeks* describes an action that started in the past and is still going on now, so we use the present perfect continuous.
+   **সঠিক উত্তর: (b) has been working।** কাজটি দুই সপ্তাহ আগে শুরু হয়ে এখনো চলছে, তাই *has been + -ing*।
 
-   The **present perfect continuous** tense (**has/have been + V-ing**) shows an action that **began in the past and continues up to the present**, often with a stress on how long it has lasted. Time phrases like *for the last two weeks, for three hours, since Monday, all day, lately* are clear signals. *Shariful* is third person singular, so the auxiliary is *has*.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   বাক্যটির অর্থ: "শরিফুল গত দুই সপ্তাহ ধরে overtime (নির্ধারিত সময়ের বাইরে বাড়তি কাজ) করছে।"
 
-   - **(a)** *is working*: the present continuous shows an action happening now, but it cannot be used with a duration from the past (*for the last two weeks*).
-   - **(c)** *is being working*: not a possible English verb form.
-   - **(d)** *does*: the present simple is for habits and facts, and *does overtime* would not fit a duration up to now.
+   বাংলায় "করছে" বললেই চলে, কিন্তু English-এ "কত দিন ধরে" বলা থাকলে সাধারণ *is working* চলে না। তখন লাগে **present perfect continuous**: *has/have + been + verb-ing*। এর মানে, কাজ অতীতে শুরু হয়েছে এবং এখন পর্যন্ত চলছে।
 
-   **Remember for the exam**
+   ![সময়রেখা: দুই সপ্তাহ আগে শুরু, এখন পর্যন্ত has been working](images/english-has-been-working-timeline-0097.svg)
+   *কমলা দাগটি দেখুন: শুরু থেকে এখন পর্যন্ত একটানা।*
 
-   | Signal | Tense | Example |
-   |---|---|---|
-   | for / since (up to now), ongoing | present perfect continuous | *He has been working since 9 am.* |
-   | for / since (up to now), state verb | present perfect | *I have known him for years.* (not *have been knowing*) |
-   | for / since (before a past time) | past perfect continuous | *He had been working for hours when I came.* |
-   | now, at the moment | present continuous | *He is working now.* |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **since** + a point in time (*since 2020*); **for** + a length of time (*for two weeks*).
-   - State verbs (*know, like, own, believe*) do not normally take continuous forms.
+   - ধাপ ১: সংকেত খুঁজি: *for the last two weeks* (গত দুই সপ্তাহ **ধরে**)।
+   - ধাপ ২: শুরু অতীতে, চলছে এখনো। তাই *has/have been working*।
+   - ধাপ ৩: *Shariful* একজন (he), তাই *have* নয়, **has**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *is working*: মানে "এখন কাজ করছে"। *Now* থাকলে ঠিক হতো, "দুই সপ্তাহ ধরে" বোঝাতে পারে না।
+   - (c) *is being working*: এমন কোনো গঠন English-এ নেই।
+   - (d) *does*: অভ্যাস বোঝায়, যেমন *He does overtime every Friday.* সময়ের দৈর্ঘ্যের সঙ্গে মেলে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **for** + কত সময়: *for two weeks, for three hours*।
+   - **since** + কখন থেকে: *since Monday, since 2020*।
+   - *know, like, believe*-এর মতো state verb সাধারণত *-ing* নেয় না: *I have known him for years.*
+   - অতীতের কোনো সময় পর্যন্ত চললে *had been*: *He had been working for hours when I came.*
 
    </blockquote>
    </details>
@@ -4165,25 +4271,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) has not taken.** The phrase *so far* means "from some point in the past up to now", and an action in a time period that is still open takes the **present perfect** (*has/have + past participle*).
+   **সঠিক উত্তর: (c) has not taken।** *So far* মানে "এখন পর্যন্ত", আর অতীত থেকে এখন পর্যন্ত সময়ের কথায় present perfect বসে।
 
-   The company built the cold storage in the past, and the clearance is still missing **now**. The time window is not closed yet — the clearance may still come. English shows this "past up to now" link with the present perfect: *the company **has not taken** the clearance so far.*
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
+   বাক্যটির অর্থ: "Big Ship Ltd. কৃষিপণ্য সংরক্ষণের জন্য রাজশাহীতে একটি হিমাগার (cold storage) বানিয়েছে, কিন্তু এখন পর্যন্ত কোম্পানিটি কৃষি মন্ত্রণালয়ের ছাড়পত্র (clearance) নেয়নি।"
 
-   - **(a) will take** — future tense; *so far* looks back to now, not forward.
-   - **(b) never takes** — simple present for a habit; there is no repeated habit here.
-   - **(d) would not take** — a conditional or past-of-will form; nothing here is hypothetical.
+   লম্বা বাক্য দেখে ঘাবড়াবেন না। উত্তর ঠিক করে দেয় শুধু দুটি শব্দ: *so far*।
 
-   **Remember for the exam:**
+   **Present perfect** (*has/have + V3*) অতীতকে বর্তমানের সঙ্গে জোড়ে। যে সময়ের হিসাব অতীতে শুরু হয়ে এখনো শেষ হয়নি, সেখানে এটি বসে। ছাড়পত্র আজও নেওয়া হয়নি, পরে নেওয়া হতে পারে। অর্থাৎ সময়টা এখনো খোলা।
 
-   | Time word | Tense it usually takes | Example |
-   |---|---|---|
-   | so far, up to now, until now | present perfect | We *have had* no reply so far. |
-   | yet (in negatives/questions) | present perfect | *Have* you *finished* yet? |
-   | already, just, ever, never | present perfect | She *has* already *left*. |
-   | since / for + up to now | present perfect (continuous) | I *have lived* here since 2015. |
-   | yesterday, last year, ago | simple past (never present perfect) | He *left* two days ago. |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: সংকেত *so far*, তাই present perfect।
+   - ধাপ ২: *but* (কিন্তু) বলছে, উল্টো খবর আসছে। তাই না-বোধক: *not*।
+   - ধাপ ৩: *the company* একটি প্রতিষ্ঠান, singular, তাই *has*।
+   - ধাপ ৪: *take*-এর V3 হলো *taken*। ফল: **has not taken**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *will take*: ভবিষ্যতের কথা। *So far* তাকায় পেছন থেকে এখন পর্যন্ত।
+   - (b) *never takes*: "কখনো নেয় না", মানে অভ্যাস। এখানে একটি নির্দিষ্ট ছাড়পত্রের কথা।
+   - (d) *would not take*: "নিত না" বা "নিতে রাজি হতো না"। এখন পর্যন্ত কী হয়েছে, তা জানায় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - *so far, up to now, until now*: তিনটির মানেই "এখন পর্যন্ত", সঙ্গে present perfect।
+   - *yet* বসে প্রশ্ন ও না-বোধক বাক্যে: *Have you finished yet?*
+   - *already, just* বসে সাধারণত *have*-এর পরে: *She has already left.*
+   - *yesterday, last year, ago* থাকলে present perfect নয়, simple past।
 
    </blockquote>
    </details>
@@ -4200,28 +4316,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) will be estimated.** The time phrase *by the end of this month* points to the **future**, and the cost does not estimate itself — someone estimates it — so we need a **future passive**: *will be + past participle*.
+   **সঠিক উত্তর: (d) will be estimated।** কাজটি ভবিষ্যতের, আর খরচ নিজে হিসাব করে না, তার হিসাব **করা হয়**। তাই future passive।
 
-   A **passive** sentence puts the thing that receives the action in the subject position. Here the subject is *the cost of the maintenance*, and the doer (the engineers) is not mentioned. In the future, the passive form is *will be + V3*: *the cost **will be estimated***.
+   **আগে বেসিকটা বুঝি**
 
-   Strictly, *by + a future time* asks for the **future perfect passive** — *will have been estimated* — which means "finished before that point". That form is not among the options, so (d) is the closest correct choice.
+   বাক্যটির অর্থ: "আমরা আশা করি, এই মাসের শেষ নাগাদ tower-টির রক্ষণাবেক্ষণের খরচ হিসাব করা হবে।" *Estimate* মানে আনুমানিক হিসাব করা।
 
-   **Why the other options are wrong:**
+   দুটি জিনিস আলাদা করে ভাবতে হবে:
 
-   - **(a) would have been estimated** — a conditional form for an unreal past; it does not fit a present hope about the future.
-   - **(b) would estimate** — active voice, and the cost cannot estimate anything.
-   - **(c) has been estimated** — present perfect; it speaks about up to now, not about the end of this month.
+   - **কে করে?** Subject নিজে কাজ করলে **active**: *Engineers will estimate the cost.* Subject-এর ওপর কাজ হলে **passive**: *The cost will be estimated.* Passive-এ সব সময় *be*-এর কোনো রূপ + V3 থাকে।
+   - **কখন?** *By the end of this month* মানে "এই মাসের শেষ নাগাদ", অর্থাৎ সামনে।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Subject হলো *the cost*। খরচ নিজে হিসাব করতে পারে না, তাই passive।
+   - ধাপ ২: সময় ভবিষ্যৎ, তাই *will*।
+   - ধাপ ৩: দুটি মিলিয়ে *will + be + estimated*।
+
+   একটু খেয়াল করুন: *by* + ভবিষ্যতের সময় থাকলে সবচেয়ে মানানসই হলো future perfect, অর্থাৎ *will have been estimated* (তার আগেই হিসাব হয়ে যাবে)। সেটি অপশনে নেই। যা আছে, তার মধ্যে (d)-ই একমাত্র ভবিষ্যতের passive।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *would have been estimated*: "হিসাব করা হতো (কিন্তু হয়নি)"। এটি অতীতের কল্পনা, সামনের আশা নয়।
+   - (b) *would estimate*: active। এতে মনে হয় খরচ নিজেই হিসাব করছে।
+   - (c) *has been estimated*: "হিসাব করা হয়েছে"। এখন পর্যন্ত বোঝায়, মাসের শেষ নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
 
    | Tense | Active | Passive |
    |---|---|---|
    | Simple future | will estimate | will be estimated |
-   | Future perfect | will have estimated | will have been estimated |
    | Present perfect | has estimated | has been estimated |
-   | Conditional perfect | would have estimated | would have been estimated |
+   | Future perfect | will have estimated | will have been estimated |
 
-   - *by + future time* (by tomorrow, by next week) is the usual signal for the future perfect.
+   - *by next week, by 2030* দেখলে আগে future perfect খুঁজুন: *I will have moved by the end of this month.*
+   - কাজ কে করেছে তা অজানা বা অদরকারি হলে passive ব্যবহার হয়।
 
    </blockquote>
    </details>
@@ -4238,22 +4367,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) singing.** The verb *mind* is always followed by a **gerund** (the *-ing* form of a verb used as a noun), so the polite request is *Would you mind **singing** a folk song?*
+   **সঠিক উত্তর: (খ) singing।** *Mind*-এর পরে verb এলে তা *-ing* রূপে বসে।
 
-   *Would you mind ...?* is a polite way to ask someone to do something. The word *mind* here means "object to". It belongs to a group of verbs that take an *-ing* form, never a *to*-infinitive, after them. So we say *Would you mind singing*, not *mind to sing*.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
+   বাক্যটির অর্থ: "একটি লোকগান গাইবেন কি?" এটি ভদ্র অনুরোধ।
 
-   - **(ক) for** — a preposition; *mind for a song* is not a pattern.
-   - **(গ) to sing** — *mind* does not take a *to*-infinitive.
-   - **(ঘ) sing** — a bare verb cannot follow *mind*.
+   *Mind* শব্দটির noun হিসেবে অর্থ "মন", কিন্তু এখানে এটি verb, অর্থ "আপত্তি করা"। তাই *Would you mind singing?* মানে আক্ষরিকভাবে "গান গাইতে আপনার কি আপত্তি আছে?"
 
-   **Remember for the exam:**
+   আপত্তি থাকে কোনো **কাজে**। আর কাজের নাম বোঝাতে verb-এর সঙ্গে *-ing* যোগ হয়: *sing* (গাওয়া) থেকে *singing* (গান গাওয়ার কাজ)। এই noun-এর মতো রূপটির নাম **gerund**।
 
-   - Verbs followed by a gerund: *mind, enjoy, avoid, finish, deny, admit, consider, suggest, practise, keep, miss, risk, can't help, look forward to*.
-   - Verbs followed by a *to*-infinitive: *want, decide, hope, agree, refuse, promise, plan*.
-   - *Would you mind my/me opening the window?* — a pronoun can come before the gerund when someone else does the action.
-   - Answer *No, not at all* means "I don't object" (= yes, go ahead).
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: ফাঁকের আগের verb *mind*।
+   - ধাপ ২: *mind* যে দলের verb, তার পরে gerund বসে, *to* + verb বসে না।
+   - ধাপ ৩: *sing*-এর gerund *singing*। বাক্য: *Would you mind singing a folk song?*
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) *for*: একটি preposition। *mind for a song* এভাবে বলা হয় না, আর গাওয়ার কথাটাও থাকে না।
+   - (গ) *to sing*: সবচেয়ে বড় ফাঁদ। *Would you like to sing?* ঠিক, কিন্তু *mind*-এর পরে *to* নয়।
+   - (ঘ) *sing*: মূল রূপ। *Could you sing?* ঠিক, *mind*-এর পরে নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - পরে **-ing** নেয়: *mind, enjoy, avoid, finish, admit, consider, suggest, practise, miss*।
+   - পরে **to + verb** নেয়: *want, decide, hope, agree, refuse, promise, plan*।
+   - উত্তরে সাবধান: *No, of course not* মানে "আপত্তি নেই", অর্থাৎ রাজি।
+   - *Would you mind if I opened the window?* নিজে কিছু করার অনুমতি চাওয়া।
 
    </blockquote>
    </details>
@@ -4270,28 +4411,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) could help.** The *if*-clause uses the **past simple** (*If I had another pen*) for an unreal present situation, so this is a **second conditional**, and the main clause takes *would/could/might + base verb*.
+   **সঠিক উত্তর: (গ) could help।** *If I had* এখনকার একটি কল্পনা, তাই পরের অংশে *could* + verb-এর মূল রূপ।
 
-   A **conditional** sentence has two parts: the *if*-clause (the condition) and the main clause (the result). In the **second conditional**, the speaker imagines something that is not true now — here, the speaker does not have another pen. The pattern is:
+   **আগে বেসিকটা বুঝি**
 
-   *If + past simple, ... would/could/might + base verb.*
+   বাক্যটির অর্থ: "আমার আরেকটা কলম থাকলে আমি আপনাকে সাহায্য করতে পারতাম।" বাস্তবে এখন আমার কাছে আরেকটা কলম নেই।
 
-   So: *If I had another pen, I **could help** you.* *Could* adds the idea of ability ("I would be able to help").
+   *If* দিয়ে শর্তের বাক্যে দুটি অংশ থাকে: শর্ত আর ফল। **এখনকার** অবাস্তব শর্তের গঠনের নাম **second conditional**:
 
-   **Why the other options are wrong:**
+   | শর্ত | ফল |
+   |---|---|
+   | If + past simple | would / could / might + V1 |
+   | *If I had another pen,* | *I could help you.* |
 
-   - **(ক) would have helped you** — *would have + V3* belongs to the third conditional (unreal past), which needs *If I had had ...*. It also repeats *you*.
-   - **(খ) might have helped** — again a third-conditional form; it does not match a past simple *if*-clause.
-   - **(ঘ) should help** — *should* gives advice or duty, not an imagined result.
+   V1 মানে verb-এর মূল রূপ। এখানে *had* দেখতে অতীত, কিন্তু বোঝায় "এখন নেই"।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Type | If-clause | Main clause | Meaning |
-   |---|---|---|---|
-   | Zero | present simple | present simple | general truth |
-   | First | present simple | will + base verb | real future |
-   | Second | past simple | would/could/might + base verb | unreal present |
-   | Third | past perfect | would/could/might have + V3 | unreal past |
+   - ধাপ ১: *If*-এর অংশে শুধু *had*, *had had* নয়। তাই past simple, অর্থাৎ second conditional।
+   - ধাপ ২: ফলের অংশে চাই *would/could/might + V1*।
+   - ধাপ ৩: অপশনে মেলে *could help*। *Could* দেয় "পারতাম" অর্থ।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) *would have helped you*: অতীতের কল্পনা। তার জন্য শর্তে লাগত *If I had had another pen*। আবার *you* দুবার হয়ে যায়।
+   - (খ) *might have helped*: এটিও *have + V3*, মানে অতীতের কল্পনা।
+   - (ঘ) *should help*: "সাহায্য করা উচিত"। উপদেশ বা কর্তব্য বোঝায়, কল্পিত ফল নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - First (সত্যি হতে পারে): *If I have a pen, I will help you.*
+   - Second (এখন সত্যি নয়): *If I had a pen, I would help you.*
+   - Third (অতীতে ঘটেনি): *If I had had a pen, I would have helped you.*
+   - শর্টকাট: শর্তে **V2** হলে ফলে *would + V1*; শর্তে **had + V3** হলে ফলে *would have + V3*।
+   - শর্তে মূল verb-টাই *had* হলে V2 আর V3 গুলিয়ে ফেলবেন না: *had a pen* (V2), *had had a pen* (had + V3)।
 
    </blockquote>
    </details>
@@ -4308,23 +4461,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) had seen.** The word *before* shows an action that happened at an earlier time, and of the given options only the **past perfect** (*had + past participle*) describes an earlier completed experience.
+   **সঠিক উত্তর: (b) had seen।** *Before* আগের একটি দেখার কথা বলছে, আর চারটি অপশনের মধ্যে কেবল *had seen* সত্যিকারের আগের ঘটনা বোঝায়।
 
-   The **past perfect** shows an action that was completed before another point in the past. The question asks the person to confirm an earlier experience: had they really seen the killer at some time *before* (for example, before the crime or before today's line-up)? *Had seen* expresses that completed earlier sighting.
+   **আগে বেসিকটা বুঝি**
 
-   Note: because the main clause *Are you sure* is in the present tense, the most natural modern form would be the **present perfect** — *Are you sure that you **have seen** the killer before?* That form is not printed, so the exam key takes *had seen*.
+   বাক্যটির অর্থ: "আপনি কি নিশ্চিত যে খুনিকে আগে দেখেছিলেন?"
 
-   **Why the other options are wrong:**
+   *Had + V3* গঠনের নাম **past perfect**। এটি অতীতের একটি সময়েরও **আগে** ঘটে যাওয়া কাজ বোঝায়। *See*-এর তিন রূপ *see, saw, seen*, তাই V3 হলো *seen*।
 
-   - **(a) will have seen** — future perfect; it talks about a time in the future, which clashes with *before*.
-   - **(c) would have seen** — a conditional form for an imagined past; nothing here is hypothetical.
-   - **(d) must have seen** — *must have* is a guess or deduction ("surely you saw him"); it contradicts *Are you sure*, which asks for a fact, not a guess.
+   ধরুন, ঘটনার দিন সাক্ষী একজনকে দেখল। প্রশ্ন হলো, তারও আগে কি তাকে দেখেছিল? এই "তারও আগে" বোঝায় *had seen*।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - Past perfect = *had + V3*; it marks the **earlier** of two past events: *When I arrived, the train **had left**.*
-   - Present perfect = *has/have + V3*; it is used for experience up to now: *I **have seen** this film before.*
-   - *must have + V3* = a strong guess about the past; *could have + V3* = a past possibility; *should have + V3* = a past duty not done.
+   - ধাপ ১: *before* আছে, তাই দেখার কাজ আগেই শেষ। ভবিষ্যতের রূপ বাদ।
+   - ধাপ ২: *Are you sure* জানতে চায় ঘটনা সত্যি কি না। তাই কল্পনা বা অনুমানের রূপও বাদ।
+   - ধাপ ৩: থাকে **had seen**।
+
+   **একটি কথা জেনে রাখুন:** মূল অংশ *Are you sure* present tense-এ। তাই আর কোনো প্রসঙ্গ না থাকলে সবচেয়ে স্বাভাবিক হতো *have seen*: *Are you sure that you have seen the killer before?* সেটি অপশনে নেই বলে (b)-ই সবচেয়ে মানানসই উত্তর।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *will have seen*: ভবিষ্যতের কোনো সময়ের মধ্যে দেখে ফেলা। *Before*-এর সঙ্গে মেলে না।
+   - (c) *would have seen*: "দেখতাম (যদি এমন হতো)"। এটি কল্পনা।
+   - (d) *must have seen*: "নিশ্চয়ই দেখেছেন"। এটি বক্তার জোরালো অনুমান, অথচ প্রশ্নটি তথ্য যাচাই করছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - দুটি অতীত কাজের মধ্যে **আগেরটি** *had + V3*: *When I arrived, the train had left.*
+   - এখন পর্যন্ত অভিজ্ঞতা: *have/has + V3*। *I have seen this film before.*
+   - *must have + V3*: নিশ্চয়ই হয়েছে। *could have + V3*: হতে পারত। *should have + V3*: করা উচিত ছিল।
 
    </blockquote>
    </details>
@@ -4341,26 +4506,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) to speak.** The pattern **too + adjective + to-infinitive** means the feeling was so strong that the action was impossible: *The children were too flabbergasted **to speak**.*
+   **সঠিক উত্তর: (c) to speak।** *Too + adjective + to + verb* মানে "এতই ... যে কাজটি করতে পারে না"।
 
-   *Flabbergasted* means extremely surprised or shocked. The adverb *too* means "more than enough" and always suggests a negative result. When it comes before an adjective, the result is given with a *to*-infinitive. So the sentence means: the children were so shocked that they could not speak.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
+   *Flabbergasted* মানে ভীষণ অবাক, একেবারে হতবাক। বাক্যটির অর্থ: "শিশুরা এতই হতবাক হয়েছিল যে কথা বলতে পারেনি।"
 
-   - **(a) so they could not speak** — *too* is never followed by *so ... that*-type clauses; that is the *so ... that* pattern (*so flabbergasted that they could not speak*).
-   - **(b) that they started speaking** — wrong pattern, and the meaning is the opposite of what *too* suggests.
-   - **(d) to stop speaking** — the grammar fits, but the meaning is illogical: shock stops speech, it does not make people unable to stop speaking.
+   *Too* আর *very* এক নয়:
 
-   **Remember for the exam:**
+   - *very tired*: খুব ক্লান্ত (শুধু তথ্য)।
+   - *too tired*: অতিরিক্ত ক্লান্ত (একটা সমস্যা হচ্ছে)।
 
-   | Pattern | Meaning | Example |
-   |---|---|---|
-   | too + adj + to + verb | so ... that ... not (negative result) | He is too weak to walk. |
-   | so + adj + that + clause | result clause | He is so weak that he cannot walk. |
-   | adj + enough + to + verb | sufficient for (positive result) | He is strong enough to walk. |
-   | too + adj + for + person + to + verb | different doer | The box is too heavy for me to lift. |
+   সমস্যাটা কোন কাজে, তা বলতে পরে বসে *to* + verb: *too tired to walk* (এত ক্লান্ত যে হাঁটতে পারে না)। বাক্যে *not* নেই, তবু অর্থ না-বোধক।
 
-   - Transformation questions often ask to change *too ... to* into *so ... that ... not*.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: *too* + adjective (*flabbergasted*) পেলাম। পরে চাই *to* + verb। থাকে (c) ও (d)।
+   - ধাপ ২: হতবাক হলে মানুষ কী পারে না? **কথা বলতে**।
+   - ধাপ ৩: তাই *to speak*। একই কথা অন্যভাবে: *The children were so flabbergasted that they could not speak.*
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *so they could not speak*: অর্থ কাছাকাছি, কিন্তু *too*-এর সঙ্গে এই গঠন চলে না। না-বোধক অর্থটা *too*-এর ভেতরেই আছে।
+   - (b) *that they started speaking*: *that* বসে *so*-এর সঙ্গে, *too*-এর সঙ্গে নয়। অর্থও উল্টো।
+   - (d) *to stop speaking*: গঠন ঠিক, কিন্তু অর্থ হয় "এত হতবাক যে কথা থামাতে পারেনি", যা মানায় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - *too + adjective + to + V1* = *so + adjective + that + subject + cannot/could not + V1*।
+   - বদলানোর উদাহরণ: *He is too weak to walk.* = *He is so weak that he cannot walk.*
+   - হ্যাঁ-বোধক হলে *enough*, আর তা বসে adjective-এর **পরে**: *He is strong enough to walk.*
+   - কাজ অন্য কেউ করলে *for*: *The box is too heavy for me to lift.*
 
    </blockquote>
    </details>
@@ -4377,22 +4553,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) would like to.** *Would like to* is the standard **polite** way to say what you want: *Good morning, (I) **would like to** see the manager, please.*
+   **সঠিক উত্তর: (d) would like to।** ভদ্রভাবে "আমি চাই" বলতে *would like to* ব্যবহার হয়।
 
-   *Would like* is a softer, more polite form of *want*. When we speak to a receptionist or a stranger, *I want to see the manager* can sound rude, so English uses *I would like to* (short form *I'd like to*). It is always followed by a *to*-infinitive. The printed sentence leaves out the subject *I*, but option (d) is clearly the intended polite request.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
+   পরিস্থিতিটা ভাবুন: আপনি একটি অফিসে গিয়ে সামনের ডেস্কে বলছেন, "শুভ সকাল, আমি একটু ম্যানেজারের সঙ্গে দেখা করতে চাই।" এখানে *see* মানে দেখা করা।
 
-   - **(a) am interested to** — *interested* normally takes *in + -ing* (*interested in seeing*), and it does not make a polite request.
-   - **(b) wish I can** — after *wish* we need a past form (*I wish I could*), and *wish* expresses an unreal wish, not a request.
-   - **(c) like to** — *I like to see* means "I enjoy seeing" as a habit; it is not a request for now.
+   সরাসরি *I want to see the manager* বললে কথাটা রুক্ষ শোনায়। তাই *want*-এর ভদ্র রূপ হলো *would like*। অর্থ একই, সুর নরম। এর পরে বসে *to* + verb।
 
-   **Remember for the exam:**
+   *Like* আর *would like* কিন্তু এক নয়:
 
-   - *I would like + to-infinitive* = polite "I want": *I'd like to book a table.*
-   - *Would you like + to-infinitive / noun?* = polite offer: *Would you like some tea?*
-   - *I like + -ing / to* = general enjoyment: *I like reading.*
-   - *Would you mind + -ing?* = polite request for someone else to do something.
+   - *I like to read.* = পড়তে আমার ভালো লাগে (সাধারণ পছন্দ)।
+   - *I would like to read.* = আমি (এখন) পড়তে চাই (ইচ্ছা বা অনুরোধ)।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: *Good morning* আর *please* দেখে বোঝা যায়, এটি ভদ্র অনুরোধ।
+   - ধাপ ২: ইচ্ছাটা এখনকার: ম্যানেজারের সঙ্গে দেখা করা।
+   - ধাপ ৩: ফাঁকের পরে আছে *see*, তাই *to* দিয়ে শেষ হওয়া রূপ চাই: **would like to**।
+
+   ছাপা বাক্যে subject *I* নেই। পুরো বাক্য: *Good morning, I would like to see the manager, please.*
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *am interested to*: "আগ্রহী"। সাধারণত *interested in seeing* বলা হয়, আর এটি অনুরোধও নয়।
+   - (b) *wish I can*: *wish*-এর পরে *can* বসে না, *could* বসে। *I wish I could* মানে "যদি পারতাম", অর্থাৎ পারছি না।
+   - (c) *like to*: "দেখা করতে ভালো লাগে", অভ্যাস বা পছন্দ। এখনকার অনুরোধ নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ছোট রূপ: *I'd like to* = *I would like to*।
+   - কাউকে কিছু সাধতে: *Would you like some tea?*
+   - *would like* + *to* + verb, কিন্তু *would you mind* + *-ing*।
+   - *wish* + *could*: *I wish I could help.*
 
    </blockquote>
    </details>
@@ -4409,22 +4602,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) have you had.** The word *yet* in a question asks whether something has happened **up to now**, so the question needs the **present perfect**: ***Have you had** your lunch yet?*
+   **সঠিক উত্তর: (c) have you had।** প্রশ্নের শেষের *yet* জানতে চায় "এখন পর্যন্ত হয়েছে কি", তাই present perfect: *Have you had your lunch yet?*
 
-   The **present perfect** (*have/has + past participle*) links the past to the present. The speaker sees that the listener has been working since morning and wants to know if lunch has happened at any time before now. In a question, the auxiliary *have* comes before the subject: *Have you had ...?* Here *had* is the past participle of the main verb *have* (meaning "eat").
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
+   কথাটির অর্থ: "আপনি সকাল থেকে কাজ করছেন। দুপুরের খাবার কি খেয়েছেন?"
 
-   - **(a) do you have** — simple present; it asks about a habit or possession, and it does not go with *yet*.
-   - **(b) have you** — incomplete; there is no main verb, so it is not a full present perfect question.
-   - **(d) did you have** — simple past; it is correct only with a finished time (*Did you have lunch at one?*), not with *yet* in British English.
+   প্রশ্নে *(You have)* দিয়ে বোঝানো হয়েছে, *you* ও *have* ব্যবহার করে ঠিক রূপটি বানাতে হবে।
 
-   **Remember for the exam:**
+   *Have* শব্দের দুটি কাজ আছে, এখানেই গোলমাল লাগে:
 
-   - *yet* — questions and negatives, end of sentence: *Have you finished yet? I haven't finished yet.*
-   - *already* — positive sentences, before the main verb: *I have already eaten.*
-   - *still* — the action continues: *I still haven't eaten.*
-   - *have had* = *have* (auxiliary) + *had* (past participle of *have*): *She has had a cold for a week.*
+   - **মূল verb:** *have lunch* = দুপুরের খাবার খাওয়া। এর তিন রূপ *have, had, had*।
+   - **সহায়ক verb:** present perfect বানায়: *have + V3*।
+
+   তাই "খেয়েছেন" = *have* (সহায়ক) + *had* (মূল verb-এর V3) = *have had*।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: সংকেত *yet*। প্রশ্নে এর মানে "ইতিমধ্যে, এখন পর্যন্ত"।
+   - ধাপ ২: তাই present perfect: *You have had your lunch.*
+   - ধাপ ৩: প্রশ্ন করতে সহায়ক *have* সামনে আনি: ***Have you had** your lunch yet?*
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *do you have*: "আপনার কাছে কি আছে" বা "আপনি কি খান" (অভ্যাস)। *Yet*-এর সঙ্গে মেলে না।
+   - (b) *have you*: মূল verb নেই, বাক্য অসম্পূর্ণ।
+   - (d) *did you have*: simple past। নির্দিষ্ট সময় থাকলে ঠিক হতো: *Did you have lunch at one?* কথ্য American English-এ *yet*-এর সঙ্গে *did* শোনা যায়, তবে পরীক্ষায় *yet* মানে present perfect।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - *yet*: প্রশ্নে ও না-বোধক বাক্যে, সাধারণত শেষে। *I haven't finished yet.*
+   - *already*: সাধারণত হ্যাঁ-বোধক বাক্যে। *I have already eaten.*
+   - *since morning*-এর সঙ্গে *have been working*: সকাল থেকে এখনো চলছে।
+   - *have had, has had, had had* তিনটিই শুদ্ধ রূপ।
 
    </blockquote>
    </details>
@@ -4441,30 +4651,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) if I had known you.** The main clause *I would have made sure* is a **third conditional** result, so the *if*-clause must be in the **past perfect**: *... **if I had known you** were coming.*
+   **সঠিক উত্তর: (c) if I had known you।** ফলের অংশে *would have made* আছে, তাই শর্তের অংশে *had + V3* লাগবে।
 
-   The **third conditional** imagines a different past. The speaker did not know the guests were coming, so Rana was not there. The pattern is:
+   **আগে বেসিকটা বুঝি**
 
-   *If + past perfect (had + V3), ... would have + V3.*
+   পুরো বাক্য: *I would have made sure Rana was here if I had known you were coming.* অর্থ: "আপনারা আসছেন জানলে আমি রানাকে এখানে রাখার ব্যবস্থা করতাম।"
 
-   So: *I would have made sure Rana was here **if I had known** you were coming.* The two clauses can come in either order.
+   বাস্তবে কী হয়েছিল? আমি জানতাম না, তাই রানাও নেই। অর্থাৎ অতীতে যা ঘটেনি, সেটা কল্পনা করা হচ্ছে। এই গঠনের নাম **third conditional**:
 
-   **Why the other options are wrong:**
+   *If + had + V3, would have + V3*
 
-   - **(a) if I have known you** — present perfect; it does not match *would have*.
-   - **(b) if I knew you** — past simple belongs to the second conditional (unreal present), not to an unreal past result.
-   - **(d) when I had known** — *when* talks about a real time, not an imagined condition.
+   দুই অংশের যেকোনোটি আগে বসতে পারে। এখানে ফলটা আগে, শর্তটা পরে।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Type | If-clause | Main clause |
-   |---|---|---|
-   | First | present simple | will + base verb |
-   | Second | past simple | would + base verb |
-   | Third | past perfect | would have + V3 |
-   | Mixed (past cause, present result) | past perfect | would + base verb |
+   - ধাপ ১: ফলের অংশ চিনি: *would have made* = *would have + V3*।
+   - ধাপ ২: তাহলে শর্তে চাই *if + had + V3*।
+   - ধাপ ৩: *know*-এর রূপ *know, knew, known*। তাই *if I had known*।
 
-   - Inverted third conditional: *Had I known you were coming, I would have ...* (drop *if*, put *had* first).
+   অপশনের শেষের *you* আসলে পরের অংশের subject: *you were coming*। অর্থাৎ "আপনাকে চিনতাম" নয়, "আপনারা যে আসছেন, তা জানতাম"।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *if I have known you*: *have known* present perfect। *Would have*-এর জুড়ি *had known*।
+   - (b) *if I knew you*: V2 বসে এখনকার কল্পনায়, আর তখন ফলে হয় *would make*।
+   - (d) *when I had known*: *when* (যখন) বসে সত্যি ঘটা বিষয়ে। এখানে ঘটনাটা ঘটেইনি, তাই *if* চাই। এতে *you*-ও নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - জোড়া মুখস্থ রাখুন: **had + V3** ও **would have + V3**।
+   - *if*-এর অংশে *would have* বসাবেন না: *If I would have known* ভুল।
+   - মিশ্র রূপও হয়, অতীতের শর্ত আর এখনকার ফল: *If I had studied medicine, I would be a doctor now.*
+   - *If* ছাড়া: *Had I known you were coming, I would have ...*
 
    </blockquote>
    </details>

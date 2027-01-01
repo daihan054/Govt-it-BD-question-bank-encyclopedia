@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="210" viewBox="0 0 720 210" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="720" height="210" fill="#ffffff"/>
+<path d="M95 82 V42 H625 V72" fill="none" stroke="#16a34a" stroke-width="3"/>
+<path d="M617 68 L625 82 L633 68 Z" fill="#16a34a"/>
+<text x="360" y="30" font-size="18" text-anchor="middle" fill="#15803d">verb মেলে এর সঙ্গে: singular</text>
+<rect x="20" y="84" width="150" height="54" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="95" y="118" font-size="20" text-anchor="middle" fill="#111827">The price</text>
+<rect x="186" y="84" width="348" height="54" rx="8" fill="#e5e7eb" stroke="#9ca3af" stroke-width="2"/>
+<text x="360" y="118" font-size="20" text-anchor="middle" fill="#4b5563">of gold as well as silver</text>
+<rect x="550" y="84" width="150" height="54" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="625" y="118" font-size="20" text-anchor="middle" fill="#111827">has risen</text>
+<text x="95" y="172" font-size="17" text-anchor="middle" fill="#15803d">আসল subject</text>
+<text x="360" y="172" font-size="17" text-anchor="middle" fill="#4b5563">বাড়তি তথ্য</text>
+<text x="625" y="172" font-size="17" text-anchor="middle" fill="#15803d">verb</text>
+</svg>
