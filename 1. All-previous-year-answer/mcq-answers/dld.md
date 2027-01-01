@@ -2014,34 +2014,48 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Y = 1-Y.** When Y is only ever 0 or 1, the expression `1 - Y` swaps the two values, exactly like the if-else.
+   **সঠিক উত্তর: (b) Y = 1-Y।** Y 0 হলে এটি 1 দেয়, আর 1 হলে 0 দেয়, ঠিক if-else-এর মতো।
 
-   The given code is a *toggle*: if Y is 0 it becomes 1, otherwise it becomes 0. Check `Y = 1 - Y` for both values:
+   **আগে বেসিকটা বুঝি**
 
-   | Old Y | 1 - Y | Same as if-else? |
-   |---|---|---|
-   | 0 | 1 | Yes |
-   | 1 | 0 | Yes |
+   আগে কোডটা টুকরো করে পড়ি: `if(Y==0) Y=1; else Y=0;`
 
-   **Why the other options are wrong**
+   - `Y==0` মানে প্রশ্ন করা: Y কি 0? (দুটি `=` মানে তুলনা, একটি `=` মানে মান বসানো।)
+   - উত্তর হ্যাঁ হলে `Y=1`।
+   - না হলে (`else`) `Y=0`।
 
-   - (a) `Y = 1+Y`: 0 becomes 1, but 1 becomes 2, not 0.
-   - (c) `Y = Y-1`: 1 becomes 0, but 0 becomes -1, not 1.
-   - (d) `Y = 1%Y`: when Y is 0 this is a division (modulo) by zero, which is undefined behaviour in C; when Y is 1 it gives 0. It fails for Y = 0.
+   প্রশ্নে বলা আছে Y শুধু 0 বা 1। তাই কোডের কাজ হলো মানটা **উল্টে দেওয়া**: 0 হলে 1, 1 হলে 0। এই কাজকে বলে **toggle**, ঘরের বাতির সুইচের মতো।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Other ways to toggle a 0/1 variable in C:
+   Y-এর মান মাত্র দুটি, তাই দুটোই প্রতিটি অপশনে বসিয়ে দেখি:
+
+   | Y | যা চাই | 1+Y | 1-Y | Y-1 | 1%Y |
+   |---|---|---|---|---|---|
+   | 0 | 1 | 1 | **1** | -1 | অনির্ধারিত |
+   | 1 | 0 | 2 | **0** | 0 | 0 |
+
+   দুই সারিতেই "যা চাই"-এর সাথে মিলেছে শুধু `1-Y`।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) `Y = 1+Y`: 0 থেকে 1 ঠিক হয়, কিন্তু 1 থেকে 2 হয়ে যায়।
+   - (c) `Y = Y-1`: 1 থেকে 0 ঠিক হয়, কিন্তু 0 থেকে -1 হয়।
+   - (d) `Y = 1%Y`: `%` মানে ভাগশেষ। Y = 0 হলে 0 দিয়ে ভাগ করতে হয়, C-তে এর ফল অনির্ধারিত (undefined behavior), program বন্ধও হয়ে যেতে পারে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   0 আর 1-এর মধ্যে toggle করার চারটি উপায়:
 
    ```c
-   Y = 1 - Y;   /* arithmetic */
-   Y = Y ^ 1;   /* bitwise XOR with 1 flips the last bit */
-   Y = !Y;      /* logical NOT: 0 -> 1, non-zero -> 0 */
-   Y = (Y == 0) ? 1 : 0;  /* ternary form of the if-else */
+   Y = 1 - Y;
+   Y = Y ^ 1;            /* XOR: 1 দিলে bit উল্টে যায় */
+   Y = !Y;               /* NOT: 0 হলে 1, নইলে 0 */
+   Y = (Y == 0) ? 1 : 0; /* if-else এর ছোট রূপ */
    ```
 
-   - XOR with 1 flips a bit; XOR with 0 keeps it.
-   - `!` is logical NOT, while `~` is bitwise NOT (`~0` is -1, not 1), so `~Y` is *not* a correct toggle.
+   - `~Y` দিয়ে toggle হয় না। `~` সব bit উল্টায়, তাই `~0` = -1, 1 নয়।
+   - এমন প্রশ্নে সম্ভাব্য সব মান বসিয়ে ছোট টেবিল বানানোই সবচেয়ে দ্রুত উপায়।
 
    </blockquote>
    </details>
