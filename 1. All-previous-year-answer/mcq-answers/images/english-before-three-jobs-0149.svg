@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="220" viewBox="0 0 720 220" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="18">
+<rect width="720" height="220" fill="#ffffff"/>
+<rect x="8" y="8" width="704" height="60" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+<text x="120" y="44" text-anchor="end">Look</text>
+<text x="175" y="44" text-anchor="middle" font-weight="bold" fill="#b91c1c">before</text>
+<rect x="225" y="18" width="250" height="40" rx="6" fill="#fde68a"/><text x="350" y="44" text-anchor="middle">you leap (clause)</text>
+<text x="595" y="44" text-anchor="middle" font-weight="bold" fill="#15803d">conjunction</text>
+<text x="120" y="116" text-anchor="end">He left</text>
+<text x="175" y="116" text-anchor="middle" font-weight="bold" fill="#b91c1c">before</text>
+<rect x="225" y="90" width="250" height="40" rx="6" fill="#fde68a"/><text x="350" y="116" text-anchor="middle">sunrise (noun)</text>
+<text x="595" y="116" text-anchor="middle" font-weight="bold">preposition</text>
+<text x="120" y="188" text-anchor="end">I saw him</text>
+<text x="175" y="188" text-anchor="middle" font-weight="bold" fill="#b91c1c">before</text>
+<rect x="225" y="162" width="250" height="40" rx="6" fill="#ffffff" stroke="#9ca3af" stroke-dasharray="6 4"/><text x="350" y="188" text-anchor="middle">(কিছু নেই)</text>
+<text x="595" y="188" text-anchor="middle" font-weight="bold">adverb</text>
+</svg>
