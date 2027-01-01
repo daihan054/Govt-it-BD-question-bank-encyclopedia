@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="270" viewBox="0 0 700 270" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="700" height="270" fill="#ffffff"/>
+<text x="30" y="77" font-size="20" fill="#222" text-anchor="start" font-weight="bold">A = 1</text>
+<text x="30" y="197" font-size="20" fill="#222" text-anchor="start" font-weight="bold">B = 0</text>
+<polyline points="90,70 150,70" fill="none" stroke="#222" stroke-width="2"/>
+<polyline points="175,57 150,57 150,83 175,83" fill="none" stroke="#222" stroke-width="2"/>
+<circle cx="150" cy="70" r="4.5" fill="#222"/>
+<path d="M175 45 h32 a25 25 0 0 1 0 50 h-32 z" fill="#dbeafe" stroke="#222" stroke-width="2"/>
+<circle cx="238" cy="70" r="6" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<polyline points="90,190 150,190" fill="none" stroke="#222" stroke-width="2"/>
+<polyline points="175,177 150,177 150,203 175,203" fill="none" stroke="#222" stroke-width="2"/>
+<circle cx="150" cy="190" r="4.5" fill="#222"/>
+<path d="M175 165 h32 a25 25 0 0 1 0 50 h-32 z" fill="#dbeafe" stroke="#222" stroke-width="2"/>
+<circle cx="238" cy="190" r="6" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<polyline points="244,70 350,70 350,117 420,117" fill="none" stroke="#222" stroke-width="2"/>
+<polyline points="244,190 350,190 350,143 420,143" fill="none" stroke="#222" stroke-width="2"/>
+<text x="300" y="58" font-size="20" fill="#c62828" text-anchor="middle"><tspan text-decoration="overline">A</tspan> = 0</text>
+<text x="300" y="218" font-size="20" fill="#c62828" text-anchor="middle"><tspan text-decoration="overline">B</tspan> = 1</text>
+<path d="M420 105 h32 a25 25 0 0 1 0 50 h-32 z" fill="#c8e6c9" stroke="#222" stroke-width="2"/>
+<circle cx="483" cy="130" r="6" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<polyline points="489,130 540,130" fill="none" stroke="#222" stroke-width="2"/>
+<text x="550" y="137" font-size="22" fill="#1b5e20" text-anchor="start" font-weight="bold">A + B = 1</text>
+<text x="205" y="30" font-size="17" fill="#1e4e8c" text-anchor="middle">NAND 1</text>
+<text x="205" y="245" font-size="17" fill="#1e4e8c" text-anchor="middle">NAND 2</text>
+<text x="455" y="185" font-size="17" fill="#1b5e20" text-anchor="middle">NAND 3</text>
+</svg>

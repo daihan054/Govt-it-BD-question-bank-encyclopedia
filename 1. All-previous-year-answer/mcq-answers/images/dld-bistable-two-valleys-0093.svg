@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="270" viewBox="0 0 640 270" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="640" height="270" fill="#ffffff"/>
+<path d="M40 60 C90 210 190 250 230 160 C260 90 300 60 320 60 C340 60 380 90 410 160 C450 250 550 210 600 60" fill="none" stroke="#1e4e8c" stroke-width="4"/>
+<circle cx="165" cy="184" r="19" fill="#66bb6a" stroke="#222" stroke-width="2"/>
+<circle cx="475" cy="184" r="19" fill="#fff" stroke="#888" stroke-width="2"/>
+<text x="165" y="245" font-size="20" fill="#1b5e20" text-anchor="middle" font-weight="bold">state 0 (LOW)</text>
+<text x="475" y="245" font-size="20" fill="#1b5e20" text-anchor="middle" font-weight="bold">state 1 (HIGH)</text>
+<path d="M195 150 Q320 -25 438 146" fill="none" stroke="#c62828" stroke-width="2"/>
+<polygon points="442,154 430,145 442,140" fill="#c62828"/>
+<text x="320" y="36" font-size="18" fill="#c62828" text-anchor="middle">input দিলে তবেই পার হয়</text>
+<text x="320" y="150" font-size="17" fill="#555" text-anchor="middle">মাঝের টিলা</text>
+</svg>

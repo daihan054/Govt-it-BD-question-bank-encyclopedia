@@ -4929,24 +4929,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Two stable states.** A binary circuit element is *bistable*: it can rest in one of exactly two stable states, which stand for 0 and 1.
+   **সঠিক উত্তর: (B) two stable state।** Binary-তে অঙ্ক দুটি, 0 আর 1। তাই binary element-এরও স্থির থাকার অবস্থা দুটি হতে হয়।
 
-   The binary number system has only two digits, 0 and 1. So the electronic elements that store or process binary data must also have two clearly different conditions, for example a low voltage (0) and a high voltage (1), or a transistor that is OFF or ON. A circuit with two stable states is called a **bistable** circuit. The best-known example is the **flip-flop** (bistable multivibrator), which stays in its state until an input forces it to change. Because each element has two states, it stores exactly **one bit**.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **One stable state** describes a *monostable* circuit (one-shot). It returns to its single stable state after a short pulse, so it cannot hold a 0 or 1.
-   - **Three stable states** would be ternary (base-3) logic, not binary. (A "tri-state" buffer is different: its third state is high-impedance, i.e. disconnected, not a third value.)
-   - **None of these** is wrong because (b) is correct.
+   - **State** মানে circuit এখন যে অবস্থায় আছে, যেমন output-এ কম voltage (LOW) না বেশি voltage (HIGH)।
+   - **Stable state** মানে এমন অবস্থা, যেখানে circuit নিজে থেকে বসে থাকতে পারে। বাইরে থেকে কেউ না বদলালে সেটি বদলায় না।
 
-   **Remember for the exam:**
+   একটি বলকে দুটি গর্তওয়ালা জায়গায় রাখার কথা ভাবুন। বল যে গর্তে আছে, সেখানেই থাকে। ধাক্কা দিলে তবে অন্য গর্তে যায়।
 
-   | Multivibrator | Stable states | Use |
+   ![দুটি গর্ত ও মাঝে টিলা; বল বাঁ গর্তে state 0, ডান গর্ত state 1, input দিলে তবেই পার হয়](images/dld-bistable-two-valleys-0093.svg)
+   *দুটি গর্ত মানে দুটি stable state। মাঝের টিলায় বল দাঁড়ায় না।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Binary element-কে 0 অথবা 1 ধরে রাখতে হবে।
+   - ধাপ ২: 0-এর জন্য একটি আর 1-এর জন্য একটি, মোট **দুটি** stable state লাগে।
+   - ধাপ ৩: এমন circuit-কে বলে **bistable** ("bi" মানে দুই)। সবচেয়ে চেনা উদাহরণ **flip-flop**, যা একটি bit মনে রাখে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) একটি stable state থাকে monostable circuit-এ। সাময়িকভাবে বদলালেও এটি নিজে নিজে আগের অবস্থায় ফেরে, তাই 0 ও 1 দুটোই ধরে রাখতে পারে না।
+   - (C) তিনটি stable state হলে সেটি তিন অঙ্কের (base 3, ternary) পদ্ধতির element হতো।
+   - (D) সঠিক উত্তর (B)-তে আছে, তাই এটি নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Multivibrator | Stable state | কাজ |
    |---|---|---|
-   | Bistable | 2 | Flip-flop, memory (1 bit) |
-   | Monostable | 1 | One-shot timer, pulse stretching |
-   | Astable | 0 | Free-running oscillator, clock generator |
+   | Bistable | 2 | flip-flop, 1 bit memory |
+   | Monostable | 1 | one-shot, নির্দিষ্ট সময়ের একটি pulse |
+   | Astable | 0 | oscillator, clock তৈরি |
 
-   - 1 flip-flop stores 1 bit; n flip-flops have $2^n$ states.
+   - "Tri-state buffer"-এর তৃতীয় অবস্থা নতুন কোনো মান নয়। সেটি high impedance, মানে output তার থেকে আলাদা হয়ে থাকা।
 
    </blockquote>
    </details>
@@ -4963,21 +4978,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Can be used to make any gate.** NAND is a *universal gate*, so a whole digital system can be built from one repeated gate type, which makes design and manufacturing simpler and cheaper.
+   **সঠিক উত্তর: (b) Can be used to make any gate।** শুধু NAND দিয়েই অন্য সব gate বানানো যায়, তাই NAND-কে এত পছন্দ করা হয়।
 
-   A **universal gate** can produce AND, OR, NOT and every other Boolean function on its own. Because of this, chip makers can fabricate a single kind of gate over and over instead of many different kinds. NAND is also cheap to build: in TTL and CMOS it needs fewer or smaller transistors than NOR and is usually faster, so in practice NAND is the favourite universal gate. For example, NOT is one NAND with inputs tied, AND is two NANDs, and OR is three NANDs.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(a) Lower function area** — area depends on the technology; it is not the textbook reason for preferring NAND.
-   - **(c) Consume least power** — NAND is not the lowest-power gate in general; power depends on the logic family.
-   - **(d) Maximum density** — density is a side benefit of using one gate type, but the main reason exam books give is universality.
+   **NAND** মানে NOT + AND। আগে AND করা হয়, তারপর ফল উল্টে দেওয়া হয়: $Y = \overline{A \cdot B}$।
 
-   **Remember for the exam:**
-   - Universal gates: **NAND** and **NOR** only.
-   - NAND = AND followed by NOT: $Y = \overline{AB}$; output is 0 only when all inputs are 1.
-   - NOR = OR followed by NOT: $Y = \overline{A + B}$; output is 1 only when all inputs are 0.
-   - NAND gates needed: NOT 1, AND 2, OR 3, XOR 4, XNOR 5.
-   - In CMOS, NAND is preferred over NOR because its series transistors are the faster NMOS type.
+   | A | B | AND | NAND |
+   |---|---|---|---|
+   | 0 | 0 | 0 | 1 |
+   | 0 | 1 | 0 | 1 |
+   | 1 | 0 | 0 | 1 |
+   | 1 | 1 | 1 | 0 |
+
+   যেকোনো digital circuit তিনটি কাজ দিয়ে বানানো যায়: AND, OR আর NOT। কোনো gate একাই এই তিনটি করতে পারলে তাকে বলে **universal gate**। NAND তেমনই একটি।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: NAND-এর দুই input-এ একই A দিন। Table-এর প্রথম ও শেষ row দেখুন: A = 0 হলে 1, A = 1 হলে 0। মানে **NOT** পেয়ে গেলাম, 1টি NAND-এ।
+   - ধাপ ২: NAND-এর ফল আবার ওই NOT দিয়ে উল্টালে **AND**, মোট 2টি NAND।
+   - ধাপ ৩: A ও B আগে উল্টে তারপর NAND করলে **OR**, মোট 3টি NAND।
+   - ধাপ ৪: তিনটিই হলো, তাই সব gate-ই সম্ভব। এক রকম gate বারবার বসিয়ে পুরো circuit বানানো যায়, design সহজ হয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) জায়গা কত লাগবে, তা নির্ভর করে gate কোন technology-তে তৈরি তার ওপর। NAND-এর মূল পরিচয় এটি নয়।
+   - (c) Power খরচও logic family-র (TTL, CMOS) ওপর নির্ভর করে। NAND সবসময় সবচেয়ে কম power নেয়, এমন নিয়ম নেই।
+   - (d) Chip-এ ঘন করে বসানো একটি বাড়তি সুবিধা হতে পারে, কিন্তু "maximum" হওয়ার নিশ্চয়তা নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Universal gate দুটি: **NAND** ও **NOR**।
+   - NAND-এর output 0 হয় কেবল সব input 1 হলে। NOR-এর output 1 হয় কেবল সব input 0 হলে।
+   - NAND লাগে: NOT 1টি, AND 2টি, OR 3টি, XOR 4টি, XNOR 5টি।
+   - NOR-ও universal, তবু CMOS chip-এ NAND বেশি চলে। কারণ NAND-এ পরপর (series) বসে দ্রুত NMOS transistor, আর NOR-এ বসে ধীর PMOS।
 
    </blockquote>
    </details>
@@ -4994,35 +5028,49 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 3.** Two NAND gates invert A and B, and a third NAND gate combines them: $\overline{\overline{A}\cdot\overline{B}} = A + B$.
+   **সঠিক উত্তর: (c) 3।** দুটি NAND দিয়ে A ও B উল্টানো হয়, তৃতীয় NAND দুটিকে মিলিয়ে OR বানায়।
 
-   The trick is **De Morgan's law**: $\overline{\overline{A}\cdot\overline{B}} = A + B$. A NAND gate computes "NOT of AND". So if we feed it $\overline{A}$ and $\overline{B}$ instead of A and B, it outputs A + B, which is OR.
+   **আগে বেসিকটা বুঝি**
 
-   - Step 1: NAND gate 1 with both inputs tied to A gives $\overline{A \cdot A} = \overline{A}$.
-   - Step 2: NAND gate 2 with both inputs tied to B gives $\overline{B}$.
-   - Step 3: NAND gate 3 takes $\overline{A}$ and $\overline{B}$ and gives $\overline{\overline{A}\cdot\overline{B}} = A + B$.
+   - **OR**: A বা B-এর অন্তত একটি 1 হলে output 1। লেখা হয় A + B।
+   - **NAND**: AND করে ফল উল্টানো, $\overline{A \cdot B}$। তাই যেকোনো একটি input **0** হলেই output 1।
 
-   ![OR gate built from three NAND gates: two NAND gates act as inverters for A and B, a third NAND gives A+B](images/dld-or-gate-using-nand.png)
-   *Figure: Implementation of an OR gate using three NAND gates. Source: GeeksforGeeks.*
+   দুটির মিল খেয়াল করুন। OR বলে "একটি 1 থাকলেই 1", NAND বলে "একটি 0 থাকলেই 1"। তাহলে NAND-এ ঢোকানোর আগে A ও B উল্টে দিলেই NAND কাজ করবে OR-এর মতো।
 
-   **Why the other options are wrong:**
-   - **1** NAND gate gives only NAND (or NOT with inputs tied).
-   - **2** NAND gates give AND (NAND followed by a NAND-inverter), not OR.
-   - **4** NAND gates are enough for XOR; OR needs fewer.
+   উল্টানোর কাজটিও NAND পারে। দুই input-এ একই A দিলে $\overline{A \cdot A} = \overline{A}$।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Gate | Using NAND only | Using NOR only |
+   ![তিনটি NAND দিয়ে OR: NAND 1 দেয় A-bar = 0, NAND 2 দেয় B-bar = 1, NAND 3 দেয় A + B = 1](images/dld-or-from-three-nand-0095.svg)
+   *A = 1, B = 0 দিয়ে দেখানো: শেষ output 1, ঠিক OR-এর মতো।*
+
+   - ধাপ ১: NAND 1 থেকে $\overline{A}$।
+   - ধাপ ২: NAND 2 থেকে $\overline{B}$।
+   - ধাপ ৩: NAND 3 থেকে $\overline{\overline{A} \cdot \overline{B}}$। De Morgan-এর নিয়মে বড় দাগ ভাঙলে AND হয়ে যায় OR, আর দুবার উল্টানো মান ফিরে আসে আগের মানে:
+
+   $$\overline{\overline{A} \cdot \overline{B}} = A + B$$
+
+   মোট NAND = **3টি**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 1টি NAND দিয়ে হয় NAND নিজে, অথবা input জোড়া দিলে NOT।
+   - (b) 2টি NAND দিয়ে হয় AND (NAND-এর পরে একটি NOT)।
+   - (d) 4টি লাগে XOR বানাতে। OR-এ এত দরকার নেই, আর প্রশ্ন চেয়েছে সবচেয়ে কম সংখ্যা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | বানাতে চাই | শুধু NAND | শুধু NOR |
    |---|---|---|
    | NOT | 1 | 1 |
    | AND | 2 | 3 |
    | OR | 3 | 2 |
-   | NOR | 4 | 1 |
    | NAND | 1 | 4 |
+   | NOR | 4 | 1 |
    | XOR | 4 | 5 |
    | XNOR | 5 | 4 |
 
-   - Tip: NAND is "AND-like", so AND is cheap with NAND (2) and OR is costly (3). NOR is the mirror image.
+   - NAND-এর ভেতরে AND আছে, তাই AND সস্তা (2), OR দামি (3)। NOR-এ ঠিক উল্টো।
 
    </blockquote>
    </details>
@@ -5084,31 +5132,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) A + B.** $Y = AB + A\overline{B} + \overline{A}B$ is 1 for every input except A = 0, B = 0, which is exactly the OR function.
+   **সঠিক উত্তর: (a) A + B।** Y শুধু তখনই 0, যখন A ও B দুটিই 0। এটি ঠিক OR gate-এর আচরণ।
 
-   **Method 1 — algebra:**
-   - Step 1: Group the first two terms: $AB + A\overline{B} = A(B + \overline{B}) = A \cdot 1 = A$.
-   - Step 2: Now $Y = A + \overline{A}B$.
-   - Step 3: Use the rule $A + \overline{A}B = A + B$. So $Y = A + B$.
+   **আগে বেসিকটা বুঝি**
 
-   **Method 2 — minterms:** The three terms are the minterms $m_3 = AB$, $m_2 = A\overline{B}$ and $m_1 = \overline{A}B$. Only $m_0 = \overline{A}\,\overline{B}$ is missing, so $Y = \Sigma m(1, 2, 3)$. The OR gate is the function that is 0 only for input 00.
+   `Y = AB + AB' + A'B`-তে তিনটি অংশ OR (+) দিয়ে জোড়া। ' চিহ্ন মানে উল্টো মান (NOT)। প্রতিটি অংশ input-এর ঠিক একটি জোড়ায় 1 হয়:
 
-   | A | B | Y |
+   | অংশ | কখন 1 | মানে |
    |---|---|---|
-   | 0 | 0 | 0 |
-   | 0 | 1 | 1 |
-   | 1 | 0 | 1 |
-   | 1 | 1 | 1 |
+   | AB | A = 1, B = 1 | দুটিই আছে |
+   | AB' | A = 1, B = 0 | শুধু A আছে |
+   | A'B | A = 0, B = 1 | শুধু B আছে |
 
-   **Why the other options are wrong:**
-   - **AB** is 1 only for input 11.
-   - **$\overline{A} + B$** is 1 for input 00 and 0 for input 10, the opposite of Y on those rows.
-   - **A XOR B** is 0 for input 11, but Y is 1 there (the AB term).
+   এমন অংশ, যাতে সব variable একবার করে থাকে, তার নাম **minterm**।
 
-   **Remember for the exam:**
-   - $A\overline{B} + \overline{A}B = A \oplus B$ (XOR); adding the term $AB$ turns XOR into OR.
-   - $AB + \overline{A}\,\overline{B} = A \odot B$ (XNOR).
-   - For two variables: $\Sigma m(1,2,3)$ = OR, $\Sigma m(3)$ = AND, $\Sigma m(1,2)$ = XOR, $\Sigma m(0,3)$ = XNOR, $\Sigma m(0)$ = NOR, $\Sigma m(0,1,2)$ = NAND.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   **দেখে বোঝা:** দুই input-এর জোড়া মোট চারটি: 00, 01, 10, 11। উপরের তিনটি অংশ 11, 10 আর 01 ঢেকে ফেলেছে। বাকি থাকল শুধু 00, সেখানে Y = 0। "একটিও 1 থাকলে 1" মানেই OR।
+
+   **Algebra দিয়ে:**
+
+   - ধাপ ১: প্রথম দুই অংশে A common: AB + AB' = A(B + B')।
+   - ধাপ ২: B আর B'-এর একটি সবসময় 1, তাই B + B' = 1। থাকে শুধু A।
+   - ধাপ ৩: এখন Y = A + A'B। A = 1 হলে Y = 1, আর A = 0 হলে A' = 1, তখন Y = B। অর্থাৎ Y = **A + B**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) AB শুধু 11-তে 1। বাকি দুটি অংশ এতে হারিয়ে যায়।
+   - (c) A' + B: 00-তে এটি 1, কিন্তু Y সেখানে 0। আবার 10-তে এটি 0, Y সেখানে 1।
+   - (d) A xor B = AB' + A'B। এতে AB অংশটি নেই, তাই 11-তে 0 দেয়, Y দেয় 1।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - AB' + A'B = XOR (দুটি আলাদা হলে 1)।
+   - AB + A'B' = XNOR (দুটি একই হলে 1)।
+   - XOR-এর সঙ্গে AB যোগ করলে OR হয়ে যায়।
+   - দুই variable-এ কোন কোন minterm থাকলে কী হয়: Σm(1,2,3) = OR, Σm(3) = AND, Σm(0) = NOR, Σm(0,1,2) = NAND।
 
    </blockquote>
    </details>
@@ -5125,29 +5184,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Absorption Theorem.** In $A + AB = A$, the term AB is "absorbed" by A, because whenever AB is 1, A is already 1.
+   **সঠিক উত্তর: (b) Absorption Theorem।** A + AB-তে A নিজেই AB-কে "গিলে ফেলে", শেষে শুধু A থাকে।
 
-   Proof: $A + AB = A(1 + B) = A \cdot 1 = A$, since $1 + B = 1$. In words: if A = 1, the result is 1 = A; if A = 0, then AB = 0 too, so the result is 0 = A. The extra term never changes the answer, so it disappears. The dual form is $A(A + B) = A$.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **Associative** is about grouping: $A + (B + C) = (A + B) + C$.
-   - **Distributive** is about expanding: $A(B + C) = AB + AC$ and $A + BC = (A + B)(A + C)$.
-   - **Complement** is about a variable and its inverse: $A + \overline{A} = 1$, $A\cdot\overline{A} = 0$.
+   - `+` মানে OR: অন্তত একটি 1 হলে 1।
+   - `AB` মানে A AND B: দুটিই 1 হলে 1।
 
-   **Remember for the exam:**
+   AB = 1 হতে হলে A-কে 1 হতেই হবে। তাই যেখানে AB আছে, সেখানে A আগে থেকেই আছে। ছবিতে দেখুন:
 
-   | Law | OR form | AND form |
+   ![দুটি বৃত্ত A ও B; মাঝের সবুজ অংশ AB পুরোটা A বৃত্তের ভেতরে](images/dld-absorption-circles-0098.svg)
+   *A বৃত্তের সঙ্গে সবুজ অংশ যোগ করলে নতুন কোনো জায়গা বাড়ে না।*
+
+   Absorb মানে শুষে নেওয়া। A যেন AB-কে শুষে নিল, নামটি এসেছে সেখান থেকেই।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: A common নিন: A + AB = A(1 + B)।
+   - ধাপ ২: 1-এর সঙ্গে যা-ই OR করুন, ফল 1। তাই 1 + B = 1।
+   - ধাপ ৩: A · 1 = **A**। প্রমাণ শেষ।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Associative বলে bracket কোথায় দিলেন তাতে ফল বদলায় না: A + (B + C) = (A + B) + C।
+   - (c) Distributive হলো bracket ভাঙা বা common নেওয়া: A(B + C) = AB + AC।
+   - (d) Complement হলো variable আর তার উল্টোর সম্পর্ক: A + A' = 1, A · A' = 0।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Law | OR রূপ | AND রূপ |
    |---|---|---|
    | Identity | A + 0 = A | A · 1 = A |
-   | Null (annulment) | A + 1 = 1 | A · 0 = 0 |
+   | Null | A + 1 = 1 | A · 0 = 0 |
    | Idempotent | A + A = A | A · A = A |
-   | Complement | $A + \overline{A} = 1$ | $A \cdot \overline{A} = 0$ |
+   | Complement | A + A' = 1 | A · A' = 0 |
    | Commutative | A + B = B + A | AB = BA |
    | Associative | A + (B + C) = (A + B) + C | A(BC) = (AB)C |
    | Distributive | A + BC = (A + B)(A + C) | A(B + C) = AB + AC |
-   | Absorption | A + AB = A | A(A + B) = A |
-   | De Morgan | $\overline{A + B} = \overline{A}\,\overline{B}$ | $\overline{AB} = \overline{A} + \overline{B}$ |
-   | Involution | $\overline{\overline{A}} = A$ | |
+   | **Absorption** | A + AB = A | A(A + B) = A |
+   | De Morgan | (A + B)' = A'B' | (AB)' = A' + B' |
+
+   - দুবার উল্টালে আগের মান ফেরে: (A')' = A। এর নাম involution।
 
    </blockquote>
    </details>
@@ -5158,11 +5235,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: F = A + B.** The six terms are minterms 2, 3, 4, 5, 6 and 7. On the K-map they form two groups of four: the whole A = 1 row (gives **A**) and the two columns where B = 1 (gives **B**). So $F = A + B$.
+   **সঠিক উত্তর: F = A + B।** প্রশ্নে কোনো অপশন নেই। K-map-এ 1-গুলো দুটি বড় group-এ পড়ে, একটি দেয় A, অন্যটি দেয় B।
 
-   **Step 1: write the minterms.** Put 1 for a plain variable and 0 for a complemented one:
+   **আগে বেসিকটা বুঝি**
 
-   | Term | A B C | Minterm |
+   - **Minterm**: এমন AND-অংশ, যাতে সব variable একবার করে আছে। F-এ এমন ছয়টি অংশ আছে। ' ছাড়া variable মানে 1, ' সহ মানে 0। যেমন A'BC' = 010 = 2, তাই এটি m2।
+   - **K-map** (Karnaugh map): truth table-কে ছক করে সাজানো। পাশাপাশি দুটি ঘরে শুধু **একটি** variable বদলায়। এজন্য column-এর ক্রম 00, 01, **11, 10**, সাধারণ গোনার মতো নয়।
+
+   পাশাপাশি দুই ঘরে 1 থাকলে যে variable-টি বদলাচ্ছে, তার কোনো প্রভাব নেই। সেটি বাদ দেওয়া যায়। K-map-এর পুরো কৌশল এটুকুই।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ধাপ ১: প্রতিটি অংশের নম্বর বের করি।
+
+   | অংশ | A B C | Minterm |
    |---|---|---|
    | A'BC' | 0 1 0 | m2 |
    | A'BC | 0 1 1 | m3 |
@@ -5171,30 +5257,28 @@
    | ABC' | 1 1 0 | m6 |
    | ABC | 1 1 1 | m7 |
 
-   So $F = \Sigma m(2, 3, 4, 5, 6, 7)$. Only m0 and m1 (A'B'C' and A'B'C) are 0.
+   ধাপ ২: এই ছয়টি ঘরে 1, বাকি m0 ও m1-এ 0 বসাই।
 
-   **Step 2: fill the 3-variable K-map.** A *Karnaugh map* (K-map) is a grid where neighbouring cells differ in only one variable. The columns follow Gray code order 00, 01, 11, 10.
+   ![3-variable K-map; লাল group নিচের পুরো row অর্থাৎ A, সবুজ group ডান দিকের দুই column অর্থাৎ B](images/dld-kmap-two-quads-0099.svg)
+   *দুটি group-এই চারটি করে ঘর। m6 ও m7 দুটিতেই আছে, এতে দোষ নেই।*
 
-   | A \ BC | 00 | 01 | 11 | 10 |
-   |---|---|---|---|---|
-   | **0** | 0 | 0 | 1 | 1 |
-   | **1** | 1 | 1 | 1 | 1 |
+   ধাপ ৩: লাল group-এ B ও C বদলাচ্ছে, কিন্তু A সবসময় 1। তাই এটি দেয় **A**।
 
-   **Step 3: group the 1s** in the largest possible groups of 1, 2, 4 or 8 adjacent cells:
+   ধাপ ৪: সবুজ group-এ A ও C বদলাচ্ছে, কিন্তু B সবসময় 1। তাই এটি দেয় **B**।
 
-   - Group 1 — the whole bottom row (m4, m5, m7, m6): here A = 1 always, while B and C change. Term: **A**.
-   - Group 2 — columns BC = 11 and BC = 10 (m3, m2, m7, m6): here B = 1 always, while A and C change. Term: **B**.
+   ধাপ ৫: সব 1 ঢাকা পড়েছে। দুটি যোগ করলে
 
-   Groups may overlap (m6, m7 are in both). Every 1 is covered, so $F = A + B$.
+   $$F = A + B$$
 
-   **Check with algebra:** $A'B(C' + C) + AB'(C' + C) + AB(C' + C) = A'B + AB' + AB = A + B$.
+   Algebra দিয়ে মিলিয়ে দেখি: A'B(C' + C) + AB'(C' + C) + AB(C' + C) = A'B + AB' + AB = A + B।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - A group of $2^k$ cells removes $k$ variables (pair → 1 variable, quad → 2, octet → 3).
-   - Cells on opposite edges are adjacent (the map wraps around).
-   - SOP: group 1s; POS: group 0s. Here, grouping the 0s gives $F = (A + B)$ directly.
-   - Don't-care (X) cells may be used as 1 or 0, whichever makes bigger groups.
+   - Group-এ ঘর থাকবে 1, 2, 4 বা 8টি, আর যত বড় নেওয়া যায় তত ভালো।
+   - 2 ঘরের group-এ 1টি variable বাদ যায়, 4 ঘরে 2টি, 8 ঘরে 3টি।
+   - K-map-এর বাঁ ও ডান কিনারা পাশাপাশি ধরা হয়।
+   - SOP চাইলে 1-এর group, POS চাইলে 0-এর group করুন।
+   - Don't-care (X) ঘরকে সুবিধামতো 0 বা 1 ধরা যায়।
 
    </blockquote>
    </details>
@@ -5205,26 +5289,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: $AC' + B'D$.** (The question prints no options.) Apply De Morgan's law twice: $((A' + C)(B + D'))' = (A' + C)' + (B + D')' = AC' + B'D$.
+   **সঠিক উত্তর: AC' + B'D।** প্রশ্নে কোনো অপশন ছাপা নেই। বাইরের NOT-টিকে দুবার ভাঙলেই উত্তর বেরিয়ে আসে।
 
-   **De Morgan's laws** tell us how to remove a bar (NOT) that covers a whole expression:
-   - $(XY)' = X' + Y'$ — the complement of an AND is the OR of the complements.
-   - $(X + Y)' = X'Y'$ — the complement of an OR is the AND of the complements.
+   **আগে বেসিকটা বুঝি**
 
-   Short rule: *break the bar and change the sign.*
+   প্রশ্নের `((A' + C) · (B + D'))'`-কে বাইরে থেকে ভেতরে দেখুন:
 
-   - Step 1: The outer expression is a product $(A' + C)\cdot(B + D')$. Break the bar over the product: $(A' + C)' + (B + D')'$.
-   - Step 2: $(A' + C)' = (A')' \cdot C' = AC'$, because a double complement cancels: $(A')' = A$.
-   - Step 3: $(B + D')' = B' \cdot (D')' = B'D$.
-   - Step 4: Join the two parts: $AC' + B'D$.
+   - সবচেয়ে বাইরের ' মানে **পুরোটা** উল্টাতে হবে।
+   - ভেতরে দুটি bracket, মাঝে `·` অর্থাৎ AND।
+   - প্রতিটি bracket-এ `+` অর্থাৎ OR।
 
-   This answer was checked against the original expression for all 16 combinations of A, B, C, D.
+   পুরো expression-এর ওপরের NOT সরাতে লাগে **De Morgan-এর নিয়ম**:
 
-   **Remember for the exam:**
-   - De Morgan for n variables: $(A + B + C)' = A'B'C'$ and $(ABC)' = A' + B' + C'$.
-   - The complement of a function is found by swapping AND ↔ OR and complementing every literal.
-   - The **dual** of a function swaps AND ↔ OR and 0 ↔ 1 but does **not** complement the literals.
-   - De Morgan's laws are why NAND = "bubbled OR" and NOR = "bubbled AND".
+   - (XY)' = X' + Y': "দুটিই আছে" কথাটি মিথ্যা হলে অন্তত একটি নেই।
+   - (X + Y)' = X'Y': "অন্তত একটি আছে" কথাটি মিথ্যা হলে একটিও নেই।
+
+   এক লাইনে: **NOT ভেতরে ঢুকলে মাঝের চিহ্ন বদলায়**, AND হয় OR, OR হয় AND।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: X = (A' + C) আর Y = (B + D') ধরি। মাঝে AND, তাই ভাঙলে OR হবে: (A' + C)' + (B + D')'।
+   - ধাপ ২: প্রথম অংশ: (A' + C)' = (A')' · C'। দুবার উল্টালে আগের মান, তাই (A')' = A। পেলাম AC'।
+   - ধাপ ৩: দ্বিতীয় অংশ: (B + D')' = B' · (D')' = B'D।
+   - ধাপ ৪: দুটি জুড়ে **AC' + B'D**।
+
+   একটি মান দিয়ে যাচাই: A = 1, C = 0, B = 1, D = 0 ধরুন। মূল expression: ((0 + 0)(1 + 1))' = 0' = 1। আমাদের উত্তর: 1·1 + 0·0 = 1। মিলে গেছে। A, B, C, D-এর 16টি জোড়াতেই দুটি সমান।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - তিন variable-এও একই নিয়ম: (A + B + C)' = A'B'C', (ABC)' = A' + B' + C'।
+   - NOT ভাঙার সময় bracket ছাড়বেন না, নইলে AND ও OR-এর ক্রম গুলিয়ে যায়।
+   - **Complement** বের করতে AND ↔ OR বদলান এবং প্রতিটি variable উল্টান। **Dual** বের করতে AND ↔ OR আর 0 ↔ 1 বদলান, কিন্তু variable উল্টাবেন না।
+   - সাধারণ ভুল: (XY)' = X'Y' লেখা। চিহ্ন বদলাতে ভুললে এটি হয়।
 
    </blockquote>
    </details>
@@ -5299,25 +5395,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) A + BC.** First $A + B + AB$ reduces to $A + B$, and then $(A + B)(A + C) = A + BC$.
+   **সঠিক উত্তর: (c) A+BC।** প্রথম bracket ছোট হয়ে A + B হয়, তারপর দুটি bracket গুণ করলে A + BC থাকে।
 
-   - Step 1: Absorption: $A + AB = A$, so $A + B + AB = A + B$.
-   - Step 2: Now the expression is $(A + B)(A + C)$.
-   - Step 3: Expand: $AA + AC + AB + BC = A + AC + AB + BC$ (because $AA = A$).
-   - Step 4: Absorption again: $A + AC + AB = A(1 + C + B) = A$. So the result is $A + BC$.
+   **আগে বেসিকটা বুঝি**
 
-   Shortcut: Step 3 and Step 4 together are the distributive law of OR over AND, $(A + B)(A + C) = A + BC$. This law has no counterpart in ordinary algebra, so it is a favourite exam trap.
+   Boolean algebra-তে `+` মানে OR, আর পাশাপাশি লেখা মানে AND। মান শুধু 0 বা 1। তাই সাধারণ অঙ্কের সঙ্গে কয়েকটি পার্থক্য আছে:
 
-   **Why the other options are wrong:**
-   - **A + B + C** is 1 for A = 0, B = 1, C = 0, but the expression is $(1)(0) = 0$ there.
-   - **AB + BC** is 0 for A = 1, B = 0, but the expression is 1 whenever A = 1.
-   - **ACB** (= ABC) is 1 only when all three are 1, but the expression is 1 whenever A = 1.
+   - A · A = A (একই কথা দুবার বলা)। A² হয় না।
+   - 1 + যেকোনো কিছু = 1।
+   - A + AB = A। AB = 1 হলে A আগে থেকেই 1, তাই AB নতুন কিছু যোগ করে না। এর নাম **absorption**।
 
-   **Remember for the exam:**
-   - $A + BC = (A + B)(A + C)$ — distributive law (OR over AND).
-   - $A(B + C) = AB + AC$ — distributive law (AND over OR).
-   - $A + AB = A$ and $A(A + B) = A$ — absorption.
-   - $A + \overline{A}B = A + B$.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রথম bracket: A + B + AB। A + AB = A, তাই থাকে A + B।
+   - ধাপ ২: এখন আছে (A + B)(A + C)। গুণ করি: AA + AC + AB + BC।
+   - ধাপ ৩: AA = A, তাই A + AC + AB + BC।
+   - ধাপ ৪: প্রথম তিনটিতে A common: A(1 + C + B) = A · 1 = A।
+   - ধাপ ৫: থাকল **A + BC**।
+
+   একটি মান দিয়ে দেখি: A = 0, B = 1, C = 1। মূল: (0 + 1 + 0)(0 + 1) = 1। উত্তর: 0 + 1·1 = 1। মিলেছে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) A + B + C: A = 0, B = 1, C = 0 বসান। এটি 1, কিন্তু মূল expression (1)(0) = 0।
+   - (b) AB + BC: A = 1, B = 0, C = 0 বসান। এটি 0, কিন্তু মূল expression (1)(1) = 1।
+   - (d) ACB মানে ABC, তিনটিই 1 হলে তবে 1। অথচ শুধু A = 1 হলেই মূল expression 1।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - (A + B)(A + C) = A + BC। সাধারণ অঙ্কে এমন হয় না, তাই এখানেই ফাঁদ পাতা হয়। এটি মুখস্থ থাকলে ধাপ ২ থেকে সরাসরি উত্তর।
+   - A(B + C) = AB + AC।
+   - A + AB = A, আর A(A + B) = A।
+   - আটকে গেলে অপশনে 0 ও 1 বসিয়ে বাদ দিন, MCQ-তে এটিই সবচেয়ে দ্রুত।
 
    </blockquote>
    </details>
@@ -5368,27 +5477,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) $X = A\overline{B} + \overline{A}B$ (XOR), chosen by elimination.** The circuit figure is missing, but options (a), (b) and (d) are all the same function (XNOR), so they cannot be the single correct answer; only (c) is different.
+   **সঠিক উত্তর: (c) X = A.\bar{B} + \bar{A}.B।** প্রশ্নের circuit-এর ছবিটি এখানে নেই, তবু উত্তর বের করা যায়। কারণ বাকি তিনটি অপশন আসলে একই জিনিস।
 
-   Let us check each option:
-   - (a) $AB + \overline{A}\,\overline{B}$ — this is **XNOR** (output 1 when A = B).
-   - (b) is printed exactly the same as (a), only with a different bar style, so it is also XNOR.
-   - (d) $(\overline{A} + B)(A + \overline{B})$. Expand: $\overline{A}A + \overline{A}\,\overline{B} + AB + B\overline{B} = 0 + \overline{A}\,\overline{B} + AB + 0$ = **XNOR** again.
-   - (c) $A\overline{B} + \overline{A}B$ — this is **XOR** (output 1 when A ≠ B).
+   **আগে বেসিকটা বুঝি**
 
-   Since an MCQ has one correct answer and three options are the same function, the intended answer must be (c). A typical XOR circuit uses two NOT gates, two AND gates (making $A\overline{B}$ and $\overline{A}B$) and one OR gate.
+   `\bar{B}` বা `\overline{B}` মানে B-এর ওপরে দাগ, অর্থাৎ B-এর উল্টো মান। দুটি gate চিনলেই প্রশ্নটি সহজ:
 
-   | A | B | XOR (c) | XNOR (a, b, d) |
+   - **XOR**: দুই input **আলাদা** হলে output 1। সূত্র $A\overline{B} + \overline{A}B$।
+   - **XNOR**: দুই input **একই** হলে output 1। সূত্র $AB + \overline{A}\,\overline{B}$।
+
+   সূত্র পড়ার কৌশল: $A\overline{B}$ মানে "A 1, B 0", দুটি আলাদা। $AB$ মানে "দুটিই 1", একই।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: (a) হলো $AB + \overline{A}\,\overline{B}$, অর্থাৎ XNOR।
+   - ধাপ ২: (b)-ও হুবহু একই, শুধু দাগের লেখার ধরন আলাদা। এটিও XNOR।
+   - ধাপ ৩: (d) হলো $(\overline{A} + B)(A + \overline{B})$। গুণ করি: $\overline{A}A + \overline{A}\,\overline{B} + AB + B\overline{B}$। $\overline{A}A$ ও $B\overline{B}$ দুটিই 0, তাই থাকে $AB + \overline{A}\,\overline{B}$। আবার XNOR।
+   - ধাপ ৪: একই উত্তর তিনটি হতে পারে না। আলাদা শুধু **(c)**, সেটি XOR।
+
+   | A | B | (c) XOR | (a), (b), (d) XNOR |
    |---|---|---|---|
    | 0 | 0 | 0 | 1 |
    | 0 | 1 | 1 | 0 |
    | 1 | 0 | 1 | 0 |
    | 1 | 1 | 0 | 1 |
 
-   **Remember for the exam:**
-   - XOR SOP form: $A\overline{B} + \overline{A}B$; XOR POS form: $(A + B)(\overline{A} + \overline{B})$.
-   - XNOR SOP form: $AB + \overline{A}\,\overline{B}$; XNOR POS form: $(\overline{A} + B)(A + \overline{B})$.
-   - XNOR = $\overline{A \oplus B}$; XNOR is the equality (equivalence) gate.
+   মূল ছবি পাওয়া যায়নি, তাই উত্তরটি এসেছে অপশন বাদ দিয়ে। এমন ছবিতে XOR হলে সাধারণত দেখবেন: দুটি AND gate, প্রতিটির **একটি** করে input NOT হয়ে এসেছে, শেষে একটি OR।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a), (b), (d) তিনটিই XNOR, XOR-এর ঠিক উল্টো।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | | SOP রূপ | POS রূপ |
+   |---|---|---|
+   | XOR | $A\overline{B} + \overline{A}B$ | $(A + B)(\overline{A} + \overline{B})$ |
+   | XNOR | $AB + \overline{A}\,\overline{B}$ | $(\overline{A} + B)(A + \overline{B})$ |
+
+   - XNOR-কে equivalence gate-ও বলে, কারণ এটি দুটি bit সমান কি না বলে দেয়।
 
    </blockquote>
    </details>
