@@ -3632,29 +3632,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Microsoft Excel.** Excel is a spreadsheet program, not a web browser.
+   **সঠিক উত্তর: (d) Microsoft Excel।** Excel হিসাব ও table-এর কাজ করে, website দেখানোর জন্য বানানো নয়।
 
-   A *web browser* is application software that fetches web pages from the Internet and shows them on the screen. You type a web address (URL) and the browser requests the page using HTTP/HTTPS, then draws its text, pictures and videos. Google Chrome, Mozilla Firefox and Microsoft Edge all do this job.
+   **আগে বেসিকটা বুঝি**
 
-   Microsoft Excel belongs to Microsoft Office. It works with rows, columns and cells to store numbers and do calculations, charts and formulas. It is not made for browsing websites.
+   **Web browser** হলো এমন software, যা internet থেকে web page এনে পর্দায় দেখায়। আপনি ঠিকানা লেখেন, যেমন `google.com`। Browser সেই page চেয়ে পাঠায়, তারপর লেখা, ছবি আর video সাজিয়ে দেখায়।
 
-   Why the other options are wrong:
+   **Spreadsheet** হলো row ও column দিয়ে সাজানো বড় হিসাবের খাতা। এতে সংখ্যা লিখে যোগ, গড়, chart ইত্যাদি করা যায়।
 
-   - **(a) Google Chrome** — web browser made by Google.
-   - **(b) Mozilla Firefox** — open-source web browser made by Mozilla.
-   - **(c) Microsoft Edge** — Microsoft's web browser that replaced Internet Explorer.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   প্রতিটি software-কে একটি প্রশ্ন করুন: "এতে ঠিকানা লিখে website খোলা কি মূল কাজ?"
 
-   | Type | Examples |
+   - ধাপ ১: Chrome, Firefox, Edge: হ্যাঁ। তিনটিই এই কাজের জন্য বানানো।
+   - ধাপ ২: Excel: না। এর মূল কাজ row, column আর formula দিয়ে হিসাব।
+
+   তাই browser নয় **Microsoft Excel**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Google Chrome: Google-এর browser।
+   - (b) Mozilla Firefox: Mozilla-র open-source browser।
+   - (c) Microsoft Edge: Microsoft-এর browser। এখানে ফাঁদ হলো নামে "Microsoft"। Edge আর Excel দুটিই Microsoft-এর, কিন্তু কাজ আলাদা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | ধরন | উদাহরণ |
    |---|---|
-   | Web browser | Chrome, Firefox, Edge, Safari, Opera, Internet Explorer, Lynx (text-only) |
-   | Search engine | Google, Bing, Yahoo, DuckDuckGo, Baidu |
-   | Spreadsheet | MS Excel, Google Sheets, LibreOffice Calc |
-   | Word processor | MS Word, Google Docs, LibreOffice Writer |
+   | Web browser (page দেখায়) | Chrome, Firefox, Edge, Safari, Opera |
+   | Search engine (তথ্য খুঁজে দেয়) | Google, Bing, Yahoo, DuckDuckGo |
+   | Spreadsheet (হিসাব করে) | MS Excel, Google Sheets, LibreOffice Calc |
+   | Word processor (লেখালেখির জন্য) | MS Word, Google Docs, LibreOffice Writer |
 
-   - First graphical browser that became popular: Mosaic (1993).
-   - Default browser of Apple devices: Safari.
+   - Google Chrome browser, কিন্তু Google Search একটি search engine।
+   - প্রথম browser: WorldWideWeb (1990, Tim Berners-Lee)। ছবিসহ web-কে জনপ্রিয় করে Mosaic (1993)।
 
    </blockquote>
    </details>
@@ -10255,29 +10266,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Windows + P.** `Win+P` opens the *Project* panel, where you choose how Windows uses a second screen such as a projector: **PC screen only, Duplicate, Extend** or **Second screen only**.
+   **সঠিক উত্তর: (a) Windows + P।** P মানে Project, অর্থাৎ projector বা দ্বিতীয় পর্দায় ছবি দেখানোর menu খোলে এটি।
 
-   Here *P* stands for "project". Microsoft lists `Win+P` as the shortcut to choose a presentation display mode. *Duplicate* shows the same picture on both screens, *Extend* makes the two screens one wide desktop, and *Second screen only* turns off the laptop screen and uses only the projector.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   Laptop-এ projector লাগালে পর্দা হয় দুটি: laptop-এর নিজের পর্দা আর projector। কোনটিতে কী দেখা যাবে, তা ঠিক করার নাম **display mode**। Windows-এ চারটি mode আছে:
 
-   - **Windows + D** shows the desktop by hiding all windows; press it again to bring them back.
-   - **Windows + L** locks the computer.
-   - **Windows + R** opens the *Run* dialog box, where you can type a command such as `cmd` or `notepad`.
+   | Mode | Laptop-এর পর্দা | Projector |
+   |---|---|---|
+   | PC screen only | চলে | কিছু নেই |
+   | Duplicate | চলে | হুবহু একই ছবি |
+   | Extend | চলে | বাড়তি জায়গা, আলাদা কিছু রাখা যায় |
+   | Second screen only | বন্ধ | চলে |
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Shortcut | Action |
-   |---|---|
-   | Win+P | Project / display mode |
-   | Win+D | Show/hide desktop |
-   | Win+L | Lock PC |
-   | Win+R | Run dialog |
-   | Win+E | File Explorer |
-   | Win+I | Settings |
-   | Win+Tab | Task View |
-   | Win+M | Minimise all windows |
-   | Win+Shift+S | Screenshot of a part of the screen |
+   - ধাপ ১: ছাত্রছাত্রীদের সবাইকে slide দেখাবেন। `Windows + P` চাপলে এই চারটি mode-এর তালিকা আসে।
+   - ধাপ ২: সবাই আপনার পর্দাই দেখুক চাইলে **Duplicate**।
+   - ধাপ ৩: সবাই slide দেখবে, আর আপনি নিজের পর্দায় note দেখবেন, তাহলে **Extend**।
+
+   মনে রাখুন: **P** = **P**roject = **P**rojector।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Windows + D: সব window সরিয়ে **D**esktop দেখায়। আবার চাপলে ফিরে আসে। "D for Display" ভেবে ভুল করবেন না।
+   - (c) Windows + L: computer **L**ock করে।
+   - (d) Windows + R: **R**un box খোলে, যেখানে `notepad`-এর মতো নাম লিখে program চালানো যায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Win+**P** = Project, Win+**D** = Desktop, Win+**L** = Lock, Win+**R** = Run।
+   - Win+**E** = File Explorer, Win+**I** = Settings।
+   - বেশির ভাগ shortcut-এ অক্ষরটি কাজের প্রথম অক্ষর। সেটাই মনে রাখার চাবি।
 
    </blockquote>
    </details>
