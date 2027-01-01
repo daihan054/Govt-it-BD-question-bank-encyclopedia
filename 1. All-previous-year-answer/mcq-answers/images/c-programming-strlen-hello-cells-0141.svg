@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="290" viewBox="0 0 720 290" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="720" height="290" fill="#ffffff"/>
+<text x="110" y="40" font-size="22" fill="#b91c1c" text-anchor="middle" font-weight="bold">str</text>
+<path d="M110 48L110.0 64.0" stroke="#b91c1c" fill="none" stroke-width="3"/>
+<path d="M110 78L103.0 64.0L117.0 64.0Z" stroke="#b91c1c" fill="#b91c1c" stroke-width="1"/>
+<rect x="60" y="82" width="100" height="66" rx="0" fill="#bbf7d0" stroke="#15803d" stroke-width="3"/>
+<text x="110" y="125" font-size="30" fill="#1c2434" text-anchor="middle" font-weight="bold">H</text>
+<text x="110" y="176" font-size="20" fill="#15803d" text-anchor="middle" font-weight="bold">1</text>
+<rect x="160" y="82" width="100" height="66" rx="0" fill="#bbf7d0" stroke="#15803d" stroke-width="3"/>
+<text x="210" y="125" font-size="30" fill="#1c2434" text-anchor="middle" font-weight="bold">e</text>
+<text x="210" y="176" font-size="20" fill="#15803d" text-anchor="middle" font-weight="bold">2</text>
+<rect x="260" y="82" width="100" height="66" rx="0" fill="#bbf7d0" stroke="#15803d" stroke-width="3"/>
+<text x="310" y="125" font-size="30" fill="#1c2434" text-anchor="middle" font-weight="bold">l</text>
+<text x="310" y="176" font-size="20" fill="#15803d" text-anchor="middle" font-weight="bold">3</text>
+<rect x="360" y="82" width="100" height="66" rx="0" fill="#bbf7d0" stroke="#15803d" stroke-width="3"/>
+<text x="410" y="125" font-size="30" fill="#1c2434" text-anchor="middle" font-weight="bold">l</text>
+<text x="410" y="176" font-size="20" fill="#15803d" text-anchor="middle" font-weight="bold">4</text>
+<rect x="460" y="82" width="100" height="66" rx="0" fill="#bbf7d0" stroke="#15803d" stroke-width="3"/>
+<text x="510" y="125" font-size="30" fill="#1c2434" text-anchor="middle" font-weight="bold">o</text>
+<text x="510" y="176" font-size="20" fill="#15803d" text-anchor="middle" font-weight="bold">5</text>
+<rect x="560" y="82" width="100" height="66" rx="0" fill="#e2e8f0" stroke="#94a3b8" stroke-width="3"/>
+<text x="610" y="125" font-size="28" fill="#b91c1c" text-anchor="middle" font-weight="bold">\0</text>
+<text x="610" y="176" font-size="20" fill="#b91c1c" text-anchor="middle" font-weight="bold">থামো</text>
+<path d="M62 196V208H558V196" stroke="#15803d" fill="none" stroke-width="3"/>
+<text x="310" y="240" font-size="23" fill="#15803d" text-anchor="middle" font-weight="bold">strlen = 5</text>
+<text x="610" y="240" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">sizeof = 6</text>
+<text x="610" y="266" font-size="18" fill="#1c2434" text-anchor="middle">(\0 সহ)</text>
+</svg>

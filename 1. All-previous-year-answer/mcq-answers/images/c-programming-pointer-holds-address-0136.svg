@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="270" viewBox="0 0 720 270" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="720" height="270" fill="#ffffff"/>
+<text x="180" y="40" font-size="22" fill="#b91c1c" text-anchor="middle" font-weight="bold">int *p = &amp;x;</text>
+<text x="540" y="40" font-size="22" fill="#1d4ed8" text-anchor="middle" font-weight="bold">int x = 10;</text>
+<rect x="80" y="60" width="200" height="70" rx="8" fill="#fef2f2" stroke="#b91c1c" stroke-width="2"/>
+<text x="180" y="105" font-size="28" fill="#b91c1c" text-anchor="middle" font-weight="bold">1000</text>
+<rect x="440" y="60" width="200" height="70" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="540" y="105" font-size="28" fill="#1d4ed8" text-anchor="middle" font-weight="bold">10</text>
+<path d="M280 95L424.0 95.0" stroke="#b91c1c" fill="none" stroke-width="3"/>
+<path d="M438 95L424.0 102.0L424.0 88.0Z" stroke="#b91c1c" fill="#b91c1c" stroke-width="1"/>
+<text x="180" y="162" font-size="19" fill="#1c2434" text-anchor="middle">p-এর ভেতরে: একটি address</text>
+<text x="540" y="162" font-size="19" fill="#1c2434" text-anchor="middle">x-এর ঠিকানা: 1000</text>
+<rect x="110" y="195" width="500" height="50" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+<text x="360" y="228" font-size="22" fill="#15803d" text-anchor="middle" font-weight="bold">Address 1000 একটি পূর্ণ সংখ্যা</text>
+</svg>

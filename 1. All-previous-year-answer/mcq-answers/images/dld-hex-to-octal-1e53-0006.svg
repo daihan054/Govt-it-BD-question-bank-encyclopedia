@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="270" viewBox="0 0 820 270" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="820" height="270" fill="#ffffff"/>
+<text x="20" y="137" font-size="18" fill="#222" text-anchor="start" font-weight="bold">Bit</text>
+<rect x="100" y="110" width="38" height="40" fill="#ffffff" stroke="#444" stroke-width="1.5"/>
+<text x="119.0" y="138" font-size="22" fill="#222" text-anchor="middle" font-weight="bold">0</text>
+<rect x="138" y="110" width="38" height="40" fill="#ffffff" stroke="#444" stroke-width="1.5"/>
+<text x="157.0" y="138" font-size="22" fill="#222" text-anchor="middle" font-weight="bold">0</text>
+<rect x="176" y="110" width="38" height="40" fill="#ffffff" stroke="#444" stroke-width="1.5"/>
+<text x="195.0" y="138" font-size="22" fill="#222" text-anchor="middle" font-weight="bold">0</text>
+<rect x="214" y="110" width="38" height="40" fill="#ffffff" stroke="#444" stroke-width="1.5"/>
+<text x="233.0" y="138" font-size="22" fill="#222" text-anchor="middle" font-weight="bold">1</text>
+<rect x="252" y="110" width="38" height="40" fill="#ffffff" stroke="#444" stroke-width="1.5"/>
+<text x="271.0" y="138" font-size="22" fill="#222" text-anchor="middle" font-weight="bold">1</text>
+<rect x="290" y="110" width="38" height="40" fill="#ffffff" stroke="#444" stroke-width="1.5"/>
+<text x="309.0" y="138" font-size="22" fill="#222" text-anchor="middle" font-weight="bold">1</text>
+<rect x="328" y="110" width="38" height="40" fill="#ffffff" stroke="#444" stroke-width="1.5"/>
+<text x="347.0" y="138" font-size="22" fill="#222" text-anchor="middle" font-weight="bold">1</text>
+<rect x="366" y="110" width="38" height="40" fill="#ffffff" stroke="#444" stroke-width="1.5"/>
+<text x="385.0" y="138" font-size="22" fill="#222" text-anchor="middle" font-weight="bold">0</text>
+<rect x="434" y="110" width="38" height="40" fill="#ffffff" stroke="#444" stroke-width="1.5"/>
+<text x="453.0" y="138" font-size="22" fill="#222" text-anchor="middle" font-weight="bold">0</text>
+<rect x="472" y="110" width="38" height="40" fill="#ffffff" stroke="#444" stroke-width="1.5"/>
+<text x="491.0" y="138" font-size="22" fill="#222" text-anchor="middle" font-weight="bold">1</text>
+<rect x="510" y="110" width="38" height="40" fill="#ffffff" stroke="#444" stroke-width="1.5"/>
+<text x="529.0" y="138" font-size="22" fill="#222" text-anchor="middle" font-weight="bold">0</text>
+<rect x="548" y="110" width="38" height="40" fill="#ffffff" stroke="#444" stroke-width="1.5"/>
+<text x="567.0" y="138" font-size="22" fill="#222" text-anchor="middle" font-weight="bold">1</text>
+<rect x="586" y="110" width="38" height="40" fill="#ffffff" stroke="#444" stroke-width="1.5"/>
+<text x="605.0" y="138" font-size="22" fill="#222" text-anchor="middle" font-weight="bold">0</text>
+<rect x="624" y="110" width="38" height="40" fill="#ffffff" stroke="#444" stroke-width="1.5"/>
+<text x="643.0" y="138" font-size="22" fill="#222" text-anchor="middle" font-weight="bold">0</text>
+<rect x="662" y="110" width="38" height="40" fill="#ffffff" stroke="#444" stroke-width="1.5"/>
+<text x="681.0" y="138" font-size="22" fill="#222" text-anchor="middle" font-weight="bold">1</text>
+<rect x="700" y="110" width="38" height="40" fill="#ffffff" stroke="#444" stroke-width="1.5"/>
+<text x="719.0" y="138" font-size="22" fill="#222" text-anchor="middle" font-weight="bold">1</text>
+<rect x="738" y="110" width="38" height="40" fill="#fff3b0" stroke="#444" stroke-width="1.5"/>
+<text x="757.0" y="138" font-size="22" fill="#222" text-anchor="middle" font-weight="bold">0</text>
+<text x="419" y="142" font-size="34" fill="#222" text-anchor="middle" font-weight="bold">.</text>
+<rect x="103" y="62" width="146" height="36" fill="#cfe3ff" stroke="#444" stroke-width="1.5"/>
+<text x="176" y="88" font-size="22" fill="#222" text-anchor="middle" font-weight="bold">1</text>
+<rect x="255" y="62" width="146" height="36" fill="#cfe3ff" stroke="#444" stroke-width="1.5"/>
+<text x="328" y="88" font-size="22" fill="#222" text-anchor="middle" font-weight="bold">E</text>
+<rect x="437" y="62" width="146" height="36" fill="#cfe3ff" stroke="#444" stroke-width="1.5"/>
+<text x="510" y="88" font-size="22" fill="#222" text-anchor="middle" font-weight="bold">5</text>
+<rect x="589" y="62" width="146" height="36" fill="#cfe3ff" stroke="#444" stroke-width="1.5"/>
+<text x="662" y="88" font-size="22" fill="#222" text-anchor="middle" font-weight="bold">3</text>
+<text x="138" y="186" font-size="16" fill="#777" text-anchor="middle">বাদ</text>
+<rect x="179" y="162" width="108" height="36" fill="#c8e6c9" stroke="#444" stroke-width="1.5"/>
+<text x="233.0" y="188" font-size="22" fill="#222" text-anchor="middle" font-weight="bold">3</text>
+<rect x="293" y="162" width="108" height="36" fill="#c8e6c9" stroke="#444" stroke-width="1.5"/>
+<text x="347.0" y="188" font-size="22" fill="#222" text-anchor="middle" font-weight="bold">6</text>
+<rect x="437" y="162" width="108" height="36" fill="#c8e6c9" stroke="#444" stroke-width="1.5"/>
+<text x="491.0" y="188" font-size="22" fill="#222" text-anchor="middle" font-weight="bold">2</text>
+<rect x="551" y="162" width="108" height="36" fill="#c8e6c9" stroke="#444" stroke-width="1.5"/>
+<text x="605.0" y="188" font-size="22" fill="#222" text-anchor="middle" font-weight="bold">4</text>
+<rect x="665" y="162" width="108" height="36" fill="#c8e6c9" stroke="#444" stroke-width="1.5"/>
+<text x="719.0" y="188" font-size="22" fill="#222" text-anchor="middle" font-weight="bold">6</text>
+<text x="20" y="88" font-size="18" fill="#222" text-anchor="start" font-weight="bold">Hex</text>
+<text x="20" y="188" font-size="18" fill="#222" text-anchor="start" font-weight="bold">Octal</text>
+<text x="410" y="30" font-size="18" fill="#222" text-anchor="middle">একই bit, দুইভাবে ভাগ করা</text>
+<text x="410" y="240" font-size="22" fill="#222" text-anchor="middle" font-weight="bold">1E.53 (hex) = 36.246 (octal)</text>
+</svg>

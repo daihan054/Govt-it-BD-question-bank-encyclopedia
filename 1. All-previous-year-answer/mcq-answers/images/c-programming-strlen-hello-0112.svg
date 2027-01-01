@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="270" viewBox="0 0 760 270" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="760" height="270" fill="#ffffff"/>
+<rect x="130" y="60" width="91" height="56" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="175" y="97" font-size="24" fill="#111827" text-anchor="middle" font-weight="bold">H</text>
+<text x="175" y="45" font-size="17" fill="#111827" text-anchor="middle">0</text>
+<rect x="225" y="60" width="91" height="56" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="270" y="97" font-size="24" fill="#111827" text-anchor="middle" font-weight="bold">e</text>
+<text x="270" y="45" font-size="17" fill="#111827" text-anchor="middle">1</text>
+<rect x="320" y="60" width="91" height="56" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="365" y="97" font-size="24" fill="#111827" text-anchor="middle" font-weight="bold">l</text>
+<text x="365" y="45" font-size="17" fill="#111827" text-anchor="middle">2</text>
+<rect x="415" y="60" width="91" height="56" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="460" y="97" font-size="24" fill="#111827" text-anchor="middle" font-weight="bold">l</text>
+<text x="460" y="45" font-size="17" fill="#111827" text-anchor="middle">3</text>
+<rect x="510" y="60" width="91" height="56" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="555" y="97" font-size="24" fill="#111827" text-anchor="middle" font-weight="bold">o</text>
+<text x="555" y="45" font-size="17" fill="#111827" text-anchor="middle">4</text>
+<rect x="605" y="60" width="91" height="56" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="650" y="97" font-size="24" fill="#111827" text-anchor="middle" font-weight="bold">\0</text>
+<text x="650" y="45" font-size="17" fill="#111827" text-anchor="middle">5</text>
+<rect x="20" y="64" width="70" height="48" rx="6" fill="#bbf7d0" stroke="#16a34a" stroke-width="2"/>
+<text x="55" y="95" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">str</text>
+<line x1="90" y1="88" x2="127" y2="88" stroke="#16a34a" stroke-width="3"/>
+<polygon points="127.0,88.0 116.2,82.8 116.2,93.2" fill="#16a34a"/>
+<line x1="130" y1="140" x2="600" y2="140" stroke="#2563eb" stroke-width="3"/>
+<text x="365" y="170" font-size="20" fill="#2563eb" text-anchor="middle" font-weight="bold">strlen গোনে: 5</text>
+<line x1="130" y1="200" x2="696" y2="200" stroke="#b45309" stroke-width="3"/>
+<text x="413" y="232" font-size="20" fill="#b45309" text-anchor="middle" font-weight="bold">sizeof("Hello") গোনে: 6 byte</text></svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="330" viewBox="0 0 840 330" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="840" height="330" fill="#ffffff"/>
+<text x="300" y="32" font-size="16" fill="#0f172a" text-anchor="middle">lock ধরে রাখার সময়</text>
+<line x1="690" y1="50" x2="690" y2="290" stroke="#b91c1c" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text x="690" y="40" font-size="18" fill="#b91c1c" text-anchor="middle" font-weight="bold">commit</text>
+<text x="20" y="98" font-size="17" fill="#0f172a" text-anchor="start" font-weight="bold">Basic 2PL</text>
+<rect x="160" y="62" width="270" height="26" rx="5" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="295.0" y="81" font-size="16" fill="#0f172a" text-anchor="middle">read lock (S)</text>
+<rect x="160" y="94" width="380" height="26" rx="5" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="350.0" y="113" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">write lock (X)</text>
+<text x="20" y="178" font-size="17" fill="#0f172a" text-anchor="start" font-weight="bold">Strict 2PL</text>
+<rect x="160" y="142" width="270" height="26" rx="5" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="295.0" y="161" font-size="16" fill="#0f172a" text-anchor="middle">read lock (S)</text>
+<rect x="160" y="174" width="530" height="26" rx="5" fill="#dcfce7" stroke="#475569" stroke-width="1.5"/>
+<text x="425.0" y="193" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">write lock (X)</text>
+<text x="20" y="258" font-size="17" fill="#0f172a" text-anchor="start" font-weight="bold">Rigorous 2PL</text>
+<rect x="160" y="222" width="530" height="26" rx="5" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="425.0" y="241" font-size="16" fill="#0f172a" text-anchor="middle">read lock (S)</text>
+<rect x="160" y="254" width="530" height="26" rx="5" fill="#dcfce7" stroke="#475569" stroke-width="1.5"/>
+<text x="425.0" y="273" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">write lock (X)</text>
+<line x1="160" y1="300" x2="788.0" y2="300.0" stroke="#475569" stroke-width="2.5"/>
+<polygon points="800,300 788.0,307.0 788.0,293.0" fill="#475569"/>
+<text x="800" y="325" font-size="16" fill="#0f172a" text-anchor="end">সময়</text>
+</svg>

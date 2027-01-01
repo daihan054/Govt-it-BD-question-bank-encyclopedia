@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="350" viewBox="0 0 760 350" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="18">
+<rect width="760" height="350" fill="#fff"/>
+<path d="M110 160V90H600M110 220V300H600" fill="none" stroke="#334155" stroke-width="3"/>
+<circle cx="110" cy="190" r="34" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/><text x="110" y="196" text-anchor="middle" font-weight="bold">60 V</text>
+<path d="M180 80V100L198 90Z" fill="#16a34a"/><text x="190" y="66" text-anchor="middle" fill="#15803d" font-weight="bold" font-size="20">মোট 11 A</text>
+<path d="M300 90V150M300 230V300" stroke="#334155" stroke-width="3"/><rect x="278" y="150" width="44" height="80" fill="#fef3c7" stroke="#b45309" stroke-width="3"/><text x="332" y="196" font-weight="bold">10 Ω</text><path d="M292 252H308L300 270Z" fill="#2563eb"/><text x="316" y="268" fill="#1d4ed8" font-weight="bold">6 A</text>
+<path d="M450 90V150M450 230V300" stroke="#334155" stroke-width="3"/><rect x="428" y="150" width="44" height="80" fill="#fef3c7" stroke="#b45309" stroke-width="3"/><text x="482" y="196" font-weight="bold">20 Ω</text><path d="M442 252H458L450 270Z" fill="#2563eb"/><text x="466" y="268" fill="#1d4ed8" font-weight="bold">3 A</text>
+<path d="M600 90V150M600 230V300" stroke="#334155" stroke-width="3"/><rect x="578" y="150" width="44" height="80" fill="#fef3c7" stroke="#b45309" stroke-width="3"/><text x="632" y="196" font-weight="bold">30 Ω</text><path d="M592 252H608L600 270Z" fill="#2563eb"/><text x="616" y="268" fill="#1d4ed8" font-weight="bold">2 A</text>
+<text x="430" y="332" text-anchor="middle">6 + 3 + 2 = 11 A</text></svg>

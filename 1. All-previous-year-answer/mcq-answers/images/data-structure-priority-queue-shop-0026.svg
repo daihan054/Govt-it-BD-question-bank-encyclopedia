@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="300" viewBox="0 0 820 300" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="820" height="300" fill="#ffffff"/>
+<text x="30" y="36" font-size="19" fill="#1c2434" text-anchor="start" font-weight="bold">আসার order:</text>
+<rect x="30" y="52" width="178" height="56" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+<text x="119.0" y="87.0" font-size="20" fill="#1c2434" text-anchor="middle">A সাধারণ</text>
+<rect x="225" y="52" width="178" height="56" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+<text x="314.0" y="87.0" font-size="20" fill="#1c2434" text-anchor="middle">B সাধারণ</text>
+<rect x="420" y="52" width="178" height="56" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+<text x="509.0" y="87.0" font-size="20" fill="#1c2434" text-anchor="middle">C সাধারণ</text>
+<rect x="615" y="52" width="178" height="56" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="704.0" y="87.0" font-size="20" fill="#1c2434" text-anchor="middle">V বিশেষ</text>
+<path d="M410 122L410 165" fill="none" stroke="#475569" stroke-width="2.5"/>
+<polygon points="410.0,168.0 415.3,155.3 404.7,155.3" fill="#475569"/>
+<text x="30" y="175" font-size="19" fill="#1c2434" text-anchor="start" font-weight="bold">সেবা পাওয়ার order:</text>
+<rect x="30" y="192" width="178" height="56" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="119.0" y="227.0" font-size="20" fill="#1c2434" text-anchor="middle">V বিশেষ</text>
+<rect x="225" y="192" width="178" height="56" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+<text x="314.0" y="227.0" font-size="20" fill="#1c2434" text-anchor="middle">A সাধারণ</text>
+<rect x="420" y="192" width="178" height="56" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+<text x="509.0" y="227.0" font-size="20" fill="#1c2434" text-anchor="middle">B সাধারণ</text>
+<rect x="615" y="192" width="178" height="56" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+<text x="704.0" y="227.0" font-size="20" fill="#1c2434" text-anchor="middle">C সাধারণ</text>
+<text x="410" y="284" font-size="19" fill="#1c2434" text-anchor="middle">V সবার শেষে এসেও আগে; A, B, C আসার order-এই</text>
+</svg>

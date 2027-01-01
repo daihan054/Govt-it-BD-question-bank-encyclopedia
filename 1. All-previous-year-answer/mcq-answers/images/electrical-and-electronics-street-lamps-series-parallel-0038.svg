@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="330" viewBox="0 0 820 330" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="18" text-anchor="middle">
+<rect width="820" height="330" fill="#fff"/>
+<text x="200" y="34" font-size="21" font-weight="bold" fill="#b91c1c">Series</text><text x="610" y="34" font-size="21" font-weight="bold" fill="#15803d">Parallel</text>
+<line x1="395" y1="20" x2="395" y2="310" stroke="#cbd5e1" stroke-width="2"/>
+<path d="M53 130V90H360V250H53V210M453 130V90H750M453 210V250H750M570 90V250M660 90V250M750 90V250" fill="none" stroke="#334155" stroke-width="3"/>
+<g fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"><rect x="15" y="130" width="76" height="80" rx="6"/><rect x="415" y="130" width="76" height="80" rx="6"/></g>
+<text x="53" y="176">220 V</text><text x="453" y="176">220 V</text>
+<circle cx="130" cy="90" r="22" fill="#e2e8f0" stroke="#334155" stroke-width="3"/>
+<circle cx="210" cy="90" r="22" fill="#e2e8f0" stroke="#334155" stroke-width="3"/>
+<path d="M198 78L222 102M222 78L198 102" stroke="#dc2626" stroke-width="5"/>
+<circle cx="290" cy="90" r="22" fill="#e2e8f0" stroke="#334155" stroke-width="3"/>
+<circle cx="570" cy="170" r="22" fill="#fde047" stroke="#334155" stroke-width="3"/>
+<circle cx="660" cy="170" r="22" fill="#e2e8f0" stroke="#334155" stroke-width="3"/>
+<path d="M648 158L672 182M672 158L648 182" stroke="#dc2626" stroke-width="5"/>
+<circle cx="750" cy="170" r="22" fill="#fde047" stroke="#334155" stroke-width="3"/>
+<text x="205" y="290">একটি নষ্ট, তাই সব বন্ধ</text><text x="610" y="290">একটি নষ্ট, বাকিগুলো জ্বলছে</text></svg>

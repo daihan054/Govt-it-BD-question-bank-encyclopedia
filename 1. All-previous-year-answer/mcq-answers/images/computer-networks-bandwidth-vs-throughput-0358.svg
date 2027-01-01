@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="230" viewBox="0 0 760 230" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="760" height="230" fill="#ffffff"/>
+<text x="380" y="36" font-size="20" font-weight="bold" text-anchor="middle" fill="#1d4ed8">Bandwidth = 100 Mbps (সর্বোচ্চ ক্ষমতা)</text>
+<rect x="40" y="55" width="680" height="100" rx="10" fill="#e2e8f0" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="43" y="92" width="660" height="60" rx="6" fill="#86efac"/>
+<text x="380" y="81" font-size="17" text-anchor="middle" fill="#475569">ভিড়, ভুল ও দেরিতে নষ্ট: 40 Mbps</text>
+<text x="360" y="129" font-size="20" font-weight="bold" text-anchor="middle">Throughput = 60 Mbps</text>
+<path d="M655 122 L635 110 L635 134 Z" fill="#15803d"/><line x1="560" y1="122" x2="637" y2="122" stroke="#15803d" stroke-width="4"/>
+<text x="380" y="197" font-size="18" text-anchor="middle">আপনি বাস্তবে সবুজ অংশটুকুই পান</text>
+</svg>

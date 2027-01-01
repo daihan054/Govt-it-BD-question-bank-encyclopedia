@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="250" viewBox="0 0 800 250" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="800" height="250" fill="#ffffff"/>
+<defs><marker id="g" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0,0 L8,4 L0,8 z" fill="#94a3b8"/></marker><marker id="b" markerWidth="18" markerHeight="18" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0,0 L8,4 L0,8 z" fill="#16a34a"/></marker></defs>
+<path d="M505,150 Q350,10 175,146" fill="none" stroke="#16a34a" stroke-width="6" marker-end="url(#b)"/>
+<path d="M505,150 Q400,70 292,146" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#g)"/>
+<path d="M505,150 Q560,90 612,146" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#g)"/>
+<path d="M505,150 Q610,50 720,146" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#g)"/>
+<g font-size="20" fill="#111827" text-anchor="middle">
+<rect x="20" y="152" width="90" height="46" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/><text x="65" y="182">The</text>
+<rect x="125" y="152" width="90" height="46" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="4"/><text x="170" y="182" font-weight="bold">cat</text>
+<rect x="240" y="152" width="100" height="46" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/><text x="290" y="182">slept</text>
+<rect x="355" y="152" width="100" height="46" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/><text x="405" y="182">because</text>
+<rect x="470" y="152" width="75" height="46" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="4"/><text x="507" y="182" font-weight="bold">it</text>
+<rect x="570" y="152" width="85" height="46" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/><text x="612" y="182">was</text>
+<rect x="675" y="152" width="95" height="46" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/><text x="722" y="182">tired</text></g>
+<text x="400" y="32" font-size="18" text-anchor="middle" fill="#111827">it কার দিকে কত মনোযোগ দিচ্ছে?</text>
+<text x="400" y="232" font-size="17" text-anchor="middle" fill="#166534">মোটা তীর = বেশি মনোযোগ (attention)</text></svg>

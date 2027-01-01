@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="870" height="275" viewBox="0 0 870 275" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="870" height="275" fill="#ffffff"/><text x="110" y="35" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Source code</text>
+<rect x="20" y="130" width="180" height="56" rx="6" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/><text x="110.0" y="164.0" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">x = a + 5;</text>
+<text x="400" y="35" font-size="18" fill="#ea580c" text-anchor="middle" font-weight="bold">Tokens</text>
+<text x="730" y="35" font-size="18" fill="#16a34a" text-anchor="middle" font-weight="bold">Parse tree</text>
+<rect x="335" y="75" width="58" height="48" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/><text x="364.0" y="105.0" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">x</text>
+<rect x="405" y="75" width="58" height="48" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/><text x="434.0" y="105.0" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">=</text>
+<rect x="335" y="137" width="58" height="48" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/><text x="364.0" y="167.0" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">a</text>
+<rect x="405" y="137" width="58" height="48" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/><text x="434.0" y="167.0" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">+</text>
+<rect x="335" y="199" width="58" height="48" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/><text x="364.0" y="229.0" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">5</text>
+<rect x="405" y="199" width="58" height="48" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/><text x="434.0" y="229.0" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">;</text>
+<line x1="206" y1="158" x2="325" y2="158" stroke="#374151" stroke-width="2.5"/><polygon points="325.0,158.0 315.1,153.2 315.1,162.8" fill="#374151"/>
+<text x="265" y="140" font-size="17" fill="#ea580c" text-anchor="middle" font-weight="bold">lexical</text>
+<text x="265" y="185" font-size="17" fill="#ea580c" text-anchor="middle" font-weight="bold">analysis</text>
+<line x1="470" y1="158" x2="580" y2="158" stroke="#374151" stroke-width="2.5"/><polygon points="580.0,158.0 570.1,153.2 570.1,162.8" fill="#374151"/>
+<text x="523" y="140" font-size="17" fill="#16a34a" text-anchor="middle" font-weight="bold">syntax</text>
+<text x="523" y="185" font-size="17" fill="#16a34a" text-anchor="middle" font-weight="bold">analysis</text>
+<line x1="705" y1="80" x2="625" y2="155" stroke="#6b7280" stroke-width="2.5"/>
+<line x1="705" y1="80" x2="685" y2="155" stroke="#6b7280" stroke-width="2.5"/>
+<line x1="705" y1="80" x2="755" y2="155" stroke="#6b7280" stroke-width="2.5"/>
+<line x1="705" y1="80" x2="835" y2="155" stroke="#6b7280" stroke-width="2.5"/>
+<line x1="755" y1="155" x2="690" y2="235" stroke="#6b7280" stroke-width="2.5"/>
+<line x1="755" y1="155" x2="755" y2="235" stroke="#6b7280" stroke-width="2.5"/>
+<line x1="755" y1="155" x2="820" y2="235" stroke="#6b7280" stroke-width="2.5"/>
+<rect x="650" y="58" width="110" height="40" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="705.0" y="84.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">statement</text>
+<rect x="607.0" y="138" width="36" height="36" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="625.0" y="162.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">x</text>
+<rect x="667.0" y="138" width="36" height="36" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="685.0" y="162.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">=</text>
+<rect x="723.0" y="138" width="64" height="36" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="755.0" y="162.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">expr</text>
+<rect x="817.0" y="138" width="36" height="36" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="835.0" y="162.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">;</text>
+<rect x="672" y="220" width="36" height="36" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="690.0" y="244.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">a</text>
+<rect x="737" y="220" width="36" height="36" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="755.0" y="244.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">+</text>
+<rect x="802" y="220" width="36" height="36" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="820.0" y="244.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">5</text></svg>

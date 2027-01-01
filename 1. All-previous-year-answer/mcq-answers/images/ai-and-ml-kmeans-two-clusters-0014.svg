@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="230" viewBox="0 0 760 230" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="760" height="230" fill="#ffffff"/>
+<rect x="55" y="60" width="190" height="95" rx="40" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><rect x="505" y="60" width="190" height="95" rx="40" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<path d="M30,130 H730" stroke="#64748b" stroke-width="2"/>
+<g fill="#2563eb"><circle cx="100" cy="130" r="9"/><circle cx="150" cy="130" r="9"/><circle cx="200" cy="130" r="9"/></g><g fill="#ea580c"><circle cx="550" cy="130" r="9"/><circle cx="600" cy="130" r="9"/><circle cx="650" cy="130" r="9"/></g>
+<path d="M150,74 l5,11 12,1 -9,8 3,12 -11,-6 -11,6 3,-12 -9,-8 12,-1 z" fill="#1e3a8a"/><path d="M600,74 l5,11 12,1 -9,8 3,12 -11,-6 -11,6 3,-12 -9,-8 12,-1 z" fill="#7c2d12"/>
+<g font-size="18" text-anchor="middle" fill="#111827"><text x="100" y="182">1</text><text x="150" y="182">2</text><text x="200" y="182">3</text><text x="550" y="182">10</text><text x="600" y="182">11</text><text x="650" y="182">12</text>
+<text x="150" y="40" font-weight="bold">দল 1: centroid = 2</text><text x="600" y="40" font-weight="bold">দল 2: centroid = 11</text><text x="375" y="215">K = 2, তাই দুটি দল</text></g></svg>

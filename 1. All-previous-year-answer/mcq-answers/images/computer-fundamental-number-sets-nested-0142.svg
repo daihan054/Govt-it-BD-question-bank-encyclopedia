@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="760" height="400" fill="#ffffff"/>
+<rect x="15" y="15" width="730" height="370" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="35" y="50" font-size="19" fill="#16a34a" text-anchor="start" font-weight="bold">Real</text>
+<text x="725" y="50" font-size="18" fill="#111827" text-anchor="end">2.5, √2, π</text>
+<rect x="40" y="73" width="680" height="300" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="60" y="108" font-size="19" fill="#7c3aed" text-anchor="start" font-weight="bold">Rational</text>
+<text x="700" y="108" font-size="18" fill="#111827" text-anchor="end">1/2, 0.333...</text>
+<rect x="65" y="131" width="630" height="230" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="85" y="166" font-size="19" fill="#ea580c" text-anchor="start" font-weight="bold">Integer</text>
+<text x="675" y="166" font-size="18" fill="#111827" text-anchor="end">−3, −2, −1</text>
+<rect x="90" y="189" width="580" height="160" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="110" y="224" font-size="19" fill="#2563eb" text-anchor="start" font-weight="bold">Whole</text>
+<text x="650" y="224" font-size="18" fill="#111827" text-anchor="end">0</text>
+<rect x="115" y="247" width="530" height="90" rx="10" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="135" y="282" font-size="19" fill="#374151" text-anchor="start" font-weight="bold">Natural</text>
+<text x="625" y="282" font-size="18" fill="#111827" text-anchor="end">1, 2, 3, ...</text>
+</svg>

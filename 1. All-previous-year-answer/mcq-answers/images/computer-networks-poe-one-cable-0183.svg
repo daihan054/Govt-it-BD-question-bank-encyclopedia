@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="210" viewBox="0 0 860 210" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="860" height="210" fill="#ffffff"/><rect x="15" y="60" width="200" height="90" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="115.0" y="100.0" font-size="19" fill="#111827" text-anchor="middle" font-weight="bold">PoE switch</text>
+<text x="115.0" y="122.0" font-size="19" fill="#111827" text-anchor="middle">(PSE)</text>
+<rect x="645" y="60" width="200" height="90" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="745.0" y="100.0" font-size="19" fill="#111827" text-anchor="middle" font-weight="bold">IP camera</text>
+<text x="745.0" y="122.0" font-size="19" fill="#111827" text-anchor="middle">(PD)</text>
+<polygon points="643,90 633.0,95.0 633.0,85.0" fill="#2563eb"/>
+<line x1="430" y1="90" x2="633.0" y2="90.0" stroke="#2563eb" stroke-width="5"/>
+<polygon points="217,90 227.0,85.0 227.0,95.0" fill="#2563eb"/>
+<line x1="430" y1="90" x2="227.0" y2="90.0" stroke="#2563eb" stroke-width="5"/>
+<polygon points="643,120 633.0,125.0 633.0,115.0" fill="#ea580c"/>
+<line x1="215" y1="120" x2="633.0" y2="120.0" stroke="#ea580c" stroke-width="5"/>
+<text x="430" y="75" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">data (দুই দিকেই)</text>
+<text x="430" y="150" font-size="17" fill="#ea580c" text-anchor="middle" font-weight="bold">electric power</text>
+<text x="430" y="190" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">দুটোই একটিমাত্র Ethernet cable-এর ভেতরে</text></svg>

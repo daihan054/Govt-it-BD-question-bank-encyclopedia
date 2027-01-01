@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="330" viewBox="0 0 860 330" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="860" height="330" fill="#ffffff"/>
+<text x="20" y="35" font-size="19" font-weight="bold" fill="#dc2626">নাম লিখলে</text>
+<rect x="20" y="55" width="210" height="70" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="125" y="97" font-size="18" text-anchor="middle" fill="#111827">www.example.com</text>
+<line x1="230" y1="90" x2="330" y2="90" stroke="#374151" stroke-width="2.5"/><polygon points="340,90 329,84 329,96" fill="#374151"/>
+<rect x="342" y="55" width="190" height="70" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="3"/><text x="437" y="85" font-size="20" font-weight="bold" text-anchor="middle" fill="#dc2626">DNS</text><text x="437" y="110" font-size="16" text-anchor="middle" fill="#111827">নাম থেকে IP</text>
+<line x1="532" y1="90" x2="640" y2="90" stroke="#9ca3af" stroke-width="2.5" stroke-dasharray="8 6"/><line x1="574" y1="78" x2="598" y2="102" stroke="#dc2626" stroke-width="5"/><line x1="598" y1="78" x2="574" y2="102" stroke="#dc2626" stroke-width="5"/>
+<rect x="642" y="55" width="198" height="70" rx="8" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/><text x="741" y="97" font-size="18" text-anchor="middle" fill="#6b7280">Web server</text>
+<text x="437" y="155" font-size="17" text-anchor="middle" fill="#dc2626">এখানেই আটকে যায়</text>
+<text x="20" y="205" font-size="19" font-weight="bold" fill="#16a34a">IP address লিখলে</text>
+<rect x="20" y="225" width="210" height="70" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="125" y="267" font-size="18" text-anchor="middle" fill="#111827">203.0.113.10</text>
+<line x1="230" y1="260" x2="630" y2="260" stroke="#16a34a" stroke-width="3"/><polygon points="640,260 628,253 628,267" fill="#16a34a"/>
+<text x="437" y="245" font-size="17" text-anchor="middle" fill="#16a34a">DNS লাগে না, সরাসরি যায়</text>
+<rect x="642" y="225" width="198" height="70" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="741" y="255" font-size="18" text-anchor="middle" fill="#111827">Web server</text><text x="741" y="280" font-size="16" text-anchor="middle" fill="#16a34a">site খোলে</text></svg>

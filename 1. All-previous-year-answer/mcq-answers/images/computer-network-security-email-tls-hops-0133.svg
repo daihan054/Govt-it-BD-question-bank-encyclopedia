@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="230" viewBox="0 0 840 230" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 z" fill="#2e7d32"/></marker></defs>
+<rect width="840" height="230" fill="#ffffff"/>
+<g stroke="#2e7d32" stroke-width="4">
+<line x1="130" y1="95" x2="228" y2="95" marker-end="url(#a)"/>
+<line x1="365" y1="95" x2="463" y2="95" marker-end="url(#a)"/>
+<line x1="600" y1="95" x2="698" y2="95" marker-end="url(#a)"/>
+</g>
+<g font-size="18" font-weight="bold" text-anchor="middle" fill="#1b5e20">
+<text x="180" y="78">TLS</text><text x="415" y="78">TLS</text><text x="650" y="78">TLS</text>
+</g>
+<rect x="15" y="55" width="115" height="80" rx="10" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/>
+<text x="72" y="101" font-size="18" text-anchor="middle" fill="#0d47a1">প্রেরক</text>
+<rect x="235" y="55" width="130" height="80" rx="10" fill="#fff3e0" stroke="#e65100" stroke-width="2"/>
+<text x="300" y="90" font-size="17" text-anchor="middle" fill="#bf360c">প্রেরকের</text>
+<text x="300" y="115" font-size="17" text-anchor="middle" fill="#bf360c">mail server</text>
+<rect x="470" y="55" width="130" height="80" rx="10" fill="#fff3e0" stroke="#e65100" stroke-width="2"/>
+<text x="535" y="90" font-size="17" text-anchor="middle" fill="#bf360c">প্রাপকের</text>
+<text x="535" y="115" font-size="17" text-anchor="middle" fill="#bf360c">mail server</text>
+<rect x="705" y="55" width="115" height="80" rx="10" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/>
+<text x="762" y="101" font-size="18" text-anchor="middle" fill="#0d47a1">প্রাপক</text>
+<text x="420" y="175" font-size="17" text-anchor="middle" fill="#1b5e20">সবুজ পথে email encrypted</text>
+<text x="420" y="205" font-size="17" text-anchor="middle" fill="#bf360c">কিন্তু server-এর ভেতরে পৌঁছে খুলে যায়</text>
+</svg>

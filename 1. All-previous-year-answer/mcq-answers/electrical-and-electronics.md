@@ -31,24 +31,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) 120°.** A balanced 3-phase system has three equal voltages, and each one is shifted from the next by $360^\circ / 3 = 120^\circ$.
+   **সঠিক উত্তর: (গ) 120°।** এক চক্রের 360° তিনটি phase সমান ভাগে ভাগ করে নেয়, তাই পাশাপাশি দুটি phase-এর মাঝে 120° ফাঁক থাকে।
 
-   A *3-phase system* is an AC supply that uses three separate alternating voltages instead of one. The generator has three coils placed $120^\circ$ apart around the machine. As the rotor turns, each coil reaches its peak one third of a cycle after the coil before it. So phase R peaks first, phase Y peaks $120^\circ$ later and phase B peaks another $120^\circ$ later. Because the shifts are equal, the three voltages add up to zero at every instant when the load is balanced.
+   **আগে বেসিকটা বুঝি**
 
-   ![Three sine waves of a 3-phase supply, each peak shifted 120 degrees from the next](images/electrical-and-electronics-three-phase-waveform-120-degree.png)
-   *Figure: The three phase voltages are 120° apart. Source: Wikimedia Commons.*
+   - **AC** (alternating current) মানে এমন বিদ্যুৎ, যার voltage ঢেউয়ের মতো একবার বাড়ে, একবার কমে।
+   - একটি পুরো ঢেউকে বলে এক **cycle**। বৃত্ত যেমন এক পাক ঘুরলে 360°, তেমনি এক cycle-কেও 360° ধরা হয়।
+   - **Phase** মানে এখানে একটি আলাদা voltage-এর ঢেউ। 3-phase system-এ এমন তিনটি ঢেউ থাকে, নাম দেওয়া হয় R, Y, B।
+   - **Phase difference** মানে একটি ঢেউয়ের তুলনায় আরেকটি ঢেউ কত ডিগ্রি পিছিয়ে আছে।
 
-   **Why the other options are wrong**
-   - (ক) 60° – this would need six phases ($360/6$), not three.
-   - (খ) 90° – this is the shift in a 2-phase system, or between voltage and current in a pure L or C.
-   - (ঘ) 180° – this is two waves exactly opposite each other, as in a centre-tapped single-phase supply.
+   Generator-এর ভিতরে তিনটি coil (তারের কুণ্ডলী) বৃত্তের চারদিকে সমান দূরত্বে বসানো থাকে। তাই ঘোরার সময় তিনটি coil-এ সবচেয়ে বেশি voltage একসঙ্গে আসে না, একটার পর একটা আসে।
 
-   **Remember for the exam**
-   - Phase shift $= 360^\circ / n$ for $n$ phases.
-   - Star (Y): $V_L = \sqrt{3}\,V_{ph}$, $I_L = I_{ph}$.
-   - Delta (Δ): $V_L = V_{ph}$, $I_L = \sqrt{3}\,I_{ph}$.
-   - 3-phase power: $P = \sqrt{3}\,V_L I_L \cos\phi$.
-   - Standard phase sequence: R-Y-B (or A-B-C).
+   ![তিনটি phase-এর ঢেউ, পাশাপাশি দুটি চূড়ার মাঝে 120° ফাঁক](images/electrical-and-electronics-three-phase-waveform-120-degree.png)
+   *নিচের তীরচিহ্ন দেখুন: এক চূড়া থেকে পরের চূড়া 120° দূরে। ছবি: Wikimedia Commons।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: পুরো cycle = 360°।
+   - ধাপ ২: phase আছে 3টি, আর ফাঁকগুলো সমান।
+   - ধাপ ৩: একটি ফাঁক = 360° ÷ 3 = **120°**।
+
+   অর্থাৎ R চূড়ায় ওঠার 120° পরে Y, তারও 120° পরে B চূড়ায় ওঠে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) 60° পেতে হলে 360 ÷ 60 = 6টি phase লাগত।
+   - (খ) 90° দেখা যায় 2-phase system-এ। আবার শুধু coil বা শুধু capacitor থাকলে তার voltage ও current-এর মাঝেও 90° থাকে।
+   - (ঘ) 180° মানে দুটি ঢেউ একদম উল্টো: একটি যখন সবচেয়ে উপরে, অন্যটি তখন সবচেয়ে নিচে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - সমান ভাগের n টি phase থাকলে ফাঁক = 360° ÷ n (n = 3 বা বেশি)।
+   - তিন phase সমান হলে যেকোনো মুহূর্তে তিনটির যোগফল 0।
+   - Star connection: line voltage = √3 × phase voltage, line current = phase current।
+   - Delta connection: line voltage = phase voltage, line current = √3 × phase current।
+   - 3-phase power: $P = \sqrt{3}\,V_L I_L \cos\phi$।
 
    </blockquote>
    </details>
@@ -65,29 +82,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Circuit Breaker.** A circuit breaker is an automatic switch that opens the circuit when the current goes above a safe limit, so it protects the circuit from excessive current.
+   **সঠিক উত্তর: (a) Circuit Breaker।** Current নিরাপদ সীমার বেশি হলে circuit breaker নিজে থেকেই সংযোগ কেটে দেয়।
 
-   *Overcurrent* means a current larger than the circuit is designed to carry. It heats the wires and can start a fire or damage equipment. A circuit breaker senses this extra current. In a common breaker such as an MCB (miniature circuit breaker), a heated bimetal strip handles slow overloads and an electromagnet handles sudden short circuits. Either one trips a spring-loaded switch, which opens the contacts and stops the current. Once the fault is fixed, you reset the breaker by pushing its lever back, so it can be used again and again.
+   **আগে বেসিকটা বুঝি**
 
-   A fuse does the same job, and some books give "fuse" as the answer to this question. The bank's key is (a).
+   - **Current** মানে তার দিয়ে বিদ্যুতের প্রবাহ। প্রতিটি তারের একটা সহ্যসীমা আছে।
+   - সীমার বেশি current গেলে তাকে বলে **overcurrent**। এতে তার গরম হয়ে আগুন পর্যন্ত লাগতে পারে।
+   - Overcurrent দুইভাবে হয়। **Overload**: একসঙ্গে বেশি যন্ত্র চললে current একটু একটু করে সীমা ছাড়ায়। **Short circuit**: দুটি তার সরাসরি লেগে গেলে হঠাৎ বিশাল current ছোটে।
 
-   **Why the other options are wrong or weaker**
-   - (b) Fuse – also protects against overcurrent, but its wire melts and the fuse must be replaced after every fault.
-   - (c) Transformer – steps AC voltage up or down; it gives no protection.
-   - (d) Resistor – limits current in a circuit by design, but it does not cut off a fault.
+   **Circuit breaker** হলো একটি automatic switch। বাসার ছোট breaker-এর নাম **MCB** (miniature circuit breaker)। এর ভিতরে দুটি পাহারাদার আছে:
 
-   **Remember for the exam**
-
-   | Device | Protects against | Reusable? |
+   | অংশ | কোন বিপদে কাজ করে | কীভাবে |
    |---|---|---|
-   | Fuse | Overcurrent / short circuit | No, replace it |
-   | MCB (miniature circuit breaker) | Overcurrent / short circuit | Yes, reset |
-   | ELCB / RCCB | Earth leakage (shock) | Yes |
-   | Surge protector | Voltage spikes | Yes |
-   | Lightning arrester | Lightning surges on lines | Yes |
+   | Bimetal strip | Overload | গরমে বেঁকে switch খুলে দেয়, কিছুটা সময় নেয় |
+   | Electromagnet | Short circuit | বড় current-এর চুম্বক-টানে প্রায় সঙ্গে সঙ্গে switch খোলে |
 
-   - Fuses and breakers are both connected in **series** with the load, on the live (phase) wire.
-   - MCB: thermal trip for overload, magnetic trip for short circuit.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে চাওয়া হয়েছে বেশি current থেকে সুরক্ষা।
+   - ধাপ ২: এই কাজ circuit breaker ও fuse দুটোই করে। তাই প্রশ্নটি একটু দ্ব্যর্থক, আর কোনো কোনো বইয়ে উত্তর fuse-ও পাবেন।
+   - ধাপ ৩: এই প্রশ্নের দেওয়া উত্তর **circuit breaker**। পক্ষে যুক্তি হলো, দোষ সারানোর পর এটি আবার চালু করা যায়, বদলাতে হয় না।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Fuse পুরোপুরি ভুল নয়, এটিও overcurrent থেকে বাঁচায়। তবে এর তার গলে যায়, তাই প্রতিবার নতুন লাগাতে হয়।
+   - (c) Transformer AC voltage বাড়ায় বা কমায়, সুরক্ষা দেয় না।
+   - (d) Resistor current কমিয়ে রাখে, কিন্তু বিপদের সময় সংযোগ কাটে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Fuse একবার কাজ করলে বদলাতে হয়। MCB আবার ON করা যায়।
+   - দুটোই load-এর সঙ্গে **series**-এ, live (phase) তারে বসে।
+   - ELCB/RCCB কাজ করে earth-এ current leak করলে, অর্থাৎ shock থেকে বাঁচাতে।
+   - Surge protector voltage-এর হঠাৎ লাফ থেকে, আর lightning arrester বজ্রপাতের voltage থেকে বাঁচায়।
 
    </blockquote>
    </details>
@@ -104,26 +131,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Megger.** A megger is an insulation resistance tester. It applies a high DC voltage (for example 500 V or 1000 V) and reads the resistance in megaohms (MΩ).
+   **সঠিক উত্তর: (b) Megger।** Megger উঁচু DC voltage দিয়ে insulation-এর খুব বড় resistance মাপে।
 
-   *Insulation resistance* is the resistance of the insulating material between a conductor and earth, or between two conductors. Good insulation has a very high resistance, usually many megaohms. If the insulation is damp or damaged, this value drops and current can leak, which is unsafe. An ordinary meter uses a small battery voltage, which is too low to show such weak points. The megger uses a high test voltage, so it shows how the insulation behaves under real working stress. The name comes from "meg-ohm meter".
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - (a) Fault tester – a general term for tools that find faults; it is not the standard insulation-resistance instrument.
-   - (c) Digital multimeter – measures voltage, current and ordinary resistance at low test voltage; it cannot test insulation properly.
-   - (d) Wattmeter – measures electric power in watts.
+   - তারের গায়ে যে plastic বা rubber-এর আবরণ থাকে, সেটাই **insulation**। এর কাজ বিদ্যুৎকে তারের ভিতরে আটকে রাখা।
+   - **Resistance** মানে বিদ্যুৎ চলায় বাধা। Insulation-এর বাধা যত বেশি, তত ভালো।
+   - ভালো insulation-এর resistance এত বেশি যে তা মাপা হয় **megaohm** (MΩ)-এ। 1 MΩ = 10 লাখ ohm।
+   - Insulation ভিজে গেলে বা ফেটে গেলে এই মান কমে যায়। তখন current বাইরে leak করে, shock লাগতে পারে।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Instrument | Measures |
+   - ধাপ ১: এত বড় resistance দিয়ে সামান্য current চালাতেও উঁচু voltage লাগে।
+   - ধাপ ২: সাধারণ multimeter ভিতরের ছোট battery দিয়ে মাপে। তাই insulation মাপতে গেলে সে শুধু `OL` দেখায়, মানে "আমার সীমার বাইরে"।
+   - ধাপ ৩: **Megger** 500 V বা 1000 V-এর মতো উঁচু DC voltage দেয়। ফলে দুর্বল জায়গাও ধরা পড়ে, আর মান সরাসরি MΩ-এ পাওয়া যায়।
+
+   মনে রাখার সূত্র নামেই আছে: **Meg**ger মাপে **meg**aohm।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Fault tester দোষ খোঁজার যন্ত্রের সাধারণ নাম। Insulation resistance মাপার নির্দিষ্ট যন্ত্র এটি নয়।
+   - (c) Digital multimeter voltage, current ও সাধারণ resistance মাপে, কিন্তু কম voltage-এ।
+   - (d) Wattmeter মাপে power, একক watt।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | যন্ত্র | কী মাপে |
    |---|---|
    | Megger | Insulation resistance (MΩ) |
-   | Ammeter | Current (connected in series) |
-   | Voltmeter | Voltage (connected in parallel) |
-   | Wattmeter | Power |
+   | Ammeter | Current, series-এ লাগাতে হয় |
+   | Voltmeter | Voltage, parallel-এ লাগাতে হয় |
+   | Wattmeter | Power (W) |
    | Energy meter | Energy (kWh) |
-   | Ohmmeter | Ordinary resistance |
-   | Galvanometer | Very small currents |
+   | Galvanometer | খুব ছোট current |
+
+   - Megger ব্যবহারের আগে line-এর বিদ্যুৎ বন্ধ করতে হয়।
 
    </blockquote>
    </details>
@@ -140,21 +182,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Edison.** Thomas Edison built and promoted the first direct-current (DC) power system for lighting cities, so exams credit him with DC.
+   **সঠিক উত্তর: (a) Edison।** Thomas Edison-ই প্রথম DC দিয়ে শহরে ব্যবসায়িকভাবে বিদ্যুৎ দেওয়া শুরু করেন, তাই পরীক্ষায় DC-র সঙ্গে তাঁর নাম আসে।
 
-   *Direct current (DC)* flows in one direction only, like the current from a battery. In 1882 Edison opened the Pearl Street Station in New York, which supplied DC power to nearby customers. DC had one big problem: its voltage could not be raised or lowered easily, so it could not travel far without heavy losses. This led to the "War of the Currents" between Edison's DC and the AC (alternating current) system backed by Nikola Tesla and George Westinghouse. AC won for long-distance transmission because transformers can change its voltage.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - (b) William Stanley Jr. – built a practical AC transformer for Westinghouse in 1886.
-   - (c) Michael Faraday – discovered electromagnetic induction (1831), the basis of generators and transformers.
-   - (d) Westinghouse – George Westinghouse promoted AC, Edison's rival.
+   - **DC** (direct current) সব সময় এক দিকে চলে, যেমন battery-র বিদ্যুৎ।
+   - **AC** (alternating current) বারবার দিক বদলায়, যেমন বাসার line-এর বিদ্যুৎ।
 
-   **Remember for the exam**
-   - AC system: Nikola Tesla (induction motor, polyphase AC) and Westinghouse.
-   - Electromagnetic induction: Faraday.
-   - Battery (voltaic pile): Alessandro Volta.
-   - Unit of current, ampere, is named after André-Marie Ampère.
-   - Bangladesh supply: AC, 50 Hz, 230 V single phase / 400 V three phase.
+   সত্যি বলতে, "DC আবিষ্কার" কথাটা ঢিলেঢালা। Battery থেকে DC পাওয়া যেত Edison-এর অনেক আগেই; 1800 সালে Alessandro Volta প্রথম battery বানান। Edison-এর কৃতিত্ব হলো DC দিয়ে পুরো বিদ্যুৎ সরবরাহ ব্যবস্থা দাঁড় করানো।
+
+   **মনে রাখার সহজ উপায়**
+
+   গল্পটা এভাবে মনে রাখুন:
+
+   - 1882 সালের 4 September New York-এ Edison **Pearl Street Station** চালু করেন। সেখান থেকে 110 V DC যেত আশপাশের গ্রাহকদের কাছে।
+   - সমস্যা হলো, তখন DC-র voltage সহজে বাড়ানো-কমানো যেত না। তাই দূরে পাঠাতে গেলে তার গরম হয়ে অনেক শক্তি নষ্ট হতো।
+   - AC-র voltage transformer দিয়ে সহজেই বদলানো যায়। George Westinghouse AC-র পক্ষে নামেন।
+   - দুই পক্ষের এই লড়াইয়ের নাম **War of the Currents**। জেতে AC।
+
+   এক লাইনে: **Edison = DC, Westinghouse ও Tesla = AC।**
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) William Stanley Jr ব্যবহারযোগ্য transformer বানান এবং 1886 সালে তা দিয়ে AC বিদ্যুৎ সরবরাহ করে দেখান।
+   - (c) Michael Faraday 1831 সালে electromagnetic induction আবিষ্কার করেন। Generator ও transformer এই নীতিতেই চলে।
+   - (d) Westinghouse ছিলেন AC-র পক্ষে, অর্থাৎ Edison-এর প্রতিদ্বন্দ্বী।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Electromagnetic induction: Faraday, 1831।
+   - প্রথম battery (voltaic pile): Alessandro Volta।
+   - AC induction motor: Nikola Tesla।
+   - বাংলাদেশের বাসাবাড়ির বিদ্যুৎ: AC, 230 V, 50 Hz।
 
    </blockquote>
    </details>
@@ -171,27 +230,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Amperes.** A fuse is rated by the current it can carry safely without melting, so its rating is given in amperes (A).
+   **সঠিক উত্তর: (ঘ) Amperes।** Fuse কত current পর্যন্ত নিরাপদে সইতে পারে, সেটাই তার rating, আর current-এর একক ampere।
 
-   A fuse protects a circuit from overcurrent. What matters for a fuse is the current through it, because the current heats the fuse wire. So we write "5 A fuse", "10 A fuse" and so on. A 10 A fuse carries up to 10 A continuously; above that it heats up and melts after some time, which depends on how large the overload is.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - (ক) Ampere-hours – the unit of battery capacity (charge), not of a fuse.
-   - (খ) Ampere-volts – this is apparent power (VA), the unit used to rate transformers and UPS.
-   - (গ) KWH – kilowatt-hour, the unit of electrical energy shown on your electricity bill.
+   - **Fuse** হলো circuit-এর মাঝে বসানো একটি সরু তার। বেশি current গেলে সে নিজে গলে গিয়ে সংযোগ কেটে দেয়, ফলে বাকি যন্ত্র বেঁচে যায়।
+   - **Rating** মানে যন্ত্রের গায়ে লেখা নিরাপদ সীমা।
+   - **Ampere** (A) হলো current মাপার একক।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Item | Rated in |
+   - ধাপ ১: তার গরম হয় কেন? কারণ তার দিয়ে current যায়।
+   - ধাপ ২: তাহলে fuse কখন গলবে, তা ঠিক করে current।
+   - ধাপ ৩: তাই fuse-এর গায়ে লেখা থাকে 5 A, 10 A, 15 A। একটি 10 A fuse 10 A পর্যন্ত নিশ্চিন্তে চলে; current এর যথেষ্ট বেশি হলে গলে যায়, আর current যত বেশি, গলে তত তাড়াতাড়ি।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) Ampere-hours (Ah) দিয়ে battery-র ধারণক্ষমতা বোঝায়, যেমন 100 Ah battery।
+   - (খ) Ampere-volts মানে VA। Transformer ও UPS-এর rating এতে লেখা হয়।
+   - (গ) KWH হলো খরচ হওয়া বিদ্যুৎ শক্তির একক। বিদ্যুৎ বিলের 1 unit = 1 kWh।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | জিনিস | Rating-এর একক |
    |---|---|
-   | Fuse, circuit breaker | Amperes (A) |
-   | Transformer, alternator, UPS | kVA |
-   | Motor | kW or HP |
-   | Battery | Ampere-hour (Ah) |
-   | Energy | kWh (1 unit = 1 kWh) |
+   | Fuse, circuit breaker | A |
+   | Transformer, alternator, UPS | VA বা kVA |
+   | Motor | kW বা HP |
+   | Battery | Ah |
 
-   - *Fusing factor* = minimum fusing current ÷ rated current, always greater than 1.
-   - Fuse wire needs a low melting point and low resistance.
+   - **Fusing factor** = যে সর্বনিম্ন current-এ fuse গলে ÷ rated current। এর মান সব সময় 1-এর বেশি।
+   - Fuse বসে load-এর সঙ্গে series-এ, live তারে।
 
    </blockquote>
    </details>
@@ -208,27 +277,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a)** – power factor is the cosine of the angle between voltage and current, $\text{PF} = \cos\phi$.
+   **সঠিক উত্তর: (a)।** Voltage ও current-এর মাঝে যে angle থাকে, তার cosine-ই power factor।
 
-   In an AC circuit the current does not always peak at the same moment as the voltage. The angle between them is called the *phase angle* $\phi$. Only part of the supplied power does useful work. That useful part is the *real power* $P = VI\cos\phi$, in watts. The product $VI$ is the *apparent power* $S$, in volt-amperes. So
+   **আগে বেসিকটা বুঝি**
 
-   $$\text{PF} = \cos\phi = \frac{P}{S} = \frac{R}{Z}$$
+   - AC-তে voltage ও current দুটোই ঢেউয়ের মতো ওঠানামা করে।
+   - দুটি ঢেউ সব সময় একসঙ্গে চূড়ায় ওঠে না। একটির থেকে আরেকটি যতটুকু সরে থাকে, তাকে বলে **phase angle**, চিহ্ন φ।
+   - এই সরে থাকার কারণে সরবরাহ করা বিদ্যুতের পুরোটা কাজে লাগে না। তাই তিন রকম power-এর কথা আসে:
 
-   PF is a number between 0 and 1. A PF near 1 means almost all the current does useful work.
+   | Power | মানে | একক |
+   |---|---|---|
+   | Real power, P | সত্যিকারের কাজ করে (আলো, তাপ, ঘোরা) | W |
+   | Reactive power, Q | কাজ না করে শুধু আসা-যাওয়া করে | VAR |
+   | Apparent power, S = V × I | line দিয়ে মোট যতটা পাঠাতে হয় | VA |
 
-   ![Power triangle with real power P on the base, reactive power Q upward and apparent power S as the hypotenuse at angle theta](images/electrical-and-electronics-power-triangle.jpg)
-   *Figure: Power triangle; power factor = cos θ = P/S. Source: Wikimedia Commons.*
+   ![Power triangle: নিচে P, খাড়া Q, তির্যক বাহু S](images/electrical-and-electronics-power-triangle.jpg)
+   *নিচের বাহু P আর তির্যক বাহু S: এই দুইয়ের অনুপাতই power factor। ছবি: Wikimedia Commons।*
 
-   **Why the other options are wrong**
-   - (b) Ratio of voltage to current – that is impedance $Z = V/I$, in ohms.
-   - (c) Sine of the angle – $\sin\phi$ is the *reactive factor*, linked to reactive power $Q = VI\sin\phi$.
-   - (d) None of the above – wrong, because (a) is correct.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
-   - Pure resistor: PF = 1 (unity). Pure L or pure C: PF = 0.
-   - Inductive load (motor): lagging PF. Capacitive load: leading PF.
-   - $S^2 = P^2 + Q^2$; units W, VAR, VA.
-   - Low PF is improved by connecting **capacitors in parallel** (or a synchronous condenser).
+   - ধাপ ১: **Power factor** (PF) বলে, পাঠানো power-এর কত অংশ সত্যিই কাজে লাগল। অর্থাৎ PF = P ÷ S।
+   - ধাপ ২: ছবির সমকোণী ত্রিভুজে P হলো ভূমি, S অতিভুজ। ভূমি ÷ অতিভুজ মানেই cosine।
+   - ধাপ ৩: তাই $\text{PF} = \dfrac{P}{S} = \cos\phi$। প্রশ্নের (a) ঠিক এটাই বলে।
+
+   উদাহরণ: φ = 60° হলে PF = cos 60° = 0.5, অর্থাৎ পাঠানো power-এর অর্ধেক কাজে লাগছে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Voltage ÷ current হলো **impedance** (AC-তে মোট বাধা), একক ohm।
+   - (c) Angle-এর sine-কে বলে reactive factor। এটি reactive power-এর সঙ্গে জড়িত: Q = VI sin φ।
+   - (d) ঠিক নয়, কারণ (a) সঠিক সংজ্ঞা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - শুধু resistor থাকলে PF = 1। শুধু coil বা শুধু capacitor থাকলে PF = 0।
+   - Motor-এর মতো inductive load-এ PF **lagging** (current পিছিয়ে), capacitive load-এ **leading** (current এগিয়ে)।
+   - $S^2 = P^2 + Q^2$ এবং PF = R ÷ Z।
+   - কম PF ঠিক করতে load-এর সঙ্গে **parallel-এ capacitor** লাগানো হয়।
 
    </blockquote>
    </details>
@@ -245,20 +330,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) high voltage transmission.** Sending power at high voltage keeps the current small, which keeps the $I^2R$ loss in the line small.
+   **সঠিক উত্তর: (ক) high voltage transmission।** Voltage উঁচু রাখলে current কম লাগে, আর current কম হলে পথে শক্তি নষ্টও কম হয়।
 
-   The power sent is $P = VI$. For a fixed power, if the voltage goes up, the current goes down in the same ratio. The heat lost in the line wire is $P_{loss} = I^2R$. Because the loss depends on the *square* of the current, doubling the voltage cuts the current in half and cuts the loss to one quarter. A smaller current also means a smaller voltage drop along the line and thinner, cheaper conductors. This is why power is stepped up by a transformer at the power station and stepped down again near the users.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - (খ) Heavy wire – thicker wire lowers resistance a little but costs much more and needs stronger towers; it is not the main condition.
-   - (গ) Copper conductor – overhead lines mostly use aluminium (ACSR), which is lighter and cheaper.
-   - (ঘ) Bundled conductor – used on extra-high-voltage lines to reduce corona, but it is a detail, not the basic condition of transmission.
+   - **Transmission** মানে বিদ্যুৎকেন্দ্র থেকে দূরের শহরে বিদ্যুৎ পাঠানো।
+   - কতটা power যাচ্ছে, তার হিসাব: power = voltage × current, অর্থাৎ P = VI।
+   - তারেরও কিছু resistance (বাধা) আছে, নাম R। Current গেলে তার গরম হয়, আর সেই তাপটাই লোকসান। লোকসান = I²R, অর্থাৎ current-এর **বর্গের** ওপর নির্ভর করে।
 
-   **Remember for the exam**
-   - Line loss $\propto 1/V^2$ for the same power and power factor.
-   - Common overhead conductor: ACSR (Aluminium Conductor Steel Reinforced).
-   - Bangladesh grid transmission: 400 kV, 230 kV and 132 kV; distribution at 33 kV and 11 kV.
-   - Bundled conductors reduce corona loss and line reactance.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   একই 1000 W পাঠাই, তারের R ধরি 1 Ω:
+
+   | Voltage | Current = P ÷ V | লোকসান = I²R |
+   |---|---|---|
+   | 100 V | 10 A | 10² × 1 = 100 W |
+   | 200 V | 5 A | 5² × 1 = 25 W |
+   | 1000 V | 1 A | 1² × 1 = 1 W |
+
+   - ধাপ ১: voltage দ্বিগুণ করলে current অর্ধেক হলো।
+   - ধাপ ২: current অর্ধেক হওয়ায় লোকসান চার ভাগের এক ভাগ হলো (100 থেকে 25)।
+   - ধাপ ৩: তাই দূরে বিদ্যুৎ পাঠানোর মূল শর্ত **উঁচু voltage**। কেন্দ্রে transformer দিয়ে voltage বাড়ানো হয়, শহরে এসে আবার কমানো হয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (খ) Heavy wire নিলে R কমে ঠিকই, কিন্তু খরচ ও ওজন বাড়ে, টাওয়ারও মজবুত লাগে। এটি মূল শর্ত নয়।
+   - (গ) Overhead line-এ সাধারণত copper নয়, aluminium ব্যবহার হয়, কারণ তা হালকা ও সস্তা।
+   - (ঘ) Bundled conductor মানে এক phase-এ পাশাপাশি কয়েকটি তার। খুব উঁচু voltage-এ corona কমাতে এটি লাগে, সব line-এ নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - একই power-এর জন্য line loss ∝ 1/V²।
+   - বহুল ব্যবহৃত তার: **ACSR** (Aluminium Conductor Steel Reinforced)। Aluminium বিদ্যুৎ বয়, ভিতরের steel শক্তি দেয়।
+   - Bundled conductor corona loss ও line reactance দুটোই কমায়।
+   - বাংলাদেশে transmission: 400, 230 ও 132 kV। Distribution: 33 kV, 11 kV ও 0.4 kV।
 
    </blockquote>
    </details>
@@ -275,25 +380,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) all of the above.** The EMF equation of a DC generator is $E = \dfrac{P\,\Phi\,Z\,N}{60\,A}$, so the EMF rises with flux per pole, number of poles and armature speed.
+   **সঠিক উত্তর: (ঘ) all of the above।** Flux, pole সংখ্যা আর ঘোরার গতি, এই তিনটির প্রতিটিই generator-এর emf-এর সূত্রে গুণ হিসেবে আছে।
 
-   *EMF* (electromotive force) is the voltage produced inside the generator. By Faraday's law, a conductor makes voltage when it cuts magnetic flux, and the voltage depends on how much flux is cut each second. In the equation:
-   - $P$ = number of poles
-   - $\Phi$ = flux per pole, in webers
-   - $Z$ = total number of armature conductors
-   - $N$ = speed in revolutions per minute (rpm)
-   - $A$ = number of parallel paths ($A = 2$ for wave winding, $A = P$ for lap winding)
+   **আগে বেসিকটা বুঝি**
 
-   $P$, $\Phi$ and $N$ are all in the numerator, so increasing any one of them increases $E$. For a given machine, $P$, $Z$ and $A$ are fixed, so in practice $E \propto \Phi N$.
+   - **Generator** ঘূর্ণন থেকে বিদ্যুৎ বানায়।
+   - **emf** হলো generator-এর ভিতরে তৈরি হওয়া voltage।
+   - **Pole** হলো চুম্বকের মেরু (N বা S)। **Flux** হলো সেই চুম্বকের বলরেখার পরিমাণ।
+   - **Armature** হলো ঘুরতে থাকা অংশ, যার গায়ে তার (conductor) জড়ানো।
 
-   **Why the other options are incomplete**
-   - (ক), (খ), (গ) – each is true on its own, but each names only one of the three factors.
+   Faraday-এর নিয়ম: তার যখন চুম্বকের flux কেটে যায়, তাতে voltage তৈরি হয়। **প্রতি সেকেন্ডে যত বেশি flux কাটে, voltage তত বেশি।**
 
-   **Remember for the exam**
-   - Generator: $E_g = V + I_a R_a$. Motor: $E_b = V - I_a R_a$ (back EMF).
-   - Speed of a DC motor: $N \propto E_b/\Phi$.
-   - Lap winding: $A = P$ (high current). Wave winding: $A = 2$ (high voltage).
-   - Commutator turns the generated AC into DC at the brushes.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রতি pole-এর flux বাড়লে তার এক পাকে বেশি flux কাটে, emf বাড়ে।
+   - ধাপ ২: pole বেশি হলে এক পাকে বেশি বার flux কাটে, emf বাড়ে।
+   - ধাপ ৩: armature জোরে ঘুরলে একই সময়ে বেশি flux কাটে, emf বাড়ে।
+
+   তিনটি কথা একসঙ্গে লিখলে সূত্রটি হয়:
+
+   $$E = \frac{P\,\Phi\,Z\,N}{60\,A}$$
+
+   P = pole সংখ্যা, Φ = প্রতি pole-এর flux, Z = মোট conductor, N = প্রতি মিনিটে পাক (rpm), A = armature-এর parallel path সংখ্যা। 60 এসেছে মিনিটকে সেকেন্ড বানাতে।
+
+   P, Φ, N তিনটিই উপরে আছে, তাই E তিনটিরই সমানুপাতিক (A একই থাকলে)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) Flux per pole ঠিক, কিন্তু একা এটি পুরো উত্তর নয়।
+   - (খ) No. of poles-ও ঠিক, তবে তিনটির একটি মাত্র।
+   - (গ) Speed of armature-ও ঠিক, আগের দুটির মতোই অসম্পূর্ণ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Lap winding**: A = P, তখন E = ΦZN/60। বেশি current-এর জন্য ভালো।
+   - **Wave winding**: A = 2, তখন E = PΦZN/120। বেশি voltage-এর জন্য ভালো।
+   - তৈরি হয়ে যাওয়া একটি machine-এ P, Z, A বদলায় না, তাই তখন E ∝ ΦN।
+   - Generator: E = V + IₐRₐ। Motor: back emf = V − IₐRₐ।
 
    </blockquote>
    </details>
@@ -310,20 +433,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) reactive power.** A shunt capacitor (or the shunt capacitance of a line) supplies leading reactive power, so the quantity it directly changes is reactive power.
+   **সঠিক উত্তর: (খ) reactive power।** Capacitor কোনো আসল কাজের power খায় না, সে শুধু reactive power জোগায়।
 
-   *Shunt* means connected in parallel, between the line and earth. A capacitor stores energy in its electric field and gives it back every half cycle. It takes no real power (watts), only *reactive power* (VAR), and its current leads the voltage by $90^\circ$. Most loads, such as motors, are inductive and draw lagging reactive power. A shunt capacitor supplies part of that reactive power locally, so less of it has to flow through the line. The results are a better power factor, a lower line current and a higher voltage at the load end. A long transmission line also has natural shunt capacitance between its conductors; at light load this produces a voltage rise called the *Ferranti effect*.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - (ক) Real power – an ideal capacitor takes no real power; real power is set by the load.
-   - (গ) Frequency – frequency is fixed by the speed of the generators, not by capacitors.
-   - (ঘ) All of these – wrong, since real power and frequency are not affected.
+   - **Capacitor** এমন একটি উপাদান, যা বিদ্যুতের charge জমা রাখে আবার ফেরত দেয়। এই জমা রাখার ক্ষমতাই **capacitance**।
+   - **Shunt** মানে parallel-এ লাগানো, অর্থাৎ line আর earth-এর মাঝখানে।
+   - **Real power** (একক W) সত্যিকারের কাজ করে: আলো, তাপ, ঘোরা।
+   - **Reactive power** (একক VAR) কাজ করে না, শুধু source আর যন্ত্রের মাঝে আসা-যাওয়া করে। Motor-এর চুম্বক তৈরি করতে এটি লাগে।
 
-   **Remember for the exam**
-   - Real power (P) is linked to **frequency**; reactive power (Q) is linked to **voltage**.
-   - Shunt capacitor: improves PF and raises voltage. Shunt reactor: absorbs reactive power and lowers voltage (used at light load).
-   - Series capacitor: cancels line inductance, improves stability.
-   - Capacitor output $Q = V^2/X_C$, so it falls when voltage falls.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: capacitor এক মুহূর্তে শক্তি জমায়, পরের মুহূর্তে পুরোটা ফিরিয়ে দেয়। গড়ে সে real power খরচ করে শূন্য।
+   - ধাপ ২: তাহলে সে বদলায় কোনটা? যেটা আসা-যাওয়া করে, সেই **reactive power**।
+   - ধাপ ৩: motor-এর যে reactive power দরকার, কাছের capacitor তা জোগায়। তখন দূর থেকে line দিয়ে সেটা আনতে হয় না।
+
+   ফল: line-এর current কমে, power factor ভালো হয়, load-এর দিকে voltage একটু বাড়ে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) Real power কত লাগবে তা ঠিক করে load। আদর্শ capacitor নিজে real power নেয় না।
+   - (গ) Frequency ঠিক হয় generator কত জোরে ঘুরছে তা দিয়ে, capacitor দিয়ে নয়।
+   - (ঘ) সবগুলো নয়, কারণ real power ও frequency সরাসরি বদলায় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Real power জড়িত **frequency**-র সঙ্গে, reactive power জড়িত **voltage**-এর সঙ্গে।
+   - Shunt capacitor voltage বাড়ায়, **shunt reactor** বাড়তি reactive power শুষে voltage কমায়।
+   - লম্বা line-এর নিজেরও capacitance থাকে। Load কম থাকলে শেষ মাথার voltage শুরুর চেয়ে বেশি হয়ে যায়, একে বলে **Ferranti effect**।
+   - Capacitor-এর reactive power voltage-এর বর্গের সমানুপাতিক: Q = V²/X।
 
    </blockquote>
    </details>
@@ -340,32 +478,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) become three times.** The maximum core flux density is proportional to $V/f$, and $\dfrac{1.5V}{0.5f} = 3\,\dfrac{V}{f}$.
+   **সঠিক উত্তর: (ক) become three times।** Voltage বাড়লে core-এর flux বাড়ে, আবার frequency কমলেও বাড়ে; দুটো মিলে তিন গুণ হয়।
 
-   The EMF equation of a transformer is
+   **আগে বেসিকটা বুঝি**
 
-   $$V \approx E = 4.44\, f\, N\, B_m\, A$$
+   - **Transformer**-এর মাঝখানে লোহার **core** থাকে। Coil-এ AC দিলে core-এর ভিতরে চুম্বকের **flux** (বলরেখা) তৈরি হয়।
+   - **Flux density** (B) মানে core-এর প্রতি একক ক্ষেত্রফলে কতটা flux ঠাসা আছে। ঢেউয়ের চূড়ায় এর মান সবচেয়ে বেশি, সেটাই maximum flux density, Bₘ।
+   - **Frequency** (f) মানে সেকেন্ডে কতবার ঢেউ ওঠানামা করে।
 
-   where $f$ is frequency, $N$ the number of turns, $B_m$ the maximum flux density and $A$ the core area. For a given transformer, $N$ and $A$ do not change, so
+   Coil-এ voltage তৈরি হয় flux কত **দ্রুত** বদলায় তা থেকে। Voltage বেশি চাইলে flux বেশি লাগবে। আবার frequency কমলে flux ধীরে বদলায়, তাই একই voltage ধরে রাখতে আরও বেশি flux লাগবে। এ থেকেই:
 
-   $$B_m \propto \frac{V}{f}$$
+   $$V \approx 4.44\, f\, N\, A\, B_m$$
 
-   Step 1: New voltage $= 1.5V$ (increased by 50%).
-   Step 2: New frequency $= 0.5f$ (reduced by 50%).
-   Step 3: New $B_m \propto \dfrac{1.5V}{0.5f} = 3\,\dfrac{V}{f}$, so the flux density becomes **3 times**.
+   N (প্যাঁচের সংখ্যা) ও A (core-এর ক্ষেত্রফল) একই transformer-এ বদলায় না। তাই Bₘ ∝ V ÷ f।
 
-   In a real transformer this would drive the core deep into saturation, cause a huge magnetising current and overheat it. That is why the V/f ratio must be kept constant.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong**
-   - (খ) 1.5 times – this counts only the voltage change and ignores frequency.
-   - (গ) become half – this treats $B$ as proportional to $f$, which is backwards.
-   - (ঘ) remain the same – true only if $V$ and $f$ change in the same ratio.
+   - ধাপ ১: voltage 50% বাড়ল। 100 থাকলে হলো 150, অর্থাৎ 1.5V।
+   - ধাপ ২: frequency 50% কমল। 100 থাকলে হলো 50, অর্থাৎ 0.5f।
+   - ধাপ ৩: নতুন মান আগের কত গুণ?
 
-   **Remember for the exam**
-   - $E = 4.44 f N \Phi_m$; turns ratio $V_1/V_2 = N_1/N_2 = I_2/I_1$.
-   - Hysteresis loss $\propto f B_m^{1.6}$; eddy current loss $\propto f^2 B_m^2 t^2$.
-   - Core (iron) loss is constant; copper loss varies with load squared.
-   - Variable-frequency drives keep V/f constant for the same reason.
+   $$\frac{1.5V}{0.5f} = 3 \times \frac{V}{f}$$
+
+   তাই Bₘ হবে আগের **3 গুণ**। হিসাবে ধরা হয়েছে core saturate হয়নি, মানে আরও flux নেওয়ার জায়গা আছে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (খ) 1.5 গুণ আসে শুধু voltage ধরলে, frequency ভুলে গেলে।
+   - (গ) অর্ধেক আসে Bₘ-কে frequency-র সমানুপাতিক ভাবলে। আসলে সম্পর্কটা উল্টো।
+   - (ঘ) একই থাকত, যদি V ও f দুটোই সমান অনুপাতে বদলাত।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Bₘ ∝ V/f। V/f ঠিক রাখলে flux-ও ঠিক থাকে।
+   - বাস্তবে flux তিন গুণ হলে core saturate করে, অনেক বেশি current টানে এবং গরম হয়।
+   - Transformer-এর emf: $E = 4.44 f N \Phi_m$।
+   - Hysteresis loss ∝ $f B_m^{1.6}$, eddy current loss ∝ $f^2 B_m^2 t^2$ (t = পাতের পুরুত্ব)।
 
    </blockquote>
    </details>
@@ -377,23 +525,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: eddy current loss.** The core is made of thin, insulated steel sheets (laminations) so that eddy currents have only small, high-resistance paths, which cuts the eddy current loss.
+   **সঠিক উত্তর: এডি কারেন্ট লস (eddy current loss)।** Core পাতলা পাতলা পাতে ভাগ করলে ভিতরের অকেজো ঘূর্ণি current ছোট হয়ে যায়, তাই তাপ কম হয়।
 
-   The alternating flux in a transformer core also cuts the core itself. By Faraday's law it induces small circulating currents inside the steel, called *eddy currents*. They do no useful work; they only heat the core, which wastes energy. In a solid core these loops are large and the loss is big. If the core is built from thin sheets (about 0.35–0.5 mm thick), each coated with varnish or oxide, every eddy loop is trapped inside one thin sheet. The path becomes long and narrow, its resistance rises, and the current and loss fall sharply. Eddy current loss is proportional to the square of the lamination thickness.
+   **আগে বেসিকটা বুঝি**
 
-   ![Solid core with large eddy current loops on the left and laminated core with small loops in each thin sheet on the right](images/electrical-and-electronics-laminated-core-eddy-currents.png)
-   *Figure: Laminating the core breaks big eddy current loops into small ones. Source: Wikimedia Commons.*
+   - **Core** হলো transformer-এর মাঝের লোহার অংশ। Primary coil-এর চুম্বক-প্রভাব এর ভিতর দিয়ে secondary coil-এ পৌঁছায়।
+   - **Lamination** মানে core-কে একটা আস্ত লোহার টুকরা না বানিয়ে অনেকগুলো পাতলা পাত পাশাপাশি জোড়া দেওয়া। প্রতিটি পাতের গায়ে varnish বা oxide-এর আবরণ থাকে, যেন এক পাত থেকে আরেক পাতে বিদ্যুৎ না যায়।
+   - **Eddy current** মানে লোহার ভিতরে পানির ঘূর্ণির মতো ঘুরতে থাকা current। এটি কোনো কাজ করে না, শুধু core গরম করে। এই তাপটাই eddy current loss।
 
-   **Remember for the exam**
+   ![বাঁয়ে আস্ত core-এ বড় ঘূর্ণি, ডানে পাত করা core-এ ছোট ছোট ঘূর্ণি](images/electrical-and-electronics-laminated-core-eddy-currents.png)
+   *লাল দাগগুলো eddy current: ডান পাশে প্রতিটি ঘূর্ণি একটি পাতলা পাতে আটকে গেছে। ছবি: Wikimedia Commons।*
 
-   | Core loss | Reduced by |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: AC-র কারণে core-এর flux সারাক্ষণ বদলায়।
+   - ধাপ ২: লোহাও বিদ্যুৎ পরিবাহী। তাই বদলাতে থাকা flux লোহার ভিতরেও voltage তোলে, আর eddy current ঘুরতে থাকে।
+   - ধাপ ৩: core পাত করা থাকলে বড় ঘূর্ণির রাস্তা বন্ধ। ছোট, সরু পথে resistance বেশি, তাই current ও তাপ দুটোই কমে।
+
+   পাতের পুরুত্ব অর্ধেক করলে এই loss কমে চার ভাগের এক ভাগ হয়, কারণ loss পুরুত্বের বর্গের সমানুপাতিক।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Core loss | কীভাবে কমানো হয় |
    |---|---|
-   | Eddy current loss $\propto f^2 B_m^2 t^2$ | Thin insulated laminations |
-   | Hysteresis loss $\propto f B_m^{1.6}$ | Silicon steel / CRGO (grain-oriented) steel |
+   | Eddy current loss | পাতলা, insulated lamination |
+   | Hysteresis loss (বারবার চুম্বকের দিক বদলানোর তাপ) | Silicon steel বা CRGO steel |
 
-   - Core (iron) loss = hysteresis + eddy current loss; it is constant at any load.
-   - Copper loss = $I^2R$ in the windings; it varies with load.
-   - Maximum efficiency occurs when copper loss = core loss.
+   - Core loss = hysteresis loss + eddy current loss। Load কম-বেশি হলেও এটি প্রায় একই থাকে।
+   - Copper loss = I²R, coil-এর তারে হয়, load বাড়লে বাড়ে।
+   - Copper loss = core loss হলে transformer-এর efficiency সবচেয়ে বেশি।
+   - পাতের পুরুত্ব সাধারণত আধা মিলিমিটার বা তার কম।
 
    </blockquote>
    </details>
@@ -410,24 +571,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Less than 15 A.** In a step-down transformer the primary (supply) current is smaller than the secondary (load) current, so a 15 A change on the load side shows up as a smaller change on the supply side.
+   **সঠিক উত্তর: (ক) Less than 15 A।** Step-down transformer-এ supply-এর দিকের current সব সময় load-এর দিকের চেয়ে কম, তাই পরিবর্তনটাও কম হয়।
 
-   A *step-down transformer* lowers the voltage: $V_2 < V_1$. For an ideal transformer, power in equals power out, $V_1 I_1 = V_2 I_2$. So
+   **আগে বেসিকটা বুঝি**
 
-   $$I_1 = I_2 \times \frac{V_2}{V_1} = I_2 \times \frac{N_2}{N_1}$$
+   - **Transformer**-এর দুটি coil। **Primary** লাগে supply-এর সঙ্গে, **secondary** লাগে load-এর (যে যন্ত্র চলবে) সঙ্গে।
+   - **Step-down** মানে secondary-তে voltage **কমে** যায়, যেমন 220 V থেকে 110 V।
+   - Transformer নতুন power বানায় না। আদর্শ হলে যত power ঢোকে, তত বের হয়:
 
-   Because $V_2/V_1 < 1$, any change in load current is multiplied by a number less than 1 before it appears in the supply. Example: a 220 V/110 V transformer has ratio 0.5, so a 15 A change in load current changes the supply current by only $15 \times 0.5 = 7.5$ A.
+   $$V_1 I_1 = V_2 I_2$$
 
-   **Why the other options are wrong**
-   - (খ) Greater than 21 A – the supply change would be larger than the load change only in a step-up transformer.
-   - (গ) More than 15 A – same mistake; that happens in a step-up transformer.
-   - (ঘ) None of the above – wrong, since (ক) is correct.
+   বাঁ দিক primary, ডান দিক secondary। Voltage যে দিকে কম, একই power রাখতে সেই দিকে current বেশি হতে হয়।
 
-   **Remember for the exam**
-   - Step-down: low voltage, high current on the secondary. Step-up: the opposite.
-   - $\dfrac{I_1}{I_2} = \dfrac{N_2}{N_1} = \dfrac{V_2}{V_1}$.
-   - The winding carrying the larger current uses thicker wire.
-   - An ideal transformer has 100% efficiency; real ones reach about 95–99%.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ধরি transformer-টি 220 V থেকে 110 V করে।
+
+   - ধাপ ১: load-এর current বদলাল 15 A।
+   - ধাপ ২: load-এর দিকে power বদলাল 110 × 15 = 1650 W।
+   - ধাপ ৩: এই 1650 W আসবে supply থেকে, কিন্তু 220 V-এ। তাই supply current বদলাবে 1650 ÷ 220 = **7.5 A**।
+
+   7.5 A, 15 A-এর কম। 220 আর 110-এর জায়গায় অন্য step-down সংখ্যা নিলেও V₂ সব সময় V₁-এর ছোট, তাই ফল 15 A-এর কমই আসবে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (খ) Greater than 21 A হতে হলে supply-এর voltage load-এর চেয়ে কম হতে হতো, মানে step-up transformer।
+   - (গ) More than 15 A-ও কেবল step-up transformer-এ সম্ভব।
+   - (ঘ) None of the above ঠিক নয়, কারণ (ক) সঠিক।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Step-down: secondary-তে voltage কম, current বেশি। Step-up: ঠিক উল্টো।
+   - $\dfrac{I_1}{I_2} = \dfrac{V_2}{V_1} = \dfrac{N_2}{N_1}$, যেখানে N = প্যাঁচের সংখ্যা।
+   - যে coil-এ current বেশি, তার তার মোটা হয়।
+   - Power ও frequency দুই পাশে (আদর্শ transformer-এ) একই থাকে।
 
    </blockquote>
    </details>
@@ -444,21 +621,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Physical configuration of conductors in space.** The inductance (which sets the impedance) and the capacitance of a line are fixed by the size of the conductors and the distance between them, not by the current or voltage.
+   **সঠিক উত্তর: (ঘ) Physical configuration of conductors in space।** তার কত মোটা আর তারগুলো কত দূরে দূরে ঝোলানো, এটাই impedance ও capacitance ঠিক করে।
 
-   A transmission line has four *line constants*: resistance (R), inductance (L), capacitance (C) and conductance (G). The inductance per km depends on $\ln(D/r')$ and the capacitance per km on $1/\ln(D/r)$, where $D$ is the spacing between conductors and $r$ is the conductor radius. These depend only on geometry and on the material around the wires (air). The voltage and current only decide how much reactive power these L and C handle; they do not change L or C themselves.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - (ক) Current alone – current flows through the line's impedance but does not create it.
-   - (খ) Voltage alone – voltage charges the line capacitance but does not change its value.
-   - (গ) Both (ক) and (খ) – wrong for the same reasons.
+   - **Transmission line** হলো টাওয়ারে টাঙানো লম্বা তার, যা দিয়ে দূরে বিদ্যুৎ যায়।
+   - **Inductance** (L): তারে current চললে চারপাশে চুম্বকক্ষেত্র হয়, যা current-এর বদলানোতে বাধা দেয়।
+   - **Impedance**: AC current-এর মোট বাধা। তারের resistance আর inductance-এর বাধা মিলে এটি হয়।
+   - **Capacitance** (C): দুটি তার পাশাপাশি থাকলে তারা, মাঝের বাতাসসহ, একটি capacitor-এর মতো charge জমায়।
 
-   **Remember for the exam**
-   - Wider spacing $D$: inductance **up**, capacitance **down**.
-   - Thicker conductor $r$: inductance **down**, capacitance **up**.
-   - Bundled conductors increase the effective radius, so they lower inductance and corona.
-   - *Transposition* of conductors balances the inductance of the three phases.
-   - Short line: below about 80 km (capacitance ignored); medium: 80–250 km; long: above 250 km.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   দুটি তারের মাঝের দূরত্ব D, আর তারের ব্যাসার্ধ r ধরলে:
+
+   - ধাপ ১: তার দূরে সরালে তাদের মাঝে চুম্বকক্ষেত্রের জায়গা বাড়ে, তাই L বাড়ে। সূত্রে L নির্ভর করে $\ln(D/r)$-এর ওপর।
+   - ধাপ ২: তার দূরে সরালে একে অন্যের charge ধরে রাখার টান কমে, তাই C কমে। সূত্রে C নির্ভর করে $1/\ln(D/r)$-এর ওপর।
+   - ধাপ ৩: দুটি সূত্রেই আছে শুধু D আর r, অর্থাৎ তারের মাপ ও সাজানো। Voltage বা current কোথাও নেই।
+
+   পানির pipe-এর কথা ভাবুন: pipe কত মোটা তা ঠিক হয় বানানোর সময়, কত পানি যাচ্ছে তা দিয়ে নয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) Current line-এর impedance-এর ভিতর দিয়ে যায়, impedance তৈরি করে না।
+   - (খ) Voltage capacitance-কে charge করে, কিন্তু তার মান বদলায় না।
+   - (গ) দুটোই ভুল বলে একসঙ্গেও ভুল।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - দূরত্ব D বাড়লে: L বাড়ে, C কমে।
+   - তার মোটা (r বড়) হলে: L কমে, C বাড়ে।
+   - **Bundled conductor** (এক phase-এ কয়েকটি তার) L কমায়, C বাড়ায়।
+   - **Transposition** মানে পথে তিন phase-এর তারের জায়গা অদল-বদল করা, যেন তিনটির L গড়ে সমান হয়।
+   - Short line: 80 km পর্যন্ত (capacitance বাদ দেওয়া যায়), medium: 80 থেকে 250 km, long: 250 km-এর বেশি।
 
    </blockquote>
    </details>
@@ -475,22 +669,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) improves system stability.** A high-speed circuit breaker removes a fault quickly, so the generators stay in step with each other, which improves the transient stability of the power system.
+   **সঠিক উত্তর: (গ) improves system stability।** Breaker দ্রুত দোষের অংশ কেটে দিলে generator-গুলো তাল হারানোর সময় পায় না।
 
-   *Stability* is the ability of a power system to keep all its synchronous generators running in step (in synchronism) after a disturbance. During a short circuit, the generators cannot deliver their normal power, so their rotors speed up and their angles move apart. If the fault lasts too long, the angle passes a critical value and the machines fall out of step. A fast breaker clears the fault before that critical clearing time, so the system returns to normal. This is why high-speed breakers and fast relays are a standard way to improve *transient stability*.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - (ক) Reduces short-circuit current – the fault current is set by the source voltage and system impedance; the breaker only interrupts it, it does not reduce its size. (Current-limiting reactors or fuses do that.)
-   - (খ) Increases short-circuit current – a breaker does not add any current.
-   - (ঘ) Decreases system stability – the opposite is true.
+   - **Circuit breaker** হলো automatic switch, যা দোষ দেখা দিলে line কেটে দেয়।
+   - **Fault** মানে দোষ, যেমন দুটি তার লেগে short circuit হওয়া।
+   - দেশের সব বড় generator একসঙ্গে, একই তালে ঘোরে। একে বলে **synchronism**।
+   - **System stability** মানে ধাক্কা খাওয়ার পরও generator-গুলোর এই তাল ধরে রাখার ক্ষমতা।
 
-   **Remember for the exam**
-   Ways to improve transient stability:
-   - High-speed circuit breakers and fast relays.
-   - Auto-reclosing breakers (most faults are temporary).
-   - Higher system voltage and series capacitors (lower line reactance).
-   - Fast-acting excitation systems.
-   - *Equal area criterion* is the method used to judge transient stability.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: short circuit হলে generator স্বাভাবিক power বাইরে দিতে পারে না।
+   - ধাপ ২: কিন্তু turbine তখনও তাকে ঠেলছে। বাড়তি শক্তি যাওয়ার জায়গা না পেয়ে rotor-এর গতি বাড়তে থাকে।
+   - ধাপ ৩: একটা নির্দিষ্ট সময়ের বেশি এমন চললে generator অন্যদের সঙ্গে তাল হারায়। ওই শেষ সময়সীমার নাম **critical clearing time**।
+   - ধাপ ৪: **high speed breaker** সেই সময়ের আগেই fault সরিয়ে দেয়। তাই system stability বাড়ে।
+
+   ভাবুন, সবাই একসঙ্গে তাল মিলিয়ে হাঁটছে, একজন হোঁচট খেল। সঙ্গে সঙ্গে সামলে নিলে তাল থাকে, দেরি হলে সে পিছিয়ে পড়ে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) Short circuit current কত হবে, তা ঠিক করে source-এর voltage আর পথের impedance। Breaker সেই current-কে তাড়াতাড়ি থামায়, তার আকার ঠিক করে না।
+   - (খ) Breaker নিজে কোনো current যোগ করে না।
+   - (ঘ) ঠিক উল্টো কথা; দ্রুত fault সরলে stability কমে না, বাড়ে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - হঠাৎ বড় ধাক্কার পর তাল ধরে রাখাকে বলে **transient stability**।
+   - এটি বাড়ানোর উপায়: দ্রুত breaker ও relay, auto-reclosing breaker, উঁচু system voltage, series capacitor, দ্রুত excitation।
+   - Transient stability যাচাইয়ের পরিচিত পদ্ধতি: **equal area criterion**।
+   - Fault সরাতে মোট সময় = relay-র সময় + breaker-এর সময়।
 
    </blockquote>
    </details>
@@ -507,24 +715,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Polarities are properly connected.** If two transformers are paralleled with the wrong polarity, their secondary voltages add up around the loop and cause a dead short circuit, so correct polarity is the one condition that can never be relaxed.
+   **সঠিক উত্তর: (খ) Polarities are properly connected।** Polarity উল্টো হলে দুটি transformer মিলে সরাসরি short circuit হয়ে যায়।
 
-   *Parallel operation* means connecting two transformers' primaries to the same supply and their secondaries to the same load, so they share it. *Polarity* tells which terminal is positive at a given instant. If like terminals are joined, the two secondary voltages oppose each other around the loop and no current circulates. If unlike terminals are joined, the two voltages add, and since the only opposition is the tiny winding impedance, a huge current flows, like a short circuit. The other conditions only affect how well the load is shared; polarity decides whether the connection works at all.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - (ক) Equal percentage impedance – desirable so that the load divides in proportion to the kVA ratings, but small differences are tolerated.
-   - (গ) Exactly equal turns ratio – desirable to avoid a circulating current, but a small mismatch is allowed.
-   - (ঘ) Equal kVA rating – not needed at all; transformers of different ratings can share a load.
+   - **Parallel operation** মানে দুটি transformer-কে একই supply ও একই load-এ লাগানো, যাতে তারা load ভাগ করে নেয়।
+   - **Polarity** বলে, একই মুহূর্তে coil-এর কোন মাথা + আর কোন মাথা −।
+   - Battery জোড়া দেওয়ার মতোই ভাবুন: + এর সঙ্গে + আর − এর সঙ্গে − লাগাতে হয়।
 
-   **Remember for the exam**
+   ![বাঁয়ে সঠিক polarity-তে loop voltage 0 V, ডানে ভুল polarity-তে 460 V](images/electrical-and-electronics-parallel-polarity-0015.svg)
+   *ডান পাশে T2-এর + ও − উল্টে গেছে, তাই দুটি voltage যোগ হয়ে যাচ্ছে।*
 
-   | Condition | Mandatory? |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: সঠিক জোড়ায় দুই secondary-র voltage একে অন্যের বিপরীতে ঠেলে। 230 − 230 = 0 V, তাই নিজেদের মাঝে current ঘোরে না।
+   - ধাপ ২: ভুল জোড়ায় voltage দুটি যোগ হয়: 230 + 230 = 460 V।
+   - ধাপ ৩: এই 460 V-এর সামনে বাধা শুধু coil-এর অতি সামান্য impedance। তাই বিশাল current ছোটে, transformer পুড়ে যেতে পারে।
+
+   অন্য শর্তগুলো সামান্য এদিক-ওদিক হলে transformer তবু চলে। Polarity ভুল হলে একদমই চলে না। তাই এটিই সবচেয়ে জরুরি।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) Percentage impedance সমান হলে load ঠিক অনুপাতে ভাগ হয়, কিন্তু অল্প পার্থক্য সহ্য করা যায়। প্রশ্নে "independence" ছাপার ভুল, হবে "impedance"।
+   - (গ) Turns ratio হুবহু সমান হলে ভালো। সামান্য আলাদা হলে অল্প current নিজেদের মাঝে ঘোরে, তবু চালানো যায়।
+   - (ঘ) KVA rating সমান হওয়ার দরকারই নেই। ছোট-বড় transformer একসঙ্গে load নিতে পারে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | শর্ত | কতটা জরুরি |
    |---|---|
-   | Same polarity | Yes (single-phase and three-phase) |
-   | Same phase sequence and phase shift | Yes (three-phase only) |
-   | Same voltage (turns) ratio | Desirable |
-   | Same per-unit impedance and X/R ratio | Desirable |
-   | Same kVA rating | Not needed |
+   | একই polarity | অবশ্যই |
+   | একই phase sequence ও phase shift | 3-phase হলে অবশ্যই |
+   | একই voltage (turns) ratio | থাকা উচিত |
+   | একই per-unit impedance | থাকা উচিত |
+   | একই kVA rating | দরকার নেই |
 
    </blockquote>
    </details>
@@ -536,22 +760,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: the high-voltage winding – the secondary in a step-up transformer.** The bank's answer "secondary winding" holds for a step-up transformer; in a step-down transformer the primary has more turns.
+   **সঠিক উত্তর: সেকেন্ডারি উইন্ডিং (secondary winding)।** তবে কথাটা step-up transformer-এর জন্য খাটে; আসল নিয়ম হলো, যে দিকে voltage বেশি, সেই দিকে প্যাঁচ বেশি।
 
-   A transformer changes voltage in the same ratio as its turns: $\dfrac{V_2}{V_1} = \dfrac{N_2}{N_1}$. So the winding on the **high-voltage** side always has more turns. Which side that is depends on the type:
+   **আগে বেসিকটা বুঝি**
 
-   | Type | Primary turns | Secondary turns | Example |
-   |---|---|---|---|
-   | Step-up | fewer | **more** | Generator transformer at a power station |
-   | Step-down | **more** | fewer | 11 kV/0.4 kV distribution transformer |
+   - **Winding** মানে লোহার core-এর গায়ে জড়ানো তারের coil। একবার ঘুরিয়ে জড়ালে হয় এক প্যাঁচ, ইংরেজিতে **turn**।
+   - **Primary winding** লাগে supply-এর সঙ্গে, অর্থাৎ এখান দিয়ে বিদ্যুৎ ঢোকে।
+   - **Secondary winding** লাগে load-এর সঙ্গে, অর্থাৎ এখান দিয়ে বিদ্যুৎ বের হয়।
 
-   The *primary* winding is the one connected to the supply; the *secondary* winding is the one connected to the load. The high-voltage winding has many turns of thin wire because it carries a small current. The low-voltage winding has fewer turns of thick wire because it carries a large current.
+   দুটি coil একই core-এ, তাই প্রতিটি প্যাঁচে সমান voltage তৈরি হয়। প্যাঁচ যত বেশি, মোট voltage তত বেশি:
 
-   **Remember for the exam**
-   - Turns ratio $a = N_1/N_2$: $a > 1$ is step-down, $a < 1$ is step-up.
-   - Current is inversely proportional to turns: the winding with more turns carries less current.
-   - The power stays (almost) the same on both sides: $V_1 I_1 \approx V_2 I_2$.
-   - Frequency is the same on both sides.
+   $$\frac{V_2}{V_1} = \frac{N_2}{N_1}$$
+
+   ![Step-up-এ secondary-তে, step-down-এ primary-তে বেশি প্যাঁচ](images/electrical-and-electronics-transformer-turns-0016.svg)
+   *সবুজ coil দুটি দেখুন: যে দিকে voltage বেশি, সেই দিকেই প্যাঁচ বেশি।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে বলা নেই transformer-টি step-up নাকি step-down। তাই প্রশ্নটি অসম্পূর্ণ।
+   - ধাপ ২: **Step-up** voltage বাড়ায়, যেমন 100 V থেকে 200 V। তখন secondary-র প্যাঁচ দ্বিগুণ, আর উত্তর হয় secondary।
+   - ধাপ ৩: **Step-down** voltage কমায়, যেমন 11 kV থেকে 0.4 kV। তখন primary-র প্যাঁচ বেশি।
+
+   দেওয়া উত্তর "সেকেন্ডারি" ধরে নিয়েছে transformer-টি step-up। MCQ-তে কোন ধরনের transformer, সেটা আগে দেখে নেবেন।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - যে winding-এ প্যাঁচ বেশি: voltage বেশি, current কম, তার সরু।
+   - যে winding-এ প্যাঁচ কম: voltage কম, current বেশি, তার মোটা।
+   - Turns ratio a = N₁/N₂। a > 1 হলে step-down, a < 1 হলে step-up।
+   - Frequency দুই পাশে একই। Power-ও প্রায় একই: V₁I₁ ≈ V₂I₂।
 
    </blockquote>
    </details>
@@ -568,26 +805,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Surge suppressor.** A surge suppressor protects equipment from power surges by clamping sudden voltage spikes and sending the extra energy to ground.
+   **সঠিক উত্তর: (a) Surge suppressor।** হঠাৎ লাফিয়ে ওঠা voltage-কে এটি যন্ত্রে ঢুকতে না দিয়ে মাটির দিকে সরিয়ে দেয়।
 
-   A *power surge* (or spike) is a very short rise in voltage far above the normal 220–230 V. It can come from lightning, switching of heavy loads, or faults on the grid, and it can damage computers and network devices. A surge suppressor contains parts such as a *metal oxide varistor (MOV)*. An MOV has a very high resistance at normal voltage, so it does nothing. When the voltage jumps, its resistance drops suddenly and it diverts the surge to the earth wire, so the equipment sees only a safe voltage.
+   **আগে বেসিকটা বুঝি**
 
-   Note: "surge suppressor" and "surge protector" are two names for the same device, so option (b) is not really wrong. The keyed answer for this question is (a), the term used in the source.
+   - বাসার line-এর voltage সাধারণত 230 V-এর কাছাকাছি থাকে।
+   - **Power surge** মানে খুব অল্প সময়ের জন্য voltage হঠাৎ অনেক বেড়ে যাওয়া। বজ্রপাত হলে বা বড় motor চালু-বন্ধ হলে এমন হয়।
+   - এই লাফ এক মুহূর্তের হলেও computer বা router-এর নাজুক circuit পুড়িয়ে দিতে পারে।
 
-   **Why the other options are less suitable**
-   - (b) Surge protector – the same device under another name; accepted in real life, but not the keyed option.
-   - (c) UPS system – mainly gives backup power during a power cut; only some models include surge protection.
-   - (d) High-grade multimeter – a measuring instrument; it protects nothing.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   **Surge suppressor**-এর ভিতরে থাকে **MOV** (metal oxide varistor)। এটি এমন একটি অংশ, যার resistance voltage দেখে বদলায়:
 
-   | Problem | Device |
+   - ধাপ ১: voltage স্বাভাবিক থাকলে MOV-এর resistance খুব বেশি। তাই সে যেন নেই-ই, বিদ্যুৎ সোজা যন্ত্রে যায়।
+   - ধাপ ২: voltage লাফ দিলে তার resistance হঠাৎ কমে যায়।
+   - ধাপ ৩: বাড়তি বিদ্যুৎ তখন সহজ রাস্তা পেয়ে earth তারে চলে যায়। যন্ত্র পায় নিরাপদ voltage।
+
+   বাঁধের বাড়তি পানি ছেড়ে দেওয়ার দরজার মতো: পানি বেশি হলেই দরজা খোলে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Surge protector আসলে **একই যন্ত্রের আরেক নাম**। তাই এই option-কে ভুল বলা যায় না, প্রশ্নটাই ত্রুটিপূর্ণ। দেওয়া উত্তর (a), তাই সেটিই মনে রাখুন।
+   - (c) UPS-এর মূল কাজ বিদ্যুৎ চলে গেলে battery থেকে চালিয়ে রাখা। কিছু UPS-এ surge protection বাড়তি সুবিধা হিসেবে থাকে।
+   - (d) Multi-meter শুধু মাপে, কিছু রক্ষা করে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | সমস্যা | সমাধান |
    |---|---|
-   | Voltage spike / surge | Surge suppressor (MOV) |
-   | Power cut (blackout) | UPS |
-   | Long-term high or low voltage | Voltage stabiliser / AVR |
-   | Lightning on power lines | Lightning arrester |
-   | Electrical noise | Line filter |
+   | Voltage-এর হঠাৎ লাফ (surge, spike) | Surge suppressor / surge protector |
+   | বিদ্যুৎ চলে যাওয়া (blackout) | UPS |
+   | অনেকক্ষণ voltage কম বা বেশি | Voltage stabilizer (AVR) |
+   | Line-এ বজ্রপাত | Lightning arrester |
+
+   - Clamping voltage: যে voltage পার হলে surge protector কাজ শুরু করে।
 
    </blockquote>
    </details>
@@ -604,20 +855,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) to keep the flow of current balanced.** In a star (Y-Y) connection, the neutral wire carries the unbalanced part of the current back to the source, so the three phase voltages stay equal and the system stays balanced.
+   **সঠিক উত্তর: (c) বিদ্যুৎ প্রবাহের হার সমান রাখার জন্য।** তিন phase-এর load অসমান হলে বাড়তি current neutral দিয়ে ফিরে যায়, ফলে প্রতিটি phase তার ঠিক voltage পায়।
 
-   In a *star connection* one end of each of the three windings is joined at a common point called the *star point* or *neutral point*. A wire taken from this point is the *neutral*. If the three loads are exactly equal, the three currents cancel and the neutral carries **zero** current. In real life the loads are rarely equal (houses on different phases use different power). Then the currents do not cancel, and the difference returns through the neutral. Without a neutral, the star point would shift, some phases would get too high a voltage and others too low. The neutral also allows single-phase loads (phase to neutral, 230 V) to be supplied, and it is usually earthed for safety.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - (a) To carry zero current – the neutral carries zero current only when the load is balanced; that is a result, not the reason it is provided.
-   - (b) To carry the full current – the neutral carries only the unbalanced difference, not the full line current.
-   - (d) None – wrong, since (c) gives the purpose.
+   - 3-phase বিদ্যুতে তিনটি আলাদা coil থেকে তিনটি line আসে: R, Y, B।
+   - **Star connection** (Y) মানে তিনটি coil-এর একটি করে মাথা এক বিন্দুতে জোড়া। এই বিন্দুকে বলে **star point** বা **neutral point**।
+   - **Y-Y connection** মানে source আর load দুই পাশেই star।
+   - দুই পাশের star point-কে যে তার যুক্ত করে, সেটাই **neutral** তার।
 
-   **Remember for the exam**
-   - Balanced load: $I_N = I_R + I_Y + I_B = 0$.
-   - Star: $V_L = \sqrt{3}\,V_{ph}$ (400 V line, 230 V phase).
-   - 3-phase 4-wire system = 3 phases + neutral; used for distribution.
-   - Delta connection has no neutral point.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: তিন phase-এ সমান load থাকলে তিনটি current পরস্পরকে কাটাকাটি করে। Neutral-এ current তখন 0।
+   - ধাপ ২: বাস্তবে load সমান থাকে না। এক phase-এর বাসায় AC চলছে, আরেক phase-এ শুধু একটা বাতি।
+   - ধাপ ৩: তখন যে বাড়তি current কাটাকাটি হয় না, neutral তাকে source-এ ফেরার রাস্তা দেয়।
+   - ধাপ ৪: neutral না থাকলে star point-এর voltage সরে যেত। কোনো phase-এর বাসা বেশি voltage পেত, কোনোটি কম।
+
+   অর্থাৎ neutral রাখা হয় তিন phase-এর মাঝে ভারসাম্য ধরে রাখতে। Option (c) এই কথাটাই একটু ঢিলে ভাষায় বলেছে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Load সমান হলে neutral-এ শূন্য current থাকে ঠিকই, কিন্তু সেটা ফল। শূন্য current বহন করতে কেউ তার লাগায় না।
+   - (b) Neutral পুরো current বহন করে না, শুধু অসমান অংশটুকু বহন করে।
+   - (d) ঠিক নয়, কারণ (c)-তে উদ্দেশ্যটা বলা আছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Load সমান হলে: I(R) + I(Y) + I(B) = 0, neutral current 0।
+   - Star: line voltage = √3 × phase voltage। যেমন 400 V line, 230 V phase।
+   - Phase আর neutral-এর মাঝ থেকেই বাসার 230 V আসে।
+   - 3-phase 4-wire = তিনটি phase + একটি neutral।
+   - Delta connection-এ neutral point নেই।
 
    </blockquote>
    </details>
@@ -634,20 +902,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer (as keyed): (a) Neutral – the speed stays essentially unchanged.** The speed of an induction motor is fixed by the supply frequency and the number of poles, not by its efficiency or power factor.
+   **সঠিক উত্তর: (a) Neutral।** এখানে "Neutral" মানে speed প্রায় একই থাকবে, কারণ speed ঠিক করে frequency আর pole সংখ্যা।
 
-   An *induction motor* runs a little below its *synchronous speed* $N_s = \dfrac{120f}{P}$, where $f$ is supply frequency and $P$ the number of poles. The small difference is called *slip*, usually 2–5%. Power factor can be improved by adding a capacitor across the motor; this reduces the reactive current drawn from the supply but does not change $f$ or $P$, so the speed stays the same. Efficiency depends on losses (copper, iron, friction); a more efficient motor wastes less energy, but it still runs close to $N_s$.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - (b) Decrease – speed falls only when the load rises (slip grows), not because PF or efficiency improve.
-   - (c) Increase – speed cannot go above $N_s$; improving PF does not change $N_s$.
-   - (d) a & b – contradictory.
+   - **Induction motor** হলো পাখা, পানির pump, কারখানার সবচেয়ে চেনা AC motor।
+   - এর স্থির অংশে (stator) AC দিলে একটি চুম্বকক্ষেত্র গোল হয়ে ঘোরে। এই ঘোরার গতির নাম **synchronous speed**, Nₛ।
+   - ভিতরের ঘোরা অংশ (rotor) সেই ক্ষেত্রের পেছনে ছোটে, তবে সব সময় একটু পিছিয়ে থাকে। এই পিছিয়ে থাকাকে বলে **slip**, পুরো load-এও সাধারণত 5%-এর মতো বা তার কম।
+   - **Efficiency** = যত power নিল, তার কত অংশ কাজে দিল।
+   - **Power factor** = পাঠানো মোট power-এর কত অংশ আসলে কাজে লাগার মতো।
 
-   **Remember for the exam**
-   - $N_s = 120f/P$; slip $s = (N_s - N)/N_s$; rotor speed $N = N_s(1 - s)$.
-   - At no load PF is very low (about 0.2) because the motor draws mostly magnetising current; PF rises with load.
-   - Rotor copper loss $= s \times$ air-gap power.
-   - Speed control of induction motor: change frequency (VFD), change poles, or change slip.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: synchronous speed-এর সূত্র দেখি:
+
+   $$N_s = \frac{120 f}{P}$$
+
+   - ধাপ ২: এখানে আছে শুধু frequency f আর pole সংখ্যা P। Efficiency বা power factor কোথাও নেই।
+   - ধাপ ৩: যেমন 50 Hz, 4 pole হলে Nₛ = 120 × 50 ÷ 4 = 1500 rpm। Capacitor লাগিয়ে power factor বাড়ালেও f = 50 আর P = 4 একই থাকে, তাই Nₛ ওই 1500-ই।
+   - ধাপ ৪: rotor চলে 1500-এর একটু নিচে, আর কতটা নিচে তা মূলত load ঠিক করে।
+
+   তাই speed কার্যত **বদলায় না**। বেশি efficient motor-এ slip সামান্য কম হতে পারে, তবে সেই পার্থক্য খুব ছোট।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Speed কমে load বাড়লে, power factor বা efficiency বাড়লে নয়।
+   - (c) Speed চোখে পড়ার মতো বাড়াতে হলে frequency বাড়াতে বা pole কমাতে হয়।
+   - (d) একসঙ্গে "একই থাকবে" আর "কমবে" হতে পারে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Slip s = (Nₛ − N) ÷ Nₛ, আর rotor speed N = Nₛ(1 − s)।
+   - Induction motor কখনো synchronous speed-এ চলে না, কারণ তখন rotor-এ current তৈরি হয় না।
+   - Load কম থাকলে এর power factor খুব কম হয়।
+   - Speed বদলানোর উপায়: frequency (VFD), pole সংখ্যা, বা slip বদলানো।
 
    </blockquote>
    </details>
@@ -664,20 +952,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Inside the stator.** The stator winding of a single-phase motor sits in slots cut on the inner surface of the stator core, facing the rotor across the air gap.
+   **সঠিক উত্তর: (a) Stator এর ভিতর।** Stator winding বসানো থাকে stator-এর ভিতরের গায়ে কাটা খাঁজের মধ্যে।
 
-   A motor has two main parts. The *stator* is the stationary outer part: a hollow cylinder made of laminated steel, with slots on its inner surface. The *rotor* is the rotating part inside it, usually a squirrel-cage rotor in small single-phase motors. The stator winding is placed in the stator slots so that its magnetic field crosses the small air gap and acts on the rotor. A single-phase induction motor has two stator windings: a *main (running) winding* and an *auxiliary (starting) winding*, both in the stator slots.
+   (প্রশ্নের "97 PETIT RT" অংশটি ছাপার গোলমাল। ধরে নিন প্রশ্নটি হলো: single phase motor-এর stator winding কোথায় থাকে?)
 
-   **Why the other options are wrong**
-   - (b) Inside the rotor – the rotor of a single-phase induction motor carries bars (squirrel cage), not the stator winding.
-   - (c) Outside the stator – the outer side is the frame/yoke; the winding must face the rotor.
-   - (d) Outside the rotor – vague; the air gap lies there, not a winding.
+   **আগে বেসিকটা বুঝি**
 
-   **Remember for the exam**
-   - A single-phase induction motor is **not self-starting**, because a single winding gives a pulsating, not rotating, field.
-   - Starting methods: split-phase, capacitor-start, capacitor-start capacitor-run, shaded-pole.
-   - Ceiling fans use a capacitor-run motor; small table fans may use shaded-pole.
-   - The centrifugal switch disconnects the starting winding at about 75% of full speed.
+   একটি motor-এর দুটি প্রধান অংশ:
+
+   - **Stator**: স্থির অংশ। এটি ফাঁপা চোঙের মতো, ভিতরের গায়ে লম্বা লম্বা খাঁজ কাটা। খাঁজকে বলে **slot**।
+   - **Rotor**: ঘোরা অংশ। এটি stator-এর ভিতরের ফাঁকা জায়গায় বসে।
+
+   দুটির মাঝে সামান্য ফাঁক থাকে, নাম **air gap**। আর **winding** মানে তামার তারের coil।
+
+   ![Motor-এর কাটা ছবি: stator-এর slot-এ winding, মাঝে rotor](images/electrical-and-electronics-stator-rotor-0020.svg)
+   *কমলা গোলগুলো stator winding: stator-এর ভিতরের গায়ে, rotor-এর দিকে মুখ করা।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: stator winding-এর কাজ চুম্বকক্ষেত্র বানিয়ে rotor-কে ঘোরানো।
+   - ধাপ ২: ক্ষেত্রটা জোরালোভাবে rotor-এ পৌঁছাতে winding-কে rotor-এর যত কাছে সম্ভব রাখা দরকার।
+   - ধাপ ৩: তাই winding বসে stator-এর **ভিতরের** দিকের slot-এ।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Rotor-এর ভিতরে থাকে rotor-এর নিজের পরিবাহী, সাধারণত squirrel cage (খাঁচার মতো দণ্ড)।
+   - (c) Stator-এর বাইরে থাকে শুধু motor-এর খোলস (frame)।
+   - (d) Rotor-এর ঠিক বাইরে আছে air gap, সেখানে কোনো winding বসে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Single phase induction motor-এর stator-এ দুটি winding: **main** (running) ও **auxiliary** (starting)।
+   - এটি নিজে থেকে চালু হয় না। এক phase-এর ক্ষেত্র শুধু বাড়ে-কমে, গোল হয়ে ঘোরে না।
+   - চালু করার উপায়: split-phase, capacitor-start, capacitor-run, shaded-pole।
+   - পূর্ণ গতির প্রায় 75%-এ পৌঁছালে **centrifugal switch** starting winding কেটে দেয়।
 
    </blockquote>
    </details>
@@ -694,28 +1002,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Lagging.** An under-excited synchronous motor does not make enough magnetic field from its own DC field winding, so it draws magnetising (lagging) current from the supply and runs at a lagging power factor.
+   **সঠিক উত্তর: (b) Lagging।** Excitation কম হলে motor নিজের চুম্বক পুরোটা বানাতে পারে না, তাই supply থেকে lagging current টেনে ঘাটতি মেটায়।
 
-   A *synchronous motor* runs at exactly synchronous speed and has a DC field winding on the rotor. The DC field current is called the *excitation*. By changing it, we change the motor's power factor without changing its speed:
-   - **Under-excitation** (low field current): back EMF is less than supply voltage; the motor takes reactive power from the supply, so PF is **lagging**.
-   - **Normal excitation**: PF is unity and the armature current is minimum.
-   - **Over-excitation** (high field current): the motor supplies reactive power to the system, so PF is **leading**.
+   **আগে বেসিকটা বুঝি**
 
-   Plotting armature current against field current gives a V-shaped curve, called the *V curve*.
+   - **Synchronous motor** সব সময় একই গতিতে ঘোরে, load বাড়লেও গতি কমে না।
+   - এর rotor-এ আলাদা করে DC দিয়ে চুম্বক বানানো হয়। এই DC দেওয়াকে বলে **excitation**।
+   - **Power factor** বলে, voltage আর current কতটা একসঙ্গে চলছে।
+     - **Unity**: দুটো একসঙ্গে।
+     - **Lagging**: current পিছিয়ে, যেমন coil বা সাধারণ motor-এ।
+     - **Leading**: current এগিয়ে, যেমন capacitor-এ।
 
-   ![V curves of a synchronous motor: armature current against field current, with under-excitation on the left, unity power factor at the bottom of each curve and over-excitation on the right](images/electrical-and-electronics-synchronous-motor-v-curve.png)
-   *Figure: V curves – left of the minimum is under-excited (lagging), right is over-excited (leading). Source: Wikimedia Commons.*
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong**
-   - (a) Unity – happens only at normal excitation.
-   - (c) Leading – happens at over-excitation.
-   - (d) None – wrong, since (b) is correct.
+   - ধাপ ১: motor চলতে নির্দিষ্ট পরিমাণ চুম্বক-প্রভাব লাগে।
+   - ধাপ ২: **under excitation** মানে DC কম দেওয়া হচ্ছে, অর্থাৎ নিজের চুম্বক দুর্বল।
+   - ধাপ ৩: ঘাটতিটা সে AC supply থেকে reactive power টেনে পূরণ করে। Coil-ও ঠিক এভাবেই চলে।
+   - ধাপ ৪: তাই current পিছিয়ে পড়ে, power factor হয় **lagging**।
 
-   **Remember for the exam**
-   - An over-excited synchronous motor at no load is a *synchronous condenser*, used to improve PF.
-   - PF against field current gives an *inverted V curve*.
-   - A synchronous motor is not self-starting; it uses damper windings to start.
-   - Speed $N_s = 120f/P$ is constant at all loads.
+   ![V curve: বাঁ পাশে under-excitation, ডান পাশে over-excitation](images/electrical-and-electronics-synchronous-motor-v-curve.png)
+   *নিচের অক্ষে DC excitation, খাড়া অক্ষে motor-এর AC current। প্রতিটি V-এর তলায় PF = 1, বাঁয়ে lagging, ডানে leading। ছবি: Wikimedia Commons।*
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Unity হয় excitation ঠিকঠাক হলে, V-এর একদম তলায়।
+   - (c) Leading হয় **over** excitation-এ, যখন motor উল্টো reactive power জোগায়।
+   - (d) ঠিক নয়, কারণ (b) সঠিক।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Excitation | Power factor | Reactive power |
+   |---|---|---|
+   | Under (কম) | Lagging | Supply থেকে নেয় |
+   | Normal | Unity | নেয় না, দেয়ও না |
+   | Over (বেশি) | Leading | Supply-কে দেয় |
+
+   - Over-excited motor-কে load ছাড়া চালালে তার নাম **synchronous condenser**। এটি capacitor-এর মতো PF ভালো করে।
+   - AC current বনাম field current-এর লেখচিত্র: **V curve**। PF বনাম field current: **inverted V curve**।
+   - Excitation বদলালে PF বদলায়, speed বদলায় না।
 
    </blockquote>
    </details>
@@ -732,26 +1056,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Decrease.** For a fixed frequency, the speed of an alternator is $N_s = \dfrac{120f}{P}$, so more poles means a lower speed.
+   **সঠিক উত্তর: (b) Decrease।** একই frequency রাখতে হলে pole বাড়ার সঙ্গে সঙ্গে ঘোরার গতি কমাতে হয়।
 
-   An *alternator* (AC generator) must run at *synchronous speed* to produce a set frequency. Each pair of poles that passes a conductor produces one full cycle of AC. With more poles, more cycles are made in each revolution, so the rotor needs to turn more slowly to produce the same 50 Hz. Example for 50 Hz:
+   **আগে বেসিকটা বুঝি**
 
-   | Poles (P) | Speed $N_s = 6000/P$ (rpm) | Typical machine |
+   - **Alternator** হলো AC generator, ঘূর্ণন থেকে AC বিদ্যুৎ বানায়।
+   - **Pole** মানে চুম্বকের মেরু। N আর S মিলে এক জোড়া।
+   - **Frequency** (f) মানে সেকেন্ডে কতটি পুরো ঢেউ তৈরি হয়। বাংলাদেশে 50 Hz, অর্থাৎ সেকেন্ডে 50টি।
+   - এক জোড়া pole একটি coil পার হলে তাতে **একটি পুরো ঢেউ** তৈরি হয়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: 2 pole মানে 1 জোড়া। এক পাকে 1টি ঢেউ। সেকেন্ডে 50টি ঢেউ পেতে সেকেন্ডে 50 পাক, মিনিটে 50 × 60 = 3000 পাক লাগে।
+   - ধাপ ২: 4 pole মানে 2 জোড়া। এক পাকেই 2টি ঢেউ। তাই মিনিটে 1500 পাকই যথেষ্ট।
+   - ধাপ ৩: অর্থাৎ pole দ্বিগুণ, speed অর্ধেক।
+
+   একই কথা সূত্রে: $N_s = \dfrac{120 f}{P}$। P নিচে আছে, তাই P বাড়লে speed কমে।
+
+   | Pole | 50 Hz-এ speed (rpm) | কোথায় দেখা যায় |
    |---|---|---|
-   | 2 | 3000 | Steam turbine (turbo-alternator) |
-   | 4 | 1500 | Gas / diesel generator |
-   | 24 | 250 | Hydro generator |
+   | 2 | 3000 | Steam turbine |
+   | 4 | 1500 | Diesel বা gas engine generator |
+   | 24 | 250 | জলবিদ্যুৎকেন্দ্র |
 
-   **Why the other options are wrong**
-   - (a) Increase – speed is inversely proportional to poles, not directly.
-   - (c) Synchronous – the alternator is always at synchronous speed, but the question asks how that speed changes; it falls.
-   - (d) None – wrong, since (b) is correct.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
-   - $f = \dfrac{PN}{120}$.
-   - High-speed turbo-alternators use a **cylindrical (non-salient) rotor** with 2 or 4 poles.
-   - Low-speed hydro alternators use a **salient-pole rotor** with many poles and a large diameter.
-   - In an alternator the armature is usually on the stator and the field on the rotor.
+   - (a) Increase হতো যদি speed pole-এর সমানুপাতিক হতো। আসলে সম্পর্ক উল্টো।
+   - (c) Alternator সব সময় synchronous speed-এই চলে, কিন্তু প্রশ্ন হলো সেই speed বাড়বে না কমবে।
+   - (d) ঠিক নয়, কারণ (b) সঠিক।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - f = PN ÷ 120, আর N = 120f ÷ P।
+   - 50 Hz-এ সর্বোচ্চ speed 3000 rpm, কারণ pole 2-এর কম হয় না।
+   - দ্রুত ঘোরা turbo-alternator: **cylindrical** (non-salient) rotor, কম pole।
+   - ধীরে ঘোরা hydro alternator: **salient pole** rotor, অনেক pole, বড় ব্যাস।
 
    </blockquote>
    </details>
@@ -768,28 +1107,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Generator.** A generator converts mechanical energy (the rotation of its shaft) into electrical energy by electromagnetic induction.
+   **সঠিক উত্তর: (c) Generator।** Generator-কে ঘোরালে সে বিদ্যুৎ দেয়, অর্থাৎ mechanical energy থেকে electrical energy বানায়।
 
-   *Electromagnetic induction*, discovered by Michael Faraday, says that a voltage is produced in a conductor when it moves through a magnetic field or when the field around it changes. In a generator, an engine, turbine or water wheel turns a coil inside a magnetic field (or turns a magnet inside a coil). The moving conductors cut the magnetic flux, so a voltage is induced and current flows to the load. A motor works the same way in reverse: it takes electrical energy and gives mechanical rotation.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - (a) Solar cell – converts light energy into electrical energy.
-   - (b) Motor – converts electrical energy into mechanical energy, the opposite.
-   - (c) Chemical cell (the second "c") – converts chemical energy into electrical energy, like a battery.
+   - **Mechanical energy** মানে নড়াচড়া বা ঘোরার শক্তি, যেমন ঘুরন্ত চাকা।
+   - **Electrical energy** মানে বিদ্যুৎ শক্তি।
+   - শক্তি নতুন করে তৈরি হয় না, এক রূপ থেকে আরেক রূপে যায়। প্রশ্নে জানতে চাওয়া হয়েছে কোন যন্ত্র "ঘোরা" থেকে "বিদ্যুৎ" বানায়।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Device | Energy conversion |
+   - ধাপ ১: পানি, বাষ্প বা engine একটি চাকা (turbine) ঘোরায়।
+   - ধাপ ২: সেই চাকার সঙ্গে generator-এর shaft যুক্ত। ফলে চুম্বকের মাঝে coil ঘোরে, অথবা coil-এর মাঝে চুম্বক ঘোরে।
+   - ধাপ ৩: coil-এর ভিতরের চুম্বকক্ষেত্র বদলাতে থাকলে তাতে voltage তৈরি হয়। এই ঘটনার নাম **electromagnetic induction**, আবিষ্কারক Michael Faraday (1831)।
+
+   সাইকেলের dynamo-র কথা ভাবুন: চাকা ঘুরলে বাতি জ্বলে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Solar cell আলো থেকে বিদ্যুৎ বানায়।
+   - (b) Motor ঠিক উল্টো: বিদ্যুৎ নিয়ে ঘোরে, যেমন পাখা।
+   - (c) Chemical cell রাসায়নিক শক্তি থেকে বিদ্যুৎ দেয়, যেমন battery। প্রশ্নে (c) ভুল করে দুবার ছাপা হয়েছে; এটি হওয়ার কথা (d)।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | যন্ত্র | কোন শক্তি থেকে কোন শক্তি |
    |---|---|
-   | Generator / dynamo / alternator | Mechanical → Electrical |
+   | Generator, dynamo, alternator | Mechanical → Electrical |
    | Motor | Electrical → Mechanical |
    | Solar cell | Light → Electrical |
-   | Battery / cell | Chemical → Electrical |
+   | Battery | Chemical → Electrical |
    | Microphone | Sound → Electrical |
    | Loudspeaker | Electrical → Sound |
-   | Bulb | Electrical → Light (and heat) |
 
-   - Generator rule: Fleming's **right**-hand rule. Motor rule: Fleming's **left**-hand rule.
+   - Fleming-এর **right** hand rule generator-এর জন্য, **left** hand rule motor-এর জন্য।
 
    </blockquote>
    </details>
@@ -806,23 +1157,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) skin effect.** In an AC conductor, current tends to flow more near the outer surface than at the centre; this is called skin effect.
+   **সঠিক উত্তর: (d) skin effect।** AC current তারের মাঝখান ছেড়ে গায়ের (চামড়ার) দিকে বেশি চলে, তাই নাম skin effect।
 
-   When AC flows in a wire, it makes a changing magnetic field inside the wire. This field induces a back EMF that is strongest at the centre of the conductor, because the centre is linked by the most flux. So the centre offers more opposition, and the current is pushed towards the surface. The depth at which most of the current flows is called the *skin depth* $\delta$. It gets smaller as frequency increases. Because the middle of the wire is used less, the effective area falls and the AC resistance becomes higher than the DC resistance. With DC there is no skin effect, since the current does not change.
+   **আগে বেসিকটা বুঝি**
 
-   ![Cross-section of a round wire, red near the surface and white at the centre, with skin depth delta marked](images/electrical-and-electronics-skin-effect-current-density.png)
-   *Figure: Skin effect – current density is highest near the surface; δ is the skin depth. Source: Wikimedia Commons.*
+   - **Conductor** মানে যার ভিতর দিয়ে বিদ্যুৎ সহজে চলে, যেমন তামার তার।
+   - **DC** সব সময় সমান থাকে, তাই তারের পুরো মুখ জুড়ে সমানভাবে চলে।
+   - **AC** সারাক্ষণ বাড়ে-কমে। তাই তারের ভিতরের চুম্বকক্ষেত্রও সারাক্ষণ বদলায়। গোলমাল বাধে এখানেই।
 
-   **Why the other options are wrong**
-   - (a) Permeability – a property of a material that tells how easily it carries magnetic flux.
-   - (b) Surface tension – a property of liquids, not of current.
-   - (c) Corona – the glow and hissing caused when air around a high-voltage conductor ionises.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
-   - Skin effect increases with frequency, conductor size and permeability.
-   - Reduced by stranded conductors (ACSR), hollow conductors and Litz wire.
-   - *Proximity effect* – current crowding caused by a nearby conductor.
-   - *Ferranti effect* – receiving-end voltage higher than sending-end on a lightly loaded long line.
+   - ধাপ ১: বদলাতে থাকা চুম্বকক্ষেত্র তারের ভিতরেই উল্টো voltage তৈরি করে, যা current-কে বাধা দেয়।
+   - ধাপ ২: তারের ঠিক মাঝখানে এই বাধা সবচেয়ে বেশি, গায়ের কাছে সবচেয়ে কম।
+   - ধাপ ৩: current সহজ পথ খোঁজে, তাই গায়ের দিকে সরে আসে। এটাই **skin effect**।
+
+   ![তারের কাটা মুখ: গায়ের কাছে গাঢ় লাল, মাঝখান সাদা](images/electrical-and-electronics-skin-effect-current-density.png)
+   *গাঢ় লাল মানে বেশি current। δ হলো skin depth: গা থেকে যত গভীরে current-এর ঘনত্ব কমে প্রায় 37% হয়। ছবি: Wikimedia Commons।*
+
+   ফল কী? তারের মাঝখানটা প্রায় বেকার থাকে। কাজের জায়গা কমে যাওয়ায় AC-তে তারের resistance DC-র চেয়ে বেশি হয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Permeability বলে কোনো পদার্থ চুম্বকের বলরেখাকে কত সহজে যেতে দেয়।
+   - (b) Surface tension তরলের ধর্ম, যেমন পানির ফোঁটা গোল হওয়া।
+   - (c) Corona হলো খুব উঁচু voltage-এর তারের চারপাশের বাতাস আয়নিত হয়ে হালকা আলো ও হিসহিস শব্দ হওয়া।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Frequency, তারের ব্যাস বা permeability বাড়লে skin effect বাড়ে।
+   - DC-তে skin effect নেই।
+   - তামায় skin depth 60 Hz-এ প্রায় 8.5 mm, 1 MHz-এ মাত্র 0.066 mm।
+   - **Proximity effect**: পাশের তারের current-এর প্রভাবে current একদিকে সরে যাওয়া।
+   - **Ferranti effect**: কম load-এর লম্বা line-এ শেষ মাথার voltage শুরুর চেয়ে বেশি হওয়া।
 
    </blockquote>
    </details>
@@ -839,20 +1205,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Voltage and Current.** A transformer raises or lowers the voltage, and the current changes in the opposite ratio, while the frequency stays the same.
+   **সঠিক উত্তর: (d) Voltage and Current।** Transformer voltage বদলালে current-ও উল্টো অনুপাতে বদলায়, তাই দুটোই বদলায়।
 
-   A *transformer* has two coils wound on a common iron core. AC in the primary coil makes an alternating flux in the core, and this flux induces a voltage in the secondary coil (mutual induction). The voltage ratio equals the turns ratio, $V_2/V_1 = N_2/N_1$. Since the power is (almost) the same on both sides, $V_1 I_1 \approx V_2 I_2$, so when voltage goes up, current goes down by the same factor. So a transformer transforms both voltage and current. It cannot change frequency, because the secondary voltage follows the same flux that the primary creates.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - (a) Frequency – stays exactly the same on both sides.
-   - (b) Voltage – true, but incomplete, because current also changes.
-   - (c) Current – true, but incomplete, because voltage also changes.
+   - **Transformer** একটি লোহার core-এর গায়ে জড়ানো দুটি coil। এদের মাঝে তারের সরাসরি সংযোগ নেই।
+   - **Primary** coil-এ AC দিলে core-এ চুম্বকের flux ওঠানামা করে।
+   - সেই flux **secondary** coil-এর ভিতর দিয়েও যায়, আর সেখানে নতুন voltage তৈরি করে। একে বলে **mutual induction**।
 
-   **Remember for the exam**
-   - A transformer does **not** change: frequency, and (ideally) power.
-   - It works on mutual induction and only on AC; with DC there is no changing flux.
-   - Rating is in kVA, because its losses depend on voltage and current, not on power factor.
-   - Current transformer (CT) and potential transformer (PT) are instrument transformers for metering.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ধরি primary-তে 100 প্যাঁচ, secondary-তে 200 প্যাঁচ, আর দেওয়া হলো 110 V, 10 A।
+
+   - ধাপ ১: secondary-তে প্যাঁচ দ্বিগুণ, তাই voltage-ও দ্বিগুণ: 220 V।
+   - ধাপ ২: transformer নিজে power বানায় না। ঢুকল 110 × 10 = 1100 W, বেরও হবে (আদর্শ হলে) 1100 W।
+   - ধাপ ৩: তাহলে secondary current = 1100 ÷ 220 = 5 A, অর্থাৎ অর্ধেক।
+
+   | | Primary | Secondary |
+   |---|---|---|
+   | Voltage | 110 V | 220 V (বদলাল) |
+   | Current | 10 A | 5 A (বদলাল) |
+   | Frequency | 50 Hz | 50 Hz (একই) |
+   | Power | 1100 W | 1100 W (একই) |
+
+   তাই **voltage ও current দুটোই** বদলায়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Frequency বদলায় না। Primary-র flux সেকেন্ডে যতবার ওঠানামা করে, secondary-র voltage-ও ততবারই করে।
+   - (b) শুধু Voltage বললে অসম্পূর্ণ, কারণ current-ও বদলায়।
+   - (c) শুধু Current বললেও একইভাবে অসম্পূর্ণ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - V₂/V₁ = N₂/N₁ = I₁/I₂।
+   - Transformer বদলায় না: frequency এবং (আদর্শ হলে) power।
+   - Transformer DC-তে চলে না, কারণ DC-তে flux বদলায় না।
+   - Rating লেখা হয় **kVA**-তে। Copper loss current-এর ওপর, core loss voltage-এর ওপর নির্ভর করে, power factor-এর ওপর নয়।
 
    </blockquote>
    </details>
@@ -871,25 +1260,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) 1.** In a purely resistive circuit, voltage and current are in phase ($\phi = 0^\circ$), so the power factor is $\cos 0^\circ = 1$.
+   **সঠিক উত্তর: (গ) 1।** Resistor-এ voltage আর current একদম একসঙ্গে ওঠানামা করে, তাই পুরো power-ই কাজে লাগে।
 
-   *Power factor* is the cosine of the angle between voltage and current. A *resistor* opposes current in the same way at every instant, so the current rises and falls exactly together with the voltage. There is no time shift, so the phase angle is zero and the PF is 1, called *unity power factor*. All the supplied power is used as real power (heat or light), and no reactive power flows. Examples are an electric heater, an iron and an incandescent bulb.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - (ক) 0 – the PF of a pure inductor or pure capacitor, where $\phi = 90^\circ$.
-   - (খ) 0.5 – PF when $\phi = 60^\circ$; not a pure resistor.
-   - (ঘ) –1 – power factor is quoted as a positive value from 0 to 1 (with "lagging" or "leading" added).
+   - **Purely resistive circuit** মানে যেখানে শুধু resistor আছে, coil বা capacitor নেই। যেমন হিটার, ইস্ত্রি, পুরোনো filament বাতি।
+   - **Phase angle** φ মানে voltage-এর ঢেউ থেকে current-এর ঢেউ কতটা সরে আছে।
+   - **Power factor** (PF) বলে, পাঠানো power-এর কত অংশ সত্যিই কাজে লাগল। হিসাব: PF = cos φ।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Circuit | Phase angle | PF |
+   - ধাপ ১: resistor শুধু বাধা দেয়, কোনো শক্তি জমিয়ে রাখে না। তাই voltage বাড়লে সঙ্গে সঙ্গে current-ও বাড়ে।
+   - ধাপ ২: দুই ঢেউয়ের মাঝে কোনো ফাঁক নেই, অর্থাৎ φ = 0°।
+   - ধাপ ৩: PF = cos 0° = **1**। একে বলে **unity power factor**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) 0 হয় শুধু coil বা শুধু capacitor থাকলে। তখন φ = 90° আর cos 90° = 0।
+   - (খ) 0.5 হয় φ = 60° হলে, যেমন resistor-এর সঙ্গে coil মেশানো circuit-এ।
+   - (ঘ) load-এর power factor সাধারণত 0 থেকে 1-এর মধ্যে বলা হয়, সঙ্গে lagging বা leading লেখা হয়। Resistor-এর জন্য -1 হয় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Circuit | Current কোথায় | PF |
    |---|---|---|
-   | Pure R | 0° | 1 (unity) |
-   | Pure L | current lags 90° | 0 lagging |
-   | Pure C | current leads 90° | 0 leading |
-   | RL | 0° to 90° lag | lagging |
-   | RC | 0° to 90° lead | leading |
-   | Series RLC at resonance | 0° | 1 |
+   | শুধু R | Voltage-এর সঙ্গে | 1 |
+   | শুধু L (coil) | 90° পিছিয়ে | 0 lagging |
+   | শুধু C (capacitor) | 90° এগিয়ে | 0 leading |
+   | R ও L | 0° থেকে 90°-এর মাঝে পিছিয়ে | lagging |
+   | R ও C | 0° থেকে 90°-এর মাঝে এগিয়ে | leading |
+   | Series RLC, resonance-এ | Voltage-এর সঙ্গে | 1 |
+
+   - মনে রাখার কৌশল **CIVIL**: C-তে I আগে V পরে, V আগে I পরে L-এ।
 
    </blockquote>
    </details>
@@ -906,24 +1308,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) $f = \dfrac{1}{2\pi\sqrt{LC}}$.** At resonance in a series RLC circuit, inductive reactance equals capacitive reactance, and solving this gives the resonant frequency.
+   **সঠিক উত্তর: (ঘ) $f = \dfrac{1}{2\pi\sqrt{LC}}$।** Resonance-এ coil আর capacitor-এর বাধা সমান হয়ে একে অন্যকে কেটে দেয়; সেই শর্ত থেকেই এই সূত্র আসে।
 
-   *Inductive reactance* is $X_L = 2\pi f L$ and it grows with frequency. *Capacitive reactance* is $X_C = \dfrac{1}{2\pi f C}$ and it falls with frequency. At one frequency they become equal, cancel each other, and the circuit behaves like a pure resistor. That frequency is the *resonant frequency*.
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: Set $X_L = X_C$: $\;2\pi f L = \dfrac{1}{2\pi f C}$
-   Step 2: Rearrange: $\;f^2 = \dfrac{1}{4\pi^2 LC}$
-   Step 3: Take the square root: $\;f = \dfrac{1}{2\pi\sqrt{LC}}$
+   প্রশ্নের circuit-এ তিনটি উপাদান এক লাইনে (series) আছে:
 
-   **Why the other options are wrong**
-   - (ক) $f^2 = \dfrac{1}{4\pi LC}$ – $\pi$ must be squared ($4\pi^2$).
-   - (খ) $f^2 = \dfrac{1}{2\pi LC}$ – wrong constant and missing $\pi^2$.
-   - (গ) $f = \dfrac{1}{\sqrt{LC}}$ – this is the angular frequency $\omega_0$ in rad/s, not $f$ in Hz.
+   - **Resistor** R: বাধা সব frequency-তে একই।
+   - **Inductor** (coil): এর বাধা $X_L = 2\pi f L$। Frequency বাড়লে বাড়ে।
+   - **Capacitor**: এর বাধা $X_C = \dfrac{1}{2\pi f C}$। Frequency বাড়লে কমে।
 
-   **Remember for the exam**
-   - At series resonance: impedance is minimum ($Z = R$), current is maximum, PF = 1.
-   - At parallel resonance: impedance is maximum, line current is minimum.
-   - Quality factor (series): $Q = \dfrac{1}{R}\sqrt{\dfrac{L}{C}}$; bandwidth $= f_0/Q$.
-   - Below $f_0$ a series RLC circuit is capacitive; above $f_0$ it is inductive.
+   Coil আর capacitor-এর বাধা উল্টোমুখী, তাই একটি আরেকটিকে কমিয়ে দেয়। যে frequency-তে দুটো সমান, সেখানে পুরো কাটাকাটি। এই অবস্থার নাম **resonance**।
+
+   ![XL উপরের দিকে ওঠে, XC নিচে নামে; যেখানে মেলে সেটাই resonant frequency](images/electrical-and-electronics-xl-xc-resonance-0027.svg)
+   *সবুজ বিন্দুটি দেখুন: এখানেই XL = XC।*
+
+   প্রশ্নে inductor-এর মান H Henry লেখা, কিন্তু option-এ L। দুটো একই জিনিস।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: resonance-এর শর্ত লিখি: $2\pi f L = \dfrac{1}{2\pi f C}$
+   - ধাপ ২: সব f এক পাশে আনি: $f^2 = \dfrac{1}{4\pi^2 LC}$
+   - ধাপ ৩: বর্গমূল নিই: $f = \dfrac{1}{2\pi\sqrt{LC}}$
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) ধাপ ২-এর মতো দেখতে, কিন্তু π-এর ওপর বর্গ নেই। হওয়ার কথা 4π²।
+   - (খ) 2π-কে বর্গ করা হয়নি। (2π)² = 4π²।
+   - (গ) $\dfrac{1}{\sqrt{LC}}$ হলো **angular frequency** ω, একক rad/s। f পেতে একে 2π দিয়ে ভাগ করতে হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Series resonance: মোট বাধা সবচেয়ে কম (Z = R), current সবচেয়ে বেশি, PF = 1।
+   - Parallel resonance: মোট বাধা সবচেয়ে বেশি, line current সবচেয়ে কম।
+   - Resonant frequency-র নিচে series circuit capacitive, উপরে inductive।
+   - Series circuit-এর quality factor $Q = \dfrac{1}{R}\sqrt{\dfrac{L}{C}}$, bandwidth = resonant frequency ÷ Q।
+   - R-এর মান resonant frequency বদলায় না।
 
    </blockquote>
    </details>
@@ -940,24 +1360,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 2 A, 40 W.** Ohm's law gives the current, and $P = VI$ gives the power.
+   **সঠিক উত্তর: (খ) 2A, 40W।** 20 V-কে 10 Ω দিয়ে ভাগ করলে current, আর voltage ও current গুণ করলে power।
 
-   *Ohm's law* says the current through a resistor equals the voltage across it divided by its resistance.
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: Current $I = \dfrac{V}{R} = \dfrac{20}{10} = 2$ A
-   Step 2: Power $P = V \times I = 20 \times 2 = 40$ W
-   Check: $P = I^2R = 2^2 \times 10 = 40$ W, and $P = V^2/R = 400/10 = 40$ W. All three agree.
+   পানির pipe-এর সঙ্গে মিলিয়ে ভাবুন:
 
-   **Why the other options are wrong**
-   - (ক) 1 A, 1 W – the current would need $R = 20\,\Omega$, and the power is far too small.
-   - (গ) 0.5 A, 10 W – this is $R/V$ instead of $V/R$.
-   - (ঘ) 0.5 A, 40 W – the power is right but the current is wrong.
+   - **Voltage** (V): পানির চাপ, অর্থাৎ বিদ্যুৎকে ঠেলার জোর। এখানে 20 V।
+   - **Resistance** (R): pipe কত সরু, অর্থাৎ বাধা। একক ohm (Ω)। এখানে 10 Ω।
+   - **Current** (I): কতটা পানি যাচ্ছে, অর্থাৎ বিদ্যুতের প্রবাহ। একক ampere (A)।
+   - **Power** (P): সেকেন্ডে কতটা শক্তি খরচ হচ্ছে। একক watt (W)।
 
-   **Remember for the exam**
-   - $V = IR$; $P = VI = I^2R = V^2/R$.
-   - Energy $= P \times t$; 1 kWh = 1 unit = $3.6 \times 10^6$ J.
-   - Series: $R_{eq} = R_1 + R_2$. Parallel: $\dfrac{1}{R_{eq}} = \dfrac{1}{R_1} + \dfrac{1}{R_2}$.
-   - Same voltage, lower resistance → more power ($V^2/R$).
+   চাপ বাড়লে প্রবাহ বাড়ে, বাধা বাড়লে প্রবাহ কমে। এটাই **Ohm's law**: I = V ÷ R।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: I = V ÷ R = 20 ÷ 10 = **2 A**
+   - ধাপ ২: P = V × I = 20 × 2 = **40 W**
+   - ধাপ ৩: মিলিয়ে দেখি অন্য সূত্রে: P = I²R = 2 × 2 × 10 = 40 W। মিলে গেছে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) 1 A হতে হলে resistance লাগত 20 Ω। আর 20 V-এ 1 A হলে power হতো 20 W, 1 W নয়।
+   - (গ) 0.5 A আসে উল্টো ভাগ করলে, 10 ÷ 20। সেই ভুল current দিয়ে 20 × 0.5 = 10 W।
+   - (ঘ) Power 40 W ঠিক, কিন্তু current ভুল। 20 V × 0.5 A = 10 W হয়, 40 W নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - V = IR, I = V/R, R = V/I।
+   - Power-এর তিন রূপ: P = VI = I²R = V²/R। যে দুটি মান দেওয়া, সেই মতো বেছে নিন।
+   - একই voltage-এ resistance কম হলে power বেশি।
+   - Energy = power × সময়। 1 kWh = 3.6 × 10⁶ J।
 
    </blockquote>
    </details>
@@ -976,26 +1409,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 60° (nearest option).** The exact phase angle is $\phi = \tan^{-1}\!\left(\dfrac{X_L - X_C}{R}\right) = \tan^{-1}(2) \approx 63.4^\circ$, and 60° is the closest printed choice.
+   **সঠিক উত্তর: (d) 60°।** হিসাবে আসে প্রায় 63.4°, আর option-গুলোর মধ্যে তার সবচেয়ে কাছে 60°।
 
-   In a series RLC circuit, the inductor and capacitor push the current in opposite directions. Their net reactance is $X = X_L - X_C$. The *phase angle* between voltage and current comes from the impedance triangle, where $R$ is the base and $X$ is the height.
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: Net reactance $X = X_L - X_C = 300 - 100 = 200\,\Omega$
-   Step 2: $\tan\phi = \dfrac{X}{R} = \dfrac{200}{100} = 2$
-   Step 3: $\phi = \tan^{-1}(2) = 63.43^\circ$
-   Step 4: Because $X_L > X_C$, the circuit is inductive and the current **lags** the voltage by about 63.4°.
+   প্রশ্নে তিনটি বাধা এক লাইনে আছে:
 
-   Impedance: $Z = \sqrt{100^2 + 200^2} \approx 223.6\,\Omega$, and PF $= R/Z \approx 0.447$ lagging.
+   - **R = 100 Ω**: resistor-এর বাধা। এখানে voltage ও current একসঙ্গে চলে।
+   - **XL = 300 Ω**: coil-এর বাধা, নাম inductive reactance। এটি current-কে পিছিয়ে দেয়।
+   - **XC = 100 Ω**: capacitor-এর বাধা, নাম capacitive reactance। এটি current-কে এগিয়ে দেয়।
 
-   **Why the other options are wrong**
-   - (a) 0° – would need $X_L = X_C$ (resonance).
-   - (b) 90° – would need $R = 0$ (pure reactance).
-   - (c) 45° – would need $X = R$, i.e. net reactance 100 Ω.
+   XL আর XC উল্টো দিকে টানে, তাই **বিয়োগ** হয়। যা বাকি থাকে তা R-এর সঙ্গে সমকোণে বসে, আর একটি সমকোণী ত্রিভুজ তৈরি হয়। **Phase difference** হলো এই ত্রিভুজের কোণ।
 
-   **Remember for the exam**
-   - $\tan\phi = 1 \Rightarrow 45^\circ$; $\tan\phi = \sqrt{3} \approx 1.73 \Rightarrow 60^\circ$; $\tan\phi = 2 \Rightarrow 63.4^\circ$.
-   - $X_L > X_C$: inductive, lagging. $X_C > X_L$: capacitive, leading.
-   - $Z = \sqrt{R^2 + (X_L - X_C)^2}$, PF $= \cos\phi = R/Z$.
+   ![ভূমি R = 100, খাড়া বাহু 200, কোণ 63.4°](images/electrical-and-electronics-impedance-triangle-0029.svg)
+   *লাল কোণটিই voltage ও current-এর phase difference।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: বাকি reactance = XL − XC = 300 − 100 = 200 Ω
+   - ধাপ ২: tan φ = খাড়া বাহু ÷ ভূমি = 200 ÷ 100 = 2
+   - ধাপ ৩: φ = tan⁻¹(2) ≈ **63.4°**
+   - ধাপ ৪: ঠিক 63.4° কোনো option-এ নেই। সবচেয়ে কাছে **60°**, তাই এটিই নিতে হয়।
+
+   ঠিক 60° পেতে হলে tan φ = 1.73, অর্থাৎ বাকি reactance প্রায় 173 Ω হতে হতো।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 0° হয় XL = XC হলে, অর্থাৎ resonance-এ।
+   - (b) 90° হয় R = 0 হলে, শুধু coil বা capacitor থাকলে।
+   - (c) 45° হয় বাকি reactance R-এর সমান হলে, মানে 100 Ω হলে। এখানে তা 200 Ω।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - $\tan\phi = \dfrac{X_L - X_C}{R}$
+   - tan 45° = 1, tan 60° ≈ 1.73, tan 63.4° ≈ 2।
+   - XL বড় হলে circuit inductive, current **পিছিয়ে** (lagging)। XC বড় হলে capacitive, current **এগিয়ে** (leading)।
+   - মোট বাধা $Z = \sqrt{100^2 + 200^2} \approx 223.6\ \Omega$, আর PF = R ÷ Z ≈ 0.447 lagging।
 
    </blockquote>
    </details>
@@ -1012,34 +1461,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) VL = √3 VP** (the √3 sign was lost when the options were printed). In a star (Y) connected three-phase system, the line voltage is √3 times the phase voltage.
+   **সঠিক উত্তর: (b) VL = √3 VP।** ছাপার সময় √3 চিহ্নটি হারিয়ে গেছে, তাই (a) ও (b) দেখতে একই লাগছে। Star connection-এ line voltage phase voltage-এর √3 গুণ।
 
-   In a three-phase system there are two kinds of voltage:
+   **আগে বেসিকটা বুঝি**
 
-   - **Phase voltage (VP)**: the voltage across one winding (one phase), from a line to the neutral point.
-   - **Line voltage (VL)**: the voltage between any two lines (for example R and Y).
+   3-phase বিদ্যুতে তিনটি coil থেকে তিনটি line তার বের হয়: R, Y, B। Voltage মাপা যায় দুইভাবে:
 
-   In a **star connection**, one end of every winding is joined at a common neutral point. The line voltage between R and Y is the phasor difference of two phase voltages that are 120° apart. That difference works out to √3 × VP and leads the phase voltage by 30°. In a **delta connection**, each winding sits directly between two lines, so the line voltage is the same as the phase voltage.
+   - **Phase voltage** (VP): একটি coil-এর দুই মাথার মাঝের voltage।
+   - **Line voltage** (VL): যেকোনো দুটি line তারের মাঝের voltage।
 
-   ![Star connection with phase voltages VR, VY, VB, line voltage VRY and the phasor diagram showing the 30 degree shift](images/electrical-and-electronics-star-connection-line-phase-voltage.png)
-   *Figure: Line and phase voltages in a star connection. Source: GeeksforGeeks.*
+   Coil তিনটি জোড়ার নিয়ম দুটি:
 
-   Why the other options are wrong:
+   - **Star** (Y): তিনটির এক মাথা এক বিন্দুতে (neutral) জোড়া।
+   - **Delta** (Δ): তিনটি মিলে ত্রিভুজ, প্রতিটি coil সরাসরি দুই line-এর মাঝে।
 
-   - (a) VL = VP is true only for a delta connection, not the usual answer to this question.
-   - (c) VL = VP/√3 is upside down; line voltage is larger, not smaller.
-   - (d) VL = 3VP uses 3 instead of √3.
+   ![Star connection ও তার phasor diagram](images/electrical-and-electronics-star-connection-line-phase-voltage.png)
+   *বাঁয়ে VR হলো phase voltage, VRY হলো line voltage। ডানে VRY-এর তীর VR-এর চেয়ে লম্বা। ছবি: GeeksforGeeks।*
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: star-এ R থেকে Y যেতে পথে **দুটি** coil পড়ে। তাই line voltage-এ দুটি phase voltage জড়িত।
+   - ধাপ ২: দুটির ঢেউ একসঙ্গে ওঠে না, 120° ফাঁক আছে। তাই সরাসরি 2 গুণ হয় না।
+   - ধাপ ৩: 120° ফাঁক ধরে হিসাব করলে হয় 2 × VP × cos 30° = 2 × VP × 0.866 = **1.732 VP**, অর্থাৎ √3 VP।
+
+   বাস্তব উদাহরণ: phase voltage 230 V হলে line voltage = 1.732 × 230 ≈ 400 V।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) VL = VP হয় **delta** connection-এ, কারণ সেখানে প্রতিটি coil দুই line-এর মাঝেই থাকে। প্রশ্নে connection-এর নাম নেই; √3-যুক্ত উত্তরটি star-এর জন্য।
+   - (c) √3 দিয়ে ভাগ করলে সম্পর্ক উল্টে যায়। Line voltage star-এ ছোট নয়, বড়।
+   - (d) 3 গুণ নয়, √3 গুণ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
 
    | Connection | Voltage | Current |
    |---|---|---|
-   | Star (Y) | VL = √3 VP | IL = IP |
-   | Delta (Δ) | VL = VP | IL = √3 IP |
+   | Star | VL = √3 VP | IL = IP |
+   | Delta | VL = VP | IL = √3 IP |
 
-   - Three-phase power (both connections): P = √3 VL IL cos φ.
-   - Star has a neutral point, so it can give two voltages (e.g. 400 V line, 230 V phase).
-   - √3 ≈ 1.732.
+   - দুই ক্ষেত্রেই power: P = √3 × VL × IL × cos φ।
+   - Star-এ line voltage phase voltage-এর চেয়ে 30° এগিয়ে থাকে।
+   - Neutral তার পাওয়া যায় শুধু star-এ।
 
    </blockquote>
    </details>
@@ -1056,27 +1518,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Linearity.** The Superposition Theorem works only in linear circuits, because it depends on the rule that responses can be added.
+   **সঠিক উত্তর: (b) Linearity।** আলাদা আলাদা source-এর ফল যোগ করা যায় কেবল তখনই, যখন circuit linear।
 
-   The **Superposition Theorem** says: in a linear circuit with more than one independent source, the current (or voltage) in any element equals the sum of the currents (or voltages) caused by each source acting alone. While one source acts, the others are "turned off":
+   **আগে বেসিকটা বুঝি**
 
-   - an ideal voltage source is replaced by a short circuit,
-   - an ideal current source is replaced by an open circuit.
+   - **Source** মানে যা বিদ্যুৎ দেয়, যেমন battery।
+   - **Linear** circuit মানে voltage দ্বিগুণ করলে current-ও দ্বিগুণ হয়, তিন গুণ করলে তিন গুণ। Resistor এমন।
+   - **Superposition Theorem** বলে: circuit-এ একাধিক source থাকলে একবারে একটি source রেখে ফল বের করুন, তারপর সব ফল যোগ করুন।
 
-   A **linear circuit** is one made of elements like resistors, inductors and capacitors whose output is directly proportional to input. Only in such a circuit can you add the separate responses. Diodes and transistors are non-linear, so the theorem fails for them.
+   একটি source নিয়ে হিসাব করার সময় বাকিগুলো বন্ধ রাখতে হয়:
 
-   Why the other options are wrong:
+   - Voltage source বন্ধ মানে সেখানে **short circuit** (সোজা তার)।
+   - Current source বন্ধ মানে সেখানে **open circuit** (কাটা তার)।
 
-   - (a) Duality is a different idea: swapping series↔parallel, voltage↔current, L↔C to get a "dual" circuit.
-   - (c) Reciprocity is a separate theorem: swapping source and meter positions gives the same reading.
-   - (d) Non-linearity is the opposite; superposition does not hold in non-linear circuits.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   একটি 10 Ω resistor-এ একই দিকে দুটি battery লাগানো: 10 V ও 20 V।
 
-   - Superposition applies to voltage and current, **not to power** (power ∝ I² is not linear).
-   - It needs **at least two independent sources**; dependent sources stay in the circuit.
-   - Theorems that need linearity: Superposition, Thevenin, Norton.
-   - Reciprocity theorem: valid for linear, bilateral circuits with a single source.
+   - ধাপ ১: শুধু 10 V: current = 10 ÷ 10 = 1 A
+   - ধাপ ২: শুধু 20 V: current = 20 ÷ 10 = 2 A
+   - ধাপ ৩: যোগফল 1 + 2 = 3 A
+   - ধাপ ৪: একসঙ্গে মিলিয়ে দেখি: (10 + 20) ÷ 10 = 3 A। মিলে গেল।
+
+   মিলল কেন? কারণ resistor **linear**। Diode-এর মতো non-linear উপাদান থাকলে voltage দ্বিগুণে current দ্বিগুণ হয় না, তাই যোগ করলে ভুল উত্তর আসত।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Duality মানে একই রকম সূত্রের জোড়া খোঁজা, যেমন series-এর জোড়া parallel, voltage-এর জোড়া current।
+   - (c) Reciprocity আলাদা theorem: source আর মাপার জায়গা অদল-বদল করলেও ফলের অনুপাত একই থাকে।
+   - (d) Non-linearity থাকলে superposition খাটেই না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Superposition খাটে voltage ও current-এ, **power-এ নয়**। উপরের উদাহরণে আলাদা power 10 W ও 40 W, যোগফল 50 W; কিন্তু আসল power 3² × 10 = 90 W।
+   - এটি কাজে লাগে একাধিক independent source থাকলে।
+   - Dependent source বন্ধ করা যায় না, circuit-এ রেখে দিতে হয়।
+   - Thevenin ও Norton theorem-এও linear circuit লাগে।
 
    </blockquote>
    </details>
@@ -1093,29 +1570,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) $\sqrt{R^2 + (X_L - X_C)^2}$.** In a series RLC circuit the inductive and capacitive reactances act in opposite directions, so we subtract them and then combine the result with R using Pythagoras.
+   **সঠিক উত্তর: (c) $\sqrt{R^2 + (X_L - X_C)^2}$।** Coil আর capacitor-এর বাধা বিয়োগ হয়, তারপর resistance-এর সঙ্গে সমকোণী ত্রিভুজের নিয়মে মেলে।
 
-   **Impedance (Z)** is the total opposition an AC circuit gives to current. It is measured in ohms. It has two parts:
+   **আগে বেসিকটা বুঝি**
 
-   - **Resistance R**: does not depend on frequency and is in phase with the current.
-   - **Reactance X**: comes from the inductor ($X_L = 2\pi f L$) and the capacitor ($X_C = 1/(2\pi f C)$).
+   - **Impedance** (Z) মানে AC circuit-এ current-এর **মোট বাধা**, একক ohm।
+   - Series RLC circuit-এ একই current পরপর তিনটি উপাদান দিয়ে যায়:
 
-   The inductor voltage leads the current by 90° and the capacitor voltage lags by 90°. They point in opposite directions, so the net reactance is $X_L - X_C$. Resistance and net reactance are at 90° to each other, so they form a right-angled "impedance triangle". R is the base, $(X_L - X_C)$ is the height, and Z is the hypotenuse:
+   | উপাদান | বাধার নাম | তার voltage, current-এর তুলনায় |
+   |---|---|---|
+   | Resistor R | Resistance R | একসঙ্গে (0°) |
+   | Coil L | Inductive reactance $X_L = 2\pi f L$ | 90° এগিয়ে |
+   | Capacitor C | Capacitive reactance $X_C = \frac{1}{2\pi f C}$ | 90° পিছিয়ে |
 
-   $|Z| = \sqrt{R^2 + (X_L - X_C)^2}$, phase angle $\theta = \tan^{-1}\frac{X_L - X_C}{R}$.
+   একটি এগিয়ে, আরেকটি পিছিয়ে, মানে coil আর capacitor ঠিক উল্টো দিকে।
 
-   Why the other options are wrong:
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - (a) $R + j(X_L + X_C)$ adds the reactances; the complex form should be $R + j(X_L - X_C)$.
-   - (b) $R(X_L + X_C)$ multiplies R by reactance, which has no physical meaning here.
-   - (d) is a garbled form that again adds $X_L$ and $X_C$.
+   মাঠে হাঁটার মতো ভাবুন: R পূর্ব দিকে, XL উত্তর দিকে, XC দক্ষিণ দিকে।
 
-   **Remember for the exam**
+   - ধাপ ১: উত্তর-দক্ষিণ কাটাকাটি করে বাকি থাকে XL − XC।
+   - ধাপ ২: এখন আছে পূর্বে R আর উত্তরে (XL − XC)। এরা সমকোণে।
+   - ধাপ ৩: শুরু থেকে শেষের সোজা দূরত্বটাই Z। Pythagoras-এর নিয়মে:
 
-   - $X_L > X_C$: circuit is inductive, current **lags** voltage.
-   - $X_C > X_L$: circuit is capacitive, current **leads** voltage.
-   - $X_L = X_C$: **resonance**, Z = R (minimum), current is maximum, $f_r = \frac{1}{2\pi\sqrt{LC}}$.
-   - Power factor = cos θ = R/Z.
+   $$Z = \sqrt{R^2 + (X_L - X_C)^2}$$
+
+   যাচাই: R = 3 Ω, XL = 6 Ω, XC = 2 Ω হলে Z = √(3² + 4²) = √25 = 5 Ω।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) এখানে XL ও XC **যোগ** করা হয়েছে। ঠিক রূপ হতো R + j(XL − XC), j মানে 90° ঘোরানো।
+   - (b) Resistance আর reactance গুণ হয় না। একক হয়ে যেত ohm-এর বর্গ।
+   - (d) ছাপায় এলোমেলো। এখানেও XL ও XC যোগ করা, আর বর্গমূল নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - XL > XC হলে inductive, current পিছিয়ে। XC > XL হলে capacitive, current এগিয়ে।
+   - XL = XC হলে **resonance**: Z = R (সবচেয়ে কম), current সবচেয়ে বেশি।
+   - Phase angle: tan θ = (XL − XC) ÷ R।
+   - Power factor = R ÷ Z।
 
    </blockquote>
    </details>
@@ -1132,32 +1625,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) $R_L = R_S$.** A load gets the most power when its resistance equals the internal (source or Thevenin) resistance of the source.
+   **সঠিক উত্তর: (b) $R_L = R_S$।** Load-এর resistance source-এর ভিতরের resistance-এর সমান হলেই load সবচেয়ে বেশি power পায়।
 
-   The **Maximum Power Transfer Theorem** answers this question: "What load resistance takes the most power from a given source?" Think of a source with voltage $V_S$ and internal resistance $R_S$ feeding a load $R_L$.
+   **আগে বেসিকটা বুঝি**
 
-   ![Voltage source VS with internal resistance RS connected to a load resistor RL](images/electrical-and-electronics-maximum-power-transfer-source-load.png)
-   *Figure: A source with internal resistance RS feeding a load RL. Source: GeeksforGeeks.*
+   - **Source** মানে battery-র মতো বিদ্যুতের উৎস। বাস্তব battery-র ভিতরেও কিছু বাধা থাকে, সেটাই **RS**।
+   - **Load** মানে যে যন্ত্র চালাচ্ছি, তার resistance **RL**।
+   - একই current দুটির ভিতর দিয়েই যায়। তাই কিছু power source-এর ভিতরে নষ্ট হয়, বাকিটা load পায়।
 
-   Load power is $P_L = \frac{V_S^2 R_L}{(R_S + R_L)^2}$.
+   ![VS voltage-এর source, ভিতরে RS, বাইরে RL](images/electrical-and-electronics-maximum-power-transfer-source-load.png)
+   *RS আর RL একই পথে, series-এ আছে। ছবি: GeeksforGeeks।*
 
-   - If $R_L$ is very small, current is high but the voltage across the load is almost zero, so power is small.
-   - If $R_L$ is very large, voltage is high but current is almost zero, so power is again small.
-   - The peak is in between, exactly at $R_L = R_S$. Then $P_{max} = \frac{V_S^2}{4R_S}$.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Why the other options are wrong:
+   ধরি VS = 10 V, RS = 5 Ω। RL বদলে দেখি load কত power পায়। Current I = 10 ÷ (5 + RL), আর load power = I² × RL।
 
-   - (a) $R_L = 0$ is a short circuit; the load voltage is zero, so load power is zero.
-   - (c) $R_L = \infty$ is an open circuit; no current flows, so power is zero.
-   - (d) Both these extreme cases give zero power, not maximum power.
+   | RL | Current | Load power |
+   |---|---|---|
+   | 0 Ω | 2 A | 0 W |
+   | 1 Ω | 1.67 A | 2.78 W |
+   | **5 Ω** | 1 A | **5 W** |
+   | 20 Ω | 0.4 A | 3.2 W |
+   | খুব বড় | প্রায় 0 | প্রায় 0 W |
 
-   **Remember for the exam**
+   - ধাপ ১: RL খুব ছোট হলে current বেশি, কিন্তু load-এর voltage প্রায় নেই।
+   - ধাপ ২: RL খুব বড় হলে voltage আছে, কিন্তু current প্রায় নেই।
+   - ধাপ ৩: সবচেয়ে বেশি power মাঝখানে, ঠিক RL = 5 Ω = RS হলে।
 
-   - Condition (DC): $R_L = R_{th}$.
-   - $P_{max} = V_{th}^2 / (4R_{th})$.
-   - Efficiency at maximum power transfer = **50%** (half the power is lost in $R_S$).
-   - AC case: $Z_L$ = complex conjugate of $Z_{th}$ ($R_L = R_{th}$, $X_L = -X_{th}$).
-   - Used in communication circuits (matching); power systems aim for high efficiency instead.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) RL = 0 মানে short circuit। Load-এ voltage শূন্য, তাই power-ও শূন্য।
+   - (c) এখানে α দিয়ে অসীম (∞) বোঝানো হয়েছে। অসীম resistance মানে open circuit, current শূন্য, power শূন্য।
+   - (d) দুই ক্ষেত্রেই power শূন্য, সর্বোচ্চ নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - সর্বোচ্চ power = VS² ÷ (4RS)। উপরের উদাহরণে 100 ÷ 20 = 5 W।
+   - তখন **efficiency মাত্র 50%**, কারণ অর্ধেক power RS-এ নষ্ট হয়।
+   - বড় circuit হলে RS-এর জায়গায় Thevenin resistance বসে: RL = Rth।
+   - AC-তে শর্ত: load impedance = source impedance-এর complex conjugate।
+   - রেডিও, amplifier-এ এটি কাজে লাগে। বিদ্যুৎ সরবরাহে efficiency বেশি দরকার, তাই সেখানে মেলানো হয় না।
 
    </blockquote>
    </details>
@@ -1174,30 +1681,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 11 A.** In a parallel circuit every resistor gets the full 60 V, so we find each branch current and add them.
+   **সঠিক উত্তর: (c) 11 A।** তিনটি resistor-ই পুরো 60 V পায়; তাদের আলাদা current যোগ করলে 11 A হয়।
 
-   In a **parallel connection**, all resistors are connected across the same two points, so they share the same voltage. The source current splits among the branches, and by **Kirchhoff's Current Law (KCL)** the total current is the sum of the branch currents.
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: Branch currents with Ohm's law ($I = V/R$):
+   - **Resistor** current-কে বাধা দেয়। মান যত বড়, current তত কম।
+   - **Parallel** মানে সবগুলো resistor একই দুই তারের মাঝে পাশাপাশি লাগানো। তাই প্রতিটি **একই voltage** পায়।
+   - Source থেকে বের হওয়া current তিন রাস্তায় ভাগ হয়, আবার শেষে মিলে যায়। যত current ঢোকে, তত বের হয়; এই নিয়মের নাম **Kirchhoff's Current Law**।
 
-   - $I_1 = 60/10 = 6$ A
-   - $I_2 = 60/20 = 3$ A
-   - $I_3 = 60/30 = 2$ A
+   ![60 V source, তিন শাখায় 6 A, 3 A, 2 A](images/electrical-and-electronics-parallel-10-20-30-ohm-0034.svg)
+   *নীল তীর তিনটি যোগ করলেই সবুজ তীরের মান।*
 
-   Step 2: Total current $= 6 + 3 + 2 = 11$ A.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Check with equivalent resistance: $\frac{1}{R_{eq}} = \frac{1}{10} + \frac{1}{20} + \frac{1}{30} = \frac{11}{60}$, so $R_{eq} = 5.45\ \Omega$ and $I = 60 / 5.45 = 11$ A.
+   প্রতি শাখায় Ohm's law লাগাই: I = V ÷ R।
 
-   Why the other options are wrong:
+   - ধাপ ১: 10 Ω দিয়ে: 60 ÷ 10 = 6 A
+   - ধাপ ২: 20 Ω দিয়ে: 60 ÷ 20 = 3 A
+   - ধাপ ৩: 30 Ω দিয়ে: 60 ÷ 30 = 2 A
+   - ধাপ ৪: মোট = 6 + 3 + 2 = **11 A**
 
-   - (a) 8 A, (b) 9 A and (d) 12 A do not match the sum 6 + 3 + 2.
+   **আরেক পথে মিলিয়ে দেখি:** $\dfrac{1}{R} = \dfrac{1}{10} + \dfrac{1}{20} + \dfrac{1}{30} = \dfrac{6 + 3 + 2}{60} = \dfrac{11}{60}$। তাই R = 60 ÷ 11 ≈ 5.45 Ω, আর current = 60 ÷ 5.45 ≈ 11 A।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - Parallel: same voltage, currents add; $R_{eq}$ is smaller than the smallest resistor.
-   - Series: same current, voltages add; $R_{eq} = R_1 + R_2 + \dots$
-   - Two resistors in parallel: $R_{eq} = \frac{R_1 R_2}{R_1 + R_2}$.
-   - n equal resistors R in parallel: $R_{eq} = R/n$.
+   - (a) 8 A আসে 6 + 2 থেকে, 20 Ω-এর শাখা বাদ পড়লে।
+   - (b) 9 A আসে 6 + 3 থেকে, 30 Ω-এর শাখা বাদ পড়লে।
+   - (d) 12 A হতে হলে মোট resistance 60 ÷ 12 = 5 Ω লাগত, এখানে তা 5.45 Ω।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Parallel: voltage একই, current যোগ হয়। Series: current একই, voltage যোগ হয়।
+   - Parallel-এর মোট resistance সবচেয়ে ছোট resistor-এর চেয়েও ছোট (5.45 < 10)।
+   - দুটি resistor parallel-এ: $R = \dfrac{R_1 R_2}{R_1 + R_2}$।
+   - সমান n টি resistor parallel-এ: R ÷ n।
 
    </blockquote>
    </details>
@@ -1214,29 +1731,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) less than R1.** The total resistance of resistors in parallel is always smaller than the smallest resistor in the group. Since R1 < R2, the total is below R1.
+   **সঠিক উত্তর: (a) less than R1।** Parallel-এ মোট resistance সব সময় সবচেয়ে ছোটটির চেয়েও কম, আর এখানে ছোটটি R1।
 
-   When resistors are in **parallel**, each one gives the current an extra path. More paths make it easier for current to flow, so the combined resistance goes down. For two resistors:
+   **আগে বেসিকটা বুঝি**
 
-   $R_T = \frac{R_1 R_2}{R_1 + R_2} = R_1 \times \frac{R_2}{R_1 + R_2}$
+   - **Resistance** মানে current চলায় বাধা।
+   - **Parallel** মানে current-এর সামনে পাশাপাশি একাধিক রাস্তা।
+   - রাস্তার উদাহরণ নিন: একটি সরু গলি দিয়ে গাড়ি যাচ্ছে। পাশে আরেকটি গলি খুলে দিলে, সেটা আরও সরু হলেও, মোট গাড়ি আগের চেয়ে সহজে যাবে।
 
-   The fraction $\frac{R_2}{R_1 + R_2}$ is always less than 1, so $R_T < R_1$. The same argument shows $R_T < R_2$.
+   তাই parallel-এ নতুন resistor যোগ করলে মোট বাধা **কমে**, কখনো বাড়ে না।
 
-   Example: 4 Ω ∥ 12 Ω = 48/16 = 3 Ω, which is less than 4 Ω.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   About the options:
+   - ধাপ ১: ধরি R1 = 4 Ω, R2 = 12 Ω। শর্ত R1 < R2 মিলেছে।
+   - ধাপ ২: দুটি parallel resistor-এর সূত্র:
 
-   - (a) **Less than R1** — true, and it is the tightest correct statement.
-   - (b) Less than R2 — also true (if it is below R1, it is surely below R2). Since the question says "choose all", (a) and (b) are both correct; if only one is allowed, pick (a).
-   - (c) Greater than R2 — wrong; parallel never increases resistance.
-   - (d) Greater than 2R2 — wrong for the same reason.
+   $$R_T = \frac{R_1 R_2}{R_1 + R_2} = \frac{4 \times 12}{4 + 12} = \frac{48}{16} = 3\ \Omega$$
 
-   **Remember for the exam**
+   - ধাপ ৩: 3 Ω, 4 Ω-এর চেয়ে কম। অর্থাৎ মোট < **R1**।
 
-   - Parallel total < smallest resistor; series total > largest resistor.
-   - Two equal resistors R in parallel give R/2.
-   - Adding any extra resistor in parallel always lowers the total.
-   - Conductances add in parallel: $G_T = G_1 + G_2$ (G = 1/R, unit siemens).
+   সব সংখ্যাতেই কি এমন হবে? হ্যাঁ। সূত্রটি এভাবেও লেখা যায়: R1 × R2 ÷ (R1 + R2)। এখানে R2 ÷ (R1 + R2) সব সময় 1-এর কম, তাই R1-কে তা দিয়ে গুণ করলে R1-এর চেয়ে ছোটই হবে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Less than R2 কথাটাও **সত্য**: মোট R1-এর কম হলে R2-এরও কম। প্রশ্নে "Choose all correct answers" লেখা, তাই একাধিক বাছার সুযোগ থাকলে (a) ও (b) দুটোই দেবেন। একটি বাছতে হলে (a), কারণ এটি বেশি নির্দিষ্ট।
+   - (c) R2-এর চেয়ে বেশি হয় series-এ, যেখানে R1 + R2 যোগ হয়।
+   - (d) Greater than 2*R2 series-এও সম্ভব নয়, কারণ R1 < R2 হলে R1 + R2 সব সময় 2 × R2-এর কম।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Parallel-এর মোট < সবচেয়ে ছোট resistor। Series-এর মোট > সবচেয়ে বড় resistor।
+   - সমান দুটি R parallel-এ: R/2।
+   - Parallel-এ **conductance** যোগ হয়: G = 1/R, একক siemens।
 
    </blockquote>
    </details>
@@ -1253,31 +1779,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 31.42 mA.** Current is the rate of change of charge, $i = dq/dt$. Differentiating and putting t = 0.5 s gives $10\pi \approx 31.42$ mA.
+   **সঠিক উত্তর: (খ) 31.42 mA।** Charge যে হারে ঢুকছে সেটাই current, আর t = 0.5 সেকেন্ডে সেই হার 31.42 mA।
 
-   The question has a typo: "4μt" should be "4πt", so $q = 5t\sin 4\pi t$ mC.
+   **আগে বেসিকটা বুঝি**
 
-   **Electric current** is how fast charge passes a point: $i = \frac{dq}{dt}$. One ampere is one coulomb per second, so mC per second gives mA.
+   - **Charge** (q) হলো বিদ্যুতের পরিমাণ, একক coulomb (C)। এখানে mC, অর্থাৎ C-এর হাজার ভাগের এক ভাগ।
+   - **Current** (i) মানে সেকেন্ডে কতটা charge যাচ্ছে। যেমন সেকেন্ডে 1 C গেলে current 1 A।
+   - কোনো কিছুর "প্রতি মুহূর্তের হার" বের করতে **differentiation** লাগে। তাই $i = \dfrac{dq}{dt}$।
 
-   Step 1: Differentiate with the product rule, $(uv)' = u'v + uv'$, where $u = 5t$ and $v = \sin 4\pi t$:
+   প্রশ্নে "4μt" ছাপার ভুল, হবে **4πt**। Option-গুলোও (31.42 = 10π) সেটাই বলে। তাহলে:
 
-   $i = 5\sin 4\pi t + 5t \cdot 4\pi\cos 4\pi t = 5\sin 4\pi t + 20\pi t\cos 4\pi t$ mA
+   $$q = 5t \sin 4\pi t\ \text{mC}$$
 
-   Step 2: Put t = 0.5 s. Then $4\pi t = 2\pi$, so $\sin 2\pi = 0$ and $\cos 2\pi = 1$:
+   **এবার প্রশ্নটা সমাধান করি**
 
-   $i = 5(0) + 20\pi(0.5)(1) = 10\pi \approx 31.42$ mA
+   q-তে দুটি অংশ গুণ হয়ে আছে: 5t এবং sin 4πt। দুটোতেই t আছে, তাই **product rule** লাগবে: (প্রথমটির differentiation × দ্বিতীয়টি) + (প্রথমটি × দ্বিতীয়টির differentiation)।
 
-   Why the other options are wrong:
+   - ধাপ ১: 5t-এর differentiation = 5
+   - ধাপ ২: sin 4πt-এর differentiation = 4π cos 4πt
+   - ধাপ ৩: বসিয়ে পাই:
 
-   - (ক) 3.142 mA is π, ten times too small.
-   - (গ) 28.37 mA and (ঘ) 8.34 mA come from wrong differentiation or from using degrees instead of radians.
+   $$i = 5\sin 4\pi t + 20\pi t \cos 4\pi t\ \text{mA}$$
 
-   **Remember for the exam**
+   - ধাপ ৪: t = 0.5 হলে 4πt = 2π, মানে পুরো এক পাক। তাই sin 2π = 0 এবং cos 2π = 1।
+   - ধাপ ৫: i = 5 × 0 + 20π × 0.5 × 1 = 10π ≈ **31.42 mA**
 
-   - $i = dq/dt$ and $q = \int i\,dt$.
-   - $1\text{ A} = 1\text{ C/s}$; charge of one electron $= 1.602 \times 10^{-19}$ C.
-   - Power $p = vi$; energy $w = \int p\,dt$.
-   - In calculus problems, angles in sin/cos are always in radians.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) 3.142 হলো শুধু π। আসল উত্তর এর 10 গুণ, 10π।
+   - (গ) 28.37 mA সূত্রের কোনো ধাপ থেকে আসে না। ধাপ ৫-এর প্রথম অংশ ঠিক 0, তাই যোগ-বিয়োগ করার কিছু নেই।
+   - (ঘ) 8.34 mA-ও এই হিসাবে আসে না, 10π-এর কাছাকাছিও নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Charge থেকে current: i = dq/dt। Current থেকে charge: q = ∫ i dt।
+   - 1 A = 1 C/s। mC-কে সেকেন্ড দিয়ে ভাগ করলে mA।
+   - এ ধরনের অঙ্কে sin, cos-এর কোণ সব সময় **radian**-এ, ডিগ্রিতে নয়।
+   - sin 2π = 0, cos 2π = 1, sin π = 0, cos π = −1।
 
    </blockquote>
    </details>
@@ -1294,26 +1832,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) 90 s.** The heater's power is $P = VI = 220 \times 5 = 1100$ W, and time = energy ÷ power = 99,000 ÷ 1100 = 90 s.
+   **সঠিক উত্তর: (গ) 90 s।** Resistor সেকেন্ডে 1100 J তাপ দেয়, তাই 99,000 J দিতে 90 সেকেন্ড লাগে।
 
-   When current flows through a resistor, electrical energy turns into heat (the **Joule heating effect**). The heat given in time t is $H = VIt$ (also $I^2Rt$ or $\frac{V^2}{R}t$).
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: Power drawn by the heater: $P = V \times I = 220 \times 5 = 1100$ W (1100 joules every second).
+   - এটি পানি গরম করার হিটার। Resistor দিয়ে current গেলে তা গরম হয়; একে বলে **Joule heating**।
+   - **Energy** (শক্তি) মাপা হয় joule (J)-এ। প্রশ্নে লাগবে 99 kJ, আর k মানে হাজার, অর্থাৎ 99,000 J।
+   - **Power** মানে সেকেন্ডে কত joule দেয়। একক watt (W)। 1 W = সেকেন্ডে 1 J।
 
-   Step 2: Energy needed: 99 kJ = 99,000 J.
+   বালতি ভরার মতো ভাবুন: বালতিতে কত পানি লাগবে (energy) আর কল দিয়ে সেকেন্ডে কত পড়ে (power) জানলে সময় বের হয় ভাগ করে।
 
-   Step 3: Time: $t = \frac{E}{P} = \frac{99000}{1100} = 90$ s.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Why the other options are wrong:
+   - ধাপ ১: power = voltage × current = 220 × 5 = 1100 W
+   - ধাপ ২: লাগবে 99 kJ = 99,000 J
+   - ধাপ ৩: সময় = 99,000 ÷ 1100 = **90 s**
 
-   - (ক) 120 s would need only 825 W; (খ) 180 s would need 550 W; (ঘ) 70 s would need about 1414 W. None match 1100 W.
+   ধরা হয়েছে সবটুকু তাপ পানিতেই যাচ্ছে, বাইরে কিছু নষ্ট হচ্ছে না।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - Joule's law: $H = I^2Rt$ joules.
-   - $P = VI = I^2R = V^2/R$.
-   - 1 kWh = 3.6 × 10⁶ J = 1 "unit" of electricity.
-   - 1 calorie ≈ 4.2 J.
+   - (ক) 120 s লাগত power 825 W হলে (99,000 ÷ 120)।
+   - (খ) 180 s লাগত power 550 W হলে, অর্থাৎ current 5 A-এর অর্ধেক হলে।
+   - (ঘ) 70 s লাগত power প্রায় 1414 W হলে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - সময় = energy ÷ power। আগে kJ-কে J বানিয়ে নিন।
+   - তাপ: H = VIt = I²Rt = V²t/R।
+   - 1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J।
+   - 1 calorie ≈ 4.2 J।
 
    </blockquote>
    </details>
@@ -1330,27 +1878,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Parallel.** Street lamps are connected in parallel so that every lamp gets the full supply voltage and one failed lamp does not switch off the others.
+   **সঠিক উত্তর: (ক) Parallel।** Parallel-এ প্রতিটি বাতির আলাদা রাস্তা থাকে, তাই একটি নষ্ট হলেও বাকিগুলো জ্বলে।
 
-   In a **series** circuit there is only one path for current. If one lamp burns out, the path breaks and every lamp in the chain goes dark. In a **parallel** circuit each lamp has its own path between the two supply wires, so:
+   **আগে বেসিকটা বুঝি**
 
-   - each lamp gets the same full supply voltage and glows at its rated brightness,
-   - a fault in one lamp does not stop current to the others,
-   - lamps can be switched or replaced one at a time.
+   - **Series** মানে বাতিগুলো এক লাইনে একটার পর একটা। Current-এর রাস্তা মাত্র একটি।
+   - **Parallel** মানে প্রতিটি বাতি আলাদাভাবে দুই মূল তারের মাঝে লাগানো। প্রতিটি বাতির নিজের রাস্তা।
 
-   Very old street-lighting systems sometimes used series loops, but the standard textbook answer, and modern practice, is parallel.
+   ![Series-এ একটি বাতি নষ্ট হলে সব বন্ধ, parallel-এ বাকিগুলো জ্বলে](images/electrical-and-electronics-street-lamps-series-parallel-0038.svg)
+   *লাল কাটা চিহ্ন মানে নষ্ট বাতি। ডান পাশে অন্য দুটি বাতি তবু জ্বলছে।*
 
-   Why the other options are wrong:
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - (খ) Series: one fault darkens the whole row, and each lamp gets only part of the voltage.
-   - (গ) Series-parallel: not the normal way street lamps are wired.
-   - (ঘ) End to end is just another name for series.
+   - ধাপ ১: রাস্তার একটি বাতি নষ্ট হলে পুরো রাস্তা অন্ধকার হওয়া চলবে না। Series-এ তা-ই হতো, কারণ একমাত্র রাস্তাটি কেটে যেত।
+   - ধাপ ২: প্রতিটি বাতির পুরো 220 V দরকার, নইলে ম্লান জ্বলবে। Series-এ voltage ভাগ হয়ে যেত। যেমন সমান 10টি বাতি হলে প্রতিটি পেত মাত্র 22 V।
+   - ধাপ ৩: parallel-এ দুটো সমস্যাই নেই। তাই street light **parallel**-এ লাগানো হয়।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - House wiring, street lights and sockets: **parallel**.
-   - Decorative (fairy) light strings and fuses with the load: **series**.
-   - Parallel: same voltage, currents add; series: same current, voltages add.
+   - (খ) Series-এ একটি নষ্ট হলে সব নিভে যায়। 1920-30-এর দশকে তার বাঁচাতে কোথাও কোথাও series ব্যবহার হতো, তখন নষ্ট বাতি পাশ কাটানোর আলাদা যন্ত্র লাগত।
+   - (গ) Series-parallel মিশ্রণ সাধারণ street light-এর নিয়ম নয়। এটি দেখা যায় সাজসজ্জার বাতির মালায়।
+   - (ঘ) End to end মানে মাথায় মাথায় জোড়া, অর্থাৎ series-ই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Street light, বাসার বাতি, পাখা, socket: সব **parallel**।
+   - Switch, fuse, ammeter: **series**।
+   - Parallel-এ voltage একই, current যোগ হয়। Series-এ current একই, voltage ভাগ হয়।
 
    </blockquote>
    </details>
@@ -1367,25 +1921,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Parallel connection.** Household appliances are connected in parallel, so each one gets the full mains voltage and can be switched on or off on its own.
+   **সঠিক উত্তর: (c) সমান্তরাল সংযোগে (parallel)।** এতে প্রতিটি যন্ত্র পুরো voltage পায় এবং আলাদাভাবে চালু-বন্ধ করা যায়।
 
-   In a house, the supply comes on two wires (live and neutral). Every appliance — fan, light, fridge, TV — is connected across these same two wires. This is a **parallel connection**. Its benefits:
+   **আগে বেসিকটা বুঝি**
 
-   - Every appliance gets the full supply voltage (220 V in Bangladesh), which is the voltage it is designed for.
-   - Each appliance draws its own current, so a 40 W lamp and a 1500 W iron can run together.
-   - Turning off or a fault in one appliance does not affect the others.
+   - বাসায় বিদ্যুৎ আসে দুটি তারে: **live** (যেটিতে voltage আছে) আর **neutral** (ফেরার তার)।
+   - **সমান্তরাল** বা parallel সংযোগ: প্রতিটি যন্ত্রের এক মাথা live-এ, আরেক মাথা neutral-এ।
+   - **শ্রেণী** বা series সংযোগ: যন্ত্রগুলো একটির পেছনে আরেকটি, পুরো current একই পথে।
 
-   Why the other options are wrong:
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - (a) Series: voltage would be shared among appliances, and switching one off would switch all off.
-   - (b) Both series and parallel: the appliances themselves are not wired in series; only the switch and fuse are in series with each appliance.
-   - (d) T-connection: this is a two-port network shape, not a house-wiring method.
+   নিজের বাসার কথা ভাবুন:
 
-   **Remember for the exam**
+   - ধাপ ১: পাখা বন্ধ করলে কি বাতি নিভে যায়? না। Series হলে নিভে যেত।
+   - ধাপ ২: বাতি, fridge, TV সব 220 V-এ চলার জন্য বানানো। Parallel-এ সবাই এই পুরো voltage পায়।
+   - ধাপ ৩: যার যত current দরকার, সে ততটাই নেয়। 220 V-এ 40 W বাতি নেয় প্রায় 0.18 A, 1100 W ইস্ত্রি নেয় 5 A। Series-এ সবার current সমান হয়ে যেত, তাই এটি সম্ভব হতো না।
 
-   - Switch and fuse/circuit breaker are in **series** with the appliance (on the live wire).
-   - Appliances are in **parallel** with each other.
-   - Total current from the mains = sum of all appliance currents, so too many appliances can overload a circuit.
+   তিনটি কারণেই সংযোগটি **parallel**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) শ্রেণী সংযোগে voltage ভাগ হয়ে যেত, আর একটি বন্ধ করলে সব বন্ধ হতো।
+   - (b) যন্ত্রগুলো নিজেদের মাঝে series-এ থাকে না। শুধু switch আর fuse থাকে যন্ত্রের সঙ্গে series-এ।
+   - (d) T-সংযোগ একটি circuit-এর আকৃতির নাম (T network), বাসার wiring-এর পদ্ধতি নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Switch ও fuse বসে **live** তারে। তাহলে বন্ধ করলে যন্ত্রে আর voltage থাকে না, shock-এর ভয় কমে।
+   - মূল লাইনের current = সব যন্ত্রের current-এর যোগফল। একসঙ্গে বেশি যন্ত্র চালালে তাই overload হয়।
+   - বাংলাদেশের বাসায় single-phase voltage 230 V (বইয়ে 220 V-ও লেখা থাকে), 50 Hz।
 
    </blockquote>
    </details>
@@ -1403,33 +1967,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) It stays the same.** Resistance is $R = \rho L / A$. Doubling the diameter makes the area 4 times larger, and making the length 4 times longer cancels that exactly.
+   **সঠিক উত্তর: (ঘ) একই থাকবে।** তার চার গুণ লম্বা হওয়ায় রোধ যত বাড়ে, চার গুণ মোটা মুখ হওয়ায় ঠিক ততটাই কমে।
 
-   The resistance of a wire depends on:
+   **আগে বেসিকটা বুঝি**
 
-   - **Length L**: longer wire, more resistance ($R \propto L$).
-   - **Cross-sectional area A**: thicker wire, less resistance ($R \propto 1/A$).
-   - **Resistivity ρ**: a property of the material (and temperature).
+   - **রোধ** বা resistance (R) মানে তারের ভিতর current চলায় বাধা।
+   - তার **লম্বা** হলে (L) বেশি পথ পার হতে হয়, তাই রোধ বাড়ে।
+   - তারের **মুখের ক্ষেত্রফল** (A) বড় হলে চলার জায়গা বেশি, তাই রোধ কমে।
+   - তার কোন পদার্থের, তা ধরা হয় **resistivity** ρ দিয়ে। একই পদার্থে এটি বদলায় না।
 
-   So $R = \rho \frac{L}{A}$, and for a round wire $A = \frac{\pi d^2}{4}$, so area depends on the **square** of the diameter d.
+   $$R = \rho \frac{L}{A}$$
 
-   Step 1: Diameter doubled: $A_{new} = \frac{\pi (2d)^2}{4} = 4A$.
+   খেয়াল করার জায়গা: মুখটা গোল, তাই A = πd²/4। অর্থাৎ ব্যাস d-এর **বর্গ**।
 
-   Step 2: Length 4 times: $L_{new} = 4L$.
+   ![আগের তার ও নতুন তার: 4 গুণ লম্বা, area-ও 4 গুণ](images/electrical-and-electronics-wire-diameter-length-0040.svg)
+   *নতুন তার 4 গুণ লম্বা, কিন্তু মুখের ক্ষেত্রফলও 4 গুণ।*
 
-   Step 3: $R_{new} = \rho \frac{4L}{4A} = \rho \frac{L}{A} = R$. No change.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Why the other options are wrong:
+   - ধাপ ১: ব্যাস দ্বিগুণ, তাই ক্ষেত্রফল 2 × 2 = 4 গুণ। নতুন ক্ষেত্রফল 4A।
+   - ধাপ ২: দৈর্ঘ্য চার গুণ। নতুন দৈর্ঘ্য 4L।
+   - ধাপ ৩: নতুন রোধ:
 
-   - (ক) Half and (খ) Double come from treating area as proportional to diameter (not diameter squared).
-   - (গ) Four times (the printed key) forgets that area also grows 4 times.
+   $$R' = \rho \frac{4L}{4A} = \rho \frac{L}{A} = R$$
 
-   **Remember for the exam**
+   উপরে-নিচে 4 কেটে গেল। রোধ **একই থাকবে**।
 
-   - Diameter ×2 → area ×4 → resistance ÷4.
-   - Wire stretched to n times its length (same volume) → R becomes **n²** times.
-   - Wire cut into n equal parts → each part has R/n.
-   - Resistivity unit: Ω·m; it does not change with length or area.
+   প্রশ্নের নিচে ছাপা "Ans: গ" (চারগুণ) ভুল। হিসাবে উত্তর (ঘ)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) অর্ধেক হতো দৈর্ঘ্য দ্বিগুণ আর ব্যাস দ্বিগুণ হলে (2 ÷ 4)।
+   - (খ) দ্বিগুণ আসে ব্যাস দ্বিগুণে ক্ষেত্রফলও দ্বিগুণ ভাবলে (4 ÷ 2)। আসলে ক্ষেত্রফল 4 গুণ হয়।
+   - (গ) চারগুণ আসে শুধু দৈর্ঘ্য ধরলে, ব্যাসের কথা ভুলে গেলে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ব্যাস (বা ব্যাসার্ধ) 2 গুণ হলে রোধ 4 ভাগের 1 ভাগ।
+   - একই তার টেনে n গুণ লম্বা করলে রোধ **n²** গুণ, কারণ তখন তার সরুও হয়ে যায়।
+   - তার সমান n টুকরা করলে প্রতি টুকরার রোধ R/n।
+   - Resistivity-র একক Ω·m। দৈর্ঘ্য বা ক্ষেত্রফল বদলালে এটি বদলায় না।
 
    </blockquote>
    </details>
@@ -1446,25 +2023,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 3 V.** In a series-opposing connection the two sources push current in opposite directions, so their voltages subtract: 9 V − 6 V = 3 V.
+   **সঠিক উত্তর: (a) 3 V।** দুটি source উল্টো দিকে ঠেলছে, তাই বড়টি থেকে ছোটটি বাদ যায়: 9 − 6 = 3।
 
-   When voltage sources are in series, the total voltage is the **algebraic sum** of their voltages, taking polarity into account.
+   **আগে বেসিকটা বুঝি**
 
-   - **Series-aiding**: the + of one source connects to the − of the next. Both push current the same way, so voltages add: 9 + 6 = 15 V.
-   - **Series-opposing**: like terminals face each other (+ to + or − to −). They push against each other, so voltages subtract: 9 − 6 = 3 V. Current flows in the direction set by the larger (9 V) source.
+   - **Voltage source** মানে যা বিদ্যুৎকে ঠেলে, যেমন battery। এর দুটি মাথা: + আর −।
+   - **Series** মানে source দুটি এক লাইনে, একটার পর একটা।
+   - Series-এ দুইভাবে জোড়া যায়:
+     - **Series-aiding**: একটির + গিয়ে আরেকটির −-এ লাগে। দুজনে একই দিকে ঠেলে।
+     - **Series-opposing**: + এর মুখোমুখি +, অথবা − এর মুখোমুখি −। দুজনে উল্টো দিকে ঠেলে।
 
-   Why the other options are wrong:
+   ![বাঁয়ে aiding 15 V, ডানে opposing 3 V](images/electrical-and-electronics-series-aiding-opposing-0041.svg)
+   *ডান পাশে দুই তীর মুখোমুখি, তাই voltage বিয়োগ হয়।*
 
-   - (b) 16 V is not even the aiding sum (that would be 15 V).
-   - (c) 7.5 V is the average of 6 and 9, which has no meaning here.
-   - (d) 8 V does not come from any correct rule.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   দড়ি টানাটানির মতো: একজন 9 জোরে, আরেকজন উল্টো দিকে 6 জোরে টানছে।
 
-   - Aiding: $V_T = V_1 + V_2$; opposing: $V_T = |V_1 - V_2|$, polarity of the larger source.
-   - Identical cells in series: voltage adds, capacity (Ah) stays the same.
-   - Identical cells in parallel: voltage stays the same, current capacity adds.
-   - Never connect unequal ideal voltage sources in parallel (KVL is violated).
+   - ধাপ ১: প্রশ্নে "opposing" লেখা, তাই বিয়োগ করতে হবে।
+   - ধাপ ২: 9 V − 6 V = **3 V**
+   - ধাপ ৩: current চলবে যে জিতেছে তার দিকে, অর্থাৎ 9 V source-এর দিকে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) 16 V কোনোভাবেই আসে না। যোগ করলেও হয় 15 V।
+   - (c) 7.5 V হলো 6 আর 9-এর গড়। Series-এ গড় করার কোনো নিয়ম নেই।
+   - (d) 8 V যোগ বা বিয়োগ কোনোটিতেই আসে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Aiding: যোগ। Opposing: বিয়োগ, আর দিক হয় বড়টির।
+   - একই রকম battery series-এ: voltage বাড়ে, Ah একই থাকে।
+   - একই রকম battery parallel-এ: voltage একই, Ah বাড়ে।
+   - যন্ত্রে একটি battery উল্টো লাগালে সেটি opposing হয়ে যায়, তাই মোট voltage কমে।
 
    </blockquote>
    </details>
@@ -1481,25 +2072,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D. 806.67 Ω.** For a lamp rated 60 W, 220 V, the resistance is $R = V^2 / P = 220^2 / 60 = 806.67\ \Omega$.
+   **সঠিক উত্তর: (D) 806.67।** Voltage-এর বর্গকে power দিয়ে ভাগ করলে বাল্বের রোধ পাওয়া যায়: 220² ÷ 60।
 
-   A lamp's rating tells you the power P it uses when the rated voltage V is applied. From $P = VI$ and Ohm's law $V = IR$ we get $P = \frac{V^2}{R}$, so:
+   **আগে বেসিকটা বুঝি**
 
-   $R = \frac{V^2}{P} = \frac{220 \times 220}{60} = \frac{48400}{60} = 806.67\ \Omega$
+   বাল্বের গায়ে **60W-220V** লেখার মানে: 220 V line-এ লাগালে বাল্বটি সেকেন্ডে 60 J শক্তি খরচ করবে।
 
-   (The rated current is $I = P/V = 60/220 = 0.27$ A.)
+   - **Power** P = 60 W, শক্তি খরচের হার।
+   - **Voltage** V = 220 V, বিদ্যুতের ঠেলার জোর।
+   - **রোধ** বা resistance R হলো filament-এর বাধা, একক ohm (Ω)। এটাই চাই।
 
-   Why the other options are wrong:
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - A. 16.36 is $P^2/V$ ($60^2/220$), a wrong formula.
-   - B. 160.67 and C. 280.36 do not come from $V^2/P$.
+   প্রথমে সূত্র মুখস্থ না করে দুই ধাপে করি:
 
-   **Remember for the exam**
+   - ধাপ ১: P = V × I, তাই current I = 60 ÷ 220 = 0.2727 A
+   - ধাপ ২: Ohm's law থেকে R = V ÷ I = 220 ÷ 0.2727 ≈ **806.67 Ω**
 
-   - $R = V^2 / P$ (from the rating), $I = P / V$.
-   - Higher-watt lamp at the same voltage has **lower** resistance (100 W, 220 V → 484 Ω).
-   - Two lamps in series: the lower-watt (higher R) lamp glows brighter.
-   - Two lamps in parallel: the higher-watt lamp glows brighter.
+   এই দুই ধাপ একসঙ্গে লিখলে শর্টকাট সূত্র পাওয়া যায়:
+
+   $$R = \frac{V^2}{P} = \frac{220 \times 220}{60} = \frac{48400}{60} = 806.67\ \Omega$$
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) 16.36 আসে উল্টো বর্গ করলে: 60² ÷ 220। বর্গ হবে voltage-এর, power-এর নয়।
+   - (B) 160.67 হতে হলে power লাগত প্রায় 301 W।
+   - (C) 280.36 হতে হলে power লাগত প্রায় 173 W।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Rating থেকে: R = V²/P, I = P/V।
+   - একই voltage-এ watt বেশি মানে রোধ **কম**। 100 W, 220 V বাল্বের রোধ 484 Ω।
+   - দুটি বাল্ব **series**-এ: কম watt-এরটি (রোধ বেশি) বেশি উজ্জ্বল।
+   - দুটি বাল্ব **parallel**-এ: বেশি watt-এরটি বেশি উজ্জ্বল।
+   - এই 806.67 Ω জ্বলন্ত অবস্থার রোধ। ঠান্ডা filament-এর রোধ অনেক কম।
 
    </blockquote>
    </details>
@@ -1516,22 +2122,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B. 66 V.** By Ohm's law, $V = IR = 2 \times 33 = 66$ V.
+   **সঠিক উত্তর: (B) 66V।** Current আর resistance গুণ করলেই voltage: 2 × 33 = 66।
 
-   **Ohm's law** says the current through a conductor is directly proportional to the voltage across it, at constant temperature: $V = I \times R$.
+   **আগে বেসিকটা বুঝি**
 
-   Here $I = 2$ A and $R = 33\ \Omega$, so $V = 2 \times 33 = 66$ V.
+   - **Current** (I) হলো বিদ্যুতের প্রবাহ, একক ampere বা amp। এখানে 2 A।
+   - **Resistance** (R) হলো প্রবাহে বাধা, একক ohm। এখানে 33 Ω।
+   - **Voltage** (V) হলো সেই বাধা ঠেলে current চালাতে যত জোর লাগে, একক volt।
 
-   Why the other options are wrong:
+   1 Ω বাধার ভিতর দিয়ে 1 A চালাতে 1 V লাগে। বাধা বা প্রবাহ যত গুণ বাড়বে, voltage-ও তত গুণ লাগবে। এটাই **Ohm's law**: V = I × R।
 
-   - A. 33 V would need only 1 A.
-   - C. 80 V and D. 132 V (that would be 4 A) do not match 2 A × 33 Ω.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: 33 Ω দিয়ে 1 A চালাতে লাগে 33 V।
+   - ধাপ ২: এখানে চলছে 2 A, অর্থাৎ দ্বিগুণ।
+   - ধাপ ৩: V = 2 × 33 = **66 V**
 
-   - $V = IR$, $I = V/R$, $R = V/I$.
-   - Power in the resistor: $P = I^2R = 4 \times 33 = 132$ W (a common trap option).
-   - Ohm's law does not hold for non-linear devices like diodes and transistors.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) 33 V হতো current 1 A হলে।
+   - (C) 80 V হতে হলে current লাগত 80 ÷ 33 ≈ 2.42 A।
+   - (D) 132 সংখ্যাটা power-এর: P = I²R = 2² × 33 = 132 **W**। তাড়াহুড়ায় এটিকে voltage ভাবা সাধারণ ভুল।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - V = IR, I = V/R, R = V/I।
+   - Power: P = VI = 66 × 2 = 132 W।
+   - Ohm's law খাটে যখন তাপমাত্রা একই থাকে।
+   - Diode ও transistor Ohm's law মানে না, এরা non-linear।
 
    </blockquote>
    </details>
@@ -1548,23 +2166,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C. Flow of electrons.** In a metal wire, electric current is made by free electrons drifting through the conductor.
+   **সঠিক উত্তর: (C) ইলেকট্রনের প্রবাহ।** ধাতব তারের ভিতরে electron-ই নড়াচড়া করতে পারে, আর তাদের চলাই বিদ্যুৎ প্রবাহ।
 
-   In metals the outer electrons are loosely held and move freely; these are **free electrons**. When a voltage is applied, they drift from the negative terminal toward the positive terminal. This movement of charge is electric current. The positive nuclei stay fixed in the metal lattice.
+   **আগে বেসিকটা বুঝি**
 
-   By convention, **conventional current** is shown flowing from + to −, which is the opposite of the actual electron flow.
+   সব পদার্থ **atom** দিয়ে তৈরি। একটি atom-এ তিন ধরনের কণা থাকে:
 
-   Why the other options are wrong:
+   | কণা | Charge | কোথায় থাকে | তারে চলতে পারে? |
+   |---|---|---|---|
+   | Proton | + | মাঝখানের nucleus-এ | না |
+   | Neutron | নেই | nucleus-এ | না |
+   | Electron | − | nucleus-এর বাইরে | বাইরের কিছু electron পারে |
 
-   - A. Protons are fixed inside the nucleus; they do not move through a wire.
-   - B. Neutrons have no charge, so their movement would not be a current.
-   - D. Heat is energy, not charge; it does not create current (current creates heat).
+   **Electric current** মানে charge-এর প্রবাহ। তাই current হতে হলে কণাটির charge থাকতে হবে, আবার তাকে চলতেও পারতে হবে।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - Current $I = Q/t$; 1 A = 1 C/s.
-   - Charge carriers: metals → electrons; electrolytes → positive and negative ions; semiconductors → electrons and holes.
-   - Electron charge = $1.6 \times 10^{-19}$ C.
+   - ধাপ ১: তামার মতো ধাতুতে বাইরের electron-গুলো আলগা থাকে। এদের বলে **free electron**।
+   - ধাপ ২: battery লাগালে এরা − মাথা থেকে + মাথার দিকে সরতে থাকে।
+   - ধাপ ৩: এই সরে যাওয়াই current। তাই উত্তর electron-এর প্রবাহ।
+
+   একটা মজার কথা: আগে ধরে নেওয়া হয়েছিল current যায় + থেকে −-এর দিকে। এই নিয়মটাই রয়ে গেছে, নাম **conventional current**। Electron আসলে চলে ঠিক উল্টো দিকে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Proton-এর charge আছে, কিন্তু nucleus-এ আটকানো। তাই তারের ভিতর চলে না।
+   - (B) Neutron-এর charge-ই নেই, তাই তার চলায় current হয় না।
+   - (D) তাপ একটি শক্তি, charge নয়। Current চললে তাপ তৈরি হয়, তাপের প্রবাহ নিজে current নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - I = Q ÷ t, আর 1 A = সেকেন্ডে 1 C।
+   - একটি electron-এর charge −1.602 × 10⁻¹⁹ C।
+   - Current বহন করে: ধাতুতে electron, electrolyte-এ + ও − ion, semiconductor-এ electron ও hole।
+   - Conventional current: + থেকে −। Electron: − থেকে +।
 
    </blockquote>
    </details>
@@ -1581,27 +2216,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A. 20.3 kWh.** February 2020 had 29 days (2020 is a leap year), so energy = 100 W × 7 h × 29 = 20,300 Wh = 20.3 kWh.
+   **সঠিক উত্তর: (A) 20.3k Wh।** ফেব্রুয়ারি 2020 ছিল 29 দিনের; 29 দিনে 7 ঘণ্টা করে জ্বললে 100 W বাতি এতটাই খরচ করে।
 
-   **Electrical energy** is power multiplied by time: $E = P \times t$. If power is in watts and time in hours, energy comes out in watt-hours (Wh). 1000 Wh = 1 kWh = 1 "unit" on the electricity bill.
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: Daily energy = 100 W × 7 h = 700 Wh.
+   - **Power** (watt, W) মানে কত জোরে বিদ্যুৎ খরচ হচ্ছে।
+   - **Energy** মানে মোট কতটা খরচ হলো। হিসাব: energy = power × সময়।
+   - 1 W-এর যন্ত্র 1 ঘণ্টা চললে খরচ 1 **watt-hour** (Wh)।
+   - 1000 Wh = 1 **kWh**। বিদ্যুৎ বিলের 1 unit মানে এটাই।
 
-   Step 2: 2020 is divisible by 4 (and is not a century year), so it is a leap year and February has **29 days**.
+   প্রশ্নের ফাঁদটা লুকানো আছে "2020 সালের ফেব্রুয়ারি"-তে। 2020 কি **leap year**? সাল 4 দিয়ে ভাগ গেলে leap year (শতাব্দীর সাল হলে 400 দিয়ে ভাগ যেতে হয়)। 2020 ÷ 4 = 505, ভাগ যায়। তাই ফেব্রুয়ারি **29 দিন**।
 
-   Step 3: Monthly energy = 700 × 29 = 20,300 Wh = **20.3 kWh**.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Why the other options are wrong:
+   - ধাপ ১: এক দিনে খরচ = 100 W × 7 ঘণ্টা = 700 Wh
+   - ধাপ ২: 29 দিনে খরচ = 700 × 29 = 20,300 Wh
+   - ধাপ ৩: kWh বানাতে 1000 দিয়ে ভাগ: 20,300 ÷ 1000 = **20.3 kWh**
 
-   - B. 203 kWh is ten times too large.
-   - C. 21.3 kWh does not match any day count (28 days would give 19.6 kWh).
-   - D. 290 kWh is far too large.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
+   - (B) 203 kWh দশ গুণ বেশি। দশমিক এক ঘর সরে গেলে এমন হয়।
+   - (C) 21.3 kWh কোনো দিনের হিসাবেই মেলে না। 28 দিনে হয় 19.6, 30 দিনে 21.0 kWh।
+   - (D) 290 kWh অনেক বেশি। এক মাস সারাক্ষণ জ্বললেও 100 × 24 × 29 = 69.6 kWh হয়।
 
-   - 1 kWh = 1 Board of Trade unit = 3.6 × 10⁶ J.
-   - Leap year: divisible by 4; century years must be divisible by 400 (2000 yes, 1900 no).
-   - Cost = units (kWh) × rate per unit.
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - kWh = (watt × ঘণ্টা × দিন) ÷ 1000।
+   - 1 unit = 1 kWh = 3.6 × 10⁶ J।
+   - বিল = unit সংখ্যা × প্রতি unit-এর দাম।
+   - Leap year: 2000, 2020, 2024। Leap year নয়: 1900, 2100।
 
    </blockquote>
    </details>
@@ -1618,23 +2261,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) 400 Ω.** For a lamp rated 100 W at 200 V, $R = V^2/P = 200^2/100 = 400\ \Omega$.
+   **সঠিক উত্তর: (গ) ৪০০ ওহম।** 200 V-এ বাতিটি 0.5 A current নেয়, আর 200 ÷ 0.5 = 400।
 
-   The rating on a lamp gives the power it draws at its rated voltage. Since $P = V^2 / R$:
+   **আগে বেসিকটা বুঝি**
 
-   $R = \frac{V^2}{P} = \frac{200 \times 200}{100} = \frac{40000}{100} = 400\ \Omega$
+   বাতির গায়ের লেখা দুটি কথা বলে:
 
-   The rated current is $I = P/V = 100/200 = 0.5$ A, and $V/I = 200/0.5 = 400\ \Omega$ confirms it.
+   - **200 V** (voltage): এই voltage-এ লাগালে বাতি ঠিকমতো জ্বলবে।
+   - **100 W** (power): তখন সেকেন্ডে 100 J শক্তি খরচ হবে।
 
-   Why the other options are wrong:
+   জানতে চাওয়া হয়েছে **রোধ** (resistance), মানে বাতির filament current-কে কতটা বাধা দেয়।
 
-   - (ক) 100 Ω, (খ) 200 Ω and (ঘ) 50 Ω do not satisfy $V^2/P$; they come from dividing V by P or similar mistakes.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: power = voltage × current, তাই current = 100 ÷ 200 = 0.5 A
+   - ধাপ ২: রোধ = voltage ÷ current = 200 ÷ 0.5 = **400 Ω**
 
-   - $R = V^2/P$, $I = P/V$.
-   - If the same lamp runs at half voltage, power falls to one quarter (P ∝ V² for fixed R).
-   - A lamp's hot-filament resistance is much higher than its cold resistance.
+   এক ধাপে করতে চাইলে:
+
+   $$R = \frac{V^2}{P} = \frac{200 \times 200}{100} = 400\ \Omega$$
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) ১০০ সংখ্যাটা আসলে power, রোধ নয়। রোধ 100 Ω হলে power হতো 40000 ÷ 100 = 400 W।
+   - (খ) ২০০ সংখ্যাটা voltage। রোধ 200 Ω হলে power হতো 200 W।
+   - (ঘ) ৫০ আসে উল্টো বর্গ করলে: 100² ÷ 200 = 50। বর্গ হবে voltage-এর।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - R = V²/P। বর্গ সব সময় V-এর।
+   - রোধ একই থাকলে voltage অর্ধেক হলে power চার ভাগের এক ভাগ। এই বাতি 100 V-এ লাগালে মোটামুটি 100² ÷ 400 = 25 W নেবে।
+   - একই voltage-এ বেশি watt মানে কম রোধ।
+   - Filament গরম হলে রোধ বাড়ে; 400 Ω হলো জ্বলন্ত অবস্থার মান।
 
    </blockquote>
    </details>

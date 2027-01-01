@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="190" viewBox="0 0 880 190" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="880" height="190" fill="#ffffff"/><rect x="10" y="50" width="92" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="56.0" y="81.0" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">2001</text>
+<text x="56" y="125" font-size="16" fill="#111827" text-anchor="middle">16 bit</text>
+<text x="110.5" y="82" font-size="22" fill="#111827" text-anchor="middle" font-weight="bold">:</text>
+<rect x="119" y="50" width="92" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="165.0" y="81.0" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">0db8</text>
+<text x="165" y="125" font-size="16" fill="#111827" text-anchor="middle">16 bit</text>
+<text x="219.5" y="82" font-size="22" fill="#111827" text-anchor="middle" font-weight="bold">:</text>
+<rect x="228" y="50" width="92" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="274.0" y="81.0" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">0000</text>
+<text x="274" y="125" font-size="16" fill="#111827" text-anchor="middle">16 bit</text>
+<text x="328.5" y="82" font-size="22" fill="#111827" text-anchor="middle" font-weight="bold">:</text>
+<rect x="337" y="50" width="92" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="383.0" y="81.0" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">0000</text>
+<text x="383" y="125" font-size="16" fill="#111827" text-anchor="middle">16 bit</text>
+<text x="437.5" y="82" font-size="22" fill="#111827" text-anchor="middle" font-weight="bold">:</text>
+<rect x="446" y="50" width="92" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="492.0" y="81.0" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">0000</text>
+<text x="492" y="125" font-size="16" fill="#111827" text-anchor="middle">16 bit</text>
+<text x="546.5" y="82" font-size="22" fill="#111827" text-anchor="middle" font-weight="bold">:</text>
+<rect x="555" y="50" width="92" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="601.0" y="81.0" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">ff00</text>
+<text x="601" y="125" font-size="16" fill="#111827" text-anchor="middle">16 bit</text>
+<text x="655.5" y="82" font-size="22" fill="#111827" text-anchor="middle" font-weight="bold">:</text>
+<rect x="664" y="50" width="92" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="710.0" y="81.0" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">0042</text>
+<text x="710" y="125" font-size="16" fill="#111827" text-anchor="middle">16 bit</text>
+<text x="764.5" y="82" font-size="22" fill="#111827" text-anchor="middle" font-weight="bold">:</text>
+<rect x="773" y="50" width="92" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="819.0" y="81.0" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">8329</text>
+<text x="819" y="125" font-size="16" fill="#111827" text-anchor="middle">16 bit</text>
+<text x="440" y="32" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">8টি group, প্রতি group-এ 4টি hex digit</text>
+<text x="440" y="170" font-size="22" fill="#16a34a" text-anchor="middle" font-weight="bold">8 × 16 = 128 bit</text></svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="800" height="340" fill="#ffffff"/>
+<text x="200" y="38" font-size="21" fill="#1c2434" text-anchor="middle" font-weight="bold">Stub (top-down)</text>
+<rect x="75" y="60" width="250" height="85" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="200" y="95.85" font-size="19" fill="#1c2434" text-anchor="middle" font-weight="bold">payment</text>
+<text x="200" y="122.45" font-size="19" fill="#1c2434" text-anchor="middle">আসল module</text>
+<path d="M200 148L200 202" stroke="#64748b" stroke-width="3" fill="none"/>
+<polygon points="200.0,215.0 193.0,202.0 207.0,202.0" fill="#64748b"/>
+<text x="215" y="188" font-size="17" fill="#64748b" text-anchor="start">call</text>
+<rect x="75" y="218" width="250" height="85" rx="10" fill="#fef9c3" stroke="#a16207" stroke-width="4"/>
+<text x="200" y="253.85" font-size="19" fill="#1c2434" text-anchor="middle" font-weight="bold">checkBalance</text>
+<text x="200" y="280.45" font-size="19" fill="#1c2434" text-anchor="middle">stub: নকল, 5000 দেয়</text>
+<text x="600" y="38" font-size="21" fill="#1c2434" text-anchor="middle" font-weight="bold">Driver (bottom-up)</text>
+<rect x="475" y="60" width="250" height="85" rx="10" fill="#fef9c3" stroke="#a16207" stroke-width="4"/>
+<text x="600" y="95.85" font-size="19" fill="#1c2434" text-anchor="middle" font-weight="bold">driver</text>
+<text x="600" y="122.45" font-size="19" fill="#1c2434" text-anchor="middle">নকল, call করে</text>
+<path d="M600 148L600 202" stroke="#64748b" stroke-width="3" fill="none"/>
+<polygon points="600.0,215.0 593.0,202.0 607.0,202.0" fill="#64748b"/>
+<text x="615" y="188" font-size="17" fill="#64748b" text-anchor="start">call</text>
+<rect x="475" y="218" width="250" height="85" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="600" y="253.85" font-size="19" fill="#1c2434" text-anchor="middle" font-weight="bold">checkBalance</text>
+<text x="600" y="280.45" font-size="19" fill="#1c2434" text-anchor="middle">আসল module</text>
+<path d="M400 20L400 320" stroke="#cbd5e1" stroke-width="2" fill="none"/>
+</svg>

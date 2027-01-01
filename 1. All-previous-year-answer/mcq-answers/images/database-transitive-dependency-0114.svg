@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="260" viewBox="0 0 780 260" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="780" height="260" fill="#fff"/>
+<rect x="20" y="90" width="180" height="56" rx="4" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="110.0" y="124.0" font-size="16" fill="#0f172a" text-anchor="middle">EmpID (key)</text>
+<rect x="300" y="90" width="180" height="56" rx="4" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="390.0" y="124.0" font-size="16" fill="#0f172a" text-anchor="middle">DeptID</text>
+<rect x="580" y="90" width="180" height="56" rx="4" fill="#fecaca" stroke="#475569" stroke-width="1.5"/>
+<text x="670.0" y="124.0" font-size="16" fill="#0f172a" text-anchor="middle">DeptName</text>
+<line x1="202.0" y1="118.0" x2="289.0" y2="118.0" stroke="#1d4ed8" stroke-width="2.2"/>
+<path d="M298.0 118.0 L287.2 112.8 L287.2 123.2 z" fill="#1d4ed8"/>
+<line x1="482.0" y1="118.0" x2="569.0" y2="118.0" stroke="#1d4ed8" stroke-width="2.2"/>
+<path d="M578.0 118.0 L567.2 112.8 L567.2 123.2 z" fill="#1d4ed8"/>
+<text x="250" y="104" font-size="16" fill="#1d4ed8" text-anchor="middle">ধাপ ১</text>
+<text x="530" y="104" font-size="16" fill="#1d4ed8" text-anchor="middle">ধাপ ২</text>
+<line x1="110" y1="150" x2="110" y2="200" stroke="#b91c1c" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="110" y1="200" x2="670" y2="200" stroke="#b91c1c" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="670.0" y1="200.0" x2="670.0" y2="159.0" stroke="#b91c1c" stroke-width="2.2"/>
+<path d="M670.0 150.0 L664.8 160.8 L675.2 160.8 z" fill="#b91c1c"/>
+<text x="390" y="228" font-size="16" fill="#b91c1c" text-anchor="middle" font-weight="bold">transitive: EmpID থেকে DeptName, কিন্তু DeptID ঘুরে</text>
+<text x="390" y="50" font-size="16" fill="#475569" text-anchor="middle">key নয় এমন column আরেক column-কে ঠিক করছে</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="190" viewBox="0 0 880 190" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="880" height="190" fill="#fff"/>
+<text x="440" y="30" font-size="18" fill="#0f172a" text-anchor="middle" font-weight="bold">Query-র অংশগুলো যে ক্রমে কাজ করে</text>
+<rect x="15" y="55" width="120" height="66" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.5"/>
+<text x="75.0" y="82.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">FROM</text>
+<text x="75.0" y="106.0" font-size="16" fill="#0f172a" text-anchor="middle">table নেয়</text>
+<line x1="137" y1="88" x2="148.0" y2="88.0" stroke="#475569" stroke-width="2.5"/><path d="M158 88 L148.0 94.0 L148.0 82.0 z" fill="#475569"/>
+<rect x="160" y="55" width="120" height="66" rx="8" fill="#fee2e2" stroke="#475569" stroke-width="1.5"/>
+<text x="220.0" y="82.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">WHERE</text>
+<text x="220.0" y="106.0" font-size="16" fill="#0f172a" text-anchor="middle">row ছাঁকে</text>
+<line x1="282" y1="88" x2="293.0" y2="88.0" stroke="#475569" stroke-width="2.5"/><path d="M303 88 L293.0 94.0 L293.0 82.0 z" fill="#475569"/>
+<rect x="305" y="55" width="120" height="66" rx="8" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="365.0" y="82.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">GROUP BY</text>
+<text x="365.0" y="106.0" font-size="16" fill="#0f172a" text-anchor="middle">group বানায়</text>
+<line x1="427" y1="88" x2="438.0" y2="88.0" stroke="#475569" stroke-width="2.5"/><path d="M448 88 L438.0 94.0 L438.0 82.0 z" fill="#475569"/>
+<rect x="450" y="55" width="120" height="66" rx="8" fill="#dcfce7" stroke="#475569" stroke-width="1.5"/>
+<text x="510.0" y="82.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">HAVING</text>
+<text x="510.0" y="106.0" font-size="16" fill="#0f172a" text-anchor="middle">group ছাঁকে</text>
+<line x1="572" y1="88" x2="583.0" y2="88.0" stroke="#475569" stroke-width="2.5"/><path d="M593 88 L583.0 94.0 L583.0 82.0 z" fill="#475569"/>
+<rect x="595" y="55" width="120" height="66" rx="8" fill="#dcfce7" stroke="#475569" stroke-width="1.5"/>
+<text x="655.0" y="82.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">SELECT</text>
+<text x="655.0" y="106.0" font-size="16" fill="#0f172a" text-anchor="middle">column দেখায়</text>
+<line x1="717" y1="88" x2="728.0" y2="88.0" stroke="#475569" stroke-width="2.5"/><path d="M738 88 L728.0 94.0 L728.0 82.0 z" fill="#475569"/>
+<rect x="740" y="55" width="120" height="66" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.5"/>
+<text x="800.0" y="82.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">ORDER BY</text>
+<text x="800.0" y="106.0" font-size="16" fill="#0f172a" text-anchor="middle">সাজায়</text>
+<text x="220" y="155" font-size="16" fill="#b91c1c" text-anchor="middle" font-weight="bold">WHERE: এখনো group নেই</text>
+<text x="565" y="155" font-size="16" fill="#15803d" text-anchor="middle" font-weight="bold">HAVING, SELECT: group তৈরি আছে</text>
+</svg>

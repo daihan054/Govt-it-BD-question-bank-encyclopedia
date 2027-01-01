@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="320" viewBox="0 0 820 320" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="820" height="320" fill="#ffffff"/>
+<rect x="20" y="110" width="160" height="80" rx="10" fill="#fef2f2" stroke="#b91c1c" stroke-width="4"/>
+<text x="100" y="143.35" font-size="19" fill="#1c2434" text-anchor="middle" font-weight="bold">Design</text>
+<text x="100" y="169.95" font-size="19" fill="#1c2434" text-anchor="middle">4 দিন</text>
+<rect x="330" y="30" width="160" height="80" rx="10" fill="#fef2f2" stroke="#b91c1c" stroke-width="4"/>
+<text x="410" y="63.35" font-size="19" fill="#1c2434" text-anchor="middle" font-weight="bold">Coding</text>
+<text x="410" y="89.95" font-size="19" fill="#1c2434" text-anchor="middle">6 দিন</text>
+<rect x="330" y="190" width="160" height="80" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<text x="410" y="223.35" font-size="19" fill="#1c2434" text-anchor="middle" font-weight="bold">Manual</text>
+<text x="410" y="249.95" font-size="19" fill="#1c2434" text-anchor="middle">2 দিন</text>
+<rect x="640" y="110" width="160" height="80" rx="10" fill="#fef2f2" stroke="#b91c1c" stroke-width="4"/>
+<text x="720" y="143.35" font-size="19" fill="#1c2434" text-anchor="middle" font-weight="bold">Testing</text>
+<text x="720" y="169.95" font-size="19" fill="#1c2434" text-anchor="middle">3 দিন</text>
+<path d="M183 135L313.924 82.8135" stroke="#b91c1c" stroke-width="5" fill="none"/>
+<polygon points="326.0,78.0 316.5,89.3 311.3,76.3" fill="#b91c1c"/>
+<path d="M493 78L623.924 130.186" stroke="#b91c1c" stroke-width="5" fill="none"/>
+<polygon points="636.0,135.0 621.3,136.7 626.5,123.7" fill="#b91c1c"/>
+<path d="M182 168L314.988 223.029" stroke="#64748b" stroke-width="3" fill="none"/>
+<polygon points="327.0,228.0 312.3,229.5 317.7,216.6" fill="#64748b"/>
+<path d="M492 228L624.988 172.971" stroke="#64748b" stroke-width="3" fill="none"/>
+<polygon points="637.0,168.0 627.7,179.4 622.3,166.5" fill="#64748b"/>
+<text x="410" y="306" font-size="21" fill="#b91c1c" text-anchor="middle" font-weight="bold">Critical path: 4 + 6 + 3 = 13 দিন</text>
+</svg>

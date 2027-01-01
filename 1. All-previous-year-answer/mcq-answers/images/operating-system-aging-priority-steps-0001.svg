@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="760" height="330" fill="#ffffff"/>
+<text x="380" y="30" font-size="19" text-anchor="middle" fill="#111" font-weight="bold">Priority 5 থেকে 1: 1 মানে সবচেয়ে আগে CPU</text>
+<rect x="40" y="220" width="128" height="44" rx="6" fill="#cfe2ff" stroke="#333" stroke-width="2"/>
+<text x="104" y="249" font-size="18" text-anchor="middle" fill="#111">priority 5</text>
+<text x="104" y="292" font-size="17" text-anchor="middle" fill="#111">0 min</text>
+<rect x="178" y="184" width="128" height="80" rx="6" fill="#cfe2ff" stroke="#333" stroke-width="2"/>
+<text x="242" y="213" font-size="18" text-anchor="middle" fill="#111">priority 4</text>
+<text x="242" y="292" font-size="17" text-anchor="middle" fill="#111">15 min</text>
+<rect x="316" y="148" width="128" height="116" rx="6" fill="#fff3b0" stroke="#333" stroke-width="2"/>
+<text x="380" y="177" font-size="18" text-anchor="middle" fill="#111">priority 3</text>
+<text x="380" y="292" font-size="17" text-anchor="middle" fill="#111">30 min</text>
+<rect x="454" y="112" width="128" height="152" rx="6" fill="#ffe0b8" stroke="#333" stroke-width="2"/>
+<text x="518" y="141" font-size="18" text-anchor="middle" fill="#111">priority 2</text>
+<text x="518" y="292" font-size="17" text-anchor="middle" fill="#111">45 min</text>
+<rect x="592" y="76" width="128" height="188" rx="6" fill="#c8f0d0" stroke="#333" stroke-width="2"/>
+<text x="656" y="105" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">priority 1</text>
+<text x="656" y="292" font-size="17" text-anchor="middle" fill="#111">60 min</text>
+<text x="380" y="320" font-size="17" text-anchor="middle" fill="#444">অপেক্ষার সময় বাড়ে, priority-ও বাড়ে</text>
+</svg>

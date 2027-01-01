@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="760" height="330" fill="#ffffff"/>
+<text x="360" y="34" font-size="16" fill="#111827" text-anchor="middle">i = 0</text>
+<text x="430" y="34" font-size="16" fill="#111827" text-anchor="middle">i = 1</text>
+<text x="500" y="34" font-size="16" fill="#111827" text-anchor="middle">i = 2</text>
+<text x="570" y="34" font-size="16" fill="#111827" text-anchor="middle">i = 3</text>
+<text x="640" y="34" font-size="16" fill="#111827" text-anchor="middle">i = 4</text>
+<text x="710" y="34" font-size="16" fill="#111827" text-anchor="middle">i = 5</text>
+<text x="20" y="78" font-size="18" fill="#111827" text-anchor="start" font-weight="bold">মূল loop</text>
+<rect x="330" y="50" width="60" height="42" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="360" y="78" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">0</text>
+<rect x="400" y="50" width="60" height="42" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="430" y="78" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">1</text>
+<rect x="470" y="50" width="60" height="42" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="500" y="78" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">2</text>
+<rect x="540" y="50" width="60" height="42" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="570" y="78" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">3</text>
+<rect x="610" y="50" width="60" height="42" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="640" y="78" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">4</text>
+<rect x="680" y="50" width="60" height="42" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="710" y="78" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold"></text>
+<text x="20" y="132" font-size="18" fill="#111827" text-anchor="start">(a) n থেকে 1</text>
+<rect x="330" y="104" width="60" height="42" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="360" y="132" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold"></text>
+<rect x="400" y="104" width="60" height="42" rx="6" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+<text x="430" y="132" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">1</text>
+<rect x="470" y="104" width="60" height="42" rx="6" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+<text x="500" y="132" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">2</text>
+<rect x="540" y="104" width="60" height="42" rx="6" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+<text x="570" y="132" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">3</text>
+<rect x="610" y="104" width="60" height="42" rx="6" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+<text x="640" y="132" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">4</text>
+<rect x="680" y="104" width="60" height="42" rx="6" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+<text x="710" y="132" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">5</text>
+<text x="20" y="186" font-size="18" fill="#111827" text-anchor="start">(b) n-1 থেকে 1</text>
+<rect x="330" y="158" width="60" height="42" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="360" y="186" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold"></text>
+<rect x="400" y="158" width="60" height="42" rx="6" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+<text x="430" y="186" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">1</text>
+<rect x="470" y="158" width="60" height="42" rx="6" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+<text x="500" y="186" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">2</text>
+<rect x="540" y="158" width="60" height="42" rx="6" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+<text x="570" y="186" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">3</text>
+<rect x="610" y="158" width="60" height="42" rx="6" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+<text x="640" y="186" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">4</text>
+<rect x="680" y="158" width="60" height="42" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="710" y="186" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold"></text>
+<text x="20" y="240" font-size="18" fill="#111827" text-anchor="start">(c) শর্ত i = 0</text>
+<rect x="330" y="212" width="60" height="42" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="360" y="240" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold"></text>
+<rect x="400" y="212" width="60" height="42" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="430" y="240" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold"></text>
+<rect x="470" y="212" width="60" height="42" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="500" y="240" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold"></text>
+<rect x="540" y="212" width="60" height="42" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="570" y="240" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold"></text>
+<rect x="610" y="212" width="60" height="42" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="640" y="240" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold"></text>
+<rect x="680" y="212" width="60" height="42" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="710" y="240" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold"></text>
+<text x="20" y="294" font-size="18" fill="#111827" text-anchor="start" font-weight="bold">(d) n-1 থেকে 0</text>
+<rect x="330" y="266" width="60" height="42" rx="6" fill="#bbf7d0" stroke="#16a34a" stroke-width="2"/>
+<text x="360" y="294" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">0</text>
+<rect x="400" y="266" width="60" height="42" rx="6" fill="#bbf7d0" stroke="#16a34a" stroke-width="2"/>
+<text x="430" y="294" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">1</text>
+<rect x="470" y="266" width="60" height="42" rx="6" fill="#bbf7d0" stroke="#16a34a" stroke-width="2"/>
+<text x="500" y="294" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">2</text>
+<rect x="540" y="266" width="60" height="42" rx="6" fill="#bbf7d0" stroke="#16a34a" stroke-width="2"/>
+<text x="570" y="294" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">3</text>
+<rect x="610" y="266" width="60" height="42" rx="6" fill="#bbf7d0" stroke="#16a34a" stroke-width="2"/>
+<text x="640" y="294" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">4</text>
+<rect x="680" y="266" width="60" height="42" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="710" y="294" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold"></text>
+<text x="20" y="34" font-size="17" fill="#111827" text-anchor="start">n = 5 ধরে</text></svg>

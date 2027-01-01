@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="380" viewBox="0 0 820 380" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="820" height="380" fill="#ffffff"/>
+<line x1="70" y1="310" x2="778.0" y2="310.0" stroke="#475569" stroke-width="2.5"/>
+<polygon points="790,310 778.0,317.0 778.0,303.0" fill="#475569"/>
+<line x1="70" y1="310" x2="70.0" y2="52.0" stroke="#475569" stroke-width="2.5"/>
+<polygon points="70,40 77.0,52.0 63.0,52.0" fill="#475569"/>
+<text x="80" y="34" font-size="16" fill="#0f172a" text-anchor="start">হাতে থাকা lock-এর সংখ্যা</text>
+<text x="785" y="340" font-size="16" fill="#0f172a" text-anchor="end">সময়</text>
+<rect x="72" y="60" width="248" height="248" rx="0" fill="#f0fdf4" stroke="none" stroke-width="0"/>
+<rect x="320" y="60" width="430" height="248" rx="0" fill="#fff7ed" stroke="none" stroke-width="0"/>
+<polyline points="70,310 150,310 150,250 235,250 235,190 320,190 320,130 500,130 500,190 585,190 585,250 670,250 670,310" fill="none" stroke="#1d4ed8" stroke-width="4"/>
+<line x1="320" y1="60" x2="320" y2="310" stroke="#475569" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="196" y="88" font-size="18" fill="#15803d" text-anchor="middle" font-weight="bold">Growing phase</text>
+<text x="535" y="88" font-size="18" fill="#c2410c" text-anchor="middle" font-weight="bold">Shrinking phase</text>
+<text x="110" y="298" font-size="16" fill="#15803d" text-anchor="middle">lock A</text>
+<text x="192" y="240" font-size="16" fill="#15803d" text-anchor="middle">lock B</text>
+<text x="277" y="180" font-size="16" fill="#15803d" text-anchor="middle">lock C</text>
+<text x="542" y="180" font-size="16" fill="#c2410c" text-anchor="middle">unlock A</text>
+<text x="627" y="240" font-size="16" fill="#c2410c" text-anchor="middle">unlock B</text>
+<text x="712" y="298" font-size="16" fill="#c2410c" text-anchor="middle">unlock C</text>
+<text x="410" y="352" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">lock point: শেষ lock পাওয়ার পর আর নতুন lock নয়</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="250" viewBox="0 0 760 250" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="760" height="250" fill="#ffffff"/>
+<g fill="#dbeafe" stroke="#2563eb" stroke-width="2"><rect x="20" y="25" width="170" height="55" rx="8"/><rect x="20" y="98" width="170" height="55" rx="8"/><rect x="20" y="171" width="170" height="55" rx="8"/></g>
+<g font-size="18" fill="#1e3a8a" text-anchor="middle"><text x="105" y="59">Mobile app</text><text x="105" y="132">Website</text><text x="105" y="205">ATM</text></g>
+<rect x="290" y="60" width="180" height="130" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+<text x="380" y="108" font-size="21" font-weight="bold" fill="#166534" text-anchor="middle">Middleware</text><text x="380" y="137" font-size="17" fill="#166534" text-anchor="middle">বার্তা আনা-নেওয়া</text><text x="380" y="162" font-size="17" fill="#166534" text-anchor="middle">ও রূপান্তর</text>
+<g fill="#ffedd5" stroke="#ea580c" stroke-width="2"><rect x="570" y="50" width="170" height="60" rx="8"/><rect x="570" y="140" width="170" height="60" rx="8"/></g>
+<g font-size="18" fill="#7c2d12" text-anchor="middle"><text x="655" y="86">Database</text><text x="655" y="176">SMS system</text></g>
+<g stroke="#475569" stroke-width="2.5"><path d="M190 52l100 48M190 125h100M190 198l100 -48M470 100l100 -20M470 150l100 20"/></g>
+</svg>

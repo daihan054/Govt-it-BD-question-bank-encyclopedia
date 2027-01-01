@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="470" viewBox="0 0 500 470">
+<rect width="500" height="470" fill="#ffffff"/>
+<text x="118" y="44" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="22" fill="#0f172a" text-anchor="middle" font-weight="bold">a</text>
+<text x="66" y="106" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="22" fill="#0f172a" text-anchor="end" font-weight="bold">a</text>
+<text x="213" y="44" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="22" fill="#0f172a" text-anchor="middle" font-weight="bold">b</text>
+<text x="66" y="201" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="22" fill="#0f172a" text-anchor="end" font-weight="bold">b</text>
+<text x="365" y="44" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="22" fill="#0f172a" text-anchor="middle" font-weight="bold">c</text>
+<text x="66" y="353" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="22" fill="#0f172a" text-anchor="end" font-weight="bold">c</text>
+<rect x="80" y="60" width="76" height="76" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="118" y="106" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="22" fill="#0f172a" text-anchor="middle">a²</text>
+<rect x="156" y="60" width="114" height="76" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<text x="213" y="106" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="22" fill="#0f172a" text-anchor="middle">ab</text>
+<rect x="270" y="60" width="190" height="76" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<text x="365" y="106" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="22" fill="#0f172a" text-anchor="middle">ca</text>
+<rect x="80" y="136" width="76" height="114" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<text x="118" y="201" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="22" fill="#0f172a" text-anchor="middle">ab</text>
+<rect x="156" y="136" width="114" height="114" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="213" y="201" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="22" fill="#0f172a" text-anchor="middle">b²</text>
+<rect x="270" y="136" width="190" height="114" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<text x="365" y="201" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="22" fill="#0f172a" text-anchor="middle">bc</text>
+<rect x="80" y="250" width="76" height="190" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<text x="118" y="353" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="22" fill="#0f172a" text-anchor="middle">ca</text>
+<rect x="156" y="250" width="114" height="190" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<text x="213" y="353" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="22" fill="#0f172a" text-anchor="middle">bc</text>
+<rect x="270" y="250" width="190" height="190" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="365" y="353" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="22" fill="#0f172a" text-anchor="middle">c²</text>
+</svg>

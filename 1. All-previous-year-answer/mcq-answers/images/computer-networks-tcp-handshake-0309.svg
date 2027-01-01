@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="330" viewBox="0 0 700 330" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="700" height="330" fill="#ffffff"/><rect x="20" y="15" width="150" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="95.0" y="46.0" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">Client</text>
+<rect x="530" y="15" width="150" height="50" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="605.0" y="46.0" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">Server</text>
+<line x1="95" y1="65" x2="95" y2="310" stroke="#6b7280" stroke-width="2"/>
+<line x1="605" y1="65" x2="605" y2="310" stroke="#6b7280" stroke-width="2"/>
+<line x1="97" y1="95" x2="603" y2="123" stroke="#2563eb" stroke-width="2.5"/>
+<polygon points="603.0,123.0 593.4,117.7 592.8,127.2" fill="#2563eb"/>
+<text x="350" y="92" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">SYN: কথা বলতে চাই</text>
+<line x1="603" y1="155" x2="97" y2="183" stroke="#ea580c" stroke-width="2.5"/>
+<polygon points="97.0,183.0 107.2,187.2 106.6,177.7" fill="#ea580c"/>
+<text x="350" y="152" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">SYN-ACK: পেয়েছি, আমিও রাজি</text>
+<line x1="97" y1="215" x2="603" y2="243" stroke="#2563eb" stroke-width="2.5"/>
+<polygon points="603.0,243.0 593.4,237.7 592.8,247.2" fill="#2563eb"/>
+<text x="350" y="212" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">ACK: ঠিক আছে</text>
+<rect x="110" y="262" width="480" height="42" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="350.0" y="289.3" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">connection তৈরি, এবার data যাবে</text></svg>

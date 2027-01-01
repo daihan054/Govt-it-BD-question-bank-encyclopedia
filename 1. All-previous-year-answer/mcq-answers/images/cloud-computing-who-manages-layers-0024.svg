@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="410" viewBox="0 0 780 410" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="780" height="410" fill="#ffffff"/>
+<text x="140" y="35" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">IaaS</text>
+<rect x="30" y="50" width="220" height="38" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="140.0" y="75.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Data</text>
+
+<rect x="30" y="94" width="220" height="38" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="140.0" y="119.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Application</text>
+
+<rect x="30" y="138" width="220" height="38" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="140.0" y="163.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Runtime</text>
+
+<rect x="30" y="182" width="220" height="38" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="140.0" y="207.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Operating system</text>
+
+<rect x="30" y="226" width="220" height="38" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/><text x="140.0" y="251.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Virtualization</text>
+
+<rect x="30" y="270" width="220" height="38" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/><text x="140.0" y="295.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Server, storage</text>
+
+<rect x="30" y="314" width="220" height="38" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/><text x="140.0" y="339.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Network</text>
+
+<text x="390" y="35" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">PaaS</text>
+<rect x="280" y="50" width="220" height="38" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="390.0" y="75.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Data</text>
+
+<rect x="280" y="94" width="220" height="38" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="390.0" y="119.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Application</text>
+
+<rect x="280" y="138" width="220" height="38" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/><text x="390.0" y="163.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Runtime</text>
+
+<rect x="280" y="182" width="220" height="38" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/><text x="390.0" y="207.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Operating system</text>
+
+<rect x="280" y="226" width="220" height="38" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/><text x="390.0" y="251.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Virtualization</text>
+
+<rect x="280" y="270" width="220" height="38" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/><text x="390.0" y="295.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Server, storage</text>
+
+<rect x="280" y="314" width="220" height="38" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/><text x="390.0" y="339.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Network</text>
+
+<text x="640" y="35" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">SaaS</text>
+<rect x="530" y="50" width="220" height="38" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="640.0" y="75.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Data</text>
+
+<rect x="530" y="94" width="220" height="38" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/><text x="640.0" y="119.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Application</text>
+
+<rect x="530" y="138" width="220" height="38" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/><text x="640.0" y="163.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Runtime</text>
+
+<rect x="530" y="182" width="220" height="38" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/><text x="640.0" y="207.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Operating system</text>
+
+<rect x="530" y="226" width="220" height="38" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/><text x="640.0" y="251.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Virtualization</text>
+
+<rect x="530" y="270" width="220" height="38" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/><text x="640.0" y="295.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Server, storage</text>
+
+<rect x="530" y="314" width="220" height="38" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/><text x="640.0" y="339.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Network</text>
+
+<rect x="170" y="372" width="28" height="24" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="262" y="390" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">আপনি সামলান</text>
+<rect x="430" y="372" width="28" height="24" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="550" y="390" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">provider সামলায়</text>
+</svg>

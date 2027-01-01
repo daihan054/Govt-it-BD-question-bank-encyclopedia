@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="235" viewBox="0 0 760 235" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="760" height="235" fill="#ffffff"/>
+<text x="95" y="87" font-size="18" text-anchor="end" fill="#111">A (high)</text>
+<text x="95" y="157" font-size="18" text-anchor="end" fill="#111">B (low)</text>
+<rect x="300" y="55" width="200" height="50" rx="0" fill="#c8f0d0" stroke="#333" stroke-width="2"/>
+<text x="400" y="86.3" font-size="18" text-anchor="middle" fill="#111">A running</text>
+<rect x="110" y="125" width="190" height="50" rx="0" fill="#cfe2ff" stroke="#333" stroke-width="2"/>
+<text x="205" y="156.3" font-size="18" text-anchor="middle" fill="#111">B running</text>
+<rect x="300" y="125" width="200" height="50" rx="0" fill="#fff3b0" stroke="#333" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="400" y="156.3" font-size="18" text-anchor="middle" fill="#111">B ready</text>
+<rect x="500" y="125" width="220" height="50" rx="0" fill="#cfe2ff" stroke="#333" stroke-width="2"/>
+<text x="610" y="156.3" font-size="18" text-anchor="middle" fill="#111">B running</text>
+<polyline points="300,195 300,178" fill="none" stroke="#c00" stroke-width="3"/>
+<polygon points="300.0,178.0 294.3,189.7 305.7,189.7" fill="#c00"/>
+<text x="300" y="215" font-size="18" text-anchor="middle" fill="#c00">A এলো</text>
+<polyline points="500,195 500,178" fill="none" stroke="#c00" stroke-width="3"/>
+<polygon points="500.0,178.0 494.3,189.7 505.7,189.7" fill="#c00"/>
+<text x="500" y="215" font-size="18" text-anchor="middle" fill="#c00">A শেষ</text>
+<text x="400" y="32" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">B-কে থামিয়ে A চলে, B থাকে ready state-এ</text>
+</svg>

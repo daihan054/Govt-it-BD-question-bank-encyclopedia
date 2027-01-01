@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="250" viewBox="0 0 760 250" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="760" height="250" fill="#ffffff"/>
+<rect x="40" y="50" width="144" height="56" rx="0" fill="#fff3b0" stroke="#333" stroke-width="2"/>
+<text x="112" y="84.3" font-size="18" text-anchor="middle" fill="#111">ready queue</text>
+<rect x="184" y="50" width="192" height="56" rx="0" fill="#c8f0d0" stroke="#333" stroke-width="2"/>
+<text x="280" y="84.3" font-size="18" text-anchor="middle" fill="#111">CPU</text>
+<rect x="376" y="50" width="144" height="56" rx="0" fill="#cfe2ff" stroke="#333" stroke-width="2"/>
+<text x="448" y="84.3" font-size="18" text-anchor="middle" fill="#111">I/O</text>
+<rect x="520" y="50" width="144" height="56" rx="0" fill="#c8f0d0" stroke="#333" stroke-width="2"/>
+<text x="592" y="84.3" font-size="18" text-anchor="middle" fill="#111">CPU</text>
+<text x="40" y="130" font-size="18" text-anchor="middle" fill="#111">2</text>
+<text x="184" y="130" font-size="18" text-anchor="middle" fill="#111">5</text>
+<text x="664" y="130" font-size="18" text-anchor="middle" fill="#111">15</text>
+<text x="30" y="32" font-size="18" text-anchor="start" fill="#111">Arrival</text>
+<text x="664" y="32" font-size="18" text-anchor="middle" fill="#111">Completion</text>
+<polyline points="40,155 664,155" fill="none" stroke="#c00" stroke-width="3"/>
+<polygon points="664.0,155.0 652.3,149.3 652.3,160.7" fill="#c00"/>
+<text x="352" y="183" font-size="19" text-anchor="middle" fill="#c00" font-weight="bold">Turnaround time = 15 - 2 = 13 ms</text>
+<polyline points="40,215 184,215" fill="none" stroke="#06c" stroke-width="3"/>
+<polygon points="184.0,215.0 172.3,209.3 172.3,220.7" fill="#06c"/>
+<text x="196" y="221" font-size="18" text-anchor="start" fill="#06c">Response time = 5 - 2 = 3 ms</text>
+</svg>

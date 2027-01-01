@@ -23,25 +23,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Portability.** Portability is the ability to move an application, its data or a workload from one cloud environment to another with little or no change.
+   **সঠিক উত্তর: (C) Portability।** সামান্য বদল করেই application এক cloud থেকে আরেক cloud-এ সরিয়ে নেওয়ার ক্ষমতার নাম portability।
 
-   **Why it is right:** Every cloud provider (AWS, Azure, Google Cloud) has its own tools and services. If an app is built using one provider's special features, moving it later is hard. This problem is called *vendor lock-in*. A portable app avoids it. Common ways to get portability are containers (Docker packs the app with everything it needs), open standards, and tools like Kubernetes that run the same way on every cloud.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **A) Scalability** – the power to add or remove resources when the load grows or shrinks. It is about size, not about moving.
-   - **B) Availability** – how much of the time a system is up and usable (for example 99.9% uptime).
-   - **D) Observability** – how well you can see what is happening inside a system through logs, metrics and traces.
+   - **Cloud environment:** internet-এর মাধ্যমে ভাড়া নেওয়া computer, storage ও software-এর জায়গা। যেমন AWS (Amazon), Azure (Microsoft) বা Google Cloud। কোনো কোম্পানির নিজস্ব (private) cloud-ও হতে পারে।
+   - **Portable** মানে বহনযোগ্য, যা সহজে এক জায়গা থেকে আরেক জায়গায় নেওয়া যায়।
 
-   **Remember for the exam:**
+   মোবাইলের charger ভাবুন। এক কোম্পানির বিশেষ port-ওয়ালা charger অন্য phone-এ লাগে না, কিন্তু USB-C charger অনেক phone-এই চলে। Application-ও তেমন: এক provider-এর নিজস্ব service-এর উপর বেশি নির্ভর করলে পরে সরানো কঠিন হয়। এই আটকে পড়ার নাম **vendor lock-in**।
 
-   | Term | Meaning in one line |
-   |---|---|
-   | Portability | Move apps/data between clouds with minimal change |
-   | Interoperability | Different clouds/systems can work together and exchange data |
-   | Scalability | Add resources to handle more load (vertical = bigger machine, horizontal = more machines) |
-   | Elasticity | Scale up *and* down automatically with demand |
-   | Availability | Percentage of time the service is up |
-   | Vendor lock-in | Being stuck with one provider; portability is the cure |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নের মূল কথা "move applications between cloud environments", অর্থাৎ জায়গা বদল।
+   - ধাপ ২: শর্ত হলো "minimal modification", অর্থাৎ code প্রায় একই থাকবে।
+   - ধাপ ৩: সহজে সরানোর এই গুণটিই **portability**।
+
+   Portability বাড়াতে সাধারণত container ব্যবহার করা হয়। Container হলো app আর তার দরকারি সব library একসঙ্গে ভরা একটি package। সঙ্গে open standard মেনে চললেও সরানো সহজ হয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Scalability: চাপ বাড়লে resource বাড়িয়ে সামলানোর ক্ষমতা। এখানে আকার বদলায়, জায়গা নয়।
+   - (B) Availability: system মোট সময়ের কতটা অংশ চালু থাকে, যেমন 99.9%।
+   - (D) Observability: log, metric ও trace দেখে system-এর ভেতরে কী হচ্ছে তা বোঝার ক্ষমতা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Portability = app বা data এক cloud থেকে আরেকটিতে **সরানো**।
+   - Interoperability = আলাদা system-এর **একসঙ্গে কাজ করা** ও data আদান-প্রদান। এই দুটি প্রায়ই গুলিয়ে যায়।
+   - Elasticity = চাহিদা অনুযায়ী resource নিজে থেকে বাড়া ও কমা।
+   - Vendor lock-in = এক provider-এ আটকে যাওয়া। Portability এর ঝুঁকি কমায়।
 
    </blockquote>
    </details>
@@ -58,27 +68,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Rehosting.** Rehosting, also called *lift and shift*, moves an application to the cloud almost exactly as it is, with little or no code change.
+   **সঠিক উত্তর: (C) Rehosting।** Application যেমন আছে তেমনই cloud-এ তুলে নেওয়ার নাম rehosting, তাই code প্রায় বদলাতেই হয় না।
 
-   **Why it is right:** In rehosting, the bank copies its existing servers and application into cloud virtual machines. The code, the design and the database stay the same. It is the fastest and cheapest way to migrate, so it suits a bank that wants to move quickly and avoid the risk of rewriting software. The app does not get cloud-native benefits at once, but it can be improved later.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **A) Refactoring** (re-architecting) – the code is rewritten and redesigned, often into microservices, to use cloud-native features. That means many code changes.
-   - **B) Rebuilding** – the application is written again from scratch. This is the opposite of "minimal changes".
-   - **D) Replacing** (repurchasing) – the old app is dropped and a ready-made SaaS product is bought instead, such as moving to Salesforce.
+   **Cloud migration** মানে নিজের অফিসের server থেকে application ও data cloud-এ নিয়ে যাওয়া। কতটা বদলে নেবেন, তার উপর কয়েকটি পথ আছে।
 
-   **Remember for the exam – the "6 R's" of cloud migration:**
+   বাসা বদলের সঙ্গে মিলিয়ে দেখুন:
 
-   | Strategy | What happens | Code change |
-   |---|---|---|
-   | Rehost (lift and shift) | Move the app as it is to cloud VMs | None |
-   | Replatform (lift, tinker and shift) | Small tweaks, e.g. move the database to a managed DB service | Small |
-   | Repurchase (drop and shop) | Switch to a SaaS product | App replaced |
-   | Refactor / Re-architect | Redesign to be cloud-native | Large |
-   | Retire | Switch off apps nobody needs | – |
-   | Retain | Keep the app on-premises for now | – |
+   - পুরনো আসবাব যেমন আছে তেমনই নতুন বাসায় নিলেন: **rehosting**
+   - আসবাব কেটেছেঁটে নতুন নকশায় সাজালেন: **refactoring**
+   - পুরনোটা বাদ দিয়ে নতুন করে বানালেন: **rebuilding**
+   - পুরনোটা বাদ দিয়ে দোকান থেকে তৈরি জিনিস কিনলেন: **replacing**
 
-   AWS later added a 7th R: **Relocate** (move whole VMware environments without changes).
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Bank-এর application আগে থেকেই আছে ("existing application")।
+   - ধাপ ২: শর্ত হলো "minimal code changes", অর্থাৎ code-এ হাত প্রায় দেওয়া যাবে না।
+   - ধাপ ৩: Rehosting-এ অফিসের server-এর application সোজা cloud-এর virtual machine-এ (software দিয়ে বানানো computer) তোলা হয়। Code ও নকশা একই থাকে, তাই শর্তটি মেলে।
+
+   এর আরেক নাম **lift and shift**: তুলে নাও, সরিয়ে রাখো। একটি সীমাবদ্ধতা আছে: cloud-এর বিশেষ সুবিধাগুলো শুরুতেই পুরো কাজে লাগে না। সেই উন্নতি পরে করা যায়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Refactoring: cloud-এর সুবিধা নিতে application-এর নকশা ও code বদলানো হয়। এটি সবচেয়ে জটিল পথগুলোর একটি।
+   - (B) Rebuilding: application নতুন করে লেখা হয়, তাই code বদল সবচেয়ে বেশি।
+   - (D) Replacing: পুরনো application বাদ দিয়ে তৈরি software (সাধারণত SaaS) নেওয়া হয়। এতে existing application-টাই আর থাকে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   AWS-এর তালিকায় migration-এর পথ সাতটি, নাম **7 Rs**:
+
+   | Strategy | কী হয় |
+   |---|---|
+   | Rehost (lift and shift) | যেমন আছে তেমনই তোলা |
+   | Relocate | পুরো platform-এর অনেক server একসঙ্গে cloud-এর একই platform-এ নেওয়া |
+   | Replatform (lift, tinker and shift) | তোলার সময় কিছু উন্নতি, যেমন managed database নেওয়া |
+   | Repurchase (drop and shop) | অন্য product কেনা, প্রায়ই SaaS |
+   | Refactor / re-architect | cloud-এর উপযোগী নতুন নকশা |
+   | Retain | আপাতত আগের জায়গায় রাখা |
+   | Retire | আর দরকার নেই, বন্ধ করা |
 
    </blockquote>
    </details>
@@ -95,22 +124,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) CDN.** A Content Delivery Network (CDN) is a group of servers spread across many cities and countries that keep copies of web content and serve each user from the server closest to them.
+   **সঠিক উত্তর: (C) CDN।** নানা দেশে ছড়ানো server-এ content-এর copy রেখে কাছের server থেকে user-কে দেয় CDN।
 
-   **Why it is right:** Without a CDN, every user in the world downloads a website from one *origin server* (the main server that holds the original content). Users far away get slow pages. A CDN places *edge servers* in many locations called *Points of Presence (PoPs)*. Each edge server *caches* (stores a copy of) images, videos, scripts and pages. When a user in Dhaka opens the site, the nearest edge server answers, so the data travels a shorter distance. This lowers *latency* (delay), reduces load on the origin server and helps the site survive traffic spikes and DDoS attacks.
+   **আগে বেসিকটা বুঝি**
 
-   ![Two diagrams: on the left one central server sends content to every user far away; on the right several distributed CDN servers each serve the users near them](images/cloud-computing-cdn-distributed-edge-servers.png)
-   *Figure: Single-server delivery (left) versus CDN delivery from distributed servers (right). Source: Wikimedia Commons.*
+   একটি website-এর আসল content যে server-এ থাকে, তার নাম **origin server**। ধরুন সেটি America-তে। Dhaka থেকে কেউ একটি ছবি খুললে data-কে অনেক দূর আসতে হয়, তাই দেরি হয়। এই দেরির নাম **latency**।
 
-   **Why the other options are wrong:**
-   - **A) DHCP** – Dynamic Host Configuration Protocol; it gives IP addresses to devices automatically.
-   - **B) VLAN** – Virtual LAN; it splits one physical switch network into separate logical networks.
-   - **D) RAID** – Redundant Array of Independent Disks; it combines hard disks for speed or fault tolerance.
+   সমাধানটা অনেকটা বইয়ের দোকানের মতো। একটি বই প্রতিবার ঢাকার গুদাম থেকে না আনিয়ে জেলার দোকানেই কয়েক কপি রেখে দেওয়া। **CDN** (Content Delivery Network) ঠিক এটাই করে:
 
-   **Remember for the exam:**
-   - Popular CDNs: Akamai, Cloudflare, Amazon CloudFront, Azure CDN, Google Cloud CDN.
-   - Key words: origin server, edge server, PoP, caching, TTL (how long a cached copy is kept).
-   - Benefits: faster load time, lower bandwidth cost, higher availability, extra DDoS protection.
+   - **Edge server:** user-এর কাছাকাছি জায়গায় রাখা server।
+   - **Cache:** content-এর জমা রাখা copy।
+   - **PoP** (Point of Presence): যে শহর বা জায়গায় CDN-এর server বসানো থাকে।
+
+   ![একটি origin server থেকে Singapore, Dhaka ও London-এর edge server-এ copy যায়; প্রতিটি edge server কাছের user-কে content দেয়](images/cloud-computing-cdn-edge-near-user-0003.svg)
+   *সবুজ তীরগুলো দেখুন: user content পাচ্ছেন কাছের edge server থেকে। (শহরগুলো উদাহরণ হিসেবে নেওয়া।)*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: "Delivers content" মানে content পৌঁছে দেওয়া। CDN-এর নামেই আছে **Content Delivery**।
+   - ধাপ ২: "Geographically distributed servers" মানে নানা জায়গায় ছড়ানো server। এগুলোই edge server।
+   - ধাপ ৩: দুটি বৈশিষ্ট্যই মেলে **CDN**-এর সঙ্গে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) DHCP: network-এ যুক্ত হওয়া device-কে নিজে থেকে IP address দেয়।
+   - (B) VLAN: একই switch-এর network-কে আলাদা আলাদা logical network-এ ভাগ করে।
+   - (D) RAID: কয়েকটি disk একসঙ্গে ব্যবহার করে গতি বা নিরাপত্তা বাড়ায়। সেগুলো সাধারণত একই storage system-এর disk, নানা দেশে ছড়ানো নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - CDN-এর লাভ: page দ্রুত খোলে, origin server-এর চাপ কমে, bandwidth খরচ কমে, availability বাড়ে।
+   - **TTL** (Time To Live) = একটি cached copy কতক্ষণ বৈধ থাকবে।
+   - উদাহরণ: Akamai, Cloudflare, Amazon CloudFront, Fastly, Google Cloud CDN।
 
    </blockquote>
    </details>
@@ -127,19 +172,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Storing data on the internet servers managed by a provider.** Cloud storage keeps your files on remote servers that a third-party company owns and runs, and you reach them over the internet.
+   **সঠিক উত্তর: (b) Storing data on the internet servers managed by a provider।** নিজের disk-এ নয়, অন্য কোম্পানির server-এ internet দিয়ে data রাখাই cloud storage।
 
-   **Why it is right:** With cloud storage you do not keep the data on your own disk. You upload it to a provider such as Google Drive, Dropbox, OneDrive or Amazon S3. The provider looks after the hardware, makes extra copies for safety and lets you open the files from any device. You usually pay only for the space you use.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(a) Local hard drive** – that is local storage on your own computer, the opposite of cloud storage.
-   - **(c) CD-ROM** – removable optical media, not online storage.
-   - **(d) Printing on paper** – not digital storage at all.
+   Data রাখার জায়গাকে **storage** বলে। সেটি দুই জায়গায় হতে পারে:
 
-   **Remember for the exam:**
-   - Types of cloud storage: **object storage** (Amazon S3 – files as objects with metadata), **block storage** (Amazon EBS – raw disk volumes for VMs), **file storage** (Amazon EFS – shared folders).
-   - Advantages: access from anywhere, automatic backup, pay-as-you-go, easy sharing.
-   - Disadvantages: needs internet, security and privacy worries, ongoing cost.
+   - **Local storage:** আপনার হাতের কাছের যন্ত্র, যেমন PC-র hard drive বা pen drive।
+   - **Cloud storage:** দূরের কোনো কোম্পানির server। আপনি internet দিয়ে সেখানে file পাঠান, আবার internet দিয়েই খোলেন। এই কোম্পানিকে বলে **provider**।
+
+   ব্যাপারটা bank-এর locker-এর মতো। জিনিস আপনার, কিন্তু ঘর, তালা আর পাহারা সামলায় bank। Google Drive, Dropbox, OneDrive বা Amazon S3-তে file রাখলে ঠিক তা-ই হয়: disk নষ্ট হলে বদলানো, server চালু রাখা, এসব provider-এর কাজ।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: "Cloud" শব্দটি শুনলে দুটি জিনিস খুঁজুন: **internet** আর **provider**।
+   - ধাপ ২: দুটিই একসঙ্গে আছে শুধু (b)-তে: "internet servers managed by a provider"।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Local hard drive আপনার নিজের যন্ত্রের ভেতরে, তাই এটি local storage।
+   - (c) CD-ROM হাতে ধরা যায় এমন একটি optical disc। এতে internet বা provider লাগে না।
+   - (d) কাগজে ছাপানো digital storage-ই নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | ধরন | Data কীভাবে থাকে | AWS-এর উদাহরণ |
+   |---|---|---|
+   | Object storage | পুরো file একটি object হিসেবে, সঙ্গে তার তথ্য (metadata) | S3 |
+   | Block storage | ছোট ছোট block-এ, server-এর disk-এর মতো | EBS |
+   | File storage | folder-এর ভেতর file, অনেকে মিলে ব্যবহার | EFS |
+
+   - সুবিধা: যেকোনো device থেকে খোলা যায়, সহজে share করা যায়, যতটুকু লাগে ততটুকুর দাম।
+   - অসুবিধা: internet লাগে, আর data অন্যের কাছে থাকায় privacy নিয়ে সতর্ক থাকতে হয়।
 
    </blockquote>
    </details>
@@ -156,25 +220,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) A computing task is distributed to several computers in the network to attain high-speed computation.** Grid computing joins many separate computers over a network so they can work together on one big job.
+   **সঠিক উত্তর: (a) A computing task is distributed to several computers in the network to attain high-speed computation।** একটি বড় কাজ network-এর অনেক computer-এ ভাগ করে দ্রুত শেষ করাই grid computing।
 
-   **Why it is right:** Grid computing is a kind of *distributed computing*. A big problem, such as weather forecasting or drug research, is broken into many small pieces. *Middleware* (software that sits between the machines) sends each piece to a different computer, often in different places and often using only their spare power. The results are joined at the end. Because many machines work at once, the job finishes much faster. The machines can be of different types and run different operating systems, and a control node keeps track of the shared resources.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(b)** Running an object-oriented program on multiple processors is just parallel execution of one program; it says nothing about a network of computers.
-   - **(c)** Switching between threads on one processor is *multithreading* (multitasking on one CPU).
-   - **(d)** Several processors inside one shared-memory computer is a *multiprocessor (SMP)* system, not a grid of separate computers.
+   ধরুন 1200টি অঙ্ক করতে হবে। একজন করলে অনেক সময় লাগবে। তিন বন্ধুকে 400টি করে দিলে কাজ অনেক তাড়াতাড়ি শেষ হবে। বন্ধুরা আলাদা শহরে থাকলেও সমস্যা নেই, শুধু যোগাযোগ থাকলেই হলো।
 
-   **Remember for the exam:**
+   Grid computing-এ বন্ধুদের জায়গায় থাকে আলাদা আলাদা computer:
 
-   | Model | Key idea |
+   - এগুলো নানা জায়গায় থাকতে পারে, আর একটির সঙ্গে আরেকটির hardware বা OS না-ও মিলতে পারে।
+   - এদের মাঝখানে কাজ করে **middleware**, অর্থাৎ এমন software যা নানা ধরনের computer-কে একসঙ্গে কাজে লাগায়।
+
+   ![1200টি হিসাবের একটি বড় কাজ middleware ভাগ করে Computer A, B ও C-কে 400টি করে দিচ্ছে](images/cloud-computing-grid-task-split-0005.svg)
+   *দেখুন: কাজ একটি, কিন্তু করছে network-এ যুক্ত তিনটি আলাদা computer।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   Grid চেনার জন্য তিনটি চিহ্ন মিলিয়ে দেখি:
+
+   - ধাপ ১: কাজটি ভাগ হচ্ছে কি? (a)-তে আছে "task is distributed"।
+   - ধাপ ২: অনেকগুলো আলাদা computer আছে কি? আছে, "several computers in the network"।
+   - ধাপ ৩: উদ্দেশ্য কি দ্রুত হিসাব? হ্যাঁ, "high-speed computation"। তাই উত্তর (a)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) একটি program কয়েকটি processor-এ চলা মানে parallel execution। Network-এর আলাদা computer-এর কথা এখানে নেই। Object-oriented ভাষার সঙ্গেও grid-এর সম্পর্ক নেই।
+   - (c) একটি processor-এ thread বদলে বদলে কাজ করা হলো multithreading।
+   - (d) একই computer-এর ভেতরে কয়েকটি processor আর একটি shared memory থাকলে সেটি multiprocessor system।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | মডেল | চেনার উপায় |
    |---|---|
-   | Grid computing | Loosely coupled, geographically spread, often different kinds of computers share spare power for one goal |
-   | Cluster computing | Tightly coupled, similar computers on a fast LAN act as one system |
-   | Cloud computing | On-demand, pay-as-you-go services over the internet using virtualization |
-   | Parallel computing | Many processors work at the same time, often with shared memory |
+   | Grid | নানা জায়গার, নানা ধরনের computer, ঢিলেঢালা যোগ |
+   | Cluster | কাছাকাছি রাখা computer, শক্ত যোগ, মিলে যেন একটি system |
+   | Cloud | internet দিয়ে চাওয়ামাত্র service, যতটুকু ব্যবহার ততটুকু দাম |
 
-   Famous grid examples: SETI@home, the Worldwide LHC Computing Grid. The idea of using computing "like electricity from a power grid" came from Ian Foster and Carl Kesselman.
+   - নামটি এসেছে **electric power grid** থেকে: plug লাগালেই যেমন বিদ্যুৎ, তেমনি computing power। এই তুলনা জনপ্রিয় করেন Ian Foster ও Carl Kesselman।
+   - উদাহরণ: Worldwide LHC Computing Grid (CERN)। SETI@home সাধারণ মানুষের অলস PC কাজে লাগিয়েছিল।
 
    </blockquote>
    </details>
@@ -191,23 +274,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Cloud Computing.** Cloud computing delivers services and applications over a distributed network, and it builds them on *virtualized* resources – virtual machines, virtual storage and virtual networks.
+   **সঠিক উত্তর: (b) Cloud Computing।** Virtualized resource-এর উপর চলা service, যা network দিয়ে পাওয়া যায়, সেটাই cloud computing।
 
-   **Why it is right:** The question names two features together: a distributed network and virtualized resources. That pair is the signature of cloud computing. A cloud provider runs huge data centres. *Virtualization* (software that splits one physical machine into many virtual ones) turns this hardware into a shared pool. Users get what they need on demand over the internet and pay only for what they use.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(a) Distributed Computing** – a broad idea where many computers work together on a task. It does not require virtualization or on-demand services.
-   - **(c) Soft Computing** – a set of AI methods (fuzzy logic, neural networks, genetic algorithms) that deal with uncertainty. It is not about networks of servers.
-   - **(d) Parallel Computing** – many processors working at the same time on one problem, usually inside one machine or cluster.
+   প্রশ্নে দুটি কঠিন শব্দ আছে:
 
-   **Remember for the exam – NIST's five essential characteristics of cloud computing:**
-   - On-demand self-service
-   - Broad network access
-   - Resource pooling
-   - Rapid elasticity
-   - Measured service (pay per use)
+   - **Distributed network:** অনেক computer নানা জায়গায় আছে, কিন্তু network দিয়ে যুক্ত।
+   - **Virtualized resource:** software দিয়ে বানানো resource। একটি বড় আসল server-কে software দিয়ে কয়েকটি ছোট "virtual" computer-এ ভাগ করা যায়। প্রতিটি ব্যবহারকারীর মনে হয় তাঁর নিজের আলাদা computer আছে।
 
-   Service models: IaaS, PaaS, SaaS. Deployment models: public, private, hybrid, community.
+   একটি বড় বাড়ি ভাগ করে অনেকগুলো flat বানানোর মতো। বাড়ি একটাই, কিন্তু প্রতিটি পরিবার নিজের flat-এ আলাদা থাকে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে "services and applications" দেওয়ার কথা আছে। অর্থাৎ শুধু হিসাব করা নয়, user-কে service পৌঁছে দেওয়া।
+   - ধাপ ২: সেগুলো চলে "distributed network"-এ। Distributed computing-ও এমন, তাই শুধু এটুকু দেখে ঠিক করা যায় না।
+   - ধাপ ৩: আসল পার্থক্য গড়ে দেয় "**virtualized resources**"। Virtual machine, virtual storage দিয়ে service দেওয়া cloud-এর চেনা চিহ্ন। তাই উত্তর (b)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Distributed Computing: অনেক computer মিলে কাজ করে, এটি বড় ধারণা। Virtualization এর শর্ত নয়। সবচেয়ে বেশি ভুল হয় এখানেই।
+   - (c) Soft Computing: fuzzy logic, neural network, genetic algorithm-এর মতো পদ্ধতি, যা অনিশ্চিত বা মোটামুটি তথ্য নিয়ে কাজ করে।
+   - (d) Parallel Computing: একটি সমস্যা ভাগ করে অনেক processor-এ একই সময়ে চালানো।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   NIST (আমেরিকার মান নির্ধারণকারী সংস্থা) cloud-এর **5টি বৈশিষ্ট্য** দিয়েছে:
+
+   - On-demand self-service: নিজেই চাওয়ামাত্র নেওয়া
+   - Broad network access: network দিয়ে phone, laptop সব থেকে ব্যবহার
+   - Resource pooling: এক ভাণ্ডার থেকে অনেক গ্রাহক
+   - Rapid elasticity: দ্রুত বাড়ানো-কমানো
+   - Measured service: ব্যবহার মাপা হয়
+
+   - Service model 3টি: IaaS, PaaS, SaaS। Deployment model 4টি: public, private, community, hybrid।
 
    </blockquote>
    </details>
@@ -224,25 +324,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Service-oriented architecture and event-driven architecture.** Textbooks and GeeksforGeeks describe cloud computing architecture as a mix of SOA and EDA.
+   **সঠিক উত্তর: (c) Service-oriented architecture and event-driven architecture।** Cloud-এর কাজ ভাগ করা থাকে আলাদা service-এ, আর সেগুলো নানা ঘটনায় সাড়া দেয়।
 
-   **Why it is right:**
-   - **Service-oriented architecture (SOA)** builds a system from small, reusable *services*. Each service does one job and talks to others through a standard interface, such as a web API. Cloud offerings (storage, databases, login, payment) are delivered exactly this way.
-   - **Event-driven architecture (EDA)** makes parts of a system react to *events* – a file upload, a new order, a sensor reading. Components do not wait for each other; they respond when something happens. This makes cloud systems loosely coupled and easy to scale.
+   **আগে বেসিকটা বুঝি**
 
-   Together they give the cloud its main traits: reusable services that can be combined, and parts that scale on their own when events arrive.
+   **Architecture** মানে একটি system কোন কোন অংশ দিয়ে গড়া আর অংশগুলো কীভাবে যুক্ত, তার নকশা।
 
-   ![Cloud computing architecture: client infrastructure (front end) connects through the internet to the back end, which holds application, service, runtime cloud, storage and infrastructure layers, with management and security on the sides](images/cloud-computing-architecture-front-end-back-end.webp)
-   *Figure: Front end and back end of cloud computing architecture. Source: GeeksforGeeks.*
+   - **Service-oriented architecture (SOA):** বড় system-কে ছোট ছোট স্বাধীন **service**-এ ভাগ করা। একটি service শুধু login দেখে, একটি payment, একটি storage। দরকার হলে এরা network দিয়ে একে অন্যকে ডাকে।
+   - **Event-driven architecture (EDA):** কোনো **event** (ঘটনা) ঘটলে তার সাড়ায় কাজ হয়। যেমন file upload হলো, নতুন order এল।
 
-   **Why the other options are wrong:**
-   - **(a) SOA and grid computing** – grid computing is a separate distributed model, not part of the standard definition.
-   - **(b) Utility computing and EDA** – utility computing is a *pricing idea* (pay per use like electricity), not an architecture style.
-   - **(d) Virtualization and EDA** – virtualization is a key enabling technology, but the textbook pair for the architecture is SOA + EDA.
+   Restaurant-এর কথা ভাবুন। রাঁধুনি, waiter আর cashier-এর কাজ আলাদা, এটি SOA-র মতো। Order-এর ঘণ্টা বাজলে রাঁধুনি কাজ শুরু করেন, এটি EDA-র মতো।
 
-   **Remember for the exam:**
-   - Cloud architecture has a **front end** (client devices, browser, UI) and a **back end** (application, service, runtime cloud, storage, infrastructure, management, security), joined by the **internet**.
-   - Enabling technologies: virtualization, SOA, grid computing, utility computing.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   Cloud-এ ছবি upload করার একটি উদাহরণ দেখি:
+
+   - ধাপ ১: আপনি ছবি upload করলেন। ছবিটি রাখল storage service। আলাদা কাজের আলাদা service, অর্থাৎ **SOA**।
+   - ধাপ ২: "ছবি এসেছে", এটি একটি event। এর সাড়ায় আরেকটি service নিজে থেকে ছবিটি ছোট করল। এটি **EDA**।
+   - ধাপ ৩: দুটি নকশা একসঙ্গে কাজ করছে। প্রচলিত পাঠ্য (যেমন GeeksforGeeks) cloud computing architecture-কে এই SOA ও EDA-র সমন্বয় হিসেবেই বলে। তাই উত্তর (c)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Grid computing: অনেক computer-এ কাজ ভাগ করার আলাদা একটি মডেল। এই সংজ্ঞায় নেই।
+   - (b) Utility computing: বিদ্যুৎ বিলের মতো ব্যবহার অনুযায়ী দাম দেওয়ার ধারণা। এটি নকশার ধরন নয়।
+   - (d) Virtualization: cloud-এর খুব দরকারি **প্রযুক্তি**, তবে এই সংজ্ঞার জোড়া SOA আর EDA।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Front end:** user-এর দিক, যেমন browser, mobile app, client device।
+   - **Back end:** provider-এর দিক, যেমন application, service, runtime, storage, infrastructure, management, security।
+   - এই দুই দিক যুক্ত হয় **internet** দিয়ে।
 
    </blockquote>
    </details>
@@ -259,22 +370,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Virtualization.** Virtualization turns physical hardware into virtual resources that can be put into one big pool and shared by many users.
+   **সঠিক উত্তর: (a) Virtualization।** আসল hardware-কে software দিয়ে ভাগ করে অনেকের মধ্যে বিলি করার প্রযুক্তি virtualization।
 
-   **Why it is right:** A software layer called a *hypervisor* sits on a physical server and divides its CPU, RAM, storage and network among many *virtual machines (VMs)*. Each VM behaves like a separate computer with its own operating system, yet all of them share the same hardware. A cloud provider does this across thousands of servers, so the hardware becomes a *resource pool*. Many customers (called *tenants*) draw from the pool as they need, and resources go back to the pool when they are freed. This is the "resource pooling" characteristic of cloud computing, and virtualization is what makes it possible.
+   **আগে বেসিকটা বুঝি**
 
-   ![Server virtualization: one server's storage, CPU, RAM and network sit under a hypervisor that runs four VMs, each with its own OS and apps, and users reach them through the internet](images/cloud-computing-server-virtualization-shared-resources.webp)
-   *Figure: Virtualization lets many VMs share one server's resources. Source: GeeksforGeeks.*
+   - **Resource:** CPU, RAM, disk, network, অর্থাৎ computer চালাতে যা লাগে।
+   - **Pooling:** অনেক server-এর resource মিলিয়ে একটি বড় ভাণ্ডার (pool) বানানো।
+   - **Sharing:** সেই ভাণ্ডার থেকে অনেক গ্রাহককে দেওয়া।
 
-   **Why the other options are wrong:**
-   - **(b) Polymorphism** – an object-oriented programming idea: one interface, many forms. It has nothing to do with sharing hardware.
-   - **(c) Abstraction** – hiding details and showing only what is needed. The cloud uses it, but it is not the concept that pools and shares resources.
-   - **(d) None of the above** – wrong, because (a) is correct.
+   সমস্যা হলো, একটি আসল server তো ইচ্ছেমতো কেটে ভাগ করা যায় না। এখানে কাজে আসে **hypervisor** নামের software। এটি একটি আসল server-এর resource ভাগ করে কয়েকটি **virtual machine (VM)** বানায়। প্রতিটি VM-এর নিজের operating system থাকে, আর এক VM অন্যটির data দেখতে পায় না।
 
-   **Remember for the exam:**
-   - Types of virtualization: server, storage, network, desktop, application, data.
-   - Hypervisor = Virtual Machine Monitor (VMM). Type 1 runs on bare hardware; Type 2 runs on a host OS.
-   - Multi-tenancy = many customers sharing the same pooled hardware, kept isolated from each other.
+   ![তিনটি physical server-এর resource মিলে hypervisor স্তরে একটি pool; সেখান থেকে চার গ্রাহকের চারটি VM](images/cloud-computing-virtualization-resource-pool-0008.svg)
+   *নিচ থেকে উপরে দেখুন: আসল server, তার উপর pool, আর pool থেকে আলাদা গ্রাহকের VM।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নের চাবি-শব্দ "sharing" ও "pooling"।
+   - ধাপ ২: ছবির মতো hardware মিলিয়ে pool বানানো আর VM হিসেবে ভাগ করে দেওয়া সম্ভব হয় virtualization দিয়ে।
+   - ধাপ ৩: একজন গ্রাহক VM ছেড়ে দিলে তার resource আবার pool-এ ফেরে, অন্য কেউ পায়। তাই উত্তর (a)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Polymorphism: object-oriented programming-এর ধারণা। একই নামের method ভিন্ন object-এ ভিন্ন কাজ করতে পারে। Hardware ভাগাভাগির সঙ্গে সম্পর্ক নেই।
+   - (c) Abstraction: ভেতরের জটিলতা লুকিয়ে শুধু দরকারি অংশ দেখানো। Cloud-এ এটিও আছে, কিন্তু ভাগাভাগির কাজটি করে virtualization।
+   - (d) None of the above: (a) সঠিক, তাই এটি হতে পারে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Pooling / sharing → **virtualization**। ভেতরের খুঁটিনাটি লুকানো → **abstraction**।
+   - NIST-এর ভাষায় এই বৈশিষ্ট্যের নাম **resource pooling**।
+   - **Multi-tenancy** = অনেক গ্রাহক (tenant) একই hardware ব্যবহার করেন, কিন্তু একে অন্যের থেকে আলাদা থাকেন।
+   - Hypervisor-এর আরেক নাম Virtual Machine Monitor (VMM)।
 
    </blockquote>
    </details>
@@ -291,21 +417,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) A web portal hosted for Public Service Commission.** It is a single website built and run for one organisation, so by itself it is not a cloud *service* that users consume on demand. The other three options are all clear examples of using cloud services.
+   **সঠিক উত্তর: (ঘ) An web portal hosted for Public Service Commission।** এটি একটি প্রতিষ্ঠানের নিজস্ব website। বাকি তিনটিতে কেউ না কেউ provider-এর তৈরি service ব্যবহার করছে।
 
-   **Why it is right:** A cloud service is something a provider offers over the internet to many users, on demand, from shared and pooled resources, usually with pay-per-use or free access. Check each option against this:
-   - **(ক) A VM rented from an OpenStack-based organisation** – renting a virtual machine is **IaaS** (Infrastructure as a Service). OpenStack is open-source software used to build clouds.
-   - **(খ) A mobile app connecting to weather and map services** – the app calls online APIs (for example Google Maps) hosted in the cloud. This is consuming cloud software services.
-   - **(গ) An LMS taken from a free service provider** – a Learning Management System (such as Google Classroom or Moodle Cloud) used over the internet is **SaaS** (Software as a Service).
-   - **(ঘ) A portal hosted for PSC** – this is just a dedicated website of one organisation. It is the *product*, not a cloud service being rented or consumed. (It *could* run on a cloud server, which is why the question is a little loose, but as stated it is ordinary web hosting.)
+   **আগে বেসিকটা বুঝি**
 
-   **Remember for the exam:**
+   **Cloud service** মানে একজন provider internet দিয়ে অনেক গ্রাহককে যে সুবিধা দেয়, আর গ্রাহক দরকারমতো তা ব্যবহার করে। এর তিনটি প্রধান ধরন:
 
-   | Example | Service model |
-   |---|---|
-   | Renting VMs, storage, networks (AWS EC2, OpenStack Nova) | IaaS |
-   | Platform to build and deploy apps (Google App Engine, Heroku) | PaaS |
-   | Ready software used in a browser (Gmail, Microsoft 365, online LMS) | SaaS |
+   - **IaaS:** virtual server, storage, network ভাড়া। যেন খালি flat ভাড়া।
+   - **PaaS:** app বানানো ও চালানোর তৈরি পরিবেশ।
+   - **SaaS:** সরাসরি ব্যবহার করার মতো তৈরি software, যেমন Gmail।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রতিটি অপশনে একটাই প্রশ্ন করি: এখানে কি কেউ provider-এর service নিচ্ছে?
+
+   - ধাপ ১: (ক) VM অর্থাৎ virtual computer ভাড়া নেওয়া হচ্ছে। OpenStack হলো cloud বানানোর open-source software। এটি **IaaS**, তাই cloud service।
+   - ধাপ ২: (খ) Mobile app আবহাওয়া ও map-এর তথ্য আনছে online service থেকে। এটিও cloud-এর service ব্যবহার।
+   - ধাপ ৩: (গ) LMS (Learning Management System) হলো online-এ পড়ানোর software। Provider-এর তৈরি LMS ব্যবহার করা মানে **SaaS**। টাকা না লাগলেও এটি cloud service।
+   - ধাপ ৪: (ঘ) এখানে শুধু একটি প্রতিষ্ঠানের জন্য একটি website রাখা (host করা) হয়েছে। প্রশ্নে cloud থেকে কোনো service নেওয়ার কথা নেই। তাই এটিই আলাদা।
+
+   **একটু সতর্কতা:** প্রশ্নটি পুরোপুরি স্পষ্ট নয়। এমন portal cloud server-এও চলতে পারে, তখন তার hosting-টা cloud service হবে। তবে চারটির মধ্যে সবচেয়ে কম cloud service-এর মতো হলো (ঘ), আর দেওয়া উত্তরও সেটাই।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) VM ভাড়া হলো IaaS-এর সবচেয়ে চেনা উদাহরণ।
+   - (খ) Weather ও map service internet থেকে পাওয়া তৈরি service।
+   - (গ) "Free" শব্দটি দেখে ভুল করবেন না। বিনামূল্যের Gmail-ও SaaS।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - VM, storage ভাড়া (AWS EC2, OpenStack) → IaaS
+   - App বানানোর platform (Google App Engine) → PaaS
+   - Browser-এ তৈরি software (Gmail, online LMS) → SaaS
+   - Cloud service হওয়ার জন্য টাকা দেওয়া বাধ্যতামূলক নয়।
 
    </blockquote>
    </details>
@@ -322,22 +466,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) Computing as a service (CaaS).** The standard layers (service models) of cloud computing are IaaS, PaaS and SaaS. "Computing as a service" is not one of them.
+   **সঠিক উত্তর: (a) Computing as a service (CaaS)।** Cloud-এর স্বীকৃত তিনটি স্তর হলো IaaS, PaaS আর SaaS। এই তালিকায় "Computing as a service" নেই।
 
-   **Why it is right:** The US standards body NIST defines exactly three cloud service models, and they stack on top of each other:
-   - **IaaS (Infrastructure as a Service)** – the bottom layer. You rent virtual machines, storage and networks. Example: AWS EC2.
-   - **PaaS (Platform as a Service)** – the middle layer. You get a ready platform (runtime, database, tools) to build and deploy your own apps. Example: Google App Engine.
-   - **SaaS (Software as a Service)** – the top layer. You simply use finished software in a browser. Example: Gmail.
+   **আগে বেসিকটা বুঝি**
 
-   ![Cloud service models drawn as a stack: IaaS (virtual machines, servers, storage, load balancers, network) at the bottom, PaaS (runtime, database, web server, development tools) in the middle, SaaS (CRM, email, virtual desktop) on top, used by cloud clients such as a web browser or mobile app](images/cloud-computing-service-model-layers.png)
-   *Figure: The three cloud service models as layers. Source: Wikimedia Commons.*
+   "**as a Service**" মানে জিনিসটি না কিনে internet দিয়ে service হিসেবে নেওয়া। কী নেওয়া হচ্ছে, তার উপর তিনটি স্তর (layer)। নিচ থেকে উপরে সাজালে:
 
-   **Why the other options are wrong:** b) IaaS, c) PaaS and d) SaaS are all real cloud layers, so they cannot be the answer to "which is *not* a layer".
+   | স্তর | কী পাওয়া যায় | কে ব্যবহার করে | উদাহরণ |
+   |---|---|---|---|
+   | SaaS (উপরে) | তৈরি software | সাধারণ user | Gmail |
+   | PaaS (মাঝে) | app বানানো ও চালানোর পরিবেশ | developer | Google App Engine |
+   | IaaS (নিচে) | virtual server, storage, network | system admin | AWS EC2 |
 
-   **Remember for the exam:**
-   - Control for the user goes **down** as you move up the stack: IaaS gives the most control, SaaS the least.
-   - The acronym CaaS is used in real life, but for **Containers as a Service** or **Communication as a Service** – never "Computing as a service", and it is not one of the three core layers.
-   - Other "XaaS" terms: DBaaS (Database), FaaS (Function / serverless, e.g. AWS Lambda), DaaS (Desktop), STaaS (Storage).
+   খাবারের সঙ্গে মেলান। IaaS হলো রান্নাঘর ভাড়া নেওয়া, চুলা-হাঁড়ি নিজে সাজাবেন। PaaS হলো সাজানো রান্নাঘর, শুধু রান্না করবেন। SaaS হলো restaurant, শুধু খাবেন।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে "**not** a layer" আছে, তাই যেটি তালিকার বাইরে সেটি খুঁজছি।
+   - ধাপ ২: NIST-এর সংজ্ঞায় service model ঠিক তিনটি: SaaS, PaaS, IaaS। অপশনের b, c, d তিনটিই এখানে আছে।
+   - ধাপ ৩: পড়ে রইল a) Computing as a service। তাই এটিই উত্তর।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) IaaS সত্যিকারের স্তর, সবচেয়ে নিচেরটি।
+   - (c) PaaS সত্যিকারের স্তর, মাঝেরটি।
+   - (d) SaaS সত্যিকারের স্তর, সবচেয়ে উপরেরটি।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - মনে রাখার সূত্র **SPI**: **S**aaS, **P**aaS, **I**aaS (উপর থেকে নিচে)।
+   - যত উপরে যাবেন, আপনার নিয়ন্ত্রণ তত কমে, কাজও তত কমে।
+   - CaaS নামটি এখন বেশি চলে **Containers as a Service** অর্থে। এটি প্রায়ই IaaS ও PaaS-এর মাঝামাঝি ধরা হয়, মূল তিন স্তরের একটি নয়।
+   - অন্য নামও আছে: DBaaS (database), FaaS (function), DaaS (desktop)। এগুলোও মূল তিনটির বাইরে।
 
    </blockquote>
    </details>
@@ -354,29 +514,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) Full control of hardware.** If a company wants complete control of its hardware and building, it builds its own data centre. So full control is not the usual reason for choosing colocation *instead of* building one.
+   **সঠিক উত্তর: (a) Full control of hardware।** পুরো নিয়ন্ত্রণ চাইলে নিজের data center বানানোই সেরা পথ। তাই এটি colocation বেছে নেওয়ার সাধারণ কারণ নয়।
 
-   **Why it is right:** *Colocation* ("colo") means renting space, power and cooling for your own servers inside another company's data centre. For disaster recovery (DR), businesses copy their key systems to a colo site far away from their main office, so one disaster cannot hit both. They pick colocation because:
-   - Building a data centre is very expensive and slow; renting space is much cheaper.
-   - The colo provider gives strong physical security (guards, CCTV, access cards) and a safe, distant location.
-   - The provider runs reliable power, backup generators and precise cooling (climate control).
+   **আগে বেসিকটা বুঝি**
 
-   You still own your servers in a colo, but you share the building and its rules with the provider. A self-built data centre gives you *full* control – so control points towards building, not towards colocation.
+   - **Data center:** যে ভবনে অনেক server একসঙ্গে চলে, সঙ্গে থাকে বিদ্যুৎ, cooling (ঠান্ডা রাখার ব্যবস্থা) আর পাহারা।
+   - **Colocation:** অন্য কোম্পানির data center-এ জায়গা ভাড়া নিয়ে নিজের server রাখা। ভবন, বিদ্যুৎ, cooling তাদের, server আপনার।
+   - **Disaster recovery (DR):** আগুন, বন্যা বা বড় বিপদে মূল অফিস অচল হলেও অন্য জায়গা থেকে কাজ আবার চালু করার ব্যবস্থা।
 
-   **Why the other options are wrong:**
-   - **b) Security and location** – a real reason; colo sites are secure and can be placed far from the main site.
-   - **c) Granular climate control** – a real reason; providers offer professional cooling and power you would struggle to build yourself.
-   - **d) Cost of building data centers** – the main reason; building is far more costly than renting.
+   Market-এ দোকান ভাড়া নেওয়ার মতো: মালপত্র আপনার, কিন্তু market-এর দেয়াল, গেট, দারোয়ান মালিকের।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Option | Who owns servers | Who owns building |
+   প্রশ্নে তুলনা হচ্ছে colocation আর নতুন data center বানানোর মধ্যে। খুঁজছি কোনটি colocation নেওয়ার কারণ **নয়**।
+
+   - ধাপ ১: খরচ (d)। DR-এর জন্য আরেকটি data center বানাতে প্রচুর টাকা লাগে, ভাড়া নিলে কম। এটি কারণ।
+   - ধাপ ২: নিরাপত্তা ও অবস্থান (b)। পাহারা দেওয়া তৈরি ভবন, মূল অফিস থেকে দূরে। এটিও কারণ।
+   - ধাপ ৩: Cooling (c)। ভালো মানের climate control ভাড়ার সঙ্গেই মেলে। এটিও কারণ।
+   - ধাপ ৪: Hardware-এর পুরো নিয়ন্ত্রণ (a)। নিজের data center বানালে এটি তো থাকেই, সঙ্গে ভবনের নিয়ন্ত্রণও। তাই এর জন্য কেউ colocation বেছে নেয় না।
+
+   খেয়াল রাখুন, সাধারণ colocation-এ server-এর মালিক আপনিই থাকেন। তবে ভবনে ঢোকা ও যন্ত্রে হাত দেওয়া provider-এর নিয়ম মেনে চলে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Security and location: colocation বেছে নেওয়ার পরিচিত কারণ।
+   - (c) Granular climate control: তাপমাত্রা সূক্ষ্মভাবে ঠিক রাখা। এই সুবিধা provider তৈরি করেই রাখে।
+   - (d) Cost of building data centers: সবচেয়ে বড় কারণগুলোর একটি।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | ব্যবস্থা | Server কার | ভবন কার |
    |---|---|---|
-   | On-premises data centre | You | You |
-   | Colocation | You | Provider |
-   | Cloud (IaaS) / DRaaS | Provider | Provider |
+   | নিজের data center | আপনার | আপনার |
+   | Colocation | আপনার | provider-এর |
+   | Cloud | provider-এর | provider-এর |
 
-   DR site types: **hot site** (ready to run at once), **warm site** (partly ready), **cold site** (only space and power).
+   - **Hot site:** সব তৈরি, খুব দ্রুত চালু হয়, খরচ সবচেয়ে বেশি।
+   - **Warm site:** যন্ত্র আছে, সবশেষ data বসিয়ে চালু করতে হয়।
+   - **Cold site:** মূলত জায়গা ও বিদ্যুৎ, চালু হতে সবচেয়ে বেশি সময়, খরচ সবচেয়ে কম।
 
    </blockquote>
    </details>
@@ -393,22 +568,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Key board.** A keyboard is a hardware input device. Fog computing, PaaS and SaaS are all part of the cloud computing world.
+   **সঠিক উত্তর: (C) Key board।** Keyboard হলো লেখার যন্ত্র, cloud computing-এর কোনো ধারণা বা service নয়।
 
-   **Why it is right:**
-   - **Fog computing** extends the cloud closer to the devices that create data (for example IoT sensors). Small "fog nodes" such as routers and gateways process data nearby before sending it to the cloud. The term was coined by Cisco.
-   - **PaaS (Platform as a Service)** gives developers a ready platform to build and run apps.
-   - **SaaS (Software as a Service)** delivers ready software over the internet, like Gmail.
+   **আগে বেসিকটা বুঝি**
 
-   A keyboard is just a device you type on; it is not a cloud concept.
+   **Cloud computing** মানে internet দিয়ে দূরের server, storage বা software ব্যবহার করা। এর আশপাশের তিনটি নাম প্রশ্নে এসেছে:
 
-   **Remember for the exam:**
+   - **SaaS** (Software as a Service): তৈরি software, যেমন Gmail।
+   - **PaaS** (Platform as a Service): app বানানো ও চালানোর তৈরি পরিবেশ।
+   - **Fog computing:** cloud-এর কিছু কাজ device-এর কাছাকাছি নিয়ে আসা।
 
-   | Term | Where the processing happens |
+   Fog নামটা মনে রাখা সহজ। Cloud (মেঘ) থাকে অনেক উপরে, আর fog (কুয়াশা) মাটির কাছে। ধরুন একটি কারখানায় শত শত sensor আছে। সব data দূরের cloud-এ পাঠালে দেরি হয়। তাই কাছের একটি gateway বা router-এ প্রথম হিসাবটা সেরে শুধু দরকারি অংশ cloud-এ পাঠানো হয়। এটাই fog computing।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে আছে "সম্পৃক্ত **নয়**", তাই বাইরের জিনিসটি খুঁজছি।
+   - ধাপ ২: PaaS ও SaaS cloud-এর service model, আর fog computing cloud-এরই বিস্তার।
+   - ধাপ ৩: Keyboard একটি input device, যা দিয়ে computer-এ লেখা ঢোকানো হয়। তাই উত্তর C।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Fog Computing: নামটি অচেনা বলে অনেকে এটিকেই বাইরের ভাবেন, কিন্তু এটি cloud-এর সঙ্গে সরাসরি যুক্ত।
+   - (B) PaaS: cloud-এর তিনটি মূল service model-এর একটি।
+   - (D) SaaS: এটিও তিনটির একটি।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | নাম | হিসাব কোথায় হয় |
    |---|---|
-   | Cloud computing | Large remote data centres |
-   | Fog computing | Network layer between devices and the cloud (gateways, routers) |
-   | Edge computing | On or right next to the device itself |
+   | Cloud | দূরের বড় data center-এ |
+   | Fog | device আর cloud-এর মাঝখানে, স্থানীয় network-এ |
+   | Edge | device-এর গায়ে বা একদম পাশে |
+
+   - "Fog computing" নামটি এসেছে **Cisco** থেকে।
+   - Fog ও edge-এর উদ্দেশ্য একই, latency (দেরি) কমানো। অনেকে দুটিকে একই অর্থেও ব্যবহার করেন।
 
    </blockquote>
    </details>
@@ -425,24 +618,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Stateless.** Cloud computing, like the internet itself, is described as a *stateless* system: the server does not remember anything about a client between two requests.
+   **সঠিক উত্তর: (a) Stateless।** Internet-এর মতো cloud-কেও stateless ধরা হয়, অর্থাৎ server আগের request-এর কথা মনে রেখে পরেরটির উত্তর দেয় না।
 
-   **Why it is right:** *State* means stored information about earlier interactions, such as who you are or what you did last. In a stateless design, every request carries all the information the server needs. The server answers it and then forgets it. This is how HTTP, the protocol behind the web, works. It fits the cloud very well:
-   - Any server in a pool can handle any request, so a *load balancer* can send traffic anywhere.
-   - If one server fails, another simply takes the next request – nothing is lost.
-   - It is easy to add or remove servers (scaling).
+   **আগে বেসিকটা বুঝি**
 
-   The quiz phrase "unidirectional" refers to a request going from client to server and a reply coming back, with no lasting session kept on the server. Where data must be remembered, it is kept outside the server, in a database, a cache or a cookie.
+   **State** মানে আগে কী হয়েছে তার মনে রাখা তথ্য, যেমন আপনি কে বা একটু আগে কী চেয়েছিলেন।
 
-   **Why the other options are wrong:**
-   - **(b) Stateful** – a stateful server keeps session data between requests. That is the opposite of how the cloud is described.
-   - **(c) Reliable** – the cloud aims to be reliable, but that is a quality goal, not the term that fits "unidirectional".
-   - **(d) Windows** – an operating system, unrelated.
+   - **Stateful:** server আগের কথা মনে রাখে। যেমন পরিচিত চা-দোকানি, আপনাকে দেখেই বলেন "আগের মতো চিনি ছাড়া?"
+   - **Stateless:** server কিছু মনে রাখে না। যেমন ticket counter, প্রতিবার সব তথ্য নতুন করে বলতে হয়।
 
-   **Remember for the exam:**
-   - Stateless protocols: HTTP, UDP, IP, DNS (each query). Stateful protocols: TCP, FTP, Telnet.
-   - REST APIs are stateless by design.
-   - To keep a "session" on a stateless protocol, web apps use cookies, tokens or server-side session stores.
+   Web যে protocol-এ চলে, সেই **HTTP** stateless। প্রতিটি request-এ দরকারি সব তথ্য সঙ্গে পাঠাতে হয়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Cloud-এ একই কাজের জন্য অনেক server থাকে। একটি request এক server-এ, পরেরটি আরেক server-এ যেতে পারে।
+   - ধাপ ২: কোনো server যদি নিজের ভেতরে আপনার কথা মনে রাখত, তবে বারবার সেটির কাছেই যেতে হতো। Stateless হলে যেকোনো server উত্তর দিতে পারে, আর একটি নষ্ট হলেও অন্যটি কাজ চালায়।
+   - ধাপ ৩: প্রশ্নের "unidirectional" বলতে একমুখী, স্বাধীন request বোঝানো হয়েছে, যা আগের কথোপকথনের উপর নির্ভর করে না। তাই উত্তর **stateless**।
+
+   **একটু সতর্কতা:** লাইনটি এসেছে প্রচলিত MCQ সংকলন থেকে। "Unidirectional" কথাটি cloud-এর স্বীকৃত সংজ্ঞায় (যেমন NIST-এর) নেই। বাস্তবে cloud-এ database-এর মতো stateful service-ও চলে। পরীক্ষায় লাইনটি এলে উত্তর stateless।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Stateful: ঠিক উল্টো ধারণা, server-কে আগের সব মনে রাখতে হয়।
+   - (c) Reliable: নির্ভরযোগ্য হওয়া একটি গুণ। "একমুখী" কথার সঙ্গে এর সম্পর্ক নেই।
+   - (d) Windows: একটি operating system, system-এর ধরন নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Stateless: HTTP, UDP, IP।
+   - Stateful: TCP, FTP, Telnet।
+   - HTTP কিছু মনে রাখে না, তাই website login মনে রাখতে **cookie** ও **session** ব্যবহার করে।
+   - Stateless হলে scale করা (server বাড়ানো) সহজ।
 
    </blockquote>
    </details>
@@ -459,19 +665,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Virtualization.** Virtualization is the cloud concept behind pooling and sharing resources: it turns physical servers into virtual resources that many users can share.
+   **সঠিক উত্তর: (c) Virtualization।** একটি আসল computer-কে অনেকের মধ্যে ভাগ করে দেওয়া যায় virtualization দিয়ে।
 
-   **Why it is right:** A *hypervisor* (the software that creates and runs virtual machines) splits one physical server's CPU, memory, storage and network into several *virtual machines (VMs)*. Each VM acts like a full computer and is kept isolated from the others. A cloud provider does this across thousands of servers, so all the hardware becomes one large *pool*. Customers take what they need from the pool and give it back when they finish. NIST calls this the **resource pooling** characteristic of the cloud, and virtualization is the technology that makes it work.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(a) Polymorphism** – an OOP feature where one interface can take many forms (method overloading and overriding).
-   - **(b) Abstraction** – hiding inner details and showing only the essentials. It is a general design idea, not the pooling mechanism.
-   - **(d) Digitizing** – converting analog information (paper, sound) into digital form.
+   ধরুন একটি server-এ 64 GB RAM আছে, কিন্তু এক গ্রাহকের লাগে মাত্র 8 GB। পুরো server তাঁকে দিলে 56 GB পড়ে থাকবে। তাই server-টি ভাগ করা দরকার।
 
-   **Remember for the exam:**
-   - Resource pooling + multi-tenancy (many customers on shared hardware) are made possible by virtualization.
-   - Hypervisor examples: Type 1 (bare-metal) – VMware ESXi, Microsoft Hyper-V, Xen, KVM; Type 2 (hosted) – Oracle VirtualBox, VMware Workstation.
-   - Containers (Docker) are a lighter form of virtualization: they share the host OS kernel instead of running a full guest OS.
+   এই ভাগ করে **hypervisor** নামের software। এটি একটি আসল server-এর ভেতর কয়েকটি **virtual machine (VM)** বানায়। VM মানে software দিয়ে বানানো computer, যার নিজের operating system আছে। এই পুরো কৌশলের নাম **virtualization**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: **Sharing** দেখি। উপরের server-এ 8 GB করে VM বানালে হিসাবে 64 ÷ 8 = 8টি VM হয়। (বাস্তবে hypervisor নিজেও কিছু RAM নেয়, তাই একটু কম হবে।) অর্থাৎ এক server অনেকে ভাগ করে নিলেন।
+   - ধাপ ২: **Pooling** দেখি। Provider এভাবে হাজার হাজার server-এর resource এক ভাণ্ডারে ধরে। কার VM কোন server-এ চলছে, গ্রাহককে তা ভাবতে হয় না।
+   - ধাপ ৩: দুটি কাজই সম্ভব হলো virtualization-এ। তাই উত্তর (c)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Polymorphism: programming-এর ধারণা, একই নামের কাজ ভিন্ন object-এ ভিন্নভাবে হওয়া।
+   - (b) Abstraction: ভেতরের খুঁটিনাটি লুকিয়ে রাখা। Cloud-এ user জানেন না data কোন server-এ, এটি abstraction। কিন্তু ভাগাভাগি বোঝায় না।
+   - (d) Digitizing: কাগজ, শব্দ বা ছবির মতো analog তথ্যকে digital রূপ দেওয়া, যেমন কাগজ scan করা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Cloud-এর দুটি মূল ধারণা প্রায়ই একসঙ্গে আসে: **abstraction** (লুকানো) আর **virtualization** (pool ও share করা)।
+   - একই hardware-এ অনেক গ্রাহক থাকার নাম **multi-tenancy**।
+   - Type 1 hypervisor: VMware ESXi, Hyper-V, Xen। Type 2: VirtualBox, VMware Workstation।
+   - Container (যেমন Docker) VM-এর চেয়ে হালকা, কারণ host OS-এর kernel ভাগ করে নেয়।
 
    </blockquote>
    </details>
@@ -488,26 +707,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Database files.** Google Docs on mobile lets you view documents, spreadsheets and presentations, but it has no viewer for database files.
+   **সঠিক উত্তর: (C) Database files।** Google Docs মোবাইলে লেখা আর হিসাবের file দেখাতে পারে, database file নয়।
 
-   **Why it is right:** Google Docs (now part of Google Workspace) is a cloud office suite. Its mobile apps and mobile viewer were built for the common office formats: word-processor documents (Docs), spreadsheets (Sheets), presentations (Slides) and PDF files. A *database file* (for example a Microsoft Access `.mdb`/`.accdb` file) stores tables, queries and relations that need a database program to open. Google Docs has no database editor, so it cannot show such files on a phone.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **A) Spreadsheets** – supported; they open in Google Sheets.
-   - **B) Word processor files** – supported; they open in Google Docs (including `.doc`/`.docx`).
-   - **D) All of these** – wrong, because spreadsheets and word files are supported.
+   Google Docs হলো internet-এ চলা office software। Computer-এ কিছু install না করেও browser বা mobile app দিয়ে file খোলা যায়। প্রশ্নের তিন ধরনের file আলাদা করে চিনে নিই:
 
-   **Remember for the exam:**
+   - **Word processor file:** চিঠি, আবেদন, report-এর মতো লেখা। যেমন `.docx`।
+   - **Spreadsheet:** row ও column-এ সাজানো হিসাবের ছক। যেমন `.xlsx`।
+   - **Database file:** অনেকগুলো table, তাদের মধ্যের সম্পর্ক ও query একসঙ্গে রাখা file। যেমন Microsoft Access-এর `.accdb`। এটি খুলতে আলাদা database software লাগে।
 
-   | Google Workspace app | Microsoft Office equivalent |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে "**not** supported" আছে, তাই যেটি দেখা যায় না সেটি খুঁজছি।
+   - ধাপ ২: লেখার file খোলে Google Docs-এ, হিসাবের file খোলে Google Sheets-এ। দুটিরই mobile app আছে।
+   - ধাপ ৩: Google-এর এই office app-গুলোর মধ্যে database file খোলার কোনো app নেই। Google Drive যেসব file দেখাতে পারে তার তালিকাতেও Access database-এর নাম নেই। তাই উত্তর C।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Spreadsheets: মোবাইলে দেখা যায়, Google Sheets দিয়ে।
+   - (B) Word processor files: মোবাইলে দেখা যায়, Google Docs দিয়ে।
+   - (D) All of these: A আর B supported, তাই "সবগুলোই unsupported" বলা যায় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Google | Microsoft-এর একই কাজের software |
    |---|---|
-   | Google Docs | Word |
-   | Google Sheets | Excel |
-   | Google Slides | PowerPoint |
-   | Google Forms | Forms |
-   | Google Drive | OneDrive (cloud storage) |
+   | Docs | Word |
+   | Sheets | Excel |
+   | Slides | PowerPoint |
+   | Drive | OneDrive |
 
-   Google Docs is a classic example of **SaaS** – software you use in the browser without installing it.
+   - Google Docs হলো **SaaS**-এর উদাহরণ: তৈরি software, install ছাড়াই ব্যবহার।
+   - Database-এর জন্য office app নয়, DBMS লাগে, যেমন MySQL, Oracle, Microsoft Access।
 
    </blockquote>
    </details>
@@ -524,28 +756,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) All of these.** iAWSManager was an iPhone app for managing Amazon Web Services, and it could control EC2 instances, Elastic Load Balancers (ELB) and SQS queues.
+   **সঠিক উত্তর: (D) All of these।** iAWSManager ছিল iPhone থেকে Amazon-এর নানা cloud service সামলানোর app, আর EC2, ELB, SQS তিনটিই Amazon-এর service।
 
-   **Why it is right:** Early iPhone apps for AWS let an administrator check and control cloud resources from a phone instead of a laptop. No web page about iAWSManager itself survives, so this follows the exam key. It fits what such apps did: Amazon's own official mobile app (AWS Console) manages EC2, Elastic Load Balancing and SQS from a phone.
+   **আগে বেসিকটা বুঝি**
 
-   **What each service is:**
-   - **EC2 (Elastic Compute Cloud)** – rents virtual servers in the cloud. This is IaaS.
-   - **ELB (Elastic Load Balancing)** – spreads incoming traffic across several EC2 servers so no single one is overloaded.
-   - **SQS (Simple Queue Service)** – a message queue; one part of an app puts messages in, another part takes them out later, so the parts do not have to wait for each other.
+   **AWS** (Amazon Web Services) হলো Amazon-এর cloud। এখানে server, storage, database ইত্যাদি ভাড়া পাওয়া যায়। App-টির নামও ভেঙে পড়া যায়: **i** (iPhone) + **AWS** + **Manager**।
 
-   **Remember for the exam – common AWS services:**
+   প্রশ্নের তিনটি service:
 
-   | Service | Job |
+   - **EC2** (Elastic Compute Cloud): ভাড়ার virtual server।
+   - **ELB** (Elastic Load Balancing): অনেক server-এর মধ্যে user-এর চাপ ভাগ করে দেয়।
+   - **SQS** (Simple Queue Service): message-এর লাইন। এক program message জমা রাখে, আরেকটি পরে সময়মতো তুলে নেয়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   একটি online দোকানের কথা ভাবুন, তাহলে তিনটির কাজ এক ছবিতে ধরা পড়বে:
+
+   - ধাপ ১: অনেক ক্রেতা একসঙ্গে ঢুকলেন। **ELB** তাঁদের কয়েকটি server-এ ভাগ করে দিল।
+   - ধাপ ২: সেই server-গুলোই **EC2**। এরা page দেখায়, order নেয়।
+   - ধাপ ৩: Order-গুলো **SQS**-এর লাইনে জমা হলো, পরে একে একে প্রক্রিয়া হবে।
+   - ধাপ ৪: তিনটিই AWS-এর service, আর app-টি AWS সামলানোর জন্যই। তাই উত্তর "All of these"।
+
+   **একটু সতর্কতা:** app-টি পুরনো। এর সম্পর্কে অল্প যেটুকু তথ্য মেলে, তাতে EC2, S3, RDS সহ আরও অনেক Amazon service সামলানোর কথা আছে। ELB ও SQS-এর নাম আলাদা করে যাচাই করা যায়নি, তাই এখানে পরীক্ষার দেওয়া উত্তরটিই ধরা হয়েছে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) EC2, (B) ELB, (C) SQS: প্রতিটিই ঠিক, কিন্তু একা কোনোটি পুরো উত্তর নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | AWS service | কাজ |
    |---|---|
-   | EC2 | Virtual servers |
-   | S3 | Object storage |
-   | EBS | Block storage (disks for EC2) |
-   | RDS | Managed relational database |
-   | Lambda | Serverless functions |
-   | ELB | Load balancing |
-   | SQS / SNS | Message queue / notifications |
+   | EC2 | virtual server |
+   | S3 | object storage (file রাখা) |
+   | EBS | EC2-র disk |
+   | RDS | managed relational database |
+   | Lambda | server না সামলে code চালানো |
    | CloudFront | CDN |
    | Route 53 | DNS |
+
+   - এখন Amazon-এর নিজের **AWS Console** mobile app আছে।
 
    </blockquote>
    </details>
@@ -562,21 +812,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) rental.** For a small firm, cloud computing works like renting: it pays a monthly or per-use fee for servers and software instead of buying its own.
+   **সঠিক উত্তর: (C) rental।** ছোট প্রতিষ্ঠান cloud-এ server কেনে না, ভাড়া নেয়। যতটুকু ব্যবহার, ততটুকু টাকা।
 
-   **Why it is right:** A small company usually cannot spend a lot of money up front on servers, a server room and IT staff. With the cloud it *rents* what it needs. This turns a large one-time **capital expense (CapEx)** into a small, regular **operating expense (OpEx)**. The firm pays only for what it uses (*pay-as-you-go*) and can rent more when it grows or less when business is slow.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **A) poor** – the cloud is actually a strong option for small firms.
-   - **B) rigid** – the cloud is *flexible* and elastic, the opposite of rigid.
-   - **D) expensive** – for small firms the cloud is usually *cheaper* than owning hardware, because there is no big upfront cost.
+   একটি ছোট দোকান তার website চালাতে চায়। পথ দুটি:
 
-   **Remember for the exam – benefits of the cloud for small businesses:**
-   - No upfront hardware cost; pay-as-you-go (utility computing).
-   - Scale up or down quickly (elasticity).
-   - Access from anywhere, easy teamwork.
-   - Provider handles maintenance, updates and backups.
-   - Main worry: data security and dependence on the internet.
+   - **নিজে কেনা:** server, AC, বিদ্যুতের backup, দেখাশোনার লোক। শুরুতেই অনেক টাকা। এমন এককালীন বড় খরচকে বলে **CapEx** (capital expenditure)।
+   - **Cloud নেওয়া:** provider-এর server ব্যবহার করে মাসে মাসে বিল দেওয়া। এমন নিয়মিত চলতি খরচকে বলে **OpEx** (operating expenditure)।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: ছোট প্রতিষ্ঠানের হাতে শুরুতে টাকা কম থাকে, তাই কেনার পথটি কঠিন।
+   - ধাপ ২: Cloud-এ মালিক থাকে provider, গ্রাহক ব্যবহার করে দাম দেয়। বাসা না কিনে ভাড়া থাকার মতো।
+   - ধাপ ৩: মালিক না হয়ে টাকা দিয়ে ব্যবহার করার নামই ভাড়া, **rental**।
+
+   **উদাহরণ (সংখ্যাগুলো শুধু বোঝার জন্য ধরা):** server কিনতে লাগে 3,00,000 টাকা, আর cloud-এর ভাড়া মাসে 5,000 টাকা। প্রথম বছরে cloud-এ খরচ 5,000 × 12 = 60,000 টাকা। ব্যবসা না চললে ভাড়া বন্ধ করলেই হলো, কেনা server পড়ে থাকবে না।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) poor: ছোট প্রতিষ্ঠানের জন্য cloud খারাপ নয়, বরং শুরু করার সহজ উপায়।
+   - (B) rigid: মানে অনমনীয়। Cloud ঠিক উল্টো, দরকারমতো বাড়ানো-কমানো যায়।
+   - (D) expensive: শুরুর খরচ কম, এটাই ছোট প্রতিষ্ঠানের বড় আকর্ষণ। তবে ব্যবহার খুব বাড়লে বিলও বাড়ে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Pay-as-you-go** = যতটুকু ব্যবহার ততটুকু দাম, বিদ্যুৎ বিলের মতো। একে **utility computing**-ও বলে।
+   - Cloud **CapEx কমায়**, তার জায়গায় আসে **OpEx**।
+   - ছোট প্রতিষ্ঠানের লাভ: hardware কিনতে হয় না, দেখাশোনা provider করে, যেকোনো জায়গা থেকে কাজ করা যায়।
 
    </blockquote>
    </details>
@@ -593,23 +856,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Security.** The main threat in cloud-based provisioning is security: your data and systems sit on a third party's servers, so you lose direct control over who can reach them.
+   **সঠিক উত্তর: (B) Security।** Cloud-এ data থাকে অন্যের server-এ, internet-এর ওপারে। তাই সবচেয়ে বড় ভয় নিরাপত্তা নিয়ে।
 
-   **Why it is right:** *Provisioning* means setting up and giving out IT resources (servers, storage, apps) to users. In the cloud this is done by an outside provider over the internet, and the hardware is shared with other customers (*multi-tenancy*). This raises several risks:
-   - **Data breach** – sensitive data could be stolen or exposed.
-   - **Misconfiguration** – a wrongly set storage bucket can leave data open to the public.
-   - **Weak access control** – stolen passwords or keys let attackers in.
-   - **Insecure APIs** – the interfaces used to manage cloud resources can be attacked.
-   - **Compliance** – rules may forbid storing certain data in other countries.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **A) Cost** – the cloud usually *saves* money through pay-as-you-go, so cost is a benefit, not the main threat.
-   - **C) Visualization** – a typo-like distractor; visualization (drawing data as charts) is not a threat. (Even *virtualization* is the enabling technology, not the main threat.)
-   - **D) All of above** – wrong, because cost and visualization are not threats.
+   - **Provisioning:** user-এর জন্য server, storage বা software তৈরি করে ব্যবহারের উপযোগী করে দেওয়া।
+   - **Cloud-based provisioning:** এই কাজটি নিজের অফিসে না করে cloud provider-এর কাছ থেকে নেওয়া।
+   - **Threat:** এমন কিছু যা ক্ষতি করতে পারে।
 
-   **Remember for the exam:**
-   - **Shared responsibility model**: the provider secures the cloud itself (hardware, data centre); the customer secures what they put *in* the cloud (data, users, settings).
-   - Main cloud security tools: encryption, IAM (Identity and Access Management), MFA, firewalls, logging.
+   নিজের ঘরের আলমারিতে গয়না রাখলে চাবি শুধু আপনার কাছে। অন্যের গুদামে রাখলে আপনাকে ভাবতে হয়: তালা ঠিক আছে তো? কে কে ঢুকতে পারে? Cloud-এ data রাখলেও একই চিন্তা।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রতিটি অপশনে জিজ্ঞেস করি: এটি কি বড় ক্ষতির কারণ?
+
+   - ধাপ ১: Cost? Cloud-এ শুরুর খরচ কমে। এটি সাধারণত সুবিধা।
+   - ধাপ ২: Security? Password চুরি হলে বা setting ভুল হলে গ্রাহকের data ফাঁস হতে পারে। এটি বড় ক্ষতি।
+   - ধাপ ৩: Visualization? এটি data-কে chart বা ছবিতে দেখানো, ক্ষতির কিছু নেই।
+   - ধাপ ৪: সত্যিকারের threat একটিই, **security**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Cost: হিসাবের বিষয়, main threat নয়।
+   - (C) Visualization: সম্ভবত ছাপার ভুল, একই প্রশ্ন অন্য পরীক্ষায় এসেছে "Virtualization" দিয়ে। Virtualization-ও cloud চালানোর প্রযুক্তি, main threat নয়।
+   - (D) All of above: A আর C threat নয়, তাই এটিও বাদ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Shared responsibility model:** cloud-এর ভবন, hardware-এর নিরাপত্তা provider-এর দায়িত্ব। আপনার data, password ও user permission-এর নিরাপত্তা আপনার দায়িত্ব।
+   - রক্ষার উপায়: **encryption** (data-কে সংকেতে বদলে রাখা), **MFA** (password-এর সঙ্গে আরেকটি প্রমাণ), **IAM** (কে কী করতে পারবে তা ঠিক করা)।
+   - "Cloud-এর main threat / concern" এলে উত্তর প্রায় সব সময় security।
 
    </blockquote>
    </details>
@@ -626,26 +902,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Security.** Security is the biggest threat when resources are provisioned from the cloud, because a third party stores and manages your data on shared hardware.
+   **সঠিক উত্তর: (B) Security।** অন্যের সামলানো, অনেকের সঙ্গে ভাগ করা server-এ data রাখলে সবচেয়ে বড় ঝুঁকি data-র নিরাপত্তা।
 
-   **Why it is right:** *Cloud provisioning* means a provider sets up servers, storage or software for you on demand. You no longer control the physical machines, you often do not know exactly where your data is stored, and other customers share the same hardware (*multi-tenancy*). This creates risks such as data leaks, account hijacking, insecure APIs, misconfigured storage, and loss of privacy. That is why surveys of businesses rank security and privacy as the top concern about moving to the cloud.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **A) Cost** – the cloud generally lowers cost (no hardware to buy, pay only for use). It is a benefit, not the main threat.
-   - **C) Virtualization** – this is the core technology that makes the cloud work. It has its own risks (for example a hypervisor bug), but it is not "the main threat".
-   - **D) All of the above** – wrong, since cost and virtualization are not the main threat.
+   **Cloud-based provisioning** মানে দরকারের server, storage বা software cloud থেকে নিয়ে ব্যবহার শুরু করা। কয়েকটি click-এই নতুন server চালু হয়। এই সুবিধার সঙ্গে তিনটি নতুন অবস্থা তৈরি হয়:
 
-   **Remember for the exam – common cloud security threats:**
+   - Data থাকে **অন্য প্রতিষ্ঠানের** হাতে।
+   - একই hardware-এ **অন্য গ্রাহকও** থাকেন (multi-tenancy)।
+   - সব নিয়ন্ত্রণ চলে **internet দিয়ে**, তাই আক্রমণকারীও দূর থেকে চেষ্টা করতে পারে।
 
-   | Threat | Short meaning |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: উপরের তিনটি অবস্থা থেকে কী বিপদ আসে দেখি। Data ফাঁস, account দখল, ভুল setting-এ গোপন file সবার জন্য খুলে যাওয়া।
+   - ধাপ ২: সবগুলোর সাধারণ নাম নিরাপত্তার ঝুঁকি, অর্থাৎ **security**।
+   - ধাপ ৩: অন্য অপশনগুলোর কোনোটি এভাবে সরাসরি ক্ষতি করে না। তাই উত্তর B।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Cost: hardware কিনতে হয় না বলে cloud সাধারণত শুরুর খরচ কমায়। এটি cloud নেওয়ার কারণ।
+   - (C) Virtualization: একটি আসল server-কে কয়েকটি virtual computer-এ ভাগ করার প্রযুক্তি। Cloud এর উপরেই দাঁড়িয়ে। এর নিজের কিছু ঝুঁকি থাকলেও সেটি security-রই অংশ।
+   - (D) All of the above: A আর C threat নয়, তাই হবে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Cloud-এর ঝুঁকি | সহজ মানে |
    |---|---|
-   | Data breach | Data stolen or exposed |
-   | Data loss | Data deleted or destroyed without backup |
-   | Account hijacking | Attacker takes over a cloud account |
-   | Insecure APIs | Weak interfaces used to manage the cloud |
-   | Misconfiguration | Wrong settings leave resources open |
-   | Insider threat | A trusted person misuses access |
-   | DoS / DDoS | Service flooded with traffic |
+   | Data breach | গোপন data অন্যের হাতে যাওয়া |
+   | Data loss | data মুছে বা নষ্ট হয়ে যাওয়া |
+   | Account hijacking | চুরি করা password দিয়ে account দখল |
+   | Insecure API | cloud চালানোর দুর্বল interface দিয়ে ঢুকে পড়া |
+   | Misconfiguration | ভুল setting-এ দরজা খোলা থেকে যাওয়া |
+   | Insider threat | ভেতরের লোকের অপব্যবহার |
+   | DoS / DDoS | ভুয়া request-এর ভিড়ে service অচল করা |
 
    </blockquote>
    </details>
@@ -662,52 +951,53 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) Puppet.** Puppet is a configuration management tool: you describe in code how every server should be set up (packages, users, files, services), and Puppet automatically brings all servers to that state and keeps them there.
+   **সঠিক উত্তর: (D) Puppet।** অনেক server-এর setting একই রকম রাখার কাজ নিজে থেকে করে Puppet।
 
-   *Configuration management (CM)* in DevOps means keeping hundreds or thousands of servers in a known, consistent, correct state automatically, instead of logging into each machine by hand. It is part of **Infrastructure as Code (IaC)**: the server setup is written as code, stored in Git, reviewed and reused.
+   **আগে বেসিকটা বুঝি**
 
-   **How Puppet works:** Puppet was created by **Luke Kanies** in 2005. You write *manifests* (files ending in `.pp`) in Puppet's own declarative language. *Declarative* means you say **what** the end result should be ("nginx must be installed and running"), not the step-by-step commands. Puppet uses a **master–agent (pull)** model: a Puppet agent on each server regularly asks the Puppet server for its *catalog* and fixes any drift. Running the same manifest again changes nothing if the server is already correct; this property is called *idempotency*.
+   ধরুন একটি bank-এ 200টি server। প্রতিটিতে একই software, একই setting আর একই user থাকতে হবে। হাতে হাতে করলে সময় লাগবে, ভুলও হবে।
+
+   **Configuration** মানে server-এর এই সাজ: কোন software থাকবে, কোন service চলবে, কোন file-এ কী লেখা থাকবে। সব server-এ এই সাজ ঠিক রাখার কাজটিই **configuration management**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   Puppet কীভাবে কাজ করে দেখি:
+
+   - ধাপ ১: আপনি একটি file-এ লিখলেন শেষ অবস্থাটা **কী** হবে। যেমন:
 
    ```
    package { 'nginx':
      ensure => installed,
    }
-   service { 'nginx':
-     ensure => running,
-     enable => true,
-   }
    ```
 
-   Why the other options are wrong:
-   - **A) Nagios** – a monitoring and alerting tool (first released in 1999 as NetSaint, by Ethan Galstad). It checks if servers, services and networks are up and sends alerts when something fails. It watches systems; it does not configure them.
-   - **B) Jenkins** – an open-source automation server for **CI/CD** (Continuous Integration / Continuous Delivery). It automatically builds, tests and deploys code whenever developers push changes. Written in Java; started as Hudson.
-   - **C) Docker** – a **containerization** platform. It packs an application with its libraries into a container image that runs the same everywhere. It packages apps; it does not manage server configuration.
+   এর মানে "nginx নামের software-টি install করা থাকতে হবে"।
 
-   **Remember for the exam**
+   - ধাপ ২: প্রতিটি server-এ **agent** নামের ছোট program থাকে। এটি মূল Puppet server থেকে নির্দেশ এনে মিলিয়ে দেখে।
+   - ধাপ ৩: nginx না থাকলে install করে, থাকলে কিছুই করে না।
 
-   | DevOps job | Popular tools |
+   200টি server-এ একই সাজ রাখার এই কাজই configuration management। তাই উত্তর D।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Nagios: **monitoring** tool। Server চালু আছে কি না দেখে, সমস্যা হলে সতর্ক করে। Server সাজায় না।
+   - (B) Jenkins: **CI/CD** tool। Code বদলালে নিজে থেকে build, test ও deploy করে।
+   - (C) Docker: **container** platform। App আর তার দরকারি সব কিছু একটি package-এ ভরে চালায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | কাজ | Tool |
    |---|---|
-   | Configuration management | **Puppet**, **Chef**, **Ansible**, **SaltStack**, CFEngine |
-   | Infrastructure provisioning (IaC) | Terraform, AWS CloudFormation, Pulumi |
-   | CI/CD | Jenkins, GitLab CI, GitHub Actions, CircleCI, Travis CI, Bamboo |
-   | Containerization | Docker, Podman |
-   | Container orchestration | Kubernetes, Docker Swarm, OpenShift, Nomad |
-   | Monitoring | Nagios, Prometheus, Zabbix, Datadog |
-   | Visualization / dashboards | Grafana, Kibana |
-   | Logging | ELK stack (Elasticsearch, Logstash, Kibana), Splunk |
-   | Version control | Git, GitHub, GitLab, Bitbucket |
-   | Build tools | Maven, Gradle, Ant |
+   | Configuration management | Puppet, Chef, Ansible, SaltStack |
+   | Infrastructure তৈরি | Terraform, AWS CloudFormation |
+   | CI/CD | Jenkins, GitLab CI, GitHub Actions |
+   | Container | Docker, Podman |
+   | Container orchestration | Kubernetes, Docker Swarm |
+   | Monitoring | Nagios, Prometheus, Zabbix |
 
-   | CM tool | Language / format | Agent? | Model |
-   |---|---|---|---|
-   | Puppet | Puppet DSL (Ruby-based), manifests `.pp` | Yes (agent) | Pull |
-   | Chef | Ruby, "recipes" and "cookbooks" | Yes (chef-client) | Pull |
-   | Ansible | YAML "playbooks" | **Agentless** (uses SSH) | Push |
-   | SaltStack | YAML "states", Python | Agent (minion) or agentless | Push and pull |
-
-   - Ansible is owned by Red Hat; Puppet is now owned by Perforce; Chef by Progress; SaltStack was bought by VMware (2020).
-   - CM tools *configure* existing servers; Terraform mainly *creates* infrastructure (VMs, networks). Many teams use both.
-   - Trap: Docker and Kubernetes appear in "DevOps tool" questions, but they are container tools, not configuration management tools.
+   - Puppet তৈরি করেন Luke Kanies, 2005 সালে। এটি Ruby-তে লেখা।
+   - Puppet **declarative**: "কী চাই" লেখা হয়, "কীভাবে করবে" নয়।
+   - Ansible **agentless**: server-এ আলাদা agent লাগে না, SSH দিয়ে কাজ করে।
 
    </blockquote>
    </details>
@@ -724,46 +1014,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) Scalability.** Scalability is the ability of a system to handle a growing amount of work, such as more clients, users, requests or data, by adding resources, while keeping good performance.
+   **সঠিক উত্তর: (D) Scalability।** ব্যবহারকারী বাড়লেও resource বাড়িয়ে ভালোভাবে কাজ চালিয়ে যাওয়ার ক্ষমতাই scalability।
 
-   Imagine a small restaurant with one cook. On Eid day, ten times more customers come. The restaurant can either give the cook a bigger stove and more helpers in the same kitchen, or open more branches. If it can serve the extra customers without long waits, it is *scalable*. A software system is the same: a scalable bank website keeps working smoothly when users grow from 1,000 to 1,000,000.
+   **আগে বেসিকটা বুঝি**
 
-   There are two ways to scale:
-   - **Vertical scaling (scale up)** – make one machine more powerful: more CPU, RAM or faster disk. Simple, but there is a hardware limit, it can need downtime, and the single machine is still a single point of failure.
-   - **Horizontal scaling (scale out)** – add more machines and share the load among them, usually with a *load balancer*. Almost unlimited growth and better fault tolerance, but the application must be designed for it (stateless services, data sharding).
+   - **Client:** যে user বা device server-এর কাছে service চায়।
+   - **Load:** server-এর উপর কাজের চাপ। Client বাড়লে load বাড়ে।
 
-   In cloud computing, *elasticity* is closely related: the system scales out and in **automatically** as demand rises and falls (auto-scaling), and you pay only for what you use.
+   একটি খাবারের দোকানে ঈদের দিন দশ গুণ ভিড় হলো। মালিক বড় চুলা আনতে পারেন, অথবা আরও কয়েকটি চুলা বসাতে পারেন। দুভাবেই বেশি লোককে খাওয়ানো যায়। Server-এর বেলাতেও পথ এই দুটিই:
 
-   Why the other options are wrong:
-   - **A) Fault tolerance** – the ability to keep working correctly even when some part fails (a disk, server or network link), usually through redundancy such as RAID, replicas or backup servers.
-   - **B) Availability** – the share of time a system is up and usable, often written as "nines" (99.9%). Formula: MTBF / (MTBF + MTTR).
-   - **C) Reliability** – the probability that a system works without failure for a given period under stated conditions. Measured by MTBF or failure rate.
+   ![বামে 8 GB-এর একটি server বড় হয়ে 64 GB হয়েছে (vertical); ডানে load balancer-এর নিচে 8 GB-এর তিনটি server (horizontal)](images/cloud-computing-scale-up-vs-out-0021.svg)
+   *বামে একটি machine বড় হলো, ডানে machine-এর সংখ্যা বাড়ল।*
 
-   **Remember for the exam**
+   **Load balancer** হলো এমন ব্যবস্থা যা আসা request-গুলো কয়েকটি server-এর মধ্যে ভাগ করে দেয়।
 
-   | Term | Simple meaning | Typical measure or tool |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নের চাবি-কথা "increasing number of clients", অর্থাৎ চাপ **বাড়ছে**।
+   - ধাপ ২: "Ability to handle" মানে সেই বাড়তি চাপ সামলাতে পারা।
+   - ধাপ ৩: বাড়তি চাপ সামলানোর ক্ষমতার নাম **scalability**। এখানে কোনো যন্ত্র নষ্ট হওয়ার কথা নেই, তাই অন্য অপশনগুলো মেলে না।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Fault tolerance: কোনো অংশ নষ্ট হলেও কাজ চলতে থাকা।
+   - (B) Availability: মোট সময়ের কতটা অংশ system চালু ও ব্যবহারযোগ্য।
+   - (C) Reliability: নির্দিষ্ট সময় ধরে ভুল বা বিকল না হয়ে ঠিকমতো কাজ করা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | | Vertical (scale up) | Horizontal (scale out) |
    |---|---|---|
-   | Scalability | Handles more load by adding resources | Users, requests per second, horizontal/vertical scaling |
-   | Elasticity | Grows and shrinks automatically with demand | Auto Scaling groups (AWS), HPA (Kubernetes) |
-   | Availability | Fraction of time the system is up | 99.9% = about 8.76 hours down per year |
-   | Reliability | Works without failure over time | MTBF, failure rate λ |
-   | Fault tolerance | Continues working despite failures | Redundancy, RAID, failover |
-   | High availability (HA) | Designed to minimise downtime | Clustering, load balancing, no single point of failure |
-   | Resilience | Recovers quickly from failure | Self-healing, backups, disaster recovery |
-   | Durability | Data is not lost once saved | Amazon S3: 99.999999999% (11 nines) durability |
+   | কী করা হয় | একই machine-এ CPU, RAM বাড়ানো | নতুন machine যোগ |
+   | সীমা | hardware-এর সর্বোচ্চ মাপ | অনেক দূর বাড়ানো যায় |
+   | একটি machine নষ্ট হলে | পুরো service বন্ধ | বাকিগুলো কাজ চালায় |
 
-   | Point | Vertical scaling | Horizontal scaling |
-   |---|---|---|
-   | Also called | Scale up | Scale out |
-   | How | Bigger machine | More machines |
-   | Limit | Hardware ceiling | Practically unlimited |
-   | Downtime | Often needed | Usually none |
-   | Fault tolerance | Single point of failure | Better (other nodes keep serving) |
-   | Example | Upgrade a DB server from 32 GB to 128 GB RAM | Add 5 more web servers behind a load balancer |
-
-   - Scalability vs elasticity: scalability is the *capacity* to grow; elasticity is growing and shrinking *automatically* on demand.
-   - **CAP theorem:** a distributed system can fully guarantee only two of Consistency, Availability and Partition tolerance at the same time.
-   - Trap: "number of clients/users increases" points to scalability; "keeps running after a component fails" points to fault tolerance.
+   - **Elasticity:** চাপ অনুযায়ী resource **নিজে থেকে** বাড়া ও কমা।
+   - Availability = MTBF ÷ (MTBF + MTTR)। MTBF হলো দুবার নষ্ট হওয়ার মাঝের গড় সময়, MTTR হলো সারাতে লাগা গড় সময়।
+   - "Client / user বাড়ে" → scalability। "অংশ নষ্ট হলেও চলে" → fault tolerance।
 
    </blockquote>
    </details>
@@ -780,33 +1067,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) On-demand resources.** Cloud computing gives users computing resources (servers, storage, networks, software) over the internet whenever they need them, and they pay only for what they use.
+   **সঠিক উত্তর: (C) On-demand resources।** যখন দরকার, যতটুকু দরকার, ততটুকু computing সুবিধা internet দিয়ে দেয় cloud।
 
-   **Definition (NIST, SP 800-145):** Cloud computing is a model for enabling ubiquitous, convenient, **on-demand network access** to a **shared pool of configurable computing resources** (networks, servers, storage, applications and services) that can be rapidly provisioned and released with minimal management effort.
+   **আগে বেসিকটা বুঝি**
 
-   In simple words: instead of buying and running your own servers, you "rent" them from a provider (AWS, Microsoft Azure, Google Cloud) through the internet, take as much as you need, and give it back when you are done.
+   - **Resource:** computer-এর কাজে যা লাগে: server, storage, network, software।
+   - **On-demand:** চাওয়ামাত্র পাওয়া, আর কাজ শেষে ছেড়ে দেওয়া।
 
-   **Why the other options are wrong**
+   বাসার বিদ্যুতের কথা ভাবুন। আপনি generator কেনেন না। Switch চাপলে বিদ্যুৎ আসে, বন্ধ করলে থামে, মাস শেষে ব্যবহারের বিল আসে। Cloud-ও তাই, শুধু বিদ্যুতের জায়গায় computing।
 
-   - **A) Hardware only** – wrong. The cloud gives hardware (IaaS) but also platforms (PaaS) and ready software (SaaS).
-   - **B) Software only** – wrong for the same reason. SaaS (Gmail, Microsoft 365) is only one of the three service models.
-   - **D) Offline services** – the opposite of the truth. Cloud services are reached **over a network**, usually the internet. "Broad network access" is one of its essential characteristics.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **The 5 essential characteristics (NIST)**
+   - ধাপ ১: Cloud থেকে কী কী নেওয়া যায় দেখি। Virtual server (IaaS), app বানানোর platform (PaaS), তৈরি software (SaaS)।
+   - ধাপ ২: অর্থাৎ শুধু hardware-ও নয়, শুধু software-ও নয়। এতে A আর B বাদ।
+   - ধাপ ৩: সবগুলোর জন্য খাটে এমন কথা একটিই: চাওয়ামাত্র resource। NIST-এর সংজ্ঞাতেও cloud-কে বলা হয়েছে "**on-demand** network access to a shared pool of configurable computing resources"। তাই উত্তর C।
 
-   | Characteristic | Meaning in easy words |
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Hardware only: এটি cloud-এর একটি অংশমাত্র (IaaS)। "Only" শব্দটাই একে ভুল করে।
+   - (B) Software only: এটিও একটি অংশ (SaaS)। এখানেও সমস্যা "only"।
+   - (D) Offline services: cloud চলে network দিয়ে, তাই offline কথাটি উল্টো।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | NIST-এর 5 বৈশিষ্ট্য | সহজ মানে |
    |---|---|
-   | On-demand self-service | Get a server or storage yourself, any time, without calling the provider |
-   | Broad network access | Use it from anywhere over the network (laptop, phone) |
-   | Resource pooling | Provider's resources are shared by many customers (multi-tenancy) |
-   | Rapid elasticity | Scale up or down quickly as load changes |
-   | Measured service | Usage is metered; you pay as you go |
+   | On-demand self-service | কাউকে না বলে নিজেই নেওয়া যায় |
+   | Broad network access | phone, laptop সব থেকে network দিয়ে ব্যবহার |
+   | Resource pooling | এক ভাণ্ডার থেকে অনেক গ্রাহক |
+   | Rapid elasticity | দ্রুত বাড়ে, দ্রুত কমে |
+   | Measured service | ব্যবহার মাপা হয়, সেই অনুযায়ী বিল |
 
-   **Remember for the exam**
-
-   - Service models: **IaaS** (virtual machines, storage, networks; e.g. AWS EC2), **PaaS** (platform to build and run apps; e.g. Google App Engine), **SaaS** (ready software; e.g. Gmail, Salesforce).
-   - Deployment models: **public**, **private**, **community** and **hybrid** cloud.
-   - Key benefits: no big upfront hardware cost, pay-per-use, scalability, access from anywhere, automatic updates.
+   - Service model: IaaS, PaaS, SaaS। Deployment model: public, private, community, hybrid।
+   - "Only" থাকা অপশন দেখলে একটু সতর্ক হোন, বেশিরভাগ সময় সেটি ভুল হয়।
 
    </blockquote>
    </details>
@@ -825,22 +1118,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Microsoft 365.** Microsoft 365 is Software as a Service (SaaS): you use ready-made software (Word, Excel, Outlook, Teams) over the internet on a subscription.
+   **সঠিক উত্তর: (C) Microsoft 365।** এখানে Word, Excel, Outlook তৈরি অবস্থায় পাওয়া যায়, sign in করে সরাসরি ব্যবহার করা যায়।
 
-   **Why it is right:** In *SaaS* the provider runs everything – the servers, the operating system, the software, the updates and the security. The user just signs in through a browser or app and uses the software. Microsoft 365 works exactly like this, as do Gmail, Google Workspace, Salesforce, Zoom and Dropbox.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **A) Amazon EC2** – rents virtual servers; you install and manage the OS and apps yourself. This is **IaaS**.
-   - **B) Azure Virtual Machines** – also virtual servers you manage, so also **IaaS**.
-   - **D) Physical server hosting** – renting a real physical machine (bare-metal or dedicated hosting). It is not SaaS.
+   **SaaS** (Software as a Service) মানে তৈরি software internet দিয়ে ব্যবহার করা। Server কোথায়, update কে দেয়, এসব নিয়ে ভাবতে হয় না, সব provider করে।
 
-   **Remember for the exam:**
+   এর পাশে **IaaS** (Infrastructure as a Service) রাখুন। সেখানে পাওয়া যায় শুধু একটি virtual computer। Software নিজেকেই বসাতে হয়।
 
-   | Model | You manage | Examples |
-   |---|---|---|
-   | IaaS | OS, runtime, apps, data | AWS EC2, Azure VMs, Google Compute Engine |
-   | PaaS | Only your app code and data | Google App Engine, Heroku, AWS Elastic Beanstalk, Azure App Service |
-   | SaaS | Nothing except your data and usage | Microsoft 365, Gmail, Salesforce, Zoom, Dropbox |
+   পার্থক্যটা ধরার সহজ প্রশ্ন: **"Login করেই কি আসল কাজটা শুরু করা যায়?"** হ্যাঁ হলে SaaS।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Amazon EC2-তে login করলে পাবেন একটি খালি server। চিঠি লেখা যাবে না, আগে software বসাতে হবে। SaaS নয়।
+   - ধাপ ২: Azure Virtual Machines-ও একই জিনিস, শুধু কোম্পানি Microsoft। SaaS নয়।
+   - ধাপ ৩: Microsoft 365-এ login করেই Word-এ চিঠি লেখা যায়। এটিই **SaaS**।
+   - ধাপ ৪: Physical server hosting-এ আসল একটি server ভাড়া পাওয়া যায়, তৈরি software নয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Amazon EC2: ভাড়ার virtual server, তাই IaaS।
+   - (B) Azure Virtual Machines: এটিও IaaS। "Microsoft-এর জিনিস মানেই SaaS" ভাবলে ভুল হবে।
+   - (D) Physical server hosting: গোটা একটি আসল machine ভাড়া। এটি hosting service, SaaS নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Model | উদাহরণ |
+   |---|---|
+   | IaaS | Amazon EC2, Azure Virtual Machines, Google Compute Engine |
+   | PaaS | Google App Engine, Heroku, Azure App Service |
+   | SaaS | Microsoft 365, Gmail, Salesforce, Zoom, Dropbox |
+
+   - নামে "Virtual Machine" বা "Compute" থাকলে সাধারণত IaaS।
+   - SaaS-এ software update ও server-এর দেখাশোনা provider করে। নিজের data আর password সামলানো তবু আপনার দায়িত্ব।
 
    </blockquote>
    </details>
@@ -857,23 +1167,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) IaaS.** When you rent virtual machines, storage and networks but install and manage the operating system and applications yourself, the service model is Infrastructure as a Service (IaaS).
+   **সঠিক উত্তর: (c) IaaS।** Provider দেয় virtual server, storage আর network। OS ও application সামলান আপনি নিজে।
 
-   **Why it is right:** In *IaaS* the provider gives you the basic building blocks of a data centre – virtual servers, disks and networks – and looks after the physical hardware and the *virtualization* layer under them. Everything above that is your job: choosing and patching the operating system, installing middleware and runtimes, deploying your applications and protecting your data. It gives the most control of the three models, and it needs the most technical skill. Examples are AWS EC2, Azure Virtual Machines and Google Compute Engine.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(a) SaaS** – the provider manages everything, including the software; you only use it (e.g. Gmail).
-   - **(b) PaaS** – the provider also manages the OS and runtime; you only bring your application code (e.g. Heroku).
-   - **(d) DBaaS** – Database as a Service gives you a managed database (e.g. Amazon RDS), not general VMs where you manage the OS.
+   প্রশ্নের লাইনটি ছাপায় এলোমেলো হয়ে গেছে। ঠিকভাবে পড়লে দাঁড়ায়: "Virtual machine, storage ও network ভাড়া নেওয়া, আর OS ও application নিজে সামলানো, এটি কোন model?"
 
-   **Remember for the exam – who manages what:**
+   - **Virtual machine:** software দিয়ে বানানো computer, দূরের server-এর ভেতরে চলে।
+   - **OS** (operating system): computer চালানোর মূল software, যেমন Windows, Linux।
 
-   | Layer | On-premises | IaaS | PaaS | SaaS |
-   |---|---|---|---|---|
-   | Applications & data | You | You | You | Provider (data is yours) |
-   | Runtime & middleware | You | You | Provider | Provider |
-   | Operating system | You | You | Provider | Provider |
-   | Virtualization, servers, storage, network | You | Provider | Provider | Provider |
+   একটি app চালাতে কয়েকটি স্তর লাগে। Cloud model-গুলোর পার্থক্য শুধু একটাই: কোন স্তর পর্যন্ত provider সামলায়।
+
+   ![IaaS, PaaS ও SaaS-এ সাতটি স্তর; IaaS-এ উপরের চারটি (data, application, runtime, OS) গ্রাহকের, PaaS-এ উপরের দুটি, SaaS-এ শুধু data](images/cloud-computing-who-manages-layers-0024.svg)
+   *নীল ঘরগুলো আপনার দায়িত্ব। "Operating system" সারিটি দেখুন, শুধু IaaS-এ নীল।*
+
+   (**Runtime** হলো program চালানোর পরিবেশ, যেমন Java বা Python-এর।)
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: ভাড়া নেওয়া হচ্ছে VM, storage, network। এগুলো infrastructure, অর্থাৎ মূল কাঠামো।
+   - ধাপ ২: প্রশ্নে আছে "managing the **OS** and applications yourself"।
+   - ধাপ ৩: ছবিতে দেখুন, গ্রাহক OS সামলান শুধু **IaaS**-এ। তাই উত্তর (c)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) SaaS: application-ও provider সামলায়, আপনি শুধু ব্যবহার করেন। যেমন Gmail।
+   - (b) PaaS: OS ও runtime provider-এর, আপনি দেন নিজের app আর data। যেমন Google App Engine।
+   - (d) DBaaS: তৈরি database service, যেমন Amazon RDS। OS provider-ই দেখে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - "OS নিজে সামলাই" → **IaaS**। "শুধু code দিই" → **PaaS**। "শুধু ব্যবহার করি" → **SaaS**।
+   - নিয়ন্ত্রণ ও দায়িত্ব বেশি থেকে কম: IaaS > PaaS > SaaS।
+   - IaaS-এর উদাহরণ: AWS EC2, Azure Virtual Machines, Google Compute Engine।
 
    </blockquote>
    </details>
@@ -890,22 +1216,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) IaaS (printed as "laaS").** Infrastructure as a Service provides virtual machines, storage and networking resources on demand over the internet.
+   **সঠিক উত্তর: (c) laaS।** অর্থাৎ IaaS। Virtual machine, storage ও network হলো infrastructure, আর তা service হিসেবে দেয় Infrastructure as a Service।
 
-   **Why it is right:** IaaS is the bottom layer of the cloud stack. The provider owns the data centre and uses *virtualization* to offer computing power, disks and networks as rentable resources. You can start a new virtual server in minutes, use it for as long as you need and pay only for that time. You then install your own operating system and software on it.
+   **আগে বেসিকটা বুঝি**
 
-   ![Cloud service models drawn as a stack: IaaS (virtual machines, servers, storage, load balancers, network) at the bottom, PaaS (runtime, database, web server, development tools) in the middle, SaaS (CRM, email, virtual desktop) on top, used by cloud clients such as a web browser or mobile app](images/cloud-computing-service-model-layers.png)
-   *Figure: The three cloud service models as layers. Source: Wikimedia Commons.*
+   আগে ছাপার ভুল দুটি দেখে নিন। অপশন (c)-তে বড় হাতের **I**-এর জায়গায় ছোট হাতের **l** ছাপা হয়েছে, আসলে হবে **IaaS**। অপশন (d) "DanS" সম্ভবত **DBaaS** (Database as a Service)।
 
-   **Why the other options are wrong:**
-   - **(a) SaaS** – delivers finished software for end users, such as email or an office suite. You get no VMs to manage.
-   - **(b) PaaS** – gives developers a ready platform (runtime, database, tools) to build and deploy apps. The VMs underneath are hidden from you.
-   - **(d) "DanS"** (most likely DBaaS, Database as a Service) – gives a managed database only, not general VMs, storage and networks.
+   **Infrastructure** মানে মূল কাঠামো। একটি শহরে রাস্তা, বিদ্যুৎ, পানির লাইন হলো infrastructure, এর উপর ঘরবাড়ি ওঠে। Computing-এ সেই কাঠামো তিনটি:
 
-   **Remember for the exam:**
-   - IaaS examples: AWS EC2, Azure Virtual Machines, Google Compute Engine, DigitalOcean, OpenStack (to build a private IaaS cloud).
-   - IaaS users: system administrators, DevOps teams, network architects.
-   - IaaS = most control and most responsibility; SaaS = least control and least responsibility.
+   - **Virtual machine:** হিসাব করার computer
+   - **Storage:** data রাখার জায়গা
+   - **Networking:** এগুলোকে যুক্ত রাখার ব্যবস্থা
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে ঠিক এই তিনটিই আছে: virtual machines, storage, networking।
+   - ধাপ ২: "On demand" মানে চাওয়ামাত্র। কয়েক মিনিটে server চালু হবে, কাজ শেষে ছেড়ে দেবেন।
+   - ধাপ ৩: মূল কাঠামো চাওয়ামাত্র service হিসেবে পাওয়াই **Infrastructure as a Service**। তাই উত্তর (c)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) SaaS: দেয় তৈরি software, যেমন email। VM হাতে পান না।
+   - (b) PaaS: দেয় app বানানোর platform। নিচে VM থাকে, কিন্তু সেটি সামলায় provider।
+   - (d) DanS (DBaaS ধরলে): দেয় শুধু তৈরি database, পুরো VM, storage, network নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - VM + storage + network একসঙ্গে দেখলেই **IaaS**।
+   - উদাহরণ: AWS EC2, Azure Virtual Machines, Google Compute Engine, DigitalOcean।
+   - নিজের IaaS cloud বানানোর open-source software: **OpenStack**।
+   - IaaS বেশি ব্যবহার করেন system administrator, PaaS developer, SaaS সাধারণ user।
 
    </blockquote>
    </details>
@@ -922,23 +1262,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Infrastructure as a Service (IaaS).** IaaS provides virtual machines, storage and networking resources to users, who then run their own operating systems and applications on them.
+   **সঠিক উত্তর: (c) Infrastructure as a Service (IaaS)।** Virtual machine, storage আর network মিলেই computing-এর মূল কাঠামো, আর সেটি ভাড়া দেয় IaaS।
 
-   **Why it is right:** *Infrastructure* means the basic hardware of computing: processors, memory, disks and network links. In IaaS a cloud provider turns its physical hardware into virtual resources and rents them out on demand. You pay for what you use and manage everything above the virtual hardware yourself. It is like renting an empty flat: the building is provided, but you bring your own furniture.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(a) SaaS (Software as a Service)** – gives a complete, ready-to-use application, for example Gmail or Microsoft 365.
-   - **(b) PaaS (Platform as a Service)** – gives a platform or environment to develop and deploy applications, for example Google App Engine or Heroku.
-   - **(d) DBaaS (Database as a Service)** – gives a managed cloud database, for example Amazon RDS or Azure SQL Database.
+   চারটি অপশনেরই শেষে "as a Service" আছে। তাই শুধু **প্রথম শব্দটি** দেখলেই বোঝা যায় কী পাওয়া যাবে:
 
-   **Remember for the exam – one-line memory hook:**
+   - **Software** as a Service: তৈরি software
+   - **Platform** as a Service: app বানানো ও চালানোর পরিবেশ
+   - **Infrastructure** as a Service: computer-এর মূল কাঠামো, অর্থাৎ server, disk, network
+   - **Database** as a Service: তৈরি database
 
-   | Model | Think of it as | Example |
-   |---|---|---|
-   | IaaS | Renting the land and the empty building | AWS EC2 |
-   | PaaS | Renting a fully equipped kitchen to cook your own food | Heroku |
-   | SaaS | Ordering food at a restaurant | Gmail |
-   | DBaaS | Renting a ready, managed database | Amazon RDS |
+   IaaS অনেকটা খালি flat ভাড়া নেওয়ার মতো। ঘর, বিদ্যুৎ, পানি মালিক দেন। আসবাব কিনে সাজান আপনি।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   একটি কোম্পানি IaaS নিলে কী হয় দেখি:
+
+   - ধাপ ১: তারা 4টি CPU ও 16 GB RAM-এর একটি virtual machine (software দিয়ে বানানো computer) চাইল। Provider চালু করে দিল।
+   - ধাপ ২: 100 GB storage আর একটি network যোগ করল।
+   - ধাপ ৩: এখন নিজেরা Linux চালিয়ে তার উপর website-এর software বসাল।
+
+   ধাপ ১ ও ২-এ যা পাওয়া গেল, প্রশ্নে ঠিক সেই তিনটিই আছে। তাই উত্তর (c)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) SaaS: Gmail বা Microsoft 365-এর মতো সরাসরি ব্যবহারের software।
+   - (b) PaaS: Google App Engine-এর মতো, আপনি code দেন, server provider সামলায়।
+   - (d) DBaaS: Amazon RDS বা Azure SQL Database-এর মতো। Database পাবেন, কিন্তু ইচ্ছেমতো চালানোর VM নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | প্রশ্নে যা থাকবে | উত্তর |
+   |---|---|
+   | VM, storage, network | IaaS |
+   | App develop ও deploy করার পরিবেশ | PaaS |
+   | Browser-এ তৈরি software | SaaS |
+   | Managed database | DBaaS |
+
+   - NIST-এর মূল service model তিনটি: IaaS, PaaS, SaaS। DBaaS সেই তালিকার বাইরের একটি বিশেষ নাম।
 
    </blockquote>
    </details>
@@ -949,19 +1311,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: True.** Machine learning is offered as a cloud feature, usually called *Machine Learning as a Service (MLaaS)*.
+   **সঠিক উত্তর: True।** Cloud provider-রা machine learning-এর সব ব্যবস্থা service হিসেবে দেয়, তাই কথাটি সত্য ধরা হয়।
 
-   **Why it is right:** Training a machine learning model needs a lot of computing power, often expensive GPUs, plus large storage for data. Cloud providers offer all of this on demand, along with ready tools to prepare data, train, test and deploy models. A user can build an ML model without buying any hardware and pay only for the hours used. Providers also give ready-made AI services through simple APIs, such as image recognition, speech-to-text and translation.
+   **আগে বেসিকটা বুঝি**
 
-   Examples:
-   - **AWS** – Amazon SageMaker, Rekognition (image analysis)
-   - **Microsoft Azure** – Azure Machine Learning, Azure AI services
-   - **Google Cloud** – Vertex AI, Cloud Vision API
+   - **Machine learning (ML):** computer-কে নিয়ম লিখে না দিয়ে উদাহরণ থেকে শেখানো। যেমন হাজার হাজার spam email দেখিয়ে spam চিনতে শেখানো।
+   - **Model:** শেখা শেষে যা তৈরি হয়, যেটি নতুন email দেখে বলে দেয় spam কি না।
+   - **Training:** এই শেখানোর কাজ। এতে প্রচুর data আর শক্তিশালী computer লাগে।
 
-   **Remember for the exam:**
-   - MLaaS / AIaaS is usually counted under **PaaS** (platforms to build models) or **SaaS** (ready AI APIs).
-   - Why the cloud suits ML: elastic GPU power, cheap large storage, pay-per-use, managed tools.
-   - Related "as a Service" terms: DBaaS (databases), FaaS (serverless functions), DaaS (desktops), STaaS (storage).
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: ML-এর জন্য লাগে বড় storage আর GPU (একসঙ্গে অনেক হিসাব করার chip)। এগুলো কিনতে অনেক খরচ।
+   - ধাপ ২: Cloud-এ দুটিই ভাড়া পাওয়া যায়। Training চলার সময়টুকুর দাম দিলেই হয়।
+   - ধাপ ৩: Provider শুধু computer নয়, ML-এর তৈরি tool-ও দেয়: data সাজানো, training, পরীক্ষা, model চালু করা। এই service-এর নাম **MLaaS** (Machine Learning as a Service)।
+
+   তাই cloud-এ ML একটি সুবিধা বা feature হিসেবে পাওয়া যায়, উত্তর **True**।
+
+   **একটি পার্থক্য মনে রাখুন:** ML আর cloud কিন্তু এক জিনিস নয়। ML নিজের PC-তেও করা যায়, আর NIST-এর cloud-এর পাঁচটি মূল বৈশিষ্ট্যের মধ্যে ML নেই। প্রশ্নে "feature" বলতে cloud থেকে পাওয়া একটি service বোঝানো হয়েছে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - False: এটি ঠিক হতো যদি কোনো cloud-এ ML service না থাকত। বাস্তবে বড় provider সবারই আছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Cloud | ML service |
+   |---|---|
+   | AWS | Amazon SageMaker |
+   | Microsoft Azure | Azure Machine Learning |
+   | Google Cloud | Vertex AI |
+
+   - **MLaaS** = Machine Learning as a Service, **AIaaS** = AI as a Service।
+   - ML-এর জন্য cloud ভালো কারণ: ভাড়ার GPU, বড় storage, pay-as-you-go।
 
    </blockquote>
    </details>
@@ -978,21 +1359,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) PaaS.** Platform as a Service is one of the three standard services provided by the cloud, so it is the option directly related to cloud services.
+   **সঠিক উত্তর: (d) PaaS।** চারটি অপশনের মধ্যে cloud-এর দেওয়া service-এর নাম একটিই, আর সেটি PaaS।
 
-   **Why it is right:** The cloud provides its services in three models – IaaS, PaaS and SaaS. *PaaS* gives developers a ready platform (operating system, runtime, database, development tools) on which they build, test and deploy their own applications without managing servers. Examples are Google App Engine, Heroku and Azure App Service.
+   **আগে বেসিকটা বুঝি**
 
-   A note on this question: in the quiz bank it comes from, option (d) was "AaaS" and the expected answer was **Sourcing**, because using the cloud is a form of *outsourcing* IT – a company "sources" its computing from an outside provider instead of owning it. In this exam the printed option (d) is PaaS, which is literally a cloud service, so (d) is the safest answer.
+   Cloud provider-এর service তিন রকম:
 
-   **Why the other options are weaker:**
-   - **(a) Sourcing** – describes the *business decision* to get IT from an outside provider (cloud sourcing). It is related to the cloud, but it is not itself a service the cloud provides.
-   - **(b) Ownership** – the cloud is about *using* resources without owning them, so ownership is the opposite idea.
-   - **(c) Reliability** – a quality (attribute) you look for in a provider, measured in the SLA (Service Level Agreement), not a service.
+   - **IaaS:** server, storage, network ভাড়া
+   - **PaaS** (Platform as a Service): app বানানো ও চালানোর তৈরি পরিবেশ
+   - **SaaS:** তৈরি software
 
-   **Remember for the exam:**
-   - Three service models: IaaS, PaaS, SaaS. Four deployment models: public, private, hybrid, community.
-   - Cloud is an **outsourcing / sourcing** model and a **pay-as-you-go (utility)** model.
-   - SLA = the contract that states uptime, support and penalties.
+   PaaS একটু খুলে বলি। ধরুন আপনি একটি website-এর code লিখেছেন। চালাতে লাগবে server, operating system, database। PaaS-এ এগুলো আগে থেকেই সাজানো থাকে। আপনি শুধু code তুলে দেন, বাকিটা provider সামলায়। যেমন Google App Engine, Heroku।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে চাওয়া হয়েছে "**services provided** by cloud", অর্থাৎ cloud যা দেয়।
+   - ধাপ ২: প্রতিটি অপশনে ভাবুন, "provider-এর কাছ থেকে এটি কি service হিসেবে নেওয়া যায়?"
+   - ধাপ ৩: Sourcing একটি সিদ্ধান্ত, ownership মালিকানা, reliability একটি গুণ। নেওয়ার মতো service শুধু **PaaS**।
+
+   **একটু সতর্কতা:** কিছু MCQ সংকলনে এই প্রশ্নের (d) অপশনে PaaS-এর বদলে "AaaS" আছে, আর সেখানে উত্তর দেওয়া **Sourcing**। তাই পরীক্ষায় অপশনগুলো ভালো করে দেখবেন। PaaS থাকলে PaaS-ই সবচেয়ে সরাসরি উত্তর।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Sourcing: কোথা থেকে IT সুবিধা আনা হবে, সেই সিদ্ধান্ত। বাইরে থেকে আনলে outsourcing। Cloud-এর সঙ্গে সম্পর্ক আছে, কিন্তু নিজে service নয়।
+   - (b) Ownership: মালিকানা। Cloud-এ বরং মালিক না হয়েই ব্যবহার করা যায়।
+   - (c) Reliability: কতটা ভরসা করা যায়। এটি service-এর গুণ, service নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - নামের শেষে **aaS** (as a Service) থাকলে সেটি cloud service-এর নাম।
+   - PaaS মূলত **developer**-দের জন্য।
+   - **SLA** (Service Level Agreement) = provider-এর সঙ্গে চুক্তি, যেখানে service কতটা সময় চালু থাকবে, না থাকলে কী হবে, এসব লেখা থাকে।
 
    </blockquote>
    </details>
@@ -1009,24 +1406,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) IaaS.** Infrastructure as a Service is the service model that focuses on the hardware: it provides virtual servers, storage and networking.
+   **সঠিক উত্তর: (a) IaaS।** Server, disk, network-এর মতো hardware-এর সুবিধা নিয়ে কাজ করে IaaS।
 
-   **Why it is right:** IaaS is the lowest layer of cloud services. The provider owns the physical machines and uses virtualization to offer them as virtual hardware – CPU, memory, disks and network. Users rent this "hardware" and build everything else on top. Because it deals with raw computing resources, IaaS is the hardware-focused model.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(b) PaaS** – focuses on the *platform* for developers (runtime, middleware, tools). The hardware is hidden.
-   - **(c) SaaS** – focuses on finished *software* for end users.
-   - **(d) Both A and B** – wrong, because PaaS is about the development platform, not the hardware.
+   **Hardware** মানে computer-এর হাতে ধরা যায় এমন অংশ: CPU, RAM, disk, network-এর যন্ত্র। **Software** চলে এগুলোর উপর।
 
-   **Remember for the exam – focus of each model:**
+   Cloud-এর তিন service model-কে তিন তলার বাড়ি ভাবুন:
 
-   | Model | Focus | Main users |
+   | তলা | Model | মনোযোগ কিসে |
    |---|---|---|
-   | IaaS | Hardware / infrastructure | System admins, network architects |
-   | PaaS | Development platform | Software developers |
-   | SaaS | Ready software | End users |
+   | উপরের তলা | SaaS | তৈরি software |
+   | মাঝের তলা | PaaS | app বানানোর platform |
+   | নিচের তলা | IaaS | hardware-এর সুবিধা |
 
-   The models stack: SaaS is built on PaaS, and PaaS is built on IaaS.
+   Hardware থাকে সবার নিচে, তাই তার সবচেয়ে কাছের model-ও নিচের তলার।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নের চাবি-শব্দ "focuses on the **hardware**"।
+   - ধাপ ২: IaaS-এর "I" হলো Infrastructure, অর্থাৎ server, storage ও network-এর কাঠামো। এগুলোই hardware-এর কাজ।
+   - ধাপ ৩: তাই উত্তর (a)।
+
+   একটি সূক্ষ্ম কথা আছে। IaaS-এ আসল যন্ত্রটি আপনার হাতে আসে না। Provider সেটিকে **virtualization** (software দিয়ে ভাগ করার কৌশল) দিয়ে virtual hardware বানিয়ে দেয়। যন্ত্রের মালিক ও রক্ষক provider-ই থাকে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) PaaS: developer এখানে code নিয়ে ভাবেন। Hardware তাঁর চোখের আড়ালে থাকে।
+   - (c) SaaS: user শুধু software ব্যবহার করেন, যেমন Gmail। Hardware থেকে সবচেয়ে দূরে।
+   - (d) Both A and B: PaaS-এর মনোযোগ platform-এ, hardware-এ নয়। তাই দুটি একসঙ্গে বলা যায় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **I**aaS → hardware, **P**aaS → developer-এর platform, **S**aaS → user-এর software।
+   - IaaS ব্যবহারকারী: system administrator। PaaS: developer। SaaS: সাধারণ user।
+   - সবচেয়ে বেশি নিয়ন্ত্রণ (আর সবচেয়ে বেশি দায়িত্ব) IaaS-এ।
 
    </blockquote>
    </details>
@@ -1043,19 +1457,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) All of these.** SaaS, PaaS and IaaS are the three standard service models of cloud computing, so all of them are related to the cloud.
+   **সঠিক উত্তর: (D) All of these।** SaaS, PaaS ও IaaS তিনটিই cloud computing-এর মূল service model।
 
-   **Why it is right:** NIST, the US standards body, defines cloud computing with three service models:
-   - **SaaS (Software as a Service)** – ready software used over the internet. Example: Gmail, Microsoft 365.
-   - **PaaS (Platform as a Service)** – a platform to build and deploy your own applications. Example: Google App Engine, Heroku.
-   - **IaaS (Infrastructure as a Service)** – rented virtual machines, storage and networks. Example: AWS EC2.
+   **আগে বেসিকটা বুঝি**
 
-   Since each option is one of these models, the correct choice is "All of these".
+   Cloud computing মানে internet দিয়ে computing সুবিধা ভাড়া নেওয়া। কতটা তৈরি অবস্থায় নেবেন, তা নিয়েই তিনটি model। Pizza দিয়ে মনে রাখা যায়:
 
-   **Remember for the exam:**
-   - Order from most control to least: **IaaS → PaaS → SaaS**.
-   - Deployment models: **public** (shared, e.g. AWS), **private** (one organisation), **hybrid** (mix of public and private), **community** (shared by organisations with common needs).
-   - NIST's five characteristics: on-demand self-service, broad network access, resource pooling, rapid elasticity, measured service.
+   - **IaaS** (Infrastructure as a Service): রান্নাঘর ভাড়া নিলেন, pizza পুরোটা নিজে বানাবেন। Cloud-এ পান virtual server, storage, network। যেমন AWS EC2।
+   - **PaaS** (Platform as a Service): চুলা, হাঁড়ি, মশলা সব সাজানো, শুধু pizza-টা বানাবেন। Cloud-এ পান app চালানোর তৈরি পরিবেশ। যেমন Google App Engine।
+   - **SaaS** (Software as a Service): restaurant-এ বসে pizza খেলেন। Cloud-এ পান তৈরি software। যেমন Gmail।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: SaaS cloud-এর সঙ্গে যুক্ত? হ্যাঁ।
+   - ধাপ ২: PaaS? হ্যাঁ। IaaS? হ্যাঁ।
+   - ধাপ ৩: তিনটিই ঠিক, তাই "All of these"। NIST-এর সংজ্ঞাতেও cloud-এর service model হিসেবে এই তিনটিই আছে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) SaaS, (B) PaaS, (C) IaaS: প্রতিটিই সঠিক, কিন্তু একটি বাছলে বাকি দুটি বাদ পড়ে। প্রশ্নে "service(s) is/are" লেখা থাকাটাও ইঙ্গিত দেয় যে উত্তর একাধিক হতে পারে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Model | আপনি সামলান | Provider সামলায় |
+   |---|---|---|
+   | IaaS | OS, runtime, app, data | hardware, virtualization |
+   | PaaS | app, data | OS, runtime, hardware |
+   | SaaS | data ও ব্যবহারের setting | বাকি সব |
+
+   - Service model (কী পাওয়া যায়): IaaS, PaaS, SaaS।
+   - Deployment model (cloud-টি কার জন্য): **public** সবার জন্য, **private** এক প্রতিষ্ঠানের, **community** একই প্রয়োজনের কয়েক প্রতিষ্ঠানের, **hybrid** দুই বা বেশি cloud মিলিয়ে।
+   - এই দুই তালিকা গুলিয়ে ফেলাই সবচেয়ে সাধারণ ভুল।
 
    </blockquote>
    </details>
@@ -1072,26 +1504,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Azure.** Microsoft Azure is Microsoft's cloud computing platform, launched in 2010 (first named Windows Azure).
+   **সঠিক উত্তর: (A) Azure।** Microsoft-এর নিজস্ব cloud platform-এর নাম Microsoft Azure।
 
-   **Why it is right:** Azure offers IaaS (Azure Virtual Machines), PaaS (Azure App Service) and SaaS-style services, along with databases, AI tools and storage, from Microsoft data centres around the world.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **B) AWS** – Amazon Web Services, the cloud platform of Amazon (the market leader).
-   - **C) Cloudera** – a company that sells big-data software built around Apache Hadoop; not Microsoft's cloud.
-   - **D) OpenStack** – free, open-source software for building your own (often private) IaaS cloud; it is not owned by Microsoft.
+   **Cloud platform** হলো একটি কোম্পানির সাজানো cloud service-এর ভাণ্ডার। এক account দিয়ে server, storage, database, AI ইত্যাদি ভাড়া নেওয়া যায়। বড় কোম্পানিগুলোর প্রত্যেকের নিজের platform আছে, তাই পরীক্ষায় "কোনটি কার" জানতে চাওয়া হয়।
 
-   **Remember for the exam:**
+   **মনে রাখার সহজ উপায়**
 
-   | Cloud platform | Company |
+   - **Azure** শব্দের মানে আকাশি নীল। Cloud থাকে নীল আকাশে, তাই নামটি মনে রাখা সহজ।
+   - Azure বাণিজ্যিকভাবে চালু হয় 2010 সালের ফেব্রুয়ারিতে, তখন নাম ছিল **Windows Azure**। Windows কার? Microsoft-এর। 2014 সালে নাম হয় **Microsoft Azure**।
+   - **AWS**-এর A হলো **Amazon** (Amazon Web Services)। A দিয়ে শুরু দুটি নাম, তাই গুলিয়ে ফেলবেন না।
+
+   Azure-এ virtual machine (IaaS), app চালানোর platform (PaaS) এবং তৈরি software (SaaS), তিন ধরনের service-ই আছে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) AWS: Amazon-এর cloud platform।
+   - (C) cloudera: একটি আলাদা কোম্পানি, নামের শুরুতে "cloud" থাকলেও Microsoft-এর নয়। এটি Apache Hadoop-ভিত্তিক big data (বিশাল পরিমাণ data) নিয়ে কাজের software-এর জন্য পরিচিত।
+   - (D) Openstack: cloud বানানোর open-source software। 2010 সালে Rackspace ও NASA মিলে শুরু করে। এটি দিয়ে প্রতিষ্ঠান নিজের IaaS cloud গড়তে পারে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Cloud platform | কোম্পানি |
    |---|---|
    | Azure | Microsoft |
    | AWS | Amazon |
-   | Google Cloud Platform (GCP) | Google |
+   | Google Cloud | Google |
    | IBM Cloud | IBM |
    | Oracle Cloud Infrastructure (OCI) | Oracle |
    | Alibaba Cloud | Alibaba |
-   | OpenStack | Open source (OpenInfra Foundation) |
+
+   - Azure-এর virtual server: Azure Virtual Machines। AWS-এর: EC2। Google-এর: Compute Engine।
+   - **OneDrive** Microsoft-এর file রাখার service, পুরো cloud platform নয়।
 
    </blockquote>
    </details>
@@ -1110,34 +1555,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Container orchestration.** Kubernetes is an open-source system that automatically deploys, scales and manages containerized applications across a group of machines.
+   **সঠিক উত্তর: (C) Container orchestration।** অনেক container কোথায় চলবে, কয়টি চলবে, নষ্ট হলে কী হবে, এসব নিজে থেকে সামলায় Kubernetes।
 
-   **Why it is right:** A *container* (for example a Docker container) packs an application with everything it needs to run. One container is easy to handle, but a real system may have hundreds or thousands spread over many servers. *Container orchestration* means managing all of them automatically. Kubernetes (often written **K8s**) does this:
-   - **Scheduling** – decides which machine runs each container.
-   - **Scaling** – adds or removes copies when load changes.
-   - **Self-healing** – restarts or replaces failed containers.
-   - **Load balancing** – spreads traffic across the copies.
-   - **Rollouts and rollbacks** – updates apps step by step and can undo a bad update.
+   **আগে বেসিকটা বুঝি**
 
-   Kubernetes was created by Google and is now maintained by the Cloud Native Computing Foundation (CNCF).
+   - **Container:** একটি app আর তার চলার জন্য দরকারি সব কিছু একসঙ্গে ভরা package। জাহাজের container-এর মতো, যেখানেই নামান ভেতরের জিনিস একই থাকে।
+   - **Orchestration:** শব্দটি এসেছে orchestra (বাদক দল) থেকে। সেখানে একজন পরিচালক ঠিক করেন কে কখন বাজাবে। এখানে বাদক হলো container, পরিচালক Kubernetes।
 
-   **Why the other options are wrong:**
-   - **A) Database normalization** – organising database tables to reduce repeated data (1NF, 2NF, 3NF).
-   - **B) Source code compilation** – done by compilers such as GCC or javac.
-   - **D) Network encryption** – done by protocols such as TLS or IPsec.
+   একটি container হাতে চালানো সহজ। কিন্তু 50টি server-এ 1000টি container থাকলে হাতে সামলানো প্রায় অসম্ভব।
 
-   **Remember for the exam – Kubernetes terms:**
+   ![Kubernetes-এর নির্দেশ: সব সময় 3টি copy চাই; Node 2-এর copy নষ্ট হওয়ায় Node 4-এ নতুন copy চালু হয়েছে](images/cloud-computing-kubernetes-self-healing-0032.svg)
+   *লাল ও নীল ঘর দেখুন: একটি copy নষ্ট হতেই অন্য জায়গায় নতুনটি চালু। (**Node** মানে যে machine-এ container চলে।)*
 
-   | Term | Meaning |
-   |---|---|
-   | Pod | Smallest deployable unit; one or more containers sharing network and storage |
-   | Node | A worker machine (physical or virtual) that runs pods |
-   | Cluster | A set of nodes managed together |
-   | Control plane | The "brain": API server, scheduler, controller manager, etcd |
-   | kubelet | Agent on each node that runs the pods |
-   | kubectl | Command-line tool to talk to the cluster |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Docker builds and runs containers; Kubernetes orchestrates them. Other orchestrators: Docker Swarm, Apache Mesos.
+   ছবির ঘটনাটি ধরি:
+
+   - ধাপ ১: আপনি শুধু জানালেন, "app-এর 3টি copy সব সময় চাই"।
+   - ধাপ ২: Kubernetes নিজে ঠিক করল কোন copy কোন node-এ চলবে।
+   - ধাপ ৩: Node 2-এর copy নষ্ট হলো, থাকল 2টি। চাওয়া ছিল 3টি, তাই সে আরও 1টি চালু করল।
+
+   Container-দের এভাবে পরিচালনা করাই **container orchestration**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Database normalization: table এমনভাবে সাজানো যাতে একই data বারবার না থাকে।
+   - (B) Source code compilation: code-কে machine-এর ভাষায় বদলানো। এটি compiler-এর কাজ, যেমন GCC।
+   - (D) Network encryption: network-এ যাওয়া data সংকেতে বদলানো। এটি TLS, IPsec-এর মতো protocol-এর কাজ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **K8s** = Kubernetes: K আর s-এর মাঝে 8টি অক্ষর।
+   - Google 2014 সালে open source করে। এখন দেখাশোনা করে **CNCF** (Cloud Native Computing Foundation)।
+   - **Pod:** Kubernetes-এ চালানোর সবচেয়ে ছোট একক, এক বা একাধিক container থাকে।
+   - **Cluster:** অনেক node-এর দল। **Control plane:** cluster-এর পরিচালক অংশ।
+   - Docker container বানায় ও চালায়, Kubernetes অনেক container **পরিচালনা** করে।
 
    </blockquote>
    </details>
@@ -1154,27 +1606,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Virtual machine manager.** A hypervisor is the software (or firmware) that creates, runs and manages virtual machines. It is also called a *Virtual Machine Monitor (VMM)*.
+   **সঠিক উত্তর: (b) Virtual machine manager।** Virtual machine বানানো, চালানো ও সামলানোর software-ই hypervisor।
 
-   **Why it is right:** A *virtual machine (VM)* is a software computer with its own operating system and apps. The hypervisor sits between the real hardware and these VMs. It shares the host's CPU, memory, storage and network among the VMs and keeps each VM isolated, so a crash in one VM does not affect the others. This lets one physical server run many operating systems at the same time, which is the base of cloud computing.
+   **আগে বেসিকটা বুঝি**
 
-   ![Type 1 bare-metal hypervisor running directly on hardware with VMs on top, next to Type 2 hosted hypervisor running on a host operating system](images/cloud-computing-hypervisor-types.webp)
-   *Figure: Type 1 (bare-metal) and Type 2 (hosted) hypervisors. Source: GeeksforGeeks.*
+   **Virtual machine (VM)** মানে software দিয়ে বানানো computer। এটি আসল computer-এর মতোই আচরণ করে: নিজের operating system আছে, নিজের app চলে। কিন্তু আলাদা যন্ত্র নেই, সেটি থাকে একটি আসল computer-এর ভেতরে।
 
-   **Why the other options are wrong:**
-   - **(a) Database engine** – software that stores and queries data, such as MySQL or Oracle.
-   - **(c) Web browser** – software for viewing web pages, such as Chrome.
-   - **(d) Network cable** – a physical wire such as Cat6 or fibre, not software.
+   এখন প্রশ্ন হলো, একটি আসল computer-এ তিনটি VM চললে CPU, RAM কে কতটা পাবে? এই ভাগাভাগির ব্যবস্থাপকই **hypervisor**। হোস্টেলের তত্ত্বাবধায়কের মতো: কে কোন ঘর পাবে ঠিক করেন, আর একজনের ঘরে অন্যজন যেন না ঢোকে তা দেখেন।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Type | Runs on | Speed | Examples |
-   |---|---|---|---|
-   | Type 1 (bare-metal / native) | Directly on hardware | Faster; used in data centres and clouds | VMware ESXi, Microsoft Hyper-V, Xen, KVM |
-   | Type 2 (hosted) | On top of a host OS | Slower; used for testing and personal use | Oracle VirtualBox, VMware Workstation, Parallels |
+   ধরুন একটি server-এ 32 GB RAM আছে। Hypervisor যা করে:
 
-   - The OS inside a VM is the **guest OS**; the machine running the hypervisor is the **host**.
-   - Containers share the host OS kernel, so they are lighter than VMs and need no hypervisor.
+   - ধাপ ১: **বানায়:** তিনটি VM তৈরি করে। যেমন 8 GB-র Windows, 8 GB-র Linux, আরেকটি 8 GB-র Linux।
+   - ধাপ ২: **ভাগ করে:** মোট 8 + 8 + 8 = 24 GB দিল। বাকি 8 GB থাকল নিজের কাজ বা নতুন VM-এর জন্য।
+   - ধাপ ৩: **আলাদা রাখে:** একটি VM বিকল হলেও অন্য দুটি চলতে থাকে।
+
+   VM সামলানোর এই সব কাজ মিলিয়ে নাম **virtual machine manager**। তাই উত্তর (b)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Database engine: data রাখা ও খোঁজার software, যেমন MySQL-এর ভেতরের মূল অংশ।
+   - (c) Web browser: website দেখার software, যেমন Chrome।
+   - (d) Network cable: computer যুক্ত করার তার। এটি software-ই নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Type | কোথায় বসে | উদাহরণ |
+   |---|---|---|
+   | Type 1 (bare-metal) | সরাসরি hardware-এর উপর | VMware ESXi, Hyper-V, Xen |
+   | Type 2 (hosted) | সাধারণ OS-এর উপর | VirtualBox, VMware Workstation |
+
+   - আরেক নাম **VMM** (Virtual Machine Monitor)।
+   - VM-এর ভেতরের OS = **guest OS**। আসল machine = **host**।
+   - Container (যেমন Docker) host-এর kernel ভাগ করে, তাই প্রতিটির জন্য আলাদা OS লাগে না।
 
    </blockquote>
    </details>
@@ -1191,33 +1656,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Docker is a container platform, and Docker Hub is a cloud repository for Docker images.** Docker builds and runs containers; Docker Hub is the online place where Docker images are stored and shared.
+   **সঠিক উত্তর: (a) Docker is a container platform, and Docker Hub is a cloud repository for Docker images।** Docker দিয়ে container বানানো ও চালানো হয়, আর Docker Hub-এ image জমা রাখা ও share করা হয়।
 
-   **Docker** is an open-source platform for *containerization*. A *container* is a small, isolated package that holds an application together with everything it needs to run (libraries, settings, runtime). Because the package carries its own dependencies, the app runs the same way on a laptop, a test server or the cloud. A container is started from an *image*, which is a read-only template. Images are built from a text file called a *Dockerfile*.
+   **আগে বেসিকটা বুঝি**
 
-   **Docker Hub** is a cloud-based *registry* (a storage and sharing service) for Docker images. Developers **push** (upload) their images to it, and others **pull** (download) them to run. It has public repositories (anyone can see them), private repositories (only allowed users) and *official images* such as `nginx`, `mysql` and `ubuntu` that serve as trusted base images.
+   একটি পরিচিত সমস্যা দিয়ে শুরু করি। App আপনার PC-তে চলে, কিন্তু বন্ধুর PC-তে চলে না, কারণ তাঁর কাছে একই library বা version নেই। সমাধান হলো app-এর সঙ্গে দরকারি সব কিছু একটি package-এ ভরে দেওয়া। চারটি শব্দ শিখলেই ব্যাপারটা পরিষ্কার হবে:
 
-   ![Docker workflow: a Dockerfile is built into an image, the image is pushed to the Docker Hub registry, then pulled on another machine and run as a container](images/cloud-computing-docker-hub-build-push-pull.webp)
-   *Figure: Build, push, pull and run with Docker Hub. Source: GeeksforGeeks.*
+   - **Dockerfile:** package কীভাবে বানাতে হবে, তার নির্দেশ লেখা file। যেন রান্নার recipe।
+   - **Image:** সেই নির্দেশ থেকে তৈরি package। এটি আর বদলানো যায় না। যেন প্যাকেট করা খাবার।
+   - **Container:** image চালু করলে যা চলে। যেন প্যাকেট খুলে পরিবেশন করা খাবার।
+   - **Repository:** image জমা রাখার জায়গা। যেন দোকানের তাক।
 
-   **Why the other options are wrong:**
-   - (b) Docker is not a virtual machine; containers share the host OS kernel. Docker Hub stores images, not database tables.
-   - (c) Docker is not a programming language and Docker Hub is not a code editor.
-   - (d) Docker is not a firewall and Docker Hub is not a security tool.
+   ![Dockerfile থেকে build করে image; push করে Docker Hub-এ; অন্য machine-এ pull করে আবার image; run করলে container](images/cloud-computing-docker-build-push-pull-run-0034.svg)
+   *তীর ধরে এগোন: build, push, pull, run।*
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Term | Meaning |
+   - ধাপ ১: Docker কী? এটি container বানায় ও চালায়, তাই **container platform**। চারটি অপশনের মধ্যে এটি শুধু (a)-তে আছে।
+   - ধাপ ২: Docker Hub কী? ছবিতে দেখুন, image **push** (upload) করে এখানে রাখা হয়, অন্যরা **pull** (download) করে নেন। এটি internet-এ থাকা repository।
+   - ধাপ ৩: দুটি অংশই মিলল, তাই উত্তর (a)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Virtual machine-এ আলাদা পুরো operating system থাকে। Container host-এর kernel (OS-এর মূল অংশ) ভাগ করে নেয়, তাই Docker VM software নয়। Docker Hub-ও database নয়।
+   - (c) Docker দিয়ে program **লেখা** হয় না, তৈরি program **চালানো** হয়। Docker Hub code editor-ও নয়।
+   - (d) Firewall network-এর traffic আটকায়। Docker-এর কাজ তা নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Command | কাজ |
    |---|---|
-   | Dockerfile | text file of instructions to build an image |
-   | Image | read-only template of an app |
-   | Container | running instance of an image |
-   | Docker Hub | default public registry for images |
-   | `docker build` / `push` / `pull` / `run` | build image / upload / download / start container |
-   | Docker Compose | runs multi-container apps from a YAML file |
-   | Kubernetes | orchestrates (manages) many containers across machines |
+   | `docker build` | Dockerfile থেকে image বানানো |
+   | `docker push` | image Docker Hub-এ পাঠানো |
+   | `docker pull` | Docker Hub থেকে image আনা |
+   | `docker run` | image থেকে container চালু করা |
 
-   - Containers share the host OS kernel, so they are lighter and start faster than virtual machines.
+   - Container VM-এর চেয়ে হালকা এবং দ্রুত চালু হয়।
+   - কোন registry তা বলে না দিলে Docker নিজে থেকেই Docker Hub-এ image খোঁজে।
 
    </blockquote>
    </details>
@@ -1234,28 +1709,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) VMware.** VMware is a virtualization software company; its products let one physical computer run many virtual machines.
+   **সঠিক উত্তর: (A) VMware।** এক computer-এর ভেতরে অনেক virtual computer চালানোর software বানায় VMware।
 
-   *Virtualization* means creating a software-based (virtual) version of a computer, so one physical machine can run several *virtual machines* (VMs). Each VM has its own operating system and apps. The software layer that creates and manages VMs is called a *hypervisor*. VMware makes hypervisors of both kinds. **VMware ESXi** is a Type 1 hypervisor that runs on servers, and **VMware Workstation** is a Type 2 hypervisor that runs on a desktop. VMware is built on *full virtualization*, where the guest OS runs unchanged. That is why VMware is the standard answer to "virtualization software".
+   **আগে বেসিকটা বুঝি**
 
-   ![Type 1 bare-metal hypervisor running directly on hardware compared with Type 2 hosted hypervisor running on top of a host operating system](images/cloud-computing-hypervisor-types.webp)
-   *Figure: Type 1 vs Type 2 hypervisor. Source: GeeksforGeeks.*
+   **Virtualization** মানে software দিয়ে একটি আসল computer-কে একাধিক computer-এর মতো ব্যবহার করা। যেমন আপনার PC-তে Windows আছে, কিন্তু Linux শিখতে চান। নতুন PC না কিনে virtualization software-এর একটি জানালার ভেতরেই Linux চালাতে পারেন।
 
-   **Why the other options are wrong:**
-   - B) Oracle DBMS is database management software, not a virtualization tool.
-   - C) Windows XP is a desktop operating system.
-   - D) Linux is an operating system. It can host virtualization tools such as KVM, but Linux itself is not virtualization software.
+   ভেতরের ওই computer-কে বলে **virtual machine (VM)**। যে software VM বানায় ও চালায়, সেটি **hypervisor**।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Hypervisor type | Runs on | Examples |
+   - ধাপ ১: এমন নাম খুঁজছি যার মূল কাজই VM বানানো ও চালানো।
+   - ধাপ ২: **VMware** নামের মধ্যেই আছে **VM** (virtual machine)। এর দুটি পরিচিত product: **ESXi**, যা server-এ সরাসরি hardware-এর উপর চলে, আর **VMware Workstation**, যা সাধারণ PC-তে Windows বা Linux-এর উপর চলে।
+   - ধাপ ৩: বাকি তিনটির মূল কাজ অন্য। তাই উত্তর (A)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) Oracle DBMS: database সামলানোর software। সাবধান, Oracle কোম্পানির virtualization software-ও আছে, তার নাম **VirtualBox**। কিন্তু অপশনে আছে DBMS।
+   - (C) Windows XP: একটি operating system। এটি VM-এর ভেতরে চলতে পারে, কিন্তু VM বানানোর software নয়।
+   - (D) Linux: এটিও operating system। এর kernel-এ **KVM** নামের virtualization সুবিধা আছে, তবু Linux বলতে virtualization software বোঝায় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Virtualization software | কার | Type |
    |---|---|---|
-   | Type 1 (bare-metal / native) | directly on hardware | VMware ESXi, Microsoft Hyper-V, Citrix XenServer, KVM |
-   | Type 2 (hosted) | on top of a host OS | VMware Workstation, Oracle VirtualBox, VMware Fusion, Parallels |
+   | ESXi | VMware | Type 1, সরাসরি hardware-এ |
+   | Hyper-V | Microsoft | Type 1 |
+   | Workstation | VMware | Type 2, OS-এর উপর |
+   | VirtualBox | Oracle | Type 2 |
 
-   - Hypervisor = Virtual Machine Monitor (VMM).
-   - Type 1 is faster and more secure; it is used in data centers and cloud servers.
-   - Containers (Docker) are lighter than VMs because they share the host OS kernel.
+   - Virtualization-এর লাভ: এক server-এ অনেক কাজ, hardware-এর কম অপচয়, এক VM-এর সমস্যা অন্যটিতে ছড়ায় না।
+   - Cloud computing-এর ভিত্তি এই virtualization।
 
    </blockquote>
    </details>
@@ -1272,41 +1756,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) Bare-metal hypervisor.** A Type 1 hypervisor is installed directly on the physical hardware ("bare metal"), with no host operating system underneath. That is why it is called a bare-metal or native hypervisor.
+   **সঠিক উত্তর: (D) Bare-metal hypervisor।** Type 1 hypervisor সরাসরি hardware-এর উপর বসে, মাঝখানে কোনো operating system থাকে না।
 
-   A *hypervisor*, also called a **VMM (Virtual Machine Monitor)**, is software that creates and runs *virtual machines (VMs)*. A VM is a software copy of a whole computer with its own operating system (the *guest OS*). The hypervisor divides the real CPU, memory, disk and network among the VMs and keeps them isolated from each other. The split into Type 1 and Type 2 comes from Robert P. Goldberg's 1973 thesis on virtual computer systems.
+   **আগে বেসিকটা বুঝি**
 
-   - **Type 1 (bare-metal / native):** the hypervisor itself sits on the hardware and acts like a small operating system. Fast, secure and efficient, so it is used in data centres and clouds. Examples: VMware ESXi, Microsoft Hyper-V, Citrix/Xen Server (Xen), KVM (built into the Linux kernel), Oracle VM Server, Nutanix AHV. AWS EC2 runs on Nitro, which is based on KVM.
-   - **Type 2 (hosted):** the hypervisor runs as an ordinary application on top of a normal host OS such as Windows, macOS or Linux. Easy to install, good for testing and learning, but slower because every request passes through the host OS. Examples: Oracle VirtualBox, VMware Workstation, VMware Fusion, Parallels Desktop, QEMU (pure emulation mode).
+   - **Hypervisor:** যে software একটি আসল computer-এ কয়েকটি **virtual machine** (VM, software দিয়ে বানানো computer) চালায়।
+   - **Host OS:** আসল computer-এ বসানো সাধারণ operating system, যেমন Windows।
+   - **Guest OS:** VM-এর ভেতরের operating system।
+   - **Bare metal:** metal মানে ধাতু, এখানে hardware। Bare মানে খালি। অর্থাৎ যে hardware-এ এখনো কোনো OS বসানো নেই।
 
-   Analogy: a Type 1 hypervisor is like a building owner who rents flats directly; a Type 2 hypervisor is like a tenant who sublets rooms, so every request goes through the main tenant first.
+   Hypervisor কিসের উপর বসে, সেটা দেখেই type ঠিক হয়:
 
-   ![Two stacks side by side: Type 1 bare-metal virtualization with apps and guest OSes on a hypervisor directly on hardware, and Type 2 hosted virtualization with an extra host operating system layer between the hypervisor and the hardware](images/cloud-computing-hypervisor-types.webp)
-   *Notice the extra "Operating System" layer in Type 2; Type 1 has none, which is why it is faster.*
-   *Image: GeeksforGeeks*
+   ![Type 1-এ hardware-এর ঠিক উপরে hypervisor, তার উপর VM; Type 2-তে hardware ও hypervisor-এর মাঝখানে host OS](images/cloud-computing-hypervisor-type1-vs-type2-0036.svg)
+   *কমলা ঘরটি দেখুন: Host OS আছে শুধু Type 2-তে।*
 
-   Why the other options are wrong:
-   - **A) Nested hypervisor** – *nested virtualization* means running a hypervisor *inside* a virtual machine (a VM inside a VM). Useful for labs and testing, but it is a setup, not another name for Type 1.
-   - **B) Process virtual machine** – a VM that runs a single program or process, not a whole OS, for example the Java Virtual Machine (JVM) or .NET CLR. It gives platform independence, and it ends when the program ends. A hypervisor creates *system* virtual machines instead.
-   - **C) Hosted hypervisor** – that is the other name for **Type 2**, which runs on top of a host OS.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: ছবির বাম দিকে Type 1। Hypervisor-এর ঠিক নিচেই hardware।
+   - ধাপ ২: খালি hardware-এর উপর সরাসরি বসে বলেই নাম **bare-metal**। আরেক নাম **native** hypervisor।
+   - ধাপ ৩: মাঝে বাড়তি স্তর নেই, তাই এটি সাধারণত বেশি দ্রুত। এজন্য data center ও cloud-এ Type 1 ব্যবহার হয়।
 
-   | Point | Type 1 | Type 2 |
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Nested hypervisor: VM-এর ভেতরে আবার hypervisor চালানো। এটি ব্যবহারের একটি ধরন, Type 1-এর নাম নয়।
+   - (B) Process virtual machine: শুধু একটি program চালানোর virtual পরিবেশ, যেমন **JVM** (Java Virtual Machine)। এতে পুরো OS থাকে না।
+   - (C) Hosted hypervisor: এটি **Type 2**-এর নাম, কারণ সে host OS-এর উপর থাকে। সবচেয়ে বেশি ভুল হয় এখানেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | | Type 1 | Type 2 |
    |---|---|---|
-   | Other names | Bare-metal, native | Hosted |
-   | Runs on | Directly on hardware | On a host operating system |
-   | Performance | High (less overhead) | Lower (extra OS layer) |
-   | Security | Stronger (smaller attack surface) | Weaker (host OS can be attacked) |
-   | Typical use | Servers, data centres, cloud | Desktops, developers, students |
-   | Examples | VMware ESXi, Hyper-V, Xen, KVM | VirtualBox, VMware Workstation, Parallels |
+   | অন্য নাম | bare-metal, native | hosted |
+   | কিসের উপর | hardware | host OS |
+   | কোথায় ব্যবহার | server, cloud | নিজের PC, শেখা, test |
+   | উদাহরণ | VMware ESXi, Hyper-V, Xen | VirtualBox, VMware Workstation |
 
-   - **Full virtualization** – guest OS runs unchanged; the hypervisor fully simulates hardware.
-   - **Paravirtualization** – guest OS is modified to talk to the hypervisor directly (classic Xen); faster.
-   - **Hardware-assisted virtualization** – CPU features help the hypervisor: **Intel VT-x** and **AMD-V**.
-   - **Containers** (Docker) are *OS-level virtualization*: they share the host kernel and do not need a hypervisor, so they are lighter than VMs.
-   - KVM turns Linux itself into a Type 1 hypervisor; some books still list it as Type 2, but the accepted answer is Type 1.
-   - Hyper-V is Type 1 even when enabled on Windows, because it slides underneath the Windows OS.
+   - Type **1** মানে hardware থেকে **1** ধাপ উপরে, Type **2** মানে **2** ধাপ উপরে।
+   - **KVM** Linux kernel-কেই hypervisor বানিয়ে ফেলে, তাই একে সাধারণত Type 1 ধরা হয়।
+   - এই দুই ভাগের ধারণা দেন Robert P. Goldberg, 1973 সালে।
 
    </blockquote>
    </details>
@@ -1323,53 +1810,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Kubernetes.** Kubernetes (K8s) is an open-source container orchestrator: it automatically deploys, scales, heals and load-balances containers across a cluster of machines.
+   **সঠিক উত্তর: (B) Kubernetes।** অনেক server-এ ছড়ানো অনেক container একসঙ্গে পরিচালনা করে Kubernetes।
 
-   A *container* (for example a Docker container) packs an application with all its libraries so it runs the same on any machine. One container is easy to run by hand. But a real banking system may have hundreds of microservices and thousands of containers on many servers. *Container orchestration* means managing all of them automatically: deciding where each container runs, restarting failed ones, adding copies when traffic grows, and updating them without downtime.
+   **আগে বেসিকটা বুঝি**
 
-   Kubernetes was designed at **Google** (based on its internal system **Borg**), released in **2014**, and donated to the **CNCF (Cloud Native Computing Foundation)**, where it was the first project to graduate (2018). The name is Greek for "helmsman" or "pilot", which is why its logo is a ship's wheel. "K8s" means K + 8 letters + s. It is written in Go.
+   **Container** হলো app আর তার দরকারি সব কিছু ভরা একটি package। একটি বড় bank-এর system-এ login, balance, transfer, এমন প্রতিটি কাজের আলাদা container থাকতে পারে, আর প্রতিটির কয়েকটি করে copy।
 
-   What Kubernetes does:
-   - **Scheduling** – places each Pod on a suitable node.
-   - **Self-healing** – restarts or replaces failed containers.
-   - **Horizontal scaling** – adds or removes copies (manually or with the Horizontal Pod Autoscaler).
-   - **Service discovery and load balancing** – gives a stable address and spreads traffic.
-   - **Rolling updates and rollbacks** – updates step by step and can undo a bad release.
-   - **Secret and configuration management** – stores passwords and settings (Secrets, ConfigMaps).
+   ধরুন 20 রকম কাজের 5টি করে copy। মোট 20 × 5 = 100টি container। এগুলোর জন্য কাউকে সারাক্ষণ দেখতে হবে: কোনটি কোন server-এ চলবে, কোনটি থেমে গেল, কখন copy বাড়াতে হবে। যে software নিজে থেকে এসব করে, সেটিই **container orchestrator**।
 
-   Why the other options are wrong:
-   - **A) Prometheus** – an open-source **monitoring and alerting** tool (also a CNCF graduated project). It collects metrics as time series and is often paired with Grafana dashboards. It watches containers; it does not run them.
-   - **C) Jenkins** – an automation server for **CI/CD**: builds, tests and deploys code automatically.
-   - **D) Terraform** – an **Infrastructure as Code (IaC)** tool by HashiCorp. You write `.tf` files in HCL to create cloud resources such as VMs, networks and even Kubernetes clusters, but it does not orchestrate containers at run time.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   চারটি নামের কাজ পাশাপাশি রাখি:
 
-   | Kubernetes term | Meaning |
+   | Tool | একবাক্যে কাজ |
    |---|---|
-   | Pod | Smallest deployable unit; one or more containers sharing network and storage |
-   | Node | A worker machine (physical or VM) that runs Pods |
-   | Cluster | A set of nodes managed together |
-   | Control plane | The "brain": kube-apiserver, etcd (key-value store), kube-scheduler, controller-manager |
-   | kubelet | Agent on each node that makes sure Pods are running |
-   | kube-proxy | Handles networking rules on each node |
-   | Deployment | Describes the desired state (for example 3 replicas) and manages rolling updates |
-   | ReplicaSet | Keeps the required number of Pod copies running |
-   | Service | Stable network address and load balancer for a group of Pods |
-   | Namespace | Virtual cluster for separating teams or projects |
-   | kubectl | Command-line tool to control Kubernetes |
-   | Helm | Package manager for Kubernetes ("charts") |
+   | Prometheus | system-এর অবস্থা **মাপে** |
+   | Kubernetes | container **চালায় ও সামলায়** |
+   | Jenkins | code **build, test ও deploy** করে |
+   | Terraform | server, network **তৈরি** করে |
 
-   | Container orchestrators | Notes |
-   |---|---|
-   | Kubernetes | Industry standard, by Google/CNCF |
-   | Docker Swarm | Docker's built-in, simpler orchestrator |
-   | Apache Mesos (with Marathon) | Older cluster manager |
-   | HashiCorp Nomad | Lightweight; also runs non-container jobs |
-   | Red Hat OpenShift | Enterprise Kubernetes distribution |
-   | Amazon ECS, EKS; Azure AKS; Google GKE | Managed cloud services (EKS, AKS, GKE are managed Kubernetes) |
+   Container সামলানোর কাজ শুধু একটির, তাই উত্তর (B)। Kubernetes নষ্ট container বদলায়, চাপ বাড়লে copy বাড়ায়, user-এর request ভাগ করে দেয়, আর app update করে ধাপে ধাপে।
 
-   - Docker builds and runs containers; Kubernetes manages many containers across many machines.
-   - Kubernetes uses a **declarative** model: you describe the desired state in YAML, and controllers keep the actual state equal to it.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Prometheus: **monitoring** tool। Container-এর CPU কত খরচ হচ্ছে দেখতে পারে, কিন্তু container চালায় না।
+   - (C) Jenkins: **CI/CD** tool। Developer code বদলালে নিজে থেকে build ও test চালায়।
+   - (D) Terraform: **Infrastructure as Code** tool। Code লিখে cloud-এ server, network বানানো হয়। Kubernetes-এর cluster-ও বানাতে পারে, কিন্তু ভেতরের container সামলায় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - অন্য orchestrator: Docker Swarm, HashiCorp Nomad, Amazon ECS।
+   - Cloud-এ তৈরি Kubernetes: Amazon **EKS**, Azure **AKS**, Google **GKE**।
+   - নামটি গ্রিক, মানে জাহাজের চালক (helmsman)। Google-এর ভেতরের system **Borg** থেকে অনুপ্রাণিত, লেখা **Go** ভাষায়।
+   - **etcd** = cluster-এর সব তথ্য রাখার key-value store। **kubelet** = প্রতিটি node-এর agent। **kubectl** = command দেওয়ার tool।
 
    </blockquote>
    </details>
@@ -1386,54 +1859,55 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Persistent data storage.** A Docker volume is storage created and managed by Docker, kept outside the container's own writable layer, so data survives when the container is stopped, deleted or replaced.
+   **সঠিক উত্তর: (B) Persistent data storage।** Container মুছে গেলেও data যেন থেকে যায়, সেই ব্যবস্থাই Docker volume।
 
-   A *container* is a running copy of an *image*. When the container runs, anything it writes goes into a thin, temporary **writable layer** on top of the read-only image layers. If you delete the container, that layer and all its data are gone. That is fine for stateless apps, but terrible for a database: you would lose every customer record each time you update the MySQL container.
+   **আগে বেসিকটা বুঝি**
 
-   A **volume** solves this. Docker keeps it in its own area on the host (on Linux usually `/var/lib/docker/volumes/`), and the container sees it as a normal folder. Volumes are the method Docker recommends for persistent data because they:
-   - survive container removal,
-   - can be shared safely by several containers,
-   - are easy to back up and move,
-   - work the same on Linux and Windows hosts,
-   - can use *volume drivers* to store data on remote or cloud storage.
+   - **Image:** app-এর তৈরি package, যা বদলানো যায় না।
+   - **Container:** image চালু করলে যা চলে।
+   - **Persistent:** স্থায়ী, কাজ থামলেও যা থেকে যায়।
 
-   Think of a container as a hotel room and a volume as a bank locker. When you check out, the room is cleaned, but what you put in the locker is still there for your next visit.
+   Container চলার সময় যা লেখে, তা জমা হয় তার নিজের একটি অস্থায়ী স্তরে, নাম **writable layer**। সমস্যা হলো, container মুছলে এই স্তরও মুছে যায়। Hotel-এর ঘরের মতো: ঘর ছাড়লে ঘরে ফেলে আসা জিনিস আর পাবেন না।
+
+   **Volume** হলো container-এর বাইরে Docker-এর সামলানো একটি জায়গা। Hotel-এর ঘরে না রেখে bank-এর locker-এ রাখার মতো।
+
+   ![পুরনো container-এর data volume dbdata-তে লেখা; container মুছে নতুনটি চালু করলে একই volume থেকে data ফিরে পাওয়া যায়](images/cloud-computing-docker-volume-survives-0038.svg)
+   *নিচের নীল ঘরটি দেখুন: container বদলালেও volume একই আছে।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   MySQL database-এর একটি container দিয়ে দেখি:
 
    ```
    docker volume create dbdata
-   docker run -d --name mydb -v dbdata:/var/lib/mysql mysql:8
-   docker volume ls
-   docker volume inspect dbdata
-   docker volume rm dbdata
+   docker run -d --name mydb -e MYSQL_ROOT_PASSWORD=... -v dbdata:/var/lib/mysql mysql:8
    ```
 
-   Why the other options are wrong:
-   - **A) Publishing container ports** – done with the `-p` (or `--publish`) option, for example `-p 8080:80`, which maps a host port to a container port. That is networking, not storage.
-   - **C) Limiting CPU and memory** – done with resource limit options such as `--cpus` and `--memory` (`-m`), which use Linux control groups (cgroups).
-   - **D) Building container images** – done with `docker build` and a `Dockerfile`, which lists the steps (FROM, RUN, COPY, CMD) to create an image.
+   - ধাপ ১: প্রথম line `dbdata` নামে একটি volume বানায়।
+   - ধাপ ২: দ্বিতীয় line-এ `-v dbdata:/var/lib/mysql` মানে container-এর `/var/lib/mysql` folder আসলে `dbdata` volume। MySQL তার data এখানেই রাখে। (`...`-এর জায়গায় নিজের password বসবে।)
+   - ধাপ ৩: Container মুছে একই volume দিয়ে নতুন container চালালে আগের সব data পাওয়া যায়।
 
-   **Remember for the exam**
+   Data স্থায়ী রাখাই volume-এর মূল কাজ। তাই উত্তর (B)।
 
-   | Storage type | Where data lives | Persists after container removal? | Best for |
-   |---|---|---|---|
-   | Volume | Docker-managed area on the host | Yes | Databases, app data (recommended) |
-   | Bind mount | Any folder path on the host you choose | Yes (it is the host's folder) | Sharing source code or config with the container during development |
-   | tmpfs mount | Host memory (RAM) only, Linux only | No, removed when the container stops | Temporary or sensitive data that must not be written to disk |
-   | Container writable layer | Inside the container | No | Temporary scratch files |
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Docker term | Meaning |
-   |---|---|
-   | Image | Read-only template made of layers |
-   | Container | A running instance of an image |
-   | Dockerfile | Text file with instructions to build an image |
-   | Docker Hub | Public registry to store and share images |
-   | Docker Compose | Runs multi-container apps from a `docker-compose.yml` file |
-   | Docker Engine / daemon (`dockerd`) | Background service that builds and runs containers |
+   - (A) Publishing container ports: বাইরে থেকে container-এ ঢোকার port খোলা। এটি করে `-p`, যেমন `-p 8080:80`।
+   - (C) Limiting CPU and memory: এটি করে `--cpus` ও `--memory`।
+   - (D) Building container images: এটি করে `docker build`, Dockerfile দেখে।
 
-   - `-v name:/path` = named volume; `-v /host/path:/path` = bind mount; `--mount type=volume,...` is the newer, more explicit syntax.
-   - An **anonymous volume** has no name and gets a random ID; `docker run --rm` removes anonymous volumes with the container.
-   - Volumes are not deleted automatically when a container is deleted; use `docker volume prune` to clean unused ones.
-   - Docker isolation relies on Linux **namespaces** (isolation) and **cgroups** (resource limits).
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | ধরন | Data কোথায় | Container মুছলে |
+   |---|---|---|
+   | Volume | Docker-এর সামলানো জায়গা | থাকে |
+   | Bind mount | host-এর আপনার বাছা folder | থাকে |
+   | tmpfs mount | RAM | থাকে না |
+   | Writable layer | container-এর ভেতর | থাকে না |
+
+   - Linux-এ volume সাধারণত থাকে `/var/lib/docker/volumes/`-এ।
+   - একই volume একাধিক container ব্যবহার করতে পারে।
+   - অব্যবহৃত volume নিজে মোছে না। মুছতে `docker volume prune`।
+   - `-v` (volume, data) আর `-p` (port) গুলিয়ে ফেলবেন না।
 
    </blockquote>
    </details>

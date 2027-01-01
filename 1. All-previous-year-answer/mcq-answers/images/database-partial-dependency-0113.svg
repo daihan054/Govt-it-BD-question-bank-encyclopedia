@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="290" viewBox="0 0 800 290" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="800" height="290" fill="#fff"/>
+<rect x="20" y="120" width="160" height="54" rx="4" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="100.0" y="153.0" font-size="16" fill="#0f172a" text-anchor="middle">StudentID</text>
+<rect x="200" y="120" width="160" height="54" rx="4" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="280.0" y="153.0" font-size="16" fill="#0f172a" text-anchor="middle">CourseID</text>
+<rect x="430" y="120" width="160" height="54" rx="4" fill="#fecaca" stroke="#475569" stroke-width="1.5"/>
+<text x="510.0" y="153.0" font-size="16" fill="#0f172a" text-anchor="middle">StudentName</text>
+<rect x="620" y="120" width="160" height="54" rx="4" fill="#bbf7d0" stroke="#475569" stroke-width="1.5"/>
+<text x="700.0" y="153.0" font-size="16" fill="#0f172a" text-anchor="middle">Grade</text>
+<text x="190" y="204" font-size="16" fill="#92400e" text-anchor="middle" font-weight="bold">composite key = দুটি একসাথে</text>
+<line x1="100" y1="118" x2="100" y2="56" stroke="#b91c1c" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="100" y1="56" x2="510" y2="56" stroke="#b91c1c" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="510.0" y1="56.0" x2="510.0" y2="107.0" stroke="#b91c1c" stroke-width="2.2"/>
+<path d="M510.0 116.0 L515.2 105.2 L504.8 105.2 z" fill="#b91c1c"/>
+<text x="305" y="42" font-size="16" fill="#b91c1c" text-anchor="middle" font-weight="bold">partial: শুধু StudentID-ই যথেষ্ট</text>
+<line x1="22" y1="218" x2="358" y2="218" stroke="#15803d" stroke-width="3"/>
+<line x1="190" y1="218" x2="190" y2="250" stroke="#15803d" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="190" y1="250" x2="700" y2="250" stroke="#15803d" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="700.0" y1="250.0" x2="700.0" y2="186.0" stroke="#15803d" stroke-width="2.2"/>
+<path d="M700.0 177.0 L694.8 187.8 L705.2 187.8 z" fill="#15803d"/>
+<text x="450" y="276" font-size="16" fill="#15803d" text-anchor="middle" font-weight="bold">full: দুটিই লাগে</text>
+</svg>

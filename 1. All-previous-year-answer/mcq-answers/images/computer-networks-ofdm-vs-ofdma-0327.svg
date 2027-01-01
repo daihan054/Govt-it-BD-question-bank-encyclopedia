@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="330" viewBox="0 0 860 330" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="860" height="330" fill="#ffffff"/><text x="210" y="28" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">OFDM: এক সময়ে এক user</text>
+<text x="650" y="28" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">OFDMA: এক সময়ে কয়েক user</text>
+<rect x="50" y="45" width="78" height="220" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="89.0" y="160.9" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">User 1</text>
+<rect x="132" y="45" width="78" height="220" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="171.0" y="160.9" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">User 2</text>
+<rect x="214" y="45" width="78" height="220" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="253.0" y="160.9" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">User 3</text>
+<rect x="296" y="45" width="78" height="220" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="335.0" y="160.9" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">User 4</text>
+<rect x="485" y="45" width="78" height="52" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="524.0" y="77.0" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">User 1</text>
+<rect x="485" y="101" width="78" height="52" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="524.0" y="132.9" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">User 1</text>
+<rect x="485" y="157" width="78" height="52" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="524.0" y="188.9" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">User 3</text>
+<rect x="485" y="213" width="78" height="52" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="524.0" y="244.9" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">User 2</text>
+<rect x="567" y="45" width="78" height="52" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="606.0" y="77.0" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">User 2</text>
+<rect x="567" y="101" width="78" height="52" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="606.0" y="132.9" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">User 4</text>
+<rect x="567" y="157" width="78" height="52" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="606.0" y="188.9" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">User 1</text>
+<rect x="567" y="213" width="78" height="52" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="606.0" y="244.9" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">User 3</text>
+<rect x="649" y="45" width="78" height="52" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="688.0" y="77.0" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">User 3</text>
+<rect x="649" y="101" width="78" height="52" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="688.0" y="132.9" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">User 2</text>
+<rect x="649" y="157" width="78" height="52" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="688.0" y="188.9" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">User 4</text>
+<rect x="649" y="213" width="78" height="52" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="688.0" y="244.9" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">User 1</text>
+<rect x="731" y="45" width="78" height="52" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="770.0" y="77.0" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">User 4</text>
+<rect x="731" y="101" width="78" height="52" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="770.0" y="132.9" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">User 3</text>
+<rect x="731" y="157" width="78" height="52" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="770.0" y="188.9" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">User 2</text>
+<rect x="731" y="213" width="78" height="52" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="770.0" y="244.9" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">User 4</text>
+<line x1="50" y1="285" x2="374" y2="285" stroke="#6b7280" stroke-width="2.5"/>
+<polygon points="374.0,285.0 364.1,280.2 364.1,289.8" fill="#6b7280"/>
+<text x="212" y="312" font-size="17" fill="#111827" text-anchor="middle">সময়</text>
+<line x1="485" y1="285" x2="809" y2="285" stroke="#6b7280" stroke-width="2.5"/>
+<polygon points="809.0,285.0 799.1,280.2 799.1,289.8" fill="#6b7280"/>
+<text x="647" y="312" font-size="17" fill="#111827" text-anchor="middle">সময়</text>
+<text x="28" y="155" font-size="17" fill="#111827" text-anchor="middle" transform="rotate(-90 28 155)">frequency</text><text x="463" y="155" font-size="17" fill="#111827" text-anchor="middle" transform="rotate(-90 463 155)">frequency</text></svg>

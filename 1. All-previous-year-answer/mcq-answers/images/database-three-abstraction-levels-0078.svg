@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="350" viewBox="0 0 820 350" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="820" height="350" fill="#fff"/>
+<text x="95" y="55" font-size="17" fill="#1d4ed8" text-anchor="middle" font-weight="bold">View level</text>
+<text x="95" y="175" font-size="17" fill="#15803d" text-anchor="middle" font-weight="bold">Logical level</text>
+<text x="95" y="295" font-size="17" fill="#1d4ed8" text-anchor="middle" font-weight="bold">Physical level</text>
+<rect x="200" y="20" width="190" height="64" rx="8" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="295.0" y="46.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">Student-এর view</text>
+<text x="295.0" y="70.0" font-size="16" fill="#0f172a" text-anchor="middle">নিজের result</text>
+<line x1="295" y1="132" x2="295.0" y2="100.0" stroke="#475569" stroke-width="2.5"/><path d="M295 90 L301.0 100.0 L289.0 100.0 z" fill="#475569"/>
+<rect x="405" y="20" width="190" height="64" rx="8" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="500.0" y="46.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">Teacher-এর view</text>
+<text x="500.0" y="70.0" font-size="16" fill="#0f172a" text-anchor="middle">নিজের course</text>
+<line x1="500" y1="132" x2="500.0" y2="100.0" stroke="#475569" stroke-width="2.5"/><path d="M500 90 L506.0 100.0 L494.0 100.0 z" fill="#475569"/>
+<rect x="610" y="20" width="190" height="64" rx="8" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="705.0" y="46.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">Accounts-এর view</text>
+<text x="705.0" y="70.0" font-size="16" fill="#0f172a" text-anchor="middle">ফি-এর হিসাব</text>
+<line x1="705" y1="132" x2="705.0" y2="100.0" stroke="#475569" stroke-width="2.5"/><path d="M705 90 L711.0 100.0 L699.0 100.0 z" fill="#475569"/>
+<rect x="200" y="136" width="600" height="76" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+<text x="500.0" y="168.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">কোন data আছে, কার সঙ্গে কার সম্পর্ক</text>
+<text x="500.0" y="192.0" font-size="16" fill="#0f172a" text-anchor="middle">Student(id, name)  –  Enroll(id, course)  –  Course(course, title)</text>
+<line x1="500" y1="252" x2="500.0" y2="228.0" stroke="#475569" stroke-width="2.5"/><path d="M500 218 L506.0 228.0 L494.0 228.0 z" fill="#475569"/>
+<rect x="200" y="256" width="600" height="64" rx="8" fill="#ede9fe" stroke="#475569" stroke-width="1.5"/>
+<text x="500.0" y="282.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">Disk-এ কীভাবে রাখা</text>
+<text x="500.0" y="306.0" font-size="16" fill="#0f172a" text-anchor="middle">file, block, index</text>
+</svg>

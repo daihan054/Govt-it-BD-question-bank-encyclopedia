@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="335" viewBox="0 0 720 335">
+<rect width="720" height="335" fill="#ffffff"/>
+<line x1="130" y1="150" x2="130" y2="235" stroke="#334155" stroke-width="9"/>
+<line x1="170" y1="150" x2="170" y2="235" stroke="#334155" stroke-width="9"/>
+<ellipse cx="150" cy="130" rx="95" ry="42" fill="#bfdbfe" stroke="#334155" stroke-width="2"/>
+<circle cx="255" cy="85" r="26" fill="#bfdbfe" stroke="#334155" stroke-width="2"/>
+<text x="150" y="138" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="22" fill="#0f172a" text-anchor="middle" font-weight="bold">হাঁস</text>
+<line x1="465" y1="150" x2="465" y2="235" stroke="#334155" stroke-width="9"/>
+<line x1="495" y1="150" x2="495" y2="235" stroke="#334155" stroke-width="9"/>
+<line x1="565" y1="150" x2="565" y2="235" stroke="#ea580c" stroke-width="9"/>
+<line x1="595" y1="150" x2="595" y2="235" stroke="#ea580c" stroke-width="9"/>
+<ellipse cx="530" cy="130" rx="95" ry="42" fill="#bfdbfe" stroke="#334155" stroke-width="2"/>
+<circle cx="635" cy="85" r="26" fill="#bfdbfe" stroke="#334155" stroke-width="2"/>
+<text x="530" y="138" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="22" fill="#0f172a" text-anchor="middle" font-weight="bold">ছাগল</text>
+<text x="150" y="270" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="20" fill="#0f172a" text-anchor="middle">2টি পা = 2 × 1 মাথা</text>
+<text x="150" y="300" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="20" fill="#0f172a" text-anchor="middle">বাড়তি 0</text>
+<text x="470" y="270" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="20" fill="#0f172a" text-anchor="middle">2 × 1 মাথা</text>
+<text x="590" y="270" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="20" fill="#c2410c" text-anchor="middle" font-weight="bold">বাড়তি 2</text>
+<text x="530" y="312" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="22" fill="#15803d" text-anchor="middle" font-weight="bold">16 ÷ 2 = 8টি ছাগল</text>
+</svg>

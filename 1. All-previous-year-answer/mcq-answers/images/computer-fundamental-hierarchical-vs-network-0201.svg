@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="300" viewBox="0 0 820 300" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="820" height="300" fill="#ffffff"/>
+<line x1="395" y1="20" x2="395" y2="280" stroke="#cbd5e1" stroke-width="2"/>
+<text x="195" y="34" font-size="21" font-weight="bold" text-anchor="middle" fill="#1d4ed8">Hierarchical (tree)</text>
+<text x="610" y="34" font-size="21" font-weight="bold" text-anchor="middle" fill="#15803d">Network (CODASYL)</text>
+<g stroke="#1d4ed8" stroke-width="3" fill="#1d4ed8">
+<line x1="170" y1="115" x2="109" y2="186"/><path d="M101 179 L100 200 L118 192 Z"/>
+<line x1="220" y1="115" x2="281" y2="186"/><path d="M272 192 L290 200 L289 179 Z"/>
+</g>
+<g stroke="#15803d" stroke-width="3" fill="#15803d">
+<line x1="510" y1="115" x2="571" y2="186"/><path d="M562 192 L580 200 L579 179 Z"/>
+<line x1="710" y1="115" x2="649" y2="186"/><path d="M641 179 L640 200 L658 192 Z"/>
+</g>
+<g fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.5">
+<rect x="130" y="60" width="130" height="55" rx="8"/><rect x="35" y="200" width="130" height="55" rx="8"/><rect x="225" y="200" width="130" height="55" rx="8"/>
+</g>
+<g fill="#dcfce7" stroke="#15803d" stroke-width="2.5">
+<rect x="435" y="60" width="140" height="55" rx="8"/><rect x="645" y="60" width="140" height="55" rx="8"/><rect x="540" y="200" width="140" height="55" rx="8"/>
+</g>
+<g font-size="20" font-weight="bold" text-anchor="middle" fill="#1c2434">
+<text x="195" y="94">Supplier</text><text x="100" y="234">Part 1</text><text x="290" y="234">Part 2</text>
+<text x="505" y="94">Customer</text><text x="715" y="94">Product</text><text x="610" y="234">Order</text>
+</g>
+<g font-size="18" text-anchor="middle" fill="#475569">
+<text x="195" y="282">একটি parent</text><text x="610" y="282">দুটি parent (owner)</text>
+</g>
+</svg>

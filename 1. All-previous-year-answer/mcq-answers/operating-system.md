@@ -37,23 +37,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Aging.** Aging slowly raises the priority of a process the longer it waits, so even a low-priority process finally gets the CPU.
+   **সঠিক উত্তর: (C) Aging।** যে process যত বেশি সময় অপেক্ষা করে, aging তার priority তত বাড়িয়ে দেয়, তাই শেষ পর্যন্ত সবাই CPU পায়।
 
-   In priority scheduling the CPU always goes to the process with the highest priority. If high-priority processes keep arriving, a low-priority process may wait forever. This endless waiting is called **starvation** (or *indefinite blocking*). **Aging** fixes it: the OS adds a little priority to a waiting process at fixed intervals (for example, one level every 15 minutes). After enough waiting, its priority becomes high enough to run.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **A) Thrashing** – the system spends more time swapping pages in and out than doing real work. It is a memory problem, not a cure for starvation.
-   - **B) Spooling** – putting jobs (like print jobs) on disk in a queue so a slow device can take them one by one.
-   - **D) Swapping** – moving a whole process between main memory and disk to free memory.
+   - **Process** মানে চলমান একটি program। অনেক process একসাথে CPU চায়, কিন্তু CPU একবারে একজনকেই নিতে পারে।
+   - **Priority scheduling** হলো এমন নিয়ম, যেখানে যার priority (গুরুত্ব) সবচেয়ে বেশি, CPU তাকেই আগে দেওয়া হয়।
+   - **Starvation** মানে "না খেয়ে থাকা"। এখানে খাবার হলো CPU: একটি process তৈরি হয়ে বসে আছে, অথচ বেশি priority-র process একটার পর একটা আসতেই থাকে, আর তার পালা আসে না।
 
-   **Remember for the exam**
+   হাসপাতালের জরুরি বিভাগের কথা ভাবুন। সারাক্ষণ গুরুতর রোগী এলে সাধারণ জ্বরের রোগী সারাদিন বসেই থাকবেন।
 
-   | Problem | Cause | Fix |
-   |---|---|---|
-   | Starvation | Priority / SJF / SRTF keep skipping a process | Aging |
-   | Convoy effect | FCFS: one long job holds up short jobs | Use SJF or RR |
-   | Thrashing | Too many page faults | Working-set model, fewer processes |
-   | Deadlock | Processes wait for each other in a cycle | Prevention, avoidance (Banker's), detection |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: সমস্যাটি হলো কম priority-র process-এর priority কখনো বাড়ে না, তাই সে পেছনেই থেকে যায়।
+   - ধাপ ২: সমাধানও তাই সোজা। অপেক্ষার সময়ের সাথে সাথে তার priority একটু একটু করে বাড়ানো হোক। এই কৌশলের নামই **aging** (বয়স বাড়া)।
+   - ধাপ ৩: ধরুন প্রতি 15 মিনিট অপেক্ষায় priority এক ধাপ ভালো হয়। তাহলে priority 5-এর process-ও এক ঘণ্টা পরে priority 1 হয়ে যায়।
+
+   ![priority 5 থেকে শুরু করে প্রতি 15 মিনিটে এক ধাপ উঠে 60 মিনিটে priority 1](images/operating-system-aging-priority-steps-0001.svg)
+   *বাম থেকে ডানে দেখুন: অপেক্ষা যত বাড়ছে, process তত ওপরে উঠছে। এখানে ছোট সংখ্যা মানে বেশি priority।*
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Thrashing একটি memory-র সমস্যা: OS আসল কাজের চেয়ে disk আর RAM-এর মধ্যে page আনা-নেওয়াতেই বেশি সময় কাটায়।
+   - (B) Spooling মানে ধীর device-এর (যেমন printer) কাজগুলো disk-এ লাইনে জমা রাখা।
+   - (D) Swapping মানে RAM খালি করতে একটি process-কে disk-এ সরিয়ে রাখা, পরে আবার ফিরিয়ে আনা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Starvation-এর সমাধান = **aging**।
+   - Starvation হতে পারে: Priority, SJF, SRTF। হয় না: FCFS, Round Robin।
+   - Convoy effect (একটি লম্বা job-এর পেছনে ছোট job আটকে থাকা) হয় FCFS-এ।
+   - Thrashing কমাতে memory-তে process-এর সংখ্যা কমানো হয় বা working-set model ব্যবহার করা হয়।
 
    </blockquote>
    </details>
@@ -70,25 +84,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Priority Scheduling.** It always picks the highest-priority process, so a low-priority process can be skipped again and again and may never run.
+   **সঠিক উত্তর: (d) Priority Scheduling।** এখানে সবসময় বেশি priority-র process আগে যায়, তাই কম priority-র process অনির্দিষ্টকাল অপেক্ষায় থাকতে পারে।
 
-   **Starvation** means a ready process waits for the CPU forever, even though it is not deadlocked. In priority scheduling, if a steady stream of high-priority processes keeps arriving, the scheduler never reaches the low-priority one. The usual cure is **aging**: the longer a process waits, the higher its priority becomes, until it finally gets the CPU.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **(a) FCFS** – serves processes strictly in arrival order. Every process eventually reaches the front, so no starvation (only long waits due to the *convoy effect*).
-   - **(b) Round Robin** – every process gets one time slice in turn, so everyone runs regularly.
-   - **(c) SRTF with aging** – plain SRTF can starve long jobs, but the option says *with aging*, and aging is exactly what removes starvation.
+   - **CPU scheduling algorithm** মানে সেই নিয়ম, যা ঠিক করে অপেক্ষায় থাকা process-গুলোর মধ্যে কে এবার CPU পাবে।
+   - **Low-priority process** মানে যাকে OS কম গুরুত্বপূর্ণ ধরে, যেমন background-এ চলা কোনো কাজ।
+   - **Starvation** মানে process-টি চলার জন্য তৈরি, কিন্তু CPU-র পালা আর আসে না।
 
-   **Remember for the exam**
+   কোনো algorithm-এ starvation হবে কি না বোঝার সহজ প্রশ্ন একটাই: "নতুন কেউ এসে কি বারবার আমাকে টপকে যেতে পারে?" উত্তর হ্যাঁ হলে starvation সম্ভব।
 
-   | Algorithm | Preemptive? | Can starve? |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   | Algorithm | নতুন কেউ বারবার টপকাতে পারে? | Starvation |
    |---|---|---|
-   | FCFS | No | No |
-   | SJF | No | Yes (long jobs) |
-   | SRTF | Yes | Yes (long jobs) |
-   | Priority | Either | Yes (low priority) |
-   | Round Robin | Yes | No |
-   | Multilevel Queue (fixed priority) | Yes | Yes (lower queues) |
+   | FCFS | না, যে আগে এসেছে সে আগে | হয় না |
+   | Round Robin | না, সবাই পালা করে সময় পায় | হয় না |
+   | SRTF with aging | শুরুতে পারে, কিন্তু aging পরে থামিয়ে দেয় | ঠেকানো আছে |
+   | Priority Scheduling | হ্যাঁ, বেশি priority হলেই | **হতে পারে** |
+
+   যেমন priority 10-এর একটি process বসে আছে, আর প্রতি সেকেন্ডে priority 1-এর নতুন process আসছে (ছোট সংখ্যা মানে বেশি priority)। Scheduler প্রতিবার নতুনটিকেই নেবে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) FCFS আসার ক্রম মেনে চলে। দেরি হতে পারে, কিন্তু পালা একসময় আসবেই।
+   - (b) Round Robin প্রত্যেককে ছোট একটি সময় দেয়, তাই কেউ বাদ পড়ে না।
+   - (c) শুধু SRTF হলে লম্বা job-এর starvation হতে পারত। কিন্তু option-এ **with aging** লেখা আছে, আর aging মানেই অপেক্ষমাণ process-এর priority বাড়িয়ে starvation ঠেকানো।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Priority scheduling-এ starvation হয় **low-priority** process-এর; SJF ও SRTF-এ হয় **লম্বা** process-এর।
+   - প্রতিকার: aging।
+   - Priority scheduling preemptive ও non-preemptive, দুভাবেই হতে পারে।
+   - Fixed priority-র Multilevel Queue-তে নিচের queue-র process-ও starvation-এ পড়তে পারে।
 
    </blockquote>
    </details>
@@ -105,29 +133,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Stack.** Each thread has its own stack, because each thread runs its own chain of function calls.
+   **সঠিক উত্তর: (d) Stack।** একই process-এর thread-গুলো প্রায় সবকিছু ভাগ করে নেয়, কিন্তু প্রতিটি thread-এর নিজের আলাদা stack থাকে।
 
-   A **thread** is the smallest unit of execution inside a process. All threads of one process live in the same address space, so they **share** the code segment, the global (data) variables, the heap and open files. But every thread is doing its own work at its own point in the program. So each thread must keep **privately**:
-   - its own **stack** – local variables, function parameters and return addresses,
-   - its own **registers**,
-   - its own **program counter** (the address of the next instruction).
+   **আগে বেসিকটা বুঝি**
 
-   ![Single-threaded process with one stack, one register set and one program counter, next to a multi-threaded process where code, data and files are shared but each thread has its own registers, stack and counter](images/operating-system-single-vs-multi-threaded-process.png)
-   *Figure: Single-threaded vs multi-threaded process. Source: GeeksforGeeks.*
+   **Process** হলো চলমান একটি program। তার ভেতরে কাজের আলাদা আলাদা ধারা থাকতে পারে, প্রতিটি ধারাকে বলে **thread**। যেমন একটি browser-এ এক thread ছবি নামাচ্ছে, আরেক thread আপনার click-এর সাড়া দিচ্ছে।
 
-   Why the other options are wrong:
-   - **(a) Heap** – memory from `malloc`/`new` belongs to the process; any thread holding the pointer can use it.
-   - **(b) Global variables** – stored in the shared data segment, visible to all threads.
-   - **(c) Code segment** – all threads run the same program code.
+   Process-এর memory-তে চারটি ভাগ থাকে:
 
-   **Remember for the exam**
+   - **Code segment**: program-এর instruction।
+   - **Global variables** (data segment): যে variable সব function থেকে দেখা যায়।
+   - **Heap**: চলার সময় `malloc` বা `new` দিয়ে নেওয়া জায়গা।
+   - **Stack**: function call-এর হিসাব, অর্থাৎ local variable, parameter আর "কাজ শেষে কোথায় ফিরব" সেই return address।
 
-   | Shared by all threads | Private to each thread |
-   |---|---|
-   | Code (text) | Stack |
-   | Data / global variables | Registers |
-   | Heap | Program counter |
-   | Open files, signals | Thread ID, thread state |
+   ![single-threaded process-এ একটি stack, multi-threaded process-এ code, data, files একটাই কিন্তু প্রতিটি thread-এর আলাদা registers, stack, counter](images/operating-system-single-vs-multi-threaded-process.png)
+   *ডান পাশের ছবিতে দেখুন: Code, Data, Files ওপরে একবারই আছে, কিন্তু Stack আছে তিনটি thread-এর তিনটি।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: দুটি thread একই সময়ে আলাদা function চালাতে পারে। ধরুন thread 1 আছে `f()`-এ, thread 2 আছে `g()`-তে।
+   - ধাপ ২: দুজনের local variable আর return address আলাদা। একই stack-এ রাখলে একজন আরেকজনেরটা মুছে দিত।
+   - ধাপ ৩: তাই প্রতিটি thread নিজের **stack** রাখে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Heap পুরো process-এর। এক thread-এর নেওয়া জায়গা আরেক thread pointer দিয়ে ব্যবহার করতে পারে।
+   - (b) Global variables সব thread দেখতে ও বদলাতে পারে, এজন্যই race condition হয়।
+   - (c) Code segment একটাই, সব thread একই program-এর instruction চালায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Thread-এর নিজস্ব: **stack, registers, program counter, thread ID**।
+   - সবার ভাগের: **code, global data, heap, open files**।
+   - Program counter বলে পরের instruction কোনটি, তাই এটিও প্রতি thread-এ আলাদা।
 
    </blockquote>
    </details>
@@ -144,34 +182,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 20/3 ms.** In FCFS the processes run in the order P1, P2, P3, and their waiting times are 0, 6 and 14 ms.
+   **সঠিক উত্তর: (d) 20/3 ms।** তিনটি process-এর অপেক্ষা 0, 6 আর 14 ms, মোট 20 ms, আর process তিনটি।
 
-   **FCFS** (First-Come, First-Served) runs each process to the end, in arrival order. All three arrive at time 0, so each one waits for the total burst time of the processes before it. **Waiting time** = time spent in the ready queue before getting the CPU = start time − arrival time.
+   **আগে বেসিকটা বুঝি**
 
-   Gantt chart:
+   প্রশ্নের শব্দগুলো আগে খুলে দেখি:
 
-   ```text
-   | P1      | P2        | P3  |
-   0         6           14    17
-   ```
+   - **Arrival time** 0: তিনটি process-ই শুরুতে হাজির।
+   - **Burst time**: একটি process-এর মোট কতটুকু CPU সময় লাগবে। এখানে P1 = 6, P2 = 8, P3 = 3 ms।
+   - **FCFS** (First-Come, First-Served): যে আগে লাইনে, সে আগে CPU পায় এবং শেষ না হওয়া পর্যন্ত ছাড়ে না। ক্রম P1, P2, P3।
+   - **Waiting time**: CPU পাওয়ার আগে লাইনে কতক্ষণ বসে থাকতে হলো।
 
-   | Process | Burst | Start | Finish | Waiting = Start − 0 |
-   |---|---|---|---|---|
-   | P1 | 6 | 0 | 6 | 0 |
-   | P2 | 8 | 6 | 14 | 6 |
-   | P3 | 3 | 14 | 17 | 14 |
+   টিকিট কাউন্টারের লাইনের মতো: আপনার অপেক্ষা = আপনার সামনের সবার কাজের মোট সময়।
 
-   Average waiting time = (0 + 6 + 14) / 3 = **20/3 ≈ 6.67 ms**.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Why the other options are wrong:
-   - **(a) 14/3** – would need the waiting times to add up to 14.
-   - **(b) 23/3** and **(c) 17/3** – do not match any order of these bursts in FCFS. (17 is the total finish time, not a waiting sum.)
+   ![FCFS-এর Gantt chart: P1 0 থেকে 6, P2 6 থেকে 14, P3 14 থেকে 17](images/operating-system-fcfs-gantt-6-8-3-0004.svg)
+   *প্রতিটি box-এর বাম মাথার সংখ্যাটিই ওই process-এর অপেক্ষা, কারণ সবাই এসেছে 0-তে।*
 
-   **Remember for the exam**
-   - Turnaround time (TAT) = completion − arrival. Here TATs are 6, 14, 17, so average TAT = 37/3.
-   - Waiting time = TAT − burst.
-   - If the order were P3, P1, P2 (SJF), waits would be 0, 3, 9 → average 4 ms. SJF gives the minimum average waiting time.
-   - A long job in front of short ones in FCFS causes the **convoy effect**.
+   - ধাপ ১: P1 সাথে সাথে শুরু করে, অপেক্ষা **0**।
+   - ধাপ ২: P2 শুরু করে P1-এর 6 ms শেষে, অপেক্ষা **6**।
+   - ধাপ ৩: P3 শুরু করে 6 + 8 = 14 ms-এ, অপেক্ষা **14**।
+   - ধাপ ৪: গড় বের করি।
+
+   $$\frac{0+6+14}{3} = \frac{20}{3} \approx 6.67 \text{ ms}$$
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 14/3 আসে যদি শুধু P3-এর অপেক্ষা ধরেন আর P2-এর 6 ভুলে যান।
+   - (b) 23/3 পেতে মোট অপেক্ষা 23 লাগত, এখানে তা 20।
+   - (c) 17/3-এর 17 হলো সব কাজ শেষ হওয়ার সময়, মোট অপেক্ষা নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Waiting time = turnaround time − burst time। সবাই 0-তে এলে waiting = শুরুর সময়।
+   - Turnaround time = completion − arrival। এখানে 6, 14, 17, গড় 37/3 ms।
+   - একই process SJF-এ (P3, P1, P2) চালালে অপেক্ষা 0, 3, 9, গড় মাত্র **4 ms**।
+   - FCFS-এ লম্বা কাজ সামনে থাকলে পেছনের সবার অপেক্ষা বাড়ে। এর নাম convoy effect।
 
    </blockquote>
    </details>
@@ -188,24 +235,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Round Robin.** Round Robin gives every process a fixed piece of CPU time, called a *time quantum*, one after another in a circle.
+   **সঠিক উত্তর: (d) Round Robin।** এখানে প্রতিটি process ঘুরে ঘুরে সমান মাপের একটু করে CPU সময় পায়।
 
-   In **Round Robin (RR)** the ready queue is treated as a circular queue. The scheduler takes the first process and lets it run for at most one quantum (for example, 2 ms or 10 ms). If the process finishes earlier, it leaves. If not, a timer interrupt stops it (it is *preempted*) and it goes to the back of the ready queue. Then the next process gets its turn. RR was designed for **time-sharing** systems, where every user should get a quick response.
+   **আগে বেসিকটা বুঝি**
 
-   ![Round Robin flowchart: pick a process from the ready queue, run it for one time quantum, and send it back to the ready queue if it has not finished](images/operating-system-round-robin-flowchart.webp)
-   *Figure: Round Robin scheduling flow. Source: GeeksforGeeks.*
+   - **Time quantum** (বা time slice) মানে একবারে একটানা সর্বোচ্চ কতক্ষণ CPU রাখা যাবে, যেমন 2 ms।
+   - **Ready queue** মানে CPU-র জন্য অপেক্ষমাণ process-এর লাইন।
+   - Round Robin-এ এই লাইনটি গোল: সামনের জন CPU পায়, quantum শেষ হলে আর কাজ বাকি থাকলে সে লাইনের **শেষে** গিয়ে দাঁড়ায়।
 
-   Why the other options are wrong:
-   - **(a) FCFS** – runs each process to completion; no time slice.
-   - **(b) Shortest Job First** – picks the process with the smallest burst time, not by turns.
-   - **(c) Priority scheduling** – picks the process with the highest priority.
+   ক্যারম খেলায় যেমন সবাই পালা করে একবার করে মারে, কেউ একা পুরো খেলা শেষ করে ফেলে না।
 
-   **Remember for the exam**
-   - RR is **preemptive** and **starvation-free**.
-   - Very large quantum → RR behaves like **FCFS**.
-   - Very small quantum → too many **context switches** (high overhead).
-   - A good rule: about 80% of CPU bursts should be shorter than the quantum.
-   - With n processes and quantum q, no process waits more than (n − 1) × q for its next turn.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ধরুন quantum = 2 ms, আর P1, P2, P3-এর লাগবে 5, 3 ও 1 ms।
+
+   ![quantum 2 ms-এ Round Robin: P1, P2, P3, P1, P2, P1 ক্রমে CPU পায়](images/operating-system-round-robin-quantum-2-0005.svg)
+   *P1-কে তিনবারে কাজ শেষ করতে হয়েছে, মাঝে অন্যরা পালা পেয়েছে।*
+
+   - ধাপ ১: P1 চলে 0 থেকে 2। তার 3 ms বাকি, তাই সে পেছনে যায়।
+   - ধাপ ২: P2 চলে 2 থেকে 4, তার 1 ms বাকি।
+   - ধাপ ৩: P3-এর দরকারই 1 ms, তাই quantum পুরো না নিয়েই 5-এ শেষ।
+   - ধাপ ৪: এরপর আবার P1, P2, P1।
+
+   প্রশ্নের "fixed time quantum in turn" কথাটি হুবহু এই নিয়মেরই বর্ণনা।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) First-Come First-Served একজনের কাজ পুরো শেষ করে তবে পরেরজনকে নেয়, কোনো quantum নেই।
+   - (b) Shortest Job First দেখে কার কাজ সবচেয়ে ছোট, পালা দেখে না।
+   - (c) Priority scheduling দেখে কার গুরুত্ব বেশি।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Round Robin **preemptive** (চলন্ত process-কে থামানো যায়) এবং এতে starvation নেই। Time-sharing system-এর জন্য মানানসই।
+   - Quantum খুব বড় হলে এটি FCFS-এর মতো হয়ে যায়।
+   - Quantum খুব ছোট হলে context switch (এক process থেকে আরেকটিতে যাওয়া) বেড়ে সময় নষ্ট হয়।
+   - n টি process ও quantum q হলে পরের পালার জন্য কারও অপেক্ষা (n − 1) × q-এর বেশি নয়।
+   - ভালো quantum এমন, যাতে প্রায় 80% CPU burst তার চেয়ে ছোট হয়।
 
    </blockquote>
    </details>
@@ -222,27 +288,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Round Robin.** Round Robin lets each process run for one fixed time slice (the *time quantum*) and then moves on to the next process.
+   **সঠিক উত্তর: (b) Round Robin।** এই algorithm-এ প্রতিটি process একবারে একটি নির্দিষ্ট মাপের সময় চলে, তারপর পরেরজনের পালা।
 
-   **Round Robin (RR)** keeps the ready processes in a circular queue. A timer is set to the quantum. When the timer fires, the running process is stopped (preempted) and put at the tail of the queue, and the next process at the head gets the CPU. A process that needs less than one quantum simply finishes and leaves early. Because everyone gets a turn in a fixed cycle, RR is fair and is the basis of time-sharing systems.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **(a) FCFS** – a process keeps the CPU until it finishes; there is no time slice.
-   - **(c) SJF** – chooses the job with the shortest burst; it does not slice time.
-   - **(d) Priority Scheduling** – chooses by priority; a high-priority job may run as long as it needs.
+   **Time slice** মানে CPU-র সময়কে কাটা সমান সমান টুকরো। এর আরেক নাম time quantum। OS একটি timer চালু করে দেয়, আর টুকরোটি শেষ হলে timer থেকে একটি **interrupt** (থামার সংকেত) আসে।
 
-   **Remember for the exam**
+   তখন চলন্ত process থেমে লাইনের শেষে যায়। এভাবে কাজের মাঝখানে CPU কেড়ে নেওয়াকে বলে **preemption**।
 
-   | Algorithm | Picks next by | Preemptive? |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রতিটি algorithm-কে জিজ্ঞেস করুন: "CPU পেলে একটানা কতক্ষণ চলব?"
+
+   | Algorithm | পরের process বাছে কীভাবে | একটানা কতক্ষণ চলে |
    |---|---|---|
-   | FCFS | Arrival order | No |
-   | SJF | Shortest burst | No |
-   | SRTF | Shortest remaining time | Yes |
-   | Priority | Highest priority | Either |
-   | Round Robin | Turn + time quantum | Yes |
+   | FCFS | কে আগে এসেছে | কাজ শেষ হওয়া পর্যন্ত |
+   | SJF | কার কাজ সবচেয়ে ছোট | কাজ শেষ হওয়া পর্যন্ত |
+   | Priority | কার গুরুত্ব বেশি | শেষ পর্যন্ত, বা আরও গুরুত্বপূর্ণ কেউ আসা পর্যন্ত |
+   | **Round Robin** | লাইনের সামনে কে | **সর্বোচ্চ একটি time slice** |
 
-   - RR with a huge quantum = FCFS.
-   - RR with a tiny quantum = too many context switches.
+   শুধু Round Robin-এর উত্তরেই সময়ের মাপটি আগে থেকে বাঁধা। প্রশ্নে "always" থাকলেও একটি কথা জেনে রাখুন: কোনো process-এর কাজ slice-এর আগেই ফুরোলে সে আগেই CPU ছেড়ে দেয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) FCFS-এ কেউ 100 ms-এর কাজ আনলে 100 ms-ই একটানা চলবে।
+   - (c) SJF ছোট কাজ আগে বাছে, কিন্তু কাজকে টুকরো করে না।
+   - (d) Priority Scheduling-এ CPU ছাড়ার কারণ সময় ফুরানো নয়, গুরুত্বের তুলনা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - "time slice", "time quantum", "time sharing" শব্দ দেখলেই Round Robin ভাবুন।
+   - Slice অনেক বড় হলে RR = FCFS; অনেক ছোট হলে context switch-এর খরচ বেশি।
+   - RR সবসময় preemptive; সাধারণ SJF ও FCFS non-preemptive।
 
    </blockquote>
    </details>
@@ -259,20 +336,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Priority.** Priority scheduling always serves the highest-priority process first, so low-priority processes may wait forever. This is the textbook example of starvation.
+   **সঠিক উত্তর: (c) Priority।** বেশি priority-র process বারবার আগে চলে গেলে কম priority-র process-এর পালা কখনো না-ও আসতে পারে।
 
-   **Starvation** happens when a process is ready to run but the scheduler keeps choosing other processes, so it never gets the CPU. In priority scheduling a constant flow of high-priority processes can keep a low-priority one waiting indefinitely. The standard cure is **aging**, which slowly raises the priority of a process the longer it waits.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong (or weaker):
-   - **(a) Round Robin** – every process gets a time slice in turn, so it cannot starve.
-   - **(b) FCFS** – every process reaches the front of the queue in arrival order.
-   - **(d) Multilevel Queue** – with *fixed* priority between queues, lower queues can starve too. But it starves because it is built on priority between queues, so the standard expected answer is **Priority**. (This option is a weaker second choice.)
+   **Starvation** মানে একটি process চলার জন্য পুরো তৈরি, কিন্তু scheduler (যে CPU ভাগ করে দেয়) প্রতিবার অন্য কাউকে বেছে নেয়। Deadlock-এর সাথে গুলিয়ে ফেলবেন না: deadlock-এ সবাই একে অন্যের জন্য আটকে থাকে, আর starvation-এ অন্যরা দিব্যি চলে, শুধু একজন বঞ্চিত হয়।
 
-   **Remember for the exam**
-   - Algorithms that can starve: **Priority, SJF, SRTF, Multilevel Queue**.
-   - Starvation-free: **FCFS, Round Robin**.
-   - Fix for starvation: **Aging**.
-   - Multilevel *Feedback* Queue can move a long-waiting process to a higher queue, which works like aging.
+   **Priority scheduling**-এ প্রতিটি process-এর সাথে একটি গুরুত্বের সংখ্যা থাকে, আর CPU যায় সবচেয়ে গুরুত্বপূর্ণটির কাছে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: ধরুন process L-এর priority সবচেয়ে কম, সে লাইনে আছে।
+   - ধাপ ২: H1 চলছে, সেটি শেষ হওয়ার আগেই H2 এলো, তারপর H3। সবার priority L-এর চেয়ে বেশি।
+   - ধাপ ৩: CPU যতবার খালি হয়, ততবার একটি H ঢুকে যায়। এই স্রোত না থামলে L চিরকাল বসে থাকে। এটাই starvation।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Round Robin সবাইকে পালা করে একটু সময় দেয়, তাই কেউ বাদ যায় না।
+   - (b) FCFS-এ সামনের সবাই শেষ হলে আপনার পালা আসবেই, কেউ টপকাতে পারে না।
+   - (d) Multilevel Queue-তে process-গুলো কয়েকটি আলাদা queue-তে ভাগ থাকে। queue-গুলোর মধ্যে fixed priority থাকলে নিচের queue-ও starvation-এ পড়তে পারে, তাই option-টি পুরোপুরি ভুল নয়। কিন্তু সেখানেও কারণটা ওই priority-ই, এজন্য প্রত্যাশিত উত্তর **Priority**।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Starvation সম্ভব: Priority, SJF, SRTF, fixed-priority Multilevel Queue।
+   - Starvation নেই: FCFS, Round Robin।
+   - সমাধান **aging**: যত অপেক্ষা, তত বেশি priority।
+   - Multilevel **Feedback** Queue-তে process এক queue থেকে আরেকটিতে যেতে পারে, তাই অপেক্ষমাণ process-কে ওপরে তুলে starvation ঠেকানো যায়।
 
    </blockquote>
    </details>
@@ -289,20 +378,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) SJF.** Shortest Job First gives the minimum average waiting time for a given set of processes.
+   **সঠিক উত্তর: (c) SJF।** ছোট কাজ আগে সারলে পেছনে দাঁড়ানো সবাইকে কম অপেক্ষা করতে হয়, তাই গড় অপেক্ষা সবচেয়ে কম হয়।
 
-   **SJF** always picks the process with the smallest **burst time** (the CPU time it needs). Running short jobs first means fewer processes are kept waiting behind a long job. It can be proved that, if all burst times are known, moving a short job ahead of a long one always lowers the total waiting time. So SJF is **optimal** for average waiting time. Its preemptive form, **SRTF** (Shortest Remaining Time First), is optimal when processes arrive at different times.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **(a) FCFS** – a long job at the front makes all short jobs wait (the *convoy effect*).
-   - **(b) Round Robin** – fair and responsive, but jobs are cut into slices, so average waiting time is usually higher.
-   - **(d) Priority** – order depends on priority, not job length, so waiting time is not minimised.
+   - **Waiting time**: CPU পাওয়ার জন্য একটি process লাইনে যতক্ষণ বসে থাকে।
+   - **Average waiting time**: সবার waiting time যোগ করে process-এর সংখ্যা দিয়ে ভাগ।
+   - **SJF** (Shortest Job First): যার **burst time** (মোট CPU সময়ের দরকার) সবচেয়ে কম, সে আগে।
 
-   **Remember for the exam**
-   - SJF = minimum average waiting time, but it needs burst times **in advance**, which the OS cannot know exactly. It predicts them with exponential averaging: $\tau_{n+1} = \alpha t_n + (1-\alpha)\tau_n$.
-   - SJF and SRTF can **starve** long jobs.
-   - RR gives the best **response time** in time-sharing systems.
-   - FCFS is the simplest and is non-preemptive.
+   ফটোকপির দোকানে একজন 200 পাতা আর আপনি 1 পাতা কপি করবেন। আপনাকে আগে ছেড়ে দিলে তাঁর দেরি হয় সামান্য, কিন্তু আপনার অনেক সময় বাঁচে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   দুটি job নিই, A = 10 ms আর B = 2 ms, দুটোই একসাথে এসেছে।
+
+   | ক্রম | A-র অপেক্ষা | B-র অপেক্ষা | গড় |
+   |---|---|---|---|
+   | A আগে | 0 | 10 | 5 ms |
+   | B আগে (SJF) | 2 | 0 | **1 ms** |
+
+   - ধাপ ১: লম্বাটি আগে গেলে ছোটটি 10 ms বসে থাকে।
+   - ধাপ ২: ছোটটি আগে গেলে লম্বাটি মাত্র 2 ms বসে।
+   - ধাপ ৩: যত job-ই থাকুক, পাশাপাশি দুটির মধ্যে ছোটটিকে আগে আনলে মোট অপেক্ষা কমে। সব সাজিয়ে ফেললে যা দাঁড়ায়, সেটাই SJF।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) FCFS-এ লম্বা job সামনে পড়লে পেছনের সব ছোট job আটকে যায় (convoy effect)।
+   - (b) Round Robin সবাইকে ভাগ করে সময় দেয়, তাই দ্রুত সাড়া মেলে, কিন্তু গড় অপেক্ষা সাধারণত SJF-এর চেয়ে বেশি।
+   - (d) Priority দেখে গুরুত্ব, কাজের দৈর্ঘ্য নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - একসাথে আসা job-এর জন্য SJF optimal; আলাদা সময়ে এলে তার preemptive রূপ **SRTF** সেরা।
+   - অসুবিধা ১: burst time আগে থেকে জানা যায় না, আগের burst দেখে অনুমান করতে হয় (exponential averaging)।
+   - অসুবিধা ২: লম্বা job-এর starvation হতে পারে।
+   - দ্রুত response চাইলে Round Robin, সবচেয়ে সরল চাইলে FCFS।
 
    </blockquote>
    </details>
@@ -319,20 +429,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Stack.** Every thread has its own stack; the other three items belong to the whole process and are shared.
+   **সঠিক উত্তর: (b) Stack।** Address space, message queue আর file descriptor table পুরো process-এর, কিন্তু stack প্রতিটি thread-এর নিজের।
 
-   A **thread** is a path of execution inside a process. All threads of one process run in the same **address space** (the set of memory addresses the process can use), so they automatically share code, global data, the heap and OS resources such as open files and message queues. Each thread, however, calls its own functions in its own order. It therefore needs a private **stack** to hold its local variables and return addresses, plus its own registers and program counter.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **(a) Address Space** – the whole point of threads is that they share one address space.
-   - **(c) Message Queue** – an OS resource owned by the process; every thread can use it.
-   - **(d) File Descriptor Table** – open files belong to the process, so a file opened by one thread can be read by another.
+   একটি process-কে একটি বাসা ভাবুন, আর **thread**-গুলোকে সেই বাসার মানুষ। রান্নাঘর, টিভি, ফ্রিজ সবার; কিন্তু প্রত্যেকের নিজের একটি ডায়েরি আছে, যেখানে সে লেখে "এখন কোন কাজ করছি, এরপর কোথায় ফিরব"। এই ডায়েরিটিই **stack**।
 
-   **Remember for the exam**
-   - Private per thread: **stack, registers, program counter, thread ID, state**.
-   - Shared: **code, data, heap, files, signals, address space**.
-   - Creating and switching threads is cheaper than processes because the address space is not copied.
-   - Threads are often called **lightweight processes (LWP)**.
+   প্রশ্নের চারটি জিনিস কী:
+
+   - **Address space**: process যতগুলো memory address ব্যবহার করতে পারে তার পুরো এলাকা।
+   - **Stack**: function call-এর local variable ও return address রাখার জায়গা।
+   - **Message queue**: process-এর মধ্যে বার্তা আদান-প্রদানের একটি লাইন, OS-এর দেওয়া resource।
+   - **File descriptor table**: process কোন কোন file খুলে রেখেছে তার তালিকা।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে **NOT shared** চাওয়া হয়েছে, অর্থাৎ কোনটি thread-দের মধ্যে ভাগ হয় না।
+   - ধাপ ২: ভাবুন, "দুটি thread আলাদা function চালালে কোন জিনিসটা একটাই থাকলে গোলমাল হবে?"
+   - ধাপ ৩: একটাই stack হলে এক thread-এর return address-এর ওপর আরেকজন লিখে ফেলত। তাই stack আলাদা।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Address Space ভাগ করাই thread-এর মূল বৈশিষ্ট্য। আলাদা address space থাকলে সেটি আলাদা process হয়ে যেত।
+   - (c) Message Queue process-এর resource, যেকোনো thread সেটি ব্যবহার করতে পারে।
+   - (d) File Descriptor Table-ও process-এর। এক thread file খুললে আরেক thread সেটি পড়তে পারে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Shared নয়: **stack, registers, program counter, thread ID**।
+   - Shared: code, data, heap, open files, signal-এর ব্যবস্থা, address space।
+   - একই process-এর এক thread থেকে আরেকটিতে যাওয়া সস্তা, কারণ address space বদলাতে হয় না।
+   - Thread-কে **lightweight process**-ও বলা হয়।
 
    </blockquote>
    </details>
@@ -349,24 +476,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) The number of processes completed in a unit of time.** Throughput measures how much work the system finishes per second (or per hour).
+   **সঠিক উত্তর: (b) The number of processes completed in a unit of time.** অর্থাৎ throughput বলে, নির্দিষ্ট সময়ে system মোট কতগুলো কাজ শেষ করল।
 
-   **Throughput** is a CPU-scheduling performance measure. If a system finishes 10 processes in 1 second, its throughput is 10 processes per second. Higher throughput means the system gets more work done. It depends on how long the processes are: with long jobs it may be one per hour, with short jobs many per second.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **(a) Time required to complete one process** – this is **turnaround time** (completion time − arrival time).
-   - **(c) Total CPU time spent per process** – this is the **burst time** (or execution/service time).
-   - **(d) Ratio of busy to idle CPU time** – this is close to **CPU utilization** (percentage of time the CPU is busy).
+   একটি বেকারির কথা ভাবুন। "ঘণ্টায় কতটি রুটি বের হয়" হলো **throughput**। আর "একটি রুটি বানাতে কত সময় লাগে" সম্পূর্ণ আলাদা প্রশ্ন।
 
-   **Remember for the exam**
+   Computer-এও তাই। **Process** মানে চলমান program। একটি system যদি 5 সেকেন্ডে 50টি process শেষ করে, তাহলে:
 
-   | Criterion | Meaning | Goal |
+   $$\text{throughput} = \frac{50}{5} = 10 \text{ processes per second}$$
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: throughput-এর একক দেখুন: "প্রতি সেকেন্ডে কতটি"। তাই উত্তরে একটি **সংখ্যা** এবং একটি **সময়ের একক** দুটোই থাকবে।
+   - ধাপ ২: (a) ও (c) কেবল সময়ের কথা বলে, (d) বলে অনুপাতের কথা।
+   - ধাপ ৩: শুধু (b)-তে "number of processes" এবং "unit of time" দুটোই আছে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) একটি process শেষ হতে মোট যে সময় লাগে, সেটি **turnaround time**।
+   - (c) একটি process যতটুকু CPU সময় নেয়, সেটি **burst time** বা execution time।
+   - (d) CPU কতটা ব্যস্ত, তার মাপ **CPU utilization**-এর কাছাকাছি (utilization = মোট সময়ের কত শতাংশ CPU ব্যস্ত)।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | মাপ | মানে | কোনটা ভালো |
    |---|---|---|
-   | CPU utilization | % of time CPU is busy | Maximise |
-   | Throughput | Processes finished per unit time | Maximise |
-   | Turnaround time | Completion − Arrival | Minimise |
-   | Waiting time | Turnaround − Burst | Minimise |
-   | Response time | First CPU time − Arrival | Minimise |
+   | CPU utilization | CPU ব্যস্ত থাকার শতাংশ | যত বেশি |
+   | Throughput | একক সময়ে শেষ হওয়া process | যত বেশি |
+   | Turnaround time | completion − arrival | যত কম |
+   | Waiting time | turnaround − burst | যত কম |
+   | Response time | প্রথম সাড়া − arrival | যত কম |
 
    </blockquote>
    </details>
@@ -383,22 +523,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) When A is launched during B's execution, B is put into a ready state and A executes.** In preemptive priority scheduling, a newly arrived higher-priority task takes the CPU at once, and the interrupted task goes back to the ready state.
+   **সঠিক উত্তর: (a) When A is launched during B's execution, B is put into a ready state and A executes.** বেশি priority-র A এলে OS সাথে সাথে B-কে থামিয়ে A-কে চালায়, আর B তৈরি অবস্থাতেই লাইনে ফিরে যায়।
 
-   **Preemptive** means the OS can take the CPU away from a running task. In **priority scheduling** the CPU always goes to the highest-priority ready task. Here A has higher priority than B. If A arrives while B is running, the scheduler stops B and gives the CPU to A. B has not asked for I/O or any event; it is still able to run, so it moves to the **ready** state (the ready queue), not the waiting state. When A finishes or blocks, B continues.
+   **আগে বেসিকটা বুঝি**
 
-   ![Five-state process model: New to Ready (admit), Ready to Running (dispatch), Running to Ready (time-out), Running to Blocked (event wait), Blocked to Ready (event occurs), Running to Exit (release)](images/operating-system-five-state-process-model.webp)
-   *Figure: Five-state process model. Source: GeeksforGeeks.*
+   - **Real-time OS**: যে OS-এ জরুরি কাজের সাড়া নির্দিষ্ট সময়ের মধ্যে দিতেই হয়, যেমন গাড়ির airbag।
+   - **Preemptive**: চলন্ত task-এর হাত থেকে OS জোর করে CPU নিয়ে নিতে পারে।
+   - **Priority**: গুরুত্ব। এখানে A-র গুরুত্ব B-র চেয়ে বেশি।
 
-   Why the other options are wrong:
-   - **(b)** – B goes to *ready*, not *waiting*. The waiting (blocked) state is only for a process that waits for an event such as I/O.
-   - **(c)** and **(d)** – B has lower priority, so launching B while A runs does **not** preempt A. B just waits in the ready queue.
+   একটি task-এর তিনটি প্রধান state (অবস্থা):
 
-   **Remember for the exam**
-   - Running → Ready: preemption (higher-priority arrival or time quantum over).
-   - Running → Waiting: process requests I/O or waits for an event.
-   - Waiting → Ready: the I/O or event completes.
-   - Real-time OSes (RTOS) mostly use **preemptive priority** scheduling so urgent tasks run immediately.
+   | State | মানে |
+   |---|---|
+   | Running | এখন CPU-তে চলছে |
+   | Ready | সব তৈরি, শুধু CPU পেলেই চলবে |
+   | Waiting | I/O বা কোনো ঘটনার অপেক্ষায়, CPU দিলেও চলতে পারবে না |
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ![B চলছিল, A এলে A চলে এবং B ready থাকে, A শেষ হলে B আবার চলে](images/operating-system-preemption-a-over-b-0011.svg)
+   *হলুদ অংশটি দেখুন: A চলার সময়টুকু B ready state-এ।*
+
+   - ধাপ ১: B চলছে, এমন সময় A এলো।
+   - ধাপ ২: A-র priority বেশি এবং scheduling preemptive, তাই B থামে, A চলে।
+   - ধাপ ৩: B কোন state-এ গেল? সে কোনো I/O চায়নি, শুধু CPU হারিয়েছে। CPU পেলেই আবার চলবে। তাই সে **ready**, waiting নয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) প্রথম অংশ ঠিক, কিন্তু "waiting state" ভুল। Waiting হয় I/O বা ঘটনার জন্য।
+   - (c) B-র priority কম, তাই B এসে A-কে থামাতে পারে না।
+   - (d) এখানে দুটো ভুল: B এসে A-কে সরাতে পারে না, আর সরালেও state হতো ready।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Running → Ready: preemption বা time quantum শেষ।
+   - Running → Waiting: I/O বা event চাওয়া।
+   - Waiting → Ready: I/O শেষ। Waiting থেকে সরাসরি Running হয় না।
+   - Real-time OS-এ preemptive priority scheduling-ই বেশি ব্যবহৃত হয়।
 
    </blockquote>
    </details>
@@ -415,25 +576,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 0, 2, 4, 5** (the book's key). The arrival/burst table from the original exam is missing in this entry, so the numbers cannot be rechecked here; the method below is how the waiting times are found.
+   **সঠিক উত্তর: (a) 0, 2, 4, 5।** এটি বইয়ের দেওয়া উত্তর; মূল প্রশ্নের arrival ও burst time-এর table এখানে ছাপা হয়নি, তাই সংখ্যাগুলো সরাসরি মিলিয়ে দেখা যায় না। নিয়মটা শিখে রাখলে table পেলেই আপনি নিজে বের করতে পারবেন।
 
-   In **FCFS** (First-Come, First-Served) the processes run in order of arrival, each one to completion. For every process:
+   **আগে বেসিকটা বুঝি**
 
-   - **Start time** = the later of (its arrival time) and (the finish time of the previous process).
-   - **Finish time** = start time + burst time.
-   - **Waiting time** = start time − arrival time (the same as turnaround time − burst time).
+   - **FCFS**: যে process আগে আসে, সে আগে CPU পায় এবং কাজ শেষ করে তবে ছাড়ে।
+   - **Arrival time**: process কখন লাইনে এলো।
+   - **Burst time**: তার কতটুকু CPU সময় লাগবে।
+   - **Waiting time**: আসার পর থেকে CPU পাওয়া পর্যন্ত বসে থাকার সময়।
 
-   The first process starts as soon as it arrives, so its waiting time is always **0**. That is why every option begins with 0. Later processes wait only for the part of the earlier bursts that runs after they arrive. Small waits like 2, 4, 5 mean the processes arrived spread out over time, not all at time 0.
+   প্রতিটি process-এর জন্য তিনটি ছোট হিসাব:
 
-   Example of the method (not the exam data): arrivals 0, 1, 2, 3 and bursts 3, 3, 2, 1 give starts 0, 3, 6, 8, so waits are 0, 2, 4, 5.
+   - শুরু = নিজের arrival আর আগেরজনের শেষ, এই দুটির মধ্যে যেটি পরে।
+   - শেষ = শুরু + burst।
+   - Waiting = শুরু − arrival।
 
-   Why the other options cannot be judged here: options (b), (c) and (d) would match a different arrival/burst table; without the original table only the book's key can be reported.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
-   - FCFS is **non-preemptive** and uses a simple FIFO queue.
-   - A long first job causes the **convoy effect** (high average waiting time).
-   - Turnaround time = completion − arrival; waiting time = turnaround − burst.
-   - FCFS never causes starvation.
+   নিয়মটি দেখাতে আমি নিজে একটি উদাহরণ ধরলাম (এটি পরীক্ষার আসল table নয়, তবে একই উত্তর দেয়):
+
+   | Process | Arrival | Burst | শুরু | শেষ | Waiting |
+   |---|---|---|---|---|---|
+   | P1 | 0 | 3 | 0 | 3 | 0 − 0 = **0** |
+   | P2 | 1 | 3 | 3 | 6 | 3 − 1 = **2** |
+   | P3 | 2 | 2 | 6 | 8 | 6 − 2 = **4** |
+   | P4 | 3 | 1 | 8 | 9 | 8 − 3 = **5** |
+
+   - ধাপ ১: P1 আসামাত্র CPU পায়, তাই প্রথম সংখ্যা 0। চারটি option-ই এজন্য 0 দিয়ে শুরু।
+   - ধাপ ২: পরের প্রত্যেকে আগেরজনের শেষ থেকে শুরু করে, আর নিজের arrival বাদ দিলে waiting পাওয়া যায়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) 0, 4, 6, 14 অন্য কোনো table-এর জন্য ঠিক হতে পারত; মূল table ছাড়া কোন ভুলে এটি আসে তা বলা যায় না।
+   - (c) 0, 6, 8, 9 সম্পর্কেও একই কথা। সাধারণ ভুল হলো arrival বাদ না দিয়ে শুরুর সময়কেই waiting ধরা। ওপরের উদাহরণে তা করলে আসত 0, 3, 6, 8।
+   - (d) 0, 8, 10, 11 হতে হলে P2-কে আসার পর 8 ms বসে থাকতে হতো, বইয়ের উত্তরে তা 2 ms।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - FCFS non-preemptive, আর এতে starvation নেই।
+   - Waiting = turnaround − burst; turnaround = completion − arrival।
+   - সবাই 0-তে এলে waiting = আগের সবার burst-এর যোগফল।
+   - Arrival আলাদা হলে arrival বিয়োগ করতে ভুলবেন না।
 
    </blockquote>
    </details>
@@ -450,29 +633,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) all of the above.** The Process Control Block stores the process ID, the process state, the program counter and much more.
+   **সঠিক উত্তর: (d) all of the above।** Process ID, process state আর program counter, তিনটিই process control block-এ লেখা থাকে।
 
-   A **Process Control Block (PCB)** is a data structure that the OS keeps for every process. It is the process's "identity card". When the OS stops one process and starts another (a **context switch**), it saves the old process's details in its PCB and later reloads them, so the process can continue exactly where it stopped. The OS keeps all PCBs in the **process table**.
+   **আগে বেসিকটা বুঝি**
 
-   ![Process Control Block fields: process state, process ID, program counter, CPU registers, memory information, scheduling information and accounting information](images/operating-system-pcb-fields.webp)
-   *Figure: Fields of a Process Control Block. Source: GeeksforGeeks.*
+   **Process Control Block (PCB)** হলো OS-এর রাখা একটি তথ্যের খাতা, প্রতিটি process-এর জন্য একটি করে। রোগীর ফাইলের মতো: নাম, এখনকার অবস্থা, চিকিৎসা কোথায় থেমেছে, সব এক জায়গায়।
 
-   Main fields of a PCB:
-   - **Process ID (PID)** – a unique number for the process.
-   - **Process state** – new, ready, running, waiting or terminated.
-   - **Program counter** – address of the next instruction to run.
-   - **CPU registers** – saved register values.
-   - **Scheduling information** – priority, pointers to scheduling queues.
-   - **Memory information** – page table or base/limit registers.
-   - **Accounting information** – CPU time used, time limits.
-   - **I/O status** – open files and allocated devices.
+   খাতাটি লাগে কেন? CPU একটি process থামিয়ে আরেকটি চালায়। পরে প্রথমটিকে ঠিক আগের জায়গা থেকে চালাতে হলে কোথাও লিখে রাখতে হবে সে কোথায় ছিল। এই থামানো-চালানোর কাজকে বলে **context switch**।
 
-   Why the single options are incomplete: (a), (b) and (c) are each only one of the fields; the PCB holds all of them, so (d) is right.
+   ![PCB-র ঘরগুলো: process state, process ID, program counter, CPU registers, memory, scheduling ও accounting information](images/operating-system-pcb-fields.webp)
+   *প্রথম তিনটি ঘর দেখুন, প্রশ্নের তিনটি option-ই সেখানে আছে।*
 
-   **Remember for the exam**
-   - PCB is also called the **task control block**.
-   - PCBs are kept in kernel memory, in the **process table**.
-   - Context switch = save state into the old PCB + load state from the new PCB. It is pure overhead.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: **Process ID** লাগে চেনার জন্য। প্রতিটি process-এর নম্বর আলাদা। তাই (a) থাকে।
+   - ধাপ ২: **Process state** লাগে জানতে সে এখন ready, running নাকি waiting। তাই (b) থাকে।
+   - ধাপ ৩: **Program counter** বলে পরের কোন instruction চালাতে হবে। এটি না রাখলে process আবার শুরু থেকে চলত। তাই (c)-ও থাকে।
+   - ধাপ ৪: তিনটিই ঠিক, কাজেই উত্তর (d)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Process ID সত্যিই থাকে, কিন্তু একা এটি পুরো উত্তর নয়।
+   - (b) Process state-ও শুধু একটি ঘর।
+   - (c) Program counter-ও শুধু একটি ঘর।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - PCB-তে আরও থাকে: CPU registers, priority ও scheduling-এর তথ্য, memory-র তথ্য (যেমন page table), open files, CPU ব্যবহারের হিসাব।
+   - PCB-র আরেক নাম **task control block**।
+   - সব process-এর হিসাব মিলে তৈরি হয় **process table**।
+   - Context switch = পুরোনো process-এর তথ্য তার PCB-তে save, নতুনটির তথ্য তার PCB থেকে load। এ সময় আসল কোনো কাজ হয় না, তাই এটি overhead।
 
    </blockquote>
    </details>
@@ -489,25 +679,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) a process whose parent has not acknowledged its exit status.** A zombie has finished running, but its entry stays in the process table until the parent reads its exit status.
+   **সঠিক উত্তর: (a) a process whose parent has not acknowledged its exit status।** Zombie process-এর কাজ শেষ, কিন্তু তার parent এখনো সেই শেষ হওয়ার খবরটি নেয়নি।
 
-   When a child process ends (by calling `exit()`), Unix does not delete it completely at once. It keeps a small entry in the **process table** that holds the child's PID and **exit status** (the value it returned). The parent is expected to collect that status with `wait()` or `waitpid()`. Until it does, the dead child is a **zombie** (state `Z` in `ps`, shown as `<defunct>`). It uses no CPU or memory, only a process-table slot. Once the parent calls `wait()`, the entry is removed ("reaped").
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **(b) waiting for I/O** – that is a normal **blocked/waiting** process, still alive.
-   - **(c) stuck in deadlock** – a deadlocked process is alive but waiting forever for a resource.
-   - **(d) infinite loop** – such a process is alive and using CPU; a zombie has already terminated.
+   - Unix-এ একটি process আরেকটি process বানায়। যে বানায় সে **parent**, যাকে বানানো হয় সে **child**।
+   - Child শেষ হলে একটি সংখ্যা রেখে যায়, যা বলে কাজ ঠিকমতো হয়েছে কি না। এটিই **exit status**।
+   - **Process table** হলো OS-এর তালিকা, যেখানে সব process-এর নাম-নম্বর লেখা।
+   - Parent `wait()` ডেকে child-এর exit status বুঝে নেয়।
 
-   **Remember for the exam**
+   পরীক্ষার হলে খাতা জমা দেওয়ার মতো: লেখা শেষ, কিন্তু স্যার খাতা বুঝে না নেওয়া পর্যন্ত আপনার নাম তালিকায় ঝুলে থাকে।
 
-   | Term | Meaning |
-   |---|---|
-   | Zombie | Child finished, parent has not called `wait()` |
-   | Orphan | Parent finished first while child still runs; `init`/`systemd` (PID 1) adopts it |
-   | Reaping | Parent reads exit status with `wait()`, entry removed |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - Too many zombies can fill the process table, so no new process can be created.
-   - Prevent zombies by calling `wait()`, handling `SIGCHLD`, or ignoring `SIGCHLD`.
+   ![child exit করার পর থেকে parent wait ডাকা পর্যন্ত সময়টুকু zombie](images/operating-system-zombie-timeline-0014.svg)
+   *লাল অংশটিই zombie অবস্থা।*
+
+   - ধাপ ১: child `exit()` করল। তার memory ছেড়ে দেওয়া হলো।
+   - ধাপ ২: কিন্তু PID আর exit status OS রেখে দিল, কারণ parent চাইতে পারে।
+   - ধাপ ৩: parent `wait()` না ডাকা পর্যন্ত ওই entry থেকে যায়। মরে গেছে অথচ তালিকায় আছে, তাই নাম zombie।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) I/O-র অপেক্ষায় থাকা process জীবিত, তার state হলো waiting বা blocked।
+   - (c) Deadlock-এ আটকানো process-ও জীবিত, শুধু resource পাচ্ছে না।
+   - (d) Infinite loop-এর process তো CPU-ই খেয়ে চলেছে, সে মোটেও শেষ হয়নি।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Zombie = child শেষ, parent `wait()` ডাকেনি। `ps`-এ state `Z`, লেখা থাকে `<defunct>`।
+   - Orphan = parent আগে শেষ, child চলছে। `init` বা `systemd` (PID 1) তাকে দত্তক নেয়।
+   - Zombie CPU খায় না, কিন্তু process table-এর জায়গা দখল করে। টেবিল ভরে গেলে নতুন process বানানো যায় না।
+   - এড়াতে: `wait()` বা `waitpid()` ডাকা, অথবা `SIGCHLD`-কে `SIG_IGN` করে দেওয়া।
 
    </blockquote>
    </details>
@@ -524,25 +727,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Waiting (Blocked).** A running process that asks for I/O cannot continue until the I/O finishes, so the OS moves it to the waiting (blocked) state and gives the CPU to another process.
+   **সঠিক উত্তর: (c) Waiting (Blocked)।** I/O শেষ না হওয়া পর্যন্ত process আর এগোতে পারে না, তাই OS তাকে অপেক্ষার state-এ পাঠিয়ে CPU অন্যকে দেয়।
 
-   A process moves between states during its life. When it is **running** and needs data from a disk, keyboard or network, the I/O device is much slower than the CPU. Instead of letting the CPU sit idle, the OS puts the process into the **waiting** (also called **blocked**) state and runs another ready process. When the I/O completes, the device sends an interrupt and the process moves to **ready**. It goes back to **running** only when the scheduler picks it again.
+   **আগে বেসিকটা বুঝি**
 
-   ![Five-state process model: New to Ready (admit), Ready to Running (dispatch), Running to Ready (time-out), Running to Blocked (event wait), Blocked to Ready (event occurs), Running to Exit (release)](images/operating-system-five-state-process-model.webp)
-   *Figure: Five-state process model. Source: GeeksforGeeks.*
+   **I/O** মানে input/output: disk থেকে file পড়া, keyboard থেকে লেখা নেওয়া, network-এ কিছু পাঠানো। এগুলো CPU-র তুলনায় ভীষণ ধীর।
 
-   Why the other options are wrong:
-   - **(a) Ready** – a ready process has everything it needs except the CPU. A process waiting for I/O is not ready.
-   - **(b) Running** – it cannot keep running, because it needs the I/O result first.
-   - **(d) Terminated** – the process has not finished; it will continue after the I/O.
+   একটি process জীবনে কয়েকটি state পার হয়:
 
-   **Remember for the exam**
-   - New → Ready: admitted by the long-term scheduler.
-   - Ready → Running: dispatched by the short-term (CPU) scheduler.
-   - Running → Ready: interrupt or time quantum over.
-   - Running → Waiting: I/O request or event wait.
-   - Waiting → Ready: I/O or event completed (never directly to Running).
-   - Running → Terminated: process finishes.
+   - **New**: সবে তৈরি হচ্ছে।
+   - **Ready**: তৈরি, শুধু CPU পাওয়া বাকি।
+   - **Running**: CPU-তে চলছে।
+   - **Waiting / Blocked**: অন্য কিছুর জন্য আটকে আছে।
+   - **Terminated**: শেষ।
+
+   ![New থেকে Ready, Ready থেকে Running, Running থেকে Blocked, Blocked থেকে Ready, Running থেকে Exit](images/operating-system-five-state-process-model.webp)
+   *Running থেকে নিচের Blocked-এ যাওয়া "Event Wait" তীরটিই এই প্রশ্নের উত্তর।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: process চলতে চলতে বলল, "disk থেকে এই file-টা দাও"। তখন সে running।
+   - ধাপ ২: file আসার আগে তার করার কিছু নেই। CPU ধরে রাখলে CPU বেকার বসে থাকবে।
+   - ধাপ ৩: তাই OS তাকে **waiting** state-এ পাঠিয়ে আরেকটি ready process চালায়।
+   - ধাপ ৪: file এসে গেলে device একটি interrupt পাঠায়, আর process যায় **ready**-তে। সেখান থেকে পালা এলে আবার running।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Ready মানে CPU ছাড়া আর কিছুর অভাব নেই। এর তো I/O-র ফল দরকার।
+   - (b) Running আগে ছিল, I/O চাওয়ার পর আর থাকতে পারে না।
+   - (d) Terminated হয় সব কাজ শেষ হলে। I/O-র পরে এর কাজ বাকি আছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Running → Waiting: I/O বা event চাইলে।
+   - Waiting → **Ready** (সরাসরি Running নয়): I/O শেষ হলে।
+   - Running → Ready: time quantum শেষ বা preemption।
+   - Ready → Running: short-term scheduler বাছে, dispatcher CPU দেয়।
 
    </blockquote>
    </details>
@@ -567,34 +787,52 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 12.** Running the processes in priority order P2 → P5 → P1 → P3 → P4 gives turnaround times 1, 6, 16, 18 and 19, whose average is 60 / 5 = 12.
+   **সঠিক উত্তর: (c) 12।** Priority-র ক্রমে চালালে পাঁচটি process শেষ হয় 1, 6, 16, 18 ও 19 সময়ে, আর এদের গড় 12।
 
-   In **non-preemptive priority scheduling** the CPU goes to the ready process with the highest priority (here a lower number means higher priority), and that process runs until it finishes. All processes arrive at time 0, so we just sort them by priority. **Turnaround time (TAT)** = completion time − arrival time = completion time here.
+   **আগে বেসিকটা বুঝি**
 
-   Gantt chart:
+   Table-এর তিনটি তথ্য:
 
-   ```text
-   | P2 | P5    | P1         | P3 | P4 |
-   0    1       6            16   18   19
-   ```
+   - **Burst Time**: process-টির কতটুকু CPU সময় লাগবে।
+   - **Priority**: গুরুত্ব। প্রশ্নে বলা আছে ছোট সংখ্যা = বেশি গুরুত্ব, তাই 1 সবার আগে।
+   - সবার arrival 0, মানে সবাই শুরু থেকেই হাজির।
 
-   | Process | Priority | Burst | Completion | TAT |
-   |---|---|---|---|---|
-   | P2 | 1 | 1 | 1 | 1 |
-   | P5 | 2 | 5 | 6 | 6 |
-   | P1 | 3 | 10 | 16 | 16 |
-   | P3 | 4 | 2 | 18 | 18 |
-   | P4 | 5 | 1 | 19 | 19 |
+   **Non-preemptive** মানে একবার CPU পেলে process কাজ শেষ করে তবেই ছাড়ে।
 
-   Total TAT = 1 + 6 + 16 + 18 + 19 = 60 → average TAT = **12**.
+   **Turnaround time (TAT)** মানে আসা থেকে শেষ হওয়া পর্যন্ত মোট সময়, অর্থাৎ completion − arrival। Arrival 0 বলে এখানে TAT = শেষ হওয়ার সময়।
 
-   Why the other options are wrong:
-   - **(a) 10**, **(b) 8.6** and **(d) 9.2** – none of them matches the correct calculation. Do not confuse TAT with the average **waiting time**, which is (0 + 1 + 6 + 16 + 18) / 5 = 41 / 5 = 8.2.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
-   - Waiting time = TAT − burst. Here average waiting time = 8.2.
-   - Total of all bursts = 19 = finish time of the last process (no idle time).
-   - Priority scheduling can starve low-priority processes; fix with **aging**.
+   - ধাপ ১: priority অনুযায়ী সাজাই: P2 (1), P5 (2), P1 (3), P3 (4), P4 (5)।
+   - ধাপ ২: পরপর বসাই।
+
+   ![Gantt chart: P2 0-1, P5 1-6, P1 6-16, P3 16-18, P4 18-19](images/operating-system-priority-gantt-0016.svg)
+   *প্রতিটি box-এর ডান মাথার সংখ্যাটি লিখে নিলেই TAT পেয়ে যাবেন।*
+
+   | Process | Burst | শেষ হয় | TAT |
+   |---|---|---|---|
+   | P2 | 1 | 0 + 1 = 1 | 1 |
+   | P5 | 5 | 1 + 5 = 6 | 6 |
+   | P1 | 10 | 6 + 10 = 16 | 16 |
+   | P3 | 2 | 16 + 2 = 18 | 18 |
+   | P4 | 1 | 18 + 1 = 19 | 19 |
+
+   - ধাপ ৩: গড় করি।
+
+   $$\frac{1+6+16+18+19}{5} = \frac{60}{5} = 12$$
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 10 হতে হলে মোট TAT 50 লাগত, কিন্তু মোট 60।
+   - (b) 8.6 হতে মোট 43 লাগত। Waiting time-এর গড়ের (8.2) কাছাকাছি বলে এটি বিভ্রান্ত করতে পারে।
+   - (d) 9.2 হতে মোট 46 লাগত, কোনো process বাদ পড়লে বা যোগে ভুল হলে এমন সংখ্যা আসে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Waiting time = TAT − burst। এখানে 0, 1, 6, 16, 18; গড় 41/5 = **8.2**।
+   - শেষ process-এর completion = সব burst-এর যোগফল (19), যদি CPU মাঝে ফাঁকা না থাকে। এটি দিয়ে নিজের Gantt chart মিলিয়ে নিন।
+   - প্রশ্নে "lower number = higher priority" নাকি উল্টো, আগে সেটা দেখুন।
+   - TAT আর waiting time গুলিয়ে ফেলা এই ধরনের প্রশ্নের সবচেয়ে সাধারণ ভুল।
 
    </blockquote>
    </details>
@@ -605,30 +843,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer:** CPU scheduling is the job of the operating system that decides which process in the ready queue gets the CPU next. Two CPU scheduling algorithms are **First Come First Served (FCFS)** and **Round Robin (RR)**.
+   **সঠিক উত্তর: CPU scheduling হলো OS-এর সেই কাজ, যা ঠিক করে অপেক্ষমাণ process-গুলোর মধ্যে কে এবার CPU পাবে। দুটি algorithm: FCFS এবং Round Robin।** এটি লিখিত প্রশ্ন, তাই কোনো option নেই।
 
-   A **process** is a program in execution. Many processes may be ready to run, but one CPU core can run only one at a time. The ready processes wait in the **ready queue**, and the **CPU scheduler** (short-term scheduler) picks one of them. The **dispatcher** then gives the CPU to that process. Good scheduling keeps the CPU busy and keeps waiting time and response time low.
+   **আগে বেসিকটা বুঝি**
 
-   ![Processes P1, P2, P3 wait in the ready queue; the scheduler picks one and the CPU runs P1](images/operating-system-ready-queue-scheduler-cpu.webp)
-   *Figure: The scheduler picks a process from the ready queue for the CPU. Source: GeeksforGeeks.*
+   - **Process** মানে চলমান একটি program।
+   - একটি CPU core একবারে একটি process-ই চালাতে পারে, অথচ চলতে চায় অনেকগুলো।
+   - যারা চলার জন্য তৈরি, তারা একটি লাইনে দাঁড়ায়। এই লাইনের নাম **ready queue**।
+   - **CPU scheduler** (আরেক নাম short-term scheduler) সেই লাইন থেকে একজনকে বেছে নেয়, আর **dispatcher** তার হাতে CPU তুলে দেয়।
 
-   The two algorithms:
+   ![P1, P2, P3 ready queue-তে, scheduler একটিকে বেছে CPU-তে পাঠায়](images/operating-system-ready-queue-scheduler-cpu.webp)
+   *মাঝের scheduler-ই ঠিক করে কে আগে যাবে।*
 
-   - **FCFS** – the process that arrives first runs first, until it finishes (non-preemptive). Simple, but a long job can make short jobs wait (the *convoy effect*).
-   - **Round Robin** – each process gets a fixed small time slice (*time quantum*); when it runs out, the process goes to the back of the queue (preemptive). Good for time-sharing systems.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   পরীক্ষার খাতায় তিন ভাগে লিখুন:
 
-   | Algorithm | Preemptive? | Starvation? | Key point |
-   |---|---|---|---|
-   | FCFS | No | No | Convoy effect |
-   | SJF | No | Yes | Minimum average waiting time |
-   | SRTF | Yes | Yes | Preemptive SJF |
-   | Priority | Either | Yes (fix: aging) | Highest priority first |
-   | Round Robin | Yes | No | Time quantum; fair |
-   | Multilevel queue | Either | Possible | Separate queues by process type |
+   - ধাপ ১, সংজ্ঞা: ready queue থেকে কোন process-কে CPU দেওয়া হবে, সেই সিদ্ধান্ত নেওয়ার প্রক্রিয়াই CPU scheduling।
+   - ধাপ ২, উদ্দেশ্য: CPU-কে ব্যস্ত রাখা, আর process-গুলোর অপেক্ষার সময় কমানো।
+   - ধাপ ৩, দুটি algorithm:
+     - **FCFS** (First Come First Served): যে আগে আসে সে আগে চলে, শেষ না হওয়া পর্যন্ত ছাড়ে না। সরল, কিন্তু লম্বা কাজের পেছনে ছোট কাজ আটকে যায়।
+     - **Round Robin**: প্রত্যেকে ছোট একটি নির্দিষ্ট সময় (time quantum) পায়, কাজ বাকি থাকলে লাইনের শেষে যায়।
 
-   - Criteria: CPU utilisation, throughput, turnaround time, waiting time, response time.
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Algorithm | চলন্ত process থামানো যায়? | মূল কথা |
+   |---|---|---|
+   | FCFS | না | convoy effect |
+   | SJF | না | গড় অপেক্ষা সবচেয়ে কম |
+   | SRTF | হ্যাঁ | SJF-এর preemptive রূপ |
+   | Priority | দুভাবেই হয় | starvation, সমাধান aging |
+   | Round Robin | হ্যাঁ | time quantum, সবাই পালা পায় |
+
+   - Scheduling বিচার করার মাপ: CPU utilization, throughput, turnaround time, waiting time, response time।
 
    </blockquote>
    </details>
@@ -645,29 +892,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Priority Scheduling.** In priority scheduling the CPU always goes to the highest-priority process. If high-priority processes keep arriving, a low-priority process may wait forever — this is called *starvation*.
+   **সঠিক উত্তর: (c) Priority Scheduling।** বেশি priority-র process আসতেই থাকলে কম priority-র process CPU-র পালা না পেয়ে বসে থাকে।
 
-   **What starvation is:** *starvation* (also called *indefinite blocking*) happens when a ready process never gets the CPU because others are always chosen ahead of it. It is most likely on a busy system.
+   **আগে বেসিকটা বুঝি**
 
-   **The fix — aging:** *aging* slowly raises the priority of a process the longer it waits. In time even the lowest-priority process becomes the highest and gets to run. For example, raise a waiting process's priority by 1 every 15 minutes.
+   প্রশ্নের "স্টারভেশন" মানে অনাহার। একটি process চলতে সম্পূর্ণ প্রস্তুত, অথচ CPU বারবার অন্যদের কাছে চলে যায়। এর আরেক নাম **indefinite blocking**, অর্থাৎ কতদিন আটকে থাকবে তার ঠিক নেই।
 
-   **Why the other options are wrong:**
+   রাস্তার মোড়ে ভাবুন, VIP গাড়ি এলেই আপনাকে থামিয়ে তাদের ছেড়ে দেওয়া হয়। VIP গাড়ির স্রোত না থামলে আপনি মোড়েই দাঁড়িয়ে থাকবেন।
 
-   - (a) FCFS (First Come, First Served) — processes run strictly in arrival order, so every process eventually reaches the front. No starvation (though short jobs may wait long behind a long one — the *convoy effect*).
-   - (b) Round Robin — every process gets a fixed time slice (*time quantum*) in turn, so no one is left out.
-   - (d) FIFO — another name for FCFS; no starvation.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
+   - ধাপ ১: চারটি option-এ কে কীসের ভিত্তিতে পরের process বাছে দেখুন। FCFS ও FIFO: আসার ক্রম। Round Robin: পালা। Priority: গুরুত্ব।
+   - ধাপ ২: আসার ক্রম আর পালা এমন জিনিস, যেখানে সময় গেলে আপনার অবস্থান এগোয়।
+   - ধাপ ৩: কিন্তু গুরুত্ব সময়ের সাথে নিজে থেকে বাড়ে না। তাই পরে আসা বেশি গুরুত্বের process আপনাকে টপকাতেই থাকে। Starvation এখানেই।
+   - ধাপ ৪: গুরুত্বটাকেই অপেক্ষার সাথে বাড়িয়ে দিলে সমস্যা মেটে। এর নাম **aging**।
 
-   | Algorithm | Preemptive? | Starvation possible? | Key point |
-   |---|---|---|---|
-   | FCFS / FIFO | No | No | Convoy effect |
-   | SJF | No | Yes (long jobs) | Minimum average waiting time |
-   | SRTF | Yes | Yes (long jobs) | Preemptive SJF |
-   | Priority | Either | **Yes** | Fixed by **aging** |
-   | Round Robin | Yes | No | Time quantum; good for time-sharing |
-   | Multilevel Queue | Yes | Yes | Fixed queues by type |
-   | Multilevel Feedback Queue | Yes | Reduced | Processes move between queues |
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) FCFS-এ দেরি হয়, এমনকি লম্বা job-এর পেছনে অনেক দেরি হয় (convoy effect), কিন্তু পালা আসে।
+   - (b) Round Robin-এ প্রতি চক্করে সবাই একটি time quantum পায়।
+   - (d) FIFO (First In First Out) আসলে FCFS-এরই আরেক নাম। একই জিনিস দুই option-এ থাকলে সাধারণত কোনোটিই উত্তর নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Starvation-এর তালিকা: Priority, SJF, SRTF, fixed-priority Multilevel Queue।
+   - FCFS, FIFO, Round Robin: starvation নেই।
+   - Aging = অপেক্ষার সাথে priority বাড়ানো।
+   - Starvation আর deadlock এক নয়: deadlock-এ কয়েকজন একে অন্যের resource-এর অপেক্ষায় আটকে থাকে।
 
    </blockquote>
    </details>
@@ -684,25 +935,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) FCFS.** First-Come, First-Served is always non-preemptive: once a process gets the CPU, it keeps it until it finishes or blocks for I/O.
+   **সঠিক উত্তর: (b) FCFS।** FCFS-এ process একবার CPU পেলে তাকে কেউ মাঝপথে সরায় না, আর এর অন্য কোনো রূপও নেই।
 
-   **Non-preemptive** scheduling never forcibly takes the CPU away from a running process. **Preemptive** scheduling can stop a running process (for example, when a time slice ends or a more important process arrives). FCFS simply serves processes in arrival order and never interrupts them, so it is the purely non-preemptive algorithm in this list.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are weaker or wrong:
-   - **(a) Shortest Job First** – the basic SJF is also non-preemptive, but SJF has a preemptive form (SRTF), so it is not *always* non-preemptive. This makes the question a little ambiguous; the standard key is FCFS.
-   - **(c) Round Robin** – always preemptive; a process is stopped when its time quantum ends.
-   - **(d) Priority Scheduling** – can be preemptive or non-preemptive.
+   - **Preemptive** algorithm: OS চলন্ত process-কে মাঝখানে থামিয়ে CPU অন্যকে দিতে পারে। যেমন শিক্ষক বললেন, "সময় শেষ, এবার পরেরজন"।
+   - **Non-preemptive** algorithm: process নিজে শেষ না করলে বা I/O-র জন্য না থামলে CPU তারই। যেমন ব্যাংকের কাউন্টারে একজনের কাজ পুরো সেরে তবে পরেরজন।
 
-   **Remember for the exam**
+   **FCFS** (First Come First Served) ঠিক ব্যাংকের লাইন: আগে এলে আগে, এবং পুরোটা।
 
-   | Algorithm | Preemptive? |
-   |---|---|
-   | FCFS | Always non-preemptive |
-   | SJF | Non-preemptive (preemptive version = SRTF) |
-   | SRTF | Preemptive |
-   | Priority | Both versions exist |
-   | Round Robin | Always preemptive |
-   | Multilevel Feedback Queue | Preemptive |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রতিটি option-এর কোন কোন রূপ আছে দেখি:
+
+   | Algorithm | Non-preemptive রূপ | Preemptive রূপ |
+   |---|---|---|
+   | FCFS | আছে | নেই |
+   | Shortest Job First | আছে (সাধারণ SJF) | আছে (SRTF) |
+   | Round Robin | নেই | আছে |
+   | Priority | আছে | আছে |
+
+   শুধু FCFS-ই সবসময় non-preemptive, তাই এটিই সবচেয়ে নিরাপদ উত্তর।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Shortest Job First-এর সাধারণ রূপটিও non-preemptive, তাই প্রশ্নটি একটু অস্পষ্ট। কিন্তু এর preemptive রূপ (SRTF) আছে বলে "সবসময় non-preemptive" বলা যায় না।
+   - (c) Round Robin সময় ফুরোলেই process থামায়, তাই এটি সবসময় preemptive। (প্রশ্নে বানানটি "Rounf" ছাপা হয়েছে।)
+   - (d) Priority Scheduling দুভাবেই হতে পারে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - সবসময় non-preemptive: **FCFS**।
+   - সবসময় preemptive: **Round Robin, SRTF**।
+   - Option-এ FCFS ও SJF দুটোই থাকলে আর একটিই বাছতে হলে FCFS নিন।
+   - FCFS-এর দুর্বলতা convoy effect: লম্বা কাজের পেছনে ছোট কাজের ভিড়।
 
    </blockquote>
    </details>
@@ -719,21 +985,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) Execution time.** Execution time (also called run time or CPU/service time) is the time during which the computer is actually processing the job.
+   **সঠিক উত্তর: (গ) Execution time।** Computer যতক্ষণ সত্যি সত্যি একটি job-এর কাজ করছে, সেই সময়টুকুর নাম execution time।
 
-   When a job is in the computer, it spends time in different ways: waiting in queues, waiting for I/O, and actually being processed by the CPU. Only the last part is the **execution time**. In CPU scheduling this is called the **burst time**. It is different from compile time (when the program is translated) and from elapsed (wall-clock) time, which also includes waiting.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **(ক) Delay time** – time a job is held up or waiting, not processed.
-   - **(খ) Real time** – describes systems that must respond within a strict deadline, or wall-clock time; it is not the processing time of a job.
-   - **(ঘ) Process time** – not a standard term for this; the accepted term in textbooks and exam keys is execution time.
+   **Job** মানে computer-কে করতে দেওয়া একটি কাজ। কিন্তু job জমা দিলেই সাথে সাথে কাজ শুরু হয় না। দর্জির দোকানে কাপড় দেওয়ার মতো: কাপড় কিছুদিন তাকে পড়ে থাকে, তারপর সেলাই হয়।
 
-   **Remember for the exam**
-   - Burst time / execution time: CPU time a process needs.
-   - Waiting time: time in the ready queue.
-   - Turnaround time: completion − arrival (execution + waiting + I/O time).
-   - Response time: arrival → first time on the CPU.
-   - Elapsed (wall-clock) time = user time + system time + time spent not running.
+   - তাকে পড়ে থাকার সময় = waiting বা delay।
+   - আসল সেলাইয়ের সময় = **execution time**।
+
+   "Execute" মানে চালানো বা সম্পাদন করা, তাই execution time হলো job-টি চলার সময়। CPU scheduling-এ একেই **burst time** বলা হয়।
+
+   **মনে রাখার সহজ উপায়**
+
+   ধরুন একটি job 10:00-এ জমা পড়ল, 10:05-এ চলা শুরু করল, আর 10:08-এ শেষ হলো (মাঝে থামেনি)।
+
+   - 10:00 থেকে 10:05, এই 5 মিনিট অপেক্ষা (delay)।
+   - 10:05 থেকে 10:08, এই 3 মিনিট **execution time**। প্রশ্নের "job is processed by the computer" এই অংশকেই বোঝায়।
+   - 10:00 থেকে 10:08, পুরো 8 মিনিট turnaround time।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) Delay time হলো আটকে বা বসে থাকার সময়, তখন কাজ হচ্ছে না।
+   - (খ) Real time দিয়ে বোঝায় ঘড়ির আসল সময়, অথবা এমন system যাকে নির্দিষ্ট সময়ের মধ্যে সাড়া দিতেই হয়।
+   - (ঘ) Process time শুনতে ঠিক মনে হয়, কিন্তু এই সংজ্ঞার প্রচলিত নাম execution time।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Execution time = run time = burst time (CPU scheduling-এর ভাষায়)।
+   - Turnaround time = completion − arrival।
+   - Waiting time = turnaround − burst।
+   - Response time = জমা দেওয়া থেকে প্রথম সাড়া পর্যন্ত সময়।
 
    </blockquote>
    </details>
@@ -750,12 +1032,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) Fork ().** In Unix, `fork()` is the system call that creates a new process.
+   **সঠিক উত্তর: (c) Fork ()।** Unix-এ `fork()` ডাকলে চলমান process-এর একটি নকল তৈরি হয়, আর সেটিই নতুন process।
 
-   A **system call** is the way a program asks the OS kernel to do something for it. `fork()` makes a copy of the calling process. The original is the **parent** and the copy is the **child**. Both continue from the next line after `fork()`. The return value tells them apart:
-   - **0** in the child,
-   - **the child's PID** (a positive number) in the parent,
-   - **−1** if creation failed.
+   **আগে বেসিকটা বুঝি**
+
+   - **System call** মানে program-এর তরফ থেকে OS-এর কাছে অনুরোধ, "এই কাজটা আমার হয়ে করে দাও"। নতুন process বানানো এমনই একটি কাজ।
+   - যে process `fork()` ডাকে সে **parent**, যেটি জন্ম নেয় সে **child**।
+   - **PID** হলো প্রতিটি process-এর আলাদা নম্বর।
+
+   Fork মানে কাঁটাচামচ বা রাস্তার দুই ভাগ হয়ে যাওয়া। এক রাস্তা ধরে এসে এখান থেকে দুটি পথ।
+
+   ![PID 100-এর parent fork() ডাকলে parent পায় 101, child পায় 0](images/operating-system-fork-parent-child-0021.svg)
+   *একই `fork()` থেকে দুজন দুটি আলাদা মান পায়।*
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```c
    pid_t pid = fork();
@@ -763,16 +1053,23 @@
    else if (pid > 0)  printf("parent\n");
    ```
 
-   Why the other options are wrong:
-   - **a) Exec()** – does not create a process. It *replaces* the current process's program with a new one, keeping the same PID. It is usually called by the child after `fork()`.
-   - **b) Create Process ()** – `CreateProcess()` is the **Windows** API, not Unix.
-   - **d) None of them** – wrong, since `fork()` is correct.
+   - ধাপ ১: `fork()`-এর পরের line থেকে parent ও child দুজনেই চলতে থাকে।
+   - ধাপ ২: child পায় **0**, তাই সে `child` ছাপে।
+   - ধাপ ৩: parent পায় child-এর PID (ধনাত্মক সংখ্যা), তাই সে `parent` ছাপে।
+   - ধাপ ৪: process বানানো না গেলে parent পায় **−1**, নতুন কেউ জন্মায় না।
 
-   **Remember for the exam**
-   - n `fork()` calls in a row → 2^n processes in total (2^n − 1 children).
-   - `wait()` makes the parent wait for the child; it prevents **zombies**.
-   - `exit()` ends a process; `getpid()` / `getppid()` return own / parent PID.
-   - `vfork()` creates a child that shares the parent's memory until it calls `exec()`.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) `exec()` নতুন process বানায় না। সে বর্তমান process-এর ভেতরের program বদলে আরেকটি program বসায়, PID একই থাকে।
+   - (b) `CreateProcess()` আছে **Windows**-এ, Unix-এ নয়।
+   - (d) `fork()` ঠিক উত্তর, তাই "None of them" খাটে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `fork()` ফেরত দেয়: child-এ 0, parent-এ child-এর PID, ব্যর্থ হলে −1।
+   - পরপর n বার শর্ত ছাড়া `fork()` ডাকলে মোট process **2^n**, নতুন child 2^n − 1।
+   - Shell-এ command চালানোর চেনা ধারা: `fork()` করে child, child-এ `exec()`, parent-এ `wait()`।
+   - `getpid()` নিজের PID, `getppid()` parent-এর PID দেয়।
 
    </blockquote>
    </details>
@@ -789,20 +1086,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Shortest Job First Scheduling.** SJF needs to know how long each process will use the CPU *before* it runs, and the OS cannot know this exactly, so true SJF cannot really be implemented.
+   **সঠিক উত্তর: (c) Shortest Job First Scheduling।** কোন process কতক্ষণ CPU নেবে তা আগে থেকে জানা যায় না, তাই খাঁটি SJF বাস্তবে বানানো প্রায় অসম্ভব।
 
-   **SJF** picks the process with the smallest next **CPU burst** (the length of time it will use the CPU). It is optimal: it gives the minimum average waiting time. But the length of the next burst is in the future. The OS can only **guess** it from past behaviour, usually with *exponential averaging*: $\tau_{n+1} = \alpha t_n + (1-\alpha)\tau_n$, where $t_n$ is the last real burst and $\tau_n$ the last guess. So in practice SJF is only approximated. It is mainly used as a yardstick to compare other algorithms, and in long-term (batch) scheduling, where users give a time limit.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **(a) FCFS** – easy to build with a FIFO queue.
-   - **(b) Priority Scheduling** – easy; the OS just stores a priority number for each process.
-   - **(d) None of the above** – wrong because SJF is the impractical one.
+   প্রশ্নের "highly improbable to be implemented" মানে "বাস্তবে তৈরি করার সম্ভাবনা খুব কম"।
 
-   **Remember for the exam**
-   - SJF = optimal average waiting time, but **burst time unknown in advance**.
-   - Preemptive SJF = **SRTF** (Shortest Remaining Time First).
-   - SJF and SRTF can **starve** long jobs.
-   - Prediction formula: exponential averaging with $0 \le \alpha \le 1$ (often 0.5).
+   যেকোনো algorithm চালাতে OS-এর কিছু তথ্য লাগে। আসল প্রশ্ন হলো, তথ্যটি OS-এর হাতে আছে কি না।
+
+   **CPU burst** মানে একটি process একবারে একটানা যতক্ষণ CPU ব্যবহার করবে। SJF-কে জানতে হয় কার **পরের** burst সবচেয়ে ছোট। এ যেন ডাক্তারের চেম্বারে রোগী ঢোকার আগেই বলে দেওয়া, কার কত মিনিট লাগবে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   | Algorithm | কোন তথ্য লাগে | OS জানে? |
+   |---|---|---|
+   | FCFS | কে আগে এসেছে | হ্যাঁ |
+   | Priority | প্রতিটি process-এর priority সংখ্যা | হ্যাঁ |
+   | SJF | ভবিষ্যতে কতক্ষণ চলবে | **না** |
+
+   তাহলে SJF শেখানো হয় কেন? কারণ এটি গড় অপেক্ষার সময় সবচেয়ে কম দেয়, তাই অন্য algorithm মাপার আদর্শ। বাস্তবে OS আগের burst দেখে পরেরটি **অনুমান** করতে পারে:
+
+   $$\tau_{n+1} = \alpha t_n + (1-\alpha)\tau_n$$
+
+   এখানে $t_n$ হলো শেষবারের আসল burst, $\tau_n$ শেষবারের অনুমান, আর $\alpha$ (0 থেকে 1) বলে কোনটিকে কত গুরুত্ব দেব। যেমন $\alpha = 0.5$, আসল 6, অনুমান 10 হলে নতুন অনুমান = 0.5 × 6 + 0.5 × 10 = 8।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) FCFS বানাতে একটি সাধারণ FIFO queue-ই যথেষ্ট।
+   - (b) Priority Scheduling-এ শুধু প্রতিটি process-এর সাথে একটি সংখ্যা রাখলেই চলে।
+   - (d) None of the above হয় না, কারণ SJF-ই সেই অবাস্তব algorithm।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - SJF: optimal গড় waiting time, কিন্তু burst আগে জানা যায় না।
+   - অনুমানের পদ্ধতি: **exponential averaging**।
+   - SJF-এর preemptive রূপ SRTF; দুটিতেই লম্বা job-এর starvation হতে পারে।
+   - Batch system-এ user সময়ের সীমা বলে দিলে SJF-এর কাছাকাছি কিছু করা যায়।
 
    </blockquote>
    </details>
@@ -819,20 +1138,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Printer daemon runs as a service in Operating System.** A daemon is a background service process, and the printer daemon (for example, `lpd` or `cupsd`) keeps running in the background waiting for print jobs.
+   **সঠিক উত্তর: (d) Printer daemon runs as a service in Operating System।** Printer daemon পেছনে চুপচাপ চলতে থাকা একটি service, যে print-এর কাজ এলেই তা সামলায়।
 
-   A **daemon** is a program that runs in the background, without a user sitting at it, and provides a service to other programs. In Unix/Linux daemon names usually end in **d**: `lpd` (line printer daemon), `cupsd`, `crond`, `sshd`, `httpd`. The printer daemon takes print jobs, keeps them in a **spool** (a queue on disk), and sends them to the printer one by one.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **(a) runs in kernel mode** – daemons are ordinary user-level processes. They run in **user mode** and use system calls to talk to the kernel.
-   - **(b) jobs cannot be removed** – jobs can be cancelled from the queue, for example with `lprm` or `cancel`.
-   - **(c) runs only when printing** – it starts at boot and keeps running, waiting for new jobs, even when nothing is printing.
+   - **Daemon** মানে এমন program, যা background-এ চলে। তার কোনো window নেই, কেউ তার সামনে বসে থাকে না। Windows-এ একই জিনিসকে বলে **service**।
+   - **Spool** মানে disk-এর একটি জায়গা, যেখানে print-এর কাজগুলো লাইনে জমা থাকে। Printer ধীর, তাই সরাসরি না পাঠিয়ে আগে এখানে রাখা হয়।
 
-   **Remember for the exam**
-   - Daemon = background service process (Windows calls them **services**).
-   - **Spooling** (Simultaneous Peripheral Operations On-Line) puts jobs for a slow device into a disk queue; the print spooler is the classic example.
-   - `crond` runs scheduled jobs, `sshd` serves SSH logins, `httpd` serves web pages.
-   - A daemon has no controlling terminal and is often a child of `init`/`systemd`.
+   Printer daemon যেন ফটোকপির দোকানের কর্মচারী। কাগজ জমা পড়লে একটির পর একটি ছাপে, আর কাজ না থাকলেও দোকানে বসে থাকে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: আপনি Print চাপলেন। কাজটি গেল spool queue-তে।
+   - ধাপ ২: Printer daemon (Unix-এ যেমন `lpd`) queue দেখে কাজটি printer-এ পাঠাল।
+   - ধাপ ৩: আপনি ততক্ষণে অন্য কাজ করছেন। অর্থাৎ daemon সবাইকে পেছন থেকে সেবা দিচ্ছে, এটাই service।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Daemon সাধারণ process-এর মতো **user mode**-এ চলে। Kernel mode হলো OS-এর মূল অংশের বিশেষ ক্ষমতার অবস্থা, দরকার হলে daemon system call দিয়ে kernel-কে অনুরোধ করে।
+   - (b) Queue থেকে কাজ বাদ দেওয়া যায়, যেমন `lprm` command দিয়ে।
+   - (c) `lpd` সাধারণত computer চালু হওয়ার সময়ই শুরু হয় এবং নতুন কাজের অপেক্ষায় চলতেই থাকে, ছাপা না হলেও।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Daemon = background service process।
+   - Unix/Linux-এ daemon-এর নামের শেষে সাধারণত **d** থাকে: `lpd`, `sshd`, `httpd`, `crond`।
+   - Spooling-এর সবচেয়ে চেনা উদাহরণ print queue।
+   - `lpr` কাজ পাঠায়, `lpq` queue দেখায়, `lprm` কাজ বাদ দেয়।
 
    </blockquote>
    </details>
@@ -849,28 +1181,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Cron job.** A cron job is a command that the `cron` daemon runs automatically at fixed times, dates or intervals.
+   **সঠিক উত্তর: (b) Cron job।** নির্দিষ্ট সময়ে বা নির্দিষ্ট সময় পরপর নিজে নিজে চলার জন্য ঠিক করে রাখা কাজকেই cron job বলে।
 
-   **cron** is a background service (daemon) in Unix/Linux. Each user can keep a **crontab** (cron table) file, edited with `crontab -e`. Every line in it has five time fields followed by the command:
+   **আগে বেসিকটা বুঝি**
+
+   মোবাইলে যেমন প্রতিদিন ভোর 6টার alarm একবার দিয়ে রাখলেই চলে, Unix/Linux-এ তেমন ব্যবস্থার নাম **cron**। এটি একটি daemon, মানে পেছনে সবসময় চলতে থাকা program। প্রতি মিনিটে সে দেখে, এখন কোনো কাজের সময় হলো কি না।
+
+   কাজের তালিকাটি যে file-এ থাকে তার নাম **crontab** (cron table)। প্রতি line-এ পাঁচটি সময়ের ঘর, তারপর command।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   একটি line ভেঙে দেখি:
 
    ```text
-   MIN HOUR DAY-OF-MONTH MONTH DAY-OF-WEEK  COMMAND
-   30  2    *            *     *            /home/user/backup.sh
+   30 2 * * * /home/user/backup.sh
    ```
 
-   The example runs a backup script every day at 02:30. The cron daemon checks the crontab files every minute and runs any job whose time matches.
+   | ঘর | মান | মানে |
+   |---|---|---|
+   | minute (0-59) | 30 | 30 মিনিটে |
+   | hour (0-23) | 2 | রাত 2টায় |
+   | day of month (1-31) | * | প্রতিদিন |
+   | month (1-12) | * | প্রতি মাসে |
+   | day of week (0-7) | * | যেকোনো বারে |
 
-   Why the other options are wrong:
-   - **(a) Batch job** – a group of jobs run together without user interaction, but not necessarily at repeating fixed times. (In Unix the `batch` command runs a job when system load is low.)
-   - **(c) Shell Script** – just a file of shell commands; it runs only when someone or something starts it.
-   - **(d) None of the above** – wrong, since cron job is correct.
+   অর্থাৎ প্রতি রাতে 02:30-এ backup চলবে। প্রশ্নের "run periodically at fixed times or intervals" ঠিক এটাই।
 
-   **Remember for the exam**
-   - `crontab -e` edit, `crontab -l` list, `crontab -r` remove.
-   - Field ranges: minute 0–59, hour 0–23, day 1–31, month 1–12, weekday 0–7 (0 and 7 = Sunday).
-   - `*` means "every"; `*/5` in the minute field means "every 5 minutes".
-   - `at` runs a job **once** at a given time; cron runs it **repeatedly**.
-   - Windows equivalent: **Task Scheduler**.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Batch Job মানে একগুচ্ছ কাজ, যা মানুষের হস্তক্ষেপ ছাড়া একসাথে চলে। কিন্তু নির্দিষ্ট সময় পরপর চলতেই হবে এমন কথা নেই।
+   - (c) Shell Script হলো command লেখা একটি file। কেউ চালালে তবেই চলে। Cron চাইলে সেটিকে চালাতে পারে।
+   - (d) None of the above নয়, কারণ (b) হুবহু মিলে যায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ঘরের ক্রম: minute, hour, day of month, month, day of week।
+   - Day of week-এ 0 আর 7 দুটোই Sunday।
+   - `*` মানে "প্রতিটি"; minute-এর ঘরে `*/5` মানে প্রতি 5 মিনিটে।
+   - `crontab -e` বদলানো, `-l` দেখা, `-r` মুছে ফেলা।
+   - `at` কাজ চালায় **একবার**, cron চালায় **বারবার**। Windows-এর বিকল্প Task Scheduler।
 
    </blockquote>
    </details>
@@ -887,23 +1236,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) Difficulty in managing concurrency.** When many threads share the same data, keeping them from interfering with each other is hard, so concurrency is the main disadvantage of multithreading.
+   **সঠিক উত্তর: (d) Difficulty in managing concurrency।** অনেক thread একই data নিয়ে একসাথে কাজ করলে তাদের সামলানোই কঠিন হয়ে পড়ে, এটিই multithreading-এর অসুবিধা।
 
-   **Multithreading** means one process runs several threads at the same time. The threads share the process's memory (the same **address space**). This brings big benefits, but the sharing is also the danger. If two threads update the same variable at the same time, the result can depend on timing; this bug is a **race condition**. To stop it, programmers use locks, mutexes and semaphores. Wrong use of locks can cause **deadlock** (threads wait for each other forever). Such bugs appear only sometimes, so they are very hard to test and debug.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong (they are advantages):
-   - **a) Share the same address space** – lets threads use the same data without copying; this is *resource sharing*, a benefit.
-   - **b) Simultaneous access to multiple application** – doing several tasks at once keeps the program responsive; a benefit.
-   - **c) Low cost communication** – threads talk through shared memory without costly system calls; a benefit (*economy*).
+   - **Thread** হলো একটি program-এর ভেতরে কাজের একটি ধারা।
+   - **Multithreading** মানে একই process-এর ভেতর একসাথে কয়েকটি thread চলা।
+   - **Concurrency** মানে একই সময়কালে কয়েকটি কাজ এগিয়ে চলা।
 
-   **Remember for the exam**
+   একই রান্নাঘরে চারজন রাঁধলে কাজ দ্রুত হয়। কিন্তু দুজন একই হাঁড়িতে আলাদাভাবে লবণ দিলে তরকারি নষ্ট। Multithreading-এর সুবিধা আর অসুবিধা দুটোই এই গল্পে আছে।
 
-   | Benefits of multithreading | Problems of multithreading |
-   |---|---|
-   | Responsiveness | Race conditions |
-   | Resource sharing | Deadlock |
-   | Economy (cheap to create and switch) | Hard to test and debug |
-   | Uses multi-core CPUs (scalability) | One bad thread can crash the whole process |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ধরুন `balance = 100`, দুটি thread একসাথে 50 করে যোগ করবে। ঠিক ফল 200।
+
+   | ধাপ | Thread 1 | Thread 2 | balance |
+   |---|---|---|---|
+   | ১ | পড়ল 100 | | 100 |
+   | ২ | | পড়ল 100 | 100 |
+   | ৩ | লিখল 150 | | 150 |
+   | ৪ | | লিখল 150 | **150** |
+
+   50 টাকা উধাও! কে আগে চলল তার ওপর ফল বদলে যাওয়াকে বলে **race condition**। ঠেকাতে lock লাগে, আর lock ভুলভাবে ব্যবহার করলে deadlock হয়। এই ঝামেলাই "difficulty in managing concurrency"।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Share the same address space: একই memory ভাগ করায় data copy করতে হয় না। এটি সুবিধা (resource sharing)।
+   - (b) Simultaneous access to multiple application: একসাথে কয়েকটি কাজ চালানো যায়, program আটকে থাকে না। এটিও সুবিধা।
+   - (c) Low cost communication: thread-রা ভাগ করা memory দিয়েই কথা বলে, খরচ কম। সুবিধা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - চারটি সুবিধা: **responsiveness, resource sharing, economy, scalability**।
+   - অসুবিধা: race condition, deadlock, debug করা কঠিন।
+   - Concurrency সামলানোর হাতিয়ার: mutex, semaphore, monitor।
+   - একটি thread মারাত্মক ভুল করলে পুরো process বন্ধ হয়ে যেতে পারে।
 
    </blockquote>
    </details>
@@ -920,23 +1287,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Difficulty in managing concurrency.** When many threads share the same data, keeping them from interfering with each other is hard, so concurrency is the main disadvantage of multithreading.
+   **সঠিক উত্তর: (d) Difficulty in managing concurrency।** চারটির মধ্যে শুধু এটিই সমস্যা, বাকি তিনটি আসলে multithreading-এর সুবিধা।
 
-   **Multithreading** means one process runs several threads at the same time. The threads share the process's memory (the same **address space**). This brings big benefits, but the sharing is also the danger. If two threads update the same variable at the same time, the result can depend on timing; this bug is a **race condition**. To stop it, programmers use locks, mutexes and semaphores. Wrong use of locks can cause **deadlock** (threads wait for each other forever). Such bugs appear only sometimes, so they are very hard to test and debug.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong (they are advantages):
-   - **(a) Share the same address space** – lets threads use the same data without copying; this is *resource sharing*, a benefit.
-   - **(b) Low cost communication** – threads talk through shared memory without costly system calls; a benefit (*economy*).
-   - **(c) Simultaneous access to multiple applications** – doing several tasks at once keeps the program responsive; a benefit.
+   একটি word processor ভাবুন। আপনি লিখছেন, একই সময়ে সে বানান দেখছে এবং file save করছে। এই তিনটি কাজ তিনটি **thread**, আর সবগুলো আছে একই **process**-এর (চলমান program) ভেতরে।
 
-   **Remember for the exam**
+   Thread-গুলো একই memory ব্যবহার করে। এই একটি বৈশিষ্ট্য থেকেই ভালো আর মন্দ দুটোই আসে:
 
-   | Benefits of multithreading | Problems of multithreading |
-   |---|---|
-   | Responsiveness | Race conditions |
-   | Resource sharing | Deadlock |
-   | Economy (cheap to create and switch) | Hard to test and debug |
-   | Uses multi-core CPUs (scalability) | One bad thread can crash the whole process |
+   - ভালো: data ভাগ করা সহজ ও সস্তা।
+   - মন্দ: একজন যে লেখা save করছে, আরেকজন ঠিক তখনই তা বদলে ফেলতে পারে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রশ্ন চাইছে **disadvantage**, মানে অসুবিধা। প্রতিটি option-এর পাশে "এটা পেলে আমি খুশি হব কি?" লিখে দেখুন:
+
+   | Option | খুশি হব? | ধরন |
+   |---|---|---|
+   | Share the same address space | হ্যাঁ, data copy লাগে না | সুবিধা |
+   | Low cost communication | হ্যাঁ, খরচ কম | সুবিধা |
+   | Simultaneous access to multiple applications | হ্যাঁ, একসাথে অনেক কাজ | সুবিধা |
+   | Difficulty in managing concurrency | না, "difficulty" মানেই ঝামেলা | **অসুবিধা** |
+
+   Concurrency সামলানো কঠিন কেন? কোন thread কখন চলবে, তা প্রতিবার আলাদা হতে পারে। তাই ভুল কখনো দেখা দেয়, কখনো দেয় না। এমন ভুল খুঁজে বের করা খুব কঠিন।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) একই address space (process-এর memory এলাকা) ভাগ করা resource sharing-এর সুবিধা দেয়।
+   - (b) Thread-দের যোগাযোগে আলাদা process-এর মতো ভারী ব্যবস্থা লাগে না, তাই এটি সুবিধা।
+   - (c) একসাথে কয়েকটি কাজ চালানোয় program সাড়া দিতে থাকে, এটি responsiveness।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Race condition**: ফল নির্ভর করে কোন thread আগে চলল তার ওপর।
+   - **Deadlock**: দুটি thread একে অন্যের lock-এর জন্য চিরকাল অপেক্ষায়।
+   - সমাধানের পথ: synchronization, অর্থাৎ mutex বা semaphore দিয়ে একবারে একজনকে ঢুকতে দেওয়া।
+   - Thread বানানো ও বদলানো process-এর চেয়ে সস্তা।
 
    </blockquote>
    </details>
@@ -953,26 +1339,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) Turnaround time.** Turnaround time is the total time from when a process arrives until it completes.
+   **সঠিক উত্তর: (c) Turnaround time।** একটি process আসার মুহূর্ত থেকে তার কাজ পুরো শেষ হওয়া পর্যন্ত মোট সময়কেই turnaround time বলে।
 
-   **Turnaround time (TAT)** = completion time − arrival time. It includes everything the process goes through: waiting in the ready queue, running on the CPU, and waiting for I/O. For example, if a process arrives at 2 ms and finishes at 15 ms, its turnaround time is 13 ms. Scheduling algorithms try to keep the average turnaround time low.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **a) Waiting time** – only the time spent waiting in the ready queue (TAT − burst time).
-   - **b) Response time** – the time from arrival until the process gets the CPU for the **first** time. It matters in interactive systems.
-   - **d) Throughput** – the number of processes completed per unit of time, not the time of one process.
+   রেস্টুরেন্টে ঢোকা থেকে খেয়ে বের হওয়া পর্যন্ত মোট সময়টা ভাবুন। এর মধ্যে টেবিলের অপেক্ষা আছে, খাওয়া আছে, বিলের অপেক্ষাও আছে। সব মিলিয়ে যা, computer-এর ভাষায় সেটাই **turnaround time (TAT)**।
 
-   **Remember for the exam**
+   - **Arrival**: process কখন এলো।
+   - **Completion**: কখন তার কাজ শেষ হলো।
 
-   | Term | Formula |
-   |---|---|
-   | Turnaround time | Completion − Arrival |
-   | Waiting time | Turnaround − Burst |
-   | Response time | First run − Arrival |
-   | Throughput | Processes done ÷ time |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - For FCFS and non-preemptive algorithms, response time = waiting time.
-   - SJF minimises average waiting (and turnaround) time.
+   ধরুন process এলো 2 ms-এ, প্রথম CPU পেল 5 ms-এ, শেষ হলো 15 ms-এ।
+
+   ![2 ms-এ arrival, 5 ms-এ প্রথম CPU, 15 ms-এ completion; turnaround 13 ms, response 3 ms](images/operating-system-turnaround-timeline-0027.svg)
+   *লাল দাগটি পুরো পথ জুড়ে, নীল দাগটি শুধু প্রথম CPU পাওয়া পর্যন্ত।*
+
+   - ধাপ ১: প্রশ্নে বলা হয়েছে "from the process arrival to the completion"।
+   - ধাপ ২: ছবিতে এই অংশটি লাল দাগ।
+   - ধাপ ৩: হিসাব: 15 − 2 = **13 ms**। এর ভেতরে লাইনে অপেক্ষা, CPU আর I/O সব ধরা আছে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Waiting time শুধু ready queue-তে বসে থাকার অংশ, পুরো পথ নয়।
+   - (b) Response time শুরু হয় একই জায়গায়, কিন্তু থামে **প্রথমবার** সাড়া পেলেই। ছবিতে 3 ms।
+   - (d) Throughput সময় নয়, একক সময়ে কতটি process শেষ হলো তার সংখ্যা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - TAT = completion − arrival।
+   - Waiting time = TAT − burst time (I/O না থাকলে)।
+   - Response time = প্রথম CPU পাওয়া − arrival।
+   - Non-preemptive algorithm-এ (যেমন FCFS) response time আর waiting time সমান, কারণ একবার শুরু হলে আর থামে না।
 
    </blockquote>
    </details>
@@ -989,27 +1387,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) Sleep.** The standard process states are New, Ready, Running, Waiting (Blocked) and Terminated. "Sleep" is not one of the standard state names.
+   **সঠিক উত্তর: (b) Sleep।** বইয়ের পাঁচটি process state হলো New, Ready, Running, Waiting ও Terminated; এই তালিকায় Sleep নামটি নেই।
 
-   A **process** is a program in execution. In the classic **five-state model**, it moves through:
-   - **New** – being created.
-   - **Ready** – loaded in memory, waiting for the CPU.
-   - **Running** – its instructions are being executed.
-   - **Waiting / Blocked** – waiting for I/O or some event.
-   - **Terminated (Exit)** – finished.
+   **আগে বেসিকটা বুঝি**
 
-   ![Five-state process model: New to Ready (admit), Ready to Running (dispatch), Running to Ready (time-out), Running to Blocked (event wait), Blocked to Ready (event occurs), Running to Exit (release)](images/operating-system-five-state-process-model.webp)
-   *Figure: Five-state process model. Source: GeeksforGeeks.*
+   **Process state** মানে একটি process এই মুহূর্তে জীবনের কোন ধাপে আছে। চাকরিপ্রার্থীর সাথে মিলিয়ে দেখুন:
 
-   Why the other options are wrong: **a) New**, **c) Terminated** and **d) Ready** are all standard states in the five-state model.
+   | State | Process-এর অবস্থা | চাকরিপ্রার্থী |
+   |---|---|---|
+   | New | তৈরি হচ্ছে | আবেদন জমা দিল |
+   | Ready | CPU-র অপেক্ষায় লাইনে | বোর্ডের বাইরে বসে আছে |
+   | Running | CPU-তে চলছে | ভেতরে ভাইভা দিচ্ছে |
+   | Waiting / Blocked | I/O বা ঘটনার অপেক্ষায় | ফেলে আসা সার্টিফিকেট আনতে পাঠিয়েছে |
+   | Terminated | শেষ | ভাইভা শেষ |
 
-   Note: Linux tools such as `ps` describe a blocked process as "sleeping" (`S` or `D`), but that is just Linux's name for the waiting state. In textbook terms the state is called waiting/blocked, so "Sleep" is the expected answer.
+   ![পাঁচ state-এর ছবি: New, Ready, Running, Blocked, Exit এবং তাদের মধ্যে তীর](images/operating-system-five-state-process-model.webp)
+   *পাঁচটি box-এর কোনোটির নাম Sleep নয়। এখানে Blocked মানে Waiting, Exit মানে Terminated।*
 
-   **Remember for the exam**
-   - Seven-state model adds **Suspend Ready** and **Suspend Blocked** (process swapped out to disk).
-   - Only one process per CPU can be **Running** at a time.
-   - The **PCB** stores the current state of each process.
-   - Long-term scheduler: New → Ready. Short-term scheduler: Ready → Running. Medium-term scheduler: suspend/resume (swapping).
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে "**not** the state" আছে, তাই যেটি তালিকার বাইরে সেটি খুঁজি।
+   - ধাপ ২: New, Terminated, Ready তিনটিই ওপরের table-এ আছে।
+   - ধাপ ৩: বাকি থাকে Sleep, এটিই উত্তর।
+
+   একটি খটকা থাকতে পারে: Linux-এ `ps` দিলে `S` (sleeping) দেখায়। সেটি Linux-এর দেওয়া নাম, বইয়ের ভাষায় ওই অবস্থাটিই **Waiting**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) New একটি আসল state, process তখন সবে তৈরি হচ্ছে।
+   - (c) Terminated আসল state, process-এর কাজ শেষ।
+   - (d) Ready আসল state, শুধু CPU পাওয়া বাকি।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - পাঁচ state: **New, Ready, Running, Waiting, Terminated**।
+   - একটি CPU core-এ একসাথে একটি process-ই Running থাকে।
+   - Seven-state model-এ আরও দুটি যোগ হয়: Suspend Ready ও Suspend Blocked, যখন process-কে RAM থেকে disk-এ সরানো হয়।
+   - Process-এর বর্তমান state লেখা থাকে তার **PCB**-তে।
 
    </blockquote>
    </details>
@@ -1026,26 +1440,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Queuing diagram.** Operating-system textbooks (Silberschatz/Galvin) state that a common way to show process scheduling is a *queueing diagram*.
+   **সঠিক উত্তর: (c) Queuing diagram।** Process-গুলো কোন লাইন থেকে কোন লাইনে যায়, তা এই ছবিতে এক নজরে দেখানো হয়, তাই scheduling বোঝাতে এটিই প্রচলিত।
 
-   A **queueing diagram** draws each queue as a rectangle and each resource (CPU, I/O device) as a circle. Arrows show how processes move. A new process enters the **ready queue**, waits there until the CPU is given to it (dispatch), and then may:
-   - issue an I/O request and go to an **I/O (device) queue**,
-   - create a child process and wait for it,
-   - be removed by an interrupt or time-slice expiry and go back to the ready queue.
+   **আগে বেসিকটা বুঝি**
 
-   So the diagram shows the whole flow of processes between queues and resources at a glance.
+   - **Process scheduling** মানে কোন process কখন CPU পাবে তা ঠিক করা।
+   - **Queue** মানে লাইন। CPU-র জন্য লাইন = ready queue, device-এর জন্য লাইন = I/O queue।
+   - **Representation** মানে উপস্থাপন, অর্থাৎ বিষয়টিকে এঁকে দেখানোর উপায়।
 
-   Why the other options are wrong:
-   - **(a) Static diagram** – not an OS term for scheduling.
-   - **(b) Scheduling queues** – these are the *things* drawn in the diagram (job queue, ready queue, device queues), not the representation itself.
-   - **(d) Process control block** – the data structure that stores one process's information; it does not represent scheduling flow.
+   **Queuing diagram** হলো এই লাইনগুলো আর তাদের মধ্যে চলাচলের মানচিত্র।
 
-   **Remember for the exam**
-   - **Job queue** – all processes in the system.
-   - **Ready queue** – processes in main memory, ready to run.
-   - **Device queue** – processes waiting for a particular I/O device.
-   - Queues are usually stored as **linked lists of PCBs**.
-   - Long-term, short-term and medium-term schedulers move processes between these queues.
+   ![ready queue থেকে CPU, তারপর I/O queue, time slice শেষ বা child-এর অপেক্ষা হয়ে আবার ready queue](images/operating-system-queueing-diagram-0029.svg)
+   *CPU থেকে বের হওয়া তীরগুলো অনুসরণ করুন: শেষ না হলে সব পথই আবার ready queue-তে ফেরে।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: নতুন process ঢোকে ready queue-তে, পালা এলে CPU পায় (dispatch)।
+   - ধাপ ২: এরপর কয়েকটি ঘটনার একটি ঘটে: কাজ শেষ, I/O চাওয়া, time slice ফুরানো, বা child process-এর জন্য অপেক্ষা।
+   - ধাপ ৩: এই পুরো আসা-যাওয়া লিখে বোঝানো কঠিন, ছবিতে সহজ। তাই scheduling-এর সাধারণ উপস্থাপন queuing diagram।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Static diagram নামে scheduling-এর কোনো প্রচলিত ছবি নেই। আর scheduling হলো চলাচল, স্থির কিছু নয়।
+   - (b) Scheduling queues হলো ছবির ভেতরের **জিনিস** (লাইনগুলো), ছবিটি নয়। এই option-টিই সবচেয়ে বেশি ভুল করায়।
+   - (d) Process control block একটি process-এর তথ্যের খাতা, চলাচলের ছবি নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Diagram-এ box = queue, গোল = resource (CPU, I/O device), তীর = process-এর চলাচল।
+   - **Job queue**: system-এর সব process। **Ready queue**: RAM-এ, CPU-র অপেক্ষায়। **Device queue**: কোনো device-এর অপেক্ষায়।
+   - এসব queue সাধারণত PCB-র linked list হিসেবে রাখা হয়।
 
    </blockquote>
    </details>
@@ -1062,20 +1486,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) A linked list.** A scheduling queue such as the ready queue is generally stored as a linked list of PCBs.
+   **সঠিক উত্তর: (c) A linked list।** লাইনে process অনবরত ঢোকে আর বের হয়, linked list-এ এই কাজ শুধু pointer বদলেই করা যায়।
 
-   Each process is represented by a **PCB** (Process Control Block). The queue has a **header** that points to the first and last PCB, and each PCB has a pointer field to the next PCB in the queue. Processes join and leave queues all the time, and the scheduler may take a process from the middle (for example, by priority). A **linked list** allows inserting and removing a PCB just by changing pointers, with no shifting of data and no fixed size limit.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **(a) A linear array** – has a fixed size, and removing an element from the middle needs shifting other elements.
-   - **(b) A stack** – works last-in, first-out, which would let the newest process run first and starve older ones.
-   - **(d) A tree** – possible for special schedulers (Linux CFS uses a red-black tree), but it is not the *general* textbook answer.
+   - **Scheduling queue** মানে process-দের লাইন, যেমন ready queue (CPU-র জন্য লাইন)।
+   - লাইনে process নিজে দাঁড়ায় না, থাকে তার **PCB** (Process Control Block), অর্থাৎ process-টির তথ্যের খাতা।
+   - **Linked list** হলো এমন তালিকা, যেখানে প্রতিটি সদস্য জানে তার **পরের জন কে**। এই "পরের জনের ঠিকানা"-কেই বলে pointer।
 
-   **Remember for the exam**
-   - Ready queue = linked list of PCBs with head and tail pointers.
-   - FCFS ready queue = a FIFO queue.
-   - Priority queues can be built with a heap or sorted list.
-   - Linux's Completely Fair Scheduler (CFS) uses a **red-black tree** ordered by virtual runtime.
+   ![head থেকে P3, P7, P2-র PCB পরপর next pointer দিয়ে যুক্ত, tail শেষেরটিকে দেখায়](images/operating-system-ready-queue-linked-list-0030.svg)
+   *Head দেখায় প্রথম PCB, tail দেখায় শেষ PCB, আর শেষেরটির next হলো NULL (আর কেউ নেই)।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ধরুন ছবির মাঝের P7-কে লাইন থেকে সরাতে হবে।
+
+   - ধাপ ১: linked list-এ P3-এর next-কে P7-এর বদলে P2-র দিকে ঘুরিয়ে দিলেই হলো। আর কাউকে নড়তে হলো না।
+   - ধাপ ২: নতুন process এলে শেষের PCB-র next আর tail বদলালেই সে লাইনে ঢুকে গেল।
+   - ধাপ ৩: কতজন আসবে আগে থেকে জানার দরকারও নেই, তালিকা ইচ্ছেমতো লম্বা হয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Linear array-র (option-এ "liner" ছাপা) মাপ আগে ঠিক করতে হয়, আর মাঝ থেকে একজন সরালে পেছনের সবাইকে এক ঘর করে সরাতে হয়।
+   - (b) Stack-এ যে শেষে আসে সে আগে বের হয় (LIFO)। তাহলে পুরোনো process আটকে থাকত।
+   - (d) Tree বিশেষ scheduler-এ লাগে, যেমন Linux-এর CFS red-black tree ব্যবহার করে। কিন্তু প্রশ্নে "generally" বলা আছে, সাধারণ উত্তর linked list।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Ready queue = **PCB-র linked list**, header-এ প্রথম ও শেষ PCB-র pointer।
+   - FCFS-এর ready queue = FIFO queue।
+   - Linux CFS: red-black tree, সাজানো হয় virtual runtime দিয়ে।
 
    </blockquote>
    </details>
@@ -1092,19 +1532,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Virtual processors.** To run several programs, the OS creates a number of *virtual processors*, one for each program, and shares the single real CPU among them.
+   **সঠিক উত্তর: (c) Virtual processors।** আসল CPU একটি হলেও OS প্রতিটি program-কে নিজের একটি করে "যেন আলাদা" CPU দেয়, তার নাম virtual processor।
 
-   A real computer may have only one CPU, yet many programs seem to run at the same time. The OS does this by giving each running program its own **virtual processor** – in practice a **process**. Each process has its own program counter, registers and memory, so it behaves as if it owns a whole CPU. The OS keeps these virtual processors in a **process table** and switches the real CPU between them very quickly (a **context switch**). This idea is called **CPU virtualization** or *time sharing*. This sentence comes from Tanenbaum & van Steen's *Distributed Systems* chapter on processes.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **(a) Processors** – the OS cannot create real hardware processors; it can only share the ones that exist.
-   - **(b) Threads** – a thread runs inside a process; the OS creates a process (virtual processor) to run a program, and threads are a finer split inside it.
-   - **(d) Kernel** – there is only one kernel, the core of the OS; it is not created per program.
+   - **Processor** বা CPU হলো আসল যন্ত্র, যা instruction চালায়।
+   - **Virtual** মানে আসলে নেই, কিন্তু আছে বলে মনে হয়।
 
-   **Remember for the exam**
-   - Process = virtual processor = program in execution.
-   - Concurrency transparency: processes sharing a CPU do not notice each other.
-   - Context switching between processes is costly (save/restore registers, change memory maps); threads make it cheaper.
+   একজন দাবাড়ু যদি একসাথে 20 জনের সাথে খেলেন, তিনি এক টেবিলে চাল দিয়ে পরের টেবিলে যান। প্রত্যেক প্রতিপক্ষের মনে হয় তিনি তাঁর সাথেই খেলছেন। CPU-ও তাই করে: খুব দ্রুত এক program থেকে আরেকটিতে যায়, আর প্রতিটি program ভাবে CPU তার একার।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: শূন্যস্থানের পরের অংশ পড়ুন: "each one for running a different program"। অর্থাৎ প্রতিটি program-এর জন্য একটি করে কিছু।
+   - ধাপ ২: OS আসল CPU বানাতে পারে না, তাই সে বানায় CPU-র **ভান**, অর্থাৎ virtual processor।
+   - ধাপ ৩: প্রতিটি virtual processor-এর হিসাব (register-এর মান, memory, খোলা file) সে লিখে রাখে **process table**-এ।
+   - ধাপ ৪: virtual processor-এ চলা সেই program-ই হলো **process**।
+
+   বাক্যটি distributed systems-এর পাঠ্যবইয়ের process অধ্যায়ের পরিচিত বাক্য, এজন্য হুবহু শব্দটি মনে রাখা দরকার।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Processors হলো hardware, OS সেগুলো তৈরি করতে পারে না, শুধু ভাগ করে দেয়।
+   - (b) Threads একটি process-এর **ভেতরের** কাজের ধারা। আলাদা program-এর জন্য লাগে আলাদা process।
+   - (d) Kernel হলো OS-এর মূল অংশ। এটি একটাই থাকে, program প্রতি একটি নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Process = একটি virtual processor-এ চলমান program।
+   - CPU এক process থেকে আরেকটিতে যাওয়াকে বলে **context switch**।
+   - Process বদলানোর খরচ thread বদলানোর চেয়ে বেশি, কারণ memory-র ব্যবস্থাও বদলাতে হয়।
+   - এক CPU-কে সময় ভাগ করে সবাইকে দেওয়ার নাম time sharing।
 
    </blockquote>
    </details>
@@ -1121,24 +1578,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) independent of n.** The number of CPUs limits how many processes can be *running*, not how many can be *ready*.
+   **সঠিক উত্তর: (D) independent of n।** Ready মানে CPU-র জন্য অপেক্ষায় থাকা, আর লাইনে কতজন দাঁড়াবে তা CPU-র সংখ্যা দিয়ে ঠিক হয় না।
 
-   A process in the **ready** state is in main memory and has everything it needs except the CPU. It waits in the **ready queue**. With n CPUs, at most **n** processes can be in the **running** state at the same moment (one per CPU). But the ready queue can hold any number of waiting processes; its length depends on how many processes exist and on memory, not on n. This is GATE CS 2015 (Set 3), and its accepted answer is "independent of n".
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **A) n** – this is the maximum number of **running** processes, not ready ones.
-   - **B) n²** and **C) 2n** – no rule ties the ready queue size to these values.
+   ব্যাংকে n টি কাউন্টার আছে ধরুন।
 
-   **Remember for the exam**
+   - একসাথে সেবা পান সর্বোচ্চ n জন। এঁরা হলেন **running** process।
+   - লাইনে দাঁড়ানো মানুষের সংখ্যা 5 হতে পারে, 500-ও হতে পারে। এঁরা হলেন **ready** process।
 
-   | State | Maximum with n CPUs |
-   |---|---|
-   | Running | n |
-   | Ready | Independent of n (any number) |
-   | Waiting / Blocked | Independent of n |
+   কাউন্টার বাড়লে সেবা দ্রুত হবে, কিন্তু "লাইনে সর্বোচ্চ কতজন দাঁড়াতে পারবে" তা কাউন্টারের সংখ্যা ঠিক করে দেয় না।
 
-   - Minimum number of running processes can be 0 (all CPUs idle).
-   - The number of processes in memory is the **degree of multiprogramming**, controlled by the long-term scheduler.
+   ![ready queue-তে ছয়টি বা আরও process, আর দুটি CPU-তে মাত্র দুটি running](images/operating-system-ready-vs-running-n-cpu-0032.svg)
+   *ডান পাশের সংখ্যা n-এ বাঁধা, বাম পাশেরটি নয়।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে **ready state** বলা হয়েছে, running নয়। শব্দটির নিচে দাগ দিন।
+   - ধাপ ২: Ready process থাকে ready queue-তে, আর এর দৈর্ঘ্য নির্ভর করে system-এ মোট কতগুলো process আছে তার ওপর।
+   - ধাপ ৩: সূত্রে n কোথাও আসে না, তাই উত্তর independent of n। প্রশ্নটি GATE CS 2015 (Set 3)-এও এসেছিল, উত্তর একই।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) n হলো সর্বোচ্চ **running** process-এর সংখ্যা। তাড়াহুড়ায় সবাই এটিই দাগান।
+   - (B) n²-এর সাথে ready queue-র কোনো সম্পর্ক নেই।
+   - (C) 2n-ও মনগড়া, এমন কোনো নিয়ম নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - n CPU-তে running: সর্বোচ্চ **n**, সর্বনিম্ন 0।
+   - Ready ও waiting: n-এর ওপর নির্ভর করে না।
+   - Memory-তে থাকা process-এর সংখ্যাকে বলে **degree of multiprogramming**, এটি নিয়ন্ত্রণ করে long-term scheduler।
 
    </blockquote>
    </details>
@@ -1155,25 +1625,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Zombie processes.** A zombie is a process that has finished running, but its entry still sits in the process table because its parent has not yet read its exit status.
+   **সঠিক উত্তর: (C) Zombie processes।** কাজ শেষ হয়েছে, কিন্তু শেষ হওয়ার খবর এখনো কেউ সংগ্রহ করেনি, এমন process-কেই UNIX-এ zombie বলে।
 
-   When a child process ends, UNIX keeps a small record of it: its process ID (PID) and its *exit status* (the value that tells how it ended). The parent collects this record by calling `wait()` or `waitpid()`. Until the parent does that, the dead child is a "zombie" — it uses no CPU and no memory for code, but it still holds a slot in the process table. In `ps` output it shows the state `Z` and the word `<defunct>`. If many zombies pile up, the system can run out of PIDs.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **A) Sleeping processes** are alive. They are waiting for an event, such as I/O, and will run again.
-   - **B) Stopped processes** are alive but paused, for example by `SIGSTOP` or Ctrl+Z.
-   - **D) Orphan processes** are still running, but their parent has already died. The `init` process (PID 1) adopts them.
+   প্রশ্নের দুটি অংশ:
 
-   **Remember for the exam**
+   - "have finished execution": চলা শেষ, আর কোনো instruction চালাবে না।
+   - "not yet had their status collected": **status** মানে exit status, অর্থাৎ শেষ হওয়ার সময় রেখে যাওয়া একটি সংখ্যা, যা বলে কাজ সফল না ব্যর্থ। সংগ্রহ করার কথা **parent**-এর (যে process তাকে বানিয়েছে), `wait()` ডেকে।
 
-   | Term | Is it still running? | What happens to it |
+   তাই OS মৃত process-টির ছোট একটি তথ্য (PID, exit status) process table-এ রেখে দেয়, যেন parent পরে এসে নিতে পারে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   চারটি option-কে দুটি প্রশ্ন করি:
+
+   | ধরন | এখনো বেঁচে আছে? | কীসের অপেক্ষা |
    |---|---|---|
-   | Zombie | No, finished | Removed when the parent calls `wait()` |
-   | Orphan | Yes | Adopted by `init` / `systemd` (PID 1) |
-   | Daemon | Yes, in background | Service process with no terminal |
+   | Sleeping | হ্যাঁ | I/O বা কোনো ঘটনা |
+   | Stopped | হ্যাঁ, থামানো | আবার চালানোর সংকেত |
+   | Orphan | হ্যাঁ, চলছে | কিছুর না, শুধু parent নেই |
+   | **Zombie** | **না** | parent কখন status নেবে |
 
-   - A zombie cannot be killed with `kill -9`, because it is already dead. Kill or fix the parent instead.
-   - If the parent of a zombie dies, `init` adopts the zombie and reaps it.
+   প্রশ্নের প্রথম শর্ত "finished execution" মেলে শুধু zombie-র সাথে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Sleeping process জীবিত, ঘটনা ঘটলেই জেগে উঠে চলবে।
+   - (B) Stopped process-কে signal দিয়ে থামানো হয়েছে, যেমন Ctrl+Z। আবার চালানো যায়।
+   - (D) Orphan process চলছে, তার **parent** আগে শেষ হয়েছে। `init` (PID 1) তাকে দত্তক নেয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Zombie: **child** মৃত, parent খবর নেয়নি। Orphan: **parent** মৃত, child চলছে।
+   - `ps`-এ zombie-র চিহ্ন `Z` বা `<defunct>`।
+   - Zombie-কে `kill -9` দিয়ে সরানো যায় না, সে তো আগেই মৃত। Parent-কে `wait()` করতে হয়, অথবা parent শেষ হলে `init` তাকে সরায়।
+   - Zombie memory বা CPU প্রায় নেয় না, শুধু process table-এর একটি জায়গা নেয়।
 
    </blockquote>
    </details>
@@ -1190,26 +1677,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Shortest Job Next.** Shortest Job Next (SJN, also called Shortest Job First, SJF) always picks the shortest waiting job, so a long job can keep waiting forever if short jobs keep arriving.
+   **সঠিক উত্তর: (C) Shortest Job Next।** এটি সবসময় সবচেয়ে ছোট কাজটি আগে নেয়, তাই ছোট কাজ আসতে থাকলে লম্বা কাজের পালা কখনো না-ও আসতে পারে।
 
-   *Starvation* means a ready process waits for the CPU for an unbounded time because the scheduler keeps choosing other processes. In SJN, the choice is based only on burst time (the CPU time a job needs). Imagine one 50 ms job in the queue. Every few milliseconds a new 2 ms job arrives. Each time the CPU becomes free, the scheduler picks a 2 ms job, and the 50 ms job never gets its turn. The standard fix is *aging*: the longer a process waits, the higher its priority becomes, so it is eventually chosen.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **A) FIFO** (First In First Out, same as FCFS) serves jobs strictly in arrival order. Every job reaches the front of the queue sooner or later, so no job starves. It can cause the *convoy effect* (short jobs stuck behind a long one), which is slow but not starvation.
-   - **B) Round Robin** gives every process a fixed time slice in turn, so every process gets the CPU regularly.
-   - **D) None of these** is wrong because SJN can starve.
+   - **Shortest Job Next (SJN)** আর Shortest Job First (SJF) একই জিনিস, শুধু নাম দুটি।
+   - **Burst time**: একটি কাজের কতটুকু CPU সময় লাগবে। SJN এই সংখ্যাটি দেখেই বাছে।
+   - **Starvation**: কাজটি তৈরি হয়ে বসে আছে, কিন্তু CPU পাচ্ছেই না।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Algorithm | Preemptive? | Starvation possible? |
-   |---|---|---|
-   | FCFS / FIFO | No | No |
-   | SJF / SJN | No | Yes |
-   | SRTF (preemptive SJF) | Yes | Yes |
-   | Priority | Either | Yes (fixed by aging) |
-   | Round Robin | Yes | No |
+   ধরুন লাইনে আছে 50 ms-এর একটি লম্বা job L। আর একটু পরপর আসছে 2 ms-এর নতুন job।
 
-   - SJF gives the minimum average waiting time, but it needs the burst time in advance.
+   ![CPU-তে একের পর এক 2 ms-এর S1, S2, S3 চলছে, 50 ms-এর L অপেক্ষা করছে](images/operating-system-sjn-starvation-long-job-0034.svg)
+   *ওপরের সারিতে L-এর নাম একবারও নেই।*
+
+   - ধাপ ১: CPU খালি হলো। লাইনে আছে L (50) আর S1 (2)। ছোটটি S1, সে গেল।
+   - ধাপ ২: S1 শেষ হওয়ার আগেই S2 হাজির। আবার 50 বনাম 2, S2 গেল।
+   - ধাপ ৩: এই স্রোত চলতে থাকলে L প্রতিবারই হারে। এটাই starvation।
+
+   লক্ষ করুন, এখানে priority শব্দটি নেই, কিন্তু "ছোট হওয়া"-ই আসলে priority-র কাজ করছে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) FIFO মানে First In First Out, আসার ক্রমে সেবা। L একবার সামনে এলে তাকে আর কেউ টপকাতে পারে না।
+   - (B) Round Robin-এ L-ও প্রতি চক্করে একটু করে সময় পায় এবং একসময় শেষ হয়।
+   - (D) SJN-এ starvation হয়, তাই None of these নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - SJN / SJF / SRTF-এ starvation হয় **লম্বা** job-এর।
+   - FIFO-তে starvation নেই, তবে convoy effect আছে।
+   - **HRRN** (Highest Response Ratio Next) SJN-এর এই দোষ সারায়: ratio = (waiting + burst) / burst। যত অপেক্ষা, ratio তত বড়।
+   - SJN-এর গুণ: গড় waiting time সবচেয়ে কম।
 
    </blockquote>
    </details>
@@ -1226,28 +1726,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) It selects which process has to be brought into the ready queue.** The long-term scheduler, also called the *job scheduler*, decides which new jobs are admitted from disk into main memory, where they join the ready queue.
+   **সঠিক উত্তর: (A) It selects which process has to be brought into the ready queue।** Long-term scheduler ঠিক করে কোন job disk থেকে RAM-এ ঢুকে CPU-র লাইনে দাঁড়াতে পারবে।
 
-   An operating system uses three schedulers. The long-term scheduler works at the entry gate. It picks jobs from the *job pool* (programs waiting on disk) and loads them into memory. Because it decides how many processes are in memory at once, it controls the *degree of multiprogramming*. It runs rarely (seconds or minutes apart), so it can take time to choose a good mix of CPU-bound jobs (mostly computing) and I/O-bound jobs (mostly waiting for input/output).
+   **আগে বেসিকটা বুঝি**
 
-   ![Tree diagram showing the three types of schedulers: long-term (job scheduler), short-term (CPU scheduler) and medium-term (swapping)](images/operating-system-three-types-of-schedulers.webp)
-   *Figure: The three types of process schedulers. Source: GeeksforGeeks.*
+   - **Ready queue**: RAM-এ থাকা সেই process-দের লাইন, যারা CPU পেলেই চলবে।
+   - **Job pool**: disk-এ জমা থাকা job, যারা এখনো RAM-এ ঢোকেনি।
+   - **Scheduler**: যে বেছে দেয়। OS-এ তিন ধরনের scheduler আছে।
 
-   Why the other options are wrong:
-   - **B)** Choosing the next process to run and giving it the CPU is the job of the **short-term (CPU) scheduler**.
-   - **C)** Removing a process from memory by swapping is done by the **medium-term scheduler**.
-   - **D)** No scheduler's job is to pick processes to kill.
+   একটি নিয়োগ পরীক্ষা ভাবুন। কে হলে ঢুকবে তা ঠিক করে একজন (long-term)। ভেতরে বসা প্রার্থীদের মধ্যে কে এবার ভাইভা দেবে তা ঠিক করে আরেকজন (short-term)। ভিড় বেশি হলে কাউকে কিছুক্ষণ বাইরে পাঠায় তৃতীয়জন (medium-term)।
 
-   **Remember for the exam**
+   ![Disk থেকে main memory: Long-term, memory থেকে CPU: Short-term, memory থেকে আবার disk: Medium-term](images/operating-system-three-schedulers-flow-0035.svg)
+   *সবুজ তীরটিই প্রশ্নের উত্তর: disk থেকে ready queue।*
 
-   | Scheduler | Other name | Moves process | Speed |
-   |---|---|---|---|
-   | Long-term | Job scheduler | Job pool (disk) → ready queue | Slowest, runs rarely |
-   | Short-term | CPU scheduler | Ready queue → CPU | Fastest, runs every few ms |
-   | Medium-term | Swapper | Memory ↔ disk (swap out/in) | In between |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - Long-term scheduler controls the degree of multiprogramming; the medium-term scheduler can reduce it by swapping out.
-   - The *dispatcher* is the module that actually hands the CPU to the process picked by the short-term scheduler.
+   - ধাপ ১: option (A) বলছে "brought into the ready queue"। ছবিতে এটি সবুজ তীর, অর্থাৎ long-term scheduler।
+   - ধাপ ২: option (B) বলছে CPU দেওয়ার কথা, সেটি ডানের তীর।
+   - ধাপ ৩: option (C) বলছে swapping-এর কথা, সেটি নিচের তীর।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) পরের কোন process CPU পাবে, তা বাছে **short-term scheduler** (CPU scheduler)।
+   - (C) RAM থেকে process সরিয়ে disk-এ রাখা **medium-term scheduler**-এর কাজ।
+   - (D) কোন process মারা হবে, তা বাছা কোনো scheduler-এর কাজ নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Scheduler | অন্য নাম | কত ঘন ঘন চলে |
+   |---|---|---|
+   | Long-term | Job scheduler | সবচেয়ে কম |
+   | Medium-term | Swapper | মাঝামাঝি |
+   | Short-term | CPU scheduler | সবচেয়ে ঘন ঘন |
+
+   - **Degree of multiprogramming** (RAM-এ মোট process) নিয়ন্ত্রণ করে long-term scheduler।
+   - ভালো long-term scheduler CPU-bound (হিসাব বেশি) ও I/O-bound (I/O বেশি) job মিশিয়ে নেয়।
+   - **Dispatcher** বাছে না, বাছাই করা process-এর হাতে CPU তুলে দেয়।
 
    </blockquote>
    </details>
@@ -1264,23 +1778,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) more prone to deadlocks.** Threads of one program share the same resources and use locks to protect them, so it is easy for two threads to wait for each other forever.
+   **সঠিক উত্তর: (B) more prone to deadlocks।** অনেক thread একই জিনিস ভাগ করে আর lock ব্যবহার করে, তাই একে অন্যের জন্য আটকে যাওয়ার সুযোগও বেশি।
 
-   A *thread* is a small unit of execution inside a process. All threads of a process share its code, data and open files, but each thread has its own registers, stack and program counter. Because they share data, threads must use *locks* (mutexes) or semaphores so that only one thread changes shared data at a time. A *deadlock* happens when, for example, Thread 1 holds lock A and waits for lock B, while Thread 2 holds lock B and waits for lock A. Neither can continue. A single-threaded program has no other thread to wait for inside itself, so this risk mostly appears in multi-threaded programs.
+   **আগে বেসিকটা বুঝি**
 
-   ![Single-threaded process versus multi-threaded process: threads share code, data and files but each has its own registers, stack and counter](images/operating-system-single-vs-multi-threaded-process.png)
-   *Figure: Threads share the process's code, data and files. Source: GeeksforGeeks.*
+   - **Thread**: একটি program-এর ভেতরে কাজের আলাদা ধারা। একই process-এর thread-রা data ভাগ করে নেয়।
+   - **Lock**: ভাগ করা data-র দরজার তালা। যে lock নেয়, সে কাজ শেষ করে ছাড়ে, ততক্ষণ অন্যরা অপেক্ষা করে।
+   - **Deadlock**: দুজন (বা বেশি) এমনভাবে একে অন্যের জন্য অপেক্ষা করছে যে কেউই আর এগোতে পারে না।
 
-   Why the other options are wrong:
-   - **A) Lesser prone** — the opposite is true; more threads and more locks mean more chances of circular waiting.
-   - **C) Not at all prone** — false; deadlock is a classic multithreading bug.
-   - **D) Always results in deadlocks** — false; careful lock ordering prevents it, and most multi-threaded programs run fine.
+   সরু সেতুর দুই দিক থেকে দুটি গাড়ি মাঝখানে মুখোমুখি হলে যেমন হয়: প্রত্যেকে চায় অন্যজন পেছাক।
 
-   **Remember for the exam**
-   - Four conditions must all hold for deadlock (Coffman conditions): **mutual exclusion, hold and wait, no preemption, circular wait**.
-   - Common prevention: always take locks in the same fixed order (breaks circular wait).
-   - Other multithreading problems: *race condition* (result depends on timing) and *starvation*.
-   - Threads are cheaper to create and switch than processes because they share memory.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ![Thread 1 ধরে আছে lock A, চাইছে lock B; Thread 2 ধরে আছে lock B, চাইছে lock A](images/operating-system-two-thread-deadlock-0036.svg)
+   *তীরগুলো ধরে ঘুরুন, একটি পুরো চক্র পাবেন। চক্র মানেই deadlock।*
+
+   - ধাপ ১: Thread 1 নিল lock A, Thread 2 নিল lock B।
+   - ধাপ ২: Thread 1 এবার চায় B, কিন্তু B তো Thread 2-এর হাতে। সে অপেক্ষায়।
+   - ধাপ ৩: Thread 2 চায় A, যা Thread 1-এর হাতে। সেও অপেক্ষায়।
+   - ধাপ ৪: Thread আর lock যত বাড়ে, এমন চক্রের সম্ভাবনাও তত বাড়ে। তাই "more prone", মানে বেশি ঝুঁকিপূর্ণ।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) "Lesser prone" উল্টো কথা। একটি মাত্র thread-এর নিজের ভেতরে অপেক্ষা করার মতো দ্বিতীয় কেউ থাকে না, ঝুঁকি বাড়ে thread বাড়লে।
+   - (C) "Not at all prone" ভুল, deadlock multithreading-এর পরিচিত সমস্যা।
+   - (D) "Always" ভুল। নিয়ম মেনে lock নিলে deadlock হয় না। MCQ-তে always বা never দেখলে সাবধান হোন।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Deadlock-এর চার শর্ত, চারটিই একসাথে লাগে: **mutual exclusion, hold and wait, no preemption, circular wait**।
+   - সহজ প্রতিরোধ: সব thread একই ক্রমে lock নেবে (আগে A, পরে B)। এতে circular wait ভেঙে যায়।
+   - Multithreading-এর অন্য সমস্যা: race condition, starvation।
 
    </blockquote>
    </details>
@@ -1297,23 +1825,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Old.** "Old" is not a process state. The states a PCB can record are New, Ready, Running, Waiting (Blocked) and Terminated.
+   **সঠিক উত্তর: (A) Old।** Process-এর state-এর তালিকায় New আছে, কিন্তু Old নামে কিছু নেই।
 
-   A *Process Control Block* (PCB) is the data structure the operating system keeps for every process. It stores the process ID, the current process state, the program counter, CPU registers, scheduling information (such as priority), memory information (such as page tables) and the list of open files. The *process state* field tells where the process is in its life cycle. A process is created (New), waits for the CPU (Ready), runs on the CPU (Running), may wait for I/O or an event (Waiting/Blocked), and finally finishes (Terminated/Exit).
+   **আগে বেসিকটা বুঝি**
 
-   ![Five-state process model: New to Ready (admit), Ready to Running (dispatch), Running to Ready (time-out), Running to Blocked (event wait), Blocked to Ready (event occurs), Running to Exit (release)](images/operating-system-five-state-process-model.webp)
-   *Figure: The five-state process model. Source: GeeksforGeeks.*
+   - **PCB** (Process Control Block) হলো OS-এর কাছে রাখা একটি process-এর পরিচয়পত্র ও তথ্যের খাতা।
+   - খাতার একটি ঘরের নাম **process state**। সেখানে লেখা থাকে process-টি এখন কোন অবস্থায় আছে।
 
-   Why the other options are wrong:
-   - **B) New** — a real state: the process is being created.
-   - **C) Waiting** — a real state: the process waits for I/O or an event.
-   - **D) Running** — a real state: its instructions are being executed on the CPU.
+   অবস্থাগুলো process-এর জীবনের গল্পের মতো: জন্ম (New), লাইনে দাঁড়ানো (Ready), CPU-তে চলা (Running), কিছুর জন্য আটকে থাকা (Waiting), শেষ হওয়া (Terminated)।
 
-   **Remember for the exam**
-   - Ready → Running is done by the **dispatcher**; Running → Ready happens on a **time-out/interrupt**.
-   - A process cannot go directly from Waiting to Running; it must go back to Ready first.
-   - Seven-state model adds **Ready Suspended** and **Blocked Suspended** (process swapped out to disk).
-   - The PCB is saved and reloaded during a **context switch**.
+   ![পাঁচটি state ও তাদের মধ্যে যাতায়াত: New, Ready, Running, Blocked, Exit](images/operating-system-five-state-process-model.webp)
+   *এখানে Blocked = Waiting, আর Exit = Terminated।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে "**not** the state" চাওয়া হয়েছে।
+   - ধাপ ২: New, Waiting, Running তিনটিই ছবিতে আছে।
+   - ধাপ ৩: "Old" ছবির কোথাও নেই। শেষ হওয়া process-কে বলা হয় Terminated, Old নয়। New-এর উল্টো শব্দ হিসেবে এটি বসিয়ে ফাঁদ পাতা হয়েছে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) New: process-টি তখন তৈরি হচ্ছে, এখনো লাইনে ঢোকেনি।
+   - (C) Waiting: disk বা keyboard-এর মতো কিছুর জন্য অপেক্ষা করছে।
+   - (D) Running: এই মুহূর্তে CPU তার instruction চালাচ্ছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - পাঁচ state: New, Ready, Running, Waiting (Blocked), Terminated (Exit)।
+   - Waiting থেকে সরাসরি Running-এ যাওয়া যায় না, আগে Ready হতে হয়।
+   - Seven-state model-এ বাড়তি দুটি: Ready Suspend ও Blocked Suspend, যখন process disk-এ সরানো থাকে।
+   - PCB-তে state ছাড়াও থাকে PID, program counter, registers, priority, memory-র তথ্য, open files।
 
    </blockquote>
    </details>
@@ -1330,27 +1871,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) turnaround time.** Turnaround time is the total time from when a process is submitted (arrives) until it completes.
+   **সঠিক উত্তর: (C) turnaround time।** কাজ জমা দেওয়া থেকে কাজ শেষ হওয়া পর্যন্ত পুরো ব্যবধানটাই turnaround time।
 
-   In CPU scheduling, we measure how well an algorithm performs with a few standard times. *Turnaround time* (TAT) covers the whole stay of a process in the system: time waiting in the ready queue, time running on the CPU and time doing I/O. Its formula is **TAT = Completion Time − Arrival Time**. A good scheduling algorithm tries to keep the average turnaround time low.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **A) Waiting time** is only the time spent waiting in the ready queue: **WT = TAT − Burst Time**.
-   - **B) Processing time** (burst time) is only the time the process actually uses the CPU.
-   - **D) Throughput** is not a time interval; it is the number of processes completed per unit of time.
+   প্রশ্নের শব্দগুলো আগে মিলিয়ে নিই:
 
-   **Remember for the exam**
+   - **Submission** = জমা দেওয়া। Scheduling-এর অঙ্কে একে arrival-ও বলে।
+   - **Completion** = কাজ সম্পূর্ণ শেষ হওয়া।
+   - **Interval** = দুই সময়ের মাঝের ব্যবধান।
 
-   | Measure | Formula / meaning |
-   |---|---|
-   | Turnaround time | Completion − Arrival |
-   | Waiting time | Turnaround − Burst |
-   | Response time | First time on CPU − Arrival |
-   | Throughput | Jobs finished per unit time |
-   | CPU utilization | % of time the CPU is busy |
+   লন্ড্রিতে কাপড় দেওয়া থেকে ধোয়া কাপড় হাতে পাওয়া পর্যন্ত যেমন। মাঝে কাপড় কতক্ষণ পড়ে ছিল আর কতক্ষণ ধোয়া হলো, সব এর মধ্যেই পড়ে।
 
-   - Scheduling aims: maximise CPU utilization and throughput; minimise turnaround, waiting and response time.
-   - Response time matters most in interactive (time-sharing) systems.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ধরুন একটি process জমা পড়ল 4 ms-এ, শেষ হলো 20 ms-এ, আর তার CPU লেগেছে 7 ms।
+
+   - ধাপ ১: জমা থেকে শেষ: 20 − 4 = **16 ms**। এটিই turnaround time।
+   - ধাপ ২: এর মধ্যে সত্যিকারের কাজ 7 ms, এটি processing বা burst time।
+   - ধাপ ৩: বাকি 16 − 7 = 9 ms সে বসে ছিল, এটি waiting time (I/O নেই ধরে)।
+
+   একই উদাহরণে তিনটি option-ই পেয়ে গেলেন, আর প্রশ্নের বর্ণনা মেলে শুধু প্রথমটির সাথে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Waiting time শুধু লাইনে বসে থাকার অংশ, উদাহরণে 9 ms।
+   - (B) Processing time শুধু CPU ব্যবহারের অংশ, উদাহরণে 7 ms।
+   - (D) Throughput কোনো ব্যবধান নয়। এটি বলে একক সময়ে কতগুলো process শেষ হলো।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Turnaround = completion − arrival।
+   - Waiting = turnaround − burst।
+   - Turnaround সবসময় burst-এর সমান বা বেশি।
+   - "first response" কথাটি থাকলে উত্তর response time, "completion" থাকলে turnaround time।
+   - ভালো algorithm turnaround, waiting ও response কমায়, throughput বাড়ায়।
 
    </blockquote>
    </details>
@@ -1367,27 +1922,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) FCFS.** First Come First Served is non-preemptive: once a process gets the CPU, it keeps it until its CPU burst is finished.
+   **সঠিক উত্তর: (a) FCFS।** FCFS-এ চলন্ত process-কে কেউ মাঝপথে থামায় না, তাই এটি non-preemptive।
 
-   A *non-preemptive* algorithm never takes the CPU away from a running process. The process leaves the CPU only when it finishes or when it blocks for I/O. A *preemptive* algorithm can stop a running process in the middle and give the CPU to another one. FCFS simply serves processes in the order they arrive, like a queue at a ticket counter, and it never interrupts anyone.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **(b) Round Robin** is preemptive. Each process runs for one *time quantum* (a fixed time slice) and is then sent to the back of the ready queue.
-   - **(c) Shortest Remaining Time** (SRTF) is the preemptive version of SJF. If a new process arrives with a shorter remaining time, the running one is stopped.
-   - **(d) None of the above** is wrong because FCFS is non-preemptive.
+   **Preempt** মানে কারও হাত থেকে আগেভাগে জিনিস কেড়ে নেওয়া। Scheduling-এ সেই জিনিসটি CPU।
 
-   **Remember for the exam**
+   - **Preemptive**: OS চাইলে চলন্ত process-এর CPU কেড়ে নিতে পারে।
+   - **Non-preemptive**: পারে না। Process শেষ হলে বা I/O-র জন্য নিজে থামলে তবেই CPU খালি হয়।
 
-   | Algorithm | Preemptive? | Key point |
-   |---|---|---|
-   | FCFS | No | Simple; convoy effect |
-   | SJF | No | Minimum average waiting time |
-   | SRTF | Yes | Preemptive SJF |
-   | Round Robin | Yes | Time quantum; good for time-sharing |
-   | Priority | Both versions exist | Starvation; fixed by aging |
-   | Multilevel queue | Usually yes | Separate queues for process types |
+   চেনার উপায় একটাই প্রশ্ন: "নতুন কেউ এলে বা ঘড়ির সময় ফুরোলে কি চলন্ত জনকে থামানো হয়?"
 
-   - RR with a very large quantum behaves like FCFS.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: **FCFS** (First Come First Served)। নতুন কেউ এলে সে লাইনের শেষে দাঁড়ায়। চলন্ত জন চলতেই থাকে। উত্তর "না", তাই non-preemptive।
+   - ধাপ ২: **Round Robin**। Time quantum ফুরোলেই থামানো হয়। উত্তর "হ্যাঁ"।
+   - ধাপ ৩: **Shortest Remaining Time**। ধরুন চলন্ত process-এর আর 6 ms বাকি, এমন সময় 2 ms-এর একজন এলো। চলন্ত জন থামে, নতুন জন চলে। উত্তর "হ্যাঁ"।
+
+   তাই একমাত্র FCFS টেকে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Round Robin ঘড়ি দেখে থামায়, এটি preemptive।
+   - (c) Shortest Remaining Time হলো SJF-এর preemptive রূপ। নামের "Remaining" শব্দটিই ইঙ্গিত দেয় যে কাজ মাঝপথে থামতে পারে, নইলে "বাকি সময়" হিসাব করার দরকার হতো না।
+   - (d) None of the above নয়, কারণ FCFS শর্ত পূরণ করে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Non-preemptive: FCFS, SJF, HRRN।
+   - Preemptive: Round Robin, SRTF, Multilevel Feedback Queue।
+   - দুভাবেই হয়: Priority।
+   - Round Robin-এর quantum খুব বড় করলে সেটি কার্যত FCFS হয়ে যায়।
 
    </blockquote>
    </details>
@@ -1404,22 +1969,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Allows a single physical core to execute multiple threads simultaneously.** Hyper-Threading makes one physical core appear as two *logical processors*, so the core can work on two threads at the same time.
+   **সঠিক উত্তর: (b) Allows a single physical core to execute multiple threads simultaneously।** Hyper-Threading একটি আসল core-কে OS-এর চোখে দুটি core-এর মতো দেখায়, যাতে সে একসাথে দুটি thread সামলাতে পারে।
 
-   Hyper-Threading is Intel's name for *simultaneous multithreading* (SMT). A *physical core* is a real processing unit on the chip. With Hyper-Threading, each core keeps two sets of architectural state (registers, program counter), but the two threads share the core's execution units and caches. When one thread stalls — for example while waiting for data from memory — the other thread uses the idle execution units. This raises CPU utilization. The gain is modest, not double, because the threads share the same hardware: Intel claimed up to about 30%, and some programs gain nothing.
+   **আগে বেসিকটা বুঝি**
 
-   Example: a CPU with 4 physical cores and Hyper-Threading shows 8 logical processors to the operating system.
+   - **Physical core**: CPU chip-এর ভেতরে থাকা আসল কাজের যন্ত্র, যা instruction চালায়।
+   - **Thread**: একটি কাজের ধারা, অর্থাৎ পরপর চলা একগুচ্ছ instruction।
+   - **Logical processor**: OS যেটিকে একটি আলাদা processor বলে দেখে, আসলে আলাদা যন্ত্র হোক বা না হোক।
 
-   Why the other options are wrong:
-   - **(a)** It does not create physical cores; it only creates *logical* processors on the same core.
-   - **(c)** It does not reduce cache size; both threads share the existing cache.
-   - **(d)** It is a CPU feature (first used in Intel Xeon and Pentium 4, 2002), not a GPU-only technique.
+   একজন রাঁধুনির কথা ভাবুন। এক হাঁড়ির ভাত ফুটছে, তাঁর হাত খালি। এই ফাঁকে তিনি আরেক হাঁড়ির তরকারি কাটলেন। রাঁধুনি একজনই, কিন্তু খালি সময়টা কাজে লাগল।
 
-   **Remember for the exam**
-   - Hyper-Threading = Intel's SMT; AMD uses the general name SMT.
-   - Logical processors = physical cores × 2 (with HT on).
-   - *Multi-core* means several real cores; *Hyper-Threading* means more threads per core.
-   - Threads on one core share execution units, cache and bus.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ![Hyper-Threading ছাড়া core-এ একটি thread, সহ core-এ দুটি thread একই execution unit ও cache ভাগ করছে](images/operating-system-hyper-threading-core-0040.svg)
+   *দুই পাশেই physical core একটি। বদলেছে শুধু thread রাখার জায়গা।*
+
+   - ধাপ ১: একটি thread memory থেকে data আসার অপেক্ষায় থাকলে core-এর যন্ত্রাংশ বেকার থাকে।
+   - ধাপ ২: Hyper-Threading core-এ দুটি thread-এর registers ও program counter আলাদা রাখে।
+   - ধাপ ৩: একজন আটকালে অন্যজন সেই বেকার যন্ত্রাংশ ব্যবহার করে।
+   - ধাপ ৪: যেমন 4টি physical core থাকলে OS দেখবে 4 × 2 = **8** logical processor।
+
+   গতি কিন্তু দ্বিগুণ হয় না, কারণ আসল যন্ত্রাংশ ভাগাভাগি হচ্ছে। Intel প্রথম দিকে প্রায় 30% পর্যন্ত লাভের কথা বলেছিল।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) নতুন physical core তৈরি হয় না, শুধু logical processor বাড়ে।
+   - (c) Cache (CPU-র ভেতরের দ্রুত memory) কমে না, দুই thread সেটি ভাগ করে।
+   - (d) এটি CPU-র প্রযুক্তি, শুধু GPU-র নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Hyper-Threading হলো Intel-এর দেওয়া নাম; সাধারণ নাম **SMT** (Simultaneous Multithreading), AMD এই নামটিই ব্যবহার করে।
+   - Logical processor = physical core × 2।
+   - প্রথম আসে 2002 সালে, আগে Xeon, পরে Pentium 4-এ।
+   - Multi-core = সত্যিকারের একাধিক core; Hyper-Threading = এক core-এ একাধিক thread।
 
    </blockquote>
    </details>
@@ -1436,41 +2019,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Waiting time of P1 is 3 ms.** Under SJF the order is P3 → P1 → P2, so P1 starts at 3 ms and waits exactly 3 ms.
+   **সঠিক উত্তর: (a) Waiting time of P1 is 3 ms।** SJF-এ সবচেয়ে ছোট P3 আগে 3 ms চলে, তাই P1-কে ঠিক 3 ms অপেক্ষা করতে হয়।
 
-   *Shortest Job First* (SJF) runs the process with the smallest *burst time* (CPU time needed) first. No arrival times are given, so we assume all three arrive at time 0. Then:
-   - Completion Time (CT) = the time the process finishes.
-   - Turnaround Time (TAT) = CT − Arrival Time = CT (arrival is 0).
-   - Waiting Time (WT) = TAT − Burst Time.
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: Sort by burst time: P3 (3), P1 (6), P2 (8).
+   - **Burst time**: কাজটির মোট কতটুকু CPU লাগবে। P1 = 6, P2 = 8, P3 = 3 ms।
+   - **SJF** (Shortest Job First): যার burst সবচেয়ে ছোট, সে আগে।
+   - **Waiting time**: CPU পাওয়ার আগে বসে থাকার সময়।
+   - **Turnaround time**: আসা থেকে শেষ হওয়া পর্যন্ত মোট সময়।
 
-   Step 2: Gantt chart:
+   প্রশ্নে arrival time বলা নেই, তাই ধরে নিই সবাই 0-তে এসেছে। তখন waiting = শুরুর সময়, turnaround = শেষের সময়।
 
-   | P3 | P1 | P2 |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: ছোট থেকে বড় সাজাই: P3 (3), P1 (6), P2 (8)।
+   - ধাপ ২: পরপর বসাই।
+
+   ![SJF Gantt chart: P3 0-3, P1 3-9, P2 9-17](images/operating-system-sjf-gantt-6-8-3-0041.svg)
+   *সবুজ box অর্থাৎ P1 শুরু হয়েছে 3-এ, শেষ 9-এ।*
+
+   | Process | শুরু (waiting) | শেষ (turnaround) |
    |---|---|---|
-   | 0 → 3 | 3 → 9 | 9 → 17 |
+   | P3 | 0 | 0 + 3 = 3 |
+   | P1 | **3** | 3 + 6 = 9 |
+   | P2 | 9 | 9 + 8 = 17 |
 
-   Step 3: Table:
+   - ধাপ ৩: এবার চারটি statement table-এর সাথে মেলাই। P1-এর waiting 3, তাই (a) সত্য।
 
-   | Process | Burst | CT | TAT | WT |
-   |---|---|---|---|---|
-   | P1 | 6 | 9 | 9 | 3 |
-   | P2 | 8 | 17 | 17 | 9 |
-   | P3 | 3 | 3 | 3 | 0 |
+   **বাকি অপশনগুলো কেন ভুল**
 
-   Average WT = (3 + 9 + 0) / 3 = 4 ms. Average TAT = (9 + 17 + 3) / 3 ≈ 9.67 ms.
+   - (b) P3-এর turnaround 3 ms। 9 হলো P1-এর turnaround।
+   - (c) P2-এর waiting 9 ms। FCFS-এ চালালে P2 অপেক্ষা করত 6 ms, algorithm গুলিয়ে ফেললে এই ভুল হয়।
+   - (d) P1-এর turnaround 9 ms। 8 হলো P2-এর burst।
 
-   Why the other options are wrong:
-   - **(b)** TAT of P3 is 3 ms, not 9 ms (9 is P1's TAT).
-   - **(c)** WT of P2 is 9 ms, not 6 ms.
-   - **(d)** TAT of P1 is 9 ms, not 8 ms.
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   **Remember for the exam**
-   - When all arrive at 0, a process's waiting time = sum of the bursts that run before it.
-   - SJF gives the minimum average waiting time of all algorithms.
-   - For comparison, FCFS (P1, P2, P3) here gives WT = 0, 6, 14 → average 6.67 ms.
-   - SJF can starve long jobs; its preemptive form is SRTF.
+   - গড় waiting = (0 + 3 + 9) / 3 = **4 ms**; গড় turnaround = (3 + 9 + 17) / 3 ≈ 9.67 ms।
+   - একই process FCFS-এ দিলে গড় waiting 20/3 ≈ 6.67 ms। SJF সবসময় কম দেয়।
+   - সবাই একসাথে এলে কারও waiting = তার আগে চলা সবার burst-এর যোগফল।
+   - Arrival আলাদা হলে waiting = শুরু − arrival।
 
    </blockquote>
    </details>
@@ -1487,31 +2074,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Aging.** Aging slowly raises the priority of a process the longer it waits in the ready queue, so even the lowest-priority process finally reaches the top and gets the CPU.
+   **সঠিক উত্তর: (A) Aging।** অপেক্ষা যত লম্বা হয়, aging process-এর priority তত বাড়ায়, তাই কেউ চিরকাল বঞ্চিত থাকে না।
 
-   **Starvation** (also called *indefinite blocking*) happens when a ready process waits forever because the scheduler keeps choosing other processes. It is common in **priority scheduling** and in **SJF/SRTF** (shortest job first), where a steady flow of high-priority or short jobs keeps pushing one process to the back. Think of a queue at a bank where VIP customers always go first: a normal customer might never be served.
+   **আগে বেসিকটা বুঝি**
 
-   **Aging** is the cure. The OS adds a little priority to a waiting process at fixed intervals. A textbook example (Silberschatz): priorities run from 0 (highest) to 127, and a waiting process gains 1 level every 15 minutes. Even a process at 127 reaches 0 in about 32 hours and runs. Note: starvation is not deadlock. In starvation the process *could* run; it just never gets picked.
+   **Starvation** মানে একটি process চলতে প্রস্তুত, কিন্তু scheduler (যে CPU ভাগ করে) বারবার অন্যদের বেছে নেয়। এটি হয় সেখানে, যেখানে বাছাইয়ের নিয়মে কেউ স্থায়ীভাবে পিছিয়ে থাকে:
 
-   Why the other options are wrong:
-   - **B) Spooling** – Simultaneous Peripheral Operations On-Line. Jobs for a slow device (like a printer) are queued on disk so the CPU does not wait. It is about I/O, not starvation.
-   - **C) Paging** – a memory management method that splits a process into fixed-size pages and memory into frames of the same size. It removes external fragmentation.
-   - **D) Thrashing** – a problem, not a cure: the system spends more time swapping pages in and out than doing real work, because too many processes are fighting for too few frames.
+   - Priority scheduling-এ যার গুরুত্ব কম।
+   - SJF বা SRTF-এ যার কাজ লম্বা।
 
-   **Remember for the exam**
+   "Aging" মানে বয়স বাড়া। বাসে বয়স্ক মানুষকে যেমন আগে বসতে দেওয়া হয়, লাইনে যার "বয়স" বেশি তাকেও তেমন এগিয়ে দেওয়া হয়।
 
-   | Problem | Typical cause | Fix |
-   |---|---|---|
-   | Starvation | Priority, SJF, SRTF keep skipping a process | Aging |
-   | Convoy effect | FCFS: one long job holds up many short jobs | SJF or Round Robin |
-   | Thrashing | Too many page faults, high degree of multiprogramming | Working-set model, page-fault frequency, fewer processes |
-   | Deadlock | Processes wait for each other in a circle | Prevention, avoidance (Banker's algorithm), detection and recovery |
-   | Priority inversion | Low-priority task holds a lock a high-priority task needs | Priority inheritance protocol |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - Algorithms that can cause starvation: Priority (preemptive and non-preemptive), SJF, SRTF, multilevel queue.
-   - Algorithms that do not cause starvation: FCFS, Round Robin.
-   - MLFQ (multilevel feedback queue) uses aging by moving long-waiting processes to a higher queue.
-   - In process synchronization, a solution must satisfy mutual exclusion, progress and **bounded waiting**; bounded waiting is the rule that prevents starvation.
+   একটি বড় উদাহরণে হিসাব করে দেখি। ধরুন priority 0 সবচেয়ে বেশি, 127 সবচেয়ে কম, আর প্রতি 15 মিনিট অপেক্ষায় এক ধাপ উন্নতি হয়।
+
+   - ধাপ ১: একটি process আছে 127-এ, সবার নিচে।
+   - ধাপ ২: 0-তে পৌঁছাতে লাগবে 127 ধাপ।
+   - ধাপ ৩: সময় = 127 × 15 = 1905 মিনিট = 1905 / 60 ≈ **31.75 ঘণ্টা**।
+
+   অর্থাৎ সবচেয়ে অবহেলিত process-ও প্রায় 32 ঘণ্টার মধ্যে সবার ওপরে উঠে আসে। "চিরকাল" অপেক্ষা আর থাকল না, এটাই starvation এড়ানো।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) Spooling ধীর device-এর কাজ disk-এর লাইনে রাখে, যেমন print queue।
+   - (C) Paging memory ভাগ করার পদ্ধতি: process-কে সমান মাপের page-এ, RAM-কে একই মাপের frame-এ কাটা হয়।
+   - (D) Thrashing নিজেই একটি সমস্যা: RAM-এ জায়গার অভাবে system সারাক্ষণ page আনা-নেওয়া করে, আসল কাজ এগোয় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | সমস্যা | সমাধান |
+   |---|---|
+   | Starvation | Aging |
+   | Convoy effect | SJF বা Round Robin |
+   | Thrashing | process কমানো, working-set model |
+   | Priority inversion | Priority inheritance |
+   | External fragmentation | Paging |
+
+   - Starvation আর deadlock এক নয়। Starvation-এ process চলতে পারে কিন্তু পালা পায় না; deadlock-এ কেউ চলতেই পারে না।
+   - Multilevel Feedback Queue-তে পুরোনো process-কে ওপরের queue-তে তুলে aging করা হয়।
 
    </blockquote>
    </details>
@@ -1528,36 +2129,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) First-Come, First-Served (FCFS).** In FCFS, once a process gets the CPU it keeps it until it finishes or blocks for I/O; nobody can take the CPU away, so it is non-preemptive.
+   **সঠিক উত্তর: (B) First-Come, First-Served (FCFS)।** FCFS-এ একবার CPU পাওয়া process-কে কেউ সরাতে পারে না, বাকি তিনটিতে সরানো যায়।
 
-   **CPU scheduling** decides which ready process gets the CPU next. There are two styles:
-   - **Preemptive**: the OS can force a running process off the CPU, for example when its time slice ends or a more important process arrives. Like a teacher who says "time's up, next student".
-   - **Non-preemptive** (cooperative): a running process gives up the CPU only by itself, when it ends or waits for I/O. Like a single bank teller who serves each customer fully before calling the next.
+   **আগে বেসিকটা বুঝি**
 
-   FCFS works like a simple queue (FIFO): the process that arrives first runs first. It is the easiest algorithm, but it suffers from the **convoy effect**: one long job at the front makes many short jobs wait behind it, so the average waiting time becomes high.
+   - **Scheduling algorithm** ঠিক করে CPU এবার কোন process-এর।
+   - **Preemptive** হলে OS চলন্ত process-কে মাঝখানে থামাতে পারে, সময় শেষ হলে বা আরও উপযুক্ত কেউ এলে।
+   - **Non-preemptive** হলে process নিজে শেষ না করা (বা I/O-র জন্য না থামা) পর্যন্ত CPU তারই।
 
-   Why the other options are wrong:
-   - **A) Round Robin (RR)** – each process gets a small fixed time slice (time quantum). When the slice ends, the process is preempted and goes to the back of the queue. Preemptive, designed for time-sharing systems.
-   - **C) Shortest Remaining Time First (SRTF)** – the preemptive version of SJF. If a new process arrives with less remaining time than the running one, the running one is preempted.
-   - **D) Multilevel Feedback Queue (MLFQ)** – several queues of different priority; a process that uses its full time slice is moved down, a waiting one may be moved up. It preempts processes, so it is preemptive.
+   একই তিনটি process (P1 = 6, P2 = 2, P3 = 2 ms) দুভাবে চালিয়ে পার্থক্যটা দেখুন:
 
-   **Remember for the exam**
+   ![FCFS-এ P1 একটানা 0 থেকে 6 চলে, Round Robin-এ P1 ভেঙে 0-2, 6-8, 8-10-এ চলে](images/operating-system-fcfs-vs-rr-preemption-0043.svg)
+   *ওপরে P1 একটাই টুকরো, নিচে P1 থেমে থেমে চলেছে।*
 
-   | Algorithm | Preemptive? | Starvation? | Key fact |
-   |---|---|---|---|
-   | FCFS | No | No | Convoy effect, simplest |
-   | SJF | No (basic form) | Yes | Minimum average waiting time (optimal) |
-   | SRTF | Yes | Yes | Preemptive SJF |
-   | Priority | Either | Yes | Cure starvation with aging |
-   | Round Robin | Yes | No | Time quantum; very large quantum → behaves like FCFS |
-   | Multilevel Queue | Usually yes | Yes | Fixed queues, no movement between them |
-   | MLFQ | Yes | Can be avoided (aging/priority boost) | Processes move between queues |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - Non-preemptive algorithms: FCFS, SJF, non-preemptive priority, HRRN (Highest Response Ratio Next).
-   - HRRN response ratio = (waiting time + burst time) / burst time; it avoids starvation.
-   - Turnaround time = completion time − arrival time; waiting time = turnaround time − burst time; response time = first time on CPU − arrival time.
-   - The **dispatcher** gives the CPU to the process chosen by the short-term scheduler; the time it takes is **dispatch latency**.
-   - Too small an RR quantum → too many context switches (overhead); too large → FCFS.
+   প্রতিটি algorithm-এ চলন্ত process থামার কারণ খুঁজি:
+
+   | Algorithm | মাঝপথে থামায় কে |
+   |---|---|
+   | Round Robin | time quantum শেষ হওয়া |
+   | **FCFS** | **কেউ না** |
+   | SRTF | কম সময়ের নতুন process |
+   | MLFQ | quantum শেষ, বা ওপরের queue-তে নতুন process |
+
+   FCFS-এর ঘরে কেউ নেই, তাই সেটিই non-preemptive।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Round Robin সবাইকে সমান ছোট সময় দেয়, সময় ফুরোলে থামায়।
+   - (C) SRTF হলো SJF-এর preemptive রূপ। "বাকি সময়" যার কম, CPU তার দিকে চলে যায়।
+   - (D) MLFQ-তে কয়েকটি priority queue থাকে। যে পুরো quantum খরচ করে সে নিচে নামে, আর process এক queue থেকে আরেকটিতে যেতে পারে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Non-preemptive: FCFS, সাধারণ SJF, HRRN, non-preemptive Priority।
+   - HRRN-এর ratio = (waiting + burst) / burst; যত অপেক্ষা তত বড়, তাই starvation হয় না।
+   - FCFS-এর সমস্যা **convoy effect**: লম্বা কাজ সামনে থাকলে সবার দেরি।
+   - **Dispatch latency**: একটি process থামিয়ে আরেকটি চালু করতে dispatcher-এর যে সময় লাগে।
+   - Multilevel Queue-তে process queue বদলায় না, Multilevel **Feedback** Queue-তে বদলায়।
 
    </blockquote>
    </details>
@@ -1592,33 +2202,51 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) Option (a) and (b).** The warning circuit gives $W = T \cdot (P + \overline{R})$, so the light turns on when the temperature is high **and** either the pressure is high **or** the speed is low.
+   **সঠিক উত্তর: (c) Option (a) and (b)।** Engine বেশি গরম থাকা অবস্থায় চাপ বেশি হলে, অথবা ঘূর্ণনের গতি কম হলে warning light জ্বলে, তাই দুটি অবস্থাই ঠিক।
 
-   First, read what each sensor output means. Each sensor gives 0 only when its value is below the limit, so:
-   - T = 1 means temperature > 200°F (too hot).
-   - P = 1 means pressure > 220 psi (too high).
-   - R = 0 means speed < 4800 rpm (too slow), so $\overline{R}$ = 1 means "speed is low".
+   **আগে বেসিকটা বুঝি**
 
-   The circuit in this classic textbook problem (Tocci, *Digital Systems*) combines the signals with AND-OR logic. The R signal is inverted, then ORed with P, and the result is ANDed with T. A HIGH output (W = 1) turns the warning light on.
+   **Sensor** এখানে একটি যন্ত্র, যা মাপ দেখে শুধু 0 বা 1 পাঠায়। প্রশ্ন বলছে output 0 হয় মান সীমার **নিচে** থাকলে। অর্থাৎ:
 
-   Step 1: W = 1 needs T = 1 (temperature above 200°F).
+   | Sensor | 0 মানে | 1 মানে |
+   |---|---|---|
+   | T (temperature) | 200°F-এর কম | 200°F বা বেশি, গরম |
+   | P (pressure) | 220 psi-এর কম | 220 psi বা বেশি, চাপ বেশি |
+   | R (ঘূর্ণন গতি) | 4800 rpm-এর কম, ধীর | 4800 rpm বা বেশি |
 
-   Step 2: It also needs $P + \overline{R} = 1$, i.e. P = 1 **or** R = 0.
+   তিনটি gate লাগে:
 
-   So two engine conditions trigger the warning:
-   - Temperature > 200°F **and** pressure > 220 psi → option (a).
-   - Temperature > 200°F **and** speed < 4800 rpm → option (b).
+   - **NOT**: উল্টে দেয়, 0 হলে 1।
+   - **OR**: যেকোনো একটি 1 হলেই 1।
+   - **AND**: সবগুলো 1 হলে তবেই 1।
 
-   Both are correct, so the answer is (c).
+   প্রশ্নের চিত্রটি লেখায় বদলাতে গিয়ে এলোমেলো হয়ে গেছে। দেওয়া উত্তরের সাথে মেলে এমন circuit পরিষ্কার করে আঁকলে দাঁড়ায়:
 
-   Why the other options are wrong:
-   - **a)** and **b)** are each only half of the answer; each one alone ignores the other case.
-   - **d)** is wrong because both (a) and (b) give a warning.
+   ![R NOT হয়ে P-র সাথে OR হয়, তার ফল T-র সাথে AND হয়ে W দেয়](images/operating-system-jet-engine-warning-circuit-0044.svg)
+   *W = 1 (HIGH) হলে আলো জ্বলে।*
 
-   **Remember for the exam**
-   - Expand the expression: $W = TP + T\overline{R}$ (sum of products).
-   - A sensor that outputs 0 "below the limit" outputs 1 "above the limit"; for a "too low" condition you need the inverted signal.
-   - With T = 0 (normal temperature), the light never turns on, no matter what P and R are.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   $$W = T \cdot (P + \overline{R})$$
+
+   - ধাপ ১: শেষে AND আছে, তাই W = 1 হতে **T = 1 লাগবেই**, অর্থাৎ temperature > 200°F।
+   - ধাপ ২: সাথে OR-এর ফলও 1 হতে হবে। সেটি হয় দুভাবে।
+   - ধাপ ৩: P = 1, মানে pressure > 220 psi। এটি option (a)।
+   - ধাপ ৪: R = 0, মানে speed < 4800 rpm, NOT একে 1 বানায়। এটি option (b)।
+   - ধাপ ৫: দুটিতেই আলো জ্বলে, তাই উত্তর (c)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) শর্তটি ঠিক, কিন্তু একা এটি দাগালে (b)-র অবস্থাটি বাদ পড়ে।
+   - (b) এটিও ঠিক, কিন্তু একা অসম্পূর্ণ।
+   - (d) None of the above নয়, কারণ দুটি শর্তই কাজ করে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - খুলে লিখলে $W = TP + T\overline{R}$। প্রতিটি গুণফল একটি করে warning-এর অবস্থা।
+   - T = 0 হলে P ও R যা-ই হোক, আলো জ্বলবে না।
+   - "সীমার নিচে গেলে সতর্ক করো" চাইলে signal-টিকে NOT দিয়ে উল্টাতে হয়।
+   - এ ধরনের প্রশ্নে আগে output-এর gate দেখুন, তারপর পেছনের দিকে যান।
 
    </blockquote>
    </details>
@@ -1637,23 +2265,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) a two-level paging algorithm.** With a large logical address space, a single page table becomes huge, so the page table itself is paged — this is two-level (hierarchical) paging.
+   **সঠিক উত্তর: (B) a two-level paging algorithm।** Address space বড় হলে page table নিজেই বিশাল হয়ে যায়, তাই সেটিকেও ছোট ছোট page-এ ভেঙে দুই ধাপে রাখা হয়।
 
-   *Paging* splits a process's logical memory into fixed-size *pages* and physical memory into same-size *frames*. A *page table* maps each page number to a frame number. Example: a 32-bit address space with 4 KB pages has $2^{32} / 2^{12} = 2^{20}$ (about one million) pages. With 4-byte entries, the page table needs 4 MB for **every** process, and it must be stored in one contiguous block. That is wasteful. In two-level paging, the logical address is split into an outer page number, an inner page number and an offset. The small *outer page table* points to many smaller *inner page tables*. Only the inner tables that are actually in use need to be in memory.
+   **আগে বেসিকটা বুঝি**
 
-   ![Multilevel paging: a first-level page table points to second-level page tables, which point to last-level page tables](images/operating-system-multilevel-page-table-hierarchy.webp)
-   *Figure: In multilevel paging, each level points to page tables of the next level. Source: GeeksforGeeks.*
+   - **Logical address space**: একটি process যতগুলো address ব্যবহার করতে পারে তার পুরো এলাকা।
+   - **Page**: process-এর memory-র সমান মাপের টুকরো, যেমন 4 KB।
+   - **Frame**: RAM-এর একই মাপের টুকরো। একটি page একটি frame-এ বসে।
+   - **Page table**: সূচিপত্র, যেখানে লেখা থাকে কোন page কোন frame-এ আছে।
 
-   Why the other options are wrong:
-   - **A) Not to page** — without paging you return to contiguous allocation and external fragmentation; it does not solve the problem.
-   - **C)** "not all prone to deadlock" is unrelated text (it seems copied from another question) and has nothing to do with paging.
-   - **D) All of the above** — wrong because A and C are wrong.
+   বইয়ের সূচিপত্র 2 পাতা হলে সমস্যা নেই। কিন্তু সূচিপত্রই যদি 1000 পাতা হয়? তখন সূচিপত্রেরও একটি ছোট সূচিপত্র বানাতে হয়। Two-level paging ঠিক এটাই।
 
-   **Remember for the exam**
-   - Ways to handle a big page table: **hierarchical (multilevel) paging, hashed page table, inverted page table**.
-   - Each extra level adds one more memory access per translation; a **TLB** hides most of this cost.
-   - Inverted page table: one entry per physical frame, not per page.
-   - Number of pages = logical address space / page size.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   32-bit address আর 4 KB page ধরে দেখি একটি page table কত বড় হয়:
+
+   - ধাপ ১: মোট address = $2^{32}$ byte, একটি page = 4 KB = $2^{12}$ byte।
+   - ধাপ ২: page-এর সংখ্যা = $2^{32} / 2^{12} = 2^{20}$, অর্থাৎ প্রায় 10 লাখ।
+   - ধাপ ৩: প্রতি page-এর জন্য 4 byte লিখতে হলে table = $2^{20} \times 4$ byte = **4 MB**, তা-ও প্রতিটি process-এর জন্য আলাদা, আর একটানা জায়গায়।
+   - ধাপ ৪: তাই table-টিকে টুকরো করি। **Outer page table** বলে দেয় কোন **inner page table** দেখতে হবে, আর inner table বলে frame কোনটি।
+
+   ![32-bit address ভাগ হয়েছে p1, p2 ও offset-এ; p1 outer table-এ, p2 inner table-এ, সেখান থেকে frame](images/operating-system-two-level-paging-0045.svg)
+   *নীল থেকে সবুজ, সবুজ থেকে frame: দুই ধাপে খোঁজা হচ্ছে।*
+
+   লাভ কোথায়? process যে এলাকা ব্যবহারই করে না, তার inner table বানাতেই হয় না।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Not to page মানে paging বাদ দেওয়া। তাহলে RAM-এ ফাঁকা জায়গা ছড়িয়ে নষ্ট হওয়ার পুরোনো সমস্যা (external fragmentation) ফিরে আসে।
+   - (C) এর লেখাটি deadlock নিয়ে, paging-এর সাথে সম্পর্ক নেই। সম্ভবত অন্য প্রশ্নের option ভুল করে এখানে ছাপা হয়েছে।
+   - (D) A আর C ভুল, তাই all of the above হয় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Page-এর সংখ্যা = logical address space / page size।
+   - বড় page table সামলানোর তিন উপায়: **hierarchical (multilevel) paging, hashed page table, inverted page table**।
+   - প্রতিটি বাড়তি level-এ একবার বেশি memory পড়তে হয়। **TLB** (সাম্প্রতিক page-frame জোড়া মনে রাখা ছোট cache) এই দেরি কমায়।
+   - Inverted page table-এ entry থাকে প্রতি frame-এ একটি, প্রতি page-এ নয়।
 
    </blockquote>
    </details>
@@ -1672,20 +2320,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) attaching portion of the file system into a directory structure.** Mounting attaches a file system (for example, a disk partition or USB drive) to a directory, so its files become reachable through that directory.
+   **সঠিক উত্তর: (C) attaching portion of the file system into a directory structure।** Mount মানে একটি file system-কে কোনো directory-র সাথে জুড়ে দেওয়া, যাতে ওই directory দিয়ে ঢুকে তার file পাওয়া যায়।
 
-   A file system must be *mounted* before its files can be used. The operating system takes the new file system and joins it to an existing directory in the main directory tree. That directory is called the *mount point*. Example in Linux: `mount /dev/sdb1 /mnt/usb` makes the files on the USB drive appear under `/mnt/usb`. In Windows, mounting usually gives the device a drive letter such as `E:`. While a file system is mounted on a directory, the old contents of that directory are hidden until it is unmounted.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **A) Creating a file system** is called *formatting* (in Linux, `mkfs`), not mounting.
-   - **B) Deleting a file system** is not mounting; it destroys data.
-   - **D) Removing** a file system from the directory tree is *unmounting* (`umount`), the opposite of mounting.
+   - **File system**: disk বা USB drive-এ file গুছিয়ে রাখার ব্যবস্থা।
+   - **Directory**: folder। Linux-এ সব folder মিলে একটিই গাছ, যার গোড়া `/`।
+   - **Mount point**: গাছের যে directory-তে নতুন file system জোড়া হয়।
 
-   **Remember for the exam**
-   - Mount point = the directory where the file system is attached; it is usually an empty directory.
-   - `mount` attaches, `umount` detaches (note: no "n" in `umount`).
-   - `/etc/fstab` lists file systems to mount automatically at boot.
-   - In Linux there is one single directory tree starting at `/`; every disk is mounted somewhere inside it.
+   আপনি USB drive লাগালেন। তার ভেতরে file আছে, কিন্তু গাছের কোথাও তার ঠিকানা নেই, তাই সেখানে পৌঁছানো যায় না। মূল বাড়ির সাথে নতুন একটি ঘর দরজা দিয়ে জুড়ে দেওয়ার কাজটিই mounting।
+
+   ![USB drive-টি /mnt/usb directory-তে mount হয়েছে, মূল গাছের গোড়া /](images/operating-system-mount-usb-directory-tree-0046.svg)
+   *লাল তীরটি mount। হলুদ box হলো mount point।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: command দিলাম `mount /dev/sdb1 /mnt/usb`। প্রথমটি USB-র device, দ্বিতীয়টি mount point।
+   - ধাপ ২: এখন USB-র `photo.jpg`-এর ঠিকানা হলো `/mnt/usb/photo.jpg`।
+   - ধাপ ৩: নতুন কিছু বানানো হয়নি, মোছাও হয়নি, শুধু **জোড়া** (attach) হয়েছে। এজন্য উত্তর (C)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) নতুন file system বানানোকে বলে formatting, Linux-এ command `mkfs`।
+   - (B) File system মুছে ফেললে data হারায়, mount-এ কিছুই হারায় না।
+   - (D) গাছ থেকে খুলে নেওয়া হলো mount-এর উল্টো কাজ, নাম **unmount**।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - জোড়া: `mount`, খোলা: `umount` (বানানে "un" নয়, শুধু "u")।
+   - `/etc/fstab` file-এ লেখা থাকে কোন file system সাধারণত কোথায় mount হবে।
+   - Mount point-এ আগে কোনো file থাকলে mount থাকা পর্যন্ত সেগুলো লুকিয়ে থাকে, মুছে যায় না।
+   - Windows-এ drive সাধারণত `D:` বা `E:`-এর মতো drive letter পায়।
 
    </blockquote>
    </details>
@@ -1704,28 +2369,48 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) kernel.** The kernel is the core, central program of an operating system. It is loaded first at boot and stays in memory the whole time.
+   **সঠিক উত্তর: (A) kernel।** Operating system-এর একেবারে কেন্দ্রের program হলো kernel, যে hardware আর অন্য সব program-এর মাঝখানে বসে সবকিছু চালায়।
 
-   The kernel sits between application programs and the hardware. It manages the CPU (process scheduling), memory (allocation and virtual memory), devices (through device drivers) and files. Programs ask the kernel for these services through *system calls*. The kernel runs in a protected mode called *kernel mode*, while normal programs run in *user mode*. Because it controls everything, it is called the "heart" of the operating system.
+   **আগে বেসিকটা বুঝি**
 
-   ![The kernel sits between applications and the hardware: CPU, memory and devices](images/operating-system-kernel-between-apps-and-hardware.webp)
-   *Figure: The kernel connects applications to the CPU, memory and devices. Source: GeeksforGeeks.*
+   **Operating system** একটি মাত্র program নয়, অনেকগুলো program-এর দল: file দেখার program, settings, command লেখার জায়গা ইত্যাদি। এই দলের নেতা হলো **kernel**। ইংরেজিতে kernel মানে বীজের ভেতরের শাঁস, অর্থাৎ আসল অংশ।
 
-   Why the other options are wrong:
-   - **B) File manager** is only one part of the OS (or a separate utility) that handles files.
-   - **C) Directory** is a folder that holds files; it is not a program.
-   - **D) NOS** (Network Operating System) is a type of operating system, not its main program.
+   Kernel যা করে:
 
-   **Remember for the exam**
+   - কোন process কখন CPU পাবে ঠিক করে।
+   - কাকে কতটুকু memory দেওয়া হবে ঠিক করে।
+   - Disk, keyboard, printer-এর মতো device চালায়।
 
-   | Kernel type | Key point | Example |
+   ![ওপরে applications, মাঝে kernel, নিচে CPU, memory ও devices](images/operating-system-kernel-between-apps-and-hardware.webp)
+   *মাঝের স্তরটি দেখুন: application সরাসরি hardware-এ পৌঁছায় না, kernel হয়ে যায়।*
+
+   **মনে রাখার সহজ উপায়**
+
+   ধরুন একটি program disk থেকে file পড়তে চায়।
+
+   - ধাপ ১: সে নিজে disk ছুঁতে পারে না, কারণ সে চলে **user mode**-এ (সীমিত ক্ষমতা)।
+   - ধাপ ২: সে kernel-কে অনুরোধ করে। এই অনুরোধের নাম **system call**।
+   - ধাপ ৩: kernel চলে **kernel mode**-এ (পুরো ক্ষমতা)। সে file এনে দেয়।
+
+   সবাইকে যার কাছে যেতে হয়, সেই-ই main program। তাই উত্তর kernel।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) File manager শুধু file আর folder দেখায় ও সামলায়, পুরো system চালায় না।
+   - (C) Directory হলো folder, এটি কোনো program-ই নয়।
+   - (D) NOS মানে Network Operating System। এটি এক ধরনের OS, OS-এর ভেতরের main program নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Kernel-এর ধরন | মূল কথা | উদাহরণ |
    |---|---|---|
-   | Monolithic | All services in kernel space; fast | Linux, Unix |
-   | Microkernel | Only essentials in kernel; services in user space | Minix, QNX |
-   | Hybrid | Mix of both | Windows NT, macOS (XNU) |
+   | Monolithic | OS-এর প্রায় সব সেবা kernel-এর ভেতরে | Linux |
+   | Microkernel | শুধু জরুরি অংশ ভেতরে, বাকি user space-এ | MINIX 3, QNX |
+   | Hybrid | দুটির মিশ্রণ | Windows NT, XNU (macOS) |
 
-   - The **shell** is the interface between the user and the kernel.
-   - System call = the way a program requests a kernel service.
+   - Computer চালু হলে bootloader-এর পরেই kernel RAM-এ ওঠে, আর বন্ধ হওয়া পর্যন্ত সেখানেই থাকে।
+   - **Shell** হলো user আর kernel-এর মাঝের দোভাষী, সে আপনার command নেয়।
+   - Program kernel-এর সেবা চায় system call দিয়ে, যেমন `open`, `read`, `fork`।
 
    </blockquote>
    </details>
@@ -1744,20 +2429,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Group Policy.** Group Policy lets an administrator set rules once and apply them centrally to many users and computers in a Windows domain.
+   **সঠিক উত্তর: (A) Group Policy।** এক জায়গায় নিয়ম বানিয়ে তা একসাথে অনেক user আর computer-এ চালু করার ব্যবস্থাই Group Policy।
 
-   In a Windows Server network, user accounts and computers are stored in *Active Directory* (AD), Microsoft's directory service. Group Policy uses *Group Policy Objects* (GPOs) — bundles of settings — that are linked to sites, domains or organizational units in AD. Every computer in that scope downloads and applies the settings. Examples: force strong passwords, lock the screen after 10 minutes, block USB drives, map network drives or install software. Windows refreshes policy roughly every 90 minutes, and an admin can force it with `gpupdate /force`.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **B) Disk Cleanup** only deletes temporary and unneeded files on one computer.
-   - **C) Windows Defender** is anti-malware protection, not a central policy tool (though Group Policy can configure it).
-   - **D) Task Scheduler** runs programs at set times on one computer.
+   একটি ব্যাংকে 500টি computer আছে ভাবুন। নিয়ম হলো: password শক্ত হতে হবে, USB drive চলবে না। একটি একটি করে 500টিতে বসালে সপ্তাহ লেগে যাবে।
 
-   **Remember for the exam**
-   - GPO = Group Policy Object; GPMC = Group Policy Management Console.
-   - `gpedit.msc` = Local Group Policy Editor (single PC; not in Home editions).
-   - `gpupdate /force` = apply policy now; `gpresult /r` = show applied policies.
-   - GPO apply order: **Local → Site → Domain → OU (LSDOU)**; the last applied wins.
+   - **Windows Server**: এমন Windows, যা অন্য অনেক computer-কে সেবা ও নিয়ন্ত্রণ দেয়।
+   - **Active Directory (AD)**: সেই server-এ রাখা তালিকা, যেখানে প্রতিষ্ঠানের সব user ও computer-এর নাম থাকে।
+   - **Policy**: নিয়ম বা setting।
+   - **Group Policy Object (GPO)**: অনেকগুলো নিয়মের একটি প্যাকেট।
+
+   **মনে রাখার সহজ উপায়**
+
+   - ধাপ ১: admin একটি GPO বানালেন, তাতে লিখলেন "USB বন্ধ"।
+   - ধাপ ২: GPO-টি AD-র একটি অংশের সাথে জুড়ে দিলেন। সেটি হতে পারে পুরো domain (এক নিয়ন্ত্রণে থাকা সব computer) বা একটি **OU** (Organizational Unit, যেমন শুধু ক্যাশ শাখা)।
+   - ধাপ ৩: ওই অংশের computer-গুলো নিজেরাই নিয়মটি নিয়ে নেয়। সাধারণত প্রায় 90 মিনিট পরপর তারা নতুন নিয়ম আছে কি না দেখে।
+
+   প্রশ্নের "**centralized policies**" শব্দে "policies" আছে, উত্তরেও "Policy"। এই মিলটিই মনে রাখুন।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) Disk Cleanup একটি computer-এর অদরকারি file মুছে disk-এ জায়গা খালি করে।
+   - (C) Windows Defender virus ও malware ঠেকায়, user সামলায় না।
+   - (D) Task Scheduler ঠিক করা সময়ে program চালায়, যেমন প্রতি রাতে backup।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - নিয়ম চালুর ক্রম: **Local → Site → Domain → OU (LSDOU)**। সাধারণত যেটি শেষে চালু হয় সেটিই জেতে।
+   - `gpupdate /force`: এখনই সব policy আবার চালু করো।
+   - `gpresult`: কোন policy চালু হয়েছে তা দেখাও।
+   - `gpedit.msc`: একটি computer-এর Local Group Policy Editor; Windows Home edition-এ থাকে না।
 
    </blockquote>
    </details>
@@ -1774,24 +2476,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) sfc /scannow.** System File Checker (`sfc`) scans all protected Windows system files and replaces damaged or missing ones with a correct cached copy.
+   **সঠিক উত্তর: (B) sfc /scannow।** এই command Windows-এর নিজের file-গুলো পরীক্ষা করে, আর নষ্ট file পেলে জমা রাখা ভালো কপি দিয়ে বদলে দেয়।
 
-   When Windows behaves strangely or crashes because a system file was damaged, you open Command Prompt as Administrator and run `sfc /scannow`. The tool checks every protected system file. If a file is corrupted, it copies a good version from a cached store kept by Windows. On Windows 10/11, Microsoft recommends running `DISM /Online /Cleanup-Image /RestoreHealth` first, because DISM repairs that store (it can download files from Windows Update) so that SFC has good copies to use.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **A) chkdsk /f** checks the *disk and file system* for errors (bad clusters, broken directory entries), not Windows system files.
-   - **C) ipconfig /flushdns** clears the DNS resolver cache; it is a networking command.
-   - **D) diskpart** manages disks and partitions (create, delete, format).
+   - **System file**: Windows চলার জন্য যে file-গুলো লাগে। এগুলো নষ্ট হলে Windows অদ্ভুত আচরণ করে বা crash করে।
+   - **Corrupted**: file আছে, কিন্তু ভেতরের লেখা নষ্ট।
+   - **Cached copy**: Windows আগেই আলাদা জায়গায় রেখে দেওয়া একটি ভালো কপি। বাসার চাবির বাড়তি সেটের মতো।
 
-   **Remember for the exam**
+   **মনে রাখার সহজ উপায়**
 
-   | Command | Purpose |
+   Command-টি ভেঙে পড়ুন, নামেই কাজ লেখা আছে:
+
+   | অংশ | মানে |
    |---|---|
-   | `sfc /scannow` | Repair Windows system files |
-   | `DISM /RestoreHealth` | Repair the Windows image used by SFC |
-   | `chkdsk /f` (`/r`) | Fix file system errors (and find bad sectors) |
-   | `ipconfig /all`, `/release`, `/renew` | View and renew IP settings |
-   | `diskpart` | Partition management |
+   | `sfc` | **S**ystem **F**ile **C**hecker, system file পরীক্ষক |
+   | `/scannow` | scan now, এখনই পরীক্ষা করো |
+
+   চালানোর নিয়ম:
+
+   - ধাপ ১: Command Prompt খুলুন **Run as administrator** দিয়ে।
+   - ধাপ ২: লিখুন `sfc /scannow`, আর 100% হওয়া পর্যন্ত window বন্ধ করবেন না।
+   - ধাপ ৩: ভালো কপিগুলোও নষ্ট থাকলে sfc ব্যর্থ হতে পারে। এজন্য Microsoft আগে `DISM.exe /Online /Cleanup-image /Restorehealth` চালাতে বলে, যা Windows Update থেকে ভালো file এনে দেয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) `chkdsk /f` পরীক্ষা করে **disk ও তার file system**, অর্থাৎ file রাখার ব্যবস্থায় ভুল আছে কি না। Windows-এর নিজের file ঠিক আছে কি না তা দেখে না। এই দুটিই সবচেয়ে বেশি গুলিয়ে যায়।
+   - (C) `ipconfig /flushdns` মোছে DNS cache, মানে website-এর নাম আর IP address-এর মনে রাখা তালিকা। এটি network-এর কাজ।
+   - (D) `diskpart` দিয়ে disk ভাগ করা হয়, partition বানানো বা মোছা হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - System file ঠিক করা: `sfc /scannow`।
+   - sfc যে কপির ওপর ভরসা করে তা ঠিক করা: **DISM**।
+   - Disk-এর ভুল ঠিক করা: `chkdsk /f`; bad sector খোঁজা ও পড়া যায় এমন data উদ্ধার: `chkdsk /r`।
+   - IP address দেখা: `ipconfig`।
 
    </blockquote>
    </details>
@@ -1808,19 +2527,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Safe Mode.** Safe Mode starts Windows with only the basic drivers and services, which makes it easy to find and fix problems.
+   **সঠিক উত্তর: (B) Safe Mode।** Safe Mode-এ Windows শুধু একেবারে দরকারি জিনিস নিয়ে চালু হয়, তাই সমস্যা কোথায় তা খুঁজে বের করা সহজ হয়।
 
-   If a bad driver, a new program or malware makes Windows crash at start-up, Safe Mode helps because it loads only the essential parts: basic display, keyboard, mouse and storage drivers. Most start-up programs and extra services do not run. If the problem disappears in Safe Mode, the cause is probably a driver or program that Windows normally loads, so you can uninstall or roll it back. Variants are *Safe Mode with Networking* (adds network drivers) and *Safe Mode with Command Prompt*. On Windows 7 and older you press **F8** during boot; on Windows 10/11 you hold **Shift** and click Restart, then go to Troubleshoot → Startup Settings.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **A) Hibernate Mode** saves RAM contents to disk and powers off; it is a power-saving state.
-   - **C) Sleep Mode** keeps RAM powered in a low-power state for quick resume.
-   - **D) Audit Mode** is used by manufacturers to customise a Windows image before delivery.
+   - **Driver**: ছোট program, যা Windows-কে কোনো যন্ত্র (printer, graphics card) চালাতে শেখায়।
+   - **Service**: পেছনে চুপচাপ চলতে থাকা program।
+   - **Troubleshooting**: সমস্যার কারণ খুঁজে ঠিক করা।
 
-   **Remember for the exam**
-   - Sleep = data stays in RAM (needs a little power); Hibernate = data saved to disk (`hiberfil.sys`, no power).
-   - `msconfig` → Boot tab → "Safe boot" also starts Safe Mode.
-   - Safe Mode is used for driver problems, malware removal and system restore.
+   সাধারণভাবে চালু হলে Windows অনেক driver আর service একসাথে তোলে। এর একটি নষ্ট হলে পুরো Windows আটকে যেতে পারে।
+
+   **মনে রাখার সহজ উপায়**
+
+   ঘরের বিদ্যুৎ বারবার চলে গেলে মিস্ত্রি কী করেন? সব যন্ত্র খুলে শুধু একটি বাতি জ্বালান। বাতি ঠিক থাকলে বোঝা যায়, দোষ খুলে রাখা কোনো যন্ত্রের। Safe Mode হুবহু এই কৌশল।
+
+   - ধাপ ১: Safe Mode-এ চালু করলাম, শুধু basic driver উঠল।
+   - ধাপ ২: সমস্যা আর নেই? তাহলে Windows-এর মূল অংশ ও basic driver-এর দোষ নয়।
+   - ধাপ ৩: সন্দেহ যায় নতুন বসানো driver বা program-এর দিকে। সেটি সরিয়ে আবার স্বাভাবিকভাবে চালু করি।
+
+   প্রশ্নের "minimal drivers and services" কথাটিই Safe Mode-এর সংজ্ঞা।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Hibernate Mode: RAM-এর সবকিছু disk-এ লিখে computer বন্ধ করে। এটি বিদ্যুৎ বাঁচানোর উপায়।
+   - (C) Sleep Mode: RAM চালু রেখে বাকি প্রায় সব বন্ধ, তাই দ্রুত ফেরা যায়। এটিও বিদ্যুৎ বাঁচানোর জন্য।
+   - (D) Audit Mode: computer বিক্রির আগে নির্মাতা কোম্পানি এতে Windows সাজায়, নিজের driver ও app বসায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Mode | তথ্য কোথায় থাকে | বিদ্যুৎ |
+   |---|---|---|
+   | Sleep | RAM-এ | সামান্য লাগে |
+   | Hibernate | disk-এর `hiberfil.sys` file-এ | প্রায় লাগে না |
+
+   - Safe Mode-এ যাওয়া: Troubleshoot → Advanced options → **Startup Settings** → Restart।
+   - অথবা `msconfig` → Boot tab → **Safe boot**। কাজ শেষে টিক তুলে দিতে হয়, নইলে বারবার Safe Mode-এই চালু হবে।
+   - Network লাগলে বাছতে হয় Safe Mode with Networking।
 
    </blockquote>
    </details>
@@ -1837,20 +2579,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Operating system.** The operating system (OS) is the system software that manages processes, memory and hardware for all other programs.
+   **সঠিক উত্তর: (b) Operating system।** Process, memory আর hardware, তিনটিরই ভাগ-বাটোয়ারা ও দেখাশোনা করে operating system।
 
-   An *operating system* is the layer between the user's programs and the computer hardware. Its main jobs are: *process management* (creating, scheduling and ending programs), *memory management* (giving RAM to programs and taking it back), *file management*, *device management* (using drivers to control printers, disks and so on) and *security*. Without an OS, each program would have to control the hardware itself.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **(a) Web browser** is an application program for viewing web pages.
-   - **(c) Text editor** is an application for writing text.
-   - **(d) Compiler** translates source code into machine code; it does not manage resources.
+   Computer-এ দুই ধরনের software আছে:
 
-   **Remember for the exam**
-   - OS is called a **resource manager** and a **resource allocator**.
-   - Examples: Windows, Linux, macOS, Android, iOS.
-   - Core of the OS = **kernel**; user interface to it = **shell** (CLI or GUI).
-   - OS types: batch, time-sharing, real-time, distributed, network, embedded.
+   - **System software**: computer-কেই চালায়। Operating system (OS) এর প্রধান উদাহরণ।
+   - **Application software**: আপনার নির্দিষ্ট একটি কাজ করে, যেমন লেখা বা web দেখা।
+
+   OS-কে একটি বাড়ির ম্যানেজার ভাবুন। ভাড়াটিয়ারা (program) সবাই পানি, বিদ্যুৎ, লিফট চায়। ম্যানেজার ঠিক করেন কে কখন কতটুকু পাবে, যেন ঝগড়া না লাগে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রশ্নের তিনটি শব্দ একটি একটি করে মেলাই:
+
+   | প্রশ্নে যা আছে | সহজ মানে | OS কী করে |
+   |---|---|---|
+   | processes | চলমান program | চালু করে, থামায়, CPU-র পালা ঠিক করে |
+   | memory | RAM | কাকে কতটুকু দেওয়া হলো তার হিসাব রাখে, শেষে ফেরত নেয় |
+   | hardware resources | disk, printer, keyboard | driver-এর মাধ্যমে চালায় ও ভাগ করে দেয় |
+
+   তিনটি কাজই একসাথে করে, এমন নাম option-এ একটিই: Operating system।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Web browser একটি application, web page দেখায়। সে নিজেই memory পায় OS-এর কাছ থেকে।
+   - (c) Text editor-ও application, লেখা তৈরি ও বদলানোর জন্য।
+   - (d) Compiler মানুষের লেখা source code-কে machine code-এ অনুবাদ করে। Computer-এর resource ভাগ করা তার কাজ নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - OS-এর আরেক পরিচয়: **resource manager** বা resource allocator।
+   - প্রধান কাজ: process, memory, file ও device management, আর security।
+   - OS-এর মূল অংশ **kernel**; user-এর command নেয় **shell**।
+   - উদাহরণ: Windows, Linux, macOS, Android, iOS।
 
    </blockquote>
    </details>

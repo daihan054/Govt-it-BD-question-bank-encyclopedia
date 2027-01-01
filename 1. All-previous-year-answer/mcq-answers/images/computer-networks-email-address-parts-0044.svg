@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="230" viewBox="0 0 720 230" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="720" height="230" fill="#ffffff"/><rect x="20" y="40" width="170" height="80" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="105.0" y="86.0" font-size="32" fill="#111827" text-anchor="middle" font-weight="bold">abc</text>
+<text x="105.0" y="155" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">local part</text>
+<text x="105.0" y="185" font-size="16" fill="#111827" text-anchor="middle">user-এর mailbox</text>
+<rect x="200" y="40" width="70" height="80" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="235.0" y="86.0" font-size="32" fill="#111827" text-anchor="middle" font-weight="bold">@</text>
+<text x="235.0" y="155" font-size="18" fill="#6b7280" text-anchor="middle" font-weight="bold">at</text>
+<text x="235.0" y="185" font-size="16" fill="#111827" text-anchor="middle"></text>
+<rect x="280" y="40" width="200" height="80" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="380.0" y="86.0" font-size="32" fill="#111827" text-anchor="middle" font-weight="bold">xxx</text>
+<text x="380.0" y="155" font-size="18" fill="#16a34a" text-anchor="middle" font-weight="bold">domain name</text>
+<text x="380.0" y="185" font-size="16" fill="#111827" text-anchor="middle">প্রতিষ্ঠানের নাম</text>
+<rect x="490" y="40" width="40" height="80" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="510.0" y="86.0" font-size="32" fill="#111827" text-anchor="middle" font-weight="bold">.</text>
+<text x="510.0" y="155" font-size="18" fill="#6b7280" text-anchor="middle" font-weight="bold"></text>
+<text x="510.0" y="185" font-size="16" fill="#111827" text-anchor="middle"></text>
+<rect x="540" y="40" width="160" height="80" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="620.0" y="86.0" font-size="32" fill="#111827" text-anchor="middle" font-weight="bold">bd</text>
+<text x="620.0" y="155" font-size="18" fill="#ea580c" text-anchor="middle" font-weight="bold">TLD</text>
+<text x="620.0" y="185" font-size="16" fill="#111827" text-anchor="middle">দেশ: Bangladesh</text></svg>

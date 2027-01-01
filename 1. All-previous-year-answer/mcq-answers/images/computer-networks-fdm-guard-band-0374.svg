@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="270" viewBox="0 0 780 270" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="780" height="270" fill="#ffffff"/>
+<rect x="30" y="80" width="128" height="80" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/><text x="94" y="113" font-size="18" font-weight="bold" text-anchor="middle">Channel 1</text><text x="94" y="142" font-size="18" text-anchor="middle">100 kHz</text>
+<rect x="158" y="70" width="20" height="100" fill="#ef4444"/><text x="168" y="58" font-size="17" text-anchor="middle" fill="#b91c1c">5 kHz</text>
+<rect x="178" y="80" width="128" height="80" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/><text x="242" y="113" font-size="18" font-weight="bold" text-anchor="middle">Channel 2</text><text x="242" y="142" font-size="18" text-anchor="middle">100 kHz</text>
+<rect x="306" y="70" width="20" height="100" fill="#ef4444"/><text x="316" y="58" font-size="17" text-anchor="middle" fill="#b91c1c">5 kHz</text>
+<rect x="326" y="80" width="128" height="80" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/><text x="390" y="113" font-size="18" font-weight="bold" text-anchor="middle">Channel 3</text><text x="390" y="142" font-size="18" text-anchor="middle">100 kHz</text>
+<rect x="454" y="70" width="20" height="100" fill="#ef4444"/><text x="464" y="58" font-size="17" text-anchor="middle" fill="#b91c1c">5 kHz</text>
+<rect x="474" y="80" width="128" height="80" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/><text x="538" y="113" font-size="18" font-weight="bold" text-anchor="middle">Channel 4</text><text x="538" y="142" font-size="18" text-anchor="middle">100 kHz</text>
+<rect x="602" y="70" width="20" height="100" fill="#ef4444"/><text x="612" y="58" font-size="17" text-anchor="middle" fill="#b91c1c">5 kHz</text>
+<rect x="622" y="80" width="128" height="80" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/><text x="686" y="113" font-size="18" font-weight="bold" text-anchor="middle">Channel 5</text><text x="686" y="142" font-size="18" text-anchor="middle">100 kHz</text>
+<text x="390" y="28" font-size="18" text-anchor="middle" fill="#b91c1c" font-weight="bold">Guard band: 4টি</text>
+<line x1="44" y1="200" x2="736" y2="200" stroke="#16a34a" stroke-width="4"/><path d="M30 200L46 191V209ZM750 200L734 191V209Z" fill="#16a34a"/>
+<text x="390" y="240" font-size="20" font-weight="bold" text-anchor="middle" fill="#15803d">5 × 100 + 4 × 5 = 520 kHz</text>
+</svg>

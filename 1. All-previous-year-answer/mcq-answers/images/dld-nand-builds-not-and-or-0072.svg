@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="390" viewBox="0 0 660 390" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="660" height="390" fill="#ffffff"/>
+<text x="20" y="72" font-size="22" fill="#1e4e8c" text-anchor="start" font-weight="bold">NOT</text>
+<text x="20" y="98" font-size="17" fill="#555" text-anchor="start">1টি NAND</text>
+<text x="140" y="72" font-size="20" fill="#222" text-anchor="middle" font-weight="bold">A</text>
+<polyline points="155,65 190,65" fill="none" stroke="#222" stroke-width="2"/>
+<polyline points="210,52 190,52 190,78 210,78" fill="none" stroke="#222" stroke-width="2"/>
+<circle cx="190" cy="65" r="4.5" fill="#222"/>
+<path d="M210 40 h32 a25 25 0 0 1 0 50 h-32 z" fill="#dbeafe" stroke="#222" stroke-width="2"/>
+<circle cx="273" cy="65" r="6" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<polyline points="279,65 560,65" fill="none" stroke="#222" stroke-width="2"/>
+<text x="570" y="72" font-size="22" fill="#1b5e20" text-anchor="start" font-weight="bold"><tspan text-decoration="overline">A</tspan></text>
+<polyline points="20,120 640,120" fill="none" stroke="#ccc" stroke-width="1"/>
+<text x="20" y="182" font-size="22" fill="#1e4e8c" text-anchor="start" font-weight="bold">AND</text>
+<text x="20" y="208" font-size="17" fill="#555" text-anchor="start">2টি NAND</text>
+<text x="140" y="168" font-size="20" fill="#222" text-anchor="middle" font-weight="bold">A</text>
+<text x="140" y="195" font-size="20" fill="#222" text-anchor="middle" font-weight="bold">B</text>
+<polyline points="155,162 210,162" fill="none" stroke="#222" stroke-width="2"/>
+<polyline points="155,188 210,188" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M210 150 h32 a25 25 0 0 1 0 50 h-32 z" fill="#dbeafe" stroke="#222" stroke-width="2"/>
+<circle cx="273" cy="175" r="6" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<polyline points="279,175 380,175" fill="none" stroke="#222" stroke-width="2"/>
+<polyline points="400,162 380,162 380,188 400,188" fill="none" stroke="#222" stroke-width="2"/>
+<circle cx="380" cy="175" r="4.5" fill="#222"/>
+<path d="M400 150 h32 a25 25 0 0 1 0 50 h-32 z" fill="#dbeafe" stroke="#222" stroke-width="2"/>
+<circle cx="463" cy="175" r="6" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<polyline points="469,175 560,175" fill="none" stroke="#222" stroke-width="2"/>
+<text x="570" y="182" font-size="22" fill="#1b5e20" text-anchor="start" font-weight="bold">A · B</text>
+<text x="330" y="161" font-size="18" fill="#222" text-anchor="middle"><tspan text-decoration="overline">A · B</tspan></text>
+<polyline points="20,230 640,230" fill="none" stroke="#ccc" stroke-width="1"/>
+<text x="20" y="317" font-size="22" fill="#1e4e8c" text-anchor="start" font-weight="bold">OR</text>
+<text x="20" y="343" font-size="17" fill="#555" text-anchor="start">3টি NAND</text>
+<text x="140" y="277" font-size="20" fill="#222" text-anchor="middle" font-weight="bold">A</text>
+<text x="140" y="357" font-size="20" fill="#222" text-anchor="middle" font-weight="bold">B</text>
+<polyline points="155,270 190,270" fill="none" stroke="#222" stroke-width="2"/>
+<polyline points="210,257 190,257 190,283 210,283" fill="none" stroke="#222" stroke-width="2"/>
+<circle cx="190" cy="270" r="4.5" fill="#222"/>
+<path d="M210 245 h32 a25 25 0 0 1 0 50 h-32 z" fill="#dbeafe" stroke="#222" stroke-width="2"/>
+<circle cx="273" cy="270" r="6" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<polyline points="155,350 190,350" fill="none" stroke="#222" stroke-width="2"/>
+<polyline points="210,337 190,337 190,363 210,363" fill="none" stroke="#222" stroke-width="2"/>
+<circle cx="190" cy="350" r="4.5" fill="#222"/>
+<path d="M210 325 h32 a25 25 0 0 1 0 50 h-32 z" fill="#dbeafe" stroke="#222" stroke-width="2"/>
+<circle cx="273" cy="350" r="6" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<polyline points="279,270 350,270 350,297 400,297" fill="none" stroke="#222" stroke-width="2"/>
+<polyline points="279,350 350,350 350,323 400,323" fill="none" stroke="#222" stroke-width="2"/>
+<text x="315" y="260" font-size="18" fill="#222" text-anchor="middle"><tspan text-decoration="overline">A</tspan></text>
+<text x="315" y="376" font-size="18" fill="#222" text-anchor="middle"><tspan text-decoration="overline">B</tspan></text>
+<path d="M400 285 h32 a25 25 0 0 1 0 50 h-32 z" fill="#dbeafe" stroke="#222" stroke-width="2"/>
+<circle cx="463" cy="310" r="6" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<polyline points="469,310 560,310" fill="none" stroke="#222" stroke-width="2"/>
+<text x="570" y="317" font-size="22" fill="#1b5e20" text-anchor="start" font-weight="bold">A + B</text>
+</svg>

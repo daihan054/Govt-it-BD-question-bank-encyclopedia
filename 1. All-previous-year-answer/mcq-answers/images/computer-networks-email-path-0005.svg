@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="250" viewBox="0 0 860 250" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="860" height="250" fill="#ffffff"/><rect x="10" y="80" width="150" height="80" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="85.0" y="114.3" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Sender</text><text x="85.0" y="138.3" font-size="16" fill="#111827" text-anchor="middle">Outlook</text>
+<rect x="235" y="80" width="160" height="80" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/><text x="315.0" y="114.3" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Sender-এর</text><text x="315.0" y="138.3" font-size="16" fill="#111827" text-anchor="middle">mail server</text>
+<rect x="470" y="80" width="160" height="80" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/><text x="550.0" y="114.3" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Receiver-এর</text><text x="550.0" y="138.3" font-size="16" fill="#111827" text-anchor="middle">mail server</text>
+<rect x="700" y="80" width="150" height="80" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="775.0" y="114.3" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Receiver</text><text x="775.0" y="138.3" font-size="16" fill="#111827" text-anchor="middle">Outlook</text>
+<line x1="160" y1="120" x2="225.0" y2="120.0" stroke="#ea580c" stroke-width="2.5"/><polygon points="233.0,120.0 223.1,115.2 223.1,124.8" fill="#ea580c"/>
+<line x1="395" y1="120" x2="460.0" y2="120.0" stroke="#ea580c" stroke-width="2.5"/><polygon points="468.0,120.0 458.1,115.2 458.1,124.8" fill="#ea580c"/>
+<line x1="630" y1="120" x2="690.0" y2="120.0" stroke="#16a34a" stroke-width="2.5"/><polygon points="698.0,120.0 688.1,115.2 688.1,124.8" fill="#16a34a"/>
+<text x="196" y="65" font-size="18" fill="#ea580c" text-anchor="middle" font-weight="bold">SMTP</text>
+<text x="431" y="65" font-size="18" fill="#ea580c" text-anchor="middle" font-weight="bold">SMTP</text>
+<text x="664" y="65" font-size="18" fill="#16a34a" text-anchor="middle" font-weight="bold">POP3 / IMAP</text>
+<text x="310" y="205" font-size="19" fill="#ea580c" text-anchor="middle" font-weight="bold">মেইল পাঠানো (push)</text>
+<text x="690" y="205" font-size="19" fill="#16a34a" text-anchor="middle" font-weight="bold">মেইল নামানো (pull)</text></svg>

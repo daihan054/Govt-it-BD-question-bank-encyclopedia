@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="330" viewBox="0 0 780 330" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="780" height="330" fill="#ffffff"/>
+<text x="180" y="38" font-size="19" font-weight="bold" text-anchor="middle">1. Sampling</text>
+<line x1="30" y1="150" x2="330" y2="150" stroke="#94a3b8" stroke-width="2"/>
+<path d="M30 150 Q105 0 180 150 Q255 300 330 150" fill="none" stroke="#2563eb" stroke-width="3"/>
+<g stroke="#dc2626" stroke-width="2" stroke-dasharray="4 3"><line x1="67" y1="93" x2="67" y2="150"/><line x1="105" y1="75" x2="105" y2="150"/><line x1="143" y1="93" x2="143" y2="150"/><line x1="217" y1="206" x2="217" y2="150"/><line x1="255" y1="225" x2="255" y2="150"/><line x1="293" y1="206" x2="293" y2="150"/></g>
+<g fill="#dc2626"><circle cx="67" cy="93" r="6"/><circle cx="105" cy="75" r="6"/><circle cx="143" cy="93" r="6"/><circle cx="180" cy="150" r="6"/><circle cx="217" cy="206" r="6"/><circle cx="255" cy="225" r="6"/><circle cx="293" cy="206" r="6"/></g>
+<text x="180" y="262" font-size="18" text-anchor="middle">সেকেন্ডে 8000টি sample</text>
+<line x1="350" y1="150" x2="400" y2="150" stroke="#0f172a" stroke-width="3"/><path d="M412 150 L398 142 L398 158 Z" fill="#0f172a"/>
+<text x="595" y="38" font-size="19" font-weight="bold" text-anchor="middle">2. Quantization + Encoding</text>
+<text x="595" y="92" font-size="18" text-anchor="middle">একটি sample = 8 bit</text>
+<g fill="#dbeafe" stroke="#2563eb" stroke-width="2"><rect x="435" y="120" width="40" height="46"/><rect x="475" y="120" width="40" height="46"/><rect x="515" y="120" width="40" height="46"/><rect x="555" y="120" width="40" height="46"/><rect x="595" y="120" width="40" height="46"/><rect x="635" y="120" width="40" height="46"/><rect x="675" y="120" width="40" height="46"/><rect x="715" y="120" width="40" height="46"/></g>
+<g font-size="22" text-anchor="middle"><text x="455" y="151">1</text><text x="495" y="151">0</text><text x="535" y="151">1</text><text x="575" y="151">1</text><text x="615" y="151">0</text><text x="655" y="151">1</text><text x="695" y="151">0</text><text x="735" y="151">0</text></g>
+<text x="595" y="205" font-size="17" text-anchor="middle" fill="#475569">(একটি উদাহরণ code)</text>
+<rect x="170" y="277" width="440" height="42" rx="8" fill="#bbf7d0" stroke="#16a34a" stroke-width="2"/>
+<text x="390" y="305" font-size="20" font-weight="bold" text-anchor="middle">8000 × 8 = 64,000 bps = 64 kbps</text>
+</svg>

@@ -39,35 +39,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: none of the printed options. The final value of x is 3.** The `continue` statement skips the even values of i, so x is increased only for the odd values 1, 3 and 5.
+   **সঠিক উত্তর: ছাপানো অপশনগুলোর কোনোটিই নয়, x-এর শেষ মান 3।** `i` জোড় হলে `continue` ওই পাকটা ছেড়ে দেয়, তাই `x` বাড়ে শুধু `i` = 1, 3 আর 5-এর সময়, মানে মোট 3 বার।
 
-   The `continue` statement tells the loop: "stop this round here and jump to the next round". In a `for` loop, control goes straight to the update part (`i++`) and then to the test (`i <= 5`). Any statement written after `continue` in the body is skipped for that round.
+   **আগে বেসিকটা বুঝি**
 
-   Trace of the loop:
+   **Loop** মানে একই কাজ বারবার করা। প্রতিবার ঘোরাকে বলে এক **iteration** (এক পাক)। এই code-এর অংশগুলো হলো:
 
-   | i | `i % 2 == 0`? | Action | x after |
+   - `i=1`: গোনা শুরু 1 থেকে।
+   - `i<=5`: `i` যতক্ষণ 5 বা তার কম, ততক্ষণ loop চলবে।
+   - `i++`: প্রতি পাকের শেষে `i` 1 করে বাড়ে।
+   - `i % 2 == 0`: `%` দিলে ভাগশেষ পাওয়া যায়। 2 দিয়ে ভাগ করে ভাগশেষ 0 মানে `i` জোড়।
+   - `continue`: "এই পাকের বাকি কাজ বাদ, পরের পাকে যাও"। `for` loop-এ তখন সোজা `i++`-এ চলে যায়, এরপর আবার শর্ত দেখে।
+
+   তাই `i` জোড় হলে নিচের লাইন `x = x + 1` আর চলে না।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   শুরুতে `x = 0`। এক পাক এক পাক করে দেখি:
+
+   | i | i জোড়? | কী হলো | x |
    |---|---|---|---|
-   | 1 | no (odd) | `x = x + 1` | 1 |
-   | 2 | yes (even) | `continue`, skip | 1 |
-   | 3 | no | `x = x + 1` | 2 |
-   | 4 | yes | `continue`, skip | 2 |
-   | 5 | no | `x = x + 1` | 3 |
+   | 1 | না | `x = x + 1` চলল | 1 |
+   | 2 | হ্যাঁ | `continue`, বাদ | 1 |
+   | 3 | না | `x = x + 1` চলল | 2 |
+   | 4 | হ্যাঁ | `continue`, বাদ | 2 |
+   | 5 | না | `x = x + 1` চলল | **3** |
 
-   So x ends at **3**.
+   এরপর `i` হয় 6, আর `6 <= 5` মিথ্যা, তাই loop শেষ। `x` = **3**। এই মান কোনো অপশনে নেই, সম্ভবত প্রশ্ন ছাপাতে ভুল হয়েছে।
 
-   **Why the printed options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 15 is the sum 1+2+3+4+5; it would need `x = x + i` and no `continue`.
-   - (b) 9 is 1+3+5, the sum of odd i; it would need `x = x + i`.
-   - (c) 6 is 2+4, the sum of even i.
-   - (d) 12 has no matching rule.
+   - (a) 15 = 1+2+3+4+5। `continue` না থাকলে আর লাইনটি `x = x + i` হলে এটি আসত।
+   - (b) 9 = 1+3+5, মানে বিজোড় সংখ্যাগুলোর যোগফল। লাইনটি `x = x + i` হলে এটিই উত্তর হতো।
+   - (c) 6 = 2+4, মানে জোড় সংখ্যাগুলোর যোগফল।
+   - (d) 12 এই code-এর কোনো হিসাবেই আসে না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - `continue` skips the **rest of the current iteration** only; the loop keeps going.
-   - `break` leaves the **whole loop** at once.
-   - In a `while` / `do-while` loop, `continue` jumps to the condition check; in a `for` loop it jumps to the update step first.
-   - `i % 2 == 0` tests "i is even"; `i % 2 != 0` tests "i is odd".
+   - `continue` শুধু **চলতি পাকের** বাকি অংশ বাদ দেয়, loop চলতে থাকে। `break` **পুরো loop** থামিয়ে দেয়।
+   - `continue`-এর পর `for` loop যায় update অংশে (`i++`), কিন্তু `while` ও `do-while` যায় সরাসরি শর্তে।
+   - `x = x + 1` গোনে কতবার চলল, আর `x = x + i` মানগুলো যোগ করে। এই পার্থক্যটা আগে দেখে নিন।
+   - `i % 2 == 0` মানে জোড়, `i % 2 != 0` মানে বিজোড়।
 
    </blockquote>
    </details>
@@ -91,35 +103,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 05.** `printf("0")` prints 0 and returns 1, and 1 is true, so `i = 5` runs; then `printf("%d", i)` prints 5 right after the 0.
+   **সঠিক উত্তর: (d) 05।** `if`-এর ভেতরের `printf` নিজেই পর্দায় 0 লেখে, তারপর শর্তটা সত্য হয় বলে `i` হয় 5, আর সেই 5 বসে 0-এর ঠিক পাশে।
 
-   `printf()` is a function, so it gives back a value. That value is the **number of characters it printed**. Here it prints one character, `0`, so it returns 1. In C, any non-zero value counts as true inside an `if`.
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: The condition runs `printf("0")`. The screen shows `0`. The call returns 1.
+   `printf()` একটি **function**, মানে একটি তৈরি করা কাজ, যেটা নাম ধরে ডাকলে চলে। `printf` দুটি কাজ করে:
 
-   Step 2: 1 is true, so `i = 5`. The `else` part is skipped.
+   - (১) পর্দায় লেখা দেখায়।
+   - (২) কাজ শেষে একটি সংখ্যা ফেরত দেয়। সংখ্যাটি হলো **কয়টি character ছাপা হলো**। এই ফেরত দেওয়া মানকে বলে **return value**।
 
-   Step 3: `printf("%d", i)` prints `5`.
+   `printf("0")` ছাপে একটিমাত্র character, তাই ফেরত দেয় **1**।
 
-   There is no space or newline between the two prints, so the output is **05**.
+   আর C-তে `if` শর্তকে সংখ্যা হিসেবে দেখে: মান **0 হলে মিথ্যা**, 0 ছাড়া **যেকোনো কিছু হলে সত্য**।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - (a) 3 assumes the condition is false and forgets the 0 that the condition itself prints.
-   - (b) 5 has the right value of i but forgets the 0 printed inside the `if`.
-   - (c) 03 assumes `printf` returns 0 (false); it actually returns the character count, 1.
+   | ধাপ | যে code চলে | পর্দায় | কী হলো |
+   |---|---|---|---|
+   | ধাপ ১ | `printf("0")` | `0` | ফেরত এল 1 |
+   | ধাপ ২ | `if (1)` | `0` | 1 সত্য, তাই `i = 5`, `else` বাদ |
+   | ধাপ ৩ | `printf("%d", i)` | `05` | আগের 0-এর পাশে 5 বসল |
 
-   **Remember for the exam**
+   মাঝে কোনো space বা `\n` (নতুন লাইন) নেই, তাই দুটি লেখা জোড়া লেগে output হয় **05**।
 
-   | Function | What it returns |
-   |---|---|
-   | `printf()` | number of characters printed (negative on error) |
-   | `scanf()` | number of input items successfully read (`EOF` on input failure) |
-   | `puts()` | a non-negative value on success |
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - In C, any non-zero value is **true** and `0` is **false**.
-   - `printf("%d", printf("Hello"))` prints `Hello5`.
-   - `if (printf(""))` is false, because an empty string prints 0 characters.
+   - (a) 3: শর্তকে মিথ্যা ধরা হয়েছে, আবার শর্তের ভেতরে ছাপা 0-ও ভুলে যাওয়া হয়েছে।
+   - (b) 5: `i`-এর মান ঠিক, কিন্তু শর্ত পরীক্ষার সময় যে 0 ছাপা হয়ে গেছে, সেটা বাদ পড়েছে।
+   - (c) 03: `"0"` লেখা দেখে অনেকে ভাবেন `printf` 0 ফেরত দেয়। আসলে ফেরত দেয় character-এর সংখ্যা, 1।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `printf()` ফেরত দেয় কয়টি character ছাপা হলো (error হলে negative সংখ্যা)।
+   - `scanf()` ফেরত দেয় কয়টি মান ঠিকমতো পড়া গেল (কিছু পড়ার আগেই input শেষ হলে `EOF`)।
+   - `puts()` সফল হলে একটি non-negative মান ফেরত দেয়।
+   - `printf("%d", printf("Hello"))` ছাপে `Hello5`: ভেতরেরটা আগে চলে, তারপর 5টি অক্ষরের হিসাব ছাপা হয়।
+   - `if (printf(""))` মিথ্যা, কারণ খালি string-এ 0টি character।
 
    </blockquote>
    </details>
@@ -144,43 +163,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: 15.** The function adds the current element when it is even and subtracts the rest of the result when it is odd. Working through the recursion gives 15. (The entry has no options, so the answer is the printed value.)
+   **সঠিক উত্তর: 15।** function-টি array-র প্রতিটি সংখ্যা দেখে: জোড় হলে বাকি অংশের ফল যোগ করে, বিজোড় হলে বাকি অংশের ফল বিয়োগ করে। (প্রশ্নে কোনো অপশন নেই, তাই ছাপা মানটিই উত্তর।)
 
-   The program:
+   **আগে বেসিকটা বুঝি**
 
-   ```c
-   int f(int *a, int n) {
-       if (n <= 0) return 0;
-       else if (*a % 2 == 0) return *a + f(a+1, n-1);
-       else return *a - f(a+1, n-1);
-   }
-   int main() {
-       int a[] = {12, 7, 13, 4, 11, 6};
-       printf("%d", f(a, 6));
-       return 0;
-   }
-   ```
+   - `int a[] = {12, 7, 13, 4, 11, 6}`: এটি একটি **array**, মানে পাশাপাশি রাখা 6টি সংখ্যা।
+   - `int *a`: এটি একটি **pointer**, যা একটি ঘরের ঠিকানা রাখে। `*a` মানে ওই ঠিকানার ঘরে যে মান আছে।
+   - `a + 1`: পরের ঘরের ঠিকানা।
+   - `n`: আর কয়টি সংখ্যা বাকি আছে।
+   - `*a % 2 == 0`: 2 দিয়ে ভাগশেষ 0, মানে সংখ্যাটি জোড়।
 
-   Here `*a` is the element the pointer `a` currently points to, and `a+1` moves to the next element. `n` counts how many elements are left. **Recursion** means the function calls itself on a smaller part of the array until the **base case** (`n <= 0`) returns 0.
+   `f` নিজের ভেতরে আবার `f`-কে ডাকে। একে বলে **recursion**। প্রতি ডাকে array-র একটি সংখ্যা কমে যায়। `n <= 0` হলে আর ডাকে না, সোজা 0 ফেরত দেয়। থামার এই শর্তের নাম **base case**।
 
-   Trace it from the last call back to the first:
+   নিয়মটা তাহলে এমন:
 
-   - Step 1: `f(6, n=1)` → 6 is even → 6 + f(n=0) = 6 + 0 = **6**
-   - Step 2: `f(11, n=2)` → 11 is odd → 11 − 6 = **5**
-   - Step 3: `f(4, n=3)` → 4 is even → 4 + 5 = **9**
-   - Step 4: `f(13, n=4)` → 13 is odd → 13 − 9 = **4**
-   - Step 5: `f(7, n=5)` → 7 is odd → 7 − 4 = **3**
-   - Step 6: `f(12, n=6)` → 12 is even → 12 + 3 = **15**
+   - সংখ্যা জোড় হলে ফল = সংখ্যা **+** বাকিদের ফল
+   - সংখ্যা বিজোড় হলে ফল = সংখ্যা **−** বাকিদের ফল
 
-   So `printf` prints **15**.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   12-এর ফল জানতে 7-এর ফল লাগে, 7-এর জন্য 13-এর ফল লাগে, এভাবে শেষ পর্যন্ত। তাই হিসাব শুরু করতে হয় **শেষ সংখ্যা থেকে**।
 
-   - Always trace recursion **from the base case upward** (bottom-up); it avoids sign mistakes.
-   - `x % 2 == 0` tests even; `%` is the remainder operator.
-   - `*(a+1)` is the same as `a[1]`; pointer + 1 moves by one element, not one byte.
-   - A subtraction inside recursion flips the sign of everything after it, so never just add or subtract all elements directly.
-   - Every recursive function needs a base case, or it causes a stack overflow.
+   ![ছয়টি সংখ্যা 12, 7, 13, 4, 11, 6 এবং ডান থেকে বামে ফেরত আসা মান 6, 5, 9, 4, 3, 15](images/c-programming-recursion-even-odd-0003.svg)
+   *ডান দিক থেকে পড়ুন: নিচের প্রতিটি মান তার বাম পাশের সংখ্যার হিসাবে কাজে লাগে।*
+
+   | ধাপ | সংখ্যা | জোড় না বিজোড় | হিসাব | ফেরত |
+   |---|---|---|---|---|
+   | ধাপ ১ | 6 | জোড় | 6 + 0 | 6 |
+   | ধাপ ২ | 11 | বিজোড় | 11 − 6 | 5 |
+   | ধাপ ৩ | 4 | জোড় | 4 + 5 | 9 |
+   | ধাপ ৪ | 13 | বিজোড় | 13 − 9 | 4 |
+   | ধাপ ৫ | 7 | বিজোড় | 7 − 4 | 3 |
+   | ধাপ ৬ | 12 | জোড় | 12 + 3 | **15** |
+
+   ধাপ ১-এর 0 এসেছে base case থেকে, কারণ 6-এর পরে আর কোনো সংখ্যা নেই। `main` সবশেষে ছাপে **15**।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Recursion-এর হিসাব **base case থেকে উল্টো দিকে** করুন, তাহলে যোগ-বিয়োগের চিহ্নে ভুল হয় না।
+   - বিয়োগ থাকলে তার পরের পুরো অংশের চিহ্ন উল্টে যায়। তাই "জোড়গুলো যোগ, বিজোড়গুলো বিয়োগ" করে সোজা হিসাব করলে ভুল হবে।
+   - `*(a+1)` আর `a[1]` একই জিনিস। `a + 1` এক **element** এগোয়, এক byte নয়।
+   - Base case না থাকলে function থামে না, শেষে **stack overflow** হয় (function-এর জন্য রাখা memory ফুরিয়ে যায়)।
 
    </blockquote>
    </details>
@@ -191,16 +214,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **No answer can be given: the program is missing.** The entry asks to "find the output of this program", but the program code was not copied into the question, and there are no options.
+   **সঠিক উত্তর: দেওয়া সম্ভব নয়, কারণ প্রশ্নে program-টিই নেই।** "Find the output of this program" লেখা আছে, কিন্তু code ছাপা হয়নি, অপশনও নেই।
 
-   This was part (a) of a written question in the source paper. To answer a "find the output" question, you would trace the code line by line, keeping a small table of every variable's value after each statement, and write down exactly what each `printf` (or `cout`) prints, including spaces and new lines.
+   **আগে বেসিকটা বুঝি**
 
-   **Remember for the exam**
+   এটি মূল প্রশ্নপত্রের একটি লিখিত প্রশ্নের (a) অংশ ছিল। **Output** মানে program চালালে পর্দায় যা দেখা যায়। সেটা বের করতে code-এর প্রতিটি লাইন লাগে, তাই code ছাড়া উত্তর অনুমান করা ঠিক হবে না।
 
-   - Trace loops one iteration at a time and note the loop variable after each pass.
-   - Watch for `i++` (use, then increase) versus `++i` (increase, then use).
-   - Integer division in C drops the fraction: `7 / 2` is `3`.
-   - `printf("%d", 'A')` prints `65`, the ASCII code.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   পরীক্ষায় code দেওয়া থাকলে এভাবে এগোবেন। একে বলে **tracing**, মানে নিজে computer সেজে লাইন ধরে ধরে চলা:
+
+   - ধাপ ১: একটি ছোট table বানান, প্রতিটি variable-এর জন্য একটি column।
+   - ধাপ ২: একটি করে লাইন পড়ুন আর যে variable বদলাল, তার নতুন মান লিখুন।
+   - ধাপ ৩: Loop থাকলে প্রতি পাকের জন্য একটি করে row লিখুন।
+   - ধাপ ৪: `printf` বা `cout` পেলে যা ছাপা হয় ঠিক তা-ই লিখুন, space আর নতুন লাইনসহ।
+
+   ছোট উদাহরণ: `int i = 5; printf("%d ", i++); printf("%d", i);`। প্রথম `printf` পুরোনো মান 5 ছাপে, তারপর `i` হয় 6, দ্বিতীয়টি ছাপে 6। Output `5 6`।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `i++` আগে পুরোনো মান দেয়, পরে বাড়ায়। `++i` আগে বাড়ায়, পরে নতুন মান দেয়।
+   - দুটি `int` ভাগ করলে দশমিক অংশ বাদ যায়: `7 / 2` = 3।
+   - `printf("%d", 'A')` ছাপে 65, কারণ `%d` অক্ষরের ASCII code দেখায়।
+   - `\n` না থাকলে পরের লেখা আগেরটির ঠিক পাশে বসে।
 
    </blockquote>
    </details>
@@ -228,27 +264,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 3 2.** x is 3, so the test `x==3` is true, the `if` branch sets `y = 2`, and `cout` prints x, a space, then y.
+   **সঠিক উত্তর: (b) 3 2।** `x`-এর মান 3, তাই শর্ত সত্য হয়, `y` হয় 2, আর `cout` দুটি মান মাঝে space দিয়ে ছাপে।
 
-   An `if-else` statement checks its condition once. If the condition is true, only the `if` part runs. If it is false, only the `else` part runs. Here `x == 3` compares x with 3 (it does not change x), and the answer is true.
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: `x = 3`, `y = 2`.
+   - `int x=3, y=2;`: দুটি variable (মান রাখার নাম দেওয়া ঘর)। `x`-এ 3, `y`-তে 2।
+   - `x==3`: দুটি সমান চিহ্ন মানে **তুলনা**, "x কি 3-এর সমান?" এতে `x` বদলায় না।
+   - `y=2`: একটি সমান চিহ্ন মানে **assignment**, "y-তে 2 রাখো"।
+   - `if ... else`: শর্ত সত্য হলে `if`-এর কাজ, মিথ্যা হলে `else`-এর কাজ। দুটির **একটিই** চলে, কখনো দুটি একসঙ্গে নয়।
+   - `cout<<`: C++-এ পর্দায় ছাপার উপায়। `" "` একটি space ছাপে, `endl` নতুন লাইনে নিয়ে যায়।
 
-   Step 2: `x == 3` is true, so `y = 2` runs. The `else` (`y = 3`) is skipped.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Step 3: `cout << x << " " << y << endl;` prints `3 2` and moves to a new line.
+   - ধাপ ১: শুরুতে `x = 3`, `y = 2`।
+   - ধাপ ২: `x==3` মানে `3==3`, সত্য।
+   - ধাপ ৩: তাই `y=2` চলে। `y` আগেও 2 ছিল, এখনো 2। `else`-এর `y=3` বাদ।
+   - ধাপ ৪: `cout` ছাপে `x`, তারপর space, তারপর `y`: **3 2**।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 3 3 would need the `else` branch to run, but the condition is true.
-   - (c) 2 3 swaps the two values and assumes the `else` ran.
-   - (d) 3 1 has no matching statement; y is never set to 1.
+   - (a) 3 3 আসত `else` চললে, কিন্তু শর্ত সত্য।
+   - (c) 2 3-এ মান দুটি উল্টে গেছে। `cout`-এ আগে `x`, পরে `y`।
+   - (d) 3 1: code-এর কোথাও `y`-তে 1 রাখা হয়নি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - `==` compares two values; `=` assigns a value. `if (x = 3)` assigns 3 and is always true.
-   - `cout <<` (C++) prints values in the order they are chained; `endl` ends the line and flushes the output.
-   - Without braces `{ }`, an `if` or `else` controls only the **next one statement**.
+   - `==` তুলনা করে, `=` মান বসায়। `if (x = 3)` লিখলে `x`-এ 3 বসে এবং শর্ত সব সময় সত্য হয়।
+   - `{ }` না দিলে `if` বা `else`-এর অধীনে শুধু **পরের একটি statement** থাকে।
+   - `cout`-এ যে ক্রমে `<<` দিয়ে লেখা থাকে, সে ক্রমেই ছাপা হয়।
+   - `endl` নতুন লাইনে নেয় এবং জমে থাকা output সঙ্গে সঙ্গে পাঠিয়ে দেয় (flush)।
 
    </blockquote>
    </details>
@@ -276,33 +320,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 15.** `fun` gets the **address** of x, so `*p = *p + 10` changes x itself from 5 to 15, and the function returns that new value.
+   **সঠিক উত্তর: (a) 15।** `fun`-কে `x`-এর ঠিকানা দেওয়া হয়েছে, তাই সে আসল `x`-এ 10 যোগ করে 15 বানায় এবং সেই মানই ফেরত দেয়।
 
-   A pointer is a variable that stores the memory address of another variable. `&x` means "address of x". `*p` means "the value stored at the address in p". When a function receives a pointer, it can read and change the caller's original variable. This is called **pass by pointer** (also called call by address).
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: In `main`, `x = 5`. The call `fun(&x)` sends the address of x.
+   Memory-র প্রতিটি ঘরের একটি **address** (ঠিকানা) আছে, যেমন বাড়ির নম্বর। যে variable অন্য একটি variable-এর address রাখে, তাকে বলে **pointer**।
 
-   Step 2: Inside `fun`, `p` points to x. `*p` is 5.
+   - `&x` = `x`-এর address।
+   - `int *p` = `p` একটি pointer, যা একটি `int`-এর address রাখবে।
+   - `*p` = `p` যে ঠিকানা ধরে আছে, সেই ঘরের মান।
 
-   Step 3: `*p = *p + 10` stores 15 back into x.
+   ![main-এর x ঘরে 5 বদলে 15 হচ্ছে, আর fun-এর p সেই x-এর দিকে নির্দেশ করছে](images/c-programming-pointer-pass-address-0006.svg)
+   *`p`-এর তীর আসল `x`-এর দিকে, তাই `*p` বদলালে `x`-ই বদলায় (1000 একটি কাল্পনিক address)।*
 
-   Step 4: `return *p;` returns 15, and `cout` prints **15**.
+   `fun(&x)` লেখায় `x`-এর মানের copy নয়, তার **address** পাঠানো হয়। এভাবে পাঠানোকে বলে **pass by pointer** (call by address)।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - (b) 10 is just the amount added, not the result.
-   - (c) 25 would need the 10 added twice, or 5 times 5.
-   - (d) 5 would be the answer only if x were passed **by value** and the old value printed.
+   - ধাপ ১: `main`-এ `x = 5`।
+   - ধাপ ২: `fun(&x)` ডাকা হলো। এখন `p` ধরে আছে `x`-এর address, তাই `*p` = 5।
+   - ধাপ ৩: `*p = *p + 10` মানে 5 + 10 = 15, আর সেটা রাখা হলো ওই ঘরেই। এখন `x` = 15।
+   - ধাপ ৪: `return *p;` ফেরত দেয় 15, `cout` ছাপে **15**।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Method | Syntax | Can change caller's variable? |
+   - (b) 10 হলো শুধু যোগ করা সংখ্যাটি, আগের 5 বাদ পড়েছে।
+   - (c) 25 আসত 10 দুইবার যোগ হলে, কিন্তু `fun` একবারই ডাকা হয়েছে।
+   - (d) 5 হলো `x`-এর পুরোনো মান। কিন্তু ছাপা হচ্ছে `fun`-এর ফেরত দেওয়া মান।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | পদ্ধতি | কীভাবে লেখে | আসল variable বদলায়? |
    |---|---|---|
-   | Pass by value | `void f(int a)` | No, works on a copy |
-   | Pass by pointer | `void f(int *a)`, call `f(&x)` | Yes, through `*a` |
-   | Pass by reference (C++ only) | `void f(int &a)`, call `f(x)` | Yes, `a` is another name for x |
+   | Pass by value | `void f(int a)`, ডাক `f(x)` | না, copy-তে কাজ হয় |
+   | Pass by pointer | `void f(int *a)`, ডাক `f(&x)` | হ্যাঁ, `*a` দিয়ে |
+   | Pass by reference (শুধু C++) | `void f(int &a)`, ডাক `f(x)` | হ্যাঁ, `a` হলো `x`-এর আরেক নাম |
 
-   - The classic use of pass by pointer is a `swap(&a, &b)` function.
+   - Pass by pointer-এর সবচেয়ে পরিচিত উদাহরণ `swap(&a, &b)`।
+   - `&` দেয় address, `*` দেয় সেই address-এর মান।
 
    </blockquote>
    </details>
@@ -327,32 +382,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) k, 81.** `%c` prints the int 107 as the character with ASCII code 107, which is `k`, and `%d` prints the char `'Q'` as its ASCII code, 81. The real output is `k81` (no comma or space), and option (b) is the only one with these two values.
+   **সঠিক উত্তর: (b) k, 81।** `%c` 107 সংখ্যাটিকে অক্ষর হিসেবে দেখায়, সেটি `k`; আর `%d` অক্ষর `'Q'`-কে সংখ্যা হিসেবে দেখায়, সেটি 81।
 
-   A **format specifier** tells `printf` how to show a value. `%c` shows a value as a character. `%d` shows it as a signed decimal integer. In C a `char` is just a small integer, so the same value can be printed either way. **ASCII** is the code table that maps characters to numbers.
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: `x = 107`. `%c` looks up code 107 in the ASCII table and prints `k`.
+   Computer অক্ষর চেনে না, চেনে শুধু সংখ্যা। তাই প্রতিটি অক্ষরের একটি নম্বর ঠিক করা আছে। এই তালিকার নাম **ASCII**। যেমন `'A'` = 65, `'a'` = 97।
 
-   Step 2: `y = 'Q'`. Its ASCII code is 81. `%d` prints `81`.
+   তাই C-তে `char y = 'Q';` লিখলে `y`-এর ঘরে আসলে `'Q'`-এর নম্বরটি থাকে।
 
-   Step 3: The format string is `"%c%d"` with nothing in between, so the exact output is `k81`.
+   **Format specifier** (`%` দিয়ে শুরু চিহ্ন) `printf`-কে বলে মানটি কী চেহারায় দেখাতে হবে:
 
-   ![ASCII table listing decimal codes 0 to 127 with their hex values and characters, e.g. 81 is Q and 107 is k](images/c-programming-ascii-table.png)
-   *Figure: ASCII table. 81 is 'Q' and 107 is 'k'. Source: Wikimedia Commons.*
+   - `%c` = character, মানে "এই নম্বরের অক্ষরটি দেখাও"
+   - `%d` = decimal, মানে "সংখ্যাটিই দেখাও"
 
-   **Why the other options are wrong**
+   ![ASCII table: decimal 81 হলো Q আর 107 হলো k](images/c-programming-ascii-table.png)
+   *Decimal 81-এর পাশে Q, আর 107-এর পাশে k দেখুন। Source: Wikimedia Commons.*
 
-   - (a) 107, Q swaps the specifiers: it prints x with `%d` and y with `%c`.
-   - (c) k, Q prints both as characters; y is printed with `%d`, not `%c`.
-   - (d) Q, K has the wrong order and the wrong case; 107 is lowercase `k`.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: প্রথম `%c` পায় `x` = 107। Table মুখস্থ না থাকলে গুনুন: `'a'` = 97, তাই 107 হলো `a`-র 10 ঘর পরের অক্ষর: b, c, d, e, f, g, h, i, j, **k**।
+   - ধাপ ২: এরপর `%d` পায় `y` = `'Q'`। `'A'` = 65, আর Q হলো A-র 16 ঘর পরে, তাই 65 + 16 = **81**।
+   - ধাপ ৩: `"%c%d"`-এর মাঝে কিছু নেই, তাই পর্দায় আসলে দেখা যায় `k81`।
 
-   - Key ASCII codes: `'0'` = 48, `'A'` = 65, `'Z'` = 90, `'a'` = 97, `'z'` = 122, space = 32.
-   - Lowercase = uppercase + 32, so `'Q'` (81) + 32 = 113 = `'q'`.
-   - Common specifiers: `%d`/`%i` int, `%c` char, `%f` float/double, `%s` string, `%u` unsigned, `%x` hex, `%o` octal, `%p` pointer.
+   অপশনে comma ও space বাড়তি ছাপা হয়েছে, তবে মান দুটি শুধু (b)-তেই ঠিক।
 
-   (The options are printed with a comma and space, but the program does not print them; the values in (b) are still the correct ones.)
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 107, Q আসত specifier দুটি উল্টো হলে, মানে `"%d%c"`।
+   - (c) k, Q আসত দুটিই `%c` হলে।
+   - (d) Q, K-তে ক্রমও উল্টো, আবার 107 হলো ছোট হাতের `k`, বড় হাতের `K` হলো 75।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `'0'` = 48, `'A'` = 65, `'Z'` = 90, `'a'` = 97, `'z'` = 122, space = 32।
+   - ছোট হাতের অক্ষর = বড় হাতের অক্ষর + 32। তাই `'q'` = 81 + 32 = 113।
+   - `%d`/`%i` int, `%c` char, `%f` float/double, `%s` string, `%u` unsigned, `%x` hex, `%o` octal, `%p` pointer।
 
    </blockquote>
    </details>
@@ -377,36 +441,51 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 5.** C stores arrays in **row-major order**, so `data[0][2][1]` is at flat position $0 \times 6 + 2 \times 2 + 1 = 5$, and the flat list puts the value 5 there.
+   **সঠিক উত্তর: (b) 5।** `data[0][2][1]` মানে প্রথম block-এর শেষ row-এর দ্বিতীয় column, আর সেই ঘরে আছে 5।
 
-   A 3D array `data[2][3][2]` is 2 blocks, each block is a 2D array of 3 rows, and each row has 2 elements. **Row-major order** means memory is filled with the last index changing fastest. A flat initialiser such as `{0,1,2,...,11}` fills the cells in exactly that order. Here each value equals its own position, which makes it easy.
+   **আগে বেসিকটা বুঝি**
 
-   For `data[X][Y][Z]` the flat position of `data[i][j][k]` is:
+   `int data[2][3][2]` একটি 3D array। তিনটি সংখ্যা বাম থেকে ডানে তিনটি জিনিস বলে:
 
-   $$\text{position} = i \times (Y \times Z) + j \times Z + k$$
+   - প্রথম `2` = মোট 2টি **block** (প্রতিটি block আসলে একটি 2D array, মানে একটি ছোট table)
+   - দ্বিতীয় `3` = প্রতিটি block-এ 3টি **row**
+   - তৃতীয় `2` = প্রতিটি row-তে 2টি **column**
 
-   Step 1: Y = 3, Z = 2, so one block has 6 elements.
+   তাই মোট ঘর = 2 × 3 × 2 = 12টি, আর `{0,1,2,...,11}`-এ ঠিক 12টি মান দেওয়া আছে।
 
-   Step 2: i = 0, j = 2, k = 1, so position = 0 x 6 + 2 x 2 + 1 = **5**.
+   মানগুলো কোন ঘরে কোনটা বসে? C আগে একটি row ভরে, তারপর পরের row-তে যায়। একটি block-এর সব row ভরে গেলে পরের block শুরু হয়। এই নিয়মের নাম **row-major order**। তাই ঘরগুলো এমন হয়:
 
-   Step 3: The element at position 5 is 5. Grouped by braces it is `{ {{0,1},{2,3},{4,5}}, {{6,7},{8,9},{10,11}} }`, and row 2 of block 0 is `{4,5}`; index 1 of that row is **5**.
+   ![int data[2][3][2] কে দুটি block হিসেবে আঁকা; block 0-এর row 2, column 1 ঘরে 5](images/c-programming-3d-array-2x3x2-blocks.svg)
+   *সবুজ ঘরটি দেখুন: block 0, row 2, column 1।*
 
-   ![A 3D array drawn as three 2D arrays stacked one behind another, each cell labelled with its index](images/c-programming-3d-array-breakdown.webp)
-   *Figure: A 3D array is a stack of 2D arrays. Source: GeeksforGeeks.*
+   মনে রাখুন, C-তে গোনা শুরু হয় **0** থেকে। তাই প্রথম block হলো block 0, আর তৃতীয় row হলো row 2।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - (a) 0 is `data[0][0][0]`, the first element.
-   - (c) 6 is `data[1][0][0]`, the first element of the second block.
-   - (d) 11 is `data[1][2][1]`, the last element.
+   - ধাপ ১: `i=0, j=2, k=1`, তাই `data[i][j][k]` মানে `data[0][2][1]`।
+   - ধাপ ২: `[0]` = block 0। এর তিনটি row হলো `{0,1}`, `{2,3}`, `{4,5}`।
+   - ধাপ ৩: `[2]` = row 2, অর্থাৎ `{4,5}`।
+   - ধাপ ৪: `[1]` = column 1, অর্থাৎ দ্বিতীয় মান **5**। এটাই output।
 
-   **Remember for the exam**
+   **ছবি না এঁকে হিসাব করার উপায়:** `data[0][2][1]`-এর আগে কতগুলো ঘর পার হতে হয়, সেটা গুনুন। একটি block-এ 3 × 2 = 6টি ঘর, একটি row-তে 2টি ঘর।
 
-   - Total elements = 2 x 3 x 2 = 12.
-   - 2D `a[R][C]`: position of `a[i][j]` = $i \times C + j$.
-   - Address of `a[i][j]` = base + (i x C + j) x size of one element.
-   - Only the **first** dimension may be left empty in a declaration: `int a[][3][2] = {...};` is valid.
-   - C and C++ use row-major order; Fortran and MATLAB use column-major order.
+   $$\text{position} = 0 \times 6 + 2 \times 2 + 1 = 5$$
+
+   এখানে মানগুলো 0 থেকে পরপর সাজানো, তাই 5 নম্বর position-এর মানও 5।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 0 আছে `data[0][0][0]`-এ, একদম প্রথম ঘরে।
+   - (c) 6 আছে `data[1][0][0]`-এ। block 0 শেষ হওয়ার পর block 1-এর প্রথম ঘর এটি।
+   - (d) 11 আছে `data[1][2][1]`-এ, একদম শেষ ঘরে। `i`-এর মান 1 হলে এটি উত্তর হতো।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `a[X][Y][Z]`: X টি block, প্রতি block-এ Y টি row, প্রতি row-তে Z টি column। মোট element = X × Y × Z।
+   - `a[i][j][k]`-এর position = i × (Y × Z) + j × Z + k। 2D `a[R][C]`-তে `a[i][j]`-এর position = i × C + j।
+   - Address = base address + position × একটি element-এর size।
+   - Array declare করার সময় মান দেওয়া থাকলে শুধু **প্রথম** সংখ্যাটি খালি রাখা যায়: `int a[][3][2] = {...};`
+   - C ও C++ row-major order মানে, Fortran ও MATLAB column-major order মানে।
 
    </blockquote>
    </details>
@@ -430,36 +509,51 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 11.** In binary 11 is `1011` and 3 is `0011`; bitwise OR keeps a 1 wherever either number has a 1, giving `1011`, which is 11.
+   **সঠিক উত্তর: (a) 11।** 11 আর 3-কে binary-তে লিখে OR করলে আবার 11-ই পাওয়া যায়, কারণ 3-এর সব 1 আগে থেকেই 11-এর মধ্যে আছে।
 
-   The `|` operator is **bitwise OR**. It works on each pair of bits separately. A result bit is 1 if at least one of the two bits is 1, and 0 only when both are 0. Do not confuse it with `||` (logical OR), which only gives 1 or 0.
+   **আগে বেসিকটা বুঝি**
 
-   ```text
-     11 = 1 0 1 1
-      3 = 0 0 1 1
-     ------------- OR
-          1 0 1 1  = 8 + 2 + 1 = 11
-   ```
+   Computer সংখ্যা রাখে **binary**-তে, মানে শুধু 0 আর 1 দিয়ে। প্রতিটি 0 বা 1-কে বলে **bit**। ডান থেকে বামে bit-গুলোর মূল্য 1, 2, 4, 8, ...
 
-   All the 1 bits of 3 are already 1 in 11, so OR does not add anything new. The program prints **11**.
+   - 11 = 8 + 2 + 1, তাই binary-তে `1011`
+   - 3 = 2 + 1, তাই binary-তে `0011`
 
-   **Why the other options are wrong**
+   `|` হলো **bitwise OR**। এটি একই জায়গার দুটি bit মেলায়: **অন্তত একটি 1 হলে ফল 1**, দুটিই 0 হলে ফল 0।
 
-   - (b) 12, (c) 13 and (d) 14 would need new 1 bits that neither operand has. For example 14 is the sum 11 + 3, which is addition, not OR.
+   দুটি দাগের `||` কিন্তু আলাদা জিনিস। ওটা logical OR, শুধু সত্য (1) বা মিথ্যা (0) দেয়।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Operator | Name | 11 op 3 |
+   একই column-এর দুটি bit মিলিয়ে নিচে ফল লিখি:
+
+   | Bit-এর মূল্য | 8 | 4 | 2 | 1 |
+   |---|---|---|---|---|
+   | `i` = 11 | 1 | 0 | 1 | 1 |
+   | `j` = 3 | 0 | 0 | 1 | 1 |
+   | `i\|j` | **1** | **0** | **1** | **1** |
+
+   ফল `1011` = 8 + 0 + 2 + 1 = **11**। `%d` এটিকে সাধারণ সংখ্যা হিসেবে ছাপে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) 12 = `1100`। এতে মূল্য 4-এর bit 1, কিন্তু 11 বা 3 কারও ওই bit 1 নয়।
+   - (c) 13 = `1101`। এখানেও মূল্য 4-এর bit 1, যা আসা সম্ভব নয়।
+   - (d) 14 হলো 11 + 3। `|` যোগ করে না, bit মেলায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Operator | নাম | 11 ও 3 দিয়ে ফল |
    |---|---|---|
-   | `&` | bitwise AND | 3 (`0011`) |
-   | `\|` | bitwise OR | 11 (`1011`) |
-   | `^` | bitwise XOR | 8 (`1000`) |
-   | `~` | bitwise NOT | `~11` = -12 (for int) |
+   | `&` | AND (দুটিই 1 হলে 1) | 3 |
+   | `\|` | OR (অন্তত একটি 1 হলে 1) | 11 |
+   | `^` | XOR (দুটি আলাদা হলে 1) | 8 |
+   | `~` | NOT (bit উল্টে দেয়) | `~11` = -12 |
    | `<<` | left shift | `11 << 1` = 22 |
    | `>>` | right shift | `11 >> 1` = 5 |
 
-   - `x | y` is never smaller than the larger of x and y (for non-negative values).
-   - `||` would give `11 || 3` = 1.
+   - `11 || 3` = 1, কারণ `||` শুধু সত্য-মিথ্যা দেখে।
+   - Non-negative সংখ্যায় `x | y` কখনো বড় সংখ্যাটির চেয়ে ছোট হয় না।
+   - `~x` = -(x + 1)।
 
    </blockquote>
    </details>
@@ -483,31 +577,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 0.** `>` is left-to-right associative, so `x>y>z` is read as `(x>y)>z` = `(20>10)>5` = `1>5`, which is false, so it prints 0.
+   **সঠিক উত্তর: (c) 0।** C আগে `20>10` দেখে 1 পায়, তারপর দেখে `1>5`, যা মিথ্যা, তাই 0 ছাপে।
 
-   **Associativity** decides the order in which operators of the **same precedence** are applied. Both `>` operators here have the same precedence, and relational operators group from left to right. A relational operator always gives an `int`: 1 for true and 0 for false.
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: `20 > 10` is true, so it becomes **1**.
+   দুটি কথা জানলেই এই প্রশ্ন সহজ:
 
-   Step 2: Now the expression is `1 > 5`, which is false, so it becomes **0**.
+   - (১) `>` একটি তুলনা করে এবং ফল দেয় একটি **সংখ্যা**: সত্য হলে **1**, মিথ্যা হলে **0**। বড় সংখ্যাটি ফেরত দেয় না।
+   - (২) সমান গুরুত্বের operator পাশাপাশি থাকলে কোনটি আগে হবে, সেই নিয়মকে বলে **associativity**। `>`-এর জন্য নিয়ম হলো **বাম থেকে ডানে**।
 
-   Step 3: `printf("%d", 0)` prints **0**.
+   তাই `x>y>z` মানে `(x>y)>z`। একই রকম উদাহরণ `100 / 10 * 10`: বাম থেকে আগে `100 / 10` = 10, পরে `10 * 10` = 100।
 
-   ![Operator associativity example: 100 / 10 * 10 is solved left to right, first 100/10 = 10, then 10*10 = 100](images/c-programming-operator-associativity.png)
-   *Figure: Operators of equal precedence are solved by associativity (here left to right). Source: GeeksforGeeks.*
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong**
+   - ধাপ ১: `x=20`, `y=10`, `z=5` বসালে পাই `(20>10)>5`।
+   - ধাপ ২: `20>10` সত্য, তাই এর জায়গায় বসে **1**। এখানেই 20 আর 10 হারিয়ে গেল।
+   - ধাপ ৩: এখন আছে `1>5`। এটি মিথ্যা, তাই ফল **0**।
+   - ধাপ ৪: `printf` ছাপে **0**।
 
-   - (a) 20 and (b) 10 treat `>` like a "max" operator. It never returns an operand; it returns 1 or 0.
-   - (d) 1 is what you get if you read it like maths ("20 > 10 and 10 > 5"). C does not chain comparisons that way.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
+   - (a) 20 আর (b) 10: `>` কখনো সংখ্যা দুটির একটি ফেরত দেয় না, দেয় শুধু 1 বা 0।
+   - (d) 1 আসে গণিতের মতো পড়লে, "20 বড় 10-এর চেয়ে, 10 বড় 5-এর চেয়ে, তাই সত্য"। C এভাবে একসঙ্গে তুলনা করে না।
 
-   - Relational operators (`<`, `>`, `<=`, `>=`) and equality operators (`==`, `!=`) are **left-to-right** associative.
-   - They always give an `int`: **1** for true, **0** for false.
-   - `a < b < c` does **not** test "b is between a and c". Write `a < b && b < c` instead.
-   - Example: `10 < 20 < 5` becomes `1 < 5`, which is 1 (true) even though 20 < 5 is false.
-   - Relational operators have higher precedence than `==` and `!=`, which are higher than `&&` and `||`.
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `<`, `>`, `<=`, `>=`, `==`, `!=` সবগুলোর ফল 1 অথবা 0, আর সবগুলো বাম থেকে ডানে চলে।
+   - `y` মাঝখানে আছে কি না দেখতে লিখতে হয় `x > y && y > z`। এই প্রশ্নে সেটি লিখলে 1 আসত।
+   - `10 < 20 < 5` হয় `1 < 5`, মানে 1 (সত্য), যদিও 20 < 5 মিথ্যা।
+   - গুরুত্বের ক্রম (precedence): `<` `>` `<=` `>=` আগে, তারপর `==` `!=`, তারপর `&&`, তারপর `||`।
 
    </blockquote>
    </details>
@@ -532,35 +630,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) muli is printed thrice.** k takes the values 0.0, 1.0 and 2.0; when k becomes 3.0 the test `k < 3.0` is false and the loop stops.
+   **সঠিক উত্তর: (d) muli is printed thrice।** `k` 0, 1 আর 2 থাকার সময় একবার করে মোট 3 বার ছাপা হয়; `k` 3 হলেই loop থেমে যায়।
 
-   A `for` loop has three parts: initialisation (`k = 0.0`), test (`k < 3.0`) and update (`k++`). The `++` operator works on a `double` too; it simply adds 1.0. Because the loop body is the single `printf` statement, it runs once for each value of k that passes the test.
+   **আগে বেসিকটা বুঝি**
 
-   | k | `k < 3.0`? | Prints? |
-   |---|---|---|
-   | 0.0 | true | muli |
-   | 1.0 | true | muli |
-   | 2.0 | true | muli |
-   | 3.0 | false | loop ends |
+   `for(k=0.0; k<3.0; k++)`-এর তিনটি অংশ:
 
-   So "muli" is printed **3 times** (as `mulimulimuli`, since there is no newline).
+   - `k=0.0`: শুরু। একবারই চলে।
+   - `k<3.0`: শর্ত। প্রতি পাকের **আগে** দেখা হয়। সত্য হলে ভেতরের কাজ চলে, মিথ্যা হলে loop শেষ।
+   - `k++`: প্রতি পাকের **পরে** `k` 1 বাড়ে।
 
-   ![Flowchart of a for loop: initialisation, then test condition, if true run the body, then the update step, then test again; if false, stop](images/c-programming-for-loop-flowchart.png)
-   *Figure: How a for loop runs: initialise, test, body, update, test again. Source: GeeksforGeeks.*
+   `double` হলো দশমিকসহ সংখ্যা রাখার type। Loop-এর গণনায় সাধারণত `int` থাকে, কিন্তু `double`-ও চলে। `k++` তখন 1.0 যোগ করে।
 
-   **Why the other options are wrong**
+   ![for loop-এর flowchart: শুরু, শর্ত, body, update, আবার শর্ত](images/c-programming-for-loop-flowchart.png)
+   *দেখুন, update-এর পর আবার শর্তে ফিরে আসে। Source: GeeksforGeeks.*
 
-   - (a) run time error: using a `double` as a loop counter is legal C.
-   - (b) infinitely: k grows by 1.0 each time and reaches 3.0, so the test does become false.
-   - (c) twice: this forgets the first round, when k is 0.0.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   | পাক | k | `k<3.0`? | ছাপে |
+   |---|---|---|---|
+   | ১ম | 0.0 | সত্য | muli |
+   | ২য় | 1.0 | সত্য | muli |
+   | ৩য় | 2.0 | সত্য | muli |
+   | - | 3.0 | মিথ্যা (3 কখনো 3-এর চেয়ে ছোট নয়) | loop শেষ |
 
-   - A `for` loop runs: initialise once, then test, body, update, test, body, update ... until the test is false.
-   - `k++` works on `float` and `double` too; it adds 1.0.
-   - Small whole numbers such as 0.0, 1.0, 2.0, 3.0 are stored **exactly** in a double, so the comparison is safe here.
-   - Fractions such as 0.1 are **not** exact. A loop like `for (x = 0.0; x != 1.0; x += 0.1)` may never stop.
-   - If the test were `k <= 3.0`, the body would run **four** times (0, 1, 2, 3).
+   মোট **3 বার**। `\n` নেই বলে পর্দায় দেখা যায় `mulimulimuli`।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) run time error: `double` দিয়ে loop চালানো C-তে বৈধ, চলার সময় কোনো সমস্যা হয় না।
+   - (b) infinitely: `k` প্রতিবার 1 বাড়ে, তাই একসময় 3.0 হয় এবং শর্ত মিথ্যা হয়।
+   - (c) twice: `k = 0.0`-এর প্রথম পাকটি গোনা হয়নি।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - 0 থেকে শুরু করে `k < n` হলে loop চলে **n বার**, `k <= n` হলে **n + 1 বার**। এখানে `k <= 3.0` হলে 4 বার ছাপত।
+   - 0.0, 1.0, 2.0-এর মতো ছোট পূর্ণসংখ্যা `double`-এ একদম ঠিকঠাক থাকে, তাই তুলনায় ভুল হয় না।
+   - 0.1-এর মতো ভগ্নাংশ binary-তে ঠিকঠাক রাখা যায় না। তাই `for (x = 0.0; x != 1.0; x += 0.1)` হয়তো কখনোই থামবে না। এজন্য loop-এর গণনায় `int` ব্যবহার করাই নিরাপদ।
 
    </blockquote>
    </details>
@@ -589,36 +695,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 10.** For each i, the inner loop runs i times, so the total is 0 + 1 + 2 + 3 + 4 = 10.
+   **সঠিক উত্তর: (c) 10।** ভেতরের loop যথাক্রমে 0, 1, 2, 3 ও 4 বার চলে, আর সব মিলিয়ে `count` হয় 10।
 
-   In a **nested loop**, the inner loop runs completely for every single round of the outer loop. Here the inner loop's limit depends on the outer variable: `j < i`. So the inner loop runs 0 times when i = 0, once when i = 1, and so on. `count++` adds 1 each time the inner body runs.
+   **আগে বেসিকটা বুঝি**
 
-   | i | inner runs (`j < i`) | count after |
+   একটি loop-এর ভেতরে আরেকটি loop থাকলে তাকে বলে **nested loop**। ঘড়ির মতো ভাবুন: বাইরের loop ঘণ্টার কাঁটা, ভেতরেরটা মিনিটের কাঁটা। বাইরেরটা এক ঘর এগোতে ভেতরেরটা **নিজের সব পাক** শেষ করে।
+
+   - বাইরের loop: `i` = 0, 1, 2, 3, 4 (মোট 5 পাক)।
+   - ভেতরের loop: `j` শুরু 0 থেকে, চলে যতক্ষণ `j<i`। শেষ সীমা এখানে নির্দিষ্ট সংখ্যা নয়, **`i`**। তাই `i` যত, ভেতরেরটা তত বার চলে।
+   - `count++`: ভেতরের loop প্রতিবার চললে `count` 1 বাড়ে। মানে `count` গুনছে ভেতরের কাজ মোট কতবার হলো।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   | i | `j`-এর মান | ভেতরে কতবার | count |
+   |---|---|---|---|
+   | 0 | নেই (`0<0` মিথ্যা) | 0 | 0 |
+   | 1 | 0 | 1 | 1 |
+   | 2 | 0, 1 | 2 | 3 |
+   | 3 | 0, 1, 2 | 3 | 6 |
+   | 4 | 0, 1, 2, 3 | 4 | **10** |
+
+   মোট 0 + 1 + 2 + 3 + 4 = **10**। বাইরের loop `n` বার চললে সূত্র দাঁড়ায় $n(n-1)/2$, এখানে $5 \times 4 / 2 = 10$।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 1 পাওয়া যায় শুধু `i = 1` পর্যন্ত গুনলে।
+   - (b) 5 হলো বাইরের loop কতবার চলে। কিন্তু `count++` আছে ভেতরের loop-এ।
+   - (d) 25 = 5 × 5 আসত ভেতরের শর্ত `j<5` হলে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | ভেতরের শর্ত (`j` শুরু 0 থেকে) | মোট কতবার | n = 5 হলে |
    |---|---|---|
-   | 0 | 0 | 0 |
-   | 1 | 1 | 1 |
-   | 2 | 2 | 3 |
-   | 3 | 3 | 6 |
-   | 4 | 4 | 10 |
+   | `j < n` | $n \times n$ | 25 |
+   | `j < i` | $n(n-1)/2$ | 10 |
+   | `j <= i` | $n(n+1)/2$ | 15 |
 
-   The program prints **10**. Using the formula: $n(n-1)/2 = 5 \times 4 / 2 = 10$.
-
-   **Why the other options are wrong**
-
-   - (a) 1 counts only one inner run.
-   - (b) 5 counts the outer loop rounds, not the inner runs.
-   - (d) 25 would be correct only if the inner test were `j < 5` (5 x 5).
-
-   **Remember for the exam**
-
-   | Inner loop | Total runs for outer `i = 0..n-1` |
-   |---|---|
-   | `j < n` | $n \times n$ |
-   | `j < i` | $0+1+\dots+(n-1) = n(n-1)/2$ |
-   | `j <= i` | $1+2+\dots+n = n(n+1)/2$ |
-
-   - With n = 5: `j < i` gives 10, `j <= i` gives 15, `j < n` gives 25.
-   - This is why such nested loops take $O(n^2)$ time.
+   - তিনটিরই time complexity $O(n^2)$, মানে `n` দ্বিগুণ হলে কাজ প্রায় চারগুণ হয়।
 
    </blockquote>
    </details>
@@ -645,36 +758,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (A) 4 3 2 1.** `i` is `static`, so only one copy exists for all the recursive calls of `main()`; each call decreases it by 1 and prints it, until `--i` makes it 0 and the `if` fails.
+   **সঠিক উত্তর: (A) 4 3 2 1।** `i` একটি `static` variable, তাই `main` যতবারই ডাকা হোক একই `i` ব্যবহার হয়। প্রতিবার সেটি 1 কমে ও ছাপা হয়, 0 হলে থামে।
 
-   A **static** local variable is created once, before the program starts using it, and it keeps its value between function calls. Its initialiser `= 5` runs only one time, not on every call. Calling `main()` from inside `main()` is allowed in C; it is ordinary **recursion** (a function calling itself).
+   **আগে বেসিকটা বুঝি**
 
-   `--i` is **pre-decrement**: it first subtracts 1, then gives the new value to the `if`.
+   - **`static int i=5;`**: সাধারণ local variable function ডাকলে নতুন করে তৈরি হয়, শেষ হলে মুছে যায়। `static` variable তৈরি হয় **একবারই**, আর আগের মান মনে রাখে। তাই `= 5` বসে শুধু একবার, প্রতি ডাকে নয়।
+   - **`--i`**: আগে 1 কমায়, তারপর নতুন মান দেয় (pre-decrement)।
+   - **`if (--i)`**: কমানোর পর মান 0 ছাড়া যেকোনো কিছু হলে সত্য, 0 হলে মিথ্যা।
+   - **`main();`**: `main` নিজেই নিজেকে ডাকছে। একে বলে **recursion**। C-তে `main`-এর জন্যও এটি বৈধ।
 
-   | Call | `--i` gives | Prints | Then |
-   |---|---|---|---|
-   | 1st main | 4 (true) | `4 ` | calls main |
-   | 2nd main | 3 (true) | `3 ` | calls main |
-   | 3rd main | 2 (true) | `2 ` | calls main |
-   | 4th main | 1 (true) | `1 ` | calls main |
-   | 5th main | 0 (false) | nothing | returns |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   The printf runs **before** the recursive call, so the output is **4 3 2 1**.
+   | কততম `main` | আগে i | `--i`-এর পরে | শর্ত | ছাপে |
+   |---|---|---|---|---|
+   | ১ম | 5 | 4 | সত্য | 4 |
+   | ২য় | 4 | 3 | সত্য | 3 |
+   | ৩য় | 3 | 2 | সত্য | 2 |
+   | ৪র্থ | 2 | 1 | সত্য | 1 |
+   | ৫ম | 1 | 0 | মিথ্যা | কিছু না |
 
-   ![Table of C storage classes auto, extern, static and register with their storage place, initial value, scope and lifetime](images/c-programming-storage-classes-overview.webp)
-   *Figure: Storage classes in C. A static variable lives till the program ends. Source: GeeksforGeeks.*
+   ৫ম `main` আর কাউকে ডাকে না, তাই সবাই একে একে ফিরে যায়। `printf` আছে পরের ডাকের **আগে**, তাই মানগুলো কমার ক্রমেই ছাপা হয়: **4 3 2 1**।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (B) 1 2 3 4 would need the printf **after** the recursive call (printing while returning).
-   - (C) 4 4 4 4 would happen if `i` were a normal (auto) variable reset to 5 on each call; that would print 4 forever until the stack overflows.
-   - (D) 0 0 0 0 is what you get if the printf is placed after the recursive call: by then the shared static i is already 0.
+   - (B) 1 2 3 4: উল্টো ক্রমে ছাপতে হলে `printf` ডাকের পরে থাকতে হতো, আর প্রতি ডাকের নিজের আলাদা মান থাকতে হতো।
+   - (C) 4 4 4 4: `static` না থাকলে প্রতি ডাকে `i` আবার 5 হতো, তাই প্রতিবার 4 ছাপত। তবে তখন মাত্র চারবার নয়, stack overflow না হওয়া পর্যন্ত চলত।
+   - (D) 0 0 0 0: `printf` যদি `main();`-এর **পরে** থাকত, তাহলে ফেরার সময় একই `i` ততক্ষণে 0, তাই চারবার 0 ছাপত।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - A static variable's default value is 0; an auto variable's default is garbage.
-   - Static lives till the program ends but is visible only inside its block.
-   - `--i` changes first then uses; `i--` uses the old value then changes.
+   - `static` variable-এর শুরুর মান না দিলে 0 হয়। সাধারণ (auto) local variable-এ থাকে garbage, মানে আবোলতাবোল মান।
+   - `static` local variable বেঁচে থাকে program শেষ হওয়া পর্যন্ত (lifetime), কিন্তু ব্যবহার করা যায় শুধু নিজের block-এর ভেতরে (scope)।
+   - `--i` আগে কমায়, পরে ব্যবহার করে। `i--` আগে পুরোনো মান ব্যবহার করে, পরে কমায়।
+   - C-এর চারটি প্রধান storage class: `auto`, `extern`, `static`, `register`।
 
    </blockquote>
    </details>
@@ -700,27 +816,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (A) 0.** y is 0, so `y != 0` is false, and a false comparison in C gives the int value 0, which is stored in x and printed.
+   **সঠিক উত্তর: (A) 0।** `y` আসলেই 0, তাই "`y` কি 0 থেকে আলাদা?" প্রশ্নের উত্তর "না", আর C-তে "না"-এর মান 0।
 
-   `!=` is the **not-equal** operator. Like every relational and equality operator in C, it does not give `true`/`false` words; it gives an `int`: **1** if the relation holds and **0** if it does not. That number can be stored in an int variable directly, as done here.
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: `y = 0`.
+   `!=` মানে **"সমান নয়"**। `y != 0` লিখলে C প্রশ্ন করে: "`y` কি 0 থেকে আলাদা?"
 
-   Step 2: `y != 0` asks "is 0 not equal to 0?" The answer is no, so the expression is **0**.
+   C এই প্রশ্নের উত্তর "হ্যাঁ/না" শব্দে দেয় না, দেয় সংখ্যায়:
 
-   Step 3: `x = 0`, and `printf("%d", x)` prints **0**.
+   - সত্য হলে **1**
+   - মিথ্যা হলে **0**
 
-   **Why the other options are wrong**
+   ফলটি একটি সাধারণ `int`, তাই অন্য সংখ্যার মতো একে variable-এ রাখা যায়। `int x = (y != 0);` ঠিক সেটাই করছে: তুলনার ফল `x`-এ রাখছে।
 
-   - (B) 1 would need y to be non-zero.
-   - (C) a big negative number: the result of a comparison is always exactly 0 or 1, never garbage.
-   - (D) Compiler Error: storing a comparison result in an `int` is perfectly legal C.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: `y = 0`।
+   - ধাপ ২: `y != 0` মানে `0 != 0`। 0 তো 0-এর সমান, তাই কথাটি মিথ্যা, ফল **0**।
+   - ধাপ ৩: `x = 0`।
+   - ধাপ ৪: `printf("%d", x)` ছাপে **0**।
 
-   - `==`, `!=`, `<`, `>`, `<=`, `>=` all give 1 (true) or 0 (false), of type `int`.
-   - `!x` gives 1 if x is 0, else 0. So `!!x` turns any non-zero value into 1.
-   - In conditions, any non-zero value counts as true, including negative numbers.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) 1 আসত `y`-তে 0 ছাড়া অন্য কিছু থাকলে, যেমন `y = 7`।
+   - (C) বড় negative সংখ্যা (অপশনে "big" ভুলে "bog" ছাপা): তুলনার ফল সব সময় ঠিক 0 বা 1, তাই এমন মান আসার সুযোগ নেই।
+   - (D) Compiler Error: তুলনার ফল `int`-এ রাখা C-তে সম্পূর্ণ বৈধ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `==`, `!=`, `<`, `>`, `<=`, `>=`: সবগুলোর ফল `int` type-এর 1 বা 0।
+   - `!x`-এর মান 1 হয় যখন `x` = 0, নইলে 0। তাই `!!x` যেকোনো non-zero মানকে 1 বানায়।
+   - শর্তে 0 ছাড়া সবকিছু সত্য, negative সংখ্যাও।
+   - `y != 0` তুলনা করে, কিন্তু `y =! 0` লিখলে `y`-তে `!0`, মানে 1 বসে যায়।
 
    </blockquote>
    </details>
@@ -746,30 +873,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 57.** `5*p+5.0` is computed in floating point as 57.5, and storing it in an `int` drops the fraction, so `a` is 57 and `%d` prints 57.
+   **সঠিক উত্তর: (b) 57।** হিসাবের ফল 57.5, কিন্তু `a` একটি `int`, আর `int` দশমিকের পরের অংশ রাখতে পারে না, তাই থাকে 57।
 
-   When an expression mixes `int` and `float`/`double`, C first converts the int to floating point (**implicit type conversion** or "type promotion"), so the arithmetic is done without losing the .5. But when the result is **assigned** to an `int` variable, C converts it again, this time from floating point to integer. That conversion **truncates**: it simply throws away the fractional part (toward zero). It does not round.
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: `5 * p` = 5 x 10.5 = 52.5.
+   - `float p=10.5;`: `float` দশমিকসহ সংখ্যা রাখে।
+   - `int a`: `int` শুধু পূর্ণসংখ্যা রাখে।
+   - `%d`: `int` ছাপার চিহ্ন। দশমিক দেখায় না।
 
-   Step 2: `52.5 + 5.0` = 57.5.
+   এক type-এর মান অন্য type-এ বদলানোকে বলে **type conversion**। এখানে দুই জায়গায় সেটা আপনাআপনি ঘটে:
 
-   Step 3: `int a = 57.5;` keeps only **57**.
+   - (১) **হিসাবের সময়:** `int` আর দশমিক সংখ্যা মিশলে C আগে `int`-কে দশমিক বানায়। তাই 5 হয় 5.0, কিছু হারায় না।
+   - (২) **রাখার সময়:** দশমিক মান `int`-এ রাখলে দশমিকের পরের অংশ **কেটে ফেলা হয়**। একে বলে **truncation**। এটি rounding নয়, মানে কাছের পূর্ণসংখ্যায় নেয় না।
 
-   Step 4: `printf("%d\n", a)` prints `57`.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong**
+   - ধাপ ১: `5*p` = 5 × 10.5 = 52.5। গুণ আগে হয়, যোগ পরে।
+   - ধাপ ২: `52.5 + 5.0` = 57.5।
+   - ধাপ ৩: 57.5-কে `a`-তে রাখতে গিয়ে .5 কাটা পড়ে, `a` = **57**।
+   - ধাপ ৪: `printf("%d\n",a)` ছাপে **57**।
 
-   - (a) 57.500000 is how `%f` would print the floating value, but `a` is an int printed with `%d`.
-   - (c) 57.000000 would need `%f` and a float variable.
-   - (d) There is no error; assigning a double to an int is legal (some compilers only warn about possible data loss).
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
+   - (a) 57.500000 দেখা যেত ফলটা `float`-এ রেখে `%f` দিয়ে ছাপলে।
+   - (c) 57.000000-ও `%f`-এর চেহারা। `%d` কখনো দশমিক ছাপে না।
+   - (d) কোনো error নেই। দশমিক মান `int`-এ রাখা বৈধ, কিছু compiler শুধু warning দেয় যে তথ্য হারাতে পারে।
 
-   - Float to int conversion truncates toward zero: `(int)7.9` = 7, `(int)-7.9` = -7.
-   - To round, use `(int)(x + 0.5)` for positive x, or the `round()` function from `math.h`.
-   - Type promotion order in an expression: `char`/`short` -> `int` -> `long` -> `float` -> `double` -> `long double`.
-   - A cast like `(int)` is **explicit** conversion; the assignment here is **implicit**.
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - দশমিক থেকে `int`-এ গেলে 0-এর দিকে কাটা হয়: `(int)7.9` = 7, `(int)-7.9` = -7।
+   - Rounding চাইলে positive সংখ্যায় `(int)(x + 0.5)` অথবা `math.h`-এর `round()`।
+   - আপনাআপনি হলে **implicit** conversion (এই প্রশ্ন), `(int)x` লিখে করলে **explicit** conversion বা cast।
+   - হিসাবে ছোট type বড় type-এ ওঠে: `char`/`short` → `int` → `long` → `float` → `double` → `long double`।
+   - `%f` নিজে থেকে দশমিকের পরে 6 ঘর দেখায়।
 
    </blockquote>
    </details>
@@ -792,24 +928,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) garbage values.** Each variable is used in its own initialiser (`int i = i++`) before it has any value, so it starts as an uninitialised local variable and the program prints unpredictable (garbage) numbers.
+   **সঠিক উত্তর: (c) garbage values।** `i`, `j`, `k`-কে কোনো শুরুর মান দেওয়ার আগেই তাদের নিজেদের মান ব্যবহার করা হয়েছে, তাই কী ছাপা হবে তা আগে থেকে বলা যায় না।
 
-   In C, a variable's **scope starts right after its own name** in the declaration. So in `int i = i++;` the `i` on the right side is the new `i` itself, which has not been given a value yet. A local (auto) variable that has not been initialised holds a **garbage value**, meaning whatever bits happened to be in that memory. Reading it, and also modifying it with `++` inside its own initialisation, is **undefined behaviour**: the C standard does not say what must happen, so the output can differ between compilers and runs.
+   **আগে বেসিকটা বুঝি**
 
-   The commas here are not the comma operator; they just separate three declarations: `int i = i++;`, `int j = j++;`, `int k = k++;`. The code compiles (a compiler may only warn "variable is uninitialized when used within its own initialization"), and the printed numbers are unpredictable.
+   `int i;` লিখলে memory-তে একটি ঘর বরাদ্দ হয়, কিন্তু ঘরটি পরিষ্কার করা হয় না। আগে ওই জায়গায় যা ছিল, তা-ই থেকে যায়। এই অজানা মানকেই বলে **garbage value**।
 
-   **Why the other options are wrong**
+   এবার `int i=i++`-এর দুই পাশ দেখুন:
 
-   - (a) 1 1 1 would need each variable to start at 0 and then be incremented, but locals do not start at 0.
-   - (b) 0 0 0 assumes local variables are zero-initialised; only `static` and global variables are.
-   - (d) Error: this is legal syntax, so there is no compile error, only undefined behaviour.
+   - বাম পাশের `i`: নতুন variable, যেটা এখন তৈরি হচ্ছে।
+   - ডান পাশের `i++`: "`i`-এর এখনকার মান দাও, তারপর 1 বাড়াও"।
 
-   **Remember for the exam**
+   ডান পাশের `i` কোন `i`? C-তে `=`-এর আগেই, নাম লেখা শেষ হলে নতুন variable চালু হয়ে যায়। তাই ডান পাশের `i`-ও **সেই নতুন `i`-ই**, যার ভেতরে তখনও garbage।
 
-   - Auto (local) variables: default value is garbage. Static and global variables: default value is 0.
-   - `i = i++;` and `printf("%d %d", i++, i++);` are also undefined behaviour.
-   - Turn on warnings (`gcc -Wall`) to catch uses of uninitialised variables.
-   - `void main()` is non-standard; the standard form is `int main(void)`.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: `int i=i++` নিজের garbage মান নিয়ে নিজেকেই দেয়। শুরুর কোনো ঠিক মান কোথাও নেই।
+   - ধাপ ২: `j=j++` আর `k=k++`-এও একই ঘটনা। এখানে comma শুধু তিনটি আলাদা declaration আলাদা করছে।
+   - ধাপ ৩: `printf` তিনটি অজানা মান ছাপে, তাই উত্তর **garbage values**।
+
+   C-এর নিয়মে এমন code-এর ফল ঠিক করা নেই। একে বলে **undefined behaviour**। আলাদা compiler-এ বা আলাদা সময়ে আলাদা output আসতে পারে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 1 1 1: ধরে নেওয়া হয়েছে শুরুতে সবাই 0 ছিল, পরে 1 বেড়েছে। Local variable নিজে থেকে 0 হয় না।
+   - (b) 0 0 0: নিজে থেকে 0 হয় শুধু global আর `static` variable।
+   - (d) Error: লেখার নিয়মে (syntax) ভুল নেই, তাই compile হয়। Compiler বড়জোর warning দেয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Local (auto) variable-এর default মান garbage, `static` ও global variable-এর default মান 0।
+   - `i = i++;` (C-তে) আর `printf("%d %d", i++, i++);` এগুলোও undefined behaviour।
+   - Compile করার সময় warning চালু রাখলে (`gcc -Wall`) মান না দেওয়া variable ব্যবহারের অনেক ভুল ধরা পড়ে।
+   - `void main()` standard নয়, standard হলো `int main(void)`।
 
    </blockquote>
    </details>
@@ -837,13 +988,15 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Compiler Error.** In C you cannot give a structure member a value inside the structure declaration, so `int x=3;` and `char name[] = "hello";` inside `struct xx` are rejected by the compiler.
+   **সঠিক উত্তর: (b) Compiler Error।** C-তে structure-এর নকশার ভেতরে member-কে মান দেওয়া যায় না, তাই `int x=3;` লাইনেই compiler আটকে যায়।
 
-   A **structure declaration** only describes a new type: what members it has and their types. It does not create any memory, so there is nothing to store the value 3 in yet. Values are given when you create a **variable** of that type, for example `struct xx v = {3, "hello"};`.
+   **আগে বেসিকটা বুঝি**
 
-   There is a second problem: `char name[]` with no size is not allowed as an ordinary member (except as a "flexible array member" at the end of a struct, which cannot have an initialiser). So the compiler stops with errors such as "expected ';' at end of declaration list".
+   **Structure** (`struct`) দিয়ে কয়েক রকম তথ্য এক নামে বাঁধা যায়। ভেতরের প্রতিটি অংশকে বলে **member**। এখানে member দুটি: `x` আর `name`।
 
-   A correct version:
+   `struct xx { ... };` লেখা মানে একটি **নকশা** তৈরি করা, আসল জিনিস নয়। বাড়ির নকশায় যেমন লেখা থাকে "এখানে একটি ঘর হবে", কিন্তু নকশার ভেতরে আসবাব রাখা যায় না। তেমনি নকশার সময় memory-তে কোনো ঘর তৈরি হয় না, তাই 3 রাখার জায়গাও নেই।
+
+   আসল ঘর তৈরি হয় **variable** বানালে, আর মান দিতে হয় তখন:
 
    ```c
    struct xx {
@@ -853,18 +1006,27 @@
    struct xx v = {3, "hello"};
    ```
 
-   **Why the other options are wrong**
+   `name[6]` কেন? `hello`-র 5টি অক্ষর আর শেষে string শেষ বোঝানোর `'\0'`, মোট 6।
 
-   - (a) 3 hello: the program never gets to run, because compilation fails.
-   - (c) Linking error: the problem is in the syntax of one file, which is found at compile time, before linking.
-   - (d) None of these: (b) is correct.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: `int x=3;` নকশার ভেতরে মান দিচ্ছে। C-তে নিষেধ, তাই error।
+   - ধাপ ২: `char name[] = "hello";`-এ একই ভুল, তার ওপর array-র size-ও লেখা নেই।
+   - ধাপ ৩: Compile-ই হলো না, তাই `malloc` বা `printf` চলার প্রশ্নই আসে না। উত্তর **Compiler Error**।
 
-   - C: members cannot be initialised in the struct definition. C++11 and later allow default member initialisers like `int x = 3;`.
-   - C99 designated initialisers: `struct xx v = {.x = 3, .name = "hello"};`.
-   - If a struct variable has an initialiser list, members not listed become 0.
-   - `malloc` returns uninitialised memory; `calloc` returns zero-filled memory.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 3 hello: program চললে তবেই কিছু ছাপা হতো, কিন্তু এটি চলার পর্যায়ে যায় না।
+   - (c) Linking error আসে compile সফল হওয়ার **পরে**, যেমন কোনো function-এর code খুঁজে না পেলে।
+   - (d) None of these নয়, কারণ (b) ঠিক।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - C-তে `struct`-এর নকশায় মান দেওয়া যায় না। C++11 থেকে C++-এ `int x = 3;` লেখা যায়।
+   - নাম ধরে মান দেওয়া যায় (C99): `struct xx v = {.x = 3, .name = "hello"};`
+   - কিছু member-কে মান দিলে বাকিগুলো 0 হয়ে যায়।
+   - Size ছাড়া array (`char name[]`) শুধু struct-এর **শেষ** member হতে পারে (flexible array member), তবে তাকেও নকশায় মান দেওয়া যায় না।
+   - `malloc` যে memory দেয় তাতে garbage থাকে, `calloc` দেয় 0 ভরা memory।
 
    </blockquote>
    </details>
@@ -890,31 +1052,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 12 4.** `sizeof` is a compile-time operator that only looks at the **type** of its operand and does not run it, so `i++` never happens; i stays 12 and j becomes `sizeof(int)` = 4.
+   **সঠিক উত্তর: (a) 12 4।** `sizeof` শুধু দেখে জিনিসটি কত byte জায়গা নেয়, ভেতরের `i++` সে চালায় না। তাই `i` 12-ই থাকে আর `j` হয় 4।
 
-   `sizeof` is an **operator**, not a function. For a normal (non variable-length-array) operand, the compiler works out the size from the type alone and puts that number into the code. The expression inside is never evaluated, so any side effect in it, such as `++`, an assignment or a function call, does not take place.
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: `i = 12`.
+   `sizeof` একটি **operator** (function নয়), যা বলে কোনো type বা মান memory-তে কত **byte** নেয়।
 
-   Step 2: `i++` has type `int`, so `sizeof(i++)` is replaced by 4 at compile time. i is not changed.
+   এর একটি আলাদা স্বভাব আছে। "এই বাক্সে কত কেজি চাল ধরে?" জানতে চাল ঢালতে হয় না, বাক্সের মাপ দেখলেই চলে। `sizeof`-ও তেমনি ভেতরের কাজটি করে না, শুধু তার **type** দেখে।
 
-   Step 3: `j = 4`.
+   - `i++`-এর type কী? `i` একটি `int`, তাই `i++`-ও `int`।
+   - `int` কত byte? প্রশ্নেই বলা আছে 4।
 
-   Step 4: `printf("%d %d", i, j)` prints **12 4**.
+   Compiler program চালানোর আগেই `sizeof(i++)`-এর জায়গায় 4 বসিয়ে দেয়। চলার সময় সেখানে আর `i++` থাকেই না।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - (b) 13 4 assumes `i++` runs, but sizeof does not evaluate its operand.
-   - (c) Compiler Error: `sizeof` may take any expression, so this is legal.
-   - (d) 0 4 has no basis; i is never changed.
+   | ধাপ | লাইন | i | j |
+   |---|---|---|---|
+   | ধাপ ১ | `int i = 12;` | 12 | - |
+   | ধাপ ২ | `int j = sizeof(i++);` | 12 (বাড়ল না) | 4 |
+   | ধাপ ৩ | `printf("%d %d", i, j);` | ছাপে **12** | ছাপে **4** |
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - `sizeof(a = 6)` also leaves `a` unchanged; `sizeof(f())` does not call `f`.
-   - Exception: for a variable-length array (VLA) operand, sizeof is evaluated at run time.
-   - `sizeof` returns a value of type `size_t` (unsigned).
-   - Typical sizes: `char` 1 (always), `int` 4, `float` 4, `double` 8, pointer 8 on 64-bit / 4 on 32-bit systems.
-   - For an array `int a[10]`, `sizeof(a)` = 40 and `sizeof(a)/sizeof(a[0])` = 10 elements.
+   - (b) 13 4: ধরা হয়েছে `i++` চলেছে। এটাই এই প্রশ্নের ফাঁদ।
+   - (c) Compiler Error: `sizeof`-এর ভেতরে `i++`-এর মতো expression লেখা বৈধ।
+   - (d) 0 4: `i`-তে কোথাও 0 রাখা হয়নি।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `sizeof(a = 6)` লিখলেও `a` বদলায় না, `sizeof(f())` লিখলেও `f` চলে না।
+   - ব্যতিক্রম **VLA** (variable-length array, যার size চলার সময় ঠিক হয়): তখন `sizeof` চলার সময় হিসাব হয়।
+   - `sizeof`-এর ফলের type `size_t`, যা unsigned (negative হয় না)।
+   - সাধারণ size: `char` 1, `int` 4, `float` 4, `double` 8, pointer 8 (64-bit) বা 4 (32-bit)।
+   - `int a[10]` হলে `sizeof(a)` = 40, আর `sizeof(a)/sizeof(a[0])` = 10, মানে element-এর সংখ্যা।
 
    </blockquote>
    </details>
@@ -931,24 +1102,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: cannot be decided.** The question asks how many times "the loop" runs, but the loop code was not printed with it in the source, so none of 9, 10, 8 or infinite can be checked.
+   **সঠিক উত্তর: নির্ণয় করা যায় না।** প্রশ্নে "loop কতবার চলবে" জিজ্ঞেস করা হয়েছে, কিন্তু loop-এর code-ই ছাপা হয়নি। তাই 9, 10, 8 বা infinite, কোনোটিই যাচাই করার উপায় নেই।
 
-   To count loop iterations you need three things from the code: the starting value of the counter, the test that ends the loop, and how the counter changes each round. Without the code none of these is known.
+   **আগে বেসিকটা বুঝি**
 
-   **How to count iterations when the code is given**
+   Loop-এর একবার চলাকে বলে এক **iteration**। কতবার চলবে তা জানতে code থেকে তিনটি জিনিস লাগে:
 
-   - `for (i = 0; i < n; i++)` runs **n** times.
-   - `for (i = 1; i <= n; i++)` runs **n** times.
-   - `for (i = 0; i <= n; i++)` runs **n + 1** times.
-   - `for (i = a; i < b; i += s)` runs $\lceil (b - a) / s \rceil$ times when $b > a$.
-   - `for (i = 1; i < n; i *= 2)` runs about $\log_2 n$ times.
-   - A loop whose counter never reaches the end condition (for example `i--` with `i < 10`, or `x != 1.0` with steps of 0.1) can be **infinite**.
+   - (১) গণনা **কোথা থেকে শুরু** (যেমন `i = 0`)
+   - (২) **কোন শর্তে চলে** (যেমন `i < 10`)
+   - (৩) প্রতিবার **কতটা বদলায়** (যেমন `i++`)
 
-   **Remember for the exam**
+   তিনটির একটিও না জানলে উত্তর দেওয়া যায় না, আর এখানে তিনটিই নেই।
 
-   - Off-by-one mistakes come from `<` versus `<=`; check the first and last values by hand.
-   - `for (;;)` and `while (1)` are deliberately infinite loops; they end only with `break` or `return`.
-   - A `;` right after `for (...)` makes the body empty: the loop runs, but the next statement executes only once.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   Code দেওয়া থাকলে কীভাবে বের করবেন, তা 10 দিয়ে দেখি:
+
+   | Loop | `i`-এর মান | কতবার |
+   |---|---|---|
+   | `for (i = 0; i < 10; i++)` | 0 থেকে 9 | 10 |
+   | `for (i = 1; i <= 10; i++)` | 1 থেকে 10 | 10 |
+   | `for (i = 0; i <= 10; i++)` | 0 থেকে 10 | 11 |
+   | `for (i = 1; i < 10; i++)` | 1 থেকে 9 | 9 |
+   | `for (i = 0; i < 10; i--)` | 0, -1, -2, ... | `i` শুধু কমে, তাই infinite ধরা হয় |
+
+   দেখুন, শুরুর মান বা `<`/`<=` একটু বদলালেই উত্তর 9, 10 বা 11 হয়ে যাচ্ছে। এজন্যই code ছাড়া অপশন বাছা যায় না।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 9, (b) 10, (c) 8: প্রতিটিই কোনো না কোনো loop-এর জন্য ঠিক হতে পারে। যেমন `i = 1` থেকে `i < 10` হলে 9, `i = 1` থেকে `i < 9` হলে 8। কোনটি জিজ্ঞেস করা হয়েছে, জানা নেই।
+   - (d) infinite তখনই হয়, যখন শর্ত কখনো মিথ্যা হয় না। সেটিও code না দেখে বলা যায় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `i = a` থেকে `i < b`, প্রতিবার `s` করে বাড়লে চলে $\lceil (b-a)/s \rceil$ বার (ভাগফল ভগ্নাংশ হলে উপরের পূর্ণসংখ্যা নিন)।
+   - `for (i = 1; i < n; i *= 2)` চলে প্রায় $\log_2 n$ বার, কারণ `i` প্রতিবার দ্বিগুণ হয়।
+   - `<` আর `<=` গুলিয়ে একবার কম-বেশি গোনার ভুলকে বলে **off-by-one error**। প্রথম ও শেষ মান হাতে মিলিয়ে নিন।
+   - `for (;;)` আর `while (1)` ইচ্ছে করে বানানো infinite loop, থামে `break` বা `return` দিয়ে।
+   - `for (...)`-এর ঠিক পরে `;` থাকলে loop-এর ভেতরে কিছু থাকে না, পরের লাইন চলে মাত্র একবার।
 
    </blockquote>
    </details>
@@ -971,32 +1162,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) 100.** x goes 0, 2, 4, ... 98, 100; when x becomes 100 the test `x < 100` is false, the loop stops, and 100 is printed.
+   **সঠিক উত্তর: (b) 100।** `x` 2 করে বাড়তে বাড়তে 100 হলে `x<100` মিথ্যা হয়, loop থামে, আর তখনকার মান 100-ই ছাপা হয়।
 
-   A `while` loop checks its condition **before** every round. The body here is the single statement `x += 2` (no braces), so only that line repeats. `x += 2` is short for `x = x + 2`.
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: x starts at 0. While x is 0, 2, 4, ..., 98, the test `x < 100` is true, so 2 is added each time.
+   - `while (x<100)`: "যতক্ষণ `x` 100-এর চেয়ে ছোট, ততক্ষণ নিচের কাজটি করো"। প্রতি পাকের **আগে** শর্ত দেখা হয়।
+   - `x+=2`: এটি `x = x + 2`-এর ছোট রূপ।
+   - `{ }` নেই, তাই loop-এর ভেতরে আছে শুধু ঠিক পরের একটি লাইন, `x+=2;`। `print(x);` loop-এর **বাইরে**, তাই একবারই চলে, একদম শেষে।
 
-   Step 2: When x is 98, the body runs once more and x becomes **100**.
+   আসল C-তে `print(x)` নয়, `printf("%d", x)` লিখতে হয়। এখানে "x ছাপাও" বোঝানো হয়েছে।
 
-   Step 3: Now `100 < 100` is false, so the loop ends.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Step 4: The print statement runs once after the loop and shows **100**.
+   মাঝের পাকগুলো একই রকম, তাই শুরু আর শেষটা দেখলেই হয়:
 
-   The body ran 50 times (0 to 98 in steps of 2).
+   | x | `x<100`? | নতুন x |
+   |---|---|---|
+   | 0 | সত্য | 2 |
+   | 2 | সত্য | 4 |
+   | ... | সত্য | ... |
+   | 96 | সত্য | 98 |
+   | 98 | সত্য | **100** |
+   | 100 | মিথ্যা | loop শেষ |
 
-   **Why the other options are wrong**
+   98 থাকতে শর্ত সত্য ছিল, তাই আরও 2 যোগ হয়ে 100 হলো। এবার `100<100` মিথ্যা। Loop-এর বাইরে এসে ছাপে **100**।
 
-   - a) 99 and c) 101 are odd; starting at 0 and adding 2 only ever gives even numbers.
-   - d) 98 is the last value that **passed** the test, but the body still added 2 after that check.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
+   - (a) 99 আর (c) 101 বিজোড়। 0 থেকে শুরু করে 2 করে যোগ করলে কখনো বিজোড় সংখ্যা আসে না।
+   - (d) 98 হলো শেষ মান, যা শর্ত **পাস করেছে**। কিন্তু এর পরেও একবার 2 যোগ হয়েছে।
 
-   - After a counting loop ends, the counter holds the **first value that failed** the test, not the last one that passed.
-   - If the start were 1, x would go 1, 3, ..., 99, 101 and the answer would be 101.
-   - `while` checks first (may run 0 times); `do-while` runs the body at least once.
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   (The fragment writes `print(x)`; in real C it would be `printf("%d", x)`. The question clearly means "print x".)
+   - Loop শেষে variable-এ থাকে সেই **প্রথম মান, যাতে শর্ত মিথ্যা হলো**, শেষ সত্য মানটি নয়।
+   - এখানে loop চলেছে 100 ÷ 2 = 50 বার।
+   - শুরু `x=1` হলে মান হতো 1, 3, ..., 99, 101, আর ছাপত 101।
+   - `while` আগে শর্ত দেখে, তাই 0 বারও চলতে পারে। `do-while` অন্তত একবার চলে।
 
    </blockquote>
    </details>
@@ -1016,27 +1217,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) 1 4 5.** `+1` is unary plus and is just 1; `i++` gives the old value 4 and then makes i 5; the second `printf` prints that 5. The exact output is `1 45`, and option d is the one with these numbers.
+   **সঠিক উত্তর: (d) 1 4 5।** `+1` মানে শুধু 1, প্রথম `i++` দেয় 4, আর তারপর `i` হয় 5, যা দ্বিতীয় `printf` ছাপে।
 
-   **Unary plus** (`+x`) returns the value unchanged, so `+1` is simply 1. It is not "i + 1". **Post-increment** (`i++`) first hands over the current value of i to the expression, and only then adds 1 to i.
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: `i = 4`.
+   - `i++` হলো **post-increment**: আগে `i`-এর **পুরোনো মান** দেয়, তারপর `i` 1 বাড়ায়। "আগে ব্যবহার, পরে বাড়ানো"।
+   - `+1` দেখে অনেকে ভাবেন `i + 1`। আসলে এখানে `i` নেই। একা `+` চিহ্নটি **unary plus**, যা সংখ্যাকে যেমন আছে তেমনই রাখে। `+1` মানে 1, যেমন `-1` মানে ঋণাত্মক 1।
+   - `"%d %d"`: প্রথম `%d` পায় `+1`, দ্বিতীয় `%d` পায় `i++`।
 
-   Step 2: `printf("%d %d", +1, i++);` prints `1 4`. After this call i is 5.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Step 3: `printf("%d", i++);` prints `5`, then i becomes 6.
+   | ধাপ | code | ছাপে | এরপর i |
+   |---|---|---|---|
+   | ধাপ ১ | `int i = 4;` | - | 4 |
+   | ধাপ ২ | `printf("%d %d", +1,i++);` | `1 4` | 5 |
+   | ধাপ ৩ | `printf("%d", i++);` | `5` | 6 |
 
-   Step 4: The first format has no space or newline at the end, so the screen shows `1 45`. Read as numbers: 1, 4, 5.
+   প্রথম `printf`-এর শেষে space বা `\n` নেই, তাই পর্দায় হুবহু দেখা যায় `1 45`। মান তিনটি 1, 4, 5, যা শুধু (d)-তে আছে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - a) 4 5 6 misreads `+1` as the value of i and uses i one time too many.
-   - b) 5 7 8 treats `+1` as `i + 1` and uses pre-increment values.
-   - c) 6 4 6 has no valid evaluation order.
+   - (a) 4 5 6: `+1`-এর জায়গায় `i`-এর মান ধরা হয়েছে এবং `i` একবার বেশি বাড়ানো হয়েছে।
+   - (b) 5 7 8: `+1`-কে `i + 1` = 5 ধরা হয়েছে, বাকি মানও মেলে না।
+   - (c) 6 4 6: প্রথম মান 6 হওয়ার কোনো উপায় নেই। এই উত্তরটি আসলে `+1`-এর জায়গায় `++i` থাকা একটি কাছাকাছি প্রশ্নের।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Expression (i = 4) | Value used | i afterwards |
+   | `i = 4` হলে | যে মান পাওয়া যায় | পরে i |
    |---|---|---|
    | `i++` | 4 | 5 |
    | `++i` | 5 | 5 |
@@ -1045,7 +1252,7 @@
    | `+i` | 4 | 4 |
    | `-i` | -4 | 4 |
 
-   - Using `i++` twice in the **same** `printf` call (e.g. `printf("%d %d", i++, i++)`) is undefined behaviour. Here each call has only one, so the result is well defined.
+   - একই `printf`-এ `i++` দুইবার থাকলে (`printf("%d %d", i++, i++)`) ফলের নিশ্চয়তা নেই, একে বলে undefined behaviour। এখানে প্রতি `printf`-এ একবার করে আছে, তাই সমস্যা নেই।
 
    </blockquote>
    </details>
@@ -1065,32 +1272,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) 100 (in practice).** `&a + 2` points to memory beyond the variable a, so writing 22 there does not change a, and `printf` prints 100. Strictly, this write is **undefined behaviour**, so the C standard guarantees nothing; exam keys take 100.
+   **সঠিক উত্তর: (a) 100।** `p` আসলে `a`-কে ধরে নেই, ধরে আছে `a`-র দুই ঘর পরের জায়গা। তাই সেখানে 22 লিখলে `a` বদলায় না।
 
-   `&a` is the address of a. **Pointer arithmetic** moves in steps of the pointed type: `&a + 2` means "2 ints after a", i.e. 8 bytes further if an int is 4 bytes. The C standard only allows a pointer to point inside an object or just one past its end, and it only allows **dereferencing** (`*p`) inside the object. `&a + 2` breaks both rules.
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: `a = 100` is stored at some address, say 1000.
+   - `&a` = `a`-র **address**, মানে memory-তে তার ঠিকানা।
+   - `int *p` = একটি **pointer**, যা একটি address রাখে।
+   - `*p = 22` = `p` যে ঠিকানা ধরে আছে, সেই ঘরে 22 লেখো।
+   - `&a + 2` = `a` থেকে **2টি `int` ঘর** পরের address। Pointer-এ 1 যোগ করলে 1 byte নয়, এক পুরো element এগোয়। একটি `int` 4 byte হলে 2 ঘর মানে 8 byte।
 
-   Step 2: `p = &a + 2` holds address 1008. That is not a.
+   ![1000 ঠিকানায় a-র ঘরে 100, আর p নির্দেশ করছে 1008 ঠিকানার ঘরে যেখানে 22 লেখা হচ্ছে](images/c-programming-pointer-plus-two-0022.svg)
+   *`p`-এর তীর `a`-র ঘরে নয়, 1008-এ। তাই 22 বসে অন্য জায়গায়।*
 
-   Step 3: `*p = 22` writes 22 into whatever is at 1008 (perhaps another variable, perhaps nothing useful). a is not touched.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Step 4: `printf("%d", a)` prints **100**.
+   - ধাপ ১: `a = 100`। ধরি এর address 1000।
+   - ধাপ ২: `p = &a + 2` = 1000 + 2 × 4 = 1008।
+   - ধাপ ৩: `*p = 22` লেখে 1008-এর ঘরে। `a` আছে 1000-এ, তাই ছোঁয়া লাগে না।
+   - ধাপ ৪: `printf("%d", a)` ছাপে **100**।
 
-   On a real machine the stray write might corrupt another variable or even crash the program, which is why it is undefined behaviour.
+   একটা সতর্কতা: 1008-এর ঘরটি আমাদের নেওয়া জায়গা নয়। এমন জায়গায় লেখা C-তে **undefined behaviour**, মানে ফলের কোনো নিশ্চয়তা নেই, program crash-ও করতে পারে। পরীক্ষায় স্বাভাবিক ফল 100-ই ধরা হয়।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - b) 22 would require p to point at a itself, i.e. `int *p = &a;`.
-   - c) Error: the code compiles; pointer arithmetic on `&a` is not a syntax error.
-   - d) Garbage value: a was set to 100 and nothing wrote to a, so it is not garbage.
+   - (b) 22 হতো `int *p = &a;` হলে, কারণ তখন `p` ঠিক `a`-কেই ধরত।
+   - (c) Error: লেখার নিয়মে ভুল নেই, তাই compile হয়।
+   - (d) Garbage value: `a`-তে 100 রাখা হয়েছে, তাই তার মান অজানা নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - `p + n` moves `n * sizeof(*p)` bytes.
-   - Valid range for a pointer into an object or array: from its start up to **one past the end**; dereference only inside it.
-   - Writing outside an array (`a[10]` for `int a[10]`) is undefined behaviour, not a guaranteed error.
-   - Subtracting two pointers into the same array gives the number of elements between them.
+   - `p + n` এগোয় `n × sizeof(*p)` byte।
+   - Pointer বৈধভাবে array-র শেষ element-এর **এক ঘর পর** পর্যন্ত যেতে পারে, কিন্তু সেই ঘর পড়া বা লেখা যায় না।
+   - `int a[10]`-এ `a[10]`-তে কিছু লেখা নিশ্চিত error নয়, undefined behaviour।
+   - একই array-র দুটি pointer বিয়োগ করলে মাঝের **element-এর সংখ্যা** পাওয়া যায়, byte নয়।
 
    </blockquote>
    </details>
@@ -1111,36 +1325,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) 20 10.** The three statements `a ^= b; b ^= a; a ^= b;` are the classic **XOR swap**, which exchanges two values without a temporary variable.
+   **সঠিক উত্তর: (c) 20 10।** এই তিনটি লাইন মিলে `a` আর `b`-এর মান অদলবদল করে, আর তার জন্য তৃতীয় কোনো variable লাগে না।
 
-   `^` is **bitwise XOR**: a result bit is 1 when the two bits are different, and 0 when they are the same. XOR has two useful properties: `x ^ x = 0` and `x ^ 0 = x`. So if you XOR a value twice with the same number, you get it back.
+   **আগে বেসিকটা বুঝি**
 
-   In binary, 10 = `01010` and 20 = `10100`.
+   - `^` হলো **bitwise XOR**। এটি দুটি সংখ্যার একই জায়গার bit (0 বা 1) মেলায়: **bit দুটি আলাদা হলে 1, একই হলে 0**।
+   - `a ^= b` মানে `a = a ^ b`।
 
-   Step 1: `a ^= b` gives a = 10 ^ 20 = `11110` = 30. (b = 20)
+   XOR-এর একটি মজার গুণ: একই সংখ্যা দিয়ে **দুইবার** XOR করলে আগের মান ফিরে আসে। কারণ `x ^ x` = 0, আর `x ^ 0` = x। এই গুণ দিয়েই অদলবদল হয়।
 
-   Step 2: `b ^= a` gives b = 20 ^ 30 = `01010` = **10**. (this is the old a)
+   Binary-তে (bit-এর মূল্য 16, 8, 4, 2, 1):
 
-   Step 3: `a ^= b` gives a = 30 ^ 10 = `10100` = **20**. (this is the old b)
+   - 10 = 8 + 2 = `01010`
+   - 20 = 16 + 4 = `10100`
 
-   `printf("%d %d", a, b)` prints **20 10**.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong**
+   | ধাপ | লাইন | Bit-এর হিসাব | a | b |
+   |---|---|---|---|---|
+   | শুরু | | | 10 | 20 |
+   | ধাপ ১ | `a ^= b` | `01010 ^ 10100` = `11110` | 30 | 20 |
+   | ধাপ ২ | `b ^= a` | `10100 ^ 11110` = `01010` | 30 | **10** |
+   | ধাপ ৩ | `a ^= b` | `11110 ^ 01010` = `10100` | **20** | 10 |
 
-   - a) 20 30 has the right new a, but gives b the in-between value 30 from step 1.
-   - b) 10 30 keeps the old a and the in-between value 30, as if the swap stopped after step 1.
-   - d) Garbage Value: every step works on initialised values, so the result is fully defined.
+   ধাপ ১-এ `a`-র ভেতরে দুটি সংখ্যাই মিশে গেছে। ধাপ ২-এ সেখান থেকে 20 সরিয়ে `b` পেল পুরোনো `a`, ধাপ ৩-এ 10 সরিয়ে `a` পেল পুরোনো `b`। ছাপে **20 10**।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | a op b (10, 20) | Result |
-   |---|---|
-   | `a & b` | 0 |
-   | `a \| b` | 30 |
-   | `a ^ b` | 30 |
+   - (a) 20 30: `a` ঠিক, কিন্তু 30 হলো মাঝপথের মান, যা ধাপ ১-এ `a`-তে ছিল।
+   - (b) 10 30: এখানেও মাঝপথের 30 রয়ে গেছে, আর `a` বদলায়নি।
+   - (d) Garbage Value: `a` ও `b` দুটিতেই শুরুর মান দেওয়া আছে, তাই অজানা কিছু আসে না।
 
-   - Other swaps without a temp: `a = a + b; b = a - b; a = a - b;` (may overflow) and `a = a * b; b = a / b; a = a / b;` (fails if one is 0).
-   - XOR swap of a variable with itself (`x ^= x`) makes it 0, so it must not be used when both names refer to the same memory.
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - 10 আর 20 দিয়ে: `a & b` = 0, `a | b` = 30, `a ^ b` = 30।
+   - XOR swap-এর ক্রম মনে রাখুন: `a`, `b`, `a`। মানে `a ^= b; b ^= a; a ^= b;`
+   - তৃতীয় variable ছাড়া আরেক উপায়: `a = a + b; b = a - b; a = a - b;`। তবে যোগফল `int`-এর সীমা ছাড়ালে overflow হয়।
+   - গুণ-ভাগ দিয়েও হয় (`a = a * b; b = a / b; a = a / b;`), কিন্তু কোনোটি 0 হলে চলে না।
+   - দুটি নাম যদি একই ঘর বোঝায়, XOR swap সেই মানকে 0 বানিয়ে দেয়, কারণ `x ^ x` = 0।
 
    </blockquote>
    </details>
@@ -1163,35 +1385,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d. 05.** `printf("0")` prints 0 and returns 1 (one character printed); 1 is true, so `i = 5`; then `printf("%d", i)` prints 5 next to the 0.
+   **সঠিক উত্তর: (d) 05।** শর্ত পরীক্ষা করতে গিয়েই একটি 0 ছাপা হয়ে যায়, আর শর্ত সত্য হওয়ায় `i` = 5 তার পাশে বসে।
 
-   The key fact is that `printf` returns the **number of characters it printed**. This return value can be used like any other int, for example as an `if` condition. In C, any non-zero value is true.
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: The `if` condition calls `printf("0")`. Screen: `0`. Return value: 1.
+   এখানে `if`-এর শর্তের জায়গায় একটি `printf` বসানো। তাই দুটি প্রশ্নের উত্তর জানতে হবে।
 
-   Step 2: 1 is true, so `i = 5`. The `else` branch is skipped.
+   **প্রশ্ন ১: শর্তের ভেতরে `printf` থাকলে কি সত্যিই ছাপে?** হ্যাঁ। শর্তের মান জানতে C-কে `printf` চালাতেই হয়, আর চললেই লেখা পর্দায় চলে আসে।
 
-   Step 3: `printf("%d", i)` prints `5`.
+   **প্রশ্ন ২: তাহলে শর্তের মান কত?** `printf` কাজ শেষে একটি সংখ্যা ফেরত দেয় (**return value**): কয়টি character সে ছাপল। `"0"`-তে character একটি, তাই মান 1।
 
-   Final output: **05**.
+   C-তে 0 মানে মিথ্যা, আর 0 ছাড়া সব সংখ্যা সত্য। তাই 1 সত্য।
 
-   **Why the other options are wrong**
+   খেয়াল করুন, **যা ছাপা হলো** (0) আর **যা ফেরত এল** (1), এই দুটি আলাদা জিনিস। প্রশ্নের ফাঁদ এখানেই।
 
-   - a. 3 assumes the condition is false and ignores the printed 0.
-   - b. 5 is right about i but forgets that the condition itself printed 0.
-   - c. 03 would be correct only if `printf` returned 0, but it returns 1 here.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: `printf("0")` চলল। পর্দায় `0`, ফেরত এল 1।
+   - ধাপ ২: `if(1)` সত্য, তাই `i = 5`। `else i = 3;` বাদ।
+   - ধাপ ৩: `printf("%d",i)` ছাপল `5`, আগের `0`-এর ঠিক পাশে।
 
-   | Function | What it returns |
-   |---|---|
-   | `printf()` | number of characters printed (negative on error) |
-   | `scanf()` | number of input items successfully read (`EOF` on input failure) |
-   | `puts()` | a non-negative value on success |
+   পর্দায় সব মিলিয়ে **05**।
 
-   - In C, any non-zero value is **true** and `0` is **false**.
-   - `printf("%d", printf("Hello"))` prints `Hello5`.
-   - `if (printf(""))` is false, because an empty string prints 0 characters.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 3: `else` চলেছে ধরা হয়েছে, শর্তের ছাপা 0-ও বাদ গেছে।
+   - (b) 5: শুধু শেষ `printf`-এর output। প্রথমটির 0 বাদ পড়েছে।
+   - (c) 03: ছাপা হওয়া 0-কেই শর্তের মান ভেবে শর্ত মিথ্যা ধরলে এটি আসে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `printf()`-এর return value = ছাপা character-এর সংখ্যা। `printf("Hello")` দেয় 5, `printf("Hi\n")` দেয় 3 (`\n` একটি character)।
+   - `scanf()`-এর return value = কয়টি মান ঠিকমতো পড়া গেল। `puts()` সফল হলে non-negative মান দেয়।
+   - `printf("%d", printf("Hello"))` ছাপে `Hello5`।
+   - `if (printf(""))` মিথ্যা, কারণ কিছুই ছাপা হয় না, মান 0।
 
    </blockquote>
    </details>
@@ -1215,31 +1442,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a. 13.** Each call adds x to y and lowers x by 1 until x is 0: fun(4,3) -> fun(3,7) -> fun(2,10) -> fun(1,12) -> fun(0,13), which returns 13.
+   **সঠিক উত্তর: (a) 13।** প্রতিবার `x`-এর মান `y`-এর সঙ্গে যোগ হয় আর `x` 1 করে কমে। `x` যখন 0 হয়, তখন জমে থাকা `y` = 3 + 4 + 3 + 2 + 1 = 13 ফেরত আসে।
 
-   This is a **recursive** function: it calls itself with smaller input until it reaches a **base case** that returns a value directly. The base case here is `x == 0`, which returns y. Every other call passes `x - 1` and `x + y` onward. It is **tail recursion**, because the recursive call is the last thing the function does.
+   **আগে বেসিকটা বুঝি**
 
-   | Call | x == 0? | Next call |
-   |---|---|---|
-   | fun(4, 3) | no | fun(3, 4+3) = fun(3, 7) |
-   | fun(3, 7) | no | fun(2, 3+7) = fun(2, 10) |
-   | fun(2, 10) | no | fun(1, 2+10) = fun(1, 12) |
-   | fun(1, 12) | no | fun(0, 1+12) = fun(0, 13) |
-   | fun(0, 13) | yes | returns **13** |
+   `fun` নিজের ভেতরে আবার `fun`-কে ডাকে। একে বলে **recursion**। এতে দুটি অংশ থাকে:
 
-   In general fun(x, y) = y + x + (x-1) + ... + 1 = $y + x(x+1)/2$. For (4, 3): 3 + 10 = 13.
+   - **থামার শর্ত (base case):** `if (x == 0) return y;` মানে `x` 0 হলে আর ডাকবে না, `y` ফেরত দেবে।
+   - **নিজেকে ডাকা:** `return fun(x - 1, x + y);` মানে নতুন ডাকে `x`-এর জায়গায় যাবে `x - 1`, আর `y`-এর জায়গায় যাবে `x + y`।
 
-   **Why the other options are wrong**
+   `y`-কে একটি মাটির ব্যাংক ভাবুন। প্রতি ডাকে `x` টাকা জমে, তারপর `x` 1 কমে। `x` শেষ হলে ব্যাংকে যা আছে সেটাই উত্তর।
 
-   - b. 12 is the value of y one step too early (at fun(1,12)).
-   - c. 9 and d. 10 come from adding only some of the terms; 10 is 4+3+2+1 without the starting y.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   | ধাপ | ডাক | `x == 0`? | নতুন x | নতুন y |
+   |---|---|---|---|---|
+   | ধাপ ১ | `fun(4, 3)` | না | 4 − 1 = 3 | 4 + 3 = 7 |
+   | ধাপ ২ | `fun(3, 7)` | না | 3 − 1 = 2 | 3 + 7 = 10 |
+   | ধাপ ৩ | `fun(2, 10)` | না | 2 − 1 = 1 | 2 + 10 = 12 |
+   | ধাপ ৪ | `fun(1, 12)` | না | 1 − 1 = 0 | 1 + 12 = 13 |
+   | ধাপ ৫ | `fun(0, 13)` | হ্যাঁ | - | ফেরত **13** |
 
-   - Every recursive function needs a base case; without one it recurses until a **stack overflow**.
-   - Each call gets its own stack frame (activation record) holding its parameters and locals.
-   - Recursion depth here is x + 1 calls.
-   - Tail-recursive functions can be turned into loops easily by a compiler.
+   যোগের সময় সব সময় **পুরোনো** `x` ব্যবহার হয়, কমানো `x` নয়।
+
+   **ছোট পথ:** `y`-এর সঙ্গে 1 থেকে `x` পর্যন্ত সব সংখ্যা যোগ হচ্ছে, তাই ফল = $y + x(x+1)/2 = 3 + 4 \times 5/2 = 13$।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) 12 আসে এক ধাপ আগেই থেমে গেলে, `fun(1, 12)`-তে। তখনও `x` 0 হয়নি।
+   - (c) 9 = 4 + 3 + 2, শুরুর `y` = 3 আর শেষের 1 বাদ পড়লে।
+   - (d) 10 = 4 + 3 + 2 + 1, শুরুর `y` = 3 যোগ করতে ভুলে গেলে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Base case না থাকলে recursion থামে না, শেষে **stack overflow** হয়।
+   - এখানে function মোট `x + 1` বার ডাকা হয় (4 হলে 5 বার)।
+   - নিজেকে ডাকাটাই শেষ কাজ হলে তাকে বলে **tail recursion**। একে সহজে loop-এ বদলানো যায়।
+   - প্রতি ডাকের জন্য memory-র stack-এ আলাদা জায়গা (**stack frame**) তৈরি হয়, সেখানে ওই ডাকের `x` ও `y` থাকে।
 
    </blockquote>
    </details>
@@ -1267,29 +1506,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a. 0, f.** The struct holds three chars in a row; casting its address to `char*` and adding 1 and 2 reaches the 2nd and 3rd members, `'0'` and `'c'+3`. Since `'c'` is 99, 99 + 3 = 102 is `'f'`, and `%c` prints the characters without quotes: `0, f`.
+   **সঠিক উত্তর: (a) 0, f।** pointer-টি struct-এর প্রথম byte থেকে 1 ও 2 ঘর এগিয়ে দ্বিতীয় আর তৃতীয় member পড়ে। সেগুলো `'0'` আর `'c'+3`, মানে `'f'`।
 
-   A `struct` stores its members one after another in memory. Members of type `char` are 1 byte each and need no padding between them, so `x`, `y`, `z` sit at byte offsets 0, 1 and 2. Casting `node2` to `char*` lets us step through the struct one byte at a time, because adding 1 to a `char*` moves exactly 1 byte.
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: `node1 = {'1', '0', 'c'+3}` gives x = '1', y = '0', z = 102 = 'f'.
+   - `struct Testnode { char x, y, z; };`: **structure** মানে কয়েকটি মান এক নামে বাঁধা। এখানে তিনটি `char`: `x`, `y`, `z`।
+   - একটি `char` ঠিক **1 byte** জায়গা নেয়। তিনটি `char` memory-তে পরপর বসে: শুরু থেকে 0, 1 ও 2 byte দূরে।
+   - `{'1', '0', 'c'+3}`: তিনটি মান ক্রম অনুযায়ী `x`, `y`, `z`-এ যায়। অক্ষর আসলে একটি নম্বর (ASCII code)। `'c'` = 99, তাই `'c'+3` = 102, যা `'f'`-এর নম্বর (c-এর পরে d, e, f)।
+   - `node2 = &node1`: `node2` একটি **pointer**, এতে আছে `node1`-এর ঠিকানা।
+   - `(char*)node2`: এই ঠিকানাকে "`char`-এর ঠিকানা" হিসেবে দেখো। ফলে `+1` করলে ঠিক 1 byte এগোয়। একে বলে **type cast**।
 
-   Step 2: `*((char*)node2 + 1)` is the byte at offset 1, which is y = `'0'`.
+   ![node1-এর তিনটি ঘর x, y, z-এ 1, 0, f; p+1 দেখায় y, p+2 দেখায় z](images/c-programming-struct-char-bytes-0026.svg)
+   *ছবিতে `p` মানে `(char*)node2`। সবুজ দুটি ঘরই ছাপা হয়।*
 
-   Step 3: `*((char*)node2 + 2)` is the byte at offset 2, which is z = `'f'`.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Step 4: `printf("%c, %c", ...)` prints **0, f**.
+   - ধাপ ১: `*((char*)node2+1)` = শুরু থেকে 1 byte পরের ঘর = `y` = `'0'`।
+   - ধাপ ২: `*((char*)node2+2)` = শুরু থেকে 2 byte পরের ঘর = `z` = `'f'`।
+   - ধাপ ৩: `"%c, %c"` দুটি অক্ষর ছাপে, মাঝে comma ও space: **0, f**।
 
-   **Why the other options are wrong**
+   `(char*)` না লিখে শুধু `node2+1` লিখলে এক পুরো struct, মানে 3 byte এগোত।
 
-   - b. 0, c+3: `'c'+3` is an arithmetic expression evaluated to 102, not text.
-   - c. '0', 'c+3' and d. '0', 'f': `%c` prints only the character itself; the single quotes are never printed.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
+   - (b) 0, c+3: `'c'+3` কোনো লেখা নয়, এটি একটি যোগ। আগেই হিসাব হয়ে 102 হয়ে গেছে।
+   - (c) '0', 'c+3': একই ভুল, সঙ্গে quote চিহ্নও আছে।
+   - (d) '0', 'f': `%c` শুধু অক্ষরটি ছাপে, quote (`' '`) ছাপে না।
 
-   - This is a variation of GATE CS 2018, where the third member is `'a'+2` and the answer is `0, c`.
-   - `'a'` = 97, `'c'` = 99, `'f'` = 102, `'0'` = 48, `'1'` = 49.
-   - Adding n to a `T*` pointer moves `n * sizeof(T)` bytes; for `char*` that is n bytes.
-   - Members of other types (int, double) may have **padding** bytes between them for alignment, so byte offsets are not always the sum of sizes.
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - এটি GATE CS 2018-এর একটি প্রশ্নের বদলানো রূপ। সেখানে তৃতীয় মান ছিল `'a'+2`, উত্তর `0, c`।
+   - `'0'` = 48, `'1'` = 49, `'a'` = 97, `'c'` = 99, `'f'` = 102।
+   - `T*` pointer-এ `n` যোগ করলে `n × sizeof(T)` byte এগোয়।
+   - `char`-এর সঙ্গে `int` বা `double` member থাকলে মাঝে ফাঁকা byte (**padding**) থাকতে পারে। তাই struct-এর size সব সময় member-গুলোর যোগফল নয়।
 
    </blockquote>
    </details>
@@ -1310,32 +1559,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b. 2.** `p = array + 5` points to `array[5]`, and `p[1]` means `*(p + 1)`, which is `array[6]` = 2.
+   **সঠিক উত্তর: (b) 2।** `p` দাঁড়িয়ে আছে `array[5]`-এ। `p[1]` মানে সেখান থেকে এক ঘর পরে, অর্থাৎ `array[6]`, যেখানে আছে 2।
 
-   An array name used in an expression turns into a pointer to its first element. So `array + 5` is the address of `array[5]`. The subscript operator works on any pointer: `p[i]` is defined as `*(p + i)`. So `p[1]` is "one element after where p points".
+   **আগে বেসিকটা বুঝি**
 
-   The declaration `int array[] = {...}, *p = array + 5;` declares two things: the array and an `int*` named p.
+   এক লাইনে দুটি জিনিস তৈরি হয়েছে:
 
-   | Index | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
-   |---|---|---|---|---|---|---|---|---|---|---|
-   | Value | 6 | 7 | 8 | 9 | 0 | 1 | **2** | 4 | 5 | 6 |
-   | Pointer | | | | | | p | p+1 | | | |
+   - `int array[]={6, 7, 8, ...}`: 10টি সংখ্যার **array** (পাশাপাশি ঘর)। ঘরের নম্বর বা **index** শুরু হয় **0** থেকে।
+   - `*p=array+5`: `p` একটি **pointer**, মানে একটি ঘরের ঠিকানা রাখে। `array` নামটি নিজেই প্রথম ঘরের ঠিকানা দেয়, তাই `array+5` হলো index 5-এর ঘরের ঠিকানা।
 
-   Step 1: p points to `array[5]` = 1.
+   তাহলে `p[1]` কী? `p[n]` মানে সব সময় `*(p + n)`: "**`p` যেখানে আছে সেখান থেকে** `n` ঘর পরের মান"। `p` শুরু হয় 5 থেকে, তাই `p`-এর 0 নম্বর ঘর আসলে `array`-র 5 নম্বর ঘর।
 
-   Step 2: `p[1]` = `*(p + 1)` = `array[6]` = **2**.
+   ![array-র দশটি ঘর; p নির্দেশ করছে index 5-এ, p[1] হলো index 6-এর মান 2](images/c-programming-pointer-offset-0027.svg)
+   *সবুজ ঘরটি `p[1]`: `p`-এর ঘর থেকে এক ঘর ডানে।*
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - a. 1 is `p[0]` (`*p`), not `p[1]`.
-   - c. 3 is not in the array at all.
-   - d. Compile Error: declaring a pointer in the same statement as the array and indexing a pointer are both legal.
+   - ধাপ ১: Index ধরে গুনি: 0→6, 1→7, 2→8, 3→9, 4→0, 5→1, 6→2।
+   - ধাপ ২: `p = array+5`, তাই `p` আছে index 5-এ, যেখানে মান 1।
+   - ধাপ ৩: `p[1]` = `*(p+1)` = `array[6]` = **2**।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - `a[i]` = `*(a + i)` = `*(i + a)` = `i[a]`; all four are the same.
-   - `p[-1]` is allowed if it stays inside the array: here `p[-1]` = `array[4]` = 0.
-   - `sizeof(array)` gives the whole array size (40 bytes here), but `sizeof(p)` gives only the pointer size.
+   - (a) 1 হলো `p[0]` বা `*p`, অর্থাৎ `p` যে ঘরে আছে ঠিক সেটি।
+   - (c) 3 এই array-তে নেই-ই। 2-এর পরে সরাসরি 4 আছে, খেয়াল করুন।
+   - (d) Compile Error: একই লাইনে array ও pointer বানানো এবং pointer-এ `[ ]` ব্যবহার, দুটিই বৈধ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `a[i]` = `*(a + i)` = `*(i + a)` = `i[a]`। চারটিই একই মান।
+   - `p[-1]`-ও লেখা যায়, যদি array-র ভেতরে থাকে। এখানে `p[-1]` = `array[4]` = 0।
+   - `sizeof(array)` দেয় পুরো array-র size (`int` 4 byte হলে 10 × 4 = 40 byte), কিন্তু `sizeof(p)` দেয় শুধু pointer-এর size।
 
    </blockquote>
    </details>
@@ -1358,35 +1612,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c. x*y.** The function adds x once for every step that y counts down to 0, so it adds x to itself y times, which is multiplication by repeated addition.
+   **সঠিক উত্তর: (c) x*y।** function-টি `x`-কে মোট `y` বার যোগ করে, আর একই সংখ্যা বারবার যোগ করাই তো গুণ।
 
-   The function is **recursive**. Its base case is `y == 0`, which returns 0 (anything times 0 is 0). Otherwise it returns `x + fun(x, y-1)`, which is the rule $x \cdot y = x + x \cdot (y-1)$.
+   **আগে বেসিকটা বুঝি**
 
-   Example with fun(3, 4):
+   ছোটবেলায় গুণ শেখা মনে করুন: 3 × 4 মানে 3-কে 4 বার যোগ, 3 + 3 + 3 + 3 = 12। এই code ঠিক সেটাই করে, তবে loop দিয়ে নয়, **recursion** দিয়ে (function নিজেই নিজেকে ডাকে)।
 
-   ```text
-   fun(3,4) = 3 + fun(3,3)
-            = 3 + 3 + fun(3,2)
-            = 3 + 3 + 3 + fun(3,1)
-            = 3 + 3 + 3 + 3 + fun(3,0)
-            = 3 + 3 + 3 + 3 + 0 = 12 = 3 * 4
-   ```
+   - `if (y == 0) return 0;`: থামার শর্ত (**base case**)। 0 বার যোগ করলে ফল 0।
+   - `return (x + fun(x, y-1));`: একটি `x` নিজে যোগ করো, বাকি `y-1` বারের কাজ পরের ডাককে দাও।
 
-   So fun(x, y) = **x * y** (for y >= 0).
+   `x` কখনো বদলায় না, শুধু `y` 1 করে কমে। মানে `y` এখানে গণনার কাজ করছে।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - a. x+y: x is added y times, not just once to y. fun(3,4) gives 12, not 7.
-   - b. x+x*y: the base case returns 0, not x, so there is no extra x. That would give 15.
-   - d. xy (x to the power y) would need repeated **multiplication**; fun(3,4) would then be 81.
+   এমন প্রশ্নে ছোট দুটি সংখ্যা বসিয়ে দেখাই সবচেয়ে সহজ। ধরি `fun(3, 4)`:
 
-   **Remember for the exam**
+   | ধাপ | ডাক | কী ফেরত দেবে |
+   |---|---|---|
+   | ধাপ ১ | `fun(3,4)` | 3 + `fun(3,3)` |
+   | ধাপ ২ | `fun(3,3)` | 3 + `fun(3,2)` |
+   | ধাপ ৩ | `fun(3,2)` | 3 + `fun(3,1)` |
+   | ধাপ ৪ | `fun(3,1)` | 3 + `fun(3,0)` |
+   | ধাপ ৫ | `fun(3,0)` | 0 |
 
-   - Recursive power: `pow(a, b) = a * pow(a, b-1)`, base case `b == 0` returns 1.
-   - Recursive sum 1..n: `sum(n) = n + sum(n-1)`, base case `n == 0` returns 0.
-   - Recursive factorial: `fact(n) = n * fact(n-1)`, base case `fact(0) = 1`.
-   - This multiplication function makes y + 1 calls, so it runs in $O(y)$ time and uses $O(y)$ stack space.
-   - If y is negative, it never reaches 0 and recurses until stack overflow.
+   নিচ থেকে উপরে যোগ করলে 0, 3, 6, 9, **12**। আর 12 = 3 × 4, তাই function-টি বের করে **x*y** (`y` 0 বা তার বেশি হলে)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   3 আর 4 বসিয়ে মিলিয়ে নিন, আমাদের ফল 12:
+
+   - (a) x+y = 7। `x` একবার নয়, `y` বার যোগ হয়।
+   - (b) x+x*y = 3 + 12 = 15। এটি হতো base case-এ 0-এর বদলে `x` ফেরত দিলে।
+   - (d) xy: সম্ভবত $x^y$ (power) বোঝাতে চেয়েছে, ছাপায় ঘাত নেমে গেছে। $3^4$ = 81, এর জন্য যোগ নয়, বারবার **গুণ** করতে হতো।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Power: `return a * power(a, b-1);`, base case `b == 0` হলে 1।
+   - 1 থেকে n-এর যোগফল: `return n + sum(n-1);`, base case `n == 0` হলে 0।
+   - Factorial: `return n * fact(n-1);`, base case `n == 0` হলে 1।
+   - এই function ডাকা হয় মোট `y + 1` বার, তাই time ও stack-এর জায়গা দুটিই $O(y)$।
+   - `y` negative হলে কমতে কমতে 0-তে পৌঁছায় না, শেষে stack overflow হয়।
 
    </blockquote>
    </details>
@@ -1412,35 +1677,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 05.** The `if` condition itself prints 0, and since `printf` returns 1 (the number of characters printed), the condition is true, `i = 5`, and 5 is printed right after the 0.
+   **সঠিক উত্তর: (d) 05।** প্রথম `printf` ছাপে 0, দ্বিতীয় `printf` ছাপে 5, আর মাঝে কিছু না থাকায় দেখা যায় 05।
 
-   `printf()` returns an `int`: the count of characters it wrote to the screen. You can use that return value anywhere an int is allowed, including inside an `if`. In C, any non-zero value is treated as true.
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: `printf("0")` prints **0** and returns 1.
+   - `if (শর্ত)`: শর্তের মান 0 হলে মিথ্যা, অন্য যেকোনো সংখ্যা হলে সত্য।
+   - `printf("0")`: পর্দায় 0 অক্ষরটি ছাপে। কাজ শেষে জানায় সে **কয়টি character ছেপেছে**। এই জানানো সংখ্যাকে বলে **return value**।
 
-   Step 2: `if (1)` is true, so `i = 5` runs and the `else` is skipped.
+   দোকানদারকে "একটি কলম দিন" বললে তিনি কলম দেন, আবার খাতায় লেখেন "1টি বিক্রি"। এখানে কলম হলো পর্দার `0`, আর খাতার লেখা হলো return value 1। `if` দেখে খাতার 1, পর্দার 0 নয়।
 
-   Step 3: `printf("%d", i)` prints **5** directly after the 0.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Output: **05**.
+   | ধাপ | কী চলল | শর্ত বা `i` | পর্দা |
+   |---|---|---|---|
+   | ধাপ ১ | `printf("0")` | return value 1 | `0` |
+   | ধাপ ২ | `if (1)` সত্য | `i = 5` | `0` |
+   | ধাপ ৩ | `printf("%d", i)` | `i` = 5 | `05` |
 
-   **Why the other options are wrong**
+   `else`-এর `i = 3` কখনো চলে না। Output **05**।
 
-   - (a) 3: the condition is not false, and this ignores the printed 0.
-   - (b) 5: correct value of i, but it forgets that the condition already printed 0.
-   - (c) 03: this assumes `printf` returns 0; it returns 1 here.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
+   - (a) 3: `else` চলেনি, আর প্রথমে ছাপা 0-ও এতে নেই।
+   - (b) 5: `i` ঠিক আছে, শুধু শর্তের ভেতরে ছাপা 0 বাদ পড়েছে।
+   - (c) 03: return value 0 ভাবলে এটি আসে, কিন্তু আসল return value 1।
 
-   | Function | What it returns |
-   |---|---|
-   | `printf()` | number of characters printed (negative on error) |
-   | `scanf()` | number of input items successfully read (`EOF` on input failure) |
-   | `puts()` | a non-negative value on success |
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - In C, any non-zero value is **true** and `0` is **false**.
-   - `printf("%d", printf("Hello"))` prints `Hello5`.
-   - `if (printf(""))` is false, because an empty string prints 0 characters.
+   - শর্তের ভেতরে `printf` থাকলে দুটি কাজ আলাদা করুন: কী ছাপল, আর কয়টি character ছাপল।
+   - `if (printf("0"))` সত্য হয়, কিন্তু `if (0)` মিথ্যা।
+   - `if (printf(""))` মিথ্যা, কারণ 0টি character ছাপা হয়।
+   - `scanf()` ফেরত দেয় কয়টি মান ঠিকমতো পড়া গেল, কিছু পড়ার আগেই input শেষ হলে `EOF`।
+   - `printf("%d", printf("Hello"))` ছাপে `Hello5`।
 
    </blockquote>
    </details>
@@ -1457,35 +1725,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) Syntax error.** An error caused by breaking the grammar rules of the programming language is a *syntax error*, and the compiler reports it before the program can run.
+   **সঠিক উত্তর: (a) Syntax error।** Programming language-এর লেখার নিয়ম ভাঙলে যে error হয়, তার নামই syntax error।
 
-   Every programming language has fixed grammar rules, called its *syntax*: where a semicolon goes, how brackets are paired, how a keyword is spelled, and so on. When the code breaks one of these rules, the compiler cannot understand it and stops with a syntax error. Common examples in C are a missing `;`, an unclosed `{`, or an invalid variable name such as `int 2x;`.
+   **আগে বেসিকটা বুঝি**
+
+   বাংলা বা ইংরেজির মতো programming language-এরও ব্যাকরণ আছে। কোথায় `;` বসবে, bracket কীভাবে জোড়া লাগবে, keyword-এর বানান কী হবে, এসব নিয়মকে বলে **syntax**।
+
+   **Compiler** হলো সেই program, যা আমাদের লেখা code-কে computer-এর ভাষায় বদলায়। ব্যাকরণ ভাঙা থাকলে compiler লাইনটা বুঝতেই পারে না, তাই থেমে error দেখায়।
 
    ```c
-   int a = 10      /* missing semicolon -> syntax error */
+   int a = 10      /* শেষে ; নেই, তাই syntax error */
    printf("%d", a);
    ```
 
-   ![Flowchart of C compilation: source file goes to preprocessor (.i file), compiler (.s assembly), assembler (.o object code) and linker (executable)](images/c-programming-compilation-process-stages.png)
-   *Figure: Stages of the C compilation process. Source: GeeksforGeeks.*
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Syntax errors are found at the **compiler** stage of the figure, and linker errors at the **linker** stage. Run-time errors appear only after the executable starts running.
+   প্রশ্নের আসল কথা "violation of programming rule", মানে language-এর নিয়ম ভাঙা। এবার দেখি কোন error কোন পর্যায়ে ধরা পড়ে:
 
-   **Why the other options are wrong**
+   ![Compile, link, run আর output, এই চার পর্যায়ে কোথায় কোন error ধরা পড়ে](images/c-programming-error-stages-0030.svg)
+   *বাম থেকে ডানে দেখুন: লেখার নিয়ম ভাঙলে প্রথম পর্যায়েই, compile-এর সময়, ধরা পড়ে।*
 
-   - b) A *run-time error* happens while the program is running (for example dividing by zero), not because a grammar rule was broken.
-   - c) A *linker error* happens when the linker cannot find a function or variable, e.g. writing `Main()` instead of `main()`.
-   - d) A *logical error* is code that compiles and runs but gives the wrong result, e.g. using `+` where `-` was needed.
+   নিয়ম ভাঙার error ধরে compiler, একদম শুরুতে। তাই উত্তর **Syntax error**।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Error type | When it is found | Example |
+   - (b) Run-time error হয় program **চলার সময়**, যেমন কোনো সংখ্যাকে 0 দিয়ে ভাগ করলে। লেখার নিয়ম সেখানে ঠিকই থাকে।
+   - (c) Linker error হয় যখন linker (যে টুকরোগুলো জোড়া দেয়) কোনো function খুঁজে পায় না, যেমন `main()`-এর বদলে `Main()` লিখলে।
+   - (d) Logical error-এ program ঠিকমতো চলে, কিন্তু ফল ভুল আসে, যেমন `-`-এর জায়গায় `+` লিখলে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Error | কখন ধরা পড়ে | উদাহরণ |
    |---|---|---|
-   | Syntax error | Compile time | missing `;` |
-   | Semantic error | Compile time | `a + b = c;` (lvalue required) |
-   | Linker error | Link time | `undefined reference to main` |
-   | Run-time error | During execution | `x / 0`, invalid pointer access |
-   | Logical error | Never reported; output is wrong | `for(i=0;i<3;i++);` stray semicolon |
+   | Syntax | compile-এর সময় | `;` বাদ, `{` বন্ধ না করা, `int 2x;` |
+   | Semantic | compile-এর সময় | `a + b = c;` (লেখা গোছানো, কিন্তু অর্থ হয় না) |
+   | Linker | link করার সময় | `Main()` লেখা |
+   | Run-time | চলার সময় | `x / 0`, ভুল pointer ব্যবহার |
+   | Logical | কেউ ধরে না, output ভুল | `for(i=0;i<3;i++);` শেষে বাড়তি `;` |
 
    </blockquote>
    </details>
@@ -1505,31 +1781,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: the program prints `-2 1 0 1`.** `++i` makes `i` equal to `-2`, which is non-zero (true), so `||` skips its right side completely and `j` and `k` are never incremented.
+   **সঠিক উত্তর: -2 1 0 1।** `++i` করলে `i` হয় -2, যা C-তে সত্য। `||`-এর বাম পাশ সত্য হলেই ফল জানা হয়ে যায়, তাই ডান পাশ আর চলেই না। (প্রশ্নে কোনো অপশন নেই।)
 
-   **Step 1: find how the expression is grouped.** `&&` has higher precedence than `||`, so the line is read as:
+   **আগে বেসিকটা বুঝি**
 
-   ```c
-   m = (++i) || ((++j) && (++k));
-   ```
+   - `++i`: আগে 1 বাড়ায়, তারপর নতুন মান দেয়।
+   - `||` (OR, "অথবা"): দুই পাশের **অন্তত একটি** সত্য হলেই ফল সত্য।
+   - `&&` (AND, "এবং"): **দুটিই** সত্য হলে ফল সত্য।
+   - C-তে 0 মিথ্যা, বাকি সব সংখ্যা সত্য, **negative সংখ্যাও**।
+   - `&&` ও `||`-এর ফল সব সময় 1 (সত্য) বা 0 (মিথ্যা)।
 
-   **Step 2: evaluate the left side of `||`.** `++i` is a *pre-increment*: it adds 1 first and then gives the new value. `i` goes from `-3` to `-2`. In C any non-zero value counts as *true*, so `-2` is true.
+   আরেকটি দরকারি নিয়ম **short-circuit**। ধরুন শর্ত হলো "বৃষ্টি হলে অথবা ছুটি থাকলে বাসায় থাকব"। বৃষ্টি হচ্ছে দেখলে আর ছুটির খোঁজ নেওয়ার দরকার নেই। C-ও তাই করে: `||`-এর বাম পাশ সত্য হলে **ডান পাশ একদম চালায় না**।
 
-   **Step 3: short-circuit.** *Short-circuit evaluation* means `||` stops as soon as its left operand is true, because the whole result is already known to be true. So `(++j) && (++k)` is never executed. `j` stays `1` and `k` stays `0`.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Step 4: value of `m`.** A logical operator in C always gives `1` (true) or `0` (false), never `-2`. So `m = 1`.
+   - ধাপ ১: `&&`-এর গুরুত্ব `||`-এর চেয়ে বেশি, তাই লাইনটি পড়তে হয় `m = (++i) || ((++j) && (++k));`
+   - ধাপ ২: গুরুত্ব বেশি মানে আগে চলা নয়, শুধু bracket কোথায় বসবে তা বলে। চলা শুরু হয় `||`-এর **বাম পাশ** থেকে: `++i` করলে `i` = -3 + 1 = **-2**।
+   - ধাপ ৩: -2 শূন্য নয়, তাই সত্য। Short-circuit হলো, `++j` আর `++k` চলল না। `j` = **1**, `k` = **0** আগের মতোই।
+   - ধাপ ৪: পুরো শর্ত সত্য, তাই `m` = **1** (-2 নয়)।
 
-   ```c
-   printf("%d %d %d %d", i, j, k, m);   /* -2 1 0 1 */
-   ```
+   ছাপে **-2 1 0 1**।
 
-   **Remember for the exam**
+   সাধারণ ভুল হলো `j` ও `k` বাড়িয়ে `-2 2 1 1` লেখা।
 
-   - `A || B`: if `A` is true, `B` is skipped. `A && B`: if `A` is false, `B` is skipped.
-   - Precedence: `!` > relational (`<`, `==`) > `&&` > `||` > `?:` > `=`.
-   - `&&`, `||`, `?:` and the comma operator are *sequence points*: the left side is fully finished before the right side starts.
-   - The result of `&&`, `||`, `!` and relational operators is always `0` or `1`.
-   - Classic variant: `i = -1; m = ++i && ++j;` makes `i = 0`, so `++j` is skipped and `m = 0`.
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `A || B`: `A` সত্য হলে `B` বাদ। `A && B`: `A` মিথ্যা হলে `B` বাদ।
+   - গুরুত্বের ক্রম: `!`, তারপর `<` `>`, তারপর `==`, তারপর `&&`, তারপর `||`, তারপর `?:`, শেষে `=`।
+   - `&&` ও `||`-এ বাম পাশ পুরো শেষ হওয়ার পরেই ডান পাশ শুরু হয়। এই জায়গাকে বলে **sequence point**।
+   - একই রকম প্রশ্ন: `i = -1; m = ++i && ++j;`। এখানে `i` হয় 0, মিথ্যা, তাই `++j` বাদ আর `m` = 0।
 
    </blockquote>
    </details>
@@ -1563,30 +1843,49 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: the program prints `22`.** The `switch` has no `break` until `default`, so control *falls through* several cases and `i` jumps quickly past 20.
+   **সঠিক উত্তর: 22।** `case`-গুলোতে `break` নেই, তাই একবার ঢুকলে নিচের সব case-ও চলে। মাত্র দুই পাকে `i` 20 পার হয়ে 22 হয়ে যায়। (প্রশ্নে কোনো অপশন নেই।)
 
-   *Fall-through* means: once a `case` label matches, C runs that case **and every case below it** until it meets a `break` (or the end of the `switch`).
+   **আগে বেসিকটা বুঝি**
 
-   **Trace**
+   - `switch (i)`: `i`-এর মান দেখে মিলে যাওয়া `case`-এ লাফ দেয়।
+   - `case 0:`: "মান 0 হলে এখান থেকে শুরু করো"।
+   - `default:`: কোনো case না মিললে এখানে আসে।
+   - `break;`: `switch` থেকে বের হয়ে যায়।
 
-   | Loop pass | `i` at switch | Cases that run | `i` after switch | after `i++` |
-   |---|---|---|---|---|
-   | 1st | 0 | case 0 (+5), case 1 (+2), case 5 (+5), default (+4), break | 16 | 17 |
-   | 2nd | 17 | only default (+4), break | 21 | 22 |
+   `case` আসলে শুধু **ঢোকার দরজা**, দেয়াল নয়। ভেতরে ঢুকলে `break` না পাওয়া পর্যন্ত নিচের সব লাইন চলতে থাকে, পরের case-এর মান মিলুক বা না মিলুক। একে বলে **fall-through**। এই code-এ `break` আছে শুধু `default`-এ।
 
-   - Pass 1: `i = 0` matches `case 0`. `i` becomes 5, then falls into `case 1` (7), `case 5` (12), and `default` (16). `break` leaves the switch. The loop's `i++` makes it 17.
-   - Pass 2: 17 is less than 20, so the loop body runs again. 17 matches no case, so only `default` runs: `i = 21`. Then `i++` makes it 22.
-   - Check: 22 < 20 is false, the loop ends and `printf` prints `22`.
+   `i += 5` মানে `i = i + 5`। আর `for` loop প্রতি পাকের শেষে `i++` করে।
 
-   Note that changing the loop variable inside the body is legal in C; the loop just uses the new value.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   **১ম পাক**, `i` = 0, তাই `case 0`-তে ঢোকে:
 
-   - Without `break`, every case after the matching one also runs (fall-through).
-   - `default` is optional and can be written anywhere; it runs when no case matches (and is also reached by fall-through).
-   - If no case matches and there is no `default`, the switch body runs nothing.
-   - `case` labels must be integer constant expressions (`int`, `char`, enum); `float` and strings are not allowed.
-   - Duplicate case values are a compile error.
+   | লাইন | i |
+   |---|---|
+   | `case 0`: `i += 5` | 5 |
+   | `case 1`: `i += 2` | 7 |
+   | `case 5`: `i += 5` | 12 |
+   | `default`: `i += 4` | 16 |
+   | `break`, তারপর loop-এর `i++` | **17** |
+
+   **২য় পাক**, `17 < 20` সত্য। 17-এর জন্য কোনো case নেই, তাই শুধু `default` চলে:
+
+   | লাইন | i |
+   |---|---|
+   | `default`: `i += 4` | 21 |
+   | `break`, তারপর loop-এর `i++` | **22** |
+
+   এবার `22 < 20` মিথ্যা, loop শেষ। ছাপে **22**।
+
+   শেষের `i++` ভুলে গেলে 21 লেখা হয়ে যায়। আর `break` এখানে শুধু `switch` থেকে বের করে, loop থেকে নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `break` না থাকলে মিলে যাওয়া case থেকে নিচের সব case চলে (fall-through)।
+   - `default` ঐচ্ছিক, `switch`-এর যেকোনো জায়গায় লেখা যায়, তবে একটিই থাকতে পারে।
+   - কোনো case না মিললে এবং `default` না থাকলে `switch`-এর কিছুই চলে না।
+   - `case`-এর মান হতে হয় integer constant (`int`, `char`, enum)। `float`, string বা variable চলে না।
+   - একই মানের দুটি `case` থাকলে compile error।
 
    </blockquote>
    </details>
@@ -1608,36 +1907,48 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) 99, 11.** `(a=99)` is an assignment, not a comparison; its value is 99, which is non-zero (true), so the conditional operator picks `b = 11` and `c` becomes 11.
+   **সঠিক উত্তর: (b) 99, 11।** `(a=99)` তুলনা নয়, এটি `a`-তে 99 বসিয়ে দেয়। 99 শূন্য নয় বলে শর্ত সত্য, তাই `c` পায় `b = 11`-এর মান, 11।
 
-   **How the line is read**
+   **আগে বেসিকটা বুঝি**
+
+   **`=` আর `==` আলাদা।** `a = 99` মানে "`a`-তে 99 রাখো"। `a == 99` মানে "`a` কি 99-এর সমান?" এখানে আছে একটি `=`, মানে রাখা।
+
+   আর রাখার কাজটির নিজেরও একটি মান থাকে: **যে মান রাখা হলো, সেটাই**। তাই `(a=99)`-এর মান 99।
+
+   **`? :` হলো ছোট করে লেখা if-else।** এর নাম **conditional operator** বা **ternary operator** (তিনটি অংশ আছে বলে):
 
    ```c
-   c = (a=99) ? b = 11 : 20;
-   /* grouped as: c = ( (a=99) ? (b=11) : 20 ); */
+   শর্ত ? সত্য হলে এটি : মিথ্যা হলে এটি
    ```
 
-   - Step 1: `a = 99` stores 99 in `a`. An assignment expression has the value that was stored, so the condition is `99`.
-   - Step 2: In C, any non-zero value is *true*. So the *conditional operator* `?:` (also called the *ternary operator*, because it has three parts) chooses the middle part.
-   - Step 3: The middle part `b = 11` stores 11 in `b` and has the value 11.
-   - Step 4: `c = 11`.
-   - `printf("%d, %d", a, c);` prints `99, 11`.
+   প্রশ্নের লাইনটি ভাগ করলে দাঁড়ায়:
 
-   The middle operand of `?:` may be any expression, including an assignment, so this code compiles (tested: it prints `99, 11`).
+   | অংশ | প্রশ্নে |
+   |---|---|
+   | শর্ত | `(a=99)` |
+   | সত্য হলে | `b = 11` |
+   | মিথ্যা হলে | `20` |
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - a) `11, 99` swaps the two values.
-   - c) `20, 11` would need `a` to stay 10 or become 20; `a` is set to 99.
-   - d) `99, 20` would need the condition to be false, but 99 is true.
+   - ধাপ ১: `a=99` চলল। পুরোনো 10 মুছে `a` = **99**।
+   - ধাপ ২: শর্তের মান 99। C-তে 0 ছাড়া সবই সত্য, তাই মাঝের অংশ বাছা হলো।
+   - ধাপ ৩: `b = 11` চলল। `b` = 11, আর এই অংশের মানও 11।
+   - ধাপ ৪: সেই মান গেল `c`-তে, `c` = **11**।
+   - ধাপ ৫: `printf("%d, %d", a, c)` ছাপে **99, 11**।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - `=` assigns, `==` compares. `if (a = 0)` is always false; `if (a = 5)` is always true.
-   - Syntax: `condition ? value_if_true : value_if_false`.
-   - `?:` is right-associative: `x ? 1 : y ? 2 : 3` means `x ? 1 : (y ? 2 : 3)`.
-   - `?:` has lower precedence than `||` but higher than `=`.
-   - Only one of the last two operands is evaluated.
+   - (a) 11, 99: মান দুটি উল্টে গেছে। আগে `a`, পরে `c` ছাপা হয়।
+   - (c) 20, 11: `a`-তে কখনো 20 রাখা হয়নি।
+   - (d) 99, 20: `c` = 20 হতো শর্ত মিথ্যা হলে, মানে `(a=0)` লিখলে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `if (a = 5)` সব সময় সত্য, `if (a = 0)` সব সময় মিথ্যা। তুলনা করতে `==` লাগে।
+   - `? :`-এর শেষ দুই অংশের **একটিই** চলে, অন্যটি বাদ।
+   - C-তে `?:`-এর গুরুত্ব `||`-এর চেয়ে কম, কিন্তু `=`-এর চেয়ে বেশি।
+   - `?:` ডান থেকে জোড়া লাগে: `x ? 1 : y ? 2 : 3` মানে `x ? 1 : (y ? 2 : 3)`।
 
    </blockquote>
    </details>
@@ -1658,36 +1969,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) 16** (the result GCC and Clang print). Note that the expression both changes `z` (`++z`) and reads `z` again without a sequence point, so strictly by the C standard it is *undefined behaviour*; exams expect the usual compiler result, 16.
+   **সঠিক উত্তর: (c) 16।** `++z` প্রথমেই `z`-কে 6 বানায়, তাই `z` দুই জায়গাতেই 6 ধরা হয়, আর `x++` দেয় পুরোনো মান 5। যোগ-বিয়োগ করলে 16।
 
-   **Step-by-step (as compilers actually do it)**
+   **আগে বেসিকটা বুঝি**
 
-   ```c
-   int x = 5, y = 5, z = 5;
-   printf("%d", ++z + y - 1 - y + z + x++);
-   ```
+   `++` চিহ্নটি variable-এর **আগে** না **পরে**, তাতেই পার্থক্য:
 
-   - `++z` is a *pre-increment*: `z` becomes 6 and the value used is 6.
-   - The later `z` then reads 6.
-   - `x++` is a *post-increment*: it gives the **old** value 5 and only afterwards makes `x` equal to 6.
-   - So the sum is `6 + 5 - 1 - 5 + 6 + 5 = 16`. Tested with Clang: it prints `16`.
+   - `++z` (**pre-increment**): আগে বাড়ে, পরে ব্যবহার। `z` = 5 থাকলে হয় 6, আর ব্যবহারও হয় 6।
+   - `x++` (**post-increment**): আগে ব্যবহার, পরে বাড়ে। `x` = 5 থাকলে ব্যবহার হয় 5, পরে `x` হয় 6।
 
-   **Why the other options are wrong**
+   `+` আর `-`-এর গুরুত্ব সমান, তাই হিসাব চলে বাম থেকে ডানে।
 
-   - a) 15 comes from forgetting that `++z` already made `z` 6 for the second `z` (6+5-1-5+5+5).
-   - b) 17 comes from using the new value of `x` (6) instead of the old value 5.
-   - d) 19 does not come from any sensible ordering.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   `++z+y-1-y+z+x++`-এর প্রতিটি অংশের মান বসাই:
 
-   | Form | Value used | Variable after |
+   | অংশ | মান | এ পর্যন্ত ফল |
    |---|---|---|
-   | `++x` (pre) | new value (x+1) | x+1 |
-   | `x++` (post) | old value (x) | x+1 |
-   | `--x` / `x--` | same idea, minus 1 | x-1 |
+   | `++z` | 6 | 6 |
+   | `+y` | 5 | 11 |
+   | `-1` | 1 | 10 |
+   | `-y` | 5 | 5 |
+   | `+z` | 6 (আগেই বেড়েছে) | 11 |
+   | `+x++` | 5 (পুরোনো মান) | **16** |
 
-   - A *sequence point* is a place where all earlier side effects are finished: end of a statement `;`, `&&`, `||`, `?:`, comma operator.
-   - Changing a variable and reading it (or changing it twice) between two sequence points, as in `i = i++` or `++z + z`, is undefined behaviour. Compilers usually warn: "unsequenced modification and access".
+   ছাপে **16**।
+
+   একটি সতর্কতা: এখানে একই হিসাবের মধ্যে `z` বাড়ানোও হয়েছে, আবার আলাদা করে পড়াও হয়েছে। কোনটি আগে হবে, C-এর নিয়মে তা ঠিক করা নেই, তাই খাতা-কলমে এটি **undefined behaviour**। প্রচলিত compiler সাধারণত 16 দেয়, আর পরীক্ষার উত্তরও 16।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 15 আসে দ্বিতীয় `z`-কে 6-এর বদলে 5 ধরলে।
+   - (b) 17 আসে `x++`-এর জায়গায় নতুন মান 6 বসালে।
+   - (d) 19 কোনো স্বাভাবিক হিসাবেই আসে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `++x` নতুন মান দেয়, `x++` পুরোনো মান দেয়। দুটিতেই শেষে `x` 1 বাড়ে। `--x` ও `x--`-এও একই নিয়ম।
+   - একই হিসাবে একটি variable বদলানো ও পড়া (`++z + z`), বা দুইবার বদলানো (`i++ + ++i`) undefined behaviour।
+   - যেখানে আগের সব কাজ শেষ হওয়া নিশ্চিত, সেই জায়গাকে বলে **sequence point**। যেমন statement-এর শেষের `;`, `&&`, `||`, `?:`-এর শর্তের পরে, comma operator।
+   - এমন MCQ-তে বাম থেকে ডানে মান বসিয়ে table বানালে ভুল কম হয়।
 
    </blockquote>
    </details>
@@ -1709,32 +2030,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) 6 4 6** — the output of GCC, which is what this exam expects. Strictly, `printf("%d%d", ++i, i++)` changes `i` twice without a sequence point, so it is *undefined behaviour* and other compilers can print something else (Clang prints `5 5 6`).
+   **সঠিক উত্তর: (c) 6 4 6।** পরীক্ষায় ধরা হয় `printf`-এর মানগুলো **ডান দিক থেকে** হিসাব হয়। তাই আগে `i++` দেয় 4, পরে `++i` দেয় 6, আর শেষ `printf` ছাপে 6।
 
-   **How GCC produces 6 4 6**
+   **আগে বেসিকটা বুঝি**
 
-   GCC usually evaluates function arguments from **right to left**:
+   - `i++`: **পুরোনো** মান দেয়, তারপর `i` 1 বাড়ে।
+   - `++i`: আগে `i` 1 বাড়ে, তারপর **নতুন** মান দেয়।
+   - **Argument**: function-এর bracket-এর ভেতরে comma দিয়ে দেওয়া মান। প্রথম `printf`-এ format-এর পরে দুটি argument: `++i` আর `i++`।
 
-   - Step 1: The right argument `i++` is evaluated first. *Post-increment* gives the old value **4**, then `i` becomes 5.
-   - Step 2: The left argument `++i` makes `i` 6. GCC passes the final value of `i`, which is **6**.
-   - Step 3: The first `printf` prints `64`.
-   - Step 4: `printf("%d ", i++);` prints the current value **6** (then `i` becomes 7).
+   ছাপা হয় বাম থেকে ডানে, কিন্তু argument-গুলোর **হিসাব** কোন দিক থেকে শুরু হবে, C তা ঠিক করে দেয়নি। অনেক compiler (যেমন প্রচলিত x86 GCC) ডান দিক থেকে শুরু করে। এই ধরনের MCQ সেই নিয়মেই বানানো।
 
-   So the screen shows `646`, written in the option as `6 4 6`.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong**
+   | ধাপ | কী হিসাব হলো | যে মান পাওয়া গেল | এরপর i |
+   |---|---|---|---|
+   | ধাপ ১ | ডানের `i++` | 4 (পুরোনো মান) | 5 |
+   | ধাপ ২ | বামের `++i` | 6 (নতুন মান) | 6 |
+   | ধাপ ৩ | প্রথম `printf` ছাপে | `64` | 6 |
+   | ধাপ ৪ | দ্বিতীয় `printf`, `i++` | 6 (পুরোনো মান) | 7 |
 
-   - a) `5 4 6` assumes `++i` passes 5, but GCC uses the final value of `i` (6).
-   - b) `5 7 8` does not follow from any evaluation order.
-   - d) `4 5 7` treats `++i` like a post-increment.
+   ধাপ ৩-এ বামের `%d` পায় `++i` = 6, ডানের `%d` পায় `i++` = 4। `"%d%d"`-তে space নেই, তাই পর্দায় আসলে `646` দেখা যায়। অপশনে ফাঁক দিয়ে লেখা: **6 4 6**।
 
-   **Remember for the exam**
+   তবে একই `printf`-এ `i` দুইবার বদলেছে, তাই C-এর নিয়মে এটি **undefined behaviour**। অন্য compiler ভিন্ন output দিতে পারে।
 
-   - The C standard does **not** fix the order in which function arguments are evaluated. It is *unspecified*.
-   - The comma between function arguments is **not** the comma operator and is **not** a sequence point.
-   - Modifying the same variable twice inside one call, like `printf("%d %d", i++, i++)`, is undefined behaviour; output depends on the compiler.
-   - In exam MCQs of this type, the expected answer is the GCC (right-to-left) result.
-   - Safe way: do the increments in separate statements before printing.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 5 4 6: `++i`-কে 5 ধরা হয়েছে, মানে ডানের `i++`-এ `i` যে আগেই 5 হয়ে গেছে তা বাদ পড়েছে।
+   - (b) 5 7 8: `i` 4 থেকে শুরু হয়ে এই মানগুলো কোনো ক্রমেই আসে না।
+   - (d) 4 5 7: `++i` কখনো পুরোনো মান 4 দিতে পারে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - এমন MCQ-তে নিয়ম: **হিসাব ডান থেকে বামে, ছাপা বাম থেকে ডানে**।
+   - C standard-এ argument-এর হিসাবের ক্রম **unspecified** (ঠিক করা নেই)।
+   - Argument-এর মাঝের comma আর comma operator এক নয়। Argument-এর comma **sequence point** নয়।
+   - `printf("%d %d", i++, i++)`-ও undefined behaviour। নিরাপদ উপায়: আগে আলাদা লাইনে বাড়ান, পরে ছাপুন।
 
    </blockquote>
    </details>
@@ -1754,31 +2084,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) 4.** On today's normal 32-bit and 64-bit compilers (GCC, Clang, MSVC) an `int` takes 4 bytes, so `sizeof(int)` is 4.
+   **সঠিক উত্তর: (b) 4।** আজকের সাধারণ 32-bit ও 64-bit compiler-এ একটি `int` 4 byte জায়গা নেয়, আর `sizeof` সেই byte-এর সংখ্যাই বলে।
 
-   `sizeof` is a compile-time *operator* (not a function) that gives the number of bytes a type or variable uses in memory. Its result type is `size_t`, an unsigned integer type. The C standard only says an `int` must be **at least 16 bits** (2 bytes); the exact size depends on the compiler and machine. Old 16-bit compilers like Turbo C gave 2, but the standard exam answer for a modern system is 4. (Tested on a 64-bit machine: it prints 4.)
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   - **Byte**: memory মাপার একক। 1 byte = 8 bit।
+   - **`int`**: পূর্ণসংখ্যা রাখার type।
+   - **`sizeof`**: একটি operator, যা বলে কোনো type বা variable কত byte জায়গা নেয়।
 
-   - a) 2 is the size on old 16-bit compilers such as Turbo C, not on modern systems.
-   - c) 1 is the size of `char`, which is always exactly 1 byte by definition.
-   - d) 8 is the usual size of `double`, `long long`, or a pointer on a 64-bit system.
+   C standard `int`-এর একটিই নির্দিষ্ট size বেঁধে দেয়নি। শুধু বলেছে, **কমপক্ষে 16 bit (2 byte)** হতে হবে। আসল size ঠিক করে compiler আর machine:
 
-   **Remember for the exam** (typical 64-bit Linux, GCC)
+   - পুরোনো 16-bit compiler (যেমন Turbo C): 2 byte
+   - এখনকার compiler (GCC, Clang, MSVC): **4 byte**
 
-   | Type | Size (bytes) | Format |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: `sizeof(int)` = এখনকার compiler-এ 4।
+   - ধাপ ২: `printf` সেই সংখ্যাটি ছাপে: **4**।
+
+   প্রশ্নে "16-bit" বা "Turbo C" লেখা থাকলে উত্তর হতো 2। কিছু লেখা না থাকলে 4 ধরুন।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 2 হলো পুরোনো 16-bit compiler-এ `int`-এর size, আর এখনকার `short`-এর size।
+   - (c) 1 হলো `char`-এর size।
+   - (d) 8 হলো `double`, `long long` আর 64-bit machine-এ pointer-এর size।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Type | Size (byte) | Format |
    |---|---|---|
    | `char` | 1 | `%c` |
    | `short` | 2 | `%hd` |
    | `int` | 4 | `%d` |
-   | `long` | 8 (4 on Windows) | `%ld` |
+   | `long` | 8 (64-bit Linux), 4 (Windows) | `%ld` |
    | `long long` | 8 | `%lld` |
    | `float` | 4 | `%f` |
-   | `double` | 8 | `%lf` / `%f` |
-   | pointer | 8 (4 on 32-bit) | `%p` |
+   | `double` | 8 | `%f` (`scanf`-এ `%lf`) |
+   | pointer | 8 (64-bit), 4 (32-bit) | `%p` |
 
-   - `sizeof(char)` is always 1.
-   - The proper format for printing `sizeof` is `%zu`, because it returns `size_t`.
+   - `sizeof(char)` সব compiler-এই 1।
+   - `sizeof`-এর ফলের type `size_t`, তাই ছাপার সঠিক চিহ্ন `%zu`।
 
    </blockquote>
    </details>
@@ -1795,22 +2141,49 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) `for(int x=10; k<=5; x/9)`.** The condition uses a variable `k` that was never declared, so the compiler stops with an error ("use of undeclared identifier `k`").
+   **সঠিক উত্তর: (a) for(int x=10; k<=5; x/9)।** এখানে তৈরি করা হয়েছে `x`, কিন্তু শর্তে ব্যবহার হয়েছে `k`, যাকে কোথাও তৈরি করা হয়নি। তাই compiler error দেয়।
 
-   A `for` loop has three parts separated by semicolons: `for (initialization; condition; update)`. Each part must be a valid expression made of declared variables. In option (a), `k` does not exist, so the line cannot compile. (Its update `x/9` is also useless, because it computes a value and throws it away, but that alone is legal.)
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are valid**
+   `for` loop-এর গঠন:
 
-   - b) `for(int x=10; x>=2; --x)` counts down 10, 9, …, 2 and stops. Normal loop.
-   - c) `for(int x=10; x>=200; x=3*x)` is valid. The condition `10 >= 200` is false at the start, so the body runs **zero** times, but a loop that never runs is still a correct statement.
-   - d) `for(int x=10; x>=0; x+=2)` is valid syntax. `x` keeps growing (10, 12, 14, …), so the condition stays true and the loop is (practically) infinite, but it compiles.
+   ```c
+   for (শুরু; শর্ত; বদল)
+   ```
 
-   **Remember for the exam**
+   - **শুরু**: একবার চলে, যেমন `int x=10`।
+   - **শর্ত**: প্রতি পাকের আগে দেখা হয়। সত্য হলে loop চলে।
+   - **বদল**: প্রতি পাকের শেষে চলে, যেমন `--x`।
 
-   - All three parts of `for` are optional: `for(;;)` is a legal infinite loop.
-   - The two semicolons inside `for( ; ; )` are compulsory.
-   - Declaring a variable inside `for(int x = ...)` is allowed from C99 onward; such `x` is visible only inside the loop.
-   - "Invalid" in such MCQs means a compile error (undeclared variable, missing semicolon), not a loop that runs zero times or forever.
+   C-তে যেকোনো variable ব্যবহারের **আগে তাকে declare করতে হয়**, মানে type আর নাম জানাতে হয় (`int k;`)।
+
+   আরেকটি কথা: "invalid" মানে compiler যা মানবে না। কোনো loop একবারও না চললে বা কখনো না থামলেও লেখা হিসেবে সেটি valid।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রতিটি অপশনে দেখি: সব variable declare করা আছে কি না।
+
+   | অপশন | declare করা | ব্যবহার করা | কী হয় |
+   |---|---|---|---|
+   | (a) | `x` | `x`, **`k`** | compile error |
+   | (b) | `x` | `x` | 10 থেকে 2 পর্যন্ত, 9 বার চলে |
+   | (c) | `x` | `x` | 0 বার চলে |
+   | (d) | `x` | `x` | চলতেই থাকে |
+
+   তাই invalid হলো **(a)**। এর `x/9` অংশও অর্থহীন, কারণ ভাগফল কোথাও রাখা হয় না, `x` বদলায় না। তবে শুধু এটুকুর জন্য error হতো না।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) `--x` দিয়ে 10, 9, ..., 2 হয়ে থামে। একদম স্বাভাবিক loop।
+   - (c) শুরুতেই `10>=200` মিথ্যা, তাই একবারও চলে না। কিন্তু লেখা বৈধ।
+   - (d) `x` 10, 12, 14 করে বাড়ে, `x>=0` সত্যই থাকে, তাই কার্যত infinite loop। এটিও compile হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `for`-এর তিনটি অংশই খালি রাখা যায়, কিন্তু দুটি `;` লাগবেই: `for(;;)` একটি বৈধ infinite loop।
+   - `for(int x = ...)` লেখা যায় C99 থেকে, আর সেই `x` শুধু loop-এর ভেতরেই চেনা যায়।
+   - Declare না করা variable ব্যবহার করলে compile error, run-time error নয়।
+   - `x/9` `x`-কে বদলায় না, বদলাতে লিখতে হয় `x = x/9` বা `x /= 9`।
 
    </blockquote>
    </details>
@@ -1837,33 +2210,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) `1-`.** A `do-while` loop runs its body once **before** it checks the condition, so `1-` is printed once; then `i <= 0` is false and the loop ends.
+   **সঠিক উত্তর: (b) 1-।** `do-while` loop শর্ত দেখার **আগেই** কাজটি একবার করে ফেলে। তাই `1-` একবার ছাপা হয়, এরপর শর্ত মিথ্যা দেখে থেমে যায়।
 
-   **Trace**
+   **আগে বেসিকটা বুঝি**
 
-   - `i = 1`.
-   - The body runs: `printf("%d-", i++)` prints `1-`. Because `i++` is a *post-increment*, it prints the old value 1, then `i` becomes 2.
-   - Condition check: `2 <= 0` is false, so the loop stops.
-   - Output: `1-` (tested: it prints `1-`).
+   - `do { ... } while(শর্ত);`: আগে ভেতরের কাজ করো, **পরে** শর্ত দেখো। শর্ত সত্য হলে আবার করো।
+   - `while(শর্ত) { ... }`: উল্টো, **আগে** শর্ত দেখো, সত্য হলে তবেই কাজ করো।
 
-   ![Flowchart of a do-while loop: the loop body executes first, then the condition is tested; if true it goes back to the body, if false the loop ends](images/c-programming-do-while-loop-flowchart.png)
-   *Figure: do-while loop flowchart — the body runs before the test. Source: GeeksforGeeks.*
+   `do-while` হলো আগে খাবার, পরে "আর নেবেন?" প্রশ্ন। তাই একবার খাওয়া হবেই।
 
-   **Why the other options are wrong**
+   - `i++`: পুরোনো মান দেয়, তারপর `i` 1 বাড়ায়।
+   - `"%d-"`: সংখ্যাটি ছেপে তার পাশে একটি `-` ছাপে।
 
-   - a) `1-2-` would need the condition to be true after the first pass, but `2 <= 0` is false.
-   - c) "No output" is what a plain `while (i <= 0)` loop would give, because it tests first. `do-while` always runs at least once.
-   - d) There is no infinite loop: `i` only grows, and the condition is already false after the first pass.
+   ![do-while loop-এর flowchart: আগে body চলে, তারপর শর্ত দেখা হয়](images/c-programming-do-while-loop-flowchart.png)
+   *দেখুন, শর্তের ঘরটি body-র নিচে, মানে পরে আসে। Source: GeeksforGeeks.*
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Loop | Type | Minimum runs |
+   - ধাপ ১: `i = 1`।
+   - ধাপ ২: শর্ত না দেখেই ভেতরে ঢোকে। `printf("%d-",i++)` পুরোনো মান দিয়ে ছাপে `1-`, তারপর `i` = 2।
+   - ধাপ ৩: এবার শর্ত: `2<=0` মিথ্যা। Loop শেষ।
+
+   মোট output: **1-**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 1-2- হতো প্রথম পাকের পর শর্ত সত্য হলে, কিন্তু `2<=0` মিথ্যা।
+   - (c) No output হতো `while(i<=0)` দিয়ে লিখলে, কারণ শুরুতেই `1<=0` মিথ্যা।
+   - (d) Infinite loop নয়, কারণ শর্ত প্রথমবারেই মিথ্যা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Loop | শর্ত কখন দেখে | কমপক্ষে কতবার চলে |
    |---|---|---|
-   | `for` | entry-controlled (test first) | 0 |
-   | `while` | entry-controlled (test first) | 0 |
-   | `do-while` | exit-controlled (test last) | 1 |
+   | `for` | আগে (entry-controlled) | 0 |
+   | `while` | আগে (entry-controlled) | 0 |
+   | `do-while` | পরে (exit-controlled) | **1** |
 
-   - `do { ... } while (cond);` needs a semicolon after the `while( )`.
+   - `do-while`-এর শেষে `while(শর্ত)`-এর পরে `;` দিতেই হয়।
+   - Menu দেখানোর মতো কাজ, যা অন্তত একবার করতেই হবে, তাতে `do-while` মানায়।
 
    </blockquote>
    </details>
@@ -1886,27 +2271,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) No output (output screen will be empty).** The program is valid C, but `main` only returns 0 and never prints anything.
+   **সঠিক উত্তর: (c) No output (Output screen will be empty)।** Program-টি ঠিকঠাক চলে, কিন্তু এতে কিছু ছাপার কোনো নির্দেশ নেই, তাই পর্দা খালি থাকে।
 
-   **What happens**
+   **আগে বেসিকটা বুঝি**
 
-   - `#include<stdio.h>` is fine even though nothing from it is used.
-   - `int main() { return 0; }` is the smallest complete C program. It compiles without errors.
-   - When it runs, `main` immediately returns `0` to the operating system. A return value of 0 means "the program finished successfully". Returning a value is **not** printing it, so nothing appears on the screen.
+   - `#include<stdio.h>`: `printf`, `scanf`-এর মতো function-এর পরিচয় যোগ করে। যোগ করেও ব্যবহার না করলে সমস্যা নেই।
+   - `int main() { ... }`: প্রতিটি C program চলা শুরু করে `main` থেকে।
+   - `return 0;`: `main` শেষ হয় এবং operating system-কে 0 পাঠায়, যার মানে "সব ঠিকঠাক শেষ হয়েছে"।
 
-   **Why the other options are wrong**
+   এখানে মূল কথা: **return করা আর ছাপা এক জিনিস নয়**। `return 0;`-এর 0 যায় operating system-এর কাছে, পর্দায় নয়। পর্দায় লিখতে `printf`, `puts` বা `putchar` লাগে।
 
-   - a) Garbage output appears only when you print something uninitialised (for example `printf("%d", x);` with `x` not set). Here nothing is printed.
-   - b) There is no compile error: the syntax is complete and correct.
-   - d) There is no run-time error: no division by zero, no invalid memory access, nothing that can fail.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: Compile হবে কি? হ্যাঁ, লেখায় কোনো ভুল নেই। এটি একটি ছোট কিন্তু সম্পূর্ণ C program।
+   - ধাপ ২: চললে কী হয়? `main` শুরু হয়েই 0 পাঠিয়ে শেষ।
+   - ধাপ ৩: ছাপার লাইন আছে? নেই। তাই **No output**।
 
-   - Every C program starts executing at `main()`.
-   - `return 0;` (or `exit(0)`, `EXIT_SUCCESS`) means success; a non-zero value usually means failure.
-   - From C99, if `main` reaches its closing `}` without `return`, it returns 0 automatically.
-   - Standard forms: `int main(void)` and `int main(int argc, char *argv[])`. `void main()` is not standard C.
-   - Output only happens through functions like `printf`, `puts`, `putchar`.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Garbage output আসতে পারে মান না দেওয়া variable **ছাপলে**। এখানে variable-ও নেই, ছাপাও নেই।
+   - (b) Compile error নয়, কারণ `;`, bracket, `main` সব ঠিক আছে।
+   - (d) Run-time error হয় চলার সময় অসম্ভব কাজ করলে, যেমন 0 দিয়ে ভাগ। এখানে তেমন কোনো কাজই নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `main` থেকে 0 ফেরত (`return 0;` বা `EXIT_SUCCESS`) মানে সফল, 0 ছাড়া অন্য মান সাধারণত ব্যর্থতা বোঝায়।
+   - C99 থেকে `main`-এ `return` না লিখলেও শেষের `}`-এ পৌঁছালে নিজে থেকে 0 ফেরত যায়।
+   - `main`-এর standard রূপ দুটি: `int main(void)` আর `int main(int argc, char *argv[])`। `void main()` standard নয়।
+   - `return 0;`-এর জায়গায় `printf("%d", 0);` থাকলে তবেই পর্দায় 0 দেখা যেত।
 
    </blockquote>
    </details>
@@ -1923,32 +2315,48 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Run-time error.** An error that appears only while the program is executing (after it has compiled successfully) is a *run-time error*.
+   **সঠিক উত্তর: (C) Run-time error।** Program চলার সময়কে বলে run time, আর ঠিক তখনই যে error দেখা দেয় সেটিই run-time error।
 
-   A program goes through two big phases: first it is **compiled and linked** into an executable, then the executable is **run**. Some mistakes cannot be seen by the compiler, because they depend on values that exist only while the program runs. For example:
+   **আগে বেসিকটা বুঝি**
+
+   একটি C program তিনটি পর্যায় পার হয়:
+
+   - (১) **Compile**: compiler আমাদের code পড়ে, নিয়ম মিলিয়ে দেখে, computer-এর ভাষায় বদলায়।
+   - (২) **Link**: linker আলাদা টুকরো আর library-র function জোড়া দিয়ে চালানোর মতো file (executable) বানায়।
+   - (৩) **Run (execute)**: সেই file চালানো হয়।
+
+   প্রশ্নের "being execute" মানে তৃতীয় পর্যায় (ছাপায় "executed" হবে)।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   Compiler সব ভুল আগে থেকে ধরতে পারে না কেন? কারণ কিছু ভুল নির্ভর করে **চলার সময়ের মানের** ওপর। যেমন:
 
    ```c
-   int n = 0;
-   int x = 10 / n;   /* compiles fine, but crashes when executed: division by zero */
+   int n;
+   scanf("%d", &n);
+   int x = 10 / n;
    ```
 
-   Other common run-time errors are accessing an array out of bounds, dereferencing a `NULL` pointer (segmentation fault), and running out of memory.
+   লেখার নিয়ম ঠিক, তাই compile হয়। ব্যবহারকারী 2 দিলে ভালোই চলে। কিন্তু 0 দিলে 10-কে 0 দিয়ে ভাগ করতে হয়, যা সম্ভব নয়, তাই program সাধারণত মাঝপথে বন্ধ হয়ে যায়। Error ধরা পড়ল চলার সময়, তাই এটি **Run-time error**।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - A) A *syntax error* (missing `;`, unbalanced braces) is caught by the compiler **before** execution.
-   - B) A *semantic error* (for example `a + b = c;`, or using a variable of the wrong type) is also reported at compile time; the grammar is fine but the meaning is invalid.
-   - D) A *linker error* (for example `undefined reference to 'main'`) happens while building the executable, before it can run.
+   - (A) Syntax error: লেখার নিয়ম ভাঙা, যেমন `;` বাদ দেওয়া। Compile-এর সময়ই ধরা পড়ে।
+   - (B) Semantic error: লেখা গোছানো, কিন্তু অর্থ হয় না, যেমন `a + b = c;`। এটিও compiler ধরে।
+   - (D) Linker error: জোড়া দেওয়ার সময় কোনো function না পেলে হয়, যেমন `main()`-এর বদলে `Main()` লিখলে। তখনও program চলা শুরু হয়নি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Error | Detected by / when | Typical example |
+   | Error | কখন | উদাহরণ |
    |---|---|---|
-   | Syntax | compiler, compile time | missing semicolon |
-   | Semantic | compiler, compile time | `a + b = c;` |
-   | Linker | linker, link time | `Main()` instead of `main()` |
-   | Run-time | during execution | divide by zero, segmentation fault |
-   | Logical | not detected; wrong output | wrong formula, `=` vs `==` |
+   | Syntax | compile-এর সময় | `;` নেই |
+   | Semantic | compile-এর সময় | `a + b = c;` |
+   | Linker | link করার সময় | `Main()` |
+   | Run-time | চলার সময় | 0 দিয়ে ভাগ, segmentation fault |
+   | Logical | error দেখায় না, ফল ভুল | ভুল সূত্র, `==`-এর জায়গায় `=` |
+
+   - **Segmentation fault**: যে memory ব্যবহারের অনুমতি নেই সেখানে গেলে হয়, যেমন `NULL` pointer-এর মান পড়তে গেলে।
+   - প্রশ্নে "wrong output but no error message" থাকলে উত্তর logical error।
 
    </blockquote>
    </details>
@@ -1972,35 +2380,48 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) d.** The `%c` format prints the character whose ASCII code equals the given number, and ASCII code 100 is the small letter `d`.
+   **সঠিক উত্তর: (C) d।** `%c` সংখ্যাটিকে অক্ষরের নম্বর হিসেবে পড়ে, আর 100 নম্বর অক্ষর হলো ছোট হাতের `d`।
 
-   In C a character is stored as a small integer, its *ASCII code* (ASCII is the American Standard Code for Information Interchange, a table that gives each character a number from 0 to 127). So `printf("%c", 100)` does not print the digits 1, 0, 0; it looks up code 100 and prints that character.
+   **আগে বেসিকটা বুঝি**
 
-   Quick way to find it: `'a'` is 97, so 98 is `b`, 99 is `c`, and **100 is `d`**. (Tested: the program prints `d`.)
+   Computer-এর memory-তে অক্ষর থাকে না, থাকে সংখ্যা। কোন সংখ্যা কোন অক্ষর, তার একটি ঠিক করা তালিকা আছে, নাম **ASCII** (American Standard Code for Information Interchange)। স্কুলের রোল নম্বরের মতো: রোল 97 হলো `a`, 98 হলো `b`।
 
-   ![ASCII table showing decimal, hexadecimal and character columns for codes 0 to 127; decimal 100 is the letter d](images/c-programming-ascii-table.png)
-   *Figure: ASCII table — decimal 100 is 'd'. Source: Wikimedia Commons.*
+   `printf`-এ `%` দিয়ে শুরু চিহ্ন (**format specifier**) বলে দেয় সংখ্যাটি কীভাবে দেখাতে হবে:
 
-   **Why the other options are wrong**
+   - `%d`: সংখ্যা হিসেবে দেখাও
+   - `%c`: এই নম্বরের **অক্ষরটি** দেখাও (c = character)
 
-   - A) `100` would be printed by `%d`, not `%c`.
-   - B) C never converts numbers into English words.
-   - D) `0` has no connection; the character for code 0 is the invisible null character, and the digit `'0'` has code 48.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: `printf("%c", 100)`-এ চিহ্ন `%c`, তাই 100 নম্বর অক্ষর খুঁজতে হবে।
+   - ধাপ ২: মনে রাখুন `'a'` = 97। এবার গুনুন:
 
-   | Character | ASCII code |
+   | নম্বর | 97 | 98 | 99 | 100 |
+   |---|---|---|---|---|
+   | অক্ষর | a | b | c | **d** |
+
+   - ধাপ ৩: ছাপে **d**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) 100 ছাপত `%d` থাকলে।
+   - (B) one hundred: `printf` কখনো সংখ্যাকে কথায় লেখে না।
+   - (D) 0: অক্ষর `'0'`-এর নম্বর 48, 100 নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | অক্ষর | ASCII code |
    |---|---|
-   | `'0'` … `'9'` | 48 … 57 |
-   | `'A'` … `'Z'` | 65 … 90 |
-   | `'a'` … `'z'` | 97 … 122 |
+   | `'0'` থেকে `'9'` | 48 থেকে 57 |
+   | `'A'` থেকে `'Z'` | 65 থেকে 90 |
+   | `'a'` থেকে `'z'` | 97 থেকে 122 |
    | space | 32 |
-   | `'\0'` (null) | 0 |
    | newline `'\n'` | 10 |
+   | null `'\0'` | 0 |
 
-   - Small letter = capital letter + 32 (`'a' - 'A' == 32`).
-   - `printf("%d", 'A')` prints `65`; `printf("%c", 65)` prints `A`.
-   - Standard ASCII is 7-bit (128 characters); extended ASCII is 8-bit (256).
+   - ছোট হাতের অক্ষর = বড় হাতের অক্ষর + 32।
+   - উল্টোটাও আসে: `printf("%d", 'A')` ছাপে 65, `printf("%c", 65)` ছাপে A।
+   - Standard ASCII 7 bit-এর, মোট 128টি code (0 থেকে 127)। Extended ASCII 8 bit-এর, 256টি।
 
    </blockquote>
    </details>
@@ -2022,34 +2443,53 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 1.** `number` is 4, which is not less than 0 and not equal to 0, so the nested conditional operator gives `1`, and the program prints `x=1`.
+   **সঠিক উত্তর: (a) 1।** `number`-এর মান 4, এটি 0-এর চেয়ে ছোট নয়, আবার 0-ও নয়, তাই শেষের মান 1 পাওয়া যায়।
 
-   The *conditional operator* `?:` (ternary operator) works like a small if-else: `condition ? value_if_true : value_if_false`. It is *right-associative*, so a chain is grouped from the right:
+   **আগে বেসিকটা বুঝি**
+
+   Code-এর `? :` চিহ্ন দুটি মিলে একটি operator, নাম **conditional operator**। এটি এক লাইনে লেখা ছোট `if-else`:
+
+   `শর্ত ? শর্ত সত্য হলে এই মান : শর্ত মিথ্যা হলে এই মান`
+
+   যেমন `(5 > 3) ? 10 : 20`-এর মান 10, কারণ 5 > 3 সত্য।
+
+   প্রশ্নে একটির ভেতরে আরেকটি `?:` আছে। প্রথমটির "মিথ্যা হলে" অংশেই দ্বিতীয়টি বসে আছে। Bracket দিয়ে লিখলে পরিষ্কার হয়:
 
    ```c
-   (number < 0) ? -1 : ((number == 0) ? 0 : 1)
+   (number < 0) ? -1 : ( (number == 0) ? 0 : 1 )
    ```
 
-   **Trace with `number = 4`**
+   সাধারণ `if-else`-এ লিখলে একই কথা দাঁড়ায়:
 
-   - `number < 0` → `4 < 0` is false, so go to the part after the first `:`.
-   - `number == 0` → `4 == 0` is false, so take the last value, `1`.
-   - `printf("x=%d", 1)` prints `x=1` (tested).
+   ```c
+   if (number < 0)       মান -1
+   else if (number == 0) মান 0
+   else                  মান 1
+   ```
 
-   This expression is a classic "sign" function: it gives -1 for negative numbers, 0 for zero, and 1 for positive numbers.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong**
+   | ধাপ | কী পরীক্ষা হচ্ছে | ফল | এরপর কোথায় যাবে |
+   |---|---|---|---|
+   | ধাপ ১ | `4 < 0` | মিথ্যা | প্রথম `:`-এর পরের অংশে |
+   | ধাপ ২ | `4 == 0` | মিথ্যা | দ্বিতীয় `:`-এর পরের অংশে |
+   | ধাপ ৩ | আর কোনো শর্ত নেই | মান **1** | `printf`-এ |
 
-   - (b) -1 is returned only when `number` is negative.
-   - (c) 0 is returned only when `number` is exactly 0.
-   - (d) "None" is wrong because the expression clearly gives 1.
+   `printf("x=%d", 1)` লেখার `%d`-এর জায়গায় 1 বসায়, তাই পর্দায় আসে `x=1`।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - `?:` is the only *ternary* operator in C (it takes three operands).
-   - Only one of the two result expressions is evaluated.
-   - Precedence: `?:` is lower than relational and logical operators, but higher than assignment `=` and the comma operator.
-   - `max = (a > b) ? a : b;` is the usual way to find the bigger of two numbers.
+   - (b) -1 আসত `number` ঋণাত্মক হলে, যেমন -7।
+   - (c) 0 আসত `number` ঠিক 0 হলে।
+   - (d) None নয়, কারণ যেকোনো `number`-এর জন্য এই expression থেকে একটি মান বের হবেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `?:` হলো C-এর একমাত্র **ternary** operator, মানে এর তিনটি operand লাগে।
+   - দুই মানের মধ্যে শুধু একটিই হিসাব করা হয়, অন্যটি ছোঁয়াই হয় না।
+   - একাধিক `?:` থাকলে ডান দিক থেকে জোড়া বাঁধে (right-to-left associativity)।
+   - Precedence: `?:` আসে `=`-এর আগে, কিন্তু `<`, `==`, `&&`-এর পরে।
+   - দুটির বড়টি বের করা: `max = (a > b) ? a : b;`
 
    </blockquote>
    </details>
@@ -2073,25 +2513,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d. Compiler Error.** `i` is declared `const`, which makes it read-only, so `i++` (which tries to change it) is rejected by the compiler.
+   **সঠিক উত্তর: (d) Compiler Error।** `i`-কে `const` বলা হয়েছে, মানে এর মান বদলানো নিষেধ, অথচ `i++` সেটাই বদলাতে চায়।
 
-   The *`const` qualifier* tells the compiler that a variable's value must never change after it is initialised. Any statement that tries to modify it, such as `i = 6;`, `i++`, `++i` or `i += 1`, is a compile-time error. GCC reports "increment of read-only variable 'i'"; Clang reports "cannot assign to variable 'i' with const-qualified type 'const int'" (tested). Because the program does not compile, it produces no output at all.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   `const int i=5;` লাইনটি ভেঙে দেখি:
 
-   - a. 5 would be printed only if the `i++` line were removed.
-   - b. 6 would be printed only if `i` were an ordinary (non-const) `int`.
-   - c. 0 has no basis; nothing sets `i` to 0.
+   - `int` = `i`-তে পূর্ণসংখ্যা থাকবে।
+   - `=5` = শুরুর মান 5।
+   - `const` = এই variable **read-only**। শুধু পড়া যাবে, নতুন মান লেখা যাবে না।
 
-   (`void main()` is not standard C, but many compilers accept it with a warning; the real error here is `i++`.)
+   আর `i++` মানে `i = i + 1`। অর্থাৎ `i` পড়ো, 1 যোগ করো, তারপর ফল আবার `i`-তে **লেখো**। এই লেখার কাজেই সমস্যা।
 
-   **Remember for the exam**
+   **Compiler** হলো যে program আমাদের C code-কে চালানোর উপযোগী file বানিয়ে দেয়। চালানোর আগেই সে code পরীক্ষা করে। নিয়ম ভাঙা পেলে error দেখিয়ে থেমে যায়, এটিই **compile error**।
 
-   - A `const` variable must be given its value when declared: `const int i = 5;`.
-   - `const int *p` → the value pointed to cannot change through `p`; `p` itself can move.
-   - `int *const p` → the pointer cannot change; the value it points to can.
-   - `const int *const p` → neither can change.
-   - `#define PI 3.14` is replaced by the preprocessor and has no type; `const float PI = 3.14;` has a type and obeys scope rules.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: `const int i=5;` ঠিক আছে। `i`-এর মান 5, আর এটি read-only হয়ে গেল।
+   - ধাপ ২: `i++;` read-only জিনিসে লিখতে চায়। Compiler এখানে error দেয়: "increment of read-only variable 'i'"।
+   - ধাপ ৩: Program তৈরিই হয় না, তাই `printf` চলার সুযোগ নেই, কোনো output-ও নেই।
+
+   (`void main()` standard নয়, standard হলো `int main()`। অনেক compiler এটি মেনে নেয়। এখানে আসল error `i++`-এর জন্য।)
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 5 ছাপা হতো `i++` লাইনটি না থাকলে।
+   - (b) 6 ছাপা হতো `const` শব্দটি না থাকলে।
+   - (c) 0 আসার কোনো কারণই code-এ নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `const` variable-এ মান দিতে হয় declare করার সময়েই। পরে `i = 6`, `i++`, `i += 1` সবই compile error।
+   - `const int *p`: `p` দিয়ে মান বদলানো যায় না, কিন্তু `p`-কে অন্য ঠিকানায় নেওয়া যায়।
+   - `int *const p`: `p`-কে অন্য ঠিকানায় নেওয়া যায় না, কিন্তু মান বদলানো যায়।
+   - `const int *const p`: দুটির কোনোটিই বদলানো যায় না।
+   - `#define PI 3.14`-এর কোনো type নেই, শুধু লেখা বদলে দেয়। `const float PI = 3.14;`-এর type আছে।
 
    </blockquote>
    </details>
@@ -2118,24 +2574,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Compile error.** `i` is a `const int`, so the statement `i++` tries to change a read-only variable and the compiler refuses to build the program.
+   **সঠিক উত্তর: (d) Compile error।** `const` দেওয়া variable-এর মান `i++` দিয়ে বাড়ানো যায় না, তাই code-টি compile-ই হয় না।
 
-   `const` means "this value may not be modified after initialisation". The increment operator `++` both reads and **writes** its operand, so using it on a `const` variable is an error caught at compile time (GCC: "increment of read-only variable 'i'"). Since nothing is compiled, nothing is printed.
+   **আগে বেসিকটা বুঝি**
 
-   This version also has `return 0;` inside `void main()`. A `void` function must not return a value, so that line is a second problem (a warning or error depending on the compiler). Either way, the answer stays "compile error".
+   Variable-কে একটি বাক্স ভাবুন। সাধারণ `int i = 5;` হলো খোলা বাক্স, যখন খুশি নতুন মান রাখা যায়। `const int i = 5;` হলো ভেতরে 5 রেখে তালা মারা কাচের বাক্স। মানটি দেখা যায়, বদলানো যায় না।
 
-   **Why the other options are wrong**
+   - `i` পড়া, যেমন `printf("%d", i)`: চলবে।
+   - `i`-তে লেখা, যেমন `i = 6`, `i++`, `i += 2`: চলবে না।
 
-   - (a) 5 assumes the `i++` line is silently ignored; C does not ignore it.
-   - (b) 6 would be correct only if `const` were removed.
-   - (c) 0 has no source in the code.
+   `i++` দেখতে ছোট, কিন্তু কাজে এটি `i = i + 1`। তাই এটিও লেখার মধ্যেই পড়ে।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - Modifying a `const` variable directly (`i++`, `i = 10`, `i += 2`) is a compile-time error.
-   - A `const` variable must be initialised at declaration.
-   - `void main()` is non-standard; the standard form is `int main(void)` returning an `int`.
-   - A `void` function may use `return;` but not `return value;`.
+   - ধাপ ১: `const int i= 5;` দিয়ে `i` তালাবদ্ধ হলো।
+   - ধাপ ২: `i++;` তালাবদ্ধ বাক্সে নতুন মান রাখতে চায়। Compiler জানায় `i` একটি read-only variable, তাই error।
+   - ধাপ ৩: Error থাকলে চালানোর মতো program তৈরি হয় না। তাই 5 বা 6 কিছুই ছাপা হয় না।
+
+   এই code-এ আরেকটি গোলমাল আছে। `void main()` মানে "এই function কোনো মান ফেরত দেবে না", অথচ শেষে লেখা `return 0;`। Compiler ভেদে এটি warning বা error দেয়। তবে উত্তর ঠিক করতে `i++`-ই যথেষ্ট।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 5 ভাবলে ধরে নেওয়া হয় compiler চুপচাপ `i++` বাদ দিয়ে দেবে। C তা করে না, error দেয়।
+   - (b) 6 হতো `const` না থাকলে।
+   - (c) 0 code-এর কোথাও থেকে আসে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - প্রশ্নে `const` দেখলেই খুঁজুন নিচে কোথাও মান বদলানো হচ্ছে কি না। হলে উত্তর compile error।
+   - এটি **compile time** error, runtime error নয়। Program চলা শুরুই করে না।
+   - `void` function-এ শুধু `return;` লেখা যায়, `return 0;` নয়।
+   - `main`-এর standard রূপ `int main(void)`।
 
    </blockquote>
    </details>
@@ -2158,37 +2627,49 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 5, 6.** `x = y++` uses *post-increment*: `x` receives the old value of `y` (5), and only then is `y` increased to 6. The program prints `5 6`.
+   **সঠিক উত্তর: (a) 5, 6।** `y++` আগে পুরনো মান 5 দিয়ে দেয়, তারপর `y` বেড়ে 6 হয়।
 
-   **Step-by-step**
+   **আগে বেসিকটা বুঝি**
 
-   ```c
-   int x = 0, y = 5;
-   x = y++;               /* x = 5, then y = 6 */
-   printf("%d %d", x, y); /* 5 6 */
-   ```
+   `++` মানে মান 1 বাড়ানো। তবে `++` কোন পাশে আছে তার উপর ফল বদলায়:
 
-   - *Post-increment* `y++`: "use first, then increase".
-   - *Pre-increment* `++y`: "increase first, then use".
-   - So `x` gets 5, `y` becomes 6. (The printed output is `5 6`, which option (a) writes as `5, 6`. Tested.)
+   - `y++` (**post-increment**, `++` পরে): আগে পুরনো মানটি ব্যবহার, পরে বাড়ানো।
+   - `++y` (**pre-increment**, `++` আগে): আগে বাড়ানো, পরে নতুন মানটি ব্যবহার।
 
-   **Why the other options are wrong**
+   `++` যেদিকে, বাড়ানোর কাজটিও সেই সময়ে। পরে লেখা মানে পরে বাড়ে।
 
-   - (b) 6, 6 would be the result of `x = ++y;` (pre-increment).
-   - (c) 6, 15 has no connection to the code.
-   - (d) 5, 5 forgets that `y++` still increases `y` after giving its value.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   `x = y++;` লাইনটি ভেঙে লিখলে দুটি কাজ হয়: `x = y;` তারপর `y = y + 1;`
 
-   | Code (start `y = 5`) | `x` | `y` |
+   | ধাপ | কী ঘটল | `x` | `y` |
+   |---|---|---|---|
+   | ধাপ ১ | `int x = 0, y = 5;` | 0 | 5 |
+   | ধাপ ২ | `y`-এর পুরনো মান `x`-এ গেল | 5 | 5 |
+   | ধাপ ৩ | এবার `y` 1 বাড়ল | 5 | 6 |
+
+   `printf` ছাপে `5 6`। অপশনে মাঝে comma দেওয়া আছে, তবে বোঝানো হয়েছে এটাই।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) 6, 6 হতো `x = ++y;` লিখলে। তখন `y` আগে 6 হয়ে তারপর `x`-এ যেত।
+   - (c) 6, 15-এর সাথে code-এর কোনো সম্পর্ক নেই। কোথাও 15 তৈরি হয় না।
+   - (d) 5, 5 ভাবলে `y`-এর পরে বেড়ে যাওয়াটা বাদ পড়ে যায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   শুরুতে `y = 5` ধরে:
+
+   | Code | `x` | `y` |
    |---|---|---|
    | `x = y++;` | 5 | 6 |
    | `x = ++y;` | 6 | 6 |
    | `x = y--;` | 5 | 4 |
    | `x = --y;` | 4 | 4 |
 
-   - `++` and `--` work only on variables (lvalues): `5++` or `(a+b)++` is a compile error.
-   - Using `y++` and `y` again in the same expression (e.g. `y++ + y`) is undefined behaviour.
+   - `y++;` একা এক লাইনে থাকলে `++y;`-এর সাথে কোনো পার্থক্য নেই।
+   - `++` শুধু variable-এর উপর চলে। `5++` বা `(a+b)++` compile error।
+   - একই expression-এ `y++ + y` লেখা **undefined behaviour**, মানে ফল কী হবে C ঠিক করে দেয়নি।
 
    </blockquote>
    </details>
@@ -2216,35 +2697,48 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 9.** A macro is plain text replacement, so `MULTIPLY(y+x, y+x)` becomes `y+x/y+x`, and with normal precedence that is `2 + (5/2) + 5 = 2 + 2 + 5 = 9`.
+   **সঠিক উত্তর: (c) 9।** Macro আগে হিসাব করে না, শুধু লেখাটা হুবহু বসিয়ে দেয়, তাই bracket ছাড়া হিসাবের ক্রম পাল্টে যায়।
 
-   A *macro* made with `#define` is handled by the *preprocessor*, a step that runs before the real compiler. A *function-like macro* such as `MULTIPLY(a,b)` does **not** calculate its arguments first. It simply copies the argument text in place of `a` and `b`.
+   **আগে বেসিকটা বুঝি**
 
-   **Step-by-step**
+   `#define MULTIPLY(a,b) a/b` একটি **macro**। Macro মানে লেখা বদলানোর নিয়ম: code-এ যেখানে `MULTIPLY(..., ...)` পাবে, সেখানে `a/b` লেখাটা বসাও। কাজটি করে **preprocessor**, compile শুরু হওয়ার আগেই।
+
+   Function আর macro-র পার্থক্য এখানেই:
+
+   - Function আগে `y+x` হিসাব করে 7 বানাত, তারপর 7 নিয়ে ভেতরে যেত।
+   - Macro হিসাব করে না। `a`-র জায়গায় `y+x` অক্ষরগুলোই বসায়।
+
+   (নাম `MULTIPLY` হলেও ভেতরে আছে `/`, মানে ভাগ। এটি একটি ফাঁদ। নাম নয়, ভেতরের লেখা দেখতে হবে।)
+
+   আরেকটি কথা: C-তে int-কে int দিয়ে ভাগ করলে দশমিকের পরের অংশ ফেলে দেওয়া হয়। তাই `5/2` = 2, 2.5 নয়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: `a`-র জায়গায় `y+x`, `b`-র জায়গায়ও `y+x` বসাই:
 
    ```c
-   #define MULTIPLY(a,b) a/b
-   result = MULTIPLY(y+x, y+x);
-   /* after preprocessing: */
-   result = y+x/y+x;
+   MULTIPLY(y+x, y+x)
+   a / b
+   y+x/y+x        /* কোনো bracket যোগ হয়নি */
    ```
 
-   - `/` has higher precedence than `+`, so it is `y + (x/y) + x`.
-   - `x/y = 5/2 = 2` (integer division drops the .5).
-   - `2 + 2 + 5 = 9`. (Tested: prints `9`.)
+   - ধাপ ২: মান বসাই, `x = 5`, `y = 2`: `2 + 5/2 + 5`।
+   - ধাপ ৩: `/`-এর কাজ `+`-এর আগে হয়। তাই মাঝের `5/2` আগে, ফল 2।
+   - ধাপ ৪: 2 + 2 + 5 = **9**।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 1 is what you get if you think of it as `(y+x)/(y+x) = 7/7`. That would need brackets in the macro.
-   - (b) 7 has no matching expansion.
-   - (d) There is no runtime error: there is no division by zero (`y` is 2).
+   - (a) 1 আসে যদি `(y+x)/(y+x)` = 7/7 ভাবেন। Macro-তে bracket নেই, তাই তা হয় না।
+   - (b) 7 শুধু `y+x`-এর মান, পুরো হিসাবের নয়।
+   - (d) Runtime error হয় না। ভাগ হচ্ছে `y` = 2 দিয়ে, 0 দিয়ে নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Safe macro: put brackets around every parameter and the whole body: `#define MULTIPLY(a,b) ((a)/(b))` → gives 1 here.
-   - `#define SQUARE(x) x*x` → `SQUARE(2+3)` = `2+3*2+3` = 11, not 25.
-   - Macros have no type checking and are expanded before compilation.
-   - `SQUARE(i++)` with a macro increments `i` twice; a function would not.
+   - Macro-র প্রশ্নে আগে হাতে লেখাটা বসিয়ে নিন, তারপর হিসাব করুন।
+   - নিরাপদ macro: প্রতিটি parameter-এ এবং পুরোটাতে bracket, যেমন `#define DIV(a,b) ((a)/(b))`।
+   - `#define SQUARE(x) x*x` হলে `SQUARE(2+3)` = `2+3*2+3` = 11, 25 নয়।
+   - `SQUARE(i++)`-এ `i++` দুবার বসে যায়, ফল undefined। Function-এ এই সমস্যা নেই।
+   - Macro কোনো type পরীক্ষা করে না।
 
    </blockquote>
    </details>
@@ -2270,32 +2764,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 2.** `p` points to `arr[2]`, and `p[-1]` means `*(p - 1)`, which is `arr[1]`, whose value is 2.
+   **সঠিক উত্তর: (a) 2।** `p` আছে মান 3-এর ঘরে, আর `p[-1]` মানে তার ঠিক এক ঘর আগেরটি, সেখানে আছে 2।
 
-   **The rule behind it.** In C, the subscript `p[i]` is defined as `*(p + i)`. It works with pointers too, and the index may be negative, as long as the resulting address is still inside the same array. *Pointer arithmetic* moves by whole elements, not bytes: `p - 1` moves back one `int`.
+   **আগে বেসিকটা বুঝি**
 
-   **Trace**
+   - `int arr[5] = {1, 2, 3, 4, 5};` = পাশাপাশি পাঁচটি ঘর। ঘরের নম্বর (**index**) শুরু হয় 0 থেকে, তাই `arr[0]` = 1 আর `arr[4]` = 5।
+   - **Pointer** হলো এমন variable, যা কোনো মান নয়, একটি ঘরের ঠিকানা মনে রাখে। `int *p` তেমন একটি pointer।
+   - Array-এর নাম `arr` একা লিখলে প্রথম ঘরের ঠিকানা বোঝায়। `arr + 2` মানে সেখান থেকে 2 ঘর সামনে, অর্থাৎ `arr[2]`-এর ঠিকানা।
+   - `p[i]` আসলে `*(p + i)`-এর ছোট রূপ: "`p` থেকে `i` ঘর সরে সেই ঘরের মানটা দাও।" `i` ঋণাত্মক হলে পেছনে সরে।
 
-   | Index | 0 | 1 | 2 | 3 | 4 |
-   |---|---|---|---|---|---|
-   | Value | 1 | 2 | 3 | 4 | 5 |
-   | Pointer | | `p - 1` | `p` | `p + 1` | |
+   ![পাঁচ ঘরের array 1 2 3 4 5; p আছে index 2-এর ঘরে, p[-1] তার আগের ঘর index 1, মান 2](images/c-programming-negative-index-pointer-0047.svg)
+   *নীল ঘরে `p`, তার এক ঘর বামে সবুজ ঘরটি `p[-1]`।*
 
-   - `int *p = arr + 2;` → `p` points to `arr[2]` (value 3).
-   - `p[-1]` → `*(p - 1)` → `arr[1]` → **2**. (Tested: prints `2`.)
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong**
+   - ধাপ ১: `p = arr + 2`, তাই `p` আছে `arr[2]`-তে, মান 3।
+   - ধাপ ২: `p[-1]` = `*(p - 1)`, মানে 1 ঘর পেছনে।
+   - ধাপ ৩: index 2 - 1 = 1, আর `arr[1]` = **2**। এটাই output।
 
-   - (b) 3 is `p[0]`, the element `p` points to, not `p[-1]`.
-   - (c) It is **not** undefined behaviour, because `p - 1` is still inside the array (`arr[1]`). It would be undefined only if it went before `arr[0]`, e.g. `arr[-1]`.
-   - (d) Negative subscripts on a pointer are legal syntax, so there is no compilation error.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
+   - (b) 3 হলো `p[0]`, অর্থাৎ `p` যে ঘরে দাঁড়িয়ে আছে।
+   - (c) Undefined behaviour হতো array-এর বাইরে গেলে, যেমন `arr[-1]`। এখানে `arr[1]` array-এর ভেতরেই আছে।
+   - (d) Pointer-এ ঋণাত্মক index লেখা C-তে বৈধ, তাই compile error নেই।
 
-   - `arr[i] == *(arr + i) == *(i + arr) == i[arr]` — all four are the same.
-   - The array name `arr` gives the address of `arr[0]`.
-   - `p + 1` adds `sizeof(*p)` bytes (4 for `int`).
-   - Subtracting two pointers into the same array gives the number of elements between them.
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `arr[i]`, `*(arr + i)`, `*(i + arr)` আর `i[arr]` চারটিই এক জিনিস।
+   - `p + 1` মানে 1 byte নয়, 1 **element** সামনে। `int` 4 byte হলে ঠিকানা 4 বাড়ে।
+   - একই array-এর দুটি pointer বিয়োগ করলে মাঝে কতটি element আছে তা পাওয়া যায়।
+   - ঋণাত্মক index চলবে কি না, তা ঠিক হয় ঘরটি array-এর ভেতরে পড়ে কি না তা দিয়ে।
 
    </blockquote>
    </details>
@@ -2314,35 +2812,51 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: গ) do while.** A `do-while` loop checks its condition **after** running the body, so the body always executes at least once, even when the condition is false from the start.
+   **সঠিক উত্তর: (গ) do while।** এই loop আগে কাজ করে, পরে শর্ত দেখে, তাই অন্তত একবার চলবেই।
 
-   Loops in C are of two kinds:
+   **আগে বেসিকটা বুঝি**
 
-   - *Entry-controlled* loops test the condition **before** the body. If the condition is false at the start, the body runs zero times. `for` and `while` are entry-controlled.
-   - *Exit-controlled* loops test the condition **after** the body. `do-while` is the exit-controlled loop in C, so its body runs at least once.
+   **Loop** মানে একই কাজ বারবার করানোর ব্যবস্থা। প্রতিটি loop-এ দুটি জিনিস থাকে:
+
+   - **Body**: যে কাজটি বারবার হবে (`{ }`-এর ভেতরের লাইনগুলো)।
+   - **Condition**: কতক্ষণ চলবে তার শর্ত। শর্ত সত্য থাকলে চলে, মিথ্যা হলে থামে।
+
+   এখন প্রশ্ন হলো, শর্তটা কখন দেখা হয়? সিনেমা হলে ঢোকার **আগে** ticket দেখলে, ticket ছাড়া কেউ ঢুকতেই পারে না। কিন্তু বের হওয়ার সময় দেখলে, সবাই অন্তত একবার ঢুকে পড়েছে।
+
+   - `for` আর `while` ঢোকার আগে দেখে।
+   - `do while` বের হওয়ার সময় দেখে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ইচ্ছা করে এমন শর্ত নিই যা শুরু থেকেই মিথ্যা:
 
    ```c
    int i = 10;
    do {
-       printf("Hello");   /* printed once */
-   } while (i < 5);       /* false, loop ends */
+       printf("Hello");
+   } while (i < 5);
    ```
 
-   **Why the other options are wrong**
+   - ধাপ ১: `do` দেখে program সোজা body-তে ঢোকে, কোনো শর্ত দেখে না। `Hello` ছাপা হয়।
+   - ধাপ ২: এবার শর্ত: `10 < 5` মিথ্যা, তাই loop থামে।
+   - ধাপ ৩: শর্ত মিথ্যা হয়েও কাজ হলো 1 বার। এর জায়গায় `while (i < 5)` হলে হতো 0 বার।
 
-   - ক) `for` tests the condition first, so it may run 0 times.
-   - খ) `while` also tests first and may run 0 times.
-   - ঘ) "for each" is not a C loop at all; it exists in languages like Java/C# and runs once per element, which means 0 times for an empty collection.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
+   - (ক) `for` শুরুতেই শর্ত দেখে, তাই 0 বারও চলতে পারে।
+   - (খ) `while`-ও শুরুতে শর্ত দেখে, 0 বার চলতে পারে।
+   - (ঘ) `for each` নামে C-তে কোনো loop নেই। Java, C#-এ আছে। সেখানেও তালিকা খালি হলে 0 বার চলে।
 
-   | Loop | Tested | Minimum runs | Semicolon after condition? |
-   |---|---|---|---|
-   | `for` | before body | 0 | no |
-   | `while` | before body | 0 | no |
-   | `do-while` | after body | 1 | yes: `while(cond);` |
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - `for(;;)` and `while(1)` are infinite loops; `break` ends them.
+   | Loop | শর্ত কখন দেখে | কমপক্ষে কতবার চলে |
+   |---|---|---|
+   | `for` | body-র আগে | 0 |
+   | `while` | body-র আগে | 0 |
+   | `do while` | body-র পরে | 1 |
+
+   - `do while`-এর শেষে semicolon লাগে: `while (i < 5);`
+   - `for`, `while` = **entry-controlled**; `do while` = **exit-controlled**।
 
    </blockquote>
    </details>
@@ -2359,30 +2873,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) do...while.** In a `do...while` loop the body is written before the condition and runs first; the condition is checked only at the end, so the body is guaranteed to execute at least once.
+   **সঠিক উত্তর: (c) do...while।** এর body লেখা থাকে শর্তের আগে, তাই শর্ত পরীক্ষার আগেই একবার কাজ হয়ে যায়।
 
-   **Why it works this way.** A loop can test its condition at the start (*entry-controlled*, or *pre-tested*) or at the end (*exit-controlled*, or *post-tested*). `do...while` is the only exit-controlled loop in C, C++ and Java:
+   **আগে বেসিকটা বুঝি**
+
+   Loop একই কাজ বারবার করে, যতক্ষণ তার শর্ত (condition) সত্য থাকে। প্রশ্নের "guaranteed" কথাটার মানে: শর্ত যেমনই হোক, **নিশ্চিতভাবে** একবার চলবে কোনটি?
+
+   উত্তর লুকিয়ে আছে code লেখার ক্রমেই। Program উপর থেকে নিচে চলে:
 
    ```c
+   while (condition) {   /* আগে শর্ত */
+       body              /* পরে কাজ */
+   }
+
    do {
-       /* body: runs first */
-   } while (condition);   /* tested after the body */
+       body              /* আগে কাজ */
+   } while (condition);  /* পরে শর্ত */
    ```
 
-   If the condition is false at the start, a `while` or `for` loop is simply skipped, but a `do...while` has already run its body once.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong**
+   শুরুতে `i = 5`, আর শর্ত `i < 3`, যা প্রথম থেকেই মিথ্যা। Body-তে আছে `i++`, মানে `i` 1 বাড়াও।
 
-   - (a) `for` checks its condition before each pass, including the first, so it can run zero times.
-   - (b) `while` also checks first and can run zero times.
-   - (d) "None of the above" is wrong because `do...while` does guarantee one run.
+   | Loop | কী ঘটে | Body কতবার | শেষে `i` |
+   |---|---|---|---|
+   | `while (i < 3) { i++; }` | `5 < 3` মিথ্যা, ভেতরে ঢোকেই না | 0 | 5 |
+   | `do { i++; } while (i < 3);` | আগে `i` হয় 6, পরে `6 < 3` মিথ্যা, থামে | 1 | 6 |
 
-   **Remember for the exam**
+   শর্ত মিথ্যা হওয়ার পরও `do...while` একবার চলেছে। এটাই প্রশ্নের "guarantee"।
 
-   - Entry-controlled: `for`, `while`. Exit-controlled: `do-while`.
-   - `do-while` needs a semicolon after `while(condition)`.
-   - `do-while` is a natural choice for menu programs, where the menu must be shown at least once.
-   - Example: `int i = 5; do { i++; } while (i < 3);` runs once and leaves `i = 6`.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) `for` প্রথমবার ঢোকার আগেও শর্ত দেখে। শর্ত মিথ্যা হলে একবারও চলে না।
+   - (b) `while`-এর বেলাতেও তাই।
+   - (d) None of the above নয়, কারণ `do...while` এই নিশ্চয়তা দেয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - আগে শর্ত: `for`, `while` (entry-controlled বা pre-test loop)। কমপক্ষে 0 বার।
+   - আগে কাজ: `do...while` (exit-controlled বা post-test loop)। কমপক্ষে 1 বার।
+   - `while (condition)`-এর পরে semicolon লাগে শুধু `do...while`-এ।
+   - Menu দেখানোর program-এ `do...while` মানানসই, কারণ menu অন্তত একবার দেখাতেই হয়।
 
    </blockquote>
    </details>
@@ -2399,37 +2930,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) if-else.** An `if-else` statement always runs exactly one of its two blocks: the `if` block when the condition is true, the `else` block when it is false.
+   **সঠিক উত্তর: (c) if-else।** শর্ত সত্য হলে `if`-এর block চলে, মিথ্যা হলে `else`-এর block চলে, তাই একটি না একটি চলবেই।
 
-   A *selection statement* chooses which code to run based on a condition. The key idea is whether there is a block that runs in the "otherwise" case:
+   **আগে বেসিকটা বুঝি**
+
+   **Block** মানে `{ }`-এর ভেতরে রাখা এক দল লাইন। `if`, `if-else` আর `switch` হলো **selection statement**: শর্ত দেখে ঠিক করে কোন block চলবে।
+
+   মূল কথা হলো, "শর্ত না মিললে কী হবে" সেই ব্যবস্থা আছে কি না:
 
    ```c
    if (x > 0)
-       printf("positive");   /* runs when true */
+       printf("positive");      /* শর্ত সত্য হলে */
    else
-       printf("not positive"); /* runs when false */
-   /* one of the two always runs */
+       printf("not positive");  /* শর্ত মিথ্যা হলে */
    ```
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - (a) A plain `if` has no `else`, so when the condition is false nothing inside it runs.
-   - (b) A `switch` runs nothing when no `case` matches and there is no `default` label. (`default` is optional.)
-   - (d) "none" is wrong because `if-else` does guarantee one block.
+   `x = -3` ধরে তিনটি statement মিলিয়ে দেখি:
 
-   **Remember for the exam**
+   - ধাপ ১: শুধু `if (x > 0)`: শর্ত মিথ্যা, বিকল্প নেই। কোনো block চলল না।
+   - ধাপ ২: `switch (x)`, যার ভেতরে শুধু `case 1` আর `case 2`: -3 কারও সাথে মেলে না। `default` না থাকলে কিছুই চলে না।
+   - ধাপ ৩: `if-else`: শর্ত মিথ্যা, তাই `else`-এর block চলল। `x` ধনাত্মক হলে `if`-এর block চলত। কোনোভাবেই ফাঁকা যাওয়ার উপায় নেই।
 
-   | Statement | Blocks that can run |
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) শুধু `if`-এ শর্ত মিথ্যা হলে কিছুই চলে না।
+   - (b) `switch`-এ কোনো `case` না মিললে, আর `default` না থাকলে, কিছুই চলে না। `default` লেখা বাধ্যতামূলক নয়।
+   - (d) none নয়, কারণ `if-else` নিশ্চয়তা দেয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Statement | কয়টি block চলতে পারে |
    |---|---|
-   | `if` | 0 or 1 |
-   | `if-else` | exactly 1 |
-   | `if-else if` ladder without a final `else` | 0 or 1 |
-   | `switch` without `default` | 0 or more (fall-through) |
-   | `switch` with `default` | at least 1 |
+   | `if` | 0 বা 1 |
+   | `if-else` | ঠিক 1 |
+   | শেষে `else` ছাড়া `else if` ladder | 0 বা 1 |
+   | `default` ছাড়া `switch` | 0 হতে পারে |
 
-   - In C a condition is true when it is non-zero and false when it is 0.
-   - An `else` pairs with the nearest unmatched `if` (the *dangling else* rule).
-   - Loop counterpart: `do-while` is the loop whose body always runs at least once.
+   - C-তে 0 মানে মিথ্যা, 0 ছাড়া যেকোনো মান সত্য।
+   - `else` জোড়া বাঁধে তার সবচেয়ে কাছের জোড়াহীন `if`-এর সাথে (dangling else নিয়ম)।
+   - Loop-এর মধ্যে অন্তত একবার চলার নিশ্চয়তা দেয় `do-while`।
 
    </blockquote>
    </details>
@@ -2446,25 +2987,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) `for (i=n-1; i>-1; i--)`.** The original loop visits the indexes 0, 1, …, n−1. Option (d) starts at n−1 and keeps going while `i > -1`, that is down to 0, so it visits exactly the same indexes in reverse order.
+   **সঠিক উত্তর: (d) for (i=n-1; i>-1; i--)।** এটি উল্টো দিক থেকে চললেও ঠিক একই index-গুলোতে যায়: 0 থেকে n-1।
 
-   **How to check a loop's range.** Look at the first value, the last value that still passes the condition, and the step.
+   **আগে বেসিকটা বুঝি**
 
-   - Original `for (i = 0; i < n; i++)`: first 0, last n−1, step +1 → **0 … n−1** (n values).
-   - (d) `for (i = n-1; i > -1; i--)`: first n−1, last 0 (because 0 > −1 but −1 is not), step −1 → **n−1 … 0** (n values). Same set. (Tested with n = 5: prints `4 3 2 1 0`.)
+   `for`-এর bracket-এ semicolon দিয়ে আলাদা করা তিনটি অংশ থাকে। `for (i = 0; i < n; i++)`-এ:
 
-   **Why the other options are wrong**
+   - `i = 0` = কোথা থেকে শুরু।
+   - `i < n` = কতক্ষণ চলবে। এটি মিথ্যা হলেই থামে।
+   - `i++` = প্রতি পাকের শেষে `i` 1 বাড়ে। (`i--` হলে 1 কমে।)
 
-   - (a) `for (i = n; i > 0; i--)` visits n … 1: it includes n (out of range for an array of size n) and misses 0.
-   - (b) `for (i = n-1; i > 0; i--)` visits n−1 … 1: it misses index 0.
-   - (c) `for (i = 0; i = 0; i--)` uses `=` (assignment), not `==`. The condition `i = 0` sets `i` to 0 and its value is 0 (false), so the loop body never runs.
+   প্রশ্নটি জানতে চাইছে: কোন loop-এ `i` মূল loop-এর মতো **একই মানগুলো** নেয়? ক্রম উল্টো হলেও চলবে, মানগুলো এক হতে হবে।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - An array of size n has valid indexes 0 to n−1.
-   - Forward: `for (i = 0; i < n; i++)`. Backward: `for (i = n-1; i >= 0; i--)` (same as `i > -1`).
-   - With an `unsigned` index, `i >= 0` is always true, so a backward loop never ends — use `int`.
-   - Writing `i <= n` instead of `i < n` is the classic *off-by-one* error.
+   n নিয়ে ভাবা কঠিন, তাই n = 5 ধরি। মূল loop-এ `i` হয় 0, 1, 2, 3, 4। 5 হলে `5 < 5` মিথ্যা, তাই থামে।
+
+   ![n = 5 ধরে মূল loop ও চারটি অপশনের i কোন কোন মান নেয়; শুধু (d) মূলটির মতো 0 থেকে 4 নেয়](images/c-programming-for-loop-index-range-0051.svg)
+   *প্রথম সারির সাথে মিলিয়ে দেখুন, শুধু (d) হুবহু মেলে।*
+
+   - ধাপ ১: (d)-তে শুরু `i = n-1` = 4।
+   - ধাপ ২: `i > -1` মানে 0 পর্যন্ত চলবে, কারণ `0 > -1` সত্য, কিন্তু `-1 > -1` মিথ্যা।
+   - ধাপ ৩: তাই `i` হয় 4, 3, 2, 1, 0। মূল loop-এর সেই পাঁচটি মানই।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) `i` হয় 5, 4, 3, 2, 1। বাড়তি 5 ঢুকেছে, 0 বাদ পড়েছে।
+   - (b) `i` হয় 4, 3, 2, 1। `i>0` বলে 0 বাদ পড়েছে।
+   - (c) মাঝে `i = 0`, এটি `==` নয়, assignment। এর মান 0, আর C-তে 0 মানে মিথ্যা, তাই loop একবারও চলে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - n ঘরের array-তে index 0 থেকে n-1 পর্যন্ত।
+   - উল্টো দিকে ঘোরার দুটি রূপ একই: `i > -1` আর `i >= 0`।
+   - এমন প্রশ্নে n-এর জায়গায় ছোট সংখ্যা বসিয়ে প্রথম ও শেষ মান মিলিয়ে নিন।
+   - `i < n`-এর বদলে `i <= n` লিখলে এক ঘর বেশি চলে, একে বলে **off-by-one** error।
+   - `=` মান বসায়, `==` তুলনা করে।
 
    </blockquote>
    </details>
@@ -2481,30 +3039,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) The loop body is guaranteed to execute at least once.** A `do while` loop runs its body first and tests the condition afterwards, so the body always executes one time even if the condition is false from the beginning.
+   **সঠিক উত্তর: (b) The loop body is guaranteed to execute at least once.** `do while` আগে কাজটি করে, তারপর শর্ত দেখে, তাই একবার চলা নিশ্চিত।
 
-   `do-while` is an *exit-controlled* loop (also called *post-tested*): the test sits at the exit, after the body. Compare it with `while`, which is *entry-controlled*: the test sits at the entrance, so a false condition skips the body completely.
+   **আগে বেসিকটা বুঝি**
 
-   ![Flowchart of a do-while loop: the loop body executes first, then the condition is tested; if true it goes back to the body, if false the loop ends](images/c-programming-do-while-loop-flowchart.png)
-   *Figure: do-while loop flowchart — the body runs before the test. Source: GeeksforGeeks.*
+   Loop-এর **body** হলো যে লাইনগুলো বারবার চলে, আর **condition** হলো চলতে থাকার শর্ত। `while` আর `do while` দুটিতেই এই দুই জিনিস আছে, শুধু ক্রম আলাদা:
 
-   **Why the other options are wrong**
+   ![বামে while: আগে শর্ত, পরে body; ডানে do while: আগে body, পরে শর্ত](images/c-programming-while-vs-do-while-0052.svg)
+   *উপরের প্রথম ঘরটি দেখুন: `while`-এ শর্ত, `do while`-এ body।*
 
-   - a) Checking the condition before the first run describes `while` and `for`, not `do while`.
-   - c) It is the opposite: the loop **repeats** while the condition is **true**. A false condition ends it (after the first run).
-   - d) `do while` and `while` behave differently when the condition is false at the start: `do while` runs once, `while` runs zero times. They act the same only when the condition is true at the start.
+   ছবিতে `do while`-এর প্রথম ঘরে পৌঁছাতে কোনো শর্ত পার হতে হয় না। তাই body একবার চলবেই। কথায় বললে, "আগে একবার করো, তারপর দেখো আবার করতে হবে কি না।"
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | | `while` | `do-while` |
+   প্রতিটি বাক্য ছবির সাথে মেলাই:
+
+   - ধাপ ১: (a) বলছে শর্ত আগে দেখা হয়। `do while`-এ শর্ত আছে নিচে, তাই ভুল।
+   - ধাপ ২: (b) বলছে body অন্তত একবার চলে। Body আছে সবার উপরে, তাই **ঠিক**।
+   - ধাপ ৩: (c) বলছে শর্ত মিথ্যা হলে loop চলে। ছবিতে "সত্য" তীরটিই আবার body-তে ফেরে, তাই ভুল।
+   - ধাপ ৪: (d) বলছে দুটি সব সময় একই আচরণ করে। শুরুতেই শর্ত মিথ্যা হলে `while` চলে 0 বার, `do while` 1 বার, তাই ভুল।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) এটি `while` আর `for`-এর বর্ণনা।
+   - (c) উল্টো কথা। শর্ত **সত্য** থাকলে loop আবার চলে, মিথ্যা হলে থামে।
+   - (d) শর্ত শুরুতে সত্য হলে দুটি একই ফল দেয়, কিন্তু "in all cases" নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | | `while` | `do while` |
    |---|---|---|
-   | Condition checked | before body | after body |
-   | Minimum runs | 0 | 1 |
-   | Type | entry-controlled | exit-controlled |
-   | Semicolon after `while(...)` | no | yes |
+   | শর্ত দেখে | body-র আগে | body-র পরে |
+   | কমপক্ষে চলে | 0 বার | 1 বার |
+   | ধরন | entry-controlled | exit-controlled |
+   | `while(...)`-এর পরে semicolon | না | হ্যাঁ |
 
-   - Syntax: `do { statements; } while (condition);`
-   - `break` leaves the loop; `continue` in a `do-while` jumps to the condition check.
+   - `do while`-এর ভেতরে `continue` দিলে program সরাসরি নিচের শর্তে যায়।
+   - MCQ-তে "always", "in all cases" লেখা বাক্য বেশি সাবধানে যাচাই করুন।
 
    </blockquote>
    </details>
@@ -2515,9 +3086,17 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer:** Reverse the digits of the number and compare the reversed number with the original. If both are equal, the number is a palindrome.
+   **সঠিক উত্তর:** সংখ্যাটির অঙ্কগুলো উল্টে নতুন একটি সংখ্যা বানাই, সেটি মূল সংখ্যার সমান হলে সংখ্যাটি palindrome।
 
-   A **palindrome number** reads the same forwards and backwards, for example 121, 1331 or 7. To reverse an integer we use two operators: `% 10` gives the last digit, and `/ 10` removes the last digit (integer division).
+   **আগে বেসিকটা বুঝি**
+
+   **Palindrome number** মানে যে সংখ্যা সামনে থেকে বা পেছন থেকে পড়লে একই থাকে। যেমন 121, 1331, 7। কিন্তু 123 উল্টালে 321, তাই এটি palindrome নয়।
+
+   অঙ্ক উল্টাতে তিনটি ছোট কৌশল লাগে:
+
+   - `n % 10` = 10 দিয়ে ভাগের **ভাগশেষ**, মানে শেষ অঙ্ক। 121 % 10 = 1।
+   - `n / 10` = int-এর ভাগে দশমিক বাদ যায়, তাই শেষ অঙ্কটি মুছে যায়। 121 / 10 = 12।
+   - `reversed * 10 + digit` = ডান পাশে নতুন অঙ্ক জোড়া। 12-এর পাশে 1 জুড়তে 12 × 10 + 1 = 121।
 
    ```c
    #include <stdio.h>
@@ -2528,16 +3107,15 @@
        printf("Enter an integer: ");
        scanf("%d", &n);
 
-       temp = n;                         /* keep the original n safe */
-       if (temp < 0) temp = -temp;       /* work with the absolute value */
+       temp = n;                              /* n অক্ষত থাকুক */
 
        while (temp > 0) {
-           digit = temp % 10;            /* take the last digit */
-           reversed = reversed * 10 + digit;  /* append it */
-           temp = temp / 10;             /* drop the last digit */
+           digit = temp % 10;                 /* শেষ অঙ্ক নিলাম */
+           reversed = reversed * 10 + digit;  /* পাশে জুড়লাম */
+           temp = temp / 10;                  /* শেষ অঙ্ক মুছলাম */
        }
 
-       if (n >= 0 && n == reversed)
+       if (n == reversed)
            printf("%d is a palindrome number.\n", n);
        else
            printf("%d is not a palindrome number.\n", n);
@@ -2546,21 +3124,28 @@
    }
    ```
 
-   Trace for n = 121:
+   `temp` কেন লাগল? Loop চলতে চলতে `temp` শেষ হয়ে 0 হয়ে যায়। `n` নিজে ব্যবহার করলে শেষে তুলনা করার মতো মূল সংখ্যা আর থাকত না।
 
-   - Step 1: digit = 1, reversed = 0 × 10 + 1 = 1, temp = 12
-   - Step 2: digit = 2, reversed = 1 × 10 + 2 = 12, temp = 1
-   - Step 3: digit = 1, reversed = 12 × 10 + 1 = 121, temp = 0 → loop stops
-   - 121 == 121, so the output is "121 is a palindrome number."
+   **এবার প্রশ্নটা সমাধান করি**
 
-   For n = 123 the reversed value is 321, which is not equal, so it is not a palindrome. A negative number such as −121 is not treated as a palindrome, because of the minus sign.
+   `n = 121` দিয়ে program-টি হাতে চালাই। শুরুতে `temp = 121`, `reversed = 0`:
 
-   **Remember for the exam**
+   | পাক | `digit` | `reversed` | `temp` |
+   |---|---|---|---|
+   | ধাপ ১ | 1 | 0 × 10 + 1 = 1 | 12 |
+   | ধাপ ২ | 2 | 1 × 10 + 2 = 12 | 1 |
+   | ধাপ ৩ | 1 | 12 × 10 + 1 = 121 | 0 |
 
-   - `n % 10` → last digit; `n / 10` → number without its last digit.
-   - Same loop also gives **sum of digits** (`sum += digit`) and **count of digits** (`count++`).
-   - **Armstrong number**: sum of each digit raised to the number of digits equals the number (153 = 1³ + 5³ + 3³).
-   - Time complexity: O(d), where d is the number of digits.
+   `temp` 0 হওয়ায় loop থামে। `n` = 121 আর `reversed` = 121 সমান, তাই output: `121 is a palindrome number.`
+
+   ঋণাত্মক সংখ্যায় (যেমন -121) loop একবারও চলে না, `reversed` থাকে 0। দুটি সমান নয়, তাই "not a palindrome" আসে। এটাই ঠিক, কারণ minus চিহ্ন উল্টো দিকে মেলে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - শেষ অঙ্ক `n % 10`, শেষ অঙ্ক বাদ `n / 10`।
+   - একই loop দিয়ে অঙ্কের যোগফল (`sum += digit`) আর অঙ্ক গোনা (`count++`) যায়।
+   - **Armstrong number**: প্রতিটি অঙ্কের ঘাত (মোট অঙ্কসংখ্যা অনুযায়ী) যোগ করলে মূল সংখ্যা আসে। 153 = 1³ + 5³ + 3³।
+   - Loop চলে যতগুলো অঙ্ক ততবার, তাই time complexity O(d), d = অঙ্কসংখ্যা।
 
    </blockquote>
    </details>
@@ -2572,41 +3157,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: the `break` statement.** `for(;;)` has an empty condition, which C treats as always true, so the loop is infinite; a `break` inside the body is the normal way to leave it.
+   **সঠিক উত্তর: `break` statement।** `for(;;)` নিজে থেকে কখনো থামে না, `break` তাকে মাঝপথে থামিয়ে বের করে আনে।
 
-   All three parts of a `for` loop are optional. When the middle part (the condition) is left empty, C treats it as true forever. So `for(;;)` is an *infinite loop*, just like `while(1)`. To stop it, the body must contain a jump statement, usually placed inside an `if`:
+   **আগে বেসিকটা বুঝি**
+
+   সাধারণ `for`-এ তিনটি অংশ থাকে: `for (শুরু; শর্ত; পরিবর্তন)`। যেমন `for (i = 0; i < 5; i++)`।
+
+   C-তে তিনটি অংশই খালি রাখা যায়, শুধু দুটি semicolon থাকতে হয়। তাই `for(;;)` বৈধ code। মাঝের শর্তটি খালি থাকলে C ধরে নেয় শর্ত **সব সময় সত্য**। শর্ত কখনো মিথ্যা হয় না, loop-ও কখনো থামে না। একে বলে **infinite loop**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   শর্ত দিয়ে যখন থামানো যাচ্ছে না, তখন ভেতর থেকে বের হতে হবে। সেই কাজ করে `break`:
 
    ```c
    int i = 0;
    for (;;) {
        if (i == 5)
-           break;      /* leaves the loop */
+           break;
        printf("%d ", i);
        i++;
    }
-   /* prints 0 1 2 3 4 */
    ```
 
-   `break` immediately ends the nearest enclosing loop (or `switch`), and control goes to the first statement after the loop.
+   - ধাপ ১: `i` = 0 থেকে 4 পর্যন্ত `i == 5` মিথ্যা, তাই ছাপা হয় `0 1 2 3 4`।
+   - ধাপ ২: `i` = 5 হলে `break` চলে। Loop সেখানেই শেষ।
+   - ধাপ ৩: Program চলে যায় loop-এর `}`-এর পরের লাইনে।
 
-   **Other ways that also stop it** (less common as the exam answer):
+   `break`-কে সাধারণত একটি `if`-এর ভেতরে রাখা হয়। নইলে প্রথম পাকেই loop শেষ হয়ে যেত।
 
-   - `return` — leaves the whole function, so the loop ends too.
-   - `exit(0)` — ends the whole program.
-   - `goto label;` — jumps to a label outside the loop.
+   `return` (পুরো function শেষ), `exit()` (পুরো program শেষ) আর `goto` (অন্য লাইনে লাফ) দিয়েও বের হওয়া যায়। তবে শুধু loop থামানোর সাধারণ উপায় `break`, পরীক্ষার উত্তরও এটাই।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Statement | Effect |
+   | Statement | কী শেষ হয় |
    |---|---|
-   | `break` | ends the nearest loop or `switch` |
-   | `continue` | skips the rest of this pass, goes to the next pass |
-   | `return` | ends the function |
-   | `exit()` | ends the program |
-   | `goto` | jumps to a label |
+   | `break` | সবচেয়ে কাছের loop বা `switch` |
+   | `continue` | শুধু চলতি পাক, loop চলতেই থাকে |
+   | `return` | চলতি function |
+   | `exit()` | পুরো program |
 
-   - Infinite loop forms: `for(;;)`, `while(1)`, `do { } while(1);`.
-   - `break` exits only one level of nested loops.
+   - একই রকম infinite loop: `for(;;)`, `while(1)`, `do { } while(1);`।
+   - Loop-এর ভেতরে loop থাকলে `break` শুধু ভেতরেরটি থেকে বের করে।
 
    </blockquote>
    </details>
@@ -2617,35 +3208,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: the `break` statement.** `for(;;)` has no condition, so it never stops on its own; a `break` inside the loop body (normally inside an `if`) is the standard way to terminate it.
+   **সঠিক উত্তর: `break` statement।** এই loop-এ থামার কোনো শর্ত লেখা নেই, তাই ভেতর থেকে `break` দিয়ে বের হতে হয়।
 
-   In a `for` loop, `for (initialization; condition; update)`, every part is optional. If the condition is left empty, C treats it as **always true**. That makes `for(;;)` an *infinite loop* (a loop that would run forever), the same as `while(1)`.
+   **আগে বেসিকটা বুঝি**
+
+   `for(;;)` লেখাটি ভেঙে দেখি। Bracket-এর ভেতরে থাকার কথা `শুরু; শর্ত; পরিবর্তন`। এখানে তিনটিই খালি:
+
+   - শুরু খালি = আলাদা করে কিছু প্রস্তুত করার নেই।
+   - শর্ত খালি = C একে "সব সময় সত্য" ধরে।
+   - পরিবর্তন খালি = পাকের শেষে কিছু বদলানোর নেই।
+
+   মানে দাঁড়ায় "চিরকাল চলতে থাকো", অর্থাৎ **infinite loop**। দরজা ছাড়া ঘরের মতো, `break` হলো ভেতর থেকে বের হওয়ার পথ।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   বাস্তব একটি উদাহরণ: user 0 না দেওয়া পর্যন্ত সংখ্যার বর্গ দেখাও।
 
    ```c
+   int n;
    for (;;) {
        scanf("%d", &n);
        if (n == 0)
-           break;          /* stop when the user types 0 */
+           break;
        printf("%d\n", n * n);
    }
+   printf("Done");
    ```
 
-   When `break` runs, control jumps to the first statement after the loop.
+   - ধাপ ১: user 4 দিল। `4 == 0` মিথ্যা, তাই 16 ছাপা হলো, loop আবার শুরু।
+   - ধাপ ২: user 0 দিল। শর্ত সত্য, `break` চলল।
+   - ধাপ ৩: loop ওখানেই শেষ, program গেল পরের লাইনে, ছাপা হলো `Done`।
 
-   **Other ways to stop it**
+   কতবার চলবে আগে জানা নেই, এমন কাজে `for(;;)` আর `break` একসাথে ব্যবহার করা হয়।
 
-   - `return` leaves the current function, which also ends the loop.
-   - `exit()` (from `<stdlib.h>`) ends the whole program.
-   - `goto` can jump to a label outside the loop.
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   But the textbook and exam answer is `break`.
-
-   **Remember for the exam**
-
-   - `break` → exits the innermost loop or `switch` only (not all nested loops).
-   - `continue` → does **not** exit; it skips to the next iteration (in a `for` loop, the update part runs next).
-   - `for(;;)`, `while(1)` and `do {...} while(1);` are the three common infinite loops.
-   - `while()` with an empty condition is a compile error; only `for` allows the condition to be empty.
+   - `for(;;)` থামানোর উত্তর `break`। এছাড়া `return`, `exit()`, `goto` দিয়েও বের হওয়া যায়।
+   - `continue` দিয়ে থামে **না**। এটি শুধু বাকি অংশ বাদ দিয়ে পরের পাকে যায়।
+   - `for`-এর শর্ত খালি রাখা যায়, কিন্তু `while()`-এর শর্ত খালি রাখলে compile error।
+   - `for(;;)` আর `while(1)` একই কাজ করে।
 
    </blockquote>
    </details>
@@ -2662,35 +3263,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) continue.** `continue` skips the rest of the current pass of the loop and jumps back to the loop's next test (and, in a `for` loop, to the update part first).
+   **সঠিক উত্তর: (c) continue।** `continue` চলতি পাকের বাকি কাজ বাদ দিয়ে loop-কে পরের পাকে নিয়ে যায়।
 
-   A loop repeats a block of code. Sometimes you want to ignore one value but keep looping. That is the job of `continue`.
+   **আগে বেসিকটা বুঝি**
+
+   **Keyword** হলো এমন শব্দ, যার অর্থ C আগেই ঠিক করে রেখেছে, যেমন `for`, `if`। Loop-এর একবার ঘোরাকে বলে এক পাক বা **iteration**।
+
+   ধরুন আপনি 1 থেকে 5 রোল ডাকছেন, আর 3 রোলের ছাত্র অনুপস্থিত। দুটি কাজ করা যায়:
+
+   - 3-কে বাদ দিয়ে 4-এ চলে যাওয়া। এটি `continue`।
+   - রোল ডাকাই বন্ধ করে দেওয়া। এটি `break`।
+
+   ![0 থেকে 4 পর্যন্ত loop-এ i == 3 হলে: continue দিলে 3 বাদ পড়ে 4 ছাপা হয়, break দিলে 3-এ এসে loop শেষ](images/c-programming-continue-vs-break-0056.svg)
+   *উপরে `continue`, নিচে `break`। 3-এর পরে কী হয় দেখুন।*
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```c
    for (int i = 0; i < 5; i++) {
-       if (i == 3) continue;   /* skip printing 3 */
-       printf("%d ", i);       /* prints 0 1 2 4 */
+       if (i == 3) continue;
+       printf("%d ", i);
    }
    ```
 
-   When `i` is 3, `continue` jumps straight to `i++`, so `printf` is skipped only for that pass.
+   - ধাপ ১: `i` = 0, 1, 2-তে শর্ত মিথ্যা, তাই ছাপা হয় `0 1 2`।
+   - ধাপ ২: `i` = 3 হলে `continue` চলে। নিচের `printf` বাদ যায়।
+   - ধাপ ৩: loop থামে না, উপরে ফেরে। `i++` হয়ে `i` = 4, ছাপা হয় `4`।
 
-   **Why the other options are wrong:**
-   - **(a) Break** — `break` leaves the loop completely; it does not go back to the top. (Also, C is case-sensitive, so the keyword is `break`, not `Break`.)
-   - **(b) resume** — not a C keyword.
-   - **(d) skip** — not a C keyword.
+   Output: `0 1 2 4`। প্রশ্নের "skip the rest" আর "carry on from the top" দুটিই মিলে গেল।
 
-   **Remember for the exam:**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Keyword | What it does |
-   |---|---|
-   | `break` | Exits the nearest loop or `switch` immediately |
-   | `continue` | Skips the rest of this iteration, goes to the next one |
-   | `goto` | Jumps to a labelled statement |
-   | `return` | Leaves the whole function |
+   - (a) `break` loop থেকে একেবারে বের করে দেয়, উপরে ফেরে না। (C-তে keyword-টি ছোট হাতের `break`।)
+   - (b) `resume` নামে C-তে কোনো keyword নেই।
+   - (d) `skip` নামেও নেই। প্রশ্নে "skip" শব্দটি আছে বলে এটি ফাঁদ।
 
-   - `continue` works only inside loops (`for`, `while`, `do-while`), not in a plain `switch`.
-   - In a `while`/`do-while`, `continue` jumps to the condition check.
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `continue` = এই পাক বাদ, পরের পাক চলবে। `break` = loop শেষ।
+   - `for`-এ `continue`-এর পরে আগে `i++` হয়, তারপর শর্ত দেখা হয়।
+   - `while` আর `do-while`-এ `continue` সোজা শর্তে যায়। তাই `i++` তার আগে না থাকলে infinite loop হতে পারে।
+   - `continue` শুধু loop-এর ভেতরে চলে, একা `switch`-এ নয়। `break` দুটিতেই চলে।
 
    </blockquote>
    </details>
@@ -2712,31 +3325,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) infinite.** `i` starts at 0 and grows by 2, so it only takes even values. It jumps from 10 to 12 and is **never equal to 11**, so the condition `i != 11` stays true forever.
+   **সঠিক উত্তর: (d) infinite।** `i` শুধু জোড় সংখ্যা হয়, কখনো ঠিক 11 হয় না, তাই থামার শর্ত আসে না।
 
-   A `for` loop runs while its condition is true. Here the condition is `i != 11` ("i is not equal to 11"). Trace the values:
+   **আগে বেসিকটা বুঝি**
 
-   | Pass | i | `i != 11`? |
+   `for (i=0; i!= 11; i+=2)`-এর তিন অংশ:
+
+   - `i=0` = শুরু 0 থেকে।
+   - `i!= 11` = "`i` যতক্ষণ 11-এর **সমান নয়**, ততক্ষণ চলো।" থামবে শুধু `i` ঠিক 11 হলে।
+   - `i+=2` = প্রতি পাকের শেষে `i` 2 বাড়ে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   0 থেকে 2 করে লাফ দিলে `i` কোন কোন ঘরে পড়ে?
+
+   ![0 থেকে 2 করে লাফ দিয়ে 8, 10, 12, 14: 11-এর উপর দিয়ে চলে যায়](images/c-programming-loop-jumps-over-11-0057.svg)
+   *লাল 11-তে কোনো লাফ এসে পড়ে না।*
+
+   | ধাপ | `i` | `i != 11`? |
    |---|---|---|
-   | 1 | 0 | true |
-   | 2 | 2 | true |
-   | ... | ... | ... |
-   | 6 | 10 | true |
-   | 7 | 12 | true (11 was skipped) |
-   | 8 | 14 | true |
+   | ধাপ ১ | 0 | সত্য, চলো |
+   | ধাপ ২ | 2 | সত্য, চলো |
+   | ... | 4, 6, 8 | সত্য, চলো |
+   | ধাপ ৬ | 10 | সত্য, চলো |
+   | ধাপ ৭ | 12 | এখনো সত্য, 11 পার হয়ে গেছে |
 
-   The loop never stops by itself. (A local run printed 0, 2, ..., 10, 12, 14 and kept going until it was stopped by force.) In real hardware `i` would finally overflow, which is undefined behaviour in C, but the exam answer is "infinite".
+   12-ও 11-এর সমান নয়, 14-ও নয়। শর্ত কখনো মিথ্যা হয় না, তাই loop **infinite**।
 
-   ![Flowchart of a C for loop: initialization, condition check, body, update, then back to the condition](images/c-programming-for-loop-flowchart.png)
-   *Figure: How a for loop runs. Source: GeeksforGeeks.*
+   (কাগজে-কলমে `i` একসময় int-এর সীমা ছাড়িয়ে যাবে, তাকে বলে overflow। C-তে তার ফল নির্দিষ্ট নয়। পরীক্ষার উত্তর infinite-ই।)
 
-   **Why the other options are wrong:**
-   - **(a) 9, (b) 10, (c) 8** — these assume the loop stops near 11, but no even number equals 11.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam:**
-   - Use `<` or `<=` instead of `!=` when the step is bigger than 1. `for (i=0; i<11; i+=2)` runs **6** times (0, 2, 4, 6, 8, 10).
-   - Count formula for `for(i=a; i<b; i+=s)`: number of passes = ceil((b − a) / s).
-   - `for(;;)` and `while(1)` are the standard deliberate infinite loops.
+   - (a) 9, (b) 10, (c) 8: তিনটিতেই ধরে নেওয়া হয়েছে loop 11-এর কাছে গিয়ে থামবে। কিন্তু `!=` "বড় হয়ে গেছে কি না" দেখে না, শুধু "সমান কি না" দেখে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `for (i=0; i<11; i+=2)` হলে চলত **6** বার: 0, 2, 4, 6, 8, 10।
+   - `for (i=a; i<b; i+=s)` কতবার চলে: (b - a) ÷ s, ভাগ না মিললে উপরের পূর্ণসংখ্যা। এখানে 11 ÷ 2 = 5.5, তাই 6।
+   - `!=` দেখলে পরীক্ষা করুন, মানটি ঠিক সেই সংখ্যায় পড়ে কি না।
+   - 2 করে বাড়লে `!=`-এর বদলে `<` ব্যবহার করা নিরাপদ।
 
    </blockquote>
    </details>
@@ -2753,34 +3380,49 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) `while ( ++i<0) { --i;}`.** With `i = 0`, the test `++i < 0` first makes `i` equal to 1, and `1 < 0` is false, so the loop stops at once. It is not infinite.
+   **সঠিক উত্তর: (c) while ( ++i<0) { --i;}।** `++i` করলেই `i` হয় 1, যা 0-এর চেয়ে ছোট নয়, তাই loop শুরুতেই শেষ।
 
-   An **infinite loop** is a loop whose condition never becomes false, so it never ends by itself. To find it, trace each option with the starting value `i = 0`.
+   **আগে বেসিকটা বুঝি**
 
-   ```c
-   int i = 0;
-   while (++i < 0) { --i; }   /* ++i -> i = 1, test 1 < 0 is false, body never runs */
-   ```
+   **Infinite loop** মানে যে loop নিজে থেকে কখনো থামে না, কারণ তার শর্ত কখনো মিথ্যা হয় না। প্রশ্ন চাইছে কোনটি এমন **নয়**, মানে কোনটি থামে।
 
-   The body runs **zero** times. The loop finishes after one check.
+   দুটি চিহ্ন জানা দরকার:
 
-   **Why the other options are wrong:**
-   - **(a) `for(;;){}`** — a `for` loop with an empty condition is treated as "always true". This is the classic infinite loop.
-   - **(b) `while ( ){}`** — the condition of `while` cannot be empty in C. This is a compile error, so it is not a valid finite loop either. (The exam setter meant it as another "forever" loop.)
-   - **(d) `do {++i;} while(--i<=0);`** — the closing `}` is missing in print, but read as intended: `++i` makes i = 1, then `--i` makes i = 0, and `0 <= 0` is true. This repeats forever, so it is infinite.
+   - `++i` = **আগে** `i` 1 বাড়াও, তারপর নতুন মানটি ব্যবহার করো।
+   - `--i` = আগে 1 কমাও, তারপর ব্যবহার করো।
 
-   **Remember for the exam:**
+   শর্তের ভেতরে `++i` থাকলে শর্ত পরীক্ষা করার সময়ই `i` বদলে যায়। ফাঁদটা এখানেই।
 
-   | Form | Infinite? |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   শুরুতে `i = 0`। (c) ধরি: `while ( ++i<0) { --i;}`
+
+   - ধাপ ১: `++i`-এ `i` হয় 1।
+   - ধাপ ২: `1 < 0` মিথ্যা।
+   - ধাপ ৩: Body-তে ঢোকাই হলো না, loop শেষ। Body চলল 0 বার। তাই এটি infinite নয়।
+
+   (d)-ও দেখি, কারণ দেখতে কাছাকাছি: `do {++i;} while(--i<=0);`
+
+   - `++i`-এ `i` হয় 1, তারপর শর্তে `--i`-এ আবার 0।
+   - `0 <= 0` সত্য, তাই আবার ঘোরে। প্রতি পাকে `i` 1 হয়ে 0-তে ফেরে, শর্ত প্রতিবার সত্য। এটি infinite।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) `for(;;){}`-এ শর্ত খালি, C একে সব সময় সত্য ধরে। তাই infinite।
+   - (b) `while ( ){}`-ও infinite বোঝাতে দেওয়া। আসলে C-তে `while`-এর শর্ত খালি রাখা যায় না, এটি compile error, তাই থামার মতো বৈধ loop-ও নয়।
+   - (d) উপরে দেখলাম, infinite। (ছাপায় শেষের `}` বাদ পড়েছে।)
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | লেখা | ফল |
    |---|---|
-   | `for(;;)` | Yes — empty condition means true |
-   | `while(1)` | Yes |
-   | `do { } while(1);` | Yes |
-   | `while()` | Compile error in C — condition is required |
-   | `for(i=0; i!=11; i+=2)` | Yes — i is never 11 |
+   | `for(;;)` | infinite |
+   | `while(1)` | infinite |
+   | `do { } while(1);` | infinite |
+   | `while()` | compile error |
 
-   - Pre-increment `++i` changes the value **before** it is used in the test.
-   - `break` (or `return`) is the usual way to leave a `while(1)` loop.
+   - (c)-তে `i++<0` লেখা থাকলেও loop থামত: পুরনো মান 0 দিয়ে `0 < 0` মিথ্যা।
+   - `while`-এ শর্ত শুরুতেই মিথ্যা হলে body একবারও চলে না, `do-while`-এ একবার চলে।
 
    </blockquote>
    </details>
@@ -2797,30 +3439,49 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) do-while.** A menu must be shown at least once before the user can choose anything, and a `do-while` loop always runs its body once before it checks the condition.
+   **সঠিক উত্তর: (b) do-while।** Menu আগে দেখাতে হয়, পছন্দ আসে পরে, আর `do-while`-ও আগে কাজ করে, পরে শর্ত দেখে।
 
-   A **do-while** loop is an *exit-controlled* loop: the body runs first, then the condition is tested at the bottom. That matches a menu exactly: show the menu, read the choice, and repeat only if the user did not pick "Exit".
+   **আগে বেসিকটা বুঝি**
+
+   ATM-এর পর্দার কথা ভাবুন: "1. Balance, 2. Withdraw, 0. Exit"। এই তালিকাই **menu**, আর আপনার বেছে নেওয়া নম্বরটি **selection**। একটি কাজ শেষ হলে menu আবার আসে, যতক্ষণ না আপনি Exit বেছে নেন।
+
+   তাহলে কাজের ক্রম হলো:
+
+   - Menu দেখাও (অন্তত একবার দেখাতেই হবে)।
+   - পছন্দ পড়ো এবং কাজ করো।
+   - পছন্দ 0 না হলে আবার শুরু থেকে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   এই ক্রমের সাথে `do-while` হুবহু মেলে। এর body উপরে, শর্ত নিচে:
 
    ```c
    int choice;
    do {
        printf("1. Add  2. Delete  0. Exit\n");
        scanf("%d", &choice);
-       /* handle the choice here, usually with a switch */
+       /* choice অনুযায়ী কাজ */
    } while (choice != 0);
    ```
 
-   With a plain `while`, you would need to set `choice` to a dummy value before the loop just to get in the first time.
+   - ধাপ ১: Program সোজা body-তে ঢোকে, menu দেখায়।
+   - ধাপ ২: user ধরুন 1 দিল। কাজ হলো, শর্ত `1 != 0` সত্য, menu আবার এলো।
+   - ধাপ ৩: user 0 দিল। `0 != 0` মিথ্যা, loop শেষ।
 
-   **Why the other options are wrong:**
-   - **(a) while** — checks the condition first, so it needs extra setup to show the menu the first time.
-   - **(c) for** — best when the number of passes is known in advance (counting loops), not for "repeat until the user quits".
-   - **(d) switch** — not a loop at all. It picks one case; it is usually used *inside* the do-while to handle the chosen menu item.
+   `while` হলে শর্তটি আগে দেখত। তখনো `choice`-এ কোনো মান নেই, তাই আগে বানানো একটি মান বসিয়ে নিতে হতো।
 
-   **Remember for the exam:**
-   - `do-while` = runs **at least once**; ends with a semicolon: `while (cond);`
-   - `while` and `for` = entry-controlled; may run **zero** times.
-   - Menu-driven program = `do-while` loop + `switch` inside it.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) `while` দিয়েও করা যায়, কিন্তু প্রথমবার ঢুকতে বাড়তি ব্যবস্থা লাগে।
+   - (c) `for` মানায় যখন আগে থেকেই জানা থাকে কতবার চলবে। user কখন Exit দেবে তা জানা নেই।
+   - (d) `switch` loop-ই নয়, এটি একবার বেছে নেয়। তবে `do-while`-এর **ভেতরে** কোন নম্বরে কোন কাজ, তা ঠিক করতে `switch` ব্যবহার হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Menu-driven program = বাইরে `do-while`, ভেতরে `switch`।
+   - "সঠিক input না দেওয়া পর্যন্ত আবার চাও", এমন কাজেও `do-while`।
+   - কতবার চলবে জানা থাকলে `for`, না জানা থাকলে `while` বা `do-while`।
+   - `do-while`-এর শেষে semicolon দিতে হয়।
 
    </blockquote>
    </details>
@@ -2837,28 +3498,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) `for (int x = 10; x >= 0; x / 9)`.** The update part `x / 9` calculates a value but never stores it, so `x` stays 10 forever and the loop never ends.
+   **সঠিক উত্তর: (d) for (int x = 10; x >= 0; x / 9)।** শেষ অংশে `x / 9` শুধু ভাগ করে, ফলটা `x`-এ রাখে না, তাই `x` কখনো বদলায় না।
 
-   A `for` loop has three parts: `for (initialization; condition; update)`. The **update** part must change the loop variable, otherwise the condition never changes.
+   **আগে বেসিকটা বুঝি**
 
-   - In Java, `x / 9` in the update part is rejected with the error "not a statement", so the loop is **invalid**.
-   - In C, it compiles (the compiler only warns "expression result unused"), but `x` never changes, so `x >= 0` is always true and the loop is **infinite**. A local test confirmed `x` stayed 10. The correct update would be `x = x / 9` or `x /= 9`.
+   `for`-এর তিনটি অংশ: `for (শুরু; শর্ত; update)`। **Update** অংশের কাজ হলো প্রতি পাকের শেষে variable-টি বদলে দেওয়া, যাতে একসময় শর্ত মিথ্যা হয়ে loop থামে।
 
-   **Why the other options are wrong:**
-   - **(a)** `x += 2` gives 0, 2, 4 and stops — a normal loop.
-   - **(b)** `--x` counts 10 down to 2 and stops — a normal loop.
-   - **(c)** `x = x * 3` gives 10, 30, 90 and stops when x passes 200 — a normal loop.
+   এখন দুটি লেখার পার্থক্য দেখুন:
 
-   **Remember for the exam:**
+   - `x / 9` = ভাগফল বের করো। কোথায় রাখবে বলা নেই, তাই ফলটি হারিয়ে যায়। `x` আগের মতোই থাকে।
+   - `x = x / 9` = ভাগফল বের করে `x`-এ **রাখো**। এবার `x` বদলায়।
 
-   | Update written | Changes x? |
+   Calculator-এ হিসাব করে কাগজে না লেখার মতো ব্যাপার।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: (d)-তে শুরু `x = 10`।
+   - ধাপ ২: `10 >= 0` সত্য, body চলে।
+   - ধাপ ৩: update `x / 9` = 1, কিন্তু রাখা হলো না। `x` এখনো 10।
+   - ধাপ ৪: আবার `10 >= 0` সত্য। এভাবে চলতেই থাকে।
+
+   তাই update হিসেবে এটি অর্থহীন। Java-তে এটি compile-ই হয় না ("not a statement"), কারণ সেখানে update অংশে assignment, `++`/`--` বা method call-এর মতো কিছু থাকতে হয়। C-তে compile হয়, তবে infinite loop হয়ে যায়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) `x += 2`: `x` হয় 0, 2, 4, তারপর 6-এ থামে। ঠিক আছে।
+   - (b) `--x`: `x` 10 থেকে কমে 2 পর্যন্ত যায়, 1-এ থামে। ঠিক আছে।
+   - (c) `x = x * 3`: `x` হয় 10, 30, 90, তারপর 270 হয়ে 200 ছাড়ায়, থামে। ঠিক আছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Update | `x` বদলায়? |
    |---|---|
-   | `x++`, `++x`, `x--` | Yes |
-   | `x += 2`, `x = x * 3`, `x /= 9` | Yes |
-   | `x / 9`, `x + 1`, `x * 3` | **No** — value is thrown away |
+   | `x++`, `--x` | হ্যাঁ |
+   | `x += 2`, `x = x * 3`, `x /= 9` | হ্যাঁ |
+   | `x + 1`, `x * 3`, `x / 9` | না |
 
-   - Declaring the variable inside the `for` header (`for (int x = ...)`) needs C99 or later in C; it is always allowed in Java and C++.
-   - All three parts of a `for` header are optional; `for(;;)` is legal and infinite.
+   - `x /= 9` লিখলে লেখাটি বৈধ হতো, কিন্তু শর্ত `x >= 0` বলে তবু থামত না: 10, 1, 0, 0, ... আর 0 >= 0 সব সময় সত্য।
+   - `for`-এর ভেতরে `int x` declare করা C-তে C99 থেকে চলে, Java ও C++-এ শুরু থেকেই।
 
    </blockquote>
    </details>
@@ -2875,35 +3552,52 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) switch.** Any `switch` statement can be rewritten as an `if ... else if ... else` chain that compares the same expression with each case value.
+   **সঠিক উত্তর: (a) switch।** `switch` যা করে, অর্থাৎ মান দেখে একটি পথ বেছে নেওয়া, `if` দিয়েও ঠিক সেটাই করা যায়।
 
-   Both `if` and `switch` are **selection (decision-making) statements**: they choose which block of code runs. `switch` is just a neater way to test one expression against many fixed values.
+   **আগে বেসিকটা বুঝি**
+
+   `if` একটি শর্ত দেখে সিদ্ধান্ত নেয়: সত্য হলে এই কাজ, নইলে অন্য কাজ। তাই একে `if` দিয়ে বদলানো যাবে শুধু সেই জিনিসকেই, যার কাজও **সিদ্ধান্ত নেওয়া**।
+
+   `switch`-ও সিদ্ধান্ত নেয়। এটি একটি মান নিয়ে নিচের `case`-গুলোর সাথে মেলায়, যেটি মেলে সেখান থেকে কাজ শুরু করে। কোনোটি না মিললে `default` চলে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   একই কাজ দুইভাবে:
 
    ```c
-   switch (n) {                 /* same logic with if-else:   */
-       case 1:  puts("One"); break;    /* if (n == 1) puts("One");     */
-       case 2:  puts("Two"); break;    /* else if (n == 2) puts("Two");*/
-       default: puts("Other");         /* else puts("Other");          */
+   switch (n) {
+       case 1:  printf("One"); break;
+       case 2:  printf("Two"); break;
+       default: printf("Other");
    }
+
+   if (n == 1)      printf("One");
+   else if (n == 2) printf("Two");
+   else             printf("Other");
    ```
 
-   The reverse is not always true: `if` can test ranges (`x > 10`) and float values, which `switch` cannot.
+   - ধাপ ১: `case 1:` মানে "n কি 1-এর সমান?", তাই এটি `if (n == 1)`।
+   - ধাপ ২: `case 2:` হয়ে যায় `else if (n == 2)`।
+   - ধাপ ৩: `default:` হয়ে যায় শেষের `else`।
 
-   **Why the other options are wrong:**
-   - **(b) structure** — `struct` groups related data of different types; it makes no decisions.
-   - **(c) return** — sends a value back from a function and ends it.
-   - **(d) for** — a loop (iteration statement), not a selection statement.
+   n-এর যেকোনো মানে দুটি code একই ফল দেয়। তাই `switch`-কে `if` দিয়ে replace করা যায়।
 
-   **Remember for the exam:**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Group | Statements |
+   - (b) structure (`struct`) কয়েকটি আলাদা data-কে এক নামে রাখে, যেমন ছাত্রের নাম ও রোল। কোনো সিদ্ধান্ত নেয় না।
+   - (c) `return` function শেষ করে মান ফেরত পাঠায়।
+   - (d) `for` একই কাজ বারবার করায়। `if` একবারই পরীক্ষা করে, নিজে ঘুরতে পারে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | দল | Statement |
    |---|---|
-   | Selection / decision | `if`, `if-else`, `else if` ladder, `switch` |
-   | Iteration / loop | `for`, `while`, `do-while` |
-   | Jump | `break`, `continue`, `goto`, `return` |
+   | Selection (বেছে নেওয়া) | `if`, `if-else`, `switch` |
+   | Iteration (বারবার করা) | `for`, `while`, `do-while` |
+   | Jump (লাফ দেওয়া) | `break`, `continue`, `goto`, `return` |
 
-   - `switch` works only with integer-type values (int, char, enum).
-   - `default` in a `switch` is like the final `else`.
+   - উল্টোটা সব সময় হয় না: `x > 10`-এর মতো range বা float-এর শর্ত `if`-এ চলে, `switch`-এ চলে না।
+   - `switch`-এ চলে শুধু integer জাতীয় মান: `int`, `char`, `enum`।
 
    </blockquote>
    </details>
@@ -2920,24 +3614,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) break.** The question asks which keyword is used to leave a loop *immediately* in C. `break` stops the nearest loop (or `switch`) at once, and the program continues with the first statement after it.
+   **সঠিক উত্তর: (A) break।** `break` চলামাত্র loop শেষ হয়ে যায়, বাকি পাকগুলো আর হয় না।
+
+   **আগে বেসিকটা বুঝি**
+
+   Loop একই কাজ বারবার করে, আর সাধারণত থামে তার শর্ত মিথ্যা হলে। কিন্তু অনেক সময় মাঝপথেই কাজ হয়ে যায়। যেমন 100টি নামের তালিকায় আপনি "Rahim" খুঁজছেন। 7 নম্বরে পেয়ে গেলে বাকি 93টি দেখার দরকার নেই। তখনই লাগে `break`।
+
+   প্রশ্নের "তৎক্ষণাৎ" শব্দটি খেয়াল করুন। মানে শর্ত মিথ্যা হওয়ার অপেক্ষা না করে তখনই বের হওয়া।
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```c
    for (int i = 0; i < 10; i++) {
-       if (i == 3) break;     /* leave the loop now */
-       printf("%d ", i);      /* prints 0 1 2 */
+       if (i == 3) break;
+       printf("%d ", i);
    }
+   printf("End");
    ```
 
-   **Why the other options are wrong:**
-   - **B) switch** — a selection statement that chooses one case; it does not exit a loop.
-   - **C) continue** — skips only the rest of the current iteration; the loop keeps running.
-   - **D) if** — a decision statement; it can decide *when* to break, but it cannot exit the loop by itself.
+   - ধাপ ১: `i` = 0, 1, 2-তে `i == 3` মিথ্যা, তাই ছাপা হয় `0 1 2`।
+   - ধাপ ২: `i` = 3 হলে `break` চলে। শর্ত `3 < 10` তখনো সত্য, তবু loop শেষ।
+   - ধাপ ৩: Program loop-এর পরের লাইনে যায়, ছাপা হয় `End`।
 
-   **Remember for the exam:**
-   - `break` exits only the **innermost** loop. To leave nested loops at once, use a flag, `goto`, or `return`.
-   - `break` is also used in `switch` to stop fall-through into the next case.
-   - `exit()` ends the whole program, not just the loop.
+   Output: `0 1 2 End`।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) `switch` কয়েকটি পথ থেকে একটি বেছে নেয়, loop থামায় না।
+   - (C) `continue` শুধু চলতি পাকটি বাদ দেয়, loop চলতেই থাকে। উপরের code-এ `continue` দিলে 3 বাদে 0 থেকে 9 সব ছাপা হতো।
+   - (D) `if` ঠিক করে **কখন** বের হতে হবে, কিন্তু বের করার কাজটি করে `break`।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `break` চলে দুই জায়গায়: loop আর `switch`। `switch`-এ এটি পরের `case`-এ গড়িয়ে যাওয়া (fall-through) আটকায়।
+   - Loop-এর ভেতরে loop থাকলে `break` শুধু ভেতরেরটি থামায়। সবগুলো থেকে একবারে বের হতে `goto` বা `return` লাগে।
+   - `break` = loop শেষ, `return` = function শেষ, `exit()` = program শেষ।
 
    </blockquote>
    </details>
@@ -2954,36 +3665,51 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) `return-type function-name (argument type);`.** A function **declaration** (also called a *prototype*) tells the compiler the return type, the name and the parameter types, and it ends with a semicolon.
+   **সঠিক উত্তর: (A) return-type function-name (argument type);।** Declaration শুধু function-এর পরিচয় জানায়, ভেতরের code দেয় না, আর শেষে semicolon থাকে।
 
-   A declaration only announces the function so the compiler can check calls to it. The actual code (the body inside `{ }`) is given in the **definition**.
+   **আগে বেসিকটা বুঝি**
+
+   **Function** হলো নাম দেওয়া একটি কাজ, যাকে নাম ধরে ডাকলে কাজটি করে দেয়। একটি function নিয়ে লেখা হয় দুইভাবে:
+
+   - **Declaration** (বা **prototype**): শুধু পরিচয়। Compiler-কে আগেই জানানো যে "এই নামে একটি function আছে।"
+   - **Definition**: আসল কাজ, `{ }`-এর ভেতরে code সহ।
 
    ```c
-   int add(int, int);            /* declaration / prototype */
+   int add(int, int);         /* declaration */
 
-   int add(int a, int b) {       /* definition */
+   int add(int a, int b) {    /* definition */
        return a + b;
    }
    ```
 
-   Parameter names are optional in a declaration; only their types are needed.
+   বইয়ের সূচিপত্রে অধ্যায়ের নাম থাকার মতো হলো declaration, আর পুরো অধ্যায়টি হলো definition।
 
-   **Why the other options are wrong:**
-   - **B) `return-type function-name (argument type) {}`** — has a body, so it is a *definition*, not a declaration.
-   - **C) `return-type (argument type) function-name;`** — wrong order; the name must come before the parameter list.
-   - **D) `return-type {} function-name`** — not valid C syntax.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
+   `int add(int, int);` লাইনটি টুকরো করি:
 
-   | Term | Has body? | Ends with `;`? |
+   | টুকরো | নাম | মানে |
    |---|---|---|
-   | Declaration (prototype) | No | Yes |
-   | Definition | Yes | No |
-   | Call | — | Yes, e.g. `add(2, 3);` |
+   | `int` | return-type | কাজ শেষে কী ধরনের মান ফেরত দেবে |
+   | `add` | function-name | কী নামে ডাকব |
+   | `(int, int)` | argument type | কী ধরনের মান দিতে হবে |
+   | `;` | semicolon | কথা এখানেই শেষ, body নেই |
 
-   - A function can be declared many times but defined only once.
-   - If no return type is written, old C assumed `int`; modern C requires it.
-   - `void` as return type means the function returns nothing.
+   ক্রমটি হলো return-type, function-name, (argument type), তারপর `;`। এটি হুবহু অপশন (A)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) শেষে `{}` আছে। `{}` মানে body, তাই এটি declaration নয়, definition।
+   - (C) ক্রম উল্টো। নাম আগে আসে, bracket-এর argument পরে।
+   - (D) return-type-এর পরে `{}` বসানো C-র কোনো নিয়মেই পড়ে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Declaration = body নেই, `;` আছে। Definition = body আছে, শেষে `;` লাগে না।
+   - Declaration-এ argument-এর নাম না দিলেও চলে, শুধু type যথেষ্ট। Definition-এ নাম লাগে।
+   - একটি function অনেকবার declare করা যায়, কিন্তু define করা যায় একবার।
+   - `void` return-type মানে function কোনো মান ফেরত দেয় না।
+   - Function ডাকাকে বলে **call**: `add(2, 3);`
 
    </blockquote>
    </details>
@@ -3000,32 +3726,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) do-while.** A `do-while` loop runs its body first and tests the condition afterwards, so the body always executes at least once, even if the condition is false from the start.
+   **সঠিক উত্তর: (C) do-while।** তিনটি loop-এর মধ্যে শুধু এটিই শর্ত দেখার আগে একবার কাজ করে ফেলে।
+
+   **আগে বেসিকটা বুঝি**
+
+   **Control statement** মানে যে statement ঠিক করে program কোন পথে চলবে বা কোন কাজ বারবার হবে। Loop-ও এর মধ্যে পড়ে।
+
+   প্রতিটি loop-এ একটি শর্ত আর একটি body (বারবার করার কাজ) থাকে। প্রশ্নের "executed at least once" মানে, শর্ত শুরু থেকেই মিথ্যা হলেও body কি একবার চলবে?
+
+   দোকানের কথা ভাবুন। কেউ আগে টাকা দেখে তারপর খাবার দেয় (`while`, `for`)। কেউ আগে খাওয়ায়, পরে টাকা চায় (`do-while`)। দ্বিতীয় দোকানে টাকা না থাকলেও একবার খাওয়া হয়ে যায়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   `x = 10` আর শর্ত `x < 5` নিয়ে তিনটি loop চালাই। শর্তটি শুরু থেকেই মিথ্যা:
 
    ```c
    int x = 10;
-   do {
-       printf("Hello");     /* printed once */
-   } while (x < 5);         /* false, loop ends */
+   while (x < 5)     { printf("A"); }
+   for ( ; x < 5; )  { printf("B"); }
+   do { printf("C"); } while (x < 5);
    ```
 
-   The same condition in a `while (x < 5)` loop would print nothing.
+   - ধাপ ১: `while` আগে শর্ত দেখল, মিথ্যা। `A` ছাপা হলো না।
+   - ধাপ ২: `for`-ও আগে শর্ত দেখল, মিথ্যা। `B` ছাপা হলো না।
+   - ধাপ ৩: `do-while` আগে `C` ছাপল, পরে শর্ত দেখল, মিথ্যা, থামল।
 
-   **Why the other options are wrong:**
-   - **A) While** — tests the condition before the body; if it is false at the start, the body runs zero times.
-   - **B) For** — also tests first, so it can run zero times.
-   - **D) None of the above** — wrong, because do-while fits.
+   পুরো output শুধু `C`। তাই উত্তর do-while।
 
-   **Remember for the exam:**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Loop | Condition checked | Minimum runs | Type |
-   |---|---|---|---|
-   | `for` | Before body | 0 | Entry-controlled |
-   | `while` | Before body | 0 | Entry-controlled |
-   | `do-while` | After body | 1 | Exit-controlled |
+   - (A) While শর্ত মিথ্যা পেলে 0 বার চলে।
+   - (B) For-ও শর্ত মিথ্যা পেলে 0 বার চলে।
+   - (D) None of the above নয়, কারণ do-while মিলে গেছে।
 
-   - `do-while` must end with a semicolon: `} while (cond);`
-   - It is the natural choice for menus and input validation ("ask again until valid").
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Entry-controlled (ঢোকার মুখে শর্ত): `for`, `while`, কমপক্ষে 0 বার।
+   - Exit-controlled (বেরোনোর মুখে শর্ত): `do-while`, কমপক্ষে 1 বার।
+   - লেখার নিয়ম: `do { ... } while (cond);` শেষের `;` ভুলবেন না।
+   - শর্ত শুরুতে সত্য হলে `while` আর `do-while` একই ফল দেয়।
 
    </blockquote>
    </details>
@@ -3042,26 +3781,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Float.** The expression in a C `switch` and every `case` label must be of an **integer type** (int, char, short, long, enum). A `float` value is not allowed.
+   **সঠিক উত্তর: (C) Float।** `switch` শুধু পূর্ণসংখ্যা জাতীয় মান মেলাতে পারে, float তেমন মান নয়।
 
-   `switch` compares one value against a list of exact constants. Floating-point numbers are stored approximately (for example, 0.1 cannot be stored exactly in binary), so exact matching would be unreliable. The C standard therefore allows only integer constant expressions in `case` labels. A local compile of `switch (f)` with a `float f` gave the error "statement requires expression of integer type".
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **A) Character** — allowed. A `char` is stored as a small integer (its ASCII code), so `case 'A':` works.
-   - **B) Integer** — allowed; this is the normal use of `switch`.
-   - **D) None of above** — wrong, because Float really cannot be used.
+   `switch` একটি মান নেয়, তারপর নিচের `case`-গুলোর সাথে মেলায়। যেটির **হুবহু সমান**, সেখান থেকে কাজ শুরু হয়:
 
-   **Remember for the exam:**
+   ```c
+   switch (grade) {
+       case 'A': printf("Excellent"); break;
+       case 'B': printf("Good");      break;
+       default:  printf("Try again");
+   }
+   ```
 
-   | Can be used in switch/case | Cannot be used |
+   "হুবহু সমান" কথাটাই আসল। পূর্ণসংখ্যা হুবহু মেলানো সহজ: 5 মানে 5-ই। কিন্তু float হলো দশমিক সংখ্যা, আর computer সব দশমিক সংখ্যা নিখুঁতভাবে রাখতে পারে না। 0.1 ভেতরে রাখা হয় 0.1-এর খুব কাছের একটি মান হিসেবে। তাই float দিয়ে হুবহু মেলানো ভরসার নয়। C-র নিয়মও বলে, `switch`-এর মান আর `case`-এর মান integer type হতে হবে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Character কি integer জাতীয়? হ্যাঁ। `'A'` ভেতরে সংখ্যা 65 হিসেবে থাকে (ASCII code)। তাই চলে।
+   - ধাপ ২: Integer তো নিজেই পূর্ণসংখ্যা। চলে।
+   - ধাপ ৩: Float পূর্ণসংখ্যা নয়। `float f; switch (f)` লিখলে compiler error দেয়। এটাই উত্তর।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Character চলে, যেমন `case 'A':`।
+   - (B) Integer চলে, এটিই সবচেয়ে সাধারণ ব্যবহার।
+   - (D) None of above নয়, কারণ float সত্যিই চলে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | `switch`-এ চলে | চলে না |
    |---|---|
-   | `int`, `char`, `short`, `long` | `float`, `double` |
-   | `enum` constants | strings (`"abc"`) in C |
-   | constant expressions like `2+3` | variables as case labels |
+   | `int`, `char`, `short`, `long`, `enum` | `float`, `double` |
+   | `case 2+3:` (constant expression) | `case x:` (variable) |
+   | | string, যেমন `"abc"` |
 
-   - Duplicate case values are a compile error.
-   - `default` is optional and can appear anywhere.
-   - Without `break`, control **falls through** into the next case.
+   - একই মানের দুটি `case` থাকলে compile error।
+   - `break` না দিলে পরের `case`-ও চলতে থাকে, একে বলে **fall-through**।
+   - `default` ঐচ্ছিক।
+   - Float বা range পরীক্ষা করতে `if-else` ব্যবহার করুন।
 
    </blockquote>
    </details>
@@ -3078,35 +3837,54 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) `/ * + -`.** In C, `*` and `/` (and `%`) have the **same, higher** precedence, and `+` and `-` share a **lower** precedence. So the order is "/ and * first, then + and -", which is what A shows.
+   **সঠিক উত্তর: (A) /\*+-।** C-তে ভাগ আর গুণ আগে হয়, যোগ আর বিয়োগ পরে হয়।
 
-   **Operator precedence** decides which operator is applied first when an expression has several operators. **Associativity** decides the order when two operators have the same precedence; for all four arithmetic operators it is **left to right**.
+   **আগে বেসিকটা বুঝি**
+
+   `10 + 20 * 30` হিসাব করতে গেলে দুটি রাস্তা দেখা যায়: আগে যোগ (30 × 30 = 900), নাকি আগে গুণ (10 + 600 = 610)? দুজন দুই ফল পেলে চলবে না। তাই C ঠিক করে দিয়েছে কোন চিহ্নের কাজ আগে। এই অগ্রাধিকারের নাম **precedence**, প্রশ্নে একেই "hierarchy" বলা হয়েছে।
+
+   চিহ্ন চারটি দুই স্তরে ভাগ করা:
+
+   - উপরের স্তর (আগে হয়): `*` আর `/`, সাথে `%`।
+   - নিচের স্তর (পরে হয়): `+` আর `-`।
+
+   একই স্তরের দুটি চিহ্ন পাশাপাশি এলে **বাম থেকে ডানে** হিসাব হয়। এর নাম **associativity**।
+
+   (প্রশ্নে "algorithm operation" ছাপা হয়েছে, বোঝানো হয়েছে arithmetic operation।)
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: সঠিক ক্রমে প্রথম দুটি হতে হবে `/` আর `*`, শেষ দুটি `+` আর `-`।
+   - ধাপ ২: (A)-তে `/ * + -` ঠিক তাই। `/` আর `*` একই স্তরের, তাই নিজেদের মধ্যে কে আগে লেখা তাতে কিছু আসে যায় না।
+
+   হাতে মিলিয়ে দেখি:
 
    ```c
-   int r = 10 + 20 * 30;   /* * first: 10 + 600 = 610 */
-   int s = 20 / 5 * 2;     /* same level, left to right: (20/5)*2 = 8 */
+   10 + 20 * 30    /* 20*30 আগে: 10 + 600 = 610 */
+   20 / 5 * 2      /* একই স্তর, বাম থেকে: 4 * 2 = 8 */
+   20 - 6 / 2      /* 6/2 আগে: 20 - 3 = 17 */
    ```
 
-   ![Diagram showing 10 + 20 * 30 evaluated as 10 + 600 = 610 because multiplication has higher precedence](images/c-programming-operator-precedence-table.webp)
-   *Figure: Multiplication is done before addition. Source: GeeksforGeeks.*
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Why the other options are wrong:**
-   - **B) `* - / +`** — puts `-` above `/`, which is wrong.
-   - **C) `+ - / *`** — puts `+` and `-` first, the reverse of the real order.
-   - **D)** — printed exactly the same as A. In the original question (IndiaBix style) the options were `/ + * -`, `* - / +`, `+ - / *` and `/ * + -`, and the answer is `/ * + -`.
+   - (B) `-` বসেছে `/`-এর আগে। বিয়োগ কখনো ভাগের আগে হয় না।
+   - (C) যোগ-বিয়োগ আগে, গুণ-ভাগ পরে, পুরো উল্টো।
+   - (D) ছাপায় (A)-র মতোই, এটি ছাপার ভুল। সাধারণত এই প্রশ্নে অপশন দুটি আলাদা থাকে।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Level (high to low) | Operators | Associativity |
+   আগে থেকে পরে:
+
+   | স্তর | Operator | দিক |
    |---|---|---|
-   | Unary | `++ -- ! ~ (type) sizeof` | Right to left |
-   | Multiplicative | `* / %` | Left to right |
-   | Additive | `+ -` | Left to right |
-   | Relational | `< <= > >=` | Left to right |
-   | Equality | `== !=` | Left to right |
-   | Logical | `&&` then `\|\|` | Left to right |
-   | Conditional | `?:` | Right to left |
-   | Assignment | `= += -=` ... | Right to left |
+   | Unary | `++ -- !` | ডান থেকে বাম |
+   | গুণ জাতীয় | `* / %` | বাম থেকে ডান |
+   | যোগ জাতীয় | `+ -` | বাম থেকে ডান |
+   | তুলনা | `< <= > >=`, তারপর `== !=` | বাম থেকে ডান |
+   | Logical | `&&`, তারপর OR | বাম থেকে ডান |
+   | Conditional ও assignment | `?:`, তারপর `=` | ডান থেকে বাম |
+
+   - সন্দেহ হলে bracket দিন, `( )`-এর ভেতরেরটি আগে হয়।
 
    </blockquote>
    </details>
@@ -3123,32 +3901,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) a=2, c=2.** `c` is 1, which counts as *true*, so the conditional operator takes its first branch `c = 2`; the second branch `a = 0` is never run, so `a` stays 2.
+   **সঠিক উত্তর: (B) a=2, c=2।** `c`-এর মান 1, মানে শর্ত সত্য, তাই শুধু `c=2` চলে, `a=0` অংশে যাওয়াই হয় না।
 
-   The **conditional (ternary) operator** has the form `condition ? expr1 : expr2`. If the condition is non-zero (true), only `expr1` is evaluated; otherwise only `expr2` is evaluated. Read the intended statement like this:
+   **আগে বেসিকটা বুঝি**
 
-   ```c
-   int a = 2, c = 1;
-   c = c ? (c = 2) : (a = 0);
-   /* c is 1 -> true -> (c = 2) gives 2 -> c = 2; a is untouched */
-   ```
+   `শর্ত ? প্রথম অংশ : দ্বিতীয় অংশ`, এটি **conditional operator**, এক লাইনের `if-else`। শর্ত সত্য হলে শুধু প্রথম অংশ চলে, মিথ্যা হলে শুধু দ্বিতীয় অংশ। দুটি কখনো একসাথে চলে না।
 
-   Step 1: test `c` → 1 → true.
-   Step 2: evaluate `c = 2` → value 2.
-   Step 3: assign that 2 to `c`. Final: **a = 2, c = 2**. (Options B and C are printed the same.)
+   প্রশ্নের শর্তটি শুধু `c`, কোনো তুলনা নেই। C-তে নিয়ম হলো: মান 0 হলে মিথ্যা, 0 ছাড়া যেকোনো কিছু সত্য।
 
-   A local check confirmed this result in C++. Note one compiler detail: written *without* brackets, strict C does not accept `c=c? c=2:a=0;` — C parses it as `(c = c ? c=2 : a) = 0` and reports "expression is not assignable" (cppreference describes this rule). C++ accepts it and gives the answer above. The exam clearly expects B.
+   Statement-টি তাহলে এভাবে পড়তে হবে:
 
-   **Why the other options are wrong:**
-   - **A) a=0, c=0** — would need the false branch, but `c` was 1 (true).
-   - **C) a=2, c=2** — same as B (duplicate printing).
-   - **D) a=1, c=2** — nothing ever sets `a` to 1.
+   - `c = ( ... )` = পুরো ফলটা শেষে `c`-তে যাবে।
+   - `c ?` = `c` কি 0 ছাড়া কিছু?
+   - `c=2` = সত্য হলে এটি।
+   - `a=0` = মিথ্যা হলে এটি।
 
-   **Remember for the exam:**
-   - Only **one** of the two branches is evaluated.
-   - `?:` is the only **ternary** operator in C; it is right-to-left associative.
-   - Any non-zero value is true in C; 0 is false.
-   - In C, put brackets around an assignment used inside `?:`.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   | ধাপ | কী ঘটল | `a` | `c` |
+   |---|---|---|---|
+   | ধাপ ১ | শুরুর মান | 2 | 1 |
+   | ধাপ ২ | শর্ত `c` = 1, তাই সত্য | 2 | 1 |
+   | ধাপ ৩ | প্রথম অংশ `c=2` চলল | 2 | 2 |
+   | ধাপ ৪ | সেই 2 আবার `c`-তে বসল | 2 | 2 |
+
+   `a=0` কখনো চলেনি, তাই `a` আগের 2-ই রইল। শেষে a=2, c=2।
+
+   (একটি সূক্ষ্ম কথা: bracket ছাড়া `c=c? c=2:a=0;` লিখলে C compiler আসলে error দেয়, C++ মেনে নেয়। C-তে ঠিক লেখা হলো `c = c ? (c=2) : (a=0);`। প্রশ্নে এই অর্থই ধরা হয়েছে।)
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) a=0, c=0 হতো `c` শুরুতে 0 থাকলে, তখন দ্বিতীয় অংশ চলত।
+   - (C) ছাপায় (B)-র মতোই, ছাপার ভুল।
+   - (D) `a`-কে 1 বানায় এমন কিছু code-এ নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `?:`-এর দুই অংশের মাত্র একটি চলে। না চলা অংশের assignment-ও হয় না।
+   - C-তে 0 মিথ্যা, বাকি সব সত্য, -1-ও সত্য।
+   - Assignment-এরও একটি মান আছে: `(c = 2)`-এর মান 2।
+   - `?:`-এর ভেতরে assignment লিখলে bracket দিন।
 
    </blockquote>
    </details>
@@ -3165,31 +3957,53 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) all of the above.** `for`, `while` and `do-while` are all **iteration statements** (loops) in C: each one repeats a block of code while a condition is true.
+   **সঠিক উত্তর: (D) all of the above।** Iteration মানে বারবার করা, আর তিনটিই সেই কাজ করে।
 
-   **Iteration** means repeating the same steps again and again. C gives three loop forms:
+   **আগে বেসিকটা বুঝি**
+
+   **Iteration** মানে একই কাজ একাধিকবার করা। Program-এ এর জন্য যে ব্যবস্থা, তাকে বলে **loop**। C-তে loop তিন রকম: `for`, `while`, `do-while`।
+
+   তিনটির কাজ একই, শুধু সুবিধা আলাদা:
+
+   - `for`: শুরু, শর্ত আর বাড়ানো এক লাইনে থাকে। কতবার চলবে জানা থাকলে ভালো।
+   - `while`: শুধু শর্ত থাকে, আগে শর্ত দেখে। কতবার চলবে জানা না থাকলে ভালো।
+   - `do-while`: আগে একবার কাজ করে, পরে শর্ত দেখে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   `0 1 2` ছাপাতে তিনটিই ব্যবহার করে দেখি:
 
    ```c
-   for (i = 0; i < 3; i++) { ... }      /* count-controlled */
-   while (i < 3) { ...; i++; }          /* condition checked first */
-   do { ...; i++; } while (i < 3);      /* body runs first */
+   for (i = 0; i < 3; i++)
+       printf("%d ", i);
+
+   i = 0;
+   while (i < 3) { printf("%d ", i); i++; }
+
+   i = 0;
+   do { printf("%d ", i); i++; } while (i < 3);
    ```
 
-   All three do the same basic job; they differ only in where the condition is checked and how convenient they are.
+   - ধাপ ১: তিনটিতেই `printf` চলে 3 বার, output একই।
+   - ধাপ ২: অর্থাৎ তিনটিই iteration-এর উদাহরণ।
+   - ধাপ ৩: (A), (B), (C) তিনটিই সত্য, তাই সবচেয়ে সম্পূর্ণ উত্তর (D)।
 
-   **Why the other options are not the full answer:**
-   - **A) for, B) while, C) do-while** — each is correct alone, but the question asks for "an example", and since all three are iteration statements, "all of the above" is the best choice.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam:**
+   - (A) for ঠিক উদাহরণ, কিন্তু একা নয়।
+   - (B) while-ও ঠিক, কিন্তু একা নয়।
+   - (C) do-while-ও ঠিক, কিন্তু একা নয়। শুধু একটি বাছলে বাকি দুটিকে অস্বীকার করা হয়।
 
-   | Statement group | Members in C |
-   |---|---|
-   | Iteration (loops) | `for`, `while`, `do-while` |
-   | Selection | `if`, `if-else`, `switch` |
-   | Jump | `break`, `continue`, `goto`, `return` |
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - `for` and `while` are entry-controlled; `do-while` is exit-controlled.
-   - Recursion can also repeat work, but it is not an iteration statement.
+   | দল | কাজ | সদস্য |
+   |---|---|---|
+   | Iteration | বারবার করা | `for`, `while`, `do-while` |
+   | Selection | বেছে নেওয়া | `if`, `if-else`, `switch` |
+   | Jump | লাফ দেওয়া | `break`, `continue`, `goto`, `return` |
+
+   - **Recursion** (function নিজেকে নিজে ডাকা) দিয়েও কাজ বারবার হয়, তবে এটি iteration statement নয়।
+   - `switch` কোনো loop নয়, এ নিয়ে প্রায়ই ফাঁদ থাকে।
 
    </blockquote>
    </details>
@@ -3206,27 +4020,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) do-while.** A `do-while` loop executes its body first and only then checks the condition, so the body always runs at least once.
+   **সঠিক উত্তর: (C) do-while।** এর শর্ত থাকে একদম শেষে, তাই শর্ত পর্যন্ত পৌঁছানোর আগেই কাজ একবার হয়ে যায়।
 
-   A loop that checks the condition at the **end** is called an *exit-controlled* loop. Because the check comes after the body, even a condition that is false at the very start cannot stop the first pass.
+   **আগে বেসিকটা বুঝি**
+
+   Loop-এর দুটি অংশ: **body** (যে কাজ বারবার হবে) আর **condition** (চলতে থাকার শর্ত)। Condition কোথায় বসেছে, সেটাই এই প্রশ্নের সব:
+
+   - উপরে থাকলে সে দারোয়ানের মতো: শর্ত না মিললে ঢুকতেই দেয় না। একে বলে **entry-controlled**। `for` আর `while` এমন।
+   - নিচে থাকলে ঢোকার সময় কেউ আটকায় না, বেরোনোর সময় জিজ্ঞেস করে "আবার যাবে?" একে বলে **exit-controlled**। `do-while` এমন।
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```c
    int n = 0;
    do {
        printf("runs once\n");
-   } while (n > 5);   /* false, but the body already ran once */
+   } while (n > 5);
    ```
 
-   **Why the other options are wrong:**
-   - **A) While** — checks first; can run zero times.
-   - **B) for** — also checks first; can run zero times.
-   - **D) All of the above** — wrong, because `while` and `for` are not guaranteed to run.
+   - ধাপ ১: `n` = 0। `do`-তে কোনো শর্ত নেই, তাই সোজা ভেতরে।
+   - ধাপ ২: `runs once` ছাপা হলো।
+   - ধাপ ৩: এবার শর্ত `0 > 5`, মিথ্যা। Loop শেষ।
 
-   **Remember for the exam:**
-   - Entry-controlled (check first): `for`, `while` → minimum 0 runs.
-   - Exit-controlled (check last): `do-while` → minimum 1 run.
-   - Syntax: `do { body } while (condition);` — note the final semicolon.
-   - Typical uses of `do-while`: menu programs, "enter again until valid" input checks.
+   শর্ত একবারও সত্য হয়নি, তবু body একবার চলেছে। একই শর্তে `while (n > 5) { ... }` কিছুই ছাপত না।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) While উপরে শর্ত দেখে, 0 বার চলতে পারে।
+   - (B) for-ও উপরে শর্ত দেখে, 0 বার চলতে পারে।
+   - (D) All of the above নয়। "at least once"-এর নিশ্চয়তা while আর for দিতে পারে না। (তারা একাধিকবার চলতে *পারে*, কিন্তু চলবেই এমন নয়।)
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - "at least once", "guaranteed", "exit-controlled", "post-test" এই শব্দগুলো দেখলে উত্তর do-while।
+   - "entry-controlled", "pre-test" দেখলে for / while।
+   - `do { ... } while (cond);` শেষে semicolon আছে।
+   - ব্যবহার: menu দেখানো, সঠিক input না আসা পর্যন্ত আবার চাওয়া।
 
    </blockquote>
    </details>
@@ -3243,25 +4072,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) `char name [10];`.** When you read a string with `scanf("%s", name)`, the array name `name` already gives the address of its first element, so no `&` is needed.
+   **সঠিক উত্তর: (A) char name [10];।** `char` array-তে একটি শব্দ পড়তে শুধু `name` লিখলেই হয়, কারণ array-এর নাম নিজেই ঠিকানা।
 
-   `scanf` needs the **address** of the place where it should store the input. For a normal variable you write `&x`. But in C, when an array name is used in an expression, it automatically turns into a pointer to its first element (this is called *array decay*). So `name` already means `&name[0]`.
+   **আগে বেসিকটা বুঝি**
+
+   `scanf` keyboard থেকে মান নিয়ে memory-তে রাখে। রাখতে হলে তাকে জানতে হয় **কোথায়** রাখবে, অর্থাৎ ঠিকানা (address)।
+
+   - `&` চিহ্নের মানে "এর ঠিকানা"। `int age;` হলে `age` মানে ভেতরের মান, আর `&age` মানে তার ঠিকানা। তাই লিখতে হয় `scanf("%d", &age);`
+   - **Array** হলো পাশাপাশি অনেকগুলো ঘর। Array-এর শুধু নাম লিখলে C সেটিকে **প্রথম ঘরের ঠিকানা** ধরে নেয়। `name` আর `&name[0]` একই ঠিকানা। একে বলে **array decay**।
+
+   তাই যার নাম নিজেই ঠিকানা, তার আগে আবার `&` লাগে না।
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```c
    char name[10];
-   int age;
-   scanf("%s", name);   /* no & : name is already an address */
-   scanf("%d", &age);   /* & needed for a single int */
+   scanf("%s", name);        /* & নেই */
    ```
 
-   **Why the other options are wrong:**
-   - **B) `int name[10]`, C) `float name[10]`, D) `double name[10]`** — `scanf` has no format that reads a whole int/float/double array in one go. You read one element at a time, such as `scanf("%d", &name[i]);`, and each element needs `&`. Only a `char` array can be filled at once with `%s`.
+   - ধাপ ১: `char name[10]` = 10টি অক্ষরের ঘর। এতে একটি শব্দ বা **string** রাখা যায়।
+   - ধাপ ২: `%s` মানে "একটি পুরো শব্দ পড়ো"। `Rahim` লিখলে অক্ষরগুলো একবারেই পরপর ঘরে বসে যায়।
+   - ধাপ ৩: শুরুর ঠিকানা হিসেবে `name` যথেষ্ট, তাই `&` লাগে না।
 
-   **Remember for the exam:**
-   - `%s` stops reading at the first space; use `fgets(name, 10, stdin)` to read a full line.
-   - Pointer variables also need no `&`: `int *p = &x; scanf("%d", p);`
-   - Format codes: `%d` int, `%f` float, `%lf` double (in scanf), `%c` char, `%s` string.
-   - Forgetting `&` for an int is a common bug that causes a crash.
+   বাকি তিনটিও array, তবে তাদের জন্য `%s`-এর মতো "পুরো array একবারে পড়ো" কোনো format নেই। একটি একটি ঘর পড়তে হয়, আর একটি ঘরের জন্য `&` লাগে: `scanf("%d", &name[i]);`
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) `int` array: ঘরে ঘরে পড়তে `&name[i]` লাগে।
+   - (C) `float` array: একই কথা, `%f` দিয়ে `&name[i]`।
+   - (D) `double` array: একই কথা, `%lf` দিয়ে `&name[i]`।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `%s` দিয়ে string পড়তে `&` লাগে না। `%d`, `%f`, `%lf`, `%c` দিয়ে সাধারণ variable পড়তে লাগে।
+   - `%s` ফাঁকা জায়গা (space) পেলেই থামে। পুরো লাইন পড়তে `fgets(name, 10, stdin)`।
+   - 10 ঘরে সর্বোচ্চ 9 অক্ষর, শেষ ঘরে বসে `\0`। তাই নিরাপদ রূপ `scanf("%9s", name)`।
+   - Pointer-এও `&` লাগে না: `int *p = &x; scanf("%d", p);`
 
    </blockquote>
    </details>
@@ -3279,34 +4125,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) 3.** `Math.random()` gives a number from 0.0 up to (but not including) 1.0, so `2.5 + Math.random()` lies in [2.5, 3.5). `Math.round()` rounds every value in that range to 3, so `d` becomes 3.0.
+   **সঠিক উত্তর: (C) 3।** যোগফল সব সময় 2.5 থেকে 3.5-এর একটু নিচে থাকে, আর এই পুরো এলাকার সব সংখ্যা round করলে 3 হয়।
 
-   This is **Java** code (the question writes `math.random()`, but Java is case-sensitive; it must be `Math.random()`, otherwise it will not compile).
+   **আগে বেসিকটা বুঝি**
 
-   - **`Math.random()`** returns a `double` r with 0.0 ≤ r < 1.0.
-   - **`Math.round(x)`** returns the closest whole number. For halfway values it rounds **up**: it works like `floor(x + 0.5)`.
+   এটি Java-র code। (Java-তে লেখা হয় `Math.random()`, M বড় হাতের। প্রশ্নে `math` ছাপার ভুল।) দুটি method বুঝতে হবে:
 
-   Step 1: smallest sum = 2.5 + 0.0 = 2.5 → `Math.round(2.5)` = 3.
-   Step 2: largest sum is just below 3.5 (e.g. 3.4999) → rounds to 3.
-   Step 3: every value in [2.5, 3.5) rounds to 3. The `long` result 3 is stored in a `double`, so `d = 3.0`.
+   - `Math.random()` = প্রতিবার একটি এলোমেলো দশমিক সংখ্যা দেয়। সবচেয়ে ছোট হতে পারে 0.0, আর সব সময় 1.0-এর **কম**। যেমন 0.27 বা 0.9999, কিন্তু কখনো 1.0 নয়।
+   - `Math.round()` = সবচেয়ে কাছের পূর্ণসংখ্যা দেয়। ঠিক মাঝখানে, যেমন 2.5 হলে, উপরেরটি নেয়: 3।
 
-   A local test with one million random runs always gave 3.0.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong:**
-   - **A) 2** — would need a sum below 2.5, which is impossible.
-   - **B) 2.5** — `Math.round` never returns a fraction.
-   - **D) 4** — would need a sum of 3.5 or more, but `Math.random()` never reaches 1.0.
+   এলোমেলো সংখ্যা জানা নেই, তাই দুই প্রান্ত পরীক্ষা করি:
 
-   **Remember for the exam:**
+   - ধাপ ১: সবচেয়ে ছোট যোগফল = 2.5 + 0.0 = 2.5। Round করলে 3।
+   - ধাপ ২: সবচেয়ে বড় যোগফল 2.5 + 0.9999... = 3.4999..., অর্থাৎ 3.5-এর একটু কম। Round করলে 3।
+   - ধাপ ৩: মাঝের সব সংখ্যাও 3-এর সবচেয়ে কাছে, তাই ফল সব সময় **3**।
 
-   | Method | 2.5 | -2.5 | 3.7 |
-   |---|---|---|---|
-   | `Math.round()` | 3 | -2 | 4 |
-   | `Math.floor()` | 2.0 | -3.0 | 3.0 |
-   | `Math.ceil()` | 3.0 | -2.0 | 4.0 |
+   ![সংখ্যারেখায় 2.5 (আছে) থেকে 3.5 (নেই) পর্যন্ত এলাকার সব মান round হয়ে 3](images/c-programming-math-round-range-0071.svg)
+   *সবুজ এলাকার যেকোনো সংখ্যার সবচেয়ে কাছের পূর্ণসংখ্যা 3।*
 
-   - `Math.round(double)` returns `long`; `Math.round(float)` returns `int`.
-   - Random int from 1 to 6: `(int)(Math.random() * 6) + 1`.
+   `d` একটি `double`, তাই ভেতরে থাকে 3.0। মান 3-ই।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) 2 পেতে যোগফল 2.5-এর কম হতে হতো, তা অসম্ভব।
+   - (B) 2.5 একটি দশমিক সংখ্যা। `Math.round` পূর্ণসংখ্যা ছাড়া কিছু দেয় না।
+   - (D) 4 পেতে যোগফল 3.5 বা বেশি লাগত। `Math.random()` কখনো 1.0 হয় না, তাই 3.5-এ পৌঁছায় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Method | কাজ | 2.5 | -2.5 | 3.7 |
+   |---|---|---|---|---|
+   | `Math.round` | কাছেরটি | 3 | -2 | 4 |
+   | `Math.floor` | নিচেরটি | 2.0 | -3.0 | 3.0 |
+   | `Math.ceil` | উপরেরটি | 3.0 | -2.0 | 4.0 |
+
+   - `Math.random()`-এর সীমা: 0.0 সহ, 1.0 বাদে।
+   - 1 থেকে 6 পর্যন্ত এলোমেলো পূর্ণসংখ্যা: `(int)(Math.random() * 6) + 1`।
+   - `Math.round(double)` দেয় `long`, `Math.round(float)` দেয় `int`।
 
    </blockquote>
    </details>
@@ -3323,26 +4180,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Float.** In C, the `switch` expression and each `case` label must be an **integer type**. A `float` is not allowed, so it cannot be checked with `switch`.
+   **সঠিক উত্তর: (c) Float।** `switch-case`-এ শুধু integer জাতীয় মান দেওয়া যায়, দশমিক সংখ্যা দেওয়া যায় না।
 
-   `switch` jumps to the `case` whose constant exactly equals the value. Floating-point numbers are stored only approximately (2.3 may really be 2.2999999...), so exact matching is unreliable. That is why C allows only integer constant expressions as case labels. Compiling `switch` on a `float` gives an error such as "statement requires expression of integer type".
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(a) Character** — allowed, because a `char` is stored as an integer code, e.g. `case 'A':` (65).
-   - **(b) Integer** — allowed; the normal case.
-   - **(d) None of the above** — wrong, because Float cannot be used.
+   `switch`-কে lift-এর button-এর মতো ভাবুন। 1, 2, 3 চাপলে ঠিক সেই তলায় যায়। 2.37 তলার কোনো button নেই। `switch`-ও তেমনি আলাদা আলাদা, গোনা যায় এমন মান নিয়ে কাজ করে:
 
-   **Remember for the exam:**
+   - `switch (x)`: `x` হলো যে মানটি পরীক্ষা হবে।
+   - `case 2:`: "`x` কি ঠিক 2?"
 
-   | Allowed in switch | Not allowed |
-   |---|---|
-   | `int`, `char`, `long`, `short`, `enum` | `float`, `double` |
-   | constant expressions (`3+4`) | variables or ranges as labels (in standard C) |
-   | | strings in C (Java allows String since Java 7) |
+   C-র নিয়ম: `x` হতে হবে **integer type**, আর `case`-এর পাশের মানটি হতে হবে integer constant, মানে আগে থেকে লেখা নির্দিষ্ট পূর্ণসংখ্যা।
 
-   - Duplicate case values → compile error.
-   - Missing `break` → fall-through to the next case.
-   - Use an `if-else` ladder when you need float or range checks.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   কোনটি integer type-এর মধ্যে পড়ে দেখি:
+
+   | লেখা | চলে? | কারণ |
+   |---|---|---|
+   | `case 'A':` | হ্যাঁ | `'A'` ভেতরে সংখ্যা 65 |
+   | `case 5:` | হ্যাঁ | সরাসরি পূর্ণসংখ্যা |
+   | `case 2.3:` | না | float, compile error |
+
+   তাই যেটি পরীক্ষা করা যায় **না**, সেটি Float।
+
+   Float বাদ দেওয়ার যুক্তিও আছে। 2.3-এর মতো সংখ্যা computer হুবহু রাখতে পারে না, খুব কাছের একটি মান রাখে। তাই "ঠিক সমান কি না" প্রশ্নের উত্তর নির্ভরযোগ্য হতো না।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Character চলে, কারণ `char` আসলে ছোট একটি integer।
+   - (b) Integer চলে, `switch` এর জন্যই বানানো।
+   - (d) None of the above নয়, Float-ই সেই নিষিদ্ধ type।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - চলে: `int`, `char`, `short`, `long`, `enum`। চলে না: `float`, `double`, string।
+   - Java 7 থেকে `switch`-এ String চলে, C-তে চলে না।
+   - `case x:` (variable) আর `case x > 5:` ধরনের শর্ত লেখা যায় না, `case 3+4:` লেখা যায়।
+   - Float বা range লাগলে `if-else if` ব্যবহার করুন, যেমন `if (f > 2.0 && f < 3.0)`।
+   - প্রতিটি `case`-এর শেষে `break` না দিলে পরের `case`-ও চলে।
 
    </blockquote>
    </details>
@@ -3365,29 +4240,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Undefined.** `argv` holds one entry for each command-line argument, so its length depends on how many arguments the user types when running the program. The C language sets no fixed maximum, so it is "undefined" at compile time.
+   **সঠিক উত্তর: (C) Undefined।** `argv` কত বড় হবে তা ঠিক হয় program চালানোর সময় user কয়টি শব্দ লেখে তা দিয়ে, code-এ কোনো সীমা লেখা নেই।
 
-   `main` can receive **command-line arguments** — words typed after the program name, like `./prog hello 42`.
-   - `argc` (*argument count*) = number of arguments, including the program name.
-   - `argv` (*argument vector*) = an array of pointers to strings, one per argument.
+   **আগে বেসিকটা বুঝি**
 
-   ```c
-   /* run as: ./prog hello 42 */
-   /* argc = 3, argv[0] = "./prog", argv[1] = "hello", argv[2] = "42", argv[3] = NULL */
-   ```
+   Program চালানোর সময় নামের পরে বাড়তি শব্দ লেখা যায়, যেমন `./prog hello 42`। এগুলোকে বলে **command-line argument**। এই শব্দগুলো `main`-এর কাছে পৌঁছায় দুটি variable দিয়ে:
 
-   Since the user decides how many words to type, the size of `argv` is not known when the code is compiled. The only real limit comes from the operating system (for example `ARG_MAX` on Linux, about 32 K characters on Windows), and it differs from system to system.
+   - `int argc` (argument count) = মোট কয়টি শব্দ, program-এর নামসহ।
+   - `char *argv[]` (argument vector) = শব্দগুলোর তালিকা। প্রতিটি ঘরে একটি শব্দের ঠিকানা (pointer) থাকে।
 
-   **Why the other options are wrong:**
-   - **A) 0** — `argv` always has at least `argv[0]` (normally the program name) plus a final NULL.
-   - **B) 1** — that is only the case when no extra argument is given.
-   - **D) -1** — a length can never be negative.
+   ![./prog hello 42 চালালে argc 3; argv[0] ./prog, argv[1] hello, argv[2] 42, argv[3] NULL](images/c-programming-argv-array-0073.svg)
+   *তিনটি শব্দ, তাই `argc` = 3। শেষে সব সময় একটি NULL থাকে।*
 
-   **Remember for the exam:**
-   - `argv[0]` is the program name; `argv[argc]` is always `NULL`.
-   - `argc` is at least 1 in normal use.
-   - All arguments arrive as **strings**; use `atoi()` to turn "42" into a number.
-   - `argv` is `char *argv[]`, which is the same as `char **argv`.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: `char *argv[]`-এ `[ ]` খালি। Code-এ কোনো মাপ দেওয়া নেই।
+   - ধাপ ২: `./prog` চালালে `argc` = 1, `./prog a b c` চালালে `argc` = 4। একই code, প্রতিবার আলাদা মাপ।
+   - ধাপ ৩: C ভাষা কোনো সর্বোচ্চ সংখ্যা বেঁধে দেয়নি। তাই code দেখে maximum বলা যায় না, উত্তর **Undefined**।
+
+   বাস্তবে একটি সীমা আসে operating system থেকে, আর তা একেক system-এ একেক রকম। যেমন Windows-এ পুরো command line সর্বোচ্চ 32767 অক্ষর।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) 0 নয়। সাধারণভাবে চালালে অন্তত program-এর নাম `argv[0]`-তে থাকে।
+   - (B) 1 শুধু তখন, যখন নামের পরে কিছু লেখা হয় না। এটি maximum নয়।
+   - (D) -1 কোনো array-এর মাপ হতেই পারে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `argv[0]` = program-এর নাম, প্রথম আসল argument `argv[1]`।
+   - `argv[argc]` সব সময় `NULL`।
+   - সব argument আসে **string** হয়ে। `"42"`-কে সংখ্যা বানাতে `atoi(argv[2])`।
+   - `char *argv[]` আর `char **argv` parameter হিসেবে একই।
 
    </blockquote>
    </details>
@@ -3404,24 +4288,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) Above all (as per the exam key).** The question is badly worded, but the idea behind it is that keywords, constants and `volatile` are all parts (tokens/keywords) used when writing a structured C program, so "all of the above" is the intended answer.
+   **সঠিক উত্তর: (D) Above all।** প্রশ্নটির ভাষা দুর্বল, তবে keyword, constant আর `volatile` তিনটিই C program লেখার অংশ, তাই answer key-তে "সবগুলো" ধরা হয়েছে।
 
-   C is a **structured programming language**: programs are built from blocks, functions and control statements (sequence, selection, iteration). The smallest pieces of a C program are called **tokens**. The main kinds of tokens are keywords, identifiers, constants, strings, operators and punctuators.
+   **আগে বেসিকটা বুঝি**
 
-   ![Six kinds of tokens in C: punctuators, keywords, strings, operators, constants and identifiers](images/c-programming-tokens-types.webp)
-   *Figure: Tokens in C. Source: GeeksforGeeks.*
+   **Structured programming** মানে program-কে এলোমেলো লাফ (`goto`) ছাড়া, ছোট ছোট block ও function-এ গুছিয়ে লেখা। এতে তিন ধরনের গঠন লাগে:
 
-   - **Keywords** — reserved words with a fixed meaning, e.g. `int`, `if`, `while`, `return`.
-   - **Constants** — fixed values such as `10`, `3.14`, `'A'`; also variables marked `const`.
-   - **`volatile`** — itself a C keyword (a *type qualifier*). It tells the compiler that a variable can change outside the program's control (for example by hardware), so it must not optimise reads of it away.
+   - **Sequence**: লাইনগুলো পরপর চলে।
+   - **Selection**: শর্ত দেখে পথ বাছা (`if`, `switch`)।
+   - **Iteration**: বারবার করা (`for`, `while`)।
 
-   Because each of A, B and C is a genuine part of C, the exam key picks D.
+   C একটি structured language। C-র একটি program ভাঙতে ভাঙতে সবচেয়ে ছোট যে অর্থপূর্ণ টুকরো পাওয়া যায়, তাকে বলে **token**। যেমন `int x = 10;`-এ টুকরো পাঁচটি: `int`, `x`, `=`, `10`, `;`।
 
-   **Remember for the exam:**
-   - C89 has **32 keywords**; C99 added 5 (`inline`, `restrict`, `_Bool`, `_Complex`, `_Imaginary`).
-   - Type qualifiers: `const`, `volatile` (and `restrict` in C99).
-   - Storage classes: `auto`, `register`, `static`, `extern`.
-   - Structured programming uses three control structures: sequence, selection, iteration (no `goto` needed).
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রতিটি অপশন C-র অংশ কি না দেখি:
+
+   - ধাপ ১: **Keywords** = C-র সংরক্ষিত শব্দ, যেমন `int`, `if`, `while`। Token-এর একটি ধরন।
+   - ধাপ ২: **Constant** = যে মান বদলায় না, যেমন `10`, `3.14`, `'A'`। এটিও token-এর একটি ধরন।
+   - ধাপ ৩: **`volatile`** = নিজেই একটি keyword। এটি compiler-কে বলে, "এই variable-এর মান program-এর বাইরে থেকেও (যেমন hardware) বদলাতে পারে, তাই প্রতিবার memory থেকে নতুন করে পড়ো।"
+
+   তিনটিই C-তে আছে, তাই উত্তর Above all।
+
+   **একটু সাবধান:** কড়াভাবে ধরলে constant কোনো keyword নয়, আর এগুলো structured programming-এর আলাদা কোনো "keyword"-ও নয়। প্রশ্নটি এভাবেই এসেছে, আর key-তে (D) দেওয়া।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Keywords ঠিক, কিন্তু একমাত্র নয়।
+   - (B) Constant-ও C-র অংশ, একা বাছলে বাকি দুটি বাদ পড়ে।
+   - (C) `volatile` একটি মাত্র keyword, তাই এটিও একা পুরো উত্তর নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - C-র token: keyword, identifier, constant, string, operator, special symbol।
+   - C89-এ keyword **32টি**। C99 আরও 5টি যোগ করে: `inline`, `restrict`, `_Bool`, `_Complex`, `_Imaginary`।
+   - Type qualifier: `const`, `volatile`, আর C99 থেকে `restrict`।
+   - Storage class: `auto`, `register`, `static`, `extern`।
+   - Structured programming-এর তিন গঠন: sequence, selection, iteration।
 
    </blockquote>
    </details>
@@ -3438,34 +4341,49 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Skip the rest of the current iteration and move to the next.** When `continue` runs, the remaining statements in that pass of the loop are skipped and the loop goes on with its next iteration.
+   **সঠিক উত্তর: (d) Skip the rest of the current iteration and move to the next।** `continue` শুধু এই পাকের বাকিটুকু ছেড়ে দেয়, loop চলতে থাকে।
 
-   In a `for` loop, `continue` jumps to the **update** part (`i++`) and then to the condition. In `while` and `do-while`, it jumps straight to the **condition** check.
+   **আগে বেসিকটা বুঝি**
+
+   Loop-এর একবার ঘোরাকে বলে এক **iteration**। Loop 5 বার ঘুরলে 5টি iteration।
+
+   `continue`-এর কাজ বুঝতে গান শোনার app ভাবুন। কোনো গান ভালো না লাগলে "Next" চাপেন: ওই গানের বাকিটুকু বাদ, পরের গান শুরু। App বন্ধ হয় না। `continue` হলো সেই Next button, আর app বন্ধ করাটা `break`।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   1 থেকে 5-এর মধ্যে শুধু বিজোড় সংখ্যা ছাপাই:
 
    ```c
    for (int i = 1; i <= 5; i++) {
-       if (i % 2 == 0) continue;   /* skip even numbers */
-       printf("%d ", i);           /* prints 1 3 5 */
+       if (i % 2 == 0) continue;
+       printf("%d ", i);
    }
    ```
 
-   **Why the other options are wrong:**
-   - **(a) Exits the loop entirely** — that is what `break` does.
-   - **(b) Terminates the program** — that is `exit()` (or `return` from `main`).
-   - **(c) Re-execute the loop twice** — no C statement does this.
+   `i % 2 == 0` মানে 2 দিয়ে ভাগ করলে ভাগশেষ 0, অর্থাৎ জোড় সংখ্যা।
 
-   **Remember for the exam:**
+   | `i` | জোড়? | কী হলো |
+   |---|---|---|
+   | 1 | না | `1` ছাপা |
+   | 2 | হ্যাঁ | `continue`, `printf` বাদ |
+   | 3 | না | `3` ছাপা |
+   | 4 | হ্যাঁ | `continue`, `printf` বাদ |
+   | 5 | না | `5` ছাপা |
 
-   | Statement | Effect |
-   |---|---|
-   | `continue` | Next iteration |
-   | `break` | Leave the loop / switch |
-   | `return` | Leave the function |
-   | `exit(0)` | End the program |
-   | `goto label` | Jump to a label |
+   Output `1 3 5`। 2-তে `continue` হওয়ার পরও loop 3, 4, 5-এ গেছে। তাই (d)-র বর্ণনাই ঠিক।
 
-   - In a `while` loop, put the update (`i++`) **before** `continue`, or the loop may become infinite.
-   - `continue` cannot be used in a `switch` that is not inside a loop.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Loop থেকে পুরো বের হওয়া `break`-এর কাজ। তখন output হতো শুধু `1`।
+   - (b) Program বন্ধ করে `exit()`।
+   - (c) একই পাক দুবার চালানোর কোনো statement C-তে নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `continue`-এর পরে program কোথায় যায়: `for`-এ আগে `i++`, তারপর শর্ত; `while` ও `do-while`-এ সরাসরি শর্ত।
+   - `while` loop-এ `i++` যেন `continue`-এর **আগে** থাকে, নইলে `i` আটকে গিয়ে infinite loop হতে পারে।
+   - `continue` শুধু loop-এ চলে; `break` চলে loop ও `switch` দুটিতেই।
+   - `return` function শেষ করে, `goto` অন্য লাইনে লাফ দেয়।
 
    </blockquote>
    </details>
@@ -3482,30 +4400,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) do while loop.** A `do-while` loop checks its condition at the **end** (the exit) of each pass, so it is called an *exit-controlled* loop, and its body always runs at least once.
+   **সঠিক উত্তর: (c) do while loop।** এর শর্ত বসে loop থেকে বেরোনোর মুখে, একদম শেষে।
 
-   Loops are grouped by where the condition is tested:
-   - **Entry-controlled loop** — the condition is tested *before* the body. If it is false at the start, the body never runs. `for` and `while` are entry-controlled.
-   - **Exit-controlled loop** — the body runs first, then the condition is tested. `do-while` is the only one in C.
+   **আগে বেসিকটা বুঝি**
 
-   ![Flowchart of a do-while loop: the loop body executes first, then the condition is tested; true goes back to the body, false ends the loop](images/c-programming-do-while-loop-flowchart.png)
-   *Figure: Do-while loop — body first, test afterwards. Source: GeeksforGeeks.*
+   নামটাই ভেঙে দেখি: **exit** মানে বের হওয়া, **controlled** মানে নিয়ন্ত্রিত। অর্থাৎ যে loop-এর পাহারাদার (শর্ত) দাঁড়িয়ে আছে বের হওয়ার দরজায়। তেমনি **entry-controlled** মানে পাহারাদার ঢোকার দরজায়।
 
-   **Why the other options are wrong:**
-   - **(a) for loop** — entry-controlled; the test comes first.
-   - **(b) while loop** — entry-controlled; the test comes first.
-   - **(d) None of the above** — wrong, because do-while is exit-controlled.
+   - Entry-controlled: আগে শর্ত, সত্য হলে তবেই body (loop-এর কাজ)।
+   - Exit-controlled: আগে body, তারপর শর্ত, সত্য হলে আবার body।
 
-   **Remember for the exam:**
+   ![বামে while: ঢোকার মুখে শর্ত; ডানে do while: body-র পরে বেরোনোর মুখে শর্ত](images/c-programming-while-vs-do-while-0052.svg)
+   *হীরা আকৃতির শর্তের ঘরটি কোথায়, দেখুন: বামে উপরে, ডানে নিচে।*
 
-   | Loop | Type | Minimum runs | Ends with `;`? |
-   |---|---|---|---|
-   | `for` | Entry-controlled | 0 | No |
-   | `while` | Entry-controlled | 0 | No |
-   | `do-while` | Exit-controlled | 1 | Yes — `while(cond);` |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - Another name for entry-controlled is *pre-test loop*; for exit-controlled, *post-test loop*.
-   - Best uses of `do-while`: menus and repeated input checks.
+   প্রতিটি loop-এর লেখার ধরন থেকেই শর্তের জায়গা ধরা যায়:
+
+   - ধাপ ১: `for (i=0; i<5; i++) { body }`: শর্ত `i<5` আছে body-র **আগে**। Entry-controlled।
+   - ধাপ ২: `while (i<5) { body }`: শর্ত body-র **আগে**। Entry-controlled।
+   - ধাপ ৩: `do { body } while (i<5);`: শর্ত body-র **পরে**। এটাই exit-controlled।
+
+   ফল কী দাঁড়ায়? `do while`-এর body শর্ত মিথ্যা হলেও অন্তত একবার চলে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) for loop entry-controlled।
+   - (b) while loop-ও entry-controlled। নামে "while" দুটিতেই আছে, তাই গুলিয়ে ফেলবেন না: `do` আছে কি না দেখুন।
+   - (d) None of the above নয়, do while মিলে গেছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | | Entry-controlled | Exit-controlled |
+   |---|---|---|
+   | অন্য নাম | pre-test loop | post-test loop |
+   | কোনগুলো | `for`, `while` | `do while` |
+   | কমপক্ষে চলে | 0 বার | 1 বার |
+
+   - C-তে exit-controlled loop একটিই।
+   - `do while`-এর শেষে semicolon লাগে।
 
    </blockquote>
    </details>
@@ -3524,32 +4456,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) total_marks.** It uses only letters and an underscore, starts with a letter, and is not a keyword, so it follows every C naming rule.
+   **সঠিক উত্তর: (b) total_marks।** এতে শুধু অক্ষর আর underscore আছে, শুরু হয়েছে অক্ষর দিয়ে, আর এটি C-র সংরক্ষিত শব্দও নয়।
 
-   A **variable name** (an *identifier*) is the name you give to a memory location. C has strict rules for it:
+   **আগে বেসিকটা বুঝি**
 
-   - It may contain only letters (A–Z, a–z), digits (0–9) and the underscore `_`.
-   - It must start with a letter or an underscore, never a digit.
-   - It cannot contain spaces or special characters such as `-`, `@`, `#`, `$`.
-   - It cannot be a keyword such as `int`, `float`, `while`.
-   - It is case-sensitive: `Total` and `total` are different names.
+   **Variable** হলো memory-র একটি ঘর, যেখানে মান রাখা হয়। ঘরটিকে ডাকার জন্য যে নাম দিই, সেটিই variable name (আরেক নাম **identifier**)। নাম দেওয়ার নিয়ম চারটি:
 
-   **Why the other options are wrong:**
-   - **(a) 2 value** — starts with a digit and contains a space.
-   - **(c) float** — a reserved keyword (a data type).
-   - **(d) total-marks** — the hyphen is the minus operator, so C reads it as `total - marks`.
+   - **কী কী থাকতে পারে:** অক্ষর (`A-Z`, `a-z`), অঙ্ক (`0-9`) আর underscore (`_`)। আর কিছু নয়।
+   - **শুরু:** অক্ষর বা `_` দিয়ে, অঙ্ক দিয়ে নয়।
+   - **ফাঁকা জায়গা:** space চলবে না।
+   - **Keyword নয়:** `int`, `float`, `while`-এর মতো শব্দ C নিজের কাজে রেখে দিয়েছে, নাম হিসেবে দেওয়া যাবে না।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Name | Valid? | Reason |
-   |---|---|---|
-   | `_count` | Yes | may start with `_` |
-   | `num1` | Yes | digit allowed after first char |
-   | `1num` | No | starts with a digit |
-   | `my var` | No | space |
-   | `my-var` | No | hyphen |
-   | `int` | No | keyword |
-   | `Int` | Yes | C is case-sensitive, so not a keyword |
+   প্রতিটি নাম চার নিয়মে যাচাই করি:
+
+   | নাম | চিহ্ন ঠিক? | শুরু ঠিক? | Keyword নয়? | ফল |
+   |---|---|---|---|---|
+   | `2 value` | না, space আছে | না, `2` | হ্যাঁ | অবৈধ |
+   | `total_marks` | হ্যাঁ | হ্যাঁ, `t` | হ্যাঁ | **বৈধ** |
+   | `float` | হ্যাঁ | হ্যাঁ | না | অবৈধ |
+   | `total-marks` | না, `-` আছে | হ্যাঁ | হ্যাঁ | অবৈধ |
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) `2 value`-এ দুটি ভুল: অঙ্ক দিয়ে শুরু, মাঝে space।
+   - (c) `float` একটি keyword, দশমিক সংখ্যার data type।
+   - (d) `total-marks`-এ `-` হলো বিয়োগ চিহ্ন। C পড়বে "`total` থেকে `marks` বিয়োগ"।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `_` (underscore) চলে, `-` (hyphen) চলে না। এই দুটির পার্থক্যই সবচেয়ে বেশি আসে।
+   - বৈধ: `_count`, `num1`, `value2`। অবৈধ: `1num`, `my var`, `a@b`।
+   - C **case-sensitive**: `Total` আর `total` দুটি আলাদা নাম।
+   - তাই `Int` বৈধ নাম (keyword হলো ছোট হাতের `int`), তবে না দেওয়াই ভালো।
 
    </blockquote>
    </details>
@@ -3566,34 +4506,48 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) int.** In C, the `int` data type stores **whole numbers** (integers) — numbers with no fractional part, such as -5, 0 and 42.
+   **সঠিক উত্তর: (ঘ) int।** `int` হলো integer-এর সংক্ষেপ, মানে পূর্ণসংখ্যা, যাতে দশমিক অংশ নেই।
 
-   A **data type** tells the compiler what kind of value a variable holds and how much memory it needs. C's basic (primary) data types are:
+   **আগে বেসিকটা বুঝি**
 
-   - `int` — whole numbers, usually 4 bytes (range about −2.1 billion to +2.1 billion).
-   - `float` — numbers with a decimal point, single precision, 4 bytes.
-   - `double` — numbers with a decimal point, double precision, 8 bytes.
-   - `char` — a single character such as `'A'`, 1 byte (stored as its ASCII code).
+   **Whole number** বা পূর্ণসংখ্যা মানে ভাঙা অংশ ছাড়া সংখ্যা: 0, 42, -5। আর 3.14 পূর্ণসংখ্যা নয়।
 
-   ![Tree of C data types: basic types int, float, double, char, bool, void; derived types array, pointer, function; user-defined types union, structure, enum](images/c-programming-data-types-classification.webp)
-   *Figure: Classification of data types in C. Source: GeeksforGeeks.*
+   **Data type** হলো variable-এর ধরন। এটি compiler-কে দুটি কথা জানায়: ঘরে কী জাতীয় জিনিস থাকবে, আর কতটা জায়গা লাগবে। রান্নাঘরে যেমন চালের জন্য একরকম পাত্র, তেলের জন্য আরেক রকম।
 
-   **Why the other options are wrong:**
-   - **(ক) float** — stores real numbers with a fraction, e.g. 3.14.
-   - **(খ) double** — also stores fractional numbers, with more precision than float.
-   - **(গ) char** — meant for single characters. (It is technically a small integer type, but it is not the type used for whole numbers in general.)
+   | Data type | কী রাখে | উদাহরণ |
+   |---|---|---|
+   | `int` | পূর্ণসংখ্যা | `int age = 25;` |
+   | `float` | দশমিক সংখ্যা | `float pi = 3.14f;` |
+   | `double` | দশমিক সংখ্যা, বেশি নিখুঁত | `double d = 3.14159265;` |
+   | `char` | একটি অক্ষর | `char g = 'A';` |
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Type | Typical size | Format specifier |
+   - ধাপ ১: প্রশ্নে চাওয়া হয়েছে whole number, অর্থাৎ দশমিক ছাড়া।
+   - ধাপ ২: `float` আর `double` দশমিকের জন্য, বাদ।
+   - ধাপ ৩: `char` অক্ষরের জন্য, বাদ।
+   - ধাপ ৪: থাকল **`int`**।
+
+   `int`-এ দশমিক দিলে কী হয়? `int x = 3.9;` লিখলে `x`-এ থাকে 3, দশমিকের পরের অংশ ফেলে দেওয়া হয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) `float` ভাঙা সংখ্যা রাখে, যেমন 3.14।
+   - (খ) `double`-ও তাই, শুধু আরও বেশি ঘর পর্যন্ত নিখুঁত।
+   - (গ) `char` একটি অক্ষর রাখে। ভেতরে সেটি ছোট একটি সংখ্যা (`'A'` = 65), তবে সাধারণ পূর্ণসংখ্যা রাখার type এটি নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Type | সাধারণ size | Format specifier |
    |---|---|---|
    | `char` | 1 byte | `%c` |
-   | `int` | 4 bytes | `%d` |
-   | `float` | 4 bytes | `%f` |
-   | `double` | 8 bytes | `%lf` |
+   | `int` | 4 byte | `%d` |
+   | `float` | 4 byte | `%f` |
+   | `double` | 8 byte | `%lf` |
 
-   - Modifiers `short`, `long`, `signed`, `unsigned` change the size or range of `int`.
-   - `void` means "no value".
+   - 4 byte `int`-এর সীমা: -2147483648 থেকে 2147483647।
+   - Size compiler-এর উপর নির্ভর করে; পুরনো 16-bit compiler-এ `int` 2 byte।
+   - `short`, `long`, `unsigned` দিয়ে `int`-এর size বা সীমা বদলানো যায়।
 
    </blockquote>
    </details>
@@ -3610,34 +4564,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: none of the printed options is a valid C variable name.** `2value` starts with a digit, `int` is a keyword, and both `total-marks` and `First-name` contain a hyphen, which is not allowed. The intended answer was almost certainly `First_name` (with an underscore), which is valid.
+   **সঠিক উত্তর: ছাপা অপশনগুলোর কোনোটিই নয়।** চারটি নামই C-র নাম দেওয়ার কোনো না কোনো নিয়ম ভাঙে। (ঘ) সম্ভবত `First_name` হওয়ার কথা ছিল, সেটি হলে বৈধ হতো।
 
-   A **variable name** (identifier) in C must follow these rules:
+   **আগে বেসিকটা বুঝি**
 
-   - Only letters, digits and the underscore `_` are allowed.
-   - The first character must be a letter or `_`, not a digit.
-   - No spaces and no special characters (`-`, `@`, `#`, `$`, `.`).
-   - It must not be a keyword such as `int`, `float`, `return`.
-   - Upper and lower case are different (`First_name` ≠ `first_name`).
+   **Variable name** হলো memory-র একটি ঘরের নাম, যেখানে আমরা মান রাখি। C সব নাম মানে না। নিয়মগুলো:
 
-   A hyphen is a problem because `-` is the **minus operator**. C reads `First-name` as "`First` minus `name`", not as one name.
+   - শুধু অক্ষর, অঙ্ক আর underscore (`_`) চলে।
+   - প্রথমটি অঙ্ক হতে পারবে না।
+   - Space বা `-`, `@`, `#`-এর মতো চিহ্ন চলে না।
+   - C-র **keyword** (আগে থেকে সংরক্ষিত শব্দ, যেমন `int`) নাম হতে পারে না।
 
-   **Why each printed option is wrong:**
-   - **(ক) 2value** — begins with a digit.
-   - **(খ) int** — a reserved keyword.
-   - **(গ) total-marks** — contains a hyphen.
-   - **(ঘ) First-name** — contains a hyphen too. Only the underscore form `First_name` would be valid; the hyphen is most likely a printing error in the question.
+   `-` আর `_` দেখতে কাছাকাছি, কিন্তু আলাদা। `-` হলো বিয়োগ চিহ্ন, তাই `a-b` মানে "a বিয়োগ b"। `_` কোনো হিসাব করে না, তাই নামের ভেতরে শব্দ জোড়ার কাজে লাগে।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Name | Valid? |
-   |---|---|
-   | `First_name`, `_temp`, `value2` | Yes |
-   | `2value` | No — digit first |
-   | `First-name`, `total-marks` | No — hyphen |
-   | `my name` | No — space |
-   | `int`, `float`, `while` | No — keywords |
-   | `Int`, `FLOAT` | Yes — case differs from the keyword |
+   - ধাপ ১: `2value`: শুরুতে `2`, অঙ্ক। বাদ।
+   - ধাপ ২: `int`: keyword। বাদ।
+   - ধাপ ৩: `total-marks`: `-` আছে। C পড়ে `total - marks`। বাদ।
+   - ধাপ ৪: `First-name`: এতেও `-` আছে। C পড়ে `First - name`। বাদ।
+
+   কেউ টিকল না। প্রশ্নকর্তা খুব সম্ভব (ঘ)-তে `First_name` চেয়েছিলেন, ছাপায় underscore-এর জায়গায় hyphen বসে গেছে। পরীক্ষায় এমন অবস্থায় (ঘ)-ই সবচেয়ে কাছের উত্তর।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) `2value` অঙ্ক দিয়ে শুরু। `value2` হলে ঠিক হতো।
+   - (খ) `int` একটি data type-এর নাম, তাই সংরক্ষিত।
+   - (গ) `total-marks`-এ hyphen। `total_marks` হলে ঠিক হতো।
+   - (ঘ) `First-name`-এ hyphen। `First_name` হলে ঠিক হতো।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | নাম | বৈধ? | কারণ |
+   |---|---|---|
+   | `First_name`, `_temp`, `value2` | হ্যাঁ | সব নিয়ম মানে |
+   | `2value` | না | অঙ্ক দিয়ে শুরু |
+   | `First-name` | না | hyphen |
+   | `my name` | না | space |
+   | `float` | না | keyword |
+
+   - C case-sensitive: `First_name` আর `first_name` আলাদা variable।
 
    </blockquote>
    </details>
@@ -3654,24 +4620,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Mid-level language.** C is usually called a **middle-level language** because it has the features of a high-level language (functions, loops, readable syntax) and also lets you work close to the hardware (pointers, direct memory access, bit operations).
+   **সঠিক উত্তর: (B) Mid-level language।** C মানুষের পড়ার মতো সহজ, আবার computer-এর memory পর্যন্ত সরাসরি পৌঁছাতে পারে, তাই একে মাঝামাঝি স্তরে রাখা হয়।
 
-   Programming languages are often placed on three levels:
-   - **Low-level** — machine code and assembly; very close to the hardware and hard for humans to read.
-   - **High-level** — Python, Java and similar; easy to read, and the hardware details are hidden.
-   - **Middle-level** — C (and C++); readable like a high-level language but able to handle memory addresses, registers and bits like a low-level one.
+   **আগে বেসিকটা বুঝি**
 
-   That mix is why C is used both for **system programming** (operating systems such as UNIX, device drivers, embedded systems) and for normal applications. GeeksforGeeks describes C as sitting between low-level assembly and high-level user-friendly languages. (Some authors simply call C a high-level language, but exam keys use "middle-level".)
+   Programming language-এর "level" মানে ভাষাটি **hardware-এর কত কাছে, আর মানুষের ভাষার কত কাছে**।
 
-   **Why the other options are wrong:**
-   - **A) Low level language** — C is not machine code or assembly; it needs a compiler and is portable.
-   - **C) High level language** — partly true, but it ignores C's low-level abilities, so it is not the standard exam answer.
-   - **D) None of these** — wrong, because B fits.
+   ![তিন স্তর: নিচে hardware-এর কাছে low-level (machine code, assembly), মাঝে C, উপরে মানুষের কাছে high-level (Python, Java)](images/c-programming-language-levels-0080.svg)
+   *মাঝের সবুজ ঘরটি দেখুন: C দুই দিকেরই সুবিধা রাখে।*
 
-   **Remember for the exam:**
-   - C was developed by **Dennis Ritchie** at **Bell Labs** in **1972**, mainly to write UNIX.
-   - C is a **procedural**, **structured**, **compiled** language.
-   - Its predecessor was **B** (by Ken Thompson), which came from BCPL.
+   - **Low-level**: machine code (শুধু 0 আর 1) ও assembly (`MOV`, `ADD`-এর মতো ছোট নির্দেশ)। Hardware-এর খুব কাছে, মানুষের জন্য কঠিন।
+   - **High-level**: Python, Java। ইংরেজির মতো পড়া যায়, hardware-এর খুঁটিনাটি লুকানো থাকে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   C-তে দুই দিকের জিনিসই আছে:
+
+   - ধাপ ১: High-level-এর মতো: `if`, `for`, function, পড়ার মতো নাম।
+   - ধাপ ২: Low-level-এর মতো: **pointer** দিয়ে memory-র ঠিকানা ধরে কাজ করা, `&`, `<<` দিয়ে আলাদা আলাদা bit বদলানো।
+   - ধাপ ৩: দুটি একসাথে থাকায় নাম **mid-level** (বা middle-level) language।
+
+   এ কারণেই C দিয়ে operating system (UNIX) ও device driver লেখা যায়, আবার সাধারণ application-ও।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Low level নয়। C-কে আগে compiler দিয়ে machine code বানাতে হয়, আর একই code অল্প বদলে নানা computer-এ চলে।
+   - (C) High level আংশিক সত্য, অনেক লেখক C-কে high-level-ই বলেন। তবে pointer ও bit-এর কাজের জন্য পরীক্ষায় প্রচলিত উত্তর mid-level।
+   - (D) None of these নয়, (B) মেলে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - C তৈরি করেন **Dennis Ritchie**, **Bell Labs**-এ, **1972** সালের দিকে, UNIX-এর কাজের জন্য।
+   - ধারা: BCPL, তারপর B (Ken Thompson), তারপর C।
+   - C একটি procedural, structured ও compiled language।
+   - Assembly-ও low-level; শুধু machine code computer সরাসরি বোঝে।
 
    </blockquote>
    </details>
@@ -3688,24 +4670,49 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) star.** `struct`, `int` and `float` are reserved C keywords, but `star` is just an ordinary word, so it is not a keyword and can even be used as a variable name.
+   **সঠিক উত্তর: (C) star।** `struct`, `int`, `float` C-র সংরক্ষিত শব্দ, কিন্তু `star` সাধারণ একটি ইংরেজি শব্দ।
 
-   A **keyword** is a reserved word that already has a fixed meaning for the compiler. You cannot use a keyword as a variable or function name. All C keywords are written in lowercase.
+   **আগে বেসিকটা বুঝি**
 
-   - `struct` — defines a structure (a group of related variables).
-   - `int` — the integer data type.
-   - `float` — the single-precision floating-point data type.
-   - `star` — not in the keyword list. (Do not confuse it with the `*` symbol, which is an operator, not a keyword.)
+   **Keyword** হলো যে শব্দের অর্থ C আগেই ঠিক করে রেখেছে। যেমন `int` দেখলেই compiler বোঝে "এবার পূর্ণসংখ্যার variable আসছে"। তাই এই শব্দগুলো আপনি নিজের variable বা function-এর নাম হিসেবে দিতে পারবেন না।
 
-   **Why the other options are wrong:**
-   - **A) struct, B) int, D) float** — all three are real keywords, so they cannot be the answer to "which is NOT a keyword".
+   চেনার সহজ পরীক্ষা: শব্দটিকে variable-এর নাম বানিয়ে দেখুন।
 
-   **Remember for the exam:**
-   - C89/ANSI C has **32 keywords**.
-   - Data-type keywords: `char`, `int`, `float`, `double`, `void`, `short`, `long`, `signed`, `unsigned`.
-   - Control keywords: `if`, `else`, `switch`, `case`, `default`, `for`, `while`, `do`, `break`, `continue`, `goto`, `return`.
-   - Others: `struct`, `union`, `enum`, `typedef`, `sizeof`, `const`, `volatile`, `auto`, `register`, `static`, `extern`.
-   - Common traps that are **not** C keywords: `string`, `main`, `printf`, `include`, `define`, `boolean`, `star`.
+   ```c
+   int star = 5;    /* ঠিক আছে, star keyword নয় */
+   int float = 5;   /* compile error, float keyword */
+   ```
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: `struct` = কয়েকটি আলাদা data এক দলে রাখার keyword। যেমন ছাত্রের নাম ও রোল একসাথে।
+   - ধাপ ২: `int` = পূর্ণসংখ্যার data type, keyword।
+   - ধাপ ৩: `float` = দশমিক সংখ্যার data type, keyword।
+   - ধাপ ৪: `star` তালিকায় নেই। তাই "keyword নয়" প্রশ্নের উত্তর এটি।
+
+   C-তে `*` চিহ্নকে মুখে "star" বলা হয় (গুণ আর pointer-এ লাগে)। কিন্তু সেটি একটি operator, `star` শব্দটি নয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) `struct` keyword।
+   - (B) `int` keyword।
+   - (D) `float` keyword। প্রশ্ন চেয়েছে যেটি keyword **নয়**, তাই এ তিনটি বাদ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   C89 (ANSI C)-এ keyword মোট **32টি**, সব ছোট হাতের অক্ষরে:
+
+   | কাজ | Keyword |
+   |---|---|
+   | Data type | `char int float double void short long signed unsigned` |
+   | সিদ্ধান্ত ও loop | `if else switch case default for while do` |
+   | লাফ | `break continue goto return` |
+   | নিজের type বানানো | `struct union enum typedef` |
+   | Storage class | `auto register static extern` |
+   | অন্যান্য | `const volatile sizeof` |
+
+   - দেখতে keyword মনে হলেও নয়: `main`, `printf`, `scanf`, `include`, `define`, `string`।
+   - `Int` বা `FLOAT` keyword নয়, কারণ C বড়-ছোট হাতের অক্ষর আলাদা ধরে।
 
    </blockquote>
    </details>
@@ -3722,35 +4729,51 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) switch.** A `switch` statement can always be rewritten with `if ... else if ... else`, testing the same expression against each case value, because both are **selection statements**.
+   **সঠিক উত্তর: (A) switch।** `switch` আর `if` দুটিই শর্ত দেখে পথ বেছে নেয়, তাই `switch`-এর কাজ `if` দিয়ে করা যায়।
 
-   `switch` compares one integer value with several fixed constants. The same decision can be written as an `if-else` ladder:
+   **আগে বেসিকটা বুঝি**
+
+   একটি জিনিসকে আরেকটি দিয়ে replace করা যায় তখনই, যখন দুটির কাজ একই। তাই আগে জেনে নিই অপশনের কোনটির কাজ কী:
+
+   | অপশন | কাজ |
+   |---|---|
+   | `switch` | মান দেখে একটি পথ **বেছে নেয়** |
+   | structure | নানা রকম data এক নামে **জড়ো করে** |
+   | `return` | function থেকে মান নিয়ে **ফেরত আসে** |
+   | `for` | একই কাজ **বারবার করে** |
+
+   আর `if`-এর কাজ? শর্ত সত্য না মিথ্যা দেখে পথ **বেছে নেওয়া**। মিল শুধু `switch`-এর সাথে। দুটিকেই বলে **selection statement**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   বারের নাম দেখানোর একটি `switch`-কে `if`-এ বদলাই:
 
    ```c
-   /* switch version */
    switch (day) {
-       case 1:  puts("Sat"); break;
-       case 2:  puts("Sun"); break;
-       default: puts("Other");
+       case 1:  printf("Sat"); break;
+       case 2:  printf("Sun"); break;
+       default: printf("Other");
    }
-   /* if-else version */
-   if (day == 1)      puts("Sat");
-   else if (day == 2) puts("Sun");
-   else               puts("Other");
    ```
 
-   The `default` part plays the role of the final `else`. The opposite is not always possible: `if` can test ranges (`x > 50`), floats and complex conditions that `switch` cannot.
+   - ধাপ ১: `case 1:` বদলে লিখি `if (day == 1) printf("Sat");`
+   - ধাপ ২: `case 2:` বদলে লিখি `else if (day == 2) printf("Sun");`
+   - ধাপ ৩: `default:` বদলে লিখি `else printf("Other");`
 
-   **Why the other options are wrong:**
-   - **B) structure** — `struct` groups data; it does not make decisions.
-   - **C) return** — ends a function and sends back a value.
-   - **D) for** — a loop that repeats code, not a one-time choice.
+   `day = 2` দিলে দুটি রূপেই `Sun` ছাপা হয়, `day = 9` দিলে `Other`। `break`-এর আর দরকার নেই, কারণ `else if`-এ একটি পথ চললে বাকিগুলো নিজে থেকেই বাদ যায়।
 
-   **Remember for the exam:**
-   - Selection statements: `if`, `if-else`, `else-if` ladder, `switch`.
-   - `switch` allows only integer-type values (`int`, `char`, `enum`), not `float` or strings.
-   - Without `break`, a `switch` case falls through to the next case.
-   - The conditional operator `?:` can replace a simple `if-else`.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) structure data গোছায়, সিদ্ধান্ত নেয় না।
+   - (C) `return` function শেষ করে, কিছু বেছে নেয় না।
+   - (D) `for` একটি loop। `if` একবার পরীক্ষা করেই শেষ, বারবার ঘোরাতে পারে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - সব `switch`-কে `if-else`-এ লেখা যায়, কিন্তু সব `if`-কে `switch`-এ নয়।
+   - `if` পারে, `switch` পারে না: range (`x > 50`), float, দুটি শর্ত একসাথে (`a > 1 && b < 5`)।
+   - `switch`-এর `case`-এ `break` না দিলে পরের `case`-ও চলে (fall-through)।
+   - ছোট `if-else`-কে `?:` দিয়েও লেখা যায়: `max = (a > b) ? a : b;`
 
    </blockquote>
    </details>
@@ -3767,27 +4790,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) -2^31.** In two's complement, a 32-bit signed integer goes from $-2^{31}$ to $2^{31} - 1$, so the smallest value is $-2^{31} = -2{,}147{,}483{,}648$.
+   **সঠিক উত্তর: (b) -2^{31}।** 32 bit-এর অর্ধেক pattern negative সংখ্যার জন্য রাখা থাকে, আর তাদের মধ্যে সবচেয়ে ছোটটি হলো −2³¹।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   C stores signed integers in *two's complement* form. In this form the top bit has a negative weight of $-2^{31}$, and the other 31 bits add positive values. The smallest number is the pattern `1000...0` (a 1 followed by 31 zeros). Its value is exactly $-2^{31}$.
+   - **Bit** মানে একটি ঘর, যাতে 0 অথবা 1 থাকে। 32টি ঘরে মোট 2³² রকম সাজানো (pattern) বানানো যায়।
+   - **Signed integer** মানে যে পূর্ণসংখ্যা negative আর positive দুটোই হতে পারে।
+   - Computer negative সংখ্যা রাখে **two's complement** নিয়মে। এই নিয়মে একদম বামের bit-এর ওজন negative, বাকি সব bit-এর ওজন positive।
 
-   The range is not balanced. There is one more negative number than positive numbers, because zero takes one of the "non-negative" patterns. That is why the minimum is $-2^{31}$ but the maximum is only $2^{31} - 1$. In C this minimum is the macro `INT_MIN` from `<limits.h>`.
+   32 bit আঁকা কঠিন, তাই ছোট করে 4 bit দিয়ে দেখি। এখানে বামের bit-এর ওজন −8, বাকি তিনটির ওজন 4, 2, 1।
 
-   **Why the other options are wrong**
+   ![4-bit signed integer-এর 16টি pattern: 1000 হলো −8, 1111 হলো −1, 0000 হলো 0, 0111 হলো 7](images/c-programming-4bit-signed-patterns-0083.svg)
+   *সবুজ ঘরটি দেখুন: সবচেয়ে ছোট সংখ্যা −8, আর ডান মাথায় সবচেয়ে বড় সংখ্যা 7।*
 
-   - (a) 0 is the minimum of an **unsigned** int, not a signed one.
-   - (c) $-2^{31} - 1$ is one step below the real minimum; it needs 33 bits.
-   - (d) $-2^{32}$ is far too small; 32 bits cannot store it as a signed value.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: সবচেয়ে ছোট মান পেতে negative ওজনের bit-টি 1 রাখুন, বাকি সব 0। তাহলে কোনো positive ওজন যোগ হয় না।
+   - ধাপ ২: 4 bit-এ সেটি `1000` = −8 = −2³। খেয়াল করুন, ঘাতটি bit-এর সংখ্যার চেয়ে 1 কম।
+   - ধাপ ৩: 32 bit-এ বামের bit-এর ওজন −2³¹। তাই `1000...0` (একটি 1, তারপর 31টি 0) = **−2³¹** = −2,147,483,648।
 
-   - Signed n-bit range: $-2^{n-1}$ to $2^{n-1} - 1$.
-   - Unsigned n-bit range: $0$ to $2^{n} - 1$.
-   - 8-bit: -128 to 127; 16-bit: -32,768 to 32,767; 32-bit: -2,147,483,648 to 2,147,483,647.
-   - *One's complement* and *sign-magnitude* forms have two zeros (+0 and -0) and range $-(2^{n-1}-1)$ to $2^{n-1}-1$; two's complement has only one zero.
-   - Two's complement of a number = invert all bits, then add 1.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 0 হলো **unsigned** int-এর সর্বনিম্ন মান, কারণ সেখানে negative সংখ্যা নেই।
+   - (c) −2³¹ − 1 সীমার ঠিক এক ঘর নিচে। এটি রাখতে 33 bit লাগে।
+   - (d) −2³² আরও অনেক নিচে, 32 bit-এ ধরে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - n-bit signed: $-2^{n-1}$ থেকে $2^{n-1}-1$। n-bit unsigned: $0$ থেকে $2^n-1$।
+   - 8 bit: −128 থেকে 127। 16 bit: −32,768 থেকে 32,767।
+   - Negative দিকে একটি সংখ্যা বেশি, কারণ 0 একটি non-negative pattern নিয়ে নেয়।
+   - C-তে এই মানের নাম `INT_MIN`, থাকে `<limits.h>`-এ।
+   - One's complement আর sign-magnitude নিয়মে 0 দুই রকম (+0, −0), তাই সেখানে সর্বনিম্ন মান $-(2^{n-1}-1)$।
+   - Two's complement বের করার উপায়: সব bit উল্টে দিন, তারপর 1 যোগ করুন।
 
    </blockquote>
    </details>
@@ -3804,26 +4839,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) No#of-students.** A C variable name may use only letters, digits and the underscore `_`. The name `No#of-students` contains `#` and `-`, so it is invalid.
+   **সঠিক উত্তর: (B) No#of-students।** এই নামে `#` আর `-` আছে, অথচ C-তে নামের ভেতরে এই চিহ্নগুলো চলে না।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   A variable name in C is an *identifier*, which is the name you give to a variable, function or array. The compiler reads `#` as the start of a preprocessor directive (like `#include`) and reads `-` as the minus operator. So in `No#of-students` the compiler cannot see one single name, and it reports an error.
+   **Variable** হলো memory-র একটি ঘর, যেখানে মান রাখা হয়। সেই ঘরের নামটাই variable name। C-তে নাম দেওয়ার তিনটি মূল নিয়ম:
 
-   **Why the other options are wrong**
+   - ব্যবহার করা যাবে শুধু অক্ষর (`a-z`, `A-Z`), অঙ্ক (`0-9`) আর underscore (`_`)।
+   - প্রথম চিহ্নটি অঙ্ক হতে পারবে না।
+   - C-র নিজের সংরক্ষিত শব্দ (keyword), যেমন `int` বা `while`, নাম হিসেবে দেওয়া যাবে না।
 
-   - A) `Average` uses only letters, so it is valid.
-   - C) `Xyz` uses only letters, so it is valid.
-   - D) `y23z` starts with a letter and then has digits and a letter, so it is valid. Digits are fine anywhere **except** the first position.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   প্রতিটি নাম নিয়মের সাথে মিলিয়ে দেখি:
 
-   - Allowed characters: `a-z`, `A-Z`, `0-9` and `_`.
-   - The first character must be a letter or `_`; it can never be a digit (`2nd` is invalid).
-   - No spaces and no special symbols (`#`, `-`, `$`, `@`, `.`, `%`).
-   - A keyword such as `int`, `float`, `while` or `return` cannot be a name.
-   - Names are *case sensitive*: `Sum`, `sum` and `SUM` are three different variables.
-   - Valid examples: `_total`, `rate2`, `max_value`. Invalid: `2rate`, `max-value`, `my name`, `float`.
+   | নাম | কী কী আছে | প্রথম চিহ্ন | ফল |
+   |---|---|---|---|
+   | `Average` | শুধু অক্ষর | A | valid |
+   | `No#of-students` | অক্ষর, `#`, `-` | N | **invalid** |
+   | `Xyz` | শুধু অক্ষর | X | valid |
+   | `y23z` | অক্ষর ও অঙ্ক | y | valid |
+
+   `#` আর `-` কেন চলে না? কারণ C-তে এদের আলাদা কাজ আছে। `#` দিয়ে শুরু হয় `#include`-এর মতো নির্দেশ, আর `-` মানে বিয়োগ। তাই compiler পুরো লেখাটিকে একটি নাম হিসেবে পড়তে পারে না।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) `Average` valid। বড় হাতের অক্ষর দিয়ে শুরু করা যায়।
+   - (C) `Xyz` valid।
+   - (D) `y23z` valid। অঙ্ক মাঝখানে থাকলে সমস্যা নেই, শুধু শুরুতে থাকা মানা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Valid: `_total`, `rate2`, `max_value`।
+   - Invalid: `2rate` (অঙ্ক দিয়ে শুরু), `max-value` (hyphen), `my name` (ফাঁকা জায়গা), `float` (keyword)।
+   - C বড় আর ছোট হাতের অক্ষর আলাদা ধরে, তাই `Sum`, `sum`, `SUM` তিনটি আলাদা variable।
+   - Option-এ `#`, `-`, `@`, `%`, `.` বা ফাঁকা জায়গা দেখলেই সেটি invalid।
 
    </blockquote>
    </details>
@@ -3840,33 +4890,52 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 2^31 - 1.** A 32-bit signed integer keeps 1 bit for the sign, so only 31 bits are left for the size of the number. The largest value is $2^{31} - 1 = 2{,}147{,}483{,}647$.
+   **সঠিক উত্তর: (d) 2^{31}-1।** 32 bit-এর একটি bit চিহ্ন (+ বা −) বোঝাতে চলে যায়, তাই সংখ্যার জন্য থাকে 31 bit।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   A *signed* integer can hold both negative and positive numbers. C stores it in *two's complement* form, the usual way computers write negative numbers in binary. In two's complement the top bit (most significant bit) acts as the sign: 0 means positive, 1 means negative.
+   **Signed integer** মানে যে পূর্ণসংখ্যা negative বা positive দুটোই হতে পারে। একদম বামের bit-কে বলে **sign bit**:
 
-   With 31 bits left, the biggest positive pattern is `0111...1` (a 0 followed by 31 ones). Its value is $2^{31} - 1$. We subtract 1 because zero also uses one of the non-negative patterns. In C this value is the macro `INT_MAX` from `<limits.h>`.
+   - sign bit 0 হলে সংখ্যাটি 0 বা positive
+   - sign bit 1 হলে সংখ্যাটি negative
 
-   **Why the other options are wrong**
+   তাহলে সবচেয়ে বড় সংখ্যা পেতে sign bit হবে 0, আর বাকি সব bit হবে 1।
 
-   - (a) $10^{32}$ is a decimal number with 33 digits; 32 bits cannot come close to it.
-   - (b) $2^{32}$ is the count of all patterns of 32 bits, not a value that fits in them.
-   - (c) $2^{32} - 1$ is the maximum of a 32-bit **unsigned** int, which has no sign bit.
+   শুধু 1 দিয়ে বানানো binary সংখ্যার মান কত হয়, ছোট উদাহরণে দেখি:
 
-   **Remember for the exam**
-
-   | Type (n bits) | Minimum | Maximum |
+   | Binary | মান | অন্যভাবে |
    |---|---|---|
-   | signed n-bit | $-2^{n-1}$ | $2^{n-1} - 1$ |
-   | unsigned n-bit | 0 | $2^{n} - 1$ |
-   | 8-bit signed `char` | -128 | 127 |
-   | 16-bit signed `short` | -32,768 | 32,767 |
-   | 32-bit signed `int` | -2,147,483,648 | 2,147,483,647 |
-   | 32-bit `unsigned int` | 0 | 4,294,967,295 |
+   | `11` (2টি 1) | 2 + 1 = 3 | 2² − 1 |
+   | `111` (3টি 1) | 4 + 2 + 1 = 7 | 2³ − 1 |
+   | `1111` (4টি 1) | 8 + 4 + 2 + 1 = 15 | 2⁴ − 1 |
 
-   - `INT_MAX` and `INT_MIN` live in `<limits.h>`.
-   - Adding 1 to `INT_MAX` causes *signed overflow*, which is undefined behaviour in C.
+   নিয়মটা ধরা গেল: k টি 1 থাকলে মান 2ᵏ − 1।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: মোট 32 bit, এর 1টি sign bit। বাকি 31টি।
+   - ধাপ ২: সবচেয়ে বড় pattern হলো `0111...1`, অর্থাৎ একটি 0 আর তারপর 31টি 1।
+   - ধাপ ৩: 31টি 1-এর মান 2³¹ − 1 = **2,147,483,647**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 10³² একটি 33 অঙ্কের বিশাল সংখ্যা। এখানে 2-এর জায়গায় 10 লিখে বিভ্রান্ত করা হয়েছে।
+   - (b) 2³² হলো 32 bit-এ মোট কতটি pattern হয় তার সংখ্যা, কোনো pattern-এর মান নয়।
+   - (c) 2³² − 1 হলো 32-bit **unsigned** int-এর সর্বোচ্চ মান, কারণ সেখানে sign bit নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Type | সর্বনিম্ন | সর্বোচ্চ |
+   |---|---|---|
+   | signed n-bit | $-2^{n-1}$ | $2^{n-1}-1$ |
+   | unsigned n-bit | 0 | $2^n-1$ |
+   | 8-bit signed | −128 | 127 |
+   | 16-bit signed | −32,768 | 32,767 |
+   | 32-bit signed | −2,147,483,648 | 2,147,483,647 |
+   | 32-bit unsigned | 0 | 4,294,967,295 |
+
+   - C-তে এই মান `INT_MAX` নামে `<limits.h>`-এ আছে।
+   - `INT_MAX`-এর সাথে 1 যোগ করলে signed overflow হয়। C-তে এর ফল নির্দিষ্ট নয় (undefined behaviour)।
 
    </blockquote>
    </details>
@@ -3883,41 +4952,50 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) %lf.** To read (take input of) a `double` value with `scanf()`, you must use the format specifier `%lf`.
+   **সঠিক উত্তর: (B) %lf।** `scanf()` দিয়ে `double` মান input নিতে `%lf` লিখতে হয়।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   A *format specifier* is the `%` code inside `printf()` or `scanf()` that tells the function what type of data to print or read. `scanf()` receives the *address* of your variable and writes the value into it. It must know the exact size of that variable. A `float` is usually 4 bytes and a `double` is usually 8 bytes. `%f` tells `scanf()` to write a 4-byte float, while `%lf` (the `l` means "long") tells it to write an 8-byte double.
+   - **`double`** হলো দশমিক সংখ্যার data type। সাধারণত 8 byte জায়গা নেয়। `float`-ও দশমিক সংখ্যা রাখে, তবে 4 byte-এ, তাই তার সূক্ষ্মতা কম।
+   - **Format specifier** হলো `%` দিয়ে শুরু হওয়া ছোট সংকেত। এটি `printf()` বা `scanf()`-কে জানায় কোন ধরনের data আসছে।
+   - `%lf`-এর `l` এসেছে long থেকে। মনে রাখুন "long float", অর্থাৎ বড় float, মানে double।
+
+   প্রশ্নের "typing double data" বলতে keyboard থেকে double মান নেওয়া বোঝানো হয়েছে।
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```c
    double d;
-   scanf("%lf", &d);   /* correct for double */
-   printf("%lf", d);   /* %f also works in printf */
+   scanf("%lf", &d);
    ```
 
-   In `printf()`, both `%f` and `%lf` print a double, because a float argument is promoted to double anyway. In `scanf()` the difference matters.
+   - ধাপ ১: `scanf()`-কে আমরা variable-এর মান নয়, **ঠিকানা** দিই (`&d`)। সে ওই ঠিকানায় গিয়ে মান লিখে আসে।
+   - ধাপ ২: শুধু ঠিকানা দেখে বোঝা যায় না কত byte লিখতে হবে। সেটা বলে দেয় format specifier।
+   - ধাপ ৩: `%f` বললে সে `float` হিসেবে 4 byte লেখে, `%lf` বললে `double` হিসেবে 8 byte লেখে। `d` একটি double, তাই **`%lf`** লাগবে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - A) `%f` is for `float`; using it with a double in `scanf()` stores a wrong value.
-   - C) `%d` is for a signed `int`.
-   - D) `%s` is for a string (a `char` array).
+   - (A) `%f` হলো `float`-এর জন্য। `scanf()`-এ double-এর সাথে দিলে ভুল মান জমা হয়।
+   - (C) `%d` হলো `int`-এর জন্য। `d` দেখে double ভাববেন না, এটি decimal integer।
+   - (D) `%s` হলো string-এর জন্য, অর্থাৎ অক্ষরের সারি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
    | Specifier | Type |
    |---|---|
-   | `%d` / `%i` | int |
+   | `%d`, `%i` | int |
    | `%u` | unsigned int |
    | `%ld` | long int |
    | `%f` | float |
    | `%lf` | double |
    | `%Lf` | long double |
-   | `%c` | char |
-   | `%s` | string |
+   | `%c` / `%s` | char / string |
    | `%x` / `%o` | hexadecimal / octal |
-   | `%p` | pointer (address) |
+   | `%p` | pointer (ঠিকানা) |
    | `%e` | scientific notation |
+
+   - `printf()`-এ `%f` দিয়েই float আর double দুটোই ছাপা যায়, কারণ সেখানে float নিজে থেকে double হয়ে যায়। C99 থেকে `printf()`-এ `%lf`-ও চলে।
+   - `scanf()`-এ কিন্তু `%f` আর `%lf` আলাদা রাখতেই হবে।
 
    </blockquote>
    </details>
@@ -3934,37 +5012,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 98.** In the ASCII table the small letter `'a'` has code 97, so `'b'`, the next letter, has code 98.
+   **সঠিক উত্তর: (b) 98।** ASCII-তে ছোট হাতের `a`-এর নম্বর 97, তার পরের অক্ষর `b`, তাই 98।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   *ASCII* (American Standard Code for Information Interchange) is a 7-bit code that gives every common character a number from 0 to 127. In C, a `char` is stored as this number, so `printf("%d", 'b');` prints `98`. Letters are numbered in order, so once you know the first code you can count forward.
+   Computer শুধু সংখ্যা রাখতে পারে, অক্ষর নয়। তাই প্রতিটি অক্ষরকে একটি নম্বর দেওয়া হয়েছে। এই নম্বরের তালিকার নাম **ASCII** (American Standard Code for Information Interchange)। এটি 7 bit-এর code, তাই মোট 2⁷ = 128টি চিহ্ন আছে, নম্বর 0 থেকে 127।
 
-   ![ASCII table showing decimal codes 0 to 127: A is 65, a is 97, b is 98, digit 0 is 48](images/c-programming-ascii-table.png)
-   *Figure: The ASCII table (decimal, hex and character). Source: Wikimedia Commons.*
+   C-তে `char`-এর ভেতরে আসলে এই নম্বরটিই থাকে:
 
-   **Why the other options are wrong**
+   ```c
+   printf("%c", 'b');   /* b  */
+   printf("%d", 'b');   /* 98 */
+   ```
 
-   - (a) 66 is the code of capital `'B'`, not small `'b'`.
-   - (c) 3000 is outside the ASCII range (0–127).
-   - (d) 1 is a control character (Start of Heading), not a letter.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: অক্ষরগুলোর নম্বর পরপর সাজানো। তাই পুরো তালিকা মুখস্থ লাগে না, শুধু শুরুর নম্বর জানলেই হয়।
+   - ধাপ ২: ছোট হাতের শুরু `'a'` = 97।
+   - ধাপ ৩: `'b'` তার ঠিক পরে, তাই 97 + 1 = **98**।
 
-   | Character | Decimal code |
+   মিলিয়ে দেখি: বড় হাতের `'B'` = 66। ছোট হাতের নম্বর সবসময় 32 বেশি, তাই 66 + 32 = 98। দুই পথেই একই উত্তর।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 66 হলো বড় হাতের `'B'`-এর নম্বর। প্রশ্নে আছে ছোট হাতের `b`, ফাঁদটা এখানেই।
+   - (c) 3000 ASCII-র সীমার (0 থেকে 127) বাইরে।
+   - (d) 1 একটি control character (Start of Heading), কোনো অক্ষর নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | চিহ্ন | ASCII value |
    |---|---|
-   | `'0'` (digit zero) | 48 |
-   | `'A'` | 65 |
-   | `'Z'` | 90 |
-   | `'a'` | 97 |
-   | `'z'` | 122 |
-   | space | 32 |
    | `'\0'` (null) | 0 |
    | `'\n'` (newline) | 10 |
+   | ফাঁকা জায়গা (space) | 32 |
+   | `'0'` থেকে `'9'` | 48 থেকে 57 |
+   | `'A'` থেকে `'Z'` | 65 থেকে 90 |
+   | `'a'` থেকে `'z'` | 97 থেকে 122 |
 
-   - Small letter code = capital letter code + 32 (so `'b'` = 66 + 32 = 98).
-   - `'5' - '0'` gives the integer 5; this trick turns a digit character into its number.
-   - ASCII uses 7 bits (128 characters); Extended ASCII uses 8 bits (256).
+   - ছোট হাতের value = বড় হাতের value + 32।
+   - অঙ্কের চিহ্নকে সংখ্যা বানাতে `'0'` বিয়োগ করুন: `'5' - '0'` = 53 − 48 = 5।
+   - Extended ASCII 8 bit ব্যবহার করে, তাই সেখানে 256টি চিহ্ন।
 
    </blockquote>
    </details>
@@ -3981,32 +5069,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) 1.414f or 1.414F.** In C, a floating constant like `1.414` is a `double` by default. Adding the suffix `f` or `F` makes the constant a `float` directly, so it is the best way.
+   **সঠিক উত্তর: (C) 1.414f or 1.414F।** সংখ্যার শেষে `f` বা `F` লিখলেই constant-টি শুরু থেকে `float` হয়।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   A *floating constant* (also called a floating literal) is a number with a decimal point written in the code. C decides its type from its *suffix*, the letter written at its end:
+   - **Constant** মানে code-এ সরাসরি লেখা মান, যেমন `10` বা `1.414`।
+   - দশমিক বিন্দু থাকলে সেটি **floating constant**।
+   - অনেকে ভাবেন `1.414` একটি float। আসলে C একে ধরে **`double`**। `double` বেশি জায়গা নেয় (সাধারণত 8 byte), `float` নেয় 4 byte।
+
+   ধরন বদলাতে সংখ্যার শেষে একটি অক্ষর বসানো যায়, যাকে বলে **suffix**:
 
    ```c
-   1.414     /* double      (no suffix)  */
-   1.414f    /* float       (f or F)     */
-   1.414L    /* long double (l or L)     */
+   1.414     /* double      */
+   1.414f    /* float       */
+   1.414L    /* long double */
    ```
 
-   You can check this with `sizeof`: `sizeof(1.414)` is 8 and `sizeof(1.414f)` is 4 on common systems. With the suffix, the compiler makes a float from the start. No conversion happens at run time and nothing extra is written.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong**
+   - ধাপ ১: আমাদের দরকার `float` ধরনের 1.414।
+   - ধাপ ২: `f` বা `F` suffix দিলে constant-টির type-ই হয় `float`। আলাদা করে রূপান্তর করার কিছু থাকে না।
+   - ধাপ ৩: লেখাও সবচেয়ে ছোট আর পরিষ্কার। তাই "best way" হলো **`1.414f` বা `1.414F`**।
 
-   - A) `(float)1.414` is a *cast*. It works, but it first makes a double and then converts it, so it is not the best or cleanest way.
-   - B) `float(1.414)` is function-style cast syntax from C++; it is not valid C.
-   - D) "None of these" is wrong because option C is the standard way.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
+   - (A) `(float)1.414`-কে বলে **cast**। এটিও কাজ করে, তবে এখানে আগে একটি double ধরা হয়, পরে তাকে float বানানো হয়। প্রশ্ন সবচেয়ে ভালো উপায় চেয়েছে, তাই এটি নয়।
+   - (B) `float (1.414)` লেখার ধরনটি C++-এর। C-তে এটি syntax error।
+   - (D) সঠিক উপায় (C)-তে আছে, তাই "None" হবে না।
 
-   - Integer constant suffixes: `u`/`U` = unsigned, `l`/`L` = long, `ll`/`LL` = long long (e.g. `10UL`).
-   - Floating constant suffixes: none = double, `f`/`F` = float, `l`/`L` = long double.
-   - `3.0e2` is scientific notation and means 300.0 (still a double).
-   - Typical sizes: float 4 bytes (about 6–7 significant digits), double 8 bytes (about 15–16 digits).
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Suffix ছাড়া দশমিক constant = `double`।
+   - `f`/`F` = float, `l`/`L` = long double।
+   - Integer constant-এর suffix: `u`/`U` = unsigned, `l`/`L` = long, `ll`/`LL` = long long। যেমন `10UL`।
+   - `3.0e2` মানে 3.0 × 10² = 300.0, এটিও double।
+   - float-এ প্রায় 6-7টি, double-এ প্রায় 15-16টি অঙ্ক ঠিক থাকে।
 
    </blockquote>
    </details>
@@ -4023,31 +5120,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Both (i) and (iii) are valid.** `var_9` and `_` follow the identifier rules, but `9_var` starts with a digit, which C does not allow.
+   **সঠিক উত্তর: (C) Both (i) and (iii) are valid।** `var_9` আর `_` নিয়ম মানে, কিন্তু `9_var` শুরু হয়েছে অঙ্ক দিয়ে, যা C মানে না।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   An *identifier* is the name of a variable, function or array. C allows only letters, digits and the underscore `_` in it, and the first character must be a letter or `_`.
+   `int var_9=1` লেখার তিনটি অংশ: `int` = কোন ধরনের মান, `var_9` = variable-এর নাম, `1` = শুরুর মান। তিনটি declaration-এ type আর মান ঠিকই আছে। তাই পরীক্ষা করতে হবে শুধু **নাম**।
 
-   - (i) `int var_9 = 1;` starts with a letter and has only letters, `_` and a digit, so it is **valid**.
-   - (ii) `int 9_var = 2;` starts with the digit 9. The compiler tries to read `9` as a number and fails, so it is **invalid**.
-   - (iii) `int _ = 3;` is a single underscore. `_` is allowed as the first character, and a name of one character is fine, so it is **valid** (though it is a poor, unclear name).
+   Variable বা function-এর নামকে বলে **identifier**। নিয়ম:
 
-   Compiling `int 9_var = 2;` gives the error "expected identifier", while the other two compile.
+   - থাকতে পারে শুধু অক্ষর, অঙ্ক আর underscore (`_`)।
+   - প্রথম চিহ্নটি হবে অক্ষর অথবা `_`। অঙ্ক হলে চলবে না।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - A) Both (i) and (ii): (ii) is invalid because it starts with a digit.
-   - B) Only (i): (iii) is also valid.
-   - D) All of these: again, (ii) is invalid.
+   - (i) `var_9`: শুরু `v` দিয়ে, 9 আছে শেষে। **Valid**।
+   - (ii) `9_var`: শুরু 9 দিয়ে। Compiler অঙ্ক দেখে ভাবে একটি সংখ্যা আসছে, তাই নাম হিসেবে নেয় না। **Invalid**।
+   - (iii) `_`: নামটি মাত্র একটি underscore। দেখতে অদ্ভুত, কিন্তু `_` দিয়ে শুরু করা যায় আর এক চিহ্নের নামও চলে। **Valid**।
 
-   **Remember for the exam**
+   তাই valid হলো (i) আর (iii)।
 
-   - First character: letter or `_` only. Later characters: letters, digits, `_`.
-   - No `-`, `#`, `$`, space or other symbols.
-   - Keywords (`int`, `char`, `return` ...) cannot be identifiers.
-   - Identifiers are case sensitive.
-   - Names starting with `_` followed by a capital letter, or with `__`, are reserved for the compiler/library, so avoid them in real programs.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) এতে (ii) আছে, যেটি অঙ্ক দিয়ে শুরু বলে invalid।
+   - (B) (iii)-ও valid, তাই "Only (i)" ঠিক নয়। শুধু `_` দেখে অনেকে একে ভুল ভাবেন।
+   - (D) (ii) invalid, তাই "All" হতে পারে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - অঙ্ক নামের মাঝে বা শেষে চলে, শুরুতে চলে না।
+   - `_` অক্ষরের মতোই, শুরু, মাঝ, শেষ সব জায়গায় চলে।
+   - Keyword (`int`, `char`, `return`) নাম হতে পারে না।
+   - `__` দিয়ে, বা `_`-এর পর বড় হাতের অক্ষর দিয়ে শুরু নাম compiler ও library-র জন্য সংরক্ষিত। নিজের program-এ এগুলো এড়িয়ে চলুন।
 
    </blockquote>
    </details>
@@ -4064,44 +5167,54 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) global variable.** A global variable is declared outside every function, so the same name can be used in the whole program and in all its routines (functions).
+   **সঠিক উত্তর: (D) global variable।** যে variable-কে program-এর সব function একই নামে ব্যবহার করতে পারে, সেটিই global variable।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   The *scope* of a variable is the part of the program where its name can be used. A *global variable* is declared at the top of the file, outside `main()` and outside all other functions. Every function written after it can read and change it.
+   - **Routine** মানে program-এর একেকটি কাজের অংশ। C-তে একে আমরা **function** বলি।
+   - একটি variable-এর নাম program-এর যতটুকু জায়গায় চেনা যায়, সেটুকু হলো তার **scope**।
+
+   Variable কোথায় declare করা হলো, তার উপরেই scope নির্ভর করে:
+
+   - function-এর **ভেতরে** করলে শুধু সেই function চেনে। এটি local variable।
+   - সব function-এর **বাইরে** করলে তার পরে লেখা সব function চেনে। এটি global variable।
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```c
-   int total = 0;        /* global: visible to all functions */
+   int total = 0;                    /* সব function-এর বাইরে: global */
 
-   void add(int x) { total += x; }
+   void add(int x) { total += x; }   /* এখানেও total চেনা */
 
    int main(void) {
        add(5);
-       printf("%d", total);   /* prints 5 */
+       printf("%d", total);          /* এখানেও চেনা, output 5 */
        return 0;
    }
    ```
 
-   A global variable lives for the whole run of the program and is set to 0 automatically if you do not give it a value.
+   - ধাপ ১: প্রশ্নে আছে "whole program and in its all routines", অর্থাৎ পুরো program আর তার সব function।
+   - ধাপ ২: উপরে `total` ঠিক তাই। `add()` তার মান বদলায়, `main()` সেই বদলানো মানটিই দেখে।
+   - ধাপ ৩: এমন variable-এর নাম **global variable**।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - A) "middle variable" is not a C term.
-   - B) "default variable" is not a C term either.
-   - C) A local variable is declared inside a function or block and can be used only there, not in the whole program.
+   - (A) "middle variable" নামে C-তে কিছু নেই।
+   - (B) "default variable" নামেও কোনো variable নেই।
+   - (C) local variable শুধু নিজের function বা block-এর ভেতরে চেনা যায়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | | Local variable | Global variable |
+   | | Local | Global |
    |---|---|---|
-   | Declared | inside a function/block | outside all functions |
-   | Scope | only that block | whole file (all functions) |
-   | Lifetime | while the block runs | whole program run |
-   | Default value | garbage (uninitialized) | 0 |
-   | Stored in | stack | data segment |
+   | কোথায় declare | function বা block-এর ভেতরে | সব function-এর বাইরে |
+   | কতক্ষণ থাকে | block চলা পর্যন্ত | পুরো program চলা পর্যন্ত |
+   | মান না দিলে | অনিশ্চিত (garbage) | 0 |
+   | সাধারণত কোথায় থাকে | stack | data segment |
 
-   - If a local and a global variable have the same name, the local one hides the global one inside that block.
-   - `extern` lets another file use a global variable; `static` on a global limits it to its own file.
+   - Local আর global-এর নাম এক হলে ওই block-এ local-টিই কাজ করে।
+   - অন্য file-এর global variable ব্যবহার করতে `extern` লাগে।
+   - Global variable-এর আগে `static` লিখলে সেটি শুধু নিজের file-এ সীমাবদ্ধ থাকে।
 
    </blockquote>
    </details>
@@ -4118,26 +5231,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) com-pact.** An identifier cannot contain a hyphen `-`. The compiler reads `com-pact` as the expression `com` minus `pact`, not as one name.
+   **সঠিক উত্তর: (C) com-pact।** নামের মাঝে `-` আছে, আর C সেটিকে বিয়োগ চিহ্ন হিসেবে পড়ে।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   An *identifier* is the name you give to a variable, function or array. C allows only letters, digits and the underscore `_` in it, and it must start with a letter or `_`. The hyphen is the subtraction operator, so it can never be part of a name.
+   **Identifier** হলো program-এ দেওয়া নাম: variable, function বা array-র নাম। এতে থাকতে পারে শুধু অক্ষর, অঙ্ক আর underscore (`_`), আর শুরুটা অঙ্ক দিয়ে করা যায় না।
 
-   **Why the other options are wrong**
+   প্রশ্নের মূল প্যাঁচ দুটি কাছাকাছি চিহ্ন নিয়ে:
 
-   - A) `_compact` starts with an underscore, which is allowed, so it is valid.
-   - B) `compact` has only letters, so it is valid.
-   - D) `com_pact` uses an underscore to join two words, which is the normal and valid way.
+   - `_` হলো underscore। এটি নামের ভেতরে চলে।
+   - `-` হলো hyphen। C-তে এটি বিয়োগের operator, তাই নামের ভেতরে চলে না।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - Use `_` (underscore), never `-` (hyphen), to join words: `total_marks`, not `total-marks`.
-   - First character: letter or `_`; never a digit.
-   - No spaces or special symbols such as `#`, `$`, `@`, `%`, `.`.
-   - Keywords like `int`, `if`, `while` cannot be identifiers.
-   - C is case sensitive: `Compact` and `compact` are different names.
-   - Common naming styles: `snake_case` (`max_value`), `camelCase` (`maxValue`), `PascalCase` (`MaxValue`).
+   - ধাপ ১: চারটি option-এর অক্ষর একই, তফাত শুধু চিহ্নে। তাই চিহ্নগুলোই দেখি।
+   - ধাপ ২: `_compact` আর `com_pact`-এ আছে `_`, `compact`-এ কোনো চিহ্ন নেই। তিনটিই ঠিক।
+   - ধাপ ৩: `com-pact`-এ আছে `-`। Compiler পড়ে "`com` থেকে `pact` বিয়োগ", অর্থাৎ দুটি নাম আর একটি operator। তাই এটি একটি identifier **নয়**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   প্রশ্ন চেয়েছে কোনটি valid **নয়**। নিচের তিনটি valid, তাই উত্তর হবে না:
+
+   - (A) `_compact`: `_` দিয়ে নাম শুরু করা যায়।
+   - (B) `compact`: শুধু অক্ষর।
+   - (D) `com_pact`: দুই শব্দ জোড়া দেওয়ার প্রচলিত উপায়ই হলো `_`।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - দুই শব্দ জোড়া দিতে `total_marks` লিখুন, `total-marks` নয়।
+   - নামে ফাঁকা জায়গা, `#`, `$`, `@`, `%`, `.` রাখবেন না।
+   - `Compact` আর `compact` দুটি আলাদা নাম।
+   - নাম লেখার প্রচলিত ধরন: snake_case (`max_value`), camelCase (`maxValue`), PascalCase (`MaxValue`)।
 
    </blockquote>
    </details>
@@ -4233,37 +5357,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) my-sun.** It contains a hyphen `-`. The compiler reads `-` as the minus operator, so `my-sun` means "my minus sun", not one name.
+   **সঠিক উত্তর: (c) my-sun।** মাঝখানের `-` একটি বিয়োগ চিহ্ন, তাই `my-sun` একটি নাম হিসেবে গণ্য হয় না।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   An *identifier* is the name of a variable, function, array or other item in a program. C has fixed rules for it:
+   Program-এ আমরা variable, function, array-কে যে নাম দিই, তাকে বলে **identifier**। নামটি valid কি না, তিনটি প্রশ্ন করলেই বোঝা যায়:
 
-   - It may use only letters (`a-z`, `A-Z`), digits (`0-9`) and the underscore `_`.
-   - The first character must be a letter or an underscore.
-   - It is case sensitive (`name` and `Name` are different).
-   - A keyword (such as `int`, `while`) cannot be used.
-   - Special characters such as `-`, `;`, `.`, space, `/` or `,` are not allowed.
+   - সব চিহ্ন কি অক্ষর, অঙ্ক বা `_`?
+   - শুরুটা কি অঙ্ক ছাড়া অন্য কিছু দিয়ে?
+   - শব্দটি কি keyword (যেমন `int`, `while`) নয়?
 
-   `my-sun` breaks the first rule because of the hyphen.
+   তিনটির উত্তরই "হ্যাঁ" হলে নামটি valid।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - (a) `_mysum` starts with `_`, which is allowed, so it is valid.
-   - (b) `mysun` has only letters, so it is valid.
-   - (d) `_my_sun` uses only underscores and letters, so it is valid.
+   | নাম | চিহ্ন ঠিক? | শুরু ঠিক? | Keyword নয়? | ফল |
+   |---|---|---|---|---|
+   | `_mysum` | হ্যাঁ | হ্যাঁ | হ্যাঁ | valid |
+   | `mysun` | হ্যাঁ | হ্যাঁ | হ্যাঁ | valid |
+   | `my-sun` | না, `-` আছে | হ্যাঁ | হ্যাঁ | **invalid** |
+   | `_my_sun` | হ্যাঁ | হ্যাঁ | হ্যাঁ | valid |
 
-   **Remember for the exam**
+   `int my-sun = 5;` লিখলে compiler `my` পর্যন্ত নাম পড়ে, তারপর হঠাৎ বিয়োগ চিহ্ন পেয়ে error দেয়।
 
-   | Name | Valid? | Reason |
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) `_mysum` valid। শুরুতে underscore থাকা কোনো ভুল নয়।
+   - (b) `mysun` valid, শুধু অক্ষর।
+   - (d) `_my_sun` valid। একাধিক underscore থাকলেও সমস্যা নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | নাম | Valid? | কারণ |
    |---|---|---|
-   | `total_1` | yes | letters, `_`, digit |
-   | `_count` | yes | may start with `_` |
-   | `1total` | no | starts with a digit |
-   | `total-1` | no | hyphen |
-   | `my name` | no | space |
-   | `int` | no | keyword |
-   | `$sum` | no | `$` not standard C |
+   | `total_1` | হ্যাঁ | অক্ষর, `_`, অঙ্ক |
+   | `1total` | না | অঙ্ক দিয়ে শুরু |
+   | `total-1` | না | hyphen |
+   | `my name` | না | ফাঁকা জায়গা |
+   | `int` | না | keyword |
+   | `$sum` | না | standard C-র নিয়মে `$` নেই (কিছু compiler মেনে নেয়) |
+
+   - বড়-ছোট হাতের অক্ষর আলাদা: `name` আর `Name` দুটি ভিন্ন নাম।
 
    </blockquote>
    </details>
@@ -4280,34 +5414,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Define name of the variable.** Hungarian notation is a naming convention: you add a short prefix to a variable's name that tells its type or purpose, such as `iCount` (integer) or `szName` (zero-terminated string).
+   **সঠিক উত্তর: (C) Define name of the variable।** Hungarian notation হলো variable-এর নাম রাখার একটি ধরন, যেখানে নামের শুরুতে ছোট একটি সংকেত থাকে।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   A *naming convention* is a set of rules for choosing names in code. Hungarian notation was created by Charles Simonyi, a Hungarian-born programmer who worked at Xerox PARC and later at Microsoft. It became well known through the Windows programming style. The idea is that the reader can guess what a variable holds just from its name.
+   `count` নামটি দেখে বোঝা যায় না এতে পূর্ণসংখ্যা আছে, নাকি অন্য কিছু। **Hungarian notation**-এ নামের সামনে দু-একটি অক্ষর বসানো হয়, যা দেখে variable-এর type বা কাজ বোঝা যায়। এই সামনের অংশকে বলে **prefix**।
 
-   Common prefixes:
-
-   | Prefix | Meaning | Example |
+   | Prefix | মানে | উদাহরণ |
    |---|---|---|
-   | `i` / `n` | integer | `iCount`, `nItems` |
-   | `b` / `f` | boolean / flag | `bFound`, `fDone` |
-   | `sz` | zero-terminated string | `szName` |
-   | `p` | pointer | `pNode` |
+   | `i`, `n` | integer | `iCount`, `nItems` |
+   | `b` | boolean (সত্য/মিথ্যা) | `bFound` |
    | `ch` | character | `chInitial` |
-   | `fl` | float | `flRate` |
+   | `sz` | `\0` দিয়ে শেষ হওয়া string | `szName` |
+   | `p` | pointer | `pNode` |
 
-   **Why the other options are wrong**
+   যেমন `iCount` দেখেই বোঝা যায়, এটি integer আর কিছু একটা গোনে।
 
-   - A) A system manual is a document for the system; Hungarian notation has nothing to do with writing manuals.
-   - B) A user manual is a guide for users, also unrelated.
-   - D) "All" is wrong because only option C is correct.
+   **মনে রাখার সহজ উপায়**
 
-   **Remember for the exam**
+   এই পদ্ধতি বানিয়েছিলেন **Charles Simonyi**, যাঁর জন্ম Hungary-তে। তাই নাম "Hungarian"। তিনি Xerox PARC-এ কাজ করার পর Microsoft-এ যান, আর সেখান থেকে Windows programming-এর মাধ্যমে পদ্ধতিটি ছড়িয়ে পড়ে।
 
-   - *Systems Hungarian*: the prefix shows the data type (`lAccountNum` = long).
-   - *Apps Hungarian*: the prefix shows the purpose (`usName` = unsafe string, `rwPosition` = row).
-   - Other naming styles: *camelCase* (`totalMarks`), *PascalCase* (`TotalMarks`), *snake_case* (`total_marks`), *UPPER_CASE* for constants (`MAX_SIZE`).
+   মিলটা এভাবে মনে রাখুন: Hungary-তে মানুষের নামে বংশের নাম আগে আসে। এখানেও নামের আগে type বসে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) System manual হলো system কীভাবে চলে তার কাগজপত্র। Notation-এর সাথে এর সম্পর্ক নেই।
+   - (B) User manual হলো ব্যবহারকারীর নির্দেশিকা, এটিও আলাদা জিনিস।
+   - (D) A আর B ভুল, তাই "All" হতে পারে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Systems Hungarian:** prefix দেখায় data type। যেমন `lAccountNum`, এখানে `l` = long।
+   - **Apps Hungarian:** prefix দেখায় কাজ বা অর্থ। যেমন `rwPosition`, এখানে `rw` = row।
+   - নাম রাখার অন্য ধরন: camelCase (`totalMarks`), PascalCase (`TotalMarks`), snake_case (`total_marks`)।
+   - Constant-এর নাম সাধারণত সব বড় হাতের হয়: `MAX_SIZE`।
 
    </blockquote>
    </details>
@@ -4324,37 +5464,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) ceil().** `ceil()` rounds a number **up** to the smallest whole number that is greater than or equal to it, so `ceil(9.87)` gives `10`.
+   **সঠিক উত্তর: (B) ceil ()।** `ceil()` সংখ্যাকে উপরের দিকের পূর্ণসংখ্যায় নিয়ে যায়, তাই 9.87 হয় 10।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   `ceil()` (short for *ceiling*) is a math function from `<math.h>`. It takes a `double` and returns a `double` that has no fractional part. It always moves **up** toward positive infinity, unless the number is already whole.
+   প্রশ্নটি জানতে চায়: কোন function দিলে 9.87 বদলে 10 হয়?
 
-   ```c
-   #include <math.h>
-   ceil(9.87);    /* 10.0 */
-   floor(9.87);   /* 9.0  */
-   ceil(-1.5);    /* -1.0 (up means toward +infinity) */
-   ```
+   9.87 দুটি পূর্ণসংখ্যার মাঝে আছে, নিচে 9 আর উপরে 10। C-র `<math.h>`-এ দুই দিকে যাওয়ার দুটি function আছে:
 
-   **Why the other options are wrong**
+   - **`ceil()`** এসেছে *ceiling* থেকে, মানে ঘরের ছাদ। ছাদ উপরে, তাই এটি **উপরে** যায়।
+   - **`floor()`** মানে মেঝে। মেঝে নিচে, তাই এটি **নিচে** যায়।
 
-   - A) `floor()` rounds **down**, so `floor(9.87)` gives 9, not 10.
-   - C) "both A & B" is wrong because `floor()` does not give 10.
-   - D) "None" is wrong because `ceil()` does the job.
+   ![সংখ্যারেখায় 9 ও 10-এর মাঝে 9.87; floor() নিয়ে যায় 9-এ, ceil() নিয়ে যায় 10-এ](images/c-programming-floor-ceil-number-line-0095.svg)
+   *সবুজ তীরটি দেখুন: ceil() ডানে 10-এর দিকে যায়।*
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Function | What it does | 9.87 | -9.87 |
+   - ধাপ ১: 9.87-এর সমান বা বড় পূর্ণসংখ্যাগুলো হলো 10, 11, 12...
+   - ধাপ ২: `ceil()` দেয় এদের মধ্যে সবচেয়ে ছোটটি, অর্থাৎ **10**।
+
+   `ceil()` দশমিক অংশ 0.5-এর বেশি না কম, তা দেখে না। `ceil(9.01)`-ও 10।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) `floor(9.87)` দেয় 9, কারণ এটি নিচে নামে।
+   - (C) `floor()` 10 দেয় না, তাই "both" ঠিক নয়।
+   - (D) `ceil()` কাজটি করে, তাই "None" ঠিক নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Function | কাজ | 9.87 | −9.87 |
    |---|---|---|---|
-   | `ceil(x)` | round up | 10 | -9 |
-   | `floor(x)` | round down | 9 | -10 |
-   | `round(x)` | nearest whole number (half away from zero) | 10 | -10 |
-   | `trunc(x)` | cut off the decimal part | 9 | -9 |
+   | `ceil(x)` | উপরের দিকে | 10 | −9 |
+   | `floor(x)` | নিচের দিকে | 9 | −10 |
+   | `round(x)` | সবচেয়ে কাছের পূর্ণসংখ্যা | 10 | −10 |
+   | `trunc(x)` | দশমিক অংশ কেটে ফেলে | 9 | −9 |
 
-   - All of these are in `<math.h>`; on Linux link with `-lm`.
-   - `(int)9.87` also gives 9, because casting to `int` truncates toward zero.
-   - `fabs(x)` gives the absolute value of a double; `abs()` is for int.
+   - Negative সংখ্যায় সাবধান: −9 সংখ্যাটি −9.87-এর চেয়ে বড়, তাই `ceil(-9.87)` = −9।
+   - এরা পূর্ণ মান দেয়, কিন্তু return type `double`।
+   - `(int)9.87` = 9, কারণ `int`-এ cast করলে দশমিক অংশ বাদ যায়।
+   - `fabs()` double-এর, `abs()` int-এর চিহ্ন বাদ দেওয়া মান দেয়।
 
    </blockquote>
    </details>
@@ -4371,37 +5520,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c. Enumeration.** An enumeration (`enum`) is a **user-defined** data type, while function, pointer and array are **derived** data types.
+   **সঠিক উত্তর: (c) Enumeration।** Enumeration (`enum`) programmer নিজে বানায়, তাই এটি user-defined type। বাকি তিনটি derived type।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   C groups its data types into three families:
+   **Data type** বলে দেয় একটি variable-এ কী ধরনের মান থাকবে। পরীক্ষার বইগুলোতে C-র data type তিন দলে ভাগ করা হয়:
 
-   - *Primitive (basic) types*: the built-in types `int`, `char`, `float`, `double`, `void`.
-   - *Derived types*: types built from basic types by the language itself — **array**, **pointer** and **function**. An array is a group of values of one type; a pointer stores the address of a value of some type; a function returns a value of some type.
-   - *User-defined types*: types the programmer creates with a keyword — `struct`, `union`, `enum` (and names given with `typedef`).
+   - **Basic (primitive):** C-তে তৈরি অবস্থায় থাকে। যেমন `int`, `char`, `float`।
+   - **Derived:** basic type-কে ভিত্তি করে গড়া। "Derived" মানে অন্য কিছু থেকে পাওয়া।
+   - **User-defined:** programmer নিজে keyword দিয়ে নতুন type বানায়।
 
-   An `enum` lets you create your own type with named integer constants:
+   ![C data type-এর তিন দল: Basic (int, char, float, double, void), Derived (array, pointer, function), User-defined (struct, union, enum)](images/c-programming-data-type-families-0096.svg)
+   *সবুজ ঘরটি দেখুন: enum আছে User-defined দলে।*
+
+   `enum` দিয়ে কয়েকটি সংখ্যাকে নাম দেওয়া যায়, যাতে code পড়তে সহজ হয়:
 
    ```c
    enum Color { RED, GREEN, BLUE };   /* RED = 0, GREEN = 1, BLUE = 2 */
    ```
 
-   ![Tree of C data types: basic (int, float, double, char, bool, void), derived (array, pointer, function), user defined (union, structure, enum)](images/c-programming-data-types-classification.webp)
-   *Figure: Classification of data types in C. Source: GeeksforGeeks.*
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong**
+   - ধাপ ১: প্রতিটিকে জিজ্ঞেস করুন, "কিসের উপর ভিত্তি করে গড়া?"
+   - ধাপ ২: Array হলো *int-এর* array। Pointer হলো *int-এর* pointer। Function হলো এমন function যা *int* ফেরত দেয়। তিনটিই অন্য type থেকে এসেছে, তাই derived।
+   - ধাপ ৩: `enum Color` কোনো type থেকে আসেনি, আমরা নিজেরা বানিয়েছি। তাই derived **নয়** এটিই।
 
-   - a. Function is a derived type (it is derived from its return type).
-   - b. Pointer is a derived type (pointer to int, pointer to char ...).
-   - d. Array is a derived type (array of int, array of char ...).
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
+   - (a) Function derived, কারণ এর type আসে return type আর parameter থেকে।
+   - (b) Pointer derived, কারণ এটি কোনো type-এর ঠিকানা রাখে।
+   - (d) Array derived, কারণ এটি একই type-এর অনেক মানের সারি।
 
-   - `enum` constants start from 0 and increase by 1 unless you give a value (`enum {A = 5, B}` makes B = 6).
-   - `struct` gives each member its own memory; `union` makes all members share one memory area (size = largest member).
-   - `typedef` only gives a new name to an existing type; it does not create a new type.
-   - Some books list `struct` and `union` under derived types too, but `enum` is always counted as user-defined.
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Derived: **array, pointer, function**। User-defined: **struct, union, enum**।
+   - C standard `struct` আর `union`-কেও derived type বলে। তাই option-এ এদের সাথে `enum` থাকলে `enum`-ই বাছুন।
+   - `enum`-এ মান না দিলে 0 থেকে শুরু হয়ে 1 করে বাড়ে। `enum {A = 5, B}` হলে B = 6।
+   - `struct`-এ প্রতিটি member-এর আলাদা জায়গা, `union`-এ সবাই একই জায়গা ভাগ করে।
+   - `typedef` নতুন type বানায় না, পুরোনো type-এর আরেকটি নাম দেয়।
 
    </blockquote>
    </details>
@@ -4414,12 +5570,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: count how many times each number appears with a hash map (or a frequency array), then return the number with the largest count.** This number is called the *mode* of the array. The method runs in $O(n)$ time.
+   **সঠিক উত্তর:** প্রতিটি সংখ্যা কতবার এসেছে তা গুনুন, তারপর যার count সবচেয়ে বেশি সেটি print করুন। এটি লিখিত ধরনের প্রশ্ন, তাই কোনো option নেই।
 
-   **Idea:** A *hash map* (`unordered_map` in C++) stores key → value pairs and finds a key in about constant time. Use the array value as the key and its count as the value. One pass over the array fills the counts. A second pass over the map finds the key with the largest count.
+   **আগে বেসিকটা বুঝি**
+
+   - **Array** মানে একই ধরনের অনেক মানের সারি। যেমন `{3, 1, 3, 2, 1, 3}`-এ n = 6টি সংখ্যা।
+   - "সর্বোচ্চবার রয়েছে এমন সংখ্যা" মানে যেটি সবচেয়ে বেশি বার এসেছে। এখানে 3 এসেছে 3 বার, তাই উত্তর 3। এমন সংখ্যাকে **mode** বলে। সবচেয়ে বড় সংখ্যার সাথে গুলিয়ে ফেলবেন না।
+
+   হাতে করলে আপনি খাতায় দুই column-এর তালিকা বানাতেন: সংখ্যা আর তার count। Program-এ এই তালিকার কাজ করে **hash map** (C++-এ `unordered_map`)। এতে একটি key দিলে তার value প্রায় সাথে সাথে পাওয়া যায়। এখানে key = সংখ্যা, value = count।
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```cpp
-   #include <bits/stdc++.h>
+   #include <iostream>
+   #include <vector>
+   #include <unordered_map>
    using namespace std;
 
    int main() {
@@ -4429,34 +5594,47 @@
        for (int i = 0; i < n; i++) cin >> a[i];
 
        unordered_map<int, int> cnt;
-       for (int x : a) cnt[x]++;
+       for (int x : a) cnt[x]++;            // গোনার অংশ
 
-       int best = a[0], bestCount = 0;
-       for (auto &p : cnt) {
+       int best = 0, bestCount = 0;
+       for (auto &p : cnt) {                // সবচেয়ে বড় count খোঁজা
            if (p.second > bestCount) {
                bestCount = p.second;
                best = p.first;
            }
        }
-       cout << "Most frequent: " << best << " (" << bestCount << " times)" << endl;
+       cout << best << " (" << bestCount << " times)" << endl;
        return 0;
    }
    ```
 
-   **Trace** for `a = {3, 1, 3, 2, 1, 3}`:
-   - After counting: `3 → 3`, `1 → 2`, `2 → 1`.
-   - The largest count is 3, so the output is `Most frequent: 3 (3 times)`.
+   - ধাপ ১: `cnt[x]++` মানে x-এর count 1 বাড়াও। নতুন সংখ্যা হলে count 0 থেকে শুরু হয়।
+   - ধাপ ২: দ্বিতীয় loop-এ `p.first` হলো সংখ্যা, `p.second` তার count। আগের চেয়ে বড় count পেলে সেটি `best`-এ রাখি।
 
-   **Remember for the exam:**
+   `{3, 1, 3, 2, 1, 3}` দিয়ে গোনার trace:
 
-   | Method | Time | Extra space | Note |
+   | পড়া হলো | 3-এর count | 1-এর count | 2-এর count |
    |---|---|---|---|
-   | Two nested loops | $O(n^2)$ | $O(1)$ | count each element by scanning the whole array |
-   | Sort, then count runs | $O(n \log n)$ | $O(1)$ | equal values sit next to each other after sorting |
-   | Hash map | $O(n)$ average | $O(n)$ | best general method |
-   | Count array | $O(n + k)$ | $O(k)$ | only when values are small, in range 0..k |
+   | 3 | 1 | 0 | 0 |
+   | 1 | 1 | 1 | 0 |
+   | 3 | 2 | 1 | 0 |
+   | 2 | 2 | 1 | 1 |
+   | 1 | 2 | 2 | 1 |
+   | 3 | **3** | 2 | 1 |
 
-   - If two numbers tie, this code keeps whichever the map visits first; to return the smallest, also compare `p.first < best` when counts are equal.
+   সবচেয়ে বড় count 3, তাই output: `3 (3 times)`।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | পদ্ধতি | সময় | বাড়তি জায়গা |
+   |---|---|---|
+   | দুটি nested loop-এ প্রতিটিকে গোনা | $O(n^2)$ | $O(1)$ |
+   | Sort করে পাশাপাশি একই মান গোনা | $O(n \log n)$ | $O(1)$ (in-place sort হলে) |
+   | Hash map | গড়ে $O(n)$ | $O(n)$ |
+   | Count array (মান 0 থেকে k হলে) | $O(n + k)$ | $O(k)$ |
+
+   - দুটি সংখ্যা সমান বার এলে এই code যেকোনো একটি দেয়। ছোটটি চাইলে count সমান হলে `p.first < best` শর্তও দেখতে হবে।
+   - শুধু C জানলে দুটি nested loop-এর উত্তর লিখলেও হবে, তবে সেটি ধীর।
 
    </blockquote>
    </details>
@@ -4473,34 +5651,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) arr[6].** C arrays start at index 0, so the 1st element is `arr[0]` and the 7th element is `arr[6]`.
+   **সঠিক উত্তর: (a) arr[6]।** C-তে গোনা শুরু হয় 0 থেকে, তাই সপ্তম element-এর index 6।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   An *index* (or subscript) is the position number written inside square brackets `[ ]` to pick one element of an array. In C, counting starts from **0**, because the index is really an *offset* — how many elements away from the start of the array.
+   - **Array** হলো পাশাপাশি সাজানো একই ধরনের অনেক ঘর। `arr`-এ এমন 100টি ঘর আছে।
+   - প্রতিটি ঘরের একটি নম্বর থাকে, তার নাম **index**। ঘরের মান পেতে square bracket-এর ভেতরে index লিখি: `arr[index]`।
 
-   So the k-th element is at index **k − 1**:
+   Index আসলে বলে "শুরু থেকে কত ঘর সরতে হবে"। প্রথম ঘরে যেতে সরতে হয় না, তাই তার index 0।
 
-   | Element | 1st | 2nd | 3rd | ... | 7th | ... | 100th |
-   |---|---|---|---|---|---|---|---|
-   | Index | 0 | 1 | 2 | ... | **6** | ... | 99 |
+   ![arr[0] থেকে arr[7] পর্যন্ত ঘর; 7ম element হলো arr[6], শুরু থেকে 6 ঘর দূরে](images/c-programming-seventh-element-offset-0098.svg)
+   *উপরের ক্রম আর ভেতরের index মিলিয়ে দেখুন: index সবসময় 1 কম।*
 
-   ![Array arr with values 2, 4, 8, 12, 16 at indices 0 to 4; arr[0] picks the first element](images/c-programming-array-access-by-index.webp)
-   *Figure: Accessing an array element by its index; the first index is 0. Source: GeeksforGeeks.*
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong**
+   - ধাপ ১: k-তম element-এর index = k − 1।
+   - ধাপ ২: সপ্তম মানে k = 7, তাই index = 7 − 1 = 6।
+   - ধাপ ৩: C-তে index লেখা হয় `[ ]`-এ। তাই উত্তর **`arr[6]`**।
 
-   - b) `arr[7]` is the **8th** element, one place too far.
-   - c) `arr{6}` uses curly braces; C uses only square brackets for subscripts, so it does not compile.
-   - d) `arr{7}` has both problems: wrong brackets and wrong index.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
+   - (b) `arr[7]` অষ্টম element। 1 থেকে গুনলে এই ভুলটি হয়।
+   - (c) `arr{6}`-এ index ঠিক, কিন্তু `{ }` দিয়ে element ধরা যায় না। এটি compile হয় না।
+   - (d) `arr{7}`-এ bracket আর index দুটোই ভুল।
 
-   - For `int arr[n]`, valid indices are `0` to `n-1`; for 100 elements, `arr[0]` to `arr[99]`.
-   - `arr[i]` is the same as `*(arr + i)`.
-   - C does **not** check bounds; `arr[100]` here compiles but is undefined behaviour.
-   - Address of `arr[i]` = base address + i × size of one element.
-   - Curly braces `{ }` are used only for the initializer list: `int a[3] = {1, 2, 3};`.
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - n element-এর array-তে index 0 থেকে n − 1। এখানে শেষ element `arr[99]`।
+   - `arr[100]` সীমার বাইরে। C এটি আটকায় না, কিন্তু ফল অনিশ্চিত (undefined behaviour)।
+   - `arr[i]` আর `*(arr + i)` একই জিনিস।
+   - `arr[i]`-এর ঠিকানা = base address + i × একটি element-এর size।
+   - `{ }` লাগে শুরুর মান দিতে: `int a[3] = {1, 2, 3};`
 
    </blockquote>
    </details>
@@ -4517,45 +5698,49 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) 1.** A C function can return only **one** value at a time with the `return` statement.
+   **সঠিক উত্তর: (a) 1।** C-তে একটি function `return` দিয়ে একবারে একটি মানই ফেরত দিতে পারে।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   A function's *return type* (written before its name, like `int` in `int sum(...)`) says what kind of single value it sends back to the caller. When `return` runs, the function ends at once, so a second `return` after it is never reached.
+   **Function** হলো একটি কাজের জন্য আলাদা করে লেখা code। তাকে input দিলে সে কাজ শেষে একটি ফল ফেরত দেয়। ফেরত দেওয়ার শব্দটি হলো **`return`**।
 
    ```c
    int square(int x) {
-       return x * x;      /* exactly one value goes back */
+       return x * x;
    }
    ```
 
-   If you need several results, you still return one thing but pack the results into it, or write them through pointers:
+   নামের আগের `int` হলো **return type**। এটি বলে কোন ধরনের মান ফিরবে। জায়গাটিতে মাত্র একটি type লেখা যায়, তাই ফেরতও আসে একটি মান। `int r = square(5);` লিখলে `r` পায় 25।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: `return` চললেই function সেখানে শেষ হয়ে যায়।
+   - ধাপ ২: তাই পরপর দুটি `return` লিখলেও দ্বিতীয়টিতে পৌঁছানো যায় না।
+   - ধাপ ৩: `return a, b;` লিখলেও দুটি মান যায় না। Comma operator শুধু শেষেরটি, অর্থাৎ `b` ফেরত দেয়।
+
+   তাই একবারে সর্বোচ্চ **1টি** মান।
+
+   বেশি ফল দরকার হলে একটি `struct`-এ সব মান ভরে সেটি ফেরত দেওয়া হয়। তখনও ফেরত যায় একটিই জিনিস:
 
    ```c
    struct Pair { int q, r; };
-   struct Pair divide(int a, int b) {        /* one struct holding two values */
-       struct Pair p = { a / b, a % b };
+   struct Pair divide(int a, int b) {
+       struct Pair p = { a / b, a % b };   /* ভাগফল ও ভাগশেষ একসাথে */
        return p;
-   }
-
-   void divide2(int a, int b, int *q, int *r) {   /* results through pointers */
-       *q = a / b;
-       *r = a % b;
    }
    ```
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - b) 2 and d) more than 2: a single `return` cannot send back two separate values.
-   - c) 0: a `void` function returns nothing, but the question asks how many values a function **can** return, and the maximum is one.
+   - (b) আর (d): এক `return`-এ দুই বা তার বেশি আলাদা মান পাঠানো যায় না।
+   - (c) 0: `void` function কিছু ফেরত দেয় না, সেটা ঠিক। কিন্তু প্রশ্ন হলো কতটি ফেরত দিতে **পারে**, আর তা 1।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - `void` return type = the function returns no value.
-   - If no return type is written in old C (C89), it defaults to `int`; C99 and later require the type.
-   - Ways to "return" many values: pointers (call by reference), a `struct`, an array through a pointer, or global variables.
-   - `return;` with no value is allowed only in a `void` function.
-   - A function may have many `return` statements (for example in an if/else), but only one of them runs per call.
+   - `void` return type মানে কোনো মান ফেরত আসবে না।
+   - একটি function-এ অনেক `return` থাকতে পারে (যেমন if/else-এ), কিন্তু প্রতি call-এ চলে একটি।
+   - একাধিক ফল পাওয়ার উপায়: pointer parameter, `struct`, array বা global variable।
+   - পুরোনো C (C89)-তে return type না লিখলে `int` ধরা হতো। C99 থেকে type লেখা বাধ্যতামূলক।
 
    </blockquote>
    </details>
@@ -4572,35 +5757,51 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Constructor function.** A constructor has **no return type**, not even `void`, so it never returns a value.
+   **সঠিক উত্তর: (ক) Constructor function।** Constructor-এর কোনো return type নেই, এমনকি `void`-ও নয়, তাই এটি কোনো মান ফেরত দেয় না।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   A *constructor* is a special member function of a class (in C++ and Java) that runs automatically when an object is created. Its only job is to set up (initialise) the new object. It has the same name as the class and you never write a return type for it:
+   প্রশ্নটি C++-এর class নিয়ে। দুটি শব্দ আগে জানি:
+
+   - **class** হলো একটি নকশা, যেমন বাক্সের নকশা `Box`।
+   - **object** হলো সেই নকশা থেকে বানানো আসল জিনিস, যেমন `Box b;` লিখলে `b`।
+
+   Object তৈরি হওয়ার মুহূর্তে তার ভেতরের variable-গুলোতে শুরুর মান বসাতে হয়। এই কাজটি যে function নিজে থেকে করে, সেটিই **constructor**। চেনার উপায়: এর নাম আর class-এর নাম একই।
 
    ```cpp
    class Box {
        int w;
    public:
-       Box() { w = 0; }     // constructor: no return type at all
+       Box() { w = 0; }             // constructor, return type নেই
+       int getW() { return w; }     // সাধারণ member function, int ফেরত দেয়
    };
    ```
 
-   Because the language itself calls it while creating the object, there is nobody to receive a returned value. Writing `return 5;` inside a constructor is an error.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong**
+   - ধাপ ১: উপরে `getW()`-এর আগে `int` আছে, কিন্তু `Box()`-এর আগে কিছুই নেই।
+   - ধাপ ২: Constructor-কে আমরা নিজেরা call করি না। `Box b;` লিখলেই C++ তাকে চালায়।
+   - ধাপ ৩: এর কাজ শুধু object-টি প্রস্তুত করা, ফল ফেরত দেওয়া নয়। ভেতরে `return 5;` লিখলে compile error হয়।
 
-   - (খ) A friend function is a normal function given access to a class's private members; it can return any type.
-   - (গ) An inline function only asks the compiler to paste its body at the call site; it can return a value like any function.
-   - (ঘ) Member functions (methods) normally have a return type and can return values.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
+   - (খ) **Friend function** class-এর বাইরের function, যাকে class-এর private অংশ দেখার অনুমতি দেওয়া হয়েছে। এটি মান ফেরত দিতে পারে।
+   - (গ) **Inline function**-এ compiler-কে অনুরোধ করা হয়, call করার জায়গায় function-এর code-টাই বসিয়ে দাও। এটিও মান ফেরত দিতে পারে।
+   - (ঘ) **Member function** class-এর ভেতরের সাধারণ function, যেমন `getW()`। মান ফেরত দিতে পারে।
 
-   - Constructor: same name as the class, no return type, called automatically, can be overloaded, cannot be `virtual`.
-   - Destructor: name `~ClassName()`, no return type, no parameters, cannot be overloaded, can be `virtual`.
-   - Types of constructor: default, parameterized, copy constructor (and move constructor in C++11).
-   - If you write no constructor, the compiler supplies a default one.
-   - `return;` (with no value) is allowed inside a constructor to leave early, but returning a value is not.
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | | Constructor | Destructor |
+   |---|---|---|
+   | নাম | `Box()` | `~Box()` |
+   | কখন চলে | object তৈরি হলে | object শেষ হলে |
+   | Return type | নেই | নেই |
+   | Parameter | থাকতে পারে | থাকে না |
+   | Overload | করা যায় | করা যায় না |
+   | `virtual` | হতে পারে না | হতে পারে |
+
+   - Constructor-এর ধরন: default, parameterized, copy (C++11 থেকে move-ও)।
+   - আপনি কোনো constructor না লিখলে compiler নিজে একটি default constructor দেয়।
 
    </blockquote>
    </details>
@@ -4617,35 +5818,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) 60.** The array has 15 `int` elements and each `int` takes 4 bytes, so `sizeof(array)` = 15 × 4 = **60 bytes**.
+   **সঠিক উত্তর: (ঘ) 60।** 15টি ঘর, প্রতিটিতে 4 byte, তাই মোট 60 byte।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   An *array* stores all its elements one after another in one continuous block of memory. So its total size is simply:
+   `int array[15]` লেখাটির তিনটি অংশ:
 
-   $$\text{size of array} = \text{number of elements} \times \text{size of one element}$$
+   - `int` = প্রতিটি ঘরে একটি পূর্ণসংখ্যা থাকবে
+   - `array` = নাম
+   - `15` = মোট ঘরের সংখ্যা
+
+   **Byte** হলো memory-র মাপ। প্রশ্নে বলা আছে একটি `int` 4 byte জায়গা নেয়। প্রশ্নের "size" মানে পুরো array কত byte জায়গা নেয়, কয়টি ঘর আছে তা নয়।
+
+   Array-র ঘরগুলো memory-তে গায়ে গায়ে বসে, মাঝে ফাঁকা থাকে না। তাই সব ঘরের জায়গা শুধু যোগ করলেই মোট পাওয়া যায়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: 1টি ঘর = 4 byte, 2টি ঘর = 8 byte, 3টি ঘর = 12 byte।
+   - ধাপ ২: অর্থাৎ মোট size = ঘরের সংখ্যা × একটি ঘরের size।
+   - ধাপ ৩: 15 × 4 = **60 byte**।
+
+   Program-এ একই জিনিস দেখতে `sizeof` লাগে:
 
    ```c
    int array[15];
-   printf("%zu", sizeof(array));      /* 60 when int is 4 bytes */
+   printf("%zu", sizeof(array));      /* 60 */
    printf("%zu", sizeof(array[0]));   /* 4  */
    ```
 
-   Running this on a normal 32-bit or 64-bit system prints 60.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Why the other options are wrong**
+   - (ক) 15 হলো ঘরের সংখ্যা, byte-এর সংখ্যা নয়।
+   - (খ) 19 আসে 15 + 4 করলে। এখানে গুণ হবে, যোগ নয়।
+   - (গ) 11 আসে 15 − 4 করলে, যার কোনো অর্থ নেই।
 
-   - (ক) 15 is the number of **elements**, not the number of bytes.
-   - (খ) 19 looks like 15 + 4, but sizes multiply, they do not add.
-   - (গ) 11 looks like 15 − 4, which has no meaning here.
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   **Remember for the exam**
-
-   - Number of elements = `sizeof(arr) / sizeof(arr[0])`.
-   - This trick fails inside a function that receives the array as a parameter, because there the array is only a pointer (`sizeof` gives 4 or 8).
-   - Typical sizes: `char` 1, `short` 2, `int` 4, `float` 4, `double` 8, `long long` 8 bytes.
-   - 2-D array: `int a[3][4]` has 12 elements = 48 bytes.
-   - `sizeof` is an operator, not a function, and it is evaluated at compile time for normal arrays.
+   - ঘরের সংখ্যা = `sizeof(arr) / sizeof(arr[0])`। এখানে 60 / 4 = 15।
+   - Function-এর parameter হিসেবে array নিলে এই সূত্র চলে না। সেখানে `arr` শুধু একটি pointer, তার size 4 বা 8 byte।
+   - প্রচলিত size: `char` 1, `short` 2, `int` 4, `float` 4, `double` 8, `long long` 8 byte।
+   - 2D array: `int a[3][4]` = 3 × 4 × 4 = 48 byte।
+   - `sizeof` একটি operator, function নয়।
 
    </blockquote>
    </details>
@@ -4662,39 +5875,48 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) a program in which it occurs.** `exit()` ends the **whole program** at once, no matter which function or loop it is called from.
+   **সঠিক উত্তর: (ঘ) a program in which it occurs।** `exit()` যেখান থেকেই ডাকুন, পুরো program সেখানেই শেষ হয়ে যায়।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   `exit()` is a library function declared in `<stdlib.h>` (`<cstdlib>` in C++). It takes a *status code* (an integer) and hands it to the operating system. `exit(0)` or `exit(EXIT_SUCCESS)` means success; a non-zero value such as `exit(1)` means failure.
+   একটি program-কে একটার ভেতরে আরেকটা বাক্স ভাবুন। সবচেয়ে বাইরে **program**, তার ভেতরে **function**, তার ভেতরে **loop** (যে code বারবার চলে)। আপনি loop-এর ভেতরে থাকলে কতটুকু বাইরে যেতে চান, তার জন্য আলাদা আলাদা নির্দেশ আছে।
 
-   Before ending, `exit()` does some cleanup: it calls the functions registered with `atexit()`, flushes (writes out) the output buffers and closes open files. Any code after the `exit()` call never runs.
+   ![program-এর ভেতরে function, তার ভেতরে loop; break loop থেকে, return function থেকে, exit() পুরো program থেকে বের করে](images/c-programming-exit-return-break-0102.svg)
+   *লাল তীরটি দেখুন: exit() সবচেয়ে বাইরের বাক্স থেকেও বের করে দেয়।*
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```cpp
    #include <cstdlib>
    void check(int x) {
-       if (x < 0) exit(1);        // program stops here
+       if (x < 0) exit(1);   // program এখানেই শেষ
    }
    ```
 
-   **Why the other options are wrong**
+   - ধাপ ১: `exit()` একটি **library function**, মানে আগে থেকে তৈরি। C++-এ এটি থাকে `<cstdlib>`-এ, C-তে `<stdlib.h>`-এ।
+   - ধাপ ২: `check()`-এর ভেতরে `exit(1)` চললে শুধু `check()` নয়, `main()`-এর বাকি কাজও আর চলে না।
+   - ধাপ ৩: অর্থাৎ বের হওয়া হয় **পুরো program** থেকে।
 
-   - (ক) Leaving a block of statements is done naturally by reaching its closing brace `}`, not by `exit()`.
-   - (খ) Leaving a loop is the job of `break`.
-   - (গ) Leaving a function is the job of `return`.
+   Bracket-এর সংখ্যাটি operating system-কে জানায় program কীভাবে শেষ হলো: 0 মানে ঠিকঠাক, অন্য সংখ্যা সাধারণত সমস্যা বোঝায়।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Statement | What it leaves |
+   - (ক) একটি block শেষ হয় তার `}`-এ পৌঁছালে।
+   - (খ) Loop থেকে বের হতে লাগে `break`।
+   - (গ) Function থেকে বের হতে লাগে `return`।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | নির্দেশ | কী শেষ হয় |
    |---|---|
-   | `continue` | the current iteration of a loop (jumps to the next one) |
-   | `break` | the nearest loop or `switch` |
-   | `return` | the current function |
-   | `exit()` | the whole program (with cleanup) |
-   | `_Exit()` / `_exit()` | the whole program, without running `atexit()` functions |
-   | `abort()` | the whole program abnormally (no cleanup) |
+   | `continue` | loop-এর শুধু এই বারের পাক |
+   | `break` | সবচেয়ে কাছের loop বা `switch` |
+   | `return` | বর্তমান function |
+   | `exit()` | পুরো program, গুছিয়ে |
+   | `abort()` | পুরো program, না গুছিয়ে (অস্বাভাবিক সমাপ্তি) |
 
-   - `return 0;` inside `main()` has the same effect as `exit(0);`.
+   - "গুছিয়ে" মানে: `exit()` আগে `atexit()`-এ জমা রাখা function চালায়, buffer-এ আটকে থাকা output লিখে দেয়, খোলা file বন্ধ করে।
+   - `main()`-এর ভেতরে `return 0;` আর `exit(0);` কার্যত একই কাজ করে।
 
    </blockquote>
    </details>
@@ -4711,33 +5933,52 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d. int array[5] = {1, 2, 3, 4, 5}.** A C array is declared with square brackets `[ ]` for its size and initialised with a list of values inside curly braces `{ }`.
+   **সঠিক উত্তর: (d) int array[5] = {1, 2, 3, 4, 5}।** Array-তে ঘরের সংখ্যা লেখা হয় `[ ]`-এ, আর মানগুলো `{ }`-এ। এ দুটোই ঠিক আছে শুধু (d)-তে।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   To *initialise* an array means to give its elements values at the moment it is created. The syntax is:
+   **Initialize** করা মানে array বানানোর সময়ই ঘরগুলোতে মান বসিয়ে দেওয়া। লেখার নিয়ম:
 
    ```c
-   data_type name[size] = {value1, value2, ...};
    int array[5] = {1, 2, 3, 4, 5};
    ```
 
-   The values fill the array from index 0, so `array[0]` = 1 and `array[4]` = 5.
+   - `int` = প্রতিটি ঘরে পূর্ণসংখ্যা
+   - `array` = নাম
+   - `[5]` = 5টি ঘর। এই square bracket-ই compiler-কে বলে "এটি একটি array"
+   - `{1, 2, 3, 4, 5}` = মানগুলো, প্রথম ঘর থেকে একে একে বসে
 
-   **Why the other options are wrong**
+   | Index | 0 | 1 | 2 | 3 | 4 |
+   |---|---|---|---|---|---|
+   | মান | 1 | 2 | 3 | 4 | 5 |
 
-   - a. `int array = (1, 2, 3, 4, 5)` has no `[ ]`, so `array` is a plain `int`. The parentheses with commas form a *comma expression*, which just gives the last value, 5.
-   - b. `int array = {1, 2, 3, 4, 5}` again has no `[ ]`; a single `int` cannot hold five values, so it is wrong.
-   - c. `int array() = (...)` uses `()`, which declares a function, not an array; a function cannot be initialised like this.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   প্রতিটি option-এ দুটি জিনিস মিলাই:
 
-   - Size may be left out when you give the list: `int a[] = {1, 2, 3};` makes a 3-element array.
-   - Fewer values than the size: the rest become 0. `int a[5] = {1, 2};` gives `{1, 2, 0, 0, 0}`, and `int a[5] = {0};` sets all to 0.
-   - More values than the size is a compile error.
-   - C99 *designated initializers*: `int a[5] = {[2] = 7};` sets only `a[2]`.
-   - A char array can be set from a string: `char s[] = "hi";` has 3 elements (`'h'`, `'i'`, `'\0'`).
-   - An uninitialised local array holds garbage values; a global or `static` one is filled with 0.
+   | Option | নামের পরে `[ ]`? | মান `{ }`-এ? |
+   |---|---|---|
+   | a | না | না, `( )` |
+   | b | না | হ্যাঁ |
+   | c | না, `( )` | না, `( )` |
+   | **d** | **হ্যাঁ** | **হ্যাঁ** |
+
+   দুটোতেই "হ্যাঁ" শুধু **d**-তে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) `[ ]` নেই, তাই `array` একটি সাধারণ `int`। `( )`-এর ভেতরে comma দিলে শেষ মানটি নেওয়া হয়, তাই এতে জমা হয় শুধু 5।
+   - (b) এটিও একটি মাত্র `int`। এক ঘরে পাঁচটি মান দেওয়া C-র নিয়মে ভুল।
+   - (c) নামের পরে `( )` দিলে সেটি function বোঝায়, array নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - মান দেওয়া থাকলে সংখ্যাটি ছাড়া যায়: `int a[] = {1, 2, 3};` নিজে থেকে 3 ঘরের হয়।
+   - কম মান দিলে বাকি ঘরে 0: `int a[5] = {1, 2};` মানে 1, 2, 0, 0, 0।
+   - ঘরের চেয়ে বেশি মান দেওয়া ভুল।
+   - `int a[5] = {[2] = 7};` শুধু index 2-তে 7 বসায়, বাকি 0 (C99 থেকে)।
+   - `char s[] = "hi";` 3 ঘরের: `h`, `i`, `\0`।
+   - মান না দিলে local array-তে garbage থাকে, global বা `static` array-তে 0।
 
    </blockquote>
    </details>
@@ -4754,33 +5995,48 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b. Random.** An array supports *random access*: any element can be reached directly in the same, constant time by using its index.
+   **সঠিক উত্তর: (b) Random।** Array-র যেকোনো ঘরে সরাসরি যাওয়া যায়, আগের ঘরগুলো পার হতে হয় না।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   *Random access* (also called direct access) means you can jump straight to any position without passing through the earlier ones. An array stores its elements next to each other in memory, and all elements have the same size. So the computer can find the address of element `i` with one simple calculation:
+   **Access** মানে data-র কাছে গিয়ে তা পড়া বা বদলানো। যাওয়ার ধরন মূলত দুটি:
 
-   $$\text{address of } a[i] = \text{base address} + i \times \text{size of one element}$$
+   - **Sequential access:** শুরু থেকে একটির পর একটি পার হয়ে যেতে হয়, পুরোনো ক্যাসেটের ফিতার মতো।
+   - **Random access:** যেটি চাই সরাসরি সেখানে যাওয়া যায়, বইয়ের পৃষ্ঠা নম্বর ধরে খোলার মতো।
 
-   For example, if `int a[10]` starts at address 2000 and `int` is 4 bytes, then `a[6]` is at 2000 + 6 × 4 = 2024. This takes the same time for `a[0]` or `a[9]`, which is O(1) time.
+   এখানে "random" মানে এলোমেলো নয়, বরং "ইচ্ছামতো যেকোনোটি"।
 
-   **Why the other options are wrong**
+   ![Array-তে এক লাফে a[4]; linked list-এ পঞ্চমটিতে যেতে চারটি ধাপ](images/c-programming-random-vs-sequential-0104.svg)
+   *সবুজ তীর এক লাফে পৌঁছায়, লাল তীরগুলোকে একে একে যেতে হয়।*
 
-   - a. Sequential access means visiting elements one by one from the start, like a linked list or a tape. Arrays can be read this way, but their special access method is random.
-   - c. "Rational" is not an access method.
-   - d. "Stochastic" means "involving chance"; it is not a data-structure access method.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   Array এক লাফে যায় কীভাবে? কারণ ঘরগুলো পাশাপাশি আর সবার মাপ সমান। তাই ঠিকানা হিসাব করা যায়:
 
-   | Structure | Access type | Time to reach i-th item |
+   - ধাপ ১: ধরুন `int a[6]` শুরু হয়েছে 2000 ঠিকানায়, প্রতিটি `int` 4 byte।
+   - ধাপ ২: `a[4]` শুরু থেকে 4 ঘর দূরে, মানে 4 × 4 = 16 byte দূরে।
+   - ধাপ ৩: ঠিকানা = 2000 + 16 = 2016। মাঝের ঘরগুলো ছুঁতেই হয়নি।
+
+   `a[0]` হোক বা `a[5]`, একই এক হিসাব। তাই সময়ও সমান, যাকে লেখা হয় O(1)। এটিই **random access**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Sequential access linked list বা tape-এর বৈশিষ্ট্য। Array-ও চাইলে একে একে পড়া যায়, তবে তার নিজস্ব সুবিধা হলো random access।
+   - (c) "Rational" নামে কোনো access পদ্ধতি নেই।
+   - (d) "Stochastic" মানে সম্ভাবনানির্ভর, পরিসংখ্যানের শব্দ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Structure | Access | i-তম element পেতে সময় |
    |---|---|---|
    | Array | random (direct) | O(1) |
    | Linked list | sequential | O(n) |
-   | Stack | only the top (LIFO) | O(1) for top |
-   | Queue | only front/rear (FIFO) | O(1) for front |
+   | Stack | শুধু উপরেরটি (LIFO) | উপরেরটি O(1) |
+   | Queue | সামনে ও পেছনে (FIFO) | সামনেরটি O(1) |
 
-   - Arrays: fast access, but insert/delete in the middle costs O(n) because elements must shift.
-   - RAM is called "random access memory" for the same reason: every location takes equal time to reach.
+   - `a[i]`-এর ঠিকানা = base address + i × element-এর size।
+   - Array-র দুর্বলতা: মাঝে insert বা delete করলে বাকি ঘর সরাতে হয়, সময় O(n)।
+   - RAM = Random Access Memory, নামটি এসেছে এই একই ধারণা থেকে।
 
    </blockquote>
    </details>
@@ -4797,46 +6053,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) 0.** For every element $v[i,j] = i - j$ there is a mirror element $v[j,i] = j - i$, and the two cancel. The diagonal elements are $i - i = 0$. So the total sum is 0.
+   **সঠিক উত্তর: (A) 0।** প্রতিটি positive মানের জন্য ঠিক সমান একটি negative মান আছে, তাই সব কাটাকাটি হয়ে যোগফল 0।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   Let us add all the elements directly.
+   - **n*n array** মানে n টি row আর n টি column-এর একটি ছক।
+   - `v[i, j]` হলো i নম্বর row আর j নম্বর column-এর ঘর। এখানে i আর j দুটোই 1 থেকে n পর্যন্ত।
+   - `v[i, j] = i - j` মানে প্রতিটি ঘরের মান = row নম্বর − column নম্বর।
 
-   Step 1: The sum is $\sum_{i=1}^{n}\sum_{j=1}^{n}(i - j)$.
-
-   Step 2: Split it into two parts: $\sum_{i}\sum_{j} i \;-\; \sum_{i}\sum_{j} j$.
-
-   Step 3: In the first part, $i$ does not depend on $j$, so each $i$ is added $n$ times: $n \cdot \frac{n(n+1)}{2}$.
-
-   Step 4: In the second part, each $j$ is added $n$ times (once for each $i$): $n \cdot \frac{n(n+1)}{2}$.
-
-   Step 5: Both parts are equal, so the sum is $0$.
-
-   Check with $n = 3$:
+   n অজানা থাকলে বুঝতে কষ্ট হয়। তাই n = 3 ধরে ছকটি বানাই:
 
    | | j=1 | j=2 | j=3 |
    |---|---|---|---|
-   | i=1 | 0 | -1 | -2 |
-   | i=2 | 1 | 0 | -1 |
-   | i=3 | 2 | 1 | 0 |
+   | **i=1** | 1−1 = 0 | 1−2 = −1 | 1−3 = −2 |
+   | **i=2** | 2−1 = 1 | 2−2 = 0 | 2−3 = −1 |
+   | **i=3** | 3−1 = 2 | 3−2 = 1 | 3−3 = 0 |
 
-   Sum = (0 − 1 − 2) + (1 + 0 − 1) + (2 + 1 + 0) = −3 + 0 + 3 = **0**.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Such a matrix, where $v[j,i] = -v[i,j]$, is called *skew-symmetric* (or anti-symmetric), and its elements always add up to 0.
+   - ধাপ ১: কোনাকুনি ঘরগুলোতে (i = j) মান 0।
+   - ধাপ ২: `v[1,2]` = −1 আর `v[2,1]` = 1, যোগফল 0। `v[1,3]` = −2 আর `v[3,1]` = 2, যোগফল 0। `v[2,3]` = −1 আর `v[3,2]` = 1, যোগফল 0।
+   - ধাপ ৩: কারণটা সব n-এর জন্যই খাটে। i আর j অদলবদল করলে $i-j$ হয়ে যায় $j-i$, অর্থাৎ শুধু চিহ্ন বদলায়। তাই মোট যোগফল **0**।
 
-   **Why the other options are wrong**
+   সূত্র দিয়েও মেলাই। প্রতিটি i আসে n টি column-এ, প্রতিটি j আসে n টি row-তে:
 
-   - B) $n - 1$: for $n = 3$ this gives 2, but the real sum is 0.
-   - C) $n^2 - 3n + 2$: for $n = 3$ this gives 2, not 0.
-   - D) $n^2(n+1)/2$: this is the sum of $i$ alone over all cells, ignoring the $-j$ part.
+   $$\sum_{i=1}^{n}\sum_{j=1}^{n}(i-j) = n\cdot\frac{n(n+1)}{2} - n\cdot\frac{n(n+1)}{2} = 0$$
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - $1 + 2 + \dots + n = \frac{n(n+1)}{2}$.
-   - Skew-symmetric matrix: $A^T = -A$; all diagonal elements are 0.
-   - Symmetric matrix: $A^T = A$ (for example $v[i,j] = i + j$).
-   - An $n \times n$ matrix has $n^2$ elements, $n$ of them on the main diagonal.
+   - (B) n − 1: n = 3 হলে 2 হয়, অথচ আসল যোগফল 0।
+   - (C) n² − 3n + 2: n = 3 হলে 9 − 9 + 2 = 2, এটিও মেলে না।
+   - (D) n²(n+1)/2 হলো শুধু i-গুলোর যোগফল। j বাদ দিতে ভুলে গেলে এটি আসে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - এমন MCQ-তে n = 2 বা 3 বসিয়ে option মেলানো সবচেয়ে দ্রুত উপায়। তবে n = 1 বা 2 নিলে (B) বা (C)-ও 0 দিতে পারে, তাই 3 নেওয়া নিরাপদ।
+   - যে matrix-এ $v[j,i] = -v[i,j]$, তাকে **skew-symmetric** বলে। এর কোনাকুনি ঘর সব 0, মোট যোগফলও 0।
+   - **Symmetric** matrix-এ $v[j,i] = v[i,j]$, যেমন $v[i,j] = i + j$।
+   - $1 + 2 + \dots + n = \frac{n(n+1)}{2}$।
 
    </blockquote>
    </details>
@@ -4853,37 +6107,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Base address of the array.** C never copies a whole array into a function. When you pass an array, only its *base address* (the address where the array starts) is passed.
+   **সঠিক উত্তর: (a) Base address of the array।** Function-এ পুরো array যায় না, যায় শুধু array কোথায় শুরু হয়েছে সেই ঠিকানা।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   When an array name is used as a function argument, it *decays* (turns) into a pointer to its first element. So the function receives an address, not the elements. That is why these two parameter forms mean exactly the same thing:
+   - **Argument** মানে function-কে call করার সময় bracket-এ যা দিই। `show(a, 5)`-এ argument দুটি: `a` আর `5`।
+   - Memory-র প্রতিটি ঘরের একটি ঠিকানা (address) থাকে। Array-র শুরুর ঠিকানাকে বলে **base address**।
+   - যে variable ঠিকানা রাখে, তার নাম **pointer**।
+
+   Array অনেক বড় হতে পারে। প্রতিবার সব মান copy করলে সময় আর জায়গা দুটোই নষ্ট হতো। C তাই শুধু শুরুর ঠিকানাটি দেয়, বন্ধুকে পুরো বাড়ি না পাঠিয়ে বাড়ির ঠিকানা পাঠানোর মতো।
+
+   ![a[5]-এর পাঁচটি ঘর 2000 থেকে শুরু; show() function-এর arr-এ শুধু 2000 ঠিকানাটি আছে](images/c-programming-array-base-address-0106.svg)
+   *নিচের হলুদ ঘরটি দেখুন: function পায় শুধু 2000, পাঁচটি মান নয়।*
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```c
-   void show(int arr[], int n);   /* looks like an array ... */
-   void show(int *arr, int n);    /* ... but is really a pointer */
+   void show(int arr[], int n);   /* int *arr লিখলেও একই */
 
    int a[5] = {1, 2, 3, 4, 5};
-   show(a, 5);                    /* passes &a[0], the base address */
+   show(a, 5);
    ```
 
-   Because the function works on the original memory, any change it makes to `arr[i]` changes the caller's array too. This behaves like *call by reference*.
+   - ধাপ ১: Argument হিসেবে শুধু নাম `a` লিখলে C সেটিকে প্রথম element-এর ঠিকানায় বদলে নেয়। এর নাম **array decay**।
+   - ধাপ ২: ছবির হিসাবে সেই ঠিকানা 2000। `arr`-এ এটিই জমা হয়।
+   - ধাপ ৩: 2000 হলো পুরো array-র শুরু, অর্থাৎ **base address**।
 
-   Note: the base address of an array **is** the address of its first element, so option (c) describes the same address. Standard keys give "base address of the array" as the answer.
+   ফল: function-এর ভেতরে `arr[0] = 99;` লিখলে আসল `a[0]`-ই বদলে যায়, কারণ দুজন একই জায়গায় কাজ করছে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (b) The value of the first element is not passed; only its address is.
-   - (c) Same address as (a), but the standard term used in the answer key is "base address".
-   - (d) The address of the last element is never what the array name gives.
+   - (b) প্রথম element-এর **মান** (1) যায় না, যায় তার ঠিকানা।
+   - (c) প্রথম element-এর ঠিকানা আর base address আসলে **একই** ঠিকানা, তাই কথাটি ভুল নয়। তবে প্রচলিত শব্দ "base address", আর answer key-ও (a)।
+   - (d) শেষ element-এর ঠিকানা কখনো যায় না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Inside the function, `sizeof(arr)` gives the size of a pointer (4 or 8 bytes), not the array size, so pass the length as a separate parameter.
-   - `arr[i]` is the same as `*(arr + i)`.
-   - To stop a function from changing the array, declare the parameter `const int arr[]`.
-   - For a 2-D array, every size except the first must be given: `void f(int m[][4], int rows);`.
-   - To pass an array by value, wrap it inside a `struct`.
+   - Function-এর ভেতরে `sizeof(arr)` দেয় pointer-এর size (4 বা 8 byte), array-র নয়। তাই ঘরের সংখ্যা আলাদা argument-এ দিতে হয়।
+   - Function যাতে মান বদলাতে না পারে, সেজন্য লিখুন `const int arr[]`।
+   - 2D array-তে প্রথম সংখ্যা বাদে বাকিগুলো লিখতেই হয়: `void f(int m[][4], int rows);`
+   - সত্যিই পুরো array copy করে পাঠাতে চাইলে সেটিকে `struct`-এর ভেতরে রাখতে হয়।
 
    </blockquote>
    </details>
@@ -4900,30 +6163,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) 40.** Array indexes in C start at 0, so `number[3]` is the **fourth** element, which is 40.
+   **সঠিক উত্তর: (D) 40।** গোনা শুরু হয় 0 থেকে, তাই `number[3]` হলো চতুর্থ মান, অর্থাৎ 40।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   The index is the position inside the square brackets. Counting starts at 0, so lay the values out with their indexes:
+   `int number [] = {10,20,30,40,50};` লাইনটি একটি array বানায়:
 
-   | Index | 0 | 1 | 2 | 3 | 4 |
+   - `int` = মানগুলো পূর্ণসংখ্যা
+   - `number` = array-র নাম
+   - `[]` খালি = ঘর কয়টি তা লেখা হয়নি। Compiler মান গুনে নিজেই 5 ধরে নেয়।
+   - `{...}` = পাঁচটি মান
+
+   `number[3]`-এর 3 হলো **index**, অর্থাৎ ঘরের নম্বর। C-তে প্রথম ঘরের নম্বর 1 নয়, **0**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রতিটি মানের নিচে 0 থেকে নম্বর বসাই:
+
+   | মান | 10 | 20 | 30 | **40** | 50 |
    |---|---|---|---|---|---|
-   | Value | 10 | 20 | 30 | **40** | 50 |
+   | Index | 0 | 1 | 2 | **3** | 4 |
 
-   `int number[] = {10,20,30,40,50};` leaves the size empty, so the compiler counts the values and makes the array of size 5. Then `number[3]` = 40.
+   - ধাপ ১: Index 3 খুঁজি।
+   - ধাপ ২: তার উপরে আছে 40। তাই `number[3]` = **40**।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - A) 10 is `number[0]`, the first element.
-   - B) 20 is `number[1]`.
-   - C) 30 is `number[2]`; this is the answer only if you wrongly start counting from 1.
+   - (A) 10 হলো `number[0]`, একদম প্রথমটি।
+   - (B) 20 হলো `number[1]`।
+   - (C) 30 হলো `number[2]`। 1 থেকে গোনা শুরু করলে এই ভুল উত্তর আসে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - For an array of size n, indexes run from 0 to n − 1; here `number[4]` = 50 is the last one.
-   - `number[5]` is out of bounds; C does not check this, and reading it is undefined behaviour.
-   - `number[i]` = `*(number + i)` = `i[number]` (all three are legal C).
-   - Leaving the size empty is allowed only when an initializer list is given.
+   - n ঘরের array-তে index 0 থেকে n − 1। এখানে শেষ মান `number[4]` = 50।
+   - `number[5]` array-র বাইরে। C সাবধান করে না, কিন্তু ফল অনিশ্চিত।
+   - `number[i]`, `*(number + i)` আর `i[number]` তিনটিই C-তে একই ঘর বোঝায়।
+   - ঘরের সংখ্যা খালি রাখা যায় শুধু তখনই, যখন সাথে মান দেওয়া থাকে।
 
    </blockquote>
    </details>
@@ -4947,39 +6222,49 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Undefined.** `argv` holds the command-line arguments, and their number is known only when the program runs. The C language sets no fixed maximum, so the maximum length is undefined.
+   **সঠিক উত্তর: (c) Undefined।** `argv`-তে কয়টি জিনিস থাকবে তা ঠিক হয় program চালানোর সময়, code দেখে বলা যায় না।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   `main()` can take two parameters:
+   Program সাধারণত চালানো হয় command line থেকে, নাম লিখে। নামের পরে আরও কিছু শব্দ লেখা যায়, যেমন:
 
-   - `argc` (*argument count*): how many command-line arguments were given, including the program's own name.
-   - `argv` (*argument vector*): an array of pointers to strings (`char *argv[]`), one string per argument.
-
-   If you run `./prog hello 42`, then `argc` is 3 and:
-
-   ```c
-   argv[0] = "./prog"
-   argv[1] = "hello"
-   argv[2] = "42"
-   argv[3] = NULL      /* the C standard guarantees argv[argc] is a null pointer */
+   ```
+   ./prog hello 42
    ```
 
-   The length of `argv` depends on how many arguments the user types, which can change on every run. The C standard does not fix a maximum; only the operating system limits the total size of the command line. So the "maximum length" cannot be stated from the code, and it is undefined.
+   এই বাড়তি শব্দগুলোকে বলে **command-line argument**। এগুলো `main()` পায় দুটি parameter-এ:
 
-   **Why the other options are wrong**
+   - `argc` (argument count) = মোট কয়টি শব্দ, program-এর নামসহ
+   - `argv` (argument vector) = শব্দগুলোর array। `char *argv[]` মানে এর প্রতিটি ঘরে একটি string-এর ঠিকানা থাকে।
 
-   - (a) 0: `argv` normally has at least one entry, the program name.
-   - (b) 1: that is only the case when no extra arguments are passed; it is not a maximum.
-   - (d) -1: an array length can never be negative.
+   উপরের উদাহরণে `argc` = 3, আর `argv` এমন:
 
-   **Remember for the exam**
+   | ঘর | ভেতরে |
+   |---|---|
+   | `argv[0]` | `"./prog"` (program-এর নাম) |
+   | `argv[1]` | `"hello"` |
+   | `argv[2]` | `"42"` |
+   | `argv[3]` | `NULL` (তালিকা শেষের চিহ্ন) |
 
-   - `argc` is always at least 1 on normal systems (the program name).
-   - `argv[argc]` is always `NULL`.
-   - Other valid forms: `int main(int argc, char **argv)`.
-   - Arguments arrive as strings; use `atoi(argv[1])` or `strtol()` to turn them into numbers.
-   - `envp` (a third parameter on many systems) holds the environment variables.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: `char *argv[]`-এর `[]` খালি, তাই code-এ কোনো দৈর্ঘ্য লেখা নেই।
+   - ধাপ ২: `./prog` লিখলে argument 1টি, `./prog a b c d` লিখলে 5টি। যিনি চালান, তাঁর উপর নির্ভর করে।
+   - ধাপ ৩: C-র নিয়মে কোনো সর্বোচ্চ সংখ্যাও বেঁধে দেওয়া নেই। তাই maximum length এখানে **undefined**, মানে নির্ধারিত নয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 0: সাধারণত অন্তত program-এর নামটি থাকে।
+   - (b) 1: বাড়তি কিছু না লিখলে 1টি হয়, কিন্তু সেটি সর্বোচ্চ নয়।
+   - (d) −1: দৈর্ঘ্য কখনো negative হয় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `argv[0]` = program-এর নাম। প্রথম আসল argument `argv[1]`।
+   - `argv[argc]` সবসময় `NULL`।
+   - `char *argv[]` আর `char **argv` এখানে একই অর্থ দেয়।
+   - Argument সব string হয়ে আসে। `"42"`-কে সংখ্যা বানাতে `atoi(argv[1])` বা `strtol()` লাগে।
+   - বাস্তবে operating system পুরো command line-এর মোট মাপের একটি সীমা রাখে।
 
    </blockquote>
    </details>
@@ -4996,35 +6281,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) both A and B.** A two-dimensional array stores data in rows and columns, like a table or a matrix, so it is called both a **table array** and a **matrix array**.
+   **সঠিক উত্তর: (C) both A and B।** 2D array দেখতে row আর column-এর ছকের মতো, তাই একে table-ও বলে, matrix-ও বলে।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   A *two-dimensional (2-D) array* is an array of arrays. You give it two sizes: the number of rows and the number of columns. Each element is reached with two indexes, `a[row][col]`.
+   সাধারণ (1D) array হলো এক সারি ঘর। **Two-dimensional (2D) array** হলো কয়েকটি সারি একটির নিচে আরেকটি, মানে array-র array। এর জন্য দুটি সংখ্যা লাগে:
 
    ```c
-   int marks[3][4];     /* 3 rows, 4 columns = 12 integers */
+   int marks[3][4];     /* 3টি row, 4টি column, মোট 12টি ঘর */
    marks[1][2] = 75;    /* row 1, column 2 */
    ```
 
-   Because the data looks like a grid, programmers call it a *table* (like a spreadsheet) or a *matrix* (as in mathematics).
+   ![3টি row ও 4টি column-এর ছক; marks[1][2] ঘরে 75](images/c-programming-2d-array-grid-0109.svg)
+   *আগে row ধরে নামুন, তারপর column ধরে ডানে যান।*
 
-   ![2-D array drawn as a grid with 4 rows (index 0-3) and 5 columns (index 0-4), each row being one array](images/c-programming-2d-array-rows-and-columns.webp)
-   *Figure: A 2-D array arranged in rows and columns. Source: GeeksforGeeks.*
+   **মনে রাখার সহজ উপায়**
 
-   **Why the other options are wrong**
+   একই ছক, দুই জায়গায় দুই নাম:
 
-   - A) "table array" alone is incomplete, since "matrix array" is also correct.
-   - B) "matrix array" alone is incomplete for the same reason.
-   - D) "none of the above" is wrong because both names are used.
+   - খাতা বা spreadsheet-এ row আর column-এর ছককে বলি **table**। সেখান থেকে "table array"।
+   - গণিতে সংখ্যার এমন ছককে বলি **matrix**। সেখান থেকে "matrix array"।
 
-   **Remember for the exam**
+   দুটি নামই ঠিক, তাই উত্তর **both A and B**।
 
-   - Total elements of `a[m][n]` = m × n; total bytes = m × n × size of one element.
-   - C stores 2-D arrays in *row-major order*: row 0 first, then row 1, and so on.
-   - Row-major address: $\text{addr}(a[i][j]) = B + (i \times n + j) \times w$, where B is the base address and w is element size.
-   - Column-major order (used by Fortran, MATLAB) stores column by column.
-   - Initialization: `int a[2][3] = {{1,2,3},{4,5,6}};` — the first size may be left out, the second may not.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) নামটি ঠিক, কিন্তু শুধু এটি বাছলে matrix নামটি বাদ পড়ে।
+   - (B) একই কারণে অসম্পূর্ণ, table নামটি বাদ পড়ে।
+   - (D) দুটি নামই চালু আছে, তাই "none" হতে পারে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `a[m][n]`-এ মোট ঘর = m × n, মোট byte = m × n × একটি element-এর size।
+   - C মানগুলো রাখে **row-major order**-এ: আগে পুরো row 0, তারপর row 1।
+   - `a[i][j]`-এর ঠিকানা = base + (i × n + j) × element-এর size। এখানে n হলো column-এর সংখ্যা।
+   - Fortran আর MATLAB রাখে column-major order-এ, মানে column ধরে ধরে।
+   - মান দেওয়া থাকলে প্রথম সংখ্যাটি (row) খালি রাখা যায়, দ্বিতীয়টি যায় না: `int a[][3] = {{1,2,3},{4,5,6}};`
 
    </blockquote>
    </details>
@@ -5041,31 +6333,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Lower Bound.** The smallest index of an array is called its **lower bound (LB)**, and the largest index is its **upper bound (UB)**.
+   **সঠিক উত্তর: (A) Lower Bound।** Array-র index যেখান থেকে শুরু হয়, মানে সবচেয়ে ছোট index, তার নাম lower bound।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   In data-structure books, an array's index range is written as LB..UB. In C and Java the lower bound is always 0, so for `int a[10]` the lower bound is 0 and the upper bound is 9. Some languages, such as Pascal, let you choose the lower bound (for example `array[5..15]`).
+   Array-র প্রতিটি ঘরের একটি নম্বর আছে, সেটিই **index**। **Bound** মানে সীমা। Index-এর দুই মাথায় দুটি সীমা:
 
-   These bounds are used in the standard formulas:
+   - **Lower bound (LB)** = সবচেয়ে ছোট index
+   - **Upper bound (UB)** = সবচেয়ে বড় index
 
-   - Number of elements (*length* or *range size*) = UB − LB + 1.
-   - Address of element k = Base + w × (k − LB), where w is the size of one element.
+   C-র `int a[5]`-এ দেখি:
 
-   Example: `A[5..15]` has 15 − 5 + 1 = 11 elements.
+   | a[0] | a[1] | a[2] | a[3] | a[4] |
+   |---|---|---|---|---|
+   | **LB = 0** | | | | **UB = 4** |
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - B) Upper Bound is the **largest** index, not the smallest.
-   - C) Range refers to the whole span of indexes from LB to UB, not the smallest one.
-   - D) Extraction is not an array term; it means taking data out of something.
+   - ধাপ ১: প্রশ্নে "smallest element of array index" মানে index-গুলোর মধ্যে সবচেয়ে ছোটটি। Array-র সবচেয়ে ছোট **মান** নয়।
+   - ধাপ ২: ছোট দিকের সীমা = lower bound। তাই উত্তর **Lower Bound**।
 
-   **Remember for the exam**
+   LB সবসময় 0 হয় না। Pascal-এ নিজে ঠিক করা যায়, যেমন `array[5..15]`-এ LB = 5, UB = 15। এতে ঘর কয়টি? 5 আর 15 দুটোই ধরতে হবে, তাই 15 − 5 + 1 = 11টি।
 
-   - Length = UB − LB + 1.
-   - Address of A[k] = Base(A) + w × (k − LB).
-   - In C: LB = 0, UB = n − 1 for an array of size n.
-   - Accessing an index below LB or above UB is an *out-of-bounds* access; C does not check it, while Java throws `ArrayIndexOutOfBoundsException`.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) Upper Bound হলো সবচেয়ে **বড়** index।
+   - (C) Range বলতে LB থেকে UB পর্যন্ত পুরো বিস্তার বোঝায়, একটি index নয়।
+   - (D) Extraction মানে কিছু বের করে আনা। Array-র সীমার সাথে এর সম্পর্ক নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Element-এর সংখ্যা (length) = UB − LB + 1। শেষের +1 ভুলবেন না।
+   - `A[k]`-এর ঠিকানা = base address + w × (k − LB)। এখানে w = একটি element-এর size।
+   - C ও Java-তে LB = 0, আর n ঘরের array-তে UB = n − 1।
+   - সীমার বাইরে গেলে Java `ArrayIndexOutOfBoundsException` দেয়, C কিছুই পরীক্ষা করে না।
 
    </blockquote>
    </details>
@@ -5082,34 +6383,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) const.** In C++ vector arithmetic, the vectors you add or subtract are passed by *const reference*, so they are not copied and they cannot be changed by mistake.
+   **সঠিক উত্তর: (B) const।** যোগ-বিয়োগে vector দুটি শুধু পড়তে হয়, বদলাতে হয় না। তাই এদের `const` reference হিসেবে নেওয়া হয়।
 
-   A *reference* (`&`) is another name for an existing object. Passing a big vector by reference avoids making a full copy. Adding `const` promises that the function will only **read** the operands. That is exactly what arithmetic needs: in `c = a + b`, both `a` and `b` must stay as they are.
+   **আগে বেসিকটা বুঝি**
+
+   - **vector** হলো C++-এর এমন array, যার মাপ দরকারমতো বাড়ে-কমে।
+   - **Vector arithmetic** মানে দুটি vector-এর একই অবস্থানের মান যোগ বা বিয়োগ করা। যেমন {1, 2} + {3, 4} = {4, 6}।
+   - **Reference** (`&`) হলো আগে থেকে থাকা কোনো object-এর আরেকটি নাম। Reference দিয়ে নিলে function আসল জিনিসটিই ব্যবহার করে, copy বানায় না।
+   - **`const`** মানে "বদলানো যাবে না"।
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```cpp
-   std::vector<int> add(const std::vector<int>& a, const std::vector<int>& b) {
-       std::vector<int> c(a.size());
-       for (size_t i = 0; i < a.size(); i++) c[i] = a[i] + b[i];
+   vector<int> add(const vector<int>& a, const vector<int>& b) {
+       vector<int> c(a.size());
+       for (size_t i = 0; i < a.size(); i++)
+           c[i] = a[i] + b[i];      // a, b শুধু পড়া হচ্ছে
        return c;
    }
    ```
 
-   **Why the other options are wrong**
-   - **A) Dynamic:** C++ has no "dynamic reference". Dynamic memory (`new`) is a different idea.
-   - **C) a and b:** wrong, because "dynamic" is not a reference type.
-   - **D) none of the mentioned:** wrong, because const is correct.
+   - ধাপ ১: লাখ মানের vector copy করলে অনেক সময় লাগে। `&` দিলে copy হয় না।
+   - ধাপ ২: কিন্তু `&` দিলে function ভুল করে আসল vector বদলে ফেলতে পারে। `c = a + b` করতে গিয়ে `a` বদলে গেলে সেটি মারাত্মক ভুল।
+   - ধাপ ৩: সামনে `const` বসালে বদলানোর চেষ্টা করলেই compile error হয়। তাই দ্রুতও হলো, নিরাপদও হলো। দরকার **const** reference।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Way to pass | Copy made? | Can the function change it? |
+   - (A) "Dynamic reference" বলে C++-এ কিছু নেই। Dynamic শব্দটি আসে `new` দিয়ে memory নেওয়ার প্রসঙ্গে।
+   - (C) A ভুল, তাই "a and b" হতে পারে না।
+   - (D) `const` সঠিক, তাই "none" নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | কীভাবে নেওয়া | Copy হয়? | আসলটি বদলানো যায়? |
    |---|---|---|
-   | by value `T x` | yes | only its own copy |
-   | by reference `T& x` | no | yes, the original |
-   | by const reference `const T& x` | no | no |
-   | by pointer `T* x` | no (only the address) | yes, through `*x` |
+   | `T x` (by value) | হ্যাঁ | না |
+   | `T& x` (by reference) | না | হ্যাঁ |
+   | `const T& x` | না | না |
+   | `T* x` (pointer) | শুধু ঠিকানা | হ্যাঁ, `*x` দিয়ে |
 
-   - `std::vector` also has a member type `const_reference` for read-only access to an element.
-   - Use const reference for large read-only inputs; use plain reference when the function must change the caller's object.
+   - বড় object শুধু পড়তে হলে `const T&`, আসলটি বদলাতে হলে `T&`।
+   - `std::vector`-এ `const_reference` নামে একটি type-ও আছে, যা দিয়ে element শুধু পড়া যায়।
 
    </blockquote>
    </details>
@@ -5130,25 +6444,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 5.** `strlen()` counts the characters of a string up to, but not including, the terminating null character `'\0'`. `"Hello"` has 5 characters, so the code prints 5.
+   **সঠিক উত্তর: (b) 5।** `strlen()` গোনে string-এ কয়টি অক্ষর আছে, আর "Hello"-তে আছে 5টি।
 
-   A string literal like `"Hello"` is stored in memory as 6 bytes: `H e l l o \0`. The pointer `str` holds the address of `H`. `strlen(str)` starts there and counts characters until it meets `'\0'`:
+   **আগে বেসিকটা বুঝি**
 
-   | Index | 0 | 1 | 2 | 3 | 4 | 5 |
-   |---|---|---|---|---|---|---|
-   | Char | H | e | l | l | o | \0 |
+   - **String** হলো অক্ষরের সারি। C প্রতিটি string-এর শেষে নিজে থেকে একটি বিশেষ চিহ্ন `'\0'` বসায়। এর নাম **null character**, কাজ হলো "string এখানে শেষ" জানানো।
+   - `char *str = "Hello";` মানে `str` একটি **pointer**। এতে "Hello" লেখাটি নেই, আছে প্রথম অক্ষর `H`-এর ঠিকানা।
+   - **`strlen()`** ওই ঠিকানা থেকে শুরু করে `'\0'` পাওয়া পর্যন্ত অক্ষর গোনে। `'\0'`-কে নিজে গোনে না।
 
-   It counts indexes 0 to 4, which gives **5**. (Strictly, `strlen` returns `size_t`, so `%zu` is the right format; `%d` still prints 5 on common compilers.)
+   ![str দেখাচ্ছে H-কে; H e l l o এই 5টি ঘর strlen গোনে, \0 সহ 6টি ঘর sizeof গোনে](images/c-programming-strlen-hello-0112.svg)
+   *নীল দাগটি দেখুন: strlen থামে `\0`-এর ঠিক আগে।*
 
-   **Why the other options are wrong**
-   - **(a) 3** and **(c) 2:** do not match the 5 letters of "Hello".
-   - **(d) undefined:** the string is properly null-terminated, so the length is well defined.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
-   - `strlen("Hello")` = 5 (no `'\0'`), but `sizeof("Hello")` = 6 (includes `'\0'`).
-   - `char s[] = "Hello"; sizeof(s)` = 6, but `char *p = "Hello"; sizeof(p)` = size of a pointer (8 on a 64-bit system, 4 on 32-bit).
-   - `strlen` is declared in `<string.h>`.
-   - The question says "length of character pointer", but the code measures the *string*; the pointer variable itself has the size of an address.
+   - ধাপ ১: `str` থেকে শুরু: `H` (1), `e` (2), `l` (3), `l` (4), `o` (5)।
+   - ধাপ ২: পরের ঘরে `'\0'`, তাই গোনা শেষ।
+   - ধাপ ৩: `strlen(str)` = 5, আর `printf` সেটিই ছাপে: **5**।
+
+   প্রশ্নে "length of character pointer" লেখা থাকলেও code মাপছে string-এর দৈর্ঘ্য, pointer-এর নিজের মাপ নয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 3 আর (c) 2: "Hello"-র অক্ষরসংখ্যার সাথে মেলে না। দুটি `l`-কেই আলাদা করে গুনতে হয়।
+   - (d) undefined: string-টির শেষে `'\0'` ঠিকমতো আছে, তাই দৈর্ঘ্য নিশ্চিত। `'\0'` না থাকলে ফল অনিশ্চিত হতো।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | লেখা | মান | কেন |
+   |---|---|---|
+   | `strlen("Hello")` | 5 | `'\0'` বাদে |
+   | `sizeof("Hello")` | 6 | `'\0'` সহ |
+   | `char s[] = "Hello"; sizeof(s)` | 6 | পুরো array |
+   | `char *p = "Hello"; sizeof(p)` | 8 (64-bit) বা 4 (32-bit) | pointer-এর নিজের মাপ |
+
+   - `strlen()` আছে `<string.h>`-এ।
+   - `strlen()`-এর return type `size_t`, তাই নিখুঁত format specifier `%zu`।
 
    </blockquote>
    </details>
@@ -5165,27 +6495,52 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c. Base address of the array.** When you pass an array to a function in C, the array name *decays* into a pointer to its first element, so only that address is passed.
+   **সঠিক উত্তর: (c) Base address of the array।** C পুরো array copy করে না, শুধু array-র শুরুর ঠিকানাটি function-কে দেয়।
 
-   C never copies a whole array into a function. The name `arr` used as an argument becomes `&arr[0]`, the *base address* (the address where the array starts in memory). The function parameter is really a pointer, even if you write it as `int a[]`:
+   **আগে বেসিকটা বুঝি**
+
+   Array-র মানগুলো memory-তে পাশাপাশি থাকে, আর প্রতিটির একটি ঠিকানা আছে। যেমন `int arr[3] = {1, 2, 3};` যদি 1000 থেকে শুরু হয়:
+
+   | Element | `arr[0]` | `arr[1]` | `arr[2]` |
+   |---|---|---|---|
+   | মান | 1 | 2 | 3 |
+   | ঠিকানা | **1000** | 1004 | 1008 |
+
+   প্রথম ঘরের ঠিকানা 1000-ই হলো পুরো array-র **base address**। শুরুটা জানলেই বাকি ঘর বের করা যায়, কারণ প্রতিটি ঘর 4 byte পরপর।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   নিচের code দিয়ে নিজেই প্রমাণ দেখুন:
 
    ```c
-   void f(int a[], int n) { a[0] = 99; }   /* same as int *a */
-   int main(void) { int arr[3] = {1, 2, 3}; f(arr, 3); /* arr[0] is now 99 */ }
+   void f(int a[], int n) { a[0] = 99; }
+
+   int main(void) {
+       int arr[3] = {1, 2, 3};
+       f(arr, 3);
+       printf("%d", arr[0]);   /* 99 */
+       return 0;
+   }
    ```
 
-   Because the function works through that address, any change it makes is seen by the caller.
+   - ধাপ ১: `f(arr, 3)`-তে `arr` লেখা মানে `&arr[0]`, অর্থাৎ 1000।
+   - ধাপ ২: `f`-এর `a` সেই 1000 পায়। `int a[]` লেখা থাকলেও এটি আসলে একটি pointer, মানে ঠিকানা রাখার variable।
+   - ধাপ ৩: `a[0] = 99` সরাসরি 1000 ঠিকানায় লেখে, তাই `main()`-এর `arr[0]` বদলে 99 হয়।
 
-   **Why the other options are wrong**
-   - **a. Value of elements:** the elements are not copied one by one.
-   - **b. First element of the array:** the *address* of the first element is passed, not its value.
-   - **d. Address of the last element:** C always uses the starting address.
+   মানগুলো copy হয়ে গেলে `arr[0]` 1-ই থাকত। বদলে গেছে, মানে ভেতরে গেছে আসল জায়গার ঠিকানা: **base address**।
 
-   **Remember for the exam**
-   - Arrays are effectively passed "by reference" (through a pointer) in C.
-   - Inside the function, `sizeof(a)` gives the size of a pointer, not the array, so pass the length as a separate argument.
-   - `arr` and `&arr[0]` give the same address; `arr[i]` is the same as `*(arr + i)`.
-   - To stop the function from changing the array, declare the parameter `const int a[]`.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) মানগুলো গেলে আসল array বদলাত না, উপরের পরীক্ষাতেই তা দেখা গেল।
+   - (b) প্রথম element-এর মান নয়, তার ঠিকানা যায়।
+   - (d) শেষ নয়, শুরুর ঠিকানা যায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `arr` আর `&arr[0]` একই ঠিকানা দেয়।
+   - Array পাঠানোকে অনেক বই "call by reference"-এর মতো আচরণ বলে, কারণ আসল array বদলানো যায়।
+   - একটি সাধারণ `int` পাঠালে কিন্তু মানের copy যায় (call by value)।
+   - Function-এর ভেতরে `sizeof(a)` হলো pointer-এর size। তাই দৈর্ঘ্য `n` আলাদা করে পাঠাতে হয়।
 
    </blockquote>
    </details>
@@ -5202,28 +6557,50 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) `int arr[5] = {1,2,3,4,5};`** A C array is declared with its size in square brackets `[ ]`, and its starting values are given as a comma-separated list inside braces `{ }`.
+   **সঠিক উত্তর: (b) int arr[5] = {1,2,3,4,5};।** C-তে array-র মাপ বসে square bracket `[ ]`-এ, আর মানগুলো curly brace `{ }`-এ।
 
-   The general form is:
+   **আগে বেসিকটা বুঝি**
+
+   প্রশ্নে দুটি কাজ একসাথে চাওয়া হয়েছে:
+
+   - **Declare** করা = compiler-কে জানানো "এই নামে, এই ধরনের, এতগুলো ঘর লাগবে"।
+   - **Initialize** করা = ঘরগুলোতে শুরুর মান বসানো।
+
+   দুটি মিলিয়ে ছাঁচটি এমন:
 
    ```c
    type name[size] = {value1, value2, ...};
-   int arr[5] = {1, 2, 3, 4, 5};   /* arr[0] = 1 ... arr[4] = 5 */
    ```
 
-   Here `int` is the element type, `arr` is the name, `5` is the number of elements, and the brace list fills them from index 0.
+   C-তে তিন রকম bracket-এর তিনটি আলাদা কাজ:
 
-   **Why the other options are wrong**
-   - **(a) `int arr(5) = {...};`** round brackets after a name mean a function, not an array.
-   - **(c) `int arr() = 1,2,3,4,5;`** declares a function and has no braces, so it is a syntax error.
-   - **(d) `Array arr(5) = {...};`** C has no built-in type called `Array`.
+   | Bracket | কাজ |
+   |---|---|
+   | `[ ]` | array-র মাপ বা index |
+   | `{ }` | মানের তালিকা বা code block |
+   | `( )` | function বা হিসাবের ক্রম |
 
-   **Remember for the exam**
-   - `int a[] = {1, 2, 3};` is valid: the compiler counts the size (3).
-   - `int a[5] = {1, 2};` fills the rest with 0, giving `{1, 2, 0, 0, 0}`.
-   - `int a[5] = {0};` sets all elements to 0.
-   - Indexing starts at 0, so the last element of `a[5]` is `a[4]`.
-   - Giving more values than the size (e.g. `int a[2] = {1,2,3};`) is a compile error.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: নামের পরে `[ ]` আছে কোথায়? শুধু (b)-তে `arr[5]`।
+   - ধাপ ২: মানগুলো `{ }`-এ আছে? হ্যাঁ, `{1,2,3,4,5}`।
+   - ধাপ ৩: type C-র নিজস্ব? হ্যাঁ, `int`। শেষে semicolon-ও আছে।
+
+   সব মিলে গেল, তাই উত্তর **(b)**। এতে `arr[0]` = 1, `arr[4]` = 5।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) `arr(5)`: গোল bracket দেওয়ায় এটি array হয় না।
+   - (c) `arr()` function বোঝায়, আর মানগুলোতে `{ }` নেই। এটি syntax error।
+   - (d) `Array` নামে C-তে কোনো type নেই, আবার `( )`-ও ভুল।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `int a[] = {1, 2, 3};` valid, মাপ নিজে থেকে 3 হয়।
+   - `int a[5] = {1, 2};` মানে 1, 2, 0, 0, 0।
+   - সব ঘর 0 করতে: `int a[5] = {0};`
+   - `int a[2] = {1, 2, 3};` ভুল, কারণ ঘরের চেয়ে মান বেশি।
+   - `a[5]`-এর শেষ element `a[4]`, `a[5]` নয়।
 
    </blockquote>
    </details>
@@ -5242,25 +6619,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: ক) `=`.** In C and C++, the single equals sign `=` is the *assignment operator*. It stores the value on its right into the variable on its left.
+   **সঠিক উত্তর: (ক) =।** একটি মাত্র সমান চিহ্ন ডান পাশের মানকে বাম পাশের variable-এ রাখে।
+
+   **আগে বেসিকটা বুঝি**
+
+   - **Operator** হলো যে চিহ্ন কোনো কাজ করায়।
+   - **Assignment** মানে variable-এ মান রাখা। Variable-কে একটি বাক্স ভাবলে, assignment হলো বাক্সে জিনিস ঢোকানো।
+
+   গণিতে `=` মানে "দুই পাশ সমান"। C-তে `=` মানে "ডান পাশের মানটি বাম পাশে রাখো"। এই পার্থক্যটাই আসল কথা।
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```c
    int x;
-   x = 10;      /* x now holds 10 */
-   x = x + 5;   /* x now holds 15 */
+   x = 10;
+   x = x + 5;
    ```
 
-   The left side must be something that can hold a value (a variable), called an *lvalue*. So `10 = x;` is an error.
+   - ধাপ ১: `x = 10;` চললে `x`-এ 10 বসে।
+   - ধাপ ২: `x = x + 5;` গণিতে অসম্ভব, কিন্তু C-তে ঠিক। আগে ডান পাশ হিসাব হয়: 10 + 5 = 15।
+   - ধাপ ৩: সেই 15 বসে `x`-এ। মান রাখার এই কাজটি করছে **`=`**।
 
-   **Why the other options are wrong**
-   - **খ) `==`:** equality test; it compares two values and gives 1 (true) or 0 (false). It does not change anything.
-   - **গ) `!=`:** "not equal to" comparison.
-   - **ঘ) `<=`:** "less than or equal to" comparison.
+   বাম পাশে এমন কিছু থাকতে হবে যেখানে মান রাখা যায়। তাই `10 = x;` লিখলে error।
 
-   **Remember for the exam**
-   - Compound assignment operators: `+=`, `-=`, `*=`, `/=`, `%=`, `&=`, `|=`, `^=`, `<<=`, `>>=`. For example, `x += 3` means `x = x + 3`.
-   - Assignment is right-to-left associative: `a = b = 5` sets both to 5.
-   - A common bug is writing `if (x = 5)` instead of `if (x == 5)`.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   বাকি তিনটি **তুলনা** করে, কিছু রাখে না। ফল দেয় 1 (সত্য) বা 0 (মিথ্যা):
+
+   - (খ) `==` জিজ্ঞেস করে "দুটি কি সমান?"
+   - (গ) `!=` জিজ্ঞেস করে "দুটি কি আলাদা?"
+   - (ঘ) `<=` জিজ্ঞেস করে "বামেরটি কি ছোট বা সমান?"
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - সাধারণ ভুল: `if (x == 5)`-এর জায়গায় `if (x = 5)` লেখা। এতে তুলনা হয় না, x-এ 5 বসে যায় আর শর্ত সবসময় সত্য হয়।
+   - সংক্ষিপ্ত রূপ: `x += 3` মানে `x = x + 3`। একইভাবে `-=`, `*=`, `/=`, `%=`, `&=`, `^=`, `<<=`, `>>=`।
+   - Assignment চলে ডান থেকে বামে: `a = b = 5`-এ আগে b, তারপর a পায় 5।
 
    </blockquote>
    </details>
@@ -5277,20 +6671,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: খ) 1.** `%` is the *modulus* (remainder) operator in C. 5 divided by 2 gives quotient 2 and remainder 1, so `5 % 2` is 1.
+   **সঠিক উত্তর: (খ) 1।** `%` দেয় ভাগশেষ, আর 5-কে 2 দিয়ে ভাগ করলে 1 অবশিষ্ট থাকে।
 
-   Check: $5 = 2 \times 2 + 1$. The part left over, 1, is what `%` returns.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - **ক) 0:** that would mean 5 is divisible by 2, which it is not.
-   - **গ) 2:** that is the quotient `5 / 2`, not the remainder.
-   - **ঘ) 2.5:** that is real division `5.0 / 2`; `%` works only on integers and never gives a fraction.
+   C-তে `%` শতকরা চিহ্ন নয়। এর নাম **modulus operator**, কাজ হলো ভাগ করার পর যা বাকি থাকে (ভাগশেষ) তা দেওয়া।
 
-   **Remember for the exam**
-   - `5 / 2` = 2 (integer division drops the fraction); `5.0 / 2` = 2.5.
-   - `%` works only with integer operands; `5.5 % 2` is a compile error (use `fmod()` from `<math.h>` for floating point).
-   - Sign rule (C99 onward): the result takes the sign of the left operand, so `-5 % 2` = -1 and `5 % -2` = 1.
-   - `n % 2 == 0` is the usual test for an even number.
+   ভাবুন, 5টি আম 2 জনকে সমান ভাগে দেবেন। প্রত্যেকে পাবে 2টি, আর হাতে থাকবে 1টি। এখানে:
+
+   - প্রত্যেকের ভাগ = 2, এটি দেয় `5 / 2`
+   - হাতে বাকি = 1, এটি দেয় `5 % 2`
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: 5-এর ভেতরে 2 পুরোপুরি যায় 2 বার: 2 × 2 = 4।
+   - ধাপ ২: বাকি থাকে 5 − 4 = 1।
+   - ধাপ ৩: তাই `5 % 2` = **1**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) 0 হতো যদি 5 সংখ্যাটি 2 দিয়ে নিঃশেষে ভাগ যেত, যেমন `4 % 2`।
+   - (গ) 2 হলো ভাগফল, অর্থাৎ `5 / 2`। `/` আর `%` গুলিয়ে ফেললে এটি আসে।
+   - (ঘ) 2.5 হলো দশমিকসহ ভাগ, `5.0 / 2`। `%` কখনো দশমিক ফল দেয় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `5 / 2` = 2, কারণ দুটি integer-এর ভাগে দশমিক অংশ বাদ যায়।
+   - জোড় সংখ্যা চেনার উপায়: `n % 2 == 0`।
+   - `%` শুধু integer-এ চলে। `5.5 % 2` দিলে compile error; দশমিকের জন্য `<math.h>`-এর `fmod()` আছে।
+   - C99 থেকে ভাগশেষের চিহ্ন হয় বাম পাশের সংখ্যার মতো: `-5 % 2` = −1, `5 % -2` = 1।
+   - `n % 10` দেয় n-এর শেষ অঙ্ক।
+   - ডান পাশে 0 থাকলে (`5 % 0`) ফল অনির্ধারিত (undefined behaviour)।
 
    </blockquote>
    </details>
@@ -5307,26 +6718,48 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) `=`.** The assignment operator groups from **right to left**, so `a = b = c` is read as `a = (b = c)`.
+   **সঠিক উত্তর: (d) =।** পাশাপাশি কয়েকটি `=` থাকলে সবচেয়ে ডানেরটি আগে কাজ করে।
 
-   *Associativity* decides the order when two operators of the **same precedence** sit next to each other. Most binary operators in C (like `*`, `+`) are left-to-right. Assignment is right-to-left, which is why chained assignment works: first `b` gets `c`, then `a` gets that result.
+   **আগে বেসিকটা বুঝি**
 
-   ![Operator associativity: in 100 / 10 * 10 the division is done first because / and * share a level and group left to right](images/c-programming-operator-associativity.png)
-   *Figure: Left-to-right associativity of `/` and `*`. Source: GeeksforGeeks.*
+   একটি হিসাবে **একই স্তরের** দুটি operator পাশাপাশি থাকলে কোনটি আগে হবে? এই দিক ঠিক করার নিয়মের নাম **associativity**।
 
-   **Why the other options are wrong**
-   - **(a) `*`** and **(b) `+`:** both are left-to-right, e.g. `a - b + c` is `(a - b) + c`.
-   - **(c) `?`:** the full conditional operator `?:` is also right-to-left, so this option is partly correct too. The question gives only `?`, which is half of the operator, and the standard answer key picks `=`.
+   - **Left to right:** বামেরটি আগে। যেমন `10 - 3 - 2` = `(10 - 3) - 2` = 5।
+   - **Right to left:** ডানেরটি আগে।
 
-   **Remember for the exam**
+   (স্তর আলাদা হলে, যেমন `+` আর `*`, তখন দেখা হয় precedence, associativity নয়।)
 
-   | Right-to-left operators in C | Example |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ধরুন `c`-তে আছে 7, আর লেখা হলো `a = b = c;`
+
+   | যদি | কীভাবে পড়া হয় | ফল |
+   |---|---|---|
+   | বাম থেকে ডান | `(a = b) = c` | আগে `a` পেত `b`-র পুরোনো মান, `b` 7 পেত না |
+   | ডান থেকে বাম | `a = (b = c)` | আগে `b` = 7, তারপর `a` = 7 |
+
+   - ধাপ ১: আমরা চাই `a` আর `b` দুটিই 7 হোক।
+   - ধাপ ২: সেটি হয় শুধু ডান থেকে বামে গেলে। C-ও তা-ই করে।
+   - ধাপ ৩: তাই right to left associativity আছে **`=`**-এর।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) `*` চলে বাম থেকে ডানে। ছাপায় এর আগে বাড়তি `\` চিহ্ন আছে, সেটি ধরবেন না।
+   - (b) `+`-ও চলে বাম থেকে ডানে।
+   - (c) `?` আসলে `?:` operator-এর অর্ধেক। পুরো `?:`-ও C-তে right to left, তাই option-টি পুরোপুরি ভুল বলা যায় না। তবে একা `?` কোনো operator নয়, আর answer key-তে আছে `=`।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   Right to left মাত্র তিন দলের:
+
+   | দল | উদাহরণ |
    |---|---|
-   | Unary: `!` `~` `++` `--` `+` `-` `*` `&` `sizeof` (type cast) | `- -x`, `*p++` |
-   | Conditional `?:` | `a ? b : c ? d : e` is `a ? b : (c ? d : e)` |
-   | Assignment `=` `+=` `-=` `*=` `/=` `%=` etc. | `a = b = c` |
+   | Unary (এক operand-এর): `!` `~` `++` `--` `*` `&` `sizeof` | `*p++`, `- -x` |
+   | Conditional `?:` | `a ? b : c ? d : e` |
+   | Assignment: `=` `+=` `-=` `*=` ... | `a = b = c` |
 
-   - Everything else (arithmetic, shift, relational, bitwise, `&&`, `||`, comma) is left-to-right.
+   - বাকি সব left to right: গুণ-ভাগ, যোগ-বিয়োগ, shift, তুলনা, bitwise, `&&`, comma।
+   - মনে রাখার সূত্র: **U**nary, **C**onditional, **A**ssignment (UCA) ডান থেকে বামে।
 
    </blockquote>
    </details>
@@ -5343,25 +6776,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) `%, *, /, +, -`.** In C, `*`, `/` and `%` share the **higher** precedence level, and `+` and `-` share the **lower** one. Only option D lists all of the first group before the second.
+   **সঠিক উত্তর: (D) %, *, /, +, -।** গুণ, ভাগ আর ভাগশেষ আগে হয়, যোগ-বিয়োগ পরে। এই ক্রম মানে শুধু (D)।
 
-   *Precedence* decides which operator is applied first when different operators appear in one expression. Because `%`, `*` and `/` are on the same level, their order inside that group does not matter; when they meet, associativity (left to right) decides. So `10 + 6 % 4 * 2` is `10 + ((6 % 4) * 2)` = `10 + 4` = 14.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - **A) `%, +, /, *, -`:** puts `+` above `/` and `*`.
-   - **B) `+, -, %, *, /`:** puts the additive operators first, which is reversed.
-   - **C) `%, +, -, *, /`:** puts `+` and `-` above `*` and `/`.
+   - **Arithmetic operator** হলো হিসাবের পাঁচটি চিহ্ন: `+` যোগ, `-` বিয়োগ, `*` গুণ, `/` ভাগ, `%` ভাগশেষ।
+   - **Precedence** হলো অগ্রাধিকার: এক লাইনে কয়েকটি operator থাকলে কে আগে কাজ করবে।
 
-   **Remember for the exam**
+   স্কুলে শেখা "আগে গুণ-ভাগ, পরে যোগ-বিয়োগ" নিয়মটিই এখানে চলে। নতুন শুধু `%`, সেটি গুণ-ভাগের দলে।
 
-   | Level | Operators | Associativity |
-   |---|---|---|
-   | higher | `*` `/` `%` | left to right |
-   | lower | `+` `-` | left to right |
+   | স্তর | Operator |
+   |---|---|
+   | উপরের (আগে) | `*` `/` `%` |
+   | নিচের (পরে) | `+` `-` |
 
-   - Unary minus and `++`/`--` are higher than both groups.
-   - Relational (`<`, `>`), then equality (`==`), then `&&`, `||`, `?:`, and assignment come lower.
-   - C has no exponent operator; `^` is bitwise XOR. Use `pow()` for powers.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: সঠিক option-এ প্রথম তিনটি হবে `%`, `*`, `/`, যেকোনো ক্রমে। কারণ এরা তিনজন সমান।
+   - ধাপ ২: শেষ দুটি হবে `+`, `-`।
+   - ধাপ ৩: মিলিয়ে দেখলে শুধু **(D)**-তে তা আছে।
+
+   একটি উদাহরণ, `10 + 6 % 4 * 2`:
+
+   - `%` আর `*` সমান স্তরের, তাই বাম থেকে ডানে: আগে `6 % 4` = 2
+   - তারপর 2 * 2 = 4
+   - সবশেষে 10 + 4 = 14
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) `+` বসেছে `/` আর `*`-এর আগে।
+   - (B) পুরো উল্টো, `+` আর `-` সবার আগে।
+   - (C) `+` আর `-` বসেছে `*` আর `/`-এর আগে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - দুই স্তরেই associativity বাম থেকে ডান।
+   - Arithmetic-এর উপরে আছে `()` আর unary operator (`++`, `--`, unary `-`)।
+   - Arithmetic-এর নিচে ক্রমে: তুলনা (`<`, `>`), সমতা (`==`), `&&`, logical OR, `?:`, সবশেষে assignment (`=`) আর comma।
+   - C-তে ঘাত বা power-এর operator নেই। `^` হলো bitwise XOR, ঘাতের জন্য লাগে `pow()`।
+   - সন্দেহ হলে bracket দিন: `(10 + 6) % 4`।
 
    </blockquote>
    </details>
@@ -5378,28 +6831,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) `|` and `&`.** Bitwise OR (`|`) is used to **set** a bit (make it 1), and bitwise AND (`&`) with an inverted mask is used to **reset** (clear) a bit (make it 0).
+   **সঠিক উত্তর: (A) | and &।** একটি bit-কে 1 করতে লাগে OR (`|`), আর 0 করতে লাগে AND (`&`)।
 
-   A *mask* is a number with a 1 only in the bit position you care about, made with a shift: `1 << n`.
-   - **Set bit n:** `x = x | (1 << n);` - OR with 1 always gives 1, and OR with 0 leaves the other bits unchanged.
-   - **Reset bit n:** `x = x & ~(1 << n);` - `~` flips the mask, so bit n is 0 and all others are 1. AND with 0 gives 0; AND with 1 keeps the bit.
+   **আগে বেসিকটা বুঝি**
 
-   Example with `x = 5` (`0101`) and `n = 1`: set gives `0111` = 7. Then reset bit 0 of 7: `0111 & 1110` = `0110` = 6.
+   Computer-এ প্রতিটি integer থাকে 0 আর 1-এর সারি হিসেবে, যেমন 5 = `0101`। ডান দিক থেকে bit-গুলোর নম্বর 0, 1, 2, 3।
 
-   **Why the other options are wrong**
-   - **B) `&&` and `||`** and **D) `||` and `&&`:** these are *logical* operators; they give only 0 or 1 for the whole value and do not work bit by bit.
-   - **C) `&` and `|`:** the order is reversed; `&` resets and `|` sets.
+   - **Set** মানে একটি bit-কে **1** করা।
+   - **Reset** (বা clear) মানে একটি bit-কে **0** করা।
 
-   **Remember for the exam**
+   Bitwise operator প্রতিটি bit আলাদাভাবে মেলায়:
 
-   | Task | Expression |
+   | নিয়ম | মানে |
    |---|---|
-   | Set bit n | `x \| (1 << n)` |
-   | Clear (reset) bit n | `x & ~(1 << n)` |
-   | Toggle bit n | `x ^ (1 << n)` |
-   | Check bit n | `(x >> n) & 1` or `x & (1 << n)` |
+   | b OR 1 = 1 | 1 দিয়ে OR করলে সবসময় 1 |
+   | b OR 0 = b | 0 দিয়ে OR করলে বদলায় না |
+   | b AND 0 = 0 | 0 দিয়ে AND করলে সবসময় 0 |
+   | b AND 1 = b | 1 দিয়ে AND করলে বদলায় না |
 
-   - `x & (x - 1)` clears the lowest set bit; it is 0 exactly when x is a power of 2.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   শুধু একটি bit বদলাতে একটি সাহায্যকারী সংখ্যা লাগে, যার নাম **mask**। `1 << n` মানে 1-কে n ঘর বামে সরানো, তাই শুধু n নম্বর bit-এ 1 থাকে।
+
+   ![5 = 0101-কে 0010 দিয়ে OR করে 0111 = 7; 7 = 0111-কে 1110 দিয়ে AND করে 0110 = 6](images/c-programming-bit-set-reset-0119.svg)
+   *রঙিন ঘর উপর থেকে নিচে পড়ুন: বামে 0 হলো 1, ডানে 1 হলো 0।*
+
+   - ধাপ ১ (set): mask-এ দরকারি bit 1, বাকি 0। OR করলে ওই bit 1 হয়, বাকিগুলো আগের মতো: `x = x | (1 << n);`
+   - ধাপ ২ (reset): এবার mask উল্টো চাই, দরকারি bit 0 আর বাকি 1। `~` সব bit উল্টে দেয়। তারপর AND: `x = x & ~(1 << n);`
+   - ধাপ ৩: প্রশ্নে "set and reset **respectively**", অর্থাৎ প্রথমে set-এর, পরে reset-এর operator। তাই **`|` and `&`**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) আর (D): `&&` ও `||` হলো logical operator। এরা পুরো সংখ্যাকে সত্য/মিথ্যা ধরে শুধু 1 বা 0 দেয়, আলাদা bit ছোঁয় না।
+   - (C) operator দুটি ঠিক, কিন্তু ক্রম উল্টো।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Toggle (0 হলে 1, 1 হলে 0): `x ^ (1 << n)`।
+   - n নম্বর bit দেখা: `(x >> n) & 1`।
+   - `x & 1` হলে 1 মানে বিজোড়, 0 মানে জোড়।
+   - `x & (x - 1)` সবচেয়ে ডানের 1-টিকে 0 করে। x > 0 হলে এর ফল 0 মানে x হলো 2-এর ঘাত (1, 2, 4, 8 ...)।
 
    </blockquote>
    </details>
@@ -5416,27 +6887,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) `x = 1 - x`.** When x can only be 0 or 1, `1 - x` turns 0 into 1 and 1 into 0. That is exactly what the if-else does.
+   **সঠিক উত্তর: (B) x=1-x।** 1 থেকে x বিয়োগ করলে 0 হয়ে যায় 1, আর 1 হয়ে যায় 0, ঠিক যা if-else করে।
 
-   The statement `if (x == 0) x = 1; else x = 0;` just *flips* (toggles) x. Test each option with both values:
+   **আগে বেসিকটা বুঝি**
 
-   | x before | if-else gives | A) 1+x | B) 1-x | C) x-1 | D) 1%x |
+   ```c
+   if (x == 0) x = 1;
+   else        x = 0;
+   ```
+
+   বাংলায় পড়লে: x যদি 0 হয়, তাকে 1 বানাও; না হলে 0 বানাও। অর্থাৎ মানটি শুধু উল্টে যায়, বাতির সুইচের মতো। একে বলে **toggle** করা।
+
+   প্রশ্নে বলা আছে x শুধু 0 বা 1 হতে পারে। তাই মাত্র দুটি অবস্থা পরীক্ষা করলেই সব জানা যায়। **Equivalent** মানে দুটি অবস্থাতেই একই ফল দিতে হবে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রতিটি option-এ x = 0 আর x = 1 বসাই:
+
+   | আগের x | চাই | A: 1+x | B: 1-x | C: x-1 | D: 1%x |
    |---|---|---|---|---|---|
-   | 0 | 1 | 1 | **1** | -1 | division by zero |
+   | 0 | 1 | 1 | **1** | −1 | 0 দিয়ে ভাগ, ভুল |
    | 1 | 0 | 2 | **0** | 0 | 0 |
 
-   Only B matches in both rows.
+   - ধাপ ১: প্রথম row-তে 1 দেয় A আর B।
+   - ধাপ ২: দ্বিতীয় row-তে 0 দেয় B, C, D।
+   - ধাপ ৩: দুই row-তেই মেলে শুধু **B**।
 
-   **Why the other options are wrong**
-   - **A) `x = 1 + x`:** gives 2 when x is 1.
-   - **C) `x = x - 1`:** gives -1 when x is 0.
-   - **D) `x = 1 % x`:** when x is 0 this is modulus by zero, which is undefined behaviour in C.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
-   Other ways to flip a 0/1 variable:
+   - (A) x = 1 হলে 2 দেয়, অথচ চাই 0। শুধু x = 0 দিয়ে পরীক্ষা করলে এটিকে ঠিক মনে হয়।
+   - (C) x = 0 হলে −1 দেয়, অথচ চাই 1।
+   - (D) x = 0 হলে `1 % 0` হয়, যা C-তে undefined behaviour। Program বন্ধও হয়ে যেতে পারে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   0 আর 1-এর মধ্যে toggle করার কয়েকটি উপায়:
+
+   - `x = 1 - x;`
    - `x = !x;` (logical NOT)
-   - `x = x ^ 1;` (XOR with 1)
-   - `x = (x == 0) ? 1 : 0;` (conditional operator)
+   - `x = x ^ 1;` (1 দিয়ে XOR)
+   - `x = (x == 0) ? 1 : 0;`
+   - যেকোনো দুটি মান a আর b-এর মধ্যে toggle: `x = a + b - x;`। এখানে a = 0, b = 1 বসালে 1 − x পাওয়া যায়।
 
    </blockquote>
    </details>
@@ -5453,20 +6944,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) `int length;`** A C declaration is a data type followed by a valid identifier (name) and a semicolon. `int` is the type and `length` is a legal name.
+   **সঠিক উত্তর: (A) int length;।** এখানে একটি type, একটি বৈধ নাম আর শেষে semicolon, তিনটিই ঠিক আছে।
 
-   An *identifier* is a name you give to a variable or function. It may contain letters, digits and `_`, must not start with a digit, and must **not be a keyword** (a word reserved by the language, such as `int`, `long`, `char`, `float`, `double`).
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - **B) `char int`:** `int` is a keyword, so it cannot be a variable name; there is also no semicolon.
-   - **C) `int long;`:** `long` is a keyword (a type modifier), so it cannot be a name. `int long;` names no variable at all.
-   - **D) `float double;`:** `double` is a keyword, so it cannot be a variable name.
+   **Declaration** মানে compiler-কে জানানো "এই নামে একটি variable লাগবে, তাতে এই ধরনের মান থাকবে"। এর তিনটি অংশ:
 
-   **Remember for the exam**
-   - Valid names: `length`, `_count`, `total2`. Invalid: `2total` (starts with digit), `my-var` (hyphen), `float` (keyword), `my var` (space).
-   - C is case-sensitive: `Length` and `length` are different, and `Int` is a legal name while `int` is not.
-   - Several variables can be declared together: `int a, b, c;`.
-   - `long int x;` and `long x;` are valid because there `long` is a type modifier, followed by a name.
+   | অংশ | `int length;`-এ |
+   |---|---|
+   | Data type (কী ধরনের মান) | `int` |
+   | নাম (identifier) | `length` |
+   | শেষের চিহ্ন | `;` |
+
+   নামটি আপনার বানানো হতে হবে। `int`, `long`, `char`, `float`, `double`-এর মতো **keyword** C নিজের কাজে রেখেছে, তাই এগুলো নাম হতে পারে না।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রতিটি option-এ দ্বিতীয় শব্দটি, মানে নামের জায়গাটি দেখি:
+
+   - (A) `length`: সাধারণ শব্দ, keyword নয়। **ঠিক**।
+   - (B) `int`: keyword।
+   - (C) `long`: keyword। দেখতে `length`-এর কাছাকাছি, ফাঁদ এখানেই।
+   - (D) `double`: keyword।
+
+   তাই সঠিক declaration শুধু **`int length;`**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) `char int`: দুটিই type, কোনো নাম নেই। শেষে semicolon-ও নেই।
+   - (C) `int long;`: C এটিকে পড়ে "long int" type হিসেবে, কিন্তু কোনো variable-এর নাম পায় না। তাই এটি কিছুই declare করে না।
+   - (D) `float double;`: দুটি type একসাথে, নাম নেই। Error হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `long int x;` আর `long x;` দুটিই valid, কারণ শেষে নাম `x` আছে।
+   - একসাথে কয়েকটি declare করা যায়: `int a, b, c;`
+   - Valid নাম: `length`, `_count`, `total2`। Invalid: `2total`, `my-var`, `my var`, `float`।
+   - C বড়-ছোট হাতের অক্ষর আলাদা ধরে। `Int` keyword নয়, তাই নাম হিসেবে চলে, যদিও দেওয়া ভালো নয়।
 
    </blockquote>
    </details>
@@ -5487,33 +7001,51 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) a = 0, c = 0.** Since c is 1 (true), the middle part `a = 0` runs, so a becomes 0, and that value 0 is then assigned to c.
+   **সঠিক উত্তর: (a) a = 0,c = 0।** c-এর মান 1, মানে শর্ত সত্য। তাই `a = 0` অংশটি চলে, আর সেই 0-ই c-তে বসে।
 
-   The statement is read as:
+   **আগে বেসিকটা বুঝি**
+
+   `? :` হলো এক লাইনে লেখা if-else। এর নাম **conditional operator**:
 
    ```c
-   c = (c ? (a = 0) : 2);
+   শর্ত ? সত্য হলে এটি : মিথ্যা হলে এটি
    ```
 
-   The conditional operator `?:` has higher precedence than the outer `=`, and C allows an assignment as the **middle** operand of `?:`.
+   আরও দুটি নিয়ম জানা লাগবে:
 
-   - Step 1: The condition is `c`, which is 1. Any non-zero value is true.
-   - Step 2: Because it is true, the middle part `a = 0` runs. `a` becomes 0, and the value of this assignment expression is 0.
-   - Step 3: The third part `2` is skipped.
-   - Step 4: The result 0 is stored in `c`. So `c` = 0.
+   - C-তে **0 মানে মিথ্যা**, 0 ছাড়া যেকোনো সংখ্যা **সত্য**।
+   - `a = 0` শুধু a-তে 0 রাখে না, লেখাটির নিজেরও একটি মান থাকে। সেটি হলো যে মান রাখা হলো, এখানে 0।
 
-   Final values: **a = 0, c = 0** (compiled and run to confirm).
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong**
-   - **(b)** and **(c)** (both print `a = 2, c = 2`): these would happen only if the condition were false, but c = 1 is true. Options (b) and (c) are identical in the paper.
-   - **(d) `a = 1, c = 2`:** a is never set to 1.
+   `c = c? a = 0:2;` লাইনটি bracket দিয়ে ভাগ করলে সহজ হয়:
 
-   **Remember for the exam**
-   - Syntax: `condition ? value_if_true : value_if_false`. Only one of the two branches is evaluated.
-   - In C, 0 is false and any non-zero value is true.
-   - `?:` is right-to-left associative: `a ? b : c ? d : e` means `a ? b : (c ? d : e)`.
-   - An assignment expression has a value: the value assigned. That is why `x = y = 0` works.
-   - `?:` is the only *ternary* operator (it takes three operands) in C.
+   ```c
+   c = ( c ? (a = 0) : 2 );
+   ```
+
+   | ধাপ | কী হয় | a | c |
+   |---|---|---|---|
+   | শুরু | দেওয়া মান | 2 | 1 |
+   | ১ | শর্ত `c` দেখা হয়: 1, তাই সত্য | 2 | 1 |
+   | ২ | মাঝের অংশ `a = 0` চলে, তার মান 0 | **0** | 1 |
+   | ৩ | `: 2` অংশটি বাদ যায় | 0 | 1 |
+   | ৪ | পাওয়া মান 0 বসে বাম পাশের `c`-তে | 0 | **0** |
+
+   তাই শেষে **a = 0, c = 0**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) আর (c) ছাপায় একই: a = 2, c = 2। শুরুতে c = 0 হলে শর্ত মিথ্যা হতো, a বদলাত না আর c হতো 2। কিন্তু এখানে c = 1।
+   - (d) a = 1 কোথাও বসানোই হয়নি।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `?:`-এর দুটি অংশের **একটিই** চলে, অন্যটি ছোঁয়াও হয় না।
+   - C-তে তিনটি operand নেওয়া একমাত্র operator এটি, তাই একে **ternary operator**-ও বলে।
+   - Assignment-এর precedence `?:`-এর নিচে, তাই বাম পাশের `c =` সবার শেষে হয়।
+   - `x = y = 0` কাজ করে, কারণ `y = 0`-এর নিজের মান 0।
+   - দুটি সংখ্যার বড়টি: `max = (a > b) ? a : b;`
 
    </blockquote>
    </details>
@@ -5535,33 +7067,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) a = 0, c = 0.** Since c is 1 (true), the middle part `a = 0` runs, so a becomes 0, and that value 0 is then assigned to c.
+   **সঠিক উত্তর: (a) a = 0, c = 0।** `c`-এর মান 1, মানে শর্ত সত্য। তাই `a = 0` অংশটি চলে, আর সেই 0-ই `c`-তে বসে।
 
-   The statement is read as:
+   **আগে বেসিকটা বুঝি**
+
+   `c = c ? a = 0 : 2;` লাইনে তিনটি জিনিস আছে:
+
+   - **`? :` (conditional operator):** এটি এক লাইনের if-else। গঠন হলো `শর্ত ? সত্য হলে : মিথ্যা হলে`। দুটি অংশের **একটিই** চলে, অন্যটি বাদ যায়।
+   - **সত্য-মিথ্যা:** C-তে 0 মানে মিথ্যা, 0 ছাড়া যেকোনো সংখ্যা সত্য।
+   - **`a = 0`-এর নিজের মান আছে:** `=` দিয়ে মান বসানোকে **assignment** বলে। বসানোর পর পুরো `a = 0` অংশটির মান হয় সেই বসানো মান, অর্থাৎ 0।
+
+   `?` আর `:`-এর মাঝের অংশকে C এমনভাবে পড়ে যেন সেটি bracket-এর ভেতরে আছে। তাই লাইনটি আসলে:
 
    ```c
    c = (c ? (a = 0) : 2);
    ```
 
-   The conditional operator `?:` has higher precedence than the outer `=`, and C allows an assignment as the **middle** operand of `?:`.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - Step 1: The condition is `c`, which is 1. Any non-zero value is true.
-   - Step 2: Because it is true, the middle part `a = 0` runs. `a` becomes 0, and the value of this assignment expression is 0.
-   - Step 3: The third part `2` is skipped.
-   - Step 4: The result 0 is stored in `c`. So `c` = 0.
+   | ধাপ | কী হয় | a | c |
+   |---|---|---|---|
+   | শুরু | `int a = 2, c = 1;` | 2 | 1 |
+   | ধাপ ১ | শর্ত `c` = 1, অর্থাৎ সত্য | 2 | 1 |
+   | ধাপ ২ | মাঝের `a = 0` চলে, এর মান 0; `2` বাদ যায় | 0 | 1 |
+   | ধাপ ৩ | পাওয়া 0 বাঁ পাশের `c`-তে বসে | **0** | **0** |
 
-   Final values: **a = 0, c = 0** (compiled and run to confirm).
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Why the other options are wrong**
-   - **(b)** and **(c)** (both print `a = 2, c = 2`): these would happen only if the condition were false, but c = 1 is true. Options (b) and (c) are identical in the paper.
-   - **(d) `a = 1, c = 2`:** a is never set to 1.
+   - (b) আর (c) প্রশ্নে হুবহু একই ছাপা: `a = 2, c = 2`। শুরুতে `c` 0 হলে শর্ত মিথ্যা হতো, `a` বদলাত না আর `c` হতো 2। এখানে `c` = 1।
+   - (d) `a`-তে 1 কোথাও বসানো হয়নি।
 
-   **Remember for the exam**
-   - Syntax: `condition ? value_if_true : value_if_false`. Only one of the two branches is evaluated.
-   - In C, 0 is false and any non-zero value is true.
-   - `?:` is right-to-left associative: `a ? b : c ? d : e` means `a ? b : (c ? d : e)`.
-   - An assignment expression has a value: the value assigned. That is why `x = y = 0` works.
-   - `?:` is the only *ternary* operator (it takes three operands) in C.
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `? :` হলো C-র একমাত্র **ternary** operator, কারণ এটি তিনটি অংশ (operand) নেয়।
+   - `x = y = 0;` কাজ করে, কারণ `y = 0`-এর মান 0, সেটিই `x`-এ যায়।
+   - `?:` ডান থেকে বামে দল বাঁধে: `a ? b : c ? d : e` মানে `a ? b : (c ? d : e)`।
+   - -5-ও সত্য, কারণ শুধু 0-ই মিথ্যা।
 
    </blockquote>
    </details>
@@ -5578,25 +7119,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) `/ * + -`.** In C, `*` and `/` have **higher** precedence than `+` and `-`. Option (d) is the only one that lists both multiplicative operators before both additive ones.
+   **সঠিক উত্তর: (d) / * + -।** C আগে ভাগ ও গুণ করে, তারপর যোগ ও বিয়োগ। শুধু এই অপশনেই `/` ও `*` দুটোই আগে আছে।
 
-   *Precedence* (also called hierarchy) decides which operation is done first in an expression without brackets. `/` and `*` are on the same level, and `+` and `-` are on the same level. Inside a level, *associativity* (left to right) decides.
+   **আগে বেসিকটা বুঝি**
 
-   ![Operator precedence: in 10 + 20 * 30 the multiplication is done first because * has higher precedence, giving 610](images/c-programming-operator-precedence-table.webp)
-   *Figure: `*` is applied before `+`. Source: GeeksforGeeks.*
+   `2 + 3 * 4`-এ কোন কাজটি আগে হবে? এটা ঠিক করার নিয়মকেই এখানে **hierarchy** বলা হয়েছে। এর আরেক নাম **precedence**, মানে কোন operator-এর অগ্রাধিকার বেশি। Operator হলো `+`, `*`-এর মতো চিহ্ন, যা একটি কাজ বোঝায়।
 
-   Example: `8 - 6 / 2 * 3 + 1` → `6 / 2` = 3 → `3 * 3` = 9 → `8 - 9` = -1 → `-1 + 1` = **0**.
+   | স্তর | Operator | কাজ |
+   |---|---|---|
+   | উপরের স্তর (আগে) | `*` `/` `%` | গুণ, ভাগ, ভাগশেষ |
+   | নিচের স্তর (পরে) | `+` `-` | যোগ, বিয়োগ |
 
-   **Why the other options are wrong**
-   - **(a) `/ + * -`:** puts `+` above `*`.
-   - **(b) `* - / +`:** puts `-` above `/`.
-   - **(c) `+ - / *`:** reverses the whole order.
+   একই স্তরের দুটি operator পাশাপাশি থাকলে **বাম থেকে ডানে** হিসাব হয়। এই নিয়মের নাম **associativity**। তাই `/` আর `*` সমান মর্যাদার, কে আগে লেখা তাতে কিছু যায় আসে না।
 
-   **Remember for the exam**
-   - Arithmetic hierarchy in C: `*` `/` `%` first, then `+` `-`.
-   - Brackets `( )` override precedence: `(2 + 3) * 4` = 20, but `2 + 3 * 4` = 14.
-   - C has no exponent operator; `^` is bitwise XOR. Use `pow(a, b)` from `<math.h>`.
-   - Integer division drops the fraction: `7 / 2` = 3.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: সঠিক ক্রমে প্রথম দুটি চিহ্ন হতে হবে `/` আর `*`।
+   - ধাপ ২: শেষ দুটি হতে হবে `+` আর `-`।
+   - ধাপ ৩: এই শর্ত মেলে কেবল (d)-তে।
+
+   একটি উদাহরণে নিয়মটি দেখুন, `8 - 6 / 2 * 3 + 1`:
+
+   - `6 / 2` = 3, তাই থাকে `8 - 3 * 3 + 1`
+   - `3 * 3` = 9, তাই থাকে `8 - 9 + 1`
+   - `8 - 9` = -1, তারপর `-1 + 1` = **0**
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) `+`-কে `*`-এর আগে রেখেছে।
+   - (b) `-`-কে `/`-এর আগে রেখেছে।
+   - (c) পুরো ক্রমটাই উল্টো, যোগ-বিয়োগ আগে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Bracket `( )` সবার আগে: `(2 + 3) * 4` = 20, কিন্তু `2 + 3 * 4` = 14।
+   - `%` ও `*`, `/`-এর সমান স্তরে।
+   - দুটি `int` ভাগ করলে দশমিক অংশ বাদ যায়: `7 / 2` = 3।
+   - C-তে power-এর কোনো operator নেই। `^` হলো bitwise XOR; power-এর জন্য `<math.h>`-এর `pow(a, b)`।
 
    </blockquote>
    </details>
@@ -5613,22 +7172,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) Currency.** Logical, Text and Number are basic *kinds* of data, while currency is just a number shown in a money format.
+   **সঠিক উত্তর: (D) Currency।** টাকার অঙ্ক আসলে একটি Number, শুধু দেখানোর ধরনটা আলাদা। তাই এটি আলাদা মৌলিক ধরন নয়।
 
-   A *data type* tells the computer what kind of value is stored and what can be done with it. Most systems (for example a spreadsheet like Excel) group values into a few basic kinds:
-   - **Number** - values used in calculations (25, 3.14).
-   - **Text** - characters such as names ("Dhaka").
-   - **Logical (Boolean)** - only TRUE or FALSE.
+   **আগে বেসিকটা বুঝি**
 
-   A currency value such as 1,500.00 Tk is a **number** that is displayed with a symbol and two decimal places. That is a *format* applied to number data, not a separate kind of data.
+   **Data type** মানে তথ্যটি কোন ধরনের। এটি জানলে computer বোঝে মানটি নিয়ে কী কী করা যাবে। সংখ্যা যোগ করা যায়, কিন্তু নাম যোগ করা যায় না। Excel-এর মতো spreadsheet-এ মৌলিক ধরনগুলো এমন:
 
-   **Why the other options are wrong**
-   - **A) Logical, B) Text, C) Number:** each is a basic kind of data type, so none of them is the "not a data type" answer.
+   | ধরন | কী রাখে | উদাহরণ |
+   |---|---|---|
+   | Number | হিসাবের সংখ্যা | 25, 3.14 |
+   | Text | অক্ষর, শব্দ | Dhaka |
+   | Logical (Boolean) | শুধু দুটি মান | TRUE, FALSE |
 
-   **Remember for the exam**
-   - Excel's basic value types: Number, Text, Logical (TRUE/FALSE) and Error (#DIV/0!, #N/A). Currency, Percentage, Date and Time are *number formats*.
-   - MS Access is different: it has a field type called **Currency**, and its logical type is named **Yes/No**.
-   - In C, the basic types are `int`, `float`, `double`, `char` and `void`; C has no currency type.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: একটি ঘরে 1500 লিখুন। এটি Number।
+   - ধাপ ২: ঘরটির format বদলে Currency করুন। এখন দেখাবে ৳1,500.00।
+   - ধাপ ৩: ভেতরের মান কিন্তু 1500-ই আছে, যোগ-বিয়োগও আগের মতোই চলে। বদলেছে শুধু চেহারা, অর্থাৎ **format**।
+
+   তাই চারটির মধ্যে Currency-ই মৌলিক ধরন নয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A) Logical একটি মৌলিক ধরন, মান TRUE বা FALSE।
+   - B) Text একটি মৌলিক ধরন, নাম-ঠিকানা এতে থাকে।
+   - C) Number একটি মৌলিক ধরন, Currency এরই সাজানো রূপ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Excel-এর `TYPE()` function-এ Number = 1, Text = 2, Logical = 4, Error = 16। Currency-র কোনো আলাদা code নেই।
+   - Excel-এ Currency, Percentage, Date হলো number **format**।
+   - **MS Access আলাদা:** সেখানে Currency সত্যিই একটি field data type, আর Logical-এর নাম Yes/No। প্রশ্নে Access লেখা থাকলে সাবধান।
+   - C-র মৌলিক type: `char`, `int`, `float`, `double`, `void`। Currency নামে কিছু নেই।
 
    </blockquote>
    </details>
@@ -5645,24 +7220,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) `for`.** `for` is one of C's reserved *keywords*; it starts a loop. The other three words are not part of C.
+   **সঠিক উত্তর: (B) for।** `for` C-র নিজের একটি সংরক্ষিত শব্দ, যা দিয়ে loop লেখা হয়। বাকি তিনটি C-র শব্দ নয়।
 
-   A *keyword* is a word that the C language reserves for its own grammar, so you cannot use it as a variable name. ANSI C (C89) has **32** keywords. `for` creates a loop:
+   **আগে বেসিকটা বুঝি**
+
+   **Keyword** হলো এমন শব্দ, যার অর্থ C ভাষা আগে থেকেই ঠিক করে রেখেছে। Compiler (যে program আপনার code-কে machine-এর ভাষায় বদলায়) শব্দটি দেখলেই বোঝে কী করতে হবে। তাই keyword-কে নিজের variable-এর নাম বানানো যায় না: `int for = 5;` লিখলে compile error।
+
+   `for` দিয়ে একই কাজ বারবার করানো হয়, একে **loop** বলে:
 
    ```c
-   for (int i = 0; i < 3; i++) printf("%d ", i);   /* 0 1 2 */
+   for (int i = 0; i < 3; i++)
+       printf("%d ", i);      /* output: 0 1 2 */
    ```
 
-   **Why the other options are wrong**
-   - **A) `ing`:** not a word in C at all.
-   - **C) `select`:** an SQL keyword (and a POSIX library function name), not a C keyword.
-   - **D) `href`:** an HTML attribute used in links (`<a href="...">`).
+   এখানে `i` শুরু হয় 0 থেকে, প্রতিবার 1 বাড়ে, আর `i < 3` মিথ্যা হলেই loop থামে।
 
-   **Remember for the exam**
-   - C89 keywords (32): `auto break case char const continue default do double else enum extern float for goto if int long register return short signed sizeof static struct switch typedef union unsigned void volatile while`.
-   - C99 added `inline`, `restrict`, `_Bool`, `_Complex`, `_Imaginary`.
-   - Keywords are written in lowercase; `For` is not a keyword.
-   - `printf`, `main`, `scanf` and `include` are **not** keywords (they are function names or a preprocessor directive).
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রতিটি অপশন কোন ভাষার শব্দ, সেটা ভাবুন।
+   - ধাপ ২: `select` পাওয়া যায় SQL-এ, `href` পাওয়া যায় HTML-এ, `ing` কোথাও নেই।
+   - ধাপ ৩: C-তে আছে শুধু `for`।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A) `ing` C-র কোনো শব্দই নয়।
+   - C) `select` SQL-এর keyword; database থেকে তথ্য তুলতে লাগে।
+   - D) `href` HTML-এর একটি attribute; link কোথায় যাবে তা বলে, যেমন `<a href="...">`।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ANSI C (C89)-এ keyword **32টি**। C99-এ যোগ হয় আরও 5টি: `inline`, `restrict`, `_Bool`, `_Complex`, `_Imaginary`।
+   - C89-এর সব keyword ছোট হাতের অক্ষরে। `For` বা `FOR` keyword নয়।
+   - Loop-এর keyword তিনটি: `for`, `while`, `do`।
+   - `main`, `printf`, `scanf`, `include` keyword **নয়**। প্রথম তিনটি function-এর নাম, শেষটি preprocessor-এর নির্দেশ।
 
    </blockquote>
    </details>
@@ -5679,30 +7269,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) AND.** AND is a *logical operator*: it combines two true/false conditions and is true only when both are true.
+   **সঠিক উত্তর: (C) AND।** দুটি শর্ত একসাথে সত্য কি না, সেটা দেখে AND। শর্ত জোড়া লাগানোর এই কাজটাই logical operator-এর।
 
-   A logical operator works on truth values (true/false). The three basic ones are **AND**, **OR** and **NOT**. In C they are written as symbols: `&&` (AND), `||` (OR) and `!` (NOT). Languages such as SQL, Pascal and Visual Basic write them as the words `AND`, `OR`, `NOT`.
+   **আগে বেসিকটা বুঝি**
 
-   ```c
-   if (age >= 18 && hasID) { /* both must be true */ }
-   ```
+   **Operator** হলো একটি চিহ্ন বা শব্দ, যা মানের উপর কোনো কাজ করে। কাজের ধরন অনুযায়ী এদের আলাদা দল আছে। **Logical operator** কাজ করে সত্য (true) আর মিথ্যা (false) নিয়ে। এরা তিনটি:
 
-   **Why the other options are wrong**
-   - **A) `+`:** an arithmetic operator (addition).
-   - **B) `>=`:** a relational (comparison) operator.
-   - **D) `<<`:** a bitwise left-shift operator; `x << 1` doubles x.
+   | নাম | C-তে লেখা হয় | কখন সত্য |
+   |---|---|---|
+   | AND | `&&` | দুটি শর্তই সত্য হলে |
+   | OR | `\|\|` | অন্তত একটি সত্য হলে |
+   | NOT | `!` | শর্তটি মিথ্যা হলে (উল্টে দেয়) |
 
-   **Remember for the exam**
+   C-তে চিহ্ন লেখা হয়, কিন্তু SQL বা Visual Basic-এর মতো ভাষায় সরাসরি `AND` শব্দটিই লেখা হয়। প্রশ্নে সেই নামটিই দেওয়া।
 
-   | Group | C operators |
-   |---|---|
-   | Arithmetic | `+ - * / %` |
-   | Relational | `< > <= >= == !=` |
-   | Logical | `&& \|\| !` |
-   | Bitwise | `& \| ^ ~ << >>` |
-   | Assignment | `= += -= *= /= %=` |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - `&&` and `||` use *short-circuit* evaluation: the right side is skipped if the left side already decides the result.
+   - ধাপ ১: একটি বাস্তব শর্ত ধরুন: "বয়স 18 বা বেশি **এবং** NID আছে।"
+   - ধাপ ২: C-তে এটি `age >= 18 && hasNid`।
+   - ধাপ ৩: এখানে `>=` শুধু একটি তুলনা করছে, আর `&&` দুটি শর্তকে জোড়া দিচ্ছে। জোড়া দেওয়ার কাজটি AND-এর, তাই এটিই logical operator।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A) `+` যোগ করে, এটি arithmetic operator।
+   - B) `>=` দুটি মান তুলনা করে, এটি relational operator। এর ফল সত্য/মিথ্যা হলেও এটি শর্ত জোড়া দেয় না।
+   - D) `<<` একটি সংখ্যার bit বাম দিকে সরায়, এটি bitwise operator।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Arithmetic: `+ - * / %`
+   - Relational: `< > <= >= == !=`
+   - Logical: `&& || !`
+   - Bitwise: `& | ^ ~ << >>`
+   - `&&` আর `||` **short-circuit** করে: বাম পাশ দেখেই ফল জানা গেলে ডান পাশ আর হিসাব করে না। যেমন `0 && x`-এ `x` দেখা হয় না।
 
    </blockquote>
    </details>
@@ -5719,32 +7318,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Backspace.** The escape sequence `\b` moves the cursor one position back, like pressing the Backspace key.
+   **সঠিক উত্তর: (A) Backspace।** `\b` cursor-কে এক ঘর পেছনে নেয়। `b` দিয়ে backspace, এভাবেই মনে রাখুন।
 
-   An *escape sequence* is a backslash `\` followed by a character. Together they stand for a special character that you cannot type directly inside a string, such as a new line or a tab.
+   **আগে বেসিকটা বুঝি**
+
+   Program-এর লেখার মধ্যে কিছু জিনিস সরাসরি টাইপ করা কঠিন, যেমন নতুন লাইন বা tab। এগুলো বোঝাতে C-তে `\` (backslash) দিয়ে একটি অক্ষর লেখা হয়। এর নাম **escape sequence**। দেখতে দুটি অক্ষর হলেও C এটিকে **একটিই** character ধরে।
+
+   **Cursor** হলো screen-এর সেই জায়গা, যেখানে পরের অক্ষরটি ছাপা হবে।
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```c
-   printf("abc\bd");   /* on most terminals shows "abd": \b moves back over c, then d overwrites it */
+   printf("abc\bd");
    ```
 
-   **Why the other options are wrong**
-   - **B) Next Line:** that is `\n` (newline).
-   - **C) Tab:** that is `\t` (horizontal tab).
-   - **D) None of these:** wrong, because Backspace is correct.
+   - ধাপ ১: `abc` ছাপা হলো, cursor এখন `c`-এর পরে।
+   - ধাপ ২: `\b` cursor-কে এক ঘর পেছনে, `c`-এর উপরে আনল। খেয়াল করুন, `\b` নিজে কিছু মোছে না।
+   - ধাপ ৩: এবার `d` ছাপা হলো, আর সেটি `c`-এর জায়গা দখল করল। বেশির ভাগ terminal-এ দেখা যাবে `abd`।
 
-   **Remember for the exam**
+   তাই `\b` হলো Backspace।
 
-   | Escape | Meaning |
-   |---|---|
-   | `\n` | new line |
-   | `\t` | horizontal tab |
-   | `\b` | backspace |
-   | `\r` | carriage return (start of the same line) |
-   | `\a` | alert / beep |
-   | `\f` | form feed (new page) |
-   | `\v` | vertical tab |
-   | `\0` | null character (ends a string) |
-   | `\\` `\'` `\"` | backslash, single quote, double quote |
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - B) Next Line হলো `\n`।
+   - C) Tab হলো `\t`।
+   - D) সঠিক উত্তর A-তেই আছে, তাই None of these নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Escape | কাজ | মনে রাখুন |
+   |---|---|---|
+   | `\n` | নতুন লাইন | newline |
+   | `\t` | ডানে tab | tab |
+   | `\b` | এক ঘর পেছনে | backspace |
+   | `\r` | একই লাইনের শুরুতে | return |
+   | `\a` | beep শব্দ | alert |
+   | `\f` | নতুন পৃষ্ঠা | form feed |
+   | `\v` | খাড়া tab | vertical |
+   | `\0` | string-এর শেষ চিহ্ন | null |
+
+   - `\` নিজে ছাপাতে `\\`, আর `"` ছাপাতে `\"` লিখতে হয়।
 
    </blockquote>
    </details>
@@ -5761,27 +7374,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) `c + 1 >= c`.** It only compares two values and throws the result away; no value is assigned to c, so c does not change.
+   **সঠিক উত্তর: (C) c + 1 >= c।** এটি শুধু দুটি মান তুলনা করে। `c`-তে নতুন কিছু লেখে না, তাই `c` আগের মতোই থাকে।
 
-   `c + 1 >= c` is only a *comparison*. It calculates `C + 1`, checks whether that is greater than or equal to `C`, and produces 1 (true) or 0 (false). Nothing is stored back into the variable, so its value stays the same.
+   **আগে বেসিকটা বুঝি**
 
-   The other three all **assign** a new value:
+   **Variable** হলো নাম দেওয়া একটি ঘর, যেখানে মান থাকে। ঘরের মান বদলাতে হলে সেখানে নতুন মান **লিখতে** হয়। C-তে লেখার উপায় মূলত দুটি:
 
-   | Expression | Meaning | Changes the variable? |
+   - **Assignment:** `=` এবং এর ছোট রূপ `+=`, `-=` ইত্যাদি।
+   - **Increment / decrement:** `++` (1 বাড়ায়) আর `--` (1 কমায়)।
+
+   এগুলোর কোনোটি না থাকলে শুধু হিসাব হয়, ঘরের মান বদলায় না। খাতায় `5 + 1` হিসাব করলেই তো পকেটের 5 টাকা 6 টাকা হয়ে যায় না।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ধরি শুরুতে `c = 5`:
+
+   | Expression | কী হয় | পরে `c` |
    |---|---|---|
-   | `c++` | post-increment, adds 1 | yes, +1 |
-   | `c = c + 1` | adds 1 and stores it | yes, +1 |
-   | `c += 1` | short form of `c = c + 1` | yes, +1 |
-   | `c + 1 >= c` | relational test only | **no** |
+   | `c++` | 1 বাড়িয়ে লেখে | 6 |
+   | `c = c + 1` | 5 + 1 = 6 হিসাব করে `c`-তে লেখে | 6 |
+   | `c += 1` | `c = c + 1`-এর ছোট রূপ | 6 |
+   | `c + 1 >= c` | 6 >= 5 সত্য, ফল 1; কোথাও লেখে না | **5** |
 
-   **Why the other options are wrong**
-   - `c++`, `c = c + 1` and `c += 1` each increase the variable by exactly 1, so they are not the answer.
+   `>=`-এর মধ্যে `=` চিহ্ন দেখে ভুল করবেন না। এটি "বড় বা সমান" তুলনার operator, assignment নয়।
 
-   **Remember for the exam**
-   - Only assignment (`=`, `+=`, ...) and increment/decrement (`++`, `--`) change a variable's value.
-   - `c++` gives the old value then adds 1; `++c` adds 1 then gives the new value.
-   - Relational operators (`<`, `>`, `<=`, `>=`, `==`, `!=`) return 1 or 0 in C.
-   - `c + 1;` alone is a legal statement in C but does nothing useful (the result is thrown away).
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A), B) আর D) তিনটিই `c`-কে ঠিক 1 বাড়ায়। প্রশ্ন চেয়েছে যেটি বাড়ায় **না**।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `c++` আগে পুরোনো মান দেয়, পরে বাড়ায়। `++c` আগে বাড়ায়, পরে নতুন মান দেয়। শুধু একা লিখলে দুটির ফল একই।
+   - তুলনার operator (`<`, `>`, `<=`, `>=`, `==`, `!=`) C-তে 1 বা 0 দেয়।
+   - `c + 1;` একা লেখা C-তে বৈধ, কিন্তু কোনো কাজ করে না।
 
    </blockquote>
    </details>
@@ -5798,28 +7423,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c. Equals to operator mistake.** `x=100` uses the *assignment* operator `=`. To compare, the code needs the *equality* operator `==`: `if (x == 100)`.
+   **সঠিক উত্তর: (c) Equals to operator mistake।** সমান কি না দেখতে `==` লাগে, কিন্তু এখানে লেখা হয়েছে একটি `=`, যা মান বসিয়ে দেয়।
 
-   What actually happens with `if (x=100)`:
-   - `100` is stored into `x`.
-   - The value of the assignment expression is 100, which is non-zero, so the condition is **always true**.
-   - "x is 100" is printed every time, whatever x was before.
+   **আগে বেসিকটা বুঝি**
 
-   The code compiles (many compilers only give a warning), so this is a *logical error*, not a syntax error.
+   দেখতে কাছাকাছি হলেও দুটি operator-এর কাজ একেবারে আলাদা:
+
+   | Operator | নাম | কাজ | উদাহরণ |
+   |---|---|---|---|
+   | `=` | assignment | ডান পাশের মান বাঁ পাশের variable-এ বসায় | `x = 100` মানে "x-এ 100 রাখো" |
+   | `==` | equality | দুটি মান সমান কি না দেখে | `x == 100` মানে "x কি 100?" |
+
+   `if (...)`-এর ভেতরে থাকে শর্ত। C/C++-এ শর্তের মান 0 হলে মিথ্যা, 0 ছাড়া অন্য কিছু হলে সত্য। আর `cout <<` C++-এ লেখা ছাপায়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ধরি `x`-এ আগে ছিল 5, আর code হলো `if (x=100) cout<<"x is 100";`
+
+   - ধাপ ১: `x=100` চলল, `x`-এর 5 মুছে 100 বসল।
+   - ধাপ ২: পুরো `x=100`-এর মান 100, যা 0 নয়। তাই শর্ত **সবসময় সত্য**।
+   - ধাপ ৩: `x is 100` ছাপা হলো, যদিও `x` আসলে 5 ছিল!
+
+   সঠিক code:
 
    ```cpp
-   if (x == 100) cout << "x is 100";   // correct
+   if (x == 100) cout << "x is 100";
    ```
 
-   **Why the other options are wrong**
-   - **a.** `100` is a number; putting it in quotes would make it a string and break the comparison.
-   - **b.** The line already ends with a semicolon after the `cout` statement.
-   - **d.** `x` is not inside quotation marks in the code.
+   ভুল code-টিও compile হয়, বড়জোর compiler একটি warning দেয়। তাই এটি **logical error** (চলে, কিন্তু ভুল ফল দেয়), syntax error নয়।
 
-   **Remember for the exam**
-   - `=` assigns; `==` compares.
-   - `if (x = 0)` is always false, because the assigned value 0 means false.
-   - Some programmers write `if (100 == x)` ("Yoda condition"), so a missing `=` causes a compile error instead of a hidden bug.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - a. 100 একটি সংখ্যা, একে quotation-এ রাখলে সেটি লেখা (string) হয়ে যেত।
+   - b. `if (...)`-এর পরে semicolon বসে না। বসালে `if` ওখানেই শেষ হয়ে যেত।
+   - d. শর্তের `x` quotation-এর ভেতরে নেই। `"x is 100"`-এর `x` ছাপানোর লেখার অংশ, সেটি ঠিকই আছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `if (x = 0)` সবসময় মিথ্যা, কারণ বসানো মান 0।
+   - `if (x = 5)` সবসময় সত্য।
+   - অনেকে `if (100 == x)` লেখেন। ভুলে `100 = x` হয়ে গেলে compiler সাথে সাথে error দেয়।
 
    </blockquote>
    </details>
@@ -5836,33 +7479,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a. `&`.** A single `&` is the *bitwise* AND operator. The logical AND operator is the double `&&`.
+   **সঠিক উত্তর: (a) &।** একটি `&` হলো bitwise AND, logical AND লিখতে দুটি লাগে: `&&`।
 
-   *Logical* operators work on whole true/false conditions and return 1 or 0. *Bitwise* operators work on each bit of an integer separately.
+   **আগে বেসিকটা বুঝি**
 
-   ```c
-   5 && 3   /* 1, because both are non-zero (true) */
-   5 & 3    /* 1, because 0101 & 0011 = 0001 */
-   6 & 3    /* 2, because 0110 & 0011 = 0010 */
-   6 && 3   /* 1 */
-   ```
+   - **Logical operator** পুরো মানটাকে একটি সত্য/মিথ্যা হিসেবে দেখে। 0 মানে মিথ্যা, বাকি সব সত্য। ফল হয় 1 বা 0। এরা হলো `&&` (AND), `||` (OR), `!` (NOT)।
+   - **Bitwise operator** সংখ্যাটিকে binary-তে ভেঙে প্রতিটি **bit** (0 বা 1-এর একটি ঘর) আলাদা করে মেলায়। এরা হলো `&`, `|`, `^`, `~`, `<<`, `>>`।
 
-   **Why the other options are wrong**
-   - **b. `&&`:** logical AND.
-   - **c. `||`:** logical OR.
-   - **d. `|`:** this is actually bitwise OR too, so it is also "not a logical operator". The standard version of this question has `!` (logical NOT) as the fourth option; with the printed options, `&` is the expected answer.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   6 আর 3 দিয়ে পার্থক্যটা দেখুন। Binary-তে 6 = `110`, 3 = `011`।
 
-   | Logical (C/C++) | Bitwise (C/C++) |
-   |---|---|
-   | `&&` AND | `&` AND |
-   | `\|\|` OR | `\|` OR |
-   | `!` NOT | `~` NOT (one's complement) |
-   | - | `^` XOR, `<<` `>>` shifts |
+   - ধাপ ১: `6 && 3` দেখে 6 সত্য, 3-ও সত্য। ফল **1**।
+   - ধাপ ২: `6 & 3` ঘরে ঘরে মেলায়। দুটি bit-ই 1 হলে তবেই 1:
 
-   - Logical `&&` and `||` short-circuit; bitwise `&` and `|` always evaluate both sides.
-   - In Java, `&` and `|` on `boolean` values act as non-short-circuit logical operators.
+   | | 4-এর ঘর | 2-এর ঘর | 1-এর ঘর |
+   |---|---|---|---|
+   | 6 | 1 | 1 | 0 |
+   | 3 | 0 | 1 | 1 |
+   | `6 & 3` | 0 | 1 | 0 |
+
+   - ধাপ ৩: ফল `010` = **2**। অর্থাৎ `&` সত্য/মিথ্যা বলেনি, bit নিয়ে কাজ করেছে। তাই এটি logical operator নয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - b. `&&` হলো logical AND।
+   - c. `||` হলো logical OR।
+   - d. `|` নিয়ে প্রশ্নে সমস্যা আছে। এটিও bitwise (OR), তাই এটিও আসলে logical operator নয়। সম্ভবত এখানে `!` ছাপার কথা ছিল। দেওয়া উত্তর `&`, তাই এই প্রশ্নে `&`-ই ধরুন।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - দুটি চিহ্ন (`&&`, `||`) = logical; একটি চিহ্ন (`&`, `|`) = bitwise।
+   - `!` হলো logical NOT, `~` হলো bitwise NOT।
+   - `&&` ও `||` বাম পাশ দেখেই ফল জানলে ডান পাশ বাদ দেয় (short-circuit)। `&` ও `|` সবসময় দুই পাশই হিসাব করে।
+   - `5 & 3` = 1 (`101 & 011` = `001`), `5 | 3` = 7, `5 ^ 3` = 6।
 
    </blockquote>
    </details>
@@ -5881,37 +7531,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) free().** `free()` gives dynamically allocated memory back to the system so it can be used again.
+   **সঠিক উত্তর: (d) free()।** Program চলার সময় ধার নেওয়া memory ফেরত দেয় `free()`। নামেই কাজ: memory-কে মুক্ত করা।
 
-   *Dynamic memory allocation* means asking for memory while the program is running. This memory comes from the *heap* (a memory area for run-time allocation). C gives four functions for this, all declared in `<stdlib.h>`. Memory taken with `malloc()`, `calloc()` or `realloc()` stays reserved until you call `free()` on it. If you forget, the program has a **memory leak** (memory that is reserved but never used again).
+   **আগে বেসিকটা বুঝি**
+
+   সব সময় আগে থেকে জানা যায় না কতটা memory লাগবে। যেমন, user কতজন student-এর নম্বর দেবে, তা program চলার আগে অজানা। তাই C-তে program **চলার সময়** দরকারমতো memory চাওয়া যায়। এর নাম **dynamic memory allocation**। এই memory আসে **heap** নামের একটি এলাকা থেকে।
+
+   বই ধার নেওয়ার মতো ভাবুন: library (heap) থেকে বই নিলেন, পড়া শেষে ফেরত দিতে হবে। নিজে ফেরত না দিলে বই আটকেই থাকবে।
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```c
-   int *ptr = (int *) calloc(5, sizeof(int));  /* 5 ints, all 0 */
-   /* ... use ptr ... */
-   free(ptr);      /* release the memory */
-   ptr = NULL;     /* avoid a dangling pointer */
+   int *ptr = malloc(5 * sizeof(int)); /* 5টি int-এর জায়গা নিলাম */
+   /* ... কাজ করলাম ... */
+   free(ptr);                          /* জায়গা ফেরত দিলাম */
+   ptr = NULL;                         /* পুরোনো ঠিকানা মুছে দিলাম */
    ```
 
-   ![Diagram showing calloc allocating 5 blocks of 4 bytes (20 bytes) to ptr, and then free(ptr) releasing that memory](images/c-programming-free-function.webp)
-   *Figure: free() releases a block that calloc() allocated. Source: GeeksforGeeks.*
+   - ধাপ ১: `malloc` জায়গা দেয়, আর তার ঠিকানা থাকে `ptr`-এ।
+   - ধাপ ২: `free(ptr)` না ডাকা পর্যন্ত জায়গাটি আটকে থাকে।
+   - ধাপ ৩: প্রশ্নের "releases" মানে ছেড়ে দেওয়া। সেটি করে **`free()`**।
 
-   **Why the other options are wrong:**
-   - **(a) malloc()** allocates one block; the contents are garbage (not initialised).
-   - **(b) calloc()** allocates memory for several elements and sets every byte to 0.
-   - **(c) realloc()** changes the size of a block that was already allocated.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam:**
+   - (a) `malloc()` memory **নেয়**। ভেতরে শুরুতে কী মান থাকবে তার ঠিক নেই (garbage)।
+   - (b) `calloc()`-ও memory **নেয়**, তবে সব byte 0 করে দেয়।
+   - (c) `realloc()`-এর কাজ আগে নেওয়া জায়গার **size বদলানো**।
 
-   | Function | Job | Initial value |
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Function | কাজ | শুরুর মান |
    |---|---|---|
-   | `malloc(size)` | Allocate one block | Garbage |
-   | `calloc(n, size)` | Allocate n elements | Zero |
-   | `realloc(ptr, size)` | Resize old block | Old data kept |
-   | `free(ptr)` | Release block | — |
+   | `malloc(size)` | একটি block নেয় | garbage |
+   | `calloc(n, size)` | n টি element-এর জায়গা নেয় | 0 |
+   | `realloc(ptr, size)` | size বদলায় | পুরোনো মান থাকে |
+   | `free(ptr)` | ফেরত দেয় | নেই |
 
-   - All four return or take a `void *` and live in `<stdlib.h>`.
-   - On failure, `malloc`/`calloc`/`realloc` return `NULL`.
-   - A pointer that still points to freed memory is a **dangling pointer**.
+   - চারটিই `<stdlib.h>`-এ আছে।
+   - জায়গা না পেলে `malloc`, `calloc`, `realloc` দেয় `NULL`।
+   - `free` করতে ভুলে গেলে **memory leak**। `free` করার পরও পুরোনো ঠিকানা ধরে রাখা pointer হলো **dangling pointer**।
+   - একই জায়গা দুবার `free` করা undefined behaviour (ফল কী হবে বলা যায় না)।
 
    </blockquote>
    </details>
@@ -5936,32 +7595,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 35.** The pointer moves to `a[1]` and adds 5 to it, so `a[1]` becomes 25 and `a[0] + a[1] = 10 + 25 = 35`.
+   **সঠিক উত্তর: (a) 35।** Pointer এক ঘর এগিয়ে `a[1]`-এ যায় আর সেখানে 5 যোগ করে। `a[1]` হয় 25, তাই 10 + 25 = 35।
 
-   When you increase a pointer by 1, it moves to the **next element**, not the next byte. This is called *pointer arithmetic*. `*p` means "the value at the address stored in p" (this is called *dereferencing*).
+   **আগে বেসিকটা বুঝি**
 
-   **Step-by-step trace:**
+   - `int a[] = {10, 20, 30, 40}` = পাশাপাশি চারটি ঘর। গোনা শুরু 0 থেকে, তাই `a[0]` = 10, `a[1]` = 20।
+   - **Pointer** এমন variable, যা একটি ঘরের ঠিকানা (address) রাখে। `int *p = a;` লিখলে `p`-তে বসে প্রথম ঘর `a[0]`-এর ঠিকানা, কারণ array-এর নাম একা লিখলে প্রথম ঘরের ঠিকানা বোঝায়।
+   - `p++` মানে pointer **এক ঘর** সামনে যায়, এক byte নয়।
+   - `*p` মানে "`p` যে ঘরে আছে, সেই ঘরের মান"। `*p = ...` লিখলে সেই ঘরের মানই বদলে যায়, অর্থাৎ array-টাই বদলায়।
 
-   | Statement | What happens | Array after it |
-   |---|---|---|
-   | `int *p = a;` | `p` points to `a[0]` (the array name gives the address of the first element) | {10, 20, 30, 40} |
-   | `p++;` | `p` now points to `a[1]` | {10, 20, 30, 40} |
-   | `*p = *p + 5;` | `a[1] = 20 + 5 = 25` | {10, 25, 30, 40} |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   So `a[0] + a[1] = 10 + 25 = 35`.
+   ![উপরে p আছে a[0]-এ, মান 10 20 30 40; নিচে p গেছে a[1]-এ, মান 20 থেকে 25 হয়েছে](images/c-programming-pointer-step-add-five-0133.svg)
+   *লাল তীরটি দেখুন: `p` আগে সরে, তারপর নতুন ঘরে 5 যোগ হয়।*
 
-   (The first line of the code is missing a semicolon; that is only a typing mistake in the question.)
+   | ধাপ | Statement | কী হয় | Array |
+   |---|---|---|---|
+   | ১ | `int *p = a;` | `p` আছে `a[0]`-এ | 10, 20, 30, 40 |
+   | ২ | `p++;` | `p` গেল `a[1]`-এ | 10, 20, 30, 40 |
+   | ৩ | `*p = *p + 5;` | `a[1]` = 20 + 5 = 25 | 10, **25**, 30, 40 |
 
-   **Why the other options are wrong:**
-   - **(b) 30** is the old sum 10 + 20, which ignores the change.
-   - **(c) 25** is only the new value of `a[1]`.
-   - **(d) 15** would be `a[0] + 5`, as if the pointer never moved.
+   শেষে `a[0] + a[1]` = 10 + 25 = **35**।
 
-   **Remember for the exam:**
-   - `a` is the same as `&a[0]`.
-   - `*(a + i)` is the same as `a[i]`, and also `i[a]`.
-   - `p++` on an `int *` moves by `sizeof(int)` bytes (usually 4).
-   - `*p++` reads the value, then moves the pointer; `(*p)++` increases the value.
+   ছাপা code-এর প্রথম লাইনের শেষে semicolon নেই। এটি ছাপার ভুল ধরে নিয়ে হিসাব করা হয়েছে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) 30 হলো পুরোনো যোগফল 10 + 20, যেখানে 5 যোগ হওয়াটা ধরা হয়নি।
+   - (c) 25 শুধু `a[1]`-এর নতুন মান, `a[0]` যোগ করা হয়নি।
+   - (d) 15 হলো 10 + 5, অর্থাৎ শুধু `a[0]`-তে 5 যোগ করলে যা হতো।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `a` আর `&a[0]` একই ঠিকানা। `a[i]` আর `*(a + i)` একই মান।
+   - `int` 4 byte হলে `p++`-এ ঠিকানা বাড়ে 4।
+   - `*p++` মান দিয়ে **pointer** সরায়, `(*p)++` ঘরের **মান** 1 বাড়ায়।
+   - `p++` বৈধ, কিন্তু `a++` নয়, কারণ array-এর নামকে সরানো যায় না।
 
    </blockquote>
    </details>
@@ -5978,40 +7647,49 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) `double (*f) (int, float)`.** The brackets around `*f` make `f` a pointer, and the rest says it points to a function that takes `(int, float)` and returns `double`.
+   **সঠিক উত্তর: (b) double (\*f) (int, float)।** `(*f)`-এর bracket বলে দেয় `f` একটি pointer, আর বাকিটা বলে সে কেমন function-কে দেখায়।
 
-   A *function pointer* is a variable that stores the address of a function. Its general form is:
+   **আগে বেসিকটা বুঝি**
+
+   Pointer সাধারণত কোনো variable-এর ঠিকানা রাখে। কিন্তু function-ও memory-তে থাকে, তাই তারও ঠিকানা আছে। যে pointer একটি function-এর ঠিকানা রাখে, সেটি **function pointer**।
+
+   প্রশ্নের function-টি কেমন, আগে সেটা আলাদা করি:
+
+   - সে নেয় (taking): একটি `int` আর একটি `float`
+   - সে ফেরত দেয় (returning): একটি `double`
+
+   Function pointer লেখার গঠন:
 
    ```c
    return_type (*pointer_name)(parameter_types);
-
-   double (*f)(int, float);   /* f = pointer to function(int, float) returning double */
    ```
 
-   Read it from the name outward:
-   - `(*f)` → f is a pointer
-   - `(int, float)` → to a function that takes an int and a float
-   - `double` → and that function returns a double
+   **এবার প্রশ্নটা সমাধান করি**
 
-   The brackets are needed because the function-call brackets `()` have **higher precedence** than `*`. Without them, `double *f(int, float);` means "f is a **function** that returns a pointer to double", which is a normal function declaration, not a pointer.
+   নাম থেকে শুরু করে বাইরের দিকে পড়ুন, `double (*f)(int, float)`:
 
-   **Why the other options are wrong:**
-   - **(a) `double *f (int, float)`** declares a function returning `double *`.
-   - **(c) `(*double) f (int, float)`** is not valid C syntax.
-   - **(d) `double f* (int, float)`** is not valid C syntax.
+   - ধাপ ১: `(*f)` = `f` একটি pointer।
+   - ধাপ ২: `(int, float)` = সে দেখায় এমন function-কে, যা `int` ও `float` নেয়।
+   - ধাপ ৩: `double` = সেই function `double` ফেরত দেয়।
 
-   **Remember for the exam:**
+   **Bracket কেন লাগল?** `()`-এর জোর `*`-এর চেয়ে বেশি। Bracket ছাড়া `double *f(int, float)` লিখলে `f` আগে `()`-এর সাথে জোড়া লাগে। তখন মানে হয়: `f` নিজেই একটি function, যা `double *` ফেরত দেয়।
 
-   | Declaration | Meaning |
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) এতে `(*f)`-এর bracket নেই, তাই `f` হয়ে গেছে function, pointer নয়। ফাঁদটা এখানেই।
+   - (c) `(*double)` লেখা যায় না, কারণ `*` বসে নামের আগে, type-কে ঘিরে নয়।
+   - (d) `f*` লেখা যায় না, `*` নামের পরে বসে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Declaration | মানে |
    |---|---|
-   | `int *f(int);` | Function returning `int *` |
-   | `int (*f)(int);` | Pointer to function returning `int` |
-   | `int (*f[5])(int);` | Array of 5 function pointers |
-   | `int *a[5];` | Array of 5 pointers to int |
-   | `int (*a)[5];` | Pointer to an array of 5 ints |
+   | `int *f(int);` | function, `int *` ফেরত দেয় |
+   | `int (*f)(int);` | function-এর pointer |
+   | `int (*f[5])(int);` | 5টি function pointer-এর array |
 
-   - Assign and call: `f = &myFunc;` (or `f = myFunc;`) then `f(2, 3.5f)` or `(*f)(2, 3.5f)`.
-   - Function pointers are used for callbacks, e.g. the compare function of `qsort()`.
+   - ব্যবহার: `f = myFunc;` তারপর `f(2, 3.5f)` বা `(*f)(2, 3.5f)`।
+   - `qsort()`-কে তুলনার function পাঠাতে function pointer লাগে। এভাবে পাঠানো function-কে **callback** বলে।
 
    </blockquote>
    </details>
@@ -6028,37 +7706,51 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) `float *Arr[4];`.** Because `[]` binds tighter than `*`, `Arr` is first an array of 4, and each element is a `float *` (pointer to float).
+   **সঠিক উত্তর: (c) float \*Arr[4];।** `Arr` চার ঘরের একটি array, আর প্রতিটি ঘরে থাকে একটি করে `float *`।
 
-   To read a C declaration, start at the name and apply the operator with higher precedence first. The array brackets `[]` have higher precedence than the pointer star `*`.
-   - `Arr[4]` → Arr is an array of 4 elements
-   - `*` → each element is a pointer
-   - `float` → each pointer points to a float
+   **আগে বেসিকটা বুঝি**
+
+   প্রশ্নটি টুকরো করে নিন: "an array of **four pointers** to **float**"।
+
+   - **Array:** একই ধরনের অনেকগুলো ঘর পাশাপাশি। `Arr[4]` মানে 4টি ঘর।
+   - **Pointer to float:** এমন variable, যা একটি `float`-এর ঠিকানা রাখে। এর type লেখা হয় `float *`।
+
+   তাই চাই এমন array, যার 4টি ঘরের প্রতিটিতে একটি ঠিকানা থাকবে:
+
+   | ঘর | `Arr[0]` | `Arr[1]` | `Arr[2]` | `Arr[3]` |
+   |---|---|---|---|---|
+   | ভেতরে | একটি float-এর ঠিকানা | একটি float-এর ঠিকানা | একটি float-এর ঠিকানা | একটি float-এর ঠিকানা |
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   C-র declaration পড়তে হয় **নাম থেকে শুরু করে**। আর `[]`-এর জোর `*`-এর চেয়ে বেশি, তাই আগে `[]` পড়বেন। `float *Arr[4]`:
+
+   - ধাপ ১: `Arr[4]` = `Arr` হলো 4 ঘরের array।
+   - ধাপ ২: `*` = প্রতিটি ঘরে একটি pointer।
+   - ধাপ ৩: `float` = প্রতিটি pointer একটি float-কে দেখায়।
+
+   ব্যবহার করলে এমন হয়:
 
    ```c
    float x = 1.5, y = 2.5;
-   float *Arr[4];      /* 4 pointers to float */
-   Arr[0] = &x;
+   float *Arr[4];
+   Arr[0] = &x;               /* & মানে "ঠিকানা" */
    Arr[1] = &y;
    printf("%.1f", *Arr[1]);   /* 2.5 */
    ```
 
-   **Why the other options are wrong:**
-   - **(a) `float Arr[4];`** is an array of 4 floats, not pointers.
-   - **(b) `(float) Arr[4];`** looks like a type cast; it is not a valid declaration.
-   - **(d) `Ptr (float) Arr[4];`** is not valid C syntax.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam:**
+   - (a) `float Arr[4];` হলো 4টি সাধারণ float-এর array, এতে pointer নেই।
+   - (b) `(float) Arr[4];` type cast (এক type-কে অন্য type বানানো)-এর মতো দেখতে, নতুন variable declare করে না।
+   - (d) `Ptr` নামে C-তে কোনো keyword নেই।
 
-   | Declaration | Meaning |
-   |---|---|
-   | `float Arr[4];` | Array of 4 floats |
-   | `float *Arr[4];` | Array of 4 pointers to float |
-   | `float (*Arr)[4];` | Pointer to an array of 4 floats |
-   | `float **p;` | Pointer to a pointer to float |
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - On a 64-bit system `sizeof(float *Arr[4])` is 4 × 8 = 32 bytes, because every pointer is 8 bytes.
-   - An array of `char *` is often used to store many strings: `char *names[3] = {"A", "B", "C"};`
+   - `float *Arr[4];` = 4টি pointer-এর **array**।
+   - `float (*Arr)[4];` = 4 float-এর array-র দিকে **একটি pointer**। Bracket পড়লেই অর্থ বদলায়।
+   - 64-bit system-এ একটি pointer 8 byte, তাই `float *Arr[4]`-এর size = 4 × 8 = 32 byte।
+   - অনেক string একসাথে রাখতে এমন array কাজে লাগে: `char *names[3] = {"A", "B", "C"};`
 
    </blockquote>
    </details>
@@ -6075,28 +7767,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) Integer.** A memory address is a whole number, so the value held in any pointer is an integer address, whatever type it points to.
+   **সঠিক উত্তর: (a) Integer।** Memory-র ঠিকানা সবসময় একটি পূর্ণ সংখ্যা, তাই pointer-এর ভেতরে যা থাকে তা integer ধরনের।
 
-   A *pointer* is a variable that stores the **memory address** of another variable. Memory is a long row of numbered bytes, and an address is simply the number of one byte (for example `0x7ffd1234`). An address is always a whole, non-negative number, never a fraction or a character. That is why textbooks and exam keys say the value stored in a pointer is an **integer** (more exactly, an unsigned integer).
+   **আগে বেসিকটা বুঝি**
 
-   ```c
-   int x = 10;
-   int *p = &x;          /* p stores the address of x */
-   printf("%p", (void *) p);   /* prints that address, e.g. 0x7ffd5e8c */
-   ```
+   Memory-কে একটি লম্বা রাস্তা ভাবুন, যার প্রতিটি বাড়ির একটি নম্বর আছে। বাড়ি হলো এক একটি byte, আর নম্বরটি হলো তার **address**। বাড়ির নম্বর যেমন 12.5 বা "ক" হয় না, address-ও তেমনি সবসময় পূর্ণ সংখ্যা।
 
-   The type in the declaration (`int *`, `float *`, `char *`) tells what kind of data is **at** that address. It does not change the kind of value stored **in** the pointer, which is always an address.
+   **Pointer** হলো এমন variable, যা অন্য একটি variable-এর address রাখে।
 
-   **Why the other options are wrong:**
-   - **Float** and **Double**: an address has no fractional part.
-   - **Character**: an address is not a single character.
+   ![x-এর মান 10 আর ঠিকানা 1000; pointer p-এর ভেতরে আছে 1000](images/c-programming-pointer-holds-address-0136.svg)
+   *বাম ঘরটি দেখুন: `p` নিজে রাখে 1000, অর্থাৎ `x`-এর ঠিকানা।*
 
-   **Remember for the exam:**
-   - `&` (address-of) gives the address; `*` (dereference) gives the value at the address.
-   - All pointer types have the same size on one machine: 4 bytes on 32-bit, 8 bytes on 64-bit systems.
-   - Print an address with `%p`.
-   - The C standard treats pointers as their own type; to keep an address in a real integer variable, use `uintptr_t` from `<stdint.h>`.
-   - A pointer that points nowhere should be set to `NULL`.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: ধরি `int x = 10;` বসেছে 1000 নম্বর address-এ। `int *p = &x;` লিখলে `p`-তে বসে 1000। এখানে `&x` মানে "x-এর ঠিকানা"।
+   - ধাপ ২: এবার `float y = 2.5;` আর `float *q = &y;` ধরুন। `y`-এর মান দশমিক হলেও `q`-তে থাকবে `y`-এর ঠিকানা, যেমন 2000। সেটিও পূর্ণ সংখ্যা।
+   - ধাপ ৩: তাহলে `int *`, `float *`, `char *` যা-ই হোক, ভেতরের address একটি **Integer**।
+
+   `float *`-এর `float` শব্দটি বলে ঠিকানায় **গেলে** কী পাবেন। ঠিকানাটি কী ধরনের, তা বলে না।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - b) Float আর d) Double-এ দশমিক অংশ থাকে, address-এ থাকে না।
+   - c) Character একটি অক্ষর রাখে, address কোনো অক্ষর নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `&` ঠিকানা দেয়, `*` ঠিকানায় থাকা মান দেয়।
+   - সাধারণ computer-এ সব ধরনের data pointer-এর size সমান: 32-bit-এ 4 byte, 64-bit-এ 8 byte।
+   - Address ছাপাতে `%p` লাগে, সাধারণত hexadecimal-এ দেখায় (যেমন `0x7ffd1234`)।
+   - সূক্ষ্মভাবে, C standard pointer-কে `int` নয়, আলাদা type ধরে। Address-কে সত্যিই integer variable-এ রাখতে হলে `<stdint.h>`-এর `uintptr_t` ব্যবহার হয়। তবে MCQ-তে উত্তর Integer।
 
    </blockquote>
    </details>
@@ -6126,30 +7826,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 0, f.** Casting the structure pointer to `char *` lets you step through the three `char` members one byte at a time; `+1` reaches `y` (`'0'`) and `+2` reaches `z` (`'f'`).
+   **সঠিক উত্তর: (a) 0, f।** Structure-এর তিনটি `char` পাশাপাশি তিন byte-এ আছে। `+ 1` দিলে দ্বিতীয়টি (`0`), `+ 2` দিলে তৃতীয়টি (`f`) পাওয়া যায়।
 
-   **Step-by-step trace:**
-   - The structure has three `char` members `x`, `y`, `z`. A `char` is 1 byte and needs no padding, so they sit in 3 bytes next to each other.
-   - `node1 = {'1', '0', 'c' + 3}` gives `x = '1'`, `y = '0'`, and `z = 'c' + 3`. Characters are stored as numbers (ASCII codes): `'c'` is 99, so 99 + 3 = 102, which is `'f'` (c → d → e → f).
-   - `(char *)node2` is a *type cast*: it treats the structure's address as the address of a single char, i.e. of `x`.
-   - `(char *)node2 + 1` moves 1 byte forward → address of `y`. Dereferencing with `*` gives `'0'`.
-   - `(char *)node2 + 2` moves 2 bytes forward → address of `z` → `'f'`.
-   - `%c` prints only the character, without quotes, so the output is `0, f`.
+   **আগে বেসিকটা বুঝি**
 
-   ```c
-   printf("%c, %c", *((char*)node2 + 1), *((char*)node2 + 2));
-   /* Output: 0, f */
-   ```
+   - **Structure** (`struct`) কয়েকটি variable-কে এক নামে বেঁধে রাখে। এখানে `Testnode`-এ তিনটি member: `x`, `y`, `z`। তিনটিই `char`, অর্থাৎ প্রতিটি 1 byte।
+   - `node1 = {'1', '0', 'c' + 3}` মানগুলো ক্রমে বসায়: `x = '1'`, `y = '0'`, `z = 'c' + 3`।
+   - `'c' + 3` কী? প্রতিটি অক্ষর memory-তে একটি সংখ্যা (**ASCII code**)। `'c'` = 99, তাই 99 + 3 = 102, আর 102 হলো `'f'`। আঙুলে গুনলেও হয়: c → d → e → f।
+   - `node2 = &node1` মানে `node2`-তে আছে `node1`-এর ঠিকানা।
+   - `(char*)node2` হলো **type cast**। এটি বলে: "ঠিকানাটিকে একটি `char`-এর ঠিকানা ধরো।" ফলে `+ 1` করলে এক লাফে পুরো structure নয়, মাত্র 1 byte সরে।
 
-   **Why the other options are wrong:**
-   - **(b) 0, c+3**: `'c' + 3` is calculated as a number before it is stored; it is not text.
-   - **(c) '0', 'c+3'** and **(d) '0', 'f'**: `%c` never prints the quote marks.
+   ![তিন byte: x='1', y='0', z='f'; (char*)node2 আছে x-এ, +1 দিলে y, +2 দিলে z](images/c-programming-struct-char-bytes-0137.svg)
+   *সবুজ দুটি ঘরই ছাপা হয়।*
 
-   **Remember for the exam:**
-   - Pointer arithmetic moves by the size of the pointed type: `char *` by 1 byte, `int *` by 4 bytes (usually).
-   - Character arithmetic: `'A' + 1` = `'B'`, `'a'` = 97, `'A'` = 65, `'0'` = 48.
-   - Structure members are stored in the order they are declared; mixed types may add *padding* bytes for alignment.
-   - `node2->y` is the normal way to reach a member through a structure pointer.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: `(char*)node2 + 1` = `y`-এর ঠিকানা। সামনের `*` সেখানকার মান আনে: `'0'`।
+   - ধাপ ২: `(char*)node2 + 2` = `z`-এর ঠিকানা, মান `'f'`।
+   - ধাপ ৩: `printf`-এর `%c` শুধু অক্ষরটি ছাপে, quote চিহ্ন নয়। তাই output **`0, f`**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) `c+3` লেখা হিসেবে থাকে না। যোগটি আগে হয়ে `f` হয়, তারপর জমা হয়।
+   - (c) এখানে quote-ও ছাপা, আর যোগও করা হয়নি। দুটিই ভুল।
+   - (d) মান ঠিক, কিন্তু `%c` কখনো `' '` চিহ্ন ছাপে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `'A'` = 65, `'a'` = 97, `'0'` = 48। তাই `'A' + 1` = `'B'`।
+   - `'0'` (অক্ষর) আর `0` (সংখ্যা) এক নয়।
+   - Structure-এর member declare করা ক্রমেই memory-তে বসে। আলাদা size-এর type মেশালে মাঝে খালি byte (**padding**) থাকতে পারে।
+   - Pointer দিয়ে member পড়ার সাধারণ উপায়: `node2->y`।
 
    </blockquote>
    </details>
@@ -6166,27 +7873,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Pointer.** A pointer is a variable made to hold the memory address of another variable.
+   **সঠিক উত্তর: (C) Pointer।** অন্য variable-এর memory address রাখার জন্যই pointer বানানো হয়েছে।
 
-   Every variable lives at some *address* in memory. You get that address with the `&` operator. To store it, you need a pointer, declared with `*`:
+   **আগে বেসিকটা বুঝি**
+
+   আপনি `int n = 5;` লিখলে computer memory-তে একটি জায়গা নেয় আর সেখানে 5 রাখে। তাহলে `n`-এর দুটি জিনিস আছে:
+
+   - **মান (value):** 5
+   - **ঠিকানা (address):** memory-র কত নম্বর জায়গায় আছে, ধরি 2000
+
+   সাধারণ variable রাখে মান। আর **pointer** এমন variable, যা রাখে ঠিকানা।
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```c
    int n = 5;
-   int *p = &n;     /* p holds the address of n */
-   printf("%d", *p);   /* 5, the value at that address */
+   int *p = &n;        /* p-তে n-এর ঠিকানা */
+   printf("%d", *p);   /* 5 */
    ```
 
-   **Why the other options are wrong:**
-   - **A) Break** is a keyword that exits a loop or `switch`; it is not a data type.
-   - **B) Int** stores whole numbers, not addresses.
-   - **D) Float** stores decimal numbers.
+   - ধাপ ১: `&n` মানে "`n`-এর ঠিকানা দাও", এখানে 2000।
+   - ধাপ ২: `int *p`-এর `*` বলছে `p` একটি pointer। তাই সে 2000 রাখতে পারে।
+   - ধাপ ৩: পরে `*p` লিখলে 2000 নম্বর জায়গায় গিয়ে মান 5 আনে।
 
-   **Remember for the exam:**
-   - `&` = address-of operator; `*` = dereference (value-at) operator.
-   - `int **pp` is a pointer to a pointer (double pointer).
-   - `void *` is a *generic pointer*; it can hold the address of any type.
-   - `NULL` pointer = a pointer that points to nothing.
-   - Pointer size depends on the machine (4 bytes on 32-bit, 8 on 64-bit), not on the type it points to.
+   ঠিকানা রাখার কাজটা তাই **Pointer**-এর।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A) `break` একটি keyword, loop বা `switch` থেকে বের করে আনে। এতে কিছু রাখা যায় না।
+   - B) `int` পূর্ণ সংখ্যার **মান** রাখে, যেমন 5। Address দেখতে পূর্ণ সংখ্যা হলেও সেটি রাখার নিয়ম pointer-এ।
+   - D) `float` দশমিক সংখ্যা রাখে, যেমন 3.14।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `&` = address-of (ঠিকানা), `*` = dereference (ঠিকানার মান)।
+   - `int **pp` = pointer-এর pointer, যা আরেকটি pointer-এর ঠিকানা রাখে।
+   - `void *` = **generic pointer**, যেকোনো type-এর data-র ঠিকানা রাখতে পারে।
+   - `NULL` pointer কোনো কিছুকেই দেখায় না।
 
    </blockquote>
    </details>
@@ -6203,27 +7926,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) pointer.** In C, an address is stored in a pointer variable, declared with `*`, such as `int *p;`.
+   **সঠিক উত্তর: (B) pointer।** C-তে address রাখতে `*` চিহ্ন দিয়ে pointer variable declare করা হয়, যেমন `int *p;`।
 
-   A *pointer* is a variable whose value is the memory address of another variable. You take an address with `&` and read the value at that address with `*`:
+   **আগে বেসিকটা বুঝি**
+
+   **Address** হলো memory-তে একটি variable কোথায় আছে, সেই নম্বর। বন্ধুর বাড়ির ঠিকানা কাগজে লিখে রাখার মতো ভাবুন। কাগজে বাড়িটা নেই, আছে শুধু ঠিকানা; ঠিকানা ধরে গেলে বাড়ি পাওয়া যায়। **Pointer** হলো সেই কাগজ।
+
+   Pointer declare করার নিয়ম: `type *name;`। এখানে type বলে ঠিকানায় গেলে কী ধরনের মান পাওয়া যাবে:
+
+   | Declaration | কার ঠিকানা রাখে |
+   |---|---|
+   | `int *ip;` | একটি `int`-এর |
+   | `float *fp;` | একটি `float`-এর |
+   | `char *cp;` | একটি `char`-এর |
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```c
    char c = 'Z';
-   char *p = &c;    /* p stores the address of c */
+   char *p = &c;       /* &c = c-এর ঠিকানা */
    printf("%c", *p);   /* Z */
    ```
 
-   **Why the other options are wrong:**
-   - **A) break** is a keyword used to leave a loop or `switch`.
-   - **C) char** stores one character.
-   - **D) float** stores a decimal number.
+   - ধাপ ১: `c` নামের ঘরে আছে `'Z'`।
+   - ধাপ ২: `&c` দিয়ে সেই ঘরের ঠিকানা নিয়ে `p`-তে রাখা হলো।
+   - ধাপ ৩: `*p` সেই ঠিকানায় গিয়ে `Z` নিয়ে এল।
 
-   **Remember for the exam:**
-   - Declaration: `type *name;` e.g. `int *ip; float *fp; char *cp;`
-   - `p++` moves the pointer to the next element of its type.
-   - Uses of pointers: dynamic memory (`malloc`), call by reference, arrays and strings, linked lists.
-   - A *dangling pointer* points to memory that has already been freed.
-   - A *wild pointer* is a pointer that was never initialised.
+   ঠিকানা আছে `p`-তে, আর `p` একটি **pointer**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A) `break` একটি keyword, loop বা `switch` থামায়।
+   - C) `char` একটি অক্ষর রাখে। উপরের উদাহরণে `c` হলো `char`, কিন্তু ঠিকানা আছে `p`-তে।
+   - D) `float` দশমিক সংখ্যা রাখে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Pointer-এর ব্যবহার: `malloc` দিয়ে নেওয়া memory ধরা, function থেকে বাইরের variable বদলানো, array ও string, linked list।
+   - **Wild pointer:** declare করা হয়েছে, কিন্তু কোনো ঠিকানা বসানো হয়নি।
+   - **Dangling pointer:** যে memory আগেই ছেড়ে দেওয়া হয়েছে, তার ঠিকানা এখনো ধরে আছে।
+   - **Null pointer:** ইচ্ছা করে `NULL` দেওয়া, কাউকে দেখায় না।
 
    </blockquote>
    </details>
@@ -6240,39 +7982,51 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Pointer to an array of 10 integers.** The brackets put `*` with `a` first, so `a` is a pointer, and what it points to is a whole array of 10 `int`s.
+   **সঠিক উত্তর: (a) Pointer to an array of 10 integers।** `(*a)`-এর bracket বলে `a` আগে একটি pointer, আর সে দেখায় 10টি `int`-এর গোটা একটি array-কে।
 
-   Normally the array brackets `[]` have higher precedence than `*`. The extra brackets in `(*a)` change this order:
-   - `(*a)` → a is a pointer
-   - `[10]` → to an array of 10 elements
-   - `int` → each element is an int
+   **আগে বেসিকটা বুঝি**
+
+   - **Array** = একই ধরনের অনেকগুলো ঘর পাশাপাশি। `[10]` মানে 10টি ঘর।
+   - **Pointer** = যে variable ঠিকানা রাখে। `*` দিয়ে বোঝানো হয়।
+
+   C-র declaration নাম থেকে শুরু করে পড়তে হয়। সাধারণত `[]`-এর জোর `*`-এর চেয়ে বেশি, তাই `[]` আগে পড়া হয়। কিন্তু `( )` দিলে ভেতরেরটা আগে পড়তে হয়। এজন্য একটি bracket পুরো অর্থ বদলে দেয়:
+
+   ![উপরে int (*a)[10]: একটি pointer গোটা 10 ঘরের array দেখায়; নিচে int *a[10]: 10টি pointer-এর array](images/c-programming-array-pointer-two-kinds-0140.svg)
+   *উপরে pointer একটি, নিচে pointer দশটি।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   `int (*a)[10];` পড়ি:
+
+   - ধাপ ১: `(*a)` = `a` একটি pointer।
+   - ধাপ ২: `[10]` = সে দেখায় 10 ঘরের একটি array-কে।
+   - ধাপ ৩: `int` = প্রতিটি ঘরে একটি `int`।
+
+   সব মিলিয়ে: 10টি integer-এর array-র দিকে একটি pointer। ব্যবহার:
 
    ```c
    int arr[10];
-   int (*a)[10] = &arr;   /* a points to the whole array */
-   (*a)[2] = 7;           /* same as arr[2] = 7 */
+   int (*a)[10] = &arr;
+   (*a)[2] = 7;          /* arr[2] = 7 */
    ```
 
-   Because `a` points to the whole array, `a + 1` jumps over all 10 ints (40 bytes when `int` is 4 bytes), not just one int.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   ![Diagram: p points to the first element of an array while ptr points to the whole array; both hold the same address 3000](images/c-programming-pointer-to-array-vs-pointer-to-element.png)
-   *Figure: pointer to an element (p) versus pointer to the whole array (ptr, darker arrow). Source: GeeksforGeeks.*
+   - (b) 10টি function pointer-এর array লিখতে হয় `int (*a[10])(void);`।
+   - (c) C-তে function কখনো array ফেরত দিতে পারে না, তাই এমন type-ই হয় না।
+   - (d) 10টি integer pointer-এর array হলো `int *a[10];`, অর্থাৎ bracket ছাড়া। সবচেয়ে বেশি গুলায় এটির সাথেই।
 
-   **Why the other options are wrong:**
-   - **(b)** An array of 10 function pointers returning int is `int (*a[10])(void);`.
-   - **(c)** A C function cannot return an array, so this is not a valid type.
-   - **(d)** An array of 10 int pointers is `int *a[10];` (no brackets around `*a`).
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   **Remember for the exam:**
-
-   | Declaration | Meaning |
+   | Declaration | মানে |
    |---|---|
-   | `int *a[10];` | Array of 10 pointers to int |
-   | `int (*a)[10];` | Pointer to an array of 10 ints |
-   | `int (*a)(int);` | Pointer to a function returning int |
-   | `int *a(int);` | Function returning `int *` |
+   | `int *a[10];` | 10টি pointer-এর array |
+   | `int (*a)[10];` | 10 int-এর array-র pointer |
+   | `int (*a)(int);` | function-এর pointer |
+   | `int *a(int);` | function, `int *` ফেরত দেয় |
 
-   - Pointer to an array is used to pass a 2D array to a function: `void f(int (*m)[10])`.
+   - `int` 4 byte হলে `int (*a)[10]`-এ `a + 1` এক লাফে 40 byte সরে, কারণ সে গোটা array পার হয়।
+   - Function-এ 2D array পাঠাতে এটি লাগে: `void f(int (*m)[10])`।
 
    </blockquote>
    </details>
@@ -6294,33 +8048,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 5.** `strlen()` counts the characters before the ending null character `'\0'`, and "Hello" has 5 of them.
+   **সঠিক উত্তর: (b) 5।** `strlen()` string-এ কয়টি অক্ষর আছে তা গোনে, আর "Hello"-তে আছে 5টি অক্ষর।
 
-   A C string is an array of characters that ends with a special character `'\0'` (the *null terminator*). The literal `"Hello"` is stored as 6 bytes: `H e l l o \0`. `strlen()` (declared in `<string.h>`) starts at the given address and counts until it finds `'\0'`, but does not count the `'\0'` itself.
+   **আগে বেসিকটা বুঝি**
 
-   ```c
-   char *str = "Hello";
-   printf("%zu", strlen(str));   /* 5 */
-   ```
+   - C-তে **string** মানে পরপর সাজানো কয়েকটি অক্ষর, যার শেষে একটি বিশেষ চিহ্ন `'\0'` থাকে। এর নাম **null character**। এটি বলে: "string এখানে শেষ।" আপনি না লিখলেও C নিজে এটি বসায়।
+   - `char *str = "Hello";` মানে `str` একটি pointer, যা প্রথম অক্ষর `H`-এর ঠিকানা রাখে।
+   - `strlen()` (string length) সেই ঠিকানা থেকে গোনা শুরু করে এবং `'\0'` পেলেই থামে। `'\0'`-কে গোনে **না**।
 
-   (The question uses `%d`; `strlen` returns `size_t`, so `%zu` is the correct format, but the printed value is still 5 on normal systems.)
+   ![ছয়টি ঘর H e l l o \0; প্রথম পাঁচটি গোনা হয়, \0-তে থামে](images/c-programming-strlen-hello-cells-0141.svg)
+   *সবুজ পাঁচটি ঘর গোনা হয়, শেষের ধূসর ঘরে থামে।*
 
-   **Why the other options are wrong:**
-   - **(a) 4** misses one letter.
-   - **(c) 2** has no basis in the string.
-   - **(d) undefined** is wrong because `str` points to a valid, null-terminated string.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
+   - ধাপ ১: `str` আছে `H`-এ। গুনি: H (1), e (2), l (3), l (4), o (5)।
+   - ধাপ ২: পরের ঘরে `'\0'`, তাই থামি।
+   - ধাপ ৩: `strlen(str)` = **5**, সেটিই ছাপা হয়।
 
-   | Expression | Value | Why |
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 4 হলো শেষ অক্ষর `o`-এর index (0 থেকে গুনলে), সংখ্যা নয়।
+   - (c) 2 শুধু `l` কয়বার আছে তার সাথে মেলে। `strlen` তা গোনে না।
+   - (d) `str` একটি ঠিকঠাক string-কেই দেখায়, তাই দৈর্ঘ্য স্পষ্টভাবে 5।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Expression | মান | কারণ |
    |---|---|---|
-   | `strlen("Hello")` | 5 | Characters before `'\0'` |
-   | `sizeof("Hello")` | 6 | Includes `'\0'` |
-   | `char s[] = "Hello"; sizeof(s)` | 6 | Array size |
-   | `char *p = "Hello"; sizeof(p)` | 8 (64-bit) | Size of the pointer itself |
+   | `strlen("Hello")` | 5 | `'\0'` বাদে |
+   | `sizeof("Hello")` | 6 | `'\0'` সহ |
+   | `char *p = "Hello"; sizeof(p)` | 8 (64-bit) | শুধু pointer-এর size |
 
-   - A string literal like `"Hello"` is read-only; changing it through `str` is undefined behaviour.
-   - Other `<string.h>` functions: `strcpy`, `strcat`, `strcmp`, `strrev` (non-standard).
+   - `strlen()` আছে `<string.h>`-এ। এটি `size_t` type (চিহ্নহীন পূর্ণ সংখ্যা) ফেরত দেয়, তাই ঠিক format `%zu`। প্রশ্নে `%d` আছে, সাধারণ computer-এ তাতেও 5-ই দেখা যায়।
+   - `str[0] = 'C';` লেখা উচিত নয়। `"Hello"`-র মতো string literal বদলানো undefined behaviour। বদলাতে চাইলে `char s[] = "Hello";`।
 
    </blockquote>
    </details>
@@ -6337,34 +8097,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b. stdlib.h.** `malloc()`, `calloc()`, `realloc()` and `free()` are all declared in the standard header `<stdlib.h>`.
+   **সঠিক উত্তর: (b) stdlib.h।** `malloc()` ও `calloc()`-এর পরিচয় লেখা আছে এই header file-এ।
 
-   A *header file* holds the declarations of library functions. You include it with `#include` so the compiler knows each function's name, parameters and return type. The C standard places the dynamic memory functions in `<stdlib.h>` ("standard library").
+   **আগে বেসিকটা বুঝি**
+
+   `malloc()` আর `calloc()` আপনি নিজে লেখেননি, এগুলো C-র সাথে তৈরি অবস্থায় আসে। কিন্তু compiler-কে আগে জানাতে হয় function-টির নাম কী, কী নেয়, কী ফেরত দেয়। এই পরিচয়গুলো লেখা থাকে **header file**-এ, যার নাম `.h` দিয়ে শেষ হয়। `#include` লিখে সেটি program-এ যোগ করা হয়।
+
+   `malloc` ও `calloc`-এর কাজ: program চলার সময় দরকারমতো memory নেওয়া।
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```c
    #include <stdlib.h>
 
-   int *p = (int *) malloc(5 * sizeof(int));
+   int *p = malloc(5 * sizeof(int));
    free(p);
    ```
 
-   **Why the other options are wrong:**
-   - **a. memory.h** is an old, non-standard header for byte functions like `memcpy`; today these are in `<string.h>`.
-   - **c. string.h** has string and memory-copy functions (`strlen`, `strcpy`, `memset`), not `malloc`.
-   - **d. dos.h** is an old Turbo C header for DOS-specific functions.
+   - ধাপ ১: নামটি ভাঙুন: **std** + **lib** = standard library, অর্থাৎ সাধারণ কাজের function-এর ভাণ্ডার।
+   - ধাপ ২: C standard memory নেওয়া ও ছাড়ার চারটি function-ই এখানে রেখেছে: `malloc`, `calloc`, `realloc`, `free`।
+   - ধাপ ৩: তাই উত্তর `stdlib.h`।
 
-   **Remember for the exam:**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Header | Common functions |
+   - a. `memory.h` নাম দেখে ফাঁদে পড়া সহজ। এটি পুরোনো, standard-এর বাইরের একটি header; এতে `memcpy`-র মতো byte copy করার function থাকত।
+   - c. `string.h`-এ আছে string-এর কাজ: `strlen`, `strcpy`, `strcmp`।
+   - d. `dos.h` পুরোনো Turbo C-র header, শুধু DOS-এর কাজের জন্য।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Header | পরিচিত function |
    |---|---|
    | `<stdio.h>` | `printf`, `scanf`, `fopen`, `fputc` |
-   | `<stdlib.h>` | `malloc`, `calloc`, `free`, `exit`, `atoi`, `rand` |
+   | `<stdlib.h>` | `malloc`, `calloc`, `realloc`, `free`, `exit`, `atoi`, `rand` |
    | `<string.h>` | `strlen`, `strcpy`, `strcmp`, `memset` |
    | `<math.h>` | `sqrt`, `pow`, `ceil`, `floor` |
-   | `<ctype.h>` | `isdigit`, `toupper`, `isalpha` |
-   | `<conio.h>` | `getch`, `clrscr` (Turbo C only) |
+   | `<ctype.h>` | `isdigit`, `isalpha`, `toupper` |
 
-   - Old Turbo C also had `<alloc.h>` / `<malloc.h>`, but `<stdlib.h>` is the standard answer.
+   - `malloc`-এর memory-তে garbage থাকে, `calloc`-এর memory 0 দিয়ে ভরা।
 
    </blockquote>
    </details>
@@ -6381,43 +8151,49 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) `*p++`.** Postfix `++` binds tighter than the unary `*`, so `*p++` is read as `*(p++)`: it gives the value at the old address and then moves the pointer to the next element; the value itself is not changed.
+   **সঠিক উত্তর: (B) \*p++।** এখানে `++` লাগে `p`-এর সাথে, তাই pointer পরের ঘরে সরে যায়। ঘরের মান বদলায় না।
 
-   A **pointer** stores a memory address. `*p` (dereference) means "the value stored at the address in p". When you increment a pointer, it moves forward by the size of the type it points to (for an `int*` with 4-byte ints, `p++` adds 4 to the address). So the question is: does `++` act on `p` (the address) or on `*p` (the value)? Two C rules decide this:
-   - **Postfix** `++` and `--` have **higher** precedence than prefix operators like unary `*`.
-   - Prefix `++` and unary `*` have the **same** precedence and group **right to left**.
+   **আগে বেসিকটা বুঝি**
 
-   | Expression | Read as | What changes | Value of the expression |
-   |---|---|---|---|
-   | `*p++` | `*(p++)` | Pointer moves to next element | Old value at old address |
-   | `(*p)++` | `(*p)++` | Value at address +1 | Old value |
-   | `++*p` | `++(*p)` | Value at address +1 | New value |
-   | `*++p` | `*(++p)` | Pointer moves first | Value at the new address |
-   | `*p += 1` | `*p = *p + 1` | Value at address +1 | New value |
+   - **Pointer** `p` রাখে একটি ঘরের ঠিকানা।
+   - `*p` মানে সেই ঘরের **মান**।
 
-   ```c
-   int a[] = {10, 20, 30};
-   int *p = a;
-   int x = *p++;   // x = 10, p now points to a[1] (20), a unchanged
-   int y = (*p)++; // y = 20, a[1] becomes 21, p still at a[1]
-   int z = ++*p;   // z = 22, a[1] becomes 22
-   ```
+   তাই "বাড়ানো" দুই রকম হতে পারে: `p` বাড়ালে pointer পরের ঘরে যায়, আর `*p` বাড়ালে ঘরের সংখ্যাটি 1 বাড়ে। প্রশ্ন চেয়েছে প্রথমটি।
 
-   The GNU C manual says `*p++` "dereferences the entering value of p, then increments p afterwards". This idiom is used in loops such as `while (*dst++ = *src++);` (copy a string).
+   `*` আর `++` একসাথে থাকলে কে আগে? দুটি নিয়ম:
 
-   Why the other options are wrong:
-   - **A) `(*p)++`** – the brackets force dereference first, so the *value* is increased by 1 (post-increment). The pointer stays put.
-   - **C) `*p += 1`** – adds 1 to the value at the address. The pointer is unchanged.
-   - **D) `++*p`** – same precedence, right-to-left, so it is `++(*p)`: pre-increments the value.
+   - পরে বসা `++` (**postfix**, যেমন `p++`) `*`-এর চেয়ে শক্তিশালী, তাই সে আগে `p`-কে ধরে।
+   - আগে বসা `++` (**prefix**, যেমন `++p`) আর `*` সমান শক্তির। তখন **ডান থেকে বামে** পড়তে হয়, অর্থাৎ যেটি `p`-এর কাছে সেটি আগে।
 
-   **Remember for the exam**
-   - Only `*p++` and `*++p` move the pointer; `(*p)++`, `++*p`, `++(*p)` and `*p += 1` change the value.
-   - Pointer arithmetic: `p + n` moves `n × sizeof(type)` bytes. Subtracting two pointers into the same array gives the number of elements between them.
-   - `a[i]` is the same as `*(a + i)` and even `i[a]`.
-   - Array name = constant pointer to the first element, so `a++` is a compile error, but `p++` is fine.
-   - Not allowed: adding two pointers, multiplying or dividing pointers.
-   - `void*` cannot be dereferenced or used in arithmetic in standard C without a cast.
-   - `NULL` pointer = points nowhere; dangling pointer = points to freed memory; wild pointer = uninitialised pointer.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ধরি array `{10, 20, 30}`, `p` আছে 10-এর ঘরে।
+
+   ![*p++ করলে p যায় 20-এর ঘরে; (*p)++ করলে p একই ঘরে থাকে, 10 হয় 11](images/c-programming-star-p-plusplus-compare-0143.svg)
+   *মাঝের সারিতে pointer সরেছে, নিচের সারিতে মান বেড়েছে।*
+
+   | অপশন | C যেভাবে পড়ে | কী বাড়ে |
+   |---|---|---|
+   | A. `(*p)++` | bracket আগে, তাই মান | মান: 10 → 11 |
+   | B. `*p++` | `*(p++)` | **pointer**: পরের ঘরে |
+   | C. `*p += 1` | `*p = *p + 1` | মান: 10 → 11 |
+   | D. `++*p` | `++(*p)` | মান: 10 → 11 |
+
+   `*p++` পুরোনো ঘরের মান 10 দেয়, আর `p` চলে যায় 20-এর ঘরে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A. Bracket জোর করে আগে `*p` করায়, তাই মান বাড়ে।
+   - C. `*p`-তে 1 যোগ করে সেখানেই লেখে, pointer নড়ে না।
+   - D. `*` আছে `p`-এর কাছে, তাই আগে মান পাওয়া যায়, তারপর সেই মান বাড়ে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Pointer সরায়: `*p++` (আগে মান দেয়, পরে সরে) আর `*++p` (আগে সরে, পরে মান দেয়)।
+   - `int` 4 byte হলে `p++`-এ ঠিকানা 4 বাড়ে, 1 নয়।
+   - `while (*dst++ = *src++);` এই কৌশলেই string copy হয়।
+   - দুটি pointer **যোগ** করা যায় না, তবে একই array-এর দুটি pointer **বিয়োগ** করা যায়।
+   - Array-এর নামে `a++` লেখা যায় না, `p++` যায়।
 
    </blockquote>
    </details>
@@ -6436,25 +8212,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: খ) `;`.** In C and C++, every statement ends with a semicolon `;`. It is called the *statement terminator*.
+   **সঠিক উত্তর: (খ) ;।** C/C++-এ একটি নির্দেশ কোথায় শেষ হলো, তা semicolon দিয়ে জানানো হয়।
 
-   The compiler does not use line breaks to know where a statement ends; it looks for the semicolon. So several statements may sit on one line, and one statement may span several lines.
+   **আগে বেসিকটা বুঝি**
+
+   **Statement** হলো computer-কে দেওয়া একটি পূর্ণ নির্দেশ, যেমন "a-তে 5 রাখো"। বাংলা বাক্যের শেষে যেমন দাঁড়ি (।) দিই, C/C++-এর statement-এর শেষে তেমনি semicolon (`;`) দিতে হয়। একে বলে **statement terminator**।
+
+   Compiler নতুন লাইন দেখে বাক্যের শেষ বোঝে না, সে খোঁজে `;`। তাই এক লাইনে তিনটি statement লেখা যায়:
 
    ```c
-   int a = 5; a = a + 1; printf("%d", a);
+   int a = 5; a = a + 1; printf("%d", a);   /* output: 6 */
    ```
 
-   Forgetting a `;` is one of the most common compile errors ("expected ';'").
+   আবার একটি লম্বা statement কয়েক লাইনেও ভাঙা যায়।
 
-   **Why the other options are wrong**
-   - **ক) `:`** colon - used after `case` labels, `default:`, goto labels and in `?:`.
-   - **গ) `.`** dot - used to reach a structure member, e.g. `s.age`.
-   - **ঘ) `,`** comma - separates items, e.g. `int a, b;`; also the comma operator.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
-   - No semicolon after `#include` or `#define` lines (they are preprocessor directives).
-   - No semicolon after a function's closing `}`, but a `struct` definition must end with `};`.
-   - A lone `;` is an *empty statement*. `for (i = 0; i < 5; i++);` with a stray `;` runs an empty loop body.
+   - ধাপ ১: উপরের লাইনে প্রতিটি নির্দেশের পরে কোন চিহ্ন আছে দেখুন: `;`।
+   - ধাপ ২: একটি `;` বাদ দিলে compiler দুই নির্দেশকে একটিই ভাবে এবং error দেয়, যেমন `expected ';'`।
+   - ধাপ ৩: তাই statement শেষ করার চিহ্ন **`;`**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - ক) `:` বসে `case 1:` বা `default:`-এর পরে, `goto`-র label-এ আর `? :` operator-এ।
+   - গ) `.` দিয়ে structure বা object-এর member ধরা হয়, যেমন `s.age`।
+   - ঘ) `,` আলাদা জিনিস ভাগ করে, যেমন `int a, b;`।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `#include` আর `#define` লাইনের শেষে `;` বসে **না**। এগুলো statement নয়, preprocessor-এর নির্দেশ।
+   - Function বা loop-এর শেষ `}`-এর পরে `;` লাগে না। কিন্তু `struct` definition শেষ হয় `};` দিয়ে।
+   - শুধু `;` লিখলে সেটি **null statement**, যা কিছুই করে না।
+   - ফাঁদ: `for (i = 0; i < 5; i++);`-এর শেষের বাড়তি `;`-এর জন্য loop খালি ঘোরে, নিচের লাইনটি চলে মাত্র একবার।
 
    </blockquote>
    </details>
@@ -6473,33 +8262,51 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Encapsulation.** Encapsulation wraps an object's data and its methods into one unit (a class) and **restricts direct access** to the data, usually by making fields `private`.
+   **সঠিক উত্তর: (d) Encapsulation।** এটি object-এর data-কে ভেতরে আটকে রাখে, বাইরের code সরাসরি ছুঁতে পারে না।
 
-   Outside code cannot touch a private field directly. It must go through public methods (getters and setters), which can check the values. This protection is also called *data hiding*.
+   **আগে বেসিকটা বুঝি**
+
+   - **Object** হলো এমন জিনিস, যার কিছু তথ্য (data) আর কিছু কাজ (method) আছে। যেমন একটি bank account: তথ্য হলো balance, কাজ হলো টাকা জমা দেওয়া।
+   - **Class** হলো সেই object বানানোর নকশা।
+   - **Encapsulation** মানে data আর method-কে একই class-এ ভরে রাখা এবং data-তে সরাসরি ঢোকা বন্ধ করা। ওষুধের capsule যেমন ভেতরের গুঁড়াকে ঢেকে রাখে।
+
+   ATM-এর কথা ভাবুন। টাকা আছে ভেতরে, কিন্তু আপনি হাত ঢুকিয়ে নিতে পারেন না। Card আর PIN দিয়ে নিয়ম মেনে নিতে হয়।
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```java
    class Account {
-       private double balance;                  // hidden
+       private double balance;
        public double getBalance() { return balance; }
-       public void deposit(double amt) { if (amt > 0) balance += amt; }
+       public void deposit(double amt) {
+           if (amt > 0) balance += amt;
+       }
    }
    ```
 
-   **Why the other options are wrong**
-   - **(a) Polymorphism:** lets one name (method) behave differently in different situations, e.g. overloading and overriding.
-   - **(b) Inheritance:** lets a class reuse the members of a parent class ("is-a" relationship).
-   - **(c) Abstraction:** hides *how* something works and shows only *what* it does (abstract classes, interfaces). It is about hiding complexity, not about blocking access to data.
+   - ধাপ ১: `private` মানে `balance`-কে শুধু এই class-এর ভেতর থেকে ধরা যায়।
+   - ধাপ ২: বাইরে থেকে `acc.balance = -500` লিখলে compile error।
+   - ধাপ ৩: টাকা জমা দিতে হলে `deposit()` দিয়ে যেতে হবে, আর সে আগে পরীক্ষা করে `amt > 0` কি না।
 
-   **Remember for the exam**
+   প্রশ্নের "restrict access" কথাটিই এখানে সূত্র। Access আটকানো = **Encapsulation**।
 
-   | Pillar | One-line idea | Achieved by |
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Polymorphism মানে একই নামের method ভিন্ন জায়গায় ভিন্ন কাজ করা।
+   - (b) Inheritance মানে এক class অন্য class-এর গুণ উত্তরাধিকার হিসেবে পাওয়া।
+   - (c) Abstraction সবচেয়ে কাছের ভুল। এটি জটিলতা লুকিয়ে শুধু দরকারি অংশ দেখায়। যেমন গাড়ির brake চাপলেই থামে, ভেতরে কী হয় জানতে হয় না। এর লক্ষ্য সহজ করা, access আটকানো নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | ধারণা | এক কথায় | কী দিয়ে হয় |
    |---|---|---|
-   | Encapsulation | bundle data + methods, restrict access | `private` fields, getters/setters |
-   | Abstraction | show essential features only | abstract class, interface |
-   | Inheritance | reuse a parent's members | `extends`, `:` in C++ |
-   | Polymorphism | one interface, many forms | overloading, overriding |
+   | Encapsulation | data আটকে রাখা | `private`, getter/setter |
+   | Abstraction | জটিলতা লুকানো | abstract class, interface |
+   | Inheritance | গুণ পাওয়া | `extends`, C++-এ `:` |
+   | Polymorphism | এক নাম, অনেক রূপ | overloading, overriding |
 
-   - Access modifiers: `private` < default (package) < `protected` < `public`.
+   - প্রশ্নে "data hiding" বা "restrict access" থাকলে Encapsulation।
+   - Java-তে access কম থেকে বেশি: `private` < default < `protected` < `public`।
 
    </blockquote>
    </details>
@@ -6516,21 +8323,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Mid-level language.** C is called a middle-level language because it has the features of both high-level and low-level languages.
+   **সঠিক উত্তর: (b) Mid-level language।** C-তে মানুষের বোঝার মতো সহজ লেখাও আছে, আবার hardware-এর কাছাকাছি কাজও করা যায়। তাই একে মাঝামাঝি ধরা হয়।
 
-   A *high-level language* is close to human language and easy to read. A *low-level language* (machine or assembly) works close to the hardware. C sits between them. It has high-level features such as functions, loops and structures. It also has low-level features such as pointers, direct memory access and bit-wise operators. Because of this mix, C is used both for application programs and for system programs like operating systems and device drivers.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(a) Low level language** is only machine or assembly language. C is more readable and portable than that.
-   - **(c) High level** is partly true, but exam keys and textbooks use the special term *middle-level* for C.
-   - **(d) None** is wrong because (b) is the accepted answer.
+   Programming language-কে ভাগ করা হয় এটি মানুষের ভাষার কাছে, নাকি machine-এর কাছে, তা দেখে:
 
-   **Remember for the exam:**
-   - C was developed by **Dennis Ritchie** at **Bell Labs** in **1972**.
-   - C is a *procedural* and *structured* language.
-   - UNIX was rewritten in C.
-   - C came from the languages BCPL and B.
-   - Low-level features of C: pointers, bit-wise operators, `register` variables.
+   - **Low-level language:** machine-এর কাছাকাছি। যেমন machine code (শুধু 0 আর 1) ও Assembly। লেখা কঠিন, কিন্তু hardware-এর উপর নিয়ন্ত্রণ বেশি।
+   - **High-level language:** মানুষের ভাষার কাছাকাছি। যেমন Python, Java। লেখা সহজ, hardware-এর খুঁটিনাটি আড়ালে থাকে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   C-তে দুই দিকের বৈশিষ্ট্যই আছে:
+
+   | High-level-এর মতো | Low-level-এর মতো |
+   |---|---|
+   | `if`, `for` দিয়ে সহজ লেখা | pointer দিয়ে memory address ধরা |
+   | function ও structure | bitwise operator দিয়ে bit বদলানো |
+   | এক code নানা computer-এ compile করা যায় | operating system ও device driver লেখা যায় |
+
+   দুই পাশেই টিক পড়ছে, তাই পাঠ্যবই C-কে বলে **mid-level (middle-level)** language।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Low level বলতে শুধু machine code আর Assembly বোঝায়। C তার চেয়ে অনেক সহজে পড়া যায়।
+   - (c) High level পুরোপুরি ভুল নয়। কঠোরভাবে ভাগ করলে C-ও high-level-এ পড়ে, কারণ এর code machine-এর নিজের নির্দেশ নয়, compiler দিয়ে অনুবাদ করে নিতে হয়। তবে অপশনে Mid-level থাকলে পরীক্ষায় সেটিই উত্তর।
+   - (d) সঠিক অপশন আছে, তাই None নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - C বানান **Dennis Ritchie**, **Bell Labs**-এ। মূল কাজ হয় **1972** সালে।
+   - বংশধারা: BCPL → B → C।
+   - Unix operating system পরে C দিয়ে নতুন করে লেখা হয়।
+   - C একটি **procedural** ও **structured** language, object-oriented নয়।
+   - "Mid-level" পাঠ্যবইয়ের প্রচলিত নাম, কোনো আনুষ্ঠানিক শ্রেণি নয়।
 
    </blockquote>
    </details>
@@ -6547,28 +8373,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) for.** `for` is a reserved keyword in C, used to write a loop.
+   **সঠিক উত্তর: (b) for।** `for` C-র সংরক্ষিত শব্দ, এটি দিয়ে একই কাজ বারবার করানো হয়।
 
-   A *keyword* is a reserved word with a fixed meaning for the compiler. You cannot use a keyword as an *identifier* (the name of a variable, function or structure). For example, `int for = 5;` gives a compile error. ANSI C (C89) has 32 keywords, and later standards added a few more.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(a) img** is an HTML tag, not a C keyword. In C it could be a normal variable name.
-   - **(c) Select** is an SQL keyword (`SELECT`), not a C keyword.
-   - **(d) Href** is an HTML attribute, not a C keyword.
+   C program-এ দুই রকম শব্দ থাকে:
 
-   **Remember for the exam:**
+   - **Keyword:** C ভাষা নিজে যে শব্দের অর্থ ঠিক করে রেখেছে। যেমন `int`, `if`, `for`।
+   - **Identifier:** আপনি নিজে যে নাম দেন। যেমন variable `total` বা function `add`।
 
-   | Group | C keywords |
+   Keyword-কে identifier বানানো নিষেধ। `int total = 5;` চলে, কিন্তু `int for = 5;` দিলে compile error, কারণ `for` দেখলেই compiler একটি loop আশা করে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   একটি সহজ পরীক্ষা করুন: শব্দটি দিয়ে C-তে variable-এর নাম দেওয়া যায় কি?
+
+   - ধাপ ১: `int img;`, `int Select;`, `int Href;` তিনটিই C-তে চলে। তাই এগুলো keyword নয়।
+   - ধাপ ২: `int for;` চলে না।
+   - ধাপ ৩: তাই keyword হলো **`for`**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) `img` HTML-এর একটি tag, web page-এ ছবি বসায়।
+   - (c) `Select` আসলে SQL-এর keyword, database থেকে তথ্য তোলে।
+   - (d) `Href` HTML-এর attribute, link-এর ঠিকানা বলে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   C89-এর 32টি keyword দল ধরে:
+
+   | দল | Keyword |
    |---|---|
-   | Data types | `int`, `char`, `float`, `double`, `void`, `short`, `long`, `signed`, `unsigned` |
-   | Control flow | `if`, `else`, `switch`, `case`, `default`, `for`, `while`, `do`, `break`, `continue`, `goto`, `return` |
-   | Storage classes | `auto`, `register`, `static`, `extern` |
-   | User-defined types | `struct`, `union`, `enum`, `typedef` |
-   | Qualifiers | `const`, `volatile` |
-   | Other | `sizeof` |
+   | Data type | `int` `char` `float` `double` `void` `short` `long` `signed` `unsigned` |
+   | শর্ত ও loop | `if` `else` `switch` `case` `default` `for` `while` `do` |
+   | লাফ দেওয়া | `break` `continue` `goto` `return` |
+   | Storage class | `auto` `register` `static` `extern` |
+   | নিজের type | `struct` `union` `enum` `typedef` |
+   | Qualifier ও অন্য | `const` `volatile` `sizeof` |
 
-   - All C keywords are written in lowercase.
-   - `main`, `printf` and `include` are **not** keywords.
+   - C **case-sensitive**: `for` keyword, কিন্তু `For` একটি সাধারণ নাম।
+   - `sizeof` দেখতে function-এর মতো হলেও এটি keyword ও operator।
 
    </blockquote>
    </details>
@@ -6585,23 +8429,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Above all.** Both `const` and `volatile` are reserved keywords in C, so the intended answer is "all of the above".
+   **সঠিক উত্তর: (d) Above all।** `const` আর `volatile` দুটিই C-র keyword। একটিকে বেছে নিলে অন্যটি বাদ পড়ে, তাই "সবগুলো" উত্তর।
 
-   `const` and `volatile` are called *type qualifiers*. A type qualifier adds an extra property to a variable.
-   - `const` makes a variable read-only. After you give it a value, you cannot change it. Example: `const int MAX = 10;`
-   - `volatile` tells the compiler that the value can change at any time from outside the program, for example by hardware or another thread. So the compiler must read it from memory every time and must not optimise the read away.
+   **আগে বেসিকটা বুঝি**
 
-   Both words are reserved. You cannot use them as variable names.
+   **Keyword** হলো C-র সংরক্ষিত শব্দ, যার অর্থ আগে থেকে ঠিক করা। এগুলো দিয়ে variable-এর নাম দেওয়া যায় না।
 
-   **Why the other options are not the answer alone:**
-   - **(a) Keywords** is just the name of the category, not a real C keyword. It looks like a printing mistake in the question.
-   - **(b) const** and **(c) volatile** are each correct, but each is only one part of the answer, so the combined option (d) is the expected choice.
+   এই দুটি keyword-কে বলে **type qualifier**। এরা variable-এর type-এর সাথে একটি বাড়তি শর্ত জুড়ে দেয়:
 
-   **Remember for the exam:**
-   - C type qualifiers: `const`, `volatile`, and `restrict` (added in C99).
-   - `volatile` is **not** a storage class. The storage classes are `auto`, `register`, `static`, `extern`.
-   - A variable can be both: `const volatile int status;` (a hardware register your program must not write but which can change by itself).
-   - ANSI C has 32 keywords, all in lowercase.
+   - **`const`** (constant): মান একবার দেওয়ার পর আর বদলানো যাবে না।
+
+   ```c
+   const int MAX = 10;
+   MAX = 20;            /* compile error */
+   ```
+
+   - **`volatile`** (হঠাৎ বদলে যেতে পারে): এই মান আপনার program-এর বাইরে থেকেও বদলাতে পারে, যেমন hardware-এর কারণে। সাধারণত compiler সময় বাঁচাতে আগে পড়া মানটিই আবার ব্যবহার করে। `volatile` তাকে বলে: "প্রতিবার memory থেকে নতুন করে পড়ো।"
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: (b) `const` keyword কি? হ্যাঁ।
+   - ধাপ ২: (c) `volatile` keyword কি? হ্যাঁ।
+   - ধাপ ৩: দুটি অপশন একসাথে সঠিক, তাই এদের সবাইকে ধরে এমন অপশন **(d)** নিতে হবে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) "Keywords" শব্দটি নিজে C-র keyword নয়, এটি পুরো দলের নাম। সম্ভবত প্রশ্ন ছাপায় ভুল হয়েছে।
+   - (b) আর (c) আলাদাভাবে সঠিক, কিন্তু একা নিলে উত্তর অসম্পূর্ণ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Type qualifier: `const`, `volatile`, আর C99-এ যোগ হওয়া `restrict`।
+   - `volatile` **storage class নয়**। Storage class হলো `auto`, `register`, `static`, `extern`।
+   - দুটি একসাথেও চলে: `const volatile int status;` মানে আপনার program এটি লিখতে পারবে না, কিন্তু hardware বদলাতে পারে।
+   - C89-এ মোট keyword 32টি।
 
    </blockquote>
    </details>
@@ -6618,29 +8479,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) ceil().** `ceil()` rounds a number **up** to the nearest whole number, so `ceil(9.87)` gives `10.0`.
+   **সঠিক উত্তর: (b) ceil()।** `ceil()` দশমিক সংখ্যাকে উপরের দিকের পূর্ণ সংখ্যায় নেয়, তাই 9.87 হয় 10।
 
-   `ceil()` and `floor()` are math functions declared in the header `<math.h>`. Both take a `double` and return a `double`.
-   - `ceil(x)` returns the smallest whole number that is **greater than or equal to** x (round up).
-   - `floor(x)` returns the largest whole number that is **less than or equal to** x (round down).
+   **আগে বেসিকটা বুঝি**
+
+   9.87 আছে দুটি পূর্ণ সংখ্যা 9 আর 10-এর মাঝে। এখান থেকে দুই দিকে যাওয়া যায়:
+
+   - **`ceil()`** এসেছে *ceiling* (ছাদ) থেকে। এটি **উপরে** যায়: x-এর সমান বা বড় সবচেয়ে ছোট পূর্ণ সংখ্যা।
+   - **`floor()`** মানে মেঝে। এটি **নিচে** যায়: x-এর সমান বা ছোট সবচেয়ে বড় পূর্ণ সংখ্যা।
+
+   ![Number line-এ 9.87; ceil ডানে 10-এ যায়, floor বামে 9-এ যায়](images/c-programming-ceil-floor-number-line-0149.svg)
+   *সবুজ তীর ছাদের দিকে, নীল তীর মেঝের দিকে।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: 9.87-এর সমান বা বড় পূর্ণ সংখ্যা 10, 11, 12, ...।
+   - ধাপ ২: এদের মধ্যে সবচেয়ে ছোট 10।
+   - ধাপ ৩: তাই `ceil(9.87)` = **10**।
 
    ```c
-   #include <stdio.h>
    #include <math.h>
-
-   int main() {
-       printf("%.1f\n", ceil(9.87));   /* 10.0 */
-       printf("%.1f\n", floor(9.87));  /* 9.0  */
-       return 0;
-   }
+   printf("%.1f", ceil(9.87));    /* 10.0 */
+   printf("%.1f", floor(9.87));   /* 9.0 */
    ```
 
-   **Why the other options are wrong:**
-   - **(a) floor()** rounds down, so `floor(9.87)` = 9, not 10.
-   - **(c) both** is wrong because `floor()` gives 9.
-   - **(d) None** is wrong because `ceil()` works.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam:**
+   - (a) `floor()` দিলে 9 হয়, 10 নয়।
+   - (c) দুটির ফল আলাদা, তাই both নয়।
+   - (d) `ceil()` দিয়ে কাজ হয়, তাই None নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
 
    | x | `ceil(x)` | `floor(x)` | `round(x)` |
    |---|---|---|---|
@@ -6649,9 +8518,11 @@
    | -2.3 | -2 | -3 | -2 |
    | -2.7 | -2 | -3 | -3 |
 
-   - For negative numbers, `ceil` moves toward zero and `floor` moves away from zero.
-   - `round()` (C99) goes to the nearest whole number; it would also give 10 here, but it is not an option.
-   - Link with `-lm` on Linux when using `<math.h>` functions.
+   - ঋণাত্মক সংখ্যায় সাবধান: -2 বড়, -3 ছোট। তাই `ceil(-2.7)` = -2।
+   - সংখ্যা আগে থেকেই পূর্ণ হলে দুটিই একই মান দেয়: `ceil(5.0)` = 5।
+   - দুটিই `<math.h>`-এ আছে এবং `double` ফেরত দেয়, `int` নয়।
+   - `round()` কাছের পূর্ণ সংখ্যায় যায়। 9.87-এ সেটিও 10 দিত, কিন্তু অপশনে নেই।
+   - `(int)9.87` দশমিক অংশ কেটে ফেলে, ফল 9।
 
    </blockquote>
    </details>
@@ -6668,33 +8539,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) fputc().** `fputc()` writes exactly one character to a file.
+   **সঠিক উত্তর: (c) fputc()।** নামের শেষের `c` মানে character: এটি file-এ একটি অক্ষর লেখে।
 
-   Its syntax is `int fputc(int ch, FILE *fp);`. It writes the character `ch` at the current position of the file `fp`, and then moves the file position forward by one. On success it returns the character it wrote; on error it returns `EOF`. It is declared in `<stdio.h>`.
+   **আগে বেসিকটা বুঝি**
+
+   C-তে file-এ কিছু লিখতে তিনটি কাজ লাগে: file খোলা (`fopen`), লেখা, আর বন্ধ করা (`fclose`)। `fopen` একটি **file pointer** (`FILE *`) দেয়, যা দিয়ে খোলা file-টিকে চেনা যায়।
+
+   লেখার function কয়েকটি। এদের নামের শুরুর `f` মানে file, আর বাকিটা বলে কী লিখবে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   নাম ভেঙে দেখুন:
+
+   - ধাপ ১: `fputc` = **f** (file) + **put** (রাখো) + **c** (character)।
+   - ধাপ ২: প্রশ্নে আছে "a single character to a file", হুবহু এই কাজ।
 
    ```c
-   FILE *fp = fopen("out.txt", "w");
-   fputc('A', fp);   /* writes the single character A */
-   fclose(fp);
+   FILE *fp = fopen("out.txt", "w");   /* লেখার জন্য খুললাম */
+   fputc('A', fp);                     /* একটি অক্ষর লিখলাম */
+   fclose(fp);                         /* বন্ধ করলাম */
    ```
 
-   **Why the other options are wrong:**
-   - **(a) fputs()** writes a whole string, not one character.
-   - **(b) fprintf()** writes formatted text (like `printf`, but to a file).
-   - **(d) fwrite()** writes a block of binary data (many bytes at once).
+   - ধাপ ৩: কাজ শেষে `out.txt`-তে থাকবে শুধু `A`। আরেকবার `fputc('B', fp)` ডাকলে `B` বসত ঠিক তার পরে।
 
-   **Remember for the exam:**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Write function | Read function | Unit |
+   - (a) `fputs()`-এর `s` মানে string, এটি গোটা একটি string লেখে।
+   - (b) `fprintf()` হলো `printf()`-এর file রূপ, সাজানো (formatted) লেখা লেখে, যেমন `fprintf(fp, "%d", x)`।
+   - (d) `fwrite()` একসাথে অনেক byte-এর block লেখে, সাধারণত binary file-এ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | লেখে | পড়ে | কী নিয়ে |
    |---|---|---|
-   | `fputc()` / `putc()` | `fgetc()` / `getc()` | One character |
-   | `fputs()` | `fgets()` | One string / line |
-   | `fprintf()` | `fscanf()` | Formatted data |
-   | `fwrite()` | `fread()` | Binary block |
+   | `fputc()`, `putc()` | `fgetc()`, `getc()` | একটি character |
+   | `fputs()` | `fgets()` | string / লাইন |
+   | `fprintf()` | `fscanf()` | formatted data |
+   | `fwrite()` | `fread()` | binary block |
 
-   - `fopen()` opens a file and `fclose()` closes it.
-   - `putchar(c)` is the same as `putc(c, stdout)`.
-   - `fgetc()` returns `EOF` at the end of a file.
+   - `fputc()` সফল হলে লেখা character-টি ফেরত দেয়, ব্যর্থ হলে `EOF`।
+   - আগে character, পরে file pointer: `fputc(ch, fp)`।
+   - সবগুলোই `<stdio.h>`-এ আছে। Screen-এ একটি অক্ষর ছাপায় `putchar()`।
 
    </blockquote>
    </details>
@@ -6723,29 +8608,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 7.** Each call with n > 0 prints once and makes two calls with n − 1, so the number of prints is $P(n) = 2P(n-1) + 1$ with $P(0) = 0$, giving $P(3) = 7$.
+   **সঠিক উত্তর: (c) 7।** `n` বড় হলে প্রতিটি call নিজে একবার ছাপে, আর আরও দুটি call করে। সব মিলিয়ে `f(3)` ছাপে 7 বার।
 
-   The code is written in pseudocode (`print n`), and a closing brace is missing, but the idea is clear. `f(n)` does three things when `n > 0`: call `f(n-1)`, print `n`, call `f(n-1)` again. When `n` is 0 it prints nothing. This is *tree recursion* (one call makes two recursive calls).
+   **আগে বেসিকটা বুঝি**
 
-   **Step-by-step count:**
-   - `f(0)` prints nothing → $P(0) = 0$
-   - `f(1)` = `f(0)`, print 1, `f(0)` → $P(1) = 0 + 1 + 0 = 1$
-   - `f(2)` = `f(1)`, print 2, `f(1)` → $P(2) = 1 + 1 + 1 = 3$
-   - `f(3)` = `f(2)`, print 3, `f(2)` → $P(3) = 3 + 1 + 3 = 7$
+   **Recursion** মানে একটি function নিজেকেই আবার ডাকা। এখানে `f(n)` তিনটি কাজ করে, যদি `n > 0` হয়:
 
-   Running it in C prints: `1 2 1 3 1 2 1` → 7 values.
+   - প্রথমে `f(n − 1)` ডাকে
+   - তারপর `n` ছাপে
+   - শেষে আবার `f(n − 1)` ডাকে
 
-   In general $P(n) = 2^n - 1$, so $P(3) = 8 - 1 = 7$.
+   `n` যদি 0 হয়, শর্ত মিথ্যা, তাই কিছুই ছাপে না। এখানেই থামা। Code-টি আধা-কৃত্রিম ভাষায় (pseudocode) লেখা, শেষে একটি `}`-ও বাদ পড়েছে, তবে কাজ বোঝা যায়।
 
-   **Why the other options are wrong:**
-   - **(a) 3** counts only one print per level (3, 2, 1).
-   - **(b) 6** forgets the middle print of `f(3)`.
-   - **(d) 8** is $2^3$; it forgets the −1.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
-   - Number of **calls** (including the `f(0)` calls) is $2^{n+1} - 1$, so `f(3)` makes 15 calls in total.
-   - The printed order `1 2 1 3 1 2 1` is the same pattern as the moves in Tower of Hanoi; Hanoi with n disks needs $2^n - 1$ moves.
-   - Time complexity of this function is $O(2^n)$.
+   ছোট থেকে বড়তে উঠি। প্রতিবার হিসাব: বাম call-এর ছাপা + নিজের 1 বার + ডান call-এর ছাপা।
+
+   | Call | হিসাব | কয়বার ছাপে | কী ছাপে |
+   |---|---|---|---|
+   | `f(0)` | কিছু না | 0 | |
+   | `f(1)` | 0 + 1 + 0 | 1 | 1 |
+   | `f(2)` | 1 + 1 + 1 | 3 | 1 2 1 |
+   | `f(3)` | 3 + 1 + 3 | **7** | 1 2 1 3 1 2 1 |
+
+   ছবিতেও একই জিনিস গোনা যায়:
+
+   ![f(3) থেকে দুটি f(2), চারটি f(1), আটটি f(0)-এর tree; সবুজ সাতটি call ছাপে](images/c-programming-recursion-tree-f3-prints-0151.svg)
+   *সবুজ ঘরগুলো একবার করে ছাপে, ধূসর `f(0)` ছাপে না।*
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 3 পাওয়া যায় প্রতি স্তরে একটি করে ধরলে (3, 2, 1)। আসলে নিচের স্তরে call বাড়ে।
+   - (b) 6 পাওয়া যায় দুই পাশের 3 + 3 ধরে `f(3)`-এর নিজের ছাপাটি ভুলে গেলে।
+   - (d) 8 হলো $2^3$; এটি `f(0)` call-এর সংখ্যা, যারা কিছুই ছাপে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - সূত্র: ছাপার সংখ্যা = $2^n - 1$। এখানে $2^3 - 1 = 7$।
+   - মোট call (`f(0)` সহ) = $2^{n+1} - 1$, এখানে 15।
+   - এক call থেকে একাধিক recursive call হলে তাকে **tree recursion** বলে।
+   - Tower of Hanoi-তেও n disk সরাতে $2^n - 1$ বার নাড়াতে হয়, কারণ গঠন একই।
+   - Time complexity: $O(2^n)$।
 
    </blockquote>
    </details>
@@ -6757,29 +8660,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: Recursion.** When a function calls itself again and again (directly or through another function), the technique is called *recursion*, and the function is a *recursive function*.
+   **সঠিক উত্তর: Recursion (function reusability)।** পরীক্ষার প্রচলিত উত্তর recursion, অর্থাৎ function যখন নিজেকে বারবার ডাকে।
 
-   Every recursive function has two parts:
-   - **Base case**: the condition that stops the calls (e.g. `if (n == 0) return 1;`).
-   - **Recursive case**: the part where the function calls itself with a smaller problem (e.g. `return n * fact(n - 1);`).
+   **আগে বেসিকটা বুঝি**
+
+   **Function** হলো নাম দেওয়া একটি কাজের অংশ, আর তাকে কাজ করতে বলাকে বলে **call**। একটি function অনেকবার call হতে পারে দুইভাবে। দেওয়া উত্তরে তিনটি শব্দ আছে, কিন্তু এদের মানে এক নয়:
+
+   | শব্দ | মানে | উদাহরণ |
+   |---|---|---|
+   | Reusability | একবার লিখে নানা জায়গা থেকে ব্যবহার | `printf()` দশ জায়গায় ডাকা |
+   | Recursion | function নিজের ভেতর থেকে নিজেকেই ডাকে | `fact(3)` ডাকে `fact(2)` |
+   | Idempotence | একবার করলে যা ফল, বারবার করলেও তা-ই | lift-এর button একবার বা পাঁচবার চাপা |
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রশ্নের ভাষা একটু ঢিলেঢালা: "called more than one time" বলেছে, কে ডাকছে বলেনি।
+
+   - ধাপ ১: নানা জায়গা থেকে বারবার ডাকা বোঝালে সঠিক শব্দ **reusability**।
+   - ধাপ ২: নিজেই নিজেকে বারবার ডাকা বোঝালে সঠিক শব্দ **recursion**। পরীক্ষায় সাধারণত এটিই জানতে চায়।
+   - ধাপ ৩: Idempotence আসলে ডাকার নাম নয়, এটি ফলাফলের একটি গুণ।
+
+   Recursion দেখতে এমন:
 
    ```c
    int fact(int n) {
-       if (n == 0) return 1;        /* base case */
-       return n * fact(n - 1);      /* recursive call */
+       if (n == 0) return 1;       /* থামার শর্ত */
+       return n * fact(n - 1);     /* নিজেকেই ডাকছে */
    }
    ```
 
-   Each call gets its own *stack frame* (a block of memory on the call stack for its parameters and local variables). If there is no base case, the calls never stop and the program crashes with a **stack overflow**.
+   `fact(3)` = 3 × 2 × 1 × 1 = 6।
 
-   The source's other words do not fit as well: *reusability* means calling the same function from many places, which is a normal function call, and *idempotence* means calling something many times gives the same result as calling it once. The standard exam answer is recursion.
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   **Remember for the exam:**
-   - *Direct recursion*: `f()` calls `f()`.
-   - *Indirect recursion*: `f()` calls `g()`, and `g()` calls `f()`.
-   - *Tail recursion*: the recursive call is the last thing the function does.
-   - Recursion uses a **stack** data structure.
-   - Classic examples: factorial, Fibonacci, Tower of Hanoi, tree traversals.
+   - Recursion-এ দুটি অংশ লাগে: **base case** (কোথায় থামবে) আর **recursive case** (নিজেকে ছোট মান দিয়ে ডাকা)।
+   - Base case না থাকলে call জমতে জমতে **stack overflow** হয়।
+   - নিজেকে সরাসরি ডাকলে direct recursion; A ডাকে B, B ডাকে A হলে indirect recursion।
+   - Recursion-এ call-গুলো মনে রাখা হয় **stack**-এ।
+   - পরিচিত উদাহরণ: factorial, Fibonacci, Tower of Hanoi, tree traversal।
 
    </blockquote>
    </details>
@@ -6790,31 +8708,48 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: Recursion.** A function that calls itself, either directly or through another function, is a recursive function, and the technique is called recursion.
+   **সঠিক উত্তর: Recursion।** কোনো function নিজেকেই আবার ডাকলে, সরাসরি হোক বা অন্যের মাধ্যমে, সেই কৌশলের নাম recursion।
 
-   There are two forms:
-   - **Direct recursion**: the function calls itself inside its own body.
-   - **Indirect recursion**: function A calls function B, and B calls A again.
+   **আগে বেসিকটা বুঝি**
+
+   দুটি আয়না মুখোমুখি রাখলে আয়নার ভেতরে আয়না দেখা যায়। Recursion-ও তেমন: function-এর কাজের ভেতরে সেই একই function, তবে প্রতিবার সমস্যাটি একটু **ছোট** হয়। ছোট হতে হতে এমন জায়গায় আসে, যার উত্তর জানা। সেই থামার জায়গাকে বলে **base case**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রশ্নের দুটি শব্দ দেখুন, "directly or indirectly":
+
+   **Directly (direct recursion):** function নিজের ভেতরেই নিজেকে ডাকে।
 
    ```c
-   void A(int n);
-   void B(int n) { if (n > 0) A(n - 1); }   /* B calls A */
-   void A(int n) { if (n > 0) B(n - 1); }   /* A calls B: indirect recursion */
-
-   int sum(int n) {                          /* direct recursion */
-       if (n == 0) return 0;                 /* base case */
-       return n + sum(n - 1);
+   int sum(int n) {
+       if (n == 0) return 0;      /* base case */
+       return n + sum(n - 1);     /* নিজেকে ডাকল */
    }
    ```
 
-   Every recursive function needs a **base case** (a stop condition). Without it the calls go on until the call stack is full, and the program stops with a *stack overflow*.
+   `sum(3)` চলে এভাবে:
 
-   **Remember for the exam:**
-   - Recursion uses the **stack** (LIFO) to remember each pending call.
-   - *Tail recursion*: the recursive call is the last statement, so compilers can turn it into a loop.
-   - *Head recursion*: the recursive call comes first, before any other work.
-   - *Tree recursion*: one call makes two or more recursive calls (e.g. Fibonacci).
-   - Any recursive program can be rewritten with a loop (iteration); recursion is usually shorter but uses more memory.
+   - ধাপ ১: `sum(3)` = 3 + `sum(2)`
+   - ধাপ ২: `sum(2)` = 2 + `sum(1)`, আর `sum(1)` = 1 + `sum(0)`
+   - ধাপ ৩: `sum(0)` = 0, এখানে থামে। এবার ফিরে এসে 1 + 0 = 1, 2 + 1 = 3, 3 + 3 = **6**।
+
+   **Indirectly (indirect recursion):** A ডাকে B-কে, আর B আবার ডাকে A-কে। ঘুরে সেই A-তেই ফেরা হলো।
+
+   ```c
+   void B(int n);
+   void A(int n) { if (n > 0) B(n - 1); }
+   void B(int n) { if (n > 0) A(n - 1); }
+   ```
+
+   দুই ক্ষেত্রেই নাম একটিই: **Recursion**।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Base case না থাকলে call থামে না, শেষে **stack overflow** হয়।
+   - **Tail recursion:** recursive call-টিই শেষ কাজ। **Head recursion:** call আগে, বাকি কাজ পরে।
+   - **Tree recursion:** এক call থেকে দুই বা বেশি call, যেমন Fibonacci।
+   - Recursion ব্যবহার করে **stack** (LIFO: যে শেষে ঢোকে, সে আগে বেরোয়)।
+   - Recursion দিয়ে করা কাজ loop দিয়েও করা যায়। Loop-এ সাধারণত memory কম লাগে, কারণ প্রতিবার নতুন call জমে না।
 
    </blockquote>
    </details>
@@ -6825,26 +8760,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: Recursion.** In recursion a function calls itself, and every active call works like a separate copy of the function with its own parameters and local variables.
+   **সঠিক উত্তর: Recursion।** Function নিজেকে ডাকলে একই function-এর কয়েকটি চলমান "কপি" একসাথে memory-তে থাকে।
 
-   Each time the function is called, the system creates a new *stack frame* (also called an *activation record*). A stack frame is a block of memory on the call stack that holds that call's parameters, local variables and return address. So while `fact(3)` is running, `fact(2)`, `fact(1)` and `fact(0)` can all be waiting at the same time, each with its own `n`:
+   **আগে বেসিকটা বুঝি**
+
+   "Copy" বলতে এখানে code-এর কপি নয়, function-এর এক একটি **চলমান call** বোঝানো হয়েছে।
+
+   একটি function ডাকা হলে computer তার জন্য memory-তে একটি আলাদা জায়গা বানায়। সেখানে থাকে তার parameter, নিজের (local) variable আর কাজ শেষে কোথায় ফিরবে। এই জায়গার নাম **stack frame** (বা activation record)। Frame-গুলো থালার মতো একটির উপর আরেকটি জমে। এই স্তূপটি হলো **call stack**।
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```c
    int fact(int n) {
-       if (n == 0) return 1;      /* base case stops the copies */
+       if (n == 0) return 1;
        return n * fact(n - 1);
    }
-   /* fact(3) -> 3 * fact(2) -> 2 * fact(1) -> 1 * fact(0) = 1 */
-   /* result: 3 * 2 * 1 * 1 = 6 */
    ```
 
-   When the base case returns, the frames are removed one by one in reverse order (last in, first out).
+   `fact(3)` ডাকলে:
 
-   **Remember for the exam:**
-   - The data structure used by recursion is the **stack**.
-   - Too many copies (deep or endless recursion) cause **stack overflow**.
-   - Recursion vs iteration: recursion is shorter and natural for trees and divide-and-conquer; iteration (loops) uses less memory and is usually faster.
-   - `static` local variables are **shared** by all copies; normal (`auto`) locals are separate in each copy.
+   ![call stack-এ নিচ থেকে fact(3), fact(2), fact(1), fact(0); প্রতিটির আলাদা n; উপর থেকে ফেরে 1, 1, 2, 6](images/c-programming-recursion-stack-frames-0154.svg)
+   *প্রতিটি ঘর একই function-এর একটি কপি, প্রতিটির `n` আলাদা।*
+
+   - ধাপ ১: `fact(3)` শেষ হতে পারে না, কারণ তার `fact(2)`-এর ফল চাই। তাই সে অপেক্ষা করে।
+   - ধাপ ২: একইভাবে `fact(2)` আর `fact(1)` অপেক্ষা করে। `fact(0)` ডাকা হলে মোট চারটি কপি জমা।
+   - ধাপ ৩: `fact(0)` দেয় 1। তারপর উপর থেকে একটি একটি করে শেষ হয়: 1 × 1 = 1, 2 × 1 = 2, 3 × 2 = **6**।
+
+   একই function-এর অনেক কপি ব্যবহার করার এই কৌশলই **recursion**।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Recursion-এর data structure হলো **stack**; যে শেষে ঢোকে, সে আগে বেরোয় (LIFO)।
+   - থামার শর্ত না থাকলে বা কপি খুব বেশি হলে **stack overflow**।
+   - সাধারণ local variable প্রতি কপিতে **আলাদা**, কিন্তু `static` local variable সব কপিতে **একটাই**।
+   - Recursion-এ code ছোট হয়, tree-র মতো কাজে সুবিধা। Loop-এ memory কম লাগে।
+   - `fact(n)` ডাকলে মোট call = n + 1টি।
 
    </blockquote>
    </details>
@@ -6868,29 +8818,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) 13.** Each call lowers `x` by 1 and adds `x` to `y`, so the result is $3 + 4 + 3 + 2 + 1 = 13$.
+   **সঠিক উত্তর: (D) 13।** প্রতিবার `x`-এর মান `y`-তে যোগ হয় আর `x` 1 কমে। শুরুর 3-এর সাথে 4, 3, 2, 1 যোগ হয়ে 13।
 
-   The function stops (base case) when `x == 0` and returns `y`. Otherwise it calls itself with `x - 1` and `x + y`. Note that `x + y` uses the **current** value of `x` before it is reduced.
+   **আগে বেসিকটা বুঝি**
 
-   **Step-by-step trace:**
+   `fun` একটি **recursive function**, মানে সে নিজেকেই আবার ডাকে। এতে দুটি অংশ:
 
-   | Call | x | y | Next call |
+   - `if (x == 0) return y;` = থামার শর্ত (**base case**)। `x` শূন্য হলে `y`-এর মানটাই উত্তর।
+   - `return fun(x-1, x+y)` = নিজেকে নতুন মান দিয়ে ডাকা। নতুন `x` = পুরোনো `x - 1`, নতুন `y` = পুরোনো `x + y`।
+
+   খেয়াল করুন, `x + y`-তে **পুরোনো** `x` লাগে, কমানো `x` নয়। ভুল সাধারণত এখানেই হয়। (Code-এর শেষ `return`-এ একটি semicolon ছাপা হয়নি, এতে হিসাব বদলায় না।)
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   | ধাপ | Call | x কি 0? | পরের call |
    |---|---|---|---|
-   | `fun(4, 3)` | 4 | 3 | `fun(3, 4 + 3)` = `fun(3, 7)` |
-   | `fun(3, 7)` | 3 | 7 | `fun(2, 3 + 7)` = `fun(2, 10)` |
-   | `fun(2, 10)` | 2 | 10 | `fun(1, 2 + 10)` = `fun(1, 12)` |
-   | `fun(1, 12)` | 1 | 12 | `fun(0, 1 + 12)` = `fun(0, 13)` |
-   | `fun(0, 13)` | 0 | 13 | base case → return **13** |
+   | ১ | `fun(4, 3)` | না | `fun(3, 4 + 3)` = `fun(3, 7)` |
+   | ২ | `fun(3, 7)` | না | `fun(2, 3 + 7)` = `fun(2, 10)` |
+   | ৩ | `fun(2, 10)` | না | `fun(1, 2 + 10)` = `fun(1, 12)` |
+   | ৪ | `fun(1, 12)` | না | `fun(0, 1 + 12)` = `fun(0, 13)` |
+   | ৫ | `fun(0, 13)` | হ্যাঁ | থামে, `y` = **13** ফেরত দেয় |
 
-   The value 13 is passed straight back up through every call.
+   এই 13-ই আগের সব call হয়ে অপরিবর্তিত ফিরে আসে।
 
-   **Why the other options are wrong:**
-   - **A) 9**, **B) 10**, **C) 12** are values you get if you stop one step early (12) or add the numbers wrongly; 10 is only the value of `y` in the third call.
+   **শর্টকাট:** `y`-তে যোগ হয় 4 + 3 + 2 + 1 = 10। তাই উত্তর 3 + 10 = 13।
 
-   **Remember for the exam:**
-   - In general `fun(x, y)` = $y + x(x+1)/2$ (it adds 1 + 2 + … + x to y). Check: $3 + 4 \times 5 / 2 = 3 + 10 = 13$.
-   - This is *tail recursion*: the recursive call is the last thing done, and its result is returned unchanged.
-   - Number of calls for `fun(x, y)` = x + 1 (here 5).
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A) 9 কোনো ধাপেই `y`-এর মান হয় না। কমানো `x` যোগ করলে (3 + 3 + 2 + 1 + 0) এটি আসে।
+   - B) 10 হলো ধাপ ৩-এর `y`, তখনো `x` = 2।
+   - C) 12 হলো ধাপ ৪-এর `y`, অর্থাৎ এক ধাপ আগে থেমে গেলে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - সূত্র: `fun(x, y)` = $y + \frac{x(x+1)}{2}$। এখানে $3 + \frac{4 \times 5}{2} = 13$।
+   - মোট call = x + 1, এখানে 5টি।
+   - Recursive call-টিই শেষ কাজ, তাই এটি **tail recursion**।
+   - `x` ঋণাত্মক হলে কখনো 0-তে পৌঁছাত না, stack overflow হতো।
 
    </blockquote>
    </details>
@@ -6914,24 +8878,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) The answer can vary depending on the initial value of N.** The function stops only when N reaches 0, and since every call adds 1 to N, whether it ever reaches 0 depends on where N starts.
+   **সঠিক উত্তর: (d) The answer can vary depending on the initial value of N।** Function থামে শুধু N = 0 হলে। N কোথা থেকে শুরু হচ্ছে, তার উপর নির্ভর করে সে 0-তে পৌঁছাবে কি না।
 
-   The base case is `N == 0`. Each recursive call uses `N + 1`, so N always moves **up**.
-   - **N = 0**: the first call returns at once → **1 call**.
-   - **N negative**, e.g. N = −3: calls with −3, −2, −1, 0 → **4 calls** (in general |N| + 1), then it stops.
-   - **N positive**, e.g. N = 5: calls with 5, 6, 7, … N moves away from 0 and never meets the base case. The recursion keeps going until the call stack is full and the program crashes with a *stack overflow*.
+   **আগে বেসিকটা বুঝি**
 
-   Since the count is 1 for one value, |N| + 1 for negative values and endless for positive values, no single fixed answer fits all cases.
+   এটি একটি **recursive function**, মানে নিজেকেই ডাকে। দুটি লাইন দেখুন:
 
-   **Why the other options are wrong:**
-   - **a) N** is never right: for N = 0 there is 1 call, not 0; for negative N it is |N| + 1.
-   - **b) 2\*N** has no basis in the code.
-   - **c) Infinite** is true only for positive N, not for N ≤ 0.
+   - `if (N == 0) return;` = থামার শর্ত (**base case**)।
+   - `function(N + 1);` = প্রতিবার N-কে 1 **বাড়িয়ে** আবার ডাকে।
 
-   **Remember for the exam:**
-   - A recursive call must move **toward** the base case; otherwise it is *infinite recursion*.
-   - Infinite recursion ends in **stack overflow** (in practice, not a truly endless run), because each call uses a stack frame.
-   - Infinite loop vs infinite recursion: a loop can run forever; recursion crashes when the stack runs out.
+   সংখ্যারেখায় ভাবুন: প্রতিটি call N-কে এক ঘর **ডানে** নেয়। থামার জায়গা শুধু 0-তে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   তিন রকম শুরু পরীক্ষা করি:
+
+   | শুরুর N | N যেভাবে চলে | মোট call |
+   |---|---|---|
+   | 0 | 0, সাথে সাথে থামে | 1 |
+   | -3 | -3, -2, -1, 0 | 4 |
+   | 5 | 5, 6, 7, 8, ... কখনো 0 নয় | থামে না |
+
+   - ধাপ ১: N = 0 হলে মাত্র 1টি call।
+   - ধাপ ২: N ঋণাত্মক হলে ডানে যেতে যেতে 0-তে পৌঁছায়। -3-এর জন্য 4টি, অর্থাৎ 3 + 1।
+   - ধাপ ৩: N ধনাত্মক হলে 0 পেছনে পড়ে থাকে, আর N আরও দূরে যায়। বাস্তবে memory ফুরিয়ে **stack overflow** হয়ে program বন্ধ হয়ে যায়।
+
+   তিন ক্ষেত্রে তিন রকম উত্তর, তাই **(d)**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - a) N কোনো ক্ষেত্রেই মেলে না। N = 0 হলে 0টি নয়, 1টি call হয়।
+   - b) `2*N`-এর মতো কিছু code-এ নেই, প্রতি call থেকে একটিই নতুন call হয়।
+   - c) Infinite শুধু ধনাত্মক N-এ সত্য। এটিই সবচেয়ে বড় ফাঁদ, কারণ আমরা অভ্যাসে N-কে ধনাত্মক ধরি।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Recursive call-কে base case-এর **দিকে** যেতে হয়, নইলে infinite recursion।
+   - এখানে `N + 1`-এর বদলে `N - 1` থাকলে ধনাত্মক N-এ থামত, call হতো N + 1টি।
+   - প্রতিটি call memory নেয়। তাই infinite recursion একসময় crash করে, কিন্তু infinite loop অনন্তকাল চলতে পারে।
+   - প্রশ্নে variable-এর মান বলা না থাকলে 0, ধনাত্মক আর ঋণাত্মক তিনটিই বসিয়ে দেখুন।
 
    </blockquote>
    </details>
@@ -6948,21 +8933,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Recursion.** An algorithm that calls itself, directly or through another procedure, on a smaller version of the same problem is called recursion.
+   **সঠিক উত্তর: (B) Recursion।** যে algorithm নিজের ভেতরে নিজেকেই আবার ব্যবহার করে, তার কৌশলকে recursion বলে।
 
-   A recursive algorithm breaks a big problem into a smaller problem of the same kind, solves that by calling itself, and stops at a simple *base case*. For example, to find $n!$ it uses $n! = n \times (n-1)!$ and stops at $0! = 1$.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **A) Sub Algorithm** is a separate, smaller algorithm (like a subroutine) called from a main algorithm. It does not have to call itself.
-   - **C) Polish Notation** is a way of writing expressions with the operator first (prefix), e.g. `+ A B`. It is not about self-calls.
-   - **D) Traversal algorithm** visits every node of a structure such as a tree or graph. Traversals are often written with recursion, but the term itself means visiting nodes.
+   **Algorithm** হলো কোনো কাজ করার ধাপে ধাপে নিয়ম। কিছু কাজের ভেতরে একই কাজের ছোট রূপ লুকিয়ে থাকে। যেমন **factorial**: $4! = 4 \times 3 \times 2 \times 1$। এটিকে লেখা যায় $4! = 4 \times 3!$। অর্থাৎ 4-এর factorial বের করতে 3-এর factorial লাগে, যা একই ধরনের কিন্তু ছোট কাজ।
 
-   **Remember for the exam:**
-   - Two rules of recursion: a **base case** that stops it, and each call must move **closer** to the base case.
-   - *Direct* recursion: A calls A. *Indirect* recursion: A calls B, B calls A.
-   - Recursion uses a **stack**; missing base case → stack overflow.
-   - Classic recursive algorithms: factorial, Fibonacci, Tower of Hanoi, binary search, merge sort, quick sort, tree traversal (inorder, preorder, postorder).
-   - Polish notation = prefix; reverse Polish notation = postfix (evaluated with a stack).
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: $4! = 4 \times 3!$, তারপর $3! = 3 \times 2!$, $2! = 2 \times 1!$, $1! = 1 \times 0!$। প্রতিবার algorithm নিজেকেই ডাকছে।
+   - ধাপ ২: $0! = 1$ জানা, তাই এখানে থামে। এটি **base case**।
+   - ধাপ ৩: এবার ফিরে এসে গুণ: 1, 1, 2, 6, **24**।
+
+   নিজেকে ডেকে সমস্যা ছোট করার এই কৌশলই **Recursion**। "Directly" মানে A নিজেই A-কে ডাকে; "indirectly" মানে A ডাকে B-কে, B আবার ডাকে A-কে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A) Sub Algorithm হলো বড় algorithm-এর ভেতরে ব্যবহৃত আলাদা একটি ছোট algorithm। সেটির নিজেকে ডাকার দরকার নেই।
+   - C) Polish Notation হলো expression লেখার একটি নিয়ম, যেখানে operator আগে বসে: `A + B`-কে লেখা হয় `+ A B`।
+   - D) Traversal algorithm কোনো tree বা graph-এর প্রতিটি node একবার করে ঘুরে দেখে। এটি recursion দিয়ে লেখা যায়, কিন্তু নামটি ঘুরে দেখার কাজ বোঝায়, নিজেকে ডাকা নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - দুটি শর্ত: একটি base case থাকবে, আর প্রতি call base case-এর দিকে এগোবে।
+   - Recursion চলে **stack**-এর উপর। Base case না থাকলে stack overflow।
+   - Recursive algorithm-এর উদাহরণ: factorial, Fibonacci, Tower of Hanoi, merge sort, quick sort, binary search, tree traversal।
+   - Polish notation = **prefix** (operator আগে), Reverse Polish notation = **postfix** (operator পরে, `A B +`)।
 
    </blockquote>
    </details>
@@ -6982,31 +8978,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (E) volatile.** `volatile` is a *type qualifier*, not a storage class; C's storage class specifiers are `auto`, `register`, `static` and `extern`.
+   **সঠিক উত্তর: (E) volatile।** বাকি চারটি বলে variable কোথায় ও কতক্ষণ থাকবে। `volatile` তা বলে না, এটি আলাদা দলের শব্দ।
 
-   A *storage class* decides four things about a variable: where it is stored, its default value, its *scope* (where in the code it can be used) and its *lifetime* (how long it lives). `volatile` decides none of these. It only tells the compiler that the variable's value can change at any moment from outside the program (for example, by hardware or another thread), so the compiler must read it from memory every time.
+   **আগে বেসিকটা বুঝি**
 
-   ![Table of C storage classes auto, extern, static and register with their storage place, initial value, scope and lifetime](images/c-programming-storage-classes-overview.webp)
-   *Figure: The four storage classes in C. Source: GeeksforGeeks.*
+   Variable বানালে কয়েকটি প্রশ্ন আসে: এটি memory-র কোথায় থাকবে? কতক্ষণ বাঁচবে (**lifetime**)? Code-এর কোন অংশ থেকে দেখা যাবে (**scope**)? মান না দিলে শুরুতে কী থাকবে? এসবের উত্তর ঠিক করে **storage class**। C-তে পাঠ্যবইয়ের চারটি:
 
-   **Why the other options are wrong:**
-   - **(A) auto** is the default storage class of local variables.
-   - **(B) register** asks the compiler to keep the variable in a CPU register for fast access.
-   - **(C) static** keeps a variable alive for the whole program, but limits its scope.
-   - **(D) extern** declares a global variable that is defined in another file.
-
-   **Remember for the exam:**
-
-   | Storage class | Stored in | Default value | Scope | Lifetime |
+   | Storage class | কোথায় থাকে | শুরুর মান | Scope | Lifetime |
    |---|---|---|---|---|
-   | `auto` | Stack (RAM) | Garbage | Local block | End of block |
-   | `register` | CPU register | Garbage | Local block | End of block |
-   | `static` | Data segment | 0 | Local block (or file) | Whole program |
-   | `extern` | Data segment | 0 | Global (many files) | Whole program |
+   | `auto` | stack | garbage | নিজের block | block শেষ পর্যন্ত |
+   | `register` | CPU register (সম্ভব হলে) | garbage | নিজের block | block শেষ পর্যন্ত |
+   | `static` | data segment | 0 | block বা নিজের file | পুরো program |
+   | `extern` | data segment | 0 | সব file | পুরো program |
 
-   - You cannot take the address (`&`) of a `register` variable.
-   - Type qualifiers: `const`, `volatile`, `restrict`.
-   - Grammar note: the C standard also lists `typedef` (and `_Thread_local` in C11) as storage-class specifiers, but the four above are the ones textbooks teach.
+   Garbage মানে আগে থেকে পড়ে থাকা এলোমেলো মান। Block মানে `{ }`-এর ভেতরের অংশ।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: অপশনগুলোকে table-এর সাথে মেলান। `auto`, `register`, `static`, `extern` চারটিই আছে।
+   - ধাপ ২: `volatile` নেই। এটি একটি **type qualifier**। এটি compiler-কে বলে: "এই মান বাইরে থেকে (যেমন hardware থেকে) হঠাৎ বদলাতে পারে, তাই প্রতিবার memory থেকে নতুন করে পড়ো।"
+   - ধাপ ৩: থাকার জায়গা বা আয়ু নিয়ে সে কিছু বলে না। তাই এটিই storage class নয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) `auto` হলো block-এর ভেতরের variable-এর default storage class, না লিখলেও ধরে নেওয়া হয়।
+   - (B) `register` দ্রুত ব্যবহারের জন্য CPU-র ভেতরে রাখতে অনুরোধ করে।
+   - (C) `static` পুরো program জুড়ে variable বাঁচিয়ে রাখে।
+   - (D) `extern` অন্য জায়গায় বানানো global variable ব্যবহার করতে দেয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Storage class: **a**uto, **r**egister, **s**tatic, **e**xtern। Type qualifier: `const`, `volatile`, `restrict`।
+   - C-তে `register` variable-এর address (`&`) নেওয়া যায় না।
+   - C standard ব্যাকরণের সুবিধার জন্য `typedef`-কেও storage class specifier-এর তালিকায় রাখে। "কোনটি storage class specifier" প্রশ্নে এটি মনে রাখুন।
 
    </blockquote>
    </details>
@@ -7023,33 +9027,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (B) Function parameter.** The C standard says the only storage class you may write in a parameter declaration is `register`. So `static int p` inside a parameter list is an error.
+   **সঠিক উত্তর: (B) Function parameter।** Parameter প্রতি call-এ নতুন করে তৈরি হয়, তাই তাকে `static` করার নিয়ম C-তে নেই।
 
-   A *storage class* tells the compiler where a variable lives, how long it lives (its *lifetime*), and who can see it (its *scope*). A function parameter is created fresh each time the function is called and destroyed when the call returns. `static` means "create once and keep it for the whole program", which does not fit a parameter. So the compiler rejects it. We tested this with clang, and it gives the error `invalid storage class specifier in function declarator`.
+   **আগে বেসিকটা বুঝি**
+
+   - **Function parameter** হলো function-এর bracket-এর ভেতরের variable, যা বাইরে থেকে মান নেয়। `void f(int p)`-তে `p` একটি parameter। Function ডাকলে `p` জন্মায়, শেষ হলে মুছে যায়।
+   - **`static`** একটি storage class। কোথায় লেখা হচ্ছে তার উপর এর কাজ নির্ভর করে:
+
+   | কোথায় | `static` কী করে |
+   |---|---|
+   | Local variable | একবারই তৈরি হয়, call শেষ হলেও মান মনে রাখে |
+   | Global variable | অন্য file থেকে দেখা যায় না |
+   | Function | অন্য file থেকে ডাকা যায় না |
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: `static` local মানে "একবার বানাও, সারাক্ষণ রাখো"।
+   - ধাপ ২: Parameter মানে "প্রতিবার নতুন মান নিয়ে নতুন করে বানাও"। দুটি কথা একে অপরের উল্টো।
+   - ধাপ ৩: C standard-ও বলে, parameter-এ storage class হিসেবে শুধু `register` লেখা যায়। `static` লিখলে compile error।
 
    ```c
-   static int g;              /* OK: global, visible only in this file */
-   static void helper(void);  /* OK: function visible only in this file */
-   void f(static int p);      /* ERROR: static on a parameter */
-   void h(register int p);    /* OK: register is the only allowed one */
+   static int g;               /* চলে: global variable */
+   static void help(void);     /* চলে: function */
+   void f(static int p);       /* ERROR: parameter */
+   void h(register int p);     /* C-তে চলে */
    ```
 
-   **Why the other options are wrong:**
-   - **(A) Global variable** – allowed. `static` on a global gives it *internal linkage*, so only this source file can see it.
-   - **(C) Function name** – allowed. A `static` function can be called only from its own file.
-   - **(D) Local variable** – allowed. A `static` local keeps its value between calls.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam:**
+   - (A) Global variable-এ চলে; variable-টি তখন শুধু ওই file-এর নিজস্ব হয়।
+   - (C) Function name-এ চলে; function-টি শুধু ওই file থেকে ডাকা যায়।
+   - (D) Local variable-এ চলে; এটিই `static`-এর সবচেয়ে পরিচিত ব্যবহার।
 
-   | Where `static` is used | Effect |
-   |---|---|
-   | Local variable | Keeps its value between calls; initialised once; default 0 |
-   | Global variable | Hidden from other files (internal linkage) |
-   | Function | Callable only inside its own file |
-   | Function parameter | Not allowed (only `register` is allowed) |
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - `auto` is also not allowed on a parameter or on a global variable.
-   - `static` and `extern` cannot be used together on the same declaration.
+   - `static` variable-এ মান না দিলে শুরুতে **0** থাকে এবং initialize হয় **একবার**।
+   - Parameter-এ অনুমতি আছে শুধু `register`-এর; `auto`, `static`, `extern` নয়।
+   - Global-এ `static` দিলে **internal linkage** হয়, মানে নামটি শুধু নিজের file-এ চেনা।
+   - ব্যতিক্রম দেখে ঘাবড়াবেন না: `void f(int a[static 5])` C99-এ বৈধ। এখানে `static` storage class নয়, শুধু বলে array-তে অন্তত 5টি element থাকবে।
 
    </blockquote>
    </details>
@@ -7066,34 +9081,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (B) Extern.** An `extern` variable is defined once and can be used in every file of the program, so it has global (program-wide) visibility.
+   **সঠিক উত্তর: (B) Extern।** `extern` দিয়ে এক file-এর variable অন্য সব file থেকেও ব্যবহার করা যায়, তাই এটি পুরো program-এ দৃশ্যমান।
 
-   *Visibility* (also called *scope*) means which parts of the program can use a name. When you write `extern int count;` you are only *declaring* the variable. You are telling the compiler "this variable exists, but it is defined somewhere else, maybe in another file". The real definition (for example `int count = 5;`) is written once. This gives the name *external linkage*: the linker joins every use of `count` in every file to that one variable. An `extern` variable lives until the program ends, and its default value is 0.
+   **আগে বেসিকটা বুঝি**
 
-   ```c
-   /* file1.c */
-   int count = 5;        /* definition */
+   **Visibility** (বা scope) মানে variable-টির নাম কোন কোন জায়গা থেকে চেনা যায়। কোনো নাম চেনা যায় শুধু একটি ঘরে, কোনোটি পুরো বাড়িতে, কোনোটি সারা শহরে। C program-ও অনেকগুলো file মিলে হতে পারে, তাই প্রশ্ন হলো: নামটি অন্য file থেকে চেনা যাবে কি?
 
-   /* file2.c */
-   extern int count;     /* declaration: uses the same count */
-   ```
+   এখানে দুটি শব্দ আলাদা করুন:
 
-   **Why the other options are wrong:**
-   - **(A) Auto** – the default for local variables. It is visible only inside its own block and dies when the block ends.
-   - **(C) Static** – a static local is visible only in its block. A static global is visible only in its own file, so it is *not* program-wide.
-   - **(D) Register** – a local variable kept (if possible) in a CPU register. It is visible only in its block.
+   - **Definition:** variable-টি সত্যিই বানানো, memory নেওয়া। যেমন `int count = 5;`
+   - **Declaration:** শুধু জানানো যে "এটি আছে, হয়তো অন্য কোথাও"। যেমন `extern int count;`
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Storage class | Scope | Lifetime | Default value | Stored in |
-   |---|---|---|---|---|
-   | auto | Block (local) | End of block | Garbage | Stack |
-   | register | Block (local) | End of block | Garbage | CPU register |
-   | static | Block or file | Whole program | 0 | Data segment |
-   | extern | All files (global) | Whole program | 0 | Data segment |
+   ![file1.c-তে int count = 5 definition, file2.c-তে extern int count declaration; দুটিই একই count দেখায়](images/c-programming-extern-two-files-0160.svg)
+   *দুই file থেকে দুটি তীর একই ঘরে যাচ্ছে।*
 
-   - `extern` declares but does not allocate memory; the definition allocates it.
-   - You cannot take the address (`&`) of a `register` variable.
+   - ধাপ ১: `file1.c`-তে `count` বানানো হলো।
+   - ধাপ ২: `file2.c`-তে `extern int count;` লেখায় নতুন variable তৈরি হলো না, শুধু পুরোনোটির কথা জানানো হলো।
+   - ধাপ ৩: program জোড়া লাগানোর সময় **linker** দুটি নামকে একই variable-এ মিলিয়ে দেয়। তাই `count` সব file-এ চেনা, অর্থাৎ **global visibility**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) `auto` variable শুধু নিজের `{ }` block-এ চেনা।
+   - (C) `static` local হলে শুধু block-এ, আর static global হলে শুধু নিজের file-এ চেনা। অন্য file থেকে নয়।
+   - (D) `register` variable-ও শুধু নিজের block-এ চেনা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Storage class | কোথা থেকে দেখা যায় | কতক্ষণ বাঁচে | শুরুর মান |
+   |---|---|---|---|
+   | `auto` | block | block শেষ পর্যন্ত | garbage |
+   | `register` | block | block শেষ পর্যন্ত | garbage |
+   | `static` | block বা একটি file | পুরো program | 0 |
+   | `extern` | সব file | পুরো program | 0 |
+
+   - `extern int x;` নতুন memory নেয় না, definition নেয়।
+   - Visibility আর lifetime এক নয়: static local বাঁচে পুরো program, কিন্তু দেখা যায় শুধু block থেকে।
 
    </blockquote>
    </details>
@@ -7110,38 +9134,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) static.** A `static` local variable is created only once and keeps its last value after the function returns, so the value is still there on the next call.
+   **সঠিক উত্তর: (c) static।** `static` variable function শেষ হলেও মুছে যায় না, তাই পরের call-এ আগের মান পাওয়া যায়।
 
-   A normal local variable (`auto`) is made on the *stack* (a temporary memory area) when the function starts and is thrown away when the function ends. A `static` local variable is different. It is stored in the *data segment*, a memory area that lasts for the whole run of the program. It is initialised only one time, before the program starts. If you do not give it a starting value, C sets it to 0. Its *scope* is still local, so only that function can use it, but its *lifetime* is the whole program.
+   **আগে বেসিকটা বুঝি**
+
+   Function-এর ভেতরে সাধারণ variable বানালে (এটি **auto**) সেটি function শুরু হলে জন্মায়, শেষ হলে মরে যায়। পরের বার ডাকলে আবার একদম নতুন। সাদা board-এ লিখে class শেষে মুছে ফেলার মতো।
+
+   `static` লিখলে variable-টি থাকে **data segment** নামের memory-তে, যা পুরো program চলা পর্যন্ত থাকে। এটি খাতায় লেখার মতো: পরের দিনও লেখা থাকে। শুরুর মানটিও বসে মাত্র **একবার**।
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```c
-   #include <stdio.h>
    void count(void) {
-       static int x = 0;   /* runs only once */
+       static int x = 0;
        x++;
        printf("%d ", x);
    }
-   int main(void) {
-       count(); count(); count();   /* prints: 1 2 3 */
-       return 0;
-   }
    ```
 
-   Without `static`, `x` would be reset to 0 on every call and the output would be `1 1 1`.
+   `main()` থেকে `count()` তিনবার ডাকি:
 
-   **Why the other options are wrong:**
-   - **(a) auto** – the variable is destroyed when the function ends, so its value is lost.
-   - **(b) extern** – it only declares a global variable defined elsewhere; it is not the tool for keeping a local value between calls.
-   - **(d) register** – asks the compiler to keep the variable in a CPU register; it still dies when the function ends.
+   | ধাপ | `static int x = 0` হলে ছাপে | শুধু `int x = 0` হলে ছাপে |
+   |---|---|---|
+   | ১ম call | 0 থেকে বেড়ে 1 | 1 |
+   | ২য় call | আগের 1 থেকে বেড়ে **2** | আবার 0 থেকে, 1 |
+   | ৩য় call | আগের 2 থেকে বেড়ে **3** | আবার 0 থেকে, 1 |
 
-   ![Table of the four C storage classes auto, extern, static and register with their storage place, initial value, scope and lifetime](images/c-programming-storage-classes-overview.webp)
-   *Figure: Storage classes in C. Source: GeeksforGeeks.*
+   `static`-এ output `1 2 3`, `static` ছাড়া `1 1 1`। প্রশ্নের "retain the values between function calls" মানে ঠিক এটাই: দুই call-এর মাঝে মান ধরে রাখা।
 
-   **Remember for the exam:**
-   - `static` local: local scope, whole-program lifetime, default 0, initialised once.
-   - `auto` and `register`: default value is garbage (random).
-   - `static` and `extern` variables live in the data segment; `auto` lives on the stack.
-   - The default storage class of a local variable is `auto`.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) `auto` variable function শেষ হলেই মুছে যায়, উপরের table-এর ডান পাশের মতো।
+   - (b) `extern` নতুন কিছু বানায় না, অন্য জায়গায় বানানো global variable-এর কথা জানায়। Global variable-ও মান রাখে, তবে function-এর নিজের variable-এর মান ধরে রাখার জন্য ঠিক করা storage class হলো `static`।
+   - (d) `register` variable-কে CPU-র ভেতরে রাখতে অনুরোধ করে, কিন্তু function শেষ হলে সেটিও মুছে যায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Static local: **scope** শুধু নিজের function-এ, কিন্তু **lifetime** পুরো program।
+   - মান না দিলে `static`-এ 0 থাকে, `auto`-তে garbage।
+   - `static int x = 0;`-এর 0 বসে একবারই, প্রতি call-এ নয়। Output-এর প্রশ্নে এটাই ফাঁদ।
+   - `auto` থাকে stack-এ, `static` আর global থাকে data segment-এ।
+   - Local variable-এর default storage class `auto`।
 
    </blockquote>
    </details>
@@ -7167,31 +9200,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Terminal.** The drawing is a box with rounded (curved) left and right ends. That rounded shape, an oval or "stadium", is the *terminal* symbol, which marks the start or the end of a flowchart.
+   **সঠিক উত্তর: (c) Terminal।** ছবির দুই পাশ গোল করা। গোল প্রান্তের ঘর দিয়ে flowchart-এর শুরু আর শেষ বোঝানো হয়।
 
-   A *flowchart* is a picture of an algorithm. Each step is drawn with a standard shape, and arrows show the order of the steps. Every flowchart begins with a terminal symbol labelled "Start" and finishes with one labelled "Stop" or "End". The terminal is the only shape with fully rounded ends, and that is what the brackets `( )` in the question's text drawing are trying to show.
+   **আগে বেসিকটা বুঝি**
 
-   ![Oval terminal symbol used to mark start and end in a flowchart](images/c-programming-flowchart-terminal-symbol.png)
-   *Figure: Terminal (start/stop) symbol. Source: GeeksforGeeks.*
+   **Flowchart** হলো কোনো কাজের ধাপগুলো ছবি দিয়ে দেখানো। প্রতি ধরনের কাজের আলাদা আকৃতি আছে, আর তীর বলে কোনটির পর কোনটি। তাই লেখা না পড়েও আকৃতি দেখে বোঝা যায় ধাপটি কী ধরনের।
 
-   **Why the other options are wrong:**
-   - **(a) Document** – a rectangle with a wavy bottom edge.
-   - **(b) Database** – a cylinder (a box with curved top and bottom, like a drum).
-   - **(d) Process** – a plain rectangle with sharp square corners.
+   **Terminal** মানে প্রান্ত, যেমন bus terminal হলো যাত্রার শুরু বা শেষ। Flowchart-এও terminal-এ লেখা থাকে Start, Stop বা End।
 
-   **Remember for the exam:**
+   ![চারটি আকৃতি: গোল প্রান্তের Terminal, চারকোনা Process, নিচে ঢেউ Document, ড্রামের মতো Database](images/c-programming-flowchart-terminal-four-shapes-0162.svg)
+   *সবুজ আকৃতিটির দুই পাশ গোল, প্রশ্নের ছবির মতো।*
 
-   | Shape | Meaning |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নের ছবিটি অক্ষর দিয়ে আঁকা। মাঝের লাইনে দুই পাশে আছে `(` আর `)`।
+   - ধাপ ২: এগুলো দিয়ে বোঝানো হয়েছে, বাম ও ডান পাশ বাঁকা বা গোল।
+   - ধাপ ৩: চার অপশনের মধ্যে দুই পাশ গোল শুধু **Terminal**-এর।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - a. Document-এর নিচের দিক ঢেউখেলানো, যেন ছেঁড়া কাগজ।
+   - b. Database-এর আকৃতি cylinder, অর্থাৎ ড্রামের মতো। এর বাঁকা অংশ উপরে ও নিচে, পাশে নয়।
+   - d. Process সাধারণ চারকোনা ঘর, কোনাগুলো ধারালো।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | আকৃতি | মানে |
    |---|---|
-   | Oval / rounded box | Terminal (Start / End) |
-   | Rectangle | Process (calculation, assignment) |
-   | Parallelogram | Input / Output |
-   | Diamond | Decision (yes/no) |
-   | Small circle | On-page connector |
-   | Pentagon (home-plate shape) | Off-page connector |
-   | Arrow | Flow line (direction of control) |
-   | Wavy-bottom rectangle | Document |
-   | Cylinder | Database / stored data |
+   | Oval / গোল প্রান্তের ঘর | Terminal (Start / End) |
+   | Rectangle | Process (হিসাব, মান বসানো) |
+   | Parallelogram (হেলানো চারকোনা) | Input / Output |
+   | Diamond | Decision (Yes / No) |
+   | ছোট circle | একই পৃষ্ঠার connector |
+   | Pentagon (পাঁচকোনা) | অন্য পৃষ্ঠার connector |
+   | তীর | কোন দিকে এগোবে |
 
    </blockquote>
    </details>
@@ -7208,32 +9250,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Decision.** A diamond shows a point where a question is asked and the flow splits into two paths, usually "Yes" and "No" (or "True" and "False").
+   **সঠিক উত্তর: (b) Decision।** Diamond-এর ভেতরে একটি প্রশ্ন থাকে, আর উত্তর অনুযায়ী পথ দুই ভাগ হয়।
 
-   In a flowchart, each kind of step has its own shape. The diamond holds a condition, for example `x > 0?`. One arrow leaves the diamond for the "Yes" answer and another for the "No" answer. This is how a flowchart shows `if-else` statements and loops: a loop is just a decision whose one path goes back to an earlier step.
+   **আগে বেসিকটা বুঝি**
 
-   ![Diamond-shaped decision symbol in a flowchart](images/c-programming-flowchart-decision-symbol.png)
-   *Figure: Decision symbol. Source: GeeksforGeeks.*
+   **Flowchart** হলো কাজের ধাপ ছবিতে দেখানো। এক এক আকৃতি এক এক ধরনের কাজ বোঝায়। বেশির ভাগ ধাপে একটি কাজ করে পরেরটিতে চলে যাওয়া হয়। কিন্তু কখনো থেমে ভাবতে হয়: "বৃষ্টি হচ্ছে? হ্যাঁ হলে ছাতা নাও, না হলে এমনি বেরোও।" এই সিদ্ধান্ত নেওয়ার জায়গাটিই **Decision**।
 
-   **Why the other options are wrong:**
-   - **(a) Start/End** – drawn as an oval (the terminal symbol).
-   - **(c) Processing** – drawn as a rectangle.
-   - **(d) Input/Output** – drawn as a parallelogram.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
+   একটি সংখ্যা 0-এর চেয়ে বড় কি না, সেটা দেখার flowchart:
 
-   | Shape | Meaning |
-   |---|---|
-   | Oval | Start / End (terminal) |
-   | Rectangle | Process |
-   | Parallelogram | Input / Output |
-   | Diamond | Decision |
-   | Circle | On-page connector |
-   | Pentagon | Off-page connector |
-   | Arrow | Flow of control |
+   ![Diamond-এর ভেতরে x > 0 ?; Yes গেলে positive ছাপাও, No গেলে not positive ছাপাও](images/c-programming-flowchart-diamond-yes-no-0163.svg)
+   *Diamond-এ ঢোকে একটি তীর, বেরোয় দুটি।*
 
-   - A decision diamond has one entry and (normally) two exits.
-   - Loops (`for`, `while`) in a flowchart are drawn with a decision diamond and an arrow going back.
+   - ধাপ ১: Diamond-এর ভেতরে শর্ত `x > 0 ?`।
+   - ধাপ ২: `x` = 5 হলে উত্তর Yes, বাম পথে যায়। `x` = -2 হলে No, ডান পথে যায়।
+   - ধাপ ৩: শর্ত দেখে পথ বাছা মানে সিদ্ধান্ত নেওয়া, তাই diamond = **Decision**। C-র `if-else` আঁকতে এটিই লাগে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Start/End আঁকা হয় oval বা গোল প্রান্তের ঘর দিয়ে (Terminal)।
+   - (c) Processing আঁকা হয় rectangle দিয়ে, যেমন `sum = a + b`।
+   - (d) Input/Output আঁকা হয় parallelogram (হেলানো চারকোনা) দিয়ে, যেমন "Read x"।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Oval = Start/End, rectangle = process, parallelogram = input/output, diamond = decision, circle = connector।
+   - Diamond থেকে সাধারণত **দুটি** পথ বের হয়: Yes/No বা True/False।
+   - Loop-ও diamond দিয়ে আঁকা হয়। একটি পথ ঘুরে আগের ধাপে ফেরে, অন্যটি loop থেকে বেরিয়ে যায়।
+   - সহজ সূত্র: ঘর থেকে একটি পথ বেরোলে সেটি কাজ, দুটি পথ বেরোলে সেটি সিদ্ধান্ত।
 
    </blockquote>
    </details>

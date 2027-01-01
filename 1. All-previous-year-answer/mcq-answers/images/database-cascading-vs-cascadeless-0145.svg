@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="330" viewBox="0 0 860 330" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="860" height="330" fill="#fff"/>
+
+<text x="215" y="30" font-size="17" fill="#b91c1c" text-anchor="middle" font-weight="bold">Cascading rollback</text>
+<text x="645" y="30" font-size="17" fill="#15803d" text-anchor="middle" font-weight="bold">Cascadeless</text>
+<line x1="430" y1="15" x2="430" y2="315" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="30" y="50" width="370" height="40" rx="8" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+<text x="215.0" y="76.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">T1: write(A), commit হয়নি</text>
+<line x1="215" y1="90" x2="215.0" y2="108.0" stroke="#475569" stroke-width="2.5"/><path d="M215 118 L209.0 108.0 L221.0 108.0 z" fill="#475569"/>
+<rect x="30" y="118" width="370" height="40" rx="8" fill="#fee2e2" stroke="#475569" stroke-width="1.5"/>
+<text x="215.0" y="144.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">T2: ওই A পড়ল (dirty read)</text>
+<line x1="215" y1="158" x2="215.0" y2="176.0" stroke="#475569" stroke-width="2.5"/><path d="M215 186 L209.0 176.0 L221.0 176.0 z" fill="#475569"/>
+<rect x="30" y="186" width="370" height="40" rx="8" fill="#fee2e2" stroke="#475569" stroke-width="1.5"/>
+<text x="215.0" y="212.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">T1 fail করল, rollback</text>
+<line x1="215" y1="226" x2="215.0" y2="244.0" stroke="#b91c1c" stroke-width="2.5"/><path d="M215 254 L209.0 244.0 L221.0 244.0 z" fill="#b91c1c"/>
+<rect x="30" y="254" width="370" height="50" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="3"/>
+<text x="215.0" y="285.0" font-size="17" fill="#b91c1c" text-anchor="middle" font-weight="bold">T2-কেও rollback করতে হলো</text>
+<rect x="460" y="50" width="370" height="40" rx="8" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+<text x="645.0" y="76.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">T1: write(A), commit হয়নি</text>
+<line x1="645" y1="90" x2="645.0" y2="108.0" stroke="#475569" stroke-width="2.5"/><path d="M645 118 L639.0 108.0 L651.0 108.0 z" fill="#475569"/>
+<rect x="460" y="118" width="370" height="40" rx="8" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="645.0" y="144.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">T2: অপেক্ষা করে</text>
+<line x1="645" y1="158" x2="645.0" y2="176.0" stroke="#475569" stroke-width="2.5"/><path d="M645 186 L639.0 176.0 L651.0 176.0 z" fill="#475569"/>
+<rect x="460" y="186" width="370" height="40" rx="8" fill="#dcfce7" stroke="#475569" stroke-width="1.5"/>
+<text x="645.0" y="212.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">T1: commit</text>
+<line x1="645" y1="226" x2="645.0" y2="244.0" stroke="#15803d" stroke-width="2.5"/><path d="M645 254 L639.0 244.0 L651.0 244.0 z" fill="#15803d"/>
+<rect x="460" y="254" width="370" height="50" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+<text x="645.0" y="285.0" font-size="17" fill="#15803d" text-anchor="middle" font-weight="bold">T2: এবার A পড়ে, ঝুঁকি নেই</text>
+</svg>

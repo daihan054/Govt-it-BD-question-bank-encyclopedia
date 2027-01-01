@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="250" viewBox="0 0 800 250" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="800" height="250" fill="#ffffff"/>
+<text x="180" y="42" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">front</text>
+<text x="620" y="42" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">rear</text>
+<rect x="210" y="85" width="89" height="64" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+<text x="254.5" y="125.4" font-size="24" fill="#1c2434" text-anchor="middle" font-weight="bold">A</text>
+<rect x="307" y="85" width="89" height="64" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+<text x="351.5" y="125.4" font-size="24" fill="#1c2434" text-anchor="middle" font-weight="bold">B</text>
+<rect x="404" y="85" width="89" height="64" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+<text x="448.5" y="125.4" font-size="24" fill="#1c2434" text-anchor="middle" font-weight="bold">C</text>
+<rect x="501" y="85" width="89" height="64" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+<text x="545.5" y="125.4" font-size="24" fill="#1c2434" text-anchor="middle" font-weight="bold">D</text>
+<path d="M80 102L200 102" fill="none" stroke="#15803d" stroke-width="2.5"/>
+<polygon points="203.0,102.0 190.3,96.7 190.3,107.3" fill="#15803d"/>
+<path d="M200 134L80 134" fill="none" stroke="#b91c1c" stroke-width="2.5"/>
+<polygon points="77.0,134.0 89.7,139.3 89.7,128.7" fill="#b91c1c"/>
+<path d="M720 102L602 102" fill="none" stroke="#15803d" stroke-width="2.5"/>
+<polygon points="599.0,102.0 611.7,107.3 611.7,96.7" fill="#15803d"/>
+<path d="M602 134L720 134" fill="none" stroke="#b91c1c" stroke-width="2.5"/>
+<polygon points="723.0,134.0 710.3,128.7 710.3,139.3" fill="#b91c1c"/>
+<text x="120" y="85" font-size="19" fill="#15803d" text-anchor="middle" font-weight="bold">insert</text>
+<text x="120" y="165" font-size="19" fill="#b91c1c" text-anchor="middle" font-weight="bold">delete</text>
+<text x="690" y="85" font-size="19" fill="#15803d" text-anchor="middle" font-weight="bold">insert</text>
+<text x="690" y="165" font-size="19" fill="#b91c1c" text-anchor="middle" font-weight="bold">delete</text>
+<text x="400" y="222" font-size="19" fill="#1c2434" text-anchor="middle">দুই মাথাতেই ঢোকানো যায়, দুই মাথা থেকেই বের করা যায়</text>
+</svg>

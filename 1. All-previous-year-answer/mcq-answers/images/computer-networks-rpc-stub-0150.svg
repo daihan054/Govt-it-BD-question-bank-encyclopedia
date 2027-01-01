@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="18">
+<rect width="800" height="340" fill="#ffffff"/>
+<rect x="15" y="15" width="300" height="300" rx="10" fill="#f5f5f5" stroke="#757575" stroke-width="2"/>
+<text x="165" y="44" text-anchor="middle" font-weight="bold">Client computer</text>
+<rect x="485" y="15" width="300" height="300" rx="10" fill="#f5f5f5" stroke="#757575" stroke-width="2"/>
+<text x="635" y="44" text-anchor="middle" font-weight="bold">Server computer</text>
+<rect x="50" y="65" width="230" height="60" rx="6" fill="#bbdefb" stroke="#1565c0" stroke-width="2"/>
+<text x="165" y="101" text-anchor="middle">Client: add(2, 3)</text>
+<rect x="50" y="205" width="230" height="70" rx="6" fill="#a5d6a7" stroke="#2e7d32" stroke-width="4"/>
+<text x="165" y="247" text-anchor="middle" font-weight="bold">Client stub</text>
+<rect x="520" y="205" width="230" height="70" rx="6" fill="#ffe0b2" stroke="#e65100" stroke-width="2"/>
+<text x="635" y="247" text-anchor="middle">Server stub</text>
+<rect x="520" y="65" width="230" height="60" rx="6" fill="#bbdefb" stroke="#1565c0" stroke-width="2"/>
+<text x="635" y="101" text-anchor="middle">আসল add() চলে</text>
+<line x1="165" y1="125" x2="165" y2="190" stroke="#333333" stroke-width="3"/>
+<polygon points="165,203 157,187 173,187" fill="#333333"/>
+<text x="185" y="172">1. ডাক</text>
+<line x1="280" y1="240" x2="502" y2="240" stroke="#c62828" stroke-width="4"/>
+<polygon points="518,240 500,231 500,249" fill="#c62828"/>
+<text x="400" y="200" text-anchor="middle" fill="#c62828">2. message</text>
+<text x="400" y="225" text-anchor="middle" fill="#c62828">(network)</text>
+<line x1="635" y1="205" x2="635" y2="140" stroke="#333333" stroke-width="3"/>
+<polygon points="635,127 627,143 643,143" fill="#333333"/>
+<text x="655" y="172">3. ডাক</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="760" height="360" fill="#ffffff"/>
+<rect x="60" y="85" width="400" height="265" rx="14" fill="#f0f9ff" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="7 6"/>
+<path d="M480 45L300 125" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M480 45L630 125" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M300 125L200 215" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M300 125L400 215" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M630 125L560 215" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M200 215L120 305" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M200 215L280 305" fill="none" stroke="#475569" stroke-width="2.5"/>
+<circle cx="480" cy="45" r="26" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/><text x="480" y="52" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">60</text>
+<circle cx="300" cy="125" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="300" y="132" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">25</text>
+<circle cx="630" cy="125" r="26" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/><text x="630" y="132" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">72</text>
+<circle cx="200" cy="215" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="200" y="222" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">15</text>
+<circle cx="400" cy="215" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="400" y="222" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">30</text>
+<circle cx="560" cy="215" r="26" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/><text x="560" y="222" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">68</text>
+<circle cx="120" cy="305" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="120" y="312" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">13</text>
+<circle cx="280" cy="305" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="280" y="312" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">18</text>
+<text x="75" y="115" font-size="18" fill="#1d4ed8" text-anchor="start" font-weight="bold">left subtree: 5টি</text>
+</svg>

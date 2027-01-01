@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="360" viewBox="0 0 780 360" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="780" height="360" fill="#ffffff"/>
+<path d="M60,300 C130,290 160,150 230,150 C300,150 320,250 380,250 C450,250 480,75 560,75 C640,75 660,290 740,300 Z" fill="#f1f5f9" stroke="#475569" stroke-width="4"/>
+<path d="M60,300 V40" stroke="#475569" stroke-width="2"/><path d="M60,30 l-6,14 h12 z" fill="#475569"/>
+<circle cx="230" cy="138" r="12" fill="#dc2626"/><circle cx="560" cy="63" r="12" fill="#16a34a"/>
+<path d="M90,262 L158,166" stroke="#2563eb" stroke-width="4" stroke-dasharray="9 6"/><path d="M166,154 l-3,18 l-12,-9 z" fill="#2563eb"/>
+<g font-size="18" text-anchor="middle" fill="#111827"><text x="230" y="92" font-weight="bold" fill="#b91c1c">এখানে আটকে গেছে</text><text x="230" y="114">local maximum</text><text x="560" y="26" font-weight="bold" fill="#166534">সবচেয়ে উঁচু চূড়া</text><text x="560" y="47">global maximum</text>
+<text x="230" y="190">উচ্চতা 6</text><text x="560" y="130">উচ্চতা 9</text><text x="110" y="330">শুরু</text><text x="420" y="330">নানা সমাধান (state)</text></g>
+<text x="76" y="44" font-size="17" fill="#111827">উচ্চতা = কত ভালো</text></svg>

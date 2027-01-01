@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="330" viewBox="0 0 800 330" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="800" height="330" fill="#fff"/>
+<text x="200" y="30" font-size="18" fill="#0f172a" text-anchor="middle" font-weight="bold">Speedup: কাজ একই</text>
+<text x="600" y="30" font-size="18" fill="#0f172a" text-anchor="middle" font-weight="bold">Scaleup: কাজও বড়</text>
+<line x1="400" y1="15" x2="400" y2="315" stroke="#cbd5e1" stroke-width="2"/>
+<text x="30" y="72" font-size="16" fill="#0f172a" text-anchor="start">1 processor, 100 GB</text>
+<rect x="30" y="82" width="240" height="38" rx="4" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="150.0" y="107.0" font-size="16" fill="#0f172a" text-anchor="middle">60 s</text>
+<text x="30" y="162" font-size="16" fill="#0f172a" text-anchor="start">2 processor, 100 GB</text>
+<rect x="30" y="172" width="120" height="38" rx="4" fill="#bbf7d0" stroke="#15803d" stroke-width="1.5"/>
+<text x="90.0" y="197.0" font-size="16" fill="#0f172a" text-anchor="middle">30 s</text>
+<rect x="30" y="214" width="120" height="38" rx="4" fill="#bbf7d0" stroke="#15803d" stroke-width="1.5"/>
+<text x="90.0" y="239.0" font-size="16" fill="#0f172a" text-anchor="middle">30 s</text>
+<text x="200" y="296" font-size="17" fill="#15803d" text-anchor="middle" font-weight="bold">সময় অর্ধেক হলো</text>
+<text x="430" y="72" font-size="16" fill="#0f172a" text-anchor="start">1 processor, 100 GB</text>
+<rect x="430" y="82" width="240" height="38" rx="4" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="550.0" y="107.0" font-size="16" fill="#0f172a" text-anchor="middle">60 s</text>
+<text x="430" y="162" font-size="16" fill="#0f172a" text-anchor="start">2 processor, 200 GB</text>
+<rect x="430" y="172" width="240" height="38" rx="4" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="550.0" y="197.0" font-size="16" fill="#0f172a" text-anchor="middle">60 s</text>
+<rect x="430" y="214" width="240" height="38" rx="4" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="550.0" y="239.0" font-size="16" fill="#0f172a" text-anchor="middle">60 s</text>
+<text x="600" y="296" font-size="17" fill="#92400e" text-anchor="middle" font-weight="bold">সময় একই রইল</text>
+</svg>

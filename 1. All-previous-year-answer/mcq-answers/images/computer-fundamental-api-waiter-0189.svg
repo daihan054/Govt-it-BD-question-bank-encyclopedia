@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="260" viewBox="0 0 820 260" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="820" height="260" fill="#ffffff"/>
+<g stroke-width="3">
+<rect x="20" y="60" width="180" height="110" rx="12" fill="#dbeafe" stroke="#1d4ed8"/>
+<rect x="320" y="60" width="180" height="110" rx="12" fill="#dcfce7" stroke="#15803d"/>
+<rect x="620" y="60" width="180" height="110" rx="12" fill="#fef3c7" stroke="#b45309"/>
+</g>
+<g font-size="22" font-weight="bold" text-anchor="middle" fill="#1c2434">
+<text x="110" y="122">Weather app</text>
+<text x="410" y="122">API</text>
+<text x="710" y="122">Server</text>
+</g>
+<g stroke="#1d4ed8" stroke-width="3" fill="#1d4ed8">
+<line x1="205" y1="95" x2="300" y2="95"/><path d="M300 87 L315 95 L300 103 Z"/>
+<line x1="505" y1="95" x2="600" y2="95"/><path d="M600 87 L615 95 L600 103 Z"/>
+</g>
+<g stroke="#b45309" stroke-width="3" fill="#b45309">
+<line x1="220" y1="140" x2="315" y2="140"/><path d="M220 132 L205 140 L220 148 Z"/>
+<line x1="520" y1="140" x2="615" y2="140"/><path d="M520 132 L505 140 L520 148 Z"/>
+</g>
+<g font-size="18" text-anchor="middle">
+<text x="260" y="82" fill="#1d4ed8">request</text>
+<text x="560" y="82" fill="#1d4ed8">request</text>
+<text x="260" y="166" fill="#b45309">response</text>
+<text x="560" y="166" fill="#b45309">response</text>
+</g>
+<g font-size="20" text-anchor="middle" fill="#475569">
+<text x="110" y="212">= ক্রেতা</text>
+<text x="410" y="212">= waiter</text>
+<text x="710" y="212">= রান্নাঘর</text>
+</g>
+</svg>

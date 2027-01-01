@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="330" viewBox="0 0 860 330" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="860" height="330" fill="#ffffff"/>
+<line x1="230.0" y1="55.0" x2="125.0" y2="140.0" stroke="#64748b" stroke-width="2.5"/>
+<line x1="230.0" y1="55.0" x2="335.0" y2="140.0" stroke="#64748b" stroke-width="2.5"/>
+<line x1="125.0" y1="140.0" x2="70.0" y2="230.0" stroke="#64748b" stroke-width="2.5"/>
+<line x1="125.0" y1="140.0" x2="180.0" y2="230.0" stroke="#64748b" stroke-width="2.5"/>
+<circle cx="230" cy="55" r="27" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/>
+<text x="230" y="62" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">90</text>
+<circle cx="125" cy="140" r="27" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/>
+<text x="125" y="147" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">70</text>
+<circle cx="335" cy="140" r="27" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/>
+<text x="335" y="147" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">60</text>
+<circle cx="70" cy="230" r="27" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/>
+<text x="70" y="237" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">20</text>
+<circle cx="180" cy="230" r="27" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/>
+<text x="180" y="237" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">50</text>
+<text x="230" y="300" font-size="19" fill="#1c2434" text-anchor="middle" font-weight="bold">যেমন ভাবি: tree</text>
+<rect x="470" y="120" width="72" height="56" rx="0" fill="#dcfce7" stroke="#1c2434" stroke-width="2"/>
+<text x="506" y="156" font-size="22" fill="#1c2434" text-anchor="middle" font-weight="bold">90</text>
+<text x="506" y="204" font-size="17" fill="#64748b" text-anchor="middle">[0]</text>
+<rect x="542" y="120" width="72" height="56" rx="0" fill="#eff6ff" stroke="#1c2434" stroke-width="2"/>
+<text x="578" y="156" font-size="22" fill="#1c2434" text-anchor="middle" font-weight="bold">70</text>
+<text x="578" y="204" font-size="17" fill="#64748b" text-anchor="middle">[1]</text>
+<rect x="614" y="120" width="72" height="56" rx="0" fill="#eff6ff" stroke="#1c2434" stroke-width="2"/>
+<text x="650" y="156" font-size="22" fill="#1c2434" text-anchor="middle" font-weight="bold">60</text>
+<text x="650" y="204" font-size="17" fill="#64748b" text-anchor="middle">[2]</text>
+<rect x="686" y="120" width="72" height="56" rx="0" fill="#eff6ff" stroke="#1c2434" stroke-width="2"/>
+<text x="722" y="156" font-size="22" fill="#1c2434" text-anchor="middle" font-weight="bold">20</text>
+<text x="722" y="204" font-size="17" fill="#64748b" text-anchor="middle">[3]</text>
+<rect x="758" y="120" width="72" height="56" rx="0" fill="#eff6ff" stroke="#1c2434" stroke-width="2"/>
+<text x="794" y="156" font-size="22" fill="#1c2434" text-anchor="middle" font-weight="bold">50</text>
+<text x="794" y="204" font-size="17" fill="#64748b" text-anchor="middle">[4]</text>
+<text x="650" y="90" font-size="19" fill="#1c2434" text-anchor="middle" font-weight="bold">আসলে memory-তে: সেই একই array</text>
+<text x="650" y="262" font-size="20" fill="#15803d" text-anchor="middle" font-weight="bold">আলাদা array লাগে না</text>
+<text x="506" y="232" font-size="18" fill="#15803d" text-anchor="middle" font-weight="bold">max</text>
+</svg>

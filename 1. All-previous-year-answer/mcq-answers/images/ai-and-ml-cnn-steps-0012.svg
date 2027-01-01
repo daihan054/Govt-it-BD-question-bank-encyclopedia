@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="240" viewBox="0 0 860 240" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="860" height="240" fill="#ffffff"/>
+<g stroke-width="2"><rect x="20" y="60" width="110" height="110" fill="#fef3c7" stroke="#d97706"/>
+<path d="M50,85 l8,18 h34 l8,-18 v38 a25,25 0 0 1 -50,0 z" fill="#fbbf24" stroke="#92400e"/><circle cx="65" cy="118" r="3" fill="#111827"/><circle cx="85" cy="118" r="3" fill="#111827"/>
+<g fill="#dbeafe" stroke="#2563eb"><rect x="195" y="60" width="90" height="90"/><rect x="207" y="70" width="90" height="90"/><rect x="219" y="80" width="90" height="90"/></g>
+<g fill="#ede9fe" stroke="#7c3aed"><rect x="380" y="85" width="50" height="50"/><rect x="390" y="93" width="50" height="50"/><rect x="400" y="101" width="50" height="50"/></g>
+<g stroke="#94a3b8" stroke-width="1.5"><path d="M560,75 L620,95 M560,75 L620,135 M560,115 L620,95 M560,115 L620,135 M560,155 L620,95 M560,155 L620,135"/></g>
+<g fill="#fce7f3" stroke="#db2777"><circle cx="560" cy="75" r="13"/><circle cx="560" cy="115" r="13"/><circle cx="560" cy="155" r="13"/><circle cx="620" cy="95" r="13"/><circle cx="620" cy="135" r="13"/></g>
+<rect x="725" y="85" width="115" height="60" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="4"/></g>
+<g fill="#475569"><path d="M140,111 h32 v-8 l16,12 l-16,12 v-8 h-32 z"/><path d="M320,111 h32 v-8 l16,12 l-16,12 v-8 h-32 z"/><path d="M465,111 h50 v-8 l16,12 l-16,12 v-8 h-50 z"/><path d="M650,111 h46 v-8 l16,12 l-16,12 v-8 h-46 z"/></g>
+<g font-size="17" text-anchor="middle" fill="#111827"><text x="75" y="205">Input ছবি</text><text x="252" y="205">Convolution</text><text x="415" y="205">Pooling</text><text x="590" y="205">Fully connected</text><text x="782" y="122" font-size="20" font-weight="bold">cat</text><text x="782" y="205">Output</text></g>
+<text x="333" y="35" font-size="17" text-anchor="middle" fill="#1d4ed8">এই অংশ অনেকবার পরপর বসে</text><path d="M195,45 H470" stroke="#1d4ed8" stroke-width="2"/></svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="760" height="330" fill="#ffffff"/>
+<text x="180" y="32" font-size="20" font-weight="bold" fill="#475569" text-anchor="middle">Passive matrix</text>
+<text x="570" y="32" font-size="20" font-weight="bold" fill="#166534" text-anchor="middle">Active matrix (TFT)</text>
+<g stroke="#94a3b8" stroke-width="3"><path d="M90 55v210M180 55v210M270 55v210M40 90h280M40 160h280M40 230h280"/><path d="M465 55v210M555 55v210M645 55v210M420 90h290M420 160h290M420 230h290"/></g>
+<g fill="#e2e8f0" stroke="#64748b" stroke-width="2"><rect x="96" y="96" width="42" height="42"/><rect x="186" y="96" width="42" height="42"/><rect x="276" y="96" width="42" height="42"/><rect x="96" y="166" width="42" height="42"/><rect x="186" y="166" width="42" height="42"/><rect x="276" y="166" width="42" height="42"/></g>
+<g fill="#dcfce7" stroke="#16a34a" stroke-width="2"><rect x="471" y="96" width="52" height="48"/><rect x="561" y="96" width="52" height="48"/><rect x="651" y="96" width="52" height="48"/><rect x="471" y="166" width="52" height="48"/><rect x="561" y="166" width="52" height="48"/><rect x="651" y="166" width="52" height="48"/></g>
+<g fill="#ea580c"><circle cx="482" cy="107" r="8"/><circle cx="572" cy="107" r="8"/><circle cx="662" cy="107" r="8"/><circle cx="482" cy="177" r="8"/><circle cx="572" cy="177" r="8"/><circle cx="662" cy="177" r="8"/></g>
+<text x="180" y="300" font-size="17" fill="#475569" text-anchor="middle">pixel-এ শুধু তার, switch নেই</text>
+<circle cx="433" cy="294" r="8" fill="#ea580c"/><text x="450" y="300" font-size="17" fill="#111827">= প্রতিটি pixel-এর transistor</text>
+</svg>

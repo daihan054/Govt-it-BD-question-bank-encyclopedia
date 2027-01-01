@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="300" viewBox="0 0 820 300" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="820" height="300" fill="#fff"/>
+<rect x="20" y="40" width="110" height="50" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="75.0" y="71.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">E1</text>
+<path d="M195 65 L270 33 L345 65 L270 97 Z" fill="#ede9fe" stroke="#475569" stroke-width="1.5"/>
+<text x="270" y="71" font-size="16" fill="#0f172a" text-anchor="middle">R1  1:N</text>
+<rect x="420" y="40" width="110" height="50" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="475.0" y="71.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">E2</text>
+<line x1="130" y1="65" x2="195" y2="65" stroke="#475569" stroke-width="2"/>
+<line x1="345" y1="65" x2="420" y2="65" stroke="#475569" stroke-width="2"/>
+<path d="M195 140 L270 108 L345 140 L270 172 Z" fill="#dcfce7" stroke="#475569" stroke-width="1.5"/>
+<text x="270" y="146" font-size="16" fill="#0f172a" text-anchor="middle">R2  M:N</text>
+<line x1="75" y1="90" x2="75" y2="140" stroke="#475569" stroke-width="2"/>
+<line x1="75" y1="140" x2="195" y2="140" stroke="#475569" stroke-width="2"/>
+<line x1="345" y1="140" x2="475" y2="140" stroke="#475569" stroke-width="2"/>
+<line x1="475" y1="140" x2="475" y2="90" stroke="#475569" stroke-width="2"/>
+<text x="150" y="40" font-size="16" fill="#0f172a" text-anchor="middle">1</text>
+<text x="400" y="40" font-size="16" fill="#0f172a" text-anchor="middle">N</text>
+<text x="150" y="130" font-size="16" fill="#0f172a" text-anchor="middle">M</text>
+<text x="400" y="130" font-size="16" fill="#0f172a" text-anchor="middle">N</text>
+<text x="590" y="70" font-size="17" fill="#0f172a" text-anchor="start" font-weight="bold">Table হয়:</text>
+<text x="590" y="100" font-size="17" fill="#15803d" text-anchor="start" font-weight="bold">E1, E2, R2 = 3টি</text>
+<rect x="20" y="210" width="180" height="50" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="110.0" y="241.0" font-size="16" fill="#0f172a" text-anchor="middle">E1 (e1_id, ...)</text>
+<rect x="230" y="210" width="260" height="50" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="360.0" y="241.0" font-size="16" fill="#0f172a" text-anchor="middle">E2 (e2_id, ..., e1_id)</text>
+<rect x="520" y="210" width="260" height="50" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/>
+<text x="650.0" y="241.0" font-size="16" fill="#0f172a" text-anchor="middle">R2 (e1_id, e2_id)</text>
+<text x="360" y="284" font-size="16" fill="#1d4ed8" text-anchor="middle">e1_id = R1-এর foreign key</text>
+<text x="650" y="284" font-size="16" fill="#15803d" text-anchor="middle">R2-এর নিজের table</text>
+</svg>

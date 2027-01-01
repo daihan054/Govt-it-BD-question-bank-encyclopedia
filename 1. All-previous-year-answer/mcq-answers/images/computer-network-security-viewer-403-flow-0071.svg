@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="300" viewBox="0 0 860 300" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 z" fill="#334155"/></marker></defs>
+<rect width="860" height="300" fill="#ffffff"/>
+<rect x="20" y="40" width="150" height="70" rx="8" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="95.0" y="69.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">User</text>
+<text x="95.0" y="93.0" font-size="17" fill="#0f172a" text-anchor="middle">role: viewer</text>
+<rect x="250" y="40" width="220" height="70" rx="8" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="360.0" y="69.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Authentication</text>
+<text x="360.0" y="93.0" font-size="17" fill="#0f172a" text-anchor="middle">আপনি কে?</text>
+<rect x="560" y="40" width="270" height="70" rx="8" fill="#ede9fe" stroke="#475569" stroke-width="1.5"/>
+<text x="695.0" y="69.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">Authorization</text>
+<text x="695.0" y="93.0" font-size="16" fill="#0f172a" text-anchor="middle">admin page-এ অনুমতি আছে?</text>
+<line x1="172" y1="75" x2="244" y2="75" stroke="#334155" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="472" y1="75" x2="554" y2="75" stroke="#334155" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="512" y="65" font-size="16" fill="#15803d" text-anchor="middle" font-weight="bold">পাস</text>
+<line x1="360" y1="112" x2="360" y2="194" stroke="#334155" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="372" y="158" font-size="16" fill="#0f172a" text-anchor="start">ব্যর্থ হলে</text>
+<rect x="250" y="200" width="220" height="60" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.5"/>
+<text x="360.0" y="236.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">401 Unauthorized</text>
+<line x1="695" y1="112" x2="695" y2="194" stroke="#334155" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="707" y="158" font-size="16" fill="#b91c1c" text-anchor="start" font-weight="bold">viewer: না</text>
+<rect x="560" y="200" width="270" height="60" rx="8" fill="#fecaca" stroke="#475569" stroke-width="1.5"/>
+<text x="695.0" y="236.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">403 Forbidden</text>
+</svg>

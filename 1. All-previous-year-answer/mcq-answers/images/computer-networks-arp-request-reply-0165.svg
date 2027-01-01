@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="380" viewBox="0 0 800 380" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="17">
+<rect width="800" height="380" fill="#ffffff"/>
+<text x="20" y="30" font-weight="bold" fill="#e65100">ধাপ ১: Request, সবার কাছে (broadcast)</text>
+<rect x="20" y="80" width="170" height="60" rx="6" fill="#bbdefb" stroke="#1565c0" stroke-width="2"/>
+<text x="105" y="116" text-anchor="middle">PC A: .10</text>
+<text x="380" y="72" text-anchor="middle" fill="#e65100">"192.168.1.20 কার?"</text>
+<line x1="190" y1="110" x2="562" y2="70" stroke="#e65100" stroke-width="3"/>
+<line x1="190" y1="110" x2="562" y2="145" stroke="#e65100" stroke-width="3"/>
+<polygon points="578,68 561,61 563,79" fill="#e65100"/>
+<polygon points="578,147 563,136 561,154" fill="#e65100"/>
+<rect x="580" y="45" width="200" height="50" rx="6" fill="#eeeeee" stroke="#757575" stroke-width="2"/>
+<text x="680" y="76" text-anchor="middle">PC C: .30 (চুপ)</text>
+<rect x="580" y="120" width="200" height="50" rx="6" fill="#a5d6a7" stroke="#2e7d32" stroke-width="2"/>
+<text x="680" y="151" text-anchor="middle">PC B: .20</text>
+<line x1="20" y1="205" x2="780" y2="205" stroke="#bdbdbd" stroke-width="2"/>
+<text x="20" y="240" font-weight="bold" fill="#2e7d32">ধাপ ২: Reply, শুধু PC A-র কাছে (unicast)</text>
+<rect x="20" y="290" width="170" height="60" rx="6" fill="#bbdefb" stroke="#1565c0" stroke-width="2"/>
+<text x="105" y="326" text-anchor="middle">PC A: .10</text>
+<rect x="580" y="290" width="200" height="60" rx="6" fill="#a5d6a7" stroke="#2e7d32" stroke-width="2"/>
+<text x="680" y="326" text-anchor="middle">PC B: .20</text>
+<line x1="580" y1="320" x2="208" y2="320" stroke="#2e7d32" stroke-width="4"/>
+<polygon points="192,320 210,311 210,329" fill="#2e7d32"/>
+<text x="385" y="300" text-anchor="middle" fill="#2e7d32">"আমার MAC AA:BB:CC:11:22:33"</text>
+</svg>

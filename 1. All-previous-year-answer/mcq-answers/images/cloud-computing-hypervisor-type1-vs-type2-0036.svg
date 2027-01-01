@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="345" viewBox="0 0 860 345" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="860" height="345" fill="#ffffff"/>
+<text x="212" y="40" font-size="20" fill="#16a34a" text-anchor="middle" font-weight="bold">Type 1 (bare-metal)</text>
+<rect x="30" y="70" width="175" height="60" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="117.5" y="95.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">VM 1</text>
+<text x="117.5" y="117.0" font-size="16" fill="#111827" text-anchor="middle">Guest OS + app</text>
+
+<rect x="220" y="70" width="175" height="60" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="307.5" y="95.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">VM 2</text>
+<text x="307.5" y="117.0" font-size="16" fill="#111827" text-anchor="middle">Guest OS + app</text>
+
+<rect x="30" y="145" width="365" height="50" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="212.5" y="176.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Hypervisor</text>
+
+<rect x="30" y="210" width="365" height="50" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/><text x="212.5" y="241.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Hardware</text>
+
+<text x="647" y="40" font-size="20" fill="#ea580c" text-anchor="middle" font-weight="bold">Type 2 (hosted)</text>
+<rect x="465" y="70" width="175" height="60" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="552.5" y="95.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">VM 1</text>
+<text x="552.5" y="117.0" font-size="16" fill="#111827" text-anchor="middle">Guest OS + app</text>
+
+<rect x="655" y="70" width="175" height="60" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="742.5" y="95.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">VM 2</text>
+<text x="742.5" y="117.0" font-size="16" fill="#111827" text-anchor="middle">Guest OS + app</text>
+
+<rect x="465" y="145" width="365" height="50" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="647.5" y="176.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Hypervisor</text>
+
+<rect x="465" y="210" width="365" height="50" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/><text x="647.5" y="241.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Host OS (Windows, Linux, macOS)</text>
+
+<rect x="465" y="275" width="365" height="50" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/><text x="647.5" y="306.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Hardware</text>
+
+</svg>

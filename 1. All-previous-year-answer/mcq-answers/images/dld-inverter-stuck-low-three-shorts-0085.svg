@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="275" viewBox="0 0 640 275" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="640" height="275" fill="#ffffff"/>
+<rect x="110" y="60" width="170" height="130" fill="#f5f9ff" stroke="#444" stroke-width="1.5"/>
+<rect x="450" y="60" width="170" height="130" fill="#fff9f0" stroke="#444" stroke-width="1.5"/>
+<text x="195" y="45" font-size="18" fill="#222" text-anchor="middle">INVERTER-এর chip</text>
+<text x="535" y="45" font-size="18" fill="#222" text-anchor="middle">পরের gate-এর chip</text>
+<polyline points="15,155 15,125 35,125 35,155 55,155 55,125 75,125 75,155 90,155 90,125 150,125" fill="none" stroke="#222" stroke-width="2"/>
+<text x="50" y="190" font-size="18" fill="#222" text-anchor="middle">pulse</text>
+<path d="M150 103 v44 l44 -22 z" fill="#e6f4ea" stroke="#222" stroke-width="2"/>
+<circle cx="200" cy="125" r="6" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<polyline points="206,125 500,125" fill="none" stroke="#1e88e5" stroke-width="4"/>
+<path d="M500 113 h32 a25 25 0 0 1 0 50 h-32 z" fill="#ffe8c7" stroke="#222" stroke-width="2"/>
+<polyline points="557,138 600,138" fill="none" stroke="#222" stroke-width="2"/>
+<polyline points="245,125 245,215" fill="none" stroke="#c62828" stroke-width="3"/>
+<circle cx="245" cy="125" r="4.5" fill="#c62828"/>
+<polyline points="229,215 261,215" fill="none" stroke="#c62828" stroke-width="3"/>
+<polyline points="235,222 255,222" fill="none" stroke="#c62828" stroke-width="3"/>
+<polyline points="241,229 249,229" fill="none" stroke="#c62828" stroke-width="3"/>
+<text x="245" y="255" font-size="20" fill="#c62828" text-anchor="middle" font-weight="bold">(a)</text>
+<polyline points="365,125 365,215" fill="none" stroke="#c62828" stroke-width="3"/>
+<circle cx="365" cy="125" r="4.5" fill="#c62828"/>
+<polyline points="349,215 381,215" fill="none" stroke="#c62828" stroke-width="3"/>
+<polyline points="355,222 375,222" fill="none" stroke="#c62828" stroke-width="3"/>
+<polyline points="361,229 369,229" fill="none" stroke="#c62828" stroke-width="3"/>
+<text x="365" y="255" font-size="20" fill="#c62828" text-anchor="middle" font-weight="bold">(b)</text>
+<polyline points="475,125 475,215" fill="none" stroke="#c62828" stroke-width="3"/>
+<circle cx="475" cy="125" r="4.5" fill="#c62828"/>
+<polyline points="459,215 491,215" fill="none" stroke="#c62828" stroke-width="3"/>
+<polyline points="465,222 485,222" fill="none" stroke="#c62828" stroke-width="3"/>
+<polyline points="471,229 479,229" fill="none" stroke="#c62828" stroke-width="3"/>
+<text x="475" y="255" font-size="20" fill="#c62828" text-anchor="middle" font-weight="bold">(c)</text>
+<text x="365" y="108" font-size="18" fill="#1565c0" text-anchor="middle" font-weight="bold">সবসময় LOW</text>
+</svg>

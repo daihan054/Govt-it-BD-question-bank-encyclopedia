@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="240" viewBox="0 0 760 240" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="760" height="240" fill="#ffffff"/><rect x="20" y="40" width="270" height="160" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="155" y="75" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">Computer-এর serial port</text>
+<rect x="150" y="90" width="120" height="38" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="210.0" y="115.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Transmit (3)</text>
+<rect x="150" y="145" width="120" height="38" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="210.0" y="170.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Receive (2)</text>
+<rect x="430" y="60" width="300" height="150" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="580" y="48" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Loopback plug</text>
+<path d="M272,109 H530 V164 H292" fill="none" stroke="#dc2626" stroke-width="4"/>
+<polygon points="272,164 282.0,159.0 282.0,169.0" fill="#dc2626"/>
+<line x1="300" y1="164" x2="282.0" y2="164.0" stroke="#dc2626" stroke-width="4"/>
+<text x="635" y="130" font-size="17" fill="#dc2626" text-anchor="middle" font-weight="bold">পাঠানো data</text>
+<text x="635" y="155" font-size="17" fill="#dc2626" text-anchor="middle" font-weight="bold">ফিরে আসে</text></svg>

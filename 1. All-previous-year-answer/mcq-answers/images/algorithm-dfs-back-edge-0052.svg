@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="760" height="420" fill="#ffffff"/>
+<line x1="312.5" y1="79.2" x2="255.6" y2="141.9" stroke="#1c2434" stroke-width="3"/>
+<path d="M247.5 150.8L251.7 134.3L263.5 145.0Z" fill="#1c2434"/>
+<line x1="213.4" y1="190.0" x2="154.3" y2="260.8" stroke="#1c2434" stroke-width="3"/>
+<path d="M146.6 270.0L150.1 253.4L162.4 263.6Z" fill="#1c2434"/>
+<line x1="246.6" y1="190.0" x2="305.7" y2="260.8" stroke="#1c2434" stroke-width="3"/>
+<path d="M313.4 270.0L297.6 263.6L309.9 253.4Z" fill="#1c2434"/>
+<line x1="352.5" y1="73.0" x2="487.1" y2="151.0" stroke="#1c2434" stroke-width="3"/>
+<path d="M497.5 157.0L480.5 156.4L488.5 142.5Z" fill="#1c2434"/>
+<path d="M108 276 C20 170 130 60 288 58" fill="none" stroke="#b91c1c" stroke-width="4"/>
+<path d="M304 58L286 48L286 68Z" fill="#b91c1c"/>
+<line x1="498.0" y1="183.9" x2="362.1" y2="269.7" stroke="#b45309" stroke-width="3" stroke-dasharray="7 6"/>
+<path d="M352.0 276.1L360.4 261.3L368.9 274.9Z" fill="#b45309"/>
+<line x1="330.0" y1="86.0" x2="330.0" y2="252.0" stroke="#1d4ed8" stroke-width="3" stroke-dasharray="7 6"/>
+<path d="M330.0 264.0L322.0 249.0L338.0 249.0Z" fill="#1d4ed8"/>
+<circle cx="330" cy="60" r="25" fill="#fef2f2" stroke="#1c2434" stroke-width="2.5"/>
+<text x="330" y="67" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="230" cy="170" r="25" fill="#fef2f2" stroke="#1c2434" stroke-width="2.5"/>
+<text x="230" y="177" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="130" cy="290" r="25" fill="#fef2f2" stroke="#1c2434" stroke-width="2.5"/>
+<text x="130" y="297" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="330" cy="290" r="25" fill="#fff" stroke="#1c2434" stroke-width="2.5"/>
+<text x="330" y="297" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">D</text>
+<circle cx="520" cy="170" r="25" fill="#fff" stroke="#1c2434" stroke-width="2.5"/>
+<text x="520" y="177" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">E</text>
+<text x="90" y="86" font-size="20" fill="#b91c1c" text-anchor="middle" font-weight="bold">back edge</text>
+<text x="450" y="262" font-size="18" fill="#b45309" text-anchor="start" font-weight="bold">cross edge</text>
+<text x="340" y="190" font-size="18" fill="#1d4ed8" text-anchor="start" font-weight="bold">forward</text>
+<text x="380" y="360" font-size="20" fill="#b91c1c" text-anchor="middle" font-weight="bold">লাল: C থেকে পূর্বপুরুষ A-তে ফেরা</text>
+<text x="380" y="396" font-size="20" fill="#b91c1c" text-anchor="middle" font-weight="bold">A → B → C → A = cycle</text>
+</svg>

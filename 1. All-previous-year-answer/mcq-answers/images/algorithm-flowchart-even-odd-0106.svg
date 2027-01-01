@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="560" height="480" fill="#ffffff"/>
+<ellipse cx="280" cy="35" rx="75" ry="25" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="280" y="42" font-size="19" fill="#1c2434" text-anchor="middle">Start</text>
+<polygon points="208,95 370,95 352,143 190,143" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="280.0" y="126.0" font-size="19" fill="#1c2434" text-anchor="middle">n নিন</text>
+<polygon points="280,180 400,240 280,300 160,240" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="280" y="247" font-size="18" fill="#1c2434" text-anchor="middle">n % 2 == 0 ?</text>
+<polygon points="38,335 220,335 202,383 20,383" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="120.0" y="366.0" font-size="19" fill="#1c2434" text-anchor="middle">"Even" লিখুন</text>
+<polygon points="358,335 540,335 522,383 340,383" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="440.0" y="366.0" font-size="19" fill="#1c2434" text-anchor="middle">"Odd" লিখুন</text>
+<ellipse cx="280" cy="445" rx="75" ry="25" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="280" y="452" font-size="19" fill="#1c2434" text-anchor="middle">Stop</text>
+<line x1="280.0" y1="60.0" x2="280.0" y2="92.0" stroke="#64748b" stroke-width="2.5"/>
+<polygon points="280.0,92.0 285.2,81.2 274.8,81.2" fill="#64748b"/>
+<line x1="280.0" y1="143.0" x2="280.0" y2="177.0" stroke="#64748b" stroke-width="2.5"/>
+<polygon points="280.0,177.0 285.2,166.2 274.8,166.2" fill="#64748b"/>
+<line x1="160.0" y1="240.0" x2="120.0" y2="240.0" stroke="#64748b" stroke-width="2.5"/>
+<line x1="120.0" y1="240.0" x2="120.0" y2="332.0" stroke="#64748b" stroke-width="2.5"/>
+<polygon points="120.0,332.0 125.2,321.2 114.8,321.2" fill="#64748b"/>
+<text x="130" y="225" font-size="18" fill="#1c2434" text-anchor="end">হ্যাঁ</text>
+<line x1="400.0" y1="240.0" x2="440.0" y2="240.0" stroke="#64748b" stroke-width="2.5"/>
+<line x1="440.0" y1="240.0" x2="440.0" y2="332.0" stroke="#64748b" stroke-width="2.5"/>
+<polygon points="440.0,332.0 445.2,321.2 434.8,321.2" fill="#64748b"/>
+<text x="430" y="225" font-size="18" fill="#1c2434" text-anchor="start">না</text>
+<line x1="120.0" y1="383.0" x2="120.0" y2="445.0" stroke="#64748b" stroke-width="2.5"/>
+<line x1="120.0" y1="445.0" x2="202.0" y2="445.0" stroke="#64748b" stroke-width="2.5"/>
+<polygon points="202.0,445.0 191.2,439.8 191.2,450.2" fill="#64748b"/>
+<line x1="440.0" y1="383.0" x2="440.0" y2="445.0" stroke="#64748b" stroke-width="2.5"/>
+<line x1="440.0" y1="445.0" x2="358.0" y2="445.0" stroke="#64748b" stroke-width="2.5"/>
+<polygon points="358.0,445.0 368.8,450.2 368.8,439.8" fill="#64748b"/>
+</svg>

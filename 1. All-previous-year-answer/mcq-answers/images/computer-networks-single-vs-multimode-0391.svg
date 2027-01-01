@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="330" viewBox="0 0 860 330" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="860" height="330" fill="#ffffff"/>
+<text x="40" y="35" font-size="19" fill="#16a34a" text-anchor="start" font-weight="bold">Single-mode: core প্রায় 9 µm</text>
+<rect x="40" y="50" width="560" height="100" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<rect x="40" y="94.0" width="560" height="12" rx="0" fill="#fef3c7" stroke="#ea580c" stroke-width="2"/>
+<polyline points="40.0,100.0 600.0,100.0" fill="none" stroke="#dc2626" stroke-width="3" stroke-linejoin="round"/>
+<text x="620" y="106" font-size="18" fill="#dc2626" text-anchor="start" font-weight="bold">আলোর পথ 1টি</text>
+<text x="40" y="195" font-size="19" fill="#ea580c" text-anchor="start" font-weight="bold">Multi-mode: core 50 বা 62.5 µm</text>
+<rect x="40" y="210" width="560" height="100" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<rect x="40" y="230.0" width="560" height="60" rx="0" fill="#fef3c7" stroke="#ea580c" stroke-width="2"/>
+<polyline points="40.0,260.0 600.0,260.0" fill="none" stroke="#dc2626" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="40.0,260.0 80.0,232.0 160.0,288.0 240.0,232.0 320.0,288.0 400.0,232.0 480.0,288.0 560.0,232.0 600.0,260.0" fill="none" stroke="#16a34a" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="40.0,260.0 110.0,288.0 250.0,232.0 390.0,288.0 530.0,232.0 600.0,260.0" fill="none" stroke="#7c3aed" stroke-width="3" stroke-linejoin="round"/>
+<text x="620" y="266" font-size="18" fill="#dc2626" text-anchor="start" font-weight="bold">আলোর পথ অনেক</text>
+<text x="620" y="75" font-size="17" fill="#2563eb" text-anchor="start">নীল = cladding</text></svg>

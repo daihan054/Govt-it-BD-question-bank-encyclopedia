@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="250" viewBox="0 0 860 250" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="860" height="250" fill="#fff"/>
+<text x="130" y="32" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">দুই parent</text>
+<text x="430" y="32" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">child</text>
+<text x="730" y="32" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">mutation-এর পর</text>
+<g stroke="#475569" stroke-width="1.5">
+<g fill="#bfdbfe"><rect x="28" y="60" width="34" height="38"/><rect x="62" y="60" width="34" height="38"/><rect x="96" y="60" width="34" height="38"/></g>
+<g fill="#eff6ff"><rect x="130" y="60" width="34" height="38"/><rect x="164" y="60" width="34" height="38"/><rect x="198" y="60" width="34" height="38"/></g>
+<g fill="#ffedd5"><rect x="28" y="160" width="34" height="38"/><rect x="62" y="160" width="34" height="38"/><rect x="96" y="160" width="34" height="38"/></g>
+<g fill="#fdba74"><rect x="130" y="160" width="34" height="38"/><rect x="164" y="160" width="34" height="38"/><rect x="198" y="160" width="34" height="38"/></g>
+<g fill="#bfdbfe"><rect x="328" y="110" width="34" height="38"/><rect x="362" y="110" width="34" height="38"/><rect x="396" y="110" width="34" height="38"/></g>
+<g fill="#fdba74"><rect x="430" y="110" width="34" height="38"/><rect x="464" y="110" width="34" height="38"/><rect x="498" y="110" width="34" height="38"/></g>
+<rect x="628" y="110" width="34" height="38" fill="#bfdbfe"/><rect x="662" y="110" width="34" height="38" fill="#4ade80"/><rect x="696" y="110" width="34" height="38" fill="#bfdbfe"/>
+<g fill="#fdba74"><rect x="730" y="110" width="34" height="38"/><rect x="764" y="110" width="34" height="38"/><rect x="798" y="110" width="34" height="38"/></g>
+</g>
+<g font-size="19" fill="#0f172a" text-anchor="middle" font-weight="bold">
+<text x="45" y="86">1</text><text x="79" y="86">1</text><text x="113" y="86">0</text><text x="147" y="86">0</text><text x="181" y="86">1</text><text x="215" y="86">0</text>
+<text x="45" y="186">0</text><text x="79" y="186">0</text><text x="113" y="186">1</text><text x="147" y="186">1</text><text x="181" y="186">1</text><text x="215" y="186">1</text>
+<text x="345" y="136">1</text><text x="379" y="136">1</text><text x="413" y="136">0</text><text x="447" y="136">1</text><text x="481" y="136">1</text><text x="515" y="136">1</text>
+<text x="645" y="136">1</text><text x="679" y="136">0</text><text x="713" y="136">0</text><text x="747" y="136">1</text><text x="781" y="136">1</text><text x="815" y="136">1</text>
+</g>
+<line x1="240" y1="129" x2="312" y2="129" stroke="#475569" stroke-width="2"/><path d="M322 129 l-12 -6 v12 z" fill="#475569"/>
+<text x="279" y="114" font-size="16" fill="#1d4ed8" text-anchor="middle" font-weight="bold">crossover</text>
+<line x1="540" y1="129" x2="612" y2="129" stroke="#475569" stroke-width="2"/><path d="M622 129 l-12 -6 v12 z" fill="#475569"/>
+<text x="580" y="114" font-size="16" fill="#15803d" text-anchor="middle" font-weight="bold">mutation</text>
+<text x="679" y="180" font-size="16" fill="#14532d" text-anchor="middle">1 বদলে 0</text>
+<text x="430" y="232" font-size="16" fill="#0f172a" text-anchor="middle">নীল অংশ প্রথম parent থেকে, কমলা অংশ দ্বিতীয় parent থেকে</text>
+</svg>

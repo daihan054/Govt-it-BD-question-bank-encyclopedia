@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="320" viewBox="0 0 860 320" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="860" height="320" fill="#ffffff"/><rect x="290" y="30" width="280" height="80" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="430.0" y="64.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Layer-3 switch</text>
+<text x="430.0" y="88.0" font-size="16" fill="#111827" text-anchor="middle">IP দেখে VLAN 10 থেকে 20-এ</text>
+<rect x="30" y="180" width="360" height="120" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="470" y="180" width="360" height="120" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="210" y="290" font-size="17" fill="#111827" text-anchor="middle">Accounts: VLAN 10, 10.0.10.0/24</text>
+<text x="650" y="290" font-size="17" fill="#111827" text-anchor="middle">HR: VLAN 20, 10.0.20.0/24</text>
+<rect x="60" y="205" width="120" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="120.0" y="236.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">PC1</text>
+<rect x="240" y="205" width="120" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="300.0" y="236.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">PC2</text>
+<rect x="500" y="205" width="120" height="50" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="560.0" y="236.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">PC3</text>
+<rect x="680" y="205" width="120" height="50" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="740.0" y="236.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">PC4</text>
+<line x1="330" y1="111" x2="120.0" y2="204.0" stroke="#6b7280" stroke-width="2.5"/>
+<line x1="390" y1="111" x2="300.0" y2="204.0" stroke="#6b7280" stroke-width="2.5"/>
+<line x1="470" y1="111" x2="560.0" y2="204.0" stroke="#6b7280" stroke-width="2.5"/>
+<line x1="530" y1="111" x2="740.0" y2="204.0" stroke="#6b7280" stroke-width="2.5"/></svg>

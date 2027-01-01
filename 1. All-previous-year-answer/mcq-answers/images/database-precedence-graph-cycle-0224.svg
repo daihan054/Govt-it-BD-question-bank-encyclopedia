@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="300" viewBox="0 0 820 300" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="820" height="300" fill="#ffffff"/>
+<rect x="15" y="15" width="385" height="270" rx="5" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5"/>
+<rect x="420" y="15" width="385" height="270" rx="5" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="207" y="45" font-size="18" fill="#15803d" text-anchor="middle" font-weight="bold">Cycle নেই (acyclic)</text>
+<text x="612" y="45" font-size="18" fill="#b91c1c" text-anchor="middle" font-weight="bold">Cycle আছে</text>
+<circle cx="85" cy="150" r="30" fill="#dbeafe" stroke="#475569" stroke-width="2"/>
+<text x="85" y="157" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="bold">T1</text>
+<circle cx="210" cy="100" r="30" fill="#dbeafe" stroke="#475569" stroke-width="2"/>
+<text x="210" y="107" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="bold">T3</text>
+<circle cx="335" cy="150" r="30" fill="#dbeafe" stroke="#475569" stroke-width="2"/>
+<text x="335" y="157" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="bold">T2</text>
+<line x1="113" y1="138" x2="169.9" y2="114.6" stroke="#475569" stroke-width="2.5"/>
+<polygon points="181,110 172.6,121.0 167.2,108.1" fill="#475569"/>
+<line x1="239" y1="110" x2="295.9" y2="133.4" stroke="#475569" stroke-width="2.5"/>
+<polygon points="307,138 293.2,139.9 298.6,127.0" fill="#475569"/>
+<line x1="117" y1="158" x2="291.0" y2="158.0" stroke="#475569" stroke-width="2.5"/>
+<polygon points="303,158 291.0,165.0 291.0,151.0" fill="#475569"/>
+<text x="207" y="225" font-size="17" fill="#0f172a" text-anchor="middle">ক্রম পাওয়া যায়: T1, T3, T2</text>
+<text x="207" y="258" font-size="17" fill="#15803d" text-anchor="middle" font-weight="bold">conflict-serializable</text>
+<circle cx="510" cy="145" r="30" fill="#dbeafe" stroke="#475569" stroke-width="2"/>
+<text x="510" y="152" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="bold">T1</text>
+<circle cx="715" cy="145" r="30" fill="#dbeafe" stroke="#475569" stroke-width="2"/>
+<text x="715" y="152" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="bold">T2</text>
+<line x1="538" y1="130" x2="675.0" y2="130.0" stroke="#b91c1c" stroke-width="2.5"/>
+<polygon points="687,130 675.0,137.0 675.0,123.0" fill="#b91c1c"/>
+<line x1="687" y1="160" x2="550.0" y2="160.0" stroke="#b91c1c" stroke-width="2.5"/>
+<polygon points="538,160 550.0,153.0 550.0,167.0" fill="#b91c1c"/>
+<text x="612" y="225" font-size="17" fill="#0f172a" text-anchor="middle">T1 আগে, আবার T2-ও আগে?</text>
+<text x="612" y="258" font-size="17" fill="#b91c1c" text-anchor="middle" font-weight="bold">conflict-serializable নয়</text>
+</svg>

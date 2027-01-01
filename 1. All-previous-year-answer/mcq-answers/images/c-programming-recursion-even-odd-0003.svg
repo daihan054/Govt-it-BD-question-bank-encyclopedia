@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="330" viewBox="0 0 860 330" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="860" height="330" fill="#ffffff"/>
+<text x="20" y="34" font-size="20" font-weight="bold" fill="#1c2434">array a</text>
+<g font-size="28" text-anchor="middle" fill="#1c2434">
+<rect x="20" y="50" width="110" height="64" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><text x="75" y="92">12</text>
+<rect x="160" y="50" width="110" height="64" rx="8" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/><text x="215" y="92">7</text>
+<rect x="300" y="50" width="110" height="64" rx="8" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/><text x="355" y="92">13</text>
+<rect x="440" y="50" width="110" height="64" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><text x="495" y="92">4</text>
+<rect x="580" y="50" width="110" height="64" rx="8" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/><text x="635" y="92">11</text>
+<rect x="720" y="50" width="110" height="64" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><text x="775" y="92">6</text>
+</g>
+<g font-size="20" text-anchor="middle" fill="#334155">
+<text x="75" y="156">12 + 3</text><text x="215" y="156">7 − 4</text><text x="355" y="156">13 − 9</text><text x="495" y="156">4 + 5</text><text x="635" y="156">11 − 6</text><text x="775" y="156">6 + 0</text>
+</g>
+<g font-size="28" font-weight="bold" text-anchor="middle" fill="#1c2434">
+<rect x="35" y="180" width="80" height="60" rx="8" fill="#bbf7d0" stroke="#15803d" stroke-width="4"/><text x="75" y="220">15</text>
+<rect x="175" y="180" width="80" height="60" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/><text x="215" y="220">3</text>
+<rect x="315" y="180" width="80" height="60" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/><text x="355" y="220">4</text>
+<rect x="455" y="180" width="80" height="60" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/><text x="495" y="220">9</text>
+<rect x="595" y="180" width="80" height="60" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/><text x="635" y="220">5</text>
+<rect x="735" y="180" width="80" height="60" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/><text x="775" y="220">6</text>
+</g>
+<g stroke="#15803d" stroke-width="3" fill="#15803d">
+<path d="M730 210H690"/><path d="M680 210l12-7v14z" stroke="none"/>
+<path d="M590 210H550"/><path d="M540 210l12-7v14z" stroke="none"/>
+<path d="M450 210H410"/><path d="M400 210l12-7v14z" stroke="none"/>
+<path d="M310 210H270"/><path d="M260 210l12-7v14z" stroke="none"/>
+<path d="M170 210H130"/><path d="M120 210l12-7v14z" stroke="none"/>
+</g>
+<rect x="60" y="278" width="26" height="26" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><text x="96" y="298" font-size="19" fill="#1c2434">জোড়: যোগ</text>
+<rect x="280" y="278" width="26" height="26" rx="4" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/><text x="316" y="298" font-size="19" fill="#1c2434">বিজোড়: বিয়োগ</text>
+<text x="830" y="298" font-size="19" fill="#15803d" text-anchor="end">হিসাব শুরু ডান দিক থেকে</text>
+</svg>

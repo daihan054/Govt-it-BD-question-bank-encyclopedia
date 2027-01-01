@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="320" viewBox="0 0 680 320" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="680" height="320" fill="#ffffff"/>
+<text x="165" y="38" font-size="20" font-weight="bold" text-anchor="middle" fill="#b71c1c">HTTP (port 80)</text>
+<text x="505" y="38" font-size="20" font-weight="bold" text-anchor="middle" fill="#1b5e20">HTTPS (port 443)</text>
+<rect x="50" y="60" width="230" height="50" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/>
+<text x="165" y="91" font-size="18" text-anchor="middle" fill="#0d47a1">HTTP</text>
+<rect x="50" y="180" width="230" height="50" fill="#eeeeee" stroke="#616161" stroke-width="2"/>
+<text x="165" y="211" font-size="18" text-anchor="middle" fill="#333">TCP</text>
+<rect x="50" y="240" width="230" height="50" fill="#eeeeee" stroke="#616161" stroke-width="2"/>
+<text x="165" y="271" font-size="18" text-anchor="middle" fill="#333">IP</text>
+<text x="165" y="151" font-size="16" text-anchor="middle" fill="#b71c1c">মাঝে কোনো সুরক্ষা নেই</text>
+<rect x="390" y="60" width="230" height="50" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/>
+<text x="505" y="91" font-size="18" text-anchor="middle" fill="#0d47a1">HTTP</text>
+<rect x="390" y="120" width="230" height="50" fill="#a5d6a7" stroke="#1b5e20" stroke-width="3"/>
+<text x="505" y="151" font-size="18" font-weight="bold" text-anchor="middle" fill="#1b5e20">TLS (encrypt করে)</text>
+<rect x="390" y="180" width="230" height="50" fill="#eeeeee" stroke="#616161" stroke-width="2"/>
+<text x="505" y="211" font-size="18" text-anchor="middle" fill="#333">TCP</text>
+<rect x="390" y="240" width="230" height="50" fill="#eeeeee" stroke="#616161" stroke-width="2"/>
+<text x="505" y="271" font-size="18" text-anchor="middle" fill="#333">IP</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="290" viewBox="0 0 760 290" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="760" height="290" fill="#fff"/>
+<rect x="40" y="40" width="60" height="46" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="70.0" y="68.6" font-size="16" fill="#0f172a" text-anchor="middle">prev</text>
+<rect x="100" y="40" width="60" height="46" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="130.0" y="68.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">A</text>
+<rect x="160" y="40" width="60" height="46" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="190.0" y="68.6" font-size="16" fill="#0f172a" text-anchor="middle">next</text>
+<rect x="530" y="40" width="60" height="46" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="560.0" y="68.6" font-size="16" fill="#0f172a" text-anchor="middle">prev</text>
+<rect x="590" y="40" width="60" height="46" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="620.0" y="68.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">B</text>
+<rect x="650" y="40" width="60" height="46" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="680.0" y="68.6" font-size="16" fill="#0f172a" text-anchor="middle">next</text>
+<rect x="285" y="190" width="60" height="46" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="315.0" y="218.6" font-size="16" fill="#0f172a" text-anchor="middle">prev</text>
+<rect x="345" y="190" width="60" height="46" rx="0" fill="#bbf7d0" stroke="#475569" stroke-width="1.5"/>
+<text x="375.0" y="218.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">N</text>
+<rect x="405" y="190" width="60" height="46" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="435.0" y="218.6" font-size="16" fill="#0f172a" text-anchor="middle">next</text>
+<path d="M150.0 90.0 L155.3 99.7 L161.0 90.8 z" fill="#1d4ed8"/>
+<line x1="305" y1="190" x2="156.7" y2="94.3" stroke="#1d4ed8" stroke-width="2.5"/>
+<text x="196" y="160" font-size="20" fill="#1d4ed8" text-anchor="middle" font-weight="bold">1</text>
+<path d="M610.0 90.0 L599.0 90.5 L604.5 99.5 z" fill="#1d4ed8"/>
+<line x1="445" y1="190" x2="603.2" y2="94.1" stroke="#1d4ed8" stroke-width="2.5"/>
+<text x="560" y="160" font-size="20" fill="#1d4ed8" text-anchor="middle" font-weight="bold">2</text>
+<path d="M355.0 188.0 L349.8 178.3 L344.0 187.1 z" fill="#15803d"/>
+<line x1="200" y1="86" x2="348.3" y2="183.6" stroke="#15803d" stroke-width="2.5"/>
+<text x="290" y="128" font-size="20" fill="#15803d" text-anchor="middle" font-weight="bold">3</text>
+<path d="M395.0 188.0 L405.9 186.9 L400.0 178.2 z" fill="#b91c1c"/>
+<line x1="545" y1="86" x2="401.6" y2="183.5" stroke="#b91c1c" stroke-width="2.5"/>
+<text x="462" y="128" font-size="20" fill="#b91c1c" text-anchor="middle" font-weight="bold">4</text>
+<text x="380" y="268" font-size="18" fill="#0f172a" text-anchor="middle" font-weight="bold">নতুন node N বসাতে মোট 4টি pointer লেখা হলো</text>
+</svg>

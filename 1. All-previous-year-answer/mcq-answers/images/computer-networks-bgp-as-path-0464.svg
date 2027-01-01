@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="250" viewBox="0 0 880 250" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="880" height="250" fill="#ffffff"/><rect x="10" y="90" width="165" height="70" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="92.5" y="119.0" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">AS 100</text>
+<text x="92.5" y="143.0" font-size="16" fill="#111827" text-anchor="middle">network N এখানে</text>
+<line x1="177" y1="125" x2="225.0" y2="125.0" stroke="#ea580c" stroke-width="2.5"/>
+<polygon points="233,125 222.0,131.0 222.0,119.0" fill="#ea580c"/>
+<rect x="235" y="90" width="165" height="70" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="317.5" y="131.0" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">AS 200</text>
+<line x1="402" y1="125" x2="450.0" y2="125.0" stroke="#ea580c" stroke-width="2.5"/>
+<polygon points="458,125 447.0,131.0 447.0,119.0" fill="#ea580c"/>
+<rect x="460" y="90" width="165" height="70" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="542.5" y="131.0" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">AS 300</text>
+<line x1="627" y1="125" x2="675.0" y2="125.0" stroke="#ea580c" stroke-width="2.5"/>
+<polygon points="683,125 672.0,131.0 672.0,119.0" fill="#ea580c"/>
+<rect x="685" y="90" width="165" height="70" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="767.5" y="131.0" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">AS 400</text>
+<text x="205" y="60" font-size="18" fill="#ea580c" text-anchor="middle" font-weight="bold">100</text>
+<text x="430" y="60" font-size="18" fill="#ea580c" text-anchor="middle" font-weight="bold">200 100</text>
+<text x="655" y="60" font-size="18" fill="#ea580c" text-anchor="middle" font-weight="bold">300 200 100</text>
+<text x="440" y="28" font-size="17" fill="#111827" text-anchor="middle">AS-path: route-টি প্রতি AS পার হলে সামনে একটি নম্বর যোগ হয়</text>
+<text x="440" y="215" font-size="17" fill="#dc2626" text-anchor="middle" font-weight="bold">AS 100 আবার নিজের নম্বর দেখলে route-টি ফেলে দেয় (loop)</text></svg>

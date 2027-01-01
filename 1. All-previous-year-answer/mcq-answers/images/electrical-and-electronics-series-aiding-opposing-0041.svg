@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="270" viewBox="0 0 800 270" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="18" text-anchor="middle">
+<rect width="800" height="270" fill="#fff"/>
+<text x="200" y="34" font-size="21" font-weight="bold">Series-aiding</text><text x="600" y="34" font-size="21" font-weight="bold" fill="#15803d">Series-opposing (এই প্রশ্ন)</text>
+<line x1="400" y1="50" x2="400" y2="250" stroke="#cbd5e1" stroke-width="2"/>
+<path d="M20 110H380M420 110H780" stroke="#334155" stroke-width="3"/>
+<g stroke="#334155" stroke-width="3"><g fill="#dbeafe"><rect x="60" y="80" width="120" height="60" rx="6"/><rect x="460" y="80" width="120" height="60" rx="6"/></g><g fill="#fef3c7"><rect x="220" y="80" width="120" height="60" rx="6"/><rect x="620" y="80" width="120" height="60" rx="6"/></g></g>
+<g font-weight="bold"><text x="120" y="116">9 V</text><text x="280" y="116">6 V</text><text x="520" y="116">9 V</text><text x="680" y="116">6 V</text></g>
+<g font-size="26" font-weight="bold"><g fill="#2563eb"><text x="76" y="118">−</text><text x="236" y="118">−</text><text x="476" y="118">−</text><text x="724" y="118">−</text></g><g fill="#dc2626"><text x="164" y="118">+</text><text x="324" y="118">+</text><text x="564" y="118">+</text><text x="636" y="118">+</text></g></g>
+<path d="M80 170H152M240 170H312M480 170H552" stroke="#16a34a" stroke-width="4"/><path d="M720 170H648" stroke="#dc2626" stroke-width="4"/>
+<path d="M150 161L168 170L150 179ZM310 161L328 170L310 179ZM550 161L568 170L550 179Z" fill="#16a34a"/><path d="M650 161L632 170L650 179Z" fill="#dc2626"/>
+<text x="200" y="222">একই দিকে ঠেলে: 9 + 6 = 15 V</text><text x="600" y="222" font-weight="bold" fill="#15803d">উল্টো দিকে ঠেলে: 9 − 6 = 3 V</text>
+</svg>

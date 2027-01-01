@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="770" height="350" viewBox="0 0 770 350" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="770" height="350" fill="#ffffff"/>
+<rect x="20" y="30" width="120" height="300" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="80" y="188" font-size="26" fill="#1d4ed8" text-anchor="middle" font-weight="bold">CPU</text>
+<rect x="600" y="30" width="150" height="300" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+<text x="675" y="176" font-size="23" fill="#1c2434" text-anchor="middle" font-weight="bold">Memory</text>
+<text x="675" y="206" font-size="21" fill="#1c2434" text-anchor="middle" font-weight="bold">ও I/O</text>
+<text x="370" y="62" font-size="21" fill="#15803d" text-anchor="middle" font-weight="bold">Address bus: একমুখী</text>
+<path d="M150 88H578" stroke="#15803d" stroke-width="4" fill="none"/><path d="M576 79L590 88L576 97Z" fill="#15803d"/>
+<text x="370" y="162" font-size="21" fill="#c2410c" text-anchor="middle" font-weight="bold">Data bus: দুইমুখী</text>
+<path d="M370 188H578" stroke="#c2410c" stroke-width="4" fill="none"/><path d="M576 179L590 188L576 197Z" fill="#c2410c"/>
+<path d="M370 188H162" stroke="#c2410c" stroke-width="4" fill="none"/><path d="M164 179L150 188L164 197Z" fill="#c2410c"/>
+<text x="370" y="262" font-size="21" fill="#6d28d9" text-anchor="middle" font-weight="bold">Control bus: Read, Write ...</text>
+<path d="M150 286H578" stroke="#6d28d9" stroke-width="4" fill="none"/><path d="M576 277L590 286L576 295Z" fill="#6d28d9"/>
+<path d="M590 312H162" stroke="#6d28d9" stroke-width="4" fill="none"/><path d="M164 303L150 312L164 321Z" fill="#6d28d9"/>
+</svg>

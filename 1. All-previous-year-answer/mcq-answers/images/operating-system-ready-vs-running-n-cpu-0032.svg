@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="250" viewBox="0 0 760 250" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="760" height="250" fill="#ffffff"/>
+<text x="230" y="36" font-size="19" text-anchor="middle" fill="#111" font-weight="bold">Ready queue: যত খুশি</text>
+<text x="610" y="36" font-size="19" text-anchor="middle" fill="#111" font-weight="bold">Running: সর্বোচ্চ n</text>
+<rect x="20" y="90" width="58" height="60" rx="6" fill="#fff3b0" stroke="#333" stroke-width="2"/>
+<text x="49" y="126.3" font-size="18" text-anchor="middle" fill="#111">P3</text>
+<rect x="86" y="90" width="58" height="60" rx="6" fill="#fff3b0" stroke="#333" stroke-width="2"/>
+<text x="115" y="126.3" font-size="18" text-anchor="middle" fill="#111">P4</text>
+<rect x="152" y="90" width="58" height="60" rx="6" fill="#fff3b0" stroke="#333" stroke-width="2"/>
+<text x="181" y="126.3" font-size="18" text-anchor="middle" fill="#111">P5</text>
+<rect x="218" y="90" width="58" height="60" rx="6" fill="#fff3b0" stroke="#333" stroke-width="2"/>
+<text x="247" y="126.3" font-size="18" text-anchor="middle" fill="#111">P6</text>
+<rect x="284" y="90" width="58" height="60" rx="6" fill="#fff3b0" stroke="#333" stroke-width="2"/>
+<text x="313" y="126.3" font-size="18" text-anchor="middle" fill="#111">P7</text>
+<rect x="350" y="90" width="58" height="60" rx="6" fill="#fff3b0" stroke="#333" stroke-width="2"/>
+<text x="379" y="126.3" font-size="18" text-anchor="middle" fill="#111">P8</text>
+<text x="438" y="125" font-size="24" text-anchor="middle" fill="#111">...</text>
+<rect x="535" y="60" width="150" height="55" rx="6" fill="#c8f0d0" stroke="#333" stroke-width="2"/>
+<text x="610" y="93.8" font-size="18" text-anchor="middle" fill="#111">CPU 1: P1</text>
+<rect x="535" y="135" width="150" height="55" rx="6" fill="#c8f0d0" stroke="#333" stroke-width="2"/>
+<text x="610" y="168.8" font-size="18" text-anchor="middle" fill="#111">CPU 2: P2</text>
+<polyline points="465,110 530,90" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="530.0,90.0 517.1,88.0 520.5,98.8" fill="#333"/>
+<polyline points="465,130 530,158" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="530.0,158.0 521.5,148.2 517.0,158.6" fill="#333"/>
+<text x="380" y="228" font-size="18" text-anchor="middle" fill="#111">n = 2 হলেও ready queue-তে 6, 60 বা 600টি process থাকতে পারে</text>
+</svg>

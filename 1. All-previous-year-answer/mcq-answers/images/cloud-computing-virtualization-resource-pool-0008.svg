@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="330" viewBox="0 0 780 330" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="780" height="330" fill="#ffffff"/>
+<rect x="30" y="250" width="220" height="60" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/><text x="140.0" y="275.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Physical server 1</text>
+<text x="140.0" y="297.0" font-size="16" fill="#111827" text-anchor="middle">CPU, RAM, disk</text>
+
+<rect x="280" y="250" width="220" height="60" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/><text x="390.0" y="275.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Physical server 2</text>
+<text x="390.0" y="297.0" font-size="16" fill="#111827" text-anchor="middle">CPU, RAM, disk</text>
+
+<rect x="530" y="250" width="220" height="60" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/><text x="640.0" y="275.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Physical server 3</text>
+<text x="640.0" y="297.0" font-size="16" fill="#111827" text-anchor="middle">CPU, RAM, disk</text>
+
+<rect x="30" y="170" width="720" height="56" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/><text x="390.0" y="204.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Hypervisor: সব মিলিয়ে একটি resource pool</text>
+
+<rect x="30" y="30" width="165" height="64" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="112.5" y="57.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">VM 1</text>
+<text x="112.5" y="79.0" font-size="16" fill="#111827" text-anchor="middle">গ্রাহক ক</text>
+
+<line x1="112" y1="168" x2="112.0" y2="108.0" stroke="#16a34a" stroke-width="2.5"/><polygon points="112,97 117.0,108.0 107.0,108.0" fill="#16a34a"/>
+<rect x="215" y="30" width="165" height="64" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="297.5" y="57.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">VM 2</text>
+<text x="297.5" y="79.0" font-size="16" fill="#111827" text-anchor="middle">গ্রাহক খ</text>
+
+<line x1="297" y1="168" x2="297.0" y2="108.0" stroke="#16a34a" stroke-width="2.5"/><polygon points="297,97 302.0,108.0 292.0,108.0" fill="#16a34a"/>
+<rect x="400" y="30" width="165" height="64" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="482.5" y="57.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">VM 3</text>
+<text x="482.5" y="79.0" font-size="16" fill="#111827" text-anchor="middle">গ্রাহক গ</text>
+
+<line x1="482" y1="168" x2="482.0" y2="108.0" stroke="#16a34a" stroke-width="2.5"/><polygon points="482,97 487.0,108.0 477.0,108.0" fill="#16a34a"/>
+<rect x="585" y="30" width="165" height="64" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="667.5" y="57.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">VM 4</text>
+<text x="667.5" y="79.0" font-size="16" fill="#111827" text-anchor="middle">গ্রাহক ঘ</text>
+
+<line x1="667" y1="168" x2="667.0" y2="108.0" stroke="#16a34a" stroke-width="2.5"/><polygon points="667,97 672.0,108.0 662.0,108.0" fill="#16a34a"/>
+</svg>

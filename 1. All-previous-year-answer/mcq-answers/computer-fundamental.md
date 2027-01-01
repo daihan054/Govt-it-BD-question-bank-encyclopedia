@@ -460,33 +460,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) RAM.** RAM (Random Access Memory) is primary memory, also called main memory. The CPU reads and writes it directly.
+   **সঠিক উত্তর: (গ) RAM।** CPU কাজ করার সময় যে memory সরাসরি ব্যবহার করে, সেটিই primary memory। RAM তা-ই।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   *Primary memory* is the memory the CPU can use directly while a program runs. It is fast but small, and RAM loses its data when power goes off. *Secondary memory* (storage) keeps data permanently, but it is slower and the CPU cannot use it directly; data must first be loaded into RAM. Primary memory includes RAM and ROM (and cache, if counted). HDD, SSD and DVD are all secondary storage.
+   পড়ার টেবিল আর আলমারির কথা ভাবুন:
 
-   ![Memory hierarchy pyramid from CPU registers at the top through cache, main memory, magnetic disk and optical disk to magnetic tape at the bottom](images/microprocessor-and-computer-architecture-memory-hierarchy-pyramid.webp)
-   *Figure: Memory hierarchy — faster and costlier at the top, larger and slower at the bottom. Source: GeeksforGeeks.*
+   - **Primary memory** যেন **টেবিল**। যে বই এখন পড়ছেন সেটি টেবিলে থাকে, হাত বাড়ালেই পাওয়া যায়। জায়গা কম, কিন্তু দ্রুত।
+   - **Secondary memory** যেন **আলমারি**। অনেক বই স্থায়ীভাবে থাকে, কিন্তু পড়তে হলে আগে টেবিলে আনতে হয়।
 
-   **Why the other options are wrong**
+   Computer-এও তা-ই। Program থাকে HDD বা SSD-তে (আলমারি)। চালালে আগে RAM-এ (টেবিল) আসে, তারপর CPU সেখান থেকে পড়ে।
 
-   - **(ক) HDD** — magnetic hard disk; secondary storage.
-   - **(খ) SSD** — flash-based drive; fast, but still secondary storage.
-   - **(ঘ) DVD** — optical disc; secondary storage.
+   ![Memory-র স্তর: উপরে CPU register, তারপর cache, main memory, magnetic disk, optical disk, নিচে magnetic tape](images/microprocessor-and-computer-architecture-memory-hierarchy-pyramid.webp)
+   *যত উপরে, তত দ্রুত আর দামি; যত নিচে, তত বড় আর ধীর। Main memory মানে RAM।*
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Memory | Primary / Secondary | Volatile? |
-   |---|---|---|
-   | Registers, cache | Primary (inside / near CPU) | Yes |
-   | RAM (DRAM) | Primary | Yes |
-   | ROM | Primary | No |
-   | HDD, SSD, pen drive | Secondary | No |
-   | CD, DVD, Blu-ray | Secondary (optical) | No |
-   | Magnetic tape | Secondary (sequential access) | No |
+   - ধাপ ১: প্রতিটি অপশনে জিজ্ঞাসা করুন, CPU কি এটি থেকে সরাসরি পড়তে পারে?
+   - ধাপ ২: HDD, SSD, DVD-র data আগে RAM-এ আনতে হয়। তাই এগুলো secondary।
+   - ধাপ ৩: RAM থেকে CPU সরাসরি পড়ে ও লেখে। তাই উত্তর RAM।
 
-   - Speed order: register > cache > RAM > SSD > HDD > optical > tape.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) HDD: magnetic hard disk, secondary memory।
+   - (খ) SSD: দ্রুত হলেও data স্থায়ীভাবে রাখার জায়গা, তাই secondary।
+   - (ঘ) DVD: laser দিয়ে পড়া optical disc, secondary।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Primary memory: RAM, ROM (cache ও register-ও CPU-র সরাসরি নাগালে)।
+   - Secondary memory: HDD, SSD, pen drive, CD/DVD, magnetic tape।
+   - RAM **volatile** (বিদ্যুৎ গেলে data মোছে); ROM আর সব secondary memory **non-volatile**।
+   - গতির ক্রম: register > cache > RAM > SSD > HDD > magnetic tape।
 
    </blockquote>
    </details>
@@ -503,28 +508,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) Volatile.** RAM is volatile memory: it loses everything stored in it as soon as the power is cut.
+   **সঠিক উত্তর: (গ) Volatile।** বিদ্যুৎ চলে গেলেই RAM-এর সব data মুছে যায়, আর এই স্বভাবের নামই volatile।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   *Volatile* means "needs power to keep data". RAM stores each bit as an electric charge (DRAM) or in a small circuit (SRAM). Both need continuous power. That is why unsaved work is lost when the electricity fails, and why programs must be saved to a disk.
+   - **RAM (Random Access Memory):** এখন যে program চলছে আর যে file খোলা আছে, সেগুলো সাময়িকভাবে রাখার জায়গা।
+   - **Volatile** শব্দের সাধারণ মানে "উবে যায় এমন", যেমন খোলা রাখলে spirit উবে যায়। Memory-র বেলায় মানে, বিদ্যুৎ না থাকলে data উবে যায়।
+   - **Non-volatile:** উল্টোটা, বিদ্যুৎ না থাকলেও data থাকে।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **(ক) Permanent** — wrong, RAM is temporary. ROM, HDD and SSD are permanent (non-volatile).
-   - **(খ) External** — RAM is internal memory on the motherboard, not an external device.
-   - **(ঘ) Optical** — optical storage uses a laser (CD, DVD, Blu-ray). RAM is a semiconductor memory.
+   - ধাপ ১: Word-এ কিছু লিখে save না করেই কারেন্ট গেলে লেখাটি হারিয়ে যায়। কারণ লেখা তখনো RAM-এ ছিল।
+   - ধাপ ২: RAM প্রতিটি bit (0 বা 1) রাখে বৈদ্যুতিক charge বা ছোট circuit-এর অবস্থা হিসেবে। বিদ্যুৎ ছাড়া এর কোনোটিই টেকে না।
+   - ধাপ ৩: Save করলে লেখা disk-এ যায়, সেটি non-volatile। তাই save করা লেখা থাকে।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Type | Volatile? | Notes |
+   - (ক) Permanent (স্থায়ী): RAM অস্থায়ী। স্থায়ী হলো ROM, HDD, SSD।
+   - (খ) External (বাইরের): RAM motherboard-এর উপর বসানো ভেতরের memory।
+   - (ঘ) Optical: CD, DVD, Blu-ray optical, এগুলো laser দিয়ে পড়া হয়। RAM হলো semiconductor chip।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Memory | Volatile? | কোথায় লাগে |
    |---|---|---|
-   | DRAM | Yes | Main memory; needs refreshing; 1 transistor + 1 capacitor per bit |
-   | SRAM | Yes | Cache memory; faster, costlier; no refresh |
-   | ROM / PROM / EPROM / EEPROM | No | Holds firmware |
-   | Flash (SSD, pen drive) | No | A type of EEPROM |
+   | DRAM | হ্যাঁ | Main memory; বারবার refresh করতে হয় |
+   | SRAM | হ্যাঁ | Cache; দ্রুত ও দামি, refresh লাগে না |
+   | ROM | না | BIOS-এর মতো firmware |
+   | Flash (SSD, pen drive) | না | স্থায়ী storage |
 
-   - RAM = read/write, random access, temporary. ROM = mostly read-only, permanent.
+   - এক লাইনে: RAM = অস্থায়ী, পড়া ও লেখা দুটিই হয়; ROM = স্থায়ী, প্রধানত পড়ার জন্য।
 
    </blockquote>
    </details>
@@ -541,30 +554,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Dot Matrix Printer.** A dot matrix printer is an *impact* printer: its pins physically strike the paper, so the force goes through several layers and prints carbon copies at once.
+   **সঠিক উত্তর: (c) Dot Matrix Printer।** এটি pin দিয়ে কাগজে সত্যি সত্যি আঘাত করে, তাই নিচের carbon copy-তেও লেখা উঠে যায়।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   A dot matrix printer has a print head with a column of small pins (usually 9 or 24). The pins hit an inked ribbon against the paper and form each character from dots. Because it uses real force, the impact also marks the carbon or carbonless sheets under the top page. This is why banks, post offices and shops use it for multi-part deposit slips, passbooks, invoices and continuous forms. It is slow and noisy, but cheap to run.
+   - **Multi-part slip:** একসঙ্গে জোড়া কয়েক পাতার form। উপরের পাতায় লিখলে নিচের পাতায়ও ছাপ পড়ে, যেমন bank-এর deposit slip-এর গ্রাহক কপি।
+   - Carbon copy-তে ছাপ ফেলতে **চাপ** লাগে। কলম দিয়ে জোরে লিখলে যেমন নিচের পাতায় ওঠে।
+   - **Impact printer:** যে printer কাগজে আঘাত করে ছাপে। **Non-impact printer:** যেটি আঘাত না করে কালি, toner বা তাপ দিয়ে ছাপে।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **(a) Laser Printer** — non-impact; it fuses toner onto one sheet, so it cannot make carbon copies.
-   - **(b) Inkjet Printer** — non-impact; it sprays ink droplets on one sheet only.
-   - **(d) Thermal Printer** — non-impact; it uses heat on special heat-sensitive paper (ATM and POS receipts), with no pressure to make copies.
+   - ধাপ ১: একবারে কয়েক পাতায় ছাপতে চাপ চাই, অর্থাৎ impact printer চাই।
+   - ধাপ ২: Dot matrix printer-এর মাথায় এক সারি ছোট pin থাকে (সাধারণত 9 বা 24টি)। Pin কালিমাখা ribbon-এ আঘাত করে, আর ছোট ছোট dot মিলে অক্ষর হয়।
+   - ধাপ ৩: সেই আঘাতের চাপ নিচের পাতাতেও পৌঁছায়। চারটি অপশনের মধ্যে শুধু এটিই impact printer।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Printer | Impact? | Prints with | Typical use |
-   |---|---|---|---|
-   | Dot matrix | Yes | Pins + ribbon | Multi-part forms, passbooks |
-   | Daisy wheel | Yes | Character wheel | Letter-quality text (old) |
-   | Line printer | Yes | Drum / chain | High-volume printouts |
-   | Laser | No | Toner + laser + fuser | Office documents |
-   | Inkjet | No | Liquid ink droplets | Photos, home use |
-   | Thermal | No | Heat on thermal paper | POS / ATM receipts, labels |
+   - (a) Laser printer toner গলিয়ে এক পাতায় বসায়, আঘাত করে না।
+   - (b) Inkjet printer তরল কালির ফোঁটা ছিটায়, নিচের পাতায় কিছুই যায় না।
+   - (d) Thermal printer তাপে বিশেষ কাগজ কালো করে। ATM বা দোকানের রসিদে লাগে, তবে carbon copy হয় না।
 
-   - Dot matrix speed is measured in CPS (characters per second); laser in PPM (pages per minute).
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Printer | Impact? | কী দিয়ে ছাপে |
+   |---|---|---|
+   | Dot matrix, daisy wheel, line printer | হ্যাঁ | আঘাত + ribbon |
+   | Laser | না | Toner (গুঁড়া) |
+   | Inkjet | না | তরল কালি |
+   | Thermal | না | তাপ |
+
+   - Dot matrix শব্দ করে ও ছাপার মান কম, তবে চালানোর খরচ কম।
+   - গতির একক: dot matrix-এ CPS (character per second), laser-এ PPM (page per minute)।
 
    </blockquote>
    </details>
@@ -581,25 +601,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Laser Printer.** A laser printer prints with **toner**, a fine dry plastic powder, and gives sharp, high-quality pages at high speed.
+   **সঠিক উত্তর: (c) Laser Printer।** Toner নামের শুকনো গুঁড়া কালি ব্যবহার করে laser printer, আর এর ছাপাও খুব স্পষ্ট।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   Inside a laser printer, a laser beam "draws" the page on a charged drum. Toner powder sticks only to the drawn parts. The drum rolls the toner onto the paper, and the **fuser** (a hot roller plus a pressure roller) melts the toner into the paper. Because the laser spot is very small, the text is crisp, so laser printers are the standard choice for office documents.
+   Printer চেনার সহজ উপায় হলো দেখা, সেটি কী দিয়ে ছাপে:
 
-   **Why the other options are wrong**
+   | Printer | কী দিয়ে ছাপে |
+   |---|---|
+   | Laser | **Toner**: খুব মিহি শুকনো গুঁড়া |
+   | Inkjet | তরল কালির ছোট ফোঁটা |
+   | Dot matrix | কালিমাখা ribbon-এ pin-এর আঘাত |
+   | Thermal | তাপ আর বিশেষ কাগজ, কালি লাগে না |
 
-   - **(a) Inkjet Printer** — sprays tiny drops of liquid ink, not toner. Good for colour photos.
-   - **(b) Dot Matrix Printer** — pins strike an ink ribbon; low print quality.
-   - **(d) Thermal Printer** — uses heat on heat-sensitive paper; no ink or toner at all.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   প্রশ্নে "toner" শব্দটি দেখলেই laser printer ধরা যায়। এটি কীভাবে ছাপে, সহজ করে দেখুন:
 
-   - Laser printer consumables: toner cartridge, drum (imaging) unit, fuser.
-   - Photocopiers use the same method (electrophotography / xerography).
-   - Laser and inkjet are **non-impact** printers; dot matrix and daisy wheel are **impact** printers.
-   - Print resolution is measured in DPI (dots per inch); speed of page printers in PPM (pages per minute).
-   - Toner smears on the page = fuser problem; repeated marks down the page = drum problem.
+   - ধাপ ১: ভেতরে একটি গোল **drum** থাকে, তাতে বৈদ্যুতিক charge দেওয়া হয়।
+   - ধাপ ২: Laser আলো drum-এর উপর লেখার অদৃশ্য ছাপ আঁকে।
+   - ধাপ ৩: Toner শুধু সেই ছাপের জায়গায় লেগে যায়, তারপর কাগজে চলে আসে।
+   - ধাপ ৪: **Fuser** নামের গরম roller toner গলিয়ে কাগজে পাকা করে।
+
+   Laser-এর আলোকবিন্দু খুব ছোট, তাই অক্ষরের কিনারা ধারালো হয়। প্রশ্নের "high-quality" কথাটা এখান থেকেই আসে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Inkjet-ও ভালো ছাপে, বিশেষ করে রঙিন ছবি, কিন্তু তরল কালি দিয়ে।
+   - (b) Dot matrix-এর লেখা dot দিয়ে তৈরি, তাই মান কম।
+   - (d) Thermal printer-এ কালি বা toner কিছুই নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Laser ও inkjet = **non-impact**; dot matrix ও daisy wheel = **impact** printer।
+   - Photocopier-ও একই পদ্ধতিতে toner দিয়ে কাজ করে।
+   - ছাপার সূক্ষ্মতার একক **DPI** (dot per inch), গতির একক **PPM** (page per minute)।
+   - ছোঁয়া লাগলে toner মুছে গেলে সমস্যা fuser-এ।
 
    </blockquote>
    </details>
@@ -616,29 +653,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Dome Camera.** Dome cameras are the usual choice for indoor surveillance in banks and offices because they are compact, discreet, cover a wide area and are hard to tamper with.
+   **সঠিক উত্তর: (d) Dome Camera।** ঘরের ছাদে লাগানোর জন্য গোল গম্বুজের মতো এই camera-ই bank আর office-এ বেশি দেখা যায়।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   A dome camera sits inside a round, tinted dome that is fixed to the ceiling. People cannot easily see which way the lens points, so the camera deters wrongdoing without being obvious. The dome also protects the lens from being knocked or turned (many are vandal-resistant), and its wide view can cover a whole lobby, teller area or corridor. It also looks neat indoors.
+   - **CCTV (Closed-Circuit Television):** নিরাপত্তার জন্য লাগানো camera-র ব্যবস্থা। এর ছবি সবাই দেখে না, শুধু নির্দিষ্ট screen আর recorder-এ যায়।
+   - **Dome** মানে গম্বুজ। Camera-টি আধা গোল ঢাকনার ভেতরে থাকে, সাধারণত ছাদে লাগানো।
+   - **Bullet camera** লম্বা নলের মতো, দেয়াল থেকে বেরিয়ে থাকে।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **(a) Bullet Camera** — long, tube-shaped and easy to see; mostly used outdoors and for long-range views such as gates, car parks and boundaries.
-   - **(b) Action Camera** — a small personal camera (e.g. GoPro) for sports and travel, not fixed surveillance.
-   - **(c) Thermal Camera** — sees heat, not normal images; used for perimeter security, firefighting and fever screening. Too costly and not suited to identify faces at a counter.
+   - ধাপ ১: প্রশ্নে "inside" আছে, অর্থাৎ ঘরের ভেতরের camera চাই।
+   - ধাপ ২: ভেতরে দরকার এমন camera যা কম জায়গা নেয়, চোখে লাগে না, আর অনেকটা জায়গা দেখে।
+   - ধাপ ৩: Dome camera-র ঢাকনার কারণে lens কোন দিকে তাক করা, বাইরে থেকে বোঝা কঠিন। কেউ হাত দিয়ে সহজে ঘুরিয়েও দিতে পারে না। তাই bank-এর lobby আর counter-এর জন্য এটি মানানসই।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Camera | Best use |
+   - (a) Bullet camera সাধারণত বাইরে লাগে: gate, parking, সীমানা। এটি দূরের জিনিস ভালো দেখে আর সহজেই চোখে পড়ে।
+   - (b) Action camera ছোট ব্যক্তিগত camera (যেমন GoPro), খেলা বা ভ্রমণে লাগে।
+   - (c) Thermal camera আলো নয়, তাপ দেখে। এতে মানুষের মুখ চেনা কঠিন, তাই counter-এ কাজে আসে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Camera | কোথায় ভালো |
    |---|---|
-   | Dome | Indoor ceilings: banks, offices, shops |
-   | Bullet | Outdoor, long range, visible deterrent |
-   | PTZ (Pan-Tilt-Zoom) | Large areas, operator can move and zoom |
-   | IP camera | Sends video over a network (to an NVR) |
-   | Analog CCTV camera | Sends video over coaxial cable (to a DVR) |
+   | Dome | ঘরের ভেতর, ছাদে |
+   | Bullet | বাইরে, দূরের দৃশ্য |
+   | PTZ (Pan-Tilt-Zoom) | বড় জায়গা; ঘোরানো আর zoom করা যায় |
 
-   - CCTV = Closed-Circuit Television. DVR records analog cameras; NVR records IP cameras.
+   - **DVR** = analog camera-র recorder, coaxial cable লাগে।
+   - **NVR** = IP camera-র recorder, network cable লাগে।
 
    </blockquote>
    </details>
@@ -692,29 +736,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) CPU.** The CPU is the core of the computer itself, so it is not a peripheral. A *peripheral* is an extra device connected to the computer to give input, show output or store data.
+   **সঠিক উত্তর: (c) CPU।** CPU computer-এর মূল অংশ, বাইরে থেকে যোগ করা সহায়ক যন্ত্র নয়।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   A computer system has a central part (the CPU and main memory, inside the system unit) and **peripheral devices** around it. Peripherals are added to the core to let it talk to the outside world. Without peripherals the computer still exists, but without the CPU there is no computer at all. So the CPU — the "brain" that executes instructions with its ALU and control unit — is never counted as a peripheral.
+   - **Peripheral** শব্দটি এসেছে periphery থেকে, যার মানে "চারপাশ" বা "কিনারা"। তাই **peripheral device** = মূল computer-এর চারপাশে লাগানো সহায়ক যন্ত্র। এগুলো দিয়ে data ঢোকানো, ফল দেখা বা data জমা রাখা হয়।
+   - **CPU (Central Processing Unit):** এখানে central মানে "কেন্দ্রীয়"। সব হিসাব আর নির্দেশ পালন এখানেই হয়।
 
-   **Why the other options are wrong**
+   নামেই উত্তর লুকানো: একটি **কেন্দ্রে**, অন্যগুলো **চারপাশে**।
 
-   - **(a) Keyboard** — an input peripheral.
-   - **(b) Mouse** — an input (pointing) peripheral.
-   - **(d) Printer** — an output peripheral.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: প্রশ্নে **NOT** আছে, তাই যেটি peripheral নয় সেটি খুঁজতে হবে।
+   - ধাপ ২: প্রতিটির বেলায় ভাবুন, এটি খুলে নিলে কি computer আর computer থাকে? Keyboard, mouse বা printer খুললেও থাকে।
+   - ধাপ ৩: CPU খুলে নিলে কোনো নির্দেশই চলবে না। তাই CPU মূল অংশ।
 
-   | Category | Examples |
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Keyboard: লেখা ঢোকানোর যন্ত্র, input peripheral।
+   - (b) Mouse: pointer নাড়ানো ও click করার যন্ত্র, input peripheral।
+   - (d) Printer: কাগজে ফল দেয়, output peripheral।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | ধরন | উদাহরণ |
    |---|---|
-   | Input peripherals | Keyboard, mouse, scanner, joystick, microphone, webcam, light pen |
-   | Output peripherals | Monitor, printer, speaker, projector, plotter |
-   | Input + output | Touchscreen, modem, network card, headset with mic |
-   | Storage peripherals | External HDD, pen drive, DVD drive |
-   | Not peripherals | CPU, main memory (RAM), motherboard |
+   | Input peripheral | Keyboard, mouse, scanner, microphone, webcam |
+   | Output peripheral | Monitor, printer, speaker, projector |
+   | Input ও output দুটিই | Touchscreen, modem |
+   | Storage peripheral | External HDD, pen drive |
+   | Peripheral **নয়** | CPU, RAM, motherboard |
 
-   - CPU = ALU + CU (control unit) + registers.
+   - CPU = ALU (হিসাব ও তুলনা করে) + Control Unit (সবাইকে নির্দেশ দেয়) + register (খুব ছোট দ্রুত memory)।
 
    </blockquote>
    </details>
@@ -731,32 +784,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Program Counter.** The Program Counter (PC) holds the memory address of the **next** instruction the CPU will fetch.
+   **সঠিক উত্তর: (b) Program Counter।** এরপর কোন instruction আনতে হবে, তার address লেখা থাকে Program Counter-এ।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   The CPU runs a program in the *fetch–decode–execute* cycle. At the start of each cycle, the address in the PC is copied into the MAR (Memory Address Register), the instruction at that address is read from memory, and it is placed in the Instruction Register. Right after the fetch, the PC is increased to point to the next instruction. A jump, branch or function call changes the PC to a new address. In Intel 8086 the PC is called the **IP** (Instruction Pointer).
+   - **Instruction:** CPU-কে দেওয়া একটি ছোট নির্দেশ, যেমন "যোগ করো"।
+   - **Address:** memory-র প্রতিটি ঘরের নম্বর। Program চলার সময় instruction-গুলো memory-তে পরপর থাকে।
+   - **Register:** CPU-র ভেতরের খুব ছোট আর খুব দ্রুত memory।
+   - **Fetch:** memory থেকে instruction তুলে আনা।
 
-   ![CPU block diagram showing ALU, PC, IR, MAR, MDR, control unit, accumulator and general purpose registers connected to memory and I/O through buses](images/microprocessor-and-computer-architecture-von-neumann-cpu-registers-memory.webp)
-   *Figure: Registers inside the CPU and their link to memory. Source: GeeksforGeeks.*
+   বই পড়ার সময় bookmark যেমন বলে দেয় এরপর কোন পাতা, Program Counter (PC) তেমনি বলে দেয় এরপর কোন address।
 
-   **Why the other options are wrong**
+   ![PC-তে 101, যা memory-র পরের instruction SUB-কে দেখায়; IR-এ আছে এখনকার instruction ADD](images/computer-fundamental-program-counter-next-0019.svg)
+   *সবুজ তীরটি দেখুন: PC পরের ঘরের ঠিকানা রাখে, আর IR রাখে এখনকার instruction।*
 
-   - **(a) Instruction Register** — holds the instruction **currently** being decoded/executed, not the next address.
-   - **(c) Index Register** — holds an offset used to calculate addresses of array elements (indexed addressing).
-   - **(d) General Purpose Register** — holds temporary data or results during calculations.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: ধরুন PC-তে আছে 100। CPU সেই address থেকে `ADD` তুলে এনে Instruction Register (IR)-এ রাখে।
+   - ধাপ ২: সঙ্গে সঙ্গে PC বেড়ে 101 হয় (ছবিতে সহজ করতে প্রতি instruction এক ঘরের ধরা হয়েছে)।
+   - ধাপ ৩: CPU যখন `ADD` চালাচ্ছে, PC তখন পরেরটির address নিয়ে তৈরি। প্রশ্নে "next instruction"-এর "address" চাওয়া হয়েছে, তাই উত্তর Program Counter।
 
-   | Register | Holds |
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Instruction Register রাখে **এখনকার** instruction-টি নিজেই, পরেরটির address নয়। সবচেয়ে বেশি ভুল হয় এখানে।
+   - (c) Index Register array-র মতো পরপর data-র address হিসাব করতে সাহায্য করে।
+   - (d) General Purpose Register হিসাবের সময় সাময়িক data রাখে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Register | কী রাখে |
    |---|---|
-   | PC (Program Counter) | Address of next instruction |
-   | IR (Instruction Register) | Current instruction |
-   | MAR | Address of memory location to read/write |
-   | MDR / MBR | Data being read from or written to memory |
-   | Accumulator (AC) | Result of ALU operations |
-   | SP (Stack Pointer) | Address of top of stack |
-   | Flag / Status register | Condition bits: zero, carry, sign, overflow |
+   | PC | **পরের** instruction-এর address |
+   | IR | **এখনকার** instruction |
+   | MAR | যে memory ঘরে পড়া বা লেখা হবে তার address |
+   | MDR / MBR | Memory থেকে আসা বা যাওয়া data |
+   | Accumulator | ALU-র হিসাবের ফল |
+   | Stack Pointer | Stack-এর উপরের ঘরের address |
+
+   - Intel 8086-এ একই কাজের register-এর নাম **IP** (Instruction Pointer)।
+   - Jump বা function call হলে PC-তে নতুন address বসে।
 
    </blockquote>
    </details>
@@ -773,25 +839,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) instruction opcode.** An opcode is not a storage place. It is a **field inside an instruction** that tells the CPU which operation to do.
+   **সঠিক উত্তর: (b) instruction opcode।** Opcode কোনো রাখার জায়গা নয়, এটি instruction-এর ভেতরের একটি অংশ।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   A machine instruction is usually split into parts: the *opcode* (operation code, e.g. ADD, LOAD, JUMP) and the *operands* (the data or addresses it works on). So the opcode is a piece of information, a bit pattern, not a device that stores data. All the other three choices are real storage inside the processor, so they are forms of memory.
+   - **Memory:** যেখানে data বা instruction **রাখা** যায়। বড় হোক বা ছোট, জায়গা হতে হবে।
+   - **Instruction:** CPU-কে দেওয়া নির্দেশ। এর দুটি ভাগ:
 
-   **Why the other options are wrong**
+   | ভাগ | কী বলে | উদাহরণ: `ADD A, B` |
+   |---|---|---|
+   | **Opcode** (operation code) | কী কাজ করতে হবে | `ADD` |
+   | **Operand** | কার উপর করতে হবে | `A, B` |
 
-   - **(a) Translation lookaside buffer (TLB)** — a small, fast cache that stores recent virtual-to-physical address translations (page table entries). It is memory.
-   - **(c) Instruction cache** — a fast cache (SRAM) that stores recently used instructions near the CPU. It is memory.
-   - **(d) Instruction Register** — a register that stores the instruction being executed. Registers are the fastest memory.
+   তাহলে opcode হলো তথ্য, আর memory হলো সেই তথ্য রাখার জায়গা। চিঠির লেখা আর আলমারি যেমন এক জিনিস নয়।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - Instruction format: `Opcode | Operand(s)`; the opcode says *what* to do, the operand says *on what*.
-   - TLB hit → address found fast; TLB miss → CPU walks the page table in main memory.
-   - Level 1 cache is often split into an **instruction cache** and a **data cache** (Harvard style).
-   - Memory inside the CPU: registers, caches, TLB. Outside: RAM, ROM, disk.
-   - This question is from GATE CS 2002.
+   - ধাপ ১: প্রতিটি অপশনে জিজ্ঞাসা করুন, "এর ভেতরে কি কিছু রাখা যায়?"
+   - ধাপ ২: TLB, instruction cache আর instruction register, তিনটিতেই রাখা যায়।
+   - ধাপ ৩: Opcode-এ কিছু রাখা যায় না। বরং opcode নিজেই অন্য memory-তে থাকে। তাই এটিই memory নয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Translation Lookaside Buffer (TLB) একটি ছোট দ্রুত cache। Program-এর ব্যবহার করা virtual address আসলে RAM-এর কোন physical address, তার সাম্প্রতিক তালিকা রাখে।
+   - (c) Instruction cache সম্প্রতি ব্যবহার করা instruction CPU-র কাছে রাখে।
+   - (d) Instruction Register এখন যে instruction চলছে সেটি রাখে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Opcode = **কী** করবে; operand = **কার উপর** করবে।
+   - CPU-র ভেতরের memory: register, cache, TLB। বাইরের: RAM, ROM, disk।
+   - TLB-তে address পেলে **TLB hit**, না পেলে **TLB miss**; miss হলে page table দেখতে হয়।
+   - প্রশ্নটি ভারতের GATE CS 2002 পরীক্ষায়ও এসেছিল।
 
    </blockquote>
    </details>
@@ -802,23 +881,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer:** Three optical storage media are **CD (Compact Disc)**, **DVD (Digital Versatile Disc)** and **Blu-ray Disc (BD)**.
+   **সঠিক উত্তর: CD, DVD আর Blu-ray Disc।** তিনটিতেই data পড়া হয় laser আলো দিয়ে, তাই এগুলো optical storage।
 
-   **Why these are optical**
+   - **CD:** Compact Disc
+   - **DVD:** Digital Versatile Disc
+   - **Blu-ray Disc (BD)**
 
-   *Optical storage* stores data as tiny marks on a spinning disc and reads them with a **laser**. On a pressed disc the data is a spiral track of *pits* (small hollows) and *lands* (flat areas). The laser light reflects differently from pits and lands, and the drive turns this change into 0s and 1s. Recordable discs (CD-R, DVD-R) have a dye layer that a stronger laser "burns" to copy the same effect. A shorter laser wavelength makes a smaller spot, so pits can be packed closer and the disc holds more data. That is why Blu-ray holds far more than a CD.
+   **আগে বেসিকটা বুঝি**
 
-   **Remember for the exam**
+   - **Optical** মানে আলো-সম্পর্কিত। যে storage-এ আলো (laser) দিয়ে data পড়া ও লেখা হয়, সেটিই **optical storage**।
+   - Disc-এর গায়ে খুব ছোট গর্ত থাকে, নাম **pit**। গর্তের মাঝের সমান জায়গার নাম **land**।
 
-   | Disc | Laser | Wavelength | Capacity (single layer) |
+   ![Disc-এর track-এ pit ও land; laser land-এ পড়লে আলো ভালো ফেরে, pit-এ পড়লে কম ফেরে](images/computer-fundamental-optical-pits-lands-0021.svg)
+   *দুটি laser তুলনা করুন: land থেকে আলো বেশি ফেরে, pit থেকে কম।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Disc ঘোরে, আর laser তার track-এর উপর পড়ে।
+   - ধাপ ২: Pit আর land থেকে আলো আলাদাভাবে ফেরে। Sensor সেই বদল ধরে।
+   - ধাপ ৩: Pit থেকে land বা land থেকে pit-এ **বদল** হলে 1, বদল না হলে 0 ধরা হয়।
+   - ধাপ ৪: এভাবে পড়া হয় এমন প্রচলিত তিনটি disc হলো CD, DVD ও Blu-ray।
+
+   Laser-এর wavelength (তরঙ্গদৈর্ঘ্য) যত ছোট, আলোর বিন্দু তত সরু হয়। তখন pit ছোট করা যায়, আর একই মাপের disc-এ বেশি data ধরে।
+
+   | Disc | Laser | Wavelength | এক layer-এ ধারণক্ষমতা |
    |---|---|---|---|
-   | CD | Infrared | 780 nm | about 700 MB (80 min audio) |
-   | DVD | Red | 650 nm | 4.7 GB (dual layer 8.5 GB) |
-   | Blu-ray | Blue-violet | 405 nm | 25 GB (dual layer 50 GB) |
+   | CD | Infrared | 780 nm | প্রায় 700 MB |
+   | DVD | লাল | 650 nm | 4.7 GB |
+   | Blu-ray | নীল-বেগুনি | 405 nm | 25 GB |
 
-   - CD-ROM = read only; CD-R = write once; CD-RW = rewritable.
-   - Optical discs are non-volatile, secondary storage.
-   - Not optical: HDD and floppy (magnetic), SSD and pen drive (flash/semiconductor).
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - CD-ROM = শুধু পড়া যায়; CD-R = একবার লেখা যায়; CD-RW = বারবার লেখা যায়।
+   - Optical disc হলো secondary ও non-volatile storage (বিদ্যুৎ ছাড়াও data থাকে)।
+   - Optical **নয়**: HDD, floppy disk, magnetic tape (magnetic); SSD, pen drive (flash)।
 
    </blockquote>
    </details>
@@ -866,36 +962,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer:** The 8086 block diagram has two main units: the **Bus Interface Unit (BIU)** and the **Execution Unit (EU)**.
+   **সঠিক উত্তর: Bus Interface Unit (BIU) আর Execution Unit (EU)।** 8086-এর block diagram এই দুটি বড় ভাগে ভাগ করা। (প্রশ্নের মূল table-টি এখানে নেই, তাই প্রধান অংশগুলোর নাম দেওয়া হলো।)
 
-   **How the two units work**
+   **আগে বেসিকটা বুঝি**
 
-   The Intel 8086 is a 16-bit microprocessor with a 20-bit address bus, so it can address 1 MB of memory. It splits its work into two units that run at the same time. This overlap is called *pipelining*: while the EU executes one instruction, the BIU already fetches the next bytes.
+   - **8086:** Intel-এর একটি 16-bit microprocessor, অর্থাৎ একবারে 16 bit নিয়ে কাজ করে।
+   - **Block diagram:** যন্ত্রের ভেতরে কোন অংশ কার সঙ্গে যুক্ত, তার নকশা।
+   - **Bus:** তারের গুচ্ছ, যা দিয়ে data আর address চলাচল করে।
 
-   - **BIU (Bus Interface Unit)** — talks to memory and I/O. It fetches instruction bytes, reads/writes data and makes the 20-bit physical address. It holds:
-     - Segment registers: CS, DS, SS, ES (16-bit each)
-     - Instruction Pointer (IP)
-     - Address adder (Σ): physical address = segment × 10H + offset
-     - 6-byte instruction (prefetch) queue
-   - **EU (Execution Unit)** — decodes and executes instructions. It holds:
-     - 16-bit ALU
-     - Control unit / instruction decoder
-     - General purpose registers: AX, BX, CX, DX (each splits into 8-bit halves, e.g. AH and AL)
-     - Pointer and index registers: SP, BP, SI, DI
-     - Flag register
+   রেস্তোরাঁর কথা ভাবুন। একজন বাজার থেকে জিনিস এনে সাজিয়ে রাখেন (**BIU**), আরেকজন রান্না করেন (**EU**)। দুজন একসঙ্গে কাজ করলে সময় বাঁচে।
 
-   ![Block diagram of the 8086 microprocessor showing the BIU with segment registers, IP, address adder and 6-byte queue, and the EU with general purpose registers, ALU, control unit and flags](images/microprocessor-and-computer-architecture-8086-block-diagram-biu-eu.jpg)
-   *Figure: 8086 block diagram split into BIU and EU. Source: GeeksforGeeks.*
+   ![8086-এর block diagram: BIU-তে segment register, IP, address adder ও 6-byte queue; EU-তে general purpose register, ALU, control unit ও flag](images/microprocessor-and-computer-architecture-8086-block-diagram-biu-eu.jpg)
+   *দেখুন, memory-র সঙ্গে যোগাযোগ শুধু BIU-র; EU কাজ পায় queue থেকে।*
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Item | Value |
-   |---|---|
-   | Data bus / ALU | 16-bit |
-   | Address bus | 20-bit (1 MB memory) |
-   | Instruction queue | 6 bytes (8088 has 4 bytes) |
-   | Flags | 9 in total: 6 status (CF, PF, AF, ZF, SF, OF) + 3 control (TF, IF, DF) |
-   | Example | CS = 1000H, IP = 0020H → physical address 10020H |
+   | | BIU | EU |
+   |---|---|---|
+   | কাজ | Memory ও I/O থেকে instruction ও data আনা-নেওয়া | Instruction বুঝে চালানো |
+   | Register | Segment register: CS, DS, SS, ES; সঙ্গে IP | AX, BX, CX, DX; SP, BP, SI, DI; flag register |
+   | অন্য অংশ | Address adder, 6-byte instruction queue | 16-bit ALU, control unit, instruction decoder |
+
+   - ধাপ ১: BIU memory থেকে instruction এনে **queue**-তে (লাইনে) সাজায়।
+   - ধাপ ২: EU লাইনের সামনে থেকে একটি নিয়ে চালায়।
+   - ধাপ ৩: EU চালানোর সময়েই BIU পরেরগুলো আনতে থাকে। একসঙ্গে চলার এই কৌশলের নাম **pipelining**।
+
+   **Address কীভাবে হয়:** 8086-এর address 20 bit, কিন্তু register 16 bit। তাই adder দুটি register মেলায়: physical address = segment × 10H + offset। যেমন CS = 1000H, IP = 0020H হলে 10000H + 0020H = **10020H**।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Data bus ও ALU 16-bit; address bus 20-bit, তাই $2^{20}$ byte = 1 MB memory।
+   - Queue: 8086-এ 6 byte, 8088-এ 4 byte।
+   - Flag মোট 9টি: 6টি status (CF, PF, AF, ZF, SF, OF) ও 3টি control (TF, IF, DF)।
+   - IP আর segment register থাকে **BIU**-তে, EU-তে নয়।
 
    </blockquote>
    </details>
@@ -912,32 +1011,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) ROM.** ROM (Read-Only Memory) is non-volatile: it keeps its contents even when the power is switched off.
+   **সঠিক উত্তর: (c) ROM।** বিদ্যুৎ বন্ধ হলেও ROM-এর লেখা মোছে না।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   *Non-volatile* memory does not need power to hold data. ROM is written once at the factory (or by special programming) and is mainly read afterwards. That is why it stores firmware such as the BIOS/boot program, which must be there the moment the computer is switched on. Modern "ROM" is usually flash memory (a kind of EEPROM), so it can be updated, but it is still non-volatile.
+   - **Volatile memory:** বিদ্যুৎ গেলেই সব ভুলে যায়। যেন হোয়াইটবোর্ডের লেখা, যা দিনশেষে মুছে যায়।
+   - **Non-volatile memory:** বিদ্যুৎ ছাড়াও মনে রাখে। যেন ছাপানো বই।
+   - **ROM (Read-Only Memory):** এমন memory যা প্রধানত পড়ার জন্য, লেখা হয় আগেই।
 
-   ![RAM modules labelled temporary and volatile beside a ROM chip labelled permanent and non-volatile](images/computer-fundamental-ram-vs-rom.webp)
-   *Figure: RAM is temporary and volatile; ROM is permanent and non-volatile. Source: GeeksforGeeks.*
+   ![বামে RAM, লেখা আছে temporary ও volatile; ডানে ROM chip, লেখা আছে permanent ও non-volatile](images/computer-fundamental-ram-vs-rom.webp)
+   *বামের RAM অস্থায়ী, ডানের ROM স্থায়ী।*
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **(a) RAM** — main memory; loses all data at power-off.
-   - **(b) Cache** — fast SRAM near the CPU; volatile.
-   - **(d) Register** — tiny storage inside the CPU; volatile.
+   - ধাপ ১: Computer চালু করার মুহূর্তে RAM খালি থাকে। তাহলে প্রথম program-টি কোথা থেকে আসবে?
+   - ধাপ ২: সেটি এমন জায়গায় থাকতে হবে, যেখানে বিদ্যুৎ ছাড়াও data থাকে। তাই BIOS রাখা হয় ROM-এ।
+   - ধাপ ৩: RAM, cache, register তিনটিই বিদ্যুৎ ছাড়া খালি হয়ে যায়। তাই non-volatile শুধু ROM।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | ROM type | How it is written | Erased by |
-   |---|---|---|
-   | Mask ROM | At the factory | Cannot erase |
-   | PROM | Once, by the user | Cannot erase |
-   | EPROM | By programmer | Ultraviolet (UV) light |
-   | EEPROM | Electrically | Electric signal, byte by byte |
-   | Flash | Electrically | Electric signal, block by block |
+   - (a) RAM: চলমান program-এর অস্থায়ী জায়গা, volatile।
+   - (b) Cache: CPU-র কাছের দ্রুত memory (SRAM), volatile।
+   - (d) Register: CPU-র ভেতরের সবচেয়ে ছোট ও দ্রুত memory, volatile।
 
-   - Other non-volatile storage: HDD, SSD, pen drive, CD/DVD, magnetic tape.
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | ROM-এর ধরন | কীভাবে মোছা যায় |
+   |---|---|
+   | Mask ROM | মোছা যায় না, কারখানাতেই লেখা |
+   | PROM | মোছা যায় না, ব্যবহারকারী একবার লিখতে পারেন |
+   | EPROM | Ultraviolet (UV) আলো দিয়ে |
+   | EEPROM | বিদ্যুৎ দিয়ে, সাধারণত এক এক byte করে |
+   | Flash | বিদ্যুৎ দিয়ে, block ধরে |
+
+   - অন্য non-volatile storage: HDD, SSD, pen drive, CD/DVD, magnetic tape।
+   - এখনকার BIOS থাকে flash memory-তে, তাই update করা যায়।
 
    </blockquote>
    </details>
@@ -954,31 +1062,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Slots of CPU.** Expansion cards are pushed into the **expansion slots** on the motherboard. In this question "CPU" means the system unit (the computer box), not the processor chip.
+   **সঠিক উত্তর: (a) Slots of CPU।** Expansion card বসে motherboard-এর expansion slot-এ। এখানে "CPU" বলতে processor chip নয়, computer-এর পুরো বাক্সটা বোঝানো হয়েছে।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   An *expansion card* is a small circuit board that adds a new feature to a computer, such as a better graphics card, a network card or a sound card. It fits into a long connector on the motherboard called an *expansion slot* (or bus slot). The slot connects the card to the system's bus, so the CPU can talk to it. Many people loosely call the whole cabinet the "CPU", which is the meaning used in this option.
+   - **Expansion** মানে বাড়ানো। **Expansion card** হলো ছোট circuit board, যা computer-এ নতুন ক্ষমতা যোগ করে। যেমন ভালো ছবির জন্য graphics card, network-এর জন্য network card।
+   - **Slot:** motherboard-এর লম্বা সরু খাঁজ, যেখানে card চেপে বসানো হয়।
+   - **"CPU":** আসল অর্থ processor। তবে অনেকে computer-এর বাক্সটাকেই (system unit) CPU বলেন। এই অপশনে সেই কথ্য অর্থটাই ধরা হয়েছে।
 
-   ![Motherboard with labelled PCI slot, AGP slot, RAM slots, CPU slot, southbridge and power connector](images/computer-fundamental-motherboard-parts.webp)
-   *Figure: Expansion slots (PCI, AGP) on a motherboard. Source: GeeksforGeeks.*
+   ![Motherboard-এ চিহ্নিত PCI slot, AGP slot, RAM slot, CPU slot ও power connector](images/computer-fundamental-motherboard-parts.webp)
+   *PCI ও AGP লেখা জায়গাগুলো দেখুন, এগুলোই expansion slot।*
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **(b) Hard Disk of CPU** — a hard disk stores data; nothing plugs into it.
-   - **(c) Peripheral Devices** — peripherals are outside devices (keyboard, printer); cards go inside the box.
-   - **(d) None of above** — wrong, because option (a) describes the expansion slots.
+   - ধাপ ১: Card-কে CPU আর RAM-এর সঙ্গে data আদান-প্রদান করতে হয়। তাই সেটি motherboard-এর সঙ্গে যুক্ত হতে হবে।
+   - ধাপ ২: সেই সংযোগের জায়গা expansion slot, যা system unit-এর ভেতরে।
+   - ধাপ ৩: অপশনে "slot" আছে শুধু (a)-তে। তাই উত্তর (a)।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Slot | Year | Note |
+   - (b) Hard disk data জমা রাখে, এর ভেতরে card বসানো যায় না।
+   - (c) Peripheral device হলো keyboard, printer-এর মতো বাইরের সহায়ক যন্ত্র।
+   - (d) (a) ঠিক আছে, তাই "None of above" হবে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Slot | কবে আসে | মূল কথা |
    |---|---|---|
-   | ISA | 1981 | Oldest PC slot |
-   | PCI | 1991 | Replaced ISA |
-   | AGP | 1997 | Only for graphics cards |
-   | PCI Express (PCIe) | 2004 | Replaced PCI and AGP; x1, x4, x8, x16 lanes |
+   | ISA | 1981 | IBM PC-র প্রথম দিকের slot |
+   | PCI | 1990-এর দশকের শুরু (1992-93) | ISA-র জায়গা নেয় |
+   | AGP | 1997 | শুধু graphics card-এর জন্য |
+   | PCI Express (PCIe) | 2003 | PCI ও AGP দুটির জায়গা নেয়; এখনকার standard |
 
-   - Common cards: graphics (VGA) card, network interface card (NIC), sound card, RAID card.
+   - PCIe-র মাপ: x1, x4, x8, x16। Graphics card সাধারণত x16-এ বসে।
+   - প্রচলিত card: graphics card, NIC (network interface card), sound card।
 
    </blockquote>
    </details>
@@ -996,30 +1113,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Printer.** A printer is an output device: it takes data from the computer and puts it on paper.
+   **সঠিক উত্তর: (খ) প্রিন্টার।** Printer computer-এর ফল কাগজে বের করে দেয়, তাই এটি output device।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   An *input device* sends data **into** the computer. An *output device* takes the processed result **out** of the computer in a form people can use. A printer turns digital data into a printed page, called *hard copy*. A monitor shows the result on screen, called *soft copy*.
+   - **Input device:** যা দিয়ে computer-এর **ভেতরে** data বা নির্দেশ যায়। *In* = ভেতরে।
+   - **Output device:** যা দিয়ে computer-এর ফল **বাইরে** আমাদের কাছে আসে। *Out* = বাইরে।
 
-   **Why the other options are wrong**
+   চেনার উপায় একটাই: data কোন দিকে যাচ্ছে? আপনার কাছ থেকে computer-এ গেলে input, computer থেকে আপনার কাছে এলে output।
 
-   - **(ক) Mouse** — input; it sends pointer movement and clicks.
-   - **(গ) Keyboard** — input; it sends key presses.
-   - **(ঘ) Scanner** — input; it reads a paper page and sends its image into the computer.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
-
-   | Input devices | Output devices | Both input and output |
+   | যন্ত্র | Data-র দিক | ধরন |
    |---|---|---|
-   | Keyboard, mouse | Monitor, printer | Touchscreen |
-   | Scanner, joystick | Speaker, projector | Modem, network card |
-   | Microphone, webcam | Plotter, headphone | Headset with mic |
-   | OCR, OMR, MICR, barcode reader | | |
+   | মাউস | আপনি → computer (নড়াচড়া, click) | Input |
+   | **প্রিন্টার** | computer → আপনি (ছাপা কাগজ) | **Output** |
+   | কি বোর্ড | আপনি → computer (লেখা) | Input |
+   | স্ক্যানার | কাগজ → computer (ছবি) | Input |
 
-   - Printer output = hard copy; monitor output = soft copy.
-   - Plotter = output device for large engineering drawings.
-   - MICR is used by banks to read cheques.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) মাউস: pointer-এর নড়াচড়া আর click পাঠায়, input।
+   - (গ) কি বোর্ড: কোন key চাপলেন তা পাঠায়, input।
+   - (ঘ) স্ক্যানার: printer-এর ঠিক উল্টো। কাগজের লেখা বা ছবি computer-এ **ঢোকায়**। কাগজের কাজ দেখে দুটিকে গুলিয়ে ফেলবেন না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Hard copy** = কাগজে ছাপা output (printer, plotter)। **Soft copy** = screen-এ দেখা output (monitor)।
+   - **Plotter** = বড় নকশা বা map আঁকার output device।
+   - Input: keyboard, mouse, scanner, microphone, webcam, joystick, OMR, OCR, MICR, barcode reader।
+   - Output: monitor, printer, speaker, projector, plotter।
+   - দুটিই: touchscreen, modem।
 
    </blockquote>
    </details>
@@ -1036,28 +1160,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Laser.** A CD is read (and written) with a laser beam, so it is an **optical** storage device.
+   **সঠিক উত্তর: (খ) Laser।** CD-র data পড়া হয় laser আলো ফেলে, তাই CD একটি optical storage।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   Data on a CD is stored along one long spiral track as tiny *pits* (hollows) and *lands* (flat areas) on a shiny reflective layer. The drive shines an infrared laser (about 780 nm) on the track while the disc spins. Light bounces back differently from pits and lands, and a sensor turns this change into 0s and 1s. A CD writer uses a stronger laser to change a dye layer on a CD-R or CD-RW.
+   - **Laser:** খুব সরু আর সোজা একটি আলোর রেখা।
+   - **CD (Compact Disc):** চকচকে গোল চাকতি। এর গায়ে একটি লম্বা পেঁচানো পথ (track) থাকে।
+   - Track-এ খুব ছোট গর্ত থাকে, নাম **pit**। গর্তের মাঝের সমান অংশের নাম **land**। এগুলো দিয়েই data লেখা।
 
-   **Why the other options are wrong**
+   আয়নায় আলো ফেললে যেমন ফিরে আসে, CD-তেও তা-ই হয়। তবে pit আর land থেকে আলো সমানভাবে ফেরে না।
 
-   - **(ক) Mechanical** — nothing touches the data surface; reading is done with light.
-   - **(গ) Electrical** — electrical (semiconductor) storage is used in RAM, SSD and pen drives.
-   - **(ঘ) Electro magnetic** — magnetic storage is used in hard disks, floppy disks and magnetic tape.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: CD ঘোরার সময় drive-এর laser (780 nm, চোখে প্রায় দেখা যায় না এমন infrared) track-এ পড়ে।
+   - ধাপ ২: Pit আর land-এর সীমানায় ফিরে আসা আলো বদলায়।
+   - ধাপ ৩: Sensor সেই বদল ধরে 0 ও 1 বানায়। পুরো কাজটাই আলোর, তাই উত্তর Laser।
 
-   | Technology | Examples |
+   CD-R-এ লেখার সময়ও laser লাগে: তাপে dye-এর (রঙের) স্তর বদলে দাগ তৈরি হয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) Mechanical: disc ঘোরাতে motor লাগে ঠিকই, কিন্তু data পড়ার সময় কিছু disc-কে ছোঁয় না।
+   - (গ) Electrical: বৈদ্যুতিক charge দিয়ে data রাখে SSD, pen drive, RAM।
+   - (ঘ) Electro magnetic: চুম্বক দিয়ে data রাখে hard disk, floppy disk, magnetic tape।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | প্রযুক্তি | উদাহরণ |
    |---|---|
    | Optical (laser) | CD, DVD, Blu-ray |
-   | Magnetic | HDD, floppy disk, magnetic tape, card stripe |
-   | Semiconductor / flash | RAM, ROM, SSD, pen drive, memory card |
+   | Magnetic | HDD, floppy disk, magnetic tape |
+   | Semiconductor / flash | SSD, pen drive, memory card |
 
-   - CD ≈ 700 MB; DVD 4.7 GB; Blu-ray 25 GB (single layer).
-   - CD-ROM = read only; CD-R = write once; CD-RW = rewrite many times.
+   - ধারণক্ষমতা: CD প্রায় 700 MB, DVD 4.7 GB, Blu-ray 25 GB (এক layer)।
+   - CD-ROM শুধু পড়া, CD-R একবার লেখা, CD-RW বারবার লেখা।
 
    </blockquote>
    </details>
@@ -1113,29 +1249,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) Monitor.** A monitor shows results on the screen, so it is an **output** device, not an input device.
+   **সঠিক উত্তর: (গ) মনিটর।** Monitor computer-এর ফল আমাদের দেখায়, কিছু ভেতরে পাঠায় না। তাই এটি input নয়, output device।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   An input device lets a user send data or commands into the computer. A monitor does the opposite: it displays the processed result as text, pictures or video. The display it gives is called *soft copy* because it is not on paper.
+   - **Input device** আপনার কথা computer-কে জানায়। যেমন মানুষের চোখ-কান, যা দিয়ে খবর ভেতরে যায়।
+   - **Output device** computer-এর উত্তর আপনাকে জানায়। যেমন মানুষের মুখ, যা দিয়ে কথা বাইরে আসে।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **(ক) Mouse** — input; a pointing device that sends movement and clicks.
-   - **(খ) Keyboard** — input; sends typed characters and commands.
-   - **(ঘ) Joystick** — input; a lever used mainly for games and simulators to send direction.
+   - ধাপ ১: প্রশ্নে আছে "ইনপুট ডিভাইস **নয়**"। তাই চারটির মধ্যে যেটি আলাদা, সেটি খুঁজুন।
+   - ধাপ ২: মাউস, কীবোর্ড, জয়স্টিক তিনটিই হাত দিয়ে চালান, আর এদের সংকেত computer-এ যায়। তাই input।
+   - ধাপ ৩: Monitor-এ আপনি শুধু **দেখেন**। Data computer থেকে আপনার দিকে আসে। তাই output।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Input devices | Output devices |
+   - (ক) মাউস: হাতের নড়াচড়া আর click পাঠায়, input।
+   - (খ) কীবোর্ড: চাপা key-র সংকেত পাঠায়, input।
+   - (ঘ) জয়স্টিক: game বা simulator-এ দিক বোঝানোর হাতল, input।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Input | Output |
    |---|---|
-   | Keyboard, mouse, joystick, trackball | Monitor (CRT, LCD, LED) |
-   | Scanner, light pen, digitizer | Printer, plotter |
-   | Microphone, webcam | Speaker, headphone, projector |
+   | Keyboard, mouse, joystick, trackball | Monitor |
+   | Scanner, light pen, webcam | Printer, plotter |
+   | Microphone | Speaker, projector |
    | OMR, OCR, MICR, barcode reader | |
 
-   - Touchscreen is both input and output.
-   - Monitor sharpness is described by resolution (e.g. 1920 × 1080 pixels); size is measured diagonally in inches.
+   - **Touchscreen** input ও output দুটিই: ছুঁলে সংকেত যায়, আবার ছবিও দেখায়।
+   - Screen-এ দেখা ফল **soft copy**, কাগজে ছাপা ফল **hard copy**।
+   - Monitor-এর আরেক নাম **VDU** (Visual Display Unit)।
+   - Screen-এর মাপ নেওয়া হয় কোনাকুনি, inch-এ; সূক্ষ্মতা মাপা হয় pixel-এ, যেমন 1920 × 1080।
 
    </blockquote>
    </details>
@@ -1441,19 +1586,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: VDU (the third option).** A computer monitor is also called a **Visual Display Unit (VDU)**, because it is the unit that shows the computer's output visually.
+   **সঠিক উত্তর: (গ) VDU।** Monitor-এর পুরোনো নাম Visual Display Unit, সংক্ষেপে VDU।
 
-   The term VDU was common in British English for computer screens and terminals, especially in the CRT era. Today we simply say "monitor" or "display", but exams still ask for the old name.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - **DVU and UVD:** jumbled letters; they are not standard terms.
-   - **CCTV:** Closed-Circuit Television, a video surveillance system with cameras. It is not another name for a computer monitor.
+   নামটি ভেঙে দেখুন, monitor-এর কাজই লেখা আছে:
 
-   **Remember for the exam**
-   - Monitor = VDU = output device; it produces *soft copy* output.
-   - Monitor types: CRT (Cathode Ray Tube, old and bulky), LCD, TFT-LCD (active matrix), LED-backlit LCD, OLED, Plasma.
-   - Screen sharpness is measured as **resolution** (pixels, e.g. 1920 x 1080); screen size is measured diagonally in inches.
-   - A monitor and keyboard together used to be called a *terminal*.
+   - **V = Visual:** চোখে দেখার
+   - **D = Display:** দেখানো
+   - **U = Unit:** যন্ত্র বা অংশ
+
+   অর্থাৎ চোখে দেখার মতো করে দেখায় যে অংশ।
+
+   **মনে রাখার সহজ উপায়**
+
+   - আগে দেখার জিনিস (**V**isual), তারপর দেখানো (**D**isplay), শেষে যন্ত্র (**U**nit)। এই ক্রম মনে রাখলে V-D-U উল্টোপাল্টা হবে না।
+   - নামটি মূলত ব্রিটিশ ইংরেজিতে চলত, CRT (Cathode Ray Tube) নামের ভারী কাচের monitor-এর যুগে। 1990-এর দশকে এর ব্যবহার কমে আসে, এখন সবাই "monitor" বা "display" বলে। তবে পরীক্ষায় পুরোনো নামটি এখনো আসে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) DVU আর (খ) UVD: একই তিনটি অক্ষর এলোমেলো করে বানানো। Monitor-এর এমন কোনো নাম নেই।
+   - (ঘ) CCTV = Closed-Circuit Television, নিরাপত্তা camera-র ব্যবস্থা। এর ছবি monitor-এ দেখা যায় ঠিকই, কিন্তু এটি monitor-এর নাম নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Monitor একটি **output device**, এর ফলকে **soft copy** বলে।
+   - Monitor-এর ধরন: CRT (পুরোনো, ভারী), LCD, LED, OLED।
+   - **Resolution** = পর্দার মোট pixel (ছবির ক্ষুদ্রতম বিন্দু), যেমন 1920 × 1080।
+   - পর্দার মাপ নেওয়া হয় কোনাকুনি, inch-এ।
+   - উত্তর আমেরিকায় একই জিনিসের নাম VDT (Video Display Terminal)।
 
    </blockquote>
    </details>
@@ -1631,23 +1792,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Shift.** A *modifier key* changes what another key does while you hold it down. Shift is a modifier key: Shift + a gives "A", and Shift + 1 gives "!".
+   **সঠিক উত্তর: (A) Shift।** Shift একা প্রায় কিছুই করে না, কিন্তু চেপে ধরে রাখলে অন্য key-র কাজ বদলে দেয়।
 
-   A modifier key does little or nothing when pressed alone. Its job is to change the meaning of the key pressed with it. That is how keyboard shortcuts work, for example Ctrl + C to copy or Alt + F4 to close a window.
+   **আগে বেসিকটা বুঝি**
 
-   ![Standard US QWERTY keyboard layout showing the letter keys with Shift, Ctrl, Alt, Win, Tab, Caps Lock, Backspace and Enter keys](images/computer-fundamental-qwerty-keyboard-layout.png)
-   *Figure: Standard QWERTY keyboard layout; the grey keys around the edge include the modifier keys Shift, Ctrl, Alt and Win. Source: Wikimedia Commons.*
+   Modify মানে বদলানো। যে key চেপে ধরে রেখে অন্য একটি key চাপলে সেই দ্বিতীয় key-র কাজ সাময়িকভাবে বদলে যায়, তাকে **modifier key** বলে।
 
-   **Why the other options are wrong**
-   - **B) Backspace:** an editing key; it deletes the character to the left of the cursor.
-   - **C) Esc:** the Escape key cancels or exits the current action on its own.
-   - **D) F4:** a function key; it does its own job (such as Alt + F4 when combined), but it is not a modifier.
+   | যা চাপলেন | যা হলো |
+   |---|---|
+   | `a` | a |
+   | `Shift` + `a` | A |
+   | `1` | 1 |
+   | `Shift` + `1` | ! |
 
-   **Remember for the exam**
-   - Modifier keys: **Shift, Ctrl, Alt, AltGr, Fn, Windows key**; on a Mac: **Command, Option, Control, Shift**.
-   - Toggle keys (switch on/off): Caps Lock, Num Lock, Scroll Lock.
-   - Function keys: F1 to F12 (F1 = Help, F5 = Refresh in most programs).
-   - Navigation keys: arrow keys, Home, End, Page Up, Page Down.
+   দেখুন, `Shift` নিজে কোনো অক্ষর লেখেনি। সে শুধু `a` আর `1`-এর ফল বদলে দিয়েছে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রতিটি অপশনকে একটি প্রশ্ন করুন: "এটি চেপে ধরে রাখলে কি অন্য key-র কাজ বদলায়?"
+
+   - ধাপ ১: Backspace, Esc আর F4 একা চাপলেই নিজের কাজ করে ফেলে, অন্য key-র দরকার হয় না।
+   - ধাপ ২: `Shift` একা চাপলে সাধারণত কিছু হয় না, অন্য key-র সঙ্গেই এর কাজ। তাই উত্তর **Shift**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) Backspace cursor-এর বাম পাশের অক্ষর মোছে।
+   - (C) Esc চলতি কাজ বাতিল করে বা কোনো window থেকে বের হতে সাহায্য করে।
+   - (D) F4 একটি function key। `Alt` + `F4` চাপলে window বন্ধ হয়, তবে সেখানে modifier হলো `Alt`, F4 নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Modifier key: Shift, Ctrl, Alt, AltGr, Fn, Windows key। Mac-এ Command, Option, Control, Shift।
+   - Toggle key: একবার চাপলে চালু, আবার চাপলে বন্ধ। যেমন Caps Lock, Num Lock, Scroll Lock।
+   - Function key: F1 থেকে F12। অনেক program-এ F1 = Help, browser-এ F5 = Refresh।
+   - Navigation key: arrow key, Home, End, Page Up, Page Down।
+   - Shortcut-এ modifier আগে চেপে ধরতে হয়: `Ctrl` + `C` (copy), `Ctrl` + `V` (paste)।
 
    </blockquote>
    </details>
@@ -1664,23 +1843,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) OCR.** *OCR* (Optical Character Recognition) software looks at the pattern of dots (pixels) in a scanned image and recognises which letters they form. It then turns them into real text that you can edit and search.
+   **সঠিক উত্তর: (D) OCR।** ছবির ভেতরের dot-এর নকশা দেখে কোনটা কোন অক্ষর, তা চিনে text বানায় OCR।
 
-   When you scan a page, the scanner only gives a picture made of tiny dots. The computer does not know that a group of dots is the letter "A". OCR software compares the dot shapes with known letter shapes and outputs the matching characters. The result is a text file instead of a photo of text.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - **A) MICR:** reads characters printed in *magnetic ink* on cheques, not a scanned array of dots.
-   - **B) VGA:** Video Graphics Array, a display standard for monitors and graphics cards, not a recognition tool.
-   - **C) OMR:** Optical Mark Recognition detects whether marks (filled bubbles) are present in fixed places, as on MCQ answer sheets. It does not read text.
+   একটি ছাপা কাগজ scan করলে computer কী পায়? সে পায় একটি ছবি। আর ছবি মানে হাজার হাজার ছোট dot (pixel) পাশাপাশি সাজানো। প্রশ্নের "array of dots" বলতে এটাই বোঝানো হয়েছে: সারি ধরে সাজানো অনেক dot।
 
-   **Remember for the exam**
+   আপনি ছবিতে "T" দেখছেন, কিন্তু computer দেখছে শুধু কিছু কালো আর কিছু সাদা dot। তাই ওই ছবি থেকে একটি শব্দ copy বা search করা যায় না।
 
-   | Technology | Reads | Common use |
+   **OCR** (Optical Character Recognition) মানে আলো দিয়ে নেওয়া ছবি থেকে character চেনা। এটি dot-এর আকৃতি দেখে সত্যিকারের অক্ষর বের করে।
+
+   ![ছোট ঘরের কালো dot দিয়ে আঁকা T, মাঝে OCR, ডানে লেখা অক্ষর T](images/computer-fundamental-ocr-dots-to-text-0046.svg)
+   *বাম দিকে শুধু dot, OCR-এর পরে ডান দিকে সত্যিকারের অক্ষর।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Input হলো array of dots, অর্থাৎ scan করা ছবি।
+   - ধাপ ২: Output হলো text, অর্থাৎ অক্ষর।
+   - ধাপ ৩: ছবি থেকে অক্ষর চেনার কাজটিই **OCR**-এর।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) MICR (Magnetic Ink Character Recognition) bank cheque-এর magnetic ink-এ ছাপা character পড়ে।
+   - (B) VGA (Video Graphics Array) monitor-এ ছবি দেখানোর একটি standard। এটি কিছু চিনতে পারে না।
+   - (C) OMR (Optical Mark Recognition) শুধু দেখে নির্দিষ্ট ঘরে দাগ আছে কি না, যেমন MCQ-র উত্তরপত্রে। অক্ষর পড়ে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | প্রযুক্তি | কী পড়ে | কোথায় লাগে |
    |---|---|---|
-   | OCR | Printed/typed characters | Converting scanned pages to editable text |
-   | OMR | Pencil/pen marks in set positions | MCQ answer sheets, surveys |
-   | MICR | Magnetic-ink characters | Bank cheques |
-   | Barcode reader | Black-and-white bars | Shops, libraries |
+   | OCR | ছাপা অক্ষর | scan করা পাতা থেকে text |
+   | OMR | ভরাট করা দাগ | MCQ উত্তরপত্র |
+   | MICR | magnetic ink-এর character | bank cheque |
+   | Barcode reader | কালো-সাদা দাগ | দোকানের পণ্য |
+
+   - OMR দেখে দাগটি **কোথায়** আছে, OCR দেখে আকৃতিটি **কেমন**।
 
    </blockquote>
    </details>
@@ -1697,19 +1894,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) light.** A barcode reader shines light (from an LED or a laser) on the barcode. Black bars absorb the light and white spaces reflect it, and a sensor measures the reflected light to read the code.
+   **সঠিক উত্তর: (B) light।** Barcode reader দাগগুলোর উপর আলো ফেলে, আর ফিরে আসা আলো মেপে code পড়ে।
 
-   A *barcode* is a pattern of black bars and white spaces of different widths that stands for a number, such as a product code. Inside the reader, a light source lights up the barcode. A light sensor (photodiode or CCD) picks up the reflected light and turns it into an electrical signal, high for white and low for black. A decoder then changes this pattern into digits and sends them to the computer.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - **A) sound** and **C) beeps:** the reader may *beep* to tell you the scan worked, but the beep is only feedback; it does not read the code.
-   - **D) smell:** no electronic reader emits smell.
+   **Barcode** হলো কালো দাগ আর সাদা ফাঁকের একটি নকশা। দাগ ও ফাঁকগুলো কোনোটা চওড়া, কোনোটা সরু। এই চওড়া-সরুর হিসাবেই একটি সংখ্যা লুকানো থাকে, যেমন পণ্যের নম্বর।
 
-   **Remember for the exam**
-   - A barcode reader is an **input** device.
-   - Types: pen (wand), laser scanner (moving mirror sweeps a laser), CCD/LED scanner, camera-based imager (also reads QR codes).
-   - Common codes: UPC and EAN (retail products), QR code (2D, can hold URLs and text).
-   - **UPC** = Universal Product Code, the barcode printed on goods in shops.
+   **Emit** মানে নিজের ভেতর থেকে বের করা। প্রশ্নটি জানতে চায়, দাগ পড়ার জন্য reader কী বের করে।
+
+   আলোর একটি সহজ ধর্ম কাজে লাগে:
+
+   - কালো জিনিস আলো শুষে নেয়, তাই আলো কম ফেরে।
+   - সাদা জিনিস আলো ফিরিয়ে দেয়, তাই আলো বেশি ফেরে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Reader-এর LED বা laser barcode-এর উপর **আলো** ফেলে।
+   - ধাপ ২: ভেতরের একটি sensor (photodiode, যা আলোকে বিদ্যুতের signal-এ বদলায়) ফিরে আসা আলো মাপে। সাদায় signal বেশি, কালোয় কম।
+   - ধাপ ৩: Decoder এই বেশি-কমের ধরন থেকে সংখ্যা বের করে computer-এ পাঠায়।
+
+   পড়ার আসল কাজটি আলো দিয়ে হয়, তাই উত্তর **light**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) sound ও (C) beeps: scan সফল হলে reader "beep" শব্দ করে ঠিকই। কিন্তু ওটা শুধু আপনাকে জানানোর জন্য, code পড়ার কাজে লাগে না। এই ফাঁদেই বেশি ভুল হয়।
+   - (D) smell: গন্ধের সঙ্গে এর কোনো সম্পর্ক নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Barcode reader একটি **input device**।
+   - ধরন: pen (wand), laser scanner, CCD/LED scanner, camera imager।
+   - সাধারণ barcode 1D, মানে তথ্য থাকে এক দিকে। QR code 2D, তাই অনেক বেশি তথ্য ধরে। QR code পড়তে camera imager লাগে।
+   - দোকানের পণ্যের code: UPC (Universal Product Code) ও EAN।
 
    </blockquote>
    </details>
@@ -1726,22 +1942,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) electrodes.** In a plasma display, a grid of electrodes runs across the screen. Applying a voltage to a pair of crossing electrodes electrifies (ionises) the gas in that tiny cell.
+   **সঠিক উত্তর: (D) electrodes।** খাড়া আর আড়াআড়ি electrode মিলে একটি জাল বানায়, আর সেই জাল দিয়েই gas-এ বিদ্যুৎ দেওয়া হয়।
 
-   A *plasma display panel* has two glass plates with a mixture of neon and xenon gas sealed between them. Thin vertical electrodes are on one side and horizontal electrodes on the other, so together they form a grid. Each crossing point is a small *cell*. When the right voltage is applied to one vertical and one horizontal electrode, the gas in that cell turns into *plasma* (an electrically charged gas) and gives off ultraviolet light. This UV light hits a coating of red, green or blue *phosphor* in the cell, and the phosphor glows with visible light. Three such cells make one colour pixel.
+   **আগে বেসিকটা বুঝি**
 
-   ![Exploded view of a plasma display panel showing a glass plate, vertical gold electrodes, neon gas panel cells and horizontal gold electrodes](images/computer-fundamental-plasma-display-panel.png)
-   *Figure: Layers of a plasma display panel. Source: GeeksforGeeks.*
+   Plasma display মানে এমন একটি পাতলা পর্দা, যার ভেতরে লাখ লাখ ছোট বন্ধ খোপ থাকে। প্রতিটি খোপকে বলে **cell**। Cell-এর ভেতরে থাকে neon ও xenon gas।
 
-   **Why the other options are wrong**
-   - **A) electronics:** too vague; it is not a component.
-   - **B) phosphors:** phosphors *glow* when the UV light hits them; they do not electrify the gas.
-   - **C) electron:** a single particle, not a grid. Electron *beams* are used in CRTs, not plasma panels.
+   প্রশ্নের শব্দগুলো ভাঙি:
 
-   **Remember for the exam**
-   - Plasma display = **gas discharge display**; it emits its own light (no backlight).
-   - Gas used: neon + xenon (sometimes helium).
-   - CRT uses an electron gun; LCD uses liquid crystals with a backlight; TFT = active-matrix LCD.
+   - **Electrode:** যে পরিবাহী তার বা পাত দিয়ে কোথাও voltage দেওয়া হয়।
+   - **Grid:** জাল। খাড়া আর আড়াআড়ি দাগ একে অন্যকে কাটলে যেমন হয়।
+   - **Plasma:** যথেষ্ট voltage পেলে gas-এর atom থেকে electron আলাদা হয়ে যায়। এই charge-যুক্ত gas-কেই plasma বলে।
+   - **Phosphor:** এক ধরনের প্রলেপ, যাতে শক্তি পড়লে সে আলো দেয়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ![খাড়া ও আড়াআড়ি electrode-এর জাল; যেখানে দুটি কাটে সেখানে একটি সবুজ cell জ্বলছে](images/computer-fundamental-plasma-electrode-grid-0048.svg)
+   *সবুজ বিন্দুটি দেখুন: যে দুই electrode-এ voltage দেওয়া হলো, শুধু তাদের মিলনের cell-টি জ্বলে।*
+
+   - ধাপ ১: একটি খাড়া ও একটি আড়াআড়ি electrode-এ voltage দেওয়া হয়।
+   - ধাপ ২: যেখানে তারা একে অন্যকে পার হয়, ঠিক সেই cell-এর gas plasma হয়ে যায় এবং ultraviolet (UV) আলো ছাড়ে। এই আলো চোখে দেখা যায় না।
+   - ধাপ ৩: UV আলো phosphor-এ পড়ে লাল, সবুজ বা নীল আলো বের করে।
+
+   Gas-এ বিদ্যুৎ দিল কে? **Electrode-এর grid**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) electronics একটি বিষয়ের নাম, পর্দার কোনো অংশ নয়।
+   - (B) phosphors শেষ ধাপে আলো দেয়, gas-এ বিদ্যুৎ দেয় না।
+   - (C) electron একটি অতি ছোট কণা, এটি দিয়ে জাল হয় না। Electron beam লাগে CRT monitor-এ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Plasma display-তে gas: neon ও xenon।
+   - একটি রঙিন pixel = 3টি cell (লাল, সবুজ, নীল)।
+   - Plasma ও OLED নিজে আলো দেয়, LCD-র জন্য পেছনে backlight লাগে।
+   - CRT = electron beam, LCD = liquid crystal, plasma = gas।
 
    </blockquote>
    </details>
@@ -1758,26 +1994,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B. TFT.** Active matrix displays use **Thin Film Transistor (TFT)** technology. Each pixel has its own tiny transistor that switches it on or off, which is why an active matrix LCD is usually called a TFT-LCD.
+   **সঠিক উত্তর: (B) TFT।** Active matrix display-র প্রতিটি pixel-এ একটি করে অতি ছোট transistor থাকে, যার নাম Thin Film Transistor বা TFT।
 
-   An LCD screen is a grid of pixels made of liquid crystals that let light pass or block it. In an *active matrix* display, a thin film transistor (and a small capacitor) sits at every pixel. The transistor keeps the pixel in its state while other pixels are being updated. This gives a brighter, sharper picture, better contrast and faster response.
+   **আগে বেসিকটা বুঝি**
 
-   In a *passive matrix* display there is no transistor at each pixel. Pixels are controlled only by row and column wires, so the image is dimmer, slower and can look blurry when things move.
+   LCD পর্দা হলো অনেক ছোট বিন্দুর সমষ্টি। প্রতিটি বিন্দু একটি **pixel**। ছবি দেখাতে হলে কোন pixel কতটা আলো ছাড়বে, তা একটি একটি করে বলে দিতে হয়।
 
-   **Why the other options are wrong**
-   - **A. TGT, C. FTF, D. TCT:** these are made-up letter combinations; none is a display technology.
+   Pixel-গুলো ঘরের মতো সাজানো, তাই একে **matrix** বলে। বলে দেওয়ার উপায় দুটি:
 
-   **Remember for the exam**
+   - **Passive matrix:** শুধু আড়াআড়ি ও খাড়া তার। Pixel-এর নিজের কোনো switch নেই, তাই তার পালা চলে গেলে সে ধীরে ধীরে অবস্থা হারায়।
+   - **Active matrix:** প্রতিটি pixel-এ নিজের একটি **transistor** (ছোট বৈদ্যুতিক switch) আর একটি capacitor (অল্প charge জমা রাখে) থাকে। তাই পরের বার আসা পর্যন্ত pixel নিজের অবস্থা ধরে রাখে।
 
-   | Feature | Active matrix (TFT) | Passive matrix |
+   ![বামে passive matrix-এ শুধু তার, ডানে active matrix-এ প্রতিটি pixel-এ একটি কমলা transistor](images/computer-fundamental-active-passive-matrix-0049.svg)
+   *ডান দিকে কমলা বিন্দুগুলো দেখুন: প্রতিটি pixel-এর নিজের switch।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: "Active" মানে প্রতিটি pixel-এ একটি সক্রিয় switch আছে, অর্থাৎ transistor।
+   - ধাপ ২: এই transistor কাচের উপর খুব পাতলা স্তর (thin film) দিয়ে বানানো হয়।
+   - ধাপ ৩: নাম হলো **T**hin **F**ilm **T**ransistor, সংক্ষেপে **TFT**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) TGT, (C) FTF ও (D) TCT: এগুলো TFT-র মতো দেখতে বানানো অক্ষর। এই নামে কোনো display technology নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | বিষয় | Active matrix (TFT) | Passive matrix |
    |---|---|---|
-   | Transistor per pixel | Yes | No |
-   | Picture | Bright, sharp | Dimmer, blurry in motion |
-   | Response time | Fast | Slow |
-   | Cost | Higher | Lower |
+   | প্রতি pixel-এ transistor | আছে | নেই |
+   | সাড়া দেওয়ার গতি | দ্রুত | ধীর |
+   | Contrast ও পাশ থেকে দেখা | ভালো | দুর্বল |
+   | ব্যবহার | laptop, monitor, phone, TV | ছোট সাধারণ display |
 
-   - TFT-LCD is the dominant technology in today's monitors, laptops and phones.
-   - "LED monitor" usually means an LCD with an LED backlight.
+   - TFT-LCD-ও এক ধরনের LCD, তাই এর backlight লাগে।
+   - অনেক "LED monitor" আসলে LCD, যার backlight-এ LED থাকে।
 
    </blockquote>
    </details>
@@ -1794,21 +2045,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C. Modem.** A *modem* (MOdulator-DEModulator) converts the computer's digital data into an analog signal that can travel over a telephone or cable line, and converts the analog signal back to digital at the other end.
+   **সঠিক উত্তর: (C) Modem।** Computer-এর 0 আর 1-কে telephone line-এ চলার মতো ঢেউয়ে বদলে দেয় modem।
 
-   A computer works with digital data (0s and 1s), but old telephone lines carry analog signals (smooth waves). The modem *modulates*: it changes the amplitude, frequency or phase of a carrier wave to represent the bits. At the receiving end, another modem *demodulates*: it reads the wave and recovers the bits.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - **A. ATM:** in networking it is Asynchronous Transfer Mode, a cell-switching technology (or, in banking, an Automated Teller Machine). It does not do digital-to-analog conversion.
-   - **B. Router:** forwards data packets between different networks using IP addresses. It works with digital packets.
-   - **D. Packet:** a packet is a small unit of data sent over a network, not a device.
+   দুই ধরনের signal চিনতে হবে:
 
-   **Remember for the exam**
-   - Modulation = digital to analog; demodulation = analog to digital.
-   - Modulation types: ASK (amplitude), FSK (frequency), PSK (phase), QAM (amplitude + phase).
-   - A modem is both an input and an output device.
-   - Modem speed is measured in **bps** (bits per second); the old dial-up modem maximum was 56 kbps.
-   - Types: dial-up, DSL, cable modem.
+   - **Digital signal:** শুধু দুটি অবস্থা, 0 আর 1। Computer এটাই বোঝে।
+   - **Analog signal:** একটানা ওঠানামা করা ঢেউ, যেমন মানুষের গলার স্বর। পুরোনো telephone line এই ঢেউ বহন করার জন্য বানানো।
+
+   তাই computer-এর 0/1 সরাসরি telephone line-এ পাঠানো যায় না। মাঝখানে একজন "অনুবাদক" লাগে। সেটিই **modem**। নামটি এসেছে দুটি শব্দ জুড়ে: **MO**dulator + **DEM**odulator।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ![বামে digital 0101, modem সেটিকে analog ঢেউ করে, অন্য প্রান্তের modem আবার digital করে](images/computer-fundamental-modem-modulation-0050.svg)
+   *মাঝের কমলা ঢেউ হলো analog অংশ, দুই পাশের নীল অংশ digital।*
+
+   - ধাপ ১: পাঠানোর দিকের modem digital data থেকে analog signal বানায়। এর নাম **modulation**।
+   - ধাপ ২: ঢেউটি line দিয়ে অন্য প্রান্তে যায়।
+   - ধাপ ৩: সেখানকার modem ঢেউ থেকে আবার 0/1 বের করে। এর নাম **demodulation**।
+
+   প্রশ্নে চাওয়া হয়েছে digital থেকে analog, অর্থাৎ ধাপ ১। Device-টি **modem**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) ATM network-এ একটি data পাঠানোর পদ্ধতি (Asynchronous Transfer Mode), আর bank-এ টাকা তোলার machine। কোনোটিই এই রূপান্তরের device নয়।
+   - (B) Router এক network থেকে অন্য network-এ packet পাঠানোর পথ ঠিক করে।
+   - (D) Packet কোনো device নয়, data-র একটি ছোট টুকরা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Modulation = digital থেকে analog, demodulation = analog থেকে digital।
+   - Modem পাঠায়ও, গ্রহণও করে, তাই এটি input ও output দুই ধরনের device।
+   - Modem-এর গতি মাপা হয় **bps** (bits per second)-এ। Dial-up modem-এর সর্বোচ্চ download গতি 56 kbps।
+   - Modulation-এর ধরন: ASK (amplitude), FSK (frequency), PSK (phase), QAM (amplitude + phase)।
 
    </blockquote>
    </details>
@@ -1825,19 +2095,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D. MIDI.** **MIDI** (Musical Instrument Digital Interface) is the standard port and protocol for connecting electronic musical instruments, such as keyboards and synthesisers, to a computer.
+   **সঠিক উত্তর: (D) MIDI।** Electronic বাদ্যযন্ত্রকে computer-এর সঙ্গে জোড়ার জন্যই MIDI port বানানো হয়েছে।
 
-   MIDI was published in 1983. The classic MIDI port uses a round 5-pin DIN connector; today MIDI is also sent over USB. MIDI does **not** carry sound. It carries *event messages* such as which note was played, how hard (velocity) and for how long. The computer or a synthesiser then makes the actual sound from these messages. That is why MIDI files are very small.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - **A. PS2:** the PS/2 port is a 6-pin mini-DIN port for an older keyboard (purple) or mouse (green).
-   - **B. USB:** a general-purpose port; many modern instruments use MIDI-over-USB, but the port made specially for instruments is the MIDI port.
-   - **C. HDX:** not a standard computer port.
+   **Port** হলো computer-এর গায়ের সেই সংযোগের জায়গা, যেখানে বাইরের device-এর তার লাগে। একেক কাজের জন্য একেক port।
 
-   **Remember for the exam**
-   - MIDI = Musical Instrument Digital Interface; file extension .mid.
-   - MIDI stores note instructions, not recorded audio (unlike .wav or .mp3).
-   - Other ports: VGA (video, 15 pins), HDMI (video + audio), RJ-45 (Ethernet), RJ-11 (telephone), serial (COM), parallel (LPT, old printers).
+   প্রশ্নে "electronic instrument" মানে electronic বাদ্যযন্ত্র, যেমন digital keyboard বা synthesizer (যে যন্ত্র নিজে সুর তৈরি করে)।
+
+   **MIDI**-র পুরো নাম Musical Instrument Digital Interface। নামেই আছে Musical Instrument, অর্থাৎ বাদ্যযন্ত্র।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: বাদ্যযন্ত্রের জন্য বিশেষভাবে বানানো port খুঁজতে হবে।
+   - ধাপ ২: অপশনে সেটি **MIDI**।
+
+   MIDI কিন্তু শব্দ পাঠায় না, পাঠায় নির্দেশ। আপনি একটি key চাপলে বার্তা যায়: "কোন সুর বাজল, কত জোরে চাপা হলো, কখন ছাড়া হলো"। Computer সেই নির্দেশ থেকে সুর তৈরি করে। অনেকটা গানের recording না পাঠিয়ে স্বরলিপি পাঠানোর মতো।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) PS2 (PS/2) পুরোনো keyboard ও mouse লাগানোর port।
+   - (B) USB দিয়ে প্রায় সব কিছু লাগানো যায়, এখনকার অনেক বাদ্যযন্ত্রও। কিন্তু এটি সাধারণ কাজের port, বাদ্যযন্ত্রের নিজস্ব port নয়। তাই পরীক্ষায় MIDI-ই বেশি ঠিক।
+   - (C) HDX নামে computer-এর কোনো পরিচিত port নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - MIDI = **M**usical **I**nstrument **D**igital **I**nterface, প্রকাশ 1983 সালে।
+   - Connector: গোল 5-pin DIN। এখন USB দিয়েও MIDI data যায়।
+   - File extension `.mid`। শব্দ নয়, শুধু নির্দেশ থাকে বলে file খুব ছোট।
+   - আসল শব্দ রাখে WAV, MP3, AAC।
+   - অন্য port: HDMI (ছবি + শব্দ), VGA (শুধু ছবি), RJ-45 (network cable)।
 
    </blockquote>
    </details>
@@ -1854,20 +2141,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C. Flat panel display.** Portable computers such as laptops use flat panel displays (usually LCD/TFT, now also OLED) because they are thin, light and use little power.
+   **সঠিক উত্তর: (C) Flat panel display।** এটি পাতলা, হালকা আর কম বিদ্যুৎ খায়, তাই laptop-এর মতো বহনযোগ্য computer-এ এটিই মানায়।
 
-   A *flat panel display* is a thin screen only a few millimetres thick. A laptop must be light and run on a battery, so its screen must be slim and power-saving. Flat panels meet all these needs, which is why every laptop, tablet and phone uses one.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - **A. CRT:** a Cathode Ray Tube is deep, heavy and power-hungry; it cannot fit in a portable computer.
-   - **B. Monochrome:** this describes colour (one colour only), not the screen technology. Some very early portables had monochrome screens, but it is not the usual type.
-   - **D. Data projector:** a separate device that projects the picture onto a wall or screen; it is not a built-in monitor.
+   **Portable computer** মানে যে computer সঙ্গে নিয়ে ঘোরা যায়, যেমন laptop। **Flat panel display** মানে পাতলা চ্যাপ্টা পর্দা। এটি কোনো একটি প্রযুক্তির নাম নয়, একটি দলের নাম। LCD, OLED, plasma সবাই এই দলে পড়ে।
 
-   **Remember for the exam**
-   - Flat panel types: LCD (TFT/active matrix and passive matrix), LED-backlit LCD, OLED, plasma.
-   - LCD needs a backlight; OLED and plasma emit their own light.
-   - Laptop screens are usually **TFT-LCD** or OLED.
-   - CRT works with an electron gun firing at a phosphor-coated screen.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   বহনযোগ্য computer-এর পর্দার কী কী গুণ লাগবে, ভাবুন:
+
+   - ধাপ ১: ব্যাগে ঢুকতে হবে, তাই **পাতলা ও হালকা**।
+   - ধাপ ২: battery-তে চলতে হবে, তাই **কম বিদ্যুৎ** খরচ।
+   - ধাপ ৩: Flat panel display-তে দুটি গুণই আছে। LCD হালকা ও কম বিদ্যুতে চলে বলেই 1980-র দশকে laptop বানানো সম্ভব হয়েছিল।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) CRT-র ভেতরে লম্বা কাচের tube থাকে। তাই এটি মোটা, ভারী আর বিদ্যুৎও বেশি নেয়।
+   - (B) Monochrome মানে এক রঙের পর্দা। এটি রঙের কথা বলে, পর্দার গঠনের কথা নয়। প্রথম দিকের কিছু laptop-এ এমন পর্দা ছিল, এখন সচরাচর থাকে না।
+   - (D) Data projector আলাদা device, যা দেয়াল বা বড় পর্দায় ছবি ফেলে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | পর্দা | নিজে আলো দেয়? | কথা |
+   |---|---|---|
+   | CRT | হ্যাঁ | মোটা, ভারী, electron beam |
+   | LCD / TFT | না, backlight লাগে | laptop-এ সবচেয়ে প্রচলিত |
+   | OLED | হ্যাঁ | খুব পাতলা, phone ও দামি laptop-এ |
+   | Plasma | হ্যাঁ | বিদ্যুৎ বেশি নেয়, তাই laptop-এ টেকেনি |
+
+   - "Laptop-এর monitor কী ধরনের?" এলে উত্তর হবে flat panel, LCD বা TFT, অপশনে যেটি আছে।
 
    </blockquote>
    </details>
@@ -1884,19 +2187,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Toner cartridges.** Used toner cartridges are the easiest to recycle. Printer makers and shops collect them, then clean, refill and reuse them, or break them down and recycle the plastic and metal.
+   **সঠিক উত্তর: (C) Toner cartridges।** খালি cartridge নির্মাতাই ফেরত নেয়, তাই এটিকে পরিবেশের ক্ষতি না করে recycle করা সবচেয়ে সহজ।
 
-   Toner cartridges are mostly plastic and metal parts with leftover toner powder. Makers like HP and Canon run take-back programmes, often with free return packaging, so recycling them is simple and widely available.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - **A) Motherboards:** they contain lead solder and many mixed metals, so they need special e-waste processing.
-   - **B) CMOS batteries:** batteries contain chemicals that harm the environment and must go to a hazardous-waste or battery recycling point.
-   - **D) Cathode ray tubes:** CRT glass contains a lot of lead, and the tube can implode. CRTs are among the hardest items to recycle.
+   **Recycle** মানে পুরোনো জিনিস ফেলে না দিয়ে তার উপাদান আবার কাজে লাগানো। Computer-এর সব অংশ সমান সহজে recycle হয় না। যে অংশে বিষাক্ত ধাতু বা রাসায়নিক থাকে, তাকে বিশেষ কারখানায় সাবধানে খুলতে হয়।
 
-   **Remember for the exam**
-   - Hazardous items in a PC: CRT (lead), batteries (lithium, mercury, cadmium), circuit boards (lead, mercury), and LCD backlights in older screens (mercury in CCFL tubes).
-   - An **MSDS** (Material Safety Data Sheet) tells you how to handle and dispose of a chemical product such as toner.
-   - Never throw CRTs or batteries in normal waste; follow local e-waste rules.
+   **Toner** হলো laser printer-এর কালির মতো গুঁড়া। যে প্লাস্টিকের বাক্সে এই গুঁড়া থাকে, সেটি **toner cartridge**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রতিটি অংশ ফেলতে গেলে ঝামেলা কতটা, দেখুন:
+
+   | অংশ | ঝামেলা কোথায় |
+   |---|---|
+   | Motherboard | নানা ধাতু মেশানো circuit, আলাদা করতে বিশেষ কারখানা লাগে |
+   | CMOS battery | রাসায়নিক থাকে, battery-র আলাদা সংগ্রহ কেন্দ্রে দিতে হয় |
+   | CRT | কাচে সীসা (lead) থাকে |
+   | Toner cartridge | বেশির ভাগ প্লাস্টিক, নির্মাতার ফেরত program-এ দিলেই হয় |
+
+   অনেক printer নির্মাতা বিনা খরচে খালি cartridge ফেরত নেয়। তাই উত্তর **toner cartridges**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Motherboards থেকে সোনা, রুপা, তামা উদ্ধার করা যায়, কিন্তু কাজটি জটিল।
+   - (B) CMOS batteries ভুলভাবে ফেললে ক্ষতিকর, আগুনও ধরতে পারে।
+   - (D) Cathode ray tubes-এর কাচে সীসা থাকায় ফেলে দেওয়া CRT-কে বিপজ্জনক বর্জ্য ধরা হয়। চারটির মধ্যে এটি কঠিনগুলোর একটি।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - CRT = lead (সীসা)। Computer-এর বর্জ্য নিয়ে সবচেয়ে বেশি আসা তথ্য এটিই।
+   - Battery ও CRT সাধারণ ময়লায় ফেলা যাবে না।
+   - কোনো রাসায়নিক পণ্য কীভাবে ধরতে ও ফেলতে হবে, তা লেখা থাকে **MSDS** (Material Safety Data Sheet)-এ। এখনকার নাম SDS।
+   - Electronic বর্জ্যকে বলে **e-waste**।
 
    </blockquote>
    </details>
@@ -1913,24 +2236,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer (as per the exam key): A) terminals.** Giving out cash through a machine placed outside the bank, such as an ATM, is an example of a *remote terminal* connected to the bank's computer.
+   **সঠিক উত্তর: (A) terminals।** Bank-এর বাইরে বসানো যে machine টাকা দেয়, সেটি আসলে bank-এর মূল computer-এর একটি দূরের প্রান্ত, অর্থাৎ terminal।
 
-   A **terminal** is a device used to enter data into a central computer and get results back. In banking, an **ATM (Automated Teller Machine)** is a self-service terminal. A customer inserts a card and types a **PIN** (Personal Identification Number). The ATM sends the request over a network link to the bank's central system, which checks the balance and tells the ATM to pay out cash. So the bank can issue cash at a shopping mall or a petrol pump without a human teller.
+   **আগে বেসিকটা বুঝি**
 
-   The question is loosely worded. An ATM is also described as an electronic *telecommunications* device, because it depends on a data link to the bank. The exam key still marks "terminals", since the machine itself is the terminal, but (D) can also be argued.
+   **Terminal** মানে এমন device, যা দিয়ে মানুষ দূরের একটি মূল computer-এর সঙ্গে কাজ করে। এখানে data দেওয়া যায়, ফলও পাওয়া যায়, কিন্তু মূল হিসাব থাকে অন্য জায়গায়।
 
-   **Why the other options are less suitable**
+   সবচেয়ে চেনা উদাহরণ **ATM** (Automated Teller Machine)। Teller মানে bank-এর যে কর্মী টাকা দেন ও নেন। ATM সেই কাজটি নিজে নিজে করে।
 
-   - B) interfaces: an interface is the point where two systems or a user and a system meet; it is not the name for a cash-dispensing machine.
-   - C) hardware devices: too general; every machine is a hardware device.
-   - D) telecommunication: the ATM uses a network link, but the cash is issued by the terminal at the end of that link.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   "Issuance of cash" মানে নগদ টাকা দেওয়া। Bank-এর বাইরে কীভাবে এটা হয়?
 
-   - ATM = Automated Teller Machine; POS = Point of Sale terminal (card machine at a shop).
-   - ATM cards are protected by a PIN; this is two-factor authentication (card you have + PIN you know).
-   - An ATM owned by a non-bank company is called a *white-label ATM*.
-   - Online banking where every branch shares one central database is called **core banking**.
+   - ধাপ ১: আপনি ATM-এ card ঢুকিয়ে PIN দেন।
+   - ধাপ ২: ATM অনুরোধটি network দিয়ে bank-এর মূল computer-এ পাঠায়।
+   - ধাপ ৩: মূল computer PIN ও balance মিলিয়ে অনুমতি দেয়।
+   - ধাপ ৪: ATM টাকা বের করে দেয়।
+
+   টাকা দেওয়ার কাজটি করছে দূরে বসানো **terminal**। প্রশ্নেও "through terminal" লেখা আছে।
+
+   **একটু সতর্কতা:** প্রশ্নটির ভাষা পরিষ্কার নয়। অনেক বইয়ে ATM-কে "electronic telecommunications device" বলা হয়, কারণ এটি যোগাযোগ line ছাড়া চলে না। তাই (D)-র পক্ষেও যুক্তি দেওয়া যায়। তবে দেওয়া উত্তর terminals।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) interface হলো দুটি জিনিসের মিলনের জায়গা, যেমন ATM-এর পর্দার menu। টাকা দেওয়ার machine-এর নাম নয়।
+   - (C) hardware devices খুব সাধারণ কথা, যেকোনো যন্ত্রই hardware।
+   - (D) telecommunication এখানে শুধু খবর আনা-নেওয়ার মাধ্যম, টাকা দেয় প্রান্তের terminal।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ATM = Automated Teller Machine। PIN = Personal Identification Number।
+   - POS = Point of Sale terminal, দোকানে card দিয়ে দাম নেওয়ার machine।
+   - Card (যা আপনার কাছে আছে) + PIN (যা আপনি জানেন) = two-factor authentication।
+   - Bank নয় এমন প্রতিষ্ঠানের চালানো ATM-কে বলে white-label ATM।
 
    </blockquote>
    </details>
@@ -1947,26 +2285,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Plotter.** A plotter gives the best quality graphics reproduction, especially for line drawings, because it draws continuous lines directly from vector data instead of building the picture from dots.
+   **সঠিক উত্তর: (C) Plotter।** Plotter কলম দিয়ে একটানা রেখা টানে, তাই নকশা ও চিত্রের রেখা সবচেয়ে নিখুঁত হয়।
 
-   A *plotter* is a special output device used to print large, precise drawings such as engineering designs, building plans, maps and charts. A traditional pen plotter moves a pen across the paper to draw smooth, unbroken lines. Modern wide-format plotters (often inkjet-based) can print on very large sheets with high accuracy.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - **A) Laser printer:** good, sharp office printing, but it builds the image from dots and is limited to small paper sizes.
-   - **B) Inkjet printer:** good for colour photos, but it also uses dots and is not designed for large precise drawings.
-   - **D) Dot matrix printer:** an impact printer that strikes pins against a ribbon; it has the lowest print quality of the four.
+   কাগজে ছবি তোলার দুটি পথ আছে:
 
-   **Remember for the exam**
+   - **Dot বসিয়ে:** ছোট ছোট বিন্দু পাশাপাশি বসিয়ে ছবি বানানো। সাধারণ printer এভাবে কাজ করে। কাছ থেকে দেখলে বাঁকা রেখার ধার একটু খাঁজকাটা লাগতে পারে।
+   - **রেখা টেনে:** কলম কাগজে রেখে এক টানে রেখা আঁকা। **Plotter** এভাবে কাজ করে।
 
-   | Printer | Type | Key point |
+   Plotter-কে বলা হয় "এই বিন্দু থেকে ওই বিন্দু পর্যন্ত রেখা টানো"। এমন রেখার হিসাবে রাখা ছবিকে বলে **vector graphics**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে আছে "graphics reproduction", মানে text নয়, চিত্র বা নকশা কাগজে তোলা।
+   - ধাপ ২: নকশায় সবচেয়ে জরুরি হলো মসৃণ ও মাপে ঠিক রেখা।
+   - ধাপ ৩: একটানা রেখা টানে শুধু **plotter**, তাই এটিই উত্তর। Engineer ও architect বড় কাগজে map, বাড়ির plan আর CAD নকশা এভাবেই ছাপান।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Laser printer দ্রুত আর text ছাপায় খুব পরিষ্কার, কিন্তু dot বসিয়ে ছবি বানায় এবং সাধারণত ছোট কাগজে ছাপে।
+   - (B) Inkjet printer রঙিন photo-র জন্য ভালো, তবে এটিও কালির dot ব্যবহার করে।
+   - (D) Dot matrix printer-এর dot মোটা, তাই চারটির মধ্যে এর মান সবচেয়ে কম।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | যন্ত্র | কীভাবে ছাপে | কোথায় ভালো |
    |---|---|---|
-   | Dot matrix | Impact | Noisy, low quality, can print carbon copies |
-   | Daisy wheel | Impact | Letter-quality text, no graphics |
-   | Inkjet | Non-impact | Sprays ink drops; good colour |
-   | Laser | Non-impact | Uses toner and a drum; fast, sharp |
-   | Plotter | Non-impact (pen/inkjet) | Large, precise vector drawings (CAD) |
+   | Plotter | একটানা রেখা | বড় নকশা, map, CAD |
+   | Laser | toner গুঁড়া | অফিসের কাগজ |
+   | Inkjet | কালির ফোঁটা | রঙিন photo |
+   | Dot matrix | pin-এর আঘাত | carbon copy |
 
-   - Printer speed: dot matrix in **cps**, line printer in **lpm**, laser in **ppm**.
+   - Plotter একটি **output device**। ধরন দুটি: drum ও flatbed।
+   - এখনকার অনেক বড় plotter কলমের বদলে inkjet পদ্ধতি ব্যবহার করে।
+   - প্রশ্নে "photo" বা "text"-এর মান চাইলে উত্তর plotter না-ও হতে পারে। "Drawing" বা "graphics" দেখলে plotter ভাবুন।
 
    </blockquote>
    </details>
@@ -1983,20 +2336,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) Input.** A keyboard sends letters, numbers and commands *into* the computer, so it is an input device.
+   **সঠিক উত্তর: (D) Input।** Keyboard দিয়ে আমরা computer-এর ভেতরে লেখা ও নির্দেশ পাঠাই।
 
-   Every key press is turned into a code (a *scan code*) that the computer reads. The keyboard does not show results or keep data. It only feeds data in. That is the definition of an input device.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - **A) Memory:** memory (RAM, ROM) holds data and programs inside the computer.
-   - **B) Output:** output devices show results (monitor, printer, speaker).
-   - **C) Storage:** storage devices keep data permanently (hard disk, SSD, pen drive).
+   Computer-এর সঙ্গে কাজ করার সময় data কোন দিকে যাচ্ছে, সেটা দেখলেই device-এর ধরন বোঝা যায়:
 
-   **Remember for the exam**
-   - Keyboard and mouse are the two most common input devices.
-   - Standard keyboard layout: **QWERTY**; a standard PC keyboard has 101 to 104 keys.
-   - Keyboard ports: PS/2 (purple), USB, or wireless (Bluetooth/RF).
-   - A keyboard is also described as a transducer or encoder, because it converts key presses into electrical codes.
+   - **Input:** data বাইরে থেকে computer-এর **ভেতরে** ঢোকে।
+   - **Output:** ফল computer থেকে **বাইরে** আসে, আমরা দেখি বা শুনি।
+   - **Memory:** কাজ চলার সময় data যেখানে থাকে, যেমন RAM।
+   - **Storage:** বিদ্যুৎ চলে গেলেও data যেখানে জমা থাকে, যেমন hard disk।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: আপনি একটি key চাপলেন।
+   - ধাপ ২: Keyboard কোন key চাপা হয়েছে তার একটি নম্বর পাঠায়। একে বলে **scan code**।
+   - ধাপ ৩: Computer সেই নম্বর পড়ে বোঝে কী লেখা হলো।
+
+   Data গেল আপনার হাত থেকে computer-এর ভেতরে। তাই keyboard **input device**। পর্দায় যে অক্ষরটি দেখা যায়, সেটা দেখায় monitor, keyboard নয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Memory-র কাজ চলতি data রাখা। Keyboard কিছু জমা রাখার যন্ত্র নয়।
+   - (B) Output device হলো monitor, printer, speaker।
+   - (C) Storage device হলো hard disk, SSD, pen drive।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Input: keyboard, mouse, scanner, microphone, joystick, barcode reader, OMR, OCR, MICR।
+   - Output: monitor, printer, plotter, speaker, projector।
+   - দুটোই: touch screen, modem।
+   - PC-র সাধারণ keyboard-এ 101 বা 104টি key থাকে। 104-এ বাড়তি 3টি হলো দুটি Windows key ও একটি Menu key।
+   - সবচেয়ে প্রচলিত layout: QWERTY।
 
    </blockquote>
    </details>
@@ -2013,21 +2384,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) OCR.** A scanner alone only takes a picture of the page. **OCR** (Optical Character Recognition) software reads the letters in that picture and turns them into editable text.
+   **সঠিক উত্তর: (D) OCR।** Scanner শুধু পাতার ছবি তোলে। সেই ছবির অক্ষর চিনে লেখা বানায় OCR।
 
-   When you scan a letter, you get an image file, like a photo. You cannot change a word in it with a word processor. OCR studies the shapes in the image, matches them to letters and numbers, and creates a text document (for example in Word) that you can edit, copy and search.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - **A) UPC:** Universal Product Code, the barcode on goods in a shop. It is not used to convert pages.
-   - **B) scanning:** scanning only produces an image; it does not recognise text.
-   - **C) conversion:** a general word, not a specific technology.
+   একটি ছাপা চিঠি scan করলেন। Computer-এ যা এলো, তা একটি **ছবি** (image)। Mobile দিয়ে চিঠির photo তুললে যা হয়, ঠিক তাই। Word-এ খুলে এর একটি শব্দ মুছতে বা বদলাতে পারবেন না।
 
-   **Remember for the exam**
-   - OCR = printed text to editable text (scanner + software).
-   - OMR = reads marks/bubbles (MCQ answer sheets).
-   - MICR = reads magnetic ink characters (bank cheques).
-   - ICR (Intelligent Character Recognition) = an advanced form of OCR that reads handwriting.
-   - Scanner resolution is measured in **dpi**.
+   **Editable document** মানে যে file-এর লেখা বদলানো যায়, যেমন Word file।
+
+   তাহলে ছবি আর editable document-এর মাঝে একটি ধাপ দরকার: ছবি দেখে অক্ষরগুলো চেনা। এই ধাপের নাম **OCR**, Optical Character Recognition।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: কাগজ → scanner → ছবি।
+   - ধাপ ২: ছবি → **OCR** → অক্ষর।
+   - ধাপ ৩: অক্ষর → Word file, এবার লেখা বদলানো ও search করা যায়।
+
+   প্রশ্নের শূন্যস্থানে ধাপ ২-এর প্রযুক্তিটি বসবে, অর্থাৎ **OCR**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) UPC (Universal Product Code) দোকানের পণ্যের barcode।
+   - (B) scanning শুনতে ঠিক লাগে, কিন্তু এটি শুধু ধাপ ১। Scan করলে ছবি পাওয়া যায়, editable লেখা নয়।
+   - (C) conversion মানে রূপান্তর। এটি একটি সাধারণ শব্দ, কোনো প্রযুক্তির নাম নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ছাপা কাগজ থেকে editable text = **OCR**।
+   - MCQ-র উত্তরপত্রের দাগ পড়া = **OMR**। Bank cheque পড়া = **MICR**।
+   - হাতের লেখা চেনার উন্নত রূপ = ICR (Intelligent Character Recognition)।
+   - OCR সব সময় নির্ভুল হয় না। ঝাপসা কাগজে `0` আর `O`, বা `1` আর `l` গুলিয়ে যেতে পারে, তাই পরে মিলিয়ে নিতে হয়।
 
    </blockquote>
    </details>
@@ -2044,20 +2430,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b. Dots per inch (DPI).** Printer resolution tells how many ink or toner dots the printer can put in one inch of paper, so it is measured in DPI.
+   **সঠিক উত্তর: (b) Dots per inch (DPI)।** এক inch জায়গায় printer কতগুলো বিন্দু বসাতে পারে, সেটাই তার resolution।
 
-   A printed image is made of many tiny dots. The more dots in each inch, the finer and sharper the print. A printer of 600 DPI puts 600 dots in a one-inch line; a 1200 DPI printer puts twice as many, so curves and small text look smoother.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - **a. Megabits:** a unit of data size or speed (Mbps), not print sharpness.
-   - **c. Inches:** a unit of length; it measures paper or screen size, not resolution.
-   - **d. GHz:** a unit of frequency, used for processor clock speed.
+   Printer লেখা বা ছবি বানায় অতি ছোট **dot** (বিন্দু) বসিয়ে। **Resolution** মানে ছবি কতটা সূক্ষ্ম। একই জায়গায় যত বেশি dot, প্রতিটি dot তত ছোট, আর ছবি তত পরিষ্কার।
 
-   **Remember for the exam**
-   - Printer and scanner resolution: **DPI**.
-   - Monitor resolution: **pixels** (e.g. 1920 x 1080); pixel density: **PPI**.
-   - Printer speed: **ppm** (pages per minute) for laser/inkjet, **cps** (characters per second) for dot matrix, **lpm** (lines per minute) for line printers.
-   - Mouse sensitivity: **DPI/CPI**.
+   তাই মাপতে হবে "একটি নির্দিষ্ট জায়গায় কতটি dot"। সেই জায়গা ধরা হয় 1 inch লম্বা একটি রেখা। (1 inch প্রায় 2.54 cm।)
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: একটি printer 600 DPI হলে 1 inch রেখায় 600টি dot বসে।
+   - ধাপ ২: 1200 DPI হলে বসে 1200টি, অর্থাৎ দ্বিগুণ। তাই ছোট লেখা ও বাঁকা রেখা আরও মসৃণ দেখায়।
+   - ধাপ ৩: এই মাপের একক হলো **dots per inch**, সংক্ষেপে **DPI**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Megabits data-র পরিমাণের একক। Network-এর গতি বলতে লাগে, যেমন 20 Mbps।
+   - (c) Inches শুধু দৈর্ঘ্যের একক। কাগজ বা পর্দার মাপ বলে, সূক্ষ্মতা বলে না।
+   - (d) GHz processor-এর clock speed-এর একক।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | কী মাপি | একক |
+   |---|---|
+   | Printer ও scanner-এর resolution | DPI |
+   | পর্দায় pixel কত ঘন | PPI (pixels per inch) |
+   | Laser printer-এর গতি | PPM (pages per minute) |
+   | Dot matrix-এর গতি | CPS (characters per second) |
+   | Line printer-এর গতি | LPM (lines per minute) |
+
+   - হিসাব: 300 DPI-তে 1 inch × 1 inch জায়গায় মোট dot = 300 × 300 = 90,000টি।
 
    </blockquote>
    </details>
@@ -2074,19 +2477,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) QWERTY.** All four printed options say the same thing, so any of them is correct. The most common keyboard arrangement is called **QWERTY**, named after the first six letters on the top letter row.
+   **সঠিক উত্তর: (d) QWERTY।** Keyboard-এর উপরের অক্ষর-সারির প্রথম ছয়টি অক্ষর Q, W, E, R, T, Y থেকে এই নাম।
 
-   The QWERTY layout was designed by Christopher Latham Sholes for typewriters in the 1870s. Letters that are often typed together were placed apart so that the typewriter's metal arms would not jam. Computers kept the same layout because people were already used to it, and it is still the standard on keyboards today.
+   **আগে বেসিকটা বুঝি**
 
-   ![Standard US QWERTY keyboard layout showing the Q W E R T Y letters at the left of the top letter row](images/computer-fundamental-qwerty-keyboard-layout.png)
-   *Figure: Standard QWERTY keyboard layout. Source: Wikimedia Commons.*
+   কোন key কোথায় বসবে, সেই সাজানোকে বলে **keyboard layout** বা arrangement। নিজের keyboard-এর উপরের অক্ষরগুলো বাম দিক থেকে পড়ুন: Q W E R T Y।
 
-   **Remember for the exam**
-   - QWERTY = the first six letters of the top letter row, from the left.
-   - Other layouts: **Dvorak** (designed for faster, more comfortable typing), **AZERTY** (France, Belgium), **QWERTZ** (Germany).
-   - The standard PC keyboard has 101 to 104 keys.
-   - The F and J keys have small bumps to help you find the *home row* without looking.
-   - Bangla layouts: Bijoy is the most used; the government standard is National (Jatiyo).
+   ![QWERTY keyboard; উপরের অক্ষর-সারির বাম দিকে Q W E R T Y](images/computer-fundamental-qwerty-keyboard-layout.png)
+   *সংখ্যার key-গুলোর ঠিক নিচে বাম দিকে প্রথম ছয়টি অক্ষর দেখুন।*
+
+   **মনে রাখার সহজ উপায়**
+
+   1870-এর দশকে Christopher Latham Sholes typewriter-এর জন্য এই layout বানান। পরে computer এলেও মানুষ যেটিতে অভ্যস্ত ছিল, সেটিই রয়ে গেল।
+
+   এমন এলোমেলো কেন? দুটি মত আছে:
+
+   - প্রচলিত গল্প: পাশাপাশি থাকা হাতল আটকে যেত, তাই একসঙ্গে বেশি লাগে এমন অক্ষর দূরে সরানো হয়।
+   - অন্য মত: শুরুর দিকের ব্যবহারকারী telegraph operator-দের সুবিধা দেখে সাজানো হয়। গবেষকেরা এ নিয়ে একমত নন।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a), (b) ও (c): এই প্রশ্নে চারটি অপশনেই QWERTY ছাপা আছে, সম্ভবত ছাপার ভুল। তাই কোনোটিই আসলে ভুল নয়। দেওয়া উত্তর (d)।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - QWERTY: সবচেয়ে প্রচলিত layout।
+   - AZERTY: France ও Belgium-এ চলে। QWERTY-র Q ও A, আর W ও Z জায়গা বদলেছে।
+   - QWERTZ: Germany-তে চলে। Y ও Z জায়গা বদলেছে।
+   - Dvorak: 1930-এর দশকে August Dvorak বানান, দ্রুত ও আরামে লেখার লক্ষ্যে।
+   - বাংলা লেখার পরিচিত layout: বিজয় (Bijoy) ও জাতীয় (Jatiyo)।
 
    </blockquote>
    </details>
@@ -2103,18 +2522,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) MIDI.** **MIDI** stands for **Musical Instrument Digital Interface**. It is the standard that lets electronic instruments, computers and other music devices connect, control each other and exchange music data.
+   **সঠিক উত্তর: (a) MIDI।** বাদ্যযন্ত্র আর computer যাতে একে অন্যের কথা বোঝে, তার নিয়ম ও সংযোগের নাম MIDI।
 
-   MIDI was published in 1983 so that instruments from different makers could work together. A MIDI message says things like "play note C, this hard, now stop". It does not send recorded sound, only these instructions. A computer can record them, edit them and send them back to a synthesiser to play.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - **(b) DIMI, (c) DIM, (d) MDII:** these are jumbled letters; none is a real interface standard.
+   **Interface** মানে দুটি আলাদা জিনিসের মধ্যে যোগাযোগের ব্যবস্থা। এতে দুটি বিষয় ঠিক করা থাকে: তার কীভাবে লাগবে, আর কোন ভাষায় কথা হবে।
 
-   **Remember for the exam**
-   - MIDI uses a 5-pin DIN connector (or USB today).
-   - MIDI files (.mid) are tiny because they store notes, not audio.
-   - Audio formats that store real sound: WAV (uncompressed), MP3 and AAC (compressed).
-   - A computer connects to MIDI instruments through a MIDI port or a MIDI interface.
+   আগে একেক কোম্পানির electronic বাদ্যযন্ত্র একেক নিয়মে চলত, তাই একটির সঙ্গে অন্যটি জোড়া যেত না। 1983 সালে সবার জন্য এক নিয়ম আসে: **MIDI**, অর্থাৎ Musical Instrument Digital Interface।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রশ্নে দুটি কাজ চাওয়া হয়েছে, connecting আর controlling:
+
+   - ধাপ ১ (connecting): MIDI cable দিয়ে keyboard বা synthesizer computer-এ লাগে।
+   - ধাপ ২ (controlling): Computer বার্তা পাঠায়, "এই সুর বাজাও, এত জোরে, এবার থামো"। যন্ত্রটি সেভাবেই বাজে।
+
+   দুটি কাজই করে **MIDI**। পুরো নামের প্রথম অক্ষরগুলো পরপর লিখলে বানানও মনে থাকে: **M**usical, **I**nstrument, **D**igital, **I**nterface।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) DIMI, (c) DIM ও (d) MDII: MIDI-র অক্ষর উল্টোপাল্টা করে বানানো। এই নামে বাদ্যযন্ত্রের কোনো interface নেই। পুরো নাম জানা থাকলে এই ফাঁদে পড়বেন না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - MIDI শব্দ পাঠায় না, পাঠায় **event message**: কোন note, কত জোরে (velocity), কখন শুরু ও শেষ।
+   - তাই একই গানের `.mid` file, `.wav` file-এর চেয়ে অনেক ছোট।
+   - পুরোনো connector: 5-pin DIN, গতি 31.25 kbps। এখন USB দিয়েও চলে।
+   - WAV-তে আসল শব্দ compress ছাড়াই থাকে, MP3-তে compress করা শব্দ থাকে।
 
    </blockquote>
    </details>
@@ -2131,19 +2565,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Touch screen.** A touch screen shows output on its display and also takes input when you touch it, so it is both an input and an output device.
+   **সঠিক উত্তর: (b) Touch screen।** এটি ছবি দেখায়, আবার আঙুলের ছোঁয়াও বুঝে নেয়, তাই একসঙ্গে output ও input।
 
-   A touch screen is a display panel with a touch-sensing layer on top. The display part shows pictures and text (output). The sensing layer, resistive or capacitive, finds where your finger touches and sends that position to the computer (input). Phones, tablets, ATMs and ticket machines use it.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - **(a) Plotter:** an output device only; it draws large graphics on paper.
-   - **(c) Printer:** an output device only; it produces hard copy.
-   - **(d) OMR:** Optical Mark Recognition is an input device only; it reads marks on answer sheets.
+   - **Input device** data computer-এর ভেতরে পাঠায়, যেমন keyboard।
+   - **Output device** ফল বাইরে দেখায়, যেমন monitor।
 
-   **Remember for the exam**
-   - Both input and output (I/O) devices: touch screen, modem, network card (NIC), headset with microphone, and multifunction printer (print + scan).
-   - Storage devices like a hard disk or pen drive are also read (input) and written (output).
-   - Touch screen types: resistive (pressure, works with a stylus) and capacitive (finger, used in smartphones).
+   কোনো device দুই দিকেই কাজ করলে সেটি input/output বা **I/O device**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   নিজের smartphone-এর কথা ভাবুন:
+
+   - ধাপ ১: পর্দায় app-এর ছবি দেখা যাচ্ছে। Computer থেকে তথ্য আপনার কাছে আসছে, এটি **output**।
+   - ধাপ ২: আপনি একটি ছবিতে আঙুল ছোঁয়ালেন। পর্দার উপরের একটি স্বচ্ছ স্তর বুঝে নিল কোথায় ছোঁয়া লেগেছে, আর সেই জায়গার খবর ভেতরে পাঠাল। এটি **input**।
+   - ধাপ ৩: একই পর্দায় দুটি কাজ, তাই উত্তর **touch screen**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Plotter শুধু output। Computer-এর পাঠানো নকশা বড় কাগজে আঁকে।
+   - (c) Printer শুধু output। কাগজে ছাপে।
+   - (d) OMR শুধু input। উত্তরপত্রের ভরাট দাগ পড়ে computer-এ পাঠায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - দুই কাজই করে: touch screen, modem, network card, microphone-সহ headset, scan করতে পারে এমন multifunction printer।
+   - Resistive touch screen চাপে কাজ করে, তাই যেকোনো stylus চলে।
+   - Capacitive touch screen আঙুলের বৈদ্যুতিক প্রভাবে কাজ করে। Smartphone-এ এটিই থাকে।
+   - সাধারণ monitor শুধু output। "Touch" শব্দটি থাকলেই input যোগ হয়।
 
    </blockquote>
    </details>
@@ -2160,26 +2610,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Plotter.** A plotter is an *output* device that draws pictures on paper, so it never scans anything. The other three are *input* devices that must first scan (read) marks or characters.
+   **সঠিক উত্তর: (a) Plotter।** Plotter কাগজে আঁকে, কাগজ থেকে কিছু পড়ে না। তাই এর scan করার দরকারই নেই।
 
-   An **input device** sends data into the computer. Barcode readers, MICR and OCR all start by scanning a printed surface with light or a magnetic head, then turn what they "see" into digital data. A **plotter** works the other way round: it receives finished drawings from the computer and draws them with pens or ink on large sheets of paper. Engineers and architects use it for maps, building plans and CAD drawings.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   **Scanning** মানে কাগজের উপর যা আছে, তা একটু একটু করে পড়ে নেওয়া। অর্থাৎ তথ্য কাগজ থেকে computer-এ আসে। এটি input-এর কাজ।
 
-   - **(b) Barcode Reader** – shines light on the black and white bars, scans the reflection and decodes it into a product number.
-   - **(c) MICR** (Magnetic Ink Character Recognition) – reads the special magnetic-ink characters printed at the bottom of bank cheques.
-   - **(d) OCR** (Optical Character Recognition) – scans printed or typed text and converts it into editable text.
+   উল্টো কাজটি হলো computer থেকে তথ্য নিয়ে কাগজে বসানো। এটি output-এর কাজ।
 
-   **Remember for the exam**
+   তাই প্রশ্নটি আসলে ঘুরিয়ে জানতে চেয়েছে: কোনটি কাগজ **পড়ে না**?
 
-   | Device | Type | Main use |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   | অপশন | প্রথমে কী করে | কাজ |
    |---|---|---|
-   | OMR (Optical Mark Reader) | Input | Reads filled bubbles on MCQ answer sheets |
-   | OCR | Input | Converts printed text into editable text |
-   | MICR | Input | Reads cheque numbers in banks |
-   | Barcode reader | Input | Reads product codes at shop counters |
-   | Plotter (drum / flatbed) | Output | Large, precise engineering drawings |
-   | Printer, monitor, speaker | Output | Hard copy, display, sound |
+   | Plotter | computer থেকে নকশা নেয় | output |
+   | Barcode reader | আলো দিয়ে দাগ পড়ে | input |
+   | MICR | magnetic ink-এর অক্ষর পড়ে | input |
+   | OCR | পাতা scan করে ছবি নেয় | input |
+
+   তিনটির শুরু পড়া দিয়ে। শুধু **plotter**-এর শুরু computer-এর নির্দেশ দিয়ে, তারপর কলম বা কালি দিয়ে আঁকা।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Barcode Reader আলো ফেলে, ফিরে আসা আলো মেপে দাগ পড়ে। শুরুতেই scan।
+   - (c) MICR (Magnetic Ink Character Recognition) cheque-এর নিচের বিশেষ কালিকে magnetic করে character পড়ে।
+   - (d) OCR (Optical Character Recognition) আগে পাতার ছবি নেয়, পরে অক্ষর চেনে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - নামের শেষে **Reader** বা **Recognition** থাকলে সেটি সাধারণত input device।
+   - Plotter = output, বড় ও নিখুঁত নকশার জন্য (map, CAD, বাড়ির plan)।
+   - Plotter-এর ধরন: drum ও flatbed।
+   - MICR bank-এ, OMR উত্তরপত্রে, barcode reader দোকানে বেশি লাগে।
 
    </blockquote>
    </details>
@@ -2196,26 +2659,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Resolution.** DPI (*dots per inch*) counts how many tiny dots a printer prints, or a scanner reads, in one inch. More dots in the same inch means finer detail, and that is what *resolution* means.
+   **সঠিক উত্তর: (b) Resolution।** এক inch-এ কতটি dot আছে, তা জানলে বোঝা যায় ছবি কত সূক্ষ্ম। এই সূক্ষ্মতার নামই resolution।
 
-   Think of a picture made of very small ink dots. At 300 DPI there are 300 dots side by side in one inch; at 1200 DPI there are 1200. The 1200 DPI print shows sharper edges and smaller text, because each dot is smaller. So DPI tells you the *quality of detail*, not how fast or how colourful the device is.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   শব্দগুলো আলাদা করে পড়ুন: **dot** (বিন্দু), **per** (প্রতি), **inch** (ইঞ্চি)। অর্থাৎ প্রতি ইঞ্চিতে কতটি বিন্দু। সংক্ষেপে **DPI**।
 
-   - **(a) Speed** – printer speed is measured in *PPM* (pages per minute) or *CPS* (characters per second), not DPI.
-   - **(c) Output** – output is a general word for what a device produces; DPI is one property of it, not the output itself.
-   - **(d) Colors** – colour range is given by *colour depth* (bits per pixel), not DPI.
+   ছাপা ছবি কাছ থেকে magnifying glass দিয়ে দেখলে দেখবেন, সেটি অসংখ্য ছোট বিন্দু দিয়ে তৈরি।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Unit | Measures | Used for |
-   |---|---|---|
-   | DPI | Dots per inch | Printers, scanners |
-   | PPI | Pixels per inch | Screens, digital images |
-   | PPM | Pages per minute | Printer speed |
-   | CPS | Characters per second | Dot-matrix printer speed |
-   | Hz | Refreshes per second | Monitor refresh rate |
-   | Pixel | Smallest dot of a screen image | Screen resolution, e.g. 1920 × 1080 |
+   ![একই এক inch-এ বামে অল্প কয়েকটি বড় dot, ডানে অনেকগুলো ছোট dot](images/computer-fundamental-dpi-low-high-0063.svg)
+   *দুই দিকেই মাপ 1 inch, কিন্তু ডান দিকে dot বেশি।*
+
+   - ধাপ ১: 300 DPI মানে 1 inch-এ পাশাপাশি 300টি dot।
+   - ধাপ ২: 1200 DPI মানে 1200টি, অর্থাৎ 4 গুণ। জায়গা একই, তাই প্রতিটি dot ছোট।
+   - ধাপ ৩: Dot ছোট হলে সরু রেখা ও ছোট লেখা স্পষ্ট হয়। ছবির এই সূক্ষ্মতাকে বলে **resolution**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Speed মাপা হয় PPM (pages per minute) বা CPS (characters per second)-এ।
+   - (c) Output মানে যা বেরিয়ে আসে, যেমন ছাপা পাতা। DPI সেই পাতার একটি গুণ মাত্র।
+   - (d) Colors কত রকম হবে, তা বলে color depth, যার একক bits per pixel।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - DPI: printer ও scanner। PPI (pixels per inch): পর্দা ও digital ছবি।
+   - পর্দার resolution লেখা হয় pixel-এ, যেমন 1920 × 1080। প্রথমটি আড়াআড়ি, দ্বিতীয়টি খাড়া।
+   - Monitor প্রতি second-এ কতবার ছবি নতুন করে আঁকে, তার একক Hz।
+   - DPI বাড়লে মান বাড়ে, তবে ছাপতে সময়ও সাধারণত বেশি লাগে।
 
    </blockquote>
    </details>
@@ -2232,27 +2704,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a. AGP.** AGP (*Accelerated Graphics Port*) is a slot made only for video (graphics) cards, so it is the right specification to look for when buying one.
+   **সঠিক উত্তর: (a) AGP।** AGP হলো motherboard-এর এমন একটি slot, যা শুধু video card বসানোর জন্যই বানানো হয়েছিল।
 
-   A **video card** (graphics card) turns data into the picture you see on the monitor. It needs a fast, direct path to the processor and memory. Intel introduced **AGP** in 1997 as a dedicated port for exactly this job, giving graphics cards much more bandwidth than the shared PCI bus. Later, AGP was replaced by **PCI Express (PCIe) x16**, which is the graphics slot used today.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   **Video card** (graphics card) computer-এর data থেকে ছবি বানিয়ে monitor-এ পাঠায়। ছবির data অনেক বড়, তাই card-টির দরকার CPU ও memory পর্যন্ত একটি দ্রুত রাস্তা।
 
-   - **b. SCSI** (*Small Computer System Interface*) – a bus for connecting hard disks, tape drives and scanners, not graphics cards.
-   - **c. PGA** (*Pin Grid Array*) – a way of packaging a chip (pins in a grid underneath), mostly used for CPUs. It is not a slot type.
-   - **d. SCASI** – not a real standard; it is a misspelling of SCSI.
+   Card-টি motherboard-এর যে লম্বা খাঁজে বসে, তার নাম **slot**। Slot একেক রকমের হয়, আর card কেনার সময় দেখতে হয় কোন slot-এর জন্য সেটি বানানো। প্রশ্নের "specification" বলতে এটাই বোঝানো হয়েছে।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Slot / bus | Main use |
-   |---|---|
-   | ISA | Very old expansion cards (8/16-bit) |
-   | PCI | Sound cards, network cards |
-   | AGP | Graphics cards only (1997 – mid 2000s) |
-   | PCIe x16 | Modern graphics cards |
-   | IDE / PATA, SATA | Hard disks and optical drives |
-   | SCSI | Servers' disks and tape drives |
-   | PGA, LGA, BGA | Chip packages (pin layouts), not slots |
+   - ধাপ ১: আগে video card সাধারণ PCI slot-এ বসত। সেই রাস্তা sound card, network card সবাই ভাগ করে নিত, তাই ভিড় হতো।
+   - ধাপ ২: 1997 সালে Intel শুধু graphics-এর জন্য আলাদা রাস্তা আনে: **AGP**, Accelerated Graphics Port।
+   - ধাপ ৩: নামের মাঝের শব্দটিই Graphics। তাই video card-এর জন্য উত্তর **AGP**।
+
+   প্রশ্নটি 2011 সালের। এখনকার video card AGP নয়, **PCI Express (PCIe) x16** slot-এ বসে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) SCSI (Small Computer System Interface) hard disk, tape drive, scanner-এর মতো device জোড়ার ব্যবস্থা।
+   - (c) PGA (Pin Grid Array) chip-এর গঠন, যেখানে নিচে pin সাজানো থাকে। CPU-তে দেখা যায়, slot নয়।
+   - (d) SCASI নামে কিছু নেই, SCSI-র ভুল বানান।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ক্রম: ISA → PCI → AGP (1997) → PCIe (2004 থেকে AGP-কে সরায়)।
+   - AGP-তে শুধু video card বসে, PCI-তে নানা রকম card বসে।
+   - PGA: pin থাকে CPU-তে। LGA: pin থাকে socket-এ।
+   - Hard disk-এর interface: IDE, SATA, SCSI। এগুলো video card-এর জন্য নয়।
 
    </blockquote>
    </details>
@@ -2269,32 +2748,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d. Keyboard.** On a standard PC, IRQ 1 is fixed for the keyboard controller. IRQ 0 belongs to the system timer and IRQ 8 to the real-time clock.
+   **সঠিক উত্তর: (d) Keyboard।** PC-তে 1 নম্বর interrupt line সব সময় keyboard-এর জন্য রাখা থাকে।
 
-   An **IRQ** (*Interrupt Request*) is a numbered line that a hardware device uses to get the CPU's attention. When you press a key, the keyboard controller raises IRQ 1, the CPU pauses its current work, runs the keyboard's interrupt handler, and then continues. In the classic PC there are 16 IRQ lines (0–15), handled by two *8259 PIC* (Programmable Interrupt Controller) chips joined together. IRQ 0 and IRQ 1 are reserved for the system and cannot be given to other devices.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   CPU নিজের কাজে ব্যস্ত। এমন সময় আপনি একটি key চাপলেন। CPU জানবে কীভাবে? Keyboard তাকে একটি সংকেত পাঠায়, অনেকটা দরজায় বেল বাজানোর মতো। এই সংকেতকে বলে **interrupt**।
 
-   - **a. It's usually open** – IRQ 1 is never free; it is always taken by the keyboard.
-   - **b. System timer** – this is IRQ 0.
-   - **c. Real time clock** – this is IRQ 8, on the second (slave) PIC.
+   অনেক device আছে, তাই কে বেল বাজাল তা বুঝতে প্রত্যেকের আলাদা নম্বর লাগে। এই নম্বরযুক্ত line-ই **IRQ** (Interrupt Request)। পুরোনো PC-তে IRQ 0 থেকে 15 পর্যন্ত মোট 16টি line।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | IRQ | Standard device |
+   - ধাপ ১: Key চাপলে keyboard controller **IRQ 1** line-এ সংকেত দেয়।
+   - ধাপ ২: CPU হাতের কাজ একটু থামায়, কোন key চাপা হয়েছে পড়ে নেয়।
+   - ধাপ ৩: তারপর আগের কাজে ফিরে যায়।
+
+   মনে রাখার উপায়: computer-এর নিজের ঘড়ি সবার আগে, তাই timer = 0। এরপর মানুষের প্রথম যন্ত্র keyboard = **1**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) It's usually open: মানে খালি। IRQ 1 খালি থাকে না, keyboard-এর জন্য নির্দিষ্ট।
+   - (b) System timer-এর নম্বর IRQ 0।
+   - (c) Real time clock (তারিখ ও সময়ের ঘড়ি)-এর নম্বর IRQ 8।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | IRQ | Device |
    |---|---|
    | 0 | System timer |
    | 1 | Keyboard |
-   | 2 | Cascade to second PIC (redirected to IRQ 9) |
-   | 3 | COM2 / COM4 |
-   | 4 | COM1 / COM3 |
-   | 5 | LPT2 or sound card |
-   | 6 | Floppy disk controller |
-   | 7 | LPT1 (printer port) |
-   | 8 | Real-time clock (RTC) |
+   | 2 | দ্বিতীয় controller-এর সংযোগ (cascade) |
+   | 3 / 4 | COM2 / COM1 |
+   | 6 | Floppy disk |
+   | 7 | LPT1 (printer) |
+   | 8 | Real time clock |
    | 12 | PS/2 mouse |
    | 13 | Math coprocessor (FPU) |
-   | 14 / 15 | Primary / secondary IDE channel |
+   | 14 / 15 | প্রথম / দ্বিতীয় IDE channel |
+
+   - সাধারণ নিয়মে নম্বর ছোট হলে priority বেশি, তাই IRQ 0 সবার আগে।
+   - এই line-গুলো সামলাত দুটি 8259 chip (Programmable Interrupt Controller), প্রতিটিতে 8টি line।
 
    </blockquote>
    </details>
@@ -2311,23 +2803,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a. ROM BIOS.** When the computer is switched on, the CPU's very first instructions come from the BIOS program stored in ROM on the motherboard.
+   **সঠিক উত্তর: (a) ROM BIOS।** বিদ্যুৎ না থাকলেও ROM-এর লেখা মুছে যায় না, তাই চালু হওয়ার প্রথম নির্দেশ সেখান থেকেই আসে।
 
-   At power-on, main memory (RAM) is empty, because RAM loses everything when power is off. So the CPU is built to start reading at a fixed address that points into **ROM** (*Read-Only Memory*), which keeps its contents without power. The program stored there is the **BIOS** (*Basic Input/Output System*). It first runs **POST** (*Power-On Self-Test*) to check the CPU, RAM and keyboard, then finds a bootable disk and loads the **bootloader** from its first sector. The bootloader then loads the operating system.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   **Boot up** মানে computer চালু হয়ে কাজের উপযোগী হওয়া। চালু হতে CPU-র নির্দেশ লাগে। প্রশ্ন হলো, একদম প্রথম নির্দেশটি থাকে কোথায়?
 
-   - **b. CPU** – the CPU *executes* the instructions; it does not store the start-up program.
-   - **c. boot.ini** – a Windows NT/XP text file on the disk that lists operating systems. It is read much later, after the bootloader runs.
-   - **d. CONFIG.SYS** – a DOS configuration file on the disk, also read only after the OS starts loading.
+   - **RAM**-এ থাকতে পারে না। বিদ্যুৎ গেলে RAM ফাঁকা হয়ে যায়।
+   - **Hard disk**-এ থাকলেও শুরুতে CPU জানে না disk কীভাবে পড়তে হয়।
+   - **ROM** (Read-Only Memory) চিপের লেখা বিদ্যুৎ ছাড়াও থাকে, CPU সরাসরি পড়তে পারে।
 
-   **Remember for the exam**
+   ROM-এ রাখা এই শুরুর program-এর নাম **BIOS** (Basic Input/Output System)।
 
-   - Boot order: Power on → BIOS (in ROM) → POST → bootloader (MBR) → OS kernel.
-   - **Cold boot** = starting from power-off; **warm boot** = restart (Ctrl+Alt+Del) without cutting power.
-   - **CMOS** chip stores BIOS settings (date, time, boot order) and is kept alive by a small battery.
-   - Modern PCs use **UEFI**, the replacement for the old BIOS.
-   - The first sector of a boot disk is the **MBR** (*Master Boot Record*), 512 bytes.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Power দিলেন। CPU একটি নির্দিষ্ট ঠিকানা থেকে পড়া শুরু করে, সেই ঠিকানা **ROM BIOS**-এর। এখানেই প্রথম নির্দেশ।
+   - ধাপ ২: BIOS যন্ত্রাংশ ঠিক আছে কি না দেখে। একে বলে **POST** (Power-On Self-Test)।
+   - ধাপ ৩: BIOS boot disk-এর প্রথম 512 byte পড়ে। এর নাম **MBR** (Master Boot Record)।
+   - ধাপ ৪: সেখানকার bootloader operating system চালু করে।
+
+   বাকি সব কিছু ধাপ ১-এর পরে আসে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) CPU নির্দেশ **পালন** করে, চালু হওয়ার program জমা রাখে না।
+   - (c) boot.ini Windows NT/2000/XP-র disk-এর একটি text file। ধাপ ৪-এ bootloader এটি পড়ে।
+   - (d) CONFIG.SYS DOS-এর setting file। DOS চালু হওয়ার সময় disk থেকে পড়া হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ক্রম: Power → BIOS → POST → MBR → bootloader → OS।
+   - MBR = 512 byte, শেষ দুই byte `0x55 0xAA`।
+   - BIOS-এর setting (তারিখ, boot order) থাকে CMOS-এ, ছোট battery দিয়ে টিকে থাকে।
+   - Cold boot = বন্ধ অবস্থা থেকে চালু। Warm boot = restart।
+   - নতুন PC-তে BIOS-এর জায়গায় UEFI, আর chip-টি flash memory।
 
    </blockquote>
    </details>
@@ -2344,25 +2853,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c. AT supplies use P8 & P9 while ATX use a single P1 power connector.** The old AT power supply fed the motherboard through two six-pin plugs, P8 and P9. ATX replaced them with one keyed 20-pin (later 24-pin) connector, often labelled P1.
+   **সঠিক উত্তর: (c) AT supplies use P8 & P9 while ATX use a single P1 power connector।** পুরোনো AT-তে motherboard-এ দুটি plug লাগত, ATX-এ লাগে একটি।
 
-   A **power supply unit (PSU)** converts wall AC into the low DC voltages (+5 V, +12 V, etc.) the motherboard needs. On **AT** boards the two plugs P8 and P9 looked alike, so a technician could swap them by mistake and burn the board. The safe rule was "black wires together in the middle". **ATX** (introduced by Intel in 1995) solved this with a single connector that fits only one way. ATX also added a **+3.3 V** line and a **+5 V standby** line, which lets the computer be switched on and off by software (soft power).
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   **Power supply** দেয়ালের AC বিদ্যুৎ নিয়ে computer-এর উপযোগী কম voltage-এর DC বিদ্যুৎ বানায়, যেমন +5 V ও +12 V। সেই বিদ্যুৎ motherboard-এ যায় একটি তারের plug দিয়ে। Plug-কে বলে **connector**।
 
-   - **a. Identical except shape** – they differ in connectors, voltages and power-switch design, not just shape.
-   - **b.** This reverses the facts: P8/P9 belong to AT, not ATX.
-   - **d.** Both types are made for the same mains voltages (usually with a 115/230 V switch or auto-range); the AC input is not the difference.
+   **AT** আর **ATX** হলো এই power supply ও motherboard-এর মাপ ও সংযোগের দুটি নিয়ম। AT পুরোনো, ATX পরে এসেছে এবং এখনো চলে।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Feature | AT | ATX |
+   - ধাপ ১: AT-তে motherboard-এর জন্য দুটি 6-pin plug, নাম **P8** ও **P9**। দেখতে প্রায় একই।
+   - ধাপ ২: তাই উল্টো লাগানোর ভয় ছিল, আর উল্টো লাগলে board নষ্ট হতে পারে। নিয়ম ছিল: দুই plug-এর কালো তার মাঝখানে পাশাপাশি থাকবে।
+   - ধাপ ৩: ATX-এ এর বদলে একটিই 20-pin plug (পরে 24-pin), নাম **P1**। এটি শুধু একভাবেই ঢোকে।
+
+   এই পার্থক্যটিই লেখা আছে অপশন (c)-তে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) শুধু আকৃতিতে নয়, connector, voltage আর চালু করার পদ্ধতিতেও পার্থক্য আছে।
+   - (b) নাম দুটি উল্টে দেওয়া। P8 ও P9 আসলে AT-এর।
+   - (d) পার্থক্যটি দেয়ালের voltage-এ নয়। দুই ধরনের supply-ই 120 V বা 220 V এলাকায় চলার মতো করে পাওয়া যেত।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | বিষয় | AT | ATX |
    |---|---|---|
-   | Main board connector | Two 6-pin (P8, P9) | One 20-pin, later 24-pin (P1) |
-   | +3.3 V rail | No | Yes |
-   | Standby power (soft-off) | No | Yes (+5 V SB) |
-   | Power switch | Hard mechanical switch | Soft switch controlled by motherboard |
-   | Wrong insertion possible | Yes | No (keyed) |
+   | Motherboard connector | P8 + P9 (6 pin করে) | P1 (20 বা 24 pin) |
+   | +3.3 V | নেই | আছে |
+   | Standby বিদ্যুৎ | নেই | আছে (+5 V) |
+   | Switch | সরাসরি বিদ্যুৎ কাটে | motherboard-কে সংকেত দেয় |
+
+   - ATX-এর standby বিদ্যুতের জন্যই Windows থেকে "Shut down" দিলে PC নিজে বন্ধ হয়।
+   - সূত্র: **"কালোর পাশে কালো"** = P8/P9 লাগানোর নিয়ম।
 
    </blockquote>
    </details>
@@ -2379,26 +2902,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b. Electron beam.** A CRT (*Cathode Ray Tube*) monitor shoots a beam of electrons at a phosphor-coated screen, and every spot the beam hits glows to form the picture.
+   **সঠিক উত্তর: (b) Electron beam।** CRT পর্দার পেছন থেকে electron ছোড়ে, আর electron যেখানে লাগে সেই বিন্দু জ্বলে ওঠে।
 
-   Inside the tube, an **electron gun** heats a cathode so that it releases electrons. A **control grid** sets how many electrons pass, which controls brightness. A **focusing system** squeezes them into a thin beam, and **deflection plates or coils** bend the beam left-right (X) and up-down (Y). The beam sweeps the screen line by line. Where it strikes the **phosphor** coating, the phosphor glows. A colour CRT has three guns, one each for red, green and blue phosphor dots.
+   **আগে বেসিকটা বুঝি**
 
-   ![Diagram of a cathode ray tube showing the connector pins, electron gun, control grid, focusing system, X and Y deflection plates and the phosphor-coated screen hit by the electron beam](images/computer-fundamental-crt-cathode-ray-tube.png)
-   *Figure: Parts of a cathode ray tube. Source: GeeksforGeeks.*
+   **CRT** মানে Cathode Ray Tube। পুরোনো মোটা TV ও monitor-এর ভেতরের বড় কাচের নলটিই এটি। এর অংশগুলো:
 
-   Why the other options are wrong:
+   - **Electron gun:** cathode গরম করে electron (ঋণাত্মক charge-এর অতি ছোট কণা) বের করে।
+   - **Electron beam:** সরু ধারায় ছুটে চলা electron।
+   - **Deflection অংশ:** beam-কে ডানে-বামে ও উপরে-নিচে বাঁকায়।
+   - **Phosphor:** পর্দার ভেতরের দিকের প্রলেপ, electron লাগলে আলো দেয়।
 
-   - **a. Laser beam** – used in laser printers and optical (CD/DVD) drives, not CRT screens.
-   - **c. Light beam** – LCDs control light from a backlight; a CRT makes light only when electrons hit phosphor.
-   - **d. Ink jet** – an inkjet printer sprays ink drops on paper; it is not a display method.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   ![Electron gun থেকে কমলা beam বের হয়ে বেঁকে phosphor লাগানো পর্দার একটি বিন্দুতে লেগেছে](images/computer-fundamental-crt-electron-beam-0068.svg)
+   *কমলা রেখাটি বাম থেকে ডানে অনুসরণ করুন।*
 
-   - Phosphor glow fades quickly, so the screen must be **refreshed** many times per second.
-   - **Fluorescence** = glow while the beam hits; **persistence (phosphorescence)** = glow that remains afterward.
-   - **Raster scan**: beam covers the whole screen row by row (TVs, monitors). **Random (vector) scan**: beam draws only the lines of the picture.
-   - Return of the beam to the left = horizontal retrace; to the top = vertical retrace.
-   - LCD uses liquid crystals + backlight; LED monitors are LCDs with LED backlight.
+   - ধাপ ১: Gun থেকে electron beam ছোটে।
+   - ধাপ ২: Beam বেঁকে পর্দার নির্দিষ্ট বিন্দুতে পড়ে, phosphor জ্বলে।
+   - ধাপ ৩: Beam খুব দ্রুত বাম থেকে ডানে, এক লাইনের পর আরেক লাইন, পুরো পর্দা ঘুরে আসে। সব বিন্দু মিলে ছবি হয়।
+
+   ছবি তৈরি করছে **electron beam**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Laser beam লাগে laser printer আর CD/DVD drive-এ।
+   - (c) Light beam: এখানে ফাঁদ আছে। পর্দায় আলো দেখি ঠিকই, কিন্তু সেই আলো তৈরি হয় electron লাগার **পরে**। পেছন থেকে আলো ছোড়া হয় না।
+   - (d) ink jet একটি printer-এর পদ্ধতি, কাগজে কালি ছিটায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Phosphor-এর আলো দ্রুত নিভে যায়, তাই ছবি বারবার আঁকতে হয়। একে বলে **refresh**।
+   - Beam সরে গেলেও আলো যতক্ষণ থাকে, তা হলো **persistence**।
+   - রঙিন CRT-তে 3টি gun: লাল, সবুজ, নীল।
+   - **Raster scan:** পুরো পর্দা লাইন ধরে আঁকা। **Random (vector) scan:** শুধু ছবির রেখাগুলো আঁকা।
+   - এক লাইন শেষে beam-এর ফিরে আসা = horizontal retrace, পুরো পর্দা শেষে = vertical retrace।
 
    </blockquote>
    </details>
@@ -2415,23 +2953,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c. 60 times/sec.** Standard computer-graphics textbooks say a raster display must be refreshed at least about 60 times per second (60 Hz); below that, the picture visibly flickers.
+   **সঠিক উত্তর: (c) 60 time/sec।** প্রতি second-এ কমপক্ষে 60 বার ছবি নতুন করে আঁকলে সাধারণত চোখে কাঁপুনি ধরা পড়ে না।
 
-   **Refresh rate** is how many times per second the whole screen picture is redrawn, measured in **hertz (Hz)**. In a CRT, the phosphor dots glow only for a very short time after the electron beam hits them, so the beam must come back and redraw them again and again. If it returns too slowly, the eye sees the dots dimming and brightening, which is called **flicker** and causes eye strain. Around 60 Hz is the accepted minimum; many CRT users preferred 75–85 Hz for a fully flicker-free picture.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   পুরোনো CRT monitor-এ পর্দার বিন্দু একবার জ্বললে একটু পরেই নিভে যায়। তাই একই ছবি বারবার আঁকতে হয়। এই বারবার আঁকাকে বলে **refresh**।
 
-   - **a. 1 time/sec** – far too slow; the screen would go dark between redraws.
-   - **b. 50 times/sec** – close to the flicker limit and causes noticeable flicker on computer monitors (50 Hz was the old PAL TV field rate).
-   - **d. 100 times/sec** – a good high rate, but it is not the *minimum* required.
+   প্রতি second-এ যতবার আঁকা হয়, তাকে বলে **refresh rate**। একক **Hz** (hertz)। 60 Hz মানে second-এ 60 বার।
 
-   **Remember for the exam**
+   **Flicker** মানে পর্দা কাঁপা বা মিটমিট করা। আঁকতে দেরি হলে বিন্দু নিভে আবার জ্বলে, আর চোখ সেটা ধরে ফেলে।
 
-   - Refresh rate unit: **Hz** (times per second).
-   - Frame rate (fps) = new images produced per second by the computer; refresh rate = times the monitor redraws.
-   - **Interlacing** draws odd lines in one pass and even lines in the next, to reduce flicker at a low refresh rate.
-   - Horizontal scan rate is measured in **kHz** (lines per second).
-   - Modern LCD monitors: 60 Hz standard, gaming monitors 120/144/240 Hz.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Second-এ 60 বার মানে একবার আঁকার পর পরেরবার আঁকতে সময় 1 ÷ 60 = প্রায় 0.0167 second, অর্থাৎ 16.7 millisecond।
+   - ধাপ ২: এত অল্প সময়ের ওঠানামা বেশির ভাগ মানুষের চোখ ধরতে পারে না। তাই computer graphics-এর পাঠে raster display-র refresh rate লেখা হয় 60 থেকে 80 বার।
+   - ধাপ ৩: প্রশ্নে "at least" আছে, অর্থাৎ সবচেয়ে কম সীমা। সেটি **60**।
+
+   এটি চলতি নিয়ম, প্রকৃতির কঠিন সীমা নয়। উজ্জ্বল CRT-তে 60 Hz-এও কেউ কেউ কাঁপুনি দেখেন, তাই 70 থেকে 90 Hz আরও আরামের।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 1 বার হলে ছবি জ্বলবে আর নিভে যাবে।
+   - (b) 50 বার ইউরোপের পুরোনো TV-র হার। Computer monitor-এ কাঁপুনি চোখে পড়ে।
+   - (d) 100 বার ভালো, কিন্তু "কমপক্ষে" এত লাগে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Refresh rate-এর একক Hz।
+   - Refresh rate = monitor কতবার আঁকে। Frame rate (fps) = computer কতটি নতুন ছবি বানায়।
+   - **Interlacing:** একবারে বিজোড় লাইন, পরেরবারে জোড় লাইন আঁকা। কম হারেও কাঁপুনি কম লাগে।
+   - এখনকার সাধারণ LCD monitor 60 Hz, gaming monitor 144 Hz বা বেশি।
 
    </blockquote>
    </details>
@@ -2448,28 +2999,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c. SCSI.** Among these four classic PC interfaces, SCSI (*Small Computer System Interface*) gives the highest data transfer rate and can also connect several devices on one bus.
+   **সঠিক উত্তর: (c) SCSI।** অপশনের চারটি পুরোনো interface-এর মধ্যে SCSI-র data পাঠানোর গতি সবচেয়ে বেশি।
 
-   An **interface** is the connection and set of rules a device uses to send data to the computer. In the era this question comes from (early 2000s, A+ style), the **parallel port** reached only a few hundred KB/s to about 2 MB/s, the **serial (COM) port** about 115 kbit/s, and **IDE/ATA** up to 133 MB/s. **Ultra-320 SCSI** reached 320 MB/s and allowed up to 15 devices on one cable, which is why servers used it for fast disks.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   **Interface** মানে একটি device computer-এর সঙ্গে কোন পথে ও কোন নিয়মে data আদান-প্রদান করবে। প্রশ্নের চারটি পথ:
 
-   - **a. Parallel** – the printer (LPT) port; sends 8 bits at once but at low speed.
-   - **b. Serial** – the old COM/RS-232 port; sends one bit at a time and is the slowest here.
-   - **d. IDE** – a fast disk interface for desktops (max 133 MB/s), but slower than the fastest SCSI and limited to two devices per channel.
+   - **Serial port:** এক সারিতে একটি একটি করে bit পাঠায়। পুরোনো modem ও mouse লাগত।
+   - **Parallel port:** একসঙ্গে 8 bit পাঠায়। পুরোনো printer লাগত।
+   - **IDE (ATA):** সাধারণ PC-র hard disk লাগানোর পথ।
+   - **SCSI** (Small Computer System Interface, উচ্চারণ "স্কাজি"): server-এর hard disk, tape drive ইত্যাদি লাগানোর দ্রুত পথ।
 
-   Note: modern *serial* interfaces such as SATA, SAS, USB 3 and Thunderbolt are now faster than all of these, but in this question "serial" means the old COM port.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   প্রতিটির সর্বোচ্চ গতি পাশাপাশি রাখি:
 
-   | Interface | Typical max speed | Devices |
+   | Interface | সর্বোচ্চ গতি (প্রায়) | কয়টি device |
    |---|---|---|
-   | Serial (RS-232) | 115 kbit/s | 1 |
-   | Parallel (LPT) | ~2 MB/s (ECP/EPP) | 1 |
-   | IDE / PATA (ATA-133) | 133 MB/s | 2 per channel |
-   | SATA III | 6 Gbit/s | 1 per port |
-   | SCSI (Ultra-320) | 320 MB/s | 7 or 15 per bus |
-   | USB 2.0 / 3.0 | 480 Mbit/s / 5 Gbit/s | up to 127 |
+   | Serial | 115 kbit/s (প্রায় 0.0115 MB/s) | 1 |
+   | Parallel | 2 থেকে 3 MB/s | 1 |
+   | IDE (ATA-133) | 133 MB/s | এক cable-এ 2 |
+   | SCSI (Ultra-320) | **320 MB/s** | এক bus-এ 15 |
+
+   320 সবচেয়ে বড়, তাই উত্তর **SCSI**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Parallel একসঙ্গে 8 bit পাঠালেও গতি মাত্র কয়েক MB/s।
+   - (b) Serial এখানে সবচেয়ে ধীর।
+   - (d) IDE দ্রুত, তবে Ultra-320 SCSI-র অর্ধেকেরও কম।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - এই প্রশ্নে "serial" মানে পুরোনো COM port। নতুন serial interface যেমন SATA III (6 Gbit/s), USB 3.0 (5 Gbit/s) এসব পুরোনো interface-এর চেয়ে অনেক দ্রুত।
+   - ছোট b = bit, বড় B = byte। 8 bit = 1 byte, তাই 6 Gbit/s মানে সরাসরি 6 GB/s নয়।
+   - SCSI server-এ, IDE ও SATA সাধারণ PC-তে বেশি লাগত।
+   - IDE-র আরেক নাম PATA (Parallel ATA)।
 
    </blockquote>
    </details>
@@ -2486,22 +3051,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d. Disabling some of driver software.** When troubleshooting, "simplifying the configuration" means reducing the PC to its simplest working setup by disabling or removing non-essential drivers and devices, so the faulty part can be found.
+   **সঠিক উত্তর: (d) Disabling some of driver software।** সমস্যা খোঁজার সময় বাড়তি driver বন্ধ রেখে PC-কে সবচেয়ে সরল অবস্থায় চালানোই configuration simplify করা।
 
-   This is a standard **fault-isolation** method. A problem may come from any of many devices, drivers or start-up programs. So the technician turns off everything that is not needed to boot (extra drivers, add-on cards, USB devices, start-up services). If the problem disappears, the items are switched back on **one at a time** until the problem returns; the last item enabled is the cause. Windows tools for this are **Safe Mode** (loads only basic drivers), **Device Manager** (disable a device) and **msconfig / clean boot** (turn off start-up items).
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   - **PC configuration:** computer-এ কোন কোন যন্ত্র লাগানো আছে, আর কোন software ও setting দিয়ে সেগুলো চলছে।
+   - **Driver:** ছোট software, যা operating system-কে কোনো device চালাতে শেখায়। যেমন printer driver, graphics driver।
+   - **Simplify:** সরল করা, মানে বাড়তি জিনিস বাদ দেওয়া।
 
-   - **a. Disabling the keyboard** – the keyboard is an essential input device; you need it to test the system.
-   - **b. Disabling the power supply unit** – without power the PC cannot run at all, so nothing can be tested.
-   - **c. Disabling the power system** – same problem; this just switches the computer off.
+   PC-তে সমস্যা হলে দোষী কে, বোঝা কঠিন, কারণ একসঙ্গে অনেক driver ও program চলে। ঘরের বিদ্যুৎ বারবার চলে গেলে আমরা যেমন সব যন্ত্র বন্ধ করে একটি একটি করে চালাই, এখানেও তাই করা হয়।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - Troubleshooting order: identify the problem → theory of cause → test → plan → fix → verify → document.
-   - **Safe Mode** = minimum drivers; **Clean boot** = no third-party start-up programs.
-   - **Last Known Good Configuration** (older Windows) restores the last working driver settings.
-   - Change only **one thing at a time** so you know which change fixed the fault.
+   - ধাপ ১: চালু হতে যা না হলেই নয়, শুধু তা রেখে বাকি driver ও program বন্ধ করুন।
+   - ধাপ ২: সমস্যা চলে গেলে বুঝবেন, দোষী বন্ধ করাগুলোর মধ্যেই আছে।
+   - ধাপ ৩: একটি একটি করে চালু করুন। যেটি চালু করলে সমস্যা ফেরে, দোষ তারই।
+
+   অপশনগুলোর মধ্যে এই কাজের সঙ্গে মেলে **কিছু driver software বন্ধ করা**। Microsoft-এর "clean boot" পদ্ধতিও একই রকম: দরকারি driver ও program ছাড়া বাকিগুলো বন্ধ রেখে Windows চালানো।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Keyboard বন্ধ করলে নির্দেশ দেওয়াই কঠিন, সমস্যা খোঁজা হবে না।
+   - (b) Power supply unit বন্ধ করলে PC চলবেই না।
+   - (c) Power system বন্ধ করাও একই কথা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Safe Mode:** খুব অল্প driver দিয়ে Windows চালু।
+   - **Clean boot:** Microsoft-এর service রেখে বাকি service ও startup program বন্ধ। করা হয় `msconfig` ও Task Manager দিয়ে।
+   - **Device Manager:** একটি device বা তার driver বন্ধ করার জায়গা।
+   - একবারে **একটিই** পরিবর্তন করুন, নইলে কোনটিতে কাজ হলো বোঝা যাবে না।
 
    </blockquote>
    </details>
@@ -2518,7 +3097,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   Microphone is an input device used to input audio; monitor, printer and speaker are output devices.
+   **সঠিক উত্তর: (খ) microphone।** Microphone আমাদের কথা computer-এর ভেতরে পাঠায়, তাই এটি input device, output নয়।
+
+   **আগে বেসিকটা বুঝি**
+
+   - **Output device:** computer-এর ফল আমাদের কাছে আনে। আমরা দেখি, শুনি বা কাগজে পাই।
+   - **Input device:** আমাদের দেওয়া তথ্য computer-এর ভেতরে নেয়।
+
+   প্রশ্নে "নয়" শব্দটি খেয়াল করুন। চারটির মধ্যে যেটি output **না**, সেটি খুঁজতে হবে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   | Device | তথ্য কোন দিকে যায় | ধরন |
+   |---|---|---|
+   | Monitor | computer → চোখ | output |
+   | Microphone | গলার শব্দ → computer | **input** |
+   | Printer | computer → কাগজ | output |
+   | Speaker | computer → কান | output |
+
+   শুধু microphone-এর দিক উল্টো। তাই উত্তর **microphone**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) monitor ছবি দেখায়। এই ফল ছোঁয়া যায় না, তাই একে soft copy বলে।
+   - (গ) printer কাগজে ছাপে। একে বলে hard copy।
+   - (ঘ) Speaker শব্দ শোনায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Microphone আর speaker দুটিই শব্দের যন্ত্র, কিন্তু কাজ উল্টো। Microphone = শব্দ **ঢোকে**, speaker = শব্দ **বের হয়**।
+   - Input: keyboard, mouse, scanner, microphone, webcam, joystick।
+   - Output: monitor, printer, plotter, speaker, projector।
+   - Headset-এ microphone ও speaker দুটিই থাকে, তাই এটি input ও output দুই-ই।
 
    </blockquote>
    </details>
@@ -2535,36 +3145,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Non-volatile.** ROM (Read-Only Memory) keeps its data even when the power is switched off, so it is non-volatile memory.
+   **সঠিক উত্তর: (A) Non-volatile।** বিদ্যুৎ চলে গেলেও ROM-এর data থেকে যায়, আর এমন memory-কেই non-volatile বলে।
 
-   **What is ROM?** ROM is a memory chip on the motherboard that stores permanent instructions, mainly the **firmware** that starts the computer (BIOS/UEFI and the POST self-test). Data is written into it once (at the factory or by a special process), and the computer normally only **reads** it.
+   **আগে বেসিকটা বুঝি**
 
-   **Volatile vs non-volatile**
+   **Volatile** শব্দের মানে যা সহজে উবে যায়। Memory-র বেলায় প্রশ্ন একটিই: computer বন্ধ করলে ভেতরের data কি থাকে?
 
-   | Point | Volatile memory | Non-volatile memory |
-   |---|---|---|
-   | Data after power off | Lost | Kept |
-   | Examples | RAM (DRAM, SRAM), cache, registers | ROM, PROM, EPROM, EEPROM, flash, SSD, HDD |
-   | Use | Temporary working data | Permanent storage, firmware |
+   - **Volatile memory:** বন্ধ করলে data মুছে যায়। যেমন RAM। Save না করা লেখা বিদ্যুৎ গেলে হারিয়ে যায় এ কারণেই।
+   - **Non-volatile memory:** বন্ধ করলেও data থাকে। যেমন pen drive, hard disk।
 
-   **Why the other options are wrong**
+   **ROM** মানে Read-Only Memory। "Read only" অর্থ সাধারণ কাজে শুধু পড়া হয়, লেখা হয় না।
 
-   - **B) Volatile** – this describes **RAM**, which loses its content when power goes off. ROM does not.
-   - **C) Virtual** – virtual memory is a technique where the operating system uses part of the **hard disk/SSD** as an extension of RAM. It is not a type of chip like ROM.
-   - **D) Cache** – cache is a small, very fast **volatile** memory (made of SRAM) between the CPU and RAM. ROM is not a cache.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Types of ROM (remember for the exam)**
+   - ধাপ ১: ROM-এ রাখা থাকে computer চালু হওয়ার শুরুর program (BIOS)।
+   - ধাপ ২: এই program প্রতিবার চালু করার সময় লাগে। তাই computer বন্ধ থাকলেও সেটি মুছে গেলে চলবে না।
+   - ধাপ ৩: অর্থাৎ ROM data ধরে রাখে। এটি **non-volatile**।
 
-   - **MROM (Mask ROM):** data written at manufacture; cannot be changed.
-   - **PROM:** programmable **once** by the user (with a PROM programmer).
-   - **EPROM:** erased by **ultraviolet (UV) light**, then reprogrammed.
-   - **EEPROM:** erased and rewritten **electrically**, byte by byte.
-   - **Flash memory:** a kind of EEPROM erased in blocks; used in pen drives, SSDs and to hold modern BIOS/UEFI.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Points to note**
+   - (B) Volatile হলো RAM, cache ও register। ROM ঠিক উল্টো।
+   - (C) Virtual memory কোনো chip নয়। RAM কম পড়লে operating system disk-এর কিছু অংশকে RAM-এর মতো ব্যবহার করে, সেটিই virtual memory।
+   - (D) Cache হলো CPU ও RAM-এর মাঝের ছোট, খুব দ্রুত memory। এটি volatile।
 
-   - ROM = non-volatile, read mostly, stores boot firmware. RAM = volatile, read/write, stores running programs.
-   - Both RAM and ROM are **primary memory** (directly reachable by the CPU).
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | ধরন | কীভাবে লেখা বা মোছা হয় |
+   |---|---|
+   | Mask ROM | কারখানায় লেখা, আর বদলানো যায় না |
+   | PROM | ব্যবহারকারী **একবার** লিখতে পারেন |
+   | EPROM | **ultraviolet (UV)** আলোয় মোছা যায় |
+   | EEPROM | **বিদ্যুৎ** দিয়ে মোছা যায়, এক এক byte করেও |
+   | Flash | EEPROM-এর একটি রূপ, block ধরে মোছে |
+
+   - Pen drive ও SSD-তে flash memory থাকে। এখনকার BIOS/UEFI-ও flash-এ রাখা হয়।
+   - RAM ও ROM দুটিই primary memory, CPU সরাসরি পড়তে পারে।
 
    </blockquote>
    </details>
@@ -2581,31 +3196,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Dot Matrix Printer.** A dot matrix printer is an *impact* printer: its pins hit the paper with force, so the pressure goes through several sheets and makes carbon copies at the same time.
+   **সঠিক উত্তর: (C) Dot Matrix Printer।** এর pin কাগজে জোরে আঘাত করে, আর সেই চাপে নিচের কাগজেও একই লেখা পড়ে।
 
-   **How it works**
+   **আগে বেসিকটা বুঝি**
 
-   The print head has a column of small pins (usually 9 or 24). The pins strike an inked ribbon against the paper and build each character from dots. Because the printer really presses on the paper, the same hit also marks the carbon (or carbonless) sheets under the top page. That is why banks, shops and offices use it for multi-part receipts, deposit slips, invoices and passbooks. It is slow and noisy, but cheap to run and very reliable.
+   **Carbon copy** কী? দুটি কাগজের মাঝে কালি মাখানো একটি পাতলা carbon কাগজ রাখুন। উপরের কাগজে জোরে লিখলে নিচের কাগজেও লেখা ফুটে ওঠে। অর্থাৎ carbon copy-র জন্য লাগে **চাপ**।
 
-   **Why the other options are wrong**
+   চাপের হিসাবে printer দুই দলের:
 
-   - **A) Inkjet Printer** – a *non-impact* printer. It sprays tiny ink drops onto one sheet; there is no pressure to reach a second sheet.
-   - **B) Laser Printer** – also *non-impact*. It fuses toner powder onto one sheet with heat, so it cannot make carbon copies.
-   - **D) Thermal Printer** – *non-impact*. It uses heat on special heat-sensitive paper (ATM and POS slips). It is common for single receipts, but it gives no copy underneath.
+   - **Impact printer:** কাগজে আঘাত করে ছাপে।
+   - **Non-impact printer:** আঘাত ছাড়া ছাপে। কালি ছিটায় বা তাপ দেয়।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Printer | Impact? | Prints with | Typical use |
-   |---|---|---|---|
-   | Dot matrix | Yes | Pins + ribbon | Multi-part forms, carbon-copy receipts, passbooks |
-   | Daisy wheel | Yes | Character wheel | Letter-quality text (old) |
-   | Line printer | Yes | Drum / chain | Very high-volume printouts |
-   | Inkjet | No | Liquid ink drops | Photos, home use |
-   | Laser | No | Toner + laser + heat | Office documents |
-   | Thermal | No | Heat on thermal paper | POS / ATM slips, labels |
+   ![বামে dot matrix-এর pin চাপ দেওয়ায় দুই কাগজেই দাগ, ডানে inkjet-এ শুধু উপরের কাগজে দাগ](images/computer-fundamental-impact-carbon-copy-0074.svg)
+   *লাল বিন্দু দেখুন: বামে দুটি কাগজে, ডানে একটিতে।*
 
-   - Only impact printers can print several carbon copies in one pass.
-   - Dot matrix speed is measured in CPS (characters per second); laser speed in PPM (pages per minute).
+   - ধাপ ১: Carbon copy চাইলে impact printer লাগবে।
+   - ধাপ ২: অপশনগুলোর মধ্যে impact printer শুধু **dot matrix**। এর মাথায় এক সারি ছোট pin (সাধারণত 9 বা 24টি) থাকে। Pin কালির ফিতায় আঘাত করে dot বসায়।
+   - ধাপ ৩: একবার ছাপলেই কয়েক পাতার রসিদ তৈরি, তাই bank ও দোকানে এটি এখনো চলে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Inkjet কালির ফোঁটা ছিটায়, চাপ নেই।
+   - (B) Laser toner গুঁড়া তাপে কাগজে বসায়, নিচের কাগজে দাগ হয় না।
+   - (D) Thermal বিশেষ কাগজে তাপ দিয়ে লেখে। ATM বা দোকানের ছোট রসিদে দেখা যায়, তাই এটি দেখে ভুল হতে পারে। কিন্তু carbon copy হয় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Impact: dot matrix, daisy wheel, line printer (drum, chain)।
+   - Non-impact: inkjet, laser, thermal।
+   - "Carbon copy" বা "multipart form" দেখলে উত্তর impact printer।
+   - Dot matrix-এর গতি CPS-এ, laser-এর গতি PPM-এ।
+   - Dot matrix শব্দ করে আর ছাপার মান কম, তবে খরচও কম।
 
    </blockquote>
    </details>
@@ -2618,15 +3241,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **No answer can be given: the passage and its questions are missing.** The entry only says "Read the passage and answer the following questions", but neither the passage nor the questions were copied, and there are no options.
+   **সঠিক উত্তর: দেওয়া সম্ভব নয়।** এখানে শুধু নির্দেশটুকু আছে। যে passage পড়ে উত্তর দিতে হবে, সেটি আর তার প্রশ্নগুলো নেই।
 
-   This was a reading-comprehension item in the source paper. For such questions, the usual method is:
+   **আগে বেসিকটা বুঝি**
 
-   - Read the questions first, so you know what to look for.
-   - Read the passage once for the main idea, then go back for details.
-   - Answer from the passage only, not from your own knowledge.
-   - For "main idea" or "suitable title" questions, choose the option that covers the whole passage, not one paragraph.
-   - For word-meaning questions, check the word in its sentence, because the meaning depends on context.
+   **Passage** মানে ইংরেজি লেখার একটি অংশ। "Read the passage and answer the following questions" কথাটির মানে: লেখাটি পড়ুন এবং নিচের প্রশ্নগুলোর উত্তর দিন। এ ধরনের প্রশ্নকে বলে **reading comprehension**, অর্থাৎ পড়ে বোঝার পরীক্ষা।
+
+   এটি আসলে English অংশের প্রশ্ন, computer fundamental-এর নয়। Passage ও অপশন ছাড়া এর উত্তর আন্দাজ করা ঠিক হবে না।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   এই প্রশ্নটি সমাধান করা যাচ্ছে না। তবে পরীক্ষায় passage এলে এভাবে এগোন:
+
+   - ধাপ ১: আগে প্রশ্নগুলো পড়ুন। কী খুঁজতে হবে, জানা থাকবে।
+   - ধাপ ২: পুরো passage একবার পড়ে মূল কথাটি ধরুন।
+   - ধাপ ৩: প্রতিটি প্রশ্নের মূল শব্দ passage-এ খুঁজে সেই লাইন ও তার আগে-পরের লাইন আবার পড়ুন।
+   - ধাপ ৪: Passage-এ যা লেখা আছে, তা থেকেই উত্তর দিন। নিজের জানা তথ্য মেশাবেন না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - "Main idea" বা "suitable title" চাইলে এমন অপশন নিন, যা পুরো passage-কে ধরে, শুধু একটি অংশকে নয়।
+   - শব্দের অর্থ চাইলে ওই বাক্যে বসিয়ে দেখুন। একই শব্দের অর্থ বাক্য ভেদে বদলায়।
+   - "Infer" মানে সরাসরি লেখা নেই, কিন্তু লেখা থেকে বোঝা যায়।
+   - "Always", "never", "only" থাকা অপশন সতর্ক হয়ে দেখুন। Passage এত জোর দিয়ে না বললে সেটি সাধারণত ভুল।
 
    </blockquote>
    </details>
@@ -2684,28 +3321,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Windows.** Windows is an operating system made by Microsoft.
+   **সঠিক উত্তর: (b) Windows।** Windows পুরো computer চালায়, আর অন্য সব program তার উপর চলে।
 
-   An *operating system (OS)* is system software that manages the computer's hardware and gives a base on which other programs run. It handles the CPU (process management), memory, files, input/output devices and security. Without an OS, programs like Word or Chrome could not run. Windows does all of these jobs, so it is an OS.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   Computer-এ যন্ত্রাংশ আছে: CPU, memory, disk, keyboard। আবার অনেক program আছে: Word, Chrome, গান শোনার app। সবাই একসঙ্গে একই CPU ও memory চায়। কে কখন পাবে, তা ঠিক করার জন্য একজন পরিচালক দরকার।
 
-   - **(a) Microsoft Word** — application software (a word processor) that runs *on top of* an OS.
-   - **(c) Google Chrome** — application software (a web browser).
-   - **(d) MySQL** — a database management system (DBMS), also an application that runs on an OS.
+   সেই পরিচালক software-ই **operating system (OS)**। এর কাজ:
 
-   **Remember for the exam**
+   - কোন program কখন CPU পাবে, ঠিক করা
+   - memory ভাগ করে দেওয়া
+   - file রাখা ও খোঁজা
+   - keyboard, mouse, printer চালানো
+   - user ও password সামলানো
 
-   | Software type | Job | Examples |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: অপশনগুলোর মধ্যে কোনটি ছাড়া বাকি তিনটি চলতে পারবে না? Word, Chrome আর MySQL চালাতে আগে একটি OS লাগে।
+   - ধাপ ২: সেই OS হলো **Windows**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Microsoft Word লেখালেখির application। Windows বা macOS-এর উপর চলে।
+   - (c) Google Chrome একটি web browser, সেটিও application।
+   - (d) MySQL একটি DBMS, মানে database তৈরি ও চালানোর software। এটিও OS-এর উপর চলে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | ধরন | কাজ | উদাহরণ |
    |---|---|---|
-   | Operating system | manages hardware, runs programs | Windows, Linux, macOS, Unix, Android, iOS |
-   | Utility software | maintenance tasks | antivirus, disk cleanup, file compression |
-   | Language translator | turns code into machine code | compiler, interpreter, assembler |
-   | Application software | does a user task | MS Word, Excel, Chrome, MySQL |
+   | Operating system | যন্ত্র ও program চালানো | Windows, Linux, macOS, Unix, Android, iOS |
+   | Utility | দেখাশোনা | antivirus, disk cleanup |
+   | Translator | code অনুবাদ | compiler, interpreter, assembler |
+   | Application | ব্যবহারকারীর কাজ | Word, Excel, Chrome |
 
-   - OS and utilities and translators together = *system software*.
-   - The core part of an OS that stays in memory = *kernel*.
-   - Mobile OS examples: Android (Linux-based), iOS.
+   - OS, utility আর translator-কে একসঙ্গে বলে **system software**।
+   - OS-এর যে মূল অংশ সব সময় চলতে থাকে, তার নাম **kernel**।
+   - Android-এর ভিত্তি Linux kernel।
 
    </blockquote>
    </details>
@@ -2722,27 +3374,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Software whose source code is available for modification and redistribution.** That is the heart of open-source software.
+   **সঠিক উত্তর: (b) Software whose source code is available for modification and redistribution.** যে software-এর ভেতরের code সবাই দেখতে, বদলাতে ও আবার বিলি করতে পারে, সেটিই open source।
 
-   *Source code* is the human-readable program text written by programmers. Open-source software publishes this code and gives everyone the right to read it, change it and share it again — under the terms of an open-source licence. The Open Source Initiative's definition also says the licence must not stop anyone from selling the software and must not ban business use.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   Programmer মানুষের পড়ার মতো যে লেখা দিয়ে software বানান, তাকে বলে **source code**। একে রান্নার রেসিপির মতো ভাবুন।
 
-   - **(a) Free of charge and without licence restrictions** — wrong on both counts. Open-source software always has a licence (GPL, MIT, Apache), and it may be sold. "Open source" is about freedom to use the code, not about price.
-   - **(c) Developed by a single vendor for profit** — that describes *proprietary* (closed-source) software such as MS Office.
-   - **(d) Runs on only one platform** — has nothing to do with being open source; Linux and Firefox run on many platforms.
+   - দোকান থেকে কেনা খাবারে রেসিপি পান না, শুধু খাবার পান। এটি **closed source** (proprietary) software-এর মতো।
+   - রেসিপি-সহ খাবার পেলে নিজের মতো বদলে নিতে পারেন, অন্যকেও দিতে পারেন। এটি **open source**।
 
-   **Remember for the exam**
+   কী কী করা যাবে, তা লেখা থাকে একটি অনুমতিপত্রে। তার নাম **licence**।
 
-   | Term | Source code available? | Price |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   Open Source Initiative-এর সংজ্ঞার মূল কথাগুলো অপশনের সঙ্গে মেলাই:
+
+   - ধাপ ১: Source code পাওয়া যেতে হবে।
+   - ধাপ ২: Code বদলানোর অনুমতি থাকতে হবে (modification)।
+   - ধাপ ৩: অন্যকে দেওয়ার, এমনকি বিক্রি করারও অনুমতি থাকতে হবে (redistribution)।
+
+   তিনটি কথাই আছে শুধু **(b)**-তে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) দুই জায়গায় ভুল। Open source বিক্রি করা যায়, আর এর licence-ও সব সময় থাকে। এটিই সবচেয়ে বড় ফাঁদ।
+   - (c) এক কোম্পানির লাভের জন্য বানানো software-কে সাধারণত proprietary বলে।
+   - (d) কয়টি platform-এ চলে, তার সঙ্গে open source হওয়ার সম্পর্ক নেই। Firefox Windows, Linux, macOS সবখানে চলে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | ধরন | Source code | দাম |
    |---|---|---|
-   | Open source | yes, can modify and share | free or paid |
-   | Proprietary / closed source | no | usually paid |
-   | Freeware | no | free |
-   | Shareware | no | free trial, then pay |
+   | Open source | খোলা | বিনা মূল্যে বা টাকায় |
+   | Proprietary | বন্ধ | সাধারণত টাকায় |
+   | Freeware | সাধারণত বন্ধ | বিনা মূল্যে |
+   | Shareware | সাধারণত বন্ধ | কিছুদিন বিনা মূল্যে, পরে টাকা |
 
-   - Open-source examples: Linux, Android (AOSP), Firefox, LibreOffice, MySQL, Apache, Python.
-   - Popular licences: GPL (copyleft — changes must stay open), MIT and Apache (permissive).
+   - Open source: Linux, Firefox, LibreOffice, MySQL, Apache, Python।
+   - Licence: GPL, MIT, Apache, BSD।
 
    </blockquote>
    </details>
@@ -2759,28 +3428,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Software that connects different applications or systems to enable communication and data exchange.** Middleware is the "software glue" in the middle.
+   **সঠিক উত্তর: (b) Software that connects different applications or systems to enable communication and data exchange.** আলাদা আলাদা software-এর মাঝখানে বসে তাদের কথা বলিয়ে দেয় middleware।
 
-   *Middleware* sits between two or more programs (or between a program and a database or operating system). It lets them talk and share data even when they are written in different languages or run on different machines. It also often handles common jobs such as message passing, data conversion, login checks and connection to databases. Example: a mobile app sends a request to an API server, and the API server talks to the database — the server layer in the middle is middleware.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   নামটি ভাঙুন: **middle** (মাঝখান) + **ware** (software-এর ware)। অর্থাৎ মাঝখানের software।
 
-   - **(a) Directly manages hardware resources** — that is the operating system.
-   - **(c) Provides specific end-user functions** — that is application software, like MS Word.
-   - **(d) Translates high-level programs into machine code** — that is a compiler.
+   ধরুন একটি bank-এর mobile app, website আর ATM আছে। সবাইকে একই database থেকে তথ্য নিতে হয়। তিনটি হয়তো তিন ভাষায় লেখা, তিন রকম machine-এ চলে। প্রতিটিকে আলাদা করে সবার সঙ্গে জোড়া খুব ঝামেলার। তাই মাঝখানে একজন দোভাষী রাখা হয়।
 
-   **Remember for the exam**
+   ![বামে mobile app, website, ATM; মাঝে middleware; ডানে database ও SMS system](images/computer-fundamental-middleware-bridge-0079.svg)
+   *সব রেখা সবুজ বাক্স দিয়ে যাচ্ছে: middleware-ই সবাইকে জোড়ে।*
 
-   | Middleware type | What it does | Example |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: App একটি অনুরোধ পাঠাল, "balance কত?"
+   - ধাপ ২: Middleware অনুরোধটি বুঝে database-এর উপযোগী করে পাঠাল।
+   - ধাপ ৩: উত্তর ফিরিয়ে এনে app-কে দিল।
+
+   কাজটি হলো **জোড়া দেওয়া, যোগাযোগ করানো, data আদান-প্রদান**। ঠিক এই কথাই অপশন (b)-তে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Hardware সরাসরি চালায় operating system।
+   - (c) ব্যবহারকারীর নির্দিষ্ট কাজ করে application software, যেমন MS Word।
+   - (d) High-level program-কে machine code বানায় compiler।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | ধরন | কী করে | উদাহরণ |
    |---|---|---|
-   | Message-oriented (MOM) | passes messages between apps | RabbitMQ, IBM MQ, Kafka |
-   | RPC middleware | lets a program call a function on another computer | gRPC, Java RMI |
-   | Database middleware | connects apps to databases | ODBC, JDBC |
-   | Object middleware | lets objects on different machines work together | CORBA |
-   | Transaction middleware | keeps transactions correct | TP monitors |
+   | Message-oriented (MOM) | বার্তা পৌঁছে দেয় | IBM MQ, RabbitMQ, Kafka |
+   | RPC | অন্য machine-এর function চালায় | gRPC, Java RMI |
+   | Database middleware | app ও database জোড়ে | ODBC, JDBC |
+   | API middleware | API সামলায় | API gateway |
 
-   - Middleware is the base of distributed systems and client–server apps.
-   - API gateways and web servers are common modern middleware.
+   - IBM একে বলে "software glue", অর্থাৎ software জোড়া লাগানোর আঠা।
+   - Distributed system-এ (কাজ যেখানে অনেক machine-এ ভাগ করা) middleware খুব দরকারি।
 
    </blockquote>
    </details>
@@ -2797,23 +3480,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Its source code is publicly available for use and modification.** This is the only correct statement.
+   **সঠিক উত্তর: (b) Its source code is publicly available for use and modification.** Code সবার জন্য খোলা থাকা আর বদলানোর অনুমতি, এ দুটিই open-source software-এর আসল পরিচয়।
 
-   *Open-source software* gives its *source code* (the readable program text) to the public. Anyone may study it, change it and share it, following the rules of its licence. The Open Source Definition says the licence must allow free redistribution and must not limit who uses it or in which field — business use is allowed.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   **Source code** হলো programmer-এর লেখা মূল লেখা, যা মানুষ পড়তে পারে। **Open source** মানে সেই লেখা সবার জন্য খোলা।
 
-   - **(a) It must be free of charge** — not required. A company may sell open-source software or charge for support (Red Hat does this).
-   - **(c) It cannot be distributed commercially** — wrong. The definition says a licence must not stop anyone from selling the software.
-   - **(d) Restricted to non-profit organizations** — wrong. The definition forbids discrimination against any person, group or field of use, so companies may use it.
+   এখানে একটি শব্দ নিয়ে সবচেয়ে বেশি ভুল হয়: **free**। ইংরেজিতে free-র দুটি মানে:
 
-   **Remember for the exam**
+   - বিনা মূল্যে (দাম নেই)
+   - স্বাধীন (বাধা নেই)
 
-   - Open source ≠ free of cost. "Free" in "free software" means *freedom*, not zero price.
-   - Copyleft licence (GPL): modified versions must also stay open source.
-   - Permissive licences (MIT, BSD, Apache): code can even be used inside closed-source products.
-   - Famous open-source projects: Linux kernel, Android, Firefox, Apache web server, MySQL, LibreOffice, VLC.
-   - Organisation that approves open-source licences: Open Source Initiative (OSI). Free Software Foundation (FSF) promotes the GPL.
+   Open source-এর "free" দ্বিতীয়টি, অর্থাৎ code ব্যবহার ও বদলানোর **স্বাধীনতা**। দাম থাকতেও পারে, না-ও থাকতে পারে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   চারটি বাক্যকে Open Source Definition-এর নিয়ম দিয়ে যাচাই করি:
+
+   | অপশন | নিয়ম কী বলে | সত্য? |
+   |---|---|---|
+   | (a) বিনা মূল্যে হতেই হবে | বিক্রি করায় বাধা নেই | না |
+   | (b) Code খোলা, বদলানো যায় | ঠিক এটাই শর্ত | **হ্যাঁ** |
+   | (c) ব্যবসায় দেওয়া যাবে না | licence বিক্রিতে বাধা দিতে পারবে না | না |
+   | (d) শুধু অলাভজনক প্রতিষ্ঠানের জন্য | কোনো দল বা কাজের ক্ষেত্রকে বাদ দেওয়া যাবে না | না |
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) "must be" কথাটিই ভুল। কোম্পানি open-source software বা তার সেবার জন্য টাকা নিতে পারে, যেমন Red Hat নেয়।
+   - (c) ব্যবসায়িক বিলি পুরোপুরি চলে।
+   - (d) যে কেউ ব্যবহার করতে পারে, লাভজনক কোম্পানিও।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - অপশনে "must be free", "cannot be sold", "only non-profit" দেখলে সতর্ক হোন, সাধারণত এগুলো ভুল।
+   - **Copyleft** licence (GPL): বদলানো version বিলি করলে সেটির code-ও একই শর্তে খোলা রাখতে হয়।
+   - **Permissive** licence (MIT, BSD, Apache): বন্ধ software-এর ভেতরেও এই code ব্যবহার করা যায়।
+   - Open Source Definition রাখে **Open Source Initiative (OSI)**। GPL-এর পেছনে আছে Free Software Foundation (FSF)।
 
    </blockquote>
    </details>
@@ -2830,27 +3532,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) JPG.** JPG (JPEG) stores a single still picture, so it is an image format, not a video format.
+   **সঠিক উত্তর: (ঘ) JPG।** JPG file-এ থাকে একটি স্থির ছবি, চলমান video নয়।
 
-   A *video file format* stores many pictures (frames) shown one after another, usually together with sound. AVI, MOV and MPEG all do this. JPG uses *lossy compression* — it throws away small details the eye hardly notices — to keep photos small. It stores only one frame.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   **Video** আসলে কী? অনেকগুলো স্থির ছবি খুব দ্রুত পরপর দেখালে আমাদের চোখে তা চলমান মনে হয়। প্রতিটি ছবিকে বলে **frame**। সঙ্গে সাধারণত শব্দও থাকে।
 
-   - **(ক) AVI** (Audio Video Interleave) — Microsoft's video container format.
-   - **(খ) MOV** — Apple's QuickTime video format.
-   - **(গ) MPEG** (Moving Picture Experts Group) — a family of video/audio formats such as MPEG-1, MPEG-2 and MPEG-4 (.mp4).
+   **File format** হলো file-এর ভেতরে data সাজিয়ে রাখার নিয়ম। Video format-এ থাকে অনেক frame + শব্দ। Image format-এ থাকে একটি ছবি।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Type | Common extensions |
+   - ধাপ ১: AVI, MOV, MPEG খুললে কী হয়? ছবি নড়ে, শব্দ শোনা যায়। তাই video।
+   - ধাপ ২: JPG খুললে একটি photo দেখা যায়, নড়ে না।
+   - ধাপ ৩: প্রশ্নে চাওয়া হয়েছে কোনটি video **নয়**, তাই উত্তর **JPG**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) AVI (Audio Video Interleave) 1992 সালে Microsoft-এর আনা video format।
+   - (খ) MOV Apple-এর QuickTime video format।
+   - (গ) MPEG (Moving Picture Experts Group) একটি দলের নাম, আর তাদের বানানো video format-এরও নাম। নামেই "Moving Picture"।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | ধরন | Extension |
    |---|---|
-   | Video | .avi, .mov, .mp4, .mpeg/.mpg, .mkv, .wmv, .flv, .3gp, .webm |
-   | Image | .jpg/.jpeg, .png, .gif, .bmp, .tiff, .svg, .webp |
-   | Audio | .mp3, .wav, .aac, .wma, .flac, .ogg |
-   | Document | .doc/.docx, .pdf, .txt, .xls/.xlsx, .ppt/.pptx |
+   | Video | .avi, .mov, .mp4, .mpeg, .mkv, .wmv, .flv |
+   | Image | .jpg, .png, .gif, .bmp, .tiff, .svg |
+   | Audio | .mp3, .wav, .aac, .wma, .flac |
 
-   - GIF can hold a short animation, but it is still counted as an image format.
-   - PNG is lossless; JPG is lossy.
+   - সাবধান: **.mp3 = audio**, **.mp4 = video**।
+   - JPG ও JPEG একই জিনিস। পুরো নাম Joint Photographic Experts Group।
+   - JPG **lossy**: জায়গা বাঁচাতে কিছু সূক্ষ্ম তথ্য ফেলে দেয়। PNG **lossless**: কিছু ফেলে না।
+   - GIF-এ ছোট animation থাকতে পারে, তবু একে image format ধরা হয়।
 
    </blockquote>
    </details>
@@ -2867,26 +3580,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Facebook.** Facebook is a social networking website, not a web browser.
+   **সঠিক উত্তর: (খ) Facebook।** Facebook একটি website, যা দেখতে browser লাগে। এটি নিজে browser নয়।
 
-   A *web browser* is a program installed on your device that downloads web pages and shows them on the screen. A *website* is the content you visit *with* a browser. You open Facebook by typing facebook.com into Chrome, Firefox or Safari — so Facebook is what you visit, and the browser is the tool you use to visit it.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   দুটি জিনিস আলাদা করুন:
 
-   - **(ক) Firefox** — web browser from Mozilla.
-   - **(গ) Chrome** — web browser from Google.
-   - **(ঘ) Safari** — web browser from Apple.
+   - **Web browser:** আপনার phone বা PC-তে install করা software, যা দিয়ে website খোলা হয়।
+   - **Website:** internet-এ থাকা page-এর সমষ্টি, যা আপনি দেখতে যান।
 
-   **Remember for the exam**
+   TV আর TV-র অনুষ্ঠানের মতো ভাবুন। Browser হলো TV, আর website হলো অনুষ্ঠান।
 
-   | Category | Examples |
-   |---|---|
-   | Web browser | Chrome, Firefox, Safari, Edge, Opera, Internet Explorer, Lynx |
-   | Search engine | Google, Bing, Yahoo, DuckDuckGo |
-   | Social network site | Facebook, Twitter (X), LinkedIn, Instagram |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - A browser is software; a website or social network is a service you reach through it.
-   - Browser engines: Blink (Chrome, Edge, Opera), Gecko (Firefox), WebKit (Safari).
+   একটি সহজ পরীক্ষা করুন: "এটি খুলে কি অন্য যেকোনো website-এর ঠিকানা লিখে সেখানে যাওয়া যায়?"
+
+   - ধাপ ১: Firefox, Chrome, Safari: যায়। এগুলো browser।
+   - ধাপ ২: Facebook: আপনি নিজেই Chrome-এ `facebook.com` লিখে Facebook-এ ঢোকেন। তাই এটি দেখার জিনিস, দেখার যন্ত্র নয়।
+
+   উত্তর **Facebook**। এটি একটি social networking website।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) Firefox বানায় Mozilla।
+   - (গ) Chrome বানায় Google।
+   - (ঘ) Safari বানায় Apple। iPhone ও Mac-এ এটি আগে থেকেই থাকে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Browser: Chrome, Firefox, Safari, Edge, Opera, Internet Explorer।
+   - Social networking site: Facebook, X (আগের Twitter), LinkedIn, Instagram।
+   - Search engine: Google, Bing, Yahoo, DuckDuckGo। এগুলোও website, browser দিয়ে খুলতে হয়।
+   - Facebook-এর নিজের mobile app আছে, কিন্তু app থাকলেই browser হয় না।
+   - Facebook শুরু হয় 2004 সালে, Harvard University-র ছাত্রদের হাতে।
 
    </blockquote>
    </details>
@@ -2903,28 +3629,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Machine language.** Machine language is written in 0s and 1s, which is the only form the CPU can run directly.
+   **সঠিক উত্তর: (ক) Machine language।** এটি 0 আর 1 দিয়ে লেখা, আর CPU সরাসরি শুধু এটাই বোঝে।
 
-   The CPU (Central Processing Unit) is an electronic circuit. It understands only binary codes, called *machine instructions*. Each CPU family has its own set of these codes. A program in machine language is already in this binary form, so it needs no translator. Every other language must first be converted into machine language.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   CPU একটি electronic circuit। এর ভেতরের কোটি কোটি ছোট switch হয় বন্ধ, নয় চালু। বন্ধ = 0, চালু = 1। তাই CPU বাংলা, ইংরেজি বা C কিছুই বোঝে না, বোঝে শুধু 0 আর 1-এর সাজানো নির্দেশ। এই নির্দেশের ভাষাই **machine language**।
 
-   - **(খ) Assembly** — uses short words called *mnemonics* (like `MOV`, `ADD`). An *assembler* must translate it to machine code.
-   - **(গ) High level language** — C, Java, Python and others are close to English. They need a *compiler* or an *interpreter*.
-   - **(ঘ) None** — wrong, because machine language is the correct answer.
+   মানুষের পক্ষে 0/1 লেখা কষ্টকর। তাই ধাপে ধাপে সহজ ভাষা এসেছে:
 
-   **Remember for the exam**
-
-   | Generation | Language | Translator needed |
+   | ভাষা | দেখতে কেমন | কে অনুবাদ করে |
    |---|---|---|
-   | 1GL | Machine language (binary) | none |
-   | 2GL | Assembly language | assembler |
-   | 3GL | High-level (C, Java, Python) | compiler / interpreter |
-   | 4GL | SQL, report generators | its own processor |
-   | 5GL | Prolog, AI languages | its own processor |
+   | Machine language | `10110000 01100001` | কেউ না, দরকার নেই |
+   | Assembly language | `MOV AL, 61h` | assembler |
+   | High-level language | `x = 97` | compiler বা interpreter |
 
-   - Machine language: fastest to run, hardest to write, machine-dependent (not portable).
-   - Assembly and machine language together are called *low-level languages*.
+   প্রথম দুটি লাইন একই নির্দেশ: x86 CPU-র AL নামের জায়গায় 61h (অর্থাৎ 97) রাখা।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে "without translating", মানে অনুবাদ ছাড়া।
+   - ধাপ ২: Table-এর শেষ column দেখুন। অনুবাদক লাগে না শুধু **machine language**-এর।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (খ) Assemble: এখানে সম্ভবত Assembly language বোঝানো হয়েছে, ছাপায় ভুল আছে। Assembly-তে `MOV`, `ADD`-এর মতো ছোট শব্দ থাকে, তাই assembler লাগে।
+   - (গ) High level language যেমন C, Java, Python মানুষের ভাষার কাছাকাছি, CPU সরাসরি বোঝে না।
+   - (ঘ) None ঠিক নয়, কারণ (ক) সঠিক।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Machine ও assembly language = **low-level language**।
+   - Machine language **machine-dependent**: এক ধরনের CPU-র জন্য লেখা code অন্য ধরনের CPU-তে চলে না।
+   - Generation: 1GL = machine, 2GL = assembly, 3GL = C, Java ইত্যাদি, 4GL = SQL, 5GL = Prolog।
+   - `MOV`, `ADD`-এর মতো ছোট শব্দকে বলে **mnemonic**।
 
    </blockquote>
    </details>
@@ -2941,31 +3678,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Compiler.** A compiler translates the *whole* program into machine language at once, before the program runs.
+   **সঠিক উত্তর: (ঘ) Compiler।** পুরো program একবারে machine language-এ অনুবাদ করে compiler।
 
-   A *compiler* reads the complete source code, checks it for errors, and then produces an *object file* or an executable (`.exe`) in machine language. After that, the program can run many times without the compiler. Because the whole program is seen at once, the compiler can also optimise the code, so compiled programs usually run fast.
+   **আগে বেসিকটা বুঝি**
 
-   ![Block diagram: source code in a high-level language goes into the compiler, which outputs object code in machine language](images/programming-languages-compiler-source-to-object-code.png)
-   *Figure: A compiler turns source code into object code. Source: GeeksforGeeks.*
+   আমরা C বা Python-এর মতো ভাষায় program লিখি। CPU বোঝে শুধু **machine language** (0 ও 1)। তাই অনুবাদক লাগে। অনুবাদ দুইভাবে হতে পারে:
 
-   Why the other options are wrong:
+   - পুরো বই অনুবাদ করে ছাপিয়ে দেওয়া। পরে যতবার ইচ্ছা পড়া যায়। এটি **compiler**।
+   - বক্তার পাশে দাঁড়িয়ে একটি একটি বাক্য সঙ্গে সঙ্গে অনুবাদ করা। এটি **interpreter**।
 
-   - **(ক) Interpreter** — translates and runs the program *one line at a time*; it does not convert the entire program first.
-   - **(খ) Converter** — a general word, not a language translator.
-   - **(গ) Simulator** — imitates a real system or device; it does not translate code.
+   ![উপরে compiler পুরো program থেকে exe file বানায়; নিচে interpreter এক লাইন করে চালায়](images/computer-fundamental-compiler-vs-interpreter-0084.svg)
+   *উপরের সারিতে আলাদা একটি `.exe` file তৈরি হচ্ছে, নিচে হচ্ছে না।*
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Point | Compiler | Interpreter |
+   - ধাপ ১: প্রশ্নের মূল শব্দ "**entire** program", মানে পুরো program।
+   - ধাপ ২: "converts ... into machine language", মানে অনুবাদ করে।
+   - ধাপ ৩: পুরোটা একসঙ্গে অনুবাদ করে **compiler**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) Interpreter এক লাইন করে অনুবাদ করে ও চালায়। প্রশ্নে "line by line" থাকলে এটি উত্তর হতো।
+   - (খ) Converter সাধারণ শব্দ, program-এর অনুবাদকের নাম নয়।
+   - (গ) Simulator কোনো যন্ত্র বা পরিস্থিতির নকল তৈরি করে, যেমন বিমান চালানো শেখার simulator।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | বিষয় | Compiler | Interpreter |
    |---|---|---|
-   | Translates | whole program at once | one line at a time |
-   | Execution speed | faster | slower |
-   | Errors shown | after the whole program is checked | line by line, stops at first error |
-   | Output file | yes (object code / .exe) | no |
-   | Languages | C, C++ | Python, Ruby, PHP |
+   | অনুবাদ | পুরোটা একবারে | এক লাইন করে |
+   | আলাদা machine code file | হয় | হয় না |
+   | চালানোর গতি | বেশি | কম |
+   | ভুল দেখায় | পুরোটা পড়ে একসঙ্গে | যে লাইনে ভুল, সেখানে থামে |
+   | উদাহরণ | C, C++ | Python, Ruby |
 
-   - Assembler: assembly language → machine code.
-   - Java uses both: compiler (`javac`) → bytecode, then the JVM interprets/JIT-compiles it.
+   - **Assembler** অনুবাদ করে assembly language।
+   - Java দুটোই ব্যবহার করে: `javac` compile করে bytecode বানায়, পরে JVM সেটি চালায়।
 
    </blockquote>
    </details>
@@ -2982,29 +3730,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Facebook.** Facebook is a social networking website. Chrome, Firefox and Safari are web browsers.
+   **সঠিক উত্তর: (c) Facebook।** Browser দিয়ে আমরা Facebook দেখি। Facebook দিয়ে internet-এর অন্য website ঘোরা তার মূল কাজ নয়।
 
-   A *web browser* is software that requests web pages from servers on the Internet and displays them. Facebook is one of the websites you open *inside* a browser (or through its own app). So Facebook is a service on the web, not a tool for browsing the web.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   **Browse** মানে ঘুরে ঘুরে দেখা। যে software দিয়ে internet-এর page ঘুরে দেখা যায়, সেটি **browser**। এর তিনটি কাজ:
 
-   - **(a) Chrome** — Google's browser, the most widely used browser in the world.
-   - **(b) Firefox** — Mozilla's open-source browser.
-   - **(d) Safari** — Apple's browser, the default on Mac, iPhone and iPad.
+   - আপনার লেখা ঠিকানা (URL) নেওয়া
+   - সেই website-এর server (যে computer page জমা রাখে) থেকে page আনা
+   - page-টি পর্দায় সাজিয়ে দেখানো
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Browser | Maker | Engine |
+   - ধাপ ১: Chrome, Firefox ও Safari এই তিনটি কাজ যেকোনো website-এর জন্য করে।
+   - ধাপ ২: Facebook নিজেই একটি website। তার page-ও browser-ই আনে ও দেখায়।
+   - ধাপ ৩: প্রশ্নে "নয়" আছে, তাই উত্তর **Facebook**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - a) Chrome: Google-এর browser।
+   - b) Firefox: Mozilla-র browser, open source।
+   - d) Safari: Apple-এর browser।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   Browser-এর যে অংশ page-কে ছবির মতো সাজায়, তাকে বলে **browser engine**।
+
+   | Browser | নির্মাতা | Engine |
    |---|---|---|
    | Chrome | Google | Blink |
    | Edge | Microsoft | Blink |
-   | Opera | Opera Software | Blink |
+   | Opera | Opera | Blink |
    | Firefox | Mozilla | Gecko |
    | Safari | Apple | WebKit |
-   | Lynx | University of Kansas | text-only browser |
 
-   - Facebook, X (Twitter), LinkedIn → social networking sites.
-   - Google, Bing, Yahoo → search engines (also reached through a browser).
+   - Blink এসেছে WebKit থেকে, 2013 সালে আলাদা হয়।
+   - Facebook = social networking site, Google ও Bing = search engine, Chrome ও Edge = browser। এই তিন দল গুলিয়ে ফেলবেন না।
 
    </blockquote>
    </details>
@@ -3021,29 +3782,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) .jpg.** `.jpg` (JPEG) is the most common extension for photo and picture files.
+   **সঠিক উত্তর: (c) .jpg।** Camera বা phone-এ তোলা photo সাধারণত `.jpg` নামেই জমা হয়, তাই এটি image file-এর extension।
 
-   A *file extension* is the short code after the dot in a file name. It tells the operating system what kind of data the file holds and which program should open it. JPEG (Joint Photographic Experts Group) uses *lossy compression* — it removes tiny details to make photos much smaller — so it is used for camera pictures and web images.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   একটি file-এর নাম ধরুন `picnic.jpg`। এর দুটি অংশ:
 
-   - **(a) .docx** — a Microsoft Word document file.
-   - **(b) .xls** — an older Microsoft Excel spreadsheet file (newer one is `.xlsx`).
-   - **(d) None of the above** — wrong, because `.jpg` is an image extension.
+   - `picnic` = আপনার দেওয়া নাম
+   - `.jpg` = **extension**, অর্থাৎ শেষ dot-এর পরের অংশ
 
-   **Remember for the exam**
+   Extension দেখে operating system বোঝে ভেতরে কী ধরনের data আছে আর কোন program দিয়ে খুলতে হবে। তাই `.jpg`-তে double click করলে ছবি দেখার app খোলে, Word নয়।
 
-   | Kind of file | Extensions |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রতিটি extension কোন program খোলে, দেখুন:
+
+   - ধাপ ১: `.docx` খোলে Word-এ, তাই লেখার file।
+   - ধাপ ২: `.xls` খোলে Excel-এ, তাই হিসাবের file।
+   - ধাপ ৩: `.jpg` খোলে photo দেখার app-এ, তাই **image** file।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - a) .docx হলো Microsoft Word-এর document।
+   - b) .xls হলো Microsoft Excel-এর পুরোনো workbook। Excel 2007 থেকে নতুনটি `.xlsx`।
+   - d) "উপরের কোনটিই নয়" ঠিক নয়, কারণ `.jpg` image file।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | File | Extension |
    |---|---|
-   | Image | .jpg/.jpeg, .png, .gif, .bmp, .tiff, .svg, .webp, .ico |
-   | Word processing | .doc, .docx, .odt, .rtf, .txt |
-   | Spreadsheet | .xls, .xlsx, .csv, .ods |
-   | Presentation | .ppt, .pptx |
-   | Video | .mp4, .avi, .mov, .mkv |
-   | Audio | .mp3, .wav, .aac |
+   | Image | .jpg, .jpeg, .png, .gif, .bmp, .tiff, .svg |
+   | Word | .doc, .docx |
+   | Excel | .xls, .xlsx |
+   | PowerPoint | .ppt, .pptx |
+   | Video | .mp4, .avi, .mov |
+   | Audio | .mp3, .wav |
 
-   - Lossless image formats: PNG, BMP, TIFF, GIF. Lossy: JPEG.
-   - GIF supports simple animation; PNG supports transparency.
+   - শেষে `x` থাকলে (`.docx`, `.xlsx`, `.pptx`) সেটি Office 2007 বা তার পরের format।
+   - `.jpg` ও `.jpeg` একই format, শুধু নামের বানান দুই রকম।
+   - JPEG-তে background স্বচ্ছ রাখা যায় না, PNG-তে যায়।
 
    </blockquote>
    </details>
@@ -3060,29 +3837,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) avi.** AVI is a video format, so it is not an image extension.
+   **সঠিক উত্তর: (গ) avi।** AVI file-এ video আর শব্দ থাকে, স্থির ছবি নয়।
 
-   AVI stands for *Audio Video Interleave*. Microsoft created it in 1992 as a *container* — a file that holds video and sound together, interleaved (mixed in small blocks) so they play in sync. An image file, on the other hand, holds just one still picture.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   File-এর নামের শেষে dot-এর পরের অংশকে বলে **extension**। এটি বলে দেয় ভেতরে কী আছে। **Image** মানে স্থির ছবি।
 
-   - **(ক) PNG** (Portable Network Graphics) — image format with *lossless* compression (no detail is lost) and transparency support.
-   - **(খ) JPEG** — image format with *lossy* compression, used for photos.
-   - **(ঘ) GIF** (Graphics Interchange Format) — image format limited to 256 colours; can hold short animations.
+   **AVI**-র পুরো নামেই উত্তর লুকানো আছে: **A**udio **V**ideo **I**nterleave।
 
-   **Remember for the exam**
+   - Audio = শব্দ
+   - Video = চলমান ছবি
+   - Interleave = একটির ফাঁকে আরেকটি বসানো
 
-   | Image | Video | Audio |
-   |---|---|---|
-   | .png | .avi | .mp3 |
-   | .jpg / .jpeg | .mp4 | .wav |
-   | .gif | .mov | .aac |
-   | .bmp | .mkv | .wma |
-   | .tiff | .wmv | .flac |
-   | .svg (vector) | .flv | .ogg |
+   অর্থাৎ একই file-এ অল্প video, অল্প শব্দ, আবার অল্প video, এভাবে রাখা হয়। এতে ছবি আর শব্দ একসঙ্গে তাল মিলিয়ে চলে।
 
-   - SVG is a *vector* image (made of shapes, scales without blur); the others above are *raster* images (made of pixels).
-   - MOV belongs to Apple QuickTime; WMV belongs to Microsoft.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Png, Jpeg, gif খুললে ছবি দেখা যায়।
+   - ধাপ ২: avi খুললে video চলে, শব্দও হয়।
+   - ধাপ ৩: Image নয়, তাই উত্তর **avi**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) Png (Portable Network Graphics) ছবির format। মান নষ্ট না করে জমা রাখে (lossless), background স্বচ্ছ রাখা যায়।
+   - (খ) Jpeg photo-র সবচেয়ে চেনা format। জায়গা বাঁচাতে কিছু সূক্ষ্ম তথ্য ফেলে দেয় (lossy)।
+   - (ঘ) gif (Graphics Interchange Format) সর্বোচ্চ 256 রঙের ছবি। ছোট animation রাখা যায় বলে একে video মনে হতে পারে, তবে এটি image format।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - AVI এনেছে Microsoft, 1992 সালে। MOV হলো Apple-এর।
+   - AVI একটি **container**: বাক্সের মতো, যার ভেতরে video ও audio একসঙ্গে থাকে। MP4 ও MKV-ও তাই।
+   - Image: png, jpeg, gif, bmp, tiff, svg।
+   - SVG ছবি রেখা ও আকৃতির হিসাবে থাকে (**vector**), তাই বড় করলেও ঝাপসা হয় না। png, jpeg, gif থাকে pixel-এ (**raster**)।
 
    </blockquote>
    </details>
@@ -3099,29 +3885,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) `char c[10]; char *c;`** An array and a pointer are different things when they are declared as ordinary variables, so the compiler does not treat this pair as identical.
+   **সঠিক উত্তর: (গ) char c[10]; char *c;।** প্রথমটি 10টি অক্ষর রাখার জায়গা বানায়, দ্বিতীয়টি শুধু একটি ঠিকানা রাখার জায়গা। তাই compiler-এর কাছে এরা এক নয়।
 
-   `char c[10];` reserves memory for 10 characters, and `c` is the name of that block. `sizeof(c)` is 10 and you cannot assign a new address to `c`. `char *c;` reserves memory only for one pointer (an address). It points nowhere useful until you set it, and `sizeof(c)` is the pointer size (4 or 8 bytes). The array name only *decays* (is converted) to a pointer when it is used in an expression.
+   **আগে বেসিকটা বুঝি**
+
+   - **Compiler** C program-কে machine code-এ বদলায়। প্রশ্নটি জানতে চায়, কোন জোড়ার দুটি লেখা তার কাছে **আলাদা**।
+   - **Array:** পাশাপাশি কয়েকটি ঘর। `char c[10];` মানে `char` রাখার 10টি ঘর, প্রতিটি 1 byte।
+   - **Pointer:** এমন variable, যা কোনো জিনিস নয়, জিনিসটির memory address রাখে। `char *c;` মানে `c`-তে কোনো `char`-এর address থাকবে।
+
+   ![উপরে char c[10] এর দশটি ঘর; নিচে char *c এর একটি মাত্র ঘর, যাতে address থাকে](images/computer-fundamental-char-array-vs-pointer-0088.svg)
+   *উপরে 10টি ঘর তৈরি হয়েছে, নিচে শুধু ঠিকানা লেখার একটি জায়গা।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১, জোড়া (ক): `int foo(int *i);` আর `int foo(int i[]);`। Function-এর parameter-এ array লিখলেও C সেটিকে pointer ধরে নেয়। তাই **এক**।
+   - ধাপ ২, জোড়া (খ): C-তে `a[i]` মানে `*(a + i)`, অর্থাৎ `a` থেকে `i` ঘর এগিয়ে যা আছে। যোগে আগে-পরে সমান, `a + i` = `i + a`। তাই `a[i]` আর `i[a]` **এক**।
+   - ধাপ ৩, জোড়া (ঘ): `void bar(int);` আর `void bar(int x);`। এখানে শুধু function-এর পরিচয় দেওয়া হচ্ছে, parameter-এর নাম না লিখলেও চলে। তাই **এক**।
+   - ধাপ ৪, জোড়া (গ): এগুলো parameter নয়, সাধারণ variable। এখানে array আর pointer **আলাদা**।
 
    ```c
-   char c[10];   /* 10 bytes of storage, c cannot be reassigned */
-   char *p;      /* storage for one address only */
-   p = c;        /* OK: array name decays to &c[0] */
-   c = p;        /* error: an array is not assignable */
+   char c[10];   /* sizeof(c) = 10 */
+   char *p;      /* sizeof(p) = 4 or 8 */
+   p = c;        /* OK */
+   c = p;        /* error */
    ```
 
-   Why the other pairs ARE identical:
+   `p = c` চলে, কারণ এখানে array-র নাম প্রথম ঘরের address হয়ে যায়। `c = p` চলে না, কারণ array-কে অন্য জায়গায় সরানো যায় না।
 
-   - **(ক) `int foo(int *i);` and `int foo(int i[]);`** — in a function parameter list, an array parameter is automatically adjusted to a pointer. Both declare the same function.
-   - **(খ) `a[i]=5;` and `i[a]=5;`** — C defines `a[i]` as `*(a + i)`. Addition is commutative, so `*(i + a)` = `i[a]`. Same statement.
-   - **(ঘ) `void bar(int);` and `void bar(int x);`** — parameter names are optional in a prototype. Both declare the same function.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
+   - (ক) parameter হিসেবে `int *i` ও `int i[]` একই।
+   - (খ) `a[i]=5;` ও `i[a]=5;` একই ঘরে 5 রাখে।
+   - (ঘ) parameter-এর নাম থাকা বা না থাকায় function বদলায় না।
 
-   - `a[i]` ≡ `*(a+i)` ≡ `*(i+a)` ≡ `i[a]`.
-   - Array parameters (`int a[]`, `int a[10]`) are really pointers inside the function, so `sizeof(a)` there gives the pointer size.
-   - An array name is a constant address: `arr++` is an error, `ptr++` is fine.
-   - `char s[] = "hi";` makes a modifiable copy; `char *s = "hi";` points to a read-only string literal.
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `a[i]` = `*(a+i)` = `*(i+a)` = `i[a]`।
+   - Function-এর parameter-এ `int a[]`, `int a[10]`, `int *a` তিনটিই pointer। তাই ভেতরে `sizeof(a)` দিলে pointer-এর size আসে।
+   - `arr++` ভুল, `ptr++` ঠিক। Array-র নাম বদলানো যায় না।
+   - Array আর pointer ঘনিষ্ঠ, কিন্তু এক জিনিস নয়।
 
    </blockquote>
    </details>
@@ -3138,28 +3940,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Windows.** Windows is an operating system, not a search engine.
+   **সঠিক উত্তর: (a) Windows।** Windows একটি operating system; Internet-এ তথ্য খোঁজার website নয়।
 
-   A *search engine* is a website that helps you find pages on the Internet. It sends programs called *crawlers* (spiders) to visit pages, stores what they find in a big *index*, and then shows a ranked list of matching pages when you type a keyword. Google, Yahoo and Bing all work this way.
+   **আগে বেসিকটা বুঝি**
 
-   Windows, made by Microsoft, is an *operating system* — the system software that manages the computer's hardware and runs other programs. You can open a search engine from a browser that runs on Windows, but Windows itself does not search the web.
+   **Search engine** হলো এমন একটি website, যেখানে আপনি কিছু শব্দ লিখলে সে Internet থেকে মিল থাকা page-এর তালিকা দেখায়। কাজটা সে তিন ধাপে করে:
 
-   Why the other options are wrong:
+   ![Search engine-এর তিন ধাপ: Crawling, Indexing, Ranking](images/computer-fundamental-search-engine-steps-0089.svg)
+   *বাম থেকে ডানে দেখুন: আগে page জোগাড়, তারপর সাজানো, শেষে আপনাকে দেখানো।*
 
-   - **(b) Google** — the most used search engine in the world.
-   - **(c) Yahoo** — a web portal with its own search service (its results are now powered by Bing).
-   - **(d) Bing** — Microsoft's search engine.
+   - **Crawling:** crawler (বা spider) নামের program নিজে নিজে এক page থেকে আরেক page-এ ঘুরে তথ্য আনে।
+   - **Indexing:** সেই তথ্য একটি বিশাল তালিকায় (index) জমা থাকে, অনেকটা বইয়ের শেষের নির্ঘণ্টের মতো।
+   - **Ranking:** আপনার লেখা শব্দের সঙ্গে সবচেয়ে মানানসই page আগে দেখায়।
 
-   **Remember for the exam**
+   **Operating system** একদম আলাদা জিনিস। এটি computer-এর hardware চালায় আর অন্য program চলার জায়গা করে দেয়।
 
-   | Category | Examples |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে "**not** a search engine" আছে, তাই দলছুটটিকে খুঁজছি।
+   - ধাপ ২: Google, Yahoo, Bing তিনটিতেই শব্দ লিখে web page খোঁজা যায়।
+   - ধাপ ৩: Windows হলো Microsoft-এর operating system। Windows-এ browser খুলে আপনি Google-এ যান, কিন্তু Windows নিজে web-এর page crawl করে না। তাই উত্তর Windows।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Google পৃথিবীর সবচেয়ে বেশি ব্যবহৃত search engine।
+   - (c) Yahoo একটি web portal (এক জায়গায় news, mail, search), যার নিজের search সেবা আছে।
+   - (d) Bing হলো Microsoft-এর search engine, চালু হয় 2009 সালে। Windows আর Bing একই কোম্পানির, কিন্তু কাজ আলাদা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | ধরন | উদাহরণ |
    |---|---|
-   | Search engine | Google, Bing, Yahoo, DuckDuckGo, Baidu (China), Yandex (Russia), Ask |
+   | Search engine | Google, Bing, Yahoo, DuckDuckGo, Baidu (চীন), Yandex (রাশিয়া) |
    | Web browser | Chrome, Firefox, Edge, Safari, Opera |
    | Operating system | Windows, Linux, macOS, Android, iOS |
 
-   - First Internet search tool: Archie (1990).
-   - Search engine steps: crawling → indexing → ranking.
+   - প্রথম search engine: Archie (1990)।
+   - Google Search একটি search engine, কিন্তু Google Chrome একটি browser।
 
    </blockquote>
    </details>
@@ -3176,30 +3993,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Tesla.** Perl, Cobra and Joule are all programming languages; Tesla is not.
+   **সঠিক উত্তর: (d) Tesla।** Perl, Cobra আর Joule তিনটিই programming language, কিন্তু Tesla নামে পরিচিত কোনো programming language নেই।
 
-   Wikipedia's *List of programming languages* includes Perl, Cobra and Joule, but has no language called Tesla. The word *Tesla* is best known as the SI unit of magnetic flux density (named after Nikola Tesla) and as an electric-car company.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   **Programming language** হলো এমন ভাষা, যা দিয়ে মানুষ computer-কে কী করতে হবে তা লিখে জানায়। এসব ভাষার নাম অনেক সময় অদ্ভুত হয়: সাপের নামে (Cobra), বিজ্ঞানের একক-এর নামে (Joule), এমনকি মানুষের নামেও (Ada, Pascal)। প্রশ্নটি এই নামের ধোঁকা দিয়েই বানানো।
 
-   - **(a) Perl** — a general-purpose scripting language created by Larry Wall (1987). Famous for text processing, system administration and CGI web scripts.
-   - **(b) Cobra** — an object-oriented language for .NET and Mono, with Python-like syntax, created by Chuck Esterbrook.
-   - **(c) Joule** — a concurrent dataflow programming language, designed for building distributed applications; it influenced the E language.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: Joule আর Tesla দুটোই পদার্থবিজ্ঞানের একক। Joule শক্তির একক, Tesla চৌম্বক ক্ষেত্রের (magnetic flux density) একক। তাই শুধু "এটা তো একক" ভেবে উত্তর দিলে আটকে যাবেন।
+   - ধাপ ২: Joule নামে সত্যিই একটি programming language আছে।
+   - ধাপ ৩: Tesla নামটি আমরা চিনি একক হিসেবে, বিজ্ঞানী Nikola Tesla-র নামে, আর বৈদ্যুতিক গাড়ির কোম্পানি হিসেবে। তাই উত্তর Tesla।
 
-   | Language | Main use / fact |
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Perl বানিয়েছেন Larry Wall, 1987 সালে। Text থেকে তথ্য খোঁজা ও বদলানোর কাজে এটি বিখ্যাত।
+   - (b) Cobra একটি object-oriented language, বানিয়েছেন Charles (Chuck) Esterbrook। এটি Microsoft-এর .NET-এ চলে। এখন আর উন্নয়ন হয় না।
+   - (c) Joule একটি dataflow language, মানে data এলে কাজ শুরু হয়। অনেক computer মিলে চালানো (distributed) program বানানোর জন্য এটি তৈরি।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Language | কীসের জন্য পরিচিত |
    |---|---|
-   | Perl | text processing, "Swiss army chainsaw" of scripting |
-   | Python | general purpose, created by Guido van Rossum |
-   | Ruby | Ruby on Rails web framework |
-   | COBOL | business data processing |
-   | FORTRAN | first high-level language, scientific computing |
-   | LISP | AI, list processing |
+   | FORTRAN | বিজ্ঞান ও গাণিতিক হিসাব |
+   | COBOL | ব্যবসার data processing |
+   | LISP | AI, list নিয়ে কাজ |
    | Prolog | logic programming, AI |
-   | Ada | US defence, named after Ada Lovelace |
+   | Perl | text processing |
+   | Ada | US Department of Defense-এর জন্য তৈরি |
 
-   - Trick names in exam options often come from units (Tesla, Ohm) or brands — check before choosing.
+   - অপশনে অচেনা নাম দেখলেই বাদ দেবেন না; আগে দেখুন কোন নামটি নিশ্চিতভাবে অন্য কিছুর নাম।
 
    </blockquote>
    </details>
@@ -3216,28 +4039,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) CodeBlocks C Compiler.** Code::Blocks is an IDE, not a compiler. It uses an outside compiler such as GCC (MinGW) to build your code.
+   **সঠিক উত্তর: (c) CodeBlocks C Compiler।** Code::Blocks আসলে একটি IDE; code অনুবাদের কাজটা সে অন্য compiler দিয়ে করায়।
 
-   An *IDE* (Integrated Development Environment) is one program that bundles an editor, a build button, a debugger and project management. A *compiler* is the tool that actually turns C source code into machine code. Code::Blocks is a free, open-source, cross-platform IDE. When you click "Build", it calls a compiler it supports — GCC, Clang, Microsoft Visual C++ and others. On Windows it is usually shipped together with MinGW (GCC for Windows), which is why people mistakenly call it a compiler.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong (they are real C compilers):
+   দুটি জিনিস আলাদা করে চিনুন:
 
-   - **(a) Microsoft Visual C/C++ Compiler (MSVC)** — Microsoft's compiler, used inside Visual Studio.
-   - **(b) GNU GCC Compiler** — the GNU Compiler Collection, the standard compiler on Linux.
-   - **(d) Borland C Compiler** — Borland's compiler, famous through Turbo C/C++.
+   - **Compiler:** যে program আপনার লেখা C code-কে machine code-এ (CPU যে ভাষা বোঝে) অনুবাদ করে।
+   - **IDE** (Integrated Development Environment): যে software-এ code লেখার জায়গা, "Build" button, ভুল খোঁজার debugger সব এক জানালায় সাজানো থাকে।
 
-   **Remember for the exam**
+   ধরুন, IDE হলো রান্নাঘর আর compiler হলো চুলা। রান্নাঘর সুন্দর হতে পারে, কিন্তু রান্না হয় চুলাতেই।
 
-   | IDEs / editors (not compilers) | Compilers |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: চারটি নামের কোনটি নিজে অনুবাদ করে, সেটা দেখি। Microsoft Visual C/C++, GCC আর Borland C, এই তিনটি নিজেই compiler।
+   - ধাপ ২: Code::Blocks একটি free, open-source IDE। এটি GCC (MinGW), Clang, Microsoft Visual C++, Borland C++ সহ অনেক compiler-এর সঙ্গে কাজ করতে পারে।
+   - ধাপ ৩: Code::Blocks-এ Build চাপলে সে ওই বাইরের compiler-কে ডাকে। Windows-এ MinGW (GCC) সহ এর একটি installer পাওয়া যায় বলে অনেকে Code::Blocks-কেই compiler ভাবেন। তাই উত্তর (c)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Microsoft Visual C/C++ Compiler (MSVC) Microsoft-এর নিজের compiler; Visual Studio IDE এটি ব্যবহার করে।
+   - (b) GCC মানে GNU Compiler Collection; Linux-এ সবচেয়ে পরিচিত compiler।
+   - (d) Borland C Compiler Borland কোম্পানির compiler; Turbo C-ও তাদেরই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | IDE বা editor | Compiler |
    |---|---|
-   | Code::Blocks | GCC (GNU) |
-   | Dev-C++ | Clang (LLVM) |
-   | Visual Studio (IDE) | MSVC (cl.exe) |
-   | Eclipse CDT | Borland C / Turbo C |
-   | VS Code (editor) | Intel C Compiler (ICC) |
+   | Code::Blocks | GCC |
+   | Dev-C++ | Clang |
+   | Visual Studio | MSVC |
+   | Eclipse | Borland C++ |
 
-   - MinGW = "Minimalist GNU for Windows" — GCC ported to Windows.
-   - Turbo C was an IDE + compiler package by Borland.
+   - MinGW = Minimalist GNU for Windows, অর্থাৎ Windows-এ চালানোর মতো GCC।
+   - Turbo C-তে IDE আর compiler একসঙ্গে ছিল, তাই এটি দুই দলেই আসতে পারে।
 
    </blockquote>
    </details>
@@ -3254,31 +4089,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) syntax.** Every programming language has syntax rules, and the compiler rejects code that breaks them.
+   **সঠিক উত্তর: (B) syntax।** Programming language-এ code লেখার বাঁধাধরা নিয়মের নামই syntax, আর এই নিয়ম সবাইকে মানতে হয়।
 
-   *Syntax* is the set of rules that decides how symbols, keywords and punctuation must be arranged to form a valid statement. For example, in C every statement ends with `;` and every `{` needs a matching `}`. If you break a syntax rule, the compiler or interpreter stops and shows a *syntax error*. Syntax is about the *form* of the code; *semantics* is about its *meaning*.
+   **আগে বেসিকটা বুঝি**
+
+   বাংলায় "আমি ভাত খাই" ঠিক, কিন্তু "খাই আমি ভাত।আমি" এলোমেলো। Programming language-এও কোন চিহ্ন কোথায় বসবে, কোন শব্দ কীভাবে লেখা হবে তার নিয়ম আছে। এই লেখার নিয়মগুলোকে বলে **syntax**।
+
+   মানুষ ভাঙা বাক্যও বুঝে নেয়, computer নেয় না। নিয়ম ভাঙলে **compiler** (যে program code অনুবাদ করে) থেমে গিয়ে **syntax error** দেখায়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   C-এর একটি নিয়ম: প্রতিটি statement-এর শেষে `;` দিতে হবে।
 
    ```c
-   int x = 5     /* syntax error: missing ; */
-   int y = 5;    /* correct syntax */
+   int x = 5     /* ভুল: ; নেই, syntax error */
+   int y = 5;    /* ঠিক */
    ```
 
-   Why the other options are wrong:
+   - ধাপ ১: প্রশ্নে বলা হয়েছে "certain **rules** of ____", যা সব programming language-এ মানতেই হয়।
+   - ধাপ ২: যে নিয়ম না মানলে program অনুবাদই হয় না, সেটি syntax। তাই উত্তর (B)।
 
-   - **A) style** — coding style (indentation, naming) is a good habit, but the compiler does not force it.
-   - **C) grammar** — the word is used for human languages; in programming the rules are called syntax (the formal grammar *defines* the syntax, but the standard answer is "syntax").
-   - **D) procedures** — steps to solve a problem, not the rules of writing the language.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
+   - (A) style মানে সুন্দর করে লেখার অভ্যাস, যেমন indentation বা ভালো নাম দেওয়া। না মানলেও C program চলে।
+   - (C) grammar মানুষের ভাষার নিয়ম বোঝাতে বলা হয়। Syntax-কে "programming language-এর grammar" বলে বোঝানো হয় ঠিকই, কিন্তু নিয়মগুলোর প্রচলিত নাম syntax। এই অপশনেই সবচেয়ে বেশি ভুল হয়।
+   - (D) procedures মানে কোনো কাজ করার ধাপ, ভাষা লেখার নিয়ম নয়।
 
-   | Error type | When it is found | Example |
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | ভুলের ধরন | কখন ধরা পড়ে | উদাহরণ |
    |---|---|---|
-   | Syntax error | at compile time | missing `;`, wrong keyword spelling |
-   | Semantic error | compile time (type checks) | adding a string to a struct |
-   | Run-time error | while running | divide by zero, null pointer |
-   | Logical error | never by the compiler; wrong output | using `+` instead of `-` |
+   | Syntax error | compile করার সময় | `;` বাদ পড়া |
+   | Run-time error | program চলার সময় | 0 দিয়ে ভাগ |
+   | Logical error | compiler ধরে না, ফল ভুল আসে | `+`-এর জায়গায় `-` |
 
-   - The compiler phase that checks syntax = *syntax analysis* (parsing).
+   - **Syntax** = কীভাবে লিখতে হবে। **Semantics** = লেখাটার মানে কী।
+   - Compiler-এর যে ধাপ syntax পরীক্ষা করে, তার নাম syntax analysis বা parsing।
 
    </blockquote>
    </details>
@@ -3295,27 +4141,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) Compiler.** A compiler translates a source-code file into machine language.
+   **সঠিক উত্তর: (D) Compiler।** Source code-কে machine language-এ অনুবাদ করাই compiler-এর কাজ।
 
-   *Source code* is the program a person writes in a high-level language like C. A *compiler* reads the whole source file, checks it for errors, and writes out an *object file* (machine code). A *linker* then joins object files and libraries into a final executable that the CPU can run.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   - **Source code:** মানুষ C বা C++-এর মতো ভাষায় যে program লেখে, যেমন `hello.c`।
+   - **Machine language:** শুধু 0 আর 1 দিয়ে লেখা নির্দেশ। CPU কেবল এটাই বোঝে।
 
-   - **A) Cluster** — a group of computers working together, or a group of disk sectors. Not a translator.
-   - **B) Datagram** — a self-contained packet of data sent over a network (as in UDP). Not a translator.
-   - **C) Decoding** — the act of converting a code back to its original form (also a CPU step in the fetch–decode–execute cycle). It is a process, not the program that translates source files.
+   দুজন ভিন্ন ভাষার মানুষের মাঝে যেমন অনুবাদক লাগে, এখানেও তেমন একজন লাগে। এই অনুবাদক program-গুলোকে বলে **translator**। Translator তিন রকম: compiler, interpreter আর assembler।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Translator | Input | Output |
+   - ধাপ ১: প্রশ্নে তিনটি সূত্র আছে: "translate", "source code" আর "machine language"। অর্থাৎ একটি translator-এর নাম চাই।
+   - ধাপ ২: Compiler পুরো source file পড়ে, ভুল আছে কি না দেখে, তারপর machine language-এর একটি file (object file) বানায়।
+   - ধাপ ৩: অপশনে translator একটিই, Compiler।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Cluster মানে একসঙ্গে কাজ করা অনেকগুলো computer-এর দল। Disk-এ পাশাপাশি কয়েকটি sector-এর দলকেও cluster বলে।
+   - (B) Datagram হলো network দিয়ে পাঠানো data-র একটি স্বাধীন প্যাকেট, যেমন UDP-তে।
+   - (C) Decoding মানে সংকেত ভেঙে তার আসল অর্থ বের করা। এটি একটি কাজের নাম, source file অনুবাদ করা কোনো program-এর নাম নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Translator | কী অনুবাদ করে | কীভাবে |
    |---|---|---|
-   | Compiler | whole high-level program | object / machine code |
-   | Interpreter | high-level program, one line at a time | runs it directly, no object file |
-   | Assembler | assembly language | machine code |
+   | Compiler | high-level language | পুরো program একবারে, আলাদা output file বানায় |
+   | Interpreter | high-level language | এক এক করে statement পড়ে সঙ্গে সঙ্গে চালায় |
+   | Assembler | assembly language | machine code বানায় |
 
-   - C build steps: preprocessor → compiler → assembler → linker → loader.
-   - Linker joins object files; loader puts the executable into memory to run.
-   - File types in C: `.c` (source) → `.o`/`.obj` (object) → `.exe`/`a.out` (executable).
+   - C program-এর পথ: preprocessor, compiler, assembler, linker, loader।
+   - **Linker** কয়েকটি object file ও library জুড়ে একটি চালানোর মতো file বানায়। **Loader** সেটি memory-তে তোলে।
 
    </blockquote>
    </details>
@@ -3332,29 +4188,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) machine.** Object code is the machine-language file that the compiler produces from the source code.
+   **সঠিক উত্তর: (C) machine।** Compiler অনুবাদ করার পর CPU-র ভাষায় লেখা যে file বানায়, সেটিই object code, আর CPU-র ভাষার নাম machine language।
 
-   When a compiler translates source code (written by a person in C, C++ etc.), its output is called *object code*. Object code is made of machine instructions — binary codes for the CPU. It is usually saved as a `.o` or `.obj` file. A *linker* later joins one or more object files with library code to make the final executable.
+   **আগে বেসিকটা বুঝি**
 
-   ![Block diagram: source code in a high-level language goes into the compiler, which outputs object code in machine language](images/programming-languages-compiler-source-to-object-code.png)
-   *Figure: Source code becomes object code (machine language) through the compiler. Source: GeeksforGeeks.*
+   আপনি C-তে program লিখলেন। সেটি **source code**, মানুষ পড়তে পারে, কিন্তু CPU পারে না। তাই **compiler** এটিকে অনুবাদ করে। অনুবাদের ফলটাই **object code**।
 
-   Why the other options are wrong:
+   ![hello.c থেকে compiler দিয়ে hello.o, তারপর linker দিয়ে hello.exe](images/computer-fundamental-source-to-executable-0094.svg)
+   *মাঝের সবুজ ঘরটি দেখুন: object code লেখা থাকে machine language-এ।*
 
-   - **A) programming** — "programming language" is what the *source* code is written in, not the object code.
-   - **B) binary** — object code is indeed stored in binary, but the standard term asked here is "machine language"; "binary language" is not the textbook name.
-   - **D) natural** — natural languages are human languages like English or Bangla; a CPU cannot read them.
+   Object file সাধারণত একা চলে না। আপনার program হয়তো `printf` ব্যবহার করেছে, যার code অন্য library-তে আছে। **Linker** সব অংশ জুড়ে শেষ **executable** file বানায়।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Term | Meaning |
-   |---|---|
-   | Source code | program written by a human in a high-level language |
-   | Object code | compiler output in machine language (`.o`, `.obj`) |
-   | Executable | linked object code ready to run (`.exe`, `a.out`) |
-   | Bytecode | intermediate code for a virtual machine (Java `.class`) |
+   - ধাপ ১: প্রশ্নের সূত্র "tells the CPU what to do"। CPU শুধু machine language বোঝে।
+   - ধাপ ২: তাই CPU-কে নির্দেশ দেওয়া file-টি "**machine** language file"। উত্তর (C)।
 
-   - Source code → compiler → object code → linker → executable → loader → memory.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) programming language-এ লেখা হয় source code, object code নয়।
+   - (B) binary: object code 0 আর 1 দিয়েই লেখা, তাই অপশনটি কাছাকাছি। কিন্তু "binary" বলে কীভাবে লেখা হয়েছে; ভাষাটির বইয়ের নাম machine language।
+   - (D) natural language মানে মানুষের ভাষা, যেমন বাংলা বা English।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | নাম | মানে | File |
+   |---|---|---|
+   | Source code | মানুষের লেখা program | `.c` |
+   | Object code | compiler-এর output, machine language | `.o`, `.obj` |
+   | Executable | link করা, চালানোর জন্য তৈরি | `.exe`, `a.out` |
+   | Bytecode | virtual machine-এর জন্য মাঝামাঝি code | Java-র `.class` |
+
+   - একই source code ভিন্ন CPU-র জন্য আবার compile করা যায়, কিন্তু object code নির্দিষ্ট CPU-র জন্যই হয়।
 
    </blockquote>
    </details>
@@ -3371,27 +4236,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Lynx.** Lynx is a text-based web browser that runs inside a terminal and shows pages as plain text.
+   **সঠিক উত্তর: (b) Lynx।** Lynx web page-এর শুধু লেখাগুলো দেখায়, ছবি দেখায় না; তাই এটি text based browser।
 
-   A *text-based browser* shows only the text of a web page. It does not display images or videos and does not run most scripts. You move around using the keyboard. Lynx was started in 1992 at the University of Kansas and is the oldest web browser still being maintained. It is useful on slow connections, on servers without a graphical screen, for blind users with screen readers, and for checking how search-engine crawlers "see" a page.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   **Web browser** হলো web page এনে দেখানোর software। দেখানোর ধরন অনুযায়ী browser দুই রকম:
 
-   - **(a) Chrome** — graphical browser from Google.
-   - **(c) Safari** — graphical browser from Apple.
-   - **(d) Microsoft Edge** — graphical browser from Microsoft.
+   - **Graphical browser:** ছবি, রং, video সব দেখায়, mouse দিয়ে click করা যায়।
+   - **Text based browser:** কালো পর্দার terminal-এ শুধু লেখা দেখায়। চলাফেরা করতে হয় keyboard দিয়ে।
 
-   **Remember for the exam**
+   **মনে রাখার সহজ উপায়**
 
-   | Text-based browsers | Graphical browsers |
+   - Chrome, Safari আর Edge আমরা রোজ ছবি-video সহ দেখি। তাই বাদ দিলেই থাকে Lynx।
+   - Lynx-এর শুরু 1992 সালে, University of Kansas-এ। তখন ছবিওয়ালা web প্রায় ছিলই না। আজও এর উন্নয়ন চলছে; এখনো চালু থাকা browser-এর মধ্যে এটি সবচেয়ে পুরোনো।
+   - Lynx JavaScript চালায় না, নিজে ছবি বা video-ও দেখায় না। তবু এটি কাজে লাগে: দৃষ্টিপ্রতিবন্ধীরা screen reader দিয়ে লেখা শুনতে পারেন, আর web designer দেখতে পারেন search engine তাঁর page কেমন দেখে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Chrome হলো Google-এর graphical browser।
+   - (c) Safari হলো Apple-এর graphical browser।
+   - (d) Microsoft Edge হলো Microsoft-এর graphical browser; Internet Explorer-এর জায়গা নিয়েছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Text based | Graphical |
    |---|---|
-   | Lynx | Chrome |
-   | Links | Firefox |
-   | ELinks | Safari |
-   | w3m | Edge, Opera |
+   | Lynx, Links, ELinks, w3m | Chrome, Firefox, Safari, Edge, Opera |
 
-   - First web browser: WorldWideWeb (later called Nexus), written by Tim Berners-Lee in 1990.
-   - First popular graphical browser: Mosaic (1993), which led to Netscape Navigator.
+   - প্রথম web browser: WorldWideWeb, Tim Berners-Lee, 1990।
+   - প্রথম জনপ্রিয় graphical browser: Mosaic (1993), বানায় NCSA।
 
    </blockquote>
    </details>
@@ -3408,29 +4281,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Machine language.** Machine language is already in binary (0s and 1s), the only form the CPU can execute, so it needs no translation.
+   **সঠিক উত্তর: (A) Machine language।** এটি CPU-র নিজের ভাষা, তাই CPU সরাসরি চালাতে পারে; অনুবাদ লাগে না।
 
-   Every CPU has its own *instruction set* — a list of binary codes it can carry out directly. A program written straight in those codes runs as it is. Every other language is written for humans, so a *translator* program must first change it into machine language.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   CPU কেবল 0 আর 1 দিয়ে লেখা নির্দেশ বোঝে। এই নির্দেশের ভাষাই **machine language**। মানুষের জন্য 0 আর 1 লেখা খুব কষ্টের, তাই ধীরে ধীরে সহজ ভাষা এসেছে। এগুলোকে "generation" (GL) দিয়ে গোনা হয়:
 
-   - **B) 4GL** (fourth-generation language, e.g. SQL) — very close to English; it needs its own processor/translator.
-   - **C) 3GL** (e.g. C, Java, Python) — needs a compiler or an interpreter.
-   - **D) Assembly language** — uses mnemonics like `ADD`, `MOV`; needs an *assembler*.
+   | Generation | ভাষা | দেখতে কেমন | অনুবাদ করে |
+   |---|---|---|---|
+   | 1GL | Machine | `10110000 01100001` | কেউ না, লাগে না |
+   | 2GL | Assembly | `MOV AL, 61h` | assembler |
+   | 3GL | C, Java, FORTRAN | `total = a + b;` | compiler বা interpreter |
+   | 4GL | SQL | `SELECT name FROM student;` | নিজস্ব translator |
 
-   **Remember for the exam**
+   প্রথম দুই সারির উদাহরণ দুটি একই নির্দেশ, শুধু দুই ভাষায় লেখা।
 
-   | Language | Example | Translator |
-   |---|---|---|
-   | Machine (1GL) | `10110000 01100001` | none |
-   | Assembly (2GL) | `MOV AL, 61h` | assembler |
-   | High-level (3GL) | C, Java, Python | compiler / interpreter |
-   | 4GL | SQL, MATLAB | language processor |
-   | 5GL | Prolog | language processor |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - Machine language is machine-dependent: code for one CPU family will not run on another.
-   - Low-level = machine + assembly. High-level = 3GL and above.
-   - Three language translators: assembler, compiler, interpreter.
+   - ধাপ ১: প্রশ্নটি আসলে জিজ্ঞেস করছে, কোন ভাষা CPU নিজেই বোঝে।
+   - ধাপ ২: CPU বোঝে শুধু machine language। বাকি সব ভাষাকে শেষ পর্যন্ত এই ভাষায় আসতে হয়। তাই উত্তর (A)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) 4GL (যেমন SQL) মানুষের ভাষার খুব কাছাকাছি, তাই CPU থেকে অনেক দূরে। অনুবাদ লাগেই।
+   - (C) 3GL (যেমন C, Java) চালাতে compiler বা interpreter লাগে।
+   - (D) Assembly language machine language-এর খুব কাছে, তবু `MOV`, `ADD`-এর মতো শব্দ CPU চেনে না। Assembler লাগে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Low-level language = machine + assembly। High-level = 3GL ও তার উপরে।
+   - Machine language **machine dependent**: এক ধরনের CPU-র code অন্য ধরনের CPU-তে চলে না।
+   - Prolog-কে 5GL-এর উদাহরণ ধরা হয়।
+   - তিনটি translator: assembler, compiler, interpreter।
 
    </blockquote>
    </details>
@@ -3447,23 +4329,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Machine language.** A digital computer understands only machine language — instructions written in binary (0s and 1s).
+   **সঠিক উত্তর: (C) Machine language।** Digital computer শুধু 0 আর 1 দিয়ে লেখা নির্দেশ বোঝে, আর সেই ভাষার নাম machine language।
 
-   Inside a digital computer, every circuit is either ON or OFF, which maps to 1 or 0. The CPU is built to decode and run a fixed set of binary instruction codes, called its *instruction set*. A program in this binary form is machine language. Any program in another language must first be translated into machine language before the computer can run it.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   Digital computer-এর ভেতরে আছে অসংখ্য ছোট ছোট electronic switch। একটি switch-এর দুটি অবস্থা: ON বা OFF। ON-কে লিখি 1, OFF-কে 0। তাই computer-এর কাছে পাঠানো সবকিছু, লেখা, ছবি বা নির্দেশ, শেষ পর্যন্ত 0 আর 1 হতে হয়।
 
-   - **A) Assembly language** — uses mnemonics such as `ADD`, `SUB`; an *assembler* must convert it first.
-   - **B) High level language** — C, Java and Python need a *compiler* or an *interpreter* first.
-   - **D) None of these** — wrong, because machine language is correct.
+   CPU-র মধ্যে আগে থেকেই ঠিক করা থাকে, 0-1-এর কোন সাজের মানে "যোগ করো", কোনটির মানে "মান সরাও"। এই নির্দেশগুলোর পুরো তালিকাকে বলে **instruction set**। এই সাজগুলো দিয়ে লেখা program-ই machine language program।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - Machine language = first-generation language (1GL); no translator needed.
-   - It is machine-dependent: code for an Intel CPU will not run on an ARM CPU.
-   - Advantage: fastest execution. Disadvantage: very hard to write, read and debug.
-   - Assembly (2GL) → assembler. High-level (3GL) → compiler or interpreter.
-   - Binary digit = *bit*; 8 bits = 1 *byte*; 4 bits = 1 *nibble*.
+   - ধাপ ১: প্রশ্নে "**only** language understood" আছে, মানে অনুবাদ ছাড়াই যা বোঝে।
+   - ধাপ ২: Assembly বা high-level language-এর program আগে machine language-এ অনুবাদ হয়, তারপর চলে। অর্থাৎ computer ওগুলো নিজে বোঝে না।
+   - ধাপ ৩: একমাত্র বাকি থাকে machine language।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Assembly Language-এ `ADD`, `SUB`-এর মতো ছোট শব্দ (mnemonic) থাকে। Assembler এগুলোকে 0-1 বানায়।
+   - (B) High level language মানুষের জন্য সহজ (C, Java, Python), কিন্তু compiler বা interpreter লাগে।
+   - (D) None of these হবে না, কারণ সঠিক উত্তর (C)-তেই আছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Machine language = first generation language (1GL)।
+   - সুবিধা: সরাসরি চলে, অনুবাদের সময় লাগে না। অসুবিধা: লেখা, পড়া ও ভুল খোঁজা খুব কঠিন।
+   - Intel CPU-র machine code ARM CPU-তে চলে না, তাই একে machine dependent বলে।
+   - 1 bit = একটি 0 বা 1; 4 bit = 1 nibble; 8 bit = 1 byte।
 
    </blockquote>
    </details>
@@ -3480,28 +4371,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A. Programs.** Programs are made of instructions that tell the computer what to do.
+   **সঠিক উত্তর: (A) Programs।** Computer-কে কী করতে হবে, তার নির্দেশগুলো দিয়েই program তৈরি হয়।
 
-   The question is printed in a broken form; it means "*____ consist of instructions that control the computer*". A *program* is an ordered set of instructions written in a programming language. When the program runs, the CPU carries out these instructions one by one, so the program controls what the computer does. A collection of programs (plus their data and documents) is called *software*.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   প্রশ্নের বাক্যটি ভাঙাভাবে ছাপা হয়েছে। আসলে বলতে চেয়েছে: "____ consist of instructions that control the computer", মানে কোন জিনিসটি computer নিয়ন্ত্রণ করা নির্দেশ দিয়ে গঠিত?
 
-   - **B. List** — just a collection of items; it does not control the computer.
-   - **C. Keyboard** — an input device (hardware), not a set of instructions.
-   - **D. File** — a named unit of stored data on a disk. A file may *contain* a program, but "file" by itself does not mean instructions.
+   - **Instruction:** computer-কে দেওয়া একটি ছোট নির্দেশ, যেমন "এই দুটি সংখ্যা যোগ করো"।
+   - **Program:** কোনো কাজ শেষ করার জন্য পরপর সাজানো অনেকগুলো instruction।
 
-   **Remember for the exam**
+   রান্নার রেসিপির কথা ভাবুন। "পেঁয়াজ কাটুন" একটি instruction, আর পুরো রেসিপি হলো program।
 
-   | Term | Meaning |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Computer নিজে থেকে কিছু করে না। Program চালালে CPU তার instruction একটার পর একটা পালন করে।
+   - ধাপ ২: তাই instruction দিয়ে গঠিত আর computer-কে নিয়ন্ত্রণ করে, দুটি শর্তই মেলে Programs-এর সঙ্গে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) List শুধু কিছু জিনিসের তালিকা। বাজারের list computer চালায় না।
+   - (C) Keyboard একটি input device, অর্থাৎ hardware; হাতে ধরা যায় এমন যন্ত্র।
+   - (D) File হলো disk-এ নাম দিয়ে জমা রাখা data। File-এর ভেতরে program থাকতে পারে, আবার শুধু ছবি বা গানও থাকতে পারে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | শব্দ | মানে |
    |---|---|
-   | Instruction | one command the CPU can carry out |
-   | Program | ordered set of instructions for one task |
-   | Software | programs + data + documentation |
-   | Algorithm | step-by-step method to solve a problem (before coding) |
-   | Hardware | physical parts of the computer |
+   | Instruction | একটি নির্দেশ |
+   | Program | একটি কাজের জন্য সাজানো instruction-এর দল |
+   | Software | program, সঙ্গে তার data ও documentation |
+   | Algorithm | code লেখার আগে সমাধানের ধাপগুলো |
+   | Hardware | computer-এর যে অংশ ছোঁয়া যায় |
 
-   - Software types: system software (OS, utilities, translators) and application software (Word, browser).
-   - Instructions are carried out in the *fetch → decode → execute* cycle.
+   - CPU প্রতিটি instruction চালায় এই চক্রে: **fetch** (আনা), **decode** (বোঝা), **execute** (করা)।
 
    </blockquote>
    </details>
@@ -3518,26 +4420,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C. OCR.** OCR (Optical Character Recognition) software turns the text in a scanned image into editable text.
+   **সঠিক উত্তর: (C) OCR।** OCR software ছবির ভেতরের অক্ষর চিনে সেগুলোকে এমন text বানায়, যা আপনি edit করতে পারেন।
 
-   After a page is scanned, the computer sees it only as a picture made of pixels; you cannot edit or search its words. OCR software studies the picture: it changes it to black and white, separates dark shapes (characters) from the light background, and then recognises each shape as a letter or digit using pattern or feature matching. The result is real text that you can edit in a word processor or search.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   কাগজ scan করলে computer পায় একটি **ছবি**, মানে রঙের ছোট ছোট বিন্দু (pixel)। আপনি চোখে "Hello" পড়তে পারেন, কিন্তু computer-এর কাছে ওটা শুধু কালো-সাদা দাগ। তাই scan করা page-এ কোনো শব্দ মুছতে বা খুঁজতে পারবেন না।
 
-   - **A. OCS, B. ORC, D. ORS** — these are made-up letter swaps. None is the name of a text-recognition technology.
+   **OCR**-এর পুরো নাম **Optical Character Recognition**: optical = আলো দিয়ে দেখা, character = অক্ষর, recognition = চেনা।
 
-   **Remember for the exam**
+   ![Scan করা ছবি থেকে OCR software দিয়ে edit করা যায় এমন text](images/computer-fundamental-ocr-picture-to-text-0099.svg)
+   *বামে শুধু ছবি, ডানে cursor সহ সত্যিকারের text।*
 
-   | Technology | Reads | Used for |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: OCR প্রথমে ছবিটিকে সাদা-কালো করে। কালো অংশ অক্ষর, সাদা অংশ পেছনের কাগজ।
+   - ধাপ ২: প্রতিটি কালো আকৃতি চেনা অক্ষরের আকৃতির সঙ্গে মিলিয়ে দেখে।
+   - ধাপ ৩: মিল পাওয়া অক্ষরগুলো পরপর বসিয়ে text বানায়। প্রশ্নে ঠিক এই কাজটাই চাওয়া হয়েছে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) OCS, (B) ORC আর (D) ORS আসলে OCR-এর অক্ষর এদিক-ওদিক করে বানানো ফাঁদ। এগুলো লেখা চেনার কোনো প্রযুক্তির নাম নয়। পুরো নাম মনে থাকলে অক্ষরের ক্রম ভুল হবে না: **O**ptical, **C**haracter, **R**ecognition।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | প্রযুক্তি | কী পড়ে | কোথায় লাগে |
    |---|---|---|
-   | OCR | printed/typed characters | scanning documents, number-plate reading |
-   | OMR (Optical Mark Recognition) | filled bubbles / marks | MCQ answer sheets |
-   | MICR (Magnetic Ink Character Recognition) | magnetic-ink numbers | bank cheques |
-   | Barcode reader | black-and-white bars | shop products |
-   | ICR (Intelligent Character Recognition) | handwriting | forms |
+   | OCR | ছাপা অক্ষর | scan করা কাগজ থেকে text |
+   | ICR | হাতের লেখা | হাতে পূরণ করা form |
+   | OMR | ভরাট করা গোল দাগ | MCQ-এর উত্তরপত্র |
+   | MICR | চৌম্বক কালির অক্ষর | bank-এর cheque |
 
-   - MICR is the standard answer for "technology used by banks to process cheques".
-   - OMR is the answer for "checking MCQ exam sheets".
+   - OMR-এ M = Mark, MICR-এ M = Magnetic। এই দুটি পরীক্ষায় সবচেয়ে বেশি গুলিয়ে যায়।
 
    </blockquote>
    </details>
@@ -3554,28 +4467,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D. uninstall.** To remove a program properly, you uninstall it.
+   **সঠিক উত্তর: (D) uninstall।** Computer থেকে কোনো program ঠিকভাবে সরানোর কাজটির নাম uninstall।
 
-   *Installing* a program copies its files to many places, creates shortcuts, and adds settings (on Windows, entries in the *registry*, the central settings database). *Uninstalling* reverses all of this: it removes the program files, shortcuts, settings and registry entries in an organised way. On Windows you do it from **Settings → Apps** or **Control Panel → Programs and Features**.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   প্রশ্নটি ছাপায় এলোমেলো হয়েছে। আসল কথা: "To remove a program from your computer you can ____ it"।
 
-   - **A. remove** — a general English word, not the technical term for removing software.
-   - **B. delete** — deleting only the program folder leaves registry entries, shared files and shortcuts behind, and may break things.
-   - **C. store** — means saving something; the opposite of removing it.
+   একটি program **install** করলে শুধু একটি file আসে না। কয়েক রকম জিনিস বসে:
 
-   **Remember for the exam**
+   - `Program Files`-এর মতো folder-এ program-এর file
+   - desktop ও Start menu-তে shortcut
+   - Windows-এর **registry**-তে কিছু তথ্য (registry হলো Windows-এর settings জমা রাখার জায়গা)
 
-   | Term | Meaning |
+   **Uninstall** মানে এই install-এর উল্টো কাজ: এক জায়গা থেকে নির্দেশ দিয়ে এসব নিয়মমতো সরানো।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: সরাতে চাই একটি **program**, সাধারণ file নয়।
+   - ধাপ ২: শুধু folder মুছলে shortcut, registry-র তথ্য ইত্যাদি থেকে যায়।
+   - ধাপ ৩: তাই Windows-এ Settings, তারপর Apps, তারপর Installed apps-এ গিয়ে **Uninstall** চাপতে হয়। উত্তর (D)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) remove শব্দটির মানে "সরানো" ঠিকই, কিন্তু প্রশ্নেই এটি বলা আছে; computer-এর ভাষায় কাজটির নির্দিষ্ট নাম uninstall।
+   - (B) delete ব্যবহার হয় file বা folder মুছতে। Program-এর folder delete করলে বাকি অংশগুলো থেকে যায়।
+   - (C) store মানে জমা রাখা, একেবারে উল্টো।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | শব্দ | মানে |
    |---|---|
-   | Install | copy and set up a program so it can run |
-   | Uninstall | remove an installed program completely |
-   | Update / patch | fix or improve an installed program |
-   | Upgrade | move to a newer major version |
-   | Delete | remove a file or folder (goes to Recycle Bin on Windows) |
+   | Install | program বসিয়ে চালানোর উপযোগী করা |
+   | Uninstall | বসানো program সরানো |
+   | Update | program-এর ভুল ঠিক করা বা ছোট উন্নতি |
+   | Upgrade | নতুন বড় version-এ যাওয়া |
 
-   - Shift + Delete deletes a file permanently, skipping the Recycle Bin.
-   - Software that removes installed programs is called an *uninstaller*.
+   - Windows-এ `Delete` চাপলে file Recycle Bin-এ যায়, `Shift + Delete` চাপলে Recycle Bin-এ না গিয়ে সরাসরি মুছে যায়।
 
    </blockquote>
    </details>
@@ -3592,29 +4519,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B. Windows.** Among the given options, Microsoft Windows is the most used operating system on personal computers worldwide.
+   **সঠিক উত্তর: (B) Windows।** Desktop ও laptop computer-এ Microsoft Windows-ই সবচেয়ে বেশি চলে, আর অপশনগুলোর মধ্যেও এটিই সবার উপরে।
 
-   StatCounter's desktop figures show Windows on roughly three-quarters of the world's desktop and laptop computers, far ahead of macOS and Linux. (If phones are counted too, Android — which is built on the Linux kernel — has the biggest share overall, but Android is not one of the options, so the standard answer is Windows.)
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   **Operating system (OS)** হলো computer-এর প্রধান software। এটি CPU, memory, disk সামলায় আর অন্য সব program-কে চলার সুযোগ দেয়। Computer চালু করলেই যে পর্দাটি আসে, সেটি OS-এরই দেওয়া।
 
-   - **A. Linux** — very popular on servers and supercomputers, but has a small share of desktops.
-   - **C. Mac OS** — Apple's OS, second on desktops but far behind Windows.
-   - **D. Unix** — an older multi-user OS mostly used on servers and workstations; small user base today.
+   কোন OS কত ব্যবহার হয়, তার হিসাব রাখে StatCounter-এর মতো প্রতিষ্ঠান। November 2026-এ desktop computer-এর হিসাব:
 
-   **Remember for the exam**
+   | OS | Desktop-এ ভাগ (প্রায়) |
+   |---|---|
+   | Windows | 76% |
+   | Apple-এর Mac OS (সব version) | 16% |
+   | Linux | 6% |
 
-   | OS | Maker / origin | Known for |
-   |---|---|---|
-   | Windows | Microsoft | most used desktop OS |
-   | macOS | Apple | Mac computers, Unix-based |
-   | Linux | Linus Torvalds (1991) | open source; servers, supercomputers |
-   | Unix | Bell Labs (1969) | multi-user, multi-tasking; base of many OSs |
-   | Android | Google | most used mobile OS, Linux kernel |
-   | iOS | Apple | iPhone OS |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - MS-DOS was Microsoft's command-line OS before Windows.
-   - Almost all of the world's top supercomputers run Linux.
+   - ধাপ ১: অপশনের চারটিই desktop বা server-এর OS, তাই desktop-এর হিসাবই প্রাসঙ্গিক।
+   - ধাপ ২: প্রতি 4টি desktop-এর প্রায় 3টিতেই Windows। তাই উত্তর (B)।
+   - ধাপ ৩: একটি কথা জেনে রাখুন। Mobile phone-সহ সব যন্ত্র ধরলে এক নম্বরে **Android** (প্রায় 45%), Windows দ্বিতীয় (প্রায় 28%)। এখানে Android অপশনে নেই, তাই উত্তর বদলায় না।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Linux server আর supercomputer-এ খুব জনপ্রিয়, কিন্তু সাধারণ desktop-এ কম।
+   - (C) MAC OS শুধু Apple-এর Mac computer-এর জন্য, তাই ব্যবহারকারী কম।
+   - (D) Unix পুরোনো multi-user OS, মূলত বড় server-এ চলত।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Desktop-এ সবচেয়ে বেশি: Windows। Mobile-এ এবং সব মিলিয়ে সবচেয়ে বেশি: Android।
+   - Windows বানায় Microsoft, macOS ও iOS বানায় Apple, Android বানায় Google।
+   - Linux-এর kernel (OS-এর মূল অংশ) বানান Linus Torvalds, 1991 সালে; এটি open source।
+   - Android-ও Linux kernel-এর উপর তৈরি।
 
    </blockquote>
    </details>
@@ -3631,30 +4567,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) All.** Google Chrome, Mozilla Firefox and Internet Explorer are all web browsers.
+   **সঠিক উত্তর: (D) All।** Google Chrome, Mozilla Firefox আর Internet Explorer তিনটিই web browser।
 
-   A *web browser* is application software that fetches web pages using HTTP/HTTPS and shows them on the screen. All three options do exactly this job, so "All" is correct. (The spellings "Chorme" and "Mozila" in the options are typing mistakes for Chrome and Mozilla.)
+   **আগে বেসিকটা বুঝি**
 
-   Why choosing just one option is wrong:
+   **Web browser** হলো সেই software, যেটি খুলে আপনি website দেখেন। আপনি ঠিকানা লিখলে browser ওই website-এর server থেকে page চেয়ে আনে (HTTP বা HTTPS নিয়মে), তারপর লেখা-ছবি সাজিয়ে পর্দায় দেখায়।
 
-   - **A) Google Chrome** — a browser, but not the only browser listed.
-   - **B) Mozilla Firefox** — a browser, but not the only one.
-   - **C) Internet Explorer** — Microsoft's old browser (retired in 2022, replaced by Edge), but not the only one.
+   (অপশনে "Chorme" আর "Mozila" ছাপার ভুল; আসল বানান Chrome আর Mozilla।)
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Browser | Maker | First released |
+   - ধাপ ১: (A) Chrome কি browser? হ্যাঁ, Google-এর।
+   - ধাপ ২: (B) Firefox কি browser? হ্যাঁ, Mozilla-র।
+   - ধাপ ৩: (C) Internet Explorer কি browser? হ্যাঁ, Microsoft-এর পুরোনো browser। এখন অবসরে গেলেও এটি browser-ই ছিল।
+   - ধাপ ৪: তিনটিই ঠিক, তাই উত্তর "All"।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A), (B) আর (C) প্রতিটি আলাদাভাবে সত্যি, কিন্তু একটি বাছলে বাকি দুটি বাদ পড়ে। "All" থাকলে তাই প্রথম ঠিক অপশনেই থেমে যাবেন না, সবগুলো দেখুন।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Browser | কে বানিয়েছে | কবে |
    |---|---|---|
-   | WorldWideWeb | Tim Berners-Lee | 1990 (first browser) |
+   | WorldWideWeb (প্রথম browser) | Tim Berners-Lee | 1990 |
    | Mosaic | NCSA | 1993 |
    | Netscape Navigator | Netscape | 1994 |
    | Internet Explorer | Microsoft | 1995 |
-   | Firefox | Mozilla | 2004 |
+   | Safari | Apple | 2003 |
+   | Firefox 1.0 | Mozilla | 2004 |
    | Chrome | Google | 2008 |
    | Edge | Microsoft | 2015 |
 
-   - Chrome is the most used browser in the world today.
-   - A browser is not a search engine: Google *Search* is a search engine, Google *Chrome* is a browser.
+   - Internet Explorer অবসরে যায় 15 June 2022-এ; তার জায়গায় এখন Microsoft Edge।
+   - Google **Search** হলো search engine, Google **Chrome** হলো browser।
 
    </blockquote>
    </details>
@@ -3671,30 +4617,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) ctrl+W.** Ctrl+W closes the current document (or the current tab in a browser).
+   **সঠিক উত্তর: (A) ctrl+W।** MS Word-এ `Ctrl+W` চাপলে খোলা document-টি বন্ধ হয়ে যায়।
 
-   Microsoft's list of Word shortcuts says Ctrl+W closes the document. The same shortcut closes the active tab in Chrome, Firefox and Edge. If the document has unsaved changes, Word first asks whether you want to save.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   **Keyboard shortcut** মানে mouse দিয়ে menu না খুঁজে কয়েকটি key একসঙ্গে চেপে কাজ করা। `Ctrl+W` মানে `Ctrl` চেপে ধরে `W` চাপা।
 
-   - **B) ctrl+S** — saves the document.
-   - **C) ctrl+A** — selects all the content.
-   - **D) None** — wrong, because Ctrl+W does close the document.
+   প্রশ্নের "close running document" মানে যে document-এ এখন কাজ করছেন, শুধু সেটি বন্ধ করা; computer বা পুরো Word বন্ধ করা নয়।
 
-   **Remember for the exam**
+   **মনে রাখার সহজ উপায়**
 
-   | Shortcut | Action (MS Office) |
+   - `W`-কে ভাবুন **W**indow: সামনের window-টি বন্ধ।
+   - একই shortcut Chrome, Firefox, Edge-এ চাপলে সামনের tab বন্ধ হয়। একবার শিখলে সব জায়গায় কাজে লাগে।
+   - লেখা save করা না থাকলে Word বন্ধ করার আগে জিজ্ঞেস করে, save করবেন কি না।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) ctrl+S document save করে (S = Save), খোলাই থাকে।
+   - (C) ctrl+A সবকিছু একসঙ্গে select করে (A = All)।
+   - (D) None হবে না, কারণ `Ctrl+W` ঠিক এই কাজটাই করে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Shortcut | কাজ |
    |---|---|
-   | Ctrl+N | new document |
-   | Ctrl+O | open |
-   | Ctrl+S | save |
-   | F12 | Save As |
-   | Ctrl+P | print |
-   | Ctrl+W / Ctrl+F4 | close document |
-   | Alt+F4 | close the whole program window |
-   | Ctrl+Z / Ctrl+Y | undo / redo |
-   | Ctrl+X / C / V | cut / copy / paste |
-   | Ctrl+F / Ctrl+H | find / replace |
+   | `Ctrl+N` / `Ctrl+O` | নতুন document / পুরোনো document খোলা |
+   | `Ctrl+S` / `F12` | save / Save As |
+   | `Ctrl+P` | print |
+   | `Ctrl+W` বা `Ctrl+F4` | শুধু document বন্ধ |
+   | `Alt+F4` | পুরো program বন্ধ |
+   | `Ctrl+Z` / `Ctrl+Y` | undo / redo |
+   | `Ctrl+X` / `Ctrl+C` / `Ctrl+V` | cut / copy / paste |
+   | `Ctrl+F` / `Ctrl+H` | খোঁজা / খুঁজে বদলানো |
+
+   - `Ctrl+F4` আর `Alt+F4` গুলিয়ে ফেলবেন না: প্রথমটি document, দ্বিতীয়টি পুরো program বন্ধ করে।
 
    </blockquote>
    </details>
@@ -3711,25 +4667,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) System software.** System software is the group of programs that runs the computer itself: it manages the hardware devices and the computer's own tasks.
+   **সঠিক উত্তর: (c) System software।** যে program-গুলো computer-কে তার নিজের কাজ আর যন্ত্রপাতি সামলাতে সাহায্য করে, তাদের নাম system software।
 
-   **Why it is right:** A computer needs programs that work "behind the scenes" before any user program can run. These programs control memory, the processor, disks, the printer, the keyboard and so on. Together they are called *system software*. The most important one is the *operating system* (OS), the master program that shares the hardware between all other programs. *Device drivers* (small programs that let the OS talk to one device) and *utility programs* (tools like antivirus or disk cleanup) are also system software.
+   **আগে বেসিকটা বুঝি**
 
-   ![Classification of software into system software (operating system, device drivers, firmware, language translators, utility software) and application software (word processors, presentation, multimedia, web browser, spreadsheet)](images/computer-fundamental-classification-of-software.webp)
-   *Figure: Classification of software. Source: GeeksforGeeks.*
+   **Software** মানে program। Software কার জন্য কাজ করে, তা দেখে দুই ভাগ করা হয়:
 
-   **Why the other options are wrong:**
-   - (a) Software is the general name for all programs, not the specific group that manages the machine.
-   - (b) Application software does a job for the user (typing a letter, browsing), not for the computer.
-   - (d) Firmware is a small program fixed inside a hardware chip; it is only one narrow part of system software.
+   - **System software:** computer-এর জন্য কাজ করে। Memory ভাগ করা, disk থেকে পড়া, printer চালানো এর দায়িত্ব।
+   - **Application software:** আপনার জন্য কাজ করে, যেমন চিঠি লেখা বা গান শোনা।
 
-   **Remember for the exam:**
+   ![চারটি স্তর: User, Application software, System software, Hardware](images/computer-fundamental-software-layers-0104.svg)
+   *সবুজ স্তরটি দেখুন: system software বসে hardware আর application-এর মাঝখানে।*
 
-   | Type | Works for | Examples |
-   |---|---|---|
-   | System software | the computer | Windows, Linux, drivers, utilities, compilers |
-   | Application software | the user | MS Word, Excel, Photoshop, Chrome |
-   | Firmware | one device | BIOS/UEFI, router firmware |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নের সূত্র "manage its task and devices", মানে computer-এর নিজের কাজ ও device সামলানো।
+   - ধাপ ২: ধরুন Word থেকে print দিলেন। Word সরাসরি printer চালায় না, **operating system**-কে বলে। সে আবার printer-এর **driver** দিয়ে কাজটা করায়। (Driver হলো একটি device-এর সঙ্গে কথা বলার ছোট program।)
+   - ধাপ ৩: operating system আর driver দুটোই system software। তাই উত্তর (c)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Software সব program-এর সাধারণ নাম। প্রশ্নে একটি বিশেষ ভাগের নাম চাওয়া হয়েছে।
+   - (b) Application software user-এর কাজ করে, device সামলায় না।
+   - (d) Firmware একটি যন্ত্রের chip-এর ভেতরে স্থায়ীভাবে রাখা program। এটি পুরো দলের নাম নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | ধরন | উদাহরণ |
+   |---|---|
+   | System software | Windows, Linux, device driver, compiler, utility (যেমন disk cleanup) |
+   | Application software | MS Word, Excel, Photoshop, Chrome |
+   | Firmware | BIOS / UEFI, router-এর ভেতরের program |
+
+   - সবচেয়ে গুরুত্বপূর্ণ system software হলো operating system।
 
    </blockquote>
    </details>
@@ -3746,26 +4716,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Search Engine.** Baidu is a web search engine, and it is the most used search engine in China.
+   **সঠিক উত্তর: (a) Search Engine।** Baidu চীনের সবচেয়ে বেশি ব্যবহৃত search engine।
 
-   **Why it is right:** A *search engine* is a website that collects (indexes) pages from the web and shows a ranked list of results when you type a query. Baidu was founded by Robin Li and launched in 2000. Robin Li used his earlier link-ranking technology, called RankDex, to build it. Inside China, Google is mostly blocked, so Baidu holds the largest share of searches there (more than half).
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - (b) Baidu is not a book store; Amazon started as an online book store.
-   - (c) Baidu is not a payment service; Alipay and WeChat Pay are the big Chinese payment apps.
-   - (d) Baidu is not an operating system like Windows or Android.
+   **Search engine** হলো এমন website, যেখানে কিছু শব্দ লিখলে সে web থেকে মিল থাকা page খুঁজে সাজিয়ে দেখায়। আমরা যেমন কিছু জানতে Google-এ লিখি, চীনের মানুষ তেমন লেখেন Baidu-তে।
 
-   **Remember for the exam:**
+   **মনে রাখার সহজ উপায়**
 
-   | Search engine | Country / owner |
+   - Baidu-কে ভাবুন "চীনের Google"।
+   - Robin Li 1996 সালে **RankDex** নামে একটি search engine বানান। কোন page-এ কতগুলো website থেকে link এসেছে, তা গুনে এটি page সাজাত। এই অভিজ্ঞতা নিয়ে তিনি Eric Xu-কে সঙ্গে নিয়ে 2000 সালে Baidu শুরু করেন।
+   - কয়েক বছরের মধ্যেই এটি চীনের এক নম্বর search engine হয়ে যায়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Book store নয়। Online বইয়ের দোকান হিসেবে শুরু করেছিল Amazon।
+   - (c) Payment সেবা নয়। চীনের পরিচিত payment app হলো Alipay আর WeChat Pay।
+   - (d) "Operating" বলতে এখানে operating system বোঝানো হয়েছে, যেমন Windows বা Linux। Baidu তা নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Search engine | পরিচয় |
    |---|---|
-   | Google | USA (Alphabet) |
-   | Bing | USA (Microsoft) |
-   | Baidu | China |
-   | Yandex | Russia |
-   | Naver | South Korea |
-   | DuckDuckGo | USA, known for privacy |
-   | Archie (1990) | first internet search tool |
+   | Google | USA, পৃথিবীতে সবচেয়ে বেশি ব্যবহৃত, 1998 |
+   | Bing | Microsoft, 2009 |
+   | Baidu | চীন, 2000 |
+   | Yandex | রাশিয়া |
+   | Naver | দক্ষিণ কোরিয়া |
+   | Archie | প্রথম search engine, 1990 |
 
    </blockquote>
    </details>
@@ -3782,19 +4760,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Desk Top Publishing.** Desktop Publishing (DTP) means using page-layout software on a personal computer to arrange text, headlines, graphics and photos into finished pages.
+   **সঠিক উত্তর: (c) Desk Top Publishing।** লেখা, ছবি ও শিরোনাম সাজিয়ে একটি পুরো page তৈরি করার কাজকে Desktop Publishing বা DTP বলে।
 
-   **Why it is right:** Before DTP, magazines and posters were laid out by hand and set by expensive typesetting machines. With DTP, one person at a desk can place columns of text, add pictures, choose fonts and make a page ready for printing or for the web. The term "desktop publishing" was coined by Paul Brainerd, the founder of Aldus. Aldus PageMaker (1985), together with Apple's Macintosh and LaserWriter printer, made DTP popular.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - (a) and (d) "Deck Top" is not a real term; it is a distractor spelling.
-   - (b) "Desk Top Printing" only means printing; the question is about *laying out* a document, which is publishing.
+   একটি খবরের কাগজ হাতে নিন। বড় শিরোনাম, কয়েকটি column-এ লেখা, পাশে ছবি। কোনটি কোথায় বসবে, সেটা ঠিক করাকে বলে **layout**।
 
-   **Remember for the exam:**
-   - DTP software: Adobe InDesign (most popular today), QuarkXPress, Aldus/Adobe PageMaker, Scribus (free), Microsoft Publisher.
-   - First popular DTP program: Aldus PageMaker, 1985.
-   - A word processor (MS Word) is for writing text; DTP software is for page *layout*.
-   - Bangla DTP work in Bangladesh is commonly done with Bijoy keyboard plus InDesign/PageMaker/Illustrator.
+   - **Desk top:** টেবিলে বসে সাধারণ computer দিয়েই।
+   - **Publishing:** ছাপা বা প্রকাশের উপযোগী করে তৈরি করা।
+
+   আগে এ কাজে দামি typesetting যন্ত্র আর অনেক লোক লাগত। DTP আসার পর একজন মানুষ এক computer-এই page সাজাতে পারেন।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নের মূল শব্দ "**laying out** a document", মানে page সাজানো।
+   - ধাপ ২: "Deck Top" বলে কিছু নেই, তাই (a) ও (d) বাদ।
+   - ধাপ ৩: বাকি থাকে Printing আর Publishing। সাজানোর কাজ publishing-এর অংশ; printing হলো শেষে কাগজে ছাপা। তাই উত্তর (c)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Deck Top Printing: "Desk"-কে "Deck" লিখে বানানো ফাঁদ।
+   - (b) Desk Top Printing: শুধু ছাপা বোঝায়, সাজানো নয়।
+   - (d) Deck Top Publishing: এখানেও "Deck" ভুল।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - "Desktop publishing" কথাটি চালু করেন Aldus কোম্পানির Paul Brainerd।
+   - Aldus PageMaker (1985) DTP-কে জনপ্রিয় করে, সঙ্গে ছিল Apple Macintosh আর LaserWriter printer।
+   - DTP software: Adobe InDesign, QuarkXPress, PageMaker, Microsoft Publisher, Scribus (free)।
+   - MS Word একটি word processor: মূল কাজ লেখা। DTP software-এর মূল কাজ page সাজানো।
 
    </blockquote>
    </details>
@@ -3811,26 +4805,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) syntax error.** A compiler or interpreter can translate a statement only if it follows the grammar rules of the language. A statement that breaks these rules has a *syntax error*, and the translator cannot translate it.
+   **সঠিক উত্তর: (C) syntax error।** লেখার নিয়ম ভাঙা statement compiler বা interpreter বুঝতেই পারে না, তাই অনুবাদও করতে পারে না।
 
-   **Why it is right:** *Syntax* means the grammar of a programming language: where semicolons go, how brackets pair up, how keywords are spelled. The translator first checks this grammar. If a semicolon is missing or a keyword is misspelt, it stops and shows an error message instead of producing machine code. That is why syntax errors are also called *compile-time errors*.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - A) "Transcription error" is a typing or copying mistake in data entry, not a translator term.
-   - B) "Base errors" is not a standard error type in programming.
-   - D) A logical error does not stop translation. The program compiles and runs, but gives the wrong result (for example, using `+` where `-` was needed).
+   - **Compiler** ও **interpreter:** যে program আপনার লেখা code-কে computer-এর বোঝার মতো করে অনুবাদ করে। Compiler পুরোটা একসঙ্গে, interpreter এক এক করে।
+   - **Statement:** code-এর একটি পূর্ণ নির্দেশ, যেমন `x = 5;`।
+   - **Syntax:** ভাষাটি লেখার নিয়ম, যেমন কোথায় `;` বসবে, bracket কীভাবে জোড়া হবে।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Error | Found when | Example |
+   দুটি ভুল পাশাপাশি দেখুন। ধরুন আমরা দুটি সংখ্যার যোগফল চাই:
+
+   ```c
+   sum = a + b      /* ; নেই: syntax error, অনুবাদ থেমে যায় */
+   sum = a - b;     /* নিয়ম ঠিক, হিসাব ভুল: logical error */
+   ```
+
+   - ধাপ ১: প্রথম লাইনে নিয়ম ভাঙা। Compiler থেমে error দেখায়, machine code তৈরি হয় না।
+   - ধাপ ২: দ্বিতীয় লাইন অনুবাদ হয়, চলেও। শুধু ফল ভুল আসে, কারণ compiler জানে না আপনি যোগ চেয়েছিলেন।
+   - ধাপ ৩: প্রশ্নে অনুবাদ ঠিকমতো না হওয়ার কথা আছে, তাই উত্তর syntax error।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) transcription error হলো দেখে লিখতে গিয়ে ভুল, যেমন ফোন নম্বরের একটি অঙ্ক ভুল তোলা।
+   - (B) base errors নামে programming-এ কোনো পরিচিত ভুলের ধরন নেই।
+   - (D) logical error-এ অনুবাদ ঠিকই হয়, শুধু ফল ভুল আসে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | ভুল | কখন বোঝা যায় | উদাহরণ |
    |---|---|---|
-   | Syntax error | compile time | missing `;` |
-   | Semantic error | compile time | `a + b = c;` |
-   | Linker error | linking | `Main()` instead of `main()` |
-   | Run-time error | while running | divide by zero |
-   | Logical error | never by the tool; wrong output | wrong formula |
+   | Syntax error | অনুবাদের সময় | `;` বা bracket বাদ |
+   | Linker error | file জোড়ার সময় | `main()`-এর জায়গায় `Main()` |
+   | Run-time error | চলার সময় | 0 দিয়ে ভাগ |
+   | Logical error | ফল মিলিয়ে দেখলে | ভুল সূত্র |
 
-   - Debugging = finding and removing errors (bugs).
+   - Program-এর ভুলকে বলে **bug**, ভুল খুঁজে ঠিক করাকে বলে **debugging**।
+   - সবচেয়ে কঠিন ধরা logical error, কারণ কোনো error message আসে না।
 
    </blockquote>
    </details>
@@ -3847,24 +4859,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) none of these.** The software type designed for users who want to customize (change) the programs they use is **open-source software**, and that is not among the printed options.
+   **সঠিক উত্তর: (D) none of these।** নিজের মতো করে program বদলানোর সুযোগ দেয় open source software, আর সেটি অপশনে নেই।
 
-   **Why it is right:** This question comes from a well-known textbook MCQ: "This type of software is designed for users who want to customize the programs they use." The standard answer is *open-source software*. Open-source software comes with its *source code* (the human-readable program text), and its licence lets anyone read, change and share that code. So a user can really customize the program. In this exam's version, "open source" was not printed, so the correct choice is "none of these".
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - A) Freeware is free to use, but its source code is closed, so you cannot change the program.
-   - B) Shareware is free to try for a limited time or with limited features; its code is also closed.
-   - C) A macro is a recorded set of commands inside one program (for example, an Excel macro) that automates a repeated task. It is a feature of a program, not a type of software designed for customizing programs.
+   **Customize** মানে নিজের প্রয়োজনমতো বদলে নেওয়া। একটি program-কে সত্যিই বদলাতে হলে তার **source code** লাগে, মানে programmer-এর লেখা আসল code।
 
-   **Remember for the exam:**
+   কেক কিনলে খেতে পারেন, কিন্তু রেসিপি না পেলে স্বাদ বদলাতে পারেন না। Source code হলো সেই রেসিপি। যে software-এর সঙ্গে source code দেওয়া থাকে এবং সেটি বদলানোর অনুমতিও থাকে, তাকে বলে **open source software**।
 
-   | Type | Cost | Source code open? |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: এটি বইয়ের একটি পরিচিত MCQ। মূল প্রশ্নে অপশন ছিল freeware, open source software, shareware ও macros, আর উত্তর open source software।
+   - ধাপ ২: এই পরীক্ষায় "open source" অপশনটি রাখা হয়নি। বাকি তিনটির কোনোটি মেলে না।
+   - ধাপ ৩: তাই উত্তর "none of these"।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) freeware বিনা পয়সায় ব্যবহার করা যায়, কিন্তু সাধারণত source code দেওয়া হয় না। Free মানেই বদলানো যায়, তা নয়।
+   - (B) shareware কিছুদিন বা কিছু সুবিধা free, পরে কিনতে হয়। Source code থাকে না।
+   - (C) macros হলো একটি program-এর ভেতরে জমা রাখা কিছু নির্দেশ, যেমন Excel-এ একই কাজ বারবার এক click-এ করা। এটি software-এর কোনো ধরন নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | ধরন | দাম | Source code পাওয়া ও বদলানো যায়? |
    |---|---|---|
-   | Freeware | free | no |
-   | Shareware | free trial, then pay | no |
-   | Open-source | usually free | yes, can be modified |
-   | Proprietary / commercial | paid | no |
-   | Public domain | free, no copyright | often yes |
+   | Open source | সাধারণত free | হ্যাঁ |
+   | Freeware | free | না |
+   | Shareware | আগে try, পরে কেনা | না |
+   | Proprietary | সাধারণত কিনতে হয় | না |
+
+   - Open source-এর উদাহরণ: Linux, Firefox, LibreOffice।
 
    </blockquote>
    </details>
@@ -3881,19 +4905,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) closure.** A game engine needs rendering, audio and physics, but "closure" is a programming-language idea, not a part of a game engine.
+   **সঠিক উত্তর: (D) closure।** Closure programming language-এর একটি ধারণা; game engine-এর কোনো অংশ নয়।
 
-   **Why it is right:** A *game engine* is a ready-made software framework that game developers build games on, so they do not have to write everything from scratch. Its main subsystems are: the *rendering* engine (draws 2D/3D graphics on screen), the *physics* engine (makes objects fall, bounce and collide realistically), the *audio* system (plays sound and music), plus scripting, animation, AI, networking and memory management. A *closure*, on the other hand, is a function that remembers the variables of the place where it was created (common in JavaScript and Python). It belongs to language design, not to game engines.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - A) Rendering is the core of every engine; without it nothing appears on screen.
-   - B) Audio is a standard engine subsystem for sound effects and music.
-   - C) Physics is a standard subsystem for gravity, collisions and motion.
+   প্রতিটি game-এ কিছু কাজ একই রকম: ছবি আঁকা, শব্দ বাজানো, বস্তু পড়ে যাওয়া বা ধাক্কা খাওয়া। এগুলো প্রতিবার নতুন করে না লিখে তৈরি অবস্থায় যে software-এ পাওয়া যায়, তাকে বলে **game engine**। Developer শুধু গল্প, চরিত্র আর নিয়ম যোগ করেন।
 
-   **Remember for the exam:**
-   - Popular game engines: Unity (C#), Unreal Engine (C++), Godot (open source), CryEngine, GameMaker.
-   - Physics engines: Havok, PhysX, Box2D.
-   - Game engines can target many platforms: PC, consoles, mobile and the web (HTML5/WebGL, earlier Adobe Flash).
+   ধরুন football game-এ আপনি বলে লাথি মারলেন:
+
+   | যা ঘটল | Engine-এর কোন অংশ করল |
+   |---|---|
+   | বল আর মাঠ পর্দায় দেখা গেল | **rendering** |
+   | বল বাঁকা পথে উড়ে মাটিতে পড়ে লাফাল | **physics** |
+   | লাথির শব্দ শোনা গেল | **audio** |
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: উপরের তিনটিই game engine-এর মূল অংশ।
+   - ধাপ ২: **Closure** হলো এমন একটি function, যে তার জন্মের জায়গার variable-গুলো মনে রাখে। JavaScript-এ এটি খুব দেখা যায়। Code লেখার একটি কৌশল মাত্র।
+   - ধাপ ৩: Closure ছাড়াও game engine বানানো যায়, তাই এটিই "not required"।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) rendering ছাড়া পর্দায় কিছুই দেখা যাবে না।
+   - (B) audio game-এর শব্দ ও music চালায়।
+   - (C) physics মাধ্যাকর্ষণ, ধাক্কা আর নড়াচড়ার হিসাব করে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Game engine-এর অংশ: rendering, physics, audio, scripting, animation, AI, networking, memory management।
+   - পরিচিত engine: Unity, Unreal Engine (Epic Games), Godot (open source), CryEngine।
+   - Havok একটি পরিচিত physics engine।
+   - Unity-তে code লেখা হয় C# দিয়ে, Unreal-এ C++ দিয়ে।
 
    </blockquote>
    </details>
@@ -3910,19 +4953,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) List of commands.** Source code is the human-readable text listing of commands (instructions) that a programmer writes; a compiler or assembler later turns it into an executable program.
+   **সঠিক উত্তর: (B) List of commands।** Source code হলো programmer-এর হাতে লেখা নির্দেশের তালিকা, যেটি পরে অনুবাদ হয়ে চালানোর মতো program হয়।
 
-   **Why it is right:** When a programmer writes `printf("Hello");` in C, that text file is the *source code*. It is a list of commands written in a programming language, so people can read and edit it. The computer cannot run it directly. A *translator* (compiler, interpreter or assembler) converts it into *object code* or *machine code*, which the CPU can run. Textbook MCQs define source code as "a text listing of commands to be compiled or assembled into an executable computer program", which matches option B.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - A) "Program" is loosely true, but the finished, runnable program is the executable; source code is the listing that produces it. The standard definition uses "list of commands".
-   - C) Source code is not a "source of variables"; variables are only one thing written inside it.
-   - D) An algorithm is the step-by-step logic of a solution, written in any form (plain English, flowchart). Source code is that logic written in a specific programming language.
+   এই ছোট C code-টি দেখুন:
 
-   **Remember for the exam:**
-   - Source code -> (compiler/assembler) -> object code -> (linker) -> executable file.
-   - Object code / machine code is binary and is what the CPU runs.
-   - Open-source software makes its source code public; closed-source (proprietary) software hides it.
+   ```c
+   int main() {
+       int a = 5;
+       printf("%d", a);
+       return 0;
+   }
+   ```
+
+   এটি সাধারণ লেখা (text), মানুষ পড়তে ও বদলাতে পারে। ভেতরে আছে পরপর কয়েকটি নির্দেশ: একটি মান রাখো, সেটি দেখাও, শেষ করো। এই লেখাটাই **source code**। CPU এটি সরাসরি বোঝে না; **compiler** অনুবাদ করলে তবেই চলে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: বইয়ের MCQ-তে source code-এর সংজ্ঞা মোটামুটি এ রকম: commands-এর একটি লিখিত তালিকা, যা compile বা assemble করে চালানোর মতো program বানানো হয়।
+   - ধাপ ২: অপশনের "List of commands" এই সংজ্ঞার সঙ্গে সরাসরি মেলে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Program: এটি কাছাকাছি, কারণ কথায় কথায় source code-কেও আমরা program বলি। কিন্তু সংজ্ঞা অনুযায়ী program হলো শেষের চালানোর মতো জিনিসটি, আর source code তার কাঁচা লেখা রূপ। এই প্রশ্নে দ্বিধা হলে সংজ্ঞার শব্দটি ধরুন।
+   - (C) Source of variables: উপরের code-এ `a` একটি variable, কিন্তু সেটি code-এর ছোট একটি অংশ মাত্র। "Source" শব্দটি দিয়ে ফাঁদ বানানো।
+   - (D) Algorithm হলো সমাধানের ধাপ, যা বাংলাতেও লেখা যায়। Programming language-এ লিখলে তবে তা source code।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - পথটি: source code, compiler, **object code** (machine language), linker, executable file।
+   - Source code মানুষ পড়ে, object code CPU-র জন্য।
+   - Open source software-এ source code সবার জন্য খোলা থাকে।
+   - C-এর source file `.c`, Java-র `.java`, Python-এর `.py`।
 
    </blockquote>
    </details>
@@ -3939,19 +5002,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Hex Editor.** A hex editor is a tool for viewing and editing the raw bytes of a file. It is not used to build or run games, so it is not a gaming engine.
+   **সঠিক উত্তর: (A) Hex Editor।** Hex editor দিয়ে file-এর ভেতরের কাঁচা byte দেখা ও বদলানো হয়, game বানানো হয় না।
 
-   **Why it is right:** A *hex editor* shows a file as hexadecimal numbers (base 16, like `4D 5A 90 00`), one byte at a time. People use it to repair damaged files, patch executable programs or study file formats. It has no rendering, physics or audio system. A *gaming engine* (game engine), on the other hand, is a platform with these built-in parts so developers can make games quickly.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - B) Unity is one of the most popular game engines; games are written in C# on it.
-   - C) HTML5 (with the Canvas element and WebGL) is used to make browser games, and many engines (Phaser, Construct) export HTML5 games, so the exam treats it as a gaming platform.
-   - D) Adobe Flash was used for thousands of web games (with ActionScript) until it was retired at the end of 2020.
+   **Gaming engine** বা game engine হলো game বানানোর তৈরি ভিত্তি। ছবি আঁকা, শব্দ, নড়াচড়া এসব এতে আগে থেকেই থাকে।
 
-   **Remember for the exam:**
-   - Game engines: Unity, Unreal Engine, Godot, CryEngine, GameMaker, Phaser (HTML5).
-   - Hex editor examples: HxD, Hex Workshop, `xxd` (command-line).
-   - Hexadecimal uses 16 symbols: 0-9 and A-F; one byte = two hex digits.
+   **Hex editor** বুঝতে মনে রাখুন, computer-এর সব file আসলে byte-এর সারি। Hex editor প্রতিটি byte-কে দুই অঙ্কের hexadecimal সংখ্যায় দেখায়। যেমন একটি file-এ "Hi" লেখা থাকলে দেখাবে:
+
+   | অক্ষর | H | i |
+   |---|---|---|
+   | Hex মান | `48` | `69` |
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: "All ... **except**" মানে দলছুটটি খুঁজতে হবে।
+   - ধাপ ২: Unity, HTML 5 আর Adobe Flash দিয়ে game তৈরি হয়েছে এবং চলেছে।
+   - ধাপ ৩: Hex editor-এ ছবি, শব্দ বা নড়াচড়ার কোনো ব্যবস্থাই নেই। এর কাজ নষ্ট file ঠিক করা বা program-এর কয়েকটি byte বদলানো। তাই উত্তর (A)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) Unity খুব জনপ্রিয় game engine।
+   - (C) HTML 5 দিয়ে browser-এ চলা game বানানো যায়। কড়া হিসাবে এটি নিজে engine নয়, web-এর একটি প্রযুক্তি। তবে প্রশ্নকর্তা game বানানোর platform হিসেবে ধরেছেন।
+   - (D) Adobe Flash দিয়ে একসময় web-এর অসংখ্য ছোট game বানানো হতো। এটিও মূলত platform। 2020 সালের শেষে Adobe এর support বন্ধ করে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Game engine: Unity, Unreal Engine, Godot, CryEngine।
+   - Phaser একটি JavaScript framework, HTML5 game বানাতে লাগে।
+   - Hexadecimal-এ 16টি চিহ্ন: 0 থেকে 9, আর A থেকে F।
+   - 1 hex অঙ্ক = 4 bit, তাই 1 byte = 2 hex অঙ্ক।
 
    </blockquote>
    </details>
@@ -3968,24 +5048,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) Portal.** Web search engines are classified as computer-created (crawler-based), human-organized (directories) and hybrid. A portal is a kind of website, not a type of search engine.
+   **সঠিক উত্তর: (D) Portal।** Portal এক ধরনের website, যেখানে অনেক সেবা একসঙ্গে থাকে; এটি search engine-এর কোনো ধরন নয়।
 
-   **Why it is right:** Search engines are grouped by *who builds the index* (the big list of pages the engine searches):
-   - **Computer-created / crawler-based:** a program called a *crawler* or *spider* visits pages automatically and indexes them. Example: Google.
-   - **Human-organized / directory:** people review websites and place them into categories by hand. Example: early Yahoo! Directory, DMOZ.
-   - **Hybrid:** uses both crawler results and human-edited listings. Example: Yahoo after it added crawler search, MSN Search.
+   **আগে বেসিকটা বুঝি**
 
-   A *web portal* is a single website that gathers many services in one place: news, email, weather, shopping and a search box (for example, Yahoo!, MSN, AOL). Many old portals *contained* a search engine, but "portal" is not a way of classifying search engines.
+   Search engine-এর কাছে web page-এর একটি বিশাল তালিকা থাকে। আপনি কিছু খুঁজলে সে ওই তালিকা থেকে উত্তর দেয়। প্রশ্ন হলো, **তালিকাটি কে বানায়?** এটা দিয়েই search engine-এর ধরন ঠিক হয়:
 
-   **Why the other options are wrong:**
-   - A) Computer-created is a real type (crawler-based).
-   - B) Human-organized is a real type (directory).
-   - C) Hybrid is a real type (mix of both).
+   | ধরন | তালিকা কে বানায় | উদাহরণ |
+   |---|---|---|
+   | Computer-created (crawler-based) | crawler নামের program, নিজে নিজে | Google |
+   | Human-organized (directory) | মানুষ, হাতে বিভাগ করে | শুরুর দিকের Yahoo Directory |
+   | Hybrid | দুজনেই, মিলিয়ে | crawler-এর ফল ও মানুষের বাছাই একসঙ্গে |
 
-   **Remember for the exam:**
-   - Parts of a crawler search engine: crawler/spider -> indexer -> search (query) processor.
-   - First internet search tool: Archie (1990, Alan Emtage); it searched FTP file names.
-   - Meta-search engine: sends your query to several engines and merges the results (e.g. Dogpile).
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: A, B, C তিনটিই উত্তর দেয় "তালিকা কে বানায়" প্রশ্নের। এরা এক দলের।
+   - ধাপ ২: **Web portal** হলো একটি প্রবেশদ্বার: এক website-এই news, email, আবহাওয়া ইত্যাদি। যেমন Yahoo, বা কোনো দেশের সরকারি সেবার portal।
+   - ধাপ ৩: Portal-এর ভেতরে search box থাকতে পারে, কিন্তু তাতে portal শব্দটি search engine-এর ধরন হয়ে যায় না। তাই উত্তর (D)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Computer-created একটি আসল ধরন; এখনকার বড় search engine-গুলো মূলত এভাবেই চলে।
+   - (B) Human-organized-ও আসল ধরন, তবে এখন প্রায় ইতিহাস।
+   - (C) Hybrid এই দুটির মিশ্রণ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Crawler-এর অন্য নাম **spider** বা bot।
+   - Search engine-এর ধাপ: crawling, indexing, তারপর ফল সাজিয়ে দেখানো (ranking)।
+   - Hybrid = crawler + মানুষ।
+   - যে search engine অন্য কয়েকটি search engine-এর ফল এনে একসঙ্গে দেখায়, তাকে বলে **metasearch engine**।
 
    </blockquote>
    </details>
@@ -4002,26 +5094,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Machine language.** Machine language, made only of binary 0s and 1s, is the only language that a digital computer's processor understands and runs directly.
+   **সঠিক উত্তর: (C) Machine language।** 0 আর 1 দিয়ে লেখা machine language ছাড়া অন্য কোনো ভাষা digital computer সরাসরি বোঝে না।
 
-   **Why it is right:** A digital computer works with electrical signals that are either on (1) or off (0). So every instruction must finally be a pattern of bits, such as `10110000 01100001`. This binary code is called *machine language* or *machine code*. It needs no translator. Every other language must first be converted into machine language:
-   - Assembly language is converted by an *assembler*.
-   - High-level languages (C, Java, Python) are converted by a *compiler* or an *interpreter*.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - A) Assembly language uses short words called *mnemonics* (ADD, MOV); the CPU cannot read these until an assembler converts them.
-   - B) High-level language uses English-like words; it needs a compiler or interpreter first.
-   - D) Wrong, because machine language is the correct answer.
+   Digital computer কাজ করে বিদ্যুতের দুটি অবস্থা দিয়ে: আছে (1) আর নেই (0)। তাই CPU-র কাছে প্রতিটি নির্দেশ হতে হয় 0 আর 1-এর একটি সাজ।
 
-   **Remember for the exam:**
+   "AL নামের register-এ 61h রাখো", এই একটি নির্দেশ দুই ভাষায় দেখুন। (**Register** হলো CPU-র ভেতরের ছোট্ট রাখার জায়গা।)
 
-   | Level | Generation | Needs translator? | Machine dependent? |
+   | ভাষা | লেখা | কে পড়তে পারে |
+   |---|---|---|
+   | Assembly language | `MOV AL, 61h` | মানুষ |
+   | Machine language | `10110000 01100001` | CPU |
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: `MOV` শব্দটি CPU চেনে না। **Assembler** নামের program এটিকে নিচের সারির 0-1 বানায়।
+   - ধাপ ২: C বা Java-র মতো high-level language-কেও compiler বা interpreter আগে অনুবাদ করে।
+   - ধাপ ৩: সব পথ শেষ হয় machine language-এ, তাই computer-এর বোঝা একমাত্র ভাষা এটিই।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Assembly language machine language-এর সবচেয়ে কাছের, তবু assembler লাগে।
+   - (B) High level language মানুষের সুবিধার জন্য; compiler বা interpreter ছাড়া চলে না।
+   - (D) None of the above হবে না, কারণ সঠিক উত্তর তালিকাতেই আছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | ভাষা | Generation | অনুবাদ লাগে? | অন্য ধরনের CPU-তে চলে? |
    |---|---|---|---|
-   | Machine language | 1GL | no | yes |
-   | Assembly language | 2GL | yes, assembler | yes |
-   | High-level language | 3GL | yes, compiler / interpreter | no (portable) |
+   | Machine | 1GL | না | না |
+   | Assembly | 2GL | হ্যাঁ, assembler | না |
+   | High-level | 3GL | হ্যাঁ, compiler / interpreter | হ্যাঁ, আবার অনুবাদ করলে |
 
-   - Machine language runs fastest but is the hardest for humans to write and debug.
+   - Machine ও assembly language-কে একসঙ্গে **low-level language** বলে।
+   - Assembly-র `MOV`, `ADD`-এর মতো ছোট শব্দকে বলে **mnemonic**।
 
    </blockquote>
    </details>
@@ -4038,24 +5145,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) MPEG2.** MPEG-2 is the video compression standard used for over-the-air HDTV broadcasting (the ATSC system) and also for DVD video.
+   **সঠিক উত্তর: (C) MPEG2।** HDTV সম্প্রচারের জন্য video ছোট করতে যে standard বেছে নেওয়া হয়েছিল, সেটি MPEG-2।
 
-   **Why it is right:** *MPEG* (Moving Picture Experts Group) makes standards for compressing video and audio. *Compression* means removing repeated or less-visible information so a video needs fewer bits. MPEG-2 (published in the mid-1990s) was designed for broadcast-quality TV. With some enhancements it supports high-definition formats like 720p and 1080i. The American ATSC digital TV standard uses MPEG-2 video as its standard format, and the European DVB and Japanese ISDB systems also use MPEG-2 for HDTV. That is why textbooks say "MPEG-2 is used for HDTV".
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - A) AVI (Audio Video Interleave) is Microsoft's container file format for PCs, not the HDTV broadcast standard.
-   - B) "BJMPEGI" is not a real format.
-   - D) MPEG-4 (and H.264/AVC inside it) is used for internet streaming, mobile video and newer HD services such as Blu-ray, but the classic HDTV broadcast answer is MPEG-2.
+   - **HDTV** = High Definition Television, মানে বেশি স্পষ্ট ছবির TV, যেমন 1280 × 720 বা 1920 × 1080 pixel।
+   - **Compression:** HD video-তে প্রতি সেকেন্ডে অনেকগুলো বড় ছবি থাকে। সরাসরি পাঠালে বিশাল data হয়। তাই একই রকম অংশ বারবার না পাঠিয়ে video ছোট করা হয়।
+   - **MPEG** = Moving Picture Experts Group। এই দলটি video ও audio ছোট করার নিয়ম (standard) বানায়।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Standard | Main use |
+   - ধাপ ১: MPEG-1 বানানো হয়েছিল CD-র কম গতির জন্য, তাই TV-র ভালো মানের ছবিতে চলে না।
+   - ধাপ ২: MPEG-2 (1996) বানানো হলো TV সম্প্রচারের মানের জন্য, এতে HD ছবিও চলে।
+   - ধাপ ৩: USA-র digital TV standard ATSC, ইউরোপের DVB আর জাপানের ISDB সবাই MPEG-2 নেয়। তাই বইয়ের উত্তর MPEG-2।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) AVI হলো Microsoft-এর একটি container (1992), মানে audio আর video একসঙ্গে রাখার বাক্স। TV সম্প্রচারের standard নয়।
+   - (B) BJMPEGI নামে কোনো format নেই।
+   - (D) MPEG4 আরও নতুন, আরও ছোট করতে পারে। এর H.264 অংশ Blu-ray, internet video আর কিছু নতুন HD সম্প্রচারেও চলে। তবু HDTV-র প্রথম ও প্রচলিত উত্তর MPEG-2।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Standard | মূল ব্যবহার |
    |---|---|
-   | MPEG-1 | Video CD (VCD), MP3 audio (MPEG-1 Layer 3) |
-   | MPEG-2 | DVD, digital TV, HDTV broadcast |
-   | MPEG-4 / H.264 | streaming, mobile, Blu-ray |
-   | MPEG-7 | describing multimedia content (metadata) |
-   | MPEG-21 | multimedia framework / rights |
+   | MPEG-1 | Video CD, MP3 audio |
+   | MPEG-2 | DVD, digital TV, HDTV |
+   | MPEG-4 | internet video, Blu-ray (H.264) |
+   | MPEG-7 | multimedia-র বর্ণনা লেখা |
+   | MPEG-21 | multimedia framework |
+
+   - MPEG-3 বানানো হচ্ছিল HDTV-র জন্যই, কিন্তু MPEG-2 দিয়েই কাজ হওয়ায় বাদ যায়।
+   - MP3 মানে MPEG-3 **নয়**; এটি MPEG-1 Audio Layer III।
 
    </blockquote>
    </details>
@@ -4072,22 +5193,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Redhat Linux.** Red Hat Linux is an operating system, which is system software. Adobe Illustrator, MS Office and Open Office are application software.
+   **সঠিক উত্তর: (c) Redhat Linux।** Red Hat Linux একটি operating system, আর operating system হলো system software, application software নয়।
 
-   **Why it is right:** *Application software* is a program that does a specific job for the user, such as drawing, typing or making a spreadsheet. *System software* runs the computer itself. Red Hat Linux was a popular Linux distribution (a complete operating system built around the Linux kernel) first released in 1995. Its line continues today as Red Hat Enterprise Linux (RHEL) and the community version Fedora. Because it is an operating system, it is system software, not application software.
+   **আগে বেসিকটা বুঝি**
 
-   ![Classification of software into system software and application software with examples](images/computer-fundamental-classification-of-software.webp)
-   *Figure: System software vs application software. Source: GeeksforGeeks.*
+   Software চেনার সহজ প্রশ্ন: **এটি কার কাজ করে?**
 
-   **Why the other options are wrong:**
-   - (a) Adobe Illustrator is a vector graphics drawing application.
-   - (b) MS Office is an office suite (Word, Excel, PowerPoint), an application package.
-   - (d) OpenOffice is a free office suite, also an application package.
+   - আপনার কোনো নির্দিষ্ট কাজ (লেখা, আঁকা, হিসাব) করলে **application software**।
+   - Computer-কেই চালালে ও অন্য program চলার জায়গা দিলে **system software**।
 
-   **Remember for the exam:**
-   - Linux distributions (all system software): Red Hat/RHEL, Fedora, Ubuntu, Debian, CentOS, Linux Mint, Kali.
-   - Office suites (application software): MS Office, OpenOffice, LibreOffice, WPS Office.
-   - Linux kernel was created by Linus Torvalds in 1991.
+   **Linux** একটি operating system। এর মূল অংশ (kernel) নিয়ে বিভিন্ন প্রতিষ্ঠান দরকারি program যোগ করে নিজেদের সাজানো সংস্করণ ছাড়ে। এগুলোকে বলে **Linux distribution**। Red Hat Linux এমনই একটি।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   | নাম | কী কাজে লাগে | ধরন |
+   |---|---|---|
+   | Adobe Illustrator | আঁকা, logo বানানো | application |
+   | MS Office | লেখা, হিসাব, slide | application |
+   | Redhat Linux | পুরো computer চালানো | **system** |
+   | Open Office | লেখা, হিসাব, slide | application |
+
+   তিনটির কাজ আপনার লেখা, আঁকা বা হিসাবের সঙ্গে জড়িত। শুধু একটি আলাদা: সেটি না থাকলে বাকিগুলো চলার জায়গাই পেত না। প্রশ্নে "**not** Application software" চাওয়া হয়েছে, তাই উত্তর (c)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Adobe Illustrator ছবি আঁকার (vector graphics) software।
+   - (b) MS Office হলো Word, Excel, PowerPoint ইত্যাদির package।
+   - (d) Open Office হলো MS Office-এর মতোই একটি free package। নামে "Open" দেখে operating system ভাববেন না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Linux distribution: Red Hat, Fedora, Ubuntu, Debian, CentOS, Linux Mint, Kali।
+   - Red Hat Linux প্রথম আসে 1995 সালে। 2003 সালে এটি বন্ধ করে কোম্পানির জন্য Red Hat Enterprise Linux (RHEL) আর সাধারণের জন্য Fedora রাখা হয়।
+   - Office package: MS Office, OpenOffice, LibreOffice। সব application software।
+   - Linux kernel বানান Linus Torvalds, 1991 সালে।
 
    </blockquote>
    </details>
@@ -4104,19 +5243,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Red hat Linux.** Red Hat Linux is an operating system (system software), while Bing, MS Office and Adobe products are programs or services used by end users.
+   **সঠিক উত্তর: (B) Red hat Linux।** এটি একটি operating system, মানে system software; বাকিগুলো user-এর কাজে লাগে।
 
-   **Why it is right:** System software controls the computer's hardware and gives a platform for other programs. An operating system is the main system software. Red Hat Linux is a Linux distribution, that is, a complete operating system, so it is not application software. The other three serve the user directly: MS Office for documents, Adobe products (Photoshop, Acrobat, Illustrator) for graphics and PDFs, and Bing for web search.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - A) Bing is Microsoft's web search engine. It is a web application that a user opens in a browser, so for this question it sits on the user side, not the system side. (Strictly it is an online service rather than installed software, which makes this option a weak distractor, but it is clearly not system software.)
-   - C) MS Office is an application package (office suite).
-   - D) Adobe makes application software such as Photoshop, Illustrator and Acrobat Reader.
+   - **System software** computer-কে চালায়। সবচেয়ে বড় উদাহরণ operating system: Windows, Linux, macOS।
+   - **Application software** দিয়ে আপনি নিজের কাজ করেন: লেখা, আঁকা, খোঁজা, গান শোনা।
 
-   **Remember for the exam:**
-   - System software: operating systems (Windows, Linux, macOS, Android), device drivers, utilities, compilers/interpreters, firmware.
-   - Application software: word processors, spreadsheets, browsers, media players, graphics tools, games.
-   - Search engines: Google, Bing (Microsoft), Yahoo, Baidu (China), Yandex (Russia).
+   একটি সহজ পরীক্ষা: জিনিসটি ছাড়া কি computer চালু হয়ে কাজ করতে পারবে? MS Office না থাকলেও computer চলে। Operating system না থাকলে চলে না।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: MS office আর Adobe-র software না থাকলেও computer ঠিক চলবে। দুটোই application।
+   - ধাপ ২: Bing হলো Microsoft-এর search engine, browser দিয়ে খুলে ব্যবহার করেন। এটি install করা software নয়, একটি web সেবা। তবু এটি user-এর কাজ করে, computer চালায় না।
+   - ধাপ ৩: Red hat Linux পুরো computer চালায়। নিশ্চিতভাবে system software এটিই, তাই উত্তর (B)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Bing নিয়ে দ্বিধা হতে পারে, কারণ এটি আসলে website। কিন্তু system software-এর পরিষ্কার উদাহরণ সামনে থাকলে সেটিই বাছবেন।
+   - (C) MS office লেখা, হিসাব আর slide বানানোর package।
+   - (D) Adobe একটি কোম্পানির নাম; এখানে তাদের Photoshop, Illustrator, Acrobat Reader-এর মতো software বোঝানো হয়েছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - System software: operating system, device driver, compiler, utility, firmware।
+   - Application software: word processor, spreadsheet, browser, media player, game।
+   - Red Hat, Ubuntu, Fedora, Debian নাম দেখলেই ভাববেন Linux, অর্থাৎ operating system।
+   - Bing, Google, Yahoo, Baidu নাম দেখলে ভাববেন search engine।
 
    </blockquote>
    </details>
@@ -4133,24 +5286,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) Oracle.** Oracle Database is a database management system (DBMS), not an operating system. DOS, Linux and Windows are all operating systems.
+   **সঠিক উত্তর: (D) Oracle।** Oracle হলো data জমা রাখা ও খোঁজার software (DBMS), operating system নয়।
 
-   **Why it is right:** An *operating system* (OS) manages the computer's hardware (CPU, memory, disks) and lets other programs run. A *database management system* (DBMS) is a program that stores, organizes and retrieves data in tables, using the query language SQL. Oracle Database was first released in 1979 by the company now called Oracle Corporation. It runs *on top of* an operating system such as Linux or Windows, so it is not an OS itself.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - A) DOS (Disk Operating System, e.g. MS-DOS) is a command-line operating system.
-   - B) Linux is an open-source operating system kernel used by many distributions.
-   - C) Windows is Microsoft's graphical operating system.
+   - **Operating system (OS)** computer-এর CPU, memory ও disk সামলায়, আর অন্য program চালায়।
+   - **DBMS** (Database Management System) অনেক data table আকারে সাজিয়ে রাখে, দরকারমতো খুঁজে দেয়। যেমন bank-এর সব গ্রাহকের হিসাব।
 
-   **Remember for the exam:**
+   DBMS নিজে একা চলতে পারে না। একটি OS-এর উপরে বসে চলে, যেমন Linux বা Windows-এর উপরে Oracle।
 
-   | Category | Examples |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: DOS, LINUX আর Windows তিনটিই computer চালু করার পর পুরো যন্ত্র সামলায়। তিনটিই OS।
+   - ধাপ ২: Oracle Database install করতে আগে একটি OS লাগে। অর্থাৎ এটি নিজে OS নয়।
+   - ধাপ ৩: প্রশ্নে "**not** operating system" চাওয়া হয়েছে, তাই উত্তর Oracle।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) DOS = Disk Operating System। নামেই operating system আছে। এতে mouse নয়, command লিখে কাজ করতে হতো।
+   - (B) LINUX open source operating system।
+   - (C) Windows হলো Microsoft-এর operating system, যেখানে জানালা আর ছবি (GUI) দিয়ে কাজ হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | ধরন | উদাহরণ |
    |---|---|
-   | Operating systems | DOS, Windows, Linux, macOS, UNIX, Android, iOS, Solaris |
-   | DBMS / RDBMS | Oracle, MySQL, SQL Server, PostgreSQL, DB2, MS Access |
-   | Office software | MS Office, LibreOffice |
+   | Operating system | DOS, Windows, Linux, UNIX, macOS, Android, iOS |
+   | DBMS | Oracle, MySQL, SQL Server, PostgreSQL, DB2, MS Access |
 
-   - Oracle Corporation also owns Java (from Sun Microsystems, 2010) and MySQL.
+   - Oracle-এর প্রথম বিক্রি হওয়া version আসে 1979 সালে। এটি SQL ব্যবহার করা প্রথম বাণিজ্যিক relational database।
+   - সেই version-এর নাম দেওয়া হয়েছিল Version 2; Version 1 বাজারে ছাড়া হয়নি।
+   - Oracle একই সঙ্গে কোম্পানির নামও।
 
    </blockquote>
    </details>
@@ -4167,19 +5333,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) HTML.** HTML (HyperText Markup Language) is the standard language for building web pages; it defines the structure and content that a browser shows.
+   **সঠিক উত্তর: (A) HTML।** Website-এর প্রতিটি page যে ভাষায় সাজানো থাকে, সেটিই HTML।
 
-   **Why it is right:** Every web page is an HTML document. HTML uses *tags* such as `<h1>` for a heading, `<p>` for a paragraph, `<a>` for a link and `<img>` for a picture. The browser reads these tags and draws the page. HTML is a *markup* language (it marks up text), not a programming language. It was created by Tim Berners-Lee for the World Wide Web. To build a full website it is used with CSS (for style) and JavaScript (for behaviour).
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - B) COBOL is an old business-oriented language for mainframe data processing, not for web pages.
-   - C) Python can run the server side of a website (with frameworks like Django or Flask), but the pages the browser displays are still HTML. The language specifically for building web pages is HTML.
-   - D) FORTRAN is a scientific and numeric computing language.
+   **HTML** = HyperText Markup Language।
 
-   **Remember for the exam:**
-   - Front end (runs in the browser): HTML (structure), CSS (style), JavaScript (behaviour).
-   - Back end (runs on the server): PHP, Python, Java, Node.js, Ruby, C#.
-   - Latest HTML version: HTML5. HTML files use `.html` or `.htm`.
+   - **HyperText:** এমন লেখা, যাতে link থাকে; click করলে অন্য page-এ যায়।
+   - **Markup:** লেখার গায়ে চিহ্ন দিয়ে বলে দেওয়া কোনটি কী। এই চিহ্নকে বলে **tag**।
+
+   ```html
+   <h1>আমার website</h1>
+   <p>এটি একটি paragraph।</p>
+   <a href="about.html">আমার সম্পর্কে</a>
+   ```
+
+   এখানে `h1` মানে বড় শিরোনাম, `p` মানে paragraph, `a` মানে link। Browser এই tag পড়ে page সাজিয়ে দেখায়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: সব website-এর page শেষ পর্যন্ত HTML হয়েই browser-এ আসে।
+   - ধাপ ২: অপশনের মধ্যে শুধু HTML-ই বিশেষভাবে web page বানানোর জন্য তৈরি। তাই উত্তর (A)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) COBOL ব্যবসা ও অফিসের data processing-এর পুরোনো ভাষা।
+   - (C) Python দিয়ে website-এর পেছনের কাজ (server side) করা যায়, যেমন Django দিয়ে। তবু browser-এ যা পাঠায় তা HTML-ই। তাই সবচেয়ে ঠিক উত্তর HTML।
+   - (D) FORTRAN বিজ্ঞান ও গণিতের হিসাবের ভাষা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | ভাষা | Website-এ কাজ | বাড়ির সঙ্গে তুলনা |
+   |---|---|---|
+   | HTML | গঠন | দেয়াল, দরজা |
+   | CSS | সাজসজ্জা | রং |
+   | JavaScript | নড়াচড়া, সাড়া দেওয়া | বিদ্যুতের switch |
+
+   - HTML **markup language**, programming language নয়।
+   - বানিয়েছেন Tim Berners-Lee, CERN-এ।
+   - File-এর নাম শেষ হয় `.html` বা `.htm` দিয়ে।
+   - HTML5 চূড়ান্ত হয় 2014 সালে। এখন WHATWG-এর "HTML Living Standard" নিয়মিত হালনাগাদ হয়।
 
    </blockquote>
    </details>
@@ -4196,25 +5389,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Machine language, assembly language and high-level language.** Computer languages are grouped into these three main types by how close they are to the hardware.
+   **সঠিক উত্তর: (A) Machine Language, assemble language and high-level language।** ভাষা CPU-র কত কাছে আর মানুষের কত কাছে, তা দেখে computer language-কে এই তিন ভাগ করা হয়।
 
-   **Why it is right:** The basic classification of computer languages is by *level*:
-   - **Machine language** (first generation, 1GL): pure binary 0s and 1s. The CPU runs it directly.
-   - **Assembly language** (2GL): uses short words called *mnemonics* such as `ADD`, `MOV`. An *assembler* converts it to machine code. These two are *low-level* languages because they depend on the processor.
-   - **High-level language** (3GL and above): English-like words, such as C, Java, Python. A *compiler* or *interpreter* converts it. It is machine-independent (portable).
+   **আগে বেসিকটা বুঝি**
 
-   ![Programming languages divided into low level (first and second generation) and high level (third, fourth and fifth generation)](images/computer-fundamental-programming-language-generations.webp)
-   *Figure: Low-level and high-level languages and their generations. Source: GeeksforGeeks.*
+   (অপশনে "assemble language" ছাপা হয়েছে; ঠিক নাম **assembly language**।)
 
-   **Why the other options are wrong:**
-   - B) Structured, functional and object-oriented are programming *paradigms* (styles of writing code), not the main types of computer language.
-   - C) Imperative, functional and declarative are also paradigms.
-   - D) "All of this" is wrong because B and C classify by style, not by level.
+   CPU বোঝে শুধু 0 আর 1। মানুষ বোঝে শব্দ। এই দুজনের মাঝের দূরত্বটাই তিনটি ভাষায় দেখা যায়:
 
-   **Remember for the exam:**
-   - 4GL: SQL, MATLAB, report generators. 5GL: Prolog (logic, AI).
-   - Fastest to run: machine language. Easiest to write: high-level language.
-   - Translators: assembler (assembly), compiler (whole program at once), interpreter (line by line).
+   ![উপর থেকে নিচে high-level, assembly ও machine language, পাশে কোনটির কী translator লাগে](images/computer-fundamental-language-levels-0119.svg)
+   *নিচ থেকে উপরে যান: লেখা তত সহজ, কিন্তু CPU থেকে তত দূরে।*
+
+   - **Machine language:** 0 আর 1, CPU সরাসরি চালায়।
+   - **Assembly language:** 0-1-এর বদলে `ADD`, `MOV`-এর মতো ছোট শব্দ।
+   - **High-level language:** English শব্দ ও গণিতের মতো, যেমন C, Java, Python।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে "three main **types of computer languages**" চাওয়া হয়েছে, মানে ভাষার স্তর।
+   - ধাপ ২: স্তর অনুযায়ী ভাগ শুধু (A)-তে আছে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) structural, functional, object-oriented হলো program লেখার **ধরন** (programming paradigm)। একই C++ দিয়ে একাধিক ধরনে লেখা যায়।
+   - (C) Imperative, functional, declarative-ও paradigm। Imperative-এ বলেন "কীভাবে করবে", declarative-এ বলেন "কী চাই"।
+   - (D) all of this হবে না, কারণ B আর C অন্য জিনিসের ভাগ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Low-level: machine (1GL) ও assembly (2GL)। High-level: 3GL থেকে উপরে।
+   - 4GL-এর উদাহরণ SQL, 5GL-এর উদাহরণ Prolog।
+   - Low-level language নির্দিষ্ট CPU-র জন্য (machine dependent), high-level language **portable** (অন্য computer-এও নেওয়া যায়)।
+   - Translator: assembly-র জন্য assembler, high-level-এর জন্য compiler বা interpreter।
 
    </blockquote>
    </details>
@@ -4231,24 +5437,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) LOTUS.** Lotus 1-2-3 is an application package (a spreadsheet program); DOS, Linux and Ubuntu are operating systems.
+   **সঠিক উত্তর: (b) LOTUS।** Lotus 1-2-3 হিসাব করার একটি spreadsheet software, তাই এটি application package; বাকি তিনটি operating system।
 
-   **Why it is right:** An *application package* is a ready-made program, sold or shared as one product, that does a particular job for users. Lotus 1-2-3 was a spreadsheet program released by Lotus Development Corporation in January 1983 for DOS PCs. Its name "1-2-3" stands for its three combined functions: spreadsheet calculation, charts/graphs and simple database work. It was the "killer app" that made IBM PCs popular in offices, until Microsoft Excel replaced it. Lotus later became part of IBM.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - (a) DOS (Disk Operating System) is an operating system, i.e. system software.
-   - (c) Linux is an open-source operating system.
-   - (d) Ubuntu is a Linux distribution, also an operating system.
+   - **Application package:** user-এর নির্দিষ্ট কাজের জন্য তৈরি অবস্থায় পাওয়া software, যেমন MS Word বা Excel।
+   - **Spreadsheet:** row আর column-এর ঘরওয়ালা খাতা, যেখানে সূত্র লিখলে হিসাব নিজে নিজে হয়। আজকের Excel যেমন।
 
-   **Remember for the exam:**
+   Lotus 1-2-3 ছিল Excel-এর আগের যুগের রাজা। নামের 1-2-3 মানে এক software-এ তিন কাজ:
 
-   | Program | Type |
-   |---|---|
-   | VisiCalc (1979) | first electronic spreadsheet |
-   | Lotus 1-2-3 (1983) | spreadsheet, DOS era |
-   | MS Excel | most used spreadsheet today |
-   | WordStar, WordPerfect, MS Word | word processors |
-   | dBASE, FoxPro, MS Access | database packages |
+   - (১) spreadsheet-এর হিসাব
+   - (২) chart বা গ্রাফ
+   - (৩) ছোটখাটো database-এর কাজ
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: DOS, LINUX আর UBUNTU পুরো computer চালায়। এরা operating system, মানে system software।
+   - ধাপ ২: LOTUS দিয়ে user হিসাব করেন। এটি চলত DOS-এর উপরে। তাই application package এটিই।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) DOS = Disk Operating System।
+   - (c) LINUX open source operating system।
+   - (d) UBUNTU হলো Linux-এরই একটি সাজানো সংস্করণ (distribution), তাই এটিও operating system।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Spreadsheet | সময় | কথা |
+   |---|---|---|
+   | VisiCalc | 1979 | microcomputer-এর প্রথম spreadsheet |
+   | Lotus 1-2-3 | 1983 | IBM PC-র জনপ্রিয়তা বাড়ায় |
+   | MS Excel | 1985 (Mac), 1987 (Windows) | এখন সবচেয়ে বেশি ব্যবহৃত |
+
+   - Lotus বানায় Lotus Development Corporation। IBM 1995 সালে কোম্পানিটি কিনে নেয়, 2013 সালে Lotus 1-2-3 বিক্রি বন্ধ করে।
+   - যে software-এর জন্য মানুষ computer-ই কিনে ফেলে, তাকে বলে **killer application**। Lotus 1-2-3 ছিল IBM PC-র killer application।
 
    </blockquote>
    </details>
@@ -4265,26 +5487,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Executable file.** The `.EXE` extension marks an *executable* file: a program that DOS, Windows or OS/2 can run directly when you open it.
+   **সঠিক উত্তর: (c) Executable file।** `.EXE` হলো "executable" শব্দের ছোট রূপ, মানে যে file চালালে একটি program চলে।
 
-   **Why it is right:** A *file extension* is the short code after the dot in a file name; it tells the system what kind of file it is. `.exe` is short for "executable". It contains machine code that the operating system loads into memory and runs. Old MS-DOS programs used the *MZ* executable format, and modern Windows programs use the *PE* (Portable Executable) format, but both keep the `.exe` extension. Because an EXE file can run code, an unknown `.exe` attachment can carry a virus, so it should never be opened blindly.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - (a) Excel files use `.xls` or `.xlsx`.
-   - (b) MS Access databases use `.mdb` or `.accdb`.
-   - (d) Audio files use extensions like `.mp3`, `.wav`, `.aac`.
+   **File extension** হলো file-এর নামে শেষ dot-এর পরের অংশ। যেমন `photo.jpg`-তে `.jpg`। এটি দেখে computer বোঝে file-টি কী ধরনের, আর কোন software দিয়ে খুলতে হবে।
 
-   **Remember for the exam:**
+   **Executable** মানে "চালানো যায় এমন"। সাধারণ file-এ থাকে data (লেখা, ছবি, গান), যা দেখতে অন্য software লাগে। Executable file-এ থাকে machine code, মানে CPU-র জন্য তৈরি নির্দেশ। Double click করলে operating system সেটি memory-তে তুলে চালু করে দেয়।
 
-   | Extension | File type |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: EXE-র অক্ষরগুলো দেখুন: **EXE**cutable।
+   - ধাপ ২: DOS, OS/2 ও Windows-এ চালানোর মতো program-এর file এই extension নেয়, যেমন `chrome.exe`। তাই উত্তর (c)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Excel File-এর extension `.xls` বা `.xlsx`। EXE আর Excel দেখতে কাছাকাছি বলে এই ফাঁদ।
+   - (b) MS Access file-এর extension `.mdb` বা `.accdb`।
+   - (d) Audio file-এর extension `.mp3`, `.wav` ইত্যাদি।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Extension | কী |
    |---|---|
-   | .exe, .com | executable program (Windows/DOS) |
-   | .bat | batch file (DOS commands) |
-   | .dll | Dynamic Link Library (shared code) |
-   | .msi | Windows installer package |
-   | .apk | Android app |
-   | .docx / .xlsx / .pptx | Word / Excel / PowerPoint |
-   | .zip, .rar | compressed archive |
+   | `.exe`, `.com` | চালানোর মতো program |
+   | `.bat` | DOS command-এর তালিকা (batch file) |
+   | `.dll` | অনেক program মিলে ব্যবহার করা code |
+   | `.apk` | Android app |
+   | `.docx`, `.xlsx`, `.pptx` | Word, Excel, PowerPoint |
+   | `.zip`, `.rar` | ছোট করা file |
+
+   - Windows-এর এখনকার `.exe` file-এর ভেতরের গঠনের নাম **PE** (Portable Executable), DOS-এরটির নাম **MZ**।
+   - অচেনা `.exe` খুলবেন না: এটি সঙ্গে সঙ্গে চলে, তাই ভেতরে virus থাকলে সেটিও চলবে।
 
    </blockquote>
    </details>
@@ -4301,21 +5535,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Extract.** To get compressed files back to their original form, you *extract* them (also called unzip or decompress).
+   **সঠিক উত্তর: (a) Extract।** ছোট করা (compressed) file-কে আবার আগের অবস্থায় বের করে আনার নাম extract।
 
-   **Why it is right:** *Compression* makes files smaller by storing repeated data in a shorter way. A ZIP file uses *lossless* compression, which means no data is lost. So when you extract a ZIP file, the software reverses the compression and gives back files that are exactly the same as the originals. In Windows you right-click the ZIP file and choose "Extract All". Tools like WinZip, WinRAR and 7-Zip do the same for many formats.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - (b) Archive means packing many files into one file (often with compression); it is the opposite direction.
-   - (c) Zip means compressing files into a .zip archive, again the opposite of what is asked.
-   - (d) Delete removes the files; it does not restore anything.
+   **Compression** মানে file-এর আকার ছোট করা, যাতে জায়গা কম লাগে আর তাড়াতাড়ি পাঠানো যায়। একটি সহজ উদাহরণ:
 
-   **Remember for the exam:**
-   - Compress = zip = pack; Extract = unzip = decompress = unpack.
-   - Lossless compression (ZIP, RAR, PNG, FLAC): original data comes back exactly.
-   - Lossy compression (JPEG, MP3, MPEG): some detail is thrown away for a smaller size.
-   - The ZIP format was designed by Phil Katz of PKWARE (PKZIP) in 1989.
-   - Common archive extensions: .zip, .rar, .7z, .tar, .gz.
+   - আসল লেখা: `AAAAAABBBB` (10টি অক্ষর)
+   - ছোট করে: `6A4B` (4টি অক্ষর), মানে "6টা A, 4টা B"
+
+   `6A4B` দেখে আসল লেখাটি হুবহু ফেরত আনা যায়, কিছুই হারায়নি। এমন compression-কে বলে **lossless**। ZIP file এই দলেরই, যদিও তার ভেতরের কৌশল আরও উন্নত।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে চাওয়া হয়েছে "return ... to their **original state**", মানে `6A4B` থেকে আবার `AAAAAABBBB`।
+   - ধাপ ২: এই ফেরত আনার কাজকে বলে **extract** (বা unzip, decompress)। Windows-এ ZIP file-এ right click করে "Extract All" বাছলেই হয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Archive মানে অনেক file এক file-এ গুছিয়ে রাখা। এটি ভেতরে ঢোকানো, বের করা নয়।
+   - (c) Zip মানে file ছোট করে `.zip` বানানো; একেবারে উল্টো কাজ।
+   - (d) Delete করলে file মুছে যায়, ফেরত আসে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | | Lossless | Lossy |
+   |---|---|---|
+   | আসল data হুবহু ফেরে? | হ্যাঁ | না, কিছু হারায় |
+   | উদাহরণ | ZIP, PNG, FLAC | JPEG, MP3, MPEG video |
+
+   - Compress = zip; extract = unzip = decompress।
+   - ZIP format বানান Phil Katz (PKWARE কোম্পানি), 1989 সালে।
+   - Archive file-এর extension: `.zip`, `.rar`, `.7z`, `.tar`, `.gz`।
 
    </blockquote>
    </details>
@@ -4332,20 +5583,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b. Firmware.** Firmware is the software permanently stored in non-volatile memory (ROM, EPROM, EEPROM or flash) inside a microprocessor-based device, and it drives that device's hardware.
+   **সঠিক উত্তর: (b) Firmware।** Microprocessor দিয়ে চলা যন্ত্রের ভেতরে স্থায়ীভাবে বসানো যে software যন্ত্রটিকে চালায়, তার নাম firmware।
 
-   **Why it is right:** Many devices are built around a microprocessor or microcontroller: washing machines, routers, printers, digital cameras and the PC motherboard itself. Each needs a fixed program that starts the hardware and controls it. That program is written into a memory chip that keeps its contents without power, so it is "firm" (between hard-ware and soft-ware). The *BIOS/UEFI* of a PC is the best-known example: it runs the Power-On Self-Test and starts the boot process. Firmware can sometimes be updated ("flashing the firmware") to fix bugs.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - a. Assembly language programs are a way of *writing* code; they are not the name for software built into a device.
-   - c. A BASIC interpreter runs BASIC programs; it is a translator, not the device-driving software.
-   - d. A flowchart is a diagram of logic, not software at all.
+   **Microprocessor** হলো একটি chip-এর মধ্যে থাকা CPU। শুধু computer নয়, washing machine, router, printer বা TV-তেও ছোট processor থাকে।
 
-   **Remember for the exam:**
-   - Firmware is stored in: ROM, PROM, EPROM, EEPROM, flash memory.
-   - Examples: BIOS/UEFI, router firmware, printer firmware, phone baseband firmware.
-   - Firmware is usually grouped under system software.
-   - Firmware vs driver: firmware runs *inside* the device; a device driver runs in the operating system to talk to the device.
+   Washing machine-এ আপনি কোনো software install করেন না, তবু button চাপলে সে জানে কখন পানি নেবে, কখন ঘুরবে। সেই জানাটা কারখানাতেই একটি memory chip-এ লিখে দেওয়া থাকে। এটিই **firmware**।
+
+   এই chip হয় **non-volatile**, মানে বিদ্যুৎ চলে গেলেও লেখা মোছে না, যেমন ROM বা flash memory।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নের সূত্র "software used to **drive** microprocessor based systems", মানে যে software যন্ত্রটিকে চালায়।
+   - ধাপ ২: নামটিও সাহায্য করে। *Firm* মানে শক্ত বা স্থির। **Hard**ware বদলানো যায় না, **soft**ware সহজে বদলায়, আর **firm**ware এ দুইয়ের মাঝামাঝি। তাই উত্তর (b)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Assembly language programs: firmware অনেক সময় assembly-তে লেখা হয়, কিন্তু assembly লেখার **ভাষা**। যন্ত্রে বসানো software-এর নাম firmware।
+   - (c) BASIC interpreter instructions শুধু BASIC ভাষার program অনুবাদ করে চালায়।
+   - (d) Flowchart instructions কোনো software নয়; flowchart হলো কাজের ধাপের ছবি।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Firmware থাকে ROM, EPROM, EEPROM বা flash memory-তে।
+   - PC-র সবচেয়ে পরিচিত firmware: **BIOS / UEFI**।
+   - Firmware নতুন করে লেখাকে বলে **flashing**; এতে ভুল ঠিক করা বা নতুন সুবিধা যোগ করা যায়।
+   - Firmware চলে যন্ত্রের **ভেতরে**; device driver চলে operating system-এ, ওই যন্ত্রের সঙ্গে কথা বলতে।
 
    </blockquote>
    </details>
@@ -4364,20 +5628,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Check hardware components during startup.** POST (Power-On Self-Test) is a set of tests the BIOS/UEFI firmware runs right after you switch on the computer, to make sure the essential hardware is working.
+   **সঠিক উত্তর: (B) Check hardware components during startup।** Computer চালু হওয়ার সময় যন্ত্রাংশগুলো ঠিক আছে কি না, তা পরীক্ষা করাই POST-এর কাজ।
 
-   **Why it is right:** When power comes on, the CPU first runs the firmware stored on the motherboard (BIOS or UEFI). This firmware performs POST. It checks the CPU registers, the BIOS code itself, main memory (RAM), the timer, the interrupt and DMA controllers, the keyboard, the video card and the storage devices it can boot from. If everything passes, PCs usually give one short beep and then call the *bootstrap loader*, a small program that loads the operating system. If a part fails, POST reports it with an error message on screen or a pattern of *beep codes* (for example, continuous beeping on an AMI BIOS means no RAM was detected).
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - A) Loading the OS happens *after* POST, done by the boot loader.
-   - C) Formatting a disk is a separate, user-started operation; POST never erases data.
-   - D) Updating BIOS ("flashing") is a manual maintenance job, not part of normal startup.
+   **POST** = Power-On Self-Test। ভেঙে পড়ুন: power on হলে, নিজে নিজে, পরীক্ষা। Pilot যেমন বিমান ওড়ানোর আগে সব যন্ত্র দেখে নেন, computer-ও তেমন করে।
 
-   **Remember for the exam:**
-   - Boot order: power on -> BIOS/UEFI -> POST -> boot loader (e.g. GRUB, Windows Boot Manager) -> OS kernel.
-   - Cold boot = starting from power off; warm boot = restart (Ctrl+Alt+Del) without cutting power.
-   - BIOS = Basic Input/Output System, stored in ROM/flash; UEFI is its modern replacement.
-   - CMOS stores BIOS settings (date, time, boot order) and is kept alive by a small battery.
+   পরীক্ষাটি চালায় **BIOS** বা **UEFI**। এটি motherboard-এর chip-এ রাখা ছোট program (firmware), যা switch চাপার পর সবার আগে চলে।
+
+   ![Power ON, BIOS/UEFI, POST, Boot loader, তারপর OS](images/computer-fundamental-boot-order-post-0124.svg)
+   *সবুজ ঘরটি দেখুন: POST হয় operating system আসার আগে।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: POST দেখে CPU-র register, BIOS-এর code, RAM, timer-এর মতো জরুরি অংশ ঠিক আছে কি না। কোন disk থেকে চালু হওয়া যাবে, সেটিও খোঁজে।
+   - ধাপ ২: সব ঠিক থাকলে দায়িত্ব যায় **boot loader**-এর কাছে, যে operating system তোলে।
+   - ধাপ ৩: সমস্যা পেলে পর্দায় error দেখায়, বা beep শব্দ করে জানায়। পর্দা নষ্ট থাকলে শব্দই ভরসা।
+   - তাই মূল কাজ hardware পরীক্ষা, উত্তর (B)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Operating system তোলে boot loader, POST শেষ হওয়ার **পরে**।
+   - (C) Hard disk format করা user নিজে শুরু করেন। POST কোনো data মোছে না।
+   - (D) BIOS update (flashing) আলাদা কাজ, প্রতিবার চালু হওয়ার সময় হয় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ক্রম: power on, BIOS/UEFI, POST, boot loader, OS kernel।
+   - **Cold boot** = বন্ধ অবস্থা থেকে চালু। **Warm boot** = বিদ্যুৎ না কেটে restart।
+   - Beep-এর মানে কোম্পানিভেদে আলাদা। মূল IBM PC-তে একটি ছোট beep মানে সব ঠিক।
+   - BIOS-এর settings থাকে **CMOS** memory-তে। Motherboard-এর ছোট battery (সাধারণত CR2032) তা ধরে রাখে।
 
    </blockquote>
    </details>
@@ -4394,26 +5674,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Contrast.** Contrast is the design principle of making an object clearly different from its surroundings, for example much darker, brighter or a different colour than the background, so that it stands out.
+   **সঠিক উত্তর: (d) Contrast।** কোনো জিনিসকে পেছনের রং থেকে স্পষ্ট আলাদা করে চোখে পড়ানোর নামই contrast।
 
-   **Why it is right:** Our eyes notice difference first. When a button is bright orange on a white page, or white text sits on a dark banner, the viewer sees it before anything else. Designers use contrast in colour, brightness, size, shape and font weight to show what is most important. The bigger the difference, the stronger the emphasis. Contrast must be used on only a few elements; if everything contrasts, nothing stands out.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - (a) Balance is about spreading visual weight evenly on the page (symmetrical or asymmetrical) so the layout feels stable.
-   - (b) Alignment means lining up text, images and buttons along common edges or centres so the page looks orderly.
-   - (c) Rhythm is the repetition of elements at regular intervals that creates a visual flow, like a beat in music.
+   **Design principle** হলো page, poster বা app-এর পর্দা সুন্দর ও সহজবোধ্য করার নিয়ম। **Contrast** মানে পার্থক্য: গাঢ়-হালকা, বড়-ছোট, মোটা-চিকন, লাল-সাদা।
 
-   **Remember for the exam:**
+   ![বাঁয়ে পাঁচটি একই রঙের ঘর, ডানে মাঝের একটি ঘর গাঢ় লাল](images/computer-fundamental-contrast-vs-no-contrast-0125.svg)
+   *ডান দিকে আপনার চোখ আগে কোথায় গেল? লাল ঘরটিতে। এটাই contrast।*
 
-   | Principle | Main idea |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নের সূত্র দুটি: "much **darker**" আর "completely **different color** than the background"।
+   - ধাপ ২: দুটোই পার্থক্য তৈরি করার কথা। আমাদের চোখ সবার আগে পার্থক্য খেয়াল করে, তাই জিনিসটি আলাদা হয়ে ওঠে।
+   - ধাপ ৩: পার্থক্য দিয়ে চোখ টানার নিয়মটি contrast, উত্তর (d)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Balance: page-এর দুই দিকের ভার সমান লাগা, যাতে একদিকে হেলে আছে মনে না হয়।
+   - (b) Alignment: লেখা ও ছবি এক সোজা রেখায় মিলিয়ে বসানো।
+   - (c) Rhythm: একই জিনিস নির্দিষ্ট ফাঁকে বারবার এনে একটি ছন্দ তৈরি করা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Principle | এক কথায় |
    |---|---|
-   | Contrast | difference that makes something stand out |
-   | Emphasis | the focal point that grabs attention first |
-   | Balance | even distribution of visual weight |
-   | Alignment | elements lined up on common edges |
-   | Repetition / Rhythm | repeated elements create unity and flow |
-   | Proximity | related items placed close together |
-   | White space | empty space that gives breathing room |
+   | Contrast | পার্থক্য দিয়ে আলাদা করা |
+   | Emphasis | সবচেয়ে জরুরি জিনিসে নজর আনা |
+   | Balance | দুই দিকে সমান ভার |
+   | Alignment | এক রেখায় সাজানো |
+   | Repetition / Rhythm | বারবার ব্যবহার, ছন্দ |
+   | Proximity | সম্পর্কিত জিনিস কাছাকাছি রাখা |
+
+   - Contrast হলো উপায়, emphasis তার ফল। প্রশ্নে রং বা গাঢ়ত্বের কথা থাকলে contrast বাছুন।
+   - লেখা আর পেছনের রঙে যথেষ্ট contrast থাকলে কম দেখেন এমন মানুষও পড়তে পারেন।
 
    </blockquote>
    </details>
@@ -4424,31 +5718,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: 1 gigabyte = 1,048,576 kilobytes** (that is $2^{20}$ KB), using the binary system that computer memory uses. In the decimal (SI) system used by disk makers, 1 GB = 1,000,000 KB.
+   **সঠিক উত্তর: ১ গিগাবাইট = ১,০৪৮,৫৭৬ কিলোবাইট।** GB থেকে KB-তে যেতে দুই ধাপ নামতে হয়, আর প্রতি ধাপে 1024 দিয়ে গুণ হয়।
 
-   Computers count in powers of 2. Each step up the unit ladder is $2^{10} = 1024$:
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: 1 GB = 1024 MB.
-   Step 2: 1 MB = 1024 KB.
-   Step 3: 1 GB = 1024 × 1024 KB = 1,048,576 KB.
+   Computer-এ data মাপার একক ছোট থেকে বড়:
 
-   Exams on computer basics expect the binary answer, 1,048,576 KB.
+   - **bit:** একটি 0 বা 1
+   - **byte:** 8 bit, মোটামুটি একটি English অক্ষরের জায়গা
+   - তারপর KB, MB, GB, TB
 
-   **Remember for the exam**
+   আমরা 10 করে গুনি, তাই কিলো মানে 1000। Computer গোনে 2 দিয়ে। 2-কে 10 বার গুণ করলে হয় 1024, যা 1000-এর খুব কাছে। তাই computer-এর memory-র হিসাবে প্রতি ধাপে 1000 নয়, **1024** ধরা হয়।
 
-   | Unit | Equal to | In bytes |
+   $$2^{10} = 1024$$
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ![1 GB থেকে 1024 MB, সেখান থেকে 1,048,576 KB; প্রতি ধাপে 1024 গুণ](images/computer-fundamental-unit-ladder-0126.svg)
+   *বড় একক থেকে ছোট এককে গেলে সংখ্যা বাড়ে, তাই গুণ।*
+
+   - ধাপ ১: 1 GB = 1024 MB
+   - ধাপ ২: 1 MB = 1024 KB
+   - ধাপ ৩: 1 GB = 1024 × 1024 KB = **1,048,576 KB**
+
+   ঘাত দিয়েও মেলানো যায়:
+
+   $$2^{10} \times 2^{10} = 2^{20} = 1048576$$
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | একক | সমান | Byte-এ |
    |---|---|---|
-   | 1 nibble | 4 bits | — |
-   | 1 byte | 8 bits | $2^0$ |
-   | 1 KB | 1024 bytes | $2^{10}$ |
+   | 1 KB | 1024 byte | $2^{10}$ |
    | 1 MB | 1024 KB | $2^{20}$ |
    | 1 GB | 1024 MB | $2^{30}$ |
    | 1 TB | 1024 GB | $2^{40}$ |
    | 1 PB | 1024 TB | $2^{50}$ |
 
-   - Order: bit < nibble < byte < KB < MB < GB < TB < PB < EB < ZB < YB.
-   - 1 GB = 1024 MB = 1,048,576 KB = 1,073,741,824 bytes.
-   - Strict IEC names for the binary units are KiB, MiB, GiB; KB, MB, GB strictly mean powers of 1000.
+   - 1 GB = 1,073,741,824 byte।
+   - 4 bit = 1 nibble, 8 bit = 1 byte।
+   - Disk বানানো কোম্পানি দশমিক হিসাব ধরে: 1 GB = 1,000,000 KB। তাই 1 TB disk Windows-এ প্রায় 931 GB দেখায়।
+   - 1024-এর হিসাবের কড়া নাম KiB, MiB, GiB। পরীক্ষায় আলাদা কিছু না বললে 1024 ধরুন।
 
    </blockquote>
    </details>
@@ -4465,19 +5775,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) 0.** A computer has no intelligence of its own, so its IQ (Intelligence Quotient) is taken as zero.
+   **সঠিক উত্তর: (ক) ০।** Computer-এর নিজের কোনো বুদ্ধি নেই, তাই পরীক্ষার বইয়ে এর IQ শূন্য ধরা হয়।
 
-   **Why it is right:** *IQ* is a score that measures a person's ability to think, reason and solve new problems. A traditional computer cannot think for itself. It only follows the instructions (programs) written by people. It processes input and produces output exactly as told, very fast and without mistakes, but it cannot decide anything that was not programmed. If the instructions are wrong, it gives wrong output without noticing ("garbage in, garbage out"). For this reason, computer-basics books and exam guides say a computer's IQ is zero. Research on measuring the "IQ" of modern AI systems exists, but it is not a standard measure, and for exam purposes the answer is 0.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - (খ) 100 is the average IQ of a human, not of a computer.
-   - (গ) 150 and (ঘ) 200 are very high human IQ scores; a computer has no intelligence score at all.
+   **IQ** = Intelligence Quotient। এটি মানুষের ভাবার, যুক্তি খোঁজার আর নতুন সমস্যা সমাধানের ক্ষমতা মাপার একটি সংখ্যা। মানুষের গড় IQ ধরা হয় 100।
 
-   **Remember for the exam:**
-   - A computer is called a "dumb machine": it has no IQ, no common sense and no feelings.
-   - Key qualities of a computer: speed, accuracy, diligence (no tiredness), versatility, large storage.
-   - Main limitation: it cannot think on its own (no IQ).
-   - GIGO = Garbage In, Garbage Out.
+   Computer কিন্তু ভাবে না। মানুষ যে **program** (নির্দেশের তালিকা) লিখে দেয়, সে শুধু সেটাই পালন করে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: একটি calculator মুহূর্তে বড় গুণ করতে পারে। তাই বলে কি সে বুদ্ধিমান? না, সে গুণের নিয়মটি পালন করছে মাত্র। দ্রুত হওয়া আর বুদ্ধি থাকা এক জিনিস নয়।
+   - ধাপ ২: ভুল নির্দেশ দিলে computer ভুলটাই করবে, নিজে থেকে বলবে না "এটা তো ঠিক হচ্ছে না"।
+   - ধাপ ৩: নিজের বুদ্ধি না থাকায় উত্তর ০।
+
+   একটি কথা সততার সঙ্গে জেনে রাখুন: কেউ মেপে ০ পায়নি, এটি বোঝানোর প্রচলিত ভাষা। IQ আসলে মানুষের জন্য বানানো মাপ। এখনকার AI-কে IQ test দিয়ে মাপার গবেষণাও আছে, তবে পরীক্ষায় উত্তর ০-ই।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (খ) ১০০ মানুষের গড় IQ।
+   - (গ) ১৫০ খুব মেধাবী মানুষের IQ।
+   - (ঘ) ২০০ মানুষের মধ্যেও প্রায় অসম্ভব বেশি। "Computer অনেক স্মার্ট" ভেবে এটি বাছাই ফাঁদ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Computer-এর গুণ: দ্রুত, নির্ভুল, ক্লান্ত হয় না, অনেক data রাখতে পারে, নানা কাজ পারে।
+   - Computer-এর সীমা: নিজের বুদ্ধি, অনুভূতি বা বিচারবোধ নেই।
+   - **GIGO** = Garbage In, Garbage Out: ভুল input দিলে ভুল output আসবে।
 
    </blockquote>
    </details>
@@ -4494,27 +5818,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) FORTRAN.** FORTRAN, developed by John Backus and his team at IBM, was the first widely used high-level programming language; its first compiler was delivered in April 1957.
+   **সঠিক উত্তর: (C) FORTRAN।** 1957 সালে আসা FORTRAN-ই প্রথম high-level language, যা মানুষ ব্যাপকভাবে ব্যবহার করতে শুরু করে।
 
-   **Why it is right:** A *high-level language* uses English-like words and math formulas instead of binary or assembly code, and a *compiler* translates it into machine code. FORTRAN (FORmula TRANslation) was made for scientific and engineering calculations on the IBM 704 computer. Work started in 1954 and the compiler came out in 1957. It was the first high-level language to gain wide acceptance, so exams call it "the first high-level language". (Konrad Zuse's Plankalkül was designed earlier, in the 1940s, but it was not implemented in his time and is not among the options.)
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - A) C was created by Dennis Ritchie at Bell Labs in 1972.
-   - B) COBOL came in 1959, after FORTRAN, for business data processing.
-   - D) C++ was created by Bjarne Stroustrup in the early 1980s (1983 name).
+   **High-level language** হলো এমন ভাষা, যেখানে English শব্দ আর গণিতের সূত্রের মতো করে code লেখা যায়। পরে **compiler** তা CPU-র ভাষায় অনুবাদ করে।
 
-   **Remember for the exam:**
+   এর আগে programmer-দের assembly language-এ লিখতে হতো, যেখানে ছোট একটি যোগের জন্যও কয়েকটি নির্দেশ লাগে।
 
-   | Language | Year | Note |
+   **মনে রাখার সহজ উপায়**
+
+   - নামটি ভাঙুন: **FOR**mula **TRAN**slation, মানে সূত্রের অনুবাদ। বিজ্ঞানীরা সূত্র প্রায় যেমন আছে তেমনই লিখতেন, FORTRAN সেটি machine code বানাত।
+   - IBM-এর John Backus ও তাঁর দল IBM 704 computer-এর জন্য এটি বানান। Backus মজা করে বলেছিলেন, program লিখতে তাঁর ভালো লাগত না, তাই কাজটা সহজ করেছেন।
+   - প্রথম compiler হাতে আসে April 1957-এ। অপশনের বাকি তিনটিই এর পরের।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) C বানান Dennis Ritchie, Bell Labs-এ, 1972 সালের দিকে।
+   - (B) COBOL আসে 1959 সালে, ব্যবসার কাজের জন্য। FORTRAN-এর মাত্র দুই বছর পরে, তাই এখানেই বেশি ভুল হয়।
+   - (D) C++ বানান Bjarne Stroustrup; C++ নামটি আসে 1983 সালে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Language | সাল | পরিচয় |
    |---|---|---|
-   | FORTRAN | 1957 | first high-level, scientific |
-   | LISP | 1958 | AI, list processing |
-   | COBOL | 1959 | business |
-   | BASIC | 1964 | for beginners |
-   | Pascal | 1970 | teaching |
-   | C | 1972 | systems, UNIX |
-   | C++ | 1983 | C with classes |
-   | Java | 1995 | write once, run anywhere |
+   | FORTRAN | 1957 | বিজ্ঞান ও গণিত |
+   | LISP | 1958 | AI |
+   | COBOL | 1959 | ব্যবসা |
+   | BASIC | 1964 | নতুনদের জন্য |
+   | C | 1972 | UNIX, system software |
+   | C++ | 1983 | C-র সঙ্গে class |
+   | Java | 1995 | এক code, সব যন্ত্রে |
+
+   - Konrad Zuse 1940-এর দশকে **Plankalkül** নামে একটি ভাষার নকশা করেন, যা FORTRAN-এর আগের। কিন্তু তখন এটি computer-এ চালু হয়নি। অপশনে না থাকলে উত্তর FORTRAN।
 
    </blockquote>
    </details>
@@ -4531,27 +5867,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Archie.** Archie, created in 1990 by Alan Emtage, a student at McGill University in Montreal, is regarded as the first internet search engine.
+   **সঠিক উত্তর: (B) Archie।** 1990 সালে তৈরি Archie-কেই Internet-এর প্রথম search engine ধরা হয়।
 
-   **Why it is right:** Before the World Wide Web became popular, files on the internet were shared through *FTP* (File Transfer Protocol) servers. Archie regularly collected the lists of file names on public FTP sites and let users search those names. It did not read the contents of the files, only their names, but it was the first tool built to search content on the internet. The name comes from "archive" without the "v".
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - A) Google was founded by Larry Page and Sergey Brin in 1998, much later.
-   - C) AltaVista launched in 1995 and was one of the first full-text *web* search engines, but not the first search engine.
-   - D) WAIS (Wide Area Information Server, about 1990-91) was an early text search system, but Archie came first and is the standard answer.
+   **Search engine** আপনার লেখা শব্দের সঙ্গে মিলিয়ে Internet থেকে জিনিস খুঁজে দেয়।
 
-   **Remember for the exam:**
+   1990 সালে আজকের মতো website ছিল না। মানুষ file রাখত **FTP** server-এ (FTP = File Transfer Protocol, file আদান-প্রদানের নিয়ম)। কোন server-এ কোন file আছে, জানার সহজ উপায় ছিল না।
 
-   | Search tool | Year | Note |
+   **মনে রাখার সহজ উপায়**
+
+   - কানাডার McGill University-র ছাত্র **Alan Emtage** একটি program বানালেন, যেটি FTP server-গুলোর file-এর **নাম** জোগাড় করে এক তালিকায় রাখত। আপনি নাম লিখলে সে বলত file-টি কোথায়।
+   - তালিকা বা সংগ্রহকে English-এ বলে **archive**। এর থেকে "v" বাদ দিলেই **archie**।
+   - Archie শুধু নাম খুঁজত, file-এর ভেতরের লেখা খুঁজত না।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Google আসে 1998 সালে। সবচেয়ে বিখ্যাত, কিন্তু সবচেয়ে পুরোনো নয়।
+   - (C) Alta vista আসে 1995 সালে, web page-এর ভেতরের লেখা খোঁজার প্রথম দিকের একটি জনপ্রিয় engine।
+   - (D) WAIS (Wide Area Information Server) document-এর ভেতরের লেখা খোঁজার ব্যবস্থা। কাজ শুরু 1990-এর আশপাশে, চালু হয় 1991 সালে। সময়ে কাছাকাছি, তবে Archie আগে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | নাম | সাল | পরিচয় |
    |---|---|---|
-   | Archie | 1990 | first; FTP file names |
-   | Veronica / Jughead | 1992-93 | searched Gopher menus |
-   | W3Catalog / Aliweb | 1993 | early web search |
-   | WebCrawler | 1994 | first full-text web crawler engine |
-   | Yahoo! | 1994 | started as a directory |
-   | AltaVista | 1995 | early popular web engine |
-   | Google | 1998 | PageRank algorithm |
+   | Archie | 1990 | প্রথম; FTP file-এর নাম |
+   | Veronica, Jughead | 1993 | Gopher-এর menu খুঁজত |
+   | W3Catalog, Aliweb | 1993 | web-এর একেবারে প্রথম দিকের |
+   | WebCrawler | 1994 | page-এর সব শব্দ খোঁজা যেত |
+   | AltaVista | 1995 | একসময়ের জনপ্রিয় |
+   | Google | 1998 | PageRank দিয়ে page সাজায় |
+   | Baidu | 2000 | চীন |
    | Bing | 2009 | Microsoft |
+
+   - Gopher ছিল web জনপ্রিয় হওয়ার আগের, menu ধরে তথ্য খোঁজার ব্যবস্থা।
 
    </blockquote>
    </details>
@@ -4568,26 +5917,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) UTF-8.** UTF-8 is by far the most commonly used Unicode encoding; about 99% of websites use it.
+   **সঠিক উত্তর: (গ) UTF-8।** Unicode-এর লেখা জমা রাখার নিয়মগুলোর মধ্যে UTF-8 সবচেয়ে বেশি ব্যবহৃত; প্রায় 99% website এটি ব্যবহার করে।
 
-   **Why it is right:** *Unicode* is a character set that gives every letter, digit and symbol of every writing system (including Bangla) a unique number called a *code point*. An *encoding* decides how these numbers are stored as bytes. UTF-8 is a *variable-length* encoding: it uses 1 to 4 bytes per character. English letters (the first 128 characters) take only 1 byte, with exactly the same values as ASCII, so old ASCII text is already valid UTF-8. This backward compatibility and space saving made it the dominant encoding on the web since 2008. It was designed by Ken Thompson and Rob Pike in 1992.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - (ক) UTF-6 was only an old draft proposal for domain names; it is not a standard in use.
-   - (খ) UTF-7 is a real but rare encoding made for old 7-bit email systems; it is now obsolete.
-   - (ঘ) UTF-9 was a joke proposal (an April Fools' RFC), not a real encoding.
+   Computer অক্ষর চেনে না, চেনে সংখ্যা। তাই দুটি কাজ লাগে:
 
-   **Remember for the exam:**
+   - **Unicode:** পৃথিবীর সব ভাষার প্রতিটি অক্ষরকে একটি আলাদা নম্বর দেয়। যেমন "ক"-এর নম্বর `U+0995`। এই নম্বরকে বলে **code point**।
+   - **Encoding:** সেই নম্বরটি কয়টি byte-এ, কীভাবে জমা থাকবে, তার নিয়ম। UTF-8, UTF-16 এগুলোই encoding।
 
-   | Encoding | Bytes per character |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   UTF-8-এর বিশেষত্ব: সব অক্ষরে সমান জায়গা নেয় না।
+
+   ![A নেয় 1 byte, é নেয় 2 byte, ক নেয় 3 byte, emoji নেয় 4 byte](images/computer-fundamental-utf8-byte-count-0130.svg)
+   *প্রতিটি ঘর একটি byte, hex-এ লেখা।*
+
+   - ধাপ ১: English অক্ষর 1 byte-এই হয়ে যায়, তাই জায়গা বাঁচে।
+   - ধাপ ২: ওই 1 byte পুরোনো **ASCII**-র মানের হুবহু সমান। তাই আগের English file-ও UTF-8 হিসেবে চলে।
+   - ধাপ ৩: সব ভাষা লেখা যায়, আবার পুরোনোর সঙ্গে মেলে। এই দুই সুবিধায় 2008 থেকে web-এ এটিই এক নম্বরে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) UTF-6 ছিল domain name-এর জন্য একটি প্রস্তাব, standard হয়নি।
+   - (খ) UTF-7 সত্যিই আছে, পুরোনো 7-bit email ব্যবস্থার জন্য তৈরি। এখন প্রায় ব্যবহার হয় না।
+   - (ঘ) UTF-9 এসেছিল April Fools' Day-র মজার একটি প্রস্তাব হিসেবে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Encoding | প্রতি অক্ষরে |
    |---|---|
-   | ASCII | 7 bits (128 characters) |
-   | Extended ASCII | 8 bits (256 characters) |
-   | UTF-8 | 1 to 4 bytes, ASCII compatible |
-   | UTF-16 | 2 or 4 bytes (used inside Windows, Java) |
-   | UTF-32 | always 4 bytes |
+   | ASCII | 7 bit, মোট 128টি অক্ষর |
+   | UTF-8 | 1 থেকে 4 byte |
+   | UTF-16 | 2 বা 4 byte |
+   | UTF-32 | সব সময় 4 byte |
 
-   - A Bangla letter takes 3 bytes in UTF-8.
+   - বাংলা অক্ষর UTF-8-এ 3 byte নেয়।
+   - UTF-8-এর নকশা করেন Ken Thompson ও Rob Pike, 1992 সালে।
+   - UTF-16 ও UTF-32 ASCII-র সঙ্গে মেলে না, UTF-8 মেলে।
 
    </blockquote>
    </details>
@@ -4604,31 +5971,48 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) 10000 megabytes.** 10000 MB is about 9.77 GB, which is far larger than 1 GB, 100 MB or 1000 MB.
+   **সঠিক উত্তর: (ঘ) ১০০০০ মেগাবাইট।** ১০০০০ MB মানে প্রায় ৯.৭৭ GB, যা ১ GB-র চেয়ে অনেক বেশি।
 
-   To compare sizes, convert everything to the same unit. In computing, 1 GB = 1024 MB.
+   **আগে বেসিকটা বুঝি**
 
-   | Option | In MB | In GB (approx.) |
-   |---|---|---|
-   | (ক) 1 GB | 1024 MB | 1 |
-   | (খ) 100 MB | 100 MB | 0.098 |
-   | (গ) 1000 MB | 1000 MB | 0.977 |
-   | (ঘ) 10000 MB | 10000 MB | **9.77** |
+   MB (মেগাবাইট) আর GB (গিগাবাইট) দুটোই data-র পরিমাণ মাপার একক। GB বড়, MB ছোট:
 
-   So the order is 100 MB < 1000 MB < 1 GB < 10000 MB.
+   - ১ GB = ১০২৪ MB
 
-   **Why the other options are wrong**
+   এখানে ১০০০ নয়, ১০২৪; কারণ computer 2-এর ঘাতে গোনে, আর $2^{10} = 1024$।
 
-   - (ক) 1 GB — only 1024 MB.
-   - (খ) 100 MB — the smallest of all.
-   - (গ) 1000 MB — slightly *less* than 1 GB (1024 MB), a common trap.
+   "৫ কেজি বড়, না ৭০০০ গ্রাম বড়?" জিজ্ঞেস করলে আপনি আগে দুটোকে এক এককে আনবেন। এখানেও তাই করতে হবে।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - 1 KB = 1024 bytes, 1 MB = 1024 KB, 1 GB = 1024 MB, 1 TB = 1024 GB.
-   - 1 GB = 1,048,576 KB = 1,073,741,824 bytes.
-   - Order: bit < byte < KB < MB < GB < TB < PB < EB < ZB < YB.
-   - Disk makers use 1 GB = 1000 MB, so a "500 GB" disk shows about 465 GB in the operating system.
+   ধাপ ১: সবগুলো MB-তে আনি।
+
+   | অপশন | MB-তে |
+   |---|---|
+   | (ক) ১ গিগাবাইট | ১০২৪ |
+   | (খ) ১০০ মেগাবাইট | ১০০ |
+   | (গ) ১০০০ মেগাবাইট | ১০০০ |
+   | (ঘ) ১০০০০ মেগাবাইট | **১০০০০** |
+
+   ![চারটি পরিমাণের bar; 10000 MB-র bar সবচেয়ে লম্বা](images/computer-fundamental-size-comparison-bars-0131.svg)
+   *সবুজ bar-টি বাকি সবগুলোর চেয়ে অনেক লম্বা।*
+
+   ধাপ ২: সাজালে হয় ১০০ < ১০০০ < ১০২৪ < ১০০০০। সবচেয়ে বড় (ঘ)।
+
+   ধাপ ৩: GB-তে দেখতে চাইলে ভাগ করুন: ১০০০০ ÷ ১০২৪ ≈ ৯.৭৭ GB।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) ১ গিগাবাইট: "গিগা" শব্দটি বড় শোনায়, কিন্তু সংখ্যাটি মাত্র ১। এটিই মূল ফাঁদ।
+   - (খ) ১০০ মেগাবাইট: চারটির মধ্যে সবচেয়ে ছোট।
+   - (গ) ১০০০ মেগাবাইট: ১ GB-র চেয়েও ২৪ MB কম।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - তুলনার আগে সব মান **এক এককে** আনুন।
+   - বড় একক থেকে ছোট: ১০২৪ দিয়ে গুণ। ছোট থেকে বড়: ১০২৪ দিয়ে ভাগ।
+   - ক্রম: bit < byte < KB < MB < GB < TB < PB < EB < ZB < YB।
+   - দশমিক হিসাবে (১ GB = ১০০০ MB) ধরলে (ক) আর (গ) সমান হয়, তবু সবচেয়ে বড় (ঘ)-ই থাকে।
 
    </blockquote>
    </details>
@@ -4645,26 +6029,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a. ENIAC.** ENIAC (Electronic Numerical Integrator and Computer) is known as the first programmable, electronic, general-purpose digital computer. It was completed in 1945 and publicly dedicated in February 1946.
+   **সঠিক উত্তর: (a) ENIAC।** সব ধরনের হিসাব করতে পারে, এমন প্রথম electronic computer হিসেবে ENIAC-কেই ধরা হয়।
 
-   **Why it is right:** ENIAC was built by John Mauchly and J. Presper Eckert at the University of Pennsylvania, USA. It used about 18,000 vacuum tubes, filled a large room and weighed around 30 tons. It was first used for real work in December 1945. Earlier machines such as the Atanasoff-Berry Computer (ABC) and Britain's Colossus were electronic too, but ENIAC was the first to combine being electronic, programmable and general-purpose. So exams call it the first electronic computer.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - b. EDVAC was ENIAC's successor, designed with von Neumann's stored-program idea; it came after ENIAC.
-   - c. UNIVAC I (1951) was the first commercial computer produced in the USA, also by Eckert and Mauchly, later than ENIAC.
-   - d. IBM is a company, not a computer.
+   **Electronic computer** মানে এমন যন্ত্র, যার হিসাবের কাজ চলে electric signal দিয়ে, চাকা বা gear ঘুরিয়ে নয়। প্রথম যুগে এই signal চালু-বন্ধ করত **vacuum tube**, মানে bulb-এর মতো দেখতে একটি কাচের নল।
 
-   **Remember for the exam:**
+   ENIAC-এর পুরো নাম **Electronic Numerical Integrator and Computer**। আমেরিকার University of Pennsylvania-তে এটি বানান John Mauchly ও J. Presper Eckert। কাজ শেষ হয় 1945 সালে, আর সবার সামনে উদ্বোধন হয় 15 February 1946-এ। এতে প্রায় 18,000 vacuum tube ছিল, ওজন ছিল প্রায় 30 টন।
 
-   | Machine | Year | Famous for |
+   **মনে রাখার সহজ উপায়**
+
+   ENIAC-এর আগেও দুটি electronic যন্ত্র ছিল, তাই "প্রথম" কথাটা একটু ভেঙে বুঝতে হবে:
+
+   - **ABC** (1942) শুধু এক ধরনের গণিত, linear equation, সমাধান করত। একে নতুন কাজের জন্য program করা যেত না।
+   - **Colossus** (1943) program করা যেত, কিন্তু তার কাজ ছিল শুধু যুদ্ধের গোপন বার্তা ভাঙা।
+   - **ENIAC** একসাথে তিনটিই ছিল: electronic, programmable এবং general-purpose (নানা রকম কাজের উপযোগী)।
+
+   তিনটি গুণ একসাথে প্রথম পাওয়া যায় ENIAC-এ। তাই পরীক্ষায় "first electronic computer" বললে উত্তর ENIAC।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) EDVAC একই দুজনের পরের computer। Program-কে memory-তে রাখার ধারণা দিয়ে এটি পরিচিত।
+   - (c) UNIVAC I আসে 1951 সালে। এটি আমেরিকায় ব্যবসার কাজের জন্য তৈরি প্রথম electronic computer।
+   - (d) IBM একটি কোম্পানির নাম, কোনো computer-এর নাম নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | যন্ত্র | সাল | কেন বিখ্যাত |
    |---|---|---|
-   | ABC | 1942 | first electronic digital computer (not programmable) |
-   | Colossus | 1943-44 | code-breaking, Britain |
-   | ENIAC | 1945-46 | first general-purpose electronic computer |
-   | EDSAC | 1949 | first practical stored-program computer |
-   | EDVAC | 1949-51 | stored program (von Neumann) |
-   | UNIVAC I | 1951 | first commercial computer (USA) |
-   | IBM 1620 | 1964 | first computer in Bangladesh (Atomic Energy Centre, Dhaka) |
+   | ABC | 1942 | প্রথম electronic digital যন্ত্র, programmable নয় |
+   | Colossus | 1943 | যুদ্ধে code ভাঙা, Britain |
+   | ENIAC | 1945-46 | প্রথম general-purpose electronic computer |
+   | EDSAC | 1949 | program memory-তে রেখে চালানো, Cambridge |
+   | UNIVAC I | 1951 | আমেরিকার প্রথম commercial computer |
+
+   - 1973 সালে আমেরিকার একটি আদালত ENIAC-এর patent বাতিল করে, কারণ এর কিছু মূল ধারণা ABC থেকে এসেছিল।
 
    </blockquote>
    </details>
@@ -4681,25 +6080,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) Mercury Delay.** EDSAC stored its data and programs in *mercury delay line* memory.
+   **সঠিক উত্তর: (c) Mercury Delay।** EDSAC তথ্য ধরে রাখত পারদ (mercury) ভরা নলের ভেতরে শব্দের ঢেউ ঘুরিয়ে ঘুরিয়ে।
 
-   **Why it is right:** EDSAC (Electronic Delay Storage Automatic Calculator) was built by Maurice Wilkes and his team at the University of Cambridge, England, and ran its first program on 6 May 1949. In a *mercury delay line*, data bits are turned into sound pulses that travel through a long tube filled with mercury. When a pulse reaches the end, it is turned back into an electrical signal, amplified and sent into the start of the tube again. So the bits keep circulating and are "stored" while they travel. The word "Delay Storage" in EDSAC's name comes from this. Its memory first held 512 words (17-bit), later 1024 words. Logic was built with vacuum tubes.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - a) RAM chips (semiconductor memory) came in the fourth generation, the 1970s.
-   - b) ROM chips are also semiconductor devices of a much later time.
-   - d) "Registers lines" is not a memory technology; registers are tiny storage cells inside the CPU.
+   **EDSAC**-এর পুরো নাম **Electronic Delay Storage Automatic Calculator**। England-এর University of Cambridge-এ Maurice Wilkes-এর দল এটি বানায়। এটি প্রথম program চালায় 6 May 1949-এ। তখন আজকের মতো RAM chip ছিল না, তাই data ধরে রাখার জন্য অন্য কৌশল লাগত।
 
-   **Remember for the exam:**
+   **Mercury delay line** হলো পারদ ভরা একটি লম্বা নল। শব্দ পারদের ভেতর দিয়ে যায় বিদ্যুতের চেয়ে অনেক ধীরে। এক মাথা থেকে অন্য মাথায় পৌঁছাতে যে সামান্য দেরি (delay) হয়, সেই সময়টুকু data নলের ভেতরেই থাকে।
 
-   | Memory technology | Used in |
-   |---|---|
-   | Mercury delay line | EDSAC, EDVAC, UNIVAC I |
-   | Magnetic drum | IBM 650 (first generation) |
-   | Magnetic core | second and third generation |
-   | Semiconductor RAM/ROM | fourth generation onward |
+   ![Mercury delay line-এর চক্র: electric signal শব্দ হয়ে পারদের নলে যায়, অন্য মাথায় আবার signal হয়, জোরালো হয়ে শুরুতে ফেরে](images/computer-fundamental-mercury-delay-loop-0133.svg)
+   *তীর ধরে ঘুরে দেখুন: signal থামে না, ঘুরতেই থাকে। এই ঘোরাটাই "মনে রাখা"।*
 
-   - EDSAC was the first practical stored-program computer in regular service.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: 0 আর 1-এর electric signal নলের এক মাথায় শব্দের ঢেউ হয়ে ঢোকে।
+   - ধাপ ২: ঢেউটি পারদ পার হয়ে অন্য মাথায় পৌঁছায়। সেখানে আবার electric signal হয় এবং জোরালো করা হয়।
+   - ধাপ ৩: Signal-টি আবার শুরুতে পাঠানো হয়। এভাবে যতক্ষণ ঘোরে, data ততক্ষণ থাকে।
+   - ধাপ ৪: EDSAC নামের মধ্যেই আছে "**Delay Storage**", মানে delay দিয়ে storage। তাই উত্তর Mercury Delay।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) আজকের RAM হলো semiconductor chip। এ রকম chip memory 1949 সালের অনেক পরের জিনিস।
+   - (b) ROM মানে শুধু পড়া যায় এমন memory chip। এটিও পরের যুগের।
+   - (d) "Registers Lines" নামে কোনো memory নেই। Register হলো CPU-র ভেতরের খুব ছোট জায়গা। সম্ভবত ছাপার সময় "Mercury Delay Lines"-এর "Lines" শব্দটি (d)-তে চলে এসেছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Mercury delay line ব্যবহার করেছে: EDSAC, UNIVAC I।
+   - Magnetic drum (ঘুরন্ত চৌম্বক ঢোল) ব্যবহার করেছে: IBM 650।
+   - Magnetic core memory দেখা যায় second generation computer-এ।
+   - EDSAC-এর memory-তে শুরুতে 512টি word রাখা যেত, পরে সেটি 1024 করা হয়।
+   - EDSAC-এর logic চলত vacuum tube দিয়ে, তাই এটি first generation computer।
 
    </blockquote>
    </details>
@@ -4716,27 +6127,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 1964.** Chips (integrated circuits, ICs) began to be used inside computers with the third generation of computers, which starts in 1964.
+   **সঠিক উত্তর: (a) 1964।** Chip দিয়ে বানানো computer-এর যুগ, মানে third generation, বইয়ের হিসাবে শুরু হয় 1964 সালে।
 
-   **Why it is right:** An *integrated circuit* (IC), also called a *chip*, puts many transistors, resistors and other parts on one small piece of silicon. It was invented by Jack Kilby (1958) and Robert Noyce (1959). Computer generations are dated by their main switching technology, and the third generation (1964-1971) is defined by ICs. The landmark machine of this start is IBM's System/360 family, announced on 7 April 1964. (Strictly, the System/360 used IBM's hybrid "Solid Logic Technology" modules rather than full monolithic chips, but textbooks mark 1964 as the start of IC-based computers.)
+   **আগে বেসিকটা বুঝি**
 
-   ![Evolution of computers: first generation 1940-1956 vacuum tubes, second 1956-1963 transistors, third 1964-1971 integrated circuits, fourth 1971-present microprocessors, future generation artificial intelligence](images/computer-fundamental-generations-of-computer.webp)
-   *Figure: Generations of computers. Source: GeeksforGeeks.*
+   **Chip**-এর আসল নাম **integrated circuit (IC)**। আগে প্রতিটি transistor (ছোট electronic switch) আলাদা আলাদা বসিয়ে তার দিয়ে জোড়া হতো। IC-তে অনেক transistor ও অন্য অংশ একটি ছোট silicon টুকরার উপর একসাথে বানানো হয়।
 
-   **Why the other options are wrong:**
-   - (b) 1974 is in the fourth generation; microprocessors (Intel 4004, 1971) were already in use.
-   - (c) 1975 is the year of the Altair 8800 personal computer and the founding of Microsoft.
-   - (d) 1981 is the year the IBM PC was launched.
+   - Jack Kilby 1958 সালে প্রথম কাজ করা IC দেখান।
+   - Robert Noyce 1959 সালে silicon দিয়ে ব্যবহারযোগ্য IC বানান।
 
-   **Remember for the exam:**
+   Computer-কে "generation"-এ ভাগ করা হয় ভেতরের মূল যন্ত্রাংশ দেখে:
 
-   | Generation | Years | Technology |
+   ![চার generation-এর সময়রেখা: vacuum tube, transistor, IC বা chip, microprocessor; 1964 থেকে IC](images/computer-fundamental-generation-timeline-0134.svg)
+   *সবুজ ঘরটি দেখুন: 1964 থেকে chip-এর যুগ।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: "Chip" মানে IC।
+   - ধাপ ২: IC দিয়ে চেনা যায় third generation-কে।
+   - ধাপ ৩: এই generation-এর প্রচলিত সময় 1964-1971। শুরুর সাল **1964**, যে বছর IBM System/360 ঘোষণা করা হয়।
+
+   একটু সূক্ষ্ম কথা: System/360-এর ভেতরে পুরোপুরি এক টুকরার IC ছিল না, ছিল SLT নামের মিশ্র circuit। আবার 1961 সালেই আমেরিকার Air Force-এর জন্য IC দিয়ে পরীক্ষামূলক একটি যন্ত্র তৈরি হয়েছিল। তবু পরীক্ষায় third generation-এর শুরুর সাল 1964-ই ধরা হয়, আর অপশনে এর আগের কোনো সাল নেই।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) 1974-এ chip আর নতুন নয়, 1971 থেকেই microprocessor চলছে।
+   - (c) 1975 সালে বাজারে আসে Altair 8800 personal computer।
+   - (d) 1981 হলো IBM PC বাজারে আসার বছর।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Generation | সময় | মূল যন্ত্রাংশ |
    |---|---|---|
-   | First | 1940-1956 | vacuum tubes |
-   | Second | 1956-1963 | transistors |
-   | Third | 1964-1971 | integrated circuits (SSI/MSI) |
-   | Fourth | 1971-present | microprocessors (LSI/VLSI) |
-   | Fifth | present and future | AI, ULSI, parallel processing |
+   | First | 1940-1956 | vacuum tube |
+   | Second | 1956-1963 | transistor |
+   | Third | 1964-1971 | IC (chip) |
+   | Fourth | 1971 থেকে | microprocessor |
+
+   - সালগুলো বইভেদে দু-এক বছর এদিক-ওদিক হয়, কিন্তু যন্ত্রাংশের ক্রম একই থাকে।
 
    </blockquote>
    </details>
@@ -4753,20 +6181,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) Tim Berners-Lee.** Tim Berners-Lee, a British computer scientist, invented the World Wide Web (WWW) at CERN in Geneva in 1989 and is called its father.
+   **সঠিক উত্তর: (গ) টিম বার্নস লি.।** তিনি 1989 সালে CERN-এ কাজ করার সময় World Wide Web-এর ধারণা দেন।
 
-   **Why it is right:** In March 1989, while working at CERN (the European nuclear research lab), Berners-Lee wrote a proposal for an information system that links documents through *hypertext* over the internet. To make it work he created three key things: *HTML* (the language of web pages), *HTTP* (the protocol for sending pages) and the *URL* (the address of a page). He also wrote the first web browser, called WorldWideWeb, and the first web server, CERN httpd. The first website went online on 20 December 1990, and the web was announced to the public in August 1991. In 1994 he founded the W3C (World Wide Web Consortium) to set web standards.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - (ক) Bill Gates co-founded Microsoft (1975).
-   - (খ) Steve Jobs co-founded Apple (1976).
-   - (ঘ) Jeff Bezos founded Amazon (1994).
+   **WWW** বা **Web** হলো একে অপরের সাথে link করা অসংখ্য page-এর জাল। Browser দিয়ে আমরা এই page-গুলো দেখি। একটি page-এর link-এ click করলে আরেক page-এ যাওয়া যায়, এই ধরনের লেখাকে বলে **hypertext**।
 
-   **Remember for the exam:**
-   - Internet vs WWW: the internet is the global network of computers; the web is a service that runs on top of it.
-   - Father of the Internet: Vint Cerf (with Bob Kahn, TCP/IP).
-   - First web browser: WorldWideWeb (later renamed Nexus); first popular graphical browser: Mosaic (1993).
-   - W3C founded in 1994; WWW invented in 1989.
+   অনেকে Internet আর Web-কে এক ভাবেন, কিন্তু দুটি আলাদা:
+
+   - **Internet** হলো পৃথিবীর computer-গুলোকে জোড়া দেওয়া network, অনেকটা রাস্তার মতো।
+   - **Web** হলো সেই রাস্তায় চলা একটি সেবা। Email-ও এমন আরেকটি সেবা।
+
+   **মনে রাখার সহজ উপায়**
+
+   Tim Berners-Lee একজন ব্রিটিশ বিজ্ঞানী। CERN হলো Switzerland-এর Geneva-র কাছে পদার্থবিজ্ঞানের বড় গবেষণাকেন্দ্র। সেখানে নানা দেশের বিজ্ঞানীদের তথ্য ভাগ করে নেওয়ার সহজ উপায় দরকার ছিল। তাই তিনি March 1989-এ একটি প্রস্তাব লেখেন। 1990 সালের শেষ নাগাদ তাঁর হাতে তৈরি হয়ে যায় Web-এর সব মূল অংশ:
+
+   - **HTML**: page লেখার ভাষা
+   - **HTTP**: page আনা-নেওয়ার নিয়ম
+   - **URL**: page-এর ঠিকানা
+   - প্রথম browser ও প্রথম web server
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) বিল গেটস Microsoft-এর সহপ্রতিষ্ঠাতা।
+   - (খ) স্টিভ জবস Apple-এর সহপ্রতিষ্ঠাতা।
+   - (ঘ) জেফ বেজোস Amazon-এর প্রতিষ্ঠাতা। প্রশ্নে নামটি "বেজোফ" ছাপা হয়েছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Web-এর জনক: Tim Berners-Lee, প্রস্তাব 1989, স্থান CERN।
+   - Internet-এর জনক: Vint Cerf ও Robert Kahn (TCP/IP-এর জন্য)।
+   - Web সাধারণ মানুষের কাছে পৌঁছায় 1991 সালে।
+   - **W3C** (World Wide Web Consortium) Web-এর standard ঠিক করে। Berners-Lee এটি গড়েন October 1994-এ।
 
    </blockquote>
    </details>
@@ -4783,23 +6229,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b. Deep Blue.** Deep Blue was a chess-playing computer built by IBM. In 1997 it beat the world chess champion Garry Kasparov in a full match.
+   **সঠিক উত্তর: (b) Deep Blue।** IBM-এর এই computer 1997 সালে দাবার বিশ্বচ্যাম্পিয়ন Garry Kasparov-কে হারায়।
 
-   Deep Blue was a special-purpose computer. It had custom chips that could check millions of chess positions every second and then pick the best move. In 1996 Kasparov won their first match 4–2. In the 1997 rematch Deep Blue won 3½–2½. This was the first time a computer beat a reigning world champion in a match played under normal tournament rules, so it became a famous milestone for *artificial intelligence (AI)*, which means making machines do tasks that normally need human thinking.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **Bright Red, Light Green, Dark Pink** – these are made-up colour names. No IBM computer had these names.
+   দাবায় প্রতিটি চালের পর অনেক রকম পাল্টা চাল হতে পারে। তাই ভালো চাল বের করতে হলে সামনে কী কী ঘটতে পারে, তা যাচাই করতে হয়। Deep Blue ছিল ঠিক এই কাজের জন্য বানানো computer। এতে দাবার জন্য বিশেষ chip ছিল, আর 1997 সালের version প্রতি second-এ প্রায় 200 million (20 কোটি) অবস্থান যাচাই করতে পারত। তারপর সবচেয়ে লাভজনক চালটি বেছে নিত।
 
-   **Remember for the exam:**
+   **মনে রাখার সহজ উপায়**
 
-   | System | Made by | Famous for |
+   Kasparov আর Deep Blue দুবার মুখোমুখি হন:
+
+   | সাল | স্থান | ফল |
    |---|---|---|
-   | Deep Blue | IBM | Beat Kasparov at chess (1997) |
-   | Watson | IBM | Won the TV quiz show *Jeopardy!* (2011) |
-   | AlphaGo | Google DeepMind | Beat Lee Sedol at Go (2016) |
-   | ELIZA | Joseph Weizenbaum (MIT) | Early chatbot (1966) |
+   | 1996 | Philadelphia | Kasparov জেতেন 4-2 |
+   | 1997 | New York | Deep Blue জেতে 3.5-2.5 |
 
-   - The *Turing Test* (Alan Turing, 1950) checks whether a machine can act like a human in conversation.
+   সাধারণ tournament-এর সময়ের নিয়মে কোনো বর্তমান বিশ্বচ্যাম্পিয়নকে match-এ হারানো প্রথম computer এটিই। তাই **AI** (artificial intelligence, মানে যন্ত্রকে দিয়ে বুদ্ধির কাজ করানো)-এর ইতিহাসে ঘটনাটি বিখ্যাত।
+
+   নামটা মনে রাখতে ভাবুন, IBM-এর ডাকনাম **"Big Blue"**। সেখান থেকেই নামে "Blue" এসেছে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Bright Red, (c) Light Green ও (d) Dark Pink শুধু রঙের নাম সাজিয়ে বানানো অপশন। এই নামে IBM-এর কোনো দাবা খেলার computer নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Deep Blue: IBM, দাবা, Kasparov, 1997।
+   - **Watson**: এটিও IBM-এর, তবে দাবা নয়, প্রশ্নোত্তরের TV অনুষ্ঠান *Jeopardy!* জিতেছিল।
+   - **AlphaGo**: Google DeepMind-এর, খেলত Go নামের board game।
+   - Deep Blue প্রথম match হেরেছিল, দ্বিতীয়টি জিতেছিল। প্রশ্নে সাল চাইলে 1997।
 
    </blockquote>
    </details>
@@ -4816,28 +6274,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c. 16.** Unicode was first designed as a 16-bit code, so each character took 16 bits and the code could hold $2^{16} = 65{,}536$ characters.
+   **সঠিক উত্তর: (c) 16।** Unicode শুরুতে 16 bit-এর code হিসেবেই তৈরি হয়েছিল, পরীক্ষায় সেটিই চাওয়া হয়।
 
-   A *character code* gives every letter, digit and symbol a number so that a computer can store text. ASCII used only 7 bits, which is enough for English letters but not for Bangla, Arabic, Chinese and other scripts. Unicode was made to give one unique number to every character of every language. Its first version (Unicode 1.0, 1991) was a 16-bit code, and that is the answer exams expect.
+   **আগে বেসিকটা বুঝি**
 
-   Later (Unicode 2.0, 1996) the range was extended, so today Unicode has 1,114,112 possible code points (U+0000 to U+10FFFF). A character is now stored with an *encoding* such as UTF-8 (1–4 bytes), UTF-16 (2 or 4 bytes) or UTF-32 (always 4 bytes).
+   Computer অক্ষর চেনে না, চেনে শুধু 0 আর 1। তাই প্রতিটি অক্ষরকে একটি নম্বর দিতে হয়। এই নম্বরের তালিকাকে বলে **character code**। যেমন ASCII-তে `A`-এর নম্বর 65।
 
-   **Why the other options are wrong:**
-   - **8** – that is the size of extended ASCII / one byte, not Unicode.
-   - **12** – no standard character code uses 12 bits.
-   - **20** – not the Unicode size; the modern code space needs about 21 bits, not 20.
+   একটি **bit** মানে একটি 0 বা 1-এর ঘর। যত বেশি bit, তত বেশি আলাদা নম্বর বানানো যায়। 1 bit দিয়ে 2টি, 2 bit দিয়ে 4টি, আর n bit দিয়ে $2^n$টি।
 
-   **Remember for the exam:**
+   ASCII 7 bit-এর, তাই মাত্র $2^7 = 128$টি অক্ষর ধরে। ইংরেজির জন্য তা যথেষ্ট, কিন্তু বাংলা, আরবি, চীনা সব ধরাতে গেলে কুলায় না। **Unicode** বানানো হয় সব ভাষার প্রতিটি অক্ষরকে নিজস্ব একটি নম্বর দিতে।
 
-   | Code | Bits | Characters |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Unicode-এর প্রথম version (1991-1995) ছিল 16 bit-এর।
+   - ধাপ ২: 16 bit-এ জায়গা হয় $2^{16} = 65{,}536$টি অক্ষরের।
+   - ধাপ ৩: প্রশ্নের অপশনে তাই উত্তর **16**।
+
+   আজকের অবস্থা একটু আলাদা। 1996 সালের Unicode 2.0 থেকে নম্বরের সীমা বাড়িয়ে `U+10FFFF` করা হয়েছে, যার জন্য 21 bit লাগে। অপশনে 21 নেই, তাই এখানে 16-ই ঠিক।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 8 bit হলো extended ASCII বা EBCDIC-এর মাপ, মোট 256টি অক্ষর।
+   - (b) 12 bit-এর কোনো প্রচলিত character code নেই।
+   - (d) 20 bit-ও Unicode-এর মাপ নয়। আজকের পুরো সীমার জন্য লাগে 21 bit।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Code | Bit | কতটি অক্ষর |
    |---|---|---|
-   | BCD | 4 (6 for old BCD) | digits |
    | ASCII | 7 | 128 |
    | Extended ASCII | 8 | 256 |
-   | EBCDIC | 8 | 256 (IBM mainframes) |
-   | Unicode (original) | 16 | 65,536 |
+   | EBCDIC | 8 | 256 |
+   | Unicode (মূল) | 16 | 65,536 |
 
-   - UTF-8 is the most used encoding on the web and is backward-compatible with ASCII.
+   - এখন Unicode-এর মোট নম্বর বা code point 1,114,112টি।
+   - **UTF-8** অক্ষরপ্রতি 1 থেকে 4 byte নেয়, web-এ এটিই সবচেয়ে বেশি চলে।
+   - **UTF-16** নেয় 2 বা 4 byte, আর **UTF-32** সব সময় 4 byte।
 
    </blockquote>
    </details>
@@ -4854,21 +6326,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d. 1957.** The first artificial satellite, *Sputnik 1*, was launched by the Soviet Union on 4 October 1957.
+   **সঠিক উত্তর: (d) 1957।** প্রথম কৃত্রিম উপগ্রহ Sputnik 1 মহাকাশে যায় 4 October 1957-এ।
 
-   An *artificial satellite* is a man-made object placed in orbit around the Earth. Sputnik 1 was a small metal ball about 58 cm wide with four long radio antennas. It went round the Earth once every 96 minutes and sent simple radio beeps. It stayed in orbit for about three months. Its launch started the "Space Race" between the USSR and the USA, and it also pushed the USA to create ARPA, the agency that later built ARPANET, the network that grew into the Internet.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **1940** – World War II time; rockets could not yet reach orbit.
-   - **1950** – no satellite had been launched yet.
-   - **1960** – by then several satellites were already in orbit.
+   **Satellite** বা উপগ্রহ হলো এমন বস্তু, যা একটি গ্রহের চারদিকে ঘোরে। চাঁদ পৃথিবীর প্রাকৃতিক উপগ্রহ। আর মানুষ বানিয়ে rocket দিয়ে যেটি পাঠায়, সেটি **artificial satellite** বা কৃত্রিম উপগ্রহ। TV সম্প্রচার, আবহাওয়ার ছবি, GPS, সবই এমন satellite দিয়ে চলে।
 
-   **Remember for the exam:**
-   - First US satellite: *Explorer 1*, 31 January 1958.
-   - First human in space: Yuri Gagarin (USSR), 1961.
-   - First Moon landing: Apollo 11, 1969 (Neil Armstrong).
-   - Bangladesh's first satellite: *Bangabandhu Satellite-1*, launched 12 May 2018 (communication satellite).
-   - ARPA was formed in 1958 as a reply to Sputnik; ARPANET started in 1969.
+   **মনে রাখার সহজ উপায়**
+
+   Sputnik 1 পাঠায় Soviet Union (আজকের Russia ও আশপাশের দেশ)। এটি ছিল 58 cm চওড়া একটি চকচকে ধাতব বল, ওজন 83.6 kg, সাথে চারটি antenna। প্রতি 96 minute-এ একবার পৃথিবী ঘুরত আর radio-তে "বিপ বিপ" signal পাঠাত। প্রায় তিন মাস পর, January 1958-এ, বায়ুমণ্ডলে ঢুকে পুড়ে যায়।
+
+   Soviet-রা এগিয়ে যাওয়ায় আমেরিকা চিন্তায় পড়ে। দুটি জিনিস তখন দ্রুত ঘটে:
+
+   - January 1958-এ আমেরিকা পাঠায় নিজের প্রথম satellite **Explorer 1**।
+   - February 1958-এ গড়ে **ARPA** নামের গবেষণা সংস্থা। এই সংস্থার ARPANET থেকেই পরে Internet-এর জন্ম।
+
+   তাই মনে রাখুন: **57-তে Sputnik, 58-তে আমেরিকার জবাব**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 1940-এ দ্বিতীয় বিশ্বযুদ্ধ চলছে, কোনো satellite ছিল না।
+   - (c) 1950-এও কেউ কক্ষপথে কিছু পাঠাতে পারেনি।
+   - (b) 1960-এর আগেই Sputnik 1 ও Explorer 1 চলে গেছে, তাই এটি "প্রথম" নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - প্রথম কৃত্রিম উপগ্রহ: Sputnik 1, Soviet Union, 4 October 1957।
+   - আমেরিকার প্রথম: Explorer 1, 31 January 1958।
+   - বাংলাদেশের প্রথম: Bangabandhu Satellite-1, May 2018। এটি যোগাযোগ satellite, পাঠানো হয় SpaceX-এর Falcon 9 rocket-এ।
 
    </blockquote>
    </details>
@@ -4885,25 +6370,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a. 1000.** In the decimal (SI) system every step up in unit size multiplies by 1000, so 1 terabyte (TB) = 1000 gigabytes (GB).
+   **সঠিক উত্তর: (a) 1000।** Decimal হিসাবে storage-এর প্রতি ধাপ উপরে উঠলে 1000 গুণ হয়, তাই 1 terabyte = 1000 gigabyte।
 
-   Storage can be measured in two ways. The *decimal* (SI) way uses powers of 10, so kilo = $10^3$, mega = $10^6$, giga = $10^9$ and tera = $10^{12}$. Disk makers use this way. The *binary* way uses powers of 2, so each step is $2^{10} = 1024$. In binary, 1 TB = 1024 GB. The question clearly says "decimal system", so the answer is 1000.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **720, 1950, 1970** – none of these is a power of 10 or 1024; they are just random numbers.
+   **Byte** হলো data মাপার একক, 1 byte = 8 bit। বড় মাপের জন্য byte-এর আগে শব্দ যোগ হয়, যেমন kilo, mega, giga, tera। এগুলো গোনার দুটি নিয়ম আছে:
 
-   **Remember for the exam:**
+   - **Decimal (SI) নিয়ম:** 10-এর ঘাত ধরে গোনা হয়। প্রতি ধাপে $10^3 = 1000$ গুণ। Hard disk কোম্পানিগুলো এভাবে মাপ লেখে।
+   - **Binary নিয়ম:** 2-এর ঘাত ধরে গোনা হয়। প্রতি ধাপে $2^{10} = 1024$ গুণ। Windows-এ disk-এর মাপ দেখাতে এই হিসাব চলে।
 
-   | Unit | Decimal (SI) | Binary |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে লেখা আছে "in the **decimal** system", তাই প্রতি ধাপে 1000 গুণ।
+   - ধাপ ২: ক্রমটি হলো KB, MB, GB, TB। GB-এর ঠিক পরের ধাপ TB।
+   - ধাপ ৩: মাঝে মাত্র এক ধাপ, তাই 1 TB = 1000 GB।
+
+   মিলিয়ে দেখি: 1 TB = $10^{12}$ byte, 1 GB = $10^9$ byte।
+
+   $$\frac{10^{12}}{10^{9}} = 10^{3} = 1000$$
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) 720, (c) 1950 ও (d) 1970 এলোমেলো সংখ্যা। কোনোটিই 1000 বা 1024 নয়, তাই কোনো নিয়মেই মেলে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | একক | Decimal | Binary |
    |---|---|---|
-   | 1 KB | 1000 B | 1024 B |
+   | 1 KB | 1000 byte | 1024 byte |
    | 1 MB | 1000 KB | 1024 KB |
    | 1 GB | 1000 MB | 1024 MB |
    | 1 TB | 1000 GB | 1024 GB |
-   | 1 PB | 1000 TB | 1024 TB |
 
-   - Order: KB < MB < GB < TB < PB < EB < ZB < YB.
-   - The strict binary names are KiB, MiB, GiB, TiB (kibi, mebi, gibi, tebi).
+   - প্রশ্নে "decimal" থাকলে 1000, "binary" থাকলে 1024। কিছু না বললে অপশন দেখে ঠিক করুন, অনেক পরীক্ষায় 1024 ধরা হয়।
+   - Binary মাপের আলাদা নামও আছে: KiB, MiB, GiB, TiB।
+   - এই কারণেই 1 TB-এর নতুন disk Windows-এ প্রায় 931 GB দেখায়: $10^{12} \div 2^{30} \approx 931$।
 
    </blockquote>
    </details>
@@ -4920,19 +6421,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) Tim Berners-Lee.** Tim Berners-Lee, an English scientist working at CERN in Geneva, proposed the World Wide Web in March 1989.
+   **সঠিক উত্তর: (d) Tim Berners-Lee।** এই ইংরেজ বিজ্ঞানী March 1989-এ CERN-এ বসে World Wide Web-এর প্রস্তাব লেখেন।
 
-   The *World Wide Web* (WWW) is a system of linked pages that you open with a browser. It runs on top of the *Internet*, which is the global network of connected computers. They are not the same thing: the Internet is the roads, and the Web is one service that uses those roads. To build the Web, Berners-Lee created three key parts: **HTML** (the language of web pages), **HTTP** (the rule for sending pages) and **URL** (the address of a page). He also wrote the first browser, called *WorldWideWeb*, and the first web server, *CERN httpd*. The first website went online on 20 December 1990.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **Vint Cerf** and **Robert Elliot Kahn** – they designed TCP/IP and are called the "fathers of the Internet", not the Web.
-   - **Alan Turing** – a pioneer of computer science and AI; he died in 1954, long before the Web.
+   **World Wide Web** হলো browser দিয়ে দেখা যায়, এমন link করা page-এর বিশাল ভাণ্ডার। এটি চলে **Internet**-এর উপর, আর Internet হলো computer-এ computer-এ সংযোগের network। এই প্রশ্নের অপশনগুলো ঠিক এই পার্থক্যটাই পরীক্ষা করছে: কে Internet বানিয়েছেন আর কে Web।
 
-   **Remember for the exam:**
-   - Web invented: 1989 (proposal), first site: 1990, at CERN.
-   - First graphical browser that became popular: Mosaic (1993).
-   - Berners-Lee founded the W3C (World Wide Web Consortium) in 1994, which makes web standards.
-   - Internet's ancestor: ARPANET (1969).
+   Web চলতে তিনটি জিনিস লাগে, তিনটিই Berners-Lee ঠিক করে দেন। ধরুন আপনি `http://example.com/news.html` লিখলেন:
+
+   - পুরো লেখাটি **URL**, মানে page-এর ঠিকানা।
+   - `http` হলো **HTTP**, মানে page আনার নিয়ম।
+   - `news.html` ফাইলটি **HTML**-এ লেখা, মানে page সাজানোর ভাষায়।
+
+   **মনে রাখার সহজ উপায়**
+
+   প্রশ্নে তিনটি সূত্র আছে: "English scientist", "World Wide Web" এবং "1989"। CERN-এর বিজ্ঞানীদের মধ্যে তথ্য ভাগ করার জন্য Berners-Lee 1989 সালে প্রস্তাব দেন, 1990 সালের শেষে প্রথম browser আর server চালু করেন, 1991 সালে software-টি সবার জন্য ছাড়েন। তিনটি সাল পরপর: **89 প্রস্তাব, 90 তৈরি, 91 প্রকাশ**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Vint Cerf আমেরিকান। তিনি Internet-এর মূল নিয়ম TCP/IP-এর সহনির্মাতা, Web-এর নন।
+   - (b) Robert Elliot Kahn-ও TCP/IP-এর সহনির্মাতা। Cerf ও Kahn-কে "Internet-এর জনক" বলা হয়।
+   - (c) Alan Turing ইংরেজ বিজ্ঞানী ঠিকই, কিন্তু মারা যান 1954 সালে। তিনি computer science ও AI-এর পথিকৃৎ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - "Father of the Web" = Tim Berners-Lee, "Father of the Internet" = Vint Cerf (ও Robert Kahn)।
+   - Web-এর জন্মস্থান: CERN, Geneva।
+   - Internet-এর পূর্বসূরি: ARPANET (1969)।
+   - Berners-Lee 1994 সালে W3C গড়েন, যারা Web-এর standard বানায়।
 
    </blockquote>
    </details>
@@ -4949,21 +6465,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) Ada Lovelace.** Ada Lovelace is called the first computer programmer because she published a step-by-step method (an algorithm) for Charles Babbage's Analytical Engine in 1843.
+   **সঠিক উত্তর: (b) Ada Lovelace।** 1843 সালে তিনি একটি যন্ত্রের জন্য ধাপে ধাপে হিসাবের নির্দেশ লিখে প্রকাশ করেন, যাকে প্রথম প্রকাশিত computer program ধরা হয়।
 
-   Ada Lovelace was an English mathematician. She translated an article about Babbage's *Analytical Engine*, a planned general-purpose mechanical computer, and added long notes of her own. In her "Note G" she wrote out, in full detail, how the machine could compute *Bernoulli numbers*. This is often called the first published computer program. The machine was never built, so the program never ran, but the idea was complete. She also saw that such a machine could work on symbols such as music, not just numbers.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **Alan Turing** – father of theoretical computer science and AI (Turing machine, Turing test), not the first programmer.
-   - **Charles Babbage** – designed the engines and is called the father of the computer.
-   - **None of the above** – wrong, because Ada Lovelace is listed.
+   **Program** মানে যন্ত্রকে দেওয়া ধাপে ধাপে নির্দেশ। আর যিনি সেই নির্দেশ লেখেন, তিনি **programmer**। তাই programmer হতে হলে নিজে যন্ত্র বানাতে হয় না।
 
-   **Remember for the exam:**
-   - The **Ada** programming language (US Department of Defense) is named after her.
-   - Father of the computer: Charles Babbage.
-   - Father of the modern computer / computer science: Alan Turing.
-   - First electronic general-purpose computer: ENIAC (1945–46).
-   - Ada Lovelace Day is celebrated on the second Tuesday of October.
+   1830-এর দশকে গণিতবিদ Charles Babbage একটি যন্ত্রের নকশা করেন, নাম **Analytical Engine**। চাকা-gear-এর এই যন্ত্র punched card থেকে নির্দেশ পড়ে নানা রকম হিসাব করতে পারত। তবে যন্ত্রটি শেষ পর্যন্ত বানানো হয়নি।
+
+   **মনে রাখার সহজ উপায়**
+
+   Ada Lovelace ছিলেন ইংরেজ গণিতবিদ। তিনি Analytical Engine নিয়ে লেখা একটি প্রবন্ধ অনুবাদ করেন, সাথে নিজের লম্বা টীকা যোগ করেন। শেষ টীকাটির নাম **Note G**। সেখানে দেখান, যন্ত্রটি কোন ধাপের পর কোন ধাপ করলে **Bernoulli number** (গণিতের একটি বিশেষ সংখ্যার সারি) বের হবে।
+
+   যন্ত্রটাই ছিল না, তাই program-টি কখনো চালানো যায়নি। তবু নির্দেশটি সম্পূর্ণ ছিল।
+
+   কিছু ইতিহাসবিদ বলেন, Babbage নিজেও আগে এমন নির্দেশ লিখেছিলেন, তবে প্রকাশ করেননি। তাই প্রচলিত উত্তর Ada Lovelace-ই।
+
+   সহজ করে মনে রাখুন: **Babbage যন্ত্রের নকশা করেছেন, Ada তার program লিখেছেন।**
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Alan Turing অনেক পরের মানুষ (বিশ শতক)। তাঁকে আধুনিক computer science-এর জনক বলা হয়।
+   - (c) Charles Babbage computer-এর জনক, কারণ নকশা তাঁর। "প্রথম programmer" খেতাবটি তাঁর নয়।
+   - (d) উত্তর (b)-তে আছে, তাই "None of the above" হয় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - প্রথম programmer: Ada Lovelace (1843, Note G, Bernoulli number)।
+   - Computer-এর জনক: Charles Babbage।
+   - আধুনিক computer science-এর জনক: Alan Turing।
+   - **Ada** নামের programming language তাঁর নামেই রাখা।
 
    </blockquote>
    </details>
@@ -4980,27 +6511,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) real numbers.** The set of real numbers contains every integer and every decimal value, so it is the only option that includes both.
+   **সঠিক উত্তর: (C) real numbers।** Real number-এর দলে পূর্ণ সংখ্যা আর দশমিক সংখ্যা দুটোই পড়ে।
 
-   A *set of numbers* is a group of numbers that share a rule. The sets fit inside each other like boxes:
+   **আগে বেসিকটা বুঝি**
 
-   - **Natural numbers** – 1, 2, 3, … (counting numbers).
-   - **Whole numbers** – 0, 1, 2, 3, … (natural numbers plus 0).
-   - **Integers** – …, −2, −1, 0, 1, 2, … (whole numbers plus negatives).
-   - **Rational numbers** – any number that can be written as $p/q$ with $q \neq 0$, such as 0.5 or 4/3.
-   - **Real numbers** – all rational numbers plus *irrational* numbers such as $\sqrt{2}$ and $\pi$, whose decimals never end or repeat.
+   **Set** মানে একই রকম জিনিসের একটি দল। সংখ্যারও এমন কয়েকটি দল আছে, আর প্রতিটি বড় দলের ভেতরে ছোট দলটি পুরোপুরি থাকে:
 
-   So every decimal value (ending, repeating or never-ending) and every integer lies in the real numbers.
+   - **Natural number:** গোনার সংখ্যা, 1, 2, 3, ...
+   - **Whole number:** ওগুলোর সাথে 0 যোগ, মানে 0, 1, 2, 3, ...
+   - **Integer:** সাথে ঋণাত্মক সংখ্যাও, ..., −2, −1, 0, 1, 2, ...
+   - **Rational number:** ভগ্নাংশ হিসেবে লেখা যায় এমন সংখ্যা, যেমন 0.5 = 1/2 বা 0.333... = 1/3
+   - **Real number:** সব rational আর সব **irrational**। Irrational-এর দশমিক কখনো শেষ হয় না, আবার একই অংশ ঘুরেফিরেও আসে না, যেমন $\sqrt{2}$ = 1.41421... ও $\pi$ = 3.14159...
 
-   **Why the other options are wrong:**
-   - **A) whole numbers** – no negatives and no decimals, such as 2.5.
-   - **B) natural numbers** – no 0, no negatives, no decimals.
-   - **D) integers** – no decimals or fractions.
+   ![একটির ভেতরে আরেকটি বাক্স: natural, whole, integer, rational, সবচেয়ে বাইরে real](images/computer-fundamental-number-sets-nested-0142.svg)
+   *সবচেয়ে বাইরের সবুজ বাক্সটি দেখুন: বাকি সব দল এর ভেতরে।*
 
-   **Remember for the exam:**
-   - Chain: Natural ⊂ Whole ⊂ Integers ⊂ Rational ⊂ Real ⊂ Complex.
-   - Irrational examples: $\sqrt{2}$, $\sqrt{3}$, $\pi$, $e$.
-   - 0 is a whole number and an integer, but not a natural number (in the school convention).
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রশ্ন চায় এমন দল, যাতে **সব দশমিক** এবং **সব integer** আছে। কয়েকটি সংখ্যা দিয়ে পরীক্ষা করি:
+
+   | সংখ্যা | Natural | Whole | Integer | Real |
+   |---|---|---|---|---|
+   | 7 | আছে | আছে | আছে | আছে |
+   | 0 | নেই | আছে | আছে | আছে |
+   | −3 | নেই | নেই | আছে | আছে |
+   | 2.5 | নেই | নেই | নেই | আছে |
+
+   শুধু শেষ column-এ সব ঘরে "আছে"। তাই উত্তর real numbers।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Whole number-এ −3 নেই, 2.5-ও নেই।
+   - (B) Natural number-এ 0, ঋণাত্মক বা দশমিক, কোনোটাই নেই।
+   - (D) Integer-এ দশমিক নেই। প্রশ্নে দশমিকও চাওয়া হয়েছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ক্রম: Natural ⊂ Whole ⊂ Integer ⊂ Rational ⊂ Real। এখানে ⊂ মানে "এর ভেতরে থাকে"।
+   - $\sqrt{2}$, $\sqrt{3}$, $\pi$, $e$ irrational, কিন্তু real।
+   - Programming-এ integer রাখা হয় `int`-এ, দশমিক সংখ্যা রাখা হয় `float` বা `double`-এ।
 
    </blockquote>
    </details>
@@ -5017,19 +6566,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Christopher Latham Sholes.** Christopher Latham Sholes, an American newspaper editor and printer, designed the QWERTY keyboard layout in the early 1870s for his typewriter.
+   **সঠিক উত্তর: (B) Christopher Latham Sholes।** 1870-এর দশকের শুরুতে নিজের typewriter-এর জন্য তিনি QWERTY সাজটি তৈরি করেন।
 
-   *QWERTY* is named after the first six letters on the top letter row of the keyboard. Sholes built it for the *Sholes and Glidden typewriter*, with help from Carlos Glidden and Samuel Soulé. In 1873 the rights were sold to E. Remington and Sons, who began selling the machine in 1874. A popular story says the letters were spread out so that the metal type-bars would not jam when common letter pairs were typed fast. The layout became a standard and was later copied to computer keyboards.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **A) Steve Jobs** – co-founder of Apple; he did not design QWERTY.
-   - **C) Brain Sams** and **D) Anderson Palimar** – not real inventors linked with the keyboard; they are made-up distractors.
+   আপনার keyboard-এর অক্ষরের সবচেয়ে উপরের সারিটি বাম দিক থেকে পড়ুন: **Q, W, E, R, T, Y**। এই ছয়টি অক্ষর থেকেই সাজটির নাম **QWERTY**।
 
-   **Remember for the exam:**
-   - Other keyboard layouts: **Dvorak** (by August Dvorak, 1936, for faster typing), **AZERTY** (France), **QWERTZ** (Germany).
-   - A standard PC keyboard has about 101–104 keys.
-   - Keys like F1–F12 are *function keys*; Ctrl, Alt, Shift are *modifier keys*.
-   - The keyboard is the most common *input device*.
+   ![QWERTY keyboard-এর অক্ষরের সাজ](images/computer-fundamental-qwerty-keyboard-layout.png)
+   *উপরের অক্ষরের সারির প্রথম ছয়টি key দেখুন।*
+
+   এই সাজ computer-এর চেয়ে অনেক পুরোনো। এটি এসেছে **typewriter** থেকে, মানে যে যন্ত্রে key চাপলে একটি ধাতব হাত (typebar) কাগজে গিয়ে অক্ষর ছাপে।
+
+   **মনে রাখার সহজ উপায়**
+
+   প্রথমে key-গুলো অনেকটা ABC ক্রমে ছিল। মুশকিল হলো, পাশাপাশি দুটি key দ্রুত চাপলে ধাতব হাত দুটি একে অপরের সাথে আটকে যেত। প্রচলিত ব্যাখ্যা হলো, Sholes ও তাঁর সঙ্গীরা তাই বারবার পরীক্ষা করে সাজ বদলান, যাতে একসাথে বেশি আসা অক্ষরগুলো দূরে থাকে। কারণটি নিয়ে ইতিহাসবিদদের মধ্যে অবশ্য ভিন্নমতও আছে।
+
+   - 1868: Sholes ও সঙ্গীরা typewriter-এর patent পান।
+   - 1873: Remington কোম্পানি যন্ত্রটি বানানোর দায়িত্ব নেয়।
+   - 1874: *Sholes and Glidden* typewriter বাজারে আসে।
+
+   পরে computer-এর keyboard-ও একই সাজ নিয়ে নেয়, কারণ মানুষ তাতেই অভ্যস্ত ছিল।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Steve Jobs Apple-এর সহপ্রতিষ্ঠাতা। QWERTY তাঁর জন্মেরও বহু আগের।
+   - (C) Brain Sams ও (D) Anderson Palimar নামে keyboard আবিষ্কারের সাথে যুক্ত কারও কথা জানা যায় না, শুধু অপশন ভরাতে দেওয়া।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - QWERTY = Christopher Latham Sholes, typewriter, 1870-এর দশক।
+   - অন্য সাজ: **Dvorak** (দ্রুত লেখার জন্য), **AZERTY** (France), **QWERTZ** (Germany)।
+   - Keyboard একটি input device।
 
    </blockquote>
    </details>
@@ -5046,28 +6613,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Gigabyte.** In the list, gigabyte is the smallest unit, because the order is gigabyte < terabyte < petabyte < zettabyte.
+   **সঠিক উত্তর: (B) Gigabyte।** চারটি এককের মধ্যে gigabyte সবার আগে আসে, তাই এটিই সবচেয়ে ছোট।
 
-   Each storage unit is about 1000 times (decimal) or 1024 times (binary) bigger than the one before it. So we can just place the units in order and pick the first one:
+   **আগে বেসিকটা বুঝি**
 
-   | Unit | Symbol | Decimal size |
+   Computer-এ data মাপা হয় **byte**-এ। একটি ইংরেজি অক্ষর রাখতে সাধারণত 1 byte লাগে। বড় মাপের জন্য byte-এর আগে একটি শব্দ বসে, আর প্রতিটি নতুন শব্দ মানে আগেরটির 1000 গুণ (binary হিসাবে 1024 গুণ)।
+
+   ভাবুন টাকার মতো: হাজার, লাখ, কোটি। নামের ক্রম জানলেই ছোট-বড় বলা যায়, আলাদা করে হিসাব লাগে না।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: পুরো ক্রমটি লিখি: KB, MB, **GB**, **TB**, **PB**, EB, **ZB**, YB। মোটা অক্ষরের চারটি অপশনে আছে।
+   - ধাপ ২: byte-এ বদলে দেখি:
+
+   | একক | কত byte (decimal) | GB-এর কত গুণ |
    |---|---|---|
-   | Gigabyte | GB | $10^9$ bytes |
-   | Terabyte | TB | $10^{12}$ bytes |
-   | Petabyte | PB | $10^{15}$ bytes |
-   | Exabyte | EB | $10^{18}$ bytes |
-   | Zettabyte | ZB | $10^{21}$ bytes |
-   | Yottabyte | YB | $10^{24}$ bytes |
+   | Gigabyte (GB) | $10^9$ | 1 |
+   | Terabyte (TB) | $10^{12}$ | 1,000 |
+   | Petabyte (PB) | $10^{15}$ | 1,000,000 |
+   | Zettabyte (ZB) | $10^{21}$ | 1,000,000,000,000 |
 
-   **Why the other options are wrong:**
-   - **A) Zettabyte** – the largest in this list ($10^{21}$ bytes).
-   - **C) Petabyte** – 1000 TB, much bigger than a GB.
-   - **D) Terabyte** – 1000 GB, so bigger than a GB.
+   - ধাপ ৩: সবচেয়ে ছোট ঘাত 9, সেটি gigabyte-এর।
 
-   **Remember for the exam:**
-   - Full order: bit < nibble (4 bits) < byte (8 bits) < KB < MB < GB < TB < PB < EB < ZB < YB.
-   - A memory trick: "**K**ing **M**ike **G**ave **T**om **P**eter's **E**xtra **Z**ebra **Y**esterday".
-   - Newer SI prefixes (2022): ronna ($10^{27}$) and quetta ($10^{30}$).
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Zettabyte এই তালিকার সবচেয়ে **বড়**।
+   - (C) Petabyte = 1000 TB, তাই terabyte-এর চেয়েও বড়।
+   - (D) Terabyte = 1000 GB, gigabyte-এর ঠিক পরের ধাপ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ছোট থেকে বড়: bit, nibble (4 bit), byte (8 bit), KB, MB, GB, TB, PB, EB, ZB, YB।
+   - ঘাত প্রতি ধাপে 3 করে বাড়ে: K = 3, M = 6, G = 9, T = 12, P = 15, E = 18, Z = 21, Y = 24।
+   - 2022 সালে আরও বড় দুটি নাম যোগ হয়েছে: ronna ($10^{27}$) ও quetta ($10^{30}$)।
+   - প্রশ্নে "smallest" না "largest" চেয়েছে, আগে সেটা দেখে নিন।
 
    </blockquote>
    </details>
@@ -5084,29 +6663,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c. Fourth generation.** Microprocessors were first used in fourth-generation computers, which began in 1971 when Intel made the 4004, the first microprocessor.
+   **সঠিক উত্তর: (c) Fourth generation।** Microprocessor আসে 1971 সালে, আর সেখান থেকেই fourth generation computer শুরু।
 
-   A *microprocessor* is a single chip that holds the whole CPU (the control unit and the arithmetic logic unit). Before it, a CPU was built from many separate parts or many chips. Putting the whole CPU on one chip was possible because of **VLSI** (Very Large Scale Integration), which packs thousands or more transistors onto one chip. This made computers small and cheap enough for homes and offices, so personal computers such as the Apple II and IBM PC appeared in this generation.
+   **আগে বেসিকটা বুঝি**
 
-   ![Timeline of five computer generations: first vacuum tubes, second transistors, third integrated circuits, fourth microprocessors, fifth artificial intelligence](images/computer-fundamental-generations-of-computer.webp)
-   *Figure: The five generations of computers and their main technology. Source: GeeksforGeeks.*
+   **CPU** হলো computer-এর যে অংশ হিসাব করে আর নির্দেশ মেনে কাজ চালায়। আগে একটি CPU বানাতে অনেক আলাদা যন্ত্রাংশ বা অনেকগুলো chip লাগত। **Microprocessor** মানে পুরো CPU-টি **একটিমাত্র chip**-এ।
 
-   **Why the other options are wrong:**
-   - **a. Second generation** – used transistors.
-   - **b. Third generation** – used integrated circuits (ICs) with SSI/MSI, not a full CPU on one chip.
-   - **d. Fifth generation** – focuses on artificial intelligence and parallel processing; microprocessors already existed.
+   এই পর্যন্ত আসতে যন্ত্রাংশ ধাপে ধাপে ছোট হয়েছে:
 
-   **Remember for the exam:**
+   - প্রথমে **vacuum tube**: কাচের নল, একটি নল একটি switch-এর কাজ করে।
+   - তারপর **transistor**: একই কাজ, আকারে অনেক ছোট।
+   - তারপর **IC** বা chip: এক টুকরায় অনেকগুলো transistor।
+   - শেষে **microprocessor**: এক chip-এ পুরো CPU।
 
-   | Generation | Period | Main technology | Examples |
+   প্রতিটি ধাপ এক একটি generation।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: উপরের তালিকায় microprocessor আছে চার নম্বরে, তাই **fourth** generation।
+   - ধাপ ২: সাল দিয়ে মিলাই। প্রথম বাণিজ্যিক microprocessor **Intel 4004** বের হয় 15 November 1971-এ। Fourth generation-ও ধরা হয় 1971 থেকে।
+   - ধাপ ৩: নামেও মিল আছে: **4**004 এবং **4**th generation।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Second generation-এ ছিল আলাদা আলাদা transistor।
+   - (b) Third generation-এ ছিল IC, কিন্তু একটি IC-তে তখন পুরো CPU ধরত না।
+   - (d) Fifth generation বলতে AI-ভিত্তিক computer বোঝানো হয়। Microprocessor তার আগেই এসে গেছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Generation | সময় (প্রায়) | মূল যন্ত্রাংশ | উদাহরণ |
    |---|---|---|---|
-   | First | 1940–1956 | Vacuum tubes | ENIAC, UNIVAC, IBM 650 |
-   | Second | 1956–1963 | Transistors | IBM 1401, IBM 7090 |
-   | Third | 1964–1971 | Integrated circuits | IBM 360, PDP-11 |
-   | Fourth | 1971–present | Microprocessors (VLSI) | IBM PC, Apple II |
-   | Fifth | present and beyond | AI, ULSI | AI systems, robots |
+   | First | 1940-1956 | vacuum tube | ENIAC, IBM 650 |
+   | Second | 1956-1963 | transistor | IBM 1401, IBM 1620 |
+   | Third | 1964-1971 | IC | IBM System/360 |
+   | Fourth | 1971 থেকে | microprocessor | IBM PC, Apple II |
+   | Fifth | বর্তমান ও ভবিষ্যৎ | AI | গবেষণাধীন |
 
-   - First microprocessor: Intel 4004 (4-bit, 1971).
+   - Intel 4004 ছিল 4 bit-এর, এতে transistor ছিল প্রায় 2,300টি।
+   - Fourth generation-এর সাথে জড়িত শব্দ: LSI, VLSI (এক chip-এ বহু হাজার transistor), personal computer।
 
    </blockquote>
    </details>
@@ -5123,27 +6718,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Speed.** An analog computer works on continuous signals and gives its result almost instantly, so for its own kind of problem it is faster than a digital computer, but it is less accurate.
+   **সঠিক উত্তর: (A) Speed।** Analog computer ধাপে ধাপে গোনে না, পুরো হিসাব একসাথে হয়ে যায়, তাই নিজের ধরনের কাজে এটি দ্রুত।
 
-   An *analog computer* uses continuously changing physical quantities, such as voltage, to stand for numbers. The circuit itself behaves like the equation, so the answer appears as soon as the input changes, with no step-by-step calculation. A *digital computer* works with discrete digits (0 and 1) and solves a problem through many small steps. For problems such as differential equations, simulations and measuring instruments, the analog machine solves all parts at the same moment, which is why exams say analog is better in speed.
+   **আগে বেসিকটা বুঝি**
 
-   Note: some tutorial tables say digital computers are faster for general-purpose work. That is true for general tasks, but among the four options, speed is the only one where the analog machine can win.
+   **Analog** মানে যা একটানা বদলায়, মাঝে কোনো ফাঁক নেই। যেমন পারদের thermometer: পারদ 36 থেকে 37-এ ওঠার সময় মাঝের সব মান পার হয়। **Analog computer** এভাবে voltage-এর মতো একটানা পরিমাণ দিয়ে সংখ্যা বোঝায়।
 
-   **Why the other options are wrong:**
-   - **B) Accuracy** – digital computers are far more accurate; analog results suffer from noise and drift.
-   - **C) Reliability** – digital computers are more reliable.
-   - **D) Automatic** – digital computers are more automatic and programmable.
+   **Digital** মানে আলাদা আলাদা ধাপ। **Digital computer** সবকিছু 0 আর 1-এ ভেঙে একটার পর একটা ধাপে হিসাব করে।
 
-   **Remember for the exam:**
+   ![বামে analog signal-এর মসৃণ ঢেউ, ডানে digital signal-এর 0 আর 1-এর ধাপ](images/computer-fundamental-analog-vs-digital-signal-0146.svg)
+   *বামের ঢেউ মসৃণ, ডানেরটি শুধু 0 আর 1-এ লাফায়।*
 
-   | Point | Analog | Digital |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Analog computer-এ circuit-টাকেই সমীকরণের মতো করে সাজানো হয়। Input voltage দিলে output voltage-ই উত্তর।
+   - ধাপ ২: সব অংশ একই সময়ে (parallel) কাজ করে, তাই ফল প্রায় সাথে সাথে পাওয়া যায়। এই কারণে differential equation বা simulation-এ পুরোনো digital computer-এর চেয়ে এটি অনেক দ্রুত ছিল।
+   - ধাপ ৩: কিন্তু voltage মাপতে সামান্য ভুল থাকেই। সাধারণত 3-4টি অঙ্ক পর্যন্ত ঠিক পাওয়া যায়। তাই accuracy-তে analog এগিয়ে নেই।
+
+   চারটি অপশনের মধ্যে শুধু speed-এই analog জিততে পারে। তবে মনে রাখবেন, সাধারণ কাজে আজকের digital computer দ্রুত, আর কিছু বইয়ের তালিকায় digital-কেই বেশি দ্রুত লেখা থাকে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) Accuracy: digital-এ মান 0 আর 1, তাই মাপার ভুল ঢোকে না। এখানে digital এগিয়ে।
+   - (C) Reliability: তাপমাত্রা বা noise-এ analog-এর ফল নড়ে যায়, digital-এর সহজে নয়।
+   - (D) Automatic: program বদলে নানা কাজ নিজে নিজে করানো digital-এ সহজ। Analog-এ নতুন কাজে অনেক সময় circuit নতুন করে সাজাতে হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | বিষয় | Analog | Digital |
    |---|---|---|
-   | Data | Continuous | Discrete (0/1) |
-   | Accuracy | Low | High |
-   | Memory | Very little | Large |
-   | Examples | Speedometer, thermometer, voltmeter | PC, laptop, calculator |
+   | Data | একটানা | 0 ও 1 |
+   | Accuracy | কম | বেশি |
+   | উদাহরণ | কাঁটাওয়ালা speedometer, slide rule | PC, calculator |
 
-   - *Hybrid computer* = analog + digital, e.g. ICU patient monitors and petrol pump machines.
+   - **Hybrid computer** দুটির মিশ্রণ: analog-এর গতি আর digital-এর accuracy।
 
    </blockquote>
    </details>
@@ -5160,21 +6768,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) 20.** ENIAC could store 20 numbers in its internal memory, because it had 20 *accumulators*, and each accumulator held one signed 10-digit decimal number.
+   **সঠিক উত্তর: (B) 20।** ENIAC-এর ভেতরে সংখ্যা রাখার ঘর ছিল 20টি, প্রতি ঘরে একটি করে সংখ্যা।
 
-   **ENIAC** (Electronic Numerical Integrator and Computer) was the first general-purpose electronic digital computer. It was built by John Mauchly and J. Presper Eckert at the University of Pennsylvania and was finished in 1945. An *accumulator* is a register that both stores a number and adds to it. ENIAC had no separate main memory, so its 20 accumulators were its only working storage. That is why it could hold only 20 numbers at a time. A small 100-word core memory was added much later, in 1953.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **A) 100** – this is the size of the core memory added in 1953, not the original internal storage.
-   - **C) 80** and **D) 40** – ENIAC never had that many accumulators.
+   **Internal memory** মানে computer-এর নিজের ভেতরের জায়গা, যেখানে হিসাবের সময় সংখ্যা রাখা হয়। আজকের computer-এ এই কাজ করে RAM, যেখানে কোটি কোটি সংখ্যা ধরে।
 
-   **Remember for the exam:**
-   - About 18,000 vacuum tubes, more than 30 tons, filled a large room.
-   - Worked in **decimal**, not binary.
-   - Programmed by setting switches and plugging cables, not by stored programs.
-   - **EDVAC** introduced the *stored-program* idea (John von Neumann).
-   - **UNIVAC I** (1951) was the first commercial computer in the USA.
-   - ENIAC is a first-generation (vacuum tube) computer.
+   ENIAC (1945) ছিল প্রথম general-purpose electronic computer। তাতে RAM-এর মতো আলাদা memory ছিল না। ছিল **accumulator**। এটি একই সাথে দুটি কাজ করত: একটি সংখ্যা **ধরে রাখত**, আবার নতুন সংখ্যা এলে তার সাথে **যোগ করত**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: ENIAC-এ accumulator ছিল 20টি।
+   - ধাপ ২: প্রতিটিতে থাকত 1টি সংখ্যা, 10 অঙ্কের, সাথে plus বা minus চিহ্ন।
+   - ধাপ ৩: তাই একসাথে রাখা যেত 20 × 1 = **20টি** সংখ্যা।
+
+   এত কম জায়গায় data আর program দুটো রাখা যেত না। তাই program দিতে হতো switch ঘুরিয়ে আর তার (cable) লাগিয়ে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) 100 সংখ্যাটির একটি কারণ আছে। 1953 সালে ENIAC-এ 100 word-এর আলাদা core memory যোগ করা হয়। কিন্তু সেটি মূল internal memory নয়, আট বছর পরে লাগানো অংশ।
+   - (C) 80 আর (D) 40 ENIAC-এর accumulator-এর সংখ্যা নয়, শুধু বিভ্রান্ত করতে দেওয়া।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ENIAC: 20 accumulator, প্রতিটিতে 10 অঙ্কের decimal সংখ্যা।
+   - হিসাব করত **decimal**-এ, binary-তে নয়।
+   - প্রায় 18,000 vacuum tube, ওজন প্রায় 30 টন, first generation।
+   - বানিয়েছেন Mauchly ও Eckert, University of Pennsylvania।
+   - Program memory-তে রাখার (stored program) ধারণা আসে পরের computer **EDVAC**-এর নকশায়।
 
    </blockquote>
    </details>
@@ -5191,27 +6812,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) AT Computers.** When computers are classified by *model*, the classes are XT, AT and PS/2, so AT computers is the class based on model.
+   **সঠিক উত্তর: (D) AT Computers।** XT, AT ও PS/2 হলো IBM-এর personal computer-এর model-এর নাম, তাই model ধরে ভাগ করলে AT পাওয়া যায়।
 
-   Computers can be grouped in several ways. By **working principle** (how they handle data) they are analog, digital or hybrid. By **size** they are micro, mini, mainframe and super computers. By **model** they are named after IBM's personal computer lines:
+   **আগে বেসিকটা বুঝি**
 
-   - **XT** (eXtended Technology) – early PCs with the 8086/8088 processor and an 8-bit data bus.
-   - **AT** (Advanced Technology) – IBM PC/AT, released in 1984 with the 80286 processor and a 16-bit bus.
-   - **PS/2** (Personal System/2) – IBM's 1987 line, which introduced the PS/2 mouse and keyboard ports and VGA.
+   একই জিনিসকে নানা দিক থেকে ভাগ করা যায়। যেমন গাড়িকে ভাগ করা যায় জ্বালানি দিয়ে (petrol, electric), আবার model-এর নাম দিয়েও। Computer-এর ভাগও এমন:
 
-   **Why the other options are wrong:**
-   - **A) Digital Computers**, **B) Hybrid Computers**, **C) Analog Computers** – these are classes based on how a computer works (type of data), not on model.
-
-   **Remember for the exam:**
-
-   | Basis | Classes |
+   | কী দেখে ভাগ | ভাগগুলো |
    |---|---|
-   | Working principle / data | Analog, Digital, Hybrid |
-   | Size and power | Micro, Mini, Mainframe, Super |
+   | কীভাবে কাজ করে | Analog, Digital, Hybrid |
+   | আকার ও ক্ষমতা | Micro, Mini, Mainframe, Super |
    | Model | XT, AT, PS/2 |
-   | Purpose | General-purpose, Special-purpose |
 
-   - The 80286 microprocessor is linked with the AT model.
+   তৃতীয় সারির নামগুলো এসেছে IBM-এর personal computer থেকে:
+
+   - **XT** (1983): Intel 8088 processor।
+   - **AT** (1984): Intel 80286 processor। AT বলতে সাধারণত "Advanced Technology" ধরা হয়।
+   - **PS/2** (1987): Personal System/2, IBM-এর PC-র দ্বিতীয় প্রজন্ম।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্ন "based on **model**", মানে কোন নামটি একটি model-এর।
+   - ধাপ ২: Digital, Hybrid, Analog তিনটিই বলে computer **কীভাবে** data নিয়ে কাজ করে। তিনটি একই দলের।
+   - ধাপ ৩: দলছাড়া একটিই, **AT**। সেটিই model-এর নাম।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Digital computer 0 আর 1 দিয়ে কাজ করে। এটি কাজের ধরন, model নয়।
+   - (B) Hybrid computer analog ও digital দুটির মিশ্রণ। এটিও কাজের ধরন।
+   - (C) Analog computer voltage-এর মতো একটানা মান দিয়ে কাজ করে। এটিও কাজের ধরন।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - AT-র সাথে মিলিয়ে রাখুন 80286 আর 16 bit bus। XT-র সাথে 8088 আর 8 bit bus।
+   - গোলাকার keyboard ও mouse port-কে এখনো "PS/2 port" বলে, নামটি এসেছে IBM PS/2 থেকেই।
+   - এমন প্রশ্নে তিনটি অপশন এক দলের হলে চতুর্থটিই সাধারণত উত্তর।
 
    </blockquote>
    </details>
@@ -5228,27 +6863,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Transistors were less reliable.** This statement is false. Transistors were much more reliable than the vacuum tubes they replaced.
+   **সঠিক উত্তর: (C) Transistors were less reliable।** প্রশ্নে **ভুল** কথাটি চাওয়া হয়েছে, আর এটিই ভুল: transistor আগের যন্ত্রাংশের চেয়ে বেশি নির্ভরযোগ্য ছিল।
 
-   A *transistor* is a small semiconductor device that can switch or amplify an electric signal. It was invented at Bell Labs in 1947 and was used in second-generation computers (about 1956–1963). Before that, first-generation computers used *vacuum tubes*, which were large glass bulbs that got very hot, used a lot of power and burned out often. Replacing tubes with transistors made computers smaller, faster, cooler, cheaper and more reliable.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong (they are true statements):**
-   - **A) Transistors are much smaller** – true; a transistor is tiny compared with a vacuum tube.
-   - **B) Transistors produce low heat** – true; they waste far less energy as heat.
-   - **D) Transistors were used in radios and other electronic devices** – true; the "transistor radio" was very popular in the 1950s and 1960s.
+   Computer-এর ভেতরে অসংখ্য ছোট switch থাকে, যেগুলো বিদ্যুৎ চালু-বন্ধ করে 0 আর 1 বানায়।
 
-   **Remember for the exam:**
+   - প্রথম যুগে switch ছিল **vacuum tube**। এটি কাচের নল, ভেতরে গরম তার থাকে। তাই খুব তাপ হতো, বিদ্যুৎ লাগত বেশি, আর bulb-এর মতো প্রায়ই কেটে যেত।
+   - পরে আসে **transistor**। এটি semiconductor (যেমন silicon) দিয়ে বানানো ছোট একটি শক্ত টুকরা। ভেতরে গরম করার তার নেই, ভাঙার মতো কাচও নেই।
 
-   | Point | Vacuum tube (1st gen) | Transistor (2nd gen) |
+   **Reliable** মানে যার উপর ভরসা করা যায়, মানে সহজে নষ্ট হয় না।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে "**not** true" আছে, তাই মিথ্যা বাক্যটি খুঁজব।
+   - ধাপ ২: Vacuum tube-এর সাথে তুলনা করি:
+
+   | বিষয় | Vacuum tube | Transistor |
    |---|---|---|
-   | Size | Large | Small |
-   | Heat | High | Low |
-   | Power use | High | Low |
-   | Reliability | Low | High |
-   | Language | Machine language | Assembly and early high-level (FORTRAN, COBOL) |
+   | আকার | বড় | অনেক ছোট |
+   | তাপ | বেশি | কম |
+   | বিদ্যুৎ খরচ | বেশি | কম |
+   | নষ্ট হওয়া | ঘন ঘন | কম |
 
-   - Transistor inventors: John Bardeen, Walter Brattain and William Shockley (Bell Labs, 1947).
-   - Second-generation memory: magnetic core.
+   - ধাপ ৩: শেষ সারি বলছে transistor **more** reliable। তাই "less reliable" কথাটি মিথ্যা।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   এগুলো সত্য বাক্য, তাই উত্তর হতে পারে না।
+
+   - (A) Transistor সত্যিই অনেক ছোট।
+   - (B) গরম করার তার নেই, তাই তাপ কম হয়।
+   - (D) Radio-তে ব্যবহার হয়েছে। Regency TR-1 নামের প্রথম বাজারজাত pocket transistor radio আসে 1954 সালে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Transistor আবিষ্কার: Bell Labs, 1947। আবিষ্কারক John Bardeen, Walter Brattain ও William Shockley। তাঁরা 1956 সালে Nobel পান।
+   - Transistor দিয়ে চেনা যায় **second generation** computer-কে।
+   - প্রশ্নে "not", "false" বা "except" দেখলে দাগ দিয়ে নিন, তাড়াহুড়ায় সত্য বাক্য বেছে ফেলার ভুল সবচেয়ে বেশি হয়।
 
    </blockquote>
    </details>
@@ -5265,21 +6917,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) IBM 650.** The IBM 650 was the most popular first-generation computer. It was the first mass-produced computer and the most popular computer of the 1950s, with almost 2,000 units built.
+   **সঠিক উত্তর: (D) IBM 650।** 1950-এর দশকে এটিই ছিল সবচেয়ে জনপ্রিয় computer, আর এটি first generation-এর।
 
-   *First-generation* computers (about 1940–1956) used vacuum tubes for their logic circuits. The IBM 650 was announced in 1953 and first installed in 1954. It used vacuum tubes and a rotating *magnetic drum* as its main memory, holding 1,000 to 4,000 words. Because it was cheaper and smaller than other machines of its time, many universities and businesses bought it, so it became the most widely used computer of its generation.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **A) IBM 1650** – not a well-known IBM model of that era; it is a distractor.
-   - **B) IBM 360** – a famous **third-generation** computer family (1964) using integrated circuits.
-   - **C) IBM 1130** – a later (1965) computer built with IBM's SLT hybrid circuits, not vacuum tubes.
+   **First generation computer** চেনার উপায় হলো **vacuum tube**, মানে কাচের নলের মতো electronic switch। সময়টা মোটামুটি 1940 থেকে 1956। তখন বেশির ভাগ computer এক-দুটি করে বানানো হতো, দাম ছিল আকাশছোঁয়া।
 
-   **Remember for the exam:**
-   - First generation examples: ENIAC, EDVAC, UNIVAC I, IBM 650, IBM 701.
-   - Second generation examples: IBM 1401, IBM 7090/7094, CDC 3600.
-   - Third generation examples: IBM 360, IBM 370, PDP-11.
-   - UNIVAC I (1951) was the first commercial computer; IBM 650 was the first mass-produced one.
-   - First-generation memory: magnetic drum; second generation: magnetic core.
+   IBM 650 ছিল আলাদা। এটি তুলনায় সস্তা, আর কারখানায় অনেকগুলো করে বানানো হতো। তাই বিশ্ববিদ্যালয় ও ব্যবসা প্রতিষ্ঠান এটি কিনতে পেরেছিল।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রশ্নে দুটি শর্ত: **first generation** হতে হবে, আবার **সবচেয়ে জনপ্রিয়** হতে হবে।
+
+   - ধাপ ১: সাল মিলিয়ে দেখি কোনটি first generation-এর:
+
+   | Model | সাল | যন্ত্রাংশ | Generation |
+   |---|---|---|---|
+   | IBM 650 | ঘোষণা 1953, চালু 1954 | vacuum tube | First |
+   | IBM 360 | 1964 | SLT circuit | Third |
+   | IBM 1130 | 1965 | SLT circuit | Third |
+
+   - ধাপ ২: শুধু IBM 650-ই এই যুগের। এটি 1950-এর দশকের সবচেয়ে জনপ্রিয় computer ছিল। দুটি শর্তই মিলল।
+
+   SLT হলো IBM-এর এক ধরনের ছোট মিশ্র circuit, IC-র আগের রূপ।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) IBM 1650 নামে পরিচিত কোনো model নেই। 650-এর সামনে 1 বসিয়ে বিভ্রান্ত করা হয়েছে।
+   - (B) IBM 360 খুব বিখ্যাত, তবে third generation-এর।
+   - (C) IBM 1130 এসেছে 1965 সালে, first generation শেষ হওয়ার অনেক পরে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - IBM 650-এর memory ছিল **magnetic drum**, মানে চৌম্বক প্রলেপ দেওয়া ঘুরন্ত ঢোল। এতে 1,000 থেকে 4,000 word ধরত।
+   - First generation: ENIAC, UNIVAC I, IBM 650।
+   - Third generation বলতে সবার আগে IBM System/360 মনে করুন।
+   - UNIVAC I (1951) প্রথম commercial, আর IBM 650 সবচেয়ে জনপ্রিয়। দুটি গুলিয়ে ফেলবেন না।
 
    </blockquote>
    </details>
@@ -5296,25 +6969,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) None of this.** Numbers, characters, images and sound are all forms of data, so none of the listed options is "not a form of data".
+   **সঠিক উত্তর: (D) None of this।** সংখ্যা, অক্ষর, ছবি, শব্দ সবই data, তাই "data নয়" এমন কিছু অপশনে নেই।
 
-   *Data* means raw facts that a computer can take in, store and process. Data has no meaning by itself; when it is processed and organised it becomes *information*. Inside a computer every kind of data is finally stored as bits (0s and 1s), so many different things can be data:
+   **আগে বেসিকটা বুঝি**
 
-   - **Numbers and characters** – text and numeric values, e.g. 25, "Dhaka".
-   - **Images** – pictures stored as pixels, e.g. JPEG, PNG.
-   - **Sound** – audio stored as samples, e.g. MP3, WAV.
-   - **Video** – a series of images with sound, e.g. MP4.
+   **Data** মানে কাঁচা তথ্য, যা computer নিতে, রাখতে ও কাজে লাগাতে পারে। যেমন শুধু "85" একটি data। এটি বয়স, নম্বর না তাপমাত্রা, তা বোঝা যায় না। যখন সাজিয়ে বলি "রহিম গণিতে 85 পেয়েছে", তখন তা অর্থ পায়, নাম হয় **information**।
 
-   **Why the other options are wrong:**
-   - **A) Numbers and characters** – they are the most basic forms of data.
-   - **B) images** – images are data (graphic data).
-   - **C) sound** – sound is data (audio data).
+   Computer-এর ভেতরে সব data-ই শেষ পর্যন্ত 0 আর 1 হয়ে যায়:
 
-   **Remember for the exam:**
-   - Data → processing → information.
-   - Data can be *qualitative* (descriptive, e.g. colour) or *quantitative* (numeric, e.g. age).
-   - Data in a computer is measured in bits and bytes.
-   - The cycle of a computer: Input → Process → Output, with Storage.
+   | Data-র রূপ | কীভাবে 0 ও 1 হয় | File-এর উদাহরণ |
+   |---|---|---|
+   | সংখ্যা ও অক্ষর | প্রতিটি অক্ষরের একটি code নম্বর থাকে | `.txt` |
+   | ছবি | ছবিকে ছোট ছোট বিন্দুতে (pixel) ভেঙে প্রতিটির রং নম্বরে লেখা হয় | `.jpg`, `.png` |
+   | শব্দ | প্রতি second-এ বহুবার ঢেউয়ের উচ্চতা মেপে লেখা হয় | `.mp3`, `.wav` |
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্ন চায় কোনটি data-র রূপ **নয়**।
+   - ধাপ ২: A, B, C তিনটিই উপরের table-এ আছে, মানে তিনটিই data।
+   - ধাপ ৩: তাই "নয়" এমন কেউ নেই। উত্তর "None of this", মানে "এদের কোনোটিই নয়"।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Numbers and characters হলো data-র সবচেয়ে চেনা রূপ।
+   - (B) Images-ও data। মোবাইলে তোলা ছবিও file হিসেবে জায়গা নেয়।
+   - (C) Sound-ও data। গানের file তারই উদাহরণ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Data → processing → information।
+   - Video-ও data: পরপর অনেক ছবি, সাথে শব্দ।
+   - Data-র সবচেয়ে ছোট একক bit, আর 8 bit = 1 byte।
+   - "Not" আর "None of these" একসাথে থাকলে একটি একটি করে অপশন যাচাই করুন।
 
    </blockquote>
    </details>
@@ -5331,25 +7017,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) 1e+9B.** In decimal (SI) notation 1 GB = 1,000,000,000 bytes, which is $1 \times 10^9$ bytes, written in scientific form as 1e+9 B.
+   **সঠিক উত্তর: (D) 1e+9B।** 1 GB মানে একশ কোটি byte, আর 1e+9 লিখলে ঠিক সেই সংখ্যাটাই বোঝায়।
 
-   The prefix *giga* means $10^9$ (one billion). The notation "1e+9" is *scientific notation* used by calculators and programs; "e+9" means "times 10 to the power 9". So 1e+9 B means $1 \times 10^9$ bytes. In the binary system 1 GB is $2^{30} = 1{,}073{,}741{,}824$ bytes, which is about 1.07e+9 B, so the closest and correct choice is still 1e+9 B.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **A) 1e+4B** – $10^4$ = 10,000 bytes, only 10 KB.
-   - **B) 1e+6B** – $10^6$ bytes = 1 MB, not 1 GB.
-   - **C) 1e+8B** – $10^8$ bytes = 100 MB.
+   প্রশ্নে দুটি জিনিস বুঝতে হবে।
 
-   **Remember for the exam:**
+   **1e+9 কী?** বড় সংখ্যায় অনেক শূন্য থাকে, তাই calculator ও program সেগুলো ছোট করে লেখে। `e+9` মানে "গুণ 10-এর ঘাত 9", অর্থাৎ 1-এর পরে 9টি শূন্য।
 
-   | Unit | Scientific form (decimal) | Binary value |
+   $$1e{+}9 = 1 \times 10^9 = 1{,}000{,}000{,}000$$
+
+   শেষের `B` মানে byte, data মাপার একক।
+
+   **GB কী?** Giga মানে $10^9$। তাই 1 GB = $10^9$ byte।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: 1 KB = 1000 byte, মানে 3টি শূন্য।
+   - ধাপ ২: 1 MB = 1000 KB, আরও 3টি শূন্য, মোট 6টি।
+   - ধাপ ৩: 1 GB = 1000 MB, আরও 3টি শূন্য, মোট 9টি।
+   - ধাপ ৪: 9টি শূন্য মানে **1e+9 B**।
+
+   Binary হিসাব ধরলে 1 GB = $2^{30}$ = 1,073,741,824 byte, মানে প্রায় 1.07e+9। তখনও সবচেয়ে কাছের অপশন 1e+9।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) 1e+4 B = 10,000 byte, মাত্র 10 KB।
+   - (B) 1e+6 B = দশ লাখ byte, এটি 1 MB।
+   - (C) 1e+8 B = 100 MB, 1 GB-এর দশ ভাগের এক ভাগ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | একক | Decimal | Binary |
    |---|---|---|
-   | 1 KB | 1e+3 B | $2^{10}$ = 1,024 B |
-   | 1 MB | 1e+6 B | $2^{20}$ = 1,048,576 B |
-   | 1 GB | 1e+9 B | $2^{30}$ = 1,073,741,824 B |
+   | 1 KB | 1e+3 B | $2^{10}$ B |
+   | 1 MB | 1e+6 B | $2^{20}$ B |
+   | 1 GB | 1e+9 B | $2^{30}$ B |
    | 1 TB | 1e+12 B | $2^{40}$ B |
 
-   - 1 byte = 8 bits, so 1 GB = $8 \times 10^9$ bits.
+   - `e+n` মানে 1-এর পরে n টি শূন্য। আর `e-n` মানে ছোট সংখ্যা, যেমন 1e-3 = 0.001।
+   - বড় `B` = byte, ছোট `b` = bit। 1 GB = 8 Gb।
 
    </blockquote>
    </details>
@@ -5366,27 +7073,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b. Main memory and I/O devices.** The three basic components of a computer system are the CPU, the main memory and the input/output (I/O) devices.
+   **সঠিক উত্তর: (b) Main memory and I/O devices।** CPU, main memory আর I/O device, এই তিনটি মিলেই একটি computer সম্পূর্ণ হয়।
 
-   - **CPU** (Central Processing Unit) – the "brain". It has the ALU (Arithmetic Logic Unit), which does calculations and comparisons, and the Control Unit, which directs all other parts.
-   - **Main memory** (primary memory, mainly RAM) – holds the program and data the CPU is using right now.
-   - **I/O devices** – input devices bring data in (keyboard, mouse); output devices show results (monitor, printer).
+   **আগে বেসিকটা বুঝি**
 
-   These parts are joined by *buses* (sets of wires) that carry data, addresses and control signals. This design is called the *von Neumann architecture*.
+   একটি রান্নাঘরের কথা ভাবুন। রাঁধুনি কাজ করেন, টেবিলে দরকারি জিনিস হাতের কাছে থাকে, আর দরজা দিয়ে বাজার ঢোকে ও খাবার বের হয়। Computer-ও তেমন:
 
-   ![Block diagram of a computer: input unit, CPU with control unit, ALU and internal memory, output unit, main memory and secondary storage, with data and control paths](images/computer-fundamental-functional-units-block-diagram.webp)
-   *Figure: Basic components of a computer. Source: GeeksforGeeks.*
+   - **CPU** (Central Processing Unit) হলো রাঁধুনি। এর ভেতরে **ALU** হিসাব ও তুলনা করে, আর **Control Unit** ঠিক করে কখন কী হবে।
+   - **Main memory** হলো টেবিল। যে program ও data নিয়ে এখন কাজ চলছে, তা এখানে থাকে। এটি মূলত RAM।
+   - **I/O device** হলো দরজা। I মানে input, যেমন keyboard, mouse। O মানে output, যেমন monitor, printer।
 
-   **Why the other options are wrong:**
-   - **a. Keyboard and monitor** – these are only examples of I/O devices; memory is missing.
-   - **c. Keyboard and I/O devices** – the keyboard is already an I/O device, and memory is missing.
-   - **d. Main memory and monitor** – the monitor is just one output device; input is missing.
+   ![Computer-এর block diagram: input unit, CPU, output unit, main memory ও secondary storage](images/computer-fundamental-functional-units-block-diagram.webp)
+   *মাঝের CPU-কে দেখুন: একদিকে input, অন্যদিকে output, নিচে memory।*
 
-   **Remember for the exam:**
-   - CPU = ALU + CU (+ registers).
-   - Primary memory: RAM (volatile), ROM (non-volatile).
-   - Secondary storage: HDD, SSD, pen drive (non-volatile, slower, larger).
-   - The system bus = data bus + address bus + control bus.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে CPU দেওয়াই আছে। বাকি দুটি মূল অংশ বসাতে হবে।
+   - ধাপ ২: বাকি থাকে memory আর I/O।
+   - ধাপ ৩: দুটিই একসাথে আছে শুধু (b)-তে।
+
+   এই তিন অংশের নকশার নাম **von Neumann architecture**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Keyboard ও monitor দুটিই I/O device-এর উদাহরণ। Memory বাদ পড়ে গেছে।
+   - (c) Keyboard নিজেই একটি I/O device, তাই একই জিনিস দুবার বলা হলো। এখানেও memory নেই।
+   - (d) Main memory আছে, কিন্তু monitor শুধু output-এর একটি উদাহরণ। Input দেওয়ার কিছু নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - CPU = ALU + Control Unit + register (CPU-র ভেতরের খুব ছোট ও দ্রুত জায়গা)।
+   - Main memory-র RAM **volatile**, মানে বিদ্যুৎ গেলে data মুছে যায়।
+   - Hard disk ও SSD হলো secondary storage, এগুলো main memory নয়।
+   - অংশগুলো জোড়া থাকে **bus** দিয়ে। Bus তিন রকম: data bus, address bus, control bus।
 
    </blockquote>
    </details>
@@ -5403,25 +7122,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b. Babbage.** Charles Babbage, an English mathematician, designed the Difference Engine and the Analytical Engine, so he is called the "father of the computer".
+   **সঠিক উত্তর: (b) Babbage।** Charles Babbage প্রথম এমন যন্ত্রের নকশা করেন, যা আজকের computer-এর মতো নির্দেশ মেনে নানা হিসাব করতে পারে।
 
-   The **Difference Engine** (1820s) was a mechanical calculator that could compute tables of polynomial values automatically. The **Analytical Engine** (designed from 1837) was much bigger in idea: it was a general-purpose, programmable machine. It had a *mill* (like today's CPU) to do arithmetic, a *store* (like memory) to hold numbers, and it took instructions on *punched cards*, an idea borrowed from the Jacquard loom. It could also make decisions (branching) and repeat steps (loops). These are the core ideas of every modern computer, even though the machine was never fully built in his lifetime.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **a. Edison** – Thomas Edison invented the practical electric bulb and the phonograph, not the computer.
-   - **c. Mac Millen** – not linked to the invention of the computer.
-   - **d. Rangabhashyam** – not linked to the invention of the computer.
+   Calculator আর computer-এর পার্থক্য কোথায়? Calculator শুধু যে বোতাম চাপেন সেই হিসাব করে। **Computer**-কে আগে থেকে নির্দেশের তালিকা (program) দেওয়া যায়, তারপর সে নিজে নিজে ধাপে ধাপে কাজ করে।
 
-   **Remember for the exam:**
+   Babbage ছিলেন উনিশ শতকের ইংরেজ গণিতবিদ। তিনি দুটি যন্ত্রের নকশা করেন:
 
-   | Title | Person |
-   |---|---|
-   | Father of the computer | Charles Babbage |
-   | First programmer | Ada Lovelace |
-   | Father of modern computer science | Alan Turing |
-   | Stored-program concept | John von Neumann |
-   | ENIAC builders | Eckert and Mauchly |
-   | Punched card tabulator (1890 census) | Herman Hollerith |
+   - **Difference Engine** (1820-এর দশক): গণিতের table বানানোর যন্ত্র। কাজ একটাই।
+   - **Analytical Engine** (1837): নানা কাজের যন্ত্র, program দিয়ে চালানো যায়।
+
+   **মনে রাখার সহজ উপায়**
+
+   Analytical Engine-এর অংশগুলো আজকের computer-এর সাথে প্রায় হুবহু মেলে:
+
+   | Analytical Engine | কাজ | আজকের নাম |
+   |---|---|---|
+   | Mill | হিসাব করা | CPU |
+   | Store | সংখ্যা রাখা | Memory |
+   | Punched card (ফুটো করা কার্ড) | নির্দেশ ও data দেওয়া | Program ও input |
+
+   এতে শর্ত দেখে পথ বদলানো আর একই কাজ বারবার করার ব্যবস্থাও ভাবা ছিল। টাকার অভাব ও নানা ঝামেলায় যন্ত্রটি তাঁর জীবনে শেষ হয়নি। কিন্তু ধারণাটা ছিল সম্পূর্ণ, তাই তাঁকে **computer-এর জনক** বলা হয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Edison বৈদ্যুতিক বাতি ও phonograph (শব্দ ধারণের যন্ত্র)-এর জন্য বিখ্যাত।
+   - (c) Mac Millen নামে computer আবিষ্কারের সাথে যুক্ত পরিচিত কেউ নেই।
+   - (d) Rangabhashyam-এর নামও computer আবিষ্কারের ইতিহাসে পাওয়া যায় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Computer-এর জনক: Charles Babbage।
+   - প্রথম programmer: Ada Lovelace। তিনি Babbage-এর Analytical Engine-এর জন্যই program লিখেছিলেন।
+   - আধুনিক computer science-এর জনক: Alan Turing।
+   - Stored program-এর ধারণার সাথে জড়িত নাম: John von Neumann।
+   - ENIAC বানিয়েছেন: Mauchly ও Eckert।
 
    </blockquote>
    </details>
@@ -5438,28 +7174,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a. input, processing, output & storage.** Every computer does four basic jobs: it takes **input**, **processes** it, gives **output** and **stores** data for later use.
+   **সঠিক উত্তর: (a) input, processing, output & storage।** যেকোনো computer এই চারটি কাজই করে: নেয়, কাজ করে, ফল দেয়, আর জমা রাখে।
 
-   This is often called the *IPOS cycle* (Input–Process–Output–Storage):
+   **আগে বেসিকটা বুঝি**
 
-   - **Input** – data and instructions enter the computer through input devices such as a keyboard, mouse or scanner.
-   - **Processing** – the CPU works on the data: it calculates, compares and arranges it.
-   - **Output** – the result is shown or given out through devices such as a monitor, printer or speaker.
-   - **Storage** – data and results are saved in memory (RAM) or on storage (hard disk, SSD) so they can be used again.
+   **Function** মানে এখানে "কাজ"। প্রশ্ন জানতে চায় computer কী কী কাজ **করে**, কী কী যন্ত্র আছে তা নয়।
 
-   Some books add a fifth function, **control**, which is done by the control unit to keep all steps in order.
+   - **Input**: বাইরে থেকে data ভেতরে নেওয়া।
+   - **Processing**: সেই data নিয়ে হিসাব, তুলনা বা সাজানো। করে CPU।
+   - **Output**: ফল আপনাকে দেখানো বা শোনানো।
+   - **Storage**: data ও ফল জমা রাখা, যাতে পরে আবার কাজে লাগে।
 
-   **Why the other options are wrong:**
-   - **b. keyboard, display, memory & disk drive** – these are hardware devices, not functions.
-   - **c. bits, bytes, words & OSI** – bits, bytes and words are data units, and OSI is a network model.
-   - **d. word processing, spreadsheets & database** – these are application software types.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
-   - Input device examples: keyboard, mouse, scanner, microphone, OMR, OCR, MICR.
-   - Output device examples: monitor, printer, speaker, plotter, projector.
-   - Both input and output: touchscreen, modem.
-   - Data → processing → information.
-   - The processing is done by the CPU (ALU + Control Unit).
+   একটি পরীক্ষার নম্বর যোগ করার উদাহরণে চারটি কাজ দেখি:
+
+   | ধাপ | কী হলো | কোন কাজ |
+   |---|---|---|
+   | ১ | Keyboard দিয়ে 40 আর 45 লিখলেন | Input |
+   | ২ | CPU যোগ করল, 40 + 45 = 85 | Processing |
+   | ৩ | Monitor-এ 85 দেখা গেল | Output |
+   | ৪ | ফলটি hard disk-এ save করলেন | Storage |
+
+   এই চক্রের নাম **information processing cycle**, সংক্ষেপে **IPOS**: Input, Process, Output, Storage। অপশন (a)-তে ঠিক এই চারটিই আছে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Keyboard, display, memory ও disk drive হলো **যন্ত্র** (hardware), কাজ নয়। এটাই সবচেয়ে বিভ্রান্ত করে, কারণ এই যন্ত্রগুলো দিয়েই ওই কাজগুলোর কিছু হয়।
+   - (c) Bit, byte, word data-র মাপ। OSI হলো network বোঝার একটি model।
+   - (d) Word processing, spreadsheet ও database হলো software-এর ধরন।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Input device: keyboard, mouse, scanner, microphone।
+   - Output device: monitor, printer, speaker, projector।
+   - Input ও output দুটোই: touchscreen।
+   - Processing করে CPU। Storage দুই রকম: অস্থায়ী (RAM) ও স্থায়ী (hard disk, SSD)।
+   - কোনো কোনো বইয়ে **control** বা নিয়ন্ত্রণকে পঞ্চম কাজ ধরা হয়।
 
    </blockquote>
    </details>
@@ -5476,31 +7227,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a. Bit.** A *bit* (binary digit) is the smallest unit of data in a computer. It can hold only one of two values: 0 or 1.
+   **সঠিক উত্তর: (a) Bit।** Bit-এ থাকে মাত্র একটি 0 বা একটি 1, এর চেয়ে ছোট করে data ভাঙা যায় না।
 
-   A computer stores everything with electric states that are either off or on, so 0 and 1 are the natural building blocks. Bigger units are made by grouping bits:
+   **আগে বেসিকটা বুঝি**
 
-   - **Nibble** – 4 bits (one hexadecimal digit).
-   - **Byte** – 8 bits; usually enough to store one character in ASCII.
-   - **Word** – the number of bits the CPU handles at one time; it depends on the processor (for example 16, 32 or 64 bits).
+   Computer-এর ভেতরে কাজ চলে বিদ্যুতের দুটি অবস্থা দিয়ে, অনেকটা বাতির switch-এর মতো: বন্ধ অথবা চালু। বন্ধকে লেখা হয় 0, চালুকে 1। এমন একটি ঘরকে বলে **bit**, পুরো কথাটি **binary digit**।
 
-   **Why the other options are wrong:**
-   - **b. Byte** – 8 bits, so it is bigger than a bit. It is the smallest *addressable* unit of memory, not the smallest unit of data.
-   - **c. Nibble** – 4 bits, bigger than a bit.
-   - **d. Word** – a group of bytes, the largest of these four.
+   Bit একসাথে জুড়ে বড় একক বানানো হয়:
 
-   **Remember for the exam:**
+   | একক | কতগুলো bit | উদাহরণ |
+   |---|---|---|
+   | Bit | 1 | `1` |
+   | Nibble | 4 | `0100` |
+   | Byte | 8 | `01000001` (ASCII-তে এটি `A`) |
+   | Word | CPU-র উপর নির্ভর করে: 16, 32 বা 64 | |
 
-   | Unit | Size |
-   |---|---|
-   | Bit | 0 or 1 |
-   | Nibble | 4 bits |
-   | Byte | 8 bits |
-   | Kilobyte | 1024 bytes (binary) |
-   | Word | CPU-dependent (16/32/64 bits) |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - The term "bit" was made popular by Claude Shannon (1948); it is a short form of "binary digit".
-   - With $n$ bits you can make $2^n$ different patterns, e.g. 8 bits give 256.
+   - ধাপ ১: চারটি অপশনকে ছোট থেকে বড় সাজাই: bit (1) < nibble (4) < byte (8) < word (সাধারণত 16 বা বেশি)।
+   - ধাপ ২: সবচেয়ে ছোট 1 bit। অর্ধেক bit বলে কিছু নেই, কারণ একটি ঘরে হয় 0, নয় 1।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Byte = 8 bit। এখানে ভুল হয় বেশি, কারণ memory-তে আলাদা ঠিকানা সাধারণত byte ধরে দেওয়া হয়। তাই byte হলো **ঠিকানা আছে এমন** সবচেয়ে ছোট একক, data-র সবচেয়ে ছোট একক নয়।
+   - (c) Nibble = 4 bit, মানে আধা byte।
+   - (d) Word = CPU একবারে যতটুকু data নিয়ে কাজ করে। এই চারটির মধ্যে এটিই সবচেয়ে বড়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - 1 byte = 8 bit = 2 nibble।
+   - 1 nibble দিয়ে ঠিক 1টি hexadecimal অঙ্ক লেখা যায়, কারণ $2^4 = 16$।
+   - n টি bit দিয়ে $2^n$ রকম মান হয়। 8 bit-এ 256 রকম।
+   - Word-এর মাপ সব computer-এ এক নয়। 64-bit CPU-র word 64 bit।
 
    </blockquote>
    </details>
@@ -5517,33 +7275,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (C) Atomic Energy Center.** The first computer in Bangladesh (then East Pakistan), an **IBM 1620**, was installed in **1964** at the **Atomic Energy Centre, Dhaka**.
+   **সঠিক উত্তর: (C) Atomic Energy Center।** বাংলাদেশের প্রথম computer বসানো হয় ঢাকার পরমাণু শক্তি কেন্দ্রে, 1964 সালে।
 
-   **The story in short**
+   **আগে বেসিকটা বুঝি**
 
-   - The machine was an **IBM 1620** mainframe, a transistor-based (second-generation) computer.
-   - It was installed in **1964** at the Dhaka centre of the **Pakistan Atomic Energy Commission**. After independence this became the **Bangladesh Atomic Energy Commission**, and the place is called the **Atomic Energy Centre, Dhaka (AECD)**.
-   - The computer was first planned for Lahore, but it came to Dhaka because a Dhaka-based expert, **Md. Hanifuddin Miah**, was trained to run it. He worked as its chief programmer.
-   - It was used mainly for scientific and research calculations.
-   - It stopped working around 1980, and it is now kept as an exhibit at the **National Museum of Science and Technology** in Dhaka.
+   1964 সালে বাংলাদেশ ছিল পূর্ব পাকিস্তান। তখন computer মানে টেবিলে রাখার ছোট যন্ত্র নয়, বড় ও খুব দামি যন্ত্র, যা শুধু গবেষণা বা বড় প্রতিষ্ঠানে থাকত। পরমাণু গবেষণায় জটিল হিসাব লাগে, তাই সেখানেই এমন যন্ত্র সবচেয়ে দরকার ছিল।
 
-   **Why the other options are wrong**
+   প্রথম computer-টির নাম **IBM 1620**। এটি transistor দিয়ে বানানো, মানে second generation-এর computer।
 
-   - **(A) Dhaka University Science Library** — a university library; the first computer was not installed there.
-   - **(B) ICDDRB** — the International Centre for Diarrhoeal Disease Research, Bangladesh, a health research institute; not the place of the first computer.
-   - **(D) BCSIR** — the Bangladesh Council of Scientific and Industrial Research; also not the place of the first computer.
+   **মনে রাখার সহজ উপায়**
 
-   **Remember for the exam**
+   গল্পটা মনে রাখলে উত্তর আর ভুলবেন না। যন্ত্রটি আসলে যাওয়ার কথা ছিল লাহোরে। কিন্তু সেটি চালানোর প্রশিক্ষণ নেওয়া মানুষটি, **মো. হানিফউদ্দিন মিয়া**, ছিলেন ঢাকার। তিনি লাহোরে যেতে রাজি না হওয়ায় যন্ত্রটিই ঢাকায় আসে বলে জানা যায়। তিনি এর প্রধান programmer ছিলেন।
 
-   | Fact | Answer |
+   - কেন্দ্রটি তখন ছিল Pakistan Atomic Energy Commission-এর অধীনে, এখন Bangladesh Atomic Energy Commission-এর।
+   - 1980 সালের দিকে যন্ত্রটি অচল ঘোষণা করা হয়।
+   - 2001 সালে সেটি যায় জাতীয় বিজ্ঞান ও প্রযুক্তি জাদুঘরে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Dhaka University Science Library একটি গ্রন্থাগার, প্রথম computer সেখানে বসেনি।
+   - (B) ICDDRB ডায়রিয়া ও অন্য রোগ নিয়ে গবেষণার প্রতিষ্ঠান।
+   - (D) BCSIR বিজ্ঞান ও শিল্প গবেষণা পরিষদ। এটিও গবেষণা প্রতিষ্ঠান বলে বিভ্রান্ত করে, কিন্তু প্রথম computer এখানে নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | প্রশ্ন | উত্তর |
    |---|---|
-   | First computer in Bangladesh | IBM 1620 |
-   | Year | 1964 |
-   | Place | Atomic Energy Centre, Dhaka |
-   | Chief programmer | Md. Hanifuddin Miah |
-   | Where it is now | National Museum of Science and Technology, Dhaka |
-
-   The option is printed as *Atomic Energy Center* (American spelling); the official name is *Atomic Energy Centre, Dhaka*. Both mean the same place.
+   | কোন computer | IBM 1620 |
+   | কবে | 1964 |
+   | কোথায় | Atomic Energy Centre, ঢাকা |
+   | প্রধান programmer | মো. হানিফউদ্দিন মিয়া |
+   | এখন কোথায় | জাতীয় বিজ্ঞান ও প্রযুক্তি জাদুঘর |
 
    </blockquote>
    </details>
@@ -5562,24 +7324,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Hot site.** A hot site is a fully equipped backup location that already has running systems and up-to-date data, so work can move there with very little delay.
+   **সঠিক উত্তর: (C) Hot site।** Hot site-এ সব যন্ত্র চালু আর data প্রায় টাটকা থাকে, তাই বিপদে খুব কম সময়ে কাজ সেখানে সরানো যায়।
 
-   *Disaster recovery* (DR) means the plans and places an organisation uses to keep working after a fire, flood, cyber-attack or power failure. A *recovery site* is a second location where work can continue. Recovery sites come in three main types, based on how ready they are:
+   **আগে বেসিকটা বুঝি**
 
-   - **Hot site** – a near copy of the main data centre, with hardware, software, network links and data kept in sync, often in real time. It can take over within minutes or hours. It is the most expensive.
-   - **Warm site** – has some hardware and network links, but data may be days old. It takes hours to a day to start.
-   - **Cold site** – only space, power, cabling and cooling. Equipment and data must be brought in, so it takes days or weeks. It is the cheapest.
+   ধরুন একটি ব্যাংকের data center-এ আগুন লাগল। ব্যাংক কি বন্ধ হয়ে যাবে? তা যেন না হয়, সেজন্য আগে থেকে করা প্রস্তুতিকে বলে **disaster recovery (DR)**। এর বড় অংশ হলো অন্য জায়গায় একটি বিকল্প কেন্দ্র রাখা, যার নাম **recovery site**।
 
-   **Why the other options are wrong:**
-   - **A) Cold site** – has no ready systems or current data; recovery is the slowest.
-   - **B) Empty site** – not a standard DR term; an empty room cannot run anything.
-   - **D) Storage-only site** – only keeps backups; it cannot run services by itself.
+   বিকল্প কেন্দ্র কতটা প্রস্তুত, তা দিয়ে তিন ভাগ হয়:
 
-   **Remember for the exam:**
-   - **RTO** (Recovery Time Objective) – the longest time a system may stay down.
-   - **RPO** (Recovery Point Objective) – the most data (measured in time) that may be lost.
-   - Hot site: lowest RTO, highest cost. Cold site: highest RTO, lowest cost.
-   - A *mirrored site* is an exact live copy, even faster than a hot site.
+   | Site | কী কী তৈরি থাকে | চালু হতে সময় | খরচ |
+   |---|---|---|---|
+   | **Cold** | শুধু জায়গা, বিদ্যুৎ, ঠান্ডা রাখার ব্যবস্থা | কয়েক দিন থেকে সপ্তাহ | সবচেয়ে কম |
+   | **Warm** | কিছু যন্ত্র ও network, data কিছুটা পুরোনো | কয়েক ঘণ্টা থেকে এক দিন | মাঝারি |
+   | **Hot** | সব যন্ত্র, সব software, প্রায় টাটকা data | সবচেয়ে কম | সবচেয়ে বেশি |
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নের মূল কথা "ready" আর "minimal delay", মানে তৈরি এবং দেরি সবচেয়ে কম।
+   - ধাপ ২: Table-এর তৃতীয় column-এ সবচেয়ে কম সময় hot site-এর।
+
+   রান্নার চুলা দিয়ে মনে রাখুন: গরম (hot) চুলায় হাঁড়ি বসালেই রান্না শুরু হয়, ঠান্ডা (cold) চুলা আগে জ্বালাতে হয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Cold site-এ যন্ত্র ও data আগে আনতে হয়, তাই দেরি সবচেয়ে বেশি।
+   - (B) "Empty site" DR-এর প্রচলিত তিন ধরনের নাম নয়। খালি জায়গায় কিছু চালানো যায় না।
+   - (D) Storage-only site-এ শুধু data-র কপি থাকে, program চালানোর server থাকে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **RTO** (Recovery Time Objective): সর্বোচ্চ কতক্ষণ কাজ বন্ধ থাকা মেনে নেওয়া যায়।
+   - **RPO** (Recovery Point Objective): সর্বোচ্চ কতটুকু সময়ের data হারানো মেনে নেওয়া যায়।
+   - Hot site-এ RTO সবচেয়ে কম, খরচ বেশি। Cold site-এ উল্টো।
+   - **Mirrored site**-এ মূল কেন্দ্রের হুবহু কপি সব সময় চলতে থাকে। এটি hot site-এর চেয়েও দামি।
 
    </blockquote>
    </details>
@@ -5596,21 +7373,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Bitcoin.** Satoshi Nakamoto, an unknown person or group using that name, proposed Bitcoin in a white paper published on 31 October 2008.
+   **সঠিক উত্তর: (a) Bitcoin।** Satoshi Nakamoto নামে কেউ একজন, বা কোনো দল, 2008 সালে Bitcoin-এর প্রস্তাব প্রকাশ করেন।
 
-   **Bitcoin** is a *cryptocurrency*, which is digital money protected by cryptography (secret-code techniques). It has no central bank. Instead, every transaction is recorded on a public **blockchain**, a shared ledger copied on thousands of computers. The white paper was called "Bitcoin: A Peer-to-Peer Electronic Cash System". Nakamoto mined the first block, called the *genesis block*, on 3 January 2009, which started the Bitcoin network. Bitcoin is the first decentralised cryptocurrency.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(b) Lite Coin** – Litecoin was created by Charlie Lee in 2011.
-   - **(c) Doge Coin** – Dogecoin was created by Billy Markus and Jackson Palmer in 2013, as a joke coin.
-   - **(d) Polkadot** – created by Gavin Wood (a co-founder of Ethereum) around 2016–2020.
+   সাধারণ টাকার হিসাব রাখে ব্যাংক। **Bitcoin** হলো এমন digital টাকা, যার কোনো ব্যাংক বা মালিক নেই। হিসাবের খাতাটি থাকে হাজার হাজার computer-এ একসাথে। এই খাতার নাম **blockchain**।
 
-   **Remember for the exam:**
-   - Bitcoin maximum supply: 21 million coins.
-   - Smallest unit of Bitcoin: 1 **satoshi** = 0.00000001 BTC.
-   - Bitcoin uses **Proof of Work** (miners solve hash puzzles) with the SHA-256 hash.
-   - Ethereum was proposed by Vitalik Buterin (2013) and added *smart contracts*.
-   - A crypto *wallet* stores the private keys, not the coins themselves.
+   যে digital টাকা cryptography (তথ্য সুরক্ষার গাণিতিক কৌশল) দিয়ে নিরাপদ রাখা হয়, তাকে বলে **cryptocurrency**। Bitcoin-ই প্রথম বিকেন্দ্রীভূত, মানে কারও একার নিয়ন্ত্রণে নেই এমন, cryptocurrency।
+
+   **মনে রাখার সহজ উপায়**
+
+   - **31 October 2008**: Nakamoto একটি প্রবন্ধ (white paper) প্রকাশ করেন, নাম *Bitcoin: A Peer-to-Peer Electronic Cash System*।
+   - **3 January 2009**: তিনি প্রথম block তৈরি করেন, যাকে বলে **genesis block**। Bitcoin চালু হয়।
+   - Nakamoto আসলে কে, তা আজও নিশ্চিতভাবে জানা যায়নি।
+
+   Bitcoin-এর সবচেয়ে ছোট এককের নামও তাঁর নামে: **satoshi**। তাই satoshi শুনলেই Bitcoin মনে করুন।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Litecoin বানান Charlie Lee।
+   - (c) Dogecoin 2013 সালে মজা করে বানান Billy Markus ও Jackson Palmer। এর ছবিতে একটি কুকুর আছে।
+   - (d) Polkadot বানান Gavin Wood, যিনি Ethereum-এরও সহপ্রতিষ্ঠাতা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - 1 satoshi = 0.00000001 bitcoin, মানে 10 কোটি ভাগের এক ভাগ।
+   - Bitcoin সর্বোচ্চ হতে পারে 21 million (2 কোটি 10 লাখ)।
+   - নতুন block যোগ হয় গড়ে প্রতি 10 minute-এ।
+   - Bitcoin **Proof of Work** ব্যবহার করে, মানে computer-কে কঠিন ধাঁধা মিলিয়ে block যোগ করার অধিকার পেতে হয়। Hash বানায় SHA-256 দিয়ে।
 
    </blockquote>
    </details>
@@ -5627,31 +7417,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) BCC.** BCC (Blind Carbon Copy) sends the email to every address in it but hides those addresses from the other recipients, so the 50 branch managers cannot see each other's email addresses.
+   **সঠিক উত্তর: (c) BCC।** BCC-তে লেখা ঠিকানায় email যায়, কিন্তু সেই ঠিকানা অন্য প্রাপকেরা দেখতে পান না।
 
-   When you write an email there are three address fields:
+   **আগে বেসিকটা বুঝি**
 
-   - **To** – the main recipients. Every recipient can see all addresses in To.
-   - **CC** (Carbon Copy) – people who get a copy for their information. All recipients can see CC addresses too.
-   - **BCC** (Blind Carbon Copy) – hidden recipients. They receive the mail, but their addresses are removed from the headers that others see.
+   Email লেখার সময় ঠিকানা দেওয়ার তিনটি ঘর থাকে:
 
-   So for a bulk circular where privacy matters, the manager should put all 50 addresses in BCC. A common practice is to put the sender's own address in To and everyone else in BCC. This also stops "Reply All" storms and protects the addresses from spammers.
-
-   **Why the other options are wrong:**
-   - **(a) To** – all 50 addresses would be visible to everyone.
-   - **(b) CC (Carbon Copy)** – CC addresses are also visible to every recipient.
-   - **(d) Subject** – it holds the title of the message, not addresses.
-
-   **Remember for the exam:**
-
-   | Protocol | Job | Port |
+   | ঘর | কার জন্য | অন্যরা ঠিকানা দেখে? |
    |---|---|---|
-   | SMTP | Send email | 25 (587 for submission) |
-   | POP3 | Download email (usually removes from server) | 110 |
-   | IMAP | Read email kept on the server, synced | 143 |
+   | **To** | মূল প্রাপক | হ্যাঁ |
+   | **CC** (Carbon Copy) | যাকে শুধু জানিয়ে রাখা দরকার | হ্যাঁ |
+   | **BCC** (Blind Carbon Copy) | গোপনে কপি পাঠানোর জন্য | **না** |
 
-   - An email address has two parts: *username* @ *domain*.
-   - **MIME** lets email carry attachments such as images and files.
+   "Carbon copy" কথাটি এসেছে পুরোনো দিনের কালো carbon কাগজ থেকে, যা নিচে রেখে লিখলে একসাথে কপি হয়ে যেত। **Blind** মানে অন্ধ, অর্থাৎ অন্যরা দেখতে পায় না।
+
+   এটি কাজ করে কীভাবে? Email-এর উপরের অংশে (header) To আর CC-র তালিকা লেখা থাকে, সবাই তা পড়তে পারে। BCC-র ঠিকানায় server চিঠি পৌঁছে দেয়, কিন্তু header-এ ঠিকানাটি লেখা থাকে না।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: 50 জন ম্যানেজারকে একই circular পাঠাতে হবে।
+   - ধাপ ২: শর্ত হলো কেউ অন্যের ঠিকানা জানবে না ("without revealing")।
+   - ধাপ ৩: Table-এ "না" আছে শুধু BCC-তে। তাই 50টি ঠিকানাই BCC-তে বসবে।
+
+   To ঘরে অনেকে তখন নিজের ঠিকানা দিয়ে দেন।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) To-তে দিলে প্রত্যেক ম্যানেজার বাকি 49 জনের ঠিকানা দেখে ফেলবেন।
+   - (b) CC-তেও একই সমস্যা। CC আর BCC-র পার্থক্য শুধু এই দেখা আর না-দেখায়।
+   - (d) Subject-এ email-এর শিরোনাম লেখা হয়, ঠিকানা নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - গোপন = BCC, প্রকাশ্য কপি = CC।
+   - কেউ "Reply All" চাপলে উত্তর যায় প্রেরক, To ও CC-র সবার কাছে। BCC-র অন্যদের কাছে যায় না।
+   - Email পাঠায় SMTP, নামিয়ে আনে POP3 বা IMAP।
 
    </blockquote>
    </details>
@@ -5668,26 +7468,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Microcontroller.** A microcontroller reads the data from sensors, processes it and then controls the IoT device, so it acts as the "brain" of the device.
+   **সঠিক উত্তর: (a) Microcontroller।** Sensor-এর খবর পড়ে কী করতে হবে তা ঠিক করে যে ছোট computer, সেটিই microcontroller।
 
-   **IoT** (Internet of Things) means everyday objects, such as fans, lights, meters and cameras, that have electronics and a network link so they can collect data and be controlled. A *microcontroller* (MCU) is a small computer on a single chip. It has a processor, a little memory (flash and RAM) and input/output pins, all in one package. In an IoT device:
+   **আগে বেসিকটা বুঝি**
 
-   - **Sensors** (input) measure things such as temperature, light or motion and send signals to the MCU.
-   - The **MCU** runs a small program that decides what to do with the readings.
-   - **Actuators** (output), such as motors, relays or LEDs, do the action.
+   **IoT** (Internet of Things) মানে দৈনন্দিন জিনিস, যেমন পাখা, বাতি, meter, যাতে network জোড়া থাকে এবং নিজে থেকে data নেয়-দেয়। এমন একটি যন্ত্রে সাধারণত তিনটি অংশ থাকে:
 
-   Example: Temperature sensor → Microcontroller → Fan ON/OFF. Many MCUs, such as the ESP32, also have built-in Wi-Fi to send data to the cloud.
+   - **Sensor**: চারপাশ মাপে, যেমন তাপমাত্রা বা আলো। এটি চোখ-কানের মতো।
+   - **Microcontroller**: মাপা মান দেখে সিদ্ধান্ত নেয়। এটি মস্তিষ্কের মতো।
+   - **Actuator**: সিদ্ধান্ত মেনে কাজটি করে, যেমন motor ঘোরানো। এটি হাত-পায়ের মতো।
 
-   **Why the other options are wrong:**
-   - **(b) Scanner** – an input device that copies images of paper documents.
-   - **(c) Printer** – an output device that prints on paper.
-   - **(d) Monitor** – an output device that shows pictures on a screen.
+   **Microcontroller** আসলে একটিমাত্র chip-এ পুরো একটি ছোট computer: processor, memory আর input/output-এর পা (pin) সব একসাথে।
 
-   **Remember for the exam:**
-   - Popular IoT boards: Arduino (ATmega328P MCU), ESP8266 / ESP32 (MCU with Wi-Fi), Raspberry Pi (a full single-board computer, not just an MCU).
-   - Microprocessor = CPU only; microcontroller = CPU + memory + I/O on one chip.
-   - Common IoT protocols: MQTT, CoAP, Zigbee, Bluetooth Low Energy.
-   - The term "Internet of Things" was coined by Kevin Ashton (1999).
+   ![তাপমাত্রার sensor 32 ডিগ্রি পাঠায়, microcontroller 30-এর বেশি কি না দেখে, পাখা চালু হয়](images/computer-fundamental-iot-sensor-mcu-fan-0161.svg)
+   *মাঝের সবুজ ঘরটি দেখুন: সিদ্ধান্ত এখানেই হয়।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে দুটি কাজ: sensor-এর data **process** করা, আর device **control** করা।
+   - ধাপ ২: ছবির উদাহরণে sensor জানাল ঘরের তাপ 32°C। Microcontroller-এ লেখা আছে "30-এর বেশি হলে পাখা চালাও"। 32 > 30 সত্য, তাই পাখা চালু।
+   - ধাপ ৩: তুলনা আর নির্দেশ, দুটোই করল microcontroller।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Scanner কাগজের ছবি computer-এ নেয়। এটি input device, সিদ্ধান্ত নেয় না।
+   - (c) Printer কাগজে ছাপে, শুধু output।
+   - (d) Monitor পর্দায় দেখায়, এটিও শুধু output।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Microprocessor** = শুধু CPU, memory ও I/O আলাদা লাগে। **Microcontroller** = CPU + memory + I/O এক chip-এ।
+   - Arduino board-এ microcontroller থাকে। Raspberry Pi তুলনায় বড়, এটি পুরো একটি single-board computer।
+   - "Internet of Things" কথাটি প্রথম বলেন Kevin Ashton, 1999 সালে।
+   - IoT-র হালকা protocol: MQTT, CoAP।
 
    </blockquote>
    </details>
@@ -5704,26 +7517,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) H.265 (HEVC).** H.265, also called HEVC (High Efficiency Video Coding), is the modern video compression standard used in new surveillance (CCTV/IP camera) systems because it makes video files much smaller at the same quality.
+   **সঠিক উত্তর: (d) H.265 (HEVC)।** এটি একই মানের video অনেক কম জায়গায় রাখে, তাই আধুনিক CCTV camera-য় খুব ব্যবহার হয়।
 
-   *Video compression* means removing repeated or less important picture data so that video takes less storage and less network bandwidth. A *codec* (coder–decoder) is the method used to do it. HEVC was approved by the ITU-T in 2013. It gives about 25–50% better compression than the older **H.264 (AVC)** at the same visual quality. Surveillance cameras record 24 hours a day, often in high resolution (1080p or 4K), so saving half the storage and bandwidth is a big benefit. That is why modern NVRs and IP cameras support H.265.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(a) MPEG-1** – an old 1993 video standard (used in Video CDs) with poor compression by today's standards.
-   - **(b) BMP** – a still-image (bitmap) file format, not a video standard; it is usually uncompressed.
-   - **(c) TIFF** – a still-image format used in printing and scanning, not video.
+   Video মানে পরপর দেখানো অনেক ছবি, প্রতি second-এ 25-30টি। সব ছবি পুরোপুরি রাখলে file বিশাল হয়ে যায়। **Video compression** হলো মান প্রায় ঠিক রেখে file ছোট করার কৌশল।
 
-   **Remember for the exam:**
+   কৌশলটা সহজ: পরপর দুটি ছবিতে বেশির ভাগ অংশ একই থাকে। দোকানের CCTV-তে দেয়াল, তাক নড়ে না, শুধু মানুষ নড়ে। তাই পুরো ছবি বারবার না রেখে শুধু **বদলে যাওয়া অংশ** রাখলেই চলে।
 
-   | Standard | Year | Note |
-   |---|---|---|
-   | MPEG-1 | 1993 | Video CD; MP3 audio comes from MPEG-1 Layer 3 |
-   | MPEG-2 | 1995 | DVD, digital TV |
-   | H.264 / AVC (MPEG-4 Part 10) | 2003 | Blu-ray, most web video |
-   | H.265 / HEVC | 2013 | About 2× better than H.264; 4K |
-   | AV1 | 2018 | Royalty-free, by AOMedia |
+   এই কৌশলের নিয়মগুলোকে বলে standard। **H.265** এমন একটি standard, এর আরেক নাম **HEVC** (High Efficiency Video Coding)। এটি অনুমোদন পায় 2013 সালে।
 
-   - Image formats: JPEG (lossy), PNG (lossless), GIF (256 colours), BMP, TIFF.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: **Surveillance** মানে নজরদারি, যেমন CCTV। Camera চলে দিনে 24 ঘণ্টা, তাই জায়গা লাগে প্রচুর।
+   - ধাপ ২: H.265 আগের standard H.264-এর চেয়ে 25% থেকে 50% ভালো compress করে।
+   - ধাপ ৩: হিসাব করে দেখি। ধরুন H.264-এ একটি camera মাসে 1000 GB নেয়। 50% কমলে H.265-এ লাগবে প্রায় 500 GB, মানে একই disk-এ দ্বিগুণ দিনের video।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) MPEG-1 video-র standard ঠিকই, কিন্তু 1990-এর দশকের শুরুর। Video CD-তে চলত, compression আজকের তুলনায় দুর্বল।
+   - (b) BMP একটি **স্থির ছবির** format, video নয়।
+   - (c) TIFF-ও স্থির ছবির format, মূলত ছাপা ও scan-এর কাজে লাগে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - H.264 = AVC, H.265 = HEVC। সংখ্যা বড় মানে নতুন ও বেশি compress করে।
+   - H.265 সর্বোচ্চ 8K পর্যন্ত video সামলাতে পারে।
+   - MP3-এর জন্ম MPEG-1-এর audio অংশ (Layer III) থেকে।
+   - ছবির format: BMP, TIFF, JPEG, PNG, GIF। এগুলো video প্রশ্নে এলে বাদ দিন।
 
    </blockquote>
    </details>
@@ -5740,21 +7561,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) A distributed and tamper-resistant digital ledger.** A blockchain is a shared record book (ledger) that is copied across many computers and is linked with hashes so that old records cannot be quietly changed.
+   **সঠিক উত্তর: (b) A distributed and tamper-resistant digital ledger।** Blockchain হলো অনেক computer-এ ছড়ানো এমন একটি হিসাবের খাতা, যা চুপিচুপি বদলানো যায় না।
 
-   A *ledger* is a list of records, such as transactions. In a blockchain the records are grouped into **blocks**. Each block stores the *hash* of the block before it. A *hash* is a short fixed-length "fingerprint" of data; if the data changes even a little, the hash changes completely. Because each block holds the previous block's hash, the blocks form a **chain**. The chain is kept on many computers (called *nodes*) at once, which makes it **distributed**. To change an old block, an attacker would have to redo every later block and also convince most of the network, which is practically impossible. That makes it **tamper-resistant**.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(a) A centralized database controlled by one organization** – the opposite; a blockchain is decentralised with no single owner.
-   - **(c) A computer virus** – a virus is harmful self-copying software, not a ledger.
-   - **(d) A web browser technology** – browsers display web pages; they have nothing to do with ledgers.
+   উত্তরের তিনটি শব্দ আলাদা করে বুঝি:
 
-   **Remember for the exam:**
-   - Key properties: decentralised, transparent, immutable, secure (cryptographic hashing).
-   - Consensus methods: Proof of Work (Bitcoin), Proof of Stake (Ethereum now).
-   - Types: public (Bitcoin), private (one organisation), consortium (a group), hybrid.
-   - First block = *genesis block*.
-   - *Smart contract* = a program stored on a blockchain that runs automatically when conditions are met.
+   - **Ledger** মানে হিসাবের খাতা, যেখানে লেনদেন পরপর লেখা থাকে। যেমন দোকানের বাকির খাতা।
+   - **Distributed** মানে ছড়ানো। খাতার একই কপি থাকে অনেক computer-এ। এই প্রতিটি computer-কে বলে **node**।
+   - **Tamper-resistant** মানে কারসাজি ঠেকায় এমন।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   নামটা ভাঙলেই পুরো ধারণা পাওয়া যায়: **block + chain**।
+
+   - ধাপ ১: কয়েকটি লেনদেন একসাথে নিয়ে একটি **block** বানানো হয়, খাতার একটি পাতার মতো।
+   - ধাপ ২: প্রতিটি block-এর একটি **hash** থাকে। Hash হলো data থেকে বানানো ছোট একটি চিহ্ন, আঙুলের ছাপের মতো। Data একটু বদলালেই hash পুরো বদলে যায়।
+   - ধাপ ৩: প্রতিটি block আগের block-এর hash লিখে রাখে। এভাবে block-গুলো শিকলের (**chain**) মতো জুড়ে যায়।
+   - ধাপ ৪: কেউ পুরোনো block বদলালে hash আর মেলে না, শিকল ছিঁড়ে যায়। বাকি node-দের কাছে ঠিক কপি থাকায় তারা ধরে ফেলে।
+
+   ধাপ ৪-ই বলে দেয় এটি কেন distributed **এবং** tamper-resistant।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Centralized database একটি প্রতিষ্ঠানের হাতে থাকে, যেমন একটি ব্যাংকের নিজের server। Blockchain ঠিক এর উল্টো।
+   - (c) Virus হলো ক্ষতিকর program, খাতা নয়।
+   - (d) Web browser page দেখায়, যেমন Chrome। হিসাব রাখার সাথে সম্পর্ক নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Blockchain-এর চেনা শব্দ: decentralized, distributed, immutable, consensus।
+   - **Consensus** মানে নতুন block নিয়ে node-দের একমত হওয়ার নিয়ম। যেমন Proof of Work (Bitcoin), Proof of Stake (Ethereum)।
+   - ধরন চারটি: public, private, consortium, hybrid।
+   - প্রথম block-এর নাম genesis block।
 
    </blockquote>
    </details>
@@ -5771,24 +7610,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Immutability.** Immutability is the blockchain property that once data is written into a block, it cannot be altered or deleted.
+   **সঠিক উত্তর: (c) Immutability।** Immutability মানে "একবার লেখা হলে আর বদলানো যায় না", প্রশ্নের কথাও সেটিই।
 
-   *Immutable* means "cannot be changed". A blockchain gets this property from the way its blocks are linked. Each block header stores the **hash** of the previous block. A hash is a fixed-length fingerprint of data; change one letter and the hash becomes totally different. So if someone edits an old block, that block's hash changes, the next block's "previous hash" no longer matches, and every later link breaks. Honest nodes in the network compare their copies, see the broken chain and reject it.
+   **আগে বেসিকটা বুঝি**
 
-   ![Blockchain structure: blocks n-1, n and n+1 linked like a chain, each with header, previous block address (hash), timestamp, nonce and Merkle root](images/computer-fundamental-blockchain-structure.webp)
-   *Figure: Each block stores the previous block's hash, which links the blocks and makes old data immutable. Source: GeeksforGeeks.*
+   **Mutable** মানে বদলানো যায়, সামনে **im** বসলে উল্টো: **immutable** = বদলানো যায় না। Pencil-এর লেখা mutable, আর পাথরে খোদাই করা লেখা immutable।
 
-   **Why the other options are wrong:**
-   - **(a) Consensus mechanism** – the method nodes use to agree on which new block to add (e.g. Proof of Work). It supports security but the property asked for is immutability.
-   - **(b) Smart contract** – a self-running program on a blockchain; it does not stop data changes.
-   - **(d) Distributed ledger** – describes *where* the data lives (copied on many nodes), not the "cannot be altered" property.
+   **Blockchain** হলো অনেক computer-এ রাখা একটি খাতা। এর প্রতিটি পাতাকে বলে **block**। প্রতিটি block-এ আগের block-এর **hash** লেখা থাকে। Hash হলো data থেকে হিসাব করা ছোট একটি চিহ্ন, data-র একটি অক্ষর বদলালেও যা একদম অন্যরকম হয়ে যায়।
 
-   **Remember for the exam:**
-   - Block header parts: previous block hash, timestamp, nonce, Merkle root.
-   - **Merkle root** – one hash that summarises all transactions in the block.
-   - **Nonce** – the number miners change to find a valid hash in Proof of Work.
-   - Bitcoin uses the SHA-256 hash function.
-   - A *51% attack* happens when one group controls most of the mining power.
+   ![তিনটি block: block 2-এর data বদলালে তার hash B2 থেকে X9 হয়, কিন্তু block 3-এ আগের hash B2 লেখা, তাই জোড়া ভাঙে](images/computer-fundamental-tampered-block-breaks-chain-0164.svg)
+   *লাল অংশটি দেখুন: block 2-এর নতুন hash আর block 3-এ লেখা hash মেলে না।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: কেউ block 2-এর "100 টাকা"-কে "900 টাকা" করল। সাথে সাথে block 2-এর hash `B2` থেকে `X9` হয়ে গেল।
+   - ধাপ ২: Block 3-এ কিন্তু আগের hash হিসেবে `B2` লেখা। `B2` আর `X9` মেলে না।
+   - ধাপ ৩: অন্য computer-গুলো নিজেদের ঠিক কপির সাথে মিলিয়ে বদলানো শিকলটি বাতিল করে দেয়।
+
+   Data এভাবে অপরিবর্তিত থাকার গুণটির নামই **immutability**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Consensus mechanism হলো নতুন block নিয়ে সবার একমত হওয়ার নিয়ম। এটি immutability-কে সাহায্য করে, তবে গুণটির নাম এটি নয়।
+   - (b) Smart contract হলো blockchain-এ রাখা program, যা শর্ত পূরণ হলে নিজে চলে।
+   - (d) Distributed ledger বলে খাতাটি **কোথায়** থাকে (অনেক computer-এ), বদলানো যায় কি না তা নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Immutability আসে তিনটি জিনিস মিলে: hash-এর শিকল, অনেক কপি, consensus।
+   - Block-এ সাধারণত থাকে: লেনদেন, সময় (timestamp), আগের block-এর hash, nonce।
+   - একটি দল network-এর অর্ধেকের বেশি ক্ষমতা পেলে বদলানো সম্ভব হতে পারে, একে বলে **51% attack**।
+   - প্রশ্নের শেষে "9." সংখ্যাটি ছাপার ভুল, এর কোনো অর্থ নেই।
 
    </blockquote>
    </details>
@@ -5800,22 +7652,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: Blockchain.** A distributed ledger that is shared and kept up to date on a peer-to-peer network is called a blockchain.
+   **সঠিক উত্তর: Blockchain।** কোনো মূল server ছাড়া সবার computer-এ একসাথে রাখা হিসাবের খাতাকেই blockchain বলে।
 
-   - A **ledger** is a record book of transactions.
-   - **Distributed** means that the same ledger is copied on many computers instead of one central server.
-   - A **peer-to-peer (P2P) network** is a network where every computer (node) is equal; there is no main server, and nodes talk to each other directly.
+   **আগে বেসিকটা বুঝি**
 
-   In a blockchain, the records are grouped into blocks, and each block holds the hash (a digital fingerprint) of the previous block, so the blocks form a chain. Every node keeps a full copy and checks new blocks using a *consensus mechanism*, a rule that lets all nodes agree on the correct state, such as Proof of Work or Proof of Stake. Because no single party controls it, nobody can secretly change the data.
+   প্রশ্নের তিনটি শব্দ আলাদা করি:
 
-   Note: "distributed ledger technology" (DLT) is the wider family; a blockchain is the most common kind of DLT. Exams that ask this question expect "blockchain".
+   - **Ledger**: হিসাবের খাতা, কে কাকে কত দিল তার তালিকা।
+   - **Distributed**: খাতাটি এক জায়গায় নয়, অনেক computer-এ একই কপি করে রাখা।
+   - **Peer-to-peer (P2P) network**: এমন network, যেখানে সব computer সমান। কোনো "প্রধান" server নেই, একজন আরেকজনের সাথে সরাসরি কথা বলে।
 
-   **Remember for the exam:**
-   - First blockchain application: Bitcoin (2009), proposed by Satoshi Nakamoto.
-   - Types of blockchain: public, private, consortium, hybrid.
-   - Main features: decentralisation, transparency, immutability, security.
-   - Uses: cryptocurrency, supply-chain tracking, land records, digital identity, voting.
-   - Other DLTs that are not strict chains: Hedera Hashgraph, IOTA Tangle.
+   ![বামে একটি server-এর সাথে জোড়া চারটি computer, ডানে P2P network-এ চারটি node একে অপরের সাথে জোড়া, প্রতিটিতে খাতার কপি](images/computer-fundamental-central-vs-p2p-ledger-0165.svg)
+   *বামে খাতা একটি, ডানে প্রত্যেকের কাছে একটি করে খাতা।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   গ্রামের সমিতির কথা ভাবুন। শুধু ক্যাশিয়ারের কাছে খাতা থাকলে তিনি গোপনে বদলাতে পারেন। কিন্তু সব সদস্যের কাছে একই খাতা থাকলে একজনের কারসাজি বাকিরা ধরে ফেলবে।
+
+   - ধাপ ১: নতুন লেনদেন হলে খবরটি সব computer (**node**)-এ যায়।
+   - ধাপ ২: Node-গুলো যাচাই করে, তারপর একটি নিয়ম মেনে একমত হয়। এই নিয়মকে বলে **consensus**।
+   - ধাপ ৩: লেনদেনগুলো একটি **block**-এ ভরে আগের block-এর সাথে জুড়ে দেওয়া হয়, শিকল বা **chain**-এর মতো।
+
+   Block দিয়ে বানানো chain, তাই নাম **blockchain**।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - বড় পরিবারের নাম **DLT** (Distributed Ledger Technology)। Blockchain তার সবচেয়ে পরিচিত সদস্য।
+   - Blockchain-এর প্রথম বড় ব্যবহার Bitcoin, 2009 সালে চালু।
+   - গুণগুলো: decentralized (একক মালিক নেই), transparent (সবাই দেখতে পারে), immutable (বদলানো যায় না)।
+   - ধরন: public, private, consortium, hybrid।
 
    </blockquote>
    </details>
@@ -5827,25 +7692,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: It cannot be modified.** Data that is already confirmed on a blockchain cannot be edited or deleted; this property is called *immutability*.
+   **সঠিক উত্তর: Cannot Modify, মানে বদলানো যায় না।** Blockchain-এ একবার পাকা হয়ে যাওয়া data মোছা বা সংশোধন করার কোনো উপায় রাখা হয়নি।
 
-   Each block stores the **hash** of the block before it. A hash is a short fingerprint of data that changes completely if the data changes even slightly. If someone changes a record in an old block:
+   **আগে বেসিকটা বুঝি**
 
-   - Step 1: that block's hash changes.
-   - Step 2: the next block still holds the old hash, so the link breaks.
-   - Step 3: every later block becomes invalid too.
-   - Step 4: the other nodes still have the correct copy, so they reject the tampered chain.
+   সাধারণ database-এ চারটি কাজ করা যায়: নতুন data যোগ, পড়া, বদলানো, মোছা। **Blockchain**-এ করা যায় শুধু দুটি:
 
-   To succeed, an attacker would have to redo the work for all later blocks faster than the rest of the network, which needs control of more than half of the network's power (a *51% attack*). In practice this is almost impossible on a large blockchain.
+   | কাজ | সাধারণ database | Blockchain |
+   |---|---|---|
+   | যোগ করা | হ্যাঁ | হ্যাঁ, শুধু শেষে |
+   | পড়া | হ্যাঁ | হ্যাঁ |
+   | বদলানো | হ্যাঁ | না |
+   | মোছা | হ্যাঁ | না |
 
-   So the only way to "fix" a wrong record is to add a **new** transaction that corrects it. The old record stays in the history for ever.
+   শুধু শেষে যোগ করা যায়, এই ধরনকে বলে **append-only**। আর বদলানো না যাওয়ার গুণকে বলে **immutability**।
 
-   **Remember for the exam:**
-   - Immutability comes from hash linking + distributed copies + consensus.
-   - *Append-only*: new blocks can only be added at the end.
-   - *Genesis block* = the first block, with no previous block.
-   - Hash function used by Bitcoin: SHA-256.
-   - A private (permissioned) blockchain is still append-only, but fewer nodes guard it.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   বদলাতে গেলে কী হয়, ধাপে ধাপে দেখি। মনে রাখুন, প্রতিটি **block** (লেনদেনের একটি পাতা) আগের block-এর **hash** লিখে রাখে। Hash হলো data-র আঙুলের ছাপের মতো চিহ্ন।
+
+   - ধাপ ১: ধরুন block 5-এর একটি সংখ্যা বদলানো হলো। তার hash-ও বদলে গেল।
+   - ধাপ ২: Block 6-এ লেখা আছে পুরোনো hash, তাই মিলল না।
+   - ধাপ ৩: মেলাতে হলে block 6, 7, 8 সব নতুন করে বানাতে হবে।
+   - ধাপ ৪: এত কিছু করলেও বাকি computer-গুলোর কাছে আসল কপি আছে। তারা বদলানোটা মানবে না।
+
+   তাহলে ভুল লেনদেন হলে? আগেরটি থেকে যায়, পরে একটি **নতুন** লেনদেন দিয়ে শুধরে নেওয়া হয়। যেমন ভুলে 500 টাকা গেলে, 500 টাকা ফেরতের আলাদা লেনদেন লেখা হবে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Blockchain data: যোগ করা যায়, বদলানো যায় না।
+   - তত্ত্বে একটি ফাঁক আছে: কেউ network-এর অর্ধেকের বেশি ক্ষমতা দখল করলে বদলাতে পারে (**51% attack**)। বড় network-এ এটি প্রায় অসম্ভব।
+   - প্রথম block = genesis block, এর আগে কোনো block নেই।
+   - Bitcoin hash বানায় SHA-256 দিয়ে।
 
    </blockquote>
    </details>
@@ -5856,22 +7734,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: It cannot be modified.** Blockchain data is *immutable*, which means that once a block is added to the chain, nobody can change it.
+   **সঠিক উত্তর: বদলানো যায় না (cannot be modified)।** প্রশ্নটি "কোন উপায়ে" জিজ্ঞেস করে একটু ফাঁদে ফেলে, আসলে এমন কোনো উপায় নেই।
 
-   **Why?** Every block carries its own *hash* (a short digital fingerprint computed from the block's contents) and also the hash of the block before it. If someone changes even one character in an old block, that block's hash changes. The next block still stores the old hash, so the link breaks, and every block after it becomes invalid. All the other *nodes* (computers that keep a copy of the chain) compare their copies, see the mismatch and reject the fake version.
+   **আগে বেসিকটা বুঝি**
 
-   So a wrong entry is never edited. Instead, a **new transaction** is added that reverses or corrects it, and both records stay in the history.
+   **Blockchain** হলো এমন খাতা, যার পাতাগুলো একটির সাথে আরেকটি তালা দিয়ে জোড়া। প্রতিটি পাতা হলো একটি **block**, আর তালাটি হলো **hash**।
 
-   ![Chain of blocks n-1, n and n+1, where each block holds a header, the previous block address (hash), a timestamp, a nonce and a Merkle root](images/computer-fundamental-blockchain-structure.webp)
-   *Figure: Each block stores the previous block's hash, which links the blocks into a chain. Source: GeeksforGeeks.*
+   Hash কী, একটি ছোট খেলা দিয়ে বুঝি। ধরুন নিয়ম হলো, সব অঙ্ক যোগ করে চিহ্ন বানাব। তাহলে 125-এর চিহ্ন 1 + 2 + 5 = 8। সংখ্যাটি 126 করলে চিহ্ন হয় 9। অর্থাৎ data বদলালে চিহ্নও বদলায়। আসল hash (যেমন SHA-256) একই ভাবনায় চলে, তবে এত জটিল যে একই চিহ্ন হয় এমন অন্য data খুঁজে বের করা কার্যত অসম্ভব।
 
-   **Remember for the exam**
-   - Blockchain = decentralized, distributed, append-only ledger.
-   - Key property: **immutability** (tamper-proof).
-   - A block holds: transactions, timestamp, nonce, Merkle root, previous block hash, its own hash.
-   - *Nonce* = the number miners change during Proof of Work.
-   - *Merkle root* = one hash that summarizes all transactions in the block.
-   - First block of a chain = *genesis block*.
+   ![Blockchain-এ পরপর block, প্রতিটিতে আগের block-এর hash, timestamp, nonce ও Merkle root](images/computer-fundamental-blockchain-structure.webp)
+   *প্রতিটি block-এ আগের block-এর hash রাখার ঘরটি দেখুন, এটিই জোড়ার কাজ করে।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: একটি পুরোনো block-এ কিছু বদলালে তার hash বদলে যায়।
+   - ধাপ ২: পরের block-এ আগের hash-টি লেখা আছে। দুটি আর মেলে না, তাই জোড়া ভেঙে যায়।
+   - ধাপ ৩: সব **node** (যেসব computer-এ কপি আছে) মিলিয়ে দেখে নকলটি ফেলে দেয়।
+
+   তাই data **immutable**, মানে অপরিবর্তনীয়। ভুল ঠিক করতে হলে শেষে নতুন একটি লেনদেন যোগ করতে হয়, পুরোনোটি ইতিহাসে থেকেই যায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Blockchain = decentralized + distributed + append-only (শুধু শেষে যোগ করা যায়)।
+   - **Nonce**: Proof of Work-এ যে সংখ্যা বারবার বদলে ঠিক hash খোঁজা হয়।
+   - **Merkle root**: একটি block-এর সব লেনদেন মিলিয়ে বানানো একটি hash।
+   - **Timestamp**: block কখন তৈরি হলো, সেই সময়।
+   - অপশন থাকলে "cannot be modified" বা "immutable" খুঁজুন।
 
    </blockquote>
    </details>
@@ -5882,18 +7770,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: Blockchain.** A blockchain is a *distributed ledger* that is shared and kept in sync over a *peer-to-peer (P2P)* network.
+   **সঠিক উত্তর: Blockchain।** Peer-to-peer network-এ সবার কাছে একই কপি থাকা হিসাবের খাতার নাম blockchain।
 
-   A *ledger* is simply a book of records, such as a list of who paid whom. In a normal bank, one central server keeps this book. In a blockchain, every participating computer (called a *node*) keeps its own full copy. A *peer-to-peer network* means the nodes talk directly to each other, with no central server in the middle.
+   **আগে বেসিকটা বুঝি**
 
-   When a new transaction happens, it is broadcast to the nodes. The nodes check it and agree on it using a *consensus mechanism* (a set of rules for agreeing, such as Proof of Work or Proof of Stake). Only then is it added to the chain. Because thousands of copies exist, there is no single point of failure, and no single owner can secretly change the records.
+   আপনি bKash বা ব্যাংকে টাকা পাঠালে হিসাবটি রাখে একটি প্রতিষ্ঠান, তার নিজের server-এ। আপনাকে সেই প্রতিষ্ঠানের উপর ভরসা করতে হয়। এটি **centralized** ব্যবস্থা, মানে সব এক কেন্দ্রে।
 
-   **Remember for the exam**
-   - Distributed ledger on a P2P network = **blockchain** (blockchain is the best-known type of DLT, Distributed Ledger Technology).
-   - Node = a computer that stores a copy of the ledger and validates transactions.
-   - Consensus mechanisms: **Proof of Work** (Bitcoin), **Proof of Stake**.
-   - First blockchain application: **Bitcoin**, described by **Satoshi Nakamoto**.
-   - Blockchain properties: decentralized, transparent, immutable, secured by cryptographic hashes.
+   প্রশ্নে এর উল্টো ব্যবস্থার কথা আছে:
+
+   - **Ledger** = লেনদেনের খাতা।
+   - **Distributed ledger** = একই খাতা অনেক জায়গায় ছড়ানো, কেন্দ্র বলে কিছু নেই।
+   - **Peer-to-peer network** = সমান মর্যাদার computer-দের network। Peer মানেই "সমকক্ষ"।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   দুই ব্যবস্থা পাশাপাশি রাখি:
+
+   | প্রশ্ন | ব্যাংকের খাতা | Blockchain |
+   |---|---|---|
+   | খাতা কোথায়? | ব্যাংকের server-এ | প্রতিটি **node** বা অংশ নেওয়া computer-এ |
+   | নতুন লেনদেন কে মানে? | ব্যাংক | node-রা একমত হয়ে (**consensus**) |
+   | একটি computer নষ্ট হলে? | সেবা থেমে যেতে পারে | বাকিরা চলতে থাকে |
+   | একা কেউ বদলাতে পারে? | প্রতিষ্ঠান চাইলে পারে | না |
+
+   ডান দিকের column-টি হুবহু "distributed ledger on a peer-to-peer network"। তাই উত্তর blockchain।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - প্রশ্নে "distributed ledger" ও "peer-to-peer" একসাথে দেখলেই উত্তর blockchain।
+   - প্রথম blockchain আসে **Bitcoin**-এর সাথে। প্রস্তাব করেন Satoshi Nakamoto, 2008 সালে।
+   - একমত হওয়ার নিয়ম: **Proof of Work** (Bitcoin) ও **Proof of Stake** (Ethereum, 2022 থেকে)।
+   - একটি জায়গা নষ্ট হলে পুরো ব্যবস্থা থেমে যাওয়াকে বলে **single point of failure**। Blockchain-এ এটি থাকে না।
 
    </blockquote>
    </details>
@@ -5910,29 +7817,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Smart Citizens > Smart Government > Smart Economy > Smart Society.** These are the four pillars of the *Smart Bangladesh Vision 2041*.
+   **সঠিক উত্তর: (a) Smart Citizens>Smart Government>Smart Economy>Smart Society।** এই চারটিই "Smart Bangladesh" পরিকল্পনার ঘোষিত চার স্তম্ভ।
 
-   Smart Bangladesh is the Government of Bangladesh's plan to follow *Digital Bangladesh* (Vision 2021). Digital Bangladesh mainly put services online. Smart Bangladesh goes one step further: it aims for a knowledge-based, innovative country by 2041, where citizens, government, business and society all use technology well.
+   **আগে বেসিকটা বুঝি**
 
-   The four pillars are:
-   - **Smart Citizen** – people with digital skills.
-   - **Smart Government** – paperless, online, data-driven public services.
-   - **Smart Economy** – a cashless, technology-driven economy.
-   - **Smart Society** – an inclusive society connected by technology.
+   **Smart Bangladesh** ছিল তৎকালীন সরকারের একটি জাতীয় পরিকল্পনা। December 2022-এ এটি ঘোষণা করা হয়, লক্ষ্য ছিল 2041 সালের মধ্যে প্রযুক্তি ও জ্ঞাননির্ভর দেশ গড়া। এটি আসে আগের **Digital Bangladesh** পরিকল্পনার পরের ধাপ হিসেবে।
 
-   **Why the other options are wrong**
-   - (b) "Smart Industry" is not a pillar; the economy pillar is Smart **Economy**.
-   - (c) "Smart People" is not a pillar; Smart **Government** is.
-   - (d) "Smart Learn" is not a pillar; Smart **Society** is.
+   **স্তম্ভ** (pillar) মানে যে মূল অংশগুলোর উপর পরিকল্পনাটি দাঁড়ানো:
 
-   **Remember for the exam**
+   | স্তম্ভ | সহজ কথায় |
+   |---|---|
+   | Smart Citizen | নাগরিক প্রযুক্তি ব্যবহারে দক্ষ |
+   | Smart Government | সরকারি সেবা কাগজ ছাড়া, online-এ |
+   | Smart Economy | ব্যবসা ও লেনদেন প্রযুক্তিনির্ভর |
+   | Smart Society | সমাজের সবাই প্রযুক্তির সুবিধা পায় |
 
-   | Vision | Target year | Key idea |
-   |---|---|---|
-   | Digital Bangladesh | 2021 | Government and public services online |
-   | Smart Bangladesh | 2041 | 4 pillars: Smart Citizen, Government, Economy, Society |
+   **মনে রাখার সহজ উপায়**
 
-   - Trick to recall the order: **C-G-E-S** (Citizen, Government, Economy, Society).
+   ছোট থেকে বড় ভাবুন: আগে **মানুষ** (Citizen), মানুষকে সেবা দেয় **সরকার** (Government), তাতে চলে **অর্থনীতি** (Economy), সব মিলে **সমাজ** (Society)। প্রথম অক্ষর: **C-G-E-S**।
+
+   প্রশ্নটি 2023 সালের, তখন পরিকল্পনাটি চালু ছিল। 2024 সালের August-এ সরকার বদলের পর অন্তর্বর্তী সরকার "Smart Bangladesh Day" বাতিল করে। তাই নতুন পরীক্ষায় একে অতীতের পরিকল্পনা হিসেবে পড়ুন।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) "Smart Industry" কোনো স্তম্ভ নয়, ওই জায়গায় হবে Smart Economy।
+   - (c) "Smart People" নেই, আর এতে Smart Government বাদ পড়েছে।
+   - (d) "Smart Learn" নেই, হবে Smart Society।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - চার স্তম্ভ: Citizen, Government, Economy, Society।
+   - লক্ষ্যের বছর: Digital Bangladesh 2021, Smart Bangladesh 2041।
+   - ভুল অপশনগুলোতে একটি করে শব্দ বদলানো থাকে, তাই চারটি শব্দই মিলিয়ে দেখুন।
 
    </blockquote>
    </details>
@@ -5949,28 +7865,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) A blockchain is a decentralized, distributed, digital ledger consisting of records called blocks.**
+   **সঠিক উত্তর: (b) A blockchain is a decentralized, distributed, digital ledger consisting of records called blocks।** Blockchain-এর কোনো একক মালিক নেই, আর খাতার কপি থাকে সবার কাছে।
 
-   Let us break the definition down:
-   - **Digital ledger** – an electronic record book of transactions.
-   - **Blocks** – the records. Each block holds a group of transactions.
-   - **Decentralized** – no single company or server is in control.
-   - **Distributed** – every node (participating computer) keeps a full copy of the ledger.
+   **আগে বেসিকটা বুঝি**
 
-   Each block also stores the hash (digital fingerprint) of the previous block, so the blocks form a chain. Because the copies are spread over many nodes and linked by hashes, the records are very hard to change.
+   প্রশ্নটির ভাষা অসম্পূর্ণ ছাপা হয়েছে, আসলে জানতে চাওয়া হয়েছে blockchain কী। অপশনগুলোর শব্দ ভেঙে বুঝি:
 
-   ![Three network shapes: centralized with one hub, decentralized with several hubs, and distributed where every node links to many others](images/computer-fundamental-centralized-decentralized-distributed-network.png)
-   *Figure: Centralized vs decentralized vs distributed networks. Source: GeeksforGeeks.*
+   - **Digital ledger**: computer-এ রাখা হিসাবের খাতা।
+   - **Block**: খাতার একটি পাতা, এতে একসাথে কয়েকটি লেনদেন থাকে।
+   - **Centralized**: সব নিয়ন্ত্রণ এক জায়গায়।
+   - **Decentralized**: নিয়ন্ত্রণ কোনো একজনের হাতে নেই।
+   - **Distributed**: খাতার কপি অনেক computer-এ ছড়ানো।
 
-   **Why the other options are wrong**
-   - (a) and (c) say *centralized*. A centralized ledger is controlled by one authority, like a bank's database. That is exactly what blockchain avoids.
-   - (d) is wrong because (b) is correct.
+   ![তিন রকম network: centralized, decentralized ও distributed](images/computer-fundamental-centralized-decentralized-distributed-network.png)
+   *Centralized-এ সব রেখা একটি বিন্দুতে মেলে, distributed-এ বিন্দুগুলো একে অপরের সাথে জোড়া।*
 
-   **Remember for the exam**
-   - Centralized = one controller; Decentralized = several controllers; Distributed = everyone holds a copy.
-   - Blockchain types: **public** (Bitcoin, Ethereum), **private** (one organization), **consortium** (a group of organizations), **hybrid**.
-   - Bundle of transactions = **block**; first block = **genesis block**.
-   - Blockchain is *append-only*: you can add blocks but not edit old ones.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: তিনটি বাক্যের শেষ অংশ একই ("digital ledger consisting of records called blocks")। পার্থক্য শুধু সামনের শব্দে।
+   - ধাপ ২: (a) আর (c) বলছে **centralized**, (b) বলছে **decentralized, distributed**।
+   - ধাপ ৩: Blockchain বানানোই হয়েছে কেন্দ্রের উপর ভরসা না করার জন্য। তাই (b)।
+
+   আরেকটি সূত্র: (a) আর (c) হুবহু একই বাক্য। একটি ঠিক হলে অন্যটিও ঠিক হতো, তাই দুটিই বাদ।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Centralized খাতা এক প্রতিষ্ঠানের হাতে থাকে, যেমন ব্যাংকের database।
+   - (c) (a)-এর হুবহু কপি, একই কারণে ভুল।
+   - (d) (b) ঠিক আছে, তাই "None of the above" হয় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Decentralized বলে **কে নিয়ন্ত্রণ করে**, distributed বলে **data কোথায় থাকে**।
+   - প্রতিটি block আগের block-এর hash (data-র ছোট চিহ্ন) রাখে, তাই block-গুলো chain হয়।
+   - Public blockchain-এ যে কেউ যোগ দিতে পারে, private-এ অনুমতি লাগে।
 
    </blockquote>
    </details>
@@ -5987,20 +7915,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) Data retrieving and drawing.** In computer mapping, the main job of the computer is to take the stored geographic data out again and draw it as a map.
+   **সঠিক উত্তর: (গ) Data retrieving and drawing।** Map বানানোর সময় computer-এর মূল কাজ হলো জমা রাখা ভৌগোলিক data তুলে এনে সেটি এঁকে দেওয়া।
 
-   Computer mapping (also called *computer cartography*) started so that map making could be automated. Geographic data, such as the location of roads, rivers or district boundaries, is first stored in a database. When a map is needed, the computer *retrieves* (reads back) the needed data, processes it (for example, changes the scale or the projection) and *draws* it as points, lines and polygons on the screen or on paper. Doing this by hand takes days; a computer does it in seconds and can redraw it any number of times.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are weaker**
-   - (ক) Data storage is only one step; storing data does not make a map.
-   - (খ) Data visualization is part of the result, but the task the computer performs is fetching and drawing the data.
-   - (ঘ) Data collection is done mostly by surveys, GPS and remote sensing, not by the mapping computer itself.
+   **Geographical data** মানে জায়গার তথ্য: কোনটি কোথায়, কী তার নাম। যেমন একটি কূপের অবস্থান, একটি রাস্তার পথ, একটি জেলার সীমানা। Computer-এ এগুলো থাকে সংখ্যা (coordinate) হিসেবে।
 
-   **Remember for the exam**
-   - *GIS* (Geographic Information System) = software to capture, store, manipulate, analyze and display geographic data.
-   - Spatial data types: **point** (well, city), **line** (road, river), **polygon** (district, lake).
-   - Data models: **vector** (points, lines, polygons) and **raster** (grid of cells, like a satellite image).
-   - Main steps: data input, storage, retrieval/processing, display/output.
+   - **Mapping** মানে এই তথ্য থেকে মানচিত্র বানানো।
+   - **Retrieving** মানে জমা রাখা জায়গা থেকে দরকারি data তুলে আনা।
+   - যে software দিয়ে এসব data রাখা, বিশ্লেষণ ও দেখানো হয়, তাকে বলে **GIS** (Geographic Information System)।
+
+   ![Database-এ coordinate, computer সেগুলো তুলে এনে point, line ও polygon এঁকে map বানায়](images/computer-fundamental-map-retrieve-draw-0171.svg)
+   *মাঝের দুটি সবুজ ধাপ দেখুন: তুলে আনা, তারপর আঁকা।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: কাজের ক্রম সাজাই: data সংগ্রহ, জমা রাখা, তুলে আনা, আঁকা।
+   - ধাপ ২: সংগ্রহ হয় মাঠের জরিপ, GPS বা satellite দিয়ে। এটি map আঁকার আগের কাজ।
+   - ধাপ ৩: জমা রাখা যেকোনো কাজেই লাগে, শুধু এতে map তৈরি হয় না।
+   - ধাপ ৪: সংখ্যা থেকে **map হয়ে ওঠে** তুলে আনা আর আঁকার ধাপে। তাই উত্তর (গ)।
+
+   প্রশ্নটি একটু ঢিলেঢালা, কারণ আঁকা আর "visualization" কাছাকাছি কথা। (গ) এগিয়ে, কারণ এতে data তুলে আনার কাজটিও আছে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) Data storage শুধু জমা রাখা, map তৈরি নয়।
+   - (খ) Data visualization মানে data চোখে দেখানো। এটি ফল বোঝায়, তুলে আনার অংশটি বাদ পড়ে।
+   - (ঘ) Data collection করে জরিপকারী, GPS ও satellite।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Map-এর তিন আকৃতি: **point** (কূপ), **line** (রাস্তা, নদী), **polygon** (জেলা, হ্রদ)।
+   - GIS-এ data রাখার দুই ধরন: **vector** (point, line, polygon) ও **raster** (ছোট ছোট ঘরের grid, যেমন satellite-এর ছবি)।
+   - Computer দিয়ে map বানানোকে বলে **computer cartography**।
 
    </blockquote>
    </details>
@@ -6017,20 +7964,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Centralized social network.** Blockchain is built on *decentralization*, so a centralized system is the opposite of what blockchain offers.
+   **সঠিক উত্তর: (খ) Centralized social network।** Blockchain-এর মূল কথাই হলো কোনো কেন্দ্র না থাকা, তাই centralized কিছু এর সাথে মেলে না।
 
-   In a centralized social network, such as a normal social media site, one company owns the servers, stores all posts and decides who can see or delete them. A blockchain instead spreads the data over a *peer-to-peer* network: every node keeps a copy, and no single owner controls it. So a centralized network has no link with blockchain.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are connected with blockchain**
-   - (ক) **Peer-to-peer digital currency** – this is Bitcoin, the first use of blockchain.
-   - (গ) **Peer-to-peer social network** – decentralized social platforms can run on blockchain, with no central owner.
-   - (ঘ) **Distributed ledger management** – a blockchain *is* a distributed ledger.
+   **Centralized** মানে সব কিছু এক জায়গা থেকে চলে। যেমন Facebook: সব post থাকে এক কোম্পানির server-এ, কোনটি থাকবে আর কোনটি মুছবে সেটিও তারাই ঠিক করে।
 
-   **Remember for the exam**
-   - Blockchain keywords: decentralized, distributed, peer-to-peer, immutable, consensus, cryptographic hash.
-   - Uses of blockchain: cryptocurrency, smart contracts (Ethereum), supply-chain tracking, digital identity, land records.
-   - *Smart contract* = a program stored on the blockchain that runs automatically when its conditions are met.
-   - "Centralized" or "single authority" in an option is usually the **not related** answer in blockchain MCQs.
+   **Peer-to-peer (P2P)** মানে মাঝখানে কোনো মালিক ছাড়া computer-গুলো সরাসরি একে অপরের সাথে যুক্ত।
+
+   **Blockchain** হলো P2P network-এ রাখা একটি খাতা (**ledger**), যার কপি থাকে অংশ নেওয়া সব computer-এ।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রশ্নে "**not** in connection" আছে, তাই blockchain-এর সাথে যেটির সম্পর্ক নেই সেটি খুঁজি। প্রতিটি অপশনে জিজ্ঞেস করি: এতে কি কোনো কেন্দ্রীয় মালিক আছে?
+
+   | অপশন | কেন্দ্রীয় মালিক? | Blockchain-এর সাথে সম্পর্ক |
+   |---|---|---|
+   | (ক) P2P digital currency | না | আছে, যেমন Bitcoin |
+   | (খ) Centralized social network | **হ্যাঁ** | **নেই** |
+   | (গ) P2P social network | না | আছে, যেমন Steemit |
+   | (ঘ) Distributed ledger management | না | আছে, blockchain নিজেই তাই |
+
+   একমাত্র (খ)-তে মালিক আছে। তাই এটিই উত্তর।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) Bitcoin-এর white paper-এর নামেই আছে "Peer-to-Peer Electronic Cash"।
+   - (গ) Steemit-এর মতো কিছু social media সত্যিই blockchain-এর উপর চলে।
+   - (ঘ) Blockchain হলো distributed ledger-এর সবচেয়ে পরিচিত রূপ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Blockchain-এর সাথে যায়: decentralized, distributed, peer-to-peer, immutable, consensus।
+   - সাথে যায় না: centralized, single owner, single server।
+   - ব্যবহার: cryptocurrency, smart contract (শর্ত মিললে নিজে চলা program), পণ্য কোথা থেকে এলো তার হিসাব, জমির record।
 
    </blockquote>
    </details>
@@ -6047,25 +8014,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) satoshis.** The satoshi is the smallest unit of bitcoin. One bitcoin = 100,000,000 (one hundred million) satoshis, so 1 satoshi = 0.00000001 BTC.
+   **সঠিক উত্তর: (b) satoshis।** Bitcoin-কে সবচেয়ে ছোট যে ভাগে ভাঙা যায়, তার নাম satoshi।
 
-   The unit is named after **Satoshi Nakamoto**, the pseudonymous person or group who published the Bitcoin white paper. Small units are useful because one bitcoin is expensive, so everyday payments and fees are often counted in satoshis ("sats").
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - (a) "unit coin" is not a real bitcoin unit.
-   - (c) Ethereum is a different blockchain platform; its coin is Ether and its smallest unit is the *wei*.
-   - (d) Litecoin is a separate cryptocurrency, not a part of bitcoin.
+   **Bitcoin** হলো internet-এ চলা digital টাকা, সংক্ষেপে BTC। একটি bitcoin-এর দাম অনেক, তাই ছোট লেনদেনের জন্য একে ভাঙতে হয়। যেমন 1 টাকা ভাঙলে 100 পয়সা। Bitcoin-এর "পয়সা"-র নাম **satoshi**।
 
-   **Remember for the exam**
+   নামটি এসেছে Bitcoin-এর উদ্ভাবক **Satoshi Nakamoto**-র নাম থেকে।
 
-   | Fact | Value |
-   |---|---|
-   | Smallest unit of bitcoin | Satoshi (10⁻⁸ BTC) |
-   | Creator | Satoshi Nakamoto |
-   | Maximum supply | 21 million BTC |
-   | New block time | about every 10 minutes |
-   | Consensus | Proof of Work (mining) |
-   | Ethereum's coin / smallest unit | Ether / wei |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   1 টাকা 100 ভাগ হয়, কিন্তু 1 bitcoin ভাগ হয় দশ কোটি ভাগে:
+
+   $$1 \text{ BTC} = 100{,}000{,}000 \text{ satoshi}$$
+
+   উল্টো করে লিখলে:
+
+   $$1 \text{ satoshi} = \frac{1}{100{,}000{,}000} = 0.00000001 \text{ BTC}$$
+
+   দশমিকের পরে মোট 8টি ঘর। একটি উদাহরণ: 0.0005 BTC কত satoshi?
+
+   $$0.0005 \times 100{,}000{,}000 = 50{,}000 \text{ satoshi}$$
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) "Unit coin" নামে bitcoin-এর কোনো একক নেই।
+   - (c) Ethereum আলাদা একটি blockchain, তার নিজের মুদ্রার নাম Ether। প্রশ্নে বানানটি "etherum" ছাপা হয়েছে।
+   - (d) Litecoin আলাদা একটি cryptocurrency, bitcoin-এর অংশ নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - 1 BTC = $10^8$ satoshi, 1 satoshi = $10^{-8}$ BTC।
+   - সর্বোচ্চ bitcoin: 21 million।
+   - Ethereum-এর মুদ্রা Ether, তার সবচেয়ে ছোট একক **wei**।
+   - গড়ে প্রতি 10 minute-এ একটি নতুন block যোগ হয়।
+   - নতুন bitcoin তৈরির কাজকে বলে **mining**।
 
    </blockquote>
    </details>
@@ -6082,24 +8065,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) block.** In a blockchain, a group (bundle) of transactions is stored together in a **block**.
+   **সঠিক উত্তর: (b) block।** Blockchain-এ অনেকগুলো লেনদেন একসাথে বেঁধে যে গুচ্ছ বানানো হয়, তার নাম block।
 
-   Here is how it works. People send transactions to the network. These transactions are collected into a block. The block is then sent to all nodes, which check it. Once the nodes agree it is valid, the block is added to the end of the chain, and the money or data moves.
+   **আগে বেসিকটা বুঝি**
 
-   ![Flow showing A sends money to B, a block of transactions is broadcast to every party, the parties approve it, it is added to the blockchain and the money moves from A to B](images/computer-fundamental-blockchain-transaction-flow.png)
-   *Figure: How a block of transactions is created, approved and added to the blockchain. Source: GeeksforGeeks.*
+   **Transaction** মানে লেনদেন, যেমন "A দিল B-কে 50 টাকা"। **Bundle** মানে একসাথে বাঁধা গুচ্ছ।
 
-   **Why the other options are wrong**
-   - (a) **Node** – a computer in the network that stores a copy of the blockchain; it is not a bundle of transactions.
-   - (c) **Chain** – the whole linked list of blocks, not one bundle.
-   - (d) **Nonce** – a number ("number used once") that miners keep changing to find a valid block hash in Proof of Work.
+   Blockchain-কে একটি খাতা ভাবুন। প্রতিটি লেনদেনের জন্য আলাদা পাতা লাগে না, একটি পাতায় অনেকগুলো লেখা হয়। পাতা শেষ হলে পরের পাতা। এই **পাতাটিই block**, আর সব পাতা পরপর জুড়ে যে খাতা হয়, সেটি chain।
 
-   **Remember for the exam**
-   - Block = group of transactions + timestamp + nonce + previous hash + Merkle root.
-   - Chain = blocks linked by hashes.
-   - First block = **genesis block**.
-   - Miners = nodes that create new blocks in Proof of Work.
-   - Bitcoin adds a new block about every 10 minutes.
+   ![A থেকে B-তে টাকা পাঠানো: লেনদেন block-এ যায়, network-এ ছড়ায়, যাচাই হয়, chain-এ যোগ হয়](images/computer-fundamental-blockchain-transaction-flow.png)
+   *শুরু থেকে শেষ পর্যন্ত একটি লেনদেনের পথ অনুসরণ করুন।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: মানুষ লেনদেন পাঠায়, সেগুলো network-এ জমা হতে থাকে।
+   - ধাপ ২: জমা লেনদেনগুলো একসাথে নিয়ে একটি **block** বানানো হয়। প্রশ্নের "bundle of transaction" এটিই।
+   - ধাপ ৩: অংশ নেওয়া computer-গুলো block-টি যাচাই করে।
+   - ধাপ ৪: ঠিক থাকলে block-টি chain-এর শেষে জুড়ে যায়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) **Node** হলো network-এ যুক্ত একটি computer, যা খাতার কপি রাখে।
+   - (c) **Chain** হলো সব block পরপর জোড়া পুরো সারি, একটি গুচ্ছ নয়।
+   - (d) **Nonce** একটি সংখ্যা। Proof of Work-এ এটি বারবার বদলে এমন hash খোঁজা হয়, যা শর্ত মেলে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ছোট থেকে বড়: transaction → block → chain।
+   - Block-এর ভেতরে থাকে: লেনদেন, timestamp, nonce, আগের block-এর hash, Merkle root।
+   - প্রথম block = **genesis block**।
+   - যারা Proof of Work-এ নতুন block বানায়, তাদের বলে **miner**।
 
    </blockquote>
    </details>
@@ -6116,19 +8111,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) ergonomics.** Ergonomics is the study of how people work with tools, machines and their workplace, so that these can be designed to fit the human body and mind.
+   **সঠিক উত্তর: (C) ergonomics।** মানুষ যন্ত্র ও হাতিয়ার নিয়ে কীভাবে কাজ করে, আর কীভাবে তা আরামদায়ক ও নিরাপদ হয়, সেই বিদ্যার নাম ergonomics।
 
-   The word comes from Greek *ergon* (work) and *nomos* (natural law). In computing, ergonomics is about setting up keyboards, chairs, desks and screens so that users stay comfortable and avoid injury. Poor ergonomics can cause *repetitive strain injury (RSI)* and *carpal tunnel syndrome* (pain and numbness in the wrist and hand).
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - A) **Debugging** – finding and fixing errors (bugs) in a program.
-   - B) **Programming** – writing instructions for a computer.
-   - D) **Kinetics** – a branch of physics/chemistry about motion and its causes, or about reaction rates.
+   সারাদিন নিচু টেবিলে ঝুঁকে computer চালালে ঘাড়-পিঠ ব্যথা করে। দোষ কি মানুষের? Ergonomics বলে, মানুষকে যন্ত্রের সাথে মানিয়ে নিতে হবে না, **যন্ত্রকেই মানুষের মাপে** বানাতে হবে।
 
-   **Remember for the exam**
-   - Ergonomic devices: split/ergonomic keyboard, vertical mouse, adjustable chair, wrist rest.
-   - Health problems from bad setup: RSI, carpal tunnel syndrome, eye strain (computer vision syndrome), back pain.
-   - Ergonomics is also called *human factors engineering*.
+   শব্দটি দুটি Greek শব্দ জুড়ে তৈরি:
+
+   - **ergon** = কাজ
+   - **nomos** = নিয়ম
+
+   অর্থাৎ "কাজের নিয়ম"। এর আরেক নাম **human factors**।
+
+   **মনে রাখার সহজ উপায়**
+
+   Computer টেবিলে ergonomics কোথায় কাজে লাগে:
+
+   | জিনিস | ভালো ব্যবস্থা |
+   |---|---|
+   | Monitor | পর্দার উপরের দিক চোখের সমান উচ্চতায় |
+   | চেয়ার | কোমরে ঠেস, পা মেঝেতে |
+   | Keyboard ও mouse | হাতের কবজি সোজা থাকে |
+
+   এসব না মানলে একই নড়াচড়া বারবার করার ফলে হাত-কবজিতে ব্যথা হতে পারে। একে বলে **RSI** (Repetitive Strain Injury)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Debugging মানে program-এর ভুল (bug) খুঁজে ঠিক করা।
+   - (B) Programming মানে computer-এর জন্য নির্দেশ লেখা।
+   - (D) Kinetics পদার্থ ও রসায়নের বিষয়। গতির কারণ বা বিক্রিয়ার গতি নিয়ে কাজ করে, মানুষ ও হাতিয়ার নিয়ে নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - প্রশ্নে "people", "tools", "workplace", "comfort" একসাথে থাকলে উত্তর ergonomics।
+   - লক্ষ্য তিনটি: আরাম, নিরাপত্তা, কাজের গতি।
+   - **Carpal tunnel syndrome**: কবজির স্নায়ুতে চাপ পড়ে হাত ঝিনঝিন বা ব্যথা করা। Ergonomic keyboard ও mouse কবজির উপর চাপ কমানোর কথা ভেবেই বানানো।
 
    </blockquote>
    </details>
@@ -6145,24 +8163,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Internet Explorer.** Internet Explorer is a *web browser* made by Microsoft, not a social media network.
+   **সঠিক উত্তর: (C) Internet Explorer।** এটি website খোলার একটি software, মানুষের সঙ্গে যোগাযোগের কোনো network নয়।
 
-   A *web browser* is software used to open and view websites. A *social media network* is an online service where users create profiles, connect with others and share posts. Internet Explorer was Microsoft's browser for Windows; it was replaced by **Microsoft Edge** (released in 2015), and support for IE 11 ended in June 2022.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are social networks**
-   - A) **LinkedIn** – a professional social network for jobs and careers.
-   - B) **Google+** – Google's social network (now shut down for consumers, but it was a social network).
-   - D) **Twitter** – a microblogging social network, now renamed **X**.
+   - **Social media network:** এমন online service, যেখানে আপনি নিজের profile বানান, অন্যদের সঙ্গে যুক্ত হন, আর লেখা, ছবি বা video share করেন। যেমন Facebook।
+   - **Web browser:** এমন software, যা দিয়ে website খুলে দেখা হয়। যেমন Google Chrome।
 
-   **Remember for the exam**
+   সহজ তুলনা: browser হলো গাড়ি, আর social media হলো সেই গাড়িতে চড়ে যাওয়ার একটি জায়গা। Chrome খুলে আপনি Facebook-এ যান, কিন্তু Chrome নিজে Facebook নয়।
 
-   | Web browsers | Social networks |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রতিটি নামের জন্য একটাই প্রশ্ন করুন: "এখানে কি profile খুলে বন্ধু বানানো যায়?"
+   - ধাপ ২: LinkedIn, Google+ ও Twitter-এ যায় (বা যেত)।
+   - ধাপ ৩: Internet Explorer-এ যায় না। এটি Microsoft-এর web browser। তাই এটিই আলাদা।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A) LinkedIn একটি social network, মূলত চাকরি ও পেশাগত যোগাযোগের জন্য।
+   - B) Google+ ছিল Google-এর social network। সাধারণ ব্যবহারকারীদের জন্য এটি 2019 সালের 2 April বন্ধ হয়ে যায়, তবু এটি social network-ই ছিল।
+   - D) Twitter ছোট ছোট post দেওয়ার social network। 2023 সালের July থেকে এর নাম **X**।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Web browser | Social network |
    |---|---|
-   | Internet Explorer, Microsoft Edge | Facebook, LinkedIn |
-   | Google Chrome, Mozilla Firefox | Twitter (X), Instagram |
-   | Safari, Opera | Google+ (closed), WhatsApp (messaging) |
+   | Internet Explorer, Microsoft Edge | Facebook, Instagram |
+   | Google Chrome, Mozilla Firefox | LinkedIn, X (Twitter) |
+   | Safari, Opera | Google+ (এখন বন্ধ) |
 
-   - First graphical browser that became popular: **Mosaic**; first web browser: **WorldWideWeb** by Tim Berners-Lee.
+   - Internet Explorer-এর support শেষ হয় 15 June 2022-এ। এর জায়গা নিয়েছে Microsoft Edge (2015)।
+   - প্রথম web browser: **WorldWideWeb** (1990, Tim Berners-Lee)। প্রথম জনপ্রিয় browser: **Mosaic** (1993)।
 
    </blockquote>
    </details>
@@ -6179,20 +8210,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Multimedia.** Multimedia is content that combines text, graphics, sound (audio), video and animation, usually handled by a computer.
+   **সঠিক উত্তর: (b) Multimedia।** লেখা, ছবি, শব্দ, video ও animation একসঙ্গে মিলিয়ে তথ্য দেখালে তাকে multimedia বলে।
 
-   "Multi" means many, and "media" means forms of communication. So multimedia simply means using several forms together. A tutorial video with narration, on-screen text and animated diagrams is a good example. When the user can control what they see, for example by clicking buttons in a game or website, it is called *interactive* or *non-linear* multimedia.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - (a) **Multitask(ing)** – an operating system running several tasks at the same time.
-   - (c) **Multiprocessor** – a computer with two or more CPUs.
-   - (d) **Multiprogramming** – keeping several programs in memory so the CPU always has one to run.
+   শব্দটি দুই ভাগে ভাঙুন:
 
-   **Remember for the exam**
-   - Five components of multimedia: **text, graphics (images), audio, video, animation**.
-   - *Linear* multimedia: user cannot control it (a movie). *Non-linear*: user controls it (a game, website).
-   - *Hypermedia* = multimedia with hyperlinks between the pieces.
-   - Common formats: JPEG/PNG (image), MP3 (audio), MP4 (video), GIF (simple animation).
+   - **Multi** = অনেক
+   - **Media** = তথ্য পৌঁছানোর মাধ্যম। লেখা একটি মাধ্যম, ছবি আরেকটি, শব্দ আরেকটি।
+
+   তাহলে multimedia মানে "অনেক মাধ্যম একসঙ্গে"।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে পাঁচটি জিনিসের নাম আছে: graphics, text, sound, video, animation। প্রতিটিই একেকটি media।
+   - ধাপ ২: বলা হয়েছে "combination", মানে এগুলো একসঙ্গে আছে।
+   - ধাপ ৩: অনেক media একসঙ্গে = **Multimedia**। যেমন একটি online class-এর video: সেখানে শিক্ষকের কথা, পর্দায় লেখা, ছবি ও animation সবই থাকে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   চারটি নামই "Multi" দিয়ে শুরু, তাই পরের অংশটুকু দেখতে হবে।
+
+   - (a) Multitask: একই সময়ে কয়েকটি কাজ (task) এগিয়ে নেওয়া। যেমন গান শুনতে শুনতে লেখা।
+   - (c) Multiprocessor: যে computer-এ দুই বা তার বেশি processor (CPU) আছে।
+   - (d) Multiprogramming: memory-তে একসঙ্গে কয়েকটি program রাখা, যাতে একটি অপেক্ষায় থাকলে CPU অন্যটি চালাতে পারে। অপশনের শেষে "me" ছাপার ভুল।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Multimedia-র পাঁচ উপাদান: **text, graphics (image), audio, video, animation**।
+   - **Linear multimedia:** শুধু দেখে যেতে হয়, নিয়ন্ত্রণ করা যায় না। যেমন cinema।
+   - **Non-linear (interactive) multimedia:** ব্যবহারকারী ঠিক করেন এরপর কী হবে। যেমন video game।
+   - **Hypermedia:** link দিয়ে জোড়া multimedia। সবচেয়ে বড় উদাহরণ World Wide Web।
 
    </blockquote>
    </details>
@@ -6209,20 +8257,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B. Bioinformatics.** Bioinformatics uses computers, mathematics and statistics to store and study biological data, and mapping and analysing DNA sequences is one of its main jobs.
+   **সঠিক উত্তর: (B) বায়োইনফরমেটিক্স (Bioinformatics)।** DNA-র বিশাল তথ্য computer দিয়ে জমা রাখা, মেলানো ও বিশ্লেষণ করার প্রযুক্তিই Bioinformatics।
 
-   DNA is the molecule that carries genetic information as a long chain of four bases (A, T, G, C). *DNA mapping* means finding where genes and other markers sit on a chromosome. Modern sequencing machines read DNA in millions of short pieces, so software is needed to join (assemble) them and align them against a reference genome. That software and the methods behind it are bioinformatics.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - A. Biometrics: identifies people by body traits such as fingerprint, face or iris; it does not map DNA.
-   - C. Robotics: builds and programs robots.
-   - D. Genetics: the biology of genes and heredity; it is the subject being studied, but the computer technology used for mapping is bioinformatics.
+   - **DNA:** জীবের কোষে থাকা লম্বা শিকলের মতো অণু। এতে জীবের গঠনের নির্দেশনা লেখা থাকে মাত্র চারটি "অক্ষর" দিয়ে: A, T, G, C।
+   - **Gene:** DNA-র একটি অংশ, যাতে একটি নির্দিষ্ট কাজের নির্দেশ থাকে।
+   - **DNA mapping:** DNA-র কোন জায়গায় কোন gene আছে, তার মানচিত্র বানানো।
+   - **Bioinformatics** = Bio (জীববিজ্ঞান) + Informatics (তথ্য নিয়ে কাজ)।
 
-   **Remember for the exam:**
-   - Human Genome Project: completed in **2003**; mapped the human genome.
-   - Bangladeshi scientists decoded the **jute genome** (2010), led by Prof. Maqsudul Alam.
-   - Bioinformatics tools: BLAST (sequence search), GenBank (DNA database).
-   - Biometrics = identity from body traits; Bioinformatics = computing on biological data.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: যন্ত্র একবারে পুরো DNA পড়তে পারে না। সে পড়ে হাজার হাজার ছোট টুকরা।
+   - ধাপ ২: টুকরাগুলোর মাথা একটির সঙ্গে আরেকটির কিছুটা মেলে। সেই মিল ধরে সব টুকরা জোড়া দিতে হয়, অনেকটা jigsaw puzzle-এর মতো।
+   - ধাপ ৩: এত টুকরা হাতে মেলানো অসম্ভব। তাই লাগে শক্তিশালী computer আর বিশেষ software। এই কাজটিই **Bioinformatics**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A. বায়োমেট্রি (Biometrics) মানুষের শরীরের বৈশিষ্ট্য দিয়ে পরিচয় যাচাই করে। যেমন fingerprint, মুখ, চোখের iris।
+   - C. Robotics হলো robot বানানো ও চালানোর প্রযুক্তি।
+   - D. জেনেটিক্স (Genetics) হলো gene ও বংশগতির **বিজ্ঞান**, অর্থাৎ পড়ার বিষয়। প্রশ্ন চেয়েছে mapping করার **প্রযুক্তি**। বেশি ভুল হয় এখানেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Biometrics = শরীর দেখে পরিচয়। Bioinformatics = জীববিজ্ঞানের তথ্য + computer।
+   - **Human Genome Project** শেষ হয় April **2003**-এ। Genome মানে একটি জীবের সম্পূর্ণ DNA।
+   - **পাটের genome** উন্মোচনের ঘোষণা আসে 16 June **2010**-এ। নেতৃত্বে ছিলেন বিজ্ঞানী **মাকসুদুল আলম**।
 
    </blockquote>
    </details>
@@ -6239,21 +8299,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) Executive dashboard.** An executive dashboard only shows existing business data in charts. It does not change how an industry works, so it is not a disruptive technology.
+   **সঠিক উত্তর: (D) Executive dashboard।** এটি শুধু প্রতিষ্ঠানের তথ্য এক পর্দায় সাজিয়ে দেখায়, কোনো শিল্প বা বাজারকে পাল্টে দেয় না।
 
-   A *disruptive technology* (term made popular by Clayton Christensen in 1995–1997) is a new technology that changes a market so much that it replaces older products, companies or ways of working. Digital photography replacing film cameras and smartphones replacing feature phones are classic examples. The opposite is a *sustaining* technology, which just improves an existing product for existing customers.
+   **আগে বেসিকটা বুঝি**
 
-   An *executive dashboard* is a screen in a management information system that shows key figures (sales, profit, KPIs) in one place. It is useful, but it is a reporting tool that improves an existing practice, not a technology that reshapes an industry.
+   **Disrupt** মানে চলতি নিয়ম ভেঙে দেওয়া। **Disruptive technology** হলো এমন নতুন প্রযুক্তি, যা মানুষের কাজের ধরন বা বাজার এতটাই বদলে দেয় যে পুরোনো পণ্য বা পদ্ধতি পেছনে পড়ে যায়। যেমন digital camera আসার পর film camera প্রায় হারিয়ে গেছে।
 
-   **Why the others are disruptive**
-   - A) **3D printing** – builds objects layer by layer, changing manufacturing and prototyping.
-   - B) **Internet of Things (IoT)** – connects everyday devices to the internet, changing homes, cities and factories.
-   - C) **Robotics** – automates physical work, changing manufacturing, logistics and healthcare.
+   এর উল্টোটি **sustaining technology**: আগের জিনিসই একটু ভালো করা, যেমন একই phone-এর আরও ভালো camera।
 
-   **Remember for the exam**
-   - Disruptive vs sustaining innovation: disruptive replaces the market; sustaining improves existing products.
-   - Other common examples: AI, blockchain, cloud computing, autonomous vehicles.
-   - Dashboards belong to MIS/DSS/EIS (Executive Information System) reporting.
+   **Executive dashboard** হলো বড় কর্মকর্তাদের জন্য একটি পর্দা, যেখানে বিক্রি, লাভ ও অন্যান্য KPI (Key Performance Indicator, অর্থাৎ কাজ কেমন চলছে তার মূল সংখ্যা) chart আকারে দেখা যায়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে "**not**" আছে, তাই যেটি disruptive নয় সেটি খুঁজছি।
+   - ধাপ ২: 3D printing, Internet of things ও robotics, তিনটিই McKinsey-র 2013 সালের বিখ্যাত ১২টি disruptive technology-র তালিকায় আছে।
+   - ধাপ ৩: Executive dashboard report দেখানোর একটি উপায় মাত্র। তাই উত্তর D।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A) 3D printing স্তরের উপর স্তর বসিয়ে বস্তু বানায়। এতে কারখানার উৎপাদনের ধরন বদলে যাচ্ছে।
+   - B) Internet of things (IoT) মানে নিত্য ব্যবহারের যন্ত্রকে sensor-সহ internet-এ যুক্ত করা। ঘর, শহর, কারখানা সব বদলাচ্ছে।
+   - C) Robotics মানুষের হাতের কাজ robot দিয়ে করায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - "Disruptive technology" ধারণাটি জনপ্রিয় করেন **Clayton Christensen**, 1995 সালে Joseph Bower-এর সঙ্গে লেখা প্রবন্ধে। পরে তিনি একে "disruptive innovation" বলেন।
+   - তালিকার অন্য উদাহরণ: cloud technology, mobile internet, autonomous vehicle।
+   - Dashboard-এর পূর্বসূরি 1980-এর দশকের **Executive Information System (EIS)**।
 
    </blockquote>
    </details>
@@ -6270,17 +8342,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Data center.** *Redundancy* means keeping extra copies of important parts so that the system keeps working if one part fails. A data center is the standard IT example.
+   **সঠিক উত্তর: (a) Data center।** এখানে প্রায় প্রতিটি জরুরি অংশের বাড়তি কপি রাখা হয়, যাতে একটি নষ্ট হলেও সেবা বন্ধ না হয়।
 
-   A data center is a building full of servers, storage and network equipment. It cannot be allowed to stop, so it is built with spare parts for everything: two or more power supplies, backup generators and UPS units, extra cooling, several network links, RAID disks, and even a backup site in another city (*geographic redundancy*). If one part fails, the spare takes over and users notice nothing.
+   **আগে বেসিকটা বুঝি**
 
-   **About the other options:** an aeroplane also uses redundant parts (for example, triplicated flight-control units), so the question is a little ambiguous. But in an IT exam the expected answer is the data center, which is built entirely around redundancy. A motor car is a normal single-system machine.
+   **Redundancy** মানে ইচ্ছা করে বাড়তি জিনিস রাখা। গাড়িতে একটি spare চাকা রাখার কথা ভাবুন। রোজ লাগে না, কিন্তু একটি চাকা ফেটে গেলে ওটাই কাজ চালায়।
 
-   **Remember for the exam**
-   - Redundancy removes a *single point of failure* (SPOF).
-   - *Active* redundancy: a backup switches in automatically when a fault is detected. *Passive* redundancy: extra capacity absorbs a failure with no switching.
-   - **N+1** = one more component than needed (e.g. 4 power units where 3 are enough).
-   - IT examples: RAID 1 mirroring, redundant power supply, clustering, failover server, backup data center (disaster recovery site).
+   **Data center** হলো এমন ভবন, যেখানে অনেক server, storage ও network যন্ত্র একসঙ্গে চলে। Bank, website, mobile app-এর তথ্য এখানেই থাকে। তাই এটি এক মিনিটের জন্যও বন্ধ হওয়া চলে না।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   Data center-এ কোন অংশের বাড়তি কী থাকে, দেখুন:
+
+   | কী নষ্ট হতে পারে | বাড়তি ব্যবস্থা |
+   |---|---|
+   | বিদ্যুৎ | UPS (battery) ও generator |
+   | Hard disk | RAID, একই data একাধিক disk-এ |
+   | Network line | একাধিক internet সংযোগ |
+   | Cooling | অতিরিক্ত cooling unit |
+   | পুরো ভবন | অন্য জায়গায় backup site |
+
+   পুরো নকশাটাই redundancy দিয়ে গড়া। IT পরীক্ষায় তাই এটিই আদর্শ উদাহরণ।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Aeroplane-এও redundancy থাকে, যেমন অনেক বিমানে তিনটি flight control computer। তাই প্রশ্নটি পুরোপুরি পরিষ্কার নয়। তবে IT-র প্রশ্নে প্রত্যাশিত উত্তর data center।
+   - (c) Motor car-এর মূল অংশ, যেমন engine, সাধারণত একটিই থাকে।
+   - (d) None of these হবে না, কারণ (a) ঠিক।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Single point of failure (SPOF):** যে একটি অংশ নষ্ট হলে পুরো system থেমে যায়। Redundancy এটাই দূর করে।
+   - **N+1:** যতটি দরকার (N), তার চেয়ে একটি বেশি। 3টি UPS দরকার হলে রাখা হয় 4টি।
+   - **2N:** পুরো ব্যবস্থার দুটি আলাদা কপি।
+   - Database-এ আবার redundancy খারাপ অর্থে আসে: একই data অকারণে বারবার রাখা। Normalization সেটা কমায়।
 
    </blockquote>
    </details>
@@ -6297,24 +8392,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) Augmented Reality.** AR stands for Augmented Reality, a technology that adds computer-made images, text or sounds on top of your live view of the real world.
+   **সঠিক উত্তর: (D) Augmented Reality।** AR বাস্তব দৃশ্যের উপর computer-এ বানানো ছবি বা তথ্য বসিয়ে দেখায়।
 
-   "Augment" means to add to. In AR you still see the real world, usually through a phone camera or smart glasses, but extra digital objects are placed in it. **Pokémon Go**, which shows cartoon creatures on the street through your phone camera, and **Snapchat/Instagram face filters** are well-known examples. A *heads-up display (HUD)* in a fighter jet or car is also a form of AR.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - A) "Artificial Reality" is not the standard expansion of AR.
-   - B) and C) "Report" has nothing to do with this technology; the R stands for **Reality**.
+   - **Augment** মানে বাড়ানো বা কিছু যোগ করা।
+   - **Reality** মানে বাস্তব জগৎ।
 
-   **Remember for the exam**
+   তাই Augmented Reality = বাস্তব জগৎ + বাড়তি কিছু digital জিনিস। আপনি নিজের ঘর বা রাস্তা ঠিকই দেখছেন, শুধু তার উপর নতুন কিছু যোগ হয়েছে।
 
-   | Term | Full form | What the user sees |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: একটি চেনা উদাহরণ নিন। **Pokémon Go** game-এ phone-এর camera দিয়ে তাকালে আসল রাস্তার উপর একটি কাল্পনিক প্রাণী দাঁড়িয়ে থাকতে দেখা যায়। Camera-র face filter-ও একই জিনিস: আসল মুখের উপর digital চশমা।
+   - ধাপ ২: এখানে বাস্তব মুছে যায়নি, তাতে যোগ হয়েছে। অর্থাৎ A = **Augmented**।
+   - ধাপ ৩: প্রশ্নে "environment" চাওয়া হয়েছে, আর R = **Reality**। তাই D।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A) Artificial Reality: শুনতে কাছাকাছি, কিন্তু AR-এর পূর্ণরূপ এটি নয়। কৃত্রিম পুরো জগৎ বানানোর প্রযুক্তির নাম Virtual Reality।
+   - B) Augmented Report: Report মানে প্রতিবেদন, environment-এর সঙ্গে সম্পর্ক নেই।
+   - C) Artificial Report: দুটি শব্দই ভুল।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | সংক্ষেপ | পূর্ণরূপ | ব্যবহারকারী কী দেখেন |
    |---|---|---|
-   | AR | Augmented Reality | Real world + digital overlay |
-   | VR | Virtual Reality | A fully computer-made 3-D world (real world blocked) |
-   | MR | Mixed Reality | Real and virtual objects that interact |
-   | XR | Extended Reality | Umbrella term for AR, VR and MR |
+   | AR | Augmented Reality | বাস্তব জগৎ + digital জিনিস |
+   | VR | Virtual Reality | পুরোটাই computer-এর বানানো 3D জগৎ |
+   | MR | Mixed Reality | বাস্তব ও digital জিনিস মিশে একে অন্যের সঙ্গে সাড়া দেয় |
+   | XR | Extended Reality | AR, VR ও MR-এর সম্মিলিত নাম |
 
-   - VR needs a headset (HMD, Head-Mounted Display), e.g. Meta Quest.
+   - AR চালাতে শুধু phone হলেই চলে। VR-এর জন্য সাধারণত headset লাগে।
 
    </blockquote>
    </details>
@@ -6331,26 +8439,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) excessive anxiety due to online search.** Cyberchondria is health anxiety that grows when a person keeps searching symptoms online and reads about serious diseases.
+   **সঠিক উত্তর: (C) excessive anxiety due to online search।** Internet-এ বারবার রোগের লক্ষণ খুঁজে অকারণে ভয় পেয়ে যাওয়াই Cyberchondria।
 
-   The word joins *cyber* (Internet) and *hypochondria* (constant fear of being ill). A person feels a small symptom, such as a headache, and searches it online. Search results often show rare but scary diseases next to common, harmless causes. The person starts to believe the worst, becomes more worried, and searches again — a loop that keeps increasing the anxiety. This is cyberchondria.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   শব্দটি দুটি শব্দ জুড়ে তৈরি:
 
-   - A) excessive typing: long typing can cause repetitive strain injury (RSI) or carpal tunnel syndrome, not cyberchondria.
-   - B) watching for long hours: long screen time causes eye strain, called computer vision syndrome.
-   - D) radiation: not related; cyberchondria is a psychological problem caused by information, not a physical effect of radiation.
+   - **Cyber** = internet বা computer সংক্রান্ত
+   - **Hypochondria** = "আমার বড় কোনো রোগ হয়েছে", এই ভয় সবসময় লেগে থাকা
 
-   **Remember for the exam**
+   তাহলে cyberchondria = internet থেকে জন্ম নেওয়া রোগের ভয়।
 
-   | Term | Meaning |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ব্যাপারটা একটি চক্রের মতো চলে:
+
+   - ধাপ ১: কারও সামান্য মাথাব্যথা হলো। তিনি online-এ search করলেন।
+   - ধাপ ২: ফলাফলে সাধারণ কারণের পাশে ভয়ংকর রোগের নামও এলো।
+   - ধাপ ৩: তিনি সবচেয়ে খারাপটাই ধরে নিলেন এবং ভয় বাড়ল।
+   - ধাপ ৪: ভয় কমাতে আবার search করলেন, আর ভয় আরও বাড়ল।
+
+   এই চক্রের কারণ অতিরিক্ত online search, আর ফল অতিরিক্ত দুশ্চিন্তা (anxiety)। অপশন C ঠিক এ কথাই বলে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A) excessive typing থেকে হাত ও কবজিতে ব্যথা হয়, যেমন repetitive strain injury (RSI)।
+   - B) watching for long hour থেকে চোখের ক্লান্তি হয়, নাম computer vision syndrome।
+   - D) radiation-এর সঙ্গে সম্পর্ক নেই। Cyberchondria মনের সমস্যা, শরীরে কোনো রশ্মির প্রভাব নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | শব্দ | মানে |
    |---|---|
-   | Cyberchondria | Health anxiety from searching symptoms online |
-   | Nomophobia | Fear of being without a mobile phone |
-   | FOMO | Fear of missing out on what others are doing online |
-   | Computer Vision Syndrome | Eye strain from long screen use |
-   | Carpal tunnel syndrome / RSI | Wrist and hand pain from long typing or mouse use |
-   | Internet addiction disorder | Compulsive, excessive Internet use |
+   | Cyberchondria | online-এ লক্ষণ খুঁজে রোগের ভয় |
+   | Nomophobia (no-mobile-phone phobia) | mobile phone কাছে না থাকার ভয় |
+   | Computer vision syndrome | বেশি সময় পর্দা দেখে চোখ জ্বালা, ঝাপসা দেখা, মাথাব্যথা |
+   | RSI | একই নড়াচড়া বারবার করায় হাতের ব্যথা |
 
    </blockquote>
    </details>
@@ -6367,26 +8491,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) A Bangladeshi Browser (the exam key).** Strictly speaking, Pipilika was a Bangla *search engine*, not a browser. None of the four options says "search engine", so C is the closest option and the one the key marks.
+   **সঠিক উত্তর: (C) A Bangladeshi Browser।** এটিই পরীক্ষার key-এর উত্তর, তবে সঠিক শব্দটি হলো **search engine**। Pipilika ছিল বাংলাদেশের প্রথম Bangla search engine।
 
-   Pipilika (the word means "ant") was the first Bangla-language web search engine of Bangladesh. It was built as a project by Computer Science and Engineering students of **Shahjalal University of Science and Technology (SUST)**, Sylhet, and was launched on **13 April 2013**. It let people search the web in Bangla and English. Because it was a university project with little money and almost no promotion, it was shut down in **2021**.
+   **আগে বেসিকটা বুঝি**
 
-   It helps to know the difference the question blurs:
+   দুটি জিনিস অনেকেই গুলিয়ে ফেলেন:
 
-   - A *search engine* (Google, Bing, Pipilika) is a website that finds web pages that match your keywords.
-   - A *web browser* (Chrome, Firefox, Edge) is the program you use to open any website, including a search engine.
+   - **Web browser:** যে software দিয়ে website খোলা হয়। যেমন Chrome, Firefox।
+   - **Search engine:** যে website-এ কিছু লিখলে সে মিলে যাওয়া page খুঁজে দেয়। যেমন Google, Bing।
 
-   The question setter used "browser" loosely to mean "a Bangladeshi web tool for finding things on the internet". Among the given choices, only C points to a web product, so tick C in the exam, but remember the exact term is *search engine*.
+   মানে আপনি আগে browser খোলেন, তারপর তার ভেতরে search engine-এর website-এ যান। `www.pipilika.com` একটি website-এর ঠিকানা, তাই Pipilika browser হতে পারে না।
 
-   **Why the other options are wrong**
-   - A) It is not a font. Bangla fonts are things like SutonnyMJ, Kalpurush and Nikosh.
-   - B) It is not graphics software.
-   - D) It is not a game app.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
-   - Pipilika: first Bangla search engine, SUST, launched 2013, closed 2021.
-   - Bijoy: Bangla keyboard software by Mustafa Jabbar. Avro: free phonetic Bangla keyboard by Mehdi Hasan Khan.
-   - Search engine is not the same as a web browser.
+   - ধাপ ১: Pipilika (পিপীলিকা, অর্থাৎ পিঁপড়া) দিয়ে বাংলা ও English-এ তথ্য খোঁজা যেত। তাই এটি search engine।
+   - ধাপ ২: অপশনে "search engine" নেই।
+   - ধাপ ৩: যা আছে, তার মধ্যে internet-এ কিছু খোঁজা বা দেখার সঙ্গে মেলে শুধু "Browser"। প্রশ্নকর্তা শব্দটি ঢিলেঢালা অর্থে লিখেছেন, তাই সবচেয়ে কাছের উত্তর C।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A) Bangla font হলো অক্ষরের নকশা, যেমন SutonnyMJ বা Kalpurush।
+   - B) Graphic software দিয়ে ছবি আঁকা বা সম্পাদনা করা হয়, যেমন Photoshop।
+   - D) Pipilika কোনো game নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Pipilika = বাংলাদেশের **প্রথম Bangla search engine**।
+   - বানিয়েছে **শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় (SUST)**-এর Computer Science and Engineering বিভাগের একটি দল, Grameenphone IT-র সহায়তায়।
+   - চালু হয় **13 April 2013**। বন্ধ হয়ে যায় 2021 সালে।
+   - অন্য প্রশ্নে অপশনে "search engine" থাকলে সেটিই বেছে নেবেন।
 
    </blockquote>
    </details>
@@ -6403,18 +8536,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) eprocure.gov.bd.** The Bangladesh government's electronic procurement portal, called **e-GP (electronic Government Procurement)**, is at **www.eprocure.gov.bd**.
+   **সঠিক উত্তর: (D) eprocure.gov.bd।** বাংলাদেশ সরকারের online কেনাকাটার (e-GP) সরকারি website-এর ঠিকানা এটি।
 
-   *Procurement* means buying goods, works and services. Government offices use the e-GP portal to publish tenders, receive bids online, evaluate them and award contracts, instead of using paper tenders. This makes the process faster, cheaper and more transparent. The system was built by the **Central Procurement Technical Unit (CPTU)**, which has now become the **Bangladesh Public Procurement Authority (BPPA)**. The portal was inaugurated on **2 June 2011**, piloted in LGED, RHD, BWDB and REB, and then rolled out to all government agencies.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - A) egp.gov.bd, B) eprocurement.gov.bd and C) procurement.gov.bd are not the official e-GP address. "e-GP" is the system's name, but the domain is *eprocure*.
+   - **Procurement** মানে প্রতিষ্ঠানের জন্য পণ্য, নির্মাণকাজ বা সেবা কেনা। যেমন একটি সরকারি অফিসের 100টি computer কেনা।
+   - **Tender** মানে "আমরা এটা কিনব, কে কত দামে দেবেন জানান", এই ঘোষণা।
+   - **e-GP** = electronic Government Procurement। আগে কাগজে tender জমা দিতে হতো, এখন পুরো কাজ online-এ হয়।
 
-   **Remember for the exam**
-   - e-GP = electronic Government Procurement; portal: **eprocure.gov.bd**.
-   - Run by CPTU → now **BPPA**, under the Ministry of Planning (IMED).
-   - Launched **2011**.
-   - Related law: Public Procurement Act 2006 and Public Procurement Rules 2008.
+   **মনে রাখার সহজ উপায়**
+
+   System-এর নাম আর website-এর নাম এক নয়, প্রশ্নের ফাঁদ এখানেই।
+
+   - System-এর নাম: **e-GP**
+   - Website: **eprocure**.gov.bd
+
+   "Procure" মানে সংগ্রহ করা বা কেনা, একটি verb। সামনে `e` বসালে হয় `eprocure`: "online-এ কেনো"। শেষে "-ment" নেই, এটুকু মনে রাখলেই হবে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A) egp.gov.bd: e-GP system-এর নাম, website-এর ঠিকানা নয়।
+   - B) eprocurement.gov.bd: শেষে "ment" বাড়তি।
+   - C) procurement.gov.bd: সামনে `e` নেই, শেষে "ment" বাড়তি।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - e-GP portal উদ্বোধন হয় **2 June 2011**-এ। শুরু হয় চারটি সংস্থায়: LGED, RHD, BWDB, REB।
+   - বানিয়েছিল **CPTU** (Central Procurement Technical Unit), পরিকল্পনা মন্ত্রণালয়ের অধীনে। এখন এর জায়গায় **BPPA** (Bangladesh Public Procurement Authority)।
+   - আইন: Public Procurement Act **2006**। বিধিমালা: Public Procurement Rules **2025** (28 September 2025 থেকে), আগে ছিল 2008-এর বিধিমালা।
+   - `.gov.bd` মানে বাংলাদেশ সরকারের website।
 
    </blockquote>
    </details>
@@ -6431,20 +8581,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Three-Dimensional.** Virtual reality (VR) creates a computer-generated **3-D** world that surrounds the user.
+   **সঠিক উত্তর: (A) Three-Dimensional।** Virtual reality (VR) এমন 3D দৃশ্য দেখায়, যাতে মনে হয় আপনি তার ভেতরেই আছেন।
 
-   In VR the user wears a headset (a *Head-Mounted Display*, HMD) that blocks the real world and shows a separate image to each eye. Because each eye sees the scene from a slightly different angle, the brain sees depth, so the world looks three-dimensional. Sensors track head movement, so when you turn your head, the view turns too. This feeling of "being inside" the scene is called *immersion*.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - B) Two-dimensional images are flat, like a normal photo or screen; that is not VR.
-   - C) One-dimensional is just a line, not an image of a world.
-   - D) "Multi-dimensional" is not the standard description; VR is described as 3-D.
+   **Dimension** মানে মাপার দিক।
 
-   **Remember for the exam**
-   - VR = fully simulated 3-D environment (real world hidden).
-   - AR = digital objects added on top of the real world.
-   - VR devices: Meta Quest (Oculus), HTC Vive, PlayStation VR; data gloves for touch input.
-   - Uses: games, flight and medical training, virtual tours, architecture.
+   - 1D: শুধু দৈর্ঘ্য। যেমন একটি রেখা।
+   - 2D: দৈর্ঘ্য ও প্রস্থ। যেমন কাগজে ছাপা ছবি।
+   - 3D: দৈর্ঘ্য, প্রস্থ ও **গভীরতা** (depth)। যেমন আপনার সামনের টেবিল, যার কোনটা কাছে আর কোনটা দূরে বোঝা যায়।
+
+   **Virtual reality** হলো computer দিয়ে বানানো কৃত্রিম জগৎ। মাথায় headset পরলে বাস্তব জগৎ ঢেকে যায়, দেখা যায় শুধু সেই জগৎ।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   Headset-এর পর্দা তো সমতল। তাহলে গভীরতা আসে কোথা থেকে?
+
+   ![VR headset-এর দুই পর্দায় একই ঘনকের সামান্য আলাদা দুটি ছবি; দুই চোখ দেখে, মস্তিষ্ক মিলিয়ে একটি 3D ঘনক বানায়](images/computer-fundamental-vr-two-eyes-0185.svg)
+   *দুই চোখের ছবি দুটি একটু আলাদা, সেটাই আসল কৌশল।*
+
+   - ধাপ ১: বাস্তবে আমাদের দুই চোখ একই জিনিস একটু ভিন্ন কোণ থেকে দেখে। এক চোখ বন্ধ করে, পরে অন্য চোখ বন্ধ করে দেখুন, জিনিসটা একটু সরে যাবে।
+   - ধাপ ২: Headset-ও দুই চোখে দুটি সামান্য আলাদা ছবি দেখায়।
+   - ধাপ ৩: মস্তিষ্ক ছবি দুটি মিলিয়ে গভীরতা টের পায়। তাই দৃশ্যটি **3D** লাগে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - B) Two-Dimensional ছবিতে গভীরতা নেই, যেমন সাধারণ photo।
+   - C) One Dimensional মানে শুধু রেখা, তাতে দৃশ্য হয় না।
+   - D) Multi-Dimensional কথাটি অস্পষ্ট। VR-এর ছবিকে নির্দিষ্ট করে 3D-ই বলা হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - VR = পুরো কৃত্রিম 3D জগৎ। AR = বাস্তব জগতের উপর digital জিনিস।
+   - VR-এর যন্ত্র: **HMD** (Head-Mounted Display), data glove।
+   - "ভেতরে ঢুকে যাওয়ার" অনুভূতির নাম **immersion**।
+   - ব্যবহার: game, বিমান চালানোর প্রশিক্ষণ, চিকিৎসা প্রশিক্ষণ।
 
    </blockquote>
    </details>
@@ -6461,19 +8632,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Meta data.** Metadata is "data about data" – information that describes other data.
+   **সঠিক উত্তর: (c) Meta data।** যে তথ্য অন্য কোনো data-র পরিচয় দেয়, তাকে metadata বলে।
 
-   For example, a photo's actual data is the picture itself. Its metadata includes the file name, size, format (JPEG), date taken, camera model and GPS location. In a database, the *data dictionary* (also called the *system catalog*) stores metadata such as table names, column names, data types and constraints. Metadata helps people and programs find, organize and manage data.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - (a) **Hyper data** – not a standard term.
-   - (b) **Tera data** – "tera" means 10¹² (as in terabyte); Teradata is also the name of a data-warehouse company. It does not mean data about data.
-   - (d) **Big data** – extremely large and fast-growing data sets that need special tools to analyze.
+   একটি বইয়ের কথা ভাবুন। ভেতরের গল্পটা হলো আসল data। আর মলাটের নাম, লেখক, প্রকাশের সাল, পৃষ্ঠা সংখ্যা, এগুলো গল্প নয়। এগুলো বইটি **সম্পর্কে** তথ্য। এটাই metadata, এক কথায় "**data about data**"।
 
-   **Remember for the exam**
-   - Types of metadata: **descriptive** (title, author, keywords), **structural** (how parts are organized), **administrative** (owner, access rights, creation date), **technical** (file type, size, resolution).
-   - DBMS stores metadata in the **data dictionary / system catalog**.
-   - Big data 3 Vs: **Volume, Velocity, Variety** (often + Veracity, Value).
+   **এবার প্রশ্নটা সমাধান করি**
+
+   Phone-এ তোলা একটি ছবি নিয়ে দেখি:
+
+   | আসল data | Metadata |
+   |---|---|
+   | ছবিটি নিজে, যা চোখে দেখেন | file-এর নাম, size, কবে তোলা |
+   | | camera-র model, কোন জায়গায় তোলা |
+
+   প্রশ্নে লেখা "information about data", যা metadata-র সংজ্ঞার হুবহু কথা। তাই উত্তর (c)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Hyper data নামে প্রচলিত কোনো term নেই।
+   - (b) Tera একটি পরিমাণ, $10^{12}$ বোঝায়, যেমন terabyte। Data-র পরিচয়ের সঙ্গে সম্পর্ক নেই।
+   - (d) Big data মানে এত বিশাল ও দ্রুত বাড়তে থাকা data, যা সাধারণ software সামলাতে পারে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - DBMS তার metadata রাখে **data dictionary** বা **system catalog**-এ। সেখানে থাকে table-এর নাম, column-এর নাম, data type, constraint।
+   - Metadata-র তিন প্রধান ধরন:
+     - **Descriptive:** খুঁজে পেতে সাহায্য করে (title, author, keyword)।
+     - **Structural:** অংশগুলো কীভাবে সাজানো (কোন page-এর পর কোন page)।
+     - **Administrative:** দেখভালের তথ্য (file type, তৈরির সময়, কার অনুমতি আছে)।
+   - Big data-র 3V: Volume (পরিমাণ), Velocity (গতি), Variety (বৈচিত্র্য)।
 
    </blockquote>
    </details>
@@ -6490,35 +8679,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) BCC.** BCC (Blind Carbon Copy) sends the same email to many people but hides every BCC address from the other recipients.
+   **সঠিক উত্তর: (D) BCC।** BCC ঘরে লেখা address অন্য কোনো প্রাপক দেখতে পান না।
 
-   **What is BCC?**
+   **আগে বেসিকটা বুঝি**
 
-   When you write an email, there are three address fields:
+   Email লেখার সময় address দেওয়ার তিনটি ঘর থাকে:
 
-   | Field | Full form | Who can see these addresses? |
-   |---|---|---|
-   | To | - | Every recipient |
-   | CC | Carbon Copy | Every recipient |
-   | BCC | Blind Carbon Copy | Nobody else (each BCC person sees only the To/CC list, not other BCC people) |
+   | ঘর | পূর্ণরূপ | কার জন্য | অন্যরা দেখতে পান? |
+   |---|---|---|---|
+   | To | - | মূল প্রাপক | হ্যাঁ |
+   | CC | Carbon Copy | যাঁকে জানিয়ে রাখা দরকার | হ্যাঁ |
+   | BCC | **Blind** Carbon Copy | যাঁকে গোপনে copy পাঠাবেন | **না** |
 
-   The mail program removes the BCC addresses from the visible header of the message. So each person gets the mail, but no one can see who else was blind-copied. That is exactly what the question asks: "send to multiple recipients without revealing their addresses to each other".
+   "Blind" মানে এখানে "চোখের আড়ালে"। আর "carbon copy" নামটি এসেছে পুরোনো দিনের carbon paper থেকে, যা কাগজের নিচে রেখে একসঙ্গে দুই copy লেখা হতো।
 
-   A simple habit: put your own address in **To** and all the others in **BCC**. This keeps the list private, protects the addresses from spammers and stops "Reply All" storms.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong**
+   - ধাপ ১: ধরুন, 50 জন চাকরিপ্রার্থীকে একই email পাঠাবেন, কিন্তু কেউ যেন অন্যের address না পান।
+   - ধাপ ২: 50টি address **BCC** ঘরে দিন। To ঘরে নিজের address দিতে পারেন।
+   - ধাপ ৩: সবাই email পাবেন, কিন্তু BCC-তে আর কে আছেন তা কেউ দেখবেন না। শুধু আপনি নিজের Sent Items-এ তালিকাটি দেখবেন।
 
-   - **A) CC** – CC also sends to many people, but every CC address is shown to all recipients. Privacy is lost.
-   - **B) Reply All** – this is a reply action. It answers the sender and everyone in To and CC of a mail you received; it does not hide anyone.
-   - **C) Forward** – this sends a mail you received on to new people. It is not an address field and does not hide anything by itself.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
+   - (A) CC-তেও অনেককে পাঠানো যায়, কিন্তু সবাই সবার address দেখে ফেলেন। এটাই মূল ফাঁদ।
+   - (B) Reply All মানে পাওয়া email-এর উত্তর প্রেরক এবং To ও CC-র সবাইকে পাঠানো। কিছু গোপন হয় না।
+   - (C) Forward মানে পাওয়া email অন্য কাউকে পাঠিয়ে দেওয়া। Address লুকানোর সঙ্গে সম্পর্ক নেই।
 
-   - CC = Carbon Copy, BCC = Blind Carbon Copy (the names come from the old carbon paper used to make copies on a typewriter).
-   - A BCC recipient does not receive "Reply All" answers, because their address is not in the header.
-   - BCC hides addresses, but it does not encrypt the message.
-   - Email protocols: SMTP sends mail (port 25/587), POP3 downloads it (port 110), IMAP keeps it synced on the server (port 143).
-   - MIME lets an email carry attachments such as pictures and files.
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - To ও CC সবাই দেখেন, BCC কেউ দেখেন না।
+   - To বা CC-র কেউ "Reply All" করলে সেই উত্তর BCC-র মানুষের কাছে যায় না।
+   - BCC শুধু address লুকায়, email-কে encrypt করে না।
+   - Email পাঠায় **SMTP**, নামিয়ে আনে **POP3** বা **IMAP**।
 
    </blockquote>
    </details>
@@ -6537,22 +8729,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Dots Per Inch.** DPI measures how many tiny ink or toner dots a printer can place (or a scanner can read) in one inch.
+   **সঠিক উত্তর: (B) Dots Per Inch।** এক inch জায়গায় কতগুলো বিন্দু (dot) বসে, DPI সেটাই বলে।
 
-   A printed picture is made of very small dots. More dots in each inch means the dots are smaller and closer, so the print looks sharper and more detailed. Typical values: dot-matrix printers about 60–90 DPI, inkjet printers about 300–720 DPI, laser printers about 600–2,400 DPI.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - A) Data Per Inch, C) Digital Pixel Index and D) Density Per Image are made-up expansions.
+   Printer কলমের মতো টানা রেখা আঁকে না। সে কালির খুব ছোট ছোট **dot** বসায়। দূর থেকে dot-গুলো মিলে লেখা বা ছবি মনে হয়।
 
-   **Remember for the exam**
+   **Resolution** মানে ছবি কতটা সূক্ষ্ম। একই জায়গায় dot যত বেশি, প্রতিটি dot তত ছোট, আর ছবি তত পরিষ্কার।
 
-   | Term | Full form | Used for |
+   ![একই এক inch জায়গায় বামে অল্প কয়েকটি বড় dot, ডানে অনেক ছোট dot; ডানের ছবি বেশি পরিষ্কার](images/computer-fundamental-dpi-low-high-0188.svg)
+   *দুটি রেখাই এক inch লম্বা। ডানে dot বেশি, তাই DPI বেশি।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: D = **Dots**, কারণ printer বসায় dot।
+   - ধাপ ২: P = **Per**, মানে "প্রতি"।
+   - ধাপ ৩: I = **Inch**, কারণ গোনা হয় এক inch-এ।
+
+   তাহলে 600 DPI মানে এক inch দৈর্ঘ্যে 600টি dot। Scanner-এ একই সংখ্যা বলে, এক inch থেকে সে কতগুলো বিন্দু পড়ে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Data Per Inch: গোনা হয় dot, data নয়।
+   - (C) Digital Pixel Index: বানানো নাম। Pixel পর্দার বিন্দু, তার মাপ PPI।
+   - (D) Density Per Image: মাপটি প্রতি inch-এ, প্রতি image-এ নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | সংক্ষেপ | পূর্ণরূপ | কোথায় লাগে |
    |---|---|---|
-   | DPI | Dots Per Inch | Printers, scanners |
-   | PPI | Pixels Per Inch | Screens, digital images |
-   | LPI | Lines Per Inch | Halftone printing |
-   | CPI | Characters Per Inch | Text density (dot-matrix printers) |
-   | PPM | Pages Per Minute | Printer speed |
+   | DPI | Dots Per Inch | printer, scanner |
+   | PPI | Pixels Per Inch | monitor, digital ছবি |
+   | PPM | Pages Per Minute | printer-এর গতি |
+
+   - মোটামুটি DPI: dot matrix 60 থেকে 90, inkjet 300 থেকে 720, laser 600 থেকে 2400।
+   - DPI বোঝায় **মান**, PPM বোঝায় **গতি**।
 
    </blockquote>
    </details>
@@ -6569,18 +8780,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Application Programming Interface.** An API is a set of rules that lets one software program talk to another and use its data or features.
+   **সঠিক উত্তর: (b) Application Programming Interface।** API হলো নিয়মের একটি সেট, যা মেনে একটি program আরেকটি program-এর কাছে কাজ বা তথ্য চায়।
 
-   Think of an API as a waiter in a restaurant: you (one program) give your order to the waiter (the API), the waiter takes it to the kitchen (another program or server) and brings back the food (the data). For example, a weather app calls a weather API to get the temperature for your city and then shows it on screen. The app does not need to know how the weather service works inside; it just follows the API's rules.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - (a) "Process", (c) "Advanced ... Integration" and (d) "Automated Program Integration" are not the expansion of API.
+   - **Application** = software
+   - **Programming** = program লেখা, অর্থাৎ এটি programmer-দের জন্য
+   - **Interface** = দুই পক্ষের মাঝের সংযোগস্থল
 
-   **Remember for the exam**
-   - API styles: **REST** (resources over HTTP, often JSON), **SOAP** (XML messages, protocol), **GraphQL** (client asks for exactly the fields it needs).
-   - By access: **public (open)**, **private (internal)**, **partner** APIs.
-   - HTTP methods used in REST: GET (read), POST (create), PUT/PATCH (update), DELETE (remove).
-   - Related: SDK = Software Development Kit; IDE = Integrated Development Environment.
+   মানুষ software চালায় button চেপে। কিন্তু একটি software অন্য software-কে button চাপতে পারে না। তার দরকার কোড দিয়ে কথা বলার নির্দিষ্ট পথ। সেই পথই API।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   Restaurant-এর সঙ্গে মিলিয়ে দেখুন:
+
+   ![Weather app API-কে request পাঠায়, API তা server-এ নেয়, server-এর উত্তর API হয়ে app-এ ফেরে; নিচে তুলনা: ক্রেতা, waiter, রান্নাঘর](images/computer-fundamental-api-waiter-0189.svg)
+   *API মাঝখানে waiter-এর মতো: অনুরোধ নিয়ে যায়, উত্তর নিয়ে আসে।*
+
+   - ধাপ ১: Phone-এর weather app জানতে চায় "ঢাকার তাপমাত্রা কত?"। এটি **request**।
+   - ধাপ ২: API-র নিয়ম মেনে request যায় আবহাওয়ার server-এ।
+   - ধাপ ৩: Server উত্তর দেয় "30°C"। এটি **response**।
+
+   App-কে জানতে হয় না server ভেতরে কীভাবে হিসাব করে, যেমন আপনি রান্নাঘরে না ঢুকেই খাবার পান।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Application **Process** Interface: P মানে Programming, Process নয়।
+   - (c) Advanced Programming Integration: A ও I দুটিই ভুল।
+   - (d) Automated Program Integration: তিনটি শব্দের একটিও ঠিক নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **REST:** URL ধরে HTTP method দিয়ে কাজ করে, সহজ বলে সবচেয়ে প্রচলিত।
+   - **SOAP:** XML ভিত্তিক, কড়া নিয়মের protocol।
+   - **GraphQL:** client ঠিক যেটুকু field চায়, সেটুকুই পায়।
+   - REST-এর method: GET (পড়া), POST (নতুন তৈরি), PUT / PATCH (বদলানো), DELETE (মোছা)।
+   - API দুই program-এর মাঝে, GUI মানুষ ও program-এর মাঝে।
 
    </blockquote>
    </details>
@@ -6597,19 +8832,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Quick Response Code.** QR code stands for Quick Response code, a square barcode that a phone camera can read very quickly.
+   **সঠিক উত্তর: (a) Quick Response Code।** Camera ধরলেই খুব দ্রুত পড়া যায়, নামটি সেখান থেকেই।
 
-   A normal barcode stores data in one direction only (a row of lines), so it is a *one-dimensional (1D)* barcode. A QR code stores data in a square grid of black and white squares, in both directions, so it is a *two-dimensional (2D) matrix* barcode. This lets it hold much more data, such as a website link, payment details or contact information. It was invented in **1994** by **Masahiro Hara** of the Japanese company **Denso Wave** to track car parts. The name "quick response" comes from how fast it can be decoded.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - (b) Quick Read, (c) Quality Response and (d) Quick Record are wrong expansions.
+   - **Barcode:** পণ্যের গায়ে থাকা কালো কালো দাগ। দাগের চওড়া-সরু হওয়ার মধ্যে তথ্য থাকে। তথ্য থাকে শুধু এক দিকে (বাম থেকে ডানে), তাই এটি **1D**।
+   - **QR code:** কালো-সাদা ছোট ঘরের চারকোনা নকশা। তথ্য থাকে দুই দিকে (পাশাপাশি ও উপর-নিচে), তাই এটি **2D**। এ কারণে অনেক বেশি তথ্য ধরে।
 
-   **Remember for the exam**
-   - QR = Quick Response; 2D matrix barcode; Denso Wave, Japan, 1994.
-   - Maximum capacity: **7,089 numeric digits** (largest version 40, low error correction).
-   - It has built-in error correction, so a partly damaged code can still be read.
-   - Common uses: mobile payments (bKash, Bangla QR), website links, tickets.
-   - Barcode (UPC/EAN) = 1D; QR code = 2D.
+   **মনে রাখার সহজ উপায়**
+
+   1994 সালে জাপানের Denso প্রতিষ্ঠানে (পরে **Denso Wave**) গাড়ির যন্ত্রাংশের হিসাব রাখতে সাধারণ barcode দিয়ে কুলাচ্ছিল না। তাই **Masahiro Hara**-র দল এমন code বানায়, যা যেকোনো কোণ থেকে ধরলেই **দ্রুত সাড়া** দেয়। দ্রুত = Quick, সাড়া = Response। দোকানে টাকা দিতে QR scan করার সময়ও দেখবেন, ধরামাত্রই খুলে যায়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Quick Read Code: অর্থ কাছাকাছি, তাই সবচেয়ে বড় ফাঁদ। কিন্তু R = **Response**।
+   - (c) Quality Response Code: Q = Quick, Quality নয়।
+   - (d) Quick Record Code: QR code তথ্য record করার যন্ত্র নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Barcode 1D, QR code **2D (matrix)**।
+   - উদ্ভাবন: 1994, Denso (Wave), জাপান।
+   - সর্বোচ্চ ধারণক্ষমতা: **7,089টি** সংখ্যা (version 40, error correction level L)।
+   - Error correction-এর চার level: L (প্রায় 7%), M (15%), Q (25%), H (30%)। তাই code-এর কিছুটা ছিঁড়ে বা ময়লা হলেও পড়া যায়।
+   - ব্যবহার: mobile payment, website link, ticket।
 
    </blockquote>
    </details>
@@ -6626,23 +8872,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) User Experience.** UX means the whole experience a person has while using a website, app, software or any product.
+   **সঠিক উত্তর: (b) User Experience।** একটি জিনিস ব্যবহার করতে গিয়ে মানুষের পুরো অভিজ্ঞতা কেমন হলো, সেটাই UX।
 
-   Good UX means the product is easy to learn, fast, useful and pleasant. Take a banking app: if logging in is quick, the menus are easy to find, money transfer takes few steps and error messages are clear, the app has good UX. The term was made popular by **Don Norman** at Apple in the mid-1990s.
+   **আগে বেসিকটা বুঝি**
 
-   UX is often confused with **UI (User Interface)**. UI is what you see and touch – buttons, colors, icons, layout. UX is how the whole journey feels. A good-looking UI can still give a bad UX if the steps are confusing.
+   - **User** = যিনি ব্যবহার করছেন
+   - **Experience** = অভিজ্ঞতা। শব্দের শুরু E দিয়ে হলেও উচ্চারণে শোনা যায় "Ex", তাই সংক্ষেপে নেওয়া হয়েছে **X**।
 
-   **Why the other options are wrong**
-   - (a) User Execution, (c) Universal Extension and (d) Unified Exchange are not real expansions of UX.
+   UX বুঝতে একটি চায়ের কাপ ভাবুন। কাপের রং ও আকার হলো চেহারা। আর হাতে ধরতে আরাম কি না, চা গরম থাকে কি না, এসব মিলিয়ে যে অনুভূতি, সেটা experience।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Term | Full form | Focus |
+   একটি mobile banking app নিন:
+
+   - Login দ্রুত হয়, টাকা পাঠাতে মাত্র তিন ধাপ, ভুল হলে পরিষ্কার বার্তা আসে: ভালো UX।
+   - দেখতে সুন্দর, কিন্তু "টাকা পাঠান" button খুঁজেই পাওয়া যায় না: UI সুন্দর, UX খারাপ।
+
+   দুটিতেই প্রশ্ন একটাই: ব্যবহারকারীর **অভিজ্ঞতা** কেমন? তাই X মানে Experience।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) User Execution: Execution মানে কোনো কাজ চালানো, অভিজ্ঞতা নয়।
+   - (c) Universal Extension: U মানে User, Universal নয়।
+   - (d) Unified Exchange: দুটি শব্দই ভুল।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | সংক্ষেপ | পূর্ণরূপ | এক কথায় |
    |---|---|---|
-   | UX | User Experience | How using the product feels (ease, speed, satisfaction) |
-   | UI | User Interface | What the user sees and interacts with (layout, buttons) |
-   | GUI | Graphical User Interface | Windows, icons, menus, pointer |
-   | CLI | Command Line Interface | Typed text commands |
+   | UX | User Experience | ব্যবহার করে কেমন লাগে |
+   | UI | User Interface | পর্দায় কী দেখা যায় ও চাপা যায় |
+   | GUI | Graphical User Interface | window, icon, menu দিয়ে চালানো |
+   | CLI | Command Line Interface | command লিখে চালানো |
+
+   - কথাটি জনপ্রিয় করেন **Don Norman**। 1993 সালে তিনি Apple-এ যোগ দেন এবং পরে পদবি নেন "User Experience Architect"।
 
    </blockquote>
    </details>
@@ -6659,20 +8922,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Core Banking Solution.** In banking, CBS stands for Core Banking Solution (also called Core Banking System).
+   **সঠিক উত্তর: (b) Core Banking Solution।** এই software দিয়ে একটি bank-এর সব শাখা একই কেন্দ্রীয় হিসাবে যুক্ত থাকে।
 
-   *Core banking* is the central back-end software that processes a bank's daily transactions – deposits, withdrawals, loans, interest and payments – and keeps all customer accounts in one central database. Because every branch connects to this one system in real time, a customer can deposit or withdraw money at **any** branch, not only at the branch where the account was opened. ATMs, internet banking and mobile banking also run on top of it.
+   **আগে বেসিকটা বুঝি**
 
-   The word **CORE** is often expanded as **Centralized Online Real-time Exchange** (or Environment), which describes exactly this idea.
+   আগে প্রতিটি শাখার হিসাব থাকত সেই শাখার নিজের server-এ। দিনের শেষে তা কেন্দ্রে পাঠানো হতো। তাই মিরপুর শাখায় account থাকলে টাকা তুলতে মিরপুরেই যেতে হতো।
 
-   **Why the other options are wrong**
-   - (a) Central Banking System – sounds like a central bank, which is a different thing.
-   - (c) Computer Banking Service and (d) Central Bank Software are not the standard expansions.
+   **Core** মানে কেন্দ্র বা মূল অংশ। Core banking-এ সব account থাকে **একটি কেন্দ্রীয় database**-এ, আর সব শাখা সঙ্গে সঙ্গে (real time) সেটাই ব্যবহার করে।
 
-   **Remember for the exam**
-   - CBS = Core Banking Solution/System; CORE = Centralized Online Real-time Exchange.
-   - Popular CBS software: Temenos T24, Infosys Finacle, Oracle FLEXCUBE.
-   - Related banking acronyms: ATM (Automated Teller Machine), POS (Point of Sale), RTGS, BEFTN, NPSB.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: আপনার account মিরপুরে। আপনি চট্টগ্রামের শাখায় 5,000 টাকা জমা দিলেন।
+   - ধাপ ২: চট্টগ্রাম শাখা কেন্দ্রীয় database-এ balance বদলে দিল।
+   - ধাপ ৩: মুহূর্তেই মিরপুর শাখা, ATM আর mobile app সবখানে নতুন balance দেখা যাবে।
+
+   যে software এ কাজ করে, তার নাম **Core Banking Solution** (বা Core Banking System)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Central Banking System: শুনলে মনে হয় Central Bank, যেমন Bangladesh Bank। CBS থাকে সাধারণ bank-এর ভেতরেও। এখানেই ভুল বেশি হয়।
+   - (c) Computer Banking Service: C মানে Core, Computer নয়।
+   - (d) Central Bank Software: B মানে Banking, আর Central শব্দটিও ভুল।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - CORE-কে অনেক বইয়ে ভাঙা হয় এভাবে: **Centralized Online Real-time Exchange** (কোথাও শেষ শব্দ Environment)।
+   - সুবিধা: **any branch banking**, মানে যেকোনো শাখা থেকে লেনদেন।
+   - পরিচিত CBS software: **Finacle** (Infosys), **FLEXCUBE** (Oracle), **Temenos**, TCS BaNCS।
 
    </blockquote>
    </details>
@@ -6689,27 +8965,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Real-Time Gross Settlement.** RTGS is a system in which money moves between banks one payment at a time, immediately, with no waiting.
+   **সঠিক উত্তর: (a) Real-Time Gross Settlement।** এক bank থেকে অন্য bank-এ প্রতিটি লেনদেন আলাদাভাবে, সঙ্গে সঙ্গে ও চূড়ান্তভাবে মিটিয়ে দেওয়ার ব্যবস্থা এটি।
 
-   The name explains how it works:
-   - **Real-Time** – the payment is processed as soon as it is sent, not at the end of the day.
-   - **Gross** – each payment is settled on its own, in full, not combined (netted) with other payments.
-   - **Settlement** – the money is finally transferred between the banks' accounts at the central bank. Once settled, it is final and cannot be reversed.
+   **আগে বেসিকটা বুঝি**
 
-   RTGS is usually run by the country's central bank. In Bangladesh it is **BD-RTGS**, run by **Bangladesh Bank**, and it is used mostly for large-value and urgent payments.
+   নামের তিনটি অংশই system-এর কাজ বলে দেয়:
 
-   **Why the other options are wrong**
-   - (b) and (c) use "System" and invented words like "Ready Transaction" and "Reserve Transfer".
-   - (d) says "General", but the G stands for **Gross**.
+   - **Real-Time:** টাকা পাঠানোর সঙ্গে সঙ্গেই কাজ হয়। দিনের শেষ পর্যন্ত অপেক্ষা নেই।
+   - **Gross:** পুরো টাকা, কোনো কাটাকাটি নয়। প্রতিটি লেনদেন একা একা মেটানো হয়।
+   - **Settlement:** দেনা-পাওনা চূড়ান্তভাবে মিটিয়ে ফেলা।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | System | Full form | How it settles |
+   ধরুন আপনি জমি কিনতে A bank থেকে বিক্রেতার B bank-এ 20 লাখ টাকা পাঠাবেন।
+
+   - ধাপ ১: A bank আপনার account থেকে 20 লাখ কেটে RTGS-এ নির্দেশ পাঠায়।
+   - ধাপ ২: Bangladesh Bank-এ সব bank-এর account আছে। সেখানে A-র হিসাব থেকে 20 লাখ কমে, B-র হিসাবে 20 লাখ বাড়ে।
+   - ধাপ ৩: B bank বিক্রেতার account-এ টাকা জমা দেয়। কাজ সঙ্গে সঙ্গে শেষ।
+
+   "সঙ্গে সঙ্গে" = Real-Time, "পুরো 20 লাখ" = Gross, "চূড়ান্ত মেটানো" = Settlement।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Ready Transaction Gross System: R ও T-র শব্দ ভুল।
+   - (c) Reserve Transfer Gross System: এতেও Real-Time নেই।
+   - (d) Real-Time **General** Settlement: শুধু একটি শব্দ আলাদা, তাই সবচেয়ে বড় ফাঁদ। G = **Gross**।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | System | পূর্ণরূপ | কাজ |
    |---|---|---|
-   | RTGS | Real-Time Gross Settlement | Each payment individually, instantly |
-   | BEFTN | Bangladesh Electronic Funds Transfer Network | In batches (net settlement) |
-   | NPSB | National Payment Switch Bangladesh | Interbank card/ATM/online switch |
-   | BACH | Bangladesh Automated Clearing House | Cheque clearing + BEFTN |
+   | BD-RTGS | Real-Time Gross Settlement | বড় অঙ্কের টাকা, একটি একটি করে, সঙ্গে সঙ্গে |
+   | BEFTN | Bangladesh Electronic Funds Transfer Network | অনেক লেনদেন একসঙ্গে, batch ধরে (যেমন বেতন) |
+   | NPSB | National Payment Switch Bangladesh | এক bank-এর card বা app দিয়ে অন্য bank-এ লেনদেন |
+
+   - BD-RTGS চালায় **Bangladesh Bank**, শুরু **29 October 2015**।
 
    </blockquote>
    </details>
@@ -6726,22 +9016,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Real Time Gross Settlement.** RTGS settles each interbank payment individually and immediately, through accounts held at the central bank.
+   **সঠিক উত্তর: (a) Real Time Gross Settlement।** এতে প্রতিটি লেনদেন জমিয়ে না রেখে তখনই, পুরো অঙ্কে মেটানো হয়।
 
-   - **Real Time** – no waiting period; the transfer happens at once.
-   - **Gross** – each transaction is settled separately, in full. It is *not* netted. (In *net settlement*, all payments of the day are added up and only the difference between two banks is paid at the end of the day.)
-   - **Settlement** – the actual, final transfer of funds; it cannot be cancelled afterwards.
+   **আগে বেসিকটা বুঝি**
 
-   Because every payment is settled instantly and finally, RTGS removes the risk that a bank fails before the end-of-day settlement. The cost is that banks need more cash ready (liquidity) during the day.
+   Bank-গুলো একে অন্যকে সারা দিন টাকা পাঠায়। সেই দেনা-পাওনা মেটানোর নাম **settlement**। এর দুটি পদ্ধতি আছে:
 
-   **Why the other options are wrong**
-   - (b) Real Transfer Global System, (c) Rapid Transaction Guarantee Service and (d) Real Time Gateway System are made-up expansions.
+   - **Gross settlement:** প্রতিটি লেনদেন আলাদা করে, পুরো টাকা।
+   - **Net settlement:** সব লেনদেন জমিয়ে, যোগ-বিয়োগ করে শুধু পার্থক্যটুকু।
 
-   **Remember for the exam**
-   - RTGS = gross + real time; BEFTN = net + batch.
-   - Bangladesh's system: **BD-RTGS**, operated by Bangladesh Bank (Payment Systems Department).
-   - Other Bangladeshi payment acronyms: **BEFTN** (Bangladesh Electronic Funds Transfer Network), **NPSB** (National Payment Switch Bangladesh), **BACH** (Bangladesh Automated Clearing House).
-   - India's equivalents: RTGS and NEFT (National Electronic Funds Transfer).
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ধরুন আজ A bank পাঠাল 10 লাখ B-কে, আর B পাঠাল 7 লাখ A-কে।
+
+   ![Gross: A থেকে B-তে 10 লাখ ও B থেকে A-তে 7 লাখ দুটি আলাদা লেনদেন; Net: দিনের শেষে A থেকে B-তে শুধু 3 লাখ](images/computer-fundamental-gross-vs-net-settlement-0194.svg)
+   *উপরের পদ্ধতিটি RTGS-এর: দুটি লেনদেন, দুটিই সঙ্গে সঙ্গে।*
+
+   - ধাপ ১: Gross হলে দুটি লেনদেন: 10 লাখ যাবে, 7 লাখ আসবে।
+   - ধাপ ২: Net হলে 10 - 7 = 3, দিনের শেষে A শুধু 3 লাখ দেবে।
+   - ধাপ ৩: RTGS প্রথমটি করে, আর করে সঙ্গে সঙ্গে। তাই নাম **Real Time** + **Gross** + **Settlement**।
+
+   লাভ কী? দিনের শেষ পর্যন্ত টাকা বাকি থাকে না। তাই মাঝপথে কোনো bank বিপদে পড়লেও অন্যের পাওনা আটকায় না। অসুবিধা হলো, bank-কে সারা দিন হাতে বেশি নগদ রাখতে হয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Real Transfer Global System: মূল কথা Time, Gross ও Settlement তিনটিই নেই।
+   - (c) Rapid Transaction Guarantee Service: বানানো নাম।
+   - (d) Real Time Gateway System: শুরুটা ঠিক, কিন্তু G = Gross আর S = Settlement।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - RTGS = real time + gross। BEFTN = batch, তাই সঙ্গে সঙ্গে নয়।
+   - RTGS সাধারণত বড় অঙ্কের জরুরি লেনদেনে লাগে।
+   - সাধারণত দেশের central bank এটি চালায়। বাংলাদেশে **BD-RTGS**, চালু 29 October 2015।
 
    </blockquote>
    </details>
@@ -6758,28 +9065,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Graphical User Interface.** A GUI lets you control the computer through pictures – windows, icons, menus and buttons – using a mouse or touch, instead of typing commands.
+   **সঠিক উত্তর: (b) Graphical User Interface।** ছবি, button ও menu দিয়ে computer চালানোর ব্যবস্থার নাম GUI।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   A *user interface* is the part of a system that the user sees and talks to. In a **graphical** user interface, every action has a visual element: you double-click an icon to open a file, or click a button to save. Windows, macOS, Android and most Linux desktops use a GUI. The GUI idea is often summed up as **WIMP**: Windows, Icons, Menus, Pointer.
+   - **Interface** = দুই পক্ষের মাঝের সংযোগস্থল।
+   - **User interface** = মানুষ যেখান দিয়ে computer-কে নির্দেশ দেয় আর ফল দেখে।
+   - **Graphical** = ছবি-ভিত্তিক।
 
-   **Why the other options are wrong**
+   User interface প্রধানত দুই রকম। একই কাজ, "notes নামে folder বানানো", দুইভাবে দেখুন:
 
-   - **(a) Global User Interface** – not a real term. The "G" stands for *Graphical*.
-   - **(c) General Utility Interface** – not a real term.
-   - **(d) Graphical Unit Interconnection** – not a real term. The "UI" stands for *User Interface*.
+   | | কীভাবে করবেন |
+   |---|---|
+   | CLI (Command Line Interface) | লিখবেন `mkdir notes`, তারপর Enter |
+   | GUI | right-click করে New, তারপর Folder চাপবেন |
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Term | Full form | How the user interacts |
-   |---|---|---|
-   | GUI | Graphical User Interface | Windows, icons, menus, mouse/touch |
-   | CLI | Command Line Interface | Typing text commands (e.g. DOS, Linux shell) |
-   | CUI | Character User Interface | Same idea as CLI |
-   | NUI | Natural User Interface | Touch, gestures, voice |
+   - ধাপ ১: শেষের দুটি অক্ষর UI = **User Interface**। এটি UI, GUI সবখানে একই।
+   - ধাপ ২: সামনের G বলে interface-টি কেমন: ছবি-ভিত্তিক, অর্থাৎ **Graphical**।
+   - ধাপ ৩: তাই GUI = Graphical User Interface। Windows, macOS, Android সবই এর উদাহরণ।
 
-   - The first commercial GUI ideas came from Xerox PARC; Apple Macintosh (1984) made them popular.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Global User Interface: UI ঠিক আছে, কিন্তু G মানে Global নয়।
+   - (c) General Utility Interface: U মানে User, Utility নয়।
+   - (d) Graphical Unit Interconnection: G ঠিক, বাকি দুটি ভুল।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - GUI-র চার উপাদান **WIMP**: Windows, Icons, Menus, Pointer।
+   - GUI শেখা সহজ, তবে memory বেশি নেয়। CLI-তে command মুখস্থ লাগে, তবে অভিজ্ঞদের জন্য দ্রুত।
+   - CLI-র উদাহরণ: MS-DOS, Linux shell।
+   - GUI-র ধারণা গড়ে ওঠে **Xerox PARC**-এ (Alto, 1973)। এটি জনপ্রিয় করে **Apple Macintosh**, 1984 সালে।
 
    </blockquote>
    </details>
@@ -6796,27 +9114,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Random Access Memory.** RAM stands for **Random Access Memory**, the computer's main working memory.
+   **সঠিক উত্তর: (b) Random Access Memory।** এই memory-র যেকোনো ঘরে সরাসরি পৌঁছানো যায়, তাই নাম Random Access।
 
-   "Random access" means the computer can read or write **any** memory location directly, in about the same time, no matter where the data sits. This is different from a tape, where you must move through the data in order. RAM holds the programs and data the CPU is using right now.
+   **আগে বেসিকটা বুঝি**
 
-   RAM is **volatile**: its contents are lost when the power is turned off. That is why you save files to a disk or SSD.
+   **RAM** হলো computer-এর কাজের টেবিল। পড়ার সময় আলমারি থেকে বই এনে টেবিলে রাখেন, কারণ টেবিল হাতের কাছে। তেমনি program চালালে তা SSD বা hard disk থেকে RAM-এ আসে, আর CPU সেখান থেকে দ্রুত নেয়।
 
-   **Why the other options are wrong:**
-   - **Read Access Memory**, **Read Active Memory** — not real terms.
-   - **Rapid Access Machine** — not a real term; RAM is memory, not a machine.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
+   "Random Access" কথাটার মানে দুটি জিনিস তুলনা করলেই পরিষ্কার:
 
-   | Term | Full form | Key point |
+   - **Tape (sequential access):** ক্যাসেটের 10 নম্বর গান শুনতে আগের 9টি পার হতে হয়।
+   - **RAM (random access):** 10 নম্বর ঘর হোক বা 10 লাখ নম্বর, সরাসরি যাওয়া যায়। সময়ও লাগে প্রায় সমান।
+
+   এখানে random মানে "এলোমেলো" নয়, "যেকোনো জায়গায় সরাসরি"।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Read Access Memory: RAM-এ শুধু পড়া নয়, লেখাও যায়।
+   - (c) Rapid Access Machine: RAM দ্রুত ঠিকই, কিন্তু এটি machine নয়, memory।
+   - (d) Read Active Memory: বানানো নাম।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | | RAM | ROM |
    |---|---|---|
-   | RAM | Random Access Memory | volatile, read/write |
-   | ROM | Read Only Memory | non-volatile |
-   | SRAM | Static RAM | uses flip-flops, fast, used for cache |
-   | DRAM | Dynamic RAM | uses capacitors, needs refresh, main memory |
-   | PROM / EPROM / EEPROM | Programmable / Erasable / Electrically Erasable PROM | types of ROM |
+   | পূর্ণরূপ | Random Access Memory | Read Only Memory |
+   | বিদ্যুৎ গেলে | তথ্য মুছে যায় (**volatile**) | তথ্য থাকে (**non-volatile**) |
+   | কী থাকে | চলমান program ও data | computer চালু করার নির্দেশনা |
 
-   - Speed order: registers > cache > RAM > SSD/HDD.
+   - **SRAM:** flip-flop দিয়ে তৈরি, দ্রুত, refresh লাগে না, cache-এ ব্যবহার হয়।
+   - **DRAM:** capacitor দিয়ে তৈরি, বারবার refresh লাগে, main memory-তে ব্যবহার হয়।
+   - গতির ক্রম (বেশি থেকে কম): register, cache, RAM, SSD, hard disk।
 
    </blockquote>
    </details>
@@ -6833,25 +9162,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Critical Path Method.** The question prints "CMP", but it means **CPM**, the Critical Path Method – a technique for scheduling the activities of a project.
+   **সঠিক উত্তর: (ঘ) Critical Path Method।** প্রশ্নে "CMP" ছাপা হয়েছে, আসলে হবে **CPM**। এটি একটি project-এর সময় পরিকল্পনা করার পদ্ধতি।
 
-   In CPM you list all activities of a project, how long each takes, and which activity must finish before another can start. These are drawn as a network. The **critical path** is the longest chain of dependent activities from start to finish. Its length is the shortest possible time to complete the whole project. Activities on the critical path have **zero float (slack)**: if any of them is delayed, the whole project is delayed.
+   **আগে বেসিকটা বুঝি**
 
-   CPM was developed in the late 1950s by **Morgan R. Walker (DuPont)** and **James E. Kelley Jr. (Remington Rand)**.
+   - **Project** মানে অনেকগুলো কাজ মিলিয়ে একটি বড় কাজ, যেমন বাড়ি বানানো।
+   - কিছু কাজ অন্যটি শেষ না হলে শুরু করা যায় না। ভিত্তি না হলে দেয়াল ওঠে না।
+   - **Path** মানে শুরু থেকে শেষ পর্যন্ত এমন পরপর কাজের একটি শিকল।
+   - **Critical path** হলো সবচেয়ে **লম্বা** সময়ের শিকলটি।
 
-   **Why the other options are wrong**
-   - (ক) Common Project Method, (খ) Common Path Method and (গ) Critical Project Method are not real expansions.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   একটি ছোট project দেখি:
 
-   | | CPM | PERT |
-   |---|---|---|
-   | Full form | Critical Path Method | Program Evaluation and Review Technique |
-   | Time estimate | One fixed (deterministic) time | Three times: optimistic, most likely, pessimistic |
-   | Best for | Repeated, well-known projects | New, uncertain (research) projects |
+   ![A (3 দিন)-এর পর B (4 দিন) ও C (1 দিন) একসঙ্গে চলে, দুটি শেষ হলে D (2 দিন); A-B-D পথ 9 দিনের, এটিই critical path](images/computer-fundamental-critical-path-0197.svg)
+   *লাল পথটি সবচেয়ে লম্বা, এটিই critical path।*
 
-   - PERT expected time = $(t_o + 4t_m + t_p)/6$.
-   - Critical path = longest path; float = 0 on it.
+   - ধাপ ১: A-B-D পথে সময় = 3 + 4 + 2 = **9 দিন**।
+   - ধাপ ২: A-C-D পথে সময় = 3 + 1 + 2 = 6 দিন।
+   - ধাপ ৩: D শুরু হতে B আর C দুটিই শেষ হতে হবে। তাই project 9 দিনের আগে শেষ হবে না।
+   - ধাপ ৪: B এক দিন দেরি করলে পুরো project এক দিন পেছাবে। কিন্তু C 3 দিন দেরি করলেও ক্ষতি নেই। এই ছাড়টুকুর নাম **float** বা **slack**।
+
+   এই "critical path" খুঁজে পরিকল্পনা করা হয় বলেই নাম Critical Path Method।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) Common Project Method: C মানে Critical, Common নয়।
+   - (খ) Common Path Method: Path ঠিক, Common ভুল। শেষের বাড়তি "a" ছাপার ভুল।
+   - (গ) Critical Project Method: Critical ঠিক, কিন্তু P মানে Path।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Critical path = সবচেয়ে **লম্বা** পথ = project শেষ করার **সর্বনিম্ন** সময়। এর কাজগুলোর float = 0।
+   - CPM-এ প্রতিটি কাজের একটিই নির্দিষ্ট সময় ধরা হয়। **PERT**-এ ধরা হয় তিনটি: optimistic (o), most likely (m), pessimistic (p)।
+   - PERT-এর expected time $= \frac{o + 4m + p}{6}$
+   - PERT = Program Evaluation and Review Technique।
+   - CPM তৈরি করেন Morgan Walker (DuPont) ও James Kelley (Remington Rand), 1950-এর দশকের শেষে।
 
    </blockquote>
    </details>
@@ -6868,20 +9214,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) Liquid crystal display.** LCD stands for Liquid Crystal Display, a flat-panel screen that uses liquid crystals to control light.
+   **সঠিক উত্তর: (D) Liquid crystal display।** LCD হলো পাতলা পর্দা, যেখানে liquid crystal নামের পদার্থ আলো আটকে বা ছেড়ে দিয়ে ছবি বানায়।
 
-   *Liquid crystals* are materials that flow like a liquid but have molecules arranged like a crystal. They do **not** produce light themselves. Instead, a *backlight* (today usually LEDs) shines from behind. Each pixel's liquid crystal twists or untwists when a voltage is applied, and together with polarizing filters it lets more or less light pass. That is how the picture is formed. LCDs replaced bulky CRT monitors because they are thin, light and use less power.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - A) Light control diode and C) Liquid crystal diode – the D stands for **Display**, not diode.
-   - B) Light crystal display – the L stands for **Liquid**.
+   - **Liquid crystal:** এমন পদার্থ, যা তরলের মতো বইতে পারে, আবার crystal-এর মতো এর অণুগুলো সাজানো থাকে।
+   - **Display:** পর্দা, যেখানে ছবি দেখা যায়।
 
-   **Remember for the exam**
-   - LCD needs a backlight; **OLED** pixels make their own light (true black).
-   - "LED TV" is really an LCD with an LED backlight.
-   - LCD panel types: **TN** (cheap, fast, narrow angles), **IPS** (best colors and viewing angles), **VA** (high contrast).
-   - **TFT** (Thin-Film Transistor) = active-matrix LCD, one transistor per pixel.
-   - **CRT** = Cathode Ray Tube (old, bulky monitors).
+   একটি কথা খুব জরুরি: liquid crystal **নিজে আলো দেয় না**। আলো আসে পেছনের একটি বাতি থেকে, যার নাম **backlight**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   জানালার পর্দার কথা ভাবুন। সূর্যের আলো বাইরে থেকে আসে, পর্দা শুধু ঠিক করে কতটা ঢুকবে। LCD-ও তাই:
+
+   ![Backlight-এর আলো polarizer, liquid crystal, দ্বিতীয় polarizer ও color filter পার হয়ে চোখে আসে](images/computer-fundamental-lcd-layers-0198.svg)
+   *বাম থেকে ডানে আলোর পথ দেখুন। মাঝের সবুজ স্তরটি আলো নিয়ন্ত্রণ করে।*
+
+   - ধাপ ১: Backlight সবসময় আলো দেয়।
+   - ধাপ ২: প্রতিটি pixel-এ (পর্দার ছোট্ট বিন্দু) voltage দিলে liquid crystal-এর অণু ঘুরে যায়।
+   - ধাপ ৩: অণু কতটা ঘুরল, তার উপর নির্ভর করে কতটা আলো পার হবে। Color filter তাতে রং দেয়।
+
+   যে **display** কাজ করে **liquid crystal** দিয়ে, তার নাম Liquid Crystal Display।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Light control diode: LCD আলো নিয়ন্ত্রণ করে ঠিকই, কিন্তু পূর্ণরূপ এটি নয়।
+   - (B) Light crystal display: L মানে Liquid, Light নয়।
+   - (C) Liquid crystal diode: D মানে Display। Diode আছে LED-তে (Light Emitting Diode), তাই অনেকে গুলিয়ে ফেলেন।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - LCD-তে backlight **লাগে**। **OLED**-এর প্রতিটি pixel নিজেই আলো দেয়, তাই backlight লাগে না ও কালো রং গাঢ় হয়।
+   - বাজারের "LED TV" সাধারণত LCD-ই, শুধু backlight-টি LED।
+   - LCD panel: **TN** (দ্রুত ও সস্তা), **IPS** (রং ভালো, পাশ থেকেও পরিষ্কার), **VA** (contrast বেশি)।
+   - CRT = Cathode Ray Tube, পুরোনো ভারী monitor।
 
    </blockquote>
    </details>
@@ -6898,24 +9264,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Magnetic Ink Character Reader.** The question means **MICR** ("MIRC" is a typo). MICR is the technology that reads the special characters printed in magnetic ink along the bottom of a bank cheque.
+   **সঠিক উত্তর: (a) Magnetic Ink Character Reader।** প্রশ্নের "MIRC" ছাপার ভুল, হবে **MICR**। এটি চেকের নিচের magnetic কালির সংখ্যা পড়ে।
 
-   The standard name of the technology is **Magnetic Ink Character Recognition**, and the machine that reads it is the MICR reader. The characters are printed with ink containing iron oxide, so they can be magnetized and read by a machine even if someone writes or stamps over them. People can also read these characters, unlike a barcode. The MICR line on a cheque usually holds the cheque number, bank/branch routing code and account number. MICR is mainly used by **banks** to process cheques quickly.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - (b) "Code" and (c) "Case" – the C in MICR stands for **Character**.
-   - (d) None – wrong, because (a) is the accepted expansion here.
+   Bank-এর একটি চেক হাতে নিলে নিচে একটু অদ্ভুত দেখতে এক সারি সংখ্যা পাবেন। সাধারণ কালি নয়, এগুলো ছাপা হয় iron oxide মেশানো কালিতে। এই কালিকে চুম্বক বানানো যায়, তাই নাম **magnetic ink**।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Device | Full form | Reads |
+   - ধাপ ১: **M, I** = Magnetic Ink, মানে চুম্বক-কালি।
+   - ধাপ ২: **C** = Character, মানে একটি অক্ষর বা সংখ্যা। যন্ত্র একটি একটি সংখ্যা চেনে।
+   - ধাপ ৩: **R** = Reader, মানে পাঠক যন্ত্র। বেশির ভাগ বইয়ে প্রযুক্তিটির নাম Magnetic Ink Character **Recognition** (চিনে নেওয়া)। অপশনে সেটি নেই, তাই (a)-ই ঠিক।
+
+   এত কষ্ট কেন? চেকের উপর সিল বা কলমের দাগ পড়তে পারে। সাধারণ কালি magnetic নয়, তাই যন্ত্র তা টেরই পায় না। নিচের সংখ্যা ঠিকই পড়ে ফেলে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Magnetic Ink **Code** Reader: C মানে Character, Code নয়। "Code" শব্দটি আছে barcode reader-এ।
+   - (c) Magnetic Ink **Case** Reader: Case-এর এখানে কোনো অর্থ নেই।
+   - (d) None হবে না, কারণ (a) ঠিক।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | যন্ত্র | কী পড়ে | কোথায় |
    |---|---|---|
-   | MICR | Magnetic Ink Character Recognition/Reader | Cheque numbers in magnetic ink |
-   | OCR | Optical Character Recognition | Printed/handwritten text |
-   | OMR | Optical Mark Recognition/Reader | Filled bubbles (exam answer sheets) |
-   | BCR | Bar Code Reader | Barcodes |
+   | MICR | magnetic কালির সংখ্যা | bank-এর চেক |
+   | OCR | ছাপা লেখা | বই বা কাগজ scan |
+   | OMR | ভরাট করা বৃত্ত | MCQ উত্তরপত্র |
+   | Barcode reader | কালো দাগ | দোকানের পণ্য |
 
-   - MICR fonts: **E-13B** (14 characters; USA, UK, much of Asia) and **CMC-7** (Europe, South America).
+   - MICR line-এ থাকে cheque number, bank বা শাখার code (routing number) ও account number।
+   - দুটি font: **E-13B** (14টি character) ও **CMC-7** (ফ্রান্স, ইতালি ইত্যাদি দেশে)।
+   - চারটিই input device।
 
    </blockquote>
    </details>
@@ -6932,19 +9312,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) CODASYL.** CODASYL is the acronym for the **Conference/Committee on Data Systems Languages**.
+   **সঠিক উত্তর: (C) CODASYL।** Conference/Committee on Data Systems Languages নামের প্রতিটি শব্দ থেকে একটু একটু নিয়ে এই সংক্ষেপ বানানো।
 
-   CODASYL was a group of computer industry and US government representatives formed in **1959**. Its goal was to create a standard programming language that could run on many different computers. Its most famous result is **COBOL** (Common Business-Oriented Language), the language used for business and banking programs. Later, its **Data Base Task Group (DBTG)** published, in **1969**, the **CODASYL data model** – the standard form of the *network database model*, in which records are linked by owner–member *sets*.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - A) Collute – not a computing acronym.
-   - B) CCD – Charge-Coupled Device, an image sensor in cameras and scanners.
-   - D) DASD – Direct Access Storage Device, an IBM term for disks.
+   **Acronym** মানে বড় নামের অংশ জুড়ে বানানো ছোট নাম।
 
-   **Remember for the exam**
-   - CODASYL (1959) → **COBOL** and the **network data model** (DBTG, 1969).
-   - Database models: hierarchical (IBM IMS), **network (CODASYL)**, relational (E. F. Codd, 1970), object-oriented.
-   - COBOL = Common Business-Oriented Language; Grace Hopper's work strongly influenced it.
+   1950-এর দশকে একেক computer-এর programming language ছিল একেক রকম। এক যন্ত্রের জন্য লেখা program অন্য যন্ত্রে চলত না। সমাধান খুঁজতে **1959** সালে computer কোম্পানি ও আমেরিকান সরকারের লোকজন মিলে একটি কমিটি করেন। সেটিই CODASYL।
+
+   **মনে রাখার সহজ উপায়**
+
+   নামটি টুকরা করে মিলিয়ে নিন:
+
+   | শব্দ | নেওয়া অংশ |
+   |---|---|
+   | **Co**nference / **Co**mmittee **o**n | CO |
+   | **Da**ta | DA |
+   | **Sy**stems | SY |
+   | **L**anguages | L |
+
+   মাঝের S-টি Systems থেকেই আসে। মোটামুটি CO + DA + SY(S) + L, আর শুধু CODASYL নামেই এই টুকরাগুলো আছে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Collute কোনো acronym নয়, সম্ভবত "Collate" শব্দের ছাপার ভুল।
+   - (B) CCD = Charge-Coupled Device। Camera বা scanner-এ আলোকে বৈদ্যুতিক সংকেতে বদলায়।
+   - (D) DASD = Direct Access Storage Device। IBM-এর দেওয়া নাম, যেমন hard disk।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - CODASYL-এর সবচেয়ে বড় অবদান **COBOL** (Common Business-Oriented Language), ব্যবসার হিসাবের ভাষা।
+   - এর **Data Base Task Group (DBTG)** 1969 সালে **network data model**-এর নিয়ম প্রকাশ করে।
+   - তাই "CODASYL model" মানে network model। Relational model দেন **E. F. Codd** (1970)। Codd আর CODASYL গুলিয়ে ফেলবেন না।
+   - COBOL-এ বড় প্রভাব ছিল **Grace Hopper**-এর FLOW-MATIC ভাষার।
 
    </blockquote>
    </details>
@@ -6961,24 +9361,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) CODASYL.** CODASYL stands for **Conference/Committee on Data Systems Languages**.
+   **সঠিক উত্তর: (C) CODASYL।** এটি Conference/Committee on Data Systems Languages-এর সংক্ষেপ। COBOL ভাষা আর network database model এসেছে এই দল থেকে।
 
-   CODASYL was formed in **1959** to design a common programming language for business data processing that would work on many types of computers. This led to **COBOL**. In **1969** its Data Base Task Group (DBTG) also defined the **network database model**, often just called the *CODASYL model*. In that model, data is stored as records, and records are linked by *sets* (an owner record linked to many member records), so one record can have more than one parent – unlike the tree-shaped hierarchical model.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - A) DASD – Direct Access Storage Device (an IBM name for disk storage).
-   - B) CCD – Charge-Coupled Device (an image sensor).
-   - D) None of them – wrong, because C is correct.
+   CODASYL কোনো যন্ত্র বা software নয়, এটি মানুষের একটি **কমিটি**। গঠিত হয় 1959 সালে। লক্ষ্য ছিল এমন একটি ভাষা, যা সব কোম্পানির computer-এ চলবে। নামের ভেতরেই কাজটি লেখা: **Data Systems**-এর জন্য **Languages**।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Acronym | Full form |
-   |---|---|
-   | CODASYL | Conference on Data Systems Languages |
-   | DBTG | Data Base Task Group (of CODASYL) |
-   | COBOL | Common Business-Oriented Language |
-   | DASD | Direct Access Storage Device |
-   | CCD | Charge-Coupled Device |
+   - ধাপ ১: প্রশ্নের নামে "Languages" আছে, তাই সংক্ষেপে L থাকার কথা। CODASY**L**-এ আছে; DASD আর CCD-তে নেই।
+   - ধাপ ২: **Co**nference on **Da**ta **Sy**stems **L**anguages থেকেই CODASYL।
+
+   এই দলের Data Base Task Group (DBTG) 1969 সালে **network data model** দেয়। আগের hierarchical model-এর সঙ্গে তফাত ছবিতে দেখুন:
+
+   ![বামে hierarchical model: Supplier-এর নিচে Part, একটি parent; ডানে network model: Order record-এর দুটি owner, Customer ও Product](images/computer-fundamental-hierarchical-vs-network-0201.svg)
+   *ডানে Order-এর উপরে দুটি তীর, অর্থাৎ দুটি parent। বামে প্রতিটি record-এর একটি।*
+
+   Network model-এ উপরের record-কে বলে **owner**, নিচেরটিকে **member**, আর সম্পর্কটিকে **set**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) DASD = Direct Access Storage Device। যে storage-এ সরাসরি যেকোনো জায়গায় যাওয়া যায়, যেমন disk।
+   - (B) CCD = Charge-Coupled Device, camera-র আলো ধরার sensor।
+   - (D) None of them হবে না, কারণ C ঠিক।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - CODASYL: 1959। ফল: **COBOL** ও **network model**।
+   - Hierarchical model: tree, এক child-এর একটিই parent। উদাহরণ IBM IMS।
+   - Network model: graph, এক record-এর একাধিক parent হতে পারে।
+   - Relational model: table, E. F. Codd, 1970।
 
    </blockquote>
    </details>
@@ -6995,26 +9407,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) CODASYL.** CODASYL is the short name of the **Co**nference **o**n **Da**ta **Sy**stems **L**anguages.
+   **সঠিক উত্তর: (B) CODASYL।** পুরো নাম Conference on Data Systems Languages, যে দলের হাতে COBOL ভাষার জন্ম।
 
-   CODASYL was a group (a consortium) of computer makers, users and the US government, formed in 1959. Its first job was to design a common programming language for business data processing. That work produced **COBOL** (COmmon Business-Oriented Language). Later, its **Data Base Task Group (DBTG)** wrote the rules for the **network data model**, where records are linked to each other like a graph. Ideas such as *schema* (the full logical design of a database) and *subschema* (the part one program sees) came from this work. CODASYL faded in the 1980s when relational databases became popular.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   **Conference** মানে আলোচনার জন্য অনেকের একত্র হওয়া। 1959 সালের May মাসে আমেরিকার প্রতিরক্ষা দপ্তর Pentagon-এ এমন একটি সভা বসে। বিষয়: ব্যবসার data নিয়ে কাজ করার জন্য সবার জন্য একটি সাধারণ programming language। সেই উদ্যোগের নাম হয় CODASYL।
 
-   - **Collate** is an ordinary word meaning to gather and arrange pages or records in order. It is not an acronym.
-   - **CCD** means *Charge-Coupled Device*, the light sensor used in cameras and scanners.
-   - **DASD** means *Direct Access Storage Device*, an IBM term for disks that can reach any record directly.
+   **মনে রাখার সহজ উপায়**
 
-   **Remember for the exam**
+   প্রশ্নের নামটি পড়তে পড়তে মোটা অংশগুলো জোড়া দিন: **Co**nference on **Da**ta **Sy**stems **L**anguages। যা দাঁড়ায়, তা CODASYL-এর সঙ্গেই মেলে। আর "languages" শুনলেই মনে করুন সেই দলের ভাষা **COBOL**।
 
-   | Term | Full form / fact |
-   |---|---|
-   | CODASYL | Conference on Data Systems Languages (1959) |
-   | COBOL | Common Business-Oriented Language, made by CODASYL |
-   | DBTG | Data Base Task Group, part of CODASYL |
-   | CODASYL model | the network data model |
-   | DASD | Direct Access Storage Device |
-   | CCD | Charge-Coupled Device |
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Collate একটি সাধারণ English শব্দ, acronym নয়। মানে page বা record ঠিক ক্রমে সাজানো। Printer-এর option-এ শব্দটি দেখা যায়।
+   - (C) CCD = Charge-Coupled Device, camera ও scanner-এর sensor।
+   - (D) DASD = Direct Access Storage Device, যেমন disk। শুরুতে "DA" আছে বলে ধোঁকা লাগতে পারে, কিন্তু এটি যন্ত্র, কোনো conference নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - CODASYL: 1959, ফল **COBOL** (Common Business-Oriented Language)।
+   - CODASYL-এর **DBTG** (Data Base Task Group) দেয় network data model, 1969 সালে।
+   - সেখান থেকেই পরিচিত হয় দুটি শব্দ:
+     - **Schema:** পুরো database-এর নকশা।
+     - **Subschema:** একটি program তার যে অংশটুকু দেখে।
+   - একই প্রশ্ন "Committee on Data Systems Languages" লিখেও আসে, উত্তর একই।
 
    </blockquote>
    </details>
@@ -7031,27 +9447,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Optical character recognition.** OCR is the technology that reads letters and numbers from an image (a scanned page or a photo) and turns them into editable, machine-readable text.
+   **সঠিক উত্তর: (B) Optical character recognition।** OCR ছবির ভেতরের লেখা চিনে তাকে এমন text বানায়, যা copy বা edit করা যায়।
 
-   Here *optical* means "using light", because a scanner or camera captures the page as a picture. *Character recognition* means the software looks at the shapes in that picture and decides which letter or digit each shape is. After OCR, you can search, copy and edit the text instead of only viewing it as an image.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   বইয়ের একটি পাতার photo তুললেন। আপনি পড়তে পারছেন, কিন্তু computer-এর কাছে এটি শুধু রঙিন বিন্দু। সে জানে না কোথায় "A" আছে। তাই photo-র কোনো শব্দ search করা যায় না।
 
-   - **Optical CPU recognition** has nothing to do with reading text; the CPU is the processor.
-   - **Optical character reading** sounds close, but the correct word is *recognition*, because the software must recognise each shape.
-   - **Other character reading** is a made-up phrase.
+   OCR এই সমস্যার সমাধান। নামের তিন অংশ:
 
-   **Remember for the exam**
+   - **Optical** = আলো দিয়ে দেখা। Scanner বা camera আলোর সাহায্যে ছবি নেয়।
+   - **Character** = একটি অক্ষর, সংখ্যা বা চিহ্ন।
+   - **Recognition** = চিনতে পারা।
 
-   | Term | Full form | What it reads |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Scanner পাতাটির ছবি তোলে (optical)।
+   - ধাপ ২: Software ছবির প্রতিটি আকৃতি (character) আলাদা করে।
+   - ধাপ ৩: আকৃতি মিলিয়ে ঠিক করে কোনটি কোন অক্ষর (recognition)।
+   - ধাপ ৪: পাওয়া যায় সাধারণ text, যা Word-এ edit করা যায়।
+
+   আসল কাজ ধাপ ৩-এর **চেনা**, তাই R = Recognition।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Optical CPU recognition: CPU হলো processor, লেখা পড়ার সঙ্গে সম্পর্ক নেই।
+   - (C) Optical character **reading**: কাছাকাছি শোনায়, এটাই ফাঁদ। প্রচলিত পূর্ণরূপে শব্দটি recognition।
+   - (D) other character reading: O মানে Optical।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | সংক্ষেপ | পূর্ণরূপ | কী পড়ে |
    |---|---|---|
-   | OCR | Optical Character Recognition | printed or typed text |
-   | OMR | Optical Mark Recognition (Reader) | filled bubbles on answer sheets |
-   | MICR | Magnetic Ink Character Recognition | cheque numbers printed in magnetic ink (used by banks) |
-   | BCR | Bar Code Reader | barcodes |
-   | ICR | Intelligent Character Recognition | handwriting |
+   | OCR | Optical Character Recognition | ছাপা লেখা |
+   | ICR | Intelligent Character Recognition | হাতের লেখা |
+   | OMR | Optical Mark Recognition | দাগ বা ভরাট বৃত্ত আছে কি না |
+   | MICR | Magnetic Ink Character Recognition | চেকের magnetic কালির সংখ্যা |
 
-   - OCR, OMR, MICR and barcode readers are all **input devices / input technologies**.
+   - OMR অক্ষর চেনে না, শুধু দেখে নির্দিষ্ট জায়গায় দাগ আছে কি না।
 
    </blockquote>
    </details>
@@ -7068,25 +9500,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) ASCII.** ASCII stands for **American Standard Code for Information Interchange**. "Information interchange" means exchanging text between machines such as terminals, computers and printers, which is exactly what the question describes.
+   **সঠিক উত্তর: (A) ASCII।** যন্ত্রে যন্ত্রে লেখা আদান-প্রদানের জন্যই এই code বানানো, নামের ভেতরেই "Information Interchange" আছে।
 
-   ASCII gives every letter, digit, symbol and control signal a fixed number. For example, `A` = 65 and `a` = 97. Because every device agrees on these numbers, text typed on one terminal shows up the same on another. Standard ASCII uses **7 bits**, so it has $2^7 = 128$ codes (0 to 127).
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   Computer শুধু 0 আর 1 বোঝে, অক্ষর বোঝে না। তাই প্রতিটি অক্ষরকে একটি সংখ্যা দিতে হয়। এই অক্ষর-সংখ্যার তালিকাকে বলে **character code**।
 
-   - **BCD** (Binary Coded Decimal) writes each decimal digit 0 to 9 as a 4-bit group. It only stores digits, not full text, so it is not an interchange code for terminals.
-   - **EBCDIC** (Extended Binary Coded Decimal Interchange Code) is an 8-bit code, but it was IBM's own code for its mainframes. The standard code for exchanging data between terminals is ASCII.
-   - **All of them** is wrong because BCD and EBCDIC are not the standard terminal interchange code.
+   **Terminal** মানে keyboard ও পর্দাওয়ালা যন্ত্র, যা দিয়ে মানুষ computer-এর সঙ্গে কাজ করে।
 
-   **Remember for the exam**
+   এখন দুটি terminal যদি আলাদা তালিকা মানে, তবে একজন "A" পাঠালে অন্যজন অন্য কিছু দেখবে। তাই দরকার সবার জন্য একই তালিকা।
 
-   | Code | Full form | Bits | Characters |
-   |---|---|---|---|
-   | BCD | Binary Coded Decimal | 4 (per digit) | digits 0 to 9 |
-   | ASCII | American Standard Code for Information Interchange | 7 | 128 |
-   | Extended ASCII (ASCII-8) | - | 8 | 256 |
-   | EBCDIC | Extended Binary Coded Decimal Interchange Code | 8 | 256, used by IBM mainframes |
-   | Unicode | universal code for all scripts | 8/16/32 (UTF-8/16/32) | over 1 lakh |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে আছে "code of the **interchange of information**"।
+   - ধাপ ২: ASCII-র পূর্ণরূপ **American Standard Code for Information Interchange**। কথাগুলো হুবহু মিলে যায়।
+   - ধাপ ৩: উদাহরণ: আপনি "A" চাপলে যায় 65, অর্থাৎ 1000001। ওপাশের যন্ত্রও জানে 65 = "A"। তাই ঠিক অক্ষরটিই দেখা যায়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) BCD (Binary Coded Decimal) 0 থেকে 9 প্রতিটি অঙ্ককে 4 bit-এ লেখে। মূলত সংখ্যার জন্য, লেখা আদান-প্রদানের জন্য নয়।
+   - (C) EBCDIC-এর নামেও "Interchange" আছে, তাই এটিই বড় ফাঁদ। কিন্তু এটি IBM-এর নিজের code, চলে মূলত IBM mainframe-এ।
+   - (D) All of them হবে না, কারণ সবার জন্য সাধারণ standard শুধু ASCII।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Code | Bit | Character সংখ্যা |
+   |---|---|---|
+   | ASCII | 7 | $2^7 = 128$ |
+   | Extended ASCII | 8 | $2^8 = 256$ |
+   | EBCDIC (IBM) | 8 | 256 |
+   | BCD | প্রতি অঙ্কে 4 | শুধু 0 থেকে 9 |
+
+   - "A" = 65, "a" = 97, "0" = 48। বড় ও ছোট হাতের অক্ষরের তফাত 32।
+   - পৃথিবীর সব ভাষার জন্য আছে **Unicode**।
 
    </blockquote>
    </details>
@@ -7103,22 +9549,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b. A diagnostic tool.** TEST SYNC is treated as a diagnostic tool: a utility used to check whether two systems are properly **synchronised** (kept in step with each other) and to find faults when they are not.
+   **সঠিক উত্তর: (b) A diagnostic tool।** TEST SYNC-কে ধরা হয় এমন tool, যা দুটি system ঠিকমতো মিলে চলছে কি না পরীক্ষা করে।
 
-   To *diagnose* means to find the cause of a problem. A *diagnostic tool* does not fix data or follow anything; it tests a system and reports what is wrong. In fault-tolerant systems, two copies of a server (for example, side A and side B of a Cisco ICM Central Controller) must stay in sync. A sync-testing utility checks that link and shows where the two sides disagree, which helps the engineer locate the fault.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   - **Sync** (synchronization) মানে দুটি জিনিসকে তাল মিলিয়ে রাখা। যেমন phone আর laptop-এ একই contact list।
+   - **Diagnose** মানে সমস্যা কোথায় তা খুঁজে বের করা। ডাক্তার রক্ত পরীক্ষা করে রোগ ধরেন, ওটাই diagnosis।
+   - **Diagnostic tool** মানে যে software পরীক্ষা করে বলে দেয় system-এর কোথায় সমস্যা।
 
-   - **A testing tool** is too general. Every diagnostic tool tests something, but the key point is that it *finds the cause* of a sync problem.
-   - **A tracking tool** follows items over time (like a bug tracker or a parcel tracker). TEST SYNC does not track anything.
-   - **A recovery tool** restores lost or damaged data. TEST SYNC only checks; it does not recover.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   এই পরীক্ষার আশপাশের প্রশ্নগুলো Cisco নিয়ে। পরের প্রশ্নটিই Cisco **ICM** সম্পর্কে। ICM-এ নিরাপত্তার জন্য মূল server দুই কপি থাকে, side A আর side B।
 
-   - **Diagnostic tool**: finds the cause of a fault (e.g. `ping`, `traceroute`, hardware self-tests like POST).
-   - **Recovery tool**: brings back lost data or a crashed system (e.g. backup restore, System Restore).
-   - **Synchronisation**: keeping two clocks, copies of data or devices in step.
-   - Cisco ICM test utilities named in its documentation include `rttest` (router), `opctest` (peripheral gateway) and `ctitest` (CTI server).
+   - ধাপ ১: দুই side-কে সবসময় একই অবস্থায় থাকতে হয়, অর্থাৎ sync-এ।
+   - ধাপ ২: নামটি ভাঙুন: TEST + SYNC = sync ঠিক আছে কি না তার পরীক্ষা।
+   - ধাপ ৩: সমস্যা আছে কি না ধরা মানেই diagnosis। তাই উত্তর (b)।
+
+   **সতর্কতা:** Cisco-র একটি উপস্থাপনায় TESTSYNC নামটি ICM-এর একটি process হিসেবে আছে, কিন্তু কাজের ব্যাখ্যা নেই। তাই উত্তরটি পরীক্ষার key ও নামের অর্থ থেকে বোঝানো হলো, সরাসরি official সংজ্ঞা থেকে নয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) A testing tool: নামে TEST থাকায় টানে। সাধারণত testing tool বলতে software-এর ভুল খোঁজার tool বোঝায়। এখানে দেখা হচ্ছে চলন্ত system-এর অবস্থা।
+   - (c) A tracking tool: সময়ের সঙ্গে কোনো কিছুর খোঁজ রাখে, যেমন parcel tracking।
+   - (d) A recovery tool: হারানো data ফিরিয়ে আনে। TEST SYNC কিছু ফেরায় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Diagnostic tool-এর পরিচিত উদাহরণ: `ping` (অন্য যন্ত্রে পৌঁছানো যায় কি না), `traceroute` (পথে কোথায় আটকায়), POST (computer চালুর সময় hardware পরীক্ষা)।
+   - Cisco ICM-এর documentation-এ থাকা দুটি tool: `rttest` (router-এর অবস্থা), `opctest` (peripheral gateway)।
+   - Diagnostic **ধরে**, recovery **ফেরায়**, tracking **খোঁজ রাখে**।
 
    </blockquote>
    </details>
@@ -7135,26 +9594,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a. Cisco Intelligent Contact Management.** ICM is Cisco's contact-centre software that decides where each customer call or contact should go.
+   **সঠিক উত্তর: (a) Cisco Intelligent Contact Management।** কোন গ্রাহকের call কোন agent-এর কাছে যাবে, তা বুদ্ধি খাটিয়ে ঠিক করে Cisco-র এই software।
 
-   A *contact centre* (call centre) is a place where many agents answer customer calls, chats and emails. Cisco ICM watches all agents across one or many sites. When a customer calls, ICM runs a *routing script* (a set of business rules made by the company) and sends the call to the best available agent, for example the one with the right skill or the shortest queue. It can even route a call inside the phone carrier's network before the call reaches the company. ICM also gives real-time and historical reports. Its newer form is called **Cisco Unified ICM Enterprise**, and it is the core of **Unified Contact Center Enterprise (UCCE)**.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   - **Cisco** = network যন্ত্র ও software-এর বড় আমেরিকান কোম্পানি।
+   - **Contact center** (call center) = যেখানে অনেক কর্মী গ্রাহকের call, chat ও email-এর উত্তর দেন।
+   - **Agent** = সেই কর্মী।
+   - **Contact** = গ্রাহকের প্রতিটি যোগাযোগ, শুধু phone নয়।
 
-   - **Cisco intellectual connection management** is not a real product name.
-   - **Cisco isolated contact management** is wrong; ICM connects sites together, it does not isolate them.
-   - **Cisco recovery management** does not even match the letters I-C-M.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   ধরুন একটি bank-এর call center আছে ঢাকা আর চট্টগ্রামে। একজন গ্রাহক credit card নিয়ে call করলেন।
 
-   | Term | Full form |
-   |---|---|
-   | ICM | Intelligent Contact Management |
-   | UCCE | Unified Contact Center Enterprise |
-   | IPCC | IP Contact Center (older Cisco name) |
-   | ACD | Automatic Call Distributor: sends calls to agents |
-   | IVR | Interactive Voice Response: "press 1 for..." menus |
-   | CTI | Computer Telephony Integration: links phones with computers |
+   - ধাপ ১: ICM দেখে, কোন শহরে কোন agent এখন ফাঁকা আছেন।
+   - ধাপ ২: দেখে, credit card-এর কাজ কে জানেন।
+   - ধাপ ৩: কোম্পানির লেখা নিয়ম (**routing script**) মেনে call-টি সেই agent-কে দেয়।
+
+   বুদ্ধি করে বেছে দেওয়া = **Intelligent**, গ্রাহকের যোগাযোগ = **Contact**, সামলানো = **Management**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) intellectual connection management: Intellectual মানে বুদ্ধিজীবী ধরনের, আর C মানে Contact, connection নয়।
+   - (c) isolated contact management: Isolated মানে আলাদা করা। ICM উল্টো একাধিক জায়গার center-কে একসঙ্গে চালায়।
+   - (d) recovery management: I আর C-র কোনো শব্দই নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | সংক্ষেপ | পূর্ণরূপ | কাজ |
+   |---|---|---|
+   | ICM | Intelligent Contact Management | call কোথায় যাবে ঠিক করা |
+   | IVR | Interactive Voice Response | "বাংলার জন্য 1 চাপুন" |
+   | CTI | Computer Telephony Integration | phone ও computer জোড়া দেওয়া |
+   | ACD | Automatic Call Distributor | call ভাগ করে দেওয়া |
+
+   - নতুন নাম: Cisco **Unified** Intelligent Contact Management Enterprise।
 
    </blockquote>
    </details>
@@ -7171,22 +9645,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a. Virtual routing and forwarding.** VRF is a technology that lets one physical router keep **several separate routing tables** at the same time, as if it were many small virtual routers.
+   **সঠিক উত্তর: (a) Virtual routing and forwarding।** VRF একটি router-কে এমনভাবে ভাগ করে, যেন ভেতরে কয়েকটি আলাদা router আছে।
 
-   A *routing table* is the list a router uses to decide where to send each packet. With VRF, each customer or department gets its own table. Traffic in one VRF is never forwarded into another VRF, so the groups stay isolated. Because of this, two customers can even use the **same IP addresses** (overlapping address spaces) on one router without any clash. Internet service providers use VRF to build separate VPNs for many customers, so it is also called **VPN Routing and Forwarding**. A "VRF-aware" firewall, like Cisco IOS Firewall, can apply different security rules to each VRF.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   - **Router:** যে যন্ত্র এক network থেকে অন্য network-এ packet (data-র ছোট টুকরা) পাঠায়।
+   - **Routing table:** router-এর পথের তালিকা: "এই ঠিকানায় যেতে হলে ওই দিকে যাও"।
+   - **Forwarding:** তালিকা দেখে packet-কে সেই দিকে পাঠিয়ে দেওয়া।
+   - **Virtual:** বাস্তবে আলাদা যন্ত্র নয়, কিন্তু কাজ করে আলাদার মতো।
 
-   - **Visual route and forward** is wrong; routers have nothing "visual" about them. The V means *virtual*.
-   - **Virtual route and field** is wrong; "field" is not part of the term. The F means *forwarding*.
-   - **Visual field** does not match the three letters V-R-F.
+   সাধারণ router-এ routing table একটি। VRF থাকলে **একই router-এ একাধিক** routing table থাকে।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - VRF works at **Layer 3** (Network layer) of the OSI model.
-   - **VRF-Lite**: the simple form of VRF, used without MPLS.
-   - VRF is the Layer 3 version of separation; **VLAN** does a similar job at Layer 2.
-   - **MPLS** (Multiprotocol Label Switching) VPNs use VRFs on the provider-edge routers.
+   ![একটি router-এর ভেতরে দুটি আলাদা routing table, VRF A ও VRF B; দুই গ্রাহকেরই network 10.0.0.0/24 কিন্তু মেশে না](images/computer-fundamental-vrf-two-tables-0207.svg)
+   *দুই গ্রাহকের address একই, তবু সমস্যা নেই, কারণ table আলাদা।*
+
+   - ধাপ ১: একটি internet কোম্পানির দুই গ্রাহক, দুজনেই ভেতরে 10.0.0.0/24 ব্যবহার করে।
+   - ধাপ ২: একটি মাত্র table হলে router বুঝত না packet কার কাছে যাবে।
+   - ধাপ ৩: VRF দুজনকে দুটি table দেয়। A-র packet শুধু A-র table দেখে, B-রটি B-র।
+
+   "Firewall VRF aware" মানে firewall-ও এই ভাগগুলো চেনে এবং প্রতিটি VRF-এ আলাদা নিরাপত্তা নিয়ম চালাতে পারে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Visual route and forward: V মানে Virtual। Visual মানে চোখে দেখার বিষয়।
+   - (c) Virtual route and field: শুরু ঠিক, কিন্তু F মানে **forwarding**।
+   - (d) Visual field: R-এর কোনো শব্দই নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - VRF কাজ করে **Layer 3**-এ। Layer 2-তে একই রকম ভাগ করে **VLAN**।
+   - VRF-এ **একই বা overlapping IP address** নিরাপদে ব্যবহার করা যায়।
+   - **VRF-Lite:** MPLS ছাড়া VRF।
+   - VRF-এর বড় ব্যবহার MPLS VPN-এ, তাই একে VPN Routing and Forwarding-ও বলা হয়।
 
    </blockquote>
    </details>
@@ -7203,29 +9695,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b. Dual Inline Package.** DIP (also written *dual in-line package*) is a common chip package: a rectangular plastic or ceramic body with **two parallel rows of pins**, one row on each long side.
+   **সঠিক উত্তর: (b) Dual Inline Package।** যে chip-এর দুই পাশে দুই সারি pin থাকে, তার খোলসের নাম DIP।
 
-   A *package* is the outer case that holds and protects a tiny silicon chip (an integrated circuit, IC) and gives it pins to connect to the circuit board. In a DIP, the pins go **through holes** in the board and are soldered underneath, or they plug into a socket. This makes DIP chips easy to handle and replace by hand. The DIP was developed at Fairchild in 1964. Older RAM chips, BIOS chips and simple logic ICs (like the 7400 series) used DIP. Today most chips use smaller *surface-mount* packages instead.
+   **আগে বেসিকটা বুঝি**
 
-   ![Several black DIP integrated circuit chips, each with two parallel rows of metal pins along its long sides](images/computer-fundamental-integrated-circuit.webp)
-   *Figure: Integrated circuits in dual inline packages. Source: GeeksforGeeks.*
+   - **IC** (integrated circuit) বা chip: এক টুকরা silicon-এর উপর বানানো অসংখ্য ছোট circuit। টুকরাটি খুব ছোট ও নাজুক।
+   - **Package:** সেই silicon-কে ঢেকে রাখা plastic বা ceramic-এর খোলস। এর গায়ে থাকে **pin**, যা দিয়ে chip-টি board-এ লাগে।
 
-   Why the other options are wrong:
+   Package না থাকলে এত ছোট জিনিসে তার লাগানোই যেত না।
 
-   - **Developer Induction Printer** is a made-up phrase.
-   - **Durable Iclonic Plastic** is not a real term.
-   - **Dual Independent** is incomplete; the "P" (package) is missing.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   ![কয়েকটি কালো DIP chip, প্রতিটির লম্বা দুই পাশে সমান্তরাল দুই সারি ধাতব pin](images/computer-fundamental-integrated-circuit.webp)
+   *প্রতিটি chip-এর দুই পাশের pin-এর সারি দেখুন। ছবি: GeeksforGeeks।*
 
-   | Term | Full form | Note |
+   - ধাপ ১: **Dual** = দুই। ছবিতে pin-এর সারি দুটি।
+   - ধাপ ২: **Inline** = সোজা লাইনে সাজানো।
+   - ধাপ ৩: **Package** = chip-এর খোলস।
+
+   Pin-গুলো board-এর ছিদ্রে ঢুকিয়ে নিচ থেকে ঝালাই করা হয়। একে বলে **through-hole** পদ্ধতি। Socket-এ বসালে হাত দিয়ে খুলে বদলানোও যায়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Developer Induction Printer: বানানো নাম, printer-এর সঙ্গে DIP-এর সম্পর্ক নেই।
+   - (c) Durable Iclonic Plastic: অর্থহীন। "Iclonic" কোনো শব্দই নয়।
+   - (d) Dual Independent: P-এর শব্দটি নেই, তাই অসম্পূর্ণ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | সংক্ষেপ | পূর্ণরূপ | কী |
    |---|---|---|
-   | DIP | Dual Inline Package | two rows of through-hole pins |
-   | SIP | Single Inline Package | one row of pins |
-   | DIMM | Dual Inline Memory Module | RAM stick with separate contacts on both sides |
-   | SIMM | Single Inline Memory Module | older RAM stick |
-   | SMD | Surface-Mount Device | soldered on top of the board, no holes |
-   | DIP switch | - | small switches in a DIP-shaped body, used for settings |
+   | DIP | Dual Inline Package | দুই সারি pin-এর chip |
+   | SIP | Single Inline Package | এক সারি pin |
+   | SIMM | Single Inline Memory Module | পুরোনো RAM, 32-bit পথ |
+   | DIMM | Dual Inline Memory Module | এখনকার RAM, 64-bit পথ |
+
+   - DIP তৈরি হয় Fairchild-এ, 1964 সালে। পাশাপাশি দুই pin-এর দূরত্ব 0.1 inch।
+   - এখন বেশির ভাগ chip **surface-mount**: ছিদ্র লাগে না, board-এর উপরেই বসে।
 
    </blockquote>
    </details>
@@ -7242,34 +9748,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) User Experience.** UX stands for User Experience: the whole experience a person has while using a product, website, app or service.
+   **সঠিক উত্তর: (C) User Experience।** কোনো product ব্যবহারের শুরু থেকে শেষ পর্যন্ত একজন মানুষের অভিজ্ঞতাই UX।
 
-   **What is UX?**
+   **আগে বেসিকটা বুঝি**
 
-   *User Experience* covers everything a user feels and meets while using a product: is it easy to learn, fast, useful, clear and pleasant? Example: in a mobile banking app, if login is quick, menus are easy to find, a transfer needs only a few steps and error messages are clear, the app has good UX.
+   - **U** = User, ব্যবহারকারী।
+   - **X** = e**X**perience, অভিজ্ঞতা। E-এর বদলে জোরালো শোনায় এমন অক্ষর X নেওয়া হয়েছে।
 
-   The term was made popular by **Don Norman** at Apple in the 1990s. He said "usability" and "human interface" were too narrow, so he used a wider word for the whole experience.
+   UX-এর পাশে আরেকটি শব্দ প্রায়ই আসে: **UI** (User Interface)। UI হলো পর্দায় যা দেখেন ও চাপেন: button, রং, লেখা।
 
-   **UX vs UI**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Term | Full form | Focus |
-   |---|---|---|
-   | UX | User Experience | How the whole journey feels (ease, speed, satisfaction) |
-   | UI | User Interface | What the user sees and touches (buttons, colors, layout) |
-   | GUI | Graphical User Interface | Windows, icons, menus, pointer |
-   | CLI | Command Line Interface | Typed text commands |
+   ট্রেনের ticket কাটার একটি website ধরি। দুটির পার্থক্য দেখুন:
 
-   A beautiful UI can still give a bad UX if the steps are confusing.
+   | প্রশ্ন | কোনটির বিষয় |
+   |---|---|
+   | Button-এর রং কী? লেখা কত বড়? | UI |
+   | Ticket কাটতে কয় ধাপ লাগল? | UX |
+   | টাকা কেটে ticket না এলে সাহায্য পেলেন? | UX |
+   | আবার ব্যবহার করতে ইচ্ছা হয়? | UX |
 
-   **Why the other options are wrong**
+   UX পুরো যাত্রার অনুভূতি। তাই এর পূর্ণরূপ User **Experience**।
 
-   - **A) User Extension**, **B) Universal Experience** and **D) User Execution** are not real expansions of UX. They only look similar because they share the letters U and X.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
+   - (A) User Extension: Extension মানে বাড়তি অংশ। এতেও "Ex" আছে বলে ধোঁকা দেয়।
+   - (B) Universal Experience: X ঠিক, কিন্তু U মানে User।
+   - (D) User Execution: Execution মানে চালানো বা সম্পাদন।
 
-   - UX = User Experience; UI = User Interface.
-   - A UX designer studies users (research, personas, wireframes, prototypes, usability tests).
-   - Usability is one part of UX, not all of it.
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - UI হলো UX-এর একটি অংশ। UI সুন্দর হলেও UX খারাপ হতে পারে।
+   - **Usability** (কত সহজে ব্যবহার করা যায়) UX-এর একটি দিক, পুরোটা নয়।
+   - UX designer-এর কাজ: user research, **wireframe** (পর্দার খসড়া নকশা), **prototype** (নমুনা), usability test।
+   - শব্দটি জনপ্রিয় করেন **Don Norman**, 1990-এর দশকে Apple-এ কাজ করার সময়।
 
    </blockquote>
    </details>
@@ -7286,35 +9798,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) National Payment Switch Bangladesh.** NPSB is the national interbank switch of Bangladesh, owned and run by **Bangladesh Bank** (the central bank) and set up in **2012**.
+   **সঠিক উত্তর: (B) National Payment Switch Bangladesh।** বাংলাদেশের সব bank-কে লেনদেনের জন্য এক জায়গায় জোড়া দেয় NPSB।
 
-   **What is NPSB?**
+   **আগে বেসিকটা বুঝি**
 
-   A *payment switch* is a central computer system that passes transaction messages between banks. Before NPSB, a customer of Bank A could not easily use Bank B's ATM unless the two banks had a private deal. NPSB connects all member banks to **one national hub**, so:
+   **Switch** মানে এখানে বাতির switch নয়। এটি এমন কেন্দ্রীয় computer system, যা এক bank-এর অনুরোধ ঠিক অন্য bank-টিতে পৌঁছে দেয়। পুরোনো telephone exchange-এর মতো: সবাই exchange-এ যুক্ত, তাই যে কেউ যে কাউকে call করতে পারে।
 
-   - a card of one bank works at another bank's **ATM** (ATM sharing),
-   - it works at another bank's **POS** machine in shops,
-   - a customer can send money from one bank account to another bank instantly, 24/7, through internet or app banking (**IBFT** – Interbank Fund Transfer),
-   - **Bangla QR** payments and **TakaPay** (the national debit card, 2024) are also routed through NPSB.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Taking part in NPSB is compulsory for banks for interbank ATM, POS and internet transactions.
+   ![মাঝখানে NPSB, চারপাশে চারটি bank, প্রতিটি শুধু NPSB-র সঙ্গে যুক্ত](images/computer-fundamental-npsb-hub-0210.svg)
+   *প্রতিটি bank শুধু একটি লাইনে যুক্ত, তবু সবাই সবার সঙ্গে লেনদেন করতে পারে।*
 
-   **Why the other options are wrong**
+   আপনার card A bank-এর, কিন্তু সামনে আছে B bank-এর ATM:
 
-   - **A) National Payment System of Banks** – sounds close, but the "S" stands for *Switch*, and the "B" for *Bangladesh*.
-   - **C) National Processing Service Bureau** – not a real Bangladeshi banking system.
-   - **D) Network Payment and Settlement Board** – also not a real system; NPSB is a switch, not a board.
+   - ধাপ ১: B-র ATM আপনার অনুরোধ পাঠায় NPSB-তে।
+   - ধাপ ২: NPSB সেটি পাঠায় A bank-এ। A দেখে balance আছে কি না।
+   - ধাপ ৩: A "হ্যাঁ" বললে উত্তর NPSB হয়ে B-তে ফেরে, আর টাকা বের হয়।
 
-   **Remember for the exam: Bangladesh Bank's payment systems**
+   সারা দেশের জন্য = **National**, লেনদেন = **Payment**, পথ জুড়ে দেওয়া = **Switch**, দেশ = **Bangladesh**।
 
-   | Short form | Full form | Used for |
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) National Payment **System of Banks**: খুব কাছাকাছি, এটাই ফাঁদ। S = Switch, B = Bangladesh।
+   - (C) National Processing Service Bureau: P মানে Payment।
+   - (D) Network Payment and Settlement Board: N মানে National। NPSB কোনো board বা কমিটি নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | সংক্ষেপ | কাজ | শুরু |
    |---|---|---|
-   | NPSB | National Payment Switch Bangladesh (2012) | Interbank ATM, POS, internet fund transfer, QR |
-   | BACPS | Bangladesh Automated Cheque Processing System (2010) | Cheque clearing |
-   | BEFTN | Bangladesh Electronic Funds Transfer Network (2011) | Bulk credit/debit transfers (salary, bills) |
-   | BD-RTGS | Real Time Gross Settlement (Oct 2015) | High-value, urgent payments, settled one by one in real time |
-   | BACH | Bangladesh Automated Clearing House | The umbrella of BACPS + BEFTN |
-   | MFS | Mobile Financial Services | bKash, Nagad, Rocket |
+   | NPSB | ATM, POS, internet banking, এক bank থেকে অন্য bank-এ | 27 December 2012 |
+   | BACPS | চেক clearing | October 2010 |
+   | BEFTN | অনেক লেনদেন একসঙ্গে, batch-এ | February 2011 |
+   | BD-RTGS | বড় অঙ্ক, সঙ্গে সঙ্গে | 29 October 2015 |
+
+   - NPSB চালায় **Bangladesh Bank**।
+   - দেশের নিজস্ব debit card **TakaPay** (1 November 2023) NPSB দিয়েই চলে।
 
    </blockquote>
    </details>
@@ -7333,29 +9852,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: খ) Ctrl+Shift+N.** In Windows, pressing `Ctrl+Shift+N` on the desktop or inside File Explorer creates a new folder at once, ready for you to type its name.
+   **সঠিক উত্তর: (খ) Ctrl+Shift+N।** Desktop বা File Explorer-এ এই তিনটি key একসঙ্গে চাপলেই নতুন folder তৈরি হয়।
 
-   Microsoft's own keyboard-shortcut list gives this shortcut for "create a new folder". It saves you from right-clicking and choosing *New > Folder*. Note that the same keys do a different job inside a web browser: in Chrome and Edge, `Ctrl+Shift+N` opens a new *incognito/InPrivate* window.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   - **Shortcut key:** mouse-এ কয়েকবার click না করে কয়েকটি key একসঙ্গে চেপে কাজ সারা।
+   - **Folder:** file গুছিয়ে রাখার খাম।
+   - **File Explorer:** Windows-এর যে window-তে file ও folder দেখা যায়।
 
-   - **Ctrl+N** opens a *new window* in File Explorer, or a new document in programs such as Word.
-   - **Alt+N** has no standard folder action in Windows; in Office programs it only opens a ribbon menu.
-   - **Ctrl+Alt+N** is not a Windows shortcut for a new folder.
+   Mouse দিয়ে folder বানাতে লাগে: right-click, তারপর New, তারপর Folder। Shortcut-এ এক চাপেই হয়।
 
-   **Remember for the exam**
+   **মনে রাখার সহজ উপায়**
 
-   | Shortcut | Action in Windows |
+   N মানে **N**ew। Windows-এ N দিয়ে দুটি "নতুন" কাজ আছে:
+
+   - `Ctrl+N` = নতুন **window**। এটি বেশি চলে, তাই ছোট shortcut।
+   - `Ctrl+Shift+N` = নতুন **folder**। একটি key বাড়তি।
+
+   করে দেখুন: desktop-এ গিয়ে `Ctrl+Shift+N` চাপুন। "New folder" আসবে, নাম লেখার জন্য তৈরি অবস্থায়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) Ctrl+N File Explorer-এ নতুন window খোলে, Word-এ নতুন document। সবচেয়ে বেশি ভুল হয় এখানেই।
+   - (গ) Alt+N Microsoft-এর Windows shortcut-এর তালিকায় folder বানানোর জন্য নেই।
+   - (ঘ) Ctrl+Alt+N দিয়েও নতুন folder হয় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Shortcut | কাজ |
    |---|---|
-   | Ctrl+Shift+N | New folder |
-   | F2 | Rename the selected file/folder |
-   | Ctrl+N | New window (File Explorer) |
-   | Win+E | Open File Explorer |
-   | Win+D | Show/hide desktop |
-   | Win+L | Lock the PC |
-   | Shift+Delete | Delete permanently (skip Recycle Bin) |
-   | Alt+F4 | Close the active window/app |
-   | Ctrl+Shift+Esc | Open Task Manager |
+   | Ctrl+Shift+N | নতুন folder |
+   | F2 | নাম বদলানো (rename) |
+   | Shift+Delete | Recycle Bin-এ না পাঠিয়ে স্থায়ীভাবে মোছা |
+   | Win+E | File Explorer খোলা |
+   | F5 | Refresh |
+   | Alt+F4 | চলতি window বন্ধ |
+
+   - Chrome browser-এ একই `Ctrl+Shift+N` খোলে **Incognito window**। প্রশ্নে "Windows" না "browser" লেখা, দেখে নিন।
 
    </blockquote>
    </details>
@@ -7411,31 +9944,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) Ctrl + W.** In Chrome, Edge and Firefox, `Ctrl+W` closes the tab you are looking at. (On a Mac it is `Cmd+W`.)
+   **সঠিক উত্তর: (b) Ctrl + W।** Chrome, Edge ও Firefox-এ এটি চাপলে যে tab দেখছেন, শুধু সেটি বন্ধ হয়।
 
-   A *tab* is one page inside a browser window. Google's official Chrome shortcut list gives `Ctrl+W` (or `Ctrl+F4`) for "close the current tab". If you close a tab by mistake, `Ctrl+Shift+T` brings it back.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   - **Window:** browser-এর পুরো জানালাটি।
+   - **Tab:** সেই জানালার ভেতরে একেকটি খোলা page। একটি window-তে অনেক tab থাকতে পারে।
 
-   - **Ctrl + T** opens a *new* tab, the opposite action.
-   - **Ctrl + N** opens a *new window*.
-   - **Ctrl + Q** does not close a tab. In some programs it quits the whole application, which closes every tab at once; in Chrome on Windows it is not used for this.
+   খাতার সঙ্গে মেলান: window হলো খাতা, tab হলো তার পাতা। প্রশ্নে চাওয়া হয়েছে পাতা বন্ধ করা, পুরো খাতা নয়।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Shortcut | Browser action |
+   ধরুন Chrome-এ তিনটি tab খোলা: Gmail, YouTube, Facebook। আপনি YouTube দেখছেন।
+
+   - ধাপ ১: `Ctrl + W` চাপলে YouTube বন্ধ হয়, বাকি দুটি থাকে।
+   - ধাপ ২: ভুল করে বন্ধ করে ফেললে `Ctrl + Shift + T` চাপুন, YouTube ফিরে আসবে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Ctrl + T: নতুন **T**ab খোলে, ঠিক উল্টো কাজ। প্রশ্নে "tab" দেখে T বেছে নেওয়াই সাধারণ ভুল।
+   - (c) Ctrl + N: **N**ew window খোলে।
+   - (d) Ctrl + Q: অনেক program-এ এটি Quit, মানে পুরো program বন্ধ। Tab বন্ধের shortcut এটি নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Shortcut (Windows) | Browser-এ কাজ |
    |---|---|
-   | Ctrl+T | New tab |
-   | Ctrl+W / Ctrl+F4 | Close current tab |
-   | Ctrl+Shift+T | Reopen last closed tab |
-   | Ctrl+N | New window |
-   | Ctrl+Shift+N | New incognito window (Chrome) |
-   | Ctrl+Shift+W | Close the whole window |
-   | Ctrl+Tab | Go to next tab |
-   | Ctrl+D | Bookmark the page |
-   | Ctrl+H | History |
-   | Ctrl+J | Downloads |
-   | F5 / Ctrl+R | Reload page |
+   | Ctrl+T | নতুন tab |
+   | Ctrl+W বা Ctrl+F4 | চলতি tab বন্ধ |
+   | Ctrl+Shift+T | বন্ধ করা tab ফেরানো |
+   | Ctrl+Tab | পরের tab-এ যাওয়া |
+   | Ctrl+N | নতুন window |
+   | Ctrl+Shift+N | Incognito window (Chrome) |
+   | Ctrl+Shift+W বা Alt+F4 | পুরো window বন্ধ |
+   | Ctrl+H / Ctrl+J | History / Downloads |
+
+   - Mac-এ Ctrl-এর জায়গায় Cmd: `Cmd + W`।
 
    </blockquote>
    </details>
@@ -7452,30 +9996,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Help.** Pressing **F1** opens the Help screen or help pane in almost every Windows program.
+   **সঠিক উত্তর: (C) Help।** প্রায় সব program-এই F1 চাপলে সাহায্যের পাতা খোলে।
 
-   The keys F1 to F12 on top of the keyboard are called *function keys*. Their jobs change from program to program, but F1 is the one that almost all software agrees on: it shows help for the program or for the feature you are using. `Win+F1` opens Windows' own help.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   Keyboard-এর একদম উপরে F1 থেকে F12 পর্যন্ত 12টি key আছে। এদের নাম **function key**। এগুলো অক্ষর লেখে না, একেকটি কাজ (function) করে।
 
-   - **Windows shut down** is done from the Start menu or with `Alt+F4` on the desktop, not with F1.
-   - **File open** is `Ctrl+O`.
-   - **Save** is `Ctrl+S` (and F12 opens *Save As* in MS Word).
+   কোন key কী করবে, তা ঠিক করে প্রতিটি program। তাই F5 browser-এ page refresh করে, আবার PowerPoint-এ slide show শুরু করে। কিন্তু F1-এর বেলায় প্রায় সবাই একই নিয়ম মানে।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Key | Common use |
+   - ধাপ ১: প্রশ্নে "all types of application", মানে এমন key যার কাজ সবখানে এক।
+   - ধাপ ২: Word-এ F1 চাপলে Help pane খোলে। Chrome-এ চাপলে Chrome Help Center খোলে।
+   - ধাপ ৩: দুই আলাদা program, কাজ একই: **Help**।
+
+   মনে রাখুন: বিপদে পড়লে সবার **আগে** সাহায্য চাই, তাই **1** নম্বর key-তেই Help।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Windows shut down: desktop-এ `Alt+F4` চাপলে shut down-এর box আসে, F1-এ নয়।
+   - (B) File open: `Ctrl+O`।
+   - (D) Save: `Ctrl+S`।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Key | সাধারণ কাজ |
    |---|---|
    | F1 | Help |
-   | F2 | Rename selected file/folder |
-   | F3 | Search / Find next |
-   | F4 | Alt+F4 closes the window; address bar in File Explorer |
-   | F5 | Refresh / reload; start slide show in PowerPoint |
-   | F7 | Spelling & grammar check in Word |
-   | F8 | Safe-mode menu at boot (older Windows); extend selection in Word |
-   | F10 | Activates the menu bar |
-   | F11 | Full-screen mode in browsers |
-   | F12 | Save As in Word; developer tools in browsers |
+   | F2 | File বা folder-এর নাম বদলানো |
+   | F5 | Refresh; PowerPoint-এ slide show; Word-এ Go To |
+   | F7 | Word-এ বানান পরীক্ষা |
+   | F11 | Browser-এ full screen |
+   | F12 | Word-এ Save As |
+
+   - `Alt+F4` = চলতি window বন্ধ।
 
    </blockquote>
    </details>
@@ -7487,23 +10041,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: The Del (Delete) key removes the one character just to the right of the cursor.** If some text or a file is selected, Del removes the whole selection instead.
+   **সঠিক উত্তর: কার্সরের পরের শব্দ মুছে যায়।** ছাপা উত্তরের দিকটা ঠিক (cursor-এর **পরের** অংশ), তবে আসলে একবার চাপলে পুরো শব্দ নয়, মুছে যায় **একটি character**।
 
-   The *cursor* (insertion point) is the blinking line that shows where typing will go. Del is often called **forward delete**, because it deletes *forward*, toward the right, while the cursor stays in the same place. The Backspace key does the opposite: it deletes the character on the **left** of the cursor and moves the cursor back by one place.
+   **আগে বেসিকটা বুঝি**
 
-   Note: the printed answer in this entry says "the next word" (কার্সরের পরের শব্দ) is deleted. That is not right. One press of Del removes only **one character**. To delete a whole word to the right, use `Ctrl+Delete`.
+   - **Cursor:** লেখার মাঝে মিটমিট করা খাড়া দাগ। পরের অক্ষরটি কোথায় বসবে, তা দেখায়।
+   - **Character:** একটি অক্ষর, সংখ্যা, চিহ্ন বা ফাঁকা জায়গা।
+   - **শব্দ (word):** কয়েকটি character মিলে তৈরি।
 
-   **Remember for the exam**
+   মোছার key দুটি, আর দুটি দুই দিকে কাজ করে: **Backspace** পেছনে (বামে), **Delete** সামনে (ডানে)।
 
-   | Key / shortcut | What it deletes |
-   |---|---|
-   | Delete (Del) | one character to the right of the cursor |
-   | Backspace | one character to the left of the cursor |
-   | Ctrl+Delete | the whole word to the right |
-   | Ctrl+Backspace | the whole word to the left |
-   | Del on a selected file | sends it to the Recycle Bin |
-   | Shift+Del on a selected file | deletes it permanently |
-   | Insert | switches between insert mode and overtype mode |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ধরুন লেখা আছে `COMPUTER`, আর cursor আছে P-এর ঠিক আগে: `COM|PUTER`
+
+   | চাপলেন | ফল | কী মুছল |
+   |---|---|---|
+   | Del | `COM|UTER` | ডানের P |
+   | Backspace | `CO|PUTER` | বামের M |
+   | Ctrl+Delete | `COM|` | ডানের বাকি পুরো অংশ |
+
+   প্রথম সারিতে দেখুন, Del চেপে শুধু একটি অক্ষর গেল, cursor নিজের জায়গায় রইল। পুরো শব্দ মুছতে লাগে `Ctrl+Delete`। তাই লিখিত উত্তরে "cursor-এর ডান পাশের একটি character মুছে যায়" লেখাই নিরাপদ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Delete = ডানের একটি character। Backspace = বামের একটি character।
+   - Ctrl+Delete = ডানের একটি শব্দ। Ctrl+Backspace = বামের একটি শব্দ।
+   - লেখা select করা থাকলে দুটি key-ই পুরো selection মুছে দেয়।
+   - File select করে Delete চাপলে তা যায় **Recycle Bin**-এ। `Shift+Delete` চাপলে স্থায়ীভাবে মোছে।
 
    </blockquote>
    </details>
@@ -7520,33 +10085,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b. A sentence.** In MS Word, pressing **F8** three times selects the sentence the cursor is in.
+   **সঠিক উত্তর: (b) A sentence।** MS Word-এ F8 পরপর তিনবার চাপলে cursor যে বাক্যে আছে, পুরো বাক্যটি select হয়।
 
-   F8 turns on **Extend mode** (extend selection mode). Each extra press makes the selection bigger by one step:
+   **আগে বেসিকটা বুঝি**
 
-   | F8 presses | What gets selected |
-   |---|---|
-   | 1 time | Extend mode turns on (nothing selected yet) |
-   | 2 times | the current word |
-   | 3 times | the current sentence |
-   | 4 times | the current paragraph |
-   | 5 times | the whole document |
+   - **Select** মানে লেখার একটি অংশ বেছে নেওয়া, যাতে সেটি copy, মোছা বা bold করা যায়।
+   - Word-এ **F8** চালু করে **Extend mode**। এর পর যতবার F8 চাপবেন, selection এক ধাপ করে বড় হবে।
 
-   So the third press gives a sentence. Microsoft describes F8 as expanding the selection step by step to the word, sentence, paragraph, section and document.
+   প্রশ্নে program-এর নাম নেই, কিন্তু F8-এর এই কাজ **MS Word**-এর।
 
-   Why the other options are wrong:
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **A paragraph** needs four presses.
-   - **Entire document** needs five presses (or simply `Ctrl+A`).
-   - **A word** needs two presses, because the first press only turns Extend mode on.
+   ![একটির ভেতরে আরেকটি বাক্স: 2 বার চাপলে word, 3 বার sentence, 4 বার paragraph, 5 বার পুরো document](images/computer-fundamental-f8-extend-selection-0216.svg)
+   *ভেতর থেকে বাইরে যান। সবুজ বাক্সটি তিনবার চাপার ফল।*
 
-   **Remember for the exam**
+   - ধাপ ১: প্রথমবার: Extend mode চালু হয়, এখনও কিছু select হয়নি।
+   - ধাপ ২: দ্বিতীয়বার: cursor-এর **word**।
+   - ধাপ ৩: তৃতীয়বার: পুরো **sentence**।
 
-   - `Shift+F8` shrinks the selection one step at a time.
-   - `Esc` turns Extend mode off (the selection stays).
-   - In Extend mode, arrow keys extend the selection without holding Shift.
-   - Mouse shortcuts: double-click = word, triple-click = paragraph, `Ctrl`+click = sentence.
-   - `Ctrl+A` selects the whole document.
+   প্রথম চাপে কিছু select হয় না, এটি ভুলে গেলে গোনা এক ঘর এগিয়ে যায়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) A paragraph: চারবার চাপতে হয়।
+   - (c) Entire document: পাঁচবার চাপতে হয়। সহজ উপায় `Ctrl+A`।
+   - (d) A word: দুবার চাপলেই হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ক্রম: চালু, **word, sentence, paragraph, document** = 1, 2, 3, 4, 5 বার।
+   - `Shift+F8` selection এক ধাপ ছোট করে।
+   - `Esc` চাপলে Extend mode বন্ধ হয়।
+   - Document-এ section থাকলে paragraph-এর পর section-ও একটি ধাপ হয়।
+   - Mouse-এ: double-click = word, triple-click = paragraph।
 
    </blockquote>
    </details>
@@ -7563,28 +10134,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Help.** In most programs, such as Windows tools, MS Office and web browsers, pressing **F1** opens the Help screen.
+   **সঠিক উত্তর: (c) Help।** বেশির ভাগ software-এ F1 হলো সাহায্য চাওয়ার key।
 
-   F1 is the first of the *function keys* (F1 to F12). Each program can give these keys its own meaning, but F1 for **Help** is the one rule almost every program follows. In MS Excel, for example, F1 opens the help pane, and `Win+F1` opens Windows' own help.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   F1 থেকে F12 হলো **function key**। সাধারণ key চাপলে অক্ষর ওঠে, function key চাপলে একটি কাজ হয়। "F1 stands for" বলতে এখানে পূর্ণরূপ নয়, জানতে চাওয়া হয়েছে F1 **কোন কাজ করে**।
 
-   - **Save** and **Saves** are done with `Ctrl+S`; in Word, F12 opens *Save As*.
-   - **Cut-Paste** uses `Ctrl+X` (cut) and `Ctrl+V` (paste); `Ctrl+C` copies.
+   **Help** হলো software-এর ভেতরে থাকা নির্দেশিকা। কোনো কিছু কীভাবে করবেন না বুঝলে সেখানে খুঁজে নেওয়া যায়।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Key | Common use |
+   - ধাপ ১: Excel-এ কাজ করছেন, একটি formula মনে পড়ছে না।
+   - ধাপ ২: F1 চাপুন। পাশে Help-এর ঘর খুলবে।
+   - ধাপ ৩: Word, PowerPoint বা browser-এও একই ঘটনা। তাই "most applications"-এ F1 = **Help**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Save ও (b) Saves: একই কাজ দুবার লেখা। Save-এর shortcut `Ctrl+S`। Word-এ F12 দেয় Save As।
+   - (d) Cut-Paste: দুটি আলাদা কাজ, `Ctrl+X` (cut) ও `Ctrl+V` (paste)। একটি key-তে হয় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | কাজ | Shortcut |
    |---|---|
-   | F1 | Help |
-   | F2 | Rename |
-   | F5 | Refresh |
-   | F7 | Spell check (Word) |
-   | F11 | Full screen (browser) |
-   | F12 | Save As (Word) |
-   | Ctrl+S | Save |
-   | Ctrl+X / Ctrl+C / Ctrl+V | Cut / Copy / Paste |
-   | Ctrl+Z / Ctrl+Y | Undo / Redo |
+   | Help | F1 |
+   | Save / Save As | Ctrl+S / F12 (Word) |
+   | Cut, Copy, Paste | Ctrl+X, Ctrl+C, Ctrl+V |
+   | Undo, Redo | Ctrl+Z, Ctrl+Y |
+   | Print | Ctrl+P |
+   | সব select | Ctrl+A |
+
+   - Ctrl+X, C, V তিনটি key keyboard-এ পাশাপাশি। X-কে কাঁচির মতো ভাবলে cut মনে থাকে।
 
    </blockquote>
    </details>
@@ -7603,28 +10183,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 8.** ASCII-8 uses **8 bits** for each character, so it can represent $2^8 = 256$ different characters.
+   **সঠিক উত্তর: (c) 8।** নামের শেষের "8"-ই বলে দেয়, প্রতিটি character লিখতে 8টি bit লাগে।
 
-   *ASCII* (American Standard Code for Information Interchange) was first standardised in the 1960s as a **7-bit** code. With 7 bits you get $2^7 = 128$ codes (0 to 127), enough for English letters, digits, punctuation and control characters. Computers store data in 8-bit *bytes*, so an 8-bit version was made, called **ASCII-8** or **extended ASCII**. The extra bit doubles the codes to 256; codes 128 to 255 hold extra symbols, accented letters and box-drawing characters.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   - **Bit:** computer-এর সবচেয়ে ছোট তথ্য, হয় 0 নয় 1।
+   - **ASCII:** একটি তালিকা, যেখানে প্রতিটি অক্ষর বা চিহ্নের একটি সংখ্যা আছে। যেমন "A" = 65।
 
-   - **2 bits** give only $2^2 = 4$ codes, far too few for text.
-   - **4 bits** give only 16 codes; this size is used by BCD for a single decimal digit.
-   - **16 bits** give 65,536 codes; that is the size of a UTF-16 unit in Unicode, not ASCII.
+   Bit যত বেশি, তত বেশি আলাদা অক্ষর বোঝানো যায়। কেন? একটি bit যোগ করলে সম্ভাবনা দ্বিগুণ হয়:
 
-   **Remember for the exam**
-
-   | Code | Bits | Total characters |
+   | Bit | কী কী হতে পারে | মোট |
    |---|---|---|
-   | BCD | 4 | 10 digits used (16 possible) |
-   | ASCII (ASCII-7) | 7 | 128 |
-   | ASCII-8 / Extended ASCII | 8 | 256 |
-   | EBCDIC | 8 | 256 |
-   | Unicode (UTF-16 unit) | 16 | 65,536 per unit |
+   | 1 | 0, 1 | 2 |
+   | 2 | 00, 01, 10, 11 | 4 |
+   | 3 | 000 থেকে 111 | 8 |
 
-   - Useful ASCII values: `A` = 65, `a` = 97, `0` = 48, space = 32.
-   - Formula: $n$ bits give $2^n$ codes.
+   অর্থাৎ $n$ bit-এ মোট $2^n$টি আলাদা code।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: মূল ASCII **7 bit**-এর, তাই $2^7 = 128$টি character (0 থেকে 127)।
+   - ধাপ ২: Computer data রাখে byte ধরে, আর 1 byte = 8 bit। তাই বাকি 1 bit-ও কাজে লাগিয়ে বানানো হলো ASCII-8 বা **extended ASCII**।
+   - ধাপ ৩: 8 bit-এ $2^8 = 256$টি character। বাড়তি 128টিতে রাখা হয় বিশেষ চিহ্ন ও অন্য ভাষার কিছু অক্ষর।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 2 bit-এ মাত্র 4টি code, English-এর 26টি অক্ষরও ধরবে না।
+   - (b) 4 bit-এ 16টি code। BCD-তে একটি অঙ্ক (0 থেকে 9) লিখতে লাগে 4 bit।
+   - (d) 16 bit-এ $2^{16} = 65{,}536$টি code। এটি Unicode-এর UTF-16-এর একক, ASCII-র নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - শুধু "ASCII" বললে **7 bit, 128**। "ASCII-8" বা "extended ASCII" বললে **8 bit, 256**।
+   - EBCDIC: 8 bit, 256, IBM mainframe-এর code।
+   - "0" = 48, "A" = 65, "a" = 97।
 
    </blockquote>
    </details>
@@ -7641,33 +10233,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) $10^9$ B.** In the standard decimal (SI) system, the prefix *giga* means one billion, so 1 GB = $10^9$ bytes = 1,000,000,000 bytes.
+   **সঠিক উত্তর: (d) $10^9$ B।** Giga মানে একশ কোটি, তাই 1 GB = 1,000,000,000 byte।
 
-   There are two ways to count memory units:
+   **আগে বেসিকটা বুঝি**
 
-   - **Decimal (SI) units**: each step is 1000. 1 KB = $10^3$ B, 1 MB = $10^6$ B, 1 GB = $10^9$ B. Hard-disk and pen-drive makers use these.
-   - **Binary units**: each step is 1024 ($2^{10}$). 1 GB is then $2^{30}$ = 1,073,741,824 bytes. To avoid confusion, the IEC named this unit the **gibibyte (GiB)**. Windows shows sizes in this binary way, which is why a "500 GB" disk looks smaller in Windows.
+   - **B** (বড় হাতের) = byte। 1 byte = 8 bit।
+   - **$10^9$** মানে 1-এর পরে 9টি শূন্য।
+   - **Kilo, Mega, Giga** হলো পরিমাণের নাম। ঠিক যেমন 1 kilogram = 1000 gram।
 
-   Among the options, only $10^9$ B matches a gigabyte.
+   প্রতি ধাপে 1000 গুণ বাড়ে, অর্থাৎ ঘাত বাড়ে 3 করে।
 
-   Why the other options are wrong:
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **$10^4$ B** is 10,000 bytes, only about 10 KB.
-   - **$10^6$ B** is 1 MB (megabyte).
-   - **$10^8$ B** is 100 MB, one tenth of a GB.
+   - ধাপ ১: 1 KB = 1000 B = $10^3$ B
+   - ধাপ ২: 1 MB = 1000 KB = $10^3 \times 10^3 = 10^6$ B
+   - ধাপ ৩: 1 GB = 1000 MB = $10^3 \times 10^6 = 10^9$ B
 
-   **Remember for the exam**
+   **তাহলে 1024 কোথায় গেল?** Computer 2 দিয়ে গোনে, আর 1000-এর সবচেয়ে কাছের 2-এর ঘাত $2^{10} = 1024$। সেই হিসাবে 1 GB ধরা হয় $2^{30}$ = 1,073,741,824 B। গোলমাল এড়াতে এই বড়টির আলাদা নাম দেওয়া হয়েছে **gibibyte (GiB)**। অপশনে $2^{30}$ নেই, আর $10^9$ তার খুব কাছাকাছিও। তাই দুই হিসাবেই উত্তর (d)।
 
-   | Unit | Decimal (SI) | Binary (IEC name) |
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) $10^4$ B = 10,000 byte = মাত্র 10 KB।
+   - (b) $10^6$ B = 1 MB, এক ধাপ নিচে।
+   - (c) $10^8$ B = 100 MB, অর্থাৎ 1 GB-র দশ ভাগের এক ভাগ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | একক | Decimal | Binary (নাম) |
    |---|---|---|
-   | Kilobyte | $10^3$ B | $2^{10}$ = 1024 B (KiB) |
-   | Megabyte | $10^6$ B | $2^{20}$ B (MiB) |
-   | Gigabyte | $10^9$ B | $2^{30}$ B (GiB) |
-   | Terabyte | $10^{12}$ B | $2^{40}$ B (TiB) |
-   | Petabyte | $10^{15}$ B | $2^{50}$ B (PiB) |
+   | KB | $10^3$ | $2^{10}$ (KiB) |
+   | MB | $10^6$ | $2^{20}$ (MiB) |
+   | GB | $10^9$ | $2^{30}$ (GiB) |
+   | TB | $10^{12}$ | $2^{40}$ (TiB) |
 
-   - 1 byte = 8 bits; 1 nibble = 4 bits.
-   - Order: bit < byte < KB < MB < GB < TB < PB < EB < ZB < YB.
+   - Disk কোম্পানি decimal ধরে, Windows দেখায় binary হিসাবে। তাই 500 GB-র disk Windows-এ প্রায় 465 GB দেখায়।
+   - অপশনে $2^{30}$ আর $10^9$ দুটিই থাকলে প্রশ্নে memory (RAM) না disk, তা খেয়াল করুন।
 
    </blockquote>
    </details>

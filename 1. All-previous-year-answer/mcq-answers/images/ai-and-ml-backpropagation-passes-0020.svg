@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="340" viewBox="0 0 780 340" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="780" height="340" fill="#ffffff"/>
+<g stroke="#94a3b8" stroke-width="2"><path d="M110,130 L290,100 M110,130 L290,165 M110,130 L290,230 M110,205 L290,100 M110,205 L290,165 M110,205 L290,230 M290,100 L470,165 M290,165 L470,165 M290,230 L470,165"/></g>
+<g stroke-width="3"><circle cx="110" cy="130" r="24" fill="#fef3c7" stroke="#d97706"/><circle cx="110" cy="205" r="24" fill="#fef3c7" stroke="#d97706"/><g fill="#dbeafe" stroke="#2563eb"><circle cx="290" cy="100" r="24"/><circle cx="290" cy="165" r="24"/><circle cx="290" cy="230" r="24"/></g><circle cx="470" cy="165" r="26" fill="#dcfce7" stroke="#16a34a"/>
+<rect x="560" y="105" width="200" height="120" rx="8" fill="#fee2e2" stroke="#dc2626"/></g>
+<g font-size="18" text-anchor="middle" fill="#111827"><text x="470" y="171" font-weight="bold">0.7</text><text x="660" y="140">সঠিক উত্তর = 1</text><text x="660" y="170">output = 0.7</text><text x="660" y="203" font-weight="bold" fill="#b91c1c">error = 0.3</text>
+<text x="110" y="260">input</text><text x="290" y="282">hidden layer</text><text x="470" y="222">output</text></g>
+<path d="M90,48 H480 v-9 l18,14 l-18,14 v-9 H90 z" fill="#2563eb"/><text x="290" y="32" font-size="18" text-anchor="middle" font-weight="bold" fill="#1d4ed8">Forward pass</text>
+<path d="M660,225 V304 H112" fill="none" stroke="#dc2626" stroke-width="8"/><path d="M92,304 l22,-14 v28 z" fill="#dc2626"/><text x="400" y="332" font-size="18" text-anchor="middle" font-weight="bold" fill="#b91c1c">Backward pass: weight ঠিক করা</text>
+<path d="M500,165 H548" stroke="#475569" stroke-width="3"/><path d="M558,165 l-14,-7 v14 z" fill="#475569"/></svg>

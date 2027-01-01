@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="310" viewBox="0 0 780 310" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="780" height="310" fill="#ffffff"/>
+<rect x="180" y="25" width="70" height="46" rx="6" fill="#cfe2ff" stroke="#333" stroke-width="2"/>
+<text x="215" y="54.3" font-size="18" text-anchor="middle" fill="#111">/</text>
+<rect x="30" y="110" width="100" height="46" rx="6" fill="#cfe2ff" stroke="#333" stroke-width="2"/>
+<text x="80" y="139.3" font-size="18" text-anchor="middle" fill="#111">/home</text>
+<polyline points="215,71 80,108" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="80.0,108.0 92.8,110.4 89.8,99.5" fill="#333"/>
+<rect x="165" y="110" width="100" height="46" rx="6" fill="#cfe2ff" stroke="#333" stroke-width="2"/>
+<text x="215" y="139.3" font-size="18" text-anchor="middle" fill="#111">/etc</text>
+<polyline points="215,71 215,108" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="215.0,108.0 220.7,96.3 209.3,96.3" fill="#333"/>
+<rect x="300" y="110" width="100" height="46" rx="6" fill="#cfe2ff" stroke="#333" stroke-width="2"/>
+<text x="350" y="139.3" font-size="18" text-anchor="middle" fill="#111">/mnt</text>
+<polyline points="215,71 350,108" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="350.0,108.0 340.2,99.5 337.2,110.4" fill="#333"/>
+<rect x="285" y="200" width="130" height="46" rx="6" fill="#fff3b0" stroke="#333" stroke-width="2"/>
+<text x="350" y="229.3" font-size="18" text-anchor="middle" fill="#111">/mnt/usb</text>
+<polyline points="350,156 350,198" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="350.0,198.0 355.7,186.3 344.3,186.3" fill="#333"/>
+<rect x="560" y="130" width="190" height="130" rx="6" fill="#c8f0d0" stroke="#333" stroke-width="2"/>
+<text x="655" y="158" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">USB drive</text>
+<text x="655" y="190" font-size="17" text-anchor="middle" fill="#111">photo.jpg</text>
+<text x="655" y="218" font-size="17" text-anchor="middle" fill="#111">notes.txt</text>
+<text x="655" y="246" font-size="17" text-anchor="middle" fill="#111">/dev/sdb1</text>
+<polyline points="558,223 420,223" fill="none" stroke="#c00" stroke-width="4"/>
+<polygon points="420.0,223.0 431.7,228.7 431.7,217.3" fill="#c00"/>
+<text x="488" y="205" font-size="19" text-anchor="middle" fill="#c00" font-weight="bold">mount</text>
+<text x="350" y="280" font-size="18" text-anchor="middle" fill="#444">mount point</text>
+</svg>

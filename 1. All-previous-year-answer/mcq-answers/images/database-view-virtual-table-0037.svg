@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="880" height="300" fill="#fff"/>
+<rect x="14" y="14" width="390" height="272" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="209" y="42" font-size="17" fill="#1d4ed8" text-anchor="middle" font-weight="bold">logical model (আসল table)</text>
+<text x="209" y="72" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">student</text>
+<rect x="50" y="84" width="70" height="36" rx="0" fill="#bfdbfe" stroke="#475569" stroke-width="1.5"/>
+<text x="85.0" y="106" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">id</text>
+<rect x="120" y="84" width="130" height="36" rx="0" fill="#bfdbfe" stroke="#475569" stroke-width="1.5"/>
+<text x="185.0" y="106" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">name</text>
+<rect x="250" y="84" width="110" height="36" rx="0" fill="#bfdbfe" stroke="#475569" stroke-width="1.5"/>
+<text x="305.0" y="106" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">dept</text>
+<rect x="50" y="120" width="70" height="36" rx="0" fill="#bbf7d0" stroke="#475569" stroke-width="1.5"/>
+<text x="85.0" y="142" font-size="16" fill="#0f172a" text-anchor="middle">1</text>
+<rect x="120" y="120" width="130" height="36" rx="0" fill="#bbf7d0" stroke="#475569" stroke-width="1.5"/>
+<text x="185.0" y="142" font-size="16" fill="#0f172a" text-anchor="middle">Riaz</text>
+<rect x="250" y="120" width="110" height="36" rx="0" fill="#bbf7d0" stroke="#475569" stroke-width="1.5"/>
+<text x="305.0" y="142" font-size="16" fill="#0f172a" text-anchor="middle">CSE</text>
+<rect x="50" y="156" width="70" height="36" rx="0" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+<text x="85.0" y="178" font-size="16" fill="#0f172a" text-anchor="middle">2</text>
+<rect x="120" y="156" width="130" height="36" rx="0" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+<text x="185.0" y="178" font-size="16" fill="#0f172a" text-anchor="middle">Toha</text>
+<rect x="250" y="156" width="110" height="36" rx="0" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+<text x="305.0" y="178" font-size="16" fill="#0f172a" text-anchor="middle">EEE</text>
+<rect x="50" y="192" width="70" height="36" rx="0" fill="#bbf7d0" stroke="#475569" stroke-width="1.5"/>
+<text x="85.0" y="214" font-size="16" fill="#0f172a" text-anchor="middle">3</text>
+<rect x="120" y="192" width="130" height="36" rx="0" fill="#bbf7d0" stroke="#475569" stroke-width="1.5"/>
+<text x="185.0" y="214" font-size="16" fill="#0f172a" text-anchor="middle">Mitu</text>
+<rect x="250" y="192" width="110" height="36" rx="0" fill="#bbf7d0" stroke="#475569" stroke-width="1.5"/>
+<text x="305.0" y="214" font-size="16" fill="#0f172a" text-anchor="middle">CSE</text>
+<text x="209" y="262" font-size="16" fill="#475569" text-anchor="middle">data এখানেই জমা থাকে</text>
+<line x1="412" y1="150" x2="532" y2="150" stroke="#475569" stroke-width="2"/>
+<path d="M540 150 l-11 -6 v12 z" fill="#475569"/>
+<text x="476" y="112" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">SELECT</text>
+<text x="476" y="134" font-size="16" fill="#0f172a" text-anchor="middle">dept = &#x27;CSE&#x27;</text>
+<rect x="550" y="14" width="316" height="272" rx="10" fill="#fff" stroke="#15803d" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="708" y="42" font-size="17" fill="#15803d" text-anchor="middle" font-weight="bold">view (virtual table)</text>
+<text x="708" y="72" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">cse_student</text>
+<rect x="608" y="84" width="70" height="36" rx="0" fill="#bbf7d0" stroke="#475569" stroke-width="1.5"/>
+<text x="643.0" y="106" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">id</text>
+<rect x="678" y="84" width="130" height="36" rx="0" fill="#bbf7d0" stroke="#475569" stroke-width="1.5"/>
+<text x="743.0" y="106" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">name</text>
+<rect x="608" y="120" width="70" height="36" rx="0" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+<text x="643.0" y="142" font-size="16" fill="#0f172a" text-anchor="middle">1</text>
+<rect x="678" y="120" width="130" height="36" rx="0" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+<text x="743.0" y="142" font-size="16" fill="#0f172a" text-anchor="middle">Riaz</text>
+<rect x="608" y="156" width="70" height="36" rx="0" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+<text x="643.0" y="178" font-size="16" fill="#0f172a" text-anchor="middle">3</text>
+<rect x="678" y="156" width="130" height="36" rx="0" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+<text x="743.0" y="178" font-size="16" fill="#0f172a" text-anchor="middle">Mitu</text>
+<text x="708" y="238" font-size="16" fill="#475569" text-anchor="middle">শুধু query জমা থাকে,</text>
+<text x="708" y="262" font-size="16" fill="#475569" text-anchor="middle">নিজের কোনো data নেই</text>
+</svg>

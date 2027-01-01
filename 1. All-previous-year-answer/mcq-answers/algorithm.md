@@ -28,26 +28,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) O(n log n), O(n²).** A random pivot makes a bad split unlikely, so the *expected* time is O(n log n), but a very unlucky run of pivots can still give O(n²).
+   **সঠিক উত্তর: (b) O(n log n), O(n²)।** সাধারণত random pivot মোটামুটি ভালো ভাগ করে, তাই কাজ দ্রুত হয়; কিন্তু ভাগ্য খুব খারাপ হলে প্রতিবার বাজে ভাগ হয়, তখন কাজ অনেক বেড়ে যায়।
 
-   **Randomized quicksort** is normal quicksort with one change: the *pivot* (the element used to split the array) is picked at random. Quicksort's speed depends on how evenly the pivot splits the array. An even split gives about log n levels of recursion, each costing O(n) work, so O(n log n). If the pivot is always the smallest or largest element, one side is empty and the other has n − 1 elements. That gives n levels and O(n²) work. Random choice makes this very unlikely for **any** input, but it does not make it impossible. So the worst-case bound stays O(n²).
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   - **Quicksort** একটি sorting algorithm, মানে সংখ্যাগুলোকে ছোট থেকে বড় সাজানোর নিয়ম।
+   - সে array থেকে একটি element বেছে নেয়। এর নাম **pivot**। এরপর pivot-এর চেয়ে ছোটগুলো বামে, বড়গুলো ডানে রাখে। এই কাজের নাম **partition**।
+   - তারপর বাম অংশ আর ডান অংশে একই কাজ আবার করে।
+   - **Randomized** quicksort মানে pivot-টি এলোমেলোভাবে (random) বাছা হয়। বাকি সব একই।
+   - `O(...)` বলে দেয়, n (মোট element) বাড়লে সময় কী হারে বাড়ে।
 
-   - (a) O(n) worst case is impossible: a comparison sort needs at least about n log n comparisons, and the worst case cannot be better than the average.
-   - (c) O(n³) is too high; even the worst split costs only n + (n−1) + … + 1 = O(n²).
-   - (d) O(2n) is just O(n), which is wrong for the same reason as (a).
+   ![বামে ভালো pivot: 8 থেকে 4, 2, 1; ডানে খারাপ pivot: 8 থেকে 7, 6, 5 হয়ে 1](images/algorithm-quicksort-good-bad-pivot-0001.svg)
+   *বামে মাত্র 3 বার ভাগ করতে হয়েছে, ডানে 7 বার। Pivot-এর কারণেই এই পার্থক্য।*
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Quicksort version | Best | Average / Expected | Worst |
-   |---|---|---|---|
-   | Normal (first/last element pivot) | O(n log n) | O(n log n) | O(n²) on sorted or reverse-sorted input |
-   | Randomized pivot | O(n log n) | O(n log n) expected | O(n²) (very unlikely) |
-   | Median-of-medians pivot | O(n log n) | O(n log n) | O(n log n) |
+   - ধাপ ১: একবার partition করতে প্রতিটি element-কে pivot-এর সঙ্গে মেলাতে হয়। তাই একটি level-এ কাজ প্রায় n।
+   - ধাপ ২ (average case): pivot মাঝামাঝি পড়লে array বারবার প্রায় অর্ধেক হয়। n-কে অর্ধেক করতে করতে 1-এ আসতে প্রায় log₂ n বার লাগে। মোট কাজ = n × log n, অর্থাৎ **O(n log n)**।
+   - ধাপ ৩ (worst case): pivot প্রতিবার সবচেয়ে ছোট বা সবচেয়ে বড় element হলে একপাশ খালি থাকে, অন্যপাশে মাত্র একটি কমে। মোট কাজ = n + (n−1) + ... + 1, যা প্রায় n²/2, অর্থাৎ **O(n²)**।
 
-   - Quicksort is in-place, not stable, and uses O(log n) stack space on average.
-   - Recurrence for the worst case: T(n) = T(n−1) + O(n).
+   Random pivot এই খারাপ অবস্থাকে খুব বিরল করে, কিন্তু অসম্ভব করে না। তাই worst case O(n²)-ই থাকে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Worst case কখনো average-এর চেয়ে ভালো হতে পারে না, তাই O(n) অসম্ভব।
+   - (c) O(n³) অনেক বেশি। সবচেয়ে খারাপ ভাগেও কাজ n²-এর বেশি হারে বাড়ে না।
+   - (d) O(2n) মানে আসলে O(n), কারণ Big-O-তে ধ্রুব সংখ্যা 2 বাদ যায়। তাই (a)-এর মতোই ভুল।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Pivot | Average | Worst |
+   |---|---|---|
+   | প্রথম বা শেষ element | O(n log n) | O(n²), যেমন আগে থেকে sorted input-এ |
+   | Random | O(n log n) | O(n²), তবে খুব বিরল |
+   | Median-of-medians | O(n log n) | O(n log n) |
+
+   - Quicksort-এর worst case-এর সূত্র: T(n) = T(n−1) + O(n)।
+   - Quicksort in-place (আলাদা array লাগে না), কিন্তু stable নয়।
+   - গড়ে recursion-এর জন্য O(log n) stack space লাগে।
 
    </blockquote>
    </details>
@@ -64,26 +82,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) It repeatedly compares adjacent elements and swaps them if out of order.** That is exactly how Bubble Sort works.
+   **সঠিক উত্তর: (c) It repeatedly compares adjacent elements and swaps them if out of order।** Bubble Sort শুধু পাশাপাশি দুটি element দেখে, আর ক্রম ভুল থাকলে তাদের জায়গা বদলায়।
 
-   Bubble Sort walks through the array from left to right. At each step it looks at two **adjacent** (side-by-side) elements. If the left one is bigger, it swaps them. After the first full pass, the largest element has "bubbled up" to the last position. After the second pass, the second-largest is in place, and so on. An optimized version stops early when a whole pass makes no swap, because then the array is already sorted.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   - **Adjacent elements** মানে পাশাপাশি থাকা দুটি element।
+   - **Swap** মানে দুটির জায়গা অদলবদল করা।
+   - **Pass** মানে array-এর শুরু থেকে শেষ পর্যন্ত একবার হেঁটে যাওয়া।
 
-   - (a) Finding the smallest element and swapping it to the front is **Selection Sort**.
-   - (b) Splitting into halves recursively and merging is **Merge Sort**.
-   - (d) Inserting each element into the sorted part on its left is **Insertion Sort**.
+   Bubble Sort প্রতিটি pass-এ একই কাজ করে: বামেরটি ডানেরটির চেয়ে বড় হলে swap। এতে সবচেয়ে বড় সংখ্যাটি পানির বুদবুদের (bubble) মতো ভেসে শেষ মাথায় চলে যায়। নামটা এখান থেকেই।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Sort | One-line idea | Best | Worst | Stable? |
+   `[5, 1, 4, 2]` দিয়ে প্রথম pass দেখুন:
+
+   | ধাপ | কোন দুটি | সিদ্ধান্ত | Array |
+   |---|---|---|---|
+   | ১ | 5 ও 1 | 5 বড়, swap | 1, 5, 4, 2 |
+   | ২ | 5 ও 4 | 5 বড়, swap | 1, 4, 5, 2 |
+   | ৩ | 5 ও 2 | 5 বড়, swap | 1, 4, 2, **5** |
+
+   সবচেয়ে বড় 5 শেষে পৌঁছে গেছে। পরের pass-এ 4 নিজের জায়গা পাবে। এই "পাশাপাশি দেখো, ভুল হলে swap করো" কথাটিই অপশন (c)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) সবচেয়ে ছোটটি খুঁজে সামনে আনা হলো **Selection Sort**।
+   - (b) অর্ধেক করে ভাগ করা, তারপর জোড়া লাগানো হলো **Merge Sort**।
+   - (d) প্রতিটি element-কে বামের sorted অংশে ঠিক জায়গায় ঢোকানো হলো **Insertion Sort**।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Sort | চেনার উপায় | Best | Worst | Stable |
    |---|---|---|---|---|
-   | Bubble | swap adjacent pairs, largest bubbles to the end | O(n) (with early exit) | O(n²) | Yes |
-   | Selection | pick the minimum, put it in front | O(n²) | O(n²) | No |
-   | Insertion | insert next item into the sorted left part | O(n) | O(n²) | Yes |
-   | Merge | split in half, sort, merge | O(n log n) | O(n log n) | Yes |
+   | Bubble | adjacent swap | O(n) | O(n²) | হ্যাঁ |
+   | Selection | minimum খোঁজা | O(n²) | O(n²) | না |
+   | Insertion | ঠিক জায়গায় ঢোকানো | O(n) | O(n²) | হ্যাঁ |
+   | Merge | ভাগ করে merge | O(n log n) | O(n log n) | হ্যাঁ |
 
-   - All three simple sorts (Bubble, Selection, Insertion) are in-place with O(1) extra space.
+   - Bubble Sort-এর O(n) best case পেতে শর্ত আছে: কোনো pass-এ swap না হলে থেমে যেতে হবে।
+   - **Stable** মানে সমান মানের element-দের আগের ক্রম ঠিক থাকে।
+   - Bubble, Selection ও Insertion তিনটিই O(1) বাড়তি জায়গায় কাজ করে।
 
    </blockquote>
    </details>
@@ -100,28 +138,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) N(N−1)/2.** A reverse-sorted array is Bubble Sort's worst case: every pair of elements is in the wrong order, and each swap fixes exactly one such pair.
+   **সঠিক উত্তর: (a) N(N-1)/2।** উল্টো সাজানো array-তে প্রতিটি জোড়ার ক্রমই ভুল, আর প্রতিটি ভুল জোড়া ঠিক করতে একটি করে swap লাগে।
 
-   An **inversion** is a pair of positions (i, j) with i < j but A[i] > A[j], that is, a bigger value sitting before a smaller one. Bubble Sort only swaps *adjacent* elements, and one adjacent swap removes exactly one inversion. So the number of swaps Bubble Sort makes equals the number of inversions in the input.
+   **আগে বেসিকটা বুঝি**
 
-   In a reverse-sorted array every pair is an inversion. The number of pairs among N elements is:
+   - **Bubble sort** পাশাপাশি দুটি element দেখে; বামেরটি বড় হলে **swap** (জায়গা বদল) করে।
+   - **Reverse order** মানে বড় থেকে ছোট সাজানো, যেমন `[4, 3, 2, 1]`। আমরা চাই ছোট থেকে বড়, তাই এটাই সবচেয়ে খারাপ অবস্থা।
+   - বড় সংখ্যা ছোট সংখ্যার আগে বসে থাকলে সেই জোড়াকে বলে **inversion**। পাশাপাশি একটি swap ঠিক একটি inversion দূর করে।
 
-   $(N-1) + (N-2) + \dots + 1 = \frac{N(N-1)}{2}$
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Example: [4, 3, 2, 1] → pass 1 makes 3 swaps, pass 2 makes 2, pass 3 makes 1. Total = 6 = 4 × 3 / 2.
+   N = 4 ধরে হাতে করে দেখি:
 
-   **Why the other options are wrong**
+   | Pass | শুরুতে | শেষে | Swap |
+   |---|---|---|---|
+   | 1 | 4, 3, 2, 1 | 3, 2, 1, **4** | 3 |
+   | 2 | 3, 2, 1, 4 | 2, 1, **3, 4** | 2 |
+   | 3 | 2, 1, 3, 4 | 1, **2, 3, 4** | 1 |
 
-   - (b) N²/2 is close, but not exact; for N = 4 it gives 8, not 6.
-   - (c) N(N−1) is double the true count; it counts every pair twice.
-   - (d) N swaps is far too few; that is roughly the number of swaps Selection Sort needs.
+   - ধাপ ১: মোট swap = 3 + 2 + 1 = 6।
+   - ধাপ ২: N টি element হলে প্রথম pass-এ N−1টি, তারপর N−2টি, এভাবে শেষে 1টি swap হয়।
+   - ধাপ ৩: এই যোগফলের সূত্র:
 
-   **Remember for the exam**
+   $$(N-1) + (N-2) + \dots + 1 = \frac{N(N-1)}{2}$$
 
-   - Bubble Sort swaps = number of inversions; maximum inversions = N(N−1)/2 (reverse order), minimum = 0 (sorted).
-   - Bubble Sort comparisons (no early exit) = N(N−1)/2 for any input.
-   - Insertion Sort shifts = number of inversions, too.
-   - Selection Sort makes at most N − 1 swaps, the fewest of the simple sorts.
+   মিলিয়ে নিন: N = 4 হলে 4 × 3 / 2 = 6। হাতের হিসাবের সঙ্গে মিলে গেছে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) N²/2 কাছাকাছি, কিন্তু ঠিক নয়। N = 4 হলে 8 আসে, অথচ আসল উত্তর 6।
+   - (c) N(N−1) ঠিক দ্বিগুণ। এতে প্রতিটি জোড়া দুবার গোনা হয়।
+   - (d) N খুবই কম। N = 4 হলেও 4টি swap-এ কাজ শেষ হয় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Bubble sort-এর swap সংখ্যা = inversion-এর সংখ্যা।
+   - Sorted array-তে swap 0টি, reverse array-তে N(N−1)/2টি।
+   - আগে থামার ব্যবস্থা না থাকলে bubble sort-এর comparison সব input-এ N(N−1)/2।
+   - Insertion sort-এ element সরানোর সংখ্যাও inversion-এর সমান।
+   - Selection sort-এ সর্বোচ্চ N−1টি swap লাগে।
 
    </blockquote>
    </details>
@@ -138,37 +193,48 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) n(n − 1)/2.** In the worst case (a reverse-sorted array) each new element is compared with every element already in the sorted part.
+   **সঠিক উত্তর: (c) n(n - 1) / 2।** সবচেয়ে খারাপ অবস্থায় প্রতিটি নতুন element-কে তার আগের সবগুলোর সঙ্গে তুলনা করতে হয়।
 
-   **Insertion Sort** keeps a sorted part on the left. In each pass it takes the next element (the *key*) and moves it left, past every larger element, until it reaches its right place.
+   **আগে বেসিকটা বুঝি**
 
-   ![Insertion sort on the array 23, 1, 10, 5, 2: in each pass the next element is inserted into the sorted part on its left](images/algorithm-insertion-sort-passes.png)
-   *Figure: Insertion sort passes. Source: GeeksforGeeks.*
+   **Insertion sort** হাতে তাস সাজানোর মতো। বাম দিকের অংশ সাজানো থাকে। ডান থেকে একটি নতুন element (এর নাম **key**) তুলে নিয়ে বামে সরাতে সরাতে ঠিক জায়গায় ঢোকানো হয়।
 
-   When the array is in reverse order, every key is smaller than everything to its left. So:
+   ![23, 1, 10, 5, 2 array-তে insertion sort: প্রতি pass-এ পরের element বামের sorted অংশে ঢুকছে](images/algorithm-insertion-sort-passes.png)
+   *প্রতি pass-এ ডানের সবুজ অংশটি একটি করে বড় হচ্ছে; ওটাই sorted অংশ। Source: GeeksforGeeks.*
 
-   - pass 1 compares the 2nd element with 1 element,
-   - pass 2 compares the 3rd element with 2 elements,
-   - …
-   - the last pass compares the n-th element with n − 1 elements.
+   **Comparison** মানে দুটি element-এর কোনটি বড়, তা একবার দেখা। **Worst case** মানে যে input-এ কাজ সবচেয়ে বেশি। Insertion sort-এর জন্য সেটি উল্টো সাজানো array, কারণ তখন প্রতিটি key তার বামের সবার চেয়ে ছোট, তাই একদম সামনে পর্যন্ত যেতে হয়।
 
-   Total = 1 + 2 + … + (n − 1) = **n(n − 1)/2**, which is O(n²).
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong**
+   `[4, 3, 2, 1]`, অর্থাৎ n = 4:
 
-   - (a) n(n + 1) is more than double the real count.
-   - (b) n logₑ n is the order of good sorts like Merge Sort, not Insertion Sort's worst case.
-   - (d) n(n − 1)/4 is the **average** number of comparisons/shifts for random input, not the worst case.
+   | Pass | Key | কাদের সঙ্গে তুলনা | Comparison | ফল |
+   |---|---|---|---|---|
+   | 1 | 3 | 4 | 1 | 3, 4, 2, 1 |
+   | 2 | 2 | 4, 3 | 2 | 2, 3, 4, 1 |
+   | 3 | 1 | 4, 3, 2 | 3 | 1, 2, 3, 4 |
 
-   **Remember for the exam**
+   - ধাপ ১: মোট = 1 + 2 + 3 = 6।
+   - ধাপ ২: n টি element হলে শেষ key-কে n−1টির সঙ্গে তুলনা করতে হয়। মোট = 1 + 2 + ... + (n−1)।
+   - ধাপ ৩: এই যোগফল = **n(n−1)/2**। n = 4 বসালে 4 × 3 / 2 = 6, মিলে গেছে।
 
-   | Case | Input | Comparisons | Time |
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) n(n+1) অনেক বেশি; n = 4 হলে 20 হয়, অথচ লাগে 6।
+   - (b) n logₑ n ধরনের হিসাব merge sort-এর মতো দ্রুত sort-এর।
+   - (d) n(n−1)/4 হলো এলোমেলো input-এ **average**-এর কাছাকাছি মান। গড়ে key-কে অর্ধেক পথ যেতে হয়, তাই worst case-এর অর্ধেক।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Case | Input | Comparison | Time |
    |---|---|---|---|
-   | Best | already sorted | n − 1 | O(n) |
-   | Average | random | about n²/4 | O(n²) |
-   | Worst | reverse sorted | n(n − 1)/2 | O(n²) |
+   | Best | আগে থেকেই sorted | n − 1 | O(n) |
+   | Average | এলোমেলো | প্রায় n²/4 | O(n²) |
+   | Worst | উল্টো সাজানো | n(n−1)/2 | O(n²) |
 
-   - Insertion Sort is stable, in-place, *adaptive* (faster on nearly sorted data) and *online* (can sort items as they arrive).
+   - Insertion sort stable ও in-place।
+   - প্রায় সাজানো data-তে এটি খুব দ্রুত (**adaptive**)।
+   - Data একটি একটি করে এলেও সাজাতে পারে (**online**)।
 
    </blockquote>
    </details>
@@ -185,26 +251,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Counting sort.** Counting sort never compares two elements; it counts how many times each value occurs.
+   **সঠিক উত্তর: (c) Counting sort।** Counting sort দুটি element-এর মধ্যে কে বড়, তা কখনো দেখে না; শুধু গোনে কোন মান কতবার আছে।
 
-   A **comparison-based sort** decides the order only by asking "is a < b?". Counting sort works differently. It creates a count array with one slot for every possible value from 0 to k. It walks through the input once and adds 1 to the slot of each value. Then it uses running totals (prefix sums) of the counts to place every element directly in its final position. Its time is O(n + k), where k is the range of values. This beats the O(n log n) limit, but only when k is not too large and the keys are integers (or can be mapped to integers).
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   **Comparison based** sort মানে যে sort বারবার প্রশ্ন করে: "a কি b-এর চেয়ে ছোট?" উত্তর শুনে সে ঠিক করে কে আগে বসবে।
 
-   - (a) Merge sort compares elements from the two halves while merging.
-   - (b) Heap sort compares parents with children to keep the heap order.
-   - (d) Quick sort compares every element with the pivot during partition.
+   **Counting sort** অন্য পথে চলে। মানগুলো ছোট পূর্ণসংখ্যা হলে সে প্রতিটি সম্ভাব্য মানের জন্য একটি করে ঘর রাখে, আর সেই ঘরে গুনে রাখে মানটি কতবার এসেছে।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Non-comparison sort | Time | Works by |
+   `[2, 0, 2, 1, 0, 2]` সাজাই। মানগুলো 0 থেকে 2, তাই ঘর লাগবে 3টি:
+
+   | মান | 0 | 1 | 2 |
+   |---|---|---|---|
+   | কতবার আছে | 2 | 1 | 3 |
+
+   - ধাপ ১: একবার পুরো array পড়ে উপরের গণনা পেয়েছি।
+   - ধাপ ২: এবার গণনা দেখে লিখি: দুটি 0, একটি 1, তিনটি 2।
+   - ধাপ ৩: ফল `[0, 0, 1, 2, 2, 2]`।
+
+   কোথাও "কে বড়" প্রশ্নটি করতে হয়নি। তাই এটি **non-comparison** sort।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Merge sort দুই sorted অংশের সামনের element দুটি তুলনা করে ছোটটি নেয়।
+   - (b) Heap sort parent আর child তুলনা করে।
+   - (d) Quick sort প্রতিটি element-কে pivot-এর সঙ্গে তুলনা করে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Non-comparison sort | Time | কীভাবে কাজ করে |
    |---|---|---|
-   | Counting sort | O(n + k) | counting each value |
-   | Radix sort | O(d × (n + b)) | sorting digit by digit (uses a stable sort such as counting sort) |
-   | Bucket sort | O(n) average | spreading values into buckets |
+   | Counting sort | O(n + k) | প্রতিটি মান গোনে |
+   | Radix sort | O(d × (n + b)) | এক এক digit ধরে সাজায় |
+   | Bucket sort | গড়ে O(n) | মানগুলোকে ভাগে ভাগে (bucket) রাখে |
 
-   - Any comparison sort needs **Ω(n log n)** comparisons in the worst case.
-   - Counting sort is stable and needs O(n + k) extra space.
+   - এখানে k = মানের পরিসর, d = digit-এর সংখ্যা, b = base (যেমন 10)।
+   - যেকোনো comparison sort-এর worst case-এ অন্তত n log n হারে তুলনা লাগে: **Ω(n log n)**। Non-comparison sort এই সীমায় বাঁধা নয়।
+   - k খুব বড় হলে counting sort লাভজনক নয়, কারণ তত বড় count array লাগে।
+   - Counting sort-কে stable করে লেখা যায়, আর radix sort সেটিই ব্যবহার করে।
 
    </blockquote>
    </details>
@@ -221,27 +307,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Merge Sort.** Merge Sort always splits the array exactly in half, so it takes O(n log n) time in the best, average and worst case.
+   **সঠিক উত্তর: (c) Merge Sort।** Merge Sort সবসময় array-কে ঠিক মাঝখানে ভাগ করে, তাই data যেমনই হোক সময় O(n log n)-ই থাকে।
 
-   Merge Sort uses **divide and conquer**: break the problem into smaller parts, solve them, and combine the answers. It splits the array into two halves, sorts each half recursively, and then merges the two sorted halves in O(n) time. Because the split is always in the middle, there are only about log₂ n levels, and each level does O(n) merging work. The split never depends on the values, so no input can make it slower. Its recurrence is T(n) = 2T(n/2) + O(n) = O(n log n).
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   - **Worst case** মানে যে input-এ algorithm সবচেয়ে বেশি সময় নেয়। "Guarantee" মানে সবচেয়ে খারাপ input-এও কথা রাখবে।
+   - O(n log n) মানে মোট কাজ প্রায় n × log₂ n। n = 8 হলে log₂ 8 = 3, কারণ 8-কে তিনবার অর্ধেক করলে 1 হয় (8, 4, 2, 1)।
 
-   - (a) Quick Sort is O(n log n) on average, but falls to O(n²) when the pivot keeps giving very uneven splits.
-   - (b) Bubble Sort is O(n²) in the worst case.
-   - (d) Insertion Sort is O(n²) in the worst case (reverse-sorted input).
+   Merge Sort তিনটি কাজ করে: array-কে দুই ভাগ করে, প্রতি ভাগ আলাদা সাজায়, তারপর দুই sorted ভাগ জোড়া দেয় (**merge**)।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Sort | Best | Average | Worst | Extra space |
+   - ধাপ ১: ভাগ হয় মাঝখান থেকে। কোন সংখ্যা বড় বা ছোট, ভাগ করার সময় তা দেখাই হয় না। তাই কোনো input ভাগটিকে খারাপ করতে পারে না।
+   - ধাপ ২: প্রতিবার অর্ধেক হয় বলে level হয় প্রায় log₂ n টি।
+   - ধাপ ৩: প্রতি level-এ সব মিলিয়ে n টি element merge করতে হয়, কাজ O(n)।
+   - ধাপ ৪: মোট = O(n) × log n = **O(n log n)**; best, average, worst তিনটিতেই।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Quick Sort গড়ে O(n log n), কিন্তু pivot বারবার খারাপ পড়লে O(n²) হয়ে যায়। তাই guarantee নেই।
+   - (b) Bubble Sort-এর worst case O(n²)।
+   - (d) Insertion Sort উল্টো সাজানো input-এ O(n²)।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Sort | Best | Average | Worst | বাড়তি জায়গা |
    |---|---|---|---|---|
    | Merge | n log n | n log n | n log n | O(n) |
    | Heap | n log n | n log n | n log n | O(1) |
    | Quick | n log n | n log n | n² | O(log n) |
-   | Bubble / Insertion | n | n² | n² | O(1) |
+   | Bubble, Insertion | n | n² | n² | O(1) |
    | Selection | n² | n² | n² | O(1) |
 
-   - Both **Merge Sort and Heap Sort** guarantee O(n log n); Merge Sort is stable, Heap Sort is in-place.
+   - **Merge ও Heap Sort** দুটিই O(n log n) guarantee করে।
+   - দুটির পার্থক্য: Merge Sort stable, Heap Sort in-place।
+   - Merge Sort-এর recurrence: T(n) = 2T(n/2) + O(n)।
 
    </blockquote>
    </details>
@@ -258,30 +358,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Merge sort.** Merge sort only needs to walk a list from start to end, which is exactly what a linked list does well, and it still runs in O(n log n).
+   **সঠিক উত্তর: (d) Merge sort।** Linked list-এ শুধু একটার পর একটা node ধরে হাঁটা যায়, আর merge sort-এর ঠিক এটুকুই লাগে।
 
-   A **linked list** stores items in nodes joined by pointers. You cannot jump straight to the i-th node; reaching it means walking from the head, which costs O(n). This is called the lack of **random access**.
+   **আগে বেসিকটা বুঝি**
 
-   Merge sort fits linked lists well:
+   **Linked list** হলো কিছু **node**-এর শিকল। প্রতিটি node-এ থাকে একটি মান আর পরের node-এর ঠিকানা (**pointer**)। তাই মাঝের কোনো node-এ সরাসরি যাওয়া যায় না, শুরু (**head**) থেকে হেঁটে যেতে হয়।
 
-   - **Split:** find the middle with a slow pointer and a fast pointer, then cut the list in two.
-   - **Sort:** sort each half recursively.
-   - **Merge:** join the two sorted halves by changing `next` pointers only. No extra array is needed.
+   ![Array-তে index দিয়ে সরাসরি যাওয়া যায়, linked list-এ head থেকে এক এক node পার হতে হয়](images/algorithm-array-vs-linked-list-access-0007.svg)
+   *উপরে সবুজ ঘরে এক লাফে, নিচে একই মানে পৌঁছাতে চারটি তীর পার হতে হয়েছে।*
 
-   All of this uses sequential access, so the total time is O(n log n) in every case.
+   Array-র মতো যেকোনো ঘরে সরাসরি যাওয়াকে বলে **random access**। Linked list-এ এটি নেই।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - (a) Insertion sort works on a linked list, but its time is O(n²) for random data.
-   - (b) Quick sort's partition and pivot choice rely on fast index access; on a list it is awkward and still has an O(n²) worst case.
-   - (c) Heap sort needs to jump to the child at index 2i + 1, which costs O(n) per jump on a list, so it becomes very slow.
+   Merge sort linked list-এ এভাবে চলে:
 
-   **Remember for the exam**
+   - ধাপ ১ (ভাগ): দুটি pointer চালাই। একটি এক ঘর করে, অন্যটি দুই ঘর করে এগোয়। দ্রুতটি শেষে পৌঁছালে ধীরটি থাকে মাঝখানে। সেখানে list কেটে দুই ভাগ করি।
+   - ধাপ ২ (সাজানো): প্রতি ভাগে একই কাজ আবার করি।
+   - ধাপ ৩ (merge): দুই sorted list-এর সামনের node দুটি তুলনা করে ছোটটি জোড়া দিই। শুধু pointer বদলায়, নতুন array লাগে না।
 
-   - Best sort for a **linked list** → Merge sort. Best general sort for an **array** in practice → Quick sort.
-   - Merge sort on a linked list needs no auxiliary array; only the recursion stack, O(log n).
-   - Merge sort is also the choice for **external sorting** (data bigger than RAM).
-   - Finding the middle node: slow pointer moves 1 step, fast pointer moves 2 steps.
+   কোথাও লাফ দিয়ে মাঝের node-এ যেতে হয়নি। তাই সময় সব ক্ষেত্রেই **O(n log n)**, যা অপশনগুলোর মধ্যে সবচেয়ে ভালো।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Insertion sort linked list-এ চলে, কিন্তু এলোমেলো data-তে O(n²)।
+   - (b) Quick sort-এর partition array-র index ধরে লাফানোর সুবিধা নেয়; list-এ সেটি নেই। Worst case-ও O(n²)।
+   - (c) Heap sort-কে বারবার `2i+1` নম্বর ঘরে যেতে হয়। List-এ প্রতিবার হেঁটে যেতে হবে, তাই খুব ধীর।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Linked list সাজাতে → **Merge sort**। Memory-তে থাকা array সাজাতে সাধারণত → Quick sort।
+   - Array-তে merge sort-এর O(n) বাড়তি জায়গা লাগে; linked list-এ শুধু recursion-এর O(log n) stack।
+   - RAM-এ ধরে না এমন বড় data (**external sorting**) → Merge sort।
+   - মাঝের node বের করতে: slow pointer 1 ধাপ, fast pointer 2 ধাপ।
 
    </blockquote>
    </details>
@@ -298,28 +407,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) O(n log n).** Merge sort takes O(n log n) time in the best, average and worst case.
+   **সঠিক উত্তর: (b) O(n log n)।** Merge sort array-কে বারবার অর্ধেক করে, আর প্রতি level-এ সব element একবার করে জোড়া দেয়।
 
-   Merge sort is a **divide and conquer** algorithm. It cuts the array into two halves, sorts each half, and merges the two sorted halves. Think of it as a tree of calls:
+   **আগে বেসিকটা বুঝি**
 
-   - Each level of the tree merges a total of n elements, which costs O(n).
-   - Each level halves the size, so there are about log₂ n levels.
-   - Total work = O(n) × log n = **O(n log n)**.
+   **Merge sort**-এর নিয়ম দুটি:
 
-   The same result comes from the recurrence T(n) = 2T(n/2) + cn. The halves are always equal in size, whatever the data looks like, so the time never changes from case to case.
+   - Array-কে অর্ধেক করতে থাকো, যতক্ষণ না প্রতিটি টুকরায় মাত্র একটি element থাকে।
+   - তারপর দুটি করে sorted টুকরা জোড়া দাও (**merge**)। জোড়া দেওয়ার সময় দুই টুকরার সামনের element দুটি দেখে ছোটটি আগে নাও।
 
-   **Why the other options are wrong**
+   **Complexity** বলে, element-এর সংখ্যা n বাড়লে কাজ কী হারে বাড়ে।
 
-   - (a) O(n² log n) is far more work than merge sort ever does.
-   - (c) O(n²) is the time of Bubble, Selection and Insertion sort (and Quick sort's worst case).
-   - (d) O(n) is impossible for any comparison sort; they all need at least about n log n comparisons.
+   ![8টি element-এর merge sort: তিনবার ভাগ, তারপর তিনবার merge; প্রতি merge level-এ 8টি element](images/algorithm-merge-sort-levels-0008.svg)
+   *নিচের তিনটি সবুজ সারি দেখুন: প্রতিটিতে মোট 8টি element জোড়া দেওয়া হচ্ছে।*
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - Merge sort: time O(n log n) in all cases, extra space **O(n)** for arrays, **stable**, **not in-place**.
-   - Recurrence: T(n) = 2T(n/2) + O(n) → O(n log n) (Master theorem, case 2).
-   - Binary search recurrence: T(n) = T(n/2) + O(1) → O(log n).
-   - Quick sort worst case recurrence: T(n) = T(n−1) + O(n) → O(n²).
+   - ধাপ ১: ছবিতে n = 8। ভাগ হয়েছে 8 → 4 → 2 → 1, অর্থাৎ 3 বার। আর log₂ 8 = 3।
+   - ধাপ ২: প্রতিটি merge level-এ মোট 8টি element ছুঁতে হয়েছে।
+   - ধাপ ৩: মোট কাজ = 8 × 3 = 24।
+   - ধাপ ৪: সাধারণভাবে n টি element, log₂ n টি level। মোট = n × log n = **O(n log n)**।
+
+   ভাগ সবসময় মাঝখানে হয়। তাই data আগে থেকে sorted বা উল্টো, যা-ই হোক, এই হিসাব বদলায় না।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) O(n² log n) merge sort-এর কাজের চেয়ে অনেক বেশি।
+   - (c) O(n²) হলো bubble, selection ও insertion sort-এর সময় (quick sort-এর worst case-ও)।
+   - (d) O(n) সময়ে কোনো comparison sort সব input সাজাতে পারে না; worst case-এ অন্তত n log n হারে তুলনা লাগে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Merge sort: best, average, worst সবই O(n log n)।
+   - Array-তে বাড়তি জায়গা **O(n)**, তাই in-place নয়; তবে **stable**।
+   - Merge sort: T(n) = 2T(n/2) + O(n) → O(n log n)।
+   - Binary search: T(n) = T(n/2) + O(1) → O(log n)।
+   - Quick sort worst case: T(n) = T(n−1) + O(n) → O(n²)।
 
    </blockquote>
    </details>
@@ -336,31 +459,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer (as printed): (c) Selection Sort.** Selection Sort does the same number of comparisons, n(n−1)/2, whatever the starting order of the input. So its running time hardly changes between sorted, reversed and random data.
+   **সঠিক উত্তর: (c) Selection Sort।** Input সাজানো হোক বা এলোমেলো, Selection Sort ঠিক একই সংখ্যক তুলনা করে।
 
-   How much an algorithm's time changes with the starting order is called its *sensitivity to input order*. In every pass, Selection Sort scans the **whole** unsorted part to find the smallest element and swaps it to the front. The scan can never stop early, even when the array is already sorted, because the algorithm has no way to "notice" that. Sedgewick's *Algorithms* (Princeton) gives its cost as about n²/2 compares and n exchanges for an array of length n. Only the number of useful swaps can change, and it is never more than n − 1.
+   **আগে বেসিকটা বুঝি**
 
-   **The dispute.** Merge Sort is also order-insensitive in growth rate: it is O(n log n) for every input, and the ISRO CS 2020 answer key gives **Merge Sort** for this same question. Merge Sort's exact number of comparisons still changes a little with the input (a merge stops early when one half runs out), while Selection Sort's comparison count does not change at all. Both answers are defended; this bank keeps the printed key. If you meet the ISRO version of the question, expect Merge Sort as the official answer.
+   - **Initial ordering** মানে শুরুতে data কেমন সাজানো ছিল: আগে থেকেই sorted, উল্টো, নাকি এলোমেলো।
+   - **Least dependent** মানে এই শুরুর অবস্থার ওপর সময় সবচেয়ে কম নির্ভর করে।
+   - **Selection Sort** প্রতি pass-এ বাকি অংশের সবচেয়ে ছোট element খুঁজে সামনে আনে।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - (a) Merge Sort — order-insensitive in growth rate too (see the dispute above), but its comparison count is not fixed.
-   - (b) Insertion Sort — O(n) on sorted input but O(n²) on reverse-sorted input, so it depends heavily on the order.
-   - (d) Quick Sort — O(n log n) on random input but O(n²) on sorted input when the first or last element is the pivot.
+   - ধাপ ১: সবচেয়ে ছোটটি খুঁজতে বাকি অংশের সবাইকে দেখতে হয়। মাঝপথে থামা যায় না, কারণ শেষেরটিই হয়তো সবচেয়ে ছোট।
+   - ধাপ ২: তাই প্রথম pass-এ n−1টি, পরের pass-এ n−2টি তুলনা, শেষে 1টি।
+   - ধাপ ৩: মোট n(n−1)/2। Input আগে থেকে sorted থাকলেও এই সংখ্যা একটুও কমে না।
 
-   **Remember for the exam**
+   **একটি বিতর্ক জেনে রাখুন:** ISRO CS 2020 পরীক্ষায় একই প্রশ্নের প্রচলিত উত্তর **Merge Sort**, কারণ সেটিও সব input-এ O(n log n)। দুটির পক্ষেই যুক্তি আছে:
 
-   | Sort | Depends on input order? | Best → Worst |
+   | | সময় বাড়ার হার | তুলনার সঠিক সংখ্যা (n = 8) |
    |---|---|---|
-   | Selection | No (same compares every time) | n² → n² |
-   | Merge | No (growth rate) | n log n → n log n |
-   | Heap | No (practically) | n log n → n log n |
-   | Insertion | Yes | n → n² |
-   | Bubble (early exit) | Yes | n → n² |
-   | Quick | Yes | n log n → n² |
+   | Selection Sort | সবসময় O(n²) | সবসময় 28 |
+   | Merge Sort | সবসময় O(n log n) | input ভেদে 12 থেকে 17 |
 
-   - "Adaptive" sort = faster on nearly sorted input (Insertion, Bubble).
-   - Selection Sort makes the fewest swaps (at most n − 1), so it suits cases where writing to memory is costly.
+   Merge Sort-এ এক ভাগ আগে শেষ হলে বাকিটা তুলনা ছাড়াই বসে যায়, তাই সংখ্যাটি একটু বদলায়। এই প্রশ্নের দেওয়া উত্তর Selection Sort। অপশন বা উৎস ISRO-র মতো হলে Merge Sort উত্তরটির কথাও মাথায় রাখবেন।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Merge Sort-এর হার বদলায় না, তবে তুলনার সংখ্যা সামান্য বদলায় (উপরের বিতর্ক দেখুন)।
+   - (b) Insertion Sort sorted input-এ O(n), উল্টো input-এ O(n²)। পার্থক্য বিশাল।
+   - (d) Quick Sort সাধারণত O(n log n), কিন্তু প্রথম বা শেষ element pivot হলে sorted input-এ O(n²)।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Input-এর ক্রমে সময়ের হার বদলায় না: Selection, Merge, Heap।
+   - Input-এর ক্রমে সময় বদলায়: Insertion, Bubble (আগে থামার ব্যবস্থা থাকলে), Quick।
+   - প্রায় sorted input-এ যে sort দ্রুত হয়, তাকে **adaptive** বলে, যেমন Insertion।
+   - Selection Sort-এ swap সবচেয়ে কম, সর্বোচ্চ n−1টি।
 
    </blockquote>
    </details>
@@ -377,34 +510,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) merge sort.** Merge sort is the classic divide and conquer sort: it splits the array in half, sorts each half recursively, and merges the results.
+   **সঠিক উত্তর: (a) merge sort।** Merge sort সমস্যাটিকে ভাগ করে, ছোট ভাগগুলো সমাধান করে, তারপর জোড়া দেয়; এটাই divide and conquer।
 
-   **Divide and conquer** solves a problem in three steps:
+   **আগে বেসিকটা বুঝি**
 
-   - **Divide:** break the problem into smaller sub-problems of the same type.
-   - **Conquer:** solve each sub-problem recursively (a tiny one is solved directly).
-   - **Combine:** join the sub-answers into the final answer.
+   বড় কাজ একবারে কঠিন লাগলে আমরা ছোট ছোট ভাগে করি। Algorithm-এ এই কৌশলের নাম **divide and conquer**। এর তিন ধাপ:
 
-   In merge sort, *divide* = cut the array in the middle, *conquer* = sort each half recursively, and *combine* = merge the two sorted halves.
+   - **Divide:** সমস্যাকে একই রকম ছোট সমস্যায় ভাগ করা।
+   - **Conquer:** ছোটগুলো একই নিয়মে সমাধান করা (**recursion**, মানে নিজেকেই আবার ডাকা)।
+   - **Combine:** ছোট উত্তরগুলো মিলিয়ে বড় উত্তর বানানো।
 
-   ![Merge sort on 70, 20, 30, 50, 60, 10, 40: the array is divided down to single elements, then merged back into sorted order](images/algorithm-divide-and-conquer-merge-sort-working.webp)
-   *Figure: Working of divide and conquer in merge sort. Source: GeeksforGeeks.*
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong**
+   ![70, 20, 30, 50, 60, 10, 40 array ভাগ হয়ে একা element হচ্ছে, তারপর merge হয়ে sorted হচ্ছে](images/algorithm-divide-and-conquer-merge-sort-working.webp)
+   *উপরের অর্ধেকে ভাগ হচ্ছে, নিচের অর্ধেকে জোড়া লাগছে। Source: GeeksforGeeks.*
 
-   - (b) Bubble sort just loops over the array swapping neighbours; nothing is divided.
-   - (c) Insertion sort grows a sorted part one element at a time; nothing is divided.
-   - (d) Counting sort counts value frequencies; it is a non-comparison sort, not divide and conquer.
+   Merge sort-কে তিন ধাপের সঙ্গে মেলাই:
 
-   **Remember for the exam**
+   - ধাপ ১, divide: array-কে মাঝখানে কেটে দুই ভাগ।
+   - ধাপ ২, conquer: দুই ভাগকে আলাদা করে merge sort দিয়েই সাজানো।
+   - ধাপ ৩, combine: দুই sorted ভাগকে merge করে একটি sorted array।
 
-   | Technique | Classic examples |
+   তিনটিই মিলেছে, তাই উত্তর merge sort।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Bubble sort পাশাপাশি element swap করে; কিছু ভাগ করে না।
+   - (c) Insertion sort একটি একটি করে element ঠিক জায়গায় ঢোকায়; ভাগ করে না।
+   - (d) Counting sort কোন মান কতবার আছে, তা গোনে; এটি non-comparison sort।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | কৌশল | উদাহরণ |
    |---|---|
-   | Divide and conquer | Merge sort, Quick sort, Binary search, Strassen's matrix multiplication, Karatsuba |
-   | Greedy | Huffman coding, Prim, Kruskal, Dijkstra, fractional knapsack |
-   | Dynamic programming | 0/1 knapsack, LCS, Floyd–Warshall, matrix chain multiplication |
+   | Divide and conquer | Merge sort, Quick sort, Binary search, Strassen, Karatsuba |
+   | Greedy | Huffman coding, Prim, Kruskal, Dijkstra |
+   | Dynamic programming | 0/1 knapsack, LCS, Floyd-Warshall, matrix chain multiplication |
 
-   - Merge sort: easy divide, hard combine. Quick sort: hard divide (partition), no combine step.
+   - Merge sort: ভাগ করা সহজ, আসল কাজ জোড়া দেওয়ায়।
+   - Quick sort: আসল কাজ ভাগ করায় (partition), জোড়া দেওয়ার কিছু নেই।
 
    </blockquote>
    </details>
@@ -421,29 +565,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Heap sort.** Heap sort sorts inside the original array using only O(1) extra memory, and it still runs in O(n log n) for a large number of items.
+   **সঠিক উত্তর: (খ) Heap sort।** Heap sort আলাদা array ছাড়াই মূল array-র ভেতরে সাজায়, আবার অনেক item হলেও দ্রুত।
 
-   An algorithm that needs only a constant amount of extra memory is called **in-place**. Heap sort is in-place. It first turns the array itself into a **max-heap** (a complete binary tree stored in the array, where every parent is at least as large as its children). The largest item is then at index 0. It swaps that item with the last item, shrinks the heap by one, and repairs the heap with a *heapify* step (O(log n)). Repeating this n times sorts the array. Total time is O(n log n) in every case, and no second array is ever created.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   প্রশ্নে দুটি শর্ত:
 
-   - (ক) Merge sort is fast, but it needs an extra array of size n (O(n) memory) to merge.
-   - (গ) Bubble sort uses little memory, but O(n²) time is far too slow for a large number of items.
-   - (ঘ) Bogo sort shuffles randomly until the data happens to be sorted; it is a joke algorithm with expected time O(n × n!).
+   - "Very small additional memory": data ছাড়া বাড়তি জায়গা প্রায় নেই। এমন sort-কে বলে **in-place**।
+   - "Large number of items": item অনেক, তাই ধীর O(n²) sort চলবে না।
 
-   **Remember for the exam**
+   **Heap sort** array-কেই একটি **max-heap** হিসেবে দেখে। Max-heap এমন একটি tree, যেখানে প্রতিটি parent তার child-দের চেয়ে বড় বা সমান। তাই সবচেয়ে বড়টি সবসময় একদম উপরে।
 
-   | Need | Best choice |
+   ![90, 70, 60, 20, 50 একবার tree হিসেবে, একবার array হিসেবে; সবচেয়ে বড় 90 index 0-তে](images/algorithm-heap-array-tree-0011.svg)
+   *Tree-টি শুধু কল্পনা; memory-তে আছে ডানের ওই একটি array।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: array-র ভেতরেই element অদলবদল করে max-heap বানাই।
+   - ধাপ ২: উপরের সবচেয়ে বড়টিকে শেষ ঘরের সঙ্গে swap করি। সে নিজের আসল জায়গা পেয়ে গেল।
+   - ধাপ ৩: বাকি অংশকে আবার heap বানাই। এতে O(log n) সময় লাগে।
+   - ধাপ ৪: n বার করলে সব সাজানো। সময় **O(n log n)**, বাড়তি জায়গা **O(1)**।
+
+   দুটি শর্তই পূরণ হলো।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) Merge sort দ্রুত, কিন্তু array merge করতে O(n) বাড়তি জায়গা চায়। প্রথম শর্ত ভাঙে।
+   - (গ) Bubble sort-এর জায়গা কম লাগে, কিন্তু O(n²)। দ্বিতীয় শর্ত ভাঙে।
+   - (ঘ) Bogo sort এলোমেলো করতে থাকে যতক্ষণ না ভাগ্যক্রমে সাজানো হয়। এটি মজার উদাহরণ মাত্র, গড়ে n × n! হারে সময় লাগে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | কী দরকার | কোন sort |
    |---|---|
-   | Little extra memory + guaranteed O(n log n) | Heap sort |
-   | Stable + guaranteed O(n log n) | Merge sort |
-   | Fastest in practice on arrays | Quick sort |
-   | Data bigger than RAM (external sorting) | Merge sort |
-   | Linked list | Merge sort |
-   | Very small or nearly sorted data | Insertion sort |
-   | Fewest swaps (writes) | Selection sort |
+   | কম memory + নিশ্চিত O(n log n) | Heap sort |
+   | Stable + নিশ্চিত O(n log n) | Merge sort |
+   | Array-তে বাস্তবে সাধারণত দ্রুত | Quick sort |
+   | ছোট বা প্রায় sorted data | Insertion sort |
+   | সবচেয়ে কম swap | Selection sort |
 
-   - Heap sort: in-place, not stable, building the heap takes O(n).
+   - Heap sort in-place, কিন্তু stable নয়।
+   - n টি item থেকে heap বানাতে মোট O(n) সময় লাগে।
 
    </blockquote>
    </details>
@@ -460,26 +622,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) Time complexity O(n²).** Selection Sort always scans the whole unsorted part to find the minimum, so it does n(n−1)/2 comparisons for every input.
+   **সঠিক উত্তর: (c) Time complexity O(n²)।** Selection Sort প্রতি pass-এ বাকি পুরো অংশ খুঁজে দেখে, তাই n বাড়লে কাজ n²-এর হারে বাড়ে।
 
-   **Selection Sort** divides the array into a sorted part (left) and an unsorted part (right). In each pass it finds the smallest element in the unsorted part and swaps it into the first unsorted position. Finding the minimum needs n − 1 comparisons in the first pass, n − 2 in the second, and so on:
+   **আগে বেসিকটা বুঝি**
 
-   $(n-1) + (n-2) + \dots + 1 = \frac{n(n-1)}{2} = O(n^2)$
+   **Selection Sort**-এর নিয়ম: বাকি অংশের সবচেয়ে ছোট element-টি **select** (বাছাই) করো, তারপর সামনের ঘরের সঙ্গে swap করো।
 
-   It never stops early, even if the array is already sorted. So best, average and worst case are all O(n²).
+   `[4, 2, 3, 1]` সাজাই:
 
-   **Why the other options are wrong**
+   | Pass | সবচেয়ে ছোট | Comparison | Array |
+   |---|---|---|---|
+   | 1 | 1 | 3 | **1**, 2, 3, 4 |
+   | 2 | 2 | 2 | **1, 2**, 3, 4 |
+   | 3 | 3 | 1 | **1, 2, 3**, 4 |
 
-   - a) O(n) is wrong; even on sorted input it still does all the comparisons.
-   - b) It **is** comparison-based: it finds the minimum by comparing elements.
-   - d) It **is** in-place: it only swaps inside the array and needs O(1) extra memory.
+   খেয়াল করুন, প্রথম pass-এর পরই array সাজানো হয়ে গেছে। তবু Selection Sort তা টের পায় না, বাকি pass-ও চালায়।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - Selection Sort: O(n²) in all cases, in-place, **not stable**, comparison-based.
-   - It makes at most **n − 1 swaps**, the fewest of the simple sorts, so it is good when writing to memory is costly.
-   - Number of passes = n − 1.
-   - Not stable because a long-distance swap can jump an element over an equal one, e.g. [4a, 4b, 1] → [1, 4b, 4a].
+   - ধাপ ১: 4টি element-এ তুলনা 3 + 2 + 1 = 6টি।
+   - ধাপ ২: n টি element-এ তুলনা:
+
+   $$(n-1) + (n-2) + \dots + 1 = \frac{n(n-1)}{2}$$
+
+   - ধাপ ৩: এখানে সবচেয়ে বড় অংশ n²/2। Big-O-তে ধ্রুব সংখ্যা ও ছোট অংশ বাদ যায়, তাই **O(n²)**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) O(n) নয়। Sorted input-এও সে সব তুলনা করে।
+   - (b) এটি অবশ্যই comparison-based, কারণ তুলনা করেই সবচেয়ে ছোটটি খোঁজে।
+   - (d) এটি in-place। একই array-তে swap করে, বাড়তি জায়গা O(1)।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Best, average, worst তিনটিতেই O(n²)।
+   - Pass লাগে n−1টি, swap সর্বোচ্চ n−1টি। তাই যেখানে লেখা (write) ব্যয়বহুল, সেখানে কাজে লাগে।
+   - **Stable নয়।** যেমন `[4a, 4b, 1]`-এ 4a আর 1 swap হলে হয় `[1, 4b, 4a]`; দুই 4-এর ক্রম উল্টে গেল।
 
    </blockquote>
    </details>
@@ -496,30 +674,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) Time complexity, O(n log n).** Merge sort always splits the array in half and merges in linear time, giving O(n log n) in every case.
+   **সঠিক উত্তর: (b) Time complexity, O (n log n)।** Merge sort অর্ধেক করে ভাগ করে আর প্রতি level-এ n টি element জোড়া দেয়, তাই সময় n × log n হারে বাড়ে।
 
-   Merge sort is a divide and conquer sort. It cuts the array into two equal halves, sorts each half recursively, and then **merges** them: it compares the front items of the two sorted halves and copies the smaller one into a new array, again and again. Merging n items costs O(n), and halving gives about log₂ n levels, so the total is O(n log n).
+   **আগে বেসিকটা বুঝি**
 
-   Merge sort is also **stable**. A stable sort keeps equal items in their original order. When the two front items are equal, merge sort takes the one from the left half first, so equal items never swap places.
+   Merge sort-এর আসল কাজ হলো **merge**: দুটি sorted টুকরাকে মিলিয়ে একটি sorted টুকরা বানানো। `[2, 7]` আর `[3, 5]` merge করি:
 
-   **Why the other options are wrong**
+   | ধাপ | সামনের দুটি | কোনটি নিই | ফল |
+   |---|---|---|---|
+   | ১ | 2 ও 3 | 2 | 2 |
+   | ২ | 7 ও 3 | 3 | 2, 3 |
+   | ৩ | 7 ও 5 | 5 | 2, 3, 5 |
+   | ৪ | 7 একা | 7 | 2, 3, 5, 7 |
 
-   - a) O(n²) is the time of Bubble, Selection and Insertion sort, not merge sort.
-   - c) O(log n) is the time of binary search; no comparison sort can be that fast.
-   - d) "Not stable" is false; standard merge sort is stable.
+   প্রতিটি element একবার করে বসেছে। তাই n টি element merge করতে O(n) সময়।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Property | Merge sort |
+   - ধাপ ১: array অর্ধেক হতে হতে 1-এ নামতে প্রায় log₂ n বার ভাগ লাগে।
+   - ধাপ ২: প্রতি level-এ merge-এর কাজ O(n)।
+   - ধাপ ৩: মোট **O(n log n)**; best, average, worst সবখানে।
+
+   অপশনে stability-র কথাও আছে। **Stable** মানে সমান মানের element-দের আগের ক্রম ঠিক থাকা। Merge করার সময় দুই পাশে সমান মান পেলে বামেরটি আগে নেওয়া হয়, তাই ক্রম বদলায় না। অর্থাৎ merge sort stable।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) O(n²) হলো bubble, selection, insertion sort-এর সময়।
+   - (c) O(log n) binary search-এর সময়। সাজাতে হলে অন্তত সব element একবার দেখতেই হয়।
+   - (d) "Not stable" ভুল; প্রচলিত merge sort stable।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | বিষয় | Merge sort |
    |---|---|
-   | Time (best / avg / worst) | O(n log n) / O(n log n) / O(n log n) |
-   | Extra space | O(n) for arrays |
-   | Stable? | Yes |
-   | In-place? | No |
-   | Technique | Divide and conquer |
-   | Best used for | Linked lists, external sorting (data larger than RAM) |
+   | Time | সব case-এ O(n log n) |
+   | বাড়তি জায়গা (array) | O(n) |
+   | Stable | হ্যাঁ |
+   | In-place | না |
+   | কৌশল | Divide and conquer |
 
-   - Stable sorts: Bubble, Insertion, Merge, Counting, Radix. Unstable: Selection, Quick, Heap.
+   - কাজে লাগে linked list আর RAM-এর চেয়ে বড় data সাজাতে।
+   - Stable: Bubble, Insertion, Merge, Counting, Radix। Stable নয়: Selection, Quick, Heap।
 
    </blockquote>
    </details>
@@ -536,29 +731,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b. Sorted in decreasing order.** In a decreasing array every earlier element is bigger than every later one, so every pair is an inversion.
+   **সঠিক উত্তর: (b) Sorted in decreasing order।** বড় থেকে ছোট সাজানো array-তে সামনের প্রতিটি element পেছনের সবার চেয়ে বড়, তাই প্রতিটি জোড়াই inversion।
 
-   An **inversion** is a pair (A[i], A[j]) with i < j but A[i] > A[j]. It measures how far an array is from being sorted in increasing order.
+   **আগে বেসিকটা বুঝি**
 
-   Take [5, 4, 3, 2, 1]. The 5 forms an inversion with the 4 items after it, the 4 with 3 items, and so on. Total = 4 + 3 + 2 + 1 = 10. In general, every one of the n(n−1)/2 pairs is an inversion, which is the largest possible number.
+   প্রশ্নের সংজ্ঞাটি সহজ করে বলি। `A[i]` আর `A[j]` দুটি element, আর `i<j` মানে A[i] আগে বসেছে। যদি আগেরটি পরেরটির চেয়ে বড় হয় (`A[i]>A[j]`), তবে জোড়াটি একটি **inversion**। অর্থাৎ inversion মানে "উল্টো ক্রমে বসা জোড়া"।
 
-   **Why the other options are wrong**
+   ছোট থেকে বড় সাজানোর হিসাবে inversion যত বেশি, array তত বেশি এলোমেলো।
 
-   - a. Sorted in increasing order has **0** inversions, the minimum.
-   - c. An alternating order (e.g. 2, 1, 4, 3) has only some pairs out of order, so fewer than the maximum.
-   - d. "Both A and B" is wrong because increasing order gives the minimum, not the maximum.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: `[1, 2, 3, 4]` নিই। কোনো বড় সংখ্যা ছোটর আগে নেই, তাই inversion 0টি।
+   - ধাপ ২: `[4, 3, 2, 1]` নিই। এবার গুনি:
 
-   | Array | Inversions |
-   |---|---|
-   | Increasing (sorted) | 0 (minimum) |
-   | Decreasing (reverse sorted) | n(n − 1)/2 (maximum) |
-   | Random | about n(n − 1)/4 on average |
+   | Element | তার পরে থাকা ছোট element | সংখ্যা |
+   |---|---|---|
+   | 4 | 3, 2, 1 | 3 |
+   | 3 | 2, 1 | 2 |
+   | 2 | 1 | 1 |
 
-   - Bubble Sort swaps = Insertion Sort shifts = number of inversions.
-   - Inversions can be counted in O(n log n) with a modified merge sort.
-   - Example: [2, 4, 1, 3, 5] has 3 inversions: (2,1), (4,1), (4,3).
+   - ধাপ ৩: মোট 3 + 2 + 1 = 6। আর 4টি element থেকে জোড়া বানানো যায় 4 × 3 / 2 = 6টি। মানে সব জোড়াই inversion, এর বেশি হওয়া সম্ভব নয়।
+
+   তাই decreasing order-এ inversion সর্বোচ্চ।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Increasing order-এ inversion 0টি, অর্থাৎ সবচেয়ে কম।
+   - (c) একান্তর সাজানো array, যেমন `[2, 1, 4, 3]`-এ কিছু জোড়া উল্টো থাকে (এখানে মাত্র 2টি), সব নয়।
+   - (d) A-তে সর্বনিম্ন আর B-তে সর্বোচ্চ, তাই দুটি একসঙ্গে ঠিক হতে পারে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - সর্বোচ্চ inversion = n(n−1)/2, সর্বনিম্ন = 0।
+   - এলোমেলো array-তে গড়ে n(n−1)/4টি।
+   - Bubble sort-এর swap সংখ্যা = inversion-এর সংখ্যা।
+   - Merge sort একটু বদলে O(n log n) সময়ে inversion গোনা যায়।
+   - চর্চা: `[2, 4, 1, 3, 5]`-এ inversion 3টি: (2,1), (4,1), (4,3)।
 
    </blockquote>
    </details>
@@ -575,34 +783,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c. Merge sort.** Standard merge sort copies elements into a temporary array of size n while merging, so it needs O(n) extra memory and is not in-place.
+   **সঠিক উত্তর: (c) Merge sort।** Merge করার সময় merge sort আলাদা একটি array-তে element copy করে, তাই তার অনেক বাড়তি জায়গা লাগে।
 
-   An **in-place algorithm** transforms its input using only a small, constant amount of extra memory, O(1) (some definitions also allow O(log n) for a recursion stack). It works by swapping or shifting elements inside the same array.
+   **আগে বেসিকটা বুঝি**
 
-   - Insertion sort shifts elements inside the array and uses one temporary variable.
-   - Selection sort only swaps elements inside the array.
-   - Heap sort builds the heap inside the array itself and swaps the root to the end.
-   - Merge sort must merge two sorted halves; to do this in linear time it writes the merged result into a **separate auxiliary array** of size n, then copies it back. That extra O(n) space makes it not in-place.
+   **In-place algorithm** মানে যে algorithm data-র নিজের জায়গাতেই কাজ সেরে ফেলে। দু-একটি temporary variable লাগতে পারে, কিন্তু n বাড়লেও বাড়তি জায়গা বাড়ে না। একে লেখা হয় **O(1)** extra space।
 
-   **Why the other options are wrong**
+   ঘর গোছানোর মতো ভাবুন: জিনিসপত্র ঘরের ভেতরেই সরিয়ে গোছালে in-place। পাশের আরেকটি খালি ঘর লাগলে in-place নয়।
 
-   - a. Insertion sort: in-place, O(1) extra space.
-   - b. Selection sort: in-place, O(1) extra space.
-   - d. Heap sort: in-place, O(1) extra space.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   `[2, 7]` আর `[3, 5]` merge করে `[2, 3, 5, 7]` বানাতে চাই।
 
-   | Sort | In-place? | Stable? | Extra space |
+   - ধাপ ১: সামনের 2 আর 3 তুলনা করে 2 নিলাম।
+   - ধাপ ২: এরপর 3 বসাতে হবে দ্বিতীয় ঘরে। কিন্তু মূল array-র দ্বিতীয় ঘরে তখনও 7 বসে আছে। সরাসরি লিখলে 7 হারিয়ে যাবে।
+   - ধাপ ৩: তাই ফলটি আলাদা একটি array-তে লেখা হয়, পরে copy করে ফেরত আনা হয়।
+   - ধাপ ৪: n টি element-এর জন্য আলাদা array-ও n ঘরের। বাড়তি জায়গা **O(n)**, তাই in-place নয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Insertion sort একই array-তে element সরায়; লাগে শুধু একটি temporary variable।
+   - (b) Selection sort একই array-তে swap করে।
+   - (d) Heap sort array-কেই heap বানায়, আলাদা array নেয় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Sort | In-place | Stable | বাড়তি জায়গা |
    |---|---|---|---|
-   | Bubble | Yes | Yes | O(1) |
-   | Insertion | Yes | Yes | O(1) |
-   | Selection | Yes | No | O(1) |
-   | Heap | Yes | No | O(1) |
-   | Quick | Yes | No | O(log n) stack |
-   | Merge | **No** | Yes | O(n) |
-   | Counting | **No** | Yes | O(n + k) |
+   | Bubble, Insertion | হ্যাঁ | হ্যাঁ | O(1) |
+   | Selection, Heap | হ্যাঁ | না | O(1) |
+   | Quick | সাধারণত হ্যাঁ ধরা হয় | না | O(log n) stack |
+   | Merge | **না** | হ্যাঁ | O(n) |
+   | Counting | **না** | হ্যাঁ | O(n + k) |
 
-   - Only Merge sort is both stable and guaranteed O(n log n) among the common sorts; only Heap sort is both in-place and guaranteed O(n log n).
+   - Linked list-এ merge sort করলে আলাদা array লাগে না।
+   - নিশ্চিত O(n log n) আর in-place দুটোই চাইলে: Heap sort।
 
    </blockquote>
    </details>
@@ -619,28 +834,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Quick sort.** Quick sort runs in O(n log n) on average, while the other three options are O(n²) sorts.
+   **সঠিক উত্তর: (C) Quick sort।** Quick sort গড়ে O(n log n) সময় নেয়, আর বাকি তিনটি নেয় O(n²)। তাই data বেশি হলে quick sort অনেক দ্রুত।
 
-   **Quick sort** picks a *pivot* element and **partitions** the array: smaller items go to the left of the pivot and larger items to the right. The pivot is now in its final place. It then sorts the left and right parts the same way, recursively. With reasonable pivots the array is split roughly in half each time, giving about log n levels of O(n) work, so O(n log n). In practice it is often the fastest general sort because it works in-place and touches memory in order, which suits the CPU cache.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   কোন sort দ্রুত, তা বোঝা যায় n (মোট element) বাড়লে কাজ কত বাড়ে তা দেখে:
 
-   - A) Bubble sort is O(n²) on average and makes many swaps; it is usually the slowest of these.
-   - B) Selection sort is always O(n²), even on sorted data.
-   - D) Insertion sort is O(n²) on average; it is fast only on small or nearly sorted data.
+   | n | n × log₂ n (প্রায়) | n² |
+   |---|---|---|
+   | 8 | 24 | 64 |
+   | 1024 | 10,240 | 10,48,576 |
 
-   **Remember for the exam**
+   n = 1024 হলেই O(n²) sort-এর কাজ প্রায় 100 গুণ বেশি।
 
-   | Sort | Average | Worst | Note |
-   |---|---|---|---|
-   | Quick | n log n | n² | fastest in practice; worst case on sorted input with first/last pivot |
-   | Merge | n log n | n log n | stable, needs O(n) space |
-   | Heap | n log n | n log n | in-place, not stable |
-   | Insertion | n² | n² | best for small / nearly sorted data |
-   | Selection | n² | n² | fewest swaps |
-   | Bubble | n² | n² | simplest, usually slowest |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - Quick sort's worst case is avoided in practice with a random pivot or median-of-three.
+   Quick sort কেন কম কাজ করে:
+
+   - ধাপ ১: একটি element-কে **pivot** ধরে। ছোটগুলো তার বামে, বড়গুলো ডানে পাঠায়। একে বলে **partition**।
+   - ধাপ ২: এখন pivot নিজের আসল জায়গায়। বামের কাউকে আর ডানের কারও সঙ্গে তুলনা করতে হবে না। এখানেই প্রচুর কাজ বেঁচে যায়।
+   - ধাপ ৩: দুই পাশে আলাদা করে একই কাজ চলে। Pivot মোটামুটি মাঝামাঝি পড়লে প্রায় log n বার ভাগ, প্রতিবার O(n) কাজ, মোট **O(n log n)**।
+
+   Bubble, selection আর insertion sort এমন ভাগ করে না, তাই অনেক বেশি তুলনা করতে হয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Bubble sort গড়ে O(n²), সঙ্গে প্রচুর swap।
+   - (B) Selection sort সবসময় O(n²), sorted data-তেও।
+   - (D) Insertion sort গড়ে O(n²)। শুধু ছোট বা প্রায় sorted data-তে দ্রুত।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Sort | Average | Worst |
+   |---|---|---|
+   | Quick | n log n | n² |
+   | Merge | n log n | n log n |
+   | Heap | n log n | n log n |
+   | Bubble, Selection, Insertion | n² | n² |
+
+   - "সাধারণভাবে দ্রুত" বললে Quick sort; "worst case-এও O(n log n)" বললে Merge বা Heap sort।
+   - Quick sort-এর worst case এড়াতে random pivot বা median-of-three নেওয়া হয়।
 
    </blockquote>
    </details>
@@ -657,32 +890,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) Bubble sort.** The list is almost sorted (only 15 and 10 are out of order), and Bubble sort with an early-exit check finishes it in just two linear passes.
+   **সঠিক উত্তর: (a) Bubble sort।** List-টি প্রায় সাজানোই আছে, শুধু শেষের 15 আর 10 উল্টো; bubble sort একটি swap-এই তা ঠিক করে থেমে যায়।
 
-   An algorithm that runs faster on nearly sorted input is called **adaptive**. Optimized Bubble sort is adaptive: it stops as soon as a whole pass makes no swap.
+   **আগে বেসিকটা বুঝি**
 
-   Trace on S = {1, 2, 3, 8, 15, 10}:
+   `S = {1, 2, 3, 8, 15, 10}` ভালো করে দেখুন। 1, 2, 3, 8 ঠিক জায়গাতেই আছে।
 
-   - **Pass 1:** compare (1,2), (2,3), (3,8), (8,15): no swap. Compare (15,10): swap → {1, 2, 3, 8, 10, 15}. One swap was made, so continue.
-   - **Pass 2:** go through the array again: no swap at all. Stop.
+   **Bubble sort** পাশাপাশি দুটি element দেখে, উল্টো থাকলে swap করে। এর উন্নত রূপে একটি নিয়ম থাকে: পুরো এক **pass**-এ (একবার শুরু থেকে শেষ) কোনো swap না হলে বুঝে নেয় array সাজানো, আর থেমে যায়।
 
-   That is 9 comparisons (5 in pass 1, then 4 in pass 2, because the last item is already in place) and only 1 swap, which is O(n) work here.
+   যে sort প্রায় সাজানো data পেলে তাড়াতাড়ি শেষ করে, তাকে বলে **adaptive**।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - b) Merge sort always does its full O(n log n) splitting and merging, even on sorted data, and copies items to an extra array.
-   - c) Quick sort with the usual first/last-element pivot does very badly on nearly sorted data; the splits become uneven and it moves toward O(n²).
-   - d) Heap sort first rebuilds the array into a heap, which destroys the existing order, and then does O(n log n) work.
+   | Pass | কী দেখল | Swap | Array |
+   |---|---|---|---|
+   | 1 | (1,2), (2,3), (3,8), (8,15), (15,10) | 1টি | 1, 2, 3, 8, 10, 15 |
+   | 2 | (1,2), (2,3), (3,8), (8,10) | 0টি, তাই থামো | 1, 2, 3, 8, 10, 15 |
 
-   **Remember for the exam**
+   - ধাপ ১: প্রথম pass-এ 5টি তুলনা, 1টি swap।
+   - ধাপ ২: দ্বিতীয় pass-এ 4টি তুলনা, swap নেই।
+   - ধাপ ৩: মোট 9টি তুলনা আর মাত্র 1টি swap। এমন data-তে কাজ বাড়ে O(n) হারে।
 
-   | Input type | Best choice among common sorts |
-   |---|---|
-   | Nearly sorted | Insertion sort or optimized Bubble sort, O(n) |
-   | Already sorted | Insertion / Bubble finish in O(n); Quick sort (first pivot) hits O(n²) |
-   | Large random data | Quick sort (average), Merge or Heap sort (guaranteed) |
+   একটি কথা সৎভাবে জেনে রাখুন: মাত্র 6টি element-এ merge sort-ও 7টি তুলনায় কাজ সারে। কিন্তু তাকে সব ভাগ, recursion আর আলাদা array-তে copy করতেই হয়। প্রশ্নকর্তা আসলে জানতে চান, **প্রায় sorted** data-র সুবিধা কে নিতে পারে।
 
-   - Best case of Bubble sort is O(n) only with the "no swap → stop" flag.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Merge sort data সাজানো থাকলেও পুরো O(n log n) কাজ করে।
+   - (c) Quick sort-এ প্রথম বা শেষ element pivot হলে প্রায় sorted data-তে ভাগ অসমান হয়, সময় O(n²)-এর দিকে যায়।
+   - (d) Heap sort আগে heap বানাতে গিয়ে সাজানো ক্রমটাই ভেঙে ফেলে, তারপর O(n log n) কাজ করে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - প্রায় sorted data → **Insertion sort** বা উন্নত **Bubble sort**, O(n)-এর কাছাকাছি।
+   - এলোমেলো বড় data → Quick, Merge বা Heap sort।
+   - আগে থামার নিয়ম না থাকলে bubble sort sorted data-তেও O(n²)।
 
    </blockquote>
    </details>
@@ -699,26 +940,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Binary heap.** Inserting into a binary heap works like one step of insertion sort: the new item is placed at the end and then moved up step by step, using a temporary variable, until it reaches its correct place.
+   **সঠিক উত্তর: (a) Binary heap।** Binary heap-এ নতুন element ঢোকানো হয় শেষে রেখে, তারপর ঠিক জায়গা না পাওয়া পর্যন্ত সরিয়ে সরিয়ে; insertion sort-ও এভাবেই element ঢোকায়।
 
-   In **insertion sort**, the next element is held in a temporary variable (the *key*). Larger elements in the sorted part are shifted one place to the right, and the key is dropped into the gap that is left.
+   **আগে বেসিকটা বুঝি**
 
-   A **binary heap** is a complete binary tree stored in an array, where each parent is larger (max-heap) or smaller (min-heap) than its children. To insert a value, you put it in the next free slot at the end of the array and then *sift it up*: while it is larger than its parent, the parent moves down and the new item moves up. This is the same "hold the item, shift the others, place it in the gap" idea, done along the path from the leaf to the root.
+   - **Insertion sort:** বামের অংশ সাজানো। নতুন element-টি (**key**) হাতে তুলে নিই। তার চেয়ে বড়গুলো এক ঘর করে সরে, ফাঁকা জায়গায় key বসে।
+   - **Binary heap:** এমন একটি tree, যা array-তে রাখা হয়। **Max-heap**-এ প্রতিটি parent তার child-দের চেয়ে বড় বা সমান।
 
-   ![Inserting 15 into a max heap: 15 is added at the end, then moved up past 3 and 10 until it becomes the root](images/data-structure-max-heap-insertion.png)
-   *Figure: Insertion in a max heap (sift-up). Source: GeeksforGeeks.*
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong**
+   ![Max heap-এ 15 ঢোকানো: প্রথমে একদম শেষে বসে, পরে 3 ও 10-কে নামিয়ে নিজে উপরে ওঠে](images/data-structure-max-heap-insertion.png)
+   *কালো ঘরের 15 কীভাবে উপরে উঠল, দেখুন। Source: GeeksforGeeks.*
 
-   - (b) Quick sort partitions the array around a pivot; it is divide and conquer.
-   - (c) Merge sort splits the array and merges halves; it is divide and conquer.
-   - (d) Radix sort sorts digit by digit without comparing whole keys.
+   - ধাপ ১: 15 বসল প্রথম খালি জায়গায়, অর্থাৎ শেষে।
+   - ধাপ ২: তার parent 3, যা 15-এর চেয়ে ছোট। তাই 3 নিচে নামল, 15 উপরে উঠল।
+   - ধাপ ৩: এবার parent 10, সেটিও ছোট। 10 নামল, 15 একদম উপরে (root) উঠল।
 
-   **Remember for the exam**
+   মিলিয়ে দেখি:
 
-   - Heap insertion: O(log n) worst case (height of the tree). Delete max/min: O(log n). Build heap from n items: O(n).
-   - In the array form, the parent of index i is at (i − 1)/2; children are at 2i + 1 and 2i + 2.
-   - Heap sort is closer to **selection sort**: it repeatedly takes out the largest item.
+   | | Insertion sort | Heap-এ insert |
+   |---|---|---|
+   | কোন পথে চলে | sorted অংশ ধরে বামে | child থেকে parent ধরে উপরে |
+   | কাকে সরায় | বড় element-দের | ছোট parent-দের |
+   | কখন থামে | ঠিক জায়গা পেলে | ঠিক জায়গা পেলে |
+
+   "হাতে ধরো, অন্যদের সরাও, ফাঁকায় বসাও": দুই জায়গায় একই কৌশল। প্রশ্নটির ভাষা একটু অস্পষ্ট, তবে মিলটি এই insert করার ধরনে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Quick sort pivot ধরে array ভাগ করে।
+   - (c) Merge sort অর্ধেক করে ভাগ করে, তারপর জোড়া দেয়।
+   - (d) Radix sort digit ধরে ধরে সাজায়, পুরো মান তুলনা করে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Heap-এ insert ও সবচেয়ে বড়টি delete: দুটিই O(log n)। n টি item থেকে heap বানানো: O(n)।
+   - Index 0 থেকে শুরু হলে i-এর parent = (i−1)/2, child = 2i+1 ও 2i+2।
+   - **Heap sort** কিন্তু **selection sort**-এর মতো: বারবার সবচেয়ে বড়টি বেছে নেয়।
 
    </blockquote>
    </details>
@@ -735,27 +993,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Quick Sort.** Quick Sort's partition step swaps elements that are far apart, so two equal keys can end up in the opposite order. This is the answer the standard (GeeksforGeeks) version of this question gives.
+   **সঠিক উত্তর: (B) Quick Sort।** Quick Sort দূরের দুটি element-এর জায়গা বদলায়, তাই সমান মানের দুটি element-এর আগের ক্রম উল্টে যেতে পারে।
 
-   A **stable** sort keeps items with equal keys in the same relative order they had in the input. Example: sort students by marks; if Rahim (80) came before Karim (80), a stable sort keeps Rahim before Karim. This matters when you sort by one field after another.
+   **আগে বেসিকটা বুঝি**
 
-   In Quick Sort's partition, an element can jump over many others, including an equal one, in a single swap. So the original order of equal keys is lost.
+   **Stable** sort মানে সমান মানের element-গুলো শুরুতে যে ক্রমে ছিল, সাজানোর পরেও সেই ক্রমে থাকে।
 
-   Note: typical Selection Sort is **also unstable**, because it swaps the minimum with the first unsorted element, which can move an equal element behind its twin (e.g. [4a, 4b, 1] → [1, 4b, 4a]). So option A is also technically correct; Quick Sort is the expected answer because it is the textbook example.
+   ধরুন, নম্বর ধরে ছাত্র সাজাচ্ছেন। শুরুতে Rahim (80) ছিল Karim (80)-এর আগে:
 
-   **Why the other options are wrong**
+   | শুরুতে | Stable sort | Stable নয়, এমন sort |
+   |---|---|---|
+   | Rahim 80 | Salma 70 | Salma 70 |
+   | Karim 80 | Rahim 80 | Karim 80 |
+   | Salma 70 | Karim 80 | Rahim 80 |
 
-   - A) Selection Sort is also unstable (see the note above), but it is not the key's intended answer.
-   - C) Merge sort is stable: when two front items are equal, it takes the one from the left half first.
-   - D) Insertion Sort is stable: it stops shifting when it meets an equal item, so it never passes it.
+   দুটিই নম্বর অনুযায়ী ঠিক, কিন্তু শেষেরটিতে Rahim আর Karim উল্টে গেছে।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Stable | Not stable |
+   - ধাপ ১: Quick Sort **partition** করার সময় ছোটগুলোকে pivot-এর বামে, বড়গুলোকে ডানে পাঠায়।
+   - ধাপ ২: এজন্য একটি element এক swap-এ অনেক ঘর লাফিয়ে যেতে পারে, মাঝে সমান মানের কেউ থাকলেও।
+   - ধাপ ৩: তাই ক্রমের নিশ্চয়তা নেই, অর্থাৎ stable নয়।
+
+   **প্রশ্নটির একটি দুর্বলতা:** সাধারণ Selection Sort-ও **stable নয়**। যেমন `[4a, 4b, 1]`-এ 4a আর 1 swap হলে হয় `[1, 4b, 4a]`। তাই অপশন (A)-ও আসলে ঠিক। প্রশ্নকর্তার দেওয়া উত্তর Quick Sort, পরীক্ষায় এমন প্রশ্নে সেটিই বাছুন।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Selection Sort-ও stable নয় (উপরে দেখুন), তবে দেওয়া উত্তর এটি নয়।
+   - (C) Merge sort-এ দুই পাশে সমান মান পেলে বামেরটি আগে নেওয়া হয়, তাই stable।
+   - (D) Insertion Sort সমান মান পেলে থেমে যায়, তাকে টপকায় না, তাই stable।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Stable | Stable নয় |
    |---|---|
-   | Bubble, Insertion, Merge, Counting, Radix, Bucket, Tim sort | Selection, Quick, Heap, Shell |
+   | Bubble, Insertion, Merge, Counting, Radix | Selection, Quick, Heap, Shell |
 
-   - Any unstable sort can be made stable by comparing (key, original index), at the cost of extra space.
+   - এই তালিকা প্রচলিত রূপের জন্য; কোড বদলে অন্য রকমও লেখা যায়।
+   - মানের সঙ্গে শুরুর index-ও তুলনা করলে যেকোনো sort-কে stable বানানো যায়, তবে বাড়তি জায়গা লাগে।
 
    </blockquote>
    </details>
@@ -772,27 +1047,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) Merge sort.** When data (1 GB) is bigger than main memory (100 MB), we must use **external sorting**, and the standard external sort is external merge sort.
+   **সঠিক উত্তর: (D) Merge sort।** Data RAM-এর চেয়ে 10 গুণ বড়, তাই টুকরা টুকরা করে সাজিয়ে পরে জোড়া দিতে হবে; merge sort ঠিক এই কাজটিই করে।
 
-   **External sorting** means sorting data that does not fit in RAM and must stay on disk. Disk is slow, especially for jumping around (random access), so the method must read and write data in long sequential runs. External merge sort works in two phases:
+   **আগে বেসিকটা বুঝি**
 
-   - **Run phase:** read about 100 MB at a time (about 10 chunks), sort each chunk in RAM, and write it back to disk as a sorted *run*.
-   - **Merge phase:** do a k-way merge of the 10 sorted runs. Keep only the front part of each run in memory, repeatedly pick the smallest front item (often with a min-heap), and write it to the output file.
+   - **Main memory** মানে RAM। CPU যে data নিয়ে কাজ করবে, তা RAM-এ আনতে হয়।
+   - এখানে RAM মাত্র 100MB, data 1GB। একবারে সব আনা যাবে না, বাকিটা থাকবে disk-এ।
+   - এমন অবস্থায় সাজানোকে বলে **external sorting**। আর সব data RAM-এ ধরলে **internal sorting**।
+   - Disk-এ এদিক-ওদিক লাফিয়ে পড়া খুব ধীর; পরপর পড়ে যাওয়া তুলনায় অনেক দ্রুত।
 
-   Merging only reads each run from start to end, so it suits disk storage perfectly.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong**
+   ![1 GB data-র 100 MB করে টুকরা RAM-এ sort হয়ে sorted run হচ্ছে, তারপর সব run merge হয়ে sorted 1 GB](images/algorithm-external-merge-sort-0020.svg)
+   *বাম থেকে ডানে দেখুন: টুকরা, sorted run, তারপর একসঙ্গে merge।*
 
-   - A) Heap sort jumps between parent and child positions all over the array; on disk that means very slow random reads.
-   - B) Insertion sort is O(n²) and shifts data constantly; impossible on 1 GB.
-   - C) Quick sort's partition swaps items across the whole data set, which also needs random access to the full 1 GB.
+   - ধাপ ১: 1GB-কে 100MB করে ভাগ করলে প্রায় 1000 / 100 = 10টি টুকরা।
+   - ধাপ ২: প্রতিটি টুকরা RAM-এ এনে সাজিয়ে disk-এ ফেরত লিখি। প্রতিটি sorted টুকরার নাম **run**।
+   - ধাপ ৩: 10টি run-এর শুধু সামনের অল্প অংশ RAM-এ আনি। সামনের element-গুলোর মধ্যে সবচেয়ে ছোটটি নিয়ে ফলাফলে লিখি, বারবার।
 
-   **Remember for the exam**
+   প্রতিটি run শুরু থেকে শেষ পর্যন্ত পরপর পড়া হয়, disk-এ লাফাতে হয় না।
 
-   - External sorting → **Merge sort** (k-way merge with a min-heap).
-   - Internal sorting = all data fits in RAM; external = it does not.
-   - Linked list → Merge sort; little extra memory → Heap sort.
-   - External merge sort time is O(N log N) overall; the real cost is counted in disk I/O passes.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Heap sort parent আর child-এর মধ্যে লাফায়; disk-এ তা খুব ধীর।
+   - (B) Insertion sort O(n²), আর বারবার data সরায়। এত বড় data-তে চলবে না।
+   - (C) সাধারণ quick sort-এর partition ধরে নেয় পুরো data হাতের কাছে (RAM-এ) আছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - External sorting → **Merge sort** (external merge sort)।
+   - একসঙ্গে k টি run জোড়া দেওয়াকে বলে **k-way merge**; সবচেয়ে ছোটটি খুঁজতে min-heap লাগে।
+   - External sorting-এ আসল খরচ disk থেকে পড়া-লেখা (I/O)।
+   - Linked list → Merge sort; কম বাড়তি memory → Heap sort।
 
    </blockquote>
    </details>
@@ -809,23 +1095,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) O(n²).** A random pivot makes bad splits very unlikely, but it cannot rule them out, so the worst case is still O(n²). The expected time is O(n log n).
+   **সঠিক উত্তর: (B) O(n²)।** Pivot random হলেও ভাগ্য খুব খারাপ হলে প্রতিবার সবচেয়ে বাজে pivot পড়তে পারে, তখন সময় O(n²)।
 
-   Quicksort's speed depends on the pivot. A good pivot splits the array into two similar halves: about log n levels, O(n log n). The worst pivot is the smallest or largest element: one side is empty, the other has n − 1 items. If that happens at every step, the work is n + (n−1) + … + 1 = n(n+1)/2, which is O(n²).
+   **আগে বেসিকটা বুঝি**
 
-   In normal quicksort with the first or last element as pivot, a sorted array causes this every time. **Randomized quicksort** picks the pivot at random, so no fixed input is always bad. However, with very bad luck the random choice can still be the minimum or maximum at every step. The probability is tiny, but the worst-case bound remains O(n²).
+   Quicksort একটি **pivot** বেছে ছোটগুলো বামে, বড়গুলো ডানে রাখে, তারপর দুই পাশে একই কাজ করে।
 
-   **Why the other options are wrong**
+   - Pivot মাঝামাঝি পড়লে দুই পাশ প্রায় সমান। কাজ তাড়াতাড়ি শেষ।
+   - Pivot সবচেয়ে ছোট বা সবচেয়ে বড় হলে একপাশ খালি। পুরো একটি partition করে মাত্র একটি element কমল।
 
-   - A) O(n) is impossible for a comparison sort; it is even below the Ω(n log n) lower bound.
-   - C) O(n log n) is the **expected** (average) time, not the worst case.
-   - D) O(n!) is the number of possible orderings of n items, not quicksort's running time.
+   সাধারণ quicksort-এ প্রথম element pivot হলে sorted array-তে প্রতিবারই এই খারাপ অবস্থা হয়। **Randomized** quicksort এলোমেলো pivot নেয়, যাতে কোনো নির্দিষ্ট input সবসময় খারাপ না হয়।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - Randomized quicksort: expected O(n log n), worst O(n²), expected comparisons about 1.39 n log₂ n.
-   - Worst-case recurrence: T(n) = T(n−1) + O(n) = O(n²). Best: T(n) = 2T(n/2) + O(n) = O(n log n).
-   - To guarantee O(n log n), use the median-of-medians pivot or switch to Heap sort (Introsort does this).
+   "Worst case" মানে সবচেয়ে খারাপ যা ঘটতে পারে, তার সম্ভাবনা যত কমই হোক। n = 5 ধরি, প্রতিবার সবচেয়ে ছোটটি pivot পড়ল:
+
+   | ধাপ | বাকি element | এই ধাপে কাজ (প্রায়) |
+   |---|---|---|
+   | ১ | 5 | 5 |
+   | ২ | 4 | 4 |
+   | ৩ | 3 | 3 |
+   | ৪ | 2 | 2 |
+   | ৫ | 1 | 1 |
+
+   মোট 5 + 4 + 3 + 2 + 1 = 15। সাধারণভাবে:
+
+   $$n + (n-1) + \dots + 1 = \frac{n(n+1)}{2}$$
+
+   এখানে বড় অংশটি n²/2, তাই **O(n²)**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) O(n) সময়ে কোনো comparison sort সব input সাজাতে পারে না।
+   - (C) O(n log n) হলো **expected** বা গড় সময়। প্রশ্ন worst case-এর, এটাই ফাঁদ।
+   - (D) O(n!) হলো n টি element কতভাবে সাজানো যায় তার সংখ্যা, quicksort-এর সময় নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Randomized quicksort: expected O(n log n), worst O(n²)।
+   - গড়ে তুলনা লাগে প্রায় 2n ln n, যা প্রায় 1.39 n log₂ n।
+   - Worst case: T(n) = T(n−1) + O(n)। Best case: T(n) = 2T(n/2) + O(n)।
+   - Worst case-ও O(n log n) চাইলে median-of-medians pivot, অথবা **introsort** (খারাপ দেখলে heap sort-এ চলে যায়)।
 
    </blockquote>
    </details>
@@ -842,30 +1152,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) O(n²).** Bubble sort makes up to n − 1 passes, and each pass makes up to n − 1 comparisons, so its average and worst-case time is O(n²).
+   **সঠিক উত্তর: (C) O(n²)।** Bubble sort বারবার পুরো array ঘুরে পাশাপাশি element তুলনা করে, তাই n দ্বিগুণ হলে কাজ প্রায় চারগুণ হয়।
 
-   Bubble sort compares each pair of neighbouring elements and swaps them if they are in the wrong order. After pass 1 the largest item sits at the end; after pass 2 the second largest is in place, and so on. The comparisons are:
+   **আগে বেসিকটা বুঝি**
 
-   $(n-1) + (n-2) + \dots + 1 = \frac{n(n-1)}{2} \approx \frac{n^2}{2}$
+   - **Complexity** বলে, element-এর সংখ্যা n বাড়লে কাজ কী হারে বাড়ে।
+   - **Bubble sort** পাশাপাশি দুটি element দেখে, বামেরটি বড় হলে জায়গা বদলায়। একবার শেষ পর্যন্ত গেলে তাকে বলে এক **pass**।
+   - প্রতি pass-এ বাকিদের মধ্যে সবচেয়ে বড়টি শেষে পৌঁছায়, তাই পরের pass-এ একটি element কম দেখতে হয়।
 
-   Dropping constants and smaller terms gives **O(n²)**. Only the optimized version (stop when a pass makes no swap) on an already sorted array finishes in O(n), and that is the best case, not "the complexity".
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong**
+   - ধাপ ১: 5টি element হলে তুলনা লাগে 4 + 3 + 2 + 1 = 10টি।
+   - ধাপ ২: n টি element হলে:
 
-   - A) O(n) is only the best case of optimized bubble sort on sorted input.
-   - B) O(log n) is binary search; no sort can look at all n items in less than O(n).
-   - D) O(n log n) is the time of Merge, Heap and (average) Quick sort.
+   $$(n-1) + (n-2) + \dots + 1 = \frac{n(n-1)}{2}$$
 
-   **Remember for the exam**
+   - ধাপ ৩: গুণ করলে n²/2 − n/2। n বড় হলে n²/2-ই আসল অংশ।
+   - ধাপ ৪: Big-O-তে ধ্রুব সংখ্যা 1/2 আর ছোট অংশ বাদ যায়, থাকে **O(n²)**।
 
-   | Bubble sort | Value |
+   প্রশ্নে best, average বা worst কিছু বলা না থাকলে সাধারণত average বা worst case ধরা হয়। Bubble sort-এ দুটিই O(n²)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) O(n) শুধু best case: array আগে থেকেই sorted, আর swap না হলে থামার নিয়ম আছে।
+   - (B) O(log n) হলো binary search-এর সময়। সাজাতে গেলে অন্তত সব element দেখতে হয়।
+   - (D) O(n log n) হলো merge sort, heap sort আর গড়ে quick sort-এর সময়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Bubble sort | মান |
    |---|---|
-   | Best case | O(n) (sorted input, with early-exit flag) |
-   | Average / Worst | O(n²) |
-   | Comparisons (no early exit) | n(n − 1)/2 |
-   | Swaps, worst case | n(n − 1)/2 (reverse order) |
-   | Extra space | O(1), in-place |
-   | Stable? | Yes |
+   | Best | O(n), আগে থামার নিয়ম থাকলে |
+   | Average, Worst | O(n²) |
+   | সর্বোচ্চ তুলনা ও swap | n(n−1)/2 |
+   | বাড়তি জায়গা | O(1) |
+   | Stable, In-place | দুটিই হ্যাঁ |
 
    </blockquote>
    </details>
@@ -882,33 +1203,54 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) O(n²) Comparisons.** Bubble sort compares neighbouring pairs in n − 1 passes, which adds up to n(n − 1)/2 comparisons, that is O(n²).
+   **সঠিক উত্তর: (A) O(n²) Comparisons।** Bubble sort প্রতি pass-এ পাশাপাশি জোড়াগুলো তুলনা করে, আর সব pass মিলিয়ে তুলনার সংখ্যা n²-এর হারে বাড়ে।
 
-   Count the comparisons of plain Bubble sort on n items:
+   **আগে বেসিকটা বুঝি**
 
-   - pass 1: n − 1 comparisons (the largest item reaches the end),
-   - pass 2: n − 2 comparisons,
-   - …
-   - last pass: 1 comparison.
+   **Comparison** মানে "এই দুটির মধ্যে কোনটি বড়?" একবার দেখা। Bubble sort-এ দুটি loop থাকে:
 
-   Total = (n − 1) + (n − 2) + … + 1 = **n(n − 1)/2 ≈ n²/2**. In Big-O we drop the constant 1/2 and the smaller term, so it is **O(n²)**. With the early-exit flag, a sorted input needs only one pass (n − 1 comparisons), but the average and worst cases are still O(n²).
+   ```c
+   for (i = 0; i < n - 1; i++)
+       for (j = 0; j < n - 1 - i; j++)
+           if (a[j] > a[j + 1])   // একটি comparison
+               swap(a[j], a[j + 1]);
+   ```
 
-   **Why the other options are wrong**
+   - বাইরের loop বলে কততম pass চলছে।
+   - ভেতরের loop পাশাপাশি দুটি করে element তুলনা করে।
+   - `- i` আছে, কারণ আগের pass-গুলোতে শেষের i টি element জায়গা পেয়ে গেছে।
 
-   - B) and D) O(n) comparisons happen only in the best case (already sorted, with the early-exit flag). (These two options are printed the same.)
-   - C) O(n log n) comparisons belong to Merge sort, Heap sort and average Quick sort.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   n = 4 ধরে ভেতরের loop কতবার চলে, দেখি:
 
-   | Sort | Comparisons (worst) | Swaps (worst) |
+   | i | j-এর মান | Comparison |
+   |---|---|---|
+   | 0 | 0, 1, 2 | 3 |
+   | 1 | 0, 1 | 2 |
+   | 2 | 0 | 1 |
+
+   - ধাপ ১: মোট 3 + 2 + 1 = 6 = 4 × 3 / 2।
+   - ধাপ ২: n-এর জন্য সূত্র **n(n−1)/2**, যা প্রায় n²/2।
+   - ধাপ ৩: ধ্রুব 1/2 বাদ দিলে **O(n²)** comparisons।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) O(n) তুলনা লাগে শুধু best case-এ: array আগে থেকেই sorted, আর swap না হলে থামার নিয়ম আছে।
+   - (C) O(n log n) তুলনা লাগে merge sort, heap sort আর গড়ে quick sort-এ।
+   - (D) এটি (B)-এর হুবহু একই লেখা, ছাপার ভুল হতে পারে। একই কারণে ভুল।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Sort | Comparison (worst) | Swap বা সরানো (worst) |
    |---|---|---|
    | Bubble | n(n−1)/2 | n(n−1)/2 |
-   | Selection | n(n−1)/2 (always) | n − 1 |
-   | Insertion | n(n−1)/2 | n(n−1)/2 shifts |
-   | Merge | about n log₂ n | – (copies) |
+   | Selection | n(n−1)/2, সবসময় | n−1 |
+   | Insertion | n(n−1)/2 | n(n−1)/2 |
+   | Merge | প্রায় n log₂ n | copy করে |
 
-   - Bubble, Selection and Insertion sort are the "quadratic" O(n²) sorts.
-   - Lower bound for any comparison sort: Ω(n log n) comparisons.
+   - একটির ভেতর আরেকটি loop, দুটিই n-এর ওপর নির্ভর করে চললে সাধারণত O(n²)।
+   - যেকোনো comparison sort-এর worst case-এর নিচের সীমা Ω(n log n)।
 
    </blockquote>
    </details>
@@ -925,33 +1267,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Divide and conquer.** Quicksort splits the array around a pivot into two smaller parts, sorts each part recursively, and needs no work to combine them.
+   **সঠিক উত্তর: (B) Divide and conquer।** Quicksort pivot দিয়ে array-কে দুই ভাগ করে, তারপর দুই ভাগ আলাদা করে সাজায়।
 
-   **Divide and conquer** breaks a problem into smaller sub-problems of the same kind, solves them recursively, and combines the results. Quicksort follows it like this:
+   **আগে বেসিকটা বুঝি**
 
-   - **Divide:** choose a *pivot* and *partition* the array so that smaller items are on its left and larger items on its right. The pivot is now in its final position.
-   - **Conquer:** sort the left part and the right part recursively.
-   - **Combine:** nothing to do, because both parts are sorted in place around the pivot.
+   অপশনগুলো চারটি আলাদা সমস্যা সমাধানের কৌশল:
 
-   ![Quick sort on 10, 30, 40, 90, 80 with pivot 40: the left part 10, 30 and the right part 90, 80 are sorted by recursive calls](images/algorithm-quick-sort-partition-recursion.webp)
-   *Figure: Quick sort partitions around the pivot and recurses on both sides. Source: GeeksforGeeks.*
+   | কৌশল | সহজ কথায় |
+   |---|---|
+   | Brute force | সব সম্ভাবনা একে একে চেষ্টা করা |
+   | Divide and conquer | বড় কাজ একই ধরনের ছোট কাজে ভাগ করা |
+   | Greedy | প্রতি ধাপে তখন যা সবচেয়ে ভালো, তা-ই নেওয়া |
+   | Dynamic programming | ছোট উত্তর লিখে রেখে আবার ব্যবহার করা |
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - A) Brute force tries every possibility (e.g. checking all n! orderings); quicksort does not.
-   - C) A greedy algorithm makes one locally best choice and never revisits it (e.g. Huffman, Kruskal); quicksort recursively splits instead.
-   - D) Dynamic programming stores answers to overlapping sub-problems in a table; quicksort's sub-problems do not overlap.
+   ![10, 30, 40, 90, 80 array-তে pivot 40; বামে 10, 30 এবং ডানে 90, 80 আলাদা করে সাজানো হবে](images/algorithm-quick-sort-partition-recursion.webp)
+   *মাঝের 40 হলো pivot, সে নিজের জায়গায় বসে গেছে। Source: GeeksforGeeks.*
 
-   **Remember for the exam**
+   - ধাপ ১ (divide): 40-এর চেয়ে ছোট 10, 30 বামে; বড় 90, 80 ডানে।
+   - ধাপ ২ (conquer): বাম আর ডান অংশে আবার quicksort চালাই। ডানের 90, 80 হয়ে যায় 80, 90।
+   - ধাপ ৩ (combine): কিছু করতে হয় না। বামের সবাই 40-এর ছোট, ডানের সবাই বড়, তাই পুরো array-ই সাজানো: 10, 30, 40, 80, 90।
+
+   ভাগ করো, ছোট অংশ সমাধান করো: এটাই divide and conquer।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Brute force হলে সব রকম সাজানো ক্রম চেষ্টা করতে হতো; quicksort তা করে না।
+   - (C) Greedy-র উদাহরণ Huffman coding, Kruskal, Prim, Dijkstra।
+   - (D) Dynamic programming-এ একই ছোট সমস্যা বারবার আসে। Quicksort-এর দুই ভাগ সম্পূর্ণ আলাদা, তাই লিখে রাখার কিছু নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
 
    | | Quick sort | Merge sort |
    |---|---|---|
-   | Hard step | Divide (partition) | Combine (merge) |
-   | Easy step | Combine (nothing) | Divide (cut in middle) |
+   | আসল পরিশ্রম | ভাগ করায় | জোড়া দেওয়ায় |
    | Worst time | O(n²) | O(n log n) |
-   | In-place / Stable | Yes / No | No / Yes |
+   | Stable | না | হ্যাঁ |
+   | Array-তে আলাদা জায়গা | O(log n) stack | O(n) |
 
-   - Other divide and conquer algorithms: Binary search, Strassen's matrix multiplication, closest pair of points.
+   - আরও divide and conquer: Binary search, Strassen-এর matrix multiplication, closest pair of points।
 
    </blockquote>
    </details>
@@ -968,28 +1323,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) O(n²).** Bubble sort's average and worst-case running time is O(n²) because it compares every neighbouring pair in up to n − 1 passes.
+   **সঠিক উত্তর: (C) O(n²)।** Bubble sort-এ একটি loop-এর ভেতরে আরেকটি loop চলে, দুটিই প্রায় n বার, তাই কাজ প্রায় n × n।
 
-   Bubble sort works with two nested loops. The inner loop goes through the array and swaps any two neighbours that are out of order, so the largest remaining item "bubbles" to the end. The outer loop repeats this up to n − 1 times. Total comparisons = (n−1) + (n−2) + … + 1 = n(n−1)/2, which grows like n², so the time is **O(n²)**.
+   **আগে বেসিকটা বুঝি**
 
-   If the array is already sorted and the code stops when a pass makes no swap, it needs only one pass, O(n). That is the best case only.
+   Bubble sort-কে দুই ভাগে ভাবুন:
 
-   **Why the other options are wrong**
+   - **ভেতরের কাজ:** array-র শুরু থেকে শেষ পর্যন্ত হেঁটে পাশাপাশি দুটি element দেখা, উল্টো থাকলে জায়গা বদলানো। এতে একটি element (বাকিদের মধ্যে সবচেয়ে বড়) শেষে ঠিক জায়গা পায়।
+   - **বাইরের কাজ:** ভেতরের কাজটি বারবার করা, কারণ প্রতিবারে নিশ্চিতভাবে একটি element-ই ঠিক জায়গায় বসে।
 
-   - A) O(n) is the best case of optimized bubble sort, not its general complexity.
-   - B) O(log n) is the time of binary search.
-   - D) O(n log n) is the time of efficient sorts such as Merge sort and Heap sort.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: একটি element ছাড়া বাকি সবাইকে বসাতে সর্বোচ্চ n−1 বার হাঁটতে হয়।
+   - ধাপ ২: প্রথমবার হাঁটতে n−1টি তুলনা, পরেরবার n−2টি, শেষে 1টি।
+   - ধাপ ৩: যোগফল n(n−1)/2। n দশগুণ হলে কী হয় দেখুন:
 
-   | Bubble sort | |
+   | n | তুলনা n(n−1)/2 |
    |---|---|
-   | Best | O(n) |
-   | Average | O(n²) |
-   | Worst | O(n²) (reverse-sorted input) |
-   | Space | O(1) |
-   | Stable / In-place | Yes / Yes |
-   | Passes needed (worst) | n − 1 |
+   | 10 | 45 |
+   | 100 | 4,950 |
+   | 1000 | 4,99,500 |
+
+   n দশগুণ হলে কাজ প্রায় 100 গুণ, মানে 10²। এই বাড়ার হারকেই লেখা হয় **O(n²)**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) O(n) হলে n দশগুণে কাজও দশগুণ হতো। এটি শুধু sorted input-এ, আগে থামার নিয়ম থাকলে।
+   - (B) O(log n) হলো binary search-এর সময়।
+   - (D) O(n log n) হলো merge sort ও heap sort-এর সময়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Bubble sort: Best O(n), Average O(n²), Worst O(n²)।
+   - Worst case হয় উল্টো সাজানো input-এ; তখন pass লাগে n−1টি।
+   - বাড়তি জায়গা O(1), তাই in-place; আর stable-ও।
+   - Bubble, Selection, Insertion: তিনটিরই গড় সময় O(n²)।
 
    </blockquote>
    </details>
@@ -1006,32 +1374,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Bubble Sort.** Bubble sort takes O(n²) time on average, while Quick sort and Heap sort take O(n log n), so Bubble sort is the slowest here.
+   **সঠিক উত্তর: (A) Bubble Sort।** Bubble sort গড়ে O(n²) সময় নেয়, আর quick sort ও heap sort নেয় O(n log n); তাই bubble sort সবচেয়ে ধীর।
 
-   The speed of a sort is compared by how its running time grows with the input size n:
+   **আগে বেসিকটা বুঝি**
 
-   - **Bubble sort** compares neighbouring items in up to n − 1 passes: O(n²) average and worst. It also makes many swaps, one per inversion.
-   - **Quick sort** partitions around a pivot: O(n log n) average, O(n²) only in a rare worst case.
-   - **Heap sort** uses a max-heap: O(n log n) in every case.
+   Algorithm-এর গতি মাপা হয় ঘড়ি দিয়ে নয়, কাজ বাড়ার হার দিয়ে:
 
-   For n = 1,000,000, n² is 10¹² steps, but n log₂ n is only about 2 × 10⁷ steps. That is why O(n²) sorts are much slower on large data.
+   - O(n²): n দ্বিগুণ হলে কাজ প্রায় 4 গুণ।
+   - O(n log n): n দ্বিগুণ হলে কাজ দ্বিগুণের সামান্য বেশি।
 
-   **Why the other options are wrong**
+   তাই data যত বড়, O(n²) তত পিছিয়ে পড়ে।
 
-   - B) Quick sort is usually the fastest general-purpose sort in practice.
-   - C) Heap sort is guaranteed O(n log n), much faster than O(n²) for large n.
-   - D) "None" is wrong because Bubble sort is clearly the slowest of the three.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   ধরি 10 লাখ (10⁶) element সাজাতে হবে:
 
-   | Order of growth (slow → fast) | Example sorts |
+   | Sort | গড় সময় | আনুমানিক ধাপ |
+   |---|---|---|
+   | Bubble | O(n²) | 10⁶ × 10⁶ = 10¹² |
+   | Quick | O(n log n) | 10⁶ × 20 = 2 × 10⁷ |
+   | Heap | O(n log n) | 10⁶ × 20 = 2 × 10⁷ |
+
+   - ধাপ ১: 20 এসেছে log₂ 10⁶ থেকে, কারণ 2²⁰ প্রায় 10 লাখ।
+   - ধাপ ২: 10¹² ÷ (2 × 10⁷) = 50,000। মানে bubble sort-এর কাজ প্রায় পঞ্চাশ হাজার গুণ বেশি।
+
+   Bubble sort ধীর কারণ সে শুধু পাশাপাশি swap করে। দূরের element-কে নিজের জায়গায় যেতে এক ঘর এক ঘর করে এগোতে হয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) Quick sort বাস্তবে সাধারণত সবচেয়ে দ্রুতগুলোর একটি। O(n²) হয় শুধু বিরল worst case-এ।
+   - (C) Heap sort worst case-এও O(n log n)।
+   - (D) "None" নয়, কারণ তিনটির মধ্যে bubble sort স্পষ্টভাবেই সবচেয়ে ধীর।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | হার | Sort |
    |---|---|
    | O(n²) | Bubble, Selection, Insertion |
-   | O(n log n) | Merge, Heap, Quick (average) |
-   | O(n + k) | Counting sort |
+   | O(n log n) | Merge, Heap, Quick (গড়ে) |
+   | O(n + k) | Counting |
 
-   - Among the O(n²) sorts, Insertion sort is usually fastest in practice and Bubble sort slowest.
-   - Bogo sort (random shuffle until sorted) is a joke algorithm, even slower: expected O(n × n!).
+   - O(n²) দলের মধ্যে বাস্তবে সাধারণত Insertion তুলনামূলক দ্রুত, Bubble সবচেয়ে ধীর।
 
    </blockquote>
    </details>
@@ -1048,28 +1431,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Quick.** Quick sort divides the array around a pivot and sorts the parts recursively, which is the divide and conquer approach.
+   **সঠিক উত্তর: (b) Quick।** Quick sort array-কে দুই ভাগে ভাগ করে প্রতিটি ভাগ আলাদা সাজায়, আর এটাই divide and conquer।
 
-   **Divide and conquer** has three steps: divide the problem into smaller sub-problems, conquer (solve) them recursively, and combine the results. Quick sort fits this:
+   **আগে বেসিকটা বুঝি**
 
-   - **Divide:** pick a pivot and partition the array: items smaller than the pivot go left, larger items go right.
-   - **Conquer:** recursively quick-sort the left part and the right part.
-   - **Combine:** no extra work; the parts are already in the right places in the same array.
+   **Divide and conquer** মানে "ভাগ করো, জয় করো"। বড় সমস্যাকে একই রকম ছোট সমস্যায় ভাগ করা হয়, ছোটগুলো সমাধান করা হয়, তারপর উত্তরগুলো মেলানো হয়।
 
-   With good pivots, each level halves the problem, giving O(n log n) on average.
+   শূন্যস্থানে তাই এমন sort বসবে, যে array-কে ভাগ করে কাজ করে।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - (a) Insertion sort builds the sorted part one item at a time; it is an incremental method, not divide and conquer.
-   - (c) Bubble sort repeatedly swaps neighbouring items in passes; nothing is divided.
-   - (d) Selection sort repeatedly picks the minimum; also a simple iterative method.
+   `[6, 2, 9, 4]`-কে quick sort দিয়ে সাজাই। **Pivot** (যাকে ধরে ভাগ হয়) নিলাম 4:
 
-   **Remember for the exam**
+   - ধাপ ১, divide: 4-এর ছোট হলো 2, বড় হলো 6 আর 9। সাজালে: `[2]` 4 `[6, 9]`।
+   - ধাপ ২, conquer: বামে একটি মাত্র element, সাজানোই আছে। ডানে 6, 9-ও একই নিয়মে সাজানো হলো।
+   - ধাপ ৩, combine: কিছু করতে হলো না। উত্তর `[2, 4, 6, 9]`।
 
-   - Divide and conquer sorts: **Quick sort, Merge sort**. Also divide and conquer: Binary search, Strassen's matrix multiplication, Karatsuba multiplication, Tower of Hanoi.
-   - Quick sort recurrence (good split): T(n) = 2T(n/2) + O(n) → O(n log n).
-   - Binary search recurrence: T(n) = T(n/2) + O(1) → O(log n).
-   - Insertion sort is sometimes called a "decrease and conquer" (incremental) method.
+   ভাগ করার ধাপটি থাকায় এটি divide and conquer।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Insertion sort একটি করে element নিয়ে sorted অংশে ঢোকায়; সমস্যা ভাগ করে না।
+   - (c) Bubble sort পাশাপাশি element swap করে করে পুরো array ঘোরে।
+   - (d) Selection sort বারবার সবচেয়ে ছোটটি খুঁজে সামনে আনে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Divide and conquer sort দুটি: **Quick sort** ও **Merge sort**।
+   - এই দলের আরও algorithm: Binary search, Strassen, Karatsuba, closest pair of points।
+   - Quick sort (ভালো ভাগ): T(n) = 2T(n/2) + O(n) → O(n log n)।
+   - Binary search: T(n) = T(n/2) + O(1) → O(log n)।
 
    </blockquote>
    </details>
@@ -1088,40 +1479,49 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) BFS.** Breadth-First Search visits the start vertex, then all its neighbours (level 1), then their neighbours (level 2), and so on, using a FIFO queue.
+   **সঠিক উত্তর: (B) BFS।** BFS আগে শুরুর কাছের সব vertex দেখে, তারপর তার পরের স্তর, এভাবে level ধরে এগোয়।
 
-   **BFS** starts at a source vertex and puts it in a **queue** (First In, First Out). It repeatedly removes the front vertex, visits it, and adds all of its unvisited neighbours to the back of the queue. A *visited* array stops it from visiting a vertex twice. Because of the queue, every vertex at distance 1 is visited before any vertex at distance 2, so the graph is explored **level by level**.
+   **আগে বেসিকটা বুঝি**
 
-   ![An undirected graph with vertices 0 to 4: 0 is joined to 1 and 2, 1 to 2, and 2 to 3 and 4](images/algorithm-bfs-example-undirected-graph.webp)
-   *Figure: Example graph for BFS. Source: GeeksforGeeks.*
+   - **Graph** হলো কিছু বিন্দু (**vertex**) আর তাদের জোড়া লাগানো রেখা (**edge**)।
+   - **Level** মানে শুরুর vertex থেকে সবচেয়ে কম কয়টি edge পার হতে হয়।
+   - **BFS** = Breadth-First Search। Breadth মানে চওড়া, অর্থাৎ আগে পাশে ছড়ায়, পরে গভীরে যায়। পানিতে ঢিল ফেললে ঢেউ যেমন গোল হয়ে ছড়ায়, তেমন।
 
-   BFS from vertex 0 on this graph:
+   ![0 থেকে 4 নম্বর vertex-এর graph; level 0-এ 0, level 1-এ 1 ও 2, level 2-এ 3 ও 4](images/algorithm-bfs-levels-0028.svg)
+   *রঙিন স্তরগুলো দেখুন: একটি স্তর শেষ না করে BFS নিচে নামে না।*
 
-   | Level | Vertices |
-   |---|---|
-   | 0 | 0 |
-   | 1 | 1, 2 |
-   | 2 | 3, 4 |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   BFS order: 0, 1, 2, 3, 4.
+   BFS একটি **queue** ব্যবহার করে। Queue মানে লাইন: যে আগে ঢোকে, সে আগে বের হয় (**FIFO**)।
 
-   **Why the other options are wrong**
+   | ধাপ | বের হলো | নতুন ঢুকল | Queue-তে আছে |
+   |---|---|---|---|
+   | শুরু | - | 0 | 0 |
+   | ১ | 0 | 1, 2 | 1, 2 |
+   | ২ | 1 | নেই | 2 |
+   | ৩ | 2 | 3, 4 | 3, 4 |
+   | ৪ | 3 | নেই | 4 |
+   | ৫ | 4 | নেই | খালি |
 
-   - A) DFS (Depth-First Search) goes as deep as possible along one path before backtracking; it uses a stack, not a queue.
-   - C) Greedy search always follows the node that looks best by a heuristic, not level by level.
-   - D) Backtracking builds a solution step by step and undoes the last choice when it fails; it explores depth-first.
+   ক্রম: 0, তারপর 1, 2, তারপর 3, 4। ঠিক level by level।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) DFS এক পথ ধরে যত গভীরে পারে যায়, আটকে গেলে ফিরে আসে।
+   - (C) Greedy search যে node-কে তখন সবচেয়ে ভালো মনে হয়, সেদিকে যায়; level মানে না।
+   - (D) Backtracking এক পথে এগোয়, ব্যর্থ হলে শেষ সিদ্ধান্ত বাতিল করে ফেরে। চলার ধরন DFS-এর মতো।
+
+   **পরীক্ষার জন্য মনে রাখুন**
 
    | | BFS | DFS |
    |---|---|---|
-   | Data structure | Queue (FIFO) | Stack (LIFO) / recursion |
-   | Order | Level by level | Deep first, then backtrack |
-   | Shortest path in unweighted graph | Yes | No |
+   | Data structure | Queue | Stack বা recursion |
+   | চলার ধরন | Level by level | আগে গভীরে |
+   | Unweighted shortest path | দেয় | নিশ্চয়তা নেই |
    | Time (adjacency list) | O(V + E) | O(V + E) |
-   | Tree version | Level-order traversal | Pre/In/Post-order traversal |
 
-   - DFS is used for topological sort, cycle detection and strongly connected components; BFS for shortest paths and bipartite checking.
+   - Tree-তে BFS-ই হলো level-order traversal।
+   - DFS-এর কাজ: topological sort, cycle detection, strongly connected components।
 
    </blockquote>
    </details>
@@ -1138,27 +1538,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Breadth-First Search (BFS).** In an unweighted graph every edge "costs" the same, so the shortest path is simply the path with the fewest edges, and BFS finds exactly that.
+   **সঠিক উত্তর: (c) Breadth-First Search (BFS)।** Unweighted graph-এ সব edge সমান, তাই যে পথে edge সবচেয়ে কম সেটিই shortest; BFS ঠিক সেই পথটিই খুঁজে পায়।
 
-   **Why BFS works:** BFS (Breadth-First Search) starts at the source and visits vertices *level by level* using a **queue** (a First-In-First-Out list). First it visits all vertices 1 edge away, then all vertices 2 edges away, and so on. So the first time BFS reaches a vertex, it has reached it by the smallest possible number of edges. If we store each vertex's *parent* (the vertex we came from), we can walk back from the destination and rebuild the shortest path. It runs in O(V + E) time, where V is the number of vertices and E the number of edges.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(a) Prim's algorithm** builds a Minimum Spanning Tree (MST), a tree that connects all vertices with the least total edge weight. It does not find a path between two vertices.
-   - **(b) DFS** (Depth-First Search) goes deep along one branch first. The first path it finds to a vertex can be very long.
-   - **(d) Kruskal's algorithm** also builds an MST, not a shortest path.
+   - **Weighted graph**-এ প্রতিটি edge-এ একটি সংখ্যা থাকে, যেমন রাস্তার দূরত্ব। **Unweighted**-এ সংখ্যা নেই, সব edge-এর দাম সমান।
+   - তাই unweighted graph-এ "shortest path" মানে শুধু **কম edge**-এর পথ।
 
-   **Remember for the exam:**
+   ![S থেকে T যাওয়ার দুটি পথ: S-A-B-T তে 3টি edge, S-C-T তে 2টি edge](images/algorithm-bfs-fewest-edges-0029.svg)
+   *সবুজ পথে 2টি edge, লাল পথে 3টি। সবুজটিই shortest।*
 
-   | Algorithm | Problem it solves | Negative edges? | Time |
-   |---|---|---|---|
-   | BFS | Single-source shortest path, **unweighted** graph | Not applicable | O(V + E) |
-   | Dijkstra | Single-source shortest path, **non-negative** weights | No | O((V + E) log V) with a min-heap |
-   | Bellman-Ford | Single-source shortest path, any weights | Yes, and detects negative cycles | O(V · E) |
-   | Floyd-Warshall | **All-pairs** shortest paths | Yes (no negative cycles) | O(V³) |
-   | Prim / Kruskal | Minimum Spanning Tree (not shortest path) | — | O(E log V) |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - BFS uses a **queue**; DFS uses a **stack** (or recursion).
-   - "Unweighted shortest path = BFS = queue = O(V + E)".
+   BFS দূরত্ব ধরে ধরে ছড়ায়। ছবিতে S থেকে শুরু করলে:
+
+   - ধাপ ১: দূরত্ব 1-এ পায় A আর C।
+   - ধাপ ২: দূরত্ব 2-এ পায় B (A হয়ে) আর **T** (C হয়ে)।
+   - ধাপ ৩: T প্রথমবার পাওয়া গেল দূরত্ব 2-এ। এর কম দূরত্বের সবাইকে আগেই দেখা হয়ে গেছে, সেখানে T ছিল না। তাই 2-ই সবচেয়ে ছোট।
+
+   কোন vertex থেকে এসেছি (**parent**) লিখে রাখলে T → C → S ধরে পিছিয়ে পুরো পথটিও পাওয়া যায়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Prim's algorithm **Minimum Spanning Tree** বানায়: সব vertex-কে সবচেয়ে কম মোট খরচে জোড়া দেয়। দুই vertex-এর পথ খোঁজে না।
+   - (b) DFS এক পথ ধরে গভীরে যায়। ছবিতে সে আগে S-A-B-T পেয়ে যেতে পারে, যা shortest নয়।
+   - (d) Kruskal's algorithm-ও Minimum Spanning Tree বানায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Algorithm | কোন সমস্যা | Time |
+   |---|---|---|
+   | BFS | Unweighted shortest path | O(V + E) |
+   | Dijkstra | Weight ঋণাত্মক নয়, এক source | O((V + E) log V) |
+   | Bellman-Ford | ঋণাত্মক weight-ও চলে, এক source | O(V × E) |
+   | Floyd-Warshall | সব জোড়ার shortest path | O(V³) |
+
+   - BFS → **queue**, DFS → **stack**।
 
    </blockquote>
    </details>
@@ -1175,30 +1590,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Dijkstra's algorithm.** Dijkstra's algorithm finds the shortest distance from one source vertex to every other vertex when all edge weights are zero or positive.
+   **সঠিক উত্তর: (c) Dijkstra's algorithm।** এক জায়গা থেকে বাকি সব জায়গার সবচেয়ে কম খরচের পথ বের করতে Dijkstra ব্যবহার হয়, যদি কোনো weight ঋণাত্মক না হয়।
 
-   **How it works:** Dijkstra is a *greedy* algorithm (it always takes the best-looking choice right now). It keeps a distance value for every vertex: 0 for the source and infinity (∞) for the rest. In each step it picks the unvisited vertex with the **smallest** current distance, marks it as final, and *relaxes* its edges. Relaxing an edge u → v means: if `dist[u] + weight(u, v) < dist[v]`, update `dist[v]`. A min-priority queue (min-heap) is used to pick the smallest vertex quickly.
+   **আগে বেসিকটা বুঝি**
 
-   ![Weighted undirected graph with six numbered vertices; the source vertex 1 has distance 0 and all other vertices start at infinity, ready for Dijkstra's algorithm](images/algorithm-dijkstra-six-vertex-example-graph.gif)
-   *Figure: Dijkstra's algorithm starts with distance 0 at the source and ∞ elsewhere. Source: Wikimedia Commons.*
+   - **Single source** মানে শুরু একটি নির্দিষ্ট vertex থেকে।
+   - **Edge weight** মানে ওই edge পার হওয়ার খরচ বা দূরত্ব। **Non-negative** মানে 0 বা তার বেশি।
+   - **Dijkstra**-র কৌশল: এখন পর্যন্ত যার দূরত্ব সবচেয়ে কম, তাকে চূড়ান্ত করো। তারপর তার প্রতিবেশীদের দূরত্ব কমানো যায় কি না দেখো। এই কমানোর নাম **relaxation**।
 
-   Negative weights break it: once a vertex is marked final, Dijkstra never looks at it again, but a negative edge found later could make a cheaper route to it.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong:**
-   - **(a) Prim's** and **(b) Kruskal's** build a Minimum Spanning Tree, not shortest paths.
-   - **(d) Binary search** finds a value in a sorted array; it is not a graph algorithm.
+   ![A, B, C, D-র weighted graph; A থেকে shortest পথ A-C-B-D, দূরত্ব যথাক্রমে 0, 1, 3, 8](images/algorithm-dijkstra-abcd-0030.svg)
+   *লাল সংখ্যা হলো A থেকে সবচেয়ে কম দূরত্ব, সবুজ রেখা সেই পথ।*
 
-   **Remember for the exam:**
+   A থেকে শুরু। ∞ মানে এখনও পথ জানা নেই:
 
-   | Algorithm | Problem it solves | Negative edges? | Time |
-   |---|---|---|---|
-   | BFS | Single-source shortest path, **unweighted** graph | Not applicable | O(V + E) |
-   | Dijkstra | Single-source shortest path, **non-negative** weights | No | O((V + E) log V) with a min-heap |
-   | Bellman-Ford | Single-source shortest path, any weights | Yes, and detects negative cycles | O(V · E) |
-   | Floyd-Warshall | **All-pairs** shortest paths | Yes (no negative cycles) | O(V³) |
-   | Prim / Kruskal | Minimum Spanning Tree (not shortest path) | — | O(E log V) |
+   | চূড়ান্ত হলো | B | C | D | কী ঘটল |
+   |---|---|---|---|---|
+   | A (0) | 4 | 1 | ∞ | A-র প্রতিবেশী B ও C |
+   | C (1) | 3 | 1 | 9 | C হয়ে B = 1 + 2, D = 1 + 8 |
+   | B (3) | 3 | 1 | 8 | B হয়ে D = 3 + 5, যা 9-এর কম |
+   | D (8) | 3 | 1 | 8 | শেষ |
 
-   - Dijkstra = greedy; Bellman-Ford and Floyd-Warshall = dynamic programming.
+   খেয়াল করুন, A থেকে B সরাসরি 4, কিন্তু C ঘুরে গেলে 3।
+
+   ঋণাত্মক weight থাকলে সমস্যা হয়। Dijkstra একবার দূরত্ব চূড়ান্ত করলে আর বদলায় না, অথচ পরে ঋণাত্মক edge পথটিকে আরও সস্তা করে দিতে পারত।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Prim's সব vertex জুড়ে Minimum Spanning Tree বানায়, shortest path নয়।
+   - (b) Kruskal's-ও Minimum Spanning Tree বানায়।
+   - (d) Binary search sorted array-তে মান খোঁজে, graph-এর algorithm নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Dijkstra = **greedy**; min-heap দিয়ে O((V + E) log V)।
+   - ঋণাত্মক weight → Bellman-Ford, O(V × E)।
+   - সব জোড়া → Floyd-Warshall, O(V³)।
+   - Weight নেই → BFS, O(V + E)।
 
    </blockquote>
    </details>
@@ -1215,24 +1644,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Tarjan's algorithm.** Tarjan's algorithm finds all the strongly connected components of a directed graph with a single DFS pass, in linear time O(V + E).
+   **সঠিক উত্তর: (c) Tarjan's algorithm।** Tarjan's algorithm একবার DFS চালিয়েই directed graph-এর সব strongly connected component বের করে।
 
-   **What is an SCC?** In a directed graph, a *strongly connected component* (SCC) is a largest group of vertices in which every vertex can reach every other vertex by following the arrows.
+   **আগে বেসিকটা বুঝি**
 
-   ![Directed graph with seven vertices split into two strongly connected components: vertices 1, 2, 3, 4 in one circle and vertices 5, 6, 7 in the other](images/data-structure-strongly-connected-components.webp)
-   *Figure: A directed graph with two strongly connected components. Source: GeeksforGeeks.*
+   - **Directed graph**-এ edge-এর দিক থাকে, একমুখী রাস্তার মতো।
+   - **Strongly connected component (SCC)** হলো vertex-দের এমন সবচেয়ে বড় দল, যেখানে যে কেউ তীর ধরে দলের যে কারও কাছে যেতে পারে, আবার ফিরেও আসতে পারে।
 
-   **How Tarjan works:** It runs DFS and gives every vertex a *discovery time* and a *low-link value* (the earliest discovery time reachable from it). Visited vertices are kept on a stack. When a vertex's low-link equals its own discovery time, it is the "root" of an SCC, so all vertices above it on the stack are popped out as one component.
+   ![সাতটি vertex-এর directed graph; 1, 2, 3, 4 এক বৃত্তে আর 5, 6, 7 আরেক বৃত্তে](images/data-structure-strongly-connected-components.webp)
+   *বাম বৃত্ত থেকে ডানে যাওয়ার তীর আছে, কিন্তু ফেরার তীর নেই; তাই দুটি আলাদা SCC। Source: GeeksforGeeks.*
 
-   **Why the other options are wrong:**
-   - **(a) Prim's** and **(b) Kruskal's** find a Minimum Spanning Tree of a weighted undirected graph.
-   - **(d) A\* search** finds one best path from a start to a goal using a heuristic (a smart guess of the remaining cost).
+   ছবিতে 1 → 2 → 3 → 4 → 1 ঘুরে আসা যায়, তাই এরা এক দল। 5 → 6 → 7 → 5-ও এক দল।
 
-   **Remember for the exam:**
-   - SCC algorithms: **Tarjan** (one DFS) and **Kosaraju** (two DFS passes, the second on the reversed graph). Both O(V + E).
-   - SCCs exist only in **directed** graphs. An undirected graph has *connected components* instead.
-   - Directed graph is **strongly connected** if there is a path both ways between every pair; **weakly connected** if it is connected after ignoring arrow directions.
-   - Tarjan's name is also on other algorithms (bridges, articulation points), all based on DFS low-link values.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   Tarjan কীভাবে দল চেনে, সহজ করে বলি:
+
+   - ধাপ ১: DFS চালিয়ে প্রতিটি vertex-কে একটি ক্রমিক নম্বর দেয় (**discovery time**)।
+   - ধাপ ২: প্রতিটি vertex থেকে সবচেয়ে আগের কোন নম্বরে ফেরা যায়, তা রাখে (**low-link**)।
+   - ধাপ ৩: যে vertex থেকে নিজের চেয়ে আগে ফেরা যায় না, সে একটি দলের শুরু। Stack থেকে সে পর্যন্ত সবাইকে তুলে নিলেই একটি SCC।
+
+   একবার DFS-ই যথেষ্ট, তাই সময় O(V + E)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Prim's Minimum Spanning Tree বানায়, তা-ও undirected weighted graph-এ।
+   - (b) Kruskal's-ও Minimum Spanning Tree-র।
+   - (d) A\* search শুরু থেকে লক্ষ্যে যাওয়ার একটি ভালো পথ খোঁজে, সামনে আর কত খরচ তার আন্দাজ (**heuristic**) ধরে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - SCC-র দুটি algorithm: **Tarjan** (একবার DFS) ও **Kosaraju** (দুবার DFS, দ্বিতীয়বার উল্টো তীরের graph-এ)। দুটিই O(V + E)।
+   - SCC ধারণাটি **directed** graph-এর জন্য; undirected-এ বলা হয় connected component।
+   - দিক বাদ দিলে তবেই সব জোড়া থাকে, এমন graph হলো **weakly connected**।
 
    </blockquote>
    </details>
@@ -1249,21 +1693,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Dijkstra.** Dijkstra's algorithm finds the shortest paths from one source vertex to all other vertices in a weighted graph whose edge weights are all non-negative.
+   **সঠিক উত্তর: (b) Dijkstra।** Weight আছে, কিন্তু কোনোটি ঋণাত্মক নয়, এমন graph-এ shortest path-এর জন্য Dijkstra-ই মানানসই।
 
-   **Why it is right:** Dijkstra is a greedy algorithm. It keeps a tentative distance for every vertex, repeatedly picks the unvisited vertex with the smallest distance, fixes that distance as final, and updates (relaxes) its neighbours. This greedy choice is safe only because a non-negative edge can never make a path shorter. That is why Dijkstra strictly needs non-negative weights; with a negative edge it can give a wrong answer.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(a) BFS** finds shortest paths only when all edges have the same weight (an unweighted graph). It counts edges, not weights.
-   - **(c) DFS** explores deep first and gives no shortest-path guarantee at all.
-   - **(d) Prim** builds a Minimum Spanning Tree. An MST minimises the total weight of the tree, which is not the same as the shortest path between two vertices.
+   প্রশ্নের দুটি শব্দ ধরলেই উত্তর পাওয়া যায়:
 
-   **Remember for the exam:**
-   - Dijkstra with a binary min-heap: **O((V + E) log V)**; with a simple array: **O(V²)**.
-   - Negative weights → **Bellman-Ford** (O(V·E)), which can also detect a negative cycle.
-   - All pairs → **Floyd-Warshall** (O(V³)).
-   - Unweighted graph → **BFS** (O(V + E)).
-   - Dijkstra works on both directed and undirected graphs.
+   - **Weighted graph:** প্রতিটি edge-এর একটি খরচ আছে, যেমন ঢাকা থেকে কুমিল্লা 100 km।
+   - **Non-negative weights:** কোনো খরচ 0-র কম নয়।
+
+   **Shortest path** এখানে সবচেয়ে কম **মোট খরচের** পথ, সবচেয়ে কম edge-এর পথ নয়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ছোট উদাহরণ: A থেকে C সরাসরি গেলে 10। আর A থেকে B 3, B থেকে C 4।
+
+   | পথ | Edge | মোট খরচ |
+   |---|---|---|
+   | A → C | 1 | 10 |
+   | A → B → C | 2 | 3 + 4 = **7** |
+
+   - ধাপ ১: Dijkstra শুরুতে লেখে B = 3, C = 10।
+   - ধাপ ২: সবচেয়ে কম দূরত্বের B-কে চূড়ান্ত করে। কারণ অন্য পথে ঘুরে এলে খরচ বাড়বে বা সমান থাকবে, কমবে না। এজন্যই non-negative শর্তটি লাগে।
+   - ধাপ ৩: B হয়ে C-র খরচ 7, যা 10-এর কম। তাই C = 7।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) BFS শুধু edge গোনে। উপরের উদাহরণে সে 1 edge-এর A → C বেছে নিত, যার খরচ 10।
+   - (c) DFS গভীরে যেতে থাকে; পথ পেলেও সেটি সবচেয়ে ছোট, এমন নিশ্চয়তা নেই।
+   - (d) Prim সব vertex-কে কম মোট খরচে জোড়া দেয় (Minimum Spanning Tree)। দুটি vertex-এর মাঝের shortest path আলাদা জিনিস।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Weight নেই → **BFS**।
+   - Weight আছে, ঋণাত্মক নয় → **Dijkstra**।
+   - ঋণাত্মক weight আছে → **Bellman-Ford**; negative cycle-ও ধরে।
+   - সব জোড়া দরকার → **Floyd-Warshall**।
+   - Dijkstra-র সময়: min-heap দিয়ে O((V + E) log V), সাধারণ array দিয়ে O(V²)।
+   - এটি directed ও undirected দুই graph-এই চলে।
 
    </blockquote>
    </details>
@@ -1274,25 +1741,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Model answer: Solving a maze (or a Sudoku / N-Queens puzzle) by backtracking.** DFS is better here because it follows one path to the end and only has to remember that one path, while BFS must remember every partial path of a whole level at once.
+   **সঠিক উত্তর: maze (গোলকধাঁধা) থেকে বের হওয়ার যেকোনো একটি পথ খোঁজা।** এখানে DFS ভালো, কারণ সে একবারে একটি পথ ধরে চলে আর শুধু সেই পথটুকুই মনে রাখে।
 
-   *Depth-First Search (DFS)* goes as deep as possible along one branch, and when it hits a dead end it goes back (*backtracks*) and tries the next branch. It uses a stack (or recursion). *Breadth-First Search (BFS)* explores level by level, all nodes at distance 1, then distance 2, and so on. It uses a queue.
+   **আগে বেসিকটা বুঝি**
 
-   Real-life example: a robot or a game character trying to find **any** way out of a large maze.
-   - DFS walks down one corridor. If it is blocked, it steps back to the last junction and tries another corridor. Memory needed is only the current path, about O(depth).
-   - BFS would keep every open corridor of every level in its queue. In a wide maze this is O(width) of the search tree, which can be huge.
-   - The exit is often deep in the maze, so DFS also tends to reach it sooner than BFS, which first finishes all shallow levels.
+   - **DFS** (Depth-First Search): এক পথ ধরে যত দূর যাওয়া যায় যায়। আটকে গেলে শেষ মোড়ে ফিরে (**backtrack**) অন্য পথ ধরে। এতে লাগে **stack** বা recursion।
+   - **BFS** (Breadth-First Search): আগে 1 ধাপ দূরের সব জায়গা দেখে, তারপর 2 ধাপ দূরের সব। এতে লাগে **queue**।
 
-   So DFS wins when memory is limited, the goal is deep, and any solution is fine (not the shortest one).
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   ধরুন, একটি robot বড় maze-এ আটকে আছে। যেকোনো একটি বের হওয়ার পথ পেলেই চলবে।
 
-   | Point | DFS | BFS |
+   - ধাপ ১: DFS একটি করিডর ধরে হাঁটে। বন্ধ পেলে শেষ মোড়ে ফিরে অন্য করিডর ধরে। মানুষও maze-এ এভাবেই চলে।
+   - ধাপ ২: DFS-কে মনে রাখতে হয় শুধু বর্তমান পথ। Memory লাগে প্রায় O(depth)।
+   - ধাপ ৩: BFS-কে একই সঙ্গে সব খোলা করিডরের মাথা queue-তে রাখতে হয়। Memory লাগে প্রায় O(width)।
+
+   হিসাব করে দেখি। প্রতি মোড়ে 2টি পথ, আর বের হওয়ার পথ 20 ধাপ গভীরে:
+
+   | | কী মনে রাখতে হয় | পরিমাণ |
    |---|---|---|
-   | Data structure | Stack / recursion | Queue |
+   | DFS | একটি পথ, সঙ্গে প্রতি মোড়ের বাকি শাখা | কয়েক দশক |
+   | BFS | 20 নম্বর level-এর সব মাথা | 2²⁰, প্রায় 10 লাখ |
+
+   **কখন DFS ভালো:** memory কম, সমাধান অনেক গভীরে, আর যেকোনো একটি সমাধান হলেই চলে। Sudoku ও N-Queens একই কারণে DFS ধরনের backtracking দিয়ে করা হয়।
+
+   **কখন DFS ভালো নয়:** সবচেয়ে **ছোট** পথ চাইলে। তখন BFS দরকার।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | | DFS | BFS |
+   |---|---|---|
+   | Data structure | Stack | Queue |
    | Memory | O(depth) | O(width) |
-   | Shortest path in unweighted graph | Not guaranteed | Guaranteed |
-   | Typical uses | Backtracking, topological sort, cycle detection, maze/puzzle solving | Shortest path, level-order traversal, nearest neighbour search |
+   | Shortest path (unweighted) | নিশ্চয়তা নেই | নিশ্চিত |
+   | ব্যবহার | Maze, puzzle, topological sort, cycle detection | Shortest path, level-order traversal |
+
+   - Written উত্তরে তিনটি কথা লিখুন: উদাহরণ, memory-র যুক্তি, আর "যেকোনো একটি সমাধান যথেষ্ট"।
 
    </blockquote>
    </details>
@@ -1309,39 +1793,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) BFS.** Breadth First Search visits **all** nodes at the current depth (level) before moving to the next, deeper level. It uses a **queue** to do this.
+   **সঠিক উত্তর: (b) BFS।** BFS একটি স্তরের সব node দেখা শেষ করে তবেই পরের গভীর স্তরে যায়।
 
-   **How BFS works:**
+   **আগে বেসিকটা বুঝি**
 
-   - Put the start node in a queue and mark it visited.
-   - Remove the front node, visit it, and add all its unvisited neighbours to the back of the queue.
-   - Repeat until the queue is empty.
+   - **Node expand করা** মানে node-টি দেখা এবং তার প্রতিবেশীদের পরে দেখার তালিকায় তোলা।
+   - **Level** মানে শুরুর node থেকে দূরত্ব। শুরু = level 0, তার প্রতিবেশীরা = level 1।
 
-   Because a queue is *First In, First Out* (FIFO), all nodes at distance 1 come out before any node at distance 2, and so on. So the search spreads out in rings, level by level.
+   ![Level 0-এ 0, level 1-এ 1 ও 2, level 2-এ 3 ও 4 দেখানো graph](images/algorithm-bfs-levels-0028.svg)
+   *উপরের স্তর শেষ হলে তবেই নিচের স্তর শুরু হয়।*
 
-   ![Example undirected graph with nodes 0 to 4: 0 is joined to 1 and 2, 1 to 2, and 2 to 3 and 4](images/algorithm-bfs-example-undirected-graph.webp)
-   *Figure: Example graph for BFS. Source: GeeksforGeeks.*
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Starting at 0, BFS visits level 1 first (1, 2), then level 2 (3, 4). Order: **0, 1, 2, 3, 4**.
+   BFS কেন স্তর ভাঙে না? কারণ তার তালিকাটি একটি **queue**, মানে আগে এলে আগে সুযোগ।
 
-   **Why the other options are wrong:**
+   - ধাপ ১: 0 দেখা হলো। তার প্রতিবেশী 1, 2 লাইনে দাঁড়াল।
+   - ধাপ ২: 1 দেখা হলো। তার নতুন কোনো প্রতিবেশী নেই।
+   - ধাপ ৩: 2 দেখা হলো। এবার 3, 4 লাইনের **পেছনে** দাঁড়াল।
+   - ধাপ ৪: 3, তারপর 4।
 
-   - (a) DFS — Depth First Search goes as **deep** as possible along one path first, then backtracks. It uses a stack (or recursion).
-   - (c) Hill climbing — a local-search method that always moves to the best-looking neighbour; it does not explore level by level.
-   - (d) A\* — an informed search that picks the node with the smallest f(n) = g(n) + h(n) (cost so far + estimated cost to goal), not by level.
+   Level 2-এর node সবসময় level 1-এর পেছনে দাঁড়ায়, তাই আগে সুযোগ পায় না। ক্রম: **0, 1, 2, 3, 4**।
 
-   **Remember for the exam:**
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) DFS উল্টো কাজ করে: আগে গভীরে যায়, পরে ফিরে পাশের node দেখে।
+   - (c) Hill climbing প্রতিবার সবচেয়ে ভালো প্রতিবেশীর দিকে সরে। আশপাশে আর ভালো কিছু না পেলে থেমে যায়, স্তর ধরে খোঁজে না।
+   - (d) A\* যে node-এর `f(n) = g(n) + h(n)` সবচেয়ে কম, তাকে আগে নেয়। g = এ পর্যন্ত খরচ, h = লক্ষ্য পর্যন্ত আনুমানিক খরচ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
 
    | | BFS | DFS |
    |---|---|---|
-   | Data structure | Queue | Stack / recursion |
-   | Explores | Level by level | Deep first, then backtrack |
-   | Shortest path (unweighted graph) | Yes | No |
-   | Complete (finds a solution if one exists) | Yes | Not in infinite graphs |
-   | Memory | Higher (stores a whole level) | Lower |
+   | Data structure | Queue | Stack |
+   | Memory | বেশি (পুরো একটি level) | কম (একটি পথ) |
+   | সমাধান থাকলে পাবেই? | হ্যাঁ, শাখা সীমিত হলে | অসীম গভীর graph-এ নিশ্চয়তা নেই |
    | Time | O(V + E) | O(V + E) |
 
-   - Level-order traversal of a tree is BFS.
+   - BFS ও DFS হলো **uninformed** search; A\* হলো **informed** search, কারণ সে heuristic ব্যবহার করে।
 
    </blockquote>
    </details>
@@ -1358,29 +1846,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) All vertices once.** A Hamiltonian cycle visits every vertex of the graph exactly once and then returns to the starting vertex.
+   **সঠিক উত্তর: (d) All vertices once।** Hamiltonian cycle প্রতিটি vertex-এ ঠিক একবার যায়, তারপর শুরুর জায়গায় ফিরে আসে।
 
-   **Why it is right:** A *cycle* is a path that ends where it started. A *Hamiltonian* cycle is a special cycle that passes through **each vertex exactly one time** (only the start vertex is repeated, at the end). It does not need to use every edge. A graph that has such a cycle is called a *Hamiltonian graph*.
+   **আগে বেসিকটা বুঝি**
 
-   ![Undirected graph with five vertices 0 to 4 where the cycle 0-1-2-4-3-0 visits every vertex once](images/algorithm-hamiltonian-cycle-example.webp)
-   *Figure: In this graph, 0 → 1 → 2 → 4 → 3 → 0 is a Hamiltonian cycle. Source: GeeksforGeeks.*
+   - **Vertex** হলো graph-এর বিন্দু, যেমন শহর। **Edge** হলো দুই বিন্দুর মাঝের রাস্তা।
+   - **Cycle** মানে এমন পথ, যা যেখানে শুরু সেখানেই শেষ।
+   - **Hamiltonian cycle** মানে সব শহর একবার করে ঘুরে বাড়ি ফেরা। সব রাস্তা ব্যবহার করা জরুরি নয়।
 
-   **Why the other options are wrong:**
-   - **(a) all edges once** describes an **Eulerian** circuit, not a Hamiltonian one.
-   - **(b) some vertices** is wrong; a Hamiltonian cycle must cover *all* vertices.
-   - **(c) only leaves** is meaningless here; leaves are vertices of degree 1 in a tree, and a tree has no cycle at all.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
+   ![0 থেকে 4 নম্বর vertex-এর graph, যেখানে 0-1-2-4-3-0 একটি Hamiltonian cycle](images/algorithm-hamiltonian-cycle-example.webp)
+   *আঙুল দিয়ে 0 → 1 → 2 → 4 → 3 → 0 পথটি অনুসরণ করুন। Source: GeeksforGeeks.*
 
-   | Term | Covers | Returns to start? | Difficulty |
-   |---|---|---|---|
-   | Hamiltonian path | every **vertex** once | No | NP-complete |
-   | Hamiltonian cycle | every **vertex** once | Yes | NP-complete |
-   | Euler path | every **edge** once | No | Easy: 0 or 2 odd-degree vertices |
-   | Euler circuit | every **edge** once | Yes | Easy: all degrees even (connected graph) |
+   - ধাপ ১: পথে vertex এসেছে 0, 1, 2, 4, 3। পাঁচটিই আছে, প্রতিটি একবার।
+   - ধাপ ২: শেষে 0-তে ফিরেছি, তাই এটি cycle। শুধু শুরুর vertex-টি শেষে আবার আসে।
+   - ধাপ ৩: 1-3 আর 1-4 edge দুটি ব্যবহারই হয়নি। তবু এটি Hamiltonian, কারণ শর্ত vertex নিয়ে, edge নিয়ে নয়।
 
-   - The Travelling Salesman Problem asks for the *cheapest* Hamiltonian cycle.
-   - Hamiltonian cycle is usually solved by **backtracking**.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) সব **edge** একবার করে পার হলে সেটি **Euler circuit**। এটাই প্রশ্নের মূল ফাঁদ।
+   - (b) কিছু vertex নয়, সব vertex-এ যেতে হবে।
+   - (c) Leaf হলো tree-র এমন vertex যার মাত্র একটি edge। Tree-তে কোনো cycle-ই থাকে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | নাম | কী একবার করে | শুরুতে ফেরে? |
+   |---|---|---|
+   | Hamiltonian path | সব vertex | না |
+   | Hamiltonian cycle | সব vertex | হ্যাঁ |
+   | Euler path | সব edge | না |
+   | Euler circuit | সব edge | হ্যাঁ |
+
+   - মনে রাখার কৌশল: **E**uler = **E**dge।
+   - Euler circuit চেনা সহজ: graph connected, আর সব vertex-এর degree জোড়।
+   - Hamiltonian cycle আছে কি না বের করা **NP-complete**।
+   - Travelling Salesman Problem সবচেয়ে সস্তা Hamiltonian cycle খোঁজে।
 
    </blockquote>
    </details>
@@ -1391,39 +1892,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer:** The graph for this question is missing, so the exact path cannot be given. Shortest-path questions like this are solved with **Dijkstra's algorithm**, shown below on a sample graph.
+   **সঠিক উত্তর: প্রশ্নের graph-টি ছাপা নেই, তাই নির্দিষ্ট পথ বলা সম্ভব নয়।** তবে এমন প্রশ্ন Dijkstra's algorithm দিয়ে করা হয়; নিচে একটি নমুনা graph-এ পুরো নিয়মটি দেখানো হলো।
 
-   **Dijkstra's algorithm** finds the shortest distance from one starting vertex (the *source*) to every other vertex in a graph whose edge weights are not negative. It works greedily:
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: Set the source's distance to 0 and every other vertex to ∞.
-   Step 2: Pick the unvisited vertex with the smallest distance and mark it visited.
-   Step 3: For each neighbour, if (distance of current vertex + edge weight) is smaller than the neighbour's distance, update it. This update is called *relaxation*.
-   Step 4: Repeat Steps 2–3 until all vertices are visited.
+   - Graph-এর প্রতিটি **edge**-এর একটি **weight** (দূরত্ব বা খরচ) থাকে।
+   - **Shortest path** হলো যে পথের weight-গুলোর যোগফল সবচেয়ে কম।
+   - **Dijkstra's algorithm** প্রতিবার সবচেয়ে কাছের vertex-টি চূড়ান্ত করে, তারপর তার প্রতিবেশীদের দূরত্ব কমানো যায় কি না দেখে। Weight ঋণাত্মক হলে এটি চলে না।
 
-   ![Undirected weighted graph with six numbered vertices, source vertex 1 and target vertex 5, used to show Dijkstra's algorithm](images/algorithm-dijkstra-six-vertex-example-graph.gif)
-   *Figure: Dijkstra's algorithm on a six-vertex graph. Source: Wikimedia Commons.*
+   ![ছয়টি vertex-এর weighted graph; 1 থেকে 5-এর shortest path 1-3-6-5 সবুজে, মোট 20](images/algorithm-dijkstra-six-vertex-path-0036.svg)
+   *আমরা 1 থেকে 5 পর্যন্ত যাব। সবুজ পথটিই শেষে উত্তর হবে।*
 
-   Worked example on this graph, source = 1:
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Visit | Vertex | Distances after relaxing (2, 3, 4, 5, 6) |
+   শুরুতে 1-এর দূরত্ব 0, বাকি সবার ∞ (এখনও অজানা)। টেবিলের প্রতি row-তে একটি vertex চূড়ান্ত হয়:
+
+   | চূড়ান্ত | 2 | 3 | 4 | 5 | 6 | কী বদলাল |
+   |---|---|---|---|---|---|---|
+   | 1 (0) | 7 | 9 | ∞ | ∞ | 14 | 1-এর প্রতিবেশী 2, 3, 6 |
+   | 2 (7) | 7 | 9 | 22 | ∞ | 14 | 4 = 7 + 15 |
+   | 3 (9) | 7 | 9 | 20 | ∞ | 11 | 4 = 9 + 11, 6 = 9 + 2 |
+   | 6 (11) | 7 | 9 | 20 | 20 | 11 | 5 = 11 + 9 |
+   | 4 (20) | 7 | 9 | 20 | 20 | 11 | 5 = 20 + 6 = 26, কমেনি |
+   | 5 (20) | 7 | 9 | 20 | 20 | 11 | শেষ |
+
+   পথ বের করতে পেছনে হাঁটুন: 5 এসেছে 6 থেকে, 6 এসেছে 3 থেকে, 3 এসেছে 1 থেকে। তাই পথ **1 → 3 → 6 → 5**, খরচ 9 + 2 + 9 = **20**।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - খাতায় ঠিক এমন টেবিল আঁকুন, ভুল কম হয়।
+   - নতুন দূরত্ব = চূড়ান্ত vertex-এর দূরত্ব + edge-এর weight; পুরোনোটির চেয়ে কম হলে তবেই বদলান।
+
+   | Algorithm | কখন | Time |
    |---|---|---|
-   | 1st | 1 (0) | 7, 9, ∞, ∞, 14 |
-   | 2nd | 2 (7) | 7, 9, 22, ∞, 14 |
-   | 3rd | 3 (9) | 7, 9, 20, ∞, 11 |
-   | 4th | 6 (11) | 7, 9, 20, 20, 11 |
-   | 5th | 4 (20) | 7, 9, 20, 20, 11 |
-   | 6th | 5 (20) | done |
-
-   Shortest path 1 → 5 is **1 → 3 → 6 → 5**, cost 9 + 2 + 9 = **20**.
-
-   **Remember for the exam**
-
-   | Algorithm | Finds | Negative edges? | Time |
-   |---|---|---|---|
-   | Dijkstra | single-source shortest path | no | $O((V+E)\log V)$ with a heap |
-   | Bellman-Ford | single-source shortest path | yes, detects negative cycles | $O(VE)$ |
-   | Floyd-Warshall | all-pairs shortest path | yes (no negative cycle) | $O(V^3)$ |
-   | BFS | shortest path in unweighted graph | — | $O(V+E)$ |
+   | Dijkstra | ঋণাত্মক weight নেই | O((V + E) log V) |
+   | Bellman-Ford | ঋণাত্মক weight আছে | O(V × E) |
+   | Floyd-Warshall | সব জোড়ার পথ | O(V³) |
+   | BFS | Weight নেই | O(V + E) |
 
    </blockquote>
    </details>
@@ -1440,25 +1945,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 10.** A complete graph with n vertices has n(n − 1)/2 edges, so for n = 5 it has 5 × 4 / 2 = 10 edges.
+   **সঠিক উত্তর: (d) 10।** Complete graph-এ প্রতিটি node বাকি সবার সঙ্গে সরাসরি যুক্ত, আর 5টি node থেকে আলাদা 10টি জোড়া হয়।
 
-   **Why it is right:** A *complete graph* (written $K_n$) is a simple undirected graph in which every pair of distinct vertices is joined by exactly one edge.
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: Each of the 5 vertices connects to the other 4, giving 5 × 4 = 20 edge-ends.
+   - **Node** (বা vertex) হলো graph-এর বিন্দু, **edge** হলো দুই বিন্দুর সংযোগ।
+   - **Complete graph** মানে প্রতিটি জোড়া node-এর মাঝে ঠিক একটি edge আছে। n টি node-এর complete graph-কে লেখা হয় $K_n$।
 
-   Step 2: Every edge has two ends, so each edge was counted twice. Divide by 2: 20 / 2 = **10**.
+   ভাবুন, 5 জন মানুষ সবাই সবার সঙ্গে একবার করে হাত মেলাল। কয়বার হাত মেলানো হলো? প্রশ্নটি আসলে এটাই।
 
-   ![Complete graph K5: five vertices, each joined to the other four, giving ten edges](images/data-structure-complete-graph-k5.png)
-   *Figure: The complete graph K5 has 10 edges. Source: Wikimedia Commons.*
+   ![Complete graph K5: পাঁচটি vertex, প্রতিটি বাকি চারটির সঙ্গে যুক্ত](images/data-structure-complete-graph-k5.png)
+   *যেকোনো একটি vertex ধরে দেখুন, সেখান থেকে 4টি রেখা বেরিয়েছে। Source: Wikimedia Commons.*
 
-   Another way: the number of ways to choose 2 vertices out of 5 is $\binom{5}{2} = 10$.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong:**
-   - **(a) 1, (b) 4, (c) 5** are far too small. 4 is the degree of each vertex, not the number of edges.
+   - ধাপ ১: প্রতিটি node থেকে 4টি edge। 5টি node-এ 5 × 4 = 20।
+   - ধাপ ২: কিন্তু A-B আর B-A একই edge। তাই প্রতিটি edge দুবার গোনা হয়েছে।
+   - ধাপ ৩: 20 / 2 = **10**।
 
-   **Remember for the exam:**
+   সাধারণ সূত্র:
 
-   | n | Edges n(n−1)/2 | Degree of each vertex |
+   $$\text{edges} = \frac{n(n-1)}{2}$$
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 1টি edge হয় শুধু 2টি node-এর complete graph-এ।
+   - (b) 4 হলো একটি node-এর **degree**, মানে তার সঙ্গে লাগা edge। সবার মোট নয়।
+   - (c) 5 হলো node-এর সংখ্যা। 5টি edge-এ শুধু একটি পঞ্চভুজ হয়, কোনাকুনি রেখাগুলো বাদ থাকে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | n | Edge | প্রতিটির degree |
    |---|---|---|
    | 3 | 3 | 2 |
    | 4 | 6 | 3 |
@@ -1466,8 +1983,8 @@
    | 6 | 15 | 5 |
    | 10 | 45 | 9 |
 
-   - Complete **directed** graph: n(n − 1) edges (one each way).
-   - Spanning trees of $K_n$ (Cayley's formula): $n^{n-2}$.
+   - Directed হলে দুই দিকের edge আলাদা, তাই n(n−1)টি।
+   - $K_n$-এর spanning tree $n^{n-2}$টি (Cayley's formula)।
 
    </blockquote>
    </details>
@@ -1484,27 +2001,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) n(n−1).** An n × n adjacency matrix has n² cells; in a simple graph the n diagonal cells are always 0, so at most n² − n = n(n − 1) cells can be nonzero.
+   **সঠিক উত্তর: (c) n(n-1)।** Matrix-এ মোট n × n ঘর, তার মধ্যে কোনাকুনি n টি ঘর সবসময় 0; বাকি সব ঘর 1 হতে পারে।
 
-   **Why it is right:** An *adjacency matrix* is an n × n table where cell A[i][j] is 1 if there is an edge from vertex i to vertex j, and 0 otherwise. A *simple graph* has no self-loops (no edge from a vertex to itself) and no repeated edges.
+   **আগে বেসিকটা বুঝি**
 
-   - No self-loops → every diagonal cell A[i][i] is 0. That removes n cells.
-   - Every other cell can be 1. The complete graph $K_n$ fills all of them.
-   - In an undirected graph each edge appears **twice** (A[i][j] and A[j][i]), so $K_n$ with n(n − 1)/2 edges fills 2 × n(n − 1)/2 = n(n − 1) cells.
+   - **Adjacency matrix** হলো একটি table, যা বলে কোন vertex কার সঙ্গে যুক্ত। Row i আর column j-র ঘরে 1 মানে i থেকে j-তে edge আছে, 0 মানে নেই।
+   - **Simple graph**-এ কোনো vertex নিজের সঙ্গে নিজে যুক্ত থাকে না (**self-loop** নেই), আর একই জোড়ার মাঝে একাধিক edge থাকে না।
 
-   ![Adjacency matrix of a 5-vertex undirected graph: a symmetric 5 by 5 grid of 0s and 1s with zeros on the diagonal](images/data-structure-adjacency-matrix-example.png)
-   *Figure: Adjacency matrix of a small undirected graph. Notice the zero diagonal and the symmetry. Source: GeeksforGeeks.*
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong:**
-   - **(a) n(n−1)/2** is the maximum number of **edges** of an undirected simple graph, not the number of nonzero cells (each edge fills two cells).
-   - **(b) n(n+1)/2** counts the upper triangle *including* the diagonal; the diagonal must be zero.
-   - **(d) n(n+1)** is more than n², so it is impossible.
+   সবচেয়ে বেশি 1 পেতে সবাইকে সবার সঙ্গে জুড়ে দিই। n = 4 হলে:
 
-   **Remember for the exam:**
-   - Adjacency matrix space: **O(V²)**; adjacency list space: **O(V + E)**.
-   - Undirected graph → symmetric matrix. Directed graph → may not be symmetric.
-   - Row sum of vertex i (undirected, no loops) = degree of i.
-   - Matrix is good for dense graphs and O(1) edge checks; list is good for sparse graphs.
+   | | A | B | C | D |
+   |---|---|---|---|---|
+   | **A** | **0** | 1 | 1 | 1 |
+   | **B** | 1 | **0** | 1 | 1 |
+   | **C** | 1 | 1 | **0** | 1 |
+   | **D** | 1 | 1 | 1 | **0** |
+
+   - ধাপ ১: মোট ঘর 4 × 4 = 16।
+   - ধাপ ২: A-A, B-B, C-C, D-D ঘরে 0, কারণ self-loop নেই। এই কোনাকুনি ঘরগুলোর নাম **diagonal**। এগুলো 4টি।
+   - ধাপ ৩: Nonzero ঘর 16 − 4 = 12 = 4 × 3।
+   - ধাপ ৪: সাধারণভাবে n² − n = **n(n−1)**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) n(n−1)/2 হলো undirected graph-এর সর্বোচ্চ **edge** সংখ্যা। কিন্তু A-B edge-টি table-এ দুবার আসে: A-B ঘরে আর B-A ঘরে। তাই nonzero ঘর দ্বিগুণ। এটাই মূল ফাঁদ।
+   - (b) n(n+1)/2 হলো diagonal-সহ অর্ধেক table, n = 4 হলে 10; আসল সংখ্যা 12।
+   - (d) n(n+1) মোট ঘর n²-এর চেয়েও বেশি, তাই অসম্ভব।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Adjacency matrix-এর জায়গা O(V²), adjacency list-এর O(V + E)।
+   - Undirected graph-এর matrix **symmetric**: diagonal-এর দুই পাশ আয়নার মতো এক।
+   - একটি row-এর যোগফল = ওই vertex-এর degree (undirected simple graph)।
+   - অনেক edge (dense) হলে matrix, কম edge (sparse) হলে list ভালো।
 
    </blockquote>
    </details>
@@ -1521,25 +2052,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Directed Acyclic graph.** A topological sort can be done only on a Directed Acyclic Graph (DAG), a graph whose edges have directions and which contains no cycle.
+   **সঠিক উত্তর: (ঘ) Directed Acyclic graph।** "কোনটার আগে কোনটা" সাজাতে হলে edge-এর দিক থাকতে হবে, আর ঘুরে আসার কোনো চক্র থাকা চলবে না।
 
-   **Why it is right:** A *topological sort* is a straight-line ordering of the vertices such that for every directed edge u → v, u comes before v. Think of tasks: if task u must finish before task v, u must appear first in the list.
+   **আগে বেসিকটা বুঝি**
 
-   - The graph must be **directed**, because "u before v" only makes sense when an edge has a direction.
-   - The graph must be **acyclic**, because in a cycle like a → b → c → a, vertex a must come before b, b before c, and c before a. No order can satisfy all three, so no topological sort exists.
+   - **Directed** graph-এ প্রতিটি edge-এর দিক থাকে: u → v।
+   - **Cycle** মানে তীর ধরে হেঁটে আবার শুরুর জায়গায় ফেরা। **Acyclic** মানে এমন চক্র নেই।
+   - দুটি মিলে **Directed Acyclic Graph**, ছোট করে **DAG**।
+   - **Topological sort** মানে vertex-গুলোকে এমন এক সারিতে সাজানো, যাতে u → v থাকলে u সবসময় v-এর আগে আসে।
 
-   **Why the other options are wrong:**
-   - **Undirected Cyclic graph**: no directions and also has a cycle.
-   - **Directed Cyclic graph**: the cycle makes an ordering impossible.
-   - **Undirected Acyclic graph** (a tree or forest): the edges have no direction, so "before/after" is undefined.
+   ![কোর্সের তীর: C Programming থেকে Data Structure, Data Structure ও Math থেকে Algorithm](images/algorithm-topological-order-courses-0039.svg)
+   *তীর মানে "আগে এটি পড়তে হবে"। নিচের সারিতে কোনো তীরই ভাঙেনি।*
 
-   **Remember for the exam:**
-   - Topological sort exists **if and only if** the graph is a DAG.
-   - Two methods: **DFS-based** (push a vertex to a stack after all its neighbours finish, then pop) and **Kahn's algorithm** (BFS-based; repeatedly remove a vertex with in-degree 0).
-   - Time complexity: **O(V + E)**.
-   - A DAG can have **more than one** valid topological order.
-   - If Kahn's algorithm cannot remove all vertices, the graph has a cycle.
-   - Uses: task scheduling, course prerequisites, build/compile order (e.g. `make`), resolving package dependencies.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: দিক কেন লাগবে? "C Programming — Data Structure" শুধু রেখা হলে কোনটি আগে, বোঝা যায় না। তাই graph **directed** হতে হবে।
+   - ধাপ ২: Cycle থাকলে কী হয়? ধরুন a → b → c → a। তাহলে a আসবে b-এর আগে, b আসবে c-এর আগে, আবার c আসবে a-এর আগে। একসঙ্গে তিনটি মানা অসম্ভব। তাই **acyclic** হতে হবে।
+   - ধাপ ৩: দুই শর্ত পূরণ করে শুধু Directed Acyclic graph।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) Undirected Cyclic: দিকও নেই, আবার cycle-ও আছে।
+   - (খ) Directed Cyclic: দিক আছে, কিন্তু cycle সাজানো অসম্ভব করে দেয়।
+   - (গ) Undirected Acyclic: cycle নেই, কিন্তু দিক না থাকায় আগে-পরে ঠিক করা যায় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Topological sort সম্ভব **যদি এবং কেবল যদি** graph-টি DAG হয়।
+   - একটি DAG-এর একাধিক সঠিক order থাকতে পারে। ছবিতে Math সবার আগে দিলেও চলত।
+   - দুটি পদ্ধতি: **DFS**-ভিত্তিক, আর **Kahn's algorithm** (যার দিকে কোনো তীর আসে না, অর্থাৎ in-degree 0, তাকে আগে নেয়)।
+   - সময় O(V + E)।
+   - Kahn's algorithm-এ সব vertex বের না হলে বুঝবেন cycle আছে।
+   - ব্যবহার: task scheduling, course prerequisite, software build-এর ক্রম।
 
    </blockquote>
    </details>
@@ -1556,35 +2100,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) 16.** By Cayley's formula, a complete graph on 4 vertices has $4^{4-2} = 16$ spanning trees, and if all edges have equal weight, every one of them is a minimum spanning tree.
+   **সঠিক উত্তর: (c) 16।** 4টি node-এর complete graph থেকে 16টি আলাদা spanning tree বানানো যায়, আর সব edge-এর weight সমান হলে সবগুলোই minimum হয়।
 
-   **Why it is right:** A *spanning tree* of a connected graph is a tree that includes **all** the vertices and uses exactly n − 1 edges, with no cycle. A *Minimum Spanning Tree* (MST) is a spanning tree whose total edge weight is as small as possible.
+   **আগে বেসিকটা বুঝি**
 
-   *Cayley's formula* says that the complete graph $K_n$ (every pair of vertices joined) has $n^{n-2}$ different spanning trees. For n = 4: $4^{4-2} = 4^2 = 16$.
+   - **Complete undirected graph:** প্রতিটি জোড়া node সরাসরি যুক্ত। 4টি node-এ edge আছে 4 × 3 / 2 = 6টি।
+   - **Spanning tree:** ওই edge-গুলোর কয়েকটি নিয়ে সব node-কে এমনভাবে জোড়া, যাতে কোনো cycle (ঘুরে ফেরার চক্র) না থাকে। 4টি node জুড়তে ঠিক 3টি edge লাগে।
+   - **Minimum Spanning Tree (MST):** যে spanning tree-র edge-গুলোর weight-এর যোগফল সবচেয়ে কম।
 
-   How many of these are *minimum*? If all edge weights are different, the MST is unique (only 1). But the question asks for the **maximum** possible. That happens when every edge has the **same** weight: then all 16 spanning trees have the same total weight, so all 16 are MSTs.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   ![All labelled trees on 2, 3 and 4 vertices: 1 tree for 2 vertices, 3 trees for 3 vertices and 16 trees for 4 vertices](images/data-structure-cayley-labeled-trees-2-4.png)
-   *Figure: Cayley's formula in pictures. Four labelled vertices give 16 different trees. Source: Wikimedia Commons.*
+   আগে হাতে গুনি, মোট কয়টি spanning tree হয়:
 
-   **Why the other options are wrong:**
-   - **4** is the number of vertices (also the number of spanning trees of a 4-cycle), not of $K_4$.
-   - **8** has no basis in the formula.
-   - **1** is the number of MSTs only when all edge weights are distinct, which is the *minimum*, not the maximum.
+   - ধাপ ১: 6টি edge থেকে 3টি বাছা যায় (6 × 5 × 4) / (3 × 2 × 1) = 20 ভাবে।
+   - ধাপ ২: এর মধ্যে কিছু বাছাইয়ে ত্রিভুজ হয়ে যায়, মানে cycle। তখন চতুর্থ node বাদ পড়ে। 4টি node থেকে 3টি নিয়ে ত্রিভুজ হয় 4টি।
+   - ধাপ ৩: তাই spanning tree = 20 − 4 = **16**।
 
-   **Remember for the exam:**
+   সূত্রটির নাম **Cayley's formula**: n টি node-এর complete graph-এ spanning tree $n^{n-2}$টি। এখানে $4^{4-2} = 4^2 = 16$, মিলে গেছে।
 
-   | n | Spanning trees of $K_n$ = $n^{n-2}$ |
+   - ধাপ ৪: প্রশ্ন বলছে "maximum number of MST"। সব edge-এর weight সমান হলে প্রতিটি tree-র যোগফলও সমান, তাই 16টির সবগুলোই MST।
+
+   ![2, 3 ও 4টি vertex-এর সব tree; 4টি vertex-এ মোট 16টি](images/data-structure-cayley-labeled-trees-2-4.png)
+   *4টি vertex-এর অংশে 16টি আলাদা tree গুনে দেখতে পারেন। Source: Wikimedia Commons.*
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 4 হলো node-এর সংখ্যা, tree-র নয়।
+   - (b) 8 কোনো হিসাবেই আসে না; সূত্র দেয় 4², 4 × 2 নয়।
+   - (d) 1টি MST হয় যখন সব edge-এর weight আলাদা। কিন্তু প্রশ্ন সর্বোচ্চ সংখ্যা চেয়েছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | n | Spanning tree $n^{n-2}$ |
    |---|---|
-   | 2 | 1 |
    | 3 | 3 |
    | 4 | 16 |
    | 5 | 125 |
-   | 6 | 1296 |
 
-   - A spanning tree of n vertices always has **n − 1 edges**.
-   - Distinct edge weights → MST is **unique**.
-   - MST algorithms: **Kruskal** (sort edges, add if no cycle, uses Union-Find) and **Prim** (grow one tree from a start vertex, uses a min-heap); both greedy, O(E log V).
+   - n টি node-এর spanning tree-তে সবসময় n−1টি edge।
+   - সব weight আলাদা হলে MST একটিই।
+   - MST বের করার algorithm: **Kruskal** ও **Prim**, দুটিই greedy।
 
    </blockquote>
    </details>
@@ -1601,9 +2156,17 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a. Adjacency Matrix.** Floyd-Warshall keeps a distance for every pair of vertices and reads/updates `dist[i][j]` again and again, so a 2-D matrix with O(1) access is the natural representation.
+   **সঠিক উত্তর: (a) Adjacency Matrix।** Floyd-Warshall বারবার যেকোনো দুই vertex-এর দূরত্ব জানতে চায়, আর matrix-এ সেটি এক দেখাতেই পাওয়া যায়।
 
-   **Why it is right:** The *Floyd-Warshall algorithm* finds the shortest path between **every pair** of vertices (all-pairs shortest path). It is a dynamic programming algorithm with three nested loops:
+   **আগে বেসিকটা বুঝি**
+
+   - **Floyd-Warshall** graph-এর **সব জোড়া** vertex-এর মাঝের shortest path বের করে।
+   - **Adjacency matrix** একটি table। Row i, column j-র ঘরে থাকে i থেকে j-র weight। সরাসরি edge না থাকলে ∞।
+   - **Adjacency list**-এ প্রতিটি vertex-এর পাশে শুধু তার প্রতিবেশীদের তালিকা থাকে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   Algorithm-টির মূল প্রশ্ন একটাই: "i থেকে j যেতে মাঝে k ঘুরে গেলে কি খরচ কমে?"
 
    ```c
    for (k = 0; k < V; k++)
@@ -1613,19 +2176,25 @@
                    dist[i][j] = dist[i][k] + dist[k][j];
    ```
 
-   At step k, it checks whether going through vertex k gives a shorter route from i to j. Every step needs the weight between *any* two vertices instantly. An *adjacency matrix* (a V × V table where cell [i][j] stores the edge weight, or ∞ if no edge) gives that in O(1) time, and the matrix itself becomes the distance table. The algorithm stores all V² distances anyway, so a matrix wastes nothing.
+   উদাহরণ: i থেকে j সরাসরি 10, i থেকে k 3, k থেকে j 4। তাহলে 3 + 4 = 7, যা 10-এর কম, তাই `dist[i][j]` হবে 7।
 
-   **Why the other options are wrong:**
-   - **b. Adjacency List** stores only neighbours. Finding the weight of edge (i, j) means scanning a list, which is slow inside a triple loop.
-   - **c. Incidence Matrix** is a V × E table of vertex–edge membership; finding the edge between i and j needs a search.
-   - **d. Incidence List** has the same problem as the adjacency list.
+   - ধাপ ১: ভেতরের লাইনে তিনটি দূরত্ব লাগছে: `dist[i][k]`, `dist[k][j]`, `dist[i][j]`।
+   - ধাপ ২: লাইনটি চলে V × V × V বার। তাই প্রতিটি দূরত্ব O(1) সময়ে পাওয়া জরুরি। Matrix-এ index দিলেই পাওয়া যায়।
+   - ধাপ ৩: Algorithm-এর ফলও সব জোড়ার দূরত্ব, মানে V × V ঘরের table। তাই matrix-টিই শুরু, আবার সেটিই উত্তর।
 
-   **Remember for the exam:**
-   - Time **O(V³)**, space **O(V²)**. Works with negative edges but **not** negative cycles.
-   - Negative cycle check: after the algorithm, if any `dist[i][i] < 0`, a negative cycle exists.
-   - Best for **dense** graphs, because its cost does not depend on the number of edges.
-   - Single source instead of all pairs → Dijkstra (non-negative) or Bellman-Ford (negative allowed).
-   - Warshall's algorithm (same loop shape, with OR/AND) computes the **transitive closure**.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Adjacency List-এ i-j edge আছে কি না জানতে তালিকা ধরে খুঁজতে হয়, যা ধীর।
+   - (c) Incidence Matrix-এর row vertex, column edge। দুটি vertex-এর দূরত্ব সরাসরি থাকে না।
+   - (d) Incidence List-এও একই অসুবিধা, খুঁজে বের করতে হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Time **O(V³)**, space **O(V²)**। কৌশল: **dynamic programming**।
+   - ঋণাত্মক edge চলে, কিন্তু **negative cycle** থাকলে চলে না।
+   - শেষে কোনো `dist[i][i]` ঋণাত্মক হলে বুঝবেন negative cycle আছে।
+   - Edge অনেক বেশি (**dense** graph) হলে বেশি মানানসই।
+   - Warshall's algorithm একই তিন loop দিয়ে **transitive closure** (কে কার কাছে পৌঁছাতে পারে) বের করে।
 
    </blockquote>
    </details>
@@ -1642,27 +2211,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c. -5.** The path 1 → 3 → 4 costs 2 + (−7) = −5, which is lower than the only other path 1 → 2 → 4, which costs 3 + 1 = 4.
+   **সঠিক উত্তর: (c) -5।** 1 থেকে 3 হয়ে 4-এ গেলে মোট খরচ 2 + (−7) = −5, যা অন্য পথের চেয়ে কম।
 
-   **Why it is right:** The *cost* of a path is the sum of the weights of its edges. The shortest path is the one with the smallest total cost, even if that total is negative. From the figure, there are two ways to go from node 1 to node 4:
+   **আগে বেসিকটা বুঝি**
 
-   | Path | Cost |
-   |---|---|
-   | 1 → 3 → 4 | 2 + (−7) = **−5** |
-   | 1 → 2 → 4 | 3 + 1 = 4 |
+   - Graph-এর প্রতিটি **edge**-এর গায়ে লেখা সংখ্যাটি তার **weight** বা খরচ।
+   - একটি পথের **cost** হলো সেই পথের সব edge-এর weight-এর যোগফল।
+   - **Shortest path** মানে যার cost সবচেয়ে কম। Weight ঋণাত্মকও হতে পারে; তখন ওই edge পার হলে মোট খরচ কমে যায়।
 
-   −5 is smaller than 4, so the shortest path cost is **−5**. The graph has a negative *edge* but no negative *cycle* (a loop whose total weight is below zero), so the shortest path is well defined.
+   প্রশ্নের ছবিটি এখানে ছাপা নেই। একই প্রশ্ন অন্য পরীক্ষায় ছবিসহ এসেছে, সেই graph-টি এমন:
 
-   **Why the other options are wrong:**
-   - **0** is the cost from a node to itself, not from 1 to 4.
-   - **4** is the cost of the other path, 1 → 2 → 4, which is longer.
-   - **∞ / −∞**: ∞ would mean node 4 is unreachable; −∞ would mean a negative cycle lets the cost drop forever. Neither is true here.
+   ![1 থেকে 3 weight 2, 3 থেকে 4 weight -7, 1 থেকে 2 weight 3, 2 থেকে 4 weight 1](images/algorithm-negative-edge-paths-0042.svg)
+   *সবুজ পথটি দেখুন: 1 → 3 → 4।*
 
-   **Remember for the exam:**
-   - **Dijkstra fails with negative edges**, because it fixes a vertex's distance too early.
-   - **Bellman-Ford** handles negative edges: it relaxes all edges V − 1 times, O(V·E). One more round that still improves a distance means a **negative cycle** exists.
-   - **Floyd-Warshall** also allows negative edges (all pairs, O(V³)).
-   - In an **undirected** graph, one negative edge already forms a negative cycle (go back and forth on it).
+   **এবার প্রশ্নটা সমাধান করি**
+
+   1 থেকে 4-এ যাওয়ার পথ মাত্র দুটি, তাই দুটিই হিসাব করি:
+
+   | পথ | হিসাব | Cost |
+   |---|---|---|
+   | 1 → 3 → 4 | 2 + (−7) | **−5** |
+   | 1 → 2 → 4 | 3 + 1 | 4 |
+
+   - ধাপ ১: −5 আর 4-এর মধ্যে −5 ছোট।
+   - ধাপ ২: তীর ধরে ঘুরে ঘুরে খরচ বারবার কমানোর মতো কোনো **negative cycle** নেই। তাই −5-ই শেষ উত্তর।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 0 হলো কোনো node থেকে নিজের কাছেই থাকার খরচ।
+   - (b) 4 হলো 1 → 2 → 4 পথের খরচ, যা সবচেয়ে কম নয়।
+   - (d) ∞ মানে 4-এ পৌঁছানোর কোনো পথই নেই। এখানে দুটি পথ আছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ঋণাত্মক edge থাকলে **Dijkstra**-র ওপর ভরসা করা যায় না; সে দূরত্ব আগেভাগে চূড়ান্ত করে ফেলে।
+   - তখন ব্যবহার করুন **Bellman-Ford**: সব edge V−1 বার দেখে, সময় O(V × E)।
+   - এরপর আরও একবার দেখে দূরত্ব কমলে বুঝবেন negative cycle আছে।
+   - **Floyd-Warshall**-ও ঋণাত্মক edge সামলায়, সব জোড়ার জন্য।
+   - Undirected graph-এ একটি ঋণাত্মক edge মানেই negative cycle, কারণ সেটি ধরে বারবার যাওয়া-আসা করা যায়।
 
    </blockquote>
    </details>
@@ -1681,28 +2267,50 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c. Both P and Q.** Both statements follow from the *Handshaking Lemma*: in any undirected graph the sum of all vertex degrees equals twice the number of edges.
+   **সঠিক উত্তর: (c) Both P and Q।** প্রতিটি edge-এর দুটি মাথা, তাই সব degree-র যোগফল সবসময় জোড়; আর সেখান থেকেই P-ও সত্য হয়।
 
-   **Why it is right:** The *degree* of a vertex is the number of edges touching it. Every edge has two ends, so each edge adds 1 to the degree of **two** vertices (a self-loop adds 2 to one vertex). Therefore:
+   **আগে বেসিকটা বুঝি**
+
+   - **Undirected graph:** edge-এর কোনো দিক নেই, দুই দিকেই যাওয়া যায়।
+   - **Degree:** একটি vertex-এ কয়টি edge এসে লেগেছে।
+   - **Odd degree** মানে degree বিজোড়: 1, 3, 5...
+
+   ছোট একটি graph নিই: A-B, B-C, B-D, অর্থাৎ 3টি edge।
+
+   | Vertex | A | B | C | D | যোগফল |
+   |---|---|---|---|---|---|
+   | Degree | 1 | 3 | 1 | 1 | 6 |
+
+   3টি edge, যোগফল 6 = 2 × 3। এটা কাকতালীয় নয়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   **Q: সব degree-র যোগফল জোড়।**
+
+   - ধাপ ১: A-B edge-টি A-র degree 1 বাড়ায়, B-র degree-ও 1 বাড়ায়। মানে প্রতিটি edge যোগফলে 2 যোগ করে।
+   - ধাপ ২: তাই যোগফল = 2 × edge সংখ্যা, যা সবসময় জোড়। **Q সত্য।**
+
+   **P: বিজোড় degree-র vertex জোড় সংখ্যক।**
+
+   - ধাপ ৩: জোড় degree-গুলোর যোগফল জোড়। মোট যোগফলও জোড়। তাই বিজোড় degree-গুলোর যোগফলও জোড় হতে হবে।
+   - ধাপ ৪: বিজোড় সংখ্যা জোড় সংখ্যক বার যোগ করলে তবেই জোড় হয় (1 + 3 = 4, কিন্তু 1 + 3 + 1 = 5)। তাই **P সত্য।** উদাহরণে বিজোড় degree-র vertex 4টি: A, B, C, D।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) শুধু P বললে Q বাদ পড়ে, অথচ Q-ও প্রমাণিত।
+   - (b) শুধু Q বললে P বাদ পড়ে।
+   - (d) দুটিই সত্য, তাই "Neither" ভুল।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - এর নাম **Handshaking Lemma**:
 
    $$\sum \deg(v) = 2 \times |E|$$
 
-   - **Q is true:** 2 × |E| is always an even number, so the degree sum is even.
-   - **P is true:** Split the sum into even-degree vertices and odd-degree vertices. The even-degree part is even. Since the total is even, the odd-degree part must also be even. A sum of odd numbers is even only when there is an **even count** of them. So the number of odd-degree vertices is even.
-
-   ![Undirected graph whose vertices are labelled with their degrees 1, 3, 3, 2, 2, 5 and 0, including a self-loop](images/data-structure-vertex-degrees-loop.svg)
-   *Figure: Degrees add up to 16 = 2 × 8 edges, and there are four odd-degree vertices (1, 3, 3, 5), an even count. Source: Wikimedia Commons.*
-
-   **Why the other options are wrong:**
-   - **a. P only** and **b. Q only** each miss one true statement.
-   - **d. Neither** is wrong because both are proved above.
-
-   **Remember for the exam:**
-   - Sum of degrees = **2E**. Example: a graph with 10 edges has degree sum 20.
-   - A graph with an **odd number of odd-degree vertices cannot exist**.
-   - Directed graph: sum of in-degrees = sum of out-degrees = E.
-   - Euler circuit: all degrees even; Euler path: exactly 0 or 2 odd-degree vertices.
-   - $K_n$: every vertex has degree n − 1, so degree sum = n(n − 1).
+   - 10টি edge হলে degree-র যোগফল 20।
+   - একটি vertex-এর নিজের সঙ্গে edge (**self-loop**) তার degree 2 বাড়ায়।
+   - 3টি বিজোড় degree-র vertex আছে, এমন graph হতে পারে না।
+   - Directed graph-এ মোট in-degree = মোট out-degree = edge সংখ্যা।
 
    </blockquote>
    </details>
@@ -1719,27 +2327,48 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a. Queue.** On an unweighted graph, Dijkstra's priority queue can be replaced by a simple FIFO queue, which turns the algorithm into BFS and makes it run in linear time O(V + E).
+   **সঠিক উত্তর: (a) Queue।** Unweighted graph-এ কাছের vertex আগে আর দূরেরটি পরে আপনাআপনিই আসে, তাই সাধারণ একটি লাইন (queue) রাখলেই চলে।
 
-   **Why it is right:** Normal Dijkstra uses a *priority queue* (a min-heap) to pick the vertex with the smallest distance, which costs O(log V) per operation, giving O((V + E) log V) in total.
+   **আগে বেসিকটা বুঝি**
 
-   In an *unweighted* graph every edge has the same weight (think of it as 1). Then vertices are discovered in increasing order of distance automatically: all vertices at distance 1, then all at distance 2, and so on. A plain FIFO **queue** (First-In-First-Out) already gives them out in the right order, so no heap is needed. Each insert and remove is O(1), and the whole run is **O(V + E)**, which is linear time. Dijkstra with a queue on an unweighted graph is exactly **Breadth-First Search (BFS)**.
+   - **Dijkstra** প্রতিবার এমন vertex চায়, যার দূরত্ব এখন সবচেয়ে কম।
+   - Weight আলাদা আলাদা হলে সবচেয়ে কমটি খুঁজতে **min-heap** লাগে। Heap-এ প্রতিবার ঢোকানো বা বের করার খরচ O(log V)।
+   - **Unweighted graph**-এ সব edge সমান, ধরুন প্রতিটি 1।
+   - **Queue** মানে লাইন: আগে এলে আগে বের হয়। ঢোকানো আর বের করা দুটিই O(1)।
+   - **Linear time** মানে O(V + E): প্রতিটি vertex ও edge-এ শুধু নির্দিষ্ট অল্প কাজ।
 
-   **Why the other options are wrong:**
-   - **Stack** (Last-In-First-Out) gives Depth-First Search, which does not find shortest paths.
-   - **Heap** works, but each operation costs O(log V), so the total is not linear.
-   - **B-Tree** is a balanced search tree for disk-based storage such as database indexes; it is not used here.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
+   S-এর সঙ্গে A, B যুক্ত; A-র সঙ্গে C, আর B-র সঙ্গে D যুক্ত:
 
-   | Graph type | Shortest-path method | Data structure | Time |
+   | ধাপ | বের হলো | Queue (দূরত্বসহ) |
+   |---|---|---|
+   | শুরু | - | S(0) |
+   | ১ | S | A(1), B(1) |
+   | ২ | A | B(1), C(2) |
+   | ৩ | B | C(2), D(2) |
+
+   - Queue-তে দূরত্বগুলো দেখুন: সবসময় ছোট থেকে বড় সাজানো। নতুন vertex-এর দূরত্ব ঠিক 1 বেশি, তাই সে পেছনে বসলেই ক্রম ঠিক থাকে।
+   - তাই সবচেয়ে কমটি খুঁজতে হয় না, সামনেরটিই সবচেয়ে কম।
+   - প্রতি কাজ O(1), মোট **O(V + E)**।
+
+   এভাবে চালালে Dijkstra আসলে **BFS** হয়ে যায়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Stack-এ শেষেরটি আগে বের হয়। সেটি DFS-এর চলা, shortest path-এর নিশ্চয়তা নেই।
+   - (c) Heap দিলে উত্তর ঠিক আসে, কিন্তু প্রতি কাজে O(log V) লাগে, তাই linear থাকে না। এটাই ফাঁদ।
+   - (d) B-Tree লাগে database index-এর মতো disk-এ রাখা data খুঁজতে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Graph | পদ্ধতি | Data structure | Time |
    |---|---|---|---|
-   | Unweighted | BFS | Queue | O(V + E) |
-   | Weights 0 or 1 | 0-1 BFS | Deque | O(V + E) |
-   | Non-negative weights | Dijkstra | Min-heap (priority queue) | O((V + E) log V) |
-   | Negative weights | Bellman-Ford | Arrays | O(V·E) |
+   | Weight নেই | BFS | Queue | O(V + E) |
+   | ঋণাত্মক নয়, এমন weight | Dijkstra | Min-heap | O((V + E) log V) |
+   | ঋণাত্মক weight | Bellman-Ford | Array | O(V × E) |
 
-   - This is GATE CS 2006, and the official answer is Queue.
+   - প্রশ্নটি GATE CS 2006 থেকে নেওয়া, সেখানেও উত্তর Queue।
 
    </blockquote>
    </details>
@@ -1765,27 +2394,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) -5.** Following the figure, the path 1 → 3 → 4 costs 2 + (−7) = −5, which beats the path 1 → 2 → 4 with cost 3 + 1 = 4.
+   **সঠিক উত্তর: (c) -5।** 1 → 3 → 4 পথে মোট খরচ 2 + (−7) = −5, আর অন্য পথটির খরচ 4।
 
-   **Why it is right:** The *cost* of a path is the sum of the weights of its edges. The shortest path is the one with the smallest total cost, even if that total is negative. From the figure, there are two ways to go from node 1 to node 4:
+   **আগে বেসিকটা বুঝি**
 
-   | Path | Cost |
-   |---|---|
-   | 1 → 3 → 4 | 2 + (−7) = **−5** |
-   | 1 → 2 → 4 | 3 + 1 = 4 |
+   প্রশ্নের ছবিটি আগে পড়তে শিখি:
 
-   −5 is smaller than 4, so the shortest path cost is **−5**. The graph has a negative *edge* but no negative *cycle* (a loop whose total weight is below zero), so the shortest path is well defined.
+   - গোল বন্ধনীর সংখ্যা `(1)`, `(2)`, `(3)`, `(4)` হলো **node**-এর নাম।
+   - রেখার পাশের সংখ্যা `2`, `3`, `-7`, `1` হলো ওই পথের **weight** বা খরচ।
+   - `v` চিহ্ন মানে তীর নিচের দিকে, অর্থাৎ graph-টি **directed** (একমুখী)।
 
-   **Why the other options are wrong:**
-   - **0** is the cost from a node to itself, not from 1 to 4.
-   - **4** is the cost of the other path, 1 → 2 → 4, which is longer.
-   - **∞ / −∞**: ∞ would mean node 4 is unreachable; −∞ would mean a negative cycle lets the cost drop forever. Neither is true here.
+   ![1 থেকে 3 weight 2, 3 থেকে 4 weight -7, 1 থেকে 2 weight 3, 2 থেকে 4 weight 1](images/algorithm-negative-edge-paths-0042.svg)
+   *একই graph পরিষ্কার করে আঁকা; সবুজ পথটি সবচেয়ে সস্তা।*
 
-   **Remember for the exam:**
-   - **Dijkstra fails with negative edges**, because it fixes a vertex's distance too early.
-   - **Bellman-Ford** handles negative edges: it relaxes all edges V − 1 times, O(V·E). One more round that still improves a distance means a **negative cycle** exists.
-   - **Floyd-Warshall** also allows negative edges (all pairs, O(V³)).
-   - In an **undirected** graph, one negative edge already forms a negative cycle (go back and forth on it).
+   ছবি থেকে চারটি edge পেলাম: 1→3 (2), 1→2 (3), 3→4 (−7), 2→4 (1)।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: 1 থেকে বের হওয়ার রাস্তা দুটি: 3-এর দিকে, অথবা 2-এর দিকে।
+   - ধাপ ২: 3 হয়ে গেলে 2 + (−7) = **−5**।
+   - ধাপ ৩: 2 হয়ে গেলে 3 + 1 = **4**।
+   - ধাপ ৪: −5 সংখ্যাটি 4-এর চেয়ে ছোট, তাই shortest path-এর cost **−5**।
+
+   ঋণাত্মক খরচ দেখে ঘাবড়াবেন না। ভাবুন, 3 থেকে 4 গেলে 7 টাকা ফেরত পাচ্ছেন।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 0 হতো যদি 1 থেকে 1-এই থাকতাম।
+   - (b) 4 হলো 1 → 2 → 4 পথের খরচ, সবচেয়ে কম নয়।
+   - (d) −∞ হতো যদি **negative cycle** থাকত, মানে এমন চক্র যা ঘুরলেই খরচ কমে, যতবার ইচ্ছা। এখানে সব তীর নিচের দিকে, কোনো চক্রই নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ঋণাত্মক edge থাকা আর negative cycle থাকা এক কথা নয়। শুধু edge ঋণাত্মক হলে shortest path বের করা যায়।
+   - Negative cycle-এ পড়লে cost −∞, অর্থাৎ shortest path-এর মানে থাকে না।
+   - পৌঁছানোর পথ না থাকলে cost ∞।
+   - ঋণাত্মক edge → **Bellman-Ford** (এক source) বা **Floyd-Warshall** (সব জোড়া); **Dijkstra** নয়।
 
    </blockquote>
    </details>
@@ -1802,22 +2446,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) Dijkstra's algorithm.** For one pair of nodes in a weighted graph (with non-negative weights, as normal road-like weights are), Dijkstra's algorithm is the most efficient choice among the options.
+   **সঠিক উত্তর: (c) Dijkstra's algorithm।** Weight আছে আর মাত্র দুটি node-এর পথ দরকার; Dijkstra ঠিক উত্তর দেয়, বাড়তি কাজও কম করে।
 
-   **Why it is right:** Dijkstra's algorithm starts at the source, always expands the closest unvisited vertex next, and updates neighbour distances (called *relaxing* edges). With a min-heap it runs in O((V + E) log V). For a single target, it can even **stop early** as soon as the target vertex is taken out of the heap, because its distance is then final. An undirected weighted graph is handled by treating each edge as two directed edges with the same weight.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **a) BFS** minimises the *number of edges*, not the total weight. In a weighted graph a path with more edges can be cheaper, so BFS can give the wrong answer.
-   - **b) DFS** gives no shortest-path guarantee at all.
-   - **d) Floyd-Warshall** computes shortest paths between **all** pairs in O(V³). It gives the right answer, but doing all that work for one pair is wasteful, so it is not the most efficient.
+   প্রশ্নের শর্তগুলো আলাদা করি:
 
-   **Remember for the exam:**
-   - One source, non-negative weights → **Dijkstra**.
-   - One source, negative weights allowed → **Bellman-Ford**.
-   - All pairs → **Floyd-Warshall** (or run Dijkstra from every vertex on sparse graphs).
-   - Unweighted → **BFS**.
-   - With a good distance estimate (heuristic) to the goal → **A\*** search, an extension of Dijkstra.
-   - Dijkstra and Prim look similar (both use a min-heap), but Prim builds an MST, not shortest paths.
+   - **Two given nodes:** একটি নির্দিষ্ট শুরু, একটি নির্দিষ্ট শেষ। সব জোড়ার উত্তর লাগবে না।
+   - **Undirected:** রাস্তা দুই দিকেই চলে। প্রতিটি edge-কে দুই দিকের দুটি তীর ভাবলেই হয়।
+   - **Weighted:** edge-এর খরচ আলাদা, যেমন রাস্তার দূরত্ব।
+   - **Most efficient:** সঠিক উত্তর দেবে, আবার সময়ও কম নেবে।
+
+   প্রশ্নে বলা নেই, তবে ধরে নিতে হবে weight ঋণাত্মক নয়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   দুটি প্রশ্ন করে বাছাই করি:
+
+   | Algorithm | Weighted-এ ঠিক উত্তর? | কতটা কাজ |
+   |---|---|---|
+   | BFS | না, শুধু edge গোনে | O(V + E) |
+   | DFS | না | O(V + E) |
+   | Dijkstra | হ্যাঁ | O((V + E) log V) |
+   | Floyd-Warshall | হ্যাঁ | O(V³) |
+
+   - ধাপ ১: ভুল উত্তর দিতে পারে বলে BFS ও DFS বাদ।
+   - ধাপ ২: বাকি দুটির মধ্যে Dijkstra সাধারণত অনেক কম কাজ করে।
+   - ধাপ ৩: Dijkstra-তে আরেকটি সুবিধা আছে। গন্তব্য node চূড়ান্ত হলেই থেমে যাওয়া যায়, কারণ তার দূরত্ব আর কমবে না।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) BFS সবচেয়ে কম **edge**-এর পথ দেয়। কিন্তু 1টি edge-এর খরচ 10, আর 2টি edge-এর খরচ 3 + 4 = 7 হতে পারে।
+   - (b) DFS যে পথ আগে পায় সেটিই ধরে; সবচেয়ে ছোট হবে, এমন নিশ্চয়তা নেই।
+   - (d) Floyd-Warshall সঠিক, কিন্তু **সব জোড়ার** পথ বের করে। একটি জোড়ার জন্য এত কাজ অপচয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - এক source, weight ঋণাত্মক নয় → **Dijkstra**।
+   - এক source, ঋণাত্মক weight আছে → **Bellman-Ford**।
+   - সব জোড়া → **Floyd-Warshall**।
+   - Weight নেই → **BFS**।
+   - গন্তব্য কত দূরে তার ভালো আন্দাজ (heuristic) থাকলে → **A\***, যা Dijkstra-রই উন্নত রূপ।
 
    </blockquote>
    </details>
@@ -1834,29 +2503,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) Floyd-Warshall algorithm.** Floyd-Warshall is an all-pairs shortest-path algorithm; it is not a method for detecting cycles in an undirected, unweighted graph, while the other three are standard cycle-detection methods.
+   **সঠিক উত্তর: (d) Floyd-Warshall algorithm।** Floyd-Warshall সব জোড়ার shortest path বের করার জন্য তৈরি; বাকি তিনটি undirected graph-এ cycle ধরার পরিচিত উপায়।
 
-   **Why it is right:** A *cycle* is a path that starts and ends at the same vertex without reusing an edge.
-   - **DFS (Depth-First Search):** while exploring, if we meet a neighbour that is already visited and is **not the parent** we came from, we have found a cycle.
-   - **BFS (Breadth-First Search):** the same parent check, but using a queue instead of recursion.
-   - **Disjoint Set (Union-Find):** start with every vertex in its own set. For each edge (u, v), if u and v are already in the same set, this edge closes a cycle; otherwise merge (union) their sets. This is the same check Kruskal's algorithm uses.
+   **আগে বেসিকটা বুঝি**
 
-   **Floyd-Warshall** fills a table of shortest distances between all pairs. Its only cycle use is finding a *negative-weight* cycle in a weighted directed graph (a negative value on the diagonal). In an undirected, unweighted graph every edge u–v already looks like a tiny "cycle" u → v → u, so the diagonal check tells us nothing useful.
+   - **Cycle** মানে একটি vertex থেকে বেরিয়ে, একই edge দুবার না মাড়িয়ে, আবার সেখানেই ফেরা। যেমন A-B, B-C, C-A।
+   - **Undirected** মানে edge-এর দিক নেই, **unweighted** মানে edge-এ কোনো খরচ লেখা নেই।
+   - খেয়াল করুন, A-B edge ধরে গিয়ে সেটি ধরেই ফেরা cycle নয়।
 
-   **Why the other options are wrong:**
-   - **a) Disjoint Set**, **b) BFS** and **c) DFS** can all detect cycles in an undirected graph, so they are not the answer.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
+   A-B, B-C, C-A ত্রিভুজে **Disjoint Set** দিয়ে cycle ধরি। শুরুতে সবাই আলাদা দলে:
 
-   | Graph | Cycle detection method | Key idea |
+   | Edge | দুই মাথা কি একই দলে? | ফল |
    |---|---|---|
-   | Undirected | DFS / BFS | visited neighbour that is not the parent |
-   | Undirected | Union-Find | both ends of an edge already in the same set |
-   | Directed | DFS with colours / recursion stack | a **back edge** to a vertex still on the stack |
-   | Directed | Kahn's topological sort | not all vertices get removed |
-   | Weighted, negative cycle | Bellman-Ford / Floyd-Warshall | distance still improves / negative diagonal |
+   | A-B | না | এক দল: {A, B}, {C} |
+   | B-C | না | এক দল: {A, B, C} |
+   | C-A | **হ্যাঁ** | Cycle পাওয়া গেল |
 
-   - DFS/BFS cycle detection runs in O(V + E).
+   **DFS বা BFS** দিয়ে: ঘুরতে ঘুরতে এমন প্রতিবেশী পেলাম যাকে আগেই দেখেছি, আর সে আমার **parent** (যেখান থেকে এসেছি) নয়। তাহলে তার কাছে যাওয়ার আরেকটি পথ আছে, মানে cycle।
+
+   **Floyd-Warshall** কেন পারে না? সে শুধু **negative cycle** ধরতে পারে, যখন কোনো vertex থেকে নিজের দূরত্ব 0-র কম হয়ে যায়। Unweighted graph-এ কোনো ঋণাত্মক খরচ নেই, তাই cycle থাকলেও এই সংকেত আসে না।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   প্রশ্ন চেয়েছে "কোনটি পারে **না**"। এগুলো পারে, তাই উত্তর নয়:
+
+   - (a) Disjoint Set পারে, উপরের টেবিলেই দেখলেন। Kruskal's algorithm এটিই ব্যবহার করে।
+   - (b) BFS পারে, parent মনে রেখে।
+   - (c) DFS পারে, একইভাবে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Graph | Cycle ধরার উপায় |
+   |---|---|
+   | Undirected | DFS, BFS (parent ছাড়া দেখা প্রতিবেশী), Disjoint Set |
+   | Directed | DFS-এ **back edge**, অথবা Kahn's algorithm-এ সব vertex বের না হওয়া |
+   | Weighted, negative cycle | Bellman-Ford, Floyd-Warshall |
+
+   - DFS বা BFS দিয়ে cycle ধরতে সময় O(V + E)।
+   - Disjoint Set-এর আরেক নাম **Union-Find**।
 
    </blockquote>
    </details>
@@ -1873,28 +2559,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Strongly connected** (the printed key). If every vertex has an edge to every other vertex, you can reach any vertex from any other vertex, so the graph is strongly connected. The precise textbook name for such a graph is a **complete graph**, which is not among the options.
+   **সঠিক উত্তর: (B) Strongly connected।** প্রতিটি vertex থেকে বাকি সবার কাছে সরাসরি edge থাকলে যেকোনো জায়গা থেকে যেকোনো জায়গায় যাওয়া যায়, আর একেই বলে strongly connected।
 
-   **Why it is right:** A directed graph is *strongly connected* when there is a directed path from every vertex to every other vertex. In the graph described here, every vertex has a **direct edge** to every other vertex. A direct edge is the shortest possible path, so every vertex can reach every other one in a single step. The graph therefore meets the definition of strongly connected. Of the four options, it is the only standard graph-theory term that correctly describes this graph.
+   **আগে বেসিকটা বুঝি**
 
-   Note on the alternative: this question is copied from a popular online MCQ set (Sanfoundry, "Directed Graph" section). That set's key is A) *Tightly connected*. But "tightly connected" is not a term defined in graph-theory textbooks. Also, "strongly connected" is a wider idea: a strongly connected graph only needs a *path* between vertices, not a direct edge. For example, the cycle 1 → 2 → 3 → 1 is strongly connected, but 1 has no direct edge to 3. So, if your exam copies that online set, expect its key to be A.
+   **Directed graph**-এ edge একমুখী রাস্তার মতো। তাই "যাওয়া যায়" আর "ফেরা যায়" আলাদা প্রশ্ন।
 
-   **Why the other options are wrong:**
-   - **A) Tightly connected**: not a standard graph-theory term; it appears only in that online MCQ set's answer key.
-   - **C) Weakly connected**: a directed graph that is connected only after you ignore the arrow directions. That is far weaker than an edge between every pair.
-   - **D) Loosely connected**: not a standard graph-theory term.
+   - **Strongly connected:** তীর মেনে চলেই যেকোনো vertex থেকে যেকোনো vertex-এ যাওয়া যায়।
+   - **Weakly connected:** তীরের দিক ভুলে গেলে সবাই যুক্ত, কিন্তু দিক মানলে সব জায়গায় যাওয়া যায় না।
 
-   **Remember for the exam:**
+   ![বামে 1-2-3-1 ঘুরে আসা যায়, strongly connected; ডানে 3 থেকে বের হওয়ার তীর নেই, weakly connected](images/algorithm-strong-weak-connected-0048.svg)
+   *শুধু 1 ও 3-এর মাঝের তীরটির দিক আলাদা, তাতেই দুটি graph দুই রকম।*
 
-   | Term | Meaning |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নের graph-এ প্রতিটি vertex থেকে বাকি সবার দিকে সরাসরি edge আছে।
+   - ধাপ ২: সরাসরি edge মানে এক ধাপেই পৌঁছানো যায়। তাই যেকোনো জোড়ায় যাওয়া আর ফেরা দুটিই সম্ভব।
+   - ধাপ ৩: Strongly connected-এর শর্ত পুরোপুরি মিলে গেল।
+
+   **একটি কথা জেনে রাখুন:** এমন graph-এর সবচেয়ে নিখুঁত নাম **complete graph**, কিন্তু সেটি অপশনে নেই। Strongly connected হতে সরাসরি edge লাগে না, শুধু পথ থাকলেই হয়। ছবির বাম graph-এ 1 থেকে 3-এ সরাসরি তীর নেই, তবু সেটি strongly connected। দেওয়া চারটি নামের মধ্যে (B)-ই একমাত্র ঠিক বর্ণনা।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Tightly connected graph theory-র প্রচলিত কোনো নাম নয়।
+   - (C) Weakly connected অনেক দুর্বল শর্ত; এখানে প্রতিটি জোড়ায় সরাসরি edge আছে।
+   - (D) Loosely connected-ও প্রচলিত নাম নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | নাম | মানে |
    |---|---|
-   | Complete graph $K_n$ | every pair of vertices has a direct edge; n(n − 1)/2 edges if undirected, n(n − 1) if directed |
-   | Connected (undirected) | a path exists between every pair of vertices |
-   | Strongly connected (directed) | a directed path exists from every vertex to every other vertex |
-   | Weakly connected (directed) | connected only after ignoring edge directions |
-   | Strongly connected component | largest strongly connected part of a graph; found by Kosaraju's or Tarjan's algorithm |
+   | Complete graph | প্রতিটি জোড়ায় সরাসরি edge |
+   | Connected (undirected) | প্রতিটি জোড়ায় পথ আছে |
+   | Strongly connected (directed) | তীর মেনে প্রতিটি জোড়ায় যাওয়া-আসা যায় |
+   | Weakly connected (directed) | দিক বাদ দিলে তবেই যুক্ত |
 
-   - Every complete directed graph is strongly connected, but a strongly connected graph need not be complete.
+   - Complete graph-এর edge: undirected হলে n(n−1)/2, directed হলে n(n−1)।
+   - সব complete directed graph strongly connected, কিন্তু উল্টোটি সবসময় সত্য নয়।
+   - Strongly connected component বের করে **Tarjan** ও **Kosaraju** algorithm।
 
    </blockquote>
    </details>
@@ -1911,21 +2613,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) Number of edges incident to the vertex of the graph.** The degree of a vertex is the number of edges that touch it (are *incident* to it), with a self-loop counted twice.
+   **সঠিক উত্তর: (D) Number of edges incident to the vertex of the graph।** একটি vertex-এ যতগুলো edge এসে লেগেছে, সেটিই তার degree।
 
-   **Why it is right:** An edge is *incident* to a vertex when the vertex is one of the edge's two ends. The *degree* deg(v) counts these edges. A *self-loop* (an edge from v back to v) has both ends at v, so it adds **2** to the degree. This convention keeps the Handshaking Lemma true: the sum of all degrees equals twice the number of edges.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **A) Number of vertices in a graph** is the *order* of the graph, not the degree of one vertex.
-   - **B) Number of vertices incident with the vertex** mixes up the words: edges are incident to vertices; vertices are *adjacent* to each other.
-   - **C) Number of vertices adjacent to the vertex** counts *neighbours*. In a simple graph this equals the degree, but with multiple edges or self-loops it does not. For example, a vertex joined to one neighbour by two parallel edges has degree 2 but only 1 adjacent vertex. So the exact definition is the edge count.
+   - **Vertex** হলো graph-এর বিন্দু, **edge** হলো দুই বিন্দুর সংযোগ।
+   - **Incident** মানে "লেগে আছে"। Edge-টির এক মাথা vertex-এ থাকলে বলি edge-টি ওই vertex-এ incident।
+   - **Adjacent** মানে "প্রতিবেশী"। দুটি vertex-এর মাঝে edge থাকলে তারা adjacent।
 
-   **Remember for the exam:**
-   - Sum of all degrees = **2 × number of edges** (Handshaking Lemma), so the number of odd-degree vertices is always even.
-   - Directed graph: **in-degree** = edges coming in, **out-degree** = edges going out; total degree = in + out.
-   - Degree 0 → *isolated* vertex; degree 1 → *pendant* (leaf) vertex.
-   - In $K_n$, every vertex has degree n − 1.
-   - A graph where all vertices have the same degree k is called *k-regular*.
+   মনে রাখুন: edge হয় incident, vertex হয় adjacent। প্রশ্নের অপশনগুলো এই দুটি শব্দ নিয়েই খেলেছে।
+
+   ![A ও B-এর মাঝে দুটি edge, B ও C-এর মাঝে একটি, আর C-তে একটি self-loop](images/algorithm-vertex-degree-loop-0049.svg)
+   *B-তে তিনটি রেখা লেগেছে, তাই B-র degree 3। অথচ প্রতিবেশী মাত্র A আর C।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: B-তে লেগে থাকা edge গুনি: A-র দিকে 2টি, C-র দিকে 1টি। **Degree = 3**।
+   - ধাপ ২: B-র প্রতিবেশী vertex গুনি: A আর C, অর্থাৎ 2টি। Degree-র সঙ্গে মিলল না।
+   - ধাপ ৩: তাই degree-র ঠিক সংজ্ঞা edge গোনা, প্রতিবেশী গোনা নয়।
+   - ধাপ ৪: C-তে একটি **self-loop** আছে (নিজের সঙ্গে নিজের edge)। এর দুটি মাথাই C-তে, তাই degree-তে 2 যোগ হয়: 1 + 2 = 3।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Graph-এর মোট vertex সংখ্যাকে বলে graph-এর **order**; একটি vertex-এর degree নয়।
+   - (B) Vertex কখনো vertex-এ "incident" হয় না, শব্দটিই ভুল জায়গায় বসেছে।
+   - (C) প্রতিবেশীর সংখ্যা simple graph-এ degree-র সমান হয়, কিন্তু একই জোড়ায় একাধিক edge বা self-loop থাকলে মেলে না। উপরের B তার প্রমাণ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - সব degree-র যোগফল = 2 × edge সংখ্যা (**Handshaking Lemma**)। ছবিতে 2 + 3 + 3 = 8 = 2 × 4।
+   - Directed graph-এ **in-degree** = ঢোকা edge, **out-degree** = বের হওয়া edge।
+   - Degree 0 হলে **isolated** vertex, degree 1 হলে **pendant** vertex।
+   - n টি vertex-এর complete graph-এ প্রতিটির degree n−1।
 
    </blockquote>
    </details>
@@ -1942,23 +2661,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Dijkstra's.** Dijkstra's algorithm finds the shortest path from a source vertex to every other vertex when all edge weights are positive (or zero).
+   **সঠিক উত্তর: (c) Dijkstra’s।** সব weight ধনাত্মক হলে একটি vertex থেকে বাকিদের shortest path বের করার পরিচিত algorithm হলো Dijkstra।
 
-   **Why it is right:** Dijkstra keeps a tentative distance for each vertex (0 for the source, ∞ for the rest). It repeatedly picks the unvisited vertex with the smallest distance, makes that distance final, and *relaxes* its edges: if going through this vertex gives a neighbour a shorter distance, update it. Because weights are positive, a distance that has been made final can never be improved later. That is exactly why the question says "positive weighted graph".
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(a) Prim's** and **(b) Kruskal's** build a *Minimum Spanning Tree*, a tree that connects all vertices with minimum total weight. The path between two vertices inside an MST is not always the shortest path.
-   - **(d) DFS** explores one branch deeply and does not guarantee the shortest path.
+   - **Positive weighted graph:** প্রতিটি edge-এ একটি খরচ লেখা, আর সব খরচ 0-র বেশি। রাস্তার দূরত্ব যেমন কখনো ঋণাত্মক হয় না।
+   - **Shortest path:** যে পথে মোট খরচ সবচেয়ে কম।
 
-   **Remember for the exam:**
+   Google Maps-এর মতো ভাবুন: এক জায়গা থেকে আরেক জায়গায় সবচেয়ে কম দূরত্বের রাস্তা চাই।
 
-   | Algorithm | Problem it solves | Negative edges? | Time |
-   |---|---|---|---|
-   | BFS | Single-source shortest path, **unweighted** graph | Not applicable | O(V + E) |
-   | Dijkstra | Single-source shortest path, **non-negative** weights | No | O((V + E) log V) with a min-heap |
-   | Bellman-Ford | Single-source shortest path, any weights | Yes, and detects negative cycles | O(V · E) |
-   | Floyd-Warshall | **All-pairs** shortest paths | Yes (no negative cycles) | O(V³) |
-   | Prim / Kruskal | Minimum Spanning Tree (not shortest path) | — | O(E log V) |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   S থেকে শুরু। Edge: S-X = 2, S-Y = 6, X-Y = 3।
+
+   - ধাপ ১: S-এর দূরত্ব 0। প্রতিবেশী দেখে পেলাম X = 2, Y = 6।
+   - ধাপ ২: সবচেয়ে কম X = 2, তাই X চূড়ান্ত। Weight ধনাত্মক বলে Y ঘুরে X-এ এলে খরচ 6-এর বেশিই হবে, 2-এর কম হওয়া অসম্ভব।
+   - ধাপ ৩: X হয়ে Y-এর দূরত্ব 2 + 3 = 5, যা 6-এর কম। তাই Y = 5।
+   - ধাপ ৪: Y চূড়ান্ত। Shortest path S → X → Y, cost 5।
+
+   ধাপ ২-এর যুক্তিটিই বলে দেয়, প্রশ্নে "positive" কথাটি কেন আছে: ঋণাত্মক edge থাকলে চূড়ান্ত করা দূরত্ব পরে ভুল প্রমাণিত হতে পারত।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Prim’s বানায় **Minimum Spanning Tree**: সব vertex-কে সবচেয়ে কম মোট খরচে জোড়া দেয়।
+   - (b) Kruskal’s-ও Minimum Spanning Tree বানায়। এই tree-র ভেতরে দুই vertex-এর পথ সবসময় shortest হয় না।
+   - (d) DFS এক পথ ধরে গভীরে যায়, খরচের হিসাবই রাখে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | প্রশ্নে যা থাকবে | উত্তর |
+   |---|---|
+   | Positive বা non-negative weight, shortest path | Dijkstra |
+   | Negative weight | Bellman-Ford |
+   | All pairs | Floyd-Warshall |
+   | Unweighted | BFS |
+   | Minimum spanning tree | Prim বা Kruskal |
+
+   - Dijkstra **greedy** algorithm; min-heap দিয়ে O((V + E) log V)।
+   - Prim আর Dijkstra দেখতে একই রকম, কিন্তু Prim দেখে একটি edge-এর খরচ, Dijkstra দেখে source থেকে মোট দূরত্ব।
 
    </blockquote>
    </details>
@@ -1975,38 +2715,50 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Kruskal's algorithm.** Kruskal's algorithm builds a Minimum Spanning Tree (MST); the other three options are shortest-path algorithms.
+   **সঠিক উত্তর: (B) Kruskal's algorithm।** Kruskal সবচেয়ে সস্তা edge আগে নিয়ে নিয়ে Minimum Spanning Tree বানায়; বাকি তিনটি shortest path-এর algorithm।
 
-   A **spanning tree** of a connected, undirected graph is a subset of edges that connects all V vertices with no cycle, so it always has exactly **V − 1 edges**. A **minimum spanning tree** is the spanning tree whose total edge weight is the smallest. Real-life use: laying cable to connect all towns with the least total wire.
+   **আগে বেসিকটা বুঝি**
 
-   **Kruskal's algorithm** is a greedy method (it picks the best-looking choice at each step):
-   - Sort all edges by weight, smallest first.
-   - Take the next smallest edge. If it does not form a cycle with edges already picked, keep it; otherwise skip it.
-   - Stop when you have V − 1 edges.
+   ধরুন, কয়েকটি গ্রামকে বিদ্যুতের তার দিয়ে জুড়তে হবে, সবচেয়ে কম তার খরচ করে।
 
-   To check "does this edge form a cycle?" quickly, Kruskal uses the **Disjoint Set (Union-Find)** data structure. Its time is **O(E log E)**, which equals O(E log V), because sorting edges is the slow part. **Prim's algorithm** is the other famous MST algorithm: it grows one tree from a start vertex, always adding the cheapest edge that leaves the tree (O(E log V) with a binary heap). Kruskal suits sparse graphs; Prim suits dense graphs.
+   - **Spanning tree:** সব vertex (গ্রাম) যুক্ত, কিন্তু কোনো cycle নেই, মানে বাড়তি তার নেই। V টি vertex-এ ঠিক V−1টি edge।
+   - **Minimum Spanning Tree (MST):** যে spanning tree-তে মোট weight (তার) সবচেয়ে কম।
 
-   Why the other options are wrong:
-   - **A) Bellman-Ford algorithm** – single-source shortest path. Works with negative edge weights and can detect a negative cycle. Time O(V·E). Uses dynamic programming.
-   - **C) Floyd-Warshall algorithm** – all-pairs shortest path (shortest distance between every pair of vertices). Time O(V³). Dynamic programming.
-   - **D) Dijkstra's algorithm** – single-source shortest path for graphs with non-negative weights. Greedy. Time O((V + E) log V) with a binary heap.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   Kruskal-এর নিয়ম: edge-গুলো ছোট থেকে বড় সাজাও। একে একে নাও, তবে cycle হলে বাদ দাও।
 
-   | Algorithm | Problem solved | Technique | Time complexity |
+   ![A, B, C, D-র graph; সবুজ edge A-B 1, B-C 2, C-D 4 মিলে MST, মোট 7](images/algorithm-kruskal-mst-abcd-0051.svg)
+   *ভাঙা রেখার edge দুটি বাদ পড়েছে।*
+
+   | Edge | Weight | Cycle হয়? | সিদ্ধান্ত |
    |---|---|---|---|
-   | Kruskal | MST | Greedy + Union-Find | O(E log E) = O(E log V) |
-   | Prim | MST | Greedy + priority queue | O(E log V) binary heap; O(E + V log V) Fibonacci heap; O(V²) with matrix |
-   | Borůvka | MST | Greedy | O(E log V) |
-   | Dijkstra | Single-source shortest path (no negative edges) | Greedy | O((V + E) log V) |
-   | Bellman-Ford | Single-source shortest path (negative edges allowed) | Dynamic programming | O(V·E) |
-   | Floyd-Warshall | All-pairs shortest path | Dynamic programming | O(V³) |
+   | A-B | 1 | না | নিলাম |
+   | B-C | 2 | না | নিলাম |
+   | A-C | 3 | হ্যাঁ (A-B-C-A) | বাদ |
+   | C-D | 4 | না | নিলাম, 3টি হয়ে গেল, শেষ |
 
-   - An MST has V − 1 edges; a complete graph Kn has n^(n−2) spanning trees (Cayley's formula).
-   - If all edge weights are distinct, the MST is unique.
-   - MST is defined for undirected, connected, weighted graphs. A disconnected graph gives a minimum spanning forest.
-   - Trap: Dijkstra and Prim look alike (both use a priority queue), but Dijkstra minimizes distance from the source, while Prim minimizes the single edge joining the tree.
-   - Kruskal can work on a disconnected graph (gives a forest); Prim needs a connected graph.
+   4টি vertex-এ 3টি edge, মোট 1 + 2 + 4 = **7**। Cycle হয় কি না দ্রুত বুঝতে **Union-Find** (Disjoint Set) ব্যবহার হয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Bellman-Ford এক source থেকে shortest path বের করে, ঋণাত্মক weight-সহ।
+   - (C) Floyd-Warshall সব জোড়ার shortest path বের করে।
+   - (D) Dijkstra এক source থেকে shortest path বের করে, weight ঋণাত্মক না হলে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Algorithm | কাজ | কৌশল | Time |
+   |---|---|---|---|
+   | Kruskal | MST | Greedy | O(E log E) |
+   | Prim | MST | Greedy | O(E log V), binary heap |
+   | Dijkstra | এক source | Greedy | O((V + E) log V) |
+   | Bellman-Ford | এক source | Dynamic programming | O(V × E) |
+   | Floyd-Warshall | সব জোড়া | Dynamic programming | O(V³) |
+
+   - Kruskal পুরো graph থেকে সস্তা edge বাছে; Prim একটি vertex থেকে শুরু করে tree বড় করে।
+   - সব edge-এর weight আলাদা হলে MST একটিই।
+   - Graph connected না হলে Kruskal আলাদা আলাদা tree দেয় (**forest**)।
 
    </blockquote>
    </details>
@@ -2023,39 +2775,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) A back edge.** A back edge goes from a vertex to one of its own ancestors in the DFS tree, which closes a loop; a directed graph has a cycle if and only if DFS finds at least one back edge.
+   **সঠিক উত্তর: (D) A back edge।** Back edge একটি vertex থেকে তার নিজের পূর্বপুরুষের কাছে ফিরে যায়, তাই পথটি ঘুরে একটি cycle হয়ে যায়।
 
-   **Depth-First Search (DFS)** explores a graph by going as deep as possible along one path, then backtracking. While it runs, each vertex has a colour (or state):
-   - **White** – not visited yet.
-   - **Gray** – visited, but DFS is still exploring its descendants (it is "on the current path", on the recursion stack).
-   - **Black** – finished; all its descendants are done.
+   **আগে বেসিকটা বুঝি**
 
-   Every edge (u, v) that DFS examines falls into one of four classes:
+   - **DFS** এক পথ ধরে গভীরে যায়, আটকে গেলে ফিরে আসে।
+   - DFS যে edge দিয়ে নতুন vertex খুঁজে পায়, সেগুলো মিলে একটি **DFS tree** হয়।
+   - এই tree-তে কারও উপরের দিকে যারা আছে, তারা তার **ancestor** (পূর্বপুরুষ); নিচের দিকে যারা, তারা **descendant** (বংশধর)।
+   - **Directed graph**-এর **cycle** মানে তীর ধরে হেঁটে আবার শুরুর জায়গায় ফেরা।
 
-   | Edge type | When it happens (while at u) | Meaning |
+   ![DFS tree-তে কালো tree edge, লাল back edge C থেকে A, নীল forward edge A থেকে D, বাদামি cross edge E থেকে D](images/algorithm-dfs-back-edge-0052.svg)
+   *লাল তীরটি নিচ থেকে উপরে ফিরেছে। শুধু এটিই চক্র তৈরি করেছে।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: DFS গেল A → B → C।
+   - ধাপ ২: C থেকে একটি তীর A-র দিকে। A এখনও শেষ হয়নি, আমরা তার পথেই আছি।
+   - ধাপ ৩: তাহলে A → B → C → A ঘুরে এলাম। এটাই cycle।
+
+   DFS রং দিয়ে এটি চেনে। একটি edge দিয়ে যে vertex-এ পৌঁছালাম, তার অবস্থা দেখুন:
+
+   | Vertex-এর অবস্থা | Edge-এর নাম | Cycle? |
    |---|---|---|
-   | Tree edge | v is white | DFS discovers v through this edge; it is part of the DFS tree |
-   | Back edge | v is gray | v is an ancestor of u (still on the path) → cycle |
-   | Forward edge | v is black and v is a descendant of u (discovered after u) | A shortcut to a descendant already finished |
-   | Cross edge | v is black and not a descendant of u | Goes to another branch or another tree |
+   | White: আগে দেখা হয়নি | Tree edge | না |
+   | **Gray: কাজ চলছে, বর্তমান পথেই আছে** | **Back edge** | **হ্যাঁ** |
+   | Black: কাজ শেষ, আমার descendant | Forward edge | না |
+   | Black: কাজ শেষ, অন্য শাখার | Cross edge | না |
 
-   Why does a back edge mean a cycle? If v is an ancestor of u, there is already a path v → ... → u along tree edges. Adding the edge u → v closes it into a loop. A self-loop (u → u) also counts as a back edge.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   Why the other options are wrong:
-   - **A) A forward edge** – points to a descendant that is already finished. Both ends lie on the same downward path, so it never closes a loop.
-   - **B) A tree edge** – just the normal edge DFS uses to discover a new vertex. Tree edges alone form a tree (no cycle).
-   - **C) A cross edge** – points to a finished vertex in a different branch; it cannot reach back to an ancestor, so no cycle.
+   - (A) Forward edge উপর থেকে নিচের descendant-এ যায়, শুধু একটি শর্টকাট। ফেরার পথ দেয় না।
+   - (B) Tree edge দিয়ে নতুন vertex পাওয়া যায়; শুধু এগুলো মিলে tree হয়, আর tree-তে cycle নেই।
+   - (C) Cross edge অন্য শাখার শেষ হয়ে যাওয়া vertex-এ যায়; সেখান থেকে ফেরার পথ থাকলে সে তখনও শেষ হতো না।
 
-   **Remember for the exam**
-   - Directed graph is acyclic (a DAG) ⇔ DFS finds no back edge. Only a DAG can be topologically sorted.
-   - In an **undirected** graph DFS produces only tree edges and back edges (no forward or cross edges). A back edge to any visited vertex other than the parent means a cycle.
-   - BFS on an undirected graph gives only tree and cross edges.
-   - DFS time complexity: O(V + E) with an adjacency list, O(V²) with an adjacency matrix. Same for BFS.
-   - DFS uses a **stack** (or recursion); BFS uses a **queue**.
-   - DFS applications: cycle detection, topological sort, strongly connected components (Kosaraju, Tarjan), finding bridges and articulation points, maze solving.
-   - BFS application: shortest path in an unweighted graph.
-   - Parenthesis theorem: discovery/finish times of any two vertices are either fully nested or fully separate.
-   - Timestamp test for (u, v): back edge if d[v] ≤ d[u] < f[u] ≤ f[v]; forward edge if d[u] < d[v] < f[v] < f[u]; cross edge if d[v] < f[v] < d[u] < f[u].
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Directed graph-এ cycle আছে **যদি এবং কেবল যদি** DFS-এ back edge পাওয়া যায়।
+   - Back edge না থাকলে graph-টি **DAG**, তখন topological sort করা যায়।
+   - Undirected graph-এর DFS-এ শুধু tree edge আর back edge হয়।
+   - Self-loop (নিজের দিকে তীর)-ও back edge।
+   - DFS-এর সময় O(V + E), adjacency list-এ; adjacency matrix-এ O(V²)।
 
    </blockquote>
    </details>
@@ -2074,27 +2833,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 10.** Binary search halves the search range after every comparison, so for n = 1024 = 2¹⁰ it needs about $\log_2 1024 = 10$ comparisons in the worst case.
+   **সঠিক উত্তর: (a) 10।** Binary search প্রতি তুলনায় অর্ধেক element বাদ দেয়, আর 1024-কে 10 বার অর্ধেক করলে 1টি বাকি থাকে।
 
-   **Why it is right:** *Binary search* works on a sorted array. It compares the target with the middle element. If they are equal, it stops. If the target is smaller, it keeps only the left half; if larger, only the right half. Every comparison cuts the range in half:
+   **আগে বেসিকটা বুঝি**
 
-   1024 → 512 → 256 → 128 → 64 → 32 → 16 → 8 → 4 → 2 → 1
+   **Binary search** সাজানো (**sorted**) array-তে মান খোঁজে। Dictionary-তে শব্দ খোঁজার মতো: মাঝখানে খুলে দেখি, শব্দটি আগে না পরে। তারপর বাকি অর্ধেক আর দেখিই না।
 
-   That is 10 halvings, so about **10** comparisons, which is $\log_2 n$. (Counted exactly, the worst case is $\lfloor \log_2 n \rfloor + 1 = 11$ comparisons, because one last check is made on the final single element. The question says "approximately", and 10 is the closest option.)
+   ![Sorted array-তে binary search: প্রতিবার মাঝের element দেখে অর্ধেক বাদ যাচ্ছে](images/algorithm-binary-search-steps.webp)
+   *প্রতি ধাপে খোঁজার জায়গা কীভাবে অর্ধেক হচ্ছে, দেখুন। Source: GeeksforGeeks.*
 
-   ![Binary search for 7 in a sorted array of ten numbers: each step checks the middle element and discards half of the array](images/algorithm-binary-search-steps.webp)
-   *Figure: Binary search discards half of the remaining array at every step. Source: GeeksforGeeks.*
+   **Worst case** মানে মানটি একদম শেষে গিয়ে পাওয়া যায়, অথবা array-তে নেই।
 
-   **Why the other options are wrong:**
-   - **(b) 32** is $\sqrt{1024}$, the step size of *jump search*, not binary search.
-   - **(c) 512** is n/2, the average for *linear search*.
-   - **(d) 1024** is n, the worst case of *linear search*.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
-   - Binary search: best O(1), average and worst **O(log n)**; space O(1) iterative, O(log n) recursive.
-   - Quick values: n = 1000 → about 10; n = 10⁶ → about 20; n = 10⁹ → about 30 comparisons.
-   - Needs **sorted** data and **random access** (array).
-   - Mid formula that avoids overflow: `mid = low + (high - low) / 2`.
+   1024টি element থেকে শুরু করে প্রতিবার অর্ধেক করি:
+
+   | তুলনা | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+   |---|---|---|---|---|---|---|---|---|---|---|
+   | বাকি থাকে (প্রায়) | 512 | 256 | 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1 |
+
+   - ধাপ ১: 10 বার অর্ধেক করতেই 1টি element বাকি।
+   - ধাপ ২: "কতবার অর্ধেক করলে 1 হয়", এর গাণিতিক নামই log₂। এখানে 2¹⁰ = 1024, তাই log₂ 1024 = **10**।
+
+   **সূক্ষ্ম কথা:** একদম নিখুঁত হিসাবে worst case ⌊log₂ n⌋ + 1 = 11টি তুলনা, কারণ শেষ একটি element-ও মিলিয়ে দেখতে হয়। প্রশ্নে "approximately" আছে, আর অপশনে 11 নেই, তাই উত্তর 10।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) 32 হলো √1024। এটি **jump search**-এর লাফের আকার, binary search-এর নয়।
+   - (c) 512 হলো n/2। Linear search-এ গড়ে প্রায় এত তুলনা লাগে।
+   - (d) 1024 হলো n। Linear search-এর worst case, মানে একে একে সবাইকে দেখা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Binary search: best O(1), average ও worst **O(log n)**।
+   - দ্রুত হিসাব: n = 1000 → প্রায় 10, n = 10 লাখ → প্রায় 20, n = 100 কোটি → প্রায় 30।
+   - n দ্বিগুণ হলে মাত্র 1টি তুলনা বাড়ে।
+   - শর্ত: data **sorted** হতে হবে, আর যেকোনো ঘরে সরাসরি যাওয়া যেতে হবে (array)।
+   - মাঝের index: `mid = low + (high - low) / 2`; এভাবে লিখলে বড় সংখ্যায় overflow হয় না।
 
    </blockquote>
    </details>
@@ -2111,24 +2886,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Binary.** Binary search works only on sorted data, because it decides which half to throw away by comparing the target with the middle element.
+   **সঠিক উত্তর: (খ) Binary।** Binary search মাঝের মান দেখে অর্ধেক data বাদ দেয়, আর data সাজানো না থাকলে এভাবে বাদ দেওয়া নিরাপদ নয়।
 
-   **Why it is right:** Binary search looks at the middle element. If the target is smaller, it continues in the left half; if larger, in the right half. This decision is correct **only if** all smaller values are on the left and all larger values are on the right, which is true only when the data is sorted. On unsorted data it may discard the half that holds the target.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **Linear** search checks elements one by one from the start, so it works on any order.
-   - **Sequential** search is just another name for linear search.
-   - **Hash** search uses a hash function to jump straight to a bucket; it needs a hash table, not sorted data.
+   - **Searching** মানে অনেকগুলো মানের মধ্যে একটি নির্দিষ্ট মান খোঁজা। যাকে খুঁজছি তাকে বলে **target** বা **key**।
+   - **Sorted data** মানে সাজানো data, যেমন ছোট থেকে বড়: 3, 7, 12, 18।
+   - **Binary search** dictionary-তে শব্দ খোঁজার মতো। মাঝখানে খুলে দেখি, শব্দটি আগে না পরে। তারপর শুধু সেই অর্ধেকে খুঁজি।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Search | Needs sorted data? | Worst-case time |
+   ![সাজানো 7টি মানে 31 খোঁজা: মাঝে 18 দেখে বাম অর্ধেক বাদ, তারপর 31 পাওয়া গেল](images/algorithm-binary-search-two-steps-0054.svg)
+   *মাত্র দুইবার দেখেই 31 পাওয়া গেছে।*
+
+   - ধাপ ১: মাঝের মান 18। আমরা খুঁজছি 31, যা 18-এর চেয়ে বড়।
+   - ধাপ ২: data সাজানো, তাই 18-এর বামে সবাই 18-এর চেয়ে ছোট। সেখানে 31 থাকতেই পারে না। বাম দিক বাদ।
+   - ধাপ ৩: এবার এলোমেলো data ধরুন: 18, 7, 40, **25**, 3, 31, 12। খুঁজছি 40। মাঝে 25, 40 বড়, তাই ডানে গেলাম। অথচ 40 ছিল বামে! খোঁজা ব্যর্থ।
+
+   তাই binary search-এর প্রথম শর্তই হলো sorted data।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) Linear search প্রথম থেকে একটি একটি করে দেখে। তাই data যেভাবেই থাকুক, কাজ করে।
+   - (গ) Sequential search আসলে linear search-এরই আরেক নাম।
+   - (ঘ) Hash search একটি হিসাব (hash function) করে সরাসরি মানটির জায়গায় যায়। এর জন্য hash table লাগে, sorted data নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Search | Sorted data লাগে? | Worst case সময় |
    |---|---|---|
-   | Linear / Sequential | No | O(n) |
-   | Binary | Yes | O(log n) |
-   | Interpolation | Yes (and evenly spread) | O(n), average O(log log n) |
-   | Jump | Yes | O(√n) |
-   | Hashing | No (needs hash table) | O(1) average, O(n) worst |
+   | Linear / Sequential | না | O(n) |
+   | Binary | হ্যাঁ | O(log n) |
+   | Jump | হ্যাঁ | O(√n) |
+   | Interpolation | হ্যাঁ, মানগুলো সমানভাবে ছড়ানো হলে ভালো | O(n), তখন গড়ে O(log log n) |
+   | Hashing | না | O(n), গড়ে O(1) |
 
    </blockquote>
    </details>
@@ -2145,20 +2936,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) 1234321.** A palindrome reads the same forwards and backwards, and 1234321 reversed is still 1234321.
+   **সঠিক উত্তর: (গ) 1234321।** এই সংখ্যাটি সামনে থেকে পড়লেও যা, পেছন থেকে পড়লেও তা-ই।
 
-   **Why it is right:** A *palindrome* is a word, number or sequence that stays the same when you reverse it. Check 1234321 by comparing digits from both ends: 1 = 1, 2 = 2, 3 = 3, and the middle digit 4 stands alone. Every pair matches, so it is a palindrome.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **Argentina** reversed is "anitnegra".
-   - **Brazil** reversed is "lizarb".
-   - **1024** reversed is 4201.
+   **Palindrome** মানে এমন শব্দ বা সংখ্যা, যাকে উল্টে লিখলেও বদলায় না। যেমন "madam" উল্টালে আবার "madam", আর 121 উল্টালে আবার 121।
 
-   **Remember for the exam:**
-   - Two-pointer check: put one pointer at the start and one at the end, compare, move both inward. Time O(n), extra space O(1).
-   - For a number: reverse it with `rev = rev * 10 + n % 10; n = n / 10;` and compare `rev` with the original.
-   - A **stack** can also check a palindrome: push all characters, then pop them; the popped order is the reverse.
-   - Examples: "madam", "level", "racecar", 121, 12321.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   সহজ নিয়ম: দুই মাথা থেকে একটি করে অঙ্ক নিন, মিলিয়ে দেখুন, তারপর ভেতরের দিকে এগোন। 1234321-এ:
+
+   | ধাপ | বাম দিকের অঙ্ক | ডান দিকের অঙ্ক | মিলেছে? |
+   |---|---|---|---|
+   | ১ | 1 | 1 | হ্যাঁ |
+   | ২ | 2 | 2 | হ্যাঁ |
+   | ৩ | 3 | 3 | হ্যাঁ |
+   | ৪ | 4 (মাঝে একা) | | মেলানোর দরকার নেই |
+
+   সব জোড়া মিলেছে, তাই এটি palindrome। Program-এ ঠিক এভাবেই দুই মাথায় দুটি pointer (কোন ঘরে আছি তার চিহ্ন) রেখে পরীক্ষা করা হয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) Argentina: প্রথম অক্ষর A, শেষ অক্ষরও a। কিন্তু পরের জোড়া r আর n মেলে না।
+   - (খ) Brazil: প্রথম অক্ষর B, শেষ অক্ষর l। শুরুতেই মেলে না।
+   - (ঘ) 1024 উল্টালে 4201 হয়, যা আলাদা সংখ্যা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - দুই pointer দিয়ে পরীক্ষা: সময় O(n), বাড়তি memory O(1)। এখানে n হলো অক্ষর বা অঙ্কের সংখ্যা।
+   - সংখ্যা উল্টানোর code: `rev = rev * 10 + n % 10; n = n / 10;` যতক্ষণ `n > 0`। শেষে `rev` আর আসল সংখ্যা সমান হলে palindrome।
+   - **Stack** দিয়েও করা যায়, কারণ stack থেকে অক্ষর উল্টো ক্রমে বের হয়।
+   - আরও উদাহরণ: level, racecar, 12321।
 
    </blockquote>
    </details>
@@ -2175,24 +2983,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Linear search can be used irrespective of whether the array is sorted or not.** Linear search has no precondition on the data, while binary search works only on sorted data.
+   **সঠিক উত্তর: (d) Linear search can be used irrespective of whether the array is sorted or not।** Array সাজানো থাকুক বা না থাকুক, linear search কাজ করে। Binary search পারে শুধু সাজানো array-তে।
 
-   **Why it is right:** *Linear search* (also called sequential search) checks the elements one by one from the start until it finds the target or reaches the end. It never uses the order of the elements, so it works on sorted and unsorted arrays alike. It also works on a linked list, where you cannot jump straight to the middle. *Binary search* needs the data to be sorted and needs random access to the middle element. If the data is unsorted and you search only once, sorting first (O(n log n)) costs more than one linear search (O(n)).
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(a) The array is ordered** is a requirement of **binary** search, not an advantage of linear search.
-   - **(b) Less number of comparisons** is false: linear search needs up to n comparisons, binary search only about log₂ n.
-   - **(c) Less time and space complexity** is false: linear search is O(n) time vs O(log n) for binary; both use O(1) extra space (iterative).
+   **Array** হলো পাশাপাশি রাখা অনেকগুলো মান। তার মধ্যে একটি মান খোঁজার দুটি পরিচিত উপায়:
 
-   **Remember for the exam:**
+   - **Linear search:** প্রথম ঘর থেকে শুরু করে একটি একটি করে মেলানো।
+   - **Binary search:** মাঝের ঘর দেখে অর্ধেক বাদ দেওয়া, তারপর বাকি অর্ধেকে একই কাজ। এর জন্য array **sorted** (সাজানো) হতেই হয়।
 
-   | Point | Linear search | Binary search |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রশ্নে চাওয়া হয়েছে, কোথায় linear search **এগিয়ে**।
+
+   - ধাপ ১: এলোমেলো array নিন: 40, 12, 31, 7, 25। খুঁজছি 7।
+   - ধাপ ২: Linear search দেখে 40, 12, 31, তারপর 7। চতুর্থ তুলনায় পেয়ে গেল। ক্রম নিয়ে তার কোনো মাথাব্যথা নেই।
+   - ধাপ ৩: Binary search মাঝে 31 দেখবে। 7 ছোট, তাই বামে (40, 12) যাবে এবং 7 আর পাবে না। আগে sort না করলে এটি অচল।
+
+   তাই linear search-এর সুবিধা হলো, এর কোনো পূর্বশর্ত নেই।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Array ordered থাকা binary search-এর **শর্ত**, linear search-এর সুবিধা নয়।
+   - (b) তুলনা কম লাগে binary search-এ (প্রায় log₂n)। Linear search-এ সর্বোচ্চ n বার লাগে।
+   - (c) সময়ে linear search পিছিয়ে: O(n) বনাম O(log n)। আর বাড়তি memory দুটিরই O(1), তাই সেখানেও এটি এগিয়ে নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | বিষয় | Linear search | Binary search |
    |---|---|---|
-   | Data must be sorted? | No | Yes |
-   | Worst-case time | O(n) | O(log n) |
+   | Sorted data লাগে? | না | হ্যাঁ |
    | Best case | O(1) | O(1) |
-   | Works on linked list? | Yes | Not efficiently |
-   | Approach | Sequential | Divide and conquer |
+   | Worst case | O(n) | O(log n) |
+   | Linked list-এ | চলে | সুবিধার নয়, মাঝে লাফ দেওয়া যায় না |
+
+   - এলোমেলো data-তে মাত্র একবার খুঁজলে linear search-ই লাভজনক। Sort করতেই O(n log n) লেগে যায়।
 
    </blockquote>
    </details>
@@ -2209,21 +3034,31 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) Sequential search.** Linear search is also called sequential search because it checks the elements in sequence, one after another.
+   **সঠিক উত্তর: (b) Sequential search।** এই search একটির পর একটি ঘর ক্রম ধরে দেখে, আর "sequential" মানেই পরপর।
 
-   **Why it is right:** Linear search starts at the first element and compares each element with the target in order. It stops when it finds a match (and returns the position) or when it reaches the end (target not found). Because it moves through the list step by step in sequence, it is called *sequential search*. It works on sorted or unsorted data and on arrays or linked lists.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **a) Random search** is not another name for linear search; linear search does not pick positions at random.
-   - **c) Perfect search** is not a standard algorithm name.
-   - **d) None** is wrong because "sequential search" is the correct alternative name.
+   ধরুন, এক সারি বাক্সের একটিতে আপনার চাবি আছে। কোনটিতে আছে জানেন না। তাহলে প্রথম বাক্স খুলবেন, না পেলে দ্বিতীয়টি, তারপর তৃতীয়টি। **Linear search** ঠিক এই কাজই করে: list-এর প্রথম element (একটি মান) থেকে শুরু করে একে একে মেলায়। মিলে গেলে থামে, না মিললে শেষ পর্যন্ত যায়।
 
-   **Remember for the exam:**
-   - Time: best **O(1)** (first element), average and worst **O(n)**.
-   - Space: **O(1)** extra.
-   - Average comparisons for a successful search: about (n + 1)/2.
-   - *Sentinel linear search* puts the target at the end of the array to remove the "end of array" check in each step.
-   - Binary search is also called *half-interval search* or *logarithmic search*.
+   **মনে রাখার সহজ উপায়**
+
+   - **Linear** এসেছে line থেকে: সরলরেখা ধরে এগোনো।
+   - **Sequential** এসেছে sequence থেকে: ক্রম মেনে একটির পর একটি।
+
+   দুটি নাম একই কাজের কথা বলে, তাই linear search = sequential search।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Random search এলোমেলোভাবে জায়গা বেছে দেখে। Linear search কখনো ক্রম ভাঙে না।
+   - (c) Perfect search নামে কোনো প্রচলিত search algorithm নেই।
+   - (d) সঠিক নামটি (b)-তে আছে, তাই None হবে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Best case O(1): প্রথম ঘরেই পাওয়া গেল। Worst case O(n): শেষ ঘরে আছে অথবা একেবারেই নেই।
+   - সফল খোঁজায় গড়ে (n + 1)/2 বার তুলনা লাগে।
+   - Data sorted না হলেও চলে, linked list-এও চলে। বাড়তি memory O(1)।
+   - Binary search-এর অন্য নাম **half-interval search** ও **logarithmic search**। এটিও প্রশ্নে আসে।
 
    </blockquote>
    </details>
@@ -2240,24 +3075,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) There must be a mechanism to delete and/or insert elements in the list.** Binary search only reads the list; it never inserts or deletes, so an insert/delete mechanism is not a requirement.
+   **সঠিক উত্তর: (c) There must be a mechanism to delete and/or insert elements in the list।** Binary search শুধু list-টি পড়ে, কিছু ঢোকায় না বা মোছে না। তাই insert বা delete করার ব্যবস্থা লাগে না।
 
-   **Why it is right:** Binary search repeatedly compares the target with the middle element and throws away half of the list. For that it needs only two things:
-   - **The list must be sorted**, so that one comparison tells us which half can hold the target.
-   - **Direct (random) access to the middle element** of any sub-list, so that finding the middle takes O(1). That is why binary search suits arrays, not linked lists.
+   **আগে বেসিকটা বুঝি**
 
-   Inserting or deleting elements is a separate job of the data structure. Binary search works perfectly on a fixed, read-only sorted array.
+   **Binary search** এভাবে চলে: মাঝের মান দেখো, target তার চেয়ে ছোট না বড় বোঝো, ভুল অর্ধেক বাদ দাও, আবার মাঝে দেখো। এই এক লাইন থেকেই তার দুটি প্রয়োজন বের হয়:
 
-   **Why the other options are wrong:**
-   - **(a) The list must be sorted** is a real requirement.
-   - **(b) Direct access to the middle element** is a real requirement.
-   - **(d) Number values should only be present** is also not truly required, because binary search works on any data that can be compared and sorted, such as strings in dictionary order. However, the standard answer key for this question is (c), since (d) looks like an extra line added to the original question whose fourth option was "None of the above".
+   - "ভুল অর্ধেক বাদ" দিতে হলে list **sorted** (সাজানো) হতে হবে।
+   - "মাঝের মান দেখো" বলতে হলে মাঝের ঘরে **সরাসরি** যাওয়ার উপায় চাই। একে বলে **direct access** বা random access। Array-তে `A[mid]` লিখলেই মাঝে যাওয়া যায়।
 
-   **Remember for the exam:**
-   - Binary search: O(log n) time, O(1) space (iterative).
-   - On a linked list, finding the middle costs O(n), so binary search loses its advantage.
-   - Sorted array: search O(log n), but insert/delete O(n) because elements must be shifted.
-   - For fast search **and** fast insert/delete, use a balanced BST (AVL, Red-Black): O(log n) for all three.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রশ্নে "**not** the required condition", অর্থাৎ কোনটি **লাগে না**।
+
+   - ধাপ ১: (a) sorted list লাগে। (b) মাঝের ঘরে সরাসরি যাওয়াও লাগে।
+   - ধাপ ২: পুরো কাজে কোথাও নতুন মান ঢোকানো বা পুরনো মান মোছা নেই। বদলানো যায় না এমন list-এও binary search চলে।
+   - ধাপ ৩: তাই (c) দরকারি শর্ত নয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) এটি সত্যিই লাগে। না সাজানো list-এ ভুল অর্ধেক বাদ পড়তে পারে।
+   - (b) এটিও লাগে। Linked list-এ মাঝে যেতে একটি একটি করে হাঁটতে হয়, তাই লাভ হারিয়ে যায়।
+   - (d) কড়াভাবে দেখলে এটিও দরকারি শর্ত নয়, কারণ সাজানো নামের list-এও binary search চলে। তবে (c)-ই এই প্রশ্নের দেওয়া উত্তর, কারণ সেটি search-এর কাজের একেবারে বাইরের বিষয়। অপশন (d)-টি এখানে দুর্বলভাবে লেখা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Binary search-এর দুই শর্ত: **sorted data** আর **random access**।
+   - সময় O(log n), loop দিয়ে লিখলে বাড়তি memory O(1)।
+   - Sorted array-তে search দ্রুত, কিন্তু insert ও delete O(n), কারণ অন্য মানগুলো সরাতে হয়।
+   - Search, insert, delete তিনটিই O(log n)-এ চাইলে balanced BST (যেমন AVL tree)।
 
    </blockquote>
    </details>
@@ -2274,26 +3120,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) O(n).** In the worst case, linear search must compare the target with all n elements, so its worst-case time is O(n).
+   **সঠিক উত্তর: (খ) O(n)।** সবচেয়ে খারাপ অবস্থায় linear search-কে সবগুলো element-ই দেখতে হয়।
 
-   **Why it is right:** Linear search checks elements one by one from the start. The worst case happens when the target is the **last** element or is **not in the list at all**. Then every one of the n elements is checked, giving n comparisons, which is O(n). The time grows in a straight line with the input size, which is where the name "linear" comes from.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **O(1)** is the **best** case, when the target is the very first element.
-   - **O(log n)** is the worst case of **binary** search on sorted data.
-   - **O(n²)** is the worst case of simple sorting algorithms like bubble, selection and insertion sort, not of a single search.
+   - **Linear search** প্রথম element থেকে শুরু করে একটি একটি করে মেলায়।
+   - **n** মানে মোট কয়টি element আছে।
+   - **Time complexity** বলে, n বাড়লে কাজের পরিমাণ কী হারে বাড়ে। `O(n)` মানে কাজ n-এর সঙ্গে সমান তালে বাড়ে: data দ্বিগুণ হলে কাজও দ্বিগুণ।
+   - **Worst case** মানে সবচেয়ে খারাপ কপাল, যখন সবচেয়ে বেশি কাজ করতে হয়।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Algorithm | Best | Average | Worst |
+   ধরুন array হলো 8, 3, 9, 5, 2, অর্থাৎ n = 5।
+
+   | কী খুঁজছি | কয়বার তুলনা | অবস্থা |
+   |---|---|---|
+   | 8 | 1 | best case, প্রথমেই পেলাম |
+   | 9 | 3 | মাঝামাঝি |
+   | 2 | 5 | worst case, একদম শেষে |
+   | 7 | 5 | worst case, নেই, তবু সব দেখতে হলো |
+
+   5টি element-এ সর্বোচ্চ 5 বার। তাহলে n টিতে সর্বোচ্চ n বার, অর্থাৎ **O(n)**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) O(1) হলো linear search-এর **best case**, যখন প্রথম ঘরেই মান পাওয়া যায়।
+   - (গ) O(log n) হলো binary search-এর worst case। সেখানে প্রতিবার অর্ধেক বাদ যায়, এখানে যায় মাত্র একটি।
+   - (ঘ) O(n²) দেখা যায় bubble sort-এর মতো সাধারণ sorting-এ। একবার খুঁজতে কেউ n × n বার দেখে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Search | Best | Average | Worst |
    |---|---|---|---|
    | Linear search | O(1) | O(n) | O(n) |
    | Binary search | O(1) | O(log n) | O(log n) |
-   | Hash table lookup | O(1) | O(1) | O(n) |
-   | BST search | O(1) | O(log n) | O(n) (skewed tree) |
-   | Balanced BST (AVL) | O(1) | O(log n) | O(log n) |
+   | Hash table | O(1) | O(1) | O(n) |
+   | BST | O(1) | O(log n) | O(n), tree একদিকে হেলে গেলে |
 
-   - Linear search uses O(1) extra space.
+   - Linear search-এর বাড়তি memory O(1)।
 
    </blockquote>
    </details>
@@ -2310,28 +3174,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) Depth First Search.** Among these search strategies, DFS needs the least memory, because it stores only the current path from the start node, not a whole level of nodes like BFS.
+   **সঠিক উত্তর: (গ) Depth First Search।** DFS একবারে শুধু একটি পথ মনে রাখে, তাই tree বা graph খোঁজার সময় এর memory কম লাগে।
 
-   **Why it is right:** This is an Artificial Intelligence search question, where a problem is solved by searching a tree of states.
-   - **DFS (Depth-First Search)** goes deep along one branch and backtracks. It keeps only the nodes on the current path (plus their unexplored siblings) on a **stack**. Memory is **O(b·d)**, where b is the branching factor (children per node) and d is the depth. This grows only *linearly* with depth.
-   - **BFS (Breadth-First Search)** explores level by level with a **queue**. It must hold an entire level in memory, which is **O(b^d)** nodes. This grows *exponentially*, so BFS usually runs out of memory first.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **Optimal Search** is not one algorithm. Optimal methods such as uniform-cost search or A\* keep large frontiers in memory, like BFS.
-   - **Breadth-First Search** needs the most memory, as explained above.
-   - **Linear Search** is a simple array search, not a state-space search strategy; it is not what this AI comparison is about.
+   প্রশ্নটি AI-এর search নিয়ে। সেখানে সমস্যাকে একটি **tree** হিসেবে ভাবা হয়: উপরে শুরু, নিচে নানা সম্ভাবনা। প্রতিটি বিন্দু একটি **node**। খোঁজার সময় কিছু node মনে রাখতে হয়, "এগুলো পরে দেখব" বলে। সেটাই memory খরচ।
 
-   **Remember for the exam:**
+   - **BFS** (Breadth-First Search) এক level শেষ করে পরের level-এ যায়।
+   - **DFS** (Depth-First Search) একটি পথ ধরে একেবারে নিচে যায়, তারপর ফিরে এসে অন্য পথ ধরে।
 
-   | Strategy | Complete? | Optimal? | Space |
-   |---|---|---|---|
-   | BFS | Yes (finite b) | Yes (equal step costs) | O(b^d) |
-   | DFS | No (infinite depth) | No | O(b·m), m = max depth |
-   | Depth-limited | No | No | O(b·l) |
-   | Iterative deepening DFS | Yes | Yes (equal step costs) | O(b·d) |
-   | Uniform cost | Yes | Yes | large, like BFS |
+   ![একই tree-তে BFS-এর শেষ level-এর 8টি node মনে রাখা, আর DFS-এর এক পথের পাশে মোট 4টি node](images/algorithm-bfs-dfs-memory-0060.svg)
+   *রঙিন node-গুলো memory-তে আছে। DFS-এ হলুদটি এখন দেখা হচ্ছে।*
 
-   - Iterative deepening combines BFS's completeness with DFS's low memory.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: ধরুন প্রতিটি node-এর b টি সন্তান আর গভীরতা d। ছবিতে b = 2, d = 3।
+   - ধাপ ২: BFS-কে পুরো শেষ level রাখতে হয়: 2 × 2 × 2 = 8টি। সাধারণভাবে bᵈ, যা বিস্ফোরকের মতো বাড়ে।
+   - ধাপ ৩: DFS রাখে এক পথের node আর তাদের পাশের অদেখা node, প্রায় b × d টি।
+   - ধাপ ৪: b = 10, d = 5 হলে BFS-এর শেষ level-এ 1,00,000 node, DFS-এ আনুমানিক 50টি। তাই DFS।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) Optimal Search কোনো একটি নির্দিষ্ট algorithm নয়। সেরা উত্তর খোঁজা uniform-cost search বা A* সাধারণত অনেক node মনে রাখে।
+   - (খ) BFS-এ memory লাগে সবচেয়ে বেশি, O(bᵈ)।
+   - (ঘ) Linear search শুধু array-তে খোঁজে, আর তার বাড়তি memory মাত্র O(1)। এই হিসেবে অপশনটি বিভ্রান্তিকর। কিন্তু প্রশ্নের তুলনা tree/graph search নিয়ে, তাই দেওয়া উত্তর DFS।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | | BFS | DFS |
+   |---|---|---|
+   | কী দিয়ে চলে | queue | stack বা recursion |
+   | Memory | O(bᵈ) | O(b × m), m = সর্বোচ্চ গভীরতা |
+   | কম edge-এর পথ নিশ্চিত? | হ্যাঁ | না |
+
+   - **Iterative deepening DFS** দুটির ভালো দিক নেয়: memory DFS-এর মতো কম, আবার কাছের উত্তর আগে পায়।
 
    </blockquote>
    </details>
@@ -2348,25 +3224,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Hashing.** Hashing can find an item in O(1) time on average, because a hash function jumps straight to the place where the item is stored.
+   **সঠিক উত্তর: (d) Hashing।** Hashing একটি ছোট হিসাব করে জেনে যায় মানটি কোথায় আছে, তারপর সরাসরি সেখানে যায়।
 
-   **Why it is right:** In hashing, a *hash function* turns the search key into an array index. For example, with `h(key) = key % 10`, the key 47 goes to slot 7. To search for 47 later, we compute `h(47) = 7` again and look at slot 7 directly. No scanning and no halving is needed, so the time does not grow with the number of items. This is called *constant time*, written O(1).
+   **আগে বেসিকটা বুঝি**
 
-   When two keys land on the same slot, it is called a *collision*. Collisions are handled by chaining or open addressing. With many collisions the worst case can become O(n), but with a good hash function the average stays O(1).
+   - **O(1) time** মানে data 10টি হোক বা 10 লাখ, সময় মোটামুটি একই। একে **constant time** বলে।
+   - **Hash table** হলো নম্বর দেওয়া অনেকগুলো ঘর। প্রতিটি ঘর একটি **slot**।
+   - **Hash function** একটি নিয়ম, যা key (যে মান রাখব বা খুঁজব) থেকে slot-এর নম্বর বের করে।
 
-   ![Keys go into a hash function, which maps each key to an index in the hash table](images/data-structure-hashing-components.webp)
-   *Figure: Components of hashing — key, hash function and hash table. Source: GeeksforGeeks.*
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong:**
-   - **(a) Tree search:** a balanced binary search tree takes O(log n); an unbalanced one can take O(n).
-   - **(b) Linear search:** checks items one by one, O(n).
-   - **(c) Binary search:** halves the list each step, O(log n).
+   ধরুন নিয়মটি হলো: key-কে 10 দিয়ে ভাগ করলে যা ভাগশেষ থাকে, সেটাই slot নম্বর।
 
-   **Remember for the exam:**
-   - Hashing: average O(1) search, insert and delete; worst case O(n).
-   - Collision handling: *separate chaining* (linked list per slot) and *open addressing* (linear probing, quadratic probing, double hashing).
-   - *Load factor* α = number of keys / table size. Lower α means fewer collisions.
-   - Linear O(n) > Binary O(log n) > Hashing O(1) — from slowest to fastest search.
+   ![key 47 থেকে 47 % 10 = 7 হিসাব করে সরাসরি hash table-এর slot 7-এ যাওয়া](images/algorithm-hash-slot-seven-0061.svg)
+   *মাঝের হিসাবটি দেখুন। অন্য কোনো slot খুলতেই হয়নি।*
+
+   - ধাপ ১: 47 রাখার সময় হিসাব করি 47 % 10 = 7, তাই রাখি slot 7-এ।
+   - ধাপ ২: পরে 47 খুঁজতে গেলে আবার একই হিসাব: 7।
+   - ধাপ ৩: সোজা slot 7 খুলি। একটি হিসাব, একটি দেখা, শেষ। তাই O(1)।
+
+   দুটি key একই slot-এ পড়তে পারে, যেমন 47 আর 57। এর নাম **collision**। খুব বেশি collision হলে সময় O(n) পর্যন্ত যায়, তবে ভালো hash function-এ গড়ে O(1)-ই থাকে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Tree search উপর থেকে নিচে নামে, তাই balanced tree-তেও O(log n) লাগে।
+   - (b) Linear search একটি একটি করে দেখে, O(n)।
+   - (c) Binary search প্রতিবার অর্ধেক বাদ দেয়, O(log n)। কপাল ভালো হলে প্রথম দেখাতেই মেলে, কিন্তু সেটি শুধু best case।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Hashing-এ search, insert, delete: গড়ে O(1), worst case O(n)।
+   - Collision সামলানোর দুই উপায়: **chaining** (এক slot-এ linked list) এবং **open addressing** (অন্য খালি slot খোঁজা: linear probing, quadratic probing, double hashing)।
+   - **Load factor** α = key-এর সংখ্যা ÷ slot-এর সংখ্যা। α কম হলে collision-ও কম।
+   - দ্রুত থেকে ধীর: Hashing O(1), Binary O(log n), Linear O(n)।
 
    </blockquote>
    </details>
@@ -2383,33 +3273,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) log₂n.** Binary search cuts the search range in half after every comparison, so it needs about log₂n comparisons.
+   **সঠিক উত্তর: (c) log2n।** প্রতি তুলনায় অর্ধেক element বাদ যায়, তাই n যত বড়ই হোক, তুলনা লাগে অল্প কয়েকটি।
 
-   **Why it is right:** *Binary search* works on a sorted list. It compares the target with the middle item. If the target is smaller, it keeps only the left half; if larger, only the right half. So the range shrinks like this:
+   **আগে বেসিকটা বুঝি**
 
-   n → n/2 → n/4 → … → 1
+   - **Binary search** সাজানো list-এর মাঝের মান দেখে। Target ছোট হলে বাম অর্ধেক রাখে, বড় হলে ডান অর্ধেক।
+   - **Comparison** মানে target-কে একটি element-এর সঙ্গে একবার মেলানো।
+   - **log₂n** ভয়ের কিছু নয়। এর মানে: n-কে কতবার 2 দিয়ে ভাগ করলে 1 হয়। যেমন 16 → 8 → 4 → 2 → 1, চারবার। তাই log₂16 = 4।
 
-   After k comparisons the range has n/2ᵏ items. It becomes 1 item when n/2ᵏ = 1, that is k = log₂n. The exact average for a successful search is a little less (about log₂n − 1), but its order is log₂n, and that is the only option that fits.
+   ![16টি ঘর প্রতি ধাপে অর্ধেক হয়ে 8, 4, 2, 1 হওয়া](images/algorithm-halving-sixteen-0062.svg)
+   *চারবার অর্ধেক করতেই 16 থেকে 1।*
 
-   ![Binary search for 7 in a sorted array: low, middle and high move and half the array is discarded each step](images/algorithm-binary-search-steps.webp)
-   *Figure: Binary search discards half of the array at each step. Source: GeeksforGeeks.*
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong:**
-   - **(a) 2/n:** gets smaller as n grows, which is impossible for a search.
-   - **(b) n:** this is the worst case of linear search.
-   - **(d) n − 1:** also a linear count, not binary search.
+   - ধাপ ১: শুরুতে n টি element। একবার তুলনার পর n/2, দুইবারের পর n/4, k বারের পর n/2ᵏ।
+   - ধাপ ২: 1টি বাকি থাকলে n/2ᵏ = 1, অর্থাৎ 2ᵏ = n। তাই k = log₂n।
+   - ধাপ ৩: এটি তো শেষ পর্যন্ত যাওয়ার হিসাব। গড়ে কি অনেক কম? না। 7টি element ধরুন: 1টি পাওয়া যায় 1 তুলনায়, 2টি 2 তুলনায়, 4টি 3 তুলনায়। গড় = (1 + 4 + 12)/7 ≈ 2.43, আর log₂7 ≈ 2.81।
 
-   **Remember for the exam:**
+   বেশির ভাগ element শেষ দিকেই পাওয়া যায়, তাই গড়ও log₂n-এর কাছাকাছি। অপশনের মধ্যে এটিই মেলে।
 
-   | Search | Needs sorted data? | Best | Average | Worst |
-   |---|---|---|---|---|
-   | Linear search | No | O(1) | O(n) | O(n) |
-   | Binary search | Yes | O(1) | O(log n) | O(log n) |
-   | Hashing | No (needs a hash table) | O(1) | O(1) | O(n) |
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - Binary search space: O(1) iterative, O(log n) recursive (call stack).
-   - Max comparisons in binary search = $\lceil \log_2(n+1) \rceil$.
-   - Binary search needs **random access** (an array), so it is not efficient on a linked list.
+   - (a) 2/n মানে n বাড়লে তুলনা কমে 1-এরও নিচে নামবে, যা অসম্ভব।
+   - (b) n হলো linear search-এর worst case।
+   - (d) n - 1 হয় যদি প্রতি তুলনায় মাত্র একটি element বাদ যেত।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Binary search-এ best O(1), average O(log n), worst O(log n)।
+   - সর্বোচ্চ তুলনা = ⌊log₂n⌋ + 1। যেমন n = 16 হলে 5।
+   - Memory: loop দিয়ে O(1), recursion দিয়ে O(log n)।
+   - Linear search-এ সফল খোঁজার গড় তুলনা (n + 1)/2।
 
    </blockquote>
    </details>
@@ -2426,28 +3320,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) O(log n).** On average, binary search finishes in O(log n) time because each comparison throws away half of the remaining items.
+   **সঠিক উত্তর: (c) O(log n)।** গড়পড়তা খোঁজাতেও binary search প্রতি ধাপে অর্ধেক data বাদ দিয়ে এগোয়, তাই অল্প ধাপেই শেষ হয়।
 
-   **Why it is right:** *Time complexity* tells how the running time grows as the input size n grows. Binary search looks at the middle of a sorted array. If it is not the target, half of the array is ignored from then on. A range of n items can be halved only about log₂n times before one item is left. So both the average case and the worst case are O(log n). The best case is O(1), when the very first middle item is the target.
+   **আগে বেসিকটা বুঝি**
 
-   Example: for n = 1,000,000, binary search needs about 20 comparisons, while linear search needs about 500,000 on average.
+   একই algorithm-এর সময় data অনুযায়ী বদলায়। তাই তিন অবস্থার কথা বলা হয়:
 
-   **Why the other options are wrong:**
-   - **(a) O(n/2 log n):** not a standard bound for any search; it grows faster than linear.
-   - **(b) O(n log n):** the time of good sorting algorithms like merge sort, not of searching.
-   - **(d) O(1):** only the best case of binary search, and the average case of hashing.
+   - **Best case:** সবচেয়ে ভালো কপাল।
+   - **Average case:** সব সম্ভাবনার গড়।
+   - **Worst case:** সবচেয়ে খারাপ কপাল।
 
-   **Remember for the exam:**
+   **Binary search** সাজানো array-র মাঝের মান দেখে, তারপর যে অর্ধেকে target থাকতে পারে শুধু সেখানে যায়। `O(log n)` মানে, n দ্বিগুণ হলেও কাজ বাড়ে মাত্র একটি ধাপ।
 
-   | Search | Needs sorted data? | Best | Average | Worst |
-   |---|---|---|---|---|
-   | Linear search | No | O(1) | O(n) | O(n) |
-   | Binary search | Yes | O(1) | O(log n) | O(log n) |
-   | Hashing | No (needs a hash table) | O(1) | O(1) | O(n) |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - Binary search space: O(1) iterative, O(log n) recursive (call stack).
-   - Max comparisons in binary search = $\lceil \log_2(n+1) \rceil$.
-   - Binary search needs **random access** (an array), so it is not efficient on a linked list.
+   7টি element-এর সাজানো array নিন এবং প্রতিটিকে একবার করে খুঁজুন:
+
+   | কোন element | কয়টি | কয় তুলনায় মেলে |
+   |---|---|---|
+   | একদম মাঝেরটি | 1 | 1 |
+   | দুই অর্ধেকের মাঝের দুটি | 2 | 2 |
+   | বাকিগুলো | 4 | 3 |
+
+   - ধাপ ১: মোট তুলনা = 1×1 + 2×2 + 4×3 = 17।
+   - ধাপ ২: গড় = 17 ÷ 7 ≈ 2.43। সর্বোচ্চ ছিল 3।
+   - ধাপ ৩: দেখুন, গড় আর সর্বোচ্চ প্রায় সমান, কারণ অর্ধেকের বেশি element শেষ ধাপেই পাওয়া যায়। n যত বড় হোক, এই সম্পর্ক থাকে। তাই average case-ও **O(log n)**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) O(n/2 logn)-এ ধ্রুব সংখ্যা 1/2 বাদ দিলে O(n log n) হয়। একবার খুঁজতে এত কাজ লাগে না।
+   - (b) O(n log n) হলো merge sort বা heap sort-এর সময়, খোঁজার নয়।
+   - (d) O(1) শুধু binary search-এর **best case**, যখন মাঝের প্রথম মানটিই target।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Search | Best | Average | Worst |
+   |---|---|---|---|
+   | Linear | O(1) | O(n) | O(n) |
+   | Binary | O(1) | O(log n) | O(log n) |
+   | Hashing | O(1) | O(1) | O(n) |
+
+   - প্রশ্নে best, average না worst, আগে দাগ দিয়ে নিন। Binary search-এ শুধু best case আলাদা।
 
    </blockquote>
    </details>
@@ -2464,31 +3377,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 20.** Binary search needs at most about log₂n comparisons, and log₂(1,000,000) ≈ 19.93, which rounds up to 20.
+   **সঠিক উত্তর: (b) 20।** 10 লাখ item-কে 20 বার অর্ধেক করলেই আর কিছু বাকি থাকে না।
 
-   **Why it is right:** Each comparison in binary search halves the number of items still in play. So the question is: how many times can we halve 1,000,000 before only one item is left?
+   **আগে বেসিকটা বুঝি**
 
-   - Step 1: $\log_2(10^6) = 6 \times \log_2 10 = 6 \times 3.32 \approx 19.93$
-   - Step 2: the count must be a whole number, so we round up: 20.
-   - Step 3 (check with powers of 2): $2^{19} = 524{,}288$ is less than 1,000,000, but $2^{20} = 1{,}048{,}576$ is more. So 20 halvings are enough, and 19 are not.
+   - **Binary search** চলে সাজানো item-এ। প্রতি তুলনায় মাঝের item দেখে অর্ধেক বাদ দেয়।
+   - **1 million** = 10 লাখ = 1,000,000।
+   - **Maximum comparison** মানে সবচেয়ে খারাপ অবস্থায় কয়বার মেলাতে হবে।
 
-   So the maximum number of comparisons is 20.
+   তাই আসল প্রশ্নটি হলো: 1,000,000-কে কতবার অর্ধেক করা যায়?
 
-   **Why the other options are wrong:**
-   - **(a) 15:** $2^{15} = 32{,}768$, far too small for a million items.
-   - **(c) 25 and (d) 30:** $2^{25}$ ≈ 33 million and $2^{30}$ ≈ 1 billion; more comparisons than needed.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
+   উল্টো দিক থেকে ভাবুন। 1 থেকে শুরু করে প্রতিবার দ্বিগুণ করলে কতবারে 10 লাখ ছাড়াই?
 
-   | n | Max comparisons (binary search) |
+   | কতবার দ্বিগুণ | পাওয়া গেল |
    |---|---|
-   | 1,000 | 10 |
-   | 1,000,000 | 20 |
-   | 1,000,000,000 | 30 |
+   | 10 | 2¹⁰ = 1,024 (প্রায় এক হাজার) |
+   | 19 | 2¹⁹ = 524,288 (10 লাখের কম) |
+   | 20 | 2²⁰ = 1,048,576 (10 লাখের বেশি) |
 
-   - Quick rule: $2^{10} \approx 1000$, so every factor of 1000 adds about 10 comparisons.
-   - Formula: max comparisons = $\lceil \log_2(n+1) \rceil$.
-   - Linear search on the same million items: up to 1,000,000 comparisons.
+   - ধাপ ১: 19 ধাপ যথেষ্ট নয়, কারণ 524,288 < 1,000,000।
+   - ধাপ ২: 20 ধাপে 10 লাখ ঢেকে যায়।
+   - ধাপ ৩: সূত্রেও তা-ই: log₂(1,000,000) ≈ 19.93। তুলনা ভগ্নাংশ হয় না, তাই **20**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 15 বার অর্ধেক করলে সর্বোচ্চ 32,767টি item সামলানো যায়, 10 লাখ নয়।
+   - (c) 25 লাগে প্রায় 3 কোটি 35 লাখ item-এ (2²⁵)।
+   - (d) 30 লাগে প্রায় 100 কোটি item-এ (2³⁰)।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Shortcut: 2¹⁰ ≈ 1000। তাই এক হাজারে 10, দশ লাখে 20, একশ কোটিতে 30 তুলনা।
+   - সূত্র: সর্বোচ্চ তুলনা = ⌊log₂n⌋ + 1, যা ⌈log₂(n + 1)⌉-এর সমান।
+   - একই 10 লাখ item-এ linear search-এর সর্বোচ্চ 10 লাখ তুলনা লাগতে পারে।
 
    </blockquote>
    </details>
@@ -2505,20 +3428,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Student data are arranged in ascending order of student numbers.** Binary search only works when the data are sorted by the search key.
+   **সঠিক উত্তর: (c) Student data are arranged in ascending order of student numbers।** যে মান ধরে খুঁজব, data সেই মান অনুযায়ী সাজানো থাকলেই binary search চলে।
 
-   **Why it is right:** The *search key* is the value we look for — here, the student number. Binary search compares the target number with the middle record. If the target is smaller, it goes left; if larger, it goes right. This decision is correct only if all smaller student numbers are on the left and all larger ones on the right. That is exactly what "sorted in ascending order of student number" guarantees. The data must also be stored where any position can be reached directly (an array), so the middle can be found in one step.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(a) Arranged by hash values:** this is a *hash table*. It is searched by computing the hash again, not by binary search. Hash order is not sorted order.
-   - **(b) Random order:** with no order, going "left" or "right" means nothing; only linear search works.
-   - **(d) Order of cell addresses:** memory addresses have no link to the size of the student number, so the data are still not sorted by the key.
+   - **Key** মানে যে মান দিয়ে খুঁজছি। এখানে key হলো student number (roll-এর মতো)।
+   - **Ascending order** মানে ছোট থেকে বড়: 101, 105, 109।
+   - **Binary search** মাঝের record দেখে ঠিক করে বামে যাবে না ডানে। এই সিদ্ধান্ত তখনই ঠিক, যখন ছোট নম্বর সব বামে আর বড় নম্বর সব ডানে।
 
-   **Remember for the exam:**
-   - Binary search pre-conditions: (i) data **sorted** by the key, (ii) **random access** (array).
-   - Unsorted data → linear search, O(n), or sort first in O(n log n).
-   - Hash-arranged data → hashing, average O(1).
-   - Binary search on a linked list is slow because finding the middle takes O(n).
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ধরুন সাজানো নম্বর: 101, 105, 109, 114, 120। খুঁজছি 114।
+
+   - ধাপ ১: মাঝে 109। 114 বড়, তাই ডানে যাই। বামের তিনটি নিশ্চিন্তে বাদ, কারণ সেগুলো 109 বা তার কম।
+   - ধাপ ২: ডানে আছে 114, 120। প্রথমেই 114 মিলে গেল।
+
+   "নিশ্চিন্তে বাদ" দেওয়ার এই সুবিধা দেয় শুধু (c)-র মতো key ধরে সাজানো data।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Hash value অনুযায়ী রাখা মানে **hash table**। যেমন `% 10` নিয়মে 120 যাবে 0 নম্বর ঘরে আর 101 যাবে 1 নম্বর ঘরে। বড়টি আগে চলে এল, তাই ক্রম নেই। সেখানে hashing দিয়ে খোঁজে।
+   - (b) এলোমেলো data-তে বাম বা ডান বলে কিছু বোঝা যায় না। শুধু linear search চলবে।
+   - (d) Cell address মানে memory-তে ঘরের ঠিকানা। ঠিকানার ক্রম মানেই নম্বরের ক্রম নয়, তাই key অনুযায়ী সাজানো হলো না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Binary search-এর শর্ত: (১) key অনুযায়ী **sorted**, (২) মাঝের ঘরে সরাসরি যাওয়া যায়, যেমন array।
+   - Descending (বড় থেকে ছোট) সাজালেও চলে, শুধু বাম-ডানের নিয়ম উল্টে নিতে হয়।
+   - এলোমেলো data → linear search, O(n)। Hash অনুযায়ী data → hashing, গড়ে O(1)।
 
    </blockquote>
    </details>
@@ -2535,25 +3472,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Θ(log n).** Two binary searches are enough to count how many times a value appears in a sorted array, so the answer is Θ(log n).
+   **সঠিক উত্তর: (b) Θ(log n)।** সাজানো array-তে একই মান পাশাপাশি থাকে, তাই binary search দিয়ে মানটির শুরু খুঁজলেই বোঝা যায় সে অর্ধেকের বেশি জায়গা নিয়েছে কি না।
 
-   **Why it is right:** An element that appears more than n/2 times is called a *majority element*. In a sorted array, equal values sit next to each other in one block. A block longer than n/2 must cover the middle index. So:
+   **আগে বেসিকটা বুঝি**
 
-   - Step 1: the only possible candidate is `x = A[n/2]` — one look, O(1).
-   - Step 2: use binary search to find the **first** index of x — O(log n).
-   - Step 3: check whether `A[first + n/2]` is also x (or use a second binary search for the last index). If yes, x appears more than n/2 times.
+   - যে মান n/2 বারের **বেশি** আসে, তাকে **majority element** বলে। 9টির মধ্যে অন্তত 5টি একই হলে সেটি majority।
+   - Array **sorted** হলে একই মানগুলো একসঙ্গে একটি দল হয়ে বসে।
+   - অর্ধেকের বেশি লম্বা দলকে যেখানেই বসান, মাঝের ঘর সে ঢাকবেই।
+   - **Θ(log n)** মানে কাজ প্রায় log n, তার চেয়ে মূলত কমও নয়, বেশিও নয়।
 
-   Total work is O(log n). GATE CS 2008 asked this exact question, and its official answer is Θ(log n). We cannot go below log n, because finding where a block starts in a sorted array is itself a search problem.
+   ![sorted array 2,3,3,3,3,3,8,9,9; মাঝের ঘর index 4-এ 3, প্রথম 3 index 1-এ, আর index 5-এও 3](images/algorithm-majority-block-0066.svg)
+   *তিনটি তীর দেখুন: মাঝের ঘর, প্রথম 3, আর তার 4 ঘর পরের ঘর।*
 
-   **Why the other options are wrong:**
-   - **(a) Θ(n):** a plain scan works, but it ignores the sorted order, so it is not the minimum.
-   - **(c) Θ(log* n):** log-star grows far slower than log n; no comparison method can find a block boundary that fast.
-   - **(d) Θ(1):** checking `A[n/2]` gives only a candidate; we still need to count it.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
-   - First/last occurrence of x in a sorted array: binary search, O(log n).
-   - Count of x in a sorted array = last − first + 1, still O(log n).
-   - Majority element in an **unsorted** array: Boyer–Moore voting algorithm, O(n) time, O(1) space.
+   - ধাপ ১: মাঝের ঘরে আছে 3। Majority কেউ হলে সে 3-ই হবে। খরচ O(1)।
+   - ধাপ ২: Binary search দিয়ে **প্রথম** 3 কোথায় খুঁজি: index 1। খরচ O(log n)।
+   - ধাপ ৩: ⌊9/2⌋ = 4। Index 1 + 4 = 5-এ যাই। সেখানেও 3, মানে index 1 থেকে 5 পর্যন্ত অন্তত 5টি 3 আছে। তাই 3 majority। খরচ O(1)।
+
+   মোট খরচ ধাপ ২-এর সমান, **Θ(log n)**। দলটির শুরু কোথায় তা খুঁজতেই log n তুলনা লাগে, তাই এর নিচে নামা যায় না। প্রশ্নটি GATE CS 2008-এর একটি প্রশ্নের অনুরূপ।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Θ(n) হয় সব ঘর গুনলে। উত্তর মেলে, কিন্তু minimum নয়, কারণ সাজানো থাকার সুবিধা নেওয়া হয়নি।
+   - (c) log*n (log star) প্রায় বাড়েই না, এমন ছোট। এত কম তুলনায় দলের শুরু খোঁজা যায় না।
+   - (d) Θ(1)-এ শুধু মাঝের মানটি জানা যায়। সেটি কয়বার আছে, তা জানা যায় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Sorted array-তে x কতবার আছে = শেষ index − প্রথম index + 1। দুটি binary search, O(log n)।
+   - Sorted **নয়** এমন array-তে majority খুঁজতে **Boyer–Moore voting**: O(n) সময়, O(1) memory।
 
    </blockquote>
    </details>
@@ -2570,30 +3518,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Delete an element.** Deleting from a sorted array needs shifting of the elements after it, so it takes O(n) time, not O(1).
+   **সঠিক উত্তর: (b) Delete an element।** একটি element মুছলে তার পরের সবাইকে এক ঘর করে সরতে হয়, তাই এটি O(1) নয়।
 
-   **Why it is right:** An *array* stores items in consecutive memory cells, so any index can be read in O(1) time. When the array is sorted (smallest first) and the elements are distinct:
+   **আগে বেসিকটা বুঝি**
 
-   - the i-th smallest element is simply `A[i-1]` — O(1);
-   - the i-th largest element is simply `A[n-i]` — O(1).
+   - **Array**-র ঘরগুলো পাশাপাশি, আর প্রতিটির নম্বর আছে, যাকে **index** বলে। গোনা শুরু 0 থেকে।
+   - Index জানা থাকলে যেকোনো ঘরে এক লাফে যাওয়া যায়। এটাই **O(1)**: n যত বড় হোক, সময় একই।
+   - **Sorted** ও **distinct** মানে সাজানো এবং কোনো মান দুবার নেই।
+   - "ith smallest" মানে ছোটর দিক থেকে i নম্বর, "ith largest" মানে বড়র দিক থেকে i নম্বর।
 
-   But to **delete** an element, we must first find it and then close the gap. Every element after it moves one place left to keep the array sorted and without holes. In the worst case (deleting the first element) that is n − 1 moves, so deletion is O(n).
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong:**
-   - **(a) Find the i-th largest:** direct index `A[n-i]`, O(1).
-   - **(c) Find the i-th smallest:** direct index `A[i-1]`, O(1).
-   - **(d) All of the above:** wrong, because (a) and (c) are O(1).
+   ধরুন A = 10, 20, 30, 40, 50 (n = 5)।
 
-   **Remember for the exam:**
+   - ধাপ ১: 2য় smallest = A[2−1] = A[1] = 20। শুধু একবার দেখা, O(1)।
+   - ধাপ ২: 2য় largest = A[5−2] = A[3] = 40। এটিও O(1)।
+   - ধাপ ৩: এবার 20 মুছি। মাঝে ফাঁকা ঘর রাখা চলবে না, তাই 30, 40, 50 এক ঘর করে বামে আসে।
 
-   | Operation on a sorted array | Time |
+   ![20 মোছার পর 30, 40 ও 50 এক ঘর করে বামে সরে আসে](images/algorithm-sorted-array-delete-shift-0067.svg)
+   *তীরগুলো গুনুন: একটি মান মুছতে 3টি মান সরাতে হলো।*
+
+   - ধাপ ৪: প্রথমটি মুছলে n − 1 টিকেই সরতে হয়। তাই worst case-এ **O(n)**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) ith largest থাকে সরাসরি A[n−i]-তে, তাই O(1)।
+   - (c) ith smallest থাকে সরাসরি A[i−1]-তে, তাই O(1)।
+   - (d) (a) আর (c) দুটিই O(1), তাই "All of the above" হতে পারে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Sorted array-তে কাজ | সময় |
    |---|---|
-   | Access by index, min, max, i-th smallest/largest | O(1) |
-   | Search | O(log n) (binary search) |
-   | Insert / delete (keep it sorted) | O(n) (shifting) |
+   | Index ধরে পড়া, minimum, maximum, ith smallest/largest | O(1) |
+   | একটি মান খোঁজা | O(log n), binary search |
+   | Insert বা delete | O(n), সরানোর কারণে |
 
-   - On an **unsorted** array, finding the i-th smallest takes O(n) on average (quickselect).
-   - On a linked list, delete after you hold the node is O(1), but access by index is O(n).
+   - একদম শেষের element মুছলে কাউকে সরতে হয় না, সেটি O(1)। কিন্তু সাধারণ delete-এ worst case ধরা হয়।
 
    </blockquote>
    </details>
@@ -2610,26 +3571,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) log(n).** Binary search halves the search range at every step, so its order of growth is log n.
+   **সঠিক উত্তর: (d) log(n)।** Binary search প্রতি ধাপে খোঁজার এলাকা অর্ধেক করে, তাই কাজ বাড়ে log(n) হারে।
 
-   **Why it is right:** The *order* of an algorithm means how its running time grows with input size n (Big-O). Binary search works on a sorted array. It checks the middle element and then keeps only one half. After one step n items become n/2, after two steps n/4, and so on. The range reaches one item after about log₂n steps. So the order is O(log n).
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(a) n:** this is linear search.
-   - **(b) n²:** this is the order of simple sorts like bubble sort or selection sort.
-   - **(c) n log(n):** this is the order of merge sort, heap sort and average quick sort.
+   - Algorithm-এর **order** মানে, n (মোট element) বাড়লে কাজ কোন হারে বাড়ে। একেই Big-O দিয়ে লেখা হয়।
+   - **log(n)** মানে n-কে কতবার অর্ধেক করলে 1-এ পৌঁছাই। 8 → 4 → 2 → 1, তিনবার। তাই log₂8 = 3।
+   - **Binary search** সাজানো array-র মাঝের মান দেখে অর্ধেক বাদ দেয়।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Search | Needs sorted data? | Best | Average | Worst |
-   |---|---|---|---|---|
-   | Linear search | No | O(1) | O(n) | O(n) |
-   | Binary search | Yes | O(1) | O(log n) | O(log n) |
-   | Hashing | No (needs a hash table) | O(1) | O(1) | O(n) |
+   কোন order-এ কত কাজ, n বাড়িয়ে দেখলেই পার্থক্য চোখে পড়ে:
 
-   - Binary search space: O(1) iterative, O(log n) recursive (call stack).
-   - Max comparisons in binary search = $\lceil \log_2(n+1) \rceil$.
-   - Binary search needs **random access** (an array), so it is not efficient on a linked list.
+   | n | log₂n | n log₂n | n² |
+   |---|---|---|---|
+   | 8 | 3 | 24 | 64 |
+   | 16 | 4 | 64 | 256 |
+   | 1,024 | 10 | 10,240 | 1,048,576 |
+
+   - ধাপ ১: n = 8 থেকে 16 হলো, মানে দ্বিগুণ।
+   - ধাপ ২: Binary search-এ প্রথম দেখাতেই 16 আবার 8-এর মধ্যে নেমে আসে। তাই কাজ বাড়ল মাত্র একটি ধাপ।
+   - ধাপ ৩: দ্বিগুণে এক ধাপ বাড়া, এটাই log(n)-এর চরিত্র। টেবিলে 3 থেকে 4 হয়েছে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) n হলো linear search-এর order। সেখানে এক তুলনায় মাত্র একটি element বাদ যায়।
+   - (b) n² হলো bubble sort বা selection sort-এর order।
+   - (c) nlog(n) হলো merge sort ও heap sort-এর order। এগুলো সাজায়, খোঁজে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Recurrence (নিজেকে দিয়ে লেখা সূত্র): T(n) = T(n/2) + 1, যার সমাধান O(log n)।
+   - Best case O(1), average ও worst O(log n)।
+   - Big-O-তে log-এর base না লিখলেও চলে, কারণ base বদলালে শুধু একটি ধ্রুব সংখ্যার গুণ বদলায়।
+   - এই সুবিধা পেতে array sorted থাকতে হবে।
 
    </blockquote>
    </details>
@@ -2646,30 +3621,49 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (B) (n+1)/2.** In a successful linear search each position is equally likely, so the average number of comparisons is (1 + 2 + … + n)/n = (n+1)/2.
+   **সঠিক উত্তর: (B) (n+1)/2।** Key প্রথমে থাকলে 1 বার, শেষে থাকলে n বার মেলাতে হয়। গড় পড়ে ঠিক মাঝখানে।
 
-   **Why it is right:** *Sequential search* (linear search) compares the key with item 1, then item 2, and so on, until it finds it. "Successful" means the key is surely in the list. If the key is at position i, the search makes exactly i comparisons. With every position equally likely:
+   **আগে বেসিকটা বুঝি**
 
-   - Step 1: total comparisons over all positions = 1 + 2 + … + n = n(n+1)/2
-   - Step 2: average = [n(n+1)/2] ÷ n = **(n+1)/2**
+   - **Sequential search** (বা linear search) প্রথম থেকে একটি একটি করে মেলায়।
+   - **Key comparison** মানে যাকে খুঁজছি তাকে একটি element-এর সঙ্গে একবার মেলানো।
+   - **Successful** মানে key-টি list-এ আছেই।
+   - **Average** বের করতে ধরা হয়, key যেকোনো জায়গায় থাকার সম্ভাবনা সমান।
 
-   Example: n = 9 → average = 10/2 = 5 comparisons.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong:**
-   - **(A) log n:** that is binary search on sorted data.
-   - **(C) (n−1)/2:** one less than the true sum; it comes from counting positions from 0.
-   - **(D) n/2:** only an approximation for large n; the exact value is (n+1)/2.
+   আগে n = 5 দিয়ে হাতে গুনি:
 
-   **Remember for the exam:**
-
-   | Linear search case | Comparisons |
+   | Key কোথায় | তুলনা |
    |---|---|
-   | Best (key at first position) | 1 |
-   | Average, successful | (n+1)/2 |
-   | Unsuccessful (key not present) | n |
-   | Worst, successful | n |
+   | 1ম | 1 |
+   | 2য় | 2 |
+   | 3য় | 3 |
+   | 4র্থ | 4 |
+   | 5ম | 5 |
 
-   - Order of all these except best case: O(n).
+   - ধাপ ১: মোট = 1 + 2 + 3 + 4 + 5 = 15।
+   - ধাপ ২: গড় = 15 ÷ 5 = 3। আর (5 + 1)/2 = 3। মিলে গেল।
+   - ধাপ ৩: এবার যেকোনো n-এর জন্য। 1 থেকে n পর্যন্ত যোগফল n(n+1)/2। একে n দিয়ে ভাগ করলে
+
+   $$\frac{n(n+1)/2}{n} = \frac{n+1}{2}$$
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) log n binary search-এর হিসাব, যেখানে প্রতিবার অর্ধেক বাদ যায়।
+   - (C) (n-1)/2 আসে 0 থেকে গুনলে। এটি key-এর **আগে** গড়ে কতটি element আছে তা বলে, কিন্তু key-এর নিজের তুলনাটি বাদ পড়ে।
+   - (D) n/2 কাছাকাছি মান, সঠিক নয়। n = 5-এ এটি 2.5 দেয়, অথচ আসল গড় 3।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Linear search | তুলনা |
+   |---|---|
+   | Best (প্রথমেই) | 1 |
+   | Average, successful | (n+1)/2 |
+   | Worst, successful (শেষে) | n |
+   | Unsuccessful (নেই) | n |
+
+   - (n+1)/2-কে Big-O-তে লিখলে O(n), কারণ 1/2 আর +1 বাদ যায়।
 
    </blockquote>
    </details>
@@ -2686,26 +3680,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (B) O(log n).** Binary search removes half of the remaining items with each comparison, so its time complexity is O(log n).
+   **সঠিক উত্তর: (B) O(log n)।** প্রতি তুলনায় বাকি element অর্ধেক হয়ে যায়, তাই ধাপ লাগে খুব কম।
 
-   **Why it is right:** Binary search needs a sorted array. It looks at the middle item. If the target is smaller, it searches only the left half; if larger, only the right half. Halving n again and again reaches 1 after about log₂n steps. *log₂n* simply means "how many times can n be divided by 2 before it becomes 1". For n = 1,000 that is about 10; for n = 1,000,000 it is about 20.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(A) O(n):** linear search.
-   - **(C) O(n²):** bubble, selection and insertion sort (worst case).
-   - **(D) O(n log n):** merge sort and heap sort.
+   একটি খেলা ভাবুন। আমি 1 থেকে 100-র মধ্যে একটি সংখ্যা মনে রেখেছি। আপনি 50 বললেন, আমি বললাম "আরও বড়"। এক কথায় 1 থেকে 50 সব বাদ! **Binary search** ঠিক এই বুদ্ধিতে চলে, তবে সাজানো array-তে।
 
-   **Remember for the exam:**
+   **Complexity** বলতে এখানে time complexity: n টি element থাকলে মোটামুটি কত ধাপ লাগে।
 
-   | Search | Needs sorted data? | Best | Average | Worst |
-   |---|---|---|---|---|
-   | Linear search | No | O(1) | O(n) | O(n) |
-   | Binary search | Yes | O(1) | O(log n) | O(log n) |
-   | Hashing | No (needs a hash table) | O(1) | O(1) | O(n) |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - Binary search space: O(1) iterative, O(log n) recursive (call stack).
-   - Max comparisons in binary search = $\lceil \log_2(n+1) \rceil$.
-   - Binary search needs **random access** (an array), so it is not efficient on a linked list.
+   100টি সংখ্যার খেলাটি শেষ পর্যন্ত খেলি, সবচেয়ে খারাপ কপাল ধরে:
+
+   | প্রশ্ন নম্বর | তার পরে সর্বোচ্চ কত বাকি |
+   |---|---|
+   | 1 | 50 |
+   | 2 | 25 |
+   | 3 | 12 |
+   | 4 | 6 |
+   | 5 | 3 |
+   | 6 | 1 |
+   | 7 | 0, পাওয়া গেছে |
+
+   - ধাপ ১: 100-র জন্য 7 প্রশ্নই যথেষ্ট।
+   - ধাপ ২: 2⁶ = 64 আর 2⁷ = 128, অর্থাৎ log₂100 ≈ 6.64। উপরের পূর্ণ সংখ্যাটি 7।
+   - ধাপ ৩: তাই n টির জন্য ধাপ প্রায় log₂n, অর্থাৎ **O(log n)**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) O(n) হলো linear search। খেলায় সেটি হতো "1? 2? 3?..." করে 100 পর্যন্ত জিজ্ঞাসা করা।
+   - (C) O(n²) হলো bubble sort-এর মতো সাধারণ sorting-এর সময়।
+   - (D) O(n log n) হলো merge sort ও heap sort-এর সময়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - শুধু "complexity" বললে সাধারণত worst case ধরুন: binary search-এ O(log n)।
+   - Best case O(1), মাঝের প্রথম মানটিই মিলে গেলে।
+   - Data sorted না থাকলে এই হিসাব খাটে না।
+   - মাঝের index-এর নিরাপদ সূত্র: `mid = low + (high - low) / 2`। এতে `low + high` খুব বড় হয়ে overflow হয় না।
 
    </blockquote>
    </details>
@@ -2722,26 +3734,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (D) logarithmic.** Binary search runs in O(log n) time, and O(log n) is called *logarithmic* time.
+   **সঠিক উত্তর: (D) logarithmic।** Binary search-এর সময় O(log n), আর log n হারে বাড়াকেই বলে logarithmic।
 
-   **Why it is right:** Each comparison in binary search cuts the sorted search range in half. The number of halvings needed to go from n items to 1 item is log₂n. A running time that grows like log n is called logarithmic. It grows very slowly: doubling the input adds only one more step. Even for n = 10⁹ items, binary search needs only about 30 comparisons.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(A) constant, O(1):** time does not depend on n at all, e.g. array access by index or hashing (average).
-   - **(B) quadratic, O(n²):** e.g. bubble sort.
-   - **(C) exponential, O(2ⁿ):** e.g. naive recursive Fibonacci or brute-force subset search.
+   এই প্রশ্নে Big-O চিহ্ন নয়, তার **নাম** চাওয়া হয়েছে। Time complexity মানে n (মোট data) বাড়লে সময় কী হারে বাড়ে। n দ্বিগুণ হলে কী হয়, তা দিয়ে নামগুলো সহজে চেনা যায়:
 
-   **Remember for the exam (slowest growth first):**
-
-   | Name | Big-O | Example |
+   | নাম | Big-O | n দ্বিগুণ হলে কাজ |
    |---|---|---|
-   | Constant | O(1) | Array index access, hashing (avg) |
-   | Logarithmic | O(log n) | Binary search |
-   | Linear | O(n) | Linear search |
-   | Linearithmic | O(n log n) | Merge sort, heap sort |
-   | Quadratic | O(n²) | Bubble sort, selection sort |
-   | Exponential | O(2ⁿ) | Naive recursive Fibonacci |
-   | Factorial | O(n!) | Brute-force TSP |
+   | constant | O(1) | একই থাকে |
+   | logarithmic | O(log n) | একটি ধাপ বাড়ে |
+   | linear | O(n) | দ্বিগুণ হয় |
+   | quadratic | O(n²) | 4 গুণ হয় |
+   | exponential | O(2ⁿ) | আগের কাজের বর্গ হয়ে যায় |
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Binary search সাজানো list-এর মাঝের মান দেখে অর্ধেক বাদ দেয়।
+   - ধাপ ২: তাই list দ্বিগুণ হলে শুধু একবার বেশি অর্ধেক করতে হয়। যেমন 1,000 item-এ 10 তুলনা, 2,000-এ 11।
+   - ধাপ ৩: টেবিলে "একটি ধাপ বাড়ে" কার পাশে? **logarithmic**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) constant হলে 10টি আর 10 কোটি data-তে একই সময় লাগত। এটি array-তে index ধরে পড়ার সময়।
+   - (B) quadratic হলো bubble sort-এর মতো algorithm, যেখানে loop-এর ভেতরে loop থাকে।
+   - (C) অপশনে "exponent" লেখা, বোঝানো হয়েছে exponential। এটি সরল recursion-এ Fibonacci বের করার মতো খুব ধীর কাজ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - দ্রুত থেকে ধীর: constant, logarithmic, linear, linearithmic (n log n), quadratic, cubic, exponential, factorial।
+   - Logarithmic আর exponential পরস্পরের উল্টো: 2¹⁰ = 1024, আর log₂1024 = 10।
+   - Merge sort ও heap sort হলো linearithmic, O(n log n)।
+   - Balanced BST-তে খোঁজাও logarithmic।
 
    </blockquote>
    </details>
@@ -2758,24 +3782,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (D) When the list has only a few elements and when performing a single search in an unordered list.** Linear search is the practical choice in both of these cases, so the option that names both is correct.
+   **সঠিক উত্তর: (D) When the list has only a few elements and when performing a single search in an unordered list।** ছোট list আর এলোমেলো list-এ মাত্র একবার খোঁজা, এই দুই জায়গাতেই linear search সবচেয়ে সুবিধার।
 
-   **Why it is right:** *Linear search* checks the items one by one from the start. It is O(n), but it is very simple and it does **not** need sorted data.
+   **আগে বেসিকটা বুঝি**
 
-   - **Few elements:** for a small list, n and log n are almost the same, so the extra work of sorting and binary search gives no real benefit.
-   - **One search in an unordered list:** binary search would first need sorting, which costs O(n log n). That is more than a single linear search, which costs O(n). Sorting pays off only when many searches will follow.
+   - **Linear search** প্রথম থেকে একটি একটি করে মেলায়। খুব সহজ, আর কোনো প্রস্তুতি লাগে না।
+   - **Binary search** অনেক দ্রুত, কিন্তু আগে list-কে **sort** (সাজানো) করতে হয়। সেই প্রস্তুতিরও খরচ আছে।
+   - **Unordered list** মানে এলোমেলো list।
 
-   The standard description (for example, Wikipedia's article on linear search) gives exactly these two situations.
+   তাই প্রশ্নটি আসলে হলো: কখন প্রস্তুতির খরচ করা পোষায় না?
 
-   **Why the other options are wrong:**
-   - **(A) and (B):** each is true but only half of the answer; (D) includes both.
-   - **(C) Used all the time:** wrong; for large sorted data binary search (O(log n)) or hashing (O(1)) is much faster.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
-   - Linear search: works on unsorted data and on linked lists; best O(1), average and worst O(n).
-   - Binary search: needs sorted data and random access; O(log n).
-   - Many searches on the same data → sort once, then use binary search; or build a hash table.
-   - *Sentinel linear search* puts the key at the end to remove one comparison per step.
+   - ধাপ ১ (ছোট list): 5টি element-এ linear search-এর সর্বোচ্চ 5 তুলনা, binary search-এর 3। পার্থক্য এত কম যে সহজটাই ভালো।
+   - ধাপ ২ (একবার খোঁজা): ধরুন এলোমেলো 1,000 element।
+
+   | উপায় | আনুমানিক কাজ |
+   |---|---|
+   | সোজা linear search | সর্বোচ্চ 1,000 |
+   | আগে sort, তারপর binary search | প্রায় 1,000 × 10 + 10 = 10,010 |
+
+   একবারের জন্য sort করা মানে মশা মারতে কামান। Linear search জিতল।
+
+   - ধাপ ৩: দুটি কারণই সত্যি, আর (D)-তে দুটিই আছে। তাই পূর্ণ উত্তর (D)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) সত্যি, কিন্তু অর্ধেক কথা। দ্বিতীয় কারণটি নেই।
+   - (B) এটিও সত্যি, কিন্তু প্রথম কারণটি নেই।
+   - (C) সব সময় নয়। বড় ও সাজানো list-এ, অথবা একই list-এ বারবার খুঁজলে linear search অনেক ধীর।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - একই data-তে **অনেকবার** খুঁজলে একবার sort করে binary search, অথবা hash table।
+   - দুটি অপশন আলাদাভাবে সত্যি হলে, আর একটি অপশনে দুটিই থাকলে, সেই সম্মিলিত অপশনটিই নিন।
+   - Linear search: best O(1), average ও worst O(n)। Linked list-এও চলে।
+   - Sorting-এর খরচ সাধারণত O(n log n), যা একবার linear search-এর O(n)-এর চেয়ে বেশি।
 
    </blockquote>
    </details>
@@ -2792,26 +3834,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) O(log n).** Even in the worst case, binary search needs only about log₂n comparisons, because each comparison halves the remaining range.
+   **সঠিক উত্তর: (b) O(log n)।** কপাল সবচেয়ে খারাপ হলেও binary search প্রতি ধাপে অর্ধেক বাদ দেয়, তাই ধাপ log n-এর বেশি বাড়ে না।
 
-   **Why it is right:** The *worst case* is the input that makes an algorithm do the most work. For binary search, that happens when the target is found only at the last possible step, or is not in the array at all. Even then, the range goes n → n/2 → n/4 → … → 1, which takes at most $\lceil \log_2(n+1) \rceil$ comparisons. So the worst case is O(log n).
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(a) O(n):** the worst case of linear search, which may check every item.
-   - **(c) O(1):** the **best** case of binary search (target at the first middle).
-   - **(d) O(n²):** worst case of simple sorts and quick sort; not a search.
+   - **Worst case** মানে যে অবস্থায় algorithm-কে সবচেয়ে বেশি কাজ করতে হয়।
+   - Binary search-এ worst case হয় দুইভাবে: target একদম শেষ ধাপে মেলে, অথবা target array-তে নেই-ই।
+   - `low` ও `high` হলো এখন যে অংশে খুঁজছি তার দুই মাথা, `mid` তার মাঝখান।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Search | Needs sorted data? | Best | Average | Worst |
-   |---|---|---|---|---|
-   | Linear search | No | O(1) | O(n) | O(n) |
-   | Binary search | Yes | O(1) | O(log n) | O(log n) |
-   | Hashing | No (needs a hash table) | O(1) | O(1) | O(n) |
+   সাজানো array: 5, 11, 17, 23, 29, 35, 41, 47 (n = 8, index 0 থেকে 7)। খুঁজছি 50, যা এতে নেই।
 
-   - Binary search space: O(1) iterative, O(log n) recursive (call stack).
-   - Max comparisons in binary search = $\lceil \log_2(n+1) \rceil$.
-   - Binary search needs **random access** (an array), so it is not efficient on a linked list.
+   | ধাপ | low | high | mid | A[mid] | সিদ্ধান্ত |
+   |---|---|---|---|---|---|
+   | ১ | 0 | 7 | 3 | 23 | 50 বড়, ডানে যাই |
+   | ২ | 4 | 7 | 5 | 35 | 50 বড়, ডানে যাই |
+   | ৩ | 6 | 7 | 6 | 41 | 50 বড়, ডানে যাই |
+   | ৪ | 7 | 7 | 7 | 47 | 50 বড়, আর কিছু নেই |
+
+   - 8টি element-এ সবচেয়ে খারাপ অবস্থায় 4 বার দেখা লাগল।
+   - হিসাব: log₂8 = 3, সঙ্গে শেষ একটি ঘর দেখার জন্য 1। মোট 4।
+   - n যত বড় হোক, এই সংখ্যা ⌊log₂n⌋ + 1। তাই worst case **O(log n)**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) O(n) হলো linear search-এর worst case। সেটি হলে এখানে 8 বার দেখা লাগত।
+   - (c) O(1) হলো binary search-এর **best case**। প্রথম mid-এই মান মিলে গেলে, যেমন 23 খুঁজলে।
+   - (d) O(n²) হলো bubble sort বা quick sort-এর worst case। এগুলো sorting।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Binary search-এ average আর worst দুটিই O(log n), best O(1)।
+   - Quick sort-এর worst O(n²), merge sort-এর worst O(n log n)।
+   - BST-তে খোঁজার worst case O(n), কারণ tree একদিকে হেলে যেতে পারে। Array-র binary search-এ এই ঝামেলা নেই।
 
    </blockquote>
    </details>
@@ -2828,21 +3884,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Binary search.** For a sorted array, binary search is the fastest of the given methods, at O(log n).
+   **সঠিক উত্তর: (b) Binary search।** Array আগে থেকেই সাজানো, আর সেই সুবিধাটি কাজে লাগায় binary search।
 
-   **Why it is right:** When an array is sorted, we can use the order. Binary search compares the key with the middle element and throws away the half that cannot hold the key. After about log₂n steps the location is found (or proven absent). Linear search ignores the order and takes O(n). For 1,000,000 items that is about 20 steps against up to 1,000,000 steps.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(a) Linear search:** works, but O(n); it does not use the sorted order.
-   - **(c) Quick search:** not a standard name for an array search method. "Quick" usually refers to quick sort, which sorts data; it does not find a location.
-   - **(d) Selection search:** not a standard search method. "Selection" refers to selection sort or the selection problem (finding the k-th smallest).
+   - প্রশ্নের "For s sorted" আসলে "For **a** sorted", ছাপার ভুল।
+   - **Linear array** মানে সাধারণ এক সারির array (one-dimensional)। এখানে "linear" শব্দটি দেখে linear search ভাববেন না।
+   - **Sorted** মানে মানগুলো ছোট থেকে বড় (বা উল্টো) সাজানো।
+   - **Find the location** মানে মানটি কোন index-এ (কত নম্বর ঘরে) আছে তা বের করা।
 
-   **Remember for the exam:**
-   - Sorted array → binary search, O(log n).
-   - *Interpolation search* on sorted, evenly spread data: average O(log log n), worst O(n).
-   - *Jump search* on sorted data: O(√n).
-   - *Exponential search*: O(log i) where i is the target's position; good for unbounded lists.
-   - Hashing gives average O(1) but needs a hash table, not just a sorted array.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: অপশনে সত্যিকারের search আছে দুটি: linear আর binary।
+   - ধাপ ২: দুটির সর্বোচ্চ কাজ মিলিয়ে দেখি:
+
+   | মোট element | Linear search | Binary search |
+   |---|---|---|
+   | 100 | 100 | 7 |
+   | 1,000 | 1,000 | 10 |
+   | 1,000,000 | 1,000,000 | 20 |
+
+   - ধাপ ৩: Binary search প্রতিবার মাঝের মান দেখে অর্ধেক বাদ দেয় বলেই এত কম লাগে। এর একটিই শর্ত, array sorted হতে হবে। প্রশ্নে সেই শর্ত দেওয়া আছে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Linear search-ও উত্তর দেবে, কিন্তু সাজানো থাকার সুবিধা নেয় না। তাই ধীর, O(n)।
+   - (c) Quick search array-তে খোঁজার প্রচলিত নাম নয়। নামটি **quick sort**-এর মতো শোনায়, যা সাজানোর algorithm।
+   - (d) Selection search-ও তেমনই, আসল নাম **selection sort**। সেটিও সাজায়, খোঁজে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - "Sorted" শব্দটি দেখলে প্রথমেই binary search, O(log n)।
+   - Sorted এবং মানগুলো সমান ব্যবধানে ছড়ানো হলে **interpolation search** আরও দ্রুত: গড়ে O(log log n), worst O(n)।
+   - **Jump search:** sorted array-তে লাফিয়ে লাফিয়ে খোঁজা, O(√n)।
+   - Hashing গড়ে O(1), তবে আলাদা hash table বানাতে হয়।
 
    </blockquote>
    </details>
@@ -2861,26 +3936,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) The greedy method uses 3 coins, but the optimal solution uses 2 coins.** Greedy picks 4 + 1 + 1, while the best answer is 3 + 3.
+   **সঠিক উত্তর: (b) The greedy method uses 3 coins, but the optimal solution uses 2 coins।** Greedy নেয় 4 + 1 + 1, অথচ 3 + 3 দিলে দুটি coin-ই যথেষ্ট।
 
-   **Why it is right:** A *greedy method* makes the choice that looks best right now and never changes it. For coin change, that means "always take the largest coin that still fits".
+   **আগে বেসিকটা বুঝি**
 
-   - Step 1 (greedy): take 4 → remaining 2.
-   - Step 2: 3 and 4 do not fit, take 1 → remaining 1.
-   - Step 3: take 1 → remaining 0. **Greedy total = 3 coins (4 + 1 + 1).**
-   - Step 4 (optimal): 3 + 3 = 6. **Optimal total = 2 coins.**
+   - **Coin denominations (1, 3, 4)** মানে আপনার কাছে 1, 3 আর 4 টাকার coin আছে, যত ইচ্ছা ততটি।
+   - **Target 6** মানে মোট 6 টাকা বানাতে হবে, যত কম coin-এ পারা যায়।
+   - **Greedy method** "লোভী" পদ্ধতি: এই মুহূর্তে যেটি সবচেয়ে ভালো লাগে সেটি নেয়, পরে আর ফিরে তাকায় না। এখানে মানে, যত বড় coin ধরে সেটিই আগে নাও।
+   - **Optimal solution** মানে সত্যিকারের সেরা উত্তর।
 
-   The early greedy choice of 4 forced two 1-coins later. This shows that greedy does not always give the best (optimal) answer. The correct general method is *dynamic programming*: `dp[x] = 1 + min(dp[x − c])` over all coins c, which gives dp[6] = 2.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong:**
-   - **(a):** greedy does not use 2 coins here; it uses 3.
-   - **(c):** reversed; the optimal answer can never use more coins than greedy.
-   - **(d):** the optimal answer is 2 coins, not 3.
+   ![6 বানাতে greedy নেয় 4, 1, 1 (3টি coin), আর সেরা উপায় 3, 3 (2টি coin)](images/algorithm-coin-greedy-vs-optimal-0075.svg)
+   *দুই সারির দৈর্ঘ্য সমান, কিন্তু নিচেরটিতে coin কম।*
 
-   **Remember for the exam:**
-   - Greedy coin change is optimal for *canonical* systems like {1, 2, 5, 10, 20, 50, 100}, but not for arbitrary ones like {1, 3, 4}.
-   - Minimum-coin problem in general → dynamic programming, O(n × amount).
-   - Greedy is optimal only when the problem has the *greedy choice property* and *optimal substructure*.
+   - ধাপ ১ (greedy): সবচেয়ে বড় coin 4 নিল। বাকি 6 − 4 = 2।
+   - ধাপ ২: 2-এর জন্য 3 বা 4 বেশি বড়। তাই 1 নিল, বাকি 1।
+   - ধাপ ৩: আবার 1 নিল, বাকি 0। মোট **3টি** coin।
+   - ধাপ ৪ (optimal): 3 + 3 = 6, মোট **2টি** coin। একটি coin দিয়ে 6 হয় না, তাই 2-ই সবচেয়ে কম।
+
+   শুরুতে 4 নেওয়াটা ভালো মনে হয়েছিল, কিন্তু সেটাই পরে দুটি 1 নিতে বাধ্য করল।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Greedy 2টিতে পারেনি, তার লেগেছে 3টি।
+   - (c) উল্টো বলা হয়েছে। Optimal মানে সবচেয়ে কম, তাই সে কখনো greedy-র চেয়ে বেশি coin নিতে পারে না।
+   - (d) Optimal লাগে 2টি, 3টি নয়। (অপশনের শেষের "24" সংখ্যাটি ছাপার ভুল।)
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - {1, 3, 4} ও 6 হলো greedy ব্যর্থ হওয়ার বিখ্যাত উদাহরণ।
+   - 1, 5, 10, 25-এর মতো coin-এ greedy সব সময় সেরা উত্তর দেয়। এমন সেটকে **canonical** বলে।
+   - যেকোনো coin-এর জন্য নিশ্চিত উপায় **dynamic programming**: `dp[x] = 1 + min(dp[x - c])`, এখানে c প্রতিটি coin।
+   - Greedy তখনই নিশ্চিত, যখন **greedy choice property** ও **optimal substructure** দুটিই থাকে।
 
    </blockquote>
    </details>
@@ -2897,30 +3985,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Dynamic programming.** The 0/1 knapsack problem is solved optimally with a dynamic programming table of size n × W, which is practical when the capacity W is a manageable integer.
+   **সঠিক উত্তর: (b) Dynamic programming।** ছোট ছোট capacity-র সেরা উত্তর টেবিলে জমিয়ে রেখে শেষে পুরো ব্যাগের সেরা উত্তর পাওয়া যায়।
 
-   **Why it is right:** In the *0/1 knapsack* problem, each item has a weight and a value. You either take an item whole (1) or leave it (0), and the total weight must not exceed capacity W. *Dynamic programming (DP)* solves it by filling a table:
+   **আগে বেসিকটা বুঝি**
+
+   - **Knapsack** মানে ব্যাগ। প্রতিটি জিনিসের একটি **weight** (ওজন) ও একটি **value** (দাম) আছে। ব্যাগ নিতে পারে সর্বোচ্চ W ওজন, একে বলে **capacity**। লক্ষ্য, মোট দাম যেন সবচেয়ে বেশি হয়।
+   - **0/1** মানে প্রতিটি জিনিস হয় পুরো নেব (1), নয় একেবারেই নেব না (0)। কেটে অর্ধেক নেওয়া যাবে না।
+   - **Dynamic programming (DP)** মানে ছোট সমস্যার উত্তর লিখে রাখা, পরে দরকার হলে আবার না কষে সেখান থেকে নেওয়া।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ধরুন W = 4 এবং তিনটি জিনিস:
+
+   | জিনিস | weight | value | value ÷ weight |
+   |---|---|---|---|
+   | A | 3 | 7 | 2.33 |
+   | B | 2 | 4 | 2 |
+   | C | 2 | 4 | 2 |
+
+   - ধাপ ১ (greedy): ratio বেশি বলে আগে A। বাকি জায়গা 1, আর কিছু ঢোকে না। মোট দাম 7।
+   - ধাপ ২ (সেরা): B + C নিলে ওজন 4, দাম 8। Greedy ঠকল।
+   - ধাপ ৩ (DP): প্রতিটি জিনিসের জন্য দুটি পথ মেলায়, "নিলাম" আর "নিলাম না", আর বড়টি টেবিলে লেখে:
 
    `dp[i][w] = max(dp[i-1][w], value[i] + dp[i-1][w - weight[i]])`
 
-   Each cell answers a small question ("best value using the first i items with capacity w") and reuses earlier answers. This takes O(n × W) time. It is called *pseudo-polynomial* because it depends on the number W, so it is fast only when W is not huge.
+   - ধাপ ৪: টেবিলে n × W টি ঘর, তাই সময় O(nW)। W অনেক বড় হলে টেবিলও বিশাল হয়। এজন্যই প্রশ্নে "capacity is a manageable integer" বলা আছে।
 
-   **Why the other options are wrong:**
-   - **(a) Greedy by value/weight ratio:** optimal for *fractional* knapsack, where items can be cut; for 0/1 it can miss the best answer.
-   - **(c) DFS without pruning:** tries all 2ⁿ subsets; correct but exponential, not the usual method.
-   - **(d) Binary search:** a searching technique; it does not choose items.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam:**
+   - (a) Ratio ধরে greedy সেরা উত্তর দেয় **fractional** knapsack-এ, যেখানে জিনিস কেটে নেওয়া যায়। 0/1-এ ভুল হতে পারে, উপরে দেখলেন।
+   - (c) Pruning (অকাজের পথ ছাঁটা) ছাড়া DFS সব 2ⁿ সম্ভাবনা দেখে। উত্তর ঠিক, কিন্তু ভীষণ ধীর।
+   - (d) Binary search সাজানো data-তে মান খোঁজে, জিনিস বাছাই করে না।
 
-   | Problem | Technique |
-   |---|---|
-   | 0/1 knapsack | Dynamic programming, O(nW) |
-   | Fractional knapsack | Greedy (value/weight), O(n log n) |
-   | Longest common subsequence | Dynamic programming |
-   | Matrix chain multiplication | Dynamic programming |
-   | Huffman coding, activity selection | Greedy |
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - 0/1 knapsack is NP-complete in general; the DP is pseudo-polynomial.
+   - 0/1 knapsack → DP, O(nW)। Fractional knapsack → greedy, O(n log n)।
+   - O(nW)-কে **pseudo-polynomial** বলে, কারণ সময় W-এর মানের উপর নির্ভর করে।
+   - DP-র আরও উদাহরণ: LCS, matrix chain multiplication, Floyd–Warshall।
 
    </blockquote>
    </details>
@@ -2937,28 +4038,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Bottom-up approach.** The bottom-up approach (also called *tabulation*) starts with the smallest subproblems and builds up to the answer of the big problem.
+   **সঠিক উত্তর: (d) Bottom-up approach।** নিচ থেকে, মানে সবচেয়ে ছোট সমস্যা থেকে শুরু করে ধাপে ধাপে বড়টিতে ওঠে বলেই এর নাম bottom-up।
 
-   **Why it is right:** *Dynamic programming (DP)* breaks a problem into smaller subproblems and stores their answers so they are never solved twice. There are two ways to do this:
+   **আগে বেসিকটা বুঝি**
 
-   - **Bottom-up (tabulation):** fill a table starting from the base cases. For Fibonacci: set `F[0] = 0`, `F[1] = 1`, then compute `F[2]`, `F[3]`, … up to `F[n]` in a loop. The smallest problems are solved first.
-   - **Top-down (memoization):** start from the big problem `F(n)`, call recursion for smaller ones, and save each result in a cache the first time it is computed.
+   **Dynamic programming (DP)** বড় সমস্যাকে ছোট ছোট **subproblem**-এ ভাগ করে এবং প্রতিটির উত্তর লিখে রাখে, যাতে একই হিসাব দুবার না করতে হয়। কাজটি দুই দিক থেকে করা যায়:
 
-   So the approach that starts from the smallest subproblems is bottom-up.
+   - **Bottom-up:** আগে ছোটগুলো, শেষে বড়টি। টেবিল ভরা হয় বলে এর আরেক নাম **tabulation**।
+   - **Top-down:** বড়টি দিয়ে শুরু, দরকার পড়লে ছোটটিকে ডাকা। উত্তর জমিয়ে রাখার এই কৌশলের নাম **memoization**।
 
-   **Why the other options are wrong:**
-   - **(a) Greedy approach:** a different technique that makes one locally best choice per step; it is not a DP style.
-   - **(b) Recursive approach:** recursion is how top-down DP is written; it begins from the large problem.
-   - **(c) Top-down approach:** begins from the original big problem and moves down to smaller ones.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
+   Fibonacci-তে প্রতিটি সংখ্যা আগের দুটির যোগফল। F(5) বের করি bottom-up উপায়ে:
 
-   | | Top-down (memoization) | Bottom-up (tabulation) |
+   | ধাপ | হিসাব | টেবিল |
    |---|---|---|
-   | Style | Recursive + cache | Iterative + table |
-   | Starts from | The full problem | The base cases |
-   | Solves | Only needed subproblems | All subproblems in order |
-   | Overhead | Recursion stack | No recursion |
+   | ১ | F(0), F(1) জানা | 0, 1 |
+   | ২ | F(2) = 1 + 0 | 0, 1, 1 |
+   | ৩ | F(3) = 1 + 1 | 0, 1, 1, 2 |
+   | ৪ | F(4) = 2 + 1 | 0, 1, 1, 2, 3 |
+   | ৫ | F(5) = 3 + 2 | 0, 1, 1, 2, 3, 5 |
+
+   শুরুটা হয়েছে সবচেয়ে ছোট F(0), F(1) দিয়ে। প্রশ্নে ঠিক এটাই চাওয়া: "starts solving from the smallest sub problems"।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Greedy approach আলাদা কৌশল। সে প্রতি ধাপে তখনকার সেরা মনে হওয়া জিনিসটি নেয়। এটি DP-র কোনো ধরন নয়।
+   - (b) Recursive approach-এ function নিজেকে ডাকে, শুরু হয় বড় সমস্যা দিয়ে। Top-down DP এভাবেই লেখা হয়।
+   - (c) Top-down শুরু করে F(5) থেকে, তারপর নামে F(4), F(3)-এ। দিকটা উল্টো।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | | Top-down | Bottom-up |
+   |---|---|---|
+   | অন্য নাম | memoization | tabulation |
+   | কী দিয়ে লেখা | recursion + জমানো উত্তর | loop + টেবিল |
+   | শুরু | মূল বড় সমস্যা | সবচেয়ে ছোট সমস্যা |
+   | কতগুলো subproblem | শুধু যেগুলো লাগে | সাধারণত সবগুলো |
+   | Recursion stack | লাগে | লাগে না |
 
    </blockquote>
    </details>
@@ -2975,21 +4092,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) a global optimization.** Random search samples candidate points at random from the whole search space, so it is classed as a global optimization method.
+   **সঠিক উত্তর: (d) a global optimization।** Random search পুরো এলাকা জুড়ে এলোমেলো জায়গা পরীক্ষা করে, শুধু আশপাশে আটকে থাকে না।
 
-   **Why it is right:** *Optimization* means finding the input that gives the best (lowest or highest) value of a function. A *local* method improves a solution by looking only at nearby points, so it can get stuck in a *local optimum* — a point that is best only in its neighbourhood. A *global* method tries to find the best point over the entire space.
+   **আগে বেসিকটা বুঝি**
 
-   Pure random search picks points uniformly at random across the full range, keeps the best one seen so far, and needs no gradient (it is *derivative-free*). Because every region of the space can be sampled, it is not trapped by one valley, and with enough samples it approaches the global optimum. Survey papers on random search algorithms describe them as global optimization methods.
+   - **Optimization** মানে সবচেয়ে ভালো মান খোঁজা, যেমন সবচেয়ে কম খরচ বা সবচেয়ে বেশি লাভ।
+   - **Local optimum** মানে শুধু নিজের আশপাশের মধ্যে সেরা।
+   - **Global optimum** মানে পুরো এলাকার মধ্যে সেরা।
 
-   **Why the other options are wrong:**
-   - **(a) a greedy:** a greedy algorithm always takes the best-looking next step; random search chooses points at random.
-   - **(b) a local optimization:** describes hill climbing or gradient descent, which only move to nearby better points.
-   - **(c) an optimal:** random search does not guarantee the optimal answer in finite time; it only gets closer with more samples.
+   ![একটি ঢেউখেলানো রেখা: সবুজ বিন্দু পুরো এলাকার সবচেয়ে নিচু global optimum, লাল বিন্দু local optimum](images/algorithm-local-global-optimum-0078.svg)
+   *লাল গর্তে দাঁড়িয়ে চারপাশে তাকালে মনে হবে এটাই সবচেয়ে নিচু। আসল সবচেয়ে নিচু জায়গা কিন্তু সবুজটি।*
 
-   **Remember for the exam:**
-   - Local search methods: hill climbing, gradient descent — can get stuck in local optima.
-   - Global / stochastic methods: random search, simulated annealing, genetic algorithms, particle swarm.
-   - Random-restart hill climbing = random search + local hill climbing.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   Random search-এর কাজ খুব সোজা:
+
+   - ধাপ ১: পুরো এলাকা থেকে এলোমেলো একটি বিন্দু নেয় এবং তার মান দেখে।
+   - ধাপ ২: আবার এলোমেলো আরেকটি নেয়। আগেরটির চেয়ে ভালো হলে সেটি মনে রাখে।
+   - ধাপ ৩: নির্দিষ্ট সংখ্যক বার এমন করে, শেষে সেরাটি দেয়।
+
+   পরের বিন্দু আগেরটির কাছে হতে হবে, এমন নিয়ম নেই। তাই লাল গর্তে পড়লেও পরেরবার সবুজ গর্তে গিয়ে পড়তে পারে। চেষ্টা যত বাড়ে, global optimum-এর কাছে পৌঁছানোর সম্ভাবনা তত বাড়ে। এ কারণেই একে global optimization পদ্ধতি ধরা হয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Greedy প্রতি ধাপে তখনকার সেরা দেখে বেছে নেয়। Random search বাছে এলোমেলোভাবে।
+   - (b) Local optimization শুধু কাছের ভালো বিন্দুতে সরে, যেমন **hill climbing** বা gradient descent। এরা লাল গর্তে আটকে যেতে পারে।
+   - (c) "Optimal" বললে নিশ্চিত সেরা উত্তরের দাবি হয়। Random search সীমিত চেষ্টায় সেই নিশ্চয়তা দেয় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Local পদ্ধতি: hill climbing, gradient descent।
+   - Global পদ্ধতি: random search, simulated annealing, genetic algorithm, particle swarm optimization।
+   - Random search-এর জন্য derivative (ঢালের হিসাব) লাগে না, তাই একে **derivative-free** বলে।
+   - দুর্বলতা: variable-এর সংখ্যা বাড়লে ভালো বিন্দু পেতে অনেক বেশি চেষ্টা লাগে।
 
    </blockquote>
    </details>
@@ -3006,27 +4141,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Dynamic programming.** The all-pairs shortest path problem is solved by the Floyd–Warshall algorithm, which is a dynamic programming algorithm.
+   **সঠিক উত্তর: (a) Dynamic programming।** সব জোড়ার shortest path বের করার পরিচিত algorithm Floyd–Warshall, আর সেটি আগের ধাপের জমানো দূরত্ব ব্যবহার করে চলে।
 
-   **Why it is right:** The *all-pairs shortest path* problem asks for the shortest distance between **every** pair of vertices in a weighted graph. Floyd–Warshall solves it by allowing intermediate vertices one at a time. For each vertex k, it checks whether going through k makes the path from i to j shorter:
+   **আগে বেসিকটা বুঝি**
 
-   `dist[i][j] = min(dist[i][j], dist[i][k] + dist[k][j])`
+   - **Graph** হলো কিছু বিন্দু (**vertex**) আর তাদের জোড়া দেওয়া রেখা (**edge**)। ভাবুন, শহর আর রাস্তা। Edge-এর সংখ্যাটি রাস্তার দূরত্ব।
+   - **All pairs shortest path** মানে প্রতিটি শহর থেকে প্রতিটি শহরের সবচেয়ে কম দূরত্ব, শুধু একটি শহর থেকে নয়।
+   - **Dynamic programming (DP)** মানে আগের ছোট সমস্যার উত্তর জমিয়ে রেখে পরেরটিতে ব্যবহার করা।
 
-   Each step reuses the answers computed for the earlier values of k. Reusing stored answers of smaller subproblems is the core idea of *dynamic programming*. The algorithm runs in O(V³) time and O(V²) space, and it handles negative edges (but not negative cycles).
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong:**
-   - **(b) Backtracking:** tries choices and undoes them; used for N-Queens and Sudoku, not shortest paths.
-   - **(c) Greedy:** used by Dijkstra for **single-source** shortest paths, not the classic all-pairs method.
-   - **(d) Divide and conquer:** splits into independent subproblems (merge sort, quick sort); not Floyd–Warshall.
+   Floyd–Warshall একটি প্রশ্নই বারবার করে: "মাঝে k শহর হয়ে গেলে কি পথ ছোট হয়?"
 
-   **Remember for the exam:**
+   ![i থেকে j সরাসরি 10, কিন্তু k হয়ে 3 + 4 = 7](images/algorithm-floyd-warshall-via-k-0079.svg)
+   *লাল সরাসরি পথের চেয়ে সবুজ ঘুরপথ ছোট।*
 
-   | Algorithm | Problem | Technique | Time |
-   |---|---|---|---|
-   | Dijkstra | Single source, no negative edges | Greedy | O((V+E) log V) |
-   | Bellman–Ford | Single source, negative edges OK | Dynamic programming | O(VE) |
-   | Floyd–Warshall | All pairs | Dynamic programming | O(V³) |
-   | Johnson's | All pairs, sparse graphs | Bellman–Ford + Dijkstra | O(V² log V + VE) |
+   - ধাপ ১: i থেকে j-র জানা দূরত্ব 10।
+   - ধাপ ২: k হয়ে গেলে 3 + 4 = 7। ছোট, তাই টেবিলে 10 কেটে 7 লেখা হয়।
+   - ধাপ ৩: সূত্র: `dist[i][j] = min(dist[i][j], dist[i][k] + dist[k][j])`
+   - ধাপ ৪: প্রতিটি k-এর জন্য সব i, j জোড়ায় এটি করা হয়। আগের k-গুলোর উত্তর টেবিলেই থাকে, সেগুলোই আবার কাজে লাগে। জমানো উত্তর ব্যবহার করা মানেই DP।
+
+   তিনটি loop (k, i, j), প্রতিটি V বার, তাই সময় O(V³)। V হলো vertex-এর সংখ্যা।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Backtracking একটি পথ চেষ্টা করে, না হলে ফিরে আসে। ব্যবহার N-Queens বা Sudoku-তে।
+   - (c) Greedy ব্যবহার করে Dijkstra, তবে সেটি **একটি** শুরুর vertex থেকে (single source)।
+   - (d) Divide and conquer আলাদা আলাদা ভাগে কাজ করে, যেমন merge sort।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Algorithm | কী বের করে | কৌশল |
+   |---|---|---|
+   | Dijkstra | এক vertex থেকে সবার দূরত্ব | Greedy |
+   | Bellman–Ford | এক vertex থেকে, negative edge থাকলেও | DP |
+   | Floyd–Warshall | সব জোড়ার দূরত্ব | DP |
+
+   - Floyd–Warshall: সময় O(V³), memory O(V²)। Negative edge চলে, negative cycle চলে না।
 
    </blockquote>
    </details>
@@ -3043,21 +4194,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Dynamic Programming.** Memoization is the top-down form of dynamic programming: it stores the result of each subproblem so it never has to be computed again.
+   **সঠিক উত্তর: (a) Dynamic Programming।** Memoization মানে একবার বের করা উত্তর লিখে রাখা, আর dynamic programming-এর মূল বুদ্ধিই সেটি।
 
-   **Why it is right:** *Memoization* means "write it down in a memo". When a recursive function solves a subproblem for the first time, it saves the result in a cache (an array or a hash map). Next time the same subproblem appears, the function returns the saved value at once. This is useful only when the same subproblems come up again and again — the *overlapping subproblems* property that *dynamic programming (DP)* is built on. For example, naive recursive Fibonacci recomputes `fib(3)` many times; with memoization each `fib(k)` is computed once, so time falls from O(2ⁿ) to O(n).
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(b) Backtracking:** builds a solution step by step and undoes bad choices; it does not depend on storing subproblem answers.
-   - **(c) Static Programming:** not an algorithm design technique.
-   - **(d) Xtreme Programming:** a software development method (agile), not an algorithm technique.
+   **Memoization** শব্দটি এসেছে "memo" থেকে, মানে ছোট নোট। বানানটি খেয়াল করুন, memo**r**ization নয়। কাজটি এমন:
 
-   **Remember for the exam:**
-   - DP needs two properties: *overlapping subproblems* and *optimal substructure*.
-   - Memoization = top-down DP (recursion + cache). Tabulation = bottom-up DP (loop + table).
-   - Fibonacci: naive recursion O(2ⁿ) → with memoization O(n).
-   - DP examples: Fibonacci, 0/1 knapsack, LCS, matrix chain multiplication, Floyd–Warshall, Bellman–Ford.
-   - Divide and conquer subproblems are independent, so they need no memo table (merge sort, quick sort).
+   - কোনো ছোট সমস্যা প্রথমবার সমাধান হলে উত্তরটি নোটে লেখা হয়।
+   - একই সমস্যা আবার এলে আর হিসাব নয়, নোট দেখে উত্তর দেওয়া হয়।
+
+   **Dynamic programming (DP)** এমন সমস্যার কৌশল, যেখানে একই ছোট সমস্যা বারবার আসে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   Fibonacci-র code-এ memoization দেখি:
+
+   ```c
+   long long memo[100];          // শুরুতে সব 0, মানে "এখনও জানি না"
+   long long fib(int n) {
+       if (n <= 1) return n;
+       if (memo[n] != 0) return memo[n];      // নোটে আছে, ফেরত দাও
+       return memo[n] = fib(n-1) + fib(n-2);  // হিসাব করে নোটে লেখো
+   }
+   ```
+
+   - ধাপ ১: `fib(5)` ডাকে `fib(4)`-কে, সে ডাকে `fib(3)`-কে। `fib(3)`-এর উত্তর 2, নোটে লেখা হলো।
+   - ধাপ ২: পরে `fib(5)` আবার `fib(3)` চাইলে নোট থেকেই 2 মেলে।
+   - ধাপ ৩: প্রতিটি মান একবারই হিসাব হয়, তাই সময় O(2ⁿ) থেকে নেমে O(n)।
+
+   এই পদ্ধতিটিই **top-down dynamic programming**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) অপশনে "Backtraking" লেখা, হবে Backtracking। এটি এক পথ চেষ্টা করে ব্যর্থ হলে ফিরে আসে, উত্তর জমিয়ে রাখা এর মূল কৌশল নয়।
+   - (c) Static Programming নামে কোনো প্রচলিত algorithm কৌশল নেই। Dynamic-এর উল্টো শব্দ দিয়ে বিভ্রান্ত করা হয়েছে।
+   - (d) Xtreme Programming (XP) হলো software বানানোর একটি agile পদ্ধতি, algorithm নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Memoization = top-down DP = recursion + জমানো উত্তর।
+   - Tabulation = bottom-up DP = loop + টেবিল।
+   - DP-র দুই শর্ত: **overlapping subproblems** ও **optimal substructure**।
 
    </blockquote>
    </details>
@@ -3074,29 +4251,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Fibonacci Series.** Fibonacci is the textbook example of dynamic programming because its plain recursion solves the same subproblems many times.
+   **সঠিক উত্তর: (a) Fibonacci Series।** Fibonacci বের করতে একই ছোট হিসাব বারবার লাগে, তাই উত্তর জমিয়ে রাখার কৌশল এখানে দারুণ কাজে দেয়।
 
-   **Why it is right:** *Dynamic programming (DP)* stores the answer to every subproblem and reuses it. It helps when two properties hold:
+   **আগে বেসিকটা বুঝি**
 
-   - *Overlapping subproblems* — the same small problem is needed again and again.
-   - *Optimal substructure* — the full answer is built from the answers of smaller problems.
+   - **Fibonacci series:** 0, 1, 1, 2, 3, 5, 8 ... প্রতিটি সংখ্যা আগের দুটির যোগফল। লেখা হয় F(n) = F(n−1) + F(n−2)।
+   - **Dynamic programming (DP):** ছোট সমস্যার উত্তর লিখে রাখা, যাতে একই হিসাব আবার না করতে হয়।
 
-   Fibonacci uses `F(n) = F(n-1) + F(n-2)`. The tree below shows that computing `fib(5)` by plain recursion computes `fib(3)` twice and `fib(2)` three times. DP computes each value once, either top-down with *memoization* or bottom-up with a table, so the time falls from O(2ⁿ) to O(n).
+   DP কাজে লাগে যখন একই ছোট সমস্যা বারবার আসে। একে বলে **overlapping subproblems**।
 
-   ![Recursion tree of fib(5) where fib(3) and fib(2) are computed more than once, highlighted as overlapping subproblems](images/algorithm-dp-fibonacci-recursion-tree.webp)
-   *Figure: Recursion tree for fib(5); the shaded parts are the same subproblem solved twice. Source: GeeksforGeeks.*
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong:**
-   - **(b) Tower of Hanoi:** a pure recursion / divide-and-conquer example, with 2ⁿ − 1 moves; there is no stored answer to reuse.
-   - **(c) Dijkstra Shortest Path:** a *greedy* algorithm that always picks the closest unvisited vertex.
-   - **(d) None of the above:** wrong, since (a) is correct.
+   জমিয়ে না রেখে শুধু recursion দিয়ে (function নিজেকে ডেকে) `fib(5)` বের করলে কী হয় দেখুন:
 
-   **Remember for the exam:**
-   - DP needs two properties: *overlapping subproblems* and *optimal substructure*.
-   - Memoization = top-down DP (recursion + cache). Tabulation = bottom-up DP (loop + table).
-   - Fibonacci: naive recursion O(2ⁿ) → with memoization O(n).
-   - DP examples: Fibonacci, 0/1 knapsack, LCS, matrix chain multiplication, Floyd–Warshall, Bellman–Ford.
-   - Divide and conquer subproblems are independent, so they need no memo table (merge sort, quick sort).
+   ![fib(5)-এর call tree: fib(3) দুবার আর fib(2) তিনবার এসেছে](images/algorithm-fib5-repeated-calls-0081.svg)
+   *হলুদ আর সবুজ ঘর গুনুন। একই হিসাব কতবার হচ্ছে!*
+
+   - ধাপ ১: `fib(3)` হিসাব হলো 2 বার, `fib(2)` 3 বার। মোট 15টি call।
+   - ধাপ ২: n বাড়লে এই পুনরাবৃত্তি ভীষণ বাড়ে, সময় হয় O(2ⁿ)।
+   - ধাপ ৩: DP প্রতিটি `fib(k)` একবার বের করে লিখে রাখে। তখন কাজ নেমে আসে O(n)-এ।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Tower of Hanoi হলো recursion ও divide and conquer-এর উদাহরণ। এতে 2ⁿ − 1টি move সত্যিই দিতে হয়, উত্তর জমিয়ে move কমানো যায় না।
+   - (c) Dijkstra-কে **greedy** algorithm ধরা হয়। সে প্রতিবার সবচেয়ে কাছের না দেখা vertex বেছে নেয়।
+   - (d) (a) ঠিক, তাই "None" নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - DP-র দুই শর্ত: overlapping subproblems আর optimal substructure (বড় উত্তর ছোট উত্তর দিয়ে গড়া যায়)।
+   - DP-র উদাহরণ: Fibonacci, 0/1 knapsack, LCS, matrix chain multiplication, Floyd–Warshall, Bellman–Ford।
+   - Greedy-র উদাহরণ: Dijkstra, Prim, Kruskal, Huffman coding।
+   - Divide and conquer-এর উদাহরণ: merge sort, quick sort, binary search।
 
    </blockquote>
    </details>
@@ -3113,21 +4299,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Dynamic Programming.** Memoization — saving the result of each subproblem the first time it is solved — is the top-down way of doing dynamic programming.
+   **সঠিক উত্তর: (b) Dynamic Programming।** ছোট সমস্যার উত্তর লিখে রেখে পরে আবার ব্যবহার করাই memoization, আর এটি dynamic programming-এর একটি রূপ।
 
-   **Why it is right:** Dynamic programming is useful when the same subproblems appear many times. *Memoization* keeps a cache. Before solving a subproblem, the function checks the cache; if the answer is there, it returns it at once, otherwise it computes it and stores it. This turns many exponential recursive solutions into polynomial ones. DP has two styles: *top-down* (recursion + memoization) and *bottom-up* (iteration + table, called tabulation).
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(a) Greedy algorithms:** make one locally best choice per step and never look back, so there is nothing to memoize.
-   - **(c) Divide and Conquer:** splits the problem into *independent* subproblems (e.g. merge sort's two halves). Each subproblem is solved once anyway, so a memo table gives no benefit.
-   - **(d) None of them:** wrong, since (b) is correct.
+   ধরুন, পরীক্ষার হলে 17 × 23 একবার কষে পেলেন 391। পরের অঙ্কে আবার 17 × 23 লাগল। আবার কষবেন, না খাতার আগের পাতা দেখবেন? খাতা দেখে নেওয়াটাই **memoization**। Program-এ এই খাতাকে বলে **cache**।
 
-   **Remember for the exam:**
-   - DP needs two properties: *overlapping subproblems* and *optimal substructure*.
-   - Memoization = top-down DP (recursion + cache). Tabulation = bottom-up DP (loop + table).
-   - Fibonacci: naive recursion O(2ⁿ) → with memoization O(n).
-   - DP examples: Fibonacci, 0/1 knapsack, LCS, matrix chain multiplication, Floyd–Warshall, Bellman–Ford.
-   - Divide and conquer subproblems are independent, so they need no memo table (merge sort, quick sort).
+   লাভ হয় শুধু তখন, যখন **একই** ছোট হিসাব আবার আসে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   তিনটি কৌশলে ছোট হিসাবগুলো আবার আসে কি না, মিলিয়ে দেখি:
+
+   | কৌশল | ছোট সমস্যাগুলো কেমন | Memo দরকার? |
+   |---|---|---|
+   | Greedy | প্রতি ধাপে একটি পছন্দ, পেছনে তাকায় না | না |
+   | Divide and Conquer | আলাদা আলাদা, একটি অন্যটির মতো নয় | না |
+   | Dynamic Programming | একই সমস্যা বারবার আসে | হ্যাঁ |
+
+   তাই memoization মানায় **Dynamic Programming**-এ। DP এভাবে লেখাকে **top-down** পদ্ধতি বলে: বড় সমস্যা দিয়ে শুরু, নিচে নামতে নামতে উত্তর জমানো।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Greedy তখনকার সেরা জিনিসটি নিয়ে এগিয়ে যায়। জমিয়ে রেখে আবার দেখার কিছু নেই।
+   - (c) Divide and Conquer-এ যেমন merge sort: বাম অর্ধেক আর ডান অর্ধেক আলাদা data। একটির উত্তর অন্যটিতে লাগে না।
+   - (d) (b) ঠিক, তাই None নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Memoization → top-down, recursion। Tabulation → bottom-up, loop।
+   - একই ছোট সমস্যা বারবার আসার নাম **overlapping subproblems**।
+   - Fibonacci: সাধারণ recursion O(2ⁿ), memoization দিলে O(n)।
+   - Memoization-এ সময় বাঁচে, কিন্তু memory বেশি লাগে। একে বলে **time–space trade-off**।
 
    </blockquote>
    </details>
@@ -3144,26 +4347,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) Huffman Coding.** Huffman coding is a popular **lossless** data compression method: it gives short bit codes to frequent characters and long codes to rare ones.
+   **সঠিক উত্তর: (c) Huffman Coding।** যে অক্ষর বেশি আসে তাকে ছোট code দিয়ে Huffman coding file-এর size কমায়।
 
-   Normal text uses a fixed number of bits per character (8 bits in ASCII). Huffman coding instead builds a **variable-length** code from the character frequencies. It is a **greedy algorithm**: put every character in a min-heap (priority queue) by frequency, then repeatedly take the two smallest, join them under a new node whose weight is their sum, and put it back. The last node left is the root of the Huffman tree. Reading the path from the root (left = 0, right = 1) gives each character's code.
+   **আগে বেসিকটা বুঝি**
 
-   ![Huffman tree for a:5, b:9, c:12, d:13, e:16, f:45; f gets the 1-bit code 0 while a gets the 4-bit code 1100](images/algorithm-huffman-tree-codes.png)
-   *Figure: Huffman tree and the codes read from it. Source: GeeksforGeeks.*
+   - **Data compression** মানে একই তথ্য কম জায়গায় রাখা, যেমন ZIP file।
+   - Computer-এ প্রতিটি অক্ষর 0 আর 1 দিয়ে লেখা হয়। এক একটি 0 বা 1 হলো এক **bit**। সাধারণ text-এ সব অক্ষর সমান bit নেয়, বেশি আসুক বা কম।
+   - **Huffman coding** বলে: যে অক্ষর বারবার আসে তাকে ছোট code দাও, যে কম আসে তাকে লম্বা code দাও।
 
-   The codes are **prefix codes**: no code is the start of another, so the bit stream can be decoded without separators.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong**
+   ধরুন একটি লেখায় 100টি অক্ষর, মাত্র ছয় রকম:
 
-   - a) Alpha-Beta pruning skips useless branches in game-tree search (Minimax); it is an AI technique.
-   - b) A checksum is used for **error detection**, not compression.
-   - d) A Red-Black tree is a self-balancing binary search tree for fast search, insert and delete.
+   | অক্ষর | f | e | d | c | b | a |
+   |---|---|---|---|---|---|---|
+   | কতবার আছে | 45 | 16 | 13 | 12 | 9 | 5 |
+   | Huffman code | 0 | 111 | 101 | 100 | 1101 | 1100 |
 
-   **Remember for the exam**
+   ![ছয়টি অক্ষরের Huffman tree; f-এর code 0, a-এর code 1100](images/algorithm-huffman-tree-six-letters-0086.svg)
+   *উপর থেকে অক্ষর পর্যন্ত রেখার 0 আর 1 পরপর পড়লেই code পাওয়া যায়।*
 
-   - Huffman coding: greedy, lossless, prefix-free codes, time O(n log n) for n distinct characters.
-   - Used inside ZIP/DEFLATE, JPEG and MP3 (as the final entropy-coding stage).
-   - Other lossless methods: Run-Length Encoding (RLE), LZW (GIF), Arithmetic coding. Lossy: JPEG, MP3, MPEG.
+   - ধাপ ১: সবাইকে সমান code দিলে 6 রকমের জন্য 3 bit করে লাগে। মোট 100 × 3 = 300 bit।
+   - ধাপ ২: Huffman-এ মোট = 45×1 + (16+13+12)×3 + (9+5)×4 = 45 + 123 + 56 = 224 bit।
+   - ধাপ ৩: একই লেখা, 76 bit কম। এটাই compression।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Alpha-Beta pruning দাবার মতো খেলায় computer-এর অকাজের চাল হিসাব করা বাদ দেয়। এটি AI-এর বিষয়।
+   - (b) Checksum দিয়ে ধরা হয় data পাঠানোর পথে বদলে গেছে কি না। এটি error detection।
+   - (d) Red Black Tree একটি balanced binary search tree। কাজ দ্রুত খোঁজা, insert ও delete।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Huffman coding **lossless**: খুললে হুবহু আগের data ফেরত আসে।
+   - এটি **greedy** algorithm, সময় O(n log n)।
+   - এটি **prefix code** বানায়: কোনো code অন্য code-এর শুরু নয়, তাই মাঝে ফাঁক ছাড়াই পড়া যায়।
+   - ব্যবহার: ZIP/gzip-এর DEFLATE, PNG, JPEG, MP3-এর একটি ধাপ।
+   - আরও lossless পদ্ধতি: Run-Length Encoding (RLE), LZW, arithmetic coding।
 
    </blockquote>
    </details>
@@ -3180,24 +4400,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (C) Dynamic programming.** Dynamic programming computes each step from the stored results of previous steps instead of recomputing them.
+   **সঠিক উত্তর: (C) Dynamic programming।** এই কৌশলে আগের ধাপের জমানো ফল দিয়ে পরের ধাপের হিসাব হয়।
 
-   **Why it is right:** In *dynamic programming (DP)* a big problem is broken into smaller subproblems. Their answers are kept in a table, and each new entry is calculated from entries already filled. For example, Fibonacci in DP is `dp[i] = dp[i-1] + dp[i-2]`: step i uses the results of steps i−1 and i−2. The same idea appears in knapsack (`dp[i][w]` uses row i−1) and in Floyd–Warshall (each round uses the distances of the previous round). Using previous results is what makes DP fast.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(A) Brute force:** tries every possible answer and checks each one; it does not build on stored earlier results.
-   - **(B) Divide and conquer:** splits into independent parts, solves each part separately, then combines; parts do not reuse each other's results.
-   - **(D) All the above:** wrong, because (A) and (B) do not reuse previous steps.
+   প্রশ্নের ভাষা একটু এলোমেলো। বলতে চেয়েছে: কোন algorithm **আগের ধাপের ফল** ব্যবহার করে হিসাব করে?
 
-   **Remember for the exam:**
+   **Dynamic programming (DP)** বড় সমস্যাকে ছোট ধাপে ভাগ করে। প্রতিটি ধাপের উত্তর টেবিলে লেখে। নতুন ধাপ শুরু থেকে কষে না, টেবিল থেকে আগের উত্তর তুলে নেয়।
 
-   | Technique | Key idea | Examples |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   একটি সিঁড়ি ভাবুন। একবারে 1 ধাপ বা 2 ধাপ ওঠা যায়। 5 নম্বর ধাপে কত উপায়ে ওঠা যায়?
+
+   5 নম্বরে আসা যায় শুধু 4 থেকে (এক লাফ) বা 3 থেকে (দুই লাফ)। তাই উপায়(5) = উপায়(4) + উপায়(3)। একই নিয়মে:
+
+   | ধাপ | হিসাব | উপায় |
    |---|---|---|
-   | Brute force | Try all possibilities | Linear search, naive string matching |
-   | Divide and conquer | Split into independent parts, combine | Merge sort, quick sort, binary search |
-   | Greedy | Best local choice, never undo | Dijkstra, Prim, Kruskal, Huffman |
-   | Dynamic programming | Store and reuse subproblem results | Fibonacci, knapsack, LCS, Floyd–Warshall |
-   | Backtracking | Try, and undo bad choices | N-Queens, Sudoku |
+   | 1 | শুধু 1 | 1 |
+   | 2 | 1+1 অথবা 2 | 2 |
+   | 3 | 2 + 1 | 3 |
+   | 4 | 3 + 2 | 5 |
+   | 5 | 5 + 3 | 8 |
+
+   3 নম্বর থেকে প্রতিটি সারি উপরের দুই সারির উত্তর যোগ করে পাওয়া। "Previous step" ব্যবহার বলতে ঠিক এটাই বোঝায়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Brute force সব সম্ভাবনা একে একে পরীক্ষা করে। আগের ফল জমিয়ে কাজে লাগায় না।
+   - (B) Divide and conquer সমস্যাকে আলাদা ভাগে ভাঙে, প্রতিটি আলাদা সমাধান করে জোড়া দেয়। এক ভাগের ফল অন্য ভাগের হিসাবে লাগে না।
+   - (D) (A) আর (B) ভুল, তাই "All the above" হয় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | কৌশল | এক কথায় | উদাহরণ |
+   |---|---|---|
+   | Brute force | সব চেষ্টা করো | linear search |
+   | Divide and conquer | ভাগ করো, জোড়া দাও | merge sort, quick sort |
+   | Greedy | এখনকার সেরাটি নাও | Dijkstra, Prim, Huffman |
+   | Dynamic programming | আগের ফল জমাও, আবার ব্যবহার করো | Fibonacci, knapsack, LCS |
+   | Backtracking | ভুল হলে ফিরে এসো | N-Queens, Sudoku |
 
    </blockquote>
    </details>
@@ -3214,30 +4455,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) None of these.** Dijkstra's, Kruskal's and Prim's algorithms are all *greedy* algorithms, not dynamic programming.
+   **সঠিক উত্তর: (d) None of these।** Dijkstra, Kruskal আর Prim তিনটিই greedy algorithm, একটিও dynamic programming নয়।
 
-   **Why it is right:** A *greedy* algorithm makes the best-looking choice at each step and never changes it. All three listed algorithms work this way:
+   **আগে বেসিকটা বুঝি**
 
-   - **Dijkstra (single-source shortest path):** each step picks the unvisited vertex with the smallest known distance.
-   - **Kruskal (minimum spanning tree):** each step adds the lightest edge that does not form a cycle.
-   - **Prim (minimum spanning tree):** each step adds the lightest edge that connects the tree to a new vertex.
+   - **Greedy:** প্রতি ধাপে তখনকার সবচেয়ে ভালো জিনিসটি নেয়, আর পরে সেটি বদলায় না।
+   - **Dynamic programming (DP):** ছোট সমস্যার উত্তর টেবিলে জমায়, তারপর সেগুলো মিলিয়ে বড় উত্তর বানায়।
 
-   *Dynamic programming (DP)*, in contrast, stores and reuses answers of overlapping subproblems. Since none of the three is a DP algorithm, the answer is "None of these".
+   আর দুটি শব্দ লাগবে। **Shortest path** মানে দুই জায়গার সবচেয়ে ছোট পথ। **Minimum spanning tree (MST)** মানে সব vertex-কে (বিন্দুকে) সবচেয়ে কম মোট খরচে জোড়া দেওয়া, কোনো চক্র না রেখে।
 
-   **Why the other options are wrong:**
-   - **(a) Dijkstra:** greedy (needs non-negative edge weights).
-   - **(b) Kruskal:** greedy, uses sorting of edges plus a union-find structure.
-   - **(c) Prim:** greedy, grows one tree using a priority queue.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
+   প্রতিটি algorithm প্রতি ধাপে কী করে, সেটি দেখলেই কৌশল ধরা পড়ে:
 
-   | Algorithm | Technique | Purpose |
+   | Algorithm | কাজ | প্রতি ধাপে কী নেয় |
    |---|---|---|
-   | Dijkstra | Greedy | Single-source shortest path |
-   | Prim, Kruskal | Greedy | Minimum spanning tree |
-   | Bellman–Ford | Dynamic programming | Single source, negative edges allowed |
-   | Floyd–Warshall | Dynamic programming | All-pairs shortest path |
-   | Huffman coding | Greedy | Optimal prefix codes |
+   | Dijkstra | shortest path | সবচেয়ে **কাছের** না দেখা vertex |
+   | Kruskal | MST | সবচেয়ে **কম** খরচের edge, যাতে চক্র না হয় |
+   | Prim | MST | এখনকার tree থেকে বের হওয়া সবচেয়ে **কম** খরচের edge |
+
+   - ধাপ ১: তিনটিতেই "সবচেয়ে কাছের" বা "সবচেয়ে কম" জিনিসটি তখনই নেওয়া হচ্ছে।
+   - ধাপ ২: নেওয়ার পর কেউ সিদ্ধান্ত বদলায় না। এটি greedy-র চিহ্ন।
+   - ধাপ ৩: তাহলে DP একটিও নয়, উত্তর **None of these**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Dijkstra greedy। এ কারণেই negative edge থাকলে এটি ভুল উত্তর দিতে পারে।
+   - (b) Kruskal greedy। আগে সব edge খরচ অনুযায়ী সাজায়, তারপর একটি একটি করে নেয়।
+   - (c) Prim greedy। একটি vertex থেকে শুরু করে tree বড় করে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Shortest path-এর মধ্যে DP হলো **Bellman–Ford** (এক vertex থেকে) আর **Floyd–Warshall** (সব জোড়া)।
+   - Greedy তালিকা: Dijkstra, Prim, Kruskal, Huffman coding, fractional knapsack, activity selection।
+   - DP তালিকা: Fibonacci, 0/1 knapsack, LCS, matrix chain multiplication, Bellman–Ford, Floyd–Warshall।
 
    </blockquote>
    </details>
@@ -3254,29 +4505,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) with the lowest frequency.** Huffman coding always takes the two nodes with the smallest frequencies and merges them into a new node.
+   **সঠিক উত্তর: (b) with the lowest frequency।** যারা সবচেয়ে কম আসে তাদের আগে জোড়া দিলে তারা tree-র নিচে চলে যায় এবং লম্বা code পায়, আর সেটাই আমরা চাই।
 
-   **Why it is right:** *Huffman coding* is a greedy method that gives short binary codes to frequent characters and long codes to rare ones. The steps are:
+   **আগে বেসিকটা বুঝি**
 
-   - Step 1: make a leaf node for every character with its frequency and put all nodes in a *min-heap* (a priority queue that always gives the smallest item first).
-   - Step 2: remove the two nodes with the **lowest** frequencies.
-   - Step 3: make a new internal node whose frequency is their sum, with the two nodes as children, and put it back in the heap.
-   - Step 4: repeat until one node (the root) is left. Label left edges 0 and right edges 1 to read each code.
+   - **Huffman coding** data ছোট করার পদ্ধতি। বেশি আসা অক্ষর পায় ছোট code, কম আসা অক্ষর পায় লম্বা code।
+   - **Frequency** মানে অক্ষরটি কতবার এসেছে।
+   - এর জন্য একটি **tree** বানানো হয়। প্রতিটি ঘর বা বিন্দু একটি **node**। উপর থেকে অক্ষর পর্যন্ত নামতে যত ধাপ, code তত bit লম্বা।
 
-   In the figure, frequencies 5, 9, 12, 13, 16, 45 merge as 5+9=14, 12+13=25, 14+16=30, 25+30=55, 45+55=100. Rare characters end up deep in the tree (long codes); the most frequent one, f (45), gets the 1-bit code 0.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   ![Huffman tree built from frequencies 5, 9, 12, 13, 16 and 45 with 0 and 1 edge labels](images/algorithm-huffman-tree-codes.png)
-   *Figure: Huffman tree and codes for six characters. Source: GeeksforGeeks.*
+   ছয়টি অক্ষর: a:5, b:9, c:12, d:13, e:16, f:45। প্রতিবার সবচেয়ে ছোট দুটি নিয়ে যোগ করি:
 
-   **Why the other options are wrong:**
-   - **(a) highest frequency:** merging frequent characters first would push them deep and give them long codes — the opposite of the goal.
-   - **(c) one highest and one lowest:** not the Huffman rule; it does not give minimum total code length.
-   - **(d) arbitrarily:** the choice is fixed by the greedy rule, not random.
+   | ধাপ | সবচেয়ে ছোট দুটি | নতুন node | এখন যা আছে |
+   |---|---|---|---|
+   | ১ | 5, 9 | 14 | 12, 13, 14, 16, 45 |
+   | ২ | 12, 13 | 25 | 14, 16, 25, 45 |
+   | ৩ | 14, 16 | 30 | 25, 30, 45 |
+   | ৪ | 25, 30 | 55 | 45, 55 |
+   | ৫ | 45, 55 | 100 | 100 (শেষ) |
 
-   **Remember for the exam:**
-   - Huffman coding is a **greedy** algorithm; it produces *prefix codes* (no code is a prefix of another).
-   - Time complexity: O(n log n) with a min-heap, for n characters.
-   - Used in lossless compression (ZIP/DEFLATE, JPEG, MP3 entropy stage).
+   ![Huffman tree: a:5 ও b:9 সবচেয়ে নিচে, f:45 সবচেয়ে উপরে](images/algorithm-huffman-tree-six-letters-0086.svg)
+   *সবচেয়ে কম আসা a আর b সবচেয়ে নিচে, code 4 bit। সবচেয়ে বেশি আসা f-এর code মাত্র 1 bit।*
+
+   যারা আগে জোড়া লাগে, তারা পরের প্রতিটি জোড়ায় আরও এক ধাপ নিচে নামে। তাই আগে জোড়া দিতে হয় **সবচেয়ে কম** frequency-র দুটিকে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) বেশি আসা অক্ষর আগে জুড়লে তারা নিচে নেমে লম্বা code পেত। তাতে file বড় হতো।
+   - (c) একটি বেশি ও একটি কম নিলে বেশি আসাটিও নিচে নেমে যেত।
+   - (d) ইচ্ছামতো নিলে সবচেয়ে ছোট মোট দৈর্ঘ্য নিশ্চিত হয় না। (দুটির frequency সমান হলে যেকোনোটি নেওয়া যায়।)
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - n টি অক্ষরে জোড়া দিতে হয় n − 1 বার। এখানে 6 অক্ষরে 5 বার।
+   - সবচেয়ে ছোট দুটি দ্রুত পেতে **min-heap** (priority queue) লাগে। মোট সময় O(n log n)।
+   - কৌশল **greedy**, ফল **prefix code**, compression **lossless**।
 
    </blockquote>
    </details>
@@ -3293,28 +4557,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Independent SP.** Dynamic programming is useful only when subproblems overlap; when subproblems are independent, there is nothing to reuse and divide and conquer is the right tool.
+   **সঠিক উত্তর: (c) Independent SP।** ছোট সমস্যাগুলো একে অন্যের থেকে আলাদা হলে জমানো উত্তর আর কাজে লাগে না, তাই dynamic programming-এর লাভ থাকে না।
 
-   **Why it is right:** *Dynamic programming (DP)* saves the answer of each *subproblem* (SP) and reuses it. A problem is suited to DP when:
+   **আগে বেসিকটা বুঝি**
 
-   - **Overlapping subproblems:** the same subproblem appears many times (e.g. `fib(3)` inside `fib(5)` appears twice).
-   - **Optimal substructure:** the best answer to the whole problem is built from best answers to subproblems (e.g. a shortest path is made of shortest sub-paths).
-   - **Repeated computation of SP:** this is just another way of saying the subproblems overlap; it is exactly the waste DP removes by storing results.
+   - **SP** = **subproblem**, মানে বড় সমস্যা ভেঙে পাওয়া ছোট সমস্যা।
+   - **Dynamic programming (DP)** প্রতিটি SP-র উত্তর লিখে রাখে, পরে আবার লাগলে সেখান থেকে নেয়।
+   - **Overlapping SP** মানে একই SP বারবার আসে।
+   - **Optimal substructure** মানে বড় সমস্যার সেরা উত্তর ছোটগুলোর সেরা উত্তর দিয়ে গড়া যায়।
+   - **Independent SP** মানে প্রতিটি SP আলাদা, একটির মধ্যে অন্যটি আসে না।
 
-   *Independent* subproblems share nothing, so each is solved only once anyway. Storing the answers gives no saving. Merge sort is the classic example: its two halves are independent, so it uses divide and conquer, not DP.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong:**
-   - **(a) Overlapping SP:** a core DP property.
-   - **(b) Optimal substructure:** the second core DP property.
-   - **(d) Repeated computation of SP:** this is what makes DP worthwhile; DP avoids it by storing results.
+   প্রশ্নে "**not** a characteristic", অর্থাৎ কোনটি DP-র বৈশিষ্ট্য **নয়**। দুটি উদাহরণ তুলনা করি:
 
-   **Remember for the exam:**
+   | | Fibonacci F(5) | Merge sort |
+   |---|---|---|
+   | ছোট সমস্যা | F(4), F(3) ... | বাম অর্ধেক, ডান অর্ধেক |
+   | একই SP আবার আসে? | হ্যাঁ, F(3) দুবার লাগে | না, দুই অর্ধেকে আলাদা data |
+   | উত্তর জমিয়ে লাভ? | আছে | নেই |
+   | মানানসই কৌশল | Dynamic programming | Divide and conquer |
 
-   | | Divide and conquer | Dynamic programming | Greedy |
-   |---|---|---|---|
-   | Subproblems | Independent | Overlapping | One choice per step |
-   | Stores results? | No | Yes (memo/table) | No |
-   | Example | Merge sort | Fibonacci, LCS, 0/1 knapsack | Huffman, Prim |
+   Merge sort-এর SP গুলো independent, আর সেখানে DP লাগে না। তাই **independent SP** DP-র নয়, divide and conquer-এর বৈশিষ্ট্য।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Overlapping SP হলো DP-র প্রথম মূল শর্ত।
+   - (b) Optimal substructure হলো দ্বিতীয় মূল শর্ত।
+   - (d) Repeated computation মানে একই হিসাব বারবার হওয়া। এটি overlapping SP-রই ফল, আর এই অপচয় বাঁচাতেই DP।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - DP = overlapping subproblems + optimal substructure।
+   - Greedy = greedy choice property + optimal substructure।
+   - Divide and conquer = independent subproblems।
+   - "not" শব্দটি প্রশ্নে থাকলে আগে গোল দাগ দিন। তা না হলে (a) দেখেই ভুল হয়ে যায়।
 
    </blockquote>
    </details>
@@ -3330,24 +4607,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) problems have optimal substructure and greedy choice property.** A greedy algorithm is guaranteed to be optimal only when both of these properties hold.
+   **সঠিক উত্তর: (b) problems have optimal substructure and greedy choice property।** এই দুটি গুণ থাকলেই বারবার "এখনকার সেরাটি" নিয়েও শেষে সত্যিকারের সেরা উত্তরে পৌঁছানো যায়।
 
-   **Why it is right:** A *greedy* algorithm picks the choice that looks best right now and never goes back. That is safe only if:
+   **আগে বেসিকটা বুঝি**
 
-   - **Greedy choice property:** a globally optimal solution can always be reached by making the locally best choice first. In other words, the greedy first step is part of some best solution.
-   - **Optimal substructure:** after making that choice, the rest of the problem is a smaller problem of the same kind, and its best solution combined with the choice gives the best overall solution.
+   **Greedy method** প্রতি ধাপে তখন যেটি সবচেয়ে ভালো মনে হয় সেটি নেয়, আর পেছনে ফেরে না। এটি দ্রুত, কিন্তু সব সমস্যায় সেরা উত্তর দেয় না। দেয় শুধু দুটি গুণ থাকলে:
 
-   Examples where both hold: activity selection, fractional knapsack, Huffman coding, Prim's and Kruskal's MST. Where the greedy choice property fails (0/1 knapsack, coin change with coins {1, 3, 4}), greedy can give a wrong answer.
+   - **Greedy choice property:** এখনকার সেরাটি নিলেও ক্ষতি নেই, কারণ অন্তত একটি সেরা সমাধানে সেটি থাকে।
+   - **Optimal substructure:** একটি নেওয়ার পর বাকি অংশ একই রকম ছোট সমস্যা, আর তার সেরা উত্তর জুড়লে পুরোটার সেরা উত্তর হয়।
 
-   **Why the other options are wrong:**
-   - **(a) Overlapping subproblems exist:** this is the signal for *dynamic programming*, not a guarantee for greedy.
-   - **(c) Divide and conquer can be applied:** a different technique with independent subproblems; it says nothing about greedy correctness.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
-   - Greedy = optimal substructure **+** greedy choice property.
-   - DP = optimal substructure **+** overlapping subproblems.
-   - Fractional knapsack → greedy works; 0/1 knapsack → greedy fails, use DP.
-   - Greedy is usually faster than DP, but correct only for specific problems.
+   একই "10 kg ব্যাগ" দিয়ে দুই অবস্থা দেখি। জিনিস: A (6 kg, 60 টাকা), B (5 kg, 45 টাকা), C (5 kg, 45 টাকা)। প্রতি kg দাম A-তে 10, B ও C-তে 9।
+
+   - ধাপ ১ (কেটে নেওয়া যায়, **fractional** knapsack): আগে A পুরোটা, তারপর B থেকে 4 kg। দাম 60 + 36 = 96। এর বেশি সম্ভব নয়। Greedy সফল।
+   - ধাপ ২ (কাটা যায় না, **0/1** knapsack): Greedy নেয় A, বাকি 4 kg-তে কিছুই ঢোকে না। দাম 60। অথচ B + C নিলে 90! Greedy ব্যর্থ।
+   - ধাপ ৩: দ্বিতীয় ক্ষেত্রে "দামি জিনিস আগে নিলে ক্ষতি নেই" কথাটি আর খাটেনি। মানে **greedy choice property** নেই।
+
+   তাই নিশ্চয়তার জন্য দুটি গুণই চাই।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Overlapping sub problems (একই ছোট সমস্যা বারবার আসা) হলো **dynamic programming** ব্যবহারের লক্ষণ, greedy-র নিশ্চয়তা নয়।
+   - (c) Divide and conquer আলাদা কৌশল: ভাগ করো, আলাদা সমাধান করো, জোড়া দাও। এটি চললেই greedy ঠিক হবে, এমন নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Greedy সেরা উত্তর দেয়: fractional knapsack, activity selection, Huffman coding, Prim, Kruskal, Dijkstra (negative edge না থাকলে)।
+   - Greedy ব্যর্থ হতে পারে: 0/1 knapsack, {1, 3, 4} coin দিয়ে 6 বানানো।
+   - Optimal substructure greedy ও DP **দুটিতেই** লাগে। পার্থক্য দ্বিতীয় শর্তে।
 
    </blockquote>
    </details>
@@ -3366,30 +4654,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Merge sort.** Merge sort keeps halving the array and then merges the halves, so its average (and worst) time is $O(n \log n)$.
+   **সঠিক উত্তর: (c) Merge sort।** Merge sort array-কে বারবার অর্ধেক করে, তারপর সাজিয়ে জোড়া দেয়, আর এতে কাজ লাগে O(n log n)।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   Merge sort splits the array into two halves again and again until each part has one element. That takes about $\log_2 n$ levels. At every level, merging all the parts together touches each of the n elements once, so each level costs $O(n)$. Total work = $n \times \log n$, that is $O(n \log n)$. Its recurrence is $T(n) = 2T(n/2) + n$. The split is always even, so best, average and worst cases are all $O(n \log n)$.
+   - **Sorting** মানে মানগুলো সাজানো, যেমন ছোট থেকে বড়।
+   - **n** হলো মোট element। **log n** মানে n-কে কতবার অর্ধেক করলে 1 হয়। যেমন 8 → 4 → 2 → 1, তাই log₂8 = 3।
+   - **O(n log n)** মানে মোট কাজ মোটামুটি n × log n।
+   - **Average** মানে সাধারণ, গড়পড়তা data-তে।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **(a) Bubble sort** – compares neighbours in up to n passes, so average $O(n^2)$.
-   - **(b) Selection sort** – always scans the rest of the array to find the minimum, so $O(n^2)$ in every case.
-   - **(d) Linear search** – a searching method, not a sorting one; it takes $O(n)$.
+   8টি element-এ merge sort-এর জোড়া দেওয়ার অংশ দেখি:
 
-   **Remember for the exam**
+   | Level | কী জোড়া লাগে | এই level-এ কাজ |
+   |---|---|---|
+   | ১ | 1টি + 1টি = 2টির দল (চার জোড়া) | 8 |
+   | ২ | 2টি + 2টি = 4টির দল (দুই জোড়া) | 8 |
+   | ৩ | 4টি + 4টি = 8টি | 8 |
 
-   | Algorithm | Best | Average | Worst | Extra space | Stable? |
-   |---|---|---|---|---|---|
-   | Bubble sort | $O(n)$ | $O(n^2)$ | $O(n^2)$ | $O(1)$ | yes |
-   | Selection sort | $O(n^2)$ | $O(n^2)$ | $O(n^2)$ | $O(1)$ | no |
-   | Insertion sort | $O(n)$ | $O(n^2)$ | $O(n^2)$ | $O(1)$ | yes |
-   | Merge sort | $O(n \log n)$ | $O(n \log n)$ | $O(n \log n)$ | $O(n)$ | yes |
-   | Quick sort | $O(n \log n)$ | $O(n \log n)$ | $O(n^2)$ | $O(\log n)$ | no |
-   | Heap sort | $O(n \log n)$ | $O(n \log n)$ | $O(n \log n)$ | $O(1)$ | no |
+   - ধাপ ১: প্রতি level-এ সব 8টি element একবার করে নাড়াচাড়া হয়।
+   - ধাপ ২: Level আছে 3টি, কারণ log₂8 = 3।
+   - ধাপ ৩: মোট কাজ 8 × 3 = 24। তাই n টিতে n × log n, অর্থাৎ **O(n log n)**।
 
-   - No comparison-based sort can beat $O(n \log n)$ in the worst case.
+   ভাগ সব সময় ঠিক মাঝখানে হয়, data যেমনই হোক। তাই best, average, worst তিনটিই O(n log n)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Bubble sort পাশাপাশি দুটি মিলিয়ে অদলবদল করে, বারবার পুরো array ঘোরে। গড়ে O(n²)।
+   - (b) Selection sort প্রতিবার বাকি অংশ থেকে সবচেয়ে ছোটটি খোঁজে। সব অবস্থায় O(n²)।
+   - (d) Linear search sorting-ই নয়, এটি খোঁজার algorithm, O(n)।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Sort | Best | Average | Worst |
+   |---|---|---|---|
+   | Bubble (আগেভাগে থামার ব্যবস্থাসহ), Insertion | O(n) | O(n²) | O(n²) |
+   | Selection | O(n²) | O(n²) | O(n²) |
+   | Merge, Heap | O(n log n) | O(n log n) | O(n log n) |
+   | Quick | O(n log n) | O(n log n) | O(n²) |
+
+   - Merge sort **stable** (সমান মানের আগের ক্রম ঠিক রাখে), তবে O(n) বাড়তি memory লাগে।
 
    </blockquote>
    </details>
@@ -3406,37 +4711,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) O(log n).** Binary search cuts the search range in half at every step, so it needs only about $\log_2 n$ steps.
+   **সঠিক উত্তর: (গ) O(log n)।** প্রতি ধাপে অর্ধেক element বাদ যায়, তাই n অনেক বড় হলেও ধাপ লাগে হাতেগোনা।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   *Binary search* works on a **sorted** array. It looks at the middle element:
+   - **Time complexity** বলে, data বাড়লে সময় কী হারে বাড়ে।
+   - **Binary search** সাজানো array-তে মাঝের মান দেখে। মিলে গেলে শেষ। Target ছোট হলে বাম অর্ধেক, বড় হলে ডান অর্ধেক।
+   - অপশনের `O(\log n)` আসলে O(log n)। `\log` গণিত লেখার code, ছাপায় থেকে গেছে।
 
-   - if it equals the key, the search ends;
-   - if the key is smaller, it searches only the left half;
-   - if the key is larger, it searches only the right half.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   After each step the range shrinks: n → n/2 → n/4 → … → 1. The number of halvings needed is $\log_2 n$. For 1,024 elements that is only 10 comparisons; for about one million elements, only 20. Its recurrence is $T(n) = T(n/2) + 1$, which solves to $O(\log n)$.
+   1,024টি element-এ প্রতি তুলনার পর সর্বোচ্চ কত বাকি থাকে, মোটামুটি হিসাবে:
 
-   **Why the other options are wrong**
+   1024 → 512 → 256 → 128 → 64 → 32 → 16 → 8 → 4 → 2 → 1
 
-   - **(ক) O(n)** – this is linear search, which may check every element.
-   - **(খ) O(n^2)** – this is the time of simple sorts like bubble sort, not of a search.
-   - **(ঘ) O(1)** – only the **best case** of binary search (key found at the first middle). Average and worst cases are $O(\log n)$.
+   - ধাপ ১: তীর গুনুন, 10টি। মানে 10 বার অর্ধেক করতেই 1-এ নামল।
+   - ধাপ ২: 2¹⁰ = 1024, তাই log₂1024 = 10। দুটি সংখ্যা একই।
+   - ধাপ ৩: Data 1,024 গুণ বেড়ে 10 লাখের ঘরে গেলেও অর্ধেক করা লাগে মাত্র 20 বার। এই ধীর বৃদ্ধিই **O(log n)**।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Case / item | Binary search | Linear search |
+   - (ক) O(n) হলো linear search। সেখানে 1,024টির জন্য সর্বোচ্চ 1,024 তুলনা লাগে।
+   - (খ) O(n^2) মানে O(n²), bubble sort-এর মতো সাধারণ sorting-এর সময়।
+   - (ঘ) O(1) শুধু best case, যখন মাঝের প্রথম মানটিই target। সাধারণভাবে complexity বললে worst case ধরা হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | | Binary search | Linear search |
    |---|---|---|
-   | Best case | $O(1)$ | $O(1)$ |
-   | Average case | $O(\log n)$ | $O(n)$ |
-   | Worst case | $O(\log n)$ | $O(n)$ |
-   | Needs sorted data? | yes | no |
-   | Extra space | $O(1)$ iterative, $O(\log n)$ recursive | $O(1)$ |
+   | Best | O(1) | O(1) |
+   | Average | O(log n) | O(n) |
+   | Worst | O(log n) | O(n) |
+   | Sorted লাগে? | হ্যাঁ | না |
 
-   - Binary search follows the divide (decrease) and conquer idea.
-   - Searching in a balanced BST is also $O(\log n)$; in a skewed BST it becomes $O(n)$.
-   - Middle index: `mid = low + (high - low) / 2` avoids integer overflow.
+   - Recurrence: T(n) = T(n/2) + 1। "একবার দেখি, তারপর অর্ধেকে একই কাজ।"
+   - বাড়তি memory: loop দিয়ে O(1), recursion দিয়ে O(log n)।
 
    </blockquote>
    </details>
@@ -3453,33 +4762,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Decision tree.** The decision tree model is used to prove that any comparison-based sort needs at least $\Omega(n \log n)$ comparisons in the worst case.
+   **সঠিক উত্তর: (c) Decision tree।** Sorting-এর প্রতিটি তুলনাকে tree-র একটি প্রশ্ন হিসেবে আঁকলে বোঝা যায়, এর চেয়ে কম তুলনায় সাজানো কেন অসম্ভব।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   A *lower bound* is the minimum work that **every** possible algorithm must do. To find it for sorting, we draw the sort as a **decision tree**:
+   - **Lower bound** মানে ন্যূনতম সীমা: যত চালাক algorithm-ই হোক, এর কম কাজে পারবে না।
+   - **Comparison sort** মানে যে sorting শুধু "a কি b-এর চেয়ে ছোট?" এমন প্রশ্ন করে সাজায়, যেমন merge sort, quick sort।
+   - **Decision tree** হলো হ্যাঁ/না প্রশ্নের tree। উপর থেকে শুরু, উত্তর অনুযায়ী বামে বা ডানে নামা। একদম শেষের ঘরকে **leaf** বলে, সেখানে থাকে চূড়ান্ত ফল।
 
-   - each internal node is one comparison, such as "is x < y?";
-   - each branch is the yes/no result;
-   - each leaf is one final sorted order.
+   ![a, b, c সাজানোর decision tree: উপরে a < b প্রশ্ন, নিচে 6টি সবুজ leaf-এ 6 রকম ক্রম](images/algorithm-decision-tree-three-items-0091.svg)
+   *নীল ঘর = একটি তুলনা, সবুজ ঘর = একটি সাজানো ফল।*
 
-   n distinct items can be arranged in $n!$ ways, and the sort must be able to output any of them, so the tree needs at least $n!$ leaves. A binary tree of height h has at most $2^h$ leaves. So $2^h \ge n!$, which gives $h \ge \log_2(n!)$. Using Stirling's approximation, $\log_2(n!) \approx n \log_2 n$. The height is the worst-case number of comparisons, so the worst case is $\Omega(n \log n)$.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   ![Decision tree in which every internal node is a comparison x < y with two branches](images/algorithm-sorting-lower-bound-decision-tree.png)
-   *Figure: Each node of the decision tree is one comparison; each root-to-leaf path is one run of the sort. Source: GeeksforGeeks.*
+   - ধাপ ১: 3টি মান সাজানোর ক্রম হতে পারে 3! = 3 × 2 × 1 = 6 রকম। তাই leaf লাগবে অন্তত 6টি।
+   - ধাপ ২: প্রতি প্রশ্নে মাত্র দুটি পথ। 2 প্রশ্নে সর্বোচ্চ 2² = 4টি leaf, 3 প্রশ্নে 2³ = 8টি। 6টির জন্য 2 প্রশ্ন যথেষ্ট নয়, **অন্তত 3টি** চাই।
+   - ধাপ ৩: n টি মানে leaf লাগে n! টি। Tree-র উচ্চতা h হলে 2ʰ ≥ n!, অর্থাৎ h ≥ log₂(n!)।
+   - ধাপ ৪: log₂(n!) বাড়ে n log n হারে। তাই worst case-এ যেকোনো comparison sort-এর অন্তত **Ω(n log n)** তুলনা লাগে। Ω চিহ্নটি "অন্তত" বোঝায়।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(a) Recursion tree** – used to *solve recurrences* (find the running time of one algorithm), not to bound all algorithms.
-   - **(b) Master theorem** – a formula for recurrences of the form $T(n) = aT(n/b) + f(n)$; again for one algorithm.
-   - **(d) Dynamic programming** – a design technique for building algorithms, not a proof method.
+   - (a) Recursion tree দিয়ে **একটি** recursive algorithm-এর সময় হিসাব করা হয়। সব sorting-এর সীমা প্রমাণ হয় না।
+   - (b) Master theorem হলো T(n) = aT(n/b) + f(n) ধরনের সূত্র দ্রুত সমাধানের নিয়ম।
+   - (d) Dynamic programming algorithm বানানোর কৌশল, প্রমাণের পদ্ধতি নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Lower bound of comparison sorting = $\Omega(n \log n)$, so Merge sort and Heap sort are *asymptotically optimal*.
-   - Non-comparison sorts escape this bound: Counting sort $O(n + k)$, Radix sort $O(d(n + k))$, Bucket sort $O(n)$ average.
-   - To sort 3 elements: $3! = 6$ leaves, so at least $\lceil \log_2 6 \rceil = 3$ comparisons are needed in the worst case.
-   - Recursion tree, substitution and the Master theorem are the three ways to solve recurrences.
+   - Comparison sort-এর lower bound: Ω(n log n)। Merge sort আর heap sort এই সীমা ছোঁয়।
+   - Counting sort O(n + k) আর radix sort O(d(n + k)) এই সীমার বাইরে, কারণ এরা দুটি মানের তুলনা করে সাজায় না।
+   - n টি মানের decision tree-তে leaf অন্তত n! টি।
 
    </blockquote>
    </details>
@@ -3496,37 +4807,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) O(log(n)).** Among the readable options, $O(\log n)$ grows the slowest, so that algorithm finishes fastest for large n.
+   **সঠিক উত্তর: (a) O(log(n))।** পড়া যায় এমন অপশনগুলোর মধ্যে log n সবচেয়ে ধীরে বাড়ে, তাই এই algorithm-ই সবচেয়ে কম ধাপে শেষ হয়।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   Big-O notation tells how the running time grows as the input size n grows. A function that grows more slowly means fewer steps, so a faster algorithm for big inputs. Compare the options for n = 1,024:
+   - **Big-O**, যেমন O(n), বলে data (n) বাড়লে কাজের ধাপ কী হারে বাড়ে।
+   - এখানে একটি উল্টো কথা মাথায় রাখুন: ধাপ যত **ধীরে বাড়ে**, algorithm তত **দ্রুত**।
+   - **log(n)** মানে n-কে কতবার অর্ধেক করলে 1 হয়।
 
-   | Big-O | Steps for n = 1,024 |
-   |---|---|
-   | $O(\log n)$ | 10 |
-   | $O(n)$ | 1,024 |
-   | $O(n \log n)$ | 10,240 |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   $O(\log n)$ is the clear winner. Note: option (d) is printed as "O()", which is incomplete. If the paper meant $O(1)$ (constant time), then (d) would be even faster, because constant time does not grow at all. With the options as printed, (a) is the answer.
+   n = 1,024 বসিয়ে দেখি:
 
-   ![Graph comparing the growth of 1, log n, square root of n, n, n log n, n squared, 2 to the n, and n factorial](images/algorithm-big-o-growth-rates-comparison.png)
-   *Figure: Growth of common complexity functions; lower curves are faster. Source: Wikimedia Commons.*
+   | অপশন | হিসাব | মোটামুটি ধাপ |
+   |---|---|---|
+   | O(log(n)) | log₂1024 | 10 |
+   | O(n) | 1024 | 1,024 |
+   | O(n * log(n)) | 1024 × 10 | 10,240 |
 
-   **Why the other options are wrong**
+   - ধাপ ১: সবচেয়ে কম ধাপ 10, তাই O(log(n)) সবচেয়ে দ্রুত।
+   - ধাপ ২: অপশন (d) ছাপা হয়েছে `O()`, ভেতরে কিছু নেই। এটি অসম্পূর্ণ, তাই বাদ।
 
-   - **(b) O(n)** – grows in a straight line with n; slower than $\log n$.
-   - **(c) O(n log n)** – grows faster than n, so it is slower still.
-   - **(d) O()** – not a valid complexity as printed.
+   সাবধান: আসল প্রশ্নপত্রে (d) যদি **O(1)** হয়ে থাকে, তবে সেটিই সবচেয়ে দ্রুত হতো। কারণ O(1)-এ n যতই বাড়ুক, সময় একই থাকে। ছাপা অবস্থায় (a)-ই ঠিক।
 
-   **Remember for the exam** – order from fastest to slowest:
+   **বাকি অপশনগুলো কেন ভুল**
 
-   $$O(1) < O(\log n) < O(\sqrt{n}) < O(n) < O(n \log n) < O(n^2) < O(n^3) < O(2^n) < O(n!) < O(n^n)$$
+   - (b) O(n)-এ data দ্বিগুণ হলে কাজও দ্বিগুণ। যেমন linear search।
+   - (c) O(n * log(n)) এমনকি O(n)-এর চেয়েও বেশি। যেমন merge sort।
+   - (d) O()-এর ভেতরে কোনো রাশি নেই, তাই এর মানে করা যায় না।
 
-   - $O(1)$: array access by index, stack push/pop.
-   - $O(\log n)$: binary search, balanced BST search.
-   - $O(n)$: linear search; $O(n \log n)$: merge sort, heap sort.
-   - $O(n^2)$: bubble, selection, insertion sort; $O(2^n)$: naive recursive Fibonacci.
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   দ্রুত থেকে ধীর, এই ক্রমটি মুখস্থ রাখুন:
+
+   $$O(1) < O(\log n) < O(\sqrt{n}) < O(n) < O(n \log n) < O(n^2) < O(n^3) < O(2^n) < O(n!)$$
+
+   - O(1): array-তে index ধরে পড়া। O(log n): binary search।
+   - O(n): linear search। O(n log n): merge sort, heap sort।
+   - O(n²): bubble sort। O(2ⁿ): সরল recursion-এ Fibonacci।
 
    </blockquote>
    </details>
@@ -3543,34 +4861,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) O(n²)** (as per the exam key). The question's wording is non-standard: sorting is actually a **P** problem, and simple sorting algorithms take polynomial time $O(n^2)$.
+   **সঠিক উত্তর: (c) O(n²)।** প্রশ্নের ভাষা ত্রুটিপূর্ণ, তবে bubble sort-এর মতো সাধারণ sorting-এর সময় O(n²), আর অপশনের মধ্যে সেটিই মানানসই।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   Complexity classes group problems by how hard they are:
+   - **Polynomial time** মানে সময় n, n², n³ এমন কোনো ঘাতের মধ্যে থাকে। এগুলোকে "সামলানো যায়" ধরা হয়।
+   - **P class:** যে সমস্যা polynomial time-এ **সমাধান** করা যায়।
+   - **NP class:** যে সমস্যার উত্তর হাতে পেলে তা ঠিক কি না, polynomial time-এ **যাচাই** করা যায়।
+   - যা দ্রুত সমাধান করা যায়, তা দ্রুত যাচাইও করা যায়। তাই P-এর সব সমস্যা NP-এর ভেতরেও পড়ে।
 
-   - **P** – problems that can be **solved** in polynomial time, such as $O(n)$, $O(n^2)$ or $O(n^3)$.
-   - **NP** – problems whose answer can be **checked** in polynomial time. Every P problem is also in NP (P ⊆ NP).
+   NP মানে "Not Polynomial" নয়, এটি একটি প্রচলিত ভুল। পুরো নাম **Nondeterministic Polynomial**।
 
-   Sorting is solved in polynomial time, so it is in P, and therefore also in NP. There is no special "NP-class sorting algorithm". The examiner most likely wanted the typical polynomial time of a basic sort (bubble, selection, insertion), which is $O(n^2)$. Among the options, $O(n^2)$ is the only time that a general sorting algorithm can actually have.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong**
+   - ধাপ ১: Merge sort O(n log n), bubble sort O(n²)। দুটিই polynomial-এর মধ্যে, তাই sorting আসলে **P**-এর সমস্যা।
+   - ধাপ ২: "NP-class sorting algorithm" নামে আলাদা কোনো দল নেই। প্রশ্নকর্তা সম্ভবত সাধারণ sorting-এর polynomial সময় বোঝাতে চেয়েছেন।
+   - ধাপ ৩: Bubble, selection ও insertion sort-এ মোটামুটি loop-এর ভেতরে loop থাকে, দুটিই প্রায় n বার। তাই n × n = n²।
 
-   - **(a) O(1)** – a sort must at least look at every element, so it cannot be constant time.
-   - **(b) O(log n)** – less than n; you cannot even read all n items in that time.
-   - **(d) O(n)** – possible only for special non-comparison sorts (e.g. counting sort on a small range), not for sorting in general. Comparison sorts need at least $\Omega(n \log n)$.
+   এ কারণে দেওয়া উত্তর **O(n²)**। তবে মনে রাখবেন, এটি অনুমাননির্ভর; প্রশ্নটি তত্ত্বগতভাবে ঠিকভাবে লেখা নয়।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Class | Meaning | Examples |
+   - (a) O(1) অসম্ভব। সাজাতে হলে অন্তত প্রতিটি মান একবার দেখতে হয়।
+   - (b) O(log n) n-এর চেয়েও কম। এত কম সময়ে সব মান পড়াই যায় না।
+   - (d) O(n) পারে শুধু বিশেষ কিছু sort, যেমন ছোট পরিসরের সংখ্যায় counting sort, অথবা আগে থেকে সাজানো data-য় insertion sort।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Class | মানে | উদাহরণ |
    |---|---|---|
-   | P | solved in polynomial time | sorting, searching, shortest path, MST |
-   | NP | answer verified in polynomial time | SAT, Sudoku, subset sum |
-   | NP-Complete | in NP and NP-Hard | 3-SAT, vertex cover, Hamiltonian cycle |
-   | NP-Hard | at least as hard as every NP problem | optimisation TSP, Halting problem |
+   | P | দ্রুত সমাধান হয় | sorting, searching, MST |
+   | NP | উত্তর দ্রুত যাচাই হয় | Sudoku, subset sum |
+   | NP-Complete | NP-এর সবচেয়ে কঠিন দল | SAT, 3-SAT, vertex cover |
 
-   - Bubble / selection / insertion sort: $O(n^2)$; merge / heap sort: $O(n \log n)$.
-   - P ⊆ NP; whether P = NP is still an open question.
+   - P ⊆ NP নিশ্চিত। P = NP কি না, আজও অজানা।
+   - তুলনা করে সাজানো algorithm worst case-এ O(n log n)-এর চেয়ে ভালো হতে পারে না।
 
    </blockquote>
    </details>
@@ -3587,39 +4912,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) Average case.** Θ (Theta) gives a *tight bound* – the running time is bounded from above and below by the same function – and exam keys (and GeeksforGeeks) link it to average-case analysis.
+   **সঠিক উত্তর: (c) Average case।** পরীক্ষার প্রচলিত মিল হলো: O worst case, Ω best case, আর Θ average case।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   There are three main asymptotic notations. They describe how the running time grows as input size n grows:
+   **Asymptotic notation** দিয়ে বলা হয়, n (input-এর size) অনেক বড় হলে algorithm-এর সময় কী হারে বাড়ে। তিনটি চিহ্নের তিন রকম কাজ:
 
-   - **Big-O (O)** – an *upper bound*: the time grows **no faster** than f(n). Linked to the **worst case**.
-   - **Omega (Ω)** – a *lower bound*: the time grows **at least** as fast as f(n). Linked to the **best case**.
-   - **Theta (Θ)** – a *tight bound*: the time grows **exactly** like f(n), up to constant factors. Formally, $c_1 \cdot g(n) \le f(n) \le c_2 \cdot g(n)$ for large n. Linked to the **average case**.
+   - **O** (Big-O): উপরের সীমা। "সময় এর চেয়ে বেশি হারে বাড়বে না।"
+   - **Ω** (Omega): নিচের সীমা। "সময় অন্তত এই হারে বাড়বে।"
+   - **Θ** (Theta): দুই দিকের সীমা একসঙ্গে। "সময় ঠিক এই হারেই বাড়বে।" একে বলে **tight bound**।
 
-   Strictly speaking, Θ is about how tight the bound is, not about which case is used – you can give a Θ bound for the worst case too (e.g. insertion sort is $\Theta(n^2)$ in the worst case). But in exam MCQs the standard match is O → worst, Ω → best, Θ → average.
+   ![f(n) রেখাটি কিছুদূর পর থেকে উপরের c2·g(n) আর নিচের c1·g(n)-এর মাঝখানে থাকে](images/algorithm-theta-between-two-curves-0094.svg)
+   *ডান দিকে দেখুন: নীল f(n) লাল আর সবুজ রেখার মাঝে আটকে আছে। এটাই Θ(g(n))।*
 
-   ![Graph of Theta notation: f(n) stays between c1 times g(n) below and c2 times g(n) above after n0](images/algorithm-theta-notation-tight-bound.png)
-   *Figure: Θ notation – f(n) is squeezed between two multiples of g(n). Source: GeeksforGeeks.*
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong**
+   - ধাপ ১: O উপরের সীমা, তাই "সবচেয়ে খারাপ হলে কত" অর্থাৎ worst case-এর সঙ্গে মেলানো হয়।
+   - ধাপ ২: Ω নিচের সীমা, তাই best case-এর সঙ্গে।
+   - ধাপ ৩: Θ এই দুইয়ের মাঝখানে, তাই অনেক বই ও GeeksforGeeks একে **average case**-এর সঙ্গে মেলায়। প্রশ্নের উত্তরও তা-ই।
 
-   - **a) Best case** – usually described with Ω (lower bound).
-   - **b) Base case** – this is the stopping condition of a recursive function, not an asymptotic notation idea.
-   - **d) Worst case** – usually described with Big-O (upper bound).
+   কড়া সংজ্ঞায় কিন্তু Θ কোনো case বোঝায় না, বোঝায় সীমাটি দুই দিক থেকেই আঁটসাঁট। যেমন insertion sort-এর worst case-কেও Θ(n²) লেখা একদম ঠিক। MCQ-তে উপরের প্রচলিত মিলটিই ধরুন।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Notation | Bound | Usual case | Analogy |
+   - (a) Best case মেলানো হয় Ω-এর সঙ্গে।
+   - (b) Base case হলো recursion থামার শর্ত, যেমন `if (n == 0) return 1;`। Asymptotic notation-এর বিষয় নয়।
+   - (d) Worst case মেলানো হয় Big-O-এর সঙ্গে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | চিহ্ন | সীমা | প্রচলিত মিল | তুলনা |
    |---|---|---|---|
-   | O | upper | worst | ≤ |
-   | Ω | lower | best | ≥ |
-   | Θ | tight (both) | average | = |
-   | o (little-o) | strict upper | – | < |
-   | ω (little-omega) | strict lower | – | > |
+   | O | উপরের (upper) | worst | ≤ |
+   | Ω | নিচের (lower) | best | ≥ |
+   | Θ | দুই দিকের (tight) | average | = |
 
-   - If $f(n) = O(g(n))$ and $f(n) = \Omega(g(n))$, then $f(n) = \Theta(g(n))$.
-   - Merge sort is $\Theta(n \log n)$ in every case.
+   - একই g(n) দিয়ে O আর Ω দুটিই সত্যি হলে Θ-ও সত্যি।
+   - সংজ্ঞা: বড় n-এর জন্য c₁·g(n) ≤ f(n) ≤ c₂·g(n)।
 
    </blockquote>
    </details>
@@ -3636,34 +4965,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) O(n log n).** Huffman coding builds its tree with a min-heap: it does about n heap operations, and each one costs $O(\log n)$, so the total is $O(n \log n)$ (n = number of unique characters).
+   **সঠিক উত্তর: (B) O(n log n)।** প্রায় n বার জোড়া দিতে হয়, আর প্রতিবার সবচেয়ে ছোট দুটি খুঁজে নিতে লাগে log n।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   *Huffman coding* is a **greedy** algorithm for lossless data compression. It gives short binary codes to frequent characters and long codes to rare ones. The steps:
+   - **Huffman coding** data ছোট করে: বেশি আসা অক্ষরকে ছোট code, কম আসা অক্ষরকে লম্বা code দেয়।
+   - এখানে **n** মানে আলাদা অক্ষর কত রকম, লেখাটি কত বড় তা নয়।
+   - **Min-heap** এমন একটি tree, যার মাথায় সব সময় সবচেয়ে ছোট মান থাকে। সেখান থেকে একটি বের করতে বা নতুন একটি ঢোকাতে O(log n) সময় লাগে।
 
-   - Step 1: Make a leaf node for every character with its frequency and put all of them in a **min-heap** (a tree that always keeps the smallest value at the top). Building the heap: $O(n)$.
-   - Step 2: Remove the two nodes with the smallest frequencies (two *extract-min* operations, $O(\log n)$ each).
-   - Step 3: Join them under a new node whose frequency is their sum, and insert it back ($O(\log n)$).
-   - Step 4: Repeat until one node (the root) is left. This takes $n - 1$ rounds.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Total: $(n - 1) \times O(\log n) = O(n \log n)$. Reading the codes: left edge = 0, right edge = 1.
+   Huffman বারবার একই কাজ করে: সবচেয়ে কম frequency-র (কতবার এসেছে) দুটি নাও, যোগ করো, যোগফল ফেরত রাখো। 6টি অক্ষর 5, 9, 12, 13, 16, 45 হলে:
 
-   ![Huffman tree for characters a to f with frequencies 5, 9, 12, 13, 16 and 45; left edges are 0 and right edges are 1](images/algorithm-huffman-tree-codes.png)
-   *Figure: A Huffman tree – the most frequent character f gets the shortest code 0. Source: GeeksforGeeks.*
+   5+9=14, 12+13=25, 14+16=30, 25+30=55, 45+55=100
 
-   **Why the other options are wrong**
+   - ধাপ ১: 6টি অক্ষরে জোড়া লাগল 5 বার। তাই n টিতে **n − 1** বার।
+   - ধাপ ২: প্রতিবার heap-এ কাজ তিনটি: দুবার সবচেয়ে ছোটটি বের করা, একবার যোগফল ঢোকানো। প্রতিটি O(log n)।
+   - ধাপ ৩: মোট = (n − 1) × 3 × log n। Big-O-তে 3 আর −1 বাদ যায়, থাকে **O(n log n)**।
+   - ধাপ ৪: শুরুতে heap বানাতে O(n) লাগে, যা এর চেয়ে ছোট। তাই উত্তর বদলায় না।
 
-   - **A) O(n)** – possible only if the frequencies are **already sorted** (two-queue method); the general algorithm is $O(n \log n)$.
-   - **C) O(n (log n)²)** – too high; each round needs only a constant number of $O(\log n)$ heap operations.
-   - **D) O(n²)** – this would happen only with an unsorted list searched linearly each round, not with a heap.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
+   - (A) O(n) সম্ভব শুধু তখন, যখন frequency গুলো **আগে থেকেই সাজানো**। তখন দুটি queue দিয়ে করা যায়। সাধারণ প্রশ্নে সেটি ধরা হয় না।
+   - (C) O(n (log n)²) বেশি। প্রতিবার heap-এ কাজ মাত্র তিনটি, log n টি নয়।
+   - (D) O(n²) হতো heap না নিয়ে প্রতিবার পুরো list ঘেঁটে সবচেয়ে ছোট দুটি খুঁজলে।
 
-   - Huffman coding = greedy method; gives an optimal **prefix code** (no code is the prefix of another).
-   - Invented by David A. Huffman (1952). Used in ZIP/DEFLATE, JPEG and MP3.
-   - Number of internal nodes in the tree = n − 1.
-   - Other greedy algorithms: Prim's and Kruskal's MST, Dijkstra, fractional knapsack, activity selection.
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - "Huffman coding-এর complexity" মানে min-heap ধরে O(n log n)।
+   - n টি অক্ষর হলে tree-তে leaf n টি, ভেতরের node n − 1 টি, মোট 2n − 1 টি।
+   - কৌশল: **greedy**। ফল: **prefix code**, মানে কোনো code অন্য code-এর শুরু নয়।
+   - আবিষ্কারক David A. Huffman, 1952 সালে প্রকাশিত।
 
    </blockquote>
    </details>
@@ -3680,33 +5012,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Time and space.** The efficiency of an algorithm is measured by how much **time** it takes and how much **memory (space)** it uses, both as a function of the input size n.
+   **সঠিক উত্তর: (C) Time and space।** একটি algorithm কত দ্রুত চলে আর কত memory নেয়, এই দুই দিয়েই তার দক্ষতা মাপা হয়।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   - **Time complexity** – how the number of basic steps grows as n grows. It is written with Big-O, e.g. $O(n)$ or $O(n \log n)$. We count steps instead of seconds, because seconds depend on the machine.
-   - **Space complexity** – how much memory the algorithm needs as n grows. It includes the input plus **auxiliary space** (extra memory such as temporary arrays or the recursion stack).
+   রান্নার কথা ভাবুন। দুটি রেসিপির তুলনা করলে দুটি প্রশ্ন আসে: কত সময় লাগবে, আর রান্নাঘরে কত জায়গা লাগবে। Algorithm-এর বেলাতেও তা-ই:
 
-   The two often trade against each other (*time–space trade-off*). For example, dynamic programming stores old results in a table – it uses more memory but saves a lot of time.
+   - **Time complexity:** n (input-এর size) বাড়লে কাজের ধাপ কী হারে বাড়ে। সেকেন্ডে মাপা হয় না, কারণ একই program দ্রুত computer-এ কম সময় নেয়। তাই ধাপ গোনা হয়।
+   - **Space complexity:** n বাড়লে memory কী হারে বেশি লাগে।
 
-   **Why the other options are wrong**
+   **মনে রাখার সহজ উপায়**
 
-   - **A) Processor and memory** – these are hardware parts, not measures of an algorithm.
-   - **B) Complexity and capacity** – "complexity" is the general idea, and "capacity" is a storage term; neither is the pair of measures.
-   - **D) Data and space** – "data" is the input, not a measure of efficiency.
+   একই কাজ দুই উপায়ে করে দেখি। এলোমেলো একটি array-তে কোনো সংখ্যা দুবার আছে কি না বের করতে হবে:
 
-   **Remember for the exam**
-
-   | Algorithm | Time | Auxiliary space |
+   | উপায় | সময় | বাড়তি memory |
    |---|---|---|
-   | Linear search | $O(n)$ | $O(1)$ |
-   | Binary search (iterative) | $O(\log n)$ | $O(1)$ |
-   | Bubble sort | $O(n^2)$ | $O(1)$ (in-place) |
-   | Merge sort | $O(n \log n)$ | $O(n)$ |
-   | Quick sort | $O(n \log n)$ average | $O(\log n)$ stack |
+   | প্রতিটিকে বাকি সবার সঙ্গে মেলানো | O(n²) | O(1) |
+   | যা দেখলাম hash table-এ লিখে রাখা | গড়ে O(n) | O(n) |
 
-   - *In-place* algorithm = uses only $O(1)$ extra space.
-   - Analysis done before coding (on the algorithm) is *a priori*; measuring the running program is *a posteriori*.
+   দ্বিতীয়টি দ্রুত, কিন্তু জায়গা বেশি নেয়। একটিতে লাভ করতে গিয়ে অন্যটিতে খরচ করা, এর নাম **time–space trade-off**। দুটি মাপ একসঙ্গে দেখতে হয় বলেই উত্তর **time and space**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Processor আর memory হলো hardware, algorithm-এর মাপ নয়।
+   - (B) Complexity হলো মাপার সাধারণ নাম (time ও space দুটিরই complexity হয়)। Capacity মানে ধারণক্ষমতা, এটি algorithm-এর মাপ নয়।
+   - (D) Data হলো input। Space ঠিক আছে, কিন্তু time বাদ পড়েছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Auxiliary space** মানে input ছাড়া বাড়তি যতটা memory লাগে।
+   - **In-place** algorithm-এ বাড়তি memory খুব কম লাগে, যেমন bubble sort-এ O(1)।
+   - Merge sort: সময় O(n log n), বাড়তি memory O(n)।
+   - Binary search (loop দিয়ে): সময় O(log n), বাড়তি memory O(1)।
 
    </blockquote>
    </details>
@@ -3728,42 +5065,55 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) O(n log n).** The outer loop doubles `i` each time, so it runs about $\log_2 n$ times; the inner loop runs n times for each of those; total $n \log n$.
+   **সঠিক উত্তর: (d) O(n log n)।** বাইরের loop চলে প্রায় log n বার, আর প্রতিবার ভেতরের loop চলে পুরো n বার।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   The code (`j + +` and `sum + =` are typos for `j++` and `sum +=`):
+   Code-টি পরিষ্কার করে লিখলে এমন (ছাপায় `j + +` আর `sum + =` হয়ে গেছে, হবে `j++` ও `sum +=`):
 
    ```c
    sum = 0;
-   for (i = 1; i <= n; i = i * 2)
-       for (j = 1; j <= n; j++)
+   for (i = 1; i <= n; i = i * 2)      // বাইরের loop
+       for (j = 1; j <= n; j++)        // ভেতরের loop
            sum += i * j;
    ```
 
-   Step 1 – outer loop: `i` takes the values 1, 2, 4, 8, … while `i <= n`. After k rounds, $i = 2^k$. The loop stops when $2^k > n$, so it runs $\lfloor \log_2 n \rfloor + 1$ times, which is $O(\log n)$.
+   - **বাইরের loop:** `i = i * 2`, মানে i প্রতিবার **দ্বিগুণ** হয়: 1, 2, 4, 8 ...
+   - **ভেতরের loop:** `j++`, মানে j প্রতিবার 1 করে বাড়ে: 1, 2, 3 ... n।
+   - বাইরের loop **একবার** ঘুরলে ভেতরেরটি **পুরোটা** ঘুরে শেষ হয়।
 
-   Step 2 – inner loop: `j` goes from 1 to n in steps of 1, so it runs exactly n times. It does **not** depend on `i`.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Step 3 – total: the statement `sum += i * j` runs $n \times (\lfloor \log_2 n \rfloor + 1)$ times. Example: for n = 8, the outer loop runs for i = 1, 2, 4, 8 (4 times) and the inner loop 8 times each, so 32 steps = $8 \times (3 + 1)$. Dropping constants gives $O(n \log n)$.
+   n = 8 ধরে হাতে চালাই:
 
-   **Why the other options are wrong**
+   | বাইরের ঘোরা | i | ভেতরের loop কয়বার |
+   |---|---|---|
+   | ১ | 1 | 8 |
+   | ২ | 2 | 8 |
+   | ৩ | 4 | 8 |
+   | ৪ | 8 | 8 |
+   | থামে | 16 | 16 > 8, আর ঢোকে না |
 
-   - **(a) O(n)** – ignores the outer loop's $\log n$ rounds.
-   - **(b) O(log n)** – counts only the outer loop and ignores the inner loop.
-   - **(c) O(n²)** – would be right only if the outer loop also went up by 1 (`i++`).
+   - ধাপ ১: বাইরের loop ঘুরল 4 বার। log₂8 = 3, তার সঙ্গে i = 1-এর জন্য আরও 1। সাধারণভাবে প্রায় log₂n + 1 বার।
+   - ধাপ ২: ভেতরের loop প্রতিবার n বার, i যা-ই হোক।
+   - ধাপ ৩: মোট = 4 × 8 = 32, অর্থাৎ n × (log₂n + 1)।
+   - ধাপ ৪: Big-O-তে ছোট অংশ বাদ দিলে থাকে **O(n log n)**।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Loop pattern | Complexity |
+   - (a) O(n) ধরলে শুধু ভেতরের loop গোনা হয়, বাইরেরটি বাদ পড়ে।
+   - (b) O(log n) ধরলে শুধু বাইরেরটি গোনা হয়।
+   - (c) O(n²) হতো যদি বাইরের loop-এও `i++` থাকত। দুটি loop দেখেই n² লিখে ফেলা এখানে সবচেয়ে সাধারণ ভুল।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Loop | Complexity |
    |---|---|
-   | `for (i=1; i<=n; i++)` | $O(n)$ |
-   | `for (i=1; i<=n; i*=2)` or `i/=2` | $O(\log n)$ |
-   | two nested `i++` loops up to n | $O(n^2)$ |
-   | outer `i*=2`, inner `j` to n | $O(n \log n)$ |
-   | outer `i++`, inner `j*=2` up to n | $O(n \log n)$ |
-   | outer `i*=2`, inner `j` up to `i` | $O(n)$ (1+2+4+…+n ≈ 2n) |
-   | `for (i=1; i*i<=n; i++)` | $O(\sqrt{n})$ |
+   | `i++`, n পর্যন্ত | O(n) |
+   | `i = i*2` বা `i = i/2` | O(log n) |
+   | `i++`-এর ভেতরে `j++`, দুটিই n পর্যন্ত | O(n²) |
+   | `i = i*2`-এর ভেতরে `j++`, n পর্যন্ত | O(n log n) |
+   | `i = i*2`-এর ভেতরে `j++`, **i** পর্যন্ত | O(n), কারণ 1+2+4+...+n ≈ 2n |
 
    </blockquote>
    </details>
@@ -3780,41 +5130,51 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) 2,000.** For an O(n²) algorithm, time grows with the square of n; 2 minutes is 4 times 30 seconds, and 4 times the time lets n grow by only √4 = 2 times, so 1,000 × 2 = 2,000 elements.
+   **সঠিক উত্তর: (A) 2,000।** সময় 4 গুণ পেলেও quadratic algorithm-এ data মাত্র 2 গুণ বাড়ানো যায়।
 
-   **Big-O** describes how running time grows as the input size n grows, ignoring constant factors. For a **quadratic** algorithm, T(n) = c × n², where c is a constant that depends on the machine. Typical quadratic algorithms: bubble sort, selection sort, insertion sort (worst case), and two nested loops over the same data. Doubling n makes the work 2² = 4 times bigger.
+   **আগে বেসিকটা বুঝি**
 
-   **Step-by-step working:**
-   - Convert units: 2 minutes = 120 seconds.
-   - Find c from the given data: 30 = c × 1000², so c = 30 / 1,000,000 = 3 × 10⁻⁵ seconds.
-   - Set up the new time: 120 = c × m² = (30 / 1000²) × m².
-   - Solve: m² = 120 × 1000² / 30 = 4 × 1000², so m = 2 × 1000 = **2,000**.
+   - **Quadratic, O(n²)** মানে কাজ বাড়ে n-এর **বর্গ** হারে। n হলো element-এর সংখ্যা।
+   - কেন বর্গ? এমন algorithm-এ সাধারণত প্রতিটি element-কে বাকি সবার সঙ্গে মেলানো হয়, যেমন bubble sort। তাই কাজ প্রায় n × n।
 
-   **Shortcut (ratio method):** new n / old n = (new time / old time)^(1/k) for O(n^k). Here (120 / 30)^(1/2) = √4 = 2, so n doubles to 2,000. Check: (2000/1000)² × 30 s = 4 × 30 = 120 s = 2 minutes. ✓
+   Data বাড়লে কাজ কত গুণ হয়, দেখুন:
 
-   Why the other options are wrong:
-   - **B) 4,000** – this assumes linear growth O(n): 4 times the time, 4 times the data. For O(n²), 4,000 elements would take 16 × 30 s = 8 minutes.
-   - **C) 16,000** – this squares the time ratio instead of taking its square root (4² = 16). 16,000 elements would take 256 × 30 s ≈ 2 hours.
-   - **D) 1,414** – this is 1,000 × √2, the answer if the time had only **doubled** (to 60 seconds). It misreads 2 minutes as 2 times the time.
+   | Data কত গুণ | কাজ (সময়) কত গুণ |
+   |---|---|
+   | 1 | 1 |
+   | 2 | 2 × 2 = 4 |
+   | 3 | 3 × 3 = 9 |
+   | 4 | 4 × 4 = 16 |
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   General rule: if the time limit is multiplied by k, the input you can handle is multiplied by:
+   - ধাপ ১: দুই সময় একই এককে আনি। 2 minutes = 120 seconds।
+   - ধাপ ২: সময় কত গুণ হলো? 120 ÷ 30 = **4 গুণ**।
+   - ধাপ ৩: টেবিলে সময় 4 গুণের পাশে data **2 গুণ** (√4 = 2)।
+   - ধাপ ৪: আগে ছিল 1,000, এখন 1,000 × 2 = **2,000**।
 
-   | Complexity | New n when time × 4 | Time when n × 2 |
+   মিলিয়ে দেখি: data 2 গুণ, তাই সময় 30 × 4 = 120 seconds = 2 minutes। ঠিক আছে।
+
+   সূত্রে লিখলে:
+
+   $$n_{new} = n_{old} \times \sqrt{\frac{t_{new}}{t_{old}}} = 1000 \times \sqrt{\frac{120}{30}} = 2000$$
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) 4,000 আসে সময় 4 গুণ তাই data-ও 4 গুণ ধরলে। সেটি O(n)-এর হিসাব। O(n²)-এ 4,000-এর জন্য লাগত 30 × 16 = 480 seconds, অর্থাৎ 8 minutes।
+   - (C) 16,000 আসে বর্গমূল না করে উল্টো বর্গ করলে: 4² = 16 গুণ।
+   - (D) 1,414 = 1,000 × √2। সময় 2 গুণ (1 minute) হলে এটি ঠিক হতো। "2 minutes"-কে "2 গুণ" ভাবলে এই ভুল হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Complexity | সময় 4 গুণ হলে data | Data 2 গুণ হলে সময় |
    |---|---|---|
-   | O(1) | Any n | Same |
-   | O(log n) | n⁴ | Slightly more (+1 step) |
-   | O(n) | 4n | 2 × |
-   | O(n log n) | a bit less than 4n | a bit more than 2 × |
-   | O(n²) | 2n | 4 × |
-   | O(n³) | ∛4 × n ≈ 1.59n | 8 × |
-   | O(2ⁿ) | n + 2 | squares the time (2ⁿ → 2²ⁿ) |
+   | O(n) | 4 গুণ | 2 গুণ |
+   | O(n²) | 2 গুণ | 4 গুণ |
+   | O(n³) | প্রায় 1.59 গুণ | 8 গুণ |
+   | O(2ⁿ) | মাত্র 2টি বেশি (n + 2) | আগের কাজের বর্গ |
 
-   - Growth order (slow to fast): 1 < log n < √n < n < n log n < n² < n³ < 2ⁿ < n! < nⁿ.
-   - Related exam question: an O(n²) algorithm takes 1 second for n = 100; for n = 1,000 it takes (10)² = 100 seconds.
-   - O(n log n) is the best possible worst case for comparison-based sorting (merge sort, heap sort).
-   - Big-O = upper bound, Big-Ω = lower bound, Big-Θ = tight bound.
+   - আগে একক মেলান (minute না second), তারপর অনুপাত, তারপর বর্গমূল।
 
    </blockquote>
    </details>
@@ -3835,28 +5195,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Merge sort.** Merge sort is an algorithm built on the *divide and conquer* paradigm, while the other options are names of problems, not algorithms.
+   **সঠিক উত্তর: (d) Merge sort।** Merge sort একটি আসল algorithm, যা divide and conquer paradigm মেনে তৈরি; বাকি তিনটি হলো সমস্যার নাম।
 
-   **Why it is right:** An *algorithm paradigm* (or design technique) is a general strategy for designing algorithms, such as divide and conquer, greedy, dynamic programming or backtracking. Merge sort is a direct use of divide and conquer:
+   **আগে বেসিকটা বুঝি**
 
-   - **Divide:** split the array into two halves.
-   - **Conquer:** sort each half recursively.
-   - **Combine:** merge the two sorted halves into one sorted array.
+   - **Problem** (সমস্যা) বলে **কী** করতে হবে। যেমন "সবচেয়ে বড় সংখ্যাটি বের করো"।
+   - **Algorithm** বলে **কীভাবে** করতে হবে, ধাপে ধাপে।
+   - **Algorithm paradigm** হলো algorithm বানানোর সাধারণ কৌশল, যা দিয়ে অনেক algorithm তৈরি হয়। পরিচিত কয়েকটি: divide and conquer, greedy, dynamic programming, backtracking।
 
-   It runs in O(n log n) time in every case and uses O(n) extra space.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   ![Merge sort splits an unsorted array into single elements and merges them back in sorted order](images/algorithm-divide-and-conquer-merge-sort-working.webp)
-   *Figure: Working of divide and conquer, shown with merge sort. Source: GeeksforGeeks.*
+   প্রতিটি অপশনকে জিজ্ঞাসা করি: এটি "কী করতে হবে", না "কীভাবে করতে হবে"?
 
-   **Why the other options are wrong:**
-   - **(a) Minimum & Maximum problem:** a problem (find the smallest and largest items); it can be solved by divide and conquer, but it is not itself an algorithm of the paradigm.
-   - **(b) Knapsack problem:** a problem; it is solved by greedy (fractional) or DP (0/1).
-   - **(c) Selection problem:** a problem (find the k-th smallest item); solved by quickselect or median of medians.
+   | অপশন | কী বোঝায় | ধরন |
+   |---|---|---|
+   | Minimum & Maximum problem | সবচেয়ে ছোট ও বড় মান বের করো | সমস্যা |
+   | Knapsack problem | ব্যাগে সবচেয়ে বেশি দামের জিনিস ভরো | সমস্যা |
+   | Selection problem | k-তম ছোট মানটি বের করো | সমস্যা |
+   | Merge sort | ভাগ করো, সাজাও, জোড়া দাও | **algorithm** |
 
-   **Remember for the exam:**
-   - Divide and conquer: merge sort, quick sort, binary search, Strassen's matrix multiplication, min–max finding, Karatsuba multiplication.
-   - Merge sort recurrence: T(n) = 2T(n/2) + O(n) → O(n log n).
-   - Merge sort is *stable* but not *in-place*; quick sort is in-place but not stable.
+   Merge sort-এর তিন ধাপ হুবহু divide and conquer paradigm-এর তিন ধাপ:
+
+   - **Divide:** array-কে দুই অর্ধেকে ভাগ করা।
+   - **Conquer:** প্রতিটি অর্ধেক আলাদা সাজানো।
+   - **Combine:** দুই সাজানো অর্ধেক জোড়া দিয়ে একটি সাজানো array বানানো।
+
+   তাই paradigm-এর সঙ্গে সরাসরি মেলে (d)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) এটি সমস্যা। সমাধান loop দিয়েও হয়, divide and conquer দিয়েও হয়।
+   - (b) এটিও সমস্যা। 0/1 হলে dynamic programming, fractional হলে greedy দিয়ে সমাধান হয়।
+   - (c) এটিও সমস্যা। সমাধান করে quickselect-এর মতো algorithm।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - অপশনের শেষে "problem" শব্দটি থাকলে সেটি সাধারণত সমস্যার নাম, algorithm নয়।
+   - Divide and conquer: merge sort, quick sort, binary search, Strassen's matrix multiplication।
+   - Greedy: Prim, Kruskal, Dijkstra, Huffman coding।
+   - Merge sort-এর সূত্র T(n) = 2T(n/2) + O(n), সময় O(n log n)।
 
    </blockquote>
    </details>
@@ -3873,30 +5250,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Divide and conquer.** Quick sort splits the array around a pivot and sorts the two parts separately, which is the divide and conquer technique.
+   **সঠিক উত্তর: (ঘ) Divide and conquer।** Quick sort array-কে দুই ভাগ করে, তারপর প্রতিটি ভাগ আলাদা সাজায়।
 
-   **Why it is right:** *Divide and conquer* solves a problem in three steps: divide it into smaller independent parts, solve each part recursively, and combine the results. Quick sort does this:
+   **আগে বেসিকটা বুঝি**
 
-   - **Divide:** pick a *pivot* element and *partition* the array so smaller items go to its left and larger items to its right.
-   - **Conquer:** quick-sort the left part and the right part recursively.
-   - **Combine:** nothing to do — after partitioning, the parts are already in the right place.
+   **Divide and conquer** মানে "ভাগ করো, জয় করো"। বড় সমস্যাকে একই রকম ছোট ভাগে ভাঙা হয়, প্রতিটি ভাগ আলাদা সমাধান করা হয়, শেষে ফলগুলো জোড়া লাগে।
 
-   Its average time is O(n log n). The worst case is O(n²), which happens when the pivot is always the smallest or largest item (for example, an already sorted array with the first element as pivot).
+   **Quick sort**-এ দুটি শব্দ জানতে হবে:
 
-   **Why the other options are wrong:**
-   - **(ক) Greedy approach:** greedy makes one locally best choice and never undoes it (Huffman, Prim); quick sort does not work that way.
-   - **(খ) Improved binary search:** binary search finds an item in sorted data; quick sort arranges data. They share only the idea of splitting.
-   - **(গ) Dynamic programming:** DP stores answers of overlapping subproblems; quick sort's two parts are independent and nothing is reused.
+   - **Pivot:** array থেকে বেছে নেওয়া একটি মান, যাকে মাপকাঠি ধরা হয়।
+   - **Partition:** pivot-এর ছোটগুলো বামে আর বড়গুলো ডানে সরানো।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Sort | Best | Average | Worst | Stable? | In-place? |
-   |---|---|---|---|---|---|
-   | Quick sort | O(n log n) | O(n log n) | O(n²) | No | Yes |
-   | Merge sort | O(n log n) | O(n log n) | O(n log n) | Yes | No |
-   | Heap sort | O(n log n) | O(n log n) | O(n log n) | No | Yes |
+   ![7,2,9,4,8,1,5 থেকে pivot 5 দিয়ে বামে 2,4,1 আর ডানে 8,7,9; শেষে সাজানো array](images/algorithm-quicksort-pivot-partition-0100.svg)
+   *মাঝের সারিতে সবুজ 5 দেখুন। সে তার শেষ জায়গায় বসে গেছে, আর নড়বে না।*
 
-   - Both quick sort and merge sort are divide and conquer; quick sort does its work in the *divide* step, merge sort in the *combine* step.
+   - ধাপ ১ (**divide**): pivot 5। ছোট 2, 4, 1 গেল বামে, বড় 8, 7, 9 গেল ডানে।
+   - ধাপ ২ (**conquer**): বাম ভাগ আর ডান ভাগে একই কাজ আবার করা হয়, যতক্ষণ না একটি করে মান থাকে।
+   - ধাপ ৩ (**combine**): আলাদা কিছু করতে হয় না। বাম, pivot, ডান পাশাপাশি থাকলেই পুরো array সাজানো।
+
+   ভাগ, আলাদা সমাধান, জোড়া, তিনটিই মিলল। তাই divide and conquer।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) Greedy প্রতি ধাপে তখনকার সেরা মনে হওয়া জিনিসটি নেয়, যেমন Prim বা Huffman। Quick sort সমস্যা ভাঙে, সেরা বাছে না।
+   - (খ) Binary search সাজানো data-তে মান **খোঁজে**। Quick sort data **সাজায়**। একটি অন্যটির উন্নত রূপ নয়।
+   - (গ) Dynamic programming-এ একই ছোট সমস্যা বারবার আসে বলে উত্তর জমানো হয়। Quick sort-এর দুই ভাগে আলাদা data, জমানোর কিছু নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | | Quick sort | Merge sort |
+   |---|---|---|
+   | Average | O(n log n) | O(n log n) |
+   | Worst | O(n²) | O(n log n) |
+   | Stable? | না | হ্যাঁ |
+   | In-place? | হ্যাঁ | না, O(n) বাড়তি memory |
+
+   - Worst case হয় pivot বারবার সবচেয়ে ছোট বা সবচেয়ে বড় মান হলে, যেমন সাজানো array-তে প্রথম element-কে pivot নিলে।
 
    </blockquote>
    </details>
@@ -3913,35 +5304,54 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) None of (ক) and (খ).** Both the Fibonacci series and the Tower of Hanoi can be written without recursion, using loops (and a stack if needed).
+   **সঠিক উত্তর: (গ) None of (ক) and (খ)।** Fibonacci আর Tower of Hanoi দুটিই recursion ছাড়া, শুধু loop দিয়ে লেখা যায়।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   *Recursion* means a function calls itself. Each call is stored on the **call stack** (a memory area that remembers where each call must return). Anything recursion does, a program can also do with a loop plus its own explicit stack. So in theory any recursive algorithm has an iterative (loop-based) version.
+   - **Recursion** মানে একটি function নিজেকেই ডাকে।
+   - **Iteration** মানে loop (`for`, `while`) দিয়ে একই কাজ বারবার করা।
+   - Recursion চলার সময় computer কোথায় ফিরতে হবে তা একটি **stack**-এ লিখে রাখে। সেই stack আমরা নিজেরাও বানাতে পারি। তাই recursion দিয়ে যা হয়, loop আর stack দিয়েও তা হয়।
 
-   - **Fibonacci:** keep two variables, `prev` and `curr`, and update them in a loop. This is even faster than plain recursion, which recomputes the same values again and again.
+   প্রশ্নে জানতে চেয়েছে, কোনটি recursion ছাড়া **করা যায় না**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   **ধাপ ১, Fibonacci:** প্রতিটি সংখ্যা আগের দুটির যোগফল। দুটি variable-ই যথেষ্ট:
 
    ```c
-   int a = 0, b = 1, t;
-   for (int i = 2; i <= n; i++) { t = a + b; a = b; b = t; }
+   int a = 0, b = 1;
+   for (int i = 2; i <= n; i++) { int t = a + b; a = b; b = t; }
    ```
 
-   - **Tower of Hanoi:** an iterative version moves the smallest disk in a fixed cycle and makes the only other legal move in between, or simulates the calls with an explicit stack. It still needs $2^n - 1$ moves.
+   n = 5 হলে b হয় 1, 2, 3, 5। কোনো recursion নেই।
 
-   **Why the other options are wrong**
+   **ধাপ ২, Tower of Hanoi:** তিনটি খুঁটি A, B, C। সব disk A থেকে C-তে নিতে হবে, একবারে একটি, আর ছোটর উপর বড় রাখা যাবে না। Loop-এর নিয়ম: একবার সবচেয়ে ছোট disk-টি ঘুরিয়ে সরাও, পরেরবার বাকি যে একটিমাত্র বৈধ চাল আছে সেটি দাও। 3টি disk-এ:
 
-   - **(ক) Fibonacci series** – a simple loop computes it.
-   - **(খ) Tower of Hanoi** – an iterative solution exists.
-   - **(ঘ) Both** – wrong, because neither one needs recursion.
+   | চাল | কোন disk | কোথায় |
+   |---|---|---|
+   | ১ | 1 (সবচেয়ে ছোট) | A → C |
+   | ২ | 2 | A → B |
+   | ৩ | 1 | C → B |
+   | ৪ | 3 | A → C |
+   | ৫ | 1 | B → A |
+   | ৬ | 2 | B → C |
+   | ৭ | 1 | A → C |
 
-   **Remember for the exam**
+   ছোট disk সব সময় একই ক্রমে ঘুরছে: A → C → B → A। মোট 7 = 2³ − 1 চাল।
 
-   - Recursion uses the stack data structure (LIFO). Too deep recursion gives a *stack overflow*.
-   - Every recursive function needs a **base case**, or it never stops.
-   - Tower of Hanoi with n disks needs $2^n - 1$ moves; recurrence $T(n) = 2T(n-1) + 1$.
-   - Naive recursive Fibonacci is $O(2^n)$; the loop version is $O(n)$.
-   - *Tail recursion* (recursive call is the last statement) can be turned into a loop by the compiler.
-   - The Ackermann function is the classic example that is not *primitive recursive*, but even it can be computed with loops and an explicit stack.
+   **ধাপ ৩:** দুটিই recursion ছাড়া হলো। তাই "করা যায় না" এমন একটিও নয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) Fibonacci সাধারণ loop-এই হয়, আর সরল recursion-এর চেয়ে দ্রুতও।
+   - (খ) Hanoi recursion-এ ছোট করে লেখা যায়, তবে recursion বাধ্যতামূলক নয়।
+   - (ঘ) দুটির কোনোটির জন্যই recursion অপরিহার্য নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Tower of Hanoi-তে n disk-এ চাল 2ⁿ − 1। সূত্র T(n) = 2T(n−1) + 1।
+   - Fibonacci: সরল recursion O(2ⁿ), loop O(n)।
+   - Recursion-এ **base case** (থামার শর্ত) না থাকলে **stack overflow** হয়।
 
    </blockquote>
    </details>
@@ -3958,39 +5368,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) NP-Hard.** The Travelling Salesperson Problem (TSP) asks for the shortest tour that visits every city once and comes back to the start. This optimisation problem is NP-Hard.
+   **সঠিক উত্তর: (ঘ) NP-Hard।** সবচেয়ে ছোট ভ্রমণপথ বের করার এই সমস্যার কোনো দ্রুত সমাধান আজও জানা নেই, আর এটি NP-এর সবচেয়ে কঠিন সমস্যাগুলোর মতোই কঠিন।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   A problem is **NP-Hard** when every problem in NP can be converted (reduced) to it in polynomial time. So it is at least as hard as the hardest problems in NP. An NP-Hard problem does not have to be inside NP itself.
+   **Travelling Salesperson Problem (TSP):** একজন বিক্রেতা কয়েকটি শহরে যাবেন। প্রতিটি শহরে একবার, শেষে শুরুর শহরে ফেরা। মোট পথ সবচেয়ে ছোট হতে হবে।
 
-   TSP has two forms:
+   এবার চারটি শব্দ:
 
-   - **Optimisation form** – "find the cheapest tour". Its answer is a tour, not a yes/no, so it is not in NP. It is **NP-Hard**.
-   - **Decision form** – "is there a tour of cost at most K?". This is in NP (a given tour is easy to check) and also NP-Hard, so it is **NP-Complete**.
+   - **P:** polynomial time-এ (যেমন n² বা n³ সময়ে) **সমাধান** করা যায়।
+   - **NP:** হ্যাঁ/না ধরনের সমস্যা, যার "হ্যাঁ" উত্তর দ্রুত **যাচাই** করা যায়।
+   - **NP-Hard:** NP-এর প্রতিটি সমস্যার চেয়ে অন্তত সমান কঠিন। নিজে NP-তে না-ও থাকতে পারে।
+   - **NP-Complete:** একই সঙ্গে NP-তে আছে এবং NP-Hard।
 
-   Since every NP-Complete problem is also NP-Hard, "NP-Hard" is true for both forms. That makes it the safest answer. No polynomial-time algorithm is known for TSP; brute force tries all $(n-1)!/2$ tours.
+   ![NP আর NP-Hard দুটি এলাকা; মাঝের মিলিত অংশে NP-Complete ও TSP decision, ডানে NP-Hard-এ সবচেয়ে ছোট tour বের করা](images/algorithm-tsp-np-hard-regions-0102.svg)
+   *TSP ছবিতে দুই জায়গায় আছে। দুটি জায়গাই লাল NP-Hard এলাকার ভেতরে।*
 
-   ![Venn diagram of the complexity classes P, NP, NP-complete and NP-hard, for both the P not equal to NP and the P equal to NP cases](images/algorithm-p-np-np-complete-np-hard-diagram.png)
-   *Figure: How P, NP, NP-Complete and NP-Hard relate. Source: Wikimedia Commons.*
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong**
+   - ধাপ ১: TSP-র সাধারণ রূপ: "সবচেয়ে ছোট পথ **বের করো**"। এর উত্তর হ্যাঁ/না নয়, একটি পথ। তাই এটি NP বা NP-Complete-এর সংজ্ঞায় পড়ে না। এটি **NP-Hard**।
+   - ধাপ ২: আরেকটি রূপ: "K দূরত্বের মধ্যে কোনো পথ **আছে কি**?" এর উত্তর হ্যাঁ/না। একে **decision version** বলে, আর এটি NP-Complete।
+   - ধাপ ৩: প্রশ্নে decision কথাটি নেই, তাই সাধারণ রূপ ধরে উত্তর NP-Hard।
 
-   - **(ক) Polynomial time** – no polynomial-time algorithm for TSP is known.
-   - **(খ) NP Complete** – true only for the yes/no (decision) version; the problem as usually stated is NP-Hard. Some keys pick this, so read the question wording.
-   - **(গ) NP** – the optimisation form is not a yes/no problem, so it is not in NP.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
+   - (ক) TSP-র কোনো polynomial time algorithm জানা নেই।
+   - (খ) NP Complete শুধু decision version-এর জন্য ঠিক। অনেক বইয়ে ঢিলেঢালাভাবে TSP-কে NP-Complete লেখা থাকে, তাই প্রশ্নের ভাষা খেয়াল করুন।
+   - (গ) "সবচেয়ে ছোট পথ বের করো" হ্যাঁ/না প্রশ্ন নয়, তাই NP-তে নেই।
 
-   | Class | Meaning | Example |
-   |---|---|---|
-   | P | solved in polynomial time | sorting, shortest path (Dijkstra) |
-   | NP | answer checked in polynomial time | Sudoku, SAT |
-   | NP-Complete | in NP **and** NP-Hard | SAT (first one, Cook's theorem), 3-SAT, vertex cover, Hamiltonian cycle, decision TSP |
-   | NP-Hard | at least as hard as NP; may be outside NP | optimisation TSP, Halting problem |
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - P ⊆ NP. Whether P = NP is still unsolved.
-   - TSP with dynamic programming (Held–Karp) runs in $O(n^2 2^n)$.
+   - অপশনে দুটিই থাকলে: "shortest tour" বা শুধু TSP → **NP-Hard**; "decision version" → **NP-Complete**।
+   - সব পথ দেখলে (n−1)!/2 রকম পথ পরীক্ষা করতে হয় (যাওয়া-আসার দূরত্ব সমান হলে)।
+   - Dynamic programming দিয়ে **Held–Karp**: O(n² · 2ⁿ)। ভালো, তবু polynomial নয়।
+   - প্রথম প্রমাণিত NP-Complete সমস্যা SAT (Cook, 1971)।
 
    </blockquote>
    </details>
@@ -4007,40 +5418,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d. Both a & c.** Merge sort and Quick sort both break the array into smaller parts, sort each part recursively and then join the results. That is the Divide and Conquer method.
+   **সঠিক উত্তর: (d) Both a & c।** Merge sort আর quick sort দুটিই array ভেঙে ছোট করে, আলাদা সাজায়, তারপর পুরোটা পায়।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   *Divide and Conquer* solves a problem in three steps:
+   **Divide and Conquer**-এর তিন ধাপ:
 
-   - **Divide** – split the problem into smaller sub-problems of the same type.
-   - **Conquer** – solve each sub-problem, usually by recursion.
-   - **Combine** – join the sub-answers into the final answer.
+   - **Divide:** সমস্যাকে একই রকম ছোট ভাগে ভাঙা।
+   - **Conquer:** প্রতিটি ভাগ আলাদা সমাধান করা।
+   - **Combine:** ভাগগুলোর ফল জোড়া দেওয়া।
 
-   **Merge sort** splits the array into two halves, sorts each half, then *merges* the two sorted halves. Most work happens in the combine step.
+   কোনো algorithm-এ সমস্যাকে এভাবে **ভাঙা** হচ্ছে কি না, সেটিই দেখার বিষয়।
 
-   **Quick sort** picks a *pivot* element and *partitions* the array so smaller items go left and larger items go right, then sorts each side. Most work happens in the divide step, and the combine step is empty.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   ![Merge sort example: an unsorted array is divided into halves down to single elements, then merged back into a sorted array](images/algorithm-divide-and-conquer-merge-sort-working.webp)
-   *Figure: Divide, conquer and merge steps of merge sort. Source: GeeksforGeeks.*
+   একই array 6, 3, 8, 2 দুই উপায়ে সাজাই:
 
-   **Why the other options are wrong**
+   ![বামে merge sort 6,3 ও 8,2-তে ভেঙে সাজিয়ে জোড়া দেয়; ডানে quick sort pivot 6 দিয়ে 3,2 ও 8-এ ভাগ করে](images/algorithm-merge-vs-quick-split-0103.svg)
+   *দুই দিকেই "divide" আর "sort" আছে। শুধু merge-এর কাজটি বাম দিকে বাড়তি।*
 
-   - **a. Merge sort** alone and **c. Quick sort** alone are each only half of the answer.
-   - **b. Bubble sort** – it just compares neighbours and swaps them, pass after pass. There is no splitting into sub-problems.
+   - ধাপ ১ (merge sort): চোখ বন্ধ করে ঠিক মাঝখানে ভাঙে। আসল খাটুনি শেষে, দুই সাজানো ভাগ **merge** করতে।
+   - ধাপ ২ (quick sort): একটি মানকে **pivot** ধরে, ছোটগুলো একপাশে, বড়গুলো অন্যপাশে নেয়। আসল খাটুনি শুরুতে, ভাঙার সময়। শেষে জোড়ার কাজ প্রায় নেই।
+   - ধাপ ৩: দুটিই ভাঙে ও আলাদা সমাধান করে। তাই দুটিই Divide and Conquer।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Algorithm | Paradigm | Time |
+   - (a) Merge sort ঠিক, কিন্তু একা নয়। Quick sort বাদ পড়ে যায়।
+   - (b) Bubble sort পাশাপাশি দুটি মান মিলিয়ে দরকার হলে অদলবদল করে, বারবার পুরো array ঘোরে। কোথাও ভাগ করে না।
+   - (c) Quick sort ঠিক, কিন্তু merge sort বাদ পড়ে যায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Algorithm | কৌশল | সময় |
    |---|---|---|
-   | Merge sort | Divide & Conquer | $O(n \log n)$ in all cases |
-   | Quick sort | Divide & Conquer | average $O(n \log n)$, worst $O(n^2)$ |
-   | Binary search | Divide & Conquer (decrease & conquer) | $O(\log n)$ |
-   | Strassen's matrix multiplication | Divide & Conquer | $O(n^{2.81})$ |
-   | Bubble / Insertion / Selection sort | simple iterative | $O(n^2)$ |
-
-   - Merge sort recurrence: $T(n) = 2T(n/2) + O(n)$.
-   - Other D&C examples: Karatsuba multiplication, closest pair of points, Quickhull.
+   | Merge sort | Divide and Conquer | সব অবস্থায় O(n log n) |
+   | Quick sort | Divide and Conquer | গড়ে O(n log n), worst O(n²) |
+   | Binary search | Divide and Conquer (এক ভাগ বাদ দেয়) | O(log n) |
+   | Strassen's matrix multiplication | Divide and Conquer | প্রায় O(n^2.81) |
+   | Bubble, selection, insertion sort | ভাগ করে না | worst O(n²) |
 
    </blockquote>
    </details>
@@ -4059,32 +5474,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) an algorithm.** An algorithm is a finite list of clear, step-by-step instructions that solves a problem.
+   **সঠিক উত্তর: (A) an algorithm।** কোনো সমস্যা সমাধানের পরিষ্কার ধাপে ধাপে নির্দেশকেই algorithm বলে।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   Before writing a program, a programmer first decides the exact steps that turn the input into the answer. That ordered set of steps is the **algorithm**. For example, "find the largest of n numbers" can be solved by: take the first number as the largest; compare it with each next number; if a number is bigger, keep it as the new largest; at the end, print the largest.
+   চা বানানোর কথা ভাবুন: পানি গরম করুন, চা-পাতা দিন, ছেঁকে নিন, পরিবেশন করুন। ধাপগুলো পরিষ্কার, ক্রম ঠিক, আর একসময় শেষ হয়। **Algorithm**-ও এমনই, তবে সাধারণত computer দিয়ে সমাধান করা সমস্যার জন্য।
 
-   An algorithm can be written in plain English, as **pseudocode** (program-like text), or as a **flowchart** (a picture of the steps).
+   **মনে রাখার সহজ উপায়**
 
-   **Why the other options are wrong**
+   একটি ছোট algorithm দেখি, তিনটি সংখ্যা 7, 12, 9-এর মধ্যে সবচেয়ে বড়টি বের করা:
 
-   - **B) a list** – just a collection of items; it says nothing about solving a problem.
-   - **C) a plan** – a general idea, not a precise set of steps a computer can follow.
-   - **D) a sequential structure** – one of the three control structures (sequence, selection, repetition) used inside programs, not the name for the whole solution.
+   - ধাপ ১: প্রথম সংখ্যা 7-কে আপাতত "সবচেয়ে বড়" ধরো।
+   - ধাপ ২: 12 কি 7-এর চেয়ে বড়? হ্যাঁ। এখন সবচেয়ে বড় 12।
+   - ধাপ ৩: 9 কি 12-এর চেয়ে বড়? না। কিছু বদলায় না।
+   - ধাপ ৪: সংখ্যা শেষ। উত্তর 12।
 
-   **Remember for the exam** – the five properties of an algorithm (Knuth):
+   এই চারটি ধাপের পুরো তালিকাটিই algorithm। প্রশ্নে "step-by-step instruction" আর "solve a problem" কথা দুটি একসঙ্গে দেখলেই উত্তর algorithm।
 
-   | Property | Meaning |
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) List মানে কিছু জিনিসের তালিকা, যেমন বাজারের ফর্দ। এতে সমাধানের ধাপ থাকতে হবে, এমন কথা নেই।
+   - (C) Plan মানে মোটামুটি পরিকল্পনা। এর ধাপ এত নিখুঁত না-ও হতে পারে যে computer মেনে চলতে পারবে।
+   - (D) Sequential structure হলো program-এর একটি গঠন, যেখানে লাইনগুলো পরপর চলে। এটি algorithm-এর একটি অংশ হতে পারে, পুরোটির নাম নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   Donald Knuth-এর বলা algorithm-এর পাঁচ বৈশিষ্ট্য:
+
+   | বৈশিষ্ট্য | মানে |
    |---|---|
-   | Input | zero or more inputs |
-   | Output | at least one output |
-   | Definiteness | every step is clear, with one meaning |
-   | Finiteness | it stops after a limited number of steps |
-   | Effectiveness | every step is simple enough to actually carry out |
+   | Input | শূন্য বা তার বেশি input |
+   | Output | অন্তত একটি ফল |
+   | Definiteness | প্রতিটি ধাপের একটিই মানে |
+   | Finiteness | সীমিত ধাপে শেষ হয় |
+   | Effectiveness | প্রতিটি ধাপ বাস্তবে করা যায় |
 
-   - An algorithm that never stops is not an algorithm (it breaks finiteness).
-   - The word comes from the Persian mathematician **Al-Khwarizmi**.
+   - Algorithm শব্দটি এসেছে গণিতবিদ **al-Khwarizmi**-র নাম থেকে।
+   - Program-এর তিন গঠন: sequence, selection (`if`), repetition (loop)।
 
    </blockquote>
    </details>
@@ -4101,31 +5527,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) An algorithm.** The step-by-step instructions that solve a problem are called an algorithm.
+   **সঠিক উত্তর: (A) An algorithm।** সমস্যা সমাধানের নির্দিষ্ট ও পরিষ্কার ধাপগুলোর নাম algorithm।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   An **algorithm** is a finite set of well-defined steps that takes some input and produces the required output. "Well-defined" means each step has only one meaning, so anyone (or any computer) following it gets the same result. A program is simply an algorithm written in a programming language.
+   কাউকে বাসার পথ বোঝানোর সময় আপনি বলেন: "মোড় থেকে ডানে যান, দ্বিতীয় গলিতে ঢুকুন, তিন নম্বর বাড়ি।" প্রতিটি ধাপ পরিষ্কার, আর শেষে পৌঁছানো যায়। সমস্যা সমাধানের এমন ধাপের সেটকেই **algorithm** বলে।
 
-   Ways to write an algorithm:
+   Algorithm আর **program** এক নয়। Algorithm হলো বুদ্ধিটা, program হলো সেই বুদ্ধি C বা Python-এর মতো কোনো ভাষায় লেখা।
 
-   - **Natural language** – plain English sentences.
-   - **Pseudocode** – informal, program-like text with no strict grammar.
-   - **Flowchart** – a diagram with shapes and arrows.
+   **মনে রাখার সহজ উপায়**
 
-   **Why the other options are wrong**
+   ইতিহাসের খুব পুরনো একটি algorithm হলো **Euclid's algorithm** (খ্রিষ্টপূর্ব 300 সালের দিকে)। এটি দুটি সংখ্যার GCD (গসাগু) বের করে। 48 আর 18 দিয়ে দেখি:
 
-   - **B) A list** – a list only stores items; it does not describe how to solve anything.
-   - **C) A plan** – too general; a plan need not be precise or finite.
-   - **D) None of the above** – wrong, because option A is correct.
+   - ধাপ ১: 48-কে 18 দিয়ে ভাগ, ভাগশেষ 12।
+   - ধাপ ২: 18-কে 12 দিয়ে ভাগ, ভাগশেষ 6।
+   - ধাপ ৩: 12-কে 6 দিয়ে ভাগ, ভাগশেষ 0। থামো।
+   - ধাপ ৪: শেষ ভাজক 6, এটাই GCD।
 
-   **Remember for the exam**
+   নির্দিষ্ট ধাপ, নির্দিষ্ট ক্রম, নিশ্চিত শেষ। এ কারণেই "step by step instruction" মানে algorithm।
 
-   - Properties: input, output, definiteness, finiteness, effectiveness.
-   - Algorithm vs program: an algorithm is language-independent; a program is written in a specific language and runs on a machine.
-   - One of the oldest known algorithms is **Euclid's algorithm** for the GCD (about 300 BC).
-   - "Algorithm" comes from the name of **Al-Khwarizmi**.
-   - Efficiency of an algorithm is measured by **time complexity** and **space complexity**.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) List শুধু কিছু জিনিসকে একসঙ্গে রাখে, সমাধানের নিয়ম বলে না।
+   - (C) Plan একটি সাধারণ পরিকল্পনা। প্রতিটি ধাপ নিখুঁত হবে বা নিশ্চিত শেষ হবে, এমন শর্ত নেই।
+   - (D) (A) ঠিক, তাই "None of the above" নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   Algorithm প্রকাশ করার উপায়:
+
+   | উপায় | কেমন |
+   |---|---|
+   | Natural language | সাধারণ ভাষায় ধাপ লেখা |
+   | Pseudocode | program-এর মতো দেখতে, কিন্তু কোনো ভাষার কড়া নিয়ম নেই |
+   | Flowchart | ছবি, বাক্স আর তীর দিয়ে |
+
+   - Algorithm কোনো programming language-এর উপর নির্ভর করে না, program করে।
+   - ভালো algorithm মাপা হয় **time complexity** ও **space complexity** দিয়ে।
+   - যে ধাপ কখনো থামে না, তা algorithm নয়, কারণ **finiteness** নেই।
 
    </blockquote>
    </details>
@@ -4142,32 +5581,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b. Algorithms.** The ordered sequence of steps that a computer follows to solve a problem is called an algorithm.
+   **সঠিক উত্তর: (b) Algorithms।** Computer যে ধাপগুলো পরপর মেনে একটি কাজ শেষ করে, সেই পুরো ক্রমটির নাম algorithm।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   A single command such as "add A and B" is one **instruction**. When many instructions are arranged in the right order so that together they solve a full problem, that sequence is the **algorithm**. The computer runs it step by step from start to finish.
+   - **Instruction** মানে একটিমাত্র আদেশ, যেমন "দুটি সংখ্যা যোগ করো"।
+   - **Algorithm** মানে অনেক instruction ঠিক ক্রমে সাজানো, যাতে একটি পুরো সমস্যার সমাধান হয়।
+   - **Flowchart** মানে সেই algorithm-এর ছবি।
 
-   **Why the other options are wrong**
+   তুলনা করলে: instruction হলো সিঁড়ির একটি ধাপ, algorithm হলো পুরো সিঁড়ি, আর flowchart হলো সিঁড়ির নকশা।
 
-   - **a. Instructions** – each instruction is only one step; the question asks for the name of the whole sequence.
-   - **c. Flowcharts** – a flowchart is a *picture* of an algorithm made with standard symbols. It represents the steps; it is not the steps themselves.
-   - **d. Debugging** – the process of finding and fixing errors (bugs) in a program.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam** – flowchart symbols:
+   একটি সংখ্যা জোড় না বিজোড়, তার algorithm: n নিন, 2 দিয়ে ভাগ করুন, ভাগশেষ 0 হলে "Even", না হলে "Odd" লিখুন। ছবিতে আঁকলে:
 
-   | Symbol | Shape | Use |
-   |---|---|---|
-   | Terminal | oval | start / stop |
-   | Process | rectangle | calculation or action |
-   | Decision | diamond | yes/no question |
-   | Input/Output | parallelogram | read or print |
-   | Flow line | arrow | order of steps |
-   | Connector | small circle | joins parts of a chart |
+   ![Start, n নেওয়া, n % 2 == 0 কি না প্রশ্ন, হ্যাঁ হলে Even, না হলে Odd, তারপর Stop](images/algorithm-flowchart-even-odd-0106.svg)
+   *ছবিটি flowchart, আর ছবির ভেতরে যে ধাপগুলো বলা আছে সেগুলো মিলে algorithm।*
 
-   - **Pseudocode** = algorithm written as informal program-like text.
-   - **Program** = algorithm written in a programming language.
-   - **Bug** = error in a program; **debugging** = removing it.
+   - ধাপ ১: প্রশ্নে চাওয়া হয়েছে "**sequence** of steps", একটি ধাপ নয়, ধাপের ক্রম।
+   - ধাপ ২: ধাপের ক্রমের নাম **algorithm**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Instructions কাছাকাছি, তাই ফাঁদ। কিন্তু এটি আলাদা আলাদা আদেশ বোঝায়, সমাধানের পুরো ক্রমের নাম নয়।
+   - (c) Flowchart ধাপগুলোকে **দেখায়**, নিজে ধাপ নয়।
+   - (d) Debugging মানে program-এর ভুল (**bug**) খুঁজে ঠিক করা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Flowchart-এর আকৃতি | কাজ |
+   |---|---|
+   | Oval | শুরু ও শেষ (Start / Stop) |
+   | Parallelogram | input নেওয়া বা output দেখানো |
+   | Rectangle | হিসাব বা কাজ (process) |
+   | Diamond | হ্যাঁ/না সিদ্ধান্ত (decision) |
+   | Arrow | কোন দিকে যেতে হবে |
+
+   - Program = algorithm-কে কোনো programming language-এ লেখা রূপ।
+   - Pseudocode = algorithm-এর program-এর মতো দেখতে লেখা খসড়া।
 
    </blockquote>
    </details>

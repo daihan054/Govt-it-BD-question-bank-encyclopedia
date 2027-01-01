@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="330" viewBox="0 0 860 330" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="860" height="330" fill="#ffffff"/>
+<text x="20" y="40" font-size="18" fill="#111827" text-anchor="start" font-weight="bold">Bit</text>
+<rect x="130" y="15" width="170" height="40" rx="0" fill="#f3f4f6" stroke="#111827" stroke-width="2"/>
+<text x="215.0" y="42" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">1</text>
+<rect x="300" y="15" width="170" height="40" rx="0" fill="#f3f4f6" stroke="#111827" stroke-width="2"/>
+<text x="385.0" y="42" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">0</text>
+<rect x="470" y="15" width="170" height="40" rx="0" fill="#f3f4f6" stroke="#111827" stroke-width="2"/>
+<text x="555.0" y="42" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">1</text>
+<rect x="640" y="15" width="170" height="40" rx="0" fill="#f3f4f6" stroke="#111827" stroke-width="2"/>
+<text x="725.0" y="42" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">1</text>
+<text x="20" y="120" font-size="18" fill="#2563eb" text-anchor="start" font-weight="bold">BPSK</text>
+<rect x="130" y="85" width="170" height="60" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="215.0" y="122" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">symbol 1</text>
+<rect x="300" y="85" width="170" height="60" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="385.0" y="122" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">symbol 2</text>
+<rect x="470" y="85" width="170" height="60" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="555.0" y="122" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">symbol 3</text>
+<rect x="640" y="85" width="170" height="60" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="725.0" y="122" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">symbol 4</text>
+<line x1="215.0" y1="170" x2="289.0" y2="170.0" stroke="#2563eb" stroke-width="2.5"/>
+<polygon points="300,170 289.0,176.0 289.0,164.0" fill="#2563eb"/>
+<line x1="215.0" y1="170" x2="141.0" y2="170.0" stroke="#2563eb" stroke-width="2.5"/>
+<polygon points="130,170 141.0,164.0 141.0,176.0" fill="#2563eb"/>
+<text x="315" y="176" font-size="18" fill="#2563eb" text-anchor="start" font-weight="bold">TB = 1 bit-এর সময়</text>
+<text x="20" y="240" font-size="18" fill="#16a34a" text-anchor="start" font-weight="bold">QPSK</text>
+<rect x="130" y="205" width="340" height="60" rx="0" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="300" y="242" font-size="18" fill="#16a34a" text-anchor="middle" font-weight="bold">symbol 1 (bit 10)</text>
+<rect x="470" y="205" width="340" height="60" rx="0" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="640" y="242" font-size="18" fill="#16a34a" text-anchor="middle" font-weight="bold">symbol 2 (bit 11)</text>
+<line x1="300" y1="290" x2="459.0" y2="290.0" stroke="#16a34a" stroke-width="2.5"/>
+<polygon points="470,290 459.0,296.0 459.0,284.0" fill="#16a34a"/>
+<line x1="300" y1="290" x2="141.0" y2="290.0" stroke="#16a34a" stroke-width="2.5"/>
+<polygon points="130,290 141.0,284.0 141.0,296.0" fill="#16a34a"/>
+<text x="485" y="296" font-size="18" fill="#16a34a" text-anchor="start" font-weight="bold">TQ = 2 bit-এর সময়</text></svg>

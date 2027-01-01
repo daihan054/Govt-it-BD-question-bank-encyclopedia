@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="310" viewBox="0 0 860 310" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="860" height="310" fill="#fff"/>
+<rect x="360" y="30" width="70" height="42" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="395.0" y="56.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">30</text>
+<rect x="430" y="30" width="70" height="42" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="465.0" y="56.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">60</text>
+<text x="520" y="57" font-size="17" fill="#475569" text-anchor="start">root: শুধু পথ দেখায়</text>
+<path d="M140.0 158.0 L150.9 159.4 L147.1 149.6 z" fill="#475569"/>
+<line x1="362" y1="72" x2="147.5" y2="155.1" stroke="#475569" stroke-width="2"/>
+<rect x="40" y="160" width="100" height="46" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="90.0" y="188.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">10</text>
+<path d="M90.0 238.0 L95.3 228.3 L84.7 228.3 z" fill="#94a3b8"/>
+<line x1="90" y1="206" x2="90.0" y2="230.0" stroke="#94a3b8" stroke-width="2"/>
+<text x="90" y="258" font-size="16" fill="#475569" text-anchor="middle">record</text>
+<rect x="140" y="160" width="100" height="46" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="190.0" y="188.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">20</text>
+<path d="M190.0 238.0 L195.3 228.3 L184.7 228.3 z" fill="#94a3b8"/>
+<line x1="190" y1="206" x2="190.0" y2="230.0" stroke="#94a3b8" stroke-width="2"/>
+<text x="190" y="258" font-size="16" fill="#475569" text-anchor="middle">record</text>
+<path d="M328.0 183.0 L318.3 177.7 L318.3 188.3 z" fill="#15803d"/>
+<line x1="240" y1="183" x2="320.0" y2="183.0" stroke="#15803d" stroke-width="3"/>
+<path d="M430.0 158.0 L435.3 148.3 L424.7 148.3 z" fill="#475569"/>
+<line x1="430" y1="72" x2="430.0" y2="150.0" stroke="#475569" stroke-width="2"/>
+<rect x="330" y="160" width="100" height="46" rx="0" fill="#bbf7d0" stroke="#15803d" stroke-width="1.5"/>
+<text x="380.0" y="188.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">30</text>
+<path d="M380.0 238.0 L385.3 228.3 L374.7 228.3 z" fill="#94a3b8"/>
+<line x1="380" y1="206" x2="380.0" y2="230.0" stroke="#94a3b8" stroke-width="2"/>
+<text x="380" y="258" font-size="16" fill="#475569" text-anchor="middle">record</text>
+<rect x="430" y="160" width="100" height="46" rx="0" fill="#bbf7d0" stroke="#15803d" stroke-width="1.5"/>
+<text x="480.0" y="188.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">45</text>
+<path d="M480.0 238.0 L485.3 228.3 L474.7 228.3 z" fill="#94a3b8"/>
+<line x1="480" y1="206" x2="480.0" y2="230.0" stroke="#94a3b8" stroke-width="2"/>
+<text x="480" y="258" font-size="16" fill="#475569" text-anchor="middle">record</text>
+<path d="M618.0 183.0 L608.3 177.7 L608.3 188.3 z" fill="#15803d"/>
+<line x1="530" y1="183" x2="610.0" y2="183.0" stroke="#15803d" stroke-width="3"/>
+<path d="M720.0 158.0 L712.9 149.6 L709.1 159.4 z" fill="#475569"/>
+<line x1="498" y1="72" x2="712.5" y2="155.1" stroke="#475569" stroke-width="2"/>
+<rect x="620" y="160" width="100" height="46" rx="0" fill="#bbf7d0" stroke="#15803d" stroke-width="1.5"/>
+<text x="670.0" y="188.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">60</text>
+<path d="M670.0 238.0 L675.3 228.3 L664.7 228.3 z" fill="#94a3b8"/>
+<line x1="670" y1="206" x2="670.0" y2="230.0" stroke="#94a3b8" stroke-width="2"/>
+<text x="670" y="258" font-size="16" fill="#475569" text-anchor="middle">record</text>
+<rect x="720" y="160" width="100" height="46" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="770.0" y="188.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">80</text>
+<path d="M770.0 238.0 L775.3 228.3 L764.7 228.3 z" fill="#94a3b8"/>
+<line x1="770" y1="206" x2="770.0" y2="230.0" stroke="#94a3b8" stroke-width="2"/>
+<text x="770" y="258" font-size="16" fill="#475569" text-anchor="middle">record</text>
+<text x="430" y="294" font-size="18" fill="#15803d" text-anchor="middle" font-weight="bold">30 থেকে 60 খুঁজতে: 30-এ নামুন, তারপর leaf ধরে ডানে হাঁটুন</text>
+</svg>

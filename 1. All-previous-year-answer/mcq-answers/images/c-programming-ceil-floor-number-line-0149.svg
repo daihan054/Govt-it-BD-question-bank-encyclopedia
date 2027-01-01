@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="240" viewBox="0 0 720 240" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="720" height="240" fill="#ffffff"/>
+<path d="M60 130H660" stroke="#1c2434" fill="none" stroke-width="3"/>
+<path d="M130 115V145" stroke="#1c2434" fill="none" stroke-width="3"/>
+<text x="130" y="178" font-size="26" fill="#1c2434" text-anchor="middle" font-weight="bold">9</text>
+<path d="M590 115V145" stroke="#1c2434" fill="none" stroke-width="3"/>
+<text x="590" y="178" font-size="26" fill="#15803d" text-anchor="middle" font-weight="bold">10</text>
+<circle cx="530" cy="130" r="9" fill="#b91c1c"/>
+<text x="520.2" y="165" font-size="22" fill="#b91c1c" text-anchor="middle" font-weight="bold">9.87</text>
+<path d="M534.2 100L572.0 100.0" stroke="#15803d" fill="none" stroke-width="3"/>
+<path d="M586 100L572.0 107.0L572.0 93.0Z" stroke="#15803d" fill="#15803d" stroke-width="1"/>
+<text x="560" y="78" font-size="21" fill="#15803d" text-anchor="middle" font-weight="bold">ceil() উপরে</text>
+<path d="M516.2 100L148.0 100.0" stroke="#1d4ed8" fill="none" stroke-width="3"/>
+<path d="M134 100L148.0 93.0L148.0 107.0Z" stroke="#1d4ed8" fill="#1d4ed8" stroke-width="1"/>
+<text x="290" y="78" font-size="21" fill="#1d4ed8" text-anchor="middle" font-weight="bold">floor() নিচে</text>
+<text x="130" y="210" font-size="18" fill="#1d4ed8" text-anchor="middle">floor(9.87)</text>
+<text x="590" y="210" font-size="18" fill="#15803d" text-anchor="middle">ceil(9.87)</text>
+</svg>

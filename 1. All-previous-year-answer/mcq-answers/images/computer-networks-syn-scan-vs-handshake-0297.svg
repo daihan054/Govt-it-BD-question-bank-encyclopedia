@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="760" height="330" fill="#ffffff"/>
+<text x="190" y="30" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">Normal handshake</text>
+<text x="60" y="62" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">client</text>
+<text x="320" y="62" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">server</text>
+<line x1="60" y1="72" x2="60" y2="270" stroke="#374151" stroke-width="2"/>
+<line x1="320" y1="72" x2="320" y2="270" stroke="#374151" stroke-width="2"/>
+<line x1="62" y1="105" x2="318" y2="130" stroke="#374151" stroke-width="3"/>
+<polygon points="318.0,130.0 306.9,123.2 305.8,134.5" fill="#374151"/>
+<text x="190" y="103" font-size="18" fill="#374151" text-anchor="middle" font-weight="bold">SYN</text>
+<line x1="318" y1="165" x2="62" y2="190" stroke="#374151" stroke-width="3"/>
+<polygon points="62.0,190.0 74.2,194.5 73.1,183.2" fill="#374151"/>
+<text x="190" y="163" font-size="18" fill="#374151" text-anchor="middle" font-weight="bold">SYN-ACK</text>
+<line x1="62" y1="225" x2="318" y2="250" stroke="#16a34a" stroke-width="3"/>
+<polygon points="318.0,250.0 306.9,243.2 305.8,254.5" fill="#16a34a"/>
+<text x="190" y="223" font-size="18" fill="#16a34a" text-anchor="middle" font-weight="bold">ACK</text>
+<text x="570" y="30" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">SYN scan</text>
+<text x="440" y="62" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">scanner</text>
+<text x="700" y="62" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">server</text>
+<line x1="440" y1="72" x2="440" y2="270" stroke="#374151" stroke-width="2"/>
+<line x1="700" y1="72" x2="700" y2="270" stroke="#374151" stroke-width="2"/>
+<line x1="442" y1="105" x2="698" y2="130" stroke="#374151" stroke-width="3"/>
+<polygon points="698.0,130.0 686.9,123.2 685.8,134.5" fill="#374151"/>
+<text x="570" y="103" font-size="18" fill="#374151" text-anchor="middle" font-weight="bold">SYN</text>
+<line x1="698" y1="165" x2="442" y2="190" stroke="#374151" stroke-width="3"/>
+<polygon points="442.0,190.0 454.2,194.5 453.1,183.2" fill="#374151"/>
+<text x="570" y="163" font-size="18" fill="#374151" text-anchor="middle" font-weight="bold">SYN-ACK</text>
+<line x1="442" y1="225" x2="698" y2="250" stroke="#dc2626" stroke-width="3"/>
+<polygon points="698.0,250.0 686.9,243.2 685.8,254.5" fill="#dc2626"/>
+<text x="570" y="223" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">RST</text>
+<text x="190" y="305" font-size="17" fill="#16a34a" text-anchor="middle" font-weight="bold">connection complete</text>
+<text x="570" y="305" font-size="17" fill="#dc2626" text-anchor="middle" font-weight="bold">port open, connection cut</text>
+<line x1="380" y1="20" x2="380" y2="315" stroke="#d1d5db" stroke-width="2"/>
+</svg>

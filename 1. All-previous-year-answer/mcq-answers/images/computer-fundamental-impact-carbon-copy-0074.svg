@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="760" height="300" fill="#ffffff"/>
+<text x="190" y="32" font-size="18" font-weight="bold" fill="#166534" text-anchor="middle">Dot matrix (চাপ দেয়)</text>
+<text x="570" y="32" font-size="18" font-weight="bold" fill="#475569" text-anchor="middle">Inkjet (চাপ নেই)</text>
+<rect x="165" y="50" width="50" height="50" fill="#ea580c"/><path d="M183 100h14v34h-14z" fill="#7c2d12"/>
+<text x="120" y="82" font-size="17" fill="#c2410c" text-anchor="middle">pin</text>
+<rect x="60" y="138" width="260" height="16" fill="#e0f2fe" stroke="#0369a1"/><rect x="60" y="160" width="260" height="8" fill="#1e293b"/><rect x="60" y="174" width="260" height="16" fill="#e0f2fe" stroke="#0369a1"/>
+<g fill="#dc2626"><circle cx="190" cy="146" r="6"/><circle cx="190" cy="182" r="6"/></g>
+<text x="190" y="225" font-size="17" fill="#111827" text-anchor="middle">কাগজ, carbon, কাগজ</text>
+<text x="190" y="255" font-size="17" font-weight="bold" fill="#166534" text-anchor="middle">দুই কাগজেই দাগ পড়ে</text>
+<rect x="545" y="50" width="50" height="45" fill="#94a3b8"/><g fill="#2563eb"><circle cx="570" cy="107" r="4"/><circle cx="570" cy="122" r="4"/></g>
+<text x="640" y="118" font-size="17" fill="#2563eb" text-anchor="middle">কালির ফোঁটা</text>
+<rect x="440" y="138" width="260" height="16" fill="#e0f2fe" stroke="#0369a1"/><rect x="440" y="160" width="260" height="8" fill="#1e293b"/><rect x="440" y="174" width="260" height="16" fill="#e0f2fe" stroke="#0369a1"/>
+<circle cx="570" cy="146" r="6" fill="#dc2626"/>
+<text x="570" y="225" font-size="17" fill="#111827" text-anchor="middle">কাগজ, carbon, কাগজ</text>
+<text x="570" y="255" font-size="17" font-weight="bold" fill="#475569" text-anchor="middle">শুধু উপরের কাগজে দাগ</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="290" viewBox="0 0 760 290" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="760" height="290" fill="#ffffff"/>
+<path d="M70 60L230 60" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M70 60L70 210" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M230 60L230 210" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M230 60L70 210" fill="none" stroke="#475569" stroke-width="2.5"/>
+<circle cx="70" cy="60" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="70" y="67" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">0</text>
+<circle cx="230" cy="60" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="230" y="67" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="230" cy="210" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="230" y="217" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="70" cy="210" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="70" y="217" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">3</text>
+<text x="150" y="275" font-size="18" fill="#1c2434" text-anchor="middle" font-weight="bold">graph</text>
+<text x="570" y="275" font-size="18" fill="#1c2434" text-anchor="middle" font-weight="bold">adjacency list</text>
+<path d="M290 135L344.0 135.0" fill="none" stroke="#475569" stroke-width="2.5"/><path d="M350 135L340.1 130.2L340.1 139.8Z" fill="#475569"/>
+<rect x="380" y="30" width="50" height="40" rx="4" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/>
+<text x="405" y="57" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">0</text>
+<path d="M430 50L462.0 50.0" fill="none" stroke="#475569" stroke-width="2.5"/><path d="M468 50L458.1 45.2L458.1 54.8Z" fill="#475569"/>
+<rect x="470" y="30" width="50" height="40" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/>
+<text x="495" y="57" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">1</text>
+<path d="M520 50L552.0 50.0" fill="none" stroke="#475569" stroke-width="2.5"/><path d="M558 50L548.1 45.2L548.1 54.8Z" fill="#475569"/>
+<rect x="560" y="30" width="50" height="40" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/>
+<text x="585" y="57" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">3</text>
+<rect x="380" y="85" width="50" height="40" rx="4" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/>
+<text x="405" y="112" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">1</text>
+<path d="M430 105L462.0 105.0" fill="none" stroke="#475569" stroke-width="2.5"/><path d="M468 105L458.1 100.2L458.1 109.8Z" fill="#475569"/>
+<rect x="470" y="85" width="50" height="40" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/>
+<text x="495" y="112" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">0</text>
+<path d="M520 105L552.0 105.0" fill="none" stroke="#475569" stroke-width="2.5"/><path d="M558 105L548.1 100.2L548.1 109.8Z" fill="#475569"/>
+<rect x="560" y="85" width="50" height="40" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/>
+<text x="585" y="112" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">2</text>
+<path d="M610 105L642.0 105.0" fill="none" stroke="#475569" stroke-width="2.5"/><path d="M648 105L638.1 100.2L638.1 109.8Z" fill="#475569"/>
+<rect x="650" y="85" width="50" height="40" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/>
+<text x="675" y="112" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">3</text>
+<rect x="380" y="140" width="50" height="40" rx="4" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/>
+<text x="405" y="167" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">2</text>
+<path d="M430 160L462.0 160.0" fill="none" stroke="#475569" stroke-width="2.5"/><path d="M468 160L458.1 155.2L458.1 164.8Z" fill="#475569"/>
+<rect x="470" y="140" width="50" height="40" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/>
+<text x="495" y="167" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">1</text>
+<rect x="380" y="195" width="50" height="40" rx="4" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/>
+<text x="405" y="222" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">3</text>
+<path d="M430 215L462.0 215.0" fill="none" stroke="#475569" stroke-width="2.5"/><path d="M468 215L458.1 210.2L458.1 219.8Z" fill="#475569"/>
+<rect x="470" y="195" width="50" height="40" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/>
+<text x="495" y="222" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">0</text>
+<path d="M520 215L552.0 215.0" fill="none" stroke="#475569" stroke-width="2.5"/><path d="M558 215L548.1 210.2L548.1 219.8Z" fill="#475569"/>
+<rect x="560" y="195" width="50" height="40" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/>
+<text x="585" y="222" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">1</text>
+</svg>

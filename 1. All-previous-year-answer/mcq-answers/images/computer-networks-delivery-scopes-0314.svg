@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="330" viewBox="0 0 880 330" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="880" height="330" fill="#ffffff"/><rect x="10" y="20" width="140" height="56" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="80.0" y="42.8" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Browser</text>
+<text x="80.0" y="64.4" font-size="16" fill="#111827" text-anchor="middle">(process)</text>
+<rect x="730" y="20" width="140" height="56" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="800.0" y="42.8" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Web server</text>
+<text x="800.0" y="64.4" font-size="16" fill="#111827" text-anchor="middle">(process)</text>
+<rect x="10" y="100" width="140" height="56" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="80.0" y="133.9" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">Host A</text>
+<rect x="260" y="100" width="130" height="56" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="325.0" y="133.9" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">Router 1</text>
+<rect x="490" y="100" width="130" height="56" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="555.0" y="133.9" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">Router 2</text>
+<rect x="730" y="100" width="140" height="56" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="800.0" y="133.9" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">Host B</text>
+<line x1="80" y1="76" x2="80" y2="100" stroke="#7c3aed" stroke-width="2.5"/>
+<line x1="800" y1="76" x2="800" y2="100" stroke="#7c3aed" stroke-width="2.5"/>
+<line x1="150" y1="128" x2="260" y2="128" stroke="#6b7280" stroke-width="2"/>
+<line x1="390" y1="128" x2="490" y2="128" stroke="#6b7280" stroke-width="2"/>
+<line x1="620" y1="128" x2="730" y2="128" stroke="#6b7280" stroke-width="2"/>
+<line x1="150" y1="185" x2="258" y2="185" stroke="#ea580c" stroke-width="2.5"/>
+<polygon points="258.0,185.0 248.1,180.2 248.1,189.8" fill="#ea580c"/>
+<line x1="390" y1="185" x2="488" y2="185" stroke="#ea580c" stroke-width="2.5"/>
+<polygon points="488.0,185.0 478.1,180.2 478.1,189.8" fill="#ea580c"/>
+<line x1="620" y1="185" x2="728" y2="185" stroke="#ea580c" stroke-width="2.5"/>
+<polygon points="728.0,185.0 718.1,180.2 718.1,189.8" fill="#ea580c"/>
+<text x="440" y="212" font-size="17" fill="#ea580c" text-anchor="middle" font-weight="bold">Data Link: এক node থেকে পাশের node</text>
+<line x1="80" y1="240" x2="798" y2="240" stroke="#2563eb" stroke-width="2.5"/>
+<polygon points="798.0,240.0 788.1,235.2 788.1,244.8" fill="#2563eb"/>
+<text x="440" y="265" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">Network: host থেকে host</text>
+<line x1="80" y1="290" x2="798" y2="290" stroke="#7c3aed" stroke-width="4"/>
+<polygon points="798.0,290.0 788.1,285.2 788.1,294.8" fill="#7c3aed"/>
+<text x="440" y="318" font-size="17" fill="#7c3aed" text-anchor="middle" font-weight="bold">Transport: process থেকে process, পুরো message</text></svg>

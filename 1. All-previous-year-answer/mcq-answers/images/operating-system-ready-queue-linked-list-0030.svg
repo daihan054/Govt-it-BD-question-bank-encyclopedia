@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="250" viewBox="0 0 840 250" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="840" height="250" fill="#ffffff"/>
+<rect x="20" y="60" width="130" height="90" rx="6" fill="#fff3b0" stroke="#333" stroke-width="2"/>
+<text x="85" y="99.8" font-size="18" text-anchor="middle" fill="#111">head</text>
+<text x="85" y="122.8" font-size="18" text-anchor="middle" fill="#111">tail</text>
+<rect x="210" y="60" width="120" height="90" rx="6" fill="#c8f0d0" stroke="#333" stroke-width="2"/>
+<text x="270" y="99.8" font-size="18" text-anchor="middle" fill="#111">PCB</text>
+<text x="270" y="122.8" font-size="18" text-anchor="middle" fill="#111">P3</text>
+<rect x="330" y="60" width="60" height="90" rx="6" fill="#ffffff" stroke="#333" stroke-width="2"/>
+<text x="360" y="110.6" font-size="16" text-anchor="middle" fill="#111">next</text>
+<polyline points="390,105 423,105" fill="none" stroke="#333" stroke-width="3"/>
+<polygon points="423.0,105.0 411.3,99.3 411.3,110.7" fill="#333"/>
+<rect x="425" y="60" width="120" height="90" rx="6" fill="#cfe2ff" stroke="#333" stroke-width="2"/>
+<text x="485" y="99.8" font-size="18" text-anchor="middle" fill="#111">PCB</text>
+<text x="485" y="122.8" font-size="18" text-anchor="middle" fill="#111">P7</text>
+<rect x="545" y="60" width="60" height="90" rx="6" fill="#ffffff" stroke="#333" stroke-width="2"/>
+<text x="575" y="110.6" font-size="16" text-anchor="middle" fill="#111">next</text>
+<polyline points="605,105 638,105" fill="none" stroke="#333" stroke-width="3"/>
+<polygon points="638.0,105.0 626.3,99.3 626.3,110.7" fill="#333"/>
+<rect x="640" y="60" width="120" height="90" rx="6" fill="#ffe0b8" stroke="#333" stroke-width="2"/>
+<text x="700" y="99.8" font-size="18" text-anchor="middle" fill="#111">PCB</text>
+<text x="700" y="122.8" font-size="18" text-anchor="middle" fill="#111">P2</text>
+<rect x="760" y="60" width="60" height="90" rx="6" fill="#ffffff" stroke="#333" stroke-width="2"/>
+<text x="790" y="110.6" font-size="16" text-anchor="middle" fill="#111">NULL</text>
+<polyline points="150,93 208,93" fill="none" stroke="#333" stroke-width="3"/>
+<polygon points="208.0,93.0 196.3,87.3 196.3,98.7" fill="#333"/>
+<polyline points="85,150 85,205 700,205 700,153" fill="none" stroke="#333" stroke-width="3"/>
+<polygon points="700.0,153.0 694.3,164.7 705.7,164.7" fill="#333"/>
+<text x="400" y="193" font-size="18" text-anchor="middle" fill="#111">tail শেষ PCB-কে দেখায়</text>
+<text x="400" y="34" font-size="19" text-anchor="middle" fill="#111" font-weight="bold">Ready queue: প্রতিটি PCB পরেরটির address রাখে</text>
+</svg>

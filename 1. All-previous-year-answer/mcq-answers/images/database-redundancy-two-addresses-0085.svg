@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="250" viewBox="0 0 820 250" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="820" height="250" fill="#fff"/>
+<text x="200" y="28" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Customers file</text>
+<rect x="60" y="42" width="120" height="32" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="120.0" y="64.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">name</text>
+<rect x="180" y="42" width="170" height="32" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="265.0" y="64.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">address</text>
+<rect x="60" y="74" width="120" height="32" rx="0" fill="#dcfce7" stroke="#475569" stroke-width="1.5"/>
+<text x="120.0" y="96.0" font-size="16" fill="#0f172a" text-anchor="middle">Rahim</text>
+<rect x="180" y="74" width="170" height="32" rx="0" fill="#dcfce7" stroke="#475569" stroke-width="1.5"/>
+<text x="265.0" y="96.0" font-size="16" fill="#0f172a" text-anchor="middle">Sylhet (নতুন)</text>
+<text x="620" y="28" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Orders file</text>
+<rect x="480" y="42" width="120" height="32" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="540.0" y="64.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">name</text>
+<rect x="600" y="42" width="170" height="32" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="685.0" y="64.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">address</text>
+<rect x="480" y="74" width="120" height="32" rx="0" fill="#fee2e2" stroke="#475569" stroke-width="1.5"/>
+<text x="540.0" y="96.0" font-size="16" fill="#0f172a" text-anchor="middle">Rahim</text>
+<rect x="600" y="74" width="170" height="32" rx="0" fill="#fee2e2" stroke="#475569" stroke-width="1.5"/>
+<text x="685.0" y="96.0" font-size="16" fill="#0f172a" text-anchor="middle">Dhaka (পুরনো)</text>
+<text x="205" y="135" font-size="16" fill="#15803d" text-anchor="middle" font-weight="bold">এখানে update হলো</text>
+<text x="625" y="135" font-size="16" fill="#b91c1c" text-anchor="middle" font-weight="bold">এখানে কেউ বদলায়নি</text>
+<rect x="20" y="170" width="370" height="50" rx="8" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="205.0" y="201.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">Redundancy: একই তথ্য দুই জায়গায়</text>
+<rect x="430" y="170" width="370" height="50" rx="8" fill="#fee2e2" stroke="#475569" stroke-width="1.5"/>
+<text x="615.0" y="201.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">Inconsistency: দুই মান আলাদা</text>
+<line x1="394" y1="195" x2="416.0" y2="195.0" stroke="#475569" stroke-width="2.5"/><path d="M426 195 L416.0 201.0 L416.0 189.0 z" fill="#475569"/>
+</svg>

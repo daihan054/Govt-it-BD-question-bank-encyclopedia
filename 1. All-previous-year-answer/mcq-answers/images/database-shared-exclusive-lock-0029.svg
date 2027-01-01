@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="290" viewBox="0 0 860 290" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="860" height="290" fill="#fff"/>
+<rect x="20" y="16" width="400" height="258" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="220" y="46" font-size="18" fill="#0f172a" text-anchor="middle" font-weight="bold">T1-এর হাতে S lock (shared)</text>
+<circle cx="90" cy="140" r="38" fill="#dbeafe" stroke="#475569" stroke-width="2"/>
+<text x="90" y="147" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="bold">T1</text>
+<rect x="310" y="102" width="80" height="76" rx="6" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="350" y="147" font-size="22" fill="#0f172a" text-anchor="middle" font-weight="bold">Q</text>
+<line x1="134" y1="122" x2="296" y2="122" stroke="#15803d" stroke-width="2"/>
+<path d="M304 122 l-11 -6 v12 z" fill="#15803d"/>
+<text x="218" y="112" font-size="16" fill="#15803d" text-anchor="middle" font-weight="bold">read: পারে</text>
+<line x1="134" y1="162" x2="296" y2="162" stroke="#b91c1c" stroke-width="2"/>
+<path d="M304 162 l-11 -6 v12 z" fill="#b91c1c"/>
+<text x="218" y="186" font-size="16" fill="#b91c1c" text-anchor="middle" font-weight="bold">write: পারে না</text>
+<text x="220" y="232" font-size="16" fill="#0f172a" text-anchor="middle">অন্যরাও S lock নিতে পারে</text>
+<text x="220" y="258" font-size="16" fill="#475569" text-anchor="middle">(একসঙ্গে পড়া নিরাপদ)</text>
+<rect x="440" y="16" width="400" height="258" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="640" y="46" font-size="18" fill="#0f172a" text-anchor="middle" font-weight="bold">T2-এর হাতে X lock (exclusive)</text>
+<circle cx="510" cy="140" r="38" fill="#fef3c7" stroke="#475569" stroke-width="2"/>
+<text x="510" y="147" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="bold">T2</text>
+<rect x="730" y="102" width="80" height="76" rx="6" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="770" y="147" font-size="22" fill="#0f172a" text-anchor="middle" font-weight="bold">R</text>
+<line x1="554" y1="122" x2="716" y2="122" stroke="#15803d" stroke-width="2"/>
+<path d="M724 122 l-11 -6 v12 z" fill="#15803d"/>
+<text x="638" y="112" font-size="16" fill="#15803d" text-anchor="middle" font-weight="bold">read: পারে</text>
+<line x1="554" y1="162" x2="716" y2="162" stroke="#15803d" stroke-width="2"/>
+<path d="M724 162 l-11 -6 v12 z" fill="#15803d"/>
+<text x="638" y="186" font-size="16" fill="#15803d" text-anchor="middle" font-weight="bold">write: পারে</text>
+<text x="640" y="232" font-size="16" fill="#0f172a" text-anchor="middle">অন্য কেউ কোনো lock পায় না</text>
+<text x="640" y="258" font-size="16" fill="#475569" text-anchor="middle">(একা কাজ করে)</text>
+</svg>

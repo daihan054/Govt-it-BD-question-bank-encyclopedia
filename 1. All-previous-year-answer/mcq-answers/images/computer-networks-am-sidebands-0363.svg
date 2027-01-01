@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="340" viewBox="0 0 720 340" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="720" height="340" fill="#ffffff"/>
+<line x1="60" y1="220" x2="665" y2="220" stroke="#0f172a" stroke-width="3"/>
+<g stroke-width="10"><line x1="180" y1="218" x2="180" y2="135" stroke="#f59e0b"/><line x1="360" y1="218" x2="360" y2="65" stroke="#2563eb"/><line x1="540" y1="218" x2="540" y2="135" stroke="#f59e0b"/></g>
+<g text-anchor="middle" font-size="18"><text x="180" y="120">Lower sideband</text><text x="360" y="48" font-weight="bold">Carrier</text><text x="540" y="120">Upper sideband</text><text x="180" y="250">990 kHz</text><text x="360" y="250">1000 kHz</text><text x="540" y="250">1010 kHz</text></g>
+<line x1="190" y1="284" x2="530" y2="284" stroke="#16a34a" stroke-width="4"/>
+<path d="M178 284 L194 275 L194 293 Z M542 284 L526 275 L526 293 Z" fill="#16a34a"/>
+<text x="360" y="318" text-anchor="middle" font-size="20" font-weight="bold" fill="#15803d">Bandwidth = 20 kHz</text>
+</svg>

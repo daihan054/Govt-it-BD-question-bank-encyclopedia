@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="760" height="330" fill="#ffffff"/>
+<line x1="80.0" y1="160.0" x2="260.0" y2="70.0" stroke="#b91c1c" stroke-width="3" stroke-dasharray="7 6"/>
+<line x1="260.0" y1="70.0" x2="480.0" y2="70.0" stroke="#b91c1c" stroke-width="3" stroke-dasharray="7 6"/>
+<line x1="480.0" y1="70.0" x2="660.0" y2="160.0" stroke="#b91c1c" stroke-width="3" stroke-dasharray="7 6"/>
+<line x1="80.0" y1="160.0" x2="370.0" y2="250.0" stroke="#15803d" stroke-width="5"/>
+<line x1="370.0" y1="250.0" x2="660.0" y2="160.0" stroke="#15803d" stroke-width="5"/>
+<circle cx="80" cy="160" r="24" fill="#dcfce7" stroke="#1c2434" stroke-width="2.5"/>
+<text x="80" y="167" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">S</text>
+<circle cx="260" cy="70" r="24" fill="#fff" stroke="#1c2434" stroke-width="2.5"/>
+<text x="260" y="77" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="480" cy="70" r="24" fill="#fff" stroke="#1c2434" stroke-width="2.5"/>
+<text x="480" y="77" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="660" cy="160" r="24" fill="#dcfce7" stroke="#1c2434" stroke-width="2.5"/>
+<text x="660" y="167" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">T</text>
+<circle cx="370" cy="250" r="24" fill="#dcfce7" stroke="#1c2434" stroke-width="2.5"/>
+<text x="370" y="257" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">C</text>
+<text x="370" y="34" font-size="20" fill="#b91c1c" text-anchor="middle" font-weight="bold">S-A-B-T: 3টি edge</text>
+<text x="370" y="312" font-size="20" fill="#15803d" text-anchor="middle" font-weight="bold">S-C-T: 2টি edge (সবচেয়ে ছোট)</text>
+</svg>

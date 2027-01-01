@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="800" height="400" fill="#ffffff"/>
+<polygon points="400,30 540,100 400,170 260,100" fill="#eff6ff" stroke="#1d4ed8" stroke-width="3"/>
+<text x="400" y="107" font-size="22" fill="#1c2434" text-anchor="middle" font-weight="bold">A OR B ?</text>
+<path d="M260 100L170 100" stroke="#15803d" stroke-width="3" fill="none"/>
+<path d="M170 100L170 167" stroke="#15803d" stroke-width="3" fill="none"/>
+<polygon points="170.0,180.0 163.0,167.0 177.0,167.0" fill="#15803d"/>
+<path d="M540 100L630 100" stroke="#b91c1c" stroke-width="3" fill="none"/>
+<path d="M630 100L630 167" stroke="#b91c1c" stroke-width="3" fill="none"/>
+<polygon points="630.0,180.0 623.0,167.0 637.0,167.0" fill="#b91c1c"/>
+<text x="210" y="88" font-size="19" fill="#15803d" text-anchor="middle" font-weight="bold">True</text>
+<text x="590" y="88" font-size="19" fill="#b91c1c" text-anchor="middle" font-weight="bold">False</text>
+<rect x="60" y="180" width="220" height="60" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="170" y="217.35" font-size="21" fill="#1c2434" text-anchor="middle" font-weight="bold">X = X + 1</text>
+<rect x="520" y="180" width="220" height="60" rx="10" fill="#fef2f2" stroke="#b91c1c" stroke-width="2"/>
+<text x="630" y="217.35" font-size="21" fill="#1c2434" text-anchor="middle" font-weight="bold">X = X − 1</text>
+<text x="170" y="280" font-size="17" fill="#64748b" text-anchor="middle">এই পথে যায়:</text>
+<text x="630" y="280" font-size="17" fill="#64748b" text-anchor="middle">এই পথে যায়:</text>
+<text x="170" y="312" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">(F,T)  (T,F)  (T,T)</text>
+<text x="630" y="312" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">(F,F)</text>
+<text x="400" y="368" font-size="20" fill="#1d4ed8" text-anchor="middle" font-weight="bold">Set d = (F,F) + (T,T), তাই দুটি branch-ই চলে</text>
+</svg>

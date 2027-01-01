@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="370" viewBox="0 0 820 370" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="820" height="370" fill="#ffffff"/>
+<text x="190" y="35" font-size="18" fill="#0f172a" text-anchor="middle" font-weight="bold">T1 (টাকা তোলে)</text>
+<text x="410" y="35" font-size="18" fill="#0f172a" text-anchor="middle" font-weight="bold">balance</text>
+<text x="640" y="35" font-size="18" fill="#0f172a" text-anchor="middle" font-weight="bold">T2 (balance পড়ে)</text>
+<rect x="70" y="60" width="240" height="44" rx="5" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="190.0" y="87.95" font-size="17" fill="#0f172a" text-anchor="middle">write balance = 90</text>
+<rect x="365" y="60" width="90" height="44" rx="5" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="410.0" y="87.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">90</text>
+<rect x="520" y="125" width="240" height="44" rx="5" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="640.0" y="152.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">read: 90 পেল</text>
+<rect x="365" y="125" width="90" height="44" rx="5" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="410.0" y="152.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">90</text>
+<rect x="70" y="190" width="240" height="44" rx="5" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="190.0" y="217.95" font-size="17" fill="#0f172a" text-anchor="middle">rollback (commit হয়নি)</text>
+<rect x="365" y="190" width="90" height="44" rx="5" fill="#dcfce7" stroke="#475569" stroke-width="1.5"/>
+<text x="410.0" y="217.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">100</text>
+<rect x="520" y="255" width="240" height="44" rx="5" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="640.0" y="282.95" font-size="17" fill="#0f172a" text-anchor="middle">90 ধরে হিসাব করছে</text>
+<rect x="365" y="255" width="90" height="44" rx="5" fill="#dcfce7" stroke="#475569" stroke-width="1.5"/>
+<text x="410.0" y="282.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">100</text>
+<line x1="312" y1="82" x2="351.0" y2="82.0" stroke="#475569" stroke-width="2.5"/>
+<polygon points="363,82 351.0,89.0 351.0,75.0" fill="#475569"/>
+<line x1="457" y1="147" x2="506.0" y2="147.0" stroke="#b91c1c" stroke-width="2.5"/>
+<polygon points="518,147 506.0,154.0 506.0,140.0" fill="#b91c1c"/>
+<line x1="312" y1="212" x2="351.0" y2="212.0" stroke="#475569" stroke-width="2.5"/>
+<polygon points="363,212 351.0,219.0 351.0,205.0" fill="#475569"/>
+<line x1="35" y1="60" x2="35.0" y2="288.0" stroke="#475569" stroke-width="2.5"/>
+<polygon points="35,300 28.0,288.0 42.0,288.0" fill="#475569"/>
+<text x="35" y="325" font-size="16" fill="#0f172a" text-anchor="middle">সময়</text>
+<text x="420" y="340" font-size="17" fill="#b91c1c" text-anchor="middle" font-weight="bold">আসল balance 100, কিন্তু T2-এর হাতে 90: এটাই dirty read</text>
+</svg>

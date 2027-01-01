@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="320" viewBox="0 0 800 320" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="800" height="320" fill="#ffffff"/>
+<path d="M440 50L290 140" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M440 50L590 140" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M290 140L215 230" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M290 140L365 230" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M590 140L515 230" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M590 140L665 230" fill="none" stroke="#475569" stroke-width="2.5"/>
+<circle cx="440" cy="50" r="26" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/><text x="440" y="57" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold"></text>
+<circle cx="290" cy="140" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="290" y="147" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold"></text>
+<circle cx="590" cy="140" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="590" y="147" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold"></text>
+<circle cx="215" cy="230" r="26" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/><text x="215" y="237" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold"></text>
+<circle cx="365" cy="230" r="26" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/><text x="365" y="237" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold"></text>
+<circle cx="515" cy="230" r="26" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/><text x="515" y="237" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold"></text>
+<circle cx="665" cy="230" r="26" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/><text x="665" y="237" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold"></text>
+<text x="20" y="57" font-size="18" fill="#15803d" text-anchor="start" font-weight="bold">level 0: 1টি</text>
+<text x="20" y="147" font-size="18" fill="#1d4ed8" text-anchor="start" font-weight="bold">level 1: 2টি</text>
+<text x="20" y="237" font-size="18" fill="#c2410c" text-anchor="start" font-weight="bold">level 2: 4টি</text>
+<text x="400" y="302" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">height 2: 1 + 2 + 4 = 7 = 2³ − 1</text>
+</svg>

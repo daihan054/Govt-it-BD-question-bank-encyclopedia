@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="270" viewBox="0 0 760 270" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="760" height="270" fill="#fff"/>
+<rect x="20" y="85" width="190" height="100" rx="8" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="115.0" y="129.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">Master site (ঢাকা)</text>
+<text x="115.0" y="153.0" font-size="16" fill="#0f172a" text-anchor="middle">আসল table</text>
+<rect x="400" y="25" width="190" height="90" rx="8" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/>
+<text x="495.0" y="64.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">Materialized view</text>
+<text x="495.0" y="88.0" font-size="16" fill="#0f172a" text-anchor="middle">চট্টগ্রামে কপি</text>
+<line x1="665.0" y1="70.0" x2="601.0" y2="70.0" stroke="#1d4ed8" stroke-width="2.2"/>
+<path d="M592.0 70.0 L602.8 75.2 L602.8 64.8 z" fill="#1d4ed8"/>
+<text x="705" y="75" font-size="16" fill="#0f172a" text-anchor="middle">user</text>
+<rect x="400" y="155" width="190" height="90" rx="8" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/>
+<text x="495.0" y="194.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">Materialized view</text>
+<text x="495.0" y="218.0" font-size="16" fill="#0f172a" text-anchor="middle">খুলনায় কপি</text>
+<line x1="665.0" y1="200.0" x2="601.0" y2="200.0" stroke="#1d4ed8" stroke-width="2.2"/>
+<path d="M592.0 200.0 L602.8 205.2 L602.8 194.8 z" fill="#1d4ed8"/>
+<text x="705" y="205" font-size="16" fill="#0f172a" text-anchor="middle">user</text>
+<line x1="212.0" y1="115.0" x2="389.2" y2="74.0" stroke="#15803d" stroke-width="2.2"/>
+<path d="M398.0 72.0 L386.3 69.3 L388.6 79.5 z" fill="#15803d"/>
+<line x1="212.0" y1="155.0" x2="389.2" y2="196.0" stroke="#15803d" stroke-width="2.2"/>
+<path d="M398.0 198.0 L388.6 190.5 L386.3 200.7 z" fill="#15803d"/>
+<text x="300" y="66" font-size="16" fill="#15803d" text-anchor="middle" font-weight="bold">refresh</text>
+<text x="300" y="218" font-size="16" fill="#15803d" text-anchor="middle" font-weight="bold">refresh</text>
+</svg>

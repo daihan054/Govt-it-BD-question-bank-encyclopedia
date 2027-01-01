@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="300" viewBox="0 0 800 300" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="800" height="300" fill="#ffffff"/>
+<text x="90" y="50" font-size="18" fill="#1c2434" text-anchor="middle" font-weight="bold">key</text>
+<rect x="30" y="120" width="120" height="56" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="90.0" y="156.4" font-size="24" fill="#1c2434" text-anchor="middle" font-weight="bold">47</text>
+<text x="330" y="50" font-size="18" fill="#1c2434" text-anchor="middle" font-weight="bold">hash function</text>
+<rect x="230" y="120" width="200" height="56" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="330.0" y="155.7" font-size="22" fill="#1c2434" text-anchor="middle">47 % 10 = 7</text>
+<line x1="150.0" y1="148.0" x2="226.0" y2="148.0" stroke="#64748b" stroke-width="2.5"/>
+<polygon points="226.0,148.0 215.2,142.8 215.2,153.2" fill="#64748b"/>
+<line x1="430.0" y1="148.0" x2="610.0" y2="227.0" stroke="#15803d" stroke-width="3"/>
+<polygon points="610.0,227.0 602.2,217.9 598.0,227.4" fill="#15803d"/>
+<text x="690" y="28" font-size="18" fill="#1c2434" text-anchor="middle" font-weight="bold">hash table</text>
+<rect x="650" y="40" width="110" height="25" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="705.0" y="58.45" font-size="17" fill="#1c2434" text-anchor="middle">20</text>
+<text x="630" y="58" font-size="17" fill="#1c2434" text-anchor="middle">0</text>
+<rect x="650" y="65" width="110" height="25" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="705.0" y="83.45" font-size="17" fill="#1c2434" text-anchor="middle"></text>
+<text x="630" y="83" font-size="17" fill="#1c2434" text-anchor="middle">1</text>
+<rect x="650" y="90" width="110" height="25" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="705.0" y="108.45" font-size="17" fill="#1c2434" text-anchor="middle"></text>
+<text x="630" y="108" font-size="17" fill="#1c2434" text-anchor="middle">2</text>
+<rect x="650" y="115" width="110" height="25" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="705.0" y="133.45" font-size="17" fill="#1c2434" text-anchor="middle">63</text>
+<text x="630" y="133" font-size="17" fill="#1c2434" text-anchor="middle">3</text>
+<rect x="650" y="140" width="110" height="25" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="705.0" y="158.45" font-size="17" fill="#1c2434" text-anchor="middle"></text>
+<text x="630" y="158" font-size="17" fill="#1c2434" text-anchor="middle">4</text>
+<rect x="650" y="165" width="110" height="25" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="705.0" y="183.45" font-size="17" fill="#1c2434" text-anchor="middle"></text>
+<text x="630" y="183" font-size="17" fill="#1c2434" text-anchor="middle">5</text>
+<rect x="650" y="190" width="110" height="25" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="705.0" y="208.45" font-size="17" fill="#1c2434" text-anchor="middle"></text>
+<text x="630" y="208" font-size="17" fill="#1c2434" text-anchor="middle">6</text>
+<rect x="650" y="215" width="110" height="25" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="705.0" y="233.45" font-size="17" fill="#1c2434" text-anchor="middle" font-weight="bold">47</text>
+<text x="630" y="233" font-size="17" fill="#1c2434" text-anchor="middle">7</text>
+<rect x="650" y="240" width="110" height="25" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="705.0" y="258.45" font-size="17" fill="#1c2434" text-anchor="middle"></text>
+<text x="630" y="258" font-size="17" fill="#1c2434" text-anchor="middle">8</text>
+<rect x="650" y="265" width="110" height="25" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="705.0" y="283.45" font-size="17" fill="#1c2434" text-anchor="middle"></text>
+<text x="630" y="283" font-size="17" fill="#1c2434" text-anchor="middle">9</text>
+<text x="330" y="220" font-size="18" fill="#15803d" text-anchor="middle" font-weight="bold">সরাসরি slot 7-এ</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="290" viewBox="0 0 740 290" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="18">
+<rect width="740" height="290" fill="#ffffff"/>
+<rect x="8" y="10" width="724" height="60" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+<rect x="20" y="20" width="110" height="40" rx="6" fill="#bfdbfe"/><text x="75" y="46" text-anchor="middle">(You) do</text>
+<text x="158" y="46" text-anchor="middle" fill="#b91c1c" font-weight="bold">or</text>
+<rect x="186" y="20" width="120" height="40" rx="6" fill="#bfdbfe"/><text x="246" y="46" text-anchor="middle">(you) die</text>
+<text x="600" y="46" text-anchor="middle" fill="#15803d" font-weight="bold">compound</text>
+<rect x="20" y="88" width="110" height="40" rx="6" fill="#bfdbfe"/><text x="75" y="114" text-anchor="middle">Look</text>
+<rect x="140" y="88" width="190" height="40" rx="6" fill="#fde68a"/><text x="235" y="114" text-anchor="middle">before you leap</text>
+<text x="600" y="114" text-anchor="middle">complex</text>
+<rect x="20" y="156" width="110" height="40" rx="6" fill="#bfdbfe"/><text x="75" y="182" text-anchor="middle">All's well</text>
+<rect x="140" y="156" width="190" height="40" rx="6" fill="#fde68a"/><text x="235" y="182" text-anchor="middle">that ends well</text>
+<text x="600" y="182" text-anchor="middle">complex</text>
+<rect x="20" y="224" width="400" height="40" rx="6" fill="#bfdbfe"/><text x="220" y="250" text-anchor="middle">A drowning man catches at a straw</text>
+<text x="600" y="250" text-anchor="middle">simple</text>
+</svg>

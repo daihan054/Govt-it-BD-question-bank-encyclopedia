@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="320" viewBox="0 0 800 320" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="800" height="320" fill="#ffffff"/>
+<path d="M110 60L70 130" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M70 130L30 200" fill="none" stroke="#475569" stroke-width="2.5"/>
+<circle cx="110" cy="60" r="17" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/><text x="110" y="67" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold"></text>
+<circle cx="70" cy="130" r="17" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="70" y="137" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold"></text>
+<circle cx="30" cy="200" r="17" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="30" y="207" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold"></text>
+<text x="85" y="255" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">1</text>
+<path d="M250 60L200 130" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M200 130L250 200" fill="none" stroke="#475569" stroke-width="2.5"/>
+<circle cx="250" cy="60" r="17" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/><text x="250" y="67" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold"></text>
+<circle cx="200" cy="130" r="17" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="200" y="137" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold"></text>
+<circle cx="250" cy="200" r="17" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="250" y="207" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold"></text>
+<text x="225" y="255" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">2</text>
+<path d="M400 60L355 130" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M400 60L445 130" fill="none" stroke="#475569" stroke-width="2.5"/>
+<circle cx="400" cy="60" r="17" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/><text x="400" y="67" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold"></text>
+<circle cx="355" cy="130" r="17" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="355" y="137" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold"></text>
+<circle cx="445" cy="130" r="17" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="445" y="137" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold"></text>
+<text x="400" y="255" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">3</text>
+<path d="M545 60L595 130" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M595 130L545 200" fill="none" stroke="#475569" stroke-width="2.5"/>
+<circle cx="545" cy="60" r="17" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/><text x="545" y="67" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold"></text>
+<circle cx="595" cy="130" r="17" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="595" y="137" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold"></text>
+<circle cx="545" cy="200" r="17" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="545" y="207" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold"></text>
+<text x="570" y="255" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">4</text>
+<path d="M680 60L720 130" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M720 130L760 200" fill="none" stroke="#475569" stroke-width="2.5"/>
+<circle cx="680" cy="60" r="17" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/><text x="680" y="67" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold"></text>
+<circle cx="720" cy="130" r="17" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="720" y="137" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold"></text>
+<circle cx="760" cy="200" r="17" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="760" y="207" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold"></text>
+<text x="720" y="255" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">5</text>
+<text x="155" y="300" font-size="18" fill="#1d4ed8" text-anchor="middle" font-weight="bold">left-এ 2টি</text>
+<text x="400" y="300" font-size="18" fill="#1d4ed8" text-anchor="middle" font-weight="bold">দুই পাশে 1টি করে</text>
+<text x="645" y="300" font-size="18" fill="#1d4ed8" text-anchor="middle" font-weight="bold">right-এ 2টি</text>
+</svg>

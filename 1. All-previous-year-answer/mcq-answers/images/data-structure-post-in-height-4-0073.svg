@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="760" height="440" fill="#ffffff"/>
+<path d="M500 45L390 125" fill="none" stroke="#15803d" stroke-width="5"/>
+<path d="M500 45L610 125" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M390 125L280 205" fill="none" stroke="#15803d" stroke-width="5"/>
+<path d="M390 125L500 205" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M280 205L190 285" fill="none" stroke="#15803d" stroke-width="5"/>
+<path d="M280 205L380 285" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M190 285L120 365" fill="none" stroke="#15803d" stroke-width="5"/>
+<path d="M190 285L260 365" fill="none" stroke="#475569" stroke-width="2.5"/>
+<circle cx="500" cy="45" r="26" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/><text x="500" y="52" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="390" cy="125" r="26" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/><text x="390" y="132" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="610" cy="125" r="26" fill="#f8fafc" stroke="#64748b" stroke-width="2.5"/><text x="610" y="132" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="280" cy="205" r="26" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/><text x="280" y="212" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">4</text>
+<circle cx="500" cy="205" r="26" fill="#f8fafc" stroke="#64748b" stroke-width="2.5"/><text x="500" y="212" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">5</text>
+<circle cx="190" cy="285" r="26" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/><text x="190" y="292" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">6</text>
+<circle cx="380" cy="285" r="26" fill="#f8fafc" stroke="#64748b" stroke-width="2.5"/><text x="380" y="292" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">7</text>
+<circle cx="120" cy="365" r="26" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/><text x="120" y="372" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">8</text>
+<circle cx="260" cy="365" r="26" fill="#f8fafc" stroke="#64748b" stroke-width="2.5"/><text x="260" y="372" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">9</text>
+<text x="10" y="52" font-size="18" fill="#64748b" text-anchor="start" font-weight="bold">level 0</text>
+<text x="10" y="132" font-size="18" fill="#64748b" text-anchor="start" font-weight="bold">level 1</text>
+<text x="10" y="212" font-size="18" fill="#64748b" text-anchor="start" font-weight="bold">level 2</text>
+<text x="10" y="292" font-size="18" fill="#64748b" text-anchor="start" font-weight="bold">level 3</text>
+<text x="10" y="372" font-size="18" fill="#64748b" text-anchor="start" font-weight="bold">level 4</text>
+<text x="380" y="425" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">সবুজ পথে 4টি edge, তাই height = 4</text>
+</svg>

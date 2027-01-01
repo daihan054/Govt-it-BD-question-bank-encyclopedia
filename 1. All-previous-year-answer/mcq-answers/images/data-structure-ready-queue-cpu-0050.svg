@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="280" viewBox="0 0 800 280" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="800" height="280" fill="#ffffff"/>
+<text x="230" y="42" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">ready queue</text>
+<rect x="100" y="64" width="92" height="58" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+<text x="146.0" y="100.7" font-size="22" fill="#1c2434" text-anchor="middle" font-weight="bold">P3</text>
+<rect x="200" y="64" width="92" height="58" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+<text x="246.0" y="100.7" font-size="22" fill="#1c2434" text-anchor="middle" font-weight="bold">P2</text>
+<rect x="300" y="64" width="92" height="58" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="346.0" y="100.7" font-size="22" fill="#1c2434" text-anchor="middle" font-weight="bold">P1</text>
+<text x="146" y="150" font-size="18" fill="#1c2434" text-anchor="middle">rear</text>
+<text x="346" y="150" font-size="18" fill="#15803d" text-anchor="middle" font-weight="bold">front</text>
+<path d="M396 93L520 93" fill="none" stroke="#15803d" stroke-width="2.5"/>
+<polygon points="523.0,93.0 510.3,87.7 510.3,98.3" fill="#15803d"/>
+<rect x="530" y="58" width="120" height="70" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="590.0" y="101.4" font-size="24" fill="#1c2434" text-anchor="middle" font-weight="bold">CPU</text>
+<path d="M654 93L770 93" fill="none" stroke="#475569" stroke-width="2.5"/>
+<polygon points="773.0,93.0 760.3,87.7 760.3,98.3" fill="#475569"/>
+<text x="712" y="78" font-size="18" fill="#1c2434" text-anchor="middle">কাজ শেষ</text>
+<path d="M590 130L590 205L60 205L60 93L92 93" fill="none" stroke="#c2410c" stroke-width="2.5" stroke-dasharray="6 5"/>
+<polygon points="95.0,93.0 82.3,87.7 82.3,98.3" fill="#c2410c"/>
+<text x="325" y="232" font-size="19" fill="#c2410c" text-anchor="middle" font-weight="bold">সময় শেষ, কাজ বাকি: আবার লাইনের পেছনে</text>
+<text x="400" y="266" font-size="18" fill="#c2410c" text-anchor="middle">(Round Robin)</text>
+</svg>

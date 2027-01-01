@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="300" viewBox="0 0 860 300" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="860" height="300" fill="#ffffff"/>
+<rect x="20" y="60" width="640" height="170" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="3"/>
+<text x="340" y="40" font-size="21" fill="#1d4ed8" text-anchor="middle" font-weight="bold">একটি sprint = 2 সপ্তাহ (10 কর্মদিবস)</text>
+<rect x="35" y="85" width="115" height="120" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="92.5" y="138.7" font-size="18" fill="#1c2434" text-anchor="middle" font-weight="bold">Sprint</text>
+<text x="92.5" y="163.9" font-size="18" fill="#1c2434" text-anchor="middle">planning</text>
+<rect x="540" y="85" width="105" height="120" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="592.5" y="127.15" font-size="17" fill="#1c2434" text-anchor="middle" font-weight="bold">Review,</text>
+<text x="592.5" y="150.95" font-size="17" fill="#1c2434" text-anchor="middle">retro-</text>
+<text x="592.5" y="174.75" font-size="17" fill="#1c2434" text-anchor="middle">spective</text>
+<circle cx="177" cy="130" r="14" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+<circle cx="214" cy="130" r="14" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+<circle cx="251" cy="130" r="14" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+<circle cx="288" cy="130" r="14" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+<circle cx="325" cy="130" r="14" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+<circle cx="362" cy="130" r="14" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+<circle cx="399" cy="130" r="14" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+<circle cx="436" cy="130" r="14" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+<circle cx="473" cy="130" r="14" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+<circle cx="510" cy="130" r="14" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+<text x="343" y="178" font-size="18" fill="#1c2434" text-anchor="middle">প্রতিদিন daily scrum, 15 মিনিট</text>
+<path d="M664 145L695 145" stroke="#64748b" stroke-width="3" fill="none"/>
+<polygon points="708.0,145.0 695.0,152.0 695.0,138.0" fill="#64748b"/>
+<rect x="710" y="95" width="135" height="100" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="4"/>
+<text x="777.5" y="138.7" font-size="18" fill="#1c2434" text-anchor="middle" font-weight="bold">Increment</text>
+<text x="777.5" y="163.9" font-size="18" fill="#1c2434" text-anchor="middle">ব্যবহারযোগ্য</text>
+<text x="340" y="270" font-size="18" fill="#64748b" text-anchor="middle">সময় বাঁধা: কাজ বাকি থাকলেও বাড়ে না</text>
+</svg>

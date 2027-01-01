@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="400" viewBox="0 0 820 400" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="820" height="400" fill="#ffffff"/>
+<text x="410" y="30" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">P ≠ NP ধরে নিলে ছবিটি এমন</text>
+<ellipse cx="270" cy="220" rx="240" ry="150" fill="#eff6ff" stroke="#1d4ed8" stroke-width="3"/>
+<ellipse cx="590" cy="220" rx="215" ry="150" fill="#fee2e2" fill-opacity="0.7" stroke="#b91c1c" stroke-width="3"/>
+<ellipse cx="140" cy="235" rx="88" ry="62" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+<text x="140" y="230" font-size="24" fill="#15803d" text-anchor="middle" font-weight="bold">P</text>
+<text x="140" y="256" font-size="17" fill="#1c2434" text-anchor="middle">sorting</text>
+<text x="260" y="115" font-size="24" fill="#1d4ed8" text-anchor="middle" font-weight="bold">NP</text>
+<text x="443" y="196" font-size="18" fill="#1c2434" text-anchor="middle" font-weight="bold">NP-Complete</text>
+<text x="443" y="224" font-size="17" fill="#1c2434" text-anchor="middle">TSP</text>
+<text x="443" y="246" font-size="17" fill="#1c2434" text-anchor="middle">decision</text>
+<text x="650" y="125" font-size="24" fill="#b91c1c" text-anchor="middle" font-weight="bold">NP-Hard</text>
+<rect x="552" y="190" width="220" height="70" rx="6" fill="#ffffff" stroke="#b91c1c" stroke-width="2"/>
+<text x="662" y="220" font-size="18" fill="#1c2434" text-anchor="middle" font-weight="bold">TSP: সবচেয়ে ছোট</text>
+<text x="662" y="245" font-size="18" fill="#1c2434" text-anchor="middle" font-weight="bold">tour বের করা</text>
+</svg>

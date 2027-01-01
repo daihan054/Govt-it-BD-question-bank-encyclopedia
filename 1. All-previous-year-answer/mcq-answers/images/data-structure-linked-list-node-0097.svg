@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="190" viewBox="0 0 760 190" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="760" height="190" fill="#ffffff"/>
+<rect x="110" y="80" width="70" height="52" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/>
+<rect x="180" y="80" width="80" height="52" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/>
+<text x="145" y="113" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">10</text>
+<text x="220" y="113" font-size="18" fill="#1c2434" text-anchor="middle" font-weight="bold">2400</text>
+<text x="185" y="162" font-size="18" fill="#64748b" text-anchor="middle" font-weight="bold">address 1000</text>
+<path d="M260 106L322.0 106.0" fill="none" stroke="#475569" stroke-width="2.5"/><path d="M328 106L318.1 101.2L318.1 110.8Z" fill="#475569"/>
+<rect x="330" y="80" width="70" height="52" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/>
+<rect x="400" y="80" width="80" height="52" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/>
+<text x="365" y="113" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">20</text>
+<text x="440" y="113" font-size="18" fill="#1c2434" text-anchor="middle" font-weight="bold">1720</text>
+<text x="405" y="162" font-size="18" fill="#64748b" text-anchor="middle" font-weight="bold">address 2400</text>
+<path d="M480 106L542.0 106.0" fill="none" stroke="#475569" stroke-width="2.5"/><path d="M548 106L538.1 101.2L538.1 110.8Z" fill="#475569"/>
+<rect x="550" y="80" width="70" height="52" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/>
+<rect x="620" y="80" width="80" height="52" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/>
+<text x="585" y="113" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">30</text>
+<text x="660" y="113" font-size="18" fill="#1c2434" text-anchor="middle" font-weight="bold">NULL</text>
+<text x="625" y="162" font-size="18" fill="#64748b" text-anchor="middle" font-weight="bold">address 1720</text>
+<text x="145" y="62" font-size="18" fill="#1d4ed8" text-anchor="middle" font-weight="bold">data</text>
+<text x="220" y="62" font-size="18" fill="#15803d" text-anchor="middle" font-weight="bold">next</text>
+<text x="35" y="113" font-size="18" fill="#1c2434" text-anchor="middle" font-weight="bold">head</text>
+<path d="M60 106L102.0 106.0" fill="none" stroke="#475569" stroke-width="2.5"/><path d="M108 106L98.1 101.2L98.1 110.8Z" fill="#475569"/>
+</svg>

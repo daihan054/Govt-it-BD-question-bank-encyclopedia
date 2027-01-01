@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="250" viewBox="0 0 860 250" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="860" height="250" fill="#ffffff"/>
+<text x="20" y="32" font-size="19" fill="#111827" text-anchor="start" font-weight="bold">4-bit signed integer-এর 16টি pattern</text>
+<rect x="22" y="60" width="49" height="64" rx="6" fill="#bbf7d0" stroke="#16a34a" stroke-width="2"/>
+<text x="46.5" y="87" font-size="16" fill="#111827" text-anchor="middle">1000</text>
+<text x="46.5" y="113" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">-8</text>
+<rect x="73" y="60" width="49" height="64" rx="6" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+<text x="97.5" y="87" font-size="16" fill="#111827" text-anchor="middle">1001</text>
+<text x="97.5" y="113" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">-7</text>
+<rect x="124" y="60" width="49" height="64" rx="6" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+<text x="148.5" y="87" font-size="16" fill="#111827" text-anchor="middle">1010</text>
+<text x="148.5" y="113" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">-6</text>
+<rect x="175" y="60" width="49" height="64" rx="6" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+<text x="199.5" y="87" font-size="16" fill="#111827" text-anchor="middle">1011</text>
+<text x="199.5" y="113" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">-5</text>
+<rect x="226" y="60" width="49" height="64" rx="6" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+<text x="250.5" y="87" font-size="16" fill="#111827" text-anchor="middle">1100</text>
+<text x="250.5" y="113" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">-4</text>
+<rect x="277" y="60" width="49" height="64" rx="6" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+<text x="301.5" y="87" font-size="16" fill="#111827" text-anchor="middle">1101</text>
+<text x="301.5" y="113" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">-3</text>
+<rect x="328" y="60" width="49" height="64" rx="6" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+<text x="352.5" y="87" font-size="16" fill="#111827" text-anchor="middle">1110</text>
+<text x="352.5" y="113" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">-2</text>
+<rect x="379" y="60" width="49" height="64" rx="6" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+<text x="403.5" y="87" font-size="16" fill="#111827" text-anchor="middle">1111</text>
+<text x="403.5" y="113" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">-1</text>
+<rect x="430" y="60" width="49" height="64" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="454.5" y="87" font-size="16" fill="#111827" text-anchor="middle">0000</text>
+<text x="454.5" y="113" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">0</text>
+<rect x="481" y="60" width="49" height="64" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="505.5" y="87" font-size="16" fill="#111827" text-anchor="middle">0001</text>
+<text x="505.5" y="113" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">1</text>
+<rect x="532" y="60" width="49" height="64" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="556.5" y="87" font-size="16" fill="#111827" text-anchor="middle">0010</text>
+<text x="556.5" y="113" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">2</text>
+<rect x="583" y="60" width="49" height="64" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="607.5" y="87" font-size="16" fill="#111827" text-anchor="middle">0011</text>
+<text x="607.5" y="113" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">3</text>
+<rect x="634" y="60" width="49" height="64" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="658.5" y="87" font-size="16" fill="#111827" text-anchor="middle">0100</text>
+<text x="658.5" y="113" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">4</text>
+<rect x="685" y="60" width="49" height="64" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="709.5" y="87" font-size="16" fill="#111827" text-anchor="middle">0101</text>
+<text x="709.5" y="113" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">5</text>
+<rect x="736" y="60" width="49" height="64" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="760.5" y="87" font-size="16" fill="#111827" text-anchor="middle">0110</text>
+<text x="760.5" y="113" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">6</text>
+<rect x="787" y="60" width="49" height="64" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="811.5" y="87" font-size="16" fill="#111827" text-anchor="middle">0111</text>
+<text x="811.5" y="113" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">7</text>
+<text x="226" y="155" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">8টি negative</text>
+<text x="634" y="155" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">0 সহ 8টি non-negative</text>
+<text x="20" y="195" font-size="19" fill="#16a34a" text-anchor="start" font-weight="bold">সর্বনিম্ন = −8 = −2³</text>
+<text x="840" y="195" font-size="19" fill="#111827" text-anchor="end" font-weight="bold">সর্বোচ্চ = 7 = 2³ − 1</text>
+<text x="430" y="232" font-size="19" fill="#111827" text-anchor="middle">32 bit-এ একই নিয়ম: −2³¹ থেকে 2³¹ − 1</text></svg>

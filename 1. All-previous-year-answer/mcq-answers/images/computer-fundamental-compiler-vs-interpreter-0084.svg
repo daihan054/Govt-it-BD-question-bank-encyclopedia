@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="330" viewBox="0 0 780 330" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="780" height="330" fill="#ffffff"/>
+<text x="20" y="32" font-size="19" font-weight="bold" fill="#166534">Compiler: পুরোটা একবারে</text>
+<rect x="20" y="48" width="130" height="92" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><g font-size="17" fill="#1e3a8a"><text x="48" y="77">line 1</text><text x="48" y="101">line 2</text><text x="48" y="125">line 3</text></g>
+<path d="M155 94h75" stroke="#475569" stroke-width="3"/><polygon points="244,94 228,86 228,102" fill="#475569"/>
+<rect x="250" y="62" width="130" height="64" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/><text x="315" y="100" font-size="18" font-weight="bold" fill="#166534" text-anchor="middle">Compiler</text>
+<path d="M385 94h65" stroke="#475569" stroke-width="3"/><polygon points="464,94 448,86 448,102" fill="#475569"/>
+<rect x="470" y="62" width="140" height="64" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/><text x="540" y="89" font-size="17" fill="#7c2d12" text-anchor="middle">.exe file</text><text x="540" y="113" font-size="16" fill="#7c2d12" text-anchor="middle">0 ও 1</text>
+<path d="M615 94h45" stroke="#475569" stroke-width="3"/><polygon points="674,94 658,86 658,102" fill="#475569"/><text x="718" y="100" font-size="18" font-weight="bold" fill="#111827" text-anchor="middle">চালানো</text>
+<path d="M20 165h740" stroke="#cbd5e1" stroke-width="2"/>
+<text x="20" y="200" font-size="19" font-weight="bold" fill="#6d28d9">Interpreter: এক লাইন করে</text>
+<rect x="20" y="218" width="130" height="92" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><rect x="24" y="250" width="122" height="27" fill="#fde68a"/><g font-size="17" fill="#1e3a8a"><text x="48" y="243">line 1</text><text x="48" y="270">line 2</text><text x="48" y="297">line 3</text></g>
+<path d="M155 264h75" stroke="#475569" stroke-width="3"/><polygon points="244,264 228,256 228,272" fill="#475569"/>
+<rect x="250" y="232" width="130" height="64" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="3"/><text x="315" y="270" font-size="18" font-weight="bold" fill="#5b21b6" text-anchor="middle">Interpreter</text>
+<path d="M385 264h65" stroke="#475569" stroke-width="3"/><polygon points="464,264 448,256 448,272" fill="#475569"/>
+<text x="475" y="258" font-size="17" fill="#111827">line 2 সঙ্গে সঙ্গে চলে,</text><text x="475" y="284" font-size="17" fill="#111827">তারপর line 3 ধরে</text>
+</svg>

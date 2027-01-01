@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="670" height="300" viewBox="0 0 670 300" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="670" height="300" fill="#ffffff"/>
+<rect x="8" y="8" width="150" height="134" fill="#ffffff" stroke="#444" stroke-width="1.5"/>
+<polyline points="20,52 45,52" fill="none" stroke="#222" stroke-width="2"/>
+<polyline points="20,78 45,78" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M45 40 h32 a25 25 0 0 1 0 50 h-32 z" fill="#dbeafe" stroke="#222" stroke-width="2"/>
+<polyline points="102,65 148,65" fill="none" stroke="#222" stroke-width="2"/>
+<text x="83" y="126" font-size="20" fill="#222" text-anchor="middle" font-weight="bold">AND</text>
+<rect x="173" y="8" width="150" height="134" fill="#ffffff" stroke="#444" stroke-width="1.5"/>
+<polyline points="185,52 216,52" fill="none" stroke="#222" stroke-width="2"/>
+<polyline points="185,78 216,78" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M210 40 q16 25 0 50 q42 0 62 -25 q-20 -25 -62 -25 z" fill="#ffe8c7" stroke="#222" stroke-width="2"/>
+<polyline points="272,65 313,65" fill="none" stroke="#222" stroke-width="2"/>
+<text x="248" y="126" font-size="20" fill="#222" text-anchor="middle" font-weight="bold">OR</text>
+<rect x="338" y="8" width="150" height="134" fill="#ffffff" stroke="#444" stroke-width="1.5"/>
+<polyline points="350,65 375,65" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M375 43 v44 l44 -22 z" fill="#e6f4ea" stroke="#222" stroke-width="2"/>
+<circle cx="425" cy="65" r="6" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<polyline points="431,65 478,65" fill="none" stroke="#222" stroke-width="2"/>
+<text x="413" y="126" font-size="20" fill="#222" text-anchor="middle" font-weight="bold">NOT</text>
+<rect x="503" y="8" width="150" height="134" fill="#ffffff" stroke="#444" stroke-width="1.5"/>
+<polyline points="515,52 537,52" fill="none" stroke="#222" stroke-width="2"/>
+<polyline points="515,78 537,78" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M540 40 q16 25 0 50 q42 0 62 -25 q-20 -25 -62 -25 z" fill="#e6d9f5" stroke="#222" stroke-width="2"/>
+<path d="M531 40 q16 25 0 50" fill="none" stroke="#222" stroke-width="2"/>
+<polyline points="602,65 643,65" fill="none" stroke="#222" stroke-width="2"/>
+<text x="578" y="126" font-size="20" fill="#222" text-anchor="middle" font-weight="bold">XOR</text>
+<rect x="8" y="158" width="150" height="134" fill="#fffbe6" stroke="#444" stroke-width="1.5"/>
+<polyline points="20,202 45,202" fill="none" stroke="#222" stroke-width="2"/>
+<polyline points="20,228 45,228" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M45 190 h32 a25 25 0 0 1 0 50 h-32 z" fill="#dbeafe" stroke="#222" stroke-width="2"/>
+<circle cx="108" cy="215" r="6" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<polyline points="114,215 148,215" fill="none" stroke="#222" stroke-width="2"/>
+<text x="83" y="276" font-size="20" fill="#222" text-anchor="middle" font-weight="bold">NAND</text>
+<rect x="173" y="158" width="150" height="134" fill="#fffbe6" stroke="#444" stroke-width="1.5"/>
+<polyline points="185,202 216,202" fill="none" stroke="#222" stroke-width="2"/>
+<polyline points="185,228 216,228" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M210 190 q16 25 0 50 q42 0 62 -25 q-20 -25 -62 -25 z" fill="#ffe8c7" stroke="#222" stroke-width="2"/>
+<circle cx="278" cy="215" r="6" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<polyline points="284,215 313,215" fill="none" stroke="#222" stroke-width="2"/>
+<text x="248" y="276" font-size="20" fill="#222" text-anchor="middle" font-weight="bold">NOR</text>
+<circle cx="395" cy="185" r="6" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<text x="410" y="191" font-size="17" fill="#222" text-anchor="start">গোল দাগ (bubble)</text>
+<text x="385" y="220" font-size="17" fill="#222" text-anchor="start">মানে output উল্টে যায়</text>
+</svg>

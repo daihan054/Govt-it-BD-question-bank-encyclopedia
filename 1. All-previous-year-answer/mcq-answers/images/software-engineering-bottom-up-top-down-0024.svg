@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="430" viewBox="0 0 860 430" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="860" height="430" fill="#ffffff"/>
+<text x="245" y="36" font-size="22" fill="#15803d" text-anchor="middle" font-weight="bold">Bottom-up</text>
+<rect x="130" y="60" width="230" height="80" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<text x="245" y="93.7" font-size="18" fill="#1c2434" text-anchor="middle" font-weight="bold">Top module</text>
+<text x="245" y="118.9" font-size="18" fill="#1c2434" text-anchor="middle">main</text>
+<path d="M245 140L245 170" stroke="#94a3b8" stroke-width="2" fill="none"/>
+<rect x="130" y="170" width="230" height="80" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<text x="245" y="203.7" font-size="18" fill="#1c2434" text-anchor="middle" font-weight="bold">Middle module</text>
+<text x="245" y="228.9" font-size="18" fill="#1c2434" text-anchor="middle">report</text>
+<path d="M245 250L245 280" stroke="#94a3b8" stroke-width="2" fill="none"/>
+<rect x="130" y="280" width="230" height="80" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="4"/>
+<text x="245" y="313.7" font-size="18" fill="#1c2434" text-anchor="middle" font-weight="bold">Fundamental module</text>
+<text x="245" y="338.9" font-size="18" fill="#1c2434" text-anchor="middle">read data</text>
+<path d="M75 350L75 83" stroke="#15803d" stroke-width="5" fill="none"/>
+<polygon points="75.0,70.0 82.0,83.0 68.0,83.0" fill="#15803d"/>
+<text x="75" y="382" font-size="18" fill="#15803d" text-anchor="middle" font-weight="bold">শুরু</text>
+<text x="245" y="405" font-size="18" fill="#a16207" text-anchor="middle" font-weight="bold">নকল module: driver</text>
+<text x="675" y="36" font-size="22" fill="#1c2434" text-anchor="middle" font-weight="bold">Top-down</text>
+<rect x="560" y="60" width="230" height="80" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="4"/>
+<text x="675" y="93.7" font-size="18" fill="#1c2434" text-anchor="middle" font-weight="bold">Top module</text>
+<text x="675" y="118.9" font-size="18" fill="#1c2434" text-anchor="middle">main</text>
+<path d="M675 140L675 170" stroke="#94a3b8" stroke-width="2" fill="none"/>
+<rect x="560" y="170" width="230" height="80" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<text x="675" y="203.7" font-size="18" fill="#1c2434" text-anchor="middle" font-weight="bold">Middle module</text>
+<text x="675" y="228.9" font-size="18" fill="#1c2434" text-anchor="middle">report</text>
+<path d="M675 250L675 280" stroke="#94a3b8" stroke-width="2" fill="none"/>
+<rect x="560" y="280" width="230" height="80" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<text x="675" y="313.7" font-size="18" fill="#1c2434" text-anchor="middle" font-weight="bold">Fundamental module</text>
+<text x="675" y="338.9" font-size="18" fill="#1c2434" text-anchor="middle">read data</text>
+<path d="M505 70L505 337" stroke="#1d4ed8" stroke-width="5" fill="none"/>
+<polygon points="505.0,350.0 498.0,337.0 512.0,337.0" fill="#1d4ed8"/>
+<text x="505" y="55" font-size="18" fill="#1d4ed8" text-anchor="middle" font-weight="bold">শুরু</text>
+<text x="675" y="405" font-size="18" fill="#a16207" text-anchor="middle" font-weight="bold">নকল module: stub</text>
+<path d="M430 20L430 410" stroke="#cbd5e1" stroke-width="2" fill="none"/>
+</svg>

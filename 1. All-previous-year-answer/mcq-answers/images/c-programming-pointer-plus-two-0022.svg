@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="720" height="300" fill="#ffffff"/>
+<text x="140" y="40" font-size="22" font-weight="bold" text-anchor="middle" fill="#15803d">a</text>
+<g font-size="28" text-anchor="middle" fill="#1c2434">
+<rect x="50" y="56" width="180" height="76" rx="8" fill="#bbf7d0" stroke="#15803d" stroke-width="4"/><text x="140" y="104" font-weight="bold">100</text>
+<rect x="270" y="56" width="180" height="76" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/><text x="360" y="104" fill="#64748b">?</text>
+<rect x="490" y="56" width="180" height="76" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="3"/><text x="580" y="104">22</text>
+</g>
+<g font-size="19" text-anchor="middle" fill="#475569">
+<text x="140" y="160">1000</text><text x="360" y="160">1004</text><text x="580" y="160">1008</text>
+</g>
+<g font-size="20" text-anchor="middle" fill="#1d4ed8">
+<text x="140" y="192">&amp;a</text><text x="360" y="192">&amp;a + 1</text><text x="580" y="192">&amp;a + 2</text>
+</g>
+<path d="M580 246V220" stroke="#b91c1c" stroke-width="4"/><path d="M580 204l-10 18h20z" fill="#b91c1c"/>
+<text x="580" y="274" font-size="22" font-weight="bold" text-anchor="middle" fill="#b91c1c">p</text>
+<text x="50" y="262" font-size="19" fill="#1c2434">প্রতি ঘর একটি int = 4 byte</text>
+</svg>

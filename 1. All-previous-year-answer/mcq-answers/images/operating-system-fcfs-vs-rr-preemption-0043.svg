@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="290" viewBox="0 0 780 290" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="780" height="290" fill="#ffffff"/>
+<text x="20" y="30" font-size="19" text-anchor="start" fill="#111" font-weight="bold">FCFS (non-preemptive)</text>
+<rect x="30" y="45" width="420" height="56" rx="0" fill="#cfe2ff" stroke="#333" stroke-width="2"/>
+<text x="240" y="79.3" font-size="18" text-anchor="middle" fill="#111">P1 একটানা</text>
+<rect x="450" y="45" width="140" height="56" rx="0" fill="#c8f0d0" stroke="#333" stroke-width="2"/>
+<text x="520" y="79.3" font-size="18" text-anchor="middle" fill="#111">P2</text>
+<rect x="590" y="45" width="140" height="56" rx="0" fill="#ffe0b8" stroke="#333" stroke-width="2"/>
+<text x="660" y="79.3" font-size="18" text-anchor="middle" fill="#111">P3</text>
+<text x="30" y="123" font-size="17" text-anchor="middle" fill="#111">0</text>
+<text x="450" y="123" font-size="17" text-anchor="middle" fill="#111">6</text>
+<text x="590" y="123" font-size="17" text-anchor="middle" fill="#111">8</text>
+<text x="730" y="123" font-size="17" text-anchor="middle" fill="#111">10</text>
+<text x="20" y="165" font-size="19" text-anchor="start" fill="#111" font-weight="bold">Round Robin, quantum = 2 (preemptive)</text>
+<rect x="30" y="180" width="140" height="56" rx="0" fill="#cfe2ff" stroke="#333" stroke-width="2"/>
+<text x="100" y="214.3" font-size="18" text-anchor="middle" fill="#111">P1</text>
+<rect x="170" y="180" width="140" height="56" rx="0" fill="#c8f0d0" stroke="#333" stroke-width="2"/>
+<text x="240" y="214.3" font-size="18" text-anchor="middle" fill="#111">P2</text>
+<rect x="310" y="180" width="140" height="56" rx="0" fill="#ffe0b8" stroke="#333" stroke-width="2"/>
+<text x="380" y="214.3" font-size="18" text-anchor="middle" fill="#111">P3</text>
+<rect x="450" y="180" width="140" height="56" rx="0" fill="#cfe2ff" stroke="#333" stroke-width="2"/>
+<text x="520" y="214.3" font-size="18" text-anchor="middle" fill="#111">P1</text>
+<rect x="590" y="180" width="140" height="56" rx="0" fill="#cfe2ff" stroke="#333" stroke-width="2"/>
+<text x="660" y="214.3" font-size="18" text-anchor="middle" fill="#111">P1</text>
+<text x="30" y="258" font-size="17" text-anchor="middle" fill="#111">0</text>
+<text x="170" y="258" font-size="17" text-anchor="middle" fill="#111">2</text>
+<text x="310" y="258" font-size="17" text-anchor="middle" fill="#111">4</text>
+<text x="450" y="258" font-size="17" text-anchor="middle" fill="#111">6</text>
+<text x="590" y="258" font-size="17" text-anchor="middle" fill="#111">8</text>
+<text x="730" y="258" font-size="17" text-anchor="middle" fill="#111">10</text>
+</svg>

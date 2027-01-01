@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="290" viewBox="0 0 700 290" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="700" height="290" fill="#ffffff"/>
+<path d="M230 50L130 140" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M230 50L330 140" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M130 140L70 230" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M130 140L190 230" fill="none" stroke="#475569" stroke-width="2.5"/>
+<circle cx="230" cy="50" r="26" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/><text x="230" y="57" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">50</text>
+<circle cx="130" cy="140" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="130" y="147" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">30</text>
+<circle cx="330" cy="140" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="330" y="147" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">40</text>
+<circle cx="70" cy="230" r="26" fill="#f8fafc" stroke="#64748b" stroke-width="2.5"/><text x="70" y="237" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">10</text>
+<circle cx="190" cy="230" r="26" fill="#f8fafc" stroke="#64748b" stroke-width="2.5"/><text x="190" y="237" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">20</text>
+<text x="410" y="57" font-size="18" fill="#15803d" text-anchor="start" font-weight="bold">root: 50, সবচেয়ে বড়</text>
+<text x="410" y="147" font-size="18" fill="#1d4ed8" text-anchor="start" font-weight="bold">50 ≥ 30, 50 ≥ 40</text>
+<text x="410" y="237" font-size="18" fill="#64748b" text-anchor="start" font-weight="bold">30 ≥ 10, 30 ≥ 20</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="420" viewBox="0 0 820 420" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="820" height="420" fill="#ffffff"/><text x="20" y="78" font-size="24" fill="#ea580c" text-anchor="start" font-weight="bold">A1</text>
+<rect x="80" y="30" width="200" height="80" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="180.0" y="64.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Mail client</text>
+<text x="180.0" y="88.0" font-size="16" fill="#111827" text-anchor="middle">Outlook</text>
+<rect x="600" y="30" width="200" height="80" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="700.0" y="64.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Mail server</text>
+<text x="700.0" y="88.0" font-size="16" fill="#111827" text-anchor="middle"></text>
+<line x1="280" y1="75" x2="586.0" y2="75.0" stroke="#ea580c" stroke-width="2.5"/>
+<polygon points="596,75 586.0,80.0 586.0,70.0" fill="#ea580c"/>
+<text x="440" y="62" font-size="19" fill="#ea580c" text-anchor="middle" font-weight="bold">SMTP (পাঠানো)</text>
+<text x="20" y="213" font-size="24" fill="#16a34a" text-anchor="start" font-weight="bold">A2</text>
+<rect x="80" y="165" width="200" height="80" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="180.0" y="199.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Mail client</text>
+<text x="180.0" y="223.0" font-size="16" fill="#111827" text-anchor="middle">Outlook</text>
+<rect x="600" y="165" width="200" height="80" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="700.0" y="199.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Mailbox server</text>
+<text x="700.0" y="223.0" font-size="16" fill="#111827" text-anchor="middle"></text>
+<line x1="600" y1="210" x2="294.0" y2="210.0" stroke="#16a34a" stroke-width="2.5"/>
+<polygon points="284,210 294.0,205.0 294.0,215.0" fill="#16a34a"/>
+<text x="440" y="197" font-size="19" fill="#16a34a" text-anchor="middle" font-weight="bold">POP (নামানো)</text>
+<text x="20" y="348" font-size="24" fill="#7c3aed" text-anchor="start" font-weight="bold">A3</text>
+<rect x="80" y="300" width="200" height="80" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="180.0" y="334.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Web browser</text>
+<text x="180.0" y="358.0" font-size="16" fill="#111827" text-anchor="middle">Chrome</text>
+<rect x="600" y="300" width="200" height="80" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="700.0" y="334.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Webmail server</text>
+<text x="700.0" y="358.0" font-size="16" fill="#111827" text-anchor="middle"></text>
+<line x1="280" y1="345" x2="586.0" y2="345.0" stroke="#7c3aed" stroke-width="2.5"/>
+<polygon points="596,345 586.0,350.0 586.0,340.0" fill="#7c3aed"/>
+<text x="440" y="332" font-size="19" fill="#7c3aed" text-anchor="middle" font-weight="bold">HTTP</text>
+<line x1="600" y1="360" x2="294.0" y2="360.0" stroke="#7c3aed" stroke-width="2.5"/>
+<polygon points="284,360 294.0,355.0 294.0,365.0" fill="#7c3aed"/>
+<text x="440" y="385" font-size="16" fill="#7c3aed" text-anchor="middle">page চাওয়া ও পাওয়া</text></svg>

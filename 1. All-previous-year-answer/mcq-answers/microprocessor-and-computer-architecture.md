@@ -34,24 +34,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Hyper-Threading.** Hyper-Threading is Intel's technology that lets one physical core run two threads at the same time.
+   **সঠিক উত্তর: (B) Hyper-Threading।** এই technology একটি মাত্র physical core-কে একই সময়ে দুটি thread চালাতে দেয়।
 
-   A *thread* is the smallest sequence of instructions that the operating system can schedule. Normally one core runs one thread. With Hyper-Threading, the core keeps two copies of the thread state (registers, program counter), but the two threads share the core's execution units and cache. The operating system sees each physical core as **two logical processors**. When one thread is waiting (for example, for data from memory), the other thread can use the idle hardware, so the core does more useful work. The gain is real but smaller than having two real cores, because the threads compete for the same resources.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **RAID** – a way of combining several disks for speed or safety. It has nothing to do with threads.
-   - **Virtual memory** – uses disk space to make memory look bigger than the physical RAM.
-   - **Overclocking** – runs the CPU at a higher clock speed than rated; still one thread per core.
+   - **core** = processor-এর ভেতরের যে অংশ আসলে instruction চালায়। একটি chip-এ এমন কয়েকটি core থাকতে পারে।
+   - **thread** = একটি program-এর ভেতরের একটি কাজের ধারা, যেটিকে operating system আলাদা করে চালাতে পারে। যেমন browser-এর একটি thread video চালায়, আরেকটি download করে।
 
-   **Remember for the exam:**
+   সাধারণ core এক সময়ে একটি thread চালায়। কিন্তু সেই thread প্রায়ই memory থেকে data আসার জন্য বসে থাকে। তখন core-এর হিসাব করার যন্ত্রাংশও বেকার থাকে।
 
-   | Term | Meaning |
-   |---|---|
-   | Hyper-Threading (HT) | Intel's name for SMT; 2 threads per physical core |
-   | SMT | Simultaneous Multithreading – generic name (AMD calls it SMT) |
-   | Multi-core | Several real cores on one chip |
-   | Logical processor | What the OS sees; 4 cores with HT = 8 logical processors |
-   | Multiprocessing | More than one CPU working together |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   Intel এই বেকার সময়টা আরেকটি thread-কে দেওয়ার ব্যবস্থা করল। তাই core-এর ভেতরে register আর program counter রাখা হলো **দুই সেট**, যাতে দুটি thread-এর অবস্থা আলাদা করে মনে থাকে। কিন্তু হিসাব করার অংশ (execution unit) আর cache থাকল **এক সেট**, দুই thread ভাগ করে নেয়।
+
+   ![একটি physical core-এর ভেতরে দুই সেট register, আর দুটি thread একই execution unit ও cache ভাগ করে নিচ্ছে](images/microprocessor-and-computer-architecture-hyper-threading-0001.svg)
+   *উপরের অংশ দুটি আলাদা, নিচের অংশ একটাই এবং ভাগ করা।*
+
+   Operating system তখন একটি physical core-কে **2টি logical processor** হিসেবে দেখে। এই technology-র নামই Hyper-Threading। তবে গতি দ্বিগুণ হয় না, কারণ দুই thread একই যন্ত্রাংশ ভাগ করে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) RAID: কয়েকটি disk একসাথে জুড়ে গতি বা নিরাপত্তা বাড়ানোর উপায়।
+   - (C) Virtual memory: disk-এর কিছু জায়গা ব্যবহার করে RAM-কে বড় দেখানোর উপায়।
+   - (D) Overclocking: CPU-কে নির্ধারিত clock speed-এর চেয়ে জোরে চালানো। এতে core প্রতি thread বাড়ে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Hyper-Threading (HT) = Intel-এর দেওয়া নাম। সাধারণ নাম **SMT** (Simultaneous Multithreading), AMD এই নামটিই ব্যবহার করে।
+   - 4টি core-এ HT চালু থাকলে logical processor = 4 × 2 = 8টি।
+   - Multi-core = এক chip-এ একাধিক আসল core।
+   - Multiprocessing = একাধিক processor একসাথে কাজ করা।
 
    </blockquote>
    </details>
@@ -68,30 +80,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) tightly coupled system.** In a tightly coupled multiprocessor, all processors share one common memory and reach it over a common system bus, so they communicate by reading and writing that shared memory.
+   **সঠিক উত্তর: (b) tightly coupled system।** এখানে সব processor একই bus দিয়ে একই memory ব্যবহার করে, আর সেই memory দিয়েই একে অন্যের সাথে যোগাযোগ করে।
 
-   A *multiprocessor system* has more than one processor working together. There are two kinds:
-   - In a **tightly coupled** system, the processors share main memory, usually run under one operating system, and talk through the shared memory. This is fast, but the shared bus becomes crowded when many processors are added.
-   - In a **loosely coupled** system (also called a *distributed* system or *multicomputer*), each processor has its own private memory and they talk by sending **messages** over a network.
+   **আগে বেসিকটা বুঝি**
 
-   ![Three processors connected to one common bus and one shared memory, with I/O devices also attached](images/microprocessor-and-computer-architecture-tightly-coupled-shared-memory-bus.webp)
-   *Figure: Tightly coupled multiprocessor – processors share a common bus and memory. Source: GeeksforGeeks.*
+   যে computer-এ একাধিক processor মিলে কাজ করে, তাকে **multiprocessor system** বলে। প্রশ্নের দুটি শব্দ আগে চিনে নিই:
 
-   **Why the other options are wrong:**
-   - **(a) loosely coupled** – processors have separate memories and use message passing, not a common memory.
-   - **(c)** – a single system cannot be both at once in this sense.
-   - **(d)** – a correct option exists.
+   - **common memory** = সবার জন্য একটাই memory
+   - **system bus** = তারের একটি গুচ্ছ, যেটি দিয়ে processor আর memory-র মধ্যে data চলে
 
-   **Remember for the exam:**
+   Processor-গুলো কতটা ঘনিষ্ঠভাবে জোড়া, তার ভিত্তিতে system দুই রকম:
 
-   | Feature | Tightly coupled | Loosely coupled |
+   - **Tightly coupled** (শক্ত করে জোড়া): সবার memory একটাই।
+   - **Loosely coupled** (আলগা করে জোড়া): প্রত্যেকের নিজের আলাদা memory।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   একটি অফিসের কথা ভাবুন। সবাই এক ঘরে বসে একই whiteboard-এ লেখে। একজন লিখলে অন্যজন সাথে সাথে পড়তে পারে। এটি tightly coupled: whiteboard হলো common memory।
+
+   আর যদি সবাই আলাদা শহরে বসে চিঠি পাঠায়, সেটি loosely coupled। সেখানে processor-রা network দিয়ে **message** পাঠায়।
+
+   ![তিনটি processor একটি common bus দিয়ে একটি shared memory-র সাথে যুক্ত](images/microprocessor-and-computer-architecture-tightly-coupled-shared-memory-bus.webp)
+   *সব processor একই bus হয়ে একই memory-তে যাচ্ছে। Source: GeeksforGeeks.*
+
+   প্রশ্নে আছে "common system bus and common memory", তাই উত্তর tightly coupled system।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) loosely coupled system: এখানে memory আলাদা, যোগাযোগ হয় message দিয়ে।
+   - (c) দুটোই একসাথে: common memory কেবল tightly coupled-এর বৈশিষ্ট্য।
+   - (d) none of the mentioned: সঠিক উত্তর (b)-তে আছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | বিষয় | Tightly coupled | Loosely coupled |
    |---|---|---|
-   | Memory | Shared | Private per processor |
-   | Communication | Shared memory / common bus | Message passing over a network |
-   | Speed | Faster | Slower |
-   | Scalability | Limited | High |
-   | Fault tolerance | Lower | Higher |
-   | Other name | Shared-memory multiprocessor | Distributed system / multicomputer |
+   | Memory | সবার এক | প্রত্যেকের আলাদা |
+   | যোগাযোগ | shared memory দিয়ে | message passing দিয়ে |
+   | Data rate | বেশি | কম |
+   | খরচ | বেশি | কম |
+   | Memory নিয়ে সংঘাত | হতে পারে, কারণ সবাই একই memory চায় | হয় না |
+   | অন্য নাম | shared-memory multiprocessor | distributed system / multicomputer |
 
    </blockquote>
    </details>
@@ -108,27 +137,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Fetch Cycle.** The first micro-step of the fetch cycle is to copy the address in the Program Counter (PC) into the Memory Address Register (MAR).
+   **সঠিক উত্তর: (b) Fetch Cycle।** Memory থেকে instruction আনার কাজটি শুরুই হয় PC-র address-টি MAR-এ copy করে।
 
-   The CPU runs every instruction through the *instruction cycle*: fetch, decode, execute. In the **fetch cycle** the CPU brings the next instruction from memory:
-   - Step 1: PC → MAR (the address of the next instruction goes to the MAR).
-   - Step 2: The control unit sends a memory read signal.
-   - Step 3: The instruction arrives in the MDR (Memory Data Register, also called MBR).
-   - Step 4: MDR → IR (Instruction Register).
-   - Step 5: PC is increased so it points to the next instruction.
+   **আগে বেসিকটা বুঝি**
 
-   ![Fetch, decode and execute boxes, with fetch showing PC to MAR, memory read, MDR to IR and PC plus 1](images/microprocessor-and-computer-architecture-instruction-cycle-fetch-decode-execute.webp)
-   *Figure: Instruction cycle and the micro-steps of the fetch phase. Source: GeeksforGeeks.*
+   CPU প্রতিটি instruction তিন ধাপে চালায়:
 
-   **Why the other options are wrong:**
-   - **(a) Execution Cycle** – performs the operation (ALU work, memory transfer, jump); the instruction is already fetched.
-   - **(c) Decode Cycle** – the control unit reads the opcode in the IR and works out what to do.
-   - **(d) Reset Sequence** – puts the CPU in its starting state; it is not part of the normal instruction cycle.
+   - **Fetch** = memory থেকে instruction আনা
+   - **Decode** = instruction-টি কী করতে বলছে, তা বোঝা
+   - **Execute** = কাজটি করা
 
-   **Remember for the exam:**
-   - PC = address of the **next** instruction; IR = the **current** instruction.
-   - MAR holds an address; MDR/MBR holds data going to or from memory.
-   - Order: Fetch → Decode → Execute (then interrupt check, then repeat).
+   এই কাজে কয়েকটি register লাগে। **Register** হলো CPU-র ভেতরের খুব ছোট ও খুব দ্রুত storage।
+
+   - **PC** (Program Counter): পরের instruction memory-র কোন address-এ আছে, সেটি রাখে।
+   - **MAR** (Memory Address Register): memory-র যে address-এ এখন যেতে হবে, সেটি রাখে।
+   - **MDR** (Memory Data Register, অন্য নাম MBR): memory থেকে যা এলো, তা রাখে।
+   - **IR** (Instruction Register): যে instruction এখন চলছে, সেটি রাখে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   Memory-র সাথে কথা বলতে হলে address MAR-এ থাকতে হয়। আর পরের instruction-এর address থাকে PC-তে। তাই instruction আনতে গেলে আগে PC থেকে MAR-এ copy করতেই হবে।
+
+   ![Fetch cycle-এর পাঁচ ধাপ: PC থেকে MAR, memory read, memory থেকে MDR, MDR থেকে IR, তারপর PC বাড়ানো](images/microprocessor-and-computer-architecture-fetch-steps-0003.svg)
+   *সবুজ ঘরটি দেখুন: fetch cycle-এর প্রথম ধাপই PC → MAR।*
+
+   এই পুরো কাজটি instruction আনার অংশ, তাই এটি **Fetch Cycle**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Execution Cycle: এখানে আসল কাজ হয়, যেমন ALU-তে যোগ করা। Instruction তার আগেই চলে এসেছে।
+   - (c) Decode Cycle: এখানে control unit IR-এর instruction-টির মানে বের করে।
+   - (d) Reset Sequence: CPU চালু বা restart হলে register-গুলোকে শুরুর অবস্থায় আনে। এটি প্রতি instruction-এ ঘটে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Fetch-এর ক্রম: PC → MAR, memory → MDR, MDR → IR, আর PC + 1।
+   - PC কখন বাড়ে, তা বইভেদে আলাদা: কেউ memory read-এর সাথেই বাড়ায়, কেউ শেষে লেখে। কাজটি fetch-এরই অংশ।
+   - MAR-এ থাকে **address**, MDR-এ থাকে **data**।
+   - PC = **পরের** instruction-এর address, IR = **এখনকার** instruction।
 
    </blockquote>
    </details>
@@ -145,20 +191,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) CPU.** Context switching is the act of the CPU stopping one process, saving its state, and loading the saved state of another process so that it can run.
+   **সঠিক উত্তর: (c) CPU।** Context switching মানে CPU একটি process থামিয়ে আরেকটি process চালানো শুরু করে, তাই ঘটনাটি CPU-তেই ঘটে।
 
-   A *process* is a program that is running. The CPU can run only one process at a time on one core. To let many processes share it, the operating system switches the CPU between them. During a **context switch**, the current values of the registers and program counter (the *context*) are saved in that process's **Process Control Block (PCB)**, and the next process's context is loaded from its PCB. The OS *scheduler* picks the next process, and the *dispatcher* performs the switch. Context switching is pure **overhead**: no useful user work is done during it.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(a) Compiler** – translates source code to machine code; it does not switch processes.
-   - **(b) Memory** – stores the PCBs, but the switching itself is done on the CPU.
-   - **(d) I/O device** – I/O may cause an interrupt that leads to a switch, but the switch happens in the CPU.
+   - **process** = যে program এখন চলছে।
+   - একটি CPU core এক মুহূর্তে একটি process-ই চালায়। তবু আমরা একসাথে গান শুনি আর লিখি, কারণ CPU খুব দ্রুত এক process থেকে আরেকটিতে যায়।
+   - **context** = থামার মুহূর্তে process-টির অবস্থা, অর্থাৎ register-গুলোর মান আর program counter (কোথায় থেমেছিল)।
+   - **PCB** (Process Control Block) = memory-তে রাখা একটি তথ্যের খাতা। প্রতিটি process-এর আলাদা PCB থাকে।
 
-   **Remember for the exam:**
-   - Context is saved in the **PCB**.
-   - Triggers: time slice ends (Round Robin), interrupt, higher-priority process arrives, process waits for I/O.
-   - Switching between threads of the same process is cheaper than switching between processes.
-   - Too many switches lower CPU efficiency.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   বই পড়তে পড়তে থেমে গেলে আমরা bookmark রাখি, তারপর অন্য বই খুলি। CPU-ও ঠিক তাই করে। ধরুন P1 থামবে, P2 চলবে:
+
+   ![CPU P1-এর context PCB1-এ save করে, তারপর PCB2 থেকে P2-এর context load করে](images/microprocessor-and-computer-architecture-context-switch-0004.svg)
+   *মাঝের দুই ধাপই context switch: আগে save, তারপর load।*
+
+   যে register-গুলোর মান save আর load হচ্ছে, সেগুলো CPU-র ভেতরে। এক process ছেড়ে অন্যটি ধরছেও CPU। তাই উত্তর CPU।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Compiler: source code-কে machine code বানায়, process বদলায় না।
+   - (b) Memory: PCB এখানে জমা থাকে, কিন্তু বদলটা হয় CPU-তে।
+   - (d) I/O device: এর interrupt-এর কারণে switch শুরু হতে পারে, কিন্তু switch নিজে CPU-তেই হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Context save হয় **PCB**-তে।
+   - পরের process বাছে **scheduler**, আর বদলের কাজটি করে **dispatcher**।
+   - কখন হয়: বরাদ্দ সময় (time slice) শেষ হলে, interrupt এলে, বেশি priority-র process এলে, অথবা process I/O-র জন্য অপেক্ষা করলে।
+   - Context switch একটি **overhead**: এ সময়ে user-এর কোনো কাজ এগোয় না। তাই বেশি switch হলে CPU-র দক্ষতা কমে।
+   - একই process-এর দুটি thread-এর মধ্যে switch করা process switch-এর চেয়ে সস্তা।
 
    </blockquote>
    </details>
@@ -175,20 +238,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Central Processing Unit (CPU).** The CPU is called the "brain" of the computer because it carries out every instruction and controls all other parts.
+   **সঠিক উত্তর: (b) Central Processing Unit (CPU)।** Instruction চালানো আর অন্য অংশকে নির্দেশ দেওয়া, দুটোই CPU করে, তাই একে computer-এর brain বলা হয়।
 
-   Just like the brain takes in signals and decides what the body should do, the CPU fetches instructions, decodes them, does the arithmetic and logic work, and sends control signals to memory and I/O devices. It has three main parts: the **Control Unit (CU)** that directs the work, the **Arithmetic Logic Unit (ALU)** that does calculations and comparisons, and **registers** for very fast temporary storage.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(a) Hard Drive** – long-term storage; it holds data but does not process it.
-   - **(c) RAM** – main memory; it holds the programs and data in use, but does not execute them.
-   - **(d) Power Supply Unit** – converts mains power to the voltages the parts need.
+   আমাদের মস্তিষ্ক দুটি কাজ করে: চিন্তা করে, আর হাত-পাকে নির্দেশ দেয়। CPU-ও তাই করে। এর তিনটি অংশ:
 
-   **Remember for the exam:**
-   - CPU = CU + ALU + Registers.
-   - ALU = "calculator" of the computer; CU = "manager" or "nerve centre".
-   - Motherboard = main circuit board that connects all parts.
-   - RAM is volatile (loses data when power goes off); hard disk is non-volatile.
+   - **ALU** (Arithmetic Logic Unit): যোগ-বিয়োগ আর তুলনা করে। এটি "চিন্তা" করার অংশ।
+   - **CU** (Control Unit): অন্য সব অংশকে কখন কী করতে হবে, তা বলে দেয়। এটি "নির্দেশ" দেওয়ার অংশ।
+   - **Registers**: এখনই যে মানগুলো লাগছে, সেগুলো রাখার খুব দ্রুত জায়গা।
+
+   **মনে রাখার সহজ উপায়**
+
+   Computer-এর অংশগুলোকে চেনা জিনিসের সাথে মেলান:
+
+   | Computer-এর অংশ | তুলনা |
+   |---|---|
+   | CPU | মস্তিষ্ক: ভাবে ও নির্দেশ দেয় |
+   | RAM | পড়ার টেবিল: এখনকার কাজের জিনিস রাখা |
+   | Hard Drive | আলমারি: অনেক দিনের জন্য রাখা |
+   | Power Supply Unit | খাবার: শক্তি দেয় |
+
+   চারটির মধ্যে program-এর instruction চালানোর দায়িত্ব CPU-র।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Hard Drive: স্থায়ীভাবে data রাখে, কিন্তু program চালায় না।
+   - (c) RAM: চলমান program ও data রাখে, কিন্তু সেগুলো চালায় না।
+   - (d) Power Supply Unit: বাসার বিদ্যুৎকে computer-এর উপযোগী voltage-এ বদলে দেয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - CPU = CU + ALU + Registers।
+   - ALU = computer-এর "calculator", CU = "manager"।
+   - Motherboard = যে মূল circuit board-এ সব অংশ যুক্ত থাকে।
+   - RAM **volatile** (বিদ্যুৎ গেলে data মুছে যায়), hard disk **non-volatile** (data থেকে যায়)।
 
    </blockquote>
    </details>
@@ -205,27 +289,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Program counter.** The Program Counter (PC) is the special register that holds the memory address of the next instruction to be fetched.
+   **সঠিক উত্তর: (d) Program counter।** পরে যে instruction আনতে হবে, তার memory address এই register-এ থাকে।
 
-   During every fetch, the CPU sends the PC's value to memory to get the instruction, then increases the PC so it points to the instruction after that. A jump or branch instruction changes the flow of the program simply by loading a new address into the PC.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(a) Accumulator** – holds an operand and the result of ALU operations.
-   - **(b) Index register** – holds a value that is added to an address, useful for stepping through arrays.
-   - **(c) Instruction register** – holds the instruction currently being decoded or executed, not the address of the next one.
+   একটি program আসলে memory-তে পরপর সাজানো অনেকগুলো instruction। Memory-র প্রতিটি ঘরের একটি নম্বর আছে, একে **address** বলে। CPU একটি একটি করে instruction তুলে আনে। এই তুলে আনার নাম **fetch**।
 
-   **Remember for the exam:**
+   তাহলে CPU-কে মনে রাখতে হয়, "এরপর কোন address-এ যাব?" এই address রাখার জন্য CPU-র ভেতরে একটি বিশেষ **register** (খুব ছোট, খুব দ্রুত storage) আছে। তার নাম **Program Counter (PC)**।
 
-   | Register | Holds |
-   |---|---|
-   | PC (Program Counter) | Address of the next instruction |
-   | IR (Instruction Register) | Current instruction |
-   | MAR | Address of the memory location to read/write |
-   | MDR / MBR | Data read from or written to memory |
-   | AC (Accumulator) | Operand and ALU result |
-   | SP (Stack Pointer) | Address of the top of the stack |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - Other names for PC: instruction pointer (IP in Intel x86), sequence control register.
+   ধরুন প্রতিটি instruction এক ঘর জায়গা নেয় এবং program শুরু হয় address 100-তে।
+
+   | ধাপ | fetch-এর আগে PC | কোন instruction আনা হলো | fetch-এর পরে PC |
+   |---|---|---|---|
+   | প্রথম | 100 | 100 নম্বর ঘরেরটি | 101 |
+   | দ্বিতীয় | 101 | 101 নম্বর ঘরেরটি | 102 |
+   | তৃতীয় (এটি `JMP 200`) | 102 | 102 নম্বর ঘরেরটি | 103, jump চললে 200 |
+
+   PC সব সময় **পরের** ঘরের address দেখাচ্ছে। Jump instruction শুধু PC-তে নতুন address বসিয়ে দেয়, তাতেই program অন্য জায়গায় চলে যায়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Accumulator: হিসাবের একটি সংখ্যা আর ALU-র ফলাফল রাখে।
+   - (b) Index register: address-এর সাথে যোগ করার জন্য একটি মান রাখে। Array-র এক ঘর থেকে পরের ঘরে যেতে কাজে লাগে।
+   - (c) Instruction register: যে instruction আনা **হয়ে গেছে** সেটিই রাখে, পরেরটির address নয়। এই ফাঁদেই বেশি ভুল হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - PC = পরের instruction-এর **address**, IR = এখনকার **instruction**।
+   - MAR = memory-র যে address-এ পড়া/লেখা হবে, MDR/MBR = সেই data।
+   - SP (Stack Pointer) = stack-এর একদম উপরের address।
+   - PC-র অন্য নাম: **Instruction Pointer (IP)** (Intel x86-এ), instruction address register, instruction counter।
 
    </blockquote>
    </details>
@@ -242,26 +337,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) same.** Von Neumann architecture keeps both instructions and data in the **same** memory and moves them over the same bus.
+   **সঠিক উত্তর: (b) same।** Von Neumann architecture-এ data আর instruction একই memory-তে থাকে।
 
-   This idea is called the *stored-program concept*: a program is stored in memory just like data, so the same hardware can run any program you load. The CPU (control unit, ALU, registers) reads instructions and data from one main memory. Because both share one path, the CPU cannot fetch an instruction and read data at the same moment. This limit is called the **von Neumann bottleneck**. Caches, and separate instruction and data caches, are used to reduce it.
+   **আগে বেসিকটা বুঝি**
 
-   ![Von Neumann architecture: CPU with registers, program counter, ALU and control unit connected to one main memory and to the input/output system](images/microprocessor-and-computer-architecture-von-neumann-architecture.png)
-   *Figure: Von Neumann architecture – one memory for both data and instructions. Source: GeeksforGeeks.*
+   - **instruction** = CPU-কে দেওয়া নির্দেশ, যেমন "এই দুটি সংখ্যা যোগ করো"
+   - **data** = যার উপর কাজ হবে, যেমন সেই দুটি সংখ্যা
+   - **architecture** = computer-এর অংশগুলো কীভাবে সাজানো
 
-   **Why the other options are wrong:**
-   - **(a) separate** – that describes the **Harvard** architecture.
-   - **(c) no** – a stored-program computer must keep its program in memory.
-   - **(d) None of the above** – (b) is correct.
+   Program-কেও data-র মতো memory-তে রাখা যায়। তখন কাজ বদলাতে যন্ত্র বদলাতে হয় না, শুধু memory-তে অন্য program রাখলেই চলে। এই ধারণার নাম **stored-program concept**। John von Neumann-এর নামে নকশাটির নাম হয়েছে।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Feature | Von Neumann | Harvard |
+   প্রশ্নের বাক্যে শূন্যস্থানটি ছাপা হয়নি, আসলে হবে "uses ____ memory for data and instructions"। এই নকশায় memory একটাই, আর CPU পর্যন্ত রাস্তাও (bus) একটাই।
+
+   ![Von Neumann architecture: একটি CPU, একটি main memory এবং input/output](images/microprocessor-and-computer-architecture-von-neumann-architecture.png)
+   *Memory-র ঘর একটাই, data আর instruction দুটোই সেখানে। Source: GeeksforGeeks.*
+
+   রাস্তা একটাই বলে একটি অসুবিধাও আছে: CPU একই মুহূর্তে instruction আনা আর data পড়া, দুটো করতে পারে না। একে **von Neumann bottleneck** বলে। Cache ব্যবহার করে এই সমস্যা কমানো হয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) separate: আলাদা memory থাকে **Harvard** architecture-এ।
+   - (c) no: program memory-তে না রাখলে stored-program computer চলবেই না।
+   - (d) None of the above: (b) সঠিক।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | বিষয় | Von Neumann | Harvard |
    |---|---|---|
-   | Memory for code and data | Same | Separate |
-   | Buses | One shared set | Separate sets |
-   | Fetch instruction + data at once | No | Yes |
-   | Typical use | General-purpose PCs | Microcontrollers, DSPs |
+   | Code ও data-র memory | একই | আলাদা |
+   | Bus | একটি, ভাগ করা | আলাদা আলাদা |
+   | Instruction ও data একসাথে আনা | পারে না | পারে |
+   | কোথায় দেখা যায় | সাধারণ computer-এর মূল নকশা | microcontroller, DSP |
+
+   - আজকের বেশির ভাগ CPU দুটোর মিশ্রণ (**modified Harvard**): instruction ও data-র cache আলাদা, কিন্তু main memory একটাই।
 
    </blockquote>
    </details>
@@ -278,24 +388,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Cache.** The three main components of a CPU are the Control Unit, the ALU and the registers. Cache is a separate fast memory that helps the CPU, so it is not counted as one of its main components.
+   **সঠিক উত্তর: (c) Cache।** CPU-র মূল অংশ তিনটি: Control unit, ALU আর Registers। Cache হলো CPU-কে সাহায্য করা একটি আলাদা দ্রুত memory।
 
-   - The **Control Unit (CU)** fetches and decodes instructions and sends control signals.
-   - The **Arithmetic Logic Unit (ALU)** does arithmetic (add, subtract) and logic (AND, OR, compare) work.
-   - **Registers** are tiny, very fast storage cells inside the CPU that hold the data and addresses in current use.
+   **আগে বেসিকটা বুঝি**
 
-   *Cache memory* is a small, fast memory between the CPU and main memory (RAM). It keeps copies of data that is used often. Modern chips put L1 and L2 cache on the processor chip, but in the textbook CPU model cache is part of the **memory hierarchy**, not a basic CPU unit.
+   CPU-কে একটি রান্নাঘর ভাবুন:
 
-   **Why the other options are wrong:**
-   - **(a) Control unit** – a main CPU component.
-   - **(b) ALU** – a main CPU component.
-   - **(d) Registers** – a main CPU component.
+   - **Control unit (CU)** = প্রধান বাবুর্চি। Instruction পড়ে সবাইকে বলে কখন কী করতে হবে।
+   - **ALU** (Arithmetic Logic Unit) = যে আসলে রান্না করে। যোগ, বিয়োগ, AND, OR, তুলনা সব এখানে হয়।
+   - **Registers** = হাতের থালা। এই মুহূর্তে যা লাগছে, সেটুকুই থাকে।
+   - **Cache** = পাশের ছোট তাক। দূরের গুদাম (RAM) থেকে যাতে বারবার আনতে না হয়, তাই বেশি ব্যবহার করা জিনিসের copy এখানে রাখা হয়।
 
-   **Remember for the exam:**
-   - CPU = CU + ALU + Registers.
-   - Memory speed order: Registers > L1 > L2 > L3 > RAM > SSD > HDD.
-   - L1 is inside each core; L3 is shared by all cores.
-   - Cache is built from SRAM; main memory from DRAM.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   একটি অংশ "মূল" কি না, তা বোঝার সহজ পরীক্ষা: সেটি বাদ দিলে CPU কি চলবে?
+
+   - CU বাদ দিলে কেউ instruction বুঝবে না।
+   - ALU বাদ দিলে হিসাব হবে না।
+   - Registers বাদ দিলে হিসাবের মান রাখার জায়গা থাকবে না।
+   - Cache বাদ দিলে CPU **চলবে, শুধু ধীরে**।
+
+   তাই cache মূল অংশ নয়। একটি বিষয়ে সাবধান থাকুন: আজকের processor-এ cache একই chip-এর ভেতরে থাকে। তবু বইয়ের হিসাবে cache পড়ে **memory hierarchy**-তে, CPU-র মূল অংশে নয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Control unit: CPU-র মূল অংশ, নির্দেশ দেয়।
+   - (b) ALU: CPU-র মূল অংশ, হিসাব করে।
+   - (d) Registers: CPU-র মূল অংশ, এখনকার মানগুলো রাখে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - CPU = CU + ALU + Registers।
+   - গতির ক্রম: Registers > L1 > L2 > L3 > RAM > SSD > HDD।
+   - L1 থাকে প্রতিটি core-এর নিজের, L3 সাধারণত core-গুলো ভাগ করে নেয়।
+   - Cache তৈরি হয় **SRAM** দিয়ে, main memory তৈরি হয় **DRAM** দিয়ে।
 
    </blockquote>
    </details>
@@ -312,26 +438,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 2.** CPU time = instruction count × CPI ÷ clock rate = $10^9 \times 2 \div 10^9 = 2$ seconds.
+   **সঠিক উত্তর: (c) 2।** যত clock cycle লাগবে, CPU প্রতি সেকেন্ডে তার অর্ধেক চালাতে পারে, তাই 2 সেকেন্ড লাগে।
 
-   *CPI* (cycles per instruction) is the average number of clock cycles one instruction needs. The *clock rate* is how many cycles the CPU runs per second. So the total time is the total number of cycles divided by the cycles per second.
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: Clock cycle time = 1 ÷ 1 GHz = 1 ns ($10^{-9}$ s).
+   CPU একটি ঘড়ির তালে কাজ করে। প্রতিটি টিক-কে বলে **clock cycle**। প্রশ্নে তিনটি তথ্য দেওয়া আছে:
 
-   Step 2: Total cycles = $10^9$ instructions × 2 = $2 \times 10^9$ cycles.
+   - $10^9$ **instructions** = 100 কোটি নির্দেশ চালাতে হবে
+   - **CPI 2** = Cycles Per Instruction, মানে একটি instruction শেষ করতে গড়ে 2টি টিক লাগে
+   - **1 GHz** = clock প্রতি সেকেন্ডে $10^9$ বার টিক দেয়
 
-   Step 3: Time = $2 \times 10^9 \times 10^{-9}$ s = **2 s**.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong:**
-   - **(a) 0.5** – comes from dividing by CPI instead of multiplying.
-   - **(b) 1** – ignores the CPI (assumes 1 cycle per instruction).
-   - **(d) 3** – does not follow from the formula.
+   আগে ছোট সংখ্যায় ভাবি। 5টি instruction, প্রতিটিতে 2টি টিক, তাহলে মোট 10টি টিক। ঘড়ি সেকেন্ডে 5টি টিক দিলে সময় লাগবে 10 ÷ 5 = 2 সেকেন্ড। এবার আসল সংখ্যা বসাই।
 
-   **Remember for the exam:**
-   - CPU time = IC × CPI × cycle time = (IC × CPI) ÷ clock rate.
-   - Cycle time = 1 ÷ clock rate (1 GHz → 1 ns, 500 MHz → 2 ns).
-   - MIPS = clock rate ÷ (CPI × $10^6$). Here MIPS = $10^9 \div (2 \times 10^6)$ = 500.
-   - Performance = 1 ÷ execution time; speed-up = old time ÷ new time.
+   - ধাপ ১: মোট cycle = instruction-এর সংখ্যা × CPI = $10^9 \times 2 = 2 \times 10^9$
+   - ধাপ ২: প্রতি সেকেন্ডে cycle = $10^9$
+   - ধাপ ৩: সময় = মোট cycle ÷ প্রতি সেকেন্ডের cycle
+
+   $$\text{time} = \frac{2 \times 10^9}{10^9} = 2 \text{ sec}$$
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 0.5 আসে CPI দিয়ে গুণ না করে ভাগ করলে।
+   - (b) 1 আসে CPI-এর কথা ভুলে গেলে, অর্থাৎ প্রতি instruction-এ 1 cycle ধরলে।
+   - (d) 3 হতে হলে CPI 3 হতে হতো।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - CPU time = (instruction count × CPI) ÷ clock rate।
+   - একটি cycle-এর সময় = 1 ÷ clock rate। 1 GHz হলে 1 ns, 500 MHz হলে 2 ns।
+   - MIPS (প্রতি সেকেন্ডে কত million instruction) = clock rate ÷ (CPI × $10^6$)। এখানে $10^9 \div (2 \times 10^6)$ = 500।
+   - Performance = 1 ÷ execution time। Speed-up = আগের সময় ÷ নতুন সময়।
 
    </blockquote>
    </details>
@@ -348,20 +486,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Accumulator.** The accumulator is a CPU register that holds one operand for an arithmetic or logic operation and then receives the result.
+   **সঠিক উত্তর: (c) Accumulator।** হিসাবের একটি সংখ্যা এখানে থাকে, আর হিসাব শেষে ফলাফলও এখানেই জমা হয়।
 
-   In an *accumulator-based* CPU, the ALU takes one input from the accumulator and the other from memory or another register. After the operation, the answer is written back into the accumulator. For example, `ADD B` in the 8085 means A = A + B. Because results "accumulate" in it, it got its name.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(a) ALU** – this is the circuit that does the calculation, not a storage place.
-   - **(b) PC** – holds the address of the next instruction, not data.
-   - **(d) IR** – holds the instruction being executed, not the operands or results.
+   CPU-র ভেতরে **ALU** (Arithmetic Logic Unit) যোগ-বিয়োগ আর AND, OR-এর মতো logic-এর কাজ করে। কিন্তু ALU নিজে কিছু মনে রাখে না। তাই দুটি জিনিস লাগে:
 
-   **Remember for the exam:**
-   - Accumulator = register A in 8085; AX in 8086.
-   - In the 8085, most arithmetic and logic results go to the accumulator.
-   - Flag register records facts about the result (zero, carry, sign, parity).
-   - General-purpose registers (B, C, D, E, H, L in 8085) hold other temporary data.
+   - হিসাবের আগে সংখ্যা রাখার জায়গা (এই সংখ্যাকে **operand** বলে)
+   - হিসাবের পরে ফল রাখার জায়গা
+
+   **Accumulator** হলো এমন একটি register (CPU-র ভেতরের ছোট দ্রুত storage), যেটি দুটি কাজই করে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   8085 microprocessor-এর `ADD B` instruction দেখুন। এর মানে A = A + B, যেখানে A হলো accumulator। ধরুন A-তে 5 আর B-তে 3 আছে:
+
+   | সময় | A (accumulator) | B |
+   |---|---|---|
+   | যোগের আগে | 5 | 3 |
+   | যোগের পরে | **8** | 3 |
+
+   যোগের আগে A একটি operand দিল, পরে A-ই ফল নিল। প্রশ্নে ঠিক এই দুটি কাজের কথা বলা হয়েছে: "hold data ... and storing its results"। Accumulate মানে জমা হওয়া, নামটি তাই মনে রাখা সহজ।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) ALU: হিসাব করার circuit, কিছু জমা রাখার জায়গা নয়।
+   - (b) PC (Program counter): পরের instruction-এর address রাখে, হিসাবের data নয়।
+   - (d) IR (Instruction Register): এখন যে instruction চলছে সেটি রাখে, হিসাবের ফল নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - 8085-এ accumulator হলো register **A** (8-bit), 8086-এ **AX** (16-bit)।
+   - 8085-এ দুটি সাধারণ 8-bit register সরাসরি যোগ করা যায় না, একটি সংখ্যা accumulator-এ থাকতেই হয়।
+   - ফলটি শূন্য কি না, carry হলো কি না, এসব তথ্য রাখে **flag register**।
+   - 8085-এর general-purpose register: B, C, D, E, H, L। এগুলো অন্য সাময়িক data রাখে।
 
    </blockquote>
    </details>
@@ -378,23 +536,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Registers.** Registers are tiny, very fast storage cells inside the CPU that accept, hold and pass on the data and instructions the CPU is using right now.
+   **সঠিক উত্তর: (ঘ) Registers।** CPU এই মুহূর্তে যে data ও instruction নিয়ে কাজ করছে, তা থাকে register-এ।
 
-   Every ALU operation reads its inputs from registers and writes its result to a register. They are built into the processor, so they are the fastest storage in the whole computer, but there are only a few of them and each holds one word (for example 32 or 64 bits). Examples are the program counter, instruction register, accumulator and general-purpose registers.
+   **আগে বেসিকটা বুঝি**
 
-   ![Memory hierarchy pyramid with registers at the top, then cache, main memory and secondary storage at the bottom](images/microprocessor-and-computer-architecture-memory-hierarchy-pyramid.webp)
-   *Figure: Memory hierarchy – registers are at the top: fastest, smallest and costliest. Source: GeeksforGeeks.*
+   Computer-এ data রাখার কয়েকটি স্তর আছে। CPU-র যত কাছে, গতি তত বেশি, কিন্তু জায়গা তত কম।
 
-   **Why the other options are wrong:**
-   - **(ক) Graphics** – refers to images or the graphics card, not CPU storage.
-   - **(খ) RAMs** – main memory; much larger but much slower than registers and outside the CPU.
-   - **(গ) Caches** – fast, but they sit between the CPU and RAM and are slower than registers.
+   - **Registers**: CPU-র একদম ভেতরে। সংখ্যায় অল্প, সাধারণত প্রতিটিতে একটি word (যেমন 32 বা 64 bit) ধরে।
+   - **Cache**: CPU আর RAM-এর মাঝখানে। RAM-এর বেশি ব্যবহৃত data-র copy রাখে।
+   - **RAM**: চলমান program-গুলো থাকে।
+   - **Hard disk / SSD**: স্থায়ীভাবে সব রাখার জায়গা।
 
-   **Remember for the exam:**
-   - Speed order: Registers > Cache > RAM > Secondary storage.
-   - Size and capacity order is the reverse.
-   - Cost per bit is highest for registers.
-   - Registers and cache are volatile.
+   ![Memory hierarchy pyramid: উপরে registers, তারপর cache, main memory, সবার নিচে secondary storage](images/microprocessor-and-computer-architecture-memory-hierarchy-pyramid.webp)
+   *Pyramid-এর যত উপরে, গতি ও দাম তত বেশি, জায়গা তত কম। Source: GeeksforGeeks.*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   পড়ার সময় ভাবুন: বইয়ের তাক = RAM, টেবিলের বই = cache, আর হাতে ধরা খাতা = register। যেটি **এই মুহূর্তে** লিখছেন, সেটিই হাতে থাকে।
+
+   প্রশ্নের মূল শব্দ "being used **immediately** by the CPU"। ALU হিসাবের সংখ্যা register থেকেই নেয়, ফলও সাধারণত register-এ রাখে। তাই উত্তর Registers।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) Graphics: ছবি বা graphics card-এর বিষয়, CPU-র storage নয়।
+   - (খ) RAMs: অনেক বড়, কিন্তু CPU-র বাইরে এবং register-এর চেয়ে অনেক ধীর।
+   - (গ) Caches: দ্রুত, কিন্তু register-এর চেয়ে ধীর। এখানে থাকে "শিগগিরই লাগতে পারে" এমন data।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - গতির ক্রম: Registers > Cache > RAM > Secondary storage। জায়গার ক্রম ঠিক উল্টো।
+   - প্রতি bit-এর দাম সবচেয়ে বেশি register-এ।
+   - Register, cache ও RAM **volatile**: বিদ্যুৎ গেলে data থাকে না।
+   - Register-এর উদাহরণ: program counter, instruction register, accumulator।
 
    </blockquote>
    </details>
@@ -411,26 +584,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) New instructions are required to access the device registers.** Memory-mapped I/O uses the normal memory instructions (load, store, move) for devices, so no new instructions are needed.
+   **সঠিক উত্তর: (c) New instructions are required to access the device registers।** Memory-mapped I/O-তে device-কে সাধারণ memory-র মতোই ধরা হয়, তাই নতুন instruction লাগে না।
 
-   There are two ways a CPU can talk to I/O devices:
-   - **Memory-mapped I/O** – each device register gets an address inside the memory address space. The CPU reads or writes it like a normal memory location. So any instruction that works on memory also works on the device, and arithmetic or logic can be done directly on device data. The cost is that some memory addresses are used up by the devices.
-   - **Isolated (port-mapped) I/O** – devices have their own separate address space called *ports*. The CPU must use special instructions such as `IN` and `OUT` to reach them.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong (they are true for memory-mapped I/O):**
-   - **a)** Any memory instruction can reach device registers – true.
-   - **b)** Part of the memory address space is used for ports – true.
-   - **d)** Arithmetic and logic operations can work directly on device data – true.
+   Keyboard, printer-এর মতো I/O device-এর সাথে কথা বলতে CPU device-এর ছোট ছোট register-এ পড়ে বা লেখে। কিন্তু CPU সেই register খুঁজে পাবে কোন address দিয়ে? উপায় দুটি:
 
-   **Remember for the exam:**
+   - **Memory-mapped I/O**: memory-র address-গুলোরই কয়েকটি device-কে দেওয়া হয়। CPU ভাবে সে memory-তেই পড়ছে।
+   - **Isolated I/O** (I/O-mapped বা port-mapped I/O): device-এর জন্য আলাদা নম্বর থাকে, নাম **port**। সেখানে যেতে `IN` আর `OUT` নামের বিশেষ instruction লাগে।
 
-   | Feature | Memory-mapped I/O | Isolated I/O |
+   ![বামে memory-mapped I/O: একই address space-এ RAM ও device; ডানে isolated I/O: memory ও port আলাদা](images/microprocessor-and-computer-architecture-memory-mapped-vs-isolated-0012.svg)
+   *বাম পাশে device একই address-এর তালিকার ভেতরে, ডান পাশে আলাদা তালিকায়।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রশ্ন চেয়েছে কোনটি memory-mapped I/O-র জন্য **খাটে না**। একটি একটি করে দেখি:
+
+   - ধাপ ১: device-এর address memory-র মতো, তাই memory-তে চলে এমন instruction (`LDA`, `STA`, `MOV`) চলবে। (a) খাটে।
+   - ধাপ ২: কিছু address device নিয়ে নিচ্ছে, তাই memory-র ভাগে address কমে। (b) খাটে।
+   - ধাপ ৩: memory-র data-র উপর সরাসরি যোগ বা AND করা গেলে device-এর data-র উপরও করা যাবে। (d) খাটে।
+   - ধাপ ৪: পুরোনো instruction-ই যথেষ্ট, নতুন লাগে না। তাই **(c) খাটে না**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Memory-mapped I/O-র সত্যি বৈশিষ্ট্য, এটিই এর সুবিধা।
+   - (b) এটিও সত্যি, এটি এর অসুবিধা।
+   - (d) এটিও সত্যি। Isolated I/O-তে এই সুবিধা নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | বিষয় | Memory-mapped I/O | Isolated I/O |
    |---|---|---|
-   | Address space | Shared with memory | Separate (ports) |
-   | Instructions | Normal memory instructions (LDA, STA, MOV) | Special IN / OUT |
-   | Memory available | Reduced | Full |
-   | 8085 control signals | MEMR / MEMW | IOR / IOW |
-   | 8085 address width for I/O | 16-bit | 8-bit (256 ports) |
+   | Address space | memory-র সাথে একই | আলাদা (port) |
+   | Instruction | `LDA`, `STA`, `MOV` | `IN`, `OUT` |
+   | Memory-র জন্য address | কমে যায় | পুরোটাই থাকে |
+   | 8085-এর control signal | MEMR / MEMW | IOR / IOW |
+   | 8085-এ device address | 16-bit | 8-bit (256 port) |
 
    </blockquote>
    </details>
@@ -447,22 +636,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) Instruction register.** During the fetch cycle, the word stored at the address in the PC is read from memory and placed in the Instruction Register (IR), where it waits to be decoded.
+   **সঠিক উত্তর: (b) Instruction register।** PC যে address দেখায়, সেখানে থাকে পরের instruction, আর সেই instruction এনে রাখা হয় Instruction Register-এ।
 
-   The exact path is: PC → MAR → memory read → MDR (MBR) → IR. The MDR is only a temporary stop for whatever comes from memory; the register whose job is to hold the fetched instruction is the IR. The control unit then decodes the opcode in the IR.
+   **আগে বেসিকটা বুঝি**
 
-   ![CPU block showing MAR on the address bus and MBR on the data bus feeding the IR, with memory and control bus](images/microprocessor-and-computer-architecture-mar-mbr-ir-buses.png)
-   *Figure: MAR sends the address on the address bus; the instruction comes back through the MBR into the IR. Source: GeeksforGeeks.*
+   প্রশ্নটি একটু ঘুরিয়ে লেখা। "contents of the memory location pointed by the PC" কথাটি ভেঙে দেখি:
 
-   **Why the other options are wrong:**
-   - **a) Memory address register** – it receives the *address* from the PC, not the contents of that location.
-   - **c) Memory data stores** – not a standard register name; the MDR only passes the word on to the IR.
-   - **d) Program counter** – it supplies the address and is then incremented; it never holds the instruction.
+   - **PC** (Program Counter) = এমন register, যেখানে পরের instruction-এর **address** থাকে।
+   - **memory location pointed by the PC** = সেই address-এর ঘরটি।
+   - **contents** = সেই ঘরের **ভেতরে** যা আছে, অর্থাৎ instruction নিজে।
 
-   **Remember for the exam:**
-   - PC → MAR (address), memory → MDR → IR (instruction), PC + 1.
-   - IR is not visible to the programmer.
-   - The opcode part of the IR goes to the decoder in the control unit.
+   ধরুন PC-তে আছে 2000, আর memory-র 2000 নম্বর ঘরে আছে `ADD B`। তাহলে address হলো 2000, contents হলো `ADD B`।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: PC-র 2000 যায় **MAR**-এ (Memory Address Register)। Memory-কে address জানানোর জায়গা এটি।
+   - ধাপ ২: memory 2000 নম্বর ঘর থেকে `ADD B` পাঠায়।
+   - ধাপ ৩: সেটি প্রথমে নামে **MDR**-এ (অন্য নাম MBR)। Memory থেকে যা-ই আসে, এখানে একটু থামে।
+   - ধাপ ৪: সেখান থেকে যায় **IR** বা Instruction Register-এ। এখানে থেকেই instruction-টি decode হয়।
+
+   ![CPU-র ভেতরে MAR address bus-এ যুক্ত, MBR data bus-এ যুক্ত এবং MBR থেকে IR-এ instruction যায়](images/microprocessor-and-computer-architecture-mar-mbr-ir-buses.png)
+   *Address বের হয় MAR দিয়ে, instruction ঢোকে MBR হয়ে IR-এ। Source: GeeksforGeeks.*
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Memory address registers: এখানে যায় PC-র **address** (2000), সেই ঘরের ভেতরের জিনিস নয়।
+   - (c) Memory data stores: এই নামে কোনো প্রচলিত register নেই। MDR বোঝালেও সেটি কেবল মাঝপথের বিরতি।
+   - (d) Program counter: এটি address দেয়, তারপর নিজে বেড়ে যায়। Instruction এখানে আসে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - পথটি: PC → MAR → memory → MDR → IR, আর PC + 1।
+   - PC = address, IR = instruction নিজে।
+   - IR-এর opcode অংশ (কী কাজ করতে হবে) দেখে control unit নির্দেশ দেয়।
 
    </blockquote>
    </details>
@@ -479,32 +685,49 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) State Plag.** The 8086 has no "state flag". Carry, parity and zero are all real 8086 flags. ("Plag" is a printing mistake for "Flag".)
+   **সঠিক উত্তর: (d) State Plag।** 8086-এ "State Flag" নামে কোনো flag নেই। বাকি তিনটি সত্যিই আছে। (অপশনের "Plag" আসলে "Flag"-এর ছাপার ভুল।)
 
-   A *flag* is a single bit that records a fact about the result of the last operation, or controls how the CPU behaves. The 8086 has a 16-bit flag register with **9 active flags**:
-   - **6 status (conditional) flags**: Carry (CF), Parity (PF), Auxiliary Carry (AF), Zero (ZF), Sign (SF), Overflow (OF).
-   - **3 control flags**: Trap (TF), Interrupt (IF), Direction (DF).
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **a) Carry Flag** – set when an addition makes a carry out (or a subtraction needs a borrow) from the top bit.
-   - **b) Parity Flag** – set when the low byte of the result has an even number of 1s.
-   - **c) Zero Flag** – set when the result is zero.
+   **flag** মানে একটি মাত্র bit, অর্থাৎ 0 বা 1। এটি পতাকার মতো কাজ করে: 1 হলে পতাকা তোলা, 0 হলে নামানো। হিসাব শেষ হলে CPU এই পতাকা দিয়ে ফলাফলের খবর জানায়।
 
-   **Remember for the exam:**
+   8086-এর flag register 16-bit, তবে ব্যবহার হয় **9টি**। এগুলো দুই দলে ভাগ:
 
-   | Flag | Set when / does |
+   - **6টি status flag**: আগের হিসাবের ফল কেমন হলো, তা বলে।
+   - **3টি control flag**: CPU কীভাবে চলবে, তা ঠিক করে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   একটি ছোট হিসাব দেখি। 8-bit-এ `FF + 01` করলে 8 bit-এ থাকে `00`, আর একটি 1 হাতে থাকে।
+
+   - ফল `00`, তাই **Zero Flag** = 1
+   - হাতে 1 রইল (carry), তাই **Carry Flag** = 1
+   - ফলে 1-এর সংখ্যা শূন্যটি, মানে জোড়, তাই **Parity Flag** = 1
+
+   তিনটি flag-ই কাজে লাগল। "State" নামে কেউ এলো না। শব্দটি "status flag" কথাটির সাথে সহজেই গুলিয়ে যায়, তাই সাবধান।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Carry Flag: সবচেয়ে বাঁয়ের bit থেকে carry বের হলে, বা বিয়োগে ধার নিলে 1 হয়।
+   - (b) Parity Flag: ফলের নিচের 8 bit-এ জোড় সংখ্যক 1 থাকলে 1 হয়।
+   - (c) Zero Flag: ফল শূন্য হলে 1 হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Flag | কখন 1 হয় / কী করে |
    |---|---|
-   | CF | Carry or borrow out of the MSB |
-   | PF | Even number of 1s in the low 8 bits |
-   | AF | Carry from bit 3 to bit 4 (used for BCD) |
-   | ZF | Result is 0 |
-   | SF | MSB of the result is 1 (negative) |
-   | OF | Signed result too large to fit |
-   | TF | Single-step (debug) mode |
-   | IF | Allows maskable interrupts |
-   | DF | String operations go downward (auto-decrement) |
+   | CF (Carry) | MSB (সবচেয়ে বাঁয়ের bit) থেকে carry বা borrow |
+   | PF (Parity) | নিচের 8 bit-এ জোড় সংখ্যক 1 |
+   | AF (Auxiliary Carry) | bit 3 থেকে bit 4-এ carry, BCD হিসাবে লাগে |
+   | ZF (Zero) | ফল 0 |
+   | SF (Sign) | MSB 1, মানে ঋণাত্মক |
+   | OF (Overflow) | signed ফল জায়গায় ধরেনি |
+   | TF (Trap) | এক instruction করে থামা (debug) |
+   | IF (Interrupt) | maskable interrupt চালু |
+   | DF (Direction) | string-এর কাজ উঁচু address থেকে নিচের দিকে |
 
-   - 8085 has 5 flags: S, Z, AC, P, CY (no overflow flag).
+   - প্রথম 6টি status, শেষ 3টি control।
+   - 8085-এ flag 5টি: S, Z, AC, P, CY। Overflow flag নেই।
 
    </blockquote>
    </details>
@@ -521,25 +744,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) A Computer works with Hexa-Decimal number system.** This statement is false. Inside the machine, every value is stored and processed as **binary** — only 0s and 1s.
+   **সঠিক উত্তর: (b) A Computer works with Hexa-Decimal number system।** এই কথাটি মিথ্যা, কারণ computer-এর ভেতরে সব কাজ হয় binary-তে, মানে শুধু 0 আর 1 দিয়ে।
 
-   A computer is built from millions of tiny switches (transistors). A switch has only two states, ON and OFF, so the natural number system for hardware is **base 2 (binary)**. **Hexadecimal (base 16)** is just a short way for *people* to write long binary numbers: one hex digit stands for exactly 4 bits. For example, `1111 0000` in binary is written `F0` in hex. Memory addresses and colour codes are often shown in hex, but the hardware never "works" in hex.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are true (so not the answer)**
-   - **(a)** A 64-bit processor handles 64 bits in one operation, so it moves more data per step and can address far more memory than a 32-bit processor. True.
-   - **(c)** "232" here means $2^{32}$ (the superscript was lost). A 32-bit address gives $2^{32}$ = 4,294,967,296 addresses, i.e. 4 GB of byte-addressable memory. True.
-   - **(d)** Wrong, because statement (b) is false.
+   Computer-এর chip তৈরি অসংখ্য **transistor** দিয়ে। Transistor একটি ছোট switch, যার অবস্থা দুটি: ON আর OFF। দুই অবস্থা মানে দুটি অঙ্ক: 1 আর 0। এই দুই অঙ্কের সংখ্যা পদ্ধতির নাম **binary** (base 2)।
 
-   **Remember for the exam**
+   তাহলে **hexadecimal** (base 16) কোথা থেকে এলো? লম্বা binary মানুষের পড়তে কষ্ট হয়। তাই প্রতি 4 bit-কে একটি অঙ্কে ছোট করে লেখা হয়:
 
-   | System | Base | Digits | Bits per digit |
+   | Binary | Hexadecimal |
+   |---|---|
+   | `1111` | `F` |
+   | `0000` | `0` |
+   | `1111 0000` | `F0` |
+
+   অর্থাৎ hexadecimal **মানুষের** সুবিধার জন্য, যন্ত্রের জন্য নয়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রশ্ন চেয়েছে **false** কথাটি। তাই প্রতিটি যাচাই করি:
+
+   - (a) 64-bit processor একবারে 64 bit নিয়ে কাজ করে, 32-bit processor করে 32 bit। কথাটি সত্য।
+   - (b) Computer hexadecimal-এ কাজ করে: **মিথ্যা**, কাজ করে binary-তে।
+   - (c) এখানে "232" আসলে $2^{32}$, ছাপার সময় উপরের ছোট লেখাটি নেমে গেছে। 32 bit দিয়ে $2^{32}$ = 4,294,967,296টি আলাদা address লেখা যায়। কথাটি সত্য।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) সত্য কথা, তাই "false" হিসেবে বাছা যাবে না।
+   - (c) $2^{32}$ ধরে সত্য কথা।
+   - (d) বলছে কোনোটিই মিথ্যা নয়, অথচ (b) মিথ্যা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | পদ্ধতি | Base | অঙ্ক | প্রতি অঙ্কে bit |
    |---|---|---|---|
-   | Binary | 2 | 0–1 | 1 |
-   | Octal | 8 | 0–7 | 3 |
-   | Decimal | 10 | 0–9 | – |
-   | Hexadecimal | 16 | 0–9, A–F | 4 |
+   | Binary | 2 | 0, 1 | 1 |
+   | Octal | 8 | 0 থেকে 7 | 3 |
+   | Decimal | 10 | 0 থেকে 9 | নির্দিষ্ট নয় |
+   | Hexadecimal | 16 | 0 থেকে 9, A থেকে F | 4 |
 
-   - 32-bit address space = 4 GB; 64-bit = $2^{64}$ bytes (16 exabytes).
+   - n-bit address দিয়ে $2^n$টি address লেখা যায়।
+   - 32-bit address = $2^{32}$ byte = 4 GB, 64-bit address = $2^{64}$ byte = 16 EB (exabyte)।
 
    </blockquote>
    </details>
@@ -556,21 +801,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B. IN** (with the note that **D. OUT** is equally absent). Memory-mapped I/O reaches devices with ordinary memory instructions, so the special port instructions IN and OUT are not used.
+   **সঠিক উত্তর: (B) IN।** Memory-mapped I/O-তে device-কে memory-র মতো ধরা হয়, তাই device থেকে পড়ার বিশেষ instruction `IN` লাগে না। (একই কারণে D-এর `OUT`-ও লাগে না, নিচে বলা আছে।)
 
-   In *memory-mapped I/O*, every device register has an address in the normal memory space. The CPU uses `LDA`, `STA`, `MOV`, and even `ADD` or `ANA` on device data, exactly as with memory. In *isolated I/O* (also called I/O-mapped or port-mapped I/O), devices live in a separate port space and the CPU must use `IN` (read from a port) and `OUT` (write to a port).
+   **আগে বেসিকটা বুঝি**
 
-   So both IN and OUT belong to isolated I/O. The question has two correct options; the published key gives B (IN), so B is kept here.
+   CPU দুইভাবে I/O device-এর (keyboard, printer ইত্যাদি) সাথে কথা বলতে পারে:
 
-   **Why the other options are wrong:**
-   - **A. LDA** – loads the accumulator from a memory address; in memory-mapped I/O this reads a device. It is present.
-   - **C. ADD** – arithmetic with a memory operand works directly on device data. It is present.
-   - **D. OUT** – also not used in memory-mapped I/O (the same reason as IN), which is why the question is flawed.
+   - **Memory-mapped I/O**: device-কে memory-র একটি address দেওয়া হয়। তাই memory-র instruction দিয়েই কাজ চলে।
+   - **Isolated I/O** (I/O-mapped): device-এর আলাদা নম্বর থাকে, তাকে **port** বলে। Port-এ যেতে দুটি বিশেষ instruction আছে: `IN` (port থেকে পড়া) আর `OUT` (port-এ লেখা)।
 
-   **Remember for the exam:**
-   - Memory-mapped I/O: uses memory instructions, MEMR/MEMW signals, 16-bit device address in 8085.
-   - Isolated I/O: uses IN/OUT, IOR/IOW signals, 8-bit port address in 8085 (256 input + 256 output ports).
-   - 8085 uses IO/M' pin to tell memory and I/O cycles apart.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রতিটি instruction-এর কাজ দেখি (8085-এর নিয়মে):
+
+   | Instruction | কাজ | Memory-mapped I/O-তে device-এর জন্য |
+   |---|---|---|
+   | `LDA` | একটি memory address থেকে accumulator-এ আনে | ব্যবহার হয় |
+   | `ADD M` | memory-র মান accumulator-এর সাথে যোগ করে | ব্যবহার হয় |
+   | `IN` | port থেকে পড়ে | **লাগে না** |
+   | `OUT` | port-এ লেখে | **লাগে না** |
+
+   দেখা যাচ্ছে, `IN` আর `OUT` দুটোই নেই। অর্থাৎ প্রশ্নটিতে আসলে **দুটি সঠিক অপশন** আছে, এটি প্রশ্নের ত্রুটি। প্রকাশিত উত্তরে B দেওয়া হয়েছে, তাই এখানে B রাখা হলো।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) LDA: সাধারণ memory instruction, এটি দিয়েই device-এর data পড়া যায়।
+   - (C) ADD: device-এর data-র উপর সরাসরি যোগ করা যায়।
+   - (D) OUT: যুক্তি অনুযায়ী এটিও থাকে না। শুধু প্রকাশিত উত্তরে B আছে বলে এটি বাছা হয়নি।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `IN` / `OUT` দেখলেই ভাবুন **isolated I/O**।
+   - Memory-mapped: memory-র instruction, MEMR/MEMW signal, 8085-এ 16-bit device address।
+   - Isolated: `IN`/`OUT`, IOR/IOW signal, 8085-এ 8-bit port address, তাই 256টি input ও 256টি output port।
+   - 8085-এর IO/M' pin বলে দেয় এখন কাজটি memory-র সাথে, নাকি I/O-র সাথে।
 
    </blockquote>
    </details>
@@ -587,30 +851,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) Address hazard.** The three kinds of pipeline hazards are structural (resource), data and control. There is no "address hazard".
+   **সঠিক উত্তর: (c) Address hazard।** Pipeline hazard তিন ধরনের: structural (resource), data আর control। "Address hazard" এই তালিকায় নেই।
 
-   *Pipelining* lets the CPU work on several instructions at once, each in a different stage (fetch, decode, execute, write-back). A *hazard* is a situation that stops the next instruction from entering its stage in the next clock cycle, so the pipeline has to wait (a *stall* or *bubble*).
-   - **Structural (resource) hazard** – two instructions need the same hardware at the same time, for example one memory port.
-   - **Data hazard** – an instruction needs a result that an earlier instruction has not produced yet.
-   - **Control hazard** – after a branch, the CPU does not yet know which instruction comes next.
+   **আগে বেসিকটা বুঝি**
 
-   ![Four-stage pipeline over clock cycles, with a bubble inserted that delays later instructions](images/microprocessor-and-computer-architecture-pipeline-stall-bubble.png)
-   *Figure: A hazard forces a bubble (stall) into the pipeline. Source: Wikimedia Commons.*
+   কাপড় ধোয়ার কথা ভাবুন: ধোয়া, শুকানো, ইস্ত্রি। প্রথম দফা শুকাতে দিয়েই আপনি দ্বিতীয় দফা ধুতে পারেন। সব শেষ হওয়ার জন্য বসে থাকতে হয় না।
 
-   **Why the other options are wrong:**
-   - **a) Resource hazard** – another name for a structural hazard; real.
-   - **b) Control hazard** – real (branch hazard).
-   - **d) Data hazard** – real.
+   CPU-ও তাই করে। একটি instruction-এর কয়েকটি ধাপ আছে: fetch (আনা), decode (বোঝা), execute (করা), write-back (ফল লেখা)। একটি যখন decode হচ্ছে, পরেরটি তখন fetch হয়। এই পদ্ধতির নাম **pipelining**।
 
-   **Remember for the exam:**
+   কখনো কখনো পরের instruction সময়মতো এগোতে পারে না, এক-দুই cycle অপেক্ষা করে। যে পরিস্থিতির জন্য এমন হয়, তাকে **hazard** বলে। আর এই ফাঁকা অপেক্ষার নাম **stall** বা **bubble**।
 
-   | Hazard | Cause | Fix |
+   ![চার ধাপের pipeline, মাঝে একটি bubble ঢোকায় পরের instruction-গুলো এক cycle পিছিয়ে গেছে](images/microprocessor-and-computer-architecture-pipeline-stall-bubble.png)
+   *Bubble ঢোকার পর থেকে পরের কাজগুলো পিছিয়ে যাচ্ছে। Source: Wikimedia Commons.*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   কী কী কারণে আটকাতে পারে?
+
+   - **যন্ত্রাংশ খালি নেই**: দুটি instruction একই সময়ে একই hardware চায়, যেমন একটিই memory port। এটি **structural বা resource hazard**।
+   - **Data এখনো তৈরি হয়নি**: `ADD R1, R2, R3`-এর ঠিক পরে `SUB R4, R1, R5`। দ্বিতীয়টির R1 দরকার, কিন্তু প্রথমটি এখনো ফল লেখেনি। এটি **data hazard**।
+   - **এরপর কোন পথে যাব জানি না**: branch বা jump থাকলে পরের instruction কোনটি, তা তখনো ঠিক হয়নি। এটি **control hazard**।
+
+   বইয়ের তালিকা এই তিনটিতেই শেষ, সেখানে "address hazard" নেই। তাই উত্তর (c)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Resource hazard: সত্যি আছে, structural hazard-এর আরেক নাম।
+   - (b) Control hazard: সত্যি আছে, অন্য নাম branch hazard।
+   - (d) Data hazard: সত্যি আছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Hazard | কারণ | সমাধান |
    |---|---|---|
-   | Structural | Same hardware needed twice | Duplicate resources, separate I/D memory |
-   | Data | Dependence on an earlier result | Operand forwarding, stalls |
-   | Control | Branch / jump | Branch prediction, delayed branch |
+   | Structural | একই hardware দুজনের দরকার | hardware বাড়ানো, instruction ও data-র আলাদা memory |
+   | Data | আগের ফলের জন্য অপেক্ষা | operand forwarding, stall |
+   | Control | branch / jump | branch prediction, delayed branch |
 
-   - Data hazard types: RAW (true dependence), WAR (anti), WAW (output). Register renaming removes WAR and WAW.
+   - Data hazard তিন রকম: RAW (আসল নির্ভরতা), WAR, WAW।
+   - Register renaming দিয়ে WAR ও WAW দূর করা যায়, RAW যায় না।
 
    </blockquote>
    </details>
@@ -627,22 +906,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) Fetch instruction.** When the processor reads an instruction from memory, that step is called *instruction fetch*. It is the first step of the instruction cycle.
+   **সঠিক উত্তর: (b) Fetch instruction।** Memory থেকে instruction তুলে আনার ধাপটির নামই instruction fetch।
 
-   The CPU sends the address in the Program Counter to memory, reads the instruction, places it in the Instruction Register, and then increases the PC. After the fetch, the CPU decodes and executes the instruction.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **a) Interpret instruction** – this is the decode step, done after the fetch.
-   - **c) Read instruction** – a plain description, not the standard name of the step.
-   - **d) Fetch data** – means getting an *operand* (the data the instruction works on), not the instruction itself.
+   Program থাকে memory-তে, আর কাজ করে processor। তাই প্রতিটি নির্দেশ (**instruction**) আগে memory থেকে processor-এ আনতে হয়। **Fetch** শব্দের মানেই গিয়ে নিয়ে আসা।
 
-   **Remember for the exam (Stallings' instruction cycle steps):**
-   - **Fetch instruction** – read the instruction from memory.
-   - **Interpret instruction** – decode it.
-   - **Fetch data** – read any operands from memory or I/O.
-   - **Process data** – do the arithmetic or logic.
-   - **Write data** – store the result.
-   - The time to fetch one instruction is the *fetch cycle*; fetch + execute together make the *instruction cycle*.
+   Memory থেকে দুই ধরনের জিনিস আসে, এটিই এই প্রশ্নের মূল প্যাঁচ:
+
+   - **instruction** = কী করতে হবে, যেমন "যোগ করো"
+   - **data** = কার উপর করতে হবে, যেমন 5 আর 3
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   রান্নার সাথে মিলিয়ে দেখুন, একটি instruction-এর পাঁচটি ধাপ কেমন (Stallings-এর বইয়ের তালিকা):
+
+   | ধাপ | রান্নার তুলনা | কী হয় |
+   |---|---|---|
+   | **Fetch instruction** | রেসিপির একটি লাইন পড়া | memory থেকে instruction পড়া |
+   | Interpret instruction | লাইনটির মানে বোঝা | decode করা |
+   | Fetch data | উপকরণ আনা | operand আনা |
+   | Process data | রান্না করা | arithmetic বা logic-এর কাজ |
+   | Write data | পাত্রে ঢালা | ফল লিখে রাখা |
+
+   প্রশ্নে "reads an **instruction** from memory" বলা আছে, তাই এটি প্রথম ধাপ: Fetch instruction।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Interpret instruction: এটি পরের ধাপ, মানে decode করা।
+   - (c) Read instruction: কাজের সাধারণ বর্ণনা, ধাপটির প্রচলিত নাম নয়।
+   - (d) Fetch data: এতে আসে operand (যার উপর কাজ হবে), instruction নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Instruction কোন address থেকে আসবে, তা বলে **Program Counter**।
+   - আনা instruction রাখা হয় **Instruction Register**-এ।
+   - Fetch cycle + execute cycle = **instruction cycle**।
 
    </blockquote>
    </details>
@@ -659,21 +958,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) Cache hits.** When the processor asks for a memory word and finds it already in the cache, that reference is called a *cache hit*.
+   **সঠিক উত্তর: (a) Cache hits।** Processor যা খুঁজছে তা cache-এ পাওয়া গেলে, সেই ঘটনাকে cache hit বলে।
 
-   *Cache* is a small, fast memory between the CPU and main memory that keeps copies of recently used data. On each memory reference the CPU first checks the cache. If the word is there, it is a **hit** and the access is very fast. If it is not, it is a **miss**, and the block must be brought from slower main memory.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **b) Cache line** – the fixed-size block of data that moves between main memory and cache; it is a unit of storage, not a reference result.
-   - **c) Cache memory** – the memory itself, not the references found in it.
-   - **d) All of these** – only (a) fits.
+   - **reference** = এখানে মানে processor-এর একটি memory-র খোঁজ: "এই address-এর data দাও"।
+   - **cache** = CPU আর main memory-র মাঝখানে রাখা ছোট কিন্তু খুব দ্রুত memory। সম্প্রতি ব্যবহার করা data-র copy এখানে থাকে।
 
-   **Remember for the exam:**
-   - Hit ratio = hits ÷ (hits + misses); miss ratio = 1 − hit ratio.
-   - Average access time = hit ratio × cache time + miss ratio × (miss penalty / memory time).
-   - Cache works because of *locality of reference*: temporal (same data again soon) and spatial (nearby data soon).
-   - Miss types (3 C's): compulsory, capacity, conflict.
-   - Mapping methods: direct, fully associative, set-associative.
+   CPU প্রতিবার **আগে cache-এ** খোঁজে। দুটি ফল হতে পারে:
+
+   - পাওয়া গেল: **hit**, কাজ খুব দ্রুত হলো।
+   - পাওয়া গেল না: **miss**, তখন ধীর main memory থেকে আনতে হয়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ধরুন ফ্রিজ হলো cache, আর বাজার হলো main memory। ডিম ফ্রিজে পেলে hit, বাজারে যেতে হলে miss।
+
+   প্রশ্নে বলা হয়েছে, খোঁজা জিনিসগুলো "available in the cache", অর্থাৎ ফ্রিজেই আছে। তাই এগুলো **cache hits**।
+
+   ছোট একটি হিসাবও দেখে রাখুন। 100 বার খুঁজে 90 বার cache-এ পেলে hit ratio = 90 ÷ 100 = 0.9, miss ratio = 1 − 0.9 = 0.1।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Cache line: main memory আর cache-এর মধ্যে একবারে যতটুকু data চলাচল করে, সেই নির্দিষ্ট মাপের block। এটি খোঁজার ফল নয়।
+   - (c) Cache memory: memory-টির নিজের নাম, সেখানে পাওয়ার ঘটনার নাম নয়।
+   - (d) All of these: তিনটির মধ্যে কেবল (a) মেলে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Hit ratio = hits ÷ (hits + misses)।
+   - গড় সময় = hit time + miss ratio × miss penalty (miss হলে বাড়তি যে সময় লাগে)। যেমন 2 + 0.1 × 30 = 5 cycle।
+   - Cache কাজ করে **locality of reference**-এর জন্য। Temporal: একই data আবার লাগে। Spatial: পাশের data-ও লাগে।
+   - Miss তিন রকম (3 C): compulsory, capacity, conflict।
+   - Mapping তিন রকম: direct, fully associative, set-associative।
 
    </blockquote>
    </details>
@@ -690,20 +1007,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Processing Unit.** The ALU is part of the unit that actually processes data – the processing (execution) unit of the microprocessor.
+   **সঠিক উত্তর: (C) Processing Unit।** যে অংশে data নিয়ে আসল হিসাব হয়, ALU সেই অংশেই থাকে।
 
-   A microprocessor is organised into parts with clear jobs. The part that fetches instructions brings them from memory. The control unit decodes them and sends control signals. The **processing unit** (called the *Execution Unit* in the 8086) carries out the work, and the **ALU** inside it performs arithmetic and logic operations. In the 8086, the Execution Unit holds the ALU, the general-purpose registers and the flag register, while the Bus Interface Unit fetches instructions.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **A) Fetch unit** – only brings instructions from memory (the BIU and its queue in the 8086).
-   - **B) Control Unit** – directs and times operations; it does not do the calculations.
-   - **D) Flags Unit** – the flag register only records the status of the ALU's results.
+   **ALU** (Arithmetic Logic Unit) যোগ, বিয়োগ, AND, OR আর তুলনা করে। Data নিয়ে এভাবে কাজ করাকে ইংরেজিতে বলে **processing**। তাই নাম থেকেই উত্তর অনেকটা বোঝা যায়।
 
-   **Remember for the exam:**
-   - 8086 = BIU (Bus Interface Unit) + EU (Execution Unit).
-   - BIU: segment registers, IP, 6-byte instruction queue, address adder.
-   - EU: ALU, general registers (AX, BX, CX, DX), pointer/index registers, flag register.
-   - Fetching by BIU while EU executes = simple **pipelining** in 8086.
+   Microprocessor-এর ভেতরে কাজ ভাগ করা থাকে:
+
+   - **Fetch unit**: memory থেকে instruction আনে
+   - **Control unit**: instruction বোঝে এবং অন্যদের নির্দেশ দেয়
+   - **Processing unit**: হিসাবের কাজটি করে, এখানেই ALU
+   - **Flags**: হিসাবের ফল কেমন হলো (শূন্য কি না, carry হলো কি না) তা মনে রাখে
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   বাস্তব উদাহরণ হিসেবে Intel 8086 দেখি। এর ভেতরে দুটি বড় ভাগ:
+
+   | ভাগ | কাজ | ভেতরে কী আছে |
+   |---|---|---|
+   | **BIU** (Bus Interface Unit) | instruction ও data আনা-নেওয়া | segment registers, IP, 6-byte instruction queue, address adder |
+   | **EU** (Execution Unit) | instruction চালানো | **ALU**, general registers, pointer ও index registers, flag register |
+
+   8086-এ যাকে Execution Unit বলে, প্রশ্নে তাকেই সাধারণ নামে **Processing Unit** বলা হয়েছে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Fetch unit: শুধু instruction এনে দেয়, হিসাব করে না।
+   - (B) Control Unit: নির্দেশ দেয় ও সময় মেলায়। ALU-কে চালায়, কিন্তু ALU এর ভেতরে নয়।
+   - (D) Flags Unit: ALU-র ফলের খবর রাখে, ALU নিজে এখানে থাকে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - CPU = ALU + Control Unit + Registers।
+   - 8086 = BIU + EU, ALU আছে **EU**-তে।
+   - EU একটি instruction চালানোর সময় BIU পরেরগুলো এনে queue-তে রাখে। এটিই 8086-এর সহজ **pipelining**।
 
    </blockquote>
    </details>
@@ -720,20 +1058,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Bitwise OR.** A bitwise OR is the simplest and fastest of these operations, because each bit of the result depends only on the two bits in the same position – no carry has to travel from bit to bit.
+   **সঠিক উত্তর: (B) Bitwise OR।** এখানে প্রতিটি bit-এর হিসাব আলাদা, কেউ কারও জন্য অপেক্ষা করে না, তাই কাজটি সবচেয়ে সহজ।
 
-   In an OR, all bits are computed at the same time with one gate level. In **addition**, a carry may need to ripple from the lowest bit to the highest, so it needs more logic (though modern adders are also very fast). **Multiplication** is many additions and shifts, and **division** is many subtractions and shifts, so they take many clock cycles.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **A) Multiplication** – several cycles (about 3–10 on modern CPUs).
-   - **C) Addition** – needs carry propagation; usually 1 cycle but logically more work than OR.
-   - **D) Division** – the slowest; tens of cycles.
+   **Bitwise OR** মানে দুটি সংখ্যার একই জায়গার দুটি bit নিয়ে দেখা: যেকোনো একটি 1 হলে ফল 1, দুটোই 0 হলে ফল 0।
 
-   **Remember for the exam:**
-   - Speed order (fast → slow): bitwise AND/OR/XOR/NOT and shifts ≥ add/subtract > multiply > divide.
-   - Shift left by 1 = multiply by 2; shift right by 1 = divide by 2 (unsigned).
-   - Compilers replace slow operations with shifts and adds (*strength reduction*).
-   - `x & 1` tests whether x is odd; `x | mask` sets bits; `x ^ x` = 0.
+   একই দুটি সংখ্যায় OR আর যোগ তুলনা করি, 0111 (7) আর 0001 (1):
+
+   | কাজ | হিসাব | ফল |
+   |---|---|---|
+   | OR | প্রতিটি column আলাদা, একবারেই শেষ | `0111` |
+   | Addition | ডান দিকের `1+1`-এ হাতে 1 থাকে, সেটি বাঁয়ে যেতে থাকে | `1000` |
+
+   যোগের সময় হাতে রাখা এই 1-কে **carry** বলে। বাঁয়ের bit-এর ফল তাই ডানের bit-এর উপর নির্ভর করে। OR-এ carry বলে কিছু নেই।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: **OR**: সব bit একসাথে, খুব সরল circuit।
+   - ধাপ ২: **Addition**: carry সামলাতে বাড়তি circuit লাগে।
+   - ধাপ ৩: **Multiplication**: অনেকগুলো shift আর যোগের সমান কাজ।
+   - ধাপ ৪: **Division**: বারবার বিয়োগ, তুলনা আর shift। সবচেয়ে ধীর।
+
+   তাই বইয়ের হিসাবে সবচেয়ে দ্রুত Bitwise OR। তবে জেনে রাখুন, আধুনিক CPU-তে OR আর যোগ দুটোই সাধারণত 1 clock cycle-এ শেষ হয়। পার্থক্যটা সরল বা পুরোনো processor-এ বেশি বোঝা যায়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Multiplication: সাধারণত কয়েকটি cycle লাগে।
+   - (C) Addition: carry-র কারণে OR-এর চেয়ে বেশি কাজ।
+   - (D) Division: চারটির মধ্যে সবচেয়ে ধীর।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - দ্রুত থেকে ধীর: AND/OR/XOR/NOT ও shift, তারপর add/subtract, তারপর multiply, শেষে divide।
+   - 1 ঘর left shift = 2 দিয়ে গুণ, 1 ঘর right shift = 2 দিয়ে ভাগ (unsigned সংখ্যায়)।
+   - Compiler ধীর কাজকে shift ও যোগ দিয়ে বদলে দেয়, একে **strength reduction** বলে।
+   - `x & 1` দিয়ে জোড়-বিজোড় বোঝা যায়, `x | mask` দিয়ে bit 1 করা যায়, `x ^ x` = 0।
 
    </blockquote>
    </details>
@@ -750,26 +1110,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Program Counter.** The *sequence control register* is another name for the program counter, because it controls the sequence (order) in which instructions are executed.
+   **সঠিক উত্তর: (A) Program Counter।** কোন instruction-এর পর কোনটি চলবে, এই ক্রম (sequence) এটিই নিয়ন্ত্রণ করে।
 
-   The program counter holds the address of the next instruction. Normally it simply moves to the next address after each fetch, so instructions run one after another. A jump, branch or call loads a new address into it, which changes the sequence. That is why older textbooks call it the sequence control register.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **B) Instruction Counter** – some sources use this as another name for the PC, but the textbook name that matches "sequence control register" is Program Counter.
-   - **C) Sequence Register** – not a standard register name.
-   - **D) Controlling Register** – not a standard register name.
+   নামটি ভেঙে দেখি:
 
-   **Remember for the exam:**
+   - **Sequence** = ক্রম, একটির পর একটি
+   - **Control** = নিয়ন্ত্রণ
+   - **Register** = CPU-র ভেতরের ছোট, দ্রুত storage
 
-   | Other name | Same register |
+   অর্থাৎ এমন register, যেটি ঠিক করে instruction-গুলো কোন ক্রমে চলবে।
+
+   আর **Program Counter (PC)** রাখে পরের instruction-এর memory address। CPU সব সময় PC দেখে পরের instruction আনে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   PC কীভাবে ক্রম নিয়ন্ত্রণ করে?
+
+   - সাধারণ অবস্থায় প্রতিটি fetch-এর পর PC পরের address-এ চলে যায়। তাই instruction চলে পরপর: 100, 101, 102 ...
+   - `JMP 500`-এর মতো instruction এলে PC-তে 500 বসে যায়। তখন ক্রম বদলে 500 থেকে চলতে থাকে।
+
+   PC-র মান মানেই "এরপর কে"। Sequence Control Register নামটি আজকাল তেমন দেখা যায় না, কিন্তু যে কাজ বোঝায়, তা Program Counter-এরই কাজ।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) Instruction Counter: এটি খুব কাছাকাছি অপশন, কারণ PC-কে কখনো কখনো এই নামেও ডাকা হয়। তবে register-টির মূল ও প্রতিষ্ঠিত নাম Program Counter, উত্তরও সেটিই ধরা হয়েছে।
+   - (C) Sequence Register: এই নামে কোনো প্রচলিত register নেই।
+   - (D) Controlling Register: এটিও প্রচলিত নাম নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | অন্য নাম | আসল register |
    |---|---|
-   | Sequence control register | Program counter |
-   | Instruction pointer (IP) | Program counter (Intel x86) |
-   | Instruction address register | Program counter |
-   | Memory buffer register (MBR) | Memory data register (MDR) |
-   | Current instruction register (CIR) | Instruction register (IR) |
+   | Sequence control register | Program Counter |
+   | Instruction Pointer (IP) | Program Counter (Intel x86-এ) |
+   | Instruction address register | Program Counter |
+   | Memory Buffer Register (MBR) | Memory Data Register (MDR) |
+   | Current Instruction Register (CIR) | Instruction Register (IR) |
 
-   - The PC in 8085 is 16-bit; the IP in 8086 is 16-bit.
+   - 8085-এর PC আর 8086-এর IP দুটোই 16-bit।
 
    </blockquote>
    </details>
@@ -786,28 +1166,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) 100.** Average CPI = 7 cycles, so MIPS = 700 MHz ÷ 7 = 100.
+   **সঠিক উত্তর: (d) 100।** এই CPU-তে একটি instruction-এ গড়ে 7টি clock লাগে, আর সেকেন্ডে 700 million clock পাওয়া যায়, তাই সেকেন্ডে 100 million instruction চলে।
 
-   *CPI* is cycles per instruction. When a program mixes instruction types, we find the **average CPI** by weighting each type by how often it appears. *MIPS* (million instructions per second) = clock rate ÷ (average CPI × $10^6$).
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: Average CPI = 0.30 × 4 + 0.60 × 8 + 0.10 × 10
+   - **700 MHz** = clock প্রতি সেকেন্ডে 700 million বার টিক দেয়। প্রতিটি টিক একটি **cycle**।
+   - **number of clocks 4, 8, 10** = তিন ধরনের instruction, শেষ করতে যথাক্রমে 4, 8 আর 10 cycle লাগে।
+   - **appearance rate** = program-এ কোন ধরন কত ভাগ আছে: 30%, 60%, 10%।
+   - **MIPS** = Million Instructions Per Second, সেকেন্ডে কত million instruction শেষ হয়।
 
-   = 1.2 + 4.8 + 1.0 = **7**
+   **CPI** (Cycles Per Instruction) মানে একটি instruction-এ কত cycle লাগে। এখানে তিন ধরনের তিন রকম, তাই গড় বের করতে হবে।
 
-   Step 2: Instructions per second = 700 × $10^6$ ÷ 7 = 100 × $10^6$
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Step 3: MIPS = 100 × $10^6$ ÷ $10^6$ = **100**
+   আগে 10টি instruction ধরে ভাবি। তার মধ্যে 3টি প্রথম ধরনের, 6টি দ্বিতীয়, 1টি তৃতীয়।
 
-   **Why the other options are wrong:**
-   - **a) 10** – off by a factor of 10.
-   - **b) 50** – would need an average CPI of 14.
-   - **c) 70** – would need an average CPI of 10 (using only the largest cycle count).
+   | ধরন | 10টির মধ্যে কয়টি | প্রতিটিতে cycle | মোট cycle |
+   |---|---|---|---|
+   | প্রথম | 3 | 4 | 12 |
+   | দ্বিতীয় | 6 | 8 | 48 |
+   | তৃতীয় | 1 | 10 | 10 |
+   | যোগফল | 10 | | **70** |
 
-   **Remember for the exam:**
-   - Average CPI = Σ (CPI of type × fraction of that type).
-   - MIPS = clock rate ÷ (CPI × $10^6$).
-   - CPU time = instruction count × CPI ÷ clock rate.
-   - A higher MIPS does not always mean faster on real programs, because instruction sets differ.
+   - ধাপ ১: 10টি instruction-এ 70 cycle, তাই গড় CPI = 70 ÷ 10 = **7**। শতাংশ দিয়েও একই: 0.30 × 4 + 0.60 × 8 + 0.10 × 10 = 1.2 + 4.8 + 1.0 = 7।
+   - ধাপ ২: সেকেন্ডে 700 million cycle আছে, প্রতি instruction নেয় 7টি।
+
+   $$\text{MIPS} = \frac{700}{7} = 100$$
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 10 আসে 10টি instruction-এর মোট 70 cycle-কেই গড় CPI ভেবে নিলে: 700 ÷ 70 = 10।
+   - (b) 50 পেতে গড় CPI 14 লাগত।
+   - (c) 70 আসে সব instruction-এ 10 cycle ধরে নিলে: 700 ÷ 10 = 70।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - গড় CPI = প্রতিটি ধরনের (cycle × ভাগ)-এর যোগফল।
+   - MIPS = clock rate (MHz) ÷ গড় CPI।
+   - CPU time = instruction count × CPI ÷ clock rate।
+   - 4, 8, 10-এর সাধারণ গড় (7.33) নেবেন না, কারণ তিন ধরন সমান সংখ্যায় নেই।
+   - MIPS বেশি হলেই computer সব কাজে দ্রুত হবে, এমন নয়, কারণ আলাদা CPU-র instruction-ও আলাদা।
 
    </blockquote>
    </details>
@@ -824,20 +1222,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) Processor.** A *processor* is the general name for any hardware device that can execute a sequence of instructions (a program).
+   **সঠিক উত্তর: (D) Processor।** যে hardware device পরপর instruction চালাতে পারে, তার সাধারণ নাম processor।
 
-   A processor repeats the fetch–decode–execute cycle: it reads an instruction from memory, works out what it means, carries it out, and moves to the next one. The CPU is the main processor of a computer, but other chips, such as a GPU or a microcontroller, are also processors. This question is a well-known operating-system MCQ (IndiaBIX), and its key is "processor". Option A (CPU) is close, but the question asks for the general term.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **A) CPU** – a specific processor (the central one); the question asks for the general device name.
-   - **B) ALU** – only does arithmetic and logic; it cannot fetch or sequence instructions by itself.
-   - **C) CU** – directs execution but does not perform the operations alone.
+   - **hardware device** = হাতে ধরা যায় এমন যন্ত্র
+   - **sequence of instructions** = পরপর সাজানো নির্দেশ, এক কথায় একটি **program**
 
-   **Remember for the exam:**
-   - Processor = executes instructions; microprocessor = a processor on a single chip.
-   - CPU = CU + ALU + registers.
-   - A computer can have more than one processor (multiprocessor); a chip can have many cores.
-   - Program = sequence of instructions; process = a program in execution.
+   তাহলে প্রশ্নটি হলো: "যে যন্ত্র program চালাতে পারে, তাকে কী বলে?" Program চালাতে হলে বারবার তিনটি কাজ করতে হয়: instruction আনা (fetch), বোঝা (decode), করা (execute)। যে যন্ত্র এই তিনটি কাজ করে, সেটিই **processor**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   এখানে আসল দ্বিধা CPU আর Processor নিয়ে। সম্পর্কটা এমন:
+
+   - **Processor** = পুরো দলের নাম
+   - **CPU** = সেই দলের একজন, computer-এর প্রধান বা "central" processor
+   - দলে আরও আছে, যেমন graphics-এর জন্য **GPU**
+
+   সব CPU-ই processor, কিন্তু সব processor CPU নয়। প্রশ্নে "A hardware device" বলে সাধারণ সংজ্ঞা চাওয়া হয়েছে, তাই সাধারণ নাম **Processor** উত্তর।
+
+   তবে CPU-ও instruction চালায়, আর অনেকে দুটি শব্দ একই অর্থে ব্যবহার করেন। তাই অপশন (A) খুব কাছাকাছি, সাবধানে পড়ুন।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) CPU: একটি বিশেষ processor-এর নাম, সাধারণ নাম নয়।
+   - (B) ALU: শুধু হিসাব করে, নিজে instruction আনতে বা পরপর সাজিয়ে চালাতে পারে না।
+   - (C) CU: শুধু নির্দেশ দেয়, হিসাবের কাজ নিজে করে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Processor = instruction চালানোর যন্ত্র। Microprocessor = একটি chip-এর উপর CPU।
+   - CPU = CU + ALU + Registers।
+   - Program = instruction-এর সারি, **process** = যে program এখন চলছে।
+   - একাধিক processor থাকলে multiprocessor, এক chip-এ একাধিক core থাকলে multi-core।
 
    </blockquote>
    </details>
@@ -854,26 +1271,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) 16.** The Intel 8086 is a 16-bit microprocessor, so its main registers are 16 bits wide.
+   **সঠিক উত্তর: (D) 16।** Intel 8086 একটি 16-bit microprocessor, তাই এর register-গুলোও 16 bit-এর।
 
-   The 8086 has a 16-bit data bus and 16-bit registers. Its general-purpose registers **AX, BX, CX, DX** are 16-bit, and each can also be used as two 8-bit halves (AH/AL, BH/BL, CH/CL, DH/DL). Its segment registers (CS, DS, SS, ES), pointer and index registers (SP, BP, SI, DI), the instruction pointer (IP) and the flag register are also 16-bit. It has a **20-bit** address bus, so it can address $2^{20}$ = 1 MB of memory.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **A) 4** – the Intel 4004 was a 4-bit processor.
-   - **B) 8** – the 8085 is 8-bit; the 8086 only has 8-bit *halves* of its registers.
-   - **C) 14** – not a register width used by Intel processors.
+   - **bit** = একটি 0 বা 1 রাখার জায়গা।
+   - **register** = CPU-র ভেতরের ছোট storage, যেখানে হিসাবের মান থাকে।
+   - **16-bit register** = পাশাপাশি 16টি ঘর, প্রতিটিতে একটি করে 0 বা 1।
 
-   **Remember for the exam:**
+   একটি processor-কে "16-bit" বলা হয় যখন সে একবারে 16 bit-এর সংখ্যা নিয়ে হিসাব করতে পারে। একবারে 16 bit ধরতে হলে register-ও 16 bit-এর হতে হয়।
 
-   | Feature | 8085 | 8086 |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   8086-এর AX register দেখুন:
+
+   ![16-bit AX register দুটি 8-bit ভাগে বিভক্ত: বামে AH, ডানে AL](images/microprocessor-and-computer-architecture-8086-ax-register-0025.svg)
+   *পুরো AX 16 bit। দরকার হলে AH আর AL নামে দুটি 8-bit অংশ আলাদা ব্যবহার করা যায়।*
+
+   AX, BX, CX, DX এই চারটিকে এভাবে দুই ভাগ করা যায়। বাকি register-গুলোও (SP, BP, SI, DI, CS, DS, SS, ES, IP, Flag) 16-bit। তাই উত্তর 16।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) 4: Intel **4004** ছিল 4-bit processor।
+   - (B) 8: Intel **8085** 8-bit processor। 8086-এ 8-bit শুধু AH, AL-এর মতো অর্ধেক অংশ।
+   - (C) 14: এটি ফাঁদ। 8086-এ register-এর **সংখ্যা** 14টি, কিন্তু প্রশ্নে চাওয়া হয়েছে কত **bit**-এর।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | বিষয় | 8085 | 8086 |
    |---|---|---|
-   | Data bus / word | 8-bit | 16-bit |
+   | Data bus | 8-bit | 16-bit |
    | Address bus | 16-bit (64 KB) | 20-bit (1 MB) |
-   | Flags | 5 | 9 |
-   | Pins | 40 | 40 |
-   | Instruction queue | None | 6 bytes |
+   | Flag | 5টি | 9টি |
+   | Pin | 40 | 40 |
+   | Instruction queue | নেই | 6 byte |
 
-   - 8088 = 8086 with an 8-bit external data bus (4-byte queue).
+   - 8086-এর address bus **20-bit**, তাই memory = $2^{20}$ byte = 1 MB।
+   - 14টি register = 4 general + 4 pointer/index + 4 segment + IP + Flag।
+   - **8088** ভেতরে 8086-এর মতো, কিন্তু বাইরের data bus 8-bit আর queue 4 byte।
 
    </blockquote>
    </details>
@@ -890,30 +1325,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Opcode.** In `START: MOV AX, BX`, the word `MOV` names the operation to perform, so it is the **opcode** (operation code, written as a mnemonic).
+   **সঠিক উত্তর: (C) Opcode।** `MOV` বলে দিচ্ছে **কী কাজ** করতে হবে, আর কাজের নামটিই opcode।
 
-   An assembly language statement has up to four fields:
+   **আগে বেসিকটা বুঝি**
+
+   **Assembly language**-এ একটি লাইন মানে সাধারণত CPU-কে দেওয়া একটি নির্দেশ। প্রশ্নের লাইনটি টুকরা করি:
 
    ```asm
-   START:   MOV   AX, BX    ; copy BX into AX
-   label    opcode operands   comment
+   START:   MOV   AX, BX
    ```
 
-   - **Label** (`START`) – a name for this address, used as a jump target. It ends with a colon.
-   - **Opcode / mnemonic** (`MOV`) – tells the CPU what to do.
-   - **Operands** (`AX, BX`) – the data to work on. In Intel syntax the first operand is the **destination** (AX) and the second is the **source** (BX).
-   - **Comment** – after `;`, ignored by the assembler.
+   | অংশ | নাম | কাজ |
+   |---|---|---|
+   | `START:` | Label | এই লাইনের একটি নাম, যাতে অন্য জায়গা থেকে এখানে jump করা যায় |
+   | `MOV` | **Opcode** | কোন কাজ হবে: copy করা |
+   | `AX` | Destination operand | যেখানে রাখা হবে |
+   | `BX` | Source operand | যেখান থেকে নেওয়া হবে |
 
-   **Why the other options are wrong:**
-   - **A) লেবেল (Label)** – the label is `START`.
-   - **B) সোর্স (Source)** – the source operand is `BX`.
-   - **D) ডেস্টিনেশন (Destination)** – the destination operand is `AX`.
+   **Opcode** = operation code, মানে কাজের code। **Operand** = যার উপর কাজটি হবে।
 
-   **Remember for the exam:**
-   - Assembler converts mnemonics into machine code.
-   - An instruction = opcode + operand(s).
-   - `MOV` copies data; it does not change flags.
-   - `MOV` cannot copy memory to memory directly in 8086.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: পুরো লাইনের মানে "BX-এর মান AX-এ copy করো"।
+   - ধাপ ২: এর মধ্যে "copy করো" অংশটি বলছে `MOV`।
+   - ধাপ ৩: কাজের নাম যে অংশ বলে, সেটি opcode। তাই `MOV` = **Opcode**।
+
+   ধরুন আগে AX = 5, BX = 9। চলার পর AX = 9, আর BX = 9-ই থাকে। নাম move হলেও আসলে copy হয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) লেবেল (label): সেটি `START`, শেষে colon (`:`) দেখে চেনা যায়।
+   - (B) সোর্স (source): সেটি `BX`, মান এখান থেকে আসে।
+   - (D) ডেস্টিনেশন (destination): সেটি `AX`, মান এখানে যায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Instruction = opcode + operand।
+   - Intel-এর নিয়মে **প্রথমে destination, পরে source**: `MOV destination, source`।
+   - `MOV`-এর মতো মনে রাখার উপযোগী ছোট নামকে **mnemonic** বলে। Assembler একে machine code-এ বদলায়।
+   - `MOV` কোনো flag বদলায় না।
+   - `MOV` দিয়ে সরাসরি memory থেকে memory-তে copy করা যায় না।
+   - Comment লেখা হয় `;`-এর পরে।
 
    </blockquote>
    </details>
@@ -930,21 +1382,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) Amplifier.** An amplifier is an analog circuit that makes a signal stronger. It does not store bits, so it does not use register circuits.
+   **সঠিক উত্তর: (D) Amplifier।** Amplifier শুধু signal-কে বড় করে, কোনো bit মনে রাখে না, তাই এতে register circuit লাগে না।
 
-   A *register* is a group of flip-flops that stores a binary word, usually moving or loading data on a clock pulse. Registers are digital building blocks, so they are used wherever digital data must be held or shifted: counters and digital clocks (to hold the time digits), memory (RAM cells and their address and data latches), and many digital components such as CPUs, ADC/DAC interfaces and display drivers.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **A) Digital clocks** – use counters and registers to hold seconds, minutes and hours.
-   - **B) Components** – digital components such as CPUs and controllers are full of registers.
-   - **C) RAM** – memory uses registers/latches to hold addresses and data (and early memories were built from shift registers).
+   - **flip-flop** = এমন ছোট circuit, যেটি একটি bit (0 বা 1) মনে রাখতে পারে।
+   - **register** = কয়েকটি flip-flop-এর দল। 8টি flip-flop থাকলে 8 bit মনে রাখা যায়।
 
-   **Remember for the exam:**
-   - Register = group of flip-flops; n flip-flops store n bits.
-   - Shift register types: SISO, SIPO, PISO, PIPO.
-   - SIPO converts serial to parallel; PISO converts parallel to serial.
-   - Ring counter and Johnson counter are built from shift registers.
-   - Amplifier, oscillator and filter are analog circuits.
+   তাহলে register-এর মূল কাজ: **0 আর 1 ধরে রাখা**।
+
+   Circuit-ও দুই ধরনের:
+
+   - **Digital**: শুধু 0 আর 1 নিয়ে কাজ করে।
+   - **Analog**: ক্রমাগত ওঠা-নামা করা signal নিয়ে কাজ করে, যেমন মাইকের শব্দ।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রতিটির জন্য একটি প্রশ্ন করুন: "এখানে কি কোনো bit মনে রাখতে হয়?"
+
+   | অপশন | Bit মনে রাখতে হয়? |
+   |---|---|
+   | Digital clock | হ্যাঁ, এখন কত ঘণ্টা, কত মিনিট |
+   | Components (digital যন্ত্রাংশ, যেমন CPU) | হ্যাঁ, হিসাবের মান |
+   | RAM | হ্যাঁ, address ও data |
+   | **Amplifier** | **না**, ছোট signal-কে শুধু বড় করে |
+
+   তাই উত্তর Amplifier। এটি মূলত একটি analog circuit।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Digital clocks: সময় গোনার counter লাগে, আর counter-ও flip-flop দিয়ে তৈরি।
+   - (B) Components: CPU, controller-এর মতো digital component-এ অনেক register থাকে। অপশনটি অস্পষ্ট, তবে এই অর্থেই ধরা হয়েছে।
+   - (C) RAM: address ও data ধরে রাখতে register বা latch ব্যবহার হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - n টি flip-flop = n bit-এর register।
+   - Shift register চার রকম: SISO, SIPO, PISO, PIPO।
+   - **SIPO** serial data-কে parallel করে, **PISO** parallel data-কে serial করে। SISO দেয় সময়ের দেরি (delay), PIPO data সাময়িক ধরে রাখে।
+   - Ring counter ও Johnson counter তৈরি হয় shift register দিয়ে। n টি flip-flop-এ ring counter-এর state n টি, Johnson counter-এর 2n টি।
 
    </blockquote>
    </details>
@@ -961,20 +1437,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Program counter.** The CPU always fetches the next instruction from the memory address stored in the Program Counter (PC).
+   **সঠিক উত্তর: (A) Program counter।** CPU এরপর memory-র কোন ঘর থেকে instruction আনবে, সেটি বলে দেয় Program Counter-এর মান।
 
-   In the fetch step, the PC's value is copied to the MAR and sent to memory. The instruction at that address comes back into the Instruction Register. Then the PC is increased to point at the next instruction. If the instruction is a jump or branch, a new address is loaded into the PC, and the next fetch comes from there.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **B) status register** – holds flags (zero, carry, sign) about results; it does not hold addresses.
-   - **C) instruction register** – holds the instruction *after* it has been fetched.
-   - **D) program status word** – the PSW is the accumulator plus flags (in 8085) or the flags/state of the CPU; it is not used as a fetch address.
+   Program চলার সময় তার instruction-গুলো memory-তে থাকে। প্রতিটি ঘরের একটি নম্বর আছে, যার নাম **address**। কোনো instruction আনতে (**fetch**) হলে CPU-কে আগে address জানতে হয়।
 
-   **Remember for the exam:**
-   - PC = address of the next instruction; IR = current instruction.
-   - Fetch micro-steps: PC → MAR, memory → MDR, MDR → IR, PC + 1.
-   - Jump/branch/call change the PC; RET loads the PC from the stack.
-   - In 8085, PSW = Accumulator + Flag register (16 bits).
+   **Program Counter (PC)** হলো CPU-র সেই register, যেখানে পরের instruction-এর address লেখা থাকে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ধরুন PC-তে আছে 300, আর 300 নম্বর ঘরে আছে `ADD B`।
+
+   - ধাপ ১: CPU PC পড়ে জানল address 300।
+   - ধাপ ২: 300 যায় **MAR**-এ (Memory Address Register), সেখান থেকে memory-তে।
+   - ধাপ ৩: memory `ADD B` পাঠায়, সেটি শেষে গিয়ে বসে **Instruction Register**-এ।
+   - ধাপ ৪: PC বেড়ে 301 হয়, পরের বারের জন্য তৈরি।
+
+   অর্থাৎ PC-র মান 300 না হয়ে 500 হলে 500 নম্বর ঘরের instruction আসত। Fetch পুরোপুরি PC-র **মান অনুযায়ী** হয়, প্রশ্নের "according to value of" কথাটির অর্থ এটিই।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) status register: আগের হিসাবের খবর রাখে (শূন্য, carry, sign)। এখানে address থাকে না।
+   - (C) instruction register: fetch **শেষ হওয়ার পর** instruction-টি এখানে থাকে। তাই এটি দেখে fetch করা যায় না।
+   - (D) program status word: CPU-র অবস্থা বা flag-এর সমষ্টি। 8085-এ PSW = accumulator + flag register। নামে "program" আছে বলে PC ভেবে ভুল হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Fetch: PC → MAR, memory → MDR, MDR → IR, আর PC + 1।
+   - Jump, branch, call PC-র মান বদলে দেয়।
+   - `RET` stack থেকে address তুলে PC-তে বসায়।
+   - 8085-এর PSW মোট 16 bit (8 bit accumulator + 8 bit flag)।
 
    </blockquote>
    </details>
@@ -991,20 +1484,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) Accumulator.** In an accumulator-based CPU, the ALU writes the result of an arithmetic or logic operation straight into the accumulator.
+   **সঠিক উত্তর: (D) Accumulator।** ALU হিসাব শেষ করামাত্র ফলটি accumulator নামের register-এ রাখে।
 
-   The *accumulator* (AC) is a special register that feeds one operand into the ALU and also receives the ALU's output. For example, in the 8085, `ADD B` adds register B to the accumulator and leaves the sum in the accumulator. Because the result goes there directly, the next operation can use it at once without another memory access.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **A) Memory Address registers** – hold the address of a memory location, not results.
-   - **B) PC** – holds the address of the next instruction.
-   - **C) General registers** – can receive results in register-based machines, but the classic register that gets the ALU result immediately is the accumulator.
+   - **ALU** (Arithmetic Logic Unit) = CPU-র যে অংশ যোগ-বিয়োগ ও logic-এর কাজ করে।
+   - **Accumulator** (AC) = একটি বিশেষ register, যেটি ALU-র সাথে সরাসরি যুক্ত। এক দিক দিয়ে ALU-কে সংখ্যা দেয়, আরেক দিক দিয়ে ALU-র ফল নেয়।
 
-   **Remember for the exam:**
-   - CPU organisations: single accumulator, general register, stack.
-   - Single-accumulator machines use one-address instructions (e.g. `ADD X` means AC = AC + M[X]).
-   - Stack machines use zero-address instructions.
-   - Flags are updated together with the accumulator after ALU operations.
+   এটি অনেকটা calculator-এর পর্দার মতো। পর্দায় 5 আছে, আপনি "+ 3 =" চাপলেন, ফল 8 সেই **একই পর্দায়** এলো। এরপর "+ 2" চাপলে 8 থেকেই হিসাব এগোয়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   মনে করুন memory-র X-এ 5 আর Y-এ 3 আছে, যোগফল রাখতে হবে Z-এ। Accumulator আছে এমন CPU-তে:
+
+   | Instruction | কাজ | Accumulator |
+   |---|---|---|
+   | `LOAD X` | X-এর মান 5 আনা | 5 |
+   | `ADD Y` | Y-এর মান 3 যোগ | **8** |
+   | `STORE Z` | ফল memory-তে রাখা | 8 |
+
+   যোগ হওয়ার সাথে সাথে 8 এসেছে accumulator-এ। Memory-তে গেছে পরে, আলাদা instruction দিয়ে। প্রশ্নের "immediately" শব্দটি এই কথাই বোঝায়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Memory Address registers: memory-র address রাখে, হিসাবের ফল নয়।
+   - (B) PC: পরের instruction-এর address রাখে।
+   - (C) General registers: অনেক CPU-তে ফল এখানেও যেতে পারে। কিন্তু ALU-র ফল রাখার জন্য নির্দিষ্ট ও পরিচিত register হলো accumulator।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - CPU organization তিন রকম: single accumulator, general register, stack।
+   - Single accumulator-এ লাগে **one-address** instruction: `ADD X` মানে AC = AC + M[X]।
+   - Stack organization-এ `ADD`-এর মতো হিসাবের instruction হয় **zero-address**।
+   - হিসাব শেষে ফলের সাথে flag-ও বদলায় (zero, carry, sign)।
 
    </blockquote>
    </details>
@@ -1021,19 +1533,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) Bits.** Word length (word size) is the number of **bits** the CPU handles as one unit, for example 16-bit, 32-bit or 64-bit.
+   **সঠিক উত্তর: (D) Bits।** Word length মানে CPU একবারে কত **bit** নিয়ে কাজ করতে পারে, তাই এর একক bit।
 
-   A *word* is the natural unit of data for a processor. The word length is usually the width of its general-purpose registers and data bus. A 64-bit CPU can add two 64-bit numbers in one operation and move 64 bits at a time. A longer word means bigger numbers can be handled in one step and a larger memory can be addressed.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **A) Bytes** – a word can be described as a number of bytes, but word length is officially stated in bits.
-   - **B) Millimeters** and **C) Metes** – units of physical length, not data.
+   - **bit** = একটি 0 বা 1, data-র সবচেয়ে ছোট একক।
+   - **word** = CPU একবারে যতটুকু data এক টুকরা হিসেবে ধরে। এখানে word মানে ভাষার শব্দ নয়।
+   - **word length** = সেই টুকরায় কত bit আছে।
 
-   **Remember for the exam:**
-   - 1 nibble = 4 bits; 1 byte = 8 bits.
-   - 8085 word = 8 bits; 8086 word = 16 bits; modern PCs = 64 bits.
-   - In Intel x86 terms, WORD = 16 bits, DWORD = 32 bits, QWORD = 64 bits.
-   - A 32-bit address can reach $2^{32}$ bytes = 4 GB of memory.
+   একজন মানুষ একবারে কয়টি ইট তুলতে পারে, word length অনেকটা তেমন। যার হাত বড়, সে একবারে বেশি তোলে।
+
+   **মনে রাখার সহজ উপায়**
+
+   আমরা processor-কে কী নামে ডাকি, সেটাই মনে করুন:
+
+   | Processor | Word length |
+   |---|---|
+   | 8085 | 8 **bit** |
+   | 8086 | 16 **bit** |
+   | আজকের PC | সাধারণত 64 **bit** |
+
+   সবাই বলে "64-**bit** computer", কেউ "8-byte computer" বলে না। তাই word length-এর একক bit। 64-bit CPU একবারেই দুটি 64-bit সংখ্যা যোগ করতে পারে। Word length বড় হলে একবারে বড় সংখ্যা সামলানো যায়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Bytes: 8 bit = 1 byte, তাই byte-এও হিসাব করা যায়। কিন্তু word length প্রকাশের প্রচলিত একক bit। এটিই এই প্রশ্নের ফাঁদ।
+   - (B) Millimeters: দৈর্ঘ্যের একক। "length" শব্দ দেখে বিভ্রান্ত হবেন না।
+   - (C) Metes: "Meters"-এর ছাপার ভুল, এটিও দৈর্ঘ্যের একক।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - 1 nibble = 4 bit, 1 byte = 8 bit।
+   - Word-এর মাপ সব computer-এ এক নয়, processor অনুযায়ী বদলায়।
+   - Intel x86-এর ভাষায় WORD = 16 bit, DWORD = 32 bit, QWORD = 64 bit।
+   - 32-bit address দিয়ে $2^{32}$ byte = 4 GB memory ধরা যায়।
 
    </blockquote>
    </details>
@@ -1050,36 +1583,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) Arithmetic logic and control unit.** The CPU (Central Processing Unit) is built from the ALU, the control unit and a set of registers.
+   **সঠিক উত্তর: (D) Arithmetic logic and control unit।** CPU-র দুটি প্রধান অংশ: একটি হিসাব করে (ALU), আরেকটি নির্দেশ দেয় (Control Unit)।
 
-   The CPU is the "brain" of the computer. Inside it there are two main working parts:
+   **আগে বেসিকটা বুঝি**
 
-   - **ALU (Arithmetic Logic Unit)** – does arithmetic (add, subtract) and logic work (AND, OR, compare).
-   - **CU (Control Unit)** – fetches each instruction, decodes it and sends control signals that tell the ALU, memory and I/O what to do.
+   একটি computer-এর কাজ তিন ভাগে হয়: data ঢোকে (**input**), CPU কাজ করে (**process**), ফল বের হয় (**output**)। মাঝের কাজটি করতে CPU-র দরকার:
 
-   Small, very fast storage cells called **registers** sit inside the CPU too and hold the values being worked on.
+   - **ALU** (Arithmetic Logic Unit): যোগ, বিয়োগ (arithmetic) আর তুলনা, AND, OR (logic)
+   - **CU** (Control Unit): instruction আনা, বোঝা এবং অন্য সবাইকে signal পাঠিয়ে কাজ করানো
 
-   ![Block diagram of a computer: input devices feed the CPU, which contains the Control Unit and the Arithmetic/Logic Unit and talks to the Memory Unit, and the CPU sends results to output devices](images/microprocessor-and-computer-architecture-basic-functional-units.webp)
-   *Figure: Basic functional units of a computer; the CPU box holds the CU and the ALU. Source: GeeksforGeeks.*
+   এদের সাথে CPU-র ভেতরে কিছু **register** থাকে, যেখানে হিসাবের মান রাখা হয়।
 
-   **Why the other options are wrong**
+   ![Computer-এর block diagram: input থেকে CPU, CPU-র ভেতরে Control Unit ও Arithmetic/Logic Unit, পাশে Memory Unit, শেষে output](images/microprocessor-and-computer-architecture-basic-functional-units.webp)
+   *CPU লেখা ঘরের ভেতরে কী আছে দেখুন: CU আর ALU। Input ও output বাইরে। Source: GeeksforGeeks.*
 
-   - **A) Control Storage** – control storage is the memory that holds microprograms in a microprogrammed control unit. It is a small part of some control units, not the whole CPU.
-   - **B) Control and output unit** – output devices (monitor, printer) are outside the CPU.
-   - **C) Arithmetic Logic and Input Unit** – input devices (keyboard, mouse) are also outside the CPU.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   ছবিটি মাথায় রেখে প্রতিটি অপশনে দেখুন, বলা সব অংশ CPU-র ঘরের **ভেতরে** কি না। (B)-তে output আর (C)-তে input আছে, দুটোই ঘরের বাইরে। (D)-র arithmetic logic unit ও control unit দুটোই ভেতরে। তাই উত্তর (D)।
 
-   | Unit | Job |
-   |---|---|
-   | ALU | Arithmetic and logic operations |
-   | CU | Fetch, decode, generate control signals |
-   | Registers | Fastest storage, inside the CPU |
-   | Memory unit | Stores program and data (outside the CPU) |
-   | Input / Output units | Bring data in / send results out |
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - CPU = ALU + CU (+ registers).
-   - A microprocessor is a whole CPU on one chip.
+   - (A) Control Storage: কিছু control unit-এর ভেতরের ছোট memory, যেখানে microprogram থাকে। এটি পুরো CPU নয়।
+   - (B) Control and output unit: monitor, printer-এর মতো output unit CPU-র বাইরে।
+   - (C) Arithmetic Logic and Input Unit: keyboard, mouse-এর মতো input unit-ও CPU-র বাইরে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - CPU = ALU + CU (+ Registers)।
+   - Memory unit program ও data রাখে, কিন্তু CPU-র অংশ নয়।
+   - সবচেয়ে দ্রুত storage হলো register, এটি CPU-র ভেতরে।
+   - একটি chip-এর উপর পুরো CPU থাকলে তাকে **microprocessor** বলে।
 
    </blockquote>
    </details>
@@ -1096,27 +1629,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) None of the above.** The control unit (CU) only directs the work: it fetches, decodes and sends control signals. It does none of the three jobs listed.
+   **সঠিক উত্তর: (D) None of the above।** Control unit শুধু অন্যদের নির্দেশ দেয়। প্রথম তিনটি অপশনের কোনো কাজই সে নিজে করে না।
 
-   The control unit is the "manager" of the processor. For every instruction it:
+   **আগে বেসিকটা বুঝি**
 
-   - fetches the instruction from memory,
-   - decodes it (works out what the instruction means),
-   - produces **control signals** that tell the ALU, registers, memory and I/O devices what to do and when.
+   **Control Unit (CU)** হলো processor-এর manager। একটি অফিসে manager নিজে সব কাজ করেন না, কে কখন কী করবে তা বলে দেন। CU প্রতিটি instruction-এর জন্য তিনটি কাজ করে:
 
-   So the CU tells other parts to work, but it does not do their work itself.
+   - instruction memory থেকে আনায় (fetch)
+   - তার মানে বের করে (decode)
+   - **control signal** পাঠায়, যেমন ALU-কে "যোগ করো", memory-কে "লেখো"
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **A) Stores data in the memory** – storing data is the job of memory and registers. The CU only gives the "write" signal.
-   - **B) Accepts input data from keyboard** – input comes through the input unit and I/O ports, not the CU.
-   - **C) Performs arithmetic/logic function** – that is the job of the **ALU** (Arithmetic Logic Unit).
+   প্রতিটি কাজ আসলে কে করে, দেখি:
 
-   **Remember for the exam**
+   | অপশনের কাজ | আসলে কে করে | CU কী করে |
+   |---|---|---|
+   | Memory-তে data রাখা | Memory | শুধু "write" signal দেয় |
+   | Keyboard থেকে input নেওয়া | Input unit / I/O port | শুধু সময় ও signal ঠিক করে |
+   | Arithmetic / logic-এর হিসাব | ALU | শুধু কোন হিসাব হবে বলে |
 
-   - Two ways to build a CU: **hardwired** (fixed logic circuits, faster, used in RISC) and **microprogrammed** (control signals stored as micro-instructions in a control memory, flexible, used in CISC).
-   - The CU drives the **instruction cycle**: fetch -> decode -> execute.
-   - The ALU computes; the CU coordinates; registers hold the values.
+   তিনটির কোনোটিই CU-র নিজের কাজ নয়, তাই **None of the above**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Stores data in the memory: data ধরে রাখে memory। CU শুধু নির্দেশ দেয়।
+   - (B) accepts input data from keyboard: এটি input unit-এর কাজ।
+   - (C) Performs arithmetic/logic function: এটি ALU-র কাজ। CU আর ALU দুটোই CPU-র ভেতরে থাকে বলে এখানে বেশি ভুল হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ALU হিসাব করে, CU পরিচালনা করে, register মান রাখে।
+   - **Hardwired** CU: সরাসরি logic circuit দিয়ে তৈরি, দ্রুত, সাধারণত RISC-এ।
+   - **Microprogrammed** CU: control memory-তে রাখা micro-instruction দিয়ে চলে, সহজে বদলানো যায়, সাধারণত CISC-এ।
+   - CU-ই instruction cycle চালায়: fetch → decode → execute।
 
    </blockquote>
    </details>
@@ -1133,28 +1679,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Program Counter (PC).** The Program Counter holds the memory address of the next instruction the CPU will fetch.
+   **সঠিক উত্তর: (d) Program Counter (PC)।** পরে যে instruction চলবে, তার address এই register-এ থাকে।
 
-   When the CPU fetches an instruction, it reads the address stored in the PC. Right after the fetch, the PC is increased so that it points to the next instruction in memory. A jump, branch or call simply loads a new address into the PC, which is how the program changes its flow. In the 8085 the PC is a 16-bit register; in the 8086 the same job is done by the IP (Instruction Pointer).
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   প্রশ্নে "**points to**" কথাটি আছে। Computer-এর ভাষায় একটি register কোনো কিছুকে point করে মানে, register-এ সেই জিনিসের **address** লেখা আছে। যেমন আপনার হাতে বন্ধুর বাসার ঠিকানা থাকলে, কাগজটি সেই বাসাকে "দেখাচ্ছে"।
 
-   - **(a) Accumulator** – holds data: one operand and the result of arithmetic/logic work.
-   - **(b) Flags** – a set of status bits (zero, carry, sign...) that describe the result of the last operation.
-   - **(c) Stack Pointer (SP)** – points to the top of the stack, not to the next instruction.
+   অপশনের চারটি register-এর মধ্যে দুটির কাজই address রাখা (PC আর SP), বাকি দুটির কাজ অন্য (Accumulator আর Flags)।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Register | What it holds |
+   - ধাপ ১: "points to" মানে address লাগবে। তাই Accumulator আর Flags বাদ।
+   - ধাপ ২: বাকি দুটির মধ্যে SP দেখায় stack-এর উপরের ঘর, আর PC দেখায় পরের instruction।
+   - ধাপ ৩: প্রশ্নে চাওয়া হয়েছে "next instruction", তাই **PC**।
+
+   উদাহরণ: 8085-এ PC = `2000H`, আর সেখানে 3 byte-এর একটি instruction আছে। সেটি আনা শেষ হলে PC হবে `2003H`। Jump এলে PC-তে সরাসরি নতুন address বসে যায়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Accumulator: হিসাবের একটি সংখ্যা ও ফল রাখে।
+   - (b) Flags: আগের ফলের অবস্থা জানায় (শূন্য কি না, carry হলো কি না)।
+   - (c) Stack Pointer (SP): stack-এর একদম উপরের address রাখে। এটিও pointer, তাই সবচেয়ে বেশি বিভ্রান্ত করে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Register | কী রাখে |
    |---|---|
-   | PC (Program Counter) | Address of the **next** instruction |
-   | IR (Instruction Register) | The instruction being executed **now** |
-   | SP (Stack Pointer) | Address of the **top of the stack** |
-   | Accumulator (A) | One operand and the result of ALU work |
-   | Flag register | Status bits: Sign, Zero, Carry, Parity, Auxiliary carry |
-   | MAR / MDR (MBR) | Memory address / data being read or written |
+   | PC | **পরের** instruction-এর address |
+   | IR | **এখনকার** instruction |
+   | SP | stack-এর উপরের address |
+   | Accumulator | operand ও ALU-র ফল |
+   | Flag register | sign, zero, carry, parity ইত্যাদি |
+   | MAR / MDR | memory-র address / data |
 
-   - In x86 (8086) the PC is called **IP**.
+   - 8086-এ PC-র কাজ করে **IP** (Instruction Pointer)।
+   - 8085-এর PC 16-bit।
 
    </blockquote>
    </details>
@@ -1171,28 +1730,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) PC.** PC stands for **Program Counter**; it always holds the address of the next instruction to be fetched and executed.
+   **সঠিক উত্তর: (d) PC।** PC মানে Program Counter, আর এতে সব সময় পরের instruction-এর address থাকে।
 
-   During the fetch step, the CPU sends the address in the PC to memory and reads the instruction stored there. The PC is then incremented so it points to the following instruction. When the program jumps, branches or calls a function, a new address is loaded into the PC. In the 8085 the PC is 16 bits wide; in the 8086 the same register is named IP (Instruction Pointer).
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   এই প্রশ্নে register-এর ছোট নামগুলো দেওয়া আছে, তাই আগে পুরো নাম জানা চাই:
 
-   - **(a) Accumulator** – a data register that keeps an operand and the ALU result.
-   - **(b) Flags** – status bits set after an operation (zero, carry, sign, parity...).
-   - **(c) SP** – the Stack Pointer points to the top of the stack.
+   - **PC** = Program Counter
+   - **SP** = Stack Pointer
+   - **Accumulator** = ALU-র ফল রাখার register
+   - **Flags** = ফল কেমন হলো, তার ছোট ছোট চিহ্ন (প্রতিটি 1 bit)
 
-   **Remember for the exam**
+   **Register** হলো CPU-র ভেতরের খুব দ্রুত ছোট storage, আর **stack** হলো memory-র একটি অংশ, যেখানে শেষে রাখা জিনিস আগে বের হয়।
 
-   | Register | What it holds |
-   |---|---|
-   | PC (Program Counter) | Address of the **next** instruction |
-   | IR (Instruction Register) | The instruction being executed **now** |
-   | SP (Stack Pointer) | Address of the **top of the stack** |
-   | Accumulator (A) | One operand and the result of ALU work |
-   | Flag register | Status bits: Sign, Zero, Carry, Parity, Auxiliary carry |
-   | MAR / MDR (MBR) | Memory address / data being read or written |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - PC = **Program Counter** (not "Pointer Counter").
+   বই পড়ার সময় আঙুল যেমন পরের লাইনে থাকে, PC-ও তেমন program-এর পরের instruction-এ থাকে।
+
+   - ধাপ ১: CPU PC-র address memory-তে পাঠায়।
+   - ধাপ ২: সেই ঘর থেকে instruction আসে।
+   - ধাপ ৩: PC বেড়ে গিয়ে পরের instruction দেখায়।
+
+   Function call বা jump হলে আঙুল অন্য পাতায় যায়, মানে PC-তে নতুন address বসে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Accumulator: data রাখে, instruction-এর address নয়।
+   - (b) Flags: zero, carry, sign, parity-র মতো অবস্থা রাখে।
+   - (c) SP: stack-এর উপরের ঘর দেখায়, instruction নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - PC → পরের instruction, SP → stack-এর top, IR → এখনকার instruction।
+   - PC-র পুরো নাম Program **Counter**, "Pointer Counter" নয়।
+   - 8085-এ PC ও SP দুটোই 16-bit। 8086-এ PC-র কাজ করে IP (Instruction Pointer)।
+   - MAR রাখে memory-র address, MDR রাখে memory-র data।
 
    </blockquote>
    </details>
@@ -1209,29 +1781,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Points to the top of the stack.** SP (Stack Pointer) is a register that holds the memory address of the top of the stack.
+   **সঠিক উত্তর: (b) Points to the top of the stack।** SP মানে Stack Pointer, আর এটি stack-এর একদম উপরের ঘরের address রাখে।
 
-   A **stack** is an area of memory that works in **LIFO** order (Last In, First Out): the item stored last comes out first. The CPU uses it to save return addresses during a CALL, to save registers, and during interrupts.
+   **আগে বেসিকটা বুঝি**
 
-   In the 8085 the SP is a 16-bit register and the stack grows downward (toward lower addresses):
+   **Stack** হলো memory-র একটি অংশ, যেটি থালার গাদার মতো কাজ করে। নতুন থালা উপরে রাখি, তোলার সময়ও উপর থেকেই তুলি। তাই যে শেষে ঢোকে, সে আগে বের হয়। এই নিয়মের নাম **LIFO** (Last In, First Out)।
 
-   - **PUSH**: SP is decreased, then the data is written at the new top.
-   - **POP**: the data at the top is read, then SP is increased.
+   - **PUSH** = উপরে একটি জিনিস রাখা
+   - **POP** = উপর থেকে একটি জিনিস তোলা
 
-   So after every push or pop, SP still points to the current top of the stack.
+   "উপর" কোথায়, তা CPU-কে জানতে হয়। সেই address-ই থাকে **SP** register-এ।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **(a) points to the first instruction** – the Program Counter tracks instructions, and it points to the *next* one.
-   - **(c) holds the base address of the memory** – base addresses are kept in base/segment registers (e.g. CS, DS, SS in the 8086), not in SP.
-   - **(d) Holds the I/O port address** – the port address comes from the instruction itself (IN/OUT) or the DX register in the 8086.
+   8085-এ stack বাড়ে কম address-এর দিকে। ধরুন SP = `2010`, আর আমরা 2 byte PUSH করলাম:
 
-   **Remember for the exam**
+   ![PUSH-এর আগে SP 2010-এ, PUSH-এর পরে SP 2 কমে 200E-তে](images/microprocessor-and-computer-architecture-stack-pointer-push-0035.svg)
+   *PUSH-এর পর SP 2 কমে নতুন top-কে দেখাচ্ছে। Address-গুলো hexadecimal।*
 
-   - 8085: PUSH/POP work on **2 bytes** (a register pair), so SP changes by 2.
-   - 8086: the stack top address is **SS:SP** (Stack Segment + Stack Pointer).
-   - CALL pushes the return address; RET pops it back into the PC.
-   - PC -> next instruction; SP -> top of stack; IR -> current instruction.
+   - ধাপ ১: PUSH করলে SP 2 কমে: `2010` থেকে `200E`।
+   - ধাপ ২: POP করলে data উঠে আসে, SP আবার 2 বেড়ে `2010` হয়।
+
+   যা-ই হোক, SP সব সময় **stack-এর top** দেখায়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) points to the first instruction: instruction-এর address রাখে Program Counter, তাও প্রথমটির নয়, **পরেরটির**।
+   - (c) holds the base address of the memory: 8086-এ memory-র অংশের শুরুর ঠিকানা থাকে segment register-এ (CS, DS, SS, ES)।
+   - (d) Holds the I/O port address: port-এর address instruction-এই দেওয়া থাকে, অথবা 8086-এ DX register-এ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - 8085-এর SP 16-bit। PUSH-এ SP 2 কমে, POP-এ 2 বাড়ে।
+   - `CALL` ফেরার address stack-এ রাখে, `RET` সেটি তুলে PC-তে বসায়।
+   - 8086-এ stack-এর top = **SS:SP**।
+   - Interrupt ও function call-এ register-এর মান বাঁচিয়ে রাখতেও stack লাগে।
 
    </blockquote>
    </details>
@@ -1250,27 +1834,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) PCIe.** PCI Express (PCIe) is the high-speed expansion interface inside a PC, and graphics cards (GPUs) normally sit in a PCIe x16 slot.
+   **সঠিক উত্তর: (C) PCIe।** GPU-র মতো দ্রুত card motherboard-এ লাগানো হয় PCIe slot-এ।
 
-   PCIe replaced the older PCI and AGP buses. Old PCI was a *shared parallel bus*: all cards shared the same wires. PCIe instead gives each device its own **serial, point-to-point link**. A link is made of **lanes**; each lane is a pair of one-way signal pairs, so it can send and receive at the same time. A slot can have x1, x4, x8 or x16 lanes. More lanes means more bandwidth, so GPUs use x16, while a Wi-Fi card may use x1. Fast NVMe SSDs also use PCIe.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   - **bus** = computer-এর এক অংশ থেকে আরেক অংশে data নেওয়ার রাস্তা।
+   - **expansion device** = computer-এর ক্ষমতা বাড়াতে লাগানো card, যেমন graphics card।
+   - **GPU** = ছবি ও video-র হিসাব করার processor। এর প্রতি সেকেন্ডে প্রচুর data লাগে, তাই খুব চওড়া রাস্তা দরকার।
 
-   - **A) SATA** – connects storage drives (HDD, SSD, optical drives), not expansion cards.
-   - **B) USB** – an external port for peripherals such as keyboards, mice and pen drives.
-   - **D) IDE** – an old parallel interface (PATA) for hard disks and CD drives.
+   **PCIe** = PCI Express। এর রাস্তা **lane** দিয়ে তৈরি। একটি lane দিয়ে একই সময়ে data যেতেও পারে, আসতেও পারে।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Interface | Main use |
-   |---|---|
-   | PCIe | GPUs, NVMe SSDs, network cards (internal, high speed) |
-   | AGP | Old dedicated graphics slot (replaced by PCIe) |
-   | PCI | Old shared parallel expansion bus |
-   | SATA | Internal hard disks and SSDs |
-   | IDE / PATA | Older parallel disk interface |
-   | USB | External plug-and-play peripherals |
-   | SCSI | Disks, tape drives in servers |
+   মহাসড়কে lane যত বেশি, গাড়ি তত বেশি চলে। PCIe-ও তাই:
+
+   | Slot | Lane | সাধারণ ব্যবহার |
+   |---|---|---|
+   | x1 | 1 | কম data লাগে এমন card, যেমন Wi-Fi card |
+   | x4 | 4 | NVMe SSD |
+   | x16 | 16 | **GPU** |
+
+   পুরোনো PCI-তে সব card একই তার ভাগ করত, তাই ভিড় হতো। PCIe-তে প্রতিটি device পায় নিজের আলাদা সংযোগ (**point-to-point**)। এ জন্যই GPU-র মতো দ্রুত device-এ PCIe ব্যবহার হয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) SATA: hard disk, SSD ও optical drive লাগানোর জন্য।
+   - (B) USB: মূলত বাইরের device-এর জন্য, যেমন keyboard, mouse, pen drive।
+   - (D) IDE: hard disk ও CD drive-এর পুরোনো সংযোগ, অন্য নাম PATA।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Expansion bus-এর ক্রম: ISA → PCI → AGP (শুধু graphics) → PCIe।
+   - PCI = shared ও **parallel**, PCIe = point-to-point ও **serial**।
+   - SATA = serial, IDE/PATA = parallel, দুটোই storage-এর জন্য।
+   - SCSI = মূলত server-এর disk ও tape drive-এ ব্যবহৃত।
 
    </blockquote>
    </details>
@@ -1287,33 +1884,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 16.** In the Intel 8086 the lower 16 address lines are shared with the 16 data lines; these pins are named **AD0–AD15**.
+   **সঠিক উত্তর: (d) 16।** 8086-এ 16টি pin একবার address আর একবার data বহন করে। এগুলোর নাম AD0 থেকে AD15।
 
-   **Multiplexing** means using the same pins for two jobs at different times. The 8086 has a 20-bit address bus (A0–A19) and a 16-bit data bus (D0–D15). To save pins, it uses one set of 16 pins for both:
+   **আগে বেসিকটা বুঝি**
 
-   - At the start of a bus cycle, pins AD0–AD15 carry the **address** (A0–A15).
-   - The **ALE** (Address Latch Enable) signal tells an external latch to catch and hold that address.
-   - Then the same pins carry **data** (D0–D15).
+   - **address line** = "memory-র কোন ঘর?" এই তথ্য নেওয়ার তার। 8086-এ আছে 20টি: A0 থেকে A19।
+   - **data line** = আসল data নেওয়ার তার। 8086-এ আছে 16টি: D0 থেকে D15।
+   - **multiplexed** = একই তার ভিন্ন সময়ে দুই কাজে ব্যবহার করা।
 
-   The four highest address lines, **A16–A19**, are multiplexed with **status signals S3–S6**, not with data.
+   8086 chip-এ pin মাত্র 40টি। Address আর data-র আলাদা pin দিলে শুধু এতেই 20 + 16 = 36টি লাগত। তখন power, clock, control signal-এর যথেষ্ট জায়গা থাকত না। তাই কিছু pin দিয়ে দুই কাজ করানো হয়।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **(a) 8** – this is the **8085** figure. The 8085 has an 8-bit data bus, so only AD0–AD7 are multiplexed.
-   - **(b) 32** – the 8086 has only 20 address lines in total.
-   - **(c) 64** – far more pins than the 40-pin 8086 has.
+   Data line 16টি। প্রতিটি data line একটি address line-এর সাথে একই pin ভাগ করে:
 
-   **Remember for the exam**
+   ![8086-এর 20টি address line: নিচের 16টি data-র সাথে, উপরের 4টি status-এর সাথে pin ভাগ করে](images/microprocessor-and-computer-architecture-8086-multiplexed-pins-0037.svg)
+   *সবুজ অংশটি প্রশ্নের উত্তর: AD0 থেকে AD15, মোট 16টি।*
 
-   | Feature | 8085 | 8086 |
+   - ধাপ ১: কাজের শুরুতে pin-গুলোতে **address** থাকে।
+   - ধাপ ২: **ALE** (Address Latch Enable) signal বাইরের একটি latch-কে (মান ধরে রাখার circuit) বলে address-টি ধরে রাখতে।
+   - ধাপ ৩: এরপর সেই pin-গুলোতেই **data** চলে।
+
+   উপরের 4টি (A16 থেকে A19) pin ভাগ করে status signal S3 থেকে S6-এর সাথে, data-র সাথে নয়। তাই উত্তর 20 নয়, **16**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 8: এটি **8085**-এর উত্তর। তার data bus 8-bit, তাই AD0 থেকে AD7।
+   - (b) 32: 8086-এর মোট address line-ই 20টি।
+   - (c) 64: পুরো chip-এ pin-ই মাত্র 40টি।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | বিষয় | 8085 | 8086 |
    |---|---|---|
-   | Processor size | 8-bit | 16-bit |
    | Address bus | 16-bit (64 KB) | 20-bit (1 MB) |
    | Data bus | 8-bit | 16-bit |
-   | Multiplexed pins | AD0–AD7 | AD0–AD15 (+ A16–A19 with S3–S6) |
-   | Pins | 40 | 40 |
+   | Data-র সাথে multiplexed | AD0–AD7 (8টি) | AD0–AD15 (16টি) |
+   | Pin | 40 | 40 |
 
-   - ALE separates address from data in both chips.
+   - এই দুই chip-এ data bus যত bit, address/data multiplexed line তত।
+   - Address আর data আলাদা করতে দুই chip-এই লাগে **ALE**।
 
    </blockquote>
    </details>
@@ -1330,28 +1940,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) Unidirectional.** The address bus carries addresses only one way: from the CPU out to memory and I/O devices.
+   **সঠিক উত্তর: (a) Unidirectional।** Address শুধু এক দিকে যায়: CPU থেকে memory বা I/O device-এর দিকে।
 
-   A computer has three kinds of bus lines:
+   **আগে বেসিকটা বুঝি**
 
-   - **Address bus** – the CPU puts the address of the memory location or I/O port it wants on these lines. Memory never sends an address back, so the traffic flows in **one direction**.
-   - **Data bus** – carries the actual data. Data must go both ways (CPU writes to memory, CPU reads from memory), so it is **bidirectional**.
-   - **Control bus** – carries signals such as Read, Write, interrupt request and clock. Each line has its own direction, so as a group it is described as carrying signals both ways.
+   **Bus** হলো তারের একটি গুচ্ছ, যেটি CPU, memory আর I/O device-কে যুক্ত করে। Bus তিন রকম:
 
-   In more complex systems with several "bus masters" (for example a DMA controller that can also drive addresses), the address lines can be driven by more than one device, but the standard textbook answer is unidirectional.
+   - **Address bus**: কোন ঘর চাই, তা বলে
+   - **Data bus**: আসল data বহন করে
+   - **Control bus**: কী করতে হবে তা বলে, যেমন Read বা Write
 
-   **Why the other options are wrong**
+   আর **unidirectional** মানে একমুখী, **bidirectional** মানে দুইমুখী।
 
-   - **b) Bidirectional** – this describes the **data bus**.
-   - **c) Multidirectional** and **d) Circular** – these are not standard bus terms.
+   ![CPU ও memory-র মাঝে তিনটি bus: address bus একমুখী, data bus দুইমুখী, control bus-এ signal](images/microprocessor-and-computer-architecture-bus-directions-0038.svg)
+   *তীরের মাথা দেখুন: address bus-এ তীর শুধু memory-র দিকে।*
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Bus | Direction | Width decides |
+   লাইব্রেরিতে আপনি বলেন, "25 নম্বর বইটি দিন"। নম্বরটি সব সময় আপনিই বলেন, লাইব্রেরিয়ান কখনো আপনাকে নম্বর পাঠান না। কিন্তু বই দুই দিকেই চলে: আপনি নেন, আবার ফেরতও দেন।
+
+   - নম্বর = address, যায় শুধু CPU → memory। তাই address bus **unidirectional**।
+   - বই = data, পড়ার সময় আসে, লেখার সময় যায়। তাই data bus bidirectional।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Bidirectional: এটি **data bus**-এর বৈশিষ্ট্য।
+   - (c) Multidirectional: bus-এর জন্য এমন কোনো প্রচলিত ধরন নেই।
+   - (d) Circular: এটিও bus-এর দিক বোঝানোর শব্দ নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Bus | দিক | কত চওড়া হলে কী বাড়ে |
    |---|---|---|
-   | Address bus | Unidirectional (CPU -> memory/I/O) | How much memory can be addressed ($2^n$) |
-   | Data bus | Bidirectional | How many bits move at once |
-   | Control bus | Each line one way, mixed overall | Timing and command signals |
+   | Address | একমুখী | কত memory ধরা যায়: n line-এ $2^n$টি ঘর |
+   | Data | দুইমুখী | একবারে কত bit যায় |
+   | Control | প্রতিটি line-এর নিজের দিক, মিলিয়ে মিশ্র | বেশি signal পাঠানো যায় |
+
+   - DMA controller-ও কখনো address পাঠাতে পারে, আর কিছু বিশেষ system-এ address bus দুইমুখী হয়। তবু সাধারণ ও পরীক্ষার উত্তর unidirectional।
 
    </blockquote>
    </details>
@@ -1368,32 +1993,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Both a and b.** USB 3.0 (*SuperSpeed USB*) is rated at about **4.8–5 Gbit/s**. Divided by 8, that is about **600 MB per second**, which is what option (b) is trying to say.
+   **সঠিক উত্তর: (d) Both a and b।** প্রশ্নকর্তা (a) আর (b)-কে একই গতির দুই রকম লেখা ধরেছেন: একটি bit-এ, আরেকটি byte-এ।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   USB 3.0 was released in 2008. Its signalling rate is 5 Gbit/s; early announcements and many books quote it as **4.8 Gbit/s**. To change bits per second into bytes per second, divide by 8: 4.8 Gbit/s ÷ 8 = 600 MB/s (5 Gbit/s ÷ 8 = 625 MB/s). So options (a) and (b) describe the same speed in two units.
+   - **USB** = keyboard, pen drive-এর মতো বাইরের device লাগানোর সংযোগ। USB 3.0-এর আরেক নাম **SuperSpeed USB**।
+   - **Gbps** = giga**bit** per second। 1 Gbps মানে সেকেন্ডে 100 কোটি bit।
+   - **MB/s** = mega**byte** per second। 1 byte = 8 bit।
 
-   A note on (b): it is printed as "610 Mbps" (mega*bits*), but it only makes sense as about 600 **MB/s** (mega*bytes*). Read literally, 610 Mbit/s would be barely faster than USB 2.0. The exam key treats (a) and (b) as the same speed, so (d) is the expected answer. Also, in real use USB 3.0 transfers less – around 400–450 MB/s – because of encoding and protocol overhead.
+   ছোট হাতের **b** মানে bit, বড় হাতের **B** মানে byte। এই একটি অক্ষরেই 8 গুণ পার্থক্য।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **(a) alone or (b) alone** – each gives only one form of the same speed, so "Both" is the fuller answer.
-   - **(c) 6Gbps** – this is the speed of **SATA III** (the interface for internal disks), not USB 3.0.
+   - ধাপ ১: USB 3.0-এর ঘোষিত গতি **5 Gbps**। কিছু পুরোনো লেখায় এটিকে 4.8 Gbps বলা হয়েছে, (a) সেখান থেকেই এসেছে।
+   - ধাপ ২: byte-এ নিতে 8 দিয়ে ভাগ করি। 4.8 Gbps = 4800 Mbps, আর 4800 ÷ 8 = **600 MB/s**।
+   - ধাপ ৩: 5 Gbps ধরলে 5000 ÷ 8 = 625 MB/s। (b)-র 610 এই দুটির মাঝামাঝি, অর্থাৎ প্রায় একই গতি।
 
-   **Remember for the exam**
+   **সাবধান:** (b)-তে ছাপা আছে "610 Mbps", মানে mega**bit**। আক্ষরিকভাবে এটি ভুল, কারণ 610 Mbps তো USB 2.0-এর 480 Mbps-এর সামান্য বেশি। "610 **MB/s**" ধরলেই কথাটি মেলে। পরীক্ষার উত্তর (d) সেই অর্থ ধরেই।
 
-   | Version | Marketing name | Speed |
-   |---|---|---|
-   | USB 1.1 | Full Speed | 12 Mbit/s |
-   | USB 2.0 | Hi-Speed | 480 Mbit/s |
-   | USB 3.0 / 3.2 Gen 1 | SuperSpeed | 5 Gbit/s |
-   | USB 3.1 / 3.2 Gen 2 | SuperSpeed+ | 10 Gbit/s |
-   | USB 3.2 Gen 2x2 | – | 20 Gbit/s |
-   | USB4 | – | 40 Gbit/s |
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - USB 3.0 ports are often blue inside.
-   - 1 byte = 8 bits; "b" = bits and "B" = bytes.
+   - (a) 4.8G bits per second: ঠিক ধরা হয়েছে, কিন্তু (b)-কেও ঠিক ধরা হয়েছে, তাই একা পূর্ণ উত্তর নয়।
+   - (b) 610 Mbps: MB/s অর্থে ঠিক, তবে এটিও একা পূর্ণ উত্তর নয়।
+   - (c) 6Gbps: এটি **SATA III**-এর গতি, যা মূলত computer-এর ভেতরের disk-এ লাগে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Version | গতি |
+   |---|---|
+   | USB 1.1 (Full Speed) | 12 Mbps |
+   | USB 2.0 (Hi-Speed) | 480 Mbps |
+   | USB 3.0 / 3.2 Gen 1 (SuperSpeed) | 5 Gbps |
+   | USB 3.1 / 3.2 Gen 2 | 10 Gbps |
+   | USB 3.2 Gen 2x2 | 20 Gbps |
+   | USB4 | 40 Gbps |
+
+   - bit থেকে byte করতে 8 দিয়ে ভাগ।
+   - USB 3.0-তে 8 bit data পাঠাতে 10 bit লাগে (8b/10b encoding), তাই আসলে সর্বোচ্চ 500 MB/s। বাস্তবে 400 MB/s-এর আশপাশে পাওয়া যায়।
+   - অপশনে "5 Gbps" থাকলে সেটিই USB 3.0-এর সঠিক উত্তর।
 
    </blockquote>
    </details>
@@ -1410,29 +2047,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) System bus.** The system bus is the set of lines that joins the processor to main memory (and to I/O), made of the address, data and control buses.
+   **সঠিক উত্তর: (a) System bus।** Microprocessor আর main memory-র মাঝে যোগাযোগের মূল রাস্তার নাম system bus।
 
-   A **bus** is a group of shared wires that carries signals between parts of a computer. The **system bus** is the main one: it links the CPU, the main memory and the I/O units. It has three parts:
+   **আগে বেসিকটা বুঝি**
 
-   - **Address bus** – says *where* (which memory location).
-   - **Data bus** – carries *what* (the actual data).
-   - **Control bus** – says *how/when* (read, write, timing).
+   - **bus** = অনেকগুলো তারের একটি গুচ্ছ, যেটি দিয়ে computer-এর এক অংশ আরেক অংশকে signal পাঠায়।
+   - **main memory** = RAM, যেখানে চলমান program ও data থাকে।
 
-   ![Diagram showing CPU, Memory and Input/Output boxes connected to three shared buses — control bus, address bus and data bus — grouped together as the system bus](images/microprocessor-and-computer-architecture-system-bus-control-address-data.svg)
-   *Figure: The system bus = control bus + address bus + data bus connecting CPU, memory and I/O. Source: Wikimedia Commons.*
+   Microprocessor-কে বারবার RAM থেকে instruction ও data আনতে হয়, আবার ফল লিখতেও হয়। তাই দুজনের মাঝে একটি স্থায়ী রাস্তা চাই। সেটিই **system bus**।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **b) ISA bus** – Industry Standard Architecture, an old *expansion* bus for add-in cards, not the CPU–memory path.
-   - **c) PCI bus** – an expansion bus for cards such as network or sound cards.
-   - **d) Local bus** – a bus tied closely to the CPU for fast devices (e.g. VESA local bus for video); it is not the general name of the CPU–memory path asked here.
+   ধরুন CPU memory-র 500 নম্বর ঘর পড়তে চায়। System bus-এর তিনটি অংশ তিনটি কাজ করে:
 
-   **Remember for the exam**
+   - **Address bus** বলে *কোথায়*: 500 নম্বর ঘর
+   - **Control bus** বলে *কী করতে হবে*: Read
+   - **Data bus** আনে *আসল জিনিস*: সেই ঘরের data
 
-   - System bus = address + data + control buses.
-   - Front-side bus (FSB) = the older name for the CPU-to-chipset/memory link in Intel PCs.
-   - Expansion buses: ISA -> PCI -> AGP -> PCIe.
-   - Address bus width decides addressable memory; data bus width decides bits per transfer.
+   ![CPU, Memory ও Input/Output তিনটি bus-এ যুক্ত: control bus, address bus, data bus, একসাথে system bus](images/microprocessor-and-computer-architecture-system-bus-control-address-data.svg)
+   *তিনটি bus মিলেই system bus। Source: Wikimedia Commons.*
+
+   প্রশ্নে "microprocessor and main memory"-র পথ চাওয়া হয়েছে, তাই উত্তর System bus।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) ISA bus: Industry Standard Architecture, বাড়তি card লাগানোর পুরোনো **expansion bus**।
+   - (c) PCI bus: এটিও expansion bus, network বা sound card-এর জন্য।
+   - (d) Local bus: দ্রুত device-কে CPU-র কাছাকাছি যুক্ত করার bus, যেমন video-র জন্য VESA local bus। CPU ও memory-র পথের সাধারণ নাম এটি নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - System bus = address bus + data bus + control bus।
+   - Address bus একমুখী, data bus দুইমুখী।
+   - Address bus-এর line বেশি হলে বেশি memory ধরা যায়, data bus চওড়া হলে একবারে বেশি bit যায়।
+   - **FSB** (Front-Side Bus) = পুরোনো Intel PC-তে system bus-এর আরেক পরিচিত নাম।
+   - Expansion bus-এর ক্রম: ISA → PCI → AGP → PCIe।
 
    </blockquote>
    </details>

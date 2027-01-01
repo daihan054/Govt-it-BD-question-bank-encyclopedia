@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="320" viewBox="0 0 700 320" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="700" height="320" fill="#ffffff"/>
+<text x="350" y="32" font-size="22" fill="#1c2434" text-anchor="middle" font-weight="bold">20 মুছলে কী হয়</text>
+<rect x="110" y="70" width="90" height="54" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="155.0" y="104.0" font-size="20" fill="#1c2434" text-anchor="middle">10</text>
+<text x="155" y="62" font-size="16" fill="#475569" text-anchor="middle">0</text>
+<rect x="210" y="70" width="90" height="54" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="255.0" y="104.0" font-size="20" fill="#1c2434" text-anchor="middle">20</text>
+<text x="255" y="62" font-size="16" fill="#475569" text-anchor="middle">1</text>
+<rect x="310" y="70" width="90" height="54" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="355.0" y="104.0" font-size="20" fill="#1c2434" text-anchor="middle">30</text>
+<text x="355" y="62" font-size="16" fill="#475569" text-anchor="middle">2</text>
+<rect x="410" y="70" width="90" height="54" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="455.0" y="104.0" font-size="20" fill="#1c2434" text-anchor="middle">40</text>
+<text x="455" y="62" font-size="16" fill="#475569" text-anchor="middle">3</text>
+<rect x="510" y="70" width="90" height="54" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="555.0" y="104.0" font-size="20" fill="#1c2434" text-anchor="middle">50</text>
+<text x="555" y="62" font-size="16" fill="#475569" text-anchor="middle">4</text>
+<line x1="350.0" y1="128.0" x2="262.0" y2="206.0" stroke="#b45309" stroke-width="3"/>
+<polygon points="262.0,206.0 273.5,202.7 266.6,194.9" fill="#b45309"/>
+<line x1="450.0" y1="128.0" x2="362.0" y2="206.0" stroke="#b45309" stroke-width="3"/>
+<polygon points="362.0,206.0 373.5,202.7 366.6,194.9" fill="#b45309"/>
+<line x1="550.0" y1="128.0" x2="462.0" y2="206.0" stroke="#b45309" stroke-width="3"/>
+<polygon points="462.0,206.0 473.5,202.7 466.6,194.9" fill="#b45309"/>
+<rect x="110" y="210" width="90" height="54" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="155.0" y="244.0" font-size="20" fill="#1c2434" text-anchor="middle">10</text>
+<rect x="210" y="210" width="90" height="54" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="255.0" y="244.0" font-size="20" fill="#1c2434" text-anchor="middle">30</text>
+<rect x="310" y="210" width="90" height="54" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="355.0" y="244.0" font-size="20" fill="#1c2434" text-anchor="middle">40</text>
+<rect x="410" y="210" width="90" height="54" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="455.0" y="244.0" font-size="20" fill="#1c2434" text-anchor="middle">50</text>
+<rect x="510" y="210" width="90" height="54" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<text x="555.0" y="244.0" font-size="20" fill="#1c2434" text-anchor="middle"></text>
+<text x="20" y="104" font-size="18" fill="#1c2434" text-anchor="start">আগে</text>
+<text x="20" y="244" font-size="18" fill="#1c2434" text-anchor="start">পরে</text>
+<text x="350" y="300" font-size="18" fill="#b45309" text-anchor="middle" font-weight="bold">3টি element-কে এক ঘর করে সরতে হলো</text>
+</svg>

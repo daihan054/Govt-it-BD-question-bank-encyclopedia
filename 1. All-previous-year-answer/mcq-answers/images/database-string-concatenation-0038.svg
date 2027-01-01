@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="240" viewBox="0 0 800 240" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="800" height="240" fill="#fff"/>
+<text x="110.0" y="34" font-size="16" fill="#475569" text-anchor="middle">stuff_name</text>
+<rect x="20" y="46" width="180" height="52" rx="6" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="110.0" y="80" font-size="22" fill="#0f172a" text-anchor="middle" font-weight="bold">Riaz</text>
+<text x="217.5" y="80" font-size="22" fill="#dc2626" text-anchor="middle" font-weight="bold">||</text>
+<text x="285.0" y="34" font-size="16" fill="#475569" text-anchor="middle">&#x27;(&#x27;</text>
+<rect x="235" y="46" width="100" height="52" rx="6" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="285.0" y="80" font-size="22" fill="#0f172a" text-anchor="middle" font-weight="bold">(</text>
+<text x="352.5" y="80" font-size="22" fill="#dc2626" text-anchor="middle" font-weight="bold">||</text>
+<text x="460.0" y="34" font-size="16" fill="#475569" text-anchor="middle">stuff_dept</text>
+<rect x="370" y="46" width="180" height="52" rx="6" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="460.0" y="80" font-size="22" fill="#0f172a" text-anchor="middle" font-weight="bold">CSE</text>
+<text x="567.5" y="80" font-size="22" fill="#dc2626" text-anchor="middle" font-weight="bold">||</text>
+<text x="635.0" y="34" font-size="16" fill="#475569" text-anchor="middle">&#x27;)&#x27;</text>
+<rect x="585" y="46" width="100" height="52" rx="6" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="635.0" y="80" font-size="22" fill="#0f172a" text-anchor="middle" font-weight="bold">)</text>
+<line x1="352" y1="110" x2="352" y2="136" stroke="#475569" stroke-width="2"/>
+<path d="M352 146 l-7 -12 h14 z" fill="#475569"/>
+<rect x="232" y="154" width="240" height="56" rx="8" fill="#bbf7d0" stroke="#15803d" stroke-width="2.5"/>
+<text x="352" y="190" font-size="24" fill="#166534" text-anchor="middle" font-weight="bold">Riaz(CSE)</text>
+</svg>

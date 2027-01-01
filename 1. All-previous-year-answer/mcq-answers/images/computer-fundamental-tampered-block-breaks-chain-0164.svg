@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="270" viewBox="0 0 860 270" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="860" height="270" fill="#ffffff"/>
+<rect x="20" y="50" width="240" height="140" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="140" y="38" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">Block 1</text>
+<text x="35" y="85" font-size="17" fill="#111827" text-anchor="start">Data: 50 টাকা</text>
+<text x="35" y="125" font-size="17" fill="#111827" text-anchor="start">আগের hash: 00</text>
+<text x="35" y="165" font-size="17" fill="#111827" text-anchor="start">নিজের hash: A1</text>
+<rect x="310" y="50" width="240" height="140" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="430" y="38" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">Block 2</text>
+<text x="325" y="85" font-size="17" fill="#111827" text-anchor="start">Data: 100 → 900 টাকা</text>
+<text x="325" y="125" font-size="17" fill="#111827" text-anchor="start">আগের hash: A1</text>
+<text x="325" y="165" font-size="17" fill="#dc2626" text-anchor="start" font-weight="bold">নিজের hash: B2 → X9</text>
+<rect x="600" y="50" width="240" height="140" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="720" y="38" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">Block 3</text>
+<text x="615" y="85" font-size="17" fill="#111827" text-anchor="start">Data: 70 টাকা</text>
+<text x="615" y="125" font-size="17" fill="#dc2626" text-anchor="start" font-weight="bold">আগের hash: B2</text>
+<text x="615" y="165" font-size="17" fill="#111827" text-anchor="start">নিজের hash: C3</text>
+<line x1="310" y1="120" x2="272.0" y2="120.0" stroke="#374151" stroke-width="2.5"/>
+<polygon points="262,120 272.0,115.0 272.0,125.0" fill="#374151"/>
+<line x1="598" y1="120" x2="552" y2="120" stroke="#dc2626" stroke-width="3" stroke-dasharray="6 5"/>
+<line x1="563" y1="108" x2="587" y2="132" stroke="#dc2626" stroke-width="4"/>
+<line x1="587" y1="108" x2="563" y2="132" stroke="#dc2626" stroke-width="4"/>
+<text x="575" y="235" font-size="19" fill="#dc2626" text-anchor="middle" font-weight="bold">X9 আর B2 মেলে না, জোড়া ভাঙল</text>
+</svg>

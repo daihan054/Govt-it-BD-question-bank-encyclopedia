@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="270" viewBox="0 0 760 270" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="760" height="270" fill="#ffffff"/>
+<text x="110" y="35" font-size="18" font-weight="bold" fill="#111827" text-anchor="middle">Scan করা ছবি</text>
+<g fill="#ffffff" stroke="#94a3b8"><path d="M35 55h150v150h-150z"/><path d="M65 55v150M95 55v150M125 55v150M155 55v150M35 85h150M35 115h150M35 145h150M35 175h150"/></g>
+<g fill="#1e293b"><rect x="65" y="55" width="90" height="30"/><rect x="95" y="85" width="30" height="120"/></g>
+<text x="110" y="238" font-size="17" fill="#475569" text-anchor="middle">শুধু কালো-সাদা dot</text>
+<line x1="200" y1="130" x2="270" y2="130" stroke="#475569" stroke-width="3"/><polygon points="284,130 268,122 268,138" fill="#475569"/>
+<rect x="290" y="85" width="190" height="90" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+<text x="385" y="123" font-size="24" font-weight="bold" fill="#166534" text-anchor="middle">OCR</text>
+<text x="385" y="152" font-size="17" fill="#166534" text-anchor="middle">আকৃতি চেনে</text>
+<line x1="485" y1="130" x2="560" y2="130" stroke="#475569" stroke-width="3"/><polygon points="574,130 558,122 558,138" fill="#475569"/>
+<text x="655" y="35" font-size="18" font-weight="bold" fill="#111827" text-anchor="middle">আসল text</text>
+<rect x="580" y="55" width="150" height="150" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="655" y="165" font-size="96" fill="#1e40af" text-anchor="middle">T</text>
+<text x="655" y="238" font-size="17" fill="#475569" text-anchor="middle">edit ও search করা যায়</text>
+</svg>

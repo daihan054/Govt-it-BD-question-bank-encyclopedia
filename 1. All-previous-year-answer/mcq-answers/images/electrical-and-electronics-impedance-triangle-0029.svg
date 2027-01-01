@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="420" viewBox="0 0 560 420" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="18">
+<rect width="560" height="420" fill="#fff"/>
+<path d="M120 350H270V50Z" fill="#eff6ff"/>
+<path d="M250 350V330H270" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M120 350H270" stroke="#2563eb" stroke-width="5"/><path d="M270 350V50" stroke="#ea580c" stroke-width="5"/><path d="M120 350L270 50" stroke="#16a34a" stroke-width="5"/>
+<path d="M170 350A50 50 0 0 0 142 305" fill="none" stroke="#b91c1c" stroke-width="3"/>
+<text x="195" y="382" text-anchor="middle" fill="#1d4ed8" font-weight="bold">R = 100 Ω</text>
+<text x="290" y="205" fill="#c2410c" font-weight="bold">XL − XC = 300 − 100 = 200 Ω</text>
+<text x="180" y="180" text-anchor="end" fill="#15803d" font-weight="bold">Z ≈ 223.6 Ω</text>
+<text x="176" y="316" fill="#b91c1c" font-weight="bold">63.4°</text>
+</svg>

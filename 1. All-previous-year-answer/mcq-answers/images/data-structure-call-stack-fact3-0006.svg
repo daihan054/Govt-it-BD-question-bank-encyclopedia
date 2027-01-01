@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="310" viewBox="0 0 800 310" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="800" height="310" fill="#ffffff"/>
+<text x="90" y="34" font-size="18" fill="#1d4ed8" text-anchor="middle" font-weight="bold">push</text>
+<path d="M25 60L25 232L155 232L155 60" fill="none" stroke="#1c2434" stroke-width="3"/>
+<rect x="33" y="178" width="114" height="46" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="90.0" y="208.0" font-size="20" fill="#1c2434" text-anchor="middle">fact(3)</text>
+<text x="90" y="262" font-size="18" fill="#475569" text-anchor="middle" font-weight="bold">1</text>
+<text x="245" y="34" font-size="18" fill="#1d4ed8" text-anchor="middle" font-weight="bold">push</text>
+<path d="M180 60L180 232L310 232L310 60" fill="none" stroke="#1c2434" stroke-width="3"/>
+<rect x="188" y="178" width="114" height="46" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+<text x="245.0" y="208.0" font-size="20" fill="#1c2434" text-anchor="middle">fact(3)</text>
+<rect x="188" y="124" width="114" height="46" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="245.0" y="154.0" font-size="20" fill="#1c2434" text-anchor="middle">fact(2)</text>
+<text x="245" y="262" font-size="18" fill="#475569" text-anchor="middle" font-weight="bold">2</text>
+<text x="400" y="34" font-size="18" fill="#1d4ed8" text-anchor="middle" font-weight="bold">push</text>
+<path d="M335 60L335 232L465 232L465 60" fill="none" stroke="#1c2434" stroke-width="3"/>
+<rect x="343" y="178" width="114" height="46" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+<text x="400.0" y="208.0" font-size="20" fill="#1c2434" text-anchor="middle">fact(3)</text>
+<rect x="343" y="124" width="114" height="46" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+<text x="400.0" y="154.0" font-size="20" fill="#1c2434" text-anchor="middle">fact(2)</text>
+<rect x="343" y="70" width="114" height="46" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="400.0" y="100.0" font-size="20" fill="#1c2434" text-anchor="middle">fact(1)</text>
+<text x="400" y="262" font-size="18" fill="#475569" text-anchor="middle" font-weight="bold">3</text>
+<text x="555" y="34" font-size="18" fill="#c2410c" text-anchor="middle" font-weight="bold">pop fact(1)</text>
+<path d="M490 60L490 232L620 232L620 60" fill="none" stroke="#1c2434" stroke-width="3"/>
+<rect x="498" y="178" width="114" height="46" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+<text x="555.0" y="208.0" font-size="20" fill="#1c2434" text-anchor="middle">fact(3)</text>
+<rect x="498" y="124" width="114" height="46" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="555.0" y="154.0" font-size="20" fill="#1c2434" text-anchor="middle">fact(2)</text>
+<text x="555" y="262" font-size="18" fill="#475569" text-anchor="middle" font-weight="bold">4</text>
+<text x="710" y="34" font-size="18" fill="#c2410c" text-anchor="middle" font-weight="bold">pop fact(2)</text>
+<path d="M645 60L645 232L775 232L775 60" fill="none" stroke="#1c2434" stroke-width="3"/>
+<rect x="653" y="178" width="114" height="46" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="710.0" y="208.0" font-size="20" fill="#1c2434" text-anchor="middle">fact(3)</text>
+<text x="710" y="262" font-size="18" fill="#475569" text-anchor="middle" font-weight="bold">5</text>
+<text x="400" y="296" font-size="18" fill="#1c2434" text-anchor="middle">সবুজ = top-এর frame, এটিই এখন চলছে</text>
+</svg>

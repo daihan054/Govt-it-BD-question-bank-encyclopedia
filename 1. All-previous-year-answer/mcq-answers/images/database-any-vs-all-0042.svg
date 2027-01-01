@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="270" viewBox="0 0 820 270" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="820" height="270" fill="#fff"/>
+<text x="20" y="30" font-size="17" fill="#0f172a" text-anchor="start" font-weight="bold">HR-এর salary: 30, 40, 50 (হাজার)</text>
+<rect x="190" y="48" width="598" height="38" rx="0" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/>
+<text x="489.0" y="73" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">salary &gt; ANY: 30-এর বেশি হলেই চলে</text>
+<rect x="450" y="108" width="338" height="38" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="619.0" y="133" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">salary &gt; ALL: 50-এর বেশি লাগবে</text>
+<line x1="40" y1="190" x2="788" y2="190" stroke="#475569" stroke-width="2"/>
+<line x1="190" y1="86" x2="190" y2="200" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 4"/>
+<circle cx="190" cy="190" r="8" fill="#f59e0b" stroke="#0f172a"/>
+<text x="190" y="224" font-size="18" fill="#0f172a" text-anchor="middle" font-weight="bold">30</text>
+<line x1="320" y1="180" x2="320" y2="200" stroke="#64748b" stroke-width="1.5"/>
+<circle cx="320" cy="190" r="8" fill="#f59e0b" stroke="#0f172a"/>
+<text x="320" y="224" font-size="18" fill="#0f172a" text-anchor="middle" font-weight="bold">40</text>
+<line x1="450" y1="146" x2="450" y2="200" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 4"/>
+<circle cx="450" cy="190" r="8" fill="#f59e0b" stroke="#0f172a"/>
+<text x="450" y="224" font-size="18" fill="#0f172a" text-anchor="middle" font-weight="bold">50</text>
+<text x="190" y="250" font-size="16" fill="#475569" text-anchor="middle">সবচেয়ে ছোট</text>
+<text x="450" y="250" font-size="16" fill="#475569" text-anchor="middle">সবচেয়ে বড়</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="330" viewBox="0 0 840 330" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="840" height="330" fill="#ffffff"/><rect x="10" y="45" width="370" height="270" rx="10" fill="none" stroke="#ea580c" stroke-width="2.5" stroke-dasharray="8 5"/>
+<text x="195" y="32" font-size="19" fill="#ea580c" text-anchor="middle" font-weight="bold">Network A</text>
+<rect x="570" y="45" width="260" height="270" rx="10" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-dasharray="8 5"/>
+<text x="700" y="32" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">Network B</text>
+<rect x="30" y="70" width="110" height="55" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/><text x="85.0" y="103.8" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">PC 1</text>
+<rect x="30" y="235" width="110" height="55" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/><text x="85.0" y="268.8" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">PC 2</text>
+<rect x="250" y="150" width="110" height="60" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/><text x="305.0" y="186.3" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Switch</text>
+<rect x="420" y="150" width="110" height="60" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="4"/><text x="475.0" y="186.3" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Router</text>
+<rect x="660" y="150" width="130" height="60" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/><text x="725.0" y="174.4" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">Network B-র</text><text x="725.0" y="197.4" font-size="16" fill="#111827" text-anchor="middle">PC গুলো</text>
+<line x1="140" y1="100" x2="243.0" y2="156.2" stroke="#ea580c" stroke-width="2.5"/><polygon points="250.0,160.0 243.6,151.1 239.0,159.5" fill="#ea580c"/>
+<line x1="250" y1="200" x2="149.0" y2="254.2" stroke="#ea580c" stroke-width="2.5"/><polygon points="142.0,258.0 153.0,257.5 148.5,249.1" fill="#ea580c"/>
+<line x1="360" y1="180" x2="410.0" y2="180.0" stroke="#ea580c" stroke-width="2.5"/><polygon points="418.0,180.0 408.1,175.2 408.1,184.8" fill="#ea580c"/>
+<text x="225" y="92" font-size="17" fill="#ea580c" text-anchor="middle" font-weight="bold">broadcast</text>
+<line x1="530" y1="180" x2="658" y2="180" stroke="#64748b" stroke-width="2.5"/>
+<text x="550" y="190" font-size="30" fill="#dc2626" text-anchor="middle" font-weight="bold">✕</text>
+<text x="475" y="245" font-size="17" fill="#dc2626" text-anchor="middle" font-weight="bold">এখানেই</text>
+<text x="475" y="268" font-size="17" fill="#dc2626" text-anchor="middle" font-weight="bold">broadcast থামে</text></svg>

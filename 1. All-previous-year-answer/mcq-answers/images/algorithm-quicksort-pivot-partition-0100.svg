@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="800" height="340" fill="#ffffff"/>
+<rect x="120" y="40" width="76" height="48" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="158.0" y="71.7" font-size="22" fill="#1c2434" text-anchor="middle">7</text>
+<rect x="202" y="40" width="76" height="48" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="240.0" y="71.7" font-size="22" fill="#1c2434" text-anchor="middle">2</text>
+<rect x="284" y="40" width="76" height="48" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="322.0" y="71.7" font-size="22" fill="#1c2434" text-anchor="middle">9</text>
+<rect x="366" y="40" width="76" height="48" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="404.0" y="71.7" font-size="22" fill="#1c2434" text-anchor="middle">4</text>
+<rect x="448" y="40" width="76" height="48" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="486.0" y="71.7" font-size="22" fill="#1c2434" text-anchor="middle">8</text>
+<rect x="530" y="40" width="76" height="48" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="568.0" y="71.7" font-size="22" fill="#1c2434" text-anchor="middle">1</text>
+<rect x="612" y="40" width="76" height="48" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="650.0" y="71.7" font-size="22" fill="#1c2434" text-anchor="middle" font-weight="bold">5</text>
+<text x="20" y="70" font-size="18" fill="#1c2434" text-anchor="start">শুরু</text>
+<line x1="400.0" y1="95.0" x2="400.0" y2="142.0" stroke="#64748b" stroke-width="2.5"/>
+<polygon points="400.0,142.0 405.2,131.2 394.8,131.2" fill="#64748b"/>
+<text x="415" y="127" font-size="18" fill="#b45309" text-anchor="start" font-weight="bold">pivot 5 দিয়ে partition</text>
+<rect x="120" y="150" width="76" height="48" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="158.0" y="181.7" font-size="22" fill="#1c2434" text-anchor="middle">2</text>
+<rect x="202" y="150" width="76" height="48" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="240.0" y="181.7" font-size="22" fill="#1c2434" text-anchor="middle">4</text>
+<rect x="284" y="150" width="76" height="48" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="322.0" y="181.7" font-size="22" fill="#1c2434" text-anchor="middle">1</text>
+<rect x="366" y="150" width="76" height="48" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="404.0" y="181.7" font-size="22" fill="#1c2434" text-anchor="middle" font-weight="bold">5</text>
+<rect x="448" y="150" width="76" height="48" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="486.0" y="181.7" font-size="22" fill="#1c2434" text-anchor="middle">8</text>
+<rect x="530" y="150" width="76" height="48" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="568.0" y="181.7" font-size="22" fill="#1c2434" text-anchor="middle">7</text>
+<rect x="612" y="150" width="76" height="48" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="650.0" y="181.7" font-size="22" fill="#1c2434" text-anchor="middle">9</text>
+<text x="240" y="226" font-size="18" fill="#1d4ed8" text-anchor="middle">5-এর ছোট</text>
+<text x="572" y="226" font-size="18" fill="#b91c1c" text-anchor="middle">5-এর বড়</text>
+<text x="20" y="180" font-size="18" fill="#1c2434" text-anchor="start">ভাগ</text>
+<rect x="120" y="270" width="76" height="48" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="158.0" y="301.7" font-size="22" fill="#1c2434" text-anchor="middle">1</text>
+<rect x="202" y="270" width="76" height="48" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="240.0" y="301.7" font-size="22" fill="#1c2434" text-anchor="middle">2</text>
+<rect x="284" y="270" width="76" height="48" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="322.0" y="301.7" font-size="22" fill="#1c2434" text-anchor="middle">4</text>
+<rect x="366" y="270" width="76" height="48" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="404.0" y="301.7" font-size="22" fill="#1c2434" text-anchor="middle">5</text>
+<rect x="448" y="270" width="76" height="48" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="486.0" y="301.7" font-size="22" fill="#1c2434" text-anchor="middle">7</text>
+<rect x="530" y="270" width="76" height="48" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="568.0" y="301.7" font-size="22" fill="#1c2434" text-anchor="middle">8</text>
+<rect x="612" y="270" width="76" height="48" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="650.0" y="301.7" font-size="22" fill="#1c2434" text-anchor="middle">9</text>
+<text x="20" y="300" font-size="18" fill="#1c2434" text-anchor="start">শেষ</text>
+<line x1="240.0" y1="236.0" x2="240.0" y2="265.0" stroke="#64748b" stroke-width="2.5"/>
+<polygon points="240.0,265.0 245.2,254.2 234.8,254.2" fill="#64748b"/>
+<line x1="572.0" y1="236.0" x2="572.0" y2="265.0" stroke="#64748b" stroke-width="2.5"/>
+<polygon points="572.0,265.0 577.2,254.2 566.8,254.2" fill="#64748b"/>
+<text x="404" y="256" font-size="17" fill="#1c2434" text-anchor="middle">দুই পাশ আলাদা sort</text>
+</svg>

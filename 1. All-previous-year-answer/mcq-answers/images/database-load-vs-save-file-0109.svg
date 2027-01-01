@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="220" viewBox="0 0 720 220" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="720" height="220" fill="#fff"/>
+<rect x="30" y="55" width="210" height="110" rx="8" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="135.0" y="104.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">Permanent store</text>
+<text x="135.0" y="128.0" font-size="16" fill="#0f172a" text-anchor="middle">hard disk</text>
+<rect x="480" y="55" width="210" height="110" rx="8" fill="#bbf7d0" stroke="#15803d" stroke-width="2.5"/>
+<text x="585.0" y="104.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">Main store</text>
+<text x="585.0" y="128.0" font-size="16" fill="#0f172a" text-anchor="middle">RAM</text>
+<line x1="245.0" y1="90.0" x2="466.0" y2="90.0" stroke="#15803d" stroke-width="2.2"/>
+<path d="M475.0 90.0 L464.2 84.8 L464.2 95.2 z" fill="#15803d"/>
+<line x1="475.0" y1="135.0" x2="254.0" y2="135.0" stroke="#475569" stroke-width="2.2"/>
+<path d="M245.0 135.0 L255.8 140.2 L255.8 129.8 z" fill="#475569"/>
+<text x="360" y="76" font-size="17" fill="#15803d" text-anchor="middle" font-weight="bold">LOAD (কপি)</text>
+<text x="360" y="164" font-size="17" fill="#475569" text-anchor="middle" font-weight="bold">SAVE</text>
+<text x="135" y="194" font-size="16" fill="#475569" text-anchor="middle">বিদ্যুৎ গেলেও থাকে</text>
+<text x="585" y="194" font-size="16" fill="#475569" text-anchor="middle">CPU এখানেই কাজ করে</text>
+</svg>

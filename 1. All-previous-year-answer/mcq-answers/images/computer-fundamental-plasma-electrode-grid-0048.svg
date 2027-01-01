@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="330" viewBox="0 0 780 330" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="780" height="330" fill="#ffffff"/>
+<text x="220" y="30" font-size="18" font-weight="bold" fill="#2563eb" text-anchor="middle">খাড়া electrode</text>
+<g stroke="#93c5fd" stroke-width="6"><path d="M120 50v230M320 50v230"/></g><path d="M220 50v230" stroke="#2563eb" stroke-width="9"/>
+<g stroke="#fdba74" stroke-width="6"><path d="M60 90h320M60 240h320"/></g><path d="M60 165h320" stroke="#ea580c" stroke-width="9"/>
+<text x="220" y="312" font-size="18" font-weight="bold" fill="#ea580c" text-anchor="middle">আড়াআড়ি electrode</text>
+<circle cx="220" cy="165" r="24" fill="#86efac" stroke="#16a34a" stroke-width="4"/>
+<line x1="246" y1="158" x2="425" y2="112" stroke="#16a34a" stroke-width="2.5"/>
+<rect x="430" y="60" width="330" height="215" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+<text x="595" y="92" font-size="18" font-weight="bold" fill="#166534" text-anchor="middle">এই cell-এ কী হয়</text>
+<g font-size="17" fill="#111827"><text x="450" y="128">1  দুই electrode-এ voltage</text><text x="450" y="163">2  gas হয় plasma</text><text x="450" y="198">3  UV আলো বের হয়</text><text x="450" y="233">4  phosphor জ্বলে, রঙ দেখা যায়</text></g>
+</svg>

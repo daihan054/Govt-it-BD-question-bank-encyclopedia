@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="720" height="330" fill="#ffffff"/>
+<path d="M360 10L360.0 34.0" stroke="#1c2434" fill="none" stroke-width="3"/>
+<path d="M360 48L353.0 34.0L367.0 34.0Z" stroke="#1c2434" fill="#1c2434" stroke-width="1"/>
+<path d="M360 50L490 125L360 200L230 125Z" stroke="#15803d" fill="#bbf7d0" stroke-width="3"/>
+<text x="360" y="133" font-size="24" fill="#1c2434" text-anchor="middle" font-weight="bold">x > 0 ?</text>
+<path d="M230 125H130V205" stroke="#1c2434" fill="none" stroke-width="3"/>
+<path d="M130 205L130.0 232.0" stroke="#1c2434" fill="none" stroke-width="3"/>
+<path d="M130 246L123.0 232.0L137.0 232.0Z" stroke="#1c2434" fill="#1c2434" stroke-width="1"/>
+<text x="180" y="112" font-size="20" fill="#15803d" text-anchor="middle" font-weight="bold">Yes</text>
+<path d="M490 125H590V205" stroke="#1c2434" fill="none" stroke-width="3"/>
+<path d="M590 205L590.0 232.0" stroke="#1c2434" fill="none" stroke-width="3"/>
+<path d="M590 246L583.0 232.0L597.0 232.0Z" stroke="#1c2434" fill="#1c2434" stroke-width="1"/>
+<text x="540" y="112" font-size="20" fill="#b91c1c" text-anchor="middle" font-weight="bold">No</text>
+<rect x="30" y="248" width="200" height="56" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="130" y="283" font-size="19" fill="#1c2434" text-anchor="middle">positive ছাপাও</text>
+<rect x="480" y="248" width="220" height="56" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="590" y="283" font-size="19" fill="#1c2434" text-anchor="middle">not positive ছাপাও</text>
+</svg>

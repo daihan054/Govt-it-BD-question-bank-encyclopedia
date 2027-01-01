@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="325" viewBox="0 0 880 325">
+<rect width="880" height="325" fill="#ffffff"/>
+<rect x="80" y="60" width="240" height="120" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<rect x="80" y="180" width="120" height="120" fill="#bfdbfe" stroke="#334155" stroke-width="2"/>
+<rect x="200" y="180" width="120" height="120" fill="#ffffff" stroke="#64748b" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="200" y="44" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="bold">a = 12</text>
+<text x="68" y="127" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="18" fill="#0f172a" text-anchor="end">a − b</text>
+<text x="68" y="247" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="18" fill="#0f172a" text-anchor="end">b</text>
+<text x="260" y="240" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="20" fill="#475569" text-anchor="middle">b² = 36</text>
+<text x="260" y="266" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="16" fill="#475569" text-anchor="middle">কেটে নেওয়া</text>
+<text x="200" y="127" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="20" fill="#0f172a" text-anchor="middle">12 × 6 = 72</text>
+<text x="140" y="247" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="18" fill="#0f172a" text-anchor="middle">6 × 6 = 36</text>
+<text x="360" y="190" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="36" fill="#0f172a" text-anchor="middle">→</text>
+<rect x="400" y="120" width="240" height="120" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<rect x="640" y="120" width="120" height="120" fill="#bfdbfe" stroke="#334155" stroke-width="2"/>
+<text x="520" y="187" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="20" fill="#0f172a" text-anchor="middle">72</text>
+<text x="700" y="187" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="20" fill="#0f172a" text-anchor="middle">36</text>
+<text x="520" y="106" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="bold">a = 12</text>
+<text x="700" y="106" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="bold">b = 6</text>
+<text x="580" y="272" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="bold">লম্বায় a + b = 18</text>
+<text x="770" y="187" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="18" fill="#0f172a" text-anchor="start">a − b = 6</text>
+<text x="580" y="302" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="20" fill="#0f172a" text-anchor="middle">72 + 36 = 108</text>
+</svg>

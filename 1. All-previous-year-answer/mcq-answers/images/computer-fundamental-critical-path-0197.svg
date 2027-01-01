@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="720" height="330" fill="#ffffff"/>
+<g stroke="#b91c1c" stroke-width="5" fill="#b91c1c">
+<line x1="175" y1="140" x2="274" y2="90"/><path d="M268 82 L290 82 L277 100 Z"/>
+<line x1="430" y1="82" x2="531" y2="130"/><path d="M534 120 L545 138 L524 138 Z"/>
+</g>
+<g stroke="#64748b" stroke-width="3" fill="#64748b">
+<line x1="175" y1="180" x2="274" y2="230"/><path d="M277 221 L290 238 L268 237 Z"/>
+<line x1="430" y1="238" x2="531" y2="190"/><path d="M524 183 L545 182 L533 199 Z"/>
+</g>
+<g stroke="#b91c1c" stroke-width="3" fill="#fee2e2">
+<rect x="35" y="120" width="140" height="80" rx="12"/>
+<rect x="290" y="40" width="140" height="80" rx="12"/>
+<rect x="545" y="120" width="140" height="80" rx="12"/>
+</g>
+<rect x="290" y="200" width="140" height="80" rx="12" fill="#f1f5f9" stroke="#64748b" stroke-width="3"/>
+<g font-size="21" font-weight="bold" text-anchor="middle" fill="#1c2434">
+<text x="105" y="167">A: 3 দিন</text>
+<text x="360" y="87">B: 4 দিন</text>
+<text x="360" y="247">C: 1 দিন</text>
+<text x="615" y="167">D: 2 দিন</text>
+</g>
+<text x="360" y="26" font-size="20" font-weight="bold" text-anchor="middle" fill="#b91c1c">3 + 4 + 2 = 9 দিন (critical path)</text>
+<text x="360" y="314" font-size="20" text-anchor="middle" fill="#475569">3 + 1 + 2 = 6 দিন</text>
+</svg>

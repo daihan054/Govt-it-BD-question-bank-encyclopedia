@@ -32,26 +32,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Account lockout policy.** An account lockout policy locks a user account for some time after a set number of wrong password attempts, so an attacker cannot keep guessing.
+   **সঠিক উত্তর: (C) Account lockout policy।** কয়েকবার ভুল password দিলেই account কিছু সময়ের জন্য lock হয়ে যায়, তাই আর অনুমান করে যাওয়া যায় না।
 
-   **Why it is right:** Password guessing (a *brute-force* or *dictionary* attack) works only if the attacker can try thousands of passwords on one account. A lockout policy has three settings: the **threshold** (how many failed tries are allowed, e.g. 5), the **lockout duration** (how long the account stays locked) and the **reset counter** time. After the threshold is reached, more guesses are useless. Set it carefully: a very low threshold lets an attacker lock out real users on purpose, which is a small denial-of-service.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the others are wrong:**
-   - A) Disabling logging removes the record of failed logins, so attacks go unnoticed.
-   - B) Shared accounts make passwords spread widely and hide who did what.
-   - D) MFA (multi-factor authentication) is a defence; disabling it makes guessing easier.
+   প্রশ্নের "repeated password guessing" মানে একই account-এ একটার পর একটা password দিয়ে চেষ্টা করা। মানুষ হাতে করলে দিনে কয়েকশ বার পারে, কিন্তু attacker program দিয়ে হাজার হাজার এমনকি লাখ লাখ বার চেষ্টা করে। সব সম্ভাব্য password একে একে চেষ্টা করার নাম **brute force attack**।
 
-   **Remember for the exam:**
+   **Account lockout policy** হলো "এতবার ভুল করলে account বন্ধ" এমন একটি নিয়ম। ATM-এ কয়েকবার ভুল PIN দিলে card আটকে যাওয়ার মতোই। Windows-এ এর তিনটি setting আছে:
 
-   | Attack | What it does | Best defence |
-   |---|---|---|
-   | Brute force | Tries every possible combination on one account | Lockout, long passwords |
-   | Dictionary attack | Tries words from a ready list on one account | Lockout, no common words |
-   | Password spraying | Tries one common password on many accounts | MFA, banned-password lists |
-   | Credential stuffing | Reuses leaked username/password pairs | MFA, unique passwords |
+   | Setting | মানে |
+   |---|---|
+   | Account lockout threshold | কতবার ভুল হলে lock হবে |
+   | Account lockout duration | কত মিনিট lock থাকবে |
+   | Reset account lockout counter after | কত মিনিট পর ভুলের গোনা আবার 0 হবে |
 
-   - CAPTCHA and login rate-limiting (delays between tries) also slow down guessing.
-   - MFA = something you know + something you have + something you are.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: ধরুন threshold = 10। Attacker একটি account-এ দশবার ভুল password দিল।
+   - ধাপ ২: Account lock হয়ে গেল। এখন ঠিক password দিলেও ঢোকা যাবে না।
+   - ধাপ ৩: লাখ লাখ চেষ্টার বদলে সে পেল মাত্র দশটি। তাই brute force আর প্রায় কোনো কাজে আসে না।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Logging মানে কে কখন ঢুকতে চেষ্টা করল তার রেকর্ড রাখা। এটি বন্ধ করলে attack চোখেই পড়বে না।
+   - (B) Shared account মানে অনেকে মিলে একটি account চালানো। এতে password বেশি মানুষের হাতে যায়, আর কে কী করল বোঝা যায় না।
+   - (D) MFA মানে password-এর সঙ্গে আরও একটি প্রমাণ চাওয়া, যেমন phone-এর code। এটি নিজেই একটি সুরক্ষা, বন্ধ করলে ক্ষতি।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Threshold 0 দিলে account কখনো lock হয় না।
+   - Lockout-এর একটি খারাপ দিক: attacker ইচ্ছা করে ভুল password দিয়ে সবার account lock করে দিতে পারে। সেটি একধরনের **DoS**।
+   - চুরি করা hash file-এ বসে অনুমান করাকে **offline attack** বলে। Lockout policy সেটি ঠেকাতে পারে না।
+   - **Password spraying** (অনেক account-এ একটি করে password) lockout এড়িয়ে যায়। এর ভালো প্রতিকার MFA।
+   - CAPTCHA আর rate limiting-ও (চেষ্টার গতি কমানো) password guessing কমায়।
 
    </blockquote>
    </details>
@@ -68,32 +81,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Aircrack-ng.** Aircrack-ng is a suite of tools made for testing (and cracking) the security of Wi-Fi networks.
+   **সঠিক উত্তর: (c) Aircrack-ng।** Wi-Fi network-এর নিরাপত্তা পরীক্ষা করা আর তার password (key) বের করার জন্যই এই tool বানানো।
 
-   **Why it is right:** Aircrack-ng works with a wireless card in *monitor mode*, a mode in which the card captures every nearby Wi-Fi frame, not only the ones meant for it. Its main parts are:
-   - **airodump-ng** – captures packets and lists nearby networks.
-   - **aireplay-ng** – injects packets, for example *deauthentication* frames that force a client to reconnect so its handshake can be captured.
-   - **aircrack-ng** – recovers WEP keys by statistics and WPA/WPA2-PSK passphrases by dictionary attack.
+   **আগে বেসিকটা বুঝি**
 
-   It comes pre-installed in Kali Linux and is the standard answer for "Wi-Fi hacking tool".
+   Wi-Fi-তে data বাতাসে radio signal হিসেবে ছড়ায়, তাই কাছাকাছি যে কেউ সেটি ধরতে পারে। এজন্য data-কে একটি key দিয়ে encrypt করা (এলোমেলো করে দেওয়া) হয়। এই সুরক্ষার নিয়মগুলোর নাম **WEP** (পুরোনো ও দুর্বল), **WPA** ও **WPA2**।
 
-   **Why the others are wrong:**
-   - (a) Wireshark is a general packet analyser; it reads traffic but does not crack Wi-Fi keys.
-   - (b) Nessus is a vulnerability scanner for hosts and services.
-   - (d) Snort is an intrusion detection/prevention system (IDS/IPS).
+   Aircrack-ng আসলে একটি নয়, কয়েকটি ছোট program-এর সেট। এগুলো এই ক্রমে কাজ করে:
 
-   **Remember for the exam:**
-
-   | Tool | Main use |
+   | Program | কাজ |
    |---|---|
-   | Aircrack-ng | Wi-Fi key cracking and auditing |
-   | Wireshark | Packet capture and analysis |
-   | Nmap | Port and network scanning |
-   | Nessus / OpenVAS | Vulnerability scanning |
-   | Snort / Suricata | IDS / IPS |
-   | Metasploit | Exploitation framework |
-   | John the Ripper / Hashcat | Password hash cracking |
-   | Burp Suite | Web application testing |
+   | `airmon-ng` | Wi-Fi card-কে **monitor mode**-এ নেয়, মানে card আশপাশের সব Wi-Fi frame শুনতে পায় |
+   | `airodump-ng` | সেই frame ধরে file-এ জমা করে |
+   | `aireplay-ng` | নিজে frame পাঠায়, যাতে আরও traffic তৈরি হয় |
+   | `aircrack-ng` | জমা করা data থেকে key বের করার চেষ্টা করে |
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে চাওয়া হয়েছে **Wi-Fi** hacking-এর tool, সাধারণ network-এর নয়।
+   - ধাপ ২: WEP হলে যথেষ্ট packet জমলেই key বের করা যায়। WPA/WPA2 হলে connection-এর শুরুর **4-way handshake** ধরে একটি wordlist থেকে password মিলিয়ে দেখতে হয়।
+   - ধাপ ৩: চারটি অপশনের মধ্যে এই key বের করার কাজ শুধু Aircrack-ng করে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Wireshark packet ধরে খুঁটিয়ে দেখায়। Wi-Fi-র packet-ও দেখাতে পারে, কিন্তু key ভাঙার tool নয়।
+   - (b) Nessus একটি vulnerability scanner: computer বা server-এ পরিচিত দুর্বলতা আছে কি না খোঁজে।
+   - (d) Snort হলো IDS/IPS: network-এ আক্রমণ হচ্ছে কি না ধরে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Tool | এক কথায় |
+   |---|---|
+   | Aircrack-ng | Wi-Fi key |
+   | Wireshark | packet দেখা |
+   | Nmap | port ও host খোঁজা |
+   | Nessus, OpenVAS | দুর্বলতা খোঁজা |
+   | Snort, Suricata | IDS/IPS |
+   | Metasploit | দুর্বলতা কাজে লাগানো (exploit) |
+   | John the Ripper, Hashcat | password hash ভাঙা |
+
+   - অন্যের Wi-Fi-তে অনুমতি ছাড়া এই tool চালানো অপরাধ। বৈধ কাজ হলো নিজের network পরীক্ষা করা।
 
    </blockquote>
    </details>
@@ -110,26 +137,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Pharming.** Pharming silently sends a user to a fake website even when the user types the correct web address.
+   **সঠিক উত্তর: (b) Pharming।** আপনি ঠিক ঠিকানা লিখলেও pharming আপনাকে চুপচাপ একটি নকল website-এ নিয়ে যায়।
 
-   **Why it is right:** Pharming attacks the address lookup itself. It is done in two main ways:
-   - **DNS cache poisoning (DNS spoofing):** the attacker puts a false entry into a DNS server's cache, so the real domain name now points to the attacker's IP address. One poisoned server can mislead many users at once.
-   - **Hosts-file change:** malware edits the victim's local *hosts* file so the name maps to the fake site.
+   **আগে বেসিকটা বুঝি**
 
-   The fake site looks like the real one and collects passwords or card numbers. Because no click on a bad link is needed, pharming is sometimes called "phishing without a lure".
+   Browser-এ `mybank.com` লিখলে computer আগে জানতে চায়, এই নামের **IP address** কত। IP address হলো network-এ computer-এর আসল সংখ্যার ঠিকানা। নাম থেকে IP বের করে দেয় **DNS**, অনেকটা phone book-এর মতো।
 
-   ![DNS spoofing: the attacker injects a fake DNS entry so the client's request for the real website is resolved to a fake website](images/computer-network-security-dns-spoofing.png)
-   *Figure: DNS spoofing, the usual method behind pharming. Source: GeeksforGeeks.*
+   কেউ যদি phone book-এর নম্বরটাই বদলে দেয়, আপনি ঠিক নাম খুঁজেও ভুল লোককে call করবেন। Pharming ঠিক এই কাজ করে। উপায় দুটি:
 
-   **Why the others are wrong:**
-   - (a) Phishing tricks the user with a fake email or message; the user must click the link. It does not change DNS.
-   - (c) Man-in-the-Middle secretly sits between two parties to read or alter their traffic.
-   - (d) SQL Injection attacks a database through input fields.
+   - **DNS cache poisoning:** DNS server উত্তরগুলো কিছুক্ষণ জমিয়ে রাখে (cache)। Attacker সেখানে ভুল IP ঢুকিয়ে দেয়। ওই server যারা ব্যবহার করে, সবাই একসঙ্গে বিপদে পড়ে।
+   - **Hosts file বদলানো:** hosts file হলো আপনার নিজের computer-এর ছোট একটি নাম-ও-IP তালিকা। Malware (ক্ষতিকর software) এটি বদলে দেয়।
 
-   **Remember for the exam:**
-   - Phishing = fake email; spear phishing = targeted person; whaling = top executive; vishing = voice call; smishing = SMS.
-   - Pharming = fake site through DNS/hosts poisoning.
-   - Defence against DNS poisoning: **DNSSEC** (digitally signed DNS records) and HTTPS certificate checks.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ![User mybank.com লিখেছে, poisoned DNS server নকল IP 10.9.9.9 দিয়েছে, তাই browser নকল bank site-এ গেছে](images/computer-network-security-pharming-path-0003.svg)
+   *লাল তীরগুলো দেখুন: DNS ভুল IP দিচ্ছে, তাই browser নকল site-এ যাচ্ছে।*
+
+   - ধাপ ১: User ঠিক নামই লিখেছে।
+   - ধাপ ২: DNS আসল 10.1.1.1-এর বদলে নকল 10.9.9.9 দিয়েছে।
+   - ধাপ ৩: Browser নিজে থেকেই নকল site-এ গেছে। প্রশ্নের "**redirects** users to a fake website" কথাটি এটাই, তাই উত্তর Pharming।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Phishing-ও নকল site-এ নিতে পারে, কিন্তু সেখানে টোপ হলো email বা message, আর user-কে নিজে link-এ click করতে হয়। Pharming-এ টোপ লাগে না। এই দুটিই সবচেয়ে বেশি গুলিয়ে যায়।
+   - (c) Man-in-the-Middle দুই পক্ষের মাঝখানে লুকিয়ে বসে তাদের কথাবার্তা পড়ে বা বদলায়।
+   - (d) SQL Injection website-এর input box দিয়ে database-এ আক্রমণ করে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Pharming-কে বলা হয় "phishing without a lure", মানে টোপ ছাড়া phishing।
+   - মূল সূত্র: email / link = **phishing**, DNS / hosts file = **pharming**।
+   - DNS poisoning-এর প্রতিরোধ **DNSSEC**: DNS-এর উত্তরে digital signature থাকে, তাই নকল উত্তর ধরা পড়ে।
+   - Hosts file রক্ষা করতে লাগে anti-malware।
 
    </blockquote>
    </details>
@@ -146,25 +185,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Password spraying.** Password spraying tries a few very common passwords (like `Welcome123`) against many different user accounts.
+   **সঠিক উত্তর: (b) Password spraying।** একটি বহুল ব্যবহৃত password অনেকগুলো account-এ চেষ্টা করাই password spraying।
 
-   **Why it is right:** Most systems lock an account after a few wrong tries on that same account. Password spraying avoids this. The attacker picks one popular password and tries it once on hundreds of accounts, then waits and tries the next password. Each account sees only one or two failures, so the lockout never triggers. In a big organisation, at least a few users usually have a weak password, so the attack often succeeds.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the others are wrong:**
-   - (a) SQL injection puts SQL code into an input field to attack a database.
-   - (c) XSS (Cross-Site Scripting) injects malicious JavaScript into a web page that other users open.
-   - (d) A replay attack captures valid data (such as a login token) and sends it again later.
+   বেশির ভাগ system-এ একটি নিয়ম থাকে: একই account-এ কয়েকবার ভুল password দিলে account lock হয়ে যায়। একে বলে **account lockout**। তাই একজনের account-এ হাজারটা password চেষ্টা করা যায় না।
 
-   **Remember for the exam:**
+   Attacker তখন উল্টো পথ নেয়। একজনের উপর অনেক password নয়, **অনেকের উপর একটি password**। "Spray" মানে ছিটানো: একই password সবার account-এ ছিটিয়ে দেওয়া।
 
-   | Attack | Passwords | Accounts | Beats lockout? |
-   |---|---|---|---|
-   | Brute force | All combinations | One | No |
-   | Dictionary | Word list | One | No |
-   | Password spraying | Few common ones | Many | Yes |
-   | Credential stuffing | Leaked real pairs | Many | Often |
+   ![বামে brute force: rahim-এর account-এ তিনটি password; ডানে password spraying: চারটি account-এ একটি password 123456](images/computer-network-security-spraying-vs-brute-0004.svg)
+   *বামে লাল ঘরগুলো এক row-তে, ডানে এক column-এ। পার্থক্যটা এখানেই।*
 
-   - Best defences against spraying: MFA, banning common passwords, and watching for many failed logins across many accounts from one source.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে দুটি ইশারা আছে: "**common passwords**" আর "**many different accounts**"।
+   - ধাপ ২: Attacker `123456` নিয়ে rahim, karim, salma, nila সবার account-এ একবার করে চেষ্টা করে।
+   - ধাপ ৩: প্রত্যেকের ভুলের সংখ্যা মাত্র 1, তাই কোনো account lock হয় না। অনেক user থাকলে কারও না কারও password সহজ হয়, আর সেটিই খুলে যায়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) SQL injection input box-এ SQL code লিখে database-এ আক্রমণ করে।
+   - (c) XSS (Cross-Site Scripting) web page-এ ক্ষতিকর script ঢোকায়, যা অন্য user-এর browser-এ চলে।
+   - (d) Replay attack আগে ধরে রাখা একটি বৈধ message পরে আবার পাঠায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Attack | কোন password | কত account |
+   |---|---|---|
+   | Brute force | সম্ভাব্য সব combination | একটি |
+   | Dictionary | তৈরি তালিকার শব্দ | একটি |
+   | Password spraying | একটি বা অল্প কয়েকটি common password | অনেক |
+   | Credential stuffing | অন্য site থেকে ফাঁস হওয়া username ও password জোড়া | অনেক |
+
+   - Password spraying lockout এড়াতে পারে, এটাই এর মূল সুবিধা।
+   - প্রতিকার: MFA, আর সহজ password নিষিদ্ধ করা।
 
    </blockquote>
    </details>
@@ -181,21 +235,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Evil twin.** An evil twin is a fake Wi-Fi access point that copies the name (SSID) of a real network to trick users into connecting.
+   **সঠিক উত্তর: (b) Evil twin।** আসল Wi-Fi-র নাম নকল করে বানানো ভুয়া access point-কেই evil twin বলে।
 
-   **Why it is right:** An *access point (AP)* is the device that provides a Wi-Fi network. In an evil twin attack, the attacker sets up his own AP with the same SSID as, say, a café's Wi-Fi, often with a stronger signal. Phones and laptops join it automatically. Now all the victim's traffic passes through the attacker, who can read it, show a fake login page (a fake *captive portal*) and steal passwords. It is the wireless form of phishing and leads to a man-in-the-middle position.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the others are wrong:**
-   - (a) MAC filtering is a defence: the AP allows only listed hardware (MAC) addresses.
-   - (c) Port scanning probes a host to find open ports and running services.
-   - (d) Packet fragmentation splits an IP datagram into smaller pieces; attackers may abuse it to slip past filters, but it does not create an AP.
+   - **Access point (AP):** যে device Wi-Fi ছড়ায়, যেমন ক্যাফের দেয়ালে লাগানো Wi-Fi box।
+   - **SSID:** Wi-Fi-র নাম, যা phone-এর তালিকায় দেখা যায়, যেমন `Cafe_WiFi`।
 
-   **Remember for the exam:**
-   - **Rogue AP:** any unauthorised AP plugged into a network (e.g. by an employee).
-   - **Evil twin:** a rogue AP that imitates a real one.
-   - **Deauthentication attack:** forces clients off the real AP so they reconnect to the twin.
-   - **Wardriving:** driving around to find Wi-Fi networks.
-   - Defences: use WPA2/WPA3-Enterprise, a VPN on public Wi-Fi, and HTTPS sites only.
+   Phone আগে যুক্ত হওয়া Wi-Fi-র নাম মনে রাখে, পরে সেই নাম পেলে নিজেই জুড়ে যায়। কিন্তু নাম যে কেউ নকল করতে পারে। "Evil twin" মানে দুষ্ট যমজ: দেখতে একই, কিন্তু খারাপ।
+
+   ![Phone দুর্বল signal-এর আসল AP ছেড়ে একই SSID-এর শক্তিশালী evil twin AP-তে জুড়েছে, attacker সব traffic পড়ছে](images/computer-network-security-evil-twin-ap-0005.svg)
+   *দুই AP-র SSID একই; phone বেশি শক্তিশালী signal-টির সঙ্গে জুড়েছে।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Attacker একই SSID দিয়ে নিজের AP চালু করে, সাধারণত বেশি শক্তিশালী signal-এ।
+   - ধাপ ২: Phone সেটিকে আসল ভেবে জুড়ে যায়।
+   - ধাপ ৩: এখন সব traffic attacker-এর হাত দিয়ে যায়। সে ভুয়া login page দেখিয়ে password-ও নিতে পারে।
+   - প্রশ্নের "creates a **fake wireless access point**" ঠিক এটাই।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) MAC filtering আক্রমণ নয়, একটি সুরক্ষা। AP শুধু তালিকার MAC address-ওয়ালা device-কে ঢুকতে দেয়। MAC address হলো network card-এর hardware ঠিকানা।
+   - (c) Port scanning দেখে একটি computer-এর কোন কোন port (service-এর দরজা) খোলা।
+   - (d) Packet fragmentation মানে বড় packet-কে ছোট টুকরা করা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Rogue AP:** অনুমতি ছাড়া network-এ বসানো যেকোনো AP। **Evil twin:** যে AP আসলটির নাম নকল করে।
+   - **Deauthentication attack:** user-কে আসল AP থেকে জোর করে বিচ্ছিন্ন করা, যাতে সে নকলটিতে জোড়ে।
+   - Evil twin একধরনের **man-in-the-middle** অবস্থা তৈরি করে।
+   - বাঁচার উপায়: public Wi-Fi এড়ানো, VPN ব্যবহার, auto-connect বন্ধ রাখা।
 
    </blockquote>
    </details>
@@ -212,27 +282,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) DOS.** A Denial-of-Service (DoS) attack floods a server or network with so much traffic that real users can no longer use it.
+   **সঠিক উত্তর: (b) DOS।** অতিরিক্ত traffic পাঠিয়ে system-কে এমন ব্যস্ত করে দেওয়া হয় যে আসল user আর সেবা পায় না।
 
-   **Why it is right:** Every system has limited bandwidth, memory and CPU. A DoS attack sends a huge number of packets or requests so these resources run out. The service becomes slow or stops. DoS attacks the **availability** part of the CIA triad (Confidentiality, Integrity, Availability). When the flood comes from many machines at once, usually a *botnet* (a network of infected computers), it is called **DDoS** (Distributed DoS).
+   **আগে বেসিকটা বুঝি**
 
-   **Why the others are wrong:**
-   - (a) Phishing tricks people into giving passwords through fake messages.
-   - (c) Spoofing fakes an identity, such as a source IP address or an email sender.
-   - (d) Sniffing quietly captures and reads network traffic.
+   DoS-এর পুরো নাম **Denial of Service**, মানে সেবা থেকে বঞ্চিত করা। (MS-DOS নামের operating system-এর সঙ্গে এর কোনো সম্পর্ক নেই।)
 
-   **Remember for the exam:**
+   একটি দোকানের কথা ভাবুন। একজন দুষ্ট লোক শত শত ভুয়া ক্রেতা পাঠিয়ে দোকান ভরে ফেলল। কিছু চুরি হলো না, কিন্তু আসল ক্রেতা ঢুকতেই পারল না। Server-এর ক্ষেত্রেও তাই: তার bandwidth, memory আর CPU সীমিত।
 
-   | DoS type | How it works |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নের মূল শব্দ "**floods** a system with traffic", মানে traffic-এর বন্যা।
+   - ধাপ ২: বন্যার চাপে server ভুয়া request সামলাতেই ব্যস্ত থাকে।
+   - ধাপ ৩: আসল user-এর request জমে থাকে বা বাতিল হয়। সেবা বন্ধ, অর্থাৎ Denial of Service।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Phishing ভুয়া email দিয়ে মানুষকে ঠকিয়ে password নেয়।
+   - (c) Spoofing মানে পরিচয় নকল করা, যেমন ভুয়া source IP address।
+   - (d) Sniffing মানে network-এর traffic চুপচাপ ধরে পড়া। এতে বন্যা হয় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | নাম | কীভাবে করে |
    |---|---|
-   | SYN flood | Sends many TCP SYNs and never completes the handshake |
-   | Ping flood / Ping of death | Huge or oversized ICMP packets |
-   | Smurf attack | Spoofed ICMP to a broadcast address, replies hit the victim |
-   | UDP flood | Many UDP packets to random ports |
-   | HTTP flood | Many web requests (application layer) |
+   | SYN flood | TCP connection শুরু করে, কিন্তু শেষ করে না; server আধখোলা connection নিয়ে বসে থাকে |
+   | Smurf | victim-এর IP নকল করে broadcast ঠিকানায় ping পাঠায়, সব উত্তর victim-এর ঘাড়ে পড়ে |
+   | Ping of Death | বিকৃত ping packet, যা দুর্বল system crash করায় |
+   | Teardrop | এমন ভাঙা IP টুকরা যা আর জোড়া লাগে না |
 
-   - DoS = one source; DDoS = many sources (botnet).
-   - Defences: rate limiting, firewalls/IPS, SYN cookies, CDN and scrubbing services.
+   - একটি উৎস থেকে হলে **DoS**, একসঙ্গে অনেক machine থেকে হলে **DDoS** (Distributed DoS)।
+   - Malware দিয়ে দখল করা অনেক computer-এর দলকে **botnet** বলে। DDoS-এ এটি ব্যবহার হয়।
+   - DoS আঘাত করে CIA triad-এর **Availability**-তে, মানে দরকারের সময় সেবা পাওয়ায়।
 
    </blockquote>
    </details>
@@ -249,28 +330,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Sending fraudulent emails to trick users into revealing credentials.** Phishing is a social engineering attack where the attacker pretends to be a trusted sender to steal passwords or bank details.
+   **সঠিক উত্তর: (b) Sending fraudulent emails to trick users into revealing credentials।** বিশ্বস্ত কারও ছদ্মবেশে email পাঠিয়ে মানুষের কাছ থেকেই password বের করে নেওয়া হলো phishing।
 
-   **Why it is right:** *Social engineering* means attacking the person instead of the computer. In phishing, the attacker sends an email that looks like it came from a bank, a boss or a delivery company, for example "Your account will be closed, verify your password here". The link opens a fake login page. When the victim types the password, it goes straight to the attacker. Phishing messages often create urgency and have small spelling mistakes in the sender address or link.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the others are wrong:**
-   - (a) Scanning ports to find open services is *port scanning* (reconnaissance).
-   - (c) Overloading a server with traffic is a *DoS attack*.
-   - (d) Intercepting Wi-Fi signals from a parking lot is *wardriving* or wireless sniffing.
+   প্রশ্নের **credentials** মানে পরিচয় প্রমাণের তথ্য, যেমন username ও password।
 
-   **Remember for the exam:**
+   Computer-এর নিরাপত্তা ভাঙা কঠিন হলে attacker সহজ পথ নেয়: মানুষকে ঠকায়। একে বলে **social engineering**। Phishing তার সবচেয়ে পরিচিত রূপ। শব্দটি এসেছে "fishing" থেকে: email হলো টোপ, আর user হলো মাছ।
 
-   | Type | Channel / target |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   একটি phishing-এর গল্প ধাপে ধাপে:
+
+   - ধাপ ১: Email এল, "আপনার bank account আজ বন্ধ হয়ে যাবে, এখনই verify করুন।" তাড়া আর ভয় দেখানোই এর কৌশল।
+   - ধাপ ২: Link-এ click করলে হুবহু bank-এর মতো একটি নকল page খোলে।
+   - ধাপ ৩: আপনি password লিখলেন, সেটি সোজা attacker-এর কাছে গেল।
+
+   ভুয়া email, মানুষকে ঠকানো, credentials আদায়: তিনটিই আছে অপশন (b)-তে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) খোলা port খুঁজে বেড়ানোর নাম **port scanning**।
+   - (c) Traffic দিয়ে server অচল করার নাম **DoS attack**।
+   - (d) গাড়ি নিয়ে ঘুরে বা parking lot থেকে Wi-Fi network খোঁজা ও ধরার নাম **wardriving**।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | নাম | কীভাবে বা কাকে |
    |---|---|
-   | Phishing | Mass fake emails |
-   | Spear phishing | One chosen person or group |
-   | Whaling | Top executives (CEO, CFO) |
-   | Vishing | Voice / phone calls |
-   | Smishing | SMS text messages |
-   | Clone phishing | Copy of a real email with a bad link |
-   | Pharming | Fake site through DNS poisoning, no email needed |
+   | Phishing | একসঙ্গে বহু মানুষকে ভুয়া email |
+   | Spear phishing | নির্দিষ্ট একজন বা একটি দল, তার তথ্য জেনে নিয়ে |
+   | Whaling | বড় কর্মকর্তা, যেমন CEO ("whale" মানে বড় মাছ) |
+   | Vishing | **V**oice, মানে phone call |
+   | Smishing | **SM**S |
+   | Pharming | DNS বা hosts file বদলে নকল site-এ নেওয়া, email লাগে না |
 
-   - Best defences: user awareness training, email filtering, checking the URL, and MFA.
+   - প্রতিরোধ: user-কে সচেতন করা, email filter, link-এর ঠিকানা মিলিয়ে দেখা, MFA।
 
    </blockquote>
    </details>
@@ -287,26 +382,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Guessing passwords by trying every word in a pre-defined list.** A dictionary attack tries passwords from a prepared word list instead of every possible combination.
+   **সঠিক উত্তর: (a) Guessing passwords by trying every word in a pre-defined list।** আগে থেকে বানানো একটি শব্দের তালিকা ধরে password অনুমান করাই dictionary attack।
 
-   **Why it is right:** People often choose real words or common passwords such as `password`, `iloveyou` or `123456`. Attackers collect these into a *wordlist* (a "dictionary"), often from leaked password databases, and try each one. This is much faster than trying all combinations, but it fails if the password is not in the list. It is a smarter, smaller kind of brute-force attack.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the others are wrong:**
-   - (b) Trying every possible combination of characters is a pure *brute-force attack*.
-   - (c) Stealing a password notebook is physical theft, not a dictionary attack.
-   - (d) Asking the user for the password is *social engineering*.
+   মানুষ মনে রাখার সুবিধার জন্য সহজ password দেয়, যেমন `password`, `iloveyou`, `123456`। Attacker এমন হাজার হাজার সম্ভাব্য password একটি file-এ জমায়। এই তালিকার নাম **wordlist** বা "dictionary"। বাংলা একাডেমির অভিধান নয়, শুধু সম্ভাব্য password-এর তালিকা।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Attack | Idea | Speed / success |
+   কেন তালিকা ব্যবহার করে, একটু হিসাব করি। ধরুন password 8 অক্ষরের, আর সবই ছোট হাতের ইংরেজি অক্ষর।
+
+   - ধাপ ১: প্রতিটি জায়গায় 26টি অক্ষর বসতে পারে। তাই মোট combination = 26⁸ ≈ 20,900 কোটি (208,827,064,576)। সবগুলো চেষ্টা করা হলো **brute force**।
+   - ধাপ ২: Dictionary-তে থাকে হয়তো 10 লাখ শব্দ। অর্থাৎ চেষ্টা কমে গেল দুই লাখ গুণেরও বেশি।
+   - ধাপ ৩: তবে password তালিকায় না থাকলে attack ব্যর্থ।
+
+   প্রশ্নের "**pre-defined list**" কথাটিই dictionary-র পরিচয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) সব সম্ভাব্য combination চেষ্টা করা হলো brute force, অপশনেই সেটি লেখা আছে।
+   - (c) Password লেখা খাতা চুরি করা সাধারণ চুরি।
+   - (d) User-এর কাছ থেকে কৌশলে password জেনে নেওয়া হলো **social engineering**।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Attack | কৌশল | ফল |
    |---|---|---|
-   | Brute force | Every combination | Always succeeds in the end, very slow |
-   | Dictionary | Word list | Fast, fails on random passwords |
-   | Hybrid | Words + numbers/symbols (`john2024!`) | Between the two |
-   | Rainbow table | Pre-computed hash table | Very fast; stopped by *salting* |
+   | Brute force | সব combination | একদিন মিলবেই, কিন্তু ভীষণ ধীর |
+   | Dictionary | তালিকার শব্দ | দ্রুত, তবে এলোমেলো password-এ ব্যর্থ |
+   | Hybrid | শব্দ + সংখ্যা বা চিহ্ন (`rahim2024!`) | মাঝামাঝি |
+   | Rainbow table | আগে থেকে হিসাব করা hash-এর তালিকা | **salt** দিলে অকেজো |
 
-   - *Salt* = random data added to a password before hashing, so the same password gives different hashes.
-   - Defences: long random passwords, account lockout, salted slow hashes (bcrypt), MFA.
+   - **Salt** হলো hash করার আগে password-এর সঙ্গে জোড়া একটি random মান।
+   - প্রতিরোধ: লম্বা ও এলোমেলো password, account lockout, MFA।
 
    </blockquote>
    </details>
@@ -323,26 +431,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Regular security awareness training for employees.** Social engineering attacks the human, so the best defence is to train the human.
+   **সঠিক উত্তর: (b) Regular security awareness training for employees।** Social engineering মানুষকে ঠকায়, তাই মানুষকেই সচেতন করতে হয়।
 
-   **Why it is right:** *Social engineering* is the art of tricking people into giving information or doing something unsafe, such as clicking a link, sharing a password or opening a door. The attacker uses trust, fear, urgency or curiosity. No firewall can stop an employee who willingly types a password into a fake page or tells it on the phone. Regular training teaches staff to spot fake emails, verify callers, never share passwords and report anything suspicious. Simulated phishing tests make the training stick.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the others are wrong:**
-   - (a) A stronger firewall filters network traffic; it cannot stop a person from being fooled.
-   - (c) Complex database passwords do not help if a user gives the password away.
-   - (d) More server RAM improves performance, not security.
+   **Social engineering** মানে কৌশলে মানুষকে দিয়ে গোপন তথ্য বলিয়ে নেওয়া, বা এমন কাজ করানো যা করা উচিত নয়। এখানে computer hack হয় না, hack হয় মানুষের বিশ্বাস, ভয়, লোভ বা তাড়াহুড়া।
 
-   **Remember for the exam:**
+   উদাহরণ: phone এল, "আমি IT থেকে বলছি, আপনার account ঠিক করছি, password-টা বলুন।" কর্মচারী বলে দিলেন। কোনো যন্ত্র কিছুই টের পেল না।
 
-   | Technique | Meaning |
+   প্রশ্নের **mitigate** মানে ঝুঁকি বা ক্ষতি কমানো।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: আক্রমণটা কোথায় হচ্ছে? মানুষের উপর।
+   - ধাপ ২: তাহলে সুরক্ষাও দিতে হবে মানুষকে। নিয়মিত training-এ কর্মচারী শেখেন ভুয়া email চিনতে, ফোনের লোকের পরিচয় যাচাই করতে, আর password কাউকে না দিতে।
+   - ধাপ ৩: চার অপশনের মধ্যে শুধু (b) মানুষকে নিয়ে, বাকি তিনটি যন্ত্র নিয়ে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Firewall network-এর traffic ছাঁকে। কেউ নিজের ইচ্ছায় password বলে দিলে firewall কিছু করতে পারে না।
+   - (c) Database-এর password যত জটিলই হোক, মানুষ সেটি বলে দিলে লাভ নেই।
+   - (d) RAM বাড়ালে server দ্রুত হয়, নিরাপদ হয় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | কৌশল | মানে |
    |---|---|
-   | Phishing | Fake emails or links |
-   | Pretexting | A made-up story to get information ("I'm from IT support") |
-   | Baiting | Leaving an infected USB drive to be picked up |
-   | Tailgating / Piggybacking | Following an employee through a secured door |
-   | Quid pro quo | Offering a favour or gift for information |
-   | Shoulder surfing | Watching someone type a PIN or password |
-   | Dumpster diving | Searching rubbish for papers with information |
+   | Phishing | ভুয়া email বা link |
+   | Pretexting | বানানো গল্প বা পরিচয় দিয়ে তথ্য নেওয়া |
+   | Baiting | লোভ বা কৌতূহলের টোপ, যেমন ফেলে রাখা infected USB drive |
+   | Tailgating / piggybacking | কর্মচারীর পেছন পেছন নিরাপদ দরজা দিয়ে ঢুকে পড়া |
+   | Quid pro quo | কিছু সাহায্য বা উপহারের বিনিময়ে তথ্য চাওয়া |
+   | Shoulder surfing | ঘাড়ের উপর দিয়ে PIN বা password দেখা |
+
+   - নিরাপত্তায় মানুষকে প্রায়ই সবচেয়ে দুর্বল অংশ বলা হয়।
 
    </blockquote>
    </details>
@@ -359,28 +481,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) Snooping.** The student gets hold of secret information (the exam paper) without permission. Unauthorised access to data is *snooping*, an attack on confidentiality.
+   **সঠিক উত্তর: (a) Snooping।** ছাত্রটি অনুমতি ছাড়া গোপন তথ্য (প্রশ্নপত্র) হাতে নিয়েছে, আর অনুমতি ছাড়া তথ্য দেখা বা নেওয়াই snooping।
 
-   This is a classic example from Forouzan's *Cryptography and Network Security*. Forouzan sorts attacks by the security goal they threaten:
+   **আগে বেসিকটা বুঝি**
 
-   - **Snooping** means unauthorised access to, or interception of, data. The exam paper is confidential, and the student read or took it without permission. Nothing was changed and nobody was impersonated, so the attack is snooping, a threat to **confidentiality**.
+   তথ্যের নিরাপত্তায় তিনটি লক্ষ্য থাকে:
 
-   **Why the other options are wrong**
+   - **Confidentiality:** গোপন তথ্য শুধু অনুমোদিত মানুষ দেখবে।
+   - **Integrity:** অনুমতি ছাড়া কেউ তথ্য বদলাতে পারবে না।
+   - **Availability:** দরকারের সময় তথ্য পাওয়া যাবে।
 
-   - b) Repudiation: a person falsely denies having sent or received a message. Nothing is being denied here.
-   - c) Masquerading: the attacker pretends to be someone else (spoofing). The student did not pose as anyone.
-   - d) Replaying: the attacker captures a message and sends it again later to gain something. No message is resent.
+   Forouzan-এর network security বইয়ে আক্রমণগুলো এই তিন লক্ষ্য অনুযায়ী ভাগ করা। এই প্রশ্নটিও সেই ধাঁচের। **Snoop** মানে চুপিচুপি অন্যের জিনিসে নাক গলানো।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Security goal attacked | Attacks (Forouzan) | Passive / Active |
-   |---|---|---|
-   | Confidentiality | Snooping, Traffic analysis | Passive |
-   | Integrity | Modification, Masquerading, Replaying, Repudiation | Active |
-   | Availability | Denial of Service | Active |
+   নিজেকে তিনটি প্রশ্ন করুন:
 
-   - Forouzan's companion cases: a student changes a $10 cheque into $100 → **modification**; a student sends hundreds of emails using a fake return address → **masquerading** plus **denial of service**.
-   - Passive attacks are hard to detect, so we *prevent* them (with encryption); active attacks are easier to detect.
+   - ধাপ ১: তথ্য কি **বদলানো** হয়েছে? না, শুধু copy নেওয়া হয়েছে।
+   - ধাপ ২: ছাত্রটি কি **অন্য কারও পরিচয়** দিয়েছে? না, সে দরজা ভেঙে ঢুকেছে।
+   - ধাপ ৩: তাহলে কী ঘটেছে? পরীক্ষার আগে যা গোপন থাকার কথা, তা সে দেখে ফেলেছে। ভেঙেছে confidentiality, তাই **Snooping**।
+
+   দরজা ভাঙাটা শুধু ঢোকার উপায়। প্রশ্ন জানতে চায় তথ্যের উপর কী ধরনের আক্রমণ হলো।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Repudiation মানে কিছু পাঠিয়ে বা পেয়ে পরে অস্বীকার করা। এখানে কেউ অস্বীকার করছে না।
+   - (c) Masquerading মানে অন্যের ছদ্মবেশ নেওয়া, যেমন ছাত্রটি নিজেকে professor বলে পরিচয় দিলে।
+   - (d) Replaying মানে আগের কোনো message ধরে রেখে পরে আবার পাঠানো।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | কোন লক্ষ্যে আঘাত | আক্রমণ |
+   |---|---|
+   | Confidentiality | Snooping, Traffic analysis |
+   | Integrity | Modification, Masquerading, Replaying, Repudiation |
+   | Availability | Denial of Service |
+
+   - Confidentiality-র দুটি আক্রমণ **passive** (শুধু দেখে, কিছু বদলায় না)। বাকিগুলো **active**।
+   - একই ধাঁচের প্রশ্ন: cheque-এর 10 ডলারকে 100 ডলার করা = modification।
 
    </blockquote>
    </details>
@@ -397,25 +535,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b. Masquerade attack** (the attack described is really a *replay attack*, which is not among the options). Capturing a valid message and re-sending it later, unchanged, lets the attacker pose as the original sender, so of the printed options it fits masquerade best.
+   **সঠিক উত্তর: (b) Masquerade attack।** ধরে রাখা message আবার পাঠিয়ে attacker আসল sender সেজে যায়, তাই দেওয়া অপশনগুলোর মধ্যে এটিই সবচেয়ে কাছের।
 
-   **Why it is right:** Security books (William Stallings) split *active attacks*, those that change data or the system, into four kinds: masquerade, replay, modification of messages, and denial of service. A **replay attack** captures a valid message, such as a login request or "transfer 1000 Taka", and sends the same message again later. The receiver accepts it because it is a genuine message. The attacker does not need to read or change it. Stallings notes that a masquerade usually includes another active attack; for example, a captured authentication sequence is *replayed* so the attacker can pretend to be the real user. Since "Replay attack" is missing here, masquerade is the closest answer.
+   **একটি সতর্কতা:** প্রশ্নে যা বর্ণনা করা হয়েছে তার আসল নাম **replay attack**। সেটি অপশনে নেই বলেই masquerade বেছে নিতে হয়। অন্য পরীক্ষায় অপশনে replay থাকলে replay-ই উত্তর।
 
-   **Why the others are wrong:**
-   - a. Denial of service tries to stop a service, not to resend a message.
-   - c. and d. "Simple attack" and "Complex attack" are not standard attack categories.
+   **আগে বেসিকটা বুঝি**
 
-   **Remember for the exam:**
+   - **Replay attack:** একটি বৈধ message ধরে রেখে পরে হুবহু আবার পাঠানো।
+   - **Masquerade attack:** ছদ্মবেশ নেওয়া, মানে নিজেকে অন্য কেউ বলে চালানো।
 
-   | Passive attacks (only watch) | Active attacks (change or act) |
+   ![Sender-এর "Pay 1000 Taka" message attacker copy করে রাখল, এক ঘণ্টা পরে receiver-কে একই message আবার পাঠাল](images/computer-network-security-replay-later-0011.svg)
+   *নিচের লাল তীরটি দেখুন: এটি sender পাঠায়নি, attacker পাঠিয়েছে।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Sender "Pay 1000 Taka" পাঠাল। Attacker মাঝখান থেকে copy রাখল।
+   - ধাপ ২: কিছু সময় পরে সে একই message আবার পাঠাল, কিছুই না বদলে।
+   - ধাপ ৩: Receiver ভাবল sender-ই আবার পাঠিয়েছে। অর্থাৎ attacker এখানে sender-এর ছদ্মবেশে আছে, আর ছদ্মবেশই masquerade।
+
+   Stallings-এর বইয়ের ভাগ থেকে পড়ানো হয় যে masquerade-এর সঙ্গে সাধারণত আরেকটি active attack জড়িত থাকে। এখানে সেটি replay।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Denial of service সেবা অচল করে। এখানে message ঠিকই পৌঁছায়।
+   - (c), (d) "Simple attack" আর "Complex attack" আক্রমণের কোনো স্বীকৃত নাম নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Passive (শুধু দেখে) | Active (বদলায় বা কিছু করে) |
    |---|---|
-   | Release of message contents (eavesdropping) | Masquerade (pretending to be someone else) |
-   | Traffic analysis | Replay (resending captured data) |
+   | Release of message contents | Masquerade |
+   | Traffic analysis | Replay |
    | | Modification of messages |
    | | Denial of service |
 
-   - Passive attacks are hard to detect, so we *prevent* them (encryption). Active attacks are hard to prevent, so we *detect* them.
-   - Defences against replay: timestamps, nonces (one-time random numbers), sequence numbers, session tokens.
+   - Passive attack ধরা কঠিন, তাই encryption দিয়ে **ঠেকানো** হয়। Active attack পুরোপুরি ঠেকানো কঠিন, তাই **ধরা**র উপর জোর দেওয়া হয়।
+   - Replay ঠেকায়: timestamp (সময়ের ছাপ), nonce (একবারই ব্যবহার হয় এমন সংখ্যা), sequence number।
 
    </blockquote>
    </details>
@@ -432,25 +587,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) Use input validation.** SQL injection happens when user input is treated as part of an SQL command, so checking and controlling every input is the way to stop it.
+   **সঠিক উত্তর: (d) Use input validation।** User যা লিখল তা যাচাই না করে query-তে বসালেই SQL injection হয়, তাই input যাচাই করা একটি প্রতিরোধ।
 
-   **Why it is right:** In *SQL injection*, an attacker types SQL code into a form field. For example, in a login box he types `' OR '1'='1`. If the program joins the input straight into its query, the query becomes always true and the attacker logs in without a password:
+   **আগে বেসিকটা বুঝি**
+
+   Website-এর login form পেছনে database-কে একটি **SQL query** (database-কে দেওয়া নির্দেশ) পাঠায়। ধরুন program আপনার লেখা নামটি সরাসরি query-তে জুড়ে দেয়:
 
    ```sql
-   SELECT * FROM users WHERE name = '' OR '1'='1' AND pass = '';
+   SELECT * FROM users WHERE name = 'rahim';
    ```
 
-   Input validation means checking that each input has the expected type, length and characters before using it. The strongest fix is a **parameterised query** (prepared statement), where the SQL command and the user data are sent separately, so the data can never become code.
+   এখন কেউ নামের ঘরে নাম না লিখে লিখল `' OR '1'='1`। Query হয়ে গেল:
 
-   **Why the others are wrong:**
-   - a) Showing database errors helps the attacker learn table and column names.
-   - b) Not removing malicious code leaves the hole open.
-   - c) Using input directly in a query is exactly what causes SQL injection.
+   ```sql
+   SELECT * FROM users WHERE name = '' OR '1'='1';
+   ```
 
-   **Remember for the exam:**
-   - Best defences: prepared statements / parameterised queries, stored procedures, input validation (whitelisting), escaping special characters, least-privilege database accounts, and a WAF (Web Application Firewall).
-   - Types of SQLi: in-band (error-based, UNION-based), blind (boolean, time-based), out-of-band.
-   - SQLi attacks the database layer; XSS attacks the user's browser.
+   `'1'='1'` সব সময় সত্য, তাই সব user-এর row চলে আসে। User-এর লেখা **data** হওয়ার কথা ছিল, হয়ে গেল **code**। এটাই SQL injection।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: সমস্যার মূল হলো যাচাই ছাড়া input ব্যবহার।
+   - ধাপ ২: **Input validation** মানে input ঠিক ধরনের কি না দেখা। যেমন বয়সের ঘরে শুধু সংখ্যা, আর নামের ঘরে নির্দিষ্ট অক্ষর ও দৈর্ঘ্য।
+   - ধাপ ৩: উপরের `' OR '1'='1` তখন query পর্যন্ত পৌঁছায় না। অপশনগুলোর মধ্যে শুধু (d) সুরক্ষা দেয়।
+
+   বাস্তবে সবচেয়ে শক্ত প্রতিরোধ **prepared statement** বা parameterized query: নির্দেশ আর data আলাদা করে পাঠানো হয়, তাই data কখনো code হতে পারে না। OWASP input validation-কে এর সঙ্গে বাড়তি একটি স্তর হিসেবে রাখতে বলে, এর বদলে নয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Database-এর error দেখালে attacker table বা column-এর নাম জেনে যেতে পারে।
+   - (b) ক্ষতিকর code না সরানো মানে দরজা খোলা রাখা।
+   - (c) Input সরাসরি ব্যবহার করাই তো SQL injection-এর কারণ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - এক নম্বর প্রতিরোধ: **prepared statement / parameterized query**।
+   - বাড়তি স্তর: input validation (allow-list), আর **least privilege**, মানে application-এর database account-কে শুধু দরকারি অনুমতি দেওয়া।
+   - SQL injection আঘাত করে **database**-এ, XSS আঘাত করে user-এর **browser**-এ।
 
    </blockquote>
    </details>
@@ -467,29 +640,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) Password guessing.** DoS, website defacement through SQL injection and directory traversal are standard *web server* attack types; password guessing is a general attack on user accounts.
+   **সঠিক উত্তর: (d) Password guessing।** এটি যেকোনো account-এর উপর সাধারণ আক্রমণ; বাকি তিনটি সরাসরি web server বা তার website-কে লক্ষ্য করে।
 
-   **Why it is right:** A web server attack exploits the server software, its configuration or the web application running on it:
-   - **DoS attack** floods the web server until it cannot answer real users.
-   - **Website defacement** changes the look of a site; one common way in is SQL injection.
-   - **Directory traversal** (path traversal) uses `../` in a URL to read files outside the web root, e.g. `/../../etc/passwd`.
+   **আগে বেসিকটা বুঝি**
 
-   Password guessing tries to log in to an account. It can be used against many systems, not just web servers, so the standard ethical-hacking lists of web server attacks leave it out. (Some lists do count brute-force logins as a web attack, so this is the textbook-key answer.)
+   **Web server** হলো সেই computer বা software, যা browser চাইলে web page পাঠায়। যেমন Apache বা Nginx। একে আক্রমণ করার উদ্দেশ্য সাধারণত তিন রকম: website বন্ধ করা, website-এর চেহারা বদলানো, বা server-এর গোপন file পড়া।
 
-   **Why the others are wrong:**
-   - a) DoS is a classic web server attack.
-   - b) Defacement using SQLi is a web server attack.
-   - c) Directory traversal is a web server attack.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:** Common web server attacks:
-   - DoS / DDoS
-   - DNS server hijacking and DNS amplification
-   - Directory traversal
-   - Website defacement
-   - Web server misconfiguration
-   - HTTP response splitting
-   - Web cache poisoning
-   - SSH brute force on the server, MITM, phishing to steal admin details
+   প্রতিটি অপশন ওই উদ্দেশ্যগুলোর সঙ্গে মেলাই:
+
+   | অপশন | web server-এ কী করে | Web server attack? |
+   |---|---|---|
+   | DOS attack | Request-এর বন্যায় website বন্ধ | হ্যাঁ |
+   | Website Defacement | অনুমতি ছাড়া page বদলে নিজের লেখা বসায় | হ্যাঁ |
+   | Directory Traversal | `../` দিয়ে website-এর folder-এর বাইরের file পড়ে | হ্যাঁ |
+   | Password guessing | কারও account-এর password অনুমান করে | নির্দিষ্টভাবে নয় |
+
+   Password guessing email, PC, Wi-Fi সবখানেই হতে পারে। তাই পরীক্ষার উত্তর এটি।
+
+   তবে সীমারেখাটা পরিষ্কার নয়। কিছু তালিকায় (যেমন GeeksforGeeks) web server attack-এর মধ্যে **SSH brute force**, মানে server-এ ঢোকার password বারবার চেষ্টা করাও রাখা হয়। অপশনে এর চেয়ে বেমানান কিছু না থাকায় (d)-ই বাছতে হয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) DoS web server-এর সবচেয়ে পরিচিত আক্রমণগুলোর একটি।
+   - (b) SQL injection (SQLi) দিয়ে database-এর লেখা বদলে page-এর চেহারা পাল্টে দেওয়া যায়।
+   - (c) যেমন URL-এ `../../etc/passwd` লিখে server-এর file পড়ার চেষ্টা। `..` মানে এক folder উপরে যাওয়া।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Web server attack-এর সাধারণ তালিকা: DoS/DDoS, web defacement, directory traversal, DNS server hijacking, man-in-the-middle, HTTP response splitting।
+   - Directory traversal-এর আরেক নাম **path traversal**।
+   - **Defacement** = website-এর চেহারা বিকৃত করা, এতে নষ্ট হয় integrity।
 
    </blockquote>
    </details>
@@ -506,29 +688,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) Steganography.** Steganography hides secret data inside an ordinary-looking file, such as an image or audio clip, so nobody even suspects a message is there.
+   **সঠিক উত্তর: (b) Steganography।** সাধারণ একটি ছবি বা file-এর ভেতরে গোপন তথ্য লুকিয়ে রাখার কৌশলকেই steganography বলে।
 
-   **Why it is right:** The word comes from Greek: *steganos* = covered, *graphein* = writing. The normal file is called the *cover* (cover image). The secret text is hidden inside it, for example by changing the **least significant bit (LSB)** of each pixel. This changes the colour so little that the eye cannot see it. The result is a *stego-image*. The receiver runs the reverse process and pulls the secret out.
+   **আগে বেসিকটা বুঝি**
 
-   ![Image steganography: a cover image and secret text go into an embedding algorithm to make a stego-image, and the receiver extracts the cover image and text back](images/computer-network-security-image-steganography-process.png)
-   *Figure: Image steganography process. Source: GeeksforGeeks.*
+   গোপন কথা পাঠানোর দুটি পথ আছে:
 
-   **Why the others are wrong:**
-   - a) Cryptography scrambles a message so it cannot be read, but everyone can see that a secret message exists.
-   - c) "Overt writing" means open, visible writing, the opposite of hiding.
-   - d) Coding replaces words with code words; it does not hide data inside a file.
+   - **Cryptography:** কথাটা এলোমেলো করে পাঠানো। কেউ পড়তে পারবে না, কিন্তু সবাই বুঝবে যে গোপন কিছু যাচ্ছে।
+   - **Steganography:** কথাটা এমন জিনিসের ভেতর লুকানো, যা দেখে সন্দেহই হবে না। যেমন একটি ফুলের ছবি।
 
-   **Remember for the exam:**
+   শব্দটি গ্রিক: *steganos* = ঢাকা, *graphia* = লেখা। মানে "ঢাকা লেখা"।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ছবিতে কীভাবে লুকায়? ছবির প্রতিটি বিন্দু (**pixel**)-এর রং একটি সংখ্যা। ধরুন সংখ্যাটি 200, binary-তে `11001000`।
+
+   - ধাপ ১: একদম ডানের bit-টির নাম **LSB** (least significant bit), এর মূল্য সবচেয়ে কম।
+   - ধাপ ২: LSB বদলালে `11001001` = 201। রং 200 থেকে 201 হলে চোখে ধরা পড়ে না।
+   - ধাপ ৩: এভাবে অনেক pixel-এর LSB-তে গোপন message-এর bit বসানো হয়। প্রাপক সেই bit-গুলো তুলে message ফিরে পায়।
+
+   প্রশ্নের "**hiding** secret data within an ordinary file" আর "avoid **detection**" এই কৌশলেরই বর্ণনা।
+
+   ![Cover image আর গোপন text embedding algorithm দিয়ে stego-image হয়; receiver extraction করে text ফিরে পায়](images/computer-network-security-image-steganography-process.png)
+   *বাম দিকে ছবির ভেতর text লুকানো হচ্ছে, অন্য প্রান্তে তা বের করা হচ্ছে।*
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Cryptography অর্থ লুকায়, message-এর অস্তিত্ব লুকায় না।
+   - (c) Overt মানে প্রকাশ্য। "Overt writing" লুকানোর ঠিক উল্টো।
+   - (d) Coding মানে তথ্যকে অন্য রূপে লেখা; সেটি কোনো file-এর ভেতরে লুকানো নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
 
    | | Cryptography | Steganography |
    |---|---|---|
-   | Hides | The meaning | The existence of the message |
-   | Output | Ciphertext (looks random) | Stego-file (looks normal) |
-   | Detected by | Anyone sees it is secret | Hard to notice |
+   | কী লুকায় | message-এর অর্থ | message যে আছে সেটাই |
+   | ফল | ciphertext | stego file |
 
-   - Types: image, audio, video, text and network steganography.
-   - **Digital watermarking** is a related idea used to mark ownership.
-   - Both can be combined: encrypt first, then hide.
+   - যে file-এর ভেতরে লুকানো হয়: **cover / carrier**। লুকানো data: **payload**।
+   - **Digital watermarking** কাছাকাছি ধারণা, তবে উদ্দেশ্য মালিকানা বা উৎস প্রমাণ।
+   - Steganography খুঁজে বের করার বিদ্যা: **steganalysis**।
 
    </blockquote>
    </details>
@@ -545,27 +744,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) Backdoor.** A backdoor is a hidden way into a system that lets an attacker come back later, skipping the normal login.
+   **সঠিক উত্তর: (d) Backdoor।** একবার ঢোকার পর আবার সহজে ঢোকার জন্য attacker যে গোপন পথ রেখে যায়, সেটিই backdoor।
 
-   **Why it is right:** After breaking into a system once, an attacker wants to return easily. So he installs a small program, adds a secret user account, or changes the settings of existing software (for example opening a remote-access port) so it accepts his connection under conditions he chooses. This hidden entrance is the *backdoor*. Backdoors are often installed by Trojans and hidden by rootkits. A *RAT* (Remote Access Trojan) is a common backdoor tool.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the others are wrong:**
-   - a) Spyware secretly watches the user and sends out information; its goal is spying, not re-entry.
-   - b) Ransomware encrypts files and demands payment to unlock them.
-   - c) Cross-site scripting (XSS) injects scripts into web pages to attack other users' browsers.
+   চোর একদিন জানালা ভেঙে ঘরে ঢুকল। যাওয়ার আগে পেছনের দরজার ছিটকিনি খুলে রেখে গেল, যাতে পরের বার আর ভাঙতে না হয়। Computer-এ সেই পেছনের দরজাই **backdoor**: স্বাভাবিক login এড়িয়ে ঢোকার গোপন পথ।
 
-   **Remember for the exam:**
+   প্রশ্নের কঠিন শব্দগুলো:
 
-   | Malware | Key idea |
+   - **Compromised system:** যে system-এ attacker আগেই একবার ঢুকে পড়েছে।
+   - **Regaining access:** আবার ঢোকার সুযোগ পাওয়া।
+   - **Remote access:** দূর থেকে network দিয়ে ঢোকা।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: "**re**gaining access" বলছে প্রথমবার ঢোকা হয়ে গেছে, এখন ফিরে আসার ব্যবস্থা।
+   - ধাপ ২: কীভাবে? নতুন software বসিয়ে, অথবা আগের software-এর setting বদলে।
+   - ধাপ ৩: "attacker-defined conditions" মানে দরজাটা কখন, কার জন্য খুলবে তা attacker ঠিক করে। এই তিনটি মিলে backdoor।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Spyware চুপচাপ user-এর উপর নজর রাখে ও তথ্য পাঠায়। উদ্দেশ্য গোয়েন্দাগিরি, আবার ঢোকা নয়।
+   - (b) Ransomware file encrypt করে আটকে রেখে টাকা (ransom) চায়।
+   - (c) Cross-site scripting (XSS) web page-এ script ঢুকিয়ে অন্য user-এর browser-এ চালায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Malware | মূল পরিচয় |
    |---|---|
-   | Virus | Attaches to a host file; needs a user to run it |
-   | Worm | Spreads by itself over the network |
-   | Trojan | Looks useful, hides harmful code; does not replicate |
-   | Backdoor | Secret re-entry, bypasses authentication |
-   | Rootkit | Hides the attacker and gives root-level control |
-   | Spyware / Keylogger | Steals information / records keystrokes |
-   | Ransomware | Encrypts data for a ransom |
-   | Logic bomb | Runs when a condition (e.g. a date) is met |
+   | Virus | অন্য file-এর গায়ে লেগে ছড়ায় |
+   | Worm | নিজে নিজে network দিয়ে ছড়ায় |
+   | Trojan | ভালো program-এর ছদ্মবেশ, নিজের copy বানায় না |
+   | Backdoor | গোপনে আবার ঢোকার পথ |
+   | Rootkit | attacker ও তার tool লুকিয়ে রাখে |
+   | Logic bomb | শর্ত মিললে চালু হয় |
+
+   - অনেক Trojan-এর আসল কাজই backdoor খুলে দেওয়া।
+   - Programmer নিজেও কখনো কখনো software-এ backdoor রেখে দেয়।
 
    </blockquote>
    </details>
@@ -582,19 +797,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Hidden bugs.** A software vulnerability is a weakness inside the software itself, and hidden bugs (coding mistakes) are exactly that.
+   **সঠিক উত্তর: (B) Hidden bugs।** Software-এর ভেতরে লুকিয়ে থাকা ভুলই software-এর নিজের দুর্বলতা।
 
-   **Why it is right:** A *vulnerability* is a weakness that an attacker can use (*exploit*) to break security. In software, vulnerabilities come from errors made while designing or writing the program, such as missing input checks, buffer overflows or wrong permission checks. These bugs stay hidden until someone finds them. A bug that the vendor does not yet know about is called a **zero-day** vulnerability. Vendors fix such bugs by releasing *patches*.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the others are wrong:**
-   - A) Lack of user knowledge is a **human** (people) vulnerability.
-   - C) Radiation from a transmission line is a **physical / hardware** vulnerability (electromagnetic leakage).
-   - D) Employees leaking internal information is an **insider threat**, a human and organisational weakness.
+   **Vulnerability** মানে দুর্বল জায়গা, যা কাজে লাগিয়ে attacker ঢুকতে পারে। ঘরের ভাঙা তালা একটি vulnerability; তালা ভাঙা থাকলেই চুরি হয় না, কিন্তু সুযোগ তৈরি হয়।
 
-   **Remember for the exam:**
-   - **Vulnerability** = weakness; **Threat** = something that can use the weakness; **Risk** = chance and impact of the threat using the weakness; **Exploit** = the actual code or method that uses it.
-   - Common software vulnerabilities: buffer overflow, SQL injection, XSS, race conditions, weak authentication, unpatched software.
-   - CVE (Common Vulnerabilities and Exposures) gives each public vulnerability an ID; CVSS scores its severity.
+   দুর্বলতা নানা জায়গায় থাকতে পারে: মানুষে, যন্ত্রে, প্রতিষ্ঠানের নিয়মে, আর software-এ। প্রশ্নটি শুধু **software**-এরটি চায়।
+
+   **Bug** মানে program লেখা বা design করার সময়কার ভুল। যেমন user-এর input যাচাই করতে ভুলে যাওয়া।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রতিটি অপশনকে জিজ্ঞেস করি, দুর্বলতাটা কোথায়?
+
+   | অপশন | দুর্বলতা কোথায় |
+   |---|---|
+   | Lack of user knowledge | মানুষ |
+   | **Hidden bugs** | **software** |
+   | Radiation of Transmission line | তার বা যন্ত্র (physical) |
+   | Passing internal information by employees | মানুষ / প্রতিষ্ঠান |
+
+   Software-এর ঘরে আছে শুধু Hidden bugs।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) User না জানলে ভুল করবে, কিন্তু software ঠিকই থাকতে পারে। সমাধান training।
+   - (C) তার থেকে বের হওয়া তরঙ্গ ধরে তথ্য চুরি হতে পারে। এটি hardware-এর সমস্যা।
+   - (D) কর্মচারীর ভেতরের তথ্য ফাঁস করা হলো **insider threat**, মানে ভেতরের লোকের ঝুঁকি।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Vulnerability** = দুর্বলতা। **Threat** = যে বা যা ক্ষতি করতে পারে। **Risk** = ক্ষতি হওয়ার সম্ভাবনা ও তার পরিমাণ। **Exploit** = দুর্বলতা কাজে লাগানোর code বা কৌশল।
+   - **Patch** = bug ঠিক করার update।
+   - **Zero-day** = যে দুর্বলতার কথা নির্মাতা এখনো জানে না বা যার patch এখনো নেই।
+   - Software vulnerability-র উদাহরণ: buffer overflow, SQL injection, XSS।
 
    </blockquote>
    </details>
@@ -611,25 +848,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Malware.** A Trojan horse is a type of malware (malicious software) that pretends to be a useful program.
+   **সঠিক উত্তর: (B) Malware।** Trojan horse হলো ভালো program-এর ছদ্মবেশে থাকা ক্ষতিকর software, আর সব ক্ষতিকর software-এর সাধারণ নাম malware।
 
-   **Why it is right:** The name comes from the Greek story of the wooden horse that hid soldiers inside. In computing, a Trojan looks like a game, a free tool or a crack, so the user installs it willingly. Once running, it does harmful work in the background: opening a backdoor, stealing passwords or logging keystrokes. A Trojan **does not copy itself** to other files or computers. This is the main point that separates it from a virus and a worm, so the general term "malware" is the correct answer.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the others are wrong:**
-   - A) A virus attaches itself to other files and spreads when they run; a Trojan does not replicate.
-   - C) A worm spreads on its own across networks; a Trojan needs the user to install it.
-   - D) Spyware is a different malware type whose main goal is secret monitoring, although a Trojan may carry spyware.
+   **Malware** = **mal**icious soft**ware**, মানে ক্ষতি করার জন্য বানানো যেকোনো software। এটি একটি বড় পরিবারের নাম। Virus, worm, Trojan, spyware, ransomware সবাই এই পরিবারের আলাদা আলাদা সদস্য।
 
-   **Remember for the exam:**
+   নামটা এসেছে গ্রিক গল্প থেকে। Troy শহরের সামনে গ্রিকরা একটি বিশাল কাঠের ঘোড়া রেখে যায়। শহরের লোক উপহার ভেবে সেটি ভেতরে নেয়, আর রাতে তার পেট থেকে সৈন্য বেরিয়ে আসে। Trojan program-ও তেমন: game বা free tool ভেবে আপনি নিজেই install করেন, ভেতরে থাকে ক্ষতিকর code।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Trojan কি virus? না। Virus নিজের copy বানায়, Trojan বানায় না।
+   - ধাপ ২: Trojan কি worm? না। Worm নিজে নিজে ছড়ায়, Trojan-কে user নিজে চালায়।
+   - ধাপ ৩: তাহলে যে অপশনটি পরিবারের নাম, সেটিই নিরাপদ উত্তর: **Malware**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) অনেকে মুখে "Trojan virus" বলেন, কিন্তু প্রযুক্তিগতভাবে Trojan virus নয়।
+   - (C) Worm-এর ছড়াতে user-এর সাহায্য লাগে না।
+   - (D) Spyware নজরদারি করে। কোনো Trojan-এর ভেতরে spyware থাকতে পারে, তবে সব Trojan spyware নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
 
    | | Virus | Worm | Trojan |
    |---|---|---|---|
-   | Self-replicates? | Yes | Yes | No |
-   | Needs a host file? | Yes | No | No (it is its own program) |
-   | Needs user action? | Yes (run the file) | No | Yes (install it) |
-   | Main trick | Infects files | Spreads over network | Disguise |
+   | নিজের copy বানায়? | হ্যাঁ | হ্যাঁ | না |
+   | অন্য file-এর গায়ে লাগে? | হ্যাঁ | না | না |
+   | User-কে চালাতে হয়? | হ্যাঁ | না | হ্যাঁ |
+   | মূল কৌশল | file সংক্রমণ | network দিয়ে ছড়ানো | ছদ্মবেশ |
 
-   - **Malware** is the umbrella term: virus, worm, Trojan, spyware, adware, ransomware, rootkit, keylogger, logic bomb.
+   - যে Trojan attacker-কে দূর থেকে নিয়ন্ত্রণ দেয়, তার নাম **RAT** (Remote Access Trojan)।
 
    </blockquote>
    </details>
@@ -646,28 +894,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Stealth Virus.** A stealth virus hides itself from antivirus software, often by staying in memory and showing scanners the clean, original data.
+   **সঠিক উত্তর: (C) Stealth Virus।** যে virus memory-তে বসে antivirus-কে ভুল তথ্য দেখিয়ে নিজেকে লুকিয়ে রাখে, সেটি stealth virus।
 
-   **Why it is right:** A stealth virus takes control of the parts of the operating system that read files and disk sectors. When an antivirus program asks to read an infected file, the virus, already sitting in memory, intercepts the request and returns the old, uninfected version. The scanner sees nothing wrong. It may also hide the change in the file's size. This makes the virus very hard to detect. Booting from a clean disk, so the virus is not in memory, helps to find it.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the others are wrong:**
-   - A) A cluster virus changes directory/file table entries so that running a program first runs the virus; hiding in memory is not its key feature.
-   - B) A self-encrypting (encrypted) virus scrambles its own code to avoid signature matching, not by living in memory.
-   - D) A macro virus is written in a macro language and lives in documents such as Word or Excel files.
+   **Stealth** মানে গোপনে, চোখ এড়িয়ে চলা। আর **memory** (RAM) হলো computer-এর সেই জায়গা, যেখানে চালু program থাকে।
 
-   **Remember for the exam:**
+   Antivirus কীভাবে virus খোঁজে? Operating system-কে বলে, "এই file-টা পড়ে দাও", তারপর তাতে virus-এর চিহ্ন আছে কি না দেখে। Stealth virus ঠিক এই পড়ার মাঝখানে হাত দেয়।
 
-   | Virus type | Key feature |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Virus আগে থেকেই memory-তে চালু হয়ে বসে আছে (takes up residence in memory)।
+   - ধাপ ২: Antivirus infected file পড়তে চাইল। Virus সেই অনুরোধ মাঝপথে ধরে ফেলল।
+   - ধাপ ৩: সে file-এর আসল, পরিষ্কার রূপটি দেখিয়ে দিল। Antivirus ভাবল সব ঠিক আছে।
+
+   তাই প্রশ্নের "making hard to **detect**" কথাটিই stealth-এর চাবি। শুধু memory-তে থাকলে তাকে বলা হয় **resident virus**; সেটি অপশনে নেই। Stealth virus হলো এমন resident virus যে নিজেকে লুকায়ও।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Cluster virus disk-এর directory-তে file-এর ঠিকানা বদলে দেয়, যাতে program চালাতে গেলে আগে virus চলে।
+   - (B) Self-encrypting virus নিজের code encrypt করে রাখে, যাতে antivirus চেনা চিহ্ন না পায়। সেও লুকায়, তবে memory-তে বসে নয়, code-এর চেহারা পাল্টে।
+   - (D) Macro virus থাকে Word বা Excel-এর মতো document-এর macro-তে (ছোট program)।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Virus | চেনার উপায় |
    |---|---|
-   | Stealth | Hides changes from antivirus |
-   | Memory-resident | Stays in RAM and infects files that are opened |
-   | Polymorphic | Changes its code each time it spreads |
-   | Metamorphic | Rewrites its whole code each time |
-   | Encrypted | Code encrypted, small decryptor runs first |
-   | Macro | Lives in documents (Word/Excel macros) |
-   | Boot sector | Infects the boot sector / MBR |
-   | Multipartite | Infects both files and boot sector |
-   | File infector | Attaches to .exe / .com files |
+   | Resident | memory-তে থেকে যায় |
+   | Stealth | antivirus-কে পরিষ্কার রূপ দেখায় |
+   | Polymorphic | প্রতিবার ছড়ানোর সময় চেহারা বদলায় |
+   | Macro | document-এ থাকে |
+   | Boot sector | computer চালু হওয়ার অংশে থাকে |
+   | Multipartite | file আর boot sector দুটিই ধরে |
+
+   - Stealth virus ধরতে পরিষ্কার disk থেকে computer চালু করে scan করতে হয়। তখন virus memory-তে থাকে না, তাই ঠকাতেও পারে না।
 
    </blockquote>
    </details>
@@ -684,26 +944,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) Rootkit.** A rootkit is a set of hidden tools that gives an attacker administrator ("root") control, keeps a back door open and hides all traces of the break-in.
+   **সঠিক উত্তর: (b) Rootkit।** যে tool-এর সেট server-এ গোপন দরজা রাখে এবং attacker-এর চিহ্ন লুকিয়ে ফেলে, তার নাম rootkit।
 
-   **Why it is right:** The name joins *root* (the most powerful account in Unix/Linux) and *kit* (a set of tools). After an attacker gains access, he installs a rootkit. It replaces or changes system files and commands, or even the operating system *kernel* (the core of the OS), so that his files, processes and network connections do not show up in normal tools like `ls`, `ps` or Task Manager. It also leaves a back door so he can return. Because it hides inside the OS, a rootkit is very hard to remove; often the OS must be reinstalled.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the others are wrong:**
-   - a) RFID (Radio Frequency Identification) reads tags by radio waves, as in ID cards.
-   - c) TKIP (Temporal Key Integrity Protocol) is a Wi-Fi encryption protocol used in WPA.
-   - d) A web beacon is a tiny invisible image in a web page or email that tracks whether it was opened.
+   নামটি দুই ভাগে ভাঙুন:
 
-   **Remember for the exam:**
+   - **root:** Unix/Linux-এর সবচেয়ে ক্ষমতাবান account। এর হাতে পুরো system-এর নিয়ন্ত্রণ।
+   - **kit:** কয়েকটি যন্ত্রপাতির সেট, যেমন tool kit।
 
-   | Rootkit type | Where it hides |
+   অর্থাৎ root-এর ক্ষমতা ধরে রাখা আর লুকিয়ে থাকার জন্য কয়েকটি program-এর প্যাকেট।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রশ্নের তিনটি ইশারা মেলান:
+
+   - ধাপ ১: "**package** of unauthorized programs and tools" মানে kit।
+   - ধাপ ২: "create a **back door**" মানে পরে আবার ঢোকার গোপন পথ রাখা।
+   - ধাপ ৩: "**hide the trace** of entry" মানে ঢোকার চিহ্ন মুছে বা লুকিয়ে ফেলা। Rootkit operating system-কেই বদলে দেয়, তাই file বা চলমান process-এর তালিকায় attacker-এর program দেখা যায় না।
+
+   Backdoor খোলে এমন malware আরও আছে। কিন্তু চিহ্ন লুকানো rootkit-এর আসল পরিচয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) RFID (Radio Frequency Identification) radio তরঙ্গে tag পড়ে, যেমন অফিসের ID card।
+   - (c) TKIP (Temporal Key Integrity Protocol) হলো Wi-Fi-র WPA-তে ব্যবহৃত encryption-এর নিয়ম।
+   - (d) Web beacon হলো page বা email-এ রাখা অদৃশ্য ছোট ছবি, যা দিয়ে জানা যায় আপনি সেটি খুলেছেন কি না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Rootkit-এর ধরন | কোথায় লুকায় |
    |---|---|
-   | User-mode (application) | Replaces normal programs and libraries |
-   | Kernel-mode | Changes the OS kernel |
-   | Bootkit | Infects the boot loader / MBR |
-   | Firmware / BIOS | Lives in hardware firmware |
-   | Hypervisor (virtual) | Runs the OS inside its own virtual machine |
+   | User mode | সাধারণ program-এর স্তরে |
+   | Kernel mode | operating system-এর মূল অংশ **kernel**-এ |
+   | Bootkit | computer চালু হওয়ার code-এ, যেমন MBR |
+   | Firmware | BIOS বা hardware-এর ভেতরের software-এ |
 
-   - Detection: rootkit scanners, integrity checkers, booting from clean media.
+   - আক্রান্ত OS নিজের সম্পর্কে সত্যি বলে না, তাই পরিষ্কার boot disk থেকে scan করতে হয়।
+   - নিশ্চিত সমাধান অনেক সময় OS নতুন করে install করা। Firmware rootkit তাতেও থেকে যেতে পারে।
 
    </blockquote>
    </details>
@@ -720,32 +998,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) Falsification of web pages.** Integrity means data must not be changed without permission, and falsifying a web page changes its data.
+   **সঠিক উত্তর: (a) Falsification of web pages।** Integrity মানে তথ্য অবিকৃত থাকা, আর web page বদলে মিথ্যা বসালে ঠিক সেটিই নষ্ট হয়।
 
-   **Why it is right:** Information security has three main goals, called the **CIA triad**:
-   - **Confidentiality** – only authorised people can read the data.
-   - **Integrity** – the data stays correct and is not altered without permission.
-   - **Availability** – the data and services are ready when users need them.
+   **আগে বেসিকটা বুঝি**
 
-   When an attacker falsifies (alters) a web page, the content is no longer what the owner published. This is an attack on integrity. Hashes and digital signatures are used to detect such changes.
+   তথ্যের নিরাপত্তার তিনটি লক্ষ্য, একসঙ্গে **CIA triad**:
 
-   ![CIA triad showing Confidentiality, Integrity and Availability as the three goals of information security](images/computer-network-security-cia-triad.webp)
-   *Figure: The CIA triad. Source: GeeksforGeeks.*
+   - **C**onfidentiality: যার দেখার কথা শুধু সে-ই দেখবে।
+   - **I**ntegrity: তথ্য সঠিক থাকবে, অনুমতি ছাড়া কেউ বদলাবে না।
+   - **A**vailability: দরকারের সময় পাওয়া যাবে।
 
-   **Why the others are wrong:**
-   - b) Illegally copying stored data lets outsiders read it, so it breaks **confidentiality**; the data itself is not changed.
-   - c) A DoS attack that overloads the system breaks **availability**.
-   - d) Wiretapping (listening to communication) breaks **confidentiality**.
+   Exam-এর result দিয়ে ভাবুন। আগেভাগে কেউ দেখে ফেললে confidentiality গেল। কেউ নম্বর পাল্টে দিলে integrity গেল। Result-এর দিন website না খুললে availability গেল।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Goal | Attack that breaks it | Protection |
+   প্রতিটি অপশনে একটিই প্রশ্ন করুন: তথ্যের কী হলো?
+
+   | অপশন | কী হলো | কোনটি ভাঙল |
    |---|---|---|
-   | Confidentiality | Eavesdropping, sniffing, data theft | Encryption, access control |
-   | Integrity | Modification, falsification, MITM changes | Hashing, MAC, digital signatures |
-   | Availability | DoS / DDoS, hardware failure | Redundancy, backups, load balancing |
+   | Falsification of web pages | লেখা **বদলে** গেল | **Integrity** |
+   | Illegal copy of data | অন্যের হাতে গেল, বদলায়নি | Confidentiality |
+   | DoS attack | সেবা বন্ধ হলো | Availability |
+   | Wiretapping | কেউ আড়ি পেতে শুনল | Confidentiality |
 
-   - Stallings' terms: **interception** → confidentiality, **modification** and **fabrication** → integrity, **interruption** → availability.
+   **Falsification** মানে জাল বা মিথ্যা করা, তাই উত্তর (a)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Copy করলে আসল data অক্ষত থাকে, শুধু গোপনীয়তা নষ্ট হয়।
+   - (c) DoS অতিরিক্ত চাপে system অচল করে, তথ্য পাল্টায় না।
+   - (d) Wiretapping হলো যোগাযোগে আড়ি পাতা, শুধু শোনা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - বদলানো = **Integrity**, দেখা বা copy = **Confidentiality**, বন্ধ করা = **Availability**।
+   - Integrity রক্ষা বা যাচাই করে: hash, MAC, digital signature।
+   - Confidentiality রক্ষা করে: encryption, access control।
+   - Availability রক্ষা করে: backup, redundancy (বাড়তি server রাখা)।
 
    </blockquote>
    </details>
@@ -799,21 +1088,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) World Informatix Cyber Security.** After the February 2016 heist, the Bangladesh Bank governor hired World Informatix Cyber Security, a US-based firm, to lead incident response, vulnerability assessment and remediation.
+   **সঠিক উত্তর: (d) World Informatix Cyber Security।** Bangladesh Bank-এর গভর্নর তদন্ত ও সামাল দেওয়ার কাজে এই মার্কিন প্রতিষ্ঠানকেই যুক্ত করেছিলেন।
 
-   **Why it is right:** In the **Bangladesh Bank cyber heist**, attackers broke into the bank's systems and sent fake payment orders through the **SWIFT** network to the bank's account at the **Federal Reserve Bank of New York**. They tried to move about US$951 million. About US$101 million went out: US$81 million to accounts in the **Philippines** (RCBC bank) and US$20 million to **Sri Lanka**, which was later recovered. To investigate and clean up, the governor engaged World Informatix Cyber Security (headed by Rakesh Asthana).
+   **আগে বেসিকটা বুঝি**
 
-   **Why the others are wrong:**
-   - a) Fortinet is a security vendor (firewalls), not the firm hired here.
-   - b) Zacco is not linked to this incident.
-   - c) Palo Alto Networks is a security vendor, not the firm hired here.
+   প্রশ্নের কঠিন শব্দগুলো:
 
-   **Remember for the exam:**
-   - Date: 4–5 February 2016.
-   - Channel: SWIFT (Society for Worldwide Interbank Financial Telecommunication).
-   - Attackers blamed: the North Korea-linked **Lazarus Group** (per Symantec and BAE Systems).
-   - A spelling mistake ("fandation" for "foundation") in one order raised suspicion and stopped a larger loss.
-   - Governor Atiur Rahman resigned after the incident.
+   - **Security incident response:** হামলা হওয়ার পর পরিস্থিতি সামাল দেওয়া ও তদন্ত।
+   - **Vulnerability assessment:** system-এ কোথায় কোথায় দুর্বলতা আছে তা খুঁজে দেখা।
+   - **Remediation:** সেই দুর্বলতা ঠিক করা।
+
+   **SWIFT** হলো bank-গুলোর মধ্যে টাকা পাঠানোর নির্দেশ আদান-প্রদানের আন্তর্জাতিক network। Bangladesh Bank-এর ডলার জমা থাকে **Federal Reserve Bank of New York**-এ, আর নির্দেশ যায় SWIFT দিয়ে।
+
+   **মনে রাখার সহজ উপায়**
+
+   ঘটনাটি গল্পের মতো মনে রাখুন:
+
+   - 4-5 ফেব্রুয়ারি 2016, সাপ্তাহিক ছুটির সময়। Hacker-রা SWIFT দিয়ে 35টি ভুয়া নির্দেশ পাঠিয়ে প্রায় 951 million ডলার সরাতে চায়।
+   - 5টি নির্দেশ সফল হয়, বেরিয়ে যায় 101 million ডলার: 81 million **Philippines**-এ, 20 million **Sri Lanka**-য়।
+   - Sri Lanka-র নির্দেশে "Foundation" বানান ভুল ছিল ("Fandation")। এতে Deutsche Bank-এর সন্দেহ হয় এবং লেনদেন আটকে যায়। সেই 20 million ফেরত আসে।
+   - গভর্নর ডাকেন **World Informatix Cyber Security**-কে। তারা forensic তদন্তের জন্য সঙ্গে নেয় Mandiant-কে।
+
+   নামের সূত্র: আন্তর্জাতিক ঘটনা, তাই "**World**" Informatix।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Fortinet firewall বানানোর জন্য পরিচিত; এই দায়িত্ব তাদের ছিল না।
+   - (b) Zacco-র নাম এই ঘটনায় আসে না।
+   - (c) Palo Alto Networks-ও firewall ও নিরাপত্তা পণ্যের প্রতিষ্ঠান, এই দায়িত্বে ছিল না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - চেষ্টা 951 million, বেরিয়েছে 101 million, Philippines-এ 81 million, Sri Lanka-য় 20 million ডলার।
+   - তখনকার গভর্নর **আতিউর রহমান** 15 মার্চ 2016 পদত্যাগ করেন।
+   - সন্দেহভাজন: উত্তর কোরিয়া-সংশ্লিষ্ট **Lazarus Group** (Symantec ও BAE Systems-এর মতে)।
 
    </blockquote>
    </details>
@@ -830,25 +1138,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) Denial-of-service (DoS) attack.** A DoS attack floods a service from a single source with so many requests that it slows down badly or stops.
+   **সঠিক উত্তর: (a) Denial-of service(DoS) attack।** একটি উৎস থেকে request-এর বন্যা পাঠিয়ে সেবা বন্ধ বা খুব ধীর করে দেওয়াই DoS attack।
 
-   **Why it is right:** Every server can handle only a limited number of requests, connections and bytes per second. In a DoS attack, one attacking machine sends more traffic or requests than the target can handle, using up its bandwidth, memory or CPU. Real users then cannot get service. The key words in the question are **"single source"** and **"floods"**. If the same flood came from many machines at once, it would be a **DDoS** (Distributed Denial of Service) attack, usually run through a *botnet*.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the others are wrong:**
-   - b) Spoofing fakes an identity, such as a source IP or email address.
-   - c) Cross-site scripting (XSS) injects malicious scripts into web pages.
-   - d) Buffer overflow writes more data into a memory buffer than it can hold, to crash a program or run attacker code; it is not a traffic flood.
+   **Service** মানে এখানে server যে কাজ করে দেয়, যেমন web page দেখানো। প্রতিটি server-এর একটি সীমা আছে। ধরুন একটি server সেকেন্ডে 1,000টি request সামলাতে পারে। কেউ সেকেন্ডে 50,000টি ভুয়া request পাঠালে আসল user-এর request লাইনে আটকে যায়, অথবা server-ই বসে পড়ে।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
+
+   লম্বা বাক্যটি তিন টুকরা করুন:
+
+   - ধাপ ১: "**floods** it with so many requests" মানে request-এর বন্যা। বন্যা মানেই DoS জাতীয় attack।
+   - ধাপ ২: "stopped completely or operates at a significantly **reduced rate**" মানে সেবা বন্ধ বা ধীর। এটি Denial of Service-এর ফল।
+   - ধাপ ৩: "from a **single source**" মানে একটি মাত্র উৎস। তাই DoS, DDoS নয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Spoofing মানে পরিচয় নকল করা, যেমন ভুয়া IP address। DoS-এ সাহায্য করতে পারে, কিন্তু নিজে বন্যা নয়।
+   - (c) XSS web page-এ ক্ষতিকর script ঢোকায়।
+   - (d) Buffer overflow মানে memory-র একটি ঘরে তার ধারণক্ষমতার বেশি data ঢোকানো, যাতে পাশের জায়গা নষ্ট হয়। এখানে request-এর সংখ্যা নয়, data-র আকারই অস্ত্র।
+
+   **পরীক্ষার জন্য মনে রাখুন**
 
    | | DoS | DDoS |
    |---|---|---|
-   | Sources | One machine | Many machines (botnet) |
-   | Ease of blocking | Easy (block one IP) | Hard |
-   | Strength | Lower | Much higher |
+   | উৎস | একটি | একসঙ্গে অনেক |
+   | ঠেকানো | সহজ, ওই একটি উৎস block করলেই চলে | কঠিন, একটি block করলে লাভ নেই |
+   | সাধারণ অস্ত্র | একটি machine | botnet |
 
-   - DoS attacks the **availability** part of the CIA triad.
-   - Examples: SYN flood, ping flood, Ping of Death, Smurf, Teardrop, HTTP flood.
+   - DDoS-এর প্রথম D = **Distributed**, মানে ছড়ানো।
+   - দুটিই CIA triad-এর **Availability** নষ্ট করে।
+   - SYN flood ঠেকাতে **SYN cookies** কাজে লাগে।
 
    </blockquote>
    </details>
@@ -865,25 +1185,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) UDP.** UDP (User Datagram Protocol) just sends packets with no connection set-up, no acknowledgement and no retransmission, so the packets travel unprotected.
+   **সঠিক উত্তর: (D) UDP।** UDP packet পাঠিয়েই দায়িত্ব শেষ করে; পৌঁছাল কি না তার কোনো নিশ্চয়তা বা সুরক্ষা রাখে না।
 
-   **Why it is right:** UDP is a *connectionless* transport-layer protocol. It does not do a handshake before sending, does not number or acknowledge packets, and does not resend lost ones. It only adds a small 8-byte header (source port, destination port, length, checksum) and sends the data. So there is no guarantee that packets arrive, arrive in order or arrive only once. This makes UDP fast and light, which suits DNS, video streaming, VoIP and online games, but it gives no reliability or protection.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the others are wrong:**
-   - A) "OSL" is not a standard networking protocol.
-   - B) NAT (Network Address Translation) changes private IP addresses to a public one; it does not send data by itself.
-   - C) TCP is connection-oriented and reliable: it uses a three-way handshake, acknowledgements, retransmission and flow control.
+   Network-এ data ছোট ছোট টুকরায় যায়, প্রতিটি টুকরা একটি **packet**। এক program থেকে আরেক program-এ data নেওয়ার দুটি প্রধান নিয়ম (protocol) আছে:
 
-   **Remember for the exam:**
+   - **TCP** অনেকটা registered চিঠির মতো। আগে যোগাযোগ ঠিক করে, প্রাপ্তিস্বীকার নেয়, হারালে আবার পাঠায়।
+   - **UDP** সাধারণ চিঠি ডাকবাক্সে ফেলার মতো। ফেলে দিলেন, পৌঁছাল কি না জানার উপায় নেই।
 
-   | Feature | TCP | UDP |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নের "**unprotected**" কথাটি অস্পষ্ট। এখানে মানে ধরতে হবে "পৌঁছানোর নিশ্চয়তা ছাড়া", virus বা hacker থেকে সুরক্ষা নয়।
+   - ধাপ ২: UDP পাঠানোর আগে connection বানায় না (**connectionless**), প্রাপ্তিস্বীকার (ACK) নেয় না, হারানো packet আবার পাঠায় না, ক্রমও ঠিক রাখে না।
+   - ধাপ ৩: অপশনের মধ্যে এমন protocol শুধু UDP।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) OSL নামে পরিচিত কোনো network protocol নেই।
+   - (B) NAT (Network Address Translation) private IP address-কে public IP-তে বদলে দেয়। এটি data পাঠানোর নিয়ম নয়।
+   - (C) TCP নির্ভরযোগ্য: handshake, ACK, আবার পাঠানো, ক্রম ঠিক রাখা সবই আছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | | TCP | UDP |
    |---|---|---|
-   | Connection | Connection-oriented | Connectionless |
-   | Reliability | Reliable (ACK, retransmit) | Unreliable |
-   | Ordering | In order | No ordering |
-   | Header size | 20–60 bytes | 8 bytes |
-   | Speed | Slower | Faster |
-   | Used by | HTTP, FTP, SMTP, SSH | DNS, DHCP, SNMP, TFTP, VoIP |
+   | Connection | আগে বানায় | বানায় না |
+   | নির্ভরযোগ্য? | হ্যাঁ | না |
+   | ক্রম ঠিক থাকে? | হ্যাঁ | না |
+   | Header | 20-60 byte | 8 byte |
+   | ব্যবহার | HTTP, FTP, SMTP, SSH | DNS, DHCP, SNMP, VoIP, online game |
+
+   - UDP header-এ চারটি ঘর, প্রতিটি 2 byte: source port, destination port, length, checksum। মোট 4 × 2 = 8 byte।
+   - দুটিই **Transport Layer**-এর protocol।
 
    </blockquote>
    </details>
@@ -900,22 +1234,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b. Phishing.** Phishing is an email that pretends to come from a trusted source and contains links to malicious or fake websites.
+   **সঠিক উত্তর: (b) Phishing।** ভুয়া email-এর link দিয়ে user-কে ক্ষতিকর website-এ নিয়ে যাওয়াই phishing।
 
-   **Why it is right:** The attacker sends emails that look like they came from a bank, a courier or the company's IT team. The message usually creates urgency ("verify your account now") and contains a link. The link opens a fake login page that steals the password, or a site that installs malware. The word comes from "fishing": the email is the bait, and the user is the fish.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the others are wrong:**
-   - a. Viruses are malicious programs that attach to files; an email can carry one, but "an email with links to malicious sites" is the definition of phishing.
-   - c. Rogue access points are unauthorised Wi-Fi access points placed on a network.
-   - d. Man-in-the-middle is an attacker secretly placed between two parties to read or change their traffic.
+   **Malicious website** মানে ক্ষতিকর website। সেটি দুই কাজ করতে পারে: নকল login page দেখিয়ে password নেওয়া, অথবা computer-এ malware (ক্ষতিকর software) নামিয়ে দেওয়া।
 
-   **Remember for the exam:**
-   - **Spear phishing:** aimed at a specific person or team.
-   - **Whaling:** aimed at top executives.
-   - **Vishing:** phishing by voice call; **Smishing:** by SMS.
-   - **Pharming:** redirects users to a fake site through DNS or hosts-file poisoning, without needing a link.
-   - **Spam** is unwanted bulk email; phishing is spam with a fraudulent goal.
-   - Defences: awareness training, spam filters, SPF/DKIM/DMARC email checks, hovering over links before clicking, MFA.
+   User নিজে তো এমন site খুঁজে যাবে না। তাই attacker একটি টোপ পাঠায়: bank, courier বা অফিসের IT বিভাগের নামে একটি email, তাতে একটি link। মাছ ধরার (fishing) টোপের সঙ্গে মিল থেকেই নাম **phishing**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: মাধ্যম কী? "an **email** that is sent to users"।
+   - ধাপ ২: ভেতরে কী? "**web links**"।
+   - ধাপ ৩: ফল কী? "direct them to **malicious websites**"।
+
+   Email + link + ক্ষতিকর site, তিনটি একসঙ্গে মানেই phishing।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Virus নিজে একটি program, যা অন্য file-এর গায়ে লেগে ছড়ায়। Email-এর সঙ্গে আসতে পারে, কিন্তু email-টিকে virus বলে না।
+   - (c) Rogue access point হলো অনুমতি ছাড়া network-এ বসানো Wi-Fi device।
+   - (d) Man-in-the-middle-এ attacker দুই পক্ষের মাঝে বসে তাদের কথাবার্তা পড়ে বা বদলায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Spam** = অনাকাঙ্ক্ষিত গণ-email, বেশির ভাগ বিজ্ঞাপন। **Phishing** = ঠকানোর উদ্দেশ্যে পাঠানো email।
+   - নির্দিষ্ট মানুষকে লক্ষ্য করলে **spear phishing**, বড় কর্মকর্তাকে করলে **whaling**।
+   - Phone call-এ হলে **vishing**, SMS-এ হলে **smishing**।
+   - Email ছাড়া, DNS বদলে নকল site-এ নিলে **pharming**।
+   - বাঁচার উপায়: link-এ click করার আগে তার উপর mouse রেখে আসল ঠিকানা দেখা, সন্দেহ হলে নিজে ঠিকানা লিখে site-এ যাওয়া, MFA চালু রাখা।
 
    </blockquote>
    </details>
@@ -932,24 +1279,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b. Encryption.** Strong encryption makes captured traffic unreadable and any change detectable, so a man-in-the-middle attacker gains nothing useful.
+   **সঠিক উত্তর: (b) Encryption।** Data encrypt করা থাকলে মাঝখানে বসা attacker শুধু অর্থহীন অক্ষর পায়, পড়তে পারে না।
 
-   **Why it is right:** In a *man-in-the-middle (MITM)* attack, the attacker secretly places himself between two parties, for example through ARP spoofing on a LAN or a fake Wi-Fi hotspot. All traffic then passes through him, so he can read or change it. If the traffic is encrypted end to end, for example with **TLS/HTTPS**, **SSH**, **IPsec** or a **VPN**, the attacker sees only random-looking ciphertext and cannot change it without being noticed. Good encryption protocols also check the other side's identity with digital certificates, which stops the attacker from posing as the server. That is why encryption is treated as the most effective single control. (Authentication helps too, and real systems combine both, but authentication alone does not hide the data.)
+   **আগে বেসিকটা বুঝি**
 
-   **Why the others are wrong:**
-   - a. Authentication on its own proves identity at login but leaves the data readable on the wire.
-   - c. A popup blocker only stops browser pop-up windows.
-   - d. An ACL (Access Control List) allows or blocks traffic by address or port; it cannot stop someone reading traffic already passing through him.
+   **Man-in-the-middle (MITM)** attack-এ attacker দুজনের মাঝখানে গোপনে বসে পড়ে। দুজন ভাবে সরাসরি কথা বলছে, অথচ সব কথা যাচ্ছে attacker-এর হাত দিয়ে। সে পড়তে পারে, বদলাতেও পারে। ডাকপিয়ন চিঠি খুলে পড়ে আবার খাম আটকে দিলে যেমন হয়।
 
-   **Remember for the exam:**
+   **Encryption** মানে একটি key দিয়ে data এলোমেলো করে দেওয়া। সঠিক key ছাড়া কেউ আসল কথা ফিরে পায় না।
 
-   | MITM method | Defence |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Attacker মাঝখানে বসে গেছে, packet তার হাতে আসছেই। প্রশ্ন হলো, পেয়ে কী করতে পারবে?
+   - ধাপ ২: Encryption না থাকলে সে password, card number সব পড়ে।
+   - ধাপ ৩: Encryption থাকলে সে দেখে শুধু এলোমেলো data। তাই চুরি করেও লাভ নেই।
+
+   একটি কথা মনে রাখবেন: বাস্তবে encryption-এর সঙ্গে **authentication**-ও লাগে। নাহলে আপনি হয়তো attacker-এর সঙ্গেই encrypt করে কথা বলবেন! তাই **TLS** (HTTPS) encryption-এর সঙ্গে **certificate** দিয়ে server-এর পরিচয়ও যাচাই করে। তবে অপশন থেকে একটি বাছতে হলে, চুরি যাওয়া traffic অকেজো করে encryption-ই।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Authentication পরিচয় যাচাই করে, কিন্তু একা data লুকায় না। সবচেয়ে কাছের ভুল অপশন এটিই।
+   - (c) Popup blocker শুধু browser-এর বিরক্তিকর window আটকায়।
+   - (d) ACL (Access Control List) ঠিকানা বা port দেখে traffic যেতে দেয় বা আটকায়। অনুমোদিত traffic কেউ মাঝপথে পড়লে ACL টের পায় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | মাঝখানে বসার উপায় | প্রতিকার |
    |---|---|
-   | ARP spoofing / poisoning | Static ARP entries, Dynamic ARP Inspection |
+   | ARP spoofing (LAN-এ ভুয়া MAC জানানো) | static ARP entry, VPN |
    | DNS spoofing | DNSSEC |
-   | Evil twin Wi-Fi | WPA2/WPA3-Enterprise, VPN |
-   | SSL stripping (HTTPS → HTTP) | HSTS |
-   | Session hijacking | Encrypted, short-lived session tokens |
+   | Evil twin (ভুয়া Wi-Fi) | VPN |
+   | SSL stripping (HTTPS থেকে HTTP-তে নামানো) | HSTS |
+
+   - Encryption দেয় এমন protocol: TLS/HTTPS, SSH, IPsec।
 
    </blockquote>
    </details>
@@ -966,32 +1327,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Data diddling.** Data diddling means illegally changing data just before or while it is entered into a computer (or while it is processed or sent), so that processing gives a fraudulent result. Often the data is changed back afterwards to hide the fraud.
+   **সঠিক উত্তর: (C) Data diddling।** Data ঢোকানোর সময় বা তার আগে-পরে গোপনে বদলে দেওয়া, আর কাজ শেষে আগের মতো করে রাখাকে data diddling বলে।
 
-   The word "diddle" means to cheat. Data diddling is usually done by an **insider**: a data-entry clerk, cashier or programmer who already has access. Because the computer processes whatever it is given, the system works normally and the output looks correct, which is why the attack is hard to catch. Example: a payroll clerk raises his own salary figure while typing the monthly sheet, the salary is paid, and then he restores the original value. Other examples: changing exam marks before they are entered, editing invoice amounts, or a virus that quietly alters spreadsheet numbers. It attacks **integrity**, the "I" in the CIA triad. Defences include input validation, separation of duties (one person enters, another checks), audit trails and logs, checksums or hashes, and regular reconciliation.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **A) Eavesdropping** – secretly listening to or capturing data in transit (a passive attack). It reads data but does not change it; it breaks confidentiality.
-   - **B) Salami attack** – stealing many tiny amounts (a "slice" at a time), for example a fraction of a taka from thousands of bank accounts, so each loss is too small to notice but the total is big. The key idea is *many small thefts*, not changing data during entry. (Its money version is called *penny shaving*.)
-   - **D) Logic bomb** – malicious code hidden inside a program that "explodes" (deletes files, crashes systems) when a condition is met, such as a date or an employee's name being removed from payroll. A logic bomb triggered by a date is called a *time bomb*.
+   "Diddle" মানে ঠকানো। Computer-কে যে data দেওয়া হয়, সে সেটিকেই সত্যি ধরে হিসাব করে। তাই কেউ যদি ঢোকানোর সময়ই ভুল data দেয়, computer ঠিকঠাক কাজ করেও ভুল ফল দেবে।
 
-   **Remember for the exam**
+   প্রশ্নের **insider** মানে ভেতরের লোক, যেমন data entry করা কর্মচারী। তার হাতে বৈধ access আছে, তাই সন্দেহও কম হয়।
 
-   | Attack | Key idea | Usually done by | CIA element hit |
-   |---|---|---|---|
-   | Data diddling | Change data at input/processing, maybe restore later | Insider (clerk) | Integrity |
-   | Salami attack / penny shaving | Many very small thefts that add up | Insider programmer | Integrity |
-   | Logic bomb | Hidden code runs when a condition becomes true | Disgruntled insider | Integrity / Availability |
-   | Time bomb | Logic bomb triggered by date/time | Insider | Integrity / Availability |
-   | Trojan horse | Useful-looking program with a hidden harmful part | Outsider | All |
-   | Trapdoor / backdoor | Secret way to bypass login | Programmer | Confidentiality |
-   | Eavesdropping / sniffing | Secretly capture traffic | Outsider | Confidentiality |
-   | Email bombing | Flood a mailbox with mail | Outsider | Availability |
-   | Web jacking | Take control of a website | Outsider | Integrity / Availability |
-   | Phishing | Fake message to steal credentials | Outsider | Confidentiality |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - Data diddling and salami attacks are classic **cyber crimes against property/finance** often listed in Indian and Bangladeshi cyber-law textbooks.
-   - Inside threats are dangerous because the attacker already has legal access; the best control is **separation of duties** plus **auditing**.
+   একটি উদাহরণ দিয়ে দেখি:
+
+   - ধাপ ১: বেতনের তালিকা লেখার সময় এক কর্মচারী নিজের বেতন 30,000 না লিখে 50,000 লিখল।
+   - ধাপ ২: Computer 50,000 ধরেই বেতন দিল।
+   - ধাপ ৩: টাকা পাওয়ার পর সে আবার 30,000 করে রাখল। পরে তালিকা দেখলে সব ঠিক মনে হবে।
+
+   প্রশ্নের "**changing it back afterwards**" কথাটি ঠিক ধাপ ৩, আর এটাই data diddling চেনার চাবি।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Eavesdropping মানে আড়ি পেতে শোনা বা পড়া। এতে data বদলায় না।
+   - (B) Salami attack মানে অনেক জায়গা থেকে খুব অল্প অল্প করে নেওয়া, যেমন হাজার হাজার account থেকে এক পয়সা করে। পাতলা পাতলা টুকরা কাটার মতো।
+   - (D) Logic bomb হলো program-এ লুকানো code, যা কোনো শর্ত মিললে ক্ষতি শুরু করে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | নাম | চেনার শব্দ |
+   |---|---|
+   | Data diddling | input-এর সময় data বদল, পরে আগের মতো করা |
+   | Salami attack | অনেক ছোট ছোট চুরি |
+   | Logic bomb | শর্ত মিললে চালু |
+   | Time bomb | নির্দিষ্ট তারিখ বা সময়ে চালু হওয়া logic bomb |
+
+   - Data diddling আঘাত করে **Integrity**-তে।
+   - প্রতিকার: input যাচাই, গুরুত্বপূর্ণ বদলে একাধিক ব্যক্তির অনুমোদন (**separation of duties**), কে কখন কী বদলাল তার রেকর্ড (**audit log**)।
 
    </blockquote>
    </details>
@@ -1010,27 +1380,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) data packets.** A firewall checks every data packet that enters or leaves the internal network and allows or blocks it according to its rules.
+   **সঠিক উত্তর: (d) data packets।** Network-এ সব কিছু packet হয়ে চলে, আর firewall ঢোকা ও বের হওয়া প্রতিটি packet পরীক্ষা করে।
 
-   **Why it is right:** Data on a network travels in small units called *packets*. Each packet has a header with the source IP, destination IP, protocol and port numbers. A firewall sits at the border between the trusted internal network and the untrusted internet. For each packet it compares these header fields (and, in advanced firewalls, the connection state or even the content) with a list of rules. Matching packets are allowed; others are dropped. This stops unauthorised access.
+   **আগে বেসিকটা বুঝি**
 
-   ![A firewall placed between the internal network (LAN) and the internet (WAN), checking all traffic that passes between them](images/computer-network-security-firewall-placement.webp)
-   *Figure: Firewall placement between the internal network and the internet. Source: GeeksforGeeks.*
+   - **Packet:** বড় data একবারে যায় না, ছোট ছোট টুকরা হয়ে যায়। প্রতিটি টুকরা একটি packet। এর সামনে থাকে **header**, যেখানে লেখা কোথা থেকে এসেছে, কোথায় যাবে।
+   - **Internal network:** অফিস বা বাড়ির নিজের network।
+   - **Firewall:** নিজের network আর internet-এর মাঝখানের পাহারাদার। তার কাছে নিয়মের একটি তালিকা (**ruleset**) থাকে।
 
-   **Why the others are wrong:**
-   - (a) "Emails users" is not what a firewall inspects; email filtering is done by mail gateways.
-   - (b) Updates are software patches, not the traffic the firewall examines.
-   - (c) Connections are tracked by stateful firewalls, but the basic unit a firewall examines is the packet.
+   ![Internal network (LAN) আর Internet (WAN)-এর মাঝখানে firewall](images/computer-network-security-firewall-placement.webp)
+   *সব traffic-কে মাঝখানের firewall পার হতে হয়।*
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Firewall type | OSI layer | Checks |
-   |---|---|---|
-   | Packet-filtering | Network (3) / Transport (4) | IP, port, protocol of each packet |
-   | Stateful inspection | 3–4 | Packet plus connection state |
-   | Circuit-level gateway | Session (5) | TCP handshake |
-   | Application / proxy | Application (7) | Content of the request |
-   | Next-generation (NGFW) | 3–7 | All of the above plus IPS, app awareness |
+   একটি packet এলে firewall কী দেখে:
+
+   - ধাপ ১: Source IP, মানে কে পাঠিয়েছে।
+   - ধাপ ২: Destination IP, মানে কার কাছে যাবে।
+   - ধাপ ৩: Protocol (TCP, UDP, ICMP) আর port number, মানে কোন ধরনের সেবা।
+   - ধাপ ৪: নিয়মের সঙ্গে মিলিয়ে যেতে দেয় অথবা আটকায়।
+
+   এই তথ্যগুলো থাকে packet-এর header-এ। তাই শূন্যস্থানে বসবে **data packets**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) "emails users" অর্থহীন একটি কথা। Email-ও network-এ packet হয়েই যায়।
+   - (b) Updates হলো software-এর নতুন সংস্করণ; firewall আলাদা করে সেটি পরীক্ষা করে না।
+   - (c) Connections একটু কাছাকাছি: stateful firewall connection-এর হিসাবও রাখে। কিন্তু পরীক্ষা হয় packet ধরে ধরে, তাই মৌলিক একক packet।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Packet filter:** প্রতিটি packet আলাদাভাবে দেখে, আগেরটির কথা মনে রাখে না (**stateless**)।
+   - **Stateful inspection:** চলমান connection-এর তালিকা মনে রাখে।
+   - ভেতরে আসা traffic ছাঁকা = **ingress filtering**, বাইরে যাওয়া traffic ছাঁকা = **egress filtering**।
+   - সাধারণ packet filter packet-এর ভেতরের লেখা দেখে না, শুধু header দেখে।
 
    </blockquote>
    </details>
@@ -1047,29 +1430,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Intrusion Detection System (IDS).** An IDS watches a copy of network traffic, raises an alert when it sees something suspicious, and does not block packets itself.
+   **সঠিক উত্তর: (d) Intrusion Detection System (IDS)।** IDS শুধু নজর রাখে আর বিপদ দেখলে জানায়, নিজে কোনো packet আটকায় না।
 
-   **Why it is right:** An IDS is placed *out of band*: it gets a copy of the traffic from a switch's SPAN (mirror) port or a network TAP, so it is not in the actual path of packets. Because of this it is **passive**. It can only detect and alert; an administrator must respond. An **IPS** (Intrusion Prevention System) is placed **inline**, directly in the traffic path, so it can drop or block bad packets automatically.
+   **আগে বেসিকটা বুঝি**
 
-   ![IDS placement: traffic from the internet passes through the firewall into the LAN, and the IDS is attached to the LAN to monitor traffic heading to the workstations](images/computer-network-security-ids-placement.webp)
-   *Figure: Typical IDS placement behind the firewall. Source: GeeksforGeeks.*
+   **Intrusion** মানে অনুমতি ছাড়া ঢুকে পড়া। এটি সামলাতে দুটি যন্ত্র আছে, নামও প্রায় একই:
 
-   **Why the others are wrong:**
-   - (a) A stateful firewall is inline and actively allows or drops packets.
-   - (b) An IPS is inline and drops malicious packets; that is the opposite of passive.
-   - (c) A proxy server sits in the middle of connections and forwards (or refuses) requests for clients.
+   - **IDS** = Intrusion **Detection** System। CCTV camera ও alarm-এর মতো: দেখে, সতর্ক করে।
+   - **IPS** = Intrusion **Prevention** System। দরজার পাহারাদারের মতো: দেখে, দরকার হলে আটকায়।
 
-   **Remember for the exam:**
+   প্রশ্নের শব্দ দুটি:
+
+   - **Inline:** traffic যে পথে যায়, ঠিক সেই পথের মাঝখানে বসা।
+   - **Passively monitor:** পথের বাইরে বসে traffic-এর একটি **copy** দেখা।
+
+   ![উপরে IDS switch থেকে traffic-এর copy পেয়ে শুধু alert দেয়; নিচে IPS পথের মাঝখানে বসে খারাপ packet ফেলে দেয়](images/computer-network-security-ids-vs-ips-0029.svg)
+   *IDS পথের পাশে, IPS পথের মাঝখানে। এখানেই মূল পার্থক্য।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: "passively monitor" মানে copy দেখে। Switch-এর **SPAN port** (যে port-এ traffic-এর copy পাঠানো হয়) এই copy দেয়।
+   - ধাপ ২: "alert administrators" মানে শুধু খবর দেয়।
+   - ধাপ ৩: "**without dropping** packets inline" মানে আটকায় না। তাই IPS বাদ, থাকে **IDS**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Stateful Firewall পথের মাঝখানে বসে নিয়ম মেনে packet আটকায়।
+   - (b) IPS inline বসে, খারাপ packet ফেলে দেয়। প্রশ্নের বর্ণনার ঠিক উল্টো।
+   - (c) Proxy Server user-এর হয়ে অন্য server-এর সঙ্গে কথা বলে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
 
    | | IDS | IPS |
    |---|---|---|
-   | Position | Out of band (copy of traffic) | Inline |
-   | Action | Detect and alert | Detect and block |
-   | Effect on speed | None | Can add delay |
-   | Wrong decision costs | Missed attack | Blocks good traffic |
+   | অবস্থান | পথের বাইরে (out-of-band) | পথের মাঝে (inline) |
+   | কাজ | ধরে ও জানায় | ধরে ও আটকায় |
+   | Network-এর গতি | কমায় না | ধীর হতে পারে |
 
-   - Detection methods: **signature-based** (matches known patterns, misses new attacks) and **anomaly-based** (flags unusual behaviour, more false positives).
-   - **NIDS** watches a network; **HIDS** watches one host. Snort and Suricata are popular open-source IDS/IPS.
+   - **Signature-based:** চেনা আক্রমণের নমুনার সঙ্গে মেলায়, তাই নতুন আক্রমণ ধরতে পারে না।
+   - **Anomaly-based:** স্বাভাবিকের বাইরে কিছু হলে ধরে, তবে ভুল alarm বেশি দেয়।
+   - **NIDS** পুরো network দেখে, **HIDS** একটি computer দেখে।
 
    </blockquote>
    </details>
@@ -1086,20 +1486,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) A network security system that filters network traffic.** A firewall is hardware or software that allows or blocks network traffic based on a set of security rules.
+   **সঠিক উত্তর: (b) A network security system that filters network traffic।** Firewall নিয়ম মিলিয়ে network-এর traffic যেতে দেয় বা আটকে দেয়।
 
-   **Why it is right:** The name comes from buildings, where a firewall is a wall that stops fire from spreading. In networking, it is a barrier between a trusted network (your LAN) and an untrusted one (the internet). It examines incoming and outgoing packets and compares them with rules, for example "allow web traffic on port 443, block everything else". It can be a separate hardware device at the network edge, or software on one computer (such as Windows Defender Firewall).
+   **আগে বেসিকটা বুঝি**
 
-   **Why the others are wrong:**
-   - (a) A device for printing documents is a printer.
-   - (c) Software for making presentations is a tool like PowerPoint.
-   - (d) A device for storing data is a storage device such as a hard disk.
+   শব্দটি এসেছে দালান থেকে। দুই দালানের মাঝে আগুন-ঠেকানো দেয়ালকে বলে firewall, যাতে এক পাশের আগুন অন্য পাশে না ছড়ায়। Network-এও একই ধারণা: এক পাশে আপনার বিশ্বস্ত network, অন্য পাশে অচেনা internet, মাঝখানে firewall।
 
-   **Remember for the exam:**
-   - **Hardware (network) firewall:** protects a whole network; **software (host) firewall:** protects one computer.
-   - Types: packet-filtering, stateful inspection, application-level (proxy) gateway, circuit-level gateway, next-generation firewall (NGFW).
-   - **DMZ** (demilitarized zone): a separate zone between two firewalls for public servers such as web and mail servers.
-   - A firewall cannot stop attacks that do not pass through it, such as an infected USB drive or an insider.
+   - **Traffic** মানে network দিয়ে আসা-যাওয়া করা data।
+   - **Filter** মানে ছাঁকা: ভালোটা যাবে, খারাপটা আটকাবে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Administrator নিয়ম লিখে দেন, যেমন "port 443-এর web traffic যাবে, বাকি সব বন্ধ"।
+   - ধাপ ২: কোনো packet এলে firewall নিয়মগুলো উপর থেকে নিচে মেলায়।
+   - ধাপ ৩: মিললে নিয়ম অনুযায়ী ছাড়ে বা আটকায়। এটাই "filters network traffic"।
+
+   Firewall আলাদা যন্ত্র হতে পারে, আবার computer-এর software-ও হতে পারে (যেমন Windows Defender Firewall)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Document ছাপায় printer।
+   - (c) Presentation বানায় PowerPoint-এর মতো software।
+   - (d) Data জমা রাখে hard disk, SSD-র মতো storage device।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Network firewall** পুরো network বাঁচায়, **host-based firewall** একটি computer বাঁচায়।
+   - প্রধান ধরন: packet filter, stateful inspection, circuit-level gateway, application-level (proxy) gateway, next-generation firewall (NGFW)।
+   - Firewall-এর তিনটি কাজ: **accept** (যেতে দেয়), **drop** (চুপচাপ ফেলে দেয়), **reject** (ফেলে দিয়ে sender-কে জানায়)।
+   - যে আক্রমণ firewall পার হয়ে আসে না, তা সে ঠেকাতে পারে না। যেমন infected USB drive বা ভেতরের লোক।
 
    </blockquote>
    </details>
@@ -1116,20 +1531,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) To protect a network from unauthorized access.** A firewall's job is to keep unwanted outsiders out of a network while letting allowed traffic through.
+   **সঠিক উত্তর: (b) To protect a network from unauthorized access।** অনুমতি নেই এমন কেউ যেন network-এ ঢুকতে না পারে, firewall বসানোর উদ্দেশ্য সেটাই।
 
-   **Why it is right:** A firewall checks all traffic that enters or leaves a network against rules set by the administrator. Rules can be based on IP address, port number, protocol or application. Traffic that breaks the rules is blocked. This stops hackers from reaching internal computers, closes unused ports, and can also stop internal programs (like malware) from calling out. It is an access-control and security device.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the others are wrong:**
-   - (a) A firewall does not make the internet faster; checking packets may even add a tiny delay.
-   - (c) Permanent data storage is the job of disks and storage systems.
-   - (d) Creating programs is done with compilers and IDEs.
+   **Unauthorized access** মানে অনুমতি ছাড়া ঢোকা। Internet-এ যুক্ত প্রতিটি computer-এ বাইরের যে কেউ যোগাযোগের চেষ্টা করতে পারে। Computer-এর একেকটি সেবা একেকটি **port**-এ চলে; port-কে ভাবুন দালানের নম্বর দেওয়া দরজা। যত দরজা খোলা, তত ঝুঁকি।
 
-   **Remember for the exam:**
-   - Default rule policies: **default deny** (block everything not allowed — more secure) and **default allow**.
-   - Inbound rules control traffic coming in; outbound rules control traffic going out.
-   - Common ports a firewall controls: HTTP 80, HTTPS 443, SSH 22, FTP 21, Telnet 23, SMTP 25, DNS 53, RDP 3389.
-   - Firewall = blocks by rules; IDS = detects and alerts; IPS = detects and blocks; antivirus = removes malware on a host.
+   Firewall ঠিক করে দেয় কোন দরজা দিয়ে কে আসতে পারবে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ধরুন অফিসে একটি web server আছে। বাইরের লোক শুধু website দেখবে, আর কিছু নয়।
+
+   | বাইরে থেকে কে কী চায় | Port | Firewall কী করে |
+   |---|---|---|
+   | Website দেখা (HTTPS) | 443 | যেতে দেয় |
+   | দূর থেকে login (SSH) | 22 | আটকায় |
+   | Windows-এর desktop নিয়ন্ত্রণ (RDP) | 3389 | আটকায় |
+
+   দরকারি কাজ চলল, অথচ অচেনা কেউ ভেতরে ঢোকার পথ পেল না। এই সুরক্ষাই firewall-এর **purpose**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Firewall internet দ্রুত করে না। বরং প্রতিটি packet পরীক্ষা করতে সামান্য সময় লাগে।
+   - (c) স্থায়ীভাবে data রাখে hard disk বা SSD।
+   - (d) Program বানাতে লাগে editor, compiler ইত্যাদি।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Port: HTTP 80, HTTPS 443, FTP 21, SSH 22, Telnet 23, SMTP 25, DNS 53, RDP 3389।
+   - **Inbound rule** = ভেতরে আসা traffic-এর নিয়ম, **outbound rule** = বাইরে যাওয়া traffic-এর নিয়ম।
+   - Firewall নিয়ম মেনে আটকায়, IDS ধরে জানায়, IPS ধরে আটকায়, antivirus computer-এর file থেকে malware সরায়।
 
    </blockquote>
    </details>
@@ -1146,27 +1578,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Monitor network traffic.** A firewall monitors and controls incoming and outgoing network traffic based on predefined security rules.
+   **সঠিক উত্তর: (b) Monitor network traffic।** Firewall network-এর আসা-যাওয়া করা data-র উপর নজর রাখে এবং নিয়ম মেনে তা নিয়ন্ত্রণ করে।
 
-   **Why it is right:** Every packet that passes the firewall is checked: where it comes from, where it is going, which protocol and port it uses. Based on the rules, the firewall allows it, blocks it, and can log it. Watching and filtering traffic in this way protects the network from unauthorised access and many attacks. Firewall logs also help administrators see what is happening on the network.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the others are wrong:**
-   - (a) Storing data is the job of storage devices and databases.
-   - (c) Compiling programs is the job of a compiler.
-   - (d) Creating backups is done by backup software and storage systems.
+   **Network traffic** মানে network দিয়ে চলা সব data, যেমন রাস্তার গাড়ি। **Monitor** মানে নজর রাখা। Firewall হলো রাস্তার check post: প্রতিটি গাড়ির কাগজ দেখে, ঠিক থাকলে ছাড়ে, না থাকলে আটকায়, আর খাতায় লিখে রাখে।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Device | Main job | OSI layer |
-   |---|---|---|
-   | Firewall | Filters traffic by rules | 3–7 |
-   | IDS | Detects and alerts | 3–7 |
-   | IPS | Detects and blocks inline | 3–7 |
-   | Proxy server | Forwards requests for clients, can cache and hide them | 7 |
-   | Router | Forwards packets between networks | 3 |
-   | Switch | Forwards frames inside a LAN | 2 |
+   - ধাপ ১: Firewall প্রতিটি packet-এর (data-র ছোট টুকরা) source IP, destination IP, protocol আর port দেখে। এটাই monitoring।
+   - ধাপ ২: নিয়মের সঙ্গে মিলিয়ে ছাড়ে বা আটকায়।
+   - ধাপ ৩: ঘটনাটি **log**-এ (রেকর্ডের খাতায়) লিখে রাখতে পারে, যা পরে তদন্তে কাজে লাগে।
 
-   - The first firewalls (late 1980s) were simple packet filters; stateful firewalls came next; NGFWs add deep packet inspection and application awareness.
+   Firewall-এর পুরো কাজ আসলে "monitor **and control**"। অপশনে control কথাটি নেই, কিন্তু চারটির মধ্যে traffic নিয়ে কথা বলে শুধু (b)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Data জমা রাখে storage device বা database।
+   - (c) Program compile করে (মানুষের লেখা code-কে machine code বানায়) compiler।
+   - (d) Backup মানে data-র বাড়তি copy রাখা, সেটি করে backup software।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | যন্ত্র | মূল কাজ |
+   |---|---|
+   | Firewall | নিয়ম মেনে traffic ছাঁকে |
+   | IDS | আক্রমণ ধরে, শুধু জানায় |
+   | IPS | আক্রমণ ধরে, আটকায় |
+   | Router | এক network থেকে অন্য network-এ packet পাঠায় |
+   | Switch | একই LAN-এর ভেতরে data পৌঁছে দেয় |
+
+   - একই প্রশ্ন ঘুরিয়ে এলে "filter traffic", "block unauthorized access", "secure the network" সবই firewall-এর কাজ।
+   - অপশনে "control / filter" আর "monitor" দুটিই থাকলে control / filter বেশি সঠিক।
 
    </blockquote>
    </details>
@@ -1183,24 +1626,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) To host public-facing services (Web, Email) separate from the Internal LAN.** A DMZ (Demilitarized Zone) is a small, separate network where a company keeps the servers that people on the Internet must reach.
+   **সঠিক উত্তর: (b) To host public-facing services (Web, Email) separate from the Internal LAN।** বাইরের মানুষ যেসব server ব্যবহার করবে, সেগুলোকে ভেতরের network থেকে আলাদা জায়গায় রাখার জন্যই DMZ।
 
-   A company's web server, mail server and DNS server must answer requests from strangers on the Internet. That makes them the easiest machines to attack. If they sat inside the private LAN (Local Area Network), a hacker who broke into one of them would already be inside, next to the company's private computers and databases. So these public servers are placed in a separate zone between the Internet and the LAN, guarded by firewalls. Outsiders may reach the DMZ, but the firewall blocks them from going further into the LAN. If a DMZ server is hacked, the damage stays in the DMZ.
+   **আগে বেসিকটা বুঝি**
 
-   ![Dual-firewall DMZ: the router to the WAN connects to a front firewall; the DMZ with WWW, SMTP and DNS servers sits between the front firewall and a second firewall that protects the intranet LAN](images/computer-network-security-dmz-dual-firewall.png)
-   *Figure: A DMZ built with two firewalls; public WWW, SMTP and DNS servers sit in the DMZ, the private LAN sits behind the second firewall. Source: Wikimedia Commons.*
+   - **Internal LAN:** অফিসের ভেতরের নিজস্ব network, যেখানে কর্মচারীদের computer আর database থাকে।
+   - **Public-facing service:** যে সেবা internet-এর যে কেউ ব্যবহার করে, যেমন website বা mail server।
+   - **DMZ** (Demilitarized Zone): নামটি এসেছে দুই দেশের মাঝের সেই এলাকা থেকে, যেখানে সামরিক কার্যক্রম নিষিদ্ধ।
 
-   **Why the other options are wrong:**
-   - (a) The core database holds sensitive data, so it stays deep inside the internal network, never in the DMZ.
-   - (c) A DMZ is not a private link for one user's computer.
-   - (d) Testing viruses safely is done in a *sandbox* (an isolated test environment), not a DMZ.
+   বাড়ির বসার ঘরের কথা ভাবুন। অতিথি বসার ঘর পর্যন্ত আসেন, শোবার ঘরে যান না। DMZ হলো network-এর বসার ঘর।
 
-   **Remember for the exam:**
-   - DMZ is also called a *perimeter network* or *screened subnet*.
-   - Typical DMZ hosts: Web, Email (SMTP), DNS, FTP, VoIP servers.
-   - Single-firewall DMZ: one firewall with three interfaces (Internet, DMZ, LAN) — cheaper, but one point of failure.
-   - Dual-firewall DMZ: front (perimeter) firewall + back (internal) firewall — an attacker must break two devices.
-   - The name comes from the military buffer zone between two countries.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ![Internet থেকে front firewall পার হয়ে DMZ-তে web, mail ও DNS server; back firewall-এর ওপাশে LAN ও database](images/computer-network-security-dmz-two-firewalls-0033.svg)
+   *মাঝের হলুদ অংশটি DMZ: দুই firewall-এর মাঝখানে।*
+
+   - ধাপ ১: Website সবার জন্য খোলা রাখতেই হয়। তাই সেটির hack হওয়ার ঝুঁকিও বেশি।
+   - ধাপ ২: সেটি LAN-এর ভেতরে থাকলে, hack হলেই attacker database-এর পাশে পৌঁছে যেত।
+   - ধাপ ৩: DMZ-তে থাকলে attacker-কে আরও একটি firewall পার হতে হবে। ক্ষতি DMZ-তেই আটকে রাখার সুযোগ থাকে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) মূল database সবচেয়ে গোপন জিনিস, সেটি থাকে ভেতরের LAN-এ।
+   - (c) DMZ একজনের computer-কে internet দেওয়ার জন্য নয়।
+   - (d) নিরাপদে virus পরীক্ষা করার আলাদা জায়গার নাম **sandbox**।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - DMZ-এর অন্য নাম **perimeter network** বা **screened subnet**।
+   - DMZ-তে থাকে: Web, Mail, FTP, VoIP, DNS server।
+   - **এক firewall-এর DMZ:** অন্তত তিনটি interface লাগে (Internet, DMZ, LAN)। খরচ কম, কিন্তু সেটি ভাঙলেই সব শেষ।
+   - **দুই firewall-এর DMZ:** বেশি নিরাপদ, কারণ attacker-কে দুটি যন্ত্র ভাঙতে হয়। খরচও বেশি।
 
    </blockquote>
    </details>
@@ -1217,24 +1673,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Network.** A classic (packet-filtering) firewall works mainly at the Network layer (Layer 3), because it decides by looking at IP addresses in each packet.
+   **সঠিক উত্তর: (a) Network।** সাধারণ firewall সিদ্ধান্ত নেয় IP address দেখে, আর IP address হলো Network layer-এর জিনিস।
 
-   A *firewall* is a security system, hardware or software, that checks traffic going in and out of a network and allows or blocks it using a set of rules. The basic packet-filter firewall reads the packet header: source IP, destination IP, and protocol. IP addressing belongs to the Network layer, so textbooks and exam keys place the firewall there. Many firewalls also look at TCP/UDP port numbers (Transport layer, Layer 4), and advanced ones such as proxy firewalls and Web Application Firewalls look at the data itself (Application layer, Layer 7). But the standard one-word answer is the Network layer.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - (b) The Physical layer only moves raw bits over the cable; it cannot read addresses or rules.
-   - (c) The Data link layer deals with MAC addresses and frames inside one LAN; a firewall's main job is IP-level filtering between networks.
-   - (d) The Presentation layer handles data format, encryption and compression, not traffic filtering.
+   **OSI model** network-এর কাজকে সাতটি স্তরে (layer) ভাগ করে। প্রতিটি layer আলাদা জিনিস নিয়ে কাজ করে:
 
-   **Remember for the exam:**
+   - Layer 1, Physical: তার ও signal
+   - Layer 2, Data link: MAC address
+   - Layer 3, **Network: IP address**
+   - Layer 4, Transport: port number
+   - Layer 7, Application: HTTP, FTP-র মতো আসল data
 
-   | Firewall type | Works at | Checks |
-   |---|---|---|
-   | Packet filter | Network (L3) / Transport (L4) | IP address, port, protocol |
-   | Stateful inspection | L3–L4 | state of each connection |
-   | Circuit-level gateway | Session (L5) | TCP handshake validity |
-   | Proxy / Application gateway | Application (L7) | actual HTTP, FTP data |
-   | Next-generation firewall (NGFW) | L3–L7 | adds IPS, app awareness |
+   তাই কোনো যন্ত্র কোন layer-এ কাজ করে বুঝতে একটিই প্রশ্ন করুন: **সে কী দেখে সিদ্ধান্ত নেয়?**
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ![OSI-র সাত layer; packet filter firewall Network layer-এ IP address দেখে](images/computer-network-security-firewall-osi-layers-0034.svg)
+   *লাল দাগ দেওয়া ঘরটি দেখুন: সাধারণ firewall, মানে packet filter, এখানে কাজ করে।*
+
+   - ধাপ ১: প্রশ্নে শুধু "firewall" বলা আছে, কোন ধরনের তা বলা নেই। তখন ধরতে হয় সবচেয়ে মৌলিক ধরন, **packet filter**।
+   - ধাপ ২: Packet filter মূলত source IP আর destination IP দেখে। সঙ্গে port-ও দেখতে পারে।
+   - ধাপ ৩: IP address মানে Layer 3, অর্থাৎ **Network**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Physical layer শুধু bit বহন করে, সেখানে কোনো ঠিকানা নেই।
+   - (c) Data link layer-এ থাকে MAC address। Firewall-এর নিয়ম সাধারণত এই layer নিয়ে মাথা ঘামায় না।
+   - (d) Presentation layer data-র format, encryption, compression দেখে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Firewall | Layer |
+   |---|---|
+   | Packet filter | Network (3), সঙ্গে Transport (4)-এর port |
+   | Stateful inspection | 3 ও 4 |
+   | Circuit-level gateway | Session (5) |
+   | Proxy / application gateway | Application (7) |
+   | NGFW | 3 থেকে 7 |
+
+   - প্রশ্নে **proxy** বা **application** শব্দ থাকলে উত্তর Application layer, শুধু firewall থাকলে Network layer।
 
    </blockquote>
    </details>
@@ -1245,19 +1723,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A firewall monitors, filters and controls the incoming and outgoing network traffic according to a set of security rules.** It acts as a barrier between a trusted network (your LAN) and an untrusted network (the Internet).
+   **সঠিক উত্তর: Firewall নির্দিষ্ট নিয়ম মেনে network-এ ঢোকা ও বের হওয়া traffic পরীক্ষা করে এবং যেতে দেয় বা আটকায়।** এভাবে সে নিজের network-কে অচেনা internet থেকে আলাদা করে রাখে। (এই প্রশ্নে কোনো অপশন ছাপা নেই, তাই উত্তরটি বাক্যে দেওয়া হলো।)
 
-   Think of a firewall as a security guard at the gate of a building. Every *packet* (a small piece of data travelling on the network) that wants to enter or leave is checked against a rule list written by the administrator. For each packet the firewall does one of three things: *accept* it (let it pass), *reject* it (block it and tell the sender), or *drop* it (block it silently). Blocked or unusual traffic is logged so the admin can see attack attempts. In this way the firewall stops unauthorised access to the private network while letting normal traffic through.
+   **আগে বেসিকটা বুঝি**
 
-   ![A firewall placed between the internal network (LAN) and the Internet (WAN)](images/computer-network-security-firewall-placement.webp)
-   *Figure: A firewall sits between the internal network and the Internet. Source: GeeksforGeeks.*
+   দালানের গেটে একজন পাহারাদার ভাবুন। তার হাতে একটি তালিকা: কে ঢুকতে পারবে, কে পারবে না। Firewall network-এর সেই পাহারাদার।
 
-   **Remember for the exam:**
-   - A firewall can be **hardware** (a separate appliance) or **software** (e.g., Windows Defender Firewall).
-   - **Network firewall** protects a whole network; **host-based firewall** protects one computer.
-   - Firewall types: packet filter, stateful inspection, circuit-level gateway, proxy (application-level), NGFW.
-   - Default policy should be "deny" — whatever is not allowed by a rule is blocked.
-   - A firewall does not replace antivirus: it cannot reliably detect viruses hidden inside allowed traffic, and it cannot stop an attack that never passes through it.
+   - **Trusted network:** নিজের network (LAN), যাকে আমরা বিশ্বাস করি।
+   - **Untrusted network:** বাইরের network, সাধারণত internet।
+   - **Packet:** data-র ছোট টুকরা। পাহারাদার প্রতিটি packet দেখে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   Firewall-এর কাজগুলো এক এক করে:
+
+   - ধাপ ১, **পরীক্ষা:** packet কোথা থেকে এল, কোথায় যাবে, কোন port-এ যাবে তা দেখে।
+   - ধাপ ২, **সিদ্ধান্ত:** নিয়মের সঙ্গে মিলিয়ে তিনটির একটি করে।
+
+   | সিদ্ধান্ত | মানে |
+   |---|---|
+   | Accept | যেতে দেয় |
+   | Drop | চুপচাপ ফেলে দেয়, sender কিছু জানে না |
+   | Reject | ফেলে দেয় এবং sender-কে জানায় |
+
+   - ধাপ ৩, **রেকর্ড:** কী আটকাল তা log-এ লিখে রাখতে পারে।
+
+   লিখিত পরীক্ষায় এক লাইনে লিখুন: "A firewall monitors and controls incoming and outgoing network traffic based on security rules."
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Firewall **hardware** বা **software** দুই রকমই হয়।
+   - **Network firewall** পুরো network-কে, **host-based firewall** একটি computer-কে রক্ষা করে।
+   - ভালো নিয়ম **deny by default**: যা স্পষ্ট করে অনুমতি দেওয়া নেই, তা বন্ধ।
+   - Firewall antivirus-এর বদলি নয়। অনুমোদিত email-এর ভেতরে virus থাকলে সে নিশ্চিতভাবে ধরতে পারে না।
+   - ভেতরের লোকের আক্রমণও সে ঠেকাতে পারে না, কারণ সেই traffic firewall পার হয় না।
 
    </blockquote>
    </details>
@@ -1274,21 +1773,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) Application layer.** A proxy firewall understands application protocols like HTTP and FTP, so it filters traffic at the Application layer (Layer 7).
+   **সঠিক উত্তর: (d) Application layer।** Proxy firewall HTTP, FTP-র মতো আসল আবেদনটাই পড়ে দেখে, আর সেগুলো Application layer-এর জিনিস।
 
-   A *proxy firewall* (also called an *application-level gateway*) stands in the middle of the conversation. The client connects to the proxy, not directly to the server. The proxy reads the full request — for example, the URL in an HTTP request or the command in an FTP session — checks it against its rules, and only then opens its own, separate connection to the real server. Because it reads and judges the actual application data, it works at the top layer of the OSI model. This gives very fine control (block a website, block file uploads) but makes it slower than a simple packet filter.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - a) The Physical layer carries raw bits; no filtering decision is possible there.
-   - b) The Data link layer handles MAC addresses within one LAN; proxies do not work on frames.
-   - c) The Network layer is where the simple *packet-filter* firewall works (IP addresses), not the proxy.
+   **Proxy** মানে প্রতিনিধি, যে আপনার হয়ে কাজ করে। সাধারণ firewall গেটে দাঁড়িয়ে খামের ঠিকানা দেখে। Proxy firewall খাম খুলে চিঠি পড়ে, তারপর নিজে নতুন খামে পাঠায়।
 
-   **Remember for the exam:**
-   - Packet filter → Network layer; checks IP, port, protocol; fast, but cannot see content.
-   - Circuit-level gateway → Session layer; checks only that the TCP handshake is valid.
-   - Proxy / application gateway → Application layer; checks content; also called a *bastion host*.
-   - A proxy hides internal IP addresses, because the outside world only sees the proxy.
-   - Drawbacks of a proxy: slower, more complex to set up, needs a separate proxy for each protocol.
+   ![Client-এর connection proxy firewall পর্যন্ত, তারপর proxy থেকে web server পর্যন্ত আলাদা আরেকটি connection](images/computer-network-security-proxy-two-connections-0036.svg)
+   *একটির বদলে দুটি connection: client ও server কখনো সরাসরি যুক্ত হয় না।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: আপনি একটি website চাইলেন। Request গেল proxy-র কাছে।
+   - ধাপ ২: Proxy পুরো request পড়ল: কোন URL (web ঠিকানা), কোন command।
+   - ধাপ ৩: নিয়মে মিললে proxy নিজে server-এর সঙ্গে আলাদা connection খুলে page এনে দিল।
+   - ধাপ ৪: URL, HTTP, FTP command সবই **Application layer** (Layer 7)-এর বিষয়। তাই proxy firewall সেখানেই filter করে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Physical layer-এ শুধু bit ও signal, পড়ার মতো কিছু নেই।
+   - (b) Data link layer-এ MAC address থাকে।
+   - (c) Network layer-এ IP address দেখে কাজ করে সাধারণ **packet filter** firewall। গুলিয়ে ফেলার অপশন এটিই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Proxy firewall-এর আরেক নাম **application-level gateway**।
+   - সুবিধা: ভেতরের লেখা দেখতে পারে, আর ভেতরের IP address বাইরের কাছে গোপন থাকে।
+   - অসুবিধা: প্রতিটি packet বিস্তারিত পড়ে বলে **ধীর**, আর প্রতি ধরনের protocol-এর জন্য আলাদা proxy লাগে।
+   - তুলনা: packet filter = Network layer, circuit-level gateway = Session layer, proxy = Application layer।
 
    </blockquote>
    </details>
@@ -1305,21 +1817,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Securing the computer.** A firewall is a security tool: it protects a computer or network by blocking unauthorised traffic.
+   **সঠিক উত্তর: (A) Securing the computer।** Firewall ব্যবহারের আসল উদ্দেশ্য computer ও network-কে নিরাপদ রাখা।
 
-   A *firewall* checks every connection that tries to come into or go out of a computer. It compares the connection with a list of rules — for example, "allow web traffic on port 443, block everything else from outside". Traffic that breaks the rules is blocked. This keeps hackers, worms and unwanted programs from reaching the machine over the network. So its purpose is security, not doing the communication work itself.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - B) Data transmission is done by network devices and protocols (NIC, router, TCP/IP); a firewall only decides whether traffic may pass.
-   - C) Authentication (proving who a user is) is done with passwords, OTPs or certificates, not by a firewall.
-   - D) A firewall does log traffic, but monitoring is only a means to its real goal, which is security.
+   Firewall হলো hardware বা software, যা নিয়ম মিলিয়ে network-এর data যেতে দেয় বা আটকায়। আপনার নিজের computer-এও একটি থাকে, যেমন Windows Defender Firewall। বাইরের কেউ অনুমতি ছাড়া আপনার computer-এ যোগাযোগ করতে চাইলে এটি আটকে দেয়।
 
-   **Remember for the exam:**
-   - Firewall = barrier between a trusted network and an untrusted network (Internet).
-   - It works on rules: accept, reject, or drop each packet.
-   - Hardware firewall protects a whole network; software firewall protects one host.
-   - Firewall blocks; IDS (Intrusion Detection System) only detects and alerts; IPS (Intrusion Prevention System) detects and blocks.
-   - Firewall ≠ antivirus: an antivirus scans files on the computer for malware.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   এখানে দুটি অপশন কাছাকাছি: (A) আর (D)। তাই প্রশ্নের শব্দটি দেখুন: "**why** is Firewall used", মানে **কেন**।
+
+   - ধাপ ১: Firewall কী **করে**? Traffic দেখে, ছাঁকে।
+   - ধাপ ২: **কেন** করে? যাতে অচেনা কেউ ঢুকতে না পারে, অর্থাৎ নিরাপত্তার জন্য।
+   - ধাপ ৩: নজর রাখা হলো উপায়, নিরাপত্তা হলো উদ্দেশ্য। প্রশ্ন উদ্দেশ্য চেয়েছে, তাই **Securing the computer**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) Data আদান-প্রদান করে network card, তার, router ও TCP/IP-র মতো protocol। Firewall শুধু ঠিক করে কোনটি যাবে।
+   - (C) Authentication মানে আপনি কে তা যাচাই করা, যেমন password বা OTP দিয়ে। এটি firewall-এর মূল কাজ নয়।
+   - (D) Monitoring firewall-এর কাজের একটি অংশ মাত্র, শেষ লক্ষ্য নয়। তবে অপশনে "security" জাতীয় কিছু না থাকলে monitoring-ও সঠিক উত্তর হতে পারে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Firewall = বিশ্বস্ত network আর অবিশ্বস্ত network-এর মাঝের বাধা।
+   - **Hardware firewall** সাধারণত পুরো network, **software firewall** একটি computer রক্ষা করে।
+   - Firewall আর antivirus এক নয়: firewall network-এর traffic দেখে, antivirus computer-এর file-এ malware খোঁজে।
+   - IDS শুধু সতর্ক করে, IPS আটকায়ও।
 
    </blockquote>
    </details>
@@ -1336,19 +1859,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Unauthorized attack.** The main job of a firewall is access control: it stops unauthorised users and connections from entering a network.
+   **সঠিক উত্তর: (c) Unauthorized attack।** Firewall-এর মূল কাজ অনুমতি ছাড়া ঢোকা ঠেকানো; virus বা data-র ভেতরে লুকানো আক্রমণ সে নিশ্চিতভাবে ধরতে পারে না।
 
-   A *firewall* sits at the network boundary and checks each packet against rules (allowed IPs, ports, protocols). Anything not permitted is blocked, so an outsider cannot open an unauthorised connection to the protected machines. However, standard security references (for example NIST's firewall guide) say a firewall cannot reliably stop viruses hidden inside allowed traffic, such as an infected e-mail attachment, because the file can be compressed or encoded in many ways. It also cannot fully stop *data-driven attacks*, where harmful data or commands travel inside normal, allowed traffic and are run by the target program. So "All" overstates what a firewall does.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - (a) A data-driven attack hides inside permitted traffic, so a normal firewall lets it through.
-   - (b) Virus protection is the job of antivirus software; a firewall is not a virus scanner.
-   - (d) "All" is wrong because (a) and (b) are known limits of a firewall.
+   Firewall একজন গেটের পাহারাদার। সে দেখে কে আসছে আর তার ঢোকার অনুমতি আছে কি না। কিন্তু অনুমতি পাওয়া লোকের ব্যাগের ভেতরে কী লুকানো, সেটা সে সব সময় বোঝে না।
 
-   **Remember for the exam:**
-   - A firewall **can**: block unauthorised access, hide internal addresses (with NAT/proxy), log traffic, enforce policy.
-   - A firewall **cannot**: stop insider attacks that never cross it, stop viruses in allowed files, stop attacks that bypass it (e.g., a user's own modem), fix weak passwords.
-   - So a firewall is used together with antivirus, IDS/IPS and user training (*defence in depth*).
+   তিনটি আক্রমণের মানে:
+
+   - **Unauthorized attack:** অনুমতি নেই এমন কেউ বাইরে থেকে ঢুকতে চায়।
+   - **Virus attack:** file-এর গায়ে লেগে থাকা ক্ষতিকর program।
+   - **Data-driven attack:** নিরীহ চেহারার data, যার ভেতরে ক্ষতিকর নির্দেশ লুকানো। Data যে program খোলে, সে-ই সেই নির্দেশ চালিয়ে ফেলে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: অচেনা কেউ বন্ধ port-এ ঢুকতে চাইল। নিয়মে নেই, firewall আটকাল। অর্থাৎ (c) ঠেকানো যায়।
+   - ধাপ ২: অনুমোদিত email-এর সঙ্গে virus-ওয়ালা file এল। Email আসার অনুমতি আছে, তাই firewall যেতে দিল। File compress বা encode করা থাকলে ভেতরের virus চেনাও কঠিন।
+   - ধাপ ৩: Data-driven attack-ও একইভাবে অনুমোদিত data-র ভেতরে চলে আসে।
+   - তাই (a) আর (b) firewall-এর জানা সীমাবদ্ধতা, আর সেজন্য "All"-ও হয় না।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) অনুমোদিত traffic-এর ভেতরে থাকে বলে সাধারণ firewall ধরতে পারে না।
+   - (b) Virus ধরা antivirus-এর কাজ।
+   - (d) প্রথম দুটি ভুল, তাই সবগুলো একসঙ্গে সঠিক হতে পারে না। তাড়াহুড়ায় অনেকে এটিই দাগান।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Firewall **পারে**: অনুমতিহীন প্রবেশ ঠেকাতে, নিয়ম চালু রাখতে, log রাখতে।
+   - Firewall **পারে না**: ভেতরের লোকের (insider) আক্রমণ ঠেকাতে, নিজেকে পাশ কাটিয়ে আসা traffic ধরতে, virus-ওয়ালা file নিশ্চিতভাবে আটকাতে।
+   - আধুনিক NGFW-তে malware ধরার বাড়তি ব্যবস্থা থাকে, তবে মৌলিক firewall-এর প্রশ্নে উপরের উত্তরই চলে।
+   - তাই firewall-এর সঙ্গে antivirus, IDS/IPS রাখা হয়। কয়েক স্তরের এই সুরক্ষার নাম **defence in depth**।
 
    </blockquote>
    </details>
@@ -1365,27 +1906,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) IPS.** An IPS (Intrusion Prevention System) is a security device; routers, switches and hubs are connectivity devices.
+   **সঠিক উত্তর: (B) IPS।** IPS-এর একমাত্র কাজ আক্রমণ ধরে আটকানো; বাকি তিনটি network-এ যোগাযোগ করানোর যন্ত্র।
 
-   An *IPS* sits *inline*, which means all traffic must pass through it. It inspects every packet in real time and, when it finds an attack, it acts at once — it drops the bad packets, resets the connection, or blocks the attacker's IP address. It finds attacks by matching known attack patterns (*signatures*) or by spotting unusual behaviour (*anomalies*). Its only purpose is protection, so it is "security equipment".
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - A) A router forwards packets between different networks using IP addresses; its main purpose is routing, not security (even though it can hold simple access lists).
-   - C) A switch connects devices inside a LAN and forwards frames by MAC address.
-   - D) A hub simply repeats every incoming signal to all ports; it has no intelligence and no security.
+   Network-এর যন্ত্রকে দুই দলে ভাগ করুন:
 
-   **Remember for the exam:**
+   - **যোগাযোগের যন্ত্র:** computer-গুলোকে জোড়ে, data পৌঁছে দেয়। যেমন রাস্তা ও মোড়।
+   - **নিরাপত্তার যন্ত্র:** data খারাপ কি না দেখে। যেমন পুলিশের check post।
 
-   | Device | Purpose | Acts on threat? |
+   **IPS** মানে Intrusion Prevention System। **Intrusion** = অনুমতি ছাড়া অনুপ্রবেশ, **prevention** = ঠেকানো। নামেই কাজ লেখা আছে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   | যন্ত্র | মূল কাজ | দল |
    |---|---|---|
-   | Firewall | allow/block by rules | yes, blocks |
-   | IDS | detect and alert | no, passive |
-   | IPS | detect and block | yes, inline |
-   | UTM | firewall + IPS + antivirus in one box | yes |
-   | Router / Switch / Hub | connectivity | no |
+   | Router | এক network থেকে অন্য network-এ packet পাঠায়, IP address দেখে | যোগাযোগ |
+   | **IPS** | traffic-এর পথে বসে আক্রমণ খোঁজে, পেলে আটকায় | **নিরাপত্তা** |
+   | Switch | LAN-এর ভেতরে MAC address দেখে সঠিক device-এ data দেয় | যোগাযোগ |
+   | Hub | যা আসে সব port-এ ছড়িয়ে দেয় | যোগাযোগ |
 
-   - IDS = "alarm system"; IPS = "alarm + guard".
-   - NIPS protects a network; HIPS runs on one host.
+   "Security equipment" দলে আছে শুধু IPS।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Router-এ ACL (কে যেতে পারবে তার তালিকা) বসিয়ে কিছু traffic আটকানো যায়, কিন্তু তার মূল কাজ পথ দেখানো।
+   - (C) Switch-এ কিছু নিরাপত্তা setting থাকতে পারে, তবু মূল কাজ যোগাযোগ।
+   - (D) Hub কিছুই বাছাই করে না। সবার data সবাই পায়, তাই বরং কম নিরাপদ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - নিরাপত্তার যন্ত্র: Firewall, IDS, IPS, UTM।
+   - **IDS** = শুধু alarm। **IPS** = alarm + পাহারাদার।
+   - **UTM** (Unified Threat Management) = এক বাক্সে firewall, malware ধরা, অনুপ্রবেশ ঠেকানো ইত্যাদি।
+   - Layer: Hub = 1, Switch = 2, Router = 3।
 
    </blockquote>
    </details>
@@ -1402,51 +1956,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Snort.** Snort is a free, open-source Network Intrusion Detection and Prevention System (NIDS/IPS). It inspects packets in real time, compares them against a set of rules, and raises an alert (or blocks the traffic) when it sees an attack.
+   **সঠিক উত্তর: (B) Snort।** Snort চলমান packet-গুলো নিয়মের সঙ্গে মিলিয়ে দেখে এবং আক্রমণ মনে হলে সঙ্গে সঙ্গে alert দেয়।
 
-   An *intrusion* is any unauthorised attempt to get into or misuse a system. An **IDS** (Intrusion Detection System) is like a CCTV camera with an alarm: it watches traffic and warns you. An **IPS** (Intrusion Prevention System) is like a security guard: it sits *inline* (in the path of traffic) and can stop the bad packets itself. Snort can work as both. Martin Roesch created Snort in 1998; his company Sourcefire was bought by Cisco in 2013, and Cisco (through its Talos team) still develops it. The current version is Snort 3.
+   **আগে বেসিকটা বুঝি**
 
-   Snort runs in three modes:
-   - **Sniffer mode** (`snort -v`) – prints packets to the screen.
-   - **Packet logger mode** (`snort -l LOGDIR`) – saves packets to disk.
-   - **NIDS mode** (`snort -c snort.conf`) – checks traffic against rules and raises alerts.
+   - **Packet:** network-এ চলা data-র ছোট টুকরা।
+   - **Real time:** ঘটনা ঘটার সঙ্গে সঙ্গে, পরে নয়।
+   - **Intrusion:** অনুমতি ছাড়া ঢোকা বা ঢোকার চেষ্টা। যে system এটি ধরে তার নাম **IDS** (Intrusion Detection System)।
 
-   A Snort rule looks like this:
+   Snort একটি বিনামূল্যের open-source IDS। এটি IPS হিসেবেও চলে, মানে আক্রমণ আটকাতেও পারে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রশ্নে শর্ত দুটি: packet দেখতে হবে, আবার অনুপ্রবেশও **ধরতে** হবে।
+
+   | Tool | চলমান packet দেখে? | নিজে আক্রমণ চিনে জানায়? |
+   |---|---|---|
+   | Nessus | না, দুর্বলতা খোঁজে | না |
+   | **Snort** | **হ্যাঁ** | **হ্যাঁ** |
+   | Nmap | না, port খোঁজে | না |
+   | Wireshark | হ্যাঁ | না, মানুষকে দেখে বুঝতে হয় |
+
+   Snort কীভাবে চেনে? তাকে **rule** লিখে দিতে হয়, যেমন:
 
    ```
    alert tcp any any -> 192.168.1.0/24 23 (msg:"Telnet attempt"; sid:1000001;)
    ```
 
-   It means: raise an alert for any TCP traffic going to port 23 (Telnet) on the 192.168.1.0/24 network.
+   মানে: যেকোনো জায়গা থেকে `192.168.1.0/24` network-এর port 23-এ (Telnet) TCP traffic গেলে alert দাও।
 
-   ![IDS placement: traffic from the internet passes through the firewall into the LAN, and the IDS is attached to the LAN to monitor traffic heading to the workstations](images/computer-network-security-ids-placement.webp)
-   *Notice the IDS sits behind the firewall and watches a copy of the traffic going to the LAN.*
-   *Image: GeeksforGeeks*
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Why the other options are wrong:**
-   - **A) Nessus** – a *vulnerability scanner* by Tenable. It scans hosts for known weaknesses (missing patches, bad settings) and gives a report. It does not watch live traffic for intrusions.
-   - **C) Nmap** – a *port scanner* ("Network Mapper"). It actively probes hosts to find which are up, which ports are open, and which OS and services they run.
-   - **D) Wireshark** – a *packet analyzer* (sniffer). It captures and shows packets in detail so a human can study them, but it has no detection rules and raises no intrusion alerts.
+   - (A) Nessus হলো vulnerability scanner: system-এ পরিচিত দুর্বলতা খুঁজে report দেয়।
+   - (C) Nmap দেখে কোন computer চালু আর কোন port খোলা।
+   - (D) Wireshark packet ধরে বিস্তারিত দেখায়, কিন্তু আক্রমণ চিনে alert দেওয়া তার কাজ নয়। সবচেয়ে বেশি ভুল হয় এখানে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Tool | Category | Main job |
-   |---|---|---|
-   | Snort | NIDS / NIPS | Real-time, rule (signature) based intrusion detection |
-   | Suricata | NIDS / NIPS | Multi-threaded Snort alternative |
-   | Zeek (formerly Bro) | Network security monitor | Detailed traffic logs, behaviour analysis |
-   | OSSEC, Wazuh | HIDS | Host-based intrusion detection (logs, file changes) |
-   | Wireshark, tcpdump | Packet analyzer | Capture and inspect packets |
-   | Nmap | Port scanner | Find hosts, open ports, services, OS |
-   | Nessus, OpenVAS | Vulnerability scanner | Find known weaknesses |
-   | Metasploit | Exploitation framework | Penetration testing |
-   | Aircrack-ng | Wi-Fi tool | Crack WEP/WPA keys |
-   | John the Ripper, Hashcat | Password cracker | Crack password hashes |
-
-   - **NIDS** watches the network; **HIDS** watches one host (server or PC).
-   - **Signature-based** detection matches known attack patterns (fast, misses new attacks). **Anomaly-based** detection flags unusual behaviour (can catch zero-day attacks, more false alarms).
-   - **False positive** = alarm with no real attack. **False negative** = real attack missed (more dangerous).
-   - IDS is *passive* (out-of-band, alerts only); IPS is *active* (inline, blocks).
+   - Snort বানান **Martin Roesch**, 1998 সালে। 2013 সালে তার প্রতিষ্ঠান Sourcefire কিনে নেয় **Cisco**।
+   - Snort-এর তিন mode: **sniffer** (packet দেখায়), **packet logger** (file-এ জমায়), **NIDS** (আক্রমণ ধরে)।
+   - কাছাকাছি আরেকটি tool: Suricata।
+   - **False positive** = আক্রমণ নেই, তবু alarm। **False negative** = আক্রমণ হলো, কিন্তু ধরা পড়ল না। দ্বিতীয়টি বেশি বিপজ্জনক।
 
    </blockquote>
    </details>
@@ -1463,31 +2013,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Application layer (Layer 7).** A proxy firewall, also called an **application-level gateway (ALG)**, understands application protocols such as HTTP, FTP, SMTP and DNS. It reads the actual content of the traffic, so it works at the top layer of the OSI model.
+   **সঠিক উত্তর: (C) Application layer (Layer 7)।** Proxy firewall শুধু ঠিকানা নয়, ভেতরের আসল আবেদন পড়ে সিদ্ধান্ত নেয়, তাই সে সবচেয়ে উপরের layer-এ কাজ করে।
 
-   A proxy firewall stands *between* the user and the outside server and never lets them talk directly. The client connects to the proxy, the proxy checks the request (which website, which command, which file type), and if it is allowed, the proxy opens a **separate new connection** to the real server on the client's behalf. The reply comes back the same way and is checked again. Because it understands the application, it can block things like a specific URL, an FTP `PUT` command, a dangerous file attachment, or SQL injection inside a web request. Think of a post-office clerk who opens every parcel, checks what is inside, and then re-packs it in a new box before sending it on. The cost: this deep checking is slower than a simple packet filter, and you need a separate proxy for each protocol.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **A) Data link layer (Layer 2)** – deals with MAC addresses and frames. Filtering here is done by switches (MAC filtering, port security), not by proxy firewalls.
-   - **B) Physical layer (Layer 1)** – deals with bits, cables and signals. No firewall decides anything at this layer.
-   - **D) Network layer (Layer 3)** – where a **packet-filtering firewall** works, looking only at IP addresses (and usually ports and protocol). It cannot see what is inside the application data.
+   **OSI model** network-এর কাজকে সাত স্তরে ভাগ করে। নিচের দিকে তার ও ঠিকানা, উপরের দিকে মানুষের ব্যবহারের জিনিস: website, email, file।
 
-   **Remember for the exam**
+   **Proxy firewall** user আর server-এর মাঝে প্রতিনিধি হয়ে বসে। ডাকঘরের এমন একজন কর্মীর মতো, যিনি parcel খুলে ভেতরটা দেখে নতুন বাক্সে ভরে পাঠান।
 
-   | Firewall type | OSI layer(s) | What it checks | Speed | Security |
-   |---|---|---|---|---|
-   | Packet filtering (stateless) | 3 (and 4) | Source/destination IP, port, protocol, one packet at a time | Fastest | Lowest |
-   | Circuit-level gateway | 5 (Session) | TCP handshake / session is valid (e.g. SOCKS) | Fast | Medium |
-   | Stateful inspection | 3-4 | Packet + connection state table | Fast | Medium-high |
-   | Application-level gateway (proxy firewall) | **7** | Full application content | Slowest | High |
-   | Next-Generation Firewall (NGFW) | 3-7 | Stateful + deep packet inspection + IPS + app awareness | Varies | Highest |
-   | Web Application Firewall (WAF) | 7 | HTTP/HTTPS only (SQLi, XSS) | Varies | High for web apps |
+   ![OSI-র সাত layer; proxy firewall সবচেয়ে উপরে Application layer-এ](images/computer-network-security-proxy-osi-layer-0041.svg)
+   *লাল দাগ দেওয়া সবচেয়ে উপরের layer-টি proxy firewall-এর।*
 
-   - Proxy firewall = **application gateway** = **application-level gateway (ALG)**. It often runs on a hardened server called a **bastion host**.
-   - **Deep Packet Inspection (DPI)** means reading the payload, not just the header.
-   - A proxy firewall hides internal IP addresses because the outside server sees only the proxy's address.
-   - Circuit-level gateway works at the **session layer**; it does not look inside the data.
-   - Firewall architectures: screening router, dual-homed host, screened host, screened subnet (**DMZ**).
+   **এবার প্রশ্নটা সমাধান করি**
+
+   একটি request-এর কথা ধরুন: "FTP দিয়ে এই file-টা server-এ upload করো।"
+
+   - ধাপ ১: Packet filter দেখবে শুধু IP address আর port। কী করতে চাওয়া হচ্ছে তা বুঝবে না।
+   - ধাপ ২: Proxy firewall FTP বোঝে। তাই "download চলবে, upload চলবে না" এমন নিয়মও মানাতে পারে।
+   - ধাপ ৩: HTTP, FTP, SMTP হলো Application layer-এর protocol। যে এদের বোঝে, সে কাজ করে **Layer 7**-এ।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Data link layer-এ থাকে MAC address, সেখানে কাজ করে switch।
+   - (B) Physical layer-এ থাকে তার, signal ও bit।
+   - (D) Network layer-এ IP address দেখে কাজ করে **packet filtering** firewall।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | | Packet filter | Proxy firewall |
+   |---|---|---|
+   | Layer | 3 (সঙ্গে 4-এর port) | 7 |
+   | দেখে | header | ভেতরের লেখাও |
+   | গতি | দ্রুত | ধীর |
+   | Connection | সরাসরি | দুটি আলাদা connection |
+
+   - একই জিনিসের নাম: **application-level gateway (ALG)**, application-proxy gateway।
+   - **WAF** (Web Application Firewall)-ও Layer 7-এ কাজ করে, তবে শুধু web traffic-এর জন্য।
+   - **Deep packet inspection** = packet-এর header ছাড়িয়ে ভেতরের data-ও পড়া।
 
    </blockquote>
    </details>
@@ -1504,41 +2066,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Deny All (Default Deny / Whitelist).** A default-deny policy blocks every connection unless a rule clearly allows it. This is the recommended, most secure way to set up a firewall.
+   **সঠিক উত্তর: (B) Deny All (Default Deny / Whitelist)।** এই নীতিতে সব কিছু আগে থেকেই বন্ধ, শুধু তালিকায় যা লেখা আছে তা-ই যেতে পারে।
 
-   A firewall checks traffic against a list of rules from top to bottom. The first rule that matches decides what happens. But what if **no** rule matches? That is decided by the *default policy*:
-   - **Default deny** – "If I did not say yes, the answer is no." Only listed services (for example HTTPS on port 443 to the web server) get through. Everything else is dropped. This is also called **whitelisting** or **allow-listing**, and many firewalls put an invisible **implicit deny** rule at the end of the list (Cisco ACLs end with an implicit `deny any`; FortiGate has "implicit deny policy 0").
-   - **Default allow** – "If I did not say no, the answer is yes." Everything passes except what is blocked. It is easier but dangerous, because any new or forgotten service is exposed.
+   **আগে বেসিকটা বুঝি**
 
-   Think of a guest list at a wedding: only people whose names are on the list may enter (default deny), versus letting everyone in except a few people on a "banned" list (default allow). The first is safer. Default deny follows the **principle of least privilege**: give only the access that is truly needed.
+   Firewall-এর কাছে নিয়মের একটি তালিকা থাকে। সে উপর থেকে নিচে মেলায়, প্রথম যেটি মেলে সেটিই মানে। কিন্তু **কোনো নিয়মই না মিললে** কী হবে? সেই উত্তরটির নাম **default policy**।
 
-   ```
-   iptables -P INPUT DROP                       # default policy: drop everything
-   iptables -A INPUT -p tcp --dport 443 -j ACCEPT   # explicitly allow HTTPS
-   iptables -A INPUT -p tcp --dport 22 -s 10.0.0.0/8 -j ACCEPT  # allow SSH only from inside
-   ```
+   - **Default deny:** "হ্যাঁ বলিনি, তাই না।" বিয়ের দাওয়াতের মতো: তালিকায় নাম থাকলে ঢুকবেন, না থাকলে নয়। এই অনুমোদিত তালিকাই **whitelist**।
+   - **Default allow:** "না বলিনি, তাই হ্যাঁ।" শুধু নিষিদ্ধ তালিকার (**blacklist**) লোক আটকায়, বাকি সবাই ঢোকে।
 
-   **Why the other options are wrong:**
-   - **A) Implicit Allow (Permissive)** – the opposite: everything is allowed unless blocked (a blacklist). Easy but insecure.
-   - **C) Stateless Packet Filtering** – a *type* of firewall that checks each packet alone (IP, port, protocol) without remembering connections. It is a technique, not a default policy; it can be set to default allow or default deny.
-   - **D) Port Forwarding** – a NAT feature that sends traffic arriving on a public port to a specific internal device (for example public port 8080 to 192.168.1.10:80). It opens a path; it is not a deny-by-default policy.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   ![একটি packet দুটি নিয়মের সঙ্গে মেলানো হচ্ছে; কোনোটিতে না মিললে default নিয়মে DENY](images/computer-network-security-default-deny-flow-0042.svg)
+   *সবচেয়ে নিচের লাল ধাপটি default deny।*
 
-   | Term | Meaning |
-   |---|---|
-   | Default deny / whitelist / allow-list | Block all, allow only listed items (most secure) |
-   | Default allow / blacklist / deny-list | Allow all, block only listed items (less secure) |
-   | Implicit deny | Hidden final rule that drops anything not matched |
-   | Explicit deny | A rule you write yourself to block something (often to log it) |
-   | Least privilege | Give users/systems only the minimum access needed |
-   | Fail-secure (fail-closed) | If the firewall fails, it blocks traffic |
-   | Fail-open | If the device fails, it lets traffic pass (favours availability) |
+   - ধাপ ১: HTTPS-এর packet এল, port 443। প্রথম নিয়মে মিলল, তাই ALLOW।
+   - ধাপ ২: বাইরে থেকে Telnet-এর packet এল, port 23। কোনো নিয়মে মিলল না, তাই DENY।
+   - ধাপ ৩: প্রশ্নের "denies all traffic by default **except explicitly permitted**" ঠিক এই ছবিটাই।
 
-   - Firewall rules are processed **top to bottom, first match wins**, so put specific rules above general ones.
-   - Firewall actions: **allow/accept**, **deny/reject** (sends an error back), **drop/discard** (silently ignores).
-   - Ingress filtering = checks incoming traffic; egress filtering = checks outgoing traffic.
-   - Whitelisting is also used for applications (**application whitelisting**) and email senders.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Implicit Allow উল্টো নীতি: নিষেধ না থাকলে সব যায়।
+   - (C) Stateless Packet Filtering হলো firewall-এর একটি ধরন, যা প্রতিটি packet আলাদা করে দেখে। এটি policy নয়।
+   - (D) Port Forwarding router-এর একটি port-এ আসা traffic ভেতরের নির্দিষ্ট computer-এ পাঠায়। এতে পথ খোলে, বন্ধ হয় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - NIST-এর পরামর্শ **deny by default**। ভুলে যাওয়া বা নতুন কোনো সেবা তাতে আপনা-আপনি খোলা থাকে না।
+   - তালিকার শেষে না লেখা অদৃশ্য "বাকি সব বন্ধ" নিয়মের নাম **implicit deny**। Cisco ACL-এ এটি থাকে।
+   - নিয়ম উপর থেকে নিচে মেলে, তাই নির্দিষ্ট নিয়ম উপরে, সাধারণ নিয়ম নিচে রাখতে হয়।
+   - কাছাকাছি ধারণা **least privilege**: যতটুকু দরকার ঠিক ততটুকু অনুমতি।
 
    </blockquote>
    </details>
@@ -1557,21 +2114,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Salted hashing.** A *salt* is a random value added to each password before hashing, which makes ready-made rainbow tables useless.
+   **সঠিক উত্তর: (C) Salted hashing।** Hash করার আগে password-এর সঙ্গে random কিছু মিশিয়ে দিলে আগে থেকে বানানো তালিকা আর কাজে লাগে না।
 
-   A *hash function* turns a password into a fixed-length string (the hash) that cannot be turned back into the password. Systems store the hash, not the password. A *rainbow table* is a huge pre-computed list of "password → hash" pairs. If hashes are stored plainly, an attacker who steals them can look each one up in the table and find the passwords quickly. With salting, the system generates a different random salt for each user, joins it to the password, and hashes the result. Now the same password gives a different hash for every user, and a pre-computed table would have to be rebuilt for every single salt — which is not practical. The salt is stored next to the hash; it does not need to be secret.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - A) Plain-text storage gives every password away the moment the database leaks.
-   - B) Reversible encryption can be undone by anyone who steals the key, revealing all passwords.
-   - D) Base64 is only an *encoding* (a format change); anyone can decode it instantly.
+   - **Hash:** password-কে একটি নির্দিষ্ট দৈর্ঘ্যের এলোমেলো লেখায় বদলে দেওয়া। এটি একমুখী: hash থেকে password ফেরত পাওয়ার সূত্র নেই। তাই website আসল password না রেখে hash রাখে।
+   - **Rainbow table:** একই password-এর hash সব সময় একই হয়। এই সুযোগে attacker কোটি কোটি password-এর hash আগেই হিসাব করে রাখে। পরে চুরি করা hash মিলিয়ে password বের করে ফেলে।
+   - **Salt:** প্রত্যেক user-এর জন্য আলাদা একটি random মান, যা hash করার আগে password-এর সঙ্গে জোড়া হয়।
 
-   **Remember for the exam:**
-   - Hashing is one-way; encryption is two-way (reversible with a key); encoding has no key at all.
-   - Salt → unique per user, random, stored with the hash; defeats rainbow tables and shows nothing when two users share a password.
-   - *Pepper* → a secret value kept outside the database, added on top of the salt.
-   - Best password-hashing algorithms: Argon2, bcrypt, scrypt, PBKDF2 (deliberately slow).
-   - Fast hashes like MD5 or plain SHA-256 are poor choices for passwords.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ধরুন দুজন user-এরই password `123456`। SHA-256 দিয়ে hash-এর প্রথম 8 অক্ষর দেখি:
+
+   | | কী hash হলো | Hash-এর শুরু |
+   |---|---|---|
+   | Salt ছাড়া, rahim | `123456` | `8d969eef` |
+   | Salt ছাড়া, karim | `123456` | `8d969eef` |
+   | Salt `x7`, rahim | `x7123456` | `4b9350b4` |
+   | Salt `k2`, karim | `k2123456` | `5cedbe0d` |
+
+   - ধাপ ১: Salt ছাড়া দুটি hash একই। Table-এ `8d969eef...` থাকলে দুজনই ধরা।
+   - ধাপ ২: Salt দিলে একই password-এর hash আলাদা।
+   - ধাপ ৩: Attacker-কে এখন প্রতিটি salt-এর জন্য নতুন করে table বানাতে হবে, যা বাস্তবে অসম্ভবের কাছাকাছি।
+
+   (বোঝার জন্য salt ছোট রাখা হয়েছে, আসল salt অনেক লম্বা হয়।)
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Plain-text মানে password যেমন আছে তেমনই রাখা। Database চুরি হলেই সব শেষ।
+   - (B) Reversible encryption key দিয়ে ফেরানো যায়, তাই key চুরি হলে সব password বের হয়ে আসে।
+   - (D) Base64 শুধু লেখার ধরন বদলায়, কোনো key নেই। `123456` হয় `MTIzNDU2`, যা যে কেউ ফিরিয়ে আনতে পারে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Salt গোপন রাখতে হয় না, hash-এর পাশেই রাখা থাকে। শুধু প্রত্যেকের জন্য আলাদা হতে হয়।
+   - **Pepper** হলো সবার জন্য একটি গোপন মান, যা database-এর বাইরে রাখা হয়।
+   - Hashing একমুখী, encryption দ্বিমুখী, encoding-এ key-ই নেই।
+   - Password-এর জন্য ভালো algorithm: **Argon2id**, scrypt, bcrypt, PBKDF2।
 
    </blockquote>
    </details>
@@ -1588,21 +2167,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Use a unique salt and a password-hashing algorithm.** A random salt per user plus a slow password-hashing function makes each guess expensive and stops reuse of pre-computed tables.
+   **সঠিক উত্তর: (c) Use a unique salt and a password-hashing।** প্রত্যেকের আলাদা salt আর ইচ্ছা করে ধীর বানানো hash মিলে প্রতিটি অনুমানকে কঠিন ও সময়সাপেক্ষ করে তোলে। (ছাপায় শেষ শব্দটি বাদ পড়েছে; পুরো কথাটি হবে "password-hashing **algorithm**"।)
 
-   An *offline guessing attack* happens after an attacker steals the password database. They can now try millions of guesses per second on their own computer, with no login limits. Two things slow them down. First, a unique *salt* (random value) is added to each password before hashing, so identical passwords get different hashes and *rainbow tables* (pre-computed hash lists) stop working. Second, a special *password-hashing algorithm* such as Argon2id, bcrypt or scrypt is deliberately slow and can be tuned to take more time or memory. If one guess costs 100 milliseconds instead of a microsecond, cracking becomes far too slow.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - (a) Plaintext storage gives the attacker every password immediately.
-   - (b) Reversible encryption alone fails as soon as the key is stolen, and the key usually sits on the same server.
-   - (d) "None" is wrong because (c) is the standard, recommended practice.
+   Password অনুমান দুই জায়গায় হতে পারে:
 
-   **Remember for the exam:**
-   - Online attack → guessing at the login page; stopped by account lockout, CAPTCHA, rate limiting.
-   - Offline attack → guessing on a stolen hash file; slowed by salt + slow hash.
-   - Dictionary attack → tries common words; brute-force → tries every combination; rainbow table → looks up pre-computed hashes.
-   - Recommended: Argon2id (first choice), scrypt, bcrypt, PBKDF2.
-   - Adding a work factor (cost) makes the hash slower as hardware gets faster.
+   - **Online:** login page-এ বসে। কয়েকবার ভুল হলে account lock হয়ে যায়।
+   - **Offline:** attacker আগে password-এর database চুরি করেছে, এখন নিজের computer-এ বসে অনুমান করছে। সেখানে lock করার কেউ নেই।
+
+   প্রশ্ন offline নিয়ে। তাই সুরক্ষা থাকতে হবে জমা রাখা data-র ভেতরেই। দুটি জিনিস সেটি করে:
+
+   - **Hash:** password-কে একমুখীভাবে বদলে ফেলা। Attacker-কে তাই অনুমান করে hash বানিয়ে মিলিয়ে দেখতে হয়।
+   - **Salt:** প্রত্যেকের password-এর সঙ্গে জোড়া আলাদা random মান।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Salt-এর কারণে আগে থেকে বানানো hash-এর তালিকা (**rainbow table**) অকেজো। প্রত্যেকের hash আলাদা করে ভাঙতে হয়।
+   - ধাপ ২: বিশেষ password-hashing algorithm ইচ্ছা করেই ধীর। ধরুন একটি hash-এ 0.1 সেকেন্ড লাগে।
+   - ধাপ ৩: একটি computer-এ 10 লাখ অনুমানে লাগবে 1,000,000 × 0.1 = 100,000 সেকেন্ড, মানে প্রায় 28 ঘণ্টা, তাও শুধু একজনের জন্য। সাধারণ দ্রুত hash-এ এটি চোখের পলকে হয়ে যেত।
+
+   User login করেন দিনে এক-দুবার, তাই 0.1 সেকেন্ড তাঁর চোখে পড়ে না।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Plaintext মানে password খোলা অবস্থায় রাখা। অনুমানই করতে হয় না।
+   - (b) শুধু reversible encryption দিলে key চুরি হলেই সব password ফিরে পাওয়া যায়।
+   - (d) (c) সঠিক, তাই "None" হয় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - OWASP-এর পছন্দ: প্রথমে **Argon2id**, না থাকলে scrypt; পুরোনো system-এ bcrypt; FIPS নিয়ম মানতে হলে PBKDF2।
+   - **Work factor** = hash কতটা ধীর হবে তার মাপ। Computer দ্রুত হলে এটি বাড়ানো যায়।
+   - SHA-256 নিরাপদ hash, কিন্তু খুব **দ্রুত**, তাই একা password রাখার জন্য ভালো নয়।
+   - Account lockout শুধু online অনুমান ঠেকায়, offline নয়।
 
    </blockquote>
    </details>
@@ -1619,26 +2217,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) SHA-256.** SHA-256 (Secure Hash Algorithm, 256-bit) is a cryptographic hash function; the other three are encryption or key-exchange algorithms.
+   **সঠিক উত্তর: (c) SHA-256।** SHA-256 যেকোনো data থেকে নির্দিষ্ট দৈর্ঘ্যের একটি ছাপ বানায়; বাকি তিনটি encryption বা key নিয়ে কাজ করে।
 
-   A *cryptographic hash function* takes input of any size and produces a fixed-size output called a *digest*. It is one-way (you cannot get the input back from the digest), and a tiny change in the input changes the digest completely. SHA-256 always produces a 256-bit (32-byte) digest, usually written as 64 hexadecimal characters. Hashes are used to check *integrity* (was the file changed?), to store passwords, inside digital signatures, and in blockchains such as Bitcoin.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - (a) AES (Advanced Encryption Standard) is a *symmetric* block cipher — one shared key encrypts and decrypts.
-   - (b) RSA is an *asymmetric* (public-key) algorithm used for encryption and digital signatures.
-   - (d) Diffie-Hellman is a *key exchange* protocol; it lets two parties agree on a secret key, but it neither hashes nor encrypts data.
+   **Hash function** data-র আঙুলের ছাপ বানায়। ছোট শব্দ দিন বা পুরো বই দিন, ছাপের আকার একই থাকে। এই ছাপের নাম **digest**। **Cryptographic** hash function-এ আরও কিছু গুণ থাকতে হয়:
 
-   **Remember for the exam:**
+   - **একমুখী:** digest দেখে আসল data বের করা যায় না।
+   - **সামান্য বদলে সব বদল:** একটি অক্ষর পাল্টালেই digest পুরো আলাদা।
+   - **Collision কঠিন:** দুটি আলাদা data-র একই digest খুঁজে পাওয়া প্রায় অসম্ভব।
 
-   | Hash | Digest size | Status |
+   একটি অক্ষর বদলে দেখি:
+
+   | Input | SHA-256 digest-এর শুরু |
+   |---|---|
+   | `abc` | `ba7816bf8f01cfea...` |
+   | `abd` | `a52d159f262b2c6d...` |
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: SHA = Secure **Hash** Algorithm। নামেই hash আছে।
+   - ধাপ ২: 256 মানে digest 256 bit, অর্থাৎ 256 / 8 = 32 byte।
+   - ধাপ ৩: একটি hexadecimal অক্ষর 4 bit বোঝায়। তাই লিখলে হয় 256 / 4 = 64 অক্ষর।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) AES হলো **symmetric** encryption: একই key দিয়ে বন্ধ করা ও খোলা।
+   - (b) RSA হলো **asymmetric** encryption: public key আর private key আলাদা। Digital signature-এও লাগে।
+   - (d) Diffie-Hellman হলো **key exchange**: দুজনে খোলা network-এ কথা বলেই একটি গোপন key-তে একমত হওয়ার উপায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Hash | Digest | অবস্থা |
    |---|---|---|
-   | MD5 | 128 bits | broken |
-   | SHA-1 | 160 bits | broken (collisions found) |
-   | SHA-256 (SHA-2 family) | 256 bits | secure |
-   | SHA-512 | 512 bits | secure |
-   | SHA-3 | 224–512 bits | secure, newest standard |
+   | MD5 | 128 bit | ভাঙা, collision পাওয়া গেছে |
+   | SHA-1 | 160 bit | ভাঙা, collision পাওয়া গেছে |
+   | SHA-256 | 256 bit | নিরাপদ |
+   | SHA-512 | 512 bit | নিরাপদ |
 
-   - Symmetric: DES, 3DES, AES, Blowfish, RC4. Asymmetric: RSA, ECC, ElGamal, DSA. Key exchange: Diffie-Hellman.
+   - SHA-256 হলো **SHA-2** পরিবারের সদস্য, NSA-র নকশা, 2001 সালে প্রকাশিত।
+   - ব্যবহার: data বদলেছে কি না যাচাই (**integrity**), digital signature, Bitcoin।
+   - Hash-এ key লাগে না, আর একে "decrypt" করা যায় না।
 
    </blockquote>
    </details>
@@ -1655,20 +2274,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Salted Hash.** Storing a salted hash of each password, instead of the password itself, is the standard safe technique.
+   **সঠিক উত্তর: (c) Salted Hash।** এতে আসল password কোথাও জমা থাকে না, তাই database চুরি হলেও password সরাসরি ফাঁস হয় না।
 
-   A *hash* is a one-way function: it turns the password into a fixed string that cannot be turned back. When the user logs in, the system hashes the typed password and compares the two hashes; the real password is never stored. A *salt* is a random value, different for each user, added to the password before hashing. Because of the salt, two users with the same password get different hashes, and an attacker cannot use a *rainbow table* (a pre-computed list of hashes of common passwords) to crack them in bulk.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - (a) A text file stores passwords in readable form; anyone who opens the file sees them.
-   - (b) Encryption is two-way: if the key is stolen, all passwords can be decrypted. Passwords never need to be read back, so one-way hashing is the better choice.
-   - (d) Plain-text storage is the worst practice — one leak exposes every account.
+   "Salted Hash" কথাটিতে দুটি জিনিস আছে:
 
-   **Remember for the exam:**
-   - Hashing = one-way; encryption = two-way; encoding (Base64) = no security at all.
-   - Salt defeats rainbow tables and hides identical passwords.
-   - Slow password hashes: bcrypt, scrypt, Argon2, PBKDF2.
-   - Other password-security techniques: strong password policy, multi-factor authentication (MFA), account lockout after failed attempts.
+   - **Hash:** এমন একটি function-এর ফল, যা যেকোনো লেখাকে নির্দিষ্ট মাপের এলোমেলো লেখায় বদলে দেয়। এটি **one-way**: password থেকে hash বানানো সহজ, কিন্তু hash থেকে password ফেরানোর কোনো নিয়ম নেই।
+   - **Salt:** প্রতিটি user-এর জন্য আলাদা একটি random লেখা। Hash করার আগে এটি password-এর সঙ্গে মেশানো হয়।
+
+   তাহলে login কীভাবে হয়? আপনি password লিখলে system সেটিকে একই salt দিয়ে আবার hash করে, তারপর জমা থাকা hash-এর সঙ্গে মেলায়। মিললে ঢুকতে দেয়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ![Rina ও Karim-এর একই password bank123, কিন্তু salt আলাদা বলে database-এ জমা hash আলাদা](images/computer-network-security-salted-hash-same-password-0046.svg)
+   *ডান পাশের দুটি hash দেখুন: password একই, তবু মিল নেই।*
+
+   - ধাপ ১: শুধু hash রাখলে `bank123` যাদের password, সবার hash একই হতো। Attacker আগে থেকে বানানো hash-এর তালিকা (**rainbow table**) মিলিয়ে অনেকের password একসঙ্গে বের করত।
+   - ধাপ ২: Salt মেশালে প্রতিজনের hash আলাদা হয়, তাই ওই তৈরি তালিকা কাজে লাগে না।
+   - ধাপ ৩: অপশনের মধ্যে এই সুরক্ষা দেয় শুধু **Salted Hash**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Text file যে খুলবে, সে-ই সব password পড়তে পারবে।
+   - (b) Encryption **two-way**: key পেলে সব password আবার পড়া যায়। Password তো ফিরে পড়ার দরকারই নেই, তাই hash ভালো।
+   - (d) Plain text মানে password যেমন আছে তেমনই রাখা। এটিই সবচেয়ে খারাপ উপায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Hashing = one-way, encryption = two-way (key লাগে), encoding = কোনো গোপনীয়তা নেই।
+   - Salt গোপন রাখতে হয় না, hash-এর পাশেই থাকে। এর কাজ rainbow table ঠেকানো।
+   - Password-এর জন্য ধীর hash ভালো: Argon2id, scrypt, bcrypt, PBKDF2।
 
    </blockquote>
    </details>
@@ -1685,20 +2321,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Store passwords using salted hashing.** A database should keep only a salted, slow hash of each password, never the password itself.
+   **সঠিক উত্তর: (c) Store passwords using salted hashing।** Database চুরি হতে পারে ধরে নিয়েই password রাখতে হয়, আর salted hash চুরি হলেও আসল password সরাসরি জানা যায় না।
 
-   *Hashing* converts a password into a fixed-length value that cannot be reversed. At login, the server hashes the entered password with the same salt and compares the result with the stored hash. A *salt* is a random string, unique to each user, added before hashing. It makes every hash unique even when passwords repeat, and it defeats *rainbow tables* (huge pre-computed hash lists). For best protection, use an algorithm built for passwords — Argon2, bcrypt or scrypt — because they are intentionally slow, which makes guessing very costly for an attacker.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - (a) Plain text exposes every password the moment the database leaks.
-   - (b) Encryption only is reversible; whoever steals or misuses the key can read all passwords.
-   - (d) A text file is just plain-text storage in another place — equally unsafe.
+   ধরুন attacker পুরো `users` table নিয়ে গেছে। কোন উপায়ে রাখলে সে কী দেখবে?
 
-   **Remember for the exam:**
-   - Salt: random, unique per user, stored beside the hash, not secret.
-   - Pepper: an extra secret value kept outside the database.
-   - Avoid fast hashes (MD5, SHA-1, plain SHA-256) for passwords; they can be guessed billions of times per second on GPUs.
-   - Salting stops pre-computed attacks; a slow hash stops brute force and dictionary attacks.
+   | কীভাবে রাখা | চোর যা পায় |
+   |---|---|
+   | Plain text | সরাসরি `bank123` |
+   | Encryption | এলোমেলো লেখা, কিন্তু key পেলেই `bank123` |
+   | শুধু hash | এলোমেলো লেখা, তবে একই password-এর hash একই |
+   | Salt + hash | এলোমেলো লেখা, প্রতিজনের আলাদা |
+
+   - **Hash** হলো one-way রূপান্তর। এটি থেকে password ফেরানোর কোনো key নেই।
+   - **Salt** হলো প্রতি user-এর আলাদা random লেখা, যা hash করার আগে password-এ যোগ হয়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Login পরীক্ষা করতে আসল password জানার দরকার নেই। User যা লিখল, তার hash জমা hash-এর সঙ্গে মিললেই হয়।
+   - ধাপ ২: তাই ফেরানো যায় এমন কিছু (plain text বা encryption) রাখার ঝুঁকি নেওয়া অর্থহীন।
+   - ধাপ ৩: Salt থাকায় attacker-কে প্রতিটি password আলাদা করে অনুমান করতে হয়। তাই best method হলো **salted hashing**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Plain text-এ database ফাঁস মানেই সব password ফাঁস।
+   - (b) "encryption only" দেখতে নিরাপদ, কিন্তু একটি key চুরি হলে সব password একসঙ্গে খুলে যায়।
+   - (d) Text file-ও আসলে plain text, শুধু জায়গা আলাদা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Salt:** প্রতি user-এ আলাদা, hash-এর পাশে থাকে, গোপন নয়।
+   - **Pepper:** বাড়তি একটি গোপন মান, যা database-এর বাইরে আলাদা করে রাখা হয়।
+   - OWASP-এর প্রথম পছন্দ **Argon2id**, তারপর scrypt। পুরোনো system-এ bcrypt চলে।
+   - MD5, SHA-1 বা সাধারণ SHA-256 খুব দ্রুত। দ্রুত hash মানে attacker-ও দ্রুত অনুমান করতে পারে, তাই password-এ এগুলো ভালো নয়।
 
    </blockquote>
    </details>
@@ -1714,33 +2370,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: (i) Alice encrypts with Bob's public key; (ii) Bob decrypts with Bob's private key.** Anyone may use Bob's public key to lock a message, but only Bob's matching private key can unlock it, so only Bob can read it.
+   **সঠিক উত্তর: (i) encrypt করতে Bob-এর public key, (ii) decrypt করতে Bob-এর private key।** Message শুধু Bob পড়বেন, তাই এমন key দিয়ে বন্ধ করতে হবে যা কেবল Bob খুলতে পারেন। (প্রশ্নটি অপশন ছাড়া ছাপা হয়েছে, তাই উত্তরটি সরাসরি লেখা হলো।)
 
-   **Concept:** In *asymmetric key cryptography* (also called public-key cryptography), each person has a **pair** of mathematically linked keys:
+   **আগে বেসিকটা বুঝি**
 
-   - *Public key* — shared openly with everyone.
-   - *Private key* — kept secret by its owner only.
+   **Encryption** মানে পড়ার মতো message-কে এলোমেলো লেখায় (**ciphertext**) বদলানো। **Decryption** মানে সেটিকে আগের রূপে ফেরানো।
 
-   Whatever one key encrypts, only the other key of the same pair can decrypt. To send a secret to Bob, Alice must use a key that only Bob can "undo". That means she encrypts with **Bob's public key**, and Bob decrypts with **his own private key**. Even Alice cannot decrypt the ciphertext after sending it.
+   **Asymmetric key cryptography**-তে প্রত্যেক মানুষের এক **জোড়া** key থাকে:
 
-   ![Public-key encryption: plain text goes through an encryption algorithm using the receiver's public key, becomes cipher text, and the receiver's private key decrypts it back to plain text](images/computer-network-security-public-key-encryption.jpg)
-   *Figure: The receiver's public key (known to everyone) encrypts; only the receiver's private key decrypts. Source: GeeksforGeeks.*
+   - **Public key:** সবাইকে দেওয়া হয়। যেন একটি খোলা তালা, যে কেউ টিপে বন্ধ করতে পারে।
+   - **Private key:** শুধু মালিকের কাছে থাকে। যেন ওই তালার একমাত্র চাবি।
 
-   **Common mistakes:**
+   জোড়ার একটি key দিয়ে যা বন্ধ হয়, তা খোলে অন্যটি দিয়ে।
 
-   - Using Alice's private key to encrypt — that does not hide the message, because anyone can decrypt it with Alice's public key. That is how a *digital signature* works, not secrecy.
-   - Using Alice's public key — Bob does not have Alice's private key, so he could not decrypt.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
+   ![Alice Bob-এর public key দিয়ে encrypt করেন, ciphertext যায়, Bob নিজের private key দিয়ে decrypt করেন](images/computer-network-security-alice-bob-public-key-0048.svg)
+   *নিচের দুটি key দেখুন: দুটিই Bob-এর, Alice-এর কোনো key লাগেনি।*
 
-   | Goal | Encrypt / sign with | Decrypt / verify with |
+   - ধাপ ১: Alice চান শুধু Bob পড়ুক। Bob-এর কাছে গোপন আছে তাঁর নিজের private key।
+   - ধাপ ২: তাহলে message বন্ধ করতে হবে ওই private key-র জোড়া দিয়ে, মানে **Bob-এর public key** দিয়ে।
+   - ধাপ ৩: Bob সেটি খোলেন **নিজের private key** দিয়ে। পথে কেউ ধরলেও পড়তে পারে না, এমনকি Alice-ও ciphertext আর খুলতে পারেন না।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   এখানে অপশন নেই, তবে অন্য যে key-গুলো বেছে অনেকে ভুল করেন:
+
+   - Alice-এর private key দিয়ে বন্ধ করলে সবাই Alice-এর public key দিয়ে খুলতে পারবে। এতে গোপনীয়তা হয় না, হয় **digital signature**।
+   - Alice-এর public key দিয়ে বন্ধ করলে খুলতে Alice-এর private key লাগবে, যা Bob-এর কাছে নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | উদ্দেশ্য | পাঠানোর সময় | পাওয়ার পর |
    |---|---|---|
-   | Confidentiality (secret message to Bob) | Bob's public key | Bob's private key |
-   | Digital signature (prove Alice sent it) | Alice's private key | Alice's public key |
+   | গোপন রাখা | receiver-এর public key | receiver-এর private key |
+   | Digital signature | sender-এর private key | sender-এর public key |
 
-   - Asymmetric algorithms: RSA, ECC, Diffie–Hellman (key exchange), DSA.
-   - Symmetric algorithms (one shared key): AES, DES, 3DES.
-   - With $n$ users, asymmetric needs $2n$ keys; symmetric needs $n(n-1)/2$ keys.
+   - $n$ জন user হলে asymmetric-এ মোট $2n$টি key, symmetric-এ প্রতি জোড়ার জন্য একটি করে মোট $n(n-1)/2$টি key লাগে।
+   - Asymmetric: RSA, ECC, ElGamal। Symmetric: AES, DES, 3DES।
 
    </blockquote>
    </details>
@@ -1757,24 +2424,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) RSA.** RSA uses a pair of different keys — a public key and a private key — so it is an asymmetric algorithm.
+   **সঠিক উত্তর: (d) RSA।** চারটির মধ্যে শুধু RSA-তে দুটি আলাদা key লাগে: একটি public, একটি private।
 
-   In *asymmetric* (public-key) cryptography each person has two mathematically linked keys. The *public key* is shared with everyone; the *private key* is kept secret. Data encrypted with one key can only be decrypted with the other. RSA, named after Rivest, Shamir and Adleman (1977), is the best-known example. Its security rests on the fact that multiplying two large primes is easy, but factoring their product back into those primes is extremely hard. In *symmetric* cryptography, by contrast, one shared secret key is used both to encrypt and to decrypt.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - (a) DES (Data Encryption Standard) is symmetric: one 56-bit key.
-   - (b) AES (Advanced Encryption Standard) is symmetric: one 128, 192 or 256-bit key.
-   - (c) Triple DES applies DES three times, still with shared secret keys — symmetric.
+   Cryptography মানে তথ্যকে এমনভাবে বদলানো, যাতে key ছাড়া কেউ পড়তে না পারে। কয়টি key লাগে, তা দিয়ে algorithm দুই রকম:
 
-   **Remember for the exam:**
+   - **Symmetric:** বন্ধ করা আর খোলা, দুই কাজে **একই** গোপন key। যেমন বাসার দরজার চাবি: যার কাছে চাবি, সে তালা দিতেও পারে, খুলতেও পারে।
+   - **Asymmetric:** এক জোড়া key। **Public key** সবাই জানে, **private key** শুধু মালিকের কাছে।
 
-   | Symmetric (one key) | Asymmetric (key pair) |
-   |---|---|
-   | DES, 3DES, AES, Blowfish, Twofish, RC4, IDEA | RSA, ECC, ElGamal, DSA, Diffie-Hellman (key exchange) |
-   | fast, good for bulk data | slow, good for key exchange and signatures |
-   | problem: sharing the key safely | solves key distribution |
+   "Symmetric" মানে দুই পাশ সমান। এখানে দুই পাশের key সমান, তাই এই নাম।
 
-   - n users need n(n−1)/2 keys in symmetric systems but only 2n keys in asymmetric systems.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: DES, AES আর Triple DES একই পরিবারের। নামের শেষের "ES" মানে Encryption Standard, আর তিনটিই একই গোপন key দিয়ে encrypt ও decrypt করে।
+   - ধাপ ২: RSA নামটি এসেছে তিন আবিষ্কারকের নাম থেকে: **R**ivest, **S**hamir, **A**dleman (1977)। এতে public ও private key আলাদা।
+   - ধাপ ৩: তাই asymmetric হলো **RSA**। এর নিরাপত্তার ভিত্তি: দুটি বড় prime গুণ করা সহজ, কিন্তু গুণফল থেকে prime দুটি বের করা খুব কঠিন।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) DES symmetric, 56-bit key। এখন আর নিরাপদ নয়।
+   - (b) AES symmetric, 128, 192 বা 256-bit key। DES-এর জায়গায় এটি এসেছে।
+   - (c) Triple DES একই data-তে DES তিনবার চালায়, তাই এটিও symmetric।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | | Symmetric | Asymmetric |
+   |---|---|---|
+   | Key | একটি, দুই পক্ষের জানা | জোড়া: public + private |
+   | গতি | দ্রুত | ধীর |
+   | কাজ | বড় data encrypt | key পৌঁছানো, digital signature |
+   | উদাহরণ | DES, 3DES, AES, Blowfish, RC4 | RSA, ECC, ElGamal, DSA, Diffie-Hellman |
+
+   - Symmetric-এর বড় সমস্যা **key distribution**: গোপন key-টি অন্যজনের কাছে নিরাপদে পৌঁছানো।
 
    </blockquote>
    </details>
@@ -1791,22 +2473,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) RSA.** A digital signature needs a public/private key pair, and RSA is the most common public-key algorithm used to make one.
+   **সঠিক উত্তর: (b) RSA।** Digital signature বানাতে এমন algorithm লাগে যাতে public ও private দুটি key থাকে এবং যা দিয়ে sign করা যায়। অপশনের মধ্যে সেটি RSA।
 
-   A *digital signature* proves who sent a message and that it was not changed. The sender first runs the message through a *hash function* to get a short *digest*. Then the sender encrypts this digest with their own **private key** — the result is the signature. The receiver decrypts the signature with the sender's **public key** to get the digest back, hashes the received message again, and compares the two. If they match, the message is genuine and unchanged. Since only the sender holds the private key, nobody else could have made that signature.
+   **আগে বেসিকটা বুঝি**
 
-   ![Digital signature flow: sender hashes the message, encrypts the digest with the private key, sends message plus signature; receiver decrypts with the public key, recomputes the hash and compares digests](images/computer-network-security-digital-signature-working.webp)
-   *Figure: How a digital signature is created and verified. Source: GeeksforGeeks.*
+   কাগজে সই করলে দুটি জিনিস বোঝা যায়: কে সই করেছেন, আর কোন কাগজে করেছেন। **Digital signature** একই কাজ করে computer-এর message-এ।
 
-   **Why the other options are wrong:**
-   - (a) AES is a symmetric cipher; both sides share the same key, so it cannot prove which side made the signature.
-   - (c) DES is also symmetric, and old and weak.
-   - (d) Diffie-Hellman only lets two parties agree on a shared secret key; it does not sign anything.
+   - **Hash function:** message থেকে ছোট একটি "আঙুলের ছাপ" বানায়, যার নাম **digest**। Message-এর একটি অক্ষর বদলালেও digest বদলে যায়।
+   - **Private key:** শুধু sender-এর কাছে থাকে। এটি দিয়ে সই হয়।
+   - **Public key:** সবাই জানে। এটি দিয়ে সই যাচাই হয়।
 
-   **Remember for the exam:**
-   - Signature algorithms: RSA, DSA (Digital Signature Algorithm, used in DSS), ECDSA (elliptic-curve version).
-   - Sign with the **sender's private key**; verify with the **sender's public key**.
-   - Services: integrity, authentication, non-repudiation (not confidentiality).
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ![Sender digest-কে নিজের private key দিয়ে signature বানান; receiver public key দিয়ে digest ফিরে পান ও নিজে বানানো digest-এর সঙ্গে মেলান](images/computer-network-security-sign-and-verify-0050.svg)
+   *উপরের সারি sign করা, নিচের সারি verify করা। দুই সারিতে key দুটি আলাদা, কিন্তু মালিক একজনই।*
+
+   - ধাপ ১: সই এমন হতে হবে, যা শুধু একজন করতে পারেন কিন্তু সবাই যাচাই করতে পারেন। এর জন্য key-র **জোড়া** দরকার।
+   - ধাপ ২: AES ও DES-এ জোড়া নেই, একটিই key।
+   - ধাপ ৩: RSA ও Diffie-Hellman দুটিই public-key পরিবারের, কিন্তু sign করতে পারে **RSA**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) AES symmetric। দুই পক্ষের key একই, তাই সই কে করেছেন তা প্রমাণ হয় না।
+   - (c) DES-ও symmetric, একই সমস্যা। তার উপর এটি পুরোনো ও দুর্বল।
+   - (d) Diffie-Hellman দিয়ে দুজন একটি গোপন key ঠিক করেন (key exchange)। এটি message sign করে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Sign = **sender-এর private key**, verify = **sender-এর public key**।
+   - Signature algorithm: RSA, DSA, ECDSA, EdDSA। NIST-এর নতুন standard FIPS 186-5-এ নতুন signature বানাতে DSA আর অনুমোদিত নয়।
+   - Digital signature দেয় integrity, authentication ও non-repudiation। Message গোপন করে **না**।
 
    </blockquote>
    </details>
@@ -1823,20 +2519,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) RSA.** Digital signatures are built on public-key (asymmetric) cryptography, and RSA is the classic signature algorithm among these options.
+   **সঠিক উত্তর: (b) RSA।** Digital signature asymmetric algorithm দিয়ে তৈরি হয়, আর অপশনগুলোর মধ্যে RSA-ই sign করতে পারে।
 
-   To sign, the sender hashes the message to get a *digest* (a short fixed-size fingerprint) and then encrypts that digest with their **private key**. That encrypted digest is the signature. To check it, the receiver uses the sender's **public key** to recover the digest and compares it with a fresh hash of the message. A match proves the message came from the private-key owner and was not altered. RSA supports exactly this: anything "locked" with the private key can be "unlocked" only with the matching public key.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - (a) AES is a symmetric cipher. Both parties share one key, so a signature made with it could have come from either side — it cannot prove identity.
-   - (c) DES is symmetric too, with the same problem (and it is outdated).
-   - (d) Diffie-Hellman is a key-exchange method; it creates a shared secret but cannot sign or verify.
+   **Digital signature** হলো message-এর সঙ্গে জুড়ে দেওয়া একটি প্রমাণ: এটি অমুক পাঠিয়েছেন এবং পথে কেউ বদলায়নি।
 
-   **Remember for the exam:**
-   - Signature schemes: RSA, DSA (in the Digital Signature Standard, DSS), ECDSA, EdDSA.
-   - A signature = hash + private-key operation. The hash (e.g., SHA-256) keeps it short.
-   - Verification needs the sender's public key, usually taken from a digital certificate issued by a Certificate Authority (CA).
-   - Digital signature gives integrity, authentication and non-repudiation.
+   এই প্রমাণ কাজ করে একটি সহজ শর্তে: **সই করার key শুধু একজনের কাছে, যাচাই করার key সবার কাছে।** তাই দেখতে হবে কোন algorithm-এ এমন দুটি আলাদা key আছে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রতিটি algorithm-কে দুটি প্রশ্ন করি:
+
+   | Algorithm | দুটি আলাদা key? | Sign করা যায়? |
+   |---|---|---|
+   | AES | না, একটিই গোপন key | না |
+   | **RSA** | **হ্যাঁ** | **হ্যাঁ** |
+   | DES | না, একটিই গোপন key | না |
+   | Diffie-Hellman | হ্যাঁ | না, শুধু key ঠিক করে |
+
+   দুই ঘরেই "হ্যাঁ" শুধু RSA-র। RSA দিয়ে সই হয় এভাবে:
+
+   - ধাপ ১: message hash করে ছোট **digest** বানানো হয়।
+   - ধাপ ২: sender নিজের **private key** দিয়ে digest-এর উপর RSA-র হিসাব চালান। ফলটিই signature।
+   - ধাপ ৩: receiver sender-এর **public key** দিয়ে digest ফিরে পান, আর নিজে message hash করে মেলান।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) AES-এ দুজনের কাছে একই key। সই যে-কেউ বানাতে পারতেন, তাই পরিচয় প্রমাণ হয় না।
+   - (c) DES-এরও একই সমস্যা, আর 56-bit key এখন ভাঙা যায়।
+   - (d) Diffie-Hellman দুজনকে একটি shared secret key বানাতে সাহায্য করে, সই বা যাচাই করে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Signature = hash + private key-র কাজ। পুরো message নয়, ছোট digest sign হয় বলে কাজ দ্রুত হয়।
+   - Signature-এর জন্য: RSA, ECDSA, EdDSA, আর পুরোনো DSA।
+   - Public key-টি সত্যিই কার, তা জানায় **digital certificate**, যা দেয় CA (Certificate Authority)।
+   - "Hash-এ SHA, sign-এ RSA" কথাটি একসঙ্গে মনে রাখুন।
 
    </blockquote>
    </details>
@@ -1853,23 +2572,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) All of the above.** Secure e-mail systems such as PGP and S/MIME use a symmetric cipher like AES, a public-key algorithm like RSA, and a hash function like SHA together.
+   **সঠিক উত্তর: (d) All of the above।** একটি email পুরো নিরাপদ করতে কয়েকটি আলাদা কাজ লাগে, আর AES, RSA ও SHA একেকটি কাজ করে।
 
-   E-mail security needs several jobs done at once, and each job uses a different kind of algorithm:
-   - **Confidentiality (secrecy):** the message body is encrypted with a fast symmetric cipher using a random one-time *session key* — AES in modern OpenPGP/S/MIME (older PGP used IDEA, CAST-128 or 3DES).
-   - **Key delivery:** the session key itself is encrypted with the receiver's RSA public key, so only the receiver can unlock it.
-   - **Authentication and integrity:** the message is hashed with SHA, and the hash is signed with the sender's RSA private key — this is the digital signature.
+   **আগে বেসিকটা বুঝি**
 
-   So all three algorithms play a part in securing one e-mail.
+   সাধারণ email খোলা postcard-এর মতো, পথে কেউ পড়তে বা বদলাতে পারে। একে নিরাপদ করে **PGP** ও **S/MIME** নামের দুটি ব্যবস্থা। এরা নিজেরা নতুন algorithm নয়, তিন ধরনের algorithm মিলিয়ে ব্যবহার করে:
 
-   **Why not a single option:**
-   - (a), (b) and (c) are each only one piece; none of them alone provides secrecy, key exchange and signature together.
+   - **AES (symmetric):** একটি key দিয়েই encrypt ও decrypt। দ্রুত, তাই বড় message-এর জন্য ভালো।
+   - **RSA (asymmetric):** public ও private key-র জোড়া। ধীর, তাই ছোট জিনিসে ব্যবহার হয়।
+   - **SHA (hash):** message থেকে ছোট digest বানায়। কিছু বদলালে ধরা পড়ে।
 
-   **Remember for the exam:**
-   - PGP (Pretty Good Privacy) was created by Phil Zimmermann in 1991; the open standard is OpenPGP.
-   - PGP services: authentication, confidentiality, compression (ZIP), e-mail compatibility (Radix-64), segmentation.
-   - S/MIME (Secure/Multipurpose Internet Mail Extensions) uses X.509 certificates from a CA; PGP uses a "web of trust".
-   - Mail protocols: SMTP (port 25) sends, POP3 (110) and IMAP (143) receive; their secure versions run over SSL/TLS.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ![একটি email-এ AES message গোপন করে, RSA session key পৌঁছে দেয়, SHA ও RSA মিলে signature বানায়](images/computer-network-security-email-aes-rsa-sha-0052.svg)
+   *মাঝের তিনটি বাক্স দেখুন: তিনটি algorithm একই email-এ একসঙ্গে কাজ করছে।*
+
+   - ধাপ ১: message-টি AES দিয়ে encrypt হয়। এর জন্য একবার ব্যবহারের একটি key বানানো হয়, নাম **session key**।
+   - ধাপ ২: receiver ওই session key পাবেন কীভাবে? সেটি receiver-এর RSA public key দিয়ে encrypt করে সঙ্গে পাঠানো হয়।
+   - ধাপ ৩: কে পাঠাল তা প্রমাণ করতে message-এর SHA digest sender-এর RSA private key দিয়ে sign হয়।
+   - ধাপ ৪: তিনটিই লাগল, তাই উত্তর **All of the above**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) শুধু AES message গোপন করে, কিন্তু key পৌঁছানো বা sender প্রমাণ করতে পারে না।
+   - (b) শুধু RSA বড় message-এর জন্য খুব ধীর।
+   - (c) শুধু SHA কিছু গোপন করে না, কেবল বদল ধরতে সাহায্য করে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - PGP = Pretty Good Privacy, এর open standard হলো OpenPGP।
+   - S/MIME = Secure/Multipurpose Internet Mail Extensions, X.509 certificate ব্যবহার করে।
+   - PGP-তে **Radix-64** encrypted binary data-কে সাধারণ ASCII অক্ষরে বদলায় (3 byte থেকে 4 অক্ষর), যাতে email-এ যেতে পারে।
+   - PGP ও S/MIME application layer-এর নিরাপত্তা।
 
    </blockquote>
    </details>
@@ -1886,20 +2620,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Asymmetric Key Algorithm.** A digital signature uses a key pair — the private key signs and the public key verifies — which is asymmetric cryptography.
+   **সঠিক উত্তর: (b) Asymmetric Key Algorithm।** Digital signature-এ sign হয় private key দিয়ে আর যাচাই হয় public key দিয়ে। দুটি আলাদা key মানেই asymmetric।
 
-   In *asymmetric* cryptography each user has two linked keys. The *private key* stays secret with the owner; the *public key* is given to everyone. To sign, the sender hashes the message and encrypts the hash with their private key. Anyone can then verify it with the sender's public key. Because only the owner has the private key, a valid signature proves who signed and that the message was not changed. A hash function is used inside the process, but the "encryption" step of signing is done with the asymmetric private key.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - (a) Symmetric algorithms use one shared key; both sides could make the same "signature", so it cannot prove the sender's identity.
-   - (c) Hashing alone gives integrity but no proof of identity — anyone can compute a hash. A signature needs hashing **plus** an asymmetric key.
-   - (d) A stream cipher (e.g., RC4) is a type of symmetric cipher that encrypts bit by bit; it is not used for signatures.
+   অপশনে algorithm-এর ধরন জানতে চাওয়া হয়েছে, নাম নয়। ধরনগুলো এমন:
 
-   **Remember for the exam:**
-   - Signing key = sender's private key; verifying key = sender's public key.
-   - Encryption for secrecy is the opposite: encrypt with the receiver's public key, decrypt with the receiver's private key.
-   - Common signature algorithms: RSA, DSA, ECDSA.
-   - Services of a digital signature: integrity, authentication, non-repudiation.
+   - **Symmetric key:** encrypt ও decrypt, দুটিতেই একই গোপন key।
+   - **Asymmetric key:** এক জোড়া key। Private key মালিকের কাছে, public key সবার কাছে।
+   - **Hashing:** কোনো key নেই। Data থেকে ছোট একটি digest বানায়, যা থেকে ফেরা যায় না।
+   - **Stream cipher:** symmetric-এরই একটি রূপ, যা data-কে একটু একটু করে (সাধারণত এক byte করে) encrypt করে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Digital signature-এ দুটি কাজ হয়। প্রথমে message-এর **hash** নেওয়া হয়, তারপর সেই hash-কে key দিয়ে বদলানো হয়।
+   - ধাপ ২: প্রশ্নে আছে "for **encryption**", মানে দ্বিতীয় কাজটি।
+   - ধাপ ৩: ওই কাজে লাগে sender-এর private key, আর receiver যাচাই করেন sender-এর public key দিয়ে। এটি **Asymmetric Key Algorithm**।
+
+   বইয়ে একে "private key দিয়ে hash encrypt করা" বলা হয়। আসলে উদ্দেশ্য গোপন করা নয়, কারণ public key দিয়ে যে কেউ যাচাই করতে পারে। উদ্দেশ্য হলো কে সই করেছেন তা প্রমাণ করা।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Symmetric-এ দুজনের key একই, তাই দুজনের যে কেউ সই বানাতে পারেন। কে বানালেন, প্রমাণ থাকে না।
+   - (c) "Hashing Algorithm **only**" কথার only-টাই ভুল। Hash লাগে, কিন্তু hash যে কেউ বানাতে পারে, তাই private key-ও লাগে।
+   - (d) Stream cipher symmetric, তাই (a)-এর সমস্যাই এখানে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Signature: sender-এর private key দিয়ে sign, sender-এর public key দিয়ে verify।
+   - গোপনীয়তা: receiver-এর public key দিয়ে encrypt, receiver-এর private key দিয়ে decrypt। উল্টো দিক।
+   - Signature algorithm-এর নাম: RSA, DSA, ECDSA।
 
    </blockquote>
    </details>
@@ -1916,20 +2666,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) Asymmetric key based.** RSA uses two different keys — a public key and a private key — so it is an asymmetric (public-key) algorithm.
+   **সঠিক উত্তর: (গ) Asymmetric key based।** RSA-তে encrypt করার key আর decrypt করার key আলাদা, তাই এটি asymmetric।
 
-   RSA was published in 1977 by Rivest, Shamir and Adleman. Each user creates a key pair. The *public key* (n, e) is shared openly; the *private key* (n, d) is kept secret. Data encrypted with the public key can only be decrypted with the private key. The key pair is built from two large secret prime numbers p and q, with n = p × q. RSA is safe because factoring a very large n back into p and q is practically impossible with current computers. RSA is used for encrypting small data such as session keys and for digital signatures.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - (ক) Symmetric algorithms (DES, AES) use one shared key for both encryption and decryption; RSA uses two.
-   - (খ) RSA has nothing to do with blockchain; blockchains mainly use hash functions (SHA-256) and elliptic-curve signatures.
-   - (ঘ) "None" is wrong because (গ) is correct.
+   - **Symmetric key:** বন্ধ করা ও খোলা, দুটিই এক key দিয়ে।
+   - **Asymmetric key:** দুটি key। একটি **public** (সবাই জানে), অন্যটি **private** (শুধু মালিক জানেন)।
 
-   **Remember for the exam:**
-   - RSA key generation: choose primes p, q → n = p×q → φ(n) = (p−1)(q−1) → pick e coprime to φ(n) → d = e⁻¹ mod φ(n).
-   - Encryption: C = Mᵉ mod n; decryption: M = Cᵈ mod n.
-   - Typical key sizes: 2048 or 3072 bits.
-   - Other asymmetric algorithms: ECC, ElGamal, DSA; Diffie-Hellman is asymmetric too but only for key exchange.
+   RSA প্রকাশ করেন Rivest, Shamir ও Adleman, 1977 সালে। তাঁদের নামের প্রথম অক্ষরেই RSA।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ছোট সংখ্যা দিয়ে RSA-র key বানিয়ে দেখি, তাহলে "দুটি key" কথাটি চোখে দেখা যাবে:
+
+   - ধাপ ১: দুটি prime নিই: p = 3, q = 11। তাহলে n = 3 × 11 = 33।
+   - ধাপ ২: φ(n) = (p−1)(q−1) = 2 × 10 = 20।
+   - ধাপ ৩: e = 3 নিই, যার সঙ্গে 20-এর কোনো সাধারণ উৎপাদক নেই। **Public key = (33, 3)**।
+   - ধাপ ৪: এমন d চাই, যাতে e × d-কে 20 দিয়ে ভাগ করলে 1 থাকে। 3 × 7 = 21, তাই d = 7। **Private key = (33, 7)**।
+   - ধাপ ৫: message 4 পাঠাই: 4³ = 64, 64 mod 33 = **31**। এটি ciphertext।
+   - ধাপ ৬: খোলার সময় 31⁷ mod 33 = **4**। আসল message ফিরে এল।
+
+   বন্ধ হলো 3 দিয়ে, খুলল 7 দিয়ে। Key দুটি আলাদা, তাই RSA **asymmetric key based**। আসল RSA-তে n খুব বড় (কমপক্ষে 2048 bit), তাই n থেকে p ও q বের করা প্রায় অসম্ভব।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) Symmetric key based হলো DES, AES, যেগুলোতে একটিই key।
+   - (খ) Blockchain হলো hash দিয়ে জোড়া লাগানো block-এর তালিকা। RSA তার অনেক আগের জিনিস, blockchain-এর উপর দাঁড়ানো নয়।
+   - (ঘ) (গ) সঠিক, তাই None নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - n = p × q, φ(n) = (p−1)(q−1), e × d mod φ(n) = 1।
+   - Encrypt: C = Mᵉ mod n। Decrypt: M = Cᵈ mod n।
+   - নিরাপত্তার ভিত্তি: বড় সংখ্যাকে prime-এ ভাঙা (factoring) কঠিন।
+   - RSA দিয়ে encryption ও digital signature, দুটিই করা যায়।
 
    </blockquote>
    </details>
@@ -1946,27 +2716,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) c = E(M, K).** An encryption function takes the plaintext message M and a key K and outputs the ciphertext c.
+   **সঠিক উত্তর: (ক) c=E(M,K)।** Encryption function একটি message আর একটি key নেয়, তারপর ciphertext বের করে দেয়। এই লেখাটি ঠিক সেটিই বলে।
 
-   In cryptography we write the steps as functions:
-   - *Plaintext* (M or P) — the readable original message.
-   - *Key* (K) — the secret value that controls the transformation.
-   - *Ciphertext* (C) — the scrambled, unreadable output.
-   - *Encryption* E turns plaintext into ciphertext using the key: **C = E(M, K)** (some books write E_K(M) or E(K, M)).
-   - *Decryption* D reverses it: **M = D(C, K)**.
+   **আগে বেসিকটা বুঝি**
 
-   The key is essential: without it, anyone who knows the algorithm could reverse the output, which would give no security (this is *Kerckhoffs's principle* — the algorithm may be public, only the key must be secret).
+   অঙ্কের `f(x)`-এর মতো এখানেও function মানে: কিছু ঢোকে, কিছু বের হয়। অক্ষরগুলোর মানে:
 
-   **Why the other options are wrong:**
-   - (খ) N = D(e, K) uses D, the decryption function, not encryption.
-   - (গ) e = E(M) has no key, so it is not a proper cipher — anyone could reverse it.
-   - (ঘ) "None" is wrong because (ক) is the correct form.
+   | অক্ষর | পুরো নাম | মানে |
+   |---|---|---|
+   | M | Message (plaintext) | আসল, পড়ার মতো লেখা |
+   | K | Key | গোপন মান, যা বদলানোর ধরন ঠিক করে |
+   | E | Encrypt | এলোমেলো করার function |
+   | D | Decrypt | আগের রূপে ফেরানোর function |
+   | C | Ciphertext | এলোমেলো, পড়া যায় না এমন লেখা |
 
-   **Remember for the exam:**
-   - Symmetric: C = E(K, M), M = D(K, C) — the same key K both ways.
-   - Asymmetric: C = E(PU_b, M), M = D(PR_b, C) — encrypt with receiver's public key, decrypt with receiver's private key.
-   - Hash: h = H(M) — no key, one-way.
-   - Cryptanalysis = trying to recover M or K without being given the key.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Encryption-এর কাজ: M-কে C বানানো। তাই function-এর নাম E, আর ফল C।
+   - ধাপ ২: কাজটি করতে M-এর সঙ্গে K-ও দিতে হয়। তাই bracket-এ থাকবে M ও K।
+   - ধাপ ৩: লিখলে দাঁড়ায় **C = E(M, K)**, মানে "M-কে K দিয়ে encrypt করলে C পাই"।
+
+   খুব সহজ একটি উদাহরণ: প্রতিটি অক্ষর K ঘর এগিয়ে দিন। M = `CAT`, K = 3 হলে C = `FDW`। K না জানলে কত ঘর পেছাতে হবে, জানা যায় না।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (খ) N=D(e,K)-তে আছে D, মানে decryption। এতে ciphertext ঢোকে, message বের হয়।
+   - (গ) e=E(M)-তে কোনো key নেই। Key ছাড়া যে method জানে, সে-ই উল্টে ফেলতে পারে, তাই গোপনীয়তা থাকে না।
+   - (ঘ) (ক) ঠিক, তাই None নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Encryption: C = E(M, K)। Decryption: M = D(C, K)। অনেক বইয়ে key আগে লেখা হয়: E(K, M)। মানে একই।
+   - Symmetric-এ দুই জায়গায় একই K। Asymmetric-এ E-তে receiver-এর public key, D-তে receiver-এর private key।
+   - Hash: h = H(M)। এতে key নেই, আর উল্টো দিকে ফেরা যায় না।
+   - **Kerckhoffs's principle:** algorithm সবাই জানলেও ক্ষতি নেই, গোপন রাখতে হবে শুধু key।
 
    </blockquote>
    </details>
@@ -2046,25 +2829,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) None of the above statements is false.** All three statements (a), (b) and (c) are accepted as true in standard textbook wording.
+   **সঠিক উত্তর: (d) None of the above statements is false।** প্রশ্নটি ভুল statement খুঁজতে বলেছে, কিন্তু (a), (b), (c) তিনটিই সত্য হিসেবে ধরা হয়।
 
-   - (a) A *symmetric* key system uses one single secret key that both sender and receiver share. Many books call this shared secret key a "private key" (and symmetric cryptography "private-key cryptography"), so the statement is taken as true.
-   - (b) An *asymmetric* system uses a pair: a public key, given to everyone, and a private key, kept by the owner. True.
-   - (c) *PKI* (Public Key Infrastructure) is the system of Certificate Authorities, certificates and policies that manages public keys. It is built on asymmetric cryptography. True.
+   **আগে বেসিকটা বুঝি**
 
-   Since none of (a), (b), (c) is false, the answer is (d). One point of care: the term "private key" in (a) means "secret shared key"; it is not the same as the private half of a public/private key pair. That loose wording is why some students pick (a), but the standard key marks (d).
+   - **Symmetric key system:** দুই পক্ষের কাছে একটিই গোপন key, তা দিয়েই encrypt ও decrypt।
+   - **Asymmetric key system:** এক জোড়া key, একটি public আর একটি private।
+   - **PKI (Public Key Infrastructure):** কোন public key কার, তা নিশ্চিত করার পুরো ব্যবস্থা। এতে থাকে **CA** (Certificate Authority), তাদের দেওয়া digital certificate, আর নিয়মকানুন।
 
-   **Remember for the exam:**
+   একটি শব্দে গোলমাল হয়: **private key**। অনেক বইয়ে symmetric-এর গোপন key-কেও "private key" বলা হয়, আর symmetric cryptography-কে "private-key cryptography"। এটি asymmetric জোড়ার private key নয়, শুধু "গোপন key" অর্থে বলা।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: (a) symmetric শুধু private key ব্যবহার করে। "Private" মানে এখানে দুজনের গোপন key ধরলে **সত্য**।
+   - ধাপ ২: (b) asymmetric public ও private দুটিই ব্যবহার করে। **সত্য**।
+   - ধাপ ৩: (c) asymmetric system-এর উপর PKI দাঁড়িয়ে আছে। **সত্য**।
+   - ধাপ ৪: কোনোটিই ভুল নয়, তাই উত্তর (d)।
+
+   প্রশ্নে "both the both" আর "PKI for sho" ছাপার ভুল। দ্বিতীয়টি হবে "PKI for short"।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) অনেকে "private key" দেখে asymmetric ভেবে এটিকে মিথ্যা ধরেন। ভাষাটা ঢিলেঢালা, কিন্তু বইয়ের প্রচলিত অর্থে সত্য।
+   - (b) এটি asymmetric-এর সংজ্ঞাই।
+   - (c) PKI asymmetric key ছাড়া চলে না, কারণ certificate-এ public key-ই থাকে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
 
    | | Symmetric | Asymmetric |
    |---|---|---|
-   | Keys | 1 shared secret key | public + private pair |
-   | Other name | secret-key / private-key cryptography | public-key cryptography |
-   | Speed | fast | slow |
-   | Examples | DES, 3DES, AES, Blowfish | RSA, ECC, ElGamal, DSA |
-   | Main use | bulk data encryption | key exchange, digital signatures, PKI |
+   | অন্য নাম | secret-key, private-key, shared-key | public-key |
+   | Key | 1টি | 1 জোড়া |
+   | উদাহরণ | DES, AES, Blowfish | RSA, ECC, DSA |
 
-   - PKI parts: CA (issues certificates), RA (verifies identity), certificate (X.509), CRL (revoked certificates list).
+   - "Which is **false**" প্রশ্নে প্রতিটি অপশনের পাশে সত্য বা মিথ্যা লিখে এগোন।
+   - PKI-র certificate-এর standard হলো **X.509**।
 
    </blockquote>
    </details>
@@ -2081,29 +2880,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Diffie-Hellman.** In Diffie-Hellman key exchange, two parties use public numbers G and N to build the same shared secret key K = G^(xy) mod N without ever sending it.
+   **সঠিক উত্তর: (c) Diffie-Hellman।** এই protocol-এ দুজন সবার সামনে কিছু সংখ্যা আদান-প্রদান করেও একই গোপন key $K = G^{xy} \bmod N$ বানিয়ে ফেলেন।
 
-   *Diffie-Hellman* (1976) solves this problem: how can two people agree on a secret key over a channel that everyone can see? The steps:
-   - Both agree publicly on a large prime N and a base G (a primitive root of N).
-   - Alice picks a secret number x and sends R1 = G^x mod N.
-   - Bob picks a secret number y and sends R2 = G^y mod N.
-   - Alice computes K = (R2)^x mod N; Bob computes K = (R1)^y mod N.
-   - Both get K = G^(xy) mod N. An eavesdropper sees G, N, R1 and R2, but finding x or y from them (the *discrete logarithm problem*) is extremely hard.
+   **আগে বেসিকটা বুঝি**
 
-   The result is a symmetric key, used afterwards with a cipher such as AES.
+   Symmetric encryption-এ দুজনের একই গোপন key লাগে। কিন্তু network-এ তো অন্যরা শুনছে, key পাঠাবেন কীভাবে? এই সমস্যার সমাধান দেয় **Diffie-Hellman key exchange** (1976): key পাঠানোই হয় না, দুজন নিজের জায়গায় বসে একই key হিসাব করেন।
 
-   ![Diffie-Hellman explained with paint: both start with a common colour, add their own secret colour, swap the mixtures in public, then add their secret colour again to reach the same common secret](images/computer-network-security-diffie-hellman-key-exchange.png)
-   *Figure: Diffie-Hellman key exchange shown with paint colours. Source: Wikimedia Commons.*
+   সূত্রের অক্ষরগুলো:
 
-   **Why the other options are wrong:**
-   - (a) Needham-Schroeder uses a trusted Key Distribution Center (KDC) and nonces, not G^xy mod N.
-   - (b) Otway-Rees also relies on a trusted server to hand out session keys.
-   - (d) Kerberos is a ticket-based authentication system with a KDC (built on Needham-Schroeder).
+   - **N:** একটি বড় prime সংখ্যা। **G:** একটি ভিত্তি সংখ্যা। দুটিই public, সবাই জানে।
+   - **x:** Alice-এর গোপন সংখ্যা। **y:** Bob-এর গোপন সংখ্যা।
+   - **mod N:** N দিয়ে ভাগ করলে যা বাকি থাকে।
 
-   **Remember for the exam:**
-   - Small example: N = 23, G = 5, x = 4, y = 3 → R1 = 4, R2 = 10 → K = 18.
-   - Diffie-Hellman exchanges keys only; it does not encrypt data or sign.
-   - Weakness: plain Diffie-Hellman has no authentication, so it is open to a *man-in-the-middle* attack.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ছোট সংখ্যা নিয়ে দেখি: N = 23, G = 5, x = 4, y = 3।
+
+   ![N=23, G=5 দিয়ে Alice R1=4 ও Bob R2=10 পাঠান, দুজনই K=18 পান](images/computer-network-security-diffie-hellman-23-5-0059.svg)
+   *নিচের সবুজ দুটি ঘর দেখুন: হিসাব আলাদা, কিন্তু K একই।*
+
+   - ধাপ ১: Alice পাঠান 5⁴ mod 23 = 625 mod 23 = 4।
+   - ধাপ ২: Bob পাঠান 5³ mod 23 = 125 mod 23 = 10।
+   - ধাপ ৩: Alice, Bob-এর 10 নিয়ে করেন 10⁴ mod 23 = **18**।
+   - ধাপ ৪: Bob, Alice-এর 4 নিয়ে করেন 4³ mod 23 = 64 mod 23 = **18**।
+
+   কেন মিলল? Alice করেছেন $(G^y)^x$, Bob করেছেন $(G^x)^y$। দুটিই $G^{xy}$। প্রশ্নের সূত্রটি ঠিক এটাই।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Needham-Schroeder-এ একটি বিশ্বস্ত তৃতীয় পক্ষ (**KDC**, Key Distribution Center) key দেয়।
+   - (b) Otway-Rees-ও বিশ্বস্ত server-এর কাছ থেকে session key নেয়।
+   - (d) Kerberos, Needham-Schroeder-এর ধারণায় তৈরি, **ticket** দিয়ে পরিচয় যাচাই করে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - সূত্রে $G^{xy} \bmod N$ দেখলেই Diffie-Hellman।
+   - নিরাপত্তার ভিত্তি **discrete logarithm problem**: $G^x \bmod N$ থেকে x বের করা খুব কঠিন।
+   - এটি শুধু key বানায়। Data encrypt বা sign করে না।
+   - দুর্বলতা: কে কথা বলছে তা যাচাই করে না, তাই **man-in-the-middle** attack হতে পারে।
 
    </blockquote>
    </details>
@@ -2120,28 +2934,48 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) SSL's final version was SSL 4.0.** This is false: the last SSL version was SSL 3.0 (1996); after that the protocol was renamed and upgraded as TLS 1.0 (1999).
+   **সঠিক উত্তর: (c) SSL's final version was SSL 4.0।** কথাটি মিথ্যা, আর প্রশ্নে মিথ্যাটিই চাওয়া হয়েছে। SSL-এর শেষ version ছিল 3.0; SSL 4.0 কখনো আসেনি।
 
-   *SSL* (Secure Sockets Layer) was created by Netscape to protect data travelling between a web browser and a server. It gives *privacy* (encryption), *authentication* (checking the server's certificate), and *integrity* (detecting changes). SSL 1.0 was never released because of serious flaws. SSL 2.0 came out in 1995 and SSL 3.0 in 1996. The IETF then standardised the next version as *TLS* (Transport Layer Security) 1.0. TLS kept improving (1.1, 1.2, 1.3), and today all SSL versions are considered insecure. People still say "SSL certificate", but the protocol in use is TLS. There was never an SSL 4.0.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong (these statements are true):**
-   - (a) True — SSL provides privacy, authentication and integrity for Internet communication.
-   - (b) True — SSL evolved into TLS.
-   - (d) Wrong, because statement (c) is false.
+   **SSL (Secure Sockets Layer)** হলো browser আর server-এর মাঝে data নিরাপদে নেওয়ার protocol। বানিয়েছিল Netscape। এটি তিনটি জিনিস দেয়:
 
-   **Remember for the exam:**
+   - **Privacy:** data encrypted, তাই পথে কেউ পড়তে পারে না।
+   - **Authentication:** certificate দেখে বোঝা যায় server আসল।
+   - **Integrity:** পথে data বদলালে ধরা পড়ে।
 
-   | Version | Year |
-   |---|---|
-   | SSL 2.0 | 1995 |
-   | SSL 3.0 | 1996 (last SSL) |
-   | TLS 1.0 | 1999 |
-   | TLS 1.1 | 2006 |
-   | TLS 1.2 | 2008 |
-   | TLS 1.3 | 2018 (current) |
+   **TLS (Transport Layer Security)** হলো SSL-এরই পরের রূপ, নতুন নামে।
 
-   - HTTPS = HTTP over SSL/TLS, port 443.
-   - SSL sub-protocols: Handshake, Record, Change Cipher Spec, Alert.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   সময়ের ক্রমটি দেখুন:
+
+   | Version | বছর | অবস্থা |
+   |---|---|---|
+   | SSL 1.0 | প্রকাশই হয়নি | গুরুতর ত্রুটি ছিল |
+   | SSL 2.0 | 1995 | বাতিল |
+   | **SSL 3.0** | **1996** | **শেষ SSL**, 2015-তে বাতিল |
+   | TLS 1.0 | 1999 | বাতিল |
+   | TLS 1.1 | 2006 | বাতিল |
+   | TLS 1.2 | 2008 | চলছে |
+   | TLS 1.3 | 2018 | সবচেয়ে নতুন |
+
+   - ধাপ ১: SSL 3.0-এর পরের version-এর নাম হওয়ার কথা ছিল SSL 4.0।
+   - ধাপ ২: কিন্তু তখন নাম বদলে সেটি হলো **TLS 1.0**।
+   - ধাপ ৩: তাই "final version was SSL 4.0" মিথ্যা।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) সত্য। Privacy, authentication ও integrity, তিনটিই SSL-এর কাজ।
+   - (b) সত্য। SSL থেকেই TLS এসেছে।
+   - (d) বলছে কোনোটি মিথ্যা নয়, অথচ (c) মিথ্যা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - SSL 3.0 শেষ, তারপর TLS 1.0।
+   - আজ আমরা "SSL certificate" বলি, কিন্তু আসলে চলে TLS।
+   - HTTPS = HTTP + TLS, port **443**।
+   - SSL 3.0 ব্যবহার করতে নিষেধ করা হয়েছে RFC 7568-এ (2015)।
 
    </blockquote>
    </details>
@@ -2531,26 +3365,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Authorization.** The user is already logged in (authenticated), but the "viewer" role has no permission for the admin page, so authorization blocks the request and the server returns **403 Forbidden**.
+   **সঠিক উত্তর: (d) Authorization।** User-এর পরিচয় ঠিক আছে, কিন্তু "viewer" role-এর admin page দেখার অনুমতি নেই। অনুমতির পরীক্ষাই authorization।
 
-   **Why it is right:** Authentication and authorization are two different checks:
-   - **Authentication** answers "Who are you?" It already succeeded here – the user is logged in.
-   - **Authorization** answers "What are you allowed to do?" The server checks the user's role (viewer) against the rule for the admin page (admin only). The role does not match, so access is denied.
+   **আগে বেসিকটা বুঝি**
 
-   HTTP has separate status codes for these two failures. **401 Unauthorized** means the server does not know who you are (missing or bad login). **403 Forbidden** means the server knows who you are, but you are not permitted.
+   - **Logged-in:** user নাম ও password দিয়ে পরিচয় প্রমাণ করে ফেলেছেন। এই ধাপের নাম **authentication**।
+   - **Role:** user-এর ভূমিকা। `viewer` শুধু দেখতে পারেন, `admin` সব কিছু সামলাতে পারেন।
+   - **HTTP status code:** server উত্তরের সঙ্গে একটি সংখ্যা পাঠায়, যা বলে কাজের কী হলো। **403 Forbidden** মানে "বুঝেছি আপনি কী চান, কিন্তু দেব না।"
 
-   ![Authorization flow: authenticated user requests a resource, server checks roles and permissions, then grants access or rejects the request](images/computer-network-security-authorization-flow.webp)
-   *Figure: How authorization decides to allow or deny an authenticated user. Source: GeeksforGeeks.*
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong:**
-   - **(a) Authentication** – it already passed; a failure here would give 401, not 403.
-   - **(b) Encryption** – hides data in transit or storage; it does not decide permissions.
-   - **(c) Hashing** – makes a one-way digest (used to store passwords or check integrity); it does not deny page access.
+   ![Viewer authentication পাস করেন, authorization-এ আটকে 403 পান; authentication-এ ব্যর্থ হলে 401 পেতেন](images/computer-network-security-viewer-403-flow-0071.svg)
+   *User-কে বাম থেকে ডানে অনুসরণ করুন: প্রথম ধাপ পার হন, দ্বিতীয় ধাপে আটকে যান।*
 
-   **Remember for the exam:**
-   - **401** = authentication problem; **403** = authorization problem; **404** = resource not found.
-   - Role-based access control (**RBAC**) gives permissions to roles (admin, editor, viewer), and users get roles.
-   - Authentication always comes **before** authorization.
+   - ধাপ ১: User logged-in, তাই authentication সফল।
+   - ধাপ ২: Server দেখে admin page-এর জন্য কোন role লাগে: `admin`।
+   - ধাপ ৩: User-এর role `viewer`। মিলল না, তাই **403**।
+   - ধাপ ৪: অনুমতি না থাকায় আটকেছে, অর্থাৎ **Authorization**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Authentication আগেই হয়ে গেছে। সেখানে সমস্যা হলে code হতো 401।
+   - (b) Encryption data-কে পড়ার অযোগ্য করে, কে কোন page দেখবে তা ঠিক করে না।
+   - (c) Hashing data থেকে one-way ছাপ বানায়। Page আটকানোর সঙ্গে সম্পর্ক নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **401** = আপনি কে জানি না, login করুন। **403** = আপনাকে চিনি, কিন্তু অনুমতি নেই। **404** = জিনিসটি পাওয়া যায়নি।
+   - 403 পেলে আবার login করে লাভ নেই, অনুমতি লাগবে। 401-এ ঠিকমতো login করলে কাজ হয়।
+   - Role দিয়ে অনুমতি দেওয়ার নাম **RBAC** (Role-Based Access Control)।
+   - 401-এর নাম "Unauthorized" হলেও সমস্যাটি আসলে authentication-এর। এটি বড় ফাঁদ।
 
    </blockquote>
    </details>
@@ -2567,25 +3411,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Users and processes receive only the permissions necessary for their tasks.** The principle of least privilege (PoLP) says every user, program or process should get the minimum access it needs to do its job – nothing more.
+   **সঠিক উত্তর: (c) Users and processes receive only the permissions necessary for their tasks।** যার কাজের জন্য যতটুকু অনুমতি দরকার, ঠিক ততটুকুই দেওয়া হলো least privilege।
 
-   **Why it is right:** Extra permissions are a risk. If an account with admin rights is hacked, or a program running as root has a bug, the attacker gets full control. With least privilege, the damage stays small because the stolen account or the buggy program can only touch what it really needs. Examples:
-   - A cashier's account can post transactions but cannot change system settings.
-   - An administrator uses a normal account for daily work and a separate admin account only for admin tasks.
-   - A web server runs as a limited service user, not as root.
-   - Cloud (IAM) permissions are reviewed and unused rights are removed.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(a) Every user receives administrator access** – the exact opposite of least privilege.
-   - **(b) All services must run as root** – gives maximum power to every service; one bug can take over the whole system.
-   - **(d) Passwords should never expire** – a password policy topic, and not related to limiting permissions.
+   - **Privilege** মানে কোনো কাজ করার অনুমতি, যেমন file পড়া, বদলানো বা software বসানো।
+   - **Least** মানে সবচেয়ে কম।
+   - **Process** মানে চলতে থাকা program। Program-ও অনুমতি নিয়ে চলে, তাই নিয়মটি মানুষ ও program দুটির জন্যই।
 
-   **Remember for the exam:**
-   - **Need to know** – see only the data needed for the job (confidentiality side of least privilege).
-   - **Separation of duties** – split a critical task between two or more people so no one person can commit fraud alone.
-   - **Privilege creep** – users slowly collect extra rights as they change jobs; regular access reviews fix it.
-   - **Defense in depth** – several layers of security controls.
-   - **Zero Trust** – "never trust, always verify", built on least privilege.
+   দুটি মিলিয়ে: কাজ চালানোর মতো সবচেয়ে কম অনুমতি। হোটেলের card-এর মতো, অতিথির card শুধু নিজের ঘর খোলে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   কেন কম অনুমতি ভালো, একটি ঘটনা দিয়ে দেখি। ধরুন bank-এর একজন cashier-এর password চুরি হলো:
+
+   - ধাপ ১: Cashier-এর account-এ **administrator** অনুমতি থাকলে চোর পুরো system দখল করতে পারে।
+   - ধাপ ২: শুধু লেনদেন লেখার অনুমতি থাকলে চোরও ওইটুকুর বাইরে যেতে পারে না।
+   - ধাপ ৩: একইভাবে web server যদি সীমিত user হিসেবে চলে, তাতে ত্রুটি থাকলেও পুরো computer হাতছাড়া হয় না।
+   - ধাপ ৪: ক্ষতি ছোট রাখার এই নিয়মটিই (c)-তে লেখা।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) সবাইকে administrator বানানো নিয়মটির ঠিক উল্টো।
+   - (b) `root` হলো Linux-এর সর্বক্ষমতার user। সব service root হিসেবে চালালে একটির ত্রুটিতেই সব শেষ।
+   - (d) Password-এর মেয়াদ password policy-র বিষয়, অনুমতির পরিমাণের নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Need to know:** কাজের জন্য যে তথ্য দরকার, শুধু সেটুকু দেখানো।
+   - **Separation of duties:** গুরুত্বপূর্ণ কাজ একাধিক জনে ভাগ করা, যাতে একা কেউ জালিয়াতি করতে না পারে।
+   - **Privilege creep:** পদ বদলের সঙ্গে পুরোনো অনুমতি জমে যাওয়া। সমাধান নিয়মিত review।
+   - Administrator-ও দৈনন্দিন কাজে সাধারণ account ব্যবহার করবেন।
 
    </blockquote>
    </details>
@@ -2602,20 +3458,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Regularly update the operating system.** Updates (patches) fix known security holes, so attackers cannot use those holes to break in.
+   **সঠিক উত্তর: (c) Regularly update the operating system।** Update জানা নিরাপত্তার ফাঁকগুলো বন্ধ করে, তাই সেই ফাঁক দিয়ে আর ঢোকা যায় না।
 
-   **Why it is right:** Software has bugs. Some bugs are *vulnerabilities* – weaknesses an attacker can exploit. When a vendor finds one, it releases a *patch* (update). Once a vulnerability is public, attackers quickly write malware for it. A computer that is not updated stays open to these known attacks. Many big outbreaks, such as the WannaCry ransomware in 2017, spread mainly through systems that had not installed an available patch.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(a) Share passwords with colleagues** – breaks confidentiality and accountability; you cannot tell who did what.
-   - **(b) Disable antivirus software** – removes protection against malware.
-   - **(d) Use the same password for every account** – if one site is breached, attackers can log in everywhere (*credential stuffing*).
+   - **Operating system (OS):** computer চালানোর মূল software, যেমন Windows বা Linux।
+   - **Vulnerability:** software-এর এমন ত্রুটি, যা দিয়ে attacker ঢুকতে পারে। যেন জানালার ভাঙা ছিটকিনি।
+   - **Patch বা update:** কোম্পানির পাঠানো মেরামত, যা ত্রুটিটি সারায়।
 
-   **Remember for the exam:**
-   - Basic security hygiene: keep OS and software updated, run antivirus, enable the firewall, use strong unique passwords, turn on 2FA, take regular backups, avoid unknown links and attachments.
-   - **Patch management** = finding, testing and installing updates in a planned way.
-   - **Zero-day** = a vulnerability with no patch yet available.
-   - A strong password is long, mixes upper/lower case, digits and symbols, and is not reused.
+   মজার ব্যাপার হলো, patch বের হলে attacker-রাও জেনে যায় ফাঁকটি কোথায় ছিল। যারা update করেনি, তারাই তখন সহজ শিকার।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   বাস্তব ঘটনা, **WannaCry** ransomware (ransomware = file আটকে টাকা চাওয়া malware):
+
+   - ধাপ ১: 2017 সালের মার্চে Microsoft ত্রুটিটির patch (MS17-010) দেয়।
+   - ধাপ ২: মে মাসে WannaCry ওই ত্রুটি দিয়েই ছড়ায়।
+   - ধাপ ৩: যেসব computer-এ update বসানো ছিল, সেগুলো এই পথে আক্রান্ত হয়নি।
+
+   তাই চারটির মধ্যে নিরাপদ অভ্যাস হলো **নিয়মিত OS update**। বাকি তিনটি নিরাপত্তা কমায়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Password ভাগ করলে কে কী করল বোঝা যায় না, আর ফাঁসের ঝুঁকি বাড়ে।
+   - (b) Antivirus বন্ধ করলে malware ধরার একটি স্তরই চলে যায়।
+   - (d) সব জায়গায় এক password হলে একটি site থেকে ফাঁস হওয়া password দিয়ে বাকি সব account খোলা যায়। এই আক্রমণের নাম **credential stuffing**।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Patch management:** update খোঁজা, পরীক্ষা করা ও বসানোর নিয়মিত ব্যবস্থা।
+   - **Zero-day:** এমন ত্রুটি, যার patch এখনো বের হয়নি।
+   - ভালো অভ্যাস: update, antivirus, firewall, আলাদা শক্ত password, 2FA, নিয়মিত backup।
+   - Update নিন শুধু কোম্পানির নিজের site বা OS-এর update ব্যবস্থা থেকে, email-এর link থেকে নয়।
 
    </blockquote>
    </details>
@@ -2632,24 +3506,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Verify that the software is from a trusted source.** Installing only software from an official or trusted source is the basic way to avoid installing malware on a bank computer.
+   **সঠিক উত্তর: (b) Verify that the software is from a trusted source।** অচেনা জায়গার software-এর ভেতরে malware লুকানো থাকতে পারে, তাই বসানোর আগে উৎস যাচাই করতে হয়।
 
-   **Why it is right:** Software downloaded from unknown websites, cracked copies or random USB drives can hide *malware* – viruses, trojans, spyware or ransomware. A *trojan* looks like a normal, useful program but secretly harms the system. Before installing, you should:
-   - download only from the vendor's official site or the organisation's approved software list;
-   - check the publisher's **digital signature** (code signing), which proves who made it and that it was not changed;
-   - compare the file's **hash** (e.g. SHA-256) with the one the vendor publishes;
-   - get approval from the IT department, as banks follow change-management rules.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(a) Disable the firewall permanently** – opens the computer to network attacks.
-   - **(c) Turn off the antivirus permanently** – removes protection against the very malware a bad installer might carry.
-   - **(d) Remove all existing software** – unnecessary, and it would break the computer's normal work.
+   - **Malware:** ক্ষতি করার জন্য বানানো software।
+   - **Trojan:** এক ধরনের malware, যা দরকারি program সেজে আসে। User নিজেই বিশ্বাস করে সেটি চালান।
+   - **Trusted source:** যেখান থেকে নিলে বোঝা যায় software আসল, যেমন নির্মাতার নিজের website বা bank-এর IT বিভাগের অনুমোদিত তালিকা।
 
-   **Remember for the exam:**
-   - **Trojan horse** – malware disguised as useful software; it does not copy itself.
-   - **Virus** – attaches to files and needs a user action to spread; **worm** – spreads by itself over a network.
-   - **Application whitelisting (allow-listing)** – only approved programs may run.
-   - **Code signing** uses a digital signature to show the software's publisher and integrity.
+   রাস্তায় পাওয়া ওষুধ যেমন খাওয়া যায় না, অচেনা site-এর software-ও তেমন বসানো যায় না।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   "Trusted source" কীভাবে যাচাই করবেন:
+
+   - ধাপ ১: নির্মাতার নিজের site বা অনুমোদিত তালিকা থেকে নিন। Crack করা copy বা অচেনা USB থেকে নয়।
+   - ধাপ ২: Installer-এর **digital signature** দেখুন। এতে জানা যায় কে বানিয়েছেন এবং পরে বদলানো হয়েছে কি না।
+   - ধাপ ৩: নির্মাতা file-এর **hash** (যেমন SHA-256) দিলে নিজের file-এর hash মিলিয়ে নিন। না মিললে file বদলেছে।
+   - ধাপ ৪: Bank-এর computer-এ IT বিভাগের অনুমতি নিন।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Firewall network-এর অবাঞ্ছিত যোগাযোগ আটকায়। স্থায়ীভাবে বন্ধ করলে computer খোলা পড়ে থাকে।
+   - (c) Installer-এ malware থাকলে antivirus-ই তা ধরত। ঠিক দরকারের সময় সেটি বন্ধ করা উল্টো কাজ।
+   - (d) আগের সব software মুছলে কাজ বন্ধ হবে, নিরাপত্তা বাড়বে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Virus** অন্য file-এ লেগে ছড়ায়। **Worm** network দিয়ে নিজে নিজে ছড়ায়। **Trojan** আসল software সেজে আসে, নিজে ছড়ায় না।
+   - **Application allowlisting (whitelisting):** শুধু অনুমোদিত program চলতে দেওয়া।
+   - **Code signing:** software-এ নির্মাতার digital signature।
+   - অপশনে "permanently disable" দেখলে সাধারণত সেটি ভুল অপশন।
 
    </blockquote>
    </details>
@@ -2666,31 +3553,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Confidentiality, Integrity, Availability.** The CIA Triad names the three main goals of information security.
+   **সঠিক উত্তর: (a) Confidentiality, Integrity, Availability।** এই তিনটিই information security-র মূল লক্ষ্য, আর এদের প্রথম অক্ষর মিলে CIA।
 
-   **Why it is right:**
-   - **Confidentiality** – keep data secret from people who should not see it. Tools: encryption, passwords, access control.
-   - **Integrity** – keep data correct and unchanged unless an authorized person changes it. Tools: hashing (SHA-256), digital signatures, checksums.
-   - **Availability** – keep systems and data working and reachable when users need them. Tools: backups, redundant servers, UPS, DDoS protection.
+   **আগে বেসিকটা বুঝি**
 
-   ![CIA Triad triangle showing Confidentiality, Integrity and Availability](images/computer-network-security-cia-triad.webp)
-   *Figure: The three parts of the CIA Triad. Source: GeeksforGeeks.*
+   Information security মানে তথ্য ও system-কে রক্ষা করা। কিন্তু কিসের হাত থেকে? তিন ধরনের ক্ষতি হতে পারে, আর CIA-র প্রতিটি অক্ষর একটি করে ক্ষতি ঠেকায়:
 
-   **Why the other options are wrong:**
-   - **(b) Confidentiality, Internet, Authentication** – "Internet" is not a security goal; authentication is a method, not a triad element.
-   - **(c) Communication, Integrity, Access** – only "Integrity" is correct.
-   - **(d) Cryptography, Identification, Authorization** – these are tools and processes that *support* the triad, not the triad itself.
-
-   **Remember for the exam:**
-
-   | Goal | Typical attack | Typical control |
+   | ক্ষতি | উদাহরণ | কোন লক্ষ্য ঠেকায় |
    |---|---|---|
-   | Confidentiality | Eavesdropping, data leak | Encryption |
-   | Integrity | Data tampering | Hashing, digital signature |
-   | Availability | DoS / DDoS | Backup, redundancy |
+   | ফাঁস হওয়া | কেউ পরীক্ষার প্রশ্ন আগেই দেখে ফেলল | **C**onfidentiality |
+   | বদলে যাওয়া | কেউ আপনার নম্বর 80 থেকে 30 করে দিল | **I**ntegrity |
+   | না পাওয়া | ফল প্রকাশের দিন website খুলছে না | **A**vailability |
 
-   - A in CIA is **Availability**, not Authentication or Authorization.
-   - **Non-repudiation** (proof of who sent a message) is given by digital signatures.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: C-তে দরকার "গোপন রাখা", ইংরেজিতে Confidentiality। এতে (c) ও (d) বাদ, কারণ সেখানে C মানে Communication আর Cryptography।
+   - ধাপ ২: I-তে দরকার "অক্ষত থাকা", মানে Integrity। এতে (b) বাদ, সেখানে আছে Internet।
+   - ধাপ ৩: A-তে দরকার "পাওয়া যাওয়া", মানে Availability। তিনটিই মেলে **(a)**-তে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Internet একটি network, কোনো লক্ষ্য নয়। Authentication পরিচয় যাচাইয়ের উপায়।
+   - (c) শুধু মাঝের Integrity ঠিক। Communication ও Access লক্ষ্য নয়।
+   - (d) Cryptography, Identification, Authorization হলো হাতিয়ার ও প্রক্রিয়া। এগুলো লক্ষ্যে পৌঁছাতে সাহায্য করে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Encryption রক্ষা করে confidentiality।
+   - Hash ও digital signature integrity-র ভাঙন ধরে।
+   - Backup, RAID, বাড়তি server রক্ষা করে availability।
+   - **Non-repudiation** ও authentication প্রায়ই বাড়তি লক্ষ্য হিসেবে যোগ হয়, কিন্তু triad-এর তিনটির মধ্যে নেই।
 
    </blockquote>
    </details>
@@ -2707,27 +3599,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Fingerprint.** "Something you are" means a *biometric* – a physical or behavioural trait of your own body – and a fingerprint is the classic example.
+   **সঠিক উত্তর: (c) Fingerprint।** "Something you are" মানে আপনার নিজের শরীরের বৈশিষ্ট্য, আর আঙুলের ছাপ আপনার শরীরেরই অংশ।
 
-   **Why it is right:** Authentication factors are grouped by the kind of proof they use. "Something you are" is called the **inherence factor**. It is hard to share or forget, because it is part of you. Biometric examples are fingerprint, face recognition, iris or retina scan, palm vein pattern and voice. Behaviour such as typing rhythm or signature style also counts.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(a) Password** – "something you know" (knowledge factor).
-   - **(b) Smart Card** – "something you have" (possession factor).
-   - **(d) PIN** – "something you know" (knowledge factor), same group as a password.
+   **Authentication** মানে প্রমাণ করা যে আপনি সত্যিই আপনি। প্রমাণ তিন ধরনের হতে পারে, এগুলোকে বলে **factor**:
 
-   **Remember for the exam:**
+   - **Something you know:** যা আপনার **মনে** আছে।
+   - **Something you have:** যা আপনার **হাতে বা পকেটে** আছে।
+   - **Something you are:** যা আপনার **শরীর বা আচরণে** আছে। একে **biometric** বলে।
 
-   | Factor | Also called | Examples |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রতিটি অপশন নিয়ে নিজেকে জিজ্ঞেস করুন, এটি কোথায় থাকে?
+
+   | অপশন | কোথায় থাকে | Factor |
    |---|---|---|
-   | Something you know | Knowledge | Password, PIN, security question |
-   | Something you have | Possession | Smart card, OTP token, phone, key fob |
-   | Something you are | Inherence (biometric) | Fingerprint, face, iris, voice |
-   | Somewhere you are | Location | GPS, IP address |
-   | Something you do | Behaviour | Typing pattern, signature |
+   | Password | মনে | know |
+   | Smart Card | পকেটে | have |
+   | **Fingerprint** | **শরীরে** | **are** |
+   | PIN | মনে | know |
 
-   - **2FA** must use two **different** factors: card + PIN at an ATM is 2FA; password + PIN is not.
-   - Biometric errors: **FAR** (False Acceptance Rate – wrong person accepted) and **FRR** (False Rejection Rate – right person rejected); where they are equal is the **CER/EER**.
+   - ধাপ ১: শরীরের জিনিস একটিই: fingerprint।
+   - ধাপ ২: তাই উত্তর (c)। এটি ভুলে যাওয়া যায় না, কাউকে ধারও দেওয়া যায় না।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Password মনে রাখতে হয়, তাই "know"।
+   - (b) Smart card হারাতে বা চুরি হতে পারে, কারণ এটি "have"।
+   - (d) PIN ছোট সংখ্যার password, এটিও "know"।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - "Are" factor-এর অন্য নাম **inherence**। উদাহরণ: fingerprint, face, iris, voice।
+   - **2FA**-তে দুটি **আলাদা ধরনের** factor লাগে। ATM-এ card (have) + PIN (know) = 2FA। Password + PIN দুটিই know, তাই 2FA নয়।
+   - **FAR** (False Acceptance Rate): ভুল মানুষকে ঢুকতে দেওয়ার হার। **FRR** (False Rejection Rate): সঠিক মানুষকে ফিরিয়ে দেওয়ার হার।
+   - কোথায় আছেন (location) এখন অনেক সময় বাড়তি factor হিসেবে দেখা হয়।
 
    </blockquote>
    </details>
@@ -2744,24 +3651,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Fingerprint-based access control and CCTV surveillance.** These are *physical* security measures: they stop unauthorized people from physically entering the data center and record anyone who tries.
+   **সঠিক উত্তর: (d) Fingerprint-based access control and CCTV surveillance।** প্রশ্নে চাওয়া হয়েছে **physical** ব্যবস্থা, মানে যা মানুষকে ঘরে ঢোকা থেকে আটকায় বা নজরে রাখে।
 
-   **Why it is right:** Security controls are often grouped into three kinds:
-   - **Physical controls** – protect the building, rooms and hardware: locks, biometric door access, security guards, CCTV cameras, fences, alarms.
-   - **Technical (logical) controls** – protect data through software and hardware: encryption, firewalls, antivirus, passwords.
-   - **Administrative controls** – rules and procedures: security policy, training, background checks.
+   **আগে বেসিকটা বুঝি**
 
-   If an attacker can walk into the server room, he can plug in a device or steal a disk, and software defences will not help. A fingerprint reader lets only approved staff in, and CCTV watches and records activity, which deters intruders and helps investigations.
+   **Data center** হলো সেই ভবন বা ঘর, যেখানে প্রতিষ্ঠানের server রাখা হয়। একে রক্ষার ব্যবস্থা তিন ধরনের:
 
-   **Why the other options are wrong:**
-   - **(a) Encryption and Firewall** – technical (logical) controls, not physical.
-   - **(b) Data backup and RAID configuration** – protect availability against data loss and disk failure; they do not stop a person from entering.
-   - **(c) Antivirus and Password policy** – a technical control plus an administrative policy.
+   - **Physical control:** ভবন, দরজা ও যন্ত্র রক্ষা করে। চোখে দেখা ও ছোঁয়া যায়।
+   - **Technical (logical) control:** software বা যন্ত্রের ভেতরের ব্যবস্থা, যেমন encryption, firewall।
+   - **Administrative control:** নিয়মকানুন ও প্রশিক্ষণ।
 
-   **Remember for the exam:**
-   - Other physical controls: **mantrap** (two-door entry room), **security guards**, **badge/RFID cards**, **locked server racks**, **motion sensors**, fire suppression and environmental monitoring.
-   - Control types by purpose: **preventive** (lock), **detective** (CCTV, IDS), **corrective** (backup restore), **deterrent** (warning sign).
-   - **Tailgating/piggybacking** – an attacker follows an authorised person through a secured door; mantraps and guards stop it.
+   Hacking বলতে আমরা network দিয়ে ঢোকা ভাবি। কিন্তু কেউ হেঁটে server room-এ ঢুকে disk খুলে নিলে firewall কিছুই করতে পারবে না। তাই physical নিরাপত্তাও দরকার।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নের মূল শব্দ "physical"। তাই এমন অপশন চাই যার দুটি অংশই ভবনের নিরাপত্তা।
+   - ধাপ ২: **Fingerprint access control** দরজায় বসে, শুধু অনুমোদিত কর্মী ঢুকতে পারেন।
+   - ধাপ ৩: **CCTV** কে ঢুকল, কী করল তা দেখে ও record রাখে।
+   - ধাপ ৪: দুটিই physical, তাই (d)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Encryption ও firewall data আর network রক্ষা করে। এগুলো technical।
+   - (b) Backup ও RAID (একাধিক disk-এ data রাখা) data হারানো ঠেকায়, মানুষের ঢোকা ঠেকায় না।
+   - (c) Antivirus technical, আর password policy administrative।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - আরও physical control: গার্ড, তালা, বেড়া, badge reader, তালা দেওয়া server rack।
+   - **Tailgating:** অনুমোদিত কারও পেছন পেছন দরজা দিয়ে ঢুকে পড়া। ঠেকায় **mantrap**: পরপর দুটি দরজা, একটি বন্ধ না হলে অন্যটি খোলে না।
+   - কাজ অনুযায়ী ভাগ: **preventive** (আটকায়, যেমন তালা), **detective** (ধরে, যেমন CCTV), **corrective** (সারায়, যেমন backup থেকে ফেরানো)।
 
    </blockquote>
    </details>
@@ -2778,25 +3697,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) A security process that requires two different methods of verification.** Two-Factor Authentication (2FA) asks the user to prove identity with two factors of **different types**.
+   **সঠিক উত্তর: (a) A security process that requires two different methods of verification।** পরিচয় প্রমাণ করতে দুটি **আলাদা ধরনের** প্রমাণ দিতে হলে সেটি Two-Factor Authentication।
 
-   **Why it is right:** A password alone can be guessed, phished or leaked. 2FA adds a second, different proof, so a stolen password is not enough. Common examples:
-   - Password (something you know) + OTP sent to your phone (something you have).
-   - ATM card (something you have) + PIN (something you know).
-   - Phone unlock with fingerprint (something you are) + PIN.
+   **আগে বেসিকটা বুঝি**
 
-   The important word is *different*. Two passwords, or a password plus a security question, are still both "something you know", so they count as only one factor.
+   - **Authentication:** আপনি যিনি বলছেন, সত্যিই তিনি কি না, তার যাচাই।
+   - **Factor:** প্রমাণের ধরন। প্রধান তিনটি: যা **জানেন** (password, PIN), যা **আছে** (phone, card), যা **আপনি নিজে** (fingerprint, face)।
+   - **Two-Factor (2FA):** এই তিন ধরন থেকে দুটি আলাদা ধরন।
 
-   **Why the other options are wrong:**
-   - **(b) A method of creating two user accounts** – having two accounts has nothing to do with verifying identity.
-   - **(c) A technique used to store two copies of data** – that is backup or replication (e.g. RAID 1 mirroring), which supports availability, not authentication.
-   - **(d) A process of using two passwords only** – same factor used twice; not true 2FA.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
-   - Three main factors: **know** (password, PIN), **have** (phone, token, smart card), **are** (fingerprint, face).
-   - **2FA** = exactly 2 different factors; **MFA** = 2 or more.
-   - **OTP** types: **TOTP** (time-based, e.g. Google Authenticator, changes every 30 s) and **HOTP** (counter-based).
-   - SMS OTP is the weakest 2FA (SIM-swap risk); hardware keys (FIDO2) are the strongest.
+   একটি account-এ login করার কথা ভাবুন:
+
+   - ধাপ ১: আপনি password দিলেন। এটি "যা জানেন"।
+   - ধাপ ২: Phone-এ একটি একবার-ব্যবহারের code (**OTP**, One-Time Password) এল, সেটিও দিলেন। এটি প্রমাণ করে phone-টি আপনার কাছে, মানে "যা আছে"।
+   - ধাপ ৩: চোর password জানলেও phone তার হাতে নেই, তাই আটকে যায়।
+
+   দুটি আলাদা পদ্ধতিতে যাচাই হলো, ঠিক (a)-র কথা।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) দুটি user account খোলা আর পরিচয় দুভাবে যাচাই করা এক কথা নয়।
+   - (c) Data-র দুটি copy রাখা হলো backup বা mirroring (যেমন RAID 1)।
+   - (d) এটিই বড় ফাঁদ। দুটি password-ই "যা জানেন", অর্থাৎ একই ধরনের factor দুবার। তাই 2FA হয় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | উদাহরণ | 2FA? |
+   |---|---|
+   | ATM card + PIN | হ্যাঁ (have + know) |
+   | Password + phone-এর OTP | হ্যাঁ (know + have) |
+   | Fingerprint + PIN | হ্যাঁ (are + know) |
+   | Password + নিরাপত্তা প্রশ্নের উত্তর | না (know + know) |
+
+   - **MFA** (Multi-Factor Authentication) = দুই বা তার বেশি factor। 2FA তারই একটি রূপ।
+   - SMS-এর OTP তুলনায় দুর্বল, কারণ **SIM swap** করে কেউ আপনার নম্বর দখল করতে পারে।
 
    </blockquote>
    </details>
@@ -2813,24 +3748,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Availability.** In the CIA Triad, **A** stands for **Availability**: systems and data must be accessible to authorized users whenever they need them.
+   **সঠিক উত্তর: (b) Availability।** CIA Triad-এর A মানে Availability: দরকারের সময় system ও data হাতের কাছে পাওয়া।
 
-   **Why it is right:** The CIA Triad has three goals: **C**onfidentiality (keep data secret), **I**ntegrity (keep data correct) and **A**vailability (keep data and services usable). Data that is perfectly secret and correct but cannot be reached when needed is useless – for example, a bank's ATM network that is down. Availability is protected by:
-   - backups and disaster recovery plans,
-   - redundancy: RAID, spare servers, failover clusters, load balancers,
-   - UPS and generators for power,
-   - DDoS protection and timely patching.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(a) Authentication** – verifying a user's identity; it is a security *mechanism*, not the "A" in CIA.
-   - **(c) Authorization** – deciding what an authenticated user may do; also a mechanism.
-   - **(d) Access Control** – the overall system of authentication and authorization that supports confidentiality.
+   **CIA Triad** হলো information security-র তিন লক্ষ্য:
 
-   **Remember for the exam:**
-   - Biggest threat to availability: **DoS / DDoS** attacks (flooding a server with traffic).
-   - Threat to confidentiality: sniffing, data leaks. Threat to integrity: tampering, man-in-the-middle changes.
-   - The "A"s that people mix up: **AAA** = Authentication, Authorization, Accounting – a different model from CIA.
-   - Availability is often measured as uptime, e.g. "five nines" = 99.999%.
+   - **C**onfidentiality: data গোপন থাকে।
+   - **I**ntegrity: data ঠিক থাকে, কেউ বদলায় না।
+   - **A**vailability: data ও service দরকারের সময় পাওয়া যায়।
+
+   Availability কেন নিরাপত্তার অংশ? ভাবুন, টাকা এমন সিন্দুকে রাখলেন যা আর খোলে না। টাকা গোপন, টাকা অক্ষতও, কিন্তু কোনো কাজে লাগছে না।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   চারটি অপশনই A দিয়ে শুরু, তাই অক্ষর দেখে চেনা যাবে না। মানে দেখতে হবে:
+
+   - ধাপ ১: Triad-এ থাকে **লক্ষ্য**, মানে কী অর্জন করতে চাই।
+   - ধাপ ২: Authentication, authorization, access control হলো **উপায়**, মানে কীভাবে অর্জন করি।
+   - ধাপ ৩: "সব সময় পাওয়া যাওয়া" একটি লক্ষ্য। তাই **Availability**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Authentication: আপনি কে, তার যাচাই।
+   - (c) Authorization: যাচাইয়ের পর আপনি কী কী করতে পারবেন।
+   - (d) Access Control: এই দুটি মিলিয়ে ঢোকা নিয়ন্ত্রণের ব্যবস্থা। এটি মূলত confidentiality ও integrity রক্ষা করে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Availability ভাঙে **DoS/DDoS** attack-এ (অনেক request পাঠিয়ে server অচল করা), বিদ্যুৎ গেলে, hardware নষ্ট হলে।
+   - রক্ষার উপায়: backup, RAID, বাড়তি server, load balancer, UPS।
+   - **AAA** আলাদা জিনিস: Authentication, Authorization, Accounting। CIA-র A-র সঙ্গে গুলাবেন না।
+   - Availability মাপা হয় uptime দিয়ে। "Five nines" মানে 99.999% সময় চালু, বছরে বন্ধ মোটে 5 মিনিটের মতো (525600 মিনিটের 0.001% = প্রায় 5.26 মিনিট)।
 
    </blockquote>
    </details>
@@ -2847,32 +3796,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) User Training Program.** A training program is a rule made by management to shape how people behave, so it is an *administrative* control.
+   **সঠিক উত্তর: (b) User Training Program।** প্রশিক্ষণ মানুষের আচরণ ঠিক করার ব্যবস্থাপনার কাজ, তাই এটি administrative control।
 
-   Security controls are the safeguards an organisation uses to protect its information. They are usually grouped into three types by *how* they work:
+   **আগে বেসিকটা বুঝি**
 
-   - **Administrative (procedural) controls** are policies, procedures and people-focused measures written by management. Examples: security awareness training, password policy, background checks, incident response plans.
-   - **Physical controls** protect the building and hardware you can touch. Examples: guards, locks, fences, CCTV.
-   - **Technical (logical) controls** are built into hardware or software. Examples: encryption, firewalls, antivirus, login systems, smart cards.
+   **Security control** মানে তথ্য রক্ষার জন্য নেওয়া যেকোনো ব্যবস্থা। ব্যবস্থাটি **কী দিয়ে** কাজ করে, তা দেখে তিন ভাগ:
 
-   A user training program does not lock a door or run code. It teaches staff the rules, so it belongs to the administrative group.
-
-   **Why the other options are wrong**
-
-   - (a) Security Guards: people standing at a gate protect the physical site, so this is a physical control.
-   - (c) Smart Cards: a chip card used to prove identity at login or a door is a technical (and partly physical) access-control token, not a policy.
-   - (d) Encryption: scrambling data with a key is done by software or hardware, so it is a technical control.
-
-   **Remember for the exam**
-
-   | Control type | Also called | Examples |
+   | ধরন | কী দিয়ে কাজ করে | উদাহরণ |
    |---|---|---|
-   | Administrative | Procedural / managerial | Training, policies, background checks, separation of duties |
-   | Physical | — | Guards, locks, fences, CCTV, biometric door locks |
-   | Technical | Logical | Encryption, firewall, IDS, antivirus, passwords, ACLs |
+   | **Administrative** | নিয়ম, পরিকল্পনা, প্রশিক্ষণ | security policy, background check, user training |
+   | **Physical** | ভবন ও দৃশ্যমান বাধা | গার্ড, তালা, বেড়া, CCTV |
+   | **Technical (logical)** | software ও hardware | encryption, firewall, antivirus |
 
-   - By *function*, controls are also called preventive, detective, corrective, deterrent and compensating.
-   - A firewall is preventive; CCTV and IDS are detective; restoring from backup is corrective.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রতিটি অপশনে জিজ্ঞেস করুন: এটি নিয়ম বা শিক্ষা, দৃশ্যমান পাহারা, নাকি প্রযুক্তি?
+
+   - ধাপ ১: গার্ড গেটে দাঁড়ান: physical।
+   - ধাপ ২: Encryption software-এর কাজ: technical।
+   - ধাপ ৩: Smart card-এর ভেতরের chip পরিচয় যাচাই করে: সাধারণত technical। দরজা খোলায় ব্যবহার হলে physical-এ-ও ধরা হয়।
+   - ধাপ ৪: User training-এ কর্মীরা শেখেন, যেমন সন্দেহজনক email-এ click না করা। কোনো তালা বা software নেই, আছে শিক্ষা। এটি **administrative**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Security Guards physical। তাঁরা মানুষ বলে অনেকে administrative ভাবেন, কিন্তু কাজ হলো জায়গা পাহারা।
+   - (c) Smart Cards একটি প্রযুক্তি, নিয়ম বা প্রশিক্ষণ নয়।
+   - (d) Encryption পুরোপুরি technical।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Administrative চেনার শব্দ: **policy, procedure, training, background check**।
+   - Technical control-এর অন্য নাম **logical control**।
+   - একই control-কে কাজ দিয়েও ভাগ করা যায়: **preventive** (firewall), **detective** (CCTV, IDS), **corrective** (backup থেকে ফেরানো)। এটি আলাদা প্রশ্ন, আলাদা উত্তর।
 
    </blockquote>
    </details>
@@ -2889,29 +3844,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Non-repudiation.** Non-repudiation gives proof of who sent a message, so the sender cannot later deny sending it.
+   **সঠিক উত্তর: (c) Non-repudiation।** শব্দটির মানেই "অস্বীকার করতে না পারা", আর প্রশ্নে ঠিক সেটিই বলা হয়েছে।
 
-   *Repudiate* means "to deny". Non-repudiation is a security service that produces evidence of the origin of a message, so the sender cannot say "I never sent that". It is usually achieved with a **digital signature**. The sender signs the message with their own **private key** (a secret key only they hold). Anyone can check the signature with the sender's **public key**. Since only the sender has the private key, only the sender could have made that signature.
+   **আগে বেসিকটা বুঝি**
 
-   A shared-secret check such as a MAC (Message Authentication Code) does not give non-repudiation, because both sides know the same key, so either side could have produced it.
+   - **Repudiate** = অস্বীকার করা।
+   - **Non** = না।
+   - **Non-repudiation** = অস্বীকার করার সুযোগ না থাকা, কারণ হাতে প্রমাণ আছে।
 
-   **Why the other options are wrong**
+   Courier-এর কথা ভাবুন। Parcel নেওয়ার সময় আপনি সই করেন। পরে "পাইনি" বললে courier সেই সই দেখাবে।
 
-   - (a) Confidentiality: keeps data secret from unauthorised people. It says nothing about who sent it.
-   - (b) Integrity: makes sure data was not changed on the way. It does not stop the sender from denying it.
-   - (d) Availability: makes sure systems and data can be used when needed.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   Message-এর বেলায় এই প্রমাণ দেয় **digital signature**:
 
-   | Security goal | Question it answers | Typical tool |
-   |---|---|---|
-   | Confidentiality | Can only the right people read it? | Encryption |
-   | Integrity | Was it changed? | Hash, MAC |
-   | Availability | Can users reach it when needed? | Backups, redundancy, DDoS protection |
-   | Authentication | Who are you? | Password, certificate, OTP |
-   | Non-repudiation | Can the sender deny it? | Digital signature |
+   - ধাপ ১: Sender নিজের **private key** দিয়ে message sign করেন। এই key শুধু তাঁর কাছে।
+   - ধাপ ২: যে কেউ তাঁর **public key** দিয়ে সইটি মেলাতে পারেন।
+   - ধাপ ৩: মিলে গেলে প্রমাণ হয় ওই private key দিয়েই সই হয়েছে। Sender আর বলতে পারেন না "আমি পাঠাইনি"।
 
-   - The opposite attack is called **repudiation**: a sender or receiver falsely denies an action.
+   এটিই **non-repudiation**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Confidentiality বলে কে পড়তে পারবে, কে পাঠিয়েছে তা নয়।
+   - (b) Integrity বলে message বদলেছে কি না। Message অক্ষত থাকলেও sender অস্বীকার করতে পারেন।
+   - (d) Availability বলে দরকারের সময় system চলছে কি না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | প্রশ্নের সূত্র | উত্তর |
+   |---|---|
+   | "cannot deny" | Non-repudiation |
+   | "not altered / modified" | Integrity |
+   | "only authorized can read" | Confidentiality |
+   | "accessible when needed" | Availability |
+   | "prove identity" | Authentication |
+
+   - Non-repudiation দেয় digital signature। **MAC** দেয় না, কারণ সেখানে sender ও receiver-এর key একই, দুজনের যে কেউ সেটি বানাতে পারেন।
 
    </blockquote>
    </details>
@@ -2928,32 +3897,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Availability.** Availability means authorised users can use a system and its data whenever they need it, so a computer that can no longer be reached breaks this principle.
+   **সঠিক উত্তর: (a) Availability।** Computer-এ আর ঢোকা যাচ্ছে না, মানে দরকারের সময় সেটি পাওয়া যাচ্ছে না। এতে availability ভাঙে।
 
-   The core model of information security is the **CIA triad**: Confidentiality, Integrity and Availability. Each part protects a different thing.
+   **আগে বেসিকটা বুঝি**
 
-   - *Confidentiality* keeps data secret from people who should not see it.
-   - *Integrity* keeps data correct and unchanged.
-   - *Availability* keeps systems and data ready to use.
+   প্রশ্নের "the principle" বলতে information security-র মূল নীতিগুলো বোঝানো হয়েছে, যাদের একসঙ্গে **CIA triad** বলে:
 
-   If the computer is down, nobody's secrets leak and no data is changed. The only thing lost is the ability to use it. That is a loss of availability. A **Denial of Service (DoS)** attack, a hardware failure or a power cut all attack availability.
+   - **Confidentiality:** অনুমতি ছাড়া কেউ data দেখতে পারবে না।
+   - **Integrity:** অনুমতি ছাড়া কেউ data বদলাতে পারবে না।
+   - **Availability:** যাঁর অনুমতি আছে, তিনি দরকারের সময় system ব্যবহার করতে পারবেন।
 
-   **Why the other options are wrong**
+   "No longer accessible" মানে আর ব্যবহার করা যাচ্ছে না।
 
-   - (b) Access control: this is a mechanism that decides who may use what. It is not the principle that is broken when the system is unreachable.
-   - (c) Confidentiality: it is broken when data is disclosed, not when the system is down.
-   - (d) All of the above: only availability fits the situation.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   Computer-টি বন্ধ হয়ে গেছে ধরে তিনটি নীতি পরীক্ষা করি:
 
-   | Attack or event | CIA goal it breaks |
+   - ধাপ ১: কোনো গোপন তথ্য বাইরে গেছে? না। Confidentiality ঠিক আছে।
+   - ধাপ ২: কোনো data বদলেছে? না। Integrity ঠিক আছে।
+   - ধাপ ৩: ব্যবহার করা যাচ্ছে? না। ভেঙেছে **Availability**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Access control ঠিক করে কে কী ব্যবহার করতে পারবে। এটি একটি ব্যবস্থা। "accessible" শব্দের সঙ্গে মিল দেখে অনেকে এটি বেছে নেন।
+   - (c) Confidentiality ভাঙে তথ্য ফাঁস হলে, computer বন্ধ হলে নয়।
+   - (d) শুধু একটি নীতি ভেঙেছে, তাই "All" নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | ঘটনা | যা ভাঙে |
    |---|---|
-   | DoS / DDoS, server crash, power cut | Availability |
-   | Eavesdropping, snooping, traffic analysis | Confidentiality |
-   | Modification, man-in-the-middle tampering | Integrity |
-   | Ransomware (locks files) | Availability (and often confidentiality) |
+   | Server বন্ধ, DoS attack, বিদ্যুৎ নেই | Availability |
+   | Password বা data ফাঁস, আড়ি পাতা | Confidentiality |
+   | Data বদলে দেওয়া | Integrity |
+   | Ransomware file আটকে দিল | Availability (data চুরি হলে confidentiality-ও) |
 
-   - Ways to protect availability: backups, redundant servers, RAID, UPS, load balancing and DDoS protection.
+   - Availability বাঁচায় backup, বাড়তি server, UPS ও DoS ঠেকানোর ব্যবস্থা।
 
    </blockquote>
    </details>
@@ -3259,25 +4238,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) IPsec.** IPsec (Internet Protocol Security) protects IP packets at the network layer, so it is the standard choice for building a secure tunnel between two office networks (a *site-to-site VPN*).
+   **সঠিক উত্তর: (C) IPsec।** দুই অফিসের network-কে Internet-এর উপর দিয়ে নিরাপদে জুড়তে সাধারণত IPsec ব্যবহার হয়।
 
-   **Why it is right:** In a site-to-site VPN, there is a router or firewall (a *gateway*) at each office. The two gateways build an encrypted IPsec tunnel across the Internet. Every packet going from one office to the other is encrypted by the first gateway and decrypted by the second one. The computers inside the offices need no VPN software. IPsec does this in **tunnel mode**, where the whole original packet (header + data) is encrypted and a new outer IP header is added.
+   **আগে বেসিকটা বুঝি**
 
-   ![Two devices connected through routers R1 and R2 with an encrypted IPsec tunnel across the Internet](images/computer-network-security-ipsec-site-to-site-tunnel.webp)
-   *Figure: IPsec encrypted tunnel between two routers (site-to-site VPN). Source: GeeksforGeeks.*
+   ধরুন, একটি company-র এক অফিস ঢাকায়, আরেকটি চট্টগ্রামে। দুই অফিসের computer নিজেদের মধ্যে file আদান-প্রদান করবে, কিন্তু মাঝের পথটা public Internet। সেই পথে অন্য কেউ data পড়ে ফেলতে পারে।
 
-   **Why the other options are wrong:**
-   - **DHCP** – automatically gives IP addresses to hosts; no tunnelling or encryption.
-   - **HTTP** – web page transfer protocol; plain text.
-   - **ARP** – finds a MAC address from an IP address on a LAN.
+   - **VPN** (Virtual Private Network): public Internet-এর ভেতর দিয়ে বানানো একটি নিরাপদ, গোপন পথ। এই পথকে **tunnel** (সুড়ঙ্গ) বলে।
+   - **Site-to-site VPN:** যে VPN একটি পুরো অফিসের network-কে আরেকটি অফিসের network-এর সঙ্গে জোড়ে।
+   - **Gateway:** অফিসের network থেকে বাইরে যাওয়ার দরজা, যেমন router বা firewall।
+   - **Encryption:** data-কে এমনভাবে বদলে ফেলা, যাতে key ছাড়া কেউ পড়তে না পারে।
+   - **IPsec** (Internet Protocol Security): IP packet-কে encrypt করা এবং তার উৎস যাচাই করার কয়েকটি protocol-এর সমষ্টি।
 
-   **Remember for the exam:**
-   - IPsec works at the **network layer (Layer 3)**.
-   - **AH (Authentication Header)** – authentication and integrity only, **no encryption** (IP protocol 51).
-   - **ESP (Encapsulating Security Payload)** – encryption + integrity + authentication (IP protocol 50).
-   - **IKE (Internet Key Exchange)** sets up the keys, over UDP 500 (UDP 4500 with NAT).
-   - **Tunnel mode** – whole packet protected, used gateway-to-gateway (site-to-site).
-   - **Transport mode** – only the payload protected, used host-to-host.
+   ![ঢাকা ও চট্টগ্রাম অফিসের দুই gateway-এর মাঝে Internet-এর উপর দিয়ে IPsec tunnel; শুধু tunnel অংশে packet encrypted](images/computer-network-security-ipsec-site-to-site-0090.svg)
+   *মাঝের সবুজ অংশটি দেখুন: এটুকু পথেই packet encrypted থাকে।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: ঢাকার computer একটি সাধারণ packet পাঠায়। সেটি ঢাকার gateway-তে পৌঁছায়।
+   - ধাপ ২: Gateway পুরো packet-টি encrypt করে এবং সামনে নতুন একটি IP header (ঠিকানার অংশ) বসায়। IPsec-এর এই পদ্ধতির নাম **tunnel mode**।
+   - ধাপ ৩: চট্টগ্রামের gateway সেটি খুলে আসল packet বের করে ভেতরের computer-কে দেয়।
+
+   তাই অফিসের কোনো computer-এ আলাদা VPN software লাগে না, সব কাজ দুই gateway করে। প্রশ্নের "secure" আর "site-to-site VPN" দুটিই IPsec-এর কাজ।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A) DHCP device-কে নিজে থেকে IP address দেয়। এতে encryption বা tunnel নেই।
+   - B) HTTP web page আনা-নেওয়া করে, তা-ও খোলা লেখায় (plain text)।
+   - D) ARP একই LAN-এর ভেতরে IP address থেকে MAC address বের করে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | IPsec-এর অংশ | কাজ | নম্বর |
+   |---|---|---|
+   | AH | উৎস যাচাই ও data বদলেছে কি না দেখা; **encryption নেই** | IP protocol 51 |
+   | ESP | encryption, সঙ্গে যাচাইও | IP protocol 50 |
+   | IKE | দুই পক্ষের মধ্যে key ঠিক করা | UDP 500 (NAT থাকলে 4500) |
+
+   - IPsec কাজ করে **Network layer** (Layer 3)-এ।
+   - **Tunnel mode:** পুরো packet সুরক্ষিত, নতুন IP header বসে; gateway থেকে gateway।
+   - **Transport mode:** শুধু ভেতরের data সুরক্ষিত, আগের IP header থাকে; সাধারণত host থেকে host।
 
    </blockquote>
    </details>
@@ -3294,26 +4294,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: ঘ) 2FA.** 2FA (Two-Factor Authentication) is a strong authentication process because the user must prove identity with two different kinds of proof, not just a password.
+   **সঠিক উত্তর: (ঘ) 2FA।** 2FA-তে পরিচয় প্রমাণ করতে দুই আলাদা ধরনের প্রমাণ লাগে, তাই এটি শক্তিশালী authentication।
 
-   **Why it is right:** *Authentication* means checking that a user really is who they claim to be. A password alone is weak: it can be guessed, stolen or phished. 2FA adds a second, different factor. For example, after the password (something you know), the bank sends an OTP to your phone (something you have). An attacker who steals only the password still cannot log in, because they do not have your phone.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **AES** – a symmetric *encryption* algorithm. It hides data; it is not a login process.
-   - **RSA** – an asymmetric (public-key) *encryption* and digital-signature algorithm, not an authentication process by itself.
-   - **Blockchain** – a distributed, tamper-resistant ledger technology, not a user authentication method.
+   **Authentication** মানে যাচাই করা যে আপনি সত্যিই সেই ব্যক্তি, যা আপনি দাবি করছেন। যেমন login করার সময় password দেওয়া। প্রমাণ তিন ধরনের হতে পারে, প্রতিটিকে বলে একটি **factor**:
 
-   **Remember for the exam:**
-
-   | Factor type | Meaning | Examples |
+   | Factor | মানে | উদাহরণ |
    |---|---|---|
-   | Knowledge | Something you **know** | Password, PIN, security question |
-   | Possession | Something you **have** | Phone (OTP), smart card, hardware token |
-   | Inherence | Something you **are** | Fingerprint, face, iris, voice |
-   | Location | Somewhere you **are** | GPS / IP location |
+   | Something you **know** | যা আপনি জানেন | password, PIN |
+   | Something you **have** | যা আপনার কাছে আছে | phone-এ আসা OTP, smart card |
+   | Something you **are** | আপনার শরীরের বৈশিষ্ট্য | fingerprint, face, iris |
 
-   - 2FA = exactly two **different** factors. MFA = two or more.
-   - Password + PIN is **not** true 2FA, because both are "something you know".
+   **2FA** (Two-Factor Authentication) মানে এই তিনটির মধ্যে **দুটি আলাদা ধরন** একসঙ্গে চাওয়া।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: শুধু password থাকলে এক জায়গায় চুরি হলেই সব শেষ। Password অনুমান করা যায়, আবার ভুয়া website-এ লিখিয়ে নেওয়াও যায়।
+   - ধাপ ২: 2FA-তে password-এর পর phone-এ একটি OTP (একবার ব্যবহারের code) আসে। Mobile banking-এ এমনটা প্রায়ই দেখেন।
+   - ধাপ ৩: চোর password জানলেও আপনার phone তার হাতে নেই। তাই সে সাধারণত ঢুকতে পারে না। এ কারণেই এটি "strong"।
+
+   অপশনগুলোর মধ্যে শুধু 2FA-ই পরিচয় যাচাইয়ের পুরো একটি process।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) AES একটি symmetric encryption algorithm: একই key দিয়ে data লুকানো ও খোলা হয়। কাজ data গোপন রাখা, login যাচাই নয়।
+   - (খ) RSA একটি public-key algorithm। Encryption আর digital signature-এ লাগে। Authentication-এর ভেতরে এটি ব্যবহার হতে পারে, তবে নিজে কোনো authentication process নয়।
+   - (গ) Blockchain হলো অনেক computer-এ ছড়িয়ে রাখা হিসাবের খাতা, যা গোপনে বদলানো কঠিন। এটি user যাচাইয়ের পদ্ধতি নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Password + PIN **2FA নয়**, কারণ দুটিই "something you know"।
+   - ATM card + PIN হলো 2FA: card আপনার কাছে আছে, PIN আপনি জানেন।
+   - **MFA** (Multi-Factor Authentication) মানে দুই বা তার বেশি factor। 2FA হলো ঠিক দুটি।
+   - Authentication = আপনি কে; **authorization** = আপনি কী কী করতে পারবেন।
 
    </blockquote>
    </details>
@@ -3330,27 +4344,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) WPA2.** WPA2 (Wi-Fi Protected Access 2) made CCMP mandatory, and CCMP uses AES encryption.
+   **সঠিক উত্তর: (c) WPA2।** AES-ভিত্তিক CCMP-কে Wi-Fi নিরাপত্তার মূল পদ্ধতি বানিয়েছে WPA2।
 
-   **Why it is right:** WLAN security improved in steps. WEP was broken, WPA was a quick fix, and WPA2 (based on IEEE 802.11i, 2004) brought real strong security. WPA2 uses **CCMP** – *Counter Mode with Cipher Block Chaining Message Authentication Code Protocol*. Inside CCMP:
-   - **AES** in *counter mode* encrypts the data (confidentiality).
-   - **CBC-MAC** builds a check value so that changed frames are detected (integrity).
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(a) WEP** – Wired Equivalent Privacy uses the **RC4** stream cipher with a short 24-bit IV and a static key. It can be cracked in minutes.
-   - **(b) WPA** – used **TKIP** (Temporal Key Integrity Protocol), still built on RC4, to fix WEP quickly on old hardware. AES/CCMP was optional, not its defining feature.
-   - **(d) WPS** – Wi-Fi Protected Setup is only an easy "push button / PIN" way to join a network; it is not an encryption standard, and its PIN method is weak.
+   Wi-Fi-তে data বাতাসে ভেসে যায়, তাই কাছের যে কেউ signal ধরতে পারে। এজন্য data encrypt করে পাঠানো হয়, মানে key ছাড়া পড়া যায় না। কীভাবে encrypt হবে, সেই নিয়মের বইগুলো হলো WEP, WPA, WPA2, WPA3।
 
-   **Remember for the exam:**
+   - **AES** (Advanced Encryption Standard): খুব শক্তিশালী একটি encryption algorithm।
+   - **CCMP**: AES-কে Wi-Fi-তে ব্যবহার করার protocol। নামটা লম্বা, কিন্তু ভাঙলে সহজ:
+     - **Counter Mode** অংশটি data গোপন করে (encryption)।
+     - **CBC-MAC** অংশটি প্রতিটি packet-এর জন্য একটি যাচাই-মান বানায়। পথে কেউ data বদলালে মান আর মেলে না, তখন ধরা পড়ে।
 
-   | Standard | Year | Encryption | Integrity / key method |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রথম standard WEP ভেঙে ফেলা সহজ হয়ে গেল।
+   - ধাপ ২: 2003 সালে এল WPA, তাড়াহুড়োর সমাধান। পুরোনো hardware-এ চলার জন্য এটি আগের RC4 algorithm-ই রাখল, শুধু TKIP দিয়ে প্রতি packet-এর key বদলে দিল।
+   - ধাপ ৩: 2004 সালে এল স্থায়ী সমাধান **WPA2** (ভিত্তি IEEE 802.11i)। এতে RC4-এর জায়গায় বসল **AES, CCMP-সহ**।
+
+   প্রশ্নের "CCMP with AES" কথাটি তাই WPA2-র পরিচয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) WEP ব্যবহার করে RC4 আর মাত্র 24-bit-এর IV (key-র সঙ্গে মেশানো ছোট সংখ্যা)। এটি কয়েক মিনিটেই ভাঙা যায়।
+   - (b) WPA-এর পরিচয় TKIP, যা RC4-এর উপর চলে। সবচেয়ে বেশি ভুল হয় WPA আর WPA2 গুলিয়ে।
+   - (d) WPS কোনো encryption standard নয়। এটি button চেপে বা PIN দিয়ে সহজে Wi-Fi-তে যুক্ত হওয়ার উপায়। এর PIN সর্বোচ্চ প্রায় 11,000 বার চেষ্টাতেই বের করা যায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Standard | পরিচিত হয় | Encryption | মনে রাখার শব্দ |
    |---|---|---|---|
-   | WEP | 1997 | RC4 | CRC-32 |
-   | WPA | 2003 | RC4 with TKIP | MIC "Michael" |
-   | WPA2 | 2004 | AES with CCMP | CBC-MAC |
-   | WPA3 | 2018 | AES (GCMP-256 in enterprise) | SAE handshake replaces PSK |
+   | WEP | 1990-এর দশকের শেষে | RC4 | 24-bit IV |
+   | WPA | 2003 | RC4 | TKIP |
+   | WPA2 | 2004 | **AES** | **CCMP** |
+   | WPA3 | 2018 | AES | SAE |
 
-   - Enterprise mode of WPA2/WPA3 uses **802.1X** with a RADIUS server; Personal mode uses a pre-shared password.
+   - WPA2-এর পরিচিত দুর্বলতা **KRACK** (2017), যা 4-way handshake-কে আক্রমণ করে।
+   - WPA3-তে password যাচাই হয় **SAE** দিয়ে, আর TKIP চলে না।
+   - অফিসের Enterprise mode-এ user যাচাই করে **802.1X** ও RADIUS server।
 
    </blockquote>
    </details>
@@ -3367,23 +4397,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) SSH using key-based authentication.** SSH encrypts the whole session, and key-based login removes the password that attackers could guess, steal or phish.
+   **সঠিক উত্তর: (c) SSH using key-based authentication।** এতে পুরো যোগাযোগ encrypted থাকে, আবার চুরি বা অনুমান করার মতো কোনো login password-ও লাগে না।
 
-   **Why it is right:** *SSH (Secure Shell)* gives an encrypted remote command line on TCP port 22. It can log users in two main ways:
-   - **Password** – the user types a password. It is sent inside the encrypted tunnel, but it can still be guessed by brute force or stolen.
-   - **Public key** – the user has a *key pair*. The **public key** is stored on the server in `~/.ssh/authorized_keys`. The **private key** stays on the user's computer and is never sent. The server sends a random challenge; the client signs it with the private key; the server checks the signature with the public key.
+   **আগে বেসিকটা বুঝি**
 
-   Because no secret travels over the network, key-based SSH is the safest of the four options.
+   **Remote administration** মানে দূরে বসে network-এর মাধ্যমে একটি server চালানো। এতে দুটি বিপদ আছে:
 
-   **Why the other options are wrong:**
-   - **(a) Telnet using root account** – Telnet (port 23) sends everything, even the root password, in plain text. Logging in directly as root makes it worse.
-   - **(b) SSH using password authentication** – encrypted, but the password is open to guessing and brute-force attacks.
-   - **(d) VNC without encryption** – a remote desktop tool; without encryption, screen data and keystrokes can be sniffed.
+   - **প্রথম বিপদ:** পথে কেউ আপনার লেখা command বা password পড়ে ফেলতে পারে।
+   - **দ্বিতীয় বিপদ:** কেউ আপনার password অনুমান করে নিজেই ঢুকে পড়তে পারে।
 
-   **Remember for the exam:**
-   - SSH = port **22**, Telnet = **23**, RDP = **3389**, VNC = **5900**.
-   - Good hardening: disable root login (`PermitRootLogin no`), disable password login (`PasswordAuthentication no`), protect the private key with a passphrase.
-   - SFTP and SCP both run on top of SSH.
+   **SSH** (Secure Shell) encryption দিয়ে প্রথম বিপদ ঠেকায়। দ্বিতীয়টি ঠেকাতে লাগে **key pair**, মানে একসঙ্গে বানানো দুটি key:
+
+   - **Public key** থাকে server-এ, `~/.ssh/authorized_keys` file-এ। এটি গোপন নয়, একটি তালার মতো।
+   - **Private key** থাকে শুধু আপনার computer-এ। এটি সেই তালার চাবি।
+
+   ![SSH key login: client private key দিয়ে sign করে, server public key দিয়ে signature যাচাই করে login দেয়; private key client-এই থাকে](images/computer-network-security-ssh-key-login-0093.svg)
+   *দেখুন, লাল private key কখনো network-এ যাচ্ছে না, যাচ্ছে শুধু signature।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Encryption নেই এমন অপশন বাদ দিন। Telnet আর encryption ছাড়া VNC বাদ, থাকে (b) আর (c)।
+   - ধাপ ২: (b)-তে password encrypted হয়ে যায়, তবু আক্রমণকারী server-এ বারবার নানা password চেষ্টা করতে পারে (**brute force**)।
+   - ধাপ ৩: (c)-তে client নিজের private key দিয়ে একটি digital signature বানায়, server public key দিয়ে সেটি মিলিয়ে দেখে। Private key-এর মান এত বড় যে অনুমান করা বাস্তবে সম্ভব নয়। তাই (c) সবচেয়ে নিরাপদ।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Telnet সবকিছু, password-সহ, খোলা লেখায় পাঠায়। সঙ্গে `root` (সব ক্ষমতার account) ব্যবহার করলে ঝুঁকি আরও বাড়ে।
+   - (b) Encrypted, তবে দুর্বল password brute force-এ ধরা পড়তে পারে। ভালো, কিন্তু সেরা নয়।
+   - (d) VNC দূরের computer-এর screen দেখায়। Encryption না থাকলে screen ও keyboard-এর লেখা পথে ধরা যায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Port: SSH **22**, Telnet **23**, RDP **3389**, VNC **5900**।
+   - Server আরও নিরাপদ করতে `PasswordAuthentication no` ও `PermitRootLogin no` দেওয়া হয়।
+   - Private key-তে আলাদা একটি **passphrase** দিলে key file চুরি হলেও সহজে ব্যবহার করা যায় না।
+   - SFTP ও SCP দিয়ে file পাঠানোও SSH-এর উপর চলে।
 
    </blockquote>
    </details>
@@ -3400,26 +4448,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Encryption.** HTTPS sends HTTP data through an encrypted TLS (Transport Layer Security) connection, so nobody in the middle can read or change it.
+   **সঠিক উত্তর: (b) Encryption।** HTTPS data-কে encrypt করে পাঠায়, তাই পথে কেউ ধরলেও পড়তে পারে না।
 
-   **Why it is right:** With plain HTTP, the browser and the web server exchange data as *plain text*. Anyone on the path (for example on public Wi-Fi) can read usernames and passwords. HTTPS adds TLS (older name: SSL) under HTTP. TLS gives three things:
-   - **Encryption** – data is scrambled, so it is unreadable to eavesdroppers.
-   - **Authentication** – the server shows a *digital certificate*, so the browser knows it is the real website.
-   - **Integrity** – any change made to the data on the way is detected.
+   **আগে বেসিকটা বুঝি**
 
-   ![HTTP sends username and password as plain text while HTTPS sends them as encrypted text to the web server](images/computer-network-security-http-vs-https-encryption.png)
-   *Figure: HTTP sends plain text; HTTPS sends encrypted data. Source: GeeksforGeeks.*
+   - **HTTP:** browser আর web server যে নিয়মে web page আদান-প্রদান করে। এতে সব লেখা খোলা অবস্থায় (**plain text**) যায়, অনেকটা postcard-এর মতো। হাতে পেলে যে কেউ পড়তে পারে।
+   - **Encryption:** লেখাকে key দিয়ে এমনভাবে বদলে ফেলা, যাতে সঠিক key ছাড়া তা অর্থহীন দেখায়। এটি বন্ধ খামের মতো।
+   - **HTTPS** = HTTP + **TLS**। TLS (Transport Layer Security) হলো সেই protocol, যা encryption-এর কাজটা করে।
 
-   **Why the other options are wrong:**
-   - **(a) IP** – Internet Protocol only gives addresses and routes packets; both HTTP and HTTPS use it.
-   - **(c) Cookies** – small data files the browser stores for sessions; they add no security, and they can even be stolen.
-   - **(d) Proxy** – a middle server that forwards requests; it is not what makes HTTPS secure.
+   ![HTTP-তে username ও password খোলা লেখায় যাচ্ছে, HTTPS-এ encrypted হয়ে যাচ্ছে](images/computer-network-security-http-vs-https-encryption.png)
+   *উপরের ও নিচের পথের পার্থক্য দেখুন: একই data, কিন্তু HTTPS-এ তা আর পড়া যায় না।*
 
-   **Remember for the exam:**
-   - HTTP port **80**, HTTPS port **443**.
-   - HTTPS = HTTP + TLS (SSL is the deprecated older version).
-   - TLS uses **asymmetric** keys (RSA/ECDHE) in the handshake and **symmetric** keys (AES) for the actual data.
-   - The padlock icon in the browser shows a valid TLS connection.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ধরুন, আপনি দোকানের free Wi-Fi-তে বসে login করছেন।
+
+   - ধাপ ১: site-টি HTTP হলে একই Wi-Fi-তে থাকা আক্রমণকারী আপনার username ও password সরাসরি পড়তে পারে।
+   - ধাপ ২: HTTPS হলে সে শুধু এলোমেলো অক্ষর দেখে।
+   - ধাপ ৩: তাই HTTPS বেশি নিরাপদ হওয়ার মূল কারণ **encryption**।
+
+   TLS আরও দুটি কাজ করে। Server-এর **digital certificate** দেখে বোঝা যায় site-টি আসল কি না (authentication)। আর পথে কেউ data বদলালে তা ধরা পড়ে (integrity)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) IP packet-কে ঠিকানা দেখে পৌঁছে দেয়। HTTP ও HTTPS দুটিই IP ব্যবহার করে, তাই এটি পার্থক্য হতে পারে না।
+   - (c) Cookie হলো browser-এ রাখা ছোট তথ্য, যেমন আপনি login করা আছেন কি না। এটি নিরাপত্তা দেয় না, বরং চুরি হতে পারে।
+   - (d) Proxy আপনার হয়ে request পাঠানো মাঝের একটি server। HTTPS-এর জন্য এটি লাগে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - HTTP port **80**, HTTPS port **443**।
+   - TLS-এর আগের নাম ও সংস্করণ **SSL**, এখন বাতিল।
+   - TLS শুরুতে (handshake-এ) asymmetric পদ্ধতিতে key ঠিক করে, পরে data encrypt করে দ্রুত **symmetric** key দিয়ে।
+   - Site HTTPS হলেই সেটি সৎ, এমন নয়। শুধু যোগাযোগটা encrypted।
 
    </blockquote>
    </details>
@@ -3436,25 +4497,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) HTTP.** HTTP has no security of its own: no encryption, no server authentication and no integrity check, so it is the least secure item in the list.
+   **সঠিক উত্তর: (d) HTTP।** HTTP-র নিজের কোনো নিরাপত্তা নেই, সব data খোলা অবস্থায় যায়।
 
-   **Why it is right:** HTTP (HyperText Transfer Protocol) was built only to move web pages. Everything – page content, form data, passwords, cookies – travels as plain text. Anyone who captures the traffic can read or change it. To make it safe, HTTP must be wrapped in TLS, which gives HTTPS.
+   **আগে বেসিকটা বুঝি**
 
-   Note: SMTP in its original form is also plain text. But SMTP is a mail transfer protocol with standard security add-ons (STARTTLS, SMTP-AUTH), while the question's other options (SFTP, SSL) are security protocols. Most answer keys pick **HTTP** as the weakest here.
+   প্রশ্নে "least strong security protocol" মানে তালিকার মধ্যে নিরাপত্তায় সবচেয়ে দুর্বল কোনটি। একটি protocol নিরাপদ কি না, তা তিনটি প্রশ্নে বোঝা যায়:
 
-   **Why the other options are wrong:**
-   - **(a) SFTP** – SSH File Transfer Protocol; runs inside an encrypted SSH session.
-   - **(b) SMTP** – plain text by default, but commonly secured with STARTTLS; not the usual intended answer here.
-   - **(c) SSL** – Secure Sockets Layer; it *is* an encryption protocol (old, now replaced by TLS).
+   - Data কি **encrypted**? অর্থাৎ পথে কেউ পড়তে পারে কি না।
+   - অন্য প্রান্তটি আসল কি না, তা কি যাচাই হয় (**authentication**)?
+   - পথে data বদলালে কি ধরা পড়ে (**integrity**)?
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Insecure (plain text) | Secure replacement | Port |
+   | অপশন | কাজ | নিরাপত্তা |
+   |---|---|---|
+   | SFTP | file পাঠানো | SSH-এর ভেতর দিয়ে যায়, পুরোটাই encrypted |
+   | SMTP | email পাঠানো | শুরুতে plain text; `STARTTLS` দিয়ে encryption চালু করা যায় |
+   | SSL | অন্য protocol-কে encrypt করা | পুরোনো, দুর্বলতা ধরা পড়েছে, তবু encryption আছে |
+   | **HTTP** | web page আনা | encryption, যাচাই, integrity কোনোটিই নেই |
+
+   - ধাপ ১: SFTP আর SSL-এ encryption আছে, তাই দুটিই বাদ।
+   - ধাপ ২: বাকি HTTP ও SMTP। দুটিই গোড়ায় plain text, তাই প্রশ্নটি পুরো নিখুঁত নয়।
+   - ধাপ ৩: SMTP একই connection-এ `STARTTLS` দিয়ে encryption-এ উঠতে পারে। HTTP-কে নিরাপদ করলে সেটি আর HTTP থাকে না, হয়ে যায় HTTPS। তাই প্রশ্নের উত্তর ধরা হয় **HTTP**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) SFTP মানে SSH File Transfer Protocol। Login ও file দুটিই সুরক্ষিত।
+   - (b) SMTP-তে নিরাপত্তা যোগ করার সুযোগ protocol-এই আছে, তাই পরীক্ষার উত্তর হিসেবে এটি নেওয়া হয় না।
+   - (c) SSL-এর কাজই নিরাপত্তা দেওয়া। এখন এর জায়গায় TLS ব্যবহার হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Plain text | নিরাপদ রূপ | নিরাপদ port |
    |---|---|---|
    | HTTP (80) | HTTPS | 443 |
-   | FTP (20/21) | SFTP (over SSH) / FTPS | 22 / 990 |
    | Telnet (23) | SSH | 22 |
-   | SMTP (25) | SMTP + STARTTLS / SMTPS | 587 / 465 |
+   | FTP (20/21) | SFTP / FTPS | 22 / 990 |
+   | SMTP (25) | STARTTLS / SMTPS | 587 / 465 |
    | POP3 (110) | POP3S | 995 |
    | IMAP (143) | IMAPS | 993 |
 
@@ -3468,26 +4547,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: Network layer (Layer 3).** IPsec (Internet Protocol Security) secures the IP packets themselves, so it works at the network layer of the OSI model.
+   **সঠিক উত্তর: Network layer (Layer 3)।** IPsec সরাসরি IP packet-কে সুরক্ষা দেয়, আর IP থাকে Network layer-এ।
 
-   **Why it is right:** The network layer is where IP lives: it adds IP addresses and routes packets. IPsec adds its own security headers right at this IP level. Because it protects the IP packet, everything carried inside it (TCP, UDP, ICMP and all applications) is protected too, and the applications do not need to change. This is why IPsec is the main protocol for VPNs.
+   **আগে বেসিকটা বুঝি**
 
-   IPsec has two core protocols:
-   - **AH (Authentication Header)** – proves who sent the packet and that it was not changed (authentication + integrity). It does **not** encrypt.
-   - **ESP (Encapsulating Security Payload)** – encrypts the data and also gives integrity and authentication.
+   Network-এর কাজ বোঝার সুবিধায় সাতটি স্তরে ভাগ করা হয়। এই ভাগের নাম **OSI model**, আর প্রতিটি স্তর একটি **layer**। প্রতিটি layer-এর কাজ আলাদা:
 
-   **Remember for the exam:**
+   - **Transport layer** (Layer 4): TCP, UDP। কোন program-এর data, সেটা দেখে।
+   - **Network layer** (Layer 3): **IP**। Packet কোন ঠিকানায় যাবে, সেটা দেখে।
+   - **Data link layer** (Layer 2): একই network-এর ভেতরে পাশের device পর্যন্ত পৌঁছানো।
 
-   | Security protocol | OSI layer |
+   **IPsec** মানে **IP** **sec**urity, অর্থাৎ IP-র নিরাপত্তা। এটি packet encrypt করে এবং কে পাঠিয়েছে তা যাচাই করে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: নামেই ইঙ্গিত আছে। IPsec যাকে রক্ষা করে সে হলো IP packet।
+   - ধাপ ২: IP কাজ করে Network layer-এ।
+   - ধাপ ৩: তাই IPsec-ও **Network layer**-এর protocol।
+
+   এর একটি বড় সুবিধা আছে। উপরের TCP, UDP, web, email সবকিছুই IP packet-এর ভেতরে বসে যায়। তাই packet-টি সুরক্ষিত হলে ভেতরের সবই সুরক্ষিত। কোনো application বদলাতে হয় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | নিরাপত্তার protocol | কোথায় কাজ করে |
    |---|---|
-   | WEP / WPA / WPA2, 802.1X | Data link (Layer 2) |
-   | L2TP, PPTP | Data link (Layer 2) tunnelling |
-   | **IPsec** | **Network (Layer 3)** |
-   | SSL / TLS | Between transport and application (often called Layer 4–6) |
-   | HTTPS, SSH, SFTP, S/MIME, PGP | Application (Layer 7) |
+   | WEP, WPA2, 802.1X | Data link layer (Layer 2) |
+   | **IPsec** | **Network layer (Layer 3)** |
+   | SSL / TLS | Transport layer-এর ঠিক উপরে |
+   | HTTPS, SSH, SFTP, PGP | Application layer (Layer 7) |
 
-   - IPsec modes: **tunnel** (whole packet, gateway to gateway) and **transport** (payload only, host to host).
-   - Keys are set up by **IKE** on UDP port 500.
+   - IPsec-এর দুই অংশ: **AH** শুধু যাচাই করে, encrypt করে না। **ESP** encrypt করে, যাচাইও করতে পারে।
+   - দুই mode: **tunnel** (পুরো packet, VPN-এ বেশি) ও **transport** (শুধু ভেতরের data)।
+   - Key ঠিক করে **IKE**, UDP port 500-এ।
 
    </blockquote>
    </details>
@@ -3498,23 +4589,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: Network layer (Layer 3).** IPsec (Internet Protocol Security) protects data at the IP level, which is the network layer of the OSI model.
+   **সঠিক উত্তর: Network layer (OSI model-এর Layer 3)।** IPsec প্রতিটি IP packet-এ নিরাপত্তা যোগ করে, আর IP packet বানানো হয় এই layer-এই।
 
-   **Why it is right:** IPsec is a group of protocols that adds security to each IP packet. It works below TCP and UDP, so it can protect any traffic above it without changing the applications. It provides:
-   - **Confidentiality** – encryption of the packet data (by ESP).
-   - **Integrity** – detecting any change to the packet (AH and ESP).
-   - **Authentication** – proving which host sent the packet (AH and ESP).
-   - **Anti-replay** – stopping old captured packets from being sent again.
+   **আগে বেসিকটা বুঝি**
 
-   **AH vs ESP:**
-   - **AH (Authentication Header)** – IP protocol number 51; authentication and integrity, **no encryption**.
-   - **ESP (Encapsulating Security Payload)** – IP protocol number 50; encryption **plus** integrity and authentication.
+   IP packet-কে একটি চিঠির মতো ভাবুন। এর দুটি অংশ:
 
-   **Remember for the exam:**
-   - **Tunnel mode** encrypts the whole original packet and adds a new IP header – used for site-to-site VPNs between gateways.
-   - **Transport mode** protects only the payload and keeps the original header – used host-to-host.
-   - **IKE (Internet Key Exchange)** negotiates keys and *Security Associations (SAs)* on UDP 500 (UDP 4500 with NAT traversal).
-   - Compare: **TLS/SSL** sits just above the transport layer, **WPA2/802.1X** work at the data link layer, **IPsec** at the network layer.
+   - **Header:** খামের উপরের লেখা, মানে কোথা থেকে কোথায় যাবে (IP address)।
+   - **Payload:** ভেতরের চিঠি, মানে TCP বা UDP-সহ আসল data।
+
+   সাধারণ IP packet-এ কোনো তালা নেই। পথে কেউ পড়তে, বদলাতে বা ভুয়া packet পাঠাতে পারে। **IPsec** (Internet Protocol Security) এই খামে তালা ও সিল লাগায়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: TCP ও UDP হলো Layer 4, সেখানে port number থাকে। IPsec port নিয়ে নয়, IP packet নিয়ে কাজ করে।
+   - ধাপ ২: IPsec নিজের header বসায় IP header-এর ঠিক পরে। কোথায় বসে দেখুন:
+
+   | Mode | Packet-এর চেহারা (ESP) |
+   |---|---|
+   | IPsec ছাড়া | IP header, TCP, data |
+   | Transport mode | IP header, **ESP**, [TCP, data] |
+   | Tunnel mode | নতুন IP header, **ESP**, [পুরোনো IP header, TCP, data] |
+
+   `[ ]`-এর ভেতরের অংশ encrypted।
+
+   - ধাপ ৩: পুরো কাজটা IP স্তরে হচ্ছে, তাই IPsec **Network layer**-এর protocol।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - IPsec যা দেয়: গোপনীয়তা (**confidentiality**), data না বদলানোর নিশ্চয়তা (**integrity**), উৎস যাচাই (**authentication**) এবং পুরোনো packet আবার পাঠানো ঠেকানো (**anti-replay**)।
+   - **AH** = IP protocol 51, encryption **নেই**। **ESP** = IP protocol 50, encryption আছে।
+   - **IKE** key ও নিয়ম ঠিক করে, UDP 500-এ; মাঝে NAT থাকলে UDP 4500।
+   - দুই পক্ষ যে নিয়মে একমত হয় (কোন algorithm, কোন key), তার নাম **SA** (Security Association)।
+   - তুলনা: TLS থাকে Transport layer-এর উপরে, WPA2 থাকে Data link layer-এ।
 
    </blockquote>
    </details>
@@ -3531,27 +4638,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) HTTPs.** Of the four options, HTTPS is the only protocol that encrypts data while it moves across the network, so it is the intended answer.
+   **সঠিক উত্তর: (a) HTTPs।** চারটি অপশনের মধ্যে শুধু HTTPS-ই network-এ data encrypt করে পাঠায়।
 
-   **Why it is right:** HTTPS is HTTP running inside a TLS (Transport Layer Security) connection. TLS encrypts the data, checks the server's certificate and detects any change in transit. The other three options send their data in plain text by default.
+   **আগে বেসিকটা বুঝি**
 
-   A note on the wording: strictly, the encryption protocol of the **network layer** (Layer 3) is **IPsec**. TLS (used by HTTPS) sits above the transport layer. IPsec is not among the options, so the question means "which protocol encrypts data on the network", and the answer is HTTPS.
+   **Data encryption** মানে data-কে এমন রূপে বদলানো, যা key ছাড়া পড়া যায় না। Network-এ data পাঠানোর সময় কিছু protocol এটা করে, কিছু করে না।
 
-   **Why the other options are wrong:**
-   - **(b) DNS** – turns domain names into IP addresses; classic DNS on port 53 is not encrypted (DNS over HTTPS/TLS are later add-ons).
-   - **(c) SMTP** – sends e-mail; plain text unless STARTTLS is added.
-   - **(d) FTP** – transfers files; user name, password and data all go in plain text.
+   **HTTPS** হলো HTTP, যা **TLS** (Transport Layer Security)-এর সুরক্ষার ভেতর দিয়ে চলে। TLS-ই encryption করে।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Layer | Encryption protocol |
+   - ধাপ ১: প্রশ্নের কথা "Network level" পড়লে মনে হয় OSI model-এর **Network layer** চাওয়া হয়েছে। সেই layer-এর আসল encryption protocol হলো **IPsec**। কিন্তু IPsec অপশনে নেই।
+   - ধাপ ২: তাই প্রশ্নটির মানে ধরতে হয়: "network দিয়ে যাওয়ার সময় কোন protocol data encrypt করে?"
+   - ধাপ ৩: DNS, SMTP, FTP তিনটিই গোড়ায় plain text। বাকি থাকে **HTTPS**।
+
+   সতর্ক থাকুন: HTTPS আসলে Network layer-এর নয়, **Application layer**-এর protocol। প্রশ্নের ভাষা ঢিলা, কিন্তু অপশনগুলোর মধ্যে উত্তর একটাই হয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) DNS নাম থেকে IP address বের করে, যেমন `example.com` থেকে। সাধারণ DNS (port 53) encrypted নয়।
+   - (c) SMTP email পাঠায়। আলাদা করে `STARTTLS` চালু না করলে plain text।
+   - (d) FTP file পাঠায়, আর username, password, data সবই খোলা থাকে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Layer | Encryption দেয় |
    |---|---|
    | Application | HTTPS, SSH, SFTP, PGP, S/MIME |
-   | Transport (just above) | SSL / TLS |
+   | Transport-এর ঠিক উপরে | SSL / TLS |
    | Network | **IPsec** |
-   | Data link | WPA2/WPA3, MACsec (802.1AE) |
+   | Data link | WPA2, WPA3 |
 
-   - HTTPS uses port **443**; HTTP uses **80**.
+   - অপশনে IPsec থাকলে "Network layer encryption"-এর উত্তর সবসময় **IPsec**।
+   - HTTPS port **443**, HTTP port **80**।
 
    </blockquote>
    </details>
@@ -3568,22 +4687,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Hypertext Transfer Protocol Secure.** HTTPS is the secure version of HTTP: the same web protocol, but sent through an encrypted TLS connection.
+   **সঠিক উত্তর: (A) Hypertext Transfer Protocol Secure।** শেষের `S` মানে Secure, অর্থাৎ নিরাপদ।
 
-   **Why it is right:** *HTTP (Hypertext Transfer Protocol)* is the rule set a browser and a web server use to exchange web pages. The **S** stands for **Secure**. In HTTPS, the HTTP messages are carried inside **TLS (Transport Layer Security)**, earlier called **SSL (Secure Sockets Layer)**. TLS:
-   - encrypts the data so eavesdroppers cannot read it,
-   - checks the website's digital certificate so you know the server is real,
-   - detects if anyone changes the data on the way.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **System, Service, Sense** – these are made-up expansions. The "S" in HTTPS only means **Secure**.
+   নামটা টুকরো করে পড়ি:
 
-   **Remember for the exam:**
-   - HTTP port **80**; HTTPS port **443**.
-   - HTTPS = HTTP + TLS/SSL.
-   - The certificate is issued by a **Certificate Authority (CA)**, and the browser shows a padlock.
-   - Related "S" protocols: **SFTP** (SSH File Transfer Protocol), **FTPS** (FTP over SSL/TLS), **SMTPS** (SMTP over TLS, port 465), **S/MIME** (Secure/Multipurpose Internet Mail Extensions).
-   - HTTP was created by Tim Berners-Lee; it is a **stateless** application-layer protocol.
+   - **Hypertext:** এমন লেখা যাতে link থাকে, click করলে অন্য page-এ যাওয়া যায়। Web page মানেই hypertext।
+   - **Transfer:** এক জায়গা থেকে আরেক জায়গায় পাঠানো।
+   - **Protocol:** দুই computer-এর মধ্যে কথা বলার নিয়ম।
+   - **Secure:** নিরাপদ।
+
+   প্রথম তিনটি মিলে **HTTP**: browser আর web server-এর মধ্যে web page আদান-প্রদানের নিয়ম। তার সঙ্গে নিরাপত্তা যোগ হলে **HTTPS**।
+
+   **মনে রাখার সহজ উপায়**
+
+   Browser-এর address bar-এ `http://` আর `https://` খেয়াল করুন। পার্থক্য শুধু একটি `s`। এই `s`-এর কাজ করে **TLS** (আগের নাম SSL)। সে তিনটি জিনিস দেয়:
+
+   - data encrypt করে, তাই পথে কেউ পড়তে পারে না;
+   - server-এর certificate যাচাই করে, তাই ভুয়া site ধরা পড়ে;
+   - পথে data বদলালে তা ধরে ফেলে।
+
+   অর্থাৎ `s` = secure, আর HTTPS = HTTP + TLS।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - B) System, C) Service, D) Sense: তিনটিই বানানো নাম। প্রথম তিনটি শব্দ এক রেখে শুধু শেষ শব্দে ফাঁদ পাতা হয়েছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - HTTP port **80**, HTTPS port **443**।
+   - HTTP **stateless**: একটি request শেষ হলে server আগেরটি নিজে মনে রাখে না। তাই login মনে রাখতে cookie লাগে।
+   - Web ও HTTP-র উদ্ভাবক **Tim Berners-Lee**।
+   - Certificate দেয় **CA** (Certificate Authority)।
+   - কাছাকাছি নাম: **SFTP** = SSH File Transfer Protocol, **FTPS** = FTP over TLS, **SSL** = Secure Sockets Layer।
 
    </blockquote>
    </details>
@@ -3600,27 +4737,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a. SFTP.** SFTP (SSH File Transfer Protocol) moves files inside an encrypted SSH session, so both the login details and the file data are protected.
+   **সঠিক উত্তর: (a) SFTP।** SFTP file পাঠায় encrypted SSH connection-এর ভেতর দিয়ে, তাই login আর file দুটিই সুরক্ষিত।
 
-   **Why it is right:** SFTP runs on top of **SSH (Secure Shell)**, normally on TCP port 22. SSH first builds an encrypted channel and authenticates the user (by password or key). Then SFTP sends files and file commands (list, rename, delete) through that channel. Nobody on the network can read or change the files on the way.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **b. SNMPv3** – SNMP version 3 does add authentication and encryption, but SNMP is a *network management* protocol for monitoring devices, not a file transfer protocol.
-   - **c. TFTP** – Trivial File Transfer Protocol uses UDP port 69, with no login and no encryption at all.
-   - **d. FTP** – File Transfer Protocol (ports 20/21) sends the user name, password and file data in plain text.
+   এক device থেকে আরেক device-এ file পাঠাতে গেলে network দিয়ে দুটি জিনিস যায়: আপনার **login** (username, password) আর **file-এর data**। নিরাপদ বলতে হলে দুটিই encrypted হতে হবে, মানে key ছাড়া পড়া যাবে না।
 
-   **Remember for the exam:**
+   - **SSH** (Secure Shell): দুই computer-এর মধ্যে encrypted connection বানায়।
+   - **SFTP** (SSH File Transfer Protocol): সেই SSH connection-এর ভেতর দিয়ে file পাঠানোর protocol।
 
-   | Protocol | Transport / port | Secure? |
-   |---|---|---|
-   | FTP | TCP 20 (data), 21 (control) | No |
-   | TFTP | UDP 69 | No (no login either) |
-   | SFTP | TCP 22, over SSH | Yes |
-   | SCP | TCP 22, over SSH | Yes |
-   | FTPS | FTP + SSL/TLS (990 implicit) | Yes |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **SFTP is not "FTP over SSH"**; it is a separate protocol built for SSH. FTPS is the one that adds TLS to FTP.
-   - SNMP v1/v2c use plain community strings; only **SNMPv3** is secure.
+   - ধাপ ১: File পাঠানোর protocol কোনগুলো দেখি: SFTP, TFTP, FTP। SNMPv3 এই কাজের নয়, তাই বাদ।
+   - ধাপ ২: বাকি তিনটির মধ্যে কে encrypt করে?
+
+   | Protocol | Login লাগে? | Encryption | Port |
+   |---|---|---|---|
+   | **SFTP** | হ্যাঁ | **আছে** (SSH) | TCP 22 |
+   | FTP | হ্যাঁ, কিন্তু password খোলা যায় | নেই | TCP 20, 21 |
+   | TFTP | না | নেই | UDP 69 |
+
+   - ধাপ ৩: Encryption আছে শুধু SFTP-তে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) SNMPv3 নিজে নিরাপদ, এতে authentication ও encryption আছে। তবে এর কাজ router, switch-এর মতো device পর্যবেক্ষণ করা, file পাঠানো নয়। এটিই এখানে বড় ফাঁদ।
+   - (c) TFTP (Trivial FTP) খুব সরল। Login নেই, encryption-ও নেই।
+   - (d) FTP password পর্যন্ত খোলা লেখায় পাঠায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - SFTP মানে "FTP-র উপর SSH" নয়, এটি আলাদা একটি protocol।
+   - **FTPS** হলো FTP-র সঙ্গে TLS; implicit FTPS-এর port 990।
+   - **SCP**-ও SSH-এর উপর চলে, port 22।
+   - FTP-র port 21 = control (command), port 20 = data।
+   - SNMP v1 ও v2c খোলা লেখায় চলে, নিরাপদ শুধু **SNMPv3**।
 
    </blockquote>
    </details>
@@ -3637,35 +4788,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a. 802.1x.** IEEE 802.1X is the standard for *port-based network access control*: a device must authenticate before the switch port or Wi-Fi access point lets its traffic through.
+   **সঠিক উত্তর: (a) 802.1x।** কোনো device-কে switch-এর port দিয়ে network-এ ঢুকতে দেওয়ার আগে পরিচয় যাচাইয়ের standard এটি।
 
-   **Why it is right:** 802.1X has three parties:
-   - **Supplicant** – the client device (laptop, phone) that wants to join the network.
-   - **Authenticator** – the switch or wireless access point. It keeps the port "unauthorized" (blocked) at first.
-   - **Authentication server** – usually a **RADIUS** server that checks the credentials.
+   **আগে বেসিকটা বুঝি**
 
-   The supplicant talks to the authenticator using **EAP over LAN (EAPOL)**. The authenticator passes the EAP messages to the RADIUS server. If the server accepts, the authenticator opens the port and normal traffic flows.
+   - **Port:** এখানে port মানে switch-এর গায়ের সেই socket, যেখানে cable লাগে (Wi-Fi হলে access point-এর সঙ্গে সংযোগ)। TCP-র port number নয়।
+   - **Port authentication:** cable লাগালেই network পাওয়া যাবে না। আগে প্রমাণ দিতে হবে আপনি অনুমতি পাওয়া user।
+   - **IEEE 802:** LAN ও wireless network-এর standard-গুলোর পরিবার। `.1`, `.3`, `.11` একেকটি আলাদা বিষয়ের নম্বর।
 
-   ![802.1X: supplicant sends EAPOL to the authenticator switch, which talks RADIUS to the authentication server, then the port opens to LAN resources](images/computer-network-security-ieee-802-1x-port-authentication.png)
-   *Figure: IEEE 802.1X supplicant, authenticator and authentication server. Source: Wikimedia Commons.*
+   অফিসের গেটের কথা ভাবুন। দর্শনার্থী দারোয়ানকে পরিচয় দেন, দারোয়ান ভেতরে phone করে জেনে নেন, তারপর গেট খোলেন। 802.1X-এ ঠিক এই তিনজন আছে:
 
-   **Why the other options are wrong:**
-   - **b. 802.11** – the wireless LAN (Wi-Fi) standard itself.
-   - **c. 802.19** – the wireless coexistence working group (how different wireless systems share spectrum).
-   - **d. 802.2** – Logical Link Control (LLC), the upper half of the data link layer.
+   | 802.1X-এর নাম | গেটের গল্পে | আসলে কে |
+   |---|---|---|
+   | **Supplicant** | দর্শনার্থী | laptop বা phone |
+   | **Authenticator** | দারোয়ান | switch বা access point |
+   | **Authentication server** | ভেতরের অফিস | সাধারণত RADIUS server |
 
-   **Remember for the exam:**
+   ![802.1X: supplicant EAPOL দিয়ে authenticator-এর সঙ্গে, authenticator RADIUS দিয়ে authentication server-এর সঙ্গে কথা বলে](images/computer-network-security-ieee-802-1x-port-authentication.png)
+   *বাম থেকে ডানে দেখুন: supplicant, authenticator, শেষে authentication server।*
 
-   | IEEE standard | Topic |
-   |---|---|
-   | 802.1X | Port-based authentication |
-   | 802.1Q | VLAN tagging |
-   | 802.1D | Spanning Tree Protocol |
-   | 802.2 | LLC |
-   | 802.3 | Ethernet |
-   | 802.11 | Wi-Fi (802.11i = WPA2 security) |
-   | 802.15 | Wireless PAN (Bluetooth) |
-   | 802.16 | WiMAX |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Laptop cable লাগালে switch port-টি বন্ধ রাখে। শুধু যাচাইয়ের বার্তা যেতে দেয়।
+   - ধাপ ২: Laptop **EAPOL** (EAP over LAN) দিয়ে switch-কে পরিচয় দেয়, switch সেটি RADIUS server-কে পাঠায়।
+   - ধাপ ৩: Server "ঠিক আছে" বললে switch port খুলে দেয়। এই পুরো নিয়মের নামই **802.1X**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) 802.11 হলো Wi-Fi (wireless LAN)-এর standard।
+   - (c) 802.19 দেখে নানা wireless প্রযুক্তি পাশাপাশি থেকে যেন একে অন্যকে বিরক্ত না করে (coexistence)।
+   - (d) 802.2 হলো LLC (Logical Link Control), Data link layer-এর উপরের অংশ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - 802.1**X** = port authentication, 802.1**Q** = VLAN tagging, 802.1**D** = Spanning Tree।
+   - 802.3 = Ethernet, 802.11 = Wi-Fi, 802.15 = Bluetooth-জাতীয় ছোট পরিসরের network, 802.16 = WiMAX।
+   - WPA2/WPA3 **Enterprise** mode-এ user যাচাই হয় 802.1X দিয়ে।
 
    </blockquote>
    </details>
@@ -3682,26 +4840,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b. SSH.** SSH (Secure Shell) gives the same remote command-line login as Telnet, but it encrypts the whole session, including the password.
+   **সঠিক উত্তর: (b) SSH।** SSH-ও Telnet-এর মতো দূরের computer-এ login করতে দেয়, তবে পুরো যোগাযোগ encrypt করে।
 
-   **Why it is right:** Telnet (TCP port 23) lets you log in to a remote computer and type commands, but everything – user name, password and every command – travels in plain text. A packet sniffer can read it all. SSH (TCP port 22) was designed to replace Telnet, rlogin and rsh. It first creates an encrypted channel, then authenticates the user by password or by public key, and keeps all later data encrypted and integrity-checked.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **a. TFTP** – Trivial File Transfer Protocol (UDP 69); used to copy files, not for remote shell, and has no security.
-   - **c. SNAT** – Source Network Address Translation; it changes source IP addresses, it is not a login protocol.
-   - **d. RSH** – Remote Shell; gives remote command execution like Telnet but is just as insecure (trust based on host names, plain text). SSH replaced it too.
+   **Telnet** হলো পুরোনো একটি protocol। এটি দিয়ে নিজের ঘরে বসে দূরের computer-এ login করে command চালানো যায়। একে বলে **remote login**।
 
-   **Remember for the exam:**
+   সমস্যা হলো, Telnet সবকিছু **plain text**-এ পাঠায়, মানে যেমন লিখেছেন তেমনই। একই network-এ কেউ packet ধরার software (**sniffer**) চালালে আপনার password-ও পড়তে পারবে।
 
-   | Insecure | Secure replacement |
-   |---|---|
-   | Telnet (23) | SSH (22) |
-   | rlogin / rsh / rexec | SSH |
-   | RCP | SCP (over SSH) |
-   | FTP (20/21) | SFTP (over SSH) |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - SSH was created by **Tatu Ylönen** in 1995; SSH-2 is the current version.
-   - SSH supports **port forwarding (tunnelling)** and file transfer through SCP/SFTP.
+   প্রশ্নে দুটি শর্ত আছে। দুটিই মিলতে হবে:
+
+   | অপশন | Telnet-এর মতো remote login? | Telnet-এর চেয়ে নিরাপদ? |
+   |---|---|---|
+   | TFTP | না, file পাঠায় | না |
+   | **SSH** | **হ্যাঁ** | **হ্যাঁ** |
+   | SNAT | না, address বদলায় | প্রযোজ্য নয় |
+   | RSH | হ্যাঁ | না, এটিও plain text |
+
+   দুই ঘরেই "হ্যাঁ" শুধু **SSH** (Secure Shell)-এর। SSH আগে একটি encrypted connection বানায়, তারপর password বা key দিয়ে user যাচাই করে। এরপর প্রতিটি command encrypted হয়ে যায়।
+
+   মজার ব্যাপার, SSH-এর জন্মই Telnet-এর এই দুর্বলতা থেকে। Finland-এর গবেষক **Tatu Ylönen** তাঁর university-র network-এ password চুরি হতে দেখে 1995 সালে SSH বানান।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) TFTP ছোট file পাঠানোর সরল protocol। Login বা encryption কিছুই নেই।
+   - (c) SNAT (Source NAT) packet-এর প্রেরকের IP address বদলে দেয়।
+   - (d) RSH (Remote Shell) দূরে command চালায়, কিন্তু encrypt করে না। কাজের মিল আছে বলে এটিই ফাঁদ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - SSH port **22**, Telnet port **23**। দুটিই TCP।
+   - SSH বদলি হিসেবে এসেছে Telnet, rlogin, rsh সবার জায়গায়।
+   - File পাঠাতে SSH-এর উপর চলে **SFTP** ও **SCP**।
+   - SSH দিয়ে অন্য program-এর data-ও encrypted পথে পাঠানো যায়, একে বলে **port forwarding** বা tunnelling।
 
    </blockquote>
    </details>
@@ -3718,20 +4891,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c. SCP.** SCP (Secure Copy Protocol) copies files through an encrypted SSH connection, so device configurations (which often contain passwords) are protected in transit.
+   **সঠিক উত্তর: (c) SCP।** SCP file copy করে encrypted SSH connection দিয়ে, বাকি তিনটি পাঠায় খোলা অবস্থায়।
 
-   **Why it is right:** Network device configuration files hold sensitive data: passwords, SNMP strings, IP plans. If they are copied in plain text, an attacker on the network can read them. SCP is based on the old RCP command but runs over **SSH (TCP port 22)**. SSH authenticates the user and encrypts the data, so the copy is confidential and cannot be changed without detection. Routers and switches (for example Cisco IOS) support SCP for backing up and restoring configs.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **a. TFTP** – Trivial FTP (UDP 69); very common for configs and firmware, but has no login and no encryption.
-   - **b. FTP** – sends user name, password and file in plain text (ports 20/21).
-   - **d. RCP** – Remote Copy Protocol; the old Unix copy command with no encryption. SCP is its secure version.
+   - **Network device configuration:** router বা switch কীভাবে চলবে, তার সব setting লেখা একটি text file। এতে IP address, password, কোন user কী পারবে, এসব থাকে।
+   - Admin এই file-এর backup নিতে বা নতুন device-এ বসাতে network দিয়ে copy করেন।
+   - তাই copy করার পথটা encrypted না হলে আক্রমণকারী একটি file থেকেই পুরো network-এর নকশা পেয়ে যায়।
 
-   **Remember for the exam:**
-   - SCP and SFTP both run over SSH on port **22**.
-   - **SCP** only copies files; **SFTP** can also list, rename and delete files (full file management).
-   - Newer OpenSSH (9.0+) uses the SFTP protocol inside the `scp` command by default, because the old SCP protocol is outdated.
-   - TFTP uses **UDP**; FTP, SFTP and SCP use **TCP**.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: চারটি অপশনই file copy করতে পারে। তাই পার্থক্য হবে শুধু নিরাপত্তায়।
+   - ধাপ ২: নামগুলো খেয়াল করুন। **RCP** = Remote Copy Protocol, **SCP** = **Secure** Copy Protocol। SCP হলো RCP-র কাজ, তবে **SSH**-এর ভেতর দিয়ে।
+   - ধাপ ৩: SSH user যাচাই করে, data encrypt করে, আর পথে বদলালে ধরে ফেলে। তাই সবচেয়ে নিরাপদ **SCP**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) TFTP: router-এর config copy করতে অনেকে ব্যবহার করেন, কারণ সহজ। কিন্তু login নেই, encryption নেই।
+   - (b) FTP: login আছে, কিন্তু username, password আর file সবই plain text।
+   - (d) RCP: Unix-এর পুরোনো copy ব্যবস্থা, encryption নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Protocol | Port | নিরাপদ? |
+   |---|---|---|
+   | TFTP | UDP 69 | না |
+   | FTP | TCP 20, 21 | না |
+   | RCP | TCP 514 | না |
+   | **SCP** | **TCP 22** | **হ্যাঁ** |
+   | SFTP | TCP 22 | হ্যাঁ |
+
+   - SCP শুধু file copy করে। SFTP দিয়ে file-এর তালিকা দেখা, নাম বদলানো, মোছাও যায়।
+   - পুরোনো SCP protocol এখন সেকেলে ধরা হয়। OpenSSH 9.0 (2022) থেকে `scp` command ভেতরে SFTP protocol ব্যবহার করে।
+   - অপশনে SFTP ও SCP দুটিই না থাকলে নামে "Secure" আছে এমনটি খুঁজুন।
 
    </blockquote>
    </details>
@@ -3748,27 +4940,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c. HTTPS.** HTTPS encrypts the connection with TLS (Transport Layer Security), so it is the only secure method in the list.
+   **সঠিক উত্তর: (c) HTTPS।** চারটির মধ্যে শুধু HTTPS-এর connection encrypted।
 
-   **Why it is right:** HTTPS is HTTP sent through a TLS tunnel. Before any web data is sent, the browser and server do a *TLS handshake*: the server shows its digital certificate, both sides agree on a secret session key, and then all data is encrypted. This gives confidentiality (no one can read it), integrity (no one can change it unnoticed) and server authentication (you know which site you are talking to).
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **a. HTTP** – web traffic in plain text on port 80.
-   - **b. RCP** – Remote Copy Protocol; copies files with no encryption. Its secure version is SCP.
-   - **d. TELNET** – remote login in plain text on port 23; even the password can be sniffed. Its secure version is SSH.
+   একটি connection-কে নিরাপদ বলা হয় যখন:
 
-   **Remember for the exam:**
+   - মাঝপথে কেউ data ধরলেও পড়তে পারে না (**confidentiality**);
+   - কেউ data বদলে দিলে ধরা পড়ে (**integrity**);
+   - যার সঙ্গে কথা হচ্ছে সে আসল কি না যাচাই হয় (**authentication**)।
 
-   | Plain-text method | Secure version |
+   **HTTPS** মানে HTTP-র সঙ্গে **TLS** (Transport Layer Security)। এই TLS-ই তিনটি কাজ করে দেয়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   HTTPS site খুললে data পাঠানোর আগে browser ও server একটু আলাপ করে নেয়। এর নাম **TLS handshake**:
+
+   - ধাপ ১: Server তার **digital certificate** দেখায়, যা তার পরিচয়পত্র। Browser মিলিয়ে দেখে site-টি আসল কি না।
+   - ধাপ ২: দুই পক্ষ একটি গোপন **session key** ঠিক করে, যা শুধু এই আলাপের জন্য।
+   - ধাপ ৩: এরপর সব data ওই key দিয়ে encrypt হয়ে যায়।
+
+   HTTP, RCP, TELNET-এ এমন কিছু নেই। তাই উত্তর **HTTPS**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) HTTP web page পাঠায় plain text-এ।
+   - (b) RCP (Remote Copy Protocol) file copy করে, encryption ছাড়া।
+   - (d) TELNET দূরের computer-এ login করায়, কিন্তু password-ও খোলা লেখায় যায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | খোলা (plain text) | নিরাপদ রূপ |
    |---|---|
    | HTTP (80) | HTTPS (443) |
-   | Telnet (23) | SSH (22) |
-   | RCP | SCP |
-   | FTP (20/21) | SFTP (22) / FTPS (990) |
-   | SNMP v1/v2c | SNMPv3 |
+   | TELNET (23) | SSH (22) |
+   | RCP | SCP (22) |
+   | FTP (20/21) | SFTP (22), FTPS (990) |
    | LDAP (389) | LDAPS (636) |
+   | SNMP v1/v2c | SNMPv3 |
 
-   - A simple rule: a protocol name ending or starting with **S** (Secure) or built on **SSH/TLS** is usually the secure one.
+   - নামে "Secure"-এর S যোগ হলে সাধারণত নিরাপদ। তবে সব S নয়: SMTP-র S মানে Simple, DNS-এর S মানে System।
 
    </blockquote>
    </details>
@@ -3785,25 +4996,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) TLS.** HTTPS = HTTP + TLS. TLS (Transport Layer Security) is the protocol that wraps HTTP messages and encrypts them.
+   **সঠিক উত্তর: (c) TLS।** HTTPS আসলে HTTP আর TLS-এর জোড়া: HTTP web page আনে, TLS তা encrypt করে।
 
-   **Why it is right:** When you open an `https://` site, the browser first runs a **TLS handshake** with the server:
-   - the server sends its **digital certificate**, signed by a Certificate Authority, to prove its identity;
-   - both sides use asymmetric cryptography (RSA or ECDHE) to agree on a shared **session key**;
-   - after that, every HTTP request and response is encrypted with a fast symmetric cipher such as AES, and each record carries an integrity check.
+   **আগে বেসিকটা বুঝি**
 
-   So TLS gives **encryption** (privacy), **authentication** (real server) and **integrity** (no changes in transit). TLS replaced the older **SSL**, which is now deprecated.
+   - **HTTP** একা জানে শুধু web page চাওয়া আর পাঠানো। নিরাপত্তা তার কাজ নয়।
+   - **TLS** (Transport Layer Security) জানে connection নিরাপদ করা। ভেতরে কী যাচ্ছে, তা নিয়ে তার মাথাব্যথা নেই।
 
-   **Why the other options are wrong:**
-   - **(a) SHA** – Secure Hash Algorithm; a hashing algorithm that TLS may *use* inside, but it is not a protocol paired with HTTP.
-   - **(b) SSH** – Secure Shell; used for secure remote login and file transfer (port 22), not for web pages.
-   - **(d) VPN** – a private, encrypted tunnel over a public network; a separate technology, not part of HTTPS.
+   Network-এ এক protocol আরেকটির উপর বসে কাজ করে, ইটের উপর ইটের মতো। HTTP আর TCP-র মাঝে TLS-এর ইটটি বসালেই HTTPS হয়।
 
-   **Remember for the exam:**
-   - HTTPS port **443**; HTTP port **80**.
-   - Versions: SSL 2.0/3.0 (broken) → TLS 1.0, 1.1 (deprecated) → **TLS 1.2, TLS 1.3** (current).
-   - TLS 1.3 handshake needs only **1 round trip** (1-RTT).
-   - Other protocols secured by TLS: FTPS, SMTPS, IMAPS, POP3S, LDAPS.
+   ![বামে HTTP সরাসরি TCP ও IP-র উপর; ডানে HTTPS-এ HTTP ও TCP-র মাঝে সবুজ TLS স্তর](images/computer-network-security-https-tls-layers-0105.svg)
+   *ডান দিকের সবুজ স্তরটি দেখুন: পার্থক্য শুধু এই TLS।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   `https://` দিয়ে site খুললে যা ঘটে:
+
+   - ধাপ ১: Browser ও server আগে **TLS handshake** করে। Server certificate দেখিয়ে পরিচয় দেয়।
+   - ধাপ ২: দুজনে মিলে একটি **session key** ঠিক করে।
+   - ধাপ ৩: এরপর HTTP-র প্রতিটি message ওই key দিয়ে encrypt হয়ে যায়।
+
+   তাই HTTP-র সঙ্গে জোড়া protocol-টি **TLS**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) SHA (Secure Hash Algorithm) data থেকে ছোট একটি ছাপ (hash) বানায়। TLS নিজের ভেতরে এটি ব্যবহার করতে পারে, কিন্তু এটি algorithm, protocol নয়।
+   - (b) SSH দূরের computer-এ নিরাপদ login-এর জন্য, port 22। নাম SSL-এর কাছাকাছি বলে গুলিয়ে যায়।
+   - (d) VPN পুরো device বা network-এর data গোপন পথে পাঠায়। এটি HTTPS-এর অংশ নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ক্রম: SSL 2.0, SSL 3.0, TLS 1.0, TLS 1.1 (সব বাতিল), তারপর **TLS 1.2** ও **TLS 1.3** (এখন চলে)।
+   - TLS 1.3-এ নতুন handshake লাগে মাত্র **1 round trip**, TLS 1.2-এ 2টি।
+   - অপশনে SSL ও TLS দুটিই থাকলে আধুনিক উত্তর TLS।
+   - TLS অন্য protocol-কেও নিরাপদ করে: FTPS, SMTPS, IMAPS, LDAPS।
 
    </blockquote>
    </details>
@@ -3820,35 +5046,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) WEP.** WEP (Wired Equivalent Privacy, 1997) is the oldest and weakest Wi-Fi security standard. Its key can be cracked in a few minutes with free tools such as Aircrack-ng, so it should never be used.
+   **সঠিক উত্তর: (D) WEP।** Wi-Fi-র সবচেয়ে পুরোনো নিরাপত্তা standard এটি, আর কয়েক মিনিটেই এর key বের করে ফেলা যায়।
 
-   Wi-Fi sends data through the air, so anyone nearby can capture it. Wi-Fi security standards encrypt that data and control who may join. WEP was the first attempt, but it was badly designed:
-   - It uses the **RC4** stream cipher with a **24-bit IV** (Initialization Vector, a small random value added to the key). 24 bits gives only about 16.7 million values, so on a busy network IVs repeat quickly, and repeated IVs leak the key.
-   - The same **static key** is shared by all users and rarely changed.
-   - Its integrity check, **CRC-32**, is not a real cryptographic check, so attackers can change packets without being noticed.
+   **আগে বেসিকটা বুঝি**
 
-   The Wi-Fi Alliance replaced it with **WPA** (2003) as a quick fix, **WPA2** (2004) as the long-term solution, and **WPA3** (2018) as the current, strongest standard. Think of WEP as a door lock whose key is printed on the door.
+   Wi-Fi-র signal দেয়াল পেরিয়ে বাইরেও যায়, তাই পাশের বাসার কেউও তা ধরতে পারে। এজন্য data encrypt করতে হয়, মানে key ছাড়া যেন পড়া না যায়। এই কাজের চারটি standard পরপর এসেছে, আগেরটির দোষ সারাতে পরেরটি:
 
-   **Why the other options are wrong:**
-   - **A) WPA** – Wi-Fi Protected Access. It uses **TKIP** (Temporal Key Integrity Protocol), which still uses RC4 but changes the key for every packet and adds a message integrity check called "Michael". Better than WEP, but now deprecated.
-   - **B) WPA2** – uses **AES-CCMP** (Advanced Encryption Standard with Counter Mode CBC-MAC Protocol). Strong and still very common, though its handshake is open to the **KRACK** attack (2017) and offline password guessing.
-   - **C) WPA3** – the most secure. It uses **SAE** (Simultaneous Authentication of Equals, also called "Dragonfly") instead of a pre-shared key handshake, which blocks offline dictionary attacks and gives *forward secrecy*.
+   **WEP → WPA → WPA2 → WPA3**
 
-   **Remember for the exam**
+   ক্রমটা মনে রাখলেই উত্তর পাওয়া যায়: যত পুরোনো, তত দুর্বল।
 
-   | Standard | Year | Cipher | Integrity / handshake | Security |
-   |---|---|---|---|---|
-   | WEP | 1997 | RC4, 24-bit IV, 40/104-bit key | CRC-32 | Broken, least secure |
-   | WPA | 2003 | RC4 with TKIP | Michael MIC | Weak, deprecated |
-   | WPA2 | 2004 | AES-CCMP (128-bit) | CBC-MAC, 4-way handshake (PSK) | Strong, common |
-   | WPA3 | 2018 | AES-CCMP / GCMP (192-bit in Enterprise) | SAE (Dragonfly) | Strongest |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - Order from **least** to **most** secure: **WEP < WPA < WPA2 < WPA3**.
-   - **Personal** mode uses a shared password (PSK/SAE). **Enterprise** mode uses **802.1X** with a **RADIUS** server so each user logs in separately.
-   - WPA2 is based on the IEEE **802.11i** standard.
-   - **WPS** (Wi-Fi Protected Setup, the PIN/button method) has a weak 8-digit PIN; disable it.
-   - WPA3 adds **OWE** (Opportunistic Wireless Encryption, "Enhanced Open") to encrypt open café Wi-Fi without a password.
-   - Hiding the SSID or MAC filtering is not real security; they are easily bypassed.
+   WEP (Wired Equivalent Privacy) কেন এত দুর্বল?
+
+   - ধাপ ১: WEP প্রতি packet-এর জন্য key-র সঙ্গে একটি ছোট সংখ্যা মেশায়। এর নাম **IV** (Initialization Vector)। উদ্দেশ্য হলো প্রতিবার encryption যেন আলাদা হয়।
+   - ধাপ ২: IV মাত্র 24 bit। তাই আলাদা IV হতে পারে $2^{24}$ = 16,777,216টি। ব্যস্ত network-এ packet এত বেশি যে একই IV বারবার ফিরে আসে।
+   - ধাপ ৩: একই IV বারবার এলে packet-গুলো তুলনা করে আসল key হিসাব করে বের করা যায়।
+   - ধাপ ৪: তার উপর সবাই একই key ব্যবহার করে, আর সেটি সাধারণত বদলানোও হয় না।
+
+   তাই সবচেয়ে কম সুরক্ষিত **WEP**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) WPA আগের RC4 algorithm-ই রাখে, তবে **TKIP** দিয়ে প্রতি packet-এ নতুন key বানায়। WEP-এর চেয়ে ভালো, এখন বাতিল।
+   - (B) WPA2 ব্যবহার করে শক্তিশালী **AES** (CCMP-সহ)।
+   - (C) WPA3 সবচেয়ে নতুন ও শক্ত। এর **SAE** পদ্ধতিতে signal ধরে রেখে পরে ঘরে বসে password অনুমান করা যায় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Standard | Encryption | চেনার শব্দ |
+   |---|---|---|
+   | WEP | RC4 | 24-bit IV, CRC-32 |
+   | WPA (2003) | RC4 | TKIP, Michael |
+   | WPA2 (2004) | AES | CCMP, 802.11i |
+   | WPA3 (2018) | AES | SAE |
+
+   - দুর্বল থেকে শক্ত: WEP < WPA < WPA2 < WPA3।
+   - **KRACK** (2017) হলো WPA2-এর handshake-এর উপর একটি আক্রমণ।
 
    </blockquote>
    </details>
@@ -3867,31 +5102,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Ransomware.** Ransomware locks a victim's files, usually by encrypting them, and demands a payment (a *ransom*) for the key that unlocks them.
+   **সঠিক উত্তর: (C) Ransomware।** এটি আপনার file encrypt করে আটকে দেয়, তারপর খুলে দেওয়ার জন্য টাকা চায়।
 
-   **Malware** means malicious software. Ransomware is one type of malware. After it gets onto a computer (often through a phishing email or an unpatched system), it **encrypts** the files. Encryption turns the data into unreadable form, and only a secret key can turn it back. The attacker then shows a message asking for money, usually in cryptocurrency, in exchange for the key. Modern ransomware gangs often also steal the data and threaten to leak it.
+   **আগে বেসিকটা বুঝি**
 
-   Famous examples: **WannaCry** (2017), Petya / NotPetya, CryptoLocker and LockBit.
+   - **Malware** = **mal**icious + soft**ware**, মানে ক্ষতি করার জন্য বানানো software। Virus, worm, ransomware সবই malware-এর একেকটি ধরন।
+   - **Encrypt** করা মানে file-কে এমনভাবে বদলে দেওয়া, যাতে সঠিক key ছাড়া খোলা না যায়।
+   - **Ransom** মানে মুক্তিপণ। অপহরণকারী যেমন মানুষ আটকে টাকা চায়, ransomware তেমনি file আটকে টাকা চায়।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - A) Spyware: secretly watches what the user does and steals information such as passwords; it does not lock files.
-   - B) Adware: shows unwanted advertisements to earn money for its maker.
-   - D) Rootkit: hides deep in the operating system to give an attacker hidden, long-term control; its aim is to stay hidden, not to ask for money.
+   Ransomware সাধারণত এভাবে কাজ করে:
 
-   **Remember for the exam**
+   - ধাপ ১: ভুয়া email-এর attachment খুললে, বা update না করা computer-এর দুর্বলতা দিয়ে ভেতরে ঢোকে।
+   - ধাপ ২: আপনার ছবি, document, database encrypt করে ফেলে। Key থাকে আক্রমণকারীর কাছে।
+   - ধাপ ৩: Screen-এ বার্তা আসে: টাকা দিন, তাহলে key পাবেন। টাকা সাধারণত Bitcoin-এর মতো cryptocurrency-তে চাওয়া হয়।
 
-   | Malware | Main behaviour |
-   |---|---|
-   | Virus | Attaches to a file; needs the user to run it |
-   | Worm | Spreads by itself over a network |
-   | Trojan | Looks useful, hides a harmful payload |
-   | Ransomware | Encrypts data, demands payment |
-   | Spyware / Keylogger | Secretly records activity or keystrokes |
-   | Adware | Shows unwanted ads |
-   | Rootkit | Hides itself and gives hidden admin access |
+   প্রশ্নের দুটি সূত্র, "encrypts files" আর "demands payment", দুটিই শুধু **ransomware**-এর সঙ্গে মেলে।
 
-   - Best defence against ransomware: regular **offline backups**, patching and not opening unknown attachments.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Spyware চুপচাপ নজর রাখে এবং password-এর মতো তথ্য চুরি করে। টাকা চায় না।
+   - (B) Adware বিরক্তিকর বিজ্ঞাপন দেখায়।
+   - (D) Rootkit system-এর গভীরে লুকিয়ে আক্রমণকারীকে পুরো নিয়ন্ত্রণ (admin access) দেয়। এর লক্ষ্যই ধরা না পড়া, তাই বার্তা দেখানোর প্রশ্ন আসে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - বিখ্যাত উদাহরণ: **WannaCry** (May 2017), প্রায় 150টি দেশে ছড়ায়। Windows-এর SMB-র দুর্বলতা (EternalBlue) ব্যবহার করে।
+   - অনেক দল এখন encrypt করার আগে data চুরিও করে, টাকা না দিলে ফাঁস করার ভয় দেখায়। একে বলে **double extortion**।
+   - সেরা প্রস্তুতি: **offline backup**, মানে network থেকে আলাদা রাখা copy। যুক্ত থাকা backup ransomware নষ্ট করে দিতে পারে।
+   - টাকা দিলেও file ফেরত পাওয়ার নিশ্চয়তা নেই।
 
    </blockquote>
    </details>
@@ -3908,33 +5148,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Eradication.** In incident response, the *eradication* phase removes the root cause of the incident, such as malware, from the infected systems.
+   **সঠিক উত্তর: (c) Eradication।** Eradicate মানে সমূলে তুলে ফেলা, আর এই ধাপেই আক্রান্ত system থেকে malware মোছা হয়।
 
-   An **incident** is a security event that harms or threatens a system, for example a malware infection. **Incident response** is the planned set of steps an organisation follows to handle it. The popular SANS model has six phases:
+   **আগে বেসিকটা বুঝি**
 
-   - **Preparation**: make the plan, train the team, set up tools before anything happens.
-   - **Identification (Detection)**: notice the incident and confirm what it is.
-   - **Containment**: stop it from spreading, for example by disconnecting an infected PC from the network.
-   - **Eradication**: remove the cause — delete the malware, close the hole it used, remove attacker accounts.
-   - **Recovery**: restore clean systems and data from backup and bring them back into service while watching them.
-   - **Lessons learned**: review what happened and improve the plan.
+   - **Incident:** নিরাপত্তার কোনো দুর্ঘটনা, যেমন অফিসের computer-এ malware ঢুকে পড়া।
+   - **Incident Response:** এমন ঘটনায় কে কী করবে, তার ধাপে ধাপে পরিকল্পনা।
 
-   Containment only *isolates* the malware; eradication actually *removes* it.
+   এটি আগুন নেভানোর মতো। আগে থেকে প্রস্তুত থাকা, আগুন দেখা, ছড়ানো আটকানো, আগুন পুরো নেভানো, ঘর ঠিক করা, শেষে শিক্ষা নেওয়া। SANS-এর পরিচিত ছয় ধাপও ঠিক এমন:
 
-   **Why the other options are wrong**
+   ![Incident Response-এর ছয় ধাপ: Preparation, Identification, Containment, Eradication, Recovery, Lessons Learned; চতুর্থ ধাপ সবুজে](images/computer-network-security-incident-response-phases-0108.svg)
+   *সবুজ ঘরটি দেখুন: malware মোছা হয় ৪ নম্বর ধাপে, ছড়ানো আটকানোর পরে।*
 
-   - (a) Preparation: happens before the incident; nothing is removed.
-   - (b) Containment: limits the damage and stops spreading, but the malware is still there.
-   - (d) Recovery: comes after eradication; it brings systems back to normal work.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   ধরুন, একটি PC-তে malware পাওয়া গেল।
 
-   | Model | Phases |
-   |---|---|
-   | SANS (6) | Preparation → Identification → Containment → Eradication → Recovery → Lessons Learned |
-   | NIST SP 800-61 (4) | Preparation → Detection & Analysis → Containment, Eradication & Recovery → Post-Incident Activity |
+   - ধাপ ১: PC-র network cable খুলে দেওয়া হলো, যেন অন্য PC-তে না ছড়ায়। এটি **Containment**। Malware কিন্তু এখনো ভেতরেই আছে।
+   - ধাপ ২: এবার malware মুছে ফেলা হলো এবং যে ফাঁক দিয়ে ঢুকেছিল তা বন্ধ করা হলো। এটিই **Eradication**।
+   - ধাপ ৩: Backup থেকে data ফিরিয়ে PC কাজে নামানো হলো। এটি **Recovery**।
 
-   - A memory aid for SANS: **PICERL**.
+   প্রশ্নে আছে "removes malware", তাই উত্তর Eradication।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Preparation ঘটনার আগের কাজ: পরিকল্পনা, training, tool ঠিক রাখা।
+   - (b) Containment শুধু আলাদা করে আটকায়, মোছে না। সবচেয়ে বেশি ভুল হয় এখানেই।
+   - (d) Recovery মোছার পরের কাজ: system আবার স্বাভাবিকভাবে চালু করা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - SANS-এর ছয় ধাপ মনে রাখার শব্দ **PICERL**: Preparation, Identification, Containment, Eradication, Recovery, Lessons Learned।
+   - NIST SP 800-61 (Revision 2)-এ চার ধাপ: Preparation; Detection and Analysis; Containment, Eradication and Recovery; Post-Incident Activity।
+   - April 2025-এর Revision 3 এই চার ধাপের বদলে CSF 2.0-এর ছয় function ধরে সাজানো: Govern, Identify, Protect, Detect, Respond, Recover।
 
    </blockquote>
    </details>
@@ -3946,24 +5192,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: Malware.** Software downloaded from the internet and installed that is designed to cause harm is called *malware*, short for **mal**icious soft**ware**.
+   **সঠিক উত্তর: Malware।** ক্ষতি করার উদ্দেশ্যে বানানো যেকোনো software-এর সাধারণ নাম malware।
 
-   Malware is any program written on purpose to damage a computer, steal data, spy on the user or take control of the system. Very often it comes in disguise. A user downloads what looks like a free game, a cracked program or a "video player", and the harmful code installs together with it. Because the user installs it, the operating system lets it run.
+   **আগে বেসিকটা বুঝি**
 
-   Malware is an umbrella term. Viruses, worms, Trojans, spyware, adware, ransomware and rootkits are all types of malware. Note that a software **bug** is *not* malware: a bug is an accidental mistake, while malware is harmful on purpose.
+   শব্দটি দুটি শব্দ জুড়ে তৈরি: **Mal**icious (ক্ষতিকর) + Soft**ware** = **Malware**।
 
-   **Remember for the exam**
+   Malware আলাদা কোনো একটি program নয়, এটি একটি বড় পরিবারের নাম। ফল বললে যেমন আম, কলা সবই বোঝায়, malware বললে virus, worm, Trojan, spyware সবই বোঝায়।
 
-   | Type | How it spreads | Key point |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে তিনটি তথ্য আছে: internet থেকে নামানো, install করা, আর **malicious** (ক্ষতিকর)।
+   - ধাপ ২: নামানো বা install করা দোষের নয়, সব software-ই এভাবে আসে। আসল সূত্র হলো "malicious"।
+   - ধাপ ৩: ক্ষতিকর software-এর সাধারণ নাম **malware**।
+
+   বাস্তবে এটি প্রায়ই ছদ্মবেশে আসে। যেমন "free game" বা crack করা software নামালেন, আর সঙ্গে ক্ষতিকর code-ও install হয়ে গেল। আপনি নিজেই অনুমতি দিয়েছেন বলে computer বাধা দেয়নি। কাজের software সেজে এভাবে ঢোকা malware-এর নির্দিষ্ট নাম **Trojan horse**। তবে প্রশ্নে "সেজে আসা"-র কথা নেই, তাই সাধারণ নামটিই উত্তর।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | ধরন | কীভাবে ছড়ায় | চেনার কথা |
    |---|---|---|
-   | Virus | Attaches to a file; spreads when the file runs | Needs a host file and user action |
-   | Worm | Copies itself over the network | Needs no host file and no user action |
-   | Trojan horse | Disguised as useful software | Does not copy itself |
-   | Spyware | Bundled downloads, Trojans | Steals information silently |
-   | Ransomware | Phishing, exploits | Encrypts files, asks for money |
+   | Virus | অন্য file-এ লেগে | file চালালে ছড়ায় |
+   | Worm | network দিয়ে নিজে নিজে | host file লাগে না |
+   | Trojan horse | ভালো software সেজে | নিজের copy বানায় না |
+   | Spyware | অন্য software-এর সঙ্গে | চুপচাপ তথ্য চুরি করে |
+   | Ransomware | ভুয়া email, system-এর দুর্বলতা | file আটকে টাকা চায় |
 
-   - Software that looks useful but secretly does harm when installed is specifically a **Trojan horse**.
-   - Defences: download only from trusted sources, keep the OS patched, and use antivirus software.
+   - **Bug** malware নয়। Bug হলো অনিচ্ছাকৃত ভুল, malware ইচ্ছা করে বানানো।
+   - বাঁচার উপায়: বিশ্বস্ত জায়গা থেকে software নামানো, নিয়মিত update, antivirus।
 
    </blockquote>
    </details>
@@ -3974,24 +5230,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: Malware (malicious software).** Any harmful program that a user downloads from the internet and installs is called *malware*.
+   **সঠিক উত্তর: Malware।** পুরো নাম malicious software, অর্থাৎ যে software ক্ষতি করার জন্যই বানানো।
 
-   The word is made from **mal**icious + soft**ware**. Malware is written on purpose to harm a computer or its user: it may destroy files, steal passwords, show unwanted ads, spy on the user or lock files for ransom. It usually hides inside something that looks harmless, such as a free tool, a pirated program or an email attachment, so the user installs it without knowing.
+   **আগে বেসিকটা বুঝি**
 
-   If the question asks for the *specific* type that looks like useful software but secretly does harm, the answer is a **Trojan horse**, named after the wooden horse in the Greek story.
+   সাধারণ software আপনার কাজে সাহায্য করে। যেমন browser দিয়ে web page দেখেন, calculator দিয়ে হিসাব করেন। **Malicious** মানে "খারাপ উদ্দেশ্যে করা"। যে software চুপচাপ password চুরি করে, file নষ্ট করে বা আপনার উপর নজর রাখে, সেটি malicious software। ছোট করে বলা হয় **malware**।
 
-   **Remember for the exam**
+   **মনে রাখার সহজ উপায়**
 
-   | Type | How it spreads | Key point |
-   |---|---|---|
-   | Virus | Attaches to a file; spreads when the file runs | Needs a host file and user action |
-   | Worm | Copies itself over the network | Needs no host file and no user action |
-   | Trojan horse | Disguised as useful software | Does not copy itself |
-   | Spyware | Bundled downloads, Trojans | Steals information silently |
-   | Ransomware | Phishing, exploits | Encrypts files, asks for money |
+   প্রশ্নের ভেতরেই উত্তর লুকানো আছে। "**Mal**icious soft**ware**" থেকে মোটা অংশ দুটি জুড়ে দিলেই **Mal + ware = Malware**।
 
-   - A **bug** is an honest programming mistake, so it is not malware.
-   - **Antivirus** software is the tool that finds and removes malware.
+   একটি ঘটনা ভাবুন। আপনি বিনা পয়সায় একটি video player নামালেন। Install করার পর browser-এ বিজ্ঞাপনে ভরে গেল, আর আপনার টাইপ করা password অন্যের কাছে যেতে লাগল। প্রথম কাজটি যে করে তার নাম adware, দ্বিতীয়টি যে করে সে spyware। আর দুটিকে এক নামে ডাকলে **malware**।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   প্রশ্নের কোন শব্দে কোন উত্তর হবে:
+
+   | প্রশ্নে যা থাকে | উত্তর |
+   |---|---|
+   | ক্ষতিকর software-এর সাধারণ নাম | **Malware** |
+   | useful software সেজে আসে | Trojan horse |
+   | অন্য file-এ লেগে ছড়ায় | Virus |
+   | network-এ নিজে নিজে ছড়ায় | Worm |
+   | file encrypt করে টাকা চায় | Ransomware |
+   | গোপনে তথ্য জোগাড় করে | Spyware |
+
+   - Programmer-এর অনিচ্ছাকৃত ভুলকে বলে **bug**, সেটি malware নয়।
+   - Malware খুঁজে মুছে ফেলার software হলো **antivirus** বা anti-malware।
 
    </blockquote>
    </details>
@@ -4009,26 +5274,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) সফটওয়্যার (software).** An antivirus is a program, so it is software.
+   **সঠিক উত্তর: (ক) সফটওয়্যার।** Antivirus একটি program, যা computer-কে ক্ষতিকর program থেকে বাঁচায়।
 
-   **Antivirus software** is a utility program that protects a computer from malware. It scans files, memory and downloads, finds harmful code and then deletes it or moves it to *quarantine* (a safe, locked area). It finds malware in two main ways:
+   **আগে বেসিকটা বুঝি**
 
-   - **Signature-based detection**: compares files with a database of known malware patterns, so the database must be updated often.
-   - **Heuristic / behaviour-based detection**: watches for suspicious actions, which helps catch new malware.
+   - **Hardware:** computer-এর যে অংশ হাত দিয়ে ছোঁয়া যায়, যেমন keyboard, RAM।
+   - **Software:** computer-কে দেওয়া নির্দেশের সমষ্টি, ছোঁয়া যায় না। যেমন browser, Windows।
+   - **Malware:** ক্ষতি করার জন্য বানানো software।
 
-   Since it is a set of instructions that runs on the computer, an antivirus is software. More exactly, it is a **utility software**, a kind of system-support program.
+   Software আবার নানা ভাগে ভাগ হয়। **System software** computer চালায়, যেমন operating system। **Utility software** computer-এর যত্ন নেয়, যেমন backup, file compression আর **antivirus**।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - (খ) ম্যালওয়্যার (malware): malware is harmful software; antivirus is the program that fights malware.
-   - (গ) হার্ডওয়্যার (hardware): hardware is the physical parts you can touch; an antivirus cannot be touched.
-   - (ঘ) সিস্টেম সফটওয়্যার (system software): antivirus is usually classed as *utility* software. Utilities are sometimes grouped under system software, but the simplest and safest answer is just "software".
+   - ধাপ ১: Antivirus আপনি download করে install করেন, হাতে ধরতে পারেন না। তাই hardware নয়, software।
+   - ধাপ ২: এটি malware খুঁজে বের করে, তারপর মুছে দেয় বা **quarantine**-এ রাখে, মানে আলাদা করে আটকে রাখে।
+   - ধাপ ৩: অপশনে (ক) ও (ঘ) দুটিতেই software আছে। Antivirus আসলে utility software। অনেক বই utility-কে system software-এর ভেতরে ধরে, আবার কেউ আলাদা ধরে। কিন্তু "সফটওয়্যার" বললে সব হিসাবেই ঠিক, তাই উত্তর (ক)।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - Examples of antivirus: Norton, McAfee, Kaspersky, Avast, AVG, Bitdefender, ESET NOD32, Windows Defender.
-   - Other utility software: disk cleanup, defragmenter, file compressor (WinZip), backup tool.
-   - An antivirus needs regular **definition (signature) updates** to catch new viruses.
+   - (খ) ম্যালওয়্যার হলো ক্ষতিকর software, antivirus তার শত্রু।
+   - (গ) হার্ডওয়্যার ছোঁয়া যায় এমন যন্ত্রাংশ।
+   - (ঘ) সিস্টেম সফটওয়্যার বলতে মূলত operating system-জাতীয় software বোঝায়। এই ভাগ নিয়ে বইয়ে মতভেদ আছে, তাই সরাসরি উত্তর নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Antivirus দুইভাবে malware ধরে: **signature-based** (চেনা malware-এর ছাপের সঙ্গে মেলানো) ও **heuristic** (সন্দেহজনক আচরণ দেখা)।
+   - নতুন malware-এর ছাপ পেতে নিয়মিত **update** লাগে।
+   - উদাহরণ: Norton, McAfee, Kaspersky, Avast, AVG, Avira, Bitdefender, Microsoft Defender।
+   - "Antivirus কোন ধরনের software?" প্রশ্নে অপশনে **utility software** থাকলে সেটিই বেছে নিন।
 
    </blockquote>
    </details>
@@ -4045,28 +5318,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) Security Point.** Norton, McAfee and Dr. Solomon's Toolkit are all real antivirus products, but "Security Point" is not an antivirus.
+   **সঠিক উত্তর: (D) Security Point।** বাকি তিনটি সত্যিকারের antivirus, কিন্তু Security Point নামে পরিচিত কোনো antivirus নেই।
 
-   - **Norton** (Norton AntiVirus) is the antivirus from Symantec, now sold by Gen Digital.
-   - **McAfee** is one of the oldest antivirus companies, started by John McAfee.
-   - **Dr. Solomon's Anti-Virus Toolkit** was a well-known antivirus made in the UK by Alan Solomon's company (S&S International). It launched commercially in 1991 and was bought by Network Associates (McAfee's parent) in 1998.
+   **আগে বেসিকটা বুঝি**
 
-   "Security Point" is not the name of any known antivirus product, so it is the odd one out.
+   **Antivirus** হলো এমন software, যা virus, worm, Trojan-এর মতো ক্ষতিকর program খুঁজে বের করে এবং সরিয়ে দেয়। এই প্রশ্নে product-এর নাম চেনা ছাড়া আর কিছু লাগে না।
 
-   **Remember for the exam**
+   **মনে রাখার সহজ উপায়**
 
-   | Antivirus | Company / origin |
+   তিনটি নামেরই পেছনে একজন করে মানুষ আছেন, তাই মনে রাখা সহজ:
+
+   - **Norton:** Peter Norton-এর নামে। তাঁর company কিনে নেয় Symantec (1990)। এখন এটি Gen Digital-এর।
+   - **McAfee:** প্রতিষ্ঠাতা John McAfee-র নামে। প্রশ্নে ছাপা হয়েছে "MCAfee", একই জিনিস।
+   - **Dr. Solomon's Anti-Virus Toolkit:** বিলাতের Alan Solomon-এর নামে। বাজারে আসে 1991 সালে। 1998 সালে McAfee-র মালিক Network Associates এটি কিনে নেয়।
+
+   "Security Point"-এর পেছনে এমন কোনো পরিচিত antivirus নেই। নামে "Security" থাকলেই সেটি antivirus হয় না, এটাই এখানে ফাঁদ।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   প্রশ্নে চাওয়া হয়েছে কোনটি antivirus **নয়**। তাই যেগুলো antivirus, সেগুলো উত্তর হবে না:
+
+   - (A) Norton একটি antivirus।
+   - (B) McAfee একটি antivirus।
+   - (C) Dr. Solomon toolkit পুরোনো দিনের antivirus। এখন আর চলে না বলে নামটি অচেনা লাগে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Antivirus | পরিচয় |
    |---|---|
-   | Norton | Symantec (now Gen Digital), USA |
-   | McAfee | McAfee, USA |
-   | Kaspersky | Kaspersky Lab, Russia |
-   | Avast / AVG | Avast (Czech Republic), now part of Gen Digital |
+   | Norton, Avast, AVG, Avira | এখন সবই Gen Digital-এর |
+   | Kaspersky | Russia |
    | Bitdefender | Romania |
    | ESET NOD32 | Slovakia |
-   | Windows Defender | Microsoft, built into Windows |
+   | Microsoft Defender | Windows-এর সঙ্গেই থাকে |
 
-   - **Not** antivirus: Mozilla Firefox (browser), WinZip / WinRAR (compression), Adobe Reader (PDF reader).
-   - The first computer worm-like program was *Creeper*; the program written to remove it was *Reaper*, often called the first antivirus.
+   - Antivirus **নয়**: WinZip ও WinRAR (file compression), Mozilla Firefox (browser), Adobe Reader (PDF)।
+   - **Creeper** program মুছতে বানানো **Reaper**-কে অনেকে প্রথম antivirus বলেন।
 
    </blockquote>
    </details>
@@ -4083,25 +5370,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Win-pro.** AVG, McAfee and Symantec are well-known antivirus names, while "Win-pro" is not an antivirus product.
+   **সঠিক উত্তর: (A) Win-pro।** AVG, McAfee আর Symantec antivirus-এর জগতের পরিচিত নাম, Win-pro তা নয়।
 
-   - **AVG** (AVG AntiVirus) is a popular free antivirus from the Czech Republic, now owned by Avast / Gen Digital.
-   - **McAfee** sells McAfee Total Protection and other security suites.
-   - **Symantec** is the company that made **Norton AntiVirus** and Symantec Endpoint Protection.
+   **আগে বেসিকটা বুঝি**
 
-   "Win-pro" is not a known antivirus. The name looks like a short form of "Windows Professional", which is an edition of an operating system, not a security program.
+   **Antivirus software** computer-এর file পরীক্ষা করে ক্ষতিকর program খোঁজে, পেলে মুছে দেয় বা আলাদা করে আটকে রাখে। প্রশ্নে চাওয়া হয়েছে কোনটি এই দলের **নয়**। "not" শব্দটি খেয়াল না করলে তাড়াহুড়োয় ভুল হয়।
 
-   **Remember for the exam**
+   **মনে রাখার সহজ উপায়**
 
-   | Name | What it is |
+   চারটি নাম এক এক করে দেখি:
+
+   | নাম | আসলে কী |
    |---|---|
-   | Norton, McAfee, Kaspersky, Avast, AVG, Bitdefender, Avira, ESET | Antivirus |
-   | Windows Defender (Microsoft Defender) | Antivirus built into Windows |
-   | WinZip, WinRAR | File compression |
-   | Windows 10 Pro | Operating system edition |
+   | Win-pro | পরিচিত কোনো antivirus নয়; শুনতে "Windows Pro"-র মতো, যা operating system-এর একটি edition |
+   | AVG | জনপ্রিয় free antivirus, শুরু Czech Republic-এ |
+   | McAfee | John McAfee-র প্রতিষ্ঠিত antivirus company |
+   | Symantec | যে company Norton AntiVirus বানাত |
 
-   - An antivirus finds malware mainly by **signature matching** (known patterns) and **heuristics** (suspicious behaviour).
-   - Keep the antivirus database updated, because new malware appears every day.
+   Symantec নিয়ে একটু দ্বিধা হতে পারে, কারণ এটি company-র নাম। তবে এর পরিচয়ই antivirus (Norton, Symantec Endpoint Protection) দিয়ে। তাই বেমানান নাম একটাই: **Win-pro**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) AVG একটি antivirus। 2016 সালে Avast এটি কিনে নেয়।
+   - (C) McAfee একটি antivirus।
+   - (D) Symantec antivirus প্রস্তুতকারক।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - পরিচিত antivirus: Norton, McAfee, Kaspersky, Avast, AVG, Avira, Bitdefender, ESET NOD32, Microsoft Defender।
+   - `Win` দিয়ে শুরু হলেই antivirus নয়: **WinZip** ও **WinRAR** file ছোট (compress) করে।
+   - Antivirus চেনা malware ধরে **signature** মিলিয়ে, আর অচেনা malware ধরতে চেষ্টা করে **heuristic** দিয়ে, মানে সন্দেহজনক আচরণ দেখে।
 
    </blockquote>
    </details>
@@ -4118,27 +5416,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Bug.** A bug is an accidental error in a program, while a virus, a worm and a Trojan horse are written on purpose to do harm, so they are malware.
+   **সঠিক উত্তর: (C) Bug।** Bug হলো programmer-এর অনিচ্ছাকৃত ভুল, আর malware বানানো হয় ইচ্ছা করে ক্ষতি করতে।
 
-   **Malware** (malicious software) is software made *deliberately* to damage, spy on or control a computer. The key word is *intent*. A **bug** is a mistake made by a programmer — for example a wrong condition or a missing check — that makes the program behave wrongly. No one designed it to hurt you. Removing bugs is called **debugging**. A bug can sometimes create a security hole (a *vulnerability*) that malware later uses, but the bug itself is not malware.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   - **Malware** = malicious software। Malicious মানে খারাপ উদ্দেশ্যে করা। অর্থাৎ malware হতে হলে দুটি জিনিস লাগে: সেটি একটি software, আর তার **উদ্দেশ্য** ক্ষতি করা।
+   - **Bug** = program-এর ভুল, যার জন্য program ঠিকমতো কাজ করে না। যেমন যোগের জায়গায় ভুলে বিয়োগ লেখা হলে হিসাব ভুল আসবে।
 
-   - A) Virus: attaches itself to a file or program and spreads when that file runs; it is malware.
-   - B) Worm: copies itself across a network by itself; it is malware.
-   - D) Trojan horse: pretends to be useful software but carries a hidden harmful part; it is malware.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   প্রতিটি অপশনকে একটাই প্রশ্ন করুন: কেউ কি ক্ষতি করার জন্য এটি বানিয়েছে?
 
-   | Term | Meaning |
-   |---|---|
-   | Bug | Accidental coding error |
-   | Vulnerability | Weakness an attacker can use |
-   | Exploit | Code or method that uses the vulnerability |
-   | Zero-day | A vulnerability that the vendor does not know about yet, so there is no patch |
-   | Malware | Software made on purpose to harm |
+   | অপশন | ইচ্ছা করে বানানো ক্ষতিকর program? | Malware? |
+   |---|---|---|
+   | Virus | হ্যাঁ | হ্যাঁ |
+   | Worm | হ্যাঁ | হ্যাঁ |
+   | **Bug** | **না, ভুলবশত হয়** | **না** |
+   | Trojan horse | হ্যাঁ | হ্যাঁ |
 
-   - The word "bug" became popular after a moth was found stuck in the Harvard Mark II computer in 1947.
+   একটি সম্পর্ক মনে রাখুন। Bug-এর কারণে কখনো program-এ নিরাপত্তার ফাঁক তৈরি হয়, আর malware সেই ফাঁক দিয়ে ঢুকতে পারে। দরজার নষ্ট তালা আর চোর যেমন আলাদা, bug আর malware-ও তেমনি আলাদা।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Virus অন্য file বা program-এ লেগে থাকে, সেটি চালালে ছড়ায়।
+   - (B) Worm কোনো file-এ না লেগেই network দিয়ে নিজে নিজে ছড়ায়।
+   - (D) Trojan horse ভালো software সেজে ঢোকে, ভেতরে ক্ষতিকর code থাকে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Bug খুঁজে ঠিক করার কাজকে বলে **debugging**।
+   - **Vulnerability** = এমন দুর্বলতা, যা আক্রমণকারী কাজে লাগাতে পারে। **Exploit** = যে code বা কৌশল সেই দুর্বলতা কাজে লাগায়।
+   - 1947 সালে Harvard Mark II computer-এর ভেতরে একটি মথ (পোকা) আটকে থাকতে পাওয়া যায়। Logbook-এ লেখা হয় "first actual case of bug being found"। তবে ত্রুটি অর্থে bug শব্দটি তার আগেও চলত।
 
    </blockquote>
    </details>
@@ -4155,24 +5463,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Emails.** Trojans are most often delivered through email: an attachment or link that looks harmless installs the hidden harmful program when the user opens it.
+   **সঠিক উত্তর: (C) Emails।** Email-এর attachment বা link-এ লুকিয়েই Trojan সবচেয়ে বেশি পরিচিত পথে ঢোকে।
 
-   A **Trojan horse** (Trojan) is malware that pretends to be something useful or safe, such as an invoice, a CV, a game or a software update. Unlike a virus or a worm, a Trojan **does not copy itself**. It needs the user to open or install it. That is why attackers use **social engineering** — tricking people — and email is the classic way to do that. A phishing email with an attachment like `invoice.pdf.exe` is a typical Trojan delivery.
+   **আগে বেসিকটা বুঝি**
 
-   Trojans can also arrive through fake downloads while browsing, so option A is not impossible. But among the choices, email is the standard textbook answer, because the attachment itself is the disguised program.
+   গ্রিক গল্পে Troy শহরের লোকেরা একটি বিশাল কাঠের ঘোড়া উপহার ভেবে শহরে ঢোকায়। ভেতরে লুকিয়ে ছিল শত্রু সৈন্য। **Trojan horse** (সংক্ষেপে Trojan) ঠিক এমন malware, মানে ক্ষতিকর software। বাইরে থেকে দেখতে কাজের জিনিস, ভেতরে ক্ষতিকর code।
 
-   **Why the other options are wrong**
+   এর একটি বড় বৈশিষ্ট্য: virus বা worm নিজের copy বানিয়ে ছড়ায়, Trojan **তা পারে না**। তাই user-কে ঠকিয়ে তার হাতেই file-টি খোলাতে হয়।
 
-   - A) Internet browsing: simply visiting pages is a less direct route; a Trojan still needs the user to download and run something.
-   - B) Database accessing: reading or writing a database does not install programs.
-   - D) Troubleshooting: fixing problems is not a way malware gets in.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: Trojan-কে ঢুকতে হলে একটি file আপনার কাছে পৌঁছাতে হবে, আর আপনাকে সেটি চালাতে হবে।
+   - ধাপ ২: Email-এ দুটিই সহজ। যেমন "আপনার বিল" লেখা একটি email এল, সঙ্গে `invoice.pdf.exe` নামের file। দেখতে PDF, আসলে শেষের `.exe` বলছে এটি একটি program।
+   - ধাপ ৩: আপনি click করলেই Trojan install হয়ে যায়। তাই উত্তর **Emails**।
 
-   - Trojan = disguised, **does not self-replicate**, needs user action.
-   - **RAT** (Remote Access Trojan) gives the attacker remote control of the victim's PC.
-   - Virus = needs a host file; Worm = spreads by itself over the network.
-   - Never open unexpected attachments, especially files ending in `.exe`, `.scr` or `.js`.
+   Internet browsing থেকেও Trojan আসতে পারে, যদি ভুয়া site থেকে কিছু download করে চালান। সেই হিসাবে (A) পুরো অসম্ভব নয়। তবে বইয়ের প্রচলিত উত্তর email, কারণ সেখানে ক্ষতিকর file-টি সরাসরি আপনার হাতে তুলে দেওয়া হয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Internet browsing: শুধু page দেখলে সাধারণত Trojan বসে না, কিছু নামিয়ে চালাতে হয়।
+   - (B) Database accessing: database-এর data পড়া বা লেখায় নতুন program install হয় না।
+   - (D) Troubleshooting: সমস্যা খুঁজে ঠিক করার কাজ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Trojan নিজের copy বানায় **না**। Virus ও worm বানায়।
+   - **Backdoor Trojan** আক্রমণকারীকে দূর থেকে ঢোকার গোপন পথ করে দেয়। **Banker Trojan** bank-এর তথ্য চুরি করে। **Downloader** আরও malware নামায়।
+   - মানুষকে ঠকিয়ে কাজ করানোর কৌশলকে বলে **social engineering**, ভুয়া email দিয়ে করলে **phishing**।
 
    </blockquote>
    </details>
@@ -4189,30 +5506,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Vital Information Resources Under Seize.** This is the full form of VIRUS that exam books and quiz sites use.
+   **সঠিক উত্তর: (b) Vital Information Resources Under Seize।** পরীক্ষার বইগুলোতে VIRUS-এর এই পূর্ণরূপটিই প্রচলিত।
 
-   A **computer virus** is a program that attaches itself to another file or program and spreads when that file is run. It can delete or corrupt data, which "seizes" the user's vital information — hence the expansion.
+   **আগে বেসিকটা বুঝি**
 
-   One honest point: the name "virus" actually comes from biology, because these programs spread the way biological viruses do. The expansion "Vital Information Resources Under Seize" was made up later to fit the letters (a *backronym*). For exams, still write the expansion in option (b). Some books spell the last word as "Siege"; both mean the same idea.
+   **Computer virus** একটি ক্ষতিকর program। এটি অন্য file বা program-এর সঙ্গে লেগে থাকে, আর সেটি চালালে নিজের copy বানিয়ে আরও file-এ ছড়ায়।
 
-   **Why the other options are wrong**
+   পূর্ণরূপটির শব্দগুলোর মানে:
 
-   - (a) Versatile Information Research Under Seize: wrong first two words.
-   - (c) Volume of Information Resource under Seize: wrong first word.
-   - (d) Video Information Resource Under Seize: wrong first word.
+   | অক্ষর | শব্দ | মানে |
+   |---|---|---|
+   | V | Vital | অতি জরুরি |
+   | I | Information | তথ্য |
+   | R | Resources | সম্পদ |
+   | U | Under | অধীনে |
+   | S | Seize | দখল করা |
 
-   **Remember for the exam**
+   সব মিলিয়ে দাঁড়ায় "জরুরি তথ্যসম্পদ দখলে"।
 
-   | Term | Fact |
-   |---|---|
-   | First PC virus | *Brain* (1986), written in Pakistan, infected the boot sector |
-   | First worm on the Internet | *Morris Worm* (1988) |
-   | Creeper / Reaper | Early self-copying program and the program that removed it |
-   | Boot sector virus | Infects the startup area of a disk |
-   | Macro virus | Hides in Word/Excel macros |
-   | Polymorphic virus | Changes its code each time to avoid detection |
+   **মনে রাখার সহজ উপায়**
 
-   - Fred Cohen first used the term "computer virus" formally in 1983–84.
+   Virus কী করে, সেটা ভাবুন: আপনার **vital** (জরুরি) তথ্য দখল করে। তাই প্রথম শব্দ **Vital**। চার অপশনের প্রথম শব্দ আলাদা, কাজেই এই একটি শব্দ মনে রাখলেই উত্তর বের হয়।
+
+   একটি সত্য কথাও জেনে রাখুন। Virus শব্দটি আসলে কোনো সংক্ষেপ নয়, এসেছে জীববিজ্ঞানের virus থেকে। 1983 সালে Fred Cohen-এর experiment দেখে তাঁর শিক্ষক **Leonard Adleman** এমন program-কে virus বলার পরামর্শ দেন। পূর্ণরূপটি পরে অক্ষর মিলিয়ে বানানো। কিছু বইয়ে শেষ শব্দ **Siege** (অবরোধ), যা ইংরেজি ব্যাকরণে বেশি মানানসই।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Versatile (বহুমুখী) আর Research: দুটি শব্দই ভুল।
+   - (c) Volume of: প্রথম শব্দ ভুল, বাড়তি "of"-ও আছে।
+   - (d) Video: virus শুধু video নিয়ে কাজ করে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - VIRUS = **Vital Information Resources Under Seize** (বা Siege)।
+   - Computer virus নামের সঙ্গে জড়িত: **Fred Cohen** ও **Leonard Adleman**, 1983।
+   - Virus ছড়াতে host file লাগে, **worm**-এর লাগে না।
 
    </blockquote>
    </details>
@@ -4229,25 +5557,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Program.** A computer virus is a program — a piece of code — that attaches itself to other files and copies itself when those files run.
+   **সঠিক উত্তর: (c) Program।** Computer virus মানুষের লেখা একটি program, যা নিজের copy বানিয়ে এক file থেকে আরেক file-এ ছড়ায়।
 
-   A **computer virus** is a type of malware. It is written by a person, just like any other software, but its purpose is harmful. It inserts its code into a *host*, such as an executable file, a document macro or the boot sector of a disk. When the user runs the host, the virus code runs too. It then copies itself into other files and may carry out its *payload*, for example deleting files or showing messages.
+   **আগে বেসিকটা বুঝি**
 
-   The name comes from the biological virus, because both need a host and both spread from one host to another. But a computer virus is not living; it is only instructions.
+   **Program** মানে computer-কে দেওয়া ধাপে ধাপে নির্দেশ। Calculator-ও program, game-ও program। Virus-ও তা-ই, পার্থক্য শুধু উদ্দেশ্যে: এর নির্দেশগুলো ক্ষতি করার জন্য লেখা।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - a. Animal: it is not a living thing.
-   - b. Hardware: hardware is the physical part of a computer; a virus is code.
-   - d. Machine: a virus is not a device; it runs *on* a machine.
+   Virus কীভাবে কাজ করে দেখলেই বোঝা যায় এটি program:
 
-   **Remember for the exam**
+   - ধাপ ১: Virus-এর code একটি **host**-এর ভেতরে ঢুকে থাকে। Host মানে আশ্রয়দাতা, যেমন একটি `.exe` file বা macro-ওয়ালা document।
+   - ধাপ ২: আপনি file-টি চালালে virus-এর code-ও চলে।
+   - ধাপ ৩: সেই code অন্য file-এ নিজের copy বসায়। পাশাপাশি file মোছার মতো ক্ষতিও করতে পারে। এই ক্ষতিকর অংশের নাম **payload**।
 
-   - Virus = needs a host file and user action to spread.
-   - Worm = a standalone program that spreads by itself over a network.
-   - Trojan = disguised program that does not copy itself.
-   - Antivirus software (Norton, McAfee, Kaspersky, Avast) detects and removes viruses.
-   - Common virus types: boot sector, file infector, macro, polymorphic, stealth, resident.
+   চলা, copy করা, মোছা, সবই নির্দেশ মেনে হচ্ছে। তাই virus একটি **program**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Animal: নামটি জীববিজ্ঞানের virus থেকে নেওয়া, কিন্তু computer virus জীবন্ত কিছু নয়।
+   - (b) Hardware: যন্ত্রাংশ ছোঁয়া যায়, virus শুধু code।
+   - (d) Machine: virus machine-এর **ভেতরে** চলে, নিজে machine নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | | Host file লাগে? | নিজের copy বানায়? |
+   |---|---|---|
+   | Virus | হ্যাঁ | হ্যাঁ |
+   | Worm | না | হ্যাঁ |
+   | Trojan horse | না, নিজেই ভালো software সাজে | না |
+
+   - একই প্রশ্ন "software" অপশন দিয়েও আসে, উত্তর তখন **software**।
+   - Virus খোঁজে ও সরায় **antivirus**।
 
    </blockquote>
    </details>
@@ -4264,34 +5605,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Software.** A computer virus is a program, that is, a piece of software. It is harmful (malicious) software that copies itself into other files or programs.
+   **সঠিক উত্তর: (B) Software।** Computer virus আসলে code দিয়ে লেখা একটি ক্ষতিকর software।
 
-   **What is a computer virus?**
+   **আগে বেসিকটা বুঝি**
 
-   A computer virus is a type of **malware** (malicious software). Like any other software, a person writes it as code. It attaches itself to a *host*, such as an `.exe` file, a document macro or the boot sector of a disk. When the user opens or runs the host, the virus code runs too. It then copies itself into other files and may do its harmful work (its *payload*), such as deleting files, slowing the computer or showing messages.
+   Computer-এ দুই ধরনের জিনিস থাকে:
 
-   It is called a "virus" only because it behaves like a biological virus: both need a host, and both spread from one host to another. But a computer virus is not alive; it is only a set of instructions.
+   - **Hardware:** যা ছোঁয়া যায়, যেমন keyboard, RAM, hard disk।
+   - **Software:** যা ছোঁয়া যায় না, শুধু নির্দেশ বা code। যেমন Windows, browser।
 
-   **Why the other options are wrong**
+   Software ক্ষতি করার জন্য বানানো হলে তাকে বলে **malware**। Virus হলো malware-এর একটি ধরন, যা অন্য file-এ লেগে নিজের copy ছড়ায়।
 
-   - **A) Hardware**: hardware is the physical part of a computer (keyboard, RAM, hard disk) that you can touch. A virus is code stored *on* hardware, not hardware itself.
-   - **C) Microorganism**: a microorganism (bacteria, a biological virus) is a living thing. A computer virus only borrows the name; it cannot infect people.
-   - **D) Non-living cell**: a cell is a unit of a living body. A computer virus is not a cell of any kind; it is a program.
+   সম্পর্কটা এমন: **Software → Malware → Virus**। অর্থাৎ সব virus-ই software, কিন্তু সব software virus নয়।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Malware | How it spreads | Needs a host file? |
-   |---|---|---|
-   | Virus | Copies itself into other files when the host runs | Yes |
-   | Worm | Spreads by itself over a network | No |
-   | Trojan horse | Looks like useful software; does not copy itself | No |
-   | Ransomware | Encrypts files and asks for money | No |
+   - ধাপ ১: Virus কি হাত দিয়ে ছোঁয়া যায়? না। তাই hardware নয়।
+   - ধাপ ২: Virus কি জীব? না। একজন programmer এটি লেখেন। তাই (C) ও (D) দুটিই বাদ।
+   - ধাপ ৩: Virus code হিসেবে disk-এ থাকে, চালালে কাজ করে। এটাই **software**-এর পরিচয়।
 
-   - VIRUS is often expanded as "Vital Information Resources Under Siege" (a popular backronym, not an official name).
-   - A virus needs a host file and usually a user action; a worm does not.
-   - Common virus types: boot sector, file infector, macro, polymorphic, stealth, resident.
-   - Antivirus software (Norton, McAfee, Kaspersky, Avast) detects and removes viruses.
-   - The term "computer virus" was made popular by Fred Cohen in 1983-84.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Hardware: virus hardware-এ জমা থাকতে পারে, কিন্তু নিজে hardware নয়।
+   - (C) Microorganism মানে খালি চোখে দেখা যায় না এমন জীব, যেমন bacteria। নামের মিলের কারণেই এই ফাঁদ।
+   - (D) Non-living cell: cell জীবদেহের অংশ, এর সঙ্গে computer-এর সম্পর্ক নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - জীবের virus আর computer virus-এর মিল: দুটিই ছড়াতে একটি **host** (আশ্রয়) লাগে, আর দুটিই নিজের copy বানায়।
+   - Virus ছড়ায় আক্রান্ত file চালালে; USB drive বা email attachment দিয়ে সেই file এক computer থেকে আরেকটিতে যায়।
+   - **Worm** host ছাড়াই network দিয়ে ছড়ায়।
+   - "Virus কী?" প্রশ্নে অপশন ভেদে উত্তর **program** বা **software**, দুটোর অর্থ এখানে এক।
 
    </blockquote>
    </details>
@@ -4310,30 +5654,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Parameterized queries.** Parameterized queries (also called *prepared statements*) are the primary defence against SQL injection, because they keep user input as data and never let it run as SQL code.
+   **সঠিক উত্তর: (a) Parameterized queries।** এতে user যা-ই লিখুক, database তা শুধু data হিসেবে নেয়, command হিসেবে চালায় না।
 
-   **SQL injection** is an attack where the attacker types SQL code into an input box. If the program glues the input directly into a query string, the database runs the attacker's code. In a parameterized query, the SQL statement is written first with placeholders (`?`), and the user's input is sent separately as a value:
+   **আগে বেসিকটা বুঝি**
+
+   - **SQL:** database-এর সঙ্গে কথা বলার ভাষা। একটি SQL command-কে বলে **query**।
+   - **SQL injection:** login বা search box-এ সাধারণ লেখার বদলে SQL code লিখে দেওয়া, যেন database সেটি চালিয়ে ফেলে।
+
+   এটা হয় কেন? অনেক program user-এর লেখা আর নিজের query একসঙ্গে জুড়ে একটি লেখা বানায়। তখন database আর বুঝতে পারে না কোনটা programmer-এর লেখা, কোনটা user-এর।
+
+   ![একই input দুইভাবে: লেখা জোড়া দিলে শর্ত সবসময় সত্য হয়ে যায়, parameterized query-তে input শুধু একটি মান থাকে](images/computer-network-security-parameterized-query-0119.svg)
+   *লাল আর সবুজ ঘরে একই input দেখুন: একটিতে সে code হয়ে গেছে, অন্যটিতে শুধু মান।*
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```java
    PreparedStatement ps = con.prepareStatement(
-       "SELECT * FROM users WHERE name = ? AND pass = ?");
+       "SELECT * FROM users WHERE name = ?");
    ps.setString(1, userName);
-   ps.setString(2, password);
    ```
 
-   Even if the user types `' OR '1'='1`, the database treats it as plain text to compare, not as part of the command. The OWASP cheat sheet lists this as defence number one.
+   - ধাপ ১: আগে query-র কাঠামো ঠিক করা হয়। যেখানে মান বসবে, সেখানে থাকে `?`।
+   - ধাপ ২: User-এর লেখা আলাদা করে পাঠানো হয় `setString` দিয়ে।
+   - ধাপ ৩: কাঠামো আগেই ঠিক হয়ে গেছে, তাই লেখার ভেতরে `OR '1'='1'` থাকলেও তা আর query বদলাতে পারে না।
 
-   **Why the other options are wrong**
+   সমস্যার গোড়াতেই সমাধান হয় বলে OWASP (web নিরাপত্তার পরিচিত সংস্থা) একে এক নম্বর প্রতিরক্ষা বলে।
 
-   - (b) Longer passwords: make guessing passwords harder but do nothing to stop code injected through a form.
-   - (c) Longer session timeouts: about how long a login stays active; unrelated, and longer timeouts actually raise other risks.
-   - (d) Disabling cookies: cookies hold session data; turning them off does not stop SQL injection.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
+   - (b) Longer passwords অনুমান করা কঠিন করে। কিন্তু injection password ছাড়াই ঢুকতে পারে।
+   - (c) Session timeout মানে কতক্ষণ পরে login শেষ হবে। বাড়ালে বরং ঝুঁকি বাড়ে।
+   - (d) Cookie বন্ধ করলে query বানানোর নিয়ম বদলায় না।
 
-   - OWASP defences, in order: **parameterized queries** → **stored procedures** (built safely) → **allow-list input validation** → escaping input (last resort).
-   - Extra layers: least privilege for the database account, hide detailed database errors from users, and use a **WAF** (Web Application Firewall).
-   - Classic test input: `' OR '1'='1' --`.
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Parameterized query-র আরেক নাম **prepared statement**।
+   - Table বা column-এর নাম `?` দিয়ে দেওয়া যায় না। সেখানে **allow-list** লাগে, মানে আগে থেকে ঠিক করা নামের তালিকা।
+   - Input validation ভালো, তবে **বাড়তি** স্তর, parameterized query-র বিকল্প নয়।
+   - **Least privilege:** application-এর database account-কে শুধু দরকারি অনুমতি দিন, যেন আক্রমণ হলেও ক্ষতি কম হয়।
 
    </blockquote>
    </details>
@@ -4350,24 +5708,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) CSRF.** Cross-Site Request Forgery tricks a logged-in user's browser into sending an unwanted request, with the user's own login cookie attached, to a site that trusts that browser.
+   **সঠিক উত্তর: (b) CSRF।** CSRF আপনার login করা browser-কে দিয়ে আপনার অজান্তে request পাঠিয়ে নেয়।
 
-   When you log in to a website, it stores a **session cookie** in your browser. The browser then attaches that cookie automatically to every request sent to that site — even if another website started the request. CSRF abuses this. While you are still logged in to your bank, you open an attacker's page. That page contains a hidden form or image link that sends a request such as "transfer money" to your bank. Your browser adds your cookie, so the bank thinks *you* sent it.
+   **আগে বেসিকটা বুঝি**
 
-   ![CSRF workflow: user logs in, visits a malicious site, the browser sends the session cookie with a hidden request, the target site accepts it and the unauthorized action is performed](images/computer-network-security-csrf-workflow.webp)
-   *Figure: How a CSRF attack works. Source: GeeksforGeeks.*
+   - **Request:** browser কোনো site-কে যা করতে বলে, যেমন "এই page দাও" বা "এই টাকা পাঠাও"।
+   - **Session cookie:** login করার পর site আপনার browser-এ একটি ছোট চিহ্ন রাখে, হাতে মারা সিলের মতো। পরের প্রতিটি request-এ browser **নিজে থেকেই** এটি জুড়ে দেয়। এটি দেখেই site বোঝে যে request-টি আপনার।
+   - **Authenticated request:** যে request-এর সঙ্গে এই login-এর প্রমাণ আছে।
 
-   **Why the other options are wrong**
+   **CSRF** = Cross-Site Request Forgery। Cross-site মানে অন্য site থেকে, request forgery মানে নকল request।
 
-   - (a) XSS (Cross-Site Scripting): injects malicious *script* into a trusted website so it runs in other users' browsers. CSRF abuses the site's trust in your browser; XSS abuses your browser's trust in the site.
-   - (c) DDoS: floods a server with traffic from many machines to make it unavailable.
-   - (d) Brute force: tries many passwords until one works.
+   ![CSRF-এর তিন ধাপ: bank-এ login করে cookie পাওয়া, ফাঁদের page খোলা, তারপর browser নিজেই cookie-সহ bank-এ নকল request পাঠায়](images/computer-network-security-csrf-steps-0120.svg)
+   *লাল তীরটি দেখুন: request যাচ্ছে আপনার browser থেকেই, সঙ্গে আসল cookie।*
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - CSRF is also called **one-click attack** or **session riding**.
-   - Defences: **anti-CSRF tokens** (a secret random value in each form), **SameSite cookies**, re-entering the password for sensitive actions, and checking the Origin header.
-   - CSRF changes data (state); the attacker usually cannot read the response.
+   - ধাপ ১: আপনি bank-এর site-এ login করলেন, cookie রয়ে গেল।
+   - ধাপ ২: Logout না করে অন্য tab-এ একটি ফাঁদের page খুললেন। সেখানে লুকানো form আছে।
+   - ধাপ ৩: Form-টি bank-এ "টাকা পাঠাও" request পাঠায়। Browser অভ্যাসমতো cookie জুড়ে দেয়। Bank ভাবে আপনিই পাঠিয়েছেন।
+
+   "Tricks a browser" আর "authenticated request" দুটি কথাই CSRF-এর সংজ্ঞা।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) XSS (Cross-Site Scripting) বিশ্বস্ত site-এর page-এ ক্ষতিকর **script** ঢুকিয়ে দেয়, যা অন্যদের browser-এ চলে। নাম কাছাকাছি বলে গুলিয়ে যায়।
+   - (c) DDoS অনেক computer থেকে একসঙ্গে এত request পাঠায় যে site অচল হয়ে পড়ে।
+   - (d) Brute force একের পর এক password চেষ্টা করে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - CSRF-এ site বিশ্বাস করে **browser**-কে; XSS-এ user বিশ্বাস করে **site**-কে।
+   - ঠেকানোর উপায়: **CSRF token** (প্রতিটি form-এ গোপন এলোমেলো মান, যা অন্য site জানে না) এবং cookie-তে **SameSite** setting।
+   - Site-এ XSS থাকলে CSRF-এর সব প্রতিরক্ষা ভেঙে যেতে পারে।
 
    </blockquote>
    </details>
@@ -4384,25 +5756,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) SQL Injection Attack.** SQL injection targets applications that store data in a SQL database: the attacker inserts SQL code through an input field so the database runs it.
+   **সঠিক উত্তর: (b) SQL Injection Attack।** SQL database-এর নিজের ভাষা SQL ব্যবহার করেই এই আক্রমণ data বের করে আনে।
 
-   **SQL (Structured Query Language)** is the language used to read and change data in relational databases. Many web pages build a SQL query from what the user types, for example a login form or a search box. If the program adds the input straight into the query, an attacker can type SQL code instead of normal text. The database cannot tell the difference and runs it. This lets the attacker read hidden tables, log in without a password, change data or even delete tables.
+   **আগে বেসিকটা বুঝি**
 
-   ![SQL injection flow: the attacker submits a UNION SELECT through a form, the query returns all usernames and passwords from the database](images/computer-network-security-sql-injection-flow.webp)
-   *Figure: An attacker uses a UNION-based SQL injection to pull usernames and passwords. Source: GeeksforGeeks.*
+   - **Database:** সাজিয়ে রাখা data-র ভাণ্ডার। SQL database-এ data থাকে table-এ।
+   - **SQL:** সেই table থেকে data পড়া, বদলানো, মোছার ভাষা।
+   - Website সরাসরি আপনাকে database-এ ঢুকতে দেয় না। আপনি box-এ কিছু লেখেন, website তা দিয়ে SQL query বানিয়ে database-কে দেয়।
 
-   **Why the other options are wrong**
+   **Injection** মানে ভেতরে ঢুকিয়ে দেওয়া। Box-এ SQL code ঢুকিয়ে দেওয়াই **SQL injection**।
 
-   - (a) Phishing: tricks people with fake emails or sites to hand over passwords; it does not attack the database through queries.
-   - (c) DDoS: overloads a server to make it unavailable; it does not read the data.
-   - (d) Man-in-the-Middle: secretly sits between two parties and reads or changes their traffic; it is not specific to SQL databases.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   ধরুন, একটি দোকানের site-এ পণ্যের নাম লিখে খোঁজা যায়।
 
-   - Classic login bypass input: `' OR '1'='1' --`.
-   - Types: in-band (error-based, UNION-based), blind (boolean, time-based), out-of-band.
-   - Prevention: **parameterized queries / prepared statements**, input validation, least-privilege database accounts, hiding error messages.
-   - SQL injection is listed under *Injection* in the **OWASP Top 10**.
+   ![আক্রমণকারী form-এ UNION SELECT লিখে জমা দেয়, database থেকে সব username ও password বের হয়ে আসে](images/computer-network-security-sql-injection-flow.webp)
+   *দেখুন, form দিয়ে যে লেখাটি ঢুকেছে তাতেই SQL command আছে।*
+
+   - ধাপ ১: আক্রমণকারী পণ্যের নামের বদলে `UNION SELECT` দিয়ে code লেখে। `UNION` দুটি query-র ফল জোড়া দেয়।
+   - ধাপ ২: Website না দেখেই তা নিজের query-র সঙ্গে জুড়ে দেয়।
+   - ধাপ ৩: Database পণ্যের তালিকার সঙ্গে `users` table-এর username ও password-ও দিয়ে দেয়।
+
+   প্রশ্নে বলা হয়েছে data আছে **SQL database**-এ এবং সেই **data** হাতানো হবে। দুটিই সরাসরি মেলে SQL injection-এর সঙ্গে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Phishing ভুয়া email বা site দিয়ে **মানুষকে** ঠকায়, database-কে নয়।
+   - (c) DDoS অনেক request পাঠিয়ে site অচল করে। Data চুরি করে না।
+   - (d) Man-in-the-Middle দুই পক্ষের **মাঝপথে** বসে যাওয়া-আসার data দেখে। জমা রাখা data-তে হাত দেয় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - SQL injection দিয়ে login এড়ানো, গোপন data পড়া, data বদলানো বা মোছা যায়।
+   - সেরা প্রতিরক্ষা **parameterized query** (prepared statement)।
+   - দুর্বলতাটা database-এর নয়, যে application অসাবধানে query বানায় তার।
 
    </blockquote>
    </details>
@@ -4413,45 +5800,50 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: SQL injection is an attack in which a hacker types SQL code into an input field so that the database runs the hacker's command. It can bypass login, steal or change data, or even delete whole tables.**
+   **সঠিক উত্তর:** SQL injection হলো input box-এ SQL code লিখে database-কে দিয়ে নিজের command চালিয়ে নেওয়া। এতে login এড়ানো, data চুরি, data বদলানো এমনকি পুরো table মুছে ফেলাও সম্ভব।
 
-   **What it is**
+   **আগে বেসিকটা বুঝি**
 
-   *SQL* (Structured Query Language) is the language used to talk to a database. Many websites build a query by gluing the user's input straight into an SQL string. If the input is not checked, an attacker can type SQL code instead of normal data, and that code becomes part of the query.
-
-   **How it works**
-
-   A login page might build this query:
+   **SQL** হলো database-এর সঙ্গে কথা বলার ভাষা। Website-এর login page সাধারণত এমন একটি query চালায়:
 
    ```sql
-   SELECT * FROM users WHERE username = 'INPUT1' AND password = 'INPUT2';
+   SELECT * FROM users
+   WHERE username = 'INPUT1' AND password = 'INPUT2';
    ```
 
-   If the attacker types `' OR '1'='1` as the password, the query becomes:
+   এর মানে, `users` table থেকে সেই row দাও যেখানে username ও password দুটিই মেলে। `INPUT1` আর `INPUT2`-এর জায়গায় বসে আপনার লেখা। কোনো row পাওয়া গেলে site আপনাকে ঢুকতে দেয়।
+
+   Program যদি আপনার লেখা পরীক্ষা না করে সরাসরি জুড়ে দেয়, সেখানেই বিপদ।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   আক্রমণকারী username দিল `admin`, আর password-এর ঘরে লিখল `' OR '1'='1`। Query দাঁড়াল:
 
    ```sql
-   SELECT * FROM users WHERE username = 'admin' AND password = '' OR '1'='1';
+   SELECT * FROM users
+   WHERE username = 'admin' AND password = '' OR '1'='1';
    ```
 
-   Because `'1'='1'` is always true, the condition is true for every row, and the attacker gets in without knowing the password.
+   - ধাপ ১: লেখার প্রথম `'` চিহ্নটি password-এর ঘর আগেই বন্ধ করে দিল। পরের অংশ তাই SQL code হয়ে গেল।
+   - ধাপ ২: SQL-এ `AND` আগে হিসাব হয়, `OR` পরে। `username = 'admin' AND password = ''` মিথ্যা।
+   - ধাপ ৩: কিন্তু `'1'='1'` সবসময় সত্য। মিথ্যা `OR` সত্য = **সত্য**, তাও প্রতিটি row-এর জন্য।
+   - ধাপ ৪: সব user-এর row বের হলো। Password না জেনেই আক্রমণকারী ঢুকে গেল।
 
-   **The damage it can do**
+   **কীভাবে ক্ষতি করে**
 
-   - Bypass login and gain admin rights.
-   - Steal private data such as passwords, emails and bank details.
-   - Change or delete data (for example by adding `; DROP TABLE users;`).
-   - Overload or crash the database server.
-   - Hurt the organisation's reputation and customers' trust.
-
-   **Remember for the exam**
-
-   | Type | Idea |
+   | ক্ষতি | উদাহরণ |
    |---|---|
-   | Error-based | Uses database error messages to learn the table structure |
-   | Union-based | Uses `UNION` to join results from other tables |
-   | Blind (Boolean / time-based) | No output is shown; the attacker guesses from page changes or delays like `SLEEP()` |
+   | Login এড়ানো | password ছাড়া admin হিসেবে ঢোকা |
+   | তথ্য চুরি | password, email, bank-এর তথ্য পড়া |
+   | তথ্য বদলানো | result বা টাকার হিসাব পাল্টে দেওয়া |
+   | তথ্য মোছা | `DROP TABLE users;` চালিয়ে table মুছে ফেলা |
+   | প্রতিষ্ঠানের ক্ষতি | সেবা বন্ধ, সুনাম নষ্ট, আইনি ঝামেলা |
 
-   **Prevention:** prepared statements (parameterized queries), input validation, stored procedures, ORM frameworks, least-privilege database accounts, and generic error messages.
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ঠেকানোর প্রধান উপায় **parameterized query** বা prepared statement: query আর মান আলাদা পাঠানো হয়।
+   - বাড়তি সুরক্ষা: **input validation**, database account-কে কম অনুমতি দেওয়া (least privilege), আর user-কে database-এর error না দেখানো।
+   - লিখিত পরীক্ষায় সংজ্ঞা, উপরের query-র উদাহরণ, ক্ষতি ও প্রতিকার, এই চার অংশে উত্তর সাজান।
 
    </blockquote>
    </details>
@@ -4468,28 +5860,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) Use input validation.** Checking every input against what is allowed, together with parameterized queries, stops attacker text from being run as SQL.
+   **সঠিক উত্তর: (b) Use input validation।** User যা লিখেছে তা ব্যবহারের আগে পরীক্ষা করলে SQL code ঢোকার সুযোগ কমে যায়।
 
-   SQL injection happens when user input is pasted straight into a SQL command. **Input validation** means checking the input before using it: is it the right type, length and format? An *allow-list* approach accepts only known-good values (for example, an ID must be digits only) and rejects everything else. This blocks most injected code before it reaches the database.
+   **আগে বেসিকটা বুঝি**
 
-   The strongest defence is to combine validation with **parameterized queries (prepared statements)**, where the query is fixed in advance and the input is passed only as data. Among the options given, input validation is the only correct prevention.
+   - **SQL injection:** box-এ সাধারণ লেখার বদলে SQL code লিখে দেওয়া, যাতে database সেটি চালায়।
+   - **Input validation:** input নেওয়ার আগে দেখা, যেমনটা হওয়ার কথা তেমনটাই আছে কি না।
 
-   **Why the other options are wrong**
+   গেটের দারোয়ানের কথা ভাবুন। তার হাতে অতিথির তালিকা আছে, নাম না মিললে ঢুকতে দেয় না। এই "যা অনুমোদিত শুধু তা-ই নাও" পদ্ধতির নাম **allow-list**।
 
-   - a) Show the database error to the users: detailed error messages reveal table and column names, which *help* the attacker. Errors should be hidden and logged instead.
-   - c) Use the user input directly: this is exactly the mistake that causes SQL injection.
-   - d) Do not remove potential malicious code: leaving dangerous input untouched invites the attack.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   ধরুন, একটি box-এ student ID চাওয়া হয়েছে, যা শুধু সংখ্যা হওয়ার কথা।
 
-   | Defence | Why it helps |
-   |---|---|
-   | Parameterized queries | Input is always data, never code (best defence) |
-   | Stored procedures (built safely) | SQL fixed inside the database |
-   | Allow-list input validation | Rejects unexpected input |
-   | Escaping special characters | Last resort; easy to get wrong |
-   | Least privilege DB account | Limits damage if an attack works |
-   | Generic error messages | Hides database structure |
+   | Input | শুধু সংখ্যা? | ফল |
+   |---|---|---|
+   | `1052` | হ্যাঁ | নেওয়া হলো |
+   | `1052 OR 1=1` | না, অক্ষর ও চিহ্ন আছে | ফিরিয়ে দেওয়া হলো |
+
+   - ধাপ ১: দ্বিতীয় input query-তে গেলে `OR 1=1`-এর কারণে সব student-এর তথ্য বের হয়ে আসত।
+   - ধাপ ২: Validation তাকে database পর্যন্ত যেতেই দেয়নি।
+   - ধাপ ৩: অপশনগুলোর মধ্যে এটিই একমাত্র প্রতিরোধ, বাকি তিনটি বিপদ বাড়ায়।
+
+   তবে জেনে রাখুন, validation একা যথেষ্ট নয়। যেমন O'Brien নামে `'` চিহ্ন থাকে, তাকে তো ফেরানো যায় না। তাই সবচেয়ে শক্ত প্রতিরক্ষা **parameterized query**, validation তার সঙ্গে বাড়তি স্তর। এটি অপশনে থাকলে সেটিই বেছে নিতেন।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Database error দেখালে আক্রমণকারী table ও column-এর নাম জেনে যায়।
+   - (c) Input সরাসরি query-তে বসানোই SQL injection-এর মূল কারণ।
+   - (d) ক্ষতিকর code না সরানো মানে দরজা খোলা রাখা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - প্রতিরোধের ক্রম: **parameterized query** আগে, তারপর input validation, তারপর least privilege।
+   - User-কে দেখান সাধারণ বার্তা ("কিছু একটা সমস্যা হয়েছে"), আসল error রাখুন log file-এ।
+   - Validation শুধু browser-এ করলে হবে না, **server**-এও করতে হবে। Browser-এর পরীক্ষা সহজেই এড়ানো যায়।
 
    </blockquote>
    </details>
@@ -4506,30 +5911,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) All of the above.** Weak passwords, SQL injection and a Trojan are three different doors an attacker can use to get into a database.
+   **সঠিক উত্তর: (d) All of the above।** তিনটিই database-এ ঢোকার আলাদা আলাদা আসল পথ।
 
-   A database is attacked in two ways. One way is through the **front door**: the attacker logs in as a real user. The other way is to **trick or take over** the program that talks to the database. All three options are real attacks:
+   **আগে বেসিকটা বুঝি**
 
-   - **Weak passwords** – if the database admin account uses a short or common password (like `admin123`), an attacker can guess it with a *brute-force* attack (trying many passwords one by one) or a *dictionary attack* (trying a list of common passwords).
-   - **SQL injection (SQLi)** – the attacker types SQL code into an input box (a login form or search box). If the web app puts that input straight into its query, the database runs the attacker's code and may show or delete data.
-   - **Trojan** – a *Trojan horse* is malware that looks like a useful program. Once installed on the server or an admin's PC, it can steal passwords or open a hidden back door to the database.
+   **Database hack** মানে অনুমতি ছাড়া database-এর data পড়া, বদলানো বা মোছা। Database-কে একটি সিন্দুকঘর ভাবুন। চোর ঢুকতে পারে তিনভাবে: চাবি জোগাড় করে, কর্মচারীকে ভুল নির্দেশ দিয়ে, বা আগে থেকে ভেতরে নিজের লোক ঢুকিয়ে।
 
-   ![SQL injection flow: an attacker submits a UNION SELECT string through a web form, the app adds it to its query, and the database returns all usernames and passwords](images/computer-network-security-sql-injection-flow.webp)
-   *Figure: How a UNION-based SQL injection pulls usernames and passwords out of a database. Source: GeeksforGeeks.*
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Since each of (a), (b) and (c) is a valid way to hack a database, picking only one would be incomplete.
+   প্রতিটি অপশন আলাদা করে যাচাই করি:
 
-   **Remember for the exam**
-
-   | Attack | What the attacker does | Main defence |
+   | পথ | সিন্দুকঘরের গল্পে | আসলে যা হয় |
    |---|---|---|
-   | Brute-force / dictionary | Guesses passwords | Strong passwords, account lockout, MFA |
-   | SQL injection | Puts SQL code in user input | Prepared statements (parameterized queries), input validation |
-   | Trojan horse | Hides malware inside a "useful" program | Antivirus, install only trusted software |
-   | Privilege abuse | Uses an account with too many rights | Least privilege for app accounts |
+   | Weak password | চাবি অনুমান করা | `admin123`-এর মতো password বারবার চেষ্টা করে মিলিয়ে ফেলা (**brute force**) |
+   | SQL Injection | কর্মচারীকে ভুল নির্দেশ | website-এর box-এ SQL code লিখে database-কে দিয়ে চালানো |
+   | Trojan | ভেতরে নিজের লোক | কাজের software সেজে admin-এর PC-তে ঢুকে password চুরি বা গোপন পথ খোলা |
 
-   - SQLi types: error-based, union-based, blind (boolean or time-based).
-   - A Trojan does **not** copy itself; a virus needs a host file; a worm spreads by itself over the network.
+   - ধাপ ১: তিনটিই বাস্তবে ঘটে।
+   - ধাপ ২: তাই শুধু একটি বাছলে উত্তর অসম্পূর্ণ থাকে। উত্তর **All of the above**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a), (b), (c) প্রতিটিই সত্য, কিন্তু একা কোনোটি পুরো উত্তর নয়। "All of the above" থাকলে আর অন্তত দুটি অপশন নিশ্চিত সত্য হলে সেটিই উত্তর।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | আক্রমণ | প্রতিরোধ |
+   |---|---|
+   | Weak password | লম্বা password, **2FA**, কয়েকবার ভুল হলে account lock |
+   | SQL injection | **parameterized query**, input validation |
+   | Trojan | অচেনা file না খোলা, antivirus, নিয়মিত update |
+
+   - **Dictionary attack** হলো প্রচলিত password-এর তালিকা ধরে চেষ্টা করা; brute force সব সম্ভাব্য মান চেষ্টা করে।
+   - যে পথেই ঢুকুক ক্ষতি কমাতে: কম অনুমতি (**least privilege**), data encrypt করে রাখা, আর নিয়মিত backup।
 
    </blockquote>
    </details>
@@ -4546,32 +5960,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) metasploit.** Metasploit is a penetration-testing framework, and among the four choices it is the security tool that can test a web application for SQL injection.
+   **সঠিক উত্তর: (B) metasploit।** Metasploit দিয়ে নিজের system-এ পরীক্ষামূলক আক্রমণ চালিয়ে SQL injection-এর মতো দুর্বলতা খোঁজা যায়।
 
-   **Penetration testing** means attacking your own system, with permission, to find weak points before a real hacker does. **Metasploit Framework** (owned by Rapid7) is the most popular tool for this. It holds thousands of *exploits* (code that uses a flaw), *payloads* (code that runs after the attack works) and *auxiliary modules* (scanners and fuzzers). Some of these modules probe web apps for SQL injection, a bug where user input is run as SQL by the database.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   - **Vulnerability:** system-এর দুর্বল জায়গা, যা দিয়ে আক্রমণকারী ঢুকতে পারে।
+   - **SQL injection:** website-এর box-এ SQL code লিখে database-কে দিয়ে চালানো।
+   - **Penetration testing:** মালিকের অনুমতি নিয়ে hacker-এর মতো আক্রমণ করে দেখা, কোথায় ফাঁক আছে। নিজের বাড়ির তালা নিজেই ভাঙার চেষ্টা করে দেখার মতো।
 
-   - **A) nmap** – a network scanner. It finds hosts, open ports and services. It has a small basic SQLi check script, but it is not the tool exams expect here.
-   - **C) bit defender** – an antivirus program. It protects a computer from malware; it does not test applications.
-   - **D) UML** – Unified Modeling Language, a way to draw software designs. Not a security tool at all.
+   **Metasploit** হলো penetration testing-এর একটি জনপ্রিয় framework, দেখাশোনা করে Rapid7। এতে নানা কাজের জন্য তৈরি ছোট ছোট অংশ থাকে, যাদের বলে **module**।
 
-   Note: the tool built only for SQL injection is **sqlmap**, but it is not among the options.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: প্রশ্নে চাই এমন tool, যা SQL injection পরীক্ষা করতে পারে।
+   - ধাপ ২: Metasploit-এ এর জন্যই module আছে, যেমন `error_sql_injection` ও `blind_sql_query`। এরা website-এ পরীক্ষার input পাঠিয়ে উত্তর দেখে বোঝে ফাঁক আছে কি না।
+   - ধাপ ৩: তাই অপশনগুলোর মধ্যে প্রচলিত উত্তর **metasploit**।
 
-   | Tool | What it is | Main use |
-   |---|---|---|
-   | **Metasploit** | Penetration-testing framework (Rapid7) | Find and exploit flaws; exploits, payloads, auxiliary scanners |
-   | **sqlmap** | Open-source tool | Detects and exploits SQL injection automatically |
-   | **Nmap** | Network scanner | Finds live hosts, open ports, services, OS |
-   | **Wireshark** | Packet analyzer | Captures and reads network traffic |
-   | **Burp Suite / OWASP ZAP** | Web app scanners | Test web apps (SQLi, XSS) |
-   | **John the Ripper / Hydra** | Password crackers | Crack or guess passwords |
-   | **Bitdefender** | Antivirus | Protects a PC from malware |
+   সততার সঙ্গে একটি কথা: nmap-এও `http-sql-injection` নামে একটি script আছে, যা সরল ধরনের SQL injection খুঁজতে পারে। তবে nmap-এর মূল কাজ port খোঁজা, তাই পরীক্ষায় metasploit-ই ধরা হয়।
 
-   - *Payload* = the code that runs on the target after an exploit works (e.g. Meterpreter in Metasploit).
-   - Best defence against SQL injection: **prepared statements (parameterized queries)**.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) nmap মূলত network scanner। কোন computer চালু, কোন port খোলা, তা দেখে।
+   - (C) bit defender একটি antivirus। Malware ধরে, website-এর code পরীক্ষা করে না।
+   - (D) UML (Unified Modeling Language) software-এর নকশা আঁকার ভাষা, নিরাপত্তার tool নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Tool | কাজ |
+   |---|---|
+   | **sqlmap** | SQL injection খোঁজা ও পরীক্ষার বিশেষ tool; অপশনে থাকলে এটিই সেরা উত্তর |
+   | Metasploit | penetration testing framework |
+   | nmap | host ও port scan |
+   | Wireshark | network-এর packet ধরে দেখা |
+   | Burp Suite | web application পরীক্ষা |
 
    </blockquote>
    </details>
@@ -4590,28 +6011,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Cyber Crimes.** Crimes committed using computers and the Internet are called *cyber crimes*.
+   **সঠিক উত্তর: (a) Cyber Crimes।** Computer ও Internet ব্যবহার করে করা অপরাধকে cyber crime বলে।
 
-   **Cyber crime** is any illegal act in which a computer, a network or the Internet is the tool, the target, or both. The word "cyber" refers to computers and networks. Examples include hacking into a system, stealing bank or card details, phishing, spreading malware, online fraud, identity theft, cyberbullying and publishing illegal content.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   - **Cyber** শব্দটি দিয়ে computer, network আর Internet-এর জগৎ বোঝায়।
+   - **Crime** মানে অপরাধ, অর্থাৎ আইন ভাঙা।
 
-   - (b) Computer Hardware Crimes: not a standard term; stealing a laptop is ordinary theft, not a crime done over the Internet.
-   - (c) Software Errors: these are bugs, accidental mistakes in code, not crimes.
-   - (d) Network Maintenance: normal, legal work to keep a network running.
+   দুটি মিলে **cyber crime**। এতে computer বা network থাকে দুই ভূমিকার যেকোনো একটিতে:
 
-   **Remember for the exam**
+   | ভূমিকা | মানে | উদাহরণ |
+   |---|---|---|
+   | হাতিয়ার (tool) | computer দিয়ে অপরাধ করা | অনলাইনে ভুয়া দোকান খুলে টাকা নেওয়া |
+   | লক্ষ্য (target) | computer-এর উপরই আক্রমণ | server hack করা, malware ছড়ানো |
 
-   | Cyber crime | Meaning |
-   |---|---|
-   | Hacking | Breaking into a system without permission |
-   | Phishing | Fake email/website to steal passwords or card data |
-   | Identity theft | Using someone else's personal data to pose as them |
-   | Cyberstalking / cyberbullying | Harassing a person online |
-   | Software piracy | Copying or selling software illegally |
-   | Denial of Service | Flooding a service so real users cannot use it |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - In Bangladesh, cyber crimes are handled under the ICT Act 2006, the Digital Security Act 2018 and now the **Cyber Security Act 2023**.
+   - ধাপ ১: প্রশ্নে দুটি সূত্র: এটি **crime**, আর হচ্ছে **Internet** দিয়ে।
+   - ধাপ ২: (c) আর (d) কোনো অপরাধই নয়, তাই বাদ।
+   - ধাপ ৩: (b)-তে crime শব্দ আছে, কিন্তু hardware নিয়ে। Internet-এর সঙ্গে মেলে শুধু **Cyber Crimes**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Computer Hardware Crimes প্রচলিত কোনো নাম নয়। Laptop চুরি সাধারণ চুরি, সেখানে Internet লাগে না।
+   - (c) Software Errors মানে bug, programmer-এর অনিচ্ছাকৃত ভুল।
+   - (d) Network Maintenance হলো network সচল রাখার বৈধ কাজ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Hacking:** অনুমতি ছাড়া system-এ ঢোকা।
+   - **Phishing:** ভুয়া email বা site দিয়ে password, card-এর তথ্য হাতানো।
+   - **Identity theft:** অন্যের ব্যক্তিগত তথ্য চুরি করে তার পরিচয়ে কাজ করা।
+   - **Cyberbullying:** online-এ কাউকে হয়রানি করা।
+   - **Cyber crime** আইন ভাঙা; **cyber ethics** নৈতিক আচরণ; **cyber law** এসব অপরাধের আইন।
 
    </blockquote>
    </details>
@@ -4628,27 +6060,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Cyber ethics.** Cyber ethics is the study of right and wrong (moral) behaviour when people use computers, the Internet and digital media.
+   **সঠিক উত্তর: (c) Cyber ethics।** Digital জগতে কোন আচরণ নৈতিক আর কোনটি নয়, তা নিয়ে ভাবনা ও আলোচনাই cyber ethics।
 
-   *Ethics* means moral principles that guide how a person should act. **Cyber ethics** applies those principles to the online world. It asks questions such as: Is it fair to copy someone's work from a website? Should I share a friend's photo without asking? Is it right to use another person's Wi-Fi without permission? It covers privacy, respect for others, honesty, intellectual property and responsible sharing. Ethics is about what is *right*, even when no law forces you.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   প্রশ্নের কঠিন ইংরেজিটা আগে ভাঙি:
 
-   - (a) Cyber law: the *legal* rules for the digital world, made by government, with punishments. It is about what is legal, not about studying moral conduct.
-   - (b) Cyber safety: practical habits to keep yourself safe online, such as not sharing passwords.
-   - (d) Cyber security: the *technical* protection of systems and data with tools like firewalls and encryption.
+   - **investigating** = খুঁটিয়ে দেখা
+   - **moral conduct** = নৈতিক আচরণ, মানে কোনটা উচিত, কোনটা অনুচিত
+   - **digital media landscape** = Internet, social media-সহ পুরো digital জগৎ
 
-   **Remember for the exam**
+   অর্থাৎ প্রশ্নটি হলো: digital জগতে মানুষের উচিত-অনুচিত নিয়ে পড়াশোনাকে কী বলে?
 
-   | Term | Focus |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: "moral" শব্দটির ইংরেজি প্রতিশব্দ **ethics** (নীতিশাস্ত্র)।
+   - ধাপ ২: Digital জগৎ বোঝাতে বসে **cyber**।
+   - ধাপ ৩: দুটি মিলে **Cyber ethics**।
+
+   একটি উদাহরণ দিয়ে চারটির পার্থক্য দেখুন। বন্ধুর ছবি না বলে online-এ দেওয়া নিয়ে চার রকম প্রশ্ন হতে পারে:
+
+   | বিষয় | প্রশ্নটা কী |
    |---|---|
-   | Cyber ethics | Moral, right-or-wrong behaviour online |
-   | Cyber law | Legal rules and punishments for digital acts |
-   | Cyber safety | Personal safe-use habits |
-   | Cyber security | Technical protection of systems and data |
+   | **Cyber ethics** | কাজটা কি **উচিত** হলো? |
+   | Cyber law | কাজটা কি **আইন** ভাঙল? শাস্তি কী? |
+   | Cyber safety | আমি কীভাবে **নিজেকে** নিরাপদ রাখব? |
+   | Cyber security | account ও server কীভাবে **hack** থেকে বাঁচাব? |
 
-   - Common cyber ethics issues: plagiarism, piracy, privacy, cyberbullying, hacking.
-   - The "Ten Commandments of Computer Ethics" were published by the Computer Ethics Institute (1992).
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Cyber law সরকারের বানানো নিয়ম, ভাঙলে শাস্তি হয়। Ethics ভাঙলে সবসময় শাস্তি হয় না।
+   - (b) Cyber safety হলো online-এ নিরাপদ থাকার অভ্যাস, যেমন অচেনা কাউকে ঠিকানা না দেওয়া।
+   - (d) Cyber security হলো system, network ও data রক্ষার প্রযুক্তি ও ব্যবস্থা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - প্রশ্নে **moral, right or wrong, conduct** থাকলে উত্তর ethics। **Legal, punishment** থাকলে law। **Protect systems** থাকলে security।
+   - Cyber ethics-এর বিষয়: privacy, অন্যের লেখা নিজের নামে না চালানো (plagiarism), pirated software ব্যবহার না করা, online-এ সম্মান দেখানো।
 
    </blockquote>
    </details>
@@ -4660,25 +6108,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: White hat hackers.** Hackers who look for bugs and vulnerabilities so that they can be fixed are called *white hat* or *ethical* hackers.
+   **সঠিক উত্তর: White hat hacker।** এরা মালিকের অনুমতি নিয়ে system-এর দুর্বলতা খোঁজে, যাতে তা ঠিক করা যায়।
 
-   A **vulnerability** is a weakness in a system that an attacker could use. **White hat hackers** search for these weaknesses **with the owner's permission**. They then report what they found so the owner can patch it before criminals use it. Companies hire them for **penetration testing** (a planned, authorised attack to test defences). Many also earn money from **bug bounty** programs, where companies like Google and Microsoft pay people who report bugs responsibly.
+   **আগে বেসিকটা বুঝি**
 
-   ![Types of hackers: white hat, black hat, gray hat, script kiddies, hacktivists, state-sponsored hackers and cyber terrorists](images/computer-network-security-types-of-hackers.webp)
-   *Figure: Types of hackers. Source: GeeksforGeeks.*
+   - **Bug:** program-এর ভুল।
+   - **Vulnerability:** এমন দুর্বলতা, যা দিয়ে আক্রমণকারী ঢুকতে পারে।
+   - **Hacker:** যে system-এর ভেতরের খুঁটিনাটি বুঝে তাতে ঢোকার পথ বের করতে পারে। সব hacker অপরাধী নয়।
 
-   **Remember for the exam**
+   কে ভালো, কে খারাপ, তা ঠিক হয় দুটি প্রশ্নে: **অনুমতি আছে কি?** আর **উদ্দেশ্য কী?**
 
-   | Type | Permission? | Intent |
+   | ধরন | অনুমতি | উদ্দেশ্য |
    |---|---|---|
-   | White hat (ethical hacker) | Yes | Find and fix weaknesses |
-   | Black hat (cracker) | No | Steal, damage, earn money |
-   | Grey hat | No | Usually no harm, may report or disclose the bug |
-   | Script kiddie | No | Uses ready-made tools, little skill |
-   | Hacktivist | No | Political or social cause |
-   | Blue hat | Yes (hired outsider) | Test software before launch |
+   | **White hat** | আছে | দুর্বলতা খুঁজে ঠিক করানো |
+   | Black hat | নেই | চুরি, ক্ষতি, টাকা |
+   | Grey hat | নেই | সাধারণত ক্ষতি করা নয়; কখনো জানিয়ে দেয়, কখনো পারিশ্রমিক চায় |
 
-   - Popular certification for ethical hackers: **CEH** (Certified Ethical Hacker).
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে কাজটা হলো bug ও vulnerability **খুঁজে বের করা**, চুরি বা ক্ষতির কথা নেই।
+   - ধাপ ২: Company-রা এই কাজের জন্য লোক রাখে, যারা অনুমতি নিয়ে আক্রমণ করে দেখে। এর নাম **penetration testing**।
+   - ধাপ ৩: এদেরই বলে **White hat hacker** বা **ethical hacker**।
+
+   Black hat-ও vulnerability খোঁজে, তবে নিজের লাভে কাজে লাগাতে। তাই শুধু "খোঁজা" নয়, উদ্দেশ্যটাও মাথায় রাখুন।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - White hat = **ethical hacker**। Black hat-কে অনেক বইয়ে **cracker** বলে।
+   - **Bug bounty:** bug খুঁজে জানালে company পুরস্কার দেয়, এমন কর্মসূচি।
+   - **Script kiddie:** অন্যের বানানো tool চালায়, নিজের দক্ষতা কম।
+   - **Hacktivist:** রাজনৈতিক বা সামাজিক দাবি জানাতে hack করে।
 
    </blockquote>
    </details>
@@ -4689,25 +6148,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: White hat hackers (ethical hackers).** They find bugs and security holes with permission and report them so the owner can fix them.
+   **সঠিক উত্তর: White hat hacker (ethical hacker)।** ঠিক করানোর উদ্দেশ্যে, অনুমতি নিয়ে যারা নিরাপত্তার ফাঁক খোঁজে, তারাই white hat।
 
-   The "hat" names come from old Western films, where the hero wore a white hat and the villain a black one. A **white hat hacker** uses hacking skills for good. They work with the system owner's permission, test the system the way a real attacker would (this is called **penetration testing**), and then hand over a report of every weakness found. Many earn rewards through **bug bounty programs**, in which companies pay for responsibly reported bugs.
+   **আগে বেসিকটা বুঝি**
 
-   A **black hat hacker** breaks in without permission to steal data or cause damage. A **grey hat hacker** sits in between: they may break in without permission but usually do not mean harm, and often report or publish the flaw afterwards.
+   ধরুন, আপনি নতুন বাড়ির তালা কতটা শক্ত তা জানতে একজন তালার মিস্ত্রি ডাকলেন। তিনি চোরের মতোই তালা খোলার চেষ্টা করলেন, তারপর বললেন "পেছনের দরজাটা দুর্বল"। কৌশল চোরের, উদ্দেশ্য আপনাকে বাঁচানো।
 
-   **Remember for the exam**
+   Computer-এর জগতে এই মিস্ত্রি হলেন **white hat hacker**। তিনি যে ভুলগুলো খোঁজেন:
 
-   | Type | Permission? | Intent |
-   |---|---|---|
-   | White hat (ethical hacker) | Yes | Find and fix weaknesses |
-   | Black hat (cracker) | No | Steal, damage, earn money |
-   | Grey hat | No | Usually no harm, may report or disclose the bug |
-   | Script kiddie | No | Uses ready-made tools, little skill |
-   | Hacktivist | No | Political or social cause |
-   | Blue hat | Yes (hired outsider) | Test software before launch |
+   - **Bug:** program-এর ভুল।
+   - **Vulnerability:** যে দুর্বলতা দিয়ে আক্রমণকারী ঢুকতে পারে।
 
-   - **Responsible disclosure**: tell the vendor privately first and give them time to fix the bug before making it public.
-   - Ethical hacking certification: **CEH** (Certified Ethical Hacker).
+   **মনে রাখার সহজ উপায়**
+
+   পুরোনো Western film-এ নায়ক পরত **সাদা** টুপি, খলনায়ক **কালো**। সেখান থেকেই নামগুলো এসেছে:
+
+   - সাদা টুপি (**white hat**) = ভালো, অনুমতি নিয়ে কাজ করে।
+   - কালো টুপি (**black hat**) = খারাপ, চুরি বা ক্ষতি করে।
+   - ধূসর টুপি (**grey hat**) = মাঝামাঝি। অনুমতি ছাড়া ঢোকে, তবে সাধারণত ক্ষতির জন্য নয়।
+
+   প্রশ্নে বন্ধনীর ভেতরে "to fix them" লেখা আছে। এই উদ্দেশ্যটুকুই বলে দেয় উত্তর **white hat**।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - White hat-এর কাজের ধাপ: অনুমতি নেওয়া, পরীক্ষামূলক আক্রমণ (**penetration testing**), তারপর দুর্বলতার report দেওয়া।
+   - White hat আর grey hat-এর আসল পার্থক্য **অনুমতি**।
+   - **Blue hat** কথাটি Microsoft-এর ক্ষেত্রে বোঝায় product বাজারে ছাড়ার আগে দুর্বলতা খুঁজতে ডাকা বিশেষজ্ঞ। অন্য জায়গায় শব্দটি প্রতিশোধ নিতে চাওয়া hacker বোঝাতেও চলে।
+   - **Green hat** মানে নতুন, এখনো শিখছে এমন hacker।
+   - **CEH** (Certified Ethical Hacker) এই পেশার একটি পরিচিত certificate।
 
    </blockquote>
    </details>
@@ -4724,29 +6192,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 2018.** Bangladesh passed its **Digital Security Act** in 2018 (enacted on 8 October 2018). Among the options, 2018 is the year of the country's main cyber security law.
+   **সঠিক উত্তর: (b) 2018।** এই বছর বাংলাদেশে Digital Security Act (ডিজিটাল নিরাপত্তা আইন) হয়, প্রশ্নে cyber security-র আইন বলতে এটিকেই বোঝানো হয়েছে।
 
-   The Digital Security Act, 2018 dealt with crimes done using digital devices, such as hacking, spreading harmful content and cyber terrorism. It took over many of the controversial provisions of **Section 57 of the ICT Act, 2006**. After strong criticism of how it was used against journalists and critics, it was repealed and replaced by the **Cyber Security Act, 2023**.
+   **আগে বেসিকটা বুঝি**
 
-   Note: a law with the exact name "Cyber Security Act" came in 2023, which is not among the options. The question clearly means the 2018 Digital Security Act.
+   Hacking, online-এ প্রতারণা, ক্ষতিকর তথ্য ছড়ানোর মতো digital অপরাধের বিচারের জন্য আলাদা আইন লাগে। বাংলাদেশে এই আইন কয়েকবার বদলেছে, নামও বদলেছে। তাই সাল আর নাম একসঙ্গে মনে রাখতে হয়।
 
-   **Why the other options are wrong**
+   **মনে রাখার সহজ উপায়**
 
-   - (a) 2016: no cyber security act was passed in Bangladesh that year.
-   - (c) 2012: not the year of this act.
-   - (d) 2008: not the year of this act; the earlier ICT law was passed in 2006 (amended 2009 and 2013).
+   গল্পটা সময় ধরে সাজানো:
 
-   **Remember for the exam**
+   | সাল | আইন | কী হলো |
+   |---|---|---|
+   | 2006 | তথ্য ও যোগাযোগ প্রযুক্তি আইন (ICT Act) | digital অপরাধের প্রথম দিকের আইন; এর ৫৭ ধারা নিয়ে বিতর্ক হয় |
+   | **2018** | **Digital Security Act** | 8 October 2018-এ কার্যকর |
+   | 2023 | Cyber Security Act | 2018-এর আইন বাতিল করে আসে |
+   | 2025 | Cyber Security Ordinance (সাইবার সুরক্ষা অধ্যাদেশ) | 2023-এর আইন বাতিল হয় |
+   | 2026 | সাইবার সুরক্ষা আইন, ২০২৬ | অধ্যাদেশটি সংসদে আইন হিসেবে পাস হয় |
 
-   | Law (Bangladesh) | Year |
-   |---|---|
-   | Information and Communication Technology (ICT) Act | 2006 (amended 2009, 2013) |
-   | Digital Security Act | 2018 |
-   | Cyber Security Act (replaced the DSA) | 2023 |
-   | Bangladesh Telecommunication Act | 2001 |
+   খেয়াল করুন, হুবহু "Cyber Security Act" নামের আইনটি **2023** সালের। সেটি অপশনে নেই। আর এই পরীক্ষা হয়েছিল February 2023-এ, যখন চালু আইন ছিল 2018-এর Digital Security Act। তাই এখানে উত্তর **2018**।
 
-   - The **Digital Security Agency** was created under the 2018 Act.
-   - The Pornography Control Act was passed in 2012.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 2016: এ বছর এমন কোনো আইন হয়নি।
+   - (c) 2012: এটিও এ আইনের সাল নয়।
+   - (d) 2008: এটিও নয়। আগের ICT Act ছিল 2006 সালের।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - "Digital Security Act" = **2018**, "Cyber Security Act" = **2023**।
+   - নতুন পরীক্ষায় **বর্তমান** আইন জিজ্ঞেস করলে 2026-এর সাইবার সুরক্ষা আইনের কথা ভাবুন। এই ক্ষেত্রে আইন দ্রুত বদলায়, পরীক্ষার আগে একবার মিলিয়ে নিন।
 
    </blockquote>
    </details>
@@ -4763,27 +6238,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) All.** Copyright law protects original works of authorship, which include software, and copyright itself is a form of intellectual property protection.
+   **সঠিক উত্তর: (d) All।** লেখকের মৌলিক সৃষ্টি, software আর intellectual property, তিনটিই copyright-এর আলোচনার মধ্যে পড়ে।
 
-   **Copyright** is a legal right that gives the creator of an original work the sole right to copy, publish, sell and adapt it for a fixed time. To be protected, a work must be **original** (made by the author, with a little creativity) and **fixed** in some form, such as written on paper or saved in a file.
+   **আগে বেসিকটা বুঝি**
 
-   - (b) **Original work of authorship** is the exact phrase copyright law uses for what it protects: books, music, films, photos, paintings and more.
-   - (c) **Software** is protected as a literary work, because source code is written text.
-   - (a) **Intellectual property (IP)** means creations of the mind. Copyright is one branch of IP, so copyrighted works are intellectual property.
+   - **Copyright:** কিছু সৃষ্টি করলে তা copy, প্রকাশ ও বিক্রির অধিকার নির্দিষ্ট সময় পর্যন্ত স্রষ্টার হাতে থাকে। এই আইনি অধিকারই copyright।
+   - **Intellectual property (IP):** মাথা খাটিয়ে বানানো সম্পদ, যেমন গান, উপন্যাস, আবিষ্কার, logo। জমি বা গাড়ির মতো ছোঁয়া যায় না, তবু এরও মালিক আছে।
 
-   Strictly, copyright protects only *some* IP (patents and trademarks cover other kinds), but in this question all three options describe things copyright protects, so "All" is the expected answer.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: (b) **Original work of authorship** মানে লেখকের নিজের মৌলিক সৃষ্টি, যেমন বই, গান, film, ছবি। Copyright মূলত এগুলোকেই রক্ষা করে। তাই এটি সত্য।
+   - ধাপ ২: (c) **Software**-এর code মানুষ লেখে, বই লেখার মতোই। বাংলাদেশের copyright আইনেও computer program সুরক্ষিত। তাই এটিও সত্য।
+   - ধাপ ৩: (a) **Intellectual property** একটি বড় পরিবার, copyright তার একটি শাখা। তাই এটিও ধরা হয়।
+   - ধাপ ৪: তিনটিই সত্য হলে উত্তর **All**।
 
-   | IP type | Protects | Example |
+   একটু সূক্ষ্ম কথা: copyright **সব** intellectual property রক্ষা করে না। আবিষ্কারের জন্য patent, logo-র জন্য trademark আছে। প্রশ্নটি এখানে ঢিলেঢালা, তবে পরীক্ষার উত্তর All।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a), (b), (c) প্রতিটি আলাদাভাবে ঠিক, কিন্তু একটি বাছলে বাকি দুটি বাদ পড়ে যায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | অধিকার | কী রক্ষা করে | উদাহরণ |
    |---|---|---|
-   | Copyright | Original creative expression | Book, song, software code |
-   | Patent | Inventions and processes | A new machine |
-   | Trademark | Brand names and logos | A company logo |
-   | Trade secret | Confidential business info | A secret recipe |
+   | **Copyright** | মৌলিক সৃষ্টি | বই, গান, software |
+   | Patent | নতুন আবিষ্কার | নতুন যন্ত্রের কৌশল |
+   | Trademark | ব্যবসার পরিচয়চিহ্ন | brand-এর নাম, logo |
+   | Trade secret | গোপন ব্যবসায়িক তথ্য | গোপন recipe |
 
-   - Copyright protects the **expression**, not the **idea** itself.
-   - Facts, short phrases and titles are not protected by copyright.
+   - বাংলাদেশে চলে **Copyright Act, 2023**, যা 2000 সালের আইনের জায়গায় এসেছে।
+   - বাংলাদেশে বইয়ের copyright সাধারণত লেখকের মৃত্যুর পর আরও **60 বছর** থাকে।
+   - Copyright **idea** রক্ষা করে না, সেই idea যেভাবে প্রকাশ করা হয়েছে সেটি রক্ষা করে।
 
    </blockquote>
    </details>
@@ -4800,32 +6286,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Bangladesh Computer Council (BCC).** BGD e-GOV CIRT (Bangladesh e-Government Computer Incident Response Team) was set up in 2016 at the Bangladesh Computer Council and works under the supervision of BCC's Executive Director. BCC itself is a statutory body under the ICT Division of the Ministry of Posts, Telecommunications and Information Technology.
+   **সঠিক উত্তর: (C) Bangladesh Computer Council (BCC)।** BGD e-GOV CIRT গড়া হয়েছে BCC-র ভেতরে, কাজও করে BCC-র অধীনে।
 
-   A **CIRT** (Computer Incident Response Team), also called a **CERT** (Computer Emergency Response Team) or **CSIRT** (Computer Security Incident Response Team), is a group of security experts who act like a cyber fire brigade. When a hacking incident, malware outbreak or data leak happens, they help detect it, stop it, recover systems and warn others. BGD e-GOV CIRT was created with funding from the government and the World Bank (under the LICT project) after the **February 2016 Bangladesh Bank heist**, when hackers used fake SWIFT payment messages to steal about **US$81 million** from Bangladesh Bank's account at the Federal Reserve Bank of New York. The ICT Division issued its government mandate on 28 June 2016. Its website is `cirt.gov.bd`, and it now describes itself as the designated **National CERT (N-CERT)** of Bangladesh, governed by the **Cyber Security (Cyber Suraksha) Ordinance 2025**.
+   **আগে বেসিকটা বুঝি**
 
-   Main services of BGD e-GOV CIRT: incident handling, vulnerability alerts and advisories, digital forensics, malware analysis, penetration testing/security audits of government systems, and cyber-security awareness and training.
+   নামটা টুকরো করে পড়ি:
 
-   **Why the other options are wrong:**
-   - **A) Bangladesh Hi-Tech Park Authority (BHTPA)** – builds and manages hi-tech parks and software technology parks (for example the hi-tech park at Kaliakair, Gazipur). It is also under the ICT Division but does not run the CIRT.
-   - **B) Aspire to Innovate (a2i)** – a government digital-transformation programme (Cabinet Division and ICT Division, with UNDP support) known for Union Digital Centres, the National Portal and e-services like ekShop. It does not run the CIRT.
-   - **D) Bangladesh Telecommunication Regulatory Commission (BTRC)** – the telecom regulator (set up in 2002 under the Bangladesh Telecommunication Act 2001). It licenses mobile operators and ISPs and manages spectrum, but it is not the parent of BGD e-GOV CIRT.
+   - **BGD** = Bangladesh
+   - **e-GOV** = e-Government, মানে সরকারের digital সেবা
+   - **CIRT** = Computer Incident Response Team
 
-   **Remember for the exam**
+   **Incident** মানে নিরাপত্তার দুর্ঘটনা, যেমন hacking বা data ফাঁস। CIRT হলো এমন ঘটনায় ছুটে আসা বিশেষজ্ঞ দল, digital জগতের fire service। এরা আক্রমণ চিহ্নিত করে, সামলাতে সাহায্য করে, অন্যদের সতর্ক করে।
 
-   | Body | Role | Works under |
-   |---|---|---|
-   | BGD e-GOV CIRT | National CERT, government cyber incident response | Bangladesh Computer Council (BCC) |
-   | BCC | ICT infrastructure, National Data Centre, e-government network, CIRT | ICT Division |
-   | National Cyber Security Agency (formerly Digital Security Agency) | Implements the cyber-security law, critical infrastructure policy | Created by the 2025 ordinance (earlier by the Digital Security Act 2018 / Cyber Security Act 2023) |
-   | Controller of Certifying Authorities (CCA) | Licenses digital-signature CAs (ICT Act 2006) | ICT Division |
-   | BTRC | Telecom regulator | Ministry of Posts, Telecom and IT |
-   | BHTPA | Hi-tech parks | ICT Division |
-   | Bangladesh Bank | Financial-sector cyber rules; has its own CSIRT for banks | Central bank |
+   **মনে রাখার সহজ উপায়**
 
-   - BGD e-GOV CIRT is a member of **FIRST** (Forum of Incident Response and Security Teams), **APCERT** (Asia Pacific CERT) and **OIC-CERT** (Organisation of Islamic Cooperation CERT).
-   - Other famous CERTs: **US-CERT / CISA** (USA), **CERT-In** (India), **CERT/CC** at Carnegie Mellon University (the first CERT, set up in 1988 after the Morris worm).
-   - Bangladesh cyber laws timeline: ICT Act 2006 → Digital Security Act 2018 → Cyber Security Act 2023 → Cyber Security Ordinance 2025.
+   - CIRT-এর **C** মানে **Computer**, আর BCC-র মাঝের **C**-ও **Computer**। Computer-এর দল, তাই Computer Council-এর অধীনে।
+   - দলটি গড়া হয় BCC-র LICT project-এর মাধ্যমে, যাতে World Bank-এর অর্থায়ন ছিল। কাজ শুরু করে **February 2016**-এ।
+   - একই মাসে ঘটে Bangladesh Bank-এর বিখ্যাত reserve চুরি। এরপর দেশে এমন দলের গুরুত্ব সবার চোখে পড়ে। June 2016-এ ICT বিভাগ দলটিকে আনুষ্ঠানিক দায়িত্ব (mandate) দেয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) BHTPA দেশে hi-tech park বানায় ও চালায়, যেখানে প্রযুক্তি company বসে।
+   - (B) a2i সরকারি সেবাকে digital ও সহজ করার কর্মসূচি।
+   - (D) BTRC telecom খাতের নিয়ন্ত্রক, যেমন mobile operator-এর licence ও spectrum দেখে। নাম কাছাকাছি কাজের মনে হয় বলে এটিই ফাঁদ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | সংস্থা | কাজ |
+   |---|---|
+   | **BCC** | সরকারের ICT সহায়তা, **BGD e-GOV CIRT** |
+   | BTRC | telecom নিয়ন্ত্রণ |
+   | BHTPA | hi-tech park |
+   | a2i | নাগরিক সেবা digital করা |
+
+   - একই ধরনের দলের অন্য নাম: **CERT** (Computer Emergency Response Team) ও **CSIRT** (Computer Security Incident Response Team)।
+   - BGD e-GOV CIRT আন্তর্জাতিক সংগঠন **FIRST** ও **OIC-CERT**-এর সদস্য।
+   - Website: `cirt.gov.bd`
 
    </blockquote>
    </details>
@@ -4844,30 +6340,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) TLS (Transport Layer Security).** Mail servers and mail apps use TLS to encrypt an email while it travels across the network.
+   **সঠিক উত্তর: (c) TLS (Transport Layer Security)।** Email এক computer থেকে আরেকটিতে যাওয়ার পথে তাকে encrypt করে TLS।
 
-   **"In transit"** means while the data is moving from one computer to another (from your mail app to your mail server, and from one mail server to the next). **TLS** is a security protocol that sits on top of TCP and makes a secure, encrypted channel between two machines. It replaced the older **SSL**.
+   **আগে বেসিকটা বুঝি**
 
-   Email uses TLS with a command called **STARTTLS**. Two mail servers first connect with plain SMTP. Then one sends `STARTTLS`, and both switch to an encrypted TLS session before the message is sent. This protects the email from people who listen on the network. Note: TLS protects each hop, not the whole path; for end-to-end protection, you need **PGP** or **S/MIME**.
+   - **In transit** মানে পথে থাকা অবস্থায়। Email যখন আপনার phone থেকে mail server-এ, বা এক server থেকে আরেক server-এ যাচ্ছে, তখন সেটি in transit। জমা অবস্থাকে বলে **at rest**।
+   - **Encryption** মানে data এমনভাবে বদলানো, যাতে key ছাড়া পড়া না যায়।
+   - **TLS** হলো দুই computer-এর মধ্যে encrypted connection বানানোর protocol। HTTPS-এও এটিই কাজ করে। আগের নাম SSL।
 
-   ![SSL/TLS handshake protocol in four phases: Client Hello and Server Hello, server certificate and key exchange, client key exchange, and Change Cipher Spec with Finished](images/computer-network-security-ssl-tls-handshake-protocol.webp)
-   *Figure: The SSL/TLS handshake between a client and a server. Source: GeeksforGeeks.*
+   ![প্রেরক থেকে দুই mail server হয়ে প্রাপক পর্যন্ত তিনটি ধাপ, প্রতিটি ধাপ TLS দিয়ে encrypted](images/computer-network-security-email-tls-hops-0133.svg)
+   *সবুজ তীর তিনটি দেখুন: প্রতিটি ধাপে আলাদা TLS connection।*
 
-   Why the other options are wrong:
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **(a) Symmetric encryption** and **(b) Asymmetric encryption** – these are general types of encryption, not the protocol used. TLS actually **uses both**: asymmetric (RSA / Diffie-Hellman) to agree on a key, then symmetric (AES) to encrypt the data fast.
-   - **(d) Hashing** – a one-way function (like SHA-256) that checks integrity. It cannot be reversed, so it cannot hide a message that must be read later.
+   - ধাপ ১: Email পাঠানোর protocol SMTP শুরুতে plain text-এ চলে।
+   - ধাপ ২: তখন `STARTTLS` নামের command দিয়ে দুই পক্ষ TLS চালু করে।
+   - ধাপ ৩: এরপর email যায় encrypted connection দিয়ে। তাই "emails in transit"-এর উত্তর **TLS**।
 
-   **Remember for the exam**
+   Symmetric ও asymmetric দুটিই TLS-এর **ভেতরে** কাজে লাগে: asymmetric দিয়ে key ঠিক হয়, symmetric দিয়ে data encrypt হয়। তবু email-এর পথ সুরক্ষার নির্দিষ্ট নাম চাইলে TLS-ই সঠিক।
 
-   | Item | Fact |
-   |---|---|
-   | SMTP | Port 25 (server to server), 587 (submission with STARTTLS), 465 (SMTPS, TLS from the start) |
-   | POP3 / POP3S | 110 / 995 |
-   | IMAP / IMAPS | 143 / 993 |
-   | HTTPS | HTTP over TLS, port 443 |
-   | PGP, S/MIME | End-to-end email encryption and digital signatures |
-   | TLS handshake | Asymmetric for key exchange, symmetric for data, hash/MAC for integrity |
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Symmetric Encryption-এ একই key দিয়ে encrypt ও decrypt হয়। এটি TLS-এর একটি উপাদান মাত্র।
+   - (b) Asymmetric Encryption-এ লাগে public ও private দুটি key। এটিও উপাদান, পুরো ব্যবস্থা নয়।
+   - (d) Hashing data থেকে নির্দিষ্ট মাপের ছাপ বানায়, যা থেকে আসল লেখা ফেরানো যায় না। তাই এটি encryption-ই নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - SMTP-র port: **587** (STARTTLS), **465** (শুরু থেকেই TLS), **25** (server থেকে server)।
+   - TLS রক্ষা করে শুধু **পথটুকু**। মাঝের mail server email পড়তে পারে।
+   - প্রেরক থেকে প্রাপক পর্যন্ত কেউ না পড়ুক চাইলে লাগে **end-to-end encryption**: **PGP** বা **S/MIME**।
 
    </blockquote>
    </details>
@@ -4884,28 +6386,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) spam.** Spam is unwanted (unsolicited) email sent in bulk to a large number of people at once.
+   **সঠিক উত্তর: (d) spam।** না চাইতেই একসঙ্গে অনেক মানুষকে পাঠানো email-কে spam বলে।
 
-   **Unsolicited** means the receiver never asked for it. Spam is also called *junk mail*. It is usually sent for advertising, and sometimes to spread scams, phishing links or malware. The name comes from a Monty Python comedy sketch in which the word "Spam" (a canned meat) is repeated again and again, just like these messages keep coming.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   প্রশ্নের দুটি কথা বুঝলেই হয়:
 
-   - **(a) worm** – a malware program that copies itself and spreads over a network on its own. It is a program, not a bulk message.
-   - **(b) virus** – malware that attaches itself to a file or program and spreads when that file is run.
-   - **(c) threat** – a general word for any possible danger to a system; it is not a type of email.
+   - **Unsolicited** = যা আপনি চাননি, অনুমতিও দেননি।
+   - **Sent to many recipients at once** = একবারে অনেকের কাছে পাঠানো (bulk)।
 
-   **Remember for the exam**
+   যেমন, কখনো নাম শোনেননি এমন দোকানের "50% ছাড়" email, যা একই সঙ্গে হাজার হাজার মানুষ পেয়েছে। এর আরেক নাম **junk mail**।
 
-   | Term | Meaning |
+   **মনে রাখার সহজ উপায়**
+
+   Spam আসলে টিনজাত মাংসের একটি brand। ব্রিটিশ comedy দল Monty Python-এর একটি নাটিকায় একদল লোক এত জোরে বারবার "Spam, Spam, Spam" গায় যে আর কারও কথা শোনা যায় না। অবাঞ্ছিত email-ও তেমনি বারবার এসে কাজের email চাপা দেয়, নামটি সেখান থেকেই।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) worm নিজে নিজে network দিয়ে ছড়ানো ক্ষতিকর program, email-এর ধরন নয়।
+   - (b) virus অন্য file-এ লেগে ছড়ানো ক্ষতিকর program। Spam-এর সঙ্গে virus আসতে পারে, কিন্তু spam নিজে virus নয়।
+   - (c) threat মানে যেকোনো সম্ভাব্য বিপদ। শব্দটি খুব সাধারণ, email-এর নির্দিষ্ট নাম নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | নাম | মানে |
    |---|---|
-   | Spam | Unsolicited bulk email (junk mail) |
-   | Spim | Spam sent through instant messaging |
-   | Phishing | Fake email that tricks you into giving passwords or card numbers |
-   | Spear phishing | Phishing aimed at one specific person or company |
-   | Spoofing | Faking the sender's address |
-   | Hoax | False warning email (e.g. fake virus alert) |
+   | **Spam** | না চাওয়া গণ-email |
+   | Spim | instant messaging-এ spam |
+   | Phishing | ভুয়া email দিয়ে password বা card-এর তথ্য হাতানো |
+   | Smishing | SMS দিয়ে phishing |
 
-   - Tools against spam: spam filters, blacklists, SPF / DKIM / DMARC (check that the sender is real).
+   - সব spam ক্ষতিকর নয়, অনেকগুলো শুধু বিজ্ঞাপন। Phishing-এর উদ্দেশ্য সবসময় **প্রতারণা**।
+   - প্রথম পরিচিত spam email পাঠান **Gary Thuerk**, 3 May 1978-এ, ARPANET-এর কয়েক শ user-কে।
+   - Mail service **spam filter** দিয়ে এগুলো আলাদা folder-এ সরিয়ে রাখে।
 
    </blockquote>
    </details>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="330" viewBox="0 0 820 330" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="820" height="330" fill="#ffffff"/><rect x="20" y="50" width="150" height="80" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="95.0" y="96.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Browser</text>
+<rect x="650" y="50" width="150" height="80" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="725.0" y="96.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Web server</text>
+<text x="410" y="40" font-size="20" fill="#dc2626" text-anchor="middle" font-weight="bold">HTTP</text>
+<rect x="275" y="65" width="270" height="50" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="410.0" y="96.0" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">password=1234</text>
+<line x1="170" y1="90" x2="261.0" y2="90.0" stroke="#dc2626" stroke-width="2.5"/>
+<polygon points="271,90 261.0,95.0 261.0,85.0" fill="#dc2626"/>
+<line x1="545" y1="90" x2="636.0" y2="90.0" stroke="#dc2626" stroke-width="2.5"/>
+<polygon points="646,90 636.0,95.0 636.0,85.0" fill="#dc2626"/>
+<text x="410" y="145" font-size="17" fill="#dc2626" text-anchor="middle">চোর পড়তে পারে</text>
+<rect x="20" y="210" width="150" height="80" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="95.0" y="256.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Browser</text>
+<rect x="650" y="210" width="150" height="80" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="725.0" y="256.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Web server</text>
+<text x="410" y="200" font-size="20" fill="#16a34a" text-anchor="middle" font-weight="bold">HTTPS</text>
+<rect x="275" y="225" width="270" height="50" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="410.0" y="256.0" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">x9#Qz7!kP2...</text>
+<line x1="170" y1="250" x2="261.0" y2="250.0" stroke="#16a34a" stroke-width="2.5"/>
+<polygon points="271,250 261.0,255.0 261.0,245.0" fill="#16a34a"/>
+<line x1="545" y1="250" x2="636.0" y2="250.0" stroke="#16a34a" stroke-width="2.5"/>
+<polygon points="646,250 636.0,255.0 636.0,245.0" fill="#16a34a"/>
+<text x="410" y="305" font-size="17" fill="#16a34a" text-anchor="middle">চোর কিছুই বোঝে না</text></svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="300" viewBox="0 0 800 300" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="800" height="300" fill="#fff"/>
+<text x="105" y="30" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Master file</text>
+<rect x="20" y="45" width="170" height="46" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="105.0" y="74.0" font-size="16" fill="#0f172a" text-anchor="middle">101: 500</text>
+<rect x="20" y="91" width="170" height="46" rx="0" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="105.0" y="120.0" font-size="16" fill="#0f172a" text-anchor="middle">102: 800</text>
+<rect x="20" y="137" width="170" height="46" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="105.0" y="166.0" font-size="16" fill="#0f172a" text-anchor="middle">103: 300</text>
+<rect x="20" y="183" width="170" height="46" rx="0" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="105.0" y="212.0" font-size="16" fill="#0f172a" text-anchor="middle">104: 900</text>
+<text x="365" y="30" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Transaction file</text>
+<rect x="280" y="45" width="170" height="46" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="365.0" y="74.0" font-size="16" fill="#0f172a" text-anchor="middle">101: +100</text>
+<rect x="280" y="91" width="170" height="46" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="365.0" y="120.0" font-size="16" fill="#0f172a" text-anchor="middle">103: −50</text>
+<text x="685" y="30" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">নতুন master file</text>
+<rect x="600" y="45" width="170" height="46" rx="0" fill="#bbf7d0" stroke="#475569" stroke-width="1.5"/>
+<text x="685.0" y="74.0" font-size="16" fill="#0f172a" text-anchor="middle">101: 600</text>
+<rect x="600" y="91" width="170" height="46" rx="0" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="685.0" y="120.0" font-size="16" fill="#0f172a" text-anchor="middle">102: 800</text>
+<rect x="600" y="137" width="170" height="46" rx="0" fill="#bbf7d0" stroke="#475569" stroke-width="1.5"/>
+<text x="685.0" y="166.0" font-size="16" fill="#0f172a" text-anchor="middle">103: 250</text>
+<rect x="600" y="183" width="170" height="46" rx="0" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="685.0" y="212.0" font-size="16" fill="#0f172a" text-anchor="middle">104: 900</text>
+<line x1="269.0" y1="68.0" x2="203.0" y2="68.0" stroke="#1d4ed8" stroke-width="2.2"/>
+<path d="M194.0 68.0 L204.8 73.2 L204.8 62.8 z" fill="#1d4ed8"/>
+<path d="M278.0 68.0 L267.2 62.8 L267.2 73.2 z" fill="#1d4ed8"/>
+<line x1="269.8" y1="121.6" x2="202.2" y2="151.4" stroke="#1d4ed8" stroke-width="2.2"/>
+<path d="M194.0 155.0 L206.0 155.4 L201.8 145.9 z" fill="#1d4ed8"/>
+<path d="M278.0 118.0 L266.0 117.6 L270.2 127.1 z" fill="#1d4ed8"/>
+<line x1="470.0" y1="137.0" x2="581.0" y2="137.0" stroke="#15803d" stroke-width="2.2"/>
+<path d="M590.0 137.0 L579.2 131.8 L579.2 142.2 z" fill="#15803d"/>
+<text x="528" y="122" font-size="16" fill="#15803d" text-anchor="middle" font-weight="bold">এক pass</text>
+<text x="400" y="268" font-size="17" fill="#0f172a" text-anchor="middle">দুটি file-ই উপর থেকে নিচে একবার পড়লেই কাজ শেষ</text>
+</svg>

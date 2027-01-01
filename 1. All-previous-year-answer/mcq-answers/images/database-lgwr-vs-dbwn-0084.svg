@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="330" viewBox="0 0 860 330" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="860" height="330" fill="#fff"/>
+<rect x="20" y="40" width="820" height="110" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.5"/>
+<text x="430" y="28" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Memory (SGA)</text>
+<rect x="60" y="66" width="280" height="58" rx="8" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="200.0" y="89.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">Redo log buffer</text>
+<text x="200.0" y="113.0" font-size="16" fill="#0f172a" text-anchor="middle">কী কী বদলাল তার তালিকা</text>
+<rect x="520" y="66" width="280" height="58" rx="8" fill="#ede9fe" stroke="#475569" stroke-width="1.5"/>
+<text x="660.0" y="89.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">Buffer cache</text>
+<text x="660.0" y="113.0" font-size="16" fill="#0f172a" text-anchor="middle">বদলানো data block</text>
+<line x1="200" y1="130" x2="200.0" y2="226.0" stroke="#15803d" stroke-width="2.5"/><path d="M200 236 L194.0 226.0 L206.0 226.0 z" fill="#15803d"/>
+<line x1="660" y1="130" x2="660.0" y2="226.0" stroke="#475569" stroke-width="2.5"/><path d="M660 236 L654.0 226.0 L666.0 226.0 z" fill="#475569"/>
+<rect x="130" y="166" width="140" height="34" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+<text x="200.0" y="189.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">LGWR</text>
+<rect x="590" y="166" width="140" height="34" rx="8" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+<text x="660.0" y="189.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">DBWn</text>
+<rect x="60" y="240" width="280" height="54" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+<text x="200.0" y="273.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">Online redo log files</text>
+<rect x="520" y="240" width="280" height="54" rx="8" fill="#ede9fe" stroke="#475569" stroke-width="1.5"/>
+<text x="660.0" y="273.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">Data files (database files)</text>
+<text x="430" y="274" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Disk</text>
+</svg>

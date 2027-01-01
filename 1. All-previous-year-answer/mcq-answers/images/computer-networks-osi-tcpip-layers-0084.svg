@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="440" viewBox="0 0 720 440" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="720" height="440" fill="#ffffff"/><text x="180" y="30" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">OSI (7)</text>
+<text x="540" y="30" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">TCP/IP (4)</text>
+<rect x="40" y="45" width="280" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="180.0" y="76.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Application</text>
+<rect x="40" y="99" width="280" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="180.0" y="130.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Presentation</text>
+<rect x="40" y="153" width="280" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="180.0" y="184.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Session</text>
+<rect x="40" y="207" width="280" height="50" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="180.0" y="238.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Transport</text>
+<rect x="40" y="261" width="280" height="50" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="180.0" y="292.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Network</text>
+<rect x="40" y="315" width="280" height="50" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="180.0" y="346.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Data Link</text>
+<rect x="40" y="369" width="280" height="50" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="180.0" y="400.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Physical</text>
+<rect x="400" y="45" width="280" height="158" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="540.0" y="118.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Application</text>
+<text x="540.0" y="142.0" font-size="16" fill="#111827" text-anchor="middle">HTTP, SMTP, DNS</text>
+<rect x="400" y="207" width="280" height="50" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="540.0" y="238.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Transport (TCP, UDP)</text>
+<rect x="400" y="261" width="280" height="50" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="540.0" y="292.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Internet (IP, ICMP)</text>
+<rect x="400" y="315" width="280" height="104" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="540.0" y="361.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Network Access</text>
+<text x="540.0" y="385.0" font-size="16" fill="#111827" text-anchor="middle">Ethernet, Wi-Fi</text></svg>

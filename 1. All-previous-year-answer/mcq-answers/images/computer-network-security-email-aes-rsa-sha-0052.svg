@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="300" viewBox="0 0 860 300" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 z" fill="#334155"/></marker></defs>
+<rect width="860" height="300" fill="#ffffff"/>
+<text x="430" y="28" font-size="18" fill="#0f172a" text-anchor="middle" font-weight="bold">একটি email-এ তিন algorithm-এর তিন কাজ</text>
+<rect x="20" y="50" width="160" height="58" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.5"/>
+<text x="100.0" y="85.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">message</text>
+<rect x="250" y="50" width="290" height="58" rx="8" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="395.0" y="85.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">AES + session key</text>
+<rect x="610" y="50" width="230" height="58" rx="8" fill="#ede9fe" stroke="#475569" stroke-width="1.5"/>
+<text x="725.0" y="85.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">message পড়া যায় না</text>
+<line x1="182" y1="79" x2="244" y2="79" stroke="#334155" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="542" y1="79" x2="604" y2="79" stroke="#334155" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="20" y="130" width="160" height="58" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.5"/>
+<text x="100.0" y="165.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">session key</text>
+<rect x="250" y="130" width="290" height="58" rx="8" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="395.0" y="165.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">RSA (receiver-এর public key)</text>
+<rect x="610" y="130" width="230" height="58" rx="8" fill="#ede9fe" stroke="#475569" stroke-width="1.5"/>
+<text x="725.0" y="165.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">চাবিটি নিরাপদে পৌঁছায়</text>
+<line x1="182" y1="159" x2="244" y2="159" stroke="#334155" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="542" y1="159" x2="604" y2="159" stroke="#334155" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="20" y="210" width="160" height="58" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.5"/>
+<text x="100.0" y="245.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">message</text>
+<rect x="250" y="210" width="290" height="58" rx="8" fill="#bbf7d0" stroke="#475569" stroke-width="1.5"/>
+<text x="395.0" y="245.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">SHA digest + RSA sign</text>
+<rect x="610" y="210" width="230" height="58" rx="8" fill="#ede9fe" stroke="#475569" stroke-width="1.5"/>
+<text x="725.0" y="245.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">কে পাঠাল, বদলেছে কি না</text>
+<line x1="182" y1="239" x2="244" y2="239" stroke="#334155" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="542" y1="239" x2="604" y2="239" stroke="#334155" stroke-width="2.5" marker-end="url(#a)"/>
+</svg>

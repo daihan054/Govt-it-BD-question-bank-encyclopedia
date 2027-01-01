@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="310" viewBox="0 0 860 310" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="860" height="310" fill="#fff"/>
+
+<text x="220" y="28" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Employee (child table)</text>
+<text x="690" y="28" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Department (parent table)</text>
+<rect x="20" y="42" width="110" height="32" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="75.0" y="64.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">emp_id</text>
+<rect x="130" y="42" width="140" height="32" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="200.0" y="64.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">name</text>
+<rect x="270" y="42" width="150" height="32" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="345.0" y="64.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">dept_id (FK)</text>
+<rect x="20" y="74" width="110" height="32" rx="0" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+<text x="75.0" y="96.0" font-size="17" fill="#0f172a" text-anchor="middle">1</text>
+<rect x="130" y="74" width="140" height="32" rx="0" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+<text x="200.0" y="96.0" font-size="17" fill="#0f172a" text-anchor="middle">Rahim</text>
+<rect x="270" y="74" width="150" height="32" rx="0" fill="#dcfce7" stroke="#475569" stroke-width="1.5"/>
+<text x="345.0" y="96.0" font-size="17" fill="#0f172a" text-anchor="middle">10</text>
+<rect x="20" y="106" width="110" height="32" rx="0" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+<text x="75.0" y="128.0" font-size="17" fill="#0f172a" text-anchor="middle">2</text>
+<rect x="130" y="106" width="140" height="32" rx="0" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+<text x="200.0" y="128.0" font-size="17" fill="#0f172a" text-anchor="middle">Karim</text>
+<rect x="270" y="106" width="150" height="32" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="345.0" y="128.0" font-size="17" fill="#0f172a" text-anchor="middle">20</text>
+<rect x="20" y="138" width="110" height="32" rx="0" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+<text x="75.0" y="160.0" font-size="17" fill="#0f172a" text-anchor="middle">3</text>
+<rect x="130" y="138" width="140" height="32" rx="0" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+<text x="200.0" y="160.0" font-size="17" fill="#0f172a" text-anchor="middle">Salma</text>
+<rect x="270" y="138" width="150" height="32" rx="0" fill="#dcfce7" stroke="#475569" stroke-width="1.5"/>
+<text x="345.0" y="160.0" font-size="17" fill="#0f172a" text-anchor="middle">10</text>
+<rect x="20" y="170" width="110" height="32" rx="0" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+<text x="75.0" y="192.0" font-size="17" fill="#0f172a" text-anchor="middle">4</text>
+<rect x="130" y="170" width="140" height="32" rx="0" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+<text x="200.0" y="192.0" font-size="17" fill="#0f172a" text-anchor="middle">Jamal</text>
+<rect x="270" y="170" width="150" height="32" rx="0" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+<text x="345.0" y="192.0" font-size="17" fill="#0f172a" text-anchor="middle">NULL</text>
+<rect x="560" y="42" width="150" height="32" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="635.0" y="64.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">dept_id (PK)</text>
+<rect x="710" y="42" width="130" height="32" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="775.0" y="64.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">name</text>
+<rect x="560" y="74" width="150" height="32" rx="0" fill="#dcfce7" stroke="#475569" stroke-width="1.5"/>
+<text x="635.0" y="96.0" font-size="17" fill="#0f172a" text-anchor="middle">10</text>
+<rect x="710" y="74" width="130" height="32" rx="0" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+<text x="775.0" y="96.0" font-size="17" fill="#0f172a" text-anchor="middle">IT</text>
+<rect x="560" y="106" width="150" height="32" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="635.0" y="128.0" font-size="17" fill="#0f172a" text-anchor="middle">20</text>
+<rect x="710" y="106" width="130" height="32" rx="0" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+<text x="775.0" y="128.0" font-size="17" fill="#0f172a" text-anchor="middle">HR</text>
+<line x1="420" y1="90" x2="550.0" y2="90.0" stroke="#15803d" stroke-width="2.5"/><path d="M560 90 L550.0 96.0 L550.0 84.0 z" fill="#15803d"/>
+<line x1="420" y1="122" x2="550.0" y2="122.0" stroke="#b45309" stroke-width="2.5"/><path d="M560 122 L550.0 128.0 L550.0 116.0 z" fill="#b45309"/>
+<text x="430" y="240" font-size="17" fill="#0f172a" text-anchor="middle">dept_id = 10 দুবার আছে, NULL-ও আছে: foreign key-তে দুটিই চলে।</text>
+<text x="430" y="272" font-size="17" fill="#0f172a" text-anchor="middle">Department-এ dept_id কিন্তু একবার করেই থাকে, কারণ সেটি primary key।</text>
+</svg>

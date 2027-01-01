@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="320" viewBox="0 0 780 320" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="18">
+<rect width="780" height="320" fill="#ffffff"/>
+<text x="85" y="40" text-anchor="middle" font-weight="bold">Clients</text>
+<rect x="15" y="125" width="140" height="70" rx="6" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/>
+<text x="85" y="154" text-anchor="middle">Request</text>
+<text x="85" y="180" text-anchor="middle">1 2 3 4 5 6</text>
+<line x1="155" y1="160" x2="234" y2="160" stroke="#333333" stroke-width="3"/>
+<polygon points="248,160 232,152 232,168" fill="#333333"/>
+<rect x="250" y="120" width="160" height="80" rx="8" fill="#a5d6a7" stroke="#2e7d32" stroke-width="3"/>
+<text x="330" y="154" text-anchor="middle" font-weight="bold">Load balancer</text>
+<text x="330" y="180" text-anchor="middle">Round robin</text>
+<line x1="410" y1="140" x2="520" y2="65" stroke="#1565c0" stroke-width="3"/>
+<line x1="410" y1="160" x2="520" y2="160" stroke="#e65100" stroke-width="3"/>
+<line x1="410" y1="180" x2="520" y2="255" stroke="#6a1b9a" stroke-width="3"/>
+<rect x="520" y="30" width="240" height="70" rx="6" fill="#bbdefb" stroke="#1565c0" stroke-width="2"/>
+<text x="640" y="71" text-anchor="middle">Server A: 1, 4</text>
+<rect x="520" y="125" width="240" height="70" rx="6" fill="#ffe0b2" stroke="#e65100" stroke-width="2"/>
+<text x="640" y="166" text-anchor="middle">Server B: 2, 5</text>
+<rect x="520" y="220" width="240" height="70" rx="6" fill="#e1bee7" stroke="#6a1b9a" stroke-width="2"/>
+<text x="640" y="261" text-anchor="middle">Server C: 3, 6</text>
+</svg>

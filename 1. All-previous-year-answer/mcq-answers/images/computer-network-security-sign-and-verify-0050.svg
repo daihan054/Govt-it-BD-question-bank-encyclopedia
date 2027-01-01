@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="330" viewBox="0 0 880 330" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 z" fill="#334155"/></marker></defs>
+<rect width="880" height="330" fill="#ffffff"/>
+<text x="440" y="28" font-size="18" fill="#0f172a" text-anchor="middle" font-weight="bold">Sender sign করছেন, Receiver verify করছেন</text>
+<text x="20" y="58" font-size="17" fill="#0f172a" text-anchor="start" font-weight="bold">Sender</text>
+<rect x="20" y="70" width="130" height="56" rx="8" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="85.0" y="104.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">message</text>
+<rect x="215" y="70" width="130" height="56" rx="8" fill="#ede9fe" stroke="#475569" stroke-width="1.5"/>
+<text x="280.0" y="104.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">digest</text>
+<rect x="690" y="70" width="150" height="56" rx="8" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="765.0" y="104.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">signature</text>
+<line x1="152" y1="98" x2="209" y2="98" stroke="#334155" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="181" y="88" font-size="16" fill="#0f172a" text-anchor="middle">hash</text>
+<line x1="347" y1="98" x2="684" y2="98" stroke="#334155" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="515" y="88" font-size="17" fill="#b45309" text-anchor="middle" font-weight="bold">Sender-এর private key</text>
+<line x1="765" y1="128" x2="765" y2="204" stroke="#334155" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="752" y="170" font-size="16" fill="#0f172a" text-anchor="end">message + signature পাঠানো</text>
+<text x="20" y="198" font-size="17" fill="#0f172a" text-anchor="start" font-weight="bold">Receiver</text>
+<rect x="690" y="210" width="150" height="56" rx="8" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="765.0" y="244.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">signature</text>
+<rect x="330" y="210" width="130" height="56" rx="8" fill="#ede9fe" stroke="#475569" stroke-width="1.5"/>
+<text x="395.0" y="244.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">digest</text>
+<line x1="688" y1="238" x2="466" y2="238" stroke="#334155" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="577" y="228" font-size="16" fill="#15803d" text-anchor="middle" font-weight="bold">Sender-এর</text>
+<text x="577" y="262" font-size="16" fill="#15803d" text-anchor="middle" font-weight="bold">public key</text>
+<rect x="20" y="210" width="250" height="56" rx="8" fill="#ede9fe" stroke="#475569" stroke-width="1.5"/>
+<text x="145.0" y="244.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">নিজে hash করা digest</text>
+<text x="300" y="246" font-size="26" fill="#0f172a" text-anchor="middle" font-weight="bold">=</text>
+<text x="440" y="308" font-size="17" fill="#15803d" text-anchor="middle" font-weight="bold">দুই digest মিললে: message বদলায়নি এবং পাঠিয়েছেন Sender</text>
+</svg>

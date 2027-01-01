@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="320" viewBox="0 0 660 320" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="660" height="320" fill="#ffffff"/>
+<path d="M330 50L190 140" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M330 50L470 140" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M190 140L110 230" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M190 140L270 230" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M470 140L390 230" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M470 140L550 230" fill="none" stroke="#475569" stroke-width="2.5"/>
+<circle cx="330" cy="50" r="26" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/><text x="330" y="57" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">A</text>
+<text x="363" y="37" font-size="18" fill="#b91c1c" text-anchor="start" font-weight="bold">(7)</text>
+<circle cx="190" cy="140" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="190" y="147" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">B</text>
+<text x="157" y="127" font-size="18" fill="#b91c1c" text-anchor="end" font-weight="bold">(3)</text>
+<circle cx="470" cy="140" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="470" y="147" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">C</text>
+<text x="503" y="127" font-size="18" fill="#b91c1c" text-anchor="start" font-weight="bold">(6)</text>
+<circle cx="110" cy="230" r="26" fill="#f8fafc" stroke="#64748b" stroke-width="2.5"/><text x="110" y="237" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">D</text>
+<text x="77" y="217" font-size="18" fill="#b91c1c" text-anchor="end" font-weight="bold">(1)</text>
+<circle cx="270" cy="230" r="26" fill="#f8fafc" stroke="#64748b" stroke-width="2.5"/><text x="270" y="237" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">E</text>
+<text x="303" y="217" font-size="18" fill="#b91c1c" text-anchor="start" font-weight="bold">(2)</text>
+<circle cx="390" cy="230" r="26" fill="#f8fafc" stroke="#64748b" stroke-width="2.5"/><text x="390" y="237" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">F</text>
+<text x="357" y="217" font-size="18" fill="#b91c1c" text-anchor="end" font-weight="bold">(4)</text>
+<circle cx="550" cy="230" r="26" fill="#f8fafc" stroke="#64748b" stroke-width="2.5"/><text x="550" y="237" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">G</text>
+<text x="583" y="217" font-size="18" fill="#b91c1c" text-anchor="start" font-weight="bold">(5)</text>
+<text x="330" y="300" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">মোছার ক্রম: D, E, B, F, G, C, A</text>
+</svg>

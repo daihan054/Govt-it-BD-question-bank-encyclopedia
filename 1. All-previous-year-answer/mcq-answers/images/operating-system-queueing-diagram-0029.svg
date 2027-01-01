@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="400" viewBox="0 0 860 400" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="860" height="400" fill="#ffffff"/>
+<rect x="130" y="50" width="250" height="54" rx="6" fill="#fff3b0" stroke="#333" stroke-width="2"/>
+<text x="255" y="83.3" font-size="18" text-anchor="middle" fill="#111">ready queue</text>
+<circle cx="560" cy="77" r="44" fill="#c8f0d0" stroke="#333" stroke-width="2"/>
+<text x="560" y="83.3" font-size="18" text-anchor="middle" fill="#111">CPU</text>
+<polyline points="20,77 128,77" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="128.0,77.0 116.3,71.3 116.3,82.7" fill="#333"/>
+<text x="70" y="62" font-size="18" text-anchor="middle" fill="#111">নতুন</text>
+<polyline points="382,77 514,77" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="514.0,77.0 502.3,71.3 502.3,82.7" fill="#333"/>
+<text x="446" y="65" font-size="17" text-anchor="middle" fill="#111">dispatch</text>
+<polyline points="606,77 835,77" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="835.0,77.0 823.3,71.3 823.3,82.7" fill="#333"/>
+<text x="735" y="62" font-size="18" text-anchor="middle" fill="#111">শেষ হলে বের</text>
+<polyline points="585,115 585,175 562,175" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="562.0,175.0 573.7,180.7 573.7,169.3" fill="#333"/>
+<rect x="390" y="150" width="170" height="50" rx="6" fill="#fff3b0" stroke="#333" stroke-width="2"/>
+<text x="475" y="181.3" font-size="18" text-anchor="middle" fill="#111">I/O queue</text>
+<polyline points="388,175 290,175" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="290.0,175.0 301.7,180.7 301.7,169.3" fill="#333"/>
+<circle cx="245" cy="175" r="42" fill="#cfe2ff" stroke="#333" stroke-width="2"/>
+<text x="245" y="181.3" font-size="18" text-anchor="middle" fill="#111">I/O</text>
+<polyline points="602,92 602,250 562,250" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="562.0,250.0 573.7,255.7 573.7,244.3" fill="#333"/>
+<rect x="330" y="225" width="230" height="50" rx="6" fill="#ffffff" stroke="#333" stroke-width="2"/>
+<text x="445" y="256.3" font-size="18" text-anchor="middle" fill="#111">time slice শেষ</text>
+<polyline points="604,84 622,84 622,325 562,325" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="562.0,325.0 573.7,330.7 573.7,319.3" fill="#333"/>
+<rect x="330" y="300" width="230" height="50" rx="6" fill="#ffffff" stroke="#333" stroke-width="2"/>
+<text x="445" y="331.3" font-size="18" text-anchor="middle" fill="#111">child-এর জন্য অপেক্ষা</text>
+<polyline points="203,175 90,175" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="328,250 90,250" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="328,325 90,325 90,92 128,92" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="128.0,92.0 116.3,86.3 116.3,97.7" fill="#333"/>
+<text x="430" y="384" font-size="18" text-anchor="middle" fill="#444">box = queue বা কারণ,  গোল = resource (CPU, I/O device)</text>
+</svg>

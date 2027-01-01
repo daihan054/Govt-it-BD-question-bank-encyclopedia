@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="710" height="295" viewBox="0 0 710 295" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="710" height="295" fill="#ffffff"/>
+<rect x="20" y="50" width="150" height="64" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/><text x="95.0" y="77.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Dockerfile</text>
+<text x="95.0" y="99.0" font-size="16" fill="#111827" text-anchor="middle">লেখার file</text>
+
+<line x1="170" y1="82" x2="257.0" y2="82.0" stroke="#2563eb" stroke-width="2.5"/><polygon points="268,82 257.0,87.0 257.0,77.0" fill="#2563eb"/>
+<text x="219" y="68" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">build</text>
+<rect x="270" y="50" width="150" height="64" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="345.0" y="77.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Image</text>
+<text x="345.0" y="99.0" font-size="16" fill="#111827" text-anchor="middle">আপনার PC</text>
+
+<line x1="420" y1="82" x2="507.0" y2="82.0" stroke="#ea580c" stroke-width="2.5"/><polygon points="518,82 507.0,87.0 507.0,77.0" fill="#ea580c"/>
+<text x="469" y="68" font-size="16" fill="#ea580c" text-anchor="middle" font-weight="bold">push</text>
+<rect x="520" y="50" width="170" height="64" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/><text x="605.0" y="77.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Docker Hub</text>
+<text x="605.0" y="99.0" font-size="16" fill="#111827" text-anchor="middle">cloud repository</text>
+
+<line x1="605" y1="114" x2="605.0" y2="197.0" stroke="#ea580c" stroke-width="2.5"/><polygon points="605,208 600.0,197.0 610.0,197.0" fill="#ea580c"/>
+<text x="635" y="166" font-size="16" fill="#ea580c" text-anchor="middle" font-weight="bold">pull</text>
+<rect x="520" y="210" width="170" height="64" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="605.0" y="237.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Image</text>
+<text x="605.0" y="259.0" font-size="16" fill="#111827" text-anchor="middle">অন্য machine</text>
+
+<line x1="520" y1="242" x2="433.0" y2="242.0" stroke="#16a34a" stroke-width="2.5"/><polygon points="422,242 433.0,237.0 433.0,247.0" fill="#16a34a"/>
+<text x="471" y="228" font-size="16" fill="#16a34a" text-anchor="middle" font-weight="bold">run</text>
+<rect x="250" y="210" width="170" height="64" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="335.0" y="237.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Container</text>
+<text x="335.0" y="259.0" font-size="16" fill="#111827" text-anchor="middle">app চলছে</text>
+
+</svg>

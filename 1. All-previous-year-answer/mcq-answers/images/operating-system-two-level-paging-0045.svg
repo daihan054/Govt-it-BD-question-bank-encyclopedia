@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="350" viewBox="0 0 820 350" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="820" height="350" fill="#ffffff"/>
+<rect x="20" y="30" width="120" height="50" rx="6" fill="#cfe2ff" stroke="#333" stroke-width="2"/>
+<text x="80" y="60.6" font-size="16" text-anchor="middle" fill="#111">p1 (10 bit)</text>
+<rect x="140" y="30" width="120" height="50" rx="6" fill="#c8f0d0" stroke="#333" stroke-width="2"/>
+<text x="200" y="60.6" font-size="16" text-anchor="middle" fill="#111">p2 (10 bit)</text>
+<rect x="260" y="30" width="140" height="50" rx="6" fill="#fff3b0" stroke="#333" stroke-width="2"/>
+<text x="330" y="60.6" font-size="16" text-anchor="middle" fill="#111">offset (12 bit)</text>
+<text x="420" y="62" font-size="18" text-anchor="start" fill="#111">= 32-bit logical address</text>
+<text x="130" y="130" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">outer page table</text>
+<text x="410" y="130" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">inner page table</text>
+<rect x="60" y="145" width="140" height="40" rx="0" fill="#ffffff" stroke="#333" stroke-width="2"/>
+<text x="130" y="171.3" font-size="18" text-anchor="middle" fill="#111">0</text>
+<rect x="340" y="145" width="140" height="40" rx="0" fill="#ffffff" stroke="#333" stroke-width="2"/>
+<text x="410" y="171.3" font-size="18" text-anchor="middle" fill="#111">0</text>
+<rect x="60" y="185" width="140" height="40" rx="0" fill="#cfe2ff" stroke="#333" stroke-width="2"/>
+<text x="130" y="211.3" font-size="18" text-anchor="middle" fill="#111">1</text>
+<rect x="340" y="185" width="140" height="40" rx="0" fill="#ffffff" stroke="#333" stroke-width="2"/>
+<text x="410" y="211.3" font-size="18" text-anchor="middle" fill="#111">1</text>
+<rect x="60" y="225" width="140" height="40" rx="0" fill="#ffffff" stroke="#333" stroke-width="2"/>
+<text x="130" y="251.3" font-size="18" text-anchor="middle" fill="#111">2</text>
+<rect x="340" y="225" width="140" height="40" rx="0" fill="#c8f0d0" stroke="#333" stroke-width="2"/>
+<text x="410" y="251.3" font-size="18" text-anchor="middle" fill="#111">2</text>
+<rect x="60" y="265" width="140" height="40" rx="0" fill="#ffffff" stroke="#333" stroke-width="2"/>
+<text x="130" y="291.3" font-size="18" text-anchor="middle" fill="#111">...</text>
+<rect x="340" y="265" width="140" height="40" rx="0" fill="#ffffff" stroke="#333" stroke-width="2"/>
+<text x="410" y="291.3" font-size="18" text-anchor="middle" fill="#111">...</text>
+<rect x="630" y="190" width="160" height="80" rx="6" fill="#fff3b0" stroke="#333" stroke-width="2"/>
+<text x="710" y="224.8" font-size="18" text-anchor="middle" fill="#111">frame</text>
+<text x="710" y="247.8" font-size="18" text-anchor="middle" fill="#111">(আসল data)</text>
+<polyline points="200,205 337,165" fill="none" stroke="#333" stroke-width="3"/>
+<polygon points="337.0,165.0 324.2,162.9 327.3,173.7" fill="#333"/>
+<polyline points="480,245 627,232" fill="none" stroke="#333" stroke-width="3"/>
+<polygon points="627.0,232.0 614.8,227.4 615.8,238.7" fill="#333"/>
+<text x="410" y="335" font-size="18" text-anchor="middle" fill="#111">p1 দিয়ে outer table, p2 দিয়ে inner table, তারপর frame</text>
+</svg>

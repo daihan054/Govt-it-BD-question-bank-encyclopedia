@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="320" viewBox="0 0 780 320" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="780" height="320" fill="#ffffff"/>
+<rect x="30" y="40" width="220" height="110" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><text x="140.0" y="79.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">পুরনো container</text>
+<text x="140.0" y="101.0" font-size="16" fill="#111827" text-anchor="middle">writable layer</text>
+<text x="140.0" y="123.0" font-size="16" fill="#111827" text-anchor="middle">মুছলে data-ও যায়</text>
+
+<rect x="530" y="40" width="220" height="110" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="640.0" y="90.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">নতুন container</text>
+<text x="640.0" y="112.0" font-size="16" fill="#111827" text-anchor="middle">একই volume লাগানো</text>
+
+<rect x="280" y="220" width="220" height="80" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="390.0" y="255.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Volume: dbdata</text>
+<text x="390.0" y="277.0" font-size="16" fill="#111827" text-anchor="middle">container-এর বাইরে</text>
+
+<line x1="140" y1="150" x2="269.1" y2="243.5" stroke="#64748b" stroke-width="2.5"/><polygon points="278,250 266.2,247.6 272.0,239.5" fill="#64748b"/>
+<line x1="502" y1="250" x2="631.0" y2="158.4" stroke="#16a34a" stroke-width="2.5"/><polygon points="640,152 633.9,162.4 628.1,154.3" fill="#16a34a"/>
+<text x="140" y="250" font-size="17" fill="#64748b" text-anchor="middle" font-weight="bold">data লেখা</text>
+<text x="655" y="250" font-size="17" fill="#16a34a" text-anchor="middle" font-weight="bold">data ফিরে পাওয়া</text>
+</svg>

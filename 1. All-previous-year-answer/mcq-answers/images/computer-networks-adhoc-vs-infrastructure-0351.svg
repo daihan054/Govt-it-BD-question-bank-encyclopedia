@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="360" viewBox="0 0 780 360" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="780" height="360" fill="#ffffff"/>
+<rect x="15" y="15" width="365" height="330" rx="12" fill="#f8fafc" stroke="#94a3b8"/>
+<rect x="400" y="15" width="365" height="330" rx="12" fill="#f0fdf4" stroke="#16a34a" stroke-width="3"/>
+<g text-anchor="middle" font-size="20" font-weight="bold"><text x="197" y="48">Infrastructure mode</text><text x="582" y="48" fill="#15803d">Ad-hoc mode</text></g>
+<g stroke="#b45309" stroke-width="3"><line x1="197" y1="180" x2="197" y2="95"/><line x1="197" y1="180" x2="85" y2="275"/><line x1="197" y1="180" x2="310" y2="275"/></g>
+<g stroke="#16a34a" stroke-width="3"><line x1="582" y1="95" x2="470" y2="275"/><line x1="582" y1="95" x2="695" y2="275"/><line x1="470" y1="275" x2="695" y2="275"/></g>
+<g stroke-width="2" text-anchor="middle" font-size="17">
+<g fill="#dbeafe" stroke="#2563eb"><rect x="142" y="70" width="110" height="46" rx="8"/><rect x="30" y="252" width="110" height="46" rx="8"/><rect x="255" y="252" width="110" height="46" rx="8"/><rect x="527" y="70" width="110" height="46" rx="8"/><rect x="415" y="252" width="110" height="46" rx="8"/><rect x="640" y="252" width="110" height="46" rx="8"/></g>
+<rect x="162" y="158" width="70" height="46" rx="8" fill="#fde68a" stroke="#b45309"/>
+<g fill="#0f172a"><text x="197" y="99">Laptop A</text><text x="85" y="281">Laptop B</text><text x="310" y="281">Laptop C</text><text x="582" y="99">Laptop A</text><text x="470" y="281">Laptop B</text><text x="695" y="281">Laptop C</text><text x="197" y="187" font-weight="bold">AP</text><text x="582" y="215" font-weight="bold">AP নেই</text><text x="197" y="330">সব data AP হয়ে যায়</text><text x="582" y="330">সরাসরি একে অন্যের সঙ্গে</text></g>
+</g>
+</svg>

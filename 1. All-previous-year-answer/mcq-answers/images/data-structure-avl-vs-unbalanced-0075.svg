@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="370" viewBox="0 0 800 370" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="800" height="370" fill="#ffffff"/>
+<path d="M200 55L110 140" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M200 55L290 140" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M110 140L60 225" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M110 140L170 225" fill="none" stroke="#475569" stroke-width="2.5"/>
+<circle cx="200" cy="55" r="26" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/><text x="200" y="62" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">20</text>
+<text x="233" y="42" font-size="18" fill="#b91c1c" text-anchor="start" font-weight="bold">(+1)</text>
+<circle cx="110" cy="140" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="110" y="147" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">10</text>
+<text x="77" y="127" font-size="18" fill="#b91c1c" text-anchor="end" font-weight="bold">(0)</text>
+<circle cx="290" cy="140" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="290" y="147" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">30</text>
+<text x="323" y="127" font-size="18" fill="#b91c1c" text-anchor="start" font-weight="bold">(0)</text>
+<circle cx="60" cy="225" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="60" y="232" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">5</text>
+<text x="27" y="212" font-size="18" fill="#b91c1c" text-anchor="end" font-weight="bold">(0)</text>
+<circle cx="170" cy="225" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="170" y="232" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">15</text>
+<text x="203" y="212" font-size="18" fill="#b91c1c" text-anchor="start" font-weight="bold">(0)</text>
+<path d="M650 55L570 140" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M570 140L490 225" fill="none" stroke="#475569" stroke-width="2.5"/>
+<circle cx="650" cy="55" r="26" fill="#fee2e2" stroke="#b91c1c" stroke-width="2.5"/><text x="650" y="62" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">30</text>
+<text x="683" y="42" font-size="18" fill="#b91c1c" text-anchor="start" font-weight="bold">(+2)</text>
+<circle cx="570" cy="140" r="26" fill="#f8fafc" stroke="#64748b" stroke-width="2.5"/><text x="570" y="147" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">20</text>
+<text x="603" y="127" font-size="18" fill="#b91c1c" text-anchor="start" font-weight="bold">(+1)</text>
+<circle cx="490" cy="225" r="26" fill="#f8fafc" stroke="#64748b" stroke-width="2.5"/><text x="490" y="232" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">10</text>
+<text x="523" y="212" font-size="18" fill="#b91c1c" text-anchor="start" font-weight="bold">(0)</text>
+<path d="M400 25L400 340" fill="none" stroke="#cbd5e1" stroke-width="2"/>
+<text x="200" y="300" font-size="18" fill="#15803d" text-anchor="middle" font-weight="bold">AVL tree: সব মান −1, 0 বা +1</text>
+<text x="600" y="300" font-size="18" fill="#b91c1c" text-anchor="middle" font-weight="bold">AVL নয়: 30-এর মান +2</text>
+<text x="400" y="358" font-size="18" fill="#1c2434" text-anchor="middle" font-weight="bold">লাল সংখ্যা = left height − right height</text>
+</svg>

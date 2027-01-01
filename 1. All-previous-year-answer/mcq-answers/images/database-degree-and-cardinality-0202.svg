@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="270" viewBox="0 0 720 270" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="720" height="270" fill="#fff"/>
+<text x="330" y="30" font-size="17" fill="#1d4ed8" text-anchor="middle" font-weight="bold">Degree = 3 (তিনটি column)</text>
+<line x1="330" y1="48" x2="120" y2="48" stroke="#1d4ed8" stroke-width="2"/>
+<path d="M0 0 L-12 -6 L-12 6 Z" fill="#1d4ed8" transform="translate(120 48) rotate(180.0)"/>
+<line x1="330" y1="48" x2="540" y2="48" stroke="#1d4ed8" stroke-width="2"/>
+<path d="M0 0 L-12 -6 L-12 6 Z" fill="#1d4ed8" transform="translate(540 48) rotate(0.0)"/>
+<rect x="120" y="65" width="120" height="34" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="180.0" y="88.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">id</text>
+<rect x="240" y="65" width="160" height="34" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="320.0" y="88.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">name</text>
+<rect x="400" y="65" width="140" height="34" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="470.0" y="88.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">dept</text>
+<rect x="120" y="99" width="120" height="34" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="180.0" y="122.0" font-size="16" fill="#0f172a" text-anchor="middle">1</text>
+<rect x="240" y="99" width="160" height="34" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="320.0" y="122.0" font-size="16" fill="#0f172a" text-anchor="middle">Rina</text>
+<rect x="400" y="99" width="140" height="34" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="470.0" y="122.0" font-size="16" fill="#0f172a" text-anchor="middle">CSE</text>
+<rect x="120" y="133" width="120" height="34" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="180.0" y="156.0" font-size="16" fill="#0f172a" text-anchor="middle">2</text>
+<rect x="240" y="133" width="160" height="34" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="320.0" y="156.0" font-size="16" fill="#0f172a" text-anchor="middle">Karim</text>
+<rect x="400" y="133" width="140" height="34" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="470.0" y="156.0" font-size="16" fill="#0f172a" text-anchor="middle">EEE</text>
+<rect x="120" y="167" width="120" height="34" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="180.0" y="190.0" font-size="16" fill="#0f172a" text-anchor="middle">3</text>
+<rect x="240" y="167" width="160" height="34" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="320.0" y="190.0" font-size="16" fill="#0f172a" text-anchor="middle">Mitu</text>
+<rect x="400" y="167" width="140" height="34" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="470.0" y="190.0" font-size="16" fill="#0f172a" text-anchor="middle">CSE</text>
+<rect x="120" y="201" width="120" height="34" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="180.0" y="224.0" font-size="16" fill="#0f172a" text-anchor="middle">4</text>
+<rect x="240" y="201" width="160" height="34" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="320.0" y="224.0" font-size="16" fill="#0f172a" text-anchor="middle">Jamal</text>
+<rect x="400" y="201" width="140" height="34" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="470.0" y="224.0" font-size="16" fill="#0f172a" text-anchor="middle">ME</text>
+<line x1="575" y1="165" x2="575" y2="99" stroke="#15803d" stroke-width="2"/>
+<path d="M0 0 L-12 -6 L-12 6 Z" fill="#15803d" transform="translate(575 99) rotate(-90.0)"/>
+<line x1="575" y1="165" x2="575" y2="235" stroke="#15803d" stroke-width="2"/>
+<path d="M0 0 L-12 -6 L-12 6 Z" fill="#15803d" transform="translate(575 235) rotate(90.0)"/>
+<text x="590" y="160" font-size="17" fill="#15803d" text-anchor="start" font-weight="bold">Cardinality</text>
+<text x="590" y="184" font-size="17" fill="#15803d" text-anchor="start" font-weight="bold">= 4 (row)</text>
+<text x="330" y="260" font-size="16" fill="#0f172a" text-anchor="middle">Student</text>
+</svg>

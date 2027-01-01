@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="330" viewBox="0 0 880 330" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="880" height="330" fill="#ffffff"/><text x="215" y="28" font-size="20" fill="#16a34a" text-anchor="middle" font-weight="bold">Soft handoff</text>
+<ellipse cx="140" cy="160" rx="125" ry="100" fill="#dbeafe" fill-opacity="0.5" stroke="#2563eb" stroke-width="2"/><ellipse cx="290" cy="160" rx="125" ry="100" fill="#ffedd5" fill-opacity="0.5" stroke="#ea580c" stroke-width="2"/>
+<rect x="45" y="85" width="70" height="42" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="80.0" y="112.0" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">BS1</text>
+<rect x="315" y="85" width="70" height="42" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="350.0" y="112.0" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">BS2</text>
+<rect x="175" y="195" width="80" height="40" rx="8" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+<text x="215.0" y="220.9" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">Phone</text>
+<line x1="115" y1="115" x2="185" y2="193" stroke="#16a34a" stroke-width="3.5"/>
+<line x1="315" y1="115" x2="245" y2="193" stroke="#16a34a" stroke-width="3.5"/>
+<text x="215" y="295" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">একসাথে 2টি link</text>
+<text x="215" y="320" font-size="16" fill="#111827" text-anchor="middle">আগে নতুন link, পরে পুরোনোটি ছাড়া</text>
+<text x="660" y="28" font-size="20" fill="#ea580c" text-anchor="middle" font-weight="bold">Hard handoff</text>
+<ellipse cx="585" cy="160" rx="125" ry="100" fill="#dbeafe" fill-opacity="0.5" stroke="#2563eb" stroke-width="2"/><ellipse cx="735" cy="160" rx="125" ry="100" fill="#ffedd5" fill-opacity="0.5" stroke="#ea580c" stroke-width="2"/>
+<rect x="490" y="85" width="70" height="42" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="525.0" y="112.0" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">BS1</text>
+<rect x="760" y="85" width="70" height="42" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="795.0" y="112.0" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">BS2</text>
+<rect x="620" y="195" width="80" height="40" rx="8" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+<text x="660.0" y="220.9" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">Phone</text>
+<line x1="560" y1="115" x2="630" y2="193" stroke="#9ca3af" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text x="595" y="163" font-size="26" fill="#dc2626" text-anchor="middle" font-weight="bold">✕</text>
+<line x1="760" y1="115" x2="690" y2="193" stroke="#16a34a" stroke-width="3.5"/>
+<text x="660" y="295" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">একসাথে শুধু 1টি link</text>
+<text x="660" y="320" font-size="16" fill="#111827" text-anchor="middle">আগে পুরোনোটি ছাড়া, পরে নতুন link</text>
+<line x1="440" y1="15" x2="440" y2="320" stroke="#d1d5db" stroke-width="1.5"/></svg>

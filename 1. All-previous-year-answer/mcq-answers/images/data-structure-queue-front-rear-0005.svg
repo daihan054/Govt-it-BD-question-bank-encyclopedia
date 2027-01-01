@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="230" viewBox="0 0 800 230" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="800" height="230" fill="#ffffff"/>
+<text x="210" y="40" font-size="20" fill="#1d4ed8" text-anchor="middle" font-weight="bold">front</text>
+<text x="590" y="40" font-size="20" fill="#15803d" text-anchor="middle" font-weight="bold">rear</text>
+<path d="M210 48L210 74" fill="none" stroke="#1d4ed8" stroke-width="2.5"/>
+<polygon points="210.0,77.0 215.3,64.3 204.7,64.3" fill="#1d4ed8"/>
+<path d="M590 48L590 74" fill="none" stroke="#15803d" stroke-width="2.5"/>
+<polygon points="590.0,77.0 595.3,64.3 584.7,64.3" fill="#15803d"/>
+<rect x="150" y="82" width="119" height="60" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="209.5" y="120.4" font-size="24" fill="#1c2434" text-anchor="middle" font-weight="bold">A</text>
+<rect x="277" y="82" width="119" height="60" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+<text x="336.5" y="120.4" font-size="24" fill="#1c2434" text-anchor="middle" font-weight="bold">B</text>
+<rect x="404" y="82" width="119" height="60" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+<text x="463.5" y="120.4" font-size="24" fill="#1c2434" text-anchor="middle" font-weight="bold">C</text>
+<rect x="531" y="82" width="119" height="60" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="590.5" y="120.4" font-size="24" fill="#1c2434" text-anchor="middle" font-weight="bold">D</text>
+<path d="M140 112L50 112" fill="none" stroke="#1d4ed8" stroke-width="2.5"/>
+<polygon points="47.0,112.0 59.7,117.3 59.7,106.7" fill="#1d4ed8"/>
+<path d="M750 112L662 112" fill="none" stroke="#15803d" stroke-width="2.5"/>
+<polygon points="659.0,112.0 671.7,117.3 671.7,106.7" fill="#15803d"/>
+<text x="95" y="172" font-size="19" fill="#1d4ed8" text-anchor="middle" font-weight="bold">dequeue</text>
+<text x="705" y="172" font-size="19" fill="#15803d" text-anchor="middle" font-weight="bold">enqueue</text>
+<text x="400" y="212" font-size="19" fill="#1c2434" text-anchor="middle">A আগে এসেছে, তাই A আগে বের হবে</text>
+</svg>

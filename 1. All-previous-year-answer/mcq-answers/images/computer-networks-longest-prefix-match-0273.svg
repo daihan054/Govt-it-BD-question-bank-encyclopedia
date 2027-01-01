@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="760" height="330" fill="#ffffff"/>
+<text x="380" y="28" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">2nd octet of 131.x.0.0</text>
+<text x="168" y="58" font-size="17" fill="#111827" text-anchor="middle">16</text>
+<text x="276" y="58" font-size="17" fill="#111827" text-anchor="middle">19</text>
+<text x="384" y="58" font-size="17" fill="#111827" text-anchor="middle">22</text>
+<text x="420" y="58" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">23</text>
+<text x="600" y="58" font-size="17" fill="#111827" text-anchor="middle">28</text>
+<text x="708" y="58" font-size="17" fill="#111827" text-anchor="middle">31</text>
+<text x="75" y="102" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">131.16.0.0/12</text>
+<rect x="150" y="78" width="576" height="36" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="75" y="152" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">131.28.0.0/14</text>
+<rect x="582" y="128" width="144" height="36" rx="6" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="75" y="202" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">131.19.0.0/16</text>
+<rect x="258" y="178" width="36" height="36" rx="6" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="75" y="252" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">131.22.0.0/15</text>
+<rect x="366" y="228" width="72" height="36" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="492" y="102" font-size="16" fill="#111827" text-anchor="middle">interface 3</text>
+<text x="654" y="152" font-size="16" fill="#111827" text-anchor="middle">interface 5</text>
+<text x="334" y="202" font-size="16" fill="#111827" text-anchor="middle">interface 2</text>
+<text x="510" y="252" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">interface 1</text>
+<rect x="402" y="70" width="36" height="202" fill="none" stroke="#dc2626" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="420" y="305" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">23 (131.23.151.76)</text>
+</svg>

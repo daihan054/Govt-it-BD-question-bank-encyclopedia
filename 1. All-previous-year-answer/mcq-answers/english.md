@@ -37,20 +37,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   This is a written fill-in-the-blanks item from an English section, so there is no single option letter. The answers are: **(a) on, (b) to, (c) than, (d) as if, (e) were.**
+   **সঠিক উত্তর: (a) on, (b) to, (c) than, (d) as if, (e) were।** এটি লিখিত fill in the blanks প্রশ্ন, তাই একটি মাত্র option নেই; পাঁচটি blank-এর পাঁচটি আলাদা উত্তর।
 
-   Each blank tests a fixed phrase or a fixed grammar pattern:
+   **আগে বেসিকটা বুঝি**
 
-   - **(a) You cannot count *on* him to get the job done.** "Count on someone" means to depend on or trust someone. The preposition is always *on*.
-   - **(b) We must adapt ourselves *to* all circumstances.** The verb "adapt" takes *to*: adapt to a situation, adapt oneself to change.
-   - **(c) No sooner had I seen the bird *than* it flew away.** "No sooner ... than" is a fixed pair meaning "immediately after". Never use "when" or "then" after "no sooner". Note the inverted word order: *had I seen*.
-   - **(d) He speaks *as if* he were a scientist.** "As if" (or "as though") introduces an imagined or untrue situation. He is not really a scientist, so the unreal form *were* follows.
-   - **(e) If I *were* you, I wouldn't risk it.** This is the *subjunctive* for an impossible or imaginary situation. Formal English uses *were* for every subject, including *I*.
+   ইংরেজিতে কিছু শব্দ সব সময় নির্দিষ্ট সঙ্গী নিয়ে চলে। এই প্রশ্নে তিন ধরনের জিনিস যাচাই করা হয়েছে:
 
-   **Remember for the exam**
-   - Paired phrases: *hardly / scarcely ... when*, *no sooner ... than*, *not only ... but also*, *either ... or*, *neither ... nor*.
-   - Unreal present: *If I were*, *I wish I were*, *as if he were*, *It is high time we went*.
-   - Common preposition pairs: *depend on*, *rely on*, *adapt to*, *adjust to*, *object to*, *prefer A to B*.
+   - **Verb + preposition:** preposition হলো on, to, in, at-এর মতো ছোট শব্দ, যা পরের noun-এর সঙ্গে সম্পর্ক দেখায়। কোন verb-এর পরে কোনটি বসবে, তা প্রায়ই নির্দিষ্ট।
+   - **জোড়া শব্দ:** একটি এলে অন্যটি আসবেই। যেমন *No sooner* এলে পরে *than*।
+   - **অবাস্তব কল্পনা:** যা সত্যি নয়, শুধু ভাবা হচ্ছে, সেখানে be verb-এর রূপ হয় *were*, subject যা-ই হোক। এর নাম **subjunctive**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - (a) *You cannot count **on** him to get the job done.* (কাজটা শেষ করার ব্যাপারে তার উপর ভরসা করা যায় না।) *count* একা মানে গোনা, কিন্তু *count on* মানে ভরসা করা।
+   - (b) *We must adapt ourselves **to** all circumstances.* (সব পরিস্থিতির সঙ্গে নিজেদের মানিয়ে নিতে হবে।) *adapt* মানে মানিয়ে নেওয়া, এর সঙ্গী *to*।
+   - (c) *No sooner had I seen the bird **than** it flew away.* (পাখিটা দেখতে না দেখতেই সেটা উড়ে গেল।) *No sooner*-এর সঙ্গী *than*।
+   - (d) *He speaks **as if** he were a scientist.* (সে এমনভাবে কথা বলে যেন সে বিজ্ঞানী।) আসলে সে বিজ্ঞানী নয়। এই "যেন" বোঝাতে *as if* বা *as though* বসে।
+   - (e) *If I **were** you, I wouldn't risk it.* (আমি তুমি হলে ঝুঁকিটা নিতাম না।) আমি কখনো তুমি হতে পারি না, কল্পনাটা অবাস্তব। তাই *was* নয়, *were*।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   এখানে বেছে নেওয়ার option নেই, কিন্তু blank-গুলোতে সাধারণত এই ভুলগুলো হয়:
+
+   - (a) *count him* বা *count at him*: *on* ছাড়া "ভরসা করা" অর্থ আসে না।
+   - (b) *adapt with*: বাংলার "সঙ্গে" শুনে *with* বসানো হয়, কিন্তু সঙ্গী *to*।
+   - (c) *then* বা *when*: *then* মানে "তারপর"; *when* বসে *hardly*-র সঙ্গে, *no sooner*-এর সঙ্গে নয়।
+   - (d) শুধু *as* বা *like*: পরে পুরো অবাস্তব বাক্য থাকলে formal ইংরেজিতে *as if* চাই।
+   - (e) *was*: কথ্য ইংরেজিতে শোনা যায়, পরীক্ষায় *were* লিখতে হবে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - জোড়া শব্দ: *no sooner ... than*, *hardly / scarcely ... when*, *not only ... but also*, *either ... or*, *neither ... nor*।
+   - *No sooner* দিয়ে শুরু হলে *had* আগে, subject পরে: *had I seen*।
+   - অবাস্তব কল্পনায় *were*: *If I were*, *I wish I were*, *as if he were*।
+   - *It is high time we went.* (*high time*-এর পরে past form)
+   - Preposition: *depend on, rely on, adapt to, adjust to, object to, prefer A to B*।
 
    </blockquote>
    </details>
@@ -67,21 +88,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) The man who stole my bag was tall.** A relative clause (a clause starting with *who, which, that*) must stand **right after the noun it describes**. Here *who stole my bag* describes *the man*, so it must follow *the man* directly.
+   **সঠিক উত্তর: (c) The man who stole my bag was tall।** *who stole my bag* অংশটি লোকটির পরিচয় দেয়, তাই এটি *The man*-এর ঠিক পাশেই বসতে হবে।
 
-   A **relative clause** gives extra information about a noun. If we put it far from that noun, the reader may join it to the wrong word, or the sentence just sounds broken. This mistake is called a **misplaced modifier**. In (c) the clause sits right after *the man*, and the main verb *was tall* follows, so the meaning is clear: the thief was tall.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   বাক্যটির অর্থ: "যে লোকটি আমার ব্যাগ চুরি করেছিল, সে লম্বা ছিল।" এখানে দুটি খবর আছে:
 
-   - **(a) The man was tall who stole my bag** — the clause is cut off from *the man* by *was tall*.
-   - **(b) The man stole my bag who was tall** — now *who was tall* seems to describe *my bag*.
-   - **(d) The man was tall who is stealing my bag** — misplaced clause, and the tenses *was* / *is stealing* do not match.
+   - মূল খবর: *The man was tall* (লোকটি লম্বা ছিল)
+   - লোকটির পরিচয়: *who stole my bag* (যে আমার ব্যাগ চুরি করেছিল)
 
-   **Remember for the exam**
+   Clause মানে এমন শব্দগুচ্ছ, যার নিজের subject ও verb আছে। *who, which, that* দিয়ে শুরু হয়ে যে clause কোনো noun-এর পরিচয় দেয়, তার নাম **relative clause**।
 
-   - *who* → people; *which* → things/animals; *that* → both (in defining clauses); *whose* → possession; *whom* → object (people).
-   - Keep the modifier next to its noun: *I saw a dog **that was barking** in the park*, not *I saw a dog in the park that was barking* when "park" could be misread.
-   - *Only*, *almost*, *nearly* also go right before the word they modify: *He **only** ate rice* vs. ***Only** he ate rice.*
+   নিয়ম একটাই: relative clause যার পরিচয় দেয়, **তার ঠিক পরেই** বসে। দূরে বসলে পাঠক ভুল শব্দের সঙ্গে জুড়ে ফেলে। এই ভুলের নাম **misplaced modifier**।
+
+   ![The man-এর ঠিক পরে who stole my bag, তারপর was tall](images/english-relative-clause-place-0002.svg)
+   *হলুদ অংশটি দেখুন: পরিচয়টা The man-এর গায়ে লেগে আছে।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: কার পরিচয় দেওয়া হচ্ছে? *The man*-এর।
+   - ধাপ ২: তার ঠিক পরে পরিচয় বসাই: *The man who stole my bag*।
+   - ধাপ ৩: এবার মূল খবরের বাকিটা: *was tall*।
+   - ফল: *The man who stole my bag was tall.*
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *The man was tall who stole my bag*: *who* অংশটি *The man* থেকে দূরে সরে গেছে, মাঝখানে *was tall* ঢুকেছে।
+   - (b) *The man stole my bag who was tall*: *who was tall* বসেছে *my bag*-এর পাশে। মনে হয় ব্যাগটাই লম্বা!
+   - (d) *The man was tall who is stealing my bag*: clause-এর জায়গা ভুল, আবার *was* (past) আর *is stealing* (present) মেলে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - *who* মানুষের জন্য, *which* বস্তু বা প্রাণীর জন্য, *that* দুটোর জন্যই।
+   - *whose* মানে "যার" (মালিকানা), *whom* মানে "যাকে" (object)।
+   - পরিচয় দেওয়া অংশ সব সময় তার noun-এর পাশে রাখুন: *I saw a dog that was barking in the park.*
+   - *only, almost, nearly* যে শব্দকে বোঝায়, তার ঠিক আগে বসে: *Only he ate rice* (শুধু সে-ই খেয়েছে), *He ate only rice* (শুধু ভাতই খেয়েছে)।
 
    </blockquote>
    </details>
@@ -98,34 +139,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) standing** — according to the traditional rule, the phrase should be "remember **your standing** by me". When an *-ing* word works as a noun (a *gerund*), the noun or pronoun before it should be in the possessive form.
+   **সঠিক উত্তর: (d) standing।** Formal grammar অনুযায়ী এখানে *you standing* নয়, *your standing* হওয়ার কথা, তাই *standing* অংশেই ভুল ধরা হয়েছে।
 
-   **Why this is right**
+   **আগে বেসিকটা বুঝি**
 
-   A *gerund* is an *-ing* form of a verb used as a noun, like "swimming" in "Swimming is fun". Traditional grammar and most formal style guides say: put a possessive (my, your, his, her, our, their, John's) before a gerund. So:
+   বাক্যটির অর্থ: "তুমি যে আমার পাশে দাঁড়িয়েছিলে আর আমাকে সাহস দিয়েছিলে, তা আমি সব সময় মনে রাখব।"
 
-   - "I remember **your** standing by me and **your** offering me encouragement."
-   - "I don't mind **his** coming late."
+   Verb-এর সঙ্গে *-ing* যোগ করলে কখনো কখনো সেটি একটি কাজের **নাম** হয়ে যায়। যেমন *Swimming is fun* (সাঁতার কাটা মজার)। এই *-ing* শব্দের নাম **gerund**। এটি দেখতে verb, কিন্তু কাজ করে noun-এর মতো।
 
-   Exam answer keys based on this rule treat "you standing" as the error and mark the underlined part "standing".
+   Noun-এর আগে আমরা "তোমার, তার, আমার" বসাই: *your kindness*, *his book*। এগুলোর নাম **possessive** form। Gerund-ও noun-এর মতো, তাই পুরোনো নিয়মে তার আগেও possessive বসে: *your standing* (তোমার দাঁড়ানো)।
 
-   A short note on the ambiguity: in everyday modern English, "I remember you standing by me" is also widely used. Then "you" is the object and "standing" is a *participle* describing "you". Grammar sources say informal English often drops the possessive, but formal writing still prefers it. For an exam, follow the formal rule.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong**
+   - ধাপ ১: কী মনে রাখব? "তোমার পাশে দাঁড়ানো" কাজটা। অর্থাৎ *standing* এখানে gerund।
+   - ধাপ ২: Gerund-এর আগে কী আছে? *you*। কিন্তু দরকার *your*।
+   - ধাপ ৩: শুদ্ধ রূপ: *I will always remember **your** standing by me and offering me encouragement.*
 
-   - (a) I will: the future tense with "always" is correct here.
-   - (b) always: a frequency adverb correctly placed between the helping verb and the main verb.
-   - (c) remember: "remember + gerund" (remember doing) is correct for a past memory.
+   *you* শব্দটি নিজে কোনো option-এ নেই। ভুলটা *you standing* জোড়ায়, তাই কাছের option *standing*-ই উত্তর।
 
-   **Remember for the exam**
+   একটা কথা জেনে রাখুন: সাধারণ ইংরেজিতে *remember you standing by me* অনেকেই বলেন, আর সেটি গ্রহণযোগ্য। তখন অর্থ দাঁড়ায় "দাঁড়িয়ে থাকা তোমাকে মনে রাখব"। পরীক্ষায় formal নিয়মটাই ধরা হয়েছে।
 
-   | Pattern | Example |
-   |---|---|
-   | Possessive + gerund | I appreciate your helping me. |
-   | Noun possessive + gerund | We were surprised at Rahim's leaving. |
-   | remember + -ing | remember a past action (I remember meeting her) |
-   | remember + to-infinitive | remember a duty first (Remember to lock the door) |
-   | Verbs followed by gerund | avoid, enjoy, mind, finish, deny, consider, practise |
+   **বাকি অপশনগুলো কেন ভুল**
+
+   এই তিনটি অংশে কোনো ভুল নেই, তাই এগুলো উত্তর নয়:
+
+   - (a) *I will*: ভবিষ্যতের কথা, ঠিক আছে।
+   - (b) *always*: helping verb *will* আর মূল verb *remember*-এর মাঝখানে বসেছে, এটাই সঠিক জায়গা।
+   - (c) *remember*: আগে ঘটা কাজ মনে রাখতে *remember + V-ing* হয়, তাই ঠিক।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Possessive + gerund: *I appreciate your helping me*, *I don't mind his coming late*।
+   - Noun হলে *'s*: *We were surprised at Rahim's leaving.*
+   - *remember + V-ing* = আগে করা কাজ মনে থাকা; *remember + to + V1* = কাজটা করতে ভুলে না যাওয়া (*Remember to lock the door*)।
+   - যেসব verb-এর পরে gerund বসে: *avoid, enjoy, mind, finish, deny, consider, practise*।
 
    </blockquote>
    </details>
@@ -142,41 +189,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) Open page 50.** A page is not opened by itself; we open a **book** at a page. The natural English is *"Open your book at page 50"* or *"Turn to page 50."*
+   **সঠিক উত্তর: (গ) Open page 50।** আমরা **বই** খুলি, পৃষ্ঠা খুলি না; তাই স্বাভাবিক ইংরেজি হলো *Open your book at page 50*।
 
-   **Why it is the incorrect sentence**
+   **আগে বেসিকটা বুঝি**
 
-   The verb *open* needs a thing that can be opened: a door, a box, a book, a file. A page is only one sheet inside the book, so you do not "open a page". You open the **book**, and the page number tells *where* you open it. That place is shown with a preposition:
+   প্রশ্নে **ভুল** বাক্যটি চাওয়া হয়েছে। অর্থাৎ তিনটি বাক্য শুদ্ধ, একটি অশুদ্ধ বা অস্বাভাবিক।
 
-   - *Open your book **at** page 50.* (common in British English)
-   - *Open your book **to** page 50.* (common in American English)
-   - *Turn **to** page 50.* (used when the books are already open)
+   *open* মানে খোলা। যা খোলা যায়, তার নামই *open*-এর পরে বসে: *open the door, open the box, open the book*। পৃষ্ঠা বইয়ের ভেতরের একটি পাতা মাত্র। পৃষ্ঠার নম্বর শুধু বলে বইটি **কোথায়** খুলতে হবে। এই "কোথায়" বোঝাতে একটি preposition (*at, to*-র মতো ছোট শব্দ) লাগে।
 
-   A teacher may say "Page 50, please" in a busy classroom, but that is a short spoken form. As a full written sentence, *Open page 50* is incomplete and unnatural. The other three options are normal, correct English, so (গ) is the one the examiner wants.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are correct sentences**
+   - ধাপ ১: *Open page 50*-এ *your book* কথাটা নেই, *at* বা *to*-ও নেই।
+   - ধাপ ২: ঠিক করে লিখলে হয় *Open your book **at** page 50* (British ইংরেজিতে বেশি) বা *Open your book **to** page 50* (American ইংরেজিতে বেশি)।
+   - ধাপ ৩: সবচেয়ে সহজ আরেকটি রূপ: *Turn **to** page 50.*
 
-   - **(ক) I feel unwell.** *Feel* here is a **linking verb** (a verb that joins the subject to a word describing it, like *be, seem, look, become*). A linking verb is followed by an **adjective**, not an adverb: *feel unwell, feel ill, feel tired, feel happy*. *Unwell* is an adjective meaning "ill" (অসুস্থ). Correct.
-   - **(খ) I have a headache.** English uses *have* for most illnesses and pains: *have a headache / a toothache / a cold / a fever / a stomach ache*. Notice the article *a*. Correct.
-   - **(ঘ) I wish I could fly.** After *wish*, we use a **past form** to talk about an unreal wish in the present. Flying is impossible for a person, so the past modal *could* is used. Correct.
+   ক্লাসে কথার মধ্যে কেউ *Open page 50* বলে ফেলতে পারেন, কিন্তু বাকি তিনটি বাক্য পুরোপুরি শুদ্ধ। তাই প্রশ্নকর্তা এটিকেই ভুল ধরেছেন।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Wrong / unnatural | Correct |
+   এগুলো শুদ্ধ বাক্য, তাই "incorrect sentence" হিসেবে উত্তর হবে না:
+
+   - (ক) *I feel unwell* (আমার শরীর খারাপ লাগছে): *feel*-এর পরে অবস্থা বোঝানো adjective বসে, *unwell* সেটাই।
+   - (খ) *I have a headache* (আমার মাথা ব্যথা): অসুখ বা ব্যথায় ইংরেজিতে *have* বসে, আর *headache*-এর আগে *a*।
+   - (ঘ) *I wish I could fly* (ইশ, যদি উড়তে পারতাম): *wish* দিয়ে অসম্ভব ইচ্ছা বললে পরে past form হয়, তাই *can* নয়, *could*।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | ভুল | শুদ্ধ |
    |---|---|
-   | Open page 50. | Open your book at (to) page 50. / Turn to page 50. |
-   | I am headache. / My head is paining. | I have a headache. / My head hurts (aches). |
-   | I feel badly (about my health). | I feel bad / I feel unwell. |
+   | Open page 50. | Open your book at page 50. / Turn to page 50. |
+   | My head is paining. | I have a headache. / My head aches. |
    | I wish I can fly. | I wish I could fly. |
    | I wish I was there yesterday. | I wish I had been there yesterday. |
 
-   - *wish* + past simple = unreal **present**: *I wish I knew the answer* (I do not know it now).
-   - *wish* + past perfect = regret about the **past**: *I wish I had known* (I did not know then).
-   - *wish* + *would* = complaint or desire about another person's action: *I wish you would stop talking.*
-   - *wish* + *were* for all persons in formal English: *I wish I were rich.*
-   - Linking verbs + adjective: *look tired, seem happy, sound strange, taste sweet, smell bad, become famous.*
-   - Health with *have*: *have a cough, have a sore throat, have flu (have the flu), have a backache.*
-   - Common classroom English: *Turn to page 10*, *Open your books*, *Close your books*, *Look at the board*.
+   - *wish + past simple* = এখনকার অবাস্তব ইচ্ছা; *wish + past perfect* = অতীত নিয়ে আফসোস; *wish + would* = অন্যের আচরণে বিরক্তি (*I wish you would stop talking*)।
+   - *feel, look, seem, sound, taste, smell, become* হলো linking verb। এদের পরে adjective বসে: *look tired, taste sweet*।
+   - অসুখে *have*: *have a cold, have a fever, have a toothache*।
 
    </blockquote>
    </details>
@@ -193,39 +241,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) The wind is howling.** The Bengali sentence describes wind blowing hard with a loud, long, whistling-roaring sound. In English, the verb **howl** is used exactly for this: wind *howls* when it blows hard and makes a long, loud noise.
+   **সঠিক উত্তর: (ঘ) The wind is howling।** *howl* একটাই শব্দ, কিন্তু এতে "জোরে বাতাস বওয়া" আর "শোঁ শোঁ শব্দ" দুটোই আছে।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   The Bengali sentence has two ideas: the wind is **blowing** (বাতাস বইছে) and it is making a special **sound** (শোঁ শোঁ). The word *শোঁ শোঁ* is an **onomatopoeic** word (ধ্বন্যাত্মক শব্দ), that is, a word that copies a real sound. A good translation must keep both ideas.
+   বাংলা বাক্যটিতে দুটি খবর আছে:
 
-   *Howl* first means the long, loud cry of a wolf or a dog. Dictionaries such as Oxford Learner's give a second meaning: (of the wind) to blow hard and make a long loud noise. Example: *The wind was howling around the house.* So "The wind is howling" carries both ideas of the question: the wind is moving strongly **and** it is making that loud sound. A one-word verb does the whole job, which is why it is the best translation.
+   - **বাতাস বইছে** (কাজ)
+   - **শোঁ শোঁ করে** (কেমন শব্দ হচ্ছে)
 
-   Note that *howl* is used for wind, not for rain. We say *the wind howled*, but *the rain pattered* or *the rain lashed against the window*.
+   "শোঁ শোঁ" হলো ধ্বন্যাত্মক শব্দ, মানে আসল আওয়াজের নকল করে তৈরি শব্দ। ইংরেজিতে একে বলে **onomatopoeia**। ভালো অনুবাদে দুটি খবরই থাকতে হবে।
 
-   **Why the other options are wrong**
+   *howl* শব্দটির চেনা অর্থ নেকড়ে বা কুকুরের লম্বা, জোরালো ডাক। বাতাস যখন খুব জোরে বয়ে তেমন লম্বা আওয়াজ করে, তখনও বলা হয় *the wind howls*। Oxford dictionary-র উদাহরণ: *The wind was howling around the house.*
 
-   - **(ক) The wind is blowing.** Correct English, but it loses the sound. It only says the air is moving (বাতাস বইছে) and drops *শোঁ শোঁ*.
-   - **(খ) The wind is making sound.** Grammatically weak (it should be "making **a** sound") and too general. It does not say what kind of sound, and it loses the idea of blowing.
-   - **(গ) It is windy.** Only describes the weather (আজ বাতাস আছে). There is no sound and no action.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam: sound words (verbs) in English**
+   - ধাপ ১: বাতাসের জোরালো, লম্বা শব্দ বোঝায় কোন verb? *howl*।
+   - ধাপ ২: কাজটা এখন চলছে, তাই *is + V-ing*: *is howling*।
+   - ধাপ ৩: *The wind is howling.* শব্দও আছে, বাতাস বওয়াও আছে।
 
-   | Verb | Sound of | Example |
-   |---|---|---|
-   | howl | strong wind; wolf, dog | The wind howled all night. |
-   | whistle | wind through a gap (high, thin) | The wind whistled through the window. |
-   | moan / sigh | wind (low, sad) | The wind moaned in the trees. |
-   | roar | storm, sea, lion, engine (very loud, deep) | The sea roared. |
-   | rustle | dry leaves, paper (soft) | Leaves rustled in the breeze. |
-   | patter | light rain, small feet | Rain pattered on the roof. |
-   | murmur | stream, low voices | The brook murmured. |
-   | rumble | thunder, heavy traffic | Thunder rumbled far away. |
-   | crackle | fire | The fire crackled. |
-   | clatter | dishes, hooves | Plates clattered in the kitchen. |
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - Animal sounds often asked: dogs *bark*, wolves *howl*, lions *roar*, cats *mew*, horses *neigh*, cows *low / moo*, sheep *bleat*, snakes *hiss*, bees *hum / buzz*, owls *hoot*, ducks *quack*, frogs *croak*.
-   - Translation tip: when a Bengali sentence has a sound word (ঝমঝম, টাপুর টুপুর, শোঁ শোঁ, কলকল), look for an English verb that holds the sound inside it: *The rain is pouring down*, *The rain is pattering*, *The river is gurgling*.
+   - (ক) *The wind is blowing*: শুধু "বাতাস বইছে"। শোঁ শোঁ শব্দটা বাদ পড়েছে।
+   - (খ) *The wind is making sound*: কেমন শব্দ, তা বলা নেই। *a sound* না লেখায় ব্যাকরণেও দুর্বল।
+   - (গ) *It is windy*: শুধু আবহাওয়ার কথা, "আজ বেশ বাতাস"।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - বাতাস *howl* করে, শুকনো পাতা বা কাগজ *rustle* করে (মর্মর শব্দ), হালকা বৃষ্টি *patter* করে (টুপটাপ)।
+   - প্রাণীর ডাক:
+
+   | প্রাণী | ডাক | প্রাণী | ডাক |
+   |---|---|---|---|
+   | dog | bark | sheep | bleat |
+   | wolf | howl | snake | hiss |
+   | lion | roar | bee | buzz |
+   | cat | mew | owl | hoot |
+   | horse | neigh | duck | quack |
+   | cow | low / moo | frog | croak |
+
+   - বাংলায় ঝমঝম, টাপুর টুপুর, শোঁ শোঁ থাকলে এমন ইংরেজি verb খুঁজুন, যার ভেতরেই শব্দটা আছে।
 
    </blockquote>
    </details>
@@ -242,45 +297,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) By moving you will die.** *Move and die* means "if you move, you will die". A **simple sentence** has only one finite verb (one clause), so the conditional idea must be put into a phrase: **By + verb-ing**.
+   **সঠিক উত্তর: (খ) By moving you will die।** এতে মূল verb একটাই (*will die*), তাই এটি simple sentence, আর অর্থও একই আছে।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   First, three terms:
+   *Move and die* শুনতে আদেশের মতো, কিন্তু আসলে শর্ত: "নড়লেই মরবে।"
 
-   - A **finite verb** is a verb that shows tense and has a subject: *will die, moves, went*. Forms like *moving* (gerund) or *to move* (infinitive) are **non-finite**.
-   - A **simple sentence** has one clause, so only one finite verb.
-   - A **compound sentence** has two independent clauses joined by *and, or, but, so*. A **complex sentence** has one main clause plus a dependent clause (with *if, when, because, unless*...).
+   বাক্যের ধরন ঠিক হয় ভেতরে কয়টি clause আছে তা দিয়ে। Clause মানে নিজের subject ও verb-ওয়ালা অংশ। যে verb-এ সময় (tense) বোঝা যায়, তার নাম **finite verb**, যেমন *moves, went, will die*। *moving* বা *to move*-এ সময় বোঝা যায় না, তাই এগুলো finite verb নয়।
 
-   *Move and die* is a short form of *Move, and you will die*. It looks like an order, but it really hides a **condition**: the first part is the "if" part and the second part is the result. Grammar books turn it into the three sentence types like this:
-
-   | Type | Sentence | Clauses |
+   | ধরন | চেনার উপায় | এই প্রশ্নের বাক্য |
    |---|---|---|
-   | Compound (given) | Move and (you will) die. | two clauses joined by *and* |
-   | Complex | If you move, you will die. | one main + one *if*-clause |
-   | Simple | By moving you will die. | one clause; *by moving* is a phrase |
+   | Simple | একটাই clause | By moving you will die. |
+   | Complex | *if, when, because, that*-ওয়ালা clause + মূল clause | If you move, you will die. |
+   | Compound | দুটি স্বাধীন clause, মাঝে *and, or, but* | Move and die. |
 
-   In *By moving you will die* there is only one finite verb (*will die*). *Moving* is a gerund after the preposition *by*, not a finite verb, so the sentence is simple. The meaning stays the same: the action of moving will cause your death.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong**
+   - ধাপ ১: মূল অর্থ: নড়া হলো কারণ, মরা হলো ফল।
+   - ধাপ ২: Simple করতে হলে *Move*-কে আর finite verb রাখা যাবে না। তাই একে *moving* বানাই।
+   - ধাপ ৩: "নড়ার মাধ্যমে" বোঝাতে আগে *By* বসাই: *By moving*।
+   - ধাপ ৪: *By moving you will die.* Finite verb শুধু *will die*। কাজ শেষ।
 
-   - **(ক) If you move, you will die.** Correct meaning, but it has two clauses (*if you move* + *you will die*), so it is **complex**, not simple.
-   - **(গ) Without moving you will die.** This means "if you do not move, you will die". It is the opposite meaning. It is the simple form of *Move or you will die*.
-   - **(ঘ) If you do not move, you will die.** Also the opposite meaning, and it is complex.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
+   - (ক) *If you move, you will die*: অর্থ ঠিক, কিন্তু *If* থাকায় এটি complex।
+   - (গ) *Without moving you will die*: Simple বটে, কিন্তু অর্থ উল্টো, "না নড়লে মরবে"। এটি *Move or die*-এর রূপ।
+   - (ঘ) *If you do not move, you will die*: অর্থও উল্টো, আবার complex।
 
-   | Given (compound) | Simple | Complex |
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Compound | Simple | Complex |
    |---|---|---|
-   | Work hard and you will succeed. | By working hard you will succeed. | If you work hard, you will succeed. |
-   | Work hard or you will fail. | Without working hard you will fail. | Unless you work hard, you will fail. / If you do not work hard, you will fail. |
-   | Speak the truth and you will be trusted. | By speaking the truth you will be trusted. | If you speak the truth, you will be trusted. |
-   | Hurry up or you will miss the train. | Without hurrying up you will miss the train. | Unless you hurry up, you will miss the train. |
+   | Work hard **and** you will succeed. | **By** working hard you will succeed. | **If** you work hard, you will succeed. |
+   | Work hard **or** you will fail. | **Without** working hard you will fail. | **Unless** you work hard, you will fail. |
 
-   - Imperative + **and** → Simple with **By + V-ing**.
-   - Imperative + **or / otherwise** → Simple with **Without + V-ing** (or *In case of not ...*).
-   - Complex form: *and* → **If**; *or* → **Unless** / **If ... not**. Never use *not* after *unless* (*Unless you do not work* is wrong).
-   - Other simple-sentence tools: participle (*Seeing the police, the thief ran away*), infinitive (*He works hard to pass*), *in spite of + noun* (for *though*), *because of + noun* (for *because*), *too ... to* (for *so ... that ... not*).
+   - *and* থাকলে **By + V-ing**, *or* থাকলে **Without + V-ing**।
+   - *unless* মানেই "যদি না", তাই পরে আর *not* বসে না।
+   - Simple করার অন্য উপায়: *in spite of* (*though*-এর বদলে), *because of* (*because*-এর বদলে), *too ... to* (*so ... that ... not*-এর বদলে)।
 
    </blockquote>
    </details>
@@ -297,28 +350,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) down.** The intended sentence is *"The proposal was too good to **turn down**,"* meaning the offer was so good that no one could refuse it. The word *turn* appears to have dropped out of the printed question.
+   **সঠিক উত্তর: (খ) down।** পুরো কথাটি হলো *too good to turn down*, মানে এত ভালো যে ফিরিয়ে দেওয়া যায় না।
 
-   *Turn down* is a phrasal verb (a verb + a small word that together make a new meaning). It means **to refuse or reject** an offer, request or person: *She turned down the job offer.* The structure *too + adjective + to + verb* means "so ... that one cannot": *too good to turn down* = so good that one cannot refuse it. A dictionary idiom with the same meaning is *too good to refuse*.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong (with *turn*):
+   প্রশ্নে *to*-এর পরে একটি verb থাকার কথা, কিন্তু ছাপায় সেটি নেই। Option দেখে বোঝা যায়, বাদ পড়া শব্দটি *turn*।
 
-   - **(ক) away** — *turn away* = send a person away / refuse entry: *They turned away late guests.* Not used for a proposal.
-   - **(গ) in** — *turn in* = submit (*turn in homework*) or go to bed.
-   - **(ঘ) off** — *turn off* = switch off, or make someone lose interest.
+   *turn* মানে ঘোরা। কিন্তু পাশে *down, up, off*-এর মতো ছোট শব্দ বসলে সম্পূর্ণ নতুন অর্থ হয়। Verb + ছোট শব্দের এই জোড়াকে **phrasal verb** বলে। *turn down* মানে প্রস্তাব বা অনুরোধ **ফিরিয়ে দেওয়া**।
 
-   **Remember for the exam** — phrasal verbs with *turn*:
+   আরেকটি জিনিস: *too + adjective + to + verb* মানে "এত ... যে করা যায় না"। *too heavy to lift* মানে এত ভারী যে তোলা যায় না।
 
-   | Phrasal verb | Meaning |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: *proposal* মানে প্রস্তাব। প্রস্তাব মানুষ গ্রহণ করে বা ফিরিয়ে দেয়।
+   - ধাপ ২: *too good to ...* বলছে কোনো একটা কাজ করা যায় না। ভালো প্রস্তাব কী করা যায় না? ফিরিয়ে দেওয়া।
+   - ধাপ ৩: ফিরিয়ে দেওয়া = *turn down*। তাই *The proposal was too good to turn down.*
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) *away*: *turn away* মানে কাউকে ঢুকতে না দিয়ে ফেরত পাঠানো, যেমন *They turned away late guests*। এটি সাধারণত মানুষের জন্য।
+   - (গ) *in*: *turn in* মানে জমা দেওয়া (*turn in homework*) বা ঘুমাতে যাওয়া।
+   - (ঘ) *off*: *turn off* মানে বন্ধ করা, যেমন আলো বা ফ্যান; আবার কারও আগ্রহ নষ্ট করা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Phrasal verb | অর্থ |
    |---|---|
-   | turn down | refuse; lower the volume |
-   | turn up | appear / arrive; raise the volume |
-   | turn out | prove to be; produce; come to an event |
-   | turn over | hand over; flip |
-   | turn into | change into |
-   | turn to | go to someone for help |
+   | turn down | প্রত্যাখ্যান করা; volume কমানো |
+   | turn up | হাজির হওয়া; volume বাড়ানো |
+   | turn out | শেষে প্রমাণিত হওয়া |
+   | turn over | উল্টানো; দায়িত্ব হস্তান্তর করা |
+   | turn into | রূপান্তরিত হওয়া |
+   | turn to | সাহায্যের জন্য কারও কাছে যাওয়া |
 
-   Synonyms of *turn down*: reject, refuse, decline, spurn.
+   - *turn down*-এর synonym: *reject, refuse, decline*।
 
    </blockquote>
    </details>
@@ -335,26 +400,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) She prefers dancing to singing.** With *prefer*, the thing liked less is introduced by **to**, not *than*, and when two actions are compared both take the **-ing** form.
+   **সঠিক উত্তর: (ক) She prefers dancing to singing।** *prefer*-এর পরে তুলনা করতে *than* নয়, *to* বসে।
 
-   The patterns of *prefer* are:
+   **আগে বেসিকটা বুঝি**
 
-   - prefer + noun + **to** + noun: *I prefer tea to coffee.*
-   - prefer + V-ing + **to** + V-ing: *She prefers dancing to singing.*
-   - prefer + **to**-infinitive + **rather than** + base verb: *She prefers to dance rather than sing.*
+   *prefer* মানে একটার চেয়ে আরেকটা বেশি পছন্দ করা। বাক্যটির অর্থ: "সে গান গাওয়ার চেয়ে নাচতে বেশি পছন্দ করে।"
 
-   Sentence (ক) follows the second pattern exactly: the subject is third person singular (*she*), so the verb is *prefers*, and both actions are gerunds joined by *to*.
+   বাংলায় "চেয়ে" শুনলেই ইংরেজিতে *than* মনে আসে। কিন্তু *prefer* আলাদা: এর "চেয়ে" হলো **to**। সূত্রটি এমন:
 
-   Why the other options are wrong:
+   **prefer + বেশি পছন্দেরটা + to + কম পছন্দেরটা**
 
-   - **(খ) and (গ) She prefers dancing than singing.** — *prefer* never takes plain *than*. (These two options are printed the same.)
-   - **(ঘ) She prefer dance than singing.** — three errors: *prefer* needs *-s* with *she*; *dance* and *singing* are not parallel; and *than* is wrong.
+   এই *to* একটি preposition। তাই এর পরে কাজ বোঝাতে V-ing বসে: *singing*। তুলনার দুই পাশ একই চেহারার হতে হয়, তাই আগেও *dancing*।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - Words that take **to** instead of *than*: prefer, preferable, superior, inferior, senior, junior, prior, anterior, posterior.
-   - *would rather ... than*: *I would rather dance than sing.* (here *than* is correct)
-   - *preferable to*: *Death is preferable to dishonour.* (not "more preferable")
+   - ধাপ ১: *She* একজন, আর কথাটা present tense-এ, তাই verb-এ *-s*: *prefers*। এতে (ঘ) বাদ।
+   - ধাপ ২: *prefers*-এর সঙ্গী *to*, তাই *than*-ওয়ালা (খ) ও (গ) বাদ।
+   - ধাপ ৩: দুই পাশেই V-ing আছে: *dancing to singing*। (ক) সব দিক থেকে ঠিক।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (খ) *prefers dancing than singing*: *prefer*-এর পরে *than* বসেছে।
+   - (গ) ছাপায় (খ)-এর হুবহু একই বাক্য, তাই একই ভুল।
+   - (ঘ) *prefer dance than singing*: তিনটি ভুল। *-s* নেই, *dance* আর *singing* একই রূপে নেই, আর *than* বসেছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - *I prefer tea to coffee.* (noun + to + noun)
+   - *She prefers to dance **rather than** sing.* (*to + V1* দিলে পরে *rather than + V1*)
+   - *I **would rather** dance **than** sing.* (এখানে *than* ঠিক)
+   - *than*-এর বদলে *to* নেয়: *prefer, preferable, senior, junior, superior, inferior, prior*।
+   - *Death is preferable to dishonour.* (*more preferable* লেখা ভুল)
 
    </blockquote>
    </details>
@@ -371,26 +447,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) shall we.** A sentence that begins with **Let's** (= let us, a suggestion that includes the speaker) always takes the tag **shall we?**: *Let's go for a walk by the river, shall we?*
+   **সঠিক উত্তর: (b) shall we।** *Let's* দিয়ে প্রস্তাব দিলে question tag হয় *shall we?*
 
-   A **question tag** is the short question at the end of a sentence (*isn't it? do you?*). Normally the tag uses the auxiliary verb of the main sentence. *Let's* sentences have no auxiliary, so English uses a fixed tag. Because *Let's* makes a suggestion for "you and me", the tag is *shall we?* — exactly the question we ask when we suggest something: *Shall we go?*
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   কথার শেষে আমরা বলি "তাই না?", "ঠিক আছে?", "চলবে?"। ইংরেজিতে বাক্যের শেষের এই ছোট প্রশ্নটিকে **question tag** বলে।
 
-   - **(a) will you** — used when *Let* means "allow" and the request is made to another person: *Let us go out, will you?* (= please allow us).
-   - **(c) don't we** — *let's* has no *do* auxiliary; this tag is never used.
-   - **(d) do us** — not English; a tag uses a subject pronoun (*we*), never *us*.
+   সাধারণত বাক্যের helping verb (*is, can, will, does*) দিয়েই tag বানানো হয়: *He can swim, can't he?*
 
-   **Remember for the exam**
+   *Let's* হলো *Let us*-এর ছোট রূপ। এর মানে "চলো আমরা ..."। বক্তা নিজেও কাজে থাকবেন, আবার শ্রোতাকেও ডাকছেন। এই বাক্যে helping verb নেই, তাই এর tag **নির্দিষ্ট করা আছে**: *shall we?*
 
-   | Sentence type | Tag | Example |
-   |---|---|---|
-   | Let's ... (suggestion) | shall we? | Let's start, shall we? |
-   | Let us / Let me (permission) | will you? | Let me help, will you? |
-   | Imperative (order/request) | will you? / won't you? | Shut the door, will you? |
-   | Negative imperative | will you? | Don't be late, will you? |
-   | I am ... | aren't I? | I am right, aren't I? |
-   | There is ... | isn't there? | There is a bank here, isn't there? |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: *Let's go for a walk by the river* মানে "চলো নদীর ধারে হাঁটতে যাই"। এটি প্রস্তাব।
+   - ধাপ ২: প্রস্তাবে শ্রোতার মত চাই: "যাব আমরা?" ইংরেজিতে *Shall we go?*
+   - ধাপ ৩: তার ছোট রূপই tag: *shall we?*
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *will you*: এটি বসে যখন *Let us* মানে "আমাদের যেতে দিন", যেমন *Let us go out, will you?* সেখানে অনুমতি চাওয়া হচ্ছে।
+   - (c) *don't we*: *Let's*-এর বাক্যে *do* দিয়ে tag বানানোর মতো কিছু নেই, তাই এটি বসে না।
+   - (d) *do us*: tag-এ সব সময় subject রূপ (*we, he, they*) বসে, *us* কখনো নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | বাক্য | Tag |
+   |---|---|
+   | Let's start, (প্রস্তাব) | shall we? |
+   | Let us go, / Let me help, (অনুমতি) | will you? |
+   | Shut the door, (আদেশ বা অনুরোধ) | will you? / won't you? |
+   | Don't be late, | will you? |
+   | I am right, | aren't I? |
+   | There is a bank here, | isn't there? |
 
    </blockquote>
    </details>
@@ -407,22 +495,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) is.** *Bread and butter* names **one** dish, so it takes a **singular** verb: *Bread and butter is my favourite breakfast.*
+   **সঠিক উত্তর: (b) is।** *Bread and butter* এখানে একটি মাত্র খাবারের নাম, তাই singular verb *is* বসে।
 
-   Normally two nouns joined by *and* make a plural subject: *Rahim and Karim are friends.* But when the two nouns together name a single idea or a single thing, the subject is treated as one unit, and the verb is singular. Bread spread with butter is eaten as one item, so it is one dish.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   Verb-এর রূপ ঠিক হয় subject একটি না অনেক, তা দেখে। একটি হলে **singular** (*is*), একের বেশি হলে **plural** (*are*)।
 
-   - **(a) are** and **(c) were** — plural verbs; they would treat bread and butter as two separate things. (*Were* is also the wrong tense.)
-   - **(d) have been** — plural, and the meaning ("have been my breakfast") does not fit a general statement.
+   সাধারণত *and* দিয়ে দুটি জিনিস জুড়লে plural হয়: *Rahim and Karim **are** friends.* দুজন আলাদা মানুষ।
 
-   **Remember for the exam** — two nouns, one idea, singular verb:
+   কিন্তু কখনো *and* দিয়ে জোড়া দুটি শব্দ মিলে **একটাই জিনিস** বোঝায়। *Bread and butter* মানে মাখন মাখানো রুটি। প্লেটে একটিই খাবার। তাই হিসাবটা শব্দ গুনে নয়, **জিনিস গুনে**।
 
-   - *Bread and butter is ...*, *Rice and curry is ...*, *Slow and steady wins the race.*
-   - *Time and tide waits for no man.*
-   - *The secretary and treasurer **is** coming* (one person holds both posts — only one *the*).
-   - *The secretary and **the** treasurer **are** coming* (two people — *the* repeated).
-   - *Each / every* + noun *and* noun → singular: *Every boy and girl **was** present.*
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Subject কী? *Bread and butter*।
+   - ধাপ ২: এটি কয়টি খাবার? একটি। বাক্যেও আছে *my favorite breakfast*, একটি নাশতার কথা।
+   - ধাপ ৩: একটি, আর কথাটা এখনকার সাধারণ সত্য (present)। তাই *is*।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *are*: plural। রুটি আর মাখনকে দুটি আলাদা জিনিস ধরলে হতো।
+   - (c) *were*: plural, আবার past tense।
+   - (d) *have been*: এটিও plural, আর সাধারণ পছন্দের কথায় এই tense দরকার নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - একটাই ধারণা, তাই singular: *Rice and curry **is** ...*, *Slow and steady **wins** the race*।
+   - *The secretary and treasurer **is** coming.* (একটি *the*, একজনই দুই পদে)
+   - *The secretary and **the** treasurer **are** coming.* (দুটি *the*, দুজন মানুষ)
+   - *Each* বা *every* থাকলে *and* থাকলেও singular: *Every boy and girl **was** present.*
 
    </blockquote>
    </details>
@@ -439,28 +539,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) He is senior to me.** *Senior* is a Latin comparative, and Latin comparatives are followed by **to**, not *than*.
+   **সঠিক উত্তর: (b) He is senior to me।** *senior*-এর পরে "চেয়ে" বোঝাতে *than* নয়, *to* বসে।
 
-   English borrowed a few adjectives that were already comparative in Latin (they ended in *-ior*). Since they already mean "more ...", they never take *more* and never take *than*. Instead they take *to*: *senior to, junior to, superior to, inferior to, prior to*.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   *He is senior to me* মানে "সে আমার চেয়ে সিনিয়র"।
 
-   - **(a) He is senior than me.** — *senior* never takes *than*.
-   - **(c) He is more senior than me.** — double comparison is avoided with *senior* in this pattern; and *than* is still wrong for exam grammar.
-   - **(d) He is senior from me.** — *from* is never used after *senior*.
+   দুজনের তুলনা করতে adjective-এর যে রূপ লাগে, তার নাম **comparative**: *tall* থেকে *taller*, *beautiful* থেকে *more beautiful*। এদের পরে *than* বসে।
 
-   **Remember for the exam**
+   কয়েকটি comparative ইংরেজিতে এসেছে Latin ভাষা থেকে। এদের শেষে **-ior** থাকে: *senior, junior, superior, inferior, prior*। যেমন *senior* শব্দটির Latin অর্থই "বেশি বয়সী"। মানে "বেশি" কথাটা ভেতরেই আছে। তাই দুটি নিয়ম:
 
-   | Latin comparative | Correct pattern |
+   - আগে *more* বসে না।
+   - পরে *than* বসে না, বসে **to**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: তুলনার শব্দ *senior*, শেষে *-ior*।
+   - ধাপ ২: তাই সঙ্গী *to*, আর *more* লাগবে না।
+   - ধাপ ৩: *to* একটি preposition, তাই পরে object রূপ *me*: *He is senior to me.*
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *senior than me*: *-ior* শব্দের পরে *than* বসেছে।
+   - (c) *more senior than me*: পরীক্ষার নিয়মে *more* আর *senior* মিলে দুবার "বেশি" বলা হয়েছে, *than*-ও আছে।
+   - (d) *senior from me*: *senior*-এর পরে *from* বসে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | শব্দ | ব্যবহার |
    |---|---|
    | senior / junior | He is senior **to** me by two years. |
    | superior / inferior | This cloth is superior **to** that. |
-   | prior / posterior | prior **to** the meeting |
-   | anterior / exterior / interior | anterior **to** |
-   | major / minor | (no *to* or *than*; used before nouns) |
-   | prefer / preferable | prefer A **to** B |
+   | prior | prior **to** the meeting |
+   | prefer / preferable | prefer tea **to** coffee |
 
-   Also: *He is two years senior to me* = *He is my senior by two years* = *He is two years my senior.*
+   - একই অর্থ: *He is two years senior to me* = *He is my senior by two years*।
+   - *major, minor, interior, exterior* সাধারণত noun-এর আগে বসে, তুলনায় *than* নেয় না: *a major problem*।
 
    </blockquote>
    </details>
@@ -477,21 +591,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) does he.** *Hardly* (and *hardly ever*) has a **negative** meaning, so the sentence counts as negative and takes a **positive** tag: *He hardly ever speaks to anyone, does he?*
+   **সঠিক উত্তর: (a) does he।** *hardly ever* মানে "প্রায় কখনোই না", তাই বাক্যটি negative; আর negative বাক্যের tag হয় positive।
 
-   The basic rule of question tags is: **positive sentence → negative tag**, **negative sentence → positive tag**. Some words make a sentence negative even without *not*: *never, hardly, scarcely, barely, seldom, rarely, no, nobody, nothing, few, little*. After them the tag must be positive.
+   **আগে বেসিকটা বুঝি**
 
-   The tense and auxiliary also matter. The verb *speaks* is present simple with *he*, so the auxiliary is **does**. Put together: *does he?*
+   **Question tag** হলো বাক্যের শেষের ছোট প্রশ্ন, বাংলার "তাই না?"-এর মতো। এর মূল নিয়ম উল্টাউল্টি:
 
-   Why the other options are wrong:
+   - বাক্য positive হলে tag negative: *He plays, **doesn't** he?*
+   - বাক্য negative হলে tag positive: *He doesn't play, **does** he?*
 
-   - **(b) doesn't he** — negative tag; wrong because the sentence is already negative in meaning.
-   - **(c) did he** — past tense; the sentence is in the present.
-   - **(d) didn't he** — wrong tense and wrong polarity.
+   ফাঁদটা হলো, কিছু শব্দ *not* ছাড়াই বাক্যকে negative বানায়: *never* (কখনো না), *hardly, scarcely, barely* (প্রায় না), *seldom, rarely* (কদাচিৎ), *nobody* (কেউ না), *nothing* (কিছু না)।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Sentence | Tag |
+   - ধাপ ১: বাক্যের অর্থ: "সে প্রায় কখনোই কারও সঙ্গে কথা বলে না।" অর্থাৎ negative। তাই tag হবে positive, *n't* থাকবে না। (b) ও (d) বাদ।
+   - ধাপ ২: Verb হলো *speaks*। শেষে *-s*, মানে present simple, আর subject *he*। এর helping verb *does*।
+   - ধাপ ৩: Subject *he* রেখে জুড়ি: *does he?*
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) *doesn't he*: tag negative। *hardly* খেয়াল না করলে এই ভুল হয়।
+   - (c) *did he*: positive ঠিক আছে, কিন্তু *did* past। বাক্যটি present।
+   - (d) *didn't he*: tense-ও ভুল, negative-ও ভুল।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | বাক্য | Tag |
    |---|---|
    | She never goes there, | does she? |
    | He seldom comes late, | does he? |
@@ -500,6 +625,8 @@
    | Few people came, | did they? |
    | Everybody is here, | aren't they? |
    | He has to go, | doesn't he? |
+
+   - *few* মানে "প্রায় কেউ না" (negative), কিন্তু *a few* মানে "কয়েকজন" (positive)।
 
    </blockquote>
    </details>
@@ -516,22 +643,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) One of my friends is going.** After *one of*, the noun is **plural** (*friends*), but the verb agrees with *one*, so it is **singular** (*is*).
+   **সঠিক উত্তর: (d) One of my friends is going।** *one of*-এর পরে noun হয় plural (*friends*), কিন্তু verb হয় singular (*is*)।
 
-   The real subject of the sentence is *one*. The phrase *of my friends* only tells us which group that one person comes from. A group has many members, so the noun after *of* must be plural. But only one person is going, so the verb must be singular.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   *One of my friends* মানে "আমার বন্ধুদের **একজন**"। এখানে দুটি আলাদা জিনিস আছে:
 
-   - **(a) One of my friend is going.** — the noun after *one of* must be plural (*friends*).
-   - **(b) One of my friends are going.** — the verb must agree with *one*, not with *friends*.
-   - **(c) One of my friend are going.** — both errors together.
+   - **দলটি:** *my friends*। দল মানে অনেকে, তাই noun-টি plural, শেষে *-s*।
+   - **যে যাচ্ছে:** *One*, মানে একজন। Verb এই একজনের সঙ্গে মেলে, তাই singular।
 
-   **Remember for the exam**
+   বাক্যের আসল subject হলো *One*। *of my friends* শুধু বলছে, কোন দলের একজন।
 
-   - *One of the + plural noun + singular verb*: *One of the boys **was** absent.*
-   - *Each of / Either of / Neither of / Every one of* + plural noun + singular verb: *Each of the students **has** a book.*
-   - Exception — *one of those who* + plural verb: *He is one of those people who **are** always late* (the verb agrees with *people*).
-   - *None of* + plural noun can take either verb in modern use, but exams usually prefer singular for "not one".
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: *of*-এর পরে দলটি: *friend* না *friends*? দল, তাই *friends*। (a) ও (c) বাদ।
+   - ধাপ ২: কতজন যাচ্ছে? একজন। তাই *is going*। (b) বাদ।
+   - ধাপ ৩: *One of my friends is going.*
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *One of my friend is going*: *friend* singular, অথচ "বন্ধুদের মধ্যে" বোঝাতে plural লাগবে।
+   - (b) *One of my friends are going*: পাশের *friends* দেখে *are* বসানো হয়েছে। এটাই সবচেয়ে সাধারণ ভুল।
+   - (c) *One of my friend are going*: দুটি ভুলই একসঙ্গে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - সূত্র: **One of + plural noun + singular verb**: *One of the boys was absent.*
+   - একই নিয়ম: *each of, either of, neither of, every one of*: *Each of the students **has** a book.*
+   - ব্যতিক্রম: *He is one of those people who **are** always late.* এখানে *who* বোঝায় *people*-কে, তাই *are*।
+   - *None of* + plural noun-এ আধুনিক ইংরেজিতে দুটিই চলে; পরীক্ষায় সাধারণত singular ধরা হয়।
 
    </blockquote>
    </details>
@@ -548,25 +688,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) is.** *Fifty miles* is one distance taken as a single amount, so it takes a **singular** verb: *Fifty miles is a long distance.*
+   **সঠিক উত্তর: (b) is।** *Fifty miles* এখানে একটানা একটি দূরত্ব, পঞ্চাশটি আলাদা জিনিস নয়; তাই singular verb *is*।
 
-   When a plural number + unit names one total amount (of distance, time, money or weight), English treats it as a single unit. We are not thinking of fifty separate miles; we are thinking of one stretch of road. That is why the verb is *is*.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   বাক্যটির অর্থ: "পঞ্চাশ মাইল অনেক দূর।"
 
-   - **(a) are** — plural; it would treat the miles as separate items.
-   - **(c) has** and **(d) have** — the sentence needs a linking verb (*be*) before the noun phrase *a long distance*, not *have*.
+   *miles*-এর শেষে *-s* দেখে plural মনে হয়। কিন্তু আমরা কি মাইলগুলো একটা একটা করে গুনছি? না। আমরা পুরো পথটাকে **একটা পরিমাণ** হিসেবে ভাবছি।
 
-   **Remember for the exam** — amount taken as a whole → singular verb:
+   সংখ্যা + একক দিয়ে যখন মোট দূরত্ব, সময়, টাকা বা ওজন বোঝায়, তখন সেটি **একটি জিনিস** ধরা হয়, আর verb হয় singular।
 
-   | Kind | Example |
-   |---|---|
-   | Distance | Ten kilometres **is** too far to walk. |
-   | Time | Five years **is** a long time. |
-   | Money | Two hundred taka **is** enough. |
-   | Weight | Fifty kilograms **is** heavy. |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   But when the items are counted one by one, use plural: *Five taka coins **were** found on the floor.* Also: *The number of students **is** small* (singular) vs. *A number of students **are** absent* (plural).
+   - ধাপ ১: *a long distance* (একটি লম্বা দূরত্ব) কথাটাই বলে দেয়, একটি দূরত্বের কথা হচ্ছে।
+   - ধাপ ২: "পঞ্চাশ মাইল **হলো** অনেক দূর।" এই "হলো" বোঝাতে be verb (*is, are*) লাগে, *have* নয়। (c) ও (d) বাদ।
+   - ধাপ ৩: একটি পরিমাণ, তাই *are* নয়, *is*।
+
+   (ছাপায় *Fifty*-র আগে "æ" চিহ্নটি আসলে উদ্ধৃতি চিহ্ন, ছাপার ভুলে এমন হয়েছে।)
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *are*: মাইলগুলোকে আলাদা আলাদা ধরলে হতো।
+   - (c) *has*: মানে "আছে"। পঞ্চাশ মাইলের কোনো দূরত্ব "আছে" না, এটি নিজেই একটি দূরত্ব।
+   - (d) *have*: একই ভুল, আবার plural-ও।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - দূরত্ব: *Ten kilometres **is** too far to walk.*
+   - সময়: *Five years **is** a long time.*
+   - টাকা: *Two hundred taka **is** enough.*
+   - আলাদা করে গোনা গেলে plural: *Five coins **were** found on the floor.*
+   - *The number of students **is** small* (সংখ্যাটি একটি), কিন্তু *A number of students **are** absent* (অনেক student)।
 
    </blockquote>
    </details>
@@ -583,25 +735,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Let you, me and him go there.** After *let*, every pronoun must be in the **objective case** (*you, me, him*), and the place word is **there**, not *their*. Option (b) is the only one that gets both of these right.
+   **সঠিক উত্তর: (b) Let you, me and him go there।** *Let*-এর পরে object রূপ (*you, me, him*) লাগে, আর জায়গা বোঝাতে *there*; দুটিই ঠিক আছে শুধু (b)-তে।
 
-   *Let* is a verb, and a pronoun that follows a verb is its object. So we say *let me*, *let him*, *let us* — never *let I* or *let he*. Next, *there* means "to that place", while *their* means "belonging to them". The sentence needs a place, so *there* is correct.
+   **আগে বেসিকটা বুঝি**
 
-   One more point: grammar books teach a polite order for pronouns, the **2-3-1 rule** (second person, third person, first person): *you, he and I*. By that rule the ideal sentence is *Let you, him and me go there.* That order appears only in option (c), but (c) uses *their*, which is a clear error. So (b) is the best of the printed options.
+   একই pronoun বাক্যের জায়গা অনুযায়ী রূপ বদলায়, বাংলায় যেমন "আমি" আর "আমাকে":
 
-   Why the other options are wrong:
+   | কাজ করে (subject) | যার উপর কাজ হয় (object) |
+   |---|---|
+   | I (আমি) | me (আমাকে) |
+   | he (সে) | him (তাকে) |
+   | you | you (একই থাকে) |
 
-   - **(a) Let he, you and I go their** — subject forms *he* and *I* after *let*, and *their* for *there*.
-   - **(c) Let you, him and me go their** — right pronouns and order, but *their* is wrong.
-   - **(d) Let I, you and he go there** — subject forms *I* and *he* after *let*.
+   *Let* মানে "দাও, করতে দাও"। কাকে যেতে দাও? *me*-কে, *him*-কে। তাই *let*-এর পরে সব সময় object রূপ।
 
-   **Remember for the exam**
+   আরেকটি জোড়া: *there* মানে "সেখানে" (জায়গা), *their* মানে "তাদের" (মালিকানা)। উচ্চারণ একই, অর্থ আলাদা।
 
-   | Situation | Order | Example |
-   |---|---|---|
-   | Normal / good things | 2-3-1 | You, he and I will go. |
-   | Admitting a fault | 1-2-3 | I, you and he are to blame. |
-   | After *let*, *between*, a preposition | objective case | between you and me; let him and me |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: "সেখানে যাক" বোঝাতে *there* চাই। *their* থাকায় (a) ও (c) বাদ।
+   - ধাপ ২: *Let*-এর পরে *I* আর *he* চলে না। তাই (d) বাদ।
+   - ধাপ ৩: থাকল (b): *Let you, me and him go there.*
+
+   ভদ্রতার ক্রম মানলে সবচেয়ে সুন্দর হতো *Let you, him and me go there*, নিজেকে সবার শেষে রেখে। কিন্তু সেই বাক্য কোনো option-এ নেই। (c)-তে ক্রমটা আছে, তবে *their* স্পষ্ট ভুল। তাই (b)-ই সেরা উত্তর।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *Let he, you and I go their*: *he* ও *I* subject রূপ, আবার *their*-ও ভুল।
+   - (c) *Let you, him and me go their*: pronoun ঠিক, কিন্তু *there*-এর জায়গায় *their*।
+   - (d) *Let I, you and he go there*: *there* ঠিক, কিন্তু *I* ও *he* subject রূপ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - *Let* + object: *let me, let him, let us, let them*।
+   - Preposition-এর পরেও object: *between you and me*।
+   - সাধারণ কথায় ক্রম **2-3-1**: *You, he and I will go.*
+   - দোষ স্বীকারে ক্রম **1-2-3**: *I, you and he are to blame.*
+   - (1 = বক্তা, 2 = শ্রোতা, 3 = অন্য কেউ)
 
    </blockquote>
    </details>
@@ -616,19 +786,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: cannot be chosen from the printed question.** The four underlined parts and their letters (a)–(d) were lost when the question was copied, so no option letter can be given. The error the question most likely targets is the pronoun **you** before *standing*: in formal grammar it should be the possessive **your** — *I will always remember **your** standing by me and offering me encouragement.*
+   **সঠিক উত্তর: ছাপা প্রশ্ন থেকে option-এর অক্ষর বলা যায় না; ভুলটি আছে *you standing* অংশে।** এখানে *you*-এর বদলে *your* হওয়ার কথা।
 
-   Here *standing by me* and *offering me encouragement* are **gerunds** — verb forms ending in *-ing* that work like nouns. Traditional grammar says that when a pronoun comes before a gerund, it should be in the **possessive** form, just as it would be before an ordinary noun: *I remember your kindness* → *I remember your standing by me*. Exam setters who follow this rule mark *you standing* as the error.
+   **আগে বেসিকটা বুঝি**
 
-   Note: in everyday English *remember you standing by me* is also common and accepted, because it can be read as "remember you (while you were) standing". So this is a formal-grammar point, not a hard rule.
+   মূল প্রশ্নপত্রে বাক্যটির চারটি অংশের নিচে দাগ ছিল, আর প্রতিটির নিচে (a), (b), (c), (d) লেখা ছিল। এই কপিতে দাগগুলো হারিয়ে গেছে। তাই কোন অক্ষর কোন অংশের, তা জানা যায় না। তবে ভুলটা কোথায়, সেটা আমরা বের করতে পারি।
 
-   **Remember for the exam** — possessive before a gerund:
+   বাক্যটির অর্থ: "তুমি আমার পাশে দাঁড়িয়েছিলে আর সাহস দিয়েছিলে, এটা আমি সব সময় মনে রাখব।"
 
-   - *I don't mind **your** smoking.* (not *you smoking*)
+   *standing* আর *offering* দুটিই verb-এর সঙ্গে *-ing* জুড়ে বানানো কাজের নাম: "দাঁড়ানো", "দেওয়া"। এমন শব্দকে **gerund** বলে। কাজের নাম মানে noun-এর মতো, তাই এর আগে "তোমার" (*your*) বসে, "তুমি" (*you*) নয়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: একটা সাধারণ noun দিয়ে দেখি: *I remember **your** kindness.* কেউ *you kindness* বলে না।
+   - ধাপ ২: *kindness*-এর জায়গায় *standing by me* বসাই: *I remember **your** standing by me.*
+   - ধাপ ৩: তাই শুদ্ধ বাক্য: *I will always remember **your** standing by me and offering me encouragement.*
+
+   এই একই প্রশ্ন আরেকটি বইয়ে দাগসহ আছে। সেখানে option হলো *I will, always, remember, standing* আর উত্তর *standing*।
+
+   মনে রাখবেন, এটি formal ব্যাকরণের নিয়ম। সাধারণ ইংরেজিতে *remember you standing by me*-ও চলে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   বাক্যের অন্য অংশগুলোতে কোনো ভুল নেই:
+
+   - *I will always remember*: *always* ঠিক জায়গায়, helping verb-এর পরে।
+   - *offering me encouragement*: *standing*-এর মতোই *-ing* রূপ, তাই দুটির মিল আছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - *I don't mind **your** smoking.*
    - *Excuse **my** being late.*
    - *We were surprised at **his** leaving early.*
    - *She insisted on **my** staying for dinner.*
-   - With nouns: *I object to **Rahim's** coming late.*
+   - Noun হলে *'s*: *I object to **Rahim's** coming late.*
 
    </blockquote>
    </details>
@@ -646,22 +837,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Rahim is as tall as I.** In formal grammar the word after *as ... as* takes the **subject** form, because a verb is understood after it: *Rahim is as tall as I (am).*
+   **সঠিক উত্তর: (c) Rahim is as tall as I।** বাক্যের শেষে *am* লুকিয়ে আছে (*as tall as I am*), তাই subject রূপ *I* বসে।
 
-   *As ... as* compares two people in the same way. The full meaning is *Rahim is as tall as I am tall*. The words *am tall* are left out, but the pronoun is still the subject of that hidden clause, so it must be the subject form *I*. You can test it: add the verb back — *as tall as I am* sounds right, *as tall as me am* does not.
+   **আগে বেসিকটা বুঝি**
 
-   Note: the option list prints the letter (c) twice. The first (c), *as tall as I*, is the formal answer that exams want. The second (c), *as tall as me*, is common in speech and modern dictionaries accept it as informal, but exam keys mark the subject form.
+   *as ... as* দিয়ে বোঝায় দুজন **সমান**। *Rahim is as tall as I* মানে "রহিম আমার সমান লম্বা"।
 
-   Why the other options are wrong:
+   সূত্র: **as + adjective + as**। দুটো *as*-ই লাগবে, আর মাঝের adjective-এর সাধারণ রূপ থাকবে (*tall*, *taller* নয়)।
 
-   - **(a) Rahim is as tall as mine** — *mine* means "my thing"; it compares Rahim with an object, not with me.
-   - **(b) Rahim is tall as mine** — the first *as* is missing, and *mine* is wrong.
+   *I* আর *me*-র পার্থক্য: যে কাজ করে সে *I* (subject), যার উপর কাজ হয় সে *me* (object)।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: *as ... as* পুরো আছে কি না দেখি। (b)-তে প্রথম *as* নেই, বাদ।
+   - ধাপ ২: কার সঙ্গে তুলনা? রহিম একজন মানুষ, তাই তুলনাও হবে মানুষের সঙ্গে। *mine* মানে "আমার জিনিসটি", তাই (a) বাদ।
+   - ধাপ ৩: লুকানো verb ফিরিয়ে দিই: *as tall as **I am***। *me am* হয় না। তাই formal ব্যাকরণে *I*।
+
+   ছাপায় (c) দুবার আছে। প্রথমটি *as tall as I*, এটিই formal উত্তর। দ্বিতীয়টি *as tall as me*, কথ্য ইংরেজিতে খুব চলে এবং Merriam-Webster-ও একে গ্রহণযোগ্য বলে। তবে পরীক্ষায় *I* রূপটিই চাওয়া হয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *as tall as mine*: *mine* মানে "আমারটা"। মানুষের সঙ্গে জিনিসের তুলনা হয়ে গেছে।
+   - (b) *tall as mine*: প্রথম *as* নেই, আবার *mine*-ও ভুল।
+   - দ্বিতীয় (c) *as tall as me*: informal রূপ, পরীক্ষার formal নিয়মে নেওয়া হয় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
 
    - *He is taller than **I** (am).* / *She is as clever as **he** (is).*
-   - But the object form is right when the hidden verb needs an object: *I love you more than **him*** (= than I love him) vs. *I love you more than **he*** (= than he loves you).
-   - *as ... as* (positive), *not so/as ... as* (negative): *He is not so tall as I.*
+   - অর্থ বদলে যেতে পারে: *I love you more than **him*** = তাকে যত ভালোবাসি তার চেয়ে বেশি; *I love you more than **he*** = সে তোমাকে যত ভালোবাসে তার চেয়ে বেশি।
+   - Negative হলে: *He is not **so tall as** I* বা *not **as tall as** I*, দুটিই ঠিক।
 
    </blockquote>
    </details>
@@ -679,27 +883,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Younger than.** The complete sentence is *"His brother is **younger than** he looks."* It means his brother's real age is less than his appearance suggests.
+   **সঠিক উত্তর: (ক) Younger than।** *His brother is younger than he looks*, মানে তার ভাইকে যত বয়সী দেখায়, আসলে সে তার চেয়ে ছোট।
 
-   The comparative degree (*younger*) compares two things, and it is always followed by **than**. Here the two things compared are the brother's real age and how old he looks. So we need *younger than*.
+   **আগে বেসিকটা বুঝি**
 
-   The printed key in the question says (খ), but that is a mistake. *As young* would need a second *as* to complete the comparison — *His brother is as young as he looks* — and the blank has room for only one option. *His brother is as young he looks* is not grammatical.
+   Adjective দিয়ে তুলনার তিনটি ধাপ আছে:
 
-   Why the other options are wrong:
-
-   - **(খ) as young** — needs *as ... as*; one *as* is missing.
-   - **(গ) Younger** — a comparative without *than* cannot link to *he looks*.
-   - **(ঘ) Very young** — *very* + positive degree cannot be followed by a comparison clause.
-
-   **Remember for the exam**
-
-   | Degree | Pattern | Example |
+   | ধাপ | কাজ | রূপ |
    |---|---|---|
-   | Positive | as + adj + as | He is as young as he looks. |
-   | Comparative | adj-er / more adj + than | He is younger than he looks. |
-   | Superlative | the + adj-est | He is the youngest of all. |
+   | Positive | সমান বোঝায় | as young **as** |
+   | Comparative | একটির চেয়ে অন্যটি কম বা বেশি | younger **than** |
+   | Superlative | সবার মধ্যে সেরা | **the** youngest |
 
-   - *older / elder*: *older than* for age; *elder* is used before a noun for family (*my elder brother*) and never with *than*.
+   খেয়াল করুন, তুলনার শব্দের সঙ্গে জোড়া লাগানোর শব্দও চাই: *as*-এর সঙ্গে আরেকটি *as*, আর *-er*-এর সঙ্গে *than*।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Blank-এর পরে আছে *he looks* (তাকে দেখায়)। মানে আসল বয়স আর চেহারার বয়সের তুলনা হচ্ছে।
+   - ধাপ ২: *he looks*-কে জোড়া দিতে blank-এর **শেষে** *than* বা দ্বিতীয় *as* লাগবে।
+   - ধাপ ৩: শুধু (ক)-তে শেষে *than* আছে। তাই *younger than he looks*।
+
+   ছাপা প্রশ্নে উত্তর লেখা ছিল (খ), কিন্তু সেটি ভুল। *His brother is as young he looks* ব্যাকরণে দাঁড়ায় না। দ্বিতীয় *as* থাকলে (*as young as he looks*) বাক্যটি ঠিক হতো।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (খ) *as young*: দ্বিতীয় *as* নেই, তাই তুলনা অসম্পূর্ণ।
+   - (গ) *Younger*: *than* নেই, তাই *he looks*-এর সঙ্গে জোড়া লাগে না।
+   - (ঘ) *Very young*: মানে "খুব ছোট"। এটি তুলনাই নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - *-er* বা *more* দেখলে *than* খুঁজুন: *She looks older than she is.*
+   - *as* দেখলে আরেকটি *as* খুঁজুন।
+   - *older than* হয়, *elder than* হয় না। *elder* বসে শুধু noun-এর আগে: *my elder brother*।
 
    </blockquote>
    </details>
@@ -716,25 +932,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) than.** The fixed pattern is **No sooner ... than**: *No sooner had I reached the station than the train left.* It means the second action happened immediately after the first.
+   **সঠিক উত্তর: (খ) than।** *No sooner*-এর নির্দিষ্ট সঙ্গী *than*।
 
-   *No sooner* is a comparative expression (*sooner* = more soon), and every comparative is completed with **than**. When a sentence begins with a negative word like *no sooner*, the auxiliary comes before the subject — this is called **inversion**: *No sooner **had I** reached*, not *No sooner I had reached*. The first action is in the past perfect (*had reached*), the second in the past simple (*left*).
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   *No sooner ... than* মানে "হতে না হতেই"। একটি কাজ শেষ হওয়ার সঙ্গে সঙ্গে আরেকটি কাজ ঘটেছে।
 
-   - **(ক) then** — a time word ("after that"), not the partner of *no sooner*. Mixing up *then/than* is the trap.
-   - **(গ) before** and **(ঘ) after** — they give a time order but cannot complete the *no sooner* pattern.
+   বাক্যটির অর্থ: "আমি স্টেশনে পৌঁছাতে না পৌঁছাতেই ট্রেন ছেড়ে দিল।"
 
-   **Remember for the exam**
+   ![সময়রেখায় প্রথমে স্টেশনে পৌঁছানো, ঠিক পরেই ট্রেন ছাড়া](images/english-no-sooner-than-0019.svg)
+   *দেখুন, দুটি ঘটনার মাঝে প্রায় কোনো ফাঁক নেই।*
 
-   | Opener | Partner | Example |
-   |---|---|---|
-   | No sooner had ... | **than** | No sooner had he come than it rained. |
-   | Hardly had ... | **when** | Hardly had he come when it rained. |
-   | Scarcely had ... | **when** | Scarcely had I sat down when the phone rang. |
-   | Barely had ... | **when** | Barely had we left when it started. |
+   *than* কেন? *soon* থেকে *sooner* হলো comparative (তুলনার রূপ), যেমন *tall* থেকে *taller*। Comparative-এর পরে *than* বসে।
 
-   Same meaning: *As soon as I reached the station, the train left.*
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: বাক্যের শুরুতে *No sooner* আছে। তাই জোড়া শব্দ *than*।
+   - ধাপ ২: আগে ঘটেছে পৌঁছানো, তাই সেটি past perfect: *had reached*। *had* চলে এসেছে *I*-এর আগে (*had I reached*), কারণ *no sooner* বাক্যের শুরুতে।
+   - ধাপ ৩: পরে ঘটেছে ট্রেন ছাড়া, তাই simple past: *left*।
+   - ফল: *No sooner had I reached the station **than** the train left.*
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) *then*: মানে "তারপর"। *than*-এর সঙ্গে বানান প্রায় এক, এটাই ফাঁদ।
+   - (গ) *before*: মানে "আগে", *no sooner*-এর জোড়া নয়।
+   - (ঘ) *after*: মানে "পরে", এটিও জোড়া নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | শুরু | জোড়া |
+   |---|---|
+   | No sooner had ... | **than** |
+   | Hardly had ... | **when** |
+   | Scarcely had ... | **when** |
+   | Barely had ... | **when** |
+
+   - একই অর্থে সহজ রূপ: *As soon as I reached the station, the train left.*
+   - *No sooner* শুরুতে থাকলে *had* আগে, subject পরে।
 
    </blockquote>
    </details>
@@ -751,33 +985,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) didn't he.** The statement *He excelled in sports* is **positive** and in the **past simple**, so the tag is the negative past auxiliary: *He excelled in sports, didn't he?*
+   **সঠিক উত্তর: (ঘ) didn't he।** *excelled* past tense, আর বাক্যটি positive, তাই tag হবে past ও negative: *didn't he?*
 
-   To make a question tag:
+   **আগে বেসিকটা বুঝি**
 
-   - Step 1: Find the auxiliary. *Excelled* is a main verb in the past simple with no auxiliary, so we use *did*.
-   - Step 2: Reverse the polarity. The sentence is positive, so the tag is negative: *didn't*.
-   - Step 3: Use a subject pronoun that matches the subject: *he*.
+   *He excelled in sports* মানে "সে খেলাধুলায় খুব ভালো করেছিল"।
 
-   Result: *didn't he?*
+   **Question tag** হলো শেষের ছোট প্রশ্ন, "তাই না?"। এটি বানাতে তিনটি জিনিস লাগে:
 
-   Why the other options are wrong:
+   - **Helping verb:** বাক্যে *is, can, will* থাকলে সেটাই। না থাকলে *do, does* বা *did* আনতে হয়।
+   - **উল্টো চিহ্ন:** বাক্য positive হলে tag negative, বাক্য negative হলে tag positive।
+   - **Pronoun:** subject-এর জায়গায় *he, she, it, they* ইত্যাদি।
 
-   - **(ক) won't he** — future; the verb *excelled* is past.
-   - **(খ) don't he** — present, and *don't* does not go with *he* (it would be *doesn't*).
-   - **(গ) doesn't he** — present tense; the sentence is in the past.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: *excelled*-এর শেষে *-ed*, মানে simple past। সঙ্গে কোনো helping verb নেই। তাই আনতে হবে *did*।
+   - ধাপ ২: বাক্যে "না" অর্থের কোনো শব্দ নেই, অর্থাৎ positive। তাই tag negative: *didn't*।
+   - ধাপ ৩: Subject *He*, তাই *he*। পুরো tag: *didn't he?*
 
-   | Statement | Tag |
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) *won't he*: *will not*-এর ছোট রূপ, ভবিষ্যতের জন্য। এখানে অতীত।
+   - (খ) *don't he*: present, আবার *he*-এর সঙ্গে *don't* বসেই না, বসে *doesn't*।
+   - (গ) *doesn't he*: *He excels in sports* হলে ঠিক হতো। *excelled* বলে হবে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | বাক্য | Tag |
    |---|---|
    | He plays well, | doesn't he? |
    | He played well, | didn't he? |
    | He has finished, | hasn't he? |
-   | He has a car (main verb *have*), | doesn't he? / hasn't he? (BrE) |
    | He will come, | won't he? |
    | He can swim, | can't he? |
    | He used to live here, | didn't he? |
+
+   - *He has a car*-এ *has* মূল verb। Tag সাধারণত *doesn't he?*, পুরোনো British রীতিতে *hasn't he?*
 
    </blockquote>
    </details>
@@ -794,27 +1037,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Tell me what your name is.** A question placed inside another sentence is called an **embedded (indirect) question**, and it uses normal **statement word order**: subject first, then verb.
+   **সঠিক উত্তর: (ঘ) Tell me what your name is.।** প্রশ্ন যখন অন্য বাক্যের ভেতরে ঢোকে, তখন subject আগে আর verb পরে বসে।
 
-   A direct question puts the verb before the subject: *What **is your name**?* But when the question becomes part of a larger sentence — after *Tell me ..., Do you know ..., I wonder ...* — the inversion is undone: *Tell me what **your name is**.* Also, *Tell me ...* is an imperative, so the sentence ends with a full stop, not a question mark.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   সরাসরি প্রশ্নে verb আগে আসে: *What **is** your name?*
 
-   - **(ক) Tell me what is your name** — keeps the question word order (*is your name*) inside the sentence.
-   - **(খ) Tell me what the name you dear** — meaningless; no verb in the clause.
-   - **(গ) Tell me what your name** — the verb *is* is missing.
+   কিন্তু *Tell me ...* দিয়ে শুরু করলে পুরোটা আর প্রশ্ন থাকে না, এটি একটি অনুরোধ: "আমাকে বলো তোমার নাম কী।" ভেতরে ঢুকে যাওয়া এই প্রশ্নের নাম **embedded question** বা indirect question। এর শব্দের ক্রম সাধারণ বাক্যের মতো:
 
-   **Remember for the exam**
+   **প্রশ্নের শব্দ + subject + verb** → what + your name + is
 
-   | Direct question | Embedded question |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: *Tell me* আছে, তাই ভেতরের অংশটি embedded question।
+   - ধাপ ২: Subject *your name*, verb *is*। সাধারণ ক্রমে সাজাই: *your name is*।
+   - ধাপ ৩: জুড়ে দিই: *Tell me what your name is.* শেষে full stop, কারণ এটি অনুরোধ।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) *Tell me what is your name*: ভেতরেও প্রশ্নের ক্রম (*is your name*) রয়ে গেছে। বাংলাভাষীরা এই ভুলটাই বেশি করেন।
+   - (খ) *Tell me what the name you dear*: কোনো verb নেই, অর্থও হয় না।
+   - (গ) *Tell me what your name*: verb *is* বাদ পড়েছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | সরাসরি প্রশ্ন | ভেতরে ঢুকলে |
    |---|---|
-   | Where does he live? | Do you know where he lives? |
-   | What time is it? | Can you tell me what time it is? |
-   | Is he coming? | I wonder **if / whether** he is coming. |
-   | Why did she leave? | I don't know why she left. |
+   | Where does he live? | Do you know where he **lives**? |
+   | What time is it? | Can you tell me what time it **is**? |
+   | Is he coming? | I wonder **if** he is coming. |
+   | Why did she leave? | I don't know why she **left**. |
 
-   - *do / does / did* disappear in embedded questions; the main verb takes the tense.
-   - Yes/no questions use *if* or *whether*.
+   - *do, does, did* উঠে যায়, tense চলে যায় মূল verb-এ।
+   - হ্যাঁ/না প্রশ্ন হলে *if* বা *whether* বসে।
 
    </blockquote>
    </details>
@@ -831,26 +1086,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) Alice is taller than most other girls.** *One of the tallest* does not say Alice is the tallest of all; it says she is in the top group. So the comparative form must also say she is taller than **most** (not all) other girls.
+   **সঠিক উত্তর: (গ) Alice is taller than most other girls।** Alice "সবচেয়ে লম্বাদের একজন", তাই সে **বেশির ভাগ** মেয়ের চেয়ে লম্বা, সবার চেয়ে নয়।
 
-   In transformation of degree, the meaning must stay exactly the same. Look at what each form claims:
+   **আগে বেসিকটা বুঝি**
 
-   - *Alice is **the tallest** girl* → she beats **every** other girl → comparative: *taller than **any other** girl*.
-   - *Alice is **one of the tallest** girls* → she beats **most** other girls → comparative: *taller than **most other** girls*.
+   প্রশ্নে superlative বাক্যকে comparative বানাতে বলেছে, অর্থ একই রেখে।
 
-   Why the other options are wrong:
+   - **Superlative:** অনেকের মধ্যে সেরা, যেমন *tallest*।
+   - **Comparative:** একটির সঙ্গে অন্যটির তুলনা, যেমন *taller than*।
 
-   - **(ক) Alice is taller than any other girl** — this means she is *the* tallest; it changes the meaning.
-   - **(খ) Alice is taller girl** — not a sentence of comparison at all; *than* is missing.
-   - **(ঘ) Alice is taller than rest of the girls** — means taller than all the others (again *the* tallest), and the article *the* before *rest* is missing.
+   এখন দুটি কথার পার্থক্য দেখুন:
 
-   **Remember for the exam** — transformation of degree:
+   - *Alice is **the tallest** girl*: সবার চেয়ে লম্বা।
+   - *Alice is **one of the tallest** girls*: লম্বাদের দলে আছে। তার সমান বা বেশি লম্বা কেউ থাকতেও পারে।
+
+   ![লম্বা মেয়েদের দলে Alice, বাকি বেশির ভাগ মেয়ে তার চেয়ে খাটো](images/english-one-of-the-tallest-0022.svg)
+   *Alice লম্বাদের দলের একজন, কিন্তু একাই সবার উপরে নয়।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: *one of the tallest* মানে Alice **বেশির ভাগের** চেয়ে লম্বা।
+   - ধাপ ২: "বেশির ভাগ অন্য মেয়ে" = *most other girls*।
+   - ধাপ ৩: Comparative বানাই: *Alice is **taller than most other** girls.*
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) *taller than any other girl*: মানে যেকোনো মেয়ের চেয়ে লম্বা, অর্থাৎ *the tallest*। অর্থ বদলে গেল।
+   - (খ) *Alice is taller girl*: কার চেয়ে লম্বা? *than* নেই, *girl*-এর আগে article-ও নেই।
+   - (ঘ) *taller than rest of the girls*: মানে বাকি সবার চেয়ে লম্বা, আবার অর্থ বদল। *rest*-এর আগে *the*-ও নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
 
    | Superlative | Comparative | Positive |
    |---|---|---|
-   | X is the tallest boy. | X is taller than any other boy. | No other boy is as tall as X. |
-   | X is one of the tallest boys. | X is taller than most other boys. | Very few boys are as tall as X. |
-   | X is not the tallest boy. | Some boys are taller than X. | X is not as tall as some boys. |
+   | X is the tallest boy. | X is taller than **any other** boy. | **No other** boy is as tall as X. |
+   | X is one of the tallest boys. | X is taller than **most other** boys. | **Very few** boys are as tall as X. |
+
+   - *any other*-এর পরে singular noun, *most other*-এর পরে plural noun।
 
    </blockquote>
    </details>
@@ -867,22 +1139,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) A stone that rolls gathers no moss.** A **complex sentence** has one main clause and at least one subordinate clause. Here the participle *rolling* is turned into the relative clause *that rolls*, which describes *stone*.
+   **সঠিক উত্তর: (d) A stone that rolls gathers no moss।** *rolling* শব্দটিকে ভেঙে *that rolls* clause বানানো হয়েছে, তাই বাক্যটি complex, আর অর্থ একই আছে।
 
-   The proverb *A rolling stone gathers no moss* is a **simple sentence**: it has only one finite verb (*gathers*). *Rolling* is a participle working like an adjective. To make it complex, we change that adjective into a full clause with its own finite verb — an **adjective (relative) clause**: *a stone **that rolls***. Now there are two finite verbs (*rolls*, *gathers*) and one of them is in a subordinate clause, so the sentence is complex. The meaning does not change.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   *A rolling stone gathers no moss* একটি প্রবাদ। অর্থ: "গড়িয়ে চলা পাথরে শ্যাওলা জমে না।" মানে যে এক জায়গায় স্থির থাকে না, তার কিছু জমে না।
 
-   - **(a) Though a stone roll, it gathers no moss** — *though* adds a contrast that is not in the original, and *roll* should be *rolls*.
-   - **(b) A stone what rolls gathers no moss** — *what* cannot be used as a relative pronoun after a noun; it must be *that* or *which*.
-   - **(c) Since a stone is rolling it gathers no moss** — adds a reason (*since*) and changes the tense; the meaning changes.
+   - **Clause** মানে নিজের subject ও verb-ওয়ালা অংশ।
+   - **Simple sentence:** একটিই clause। এখানে মূল verb একটিই, *gathers*। *rolling* শুধু বলছে পাথরটি কেমন, এটি adjective-এর কাজ করছে।
+   - **Complex sentence:** একটি মূল clause + অন্তত একটি নির্ভরশীল clause (*that, which, who, if, when* দিয়ে শুরু)।
 
-   **Remember for the exam** — simple ↔ complex with participles:
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: কোন শব্দকে clause বানানো যায়? *rolling*, যা *stone*-এর পরিচয় দিচ্ছে।
+   - ধাপ ২: "গড়িয়ে চলা পাথর" = "যে পাথর গড়ায়" = *a stone **that rolls***।
+   - ধাপ ৩: বাকিটা আগের মতো: *gathers no moss*।
+   - ধাপ ৪: যাচাই: এখন verb দুটি, *rolls* আর *gathers*। একটি clause *that* দিয়ে শুরু। তাই complex।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *Though a stone roll*: *though* মানে "যদিও"। মূল প্রবাদে এই বিরোধ নেই। *roll*-ও ভুল, হবে *rolls*।
+   - (b) *A stone what rolls*: noun-এর ঠিক পরে পরিচয় দিতে *what* বসে না, বসে *that* বা *which*।
+   - (c) *Since a stone is rolling*: *since* মানে "যেহেতু"। সাধারণ সত্যটি একটি নির্দিষ্ট ঘটনার কারণ হয়ে গেছে, অর্থ বদলেছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
 
    - *A **barking** dog seldom bites* → *A dog **that barks** seldom bites.*
    - *I saw a **flying** bird* → *I saw a bird **that was flying**.*
    - *The **wounded** soldier died* → *The soldier **who was wounded** died.*
-   - Complex → compound: *A stone rolls **and** (so) it gathers no moss.*
+   - এই প্রবাদের আরেকটি complex রূপ কোনো কোনো বইয়ে থাকে: *When a stone rolls, it gathers no moss.*
+   - Compound রূপ: *A stone rolls **and** it gathers no moss.*
 
    </blockquote>
    </details>
@@ -899,25 +1185,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Mumbai is the seaport nearest to Europe.** When one place is compared with **all** other places of its kind, we use the **superlative** degree, *nearest*, together with *the*.
+   **সঠিক উত্তর: (c) Mumbai is the seaport nearest to Europe।** অনেক বন্দরের মধ্যে "সবচেয়ে কাছের" বোঝাতে superlative *nearest* লাগে।
 
-   *Near* has three degrees: *near → nearer → nearest*. The sentence says Mumbai is *the* seaport (one out of all Indian seaports) that is closest to Europe. Comparing one with all the others needs the superlative. The pattern *the + noun + superlative + to* (*the seaport nearest to Europe*) means the same as *the nearest seaport to Europe*.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   বাক্যটি বলতে চায়: "মুম্বাই হলো ইউরোপের সবচেয়ে কাছের সমুদ্রবন্দর।" এখানে ভারতের বড় বন্দরগুলোর মধ্যে তুলনা ধরা হয়েছে।
 
-   - **(a) ... the seaport near to Europe** — positive degree; it says only that Mumbai is near, not that it is the nearest. (*Near to* is also less common than *near*.)
-   - **(b) ... the seaport next to Europe** — *next to* means "beside" or "touching"; Mumbai is not beside Europe.
-   - **(d) ... the seaport nearer to Europe** — comparative degree is for two things and needs *than*; it does not fit *the seaport*.
+   *near* (কাছে) শব্দটির তিনটি রূপ:
 
-   **Remember for the exam**
+   | রূপ | অর্থ | কখন |
+   |---|---|---|
+   | near | কাছে | তুলনা ছাড়া |
+   | nearer | বেশি কাছে | দুটির তুলনায় |
+   | nearest | সবচেয়ে কাছে | অনেকের তুলনায় |
 
-   | Word | Comparative | Superlative | Note |
-   |---|---|---|---|
-   | near | nearer | nearest | distance |
-   | near | — | next | order / position (*the next stop*) |
-   | late | later / latter | latest / last | time / order |
-   | far | farther / further | farthest / furthest | *further* also = more |
-   | old | older / elder | oldest / eldest | *elder* for family |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: *the seaport* বলা হয়েছে, মানে নির্দিষ্ট একটিই বন্দর, যেটি বাকিদের থেকে আলাদা।
+   - ধাপ ২: একটিকে সব বন্দরের সঙ্গে তুলনা করলে superlative: *nearest*।
+   - ধাপ ৩: কার কাছে? *to Europe*। তাই *the seaport nearest to Europe*, যা *the nearest seaport to Europe*-এর সমান।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *near to Europe*: শুধু "কাছে"। সবচেয়ে কাছে, এ কথা বোঝায় না।
+   - (b) *next to Europe*: *next to* মানে "ঠিক পাশে, গা ঘেঁষে"। মুম্বাই ইউরোপের পাশে নয়।
+   - (d) *nearer to Europe*: দুটির তুলনা, তখন *than* দিয়ে বলতে হয় কার চেয়ে কাছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - *nearest* = দূরত্বে সবচেয়ে কাছে (*the nearest bank*); *next* = ক্রমে এর পরেরটি (*the next stop*)।
+   - *latest* = সবচেয়ে নতুন, *last* = সবার শেষে।
+   - *later* = সময়ে পরে, *latter* = দুটির মধ্যে দ্বিতীয়টি।
+   - *farther* সাধারণত দূরত্বে, *further* দূরত্বেও হয়, আবার "আরও" অর্থেও হয় (*further information*)।
+   - *older* যেকোনো কিছুর বয়সে, *elder* পরিবারের মধ্যে, noun-এর আগে।
 
    </blockquote>
    </details>
@@ -934,24 +1234,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) She disguised herself lest she be recognized.** The verb *disguise* needs an object (here the reflexive *herself*), and a clause with *lest* takes the base-form subjunctive *be* (or *should be*).
+   **সঠিক উত্তর: (a) She disguised herself lest she be recognized।** *disguise*-এর পরে object (*herself*) আছে, আর *lest*-এর পরে verb-এর মূল রূপ *be* আছে।
 
-   *Lest* means "so that ... not" or "for fear that". It shows a purpose: you do something to stop a bad result. After *lest*, standard English uses either the **present subjunctive** (the bare verb: *be, go, forget*) or **should + base verb**. The subjunctive stays in the base form even when the main clause is in the past: *She disguised herself lest she be recognized.*
+   **আগে বেসিকটা বুঝি**
 
-   *Disguise* is a **transitive verb**, which means it needs an object. When you change your own appearance, the object is the **reflexive pronoun** (*myself, herself, himself*).
+   বাক্যটির অর্থ: "কেউ যেন চিনে না ফেলে, তাই সে ছদ্মবেশ নিল।"
 
-   **Why the other options are wrong**
+   দুটি শব্দ বুঝলেই প্রশ্নটি সহজ:
 
-   - **(b)** *She was disguised lest she should be recognized* is passable English, but it only describes her state; the active, reflexive form in (a) is the standard book answer. This is the one point of ambiguity in the question.
-   - **(c)** *She disguised lest ...* leaves *disguised* without an object.
-   - **(d)** *lest the can be recognized* is nonsense; *the can* is not a subject here, and *can* is not used after *lest*.
+   - **disguise** মানে ছদ্মবেশ পরানো। কাকে পরানো হলো, তা বলতে হয়। এমন verb-কে **transitive verb** বলে। নিজেকে পরালে object হয় *myself, herself, himself*। তাই *disguised **herself***।
+   - **lest** মানে "পাছে ... হয়" বা "যেন ... না হয়"। এর ভেতরেই "না" আছে। এর পরে verb বসে দুইভাবে: মূল রূপ (*be, fall, go*), অথবা *should* + মূল রূপ। আগের অংশ past হলেও এই রূপ বদলায় না।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - *lest* + subject + **base verb** / **should + base verb**: *Walk carefully lest you fall* / *lest you should fall*.
-   - Never use *not* after *lest* (it is already negative): *lest you fall*, not *lest you do not fall*.
-   - Never use *will / would / may / might* in place of *should* in modern exam keys.
-   - Reflexive verbs often tested: *disguise oneself, avail oneself of, absent oneself from, pride oneself on, enjoy oneself*.
+   - ধাপ ১: *disguised*-এর পরে object খুঁজি। (a) ও (d)-তে *herself* আছে, (c)-তে নেই।
+   - ধাপ ২: *lest*-এর পরের অংশ দেখি। (a)-তে *she be recognized*: মূল রূপ *be*, ঠিক। (d)-তে *the can be*, অর্থহীন।
+   - ধাপ ৩: তাই (a)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) *She was disguised lest she should be recognized*: *lest ... should be* অংশটি শুদ্ধ, বাক্যটিও ব্যাকরণে চলে। কিন্তু *was disguised* শুধু তার অবস্থা বলে; সে নিজে ছদ্মবেশ নিল, এই কাজটা স্পষ্ট হয় (a)-তে। তাই (a) বেশি ভালো।
+   - (c) *She disguised lest ...*: কাকে ছদ্মবেশ পরাল, তা নেই।
+   - (d) *lest the can be recognized*: *she*-র জায়গায় *the*, আর *lest*-এর পরে *can* বসে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - *Walk carefully lest you **fall**.* / *lest you **should fall**.* দুটিই ঠিক।
+   - *lest*-এর পরে *not* নয়: *lest you do not fall* ভুল।
+   - *lest*-এর পরে *will, would, can, may* নয়, *should* লিখুন।
+   - নিজেকে object নেয়: *disguise oneself, avail oneself of, absent oneself from, pride oneself on, enjoy oneself*।
 
    </blockquote>
    </details>
@@ -968,27 +1279,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) No sooner had he graduated than he got a job.** When *no sooner* begins a sentence, the auxiliary comes before the subject (*had he*), and the second part is joined with *than*.
+   **সঠিক উত্তর: (b) No sooner had he graduated than he got a job।** *No sooner*-এর পরে *had + subject*, আর মাঝে জোড়া শব্দ *than*, দুটিই এখানে আছে।
 
-   *No sooner ... than* says that one past action happened **immediately** after another. Because *no sooner* is a negative adverbial, putting it first forces **inversion**: the auxiliary verb moves in front of the subject, as in a question (*had he graduated*). The earlier action takes the **past perfect** (*had + V3*), and the later action, after *than*, takes the **simple past** (*got*).
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   বাক্যটির অর্থ: "সে পাস করতে না করতেই চাকরি পেয়ে গেল।"
 
-   - **(a)** No inversion (*he graduated*) and no *than*.
-   - **(c)** Uses *then* (a time adverb) instead of *than*, and *had got* is the wrong tense for the second, later action.
-   - **(d)** No inversion and no *than*.
+   *No sooner ... than* দিয়ে বলা হয়, একটি কাজের সঙ্গে সঙ্গেই আরেকটি ঘটেছে। এর গঠন মুখস্থ রাখার মতো:
 
-   **Remember for the exam**
-
-   | Opening word | Partner word | Pattern |
+   | অংশ | কী বসে | এই বাক্যে |
    |---|---|---|
-   | No sooner | **than** | No sooner had + S + V3 **than** S + V2 |
-   | Hardly / Scarcely / Barely | **when / before** | Hardly had + S + V3 **when** S + V2 |
-   | Not only | **but also** | Not only did + S + V1 **but** ... **also** |
-   | Never / Seldom / Rarely | — | Never have I seen ... |
+   | শুরু | No sooner | No sooner |
+   | আগের কাজ | had + subject + V3 | had he graduated |
+   | জোড়া | than | than |
+   | পরের কাজ | subject + V2 | he got a job |
 
-   - Without inversion: *He had no sooner graduated than he got a job* (also correct).
-   - *No sooner ... when* and *Hardly ... than* are classic wrong options.
+   V3 মানে verb-এর past participle (*graduated*), V2 মানে past রূপ (*got*)। *No sooner* না-বোধক শব্দ, তাই এটি শুরুতে বসলে *had* প্রশ্নের মতো subject-এর আগে চলে আসে। একে **inversion** বলে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: *had he* আছে কোথায়? (b) ও (c)-তে। (a) ও (d) বাদ।
+   - ধাপ ২: *than* আছে কোথায়? (b)-তে। (c)-তে আছে *then*।
+   - ধাপ ৩: (b)-তে পরের কাজ *got*, simple past। সব মিলে গেল।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *No sooner he graduated he got a job*: *had* নেই, *than*-ও নেই।
+   - (c) *... then he had got a job*: *then* মানে "তারপর", জোড়া শব্দ নয়। চাকরি পাওয়া পরের কাজ, তাই *had got*-ও ভুল।
+   - (d) *No sooner he had graduated he got a job*: *had* বসেছে *he*-র পরে, আর *than* নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - *No sooner ... **than***; *Hardly / Scarcely / Barely ... **when***।
+   - *Hardly had he graduated when he got a job.* অর্থ একই।
+   - *no sooner* মাঝে থাকলে inversion হয় না: *He had no sooner graduated than he got a job.*
+   - *Never, seldom, rarely* শুরুতে এলেও inversion: *Never have I seen such a crowd.*
 
    </blockquote>
    </details>
@@ -1005,22 +1330,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) The kid likes watching cartoons and eating chocolates.** The two things the kid likes are joined by *and*, so they must be in the same form (two gerunds), and the singular subject *the kid* needs *likes*.
+   **সঠিক উত্তর: (c) The kid likes watching cartoons and eating chocolates।** *and*-এর দুই পাশে একই রূপ (*watching, eating*), আর একজন *kid*-এর সঙ্গে *likes*।
 
-   This is a test of **parallel structure**. Parallelism means that items joined by *and, or, but* must have the same grammatical form: noun with noun, infinitive with infinitive, gerund with gerund. A **gerund** is a verb + *-ing* used as a noun (*watching, eating*). An **infinitive** is *to* + base verb (*to watch, to eat*). The verb *like* accepts both, but you must not mix them in one list.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   বাক্যটির অর্থ: "বাচ্চাটি কার্টুন দেখতে আর চকলেট খেতে পছন্দ করে।" পছন্দের কাজ দুটি।
 
-   - **(a)** Mixes an infinitive (*to watch*) with a gerund (*eating*).
-   - **(b)** Mixes a gerund (*watching*) with an infinitive (*to eat*).
-   - **(d)** Parallel, but *The kid like* breaks subject-verb agreement; a singular third-person subject takes *likes*.
+   কাজের নাম ইংরেজিতে দুইভাবে লেখা যায়:
 
-   **Remember for the exam**
+   - **Gerund:** verb + *-ing* → *watching, eating*
+   - **Infinitive:** *to* + verb → *to watch, to eat*
 
-   - Correct pairs: *likes watching and eating* / *likes to watch and (to) eat*.
-   - Parallelism also applies to *either ... or*, *neither ... nor*, *not only ... but also*, *both ... and*: the words after each part must match.
-     - *He is not only clever but also hard-working* (adjective + adjective).
-   - Third person singular in the present simple adds **-s**: *he likes, she goes, the kid watches*.
+   *like*-এর পরে দুটিই চলে। কিন্তু *and, or, but* দিয়ে জোড়া জিনিসগুলো **একই রূপে** রাখতে হয়। এর নাম **parallel structure**। যেন দুই পায়ে একই জোড়ার জুতা।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: *and*-এর দুই পাশ দেখি। (c): *watching* আর *eating*, মিল আছে। (d)-তেও মিল আছে।
+   - ধাপ ২: (c) আর (d)-র পার্থক্য *likes* ও *like*। *The kid* একজন, তাই present tense-এ verb-এ *-s*: *likes*।
+   - ধাপ ৩: তাই (c)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *to watch ... and eating*: এক পাশে infinitive, অন্য পাশে gerund।
+   - (b) *watching ... and to eat*: একই ভুল, উল্টো দিকে।
+   - (d) *The kid like ...*: দুই পাশের মিল আছে, কিন্তু *like*-এর শেষে *-s* নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ঠিক জোড়া: *likes watching and eating* অথবা *likes to watch and (to) eat*।
+   - একই নিয়ম *either ... or, neither ... nor, not only ... but also, both ... and*-এও: *He is not only **clever** but also **honest**.*
+   - Present tense-এ *he, she, it* বা একজন হলে verb-এ *-s*: *he likes, she goes, the kid watches*।
 
    </blockquote>
    </details>
@@ -1037,25 +1376,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) A stone that rolls gathers no moss.** A complex sentence has one main clause and at least one dependent clause; here the participle *rolling* becomes the relative clause *that rolls*.
+   **সঠিক উত্তর: (d) A stone that rolls gathers no moss.।** *rolling*-এর জায়গায় *that rolls* clause বসায় বাক্যটি complex হয়েছে, অর্থ বদলায়নি।
 
-   A **simple sentence** has only one finite verb (one clause). *A rolling stone gathers no moss* has one finite verb, *gathers*; *rolling* is just a participle used like an adjective. To make it **complex**, we expand that adjective into a **relative (adjective) clause**, a dependent clause that starts with *who, which* or *that* and describes a noun. For a thing like *stone*, we use *that* or *which*: *A stone that rolls gathers no moss.* The main clause is *A stone gathers no moss*.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   প্রবাদটির অর্থ: "গড়িয়ে চলা পাথরে শ্যাওলা জমে না।" অর্থাৎ বারবার জায়গা বা কাজ বদলালে কিছু জমে না।
 
-   - **(a)** *Since a stone is rolling* changes the meaning into a reason (cause), which the proverb does not say.
-   - **(b)** *Though a stone roll* shows contrast, changes the meaning, and *roll* lacks agreement (*rolls*).
-   - **(c)** *what* cannot be used as a relative pronoun after a noun; *a stone what rolls* is ungrammatical.
+   বাক্য তিন রকম। একই প্রবাদ দিয়ে দেখুন:
 
-   **Remember for the exam**
-
-   | Type | Rule | Example |
+   | ধরন | গঠন | উদাহরণ |
    |---|---|---|
-   | Simple | one finite verb | *A rolling stone gathers no moss.* |
-   | Complex | main clause + dependent clause | *A stone that rolls gathers no moss.* |
-   | Compound | two main clauses + *and/but/or/so* | *A stone rolls, and so it gathers no moss.* |
+   | Simple | একটি clause | A rolling stone gathers no moss. |
+   | Complex | মূল clause + নির্ভরশীল clause | A stone that rolls gathers no moss. |
+   | Compound | দুটি স্বাধীন clause + *and / but / or* | A stone rolls and it gathers no moss. |
 
-   - Participle/adjective to relative clause is the usual simple-to-complex change: *a wounded soldier* becomes *a soldier who was wounded*.
+   Clause মানে নিজের subject ও verb আছে এমন অংশ। "নির্ভরশীল" মানে একা দাঁড়াতে পারে না: শুধু *that rolls* বললে কথা শেষ হয় না।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: *rolling* পাথরটির গুণ বলছে। একে "যে গড়ায়" বানাতে হবে।
+   - ধাপ ২: পাথর বস্তু, তাই "যে" = *that* বা *which*। একটি পাথর, তাই *rolls*। পাওয়া গেল *that rolls*।
+   - ধাপ ৩: একে *A stone*-এর ঠিক পরে বসাই: *A stone **that rolls** gathers no moss.*
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *Since a stone is rolling*: "যেহেতু গড়াচ্ছে"। গঠনে complex, কিন্তু প্রবাদে এমন কারণ দেখানো হয়নি, অর্থ বদলে গেছে।
+   - (b) *Though a stone roll*: "যদিও গড়ায়"। বিরোধ বোঝায়, যা প্রবাদে নেই। *roll*-এর শেষে *-s*-ও নেই।
+   - (c) *A stone what rolls*: *what*-এর মানেই "যে জিনিসটা", তাই কোনো noun-এর পরে এটি বসে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Noun-এর আগের *-ing* বা *-ed* শব্দকে *that / which / who* clause বানালেই simple থেকে complex হয়।
+   - *a wounded soldier* → *a soldier who was wounded*
+   - *a barking dog* → *a dog that barks*
+   - Option-এ একাধিক complex বাক্য থাকলে যেটিতে **অর্থ একই** থাকে, সেটি নিন।
 
    </blockquote>
    </details>
@@ -1072,21 +1426,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) He insisted on seeing her.** The verb *insist* takes the preposition *on* (or *upon*), and a verb after a preposition must be a gerund (verb + *-ing*).
+   **সঠিক উত্তর: (a) He insisted on seeing her।** *insist*-এর সঙ্গী *on*, আর *on*-এর পরে verb বসে *-ing* রূপে।
 
-   To *insist on something* means to demand it firmly and refuse to accept anything else. *On* is a **preposition**, and the general rule of English is that a verb that comes after a preposition takes the **-ing form** (the gerund). So we say *insist on seeing*, *insist on paying*, *insist on being told*. Dictionaries such as Oxford Learner's list the pattern as *insist on/upon doing something*.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   *insist* মানে জোর দিয়ে চাওয়া, নাছোড়বান্দা হওয়া। বাক্যটির অর্থ: "সে তার সঙ্গে দেখা করবেই বলে জেদ ধরল।"
 
-   - **(b)** *insist for* is the wrong preposition.
-   - **(c)** *insist in* is the wrong preposition.
-   - **(d)** *insist to* + infinitive is a common learner error; *to be seeing* is also an odd continuous form.
+   দুটি নিয়ম লাগবে:
 
-   **Remember for the exam**
+   - কিছু verb-এর সঙ্গে নির্দিষ্ট **preposition** (*on, in, to, for*-এর মতো ছোট শব্দ) বসে। *insist*-এর সঙ্গে বসে *on* বা *upon*।
+   - Preposition-এর পরে verb এলে তার রূপ হয় **V-ing**: *on seeing*, *without saying*, *after eating*।
 
-   - Fixed verb + preposition + **-ing**: *insist on, persist in, succeed in, prevent from, accuse of, refrain from, object to, look forward to, be used to*.
-   - *Insist* can also take a *that*-clause with the subjunctive: *He insisted that she **come** at once.*
-   - Do not confuse: *persist **in** doing* vs *insist **on** doing*.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: *insisted*-এর পরে *on* চাই। আছে শুধু (a)-তে।
+   - ধাপ ২: *on*-এর পরে *see* নয়, *seeing*। (a)-তে তা-ই আছে।
+   - ধাপ ৩: *He insisted on seeing her.*
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) *insisted for seeing*: "দেখা করার জন্য" ভেবে *for* বসানো হয়েছে, কিন্তু *insist for* হয় না।
+   - (c) *insisted in seeing*: *in* বসে *persist* বা *succeed*-এর সঙ্গে, *insist*-এর সঙ্গে নয়।
+   - (d) *insisted to be seeing*: *insist*-এর পরে *to + verb* বসে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - *insist **on** doing*, কিন্তু *persist **in** doing*, *succeed **in** doing*।
+   - আরও জোড়া: *prevent from, refrain from, accuse of, object to, look forward to* + V-ing।
+   - *insist*-এর পরে *that* এলে verb-এর মূল রূপ: *He insisted that she **come** at once.*
+   - অন্যকে দিয়ে করানো হলে: *She insisted on **him** wearing a suit* (formal: *on **his** wearing*)।
 
    </blockquote>
    </details>
@@ -1103,26 +1471,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) did he.** The statement contains *never*, which makes it negative, so the tag must be positive; the verb *thought* is simple past, so the tag uses *did*.
+   **সঠিক উত্তর: (d) did he।** *never* থাকায় বাক্যটি negative, তাই tag positive; আর *thought* past, তাই *did*।
 
-   A **question tag** is a short question added to the end of a statement (*..., isn't it?*). The usual rule is: **positive statement, negative tag**; **negative statement, positive tag**. Words such as *never, seldom, rarely, hardly, scarcely, barely, nobody, nothing* are negative in meaning, so they count as a negative statement even though there is no *not*. The tag repeats the auxiliary of the main verb. *Thought* has no auxiliary, so we use *do / does / did* according to the tense, which here is past: *did*. The pronoun stays *he*.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   বাক্যটির অর্থ: "এর থেকে কী হতে পারে, তা সে কখনো ভাবেনি, তাই না?"
 
-   - **(a)** *does he* uses the present tense, but *thought* is past.
-   - **(b)** *hasn't he* has the wrong auxiliary (present perfect) and is negative.
-   - **(c)** *didn't he* is negative; a negative sentence (*never*) needs a positive tag.
+   শেষের ছোট প্রশ্নটির নাম **question tag**। এটি বাক্যের উল্টো চিহ্ন নেয়:
 
-   **Remember for the exam**
+   - বাক্যে "হ্যাঁ" ভাব → tag-এ *n't*
+   - বাক্যে "না" ভাব → tag-এ *n't* নেই
 
-   | Statement | Tag |
+   "না" ভাব শুধু *not* দিয়ে আসে না। *never, seldom, rarely, hardly, scarcely, barely, nobody, nothing* থাকলেও বাক্য negative।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: *never* মানে কখনো না। বাক্য negative, তাই tag positive। (b) ও (c)-তে *n't* আছে, বাদ।
+   - ধাপ ২: মূল verb *thought*, এটি *think*-এর past। সঙ্গে helping verb নেই, তাই past-এর *did* আনি।
+   - ধাপ ৩: মূল subject *He*, তাই *did he?* ভেতরের *what might come out of it* অংশটি দেখে ভুল করবেন না; tag হয় মূল clause (*He never thought*) থেকে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *does he*: positive ঠিক, কিন্তু *does* present। *He never thinks* হলে বসত।
+   - (b) *hasn't he*: বাক্যে *has* নেই, আবার negative-ও।
+   - (c) *didn't he*: tense ঠিক, কিন্তু *never*-এর পরে tag negative হয় না। এটাই মূল ফাঁদ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | বাক্য | Tag |
    |---|---|
    | He seldom comes late, | does he? |
    | Nobody came, | did they? |
    | I am right, | aren't I? |
    | Let's go, | shall we? |
    | Open the door, | will you? |
-   | There is a book, | isn't there? |
    | Everyone was happy, | weren't they? |
 
    </blockquote>
@@ -1140,23 +1522,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) The more he gets, the more he wants.** This is the *the + comparative ..., the + comparative ...* pattern, and *the* must appear in both halves.
+   **সঠিক উত্তর: (d) The more he gets, the more he wants।** "যত ... তত ..." বোঝাতে দুই অংশেই *the* + comparative লাগে।
 
-   This structure is called a **correlative (or double) comparative**. It says that two things change together: when one increases, the other increases (or decreases) too. The pattern is fixed: **the + comparative + clause, the + comparative + clause**. A **comparative** is the *-er* or *more/less* form of an adjective or adverb. Leaving out *the* in either half makes the sentence ungrammatical.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   বাক্যটির অর্থ: "সে যত পায়, তত চায়।"
 
-   - **(a)** *the* is missing in both halves.
-   - **(b)** *the* is missing in the second half.
-   - **(c)** *the* is missing in the first half.
+   বাংলায় "যত" আর "তত" জোড়ায় বসে, একটা বাদ দিলে কথা দাঁড়ায় না। ইংরেজিতে এই জোড়ার কাজ করে দুটি **the**:
 
-   **Remember for the exam**
+   - যত বেশি → *the more*
+   - তত বেশি → *the more*
 
-   - *The sooner, the better.* / *The more, the merrier.* (short fixed forms)
+   *the*-এর ঠিক পরে বসে **comparative**, মানে তুলনার রূপ: *more, less, better, older*। তাই সূত্র:
+
+   **the + comparative + subject + verb, the + comparative + subject + verb**
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রথম অংশ "সে যত পায়": *The more he gets*।
+   - ধাপ ২: দ্বিতীয় অংশ "তত চায়": *the more he wants*।
+   - ধাপ ৩: দুই অংশেই *the* আছে কেবল (d)-তে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *More he gets, more he wants*: দুই জায়গাতেই *the* নেই।
+   - (b) *The more he gets, more he wants*: দ্বিতীয় অংশে *the* নেই, অর্থাৎ "তত" বাদ পড়েছে।
+   - (c) *More he gets, the more he wants*: প্রথম অংশে *the* নেই, অর্থাৎ "যত" বাদ পড়েছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - *The older he gets, the wiser he becomes.* (যত বয়স বাড়ে, তত জ্ঞানী হয়)
    - *The harder you work, the more you earn.*
-   - *The older he grew, the wiser he became.*
-   - Do not use a double comparative like *more better* or *more easier*; that is a different, incorrect form.
-   - Superlatives need *the*; comparatives normally do not, except in this pattern and in *the better of the two*.
+   - ছোট রূপ: *The sooner, the better.* / *The more, the merrier.*
+   - *more better, more easier* ভুল, কারণ তুলনা দুবার হয়ে যায়।
+   - সাধারণ তুলনায় *the* বসে না (*He is taller than me*)। এই "যত-তত" গঠনে আর *the better of the two*-এর মতো দুটির মধ্যে বাছাইয়ে বসে।
 
    </blockquote>
    </details>
@@ -1173,31 +1572,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: option 3, *old enough*.** When *enough* describes an adjective, it comes **after** the adjective: *old enough to vote*.
+   **সঠিক উত্তর: (গ) old enough।** *enough* যখন adjective-এর সঙ্গে বসে, তখন adjective-এর **পরে** বসে।
 
-   *Enough* means "as much as is needed". Its position depends on the word it describes:
+   **আগে বেসিকটা বুঝি**
 
-   - With an **adjective or adverb**, *enough* goes **after** it: *old enough, tall enough, fast enough*.
-   - With a **noun**, *enough* goes **before** it: *enough money, enough time*.
+   *enough* মানে "যথেষ্ট"। বাংলায় আমরা বলি "যথেষ্ট বড়", অর্থাৎ "যথেষ্ট" আগে। ইংরেজিতে adjective-এর বেলায় ক্রমটা উল্টো:
 
-   The full pattern for this question is **adjective + enough + to-infinitive**: *A seventeen-year-old is not old enough to vote in an election.* (The question's *electron* is a misprint for *election*, and *seventeen years old* should be *seventeen-year-old*, but neither changes the answer.)
+   | কার সঙ্গে | *enough* কোথায় | উদাহরণ |
+   |---|---|---|
+   | Adjective (গুণ) | পরে | old enough, tall enough |
+   | Noun (জিনিসের নাম) | আগে | enough money, enough time |
 
-   **Why the other options are wrong**
+   "কী করার জন্য যথেষ্ট?" বোঝাতে শেষে *to + verb* আসে: *old enough to vote*।
 
-   - Option 1, *as old enough*: *as* is not used with *enough*.
-   - Option 2, *enough old*: wrong word order; *enough* must follow the adjective.
-   - Option 4, *enough older*: wrong order, and a comparative (*older*) is not used with *enough*.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: *old* একটি adjective, তাই *enough* এর পরে: *old enough*।
+   - ধাপ ২: এরপর *to vote* আগে থেকেই আছে, গঠন মিলে গেল।
+   - ধাপ ৩: *A seventeen-year-old is not old enough to vote in an election.* (সতেরো বছরের কেউ ভোট দেওয়ার মতো বড় হয়নি।)
 
-   | Pattern | Example |
-   |---|---|
-   | adjective + enough + to V1 | *He is strong enough to lift it.* |
-   | enough + noun + to V1 | *We have enough time to finish.* |
-   | too + adjective + to V1 (negative meaning) | *He is too young to vote.* |
-   | so + adjective + that ... | *He is so young that he cannot vote.* |
+   ছাপায় দুটি ভুল আছে: *electron* হবে *election*, আর *seventeen years old* হবে *seventeen-year-old*। এতে উত্তর বদলায় না।
 
-   - *too ... to* already has a negative meaning, so never add *not*.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) *as old enough*: *as*-এর জোড়া আরেকটি *as*, *enough* নয়।
+   - (খ) *enough old*: বাংলা ক্রমে অনুবাদ করলে এই ভুল হয়।
+   - (ঘ) *enough older*: ক্রম ভুল, আবার *older* তুলনার রূপ। এখানে কারও সঙ্গে তুলনা নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - *He is strong **enough to** lift it.* (তোলার মতো শক্তিশালী)
+   - *We have **enough time** to finish.* (noun-এর আগে)
+   - *He is **too** young **to** vote.* = এত ছোট যে ভোট দিতে পারে না। *too ... to*-র ভেতরেই "না" আছে, তাই *not* যোগ করতে হয় না।
+   - *He is **so** young **that** he cannot vote.* একই অর্থ।
 
    </blockquote>
    </details>
@@ -1214,26 +1621,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Do or die.** It has two independent imperative clauses, *Do* and *die*, joined by the coordinating conjunction *or*, so it is a compound sentence.
+   **সঠিক উত্তর: (b) Do or die।** *or* দিয়ে দুটি স্বাধীন অংশ *Do* আর *die* জোড়া লেগেছে, তাই এটি compound sentence।
 
-   A **clause** is a group of words with its own verb. An **independent (main) clause** can stand alone as a sentence. An **imperative** is a command, and its subject *you* is understood (*(You) do*). A **compound sentence** joins two or more independent clauses with a **coordinating conjunction** such as *and, but, or, so, for, nor, yet*. In *Do or die*, both *(You) do* and *(you) die* are complete commands, and *or* joins them as equals. Bangladeshi exam keys consistently mark it as compound.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   **Clause** মানে নিজের verb আছে এমন অংশ। দুই ধরনের clause হয়:
 
-   - **(a)** *Look before you leap*: *before you leap* is a dependent (adverb) clause, so this is **complex**.
-   - **(c)** *All's well that ends well*: *that ends well* is a relative clause, so this is **complex**.
-   - **(d)** *A drowning man catches at a straw*: only one finite verb (*catches*); *drowning* is a participle, so this is **simple**.
+   - **স্বাধীন (independent):** একা বললেও কথা পূর্ণ হয়।
+   - **নির্ভরশীল (dependent):** একা অসম্পূর্ণ, যেমন *before you leap* (লাফানোর আগে...)।
 
-   **Remember for the exam**
+   এ থেকেই বাক্যের তিন ধরন:
 
-   | Sentence | Type | Why |
-   |---|---|---|
-   | Work hard and you will succeed. | Compound | two main clauses + *and* |
-   | Do or die. | Compound | two imperatives + *or* |
-   | If you work hard, you will succeed. | Complex | *if*-clause is dependent |
-   | Working hard, you will succeed. | Simple | one finite verb |
+   - Simple = একটি স্বাধীন clause
+   - Compound = স্বাধীন + স্বাধীন, মাঝে *and, or, but, so, for, nor, yet*
+   - Complex = স্বাধীন + নির্ভরশীল (*before, that, if, when, who* ইত্যাদি দিয়ে শুরু)
 
-   - Dependent clauses start with subordinators: *if, when, before, after, because, though, that, who, which*.
+   আদেশের বাক্যে subject *you* লেখা থাকে না, ধরে নিতে হয়। তাই একটিমাত্র শব্দ *Do*-ও একটি পূর্ণ clause।
+
+   ![চারটি প্রবাদের clause ভাঙা; Do or die-তে দুটি স্বাধীন clause](images/english-clause-types-0033.svg)
+   *নীল = স্বাধীন clause, হলুদ = নির্ভরশীল clause।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: *Do or die* ভাঙি: *(You) do* + *or* + *(you) die*।
+   - ধাপ ২: দুটিই আদেশ, দুটিই একা দাঁড়াতে পারে।
+   - ধাপ ৩: মাঝে *or*। তাই compound।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *Look before you leap*: *before you leap* নির্ভরশীল, তাই complex।
+   - (c) *All's well that ends well*: *that ends well* নির্ভরশীল, তাই complex।
+   - (d) *A drowning man catches at a straw*: tense বোঝানো verb একটিই, *catches*। *drowning* শুধু লোকটির অবস্থা বলছে। তাই simple।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - *Work hard **and** you will succeed*: compound।
+   - ***If** you work hard, you will succeed*: complex।
+   - *By working hard, you will succeed*: simple।
+   - *Do or die*-এর complex রূপ: *If you do not do, you will die.*
+   - বাক্যে শুধু *and* বা *or* থাকলেই compound নয়, দুই পাশে clause থাকতে হবে। *Rahim and Karim play* একটি simple sentence।
 
    </blockquote>
    </details>
@@ -1250,30 +1676,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) won't.** The statement *You will help me* is positive, so the tag must be negative, and it repeats the auxiliary *will*: *You will help me, won't you?*
+   **সঠিক উত্তর: (c) won't।** বাক্যটি positive আর এতে *will* আছে, তাই tag হবে তার negative রূপ: *won't you?*
 
-   A **question tag** copies the auxiliary (helping) verb of the statement and flips it: a **positive** statement takes a **negative** tag, and a **negative** statement takes a **positive** tag. The subject in the tag is always a pronoun. Here the auxiliary is *will*, and its negative short form is *won't* (= *will not*). So the tag is *won't you?*
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   *You will help me* মানে "তুমি আমাকে সাহায্য করবে"। শেষে "তাই না?" যোগ করতে হবে। এই ছোট প্রশ্নকে **question tag** বলে।
 
-   - **(a)** *will you* is positive; after a positive statement we need a negative tag (a positive-positive tag is only used to show surprise).
-   - **(b)** *not will* is not a possible word order in English.
-   - **(d)** *don't* belongs to the present simple with no auxiliary (*You like tea, don't you?*), but this sentence already has *will*.
+   নিয়ম দুটি:
 
-   **Remember for the exam**
+   - বাক্যের helping verb-টাই tag-এ ফিরে আসে। *will, can, is, has*-এর মতো যে verb মূল verb-কে সাহায্য করে, সেটিই **helping verb** বা auxiliary।
+   - চিহ্ন উল্টে যায়: positive বাক্যে negative tag।
 
-   | Auxiliary in statement | Negative tag |
+   *won't* হলো *will not*-এর ছোট রূপ। বানানটা একটু অদ্ভুত, *willn't* হয় না।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: বাক্যে helping verb *will*। তাই tag-ও *will* দিয়ে হবে। (d) বাদ।
+   - ধাপ ২: বাক্যে "না" নেই, তাই tag negative: *will not* → *won't*।
+   - ধাপ ৩: Subject *you* আগে থেকেই আছে: *You will help me, won't you?*
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *will*: positive বাক্যে সাধারণ tag positive হয় না।
+   - (b) *not will*: ইংরেজিতে *not* কখনো *will*-এর আগে এভাবে বসে না।
+   - (d) *don't*: বাক্যে helping verb না থাকলে বসে, যেমন *You like tea, don't you?*
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | বাক্যে আছে | Negative tag |
    |---|---|
    | will | won't |
    | shall | shan't |
    | can | can't |
    | must | mustn't |
-   | am | aren't (I) |
-   | have (perfect) | haven't |
-   | no auxiliary, present | don't / doesn't |
-   | no auxiliary, past | didn't |
+   | I am | aren't I |
+   | helping verb নেই, present | don't / doesn't |
+   | helping verb নেই, past | didn't |
 
-   - Imperative: *Close the door, will you?* — Suggestion with *Let's*: *Let's go, shall we?*
+   - আদেশ বা অনুরোধে: *Close the door, will you?*
+   - প্রস্তাবে: *Let's go, shall we?*
 
    </blockquote>
    </details>
@@ -1290,22 +1731,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) He know him to be honest.** The subject *He* is third person singular, so the present-tense verb must be *knows*, not *know*.
+   **সঠিক উত্তর: (d) He know him to be honest।** *He* একজন, তাই present tense-এ হবে *knows*, *know* নয়।
 
-   **Subject-verb agreement** means the verb must match its subject in number (singular or plural) and person. In the present simple, a **third person singular** subject (*he, she, it*, or one person/thing) takes the verb with **-s / -es**: *he knows, she goes, it works*. *He know* breaks this rule, so (d) is the incorrect sentence. The rest of (d), *know him to be honest*, is a correct pattern (verb + object + *to be* + adjective).
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are correct sentences**
+   প্রশ্নে **ভুল** বাক্যটি খুঁজতে বলেছে।
 
-   - **(b)** *I know that he is an honest man* — correct; *I* takes *know*.
-   - **(c)** *They know that he was honest* — correct; *they* takes *know*, and the past *was* is fine.
-   - **(a)** As printed, *I owed it to him be honest* is missing *to*; the intended sentence is *I owed it to him to be honest* (*owe it to someone to do something* = to feel you must do it for them). This is a printing error, so the clear grammar error tested is in (d).
+   Present simple tense-এ verb-এর রূপ ঠিক হয় subject দেখে:
 
-   **Remember for the exam**
+   | Subject | Verb |
+   |---|---|
+   | I, you, we, they, বা অনেকে | know |
+   | he, she, it, বা একজন | know**s** |
 
-   - *He/She/It* + V1 + **s/es**: *He watches, she studies, it does.*
-   - *I/We/You/They* + V1: *They know, I go.*
-   - With *does/doesn't*, the main verb loses its *-s*: *Does he know?* *He doesn't know.*
-   - After modals the verb never takes *-s*: *He can know*, not *He can knows*.
+   *he, she, it*-কে বলে **third person singular**: আমি নই, তুমিও নও, অন্য একজন। শুধু এদের বেলায় verb-এর শেষে *-s* বা *-es* যোগ হয়। Subject আর verb-এর এই মিলের নাম **subject-verb agreement**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: (b) *I know*, (c) *They know*: *-s* লাগে না, ঠিক আছে।
+   - ধাপ ২: (d) *He know*: *He*-এর সঙ্গে *-s* দরকার ছিল। এখানেই ভুল।
+   - ধাপ ৩: শুদ্ধ রূপ: *He **knows** him to be honest.* (সে তাকে সৎ বলে জানে।)
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   এই বাক্যগুলো (d)-র মতো ভুল হিসেবে ধরা হয়নি:
+
+   - (a) *I owed it to him be honest*: ছাপায় *be*-এর আগে *to* বাদ পড়েছে। আসলে হবে *I owed it to him **to be** honest* (তার প্রতি সৎ থাকা আমার কর্তব্য ছিল)। ছাপা অনুযায়ী এটিও অশুদ্ধ, তবে একে ছাপার ভুল ধরলে পরীক্ষিত ব্যাকরণের ভুলটি (d)-তেই।
+   - (b) *I know that he is an honest man*: শুদ্ধ। *honest*-এর *h* উচ্চারণ হয় না, তাই *an*।
+   - (c) *They know that he was honest*: শুদ্ধ। এখন জানে, আগের কথা; তাই *know* আর *was* একসঙ্গে চলে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - *He watches, she studies, it goes*: একজন হলে *-s / -es*।
+   - *does* এলে মূল verb-এর *-s* উঠে যায়: *He doesn't know*, *Does he know?*
+   - *can, will, must*-এর পরে *-s* বসে না: *He can know*।
+   - *know + কাউকে + to be + গুণ* একটি শুদ্ধ গঠন।
+   - *owe it to someone to do something* = কারও প্রতি কর্তব্য মনে করে কিছু করা।
 
    </blockquote>
    </details>
@@ -1322,22 +1783,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) You, he and I.** When pronouns of different persons stand together as a subject, the polite order is second person, then third person, then first person: *You, he and I are present at the meeting.*
+   **সঠিক উত্তর: (b) You, he and I।** ভদ্রতার নিয়মে আগে শ্রোতা, তারপর অন্যজন, সবার শেষে নিজে।
 
-   **Person** in grammar means who is involved: **first person** is the speaker (*I, we*), **second person** is the listener (*you*), and **third person** is someone else (*he, she, they*). In a list, English puts *you* first and *I* last as a matter of **courtesy** (politeness): you honour the listener first and mention yourself last. Bangladeshi grammar books call this the **"231" rule**. Grammarians such as Merriam-Webster note it is a politeness convention, but in exams it is treated as the rule.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   কথাবার্তায় তিন পক্ষ থাকে। ব্যাকরণে এদের **person** বলে, আর নম্বর দিয়ে চেনা হয়:
 
-   - **(a)** *He, I and you* puts *I* before *you*.
-   - **(c)** *I, you and he* puts *I* first, which sounds impolite.
-   - **(d)** *He, you and I* puts third person before second person.
+   | Person | কে | Pronoun |
+   |---|---|---|
+   | 1st | যে বলছে (বক্তা) | I, we |
+   | 2nd | যাকে বলছে (শ্রোতা) | you |
+   | 3rd | অন্য কেউ | he, she, they |
 
-   **Remember for the exam**
+   তিনজনকে একসঙ্গে বলতে গেলে কে আগে আসবে? ভদ্র মানুষ নিজেকে শেষে রাখেন আর সামনের জনকে আগে সম্মান দেন। তাই ক্রম **2-3-1**।
 
-   - **Good or neutral sense:** 2-3-1 — *You, he and I will go.*
-   - **Admitting a fault or blame:** 1-2-3 — *I, you and he are guilty.* (The speaker takes the blame first.)
-   - The verb after such a subject is **plural**: *You, he and I **are** ...*
-   - Keep the correct case: subject form *I*, object form *me* — *between you and me*, not *between you and I*.
+   ![সাধারণ কথায় You, he, I আর দোষ স্বীকারে I, you, he ক্রম](images/english-pronoun-order-0036.svg)
+   *উপরের সারিটি এই প্রশ্নের উত্তর।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: *are present at the meeting* (সভায় উপস্থিত আছে) সাধারণ কথা, দোষ স্বীকার নয়। তাই 2-3-1।
+   - ধাপ ২: 2 = *You*, 3 = *he*, 1 = *I*।
+   - ধাপ ৩: *You, he and I are present at the meeting.*
+
+   (ছাপায় *metting* আছে, হবে *meeting*।)
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *He, I and you*: ক্রম 3-1-2, শ্রোতা সবার শেষে।
+   - (c) *I, you and he*: ক্রম 1-2-3, এটি দোষ স্বীকারের সময়কার ক্রম।
+   - (d) *He, you and I*: ক্রম 3-2-1, শ্রোতার আগে অন্যজন।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - সাধারণ বা ভালো কথা: **2-3-1**: *You, he and I will go.*
+   - দোষ স্বীকার: **1-2-3**: *I, you and he are guilty.*
+   - Plural হলে সাধারণত **1-2-3**: *We, you and they*।
+   - একাধিক জন *and* দিয়ে জোড়া, তাই verb plural: *are*।
+   - এটি আসলে ভদ্রতার রীতি, কড়া ব্যাকরণ নয়; তবে আমাদের পরীক্ষায় নিয়ম হিসেবেই ধরা হয়।
 
    </blockquote>
    </details>
@@ -1354,24 +1837,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) whom, be, at.** The full sentence is: *The person with **whom** you should **be** registering your complaint is the manager, but he's unavailable **at** the moment.*
+   **সঠিক উত্তর: (d) whom, be, at।** *with*-এর পরে *whom*, *should*-এর পরে *be*, আর "এই মুহূর্তে" বোঝাতে *at the moment*।
 
-   - **Blank 1:** After a preposition (*with*), a relative pronoun for a person must be in the **object form**, which is *whom*. *Which* is used for things, not people, and *who* is the subject form.
-   - **Blank 2:** After the modal *should*, a continuous action needs *be* + verb-*ing*: *should be registering*. A **modal** (*can, should, must* ...) is always followed by the base form of a verb.
-   - **Blank 3:** *at the moment* is a fixed phrase meaning "right now", which is exactly the sense needed: the manager is busy now.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   বাক্যটির অর্থ: "যার কাছে আপনার অভিযোগ জানানো উচিত, তিনি manager, কিন্তু এই মুহূর্তে তিনি নেই।" তিনটি blank-এ তিনটি আলাদা নিয়ম:
 
-   - **(a)** *which* refers to things, not to a person, so *the person with which* is wrong even though *be* fits.
-   - **(b)** *who* is the subject form (we need the object form after *with*), and *should at registering* has no verb.
-   - **(c)** Has only two words and puts *who* in the second blank, which makes no sense.
+   - **who, whom, which:** *who* মানে "যে", *whom* মানে "যাকে", *which* বস্তুর জন্য। *with, to, for*-এর মতো preposition-এর ঠিক পরে মানুষ বোঝাতে *whom* বসে।
+   - **should + মূল রূপ:** *should, can, must*-এর মতো শব্দকে **modal** বলে। এদের পরে verb-এর মূল রূপ আসে। *is, are*-এর মূল রূপ *be*।
+   - **at the moment:** একটি বাঁধা কথা, মানে "এখন"।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - Preposition + **whom** (people) / preposition + **which** (things): *the man to whom I spoke*, *the box in which I kept it*.
-   - Never use *that* or *who* straight after a preposition.
-   - Modal + **be + V-ing** = continuous: *You should be studying now.*
-   - Fixed time phrases: *at the moment, at present, at once, in time, on time, by now*.
+   - ধাপ ১: *The person with ____*: মানুষ, আর আগে *with*। তাই **whom**।
+   - ধাপ ২: *you should ____ registering*: *registering* আছে, মানে কাজ চলার গঠন (*be + V-ing*)। *should*-এর পরে তাই **be**।
+   - ধাপ ৩: *unavailable ____ the moment*: **at**।
+   - পুরো বাক্য: *The person with **whom** you should **be** registering your complaint is the manager but he's unavailable **at** the moment.*
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *which, be, for*: *be* ঠিক, কিন্তু মানুষের বেলায় *which* নয়। *for the moment* মানে "আপাতত", এখানে মানানসই *at*।
+   - (b) *who, at, for*: *with*-এর ঠিক পরে *who* নয়, আর *should at registering*-এ verb-ই নেই।
+   - (c) *which, who*: ছাপায় দুটি শব্দ আছে, তিনটি blank ভরে না। *should who*-ও অর্থহীন।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - *the man **to whom** I spoke* (মানুষ), *the box **in which** I kept it* (বস্তু)।
+   - Preposition-এর ঠিক পরে *that* বা *who* বসাবেন না।
+   - *You should **be studying** now.* (এখন তোমার পড়ার কথা)
+   - সময়ের বাঁধা কথা: *at the moment, at present, at once, in time, on time*।
 
    </blockquote>
    </details>
@@ -1388,22 +1882,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) what, the.** The sentence reads: *He really can't work out **what** he has to go to get **the** information he needs.*
+   **সঠিক উত্তর: (a) what, the।** দেওয়া option-গুলোর মধ্যে শুধু এই জোড়াতেই বাক্যটি দাঁড়ায়; বিশেষ করে *information*-এর আগে *the* দরকার।
 
-   - **Blank 1:** *work out* means "understand or figure out". It needs an object, and here the object is a whole clause. A **noun clause** is a clause that does the job of a noun; it often begins with a *wh*-word (*what, where, how*). The clause *what he has to go to get the information he needs* is the thing he cannot figure out. (A native speaker might say *where he has to go*, but *where* is not offered.)
-   - **Blank 2:** *information* is an **uncountable noun**, so it never takes *a/an*. It is made specific by *he needs* (a relative clause), so it takes the **definite article** *the*: *the information he needs*.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   *work out* মানে ভেবে বের করা, বুঝে ওঠা। বাক্যটি বলতে চায়: "দরকারি তথ্যটা পেতে তাকে কী করতে বা কোথায় যেতে হবে, সে বুঝে উঠতে পারছে না।"
 
-   - **(b)** *which* needs a choice between named things, and *get to information he needs* drops the article that the specific noun requires.
-   - **(c)** *what* is fine, but *to* in the second blank again leaves *information he needs* without *the*.
-   - **(d)** *for* cannot start the clause, and *which information he needs* changes the meaning into a question about choice.
+   - **প্রথম blank:** "কী বুঝতে পারছে না?" এর উত্তর একটি পুরো clause। এমন clause শুরু হয় *what, where, how, why*-এর মতো প্রশ্নের শব্দ দিয়ে।
+   - **দ্বিতীয় blank:** *information* গোনা যায় না, তাই এটি **uncountable noun**; আগে *an* বসে না। কিন্তু এখানে যেকোনো তথ্য নয়, "**যেটা তার দরকার**" (*he needs*) সেই নির্দিষ্ট তথ্য। নির্দিষ্ট জিনিসের আগে *the* বসে।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - Uncountable nouns: *information, advice, news, furniture, luggage, equipment, knowledge* — no *a/an*, no plural *-s*.
-   - A noun made specific by a following phrase or clause takes *the*: *the book on the table*, *the man who called*.
-   - *Work out* = solve, understand; *find out* = discover a fact.
+   - ধাপ ১: দ্বিতীয় blank আগে দেখি, কারণ এটি সহজ। *get ____ information he needs*: *the* চাই। তা আছে শুধু (a)-তে।
+   - ধাপ ২: প্রথম blank-এ *what* একটি প্রশ্নের শব্দ, clause শুরু করতে পারে।
+   - ধাপ ৩: তাই (a)।
+
+   একটা সততার কথা: প্রথম blank-এ সবচেয়ে স্বাভাবিক শব্দ আসলে *where*: *He can't work out **where** he has to go to get the information he needs.* কারণ *go*-এর সঙ্গে জায়গার প্রশ্ন মানায়। কিন্তু *where* কোনো option-এ নেই, তাই দেওয়া চারটির মধ্যে সেরা (a)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) *which, to*: *get to information he needs* বললে "তথ্য পাওয়া" হয় না, আর নির্দিষ্ট তথ্যের *the*-ও নেই।
+   - (c) *what, to*: প্রথমটি চলে, কিন্তু দ্বিতীয় blank-এ একই *to*-র ভুল।
+   - (d) *for, which*: *for* দিয়ে "কী" বা "কোথায়" ধরনের clause শুরু হয় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Uncountable noun: *information, advice, news, furniture, luggage, equipment, knowledge*। এদের আগে *a/an* নয়, শেষে *-s* নয়।
+   - গুনতে হলে: *a piece of information*, *two pieces of advice*।
+   - পরে পরিচয় দেওয়া থাকলে সাধারণত *the*: *the book on the table*, *the information he needs*।
+   - *work out* = ভেবে বের করা; *find out* = খোঁজ নিয়ে জানা।
 
    </blockquote>
    </details>
@@ -1420,23 +1927,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) This is a unique case.** *Unique* begins with a consonant *yoo* sound, so it takes *a*; and since *unique* means "the only one of its kind", it should not be graded with *very* or *most*.
+   **সঠিক উত্তর: (c) This is a unique case।** *unique*-এর উচ্চারণ শুরু হয় "ইউ" দিয়ে, তাই *a*; আর এর অর্থ "একমাত্র", তাই *very* বা *most* বসে না।
 
-   **Choosing a or an:** the choice depends on the first **sound**, not the first letter. *Unique* is said *yoo-neek*, which starts with the consonant sound /j/, so it takes **a**. The same is true for *a university, a European, a one-day match*. On the other hand, *an hour, an honest man, an MBA* take **an** because they start with a vowel sound.
+   **আগে বেসিকটা বুঝি**
 
-   **Absolute adjectives:** an **absolute adjective** describes a quality that something either has fully or does not have at all, so it has no degrees. *Unique* in its strict sense ("only one of its kind") is such a word. Exam grammar therefore treats *very unique, more unique, most unique* as wrong. (Merriam-Webster notes that *very unique* is common in everyday speech when *unique* means "unusual", but exam keys follow the strict rule.)
+   এই প্রশ্নে দুটি নিয়ম একসঙ্গে আছে।
 
-   **Why the other options are wrong**
+   **নিয়ম ১: a না an?** দেখতে হয় পরের শব্দের প্রথম **ধ্বনি**, প্রথম অক্ষর নয়।
 
-   - **(a)** *an unique* uses the wrong article for a consonant sound.
-   - **(b)** *very unique* grades an absolute adjective.
-   - **(d)** *the most unique* uses a superlative with an absolute adjective.
+   | শব্দ | শুরুর ধ্বনি | Article |
+   |---|---|---|
+   | unique | ইউ (*you*-এর মতো, consonant sound) | a |
+   | umbrella | আ (vowel sound) | an |
+   | hour | আ (*h* উচ্চারণ হয় না) | an |
 
-   **Remember for the exam**
+   **নিয়ম ২: কম-বেশি হয় কি?** *unique* মানে "যার মতো আর একটিও নেই"। কোনো জিনিস হয় একমাত্র, নয়তো নয়; "খুব একমাত্র" বা "সবচেয়ে একমাত্র" হয় না। এমন শব্দকে **absolute adjective** বলে।
 
-   - Other absolute adjectives exams test: *perfect, complete, round, square, ideal, extreme, chief, supreme, matchless, universal*.
-   - *a* before consonant sounds: *a useful book, a one-eyed man, a uniform*.
-   - *an* before vowel sounds: *an heir, an hour, an X-ray, an L-shaped room*.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: *unique*-এর ধ্বনি "ইউ", তাই *an* নয়, *a*। (a) বাদ।
+   - ধাপ ২: *very* আর *most* কম-বেশি বোঝায়। (b) ও (d) বাদ।
+   - ধাপ ৩: রইল (c) *This is a unique case.*
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *an unique case*: *u* অক্ষর দেখে *an* বসানো হয়েছে, ধ্বনি দেখা হয়নি।
+   - (b) *a very unique case*: article ঠিক, কিন্তু *very* বসেছে।
+   - (d) *the most unique case*: superlative বসেছে।
+
+   Merriam-Webster বলে, *unique* যখন "খুব অস্বাভাবিক" অর্থে ব্যবহৃত হয়, তখন *very unique* সাধারণ ইংরেজিতে চলে। পরীক্ষায় কিন্তু কড়া নিয়মটাই ধরা হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - *a* বসে: *a university, a European, a useful book, a one-eyed man, a uniform*।
+   - *an* বসে: *an hour, an honest man, an heir, an MBA, an X-ray*।
+   - কড়া নিয়মে কম-বেশি হয় না: *unique, perfect, complete, round, square, ideal, universal*।
 
    </blockquote>
    </details>
@@ -1453,36 +1978,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (D) The biriyani tastes no better than it looks.** It is the only option that keeps the meaning "taste and look are equally good" and uses the comparative pattern *no/not + comparative + than*.
+   **সঠিক উত্তর: (D) The biriyani tastes no better than it looks।** মূল বাক্যে স্বাদ আর চেহারা সমান ভালো; *no better than* সেই "সমান, বেশি নয়" অর্থটাই রাখে।
 
-   **What is being asked?** We must change a sentence from the **positive degree** (*as good as*) to the **comparative degree** (*better than*) **without changing its meaning**.
+   **আগে বেসিকটা বুঝি**
 
-   **The rule (positive → comparative)**
+   মূল বাক্যের অর্থ: "বিরিয়ানিটা দেখতে যত ভালো, খেতেও ততই ভালো।"
 
-   When the positive sentence says two things are **equal** (*A is as ... as B*), the comparative sentence says that **one is not more than the other**: *not* (or *no*) + comparative + *than*.
+   Adjective-এর তিনটি **degree** বা ধাপ আছে। *good*-এর বেলায়:
+
+   - **Positive:** good → *as good as* (সমান)
+   - **Comparative:** better → *better than* (একটির চেয়ে অন্যটি ভালো)
+   - **Superlative:** best (সবচেয়ে ভালো)
+
+   প্রশ্নে বলেছে comparative ব্যবহার করতে, কিন্তু অর্থ বদলানো যাবে না। সমস্যা হলো, *better than* বললেই অসমান হয়ে যায়। সমাধান: সামনে "না" বসিয়ে দেওয়া। "এর চেয়ে **বেশি ভালো নয়**" মানে দুটি সমান।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: *as good as* → comparative রূপ *better than*।
+   - ধাপ ২: সমান অর্থ রাখতে *no* যোগ করি: *no better than*।
+   - ধাপ ৩: *The biriyani tastes **no better than** it looks.*
+
+   বইয়ের নিয়মে সাধারণত দুই পাশও অদলবদল হয়: *John is as tall as Mike* → *Mike is not taller than John*। সেই হিসেবে হতো *The biriyani looks no better than it tastes*। এটি option-এ নেই, তাই সবচেয়ে কাছের উত্তর (D)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) *looks better than it tastes*: দেখতে বেশি ভালো, খেতে কম। সমান রইল না।
+   - (B) *tastes better than it looks*: খেতে বেশি ভালো। এটিও অসমান।
+   - (C) *both tastes and looks better*: কিসের চেয়ে ভালো? *than* নেই, তুলনা অসম্পূর্ণ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
 
    | Positive | Comparative |
    |---|---|
-   | Rahim is as tall as Karim. | Karim is not taller than Rahim. |
-   | Ram is as good as Shyam. | Shyam is not better than Ram. |
-   | The biriyani tastes as good as it looks. | The biriyani looks no better than it tastes. / The biriyani tastes no better than it looks. |
+   | A is as tall as B. | B is **not taller than** A. |
+   | B is not so tall as A. | A is **taller than** B. |
+   | No other boy is as tall as A. | A is taller than **any other** boy. |
+   | Very few boys are as tall as A. | A is taller than **most other** boys. |
 
-   - *good* → comparative *better* → superlative *best* (irregular adjective).
-   - **"no + comparative + than"** means "equal, not more". *He is no taller than his brother* = they are the same height.
-   - Grammar books usually also **swap the two sides** (*Karim is not taller than Rahim*). The strict textbook answer would be *The biriyani looks no better than it tastes*. That exact sentence is not printed, so the closest option that keeps the equal meaning is **(D)**.
-
-   **Why the other options are wrong**
-
-   - **(A) looks better than it tastes** — says the look is better than the taste. The original says they are equally good. Meaning changed.
-   - **(B) tastes better than it looks** — says the taste is better than the look. Meaning changed again.
-   - **(C) both tastes and looks better** — better than what? There is no second thing to compare with, so it is not a proper comparison.
-
-   **Remember for the exam**
-
-   - Positive (*as ... as*) → Comparative: use *not/no + comparative + than*, and usually swap the two sides.
-   - Positive with *No other ... as ... as* → Comparative with *... than any other ...*: *No other boy is as tall as Rahim* → *Rahim is taller than any other boy*.
-   - *not so ... as* (negative positive) → *comparative + than* with sides swapped: *Karim is not so tall as Rahim* → *Rahim is taller than Karim*.
-   - Irregular comparatives: good/well → better, bad → worse, many/much → more, little → less.
+   - অনিয়মিত রূপ: *good/well → better → best*, *bad → worse → worst*, *many/much → more → most*, *little → less → least*।
 
    </blockquote>
    </details>
@@ -1499,37 +2032,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (A) I, you and Shuma are guilty.** When a sentence admits a fault or guilt, the speaker names himself first (1-2-3 order), and a subject joined by *and* takes a plural verb (*are*).
+   **সঠিক উত্তর: (A) I, you and Shuma are guilty।** দোষ স্বীকারে নিজের নাম আগে আসে (1-2-3 ক্রম), আর তিনজন বলে verb হয় *are*।
 
-   **Person of a pronoun**
+   **আগে বেসিকটা বুঝি**
 
-   | Person | Who | Pronouns |
-   |---|---|---|
-   | First person (1) | the speaker | I, we |
-   | Second person (2) | the listener | you |
-   | Third person (3) | someone else | he, she, they, a name such as *Shuma* |
+   *guilty* মানে দোষী। প্রশ্নে দুটি জিনিস চাওয়া হয়েছে: pronoun-এর ক্রম আর ঠিক verb।
 
-   **The two orders used in exams**
+   ব্যাকরণে মানুষকে তিন **person**-এ ভাগ করা হয়:
 
-   - **Normal or good sense → 2-3-1** (politeness: honour the listener first, mention yourself last): *You, he and I are friends.*
-   - **Admitting a fault, guilt or blame → 1-2-3** (the speaker takes the blame first): *I, you and he are guilty.*
+   - **1st person** = বক্তা: *I*
+   - **2nd person** = শ্রোতা: *you*
+   - **3rd person** = অন্য কেউ: *he, she*, অথবা একটি নাম, যেমন *Shuma*
 
-   These orders are a **convention of politeness**, not a strict law of grammar, but Bangladeshi job exams test them as rules. This question clearly asks for the guilt order, with the first person first.
+   সাধারণ কথায় ভদ্রতা করে নিজেকে শেষে রাখা হয় (2-3-1)। কিন্তু দোষের বেলায় উল্টো: অন্যকে দোষ দেওয়ার আগে নিজের দোষ মেনে নেওয়াই ভদ্রতা। তাই ক্রম **1-2-3**।
 
-   **Subject-verb agreement:** two or more subjects joined by *and* make a **plural** subject, so the verb is *are*, not *is*.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong**
+   - ধাপ ১: *guilty* আছে, মানে দোষ স্বীকার। ক্রম 1-2-3।
+   - ধাপ ২: 1 = *I*, 2 = *you*, 3 = *Shuma*। পাওয়া গেল *I, you and Shuma*। (B) ও (C) বাদ।
+   - ধাপ ৩: *and* দিয়ে তিনজন জোড়া, অর্থাৎ plural। তাই *is* নয়, *are*। (D) বাদ।
 
-   - **(B) Shuma, you and I are guilty** — this is the 3-2-1 order; the speaker does not come first.
-   - **(C) Shuma, I and you are guilty** — a third person name comes first; not the 1-2-3 order.
-   - **(D) I, you and Shuma is guilty** — the order is right but the verb is wrong: a plural subject needs *are*.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
+   - (B) *Shuma, you and I are guilty*: ক্রম 3-2-1, বক্তা সবার শেষে।
+   - (C) *Shuma, I and you are guilty*: ক্রম 3-1-2, অন্যের নাম আগে।
+   - (D) *I, you and Shuma is guilty*: ক্রম ঠিক, কিন্তু তিনজনের সঙ্গে *is* বসেছে। পাশের *Shuma* দেখে এই ভুল হয়।
 
-   - Good work / neutral: **2-3-1** — *You, he and I will go.*
-   - Fault / guilt / blame: **1-2-3** — *I, you and he are to blame.*
-   - Plural pronouns follow the same idea: *We, you and they* for admitting fault; *You, they and we* otherwise.
-   - Subject joined by *and* → plural verb: *You, he and I **are** ...*
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ভালো বা সাধারণ কথা: **2-3-1**: *You, he and I will go.*
+   - দোষ স্বীকার: **1-2-3**: *I, you and he are to blame.*
+   - Plural pronoun-এ সাধারণত 1-2-3: *We, you and they*।
+   - *A, B and C* + plural verb (*are, were, have*)।
+   - এগুলো ভদ্রতার রীতি, তবে আমাদের পরীক্ষায় নিয়ম হিসেবে আসে।
 
    </blockquote>
    </details>
@@ -1548,27 +2083,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) to seeing.** In "look forward to", the word *to* is a **preposition**, not part of an infinitive. A preposition is followed by a noun or a gerund (*-ing* form), so we say "I am looking forward to seeing you."
+   **সঠিক উত্তর: (a) to seeing।** *look forward to*-এর *to* একটি preposition, তাই এর পরে verb বসে *-ing* রূপে।
 
-   *Look forward to* means to wait for something with pleasure. Its object can be a noun ("I look forward to the holidays") or a gerund ("I look forward to meeting you"). A quick test: if you can put a noun after *to*, then *to* is a preposition, and a verb after it must take *-ing*.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   *look forward to* মানে আনন্দের সঙ্গে অপেক্ষা করা। বাক্যটির অর্থ: "আপনার সঙ্গে দেখা হওয়ার অপেক্ষায় আছি।"
 
-   - **(b) seeing**: the phrase needs its *to*; "looking forward seeing" drops the preposition.
-   - **(c) to see**: treats *to* as an infinitive marker. This is the most common mistake.
-   - **(d) to have seen**: a perfect infinitive about the past, which makes no sense for a future meeting.
+   ইংরেজিতে *to* দুই রকম, গোলমালটা এখানেই:
 
-   **Remember for the exam** — phrases where *to* is a preposition, so they take V-ing:
+   | *to*-র ধরন | পরে কী বসে | উদাহরণ |
+   |---|---|---|
+   | Infinitive-এর *to* | verb-এর মূল রূপ | I want **to see** you. |
+   | Preposition *to* | noun বা V-ing | I look forward **to seeing** you. |
 
-   - look forward to doing
-   - be used to doing / get used to doing ("I am used to waking early")
-   - object to doing
-   - with a view to doing
-   - be accustomed to doing
-   - be committed to doing
-   - confess to doing
+   চেনার সহজ পরীক্ষা: *to*-র পরে *it* বা কোনো noun বসিয়ে দেখুন। *I look forward to **it*** ঠিক শোনায়, তাই এই *to* preposition। *I want to it* হয় না, তাই সেটি infinitive-এর *to*।
 
-   Compare: "I *used to* wake early" (past habit) takes the base verb.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: পুরো কথাটি *look forward **to***, তাই *to* লাগবেই।
+   - ধাপ ২: এই *to* preposition, তাই পরে *see* নয়, *seeing*।
+   - ধাপ ৩: *I am looking forward **to seeing** you.*
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) *seeing*: *to* বাদ পড়েছে।
+   - (c) *to see*: *to* দেখেই মূল verb বসানো হয়েছে। এটাই সবচেয়ে সাধারণ ভুল।
+   - (d) *to have seen*: এটি হয়ে যাওয়া কাজের রূপ, অথচ দেখা হবে সামনে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - এগুলোর *to*-ও preposition, পরে V-ing: *be used to, get used to, be accustomed to, object to, with a view to, be committed to, confess to*।
+   - *I **am used to** waking early.* = আমি ভোরে উঠতে অভ্যস্ত।
+   - *I **used to wake** early.* = আগে ভোরে উঠতাম (এখন উঠি না)। *am* না থাকলে মূল verb।
 
    </blockquote>
    </details>
@@ -1585,26 +2131,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) in.** The adjective *absorbed* always takes **in** when it means a person's full attention is on something: "The man is absorbed in meditation."
+   **সঠিক উত্তর: (a) in।** কোনো কাজে "মগ্ন" বোঝাতে *absorbed*-এর সঙ্গে *in* বসে: *absorbed in meditation*।
 
-   *Absorbed in* means *engrossed in* — so occupied with one thing that you forget everything around you. "He was absorbed in his work" and "She sat absorbed in thought" follow the same pattern.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   *absorb* মানে শুষে নেওয়া। Sponge যেমন পানি শুষে নেয়, তেমনি কোনো কাজ যখন মানুষের পুরো মনোযোগ শুষে নেয়, তখন সে সেই কাজে **absorbed**, অর্থাৎ মগ্ন। *meditation* মানে ধ্যান।
 
-   - **(b) by**: *absorbed by* is for the physical sense of soaking up ("Ink is absorbed by blotting paper").
-   - **(c) of**: "absorbed of" is not English.
-   - **(d) for**: "absorbed for" is not English.
+   বাক্যটির অর্থ: "লোকটি ধ্যানে মগ্ন।"
 
-   **Remember for the exam**
+   Adjective-এর সঙ্গে কোন preposition (*in, of, by*-এর মতো ছোট শব্দ) বসবে, তা প্রায়ই নির্দিষ্ট থাকে।
 
-   | Phrase | Meaning |
+   **মনে রাখার সহজ উপায়**
+
+   ভাবুন, লোকটির মন ধ্যানের **ভেতরে** ডুবে আছে। "ভেতরে" মানে *in*। "ডুবে থাকা" অর্থের আরও শব্দ একই *in* নেয়: *lost **in** thought*, *immersed **in** work*, *engrossed **in** a book*।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) *by*: *absorbed by* বসে যখন কেউ বা কিছু শুষে নিচ্ছে: *Water is absorbed **by** the sponge*। *I was absorbed by her story* কথাটিও ইংরেজিতে আছে, কিন্তু নিজে কোনো কাজে মগ্ন থাকার প্রচলিত জোড়া *absorbed in*, পরীক্ষাতেও এটিই চাওয়া হয়।
+   - (c) *of*: *absorbed of* হয় না।
+   - (d) *for*: *absorbed for* দিয়ে মগ্ন থাকা বোঝায় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Phrase | অর্থ |
    |---|---|
-   | absorbed in | fully occupied with |
-   | engrossed in | fully occupied with |
-   | lost in (thought) | deeply thinking |
-   | immersed in | deeply involved in |
-   | intent on | determined to do |
-   | devoted to | giving love or time to |
+   | absorbed in | মগ্ন |
+   | engrossed in | মগ্ন |
+   | immersed in | গভীরভাবে ডুবে থাকা |
+   | lost in (thought) | চিন্তায় হারিয়ে যাওয়া |
+   | intent on | কিছু করতে দৃঢ়সংকল্প |
+   | devoted to | নিবেদিত |
+
+   - উদাহরণ: *She was so absorbed in her book that she did not hear the bell.*
 
    </blockquote>
    </details>
@@ -1621,31 +2179,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) to.** The standard pattern is "indispensable **to** someone or something". So: "Sincere work is indispensable **to** our country."
+   **সঠিক উত্তর: (c) to।** *indispensable to* + যার জন্য জরুরি, এটিই এই প্রশ্নের প্রচলিত উত্তর: *indispensable to our country*।
 
-   **Why this is right**
+   **আগে বেসিকটা বুঝি**
 
-   *Indispensable* means "so important that you cannot do without it". Many adjectives are fixed with a particular preposition. Usage guides and adjective-preposition dictionaries list "indispensable to" as the standard pattern when the object is a person, a group or a country.
+   *indispensable* শব্দটি ভাঙলে সহজ হয়: *dispense with* মানে কোনো কিছু ছাড়াই চলা। সামনে *in-* (না) আর শেষে *-able* (যায় এমন)। তাই অর্থ "যা ছাড়া চলে না", অপরিহার্য।
 
-   "Indispensable **for**" is also seen, mainly before a purpose or goal: "Practice is indispensable for success." Because the object here is "our country" (not a purpose), "to" is the better and expected answer. (The question also has a small error: "Sincere work **are**" should be "Sincere work **is**", because "work" is uncountable.)
+   বাক্যটির অর্থ: "আন্তরিক কাজ আমাদের দেশের জন্য অপরিহার্য।"
 
-   **Why the other options are wrong**
+   বাংলায় "জন্য" শুনে *for* মনে আসে। কিন্তু "কার কাছে অপরিহার্য?" এভাবে ভাবলে *to* সহজে আসে।
 
-   - (a) for: not wrong in every context, but it is the weaker choice here. Use it mainly before a purpose ("indispensable for growth").
-   - (b) in: "indispensable in" is not the standard pattern for this meaning.
-   - (d) of: "indispensable of" is not used in English.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: Blank-এর পরে *our country*। এটি একটি দেশ, অর্থাৎ যার কাছে জিনিসটি জরুরি।
+   - ধাপ ২: ব্যক্তি, দল বা দেশের বেলায় বইয়ের প্রচলিত জোড়া *indispensable **to***।
+   - ধাপ ৩: *Sincere work is indispensable **to** our country.*
 
-   | Adjective | Preposition | Example |
+   (ছাপায় *work are* আছে। এই অর্থে *work* গোনা যায় না, তাই হবে *work **is***।)
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *for*: একেবারে ভুল নয়। Oxford dictionary *indispensable*-এর সঙ্গে *for, in, to* তিনটিই দেখায়। *for* বেশি মানায় উদ্দেশ্যের আগে: *indispensable for success*। দেশের বেলায় পরীক্ষার প্রত্যাশিত উত্তর *to*।
+   - (b) *in*: বসে কোনো কাজ বা ক্ষেত্রের **মধ্যে** জরুরি বোঝাতে, যেমন *indispensable in research*। কার কাছে জরুরি, তা বোঝায় না।
+   - (d) *of*: *indispensable of* হয় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Adjective | Preposition | অর্থ |
    |---|---|---|
-   | indispensable | to | Water is indispensable to life. |
-   | essential | to / for | Sleep is essential to health. |
-   | conducive | to | Calm is conducive to study. |
-   | averse | to | He is averse to hard work. |
-   | accustomed | to | She is accustomed to hard work. |
-   | beneficial | to | Exercise is beneficial to health. |
-   | devoid | of | He is devoid of common sense. |
+   | indispensable | to | অপরিহার্য |
+   | essential | to / for | অত্যাবশ্যক |
+   | beneficial | to | উপকারী |
+   | conducive | to | সহায়ক |
+   | accustomed | to | অভ্যস্ত |
+   | averse | to | অনিচ্ছুক |
+   | devoid | of | বর্জিত, শূন্য |
+
+   - *He is averse to hard work.* / *He is devoid of common sense.*
 
    </blockquote>
    </details>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="200" viewBox="0 0 820 200" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="820" height="200" fill="#ffffff"/>
+<text x="20" y="32" font-size="19" text-anchor="start" fill="#111" font-weight="bold">Priority অনুযায়ী ক্রম: P2, P5, P1, P3, P4</text>
+<rect x="30" y="55" width="40" height="56" rx="0" fill="#c8f0d0" stroke="#333" stroke-width="2"/>
+<text x="50" y="89.3" font-size="18" text-anchor="middle" fill="#111">P2</text>
+<rect x="70" y="55" width="200" height="56" rx="0" fill="#cfe2ff" stroke="#333" stroke-width="2"/>
+<text x="170" y="89.3" font-size="18" text-anchor="middle" fill="#111">P5</text>
+<rect x="270" y="55" width="400" height="56" rx="0" fill="#ffe0b8" stroke="#333" stroke-width="2"/>
+<text x="470" y="89.3" font-size="18" text-anchor="middle" fill="#111">P1</text>
+<rect x="670" y="55" width="80" height="56" rx="0" fill="#fff3b0" stroke="#333" stroke-width="2"/>
+<text x="710" y="89.3" font-size="18" text-anchor="middle" fill="#111">P3</text>
+<rect x="750" y="55" width="40" height="56" rx="0" fill="#e6d6ff" stroke="#333" stroke-width="2"/>
+<text x="770" y="89.3" font-size="18" text-anchor="middle" fill="#111">P4</text>
+<text x="30" y="133" font-size="17" text-anchor="middle" fill="#111">0</text>
+<text x="70" y="133" font-size="17" text-anchor="middle" fill="#111">1</text>
+<text x="270" y="133" font-size="17" text-anchor="middle" fill="#111">6</text>
+<text x="670" y="133" font-size="17" text-anchor="middle" fill="#111">16</text>
+<text x="750" y="133" font-size="17" text-anchor="middle" fill="#111">18</text>
+<text x="790" y="133" font-size="17" text-anchor="middle" fill="#111">19</text>
+<text x="30" y="175" font-size="17" text-anchor="start" fill="#111">box-এর ডান মাথার সংখ্যাটি ওই process-এর completion time</text>
+</svg>

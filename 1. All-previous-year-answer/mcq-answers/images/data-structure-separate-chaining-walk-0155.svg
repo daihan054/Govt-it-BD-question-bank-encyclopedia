@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="800" height="340" fill="#fff"/>
+<text x="95" y="69" font-size="17" fill="#0f172a" text-anchor="end">slot 0</text>
+<rect x="110" y="40" width="60" height="44" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<path d="M228.0 62.0 L218.3 56.7 L218.3 67.3 z" fill="#475569"/>
+<line x1="140" y1="62" x2="220.0" y2="62.0" stroke="#475569" stroke-width="2"/>
+<rect x="230" y="40" width="80" height="42" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="270.0" y="66.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">10</text>
+<text x="95" y="119" font-size="17" fill="#0f172a" text-anchor="end">slot 1</text>
+<rect x="110" y="90" width="60" height="44" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="210" y="119" font-size="16" fill="#64748b" text-anchor="middle">খালি</text>
+<text x="95" y="169" font-size="17" fill="#0f172a" text-anchor="end">slot 2</text>
+<rect x="110" y="140" width="60" height="44" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<path d="M228.0 162.0 L218.3 156.7 L218.3 167.3 z" fill="#475569"/>
+<line x1="140" y1="162" x2="220.0" y2="162.0" stroke="#475569" stroke-width="2"/>
+<rect x="230" y="140" width="80" height="42" rx="0" fill="#bbf7d0" stroke="#475569" stroke-width="1.5"/>
+<text x="270.0" y="166.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">12</text>
+<path d="M378.0 162.0 L368.3 156.7 L368.3 167.3 z" fill="#475569"/>
+<line x1="310" y1="162" x2="370.0" y2="162.0" stroke="#475569" stroke-width="2"/>
+<rect x="380" y="140" width="80" height="42" rx="0" fill="#bbf7d0" stroke="#475569" stroke-width="1.5"/>
+<text x="420.0" y="166.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">22</text>
+<path d="M528.0 162.0 L518.3 156.7 L518.3 167.3 z" fill="#475569"/>
+<line x1="460" y1="162" x2="520.0" y2="162.0" stroke="#475569" stroke-width="2"/>
+<rect x="530" y="140" width="80" height="42" rx="0" fill="#bbf7d0" stroke="#475569" stroke-width="1.5"/>
+<text x="570.0" y="166.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">32</text>
+<text x="95" y="219" font-size="17" fill="#0f172a" text-anchor="end">slot 3</text>
+<rect x="110" y="190" width="60" height="44" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="210" y="219" font-size="16" fill="#64748b" text-anchor="middle">খালি</text>
+<text x="95" y="269" font-size="17" fill="#0f172a" text-anchor="end">slot 4</text>
+<rect x="110" y="240" width="60" height="44" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<path d="M228.0 262.0 L218.3 256.7 L218.3 267.3 z" fill="#475569"/>
+<line x1="140" y1="262" x2="220.0" y2="262.0" stroke="#475569" stroke-width="2"/>
+<rect x="230" y="240" width="80" height="42" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="270.0" y="266.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">24</text>
+<text x="140" y="318" font-size="18" fill="#1d4ed8" text-anchor="middle" font-weight="bold">১. hash: slot 2</text>
+<text x="480" y="318" font-size="18" fill="#15803d" text-anchor="middle" font-weight="bold">২. chain ধরে একে একে মেলানো</text>
+</svg>

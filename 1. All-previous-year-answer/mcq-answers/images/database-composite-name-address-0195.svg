@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="300" viewBox="0 0 820 300" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="820" height="300" fill="#fff"/>
+<rect x="345" y="15" width="130" height="44" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="410.0" y="43.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">employee</text>
+<line x1="410" y1="59" x2="70" y2="112" stroke="#475569" stroke-width="2"/>
+<ellipse cx="70" cy="135" rx="62" ry="26" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+<text x="70" y="141" font-size="16" fill="#0f172a" text-anchor="middle" text-decoration="underline">ID</text>
+<line x1="410" y1="59" x2="230" y2="112" stroke="#475569" stroke-width="2"/>
+<ellipse cx="230" cy="135" rx="62" ry="26" fill="#dcfce7" stroke="#475569" stroke-width="1.5"/>
+<text x="230" y="141" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">name</text>
+<line x1="410" y1="59" x2="440" y2="112" stroke="#475569" stroke-width="2"/>
+<ellipse cx="440" cy="135" rx="62" ry="26" fill="#dcfce7" stroke="#475569" stroke-width="1.5"/>
+<text x="440" y="141" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">address</text>
+<line x1="410" y1="59" x2="600" y2="112" stroke="#475569" stroke-width="2"/>
+<ellipse cx="600" cy="135" rx="62" ry="26" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+<text x="600" y="141" font-size="16" fill="#0f172a" text-anchor="middle">birth_date</text>
+<line x1="410" y1="59" x2="750" y2="112" stroke="#475569" stroke-width="2"/>
+<ellipse cx="750" cy="135" rx="62" ry="26" fill="#fff" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="750" y="141" font-size="16" fill="#0f172a" text-anchor="middle">age</text>
+<line x1="230" y1="161" x2="145" y2="214" stroke="#475569" stroke-width="2"/>
+<ellipse cx="145" cy="238" rx="62" ry="24" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="145" y="244" font-size="16" fill="#0f172a" text-anchor="middle">first_name</text>
+<line x1="230" y1="161" x2="285" y2="214" stroke="#475569" stroke-width="2"/>
+<ellipse cx="285" cy="238" rx="62" ry="24" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="285" y="244" font-size="16" fill="#0f172a" text-anchor="middle">last_name</text>
+<line x1="440" y1="161" x2="430" y2="214" stroke="#475569" stroke-width="2"/>
+<ellipse cx="430" cy="238" rx="62" ry="24" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="430" y="244" font-size="16" fill="#0f172a" text-anchor="middle">city</text>
+<line x1="440" y1="161" x2="570" y2="214" stroke="#475569" stroke-width="2"/>
+<ellipse cx="570" cy="238" rx="62" ry="24" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="570" y="244" font-size="16" fill="#0f172a" text-anchor="middle">zip</text>
+<text x="360" y="290" font-size="16" fill="#0f172a" text-anchor="middle">সবুজ = composite, হলুদ = তার ছোট অংশ</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="260" viewBox="0 0 860 260" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="860" height="260" fill="#ffffff"/><rect x="10" y="90" width="180" height="70" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="100.0" y="119.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Network N</text>
+<text x="100.0" y="143.0" font-size="16" fill="#111827" text-anchor="middle">10.0.0.0</text>
+<circle cx="330" cy="125" r="36" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="330" y="131" font-size="22" fill="#111827" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="560" cy="125" r="36" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="560" y="131" font-size="22" fill="#111827" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="780" cy="125" r="36" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="780" y="131" font-size="22" fill="#111827" text-anchor="middle" font-weight="bold">C</text>
+<line x1="192" y1="125" x2="293.0" y2="125.0" stroke="#dc2626" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="243" y="110" font-size="26" fill="#dc2626" text-anchor="middle" font-weight="bold">✕</text>
+<line x1="368" y1="125" x2="514.0" y2="125.0" stroke="#ea580c" stroke-width="2.5"/>
+<polygon points="522,125 511.0,131.0 511.0,119.0" fill="#ea580c"/>
+<line x1="598" y1="125" x2="734.0" y2="125.0" stroke="#ea580c" stroke-width="2.5"/>
+<polygon points="742,125 731.0,131.0 731.0,119.0" fill="#ea580c"/>
+<text x="445" y="85" font-size="20" fill="#ea580c" text-anchor="middle" font-weight="bold">N = 16</text>
+<text x="670" y="85" font-size="20" fill="#ea580c" text-anchor="middle" font-weight="bold">N = 16</text>
+<text x="243" y="190" font-size="17" fill="#dc2626" text-anchor="middle">link নষ্ট</text>
+<text x="560" y="200" font-size="19" fill="#111827" text-anchor="middle" font-weight="bold">16 = infinity = "ওই পথ আর নেই"</text></svg>

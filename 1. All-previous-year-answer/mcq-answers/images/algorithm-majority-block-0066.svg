@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="250" viewBox="0 0 860 250" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="860" height="250" fill="#ffffff"/>
+<text x="430" y="32" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">n = 9, তাই 4.5-এর বেশি বার, মানে অন্তত 5 বার লাগবে</text>
+<rect x="70" y="100" width="76" height="56" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<text x="108.0" y="136.4" font-size="24" fill="#1c2434" text-anchor="middle">2</text>
+<text x="108" y="90" font-size="17" fill="#475569" text-anchor="middle">0</text>
+<rect x="152" y="100" width="76" height="56" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="190.0" y="136.4" font-size="24" fill="#1c2434" text-anchor="middle" font-weight="bold">3</text>
+<text x="190" y="90" font-size="17" fill="#475569" text-anchor="middle">1</text>
+<rect x="234" y="100" width="76" height="56" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="272.0" y="136.4" font-size="24" fill="#1c2434" text-anchor="middle" font-weight="bold">3</text>
+<text x="272" y="90" font-size="17" fill="#475569" text-anchor="middle">2</text>
+<rect x="316" y="100" width="76" height="56" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="354.0" y="136.4" font-size="24" fill="#1c2434" text-anchor="middle" font-weight="bold">3</text>
+<text x="354" y="90" font-size="17" fill="#475569" text-anchor="middle">3</text>
+<rect x="398" y="100" width="76" height="56" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="436.0" y="136.4" font-size="24" fill="#1c2434" text-anchor="middle" font-weight="bold">3</text>
+<text x="436" y="90" font-size="17" fill="#475569" text-anchor="middle">4</text>
+<rect x="480" y="100" width="76" height="56" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="518.0" y="136.4" font-size="24" fill="#1c2434" text-anchor="middle" font-weight="bold">3</text>
+<text x="518" y="90" font-size="17" fill="#475569" text-anchor="middle">5</text>
+<rect x="562" y="100" width="76" height="56" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<text x="600.0" y="136.4" font-size="24" fill="#1c2434" text-anchor="middle">8</text>
+<text x="600" y="90" font-size="17" fill="#475569" text-anchor="middle">6</text>
+<rect x="644" y="100" width="76" height="56" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<text x="682.0" y="136.4" font-size="24" fill="#1c2434" text-anchor="middle">9</text>
+<text x="682" y="90" font-size="17" fill="#475569" text-anchor="middle">7</text>
+<rect x="726" y="100" width="76" height="56" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<text x="764.0" y="136.4" font-size="24" fill="#1c2434" text-anchor="middle">9</text>
+<text x="764" y="90" font-size="17" fill="#475569" text-anchor="middle">8</text>
+<text x="20" y="90" font-size="16" fill="#475569" text-anchor="start">index</text>
+<line x1="436.0" y1="215.0" x2="436.0" y2="162.0" stroke="#b45309" stroke-width="2.5"/>
+<polygon points="436.0,162.0 430.8,172.8 441.2,172.8" fill="#b45309"/>
+<text x="436" y="238" font-size="18" fill="#b45309" text-anchor="middle" font-weight="bold">মাঝের ঘর</text>
+<line x1="190.0" y1="215.0" x2="190.0" y2="162.0" stroke="#15803d" stroke-width="2.5"/>
+<polygon points="190.0,162.0 184.8,172.8 195.2,172.8" fill="#15803d"/>
+<text x="190" y="238" font-size="18" fill="#15803d" text-anchor="middle" font-weight="bold">প্রথম 3: index 1</text>
+<line x1="518.0" y1="215.0" x2="518.0" y2="162.0" stroke="#15803d" stroke-width="2.5"/>
+<polygon points="518.0,162.0 512.8,172.8 523.2,172.8" fill="#15803d"/>
+<text x="640" y="238" font-size="18" fill="#15803d" text-anchor="middle" font-weight="bold">1 + 4 = 5 নম্বরেও 3</text>
+</svg>

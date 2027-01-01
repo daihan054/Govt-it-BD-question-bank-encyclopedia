@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="300" viewBox="0 0 740 300" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="740" height="300" fill="#fff"/>
+<rect x="280" y="20" width="180" height="70" rx="8" fill="#bbf7d0" stroke="#15803d" stroke-width="2.5"/>
+<text x="370.0" y="49.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">Node: লেখা</text>
+<text x="370.0" y="73.0" font-size="16" fill="#0f172a" text-anchor="middle">বাংলাদেশ</text>
+<rect x="40" y="180" width="180" height="70" rx="8" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="130.0" y="209.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">Node: ছবি</text>
+<text x="130.0" y="233.0" font-size="16" fill="#0f172a" text-anchor="middle">শহীদ মিনার</text>
+<rect x="280" y="180" width="180" height="70" rx="8" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="370.0" y="209.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">Node: video</text>
+<text x="370.0" y="233.0" font-size="16" fill="#0f172a" text-anchor="middle">১৬ ডিসেম্বর</text>
+<rect x="520" y="180" width="180" height="70" rx="8" fill="#ede9fe" stroke="#475569" stroke-width="1.5"/>
+<text x="610.0" y="209.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">Node: sound</text>
+<text x="610.0" y="233.0" font-size="16" fill="#0f172a" text-anchor="middle">জাতীয় সংগীত</text>
+<line x1="292.3" y1="96.7" x2="167.7" y2="173.3" stroke="#1d4ed8" stroke-width="2.2"/>
+<path d="M160.0 178.0 L171.9 176.8 L166.5 167.9 z" fill="#1d4ed8"/>
+<path d="M300.0 92.0 L288.1 93.2 L293.5 102.1 z" fill="#1d4ed8"/>
+<line x1="370.0" y1="92.0" x2="370.0" y2="169.0" stroke="#1d4ed8" stroke-width="2.2"/>
+<path d="M370.0 178.0 L375.2 167.2 L364.8 167.2 z" fill="#1d4ed8"/>
+<line x1="440.0" y1="92.0" x2="572.3" y2="173.3" stroke="#1d4ed8" stroke-width="2.2"/>
+<path d="M580.0 178.0 L573.5 167.9 L568.1 176.8 z" fill="#1d4ed8"/>
+<line x1="222.0" y1="215.0" x2="269.0" y2="215.0" stroke="#1d4ed8" stroke-width="2.2"/>
+<path d="M278.0 215.0 L267.2 209.8 L267.2 220.2 z" fill="#1d4ed8"/>
+<line x1="462.0" y1="215.0" x2="509.0" y2="215.0" stroke="#1d4ed8" stroke-width="2.2"/>
+<path d="M518.0 215.0 L507.2 209.8 L507.2 220.2 z" fill="#1d4ed8"/>
+<text x="180" y="125" font-size="17" fill="#1d4ed8" text-anchor="middle" font-weight="bold">link</text>
+<text x="565" y="125" font-size="17" fill="#1d4ed8" text-anchor="middle" font-weight="bold">link</text>
+<text x="370" y="284" font-size="16" fill="#475569" text-anchor="middle">তীর ধরে এক node থেকে আরেক node-এ যাওয়া যায়</text>
+</svg>

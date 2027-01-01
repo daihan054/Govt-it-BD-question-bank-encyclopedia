@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="400" viewBox="0 0 680 400" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="18">
+<rect width="680" height="400" fill="#fff"/>
+<path d="M80 40V330H640" fill="none" stroke="#334155" stroke-width="3"/>
+<path d="M80 330L600 46" stroke="#2563eb" stroke-width="4"/>
+<path d="M180 66L200 110L220 141L240 165L260 183L280 198L300 210L340 228L380 242L440 257L520 270L600 279" fill="none" stroke="#ea580c" stroke-width="4" stroke-linejoin="round"/>
+<path d="M300 210V330" stroke="#16a34a" stroke-width="3" stroke-dasharray="7 5"/>
+<circle cx="300" cy="210" r="8" fill="#16a34a"/>
+<text x="300" y="356" text-anchor="middle" font-weight="bold" fill="#15803d">resonant frequency</text>
+<text x="266" y="217" text-anchor="end" font-weight="bold" fill="#15803d">XL = XC</text>
+<text x="440" y="96" text-anchor="end" fill="#1d4ed8" font-weight="bold">XL (f বাড়লে বাড়ে)</text>
+<text x="630" y="306" text-anchor="end" fill="#c2410c" font-weight="bold">XC (f বাড়লে কমে)</text>
+<text x="640" y="356" text-anchor="end">frequency f</text>
+<text x="80" y="28" text-anchor="middle">বাধা (Ω)</text>
+</svg>

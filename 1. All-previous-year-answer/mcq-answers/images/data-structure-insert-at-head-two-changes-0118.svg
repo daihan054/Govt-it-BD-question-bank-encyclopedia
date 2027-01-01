@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="300" viewBox="0 0 800 300" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="800" height="300" fill="#fff"/>
+<text x="20" y="30" font-size="18" fill="#1d4ed8" text-anchor="start" font-weight="bold">আগে</text>
+<text x="210" y="30" font-size="17" fill="#1d4ed8" text-anchor="middle" font-weight="bold">head</text>
+<path d="M210.0 58.0 L215.3 48.3 L204.7 48.3 z" fill="#1d4ed8"/>
+<line x1="210" y1="38" x2="210.0" y2="50.0" stroke="#1d4ed8" stroke-width="2.5"/>
+<rect x="180" y="60" width="52" height="44" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="206.0" y="87.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">20</text>
+<rect x="232" y="60" width="48" height="44" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="256.0" y="87.6" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold"></text>
+<path d="M368.0 82.0 L358.3 76.7 L358.3 87.3 z" fill="#475569"/>
+<line x1="256" y1="82" x2="360.0" y2="82.0" stroke="#475569" stroke-width="2"/>
+<rect x="370" y="60" width="52" height="44" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="396.0" y="87.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">30</text>
+<rect x="422" y="60" width="48" height="44" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="446.0" y="87.6" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold"></text>
+<path d="M558.0 82.0 L548.3 76.7 L548.3 87.3 z" fill="#475569"/>
+<line x1="446" y1="82" x2="550.0" y2="82.0" stroke="#475569" stroke-width="2"/>
+<rect x="560" y="60" width="52" height="44" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="586.0" y="87.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">40</text>
+<rect x="612" y="60" width="48" height="44" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="636.0" y="87.6" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold"></text>
+<path d="M690.0 82.0 L680.3 76.7 L680.3 87.3 z" fill="#475569"/>
+<line x1="636" y1="82" x2="682.0" y2="82.0" stroke="#475569" stroke-width="2"/>
+<text x="722" y="88" font-size="17" fill="#0f172a" text-anchor="middle">NULL</text>
+<text x="20" y="160" font-size="18" fill="#1d4ed8" text-anchor="start" font-weight="bold">পরে</text>
+<text x="40" y="186" font-size="17" fill="#b91c1c" text-anchor="middle" font-weight="bold">head</text>
+<path d="M66.0 218.0 L71.3 208.3 L60.7 208.3 z" fill="#b91c1c"/>
+<line x1="66" y1="190" x2="66.0" y2="210.0" stroke="#b91c1c" stroke-width="3"/>
+<rect x="20" y="220" width="52" height="44" rx="0" fill="#bbf7d0" stroke="#475569" stroke-width="1.5"/>
+<text x="46.0" y="247.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">10</text>
+<rect x="72" y="220" width="48" height="44" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="96.0" y="247.6" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold"></text>
+<path d="M178.0 242.0 L168.3 236.7 L168.3 247.3 z" fill="#15803d"/>
+<line x1="96" y1="242" x2="170.0" y2="242.0" stroke="#15803d" stroke-width="3"/>
+<rect x="180" y="220" width="52" height="44" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="206.0" y="247.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">20</text>
+<rect x="232" y="220" width="48" height="44" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="256.0" y="247.6" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold"></text>
+<path d="M368.0 242.0 L358.3 236.7 L358.3 247.3 z" fill="#475569"/>
+<line x1="256" y1="242" x2="360.0" y2="242.0" stroke="#475569" stroke-width="2"/>
+<rect x="370" y="220" width="52" height="44" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="396.0" y="247.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">30</text>
+<rect x="422" y="220" width="48" height="44" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="446.0" y="247.6" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold"></text>
+<path d="M558.0 242.0 L548.3 236.7 L548.3 247.3 z" fill="#475569"/>
+<line x1="446" y1="242" x2="550.0" y2="242.0" stroke="#475569" stroke-width="2"/>
+<rect x="560" y="220" width="52" height="44" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="586.0" y="247.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">40</text>
+<rect x="612" y="220" width="48" height="44" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="636.0" y="247.6" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold"></text>
+<path d="M690.0 242.0 L680.3 236.7 L680.3 247.3 z" fill="#475569"/>
+<line x1="636" y1="242" x2="682.0" y2="242.0" stroke="#475569" stroke-width="2"/>
+<text x="722" y="248" font-size="17" fill="#0f172a" text-anchor="middle">NULL</text>
+<text x="140" y="206" font-size="16" fill="#15803d" text-anchor="start" font-weight="bold">বদল ১: next</text>
+<text x="82" y="176" font-size="16" fill="#b91c1c" text-anchor="start" font-weight="bold">বদল ২: head সরল</text>
+</svg>

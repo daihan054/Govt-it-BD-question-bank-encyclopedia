@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="330" viewBox="0 0 780 330" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="780" height="330" fill="#ffffff"/>
+<text x="390" y="28" font-size="18" fill="#222" text-anchor="middle">Memory-তে একই 8টি bit</text>
+<rect x="210" y="42" width="45" height="40" fill="#fff3b0" stroke="#444" stroke-width="1.5"/>
+<text x="232.5" y="70" font-size="22" fill="#222" text-anchor="middle" font-weight="bold">1</text>
+<rect x="255" y="42" width="45" height="40" fill="#fff3b0" stroke="#444" stroke-width="1.5"/>
+<text x="277.5" y="70" font-size="22" fill="#222" text-anchor="middle" font-weight="bold">0</text>
+<rect x="300" y="42" width="45" height="40" fill="#fff3b0" stroke="#444" stroke-width="1.5"/>
+<text x="322.5" y="70" font-size="22" fill="#222" text-anchor="middle" font-weight="bold">1</text>
+<rect x="345" y="42" width="45" height="40" fill="#fff3b0" stroke="#444" stroke-width="1.5"/>
+<text x="367.5" y="70" font-size="22" fill="#222" text-anchor="middle" font-weight="bold">1</text>
+<rect x="390" y="42" width="45" height="40" fill="#fff3b0" stroke="#444" stroke-width="1.5"/>
+<text x="412.5" y="70" font-size="22" fill="#222" text-anchor="middle" font-weight="bold">0</text>
+<rect x="435" y="42" width="45" height="40" fill="#fff3b0" stroke="#444" stroke-width="1.5"/>
+<text x="457.5" y="70" font-size="22" fill="#222" text-anchor="middle" font-weight="bold">0</text>
+<rect x="480" y="42" width="45" height="40" fill="#fff3b0" stroke="#444" stroke-width="1.5"/>
+<text x="502.5" y="70" font-size="22" fill="#222" text-anchor="middle" font-weight="bold">1</text>
+<rect x="525" y="42" width="45" height="40" fill="#fff3b0" stroke="#444" stroke-width="1.5"/>
+<text x="547.5" y="70" font-size="22" fill="#222" text-anchor="middle" font-weight="bold">1</text>
+<line x1="390" y1="84" x2="135" y2="146" stroke="#666" stroke-width="2"/>
+<rect x="20" y="148" width="230" height="150" fill="#cfe3ff" stroke="#444" stroke-width="1.5"/>
+<text x="135" y="180" font-size="19" fill="#222" text-anchor="middle" font-weight="bold">Unsigned</text>
+<text x="135" y="232" font-size="36" fill="#222" text-anchor="middle" font-weight="bold">179</text>
+<text x="135" y="275" font-size="17" fill="#222" text-anchor="middle">128+32+16+2+1</text>
+<line x1="390" y1="84" x2="390" y2="146" stroke="#666" stroke-width="2"/>
+<rect x="275" y="148" width="230" height="150" fill="#c8e6c9" stroke="#444" stroke-width="1.5"/>
+<text x="390" y="180" font-size="19" fill="#222" text-anchor="middle" font-weight="bold">Hexadecimal</text>
+<text x="390" y="232" font-size="36" fill="#222" text-anchor="middle" font-weight="bold">B3</text>
+<text x="390" y="275" font-size="17" fill="#222" text-anchor="middle">1011 = B, 0011 = 3</text>
+<line x1="390" y1="84" x2="645" y2="146" stroke="#666" stroke-width="2"/>
+<rect x="530" y="148" width="230" height="150" fill="#ffcdd2" stroke="#444" stroke-width="1.5"/>
+<text x="645" y="180" font-size="19" fill="#222" text-anchor="middle" font-weight="bold">Signed (2's comp.)</text>
+<text x="645" y="232" font-size="36" fill="#222" text-anchor="middle" font-weight="bold">-77</text>
+<text x="645" y="275" font-size="17" fill="#222" text-anchor="middle">179 - 256</text>
+</svg>

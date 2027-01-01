@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="400" viewBox="0 0 700 400" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="18">
+<rect width="700" height="400" fill="#fff"/>
+<circle cx="200" cy="200" r="170" fill="#cbd5e1" stroke="#334155" stroke-width="3"/>
+<circle cx="200" cy="200" r="108" fill="#fff" stroke="#334155" stroke-width="2"/>
+<g fill="#f59e0b" stroke="#92400e" stroke-width="2"><circle cx="200" cy="78" r="13"/><circle cx="286" cy="114" r="13"/><circle cx="322" cy="200" r="13"/><circle cx="286" cy="286" r="13"/><circle cx="200" cy="322" r="13"/><circle cx="114" cy="286" r="13"/><circle cx="78" cy="200" r="13"/><circle cx="114" cy="114" r="13"/></g>
+<circle cx="200" cy="200" r="88" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+<circle cx="200" cy="200" r="14" fill="#64748b"/>
+<text x="200" y="166" text-anchor="middle" font-weight="bold" fill="#1e3a8a">Rotor (ঘোরে)</text>
+<path d="M330 88L420 70M299 114L420 150M293 230L420 230M212 208L420 310" stroke="#334155" stroke-width="2"/>
+<text x="428" y="76" font-weight="bold">Stator (স্থির অংশ)</text>
+<text x="428" y="156" font-weight="bold" fill="#b45309">Stator winding: slot-এর ভিতর</text>
+<text x="428" y="236">Air gap (ফাঁকা জায়গা)</text>
+<text x="428" y="316">Shaft</text>
+</svg>

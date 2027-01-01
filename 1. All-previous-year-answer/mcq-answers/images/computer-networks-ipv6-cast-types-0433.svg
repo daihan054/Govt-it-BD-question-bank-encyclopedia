@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="300" viewBox="0 0 860 300" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="860" height="300" fill="#ffffff"/><rect x="10" y="10" width="200" height="280" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="110" y="40" font-size="20" fill="#16a34a" text-anchor="middle" font-weight="bold">Unicast</text>
+<text x="110" y="66" font-size="16" fill="#111827" text-anchor="middle">একজনকে</text>
+<circle cx="40" cy="170" r="17" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="40" y="176" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">S</text>
+<circle cx="174" cy="98" r="15" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="174" y="104" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold"></text>
+<line x1="58" y1="170" x2="147.4" y2="142.4" stroke="#16a34a" stroke-width="2.5"/>
+<polygon points="155,140 146.3,149.0 142.7,137.5" fill="#16a34a"/>
+<circle cx="174" cy="140" r="15" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="174" y="146" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold"></text>
+<circle cx="174" cy="182" r="15" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="174" y="188" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold"></text>
+<circle cx="174" cy="224" r="15" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="174" y="230" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold"></text>
+<text x="110" y="276" font-size="18" fill="#16a34a" text-anchor="middle" font-weight="bold">IPv6-এ আছে</text>
+<rect x="223" y="10" width="200" height="280" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="323" y="40" font-size="20" fill="#16a34a" text-anchor="middle" font-weight="bold">Multicast</text>
+<text x="323" y="66" font-size="16" fill="#111827" text-anchor="middle">group-এর সবাইকে</text>
+<circle cx="253" cy="170" r="17" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="253" y="176" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">S</text>
+<line x1="271" y1="170" x2="361.6" y2="102.8" stroke="#16a34a" stroke-width="2.5"/>
+<polygon points="368,98 362.7,109.4 355.6,99.7" fill="#16a34a"/>
+<circle cx="387" cy="98" r="15" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="387" y="104" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold"></text>
+<circle cx="387" cy="140" r="15" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="387" y="146" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold"></text>
+<line x1="271" y1="170" x2="360.1" y2="181.0" stroke="#16a34a" stroke-width="2.5"/>
+<polygon points="368,182 356.3,186.6 357.8,174.7" fill="#16a34a"/>
+<circle cx="387" cy="182" r="15" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="387" y="188" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold"></text>
+<circle cx="387" cy="224" r="15" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="387" y="230" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold"></text>
+<text x="323" y="276" font-size="18" fill="#16a34a" text-anchor="middle" font-weight="bold">IPv6-এ আছে</text>
+<rect x="436" y="10" width="200" height="280" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="536" y="40" font-size="20" fill="#16a34a" text-anchor="middle" font-weight="bold">Anycast</text>
+<text x="536" y="66" font-size="16" fill="#111827" text-anchor="middle">সবচেয়ে কাছের জনকে</text>
+<circle cx="466" cy="170" r="17" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="466" y="176" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">S</text>
+<line x1="484" y1="170" x2="574.6" y2="102.8" stroke="#16a34a" stroke-width="2.5"/>
+<polygon points="581,98 575.7,109.4 568.6,99.7" fill="#16a34a"/>
+<circle cx="600" cy="98" r="15" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="600" y="104" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold"></text>
+<circle cx="600" cy="140" r="15" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="600" y="146" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold"></text>
+<circle cx="600" cy="182" r="15" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="600" y="188" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold"></text>
+<circle cx="600" cy="224" r="15" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="600" y="230" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold"></text>
+<text x="536" y="276" font-size="18" fill="#16a34a" text-anchor="middle" font-weight="bold">IPv6-এ আছে</text>
+<rect x="649" y="10" width="200" height="280" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="749" y="40" font-size="20" fill="#dc2626" text-anchor="middle" font-weight="bold">Broadcast</text>
+<text x="749" y="66" font-size="16" fill="#111827" text-anchor="middle">network-এর সবাইকে</text>
+<circle cx="679" cy="170" r="17" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="679" y="176" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">S</text>
+<line x1="697" y1="170" x2="787.6" y2="102.8" stroke="#dc2626" stroke-width="2.5"/>
+<polygon points="794,98 788.7,109.4 781.6,99.7" fill="#dc2626"/>
+<circle cx="813" cy="98" r="15" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="813" y="104" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold"></text>
+<line x1="697" y1="170" x2="786.4" y2="142.4" stroke="#dc2626" stroke-width="2.5"/>
+<polygon points="794,140 785.3,149.0 781.7,137.5" fill="#dc2626"/>
+<circle cx="813" cy="140" r="15" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="813" y="146" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold"></text>
+<line x1="697" y1="170" x2="786.1" y2="181.0" stroke="#dc2626" stroke-width="2.5"/>
+<polygon points="794,182 782.3,186.6 783.8,174.7" fill="#dc2626"/>
+<circle cx="813" cy="182" r="15" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="813" y="188" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold"></text>
+<line x1="697" y1="170" x2="787.0" y2="220.1" stroke="#dc2626" stroke-width="2.5"/>
+<polygon points="794,224 781.5,223.9 787.3,213.4" fill="#dc2626"/>
+<circle cx="813" cy="224" r="15" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="813" y="230" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold"></text>
+<text x="749" y="276" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">IPv6-এ নেই</text></svg>

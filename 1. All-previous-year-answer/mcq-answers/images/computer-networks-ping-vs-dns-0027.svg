@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="800" height="400" fill="#ffffff"/><text x="20" y="30" font-size="18" fill="#16a34a" text-anchor="start" font-weight="bold">পরীক্ষা ১: ping 8.8.8.8 (নাম নেই, সরাসরি IP)</text>
+<rect x="20" y="50" width="120" height="60" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="80.0" y="86.3" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">PC</text>
+<rect x="230" y="50" width="130" height="60" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="295.0" y="86.3" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Router</text>
+<rect x="450" y="50" width="130" height="60" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="515.0" y="86.3" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">ISP</text>
+<rect x="670" y="50" width="120" height="60" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="730.0" y="86.3" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">8.8.8.8</text>
+<line x1="140" y1="80" x2="220.0" y2="80.0" stroke="#16a34a" stroke-width="2.5"/><polygon points="228.0,80.0 218.1,75.2 218.1,84.8" fill="#16a34a"/>
+<line x1="360" y1="80" x2="440.0" y2="80.0" stroke="#16a34a" stroke-width="2.5"/><polygon points="448.0,80.0 438.1,75.2 438.1,84.8" fill="#16a34a"/>
+<line x1="580" y1="80" x2="660.0" y2="80.0" stroke="#16a34a" stroke-width="2.5"/><polygon points="668.0,80.0 658.1,75.2 658.1,84.8" fill="#16a34a"/>
+<text x="400" y="140" font-size="18" fill="#16a34a" text-anchor="middle" font-weight="bold">reply এল: পুরো রাস্তা ঠিক</text>
+<text x="20" y="200" font-size="18" fill="#dc2626" text-anchor="start" font-weight="bold">পরীক্ষা ২: www.google.com (আগে নাম থেকে IP লাগবে)</text>
+<rect x="20" y="225" width="120" height="60" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="80.0" y="261.3" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">PC</text>
+<rect x="330" y="225" width="170" height="60" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="4"/><text x="415.0" y="249.3" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">DNS server</text><text x="415.0" y="273.3" font-size="16" fill="#111827" text-anchor="middle">উত্তর নেই</text>
+<rect x="660" y="225" width="130" height="60" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/><text x="725.0" y="261.3" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Google</text>
+<line x1="140" y1="255" x2="320.0" y2="255.0" stroke="#dc2626" stroke-width="2.5"/><polygon points="328.0,255.0 318.1,250.2 318.1,259.8" fill="#dc2626"/>
+<text x="234" y="243" font-size="17" fill="#111827" text-anchor="middle">IP কত?</text>
+<line x1="500" y1="255" x2="655" y2="255" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="578" y="243" font-size="16" fill="#111827" text-anchor="middle">যাওয়াই হলো না</text>
+<text x="400" y="335" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">IP জানা গেল না, তাই site খুলল না</text>
+<text x="400" y="370" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">সমস্যা: DNS</text></svg>

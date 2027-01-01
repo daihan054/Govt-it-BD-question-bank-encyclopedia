@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="220" viewBox="0 0 860 220" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="860" height="220" fill="#ffffff"/>
+<rect x="20" y="50" width="175" height="120" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<text x="107.5" y="91.1" font-size="18" fill="#1c2434" text-anchor="middle" font-weight="bold">α  Alpha</text>
+<text x="107.5" y="116.3" font-size="18" fill="#1c2434" text-anchor="middle">ভেতরের লোক</text>
+<text x="107.5" y="141.5" font-size="18" fill="#1c2434" text-anchor="middle">সাজানো পরিবেশ</text>
+<path d="M199 110L218 110" stroke="#64748b" stroke-width="3" fill="none"/>
+<polygon points="231.0,110.0 218.0,117.0 218.0,103.0" fill="#64748b"/>
+<rect x="235" y="50" width="175" height="120" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<text x="322.5" y="91.1" font-size="18" fill="#1c2434" text-anchor="middle" font-weight="bold">β  Beta</text>
+<text x="322.5" y="116.3" font-size="18" fill="#1c2434" text-anchor="middle">আসল user</text>
+<text x="322.5" y="141.5" font-size="18" fill="#1c2434" text-anchor="middle">আসল পরিবেশ</text>
+<path d="M414 110L433 110" stroke="#64748b" stroke-width="3" fill="none"/>
+<polygon points="446.0,110.0 433.0,117.0 433.0,103.0" fill="#64748b"/>
+<rect x="450" y="50" width="175" height="120" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="4"/>
+<text x="537.5" y="91.1" font-size="18" fill="#1c2434" text-anchor="middle" font-weight="bold">γ  Gamma</text>
+<text x="537.5" y="116.3" font-size="18" fill="#1c2434" text-anchor="middle">শেষ প্রস্তুতি</text>
+<text x="537.5" y="141.5" font-size="18" fill="#1c2434" text-anchor="middle">যাচাই</text>
+<path d="M629 110L648 110" stroke="#64748b" stroke-width="3" fill="none"/>
+<polygon points="661.0,110.0 648.0,117.0 648.0,103.0" fill="#64748b"/>
+<rect x="665" y="50" width="175" height="120" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="752.5" y="91.1" font-size="18" fill="#1c2434" text-anchor="middle" font-weight="bold">Release</text>
+<text x="752.5" y="116.3" font-size="18" fill="#1c2434" text-anchor="middle">সবার জন্য</text>
+<text x="752.5" y="141.5" font-size="18" fill="#1c2434" text-anchor="middle">ছাড়া হলো</text>
+</svg>

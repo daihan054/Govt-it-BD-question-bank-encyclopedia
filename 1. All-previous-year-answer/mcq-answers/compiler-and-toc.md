@@ -22,31 +22,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) SQL.** Standard SQL is a *declarative query language*: you describe **what** data you want, and the database decides **how** to get it. Classic SQL is not *Turing-complete*, so it is the "non-Turing machine type" language here.
+   **সঠিক উত্তর: (গ) SQL।** SQL দিয়ে database-কে প্রশ্ন করা যায়, কিন্তু সাধারণ SQL দিয়ে যেকোনো program লেখা যায় না।
 
-   A language is **Turing-complete** when it can compute anything a Turing machine can compute. In practice this needs three things: storing data in variables, making decisions (`if`), and looping without a fixed limit (`while` or recursion). Python, Java and C++ have all three, so they are Turing-complete *general-purpose* languages.
+   **আগে বেসিকটা বুঝি**
 
-   Plain SQL only selects, filters, joins and groups rows of tables. It has no general loop, so it cannot express every algorithm. That is why it is called a *domain-specific* language — made for one job, querying databases.
+   - **Turing machine** হলো কাগজে-কলমে কল্পনা করা একটি খুব সরল computer। যে হিসাব ধাপে ধাপে নিয়ম মেনে করা যায়, তা এই machine-ও করতে পারে।
+   - যে language দিয়ে Turing machine-এর সব কাজ করা যায়, তাকে বলে **Turing-complete**। সহজ করে বললে, এতে তিনটি জিনিস থাকে: মান জমা রাখা (variable), সিদ্ধান্ত নেওয়া (`if`), আর যতবার দরকার ততবার একই কাজ করা (`while` loop বা recursion)।
+   - প্রশ্নের "non-turing machine type" মানে এমন language, যা Turing-complete **নয়**।
 
-   One note: the 1999 SQL standard added `WITH RECURSIVE` (recursive queries), and with it SQL can in theory be Turing-complete. Exams still follow the classic view: SQL = non-Turing-complete query language.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Why the other options are wrong:
+   SQL-এ আমরা এমন লিখি:
 
-   - **Python** — general-purpose, has loops and recursion, so it is Turing-complete.
-   - **Java** — general-purpose, object-oriented, Turing-complete.
-   - **C++** — general-purpose, Turing-complete.
+   ```sql
+   SELECT name FROM student WHERE marks > 80;
+   ```
 
-   **Remember for the exam**
+   - ধাপ ১: এখানে শুধু বলা হলো **কী** চাই: 80-এর বেশি পাওয়া student-দের নাম। **কীভাবে** খুঁজতে হবে, তা database নিজে ঠিক করে। এমন language-কে বলে **declarative** language।
+   - ধাপ ২: Loop লেখার কোনো জায়গা নেই। সাধারণ SQL table থেকে data বাছাই, জোড়া লাগানো আর group করার কাজেই সীমিত।
+   - ধাপ ৩: ইচ্ছেমতো loop বা recursion না থাকায় সব algorithm এতে লেখা যায় না। তাই চারটির মধ্যে উত্তর SQL।
 
-   | Language | Type | Turing-complete? |
-   |---|---|---|
-   | C, C++, Java, Python | General-purpose (imperative / OOP) | Yes |
-   | SQL (classic) | Declarative query language | No |
-   | HTML, CSS | Markup / style sheet languages | No (not programming languages) |
-   | Regular expressions | Pattern language | No — equal to finite automata only |
+   **একটি সতর্কতা:** SQL:1999 standard-এ `WITH RECURSIVE` যোগ হয়েছে। এটি ধরলে SQL-ও তত্ত্বের দিক থেকে Turing-complete। প্রশ্নটি recursion ছাড়া সাধারণ SQL ধরে করা।
 
-   - Machine power order: Finite Automata < Pushdown Automata < Turing Machine.
-   - PL/SQL and T-SQL add loops to SQL, so they are Turing-complete.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) Python-এ variable, `if`, `while` ও recursion সবই আছে, তাই এটি Turing-complete।
+   - (খ) Java-ও সব ধরনের কাজের (general-purpose) language এবং Turing-complete।
+   - (ঘ) C++-ও একই কারণে Turing-complete।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - C, C++, Java, Python: general-purpose, Turing-complete।
+   - সাধারণ SQL: declarative query language, Turing-complete নয়।
+   - PL/SQL ও T-SQL হলো SQL-এর সঙ্গে loop ও `if` যোগ করা রূপ, তাই এগুলো Turing-complete।
+   - HTML হলো markup language। এটি page-এর গঠন লেখে, হিসাব করে না।
+   - Machine-এর ক্ষমতার ক্রম: Finite automaton < Pushdown automaton < Turing machine।
 
    </blockquote>
    </details>
@@ -70,34 +80,52 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) F5_3.** By the BNF rules, a `<variable>` must **start with a letter (A–F)**. After that it may contain letters, digits or `_`. Only `F5_3` follows this.
+   **সঠিক উত্তর: (d) F5_3।** নিয়ম অনুযায়ী `<variable>`-এর প্রথম অক্ষর A থেকে F-এর একটি হতেই হবে, আর তা শুধু `F5_3`-তে আছে।
 
-   **BNF** (Backus–Naur Form) is a way to write grammar rules. `::=` means "is defined as" and `|` means "or". Read the rules one by one:
+   **আগে বেসিকটা বুঝি**
 
-   - `<number>` is one digit, 0 to 9.
-   - `<letter>` is one of A, B, C, D, E, F.
-   - `<letter-and-number>` is a letter, a digit, or the underscore `_`.
-   - `<variable> ::= <letter> | <variable> <letter-and-number>` — this rule is *recursive*. A variable is a single letter, or a shorter variable with one more letter/digit/`_` added at the end.
+   **BNF** (Backus–Naur Form) হলো একটি language-এর লেখার নিয়ম প্রকাশ করার পদ্ধতি। চিহ্নগুলোর মানে:
 
-   So every variable is built by starting with one letter and then adding symbols on the right. Derivation of `F5_3`:
+   - `::=` মানে "এভাবে তৈরি হয়"।
+   - `|` মানে "অথবা"।
+   - `< >`-এর ভেতরে থাকে একটি নিয়মের নাম। একে বলে **non-terminal**। আর `A`, `5`, `_`-এর মতো আসল অক্ষরকে বলে **terminal**।
 
-   - Step 1: `F` is a `<letter>`, so `F` is a `<variable>`.
-   - Step 2: `F` + `5` (a number) → `F5` is a `<variable>`.
-   - Step 3: `F5` + `_` → `F5_` is a `<variable>`.
-   - Step 4: `F5_` + `3` → `F5_3` is a `<variable>`.
+   এবার প্রশ্নের চারটি নিয়ম পড়ি:
 
-   Why the other options are wrong:
+   | নিয়ম | সহজ কথায় |
+   |---|---|
+   | `<number>` | 0 থেকে 9-এর যেকোনো একটি digit |
+   | `<letter>` | A থেকে F-এর যেকোনো একটি letter |
+   | `<letter-and-number>` | একটি letter, অথবা একটি digit, অথবা `_` |
+   | `<variable>` | একটি letter, অথবা একটি তৈরি `<variable>`-এর **ডানে** আরও একটি letter, digit বা `_` |
 
-   - **(a) _B39** — the first symbol is `_`, not a letter.
-   - **(b) 246** — the first symbol is a digit.
-   - **(c) 3E5** — the first symbol is a digit.
+   শেষ নিয়মটি নিজেকেই আবার ব্যবহার করে। একে বলে **recursion**। এর ফল: শুরু হবে একটি letter দিয়ে, তারপর ডান পাশে ইচ্ছেমতো অক্ষর যোগ করা যাবে।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - `<A> ::= <A> x` is **left recursion**: the first symbol is fixed and new symbols are added on the right.
-   - In BNF, `< >` marks a *non-terminal* (a name for a rule); plain symbols like `A` or `5` are *terminals* (actual characters).
-   - This is the usual rule for identifiers in C/Java too: start with a letter (or `_` in C), then letters, digits or `_`.
-   - BNF describes **context-free grammars**, which are used in the syntax analysis phase of a compiler.
+   `F5_3` তৈরি করে দেখি:
+
+   | ধাপ | কী যোগ হলো | এখন `<variable>` |
+   |---|---|---|
+   | ১ | `F` (একটি letter) | `F` |
+   | ২ | `5` (একটি digit) | `F5` |
+   | ৩ | `_` | `F5_` |
+   | ৪ | `3` (একটি digit) | `F5_3` |
+
+   প্রতিটি ধাপ নিয়ম মেনেছে, তাই `F5_3` একটি সঠিক `<variable>`।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) `_B39` শুরু হয়েছে `_` দিয়ে। `_` শুধু পরে বসতে পারে, শুরুতে নয়।
+   - (b) `246` শুরু হয়েছে digit দিয়ে।
+   - (c) `3E5`-ও শুরু হয়েছে digit `3` দিয়ে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - এমন প্রশ্নে আগে **প্রথম অক্ষরটি** দেখুন। বেশির ভাগ ভুল অপশন সেখানেই বাদ পড়ে।
+   - `<A> ::= <A> x`-এর মতো নিয়মে নিজের নাম সবার বামে থাকে, তাই এর নাম **left recursion**।
+   - এই grammar-এ `G` বা `Z` চলবে না, কারণ letter শুধু A থেকে F।
+   - BNF দিয়ে **context-free grammar** লেখা হয়, যা compiler-এর syntax analysis ধাপে কাজে লাগে।
 
    </blockquote>
    </details>
@@ -114,30 +142,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 3.** The derivation is A ⇒ aA ⇒ aaA ⇒ aab, which uses three production rules, so it takes 3 steps.
+   **সঠিক উত্তর: (b) 3।** `aab`-তে তিনটি অক্ষর আছে, আর এই grammar প্রতি ধাপে ঠিক একটি করে অক্ষর বসায়।
 
-   A **derivation** starts from the start symbol (here `A`) and replaces a non-terminal using one production rule at a time. Each replacement is **one step**. The grammar `A → aA | a | b` means `A` can be replaced by `aA`, by `a`, or by `b`.
+   **আগে বেসিকটা বুঝি**
 
-   To get `aab`, we need two `a`s and then a `b`:
+   **Grammar** মানে string (অক্ষরের সারি) তৈরি করার কিছু নিয়ম। `A → aA | a | b`-এর অংশগুলো দেখি:
 
-   - Step 1: A ⇒ aA (use A → aA)
-   - Step 2: aA ⇒ aaA (use A → aA again)
-   - Step 3: aaA ⇒ aab (use A → b)
+   - বড় হাতের `A` হলো **non-terminal**। এটি একটি ফাঁকা জায়গার মতো, যাকে পরে বদলাতে হবে।
+   - ছোট হাতের `a` ও `b` হলো **terminal**, অর্থাৎ আসল অক্ষর। এগুলো আর বদলায় না।
+   - `→` মানে "বদলে লেখা যায়", `|` মানে "অথবা"।
 
-   Now no non-terminal is left, so the string `aab` is derived in 3 steps.
+   তাই `A`-কে তিনভাবে বদলানো যায়: `aA`, `a` অথবা `b`।
 
-   Why the other options are wrong:
+   শুরুর `A` থেকে একটার পর একটা বদল করে string বানানোকে বলে **derivation**। একবার বদল করা মানে **এক step**।
 
-   - **4** — there is no fourth rule to apply; after step 3 only terminals remain.
-   - **2** — two steps can only finish strings of length 2, such as `aa` or `ab`.
-   - **1** — one step gives only `aA`, `a` or `b`.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   | Step | কোন নিয়ম | ফল |
+   |---|---|---|
+   | শুরু | | `A` |
+   | 1 | `A → aA` | `aA` |
+   | 2 | `A → aA` | `aaA` |
+   | 3 | `A → b` | `aab` |
 
-   - Quick rule for this grammar: a string of length *n* needs exactly *n* steps, because each step adds one terminal.
-   - **Leftmost derivation**: always replace the leftmost non-terminal first. **Rightmost derivation**: replace the rightmost one first.
-   - A grammar is **ambiguous** if one string has two different parse trees (or two leftmost derivations).
-   - `A → aA | a | b` is a **right-linear grammar** (non-terminal at the right end), so its language is **regular**: a*(a + b), i.e. some `a`s ending in `a` or `b`.
+   Step 3-এর পরে আর কোনো `A` নেই, তাই কাজ শেষ। মোট **3** step।
+
+   প্রথম দুবার `A → aA` নিতে হলো, কারণ `a` বসানোর পরও আমাদের আরেকটি `A` হাতে রাখা দরকার ছিল। শেষে `b` বসিয়ে `A`-কে সরিয়ে দিলাম।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 4 হবে না, কারণ Step 3-এর পরে বদলানোর মতো কোনো `A` নেই। শুরুর `A`-কেও এক step ধরে ফেললে এই ভুল হয়।
+   - (c) 2 step-এ সম্পূর্ণ string বানালে তার length হয় মাত্র 2, যেমন `aa` বা `ab`।
+   - (d) 1 step-এ পাওয়া যায় শুধু `aA`, `a` বা `b`।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - এই grammar-এ n অক্ষরের string বানাতে ঠিক **n** step লাগে।
+   - সব grammar-এ এই shortcut চলে না। যেমন `S → AB`-তে কোনো terminal বসে না, তবু সেটি এক step।
+   - **Leftmost derivation**: প্রতিবার সবচেয়ে বামের non-terminal আগে বদলানো। **Rightmost derivation**: সবচেয়ে ডানেরটি আগে।
+   - `A → aA`-তে non-terminal ডান পাশে, তাই এটি **right-linear grammar**। এর language সব সময় **regular**।
+   - এই grammar-এর string-গুলো: যত খুশি `a`, আর শেষে একটি `a` বা `b`।
 
    </blockquote>
    </details>
@@ -154,31 +198,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Push.** A pushdown automaton stores symbols on a stack, and the only stack operations are **push** and **pop**.
+   **সঠিক উত্তর: (b) Push।** Pushdown automaton-এর একটি stack থাকে, আর stack-এ নতুন কিছু রাখার কাজের নামই push।
 
-   A **Pushdown Automaton (PDA)** is a finite automaton plus a **stack**. A stack is a Last-In-First-Out (LIFO) memory: you can only work at its top. So a PDA has just two stack operations:
+   **আগে বেসিকটা বুঝি**
 
-   - **Push** — put a symbol on top of the stack.
-   - **Pop** — remove the symbol on top of the stack.
+   - **Automaton** হলো একটি কল্পিত machine। এটি input-এর অক্ষর একটি একটি করে পড়ে, শেষে বলে string-টি "গ্রহণ" নাকি "বাতিল"।
+   - সাধারণ **finite automaton**-এর আলাদা memory নেই। তাই ইচ্ছেমতো বড় সংখ্যা গুনে মনে রাখতে পারে না।
+   - **Pushdown Automaton (PDA)** = finite automaton + একটি **stack**। Stack হলো থালার স্তূপের মতো memory: শুধু উপর থেকে রাখা ও তোলা যায়। শেষে রাখা জিনিস আগে ওঠে, একে বলে **LIFO** (Last In, First Out)।
 
-   A transition is written as `input, top-of-stack | replacement`. For the language aⁿbⁿ, the PDA pushes one `A` for each `a` it reads. Then it pops one `A` for each `b`. If the stack is back to its bottom symbol `Z` at the end, the counts matched and the string is accepted.
+   Stack-এ দুটি মূল কাজ:
 
-   ![PDA state diagram for a^n b^n: q0 loops on a pushing A, moves to q1 on b popping A, and q1 loops on b popping A](images/compiler-and-toc-pda-state-diagram-anbn.png)
-   *Figure: PDA for aⁿbⁿ — push on `a`, pop on `b`. Source: GeeksforGeeks.*
+   - **Push**: সবার উপরে একটি symbol রাখা।
+   - **Pop**: সবার উপরের symbol-টি তুলে ফেলা।
 
-   Why the other options are wrong:
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **Delete** — a stack cannot delete a symbol from any position; it can only pop the top.
-   - **Insert** — a stack cannot insert in the middle; it can only push on top.
-   - **None of these** — wrong, because push is a valid PDA operation.
+   Stack কেন লাগে, একটি উদাহরণে দেখি। ধরুন এমন string চাই যাতে আগে কিছু `a`, পরে **ঠিক ততগুলো** `b`। যেমন `aabb`।
 
-   **Remember for the exam**
+   ![aabb পড়ার সময় stack: Z থেকে শুরু, দুবার A push, তারপর দুবার pop করে আবার শুধু Z](images/compiler-and-toc-pda-stack-aabb-0004.svg)
+   *বাম থেকে ডানে দেখুন: প্রতি `a`-তে একটি A যোগ হয়, প্রতি `b`-তে একটি A সরে যায়।*
 
-   - PDA = finite automaton + stack. Formally a 7-tuple (Q, Σ, Γ, δ, q₀, Z₀, F); Γ is the stack alphabet and Z₀ the initial stack symbol.
-   - PDA accepts **context-free languages** (same power as context-free grammars).
-   - A PDA can accept by **final state** or by **empty stack** — both have the same power.
-   - Non-deterministic PDA is **more powerful** than deterministic PDA (unlike DFA = NFA).
-   - Classic PDA languages: aⁿbⁿ, balanced parentheses, palindromes (wwᴿ). aⁿbⁿcⁿ needs more than a PDA.
+   - ধাপ ১: `Z` হলো stack-এর তলার চিহ্ন, শুরু থেকেই থাকে।
+   - ধাপ ২: দুটি `a` পড়ে দুবার **push** হলো।
+   - ধাপ ৩: দুটি `b` পড়ে দুবার **pop** হলো।
+   - ধাপ ৪: শেষে আবার শুধু `Z`। মানে `a` ও `b` সমান, string গ্রহণ।
+
+   অপশনের মধ্যে এই machine-এর কাজ একটিই আছে: **Push**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Delete বলতে যেকোনো জায়গা থেকে মুছে ফেলা বোঝায়। Stack-এ শুধু উপরেরটি সরানো যায়, আর তার নাম pop।
+   - (c) Insert বলতে যেকোনো জায়গায় ঢোকানো বোঝায়। Stack-এ মাঝখানে কিছু ঢোকানো যায় না।
+   - (d) সঠিক উত্তর (b)-তে আছে, তাই এটি নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - PDA চেনে **context-free language**।
+   - PDA লেখা হয় 7-tuple দিয়ে: (Q, Σ, Γ, δ, q₀, Z₀, F)। এর মধ্যে Γ হলো stack-এর symbol-এর set, Z₀ হলো শুরুর stack symbol।
+   - PDA string গ্রহণ করতে পারে final state দিয়ে অথবা stack খালি করে। সাধারণ (nondeterministic) PDA-তে দুটির ক্ষমতা সমান।
+   - একটি stack দিয়ে aⁿbⁿ মেলানো যায়, কিন্তু aⁿbⁿcⁿ মেলানো যায় না।
 
    </blockquote>
    </details>
@@ -195,34 +253,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) regular.** Regular languages are *closed under complement*: if L is regular, then its complement (all strings over the alphabet that are **not** in L) is also regular.
+   **সঠিক উত্তর: (b) regular।** যে machine একটি regular set চেনে, তার "হ্যাঁ" আর "না" উল্টে দিলেই complement চেনার machine পাওয়া যায়।
 
-   A class of languages is **closed** under an operation when applying that operation to its languages always gives a language of the same class.
+   **আগে বেসিকটা বুঝি**
 
-   Why complement works: every regular language has a **DFA** (deterministic finite automaton) that accepts it. A DFA has exactly one move for every symbol in every state. To build the complement, keep the same DFA and simply **swap** the states: every accepting (final) state becomes non-accepting, and every non-accepting state becomes accepting. Now the machine accepts exactly the strings the old one rejected. It is still a DFA, so the complement is regular.
+   - **Regular set** (বা regular language) হলো string-এর এমন একটি দল, যাকে একটি **DFA** চিনতে পারে।
+   - **DFA** হলো কয়েকটি state (অবস্থা) নিয়ে তৈরি সরল machine। প্রতিটি অক্ষর পড়ে সে নির্দিষ্ট একটি state-এ যায়। পড়া শেষে **accepting state**-এ থাকলে string গ্রহণ, না থাকলে বাতিল।
+   - **Complement** মানে "বাকি সব"। L-এ যেসব string নেই, সেগুলো নিয়ে L-এর complement।
 
-   (The DFA must be *complete* — a move for every symbol — before swapping. Add a "dead" state if needed.)
+   উদাহরণ: 0 ও 1 দিয়ে লেখা যেসব string-এ 1-এর সংখ্যা জোড়, তারা L। তাহলে complement হলো যেসব string-এ 1-এর সংখ্যা **বিজোড়**।
 
-   Why the other options are wrong:
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **CFG** — a context-free grammar describes a bigger class. Every regular language is also context-free, but the exact answer is "regular".
-   - **CSG** — context-sensitive is an even bigger class; again not the precise answer.
-   - **None of these** — wrong, since "regular" is correct.
+   ![দুটি DFA: বামে E state accepting (জোড়), ডানে একই machine-এ O state accepting (বিজোড়)](images/compiler-and-toc-dfa-complement-swap-0005.svg)
+   *জোড়া গোল দাগ মানে accepting state। দুই পাশে তীরগুলো একই, শুধু জোড়া দাগ জায়গা বদলেছে।*
 
-   **Remember for the exam**
+   - ধাপ ১: বামের DFA-তে E মানে "এ পর্যন্ত জোড়", O মানে "এ পর্যন্ত বিজোড়"। E accepting, তাই এটি L চেনে।
+   - ধাপ ২: Accepting আর non-accepting state অদলবদল করি। এখন O accepting।
+   - ধাপ ৩: আগে যে string বাতিল হতো, এখন ঠিক সেগুলোই গ্রহণ হয়। এটাই complement।
+   - ধাপ ৪: নতুন machine-টিও একটি DFA। তাই complement-ও **regular**।
 
-   | Operation | Regular | Context-free (CFL) |
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) CFG (context-free grammar) আরও বড় একটি দলের grammar। প্রতিটি regular set context-free-ও বটে, কিন্তু সবচেয়ে সঠিক ও নির্দিষ্ট উত্তর regular।
+   - (c) CSG (context-sensitive grammar)-এর দল তার চেয়েও বড়, তাই এটিও নির্দিষ্ট উত্তর নয়।
+   - (d) সঠিক উত্তর (b)-তে আছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   কোনো কাজ করার পরও ফল একই দলে থাকলে বলা হয় দলটি ওই কাজে **closed**।
+
+   | কাজ | Regular | Context-free |
    |---|---|---|
-   | Union | Closed | Closed |
-   | Concatenation | Closed | Closed |
-   | Kleene star | Closed | Closed |
-   | Intersection | Closed | **Not** closed |
-   | Complement | Closed | **Not** closed |
-   | Difference | Closed | **Not** closed |
-   | Reversal | Closed | Closed |
-   | Intersection with a regular language | Closed | Closed |
+   | Union, Concatenation, Kleene star | closed | closed |
+   | Intersection | closed | closed নয় |
+   | Complement | closed | closed নয় |
+   | Difference | closed | closed নয় |
 
-   - Deterministic CFLs **are** closed under complement, but general CFLs are not.
+   - অদলবদলের আগে DFA-টি complete হতে হবে, মানে প্রতিটি state-এ প্রতিটি অক্ষরের জন্য তীর থাকবে। না থাকলে একটি **dead state** যোগ করতে হয়।
+   - NFA-তে সরাসরি অদলবদল করলে ভুল হতে পারে। আগে NFA থেকে DFA বানাতে হয়।
 
    </blockquote>
    </details>
@@ -239,30 +308,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 3.** The derivation is A ⇒ aA ⇒ aaA ⇒ aab, which uses three production rules, so it takes 3 steps.
+   **সঠিক উত্তর: (b) 3।** `A`-কে তিনবার বদলালেই `aab` পাওয়া যায়: A ⇒ aA ⇒ aaA ⇒ aab।
 
-   A **derivation** starts from the start symbol (here `A`) and replaces a non-terminal using one production rule at a time. Each replacement is **one step**. The grammar `A → aA | a | b` means `A` can be replaced by `aA`, by `a`, or by `b`.
+   **আগে বেসিকটা বুঝি**
 
-   To get `aab`, we need two `a`s and then a `b`:
+   `A→ aA|a|b` একটি **grammar**, মানে string বানানোর নিয়ম। এটি বলছে, যেখানে `A` দেখবেন, সেখানে তিনটির যেকোনো একটি বসাতে পারবেন:
 
-   - Step 1: A ⇒ aA (use A → aA)
-   - Step 2: aA ⇒ aaA (use A → aA again)
-   - Step 3: aaA ⇒ aab (use A → b)
+   - `aA`: একটি `a` বসল, আর কাজ চালিয়ে যাওয়ার জন্য একটি `A` রয়ে গেল।
+   - `a`: একটি `a` বসল, কাজ শেষ।
+   - `b`: একটি `b` বসল, কাজ শেষ।
 
-   Now no non-terminal is left, so the string `aab` is derived in 3 steps.
+   প্রতিবার এমন একটি বদলকে বলে একটি **derivation step**। বড় হাতের `A` (non-terminal) আর না থাকলে string তৈরি শেষ।
 
-   Why the other options are wrong:
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **4** — there is no fourth rule to apply; after step 3 only terminals remain.
-   - **2** — two steps can only finish strings of length 2, such as `aa` or `ab`.
-   - **1** — one step gives only `aA`, `a` or `b`.
+   উল্টো দিক থেকে ভাবুন। `aab`-এর শেষে `b` আছে, তাই শেষ বদলটি অবশ্যই `A → b`। তার আগে দুটি `a` লাগবে, তাই দুবার `A → aA`।
 
-   **Remember for the exam**
+   ![aab-এর parse tree: A থেকে a ও A, আবার a ও A, শেষে b](images/compiler-and-toc-derivation-tree-aab-0006.svg)
+   *নীল গোলগুলো গুনুন: তিনটি `A`, প্রতিটি একবার করে বদলেছে। সবুজ অক্ষরগুলো উপর থেকে নিচে পড়লে `aab`।*
 
-   - Quick rule for this grammar: a string of length *n* needs exactly *n* steps, because each step adds one terminal.
-   - **Leftmost derivation**: always replace the leftmost non-terminal first. **Rightmost derivation**: replace the rightmost one first.
-   - A grammar is **ambiguous** if one string has two different parse trees (or two leftmost derivations).
-   - `A → aA | a | b` is a **right-linear grammar** (non-terminal at the right end), so its language is **regular**: a*(a + b), i.e. some `a`s ending in `a` or `b`.
+   - ধাপ ১: A ⇒ aA
+   - ধাপ ২: aA ⇒ aaA
+   - ধাপ ৩: aaA ⇒ aab
+
+   মোট **3** step।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 4 ভুল, কারণ তিনটি বদলের পর আর কোনো `A` বাকি থাকে না।
+   - (c) 2 ভুল। দুই step-এর পর হাতে থাকে `aaA`, যা এখনো অসম্পূর্ণ।
+   - (d) 1 ভুল। এক step-এ বড়জোর এক অক্ষরের string শেষ করা যায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - এই ছবির নাম **parse tree** বা derivation tree। Step সংখ্যা = tree-তে যতগুলো non-terminal আছে।
+   - একই string-এর দুটি আলাদা parse tree থাকলে grammar-টি **ambiguous**। এখানে `aab`-এর tree একটিই।
+   - `aab`-এর মতো এখানে `aaaa` বানাতে লাগবে 4 step, কারণ প্রতি step-এ একটি অক্ষর বসে।
+   - `ba` এই grammar থেকে বানানো যায় না, কারণ `b` বসালে আর কোনো `A` থাকে না।
 
    </blockquote>
    </details>
@@ -279,31 +361,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Pushod — a misprint of "Push".** A pushdown automaton stores symbols on a stack, and the only stack operations are **push** and **pop**.
+   **সঠিক উত্তর: (b) Pushod।** এটি আসলে "Push" শব্দের ছাপার ভুল, আর push হলো Push Down Automata-র stack-এ কিছু রাখার কাজ।
 
-   A **Pushdown Automaton (PDA)** is a finite automaton plus a **stack**. A stack is a Last-In-First-Out (LIFO) memory: you can only work at its top. So a PDA has just two stack operations:
+   **আগে বেসিকটা বুঝি**
 
-   - **Push** — put a symbol on top of the stack.
-   - **Pop** — remove the symbol on top of the stack.
+   প্রশ্নে "Push Down Automate" বলতে **Pushdown Automata (PDA)** বোঝানো হয়েছে। নামটি ভেঙে দেখি:
 
-   A transition is written as `input, top-of-stack | replacement`. For the language aⁿbⁿ, the PDA pushes one `A` for each `a` it reads. Then it pops one `A` for each `b`. If the stack is back to its bottom symbol `Z` at the end, the counts matched and the string is accepted.
+   - **Automata**: নিয়ম মেনে input-এর অক্ষর একটি একটি করে পড়া কল্পিত machine।
+   - **Pushdown**: এর সঙ্গে একটি **stack** আছে। Stack এমন memory, যেখানে শুধু উপর থেকে জিনিস রাখা ও তোলা যায়, একগাদা বইয়ের মতো।
 
-   ![PDA state diagram for a^n b^n: q0 loops on a pushing A, moves to q1 on b popping A, and q1 loops on b popping A](images/compiler-and-toc-pda-state-diagram-anbn.png)
-   *Figure: PDA for aⁿbⁿ — push on `a`, pop on `b`. Source: GeeksforGeeks.*
+   তাই PDA stack-এ দুটি মূল কাজ করে: উপরে রাখা (**push**) আর উপর থেকে তোলা (**pop**)।
 
-   Why the other options are wrong:
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **Delete** — a stack cannot delete a symbol from any position; it can only pop the top.
-   - **Insert** — a stack cannot insert in the middle; it can only push on top.
-   - **None of these** — wrong, because push is a valid PDA operation.
+   বন্ধনী `(())` ঠিকমতো মিলেছে কি না, PDA কীভাবে দেখে, সেটি খেয়াল করুন। নিয়ম: `(` পেলে push, `)` পেলে pop।
 
-   **Remember for the exam**
+   | পড়ল | কাজ | Stack-এ আছে |
+   |---|---|---|
+   | `(` | push | `(` |
+   | `(` | push | `((` |
+   | `)` | pop | `(` |
+   | `)` | pop | খালি |
 
-   - PDA = finite automaton + stack. Formally a 7-tuple (Q, Σ, Γ, δ, q₀, Z₀, F); Γ is the stack alphabet and Z₀ the initial stack symbol.
-   - PDA accepts **context-free languages** (same power as context-free grammars).
-   - A PDA can accept by **final state** or by **empty stack** — both have the same power.
-   - Non-deterministic PDA is **more powerful** than deterministic PDA (unlike DFA = NFA).
-   - Classic PDA languages: aⁿbⁿ, balanced parentheses, palindromes (wwᴿ). aⁿbⁿcⁿ needs more than a PDA.
+   পড়া শেষে stack খালি, তাই সব বন্ধনী মিলেছে। পুরো কাজ হলো শুধু push আর pop দিয়ে। অপশনে pop নেই, push-এর কাছাকাছি আছে শুধু (b)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Delete stack-এর কাজের নাম নয়। উপরের জিনিস সরানোর নাম pop, আর মাঝখান থেকে কিছু সরানো যায় না।
+   - (c) Insert-ও stack-এর কাজের নাম নয়। এটি list বা array-র মতো জায়গায় বলা হয়, যেখানে মাঝখানেও ঢোকানো যায়।
+   - (d) ছাপার ভুল ধরে নিলে (b) সঠিক, তাই এটি নেওয়া যাবে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - PDA = finite automaton + stack।
+   - PDA-র চেনা উদাহরণ: aⁿbⁿ, মেলানো বন্ধনী, আর palindrome (উল্টো দিক থেকেও একই, যেমন `abba`)।
+   - Nondeterministic PDA-র ক্ষমতা deterministic PDA-র চেয়ে **বেশি**। অথচ DFA ও NFA-র ক্ষমতা সমান।
+   - একটির বদলে **দুটি** stack দিলে machine-টির ক্ষমতা Turing machine-এর সমান হয়।
 
    </blockquote>
    </details>
@@ -320,28 +413,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) (0\*10\*1)\*0\*10\*.** Each block `0*10*1` adds exactly **two** 1s, and the final `0*10*` adds exactly **one** more 1. So every string has 2k + 1 ones (an odd number), and zeros can appear anywhere.
+   **সঠিক উত্তর: (c) `(0*10*1)*0*10*`।** এটি আগে জোড়ায় জোড়ায় 1 বসায়, শেষে আরও একটি 1 বসায়, তাই মোট 1 সব সময় বিজোড়।
 
-   How to read it:
+   **আগে বেসিকটা বুঝি**
 
-   - `(0*10*1)*` — repeat, zero or more times, a block with two 1s. Zeros may sit before the first 1 and between the two 1s. Zeros after the second 1 are covered by the next block's leading `0*`.
-   - `0*10*` — then one last 1, with any zeros before and after it.
+   **Regular expression** হলো অনেকগুলো string-কে এক লাইনে বর্ণনা করার pattern। এখানে লাগবে:
 
-   Total 1s = 2k + 1, which is always odd. It also produces every odd string. Example: `11010` = block `11` + `010`. A computer check of all binary strings up to length 10 confirms (c) matches the language exactly.
+   - `0` বা `1`: ঠিক ওই অক্ষরটি একবার।
+   - `*`: এর আগের জিনিসটি **শূন্য বা তার বেশি** বার। যেমন `0*` মানে কিছু না, `0`, `00`, `000` ...
+   - `( )`: ভেতরের পুরোটা এক দল। `(...)*` মানে পুরো দলটি বারবার।
 
-   Why the other options are wrong:
+   বিজোড় সংখ্যা মানে "কয়েক জোড়া + আরও একটি"। যেমন 5 = 2 + 2 + 1। আমাদের pattern-ও এই কথাটিই বলবে।
 
-   - **(a) 0\*(10\*1)\*11** — ends with `11`, adding two 1s to an even count, so every string has an **even** number of 1s. It also cannot make `1`.
-   - **(b) 0\*(10\*1)\*10\*** — close, but it allows **no zeros between two pairs**. After a `1` closes a pair, the next symbol must be `1`. So it rejects valid strings like `1101` and `10101`. Some answer keys print (b), but it is incomplete.
-   - **(d) (0\*10\*)\*1(0\*10\*)\*** — the starred parts can add any number of 1s, so it accepts `11` (even). It also cannot make `01` or `10`.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   `(0*10*1)*0*10*`-কে দুই ভাগে পড়ি:
 
-   - Odd number of 1s: `0*1(0*10*1)*0*` = `(0*10*1)*0*10*` = `0*(10*10*)*10*` — all equal.
-   - Even number of 1s: `(0*10*1)*0*` or `0*(10*10*)*`.
-   - Even number of 0s: `(1*01*0)*1*`.
-   - The DFA for "odd 1s" needs only **2 states** (even-so-far, odd-so-far); the accepting state is "odd".
-   - Quick test trick: try small strings like `1`, `01`, `10`, `11`, `1101` against each option.
+   - ধাপ ১: `(0*10*1)*`-এর প্রতিটি দলে ঠিক **দুটি** 1। দল যদি k বার আসে, 1 হয় 2k টি।
+   - ধাপ ২: `0*10*`-এ ঠিক **একটি** 1।
+   - ধাপ ৩: মোট 1 = 2k + 1, যা সব সময় বিজোড়।
+   - ধাপ ৪: বিজোড় সব string কি পাওয়া যায়? হ্যাঁ, কারণ প্রতিটি 1-এর আগে `0*` আছে আর শেষ 1-এর পরেও `0*` আছে। তাই 0 যেখানে খুশি বসতে পারে।
+
+   উদাহরণ: `1101` = দল `11`, তারপর `01`।
+
+   ![1-এর সংখ্যা বিজোড় চেনার DFA: E ও O দুটি state, 1 পড়লে state বদলায়, O accepting](images/compiler-and-toc-dfa-odd-ones-0008.svg)
+   *একই language-এর machine: 1 পড়লে state বদলায়, 0 পড়লে বদলায় না।*
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   ছোট string বসিয়ে দেখলেই ধরা পড়ে:
+
+   - (a) `0*(10*1)*11`: শেষে `11` বাধ্যতামূলক, তাই 1 হয় জোড়। যেমন `11` গ্রহণ করে, অথচ `1` বানাতে পারে না।
+   - (b) `0*(10*1)*10*`: সবচেয়ে বড় ফাঁদ। শুধু বিজোড় string-ই দেয়, কিন্তু সব দেয় না। এক জোড়া শেষ হলেই পরের অক্ষর 1 হতে হয়, তাই `1101` বাদ পড়ে। কিছু answer key-তে (b) দেওয়া আছে, কিন্তু সেটি অসম্পূর্ণ।
+   - (d) `(0*10*)*1(0*10*)*`: তারকা দেওয়া দলে ইচ্ছেমতো 1 আসে, তাই জোড় `11`-ও গ্রহণ করে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - বিজোড় 1: `(0*10*1)*0*10*` অথবা `0*(10*10*)*10*`।
+   - জোড় 1: `(0*10*1)*0*`।
+   - জোড়-বিজোড় চেনার DFA-তে মাত্র **2টি** state লাগে।
+   - যাচাইয়ের জন্য `1`, `01`, `10`, `11`, `1101` প্রতিটি অপশনে বসান। সঠিকটি বিজোড়গুলো সব নেবে, `11` নেবে না।
 
    </blockquote>
    </details>
@@ -358,33 +469,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 0\*+(10\*1)\*10\* — the intended key.** The options here are badly typeset, and strictly none of them is exactly the language. Option (a) is the one built on the right idea: pairs of 1s, then one extra 1.
+   **সঠিক উত্তর: (a) `0*+(10*1) *10*`।** অপশনগুলোতে ছাপার গোলমাল আছে। "জোড়ায় জোড়ায় 1, শেষে আরও একটি 1" এই সঠিক ধারণার সবচেয়ে কাছে আছে (a)।
 
-   The idea behind any correct answer: an odd number of 1s means **some pairs of 1s, then one extra 1**. A correct expression is `(0 + 10*1)* 10*`:
+   **আগে বেসিকটা বুঝি**
 
-   - `(0 + 10*1)*` — any mix of single zeros and pairs of 1s (with zeros inside the pair). This gives an even number of 1s.
-   - `10*` — one last 1, then any zeros.
+   Regular expression একটি pattern, যা একসঙ্গে অনেক string বোঝায়। চিহ্নগুলো:
 
-   Total 1s = even + 1 = odd. Option (a) looks like a scrambled copy of this correct form, so it is the answer the keys give.
+   - `*`: আগের জিনিসটি শূন্য বা তার বেশি বার।
+   - `+`: এখানে মানে **অথবা** (union), যোগ নয়।
+   - `( )`: ভেতরের সবটা এক দল।
 
-   Caution about the printed form:
+   1-এর সংখ্যা বিজোড় করতে চাই "কয়েক জোড়া 1" আর "আরও একটি 1"। প্রতিটি অংশ আলাদা করে লিখি:
 
-   - Read literally, `0* + (10*1)*10*` is a *union*, so it also accepts `0*` — strings with **zero** 1s, which is even.
-   - Read as `0*(10*1)*10*`, it allows no zeros between two pairs, so it misses `1101` and `10101`.
+   - `10*1`: এক জোড়া 1, মাঝে যত খুশি 0।
+   - `(0 + 10*1)*`: একটি 0 **অথবা** এক জোড়া 1, এভাবে যতবার খুশি। ফলে 1 থাকে জোড় সংখ্যায়।
+   - `10*`: শেষের একটি 1, তারপর যত খুশি 0।
 
-   Why the other options are worse:
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **(b) (0\*+(10\*1)\*)10\*n** — the stray `n` makes it invalid, and even without it, it misses `0111` and `1101`.
-   - **(c) 0\*+10\*1\*10\*** — accepts strings with no 1s and `11` (even), and cannot make `1`.
-   - **(d) (0\*+10)\*1\*10\*** — `1*` can add any number of 1s, so it accepts `11` (even).
+   - ধাপ ১: অংশগুলো জুড়লে নির্ভুল expression হয় `(0 + 10*1)*10*`। এতে 1 = জোড় + 1 = বিজোড়।
+   - ধাপ ২: (a)-তে একই টুকরোগুলো একই ক্রমে আছে: `0*`, `+`, `10*1`, `*`, `10*`। মনে হয় ছাপার সময় bracket সরে গেছে। `(0*+10*1)*10*` লেখা থাকলে সেটি একদম সঠিক হতো।
+   - ধাপ ৩: তাই পরীক্ষার উত্তর (a)।
 
-   **Remember for the exam**
+   **সতর্কতা:** ছাপা অক্ষরে অক্ষরে পড়লে (a)-ও পুরো ঠিক নয়। তখন এর মানে "`0*` **অথবা** `(10*1)*10*`"। প্রথম ভাগ `00`-এর মতো string নেয়, যাতে কোনো 1 নেই। আবার `01` বাদ পড়ে।
 
-   - Odd 1s: `(0 + 10*1)*10*` = `(0*10*1)*0*10*` = `0*(10*10*)*10*`.
-   - Even 1s: `(0 + 10*1)*` = `0*(10*10*)*`.
-   - Even 0s: `(1 + 01*0)*` = `(1*01*0)*1*`.
-   - `+` in a regular expression means **union (OR)**, not "one or more".
-   - The DFA for parity of 1s has just 2 states.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) শেষে একটি বাড়তি `n` আছে, যা binary string-এর অক্ষরই নয়। `n` বাদ দিলেও ছাপা রূপে `1101` পাওয়া যায় না।
+   - (c) `0*+10*1*10*`: ডান ভাগে কমপক্ষে দুটি 1 লাগে, তাই `1` পাওয়া যায় না। আবার `11` গ্রহণ করে, যেখানে 1 জোড়।
+   - (d) `(0*+10) *1*10*`: `1*` যত খুশি 1 বসাতে পারে, তাই জোড় `11`-ও চলে আসে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - বিজোড় 1: `(0 + 10*1)*10*` = `(0*10*1)*0*10*` = `0*(10*10*)*10*`।
+   - জোড় 1: `(0 + 10*1)*`।
+   - বইয়ে `+` দুই অর্থে আসে: মাঝখানে বসলে "অথবা", উপরে ছোট করে (superscript) বসলে "এক বা তার বেশি বার"।
+   - ছাপা সন্দেহজনক হলে `1`, `01`, `11` ও `1101` বসিয়ে সবচেয়ে কাছের অপশন বাছুন।
 
    </blockquote>
    </details>
@@ -401,27 +521,48 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) None.** Each of (a), (b) and (c) either misses some strings with an odd number of 1s or accepts strings with an even number, so none of them is the exact language.
+   **সঠিক উত্তর: (d) None।** (a), (b), (c)-র প্রতিটিতেই এমন অন্তত একটি string পাওয়া যায়, যেখানে pattern-টি ভুল করে।
 
-   This is the same trap that appeared in GATE CSE 2020: there, too, none of the printed regular expressions was exactly correct. A correct answer would be `0*(10*10*)*10*` — some pairs of 1s, then one extra 1, with zeros allowed anywhere.
+   **আগে বেসিকটা বুঝি**
 
-   Why each option fails (checked against all binary strings up to length 10):
+   **Regular expression** একটি pattern, যা অনেক string একসঙ্গে বোঝায়। `*` মানে আগের জিনিসটি শূন্য বা তার বেশি বার, `+` মানে **অথবা**। তাই `(0+1)*` মানে 0 ও 1 দিয়ে যেকোনো string।
 
-   - **(a) ((0+1)\*1(0+1)\*1)\*10\*** — two problems. It cannot make `01`, because before the final `1` only whole blocks are allowed, and every block contains 1s. And `(0+1)*` inside a block can hold extra 1s, so a block like `111` is allowed; `111` + `10` = `11110` has four 1s (even), yet it is accepted.
-   - **(b) (0\*10\*10\*)\*0\*1** — every string must **end in 1**, so it misses `10`, `100`, `010` and so on.
-   - **(c) 1\*+(1\*01\*0)\*1\*** — this is actually the language of strings with an **even number of 0s**. It accepts the empty string and `11` (zero or two 1s) and misses `01`, `10`.
+   একটি expression সঠিক হতে হলে **দুটি** শর্তই মানতে হবে:
 
-   **Remember for the exam**
+   - বিজোড় সংখ্যক 1-এর **সব** string দেবে, একটিও বাদ যাবে না।
+   - জোড় সংখ্যক 1-এর **কোনো** string দেবে না।
+
+   তাই ভুল প্রমাণ করতে একটি উল্টো উদাহরণই যথেষ্ট।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   `01`, `10` (একটি 1, নেওয়া উচিত) আর `11`, `1111` (জোড়, নেওয়া উচিত নয়) বসিয়ে দেখি:
+
+   | অপশন | যেখানে ধরা পড়ে | কেন |
+   |---|---|---|
+   | (a) | `01` নেয় না, `1111` নেয় | নিচে দেখুন |
+   | (b) | `10` নেয় না | expression-এর শেষে `1` বাধ্যতামূলক |
+   | (c) | `10` নেয় না, `11` নেয় | এটি আসলে 0 গোনে, 1 নয় |
+
+   তিনটিই বাদ, তাই উত্তর **None**। সঠিক একটি expression হতো `0*(10*10*)*10*`: শুরুতে 0, তারপর জোড়ায় জোড়ায় 1, শেষে আরও একটি 1।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) `((0+1)*1(0+1)*1)*10*`: দলের ভেতরের `(0+1)*` নিজেও 1 নিতে পারে। তাই একটি দল `111` হতে পারে, তার সঙ্গে শেষের `1` মিলে `1111`, মানে চারটি 1। আবার দল শূন্যবার এলে শুরুতে সরাসরি `1` চাই, তাই `01` হয় না।
+   - (b) `(0*10*10*)*0*1`: 1-এর সংখ্যা ঠিকই বিজোড় থাকে, কিন্তু শেষ অক্ষর সব সময় 1। তাই `10`, `100`, `010` বাদ পড়ে।
+   - (c) `1*+(1*01*0)*1*`: প্রতিটি দলে দুটি 0 আছে, 1 যত খুশি। এটি **জোড় সংখ্যক 0**-এর expression।
+
+   **পরীক্ষার জন্য মনে রাখুন**
 
    | Language | Regular expression |
    |---|---|
-   | Odd number of 1s | `0*(10*10*)*10*` or `(0 + 10*1)*10*` |
-   | Even number of 1s | `0*(10*10*)*` |
-   | Even number of 0s | `(1*01*0)*1*` |
-   | Strings ending in 1 | `(0+1)*1` |
+   | বিজোড় সংখ্যক 1 | `0*(10*10*)*10*` |
+   | জোড় সংখ্যক 1 | `0*(10*10*)*` |
+   | জোড় সংখ্যক 0 | `(1*01*0)*1*` |
+   | শেষে 1 | `(0+1)*1` |
 
-   - Test trick: try the smallest odd strings `1`, `01`, `10` and a small even one like `11` on every option.
-   - A DFA for "odd 1s" has 2 states; for "even 0s **and** odd 1s" it needs 4 states.
+   - একই প্রশ্ন GATE CSE 2020-তেও এসেছিল। সেখানেও কোনো অপশন সঠিক ছিল না।
+   - "None" থাকলে প্রতিটি অপশনকে ছোট string দিয়ে ভাঙার চেষ্টা করুন।
 
    </blockquote>
    </details>
@@ -438,27 +579,50 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 1\*+(1\*01\*0)\*1\*.** Each block `1*01*0` contains exactly **two** 0s, and the trailing `1*` adds only 1s. So every string has an even number of 0s, and every such string can be produced.
+   **সঠিক উত্তর: (c) `1*+(1*01*0)*1*`।** এর প্রতিটি দলে ঠিক দুটি 0 আছে, তাই মোট 0 সব সময় জোড়।
 
-   How it works: take any string with an even number of 0s and cut it just after every second 0. Each piece looks like `1*01*0` (some 1s, a 0, some 1s, a 0). What is left at the end is only 1s, which `1*` covers. Example: `0110` = one block (`0`, `11`, `0`); `001` = block `00` + `1`. The extra `1* +` part only repeats strings with zero 0s, which `(1*01*0)*1*` already gives, so it changes nothing. A computer check of all strings up to length 10 confirms (c) is exact.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   Regular expression হলো string-এর pattern। এই প্রশ্নে তিনটি চিহ্ন জানলেই চলে:
 
-   - **(a) ((0+1)\*1(0+1)\*1)\*10\*** — every string must contain a 1, so it cannot make `00`; it also accepts `10`, which has one 0.
-   - **(b) (0\*10\*10\*)\*0\*1** — every string ends in 1, so it cannot make `00`; it also accepts `01`, with one 0.
-   - **(d) None** — wrong, because (c) is correct. (The book's key marks (d), but (c) is right.)
+   - `*`: আগের জিনিসটি শূন্য বা তার বেশি বার।
+   - `+`: **অথবা**।
+   - `( )`: ভেতরের সবটা এক দল।
 
-   **Remember for the exam**
+   "জোড় সংখ্যক 0" মানে 0টি, 2টি, 4টি ... শূন্যও জোড়, তাই `111`-এর মতো string-ও এই দলে পড়ে। 1 কতটি, তাতে কিছু যায় আসে না।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: `1*01*0` দলটি পড়ি: কিছু 1, একটি **0**, কিছু 1, আরেকটি **0**। অর্থাৎ ঠিক দুটি 0।
+   - ধাপ ২: `(1*01*0)*` মানে দলটি k বার। 0 হয় 2k টি, সব সময় জোড়।
+   - ধাপ ৩: শেষের `1*` শুধু 1 যোগ করে, 0-এর সংখ্যা বদলায় না।
+   - ধাপ ৪: শুরুর `1* +` মানে "অথবা শুধু 1"। শুধু 1-এর string-এ 0 আছে শূন্যটি, তাই সেটিও ঠিক।
+
+   জোড় 0-এর যেকোনো string-কে প্রতি **দ্বিতীয় 0-এর পরে** কেটে এই pattern-এ ফেলা যায়:
+
+   | String | কাটার পর | 0-এর সংখ্যা |
+   |---|---|---|
+   | `0110` | `0110` | 2 |
+   | `10011` | `100` + `11` | 2 |
+   | `010100` | `010` + `100` | 4 |
+   | `111` | `111` (শেষের `1*`) | 0 |
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) `((0+1)*1(0+1)*1)*10*`: অন্তত একটি 1 লাগবেই, তাই `00` হয় না। আবার `10` নেয়, যেখানে 0 একটি (বিজোড়)।
+   - (b) `(0*10*10*)*0*1`: শেষে 1 লাগবেই, তাই `00` হয় না। আবার `01` নেয়, যেখানে 0 একটি।
+   - (d) None হবে না, কারণ (c) সঠিক। বিজোড় 1-এর প্রশ্নে এই একই অপশনগুলোর উত্তর ছিল None, তাই প্রশ্নে 0 নাকি 1 চেয়েছে, খেয়াল করুন।
+
+   **পরীক্ষার জন্য মনে রাখুন**
 
    | Language | Regular expression |
    |---|---|
-   | Even number of 0s | `(1*01*0)*1*` or `(1 + 01*0)*` |
-   | Odd number of 0s | `1*0(1*01*0)*1*` |
-   | Even number of 1s | `(0*10*1)*0*` |
-   | Odd number of 1s | `0*(10*10*)*10*` |
+   | জোড় সংখ্যক 0 | `(1*01*0)*1*` |
+   | বিজোড় সংখ্যক 0 | `1*0(1*01*0)*1*` |
+   | জোড় সংখ্যক 1 | `(0*10*1)*0*` |
 
-   - `+` in a regular expression means **union (OR)**.
-   - A parity language like this has a 2-state DFA: one state for "even so far", one for "odd so far".
+   - 0 ও 1 অদলবদল করলেই "জোড় 0"-এর expression থেকে "জোড় 1"-এরটি পাওয়া যায়।
+   - জোড় চাইলে empty string (কিছু না থাকা string)-ও গ্রহণ হতে হবে, কারণ তাতে 0 আছে শূন্যটি।
 
    </blockquote>
    </details>
@@ -475,32 +639,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Context-free grammars.** A pushdown automaton (PDA) accepts exactly the **context-free languages**, and these are exactly the languages that context-free grammars (CFGs) generate. So PDA and CFG have the same power.
+   **সঠিক উত্তর: (b) Context-free grammars।** যেসব language context-free grammar দিয়ে বানানো যায়, PDA ঠিক সেগুলোই চিনতে পারে।
 
-   A **PDA** is a finite automaton with an extra **stack** (Last-In-First-Out memory). The stack lets it count and match things, such as equal numbers of `a`s and `b`s in aⁿbⁿ, or balanced brackets. A **context-free grammar** has rules of the form `A → string`, with a single non-terminal on the left. Any CFG can be turned into a PDA, and any PDA into a CFG.
+   **আগে বেসিকটা বুঝি**
 
-   The **Chomsky hierarchy** lists the four grammar types, each matched with one machine:
+   একটি language-কে দুই দিক থেকে দেখা যায়:
 
-   ![Chomsky hierarchy shown as nested circles: Type-3 regular inside Type-2 context-free inside Type-1 context-sensitive inside Type-0 unrestricted](images/compiler-and-toc-chomsky-hierarchy.webp)
-   *Figure: Chomsky hierarchy. Source: GeeksforGeeks.*
+   - **Grammar** string **তৈরি** করে, কিছু নিয়ম মেনে।
+   - **Automaton** (কল্পিত machine) string **যাচাই** করে, বলে সেটি language-এ আছে কি না।
 
-   Why the other options are wrong:
+   "Equivalent in power" মানে grammar যতগুলো language বানাতে পারে, machine ঠিক ততগুলোই চিনতে পারে, কমও নয় বেশিও নয়।
 
-   - **(a) Regular expressions** — equal to finite automata, which have no stack. They are weaker than a PDA (they cannot accept aⁿbⁿ).
-   - **(c) Context-sensitive grammars** — equal to linear bounded automata; stronger than a PDA (they accept aⁿbⁿcⁿ).
-   - **(d) Turing machines** — the most powerful; equal to unrestricted (Type-0) grammars.
+   - **PDA** (Pushdown Automaton) = finite automaton + একটি **stack**। Stack হলো এমন memory, যেখানে শুধু উপর থেকে রাখা ও তোলা যায়।
+   - **Context-free grammar (CFG)**: এর প্রতিটি নিয়মের বামে থাকে শুধু একটি non-terminal, যেমন `S → aSb | ab`।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Chomsky type | Grammar | Machine |
-   |---|---|---|
-   | Type 3 | Regular | Finite automaton (DFA/NFA) |
-   | Type 2 | Context-free | Pushdown automaton |
-   | Type 1 | Context-sensitive | Linear bounded automaton |
-   | Type 0 | Unrestricted | Turing machine |
+   - ধাপ ১: `S → aSb | ab` থেকে পাই `ab`, `aabb`, `aaabbb` ... মানে সমান সংখ্যক `a` ও `b`।
+   - ধাপ ২: PDA এটি চেনে সহজে: প্রতি `a`-তে stack-এ একটি জিনিস রাখে, প্রতি `b`-তে একটি তোলে। শেষে stack ফাঁকা হলে সংখ্যা মিলেছে।
+   - ধাপ ৩: প্রমাণিত নিয়ম হলো, যেকোনো CFG থেকে PDA বানানো যায়, আবার যেকোনো PDA থেকে CFG। তাই দুটির ক্ষমতা সমান।
 
-   - DFA = NFA in power, but non-deterministic PDA > deterministic PDA.
-   - PDA with **two stacks** = Turing machine.
+   চার ধরনের grammar আর তাদের machine-এর সাজানো তালিকাকে বলে **Chomsky hierarchy**:
+
+   ![Chomsky hierarchy: সবার ভেতরে Type 3 Regular, তার বাইরে Type 2 Context-free, তারপর Type 1 Context-sensitive, সবার বাইরে Type 0 Unrestricted](images/compiler-and-toc-chomsky-hierarchy-nested-0012.svg)
+   *ভেতর থেকে বাইরে ক্ষমতা বাড়ে। সবুজ বাক্সটি PDA-র।*
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Regular expression-এর সমান হলো finite automaton। তার stack নেই, তাই aⁿbⁿ মেলাতে পারে না। এটি PDA-র চেয়ে দুর্বল।
+   - (c) Context-sensitive grammar-এর সমান হলো linear bounded automaton। এটি PDA-র চেয়ে শক্তিশালী, aⁿbⁿcⁿ-ও চেনে।
+   - (d) Turing machine সবচেয়ে শক্তিশালী, এর জুড়ি unrestricted (Type 0) grammar।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Type 3 = FA, Type 2 = PDA, Type 1 = LBA, Type 0 = TM।
+   - Type-এর সংখ্যা যত **কম**, ক্ষমতা তত **বেশি**।
+   - DFA ও NFA-র ক্ষমতা সমান, কিন্তু nondeterministic PDA deterministic PDA-র চেয়ে শক্তিশালী।
+   - দুটি stack থাকলে PDA-র ক্ষমতা Turing machine-এর সমান হয়ে যায়।
 
    </blockquote>
    </details>
@@ -517,30 +692,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) DFA accepts regular languages.** A deterministic finite automaton (DFA) recognises exactly the class of **regular languages** — the same class described by regular expressions.
+   **সঠিক উত্তর: (c) DFA accepts regular languages।** DFA ঠিক সেই language-গুলোই চিনতে পারে, যাদের নাম regular language।
 
-   A **DFA** is a machine with a finite number of states and no extra memory. It reads the input one symbol at a time. "Deterministic" means that from each state, for each input symbol, there is **exactly one** next state. There are no ε-transitions (moves that read no symbol). If the machine ends in an accepting (final) state, the string is accepted.
+   **আগে বেসিকটা বুঝি**
 
-   Because a DFA has only its states as memory, it cannot count without limit. So it can accept "strings ending in 01" or "even number of 0s", but not aⁿbⁿ.
+   **DFA** মানে Deterministic Finite Automaton। শব্দ ধরে ধরে দেখি:
 
-   Why the other options are wrong:
+   - **Automaton**: একটি কল্পিত machine, যা input-এর অক্ষর একটি একটি করে পড়ে।
+   - **Finite**: এর **state** (অবস্থা) সংখ্যায় সীমিত। আলাদা কোনো memory নেই।
+   - **Deterministic**: পরের পথ আগে থেকেই নির্দিষ্ট। একটি state-এ একটি অক্ষর পড়লে যাওয়ার জায়গা **ঠিক একটি**।
 
-   - **(a) DFA can have ε-transitions** — false. ε-moves are allowed only in an ε-NFA.
-   - **(b) DFA accepts all context-free languages** — false. Context-free languages like aⁿbⁿ need a stack, i.e. a pushdown automaton.
-   - **(d) Multiple transitions for the same input from a state** — false. That is the definition of an **NFA** (non-deterministic finite automaton).
+   পড়া শেষে machine **accepting state**-এ থাকলে string গ্রহণ হয়।
 
-   **Remember for the exam**
+   এর ভাই **NFA** (Nondeterministic Finite Automaton)-তে একই অক্ষরে একাধিক পথ থাকতে পারে, আবার কোনো পথ না-ও থাকতে পারে। কোনো অক্ষর না পড়েই state বদলানোকে বলে **ε-transition** (ε মানে "কিছু না")। এটিও শুধু NFA-তে চলে।
 
-   | Feature | DFA | NFA |
+   ![শেষে 0 থাকা string চেনার DFA ও NFA; DFA-তে প্রতি অক্ষরে একটি পথ, NFA-তে q0 থেকে 0-তে দুটি পথ](images/compiler-and-toc-dfa-vs-nfa-0013.svg)
+   *দুটিই "শেষে 0 আছে" এমন string চেনে। ডানে লাল অংশ দেখুন: 0 পড়ে q0-তেও থাকা যায়, q1-এও যাওয়া যায়।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: বামের DFA-তে `10` দিন। q0-তে `1` পড়ে q0-তেই থাকে, তারপর `0` পড়ে q1-এ যায়। q1 accepting, তাই গ্রহণ।
+   - ধাপ ২: "শেষে 0", "1-এর সংখ্যা জোড়" এমন সীমিত তথ্য মনে রাখলেই যে language চেনা যায়, তাকে বলে **regular language**।
+   - ধাপ ৩: DFA আর regular expression দুটি একই দলের language বোঝায়। তাই (c) সত্য।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) ε-transition DFA-তে নেই, আছে ε-NFA-তে।
+   - (b) সব context-free language DFA চেনে না। যেমন aⁿbⁿ মেলাতে কতগুলো `a` এসেছে তা মনে রাখতে হয়, সেজন্য stack-ওয়ালা pushdown automaton লাগে।
+   - (d) একই অক্ষরে একাধিক পথ থাকা NFA-র বৈশিষ্ট্য, DFA-র নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | | DFA | NFA |
    |---|---|---|
-   | Moves per state per symbol | Exactly one | Zero, one or many |
-   | ε-transitions | Not allowed | Allowed (ε-NFA) |
-   | Power | Regular languages | Regular languages (same) |
-   | States after conversion | Up to 2ⁿ for an n-state NFA | — |
+   | এক state-এ এক অক্ষরে পথ | ঠিক 1টি | 0, 1 বা অনেক |
+   | ε-transition | নেই | থাকতে পারে |
+   | ক্ষমতা | regular language | regular language (সমান) |
 
-   - DFA is a 5-tuple (Q, Σ, δ, q₀, F).
-   - Every NFA can be converted to an equivalent DFA (subset construction).
-   - Minimising a DFA gives the smallest DFA for the language.
+   - DFA লেখা হয় 5-tuple দিয়ে: (Q, Σ, δ, q₀, F)।
+   - যেকোনো NFA থেকে DFA বানানো যায়। পদ্ধতির নাম **subset construction**।
+   - n state-এর NFA থেকে DFA বানালে সর্বোচ্চ 2ⁿ state হতে পারে।
 
    </blockquote>
    </details>
@@ -557,41 +748,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b. (0+1)\*(00(0+1)\*11 + 11(0+1)\*00)(0+1)\*.** A string with both `00` and `11` must have one of them first and the other somewhere later. Option b lists exactly these two cases and allows anything before, between and after.
+   **সঠিক উত্তর: (b) `(0+1) *(00(0+1)*11+11(0+1)*00) (0+ 1)*`।** এটি দুটি সম্ভাবনাই ধরে: আগে `00` পরে `11`, অথবা আগে `11` পরে `00`।
 
-   **Understanding the language**
+   **আগে বেসিকটা বুঝি**
 
-   The language is: binary strings that contain **both** the substring `00` **and** the substring `11` (anywhere, in any order). Examples:
+   প্রশ্নের string-এ **দুটিই** থাকতে হবে: পাশাপাশি দুটি 0 (`00`) এবং পাশাপাশি দুটি 1 (`11`)। এরা কোথায় আছে বা কোনটি আগে, তাতে সমস্যা নেই।
 
-   - In the language: `0011`, `1100`, `00111`, `001011`, `110100`, `1001100`
-   - Not in the language: `00`, `0101`, `11011` (no `00`), `1001` (no `11`)
+   - দলে আছে: `0011`, `1100`, `001011`
+   - দলে নেই: `0101` (একটিও নেই), `1001` (`11` নেই), `11011` (`00` নেই)
 
-   **How to build it**
+   Regular expression-এর চিহ্ন:
 
-   - "Contains `w`" is written as `(0+1)* w (0+1)*`.
-   - Containing both `00` and `11` means either `00` comes first or `11` comes first:
-     - `00` first: `(0+1)* 00 (0+1)* 11 (0+1)*`
-     - `11` first: `(0+1)* 11 (0+1)* 00 (0+1)*`
-   - Taking the common `(0+1)*` at the start and end out gives option **b**: `(0+1)*(00(0+1)*11 + 11(0+1)*00)(0+1)*`.
+   - `+` মানে **অথবা**, `*` মানে শূন্য বা তার বেশি বার।
+   - `(0+1)*` মানে 0 ও 1-এর যেকোনো string, এমনকি কিছুই না। এটিকে "যা খুশি" ভাবুন।
 
-   **Why the other options are wrong**
+   অপশনের ভেতরের ফাঁকা জায়গাগুলো শুধু ছাপার ফাঁক, এদের কোনো মানে নেই।
 
-   | Option | Problem | Counter-example |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: `00` আগে এলে string-টি দেখতে: যা খুশি, `00`, যা খুশি, `11`, যা খুশি।
+   - ধাপ ২: `11` আগে এলে: যা খুশি, `11`, যা খুশি, `00`, যা খুশি।
+   - ধাপ ৩: দুটির মাঝে "অথবা" বসাই। শুরু ও শেষের "যা খুশি" দুটিতেই এক, তাই বাইরে নিয়ে আসি:
+
+   `(0+1)* ( 00(0+1)*11 + 11(0+1)*00 ) (0+1)*`
+
+   এটিই (b)। মিলিয়ে দেখি `001011`: `00` + `10` + `11`। ঠিক আছে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   | অপশন | সমস্যা | উদাহরণ |
    |---|---|---|
-   | a. `(0+1)*0011(0+1)* + (0+1)*1100(0+1)*` | Forces `00` and `11` to be **side by side** (`0011` or `1100`). | `001011` has both but no `0011`/`1100`, so a rejects it. |
-   | c. `(0+1)*00(0+1)* + (0+1)*11(0+1)*` | The `+` means **OR**: it accepts strings with `00` **or** `11`. | `00` alone is accepted, but it has no `11`. |
-   | d. `00(0+1)*11 + 11(0+1)*00` | Forces the string to **start** with one pair and **end** with the other. | `00110` (has both) is rejected. |
+   | (a) | `00` ও `11`-কে একদম গায়ে গায়ে (`0011` বা `1100`) চায় | `001011` বাদ পড়ে |
+   | (c) | "`00` আছে **অথবা** `11` আছে" বলে, দুটিই চায় না | শুধু `00`-ও নিয়ে নেয় |
+   | (d) | String-এর একদম শুরুতে একটি আর একদম শেষে অন্যটি চায় | `00110` বাদ পড়ে |
 
-   (These were checked by testing every binary string up to length 10: only option b matches the language exactly.)
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   **Note on the printed options:** the spaces inside the expressions (for example `(0+1) *` and `(0+ 1)*`) are only printing spaces; they do not change the meaning.
-
-   **Remember for the exam**
-
-   - `+` (or `|`) in a regular expression = **union (OR)**. Writing two "contains" parts joined by `+` gives OR, not AND.
-   - For "contains both x and y", write both orders: `(0+1)*x(0+1)*y(0+1)* + (0+1)*y(0+1)*x(0+1)*`.
-   - "Contains `w`": `(0+1)*w(0+1)*`; "starts with `w`": `w(0+1)*`; "ends with `w`": `(0+1)*w`.
-   - Regular languages are closed under union, intersection and complement, so "both" can also be seen as the intersection of two "contains" languages.
+   - "মাঝে w আছে": `(0+1)*w(0+1)*`
+   - "w দিয়ে শুরু": `w(0+1)*`, আর "w দিয়ে শেষ": `(0+1)*w`
+   - "x এবং y দুটিই আছে" চাইলে দুই ক্রমই লিখতে হয়: x আগে, অথবা y আগে।
+   - দুটি "আছে" pattern-এর মাঝে শুধু `+` দিলে "এবং" হয় না, "অথবা" হয়। (c)-র ফাঁদ এটাই।
 
    </blockquote>
    </details>
@@ -610,35 +806,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Tokens and a parse tree.** Lexical analysis turns the source code into **tokens**, and syntax analysis uses those tokens to build a **parse tree**.
+   **সঠিক উত্তর: (a) Tokens and a parse tree।** Lexical analysis code-কে টুকরো করে token বানায়, তারপর syntax analysis সেই token সাজিয়ে parse tree বানায়।
 
-   A compiler works in phases, and the output of one phase is the input of the next:
+   **আগে বেসিকটা বুঝি**
 
-   - **Lexical analysis** (scanner) reads characters and groups them into **tokens** — keywords, identifiers, operators, constants and punctuation. For `int x = 10;` the tokens are `int`, `x`, `=`, `10`, `;`. It also removes spaces and comments.
-   - **Syntax analysis** (parser) checks that the tokens follow the grammar of the language. Its output is a **parse tree** (or a simpler syntax tree) that shows the structure of the statement.
+   **Compiler** আমাদের লেখা program-কে machine-এর ভাষায় বদলায়। কাজটি কয়েকটি **phase** (ধাপ)-এ হয়, এক phase-এর output পরের phase-এর input।
 
-   ![Phases of a compiler: lexical analysis, syntax analysis, semantic analysis, intermediate code generation, code optimization, code generation, with symbol table and error handling connected to all](images/compiler-and-toc-phases-of-compiler.webp)
-   *Figure: Phases of a compiler. Source: GeeksforGeeks.*
+   - **Token**: code-এর সবচেয়ে ছোট অর্থপূর্ণ টুকরো। বাংলা বাক্যে যেমন শব্দ, code-এ তেমন token: `int`-এর মতো keyword, variable-এর নাম, সংখ্যা, `+`, `;`।
+   - **Parse tree**: token-গুলো grammar (ভাষার নিয়ম) মেনে কীভাবে জোড়া লেগেছে, তার গাছের মতো ছবি।
 
-   Why the other options are wrong:
+   প্রশ্নের "respectively" মানে "ক্রম অনুযায়ী"। প্রথমে lexical-এর output, তারপর syntax-এর output বলতে হবে।
 
-   - **(b) A parse tree and tokens** — the order is reversed; tokens come first.
-   - **(c) A syntax tree and intermediate codes** — lexical analysis does not make a tree, and intermediate code comes later, after semantic analysis.
-   - **(d) Tokens and error messages** — error messages can appear in any phase, but the main output of syntax analysis is the parse tree.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   ![x = a + 5; থেকে lexical analysis-এ ছয়টি token, তারপর syntax analysis-এ parse tree](images/compiler-and-toc-tokens-to-parse-tree-0015.svg)
+   *বাম থেকে ডানে: একটানা লেখা, তারপর আলাদা টুকরো, তারপর গাছ (সরল করে আঁকা)।*
+
+   - ধাপ ১: **Lexical analysis** (scanner) `x = a + 5;` অক্ষর ধরে পড়ে ছয়টি token দেয়: `x`, `=`, `a`, `+`, `5`, `;`। ফাঁকা জায়গা ও comment ফেলে দেয়।
+   - ধাপ ২: **Syntax analysis** (parser) দেখে token-গুলোর ক্রম নিয়ম মানে কি না। মানলে **parse tree** বানায়।
+   - ধাপ ৩: ক্রম অনুযায়ী উত্তর: tokens, তারপর parse tree।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) জিনিস দুটি ঠিক, কিন্তু ক্রম উল্টো। Token না পেলে tree বানানো যায় না।
+   - (c) Lexical analysis কোনো tree বানায় না। Intermediate code আসে আরও পরে, semantic analysis-এর পরে।
+   - (d) Error message যেকোনো phase-এই আসতে পারে, সেটি syntax analysis-এর মূল output নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
 
    | Phase | Output |
    |---|---|
    | Lexical analysis | Tokens |
    | Syntax analysis | Parse tree / syntax tree |
-   | Semantic analysis | Annotated (type-checked) tree |
-   | Intermediate code generation | Three-address code |
-   | Code optimization | Optimized intermediate code |
+   | Semantic analysis | Type যাচাই করা (annotated) tree |
+   | Intermediate code generation | যেমন three-address code |
+   | Code optimization | উন্নত করা intermediate code |
    | Code generation | Target / machine code |
 
-   - The **symbol table** is shared by all phases.
-   - Lexical analysis uses finite automata (regular expressions); syntax analysis uses context-free grammars.
+   - Lexical analysis-এর ভিত্তি regular expression ও finite automaton, syntax analysis-এর ভিত্তি context-free grammar।
+   - **Symbol table** (নাম ও type-এর তালিকা) সব phase-ই ব্যবহার করতে পারে।
 
    </blockquote>
    </details>
@@ -655,31 +861,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Semantic analysis.** The semantic analysis phase checks the **meaning** of the program, and its main job is **type checking** — making sure data types are used correctly.
+   **সঠিক উত্তর: (c) Semantic analysis।** Code-এর **অর্থ** ঠিক আছে কি না দেখে semantic analysis, আর data type মিলছে কি না দেখা তারই অংশ।
 
-   After the parser confirms the grammar is right, the program can still be meaningless. For example, `int a = "hello";` has correct grammar, but a string cannot be stored in an `int`. The semantic analyser catches this. It uses the parse tree and the *symbol table* (the compiler's table of names, types and scopes) to check:
+   **আগে বেসিকটা বুঝি**
 
-   - types match in assignments and expressions (type checking),
-   - variables are declared before use,
-   - functions get the right number and types of arguments.
+   - **Data type** বলে একটি মান কী ধরনের: `int` মানে পূর্ণ সংখ্যা, `char*` দিয়ে লেখা (string) ধরা হয়।
+   - **Type checking** মানে দেখা যে মানগুলো ঠিক জায়গায় ব্যবহার হচ্ছে কি না। যেমন সংখ্যার ঘরে লেখা ঢোকানো হচ্ছে কি না।
 
-   Why the other options are wrong:
+   একটি বাংলা বাক্য ভাবুন: "পাথরটি ভাত খায়।" ব্যাকরণ ঠিক, কিন্তু অর্থ হয় না। Compiler-ও ব্যাকরণ আর অর্থ আলাদা ধাপে দেখে। ব্যাকরণ দেখে **syntax analysis**, অর্থ দেখে **semantic analysis**।
 
-   - **(a) Lexical analysis** — only breaks the code into tokens, e.g. `int a = 5;` → `int`, `a`, `=`, `5`, `;`. It knows nothing about types.
-   - **(b) Syntax analysis** — checks grammar only, e.g. that `if (x > 5)` has its brackets in the right place.
-   - **(d) Code generation** — converts the checked program into machine or assembly code; checking is already done.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   ধরুন C-তে লেখা হলো `int a = "hello";`
 
-   | Error | Caught in |
+   | Phase | কী দেখে | ফল |
+   |---|---|---|
+   | Lexical analysis | টুকরোগুলো চেনা যায়? `int`, `a`, `=`, `"hello"`, `;` | ঠিক আছে |
+   | Syntax analysis | সাজানোর নিয়ম ঠিক? type, নাম, `=`, মান, `;` | ঠিক আছে |
+   | Semantic analysis | `int`-এ string রাখা যায়? | **type মেলে না** |
+
+   প্রথম দুই phase ভুলটি ধরতে পারে না, কারণ সেখানে type নিয়ে কোনো কথাই নেই। Semantic analysis **symbol table** (কোন নামের কী type, তার তালিকা) দেখে ভুলটি ধরে।
+
+   এই phase আরও দেখে: variable ব্যবহারের আগে declare করা হয়েছে কি না, আর function-এ ঠিক সংখ্যক ও ঠিক type-এর argument দেওয়া হয়েছে কি না।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Lexical analysis শুধু code-কে token-এ ভাগ করে।
+   - (b) Syntax analysis শুধু গঠন দেখে, যেমন bracket বা semicolon ঠিক জায়গায় আছে কি না।
+   - (d) Code generation যাচাই শেষ হওয়ার পরে machine code বানায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | ভুল | কোথায় ধরা পড়ে |
    |---|---|
-   | Invalid character, badly formed number | Lexical analysis |
-   | Missing semicolon, unbalanced brackets | Syntax analysis |
-   | Type mismatch, undeclared variable | Semantic analysis |
-   | Division by zero, array out of bounds | Run time |
+   | অচেনা অক্ষর, ভুলভাবে লেখা সংখ্যা | Lexical analysis |
+   | Semicolon নেই, bracket মেলেনি | Syntax analysis |
+   | Type মেলে না, variable declare করা নেই | Semantic analysis |
+   | চলার সময় 0 দিয়ে ভাগ | সাধারণত run time |
 
-   - Static type checking = done by the compiler; dynamic type checking = done at run time.
-   - Semantic analysis produces an **annotated syntax tree** (tree + type information).
+   - Compile করার সময় type দেখা = **static** type checking, program চলার সময় দেখা = **dynamic** type checking।
+   - Semantic analysis-এর output হলো **annotated tree**, মানে type-এর তথ্য যোগ করা tree।
 
    </blockquote>
    </details>
@@ -696,32 +917,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Constant folding.** Constant folding works out constant expressions at compile time (e.g. `x = 2 * 5` becomes `x = 10`). It saves run-time work, but it does not remove **redundant** (repeated or useless) code.
+   **সঠিক উত্তর: (d) Constant folding।** এটি স্থির সংখ্যার হিসাব আগেই করে রাখে, বারবার করা বা অকেজো code খুঁজে বাদ দেয় না।
 
-   **Code optimization** is the compiler phase that makes the code faster or smaller without changing what it does. Some techniques target *redundancy* — code that does the same work twice, or work whose result is never used:
+   **আগে বেসিকটা বুঝি**
 
-   - **Common subexpression elimination (CSE)** — if `a * b` is computed twice with the same values, compute it once and reuse the result.
-   - **Partial redundancy elimination (PRE)** — handles a calculation that is repeated on **some** paths of the program (e.g. after an `if`). It moves the calculation so that it becomes fully redundant and can then be removed. It is a stronger form of CSE and also covers moving loop-invariant code out of loops.
-   - **Dead code elimination** — removes code whose result is never used, or that can never run.
+   - **Optimization** হলো compiler-এর সেই কাজ, যাতে program একই ফল দেয় কিন্তু দ্রুত চলে বা ছোট হয়।
+   - **Redundant code** মানে বাড়তি code: যে হিসাব আগেই একবার হয়ে গেছে, অথবা যার ফল কেউ ব্যবহারই করে না।
 
-   Constant folding is different: no code is duplicated or useless; an expression is simply computed early.
+   প্রশ্নটি জানতে চায়, চারটির মধ্যে কোনটির লক্ষ্য বাড়তি code সরানো **নয়**।
 
-   Why the other options are wrong:
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **(a) Dead code elimination** — removes useless code, so it does eliminate redundancy.
-   - **(b) Partial redundancy elimination** — removes calculations repeated on some paths.
-   - **(c) Common subexpression elimination** — removes repeated calculations.
+   চারটি কৌশলের আগে ও পরে দেখি:
 
-   **Remember for the exam**
+   | কৌশল | আগে | পরে |
+   |---|---|---|
+   | Common subexpression elimination | `x = a*b + 1; y = a*b + 2;` | `t = a*b; x = t + 1; y = t + 2;` |
+   | Dead code elimination | `x = 5; x = 7;` | `x = 7;` |
+   | Partial redundancy elimination | `a*b` শুধু `if`-এর পথে হয়, পরে আবার হয় | প্রতিটি পথে `a*b` একবারই হয় |
+   | **Constant folding** | `x = 2 * 5;` | `x = 10;` |
 
-   | Technique | What it does |
-   |---|---|
-   | Constant folding | Computes `3 + 4` → `7` at compile time |
-   | Constant propagation | Replaces a variable by its known constant value |
-   | Copy propagation | Replaces `y` by `x` after `y = x` |
-   | Strength reduction | Replaces costly ops by cheap ones, e.g. `x * 2` → `x << 1` |
-   | Loop-invariant code motion | Moves unchanging calculations out of a loop |
-   | Peephole optimization | Improves a small window of target instructions |
+   - প্রথমটিতে `a*b` দুবার হচ্ছিল, এখন একবার।
+   - দ্বিতীয়টিতে `x = 5`-এর ফল কেউ পড়ার আগেই বদলে গেছে, তাই লাইনটি বাদ।
+   - তৃতীয়টিতে হিসাবটি **কিছু** পথে দুবার হতো, সব পথে নয়। তাই নাম "partial"।
+   - শেষটিতে `2 * 5` একবারই ছিল, আর তার ফলও দরকার। কিছুই বাড়তি ছিল না। Compiler শুধু program চলার আগে, compile করার সময়েই গুণটি সেরে রেখেছে।
+
+   তাই উত্তর **constant folding**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Dead code elimination অকেজো code বাদ দেয়, তাই এটি redundancy কমায়।
+   - (b) Partial redundancy elimination-এর নামেই "redundancy elimination" আছে।
+   - (c) Common subexpression elimination একই হিসাব বারবার করা বন্ধ করে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Constant folding**: `3 + 4` কে compile করার সময়েই `7` করা।
+   - **Constant propagation**: `x = 7` জানা থাকলে পরে `x`-এর জায়গায় সরাসরি `7` বসানো।
+   - **Strength reduction**: দামি কাজের বদলে সস্তা কাজ, যেমন `x * 2`-এর বদলে `x + x`।
+   - **Loop-invariant code motion**: loop-এর ভেতরে যে হিসাবের ফল বদলায় না, তা loop-এর বাইরে আনা।
+   - Partial redundancy elimination একাই common subexpression elimination ও loop-invariant code motion-এর কাজ করতে পারে।
 
    </blockquote>
    </details>

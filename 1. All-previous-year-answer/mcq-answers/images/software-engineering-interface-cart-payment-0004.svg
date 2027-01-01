@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="280" viewBox="0 0 760 280" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="760" height="280" fill="#ffffff"/>
+<rect x="30" y="80" width="190" height="130" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="125" y="137.3" font-size="22" fill="#1c2434" text-anchor="middle" font-weight="bold">Cart</text>
+<text x="125" y="168.1" font-size="22" fill="#1c2434" text-anchor="middle">module</text>
+<rect x="540" y="80" width="190" height="130" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="635" y="137.3" font-size="22" fill="#1c2434" text-anchor="middle" font-weight="bold">Payment</text>
+<text x="635" y="168.1" font-size="22" fill="#1c2434" text-anchor="middle">module</text>
+<rect x="240" y="50" width="280" height="190" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="4"/>
+<text x="380" y="80" font-size="20" fill="#15803d" text-anchor="middle" font-weight="bold">interface</text>
+<text x="380" y="118" font-size="18" fill="#1c2434" text-anchor="middle">pay(amount = 500)</text>
+<path d="M255 135L492 135" stroke="#15803d" stroke-width="3" fill="none"/>
+<polygon points="505.0,135.0 492.0,142.0 492.0,128.0" fill="#15803d"/>
+<text x="380" y="178" font-size="18" fill="#1c2434" text-anchor="middle">return "success"</text>
+<path d="M505 195L268 195" stroke="#15803d" stroke-width="3" fill="none"/>
+<polygon points="255.0,195.0 268.0,188.0 268.0,202.0" fill="#15803d"/>
+</svg>

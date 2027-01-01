@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="370" viewBox="0 0 800 370" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="800" height="370" fill="#ffffff"/>
+<text x="400" y="36" font-size="23" fill="#1c2434" text-anchor="middle" font-weight="bold">8086-এর 20টি address line</text>
+<rect x="30" y="60" width="190" height="90" rx="8" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<text x="125" y="98" font-size="22" fill="#c2410c" text-anchor="middle" font-weight="bold">A16 – A19</text>
+<text x="125" y="130" font-size="19" fill="#1c2434" text-anchor="middle">4টি line</text>
+<rect x="240" y="60" width="530" height="90" rx="8" fill="#bbf7d0" stroke="#15803d" stroke-width="4"/>
+<text x="505" y="98" font-size="24" fill="#15803d" text-anchor="middle" font-weight="bold">A0 – A15</text>
+<text x="505" y="130" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">16টি line</text>
+<text x="125" y="180" font-size="18" fill="#1c2434" text-anchor="middle">একই pin-এ পরে</text>
+<text x="505" y="180" font-size="18" fill="#1c2434" text-anchor="middle">একই pin-এ পরে</text>
+<path d="M125 194V224" stroke="#c2410c" stroke-width="4" fill="none"/><path d="M116 222L125 236L134 222Z" fill="#c2410c"/>
+<path d="M505 194V224" stroke="#15803d" stroke-width="4" fill="none"/><path d="M496 222L505 236L514 222Z" fill="#15803d"/>
+<rect x="30" y="236" width="190" height="74" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="125" y="281" font-size="20" fill="#c2410c" text-anchor="middle" font-weight="bold">status S3 – S6</text>
+<rect x="240" y="236" width="530" height="74" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+<text x="505" y="281" font-size="24" fill="#15803d" text-anchor="middle" font-weight="bold">data D0 – D15</text>
+<text x="125" y="348" font-size="19" fill="#1c2434" text-anchor="middle" font-weight="bold">A16/S3 – A19/S6</text>
+<text x="505" y="348" font-size="21" fill="#1c2434" text-anchor="middle" font-weight="bold">pin-এর নাম AD0 – AD15</text>
+</svg>

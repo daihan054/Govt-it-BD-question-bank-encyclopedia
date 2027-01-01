@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="270" viewBox="0 0 860 270" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="860" height="270" fill="#ffffff"/><text x="200" y="30" font-size="19" fill="#16a34a" text-anchor="middle" font-weight="bold">DFA: পথ ঠিক একটি</text>
+<text x="650" y="30" font-size="19" fill="#dc2626" text-anchor="middle" font-weight="bold">NFA: একই 0-তে দুটি পথ</text>
+<line x1="30" y1="165" x2="72" y2="165" stroke="#374151" stroke-width="2.5"/><polygon points="72.0,165.0 62.1,160.2 62.1,169.8" fill="#374151"/>
+<circle cx="110" cy="165" r="36" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/><text x="110" y="171" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">q0</text>
+<circle cx="310" cy="165" r="36" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/><circle cx="310" cy="165" r="29" fill="none" stroke="#16a34a" stroke-width="2.5"/><text x="310" y="171" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">q1</text>
+<path d="M94,132 C65,70 155,70 126,132" fill="none" stroke="#374151" stroke-width="2.5"/><polygon points="126.0,132.0 134.5,125.1 125.9,121.0" fill="#374151"/><text x="110" y="77" font-size="20" fill="#374151" text-anchor="middle" font-weight="bold">1</text>
+<path d="M294,132 C265,70 355,70 326,132" fill="none" stroke="#374151" stroke-width="2.5"/><polygon points="326.0,132.0 334.5,125.1 325.9,121.0" fill="#374151"/><text x="310" y="77" font-size="20" fill="#374151" text-anchor="middle" font-weight="bold">0</text>
+<path d="M140,145 Q210,110 280,145" fill="none" stroke="#374151" stroke-width="2.5"/><polygon points="280.0,145.0 273.3,136.3 269.0,144.8" fill="#374151"/><text x="210" y="119" font-size="20" fill="#374151" text-anchor="middle" font-weight="bold">0</text>
+<path d="M280,185 Q210,220 140,185" fill="none" stroke="#374151" stroke-width="2.5"/><polygon points="140.0,185.0 146.7,193.7 151.0,185.2" fill="#374151"/><text x="210" y="229" font-size="20" fill="#374151" text-anchor="middle" font-weight="bold">1</text>
+<line x1="430" y1="20" x2="430" y2="250" stroke="#d1d5db" stroke-width="2"/>
+<line x1="480" y1="165" x2="522" y2="165" stroke="#374151" stroke-width="2.5"/><polygon points="522.0,165.0 512.1,160.2 512.1,169.8" fill="#374151"/>
+<circle cx="560" cy="165" r="36" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/><text x="560" y="171" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">q0</text>
+<circle cx="760" cy="165" r="36" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/><circle cx="760" cy="165" r="29" fill="none" stroke="#16a34a" stroke-width="2.5"/><text x="760" y="171" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">q1</text>
+<path d="M544,132 C515,70 605,70 576,132" fill="none" stroke="#dc2626" stroke-width="2.5"/><polygon points="576.0,132.0 584.5,125.1 575.9,121.0" fill="#dc2626"/><text x="560" y="77" font-size="20" fill="#dc2626" text-anchor="middle" font-weight="bold">0, 1</text>
+<line x1="596" y1="165" x2="722" y2="165" stroke="#dc2626" stroke-width="2.5"/><polygon points="722.0,165.0 712.1,160.2 712.1,169.8" fill="#dc2626"/>
+<text x="660" y="153" font-size="20" fill="#dc2626" text-anchor="middle" font-weight="bold">0</text></svg>

@@ -28,27 +28,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) 53.** Add the place values of every bit that is 1: 32 + 16 + 4 + 1 = 53.
+   **সঠিক উত্তর: (D) 53।** যে যে ঘরে 1 আছে, সেই ঘরগুলোর মান যোগ করলে 32 + 16 + 4 + 1 = 53 হয়।
 
-   In the binary (base-2) system, each position has a *place value* that is a power of 2. The rightmost bit is worth $2^0 = 1$, the next is $2^1 = 2$, then 4, 8, 16, 32 and so on. To convert binary to decimal, multiply each bit by its place value and add.
+   **আগে বেসিকটা বুঝি**
 
-   | Bit | 1 | 1 | 0 | 1 | 0 | 1 |
+   আমরা রোজ যে সংখ্যা লিখি, সেটা `decimal`, মানে 0 থেকে 9 পর্যন্ত দশটি অঙ্ক দিয়ে লেখা। Computer লেখে `binary`-তে, মানে শুধু 0 আর 1 দিয়ে। Binary-র প্রতিটি 0 বা 1-কে বলে **bit**।
+
+   Decimal-এ 53 লিখলে 5-এর দাম আসলে 50, কারণ সে দশকের ঘরে আছে। ঘর অনুযায়ী এই দামকে বলে **place value**। Decimal-এ বাঁয়ে গেলে ঘরের দাম 10 গুণ করে বাড়ে: 1, 10, 100। Binary-তে বাড়ে 2 গুণ করে, ডান দিক থেকে:
+
+   1, 2, 4, 8, 16, 32 ...
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: `110101`-এ 6টি bit। প্রতিটির ওপর ডান দিক থেকে ঘরের দাম বসাই।
+   - ধাপ ২: bit 1 হলে দামটা নেব, 0 হলে নেব না।
+
+   | ঘরের দাম | 32 | 16 | 8 | 4 | 2 | 1 |
    |---|---|---|---|---|---|---|
-   | Place value | 32 | 16 | 8 | 4 | 2 | 1 |
-   | Product | 32 | 16 | 0 | 4 | 0 | 1 |
+   | Bit | 1 | 1 | 0 | 1 | 0 | 1 |
+   | নিলাম | 32 | 16 | 0 | 4 | 0 | 1 |
 
-   Sum = 32 + 16 + 4 + 1 = **53**.
+   - ধাপ ৩: যোগ করি: 32 + 16 + 4 + 1 = **53**।
 
-   **Why the other options are wrong**
-   - A) 43 = 101011 in binary, a different bit pattern.
-   - B) 45 = 101101 — the 8 and 4 bits are swapped with ours.
-   - C) 47 = 101111 — it has extra 1s in the 2 and 8 places.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
-   - Place values to learn by heart: 1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024.
-   - An n-bit unsigned number can hold values from 0 to $2^n - 1$ (6 bits → 0 to 63).
-   - Decimal → binary: divide by 2 again and again and read the remainders from bottom to top.
-   - A binary number ending in 1 is odd; ending in 0 is even.
+   - (A) 43 = `101011`। এখানে 16 ও 4-এর ঘর খালি, আর 8 ও 2-এর ঘরে 1।
+   - (B) 45 = `101101`। আমাদের সংখ্যার 16-এর ঘরের 1-টি ভুলে 8-এর ঘরে ধরলে এটা হয়।
+   - (C) 47 = `101111`। এতে 16-এর ঘর বাদ পড়েছে, আর 8 ও 2-এর ঘর বাড়তি ধরা হয়েছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ঘরের দামগুলো মুখস্থ রাখুন: 1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024।
+   - শেষ bit 1 হলে সংখ্যাটি বিজোড়, 0 হলে জোড়।
+   - n টি bit দিয়ে 0 থেকে $2^n - 1$ পর্যন্ত লেখা যায়। যেমন 6 bit-এ 0 থেকে 63।
+   - উল্টো কাজ, মানে decimal থেকে binary: বারবার 2 দিয়ে ভাগ করে ভাগশেষগুলো নিচ থেকে ওপরে পড়ুন।
 
    </blockquote>
    </details>
@@ -65,31 +78,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 182.** Add the place values where the bit is 1: 128 + 32 + 16 + 4 + 2 = 182.
+   **সঠিক উত্তর: (c) 182।** `10110110`-এর যে ঘরগুলোতে 1 আছে, তাদের দাম 128, 32, 16, 4 ও 2; যোগফল 182।
 
-   Binary is a base-2 number system. Each bit position has a *place value* (weight) that is a power of 2. For an 8-bit number the weights are:
+   **আগে বেসিকটা বুঝি**
 
-   | Place | $2^7$ | $2^6$ | $2^5$ | $2^4$ | $2^3$ | $2^2$ | $2^1$ | $2^0$ |
+   `Binary` হলো শুধু 0 আর 1 দিয়ে সংখ্যা লেখার পদ্ধতি। প্রতিটি অঙ্ককে বলে **bit**, আর 8টি bit একসাথে হলে বলে **byte**। প্রশ্নের সংখ্যাটি তাই ঠিক এক byte।
+
+   প্রতিটি ঘরের একটা নির্দিষ্ট দাম আছে। একেবারে ডানের ঘরের দাম 1, তারপর বাঁয়ে প্রতি ঘরে দাম দ্বিগুণ হয়। 8টি ঘরের দাম হলো:
+
+   128, 64, 32, 16, 8, 4, 2, 1
+
+   Bit-কে সুইচের মতো ভাবুন। 1 মানে সুইচ চালু, দামটা যোগ হবে। 0 মানে বন্ধ, যোগ হবে না।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: ঘরের দামের নিচে bit বসাই।
+
+   | ঘরের দাম | 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1 |
    |---|---|---|---|---|---|---|---|---|
-   | Value | 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1 |
-
-   Now put the bits of 10110110 under these weights:
-
    | Bit | 1 | 0 | 1 | 1 | 0 | 1 | 1 | 0 |
-   |---|---|---|---|---|---|---|---|---|
-   | Weight | 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1 |
 
-   Only the 1-bits count: 128 + 32 + 16 + 4 + 2 = **182**.
+   - ধাপ ২: 1 আছে 128, 32, 16, 4 ও 2-এর ঘরে।
+   - ধাপ ৩: একে একে যোগ করি: 128 + 32 = 160, তারপর 160 + 16 = 176, তারপর 176 + 4 = 180, তারপর 180 + 2 = **182**।
 
-   **Why the other options are wrong**
-   - (a) 172 = 10101100 — a different pattern.
-   - (b) 180 = 10110100 — it misses the 2's place bit.
-   - (d) 190 = 10111110 — it adds an extra 8 bit.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
-   - Quick check: the last bit is 0, so the number must be even (all options are even here, so do the sum).
-   - 8 bits (one byte) hold 0 to 255 when unsigned.
-   - Split a byte into two 4-bit groups for hex: 1011 0110 = B6, and $B6_{16} = 11 \times 16 + 6 = 182$ — a fast cross-check.
+   - (a) 172 = `10101100`। 16 ও 2-এর ঘর বাদ দিয়ে 8-এর ঘর ধরলে এটা আসে।
+   - (b) 180 = `10110100`। 2-এর ঘরের 1-টি যোগ করতে ভুলে গেলে এটা আসে।
+   - (d) 190 = `10111110`। 8-এর ঘরে 0 আছে, তবু সেটা যোগ করলে এটা আসে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - এক byte-এ (ঋণাত্মক সংখ্যা না ধরলে) 0 থেকে 255 পর্যন্ত রাখা যায়।
+   - উত্তর মেলানোর সহজ উপায় hexadecimal (16 ভিত্তিক সংখ্যা)। 4টি করে bit নিন: `1011` = 11 = B, `0110` = 6। তাই সংখ্যাটি B6, আর 11 × 16 + 6 = 182।
+   - শেষ bit 0, তাই সংখ্যাটি জোড় হবেই। কোনো অপশন বিজোড় থাকলে আগেই বাদ দেওয়া যেত।
 
    </blockquote>
    </details>
@@ -106,33 +128,52 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) -3.** The MSB is 1, so the number is negative; taking its 2's complement gives 00000011 = 3, so the value is -3.
+   **সঠিক উত্তর: (b) -3।** প্রথম bit 1, তাই সংখ্যাটি ঋণাত্মক; আর bit-গুলো উল্টে 1 যোগ করলে 3 পাওয়া যায়।
 
-   In *2's complement* form, the leftmost bit (the MSB, most significant bit) tells the sign: 0 means positive, 1 means negative. To find the size of a negative number, take its 2's complement again: invert every bit (that is the 1's complement) and then add 1.
+   **আগে বেসিকটা বুঝি**
+
+   Computer-এর কাছে শুধু 0 আর 1 আছে, বিয়োগ চিহ্ন লেখার আলাদা জায়গা নেই। তাই ঋণাত্মক সংখ্যা রাখার জন্য একটি নিয়ম দরকার। সবচেয়ে চালু নিয়মটির নাম **2's complement**।
+
+   এই নিয়মে সবচেয়ে বাঁয়ের bit-টি চিহ্ন বলে দেয়। এর নাম **MSB** (Most Significant Bit)।
+
+   - MSB 0 হলে সংখ্যাটি ধনাত্মক বা শূন্য।
+   - MSB 1 হলে সংখ্যাটি ঋণাত্মক।
+
+   মূল কৌশলটা হলো, 8 bit-এর প্রথম ঘরের দাম +128 না ধরে **-128** ধরা হয়। বাকি ঘরগুলোর দাম আগের মতোই ধনাত্মক।
+
+   ![8টি ঘরে 1 1 1 1 1 1 0 1, ওপরে দাম -128, 64, 32, 16, 8, 4, 2, 1; যোগফল -3](images/dld-negative-msb-weight-0003.svg)
+   *লাল ঘরটি দেখুন: শুধু এই ঘরের দামই ঋণাত্মক।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রথম উপায়, দাম যোগ করে:
+
+   - ধাপ ১: ধনাত্মক ঘরগুলোর যোগফল = 64 + 32 + 16 + 8 + 4 + 1 = 125।
+   - ধাপ ২: -128 + 125 = **-3**।
+
+   দ্বিতীয় উপায়, উল্টে 1 যোগ করে। এতে চিহ্ন ছাড়া মানটুকু পাওয়া যায়:
 
    ```text
-   Number      : 1111 1101
-   Invert bits : 0000 0010
-   Add 1       : 0000 0011  = 3
+   মূল সংখ্যা      : 1111 1101
+   সব bit উল্টাই   : 0000 0010
+   1 যোগ করি      : 0000 0011  = 3
    ```
 
-   So 11111101 stands for **-3**.
+   MSB 1 ছিল, তাই সামনে বিয়োগ চিহ্ন বসে: **-3**।
 
-   Another quick way: give the MSB a negative weight. $-128 + 64 + 32 + 16 + 8 + 4 + 1 = -3$.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   ![Two 5-bit boxes: +6 stored as 00110 unchanged, and -6 stored as 11010, the 2's complement of the magnitude, with the MSB marked as the sign](images/dld-twos-complement-negative-number.png)
-   *Figure: How +6 and -6 are stored in 2's complement form. Source: GeeksforGeeks.*
+   - (a) -5 হলো `11111011`।
+   - (c) 3 হলো `00000011`। বিয়োগ চিহ্ন দিতে ভুলে গেলে এটা উত্তর মনে হয়।
+   - (d) -2 হলো `11111110`। শুধু উল্টে 1 যোগ করতে ভুলে গেলে এটা মনে হয়।
 
-   **Why the other options are wrong**
-   - (a) -5 is 11111011 in 8-bit 2's complement.
-   - (c) 3 would need MSB = 0 (00000011).
-   - (d) -2 is 11111110.
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   **Remember for the exam**
-   - 8-bit 2's complement range: -128 to +127.
-   - 11111111 = -1, 10000000 = -128, 01111111 = +127.
-   - There is only one zero (00000000) in 2's complement.
-   - Shortcut to negate: copy bits from the right up to and including the first 1, then invert the rest.
+   - 8-bit 2's complement-এর সীমা: -128 থেকে +127।
+   - `11111111` = -1, `10000000` = -128, `01111111` = +127।
+   - এই নিয়মে শূন্য একটাই: `00000000`।
+   - দ্রুত উপায়: MSB 1 হলে সাধারণ মান থেকে 256 বিয়োগ করুন। এখানে 253 - 256 = -3।
+   - চিহ্ন বদলের shortcut: ডান দিক থেকে প্রথম 1 পর্যন্ত যেমন আছে রাখুন, তার বাঁয়ের সব bit উল্টে দিন।
 
    </blockquote>
    </details>
@@ -149,25 +190,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) 1010.** $10 = 8 + 2 = 1\times2^3 + 0\times2^2 + 1\times2^1 + 0\times2^0$, which is $1010_2$.
+   **সঠিক উত্তর: (গ) 1010।** 10 = 8 + 2, তাই 8 আর 2-এর ঘরে 1 বসে, বাকি দুই ঘরে 0।
 
-   To turn a decimal number into binary, divide it by 2 again and again and write down each remainder. Then read the remainders from the bottom up.
+   **আগে বেসিকটা বুঝি**
+
+   `Decimal` মানে আমাদের সাধারণ সংখ্যা, যেখানে 0 থেকে 9 পর্যন্ত অঙ্ক লাগে। `Binary` মানে শুধু 0 আর 1 দিয়ে লেখা সংখ্যা।
+
+   4টি ঘরের binary সংখ্যায় ঘরগুলোর দাম বাম থেকে ডানে 8, 4, 2, 1। কোনো সংখ্যাকে binary করা মানে খুঁজে বের করা, কোন কোন দাম যোগ করলে সংখ্যাটি তৈরি হয়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: 10-এর ভেতর 8 আছে। 8-এর ঘরে 1, বাকি থাকে 2।
+   - ধাপ ২: বাকি 2-এর ভেতর 4 নেই। 4-এর ঘরে 0।
+   - ধাপ ৩: 2-এর ভেতর 2 আছে। 2-এর ঘরে 1, বাকি 0।
+   - ধাপ ৪: 1-এর ঘরে 0।
+
+   বাম থেকে ডানে পড়লে **1010**।
+
+   বড় সংখ্যার জন্য আরেকটি নিয়ম সুবিধাজনক: বারবার 2 দিয়ে ভাগ করুন, আর ভাগশেষ লিখে রাখুন।
 
    ```text
-   10 / 2 = 5  remainder 0
-    5 / 2 = 2  remainder 1
-    2 / 2 = 1  remainder 0
-    1 / 2 = 0  remainder 1
-   Read bottom to top: 1010
+   10 / 2 = 5   ভাগশেষ 0
+    5 / 2 = 2   ভাগশেষ 1
+    2 / 2 = 1   ভাগশেষ 0
+    1 / 2 = 0   ভাগশেষ 1
+   নিচ থেকে ওপরে পড়ি: 1010
    ```
 
-   Check: 8 + 0 + 2 + 0 = 10.
+   প্রথম ভাগশেষটি একেবারে ডানের ঘরের (1-এর ঘর), তাই পড়তে হয় নিচ থেকে ওপরে।
 
-   **Why the other options are wrong**
-   - (ক) and (খ) 1000 = 8, not 10 (both options are printed the same).
-   - (ঘ) 1100 = 8 + 4 = 12.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
+   - (ক) 1000 = 8, 10 নয়।
+   - (খ) এটিও 1000 ছাপা হয়েছে, মানে (ক)-এর হুবহু কপি। সম্ভবত ছাপার ভুল।
+   - (ঘ) 1100 = 8 + 4 = 12।
+
+   **পরীক্ষার জন্য মনে রাখুন**
 
    | Decimal | Binary | Decimal | Binary |
    |---|---|---|---|
@@ -176,8 +234,8 @@
    | 8 | 1000 | 15 | 1111 |
    | 9 | 1001 | 16 | 10000 |
 
-   - In hexadecimal, decimal 10 is A (1010), 15 is F (1111).
-   - In BCD (Binary Coded Decimal), 10 is written digit by digit: 0001 0000.
+   - Hexadecimal (16 ভিত্তিক সংখ্যা)-এ 10 লেখা হয় `A`, 15 লেখা হয় `F`।
+   - BCD (Binary Coded Decimal)-তে প্রতিটি decimal অঙ্ক আলাদা করে 4 bit-এ লেখা হয়। তাই BCD-তে 10 = `0001 0000`, `1010` নয়।
 
    </blockquote>
    </details>
@@ -194,25 +252,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 45.** $101101_2 = 32 + 8 + 4 + 1 = 45$.
+   **সঠিক উত্তর: (c) 45।** 1 আছে 32, 8, 4 ও 1-এর ঘরে, আর এদের যোগফল 45।
 
-   Every bit in a binary number has a place value, a power of 2 that grows from right to left: 1, 2, 4, 8, 16, 32 ... Multiply each bit by its place value and add.
+   **আগে বেসিকটা বুঝি**
 
-   | Bit | 1 | 0 | 1 | 1 | 0 | 1 |
+   প্রশ্নে বলা আছে `101101` একটি **binary number**। তাই এটাকে "এক লাখ এক হাজার একশ এক" পড়া যাবে না। Binary-তে অঙ্ক মাত্র দুটি, 0 আর 1; প্রতিটি অঙ্ককে বলে **bit**।
+
+   প্রতিটি ঘরের দাম 2-এর একটি ঘাত (power)। ডান দিক থেকে: $2^0 = 1$, $2^1 = 2$, $2^2 = 4$, $2^3 = 8$, $2^4 = 16$, $2^5 = 32$।
+
+   `Decimal equivalent` মানে একই পরিমাণকে আমাদের সাধারণ 0 থেকে 9 অঙ্কের সংখ্যায় লেখা।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: bit-গুলো ঘরের দামের নিচে বসাই।
+
+   | ঘরের দাম | 32 | 16 | 8 | 4 | 2 | 1 |
    |---|---|---|---|---|---|---|
-   | Place value | $2^5$=32 | $2^4$=16 | $2^3$=8 | $2^2$=4 | $2^1$=2 | $2^0$=1 |
+   | Bit | 1 | 0 | 1 | 1 | 0 | 1 |
 
-   Sum of the 1-bits: 32 + 8 + 4 + 1 = **45**.
+   - ধাপ ২: 16 আর 2-এর ঘরে 0, তাই এ দুটো বাদ।
+   - ধাপ ৩: 32 + 8 + 4 + 1 = **45**।
 
-   **Why the other options are wrong**
-   - (a) 35 = 100011.
-   - (b) 43 = 101011 — the 4 bit and 2 bit are mixed up.
-   - (d) 53 = 110101 — the 16 bit is set instead of the 8 bit.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
-   - Group bits in 3s from the right to get octal: 101 101 = $55_8$, and $5\times8 + 5 = 45$ — a quick cross-check.
-   - Group bits in 4s for hex: 0010 1101 = $2D_{16} = 2\times16 + 13 = 45$.
-   - The largest 6-bit unsigned value is $2^6 - 1 = 63$.
+   - (a) 35 = `100011`। এতে 8 ও 4-এর ঘর নেই।
+   - (b) 43 = `101011`। 4-এর ঘরের 1-টিকে ভুলে 2-এর ঘরে ধরলে এটা আসে।
+   - (d) 53 = `110101`। 8-এর ঘরের 1-টিকে ভুলে 16-এর ঘরে ধরলে এটা আসে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Octal (8 ভিত্তিক) দিয়ে মেলানো: ডান দিক থেকে 3টি করে bit নিন। `101 101` = octal 55, আর 5 × 8 + 5 = 45।
+   - Hexadecimal (16 ভিত্তিক) দিয়ে মেলানো: 4টি করে bit নিন। `0010 1101` = 2D, আর 2 × 16 + 13 = 45।
+   - 6 bit-এর সবচেয়ে বড় মান $2^6 - 1 = 63$।
+   - দাম সবসময় **ডান** দিক থেকে বসানো শুরু করুন। বাম থেকে শুরু করলে উত্তর ভুল হবে।
 
    </blockquote>
    </details>
@@ -229,37 +301,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) (36.246)$_8$.** Turn each hex digit into 4 bits, then regroup the bits into 3s around the point and read each group as an octal digit.
+   **সঠিক উত্তর: (d) (36.246)$_8$।** প্রতিটি hex অঙ্ককে 4টি bit-এ লিখে, তারপর 3টি করে bit নিয়ে পড়লে 36.246 পাওয়া যায়।
 
-   Hexadecimal (base 16) and octal (base 8) are both powers of 2, so the easiest bridge between them is binary.
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: Hex to binary (4 bits per digit).
+   সংখ্যার নিচে ছোট করে লেখা 16 বা 8 হলো **base**, মানে ওই পদ্ধতিতে মোট কয়টি অঙ্ক আছে।
 
-   ```text
-   1    E    .  5    3
-   0001 1110 .  0101 0011
-   ```
+   - `Hexadecimal` (base 16): অঙ্ক 0 থেকে 9, তারপর A = 10, B = 11, C = 12, D = 13, E = 14, F = 15।
+   - `Octal` (base 8): অঙ্ক শুধু 0 থেকে 7।
+   - `Binary` (base 2): অঙ্ক শুধু 0 আর 1। একেকটি অঙ্ককে bit বলে।
 
-   Step 2: Regroup into 3 bits. For the integer part, group from the point to the left. For the fraction part, group from the point to the right, and add 0s at the end if needed.
+   4টি bit দিয়ে 16 রকম প্যাটার্ন হয়, তাই **একটি hex অঙ্ক = 4 bit**। 3টি bit দিয়ে 8 রকম প্যাটার্ন হয়, তাই **একটি octal অঙ্ক = 3 bit**। এ কারণে binary হলো দুইয়ের মাঝের সেতু: hex থেকে binary, তারপর binary থেকে octal।
 
-   ```text
-   Integer : 000 011 110      -> 0 3 6  -> 36
-   Fraction: 010 100 110      -> 2 4 6  -> .246
-   ```
+   **এবার প্রশ্নটা সমাধান করি**
 
-   So $(1E.53)_{16} = (36.246)_8$.
+   - ধাপ ১: প্রতিটি hex অঙ্ক 4 bit-এ লিখি। 1 = `0001`, E = 14 = `1110`, 5 = `0101`, 3 = `0011`।
+   - ধাপ ২: point-এর বাঁ দিকে `00011110`। ডান দিক থেকে 3টি করে ভাগ করি: `110` ও `011`। বাঁয়ে পড়ে থাকা `00` বাদ দেওয়া যায়।
+   - ধাপ ৩: point-এর ডান দিকে `01010011`। এবার point থেকে ডানে 3টি করে ভাগ করি: `010`, `100`, `11`। শেষ ভাগে 2টি bit, তাই ডানে একটি 0 বসিয়ে `110` করি।
+   - ধাপ ৪: বাম থেকে ডানে প্রতিটি ভাগের মান লিখি: 3, 6, তারপর point, তারপর 2, 4, 6।
 
-   Check in decimal: $1E_{16} = 30 = 3\times8 + 6$, and $0.53_{16} = 83/256 = 0.32421875 = 2/8 + 4/64 + 6/512$. Both match.
+   ![1E.53 এর bit গুলো ওপরে 4টি করে, নিচে 3টি করে ভাগ করা; নিচের অঙ্ক 3 6 . 2 4 6](images/dld-hex-to-octal-1e53-0006.svg)
+   *দুই সারিতে একই bit। ওপরে 4টি করে নিলে hex, নিচে 3টি করে নিলে octal। হলুদ 0-টি বাড়তি বসানো।*
 
-   **Why the other options are wrong**
-   - (a) 35.246: $35_8 = 29$, not 30.
-   - (b) 46.246: $46_8 = 38$.
-   - (c) 26.246: $26_8 = 22$.
+   তাই উত্তর **(36.246)₈**।
 
-   **Remember for the exam**
-   - Hex digit = 4 bits; octal digit = 3 bits.
-   - Integer bits are grouped right-to-left from the point; fraction bits left-to-right from the point.
-   - Padding zeros go on the far left of the integer part and the far right of the fraction part only.
+   মিলিয়ে দেখি: hex 1E = 1 × 16 + 14 = 30, আর octal 36 = 3 × 8 + 6 = 30। ভগ্নাংশও মেলে: 5/16 + 3/256 = 0.32421875 এবং 2/8 + 4/64 + 6/512 = 0.32421875।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   সব অপশনের ভগ্নাংশ একই, তফাত শুধু পূর্ণ অংশে। পূর্ণ অংশের মান 30 হতে হবে।
+
+   - (a) octal 35 = 3 × 8 + 5 = 29।
+   - (b) octal 46 = 4 × 8 + 6 = 38।
+   - (c) octal 26 = 2 × 8 + 6 = 22।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - 1 hex অঙ্ক = 4 bit, 1 octal অঙ্ক = 3 bit।
+   - ভাগ করা শুরু হয় সবসময় **point** থেকে: পূর্ণ অংশে বাঁ দিকে, ভগ্নাংশে ডান দিকে।
+   - বাড়তি 0 বসে পূর্ণ অংশের একেবারে বাঁয়ে আর ভগ্নাংশের একেবারে ডানে। মাঝখানে কখনো নয়।
+   - Octal থেকে hex-এও একই সেতু: আগে binary, তারপর 4টি করে ভাগ।
 
    </blockquote>
    </details>
@@ -276,28 +357,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 1111.** $15 = 8 + 4 + 2 + 1$, so every one of the four bits is 1.
+   **সঠিক উত্তর: (b) 1111।** 15 = 8 + 4 + 2 + 1, মানে চারটি ঘরের সবগুলোই লাগে, তাই চারটিই 1।
 
-   To change decimal to binary, divide by 2 repeatedly and note each remainder. The remainders, read from the last to the first, form the binary number.
+   **আগে বেসিকটা বুঝি**
+
+   15-এর নিচে ছোট 10 মানে সংখ্যাটি `decimal`, আমাদের সাধারণ সংখ্যা। উত্তরের নিচে ছোট 2 মানে সেটি লিখতে হবে `binary`-তে, যেখানে অঙ্ক শুধু 0 আর 1।
+
+   4 ঘরের binary-তে ঘরগুলোর দাম 8, 4, 2, 1। কোনো ঘরে 1 থাকলে দামটা গোনা হয়, 0 থাকলে হয় না।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   বারবার 2 দিয়ে ভাগ করি। ভাগশেষ সবসময় 0 বা 1 হয়, আর সেগুলোই binary-র অঙ্ক।
 
    ```text
-   15 / 2 = 7  remainder 1
-    7 / 2 = 3  remainder 1
-    3 / 2 = 1  remainder 1
-    1 / 2 = 0  remainder 1
-   Read upward: 1111
+   15 / 2 = 7   ভাগশেষ 1
+    7 / 2 = 3   ভাগশেষ 1
+    3 / 2 = 1   ভাগশেষ 1
+    1 / 2 = 0   ভাগশেষ 1
+   নিচ থেকে ওপরে পড়ি: 1111
    ```
 
-   **Why the other options are wrong**
-   - (a) 1010 = 10.
-   - (c) 1101 = 13.
-   - (d) 1001 = 9.
+   মিলিয়ে দেখি: 8 + 4 + 2 + 1 = 15। ঠিক আছে।
 
-   **Remember for the exam**
-   - 15 is the largest number 4 bits can hold, because $2^4 - 1 = 15$.
-   - A number of the form $2^n - 1$ is always n ones in binary: 7 = 111, 31 = 11111, 255 = 11111111.
-   - 1111 in binary = F in hex = 17 in octal.
-   - A group of 4 bits is called a *nibble*; 8 bits make a *byte*.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 1010 = 8 + 2 = 10। নিচের ছোট 10 দেখে গুলিয়ে ফেললে এটা মনে হতে পারে।
+   - (c) 1101 = 8 + 4 + 1 = 13।
+   - (d) 1001 = 8 + 1 = 9।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - 4 bit-এ সবচেয়ে বড় সংখ্যা 15, কারণ $2^4 - 1 = 15$।
+   - n টি 1 পরপর থাকলে মান হয় $2^n - 1$: `111` = 7, `11111` = 31, `11111111` = 255।
+   - Binary `1111` = hexadecimal-এ F = octal-এ 17।
+   - 4 bit-কে বলে **nibble**, 8 bit-কে বলে **byte**।
 
    </blockquote>
    </details>
@@ -314,9 +407,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 1000$_2$.** $1010_2 = 10$ and $10_2 = 2$; $10 - 2 = 8 = 1000_2$.
+   **সঠিক উত্তর: (b) 1000$_2$।** Binary 1010 মানে 10, আর binary 10 মানে 2; 10 - 2 = 8, যা binary-তে 1000।
 
-   Binary subtraction works like decimal subtraction, column by column from the right. The rules are: 0 - 0 = 0, 1 - 0 = 1, 1 - 1 = 0, and 0 - 1 = 1 with a *borrow* of 1 from the next column.
+   **আগে বেসিকটা বুঝি**
+
+   নিচের ছোট 2 বলে দিচ্ছে, সংখ্যাগুলো `binary`-তে লেখা, মানে অঙ্ক শুধু 0 আর 1। তাই `10` এখানে "দশ" নয়, এর মান 2 (2-এর ঘরে 1, 1-এর ঘরে 0)।
+
+   বিয়োগ হয় সাধারণ বিয়োগের মতোই, ডান দিক থেকে ঘরে ঘরে। নিয়ম মাত্র চারটি:
+
+   | হিসাব | ফল | কথায় |
+   |---|---|---|
+   | 0 - 0 | 0 | কিছুই নেই |
+   | 1 - 0 | 1 | যেমন ছিল |
+   | 1 - 1 | 0 | সব কেটে গেল |
+   | 0 - 1 | 1 | বাঁয়ের ঘর থেকে ধার (borrow) নিতে হয় |
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```text
      1 0 1 0
@@ -325,21 +431,24 @@
      1 0 0 0
    ```
 
-   - Column 1 (rightmost): 0 - 0 = 0.
-   - Column 2: 1 - 1 = 0.
-   - Columns 3 and 4: nothing to subtract, so 0 and 1 come down.
+   - ধাপ ১: একেবারে ডানের ঘর: 0 - 0 = 0।
+   - ধাপ ২: তার বাঁয়ের ঘর: 1 - 1 = 0।
+   - ধাপ ৩: বাকি দুই ঘরে বিয়োগ করার কিছু নেই, তাই 0 আর 1 নেমে আসে।
 
-   Result: **1000** (= 8).
+   ফল **1000**, মানে 8। এখানে একবারও ধার নিতে হয়নি।
 
-   **Why the other options are wrong**
-   - (a) 1110 = 14, which is 10 + 4, not a subtraction result.
-   - (c) 0110 = 6, which would be 10 - 4.
-   - (d) 1010 = 10, the original number unchanged.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
-   - Computers usually subtract by adding the 2's complement: A - B = A + (2's complement of B), and drop the final carry.
-   - Here: 1010 + 1110 (2's complement of 0010) = 1 1000 → drop the carry → 1000.
-   - Binary addition rules: 1 + 1 = 10 (sum 0, carry 1), 1 + 1 + 1 = 11 (sum 1, carry 1).
+   - (a) 1110 = 14। এটা 10 + 4, বিয়োগফল নয়।
+   - (c) 0110 = 6। এটা হতো 4 বিয়োগ করলে।
+   - (d) 1010 = 10। এটা প্রথম সংখ্যাটিই, কিছু বিয়োগ হয়নি।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - দ্রুত মেলাতে দুই সংখ্যাকেই decimal করে বিয়োগ করুন।
+   - Computer সাধারণত যোগ করেই বিয়োগ করে: A - B = A + (B-এর 2's complement)। 2's complement মানে সব bit উল্টে 1 যোগ করা।
+   - এখানে 2 = `0010`, এর 2's complement `1110`। `1010` + `1110` = `1 1000`। বাড়তি carry (5 নম্বর bit) ফেলে দিলে থাকে `1000`।
+   - যোগের নিয়ম: 1 + 1 = 10 (লিখি 0, হাতে 1), আর 1 + 1 + 1 = 11 (লিখি 1, হাতে 1)।
 
    </blockquote>
    </details>
@@ -356,21 +465,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 7.** $111_2 = 4 + 2 + 1 = 7$.
+   **সঠিক উত্তর: (c) 7।** তিনটি ঘরের দাম 4, 2 আর 1; সবগুলোতেই 1 আছে, তাই 4 + 2 + 1 = 7।
 
-   Each bit has a place value that is a power of 2: from the right, 1, 2, 4. All three bits are 1, so we add all three place values.
+   **আগে বেসিকটা বুঝি**
 
-   $1\times2^2 + 1\times2^1 + 1\times2^0 = 4 + 2 + 1 = 7$
+   `Binary` সংখ্যায় অঙ্ক মাত্র দুটি, 0 আর 1। প্রতিটি অঙ্কের ঘরের আলাদা দাম আছে। ডান দিক থেকে দাম 1, 2, 4, 8 ..., প্রতিবার দ্বিগুণ। ঘরে 1 থাকলে দামটা যোগ হয়, 0 থাকলে হয় না।
 
-   **Why the other options are wrong**
-   - (a) 3 = 11 (only two bits).
-   - (b) 5 = 101.
-   - (d) 9 = 1001 (needs four bits).
+   তাই এখানে `111` মানে একশ এগারো নয়।
 
-   **Remember for the exam**
-   - n bits of all 1s = $2^n - 1$: 111 = 7, 1111 = 15, 11111111 = 255.
-   - 3 bits can show $2^3 = 8$ different values (0 to 7) — this is why one octal digit maps to exactly 3 bits.
-   - $111_2 = 7_8 = 7_{16} = 7_{10}$.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   | ঘরের দাম | 4 | 2 | 1 |
+   |---|---|---|---|
+   | Bit | 1 | 1 | 1 |
+
+   $$1\times4 + 1\times2 + 1\times1 = 7$$
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 3 = `11`। তিনটি 1 গুনে 3 বললে এই ভুল হয়। যোগ করতে হয় ঘরের দাম, 1 কয়টি আছে তা নয়।
+   - (b) 5 = `101`। এতে 2-এর ঘর খালি।
+   - (d) 9 = `1001`। এটা লিখতে 4টি bit লাগে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - পরপর n টি 1 মানে $2^n - 1$: `111` = 7, `1111` = 15, `11111111` = 255।
+   - 3 bit-এ 8টি আলাদা মান হয়, 0 থেকে 7। তাই একটি octal (8 ভিত্তিক) অঙ্ক ঠিক 3 bit-এ লেখা যায়।
+   - 7 সংখ্যাটি decimal, octal ও hexadecimal তিনটিতেই 7।
 
    </blockquote>
    </details>
@@ -387,30 +508,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 11000000.10101000.00000001.00000001.** An IPv4 address has four parts (octets); each is written as its own 8-bit binary number: 192 = 11000000, 168 = 10101000, 1 = 00000001.
+   **সঠিক উত্তর: (d) 11000000.10101000.00000001.00000001।** চারটি সংখ্যাকে আলাদা আলাদা করে 8 bit-এ লিখলে ঠিক এটাই পাওয়া যায়।
 
-   An IPv4 address is 32 bits long. It is split into four 8-bit groups called *octets*, separated by dots. Each octet ranges from 0 to 255. Convert each one separately using the 8-bit place values:
+   **আগে বেসিকটা বুঝি**
 
-   | Place | $2^7$ | $2^6$ | $2^5$ | $2^4$ | $2^3$ | $2^2$ | $2^1$ | $2^0$ |
+   `IP address` হলো network-এ একটি device-এর ঠিকানা। `192.168.1.1` হলো IPv4 ধরনের ঠিকানা। এর ভেতরে আসলে 32টি bit (0 বা 1) থাকে। পড়ার সুবিধার জন্য সেগুলোকে 8টি করে চার ভাগ করা হয়। প্রতিটি ভাগকে বলে **octet**, আর মাঝে মাঝে বসে dot।
+
+   - 8 bit-এ সবচেয়ে বড় মান 255। তাই প্রতিটি সংখ্যা 0 থেকে 255-এর মধ্যে থাকে।
+   - 192, 168, 1 আর 1 আলাদা চারটি সংখ্যা। একটার হিসাব আরেকটার সাথে মেশে না।
+
+   8টি ঘরের দাম বাম থেকে ডানে: 128, 64, 32, 16, 8, 4, 2, 1।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: 192 = 128 + 64।
+   - ধাপ ২: 168 = 128 + 32 + 8।
+   - ধাপ ৩: 1 = শুধু 1-এর ঘর। বাকি সাতটি ঘরে 0 লিখতেই হবে, কারণ octet সবসময় 8 bit।
+
+   | Octet | 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1 |
    |---|---|---|---|---|---|---|---|---|
-   | Value | 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1 |
+   | 192 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
+   | 168 | 1 | 0 | 1 | 0 | 1 | 0 | 0 | 0 |
+   | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
+   | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
 
-   | Octet | 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1 | Binary |
-   |---|---|---|---|---|---|---|---|---|---|
-   | 192 = 128+64 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 11000000 |
-   | 168 = 128+32+8 | 1 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 10101000 |
-   | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 00000001 |
+   চার সারি পাশাপাশি বসালে: **11000000.10101000.00000001.00000001**।
 
-   **Why the other options are wrong**
-   - (a) Second octet 10101110 = 174, not 168.
-   - (b) First octet 10100000 = 160, not 192.
-   - (c) Second octet 10001000 = 136, not 168.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
-   - An IPv4 address = 32 bits = 4 octets; IPv6 = 128 bits.
-   - First-octet ranges: Class A 1–126, Class B 128–191, Class C 192–223, Class D 224–239 (multicast), Class E 240–255.
-   - 192.168.0.0/16 is a private address block, along with 10.0.0.0/8 and 172.16.0.0/12.
-   - Every octet always has exactly 8 bits, so keep leading zeros (1 = 00000001).
+   - (a) দ্বিতীয় octet `10101110` = 128 + 32 + 8 + 4 + 2 = 174, 168 নয়।
+   - (b) প্রথম octet `10100000` = 128 + 32 = 160, 192 নয়।
+   - (c) দ্বিতীয় octet `10001000` = 128 + 8 = 136, 168 নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - IPv4 = 32 bit = 4 octet। IPv6 = 128 bit।
+   - প্রথম octet দেখে class: A = 1–126, B = 128–191, C = 192–223, D = 224–239 (multicast), E = 240–255। 127 দিয়ে শুরু ঠিকানা loopback-এর জন্য রাখা।
+   - Private address (শুধু নিজের network-এর ভেতরে চলে): `10.0.0.0/8`, `172.16.0.0/12`, `192.168.0.0/16`।
+   - মুখস্থ রাখুন: 128 = `10000000`, 192 = `11000000`, 224 = `11100000`, 240 = `11110000`, 255 = `11111111`।
 
    </blockquote>
    </details>
@@ -427,39 +562,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 2AF3.** A logical right shift by 2 moves every bit two places right and fills the empty left bits with 0s. 1010 1011 1100 1101 becomes 0010 1010 1111 0011 = 2AF3.
+   **সঠিক উত্তর: (a) 2AF3।** সব bit দুই ঘর ডানে সরে, বাঁয়ে ফাঁকা দুই ঘরে 0 বসে, আর ডানের দুটি bit পড়ে যায়।
 
-   A *logical shift* treats the value as a plain row of bits. Shifting right drops the bits that fall off the right end and brings in 0s on the left. (An *arithmetic shift* would copy the sign bit instead.) Here the register is 32 bits, so ABCD really is 0000ABCD — the upper bits are 0, and only 0s come in anyway.
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: Hex to binary.
+   - `Hexadecimal` হলো 16 অঙ্কের পদ্ধতি: 0 থেকে 9, তারপর A = 10 থেকে F = 15। একটি hex অঙ্ক মানে ঠিক 4টি bit।
+   - `Register` হলো processor-এর ভেতরের খুব ছোট ও দ্রুত জায়গা, যেখানে একটি মান রাখা থাকে। এখানে সেটি 32 bit-এর। ABCD-তে লাগে মাত্র 16 bit, তাই ভেতরে আছে `0000ABCD`, মানে বাঁয়ের 16টি bit সব 0।
+   - `Shift right` মানে সারির সব bit-কে ডানে ঠেলে দেওয়া। ডান কিনারার bit পড়ে যায়।
+   - `Logical` shift মানে বাঁয়ের ফাঁকা ঘরে **সবসময় 0** বসবে। আরেকটি ধরন `arithmetic` shift, সেখানে ফাঁকা ঘরে চিহ্নের bit (MSB)-টির কপি বসে।
 
-   ```text
-   A    B    C    D
-   1010 1011 1100 1101
-   ```
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Step 2: Shift right by 2 (the last two bits "01" are dropped).
+   - ধাপ ১: hex থেকে bit: A = `1010`, B = `1011`, C = `1100`, D = `1101`।
+   - ধাপ ২: দুই ঘর ডানে সরাই। শেষের `01` পড়ে যায়, সামনে `00` আসে।
 
-   ```text
-   Before : 1010 1011 1100 1101
-   >> 1   : 0101 0101 1110 0110
-   >> 2   : 0010 1010 1111 0011
-   ```
+   ![ABCD এর 16টি bit দুই ঘর ডানে সরে 2AF3 হয়েছে; বাঁয়ে দুটি নতুন 0, ডানে 01 বাদ](images/dld-logical-shift-abcd-0011.svg)
+   *সবুজ 0 দুটি নতুন ঢুকেছে, লাল `01` পড়ে গেছে। মাঝের 14টি bit একই আছে।*
 
-   Step 3: Read back as hex: 0010 = 2, 1010 = A, 1111 = F, 0011 = 3 → **2AF3**.
+   - ধাপ ৩: নতুন সারিকে 4টি করে পড়ি: `0010` = 2, `1010` = A, `1111` = F, `0011` = 3। তাই **2AF3**।
 
-   Check: shifting right by 2 divides by 4. $ABCD_{16} = 43981$, and $43981 \div 4 = 10995$ (integer part) $= 2AF3_{16}$.
+   মিলিয়ে দেখি: এক ঘর ডানে সরানো মানে 2 দিয়ে ভাগ, দুই ঘর মানে 4 দিয়ে ভাগ। ABCD = 43981, আর 43981 ÷ 4 = 10995 (ভাগশেষ বাদ), যা hex-এ 2AF3।
 
-   **Why the other options are wrong**
-   - (b) 6AF3 would need a 1 shifted into bit 14, which a logical shift never does.
-   - (c) AF34 is a *left* shift by 2 (keeping only 16 bits).
-   - (d) EAF3 is what a 16-bit *arithmetic* right shift gives, copying the sign bit 1.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
-   - Logical right shift by n = unsigned division by $2^n$; left shift by n = multiply by $2^n$.
-   - Arithmetic right shift keeps the sign bit (used for signed numbers).
-   - Rotate (circular shift) puts the dropped bits back in at the other end.
-   - In Java, `>>>` is logical and `>>` is arithmetic right shift.
+   - (b) 6AF3 শুরু হয় `0110` দিয়ে। তার মানে ফাঁকা ঘরে একটি 1 ঢুকেছে, যা logical shift-এ হয় না।
+   - (c) AF34 হলো **বাঁয়ে** দুই ঘর সরানোর ফল (শেষ 16 bit ধরলে)।
+   - (d) EAF3 শুরু হয় `1110` দিয়ে। ABCD-কে 16-bit ধরে arithmetic shift করলে, মানে সামনে 1 কপি করলে, এটা আসে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Logical right shift n ঘর = unsigned সংখ্যাকে $2^n$ দিয়ে ভাগ। Left shift n ঘর = $2^n$ দিয়ে গুণ।
+   - Arithmetic right shift চিহ্ন ঠিক রাখে, তাই signed সংখ্যায় ব্যবহার হয়।
+   - Rotate-এ যে bit পড়ে যায়, সেটি অন্য প্রান্ত দিয়ে ফিরে আসে।
+   - Java-তে `>>>` logical, `>>` arithmetic right shift।
 
    </blockquote>
    </details>
@@ -476,35 +611,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 3665.** Write each hex digit as 4 bits, then regroup the bits into 3s from the right: 011 110 110 101 = 3 6 6 5.
+   **সঠিক উত্তর: (b) 3665।** 7B5-কে bit-এ লিখে 3টি করে ভাগ করলে 3, 6, 6, 5 পাওয়া যায়।
 
-   Hexadecimal is base 16 and octal is base 8. Since $16 = 2^4$ and $8 = 2^3$, binary is the bridge: one hex digit = 4 bits, one octal digit = 3 bits.
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: Hex to binary.
+   - `Hexadecimal`-এ 16টি অঙ্ক: 0 থেকে 9, তারপর A = 10, B = 11, ... F = 15। একটি অঙ্ক লিখতে 4টি bit লাগে, কারণ $2^4 = 16$।
+   - `Octal`-এ 8টি অঙ্ক: 0 থেকে 7। একটি অঙ্ক লিখতে 3টি bit লাগে, কারণ $2^3 = 8$।
 
-   | Hex digit | 7 | B | 5 |
+   তাই bit-গুলো একই থাকে, শুধু ভাগ করার ধরন বদলায়: 4টি করে নিলে hex, 3টি করে নিলে octal।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রতিটি hex অঙ্ক 4 bit-এ লিখি।
+
+   | Hex | 7 | B (11) | 5 |
    |---|---|---|---|
-   | 4 bits | 0111 | 1011 | 0101 |
+   | 4 bit | 0111 | 1011 | 0101 |
 
-   Step 2: Join the bits (011110110101) and group in threes from the right.
+   - ধাপ ২: সব পাশাপাশি বসাই: `011110110101`।
+   - ধাপ ৩: **ডান দিক থেকে** 3টি করে ভাগ করি এবং প্রতিটির মান লিখি।
 
-   ```text
-   011 110 110 101
-    3   6   6   5
-   ```
+   | 3 bit | 011 | 110 | 110 | 101 |
+   |---|---|---|---|---|
+   | Octal | 3 | 6 | 6 | 5 |
 
-   So $7B5_{16} = 3665_8$.
+   উত্তর **3665**।
 
-   Check in decimal: $7B5_{16} = 7\times256 + 11\times16 + 5 = 1973$, and $3665_8 = 3\times512 + 6\times64 + 6\times8 + 5 = 1973$. They match.
+   Decimal-এ মেলাই: 7B5 = 7 × 256 + 11 × 16 + 5 = 1973। আর octal 3665 = 3 × 512 + 6 × 64 + 6 × 8 + 5 = 1973। দুটো সমান।
 
-   **Why the other options are wrong**
-   - (a) 735 just reuses the digits; $735_8 = 477$.
-   - (c) 7551 and (d) 7561 are far larger ($7551_8 = 3945$).
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
-   - Hex → octal and octal → hex always go through binary.
-   - Group from the right for the integer part; pad 0s on the left.
-   - B = 11 = 1011, C = 12 = 1100, D = 13 = 1101, E = 14 = 1110, F = 15 = 1111.
+   - (a) octal 735 = 7 × 64 + 3 × 8 + 5 = 477। দেখতে 7B5-এর মতো, মান অনেক ছোট।
+   - (c) octal 7551 = 3945, প্রায় দ্বিগুণ।
+   - (d) octal 7561 = 3953, এটিও প্রায় দ্বিগুণ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Hex থেকে octal বা octal থেকে hex: মাঝখানে binary আনলেই সহজ।
+   - পূর্ণ সংখ্যায় ভাগ শুরু ডান দিক থেকে। বাঁয়ে bit কম পড়লে সামনে 0 বসান।
+   - A = `1010`, B = `1011`, C = `1100`, D = `1101`, E = `1110`, F = `1111`।
+   - Octal ঘরের দাম 1, 8, 64, 512; hex ঘরের দাম 1, 16, 256, 4096।
 
    </blockquote>
    </details>
@@ -521,29 +667,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 291.25.** $(123)_{16} = 256 + 32 + 3 = 291$ and $(0.4)_{16} = 4/16 = 0.25$, so $(123.4)_{16} = 291.25$.
+   **সঠিক উত্তর: (c) 291.25।** Point-এর আগের 123 মানে 291, আর পরের .4 মানে 16 ভাগের 4 ভাগ, অর্থাৎ 0.25।
 
-   In hexadecimal (base 16), place values to the left of the point are $16^0 = 1$, $16^1 = 16$, $16^2 = 256$ ... Place values to the right of the point are $16^{-1} = 1/16$, $16^{-2} = 1/256$ ...
+   **আগে বেসিকটা বুঝি**
 
-   Integer part:
+   `Hexadecimal` হলো 16 ভিত্তিক সংখ্যা। তাই প্রতিটি ঘরের দাম পাশের ঘরের 16 গুণ। Decimal-এ যেমন বাঁয়ে গেলে 1, 10, 100, এখানে তেমন 1, 16, 256।
 
-   $1\times16^2 + 2\times16^1 + 3\times16^0 = 256 + 32 + 3 = 291$
+   Point পার হয়ে ডানে গেলে উল্টো হয়, দাম 16 ভাগ করে কমে: প্রথম ঘর 1/16, দ্বিতীয় ঘর 1/256।
 
-   Fraction part:
+   তাই hex-এর `.4` আর আমাদের decimal 0.4 এক জিনিস নয়। এটাই এই প্রশ্নের ফাঁদ।
 
-   $4\times16^{-1} = 4/16 = 0.25$
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Total = **291.25**. (Some book keys print (d); that is a mistake.)
+   | অঙ্ক | 1 | 2 | 3 | . | 4 |
+   |---|---|---|---|---|---|
+   | ঘরের দাম | 256 | 16 | 1 | . | 1/16 |
+   | গুণফল | 256 | 32 | 3 | . | 4/16 = 0.25 |
 
-   **Why the other options are wrong**
-   - (a) 83.25 treats 123 as octal ($64 + 16 + 3 = 83$), which is the wrong base.
-   - (b) 83.5 has both the wrong base and the wrong fraction.
-   - (d) 291.5 would need $(0.8)_{16}$, because $8/16 = 0.5$.
+   - ধাপ ১: পূর্ণ অংশ = 256 + 32 + 3 = 291।
+   - ধাপ ২: ভগ্নাংশ = 4 ÷ 16 = 0.25।
+   - ধাপ ৩: মোট = **291.25**।
 
-   **Remember for the exam**
-   - Hex fraction digits: 0.4 = 0.25, 0.8 = 0.5, 0.C = 0.75, 0.2 = 0.125.
-   - Binary check: $123.4_{16}$ = 0001 0010 0011 . 0100 = 100100011.01₂ = 256 + 32 + 2 + 1 + 0.25 = 291.25.
-   - Octal place values: 1, 8, 64, 512; fraction: 1/8 = 0.125.
+   কোনো কোনো বইয়ের উত্তরমালায় (d) ছাপা আছে, সেটা ভুল।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 83.25: এখানে 123-কে octal (8 ভিত্তিক) ধরা হয়েছে, 64 + 16 + 3 = 83।
+   - (b) 83.5: 123-ও octal ধরা, ভগ্নাংশও octal ধরা (4/8 = 0.5)।
+   - (d) 291.5: পূর্ণ অংশ ঠিক, কিন্তু ভগ্নাংশে 4/8 ধরা হয়েছে। 0.5 পেতে hex-এ `.8` লাগত।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Hex ভগ্নাংশ: `.2` = 0.125, `.4` = 0.25, `.8` = 0.5, `.C` = 0.75।
+   - Hex ঘরের দাম: 4096, 256, 16, 1, তারপর point, তারপর 1/16, 1/256।
+   - অন্যভাবে মেলানো: hex 123.4 = binary `100100011.01`, আর 256 + 32 + 2 + 1 + 0.25 = 291.25।
 
    </blockquote>
    </details>
@@ -560,33 +717,49 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Bitwise AND with 1111 0000.** AND keeps a bit where the mask is 1 and makes it 0 where the mask is 0, so the mask 1111 0000 keeps the top 4 bits and clears the bottom 4.
+   **সঠিক উত্তর: (a) Bitwise AND with 1111 0000।** AND-এ যেখানে 1 আছে সেখানকার bit থেকে যায়, যেখানে 0 আছে সেখানে 0 হয়ে যায়।
 
-   This trick is called *masking*. A *mask* is a bit pattern you combine with data to pick out, clear, set or flip chosen bits. The upper 4 bits of a byte are called the *high nibble*, and they are the most significant bits.
+   **আগে বেসিকটা বুঝি**
 
-   ```text
-     1101 1010   (data)
-   & 1111 0000   (mask)
-   -----------
-     1101 0000   (high nibble kept, low nibble cleared)
-   ```
+   - 8-bit সংখ্যার **most significant 4 bit** মানে বাঁ দিকের 4টি bit। এদের ঘরের দাম বেশি, তাই এই নাম। একে high nibble-ও বলে (nibble = 4 bit)।
+   - `Bitwise` মানে দুটি সংখ্যার একই ঘরের bit জোড়ায় জোড়ায় নিয়ে কাজ করা।
+   - `AND`-এর নিয়ম: দুটোই 1 হলে ফল 1, নইলে 0।
 
-   **Why the other options are wrong**
-   - (b) NAND with 1111 0000 *inverts* the upper bits and makes the lower bits all 1.
-   - (c) OR with 0000 1111 *sets* the lower 4 bits to 1, and does not clear them.
-   - (d) XOR with 0000 1111 *flips* the lower 4 bits.
+   এখান থেকে দুটি দরকারি কথা বের হয়:
 
-   **Remember for the exam**
+   - যেকোনো bit AND 1 = ওই bit নিজেই (থেকে গেল)
+   - যেকোনো bit AND 0 = 0 (মুছে গেল)
 
-   | Operation with a mask bit of 1 | Effect on the data bit |
+   তাই আমরা একটি ছাঁকনি বানাই: যে bit রাখব সেখানে 1, যেটা মুছব সেখানে 0। এই ছাঁকনির নাম **mask**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   বাঁয়ের 4টি রাখব, ডানের 4টি মুছব। তাই mask = `1111 0000`। একটি উদাহরণ নিই, `1101 1010`:
+
+   ![1101 1010 এর সাথে mask 1111 0000 এর AND; বাঁয়ের 1101 থাকে, ডানের 1010 হয় 0000](images/dld-and-mask-high-nibble-0014.svg)
+   *Mask-এর 1-এর নিচে bit থেকে গেছে (সবুজ), 0-এর নিচে সব 0 (ধূসর)।*
+
+   ফল `1101 0000`। প্রশ্নে ঠিক এটাই চাওয়া হয়েছে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   একই `1101 1010` দিয়ে দেখি:
+
+   - (b) NAND মানে AND করে সব উল্টে দেওয়া। ফল `0010 1111`: ওপরের bit উল্টে গেছে, নিচেরগুলো 1।
+   - (c) OR `0000 1111` দিলে ফল `1101 1111`: নিচের 4টি 0 না হয়ে সব 1 হলো।
+   - (d) XOR `0000 1111` দিলে ফল `1101 0101`: নিচের 4টি উল্টে গেল, মুছল না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | কাজ | কী করবেন |
    |---|---|
-   | AND with 1 | keep |
-   | AND with 0 | clear to 0 |
-   | OR with 1 | set to 1 |
-   | XOR with 1 | invert (toggle) |
+   | Bit রাখা | AND 1 |
+   | Bit মুছে 0 করা | AND 0 |
+   | Bit জোর করে 1 করা | OR 1 |
+   | Bit উল্টানো (toggle) | XOR 1 |
 
-   - Lower 4 bits: AND with 0000 1111 (0x0F).
-   - To move the high nibble down after masking, shift right by 4.
+   - নিচের 4 bit রাখতে চাইলে AND `0000 1111` (hex-এ 0F)। ওপরের 4 bit রাখতে AND `1111 0000` (hex-এ F0)।
+   - রাখা high nibble-কে নিচে নামাতে চাইলে তারপর 4 ঘর right shift করুন।
 
    </blockquote>
    </details>
@@ -603,31 +776,55 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 0111 1111 and 0111 1110.** 127 + 126 = 253, which is larger than +127, the biggest 8-bit 2's complement value, so the result overflows.
+   **সঠিক উত্তর: (b) 0111 1111 and 0111 1110।** এ দুটি 127 আর 126; যোগফল 253, যা 8-bit signed সংখ্যার সীমা +127 ছাড়িয়ে যায়।
 
-   *Overflow* happens when the true result of an addition does not fit in the number of bits available. For 8-bit 2's complement numbers the range is -128 to +127. An MSB (leftmost bit) of 0 means positive; an MSB of 1 means negative.
+   **আগে বেসিকটা বুঝি**
 
-   Easy rule: overflow can happen **only** when both numbers have the same sign, and the result comes out with the opposite sign.
+   - `Signed integer` মানে যে সংখ্যা ধনাত্মক বা ঋণাত্মক দুটোই হতে পারে।
+   - `2's complement` হলো ঋণাত্মক সংখ্যা রাখার নিয়ম। বাঁয়ের প্রথম bit (MSB) 0 হলে সংখ্যা ধনাত্মক বা শূন্য, 1 হলে ঋণাত্মক।
+   - ঋণাত্মক সংখ্যার মান বের করতে সব bit উল্টে 1 যোগ করুন, সামনে বিয়োগ চিহ্ন দিন।
+   - 8 bit-এ জায়গা আছে শুধু **-128 থেকে +127** পর্যন্ত।
+
+   `Overflow` মানে আসল যোগফল এই সীমার বাইরে চলে গেছে, তাই 8 bit-এ সঠিক ফল রাখা যায় না।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রতিটি জোড়াকে সাধারণ সংখ্যা বানিয়ে যোগ করি:
+
+   | অপশন | A | B | A + B | -128 থেকে +127-এর ভেতরে? |
+   |---|---|---|---|---|
+   | (a) | +127 | -2 | +125 | হ্যাঁ |
+   | (b) | +127 | +126 | +253 | **না, overflow** |
+   | (c) | -128 | +112 | -16 | হ্যাঁ |
+   | (d) | -1 | -1 | -2 | হ্যাঁ |
+
+   ![সংখ্যারেখা: -128 থেকে +127 সবুজ, এর বাইরে লাল; (b) +253 লাল অংশে](images/dld-overflow-number-line-0015.svg)
+   *শুধু (b)-এর যোগফল সবুজ অংশের বাইরে।*
+
+   (b)-তে bit দিয়ে যোগ করলে কী হয়, দেখুন:
 
    ```text
      0111 1111   (+127)
    + 0111 1110   (+126)
    -----------
-     1111 1101   (reads as -3, but should be +253)
+     1111 1101   (MSB 1, তাই পড়া হবে -3)
    ```
 
-   Positive + positive gave a negative result, so this is overflow.
+   দুটি ধনাত্মক সংখ্যা যোগ করে ঋণাত্মক ফল এসেছে। এটাই overflow-এর চিহ্ন।
 
-   **Why the other options are wrong**
-   - (a) +127 + (-2) = +125. Different signs can never overflow.
-   - (c) -128 + (+112) = -16. Again different signs, no overflow.
-   - (d) -1 + (-1) = -2: 1111 1111 + 1111 1111 = 1 1111 1110. The carry out is dropped and 1111 1110 = -2 is correct. A carry-out is not the same as overflow.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
-   - Overflow = carry into MSB XOR carry out of MSB.
-   - n-bit 2's complement range: $-2^{n-1}$ to $2^{n-1} - 1$.
-   - Carry-out matters for unsigned numbers; the overflow flag matters for signed numbers.
-   - Adding a positive and a negative number never overflows.
+   - (a) একটি ধনাত্মক, একটি ঋণাত্মক। যোগফল দুটির মাঝখানেই থাকে, তাই overflow হতে পারে না।
+   - (c) এখানেও দুই চিহ্ন আলাদা, তাই overflow নেই।
+   - (d) `1111 1111 + 1111 1111 = 1 1111 1110`। বাইরে একটি carry বের হয়, কিন্তু সেটা ফেলে দিলে `1111 1110` = -2, একদম সঠিক। Carry বের হওয়া আর overflow এক কথা নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Overflow তখনই, যখন দুই সংখ্যার চিহ্ন **একই**, কিন্তু ফলের চিহ্ন **আলাদা**।
+   - বিপরীত চিহ্নের দুটি সংখ্যা যোগ করলে কখনো overflow হয় না।
+   - Hardware-এর পরীক্ষা: MSB-তে ঢোকা carry XOR MSB থেকে বের হওয়া carry = 1 হলে overflow।
+   - n bit-এর সীমা: $-2^{n-1}$ থেকে $2^{n-1} - 1$।
+   - Unsigned যোগে দেখতে হয় carry, signed যোগে দেখতে হয় overflow।
 
    </blockquote>
    </details>
@@ -644,30 +841,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Bitwise AND with 7.** Because $8 = 2^3$, the remainder of x ÷ 8 is just the last 3 bits of x, and AND with 7 (0000 0111) keeps exactly those 3 bits.
+   **সঠিক উত্তর: (a) Bitwise AND with 7।** 8 দিয়ে ভাগ করলে ভাগশেষ থাকে সংখ্যার শেষ 3টি bit-এ, আর 7 (`0000 0111`) দিয়ে AND করলে শুধু ওই 3টি bit-ই থাকে।
 
-   A *bitwise AND* compares two numbers bit by bit. The result bit is 1 only if both bits are 1. So a *mask* with 1s keeps bits and a mask with 0s clears them.
+   **আগে বেসিকটা বুঝি**
 
-   When you divide by a power of 2, the low bits are the remainder and the high bits are the quotient. For 8, the low 3 bits hold the remainder (0 to 7).
+   আগে পরিচিত decimal দিয়ে ভাবুন। 347-কে 100 দিয়ে ভাগ করলে ভাগশেষ 47, মানে শেষ দুটি অঙ্ক। কারণ 100 = $10^2$। হিসাব না করেই বলা যায়।
+
+   Binary-তেও তাই। 8 = $2^3$, তাই 8 দিয়ে ভাগ করলে ভাগশেষ হলো **শেষ 3টি bit**। তার বাঁয়ের ঘরগুলোর দাম 8, 16, 32 ..., সবই 8 দিয়ে নিঃশেষে ভাগ যায়, তাই ভাগশেষে তাদের কোনো ভূমিকা নেই।
+
+   `Bitwise AND` মানে দুই সংখ্যার একই ঘরের bit মিলিয়ে দেখা: দুটোই 1 হলে 1, নইলে 0। তাই 1 দিয়ে AND করলে bit থাকে, 0 দিয়ে করলে মুছে যায়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: শেষ 3টি bit রাখার জন্য চাই `0000 0111`। এর মান 4 + 2 + 1 = 7।
+   - ধাপ ২: x = 29 দিয়ে পরীক্ষা করি।
 
    ```text
-   x = 29  = 0001 1101
-   mask 7  = 0000 0111
+   29      = 0001 1101
+   7       = 0000 0111
    AND     = 0000 0101  = 5
    ```
 
-   And 29 mod 8 = 5. It works.
+   - ধাপ ৩: সাধারণ ভাগ: 29 = 3 × 8 + 5, ভাগশেষ 5। মিলে গেল।
 
-   **Why the other options are wrong**
-   - (b) AND with 248 (1111 1000) keeps the *high* bits: it gives x minus the remainder (29 → 24), not the remainder.
-   - (c) OR with 8 sets bit 3 to 1; it does not remove anything.
-   - (d) OR with 15 sets the lowest 4 bits to 1.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
-   - x mod $2^n$ = x AND ($2^n - 1$): x % 4 = x & 3, x % 16 = x & 15.
-   - x ÷ $2^n$ (integer) = x >> n (right shift by n).
-   - x × $2^n$ = x << n.
-   - x is even when (x AND 1) = 0.
+   একই x = 29 দিয়ে:
+
+   - (b) 248 = `1111 1000`। এটা উল্টো কাজ করে, শেষ 3টি bit মুছে বাকিটা রাখে। ফল 24, মানে ভাগশেষ বাদ দেওয়া অংশ।
+   - (c) OR 8 দিলে 8-এর ঘর জোর করে 1 হয়। ফল 29, কিছুই ছাঁটা হলো না।
+   - (d) OR 15 দিলে শেষ 4টি bit সব 1 হয়। ফল 31।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - x mod $2^n$ = x AND ($2^n - 1$)। যেমন `x % 4` = `x & 3`, `x % 16` = `x & 15`।
+   - এটা চলে শুধু 2, 4, 8, 16-এর মতো 2-এর power-এ, আর x ঋণাত্মক না হলে। তাই প্রশ্নে "non-negative" বলা আছে।
+   - x ÷ $2^n$ (পূর্ণ অংশ) = n ঘর right shift, x × $2^n$ = n ঘর left shift।
+   - `x & 1` = 0 হলে x জোড়, 1 হলে বিজোড়।
 
    </blockquote>
    </details>
@@ -684,40 +894,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) (7B.6)₁₆.** The integer part 123 is 7B in hex, and the fraction 0.4 × 16 = 6.4 gives the first hex digit 6. (The fraction actually repeats: 0.4 = 0.666…₁₆, so the full value is 7B.666…, written to one digit as 7B.6.)
+   **সঠিক উত্তর: (b) (7B.6)₁₆।** 123-কে hex করলে 7B, আর 0.4-কে hex করলে প্রথম অঙ্ক 6।
 
-   **Method:** Convert the two parts separately.
+   **আগে বেসিকটা বুঝি**
 
-   - *Integer part* — divide by 16 again and again and keep the remainders (read from bottom to top).
-   - *Fraction part* — multiply by 16 again and again and keep the integer parts (read from top to bottom).
+   নিচের ছোট 10 মানে দেওয়া সংখ্যাটি decimal, আর 16 মানে উত্তর চাই `hexadecimal`-এ। Hex-এ অঙ্ক 16টি: 0 থেকে 9, তারপর A = 10, B = 11, C = 12, D = 13, E = 14, F = 15।
 
-   **Step 1: integer part 123**
+   Point থাকলে সংখ্যার দুই পাশ আলাদা করে বদলাতে হয়:
 
-   | Division | Quotient | Remainder |
-   |---|---|---|
-   | 123 ÷ 16 | 7 | 11 = B |
-   | 7 ÷ 16 | 0 | 7 |
+   - **পূর্ণ অংশ**: বারবার 16 দিয়ে **ভাগ**, ভাগশেষ নিচ থেকে ওপরে পড়ি।
+   - **ভগ্নাংশ**: বারবার 16 দিয়ে **গুণ**, প্রতিবার point-এর আগে যা আসে সেটাই পরের অঙ্ক।
 
-   Read upward: **7B**. Check: 7 × 16 + 11 = 123 ✔
+   ভগ্নাংশে গুণ কেন? Hex-এ point-এর পরের প্রথম ঘরের দাম 1/16। তাই 0.4-এর ভেতর কয়টি 1/16 আছে, সেটা জানতে 0.4-কে 16 দিয়ে গুণ করি।
 
-   **Step 2: fraction 0.4**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - 0.4 × 16 = 6.4 → digit **6**, carry on with 0.4
-   - 0.4 × 16 = 6.4 → digit 6 again … (repeats)
+   - ধাপ ১: 123 ÷ 16 = 7, ভাগশেষ 11 = B।
+   - ধাপ ২: 7 ÷ 16 = 0, ভাগশেষ 7। নিচ থেকে ওপরে পড়লে **7B**। মিলিয়ে দেখি: 7 × 16 + 11 = 123।
+   - ধাপ ৩: 0.4 × 16 = 6.4। প্রথম অঙ্ক **6**, হাতে আবার 0.4।
+   - ধাপ ৪: আবার 0.4 × 16 = 6.4, আবার 6। এভাবে চলতেই থাকে।
 
-   So 0.4 = 0.666…₁₆, and the answer is **7B.6** (to one hex place).
+   তাই আসল মান 7B.666... । এক ঘর পর্যন্ত লিখলে **7B.6**, অপশনে এটাই আছে।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(a) 7B.4:** 0.4₁₆ = 4/16 = 0.25, not 0.4. This copies the decimal digit, which is a common mistake.
-   - **(c) 7B.8:** 0.8₁₆ = 8/16 = 0.5.
-   - **(d) 7C.6:** 7C₁₆ = 124, not 123.
+   - (a) 7B.4: decimal-এর 4 হুবহু বসিয়ে দেওয়া। Hex `.4` মানে 4/16 = 0.25।
+   - (c) 7B.8: hex `.8` মানে 8/16 = 0.5।
+   - (d) 7C.6: 7C = 7 × 16 + 12 = 124, 123 নয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Hex digits: A = 10, B = 11, C = 12, D = 13, E = 14, F = 15.
-   - 1 hex digit = 4 binary bits, so 7B = `0111 1011`₂.
-   - Some decimal fractions (like 0.4 or 0.1) never end in binary or hex; they repeat.
+   - পূর্ণ অংশে ভাগ, ভগ্নাংশে গুণ। যে base-এ যাবেন, সেই সংখ্যা দিয়ে।
+   - একই ভগ্নাংশ ফিরে এলে বুঝবেন অঙ্কটি অনন্তবার ঘুরবে। 0.1, 0.2, 0.4 binary বা hex-এ কখনো শেষ হয় না।
+   - 1 hex অঙ্ক = 4 bit, তাই 7B = `0111 1011`।
 
    </blockquote>
    </details>
@@ -734,29 +943,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Subtraction & addition.** In modulo-2 arithmetic, both addition and subtraction are the XOR operation, so they always give the same result.
+   **সঠিক উত্তর: (d) Subtraction & addition।** Modulo-2-তে যোগ আর বিয়োগ দুটোই আসলে XOR, তাই ফল সবসময় একই।
 
-   *Modulo-2 arithmetic* means you work only with 0 and 1, and you never carry or borrow. Each bit is handled on its own. Look at the tables:
+   **আগে বেসিকটা বুঝি**
 
-   | a | b | a + b (mod 2) | a − b (mod 2) |
-   |---|---|---|---|
-   | 0 | 0 | 0 | 0 |
-   | 0 | 1 | 1 | 1 |
-   | 1 | 0 | 1 | 1 |
-   | 1 | 1 | 0 | 0 |
+   `Modulo-2` মানে প্রতিটি ফলকে 2 দিয়ে ভাগ করে শুধু ভাগশেষটা রাখা। তাই ফল হয় শুধু 0 বা 1। এখানে **carry** (হাতে রাখা) নেই, **borrow** (ধার নেওয়া)-ও নেই; প্রতিটি bit-এর হিসাব আলাদা।
 
-   Both columns are the same, and they equal XOR (exclusive OR). This is because, in mod 2, every number is its own negative (−1 = 1 mod 2).
+   ঘরের একটি সুইচ ভাবুন। চাপ দিলে আলো জ্বলে, আবার চাপ দিলে নেভে। এখানে "এক ধাপ সামনে" আর "এক ধাপ পেছনে" দুটোতেই একই জায়গায় পৌঁছান, কারণ অবস্থা মাত্র দুটি। Modulo-2-তে যোগ-বিয়োগও ঠিক তেমন।
 
-   **Why the other options are wrong**
-   - (a) Addition & division: 1 + 1 = 0, but 1 ÷ 1 = 1.
-   - (b) Addition & multiplication: 1 + 1 = 0, but 1 × 1 = 1. Multiplication mod 2 is AND, not XOR.
-   - (c) Multiplication & division: division is not even defined for a divisor of 0, so they are not the same operation.
+   `XOR` হলো সেই logic, যেখানে দুটি bit আলাদা হলে ফল 1, একই হলে 0।
 
-   **Remember for the exam**
-   - Mod-2 addition = subtraction = XOR; mod-2 multiplication = AND.
-   - CRC (Cyclic Redundancy Check) uses modulo-2 division: you XOR instead of subtracting.
-   - Parity bits are also made with XOR.
-   - 1 XOR 1 = 0, 1 XOR 0 = 1, A XOR A = 0, A XOR 0 = A.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   সব সম্ভাব্য জোড়া মাত্র চারটি, তাই সবগুলো পরীক্ষা করে ফেলি:
+
+   | a | b | a + b | a - b | a XOR b |
+   |---|---|---|---|---|
+   | 0 | 0 | 0 | 0 | 0 |
+   | 0 | 1 | 1 | 1 | 1 |
+   | 1 | 0 | 1 | 1 | 1 |
+   | 1 | 1 | 0 | 0 | 0 |
+
+   - 1 + 1 = 2, আর 2-কে 2 দিয়ে ভাগ করলে ভাগশেষ 0।
+   - 0 - 1 = -1, আর modulo-2-তে -1 আর 1 একই, কারণ দুটোর তফাত 2।
+
+   যোগ আর বিয়োগের কলাম হুবহু এক। তাই উত্তর **Subtraction & addition**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Addition ও division: 1 + 1 = 0, কিন্তু 1 ÷ 1 = 1। মেলে না।
+   - (b) Addition ও multiplication: 1 + 1 = 0, কিন্তু 1 × 1 = 1। মেলে না। (ছাপায় "multiplicationos" আছে, এটি বানান ভুল।)
+   - (c) Multiplication ও division: 1 × 0 = 0, কিন্তু 0 দিয়ে ভাগ করা যায় না। তাই এ দুটো এক নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Modulo-2 যোগ = বিয়োগ = XOR। Modulo-2 গুণ = AND।
+   - CRC (Cyclic Redundancy Check, data-তে ভুল ধরার পদ্ধতি) এই modulo-2 ভাগ ব্যবহার করে। সেখানে বিয়োগের বদলে XOR করা হয়।
+   - Parity bit-ও XOR দিয়ে বের হয়।
+   - A XOR A = 0, A XOR 0 = A।
 
    </blockquote>
    </details>
@@ -773,32 +997,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 2's complement.** Almost every modern computer stores negative integers in 2's complement form, because it has only one zero and lets the same adder circuit do both addition and subtraction.
+   **সঠিক উত্তর: (b) 2's।** আজকের প্রায় সব computer ঋণাত্মক পূর্ণসংখ্যা 2's complement পদ্ধতিতে রাখে।
 
-   In *2's complement*, a negative number is made by inverting all bits of the positive number (the 1's complement) and adding 1. The leftmost bit then shows the sign: 0 = positive, 1 = negative.
+   **আগে বেসিকটা বুঝি**
 
-   Why it is preferred:
-   - There is a single zero (0000 0000). 1's complement has two zeros, +0 and −0.
-   - Subtraction becomes addition: A − B = A + (2's complement of B). No separate subtractor is needed.
-   - No "end-around carry" step is needed, unlike 1's complement.
+   Computer-এ বিয়োগ চিহ্ন (-) রাখার উপায় নেই, আছে শুধু 0 আর 1। তাই ঋণাত্মক সংখ্যা বোঝাতে একটি নিয়ম লাগে। **Complement** মানে কোনো সংখ্যার "উল্টো" রূপ বানানো, যাতে সেটা দিয়ে ঋণাত্মক মান বোঝানো যায়।
 
-   ![Two 5-bit boxes: +6 stored as 00110 unchanged, and -6 stored as 11010, the 2's complement of the magnitude, with the MSB marked as the sign](images/dld-twos-complement-negative-number.png)
-   *Figure: How +6 and -6 are stored in 2's complement form. Source: GeeksforGeeks.*
+   - **1's complement**: সব bit উল্টে দিন, 0 হবে 1, আর 1 হবে 0।
+   - **2's complement**: 1's complement বানিয়ে তার সাথে 1 যোগ করুন।
 
-   **Why the other options are wrong**
-   - (a) 1's complement is an older method. It has two zeros (0000 0000 and 1111 1111) and needs an end-around carry.
-   - (c) 9's complement is for decimal subtraction, not binary storage.
-   - (d) 10's complement is also a decimal method (the decimal cousin of 2's complement).
+   যেমন 5 bit-এ -6 বানানো: 6 = `00110`, উল্টালে `11001`, 1 যোগ করলে `11010`।
 
-   **Remember for the exam**
+   ![5 bit-এ +6 রাখা 00110 হিসেবে, আর -6 রাখা 11010 হিসেবে; বাঁয়ের bit চিহ্ন দেখায়](images/dld-twos-complement-negative-number.png)
+   *বাঁয়ের bit-টি দেখুন: 0 হলে ধনাত্মক, 1 হলে ঋণাত্মক। ছবি: GeeksforGeeks।*
 
-   | Method | Zeros | 8-bit range |
+   **মনে রাখার সহজ উপায়**
+
+   2's complement জিতল তিন কারণে:
+
+   - **শূন্য একটাই।** 1's complement-এ `0000 0000` আর `1111 1111` দুটোই শূন্য (+0 ও -0), এতে ঝামেলা হয়।
+   - **বিয়োগও যোগ দিয়ে হয়।** A - B করতে A-এর সাথে B-এর 2's complement যোগ করলেই চলে। আলাদা বিয়োগের circuit লাগে না।
+   - **বাড়তি carry ফেলে দিলেই হয়।** 1's complement-এ সেই carry আবার ফলের সাথে যোগ করতে হতো (end-around carry)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 1's complement পুরোনো পদ্ধতি। দুটি শূন্য আর end-around carry-র ঝামেলায় এখন প্রায় ব্যবহার হয় না।
+   - (c) 9's complement decimal সংখ্যার জন্য: প্রতিটি অঙ্ক 9 থেকে বিয়োগ করা হয়।
+   - (d) 10's complement-ও decimal-এর জন্য: 9's complement + 1। (অপশনে "10'" ছাপা হয়েছে, s বাদ পড়েছে।)
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | পদ্ধতি | শূন্য কয়টি | 8-bit সীমা |
    |---|---|---|
-   | Sign-magnitude | two (+0, −0) | −127 to +127 |
-   | 1's complement | two | −127 to +127 |
-   | 2's complement | one | −128 to +127 |
+   | Sign-magnitude | দুটি | -127 থেকে +127 |
+   | 1's complement | দুটি | -127 থেকে +127 |
+   | 2's complement | একটি | -128 থেকে +127 |
 
-   - r's complement = (r−1)'s complement + 1 (e.g. 2's = 1's + 1, 10's = 9's + 1).
+   - সাধারণ নিয়ম: r's complement = (r-1)'s complement + 1।
 
    </blockquote>
    </details>
@@ -815,31 +1050,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) All of the above.** The same 8 bits mean different things depending on how you read them: 179 as unsigned binary, B3 as hexadecimal, and −77 as signed 2's complement.
+   **সঠিক উত্তর: (d) All of the above।** একই 8টি bit তিনভাবে পড়া যায়, আর তিনটি পড়াই ঠিক।
 
-   A bit pattern has no meaning by itself. The meaning comes from the *interpretation* (number system and signed/unsigned) the program uses.
+   **আগে বেসিকটা বুঝি**
 
-   - **Unsigned binary:** 128 + 32 + 16 + 2 + 1 = **179**.
-   - **Hexadecimal:** split into 4-bit groups, 1011 0011 = **B3**.
-   - **Signed 2's complement:** the MSB is 1, so the number is negative. Invert and add 1:
+   Memory-তে `10110011` শুধু আটটি 0 আর 1। এর নিজের কোনো অর্থ নেই। আমরা **কোন নিয়মে পড়ছি**, তার ওপর মান নির্ভর করে। এই পড়াকেই প্রশ্নে `interpretation` বলা হয়েছে।
+
+   - **Unsigned**: সব সংখ্যা শূন্য বা ধনাত্মক, চিহ্ন নেই।
+   - **Hexadecimal**: 4টি করে bit মিলিয়ে একটি অঙ্ক লেখা। 10 থেকে 15-এর জন্য A থেকে F।
+   - **Signed 2's complement**: প্রথম bit 1 হলে সংখ্যাটি ঋণাত্মক।
+
+   ![একই bit 10110011 থেকে তিনটি পড়া: unsigned 179, hexadecimal B3, signed -77](images/dld-one-pattern-three-readings-0020.svg)
+   *ওপরে bit একটাই, নিচে পড়ার নিয়ম তিনটি।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১, unsigned: 1 আছে 128, 32, 16, 2, 1-এর ঘরে। যোগফল **179**। তাই (a) ঠিক।
+   - ধাপ ২, hexadecimal: `1011` = 11 = B, `0011` = 3। অর্থাৎ **B3**। তাই (b) ঠিক।
+   - ধাপ ৩, signed: প্রথম bit 1, তাই ঋণাত্মক। মান বের করতে উল্টে 1 যোগ করি:
 
    ```text
-   1011 0011
-   invert -> 0100 1100
-   add 1  -> 0100 1101 = 64 + 8 + 4 + 1 = 77
-   so the value is -77
+   মূল      : 1011 0011
+   উল্টাই   : 0100 1100
+   1 যোগ   : 0100 1101  = 64 + 8 + 4 + 1 = 77
    ```
 
-   Quick check: 179 − 256 = −77. (For any 8-bit pattern with MSB 1, signed value = unsigned value − 256.)
+   মান **-77**। তাই (c)-ও ঠিক।
 
-   **Why each single option is not the full answer**
-   - (a), (b) and (c) are each correct on their own, so picking only one would ignore the other valid readings.
+   তিনটিই ঠিক, তাই উত্তর "All of the above"।
 
-   **Remember for the exam**
-   - Signed (2's complement) value = unsigned value − $2^n$ when the MSB is 1.
-   - In sign-magnitude, 10110011 would be −51 (sign 1, magnitude 0110011 = 51).
-   - In 1's complement it would be −76.
-   - Hex is just a short way to write binary; it does not change the stored bits.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 179 ঠিক, কিন্তু একা বাছলে বাকি দুটি সঠিক পড়া বাদ পড়ে।
+   - (b) B3 ঠিক, কিন্তু একই কারণে অসম্পূর্ণ।
+   - (c) -77 ঠিক, এটিও একা অসম্পূর্ণ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - 8 bit-এ প্রথম bit 1 হলে: signed মান = unsigned মান - 256। এখানে 179 - 256 = -77।
+   - একই bit sign-magnitude-এ -51 (প্রথম bit চিহ্ন, বাকি `0110011` = 51), আর 1's complement-এ -76।
+   - Hexadecimal শুধু binary-কে ছোট করে লেখার উপায়, ভেতরের bit বদলায় না।
 
    </blockquote>
    </details>
@@ -856,28 +1106,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 5.625.** Integer part 101 = 5; fraction part .101 = 1/2 + 1/8 = 0.625; total 5.625.
+   **সঠিক উত্তর: (d) 5.625।** Point-এর আগে 101 = 5, আর পরে .101 = 0.5 + 0.125 = 0.625।
 
-   In a binary number with a point, place values left of the point are 1, 2, 4, 8 ... and place values right of the point are $2^{-1} = 0.5$, $2^{-2} = 0.25$, $2^{-3} = 0.125$ ...
+   **আগে বেসিকটা বুঝি**
 
-   | Bit | 1 | 0 | 1 | . | 1 | 0 | 1 |
+   Binary সংখ্যাতেও decimal-এর মতো point থাকতে পারে। Point-এর বাঁ দিকে ঘরের দাম 1, 2, 4 ... দ্বিগুণ হয়ে বাড়ে। Point পার হয়ে ডানে গেলে দাম প্রতিবার **অর্ধেক** হয়:
+
+   - প্রথম ঘর: 1/2 = 0.5
+   - দ্বিতীয় ঘর: 1/4 = 0.25
+   - তৃতীয় ঘর: 1/8 = 0.125
+
+   ঘরে 1 থাকলে দামটা যোগ হয়, 0 থাকলে হয় না।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   | ঘরের দাম | 4 | 2 | 1 | . | 0.5 | 0.25 | 0.125 |
    |---|---|---|---|---|---|---|---|
-   | Place value | 4 | 2 | 1 | . | 0.5 | 0.25 | 0.125 |
+   | Bit | 1 | 0 | 1 | . | 1 | 0 | 1 |
 
-   Integer part: 4 + 0 + 1 = 5.
+   - ধাপ ১: পূর্ণ অংশ = 4 + 1 = 5।
+   - ধাপ ২: ভগ্নাংশ = 0.5 + 0.125 = 0.625।
+   - ধাপ ৩: মোট = **5.625**।
 
-   Fraction part: 0.5 + 0 + 0.125 = 0.625.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   Total: **5.625**.
+   - (a) 4.525: পূর্ণ অংশই ভুল। 101 মানে 5, শেষের 1-এর ঘর বাদ দিলে 4 হয়।
+   - (b) 4.535: একই ভুল, পূর্ণ অংশ 4 নয়।
+   - (c) 5.515: পূর্ণ অংশ ঠিক, কিন্তু 0.5, 0.25 আর 0.125 যোগ করে 0.515 বানানো যায় না।
 
-   **Why the other options are wrong**
-   - (a) 4.525 and (b) 4.535 get the integer part wrong (101 = 5, not 4), and the fractions are not sums of powers of 1/2.
-   - (c) 5.515: 0.515 cannot be made from 0.5, 0.25 and 0.125.
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   **Remember for the exam**
-   - Decimal fraction → binary: multiply by 2 again and again and take the integer part each time (0.625 → 1.25 → 0.5 → 1.0 gives .101).
-   - Some fractions, like 0.1 decimal, have no exact binary form; they repeat forever.
-   - Common values: .1 = 0.5, .01 = 0.25, .11 = 0.75, .001 = 0.125.
+   - Point-এর পরে: `.1` = 0.5, `.01` = 0.25, `.11` = 0.75, `.001` = 0.125।
+   - উল্টো দিকে যেতে 2 দিয়ে গুণ করুন, point-এর আগের অঙ্ক নিন: 0.625 × 2 = **1**.25, 0.25 × 2 = **0**.5, 0.5 × 2 = **1**.0। পেলাম `.101`।
+   - Shortcut: point সরিয়ে `101101` = 45 ধরুন, তারপর 3 ঘরের জন্য 8 দিয়ে ভাগ: 45 ÷ 8 = 5.625।
+   - 0.1-এর মতো কিছু decimal ভগ্নাংশ binary-তে কখনো শেষ হয় না।
 
    </blockquote>
    </details>
@@ -894,43 +1156,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 10011011.** $65_{16}$ = 0110 0101. Invert all bits → 1001 1010, then add 1 → 1001 1011.
+   **সঠিক উত্তর: (a) 10011011।** Hex 65 = `0110 0101`; সব bit উল্টে 1 যোগ করলে `1001 1011` হয়।
 
-   The *2's complement* of a binary number is found in two steps: first invert every bit (this is the *1's complement*), then add 1. It gives the negative of the number, so 10011011 stands for $-65_{16} = -101_{10}$.
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: Hex to binary (4 bits per digit).
+   নিচের ছোট 16 দেখে বুঝবেন 65 এখানে `hexadecimal` (16 ভিত্তিক) সংখ্যা, আমাদের সাধারণ পঁয়ষট্টি নয়। এর মান 6 × 16 + 5 = 101। Hex-এর সুবিধা হলো, প্রতিটি অঙ্ক সরাসরি 4টি bit হয়ে যায়।
 
-   ```text
-   6    5
-   0110 0101
-   ```
+   `2's complement` হলো computer-এ একটি সংখ্যার ঋণাত্মক রূপ বানানোর নিয়ম। কাজ দুটি:
 
-   Step 2: 1's complement (flip every bit).
+   - সব bit উল্টে দিন (0 হবে 1, 1 হবে 0)। এতটুকুর নাম **1's complement**।
+   - তার সাথে 1 যোগ করুন।
 
-   ```text
-   1001 1010
-   ```
-
-   Step 3: Add 1.
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```text
-     1001 1010
-   +         1
-   -----------
-     1001 1011
+   ধাপ ১: hex থেকে bit   : 0110 0101
+   ধাপ ২: সব উল্টাই      : 1001 1010
+   ধাপ ৩: 1 যোগ করি     : 1001 1011
    ```
 
-   Check: $1001\,1011_2$ as unsigned = 155, and 256 − 101 = 155. Correct.
+   মিলিয়ে দেখি: একটি 8-bit সংখ্যা আর তার 2's complement যোগ করলে 256 হয়। `10011011` = 155, আর 101 + 155 = 256। ঠিক আছে।
 
-   **Why the other options are wrong**
-   - (b) 10011010 is only the 1's complement (the "+1" was forgotten).
-   - (c) 00011011 has the wrong MSB; it is positive 27.
-   - (d) 10011100 is the 1's complement plus 2.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
-   - 2's complement of N (n bits) = $2^n - N$.
-   - Shortcut: copy bits from the right up to and including the first 1, then flip all the rest.
-   - $65_{16} = 101_{10}$, not 65 decimal — watch the base subscript.
+   - (b) 10011010 হলো শুধু 1's complement। 1 যোগ করা বাকি রয়ে গেছে। এটাই এই প্রশ্নের মূল ফাঁদ।
+   - (c) 00011011-এর প্রথম bit 0, অথচ ধনাত্মক 101-এর ঋণাত্মক রূপের প্রথম bit 1 হতে হবে।
+   - (d) 10011100-এ 1-এর বদলে 2 যোগ হয়ে গেছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - n bit-এ N-এর 2's complement = $2^n - N$।
+   - এক লাইনে করার উপায়: ডান দিক থেকে প্রথম 1 পর্যন্ত যেমন আছে রাখুন, তার বাঁয়ের সব উল্টান। `0110010`**1** থেকে `1001101`**1**।
+   - Base খেয়াল করুন। 65 যদি decimal হতো, bit হতো `0100 0001`, আর উত্তর হতো `1011 1111`।
 
    </blockquote>
    </details>
@@ -947,34 +1204,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 100000.** 10101 = 21 and 1011 = 11; 21 + 11 = 32 = 100000 in binary.
+   **সঠিক উত্তর: (c) 100000।** 10101 মানে 21, 1011 মানে 11; যোগফল 32, যা binary-তে 100000।
 
-   Binary addition goes column by column from the right, with these rules: 0 + 0 = 0, 0 + 1 = 1, 1 + 1 = 0 carry 1, and 1 + 1 + 1 = 1 carry 1.
+   **আগে বেসিকটা বুঝি**
 
-   ```text
-     carry  1 1 1 1
-            1 0 1 0 1
-        +     1 0 1 1
-        -------------
-          1 0 0 0 0 0
-   ```
+   `Binary`-তে অঙ্ক শুধু 0 আর 1। যোগ করা হয় সাধারণ যোগের মতোই, ডান দিক থেকে ঘরে ঘরে। Decimal-এ যোগফল 10 হলে 0 লিখে হাতে 1 রাখি। Binary-তে যোগফল **2** হলেই 0 লিখে হাতে 1 রাখতে হয়। এই হাতে রাখা 1-কে বলে **carry**।
 
-   - Column 1: 1 + 1 = 0, carry 1.
-   - Column 2: 0 + 1 + 1 = 0, carry 1.
-   - Column 3: 1 + 0 + 1 = 0, carry 1.
-   - Column 4: 0 + 1 + 1 = 0, carry 1.
-   - Column 5: 1 + 0 + 1 = 0, carry 1.
-   - The final carry becomes the new leftmost bit: **100000**.
+   - 0 + 1 = 1
+   - 1 + 1 = 2, binary-তে `10`: লিখি 0, হাতে 1
+   - 1 + 1 + 1 = 3, binary-তে `11`: লিখি 1, হাতে 1
 
-   **Why the other options are wrong**
-   - (a) 10000 = 16.
-   - (b) 101010 = 42, which is 21 × 2 (a left shift), not 21 + 11.
-   - (d) 111100 = 60.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
-   - Always check by converting to decimal.
-   - A 1 followed by n zeros in binary is $2^n$ (100000 = 32).
-   - A half adder adds 2 bits (Sum = A XOR B, Carry = A AND B); a full adder adds 3 bits (two bits plus a carry-in).
+   ![10101 ও 1011 এর যোগ, ওপরে লাল রঙে carry, নিচে ফল 100000](images/dld-binary-add-10101-1011-0023.svg)
+   *লাল 1-গুলো carry। প্রতিটি ঘরেই মোট 2 হচ্ছে, তাই প্রতিবার 0 লিখে হাতে 1।*
+
+   ডান দিক থেকে:
+
+   - ধাপ ১: 1 + 1 = 2, লিখি 0, হাতে 1।
+   - ধাপ ২: 0 + 1 + হাতের 1 = 2, লিখি 0, হাতে 1।
+   - ধাপ ৩: 1 + 0 + হাতের 1 = 2, লিখি 0, হাতে 1।
+   - ধাপ ৪: 0 + 1 + হাতের 1 = 2, লিখি 0, হাতে 1।
+   - ধাপ ৫: 1 + হাতের 1 = 2, লিখি 0, হাতে 1।
+   - ধাপ ৬: হাতের 1 সবার বাঁয়ে বসে। ফল **100000**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 10000 = 16। এটা তো 21-এর চেয়েও ছোট, যোগফল হতেই পারে না।
+   - (b) 101010 = 42, মানে 21-এর দ্বিগুণ।
+   - (d) 111100 = 60, অনেক বড়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - উত্তর মেলাতে দুটি সংখ্যাকেই decimal করে যোগ করুন, সেটাই সবচেয়ে নিরাপদ।
+   - 1-এর পরে n টি 0 থাকলে মান $2^n$। তাই `100000` = $2^5$ = 32।
+   - `Half adder` দুটি bit যোগ করে: Sum = A XOR B, Carry = A AND B।
+   - `Full adder` তিনটি bit যোগ করে: দুটি bit আর আগের ঘরের carry।
 
    </blockquote>
    </details>
@@ -991,31 +1256,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) −128.** An 8-bit 2's complement number ranges from −128 to +127, so the most negative value it can store is −128 (1000 0000).
+   **সঠিক উত্তর: (d) -128।** 8-bit 2's complement-এ রাখা যায় -128 থেকে +127, তাই সবচেয়ে ছোট মান -128।
 
-   In *2's complement*, the leftmost bit (MSB) has a negative weight: $-2^7 = -128$. All other bits have their normal positive weights. So the smallest number is MSB = 1 with all other bits 0:
+   **আগে বেসিকটা বুঝি**
 
-   $1000\,0000 = -128 + 0 = -128$
+   - "8-bit word length" (প্রশ্নে "work length" ছাপা, বানান ভুল) মানে computer একেকটি সংখ্যা 8টি bit-এ রাখে।
+   - `2's complement` হলো ঋণাত্মক সংখ্যা রাখার নিয়ম। এখানে বাঁয়ের প্রথম bit-এর দাম ঋণাত্মক ধরা হয়: **-128**। বাকি সাতটির দাম আগের মতো: 64, 32, 16, 8, 4, 2, 1।
+   - "Greatest negative number" বলতে এখানে শূন্য থেকে সবচেয়ে দূরের ঋণাত্মক সংখ্যা বোঝানো হয়েছে, অর্থাৎ সবচেয়ে ছোট মানটি।
 
-   And the largest is MSB = 0 with all other bits 1: $0111\,1111 = +127$.
+   8 bit দিয়ে মোট $2^8 = 256$টি প্যাটার্ন হয়। এর অর্ধেক, 128টি, যায় ঋণাত্মক সংখ্যায়: -1 থেকে -128। বাকি 128টি যায় 0 থেকে +127-এ। শূন্য এক জায়গা নেয় বলেই ধনাত্মক দিকে একটি কম।
 
-   The general range for n bits is $-2^{n-1}$ to $+(2^{n-1} - 1)$. For n = 8: −128 to +127. There is one more negative number than positive, because zero takes one of the "non-negative" patterns.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong**
-   - (a) −256 needs 9 bits.
-   - (b) −127 is the lowest value in sign-magnitude or 1's complement, not in 2's complement.
-   - (c) −255 would need 9 bits as well.
+   - ধাপ ১: মান সবচেয়ে ছোট করতে হলে ঋণাত্মক দামটি নিতে হবে, তাই প্রথম bit 1।
+   - ধাপ ২: ধনাত্মক দামগুলো নিলে মান বেড়ে যায়, তাই বাকি সব bit 0।
+   - ধাপ ৩: `1000 0000` = -128 + 0 = **-128**।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Bits | 2's complement range | Unsigned range |
+   - (a) -256: 8 bit-এ জায়গা হয় না। 9 bit লাগে।
+   - (b) -127: sign-magnitude আর 1's complement পদ্ধতির সীমা এটা। 2's complement-এ আরও একটি বেশি পাওয়া যায়।
+   - (c) -255: এটাও 9 bit ছাড়া রাখা যায় না। 255 হলো 8-bit unsigned (চিহ্নছাড়া) সংখ্যার সর্বোচ্চ মান।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Bit | 2's complement সীমা | Unsigned সীমা |
    |---|---|---|
-   | 4 | −8 to +7 | 0 to 15 |
-   | 8 | −128 to +127 | 0 to 255 |
-   | 16 | −32768 to +32767 | 0 to 65535 |
+   | 4 | -8 থেকে +7 | 0 থেকে 15 |
+   | 8 | -128 থেকে +127 | 0 থেকে 255 |
+   | 16 | -32768 থেকে +32767 | 0 থেকে 65535 |
 
-   - 1000 0000 = −128 has no positive partner; its 2's complement is itself.
-   - 1111 1111 = −1.
+   - সূত্র: $-2^{n-1}$ থেকে $2^{n-1} - 1$।
+   - `1000 0000` = -128, `1111 1111` = -1, `0111 1111` = +127।
+   - 8 bit-এ +128 নেই, তাই -128-এর 2's complement করলে আবার `1000 0000`-ই আসে।
 
    </blockquote>
    </details>
@@ -1032,26 +1305,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: none of the printed options. $(1111111101)_2 = 1021$.** The number has ten bits; every place value from 512 down to 1 is included except the 2's place.
+   **সঠিক উত্তর: ছাপা অপশনগুলোর কোনোটিই ঠিক নয়, আসল মান 1021।** দশটি bit-এর সবগুলোই 1, শুধু 2-এর ঘরে 0।
 
-   The bits and their place values:
+   **আগে বেসিকটা বুঝি**
+
+   `(1111111101)_2`-এর নিচের 2 মানে সংখ্যাটি `binary`-তে লেখা, আর প্রশ্ন চাইছে base 10, মানে আমাদের সাধারণ decimal মান।
+
+   Binary-তে ডান দিক থেকে ঘরের দাম 1, 2, 4, 8 ... প্রতিবার দ্বিগুণ। যে ঘরে 1, সেই দামগুলো যোগ করলেই decimal মান।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: 10টি bit-এর নিচে দাম বসাই।
 
    | Bit | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 1 |
    |---|---|---|---|---|---|---|---|---|---|---|
-   | Place value | 512 | 256 | 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1 |
+   | ঘরের দাম | 512 | 256 | 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1 |
 
-   Sum = 512 + 256 + 128 + 64 + 32 + 16 + 8 + 4 + 1 = **1021**.
+   - ধাপ ২: এত যোগ না করে সহজ পথ নিই। দশটিই 1 হলে মান হতো $2^{10} - 1 = 1023$।
+   - ধাপ ৩: এখানে শুধু 2-এর ঘরে 0, তাই 2 বাদ: 1023 - 2 = **1021**।
 
-   Faster way: ten 1s would be $2^{10} - 1 = 1023$. Our number has a 0 in the 2's place, so subtract 2: 1023 − 2 = 1021.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Why the printed options are wrong**
-   - The largest 10-bit number is 1023, so 1500, 1510, 1511 and 1537 can never be the value of a 10-bit binary number. They need 11 bits (for example, 1511 = 10111100111).
-   - The question was most likely mistyped when it was recorded.
+   10 bit-এ সবচেয়ে বড় মান 1023। চারটি অপশনই এর চেয়ে বড়, তাই একটিও হতে পারে না।
 
-   **Remember for the exam**
-   - n bits of all 1s = $2^n - 1$ (10 bits → 1023).
-   - Quick trick: start from $2^n - 1$ and subtract the place values of the 0 bits.
-   - $2^{10} = 1024$ — this is why 1 KB is 1024 bytes.
+   - (a) 1511 লিখতে 11 bit লাগে: `10111100111`।
+   - (b) 1510-এও 11 bit লাগে, তাছাড়া এটি জোড়; আমাদের সংখ্যার শেষ bit 1, মানে বিজোড়।
+   - (c) 1500 জোড় এবং 11 bit-এর।
+   - (d) 1537-ও 11 bit-এর: `11000000001`।
+
+   সম্ভবত প্রশ্ন বা অপশন লেখার সময় ভুল হয়েছে। পরীক্ষায় এমন হলে নিজের হিসাব মিলিয়ে নিন।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - পরপর n টি 1 = $2^n - 1$।
+   - প্রায় সব bit 1 হলে: $2^n - 1$ থেকে 0-ওয়ালা ঘরগুলোর দাম বিয়োগ করুন।
+   - অপশন যাচাই: n bit-এর সংখ্যা কখনো $2^n - 1$-এর বেশি হয় না।
+   - $2^{10} = 1024$।
 
    </blockquote>
    </details>
@@ -1068,29 +1357,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 00011011.** Invert 11100101 to get 00011010, then add 1 to get 00011011.
+   **সঠিক উত্তর: (a) 00011011।** `11100101`-এর সব bit উল্টে 1 যোগ করলে এটাই পাওয়া যায়।
 
-   The *2's complement* of a number is its 1's complement (all bits flipped) plus 1. It is how a computer finds the negative of a number.
+   **আগে বেসিকটা বুঝি**
+
+   `2's complement` বের করা মানে একটি binary সংখ্যার ঋণাত্মক জোড়া খুঁজে বের করা। Computer +27 থেকে -27, কিংবা -27 থেকে +27 এভাবেই বানায়।
+
+   কাজ দুটি ধাপে:
+
+   - সব bit উল্টানো: 0 হবে 1, 1 হবে 0। এর নাম **1's complement**।
+   - ফলের সাথে 1 যোগ করা।
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```text
-   Number          : 1110 0101
-   1's complement  : 0001 1010
-   Add 1           : 0001 1011
+   মূল সংখ্যা     : 1110 0101
+   সব উল্টাই     : 0001 1010
+   1 যোগ করি    : 0001 1011
    ```
 
-   Check: 11100101 = 229 unsigned, and 256 − 229 = 27 = 0001 1011. Correct.
+   তাই উত্তর **00011011**।
 
-   Shortcut: copy the bits from the right up to and including the first 1, then flip every bit to its left. Here the rightmost bit is already 1, so keep it and flip the rest: 1110010**1** → 0001101**1**.
+   মিলিয়ে দেখি: মূল সংখ্যা আর তার 2's complement যোগ করলে 8 bit-এ সব 0 হওয়ার কথা। `11100101` = 229, `00011011` = 27, আর 229 + 27 = 256 = `1 0000 0000`। 9 নম্বর bit ফেলে দিলে সব 0। ঠিক আছে।
 
-   **Why the other options are wrong**
-   - (b) 00011111 = 31, not 27.
-   - (c) 0011001 has only 7 bits and equals 25.
-   - (d) 00011010 is just the 1's complement; the "+1" step is missing.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
-   - 2's complement of an n-bit number N = $2^n - N$.
-   - Taking the 2's complement twice gives back the original number.
-   - As a signed 8-bit number, 11100101 = −27; its 2's complement 00011011 = +27.
+   - (b) 00011111 = 31, 27 নয়।
+   - (c) 0011001-এ মাত্র 7টি bit, আর মান 25। 8-bit সংখ্যার complement-ও 8 bit-এর হবে।
+   - (d) 00011010 শুধু 1's complement। 1 যোগ করতে ভুলে গেলে এটা আসে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - দ্রুত উপায়: ডান দিক থেকে প্রথম 1 পর্যন্ত রেখে দিন, বাকি সব উল্টান। এখানে শেষ bit-ই 1, তাই সেটি রেখে বাকি সাতটি উল্টালেই উত্তর।
+   - 2's complement দুবার করলে আগের সংখ্যা ফিরে আসে।
+   - n bit-এ N-এর 2's complement = $2^n - N$।
+   - Signed হিসেবে `11100101` = -27, আর উত্তর `00011011` = +27।
 
    </blockquote>
    </details>
@@ -1107,29 +1408,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 7E7.** $2023 = 7\times256 + 14\times16 + 7$, and 14 is E in hex, so $2023_{10} = 7E7_{16}$.
+   **সঠিক উত্তর: (d) 7E7।** 2023-এর ভেতর আছে 7টি 256, 14টি 16 আর 7টি 1; আর 14-কে hex-এ E লেখা হয়।
 
-   To convert decimal to hexadecimal, divide by 16 again and again and write down each remainder. Remainders 10 to 15 are written as A to F. Read the remainders from bottom to top.
+   **আগে বেসিকটা বুঝি**
+
+   `Hexadecimal` হলো 16 ভিত্তিক সংখ্যা। অঙ্ক 16টি, কিন্তু 9-এর পর আলাদা অঙ্ক নেই বলে অক্ষর ব্যবহার হয়: A = 10, B = 11, C = 12, D = 13, E = 14, F = 15।
+
+   ঘরের দাম ডান দিক থেকে 1, 16, 256, 4096, প্রতিবার 16 গুণ। 2023 লিখতে তাই 256, 16 আর 1-এর তিনটি ঘর লাগবে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   বারবার 16 দিয়ে ভাগ করি। প্রতিটি ভাগশেষ একটি করে hex অঙ্ক।
 
    ```text
-   2023 / 16 = 126  remainder 7
-    126 / 16 = 7    remainder 14 (E)
-      7 / 16 = 0    remainder 7
-   Read upward: 7E7
+   2023 / 16 = 126   ভাগশেষ 7
+    126 / 16 = 7     ভাগশেষ 14 = E
+      7 / 16 = 0     ভাগশেষ 7
+   নিচ থেকে ওপরে পড়ি: 7E7
    ```
 
-   Check: $7\times256 + 14\times16 + 7 = 1792 + 224 + 7 = 2023$.
+   প্রথম ভাগশেষ সবচেয়ে ডানের ঘরের, তাই নিচ থেকে পড়া।
 
-   **Why the other options are wrong**
-   - (a) $7E0_{16} = 2016$ (missing the last 7).
-   - (b) $7D0_{16} = 2000$.
-   - (c) $8E0_{16} = 2272$.
+   মিলিয়ে দেখি: 7 × 256 + 14 × 16 + 7 = 1792 + 224 + 7 = 2023।
 
-   **Remember for the exam**
-   - Hex place values: 1, 16, 256, 4096.
-   - A = 10, B = 11, C = 12, D = 13, E = 14, F = 15.
-   - An odd decimal number always ends in an odd hex digit (1, 3, 5, 7, 9, B, D, F) — this alone rules out (a), (b) and (c) here.
-   - $7E7_{16}$ = 0111 1110 0111 in binary.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 7E0 = 1792 + 224 = 2016। শেষের 7 বাদ পড়েছে।
+   - (b) 7D0 = 1792 + 13 × 16 = 2000।
+   - (c) 8E0 = 8 × 256 + 224 = 2272।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - দ্রুত বাছাই: 2023 বিজোড়, তাই শেষ hex অঙ্কও বিজোড় হবে। (a), (b), (c) তিনটিই 0 দিয়ে শেষ, তাই হিসাব ছাড়াই বাদ।
+   - ভাগশেষ 10 থেকে 15 হলে অক্ষরে লিখতে ভুলবেন না।
+   - একই নিয়মে 2 দিয়ে ভাগ করলে binary, 8 দিয়ে ভাগ করলে octal।
+   - 7E7 = binary `0111 1110 0111`।
 
    </blockquote>
    </details>
@@ -1146,29 +1459,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) 7.** n bits can make $2^n$ different patterns. $2^6 = 64$ is too few for 100 symbols, but $2^7 = 128$ is enough, so each symbol needs 7 bits.
+   **সঠিক উত্তর: (d) 7।** 6 bit দিয়ে মাত্র 64টি আলাদা symbol বোঝানো যায়, 7 bit দিয়ে যায় 128টি; তাই 100টির জন্য 7 bit লাগে।
 
-   Every symbol needs its own unique bit pattern (its *code*). With n bits you get $2^n$ patterns. So find the smallest n with $2^n \ge 100$:
+   **আগে বেসিকটা বুঝি**
 
-   | Bits (n) | Patterns ($2^n$) | Enough for 100? |
+   `Symbol` মানে এখানে যেকোনো চিহ্ন: অক্ষর, অঙ্ক, যতিচিহ্ন। Computer চিহ্ন চেনে না, চেনে শুধু **bit** (0 বা 1)। তাই প্রতিটি symbol-কে আলাদা একটি bit-এর প্যাটার্ন দিতে হয়, যেন দুটি symbol গুলিয়ে না যায়।
+
+   কয়টি bit-এ কয়টি আলাদা প্যাটার্ন হয়?
+
+   - 1 bit-এ 2টি: `0`, `1`
+   - 2 bit-এ 4টি: `00`, `01`, `10`, `11`
+   - প্রতিটি নতুন bit যোগ হলে প্যাটার্ন দ্বিগুণ হয়
+
+   তাই n bit-এ প্যাটার্ন হয় $2^n$টি।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   100টি symbol-এর জন্য অন্তত 100টি প্যাটার্ন চাই। দ্বিগুণ করতে থাকি:
+
+   | Bit | প্যাটার্ন | 100টির জন্য যথেষ্ট? |
    |---|---|---|
-   | 4 | 16 | No |
-   | 5 | 32 | No |
-   | 6 | 64 | No |
-   | 7 | 128 | Yes |
+   | 4 | 16 | না |
+   | 5 | 32 | না |
+   | 6 | 64 | না |
+   | 7 | 128 | হ্যাঁ |
 
-   In formula form: $n = \lceil \log_2 100 \rceil = \lceil 6.64 \rceil = 7$.
+   সবচেয়ে কম যে সংখ্যায় কাজ হয়, তা **7**। 28টি প্যাটার্ন অব্যবহৃত থাকবে, তাতে সমস্যা নেই।
 
-   **Why the other options are wrong**
-   - a) 4 bits → only 16 symbols.
-   - b) 5 bits → only 32 symbols.
-   - c) 6 bits → only 64 symbols.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
-   - Bits needed for N symbols = $\lceil \log_2 N \rceil$.
-   - 7-bit ASCII has 128 codes; extended ASCII (8 bits) has 256.
-   - Unicode uses 8, 16 or 32-bit units (UTF-8, UTF-16, UTF-32).
-   - A decoder with n inputs has $2^n$ outputs — the same counting rule.
+   - (a) 4 bit-এ মাত্র 16টি symbol।
+   - (b) 5 bit-এ 32টি।
+   - (c) 6 bit-এ 64টি। আরও 36টি symbol বাকি থেকে যায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - N টি জিনিসের জন্য bit = $\lceil \log_2 N \rceil$, মানে $\log_2 N$ বের করে ওপরের পূর্ণসংখ্যা। এখানে 6.64 থেকে 7।
+   - উদাহরণ: 26টি অক্ষরে 5 bit, 128টি symbol-এ ঠিক 7 bit, 129টিতে 8 bit।
+   - Standard ASCII 7 bit-এর, তাই 128টি code।
+   - একই নিয়মে n input-এর decoder-এ output থাকে সর্বোচ্চ $2^n$টি।
 
    </blockquote>
    </details>
@@ -1185,31 +1514,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) 960 × 1024.** In memory sizes, 1 KB (kilobyte) = $2^{10}$ = 1024 bytes, so 960 KB = 960 × 1024 bytes.
+   **সঠিক উত্তর: (গ) 960x1024।** Memory-র হিসাবে 1 KB মানে 1024 byte, তাই 960 KB = 960 × 1024 byte।
 
-   Computer memory is addressed in powers of 2, so memory units grow by 1024, not 1000:
+   **আগে বেসিকটা বুঝি**
 
-   | Unit | Bytes |
+   - `Bit` হলো একটি 0 বা 1। 8টি bit মিলে এক **byte**।
+   - `Main memory` (RAM) হলো computer-এর কাজ চলাকালীন memory।
+   - `Kilo` মানে সাধারণত 1000। কিন্তু memory-র ঘর গোনা হয় 2-এর ঘাতে (2, 4, 8, 16 ...)। 1000-এর সবচেয়ে কাছের 2-এর ঘাত হলো $2^{10} = 1024$। তাই memory-র বেলায় kilo ধরা হয় 1024।
+
+   | একক | কত byte |
    |---|---|
    | 1 KB | $2^{10}$ = 1024 |
    | 1 MB | $2^{20}$ = 1024 × 1024 |
    | 1 GB | $2^{30}$ |
    | 1 TB | $2^{40}$ |
 
-   So 960 KB = 960 × 1024 = 983,040 bytes.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Note on the symbol: strictly, a lowercase "b" (Kb) means *kilobit*, and 960 Kb would be 960 × 1024 ÷ 8 bytes. That value is not among the options, so the question clearly means kilobyte (KB).
+   - ধাপ ১: 1 KB = 1024 byte।
+   - ধাপ ২: 960 KB = **960 × 1024** byte, মানে 983040 byte।
 
-   **Why the other options are wrong**
-   - (ক) 960 × 8 gives bits in 960 *bytes*, not bytes in 960 KB.
-   - (খ) 960 × 1000 uses the decimal (SI) kilo used for disk marketing and data rates, not the binary kilo used for main memory.
-   - (ঘ) 960 × 1024 × 1024 is 960 MB.
+   একটি খটকা: প্রশ্নে ছাপা "Kb"। ছোট হাতের b দিয়ে আসলে bit বোঝায়, তখন উত্তর হতো 960 × 1024 ÷ 8 byte। সেটা অপশনে নেই, তাই বোঝা যায় প্রশ্নকর্তা KB (kilobyte)-ই বুঝিয়েছেন।
 
-   **Remember for the exam**
-   - 1 byte = 8 bits; 1 nibble = 4 bits.
-   - B (capital) = byte, b (small) = bit.
-   - The strict IEC names for the binary units are KiB, MiB, GiB.
-   - Memory with n address lines has $2^n$ locations (10 lines → 1K, 20 lines → 1M).
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) 960x8: এটা 960 **byte**-এ কয়টি bit, তার হিসাব।
+   - (খ) 960x1000: এখানে সাধারণ kilo = 1000 ধরা হয়েছে, main memory-র প্রচলিত হিসাবে তা চলে না।
+   - (ঘ) 960x1024x1024: এটা 960 MB।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - B (বড় হাতের) = byte, b (ছোট হাতের) = bit। 1 byte = 8 bit।
+   - কড়া নিয়মে 1024 byte-এর নাম KiB (kibibyte), তেমনি MiB, GiB। পরীক্ষায় memory-র KB মানে 1024-ই ধরা হয়।
+   - Hard disk বিক্রেতা আর network speed-এ kilo = 1000 ধরা হয়।
+   - n টি address line থাকলে memory-র ঘর $2^n$টি: 10টিতে 1K, 20টিতে 1M।
 
    </blockquote>
    </details>
@@ -1227,34 +1565,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) A + 1 = 1.** In Boolean algebra, "+" means OR. OR gives 1 if any input is 1, so A OR 1 is always 1, whatever A is.
+   **সঠিক উত্তর: (গ) A+1 = 1।** এখানে `+` মানে OR, আর OR-এর একটি input 1 হলেই ফল 1।
 
-   Boolean algebra works with only two values, 0 and 1. "+" means OR and writing two variables together (AB) means AND. Check A + 1 for both values of A:
+   **আগে বেসিকটা বুঝি**
 
-   | A | A + 1 (OR) |
-   |---|---|
-   | 0 | 1 |
-   | 1 | 1 |
+   এটা সাধারণ যোগ নয়, **Boolean algebra**। এখানে A-এর মান হতে পারে শুধু 0 (মিথ্যা) বা 1 (সত্য)। চিহ্নগুলোর অর্থও আলাদা:
 
-   The result is always 1, so **A + 1 = 1** is correct. This is called the *annihilator* (or *null*) law.
+   - `A + B` মানে **OR**: অন্তত একটি 1 হলে ফল 1।
+   - `AB` মানে **AND**: দুটোই 1 হলে তবেই ফল 1।
 
-   **Why the other options are wrong**
-   - (ক) A + A = 1 is false. By the *idempotent* law, A + A = A (0 + 0 = 0).
-   - (খ) AA = 0 is false. Also by the idempotent law, A · A = A (1 · 1 = 1). The true rule is A · A' = 0.
-   - (ঘ) A + 1 = 0 is false; it contradicts the OR truth table.
+   OR-কে ভাবুন দুই দরজার ঘর: যেকোনো একটি দরজা খোলা থাকলেই ঢোকা যায়। A + 1 মানে একটি দরজা সবসময় খোলা, তাই অন্য দরজা A খোলা না বন্ধ, তাতে কিছু যায় আসে না।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Law | OR form | AND form |
+   A-এর মান মাত্র দুটি, তাই দুটোই বসিয়ে সব অপশন পরীক্ষা করি:
+
+   | A | A + A | AA | A + 1 |
+   |---|---|---|---|
+   | 0 | 0 | 0 | 1 |
+   | 1 | 1 | 1 | 1 |
+
+   শুধু `A + 1` কলামে সবসময় একই মান, **1**। তাই A + 1 = 1 সঠিক।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) A+A = 1: টেবিলে দেখুন, A = 0 হলে ফল 0। আসল নিয়ম A + A = A।
+   - (খ) AA = 0: A = 1 হলে ফল 1। আসল নিয়ম AA = A।
+   - (ঘ) A+1 = 0: OR-এ একটি 1 থাকতে ফল 0 হতে পারে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | নিয়ম | OR রূপ | AND রূপ |
    |---|---|---|
    | Identity | A + 0 = A | A · 1 = A |
-   | Null (annihilator) | A + 1 = 1 | A · 0 = 0 |
+   | Null (Annulment) | A + 1 = 1 | A · 0 = 0 |
    | Idempotent | A + A = A | A · A = A |
    | Complement | A + A' = 1 | A · A' = 0 |
    | Absorption | A + AB = A | A(A + B) = A |
 
-   - De Morgan: (A + B)' = A'B' and (AB)' = A' + B'.
-   - Double negation: (A')' = A.
+   - A' মানে A-এর উল্টো (NOT)। (A')' = A।
+   - De Morgan: (A + B)' = A'B' এবং (AB)' = A' + B'।
+   - সন্দেহ হলে A = 0 আর A = 1 বসিয়ে দেখুন, মুখস্থ লাগবে না।
 
    </blockquote>
    </details>
@@ -1272,11 +1623,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) 4.** BCD (Binary Coded Decimal) writes every decimal digit 0 to 9 with its own 4-bit binary code.
+   **সঠিক উত্তর: (ঘ) 4।** BCD-তে প্রতিটি decimal অঙ্ক আলাদা করে 4টি bit-এ লেখা হয়।
 
-   In BCD we do not convert the whole number to binary. Instead, we take each decimal digit separately and replace it with a 4-bit group. Four bits are needed because 3 bits give only 2³ = 8 patterns, which is not enough for ten digits, while 4 bits give 2⁴ = 16 patterns. For example, 59 in BCD is `0101 1001`.
+   **আগে বেসিকটা বুঝি**
 
-   | Decimal | BCD (8421) | Decimal | BCD (8421) |
+   `BCD` মানে **Binary Coded Decimal**। নামেই বোঝা যায়: decimal সংখ্যা, কিন্তু প্রতিটি অঙ্ক binary code-এ লেখা। পুরো সংখ্যাটিকে একসাথে binary বানানো হয় না, এক একটি অঙ্ক ধরে ধরে লেখা হয়।
+
+   যেমন 59:
+
+   - 5 = `0101`
+   - 9 = `1001`
+   - তাই BCD-তে 59 = `0101 1001`
+
+   অথচ সাধারণ binary-তে 59 = `111011`। দুটো আলাদা জিনিস।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   4টি bit-ই কেন? অঙ্ক আছে 10টি (0 থেকে 9), তাই 10টি আলাদা প্যাটার্ন চাই।
+
+   - ধাপ ১: 3 bit-এ হয় $2^3 = 8$টি প্যাটার্ন। 10টির জন্য কম।
+   - ধাপ ২: 4 bit-এ হয় $2^4 = 16$টি। যথেষ্ট, বরং 6টি বেঁচে যায়।
+
+   তাই BCD code **4 bit**-এর।
+
+   | অঙ্ক | BCD | অঙ্ক | BCD |
    |---|---|---|---|
    | 0 | 0000 | 5 | 0101 |
    | 1 | 0001 | 6 | 0110 |
@@ -1284,18 +1654,18 @@
    | 3 | 0011 | 8 | 1000 |
    | 4 | 0100 | 9 | 1001 |
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - 1 bit or 2 bits give only 2 or 4 patterns, far fewer than the ten digits.
-   - 8 bits is a byte. Packed BCD stores *two* digits in one byte, so one digit still uses 4 bits.
+   - (ক) 1 bit-এ মাত্র 2টি প্যাটার্ন।
+   - (খ) 2 bit-এ মাত্র 4টি।
+   - (গ) 8 bit মানে এক byte। এতে দুটি BCD অঙ্ক ধরে (packed BCD), একটি অঙ্কে তবু 4 bit-ই লাগে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - BCD is also called the **8421 code** because the bit weights are 8, 4, 2, 1.
-   - Only 10 of the 16 patterns are used; `1010` to `1111` are **invalid** in BCD.
-   - Packed BCD: two digits per byte. Unpacked BCD: one digit per byte.
-   - In BCD addition, if a digit sum is more than 9 (1001), add 6 (0110) to correct it.
-   - The older 6-bit *BCD character code* (BCDIC) was a different thing: a 64-character code for letters and digits.
+   - ঘরের দাম 8, 4, 2, 1 বলে BCD-র আরেক নাম **8421 code**।
+   - `1010` থেকে `1111`, এই 6টি প্যাটার্ন BCD-তে **অবৈধ** (invalid)।
+   - BCD যোগে কোনো অঙ্কের ফল 9-এর বেশি হলে বা carry বের হলে 6 (`0110`) যোগ করে ঠিক করা হয়।
+   - পুরোনো computer-এ অক্ষরের জন্য 6-bit-এর একটি BCD character code-ও ছিল। প্রশ্নে শুধু "BCD" থাকলে উত্তর 4।
 
    </blockquote>
    </details>
@@ -1313,31 +1683,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 11.** 1 + 1 + 1 equals 3 in decimal, and 3 is written as `11` in binary.
+   **সঠিক উত্তর: (খ) 11।** তিনটি 1 যোগ করলে হয় তিন, আর তিনকে binary-তে লেখা হয় `11`।
 
-   In binary there are only two digits, 0 and 1. When a column adds up to 2 or more, we write the remainder and carry the rest, just like carrying 10 in decimal.
+   **আগে বেসিকটা বুঝি**
 
-   - Step 1: 1 + 1 = 10 (two in binary: write 0, carry 1).
-   - Step 2: 10 + 1 = 11 (three in binary).
+   `Binary`-তে অঙ্ক আছে মাত্র দুটি, 0 আর 1। "2" নামে কোনো অঙ্কই নেই। তাই দুই লিখতে হলে নতুন ঘর খুলতে হয়, ঠিক যেমন decimal-এ নয়ের পর দশ লিখতে দুই ঘর লাগে।
 
-   Check in decimal: 1 + 1 + 1 = 3, and 3 = 2 + 1 = `11` in binary.
+   | পরিমাণ | Decimal | Binary |
+   |---|---|---|
+   | এক | 1 | 1 |
+   | দুই | 2 | 10 |
+   | তিন | 3 | 11 |
+   | চার | 4 | 100 |
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - `10` is 2, the answer for only 1 + 1.
-   - `101` is 5 and `111` is 7, both too big.
+   - ধাপ ১: 1 + 1 = দুই = `10`। মানে 0 লিখি, হাতে 1 (একে carry বলে)।
+   - ধাপ ২: `10` + 1 = `11`। ডানের 0-তে 1 যোগ হয়ে 1 হলো।
 
-   **Remember for the exam**
+   উত্তর **11**, পড়তে হবে "এক এক", এগারো নয়। মিলিয়ে দেখি: 1 × 2 + 1 × 1 = 3।
 
-   | Binary sum | Result | Sum bit | Carry |
-   |---|---|---|---|
-   | 0 + 0 | 0 | 0 | 0 |
-   | 0 + 1 | 1 | 1 | 0 |
-   | 1 + 1 | 10 | 0 | 1 |
-   | 1 + 1 + 1 | 11 | 1 | 1 |
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - A **half adder** adds two bits; a **full adder** adds three bits (two inputs and a carry-in), which is exactly the 1 + 1 + 1 case.
-   - Full adder: Sum = A ⊕ B ⊕ Cin, Carry = AB + BCin + ACin.
+   - (ক) 10 মানে 2। এটা শুধু 1 + 1-এর ফল।
+   - (গ) 101 মানে 4 + 1 = 5।
+   - (ঘ) 111 মানে 4 + 2 + 1 = 7। তিনটি 1 পাশাপাশি বসিয়ে দিলে এই ভুল হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - 1 + 1 = `10`: লিখি 0, হাতে 1।
+   - 1 + 1 + 1 = `11`: লিখি 1, হাতে 1।
+   - 1 + 1 + 1 + 1 = `100`।
+   - `Half adder` দুটি bit যোগ করে। `Full adder` তিনটি bit যোগ করে, ঠিক এই 1 + 1 + 1-এর মতো।
+   - Full adder: Sum = A ⊕ B ⊕ Cin, Carry = AB + BCin + ACin (⊕ মানে XOR, Cin মানে আগের ঘরের carry)।
 
    </blockquote>
    </details>
@@ -1355,40 +1733,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) byte, KB, GB, TB.** This option lists the units in the right order of size, from smallest to largest: byte, kilobyte, gigabyte, terabyte.
+   **সঠিক উত্তর: (খ) byte, KB, GB, TB।** চারটি এককের আকারের ঠিক ধারাবাহিক ক্রম শুধু এই অপশনেই আছে।
 
-   Note: every option is printed with the ">" sign, which is probably a typing mistake for "<". Read literally, no option is true, because a byte is the *smallest* unit here. But (খ) is the only option that puts the four units in their correct size order, so it is the intended answer.
+   **আগে বেসিকটা বুঝি**
 
-   Each unit is 1024 times the one before it (in the binary system):
+   - `Bit` হলো সবচেয়ে ছোট তথ্য: একটি 0 বা 1।
+   - 8টি bit = 1 **byte**। একটি ইংরেজি অক্ষর রাখতে সাধারণত এক byte লাগে।
+   - এর পরের প্রতিটি একক আগেরটির 1024 গুণ:
 
-   - 1 byte = 8 bits
-   - 1 KB = 1024 bytes
-   - 1 MB = 1024 KB
-   - 1 GB = 1024 MB
-   - 1 TB = 1024 GB
-
-   So in number of bits: byte < KB < GB < TB.
-
-   **Why the other options are wrong**
-
-   - (ক) puts GB before KB, but GB is much larger than KB.
-   - (গ) puts TB before GB, but TB is larger than GB.
-   - (ঘ) lists TB, GB, KB, which runs from large to small after the byte, so the order is mixed.
-
-   **Remember for the exam**
-
-   | Unit | Size |
+   | একক | কত |
    |---|---|
-   | Bit | 0 or 1 |
-   | Nibble | 4 bits |
-   | Byte | 8 bits |
-   | KB | 2¹⁰ bytes |
-   | MB | 2²⁰ bytes |
-   | GB | 2³⁰ bytes |
-   | TB | 2⁴⁰ bytes |
-   | PB | 2⁵⁰ bytes |
+   | 1 KB (kilobyte) | 1024 byte |
+   | 1 MB (megabyte) | 1024 KB |
+   | 1 GB (gigabyte) | 1024 MB |
+   | 1 TB (terabyte) | 1024 GB |
 
-   Order to memorise: bit < nibble < byte < KB < MB < GB < TB < PB < EB < ZB < YB.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: ছোট থেকে বড় সাজাই: byte, KB, (MB), GB, TB।
+   - ধাপ ২: অপশনগুলোতে এই ধারা খুঁজি। শুধু (খ)-তে আছে।
+
+   **ছাপার একটি সমস্যা আছে।** সব অপশনে `>` (বড়) চিহ্ন দেওয়া, অথচ byte সবচেয়ে **ছোট**। আক্ষরিক অর্থে কোনো অপশনই ঠিক নয়। চিহ্নটি সম্ভবত `<` হওয়ার কথা ছিল: byte `<` KB `<` GB `<` TB। এককগুলোর ক্রম ধরে বিচার করলে উত্তর (খ)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) GB-কে KB-এর আগে বসিয়েছে, অথচ GB অনেক বড়।
+   - (গ) TB-কে GB-এর আগে বসিয়েছে, অথচ TB বড়।
+   - (ঘ) byte-এর পর TB, GB, KB, মানে হঠাৎ বড় থেকে ছোট। একটানা কোনো ক্রম নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - পুরো ক্রম: bit, nibble (4 bit), byte, KB, MB, GB, TB, PB, EB, ZB, YB।
+   - ঘাতে: KB = $2^{10}$, MB = $2^{20}$, GB = $2^{30}$, TB = $2^{40}$, PB = $2^{50}$ byte।
+   - মনে রাখার ছড়া: **K**, **M**, **G**, **T**, **P**, **E**, **Z**, **Y**, প্রতি ধাপে 1024 গুণ।
 
    </blockquote>
    </details>
@@ -1405,31 +1782,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 11.** 1 + 1 + 1 equals 3 in decimal, and 3 is written as `11` in binary.
+   **সঠিক উত্তর: (b) 11।** যোগফল তিন, আর binary-তে তিন মানে একটি 2 আর একটি 1, অর্থাৎ `11`।
 
-   In binary there are only two digits, 0 and 1. When a column adds up to 2 or more, we write the remainder and carry the rest, just like carrying 10 in decimal.
+   **আগে বেসিকটা বুঝি**
 
-   - Step 1: 1 + 1 = 10 (two in binary: write 0, carry 1).
-   - Step 2: 10 + 1 = 11 (three in binary).
+   `Binary summation` মানে 0 আর 1 দিয়ে লেখা সংখ্যার যোগ। এখানে ঘরের দাম ডান দিক থেকে 1, 2, 4। প্রতিটি ঘরে বসতে পারে শুধু 0 বা 1।
 
-   Check in decimal: 1 + 1 + 1 = 3, and 3 = 2 + 1 = `11` in binary.
+   Decimal-এ একটি ঘরে 9-এর বেশি জমলে পাশের ঘরে 1 চলে যায়। Binary-তে একটি ঘরে 1-এর বেশি জমলেই, মানে 2 হলেই, পাশের ঘরে 1 চলে যায়। এই 1-এর নাম **carry**।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - (a) `10` is 2, the answer for only 1 + 1.
-   - (c) `101` is 5 and (d) `111` is 7, both too big.
+   - ধাপ ১: 1-এর ঘরে তিনটি 1 জমেছে।
+   - ধাপ ২: এর দুটি মিলে একটি 2 হয়, সেটি 2-এর ঘরে চলে যায় (carry 1)।
+   - ধাপ ৩: 1-এর ঘরে বাকি থাকে একটি 1।
 
-   **Remember for the exam**
+   | ঘরের দাম | 2 | 1 |
+   |---|---|---|
+   | Bit | 1 | 1 |
 
-   | Binary sum | Result | Sum bit | Carry |
+   তাই উত্তর **11**, মানে 2 + 1 = 3।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 10 = 2। দুটি 1 যোগ করলে এটা হয়, তৃতীয়টি বাদ পড়েছে।
+   - (c) 101 = 5।
+   - (d) 111 = 7। এটা তিনটি 1 পাশাপাশি লেখা, যোগ করা নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | যোগ | ফল | Sum bit | Carry |
    |---|---|---|---|
    | 0 + 0 | 0 | 0 | 0 |
    | 0 + 1 | 1 | 1 | 0 |
    | 1 + 1 | 10 | 0 | 1 |
    | 1 + 1 + 1 | 11 | 1 | 1 |
 
-   - A **half adder** adds two bits; a **full adder** adds three bits (two inputs and a carry-in), which is exactly the 1 + 1 + 1 case.
-   - Full adder: Sum = A ⊕ B ⊕ Cin, Carry = AB + BCin + ACin.
+   - দুটি bit যোগ করার circuit `half adder`, তিনটি bit যোগ করার circuit `full adder`।
+   - যতগুলো 1-ই থাকুক, আগে decimal-এ গুনে তারপর binary করলে ভুল হয় না।
 
    </blockquote>
    </details>
@@ -1446,32 +1835,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) 100.** Octal uses only the digits 0 to 7, so after 77₈ both digits roll over and the next number is 100₈.
+   **সঠিক উত্তর: (গ) 100।** Octal-এ সবচেয়ে বড় অঙ্ক 7, তাই 77-এর পর দুই ঘরই 0 হয়ে সামনে নতুন 1 আসে।
 
-   The *octal* number system is base 8. Its digits are 0, 1, 2, 3, 4, 5, 6, 7. When a digit passes 7 it goes back to 0 and carries 1 to the next place, just as decimal 99 is followed by 100.
+   **আগে বেসিকটা বুঝি**
 
-   - 77₈ + 1: the right digit 7 + 1 = 10₈ → write 0, carry 1.
-   - The left digit 7 + 1 = 10₈ → write 0, carry 1.
-   - Result: 100₈.
+   `Octal` হলো 8 ভিত্তিক সংখ্যা পদ্ধতি। অঙ্ক মাত্র আটটি: 0, 1, 2, 3, 4, 5, 6, 7। এখানে 8 আর 9 নামে কোনো অঙ্ক **নেই**। `77_8`-এর নিচের 8 সেটাই বলছে।
 
-   Check in decimal: 77₈ = 7×8 + 7 = 63, and 100₈ = 64 = 63 + 1.
+   গাড়ির মিটার ভাবুন। Decimal মিটারে 99-এর পর 100 আসে, কারণ 9 শেষ অঙ্ক। Octal মিটারে শেষ অঙ্ক 7। তাই গোনা চলে এভাবে:
 
-   **Why the other options are wrong**
+   5, 6, 7, **10**, 11, ... 17, **20**, ... 76, 77, **?**
 
-   - (ক) 88 and (ঘ) 99 contain the digits 8 and 9, which do not exist in octal.
-   - (খ) 80 also contains 8, so it is not a valid octal number.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: ডানের ঘর: 7 + 1 = আট। Octal-এ আট লেখা হয় `10`, তাই 0 বসে, হাতে 1।
+   - ধাপ ২: বাঁয়ের ঘর: 7 + হাতের 1 = আট। আবার 0 বসে, হাতে 1।
+   - ধাপ ৩: হাতের 1 নতুন ঘরে বসে। ফল **100**।
 
-   | System | Base | Digits | Number after the largest 2-digit number |
+   Decimal-এ মেলাই: octal 77 = 7 × 8 + 7 = 63, আর octal 100 = 1 × 64 = 64। ঠিক পরের সংখ্যা।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) 88: octal-এ 8 অঙ্কই নেই।
+   - (খ) 80: এটিতেও 8 আছে। Decimal-এর মতো ভেবে 79-এর পর 80-এর ধাঁচে গেলে এই ভুল হয়।
+   - (ঘ) 99: 9 অঙ্কও octal-এ নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | পদ্ধতি | অঙ্ক | সবচেয়ে বড় 2 ঘরের সংখ্যা | তার পরেরটি |
    |---|---|---|---|
-   | Binary | 2 | 0, 1 | 11 → 100 |
-   | Octal | 8 | 0–7 | 77 → 100 |
-   | Decimal | 10 | 0–9 | 99 → 100 |
-   | Hexadecimal | 16 | 0–9, A–F | FF → 100 |
+   | Binary | 0–1 | 11 | 100 |
+   | Octal | 0–7 | 77 | 100 |
+   | Decimal | 0–9 | 99 | 100 |
+   | Hexadecimal | 0–9, A–F | FF | 100 |
 
-   - 1 octal digit = 3 binary bits; 1 hex digit = 4 binary bits.
-   - After 7₈ comes 10₈ (= 8 decimal).
+   - কোনো অপশনে 8 বা 9 থাকলে সেটি octal হতে পারে না, আগেই বাদ দিন।
+   - 1 octal অঙ্ক = 3 bit। তাই 77 = `111 111`, আর তার পরেরটি `1 000 000`।
 
    </blockquote>
    </details>
@@ -1488,31 +1886,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) −1.** In 8-bit 2's complement, 1111 1111 is −1: its MSB is 1 (negative), and its 2's complement is 0000 0001 = 1.
+   **সঠিক উত্তর: (খ) -1।** 2's complement নিয়মে সবগুলো bit 1 মানেই -1।
 
-   In *2's complement*, the MSB carries a negative weight ($-2^7 = -128$) and the other bits are positive. So:
+   **আগে বেসিকটা বুঝি**
 
-   $1111\,1111 = -128 + 64 + 32 + 16 + 8 + 4 + 2 + 1 = -1$
+   - `Register` হলো processor-এর ভেতরে একটি মান রাখার ছোট জায়গা। এখানে তাতে 8টি bit ধরে।
+   - `2's complement` হলো ঋণাত্মক সংখ্যা রাখার নিয়ম। প্রথম bit (MSB) 1 হলে সংখ্যাটি ঋণাত্মক।
 
-   Another way: invert the bits (0000 0000) and add 1 (0000 0001 = 1). The original was negative, so the value is −1.
+   8-bit register-কে গাড়ির মিটারের মতো ভাবুন। সবচেয়ে বড় প্যাটার্ন `1111 1111`-এ পৌঁছে আর এক ঘর এগোলে মিটার ঘুরে `0000 0000` হয়ে যায়, কারণ 9 নম্বর bit রাখার জায়গা নেই। তাহলে `1111 1111` আছে শূন্যের ঠিক **এক ঘর আগে**। শূন্যের এক আগে কে? -1।
 
-   You can also see why: add 1 to 1111 1111 and you get 1 0000 0000. The 9th bit is dropped in an 8-bit register, leaving 0. A number that gives 0 when 1 is added must be −1.
+   ![8-bit সংখ্যাগুলো একটি বৃত্তে; 0-এর ঠিক আগে 1111 1111 = -1](images/dld-8bit-ring-minus-one-0036.svg)
+   *লাল লেখাটি দেখুন: 0-এর ঠিক আগের ঘর।*
 
-   **Why the other options are wrong**
-   - (ক) 255 is the value only when the byte is read as *unsigned*, not as 2's complement.
-   - (গ) 256 cannot fit in 8 bits at all.
-   - (ঘ) 0 is 0000 0000; 2's complement has only one zero.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: MSB 1, তাই সংখ্যাটি ঋণাত্মক।
+   - ধাপ ২: সব bit উল্টাই: `0000 0000`।
+   - ধাপ ৩: 1 যোগ করি: `0000 0001` = 1।
+   - ধাপ ৪: বিয়োগ চিহ্ন বসাই: **-1**।
 
-   | 8-bit pattern | Unsigned | 2's complement |
+   ঘরের দাম দিয়েও মেলে: প্রথম ঘরের দাম -128, বাকিদের যোগফল 64 + 32 + 16 + 8 + 4 + 2 + 1 = 127। তাই -128 + 127 = -1।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) 255 হয় একই bit-গুলোকে unsigned (চিহ্নছাড়া) হিসেবে পড়লে। প্রশ্নে 2's complement বলা আছে।
+   - (গ) 256 আট bit-এ ধরেই না।
+   - (ঘ) 0 হলো `0000 0000`। 1's complement নিয়মে `1111 1111` = -0 হতো, কিন্তু প্রশ্ন 2's complement নিয়ে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | 8 bit | Unsigned | 2's complement |
    |---|---|---|
    | 0000 0000 | 0 | 0 |
    | 0111 1111 | 127 | +127 |
-   | 1000 0000 | 128 | −128 |
-   | 1111 1111 | 255 | −1 |
+   | 1000 0000 | 128 | -128 |
+   | 1111 1111 | 255 | -1 |
 
-   - In 1's complement, 1111 1111 is −0; in sign-magnitude it is −127.
+   - যত bit-ই হোক, সব 1 মানে 2's complement-এ -1।
+   - Sign-magnitude নিয়মে `1111 1111` = -127।
 
    </blockquote>
    </details>
@@ -1528,38 +1939,52 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) A logical product of N with 0Fh.** "Logical product" means bitwise AND, and AND with 1 leaves a bit unchanged.
+   **সঠিক উত্তর: (c) A logical product of N with 0Fh।** Logical product মানে AND, আর 1 দিয়ে AND করলে কোনো bit বদলায় না।
 
-   The mask 0Fh in binary is `0000 1111`. Its lower 4 bits are all 1 and its upper 4 bits are all 0. A *mask* is a pattern of bits we combine with a number to keep, set, clear or flip chosen bits. In AND, `x AND 1 = x` and `x AND 0 = 0`. So `N AND 0Fh` copies the lower 4 bits of N exactly and clears the upper 4 bits. The lower 4 bits never change.
+   **আগে বেসিকটা বুঝি**
 
-   Example with N = `1011 0110`:
+   প্রশ্নটা কঠিন লাগে শুধু নামগুলোর জন্য। এগুলো পরিচিত logic-এরই পোশাকি নাম:
 
-   | Operation | Result | Lower 4 bits changed? |
+   | প্রশ্নের নাম | আসলে কী | নিয়ম |
    |---|---|---|
-   | N AND 0Fh | 0000 **0110** | No |
-   | N OR 0Fh | 1011 **1111** | Yes (all become 1) |
-   | N XOR 0Fh | 1011 **1001** | Yes (all flipped) |
-   | N NAND 0Fh | 1111 **1001** | Yes (all flipped) |
+   | Logical product | AND | দুটোই 1 হলে 1 |
+   | Logical sum | OR | একটি 1 হলেই 1 |
+   | Exclusive logical sum | XOR | দুটি আলাদা হলে 1 |
+   | Negative logical product | NAND | AND করে উল্টে দেওয়া |
 
-   **Why the other options are wrong**
+   এবার `0Fh`: শেষের h মানে hexadecimal (16 ভিত্তিক)। 0 = `0000`, F = `1111`। তাই 0Fh = `0000 1111`, মানে **নিচের 4টি bit 1, ওপরের 4টি 0**।
 
-   - *Exclusive logical sum* (XOR) with 0Fh: XOR with 1 flips a bit, so all lower 4 bits are inverted.
-   - *Logical sum* (OR) with 0Fh: OR with 1 gives 1, so all lower 4 bits become 1.
-   - *Negative logical product* (NAND) with 0Fh: it is AND followed by NOT, so the lower 4 bits come out inverted.
+   "Lower 4 bits" মানে ডান দিকের 4টি bit।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Operation with mask 0Fh (0000 1111) | Upper 4 bits | Lower 4 bits |
+   নিচের 4 bit-এর প্রতিটি কাজ হবে 1-এর সাথে। তাই একটি bit-কে 1-এর সাথে মেলালে কী হয়, সেটুকু দেখলেই চলে:
+
+   - x AND 1 = x (একই থাকে)
+   - x XOR 1 = উল্টে যায়
+   - x NAND 1 = উল্টে যায়
+
+   N = `1011 0110` দিয়ে দেখি:
+
+   | কাজ | ফল | নিচের 4 bit |
    |---|---|---|
-   | AND (logical product) | cleared to 0 | **kept as they are** |
-   | OR (logical sum) | kept | all forced to 1 |
-   | XOR (exclusive logical sum) | kept | all flipped |
-   | NAND (negative logical product) | all set to 1 | all flipped |
+   | N AND 0Fh | 0000 0110 | 0110, **একই আছে** |
+   | N XOR 0Fh | 1011 1001 | উল্টে গেছে |
+   | N NAND 0Fh | 1111 1001 | উল্টে গেছে |
 
-   - AND with 1 keeps a bit, AND with 0 clears it: use AND to **extract/keep** bits.
-   - OR with 1 sets a bit: use OR to **turn bits on**.
-   - XOR with 1 toggles a bit: use XOR to **flip bits**.
-   - 0Fh keeps the low nibble; F0h keeps the high nibble.
+   তাই উত্তর AND, মানে **logical product**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) XOR 1 দিলে প্রতিটি bit উল্টে যায়, তাই নিচের 4টিই বদলায়।
+   - (b) NAND আগে AND করে, তারপর সব উল্টায়। তাই নিচের 4টি উল্টে যায়, ওপরের 4টি সব 1 হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - AND 1 = রাখা, AND 0 = মুছে ফেলা, OR 1 = জোর করে 1 করা, XOR 1 = উল্টানো।
+   - 0Fh দিয়ে AND করলে নিচের 4 bit থাকে, ওপরের 4টি 0 হয়। F0h দিয়ে করলে উল্টোটা।
+   - এভাবে bit বাছাই করার প্যাটার্নকে বলে **mask**।
+   - একই প্রশ্ন অন্য পরীক্ষায় চারটি অপশনসহ আসে, সেখানে OR (logical sum)-ও থাকে। OR দিলে নিচের 4 bit সব 1 হয়ে যায়।
 
    </blockquote>
    </details>
@@ -1633,38 +2058,50 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) A logical product of N with 0Fh.** "Logical product" means bitwise AND, and AND with 1 leaves a bit unchanged.
+   **সঠিক উত্তর: (b) A logical product of N with 0Fh।** এটি AND; যেখানে 0Fh-এর bit 1, সেখানে AND করলে N-এর bit যেমন ছিল তেমনই থাকে।
 
-   The mask 0Fh in binary is `0000 1111`. Its lower 4 bits are all 1 and its upper 4 bits are all 0. A *mask* is a pattern of bits we combine with a number to keep, set, clear or flip chosen bits. In AND, `x AND 1 = x` and `x AND 0 = 0`. So `N AND 0Fh` copies the lower 4 bits of N exactly and clears the upper 4 bits. The lower 4 bits never change.
+   **আগে বেসিকটা বুঝি**
 
-   Example with N = `1011 0110`:
+   `0Fh` লেখার h মানে সংখ্যাটি hexadecimal (16 ভিত্তিক)। প্রতিটি hex অঙ্ক 4টি bit: 0 = `0000`, F = 15 = `1111`। তাই:
 
-   | Operation | Result | Lower 4 bits changed? |
-   |---|---|---|
-   | N AND 0Fh | 0000 **0110** | No |
-   | N OR 0Fh | 1011 **1111** | Yes (all become 1) |
-   | N XOR 0Fh | 1011 **1001** | Yes (all flipped) |
-   | N NAND 0Fh | 1111 **1001** | Yes (all flipped) |
+   - 0Fh = `0000 1111`
+   - ওপরের (বাঁ দিকের) 4টি bit 0, নিচের (ডান দিকের) 4টি bit 1
 
-   **Why the other options are wrong**
+   অপশনের নামগুলো চেনা logic-এর অন্য নাম:
 
-   - *Exclusive logical sum* (XOR) with 0Fh: XOR with 1 flips a bit, so all lower 4 bits are inverted.
-   - *Logical sum* (OR) with 0Fh: OR with 1 gives 1, so all lower 4 bits become 1.
-   - *Negative logical product* (NAND) with 0Fh: it is AND followed by NOT, so the lower 4 bits come out inverted.
+   - **Logical product** = AND (গুণের মতো: 1 × 1 = 1, নইলে 0)
+   - **Logical sum** = OR (যোগের মতো: একটি 1 থাকলেই 1)
+   - **Exclusive logical sum** = XOR (দুটি আলাদা হলে 1)
+   - **Negative logical product** = NAND (AND-এর উল্টো)
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Operation with mask 0Fh (0000 1111) | Upper 4 bits | Lower 4 bits |
-   |---|---|---|
-   | AND (logical product) | cleared to 0 | **kept as they are** |
-   | OR (logical sum) | kept | all forced to 1 |
-   | XOR (exclusive logical sum) | kept | all flipped |
-   | NAND (negative logical product) | all set to 1 | all flipped |
+   - ধাপ ১: নিচের 4 bit-এ 0Fh-এর সব bit 1। তাই দেখতে হবে, N-এর একটি bit-এর সাথে 1 মেলালে কী হয়।
 
-   - AND with 1 keeps a bit, AND with 0 clears it: use AND to **extract/keep** bits.
-   - OR with 1 sets a bit: use OR to **turn bits on**.
-   - XOR with 1 toggles a bit: use XOR to **flip bits**.
-   - 0Fh keeps the low nibble; F0h keeps the high nibble.
+   | N-এর bit | AND 1 | OR 1 | XOR 1 | NAND 1 |
+   |---|---|---|---|---|
+   | 0 | **0** | 1 | 1 | 1 |
+   | 1 | **1** | 1 | 0 | 0 |
+
+   - ধাপ ২: শুধু AND-এর কলাম N-এর bit-এর হুবহু সমান।
+   - ধাপ ৩: উদাহরণ: N = `1011 0110` হলে N AND 0Fh = `0000 0110`। নিচের `0110` একই আছে।
+
+   ওপরের 4 bit 0 হয়ে গেছে, কিন্তু প্রশ্ন শুধু নিচের 4 bit নিয়ে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   একই N = `1011 0110` দিয়ে:
+
+   - (a) XOR-এর ফল `1011 1001`। নিচের 4টি উল্টে গেছে।
+   - (c) NAND-এর ফল `1111 1001`। নিচের 4টি উল্টে গেছে, ওপরেরগুলো সব 1।
+   - (d) OR-এর ফল `1011 1111`। নিচের 4টি জোর করে 1 হয়ে গেছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Bit **রাখতে** AND 1, **মুছতে** AND 0, **1 বানাতে** OR 1, **উল্টাতে** XOR 1।
+   - 0Fh নিচের nibble (4 bit) রাখে, F0h ওপরের nibble রাখে।
+   - নাম মনে রাখুন: product = AND, sum = OR, exclusive = XOR, negative = NOT লাগানো।
+   - অপশনের ক্রম বিভিন্ন পরীক্ষায় বদলায়, তাই অক্ষর নয়, "logical product" কথাটি মনে রাখুন।
 
    </blockquote>
    </details>
@@ -1681,43 +2118,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 31.0065918.** 1F₁₆ = 31 and 0.01B₁₆ ≈ 0.0065918, so 1F.01B₁₆ ≈ 31.0065918.
+   **সঠিক উত্তর: (c) 31.0065918।** Point-এর আগের 1F মানে 16 + 15 = 31, আর সব অপশনের মধ্যে 31 আছে শুধু এটিতেই।
 
-   To convert a hexadecimal number to decimal, multiply each digit by a power of 16. Digits left of the point use 16⁰, 16¹, ... Digits right of the point use 16⁻¹, 16⁻², 16⁻³, ... In hex, A = 10, B = 11, ..., F = 15.
+   **আগে বেসিকটা বুঝি**
 
-   Integer part, 1F:
+   `Hexadecimal` হলো 16 ভিত্তিক সংখ্যা। অঙ্ক 0 থেকে 9, তারপর A = 10, B = 11, C = 12, D = 13, E = 14, F = 15।
 
-   - 1 × 16¹ = 16
-   - F × 16⁰ = 15 × 1 = 15
-   - Total = 31
+   ঘরের দাম:
 
-   Fraction part, .01B:
+   - Point-এর বাঁ দিকে 1, 16, 256 ..., প্রতিবার 16 গুণ।
+   - Point-এর ডান দিকে 1/16, 1/256, 1/4096 ..., প্রতিবার 16 ভাগের এক ভাগ।
 
-   - 0 × 16⁻¹ = 0
-   - 1 × 16⁻² = 1/256 = 0.00390625
-   - B × 16⁻³ = 11/4096 = 0.002685546875
-   - Total = 0.006591796875 ≈ 0.0065918
+   **এবার প্রশ্নটা সমাধান করি**
 
-   So 1F.01B₁₆ = 31.006591796875 ≈ **31.0065918**.
+   | অঙ্ক | 1 | F (15) | . | 0 | 1 | B (11) |
+   |---|---|---|---|---|---|---|
+   | ঘরের দাম | 16 | 1 | . | 1/16 | 1/256 | 1/4096 |
 
-   **Why the other options are wrong**
+   - ধাপ ১: পূর্ণ অংশ = 1 × 16 + 15 × 1 = **31**।
 
-   - (a) 35, (b) 32 and (d) 30 all have the wrong integer part; 1F is 16 + 15 = 31. The fraction part is the same in every option, so only the integer part decides.
+   এখানেই উত্তর পাওয়া গেল, কারণ চার অপশনের ভগ্নাংশ একই। তবু মিলিয়ে দেখি:
 
-   **Remember for the exam**
+   - ধাপ ২: 1 ÷ 256 = 0.00390625।
+   - ধাপ ৩: 11 ÷ 4096 = 0.00268555 (প্রায়)।
+   - ধাপ ৪: যোগফল = 0.0065918 (প্রায়)।
 
-   | Hex | Decimal | Binary |
-   |---|---|---|
-   | A | 10 | 1010 |
-   | B | 11 | 1011 |
-   | C | 12 | 1100 |
-   | D | 13 | 1101 |
-   | E | 14 | 1110 |
-   | F | 15 | 1111 |
+   মোট **31.0065918**।
 
-   - Powers of 16: 16¹ = 16, 16² = 256, 16³ = 4096.
-   - Negative powers: 16⁻¹ = 0.0625, 16⁻² = 0.00390625.
-   - Shortcut: FF₁₆ = 255, 100₁₆ = 256.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 35: পূর্ণ অংশ ভুল। 35 হলো hex 23।
+   - (b) 32: এটা hex 20, মানে 1F-এর পরের সংখ্যা।
+   - (d) 30: এটা hex 1E। F-কে 15-এর বদলে 14 ধরলে এই ভুল হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - আগে অপশনগুলোর তফাত দেখুন। এখানে শুধু পূর্ণ অংশ হিসাব করলেই চলে, ভগ্নাংশের লম্বা হিসাব লাগে না।
+   - F = 15, তাই `1F` = 31, `FF` = 255, `100` = 256।
+   - 16-এর ঘাত: 16, 256, 4096। উল্টো দিকে 1/16 = 0.0625, 1/256 = 0.00390625।
 
    </blockquote>
    </details>
@@ -1734,38 +2172,50 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) A logical product of N with 0Fh.** "Logical product" means bitwise AND, and AND with 1 leaves a bit unchanged.
+   **সঠিক উত্তর: (d) A logical product of N with 0Fh।** এর মানে N AND `0000 1111`, আর তাতে নিচের 4টি bit যেমন ছিল তেমনই থেকে যায়।
 
-   The mask 0Fh in binary is `0000 1111`. Its lower 4 bits are all 1 and its upper 4 bits are all 0. A *mask* is a pattern of bits we combine with a number to keep, set, clear or flip chosen bits. In AND, `x AND 1 = x` and `x AND 0 = 0`. So `N AND 0Fh` copies the lower 4 bits of N exactly and clears the upper 4 bits. The lower 4 bits never change.
+   **আগে বেসিকটা বুঝি**
 
-   Example with N = `1011 0110`:
+   তিনটি জিনিস বুঝলেই প্রশ্নটা সহজ:
 
-   | Operation | Result | Lower 4 bits changed? |
+   - **8-bit সংখ্যা N**: আটটি 0 বা 1। ডান দিকের চারটিকে বলে lower 4 bits।
+   - **0Fh**: h মানে hexadecimal, যেখানে একটি অঙ্ক = 4 bit। 0Fh = `0000 1111`।
+   - **কাজের নাম**: logical product = AND, logical sum = OR, exclusive logical sum = XOR, negative logical product = NAND (AND-এর ফল উল্টানো)।
+
+   0Fh-কে একটি জানালা ভাবুন। AND করলে যেখানে 1 আছে সেখান দিয়ে N-এর bit দেখা যায়, যেখানে 0 আছে সেখানে পর্দা টানা, সব 0। এমন প্যাটার্নকে বলে **mask**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   N = `0101 1100` ধরে চারটি কাজই করি:
+
+   ```text
+   N               0101 1100
+   0Fh             0000 1111
+   -------------------------
+   AND  (product)  0000 1100   নিচের 4 bit একই
+   OR   (sum)      0101 1111   নিচের 4 bit সব 1
+   XOR  (exclusive)0101 0011   নিচের 4 bit উল্টে গেছে
+   NAND (negative) 1111 0011   নিচের 4 bit উল্টে গেছে
+   ```
+
+   N-এর নিচের `1100` অক্ষত আছে শুধু AND-এ। তাই উত্তর **logical product**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Exclusive logical sum (XOR): 1-এর সাথে XOR করলে 0 হয় 1, আর 1 হয় 0। সব উল্টে যায়।
+   - (b) Logical sum (OR): 1-এর সাথে OR করলে ফল সবসময় 1। আগের মান হারিয়ে যায়।
+   - (c) Negative logical product (NAND): AND করে ঠিকই রেখেছিল, কিন্তু শেষে উল্টে দেয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | 0Fh-এর সাথে | ওপরের 4 bit | নিচের 4 bit |
    |---|---|---|
-   | N AND 0Fh | 0000 **0110** | No |
-   | N OR 0Fh | 1011 **1111** | Yes (all become 1) |
-   | N XOR 0Fh | 1011 **1001** | Yes (all flipped) |
-   | N NAND 0Fh | 1111 **1001** | Yes (all flipped) |
+   | AND | সব 0 | একই থাকে |
+   | OR | একই থাকে | সব 1 |
+   | XOR | একই থাকে | উল্টে যায় |
+   | NAND | সব 1 | উল্টে যায় |
 
-   **Why the other options are wrong**
-
-   - *Exclusive logical sum* (XOR) with 0Fh: XOR with 1 flips a bit, so all lower 4 bits are inverted.
-   - *Logical sum* (OR) with 0Fh: OR with 1 gives 1, so all lower 4 bits become 1.
-   - *Negative logical product* (NAND) with 0Fh: it is AND followed by NOT, so the lower 4 bits come out inverted.
-
-   **Remember for the exam**
-
-   | Operation with mask 0Fh (0000 1111) | Upper 4 bits | Lower 4 bits |
-   |---|---|---|
-   | AND (logical product) | cleared to 0 | **kept as they are** |
-   | OR (logical sum) | kept | all forced to 1 |
-   | XOR (exclusive logical sum) | kept | all flipped |
-   | NAND (negative logical product) | all set to 1 | all flipped |
-
-   - AND with 1 keeps a bit, AND with 0 clears it: use AND to **extract/keep** bits.
-   - OR with 1 sets a bit: use OR to **turn bits on**.
-   - XOR with 1 toggles a bit: use XOR to **flip bits**.
-   - 0Fh keeps the low nibble; F0h keeps the high nibble.
+   - প্রশ্নে "upper 4 bits বদলায় না" থাকলে উত্তর হবে OR বা XOR, টেবিলটি দেখে নিন।
 
    </blockquote>
    </details>
@@ -1782,29 +2232,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 5A.** Split 1011010 into groups of 4 bits from the right: `0101 1010`, which is 5 and A.
+   **সঠিক উত্তর: (c) 5A।** ডান দিক থেকে 4টি করে bit নিলে পাই `0101` = 5 আর `1010` = 10 = A।
 
-   One hexadecimal digit stands for exactly 4 binary bits (a *nibble*). So to convert binary to hex, group the bits in fours starting from the right side, add leading zeros to the last group if needed, and replace each group by its hex digit.
+   **আগে বেসিকটা বুঝি**
 
-   - Step 1: 1011010 has 7 bits. Group from the right: `101` and `1010`.
-   - Step 2: Pad the left group with a zero: `0101` and `1010`.
-   - Step 3: `0101` = 5, `1010` = 10 = A.
-   - Answer: **5A₁₆**.
+   - `Binary`-তে অঙ্ক শুধু 0 আর 1, প্রতিটিকে বলে bit।
+   - `Hexadecimal`-এ অঙ্ক 16টি: 0 থেকে 9, তারপর A = 10, B = 11, C = 12, D = 13, E = 14, F = 15।
 
-   Check: 1011010₂ = 64 + 16 + 8 + 2 = 90, and 5A₁₆ = 5×16 + 10 = 90.
+   4টি bit দিয়ে `0000` থেকে `1111` পর্যন্ত ঠিক 16টি প্যাটার্ন হয়। Hex-এর অঙ্কও 16টি। তাই **প্রতি 4টি bit = একটি hex অঙ্ক**, লম্বা হিসাব লাগে না। 4 bit-এর ঘরের দাম 8, 4, 2, 1।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - (a) 5B = 91 (`0101 1011`).
-   - (b) 5F = 95 (`0101 1111`).
-   - (d) 5C = 92 (`0101 1100`).
+   - ধাপ ১: `1011010`-এ 7টি bit। ডান দিক থেকে 4টি নিই: `1010`। বাকি থাকে `101`।
+   - ধাপ ২: `101`-এ একটি bit কম, তাই সামনে 0 বসাই: `0101`। সামনে 0 বসালে মান বদলায় না।
+   - ধাপ ৩: মান বের করি।
 
-   **Remember for the exam**
+   | 4 bit | 0101 | 1010 |
+   |---|---|---|
+   | হিসাব | 4 + 1 = 5 | 8 + 2 = 10 |
+   | Hex | 5 | A |
 
-   - Binary → hex: groups of **4** bits. Binary → octal: groups of **3** bits.
-   - Always group from the right for the integer part (and from the left after a binary point).
-   - Octal ↔ hex: go through binary.
-   - 1010 = A, 1011 = B, 1100 = C, 1101 = D, 1110 = E, 1111 = F.
+   উত্তর **5A**।
+
+   মিলিয়ে দেখি: `1011010` = 64 + 16 + 8 + 2 = 90, আর 5A = 5 × 16 + 10 = 90।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 5B = `0101 1011` = 91। শেষ bit 1 হলে হতো।
+   - (b) 5F = `0101 1111` = 95।
+   - (d) 5C = `0101 1100` = 92।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ভাগ শুরু করুন **ডান** দিক থেকে। বাম থেকে নিলে `1011 010` হয়ে উত্তর ভুল আসবে।
+   - Binary থেকে hex: 4টি করে। Binary থেকে octal: 3টি করে।
+   - `1010` = A, `1011` = B, `1100` = C, `1101` = D, `1110` = E, `1111` = F।
+   - Point থাকলে ভগ্নাংশের ভাগ শুরু হয় point থেকে ডান দিকে।
 
    </blockquote>
    </details>
@@ -1821,19 +2284,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) 98.** In ASCII the small letter 'a' has code 97, so 'b' has code 98.
+   **সঠিক উত্তর: (B) 98।** ASCII-তে ছোট হাতের a-এর নম্বর 97, তাই তার পরের অক্ষর b-এর নম্বর 98।
 
-   *ASCII* (American Standard Code for Information Interchange) gives every English letter, digit and common symbol a number from 0 to 127. Letters are stored in alphabetical order, so each next letter is one more than the previous one.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   Computer অক্ষর রাখতে পারে না, রাখে শুধু সংখ্যা। তাই প্রতিটি অক্ষর, অঙ্ক আর চিহ্নের জন্য একটি করে নম্বর ঠিক করা আছে। এই তালিকার নাম **ASCII** (American Standard Code for Information Interchange)। নম্বর চলে 0 থেকে 127 পর্যন্ত।
 
-   - A) 66 is the ASCII value of the capital letter 'B'.
-   - C) 3000 is far outside the ASCII range of 0 to 127.
-   - D) 1 is a control character (SOH, start of heading), not a letter.
+   অক্ষরগুলো পরপর সাজানো, তবে বড় হাত আর ছোট হাতের দল আলাদা:
 
-   **Remember for the exam**
+   - A থেকে Z: 65 থেকে 90
+   - a থেকে z: 97 থেকে 122
 
-   | Character | Decimal | Hex |
+   **মনে রাখার সহজ উপায়**
+
+   শুধু দুটি সংখ্যা মনে রাখুন: **A = 65** আর **a = 97**। বাকিটা গুনে নিন।
+
+   - a = 97, তার পরেরটি b = **98**।
+   - আরেক পথ: ছোট হাতের নম্বর = বড় হাতের নম্বর + 32। B = 66, তাই b = 66 + 32 = 98।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) 66 হলো বড় হাতের B। প্রশ্নে ছোট হাতের b আছে, তাই অক্ষরের আকার খেয়াল করুন।
+   - (C) 3000 হতেই পারে না, ASCII-এর সর্বোচ্চ নম্বর 127।
+   - (D) 1 কোনো অক্ষর নয়, এটি একটি control character (SOH, Start of Heading)। বর্ণমালায় অবস্থান ধরলেও b দ্বিতীয়, প্রথম নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | চিহ্ন | Decimal | Hex |
    |---|---|---|
    | space | 32 | 20 |
    | '0' | 48 | 30 |
@@ -1842,9 +2319,9 @@
    | 'a' | 97 | 61 |
    | 'z' | 122 | 7A |
 
-   - Small letter = capital letter + 32 (e.g. 'B' 66 → 'b' 98).
-   - Standard ASCII is a 7-bit code with 128 characters; codes 0–31 and 127 are control characters.
-   - Extended (8-bit) ASCII has 256 characters; Unicode covers all languages.
+   - Standard ASCII 7 bit-এর, মোট 128টি code। 0–31 আর 127 হলো control character (ছাপা যায় না)।
+   - Extended ASCII 8 bit-এর, মোট 256টি।
+   - বাংলাসহ পৃথিবীর নানা ভাষার অক্ষরের জন্য ব্যবহার হয় Unicode।
 
    </blockquote>
    </details>
@@ -1861,38 +2338,51 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) -128.** In 8-bit 2's complement, `10000000` is the most negative number, -128.
+   **সঠিক উত্তর: (C) -128।** 2's complement-এ আট bit-এর প্রথম ঘরের দাম -128, আর এখানে শুধু ওই ঘরেই 1 আছে।
 
-   In 2's complement the leftmost bit (MSB) has a *negative* weight. For 8 bits the weights are -128, 64, 32, 16, 8, 4, 2, 1. In `10000000` only the -128 bit is set, so the value is -128.
+   **আগে বেসিকটা বুঝি**
 
-   The usual method gives the same size:
+   `2's complement` হলো computer-এ ঋণাত্মক সংখ্যা রাখার নিয়ম। সাধারণ binary-তে সব ঘরের দাম ধনাত্মক। এই নিয়মে শুধু প্রথম ঘরটির (MSB, সবচেয়ে বাঁয়ের bit) দাম **ঋণাত্মক** ধরা হয়:
 
-   - Step 1: Sign bit is 1, so the number is negative.
-   - Step 2: Invert: `01111111`.
-   - Step 3: Add 1: `10000000` = 128.
-   - Step 4: So the value is **-128**.
+   | ঘরের দাম | -128 | 64 | 32 | 16 | 8 | 4 | 2 | 1 |
+   |---|---|---|---|---|---|---|---|---|
+   | Bit | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
-   This is a special case: the 2's complement of `10000000` is itself, because +128 cannot fit in 8-bit signed form.
+   তাই প্রথম bit 1 হলেই সংখ্যাটি ঋণাত্মক।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - A) 0 is `00000000`.
-   - B) 128 is the value only if the bits are read as unsigned.
-   - D) 256 needs 9 bits.
+   - ধাপ ১: টেবিলে 1 আছে শুধু -128-এর ঘরে।
+   - ধাপ ২: বাকি সব 0, তাই যোগ করার কিছু নেই।
+   - ধাপ ৩: মান = **-128**।
 
-   **Remember for the exam**
+   পরিচিত "উল্টে 1 যোগ" নিয়মেও একই ফল আসে:
 
-   | 8-bit pattern | Unsigned value | 2's complement value |
+   ```text
+   মূল       : 1000 0000
+   উল্টাই    : 0111 1111
+   1 যোগ    : 1000 0000  = 128
+   ```
+
+   প্রথম bit 1 ছিল, তাই সামনে বিয়োগ: -128। মজার ব্যাপার, উল্টে 1 যোগ করেও আবার একই প্যাটার্ন এলো। কারণ 8 bit-এ +128 রাখার জায়গা নেই, সর্বোচ্চ +127।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) 0 হলো `0000 0000`।
+   - (B) 128 হয় unsigned (চিহ্নছাড়া) হিসেবে পড়লে। প্রশ্নে 2's complement বলা আছে।
+   - (D) 256 লিখতে 9টি bit লাগে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | 8 bit | Unsigned | 2's complement |
    |---|---|---|
-   | 0000 0000 | 0 | 0 |
-   | 0111 1111 | 127 | +127 (largest) |
-   | 1000 0000 | 128 | **-128** (smallest) |
-   | 1111 1111 | 255 | **-1** |
+   | 0111 1111 | 127 | +127 (সবচেয়ে বড়) |
+   | 1000 0000 | 128 | -128 (সবচেয়ে ছোট) |
+   | 1111 1111 | 255 | -1 |
 
-   - Range of n-bit 2's complement: $-2^{n-1}$ to $2^{n-1}-1$. For 8 bits: -128 to +127.
-   - To negate a number: invert all bits, then add 1.
-   - The leftmost bit (MSB) is the sign bit: 0 = positive, 1 = negative.
-   - 2's complement has only **one zero**; 1's complement and sign-magnitude have two (+0 and -0).
+   - n bit-এর সীমা: $-2^{n-1}$ থেকে $2^{n-1} - 1$।
+   - 1-এর পরে সব 0 মানে সবসময় সবচেয়ে ছোট সংখ্যা: 4 bit-এ `1000` = -8, 16 bit-এ -32768।
+   - 2's complement-এ শূন্য একটাই। 1's complement ও sign-magnitude-এ দুটি (+0 ও -0)।
 
    </blockquote>
    </details>
@@ -1909,29 +2399,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: none of the options.** The exact binary form of 1234567 is `100101101011010000111`, and no option matches it.
+   **সঠিক উত্তর: ছাপা অপশনগুলোর কোনোটিই পুরো ঠিক নয়।** 1234567-এর সঠিক binary হলো `100101101011010000111`।
 
-   To convert decimal to binary, divide by 2 again and again and read the remainders from bottom to top. Doing this for 1234567 gives:
+   **আগে বেসিকটা বুঝি**
 
-   1234567₁₀ = `1 0010 1101 0110 1000 0111`₂ = 12D687₁₆
+   `Decimal` সংখ্যাকে `binary` (শুধু 0 আর 1) বানাতে বারবার 2 দিয়ে ভাগ করে ভাগশেষ নিতে হয়। এত বড় সংখ্যায় তাতে 21 বার ভাগ করতে হবে। তাই একটু চালাকি করি: আগে `hexadecimal` (16 ভিত্তিক) বানাই, তারপর প্রতিটি hex অঙ্ককে 4টি bit-এ লিখি। Hex-এ 10 থেকে 15 লেখা হয় A থেকে F।
 
-   Check with hex: 1×16⁵ + 2×16⁴ + 13×16³ + 6×16² + 8×16 + 7 = 1048576 + 131072 + 53248 + 1536 + 128 + 7 = 1234567.
+   আরেকটি দরকারি কথা: binary-র শেষ ঘরের দাম 1, বাকি সব ঘরের দাম জোড়। তাই **বিজোড় সংখ্যার শেষ bit সবসময় 1**।
 
-   A quick test also helps: 1234567 is **odd**, so its binary form must end in **1**.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why each option fails**
+   ```text
+   1234567 / 16 = 77160   ভাগশেষ 7
+     77160 / 16 = 4822    ভাগশেষ 8
+      4822 / 16 = 301     ভাগশেষ 6
+       301 / 16 = 18      ভাগশেষ 13 = D
+        18 / 16 = 1       ভাগশেষ 2
+         1 / 16 = 0       ভাগশেষ 1
+   নিচ থেকে ওপরে: 12D687
+   ```
 
-   - (a) `100101101011010000000` = 1234560. It ends in 0, so it is even. It is the correct string with the last three bits `111` replaced by `000`, so it is 7 too small. It is the closest option, and most answer keys mark (a), but it is not exactly correct.
-   - (b) `1101011011111010001010` = 3522186, far too large.
-   - (c) `1001011010110100000111` = 2469127, about twice the number (it has one extra bit).
-   - (d) `111111111011010000110` = 2094726, too large.
+   এবার প্রতিটি অঙ্ক 4 bit-এ:
 
-   **Remember for the exam**
+   | Hex | 1 | 2 | D | 6 | 8 | 7 |
+   |---|---|---|---|---|---|---|
+   | Bit | 0001 | 0010 | 1101 | 0110 | 1000 | 0111 |
 
-   - An odd decimal number always ends in 1 in binary; an even one ends in 0. This alone rules out (a), (b) and (d) here.
-   - Multiplying by 2 adds a 0 at the right end (a left shift).
-   - Binary ↔ hex is easier than binary ↔ decimal: group bits in fours.
-   - 2²⁰ = 1,048,576, so any number between about 1 million and 2 million has **21** bits.
+   সামনের বাড়তি 0 বাদ দিলে `100101101011010000111`, মোট 21 bit।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) `100101101011010000000` = 1234560। প্রথম 18টি bit মেলে, কিন্তু শেষে `111`-এর জায়গায় `000`, তাই 7 কম। এটিই সবচেয়ে কাছের, আর অনেক উত্তরমালায় (a) দেওয়া থাকে; তবে হুবহু ঠিক নয়।
+   - (b) = 3522186, প্রায় তিন গুণ।
+   - (c) = 2469127, প্রায় দ্বিগুণ। একটি bit বেশি (22টি)।
+   - (d) = 2094726, অনেক বড়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - 1234567 বিজোড়, তাই 0 দিয়ে শেষ হওয়া (a), (b), (d) এক নজরেই সন্দেহজনক। (c)-তে 22টি bit, তাই সেটিও বাদ।
+   - Bit কয়টি লাগবে: $2^{20} = 1048576$ আর $2^{21} = 2097152$। 1234567 এর মাঝে, তাই ঠিক 21টি bit।
+   - বড় সংখ্যায় decimal থেকে hex, তারপর binary, এই পথ সবচেয়ে দ্রুত।
+   - পরীক্ষায় এমন ত্রুটিপূর্ণ প্রশ্ন এলে সবচেয়ে কাছের অপশনটি (a)।
 
    </blockquote>
    </details>
@@ -1948,26 +2456,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 256.** The number ends in exactly seven 0s, so it is divisible by 2⁷ = 128 but not by 2⁸ = 256.
+   **সঠিক উত্তর: (d) (256)$_{10}$।** সংখ্যাটির শেষে ঠিক সাতটি 0 আছে, তাই এটি 128 দিয়ে ভাগ যায়, কিন্তু 256 দিয়ে যায় না।
 
-   In binary, each 0 at the right end means one factor of 2, just as each 0 at the end of a decimal number means one factor of 10. `1001011011110000000` ends in seven zeros, so
+   **আগে বেসিকটা বুঝি**
 
-   N = `100101101111` × 2⁷ = 2415 × 128 = 309120.
+   `Divisor` মানে যে সংখ্যা দিয়ে ভাগ করলে ভাগশেষ 0 হয়। প্রশ্ন জানতে চাইছে, কোনটি দিয়ে নিঃশেষে ভাগ যায় **না**।
 
-   The part left after removing the zeros, `100101101111` = 2415, is odd. So N has exactly seven factors of 2. It is divisible by 2¹, 2², ... up to 2⁷, but not by 2⁸.
+   এত বড় সংখ্যা ভাগ করার দরকার নেই। Decimal-এ ভাবুন: 5000-এর শেষে তিনটি 0, তাই দেখেই বলা যায় এটি 10, 100 আর 1000 দিয়ে ভাগ যায়। Binary-তেও তাই, শুধু 10-এর জায়গায় 2:
 
-   **Why the other options are wrong**
+   - শেষে একটি 0 মানে 2 দিয়ে ভাগ যায়
+   - শেষে দুটি 0 মানে 4 দিয়ে ভাগ যায়
+   - শেষে k টি 0 মানে $2^k$ দিয়ে ভাগ যায়
 
-   - (a) 2 = 2¹ divides N (needs at least one trailing 0).
-   - (b) 64 = 2⁶ divides N (needs six trailing 0s).
-   - (c) 128 = 2⁷ divides N (needs seven trailing 0s, which N has).
+   (প্রশ্নে সংখ্যার আগে যে `-` আছে, তা মাইনাস নয় বলেই মনে হয়, লেখার ড্যাশ। ঋণাত্মক ধরলেও উত্তর একই।)
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - A binary number is divisible by 2ᵏ if and only if it ends in at least k zeros.
-   - Dividing by 2ᵏ = shifting right by k places; multiplying by 2ᵏ = shifting left by k places.
-   - A binary number ending in 1 is odd.
-   - Powers of 2: 2⁶ = 64, 2⁷ = 128, 2⁸ = 256, 2¹⁰ = 1024.
+   ![1001011011110000000 এর শেষ সাতটি 0 সবুজ, বাকি অংশ 100101101111 = 2415](images/dld-trailing-zeros-divisor-0046.svg)
+   *সবুজ 0-গুলো গুনুন: সাতটি। তার আগের bit 1।*
+
+   - ধাপ ১: শেষের 0 গুনি: 7টি।
+   - ধাপ ২: তাই $2^7 = 128$ পর্যন্ত ভাগ যায়।
+   - ধাপ ৩: অপশনগুলোকে 2-এর ঘাতে লিখি: 2 = $2^1$, 64 = $2^6$, 128 = $2^7$, 256 = $2^8$।
+   - ধাপ ৪: $2^8$-এর জন্য আটটি 0 লাগত, আছে সাতটি। তাই **256** দিয়ে ভাগ যায় না।
+
+   মিলিয়ে দেখি: সংখ্যাটি = 2415 × 128 = 309120। আর 309120 ÷ 256 = 1207.5, পূর্ণসংখ্যা নয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   এগুলো দিয়ে ভাগ যায়, তাই এগুলো উত্তর নয়:
+
+   - (a) 2: একটি 0 হলেই চলে।
+   - (b) 64: ছয়টি 0 লাগে, আছে সাতটি।
+   - (c) 128: সাতটি 0 লাগে, ঠিক সাতটিই আছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Binary সংখ্যা $2^k$ দিয়ে ভাগ যায় তখনই, যখন শেষে অন্তত k টি 0 থাকে।
+   - $2^k$ দিয়ে ভাগ = k ঘর right shift, গুণ = k ঘর left shift।
+   - শেষ bit 1 হলে সংখ্যাটি বিজোড়, 2-এর কোনো ঘাত দিয়েই (1 ছাড়া) ভাগ যায় না।
+   - $2^6$ = 64, $2^7$ = 128, $2^8$ = 256, $2^{10}$ = 1024।
 
    </blockquote>
    </details>
@@ -1984,27 +2512,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C. Binary System.** Computers work inside with the binary (base-2) number system, which has only two digits, 0 and 1.
+   **সঠিক উত্তর: (C) Binary System।** Computer-এর ভেতরে সব কাজ হয় শুধু 0 আর 1 দিয়ে, আর এই দুই অঙ্কের পদ্ধতির নামই binary।
 
-   A computer is built from electronic switches (transistors). Each switch has two stable states, such as ON/OFF or high voltage/low voltage. These two states map neatly to 1 and 0. That is why all data inside a computer, numbers, text, images, sound, is finally stored as bits (binary digits).
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   **Number system** মানে সংখ্যা লেখার একটা নিয়ম। কোন নিয়মে কয়টি আলাদা অঙ্ক আছে, সেই সংখ্যাটিকে বলে **base**। আমরা রোজ যে সংখ্যা লিখি তাতে 0 থেকে 9 পর্যন্ত 10টি অঙ্ক, তাই তার base 10, নাম decimal। Binary-তে অঙ্ক মাত্র দুটি, 0 আর 1, তাই base 2।
 
-   - A. Octal (base 8) is only a short way for humans to write binary (3 bits per digit).
-   - B. Decimal (base 10) is what humans use; the computer converts it to binary.
-   - D. "Real system" is not a number system used by computers.
+   **মনে রাখার সহজ উপায়**
 
-   **Remember for the exam**
+   Computer তৈরি হয় কোটি কোটি ছোট electronic সুইচ দিয়ে, যাদের নাম **transistor**। ঘরের বাতির সুইচের মতো এগুলোরও দুটি অবস্থা:
 
-   | System | Base | Digits |
+   - চালু (voltage বেশি) = 1
+   - বন্ধ (voltage কম) = 0
+
+   দুই অবস্থার সুইচের সঙ্গে দুই অঙ্কের binary একদম মিলে যায়। Decimal ব্যবহার করতে গেলে একটি সুইচে 10টি আলাদা অবস্থা লাগত, যা বানানো কঠিন এবং ভুলও বেশি হতো। তাই সংখ্যা, লেখা, ছবি, গান সবই শেষে 0 আর 1 হয়ে জমা থাকে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A. Octal-এর base 8। এটি মানুষের জন্য লম্বা binary-কে ছোট করে লেখার উপায়; computer নিজে octal-এ চলে না।
+   - B. Decimal মানুষ ব্যবহার করে। Computer একে আগে binary-তে বদলে নেয়।
+   - D. "Real System" নামে কোনো number system নেই। Real number হলো গণিতের একটি ধরন (যেমন 2.5)।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | System | Base | অঙ্ক |
    |---|---|---|
    | Binary | 2 | 0, 1 |
-   | Octal | 8 | 0–7 |
-   | Decimal | 10 | 0–9 |
-   | Hexadecimal | 16 | 0–9, A–F |
+   | Octal | 8 | 0 থেকে 7 |
+   | Decimal | 10 | 0 থেকে 9 |
+   | Hexadecimal | 16 | 0 থেকে 9, তারপর A থেকে F |
 
-   - Bit = binary digit. 8 bits = 1 byte.
-   - Hexadecimal is often used to show memory addresses and colours because 1 hex digit = 4 bits.
+   - **Bit** = binary digit, মানে একটি 0 বা 1। 8 bit = 1 byte।
+   - 1টি octal অঙ্ক = 3 bit, 1টি hexadecimal অঙ্ক = 4 bit।
 
    </blockquote>
    </details>
@@ -2021,22 +2560,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B. 0 and 1.** Binary is base 2, so it has exactly two symbols, 0 and 1.
+   **সঠিক উত্তর: (B) 0 and 1।** Binary-তে অঙ্ক মাত্র দুটি, আর গোনা শুরু হয় 0 থেকে, তাই অঙ্ক দুটি 0 ও 1।
 
-   The *base* (or *radix*) of a number system tells how many different digits it uses. A base-b system uses the digits 0 to b−1. For base 2, that is 0 and 1. Each binary digit is called a **bit**.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   "Bi" মানে দুই। যেমন bicycle-এর দুই চাকা, তেমনি **binary**-র দুই অঙ্ক। একটি number system-এ মোট কয়টি অঙ্ক আছে, তাকে বলে **base** বা **radix**। Binary-র base 2।
 
-   - A. 1 and 2: the digit 2 does not exist in binary.
-   - C. 8 and 9: these are decimal digits, not binary.
-   - D. 5 and 6: also not binary digits.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: Base 2, তাই ঠিক দুটি আলাদা চিহ্ন লাগবে।
+   - ধাপ ২: সব number system-এর প্রথম অঙ্ক 0। যেমন decimal-এর base 10, কিন্তু তার অঙ্ক 1 থেকে 10 নয়, 0 থেকে 9।
+   - ধাপ ৩: 0 থেকে শুরু করে দুটি অঙ্ক নিলে হয় **0 ও 1**।
 
-   - Base-b system → digits 0 to b−1 (octal: 0–7, decimal: 0–9).
-   - Hexadecimal has 16 symbols: 0–9 and A–F.
-   - In binary, place values are powers of 2: 1, 2, 4, 8, 16, 32, 64, 128.
-   - n bits can show 2ⁿ different patterns.
+   তাহলে দুই লিখব কীভাবে? অঙ্ক ফুরিয়ে গেলে পাশে নতুন ঘর খুলতে হয়, ঠিক যেমন 9-এর পর 10 লিখি। তাই binary-তে 2 লেখা হয় `10`।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A. 1 and 2: base 2 শুনে অনেকে 1 ও 2 ধরেন। কিন্তু 0 বাদ গেছে, আর binary-তে 2 বলে কোনো অঙ্ক নেই।
+   - C. 8 and 9 আছে decimal ও hexadecimal-এ।
+   - D. 5 and 6 আছে octal, decimal ও hexadecimal-এ, binary-তে নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Base b হলে অঙ্ক হয় 0 থেকে b − 1 পর্যন্ত। Octal: 0 থেকে 7, decimal: 0 থেকে 9।
+   - Hexadecimal-এর 16টি চিহ্ন: 0 থেকে 9 এবং A থেকে F।
+   - একটি binary অঙ্কের নাম **bit**।
+   - n টি bit দিয়ে 2ⁿ রকম আলাদা সাজানো যায়। যেমন 3 bit-এ 2 × 2 × 2 = 8 রকম।
 
    </blockquote>
    </details>
@@ -2053,27 +2602,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B. 256.** ASCII-8 uses 8 bits for each character, and 8 bits can make 2⁸ = 256 different codes.
+   **সঠিক উত্তর: (B) 256।** ASCII-8-এ প্রতিটি অক্ষরের জন্য 8টি bit থাকে, আর 8টি bit-কে 256 রকমে সাজানো যায়।
 
-   With n bits you can form 2ⁿ different patterns. Standard ASCII is a 7-bit code, so it has 2⁷ = 128 characters. *ASCII-8* (also called extended or 8-bit ASCII) adds one more bit, which doubles the number to 2⁸ = 256. The first 128 codes are the same as standard ASCII; the extra 128 hold symbols such as accented letters and line-drawing characters.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   Computer অক্ষর চেনে না, চেনে শুধু 0 আর 1। তাই প্রতিটি অক্ষর বা চিহ্নকে একটি করে নম্বর দেওয়া থাকে। এমন একটি তালিকার নাম **ASCII** (American Standard Code for Information Interchange)। যেমন এই তালিকায় A-র নম্বর 65।
 
-   - A. 128 = 2⁷ is the size of standard 7-bit ASCII.
-   - C. 512 = 2⁹ would need 9 bits.
-   - D. 65536 = 2¹⁶ is the size of a 16-bit code such as UCS-2 Unicode.
+   আসল ASCII-তে প্রতি অক্ষরে 7টি bit। পরে আরও চিহ্নের জায়গা করতে 8 bit নেওয়া হয়। প্রশ্নের **ASCII-8** বলতে এই 8 bit-এর রূপটিই বোঝানো হয়েছে, যাকে extended ASCII-ও বলে।
 
-   **Remember for the exam**
+   "Unique signs" মানে কয়টি আলাদা চিহ্নকে নম্বর দেওয়া যাবে।
 
-   | Code | Bits | Characters |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: 1টি bit হতে পারে 0 বা 1, অর্থাৎ 2 রকম।
+   - ধাপ ২: 2টি bit হলে `00`, `01`, `10`, `11`, অর্থাৎ 2 × 2 = 4 রকম। প্রতিটি নতুন bit সংখ্যাটিকে দ্বিগুণ করে।
+   - ধাপ ৩: তাই 8টি bit-এ 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 = 2⁸ = **256** রকম।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A. 128 = 2⁷। এটি 7 bit-এর সাধারণ ASCII-র হিসাব। নামের "8" খেয়াল না করলে এই ভুলটি হয়।
+   - C. 512 = 2⁹, এর জন্য 9 bit লাগত।
+   - D. 65536 = 2¹⁶, এটি 16 bit code-এর হিসাব, যেমন শুরুর দিকের Unicode।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Code | Bit | কয়টি চিহ্ন |
    |---|---|---|
-   | BCD (6-bit character code) | 6 | 64 |
+   | BCD (character code) | 6 | 64 |
    | ASCII | 7 | 128 |
    | ASCII-8 / Extended ASCII | 8 | 256 |
-   | EBCDIC (IBM) | 8 | 256 |
-   | Unicode (UTF-16 unit) | 16 | 65,536 |
+   | EBCDIC (IBM-এর) | 8 | 256 |
+   | Unicode (প্রথম রূপ) | 16 | 65536 |
 
-   - "Extended ASCII" has no single official standard; examples are ISO 8859-1 and Windows-1252.
+   - Extended ASCII-র প্রথম 128টি code সাধারণ ASCII-র মতোই, বাকি 128টি বাড়তি।
+   - Extended ASCII-র একক কোনো standard নেই; ISO 8859-1 ও Windows-1252 এর দুটি উদাহরণ।
 
    </blockquote>
    </details>
@@ -2090,26 +2652,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D. 1DC.** 734₈ = 476 in decimal, and 476 = 1DC₁₆.
+   **সঠিক উত্তর: (D) 1DC।** Octal-এর 734 আর hexadecimal-এর 1DC একই সংখ্যা, দুটিই decimal-এ 476।
 
-   The easiest path from octal to hexadecimal goes through binary. Each octal digit becomes 3 bits, then the bits are regrouped into 4-bit groups for hex.
+   **আগে বেসিকটা বুঝি**
 
-   - Step 1: Octal to binary (3 bits each): 7 = `111`, 3 = `011`, 4 = `100` → `111 011 100`.
-   - Step 2: Regroup from the right in fours: `1 1101 1100` → `0001 1101 1100`.
-   - Step 3: `0001` = 1, `1101` = D, `1100` = C → **1DC₁₆**.
+   `(734)_8`-এর নিচের 8 বলছে সংখ্যাটি **octal**, অর্থাৎ base 8, অঙ্ক শুধু 0 থেকে 7। বের করতে হবে **hexadecimal**, অর্থাৎ base 16। এখানে 0 থেকে 9-এর পর অঙ্ক হিসেবে অক্ষর আসে: A = 10, B = 11, C = 12, D = 13, E = 14, F = 15।
 
-   Check through decimal: 7×64 + 3×8 + 4 = 448 + 24 + 4 = 476, and 1×256 + 13×16 + 12 = 256 + 208 + 12 = 476.
+   দুটির মাঝখানের সেতু হলো **binary** (0 আর 1):
 
-   **Why the other options are wrong**
+   - 8 = 2 × 2 × 2, তাই 1টি octal অঙ্ক = 3টি bit
+   - 16 = 2 × 2 × 2 × 2, তাই 1টি hexadecimal অঙ্ক = 4টি bit
 
-   - A. C1D = 3101 and B. D1C = 3356, far too large.
-   - C. 1CD = 461; it has the digits of the right answer in the wrong order.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   ![734-এর তিনটি অঙ্ক 111, 011, 100 হয়ে গেল, তারপর 4 bit করে ভাগ করে 0001, 1101, 1100 অর্থাৎ 1DC](images/dld-octal-734-to-hex-regroup-0050.svg)
+   *রঙ দেখুন: উপরের 3 bit-এর দলগুলোই নিচে 4 bit-এর দলে ভাগ হয়েছে।*
 
-   - Octal → binary: 3 bits per digit. Hex → binary: 4 bits per digit.
-   - Octal ↔ hex: always go through binary.
-   - 8² = 64, 8³ = 512; 16² = 256, 16³ = 4096.
+   - ধাপ ১: প্রতিটি অঙ্ককে 3 bit-এ লিখি। 7 = 4 + 2 + 1 = `111`, 3 = 2 + 1 = `011`, 4 = `100`। পাশাপাশি বসালে `111011100`।
+   - ধাপ ২: **ডান দিক থেকে** 4টি করে bit নিই: `1100`, তারপর `1101`, আর বাকি থাকে `1`। বাকিটির বাঁয়ে 0 বসিয়ে হয় `0001`।
+   - ধাপ ৩: `0001` = 1, `1101` = 8 + 4 + 1 = 13 = D, `1100` = 8 + 4 = 12 = C। উত্তর **1DC**।
+
+   মিলিয়ে দেখি:
+
+   - 734 (octal) = 7 × 64 + 3 × 8 + 4 = 448 + 24 + 4 = 476
+   - 1DC (hexadecimal) = 1 × 256 + 13 × 16 + 12 = 256 + 208 + 12 = 476
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A. C1D = 3101, অনেক বড়। অঙ্কগুলো এলোমেলো করে সাজানো।
+   - B. D1C = 3356, এটিও অনেক বড়।
+   - C. 1CD = 461। শেষ দুটি অঙ্ক উল্টে গেলে এই ভুল হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Octal থেকে hexadecimal (বা উল্টোটা) সবসময় binary হয়ে যান।
+   - ভাগ করা শুরু করবেন ডান দিক থেকে, কম পড়লে বাঁয়ে 0 বসাবেন।
+   - 8-এর power: 8, 64, 512। 16-এর power: 16, 256, 4096।
 
    </blockquote>
    </details>
@@ -2126,28 +2704,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) 4-bits.** A nibble is a group of 4 bits, which is half of a byte.
+   **সঠিক উত্তর: (A) 4-bits।** Nibble মানে আধা byte, আর এক byte-এ 8টি bit, তাই nibble-এ 4টি।
 
-   A byte has 8 bits. Splitting it in half gives two nibbles: the *high nibble* (left 4 bits) and the *low nibble* (right 4 bits). The name is a joke on "byte" (bite): a nibble is a small bite.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   - **Bit**: সবচেয়ে ছোট একক, একটি মাত্র 0 বা 1।
+   - **Byte**: 8টি bit-এর একটি দল।
+   - **Nibble**: এক byte-কে মাঝখান থেকে ভাগ করলে যে অর্ধেক পাওয়া যায়।
 
-   - B) 6 bits is the size of old 6-bit character codes, not a nibble.
-   - C) 8 bits is a byte.
-   - D) 16 bits is often called a word (on 16-bit machines) or a half-word.
+   ![01011010 byte-টি দুই ভাগে: high nibble 0101 = hex 5, low nibble 1010 = hex A](images/dld-byte-two-nibbles-0051.svg)
+   *বাঁ দিকের নীল 4টি bit high nibble, ডান দিকের কমলা 4টি low nibble।*
 
-   **Remember for the exam**
+   **মনে রাখার সহজ উপায়**
 
-   | Unit | Size |
-   |---|---|
-   | Bit | one binary digit (0 or 1) |
-   | Nibble | 4 bits = half a byte |
-   | Byte | 8 bits = 2 nibbles |
-   | Word | depends on the CPU (16, 32 or 64 bits) |
+   "Byte" শুনতে "bite"-এর মতো, মানে এক কামড়। আর ইংরেজি "nibble" মানে ছোট্ট কামড়। বড় কামড় 8 bit, ছোট কামড় তার অর্ধেক, **4 bit**।
 
-   - One nibble = one hexadecimal digit, so a byte is written as two hex digits (e.g. 0x5A).
-   - One nibble also holds one BCD digit; packed BCD stores two digits per byte.
-   - A nibble has 2⁴ = 16 possible values (0 to 15).
+   Nibble কাজে লাগে কোথায়? 4টি bit-এ 2 × 2 × 2 × 2 = 16 রকম মান হয় (0 থেকে 15)। Hexadecimal-এর অঙ্কও ঠিক 16টি। তাই একটি nibble-কে একটি hexadecimal অঙ্ক দিয়েই লেখা যায়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - B) 6-bits ছিল পুরোনো BCD character code-এর মাপ, nibble-এর নয়।
+   - C) 8-bits হলো পুরো এক byte।
+   - D) 16-bits মানে 2 byte, অর্থাৎ 4টি nibble।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - 1 nibble = 4 bit = আধা byte = 1টি hexadecimal অঙ্ক।
+   - 1 byte = 2 nibble, তাই এক byte লিখতে 2টি hexadecimal অঙ্ক লাগে, যেমন `5A`।
+   - একটি nibble-এর সবচেয়ে বড় মান `1111` = 15 = F।
+   - BCD-তে (প্রতিটি decimal অঙ্ক আলাদা করে binary-তে লেখা) একটি অঙ্কের জন্য লাগে 1টি nibble।
+   - **Word**-এর মাপ নির্দিষ্ট নয়, CPU অনুযায়ী 16, 32 বা 64 bit হতে পারে।
 
    </blockquote>
    </details>
@@ -2164,32 +2750,49 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) 12C₍₁₆₎.** 300 = 1×256 + 2×16 + 12, so the hex digits are 1, 2 and C.
+   **সঠিক উত্তর: (B) 12C।** 300-এর মধ্যে আছে 1টি 256, 2টি 16 আর বাকি 12, এবং hexadecimal-এ 12-কে লেখে C।
 
-   To convert decimal to hexadecimal, divide by 16 again and again and write down the remainders. Then read them from bottom to top. Remainders 10 to 15 are written as A to F.
+   **আগে বেসিকটা বুঝি**
 
-   | Division | Quotient | Remainder |
+   **Hexadecimal** মানে base 16-এর সংখ্যা। এতে 16টি অঙ্ক লাগে। 0 থেকে 9 পর্যন্ত 10টি আছে, বাকি 6টির জন্য অক্ষর নেওয়া হয়েছে:
+
+   | A | B | C | D | E | F |
+   |---|---|---|---|---|---|
+   | 10 | 11 | 12 | 13 | 14 | 15 |
+
+   Decimal-এ ঘরের দাম 1, 10, 100। Hexadecimal-এ প্রতি ঘরে দাম 16 গুণ হয়: 1, 16, 256, 4096।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   300 টাকা ভাঙানোর মতো ভাবুন, নোট আছে 256, 16 আর 1-এর।
+
+   - ধাপ ১: 256-এর নোট যায় 1টি। বাকি 300 − 256 = 44।
+   - ধাপ ২: 16-এর নোট যায় 2টি (32)। বাকি 44 − 32 = 12।
+   - ধাপ ৩: 1-এর নোট 12টি। এক ঘরে 12 লিখতে C। তাই সংখ্যাটি **12C**।
+
+   পরীক্ষায় একই কাজ করা হয় বারবার 16 দিয়ে ভাগ করে:
+
+   | ভাগ | ভাগফল | ভাগশেষ |
    |---|---|---|
-   | 300 ÷ 16 | 18 | 12 → C |
+   | 300 ÷ 16 | 18 | 12 = C |
    | 18 ÷ 16 | 1 | 2 |
    | 1 ÷ 16 | 0 | 1 |
 
-   Reading from bottom to top: **12C₁₆**.
+   ভাগশেষ পড়তে হয় **নিচ থেকে উপরে**: 1, 2, C। কারণ প্রথম ভাগশেষটি সবচেয়ে ডানের ঘরের অঙ্ক।
 
-   Check: 1×256 + 2×16 + 12 = 256 + 32 + 12 = 300.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Why the other options are wrong**
+   - A) C3 = 12 × 16 + 3 = 195।
+   - C) C2 = 12 × 16 + 2 = 194।
+   - D) A2C = 10 × 256 + 2 × 16 + 12 = 2604। শেষ দুই অঙ্ক ঠিক, কিন্তু প্রথমটি 1-এর জায়গায় A (10)।
 
-   - A) C3 = 12×16 + 3 = 195.
-   - C) C2 = 12×16 + 2 = 194.
-   - D) A2C = 10×256 + 2×16 + 12 = 2604.
+   দুই অঙ্কের hexadecimal সংখ্যা সবচেয়ে বড় হয় FF = 255। তাই 300-এর জন্য অন্তত তিন অঙ্ক লাগবেই, A ও C দেখেই বাদ।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Decimal → any base b: repeated division by b, read remainders bottom to top.
-   - Decimal fraction → base b: repeated multiplication by b, read integer parts top to bottom.
-   - Powers of 16: 16, 256, 4096, 65536.
-   - 255 = FF₁₆, 256 = 100₁₆.
+   - Decimal থেকে যেকোনো base: সেই base দিয়ে বারবার ভাগ, ভাগশেষ নিচ থেকে উপরে।
+   - দশমিকের পরের অংশ (fraction) হলে ভাগ নয়, base দিয়ে গুণ; পূর্ণ অংশগুলো উপর থেকে নিচে।
+   - 255 = FF, 256 = 100 (hexadecimal)।
 
    </blockquote>
    </details>
@@ -2206,35 +2809,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) 10111111.** Bitwise OR gives 1 in each position where at least one of the two bits is 1.
+   **সঠিক উত্তর: (A) 10111111।** দুটি সংখ্যার একই ঘরে অন্তত একটি 1 থাকলেই OR-এর ফল 1, আর এমন ঘর নেই শুধু একটি।
 
-   *Bitwise OR* compares two numbers bit by bit, in the same position. The result bit is 0 only when both input bits are 0; otherwise it is 1.
+   **আগে বেসিকটা বুঝি**
 
-   | | b7 | b6 | b5 | b4 | b3 | b2 | b1 | b0 |
+   **OR** একটি logic operation। বাংলায় "অথবা": দুটির যেকোনো একটি 1 হলেই ফল 1। দুটিই 0 হলে তবেই ফল 0।
+
+   **Bitwise** মানে bit ধরে ধরে। দুটি সংখ্যাকে উপর-নিচে বসিয়ে প্রতিটি ঘরে আলাদা করে OR করা হয়। এটা সাধারণ যোগ নয়, তাই হাতে কিছু থাকে না, এক ঘরের ফল পাশের ঘরে যায় না। যেমন 1 OR 1 = 1।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   উপর-নিচে বসাই, ঘর গুনি বাম থেকে:
+
+   | ঘর | ১ | ২ | ৩ | ৪ | ৫ | ৬ | ৭ | ৮ |
    |---|---|---|---|---|---|---|---|---|
-   | 10101111 | 1 | 0 | 1 | 0 | 1 | 1 | 1 | 1 |
-   | 00110011 | 0 | 0 | 1 | 1 | 0 | 0 | 1 | 1 |
+   | প্রথম সংখ্যা | 1 | 0 | 1 | 0 | 1 | 1 | 1 | 1 |
+   | দ্বিতীয় সংখ্যা | 0 | 0 | 1 | 1 | 0 | 0 | 1 | 1 |
    | **OR** | **1** | **0** | **1** | **1** | **1** | **1** | **1** | **1** |
 
-   Only bit 6 is 0 in both numbers, so the result is `10111111`.
+   - ধাপ ১: দুটিই 0 এমন ঘর খুঁজি। শুধু ঘর ২।
+   - ধাপ ২: ঘর ২-এ 0, বাকি সবগুলোতে 1 বসাই: **10111111**।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - B) `00100011` is the bitwise **AND** of the two numbers.
-   - C) `01010101` is not produced by any of the common operations here (the XOR is `10011100`).
-   - D) `11111111` would need a 1 in bit 6 of at least one number, but both have 0 there.
+   - B) `00100011` হলো একই দুই সংখ্যার **AND**। সেখানে দুটিই 1 হলে ফল 1। OR আর AND গুলিয়ে ফেললে এটি আসে।
+   - C) `01010101` এখানকার AND, OR বা XOR কোনোটিরই ফল নয়।
+   - D) `11111111` হতে হলে ঘর ২-এও অন্তত একটি 1 লাগত, কিন্তু দুটিই 0।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | A | B | A AND B | A OR B | A XOR B |
+   | A | B | AND | OR | XOR |
    |---|---|---|---|---|
    | 0 | 0 | 0 | 0 | 0 |
    | 0 | 1 | 0 | 1 | 1 |
    | 1 | 0 | 0 | 1 | 1 |
    | 1 | 1 | 1 | 1 | 0 |
 
-   - AND is 1 only when both bits are 1; OR is 0 only when both bits are 0; XOR is 1 when the bits differ.
-   - In C: `&` AND, `|` OR, `^` XOR, `~` NOT.
+   - AND: দুটিই 1 হলে 1। OR: একটিও 1 হলে 1। XOR: দুটি আলাদা হলে 1।
+   - এই দুই সংখ্যার XOR হতো `10011100`।
+   - C-তে চিহ্ন: AND `&`, OR `|`, XOR `^`, NOT `~`।
 
    </blockquote>
    </details>
@@ -2251,27 +2864,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) (10DC)₁₆.** Adding column by column in base 16 gives B12 + 5CA = 10DC.
+   **সঠিক উত্তর: (a) 10DC।** ডান দিক থেকে ঘর ধরে যোগ করলে C, D, 0 আসে, আর হাতের 1 সামনে বসে।
 
-   Hex addition works like decimal addition, but a column carries when its sum reaches 16 (not 10). Use A = 10, B = 11, C = 12, D = 13, E = 14, F = 15.
+   **আগে বেসিকটা বুঝি**
 
-   - Step 1 (right column): 2 + A = 2 + 10 = 12 = **C**, no carry.
-   - Step 2 (middle column): 1 + C = 1 + 12 = 13 = **D**, no carry.
-   - Step 3 (left column): B + 5 = 11 + 5 = 16 = 10₁₆ → write **0**, carry **1**.
-   - Step 4: The carry becomes a new leftmost digit **1**.
-   - Result: **10DC₁₆**.
+   নিচের 16 বলছে সংখ্যা দুটি **hexadecimal** (base 16)। এখানে এক ঘরে 0 থেকে 15 পর্যন্ত লেখা যায়, 10 থেকে 15 লিখতে অক্ষর লাগে: A = 10, B = 11, C = 12, D = 13, E = 14, F = 15।
 
-   Check in decimal: B12₁₆ = 2834, 5CA₁₆ = 1482, sum = 4316, and 10DC₁₆ = 4096 + 0 + 208 + 12 = 4316.
+   যোগের নিয়ম আমাদের চেনা যোগের মতোই, বদলায় একটি জিনিস। Decimal-এ কোনো ঘরের যোগফল 10 হলে 0 লিখে হাতে 1 রাখি। Hexadecimal-এ সেটা হয় **16** হলে। এই হাতের 1-কে বলে **carry**।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - (b) AFDC, (c) 1FDC and (d) E1DC have the right last two digits, but the carry from B + 5 is handled wrongly (B + 5 is exactly 16, so it writes 0, not F or another digit).
+   | | carry | বাম ঘর | মাঝের ঘর | ডান ঘর |
+   |---|---|---|---|---|
+   | প্রথম সংখ্যা | | B (11) | 1 | 2 |
+   | দ্বিতীয় সংখ্যা | | 5 | C (12) | A (10) |
+   | যোগফল | **1** | **0** | **D** | **C** |
 
-   **Remember for the exam**
+   - ধাপ ১: ডান ঘর: 2 + 10 = 12। 16-এর কম, তাই carry নেই। 12 = C।
+   - ধাপ ২: মাঝের ঘর: 1 + 12 = 13 = D। এবারও carry নেই।
+   - ধাপ ৩: বাম ঘর: 11 + 5 = 16। 16 − 16 = 0 লিখি, carry 1।
+   - ধাপ ৪: Carry 1 সামনে বসে। ফল **10DC**।
 
-   - In hex, carry when a column sum is 16 or more; write (sum − 16).
-   - F + 1 = 10₁₆; FF + 1 = 100₁₆.
-   - For a quick check, convert both numbers to decimal, add, and convert back.
+   Decimal-এ মিলিয়ে দেখি: B12 = 11 × 256 + 1 × 16 + 2 = 2834, আর 5CA = 5 × 256 + 12 × 16 + 10 = 1482। যোগফল 4316। এদিকে 10DC = 4096 + 0 + 13 × 16 + 12 = 4316, মিলে গেল।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   তিনটিরই শেষ দুই অঙ্ক DC ঠিক আছে, ভুল B + 5 থেকে পাওয়া সামনের অংশে।
+
+   - (b) AFDC = 45020, আসল যোগফলের দশ গুণেরও বেশি।
+   - (c) 1FDC: 16-কে `10` না লিখে `1F` লেখা হয়েছে। F মানে 15, এখানে বসার কথা 0।
+   - (d) E1DC = 57820, এটিও অনেক বড়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Hexadecimal যোগে ঘরের যোগফল 16 বা বেশি হলে 16 বিয়োগ করে লিখুন, হাতে রাখুন 1।
+   - F + 1 = 10, FF + 1 = 100 (সবই hexadecimal)।
+   - তিন অঙ্কের দুটি সংখ্যার যোগফল চার অঙ্কের হলে সামনের অঙ্কটি 1 ছাড়া কিছু হতে পারে না। এই এক কথাতেই (b) ও (d) বাদ।
 
    </blockquote>
    </details>
@@ -2288,27 +2916,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 4095.** With 12 bits the largest unsigned value is 2¹² − 1 = 4096 − 1 = 4095.
+   **সঠিক উত্তর: (d) 4095।** 12টি bit-এ মোট 4096টি মান হয়, আর গোনা শুরু 0 থেকে, তাই শেষ মানটি 4095।
 
-   n bits can make 2ⁿ different patterns. If we count from 0, these patterns stand for 0 up to 2ⁿ − 1. For 12 bits, 2¹² = 4096 patterns, so the values are 0 to 4095. The largest value is the pattern with all bits 1: `1111 1111 1111` = FFF₁₆ = 4095.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   **Bit** মানে একটি 0 বা 1। ছোট উদাহরণ নিই, 2টি bit:
 
-   - (a) 1024 = 2¹⁰; the largest 10-bit value is 1023.
-   - (b) 2048 = 2¹¹; the largest 11-bit value is 2047.
-   - (c) 2095 is not related to any power of 2.
+   | সাজানো | মান |
+   |---|---|
+   | `00` | 0 |
+   | `01` | 1 |
+   | `10` | 2 |
+   | `11` | 3 |
 
-   **Remember for the exam**
+   মোট 4 রকম সাজানো, কিন্তু সবচেয়ে বড় মান 4 নয়, **3**। কারণ একটি জায়গা 0 নিয়ে নিয়েছে। তাই সবচেয়ে বড় মান = মোট সংখ্যা − 1।
 
-   | Bits | Patterns (2ⁿ) | Largest unsigned | Signed range (2's complement) |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রতিটি bit সংখ্যাটিকে দ্বিগুণ করে, তাই 12 bit-এ মোট 2¹² রকম।
+   - ধাপ ২: 2¹⁰ = 1024 মুখস্থ থাকলে সহজ: 2¹¹ = 2048, 2¹² = 4096।
+   - ধাপ ৩: 0-এর জন্য একটি বাদ: 4096 − 1 = **4095**।
+
+   এই মানে সব bit 1 থাকে: `1111 1111 1111`, hexadecimal-এ FFF।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 1024 = 2¹⁰, এটি 10 bit-এর মোট সংখ্যা।
+   - (b) 2048 = 2¹¹, এটি 11 bit-এর মোট সংখ্যা।
+   - (c) 2095 দেখতে 4095-এর মতো, কিন্তু 2-এর কোনো power-এর সঙ্গে এর সম্পর্ক নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Bit | মোট মান | সবচেয়ে বড় (শুধু ধনাত্মক) | ঋণাত্মকসহ (2's complement) |
    |---|---|---|---|
-   | 4 | 16 | 15 | −8 to +7 |
-   | 8 | 256 | 255 | −128 to +127 |
-   | 10 | 1024 | 1023 | −512 to +511 |
-   | 12 | 4096 | 4095 | −2048 to +2047 |
-   | 16 | 65536 | 65535 | −32768 to +32767 |
+   | 4 | 16 | 15 | −8 থেকে +7 |
+   | 8 | 256 | 255 | −128 থেকে +127 |
+   | 12 | 4096 | 4095 | −2048 থেকে +2047 |
+   | 16 | 65536 | 65535 | −32768 থেকে +32767 |
 
-   - Largest unsigned n-bit value: 2ⁿ − 1 (all bits 1).
+   - **2's complement** হলো computer-এ ঋণাত্মক সংখ্যা রাখার নিয়ম। প্রশ্নে ঋণাত্মকের কথা না থাকলে সবচেয়ে বড় মান 2ⁿ − 1।
+   - "কয়টি মান" চাইলে 2ⁿ, "সবচেয়ে বড় মান" চাইলে 2ⁿ − 1।
 
    </blockquote>
    </details>
@@ -2325,32 +2972,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) six bits.** The BCD *character code* (BCDIC) used in early computers was a 6-bit code, so it could hold 2⁶ = 64 characters.
+   **সঠিক উত্তর: (D) six bits।** পুরোনো computer-এ অক্ষর রাখার যে BCD code ছিল, তাতে প্রতিটি অক্ষরের জন্য 6টি bit লাগত।
 
-   The word BCD is used in two ways, and exams ask both:
+   **আগে বেসিকটা বুঝি**
 
-   - **BCD number code (8421 code):** each decimal digit 0–9 is written in 4 bits. Example: 25 → `0010 0101`.
-   - **BCD character code (BCDIC):** an old 6-bit code used by IBM and other early computers. Its 6 bits split into 2 *zone* bits and 4 *digit* bits, and it could hold 64 characters: digits, capital letters and a few symbols. It was later extended to 8-bit EBCDIC.
+   **BCD** মানে Binary Coded Decimal। নামটি দুই জায়গায় ব্যবহার হয়, আর গোলমাল হয় এখানেই:
 
-   Here the question speaks of the BCD code "used in computing" to represent characters, and 4 bits is not among the options, so the intended answer is the 6-bit character code.
+   - **সংখ্যার BCD (8421 code):** প্রতিটি decimal অঙ্ক আলাদা করে **4 bit**-এ লেখা। যেমন 25 = `0010 0101` (2 = `0010`, 5 = `0101`)।
+   - **অক্ষরের BCD (BCDIC):** IBM-এর পুরোনো computer-এর code। এতে অঙ্ক, বড় হাতের অক্ষর ও কিছু চিহ্ন সবই রাখা যেত, প্রতিটির জন্য **6 bit**।
 
-   **Why the other options are wrong**
+   6 bit কেন? 26টি অক্ষর ও 10টি অঙ্ক মিলেই 36টি। 5 bit-এ হয় মাত্র 2⁵ = 32 রকম, কুলায় না। 6 bit-এ হয় 2⁶ = 64 রকম, তাতে হয়ে যায়।
 
-   - A) 7 bits is standard ASCII (128 characters).
-   - B) 12 bits is the Hollerith punched-card column, not BCD.
-   - C) 18 bits is not a standard character code size.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: অপশনে 4 bit নেই। তাই প্রশ্নটি সংখ্যার BCD নিয়ে নয়।
+   - ধাপ ২: তাহলে অক্ষরের BCD। সেখানে 6 bit দুই ভাগে থাকে: 2টি **zone bit** (কোন দলের অক্ষর) আর 4টি **numeric bit** (দলের কত নম্বর)।
+   - ধাপ ৩: 2 + 4 = **6 bit**।
 
-   | Code | Bits | Characters |
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A) 7 bit হলো সাধারণ ASCII, যাতে 128টি অক্ষর।
+   - B) 12 সংখ্যাটি পুরোনো punched card-এর: এক column-এ ছিদ্র করার 12টি জায়গা থাকত। সেটাকেই 6 bit-এ ছোট করে BCD code এসেছিল।
+   - C) 18 bit কোনো প্রচলিত character code-এর মাপ নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Code | Bit | কয়টি চিহ্ন |
    |---|---|---|
-   | BCD (digit code) | 4 | 10 digits |
-   | BCD / BCDIC (character code) | 6 | 64 |
+   | BCD (সংখ্যার) | 4 | 10টি অঙ্ক |
+   | BCD / BCDIC (অক্ষরের) | 6 | 64 |
    | ASCII | 7 | 128 |
-   | Extended ASCII / EBCDIC | 8 | 256 |
-   | Unicode (UTF-16) | 16 | 65,536 |
+   | Extended ASCII, EBCDIC | 8 | 256 |
 
-   - EBCDIC = Extended Binary Coded Decimal Interchange Code, used on IBM mainframes.
+   - অপশনে 4 থাকলে আগে দেখুন প্রশ্নটি decimal digit নিয়ে কি না; হলে উত্তর 4।
+   - EBCDIC = Extended Binary Coded Decimal Interchange Code। BCD-কেই 8 bit-এ বাড়িয়ে IBM এটি বানায়।
 
    </blockquote>
    </details>
@@ -2367,29 +3022,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) 01000100.** 68 = 64 + 4, so the bits for 64 and 4 are 1 and all others are 0.
+   **সঠিক উত্তর: (A) 01000100।** 68 = 64 + 4, তাই শুধু 64 আর 4-এর ঘরে 1 বসে, বাকি সব 0।
 
-   For an 8-bit binary number the place values are 128, 64, 32, 16, 8, 4, 2, 1. Write the decimal number as a sum of these powers of 2 and put a 1 under each one you used.
+   **আগে বেসিকটা বুঝি**
 
-   | 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1 |
-   |---|---|---|---|---|---|---|---|
-   | 0 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
+   `(68)_{10}`-এর 10 মানে সংখ্যাটি **decimal**, আমাদের রোজকার সংখ্যা। একে **binary**-তে, অর্থাৎ শুধু 0 আর 1 দিয়ে লিখতে হবে।
 
-   So 68₁₀ = `01000100`₂.
+   Binary-তে প্রতিটি ঘরের একটি দাম আছে। ডান দিক থেকে 1, তারপর প্রতি ঘরে দ্বিগুণ: 1, 2, 4, 8, 16, 32, 64, 128। যে দামগুলো নিলে 68 হয়, সেগুলোর নিচে 1, বাকিগুলোর নিচে 0।
 
-   You can also divide by 2 and read the remainders upward: 68 → 34 r0 → 17 r0 → 8 r1 → 4 r0 → 2 r0 → 1 r0 → 0 r1, giving `1000100`.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong**
+   - ধাপ ১: 128 তো 68-এর চেয়ে বড়, তাই নেব না: 0।
+   - ধাপ ২: 64 নেওয়া যায়: 1। বাকি 68 − 64 = 4।
+   - ধাপ ৩: 32, 16 ও 8 সবই 4-এর চেয়ে বড়: 0, 0, 0।
+   - ধাপ ৪: 4 নিই: 1। বাকি 0, তাই 2 ও 1-এর ঘরে 0।
 
-   - B) `10000100` = 128 + 4 = 132.
-   - C) `00100100` = 32 + 4 = 36.
-   - D) `00010100` = 16 + 4 = 20.
+   | ঘরের দাম | 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1 |
+   |---|---|---|---|---|---|---|---|---|
+   | Bit | 0 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 
-   **Remember for the exam**
+   উত্তর **01000100**।
 
-   - 68 = 44₁₆ = 104₈.
-   - Even numbers end in 0 in binary; odd numbers end in 1.
-   - Each extra 0 at the right end doubles the value: 17 = `10001`, 34 = `100010`, 68 = `1000100`.
+   2 দিয়ে বারবার ভাগ করেও হয়: 68 → 34 → 17 → 8 → 4 → 2 → 1 → 0। ভাগশেষ আসে 0, 0, 1, 0, 0, 0, 1। উল্টো দিক থেকে পড়লে `1000100`, সামনে একটি 0 বসালে একই উত্তর।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - B) `10000100` = 128 + 4 = 132।
+   - C) `00100100` = 32 + 4 = 36।
+   - D) `00010100` = 16 + 4 = 20।
+
+   প্রতিটিতে 4-এর ঘর ঠিক আছে, শুধু বড় 1-টি ভুল ঘরে বসেছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - অপশন থেকে উল্টো দিকেও যেতে পারেন: 1-গুলোর ঘরের দাম যোগ করে দেখুন কোনটি 68।
+   - জোড় সংখ্যার শেষ bit 0, বিজোড়ের 1।
+   - ডানে একটি 0 বসালে মান দ্বিগুণ হয়: 17 = `10001`, 34 = `100010`, 68 = `1000100`।
+   - 68 = hexadecimal 44 = octal 104।
 
    </blockquote>
    </details>
@@ -2406,28 +3075,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) 4-bit.** A nibble is 4 bits, which is half of a byte.
+   **সঠিক উত্তর: (C) 4-bit।** এক byte-এ 8 bit, আর nibble তার ঠিক অর্ধেক।
 
-   A byte has 8 bits. Splitting it in half gives two nibbles: the *high nibble* (left 4 bits) and the *low nibble* (right 4 bits).
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   Computer-এর data মাপার ছোট এককগুলো ধাপে ধাপে এমন:
 
-   - A) "1 but" is a misprint for 1 bit; a single bit is the smallest unit, not a nibble.
-   - B) 2 bits is a quarter of a byte, sometimes called a crumb, not a nibble.
-   - D) 8 bits is a byte.
-
-   **Remember for the exam**
-
-   | Unit | Size |
+   | একক | কত |
    |---|---|
-   | Bit | one binary digit (0 or 1) |
-   | Nibble | 4 bits = half a byte |
-   | Byte | 8 bits = 2 nibbles |
-   | Word | depends on the CPU (16, 32 or 64 bits) |
+   | Bit | একটি 0 বা 1 |
+   | Nibble | 4 bit |
+   | Byte | 8 bit = 2 nibble |
 
-   - One nibble = one hexadecimal digit, so a byte is written as two hex digits (e.g. 0x5A).
-   - One nibble also holds one BCD digit; packed BCD stores two digits per byte.
-   - A nibble has 2⁴ = 16 possible values (0 to 15).
+   যেমন `0100 0111` একটি byte। বাঁয়ের `0100` হলো **high nibble**, ডানের `0111` হলো **low nibble**। Byte-কে মাঝে একটু ফাঁক দিয়ে লেখা হয় এই দুটি nibble চোখে আলাদা করতেই।
+
+   **মনে রাখার সহজ উপায়**
+
+   Nibble-এর কাজ মনে রাখলে মাপও মনে থাকে: একটি nibble = একটি hexadecimal অঙ্ক। Hexadecimal-এর সবচেয়ে বড় অঙ্ক F = 15 = 8 + 4 + 2 + 1 = `1111`। এটি লিখতে ঠিক **4টি** bit লাগে, কম হলে কুলায় না।
+
+   উপরের byte-টি তাই: `0100` = 4, `0111` = 7, একসাথে hexadecimal 47।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A) "1 but" আসলে 1 bit-এর ছাপার ভুল। 1 bit হলো সবচেয়ে ছোট একক, nibble-এর চার ভাগের এক ভাগ।
+   - B) 2-bit হলো আধা nibble। একে কখনো কখনো crumb বলা হয়।
+   - D) 8-bit হলো এক byte। Nibble ও byte গুলিয়ে ফেললে এই ভুলটি হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - 1 nibble = 4 bit = আধা byte = 1টি hexadecimal অঙ্ক।
+   - একটি nibble-এ 2⁴ = 16 রকম মান, 0 থেকে 15।
+   - 1 KB = 1024 byte ধরলে তাতে 2048টি nibble।
+   - 32 bit-এর একটি সংখ্যা লিখতে 32 ÷ 4 = 8টি hexadecimal অঙ্ক লাগে।
 
    </blockquote>
    </details>
@@ -2444,25 +3123,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Digit from 0 to r-1.** A base-r number system has exactly r different digits, and counting starts at 0, so the largest digit is r-1.
+   **সঠিক উত্তর: (B) Digit from 0 to r-1।** Base r মানে মোট r টি অঙ্ক, আর অঙ্ক শুরু হয় 0 থেকে, তাই শেষ অঙ্কটি r − 1।
 
-   The **base** (also called the *radix*) of a number system is the number of different symbols it uses. Counting always starts from 0. So with r symbols, the digits are 0, 1, 2, ... up to r-1. When you add 1 to the biggest digit (r-1), you cannot write a new single digit; instead you write `10`, which means "one group of r". That is why the digit r itself never appears.
+   **আগে বেসিকটা বুঝি**
 
-   - **A) 1 to r** — wrong. It leaves out 0 and includes r, which is not a valid digit.
-   - **C) 1 to r-1** — wrong. It leaves out 0, but every positional system needs 0.
-   - **D) 0 to r** — wrong. That is r+1 symbols, one too many.
+   **Base** (আরেক নাম **radix**) মানে একটি number system-এ মোট কয়টি আলাদা অঙ্ক আছে। প্রশ্নে `r` একটি অজানা base, যেকোনো সংখ্যা হতে পারে।
 
-   **Remember for the exam**
+   চেনা উদাহরণ দেখি:
 
-   | System | Base (r) | Allowed digits | Largest digit |
+   | System | Base (r) | অঙ্ক | সবচেয়ে বড় অঙ্ক |
    |---|---|---|---|
    | Binary | 2 | 0, 1 | 1 |
-   | Octal | 8 | 0 to 7 | 7 |
-   | Decimal | 10 | 0 to 9 | 9 |
-   | Hexadecimal | 16 | 0 to 9, A to F | F (= 15) |
+   | Octal | 8 | 0 থেকে 7 | 7 |
+   | Decimal | 10 | 0 থেকে 9 | 9 |
+   | Hexadecimal | 16 | 0 থেকে 9, A থেকে F | F (= 15) |
 
-   - In base r, the number written `10` always equals r.
-   - A number like `(128)_8` is invalid, because 8 is not a digit in base 8.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: টেবিলের শেষ column দেখুন। 2-এর জন্য 1, 8-এর জন্য 7, 10-এর জন্য 9। প্রতিবারই base-এর চেয়ে **এক কম**।
+   - ধাপ ২: প্রথম অঙ্ক সবসময় 0।
+   - ধাপ ৩: তাই base r হলে অঙ্ক হবে **0 থেকে r − 1**। গুনলে ঠিক r টি।
+
+   r নিজে কেন অঙ্ক নয়? Decimal-এ "দশ" বোঝাতে আলাদা কোনো চিহ্ন নেই, 1 আর 0 পাশাপাশি লিখি। তেমনি যেকোনো base-এ r লেখা হয় `10`।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A) 1 to r: 0 নেই, আবার r ঢুকে গেছে। Decimal-এ মেলান: 1 থেকে 10, স্পষ্ট ভুল।
+   - C) 1 to r-1: শেষটা ঠিক, কিন্তু 0 বাদ পড়েছে। 0 ছাড়া 10 বা 205 লেখাই যেত না।
+   - D) 0 to r: এতে r + 1টি অঙ্ক হয়ে যায়, একটি বেশি।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - যেকোনো base-এ `10` লিখলে তার মান সেই base-এর সমান। Binary `10` = 2, octal `10` = 8।
+   - কোনো সংখ্যা বৈধ কি না, সবচেয়ে বড় অঙ্ক দেখে বলা যায়। `(128)` base 8-এ লেখা যায় না, কারণ তাতে 8 আছে।
+   - উল্টো প্রশ্নও আসে: সবচেয়ে বড় অঙ্ক 6 হলে base অন্তত 7।
 
    </blockquote>
    </details>
@@ -2479,28 +3173,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 6.** The sum is 1484, and 1484 in binary is `0000 0101 1100 1100`, which has six 1s.
+   **সঠিক উত্তর: (c) 6।** যোগের সংখ্যাগুলোকে ভাঙলে 2-এর ছয়টি আলাদা power পাওয়া যায়, আর প্রতিটি একটি করে 1 দেয়।
 
-   The trick is that each number in the sum uses different bit positions, so adding them never makes a carry. You can just count the 1s of each term:
+   **আগে বেসিকটা বুঝি**
 
-   | Term | Binary place values | Number of 1s |
+   Binary-তে ডান দিক থেকে ঘরের দাম 1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024 ...। এগুলোকে বলে 2-এর **power**। একটি সংখ্যা যে যে দাম যোগ করে তৈরি, ঠিক সেই ঘরগুলোতে 1 থাকে।
+
+   তাই 64 নিজেই একটি ঘরের দাম হলে binary-তে তার 1 থাকবে মাত্র একটি: `1000000`।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   যোগফল বের না করেও গোনা যায়:
+
+   | সংখ্যা | কোন কোন ঘরের দাম | কয়টি 1 |
    |---|---|---|
-   | 12 | 8 + 4 (bits 3 and 2) | 2 |
-   | 64 | bit 6 | 1 |
-   | 128 | bit 7 | 1 |
-   | 256 | bit 8 | 1 |
-   | 1024 | bit 10 | 1 |
-   | **Total** | 12 + 64 + 128 + 256 + 1024 = 1484 | **6** |
+   | 12 | 8 + 4 | 2 |
+   | 64 | 64 | 1 |
+   | 128 | 128 | 1 |
+   | 256 | 256 | 1 |
+   | 1024 | 1024 | 1 |
+   | **মোট** | | **6** |
 
-   Check: 1484 = 1024 + 256 + 128 + 64 + 8 + 4, which gives `10111001100` (11 bits). Padded to 16 bits: `0000 0101 1100 1100`. Count the 1s: 2 + 2 + 2 = 6.
+   - ধাপ ১: একটি জিনিস দেখে নিই, কোনো দাম দুবার এসেছে কি? 4, 8, 64, 128, 256, 1024 সব আলাদা। তাই এক ঘরে দুটি 1 পড়ে হাতে 1 (carry) হওয়ার সুযোগ নেই।
+   - ধাপ ২: তাহলে 1-গুলো সরাসরি যোগ করা যায়: 2 + 1 + 1 + 1 + 1 = **6**।
 
-   - **(a) 10, (b) 8, (d) 9** — wrong. These would need more set bits than the terms provide; with no carries the count is exactly 6.
+   মিলিয়ে দেখি: যোগফল 1484, 16 bit-এ `0000 0101 1100 1100`। এতে 1 আছে 0 + 2 + 2 + 2 = 6টি।
 
-   **Remember for the exam**
+   "16-bit number" কথাটি শুধু জানাচ্ছে সামনে কয়টি 0 বসবে। তাতে 1-এর সংখ্যা বদলায় না।
 
-   - A power of two, $2^k$, has exactly one 1 in binary (at bit k).
-   - When terms use different bits, the 1s simply add up. If two terms share a bit, a carry happens and the count can drop.
-   - Quick powers: $2^8 = 256$, $2^{10} = 1024$, $2^{16} = 65536$.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 10 হলো পুরো 16 bit-এ 0-এর সংখ্যা (16 − 6 = 10)। 0 আর 1 গুলিয়ে গেলে এটি আসে।
+   - (b) 8 এবং (d) 9 হওয়ার উপায় নেই, পাঁচটি সংখ্যা মিলিয়ে 1 আছেই মাত্র 6টি।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - 2-এর যেকোনো power-এ 1 থাকে মাত্র একটি।
+   - একই দাম দুবার এলে carry হয়, তখন সরাসরি গোনা যাবে না। যেমন 4 + 4 = 8, এখানে 1 দুটি নয়, একটি।
+   - কাজে লাগা মান: 2⁸ = 256, 2¹⁰ = 1024, 2¹⁶ = 65536।
 
    </blockquote>
    </details>
@@ -2517,14 +3227,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) 10101010.** XOR with 1 flips a bit, so XOR with all 1s flips every bit: `01010101` becomes `10101010`.
+   **সঠিক উত্তর: (A) 10101010।** 1-এর সঙ্গে Ex-OR করলে bit উল্টে যায়, আর এখানে সব bit-ই 1-এর সঙ্গে হচ্ছে।
 
-   **XOR** (exclusive OR) gives 1 when its two input bits are different and 0 when they are the same. So:
+   **আগে বেসিকটা বুঝি**
 
-   - $x \oplus 1 = \bar{x}$ (the bit is flipped)
-   - $x \oplus 0 = x$ (the bit stays the same)
+   **Ex-OR** (exclusive OR, সংক্ষেপে **XOR**, চিহ্ন ⊕) দুটি bit তুলনা করে:
 
-   Bit by bit:
+   - দুটি **আলাদা** হলে ফল 1
+   - দুটি **একই** হলে ফল 0
+
+   | A | B | A ⊕ B |
+   |---|---|---|
+   | 0 | 0 | 0 |
+   | 0 | 1 | 1 |
+   | 1 | 0 | 1 |
+   | 1 | 1 | 0 |
+
+   এবার শুধু B = 1-এর দুটি row দেখুন। A = 0 হলে ফল 1, A = 1 হলে ফল 0। অর্থাৎ 1-এর সঙ্গে XOR করলে bit **উল্টে** যায়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   "String" বলতে এখানে পাশাপাশি লেখা 0 ও 1 বোঝানো হয়েছে।
+
+   - ধাপ ১: দ্বিতীয় সংখ্যা `11111111`, সব ঘরে 1।
+   - ধাপ ২: তাই প্রথম সংখ্যার প্রতিটি bit উল্টে দিই।
 
    ```text
      01010101
@@ -2533,20 +3259,20 @@
      10101010
    ```
 
-   This is the same as the **1's complement** (NOT) of the first string.
+   উত্তর **10101010**। সব bit উল্টে দেওয়ার এই কাজকে **1's complement** বলে।
 
-   - **B) 00110100** — wrong. It does not match any bitwise result here.
-   - **C) 01010101** — wrong. That would be the result of XOR with all 0s.
-   - **D) 10101001** — wrong. Only the last two bits differ from the true answer, so it is a careless slip.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
+   - B) `00110100`: প্রথম bit-ই মেলে না, 0 ⊕ 1 = 1 হওয়ার কথা।
+   - C) `01010101` হলো আগের সংখ্যাটিই। `11111111`-এর বদলে `00000000`-এর সঙ্গে XOR করলে এটি আসত। AND করলেও এটিই আসে।
+   - D) `10101001`: প্রথম 6টি bit ঠিক, শেষ দুটি উল্টো করে বসানো। তাড়াহুড়ায় পড়লে এখানে ভুল হয়।
 
-   | Rule | Meaning |
-   |---|---|
-   | $A \oplus 0 = A$ | XOR with 0 keeps the bit |
-   | $A \oplus 1 = \bar{A}$ | XOR with 1 flips the bit (used as a controlled inverter) |
-   | $A \oplus A = 0$ | a value XORed with itself is 0 |
-   | $A \oplus \bar{A} = 1$ | a value XORed with its complement is 1 |
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - A ⊕ 0 = A (বদলায় না)
+   - A ⊕ 1 = $\bar{A}$ (উল্টে যায়, তাই XOR-কে নিয়ন্ত্রণ করা যায় এমন inverter হিসেবে ব্যবহার করা হয়)
+   - A ⊕ A = 0 এবং A ⊕ $\bar{A}$ = 1
+   - একই সংখ্যা দিয়ে দুবার XOR করলে আগের মান ফিরে আসে।
 
    </blockquote>
    </details>
@@ -2563,32 +3289,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) 0000011111100011.** 2019 = 1024 + 512 + 256 + 128 + 64 + 32 + 2 + 1, which is `11111100011` in binary, padded to 16 bits.
+   **সঠিক উত্তর: (D) 0000011111100011।** 1-গুলোর ঘরের দাম 1024, 512, 256, 128, 64, 32, 2 ও 1; যোগ করলে 2019।
 
-   Write 2019 as a sum of powers of 2, starting with the largest one that fits.
+   **আগে বেসিকটা বুঝি**
 
-   - Step 1: 2019 − 1024 = 995 (bit 10 = 1)
-   - Step 2: 995 − 512 = 483 (bit 9 = 1)
-   - Step 3: 483 − 256 = 227 (bit 8 = 1)
-   - Step 4: 227 − 128 = 99 (bit 7 = 1)
-   - Step 5: 99 − 64 = 35 (bit 6 = 1)
-   - Step 6: 35 − 32 = 3 (bit 5 = 1)
-   - Step 7: 16, 8 and 4 do not fit (bits 4, 3, 2 = 0)
-   - Step 8: 3 − 2 = 1, 1 − 1 = 0 (bits 1 and 0 = 1)
+   `(2019)_{10}` হলো **decimal** সংখ্যা। একে **binary**-তে লিখতে হবে, যেখানে ঘরের দাম ডান থেকে 1, 2, 4, 8 এভাবে দ্বিগুণ হয়। কাজটা টাকা ভাঙানোর মতো: 2019 বানাতে কোন কোন দামের নোট লাগবে, আর প্রতিটি নোট একবারই নেওয়া যাবে।
 
-   Result: `111 1110 0011` → 16 bits: `0000 0111 1110 0011` = 7E3₁₆.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong**
+   বড় দাম থেকে শুরু করি। 2048 তো 2019-এর চেয়ে বড়, তাই প্রথমে 1024।
 
-   - A) `0000011111100010` = 2018 (it ends in 0, so it is even, but 2019 is odd).
-   - B) `0000001111110011` = 1011.
-   - C) `0000001111110010` = 1010.
+   | দাম | নেওয়া যায়? | বাকি | Bit |
+   |---|---|---|---|
+   | 1024 | হ্যাঁ | 2019 − 1024 = 995 | 1 |
+   | 512 | হ্যাঁ | 995 − 512 = 483 | 1 |
+   | 256 | হ্যাঁ | 483 − 256 = 227 | 1 |
+   | 128 | হ্যাঁ | 227 − 128 = 99 | 1 |
+   | 64 | হ্যাঁ | 99 − 64 = 35 | 1 |
+   | 32 | হ্যাঁ | 35 − 32 = 3 | 1 |
+   | 16, 8, 4 | না | 3 | 0, 0, 0 |
+   | 2 | হ্যাঁ | 3 − 2 = 1 | 1 |
+   | 1 | হ্যাঁ | 0 | 1 |
 
-   **Remember for the exam**
+   উপর থেকে নিচে পড়লে `11111100011`, মোট 11 bit। অপশনগুলো 16 bit-এ লেখা, তাই সামনে 5টি 0 বসিয়ে **0000011111100011**। সামনের 0-তে মান বদলায় না।
 
-   - An odd number always ends in 1 in binary, so A and C are out at once.
-   - 2¹⁰ = 1024 and 2¹¹ = 2048, so 2019 needs 11 bits.
-   - 2047 = `11111111111` (eleven 1s); 2019 = 2047 − 28.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A) `0000011111100010` = 2018। শেষ bit 0, অথচ 2019 বিজোড়।
+   - B) `0000001111110011` = 1011। এতে 1024-এর ঘরে 0।
+   - C) `0000001111110010` = 1010।
+
+   **এক নজরে বের করার উপায়:** 2019 বিজোড়, তাই শেষ bit 1 হতেই হবে: A ও C বাদ। 2019 তো 1024-এর বেশি, তাই ডান থেকে 11 নম্বর ঘরে 1 লাগবে: B বাদ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - বিজোড় সংখ্যার শেষ bit 1, জোড়ের 0।
+   - 1024 থেকে 2047 পর্যন্ত সব সংখ্যা লিখতে ঠিক 11 bit লাগে।
+   - 2019 = hexadecimal 7E3: `0111` = 7, `1110` = E, `0011` = 3।
 
    </blockquote>
    </details>
@@ -2605,27 +3342,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) 226.** The 1 bits of 11100010 sit at the places 128, 64, 32 and 2, and 128 + 64 + 32 + 2 = 226.
+   **সঠিক উত্তর: (C) 226।** যে ঘরগুলোতে 1 আছে তাদের দাম 128, 64, 32 ও 2, আর যোগফল 226।
 
-   To change binary to decimal, multiply each bit by its place value (a power of 2) and add.
+   **আগে বেসিকটা বুঝি**
 
-   | 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1 |
-   |---|---|---|---|---|---|---|---|
-   | 1 | 1 | 1 | 0 | 0 | 0 | 1 | 0 |
+   `(11100010)_2`-এর নিচের 2 মানে এটি **binary** সংখ্যা। Decimal-এ যেমন ডান থেকে একক, দশক, শতক, তেমনি binary-তে ডান থেকে ঘরের দাম 1, 2, 4, 8, 16, 32, 64, 128।
 
-   128 + 64 + 32 + 2 = **226**.
+   ঘরে 1 থাকলে সেই দাম যোগ হবে, 0 থাকলে হবে না।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - A) 252 = `11111100`.
-   - B) 225 = `11100001` (odd, so it would end in 1).
-   - D) 220 = `11011100`.
+   | ঘরের দাম | 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1 |
+   |---|---|---|---|---|---|---|---|---|
+   | Bit | 1 | 1 | 1 | 0 | 0 | 0 | 1 | 0 |
 
-   **Remember for the exam**
+   - ধাপ ১: প্রথম তিনটি 1: 128 + 64 = 192, তারপর 192 + 32 = 224।
+   - ধাপ ২: আরেকটি 1 আছে 2-এর ঘরে: 224 + 2 = **226**।
 
-   - 11100010₂ = E2₁₆ (group as `1110 0010`).
-   - The number ends in 0, so it is even; that alone removes 225.
-   - `11100000` = 224 is a common subnet-mask byte (/27); adding the bit for 2 gives 226.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A) 252 = `11111100`, এতে সামনে 6টি 1।
+   - B) 225 = `11100001`। শেষের 1-টিকে 2-এর ঘরে না ধরে 1-এর ঘরে ধরলে এই ভুল হয়।
+   - D) 220 = `11011100`।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - শেষ bit 0 মানে সংখ্যাটি জোড়। তাই 225 দেখেই বাদ।
+   - Byte-এর সামনের দিক থেকে পরপর 1 থাকলে মান: 128, 192, 224, 240, 248, 252, 254, 255। এই সংখ্যাগুলো network-এর subnet mask-এও বারবার আসে, মুখস্থ রাখুন।
+   - Hexadecimal দিয়ে মেলানো: `1110` = 14 = E, `0010` = 2, তাই E2 = 14 × 16 + 2 = 226।
 
    </blockquote>
    </details>
@@ -2642,27 +3386,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) 4.** An ASCII-8 code is 8 bits long, but it is split into **4 zone bits** and **4 numeric (digit) bits**. The question asks only for the numeric bits.
+   **সঠিক উত্তর: (B) 4।** ASCII-8-এর 8টি bit-এর মধ্যে 4টি zone bit, বাকি 4টি numeric bit। প্রশ্ন শুধু numeric অংশটুকু চেয়েছে।
 
-   Older textbooks describe character codes such as BCD, EBCDIC and ASCII as having two parts:
+   **আগে বেসিকটা বুঝি**
 
-   - **Numeric bits** — the rightmost bits, weighted 8-4-2-1. They hold the digit part of the character.
-   - **Zone bits** — the bits to the left. They tell what group the character belongs to (digit, letter, symbol).
+   **ASCII** হলো অক্ষরকে সংখ্যায় লেখার একটি তালিকা; প্রতিটি অক্ষর বা চিহ্নের একটি code আছে। ASCII-8-এ একটি code-এ মোট 8 bit।
 
-   In an 8-bit code like ASCII-8 or EBCDIC, the 8 bits are 4 zone bits + 4 numeric bits. For example, the digits 0 to 9 have the zone `0011` in ASCII and `1111` in EBCDIC, while the numeric part is the digit itself in 8-4-2-1 form.
+   পুরোনো বইয়ে এই 8টি bit-কে দুই ভাগে দেখানো হয়:
 
-   - **A) 2** — wrong. 2 is the number of zone bits in 6-bit BCD, not the numeric bits.
-   - **C) 8** — wrong. 8 is the *total* length of an ASCII-8 code, not its numeric part.
-   - **D) 16** — wrong. 16 bits is the original Unicode code size.
+   - **Zone bit** (বাঁয়ের 4টি): অক্ষরটি কোন দলের, যেমন অঙ্ক নাকি বর্ণ।
+   - **Numeric bit** (ডানের 4টি): দলের মধ্যে কত নম্বর। এদের ঘরের দাম 8, 4, 2, 1।
 
-   **Remember for the exam**
+   অনেকটা "শ্রেণি" আর "রোল নম্বর"-এর মতো।
 
-   | Code | Total bits | Zone bits | Numeric bits | Characters |
-   |---|---|---|---|---|
-   | BCD (6-bit) | 6 | 2 | 4 | 64 |
-   | ASCII-7 | 7 | 3 | 4 | 128 |
-   | ASCII-8 | 8 | 4 | 4 | 256 |
-   | EBCDIC | 8 | 4 | 4 | 256 |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ![ASCII-তে 5 অক্ষরটি 0011 0101: বাঁয়ের 4টি zone bit, ডানের 4টি numeric bit](images/dld-ascii8-zone-numeric-0064.svg)
+   *ডানের সবুজ 4টি bit দেখুন, এগুলোই numeric bit।*
+
+   - ধাপ ১: '5' চিহ্নটির ASCII code `0011 0101`।
+   - ধাপ ২: বাঁয়ের `0011` বলছে এটি অঙ্কের দলের। '0' থেকে '9' সবগুলোর zone এই `0011`।
+   - ধাপ ৩: ডানের `0101` = 4 + 1 = 5, অঙ্কটি নিজেই।
+   - ধাপ ৪: তাই numeric bit **4টি**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A) 2 হলো 6 bit-এর BCD code-এর **zone** bit-এর সংখ্যা।
+   - C) 8 হলো পুরো code-এর bit। প্রশ্নের "numerical" শব্দটি খেয়াল না করলে এই ভুলটি হয়।
+   - D) 16 bit ছিল শুরুর দিকের Unicode-এর মাপ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Code | মোট bit | Zone | Numeric |
+   |---|---|---|---|
+   | BCD (অক্ষরের) | 6 | 2 | 4 |
+   | ASCII-7 | 7 | 3 | 4 |
+   | ASCII-8 | 8 | 4 | 4 |
+   | EBCDIC | 8 | 4 | 4 |
+
+   - Numeric bit সব code-এই 4টি, বদলায় শুধু zone।
+   - অঙ্কের zone: ASCII-তে `0011`, EBCDIC-এ `1111`।
 
    </blockquote>
    </details>
@@ -2679,26 +3442,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) 16.** Classic Unicode (version 1.0) was designed as a 16-bit code, and that is the answer exam books expect.
+   **সঠিক উত্তর: (C) 16।** Unicode শুরুতে 16 bit-এর code হিসেবেই তৈরি হয়েছিল, আর পরীক্ষার বইয়ে এই উত্তরটিই ধরা হয়।
 
-   **Unicode** is a character set that gives a unique number (a *code point*) to every character of every writing system, including Bangla. The first version, released in 1991, used 16 bits per character, which allows $2^{16} = 65{,}536$ characters. That is why it is often called "16-bit Unicode" in textbooks.
+   **আগে বেসিকটা বুঝি**
 
-   Strictly speaking, Unicode later grew beyond 16 bits. Today the code points run from U+0000 to U+10FFFF, which needs 21 bits, and they are stored using encodings such as UTF-8, UTF-16 or UTF-32. But the standard MCQ answer for "how many bits in Unicode" is 16.
+   Computer অক্ষর রাখে সংখ্যা হিসেবে। কোন অক্ষরের কোন সংখ্যা, সেই তালিকাকে বলে character code। পুরোনো code **ASCII**-তে 7 bit, মানে মাত্র 128টি চিহ্ন। ইংরেজির জন্য যথেষ্ট, কিন্তু বাংলা, আরবি, চীনা অক্ষরের জায়গা কোথায়?
 
-   - **A) 4** — wrong. 4 bits can hold only 16 symbols.
-   - **B) 8** — wrong. 8 bits is extended ASCII (256 characters).
-   - **D) 32** — not the expected answer. 32 bits is the size of one UTF-32 code unit, not the classic size of Unicode.
+   তাই এল **Unicode**: পৃথিবীর সব ভাষার প্রতিটি অক্ষরের জন্য একটি আলাদা নম্বর। এই নম্বরকে বলে **code point**। যেমন বাংলা "ক"-এর code point U+0995।
 
-   **Remember for the exam**
+   **মনে রাখার সহজ উপায়**
 
-   | Code | Bits | Characters |
-   |---|---|---|
-   | ASCII | 7 | 128 |
-   | Extended ASCII / ASCII-8 | 8 | 256 |
-   | EBCDIC | 8 | 256 (IBM mainframes) |
-   | Unicode (original) | 16 | 65,536 |
+   - 1991 সালে Unicode-এর প্রথম version-এ প্রতি অক্ষরে ছিল **16 bit**, মানে 2 byte। তাতে জায়গা হয় 2¹⁶ = 65536টি অক্ষরের।
+   - ASCII-র bit 7, Extended ASCII-র 8, আর Unicode তার দ্বিগুণ, **16**।
 
-   - UTF-8 uses 1 to 4 bytes per character; UTF-16 uses 2 or 4 bytes; UTF-32 always uses 4 bytes.
+   একটি কথা জেনে রাখা ভালো: এখনকার Unicode আর 16 bit-এ আটকে নেই। 1996 সালের version 2.0 থেকে নম্বর যায় U+10FFFF পর্যন্ত, যার জন্য 21 bit লাগে। তবে প্রশ্নটি পুরোনো সংজ্ঞা ধরে করা, আর অপশনে 21 নেই, তাই উত্তর 16।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A) 4 bit-এ মাত্র 16টি চিহ্ন হয়, ইংরেজি বর্ণমালাও ধরে না।
+   - B) 8 bit হলো Extended ASCII বা EBCDIC, 256টি চিহ্ন।
+   - D) 32 bit লাগে UTF-32-তে, যা Unicode জমা রাখার একটি পদ্ধতি। এটি Unicode-এর প্রচলিত সংজ্ঞার মাপ নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | পদ্ধতি | এক অক্ষরে কত byte |
+   |---|---|
+   | UTF-8 | 1 থেকে 4 |
+   | UTF-16 | 2 বা 4 |
+   | UTF-32 | সবসময় 4 |
+
+   - Unicode-এর প্রথম 128টি code ASCII-র সঙ্গে হুবহু এক।
+   - "Unicode কত byte?" এলে উত্তর 2 byte।
 
    </blockquote>
    </details>
@@ -2715,21 +3489,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Decimal.** A computer's circuits work only in binary. It never stores or processes numbers in decimal internally; decimal is used only for human input and output.
+   **সঠিক উত্তর: (B) Decimal।** Computer ভেতরে চলে binary-তে; octal ও hexadecimal সেই binary-রই ছোট রূপ, কিন্তু decimal তা নয়।
 
-   A digital circuit has two stable states: ON (high voltage) and OFF (low voltage). These are written as 1 and 0, so the computer's "native" number system is **binary** (base 2). Octal (base 8) and hexadecimal (base 16) are closely tied to binary because 8 = $2^3$ and 16 = $2^4$. One octal digit is exactly 3 bits and one hex digit is exactly 4 bits, so programmers use them as short ways to write binary. Decimal (base 10) has no such link, because 10 is not a power of 2, so the computer must convert decimal numbers to binary before it can use them.
+   **আগে বেসিকটা বুঝি**
 
-   - **A) Binary** — wrong choice here. Binary is exactly what the computer works on.
-   - **C) Octal** and **D) Hexadecimal** — wrong choices here. They map directly onto groups of binary bits, so they are treated as forms of binary.
+   প্রশ্নে "does **not** work" আছে, অর্থাৎ যেটিতে computer কাজ করে **না** সেটি খুঁজতে হবে।
 
-   **Remember for the exam**
+   Computer-এর ভেতরের circuit-এ দুটি মাত্র অবস্থা: voltage বেশি (1) বা কম (0)। তাই তার নিজের ভাষা **binary**, base 2। **Base** মানে কয়টি আলাদা অঙ্ক আছে।
 
-   | System | Base | Bits per digit | Link to binary |
-   |---|---|---|---|
-   | Binary | 2 | 1 | native |
-   | Octal | 8 | 3 | direct grouping |
-   | Hexadecimal | 16 | 4 | direct grouping |
-   | Decimal | 10 | — | needs conversion (BCD uses 4 bits per digit) |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Binary computer-এর নিজের পদ্ধতি। এটি বাদ।
+   - ধাপ ২: Octal-এর base 8 = 2 × 2 × 2। তাই একটি octal অঙ্ক মানে ঠিক 3টি bit। যেমন `101 110` লিখলে octal 56।
+   - ধাপ ৩: Hexadecimal-এর base 16 = 2 × 2 × 2 × 2। একটি অঙ্ক মানে ঠিক 4টি bit। যেমন `0010 1110` হলো 2E। তাই এই দুটিকে binary-রই অন্য চেহারা ধরা হয়।
+   - ধাপ ৪: Decimal-এর base 10। দুই-কে বারবার গুণ করে 10 হয় না (2, 4, 8, 16...)। তাই bit-এর দলের সঙ্গে এর সরাসরি মিল নেই, ভাগ-গুণ করে বদলাতে হয়। উত্তর **Decimal**।
+
+   আমরা keyboard-এ 46 লিখলে computer সেটা `101110` বানিয়ে কাজ করে, শেষে আবার 46 করে পর্দায় দেখায়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A) Binary-তেই computer কাজ করে।
+   - C) Octal: binary-র 3 bit করে নেওয়া ছোট রূপ।
+   - D) Hexadecimal: binary-র 4 bit করে নেওয়া ছোট রূপ, memory address লিখতে খুব ব্যবহার হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | System | Base | এক অঙ্কে কত bit |
+   |---|---|---|
+   | Binary | 2 | 1 |
+   | Octal | 8 | 3 |
+   | Hexadecimal | 16 | 4 |
+   | Decimal | 10 | ঠিক মেলে না, বদলাতে হয় |
+
+   - "Computer কোন পদ্ধতিতে কাজ করে?" এলে উত্তর Binary। প্রশ্নে "not" আছে কি না আগে দেখে নিন।
+   - কোনো decimal অঙ্ককে আলাদা করে 4 bit-এ লেখার পদ্ধতিকে বলে BCD।
 
    </blockquote>
    </details>
@@ -2746,19 +3539,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Binary.** A computer is built from switches that have only two states, ON and OFF, written as 1 and 0. So it works in the **binary** (base 2) number system.
+   **সঠিক উত্তর: (a) Binary।** Computer-এর সুইচগুলোর অবস্থা দুটি, চালু আর বন্ধ, তাই তার হিসাবও দুই অঙ্কের: 1 আর 0।
 
-   Inside a computer, transistors act as tiny switches. A switch is either on (high voltage) or off (low voltage). Two states fit perfectly with binary, which uses only two digits, 0 and 1. Every number, letter, picture and instruction is finally stored as a pattern of these bits. Two-state circuits are also simple and reliable, because it is easy to tell "high" from "low" even with some electrical noise.
+   **আগে বেসিকটা বুঝি**
 
-   - **(b) Decimal** — wrong. Decimal is used by humans; the computer converts it to binary.
-   - **(c) Octal** — wrong. Octal is only a short way for people to write binary (3 bits per digit).
-   - **(d) Hexadecimal** — wrong. Hex is also a short way to write binary (4 bits per digit), used for memory addresses and colour codes.
+   Computer-এর processor ও memory তৈরি হয় অসংখ্য **transistor** দিয়ে। Transistor এখানে ছোট একটি সুইচ। তার ভেতর দিয়ে হয় বেশি voltage থাকে, নয় কম। বেশি হলে লিখি 1, কম হলে 0।
 
-   **Remember for the exam**
+   শুধু 0 আর 1 দিয়ে সংখ্যা লেখার পদ্ধতির নাম **binary**, base 2।
 
-   - 1 bit = one binary digit; 4 bits = 1 nibble; 8 bits = 1 byte.
-   - 1 octal digit = 3 bits; 1 hex digit = 4 bits.
-   - Binary was made practical for computers through Boolean algebra (George Boole) and Claude Shannon's switching-circuit work.
+   **মনে রাখার সহজ উপায়**
+
+   ভাবুন, টর্চ জ্বালিয়ে দূরের বন্ধুকে সংকেত দেবেন। "জ্বলছে" আর "নিভে আছে" চেনা সহজ। কিন্তু আলোর 10টি মাত্রা দিয়ে 0 থেকে 9 বোঝাতে গেলে বন্ধু বারবার ভুল করবে।
+
+   Computer-এর বেলায়ও তাই। দুটি অবস্থা আলাদা করা সহজ, voltage একটু কমবেশি হলেও ভুল হয় না। এ কারণেই দশ অঙ্কের decimal না নিয়ে দুই অঙ্কের **binary** নেওয়া হয়েছে।
+
+   উদাহরণ: আপনি 5 লিখলে ভেতরে সেটি `101` (4 + 1)। আর 'A' অক্ষরটি জমা হয় 65 হিসেবে, অর্থাৎ `1000001`।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Decimal মানুষের পদ্ধতি। Computer নেওয়ার সময় একে binary-তে বদলায়, দেখানোর সময় আবার decimal করে।
+   - (c) Octal-এ মানুষ binary-কে 3 bit করে ছোট করে লেখে। `101 110` = 56।
+   - (d) Hexadecimal-এ 4 bit করে ছোট করা হয়। Memory address ও রঙের code (যেমন #FF0000) এভাবে লেখে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Bit = একটি 0 বা 1। 4 bit = 1 nibble, 8 bit = 1 byte।
+   - 1টি octal অঙ্ক = 3 bit, 1টি hexadecimal অঙ্ক = 4 bit।
+   - 0 ও 1 নিয়ে যুক্তির গণিতকে বলে Boolean algebra, George Boole-এর নামে। Logic gate এই নিয়মেই চলে।
+   - "Computer কোন পদ্ধতিতে কাজ করে **না**" এলে উত্তর decimal।
 
    </blockquote>
    </details>
@@ -2775,31 +3583,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) 7E0.** 2016 = 7×256 + 14×16 + 0×1, and 14 is written as E in hexadecimal, so $(2016)_{10} = (7E0)_{16}$.
+   **সঠিক উত্তর: (D) 7E0।** 2016-এর মধ্যে আছে 7টি 256 আর 14টি 16, বাকি কিছু থাকে না; 14-কে hexadecimal-এ লেখে E।
 
-   To convert decimal to hexadecimal, divide by 16 again and again and keep the remainders. Read the remainders from bottom to top.
+   **আগে বেসিকটা বুঝি**
 
-   ```text
-   2016 ÷ 16 = 126  remainder 0
-    126 ÷ 16 =   7  remainder 14 (E)
-      7 ÷ 16 =   0  remainder 7
-   Read upward: 7 E 0
-   ```
+   **Hexadecimal** মানে base 16। এক ঘরে 0 থেকে 15 পর্যন্ত বসে, আর 10 থেকে 15 লেখা হয় A, B, C, D, E, F দিয়ে। ডান দিক থেকে ঘরের দাম 1, 16, 256, 4096 (প্রতিবার 16 গুণ)।
 
-   Check: 7×256 = 1792, 14×16 = 224, and 1792 + 224 + 0 = 2016.
+   Decimal থেকে যাওয়ার নিয়ম: বারবার 16 দিয়ে ভাগ করুন, ভাগশেষগুলো লিখে রাখুন। প্রথম ভাগশেষ সবচেয়ে ডানের অঙ্ক, শেষ ভাগশেষ সবচেয়ে বাঁয়ের।
 
-   - **A) 5A0** — wrong. 5A0 = 1440.
-   - **B) 7A0** — wrong. 7A0 = 1952.
-   - **C) 5E0** — wrong. 5E0 = 1504.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   | ধাপ | ভাগ | ভাগফল | ভাগশেষ | অঙ্ক |
+   |---|---|---|---|---|
+   | ধাপ ১ | 2016 ÷ 16 | 126 | 0 | 0 |
+   | ধাপ ২ | 126 ÷ 16 | 7 | 14 | E |
+   | ধাপ ৩ | 7 ÷ 16 | 0 | 7 | 7 |
 
-   | Hex digit | A | B | C | D | E | F |
-   |---|---|---|---|---|---|---|
-   | Decimal | 10 | 11 | 12 | 13 | 14 | 15 |
+   নিচ থেকে উপরে পড়লে **7E0**।
 
-   - Hex place values: 1, 16, 256, 4096.
-   - Shortcut via binary: 2016 = `111 1110 0000`, and grouping in 4s gives `7 E 0`.
+   মিলিয়ে দেখি: 7 × 256 + 14 × 16 + 0 = 1792 + 224 = 2016।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A) 5A0 = 5 × 256 + 10 × 16 = 1440।
+   - B) 7A0 = 7 × 256 + 10 × 16 = 1952। 7 ঠিক আছে, কিন্তু 14-কে E না লিখে A লেখা হয়েছে।
+   - C) 5E0 = 5 × 256 + 14 × 16 = 1504।
+
+   **দ্রুত বাদ দেওয়ার উপায়:** 7 × 256 = 1792 আর 8 × 256 = 2048। 2016 এ দুটির মাঝে, তাই প্রথম অঙ্ক 7: A ও C বাদ। বাকি 2016 − 1792 = 224 = 14 × 16, তাই E।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - A = 10, B = 11, C = 12, D = 13, E = 14, F = 15।
+   - 16 দিয়ে নিঃশেষে ভাগ গেলে hexadecimal-এর শেষ অঙ্ক 0 হয়।
+   - 2016 = binary `111 1110 0000`; 4টি করে নিলেই 7, E, 0।
 
    </blockquote>
    </details>
@@ -2816,31 +3632,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) 1001.** 2 - 3 = -1. In 4-bit **sign-magnitude** form, -1 is a sign bit of 1 followed by the magnitude `001`, which is `1001`.
+   **সঠিক উত্তর: (D) 1001।** 2 − 3 = −1, আর বাঁয়ের bit-কে চিহ্ন ধরলে −1 লেখা হয় `1001`।
 
-   In **sign-magnitude** representation, the leftmost bit is the sign (0 = positive, 1 = negative) and the other bits hold the size (magnitude) of the number. So:
+   **আগে বেসিকটা বুঝি**
 
-   - +1 = `0 001` = `0001`
-   - -1 = `1 001` = `1001`
+   Computer-এ বিয়োগ চিহ্ন বসানোর জায়গা নেই, আছে শুধু 0 আর 1। তাহলে −1 রাখবে কীভাবে? সবচেয়ে সহজ উপায়ের নাম **sign-magnitude**:
 
-   The question does not say which signed form to use, but only option D is a valid way to write -1. In the other common forms, -1 would be `1110` (1's complement) or `1111` (2's complement), and neither is offered.
+   - সবচেয়ে বাঁয়ের bit হলো **sign** (চিহ্ন): 0 মানে +, 1 মানে −
+   - বাকি bit-গুলো **magnitude**, মানে সংখ্যাটি কত বড়
 
-   ![Sign-magnitude representation showing +0 and -0, where the leftmost bit is the sign bit and the remaining bits hold the magnitude](images/dld-sign-magnitude-two-zeros.png)
-   *Figure: Sign-magnitude form uses the leftmost bit as the sign. Source: GeeksforGeeks.*
+   4 bit-এ লিখলে:
 
-   - **A) 0001** — wrong. That is +1, but the answer is negative.
-   - **B) 1101** — wrong. That is -5 in sign-magnitude or -3 in 2's complement.
-   - **C) 0101** — wrong. That is +5.
-
-   **Remember for the exam**
-
-   | Form | -1 in 4 bits | Range in 4 bits | Two zeros? |
+   | সংখ্যা | sign | magnitude | পুরোটা |
    |---|---|---|---|
-   | Sign-magnitude | `1001` | -7 to +7 | yes (+0, -0) |
-   | 1's complement | `1110` | -7 to +7 | yes |
-   | 2's complement | `1111` | -8 to +7 | no |
+   | +1 | 0 | 001 | `0001` |
+   | −1 | 1 | 001 | `1001` |
 
-   - Computers actually subtract using 2's complement: 2 - 3 = `0010` + `1101` = `1111` = -1.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: "Subtract 3 **from** 2" মানে 2 − 3, 3 − 2 নয়। ফল −1।
+   - ধাপ ২: ঋণাত্মক, তাই প্রথম bit 1।
+   - ধাপ ৩: আকার 1, তাই বাকি তিন bit `001`।
+   - ধাপ ৪: একসাথে **1001**।
+
+   প্রশ্নে কোন পদ্ধতিতে লিখতে হবে বলা নেই। অন্য দুটি পদ্ধতিতে −1 হতো `1110` (1's complement) বা `1111` (2's complement)। এ দুটির কোনোটিই অপশনে নেই, তাই sign-magnitude ধরেই উত্তর D।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A) `0001` = +1। 3 − 2 করলে এটি আসে, "from" শব্দের ফাঁদ।
+   - B) `1101`: sign-magnitude-এ −5, আর 2's complement-এ −3।
+   - C) `0101` = +5, এটি 2 + 3-এর যোগফল।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | পদ্ধতি | −1 (4 bit) | সীমা (4 bit) | 0 কয়ভাবে লেখা যায় |
+   |---|---|---|---|
+   | Sign-magnitude | `1001` | −7 থেকে +7 | 2 (+0, −0) |
+   | 1's complement | `1110` | −7 থেকে +7 | 2 |
+   | 2's complement | `1111` | −8 থেকে +7 | 1 |
+
+   - 1's complement: +1-এর সব bit উল্টে দেওয়া। 2's complement: উল্টে তার সঙ্গে 1 যোগ।
+   - এখনকার computer বিয়োগ করে 2's complement-এ: 2 + (−3) = `0010` + `1101` = `1111` = −1।
 
    </blockquote>
    </details>
@@ -2857,25 +3689,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 510.** The bits are eight 1s followed by one 0, so the value is 256 + 128 + 64 + 32 + 16 + 8 + 4 + 2 = 510.
+   **সঠিক উত্তর: (c) 510।** সংখ্যাটিতে আটটি 1-এর পর একটি 0; ঘরের দামগুলো যোগ করলে 510।
 
-   Multiply each bit by its place value (a power of 2) and add:
+   **আগে বেসিকটা বুঝি**
 
-   $= 1(2^8) + 1(2^7) + 1(2^6) + 1(2^5) + 1(2^4) + 1(2^3) + 1(2^2) + 1(2^1) + 0(2^0)$
+   নিচের 2 মানে সংখ্যাটি **binary**। প্রতিটি অঙ্ক একটি **bit**। ডান দিক থেকে ঘরের দাম 1, 2, 4, 8 ... এভাবে দ্বিগুণ হয়। যে ঘরে 1, শুধু তার দাম যোগ হয়।
 
-   $= 256 + 128 + 64 + 32 + 16 + 8 + 4 + 2 + 0 = 510$
+   আগে bit গুনে নিন, এখানেই ভুল হয় বেশি: `111111110`-এ মোট **9টি** bit। তাই সবচেয়ে বাঁয়ের ঘরের দাম 256।
 
-   A faster way: nine 1s (`111111111`) equal $2^9 - 1 = 511$. Our number has 0 in the last place instead of 1, so it is 511 - 1 = **510**. Another view: `111111110` is `11111111` (255) shifted left by one place, and a left shift doubles the value: 255 × 2 = 510.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **(a) 256** — wrong. 256 is `100000000` (a single 1).
-   - **(b) 511** — wrong. That needs the last bit to be 1.
-   - **(d) 512** — wrong. 512 is `1000000000`, a 10-bit number.
+   | ঘরের দাম | 256 | 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1 |
+   |---|---|---|---|---|---|---|---|---|---|
+   | Bit | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 |
 
-   **Remember for the exam**
+   - ধাপ ১: 256 + 128 + 64 + 32 = 480
+   - ধাপ ২: 16 + 8 + 4 + 2 = 30
+   - ধাপ ৩: 480 + 30 = **510**
 
-   - n ones in a row = $2^n - 1$ (e.g. 8 ones = 255, 10 ones = 1023).
-   - Shifting left by one place multiplies by 2; shifting right divides by 2.
-   - An even number ends in 0 in binary.
+   **আরও সহজ উপায়:** সব bit 1 হলে মান হয় "পরের ঘরের দাম − 1"। ছোট উদাহরণে দেখুন: `111` = 4 + 2 + 1 = 7 = 8 − 1। তাই নয়টি 1 হলে 512 − 1 = 511। আমাদের সংখ্যায় শেষ bit-টি 0, অর্থাৎ 1 কম: 511 − 1 = 510।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 256 = `100000000`, শুধু প্রথম bit 1।
+   - (b) 511 = `111111111`, শেষ bit-ও 1। শেষের 0 চোখ এড়ালে এই ভুল হয়।
+   - (d) 512 = `1000000000`, এটি 10 bit-এর সংখ্যা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - পরপর n টি 1 = 2ⁿ − 1। যেমন 8টি 1 = 255, 10টি 1 = 1023।
+   - ডানে একটি 0 বসালে মান দ্বিগুণ: 255 = `11111111`, তাই `111111110` = 255 × 2 = 510।
+   - শেষ bit 0 হলে সংখ্যা জোড়। তাই 511 শুরুতেই বাদ।
 
    </blockquote>
    </details>
@@ -2892,33 +3736,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 3DB.** Group the bits in 4s from the right: `0011 1101 1011` = 3, D (13), B (11).
+   **সঠিক উত্তর: (b) 3DB।** ডান দিক থেকে 4টি করে bit নিলে তিনটি দল হয়, আর তাদের মান 3, D ও B।
 
-   One hexadecimal digit stands for exactly 4 bits, because $16 = 2^4$. So converting binary to hex is just grouping:
+   **আগে বেসিকটা বুঝি**
 
-   ```text
-   Binary:   1111011011
-   Pad left: 0011 1101 1011
-   Value:       3   13   11
-   Hex:         3    D    B
-   ```
+   **Hexadecimal**-এ 16টি অঙ্ক: 0 থেকে 9, তারপর A = 10, B = 11, C = 12, D = 13, E = 14, F = 15।
 
-   Always group from the **right-hand side**, and add zeros on the left of the last group if needed. Check: 3×256 + 13×16 + 11 = 768 + 208 + 11 = 987, and `1111011011` is also 987.
+   4টি bit-এ ঠিক 16 রকম মান হয় (`0000` = 0 থেকে `1111` = 15)। তাই প্রতি 4টি bit-এর জায়গায় একটি hexadecimal অঙ্ক বসিয়ে দেওয়া যায়, আলাদা ভাগ-গুণ লাগে না। প্রতি দলের ভেতরে ঘরের দাম 8, 4, 2, 1।
 
-   - **(a) 3BD** — wrong. The last two hex digits are swapped.
-   - **(c) 3CB** — wrong. The middle group `1101` is 13 (D), not 12 (C).
-   - **(d) 3DA** — wrong. The last group `1011` is 11 (B), not 10 (A).
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: `1111011011`-এ 10টি bit। **ডান দিক থেকে** 4টি করে কাটি: `11 1101 1011`।
+   - ধাপ ২: বাঁয়ের দলে মাত্র 2টি bit, সামনে দুটি 0 দিই: `0011`।
+   - ধাপ ৩: প্রতিটি দলের মান বের করি।
 
-   | Binary | Hex | Binary | Hex |
+   | দল | হিসাব | মান | অঙ্ক |
    |---|---|---|---|
-   | 1010 | A | 1101 | D |
-   | 1011 | B | 1110 | E |
-   | 1100 | C | 1111 | F |
+   | `0011` | 2 + 1 | 3 | 3 |
+   | `1101` | 8 + 4 + 1 | 13 | D |
+   | `1011` | 8 + 2 + 1 | 11 | B |
 
-   - Binary to octal: group in 3s instead. Here `001 111 011 011` = 1733 in octal.
-   - Grouping from the left instead of the right is the most common mistake.
+   উত্তর **3DB**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 3BD: শেষ দুই অঙ্ক উল্টে গেছে। `1101` ও `1011` দেখতে কাছাকাছি, তাই এই ভুল সহজ।
+   - (c) 3CB: মাঝের দল `1101` = 13 (D), কিন্তু C মানে 12 = `1100`।
+   - (d) 3DA: শেষ দল `1011` = 11 (B), কিন্তু A মানে 10 = `1010`। তাছাড়া সংখ্যাটি বিজোড়, শেষ অঙ্ক A (10) হতে পারে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `1010` A, `1011` B, `1100` C, `1101` D, `1110` E, `1111` F: এই ছয়টি মুখস্থ রাখুন।
+   - দল সবসময় ডান দিক থেকে। বাঁ দিক থেকে কাটলে `1111 0110 11` হয়ে F6... আসবে, যা ভুল।
+   - Octal চাইলে 3টি করে: `001 111 011 011` = 1733।
+   - Decimal-এ মান: 3 × 256 + 13 × 16 + 11 = 987।
 
    </blockquote>
    </details>
@@ -2937,31 +3788,50 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) NAND and NOR.** Each of these gates, used alone, can build NOT, AND and OR, and therefore any digital circuit. That is why they are called **universal gates**.
+   **সঠিক উত্তর: (b) NAND and NOR।** এই দুটির যেকোনো একটি দিয়েই NOT, AND, OR সব বানানো যায়, তাই এদের নাম universal gate।
 
-   A **universal gate** is a gate that can make every other gate without help from any other gate type. Every Boolean function can be written using AND, OR and NOT. So if one gate type can make those three, it can make anything.
+   **আগে বেসিকটা বুঝি**
 
-   - **NAND** = NOT of AND, output $\overline{A \cdot B}$. Tie its two inputs together and you get NOT.
-   - **NOR** = NOT of OR, output $\overline{A + B}$. Tie its inputs together and you also get NOT.
+   **Logic gate** একটি ছোট circuit। এর input-এ 0 বা 1 দেওয়া হয়, নিয়ম মেনে output-এ 0 বা 1 আসে। মূল gate তিনটি:
 
-   Factories like them because a whole chip can be built from one cheap, simple gate type.
+   - **AND**: সব input 1 হলে output 1
+   - **OR**: যেকোনো একটি input 1 হলে output 1
+   - **NOT**: input উল্টে দেয়, 0 হলে 1, 1 হলে 0
 
-   ![Symbols, Boolean functions and truth tables of AND, OR, NOT, buffer, NAND, NOR, XOR and XNOR gates](images/dld-logic-gates-symbols-truth-tables.webp)
-   *Figure: Basic and derived logic gates with their truth tables. Source: GeeksforGeeks.*
+   বাকি দুটি এদের উল্টো:
 
-   - **(a) AND and OR** — wrong. They cannot make NOT, so they are not universal.
-   - **(c) XOR and XNOR** — wrong. They cannot make AND or OR by themselves.
-   - **(d) NOT and NAND** — wrong as a pair. NAND is universal, but NOT is not; NOT alone cannot make AND or OR.
+   - **NAND** = AND করে ফল উল্টানো, $\overline{A \cdot B}$
+   - **NOR** = OR করে ফল উল্টানো, $\overline{A + B}$
 
-   **Remember for the exam**
+   যেকোনো digital circuit AND, OR, NOT দিয়ে বানানো যায়। তাই যে gate একাই এই তিনটি বানাতে পারে, সে একাই সব পারে। তাকে বলে **universal gate**।
 
-   | Gate to build | NAND gates needed | NOR gates needed |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ![শুধু NAND দিয়ে NOT (1টি), AND (2টি) ও OR (3টি) gate বানানো](images/dld-nand-builds-not-and-or-0072.svg)
+   *উপরের সারিটি আগে দেখুন: NAND-এর দুই input জোড়া দিলেই NOT।*
+
+   - ধাপ ১: NAND-এর দুই input-এ একই A দিলে output $\overline{A \cdot A}$ = $\bar{A}$। এটাই NOT।
+   - ধাপ ২: NAND-এর পরে এই NOT বসালে উল্টানো ফল আবার সোজা হয়, হয় AND।
+   - ধাপ ৩: আগে A ও B উল্টে তারপর NAND করলে হয় OR।
+   - ধাপ ৪: NOR দিয়েও একইভাবে তিনটি হয়। তাই উত্তর NAND ও NOR।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) AND ও OR কখনো উল্টাতে পারে না। সব input 1 দিলে এদের output 1-ই থাকে, তাই NOT বানানো যায় না।
+   - (c) XOR ও XNOR দিয়ে AND বা OR বানানো যায় না।
+   - (d) NAND ঠিক আছে, কিন্তু NOT নয়। NOT-এর input একটিই, দুটি সংকেত মেলানোর উপায় নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | বানাতে চাই | NAND লাগে | NOR লাগে |
    |---|---|---|
    | NOT | 1 | 1 |
    | AND | 2 | 3 |
    | OR | 3 | 2 |
    | XOR | 4 | 5 |
    | XNOR | 5 | 4 |
+
+   - AND ও OR-এর সংখ্যা NAND আর NOR-এ উল্টে যায়, XOR ও XNOR-এও তাই।
 
    </blockquote>
    </details>
@@ -2978,28 +3848,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 1.** (1 AND 0) = 0 and (1 AND 1) = 1, so 0 OR 1 = 1.
+   **সঠিক উত্তর: (b) 1।** দ্বিতীয় bracket-এর ফল 1, আর OR-এ একটি 1 থাকলেই ফল 1।
 
-   Work from the inside out, just as with brackets in ordinary arithmetic:
+   **আগে বেসিকটা বুঝি**
 
-   ```text
-   Step 1: 1 AND 0 = 0   (AND is 1 only when both inputs are 1)
-   Step 2: 1 AND 1 = 1
-   Step 3: 0 OR 1  = 1   (OR is 1 when at least one input is 1)
-   ```
+   এখানে দুটি **logic operation** আছে, যাতে মান শুধু 0 (মিথ্যা) বা 1 (সত্য):
 
-   In Boolean algebra this is $1\cdot0 + 1\cdot1 = 0 + 1 = 1$. Here "+" means OR and "·" means AND, not ordinary addition and multiplication.
+   - **AND** ("এবং"): **দুটিই** 1 হলে ফল 1, নইলে 0
+   - **OR** ("অথবা"): **অন্তত একটি** 1 হলে ফল 1, দুটিই 0 হলে 0
 
-   - **(a) 0** — wrong. OR gives 0 only when both inputs are 0, but the second bracket is 1.
-   - **(c) Null** — wrong. Boolean logic has only two values, 0 and 1; there is no null.
-   - **(d) -1** — wrong. Negative numbers do not exist in Boolean values.
+   প্রশ্নের প্রথম bracket-এ সংখ্যা 0-এর জায়গায় ইংরেজি অক্ষর "O" ছাপা হয়েছে। এটি ছাপার ভুল, 0 ধরে পড়ুন।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - Order of operations: NOT first, then AND, then OR (like minus sign, multiply, add).
-   - AND: $A\cdot0 = 0$, $A\cdot1 = A$.
-   - OR: $A + 1 = 1$, $A + 0 = A$.
-   - The question writes "O" (letter) for "0" (zero); read it as zero.
+   সাধারণ অঙ্কের মতোই bracket-এর ভেতরের কাজ আগে।
+
+   - ধাপ ১: `1 AND 0`: দুটিই 1 নয়, তাই 0।
+   - ধাপ ২: `1 AND 1`: দুটিই 1, তাই 1।
+   - ধাপ ৩: এখন আছে `0 OR 1`। একটি 1 আছে, তাই ফল **1**।
+
+   Boolean algebra-র ভাষায় একই জিনিস লেখা হয় 1·0 + 1·1 = 0 + 1 = 1। এখানে "·" মানে AND আর "+" মানে OR, সাধারণ গুণ-যোগ নয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 0 হতো যদি দুটি bracket-ই 0 হতো। মাঝের OR-কে AND ভেবে ফেললেও 0 আসে।
+   - (c) Null মানে "কোনো মান নেই", এটি database-এর ধারণা। Logic gate-এর output সবসময় 0 বা 1।
+   - (d) −1: logic-এ ঋণাত্মক মান নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Bracket না থাকলে ক্রম: আগে NOT, তারপর AND, শেষে OR।
+   - A AND 0 = 0, A AND 1 = A।
+   - A OR 1 = 1, A OR 0 = A।
+   - OR দিয়ে জোড়া লম্বা রাশিতে কোনো একটি অংশ 1 পেলেই থামুন, পুরো ফল 1।
 
    </blockquote>
    </details>
@@ -3016,26 +3897,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) XOR.** The XOR (exclusive OR) gate outputs 1 only when its two inputs are different, and 0 when they are the same.
+   **সঠিক উত্তর: (c) XOR।** দুটি input আলাদা হলে তবেই XOR-এর output 1, একই হলে 0।
 
-   XOR means "one or the other, but not both". Its Boolean expression is $X = \bar{A}B + A\bar{B}$, written in short as $A \oplus B$. It works like a "difference detector": it says 1 whenever the inputs disagree.
+   **আগে বেসিকটা বুঝি**
 
-   ![XOR gate symbol with inputs A and B and its truth table, output A'B + AB'](images/dld-xor-gate-symbol-truth-table.webp)
-   *Figure: XOR gate symbol and truth table. Source: GeeksforGeeks.*
+   **Logic gate** একটি ছোট circuit, যা input-এর 0 ও 1 দেখে নিয়ম অনুযায়ী output-এ 0 বা 1 দেয়। কোন input-এ কোন output, তার পুরো তালিকাকে বলে **truth table**।
 
-   - **(a) AND** — wrong. AND gives 1 only when both inputs are 1 (the same), not when they differ.
-   - **(b) OR** — wrong. OR gives 1 for differing inputs, but also for 1,1, so it is not "only if different".
-   - **(d) NAND** — wrong. NAND gives 1 for 0,0 too, where the inputs are the same.
+   **XOR** মানে exclusive OR। Exclusive মানে "শুধু একটি": দুটির একটি 1 হবে, দুটি একসাথে নয়।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Gate | Output is 1 when... | Other name |
-   |---|---|---|
-   | XOR | inputs are different | anti-coincidence gate, odd-parity detector |
-   | XNOR | inputs are the same | coincidence gate, equality detector |
+   চারটি অপশনের truth table পাশাপাশি রাখি:
 
-   - XOR is used in half adders (sum bit), parity generators and comparators.
-   - A half adder: Sum = $A \oplus B$, Carry = $A \cdot B$.
+   | A | B | Input কেমন | AND | OR | XOR | NAND |
+   |---|---|---|---|---|---|---|
+   | 0 | 0 | একই | 0 | 0 | **0** | 1 |
+   | 0 | 1 | আলাদা | 0 | 1 | **1** | 1 |
+   | 1 | 0 | আলাদা | 0 | 1 | **1** | 1 |
+   | 1 | 1 | একই | 1 | 1 | **0** | 0 |
+
+   - ধাপ ১: প্রশ্ন চায় "আলাদা" লেখা দুটি row-তে 1, আর "একই" লেখা দুটি row-তে 0।
+   - ধাপ ২: প্রশ্নের "only" শব্দটি জরুরি: আলাদা হলে 1 দিলেই চলবে না, একই হলে 0 দিতেও হবে।
+   - ধাপ ৩: চারটি row-ই মেলে শুধু **XOR** column-এ।
+
+   বাস্তব উদাহরণ সিঁড়ির বাতি, যার নিচে ও উপরে দুটি সুইচ। দুই সুইচ দুই অবস্থায় থাকলে বাতি জ্বলে, একই অবস্থায় থাকলে নেভে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) AND 1 দেয় শুধু 1, 1-এ, যেখানে input দুটি একই।
+   - (b) OR আলাদা input-এ 1 দেয় ঠিকই, কিন্তু 1, 1-এও 1 দেয়।
+   - (d) NAND আলাদা input-এ 1 দেয়, কিন্তু 0, 0-তেও 1 দেয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - XOR লেখা হয় $A \oplus B = \bar{A}B + A\bar{B}$।
+   - উল্টো gate **XNOR**: input **একই** হলে 1।
+   - XOR-এর আরেক নাম anti-coincidence gate, XNOR-এর coincidence gate।
+   - Half adder (দুটি bit যোগ করার circuit)-এ Sum = A ⊕ B, Carry = A · B।
 
    </blockquote>
    </details>
@@ -3052,28 +3950,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) XOR.** The XOR gate is called the **anti-coincidence** gate because its output is 1 only when the inputs do *not* coincide (are not equal).
+   **সঠিক উত্তর: (c) XOR।** Input দুটি না মিললে XOR 1 দেয়, আর "anticoincidence" মানেই না-মেলা।
 
-   "Coincide" means "match" or "happen together". For a 2-input XOR:
+   **আগে বেসিকটা বুঝি**
 
-   | A | B | XOR | XNOR |
-   |---|---|---|---|
-   | 0 | 0 | 0 | 1 |
-   | 0 | 1 | 1 | 0 |
-   | 1 | 0 | 1 | 0 |
-   | 1 | 1 | 0 | 1 |
+   শব্দটা ভাঙলেই উত্তর বেরিয়ে আসে:
 
-   XOR gives 1 for the non-matching rows, so it detects "anti-coincidence". XNOR gives 1 for the matching rows, so it is the **coincidence** gate (also called the equivalence gate).
+   - **Coincidence** = মিলে যাওয়া, একই সঙ্গে একই ঘটনা
+   - **Anti** = বিপরীত
+   - **Anticoincidence** = না মেলা
 
-   - **(a) NOR** — wrong. NOR is 1 only when all inputs are 0; it is a universal gate, not the anti-coincidence gate.
-   - **(b) XNOR** — wrong. XNOR is the opposite: the coincidence (equality) gate.
-   - **(d) OR** — wrong. OR is 1 for 1,1 as well, where the inputs match.
+   তাই খুঁজতে হবে এমন **logic gate** (0 ও 1 নিয়ে কাজ করা ছোট circuit), যা দুটি input না মিললে 1 দিয়ে জানিয়ে দেয়।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - XOR = anti-coincidence = inequality detector = odd-parity function.
-   - XNOR = coincidence = equivalence = equality detector = even-parity function.
-   - XNOR = NOT of XOR: $\overline{A \oplus B} = AB + \bar{A}\bar{B}$.
+   | A | B | মিলেছে? | XOR | XNOR |
+   |---|---|---|---|---|
+   | 0 | 0 | হ্যাঁ | 0 | 1 |
+   | 0 | 1 | না | **1** | 0 |
+   | 1 | 0 | না | **1** | 0 |
+   | 1 | 1 | হ্যাঁ | 0 | 1 |
+
+   - ধাপ ১: "না" লেখা দুটি row-তে XOR = 1, "হ্যাঁ" লেখা row-তে 0।
+   - ধাপ ২: অর্থাৎ XOR না-মেলা ধরে, তাই সে **anticoincidence gate**।
+   - ধাপ ৩: XNOR ঠিক উল্টো, মিললে 1। তাই সে **coincidence gate**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) NOR 1 দেয় শুধু সব input 0 হলে, অর্থাৎ input মেলার একটি ক্ষেত্রে।
+   - (b) XNOR হলো coincidence gate, একদম বিপরীত নাম। "Anti" চোখ এড়ালে এই ভুলটি হয়।
+   - (d) OR 0, 1 ও 1, 0-তে 1 দেয়, কিন্তু 1, 1-এও দেয়, যেখানে input মিলে গেছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Gate | কখন 1 | অন্য নাম |
+   |---|---|---|
+   | XOR | input আলাদা | anticoincidence gate, inequality detector |
+   | XNOR | input একই | coincidence gate, equivalence gate, equality detector |
+
+   - XNOR = XOR-এর output উল্টানো: $\overline{A \oplus B} = AB + \bar{A}\bar{B}$।
+   - অনেকগুলো input হলে XOR 1 দেয় যখন 1-এর সংখ্যা বিজোড়। তাই parity (1-এর সংখ্যা জোড় না বিজোড়) পরীক্ষায় XOR লাগে।
 
    </blockquote>
    </details>
@@ -3090,26 +4006,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) NAND.** NAND is a **universal gate**: AND, OR and NOT can all be built using NAND gates only, so any digital circuit can be made from NAND alone.
+   **সঠিক উত্তর: (a) NAND।** শুধু NAND gate জোড়া দিয়েই AND, OR, NOT সব বানানো যায়, তাই NAND universal।
 
-   NAND means NOT-AND. Its output is $\overline{A \cdot B}$, which is 0 only when all inputs are 1. Using only NAND gates:
+   **আগে বেসিকটা বুঝি**
 
-   - **NOT:** tie both inputs together: $\overline{A \cdot A} = \bar{A}$ (1 gate).
-   - **AND:** a NAND followed by a NAND-inverter (2 gates).
-   - **OR:** invert each input with a NAND, then NAND them: $\overline{\bar{A}\cdot\bar{B}} = A + B$ (3 gates, by De Morgan's law).
+   **Logic gate** হলো 0 ও 1 নিয়ে কাজ করা ছোট circuit। যেকোনো digital circuit তিনটি কাজ দিয়ে বানানো যায়: AND, OR আর NOT (উল্টানো)। যে gate একাই এই তিনটি কাজ করে দিতে পারে, তাকে বলে **universal gate**।
 
-   ![OR gate made from three NAND gates: two NANDs invert A and B, and a third NAND gives (A'.B')' = A + B](images/dld-or-gate-using-nand.png)
-   *Figure: OR gate built from NAND gates only. Source: GeeksforGeeks.*
+   **NAND** মানে NOT-AND: আগে AND, তারপর ফল উল্টানো।
 
-   - **(b) AND** — wrong. AND cannot produce an inverted (NOT) output.
-   - **(c) OR** — wrong. OR also cannot produce NOT.
-   - **(d) NOT** — wrong. NOT has only one input, so it cannot combine signals into AND or OR.
+   | A | B | AND | NAND |
+   |---|---|---|---|
+   | 0 | 0 | 0 | 1 |
+   | 0 | 1 | 0 | 1 |
+   | 1 | 0 | 0 | 1 |
+   | 1 | 1 | 1 | 0 |
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - The only two universal gates are **NAND** and **NOR**.
-   - AND, OR, NOT are the *basic* gates; XOR and XNOR are *derived* (special) gates.
-   - De Morgan: $\overline{AB} = \bar{A} + \bar{B}$ and $\overline{A+B} = \bar{A}\bar{B}$ — these laws are why NAND and NOR are universal.
+   NAND দিয়ে তিনটি কাজ হয় কি না দেখি।
+
+   - ধাপ ১, NOT: দুই input-এ একই A দিন। টেবিলের প্রথম ও শেষ row দেখুন: 0, 0 দিলে 1, আর 1, 1 দিলে 0। উল্টে গেল, 1টি NAND-এই।
+   - ধাপ ২, AND: NAND তো উল্টানো AND। আরেকটি NAND দিয়ে আবার উল্টে দিলে সোজা AND, মোট 2টি।
+   - ধাপ ৩, OR: A ও B আলাদা করে উল্টে নিয়ে NAND করুন, মোট 3টি। যাচাই: A = 1, B = 0 হলে উল্টে 0 ও 1, এদের NAND = 1। আর দুটিই 0 হলে উল্টে 1 ও 1, NAND = 0। এটাই OR।
+
+   তিনটিই হলো, তাই NAND universal।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) AND দিয়ে উল্টানো যায় না। সব input 1 হলে output 1-ই আসবে।
+   - (c) OR-এরও একই সমস্যা, NOT বানানো যায় না।
+   - (d) NOT-এর input মাত্র একটি। দুটি সংকেত মিলিয়ে সিদ্ধান্ত নেওয়া তার পক্ষে সম্ভব নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Universal gate দুটি: **NAND** ও **NOR**। অপশনে যেটি থাকবে সেটিই উত্তর।
+   - AND, OR, NOT হলো basic gate। XOR, XNOR এদের থেকে তৈরি।
+   - OR বানানোর সূত্রের নাম **De Morgan's law**: $\overline{A \cdot B} = \bar{A} + \bar{B}$ এবং $\overline{A + B} = \bar{A} \cdot \bar{B}$।
 
    </blockquote>
    </details>
@@ -3126,32 +4058,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 1.** Join both inputs of a single NAND gate together. The output is $\overline{A \cdot A} = \bar{A}$, which is a NOT gate (inverter).
+   **সঠিক উত্তর: (a) 1।** একটি NAND gate-এর দুই input একসাথে জুড়ে দিলেই সেটি inverter হয়ে যায়।
 
-   An **inverter** (NOT gate) flips its input: 0 becomes 1 and 1 becomes 0. A 2-input NAND gives 0 only when both inputs are 1. If both inputs carry the same signal A:
+   **আগে বেসিকটা বুঝি**
 
-   | A | Inputs (A, A) | NAND output |
+   - **Inverter** হলো NOT gate-এর আরেক নাম। Input যা দেবেন, output তার উল্টো: 0 দিলে 1, 1 দিলে 0।
+   - **NAND** gate-এর input দুটি। দুটিই 1 হলে output 0, অন্য সব ক্ষেত্রে 1।
+
+   প্রশ্নে "make **in** inverter" ছাপা আছে, পড়তে হবে "make **an** inverter"।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   সমস্যা হলো NAND-এর input দুটি, inverter-এর একটি। সমাধান সহজ: একই তার দুই input-এ লাগিয়ে দিন।
+
+   ![NAND-এর দুই input জোড়া: A = 0 দিলে output 1, A = 1 দিলে output 0](images/dld-nand-as-inverter-0077.svg)
+   *দুই দিকের input আর output মেলান, প্রতিবারই উল্টো।*
+
+   - ধাপ ১: A = 0 হলে দুই input-ই 0। NAND দেয় 1।
+   - ধাপ ২: A = 1 হলে দুই input-ই 1। NAND দেয় 0।
+   - ধাপ ৩: দুই ক্ষেত্রেই output হলো A-র উল্টো, অর্থাৎ $\overline{A \cdot A} = \bar{A}$। লাগল মাত্র **1টি** NAND।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) 2টি NAND লাগে **AND** বানাতে: একটি NAND, তারপর তার ফল উল্টাতে আরেকটি।
+   - (c) 3টি লাগে **OR** বানাতে।
+   - (d) 4টি লাগে **XOR** (বা NOR) বানাতে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | বানাতে চাই | NAND লাগে | NOR লাগে |
    |---|---|---|
-   | 0 | 0, 0 | 1 |
-   | 1 | 1, 1 | 0 |
-
-   That is exactly the NOT truth table, using just **one** gate. (Another way: tie one input to logic 1, because $\overline{A \cdot 1} = \bar{A}$.)
-
-   - **(b) 2** — wrong. Two NAND gates are needed for an AND gate, not for an inverter.
-   - **(c) 3** — wrong. Three NAND gates are needed for an OR gate.
-   - **(d) 4** — wrong. Four NAND gates are needed for an XOR gate.
-
-   **Remember for the exam**
-
-   | Gate | Min. NAND gates | Min. NOR gates |
-   |---|---|---|
-   | NOT | 1 | 1 |
+   | NOT (inverter) | 1 | 1 |
    | AND | 2 | 3 |
    | OR | 3 | 2 |
-   | NOR | 4 | 1 |
-   | NAND | 1 | 4 |
    | XOR | 4 | 5 |
    | XNOR | 5 | 4 |
+
+   - আরেকভাবেও inverter হয়: NAND-এর একটি input সবসময় 1 রেখে অন্যটিতে A দিন, কারণ $\overline{A \cdot 1} = \bar{A}$।
+   - NOR দিয়েও 1টিতেই হয়, দুই input জুড়ে।
 
    </blockquote>
    </details>
@@ -3168,35 +4112,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 1.** A NAND gate gives 0 only when **all** its inputs are 1. If even one input is 0, the output is 1.
+   **সঠিক উত্তর: (খ) ১।** NAND gate-এর output 0 হতে হলে সব input 1 লাগে; একটি 0 থাকলেই output 1।
 
-   **NAND** means NOT-AND. It first does AND and then inverts the result. For three inputs, $Y = \overline{A \cdot B \cdot C}$. If one input is 0, the AND part becomes 0 (because anything × 0 = 0), and inverting 0 gives **1**. The other two inputs do not matter.
+   **আগে বেসিকটা বুঝি**
 
-   | A | B | C | A·B·C | Y = NAND |
+   **NAND** নামটি এসেছে NOT + AND থেকে। কাজ করে দুই ধাপে:
+
+   - প্রথমে **AND**: সব input 1 কি না দেখে। সব 1 হলে 1, নইলে 0।
+   - তারপর **NOT**: সেই ফলটি উল্টে দেয়।
+
+   "৩ ইনপুট বিশিষ্ট" মানে input তিনটি, ধরি A, B, C। Output $Y = \overline{A \cdot B \cdot C}$; উপরের দাগটি মানে উল্টানো।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: ধরি A = 0। B ও C কত, প্রশ্নে বলা নেই।
+   - ধাপ ২: AND অংশ: 0 · B · C। গুণের মতোই, একটি 0 থাকলে ফল 0। তাই B ও C জানার দরকারই হলো না।
+   - ধাপ ৩: NOT অংশ: 0 উল্টে **1**।
+
+   | A | B | C | AND | NAND |
    |---|---|---|---|---|
-   | 0 | x | x | 0 | 1 |
+   | 0 | যা-ই হোক | যা-ই হোক | 0 | **1** |
    | 1 | 1 | 1 | 1 | 0 |
 
-   (x = 0 or 1, "don't care".)
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Why the other options are wrong**
+   - ক. ০ আসে AND gate-এ। NAND-এর শেষের উল্টানোটা ভুলে গেলে এই উত্তর আসে।
+   - গ. ৩ হলো input-এর সংখ্যা। Gate-এর output শুধু 0 বা 1 হতে পারে।
+   - ঘ. "কোনটিই নয়" ঠিক নয়, কারণ ১ অপশনে আছে।
 
-   - (ক) 0 — needs all three inputs to be 1.
-   - (গ) 3 — a logic gate output can only be 0 or 1.
-   - (ঘ) none of these — (খ) is correct.
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   **Remember for the exam**
+   | Gate | কখন output 1 |
+   |---|---|
+   | AND | সব input 1 |
+   | OR | যেকোনো একটি input 1 |
+   | NAND | যেকোনো একটি input 0 |
+   | NOR | সব input 0 |
 
-   | Gate | Output is 1 when… | Output is 0 when… |
-   |---|---|---|
-   | AND | all inputs 1 | any input 0 |
-   | OR | any input 1 | all inputs 0 |
-   | NAND | any input 0 | all inputs 1 |
-   | NOR | all inputs 0 | any input 1 |
-   | XOR | odd number of 1s | even number of 1s |
-
-   - NAND and NOR are **universal gates**: any circuit can be built using only one of them.
-   - A NAND with its inputs tied together works as a NOT gate.
+   - Input 2, 3 বা 8 যতটিই হোক, এই নিয়ম একই থাকে।
+   - 3 input-এ মোট 2³ = 8টি অবস্থা। NAND তার 7টিতেই 1 দেয়, শুধু 1, 1, 1-এ 0।
 
    </blockquote>
    </details>
@@ -3213,31 +4167,48 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) 1.** A NAND gate gives 0 only when **all** of its inputs are 1. If even one input is 0, the output is 1, no matter how many inputs the gate has.
+   **সঠিক উত্তর: (গ) 1।** একটি input 0 হলে সব input আর 1 থাকল না, আর তখন NAND-এর output 1-ই হয়।
 
-   A 3-input NAND computes $Y = \overline{A \cdot B \cdot C}$. If any input is 0, then $A \cdot B \cdot C = 0$ (AND with 0 is always 0). The NOT of 0 is 1, so $Y = 1$. The value of the other two inputs does not matter.
+   **আগে বেসিকটা বুঝি**
 
-   | A | B | C | A·B·C | NAND |
+   **AND** gate-কে ভাবুন একটি দরজা, যাতে তিনটি তালা। তিনটিই খোলা (1) হলে তবে দরজা খোলে (1)। একটি বন্ধ (0) থাকলে দরজা বন্ধ (0)।
+
+   **NAND** হলো AND-এর ঠিক উল্টো ফল (NOT-AND)। AND যেখানে 0 দেয়, NAND সেখানে 1 দেয়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   একটি input 0 ধরে বাকি দুটির সব সম্ভাবনা লিখে দেখি:
+
+   | A | B | C | AND | NAND |
    |---|---|---|---|---|
-   | 0 | x | x | 0 | 1 |
-   | 1 | 1 | 1 | 1 | 0 |
+   | 0 | 0 | 0 | 0 | **1** |
+   | 0 | 0 | 1 | 0 | **1** |
+   | 0 | 1 | 0 | 0 | **1** |
+   | 0 | 1 | 1 | 0 | **1** |
 
-   (x means "either 0 or 1".)
+   - ধাপ ১: A = 0 স্থির, B ও C চার রকম হতে পারে।
+   - ধাপ ২: চারটিতেই AND = 0, কারণ একটি তালা বন্ধ।
+   - ধাপ ৩: উল্টালে চারটিতেই **1**। বাকি input-এর মান জানার দরকার নেই।
 
-   - **(ক) 0** — wrong. A NAND output is 0 only when all three inputs are 1.
-   - **(খ) 3** — wrong. A logic gate output is only 0 or 1; 3 is not a valid logic level.
-   - **(ঘ) None of these** — wrong, because 1 is correct.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
+   - ক. 0 দিত AND gate। NAND 0 দেয় শুধু তিনটি input-ই 1 হলে।
+   - খ. 3 হলো input কয়টি তার সংখ্যা। Output কখনো 0 ও 1-এর বাইরে যায় না।
+   - ঘ. ঠিক উত্তর 1 অপশনে আছে, তাই "কোনোটিই নয়" হবে না।
 
-   | Gate | One input fixes the output... |
-   |---|---|
-   | AND | any input 0 → output 0 |
-   | NAND | any input 0 → output 1 |
-   | OR | any input 1 → output 1 |
-   | NOR | any input 1 → output 0 |
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - The input value that fixes the output is called the gate's *controlling value*: 0 for AND/NAND, 1 for OR/NOR.
+   কোনো কোনো gate-এ একটি input-ই output ঠিক করে দেয়, বাকিগুলো যা-ই হোক:
+
+   | Gate | যে input একাই যথেষ্ট | তখন output |
+   |---|---|---|
+   | AND | 0 | 0 |
+   | NAND | 0 | 1 |
+   | OR | 1 | 1 |
+   | NOR | 1 | 0 |
+
+   - এই মানটিকে বলে gate-এর **controlling value**: AND ও NAND-এর জন্য 0, OR ও NOR-এর জন্য 1।
+   - XOR-এ এমন কোনো মান নেই, সেখানে সব input জানতে হয়।
 
    </blockquote>
    </details>
@@ -3254,22 +4225,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) NAND, NOR.** NAND and NOR are the only two universal gates. Each one alone can build NOT, AND and OR, and so any logic circuit.
+   **সঠিক উত্তর: (d) NAND, NOR।** এই দুটির প্রতিটি একাই অন্য সব gate বানাতে পারে।
 
-   A **universal gate** is one that can make all other gates without using any other gate type. Both NAND and NOR have an inverting output, which lets them build NOT (by tying inputs together). With NOT available, De Morgan's laws let them build AND and OR too:
+   **আগে বেসিকটা বুঝি**
 
-   - From NAND: $\overline{\bar{A}\cdot\bar{B}} = A + B$ (OR).
-   - From NOR: $\overline{\bar{A}+\bar{B}} = A \cdot B$ (AND).
+   **Logic gate** 0 ও 1 নিয়ে সিদ্ধান্ত নেওয়া ছোট circuit। সব digital circuit-এর মূল উপাদান তিনটি: AND, OR, NOT। কোনো gate একাই যদি এই তিনটি বানাতে পারে, অন্য কারও সাহায্য ছাড়া, তাকে বলে **universal gate**।
 
-   - **(a) NAND, XOR** — wrong. NAND is universal, but XOR is not; XOR alone cannot make AND or OR.
-   - **(b) NOR, XOR** — wrong. XOR is not universal.
-   - **(c) NOR, OR** — wrong. OR is not universal because it cannot produce NOT.
+   তাহলে কোনো gate-এর universal হতে দুটি গুণ লাগে:
 
-   **Remember for the exam**
+   - **উল্টাতে** পারা (NOT-এর কাজ)
+   - দুটি input **মিলিয়ে** AND বা OR-এর মতো ফল দিতে পারা
 
-   - Basic gates: AND, OR, NOT. Universal gates: NAND, NOR. Exclusive (special) gates: XOR, XNOR.
-   - NAND = "negative-OR" ($\overline{AB} = \bar{A}+\bar{B}$); NOR = "negative-AND" ($\overline{A+B} = \bar{A}\bar{B}$).
-   - Most TTL ICs are built around NAND (e.g. 7400 is a quad 2-input NAND); 7402 is a quad 2-input NOR.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   | Gate | উল্টাতে পারে? | AND/OR বানাতে পারে? | Universal? |
+   |---|---|---|---|
+   | NAND | হ্যাঁ | হ্যাঁ | **হ্যাঁ** |
+   | NOR | হ্যাঁ | হ্যাঁ | **হ্যাঁ** |
+   | OR | না | নিজে OR, কিন্তু AND পারে না | না |
+   | XOR | হ্যাঁ, একটি input 1 রাখলে | না | না |
+
+   - ধাপ ১: NAND = AND + উল্টানো, NOR = OR + উল্টানো। দুই গুণই নামের মধ্যেই আছে।
+   - ধাপ ২: জোড়ায় দুটিই universal এমন অপশন শুধু **NAND, NOR**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) NAND ঠিক, কিন্তু XOR দিয়ে AND বা OR হয় না।
+   - (b) NOR ঠিক, XOR নয়।
+   - (c) NOR ঠিক, কিন্তু OR উল্টাতে পারে না; সব input 1 দিলে OR-এর output 1-ই থাকে।
+
+   তিনটি অপশনেই একটি করে ঠিক gate ঢোকানো আছে, যাতে তাড়াহুড়ায় ভুল হয়। দুটিই মিলিয়ে দেখুন।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Basic gate: AND, OR, NOT। Universal gate: NAND, NOR। Exclusive gate: XOR, XNOR।
+   - NAND বা NOR-এর দুই input জুড়ে দিলে হয় NOT।
+   - De Morgan's law: $\overline{A \cdot B} = \bar{A} + \bar{B}$, আর $\overline{A + B} = \bar{A} \cdot \bar{B}$।
+   - IC নম্বর: 7400-এ চারটি 2-input NAND, 7402-এ চারটি 2-input NOR।
 
    </blockquote>
    </details>
@@ -3286,29 +4278,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) NOR gate.** A NOR gate's output is HIGH only when every input is LOW. So if any one input goes HIGH, the output goes LOW.
+   **সঠিক উত্তর: (গ) NOR gate।** NOR-এর যেকোনো একটি input HIGH হলেই output LOW হয়ে যায়।
 
-   NOR means NOT-OR: $Y = \overline{A + B}$. An OR gate becomes 1 as soon as any input is 1. NOR inverts that, so as soon as any input is 1 (HIGH), the NOR output is 0 (LOW).
+   **আগে বেসিকটা বুঝি**
 
-   | A | B | OR | NOR |
-   |---|---|---|---|
-   | 0 | 0 | 0 | **1** |
-   | 0 | 1 | 1 | 0 |
-   | 1 | 0 | 1 | 0 |
-   | 1 | 1 | 1 | 0 |
+   Digital circuit-এ **HIGH** মানে voltage বেশি, অর্থাৎ 1। **LOW** মানে voltage কম, অর্থাৎ 0। প্রশ্নে "then" ছাপা হয়েছে, আসলে হবে "**when** any one of its inputs is High"।
 
-   - **(ক) NAND gate** — wrong. NAND goes LOW only when *all* inputs are HIGH; one HIGH input is not enough.
-   - **(খ) AND gate** — wrong. AND gives HIGH (not LOW) when all inputs are HIGH; one HIGH input does not force a LOW.
-   - **(ঘ) OR gate** — wrong. OR does the opposite: any HIGH input makes the output HIGH.
+   তাই সহজ ভাষায় প্রশ্নটি: কোন gate-এ একটি মাত্র input 1 হলেই output 0?
 
-   **Remember for the exam**
+   **NOR** = NOT + OR। আগে OR করে (যেকোনো একটি 1 হলে 1), তারপর ফল উল্টে দেয়।
 
-   | Gate | Output HIGH when | Output LOW when |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   | A | B | AND | OR | NAND | NOR |
+   |---|---|---|---|---|---|
+   | 0 | 0 | 0 | 0 | 1 | 1 |
+   | 0 | 1 | 0 | 1 | 1 | **0** |
+   | 1 | 0 | 0 | 1 | 1 | **0** |
+   | 1 | 1 | 1 | 1 | 0 | **0** |
+
+   - ধাপ ১: অন্তত একটি input 1 আছে নিচের তিনটি row-তে।
+   - ধাপ ২: তিনটিতেই output 0 হতে হবে।
+   - ধাপ ৩: তিনটিতেই 0 আছে শুধু **NOR** column-এ।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) NAND-এর output LOW হয় শুধু **সব** input HIGH হলে, একটি হলে নয়।
+   - (খ) AND: একটি input HIGH হলেই LOW হবে এমন নয়, 1, 1-এ output HIGH। AND-কে LOW করে কোনো input **LOW** হওয়া।
+   - (ঘ) OR ঠিক উল্টো: যেকোনো একটি input HIGH হলে output HIGH।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Gate | Output HIGH কখন | Output LOW কখন |
    |---|---|---|
-   | AND | all inputs HIGH | any input LOW |
-   | OR | any input HIGH | all inputs LOW |
-   | NAND | any input LOW | all inputs HIGH |
-   | NOR | all inputs LOW | any input HIGH |
+   | AND | সব input HIGH | যেকোনো একটি LOW |
+   | OR | যেকোনো একটি HIGH | সব input LOW |
+   | NAND | যেকোনো একটি LOW | সব input HIGH |
+   | NOR | সব input LOW | যেকোনো একটি HIGH |
+
+   - প্রশ্নে "any" আর "all" কোথায় আছে দাগ দিয়ে নিন, উত্তর তার উপরেই নির্ভর করে।
 
    </blockquote>
    </details>
@@ -3325,29 +4333,48 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) A + 1 = 1.** In Boolean algebra "+" means OR, and OR with 1 is always 1, whatever A is.
+   **সঠিক উত্তর: (c) A + 1 = 1।** এখানে "+" মানে OR, আর OR-এর একটি দিক 1 হলে ফল সবসময় 1।
 
-   Boolean variables can be only 0 or 1. Check A + 1 for both values:
+   **আগে বেসিকটা বুঝি**
 
-   - If A = 0: 0 + 1 = 1
-   - If A = 1: 1 + 1 = 1 (in OR, 1 OR 1 is 1, not 2)
+   এটি সাধারণ বীজগণিত নয়, **Boolean algebra**। এখানে:
 
-   So A + 1 = 1 is always true. This is called the **null law** (or dominance law) for OR.
+   - A-র মান হতে পারে শুধু 0 বা 1
+   - `+` মানে **OR**: অন্তত একটি 1 হলে 1
+   - `AA` বা `A · A` মানে **AND**: দুটিই 1 হলে 1
 
-   - **(a) A + A = 1** — wrong. The **idempotent law** says A + A = A. (A + $\bar{A}$ = 1 is the true rule.)
-   - **(b) AA = 0** — wrong. The idempotent law says A·A = A. (A·$\bar{A}$ = 0 is the true rule.)
-   - **(d) A + 1 = 0** — wrong. OR with 1 can never give 0.
+   তাই এখানে 1 + 1 = 2 নয়, 1 + 1 = **1**।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Law | OR form | AND form |
+   A-র মান মাত্র দুটি, তাই দুটিই বসিয়ে দেখা যায়:
+
+   | রাশি | A = 0 হলে | A = 1 হলে | আসল সূত্র |
+   |---|---|---|---|
+   | A + A | 0 + 0 = 0 | 1 + 1 = 1 | A + A = A |
+   | A · A | 0 · 0 = 0 | 1 · 1 = 1 | A · A = A |
+   | A + 1 | 0 + 1 = **1** | 1 + 1 = **1** | A + 1 = 1 |
+
+   - ধাপ ১: কোনো সূত্র ঠিক হতে হলে A-র দুই মানেই মিলতে হবে।
+   - ধাপ ২: A + 1 দুই ক্ষেত্রেই 1। তাই **(c)** ঠিক।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) A + A = 1 মেলে শুধু A = 1 হলে, A = 0 হলে মেলে না। ঠিক সূত্র A + $\bar{A}$ = 1 ($\bar{A}$ মানে A-র উল্টো)।
+   - (b) AA = 0 মেলে শুধু A = 0 হলে। ঠিক সূত্র A · $\bar{A}$ = 0।
+   - (d) A + 1 = 0 কখনোই হয় না, 1 থাকলে OR-এর ফল 0 হতে পারে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | সূত্রের নাম | OR রূপ | AND রূপ |
    |---|---|---|
    | Identity | A + 0 = A | A · 1 = A |
-   | Null (dominance) | A + 1 = 1 | A · 0 = 0 |
+   | Null (annulment) | A + 1 = 1 | A · 0 = 0 |
    | Idempotent | A + A = A | A · A = A |
    | Complement | A + $\bar{A}$ = 1 | A · $\bar{A}$ = 0 |
    | Absorption | A + AB = A | A(A + B) = A |
-   | Involution | $\bar{\bar{A}}$ = A | |
+
+   - সূত্র ভুলে গেলে A-র জায়গায় 0 আর 1 বসিয়ে মেলান, আধা মিনিটের কাজ।
 
    </blockquote>
    </details>
@@ -3364,24 +4391,50 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) NOR.** A NOR gate gives 1 when all inputs are 0, and this is the *only* case in which it gives 1. That is the gate the question is pointing at.
+   **সঠিক উত্তর: (ঘ) NOR।** NOR gate শুধু তখনই 1 দেয়, যখন সব input 0।
 
-   NOR = NOT-OR, $Y = \overline{A + B}$. With all inputs 0, OR gives 0, and NOT turns it into 1. With any input 1, OR gives 1 and NOR gives 0. So NOR is an "all-zero detector".
+   **আগে বেসিকটা বুঝি**
 
-   Note that a **NAND** gate also outputs 1 when all inputs are 0 (because AND gives 0, and NOT gives 1). But NAND also gives 1 for 0,1 and 1,0, so it is not special to the all-zero case. The standard book answer to this question is NOR.
+   **Logic gate** input-এর 0 ও 1 দেখে output-এ 0 বা 1 দেয়। **NOR** মানে NOT-OR:
 
-   - **(ক) AND** — wrong. AND gives 0 when inputs are 0.
-   - **(খ) NAND** — also gives 1 here, but it gives 1 for most inputs; the expected answer is the gate whose output is 1 *only* for all-zero inputs.
-   - **(গ) OR** — wrong. OR gives 0 when all inputs are 0.
+   - OR আগে দেখে কোথাও 1 আছে কি না। থাকলে 1, না থাকলে 0।
+   - NOT সেই ফল উল্টে দেয়।
 
-   **Remember for the exam**
+   তাই NOR আসলে বলে, "কোথাও কোনো 1 নেই তো?" না থাকলে output 1।
 
-   | Inputs | AND | OR | NAND | NOR | XOR | XNOR |
-   |---|---|---|---|---|---|---|
-   | 0 0 | 0 | 0 | 1 | 1 | 0 | 1 |
-   | 0 1 | 0 | 1 | 1 | 0 | 1 | 0 |
-   | 1 0 | 0 | 1 | 1 | 0 | 1 | 0 |
-   | 1 1 | 1 | 1 | 0 | 0 | 0 | 1 |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   | A | B | AND | NAND | OR | NOR |
+   |---|---|---|---|---|---|
+   | 0 | 0 | 0 | 1 | 0 | **1** |
+   | 0 | 1 | 0 | 1 | 1 | 0 |
+   | 1 | 0 | 0 | 1 | 1 | 0 |
+   | 1 | 1 | 1 | 0 | 1 | 0 |
+
+   - ধাপ ১: প্রথম row-তে (সব input 0) output 1 আছে NAND ও NOR, দুটিতেই।
+   - ধাপ ২: তাহলে কোনটি? NAND পরের দুটি row-তেও 1 দেয়, তাই "সব input 0" তার বিশেষ শর্ত নয়।
+   - ধাপ ৩: NOR 1 দেয় **শুধু** এই একটি row-তে। এই শর্তটিই NOR-এর পরিচয়, তাই উত্তর **NOR**।
+
+   প্রশ্নে "only" শব্দটি থাকলে ভাষা পুরোপুরি ঠিক হতো। কঠোরভাবে পড়লে NAND-ও শর্তটি মানে, তবে এ ধরনের প্রশ্নে NOR-ই ধরা হয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - ক. AND: সব input 0 হলে output 0। তার 1 আসে সব input 1 হলে।
+   - খ. NAND: সব 0-তে 1 দেয় ঠিকই, কিন্তু 0, 1 ও 1, 0-তেও দেয়। তার আসল পরিচয় হলো সব input 1 হলে output 0।
+   - গ. OR: সব input 0 হলেই তার output 0, একদম উল্টো।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   প্রতিটি gate-এর একটি "আলাদা" row থাকে, সেটি মনে রাখলেই চলে:
+
+   | Gate | আলাদা row |
+   |---|---|
+   | AND | সব 1 হলে output 1, নইলে 0 |
+   | NAND | সব 1 হলে output 0, নইলে 1 |
+   | OR | সব 0 হলে output 0, নইলে 1 |
+   | NOR | সব 0 হলে output 1, নইলে 0 |
+
+   - XNOR-ও (input একই হলে 1) দুটি 0-তে 1 দেয়। অপশনে সেটি থাকলে সাবধানে পড়ুন।
 
    </blockquote>
    </details>
@@ -3398,29 +4451,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) $\bar{A}\bar{B}\bar{C}$.** Multiply out the bracket: every term contains $\bar{A}\bar{B}\bar{C}$, so the whole expression reduces to $\bar{A}\bar{B}\bar{C}$ (absorption law).
+   **সঠিক উত্তর: (b) $\bar{A}\bar{B}\bar{C}$।** সামনের অংশটি 1 হলে bracket-ও এমনিতেই 1 হয়, তাই bracket নতুন কিছু যোগ করে না।
 
-   Let $X = \bar{A}\bar{B}\bar{C}$. The expression is $X(\bar{A} + \bar{B} + \bar{C})$.
+   **আগে বেসিকটা বুঝি**
 
-   ```text
-   Step 1: Expand
-     ĀB̄C̄·Ā + ĀB̄C̄·B̄ + ĀB̄C̄·C̄
-   Step 2: Idempotent law (Ā·Ā = Ā, etc.)
-     ĀB̄C̄ + ĀB̄C̄ + ĀB̄C̄
-   Step 3: Idempotent law for OR (X + X = X)
-     ĀB̄C̄
-   ```
+   এটি **Boolean algebra**, যেখানে প্রতিটি অক্ষরের মান 0 বা 1:
 
-   A quicker view: $X$ is 1 only when A = B = C = 0. In that case $(\bar{A}+\bar{B}+\bar{C}) = 1$, so it does not change anything. This is the absorption form $X \cdot (X + Y) = X$, since $X$ "implies" the bracket.
+   - $\bar{A}$ (উপরে দাগ) মানে A-র উল্টো, অর্থাৎ **NOT**। A = 0 হলে $\bar{A}$ = 1।
+   - পাশাপাশি লেখা মানে **AND**: সব 1 হলে 1।
+   - `+` মানে **OR**: একটি 1 হলেই 1।
 
-   - **a) $\bar{A}+\bar{B}+\bar{C}$** — wrong. That is the bracket alone; it is 1 in seven of the eight input rows, while the expression is 1 in only one row.
-   - **c) $\overline{ABC}$** and **d) $\overline{A B C}$** — wrong. By De Morgan, $\overline{ABC} = \bar{A}+\bar{B}+\bar{C}$, which is the same as option a, not the answer.
+   প্রশ্নের রাশিতে দুটি অংশ গুণ (AND) হয়ে আছে:
 
-   **Remember for the exam**
+   - $\bar{A}\bar{B}\bar{C}$: তিনটিই 1 লাগবে, মানে A, B, C তিনটিই 0
+   - $(\bar{A} + \bar{B} + \bar{C})$: অন্তত একটি 1 হলেই চলবে
 
-   - Absorption: $A(A + B) = A$ and $A + AB = A$.
-   - De Morgan: $\overline{ABC} = \bar{A}+\bar{B}+\bar{C}$ and $\overline{A+B+C} = \bar{A}\bar{B}\bar{C}$.
-   - Do not confuse $\overline{ABC}$ (one long bar = NAND) with $\bar{A}\bar{B}\bar{C}$ (separate bars = NOR).
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: সামনের অংশটি bracket-এর প্রতিটির সঙ্গে গুণ করি:
+
+   $$\bar{A}\bar{B}\bar{C}\bar{A} + \bar{A}\bar{B}\bar{C}\bar{B} + \bar{A}\bar{B}\bar{C}\bar{C}$$
+
+   - ধাপ ২: একই জিনিস নিজের সঙ্গে AND করলে বদলায় না ($\bar{A} \cdot \bar{A} = \bar{A}$)। তাই প্রতিটি অংশই হয় $\bar{A}\bar{B}\bar{C}$:
+
+   $$\bar{A}\bar{B}\bar{C} + \bar{A}\bar{B}\bar{C} + \bar{A}\bar{B}\bar{C}$$
+
+   - ধাপ ৩: একই জিনিস নিজের সঙ্গে OR করলেও বদলায় না (X + X = X)। থাকে **$\bar{A}\bar{B}\bar{C}$**।
+
+   যুক্তি দিয়েও হয়: "তিনজনই এসেছে **এবং** অন্তত একজন এসেছে" বলা আর শুধু "তিনজনই এসেছে" বলা একই কথা।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - a) $\bar{A} + \bar{B} + \bar{C}$ শুধু bracket-টুকু। A = 0, B = 1, C = 1 বসালে এটি 1, কিন্তু পুরো রাশি 0।
+   - c) ও d) $\overline{ABC}$ দুটি একই জিনিস। De Morgan's law অনুযায়ী $\overline{ABC} = \bar{A} + \bar{B} + \bar{C}$, অর্থাৎ a)-র সমান। তাই এগুলোও নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - এক লম্বা দাগ $\overline{ABC}$ আর আলাদা তিন দাগ $\bar{A}\bar{B}\bar{C}$ এক নয়। প্রথমটি NAND, দ্বিতীয়টি NOR ($\overline{A + B + C}$)।
+   - De Morgan: দাগ ভাঙলে চিহ্ন বদলায়, AND হয় OR, OR হয় AND।
+   - Absorption: X(X + Y) = X এবং X + XY = X।
 
    </blockquote>
    </details>
@@ -3437,24 +4506,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) All of the above.** Any short circuit to ground on the inverter's output line will hold that line LOW, whatever the input does. Each of the three listed faults causes such a short.
+   **সঠিক উত্তর: (d) All of the above।** Output-এর তার যেখানেই ground-এর সঙ্গে লেগে যাক, পুরো তারটিই LOW হয়ে থাকে; তিনটি অপশনেই সেটাই ঘটে।
 
-   An **inverter** (NOT gate) should give a HIGH output when its input is LOW, and a LOW output when its input is HIGH. If the input is pulsing (switching between HIGH and LOW) the output should pulse too. If it stays LOW all the time, something is pulling the output node to 0 V. The output node is connected to three things, and a short in any of them gives the same symptom:
+   **আগে বেসিকটা বুঝি**
 
-   - **a) Output internally grounded** — a fault inside the inverter chip connects its output pin to ground.
-   - **b) Output externally grounded** — a solder bridge, wire or PCB track outside the chip touches ground.
-   - **c) The driven input is internally grounded** — the inverter's output feeds the input of the next gate. If that input is shorted to ground inside its own chip, it drags the shared line LOW.
+   - **INVERTER** (NOT gate) input উল্টে দেয়: HIGH (1) দিলে LOW (0), LOW দিলে HIGH।
+   - **Input is pulsing** মানে input বারবার HIGH-LOW হচ্ছে। তাহলে output-ও উল্টো তালে HIGH-LOW হওয়ার কথা।
+   - **Stuck LOW** মানে output নড়ছে না, সবসময় LOW।
+   - **Ground** মানে circuit-এর 0 volt। কোনো তার ground-এ লেগে গেলে (**short**) তার voltage 0, অর্থাৎ LOW হয়ে যায়।
 
-   Since all three are valid causes, the answer is "All of the above". A technician then uses a logic probe, a current tracer or disconnects the load to find which one it is.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   Inverter-এর output একটি তার দিয়ে পরের gate-এর input-এ যায়। পুরোটাই একটি তার, তাই এক জায়গায় ground লাগলে সব জায়গায় LOW।
 
-   | Symptom | Likely cause |
+   ![Inverter-এর output থেকে পরের gate পর্যন্ত একটি তার, আর তাতে তিনটি সম্ভাব্য ground short: a, b, c](images/dld-inverter-stuck-low-three-shorts-0085.svg)
+   *নীল তারটি একটাই; লাল দাগ a, b, c তিন জায়গার যেকোনোটিতে ground লাগলে পুরো নীল তার LOW।*
+
+   - ধাপ ১, (a): Inverter-এর **chip-এর ভেতরে** output পা ground-এর সঙ্গে লেগে গেছে। তার LOW।
+   - ধাপ ২, (b): Chip-এর **বাইরে**, যেমন ঝালাইয়ের ফোঁটায় তারটি ground-এ লেগেছে। তার LOW।
+   - ধাপ ৩, (c): পরের gate-এর chip-এর ভেতরে তার **input** ground-এ লেগেছে। Inverter ভালো থাকলেও তারটি LOW-তে আটকে যায়।
+   - ধাপ ৪: তিনটিই সম্ভব কারণ, তাই উত্তর **All of the above**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - a), b), c) আলাদা করে প্রতিটিই সত্যি, কিন্তু যেকোনো একটি বাছলে অন্য দুটি সম্ভাব্য কারণ বাদ পড়ে। c)-টাই অনেকে ভুলে যান, কারণ দোষটা inverter-এর নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | লক্ষণ | সম্ভাব্য কারণ |
    |---|---|
-   | Output stuck LOW | output or connected input shorted to ground |
-   | Output stuck HIGH | output or connected input shorted to $V_{CC}$ |
-   | Floating TTL input | acts as HIGH |
-   | Open output | no valid level (floating) |
+   | Output সবসময় LOW | output বা তার সঙ্গে জোড়া input ground-এ short |
+   | Output সবসময় HIGH | output বা জোড়া input supply voltage (VCC)-এ short |
+
+   - আসল কারণ খুঁজতে পরের gate-টি খুলে দেখা যায়। খোলার পর output ঠিক হলে দোষ ছিল পরের gate-এর।
+   - Output HIGH না LOW, তা দেখার যন্ত্রের নাম **logic probe**।
 
    </blockquote>
    </details>
@@ -3475,31 +4560,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Option (a) and (b).** The warning logic is $W = T \cdot (P + \bar{R})$: the light comes on when the temperature is high **and** either the pressure is high **or** the speed is low. Both (a) and (b) satisfy this.
+   **সঠিক উত্তর: (c) Option (a) and (b)।** Temperature বেশি থাকা অবস্থায় pressure বেশি হলে অথবা গতি কম হলে, দুই ক্ষেত্রেই বাতি জ্বলে।
 
-   First translate each sensor into a logic level:
+   **আগে বেসিকটা বুঝি**
 
-   - T = 1 means temperature > 200°F (T = 0 means < 200°F).
-   - P = 1 means pressure > 220 psi.
-   - R = 0 means speed < 4800 rpm, so $\bar{R} = 1$ for low speed.
+   **Sensor** কিছু মেপে 0 বা 1 জানায়। প্রশ্নে লেখা "output = 0 **only when** speed < 4800"। উল্টো করে পড়লে: এর বেশি হলে output 1।
 
-   The circuit (an AND-OR arrangement, shown in the book's figure) drives W HIGH for $T \cdot (P + \bar{R})$. Check the options:
+   | Sensor | 0 মানে | 1 মানে |
+   |---|---|---|
+   | R (engine-এর ঘোরার গতি) | 4800 rpm-এর কম | 4800-এর বেশি |
+   | P (pressure) | 220 psi-এর কম | 220-এর বেশি |
+   | T (temperature) | 200°F-এর কম | 200-এর বেশি |
 
-   | Option | T | P | $\bar{R}$ | $W = T(P + \bar{R})$ |
-   |---|---|---|---|---|
-   | (a) T > 200°F and P > 220 psi | 1 | 1 | — | 1·(1 + x) = **1** |
-   | (b) T > 200°F and R < 4800 rpm | 1 | — | 1 | 1·(x + 1) = **1** |
+   W = 1 (HIGH) হলে warning light জ্বলে।
 
-   Both conditions give W = 1, so both warn the pilot.
+   মূল প্রশ্নের সঙ্গে circuit-এর একটি ছবি থাকার কথা, এখানে সেটি নেই। উত্তরের সঙ্গে মেলে এমন circuit হলো $W = T \cdot (P + \bar{R})$:
 
-   - **(a)** alone and **(b)** alone are each only half the answer.
-   - **(d) None of the above** — wrong, because both (a) and (b) turn the light on.
+   ![T সরাসরি AND gate-এ যায়; P ও উল্টানো R একটি OR gate হয়ে সেই AND gate-এ যায়; output W](images/dld-jet-warning-circuit-0086.svg)
+   *শেষের AND gate-টি দেখুন: T এবং OR-এর ফল, দুটিই 1 হলে তবে W = 1।*
 
-   **Remember for the exam**
+   $\bar{R}$ মানে R-এর উল্টো, অর্থাৎ গতি **কম** হলে 1।
 
-   - Read a sensor statement like "output = 0 only when X < limit" as "output = 1 when X > limit".
-   - A LOW-active condition (speed too *low*) appears in the expression as a complemented variable, $\bar{R}$.
-   - $T(P + \bar{R}) = TP + T\bar{R}$ (distributive law), which is the AND-OR form of the same circuit.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: AND gate-এর জন্য T = 1 লাগবেই, মানে temperature 200°F-এর বেশি।
+   - ধাপ ২: OR gate-এর জন্য P = 1 **অথবা** $\bar{R}$ = 1, যেকোনো একটি হলেই চলে।
+   - ধাপ ৩, অপশন (a): T = 1, P = 1। W = 1 · (1 + $\bar{R}$) = 1, বাতি জ্বলে।
+   - ধাপ ৪, অপশন (b): T = 1, R = 0, তাই $\bar{R}$ = 1। W = 1 · (P + 1) = 1, এবারও জ্বলে।
+   - ধাপ ৫: দুটিই ঠিক, তাই উত্তর **(c)**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) একা নিলে গতি কমে যাওয়ার সতর্কতাটি বাদ পড়ে।
+   - (b) একা নিলে pressure বেড়ে যাওয়ার সতর্কতাটি বাদ পড়ে।
+   - (d) ঠিক নয়, কারণ (a) ও (b) দুটিতেই বাতি জ্বলে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - "0 only when X < সীমা" দেখলেই লিখে নিন: X > সীমা হলে 1।
+   - কোনো কিছু **কম** হলে সতর্ক করতে চাইলে সেই sensor-এর আগে NOT লাগে।
+   - $T(P + \bar{R}) = TP + T\bar{R}$। এই রূপে অপশন (a) ও (b) দুটি আলাদা অংশ হিসেবে চোখেই দেখা যায়।
 
    </blockquote>
    </details>
@@ -3516,28 +4616,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **No answer can be given.** The question asks for the name of a gate shown in a figure, but the figure (gate symbol or truth table) is missing from the source, so none of the options can be checked.
+   **সঠিক উত্তর: দেওয়া যাচ্ছে না।** প্রশ্নে একটি gate-এর ছবি দেখে নাম বলতে বলা হয়েছে, কিন্তু ছবিটি উৎসে নেই, তাই কোনো অপশন যাচাই করার উপায় নেই।
 
-   To answer this kind of question, look at the shape of the symbol:
+   **আগে বেসিকটা বুঝি**
 
-   - **AND** — flat back and a round (D-shaped) front.
-   - **OR** — curved back and a pointed front.
-   - **NOT** — a triangle with a small circle (bubble) at the tip.
-   - A **bubble** at the output means the output is inverted: AND + bubble = **NAND**, OR + bubble = **NOR**.
-   - An extra curved line behind the OR shape means **XOR**; XOR + bubble = **XNOR**.
+   **Logic gate** 0 ও 1 নিয়ে কাজ করা ছোট circuit। Circuit আঁকার সময় প্রতিটি gate-এর একটি নির্দিষ্ট আকার থাকে। বাঁ দিকে input-এর তার, ডান দিকে output-এর তার।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Symbol shape | Bubble at output? | Gate |
-   |---|---|---|
-   | D-shape | no | AND |
-   | D-shape | yes | NAND |
-   | Curved shield | no | OR |
-   | Curved shield | yes | NOR |
-   | Shield with double back line | no / yes | XOR / XNOR |
-   | Triangle | yes | NOT |
+   ছবি থাকলে দুটি জিনিস দেখেই নাম বলা যায়।
 
-   - In a truth table, NAND is 0 only for all-1 inputs; NOR is 1 only for all-0 inputs.
+   ![ছয়টি gate-এর symbol: AND, OR, NOT, XOR, NAND, NOR; NAND ও NOR-এর মাথায় গোল bubble](images/dld-gate-symbol-shapes-0087.svg)
+   *হলুদ ঘর দুটি দেখুন: AND ও OR-এর মাথায় শুধু একটি গোল দাগ বাড়তি।*
+
+   - ধাপ ১, শরীরের আকার: পেছনটা **সোজা**, ইংরেজি D-এর মতো হলে AND দলের। পেছনটা **বাঁকা**, সামনেটা ছুঁচালো হলে OR দলের।
+   - ধাপ ২, মাথায় গোল দাগ (**bubble**) আছে কি না: থাকলে output উল্টে যায়। AND হয় **NAND**, OR হয় **NOR**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   ছবি ছাড়া কোনটি ভুল তা বলা যায় না, তবে কোন ছবিতে কোনটি উত্তর হতো তা বলা যায়:
+
+   - A) NOR: বাঁকা পেছন, মাথায় bubble।
+   - B) OR: বাঁকা পেছন, bubble নেই।
+   - C) NAND: সোজা পেছন (D আকার), মাথায় bubble।
+   - D) None: ছবিটি AND, NOT, XOR বা XNOR-এর হলে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ত্রিভুজের মাথায় bubble = NOT। Bubble ছাড়া ত্রিভুজ = buffer (input যা, output তা-ই)।
+   - OR-এর পেছনে একটি বাড়তি বাঁকা দাগ = XOR। তার মাথায় bubble = XNOR।
+   - ছবির বদলে truth table দিলে: শুধু সব 1-এ output 0 হলে NAND, শুধু সব 0-তে output 1 হলে NOR।
 
    </blockquote>
    </details>
@@ -3554,30 +4662,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) ALU.** The **Arithmetic Logic Unit (ALU)** is the part of the CPU that does all arithmetic (add, subtract) and all logic operations (AND, OR, XOR, NOT, compare).
+   **সঠিক উত্তর: (A) ALU।** CPU-র যে অংশ হিসাব আর logic-এর কাজ করে, তার নামই Arithmetic Logic Unit।
 
-   A CPU (Central Processing Unit) has three main parts:
+   **আগে বেসিকটা বুঝি**
 
-   - **ALU** — does the actual calculations. Its *logic* section performs bitwise AND, OR, XOR and NOT and comparisons; its *arithmetic* section performs addition, subtraction and shifts.
-   - **Control Unit (CU)** — reads each instruction, decodes it and tells the other parts what to do. It does not calculate.
-   - **Registers** — very small, very fast storage inside the CPU that hold the values the ALU is working on.
+   **CPU** computer-এর মূল কাজের অংশ। এর ভেতরে তিনটি প্রধান ভাগ। একটি রান্নাঘরের সঙ্গে মেলান:
 
-   So when an instruction like `XOR R1, R2` runs, the CU decodes it, the operands come from registers, and the ALU produces the result.
+   - **ALU** (Arithmetic Logic Unit): রাঁধুনি, আসল কাজটা করে। যোগ-বিয়োগ (arithmetic) আর AND, OR, XOR, তুলনা (logic)।
+   - **CU** (Control Unit): ব্যবস্থাপক, কে কখন কী করবে বলে দেয়, নিজে রান্না করে না।
+   - **Register**: হাতের কাছের ছোট বাটি, এখনই যা লাগবে তা রাখার খুব দ্রুত জায়গা।
 
-   - **B) CU** — wrong. The control unit directs operations but does not perform them.
-   - **C) Memory** — wrong. Memory only stores data and programs; it does no processing.
-   - **D) Register** — wrong. Registers hold the inputs and outputs of the ALU but do not compute.
+   OR, XOR ও AND হলো logic operation, 0 ও 1 নিয়ে bit ধরে ধরে কাজ। যেমন `1100 AND 1010 = 1000`।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Part | Job |
+   ধরুন CPU-কে বলা হলো `R1` আর `R2`-এর XOR বের করতে:
+
+   - ধাপ ১: CU নির্দেশটি পড়ে বোঝে, এটি XOR-এর কাজ।
+   - ধাপ ২: দুটি মান register `R1` ও `R2` থেকে আসে।
+   - ধাপ ৩: **ALU** সেই দুটি নিয়ে XOR করে।
+   - ধাপ ৪: ফল আবার register-এ জমা হয়।
+
+   আসল operation হয়েছে ধাপ ৩-এ, তাই উত্তর ALU। নামের মাঝের "Logic" শব্দটিই মনে রাখার সূত্র।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - B) CU নির্দেশ বোঝে আর সংকেত পাঠায়, নিজে হিসাব করে না।
+   - C) Memory (RAM) program ও data জমা রাখে, হিসাব করে না। এটি CPU-র বাইরে থাকে।
+   - D) Register মান ধরে রাখে, নিজে OR বা AND করে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | অংশ | কাজ |
    |---|---|
-   | ALU | arithmetic + logic operations |
-   | CU | fetch, decode, control signals |
-   | Accumulator | register that stores the ALU's result |
-   | PC (Program Counter) | address of the next instruction |
-   | IR (Instruction Register) | current instruction |
-   | MAR / MDR | memory address / memory data |
+   | ALU | arithmetic ও logic operation, তুলনা, bit সরানো (shift) |
+   | CU | নির্দেশ আনা, বোঝা, বাকিদের চালানো |
+   | Accumulator | যে register-এ ALU-র ফল থাকে |
+   | Program Counter (PC) | পরের নির্দেশের address |
+   | Instruction Register (IR) | এখন যে নির্দেশ চলছে |
 
    </blockquote>
    </details>
@@ -3594,30 +4716,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) C = A and B.** A bitwise AND of A and B gives `10100000`, which is exactly C.
+   **সঠিক উত্তর: (d) C = A and B।** A ও B-র যে যে ঘরে দুটিই 1, শুধু সেখানে 1 বসালে ঠিক C পাওয়া যায়।
 
-   A **bitwise** operation works on each pair of bits in the same position, one column at a time. AND gives 1 only when **both** bits are 1.
+   **আগে বেসিকটা বুঝি**
 
-   ```text
-   A       = 1 0 1 1 0 1 1 0
-   B       = 1 1 1 0 0 0 0 0
-   A AND B = 1 0 1 0 0 0 0 0   = C  ✔
-   ```
+   A, B, C তিনটিই 8 bit-এর binary সংখ্যা। অপশনগুলোতে তিন রকম কাজ আছে, সবই bit ধরে ধরে, একই ঘরে:
 
-   B has 1s only in its first three places, so it acts like a **mask**: it keeps the first three bits of A (`101`) and clears the rest to 0.
+   - **and**: দুটিই 1 হলে 1, নইলে 0
+   - **or**: একটিও 1 হলে 1
+   - **~** (NOT): 0 হয় 1, 1 হয় 0
 
-   - **(a) C = A or B** — wrong. A OR B = `11110110`.
-   - **(b) C = ~A** — wrong. ~A (NOT A, flip every bit) = `01001001`.
-   - **(c) C = ~B** — wrong. ~B = `00011111`.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: C-র দিকে তাকাই: `10100000`। শেষ পাঁচটি bit 0, B-তেও (`11100000`) তাই। ইঙ্গিতটা AND-এর দিকে, কারণ 0-এর সঙ্গে AND করলে 0 হয়।
+   - ধাপ ২: A আর B উপর-নিচে বসিয়ে AND করি।
 
-   | Operation | Rule | Common use |
-   |---|---|---|
-   | AND (`&`) | 1 only if both bits are 1 | masking: clear selected bits |
-   | OR (`\|`) | 1 if either bit is 1 | set selected bits |
-   | XOR (`^`) | 1 if bits differ | toggle selected bits |
-   | NOT (`~`) | flips every bit | 1's complement |
+   ![A = 10110110, নিচে mask B = 11100000, ফল 10100000; প্রথম তিন bit থেকে গেছে, বাকি পাঁচটি 0](images/dld-and-mask-top-three-bits-0089.svg)
+   *হলুদ ঘরে B = 1, সেখানে A যেমন ছিল তেমনই আছে; ধূসর ঘরে B = 0, সেখানে সব 0।*
+
+   - ধাপ ৩: ফল `10100000`, ঠিক C-এর সমান। তাই **C = A and B**।
+
+   B এখানে ছাঁকনির মতো কাজ করছে: যেখানে 1 সেখানে A-কে যেতে দেয়, যেখানে 0 সেখানে আটকে দেয়। এমন সংখ্যাকে বলে **mask**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) A or B = `11110110`। এতে 1 কমে না, বাড়ে; অথচ C-তে A-র চেয়ে 1 কম।
+   - (b) ~A = `01001001`, প্রথম bit-ই মেলে না।
+   - (c) ~B = `00011111`, একদম উল্টো চেহারা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - AND দিয়ে কোনো bit **মুছে 0** করা যায় (mask-এ 0 দিন)।
+   - OR দিয়ে কোনো bit **1 করা** যায় (mask-এ 1 দিন)।
+   - XOR দিয়ে কোনো bit **উল্টানো** যায় (mask-এ 1 দিন)।
+   - Network-এ IP address ও subnet mask-এর AND করে network address বের হয়, একই কৌশল।
 
    </blockquote>
    </details>
@@ -3634,31 +4766,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) XNOR.** An XNOR gate gives output 1 only when its two inputs are equal, so it "tests equivalence". That is why it is also called the *equivalence gate*.
+   **সঠিক উত্তর: (A) XNOR।** দুটি input সমান হলে XNOR 1 দেয়, আর "equivalence" মানে সমান হওয়া।
 
-   XNOR means "exclusive-NOR". It is an XOR gate followed by a NOT. XOR gives 1 when the inputs are **different**, so XNOR gives 1 when the inputs are the **same** (both 0 or both 1). Its expression is $F = AB + \overline{A}\,\overline{B} = \overline{A \oplus B}$, sometimes written $A \odot B$.
+   **আগে বেসিকটা বুঝি**
 
-   | A | B | XOR | XNOR |
-   |---|---|---|---|
-   | 0 | 0 | 0 | 1 |
-   | 0 | 1 | 1 | 0 |
-   | 1 | 0 | 1 | 0 |
-   | 1 | 1 | 0 | 1 |
+   - **Variable** এখানে এমন কিছু, যার মান 0 বা 1, ধরি A ও B।
+   - **Equivalence** মানে সমতা: A আর B কি একই?
+   - **Logic gate** input দেখে 0 বা 1 দেয়। আমাদের লাগবে এমন gate, যা "হ্যাঁ, একই" হলে 1 আর "না" হলে 0 বলে।
 
-   ![Table of the basic logic gates AND, OR, NOT, buffer, NAND, NOR, XOR and XNOR (equivalence) with symbols, expressions and truth tables](images/dld-logic-gates-symbols-truth-tables.webp)
-   *Figure: Basic logic gates with their symbols and truth tables; the last column is XNOR, the equivalence gate. Source: GeeksforGeeks.*
+   XNOR চিনতে আগে **XOR** দেখি: input **আলাদা** হলে 1। নামের N মানে NOT, অর্থাৎ উল্টানো। তাই **XNOR**: input **একই** হলে 1।
 
-   **Why the other options are wrong:**
-   - **XOR** gives 1 when the inputs are *different*. It is the "inequality" or "odd-parity" detector.
-   - **AND** gives 1 only when both inputs are 1. For 0 and 0 (which are equal) it gives 0.
-   - **NOR** gives 1 only when both inputs are 0. For 1 and 1 it gives 0.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
-   - XNOR = equivalence / coincidence gate; XOR = exclusive-OR / inequality / "anti-coincidence" gate.
-   - A 1-bit **comparator** (equality checker) is just an XNOR gate.
-   - XOR is used for parity generators, half-adder Sum, and binary-to-Gray conversion.
-   - $A \oplus 0 = A$, $A \oplus 1 = \overline{A}$, $A \oplus A = 0$.
-   - NAND and NOR are the **universal** gates; XOR and XNOR are not universal.
+   | A | B | সমান? | XNOR | XOR | AND | NOR |
+   |---|---|---|---|---|---|---|
+   | 0 | 0 | হ্যাঁ | **1** | 0 | 0 | 1 |
+   | 0 | 1 | না | **0** | 1 | 0 | 0 |
+   | 1 | 0 | না | **0** | 1 | 0 | 0 |
+   | 1 | 1 | হ্যাঁ | **1** | 0 | 1 | 0 |
+
+   - ধাপ ১: "হ্যাঁ" লেখা দুই row-তে 1, "না" লেখা দুই row-তে 0 লাগবে।
+   - ধাপ ২: চারটিই মেলে শুধু **XNOR**-এ। তাই এর আরেক নাম equivalence gate।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - B) XOR ঠিক উল্টো কাজ করে, **অমিল** ধরে।
+   - C) AND 1, 1-এ 1 দেয়, কিন্তু 0, 0-ও তো সমান, সেখানে 0 দেয়।
+   - D) NOR 0, 0-তে 1 দেয়, কিন্তু 1, 1-এ 0 দেয়।
+
+   AND আর NOR সমতার অর্ধেক করে ধরে, XNOR দুটিই ধরে। সূত্রেও তাই: XNOR = $AB + \bar{A}\bar{B}$, প্রথম অংশ "দুটিই 1", দ্বিতীয় অংশ "দুটিই 0"।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - XNOR = equivalence gate = coincidence gate = equality detector। চিহ্ন $A \odot B$।
+   - XOR = anticoincidence gate = inequality detector। চিহ্ন $A \oplus B$।
+   - দুটি সংখ্যা সমান কি না দেখার circuit-এর নাম **comparator**। এতে প্রতি জোড়া bit-এর জন্য একটি XNOR লাগে।
 
    </blockquote>
    </details>
@@ -3675,28 +4817,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) C = A and B.** A bitwise AND of A = 10110110 and B = 11100000 gives exactly 10100000, which is C.
+   **সঠিক উত্তর: (D) C=A and B।** প্রতিটি ঘরে A ও B-র AND করলে `10100000` আসে, যা হুবহু C।
 
-   In a *bitwise* operation, the two binary numbers are lined up and the gate is applied to each pair of bits in the same position. AND gives 1 only when both bits are 1.
+   **আগে বেসিকটা বুঝি**
 
-   ```
-   A        = 1 0 1 1 0 1 1 0
-   B        = 1 1 1 0 0 0 0 0
-   A AND B  = 1 0 1 0 0 0 0 0   = C
-   ```
+   প্রশ্নে A ও B দেওয়া, C-ও দেওয়া। বের করতে হবে A আর B-র উপর কোন কাজটি করলে C হয়। কাজগুলো **bitwise**, মানে উপর-নিচে বসিয়ে প্রতিটি ঘরে আলাদা করে:
 
-   Notice that B has 1s only in its first three positions. So ANDing with B keeps the first three bits of A (101) and clears the rest to 0. A pattern like B used this way is called a **mask**.
+   - **and**: দুটিই 1 হলে 1
+   - **or**: অন্তত একটি 1 হলে 1
+   - $\bar{A}$ (উপরে দাগ): A-র সব bit উল্টানো, 0 হয় 1, 1 হয় 0
 
-   **Why the other options are wrong:**
-   - **A OR B** = 11110110. OR gives 1 if either bit is 1, so it is not C.
-   - **NOT A** = 01001001, not C.
-   - **NOT B** = 00011111, not C.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
-   - AND with a mask **clears** (resets) bits: bits ANDed with 0 become 0, bits ANDed with 1 stay the same.
-   - OR with a mask **sets** bits: bits ORed with 1 become 1.
-   - XOR with a mask **toggles** (flips) bits: bits XORed with 1 are inverted.
-   - NOT inverts every bit (1's complement).
+   সব অপশনের ফল একসঙ্গে লিখে C-র সঙ্গে মেলাই:
+
+   | | ফল |
+   |---|---|
+   | A | `10110110` |
+   | B | `11100000` |
+   | A or B | `11110110` |
+   | $\bar{A}$ | `01001001` |
+   | $\bar{B}$ | `00011111` |
+   | A and B | **`10100000`** |
+   | C (চাই) | `10100000` |
+
+   - ধাপ ১: A and B-র প্রথম তিন ঘর: 1 ও 1 = 1, 0 ও 1 = 0, 1 ও 1 = 1। হলো `101`।
+   - ধাপ ২: বাকি পাঁচ ঘরে B = 0, তাই A যা-ই হোক ফল 0। হলো `00000`।
+   - ধাপ ৩: একসাথে `10100000` = C। উত্তর **D**।
+
+   **দ্রুত উপায়:** দ্বিতীয় ঘর দেখুন, A = 0, B = 1, C = 0। "or" হলে 1 হতো, তাই A বাদ। প্রথম ঘরে A ও B দুটিই 1, উল্টালে 0 হতো কিন্তু C-তে 1, তাই B ও C-ও বাদ।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A) A or B = `11110110`, দ্বিতীয় ঘর থেকেই আলাদা।
+   - B) $\bar{A}$ = `01001001`, B-কে ব্যবহারই করা হয়নি, আর ফলও মেলে না।
+   - C) $\bar{B}$ = `00011111`, C-এর শেষ পাঁচটি 0-র জায়গায় সব 1।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - 0-এর সঙ্গে AND করলে 0, 1-এর সঙ্গে AND করলে আগের মান থাকে। বাছাই করা bit রেখে বাকি মোছার এই কাজকে বলে **masking**।
+   - AND-এর ফলে 1-এর সংখ্যা কখনো বাড়ে না, OR-এর ফলে কখনো কমে না।
+   - C ভাষায় চিহ্ন: `&` (AND), `|` (OR), `^` (XOR), `~` (NOT)।
 
    </blockquote>
    </details>
@@ -3713,33 +4874,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) NOR.** NOR is a *universal gate*: any Boolean function, including AND, OR and NOT, can be built using only NOR gates.
+   **সঠিক উত্তর: (A) NOR।** শুধু NOR gate জোড়া দিয়েই NOT, OR, AND, অর্থাৎ যেকোনো circuit বানানো যায়।
 
-   A gate is called **universal** (or *functionally complete*) when you can make every other logic circuit from that one gate type alone. Only two basic gates have this property: **NAND** and **NOR**.
+   **আগে বেসিকটা বুঝি**
 
-   How NOR builds the three basic gates:
-   - **NOT**: tie both inputs of one NOR gate together, $\overline{A + A} = \overline{A}$ (1 gate).
-   - **OR**: a NOR gate followed by a NOR used as NOT, $\overline{\overline{A + B}} = A + B$ (2 gates).
-   - **AND**: invert A and B with two NOR gates, then NOR the results, $\overline{\overline{A} + \overline{B}} = AB$ (3 gates, by De Morgan's law).
+   **Logic gate** 0 ও 1 নিয়ে কাজ করা ছোট circuit। তিনটি basic gate দিয়ে সব digital circuit হয়: AND (সব 1 হলে 1), OR (একটি 1 হলে 1), NOT (উল্টে দেয়)। যে একটি gate দিয়েই এই তিনটি বানানো যায়, তাকে বলে **universal gate**।
 
-   ![AND gate made from three NOR gates: two NOR gates invert A and B, a third NOR gate combines them to give A.B](images/dld-and-gate-using-nor-gates.webp)
-   *Figure: Implementation of an AND gate using only NOR gates. Source: GeeksforGeeks.*
+   **NOR** মানে NOT-OR: আগে OR, তারপর ফল উল্টানো।
 
-   **Why the other options are wrong:**
-   - **AND**, **OR** and **NOT** are *basic* gates, not universal. AND or OR alone cannot produce an inversion, and NOT alone cannot combine two inputs.
+   | A | B | OR | NOR |
+   |---|---|---|---|
+   | 0 | 0 | 0 | 1 |
+   | 0 | 1 | 1 | 0 |
+   | 1 | 0 | 1 | 0 |
+   | 1 | 1 | 1 | 0 |
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Gate to build | NAND gates needed | NOR gates needed |
-   |---|---|---|
-   | NOT | 1 | 1 |
-   | AND | 2 | 3 |
-   | OR | 3 | 2 |
-   | XOR | 4 | 5 |
-   | XNOR | 5 | 4 |
+   ![শুধু NOR দিয়ে NOT (1টি), OR (2টি) ও AND (3টি) gate বানানো](images/dld-nor-builds-not-or-and-0092.svg)
+   *উপর থেকে নিচে দেখুন: 1টি, 2টি, তারপর 3টি NOR।*
 
-   - NAND and NOR are the only two universal gates among the standard gates.
-   - NAND is preferred in practice (cheaper and faster in CMOS/TTL).
+   - ধাপ ১, NOT: দুই input-এ একই A দিই। 0, 0 দিলে 1, আর 1, 1 দিলে 0, অর্থাৎ উল্টে গেল।
+   - ধাপ ২, OR: NOR হলো উল্টানো OR। পরে আরেকটি NOR দিয়ে আবার উল্টালে OR।
+   - ধাপ ৩, AND: A ও B আগে উল্টে তারপর NOR। দুটিই 1 হলে উল্টে 0, 0, আর NOR দেয় 1। অন্য সব ক্ষেত্রে 0। এটাই AND।
+   - ধাপ ৪: তিনটিই হলো, তাই NOR universal।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - B) AND উল্টাতে পারে না, তাই NOT বানানো যায় না।
+   - C) NOT শুধু একটি input নেয়, দুটি সংকেত মেলাতে পারে না।
+   - D) OR-ও উল্টাতে পারে না।
+
+   এই তিনটি হলো basic gate, universal নয়। নামে "basic" বলে এদের universal ভেবে ফেলবেন না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Universal gate দুটি: NAND ও NOR।
+   - NOR দিয়ে লাগে: NOT 1টি, OR 2টি, AND 3টি, XNOR 4টি, XOR 5টি।
+   - NAND দিয়ে লাগে: NOT 1টি, AND 2টি, OR 3টি, XOR 4টি, XNOR 5টি।
+   - ধাপ ৩-এর পেছনের সূত্র De Morgan's law: $\overline{\bar{A} + \bar{B}} = A \cdot B$।
 
    </blockquote>
    </details>

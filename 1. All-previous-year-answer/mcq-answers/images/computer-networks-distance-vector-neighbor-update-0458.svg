@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="310" viewBox="0 0 860 310" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="860" height="310" fill="#ffffff"/><line x1="130" y1="210" x2="400.0" y2="70.0" stroke="#16a34a" stroke-width="4"/>
+<line x1="400" y1="70" x2="700.0" y2="210.0" stroke="#16a34a" stroke-width="4"/>
+<line x1="130" y1="210" x2="700.0" y2="210.0" stroke="#6b7280" stroke-width="3"/>
+<circle cx="130" cy="210" r="32" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="130" y="216" font-size="22" fill="#111827" text-anchor="middle" font-weight="bold">X</text>
+<circle cx="400" cy="70" r="32" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="400" y="76" font-size="22" fill="#111827" text-anchor="middle" font-weight="bold">Y</text>
+<circle cx="700" cy="210" r="32" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="700" y="216" font-size="22" fill="#111827" text-anchor="middle" font-weight="bold">Z</text>
+<text x="235" y="125" font-size="22" fill="#16a34a" text-anchor="middle" font-weight="bold">1</text>
+<text x="575" y="125" font-size="22" fill="#16a34a" text-anchor="middle" font-weight="bold">2</text>
+<text x="415" y="200" font-size="22" fill="#111827" text-anchor="middle" font-weight="bold">5</text>
+<text x="430" y="250" font-size="17" fill="#111827" text-anchor="middle">সরাসরি X থেকে Z: 5</text>
+<text x="430" y="285" font-size="19" fill="#16a34a" text-anchor="middle" font-weight="bold">Y হয়ে: 1 + 2 = 3, তাই table-এ বসে 3</text>
+<text x="560" y="62" font-size="17" fill="#111827" text-anchor="start">Y জানায়: "আমার থেকে Z = 2"</text></svg>

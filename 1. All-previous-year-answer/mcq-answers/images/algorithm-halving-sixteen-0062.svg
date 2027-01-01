@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="760" height="300" fill="#ffffff"/>
+<text x="380" y="32" font-size="22" fill="#1c2434" text-anchor="middle" font-weight="bold">প্রতি তুলনায় অর্ধেক বাকি</text>
+<text x="20" y="80" font-size="18" fill="#1c2434" text-anchor="start">শুরু</text>
+<rect x="130" y="55" width="30" height="34" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="164" y="55" width="30" height="34" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="198" y="55" width="30" height="34" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="232" y="55" width="30" height="34" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="266" y="55" width="30" height="34" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="300" y="55" width="30" height="34" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="334" y="55" width="30" height="34" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="368" y="55" width="30" height="34" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="402" y="55" width="30" height="34" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="436" y="55" width="30" height="34" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="470" y="55" width="30" height="34" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="504" y="55" width="30" height="34" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="538" y="55" width="30" height="34" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="572" y="55" width="30" height="34" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="606" y="55" width="30" height="34" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="640" y="55" width="30" height="34" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="686" y="80" font-size="20" fill="#1c2434" text-anchor="start" font-weight="bold">16</text>
+<text x="20" y="127" font-size="18" fill="#1c2434" text-anchor="start">1 বার পর</text>
+<rect x="130" y="102" width="30" height="34" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="164" y="102" width="30" height="34" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="198" y="102" width="30" height="34" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="232" y="102" width="30" height="34" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="266" y="102" width="30" height="34" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="300" y="102" width="30" height="34" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="334" y="102" width="30" height="34" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="368" y="102" width="30" height="34" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="414" y="127" font-size="20" fill="#1c2434" text-anchor="start" font-weight="bold">8</text>
+<text x="20" y="174" font-size="18" fill="#1c2434" text-anchor="start">2 বার পর</text>
+<rect x="130" y="149" width="30" height="34" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="164" y="149" width="30" height="34" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="198" y="149" width="30" height="34" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="232" y="149" width="30" height="34" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="278" y="174" font-size="20" fill="#1c2434" text-anchor="start" font-weight="bold">4</text>
+<text x="20" y="221" font-size="18" fill="#1c2434" text-anchor="start">3 বার পর</text>
+<rect x="130" y="196" width="30" height="34" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="164" y="196" width="30" height="34" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="210" y="221" font-size="20" fill="#1c2434" text-anchor="start" font-weight="bold">2</text>
+<text x="20" y="268" font-size="18" fill="#1c2434" text-anchor="start">4 বার পর</text>
+<rect x="130" y="243" width="30" height="34" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="176" y="268" font-size="20" fill="#1c2434" text-anchor="start" font-weight="bold">1</text>
+</svg>

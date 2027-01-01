@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="460" viewBox="0 0 760 460" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="760" height="460" fill="#ffffff"/>
+<path d="M480 40L410 110" fill="none" stroke="#15803d" stroke-width="5"/>
+<path d="M480 40L550 110" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M410 110L340 180" fill="none" stroke="#15803d" stroke-width="5"/>
+<path d="M410 110L480 180" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M340 180L270 250" fill="none" stroke="#15803d" stroke-width="5"/>
+<path d="M340 180L410 250" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M270 250L200 320" fill="none" stroke="#15803d" stroke-width="5"/>
+<path d="M270 250L340 320" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M200 320L130 390" fill="none" stroke="#15803d" stroke-width="5"/>
+<path d="M200 320L270 390" fill="none" stroke="#475569" stroke-width="2.5"/>
+<circle cx="480" cy="40" r="22" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/><text x="480" y="47" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">I</text>
+<circle cx="410" cy="110" r="22" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/><text x="410" y="117" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">I</text>
+<circle cx="550" cy="110" r="22" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="550" y="117" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">L</text>
+<circle cx="340" cy="180" r="22" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/><text x="340" y="187" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">I</text>
+<circle cx="480" cy="180" r="22" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="480" y="187" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">L</text>
+<circle cx="270" cy="250" r="22" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/><text x="270" y="257" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">I</text>
+<circle cx="410" cy="250" r="22" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="410" y="257" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">L</text>
+<circle cx="200" cy="320" r="22" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/><text x="200" y="327" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">I</text>
+<circle cx="340" cy="320" r="22" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="340" y="327" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">L</text>
+<circle cx="130" cy="390" r="22" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="130" y="397" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">L</text>
+<circle cx="270" cy="390" r="22" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="270" y="397" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">L</text>
+<text x="20" y="47" font-size="18" fill="#64748b" text-anchor="start" font-weight="bold">level 0</text>
+<text x="20" y="117" font-size="18" fill="#64748b" text-anchor="start" font-weight="bold">level 1</text>
+<text x="20" y="187" font-size="18" fill="#64748b" text-anchor="start" font-weight="bold">level 2</text>
+<text x="20" y="257" font-size="18" fill="#64748b" text-anchor="start" font-weight="bold">level 3</text>
+<text x="20" y="327" font-size="18" fill="#64748b" text-anchor="start" font-weight="bold">level 4</text>
+<text x="20" y="397" font-size="18" fill="#64748b" text-anchor="start" font-weight="bold">level 5</text>
+<text x="630" y="200" font-size="18" fill="#15803d" text-anchor="start" font-weight="bold">সবুজ I = 5</text>
+<text x="630" y="230" font-size="18" fill="#1d4ed8" text-anchor="start" font-weight="bold">নীল L = 6</text>
+<text x="380" y="445" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">মোট 11 node, সবচেয়ে লম্বা পথে 5টি edge</text>
+</svg>

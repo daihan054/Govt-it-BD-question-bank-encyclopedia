@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="250" viewBox="0 0 860 250" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="860" height="250" fill="#ffffff"/><rect x="10" y="75" width="140" height="80" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="80.0" y="121.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Computer</text>
+<rect x="265" y="60" width="220" height="110" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="375.0" y="110.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Acoustic coupler</text>
+<text x="375.0" y="132.0" font-size="18" fill="#111827" text-anchor="middle">speaker + mic</text>
+<rect x="600" y="75" width="130" height="80" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="665.0" y="121.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Handset</text>
+<rect x="775" y="75" width="78" height="80" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="814.0" y="110.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">Phone</text>
+<text x="814.0" y="132.0" font-size="16" fill="#111827" text-anchor="middle">line</text>
+<polygon points="263,100 253.0,105.0 253.0,95.0" fill="#2563eb"/>
+<line x1="150" y1="100" x2="253.0" y2="100.0" stroke="#2563eb" stroke-width="3"/>
+<polygon points="152,130 162.0,125.0 162.0,135.0" fill="#2563eb"/>
+<line x1="265" y1="130" x2="162.0" y2="130.0" stroke="#2563eb" stroke-width="3"/>
+<polygon points="598,100 588.0,105.0 588.0,95.0" fill="#ea580c"/>
+<line x1="485" y1="100" x2="588.0" y2="100.0" stroke="#ea580c" stroke-width="3" stroke-dasharray="7 5"/>
+<polygon points="487,130 497.0,125.0 497.0,135.0" fill="#ea580c"/>
+<line x1="600" y1="130" x2="497.0" y2="130.0" stroke="#ea580c" stroke-width="3" stroke-dasharray="7 5"/>
+<line x1="730" y1="115" x2="775" y2="115" stroke="#6b7280" stroke-width="3"/>
+<text x="207" y="195" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">digital signal</text>
+<text x="542" y="195" font-size="17" fill="#ea580c" text-anchor="middle" font-weight="bold">শব্দ (sound)</text>
+<text x="430" y="235" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">মাঝখানে তার নেই, জোড়া লাগায় শব্দ</text></svg>

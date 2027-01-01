@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="290" viewBox="0 0 800 290" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="800" height="290" fill="#ffffff"/>
+<text x="30" y="66" font-size="20" text-anchor="middle" fill="#111" font-weight="bold">T</text>
+<text x="30" y="146" font-size="20" text-anchor="middle" fill="#111" font-weight="bold">P</text>
+<text x="30" y="226" font-size="20" text-anchor="middle" fill="#111" font-weight="bold">R</text>
+<rect x="130" y="195" width="110" height="50" rx="6" fill="#ffd0d0" stroke="#333" stroke-width="2"/>
+<text x="185" y="226.3" font-size="18" text-anchor="middle" fill="#111">NOT</text>
+<polyline points="50,220 128,220" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="128.0,220.0 116.3,214.3 116.3,225.7" fill="#333"/>
+<rect x="350" y="125" width="120" height="95" rx="6" fill="#fff3b0" stroke="#333" stroke-width="2"/>
+<text x="410" y="178.8" font-size="18" text-anchor="middle" fill="#111">OR</text>
+<polyline points="50,140 348,140" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="348.0,140.0 336.3,134.3 336.3,145.7" fill="#333"/>
+<polyline points="240,220 290,220 290,200 348,200" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="348.0,200.0 336.3,194.3 336.3,205.7" fill="#333"/>
+<text x="296" y="246" font-size="17" text-anchor="start" fill="#111">R = 0 হলে 1</text>
+<rect x="560" y="45" width="120" height="110" rx="6" fill="#c8f0d0" stroke="#333" stroke-width="2"/>
+<text x="620" y="106.3" font-size="18" text-anchor="middle" fill="#111">AND</text>
+<polyline points="50,60 558,60" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="558.0,60.0 546.3,54.3 546.3,65.7" fill="#333"/>
+<polyline points="470,172 515,172 515,135 558,135" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="558.0,135.0 546.3,129.3 546.3,140.7" fill="#333"/>
+<polyline points="680,100 745,100" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="745.0,100.0 733.3,94.3 733.3,105.7" fill="#333"/>
+<text x="765" y="107" font-size="20" text-anchor="middle" fill="#111" font-weight="bold">W</text>
+<text x="400" y="280" font-size="19" text-anchor="middle" fill="#111" font-weight="bold">W = T AND (P OR NOT R)</text>
+</svg>

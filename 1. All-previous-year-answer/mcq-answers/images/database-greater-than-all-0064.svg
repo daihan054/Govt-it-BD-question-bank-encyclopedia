@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="215" viewBox="0 0 860 215" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="860" height="215" fill="#fff"/>
+<text x="430" y="28" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">salary &gt; ALL (...) হলে সবচেয়ে বড় মান 100-কেও ছাড়াতে হবে</text>
+<rect x="20" y="60" width="58" height="46" rx="8" fill="#fee2e2" stroke="#475569" stroke-width="1.5"/>
+<text x="49.0" y="89.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">10</text>
+<rect x="88" y="60" width="58" height="46" rx="8" fill="#fee2e2" stroke="#475569" stroke-width="1.5"/>
+<text x="117.0" y="89.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">20</text>
+<rect x="156" y="60" width="58" height="46" rx="8" fill="#fee2e2" stroke="#475569" stroke-width="1.5"/>
+<text x="185.0" y="89.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">30</text>
+<rect x="224" y="60" width="58" height="46" rx="8" fill="#fee2e2" stroke="#475569" stroke-width="1.5"/>
+<text x="253.0" y="89.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">40</text>
+<rect x="292" y="60" width="58" height="46" rx="8" fill="#fee2e2" stroke="#475569" stroke-width="1.5"/>
+<text x="321.0" y="89.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">50</text>
+<rect x="360" y="60" width="58" height="46" rx="8" fill="#fee2e2" stroke="#475569" stroke-width="1.5"/>
+<text x="389.0" y="89.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">60</text>
+<rect x="428" y="60" width="58" height="46" rx="8" fill="#fee2e2" stroke="#475569" stroke-width="1.5"/>
+<text x="457.0" y="89.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">70</text>
+<rect x="496" y="60" width="58" height="46" rx="8" fill="#fee2e2" stroke="#475569" stroke-width="1.5"/>
+<text x="525.0" y="89.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">80</text>
+<rect x="564" y="60" width="58" height="46" rx="8" fill="#fee2e2" stroke="#475569" stroke-width="1.5"/>
+<text x="593.0" y="89.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">90</text>
+<rect x="632" y="60" width="58" height="46" rx="8" fill="#fee2e2" stroke="#475569" stroke-width="1.5"/>
+<text x="661.0" y="89.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">100</text>
+<text x="360" y="135" font-size="16" fill="#b91c1c" text-anchor="middle" font-weight="bold">10টি salary, কোনোটিই 100-এর চেয়ে বড় নয়</text>
+<line x1="700" y1="48" x2="700" y2="150" stroke="#15803d" stroke-width="3" stroke-dasharray="6 4"/>
+<rect x="714" y="60" width="130" height="46" rx="8" fill="#fff" stroke="#15803d" stroke-width="1.5"/>
+<text x="779.0" y="89.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">কেউ নেই</text>
+<text x="778" y="135" font-size="16" fill="#15803d" text-anchor="middle" font-weight="bold">&gt; 100 এলাকা</text>
+<text x="430" y="190" font-size="18" fill="#0f172a" text-anchor="middle" font-weight="bold">COUNT(*) = 0</text>
+</svg>

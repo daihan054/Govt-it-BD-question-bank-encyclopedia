@@ -28,23 +28,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Stack.** When you remove recursion from an algorithm, you need your own *stack* to remember the work that is still waiting to be done.
+   **সঠিক উত্তর: (a) Stack।** Recursion বাদ দিলে "কোন কাজগুলো এখনও বাকি" সেটা নিজেকেই মনে রাখতে হয়, আর সেই কাজটা করে stack।
 
-   A *recursive* function is a function that calls itself. Each call must remember its parameters, local variables and the place to return to. The computer keeps this information on the *call stack*. The call that started last must finish first, which is exactly the LIFO (Last In First Out) rule of a stack.
+   **আগে বেসিকটা বুঝি**
 
-   So, when we write the same algorithm without recursion (a *non-recursive* or *iterative* version), we create an explicit stack ourselves. We push the pending items and pop them one by one. Iterative DFS (Depth First Search) and iterative inorder/preorder tree traversal all work this way.
+   - **Recursive algorithm**: যে function সমস্যাটা একটু ছোট করে নিজেই নিজেকে আবার ডাকে।
+   - **Non-recursive (iterative) algorithm**: একই কাজ, কিন্তু নিজেকে না ডেকে loop দিয়ে করা।
+   - **Stack**: থাকে থাকে রাখা থালার মতো। যেটা শেষে রাখবেন, সেটাই আগে তুলবেন। এই নিয়মের নাম LIFO (Last In First Out)।
 
-   **Why the other options are wrong:**
-   - **(b) Linked list** – it only stores items; it has no built-in "last pending call first" rule.
-   - **(c) Tree** – trees are often *processed* by recursion, but a tree does not *replace* recursion.
-   - **(d) Queue** – a queue is FIFO; it gives level-order (BFS) behaviour, not the order of nested calls.
+   ধরুন `fact(3)` ডাকল `fact(2)`-কে, সে ডাকল `fact(1)`-কে। `fact(1)` শেষ না হওয়া পর্যন্ত বাকি দুজন অপেক্ষায় থাকে। কে কোথায় থেমে আছে, computer সেটা জমা রাখে **call stack** নামের একটি stack-এ:
 
-   **Remember for the exam:**
-   - Recursion is implemented with a **stack** (the call stack).
-   - Each call pushes an *activation record* (parameters, local variables, return address).
-   - Too deep recursion fills the call stack and causes a **stack overflow**.
-   - Iterative DFS → stack; BFS → queue.
-   - Tail recursion can be turned into a simple loop with no stack at all.
+   ![fact(3), fact(2), fact(1) একে একে stack-এ ঢোকে এবং উল্টো order-এ বের হয়](images/data-structure-call-stack-fact3-0006.svg)
+   *দেখুন, সবার শেষে ঢোকা fact(1) সবার আগে বের হচ্ছে।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Recursion চললে call stack-টা computer নিজে থেকেই চালায়, আমরা টের পাই না।
+   - ধাপ ২: Recursion তুলে loop লিখলে ওই সুবিধা আর থাকে না। অথচ বাকি কাজগুলো মনে রাখার দরকার থেকেই যায়।
+   - ধাপ ৩: তাই code-এ নিজেরাই একটি stack বানাই। বাকি কাজ push করি (উপরে রাখি), আর একটা একটা করে pop করি (উপর থেকে তুলি)।
+
+   যেমন tree-র inorder traversal বা graph-এর DFS recursion ছাড়া লিখলে সাধারণত code-এ একটি stack দেখা যায়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Linked List শুধু data জমা রাখে। "শেষেরটা আগে" এমন কোনো নিয়ম এর নিজের নেই।
+   - (c) Tree-র উপর recursion চালানো হয়, কিন্তু recursion-এর বদলি হিসেবে tree বসানো যায় না।
+   - (d) Queue-তে যে আগে আসে সে আগে বের হয়। Recursion-এ দরকার ঠিক উল্টোটা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Recursion চলে **stack** দিয়ে; recursion সরালেও লাগে stack।
+   - প্রতিটি call-এর জন্য stack-এ একটি **activation record** (stack frame) বসে: parameter, local variable ও ফেরার address।
+   - অনেক গভীর recursion হলে জায়গা শেষ হয়ে যায়: **stack overflow**।
+   - Tail recursion (নিজেকে ডাকাটাই শেষ কাজ) সাধারণ loop দিয়েই লেখা যায়, আলাদা stack লাগে না।
+   - DFS-এ stack, BFS-এ queue।
 
    </blockquote>
    </details>
@@ -61,29 +78,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Stack.** A stack follows LIFO (Last In First Out): the item added last is the first one removed.
+   **সঠিক উত্তর: (b) Stack।** Stack-এ যে জিনিস সবার শেষে ঢোকে, সেটাই সবার আগে বের হয়।
 
-   A *stack* is a linear data structure where both insertion (called **push**) and deletion (called **pop**) happen at only one end, called the **top**. Think of a pile of plates: you put a new plate on top, and you also take a plate from the top. So the plate you placed last comes out first.
+   **আগে বেসিকটা বুঝি**
 
-   ![Stack with push and pop at the same end (LIFO) compared with a queue that inserts at the rear and removes from the front (FIFO)](images/data-structure-stack-vs-queue.webp)
-   *Figure: Stack (LIFO) vs Queue (FIFO). Source: GeeksforGeeks.*
+   **LIFO** মানে Last In First Out: শেষে এলে আগে বের হওয়া।
 
-   **Why the other options are wrong:**
-   - **(a) Queue** – the key given in the book, but it is wrong. A queue is FIFO (First In First Out): insertion at the rear, deletion at the front.
-   - **(c) Linked list** – a general list; you can insert or delete anywhere, so it has no fixed LIFO rule.
-   - **(d) Tree** – a hierarchical (parent–child) structure, not a LIFO structure.
+   এক গাদা থালার কথা ভাবুন। নতুন থালা রাখেন উপরে, নেওয়ার সময়ও উপর থেকেই নেন। তাই শেষে রাখা থালাটাই প্রথমে হাতে আসে। **Stack** ঠিক এমন একটি data structure। এর খোলা মুখ একটাই, নাম **top**।
 
-   **Remember for the exam:**
+   - **push** = top-এ নতুন element রাখা
+   - **pop** = top থেকে element তুলে নেওয়া
 
-   | Structure | Rule | Insert / delete happen at | Real-life picture |
+   ![A, B, C push করার পর pop করলে C বের হয়](images/data-structure-stack-push-pop-0004.svg)
+   *সবুজ ঘরটি top। C শেষে ঢুকেছে, pop করলে C-ই আগে বেরিয়েছে।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: LIFO হতে হলে ঢোকা আর বের হওয়া একই মুখ দিয়ে হতে হবে।
+   - ধাপ ২: চারটি option-এর মধ্যে শুধু stack-এ ঢোকা ও বের হওয়া দুটোই top দিয়ে। তাই উত্তর stack।
+
+   একটি বইয়ে এই প্রশ্নের উত্তর Queue ছাপা আছে। সেটা ভুল, কারণ queue চলে উল্টো নিয়মে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Queue হলো FIFO (First In First Out)। ticket counter-এর লাইনের মতো, যে আগে আসে সে আগে যায়।
+   - (c) Linked list-এ শুরু, শেষ বা মাঝখান, যেকোনো জায়গায় ঢোকানো ও মোছা যায়। তাই LIFO বাধ্যতামূলক নয়।
+   - (d) Tree-তে data থাকে parent ও child হিসেবে স্তরে স্তরে। এখানে আগে-পরে বের হওয়ার নিয়ম নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Structure | নিয়ম | ঢোকে | বের হয় |
    |---|---|---|---|
-   | Stack | LIFO (Last In First Out) | the same end, the *top* | pile of plates |
-   | Queue | FIFO (First In First Out) | rear (insert), front (delete) | line at a ticket counter |
-   | Deque | both | both ends | a line where people can join or leave at either end |
-   | Priority queue | highest priority first | removal by priority | hospital emergency room |
+   | Stack | LIFO | top | top |
+   | Queue | FIFO | rear | front |
+   | Deque | দুটোই সম্ভব | দুই মাথা | দুই মাথা |
+   | Priority queue | যার priority বেশি সে আগে | যেকোনো সময় | সবচেয়ে বেশি priority |
 
-   - LIFO is also written FILO (First In Last Out); both describe a stack.
-   - Stack operations push, pop and peek (top) all take O(1) time.
+   - LIFO আর FILO (First In Last Out) একই কথা, দুটোই stack।
+   - push, pop, peek (শুধু top দেখা) প্রতিটির সময় O(1), মানে element যতই থাকুক সময় একই।
 
    </blockquote>
    </details>
@@ -100,33 +132,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Queue.** Breadth-First Search (BFS) uses a queue so that it visits a graph level by level.
+   **সঠিক উত্তর: (b) Queue।** BFS কাছের node আগে দেখে, দূরের node পরে। Queue এই order-টা নিজে থেকেই ধরে রাখে।
 
-   *BFS* is a way to visit every vertex (node) of a graph. It starts at a source vertex, visits all its direct neighbours first, then the neighbours of those neighbours, and so on. To keep this "nearest first" order, BFS puts newly found vertices at the rear of a *queue* (FIFO – First In First Out) and always takes the next vertex from the front. BFS also keeps a *visited* array so it does not visit a vertex twice.
+   **আগে বেসিকটা বুঝি**
 
-   ![Undirected graph with vertices 0, 1, 2, 3 and 4; edges 0-1, 0-2, 1-2, 2-3 and 2-4](images/algorithm-bfs-example-undirected-graph.webp)
-   *Figure: Example graph for BFS. Source: GeeksforGeeks.*
+   - **Graph** = কিছু বিন্দু আর তাদের জোড়া দেওয়া কিছু দাগ। বিন্দুকে বলে **vertex** বা node, দাগকে বলে **edge**।
+   - **BFS** (Breadth-First Search) = graph-এর সব node ঘুরে দেখার একটি উপায়। প্রথমে শুরুর node, তারপর তার সব প্রতিবেশী, তারপর প্রতিবেশীদের প্রতিবেশী।
+   - **Queue** = লাইনের মতো data structure। নতুনরা দাঁড়ায় পেছনে (rear), বের হয় সামনে থেকে (front)। যে আগে আসে সে আগে যায় (FIFO)।
 
-   | Step | Take from front | Add to rear | Queue after |
+   ![পাঁচটি node-এর graph তিনটি level-এ ভাগ করা: 0, তারপর 1 ও 2, তারপর 3 ও 4](images/data-structure-bfs-levels-0003.svg)
+   *BFS উপর থেকে নিচে এক level শেষ করে পরের level-এ যায়।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ছবির graph-এ 0 থেকে BFS চালাই। একই node যেন দুবার না ঢোকে, তাই দেখা node-গুলো চিহ্ন দিয়ে রাখা হয় (visited)।
+
+   | ধাপ | সামনে থেকে বের হলো | পেছনে ঢুকল | Queue এখন |
    |---|---|---|---|
-   | start | – | 0 | [0] |
-   | Step 1 | 0 | 1, 2 | [1, 2] |
-   | Step 2 | 1 | – (0, 2 already seen) | [2] |
-   | Step 3 | 2 | 3, 4 | [3, 4] |
-   | Step 4 | 3, then 4 | – | [ ] |
+   | শুরু | | 0 | 0 |
+   | ১ | 0 | 1, 2 | 1, 2 |
+   | ২ | 1 | নতুন কেউ নেই | 2 |
+   | ৩ | 2 | 3, 4 | 3, 4 |
+   | ৪ | 3 | নতুন কেউ নেই | 4 |
+   | ৫ | 4 | নতুন কেউ নেই | খালি |
 
-   BFS order from 0: **0 1 2 3 4**.
+   বের হওয়ার order: **0, 1, 2, 3, 4**। দেখুন, 1 আর 2 আগে লাইনে দাঁড়িয়েছে, তাই 3 আর 4-এর আগে বের হয়েছে। এভাবেই queue level ধরে রাখে।
 
-   **Why the other options are wrong:**
-   - **(a) Stack** – LIFO; it makes the search go deep first, which is DFS (Depth-First Search).
-   - **(c) Heap** – used in Dijkstra's and Prim's algorithms (priority queue), not plain BFS.
-   - **(d) Hash table** – may store "visited" marks, but it does not decide the visiting order.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam:**
-   - BFS → **queue**; DFS → **stack** (or recursion).
-   - Both take **O(V + E)** time with an adjacency list (V = vertices, E = edges).
-   - BFS finds the **shortest path in an unweighted graph**.
-   - Level-order traversal of a tree is BFS on a tree.
+   - (a) Stack শেষে পাওয়া node আগে দেয়, তাই এক পথ ধরে গভীরে চলে যায়। সেটা DFS (Depth-First Search)।
+   - (c) Heap লাগে Dijkstra ও Prim-এর মতো algorithm-এ, যেখানে সবচেয়ে ছোট মান আগে তুলতে হয়।
+   - (d) Hash table দিয়ে "এই node দেখা হয়েছে কি না" রাখা যায়, কিন্তু কে আগে যাবে সেটা ঠিক করা যায় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - BFS → **queue**; DFS → **stack** বা recursion।
+   - Adjacency list ব্যবহার করলে দুটোরই সময় **O(V + E)**। V = vertex-এর সংখ্যা, E = edge-এর সংখ্যা।
+   - Edge-এ weight না থাকলে BFS **shortest path** দেয় (সবচেয়ে কম edge-এর পথ)।
+   - Tree-র level-order traversal আসলে BFS।
 
    </blockquote>
    </details>
@@ -143,23 +186,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Last In First Out.** A stack is called a LIFO structure because the element pushed last is popped first.
+   **সঠিক উত্তর: (ক) Last In First Out।** Stack-এ শেষে রাখা element আগে বের হয়, তাই এর নাম LIFO।
 
-   A *stack* allows insertion (**push**) and deletion (**pop**) at only one end, the **top**. In the picture below, A, B and C are pushed in that order. C sits on top, so C is the first to come out when we pop.
+   **আগে বেসিকটা বুঝি**
 
-   ![Push puts C on top of B and A; pop removes C first from the top of the stack](images/data-structure-stack-push-pop-lifo.webp)
-   *Figure: Push and pop on a stack – the last item in (C) is the first item out. Source: GeeksforGeeks.*
+   **Stack** এমন একটি data structure, যার শুধু একটি মুখ খোলা। সেই মুখের নাম **top**। নতুন element এখানেই রাখতে হয় (**push**), তুলতেও হয় এখান থেকেই (**pop**)। বইয়ের গাদার মতো: নিচের বই টেনে বের করা যায় না, আগে উপরেরটা সরাতে হয়।
 
-   **Why the other options are wrong:**
-   - **(খ) First In Last Out** – this describes the same behaviour (FILO), but the standard name used in books and exams is LIFO. When both appear, choose LIFO.
-   - **(গ) Last In Last Out** – not a real data-structure rule.
-   - **(ঘ) First In First Out** – FIFO is the rule of a **queue**.
+   ![A, B, C push করার পর pop করলে C বের হয়](images/data-structure-stack-push-pop-0004.svg)
+   *চারটি ছবি বাম থেকে ডানে দেখুন। সবুজ ঘরটি top।*
 
-   **Remember for the exam:**
-   - Stack = LIFO = FILO; Queue = FIFO = LILO.
-   - Main stack operations: `push`, `pop`, `peek`/`top`, `isEmpty` – all O(1).
-   - Popping an empty stack → **underflow**; pushing into a full stack → **overflow**.
-   - Uses: function calls and recursion, undo, browser back button, expression conversion and evaluation, bracket matching.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: A, B, C পরপর push করলাম। শেষে (Last) ঢুকল C, তাই C উপরে।
+   - ধাপ ২: এবার pop করলে প্রথমে (First) বের হলো C।
+   - ধাপ ৩: যে Last In, সে-ই First Out। তাই নাম **Last In First Out**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (খ) First In Last Out আসলে একই ঘটনা উল্টো দিক থেকে বলা: A প্রথমে ঢুকেছে, বের হবে সবার শেষে। কথাটা ভুল নয়, তবে বই ও পরীক্ষায় stack-এর প্রচলিত নাম LIFO। দুটোই option-এ থাকলে LIFO বাছুন।
+   - (গ) Last In Last Out মানে যে শেষে আসে সে শেষে যায়। এটা queue-এর নিয়মের আরেক রূপ।
+   - (ঘ) First In First Out (FIFO) হলো **queue**-এর নিয়ম।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Stack = LIFO = FILO; Queue = FIFO = LILO।
+   - মূল operation: `push`, `pop`, `peek` (top দেখা, তোলা নয়), `isEmpty`। প্রতিটি O(1)।
+   - খালি stack-এ pop = **underflow**; ভরা stack-এ push = **overflow**।
+   - ব্যবহার: function call, recursion, undo, browser-এর back button, bracket মেলানো, expression হিসাব করা।
 
    </blockquote>
    </details>
@@ -176,26 +229,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Queue.** A queue follows FIFO (First In First Out): the element that enters first leaves first.
+   **সঠিক উত্তর: (খ) Queue।** Queue-তে যে আগে ঢোকে, সে-ই আগে বের হয়।
 
-   A *queue* is a linear data structure with two ends. New elements are added at the **rear** (this is called **enqueue**), and elements are removed from the **front** (this is called **dequeue**). It works like a line of people at a bank counter: the person who came first is served first.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(ক) Stack** – follows LIFO (Last In First Out); the newest item leaves first.
-   - **(গ) Tree** – a hierarchical (parent–child) structure; it has no FIFO rule.
-   - **(ঘ) Graph** – a set of vertices joined by edges; it has no FIFO rule either (though BFS on a graph *uses* a queue).
+   **FIFO** মানে First In First Out: আগে এলে আগে যাওয়া। Bank counter-এর লাইন ভাবুন। নতুন মানুষ দাঁড়ায় পেছনে, সেবা পায় সামনের জন।
 
-   **Remember for the exam:**
+   **Queue** সেই লাইনেরই data structure। এর দুই মাথা:
 
-   | Queue type | Key point |
+   - **rear** (পেছন): এখানে নতুন element ঢোকে। কাজটির নাম **enqueue**।
+   - **front** (সামনে): এখান থেকে element বের হয়। কাজটির নাম **dequeue**।
+
+   ![A, B, C, D-র queue: front থেকে A বের হয়, rear দিয়ে নতুন element ঢোকে](images/data-structure-queue-front-rear-0005.svg)
+   *A সবার আগে এসেছে, তাই front-এ আছে।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: A, B, C, D এই order-এ ঢুকল। A থাকল front-এ, D থাকল rear-এ।
+   - ধাপ ২: dequeue করলে বের হবে A, তারপর B, C, D।
+   - ধাপ ৩: ঢোকার order আর বের হওয়ার order একই। এটাই FIFO, আর এটাই queue।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) Stack-এ ঢোকা ও বের হওয়া একই মুখ দিয়ে, তাই শেষেরটা আগে যায় (LIFO)।
+   - (গ) Tree-তে data সাজানো থাকে parent-child হিসেবে স্তরে স্তরে। কোনো front বা rear নেই।
+   - (ঘ) Graph হলো কিছু node আর তাদের সংযোগ। Graph-এ BFS চালাতে queue লাগে ঠিকই, কিন্তু graph নিজে FIFO নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Queue-এর ধরন | মূল কথা |
    |---|---|
-   | Simple (linear) queue | insert at rear, delete at front |
-   | Circular queue | rear wraps around to reuse empty space at the start |
-   | Priority queue | element with the highest priority leaves first |
-   | Deque | insert and delete at both ends |
+   | Linear queue | rear-এ ঢোকে, front থেকে বের হয় |
+   | Circular queue | শেষ ঘরের পর আবার প্রথম ঘর, তাই খালি জায়গা কাজে লাগে |
+   | Priority queue | যার priority বেশি, সে আগে বের হয় |
+   | Deque | দুই মাথাতেই ঢোকানো ও বের করা যায় |
 
-   - Enqueue and dequeue take O(1) time.
-   - Uses: CPU and printer scheduling, BFS, buffering of data, call-center waiting lines.
+   - enqueue ও dequeue দুটোই O(1)।
+   - ব্যবহার: CPU scheduling, printer-এর কাজের লাইন, BFS, data buffer।
 
    </blockquote>
    </details>
@@ -212,9 +282,11 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Stack.** Every function call, including a recursive one, is stored on the call stack.
+   **সঠিক উত্তর: (a) Stack।** Function নিজেকে ডাকলে প্রতিটি অসমাপ্ত call একটি stack-এ জমা থাকে।
 
-   *Recursion* means a function calls itself until a *base condition* stops it. Each call needs its own copy of parameters and local variables, and it must know where to return. When a function is called, an **activation record** (also called a *stack frame*) holding the return address, parameters and local variables is pushed onto the stack. When the call ends, its frame is popped and control goes back to the caller. The deepest call finishes first, so the order is LIFO.
+   **আগে বেসিকটা বুঝি**
+
+   **Recursion** মানে একটি function নিজেই নিজেকে ডাকে, যতক্ষণ না থামার শর্ত (**base case**) আসে। যেমন 3-এর factorial (3 × 2 × 1):
 
    ```c
    int fact(int n) {
@@ -223,20 +295,33 @@
    }
    ```
 
-   For `fact(3)`, frames are pushed in the order fact(3), fact(2), fact(1) and popped in the order fact(1), fact(2), fact(3).
+   `if (n <= 1)` হলো থামার শর্ত। না থামলে function একটি ছোট সংখ্যা দিয়ে নিজেকে আবার ডাকে।
 
-   ![Applications of stacks: function calls, recursion, undo/redo, syntax parsing and memory management](images/data-structure-applications-of-stack.webp)
-   *Figure: Common applications of stacks. Source: GeeksforGeeks.*
+   প্রতিটি call-এর নিজের কিছু তথ্য থাকে: `n`-এর মান, local variable, আর কাজ শেষে কোথায় ফিরতে হবে। এই তথ্যের প্যাকেটকে বলে **stack frame** বা **activation record**।
 
-   **Why the other options are wrong:**
-   - **(b) Queue** – FIFO; it would finish the first call first, which breaks nested calls.
-   - **(c) List** – a general container with no LIFO rule.
-   - **(d) Array** – can be used to build a stack, but the structure used for recursion is the stack itself.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
-   - Infinite or very deep recursion → **stack overflow**.
-   - Every recursive program can be written iteratively using an explicit stack.
-   - Memory: local variables and frames → stack; `malloc`/`new` objects → heap.
+   ![fact(3), fact(2), fact(1) একে একে stack-এ ঢোকে এবং উল্টো order-এ বের হয়](images/data-structure-call-stack-fact3-0006.svg)
+   *বাম থেকে ডানে দেখুন: তিনটি push, তারপর pop শুরু।*
+
+   - ধাপ ১: `fact(3)` শুরু হলো। তার দরকার `fact(2)`, তাই সে অপেক্ষায় থাকল।
+   - ধাপ ২: `fact(2)`-এর দরকার `fact(1)`, তাই সে-ও অপেক্ষায়।
+   - ধাপ ৩: `fact(1)` থামার শর্ত পেয়ে 1 ফেরত দিল। তার frame আগে pop হলো।
+   - ধাপ ৪: `fact(2)` দিল 2 × 1 = 2, শেষে `fact(3)` দিল 3 × 2 = 6।
+
+   যে শেষে ডাকা হয়েছে, সে আগে শেষ হয়েছে। এটাই LIFO (Last In First Out), মানে stack-এর নিয়ম।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Queue আগেরটা আগে ছাড়ে। তাহলে `fact(3)`-কে আগে শেষ হতে হতো, অথচ সে তো `fact(2)`-এর উত্তরের অপেক্ষায়।
+   - (c) List সাধারণ একটি তালিকা, শেষেরটা আগে বের করার কোনো নিয়ম এতে নেই।
+   - (d) Array দিয়ে stack বানানো যায়, কিন্তু recursion-এ যে নিয়মটা লাগে সেটা stack-এর।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Base case না থাকলে বা recursion বেশি গভীর হলে **stack overflow**।
+   - Function call-এর frame ও local variable থাকে stack memory-তে; `malloc` বা `new` দিয়ে নেওয়া জায়গা থাকে heap-এ।
+   - যেকোনো recursive program নিজের বানানো stack আর loop দিয়েও লেখা যায়।
 
    </blockquote>
    </details>
@@ -253,27 +338,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Stack.** Opening brackets are pushed on a stack, and each closing bracket must match the bracket popped from the top.
+   **সঠিক উত্তর: (A) Stack।** যে bracket সবার শেষে খোলা হয়, সেটাই সবার আগে বন্ধ হতে হয়। এই নিয়মটা stack-এর।
 
-   A string has *balanced parentheses* when each opening bracket has a closing bracket of the same type and they are properly nested. The last bracket opened must be the first one closed. This "last in, first out" order is exactly what a *stack* gives.
+   **আগে বেসিকটা বুঝি**
 
-   Steps of the algorithm:
-   - Read the characters one by one.
-   - Opening bracket → push.
-   - Closing bracket → stack empty means unbalanced; otherwise pop and compare the types.
-   - End of string → balanced only if the stack is empty.
+   **Balanced parenthesis** মানে দুটি শর্ত ঠিক থাকা:
 
-   Example: `[()]` → push `[`, push `(`, `)` pops `(` (match), `]` pops `[` (match), stack empty → balanced.
+   - প্রতিটি খোলা bracket-এর জন্য একই ধরনের একটি বন্ধ bracket আছে।
+   - তারা একে অন্যের ভেতরে ঠিকভাবে বসেছে, আড়াআড়ি নয়। `{[()]}` ঠিক আছে, কিন্তু `([)]` ঠিক নেই।
 
-   **Why the other options are wrong:**
-   - **B) Queue** – FIFO; it pairs a closing bracket with the oldest open one, so `([])` would fail.
-   - **C) Array** – only a storage area; the needed behaviour is the stack.
-   - **D) Tree** – used for parsing whole expressions (expression trees), not for this simple check.
+   **Stack** হলো থালার গাদার মতো data structure: শেষে রাখা জিনিস আগে তোলা হয় (LIFO)। উপরে রাখাকে বলে push, উপর থেকে তোলাকে বলে pop।
 
-   **Remember for the exam:**
-   - Time O(n), space O(n).
-   - `{[()]}` balanced; `([)]` and `((` not balanced.
-   - Compilers use a stack-based check like this during syntax analysis.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   নিয়মটা সহজ। বাম থেকে ডানে পড়ুন। খোলা bracket পেলে push করুন। বন্ধ bracket পেলে pop করে দেখুন জোড়া মেলে কি না। `[()]` দিয়ে দেখি:
+
+   | পড়লাম | কাজ | Stack (ডান দিকে top) |
+   |---|---|---|
+   | `[` | push | `[` |
+   | `(` | push | `[ (` |
+   | `)` | pop করে `(` পেলাম, মিলেছে | `[` |
+   | `]` | pop করে `[` পেলাম, মিলেছে | খালি |
+
+   শেষে stack খালি, তাই expression-টি balanced।
+
+   তিনভাবে ভুল ধরা পড়ে:
+
+   - জোড়া মেলে না, যেমন `([)]`
+   - বন্ধ bracket এল কিন্তু stack খালি, যেমন `)`
+   - পড়া শেষ, অথচ stack-এ কিছু রয়ে গেছে, যেমন `((`
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) Queue আগে খোলা bracket আগে দেয়। `([])`-তে `]` এলে সে দেবে `(`, তাই ঠিক expression-কেও ভুল বলবে।
+   - (C) Array শুধু জায়গা। Array-তে stack বানানো যায়, কিন্তু কাজের নিয়মটা stack-এর।
+   - (D) Tree পুরো expression-এর গঠন দেখাতে কাজে লাগে, এই সহজ মিল দেখার জন্য দরকার নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - n টি অক্ষরের জন্য সময় O(n), কারণ প্রতিটি অক্ষর একবার পড়া হয়। Stack-এর জন্য জায়গা সবচেয়ে বেশি O(n)।
+   - Compiler code-এর bracket ঠিক আছে কি না দেখতে এই ধারণাই ব্যবহার করে।
+   - একই ধরনের প্রশ্ন: infix থেকে postfix করা, postfix হিসাব করা, recursion, undo; সবগুলোর উত্তর stack।
 
    </blockquote>
    </details>
@@ -292,36 +397,51 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) −5.** The printed expression lost its `*` signs; the intended postfix expression is `A B 2 * + D B - C * -`, which gives −5.
+   **সঠিক উত্তর: (a) – 5।** Expression-এর হারানো `*` চিহ্নগুলো বসিয়ে হিসাব করলে মান হয় −5।
 
-   A *postfix* (Reverse Polish) expression puts each operator after its two operands. We evaluate it with a stack: scan from left to right, push each operand, and when an operator comes, pop two values, apply the operator (second-popped *op* first-popped) and push the result.
+   **আগে বেসিকটা বুঝি**
 
-   With A = 4, B = 3, C = 5, D = 6:
+   আমরা সাধারণত লিখি `3 + 4`, চিহ্নটা মাঝখানে। **Postfix** লেখায় চিহ্ন বসে দুই সংখ্যার **পরে**: `3 4 +`।
 
-   ```
-   Token  Action              Stack
-   4      push                4
-   3      push                4 3
-   2      push                4 3 2
-   *      3 * 2 = 6           4 6
-   +      4 + 6 = 10          10
-   6      push                10 6
-   3      push                10 6 3
-   -      6 - 3 = 3           10 3
-   5      push                10 3 5
-   *      3 * 5 = 15          10 15
-   -      10 - 15 = -5        -5
-   ```
+   - **Operand** = যার উপর কাজ হয় (সংখ্যা বা A, B)
+   - **Operator** = কাজের চিহ্ন (`+`, `-`, `*`)
 
-   In infix form this is (A + B × 2) − (D − B) × C = 10 − 15 = −5.
+   **প্রশ্নের misprint:** ছাপা আছে `A B 2 −+ D B − C −`। এভাবে হিসাব শেষ করা যায় না, কারণ `*` চিহ্ন ছাপায় হারিয়ে গেছে। আসল expression হওয়ার কথা:
 
-   **Why the other options are wrong:**
-   - **(b) 0**, **(c) 3**, **(d) 403** – none of these is the value of the expression; they are distractors that catch slips such as popping the operands of `-` in the wrong order.
+   `A B 2 * + D B - C * -`
 
-   **Remember for the exam:**
-   - Postfix: scan **left to right**; prefix: scan **right to left**.
-   - For `-` and `/`, order matters: result = (second popped) op (first popped).
-   - Postfix needs no brackets and no precedence rules – that is why compilers use it.
+   এখানে A = 4, B = 3, C = 5, D = 6। প্রশ্নের "A-4" মানে A = 4।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   Postfix হিসাব হয় **stack** দিয়ে (শেষে রাখা জিনিস আগে তোলা হয়)। বাম থেকে ডানে পড়ুন। সংখ্যা পেলে stack-এ রাখুন (push)। Operator পেলে উপরের দুটি সংখ্যা তুলুন (pop), হিসাব করে ফল আবার রাখুন। যে সংখ্যা **পরে** তোলা হয়, সেটা বসে বাম পাশে।
+
+   | পড়লাম | কাজ | Stack (ডান দিকে top) |
+   |---|---|---|
+   | A | 4 রাখি | 4 |
+   | B | 3 রাখি | 4, 3 |
+   | 2 | 2 রাখি | 4, 3, 2 |
+   | `*` | 3 × 2 = 6 | 4, 6 |
+   | `+` | 4 + 6 = 10 | 10 |
+   | D | 6 রাখি | 10, 6 |
+   | B | 3 রাখি | 10, 6, 3 |
+   | `-` | 6 − 3 = 3 | 10, 3 |
+   | C | 5 রাখি | 10, 3, 5 |
+   | `*` | 3 × 5 = 15 | 10, 15 |
+   | `-` | 10 − 15 = −5 | **−5** |
+
+   মিলিয়ে দেখি, সাধারণ নিয়মে: (A + B × 2) − (D − B) × C = (4 + 6) − (3 × 5) = 10 − 15 = −5।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) 0, (c) 3, (d) 403: ঠিক করা expression থেকে এর কোনোটাই আসে না। শুধু মাঝপথে `6 − 3` করলে 3 পাওয়া যায়, কিন্তু হিসাব সেখানে শেষ নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Postfix পড়তে হয় **বাম থেকে ডানে**, prefix পড়তে হয় **ডান থেকে বামে**।
+   - `-` ও `/`-এ order জরুরি: ফল = (পরে তোলা) operator (আগে তোলা)।
+   - Postfix-এ bracket বা precedence-এর (কোনটা আগে) নিয়ম লাগে না।
+   - সব শেষে stack-এ ঠিক **একটি** সংখ্যা থাকবে। বেশি থাকলে expression-এ ভুল আছে।
 
    </blockquote>
    </details>
@@ -338,45 +458,54 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 14.** Evaluating `A B C × + D B − C × −` with A = 14, B = 3, C = 5, D = 6 means $(A + B\times C) - (D - B)\times C = (14 + 15) - (3 \times 5) = 29 - 15 = 14$.
+   **সঠিক উত্তর: (c) 14।** A = 14 ধরে expression-টি ধাপে ধাপে হিসাব করলে শেষে 14 পাওয়া যায়।
 
-   **How postfix evaluation works:** In *postfix* (Reverse Polish) notation the operator comes **after** its two operands, so no brackets are needed. We use a stack:
+   **আগে বেসিকটা বুঝি**
 
-   - Read the expression from left to right.
-   - Operand → push it on the stack.
-   - Operator → pop the top value (right operand), then pop the next value (left operand), compute `left op right`, and push the result.
-   - At the end, the single value on the stack is the answer.
+   **Postfix** মানে operator (চিহ্ন) বসে দুই সংখ্যার **পরে**। `A B +` মানে A + B। প্রশ্নের `\times` লেখাটা আসলে গুণ চিহ্ন ×। তাই expression-টি:
 
-   **Step-by-step trace:**
+   `A B C × + D B - C × -`
 
-   | Token | Action | Stack (bottom → top) |
+   মানগুলো: B = 3, C = 5, D = 6। A নিয়ে একটু গোলমাল আছে: ইংরেজি লাইনে **A = 14**, বাংলা লাইনে A = 4। A = 4 ধরলে ফল আসে 4, যা কোনো option-এ নেই। তাই A = 14 ধরতে হবে।
+
+   হিসাবের জন্য লাগে **stack**, মানে এমন একটি গাদা যেখানে শেষে রাখা সংখ্যা আগে তোলা হয়।
+
+   - সংখ্যা পেলে গাদার উপরে রাখুন (push)।
+   - Operator পেলে উপরের দুটি তুলুন (pop)। প্রথমে তোলা সংখ্যা বসে **ডানে**, পরে তোলা সংখ্যা বসে **বামে**। ফল আবার রাখুন।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   | পড়লাম | কাজ | Stack (ডান দিকে top) |
    |---|---|---|
-   | A | push 14 | 14 |
-   | B | push 3 | 14, 3 |
-   | C | push 5 | 14, 3, 5 |
+   | A | 14 রাখি | 14 |
+   | B | 3 রাখি | 14, 3 |
+   | C | 5 রাখি | 14, 3, 5 |
    | × | 3 × 5 = 15 | 14, 15 |
    | + | 14 + 15 = 29 | 29 |
-   | D | push 6 | 29, 6 |
-   | B | push 3 | 29, 6, 3 |
-   | − | 6 − 3 = 3 | 29, 3 |
-   | C | push 5 | 29, 3, 5 |
+   | D | 6 রাখি | 29, 6 |
+   | B | 3 রাখি | 29, 6, 3 |
+   | - | 6 − 3 = 3 | 29, 3 |
+   | C | 5 রাখি | 29, 3, 5 |
    | × | 3 × 5 = 15 | 29, 15 |
-   | − | 29 − 15 = 14 | **14** |
+   | - | 29 − 15 = 14 | **14** |
 
-   Note: the Bengali line of the question says A = 4. With A = 4 the result would be 4, which is not an option, so A = 14 (the English line) is the intended value.
+   সাধারণভাবে লিখলে: $(A + B \times C) - (D - B) \times C = 29 - 15 = 14$।
 
-   **Why the other options are wrong:** −3, 0 and 403 come from popping operands in the wrong order or applying operators in the wrong sequence.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam:**
+   - (a) -3 আর (b) 0: দেওয়া মান বসিয়ে ঠিকভাবে হিসাব করলে এগুলো আসে না। `D B -`-কে উল্টো করে 3 − 6 ধরলে মাঝখানে −3 দেখা যায়, কিন্তু সেটা ভুল order।
+   - (d) 403 অনেক বড়। এখানে সবচেয়ে বড় মাঝের মানই 29।
 
-   | Notation | Example of $(A+B)\times C$ |
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | লেখার ধরন | (A + B) × C কেমন দেখায় |
    |---|---|
-   | Infix | `(A + B) * C` |
-   | Prefix (Polish) | `* + A B C` |
-   | Postfix (Reverse Polish) | `A B + C *` |
+   | Infix (চিহ্ন মাঝে) | `(A + B) * C` |
+   | Prefix বা Polish (চিহ্ন আগে) | `* + A B C` |
+   | Postfix বা Reverse Polish (চিহ্ন পরে) | `A B + C *` |
 
-   - Postfix evaluation and infix-to-postfix conversion both use a **stack**; time is O(n).
-   - For `−` and `/`, order matters: second popped − first popped.
+   - Postfix হিসাব করা আর infix থেকে postfix করা, দুটোতেই লাগে **stack**। সময় O(n)।
+   - `-` ও `/`-এর বেলায়: (পরে তোলা) operator (আগে তোলা)।
 
    </blockquote>
    </details>
@@ -393,28 +522,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Queue.** BFS uses a queue so that vertices are visited in order of their distance from the start.
+   **সঠিক উত্তর: (b) Queue।** BFS-এ যে node আগে পাওয়া যায়, তাকে আগে দেখতে হয়। Queue ঠিক এভাবেই কাজ করে।
 
-   *Breadth-First Search (BFS)* explores a graph level by level: first the start vertex, then all its neighbours, then their neighbours, and so on. A *queue* is FIFO (First In First Out). Vertices discovered earlier (closer to the start) are added earlier, so they also come out earlier. This keeps the visit order level by level.
+   **আগে বেসিকটা বুঝি**
 
-   Algorithm in short:
-   - Mark the source as visited and enqueue it.
-   - While the queue is not empty: dequeue a vertex, process it, and enqueue every unvisited neighbour after marking it visited.
+   **Breadth First Search (BFS)** হলো graph ঘুরে দেখার একটি উপায়। পুকুরে ঢিল ফেললে ঢেউ যেমন আগে কাছে, পরে দূরে ছড়ায়, BFS-ও তেমন। শুরুর node থেকে আগে 1 ধাপ দূরের সবাই, তারপর 2 ধাপ দূরের সবাই।
 
-   **Why the other options are wrong:**
-   - **(a) Stack** – LIFO; it takes the newest vertex first, so the search goes deep – that is DFS.
-   - **(c) Heap** – a priority queue; used in Dijkstra's shortest path and Prim's MST.
-   - **(d) Linked list** – can store the adjacency list, but it does not control the visiting order.
+   **Queue** হলো লাইনের মতো data structure: পেছনে ঢোকা, সামনে থেকে বের হওয়া। আগে এলে আগে যাওয়া, মানে FIFO।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
+
+   BFS চলে এভাবে:
+
+   - ধাপ ১: শুরুর node-কে "দেখা হয়েছে" চিহ্ন দিয়ে queue-তে রাখি।
+   - ধাপ ২: সামনের node বের করি। তার যেসব প্রতিবেশী এখনও দেখা হয়নি, তাদের চিহ্ন দিয়ে পেছনে দাঁড় করাই।
+   - ধাপ ৩: Queue খালি না হওয়া পর্যন্ত ধাপ ২ চালাই।
+
+   ধরুন S-এর প্রতিবেশী A ও B, আর A-র আরেক প্রতিবেশী C। S বের হলে লাইনে দাঁড়ায় A, B। তারপর A বের হলে C দাঁড়ায় B-এর **পেছনে**। তাই কাছের B আগে দেখা হয়, দূরের C পরে। Order: S, A, B, C।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Stack হলে C শেষে ঢুকে B-এর আগেই বের হয়ে যেত। তাতে search গভীরে চলে যায়, সেটাই DFS।
+   - (c) Heap দেয় সবচেয়ে ছোট বা বড় মান, আগে আসা মান নয়। কাজে লাগে Dijkstra ও Prim-এ।
+   - (d) Linked list দিয়ে graph জমা রাখা যায় (adjacency list), এমনকি queue-ও বানানো যায়। কিন্তু BFS-এর order ঠিক করে queue-এর নিয়ম।
+
+   **পরীক্ষার জন্য মনে রাখুন**
 
    | | BFS | DFS |
    |---|---|---|
-   | Data structure | Queue | Stack / recursion |
-   | Visit order | level by level | go deep, then backtrack |
-   | Shortest path in unweighted graph | yes | no |
-   | Time (adjacency list) | O(V + E) | O(V + E) |
-   | Tree version | level-order traversal | preorder / inorder / postorder |
+   | Data structure | Queue | Stack বা recursion |
+   | চলার ধরন | level ধরে ধরে | এক পথে গভীরে, তারপর ফেরা |
+   | Weight ছাড়া graph-এ shortest path | দেয় | নিশ্চিত নয় |
+   | সময় (adjacency list) | O(V + E) | O(V + E) |
+   | Tree-তে মিল | level-order | preorder, inorder, postorder |
 
    </blockquote>
    </details>
@@ -431,24 +571,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) All of the above.** Managing function calls, the stock span problem and arithmetic expression evaluation are all solved with a stack.
+   **সঠিক উত্তর: (d) All of the above।** তিনটি কাজেই "শেষে আসা জিনিস আগে লাগবে", তাই তিনটিতেই stack ব্যবহার হয়।
 
-   A *stack* is a LIFO (Last In First Out) structure. Any job where the most recent item must be handled first fits a stack:
+   **আগে বেসিকটা বুঝি**
 
-   - **Managing function calls** – each call pushes a frame (return address, parameters, local variables) onto the call stack; the frame is popped when the function returns.
-   - **Stock span problem** – the *span* of a day's stock price is the number of consecutive days just before it (including that day) whose price was less than or equal to it. A stack keeps the indexes of earlier higher prices, so each day is pushed and popped at most once, giving O(n) time.
-   - **Arithmetic expression evaluation** – infix is first converted to postfix with an operator stack, and the postfix form is then evaluated with an operand stack.
+   **Stack** হলো থালার গাদার মতো data structure। শেষে রাখা জিনিস আগে তোলা হয়। এই নিয়মকে বলে LIFO (Last In First Out)। উপরে রাখা = push, উপর থেকে তোলা = pop।
 
-   ![Applications of stacks: function calls, recursion, undo/redo, syntax parsing and memory management](images/data-structure-applications-of-stack.webp)
-   *Figure: Common applications of stacks. Source: GeeksforGeeks.*
+   কোনো কাজে stack লাগবে কি না বুঝতে একটি প্রশ্ন করুন: "সবচেয়ে নতুন জিনিসটাই কি আগে দরকার?" উত্তর হ্যাঁ হলে stack।
 
-   **Why the other options are wrong:**
-   - **(a)**, **(b)** and **(c)** are each correct alone, so choosing just one of them is incomplete.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
-   - Stack uses: recursion, undo/redo, browser back button, balanced brackets, infix → postfix/prefix, postfix evaluation, DFS, backtracking (maze, N-Queens), Tower of Hanoi.
-   - Queue uses: BFS, CPU/printer scheduling, buffers, call-center lines.
-   - Next greater element and stock span are classic "monotonic stack" problems.
+   - ধাপ ১, **function call:** `main` ডাকল `f`-কে, `f` ডাকল `g`-কে। শেষে ডাকা `g` আগে শেষ হবে, তারপর `f`। তাই প্রতিটি call-এর তথ্য **call stack**-এ রাখা হয়।
+   - ধাপ ২, **arithmetic expression:** `2 3 4 * +`-এ `*` পেলে লাগে শেষে পড়া দুটি সংখ্যা, 3 আর 4। তাই সংখ্যা রাখা হয় stack-এ।
+   - ধাপ ৩, **stock span problem:** একটি share-এর আজকের দাম পরপর কত দিন ধরে (আজসহ) আগের দামের সমান বা বেশি, সেটাই আজকের **span**। যেমন:
+
+   | দিন | 1 | 2 | 3 | 4 | 5 |
+   |---|---|---|---|---|---|
+   | দাম | 100 | 80 | 60 | 70 | 75 |
+   | Span | 1 | 1 | 1 | 2 | 3 |
+
+   দিন 5-এর দাম 75। পেছনে গেলে 70 আর 60 ছোট, কিন্তু 80 বড়, তাই থামলাম। দিন 3, 4, 5 মিলে span = 3। বারবার পেছনে না হেঁটে stack-এ শুধু দরকারি আগের দিনগুলো রাখা হয়। প্রতিটি দিন একবার push আর বড়জোর একবার pop হয়, তাই মোট সময় O(n)।
+
+   তিনটিই stack-এর কাজ, তাই উত্তর (d)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Function call সামলানো ঠিক, কিন্তু একা এটা অসম্পূর্ণ উত্তর।
+   - (b) Stock span-ও ঠিক, তবে বাকি দুটি বাদ পড়ে যায়।
+   - (c) Expression হিসাবও ঠিক, একইভাবে অসম্পূর্ণ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Stack-এর ব্যবহার: recursion, undo/redo, back button, bracket মেলানো, infix থেকে postfix, DFS, backtracking (maze, N-Queens)।
+   - Queue-এর ব্যবহার: BFS, CPU scheduling, printer-এর লাইন, buffer।
+   - Stock span আর next greater element একই ধাঁচের সমস্যা, দুটোই stack দিয়ে O(n)-এ হয়।
 
    </blockquote>
    </details>
@@ -465,30 +621,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 2.** Two stacks are enough: one takes new items, and the other reverses them so the oldest item comes out first.
+   **সঠিক উত্তর: (b) 2।** একটি stack-এ রাখলে order উল্টে যায়; আরেকটি stack-এ ঢাললে আবার সোজা হয়। তাই দুটি stack লাগে।
 
-   A *stack* is LIFO (Last In First Out) but a *queue* is FIFO (First In First Out). Pushing items into one stack and then popping them all into a second stack reverses their order. After this reversal, the item that entered first is on top of the second stack, so popping from it gives FIFO order.
+   **আগে বেসিকটা বুঝি**
 
-   The popular "costly dequeue" method:
-   - **Enqueue(x):** push x onto stack `s1`.
-   - **Dequeue():** if `s2` is empty, pop every item from `s1` and push it onto `s2`. Then pop from `s2`.
+   - **Stack**: শেষে ঢোকা জিনিস আগে বের হয় (LIFO)। থালার গাদার মতো।
+   - **Queue**: আগে ঢোকা জিনিস আগে বের হয় (FIFO)। Ticket-এর লাইনের মতো।
 
-   Example: enqueue 1, 2, 3 → `s1` = [1, 2, 3] (3 on top). Dequeue → move all to `s2` = [3, 2, 1] (1 on top) → pop 1. The first item in is the first item out.
+   আমরা চাই বাইরে থেকে queue-এর মতো আচরণ, কিন্তু ভেতরে ব্যবহার করব শুধু stack। Queue-তে ঢোকানোকে বলে **enqueue**, বের করাকে **dequeue**।
 
-   **Why the other options are wrong:**
-   - **(a) 1** – one stack alone cannot reach its bottom item without extra storage (only possible if recursion's call stack secretly acts as the second stack).
-   - **(c) 3**, **(d) 4** – they would work, but the question asks for the *minimum*.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
+   1, 2, 3 পরপর ঢোকাই। Queue হলে আগে 1 বের হওয়ার কথা।
 
-   | Method | Enqueue | Dequeue |
+   ![s1-এ 3, 2, 1 উপর থেকে নিচে; s2-তে ঢালার পর 1 উপরে চলে আসে](images/data-structure-queue-two-stacks-0012.svg)
+   *সবুজ 1-কে অনুসরণ করুন: s1-এ সবার নিচে, s2-তে সবার উপরে।*
+
+   - ধাপ ১: তিনটিই `s1`-এ push করি। 1 পড়ে যায় সবার নিচে, তাই সরাসরি তোলা যায় না।
+   - ধাপ ২: `s1` থেকে একটা একটা করে তুলে `s2`-তে রাখি। আগে যায় 3, তারপর 2, শেষে 1। এখন 1 উপরে।
+   - ধাপ ৩: `s2` থেকে pop করি। বের হলো 1, মানে যে আগে ঢুকেছিল সে-ই। Queue হয়ে গেল।
+   - ধাপ ৪: পরের dequeue-তে `s2` থেকে সরাসরি 2 পাওয়া যাবে। `s2` খালি হলে তবেই আবার `s1` থেকে ঢালতে হয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 1: একটি stack-এ নিচের element-এ পৌঁছাতে উপরেরগুলো কোথাও সরিয়ে রাখতে হয়, সেই জায়গা নেই। Recursion দিয়ে একটি stack-এ করা যায় বটে, কিন্তু তখন computer-এর call stack-ই চুপিচুপি দ্বিতীয় stack হয়ে কাজ করে।
+   - (c) 3 আর (d) 4 দিয়েও করা যায়, কিন্তু প্রশ্নে চেয়েছে **minimum**, মানে সবচেয়ে কম।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | পদ্ধতি | Enqueue | Dequeue |
    |---|---|---|
-   | Costly enqueue (move all to s2, push, move back) | O(n) | O(1) |
-   | Costly dequeue (push to s1; pop from s2, refill s2 only when empty) | O(1) | amortized O(1), worst O(n) |
+   | উপরের পদ্ধতি (dequeue-এর সময় ঢালা) | O(1) | গড়ে O(1), সবচেয়ে খারাপ হলে O(n) |
+   | Enqueue-এর সময়ই সাজিয়ে রাখা | O(n) | O(1) |
 
-   - A queue can also be built with **one stack + recursion**, but then the call stack acts as the hidden second stack.
-   - Reverse problem: a stack needs **2 queues** (or 1 queue with rotation).
-   - Minimum number of queues to implement a priority queue: **2** (a common follow-up MCQ).
+   - গড়ে O(1) কেন: প্রতিটি element জীবনে একবারই `s1` থেকে `s2`-তে যায়। একে বলে **amortized O(1)**।
+   - উল্টো প্রশ্ন, queue দিয়ে stack বানাতে কয়টি queue লাগে? MCQ-তে প্রচলিত উত্তর **2**। তবে একটি queue বারবার ঘুরিয়েও করা যায়।
 
    </blockquote>
    </details>
@@ -500,9 +667,11 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: Stack.** Recursion is implemented with a stack, called the *call stack* or *runtime stack*.
+   **সঠিক উত্তর: Stack।** Recursion-এর প্রতিটি অসমাপ্ত call একটি stack-এ জমা থাকে, তাই recursion চলে stack-এর উপর।
 
-   *Recursion* is when a function calls itself until a *base case* (a stopping condition) is reached. Every call needs to remember its own parameters, local variables and the address to return to. This bundle is called an *activation record* or *stack frame*. On each call, a new frame is pushed onto the stack. When the call finishes, its frame is popped, and the caller continues from where it stopped. The last call made is the first to finish, which is the LIFO (Last In First Out) rule of a stack.
+   **আগে বেসিকটা বুঝি**
+
+   **Recursion** মানে function নিজেই নিজেকে ডাকে। থামার জন্য একটি শর্ত থাকে, তার নাম **base case**। নিচের function-টি দেখুন:
 
    ```c
    void count(int n) {
@@ -512,13 +681,34 @@
    }
    ```
 
-   `count(3)` pushes frames for 3, 2, 1, 0; they are popped in the order 0, 1, 2, 3, so it prints `1 2 3`.
+   - `if (n == 0) return;` হলো থামার শর্ত।
+   - `count(n - 1);` মানে আগে ছোট সংখ্যার কাজ শেষ করো।
+   - `printf` চলে তার **পরে**, যখন ভেতরের call ফিরে আসে।
 
-   **Remember for the exam:**
-   - Data structure for recursion → **stack**; for BFS → **queue**; for DFS → **stack**.
-   - No base case, or too deep recursion → **stack overflow**.
-   - Any recursive algorithm can be made non-recursive by using an explicit stack.
-   - Recursion uses O(depth) extra stack memory.
+   **Stack** হলো থালার গাদা: শেষে রাখা জিনিস আগে তোলা হয় (LIFO)। প্রতিটি call-এর তথ্য (parameter, local variable, ফেরার address) এক প্যাকেটে ভরে এই গাদায় রাখা হয়। প্যাকেটটির নাম **stack frame**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   `count(3)` ডাকলে:
+
+   | ধাপ | কী হলো | অপেক্ষায় থাকা call (ডান দিকে top) | Output |
+   |---|---|---|---|
+   | ১ | `count(3)` ডাকল `count(2)`-কে | 3 | |
+   | ২ | `count(2)` ডাকল `count(1)`-কে | 3, 2 | |
+   | ৩ | `count(1)` ডাকল `count(0)`-কে | 3, 2, 1 | |
+   | ৪ | `count(0)` ফিরে এল, এবার 1-এর print | 3, 2 | 1 |
+   | ৫ | 2-এর print | 3 | 1 2 |
+   | ৬ | 3-এর print | খালি | 1 2 3 |
+
+   `count(3)` আগে শুরু হয়েও শেষ হলো সবার পরে। শেষে আসা আগে যাচ্ছে, এটাই stack।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Recursion → **stack**; DFS → **stack**; BFS → **queue**।
+   - এই stack-এর নাম **call stack** বা runtime stack।
+   - Base case না থাকলে frame জমতেই থাকে, শেষে হয় **stack overflow**।
+   - বাড়তি memory লাগে recursion যত গভীর তত, মানে O(depth)।
+   - যেকোনো recursive algorithm নিজের বানানো stack দিয়ে recursion ছাড়াও লেখা যায়।
 
    </blockquote>
    </details>
@@ -530,28 +720,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: + A * − B C D.** Convert the part with the highest priority first, then work outwards.
+   **সঠিক উত্তর: + A * − B C D।** যে অংশের হিসাব আগে হয়, সেটা আগে বদলাই, তারপর বাইরের দিকে যাই।
 
-   In *prefix* notation (also called *Polish notation*), each operator is written **before** its two operands. To convert, follow normal precedence: brackets first, then `*` and `/`, then `+` and `−`.
+   **আগে বেসিকটা বুঝি**
 
-   - Step 1: the bracket `(B − C)` → `− B C`
-   - Step 2: `(B − C) * D` → `* − B C D`
-   - Step 3: `A + [ … ]` → `+ A * − B C D`
+   প্রশ্নের `\text{A}` লেখাটা ছাপার চিহ্নমাত্র, আসলে শুধু A। তাই expression-টি হলো `A + (B - C) * D`।
 
-   Check by reading it back: `+` takes A and the block `* − B C D`; `*` takes `− B C` and D; so the value is A + (B − C) × D, the same as the original.
+   - A, B, C, D হলো **operand** (যাদের নিয়ে হিসাব)।
+   - `+`, `-`, `*` হলো **operator** (হিসাবের চিহ্ন)।
 
-   **Remember for the exam:**
+   একই হিসাব তিনভাবে লেখা যায়, শুধু operator-এর জায়গা বদলায়:
 
-   | Form | Operator position | A + (B − C) * D |
+   | নাম | Operator কোথায় | A আর B-এর যোগ |
    |---|---|---|
-   | Infix | between operands | A + (B − C) * D |
-   | Prefix (Polish) | before operands | + A * − B C D |
-   | Postfix (Reverse Polish) | after operands | A B C − D * + |
+   | Infix | মাঝখানে | `A + B` |
+   | **Prefix** | আগে | `+ A B` |
+   | Postfix | পরে | `A B +` |
 
-   - Prefix and postfix need no brackets.
-   - Infix → postfix uses an **operator stack**.
-   - Infix → prefix trick: reverse the infix (swap `(` and `)`), convert to postfix, then reverse the result.
-   - Preorder traversal of the expression tree gives prefix; postorder gives postfix.
+   কোন হিসাব আগে হবে তার নিয়ম: আগে bracket, তারপর `*` ও `/`, শেষে `+` ও `-`।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: আগে bracket: `(B - C)`। চিহ্ন সামনে আনলে হয় `- B C`। এই পুরোটাকে এখন একটি জিনিস X ধরুন।
+   - ধাপ ২: বাকি রইল `A + X * D`। এখানে `*` আগে: `X * D` হয় `* X D`। X-এর জায়গায় মূল লেখা বসালে `* - B C D`।
+   - ধাপ ৩: শেষে যোগ। `A + Y` হয় `+ A Y`, যেখানে Y হলো `* - B C D`। ফল: **`+ A * - B C D`**।
+
+   মিলিয়ে দেখি A = 1, B = 5, C = 3, D = 4 দিয়ে। মূল expression: 1 + (5 − 3) × 4 = 9। Prefix-এ: `- 5 3` = 2, `* 2 4` = 8, `+ 1 8` = 9। মিলে গেছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `A + (B - C) * D`: prefix `+ A * - B C D`, postfix `A B C - D * +`।
+   - তিন রূপেই A, B, C, D-র order একই থাকে, শুধু operator সরে।
+   - Prefix ও postfix-এ bracket লাগে না।
+   - Prefix-এর আরেক নাম **Polish notation**, postfix-এর নাম **Reverse Polish notation**।
+   - Prefix-এর প্রথম চিহ্ন হলো যে হিসাব সবার **শেষে** হয়, এখানে `+`। Option বাদ দিতে এটা দারুণ কাজে লাগে।
 
    </blockquote>
    </details>
@@ -562,28 +764,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: + A * − B C D.** Brackets first, then multiplication, then addition, writing each operator in front of its operands.
+   **সঠিক উত্তর: + A * − B C D।** Prefix-এ প্রতিটি চিহ্ন তার দুই অংশের সামনে বসে; ছবি এঁকে পড়লেই উত্তরটা পাওয়া যায়।
 
-   *Prefix* notation (*Polish notation*) places the operator before its operands, so `A + B` becomes `+ A B`. To convert an infix expression by hand, follow the normal order of operations and convert one sub-expression at a time:
+   **আগে বেসিকটা বুঝি**
 
-   - Step 1: `(B − C)` → `− B C`
-   - Step 2: `(B − C) * D` → `* − B C D` (`*` has higher precedence than `+`)
-   - Step 3: `A + (…)` → `+ A * − B C D`
+   আমরা লিখি `A + B`, চিহ্ন মাঝখানে। এর নাম infix। **Prefix** মানে চিহ্ন আগে: `+ A B`।
 
-   Another way is the *expression tree*: the root is `+`, its left child is A, and its right child is `*` with children `−` (B, C) and D. A preorder walk (root, left, right) of this tree gives `+ A * − B C D`.
+   `A + (B - C) * D`-তে হিসাবের order হলো: আগে bracket-এর `B - C`, তারপর `* D`, সবার শেষে `A +`।
 
-   **Remember for the exam:**
+   এই order-টা **expression tree** নামের ছবিতে আঁকা যায়। যে হিসাব সবার শেষে হয়, সেই চিহ্ন বসে সবার উপরে (root)। প্রতিটি চিহ্নের নিচে থাকে তার বাম ও ডান অংশ।
 
-   | Form | Operator position | A + (B − C) * D |
-   |---|---|---|
-   | Infix | between operands | A + (B − C) * D |
-   | Prefix (Polish) | before operands | + A * − B C D |
-   | Postfix (Reverse Polish) | after operands | A B C − D * + |
+   ![A + (B - C) * D-এর expression tree: উপরে +, তার বামে A, ডানে *, তার নিচে - ও D](images/data-structure-expression-tree-0015.svg)
+   *উপরের + সবার শেষে হিসাব হয়, নিচের − সবার আগে।*
 
-   - Prefix and postfix need no brackets.
-   - Infix → postfix uses an **operator stack**.
-   - Infix → prefix trick: reverse the infix (swap `(` and `)`), convert to postfix, then reverse the result.
-   - Preorder traversal of the expression tree gives prefix; postorder gives postfix.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   Prefix পেতে tree পড়তে হয় **preorder**-এ: আগে নিজে, তারপর বাম দিক, তারপর ডান দিক।
+
+   - ধাপ ১: উপর থেকে শুরু: `+`
+   - ধাপ ২: তার বামে: `A`
+   - ধাপ ৩: তার ডানে `*`
+   - ধাপ ৪: `*`-এর বামে `-`, আর `-`-এর নিচে `B`, `C`
+   - ধাপ ৫: `*`-এর ডানে `D`
+
+   পরপর লিখলে: **`+ A * - B C D`**।
+
+   ছবি ছাড়াও করা যায়: `(B - C)` → `- B C`, তারপর `* - B C D`, তারপর `+ A * - B C D`। একই উত্তর।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - একই tree **preorder** পড়লে prefix, **postorder** (বাম, ডান, নিজে) পড়লে postfix: `A B C - D * +`।
+   - **Inorder** পড়লে infix, তবে bracket নিজে বসাতে হয়।
+   - Tree-তে operand থাকে সব সময় leaf-এ (একদম নিচে), operator থাকে ভেতরে।
+   - Bracket-এর ভেতরের চিহ্ন tree-র নিচের দিকে যায়, কারণ তার হিসাব আগে হয়।
+   - Infix থেকে postfix বা prefix করার algorithm-এ লাগে operator রাখার **stack**।
 
    </blockquote>
    </details>
@@ -594,20 +808,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: Stack** – recursion is carried out using a stack (the call stack). If the question means "which structures are naturally processed by recursion", the answer would be trees and graphs; but the standard exam answer is stack.
+   **সঠিক উত্তর: Stack।** Recursion-এ যেসব call শেষ হয়নি, সেগুলো stack-এ জমা থাকে।
 
-   *Recursion* is a technique where a function calls itself on a smaller version of the problem until it reaches a *base case*. Each pending call is saved as a *stack frame* (return address, parameters, local variables). New calls are pushed and finished calls are popped, in LIFO (Last In First Out) order. So the data structure that makes recursion possible is the **stack**.
+   **আগে বেসিকটা বুঝি**
 
-   On the other side, some data structures are *recursive in shape*, so recursive code fits them well:
-   - A **tree**: each subtree is itself a tree, so inorder, preorder and postorder traversals are written recursively.
-   - A **graph**: DFS (Depth-First Search) is usually written recursively.
-   - A **linked list**: the rest of the list after the head is again a list.
+   **Recursion** হলো একটি function-এর নিজেকে ডাকা। প্রতিবার সে সমস্যাটা একটু ছোট করে, শেষে থামার শর্তে (**base case**) পৌঁছায়।
 
-   **Remember for the exam:**
-   - Data structure *used to implement* recursion → **stack**.
-   - Recursive traversals of a tree use O(h) stack space, where h is the tree height.
-   - Too many nested calls → **stack overflow**.
-   - Recursion can always be replaced by a loop + explicit stack.
+   **Stack** হলো এমন data structure, যেখানে শেষে রাখা জিনিস আগে বের হয় (LIFO)। যেমন বইয়ের গাদা।
+
+   প্রশ্নের ভাষা একটু অস্পষ্ট, দুভাবে পড়া যায়:
+
+   - **Recursion চালাতে** কোন data structure লাগে? উত্তর stack। পরীক্ষায় এটাই চাওয়া হয়।
+   - কোন data structure-এর **উপর recursion লেখা সুবিধার**? তাহলে উত্তর হতো tree ও graph।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: `f(3)` ডাকল `f(2)`-কে। `f(3)`-এর মান আর কোথায় ফিরতে হবে, সেটা stack-এ রাখা হলো (push)।
+   - ধাপ ২: `f(2)` ডাকল `f(1)`-কে। `f(2)`-এর তথ্যও তার উপরে রাখা হলো।
+   - ধাপ ৩: `f(1)` শেষ হতেই উপরের তথ্যটা তোলা হলো (pop), মানে `f(2)` আবার চালু।
+   - ধাপ ৪: তারপর `f(3)`। শেষে রাখা আগে উঠল, ঠিক stack-এর নিয়মে।
+
+   **দ্বিতীয় অর্থটাও জেনে রাখুন।** কিছু structure-এর গঠনটাই recursive, মানে ছোট অংশ দেখতে পুরোটার মতো:
+
+   - **Tree**: প্রতিটি শাখাও একটি ছোট tree। তাই inorder, preorder, postorder সহজে recursion-এ লেখা যায়।
+   - **Graph**: DFS সাধারণত recursion দিয়ে লেখে।
+   - **Linked list**: প্রথম node বাদ দিলে বাকিটাও একটি list।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - "Recursion implement করতে কোন data structure?" → **stack**।
+   - Tree-তে recursive traversal-এ stack-এর জায়গা লাগে O(h), h = tree-র height।
+   - বেশি গভীর recursion → **stack overflow**।
+   - Loop আর নিজের বানানো stack দিয়ে recursion বাদ দেওয়া যায়।
 
    </blockquote>
    </details>
@@ -624,23 +856,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Deque.** A deque (double-ended queue) allows insertion and deletion at both the front and the rear.
+   **সঠিক উত্তর: (a) Deque।** Deque-এর দুই মাথাই খোলা; দুদিক দিয়েই ঢোকানো যায়, দুদিক দিয়েই বের করা যায়।
 
-   A *deque* (pronounced "deck") is a generalised queue. A normal queue adds only at the rear and removes only from the front. A deque removes this limit: you can add or remove at **either end**. Its four main operations are `insertFront`, `insertRear`, `deleteFront` and `deleteRear`, each taking O(1) time when it is built with a doubly linked list or a circular array.
+   **আগে বেসিকটা বুঝি**
 
-   ![Deque: elements can be added and removed at both the front and the rear](images/data-structure-deque.webp)
-   *Figure: Deque – insert and delete at both ends. Source: GeeksforGeeks.*
+   **Deque**-এর পুরো নাম **Double-Ended Queue**, উচ্চারণ "ডেক"। Double-ended মানে দুই মাথাওয়ালা।
 
-   **Why the other options are wrong:**
-   - **(b) Queue** – insert only at the rear, delete only at the front (FIFO).
-   - **(c) Stack** – insert and delete only at one end, the top (LIFO).
-   - **(d) Linked list** – you *can* insert or delete anywhere, but "both ends" as the defining rule is the deque; a linked list is just one way to build it.
+   সাধারণ queue হলো একমুখী লাইন: পেছনে (rear) ঢোকা, সামনে (front) দিয়ে বের হওয়া। Deque-এ এই বাধা নেই।
 
-   **Remember for the exam:**
-   - **Input-restricted deque:** insert at one end only, delete at both ends.
-   - **Output-restricted deque:** delete at one end only, insert at both ends.
-   - A deque can act as both a **stack** (use one end) and a **queue** (insert at one end, delete at the other).
-   - Uses: sliding-window maximum, palindrome checking, undo history with a size limit.
+   ![Deque: front ও rear দুই দিকেই insert ও delete-এর তীর](images/data-structure-deque-both-ends-0017.svg)
+   *দুই পাশে দুটি করে তীর দেখুন: সবুজ মানে ঢোকা, লাল মানে বের হওয়া।*
+
+   তাই deque-এর operation চারটি: `insertFront`, `insertRear`, `deleteFront`, `deleteRear`।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রতিটি option-এ কোন কোন মাথা খোলা, মিলিয়ে দেখি:
+
+   | Structure | ঢোকে | বের হয় |
+   |---|---|---|
+   | Stack | শুধু top | শুধু top |
+   | Queue | শুধু rear | শুধু front |
+   | **Deque** | front ও rear | front ও rear |
+
+   প্রশ্নে চাওয়া হয়েছে "insertion and deletion from **both ends**"। শুধু deque মেলে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Queue-তে এক মাথায় শুধু ঢোকা, অন্য মাথায় শুধু বের হওয়া।
+   - (c) Stack-এ সব কাজ এক মাথায়, নাম top।
+   - (d) Linked list-এ যেকোনো জায়গায় ঢোকানো ও মোছা যায়, মাঝখানেও। "দুই মাথা" এর পরিচয় নয়। Linked list দিয়ে বরং deque বানানো যায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Input-restricted deque**: ঢোকানো এক মাথায়, বের করা দুই মাথায়।
+   - **Output-restricted deque**: বের করা এক মাথায়, ঢোকানো দুই মাথায়।
+   - একই মাথা ব্যবহার করলে deque হয় **stack**, দুই মাথা ভাগ করে ব্যবহার করলে হয় **queue**।
+   - Doubly linked list বা circular array দিয়ে বানালে চারটি operation-ই O(1)।
+   - **Dequeue** শব্দটি সাবধানে পড়ুন: কখনো deque বোঝায়, আবার queue থেকে element বের করাকেও বলে dequeue।
 
    </blockquote>
    </details>
@@ -657,46 +910,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) 2.** The printed string dropped one `-` sign; the real expression is `* + 2 - 2 1 / - 4 2 + - 5 3 1`, and its value is 2.
+   **সঠিক উত্তর: (a) 2।** ছাপায় হারানো একটি `-` চিহ্ন বসিয়ে হিসাব করলে expression-টির মান 2 হয়।
 
-   As printed, `* + 2 - 2 1 / 4 2 + - 5 3 1` is not a valid prefix expression – it has one operand too many, so no value can be found from it. The same exam's question appears elsewhere with the missing `-` in front of `4 2`, and that is the version solved here.
+   **আগে বেসিকটা বুঝি**
 
-   In *prefix* notation (Polish notation) the operator comes **before** its operands. To evaluate with a stack, scan from **right to left**: push each number; when you meet an operator, pop two values – the first popped is the **left** operand – apply the operator and push the result.
+   **Prefix** লেখায় চিহ্ন (operator) বসে তার দুই সংখ্যার **আগে**। `- 5 3` মানে 5 − 3 = 2। এর আরেক নাম Polish notation।
 
-   Splitting by structure:
-   - `+ 2 - 2 1` = 2 + (2 − 1) = **3**
-   - `/ - 4 2 + - 5 3 1` = (4 − 2) / ((5 − 3) + 1) = 2 / 3
-   - `*` of the two = 3 × 2/3 = **2**
+   **প্রশ্নের misprint:** ছাপা আছে `*+2-2 1/4 2+-531`। আলাদা করে লিখলে `* + 2 - 2 1 / 4 2 + - 5 3 1`। একটু গুনে দেখুন:
 
-   ```
-   Expression: * + 2 - 2 1 / - 4 2 + - 5 3 1
-   Scan right to left:
-   1        push            [1]
-   3        push            [1 3]
-   5        push            [1 3 5]
-   -        5 - 3 = 2       [1 2]
-   +        2 + 1 = 3       [3]
-   2        push            [3 2]
-   4        push            [3 2 4]
-   -        4 - 2 = 2       [3 2]
-   /        2 / 3 = 2/3     [2/3]
-   1        push            [2/3 1]
-   2        push            [2/3 1 2]
-   -        2 - 1 = 1       [2/3 1]
-   2        push            [2/3 1 2]
-   +        2 + 1 = 3       [2/3 3]
-   *        3 * 2/3 = 2     [2]
-   ```
+   - সংখ্যা: 2, 2, 1, 4, 2, 5, 3, 1 = 8টি
+   - চিহ্ন: `*`, `+`, `-`, `/`, `+`, `-` = 6টি
 
-   **Why the other options are wrong:**
-   - **b) 12**, **c) 10** – not the value of the expression; they come from grouping the tokens wrongly.
-   - **d) 4** – the old key; it comes from guessing the broken string as `/ 4 (+ (- 5 3) 1)`, which drops a number instead of restoring the missing `-`.
+   ঠিক expression-এ চিহ্ন থাকে সংখ্যার চেয়ে **একটি কম**, মানে 7টি থাকার কথা। অর্থাৎ একটি চিহ্ন হারিয়েছে। একই পরীক্ষার প্রশ্নটি অন্য জায়গায় পুরো ছাপা আছে, সেখানে `4 2`-এর আগে একটি `-` আছে:
 
-   **Remember for the exam:**
-   - Prefix: scan **right to left**; postfix: scan **left to right**.
-   - In prefix, the **first** popped value is the **left** operand; in postfix, the **second** popped value is the left operand.
-   - Both evaluations take O(n) time with one stack.
-   - Prefix = Polish notation; postfix = Reverse Polish notation (RPN).
+   `* + 2 - 2 1 / - 4 2 + - 5 3 1`
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   একটি চিহ্নের ঠিক পরে দুটি সংখ্যা পেলেই হিসাব করে ফেলুন। ছবিতে নিচ থেকে উপরে দেখুন:
+
+   ![Prefix expression-টির tree; বাম অংশের মান 3, ডান অংশের মান 2/3, উপরে ফল 2](images/data-structure-prefix-tree-0018.svg)
+   *প্রতিটি চিহ্নের পাশে লেখা আছে ওই অংশের মান।*
+
+   - ধাপ ১: `- 2 1` = 2 − 1 = 1, তাই `+ 2 1` = 3। এটা বাম অংশ।
+   - ধাপ ২: `- 4 2` = 4 − 2 = 2। এটা ভাগের উপরের সংখ্যা।
+   - ধাপ ৩: `- 5 3` = 2, তাই `+ 2 1` = 3। এটা ভাগের নিচের সংখ্যা।
+   - ধাপ ৪: `/ 2 3` = 2/3। এটা ডান অংশ।
+   - ধাপ ৫: `* 3 2/3` = 3 × 2/3 = **2**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) 12 আর (c) 10: ঠিক করা expression থেকে এই মান আসে না।
+   - (d) 4: পুরোনো উত্তরে এটাই ছিল। হারানো `-` না বসিয়ে `4 2`-এর 2 বাদ দিলে ভাগটা হয় 4/3, আর 3 × 4/3 = 4। কিন্তু প্রশ্নের একটি সংখ্যা ফেলে দেওয়া ঠিক নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Prefix হিসাব করতে stack নিয়ে **ডান থেকে বামে** পড়ুন, postfix **বাম থেকে ডানে**।
+   - Prefix-এ আগে তোলা সংখ্যাটি বসে **বামে**; postfix-এ আগে তোলা সংখ্যাটি বসে **ডানে**।
+   - যাচাই: দুই সংখ্যার operator হলে, operator-এর সংখ্যা = operand-এর সংখ্যা − 1।
+   - n টি অংশের জন্য সময় O(n)।
 
    </blockquote>
    </details>
@@ -713,28 +965,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) Stack.** Infix-to-postfix conversion holds the operators on a stack until their correct place in the output is known.
+   **সঠিক উত্তর: (d) Stack।** Infix থেকে postfix করার সময় operator-গুলোকে একটু অপেক্ষায় রাখতে হয়, আর সেই অপেক্ষার জায়গা হলো stack।
 
-   In *infix* notation the operator sits between operands (`A + B`); in *postfix* it comes after them (`A B +`). The standard method (Dijkstra's *shunting-yard* algorithm) scans the infix expression from left to right:
+   **আগে বেসিকটা বুঝি**
 
-   - Operand → write it straight to the output.
-   - `(` → push onto the stack.
-   - `)` → pop and output operators until `(` is found; discard the brackets.
-   - Operator → while the top of the stack has higher precedence (or equal precedence and the operator is left-associative), pop it to the output; then push the new operator.
-   - End → pop all remaining operators to the output.
+   - **Infix**: চিহ্ন মাঝখানে, `A + B`। আমরা যেভাবে লিখি।
+   - **Postfix**: চিহ্ন পরে, `A B +`। Computer-এর জন্য সুবিধার, কারণ bracket লাগে না।
+   - **Operator** হলো `+`, `*` এর মতো চিহ্ন, **operand** হলো A, B।
+   - **Precedence** মানে কোন চিহ্নের কাজ আগে হবে। `^` সবার আগে, তারপর `*` ও `/`, তারপর `+` ও `-`।
+   - **Stack** হলো গাদা: শেষে রাখা জিনিস আগে তোলা হয় (LIFO)।
 
-   Example: `A + B * C` → `A B C * +`, because `*` stays on the stack above `+` and is popped first.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong:**
-   - **a) Branch** – not a data structure at all.
-   - **b) Tree** – an expression tree *can* produce postfix by postorder traversal, but the standard conversion algorithm uses a stack.
-   - **c) Queue** – FIFO; it cannot hold back a lower-precedence operator while a higher one is output first.
+   `A + B * C`-কে postfix করি। নিয়ম: operand পেলে সোজা output-এ। Operator পেলে stack-এ, তবে stack-এর উপরে যদি আরও জোরালো (বা সমান জোরের) চিহ্ন থাকে, আগে সেটাকে output-এ পাঠান।
 
-   **Remember for the exam:**
-   - Infix → postfix: **operator stack**. Postfix evaluation: **operand stack**.
-   - Precedence: `^` > `* /` > `+ -`; `^` is right-associative.
-   - `(A + B) * C` → `A B + C *`; `A + B * C` → `A B C * +`.
-   - Conversion runs in O(n) time.
+   | পড়লাম | কাজ | Stack | Output |
+   |---|---|---|---|
+   | A | output-এ | খালি | A |
+   | `+` | stack-এ রাখি | `+` | A |
+   | B | output-এ | `+` | A B |
+   | `*` | `*` বেশি জোরালো, তাই `+`-এর উপরে বসে | `+ *` | A B |
+   | C | output-এ | `+ *` | A B C |
+   | শেষ | উপর থেকে সব তুলি | খালি | A B C * + |
+
+   ফল: `A B C * +`। দেখুন, `+` আগে এসেও অপেক্ষা করল, পরে আসা `*` আগে বের হলো। শেষে আসা আগে যাওয়া মানেই stack।
+
+   Bracket থাকলে: `(` পেলে stack-এ রাখুন, `)` পেলে `(` না আসা পর্যন্ত চিহ্ন তুলে output-এ দিন।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Branch কোনো data structure-ই নয়। Tree-র শাখাকে branch বলে, আর program-এর শর্তভিত্তিক পথকেও।
+   - (b) Tree: expression tree-কে postorder পড়লে postfix পাওয়া যায়, তবে প্রচলিত conversion algorithm চলে stack দিয়ে।
+   - (c) Queue আগে আসা চিহ্ন আগে ছাড়ত, তাহলে `+` বের হতো `*`-এর আগে। ফল ভুল হতো।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - এই পদ্ধতির নাম **shunting-yard algorithm**, বানিয়েছেন Edsger Dijkstra।
+   - Conversion-এর সময় stack-এ থাকে **operator**; postfix হিসাবের সময় থাকে **operand**।
+   - `(A + B) * C` → `A B + C *`; `A + B * C` → `A B C * +`।
+   - সময় O(n)।
 
    </blockquote>
    </details>
@@ -751,44 +1020,55 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 2.** The expression splits into `(2 + (2 − 1)) × ((4 − 2) / ((5 − 3) + 1))` = 3 × 2/3 = 2.
+   **সঠিক উত্তর: (a) 2।** বাম অংশের মান 3, ডান অংশের মান 2/3, আর দুটো গুণ করলে 2।
 
-   In *prefix* notation (Polish notation) the operator is written **before** its operands, so `* X Y` means X × Y. The easiest way to evaluate it is with a stack, scanning from **right to left**: push each number; on an operator, pop two values (the first popped is the **left** operand), apply the operator, and push the answer.
+   **আগে বেসিকটা বুঝি**
 
-   Splitting by structure:
-   - `+ 2 - 2 1` = 2 + (2 − 1) = **3**
-   - `/ - 4 2 + - 5 3 1` = (4 − 2) / ((5 − 3) + 1) = **2/3**
-   - `*` → 3 × 2/3 = **2**
+   **Prefix** মানে চিহ্ন আগে, সংখ্যা পরে। `* X Y` মানে X × Y, আর `- 4 2` মানে 4 − 2। এর আরেক নাম Polish notation।
 
-   ```
-   Expression: * + 2 - 2 1 / - 4 2 + - 5 3 1
-   Scan right to left:
-   1        push            [1]
-   3        push            [1 3]
-   5        push            [1 3 5]
-   -        5 - 3 = 2       [1 2]
-   +        2 + 1 = 3       [3]
-   2        push            [3 2]
-   4        push            [3 2 4]
-   -        4 - 2 = 2       [3 2]
-   /        2 / 3 = 2/3     [2/3]
-   1        push            [2/3 1]
-   2        push            [2/3 1 2]
-   -        2 - 1 = 1       [2/3 1]
-   2        push            [2/3 1 2]
-   +        2 + 1 = 3       [2/3 3]
-   *        3 * 2/3 = 2     [2]
-   ```
+   `* + 2 - 2 1 / - 4 2 + - 5 3 1`-এর প্রথম চিহ্ন `*`। তাই পুরোটা হলো (একটি অংশ) × (আরেকটি অংশ):
 
-   **Why the other options are wrong:**
-   - **(b) 12**, **(c) 10** – not the value of the expression; they come from grouping the tokens wrongly.
-   - **(d) 4** – comes from a wrong grouping such as 4 / 3 × 3 (dropping the `- 4 2` sub-expression).
+   - বাম অংশ: `+ 2 - 2 1`
+   - ডান অংশ: `/ - 4 2 + - 5 3 1`
 
-   **Remember for the exam:**
-   - Prefix: scan **right to left**; postfix: scan **left to right**.
-   - In prefix, the **first** popped value is the **left** operand; in postfix, the **second** popped value is the left operand.
-   - Both evaluations take O(n) time with one stack.
-   - Prefix = Polish notation; postfix = Reverse Polish notation (RPN).
+   ![Prefix expression-টির tree; বাম অংশের মান 3, ডান অংশের মান 2/3, উপরে ফল 2](images/data-structure-prefix-tree-0018.svg)
+   *নিচের সংখ্যা থেকে উপরে উঠতে উঠতে হিসাব মেলান।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   হাতে হিসাব:
+
+   - বাম: 2 + (2 − 1) = 3
+   - ডান: (4 − 2) / ((5 − 3) + 1) = 2/3
+   - গুণ: 3 × 2/3 = **2**
+
+   Computer এটা করে stack দিয়ে (শেষে রাখা সংখ্যা আগে তোলা হয়)। **ডান থেকে বামে** পড়ে। সংখ্যা পেলে রাখে। চিহ্ন পেলে দুটি সংখ্যা তোলে, আগে তোলাটা বসায় বামে।
+
+   | পড়ল | হিসাব | Stack (ডান দিকে top) |
+   |---|---|---|
+   | 1, 3, 5 | তিনটিই রাখে | 1, 3, 5 |
+   | `-` | 5 − 3 = 2 | 1, 2 |
+   | `+` | 2 + 1 = 3 | 3 |
+   | 2, 4 | দুটোই রাখে | 3, 2, 4 |
+   | `-` | 4 − 2 = 2 | 3, 2 |
+   | `/` | 2 / 3 | 2/3 |
+   | 1, 2 | দুটোই রাখে | 2/3, 1, 2 |
+   | `-` | 2 − 1 = 1 | 2/3, 1 |
+   | 2 | রাখে | 2/3, 1, 2 |
+   | `+` | 2 + 1 = 3 | 2/3, 3 |
+   | `*` | 3 × 2/3 = 2 | **2** |
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) 12 আর (c) 10: ঠিক নিয়মে ভাগ করলে এই মান আসে না; চিহ্নের সঙ্গে ভুল সংখ্যা জুড়লে তবেই অন্য মান আসে।
+   - (d) 4: ডান অংশে `- 4 2`-কে শুধু 4 ধরলে হয় 3 × 4/3 = 4। কিন্তু 4 থেকে 2 বিয়োগ করতে হবে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Prefix: **ডান থেকে বামে**, আগে তোলা সংখ্যা **বামে** বসে।
+   - Postfix: **বাম থেকে ডানে**, আগে তোলা সংখ্যা **ডানে** বসে।
+   - ভাগ এখানে সাধারণ গণিতের ভাগ। C-এর মতো integer ভাগ ধরলে 2/3 হতো 0, আর উত্তর option-এ থাকত না।
+   - দুটোতেই লাগে একটি stack, সময় O(n)।
 
    </blockquote>
    </details>
@@ -805,25 +1085,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) Tree.** A tree stores data as parent–child links, which is a hierarchical relationship.
+   **সঠিক উত্তর: (গ) Tree।** Tree-তে data থাকে উপর-নিচ স্তরে, ঠিক বংশতালিকার মতো।
 
-   A *hierarchical* data structure arranges data in levels, like a family tree or a company's chain of command. A *tree* has one top node called the **root**. Every other node has exactly one **parent** and may have several **children**. Nodes with no children are called **leaves**. A computer's folder system is a good example: a folder contains sub-folders, which contain more sub-folders and files.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(ক) Array** – a linear structure; elements sit one after another in a single row.
-   - **(খ) Link list** – also linear; each node points only to the next node.
-   - **(ঘ) Ring** – a ring (circular list or ring network) is a closed loop, not a hierarchy.
+   **Hierarchical** মানে স্তরে স্তরে সাজানো: উপরে একজন, তার নিচে কয়েকজন, তাদের নিচে আরও কয়েকজন। যেমন অফিসে প্রধান, তাঁর নিচে manager, তাঁদের নিচে কর্মী।
 
-   **Remember for the exam:**
+   **Tree** এমনই একটি data structure। Computer-এর folder দেখলেই বোঝা যায়:
+
+   ![Documents folder-এর নিচে Job ও Photos, তাদের নিচে CV, Admit ও Eid](images/data-structure-folder-tree-0021.svg)
+   *উপর থেকে নিচে তিনটি স্তর দেখুন।*
+
+   - **Root** = একদম উপরের node। এর উপরে কেউ নেই।
+   - **Parent** ও **child** = ঠিক উপরের আর ঠিক নিচের node। Job-এর parent হলো Documents।
+   - **Leaf** = যার কোনো child নেই, যেমন CV।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Data structure দুই রকম। **Linear**: একটার পর একটা, এক লাইনে। **Non-linear**: একটার সঙ্গে কয়েকটা জোড়া থাকতে পারে।
+   - ধাপ ২: স্তর বানাতে একটির নিচে কয়েকটি বসাতে হয়, তাই লাগবে non-linear structure।
+   - ধাপ ৩: Option-এর মধ্যে parent-child সম্পর্ক আছে শুধু tree-তে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) Array হলো পাশাপাশি এক সারি ঘর। এটা linear, উপর-নিচ নেই।
+   - (খ) Link list-ও linear। প্রতিটি node শুধু পরের node-এর ঠিকানা জানে।
+   - (ঘ) Ring হলো গোল হয়ে জোড়া থাকা, শেষেরটা আবার প্রথমটার সঙ্গে যুক্ত। এতে কেউ উপরে বা নিচে নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
 
    | Linear | Non-linear |
    |---|---|
    | Array, linked list, stack, queue | Tree, graph |
-   | one element after another | one element can link to many |
 
-   - A tree with n nodes has exactly **n − 1 edges**.
-   - Hierarchical database model and XML/HTML DOM are tree-shaped.
-   - A tree is a connected graph with no cycles.
+   - n টি node-এর tree-তে edge থাকে ঠিক **n − 1**টি। ছবিতে 6টি node, 5টি দাগ।
+   - Root ছাড়া প্রতিটি node-এর parent ঠিক একজন।
+   - Tree-তে কোনো cycle (ঘুরে একই জায়গায় ফেরার পথ) থাকে না।
+   - Hierarchical database ও HTML DOM-ও tree-র মতো সাজানো।
 
    </blockquote>
    </details>
@@ -840,25 +1138,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) stack.** In a stack, the most recently added element is removed first – Last In First Out (LIFO).
+   **সঠিক উত্তর: (ক) stack।** Stack-এ সবার শেষে রাখা element-টাই সবার আগে বের হয়।
 
-   A *stack* has only one open end, called the **top**. Adding an item is called **push**, and removing one is called **pop**; both happen at the top. So whatever went in last is sitting on top and comes out first, just like the top book in a pile of books.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(খ) Linked list** – items can be added or removed at any position; it has no fixed LIFO rule (though a stack can be built from a linked list).
-   - **(গ) Queue** – follows FIFO (First In First Out).
-   - **(ঘ) Graph** – a set of vertices and edges; it has no access-order rule.
+   **LIFO** = Last In First Out। Last In মানে শেষে ঢুকেছে, First Out মানে আগে বের হবে।
 
-   **Remember for the exam:**
+   টেবিলে বইয়ের গাদা ভাবুন। নতুন বই রাখেন উপরে। একটা নিতে হলে উপরেরটাই আগে নেন। **Stack** ঠিক এভাবে চলে। এর একটাই খোলা মুখ, **top**। Top-এ রাখাকে বলে **push**, তোলাকে বলে **pop**।
 
-   | Structure | Rule | Insert / delete happen at | Real-life picture |
-   |---|---|---|---|
-   | Stack | LIFO (Last In First Out) | the same end, the *top* | pile of plates |
-   | Queue | FIFO (First In First Out) | rear (insert), front (delete) | line at a ticket counter |
-   | Deque | both | both ends | a line where people can join or leave at either end |
-   | Priority queue | highest priority first | removal by priority | hospital emergency room |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - Stack overflow = push on a full stack; underflow = pop on an empty stack.
+   | কাজ | Stack (ডান দিকে top) | বের হলো |
+   |---|---|---|
+   | push(10) | 10 | |
+   | push(20) | 10, 20 | |
+   | push(30) | 10, 20, 30 | |
+   | pop() | 10, 20 | 30 |
+   | pop() | 10 | 20 |
+
+   30 শেষে ঢুকেছিল, আগে বের হলো। তাই LIFO নিয়ম মানে stack।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (খ) Linked list-এ শুরু, মাঝখান বা শেষ, যেকোনো জায়গায় কাজ করা যায়। তবে linked list দিয়ে stack বানানো যায়, যদি শুধু এক মাথা ব্যবহার করেন।
+   - (গ) Queue চলে FIFO নিয়মে: আগে এলে আগে যাওয়া।
+   - (ঘ) Graph হলো node আর edge-এর জাল। কে আগে বের হবে, এমন নিয়ম এতে নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Stack = LIFO = FILO; Queue = FIFO = LILO।
+   - Deque দুই মাথাতেই কাজ করে; priority queue-তে যার priority বেশি সে আগে যায়।
+   - ভরা stack-এ push = **overflow**; খালি stack-এ pop = **underflow**।
+   - মনে রাখার ছবি: stack = থালার গাদা, queue = ticket-এর লাইন।
 
    </blockquote>
    </details>
@@ -875,19 +1186,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Last in First Out.** The last item pushed onto a stack is the first item popped, so a stack is called LIFO.
+   **সঠিক উত্তর: (ক) Last in First Out।** Stack-এর আরেক নাম LIFO, কারণ শেষে ঢোকা element আগে বের হয়।
 
-   A *stack* is a linear data structure where insertion (**push**) and deletion (**pop**) both happen at one end, the **top**. Because of this, the newest element always leaves first.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(খ) First in Last Out** – this is the same behaviour seen from the other side (FILO), but the standard and expected name is LIFO.
-   - **(গ) Last In Last Out** – not the rule of any standard data structure.
-   - **(ঘ) First in First Out** – FIFO describes a **queue**.
+   **Stack** হলো একমুখী বাক্সের মতো data structure। ঢোকানো (**push**) আর বের করা (**pop**), দুটোই হয় এক মুখ দিয়ে। মুখটির নাম **top**।
 
-   **Remember for the exam:**
-   - Stack: LIFO / FILO. Queue: FIFO / LILO.
-   - Push, pop and peek all run in O(1) time.
-   - Common stack uses: recursion, undo, back button, bracket matching, expression conversion.
+   একটি সরু কৌটায় তিনটি বল ফেলুন: লাল, নীল, সবুজ। এবার বের করতে গেলে আগে পাবেন সবুজ, কারণ সেটাই উপরে। লাল বের হবে সবার শেষে।
+
+   **মনে রাখার সহজ উপায়**
+
+   নামটা দুই ভাগে পড়ুন:
+
+   - **Last In** = সবুজ বল শেষে ঢুকেছে
+   - **First Out** = সবুজ বল আগে বের হলো
+
+   একই ঘটনা লাল বলের দিক থেকে বললে হয় First In Last Out (FILO)। তাই LIFO আর FILO আসলে একই নিয়মের দুই নাম।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (খ) First in Last Out অর্থের দিক থেকে ঠিক, stack-এর আরেক নামও বটে। কিন্তু বই ও পরীক্ষায় প্রচলিত নাম LIFO, তাই উত্তর (ক)।
+   - (গ) Last In Last Out মানে শেষে এলে শেষে যাওয়া। সেটা queue-এর আচরণ।
+   - (ঘ) First in First Out হলো queue-এর নিয়ম। প্রশ্নে "Frist" বানানটি ছাপার ভুল।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Stack: LIFO বা FILO। Queue: FIFO বা LILO।
+   - Stack-এর আরও নাম: pile, push-down list।
+   - push, pop, peek প্রতিটি O(1)।
+   - LIFO আর FILO দুটোই option-এ থাকলে **LIFO** বাছুন।
 
    </blockquote>
    </details>
@@ -904,31 +1231,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) abc-d*+.** Convert the bracket first, then the multiplication, then the addition.
+   **সঠিক উত্তর: (a) abc-d*+।** আগে bracket-এর বিয়োগ, তারপর গুণ, শেষে যোগ; এই order-এ চিহ্নগুলো পেছনে বসালেই উত্তর।
 
-   In *postfix* notation (Reverse Polish notation) each operator is written **after** its operands, so `x + y` becomes `x y +`. Follow normal precedence: brackets first, then `*`, then `+`.
+   **আগে বেসিকটা বুঝি**
 
-   - Step 1: `(b − c)` → `b c −`
-   - Step 2: `(b − c) * d` → `b c − d *`
-   - Step 3: `a + (…)` → `a b c − d * +`
+   **Postfix** মানে চিহ্ন (operator) বসে দুই অংশের **পরে**। `x + y` হয় `x y +`। এর আরেক নাম Reverse Polish notation।
 
-   Check by evaluating with a stack (left to right): push a, b, c; `−` makes (b − c); push d; `*` makes (b − c)·d; `+` makes a + (b − c)·d. That is the original expression.
+   `a+(b-c)*d`-তে কোন হিসাব কখন হয়:
 
-   **Why the other options are wrong:**
-   - **b) abcd − *+** – means a + b·(c − d); the `−` is applied to c and d instead of b and c.
-   - **c) ad* bc −** – leaves two values on the stack (a·d and b − c) with no operator to join them, so it is not even a complete expression.
-   - **d) abc – d+*** – means a·((b − c) + d); it adds before multiplying, which breaks precedence.
+   - আগে bracket: `b - c`
+   - তারপর গুণ: তার সঙ্গে `* d`
+   - শেষে যোগ: `a +`
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: `(b - c)` → `bc-`। এটাকে একটি জিনিস ধরুন, নাম X।
+   - ধাপ ২: `X * d` → `X d *` → `bc-d*`। এটাকে ধরুন Y।
+   - ধাপ ৩: `a + Y` → `a Y +` → **`abc-d*+`**।
+
+   সংখ্যা বসিয়ে যাচাই করি: a = 1, b = 5, c = 3, d = 4। মূল expression = 1 + (5 − 3) × 4 = 9। Postfix `1 5 3 - 4 * +`: 5 − 3 = 2, তারপর 2 × 4 = 8, তারপর 1 + 8 = 9। মিলেছে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) `abcd - *+` মানে a + b × (c − d)। এখানে বিয়োগ হয়ে গেছে c আর d-এর মধ্যে।
+   - (c) `ad* bc -` শেষে দুটি আলাদা মান রেখে দেয়, a × d আর b − c। এদের জোড়ার কোনো চিহ্ন নেই, তাই expression অসম্পূর্ণ।
+   - (d) `abc – d+*` মানে a × ((b − c) + d)। এখানে যোগ হয়ে গেছে গুণের আগে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
 
    | Infix | Postfix | Prefix |
    |---|---|---|
-   | a + (b − c) * d | a b c − d * + | + a * − b c d |
-   | (a + b) * c | a b + c * | * + a b c |
-   | a + b * c | a b c * + | + a * b c |
+   | a + (b − c) * d | `abc-d*+` | `+a*-bcd` |
+   | (a + b) * c | `ab+c*` | `*+abc` |
+   | a + b * c | `abc*+` | `+a*bc` |
 
-   - Infix → postfix uses an **operator stack**.
-   - Operand order never changes between infix, prefix and postfix – only the operators move.
+   - অক্ষরের order তিন রূপেই এক থাকে: a, b, c, d। অক্ষরের order বদলে গেলে (যেমন option c) সেই option আগেই বাদ।
+   - Postfix-এর **শেষ** চিহ্ন হলো যে হিসাব সবার শেষে হয়, এখানে `+`।
+   - Computer এই conversion করে operator রাখার **stack** দিয়ে।
 
    </blockquote>
    </details>
@@ -945,25 +1284,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c. Deque.** A deque allows insertion and deletion at both ends, so it can behave like a stack or like a queue.
+   **সঠিক উত্তর: (c) Deque।** Deque-এর দুই মাথাই খোলা, তাই ইচ্ছামতো stack-এর মতোও চালানো যায়, queue-এর মতোও।
 
-   A *deque* (double-ended queue) supports four basic operations in O(1) time: insert at front, insert at rear, delete at front and delete at rear.
+   **আগে বেসিকটা বুঝি**
 
-   - **Used as a stack:** insert and delete at the **same** end (for example, insert rear + delete rear) → LIFO.
-   - **Used as a queue:** insert at one end and delete at the **other** (insert rear + delete front) → FIFO.
+   - **Stack**: ঢোকা আর বের হওয়া **একই** মাথায়। শেষে এলে আগে যায় (LIFO)।
+   - **Queue**: এক মাথায় ঢোকা, **অন্য** মাথায় বের হওয়া। আগে এলে আগে যায় (FIFO)।
+   - **Deque** (Double-Ended Queue, উচ্চারণ "ডেক"): সামনে (front) ও পেছনে (rear), দুই মাথাতেই ঢোকানো ও বের করা যায়।
 
-   This is why many libraries build their stack and queue on top of a deque – for example, C++ `std::stack` and `std::queue` use `std::deque` by default, and Python's `collections.deque` is often used as both.
+   ![Deque: front ও rear দুই দিকেই insert ও delete-এর তীর](images/data-structure-deque-both-ends-0017.svg)
+   *চারটি কাজের মধ্যে কোন দুটি বেছে নেবেন, তার উপর নির্ভর করে এটি stack হবে নাকি queue।*
 
-   **Why the other options are wrong:**
-   - **a. Vector** – a dynamic array; adding/removing at the back is fast (stack-like), but removing from the front costs O(n), so it is a poor queue.
-   - **b. Hash Table** – stores key–value pairs with no order, so neither LIFO nor FIFO.
-   - **d. Binary Search Tree** – keeps items in sorted order, not in insertion order.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
-   - **Input-restricted deque:** insertion at one end only.
-   - **Output-restricted deque:** deletion at one end only.
-   - Deque uses: sliding-window maximum, palindrome check, work-stealing schedulers.
-   - Deque can be built with a doubly linked list or a circular array.
+   1, 2, 3 পরপর rear-এ ঢোকালাম। Deque এখন 1, 2, 3।
+
+   | কীভাবে চালাই | আগে বের হয় | আচরণ |
+   |---|---|---|
+   | Rear-এ ঢুকাই, **rear** থেকেই বের করি | 3 (শেষে ঢোকা) | Stack |
+   | Rear-এ ঢুকাই, **front** থেকে বের করি | 1 (আগে ঢোকা) | Queue |
+
+   একই deque, শুধু বের করার মাথা বদলে দুই রকম আচরণ পেলাম।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Vector হলো এমন array, যা দরকারে বড় হয়। শেষে ঢোকানো-বের করা দ্রুত, তাই stack হিসেবে চলে। কিন্তু সামনে থেকে একটা বের করলে বাকি সবাইকে এক ঘর সরাতে হয়, O(n)। তাই queue হিসেবে ভালো নয়।
+   - (b) Hash Table key ধরে মান খুঁজে দেয়। কে আগে ঢুকেছে সেই order রাখে না।
+   - (d) Binary Search Tree মান ছোট-বড় হিসেবে সাজায়, ঢোকার order হিসেবে নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - C++-এ `std::stack` ও `std::queue` ভেতরে সাধারণত `std::deque`-ই ব্যবহার করে (default)।
+   - Input-restricted deque: ঢোকানো এক মাথায়। Output-restricted deque: বের করা এক মাথায়।
+   - Deque বানানো যায় doubly linked list বা circular array দিয়ে; দুই মাথার কাজই O(1)।
+   - অন্য ব্যবহার: sliding window maximum, palindrome পরীক্ষা।
 
    </blockquote>
    </details>
@@ -980,21 +1334,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c. Priority Queue.** A priority queue serves elements by priority, and among equal priorities it can keep arrival (first come, first served) order.
+   **সঠিক উত্তর: (c) Priority Queue।** সাধারণ customer আসার order-এ সেবা পায়, কিন্তু গুরুত্বপূর্ণ কেউ এলে সে আগে যায়; এটাই priority queue-এর নিয়ম।
 
-   A *priority queue* is a queue where each element carries a **priority**. The element with the highest priority is removed first, no matter when it arrived. In this shop, ordinary customers all have the same normal priority, so they are served in arrival order. A special customer gets a higher priority and is served next, even if others came earlier. That is exactly a priority queue's behaviour.
+   **আগে বেসিকটা বুঝি**
 
-   A priority queue is usually built with a **binary heap**: insertion and removal of the top element take O(log n) time, and reading the top element takes O(1).
+   - সাধারণ **queue**: যে আগে আসে, সে আগে যায় (FIFO)। কেউ লাইন ভাঙতে পারে না।
+   - **Priority queue**: প্রত্যেকের সঙ্গে একটি গুরুত্বের মান থাকে, তার নাম **priority**। যার priority বেশি, সে আগে বের হয়, যখনই আসুক।
 
-   **Why the other options are wrong:**
-   - **a. Stack** – LIFO; the last customer would be served first, which is unfair and not the stated rule.
-   - **b. Queue** – strict FIFO; it cannot let a special customer jump ahead.
-   - **d. Dequeue (deque)** – allows insertion/removal at both ends, but it has no notion of importance; it cannot place a customer by priority.
+   হাসপাতালের emergency বিভাগ ভালো উদাহরণ। সাধারণ রোগী লাইনে থাকে, কিন্তু মারাত্মক আহত কেউ এলে ডাক্তার তাকেই আগে দেখেন।
 
-   **Remember for the exam:**
-   - Max-priority queue → max-heap; min-priority queue → min-heap.
-   - Uses: CPU scheduling by priority, Dijkstra's shortest path, Prim's MST, Huffman coding, hospital emergency rooms.
-   - Minimum number of queues to implement a priority queue: **2** (one for data, one for priorities).
+   **এবার প্রশ্নটা সমাধান করি**
+
+   দোকানে দুটি নিয়ম একসঙ্গে চলছে:
+
+   ![আসার order A, B, C, V; সেবা পাওয়ার order V, A, B, C](images/data-structure-priority-queue-shop-0026.svg)
+   *সবুজ V বিশেষ customer: শেষে এসেও আগে সেবা পেল।*
+
+   - ধাপ ১: A, B, C সাধারণ customer, সবার priority সমান। তাই তারা আসার order-এ সেবা পায়, "first come first serve"।
+   - ধাপ ২: V বিশেষ customer, priority বেশি। এসেই সবার আগে চলে যায়, "based on importance"।
+   - ধাপ ৩: দুই নিয়মই একসঙ্গে সামলাতে পারে শুধু priority queue।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Stack-এ শেষে আসা জন আগে সেবা পেত। তাহলে আগে আসা সাধারণ customer বসেই থাকত।
+   - (b) Queue প্রথম নিয়মটা মানে, কিন্তু বিশেষ customer-কে সামনে আনতে পারে না।
+   - (d) Dequeue এখানে deque (দুই মাথার queue)। কাউকে সামনে ঢোকানো যায়, কিন্তু কার গুরুত্ব কত তা সে বোঝে না। কয়েকজন বিশেষ customer এলে তাদের মধ্যে কে আগে, সেটাও ঠিক করতে পারে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Priority queue সাধারণত **binary heap** দিয়ে বানানো হয়। ঢোকানো ও বের করা O(log n), শুধু সবার আগেরটা দেখা O(1)।
+   - বড় মান আগে চাইলে max-heap, ছোট মান আগে চাইলে min-heap।
+   - সমান priority-তে আসার order রাখতে চাইলে heap-এ আসার নম্বরও সঙ্গে রাখতে হয়, নিজে থেকে এটা নিশ্চিত থাকে না।
+   - ব্যবহার: priority scheduling, Dijkstra, Prim, Huffman coding।
 
    </blockquote>
    </details>
@@ -1019,32 +1390,52 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) θ(1), θ(n).** Inserting at the head takes constant time, but deleting the tail of a singly linked list needs a walk to the second-last node, which takes θ(n). This is GATE CSE 2018, and the official key is (b).
+   **সঠিক উত্তর: (b) \theta(1), \theta(n)।** Head-এ নতুন node বসানো এক মুহূর্তের কাজ, কিন্তু tail মুছতে গেলে শুরু থেকে প্রায় পুরো list হাঁটতে হয়।
 
-   Here the list is *singly linked* and *non-circular*: each node points only to the **next** node, and the last node points to NULL. We keep two pointers, `head` and `tail`.
+   **আগে বেসিকটা বুঝি**
 
-   - **Enqueue at the head:** create a node, set its `next` to the current `head`, and move `head` to it. Only a few pointer changes, so **θ(1)**.
-   - **Dequeue at the tail:** we can read the tail node at once, but to remove it we must set the **second-last** node's `next` to NULL and move `tail` there. A singly linked list has no backward link, so we must walk from `head` to reach the second-last node. That walk visits about n nodes, so **θ(n)**.
+   - **Linked list** = অনেকগুলো **node**, একটির সঙ্গে আরেকটি জোড়া। প্রতিটি node-এ থাকে একটি মান আর **পরের** node-এর ঠিকানা (`next` pointer)।
+   - **Singly** = শুধু সামনে যাওয়া যায়, পেছনে ফেরার ঠিকানা নেই। **Non-circular** = শেষ node-এর পরে কিছু নেই (NULL)।
+   - **head** প্রথম node দেখায়, **tail** শেষ node দেখায়।
+   - **Enqueue** = ঢোকানো, **dequeue** = বের করা।
+   - `\theta(1)` মানে element যতই হোক, সময় একই। `\theta(n)` মানে element দ্বিগুণ হলে সময়ও প্রায় দ্বিগুণ।
 
-   ![Standard queue as a linked list: front pointer at the first node where dequeue happens, rear pointer at the last node where enqueue happens](images/data-structure-queue-linked-list-front-rear.webp)
-   *Figure: The usual design – enqueue at the rear, dequeue at the front – makes both operations O(1). Source: GeeksforGeeks.*
+   খেয়াল করুন, এই প্রশ্নে নিয়মটা উল্টো: ঢোকে **head**-এ, বের হয় **tail** থেকে।
 
-   **Why the other options are wrong:**
-   - **a) θ(1), θ(1)** – possible only with the usual design shown above, or with a doubly linked list; not with the design given in the question.
-   - **c) θ(n), θ(1)** – the costs are swapped; inserting at the head is cheap.
-   - **d) θ(n), θ(n)** – enqueue does not need any traversal.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
+   **Enqueue (head-এ):**
 
-   | Singly linked list with head + tail | Time |
+   - ধাপ ১: নতুন node বানিয়ে তার `next`-এ পুরোনো head বসাই।
+   - ধাপ ২: head-কে নতুন node-এ আনি। শেষ। List লম্বা হোক বা ছোট, কাজ এটুকুই। তাই $\theta(1)$।
+
+   **Dequeue (tail থেকে):**
+
+   ![A, B, C, D-র singly linked list; D মুছতে হলে head থেকে হেঁটে C-তে আসতে হয়](images/data-structure-singly-list-delete-tail-0027.svg)
+   *লাল D মুছতে হবে, কিন্তু বদলাতে হবে সবুজ C-কে।*
+
+   - ধাপ ১: D মুছলে C হবে নতুন শেষ node। তাই C-এর `next`-এ NULL বসাতে হবে।
+   - ধাপ ২: tail থেকে D পাই, কিন্তু D জানে না তার আগে কে আছে।
+   - ধাপ ৩: তাই head থেকে A, B, C করে হেঁটে আসতে হয়। n টি node হলে প্রায় n ধাপ। তাই $\theta(n)$।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) দুটোই $\theta(1)$ হতো যদি tail-এ ঢোকাতাম আর head থেকে বের করতাম, কিংবা list-টা doubly হতো।
+   - (c) খরচ দুটি উল্টে গেছে। Head-এ বসাতে হাঁটতে হয় না।
+   - (d) Enqueue-তে কোনো হাঁটা নেই, তাই $\theta(n)$ নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Singly linked list (head ও tail দুটোই আছে) | সময় |
    |---|---|
-   | Insert at head | O(1) |
-   | Insert at tail | O(1) |
-   | Delete at head | O(1) |
-   | Delete at tail | O(n) |
+   | Head-এ ঢোকানো | O(1) |
+   | Tail-এ ঢোকানো | O(1) |
+   | Head মোছা | O(1) |
+   | Tail মোছা | **O(n)** |
 
-   - So a queue should **insert at the tail and delete at the head** to make both O(1).
-   - With a doubly linked list, deleting the tail is also O(1).
+   - তাই ভালো queue বানাতে **tail-এ ঢোকান, head থেকে বের করুন**।
+   - Doubly linked list-এ আগের node-এর ঠিকানাও থাকে, তাই tail মোছাও O(1)।
+   - প্রশ্নটি GATE CSE 2018-এর, উত্তর সেখানেও এটাই।
 
    </blockquote>
    </details>
@@ -1062,13 +1453,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) 4, 5.** A queue is FIFO (First In, First Out), so every `pop()` (dequeue) removes the element that came in **first**, not the last one.
+   **সঠিক উত্তর: (c) 4, 5।** Queue থেকে আগে আসা 1 আর 2 বের হয়ে যায়, থেকে যায় 4 আর 5।
 
-   A **queue** is a linear data structure with two ends. New items join at the **rear**; items leave from the **front**, like people in a ticket line. Here `push` means enqueue and `pop` means dequeue.
+   **আগে বেসিকটা বুঝি**
 
-   Trace (front on the left):
+   **Queue** হলো লাইনের মতো data structure। নতুনরা দাঁড়ায় পেছনে (**rear**), বের হয় সামনের জন (**front**)। আগে এলে আগে যাওয়া, মানে FIFO।
 
-   | Operation | Queue after it | Removed |
+   প্রশ্নে `push` আর `pop` লেখা আছে। এগুলো stack-এর পরিচিত শব্দ, তবে প্রশ্নে বলা আছে **queue**। তাই এখানে:
+
+   - `push(x)` = x-কে লাইনের পেছনে দাঁড় করানো (enqueue)
+   - `pop()` = লাইনের সামনের জনকে বের করা (dequeue)
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   | কাজ | Queue (বামে front) | বের হলো |
    |---|---|---|
    | push(1) | 1 | |
    | push(2) | 1, 2 | |
@@ -1077,27 +1475,19 @@
    | push(5) | 2, 4, 5 | |
    | pop() | 4, 5 | 2 |
 
-   So the queue finally holds **4, 5**.
+   শেষে queue-তে আছে **4, 5**। দুটি pop আগে আসা দুজনকে নিয়ে গেছে, 1 আর 2।
 
-   ![Stack with push and pop at the same top end (LIFO) compared with a queue that enqueues at the rear and dequeues at the front (FIFO)](images/data-structure-stack-vs-queue.webp)
-   *Figure: Stack vs queue. Source: GeeksforGeeks.*
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Why the other options are wrong:**
-   - **a) 2, 5** — mixes the orders; 2 is removed by the second pop.
-   - **b) 2, 4** — this would need 5 to be removed, which only happens if the last item leaves first.
-   - **d) 1, 4** — this is the answer for a **stack** (LIFO), where each pop removes the newest item.
+   - (a) 2, 5: 2 তো দ্বিতীয় pop-এ বের হয়ে গেছে।
+   - (b) 2, 4: 5-কে এখনও কেউ বের করেনি, আর 2 আছে ধরা ভুল।
+   - (d) 1, 4: এটা **stack**-এর উত্তর, যেখানে প্রতিবার সবচেয়ে নতুনটা বের হয় (আগে 2, পরে 5)।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Feature | Stack | Queue |
-   |---|---|---|
-   | Order | LIFO (Last In, First Out) | FIFO (First In, First Out) |
-   | Insert | `push` at the **top** | `enqueue` at the **rear** |
-   | Delete | `pop` from the **top** | `dequeue` from the **front** |
-   | Ends used | one end | two ends |
-   | Used in | recursion, undo, postfix evaluation, DFS | BFS, CPU scheduling, printer jobs |
-
-   - Same operations on a stack give **1, 4**; on a queue they give **4, 5**. Exams ask both versions.
+   - একই operation: queue হলে থাকে **4, 5**, stack হলে থাকে **1, 4**। দুটো প্রশ্নই পরীক্ষায় এসেছে, তাই আগে দেখুন কোনটা চেয়েছে।
+   - Queue-এর shortcut: যতটি pop, শুরু থেকে ততটি element কেটে দিন। এখানে 1, 2, 4, 5 থেকে প্রথম দুটি কাটলে থাকে 4, 5। (মাঝপথে queue খালি থাকা অবস্থায় pop না হলে এটা চলে।)
+   - Queue-এর আসল শব্দ enqueue ও dequeue; stack-এর push ও pop।
 
    </blockquote>
    </details>
@@ -1114,33 +1504,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) θ(n²).** To keep the list sorted, each new element must be placed in its right position, and finding that position in a linked list can mean walking past every node already there.
+   **সঠিক উত্তর: (d) \theta(n^2)।** প্রতিটি নতুন element-এর ঠিক জায়গা খুঁজতে list-এর শুরু থেকে হাঁটতে হয়, আর n বার হাঁটলে মোট কাজ n²-এর মতো বাড়ে।
 
-   A **linked list** has no random access: to reach the k-th node you must start at the head and follow `next` pointers one by one. So inserting one element into a sorted list of size k costs up to **k** steps (the actual pointer change is θ(1); the *search* is the slow part).
+   **আগে বেসিকটা বুঝি**
 
-   In the worst case (for example, when the elements arrive in increasing order and each must go to the end), the total work is:
+   - **Linked list** = একটির সঙ্গে আরেকটি জোড়া node। Array-র মতো সরাসরি "5 নম্বর ঘরে" যাওয়া যায় না, শুরু থেকে একটা একটা করে এগোতে হয়।
+   - **Sorted order বজায় রেখে** মানে প্রতিবার ঢোকানোর পরও list ছোট থেকে বড় সাজানো থাকবে।
+   - **Worst case** = সবচেয়ে বেশি কাজ লাগে এমন পরিস্থিতি।
 
-   $$0 + 1 + 2 + \dots + (n-1) = \frac{n(n-1)}{2} = \theta(n^2)$$
+   একটি element ঢোকাতে দুটি কাজ: জায়গা **খোঁজা** (ধীর) আর pointer **জোড়া** (এক মুহূর্ত)। খরচ আসে খোঁজা থেকে।
 
-   This is exactly how **insertion sort** behaves, which is why the answer matches insertion sort's worst case.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong:**
-   - **a) θ(n)** — that is the cost of **one** insertion in the worst case, not n insertions.
-   - **b) θ(n log n)** — would need a fast search such as binary search, which a linked list cannot do (no index access).
-   - **c) θ(1)** — only inserting at the head **without** keeping order is θ(1).
+   ছোট উদাহরণ নিই: 10, 20, 30, 40 এই order-এ আসছে। প্রতিবার নতুন সংখ্যাটা সবচেয়ে বড়, তাই একদম শেষ পর্যন্ত হাঁটতে হয়।
 
-   **Remember for the exam:**
+   | ঢোকাচ্ছি | আগে থেকে আছে | কয়টি পার হতে হলো |
+   |---|---|---|
+   | 10 | খালি | 0 |
+   | 20 | 10 | 1 |
+   | 30 | 10, 20 | 2 |
+   | 40 | 10, 20, 30 | 3 |
 
-   | Operation on a singly linked list | Time |
-   |---|---|
-   | Insert at head | O(1) |
-   | Insert at tail (no tail pointer) | O(n) |
-   | Search for a key | O(n) |
-   | Insert one item in sorted position | O(n) |
-   | Build a sorted list of n items by insertion | O(n²) |
-   | Merge sort on a linked list | O(n log n) |
+   4টির জন্য মোট 0 + 1 + 2 + 3 = 6। একইভাবে n টির জন্য:
 
-   - Binary search on a linked list does not help, because reaching the middle node itself takes O(n).
+   $$0 + 1 + 2 + \dots + (n-1) = \frac{n(n-1)}{2}$$
+
+   n = 4 বসালে 4 × 3 / 2 = 6, মিলে গেল। বড় n-এ এটা n²-এর তালে বাড়ে, তাই $\theta(n^2)$।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) $\theta(n)$ হলো **একটি** element ঢোকানোর worst case। এখানে ঢোকাতে হবে n টি।
+   - (b) $\theta(n \log n)$ হতো যদি জায়গাটা দ্রুত খোঁজা যেত, যেমন binary search দিয়ে। কিন্তু linked list-এ মাঝখানে সরাসরি যাওয়া যায় না।
+   - (c) $\theta(1)$ হলো একটি element শুধু head-এ বসানোর সময়, যেখানে order ঠিক রাখার চিন্তা নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - পদ্ধতিটা আসলে **insertion sort**, তার worst case-ও $\theta(n^2)$।
+   - Sorted list-এ **একটি** ঢোকানো O(n), **n টি** ঢোকানো O(n²)। প্রশ্নে কোনটা চেয়েছে দেখুন।
+   - Linked list-এ খোঁজা O(n), head-এ ঢোকানো O(1)।
+   - আগে সব element ঢুকিয়ে পরে merge sort করলে O(n log n)-এ সাজানো যায়, কিন্তু প্রশ্নে প্রতি ধাপে sorted রাখতে বলা হয়েছে।
 
    </blockquote>
    </details>
@@ -1157,31 +1559,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) Last-In-First Out.** The defining property of the Stack ADT is LIFO: the element pushed most recently is the first one popped.
+   **সঠিক উত্তর: (b) Last-In-First Out।** Stack-এর পরিচয়ই হলো শেষে রাখা element আগে বের হওয়া।
 
-   An **ADT** (Abstract Data Type) describes *what* a data type does — its operations and rules — without saying *how* it is built in memory. The **Stack ADT** is defined by these operations:
-   - `push(x)` — put x on the top.
-   - `pop()` — remove and return the top element.
-   - `peek()` / `top()` — look at the top element without removing it.
-   - `isEmpty()` / `isFull()` — check the state.
+   **আগে বেসিকটা বুঝি**
 
-   Because both insert and delete work only at the top, the last element in is always the first element out. A stack can be built with an array (fixed size) or a linked list (dynamic size); the ADT stays the same.
+   **ADT** মানে **Abstract Data Type**। এটা বলে একটি data type দিয়ে **কী কী করা যাবে**, কিন্তু ভেতরে **কীভাবে** বানানো তা বলে না। TV-র remote-এর মতো: button চাপলে কী হবে জানেন, ভেতরের circuit জানতে হয় না।
 
-   **Why the other options are wrong:**
-   - **a) Sequential Index** — this describes indexed file organisation, not a stack.
-   - **c) First-In-First Out** — this is the rule of a **queue**.
-   - **d) Key indexing** — this describes hashing or direct-address tables, where a key gives the position.
+   **Stack ADT**-র button-গুলো:
 
-   **Remember for the exam:**
+   - `push(x)`: x-কে সবার উপরে (**top**) রাখো
+   - `pop()`: উপরেরটা তুলে নাও
+   - `peek()`: উপরেরটা শুধু দেখো
+   - `isEmpty()`: খালি কি না বলো
 
-   | ADT | Rule | Main operations |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: রাখা আর তোলা, দুটো কাজই হয় top-এ।
+   - ধাপ ২: push(5), push(8) করলে 8 থাকে উপরে।
+   - ধাপ ৩: pop() করলে 8 পাওয়া যায়, যেটা শেষে ঢুকেছিল।
+
+   তাই stack-এর বৈশিষ্ট্য **Last-In-First-Out (LIFO)**। ভেতরে array থাকুক বা linked list, এই নিয়ম বদলায় না। বদলালে সেটা আর stack থাকে না।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Sequential Index মানে index ধরে পরপর data খোঁজা। এটা file সাজানোর পদ্ধতির কথা। Stack-এ index দিয়ে মাঝখানে যাওয়া যায় না।
+   - (c) First-In-First Out হলো queue ADT-র বৈশিষ্ট্য।
+   - (d) Key indexing মানে key থেকে সরাসরি জায়গা বের করা, যেমন hash table-এ হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | ADT | নিয়ম | মূল operation |
    |---|---|---|
    | Stack | LIFO | push, pop, peek |
-   | Queue | FIFO | enqueue, dequeue, front |
-   | Deque | insert/delete at both ends | addFront, addRear, removeFront, removeRear |
-   | Priority Queue | highest priority out first | insert, extractMax/Min |
+   | Queue | FIFO | enqueue, dequeue |
+   | Priority queue | বেশি priority আগে | insert, extract max বা min |
 
-   - push, pop and peek all take **O(1)** time.
+   - push, pop, peek প্রতিটি O(1)।
+   - Array দিয়ে বানালে stack ভরে যেতে পারে (overflow)। Linked list দিয়ে বানালে নির্দিষ্ট সীমা নেই, memory থাকা পর্যন্ত বাড়ে।
 
    </blockquote>
    </details>
@@ -1198,46 +1612,59 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) O(1), O(n).** Inserting at the front of a singly linked list only changes a couple of pointers, but deleting the last node needs the node *before* it, and the only way to find that node is to walk from the head.
+   **সঠিক উত্তর: (b) O(1), O(n)।** সামনে নতুন node জোড়া দিতে হাঁটতে হয় না, কিন্তু শেষ node মুছতে তার আগের node খুঁজতে পুরো list হাঁটতে হয়।
 
-   This is GATE CSE 2018's question, and the official key is (b).
+   **আগে বেসিকটা বুঝি**
 
-   **Enqueue — insert at the front: θ(1).**
+   - **Singly linked list**: প্রতিটি node শুধু **পরের** node-এর ঠিকানা জানে। একমুখী রাস্তার মতো, পেছনে ফেরা যায় না।
+   - `front` pointer দেখায় প্রথম node, `rear` pointer দেখায় শেষ node।
+   - **O(1)** মানে সব সময় একই পরিমাণ কাজ। **O(n)** মানে node যত বাড়ে, কাজ তত বাড়ে।
+
+   এই queue-টি একটু অদ্ভুত: নতুন node ঢোকে `front`-এ, পুরোনো node বের হয় `rear` থেকে। সাধারণত উল্টোটা করা হয়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   **ঢোকানো (enqueue):**
 
    ```c
-   newNode->next = head;
-   head = newNode;
+   newNode->next = front;   // নতুন node পুরোনো প্রথম node-কে ধরল
+   front = newNode;         // এখন নতুনটাই প্রথম
    ```
 
-   No loop, so the time does not depend on N.
+   মাত্র দুটি কাজ, কোনো loop নেই। তাই **O(1)**।
 
-   **Dequeue — delete at the rear: θ(n).** We do have a `rear` pointer, so we can reach the last node at once. But to delete it we must set the **second-last** node's `next` to NULL and move `rear` back to it. In a **singly** linked list each node points only forward, so we cannot step back from `rear`. We must start from the head:
+   **বের করা (dequeue):** শেষ node ফেললে তার আগেরটাই নতুন শেষ node হবে। সেটা খুঁজতে শুরু থেকে হাঁটতে হয়:
 
    ```c
-   temp = head;
-   while (temp->next != rear)
+   temp = front;
+   while (temp->next != rear)   // rear-এর ঠিক আগের node পর্যন্ত হাঁটো
        temp = temp->next;
-   temp->next = NULL;
+   temp->next = NULL;           // এটাই এখন শেষ node
    free(rear);
    rear = temp;
    ```
 
-   This loop visits about N nodes on every dequeue.
+   ![A, B, C, D-র singly linked list; D মুছতে হলে head থেকে হেঁটে C-তে আসতে হয়](images/data-structure-singly-list-delete-tail-0027.svg)
+   *4টি node-এ `temp` A থেকে B, B থেকে C, মোট 2 বার এগোয়। N টি node-এ N − 2 বার।*
 
-   **Why the other options are wrong:**
-   - **(a) O(1), O(1)** — possible only if we enqueue at the rear and dequeue at the front (the normal design), or use a doubly linked list. Not with this design.
-   - **(c) O(n), O(1)** — reverses the two costs; front insertion is the cheap one here.
-   - **(d) O(n), O(n)** — front insertion never needs a traversal.
+   N বড় হলে loop-ও তত লম্বা, তাই **O(n)**। (Queue-তে একটিই node থাকলে সেটা আলাদা করে সামলাতে হয়।)
 
-   **Remember for the exam:**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Design (singly linked list with front and rear pointers) | Enqueue | Dequeue |
+   - (a) O(1), O(1): স্বাভাবিক নিয়মে (rear-এ ঢোকা, front থেকে বের হওয়া) বা doubly linked list হলে সম্ভব।
+   - (c) O(n), O(1): সহজ কাজটাকে কঠিন আর কঠিনটাকে সহজ ধরা হয়েছে।
+   - (d) O(n), O(n): সামনে ঢোকাতে কোনো loop লাগে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | নকশা | Enqueue | Dequeue |
    |---|---|---|
-   | Enqueue at rear, dequeue at front (standard) | O(1) | O(1) |
-   | Enqueue at front, dequeue at rear (this question) | O(1) | O(n) |
-   | Doubly linked list, either way | O(1) | O(1) |
+   | rear-এ ঢোকে, front থেকে বের হয় | O(1) | O(1) |
+   | front-এ ঢোকে, rear থেকে বের হয় (এই প্রশ্ন) | O(1) | O(n) |
+   | Doubly linked list, যেদিক দিয়েই হোক | O(1) | O(1) |
 
-   - In a singly linked list, deleting the **last** node is O(n) even with a tail pointer; deleting the **first** node is O(1).
+   - মূল কথা: singly linked list-এ **শেষ node মোছা O(n)**, `rear` pointer থাকলেও।
+   - শেষে **ঢোকানো** কিন্তু O(1), কারণ তখন আগের node লাগে না।
 
    </blockquote>
    </details>
@@ -1256,11 +1683,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 1, 4.** A stack is LIFO, so each `pop()` removes the element pushed most recently.
+   **সঠিক উত্তর: (d) 1, 4।** Stack থেকে প্রতিবার সবচেয়ে নতুনটা বের হয়, তাই 2 আর 5 চলে যায়, থেকে যায় 1 আর 4।
 
-   Trace the stack (bottom → top):
+   **আগে বেসিকটা বুঝি**
 
-   | Operation | Stack after it | Popped |
+   **Stack** হলো থালার গাদা। সব কাজ হয় উপরে (**top**):
+
+   - `push(x)` = x-কে উপরে রাখা
+   - `pop()` = উপরেরটা তুলে ফেলা। কোনটা তুলবেন তা বলতে হয় না, সব সময় উপরেরটাই ওঠে।
+
+   তাই শেষে রাখা জিনিস আগে ওঠে (LIFO)।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   কাগজে stack-কে শুইয়ে লিখুন, ডান দিকটাকে top ধরুন। যোগ-বিয়োগ শুধু ডান পাশে হবে।
+
+   | কাজ | Stack (ডান দিকে top) | বের হলো |
    |---|---|---|
    | push(1) | 1 | |
    | push(2) | 1, 2 | |
@@ -1269,18 +1707,20 @@
    | push(5) | 1, 4, 5 | |
    | pop() | 1, 4 | 5 |
 
-   So the stack finally holds **1, 4** (1 at the bottom, 4 on top).
+   শেষে stack-এ থাকল **1, 4**। নিচে 1, উপরে 4।
 
-   **Why the other options are wrong:**
-   - **(a) 2, 5** — these are exactly the two elements that were popped, not the ones left.
-   - **(b) 2, 4** — 2 was removed by the first pop.
-   - **(c) 4, 5** — this is the result for a **queue** (FIFO), where each pop removes the oldest item.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam:**
-   - Same operation list → stack leaves **1, 4**, queue leaves **4, 5**. Read the question carefully to see which one is asked.
-   - For a stack, the **pop sequence** here is 2, 5.
-   - To trace quickly, write the stack as a row and always add/remove at the right end.
-   - Pop on an empty stack = **underflow**; push on a full stack = **overflow**.
+   - (a) 2, 5 হলো যে দুটি **বের হয়ে গেছে**, যা রয়ে গেছে তা নয়।
+   - (b) 2, 4: প্রথম pop-এই 2 চলে গেছে।
+   - (c) 4, 5 হলো **queue**-এর উত্তর। সেখানে আগে আসা 1 আর 2 বের হতো।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - প্রশ্ন দুই রকম হতে পারে: "stack-এ কী **আছে**" (1, 4) আর "কী কী **বের হলো**" (2, 5)।
+   - একই operation queue-তে চালালে থাকে 4, 5।
+   - যাচাই: 4টি push আর 2টি pop, তাই থাকবে 4 − 2 = 2টি element।
+   - Shortcut: প্রতিটি pop তার ঠিক আগের, এখনও না-কাটা push-কে কেটে দেয়।
 
    </blockquote>
    </details>
@@ -1297,31 +1737,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) stacks.** Push and pop are the names of the insert and delete operations of a stack.
+   **সঠিক উত্তর: (B) stacks।** Push আর pop হলো stack-এ element রাখা ও তোলার নিজস্ব নাম।
 
-   A **stack** is a linear data structure where insertion and deletion happen at only one end, called the **top**.
-   - **push** — add an element on the top.
-   - **pop** — remove the element from the top.
+   **আগে বেসিকটা বুঝি**
 
-   Because both happen at the top, the stack is LIFO (Last In, First Out).
+   **Stack** এমন data structure, যার শুধু এক মাথায় কাজ হয়। মাথাটির নাম **top**।
 
-   ![Pushing C on top of a stack holding A and B, then popping C back off from the top](images/data-structure-stack-push-pop-lifo.webp)
-   *Figure: Push and pop both work on the top of a stack. Source: GeeksforGeeks.*
+   - **push** মানে ঠেলে দেওয়া: নতুন element top-এ বসে।
+   - **pop** মানে টুক করে বেরিয়ে আসা: top-এর element উঠে আসে।
 
-   **Why the other options are wrong:**
-   - **A) array** — an array uses index access (`a[i] = x`), insert and delete at any position; it has no push/pop rule. An array can *implement* a stack, but the terms belong to the stack.
-   - **C) lists** — a linked list uses insert/delete at head, tail or any position.
-   - **D) All of these** — wrong because only the stack defines push and pop as its basic operations.
+   ![A, B, C push করার পর pop করলে C বের হয়](images/data-structure-stack-push-pop-0004.svg)
+   *প্রতিটি push-এ গাদা উঁচু হয়, pop-এ নিচু হয়।*
 
-   **Remember for the exam:**
+   **মনে রাখার সহজ উপায়**
 
-   | Structure | Insert | Delete |
+   প্রায় একই কাজের নাম একেক structure-এ একেক রকম। নাম দেখেই structure চেনা যায়:
+
+   | Structure | ঢোকানো | বের করা |
    |---|---|---|
-   | Stack | push | pop |
+   | **Stack** | push | pop |
    | Queue | enqueue | dequeue |
-   | Deque | push_front / push_back | pop_front / pop_back |
+   | Array, linked list | insert | delete |
 
-   - `peek()` or `top()` reads the top element without removing it.
+   প্রশ্নে push ও pop, তাই stack।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Array-তে কাজ হয় index দিয়ে, যেমন `a[2] = 7`। Array দিয়ে stack বানানো যায়, তবে push-pop শব্দ দুটি stack-এর।
+   - (C) List-এ যেকোনো জায়গায় insert ও delete করা যায়। শুধু এক মাথায় করার বাধা নেই।
+   - (D) All of these ঠিক নয়, কারণ মূল সংজ্ঞায় push-pop আছে শুধু stack-এর।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `peek()` বা `top()` উপরের element শুধু দেখায়, তোলে না।
+   - Stack চলে LIFO নিয়মে: শেষে push করা element আগে pop হয়।
+   - push, pop দুটোই O(1)।
+   - কিছু programming language-এ list বা array-রও `push`/`pop` নামের function আছে। সেগুলো তাকে stack-এর মতো ব্যবহারের জন্যই; তত্ত্বের প্রশ্নে উত্তর stack।
 
    </blockquote>
    </details>
@@ -1338,26 +1789,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Overflow.** Adding an element to a stack that is already full (5 of 5) is called stack overflow.
+   **সঠিক উত্তর: (a) Overflow।** Stack-এ জায়গা 5টি, আর 5টিই ভরা। আরেকটি রাখতে গেলে জায়গা থাকে না, একেই বলে overflow।
 
-   **Stack overflow** is the error that happens when we try to `push` onto a stack that is already full. Here the stack's maximum size is 5 and it already holds 5 elements, so there is no free slot for the 6th one.
+   **আগে বেসিকটা বুঝি**
 
-   In an array-based stack this is checked with `top == MAX - 1` (0-based index). If true, push must report overflow instead of writing past the array.
+   - **Stack** হলো গাদার মতো data structure, সব কাজ উপরের মাথায় (**top**)।
+   - **Push** = উপরে নতুন element রাখা। **Pop** = উপর থেকে তোলা।
+   - **Stack size 5** মানে সবচেয়ে বেশি 5টি element রাখা যাবে।
 
-   **Why the other options are wrong:**
-   - **(b) Crash** — not a data-structure term; a well-written stack reports overflow instead of crashing.
-   - **(c) Underflow** — happens on `pop` from an **empty** stack, the opposite case.
-   - **(d) User flow** — not a real term.
+   ভরা গ্লাসে আরও পানি ঢাললে যা হয়, ভরা stack-এ push করলেও তা-ই: উপচে পড়া, ইংরেজিতে **overflow**।
 
-   **Remember for the exam:**
+   ![বামে 5টি ঘর ভরা stack-এ push করলে overflow; ডানে খালি stack-এ pop করলে underflow](images/data-structure-stack-overflow-underflow-0034.svg)
+   *বামের stack-এ f বসার জায়গা নেই।*
 
-   | Condition | Name | Check (array stack, size MAX) |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: আছে 5টি element, জায়গাও 5টি। তাই খালি ঘর = 5 − 5 = 0।
+   - ধাপ ২: নতুন একটি push করতে চাই, মানে 6 নম্বর element।
+   - ধাপ ৩: রাখার জায়গা নেই, তাই ফল **overflow**।
+
+   Code-এ এটা আগে পরীক্ষা করা হয়। Array-র ঘর গোনা হয় 0 থেকে, তাই 5 ঘরের শেষটি 4 নম্বর। `top == 4` হলেই stack ভরা। সাধারণভাবে `top == MAX - 1`।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Crash মানে program হঠাৎ বন্ধ হয়ে যাওয়া। ভালো program আগে পরীক্ষা করে overflow জানিয়ে দেয়, crash করে না।
+   - (c) Underflow উল্টো ঘটনা: **খালি** stack থেকে pop করতে চাওয়া।
+   - (d) User flow data structure-এর কোনো শব্দ নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | ঘটনা | নাম | পরীক্ষা (array stack) |
    |---|---|---|
-   | push on a full stack | **Overflow** | `top == MAX - 1` |
-   | pop on an empty stack | **Underflow** | `top == -1` |
+   | ভরা stack-এ push | Overflow | `top == MAX - 1` |
+   | খালি stack-এ pop | Underflow | `top == -1` |
 
-   - A queue has the same two errors: enqueue on a full queue = overflow, dequeue on an empty queue = underflow.
-   - In a program, very deep or endless recursion fills the call stack and gives a **stack overflow** error.
+   - Queue-তেও একই নাম: ভরা queue-তে enqueue = overflow, খালি queue-তে dequeue = underflow।
+   - থামার শর্ত ছাড়া recursion চললে call stack ভরে গিয়ে হয় **stack overflow** error।
 
    </blockquote>
    </details>
@@ -1374,26 +1841,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Overflow.** The stack already holds its maximum of 5 elements, so pushing one more causes a stack overflow.
+   **সঠিক উত্তর: (A) Overflow।** Stack আগে থেকেই পুরো ভরা, তাই আরেকটি element push করলে overflow হয়।
 
-   **Stack overflow** is the error that happens when we try to `push` onto a stack that is already full. Here the stack's maximum size is 5 and it already holds 5 elements, so there is no free slot for the 6th one.
+   **আগে বেসিকটা বুঝি**
 
-   In an array-based stack this is checked with `top == MAX - 1` (0-based index). If true, push must report overflow instead of writing past the array.
+   5 তাকের একটি আলমারি ভাবুন, প্রতিটি তাকে একটি করে বাক্স। এখন 6 নম্বর বাক্স কোথায় রাখবেন? জায়গা নেই।
 
-   **Why the other options are wrong:**
-   - **B) Crash** — not a data-structure term for this condition.
-   - **C) Underflow** — happens when we `pop` from an **empty** stack.
-   - **D) User flow** — not a real term.
+   **Stack**-ও তেমন, যদি তার আকার আগে থেকে ঠিক করা থাকে। এখানে আকার 5। **Push** মানে উপরে নতুন element রাখা, **top** মানে সবচেয়ে উপরের element-এর জায়গা।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Condition | Name | Check (array stack, size MAX) |
+   Array দিয়ে বানানো stack-এ `top` কীভাবে বাড়ে দেখি। খালি অবস্থায় `top = -1`, আর ঘর গোনা শুরু 0 থেকে।
+
+   | কতটি element আছে | `top` | Push করা যাবে? |
    |---|---|---|
-   | push on a full stack | **Overflow** | `top == MAX - 1` |
-   | pop on an empty stack | **Underflow** | `top == -1` |
+   | 0 | -1 | হ্যাঁ |
+   | 1 | 0 | হ্যাঁ |
+   | 4 | 3 | হ্যাঁ |
+   | **5** | **4** | **না, overflow** |
 
-   - A queue has the same two errors: enqueue on a full queue = overflow, dequeue on an empty queue = underflow.
-   - In a program, very deep or endless recursion fills the call stack and gives a **stack overflow** error.
+   প্রশ্নে element 5টি, তাই `top = 4`, যা শেষ ঘর। এর পরে আর ঘর নেই। তাই push করলে **overflow**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) Crash হলো program বন্ধ হয়ে যাওয়া, stack-এর কোনো অবস্থার নাম নয়।
+   - (C) Underflow হয় stack **খালি** থাকলে, যখন pop করার কিছুই নেই। এখানে stack ভরা।
+   - (D) User flow মানানসই কোনো শব্দ নয়, শুধু "flow" দিয়ে বিভ্রান্ত করতে দেওয়া।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Overflow = উপচে পড়া, হয় push-এর সময়। Underflow = নিচে কিছুই নেই, হয় pop-এর সময়।
+   - ভরা কি না: `top == MAX - 1`। খালি কি না: `top == -1`।
+   - Linked list দিয়ে বানানো stack-এর নির্দিষ্ট আকার নেই, তাই computer-এর memory শেষ না হলে overflow হয় না।
+   - খেয়াল করুন: 5 ঘরের stack-এ 5 নম্বর element রাখা যায়, overflow হয় 6 নম্বরে।
 
    </blockquote>
    </details>
@@ -1410,28 +1890,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) FIFO List.** FIFO (First In, First Out) is the rule of a **queue**; a stack follows the opposite rule, LIFO.
+   **সঠিক উত্তর: (a) FIFO List।** FIFO হলো queue-এর নিয়ম, তাই এটা stack-এর নাম হতে পারে না।
 
-   A **stack** is an ordered list where both insertion (`push`) and deletion (`pop`) happen at one end only, the **top**. Because of this it has several names, all of which appear in textbooks and exams:
-   - **LIFO list** — Last In, First Out.
-   - **FILO list** — First In, Last Out (same meaning).
-   - **Pile** — like a pile of books or plates.
-   - **Push-down list** — items are "pushed down" as new ones go on top.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong (they are real names of a stack):**
-   - **(b) LIFO List** — the main rule of a stack.
-   - **(c) Piles** — an older name for a stack.
-   - **(d) Push Down List** — another standard name for a stack.
+   প্রশ্নে **not** অর্থে জিজ্ঞেস করা হয়েছে: কোন নামটি stack-এর **নয়**। তাই যে তিনটি stack-এর নাম, সেগুলো বাদ যাবে।
 
-   **Remember for the exam:**
+   **Stack** হলো এমন তালিকা, যার শুধু এক মাথায় (**top**) রাখা ও তোলা হয়। এই স্বভাব থেকেই তার নানা নাম এসেছে।
 
-   | Other name | Structure |
+   **মনে রাখার সহজ উপায়**
+
+   | নাম | কেন এই নাম |
    |---|---|
-   | LIFO, FILO, pile, push-down list | Stack |
-   | FIFO, LILO, waiting line | Queue |
-   | Double-ended queue | Deque |
+   | **LIFO list** | Last In First Out: শেষে ঢোকা আগে বের হয় |
+   | **FILO list** | First In Last Out: একই কথা উল্টো দিক থেকে |
+   | **Pile** | ইংরেজিতে pile মানে গাদা, যেমন বইয়ের গাদা |
+   | **Push-down list** | নতুনটা উপরে বসে পুরোনোগুলোকে নিচে ঠেলে দেয় |
 
-   - A machine that has a stack added to a finite automaton is a **pushdown automaton (PDA)** — the name comes from the push-down list.
+   **FIFO** মানে First In First Out, আগে এলে আগে যাওয়া। এটা ticket-এর লাইনের নিয়ম, মানে **queue**। তাই বেমানান নামটি FIFO List।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   এই তিনটি আসলেই stack-এর নাম, তাই উত্তর হবে না:
+
+   - (b) LIFO List: stack-এর মূল নিয়ম থেকেই নেওয়া নাম।
+   - (c) Piles: গাদা, stack-এর পুরোনো নাম।
+   - (d) Push Down List: বইয়ে ব্যবহৃত আরেক নাম।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Stack = LIFO = FILO = pile = push-down list।
+   - Queue = FIFO = LILO।
+   - Deque = double-ended queue।
+   - **Pushdown automaton (PDA)** হলো stack-ওয়ালা একটি তাত্ত্বিক machine। নামের "pushdown" মানেই stack।
 
    </blockquote>
    </details>
@@ -1448,29 +1939,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Dequeue.** The question asks for insertion and deletion "from both end", and the structure that allows insert and delete at **both** ends is the deque (double-ended queue).
+   **সঠিক উত্তর: (c) Dequeue।** প্রশ্নে "from both end" বলা আছে; দুই মাথাতেই কাজ করা যায় শুধু deque-এ।
 
-   A **deque** (pronounced "deck", sometimes written *dequeue*) is a generalised queue. It supports four operations: insert at front, insert at rear, delete from front and delete from rear. So it can act as a stack (use one end only) or as a queue (insert at rear, delete at front).
+   **আগে বেসিকটা বুঝি**
 
-   ![Deque where elements can be added and removed at both the front and the rear](images/data-structure-deque.webp)
-   *Figure: A deque allows insert and delete at both ends. Source: GeeksforGeeks.*
+   এখানে **Dequeue** লেখা হয়েছে **deque** বোঝাতে, মানে Double-Ended Queue বা দুই মাথার queue।
 
-   Note: without the words "from both end", the question "deleting from the front and inserting at the rear" describes a plain **queue**. The words "both end" here point to the deque.
+   - **front** = সামনের মাথা, **rear** = পেছনের মাথা।
+   - সাধারণ queue: ঢোকে শুধু rear-এ, বের হয় শুধু front থেকে।
+   - Deque: front ও rear, দুই মাথাতেই ঢোকানো ও বের করা যায়।
 
-   **Why the other options are wrong:**
-   - **(a) Stack** — insert and delete happen only at one end (top).
-   - **(b) Queue** — insert only at the rear, delete only at the front; it does not allow both operations at both ends.
-   - **(d) Binary search tree** — a non-linear structure; it has no front or rear.
+   ![Deque: front ও rear দুই দিকেই insert ও delete-এর তীর](images/data-structure-deque-both-ends-0017.svg)
+   *দুই মাথাতেই ঢোকা ও বের হওয়ার তীর আছে।*
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Deque type | Insert | Delete |
+   প্রশ্নের ইংরেজি একটু এলোমেলো, তাই ভাগ করে পড়ি:
+
+   - ধাপ ১: "deleting data elements front and inserting at rear": শুধু এটুকু থাকলে উত্তর হতো **queue**।
+   - ধাপ ২: "from **both end**": এই শেষ অংশ বলছে দুই মাথার কথা।
+   - ধাপ ৩: Queue দুই মাথায় দুই কাজ করতে পারে না, deque পারে। তাই উত্তর deque, এখানে লেখা Dequeue।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Stack-এর এক মাথাই খোলা (top)।
+   - (b) Queue-তে front থেকে শুধু বের হয়, rear-এ শুধু ঢোকে। "both end" শর্ত মেলে না।
+   - (d) Binary search tree-তে data স্তরে স্তরে সাজানো থাকে, front বা rear নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | ধরন | ঢোকানো | বের করা |
    |---|---|---|
-   | Input-restricted deque | one end only | both ends |
-   | Output-restricted deque | both ends | one end only |
+   | Input-restricted deque | এক মাথায় | দুই মাথায় |
+   | Output-restricted deque | দুই মাথায় | এক মাথায় |
 
-   - A deque can implement both a stack and a queue.
-   - All four deque operations take O(1) time with a doubly linked list or a circular array.
+   - একই বছরের আরেকটি প্রশ্নে "both end" কথাটা নেই। সেখানে উত্তর **Queue**। শব্দ দুটি খুঁজে দেখুন।
+   - Deque দিয়ে stack আর queue দুটোই বানানো যায়।
+   - `dequeue` শব্দের আরেক অর্থ queue থেকে element বের করা।
 
    </blockquote>
    </details>
@@ -1487,36 +1992,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Stack.** Postfix evaluation pushes operands on a stack and, at each operator, pops the two most recent operands — a LIFO job.
+   **সঠিক উত্তর: (a) Stack।** Postfix-এ operator পেলে সদ্য পড়া দুটি সংখ্যাই লাগে, আর সদ্য রাখা জিনিস আগে দেয় stack।
 
-   To evaluate a postfix expression, scan it from left to right:
-   - If the symbol is an **operand** (a number), push it on the stack.
-   - If it is an **operator**, pop the top two values, apply the operator (second-popped *op* first-popped), and push the result.
-   - At the end, the single value left on the stack is the answer.
+   **আগে বেসিকটা বুঝি**
 
-   Example: `2 3 1 * + 9 -`
+   **Postfix expression**-এ চিহ্ন বসে সংখ্যার পরে: `3 1 *` মানে 3 × 1।
 
-   | Read | Stack (bottom → top) |
-   |---|---|
-   | 2, 3, 1 | 2, 3, 1 |
-   | `*` | 2, 3 (3*1=3) |
-   | `+` | 5 (2+3) |
-   | 9 | 5, 9 |
-   | `-` | -4 (5-9) |
+   - **Operand** = সংখ্যা, **operator** = `+`, `-`, `*` এর মতো চিহ্ন।
+   - **Evaluate** করা মানে হিসাব করে শেষ মান বের করা।
+   - **Stack** = গাদা, শেষে রাখা জিনিস আগে তোলা হয় (LIFO)।
 
-   Result = **-4**. The operator always works on the most recent operands, which is why a LIFO structure is needed.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong:**
-   - **(b) Queue** — FIFO would give the *oldest* operands to the operator, which is wrong.
-   - **(c) Array** — an array alone has no LIFO rule (a stack may be built on one, but the required structure is the stack).
-   - **(d) Tree** — an *expression tree* can represent the expression, but evaluating a postfix string uses a stack.
+   `2 3 1 * + 9 -` হিসাব করে দেখি stack কেন লাগে। সংখ্যা পেলে রাখি, চিহ্ন পেলে উপরের দুটি তুলে হিসাব করে ফল আবার রাখি।
 
-   **Remember for the exam:**
-   - Postfix evaluation → **stack of operands**.
-   - Infix → postfix conversion → **stack of operators**.
-   - Both run in **O(n)** time for an expression of length n.
-   - Prefix evaluation also uses a stack, but scans from **right to left**.
-   - Postfix needs no brackets and no precedence rules while evaluating.
+   | পড়লাম | কাজ | Stack (ডান দিকে top) |
+   |---|---|---|
+   | 2, 3, 1 | তিনটিই রাখি | 2, 3, 1 |
+   | `*` | 3 × 1 = 3 | 2, 3 |
+   | `+` | 2 + 3 = 5 | 5 |
+   | 9 | রাখি | 5, 9 |
+   | `-` | 5 − 9 = −4 | **−4** |
+
+   `*` পাওয়ার সময় 2 সবার আগে রাখা ছিল, কিন্তু লাগল শেষের দুটি, 3 আর 1। 2 অপেক্ষা করল। "নতুনটা আগে, পুরোনোটা পরে", ঠিক stack-এর কাজ।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Queue দিত সবচেয়ে পুরোনো দুটি, 2 আর 3। তাহলে `*`-এ হতো 2 × 3, ভুল হিসাব।
+   - (c) Array শুধু রাখার জায়গা। Array দিয়ে stack বানানো যায়, কিন্তু "শেষেরটা আগে" নিয়মটা stack-এর।
+   - (d) Tree দিয়ে expression-এর ছবি আঁকা যায় (expression tree), তবে postfix সরাসরি হিসাব করতে tree লাগে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Postfix হিসাব → stack-এ থাকে **operand**।
+   - Infix থেকে postfix বানানো → stack-এ থাকে **operator**।
+   - বিয়োগ ও ভাগে সাবধান: পরে তোলা সংখ্যা বসে বামে। উপরের উদাহরণে 5 − 9, উল্টোটা নয়।
+   - n টি অংশের জন্য সময় O(n), কারণ প্রতিটি একবার পড়া হয়।
 
    </blockquote>
    </details>
@@ -1533,36 +2044,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Stack.** Operands are pushed onto a stack, and each operator pops the two most recent operands and pushes the result back.
+   **সঠিক উত্তর: (b) Stack।** সংখ্যাগুলো stack-এ জমা রাখা হয়, আর প্রতিটি চিহ্ন উপরের দুটি সংখ্যা তুলে নিয়ে হিসাব করে।
 
-   To evaluate a postfix expression, scan it from left to right:
-   - If the symbol is an **operand** (a number), push it on the stack.
-   - If it is an **operator**, pop the top two values, apply the operator (second-popped *op* first-popped), and push the result.
-   - At the end, the single value left on the stack is the answer.
+   **আগে বেসিকটা বুঝি**
 
-   Example: `2 3 1 * + 9 -`
+   আমরা লিখি `5 + 3`। **Postfix**-এ লিখি `5 3 +`, মানে আগে সংখ্যা, পরে চিহ্ন। সুবিধা হলো bracket লাগে না, বাম থেকে ডানে একবার পড়লেই হিসাব শেষ।
 
-   | Read | Stack (bottom → top) |
-   |---|---|
-   | 2, 3, 1 | 2, 3, 1 |
-   | `*` | 2, 3 (3*1=3) |
-   | `+` | 5 (2+3) |
-   | 9 | 5, 9 |
-   | `-` | -4 (5-9) |
+   কিন্তু সংখ্যা পড়ার সময় জানি না কোন চিহ্ন আসবে। তাই সংখ্যাগুলো কোথাও জমা রাখতে হয়। সেই জায়গা হলো **stack**, যেখানে শেষে রাখা জিনিস আগে তোলা যায়। রাখাকে বলে push, তোলাকে pop।
 
-   Result = **-4**. The operator always works on the most recent operands, which is why a LIFO structure is needed.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong:**
-   - **(a) Queue** — FIFO hands the operator the *oldest* values, which gives wrong results.
-   - **(c) Array** — just storage; it has no LIFO rule by itself.
-   - **(d) linked-list** — can be used to build a stack, but the structure the algorithm needs is the stack.
+   `8 2 / 3 +` দিয়ে দেখি (সাধারণ লেখায় 8 / 2 + 3):
 
-   **Remember for the exam:**
-   - Postfix evaluation → **stack of operands**.
-   - Infix → postfix conversion → **stack of operators**.
-   - Both run in **O(n)** time for an expression of length n.
-   - Prefix evaluation also uses a stack, but scans from **right to left**.
-   - Postfix needs no brackets and no precedence rules while evaluating.
+   | পড়লাম | কাজ | Stack (ডান দিকে top) |
+   |---|---|---|
+   | 8 | push | 8 |
+   | 2 | push | 8, 2 |
+   | `/` | আগে pop হলো 2, পরে 8। হিসাব 8 / 2 = 4, push | 4 |
+   | 3 | push | 4, 3 |
+   | `+` | 4 + 3 = 7, push | **7** |
+
+   ফল 7। নিয়মটা এক লাইনে: **সংখ্যা হলে রাখো, চিহ্ন হলে দুটি তোলো আর ফল রাখো।**
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Queue আগে রাখা সংখ্যা আগে দেয়। লম্বা expression-এ চিহ্নের ঠিক আগের দুটি সংখ্যা তখন পাওয়া যায় না।
+   - (c) Array হলো পাশাপাশি ঘর। Stack বানাতে কাজে লাগে, কিন্তু নিজে কোনো order ঠিক করে না।
+   - (d) linked-list দিয়েও stack বানানো যায়, তবে algorithm-টির দরকার stack-এর নিয়ম।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - হিসাব শেষে stack-এ ঠিক **একটি** সংখ্যা থাকে, সেটাই উত্তর।
+   - ফল = (পরে তোলা) চিহ্ন (আগে তোলা)। `8 2 /` মানে 8 / 2, কখনোই 2 / 8 নয়।
+   - Prefix হিসাবেও stack লাগে, তবে পড়তে হয় **ডান থেকে বামে**।
+   - Infix থেকে postfix করতেও stack লাগে, সেখানে রাখা হয় চিহ্ন।
+   - সময় O(n)।
 
    </blockquote>
    </details>
@@ -1579,31 +2095,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Queues.** A queue adds new elements at the **rear** and removes elements from the **front**, so it is FIFO (First In, First Out).
+   **সঠিক উত্তর: (b) Queues।** সামনে থেকে বের হওয়া আর পেছনে ঢোকা, এটাই queue-এর সংজ্ঞা।
 
-   A **queue** works like a line at a bank counter: the person who came first is served first. Its two main operations are:
-   - **enqueue** — insert at the rear.
-   - **dequeue** — delete from the front.
+   **আগে বেসিকটা বুঝি**
 
-   ![Stack with push and pop at the same top end (LIFO) compared with a queue that enqueues at the rear and dequeues at the front (FIFO)](images/data-structure-stack-vs-queue.webp)
-   *Figure: Stack vs queue. Source: GeeksforGeeks.*
+   বাসের ticket counter-এর লাইন ভাবুন। নতুন মানুষ দাঁড়ায় সবার পেছনে। Ticket পেয়ে বের হয় সামনের জন। মাঝখানে কেউ ঢোকে না।
 
-   **Why the other options are wrong:**
-   - **(a) Stacks** — insert and delete happen at the same end (top).
-   - **(c) Dequeue** — a deque (double-ended queue) allows insert *and* delete at **both** ends. It can do front-delete and rear-insert, but it is not the structure defined by that rule; the standard answer is the queue.
-   - **(d) Binary search tree** — non-linear; it has no front or rear.
+   **Queue** এই লাইনের মতোই data structure:
 
-   **Remember for the exam:**
+   - **rear** = পেছনের মাথা। এখানে element ঢোকে, কাজটির নাম **enqueue**।
+   - **front** = সামনের মাথা। এখান থেকে element বের হয়, কাজটির নাম **dequeue**।
 
-   | Structure | Insert at | Delete from | Rule |
-   |---|---|---|---|
-   | Stack | top | top | LIFO |
-   | Queue | rear | front | FIFO |
-   | Deque | front or rear | front or rear | both |
-   | Priority queue | anywhere (by priority) | highest priority | priority |
+   ![A, B, C, D-র queue: front থেকে A বের হয়, rear দিয়ে নতুন element ঢোকে](images/data-structure-queue-front-rear-0005.svg)
+   *নীল মাথা দিয়ে বের হওয়া, সবুজ মাথা দিয়ে ঢোকা।*
 
-   - A **circular queue** reuses empty slots at the start of the array, fixing the wasted space of a simple array queue.
-   - BFS, CPU scheduling (Round Robin) and printer spooling use queues.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: "deleting from the **front**" মানে সামনে থেকে মোছা, যা dequeue।
+   - ধাপ ২: "inserting at the **rear**" মানে পেছনে ঢোকানো, যা enqueue।
+   - ধাপ ৩: দুই কাজ দুই আলাদা মাথায়, আর প্রতিটি মাথায় একটিই কাজ। এটা queue।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Stacks: ঢোকা আর বের হওয়া দুটোই একই মাথায়, top-এ।
+   - (c) Dequeue এখানে deque (দুই মাথার queue)। এতে প্রশ্নের কাজ দুটি করা যায়, কিন্তু উল্টো দুটিও করা যায়। প্রশ্নে শুধু একদিকের নিয়ম বলা, তাই queue-ই ঠিক উত্তর।
+   - (d) Binary search tree-তে front বা rear বলে কিছু নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - এক মাথায় সব = stack; দুই মাথায় ভাগ করা = queue; দুই মাথায় সব = deque।
+   - প্রশ্নে "**both ends**" থাকলে উত্তর deque, না থাকলে queue।
+   - Array দিয়ে সাধারণ queue বানালে সামনের খালি ঘর নষ্ট হয়। **Circular queue** সেই ঘর আবার ব্যবহার করে।
+   - ব্যবহার: BFS, Round Robin scheduling, printer-এর কাজের লাইন।
 
    </blockquote>
    </details>
@@ -1620,18 +2143,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) push, pop.** The two basic stack operations are **push** (insert on top) and **pop** (remove from top).
+   **সঠিক উত্তর: (c) push, pop।** Stack-এ রাখার নাম push, আর তোলার নাম pop।
 
-   Options (a) and (b) describe insertion and deletion in general, but every data structure has those. The special names that belong to the stack are push and pop, so (c) is the best answer.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(a) delete, insertion** and **(b) insertion, delete** — generic words, not the stack's named operations.
-   - **(d) pop, raer** — "rear" is a pointer of a **queue**, not a stack operation.
+   **Stack** হলো থালার গাদার মতো data structure। কাজ হয় শুধু উপরের মাথায়, যার নাম **top**। সেখানে দুটি মূল কাজ:
 
-   **Remember for the exam:**
-   - Stack: `push`, `pop`, `peek/top`, `isEmpty`, `isFull` — all O(1).
-   - Queue: `enqueue` at rear, `dequeue` at front.
-   - Push on full → overflow; pop on empty → underflow.
+   - **push(x)**: x-কে গাদার উপরে রাখা।
+   - **pop()**: গাদার উপরেরটা তুলে নেওয়া।
+
+   যেমন push(4), push(9), তারপর pop() করলে 9 উঠে আসে, থেকে যায় 4।
+
+   **মনে রাখার সহজ উপায়**
+
+   প্রায় সব data structure-এই element ঢোকানো আর মোছা যায়। কিন্তু stack-এ এই দুটি কাজের **নিজস্ব নাম** আছে: ঢোকানো = push, মোছা = pop। প্রশ্নে "stack operations" চাইলে এই নিজস্ব নামই লিখতে হয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) delete, insertion আর (b) insertion, delete: সাধারণ শব্দ, array বা linked list-এর বেলাতেও চলে। Stack-এর আলাদা পরিচয় এতে নেই।
+   - (d) pop, raer: "raer" সম্ভবত "rear"-এর ছাপার ভুল। Rear হলো queue-এর পেছনের মাথা, কোনো operation নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Stack-এর অন্য operation: `peek` বা `top` (উপরেরটা দেখা), `isEmpty`, `isFull`।
+   - সবগুলোর সময় O(1), কারণ শুধু উপরের element নিয়ে কাজ।
+   - Queue-এর operation: `enqueue` (rear-এ), `dequeue` (front থেকে)।
+   - ভরা stack-এ push → overflow; খালি stack-এ pop → underflow।
 
    </blockquote>
    </details>
@@ -1648,19 +2185,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) LIFO.** A stack is Last In, First Out: the element added most recently is removed first.
+   **সঠিক উত্তর: (B) LIFO।** Stack-এ সবার শেষে রাখা element সবার আগে বের হয়।
 
-   In a stack, both push and pop work on the same end (the top). So elements leave in the **reverse** of the order in which they came in. Push 1, 2, 3 and then pop three times → you get 3, 2, 1.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **A) FIFO** — First In, First Out is the rule of a **queue**.
-   - **C) Both A, B** — a structure cannot follow both orders at once (a deque can *behave* like either, but a stack cannot).
-   - **D) None** — wrong, because LIFO is correct.
+   দুটি সংক্ষিপ্ত রূপ আগে খুলে দেখি:
 
-   **Remember for the exam:**
-   - Stack = LIFO = FILO; Queue = FIFO = LILO.
-   - Reversing a string or list is a classic stack use.
-   - Other stack uses: recursion (call stack), undo, browser back button, postfix evaluation, parentheses matching, DFS.
+   - **LIFO** = Last In First Out: শেষে ঢুকলে আগে বের হয়।
+   - **FIFO** = First In First Out: আগে ঢুকলে আগে বের হয়।
+
+   **Stack** হলো থালার গাদার মতো। রাখা (**push**) আর তোলা (**pop**), দুটোই হয় উপরের মাথায়, যার নাম **top**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: push করি 1, 2, 3। গাদায় নিচে 1, উপরে 3।
+   - ধাপ ২: পরপর তিনবার pop করি। বের হয় 3, 2, 1।
+   - ধাপ ৩: ঢোকার order ছিল 1, 2, 3, আর বের হওয়ার order ঠিক উল্টো। শেষে ঢোকা 3 আগে বের হলো, তাই LIFO।
+
+   এই উল্টে দেওয়ার গুণটাই কাজে লাগে লেখা উল্টাতে: `CAT`-এর অক্ষরগুলো push করে একে একে pop করলে পাবেন `TAC`।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) FIFO হলো queue-এর নিয়ম, ticket-এর লাইনের মতো।
+   - (C) Both A, B: একই গাদায় আগেরটা আগে আর শেষেরটা আগে, দুটো একসঙ্গে হতে পারে না।
+   - (D) None ঠিক নয়, কারণ LIFO option-এ আছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Stack = LIFO = FILO (First In Last Out)।
+   - Queue = FIFO = LILO।
+   - Stack-এর ব্যবহার: recursion, undo, back button, postfix হিসাব, bracket মেলানো, DFS।
+   - Queue-এর ব্যবহার: BFS, CPU scheduling, printer-এর লাইন।
 
    </blockquote>
    </details>
@@ -1677,16 +2232,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) push, pop.** Push inserts an element on the top of the stack and pop removes the element from the top.
+   **সঠিক উত্তর: (C) push, pop।** Stack-এর দুটি মূল কাজ হলো push (উপরে রাখা) ও pop (উপর থেকে তোলা)।
 
-   **Why the other options are wrong:**
-   - **A) delete, insertion** and **B) insertion, delete** — generic words used for every data structure; they are not the stack's own operation names.
-   - **D) pop, push** — names the same two operations, but in the reverse of the standard textbook order "push and pop". The meaning is the same, so this is a weak distractor, but C is the standard answer.
+   **আগে বেসিকটা বুঝি**
 
-   **Remember for the exam:**
-   - Stack: `push`, `pop`, `peek` — LIFO, each O(1).
-   - Queue: `enqueue`, `dequeue` — FIFO.
-   - Push on full → overflow; pop on empty → underflow.
+   **Stack** মানে গাদা, যেমন একটার উপর একটা রাখা বই। এখানে শুধু উপরের মাথায় (**top**) কাজ করা যায়।
+
+   - নতুন বই উপরে রাখলেন = **push**
+   - উপরের বইটা তুলে নিলেন = **pop**
+
+   নিচের বই সরাসরি টানা যায় না। তাই শেষে রাখা বই আগে ওঠে, এই নিয়মের নাম LIFO (Last In First Out)।
+
+   **মনে রাখার সহজ উপায়**
+
+   আগে রাখতে হয়, তারপর তোলা যায়। খালি গাদা থেকে তো কিছু তোলা সম্ভব নয়। তাই স্বাভাবিক order: আগে **push**, পরে **pop**। বইয়েও সব সময় "push and pop" লেখা থাকে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) delete, insertion আর (B) insertion, delete: এগুলো সাধারণ শব্দ, সব data structure-এর বেলায় চলে। Stack-এর নিজস্ব operation-এর নাম নয়।
+   - (D) pop, push: নাম দুটি আসলে ঠিকই আছে, শুধু order উল্টো। অর্থে তেমন তফাত নেই, তাই option-টি দুর্বল। প্রচলিত order-এ লেখা (C)-ই গ্রহণ করা হয়েছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `push` ও `pop` ছাড়াও stack-এ আছে `peek` (উপরেরটা শুধু দেখা), `isEmpty`, `isFull`।
+   - প্রতিটির সময় O(1)।
+   - Queue-এর জোড়া হলো `enqueue` ও `dequeue`।
+   - Pop করলে element সরে যায়, peek করলে থেকে যায়।
 
    </blockquote>
    </details>
@@ -1703,33 +2274,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) 2 2 1 1 2.** The "arranged data" is the order in which values come out of the stack; each pop returns the current top (LIFO).
+   **সঠিক উত্তর: (A) 2 2 1 1 2।** প্রতিটি pop-এ যে সংখ্যা বের হয়, সেগুলো পরপর লিখলে এই তালিকা পাওয়া যায়।
 
-   | Operation | Stack (bottom → top) | Popped value |
-   |---|---|---|
-   | push(1) | 1 | |
-   | push(2) | 1, 2 | |
-   | pop | 1 | **2** |
-   | push(1) | 1, 1 | |
-   | push(2) | 1, 1, 2 | |
-   | pop | 1, 1 | **2** |
-   | pop | 1 | **1** |
-   | pop | empty | **1** |
-   | push(2) | 2 | |
-   | pop | empty | **2** |
+   **আগে বেসিকটা বুঝি**
 
-   Reading the popped values in order gives **2, 2, 1, 1, 2**.
+   **Stack** হলো গাদা, সব কাজ উপরে (**top**):
 
-   **Why the other options are wrong:**
-   - **B) 2 2 1 2 1** — the fourth pop removes the bottom 1, not 2, because the stack then holds only that 1.
-   - **C) 2 2 2 2 1** — only two 2s are popped before the stack empties.
-   - **D) 2 2 2 1 2** — the third pop removes 1, not 2.
+   - `push(1)` = 1-কে উপরে রাখো।
+   - `pop` = উপরেরটা তুলে নাও। কোনটা উঠবে তা লেখা থাকে না, সব সময় **উপরেরটা**।
 
-   **Remember for the exam:**
-   - Write the stack as a row and add/remove only at the right end.
-   - Count check: number of pops must not exceed the number of pushes at any point, or underflow happens.
-   - If the last `pop` is missing (as in another version of this question), the sequence is **2 2 1 1**.
-   - For a queue, the same operations would pop 1, 2, 1, 2, 2 (oldest first).
+   প্রশ্নের "arranged data" মানে stack-এ কী রয়ে গেল তা নয়। শেষে stack তো খালিই থাকে। চাওয়া হয়েছে **বের হওয়া সংখ্যাগুলোর order**। Option-এ 5টি করে সংখ্যা, আর প্রশ্নেও pop আছে 5টি, তাতে এটা মেলে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   | ধাপ | কাজ | Stack (ডান দিকে top) | বের হলো |
+   |---|---|---|---|
+   | ১ | push(1) | 1 | |
+   | ২ | push(2) | 1, 2 | |
+   | ৩ | pop | 1 | **2** |
+   | ৪ | push(1) | 1, 1 | |
+   | ৫ | push(2) | 1, 1, 2 | |
+   | ৬ | pop | 1, 1 | **2** |
+   | ৭ | pop | 1 | **1** |
+   | ৮ | pop | খালি | **1** |
+   | ৯ | push(2) | 2 | |
+   | ১০ | pop | খালি | **2** |
+
+   শেষ কলামটা উপর থেকে নিচে পড়ুন: **2 2 1 1 2**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) 2 2 1 2 1: চতুর্থ pop-এর সময় stack-এ ছিল শুধু একটি 1, তাই 2 বের হওয়া সম্ভব নয়।
+   - (C) 2 2 2 2 1: মোট push-ই হয়েছে তিনটি 2, চারটি 2 বের হবে কীভাবে?
+   - (D) 2 2 2 1 2: তৃতীয় pop-এর সময় উপরে ছিল 1, 2 নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Stack-কে শুইয়ে লিখুন, যোগ-বিয়োগ শুধু ডান মাথায় করুন।
+   - দ্রুত বাদ দেওয়ার উপায়: push হয়েছে 1, 2, 1, 2, 2, মানে দুটি 1 ও তিনটি 2। Option (C)-তে এই গণনা মেলে না।
+   - এই প্রশ্নের আরেক রূপে শেষের `pop` নেই, সেখানে উত্তর হয় 2 2 1 1।
+   - একই কাজ queue-তে করলে বের হতো 1 2 1 2 2, মানে যে order-এ ঢুকেছে সেই order-এ।
 
    </blockquote>
    </details>
@@ -1746,30 +2330,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) queue.** BFS (Breadth-First Search) visits a graph level by level, and a FIFO queue makes sure nodes found earlier (closer to the start) are processed first.
+   **সঠিক উত্তর: (a) queue।** BFS আগে পাওয়া node আগে দেখে, আর queue থেকে আগে ঢোকা জিনিসই আগে বের হয়।
 
-   **BFS** starts at a source vertex, visits all its neighbours, then the neighbours' neighbours, and so on. Steps:
-   - Put the source in the queue and mark it visited.
-   - Remove the front vertex, then add each unvisited neighbour to the rear and mark it.
-   - Repeat until the queue is empty.
+   **আগে বেসিকটা বুঝি**
 
-   Because the queue is FIFO, every vertex at distance 1 is processed before any vertex at distance 2. This is also why BFS finds the **shortest path** (fewest edges) in an unweighted graph.
+   - **Graph** = কিছু node (vertex) আর তাদের জোড়া দেওয়া দাগ (edge)। যেমন বন্ধুদের network: প্রতিটি মানুষ node, প্রতিটি বন্ধুত্ব edge।
+   - **BFS** (Breadth-First Search) = আগে কাছের সবাইকে দেখা, তারপর দূরের। বন্ধুদের network-এ: আগে আপনার সব বন্ধু, তারপর বন্ধুর বন্ধু।
+   - **Queue** = লাইন, আগে এলে আগে যায় (FIFO)।
 
-   **Why the other options are wrong:**
-   - **(b)/(d) stack** — a stack (LIFO) goes deep first; that gives **DFS**, not BFS. (Options b and d are printed the same.)
-   - **(c) priority queue** — removes by priority, not arrival order; it is used in **Dijkstra's** and **Prim's** algorithms.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
+   ![পাঁচটি node-এর graph তিনটি level-এ ভাগ করা: 0, তারপর 1 ও 2, তারপর 3 ও 4](images/data-structure-bfs-levels-0003.svg)
+   *0 হলো শুরু, নীল দুটি এক ধাপ দূরে, কমলা দুটি দুই ধাপ দূরে।*
 
-   | Algorithm | Data structure |
+   - ধাপ ১: 0-কে লাইনে দাঁড় করাই। Queue: 0।
+   - ধাপ ২: 0 বের হলো, তার প্রতিবেশী 1 ও 2 পেছনে দাঁড়াল। Queue: 1, 2।
+   - ধাপ ৩: 1 বের হলো, নতুন কেউ নেই। তারপর 2 বের হলো, 3 ও 4 দাঁড়াল। Queue: 3, 4।
+   - ধাপ ৪: 3, তারপর 4 বের হলো।
+
+   Order: 0, 1, 2, 3, 4। দুই ধাপ দূরের কেউ এক ধাপ দূরের কারও আগে বের হতে পারেনি, কারণ সে লাইনে দাঁড়িয়েছে পরে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) ও (d) দুটোতেই stack ছাপা আছে। Stack নতুন পাওয়া node আগে দেয়, তাই এক পথে গভীরে চলে যায়। সেটা **DFS**।
+   - (c) priority queue দেয় সবচেয়ে কম (বা বেশি) মানের node, আগে আসা node নয়। এটা লাগে Dijkstra ও Prim-এ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Algorithm | যা ব্যবহার করে |
    |---|---|
    | BFS | Queue |
-   | DFS | Stack (or recursion) |
+   | DFS | Stack বা recursion |
    | Dijkstra, Prim | Priority queue (min-heap) |
    | Kruskal | Disjoint set (union-find) |
-   | Topological sort | Queue (Kahn) or stack (DFS) |
 
-   - BFS and DFS both take **O(V + E)** time with an adjacency list.
+   - Weight ছাড়া graph-এ BFS shortest path দেয়।
+   - Adjacency list-এ BFS ও DFS দুটোরই সময় O(V + E)।
 
    </blockquote>
    </details>
@@ -1786,28 +2382,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Function call stack.** Every recursive call that has not finished yet keeps its own frame on the call stack, so the extra memory grows with the recursion depth.
+   **সঠিক উত্তর: (d) Function call stack।** Recursion-এ অনেকগুলো অসমাপ্ত call একসঙ্গে memory দখল করে থাকে, আর সেগুলো থাকে call stack-এ।
 
-   **Space complexity** is the total memory an algorithm needs while it runs. When a function calls itself, the computer must remember the caller's parameters, local variables and return address until the inner call returns. These are kept in a **stack frame** on the **function call stack**. If the deepest chain of calls is d calls long, about d frames sit on the stack at once, so the space is **O(d)**.
+   **আগে বেসিকটা বুঝি**
 
-   Example: `fact(n)` calls `fact(n-1)` ... down to `fact(1)`, so n frames are alive together → **O(n)** space, even though no array is used.
+   - **Space complexity** = algorithm চলার সময় কতটা memory লাগে, আর input বড় হলে সেটা কীভাবে বাড়ে।
+   - **Recursive algorithm** = যে function নিজেকে নিজে ডাকে।
+   - **Function call stack** = যেখানে অসমাপ্ত call-গুলোর তথ্য একটার উপর একটা জমা থাকে। প্রতিটি call-এর প্যাকেটকে বলে **stack frame**। এতে থাকে parameter, local variable আর কোথায় ফিরতে হবে।
 
-   **Why the other options are wrong:**
-   - **(a) Input size** — input memory is usually not counted as the extra (auxiliary) space of recursion.
-   - **(b) Output size** — the output is often one number; it does not explain recursive space.
-   - **(c) Variables inside loops** — that applies to iterative code; recursion's main cost is the stacked frames.
+   ![fact(3), fact(2), fact(1) একে একে stack-এ ঢোকে এবং উল্টো order-এ বের হয়](images/data-structure-call-stack-fact3-0006.svg)
+   *তৃতীয় ছবিতে তিনটি frame একসঙ্গে আছে। Memory সবচেয়ে বেশি লাগে তখনই।*
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Recursion | Max depth | Stack space |
+   - ধাপ ১: `fact(3)` অপেক্ষা করে `fact(2)`-এর জন্য, সে অপেক্ষা করে `fact(1)`-এর জন্য। একসঙ্গে frame 3টি।
+   - ধাপ ২: `fact(100)` হলে একসঙ্গে frame হতো 100টি। `fact(n)` হলে n টি।
+   - ধাপ ৩: তাই function-এ কোনো array না থাকলেও memory লাগে O(n)। এই memory আসছে **call stack** থেকে।
+
+   মূল কথা: মোট কতগুলো call হলো তা নয়, **একসঙ্গে** সবচেয়ে বেশি কতগুলো call অপেক্ষায় থাকে (recursion-এর depth), সেটাই গুরুত্বপূর্ণ।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Input size: input রাখার জায়গা recursion ছাড়াও লাগে। Input বড় হলে depth বাড়তে পারে, কিন্তু বাড়তি জায়গাটা খায় call stack।
+   - (b) Output size: `fact(n)`-এর output মাত্র একটি সংখ্যা, তবু memory O(n)।
+   - (c) Variables inside loops: loop-এর variable প্রতিবার একই জায়গা ব্যবহার করে, তাই জমে না। আর এটা recursion-এর বৈশিষ্ট্যও নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Recursion | সবচেয়ে বেশি depth | Stack-এর জায়গা |
    |---|---|---|
-   | Factorial / linear recursion | n | O(n) |
-   | Binary search (recursive) | log n | O(log n) |
-   | Fibonacci (naive) | n | O(n) |
-   | Merge sort | log n (+ O(n) merge array) | O(n) total |
+   | Factorial | n | O(n) |
+   | Binary search | log n | O(log n) |
+   | সাধারণ Fibonacci | n | O(n), যদিও সময় exponential |
 
-   - An iterative version with a loop usually needs only **O(1)** extra space.
-   - Tail recursion can be turned into a loop by some compilers, saving stack space.
+   - Merge sort-এ stack লাগে O(log n), কিন্তু merge করার বাড়তি array-র জন্য মোট O(n)।
+   - একই কাজ loop দিয়ে করলে factorial-এ বাড়তি memory লাগে মাত্র O(1)।
 
    </blockquote>
    </details>
@@ -1824,27 +2433,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) stack.** Recursion is handled by a stack: each call is pushed on the call stack and popped when it returns, so the latest call finishes first (LIFO).
+   **সঠিক উত্তর: (b) stack।** Recursion-এ শেষে ডাকা function আগে শেষ হয়, আর এই "শেষেরটা আগে" নিয়মটা stack-এর।
 
-   Every function call needs to remember its own state — parameters, local variables and the return address. This state is stored as a **frame**:
-   - A new call → **push** a frame.
-   - A call returns → **pop** its frame and continue the caller.
+   **আগে বেসিকটা বুঝি**
 
-   The deepest (last) call is always the first to finish, which is exactly the stack's LIFO rule. A recursive algorithm can also be rewritten as a loop that uses an explicit stack.
+   **Recursion** মানে বড় সমস্যাকে একই ধরনের ছোট সমস্যায় ভাঙা, আর function-টির নিজেকেই আবার ডাকা।
 
-   ![Applications of stacks: function calls, recursion, undo/redo, syntax parsing and memory management](images/data-structure-applications-of-stack.webp)
-   *Figure: Common applications of a stack. Source: GeeksforGeeks.*
+   যেমন 1 থেকে 3 পর্যন্ত যোগ: `sum(3)` = 3 + `sum(2)`, আবার `sum(2)` = 2 + `sum(1)`, আর `sum(1)` = 1। এখানে `sum(1)`-এ থামা হয়, তাই এটা **base case**।
 
-   **Why the other options are wrong:**
-   - **(a) Linked list** — a general storage structure with no LIFO rule of its own.
-   - **(c) queue** — FIFO would finish the first call first, but the first call is waiting for the later ones.
-   - **(d) array** — fixed storage with index access; no built-in LIFO behaviour.
+   **Stack** হলো থালার গাদা: শেষে রাখা জিনিস আগে ওঠে (LIFO)।
 
-   **Remember for the exam:**
-   - Recursion / function calls / DFS / backtracking → **stack**.
-   - Too deep recursion → **stack overflow**.
-   - Extra space of recursion = O(maximum depth).
-   - Every recursion needs a **base case**, or it never stops.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   | ধাপ | কী হচ্ছে | অপেক্ষায় (ডান দিকে top) |
+   |---|---|---|
+   | ১ | `sum(3)`-এর লাগবে `sum(2)` | sum(3) |
+   | ২ | `sum(2)`-এর লাগবে `sum(1)` | sum(3), sum(2) |
+   | ৩ | `sum(1)` দিল 1 | sum(3), sum(2) |
+   | ৪ | `sum(2)` = 2 + 1 = 3 | sum(3) |
+   | ৫ | `sum(3)` = 3 + 3 = 6 | খালি |
+
+   অপেক্ষার তালিকায় `sum(2)` পরে ঢুকেছে, কিন্তু আগে বেরিয়েছে। এটাই stack। Computer নিজেই এই তালিকা রাখে, নাম **call stack**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Linked list অনেকগুলো node-এর শিকল। শেষেরটা আগে দিতেই হবে, এমন নিয়ম এর নেই।
+   - (c) queue আগে ঢোকা `sum(3)`-কে আগে শেষ করতে চাইত, অথচ তার উত্তরের জন্য `sum(2)` আগে দরকার।
+   - (d) array হলো index দেওয়া ঘরের সারি। Stack বানাতে কাজে লাগে, নিজে LIFO নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Recursion, function call, DFS, backtracking → **stack**।
+   - প্রতিটি recursion-এ **base case** চাই, নইলে থামবে না, হবে stack overflow।
+   - বাড়তি memory = O(recursion-এর সবচেয়ে বেশি depth)।
+   - প্রশ্নে "recursion" দেখলে স্বাভাবিক উত্তর stack, ভাষা যেভাবেই ঘোরানো হোক।
 
    </blockquote>
    </details>
@@ -1861,30 +2483,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Queue.** A queue inserts at one end (the **rear**) and deletes from the other end (the **front**), which gives FIFO order.
+   **সঠিক উত্তর: (c) Queue।** Queue-তে এক মাথা দিয়ে element ঢোকে, আর অন্য মাথা দিয়ে বের হয়।
 
-   Think of a queue at a ticket counter: new people join at the back, and the person at the front is served and leaves. The two operations are:
-   - **enqueue** — add at the rear.
-   - **dequeue** — remove from the front.
+   **আগে বেসিকটা বুঝি**
 
-   So the element that entered first is the first to leave (FIFO — First In, First Out).
+   একমুখী tunnel ভাবুন। গাড়ি ঢোকে এক মুখে, বের হয় অন্য মুখে। ভেতরে overtake করা যায় না, তাই যে আগে ঢুকেছে সে আগে বের হয়।
 
-   **Why the other options are wrong:**
-   - **(a) Stack** — insertion and deletion happen at the **same** end (top), LIFO.
-   - **(b) Tree** — a non-linear, hierarchical structure; it has no two ends.
-   - **(d) Graph** — non-linear; nodes are joined by edges, with no front/rear.
+   **Queue** ঠিক তেমন:
 
-   **Remember for the exam:**
+   - ঢোকার মুখ = **rear**, কাজের নাম enqueue
+   - বের হওয়ার মুখ = **front**, কাজের নাম dequeue
 
-   | Structure | Insert | Delete |
-   |---|---|---|
-   | Stack | top | same end (top) |
-   | Queue | rear | other end (front) |
-   | Deque | both ends | both ends |
-   | Circular queue | rear (wraps around) | front (wraps around) |
+   ![A, B, C, D-র queue: front থেকে A বের হয়, rear দিয়ে নতুন element ঢোকে](images/data-structure-queue-front-rear-0005.svg)
+   *ডান মাথায় ঢোকা, বাম মাথায় বের হওয়া।*
 
-   - In a circular array queue of size n, it is full when `(rear + 1) % n == front`.
-   - Queue uses: BFS, CPU and printer scheduling, buffers.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: "insertion at **one end**" মানে ঢোকানো এক মাথায়, সেটা rear।
+   - ধাপ ২: "deletion at the **other end**" মানে মোছা অন্য মাথায়, সেটা front।
+   - ধাপ ৩: দুই মাথা আলাদা হওয়ায় আগে ঢোকা element আগে বের হয় (FIFO)। এটাই queue।
+
+   "other end" কথাটাই চাবি। এখানে "same end" থাকলে উত্তর হতো stack।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Stack-এ দুটো কাজই **একই** মাথায় (top)।
+   - (b) Tree-তে data থাকে parent-child স্তরে, দুটি মাথা বলে কিছু নেই।
+   - (d) Graph হলো node আর edge-এর জাল, এখানেও দুই মাথা নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | প্রশ্নে যা লেখা | উত্তর |
+   |---|---|
+   | Same end | Stack |
+   | One end, other end | Queue |
+   | Both ends | Deque |
+
+   - Array দিয়ে বানানো circular queue-তে n টি ঘর থাকলে প্রচলিত ভরা-পরীক্ষা: `(rear + 1) % n == front`। এই পদ্ধতিতে একটি ঘর খালি রাখা হয়, যাতে ভরা আর খালি অবস্থা আলাদা করা যায়।
+   - ব্যবহার: BFS, CPU scheduling, printer-এর লাইন, buffer।
 
    </blockquote>
    </details>
@@ -1901,48 +2537,51 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) 9.** Using a stack: 3 × 4 = 12, then 2 + 12 = 14, then 14 − 5 = 9. In normal (infix) form the expression is (2 + 3 × 4) − 5 = 9.
+   **সঠিক উত্তর: (D) 9।** আগে 3 × 4 = 12, তারপর 2 + 12 = 14, শেষে 14 − 5 = 9।
 
-   **Postfix notation** (also called **Reverse Polish Notation, RPN**) writes the operator *after* its two operands: `a b +` means `a + b`. It needs no brackets and no precedence rules, which is why compilers and calculators (old HP calculators, the JVM's operand stack) like it. It is evaluated with a **stack** (a Last-In-First-Out pile, like a stack of plates).
+   **আগে বেসিকটা বুঝি**
 
-   **Algorithm:** read the tokens from left to right.
-   - If the token is a number, **push** it.
-   - If it is an operator, **pop** two values: the first pop is the **right** operand (B), the second pop is the **left** operand (A). Compute A op B and push the result.
-   - At the end, the single value left on the stack is the answer.
+   **Postfix**-এ চিহ্ন বসে দুই সংখ্যার **পরে**। `3 4 *` মানে 3 × 4। এর আরেক নাম Reverse Polish Notation (RPN)। এতে bracket লাগে না, কোন হিসাব আগে তা লেখার order থেকেই বোঝা যায়।
 
-   **Step-by-step trace for `2 3 4 * + 5 -`:**
+   হিসাব করতে লাগে **stack**, মানে গাদা, যেখানে শেষে রাখা সংখ্যা আগে তোলা হয়। নিয়ম দুটি:
 
-   | Token | Action | Stack (bottom → top) |
+   - সংখ্যা পেলে গাদার উপরে রাখুন (**push**)।
+   - চিহ্ন পেলে দুটি সংখ্যা তুলুন (**pop**)। প্রথমে তোলা সংখ্যা **ডানে**, পরে তোলা সংখ্যা **বামে** বসিয়ে হিসাব করুন। ফল আবার রাখুন।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   `2 3 4 * + 5 -` বাম থেকে ডানে পড়ি:
+
+   | পড়লাম | কাজ | Stack (ডান দিকে top) |
    |---|---|---|
-   | 2 | Push | 2 |
-   | 3 | Push | 2, 3 |
-   | 4 | Push | 2, 3, 4 |
-   | * | Pop 4 (B), pop 3 (A), 3 × 4 = 12, push | 2, 12 |
-   | + | Pop 12 (B), pop 2 (A), 2 + 12 = 14, push | 14 |
-   | 5 | Push | 14, 5 |
-   | - | Pop 5 (B), pop 14 (A), 14 − 5 = 9, push | 9 |
+   | 2 | রাখি | 2 |
+   | 3 | রাখি | 2, 3 |
+   | 4 | রাখি | 2, 3, 4 |
+   | `*` | 4 ও 3 তুলি: 3 × 4 = 12 | 2, 12 |
+   | `+` | 12 ও 2 তুলি: 2 + 12 = 14 | 14 |
+   | 5 | রাখি | 14, 5 |
+   | `-` | 5 ও 14 তুলি: 14 − 5 = 9 | **9** |
 
-   Final answer: **9**.
+   গাদায় একটিই সংখ্যা রইল, 9। সাধারণ লেখায় এটা (2 + 3 × 4) − 5।
 
-   Why the other options are wrong:
-   - **A) 14** – the value after the `+` step; it forgets the last `5 -`.
-   - **B) 15** – comes from wrong grouping such as (2 + 3) × 4 − 5 = 15, i.e. treating the expression as if `+` came before `*`.
-   - **C) -9** – comes from popping the operands in the wrong order at the last step (5 − 14 = −9). The first value popped is the right-hand operand.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
+   - (A) 14 হলো `+` পর্যন্ত ফল। শেষের `5 -` বাদ পড়ে গেছে।
+   - (B) 15 আসে (2 + 3) × 4 − 5 করলে। কিন্তু expression-এ `*` আগে, `+` পরে।
+   - (C) -9 আসে শেষ ধাপে উল্টো করে 5 − 14 করলে। আগে তোলা 5 ডানে বসবে, বামে নয়।
 
-   | Notation | Operator position | Example of (2 + 3) × 4 | Also called |
-   |---|---|---|---|
-   | Infix | Between operands | (2 + 3) * 4 | Normal |
-   | Prefix | Before operands | * + 2 3 4 | Polish notation (Jan Łukasiewicz) |
-   | Postfix | After operands | 2 3 + 4 * | Reverse Polish notation |
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Postfix evaluation uses an **operand stack**; infix-to-postfix conversion uses an **operator stack** (Shunting-yard algorithm, Dijkstra).
-   - Prefix is evaluated by scanning **right to left**.
-   - For non-commutative operators (−, /, ^), order matters: second popped op first popped.
-   - Time complexity of evaluating postfix: O(n) for n tokens.
-   - Example practice: `5 6 2 + * 12 4 / -` = 5 × 8 − 3 = 37.
-   - Other stack applications: function calls (call stack), undo, bracket matching, DFS, backtracking.
+   | নাম | চিহ্ন কোথায় | (2 + 3) × 4 |
+   |---|---|---|
+   | Infix | মাঝে | `(2 + 3) * 4` |
+   | Prefix (Polish) | আগে | `* + 2 3 4` |
+   | Postfix (Reverse Polish) | পরে | `2 3 + 4 *` |
+
+   - `-` ও `/`-এ order ভুল করলেই ভুল উত্তর। যোগ ও গুণে order বদলালে সমস্যা নেই।
+   - Postfix পড়ুন বাম থেকে ডানে, prefix ডান থেকে বামে।
+   - সময় O(n)।
+   - নিজে করুন: `5 6 2 + * 12 4 / -` = 5 × 8 − 3 = 37।
 
    </blockquote>
    </details>
@@ -1959,33 +2598,48 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) CPU scheduling.** The operating system keeps the processes that wait for the CPU in a *ready queue*, and serves them in turn, which is exactly how a queue works.
+   **সঠিক উত্তর: (C) CPU scheduling।** CPU-র জন্য অপেক্ষায় থাকা process-গুলো লাইনে দাঁড়ায়, আর লাইনের data structure হলো queue।
 
-   A *queue* is a linear data structure that follows **FIFO** (First In, First Out). The item that comes in first goes out first, like people standing in a line at a bank counter. New items join at the **rear** (enqueue) and items leave from the **front** (dequeue).
+   **আগে বেসিকটা বুঝি**
 
-   In simple words: when many programs want the CPU at the same time, the OS puts them in a line (the ready queue). The scheduler takes the process at the front, gives it the CPU, and the next one waits for its turn. In Round Robin scheduling, a process that uses up its time slice goes back to the end of the queue.
+   - **Queue**: আগে এলে আগে যায় (FIFO, First In First Out)। Bank-এর লাইনের মতো।
+   - **Stack**: শেষে এলে আগে যায় (LIFO, Last In First Out)। থালার গাদার মতো।
+   - **Process** = চলমান program। **CPU scheduling** = কোন process কখন CPU পাবে, operating system-এর সেই সিদ্ধান্ত।
 
-   **Why the other options are wrong**
-   - **A) Expression evaluation:** uses a **stack**. Converting infix to postfix and evaluating postfix both push and pop operands and operators (LIFO).
-   - **B) Function call management:** uses the **call stack**. The last function called is the first to return, so it is LIFO, not FIFO.
-   - **D) Undo operation:** uses a **stack**. The most recent action is undone first.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   So A, B and D are all classic stack (LIFO) applications. Only C is a queue (FIFO) application.
+   প্রতিটি option-এ একটি প্রশ্ন করি: "কোনটা আগে দরকার, পুরোনোটা নাকি নতুনটা?"
 
-   **Remember for the exam**
+   | কাজ | আগে দরকার | তাই |
+   |---|---|---|
+   | Expression evaluation | সদ্য পড়া সংখ্যা | Stack |
+   | Function call | শেষে ডাকা function | Stack |
+   | **CPU scheduling** | আগে আসা process | **Queue** |
+   | Undo | শেষের কাজটা | Stack |
 
-   | Stack (LIFO) applications | Queue (FIFO) applications |
+   Process-রা যে লাইনে দাঁড়ায় তার নাম **ready queue**:
+
+   ![P1, P2, P3-এর ready queue; সামনে থেকে P1 CPU পায়, সময় শেষ হলে আবার পেছনে যায়](images/data-structure-ready-queue-cpu-0050.svg)
+   *সবুজ P1 সামনে আছে, তাই আগে CPU পাবে।*
+
+   **Round Robin** পদ্ধতিতে প্রতিটি process অল্প একটু সময় পায়। কাজ বাকি থাকলে আবার লাইনের পেছনে দাঁড়ায়। তাই সবাই পালা করে সুযোগ পায়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Expression evaluation: postfix হিসাব ও infix থেকে postfix করা, দুটোতেই লাগে stack।
+   - (B) Function call management: শেষে ডাকা function আগে ফেরে, তাই **call stack**।
+   - (D) Undo operation: সবার শেষে করা কাজটা আগে ফেরাতে হয়, তাই stack।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Stack-এর ব্যবহার | Queue-এর ব্যবহার |
    |---|---|
-   | Function calls and recursion | CPU scheduling (ready queue), Round Robin |
-   | Undo / Redo in editors | Disk scheduling and I/O buffers |
-   | Expression evaluation, infix to postfix | Printer spooling (print jobs in order) |
-   | Balanced parentheses check | Breadth First Search (BFS) of a graph |
-   | Depth First Search (DFS), backtracking | Handling requests on a web server, call centre lines |
-   | Browser back button | Keyboard buffer, data packets in a router |
+   | Recursion, function call | CPU scheduling |
+   | Undo, browser-এর back button | Printer spooling |
+   | Expression, bracket মেলানো | BFS |
+   | DFS, backtracking | Buffer, web server-এর request |
 
-   - Queue operations: `enqueue` (add at rear), `dequeue` (remove from front), `peek`/`front`. Each is O(1).
-   - A *circular queue* reuses empty slots at the front of the array; a *deque* allows insert and delete at both ends.
-   - A *priority queue* serves the item with the highest priority first, not the oldest; it is used in priority scheduling, Dijkstra and Huffman coding.
+   - Priority অনুযায়ী scheduling হলে লাগে **priority queue**। সেটাও queue পরিবারেরই একটি রূপ।
 
    </blockquote>
    </details>
@@ -2002,34 +2656,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Queue.** An OS scheduler keeps waiting processes in *scheduling queues* (job queue, ready queue, device queues) and picks the next process from the front of the ready queue.
+   **সঠিক উত্তর: (B) Queue।** Scheduler-এর কাছে process-রা লাইনে অপেক্ষা করে, আর লাইন সামলানোর স্বাভাবিক data structure হলো queue।
 
-   A *scheduler* is the part of the operating system that decides which process gets the CPU next. Processes that are ready to run wait in the **ready queue**. A process waiting for a disk or a printer waits in that device's **I/O queue**. When the CPU becomes free, the short-term scheduler takes a process from the front of the ready queue.
+   **আগে বেসিকটা বুঝি**
 
-   In simple words: the scheduler works like a token line at a bank. Whoever is first in the line is served first (FIFO). In Round Robin, a process that finishes its time slice goes back to the end of the line, so every process gets a fair turn.
+   - **Process** = চলমান program, যেমন browser বা গান চালানোর app।
+   - **Scheduler** = operating system-এর যে অংশ ঠিক করে এবার কোন process CPU পাবে।
+   - **Queue** = আগে এলে আগে যায় (FIFO)। ঢোকে পেছনে (rear), বের হয় সামনে (front)।
 
-   **Why the other options are wrong**
-   - **A) Stack:** LIFO. The newest process would always run first and old processes could wait forever (starvation). It does not give fair, in-order service.
-   - **C) Heap:** a heap is used to build a *priority queue*, for example in priority scheduling or SJF (shortest job first). But it is a special case. The general structure the question asks about is the queue itself; a heap is only one way to order a priority queue.
-   - **D) Tree:** trees store hierarchical data (file systems, indexes). Some modern schedulers use a balanced tree internally (Linux CFS uses a red-black tree), but the standard textbook answer for a scheduler is a queue.
+   CPU-র একটি core এক মুহূর্তে একটি process চালায়, অথচ চলতে চায় অনেকে। তাই বাকিদের কোথাও অপেক্ষা করাতে হয়। সেই জায়গার নাম **ready queue**।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Scheduling queue | What waits in it |
+   ![P1, P2, P3-এর ready queue; সামনে থেকে P1 CPU পায়, সময় শেষ হলে আবার পেছনে যায়](images/data-structure-ready-queue-cpu-0050.svg)
+   *কমলা রেখাটি দেখুন: সময় শেষ হলে process আবার লাইনের পেছনে।*
+
+   - ধাপ ১: নতুন process এসে ready queue-এর পেছনে দাঁড়ায়।
+   - ধাপ ২: CPU খালি হলে scheduler সামনের process-কে নেয়।
+   - ধাপ ৩: সময় ফুরালেও কাজ বাকি থাকলে সে আবার পেছনে যায় (Round Robin)। এভাবে সবাই সুযোগ পায়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Stack হলে সবচেয়ে নতুন process আগে চলত। নতুন process আসতেই থাকলে পুরোনোটা কখনোই সুযোগ পেত না। একে বলে **starvation**।
+   - (C) Heap দিয়ে **priority queue** বানানো হয়, যেখানে গুরুত্বপূর্ণ process আগে যায়। বিশেষ কিছু scheduling-এ এটা লাগে, কিন্তু সাধারণ উত্তর queue।
+   - (D) Tree মূলত স্তরে সাজানো data-র জন্য। বাস্তবে কিছু scheduler ভেতরে tree রাখে, যেমন Linux-এর CFS রাখে red-black tree। তবে পাঠ্যবইয়ের উত্তর queue।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Scheduling | পেছনের data structure |
    |---|---|
-   | Job queue | All processes in the system |
-   | Ready queue | Processes in main memory, ready to run, waiting for the CPU |
-   | Device (I/O) queue | Processes waiting for a particular I/O device |
+   | FCFS (First Come First Served) | সাধারণ FIFO queue |
+   | Round Robin | Circular queue-র মতো ঘোরা ready queue |
+   | Priority, SJF (ছোট কাজ আগে) | Priority queue |
+   | Multilevel queue | কয়েকটি আলাদা queue |
 
-   | Scheduling algorithm | Data structure behind it |
-   |---|---|
-   | FCFS | Simple FIFO queue |
-   | Round Robin | Circular FIFO queue |
-   | Priority / SJF | Priority queue (often a min-heap) |
-   | Multilevel queue | Several queues, one per priority class |
-
-   - The ready queue is usually stored as a linked list of PCBs (Process Control Blocks).
-   - Short-term scheduler = CPU scheduler (picks from the ready queue); long-term scheduler = job scheduler (decides which jobs enter memory).
+   - **Ready queue**: memory-তে আছে, CPU-র অপেক্ষায়। **Device queue**: disk বা printer-এর মতো যন্ত্রের অপেক্ষায়।
+   - Queue-তে আসলে থাকে process-এর তথ্যের কার্ড, **PCB** (Process Control Block)।
+   - Short-term scheduler = CPU scheduler, ready queue থেকে process বাছে।
 
    </blockquote>
    </details>
@@ -2048,45 +2711,51 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 8, 3, 1, 6, 10, 14.** Preorder visits Root → Left → Right, so for this BST it gives 8, 3, 1, 6, 10, 14.
+   **সঠিক উত্তর: (b) 8, 3, 1, 6, 10, 14।** আগে tree-টা বানিয়ে নিয়ে "নিজে, বাম, ডান" order-এ পড়লে এই তালিকা পাওয়া যায়।
 
-   **Step 1: build the BST.** In a **binary search tree (BST)**, smaller keys go to the left and larger keys go to the right.
-   - 8 → root.
-   - 3 < 8 → left of 8.
-   - 10 > 8 → right of 8.
-   - 1 < 8, 1 < 3 → left of 3.
-   - 6 < 8, 6 > 3 → right of 3.
-   - 14 > 8, 14 > 10 → right of 10.
+   **আগে বেসিকটা বুঝি**
 
-   ```text
-           8
-         /   \
-        3     10
-       / \      \
-      1   6      14
-   ```
+   - **Binary tree**: প্রতিটি node-এর নিচে সবচেয়ে বেশি দুটি child থাকে, বাম (left) ও ডান (right)। সবার উপরের node হলো **root**।
+   - **BST** (Binary Search Tree): একটি বাড়তি নিয়ম আছে। **ছোট মান যায় বামে, বড় মান যায় ডানে।**
+   - **Key** = node-এ রাখা মান।
+   - **Traversal** = সব node একবার করে ঘুরে দেখা। **Preorder** মানে আগে (pre) নিজে, তারপর বাম অংশ, তারপর ডান অংশ।
 
-   **Step 2: preorder (Root, Left, Right).** Visit 8, then the whole left subtree (3, 1, 6), then the right subtree (10, 14) → **8, 3, 1, 6, 10, 14**.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   ![Binary tree 1 to 7 with its inorder, preorder, postorder and level order traversal sequences](images/data-structure-tree-traversals-example.webp)
-   *Figure: The four common tree traversals on one tree. Source: GeeksforGeeks.*
+   **প্রথমে tree বানাই।** প্রতিটি key root থেকে শুরু করে নিজের জায়গা খোঁজে:
 
-   **Why the other options are wrong:**
-   - **(a) 1, 3, 6, 8, 10, 14** — this is the **inorder** traversal (sorted order).
-   - **(c) 1, 6, 3, 14, 10, 8** — this is the **postorder** traversal (root last).
-   - **(d) 8, 3, 10, 1, 6, 14** — this is the **level-order** (BFS) traversal, and also just the insertion order.
-
-   **Remember for the exam:**
-
-   | Traversal | Order | Result for this tree |
+   | Key | পথ | বসল |
    |---|---|---|
-   | Preorder | Root, Left, Right | 8 3 1 6 10 14 |
-   | Inorder | Left, Root, Right | 1 3 6 8 10 14 |
-   | Postorder | Left, Right, Root | 1 6 3 14 10 8 |
-   | Level order | level by level | 8 3 10 1 6 14 |
+   | 8 | tree খালি | root |
+   | 3 | 8-এর চেয়ে ছোট | 8-এর বামে |
+   | 10 | 8-এর চেয়ে বড় | 8-এর ডানে |
+   | 1 | 8-এর ছোট, 3-এর ছোট | 3-এর বামে |
+   | 6 | 8-এর ছোট, 3-এর বড় | 3-এর ডানে |
+   | 14 | 8-এর বড়, 10-এর বড় | 10-এর ডানে |
 
-   - The first key of preorder and the last key of postorder is always the root.
-   - Inorder of a BST is always sorted ascending.
+   ![8 root; বামে 3 ও তার নিচে 1, 6; ডানে 10 ও তার নিচে 14; পাশে preorder-এর ক্রম লেখা](images/data-structure-bst-preorder-0052.svg)
+   *লাল সংখ্যাগুলো ধরে এগোন: (1) থেকে (6)।*
+
+   **এবার preorder পড়ি:**
+
+   - ধাপ ১: নিজে: **8**
+   - ধাপ ২: 8-এর পুরো বাম অংশ। সেখানেও একই নিয়ম: নিজে **3**, বাম **1**, ডান **6**।
+   - ধাপ ৩: 8-এর পুরো ডান অংশ: নিজে **10**, বামে কেউ নেই, ডান **14**।
+
+   ফল: **8, 3, 1, 6, 10, 14**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 1, 3, 6, 8, 10, 14 হলো **inorder** (বাম, নিজে, ডান)। BST-তে এটা সব সময় ছোট থেকে বড় সাজানো।
+   - (c) 1, 6, 3, 14, 10, 8 হলো **postorder** (বাম, ডান, নিজে)। Root 8 সবার শেষে।
+   - (d) 8, 3, 10, 1, 6, 14 হলো **level order** (উপর থেকে নিচে, এক সারি করে)। এখানে ঢোকানোর order-ও এটাই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - নামেই ইঙ্গিত: **pre** = root আগে, **in** = root মাঝে, **post** = root শেষে। বাম সব সময় ডানের আগে।
+   - Preorder-এর **প্রথম** মান আর postorder-এর **শেষ** মান হলো root।
+   - BST-র inorder = ছোট থেকে বড় সাজানো তালিকা। তাই tree না এঁকেও (a)-কে inorder বলে চেনা যায়।
+   - Level order করতে লাগে queue, বাকি তিনটিতে recursion বা stack।
 
    </blockquote>
    </details>
@@ -2103,32 +2772,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Inorder.** Inorder traversal (Left → Root → Right) of a BST visits the keys in ascending order.
+   **সঠিক উত্তর: (c) Inorder।** Inorder আগে ছোটগুলো, তারপর নিজেকে, তারপর বড়গুলো দেখে, তাই key আসে ছোট থেকে বড়।
 
-   In a **binary search tree (BST)**, every key in a node's left subtree is smaller than the node, and every key in its right subtree is larger. **Inorder** traversal visits **Left → Root → Right**. So it always prints all the smaller keys first, then the node, then all the larger keys. Applying this at every node gives the keys in **ascending (sorted) order**.
+   **আগে বেসিকটা বুঝি**
 
-   ![Binary search tree with root 8, left subtree 3, 1, 6, 4, 7 and right subtree 10, 14, 13](images/data-structure-bst-8-3-10-example.png)
-   *Figure: A binary search tree; its inorder traversal is 1, 3, 4, 6, 7, 8, 10, 13, 14. Source: Wikimedia Commons.*
+   প্রশ্নের তিনটি শব্দ আগে চিনে নিই:
 
-   For the tree above, inorder gives 1, 3, 4, 6, 7, 8, 10, 13, 14 — sorted.
+   - **Binary search tree (BST):** এমন tree, যার প্রতিটি node-এর left দিকে সব **ছোট** key, আর right দিকে সব **বড়** key। Key মানে node-এ লেখা মান।
+   - **Traversal:** tree-এর প্রতিটি node একবার করে ঘুরে দেখা। কোন ক্রমে ঘুরব, তার আলাদা আলাদা নিয়ম আছে।
+   - **Ascending order:** ছোট থেকে বড় ক্রম।
 
-   **Why the other options are wrong:**
-   - **(a) Preorder** — visits the root first, so the root (a middle value) comes before smaller keys.
-   - **(b) Postorder** — visits the root last, so the order is not sorted.
-   - **(d) Level order** — goes level by level from the top, so the root comes first; not sorted.
+   **Inorder**-এর নিয়ম: আগে Left subtree, তারপর Root (নিজে), তারপর Right subtree। Subtree মানে কোনো child ও তার নিচের পুরো অংশ।
 
-   **Remember for the exam:**
+   ![Root 8-এর একটি BST; প্রতিটি node সোজা নিচে নামালে পাওয়া যায় 1, 3, 4, 6, 7, 8, 10, 13, 14](images/data-structure-bst-inorder-shadow-0053.svg)
+   *প্রতিটি node-এর সোজা নিচে তাকান। বাম থেকে ডানে পড়লেই inorder পাওয়া যায়।*
 
-   | Traversal | Order | Special use |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Root 8। Inorder আগে যায় left subtree-তে, যেখানে সব key 8-এর চেয়ে ছোট। পাওয়া যায় 1, 3, 4, 6, 7।
+   - ধাপ ২: এরপর নিজে: 8।
+   - ধাপ ৩: শেষে right subtree, যেখানে সব key 8-এর চেয়ে বড়: 10, 13, 14।
+   - ধাপ ৪: প্রতিটি ছোট subtree-তেও একই নিয়ম চলে। তাই পুরো তালিকা হয় 1, 3, 4, 6, 7, 8, 10, 13, 14, একদম সাজানো।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Preorder আগে root দেখে (Root, Left, Right)। এখানে 8 চলে আসে 1-এর আগে।
+   - (b) Postorder root দেখে সবার শেষে (Left, Right, Root)। এখানে 8 আসে 14-এর পরে।
+   - (d) Level order উপরের level থেকে নিচে নামে: 8, 3, 10, ...। এটা সাজানো নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Traversal | ক্রম | কাজে লাগে |
    |---|---|---|
-   | Inorder | Left, Root, Right | BST → sorted ascending |
-   | Preorder | Root, Left, Right | copy a tree, prefix expression |
-   | Postorder | Left, Right, Root | delete a tree, postfix expression |
-   | Level order | level by level (queue) | BFS of a tree |
+   | Inorder | Left, Root, Right | BST থেকে sorted তালিকা |
+   | Preorder | Root, Left, Right | tree copy করা, prefix expression |
+   | Postorder | Left, Right, Root | tree মুছে ফেলা, postfix expression |
+   | Level order | এক level করে নিচে | queue দিয়ে BFS |
 
-   - Reverse inorder (Right, Root, Left) gives **descending** order.
-   - Every traversal takes O(n) time.
-   - Inorder + preorder (or inorder + postorder) uniquely rebuild a binary tree.
+   - উল্টো inorder (Right, Root, Left) দিলে **descending** order, মানে বড় থেকে ছোট।
+   - n টি node থাকলে প্রতিটি traversal-এ সময় লাগে O(n)।
 
    </blockquote>
    </details>
@@ -2145,29 +2827,49 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Inorder Traversal.** Inorder visits Left → Root → Right, and in a BST that order is exactly ascending order of keys.
+   **সঠিক উত্তর: (d) Inorder Traversal।** BST-তে বামে ছোট আর ডানে বড় মান থাকে, আর inorder ঠিক বাম থেকে ডানেই পড়ে।
 
-   In a **binary search tree (BST)**, every key in a node's left subtree is smaller than the node, and every key in its right subtree is larger. **Inorder** traversal visits **Left → Root → Right**. So it always prints all the smaller keys first, then the node, then all the larger keys. Applying this at every node gives the keys in **ascending (sorted) order**.
+   **আগে বেসিকটা বুঝি**
 
-   Example: for a BST with root 8, left child 3 (children 1 and 6) and right child 10 (right child 14), inorder gives **1, 3, 6, 8, 10, 14**.
+   **Binary Search Tree (BST)** একটি সাজানো tree। প্রতিটি node-এর সর্বোচ্চ দুটি child, আর নিয়ম হলো: left দিকের সব মান ছোট, right দিকের সব মান বড়।
 
-   **Why the other options are wrong:**
-   - **(a) Preorder Traversal** — root first, so the root comes before the smaller keys.
-   - **(b) Preorder Inorder** — a garbled option that names two traversals; it is not one valid traversal.
-   - **(c) Level-order Traversal** — goes level by level from the root; not sorted.
+   একটি ছোট BST:
 
-   **Remember for the exam:**
+   ```text
+           8
+          / \
+         3   10
+        / \    \
+       1   6    14
+   ```
 
-   | Traversal | Order | Special use |
-   |---|---|---|
-   | Inorder | Left, Root, Right | BST → sorted ascending |
-   | Preorder | Root, Left, Right | copy a tree, prefix expression |
-   | Postorder | Left, Right, Root | delete a tree, postfix expression |
-   | Level order | level by level (queue) | BFS of a tree |
+   **Traversal** মানে সব node ঘুরে দেখা। নামের প্রথম অংশ বলে দেয় **root কখন** দেখা হবে:
 
-   - Reverse inorder (Right, Root, Left) gives **descending** order.
-   - Every traversal takes O(n) time.
-   - Inorder + preorder (or inorder + postorder) uniquely rebuild a binary tree.
+   - **Pre**order: root আগে (Root, Left, Right)
+   - **In**order: root মাঝখানে (Left, Root, Right)
+   - **Post**order: root শেষে (Left, Right, Root)
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   উপরের tree-তে inorder চালাই:
+
+   - ধাপ ১: 8-এর left subtree হলো 3, 1, 6। সেখানেও আগে left (1), তারপর root (3), তারপর right (6)। পেলাম **1, 3, 6**।
+   - ধাপ ২: এবার root: **8**।
+   - ধাপ ৩: Right subtree: 10-এর left নেই, তাই আগে 10, তারপর 14। পেলাম **10, 14**।
+   - ধাপ ৪: সব মিলিয়ে 1, 3, 6, 8, 10, 14। এটাই ascending order (ছোট থেকে বড়)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Preorder এখানে দেয় 8, 3, 1, 6, 10, 14। শুরুতেই 8, তাই সাজানো নয়।
+   - (b) "Preorder Inorder" দুটি আলাদা traversal-এর নাম একসাথে লেখা। এ নামে কোনো একক traversal নেই; সম্ভবত ছাপার ভুল।
+   - (c) Level-order উপরের level থেকে পড়ে: 8, 3, 10, 1, 6, 14। এটাও সাজানো নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - BST + inorder = ascending order। BST + উল্টো inorder (Right, Root, Left) = descending order।
+   - সাধারণ binary tree-তে inorder সাজানো না-ও হতে পারে। সাজানো হওয়ার কারণ BST-এর নিয়ম।
+   - Level order-এ লাগে **queue**; বাকি তিনটিতে লাগে **stack** বা recursion।
+   - Inorder-এর সাথে preorder বা postorder জানা থাকলে binary tree-টি একভাবেই আঁকা যায়।
 
    </blockquote>
    </details>
@@ -2184,33 +2886,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) BFS.** BFS (Breadth First Search) is a *traversal method*: a rule for the order in which we visit every node of a tree. Deque, Queue and Stack are *data structures*, not traversal methods.
+   **সঠিক উত্তর: (b) BFS।** চারটির মধ্যে শুধু BFS-ই node ঘোরার একটি পদ্ধতি, বাকি তিনটি data রাখার কাঠামো।
 
-   To **traverse** a tree means to visit each node exactly once. There are two big families of tree traversal:
+   **আগে বেসিকটা বুঝি**
 
-   - **Depth First Traversal (DFS)** goes deep along one branch first. It has three forms: inorder, preorder and postorder.
-   - **Breadth First Traversal (BFS)**, also called **level order traversal**, visits all nodes of one level (depth) before going to the next level.
+   দুটি জিনিস আলাদা করে চিনুন:
 
-   ![Tree traversal techniques: depth first traversal (inorder, preorder, postorder) and breadth first traversal (level order)](images/data-structure-tree-traversal-techniques.webp)
-   *Figure: Types of tree traversal. Source: GeeksforGeeks.*
+   - **Data structure:** data রাখার পাত্র। যেমন stack, queue, deque।
+   - **Traversal method:** কোন ক্রমে সব node দেখব, সেই **নিয়ম**। যেমন BFS, DFS।
 
-   Why the other options are wrong:
+   Tree ঘোরার বড় দুটি নিয়ম:
 
-   - **(a) Deque** — a double-ended queue, a data structure where you can add or remove at both ends.
-   - **(c) Queue** — a FIFO (First In, First Out) data structure. BFS *uses* a queue as a helper, but the queue itself is not the traversal.
-   - **(d) Stack** — a LIFO (Last In, First Out) data structure. DFS can *use* a stack, but a stack is not a traversal.
+   - **BFS (Breadth First Search):** আগে এক level-এর সব node, তারপর পরের level। এর আরেক নাম **level order traversal**।
+   - **DFS (Depth First Search):** একটি branch ধরে যত গভীরে পারা যায় যাওয়া, তারপর ফিরে এসে অন্য branch। Preorder, inorder, postorder এই দলের।
 
-   **Remember for the exam**
+   ![একই আকারের দুটি tree; বামেরটিতে BFS-এর ক্রম level ধরে 1 থেকে 7, ডানেরটিতে DFS-এর ক্রম branch ধরে](images/data-structure-bfs-vs-dfs-order-0055.svg)
+   *Node-এর ভেতরের সংখ্যা মানে সেটি কত নম্বরে দেখা হলো।*
 
-   | Traversal | Order | Helper structure |
-   |---|---|---|
-   | Preorder | Root → Left → Right | stack / recursion |
-   | Inorder | Left → Root → Right | stack / recursion |
-   | Postorder | Left → Right → Root | stack / recursion |
-   | Level order (BFS) | level by level, left to right | queue |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - Inorder of a BST gives the keys in sorted (ascending) order.
-   - Every traversal visits n nodes, so each takes O(n) time.
+   - ধাপ ১: প্রশ্ন চাইছে "traversal **method**", অর্থাৎ ঘোরার নিয়ম।
+   - ধাপ ২: Deque, Queue, Stack নিয়ম নয়, এগুলো data structure।
+   - ধাপ ৩: তাই উত্তর **BFS**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Deque (double-ended queue) এমন queue, যার দুই মাথা দিয়েই ঢোকানো ও বের করা যায়।
+   - (c) Queue BFS-কে **সাহায্য** করে: কোন node-এর পালা পরে আসবে, তা লাইনে রাখে। কিন্তু queue নিজে traversal নয়।
+   - (d) Stack একইভাবে DFS-কে সাহায্য করে, নিজে traversal নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Traversal | সাহায্যকারী data structure |
+   |---|---|
+   | BFS / level order | queue |
+   | DFS (preorder, inorder, postorder) | stack বা recursion |
+
+   - দুটোতেই প্রতিটি node একবার দেখা হয়, তাই n টি node-এর tree-তে সময় O(n)।
+   - Unweighted graph-এ সবচেয়ে কম edge-এর পথ বের করতে BFS লাগে।
 
    </blockquote>
    </details>
@@ -2227,40 +2940,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 2, 4, 8, 7, 3, 15, 18, 13, 10.** Post-order visits **Left → Right → Root**, so the root of the whole tree always comes last. Only option (b) ends with the root 10 and follows that rule everywhere.
+   **সঠিক উত্তর: (b) 2, 4, 8, 7, 3, 15, 18, 13, 10।** Post-order-এ root আসে সবার শেষে, আর শুধু এই তালিকাই root 10 দিয়ে শেষ হয়।
 
-   The options are four traversals of the same binary search tree (BST). Option (a) is sorted, so it is the inorder list, and option (c) starts with the root, so it is the preorder list. Building the BST from preorder 10, 3, 2, 7, 4, 8, 13, 18, 15 gives:
+   **আগে বেসিকটা বুঝি**
 
-   ```text
-             10
-           /    \
-          3      13
-         / \       \
-        2   7       18
-           / \     /
-          4   8   15
-   ```
+   প্রশ্নে tree-এর ছবি নেই, শুধু চারটি তালিকা আছে। আসলে চারটিই **একই tree**-কে চার নিয়মে ঘোরার ফল। নিয়মগুলো:
 
-   Now apply post-order step by step:
+   - **Preorder:** Root, Left, Right। Root সবার **আগে**।
+   - **Inorder:** Left, Root, Right। Binary search tree হলে ফল ছোট থেকে বড় সাজানো।
+   - **Postorder:** Left, Right, Root। Root সবার **শেষে**।
+   - **Level order:** উপর থেকে এক level করে নিচে। এখানেও root আগে।
 
-   - Left subtree of 10 (root 3): first 2, then the subtree of 7 gives 4, 8, 7, then 3 → **2, 4, 8, 7, 3**
-   - Right subtree of 10 (root 13): subtree of 18 gives 15, 18, then 13 → **15, 18, 13**
-   - Finally the root → **10**
+   (a) পুরো সাজানো, তাই ওটা একটি binary search tree-এর inorder। (c) শুরু হয়েছে 10 দিয়ে, তাই root হলো 10।
 
-   Why the other options are wrong:
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **(a)** 2, 3, 4, 7, 8, 10, 13, 15, 18 is the **inorder** list (sorted, as always for a BST).
-   - **(c)** 10, 3, 2, 7, 4, 8, 13, 18, 15 is the **preorder** list (root first).
-   - **(d)** 10, 3, 13, 2, 7, 18, 4, 8, 15 is the **level-order** list (level by level).
+   (c)-র preorder 10, 3, 2, 7, 4, 8, 13, 18, 15 থেকে tree আঁকি। প্রতিটি মান root-এর চেয়ে ছোট হলে left-এ, বড় হলে right-এ যায়।
 
-   ![A sample binary tree with its inorder, preorder, postorder and level order traversal sequences](images/data-structure-tree-traversals-example.webp)
-   *Figure: The four traversals of one small tree. Source: GeeksforGeeks.*
+   ![Root 10-এর BST; লাল সংখ্যায় postorder-এর ক্রম, 2 প্রথমে আর 10 নবম](images/data-structure-bst-postorder-nine-0056.svg)
+   *লাল সংখ্যা ধরে 1 থেকে 9 পর্যন্ত চোখ চালান। Root 10-এর পালা সবার শেষে।*
 
-   **Remember for the exam**
+   - ধাপ ১: আগে left subtree (root 3)। তার left হলো 2, তাই **2**।
+   - ধাপ ২: 3-এর right হলো 7। 7-এর দুই child আগে, তারপর 7 নিজে: **4, 8, 7**। এরপর **3**।
+   - ধাপ ৩: এবার right subtree (root 13)। তার নিচে 18, আর 18-এর নিচে 15। নিচ থেকে উপরে: **15, 18, 13**।
+   - ধাপ ৪: সবশেষে root **10**।
+   - ফল: 2, 4, 8, 7, 3, 15, 18, 13, 10।
 
-   - Preorder: **first** element is the root. Postorder: **last** element is the root.
-   - Inorder of a BST is always sorted ascending.
-   - Preorder + inorder, or postorder + inorder, fixes a unique binary tree. Preorder + postorder alone does not (unless the tree is full).
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) ছোট থেকে বড় সাজানো, তাই এটা **inorder**।
+   - (c) Root 10 দিয়ে শুরু, তারপর পুরো left অংশ: এটা **preorder**।
+   - (d) 10, তারপর 3 ও 13, তারপর 2, 7, 18: এক level করে নামছে, তাই এটা **level order**।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - দ্রুত চেনার উপায়: তালিকার **শেষে** root থাকলে postorder, **শুরুতে** থাকলে preorder বা level order।
+   - BST-এর inorder সবসময় ascending।
+   - Inorder-এর সাথে preorder বা postorder থাকলে tree নিশ্চিতভাবে আঁকা যায়। শুধু preorder + postorder দিয়ে সাধারণত যায় না, যদি না tree-টি full হয় (প্রতিটি node-এর 0 বা 2 child)।
 
    </blockquote>
    </details>
@@ -2277,35 +2993,48 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 5, 15, 10.** Post-order visits the **left subtree, then the right subtree, then the root**, so the root 10 comes last.
+   **সঠিক উত্তর: (b) 5, 15, 10।** Post-order-এ আগে left, তারপর right, আর root সবার শেষে।
 
-   The tree looks like this:
+   **আগে বেসিকটা বুঝি**
+
+   প্রশ্নের কথাগুলো ছবিতে বসাই। Root মানে সবার উপরের node, এখানে 10। তার left-এ 5, right-এ 15:
 
    ```text
-        10
-       /  \
-      5    15
+         10
+        /  \
+       5    15
    ```
 
-   Post-order: left child 5 → right child 15 → root 10 = **5, 15, 10**.
+   **Traversal** মানে সব node একবার করে দেখা। তিনটি নিয়মেই left আসে right-এর আগে। বদলায় শুধু **root-এর জায়গা**, আর নামই সেটা বলে দেয়:
 
-   Why the other options are wrong:
+   - **pre** = আগে: Root, Left, Right
+   - **in** = মাঝে: Left, Root, Right
+   - **post** = পরে: Left, Right, Root
 
-   - **(a) 10, 5, 15** — root first, then left, then right. This is **preorder**.
-   - **(c) 15, 5, 10** — right before left. No standard traversal does this (it is a "reverse" order).
-   - **(d) 5, 10, 15** — left, root, right. This is **inorder**.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: Left subtree: এতে শুধু **5**।
+   - ধাপ ২: Right subtree: এতে শুধু **15**।
+   - ধাপ ৩: সবশেষে root: **10**।
+   - ফল: 5, 15, 10।
 
-   | Traversal | Rule | Result for this tree |
-   |---|---|---|
-   | Preorder | Root, Left, Right | 10, 5, 15 |
-   | Inorder | Left, Root, Right | 5, 10, 15 |
-   | Postorder | Left, Right, Root | 5, 15, 10 |
-   | Level order | level by level | 10, 5, 15 |
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - The name tells you where the **root** goes: *pre* = before, *in* = in the middle, *post* = after.
-   - Postorder is used to delete a tree (children are freed before the parent) and to get the postfix form of an expression tree.
+   - (a) 10, 5, 15: root আগে এসেছে, তাই এটা **preorder**। এই tree-তে level order-ও একই।
+   - (c) 15, 5, 10: right এসেছে left-এর আগে। প্রচলিত তিনটি নিয়মের কোনোটিতেই তা হয় না।
+   - (d) 5, 10, 15: root মাঝে, তাই এটা **inorder**। মানগুলো সাজানো দেখে অনেকে ভুল করে এটা দাগান।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | নিয়ম | এই tree-তে ফল |
+   |---|---|
+   | Preorder | 10, 5, 15 |
+   | Inorder | 5, 10, 15 |
+   | Postorder | 5, 15, 10 |
+   | Level order | 10, 5, 15 |
+
+   - Postorder-এর শেষ মান = root; preorder-এর প্রথম মান = root।
+   - Postorder কাজে লাগে tree মুছতে (child আগে, parent পরে) আর expression tree থেকে postfix বের করতে।
 
    </blockquote>
    </details>
@@ -2319,31 +3048,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: Yes, the tree can be built, and it is unique.** Root is 3, its left child is 9, its right child is 20, and 20 has 17 on the left and 6 on the right.
+   **সঠিক উত্তর: হ্যাঁ, tree-টি বানানো যায়, আর তা একভাবেই।** Preorder বলে দেয় কে root, inorder বলে দেয় কে কোন পাশে।
 
-   A *preorder* traversal visits Root, then Left subtree, then Right subtree. An *inorder* traversal visits Left, then Root, then Right. So preorder tells us **which node is the root**, and inorder tells us **which nodes go left and which go right** of that root. With both, a binary tree with distinct values can always be rebuilt in exactly one way.
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: The first preorder value is 3, so 3 is the root.
-   Step 2: In inorder `9, 3, 17, 20, 6`, the value 9 is left of 3 and `17, 20, 6` are right of 3.
-   Step 3: Left subtree has one node, 9. The rest of preorder is `20, 17, 6`, so 20 is the root of the right subtree.
-   Step 4: In inorder `17, 20, 6`, 17 is left of 20 and 6 is right of 20.
+   এটি আসলে written ধাঁচের প্রশ্ন, option-এ শুধু প্রশ্নের কথাটাই ছাপা হয়েছে। দেওয়া আছে:
 
-   ```text
-           3
-          / \
-         9   20
-            /  \
-          17    6
-   ```
+   - **Preorder:** 3, 9, 20, 17, 6। নিয়ম: Root, Left, Right। তাই যেকোনো অংশের **প্রথম** মানটিই সেই অংশের root।
+   - **Inorder:** 9, 3, 17, 20, 6। নিয়ম: Left, Root, Right। তাই root-এর **বামে** যারা আছে তারা left subtree, **ডানে** যারা আছে তারা right subtree।
 
-   Check: preorder of this tree = 3, 9, 20, 17, 6 and inorder = 9, 3, 17, 20, 6. Both match.
+   একটি থেকে root, অন্যটি থেকে ভাগ। দুটো মিলালেই পুরো tree পাওয়া যায়।
 
-   **Remember for the exam**
-   - Preorder + Inorder → unique binary tree. Postorder + Inorder → unique binary tree.
-   - Preorder + Postorder alone → not unique in general (unique only for a *full* binary tree, where every node has 0 or 2 children).
-   - Inorder alone, preorder alone or postorder alone → never enough.
-   - First element of preorder = root; last element of postorder = root.
-   - Inorder of a Binary Search Tree is always in sorted order.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Preorder-এর প্রথম মান 3, তাই root = **3**।
+   - ধাপ ২: Inorder-এ 3-এর বামে শুধু 9, ডানে 17, 20, 6। তাই left subtree = {9}, right subtree = {17, 20, 6}।
+   - ধাপ ৩: Left-এ একটিই node, তাই 3-এর left child = **9**।
+   - ধাপ ৪: Preorder-এ 3 আর 9 বাদ দিলে থাকে 20, 17, 6। প্রথমটি 20, তাই right subtree-এর root = **20**।
+   - ধাপ ৫: Inorder-এর 17, 20, 6 অংশে 20-এর বামে 17, ডানে 6। তাই 20-এর left child **17**, right child **6**।
+
+   ![Root 3, left child 9, right child 20; 20-এর left child 17 ও right child 6](images/data-structure-build-tree-pre-in-0058.svg)
+   *তৈরি হওয়া tree।*
+
+   **মিলিয়ে দেখি:** এই tree-এর preorder = 3, 9, 20, 17, 6 এবং inorder = 9, 3, 17, 20, 6। দুটোই প্রশ্নের সাথে মেলে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Inorder + preorder দিলে একটিমাত্র tree হয় (মানগুলো আলাদা হলে)। Inorder + postorder দিলেও তা-ই।
+   - Postorder দেওয়া থাকলে root খুঁজবেন **শেষ** মানে।
+   - Preorder + postorder দিয়ে সাধারণত একাধিক tree হতে পারে। শুধু **full binary tree** হলে (প্রতিটি node-এর 0 বা 2 child) একটিই হয়।
+   - শুধু একটি traversal দিয়ে সাধারণ binary tree নিশ্চিত করা যায় না।
 
    </blockquote>
    </details>
@@ -2360,22 +3094,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Inorder.** Inorder traversal of a Binary Search Tree visits the keys in **ascending (sorted) order**.
+   **সঠিক উত্তর: (c) Inorder।** BST-কে inorder-এ পড়লেই element-গুলো ছোট থেকে বড় ক্রমে বেরিয়ে আসে, আলাদা করে sort করতে হয় না।
 
-   A **Binary Search Tree (BST)** is a binary tree where, for every node, all keys in the left subtree are smaller and all keys in the right subtree are larger. **Inorder** traversal visits **Left → Root → Right**. So it first prints all smaller keys (left side), then the node itself, then all larger keys (right side). Doing this at every node gives a fully sorted list. Inserting n keys into a BST and then reading them inorder is the idea behind **tree sort**.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   **Binary search tree (BST)**-তে মান বসানোর সময়ই একটি নিয়ম মানা হয়: node-এর চেয়ে ছোট মান left-এ, বড় মান right-এ। মানে data আসলে আগে থেকেই অর্ধেক গোছানো থাকে। দরকার শুধু ঠিক ক্রমে পড়া।
 
-   - **(a) Preorder** (Root, Left, Right) — the root comes first, before smaller keys, so the list is not sorted.
-   - **(b) Postorder** (Left, Right, Root) — the root comes last, after larger keys, so the list is not sorted.
-   - **(d) Level order** — visits level by level from the top; it mixes small and large keys.
+   ধরুন 5, 2, 8, 1, 3 পরপর ঢোকানো হলো:
 
-   **Remember for the exam**
+   ```text
+           5
+          / \
+         2   8
+        / \
+       1   3
+   ```
 
-   - Inorder of a BST = ascending order. **Reverse inorder** (Right, Root, Left) = descending order.
-   - If an inorder traversal of a binary tree is not sorted, the tree is **not** a valid BST — a common way to check a BST.
-   - Smallest key in a BST: go left until you can't. Largest key: go right until you can't.
-   - Search, insert and delete in a BST take O(h) time, where h is the height: O(log n) if balanced, O(n) if skewed.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   সাজানো তালিকায় একটি মানের আগে থাকে তার চেয়ে ছোটগুলো, পরে থাকে বড়গুলো। BST-তে ছোটরা left-এ, বড়রা right-এ। তাই পড়ার ক্রম হতে হবে **Left, Root, Right**, আর এটাই inorder।
+
+   - ধাপ ১: 5-এর left অংশ: 1, 2, 3
+   - ধাপ ২: নিজে: 5
+   - ধাপ ৩: right অংশ: 8
+   - ফল: 1, 2, 3, 5, 8
+
+   এভাবে BST বানিয়ে inorder পড়ে sort করার নাম **tree sort**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Preorder দেয় 5, 2, 1, 3, 8। Root আগে চলে আসে।
+   - (b) Postorder দেয় 1, 3, 2, 8, 5। Root চলে যায় শেষে।
+   - (d) Level order দেয় 5, 2, 8, 1, 3। Level ধরে পড়ায় ছোট-বড় মিশে যায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - BST-এর inorder = ascending; উল্টো inorder (Right, Root, Left) = descending।
+   - কোনো binary tree-এর inorder সাজানো না হলে সেটি BST নয়। BST যাচাইয়ের সহজ উপায় এটাই।
+   - সবচেয়ে ছোট মান: একটানা left-এ গেলে শেষ node। সবচেয়ে বড় মান: একটানা right-এ গেলে শেষ node।
+   - Search, insert, delete-এর সময় tree-এর height-এর সমান: balanced হলে O(log n), এক দিকে হেলে গেলে O(n)।
 
    </blockquote>
    </details>
@@ -2392,33 +3149,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) K + 1.** The question means: a tree with K leaves has at least **K + 1 vertices (nodes)**. The smallest such tree is a *star*: one centre vertex joined to all K leaves.
+   **সঠিক উত্তর: (c) K + 1।** K টি leaf-কে জোড়া লাগাতে মাঝে অন্তত আরও একটি node লাগে, তাই মোট node কমপক্ষে K + 1।
 
-   A **tree** is a connected graph with no cycles. A **leaf** is a vertex of degree 1 (only one edge). The K leaves cannot be joined to each other directly: two leaves joined only to each other would already be the whole tree. So, once K ≥ 3, there must be at least one more vertex that is *not* a leaf to connect them. The star graph uses exactly one such centre vertex:
+   **আগে বেসিকটা বুঝি**
 
-   ```text
-         L1   L2
-           \ /
-      L3 -- C -- L4      K = 4 leaves, 1 centre → 5 = K + 1 vertices
-   ```
+   প্রশ্নটি অসম্পূর্ণ ছাপা: "at least" কী, তা লেখা নেই। ধরে নেওয়া হয় জানতে চাওয়া হয়েছে কমপক্ষে কতগুলো **node (vertex)** আছে।
 
-   So the fewest vertices possible is K + 1.
+   - **Tree:** এমন graph, যেখানে সব node পরস্পর যুক্ত, কিন্তু কোনো চক্র (cycle) নেই।
+   - **Leaf:** যে node-এর সাথে মাত্র **একটি** edge লাগানো। এটি একদম কিনারার node।
 
-   Why the other options are wrong:
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **(a) K** — only the leaves; nothing would join them. (The one exception is the tiny tree of a single edge, where K = 2 and both ends are leaves.)
-   - **(b) K – 1** — fewer vertices than leaves, which is impossible.
-   - **(d) 2K** — possible for some trees, but it is not the *minimum*; the star has only K + 1.
+   - ধাপ ১: ধরুন K = 4। চারটি leaf আছে: L1, L2, L3, L4।
+   - ধাপ ২: এদের সরাসরি একে অন্যের সাথে জোড়া যায় না। L1-কে L2-র সাথে জুড়লে দুজনেরই একমাত্র edge শেষ, আর L3, L4 আলাদা পড়ে থাকে।
+   - ধাপ ৩: তাই leaf নয় এমন অন্তত একটি node লাগবে, যার সাথে সবাই জোড়া থাকবে।
+   - ধাপ ৪: একটিতেই কাজ হয়ে যায়। এই আকারের নাম **star**।
 
-   The question text is cut off ("at least ..."); the standard reading is "vertices", and the bound K + 1 holds for K ≥ 3.
+   ![মাঝে একটি node C, তার চারপাশে চারটি leaf L1 থেকে L4](images/data-structure-star-tree-k-leaves-0060.svg)
+   *সবচেয়ে কম node-এর tree: K টি leaf আর মাঝে 1টি node।*
 
-   **Remember for the exam**
+   তাই node অন্তত **K + 1**।
 
-   - A tree with n vertices has exactly **n − 1 edges**.
-   - Every tree with n ≥ 2 vertices has **at least 2 leaves**.
-   - A tree whose maximum degree is k has at least **k leaves**.
-   - In a full binary tree, leaves = internal nodes + 1.
-   - Sum of all degrees = 2 × edges = 2(n − 1).
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) K মানে শুধু leaf-গুলোই আছে, জোড়া লাগানোর কেউ নেই। ব্যতিক্রম শুধু K = 2: একটি edge-এর দুই মাথাই leaf, তখন 2টি node-ই যথেষ্ট।
+   - (b) K – 1 মানে leaf-এর চেয়েও কম node, যা অসম্ভব।
+   - (d) 2K node-এর tree হতে পারে, তবে সেটা **সবচেয়ে কম** নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - n টি node-এর tree-তে edge ঠিক **n − 1**টি।
+   - অন্তত 2টি node থাকলে tree-তে অন্তত **2টি leaf** থাকে।
+   - n টি node-এর (n ≥ 3) tree-তে leaf সর্বোচ্চ n − 1টি। Star-এ ঠিক ততগুলোই।
+   - Full binary tree-তে (প্রতিটি node-এর 0 বা 2 child) leaf = internal node + 1।
 
    </blockquote>
    </details>
@@ -2435,27 +3198,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Fast string search.** A suffix tree stores all suffixes of a text, so once it is built, any pattern of length m can be found in **O(m)** time, no matter how long the text is.
+   **সঠিক উত্তর: (a) Fast string search।** Suffix tree একবার বানানো থাকলে বড় text-এর ভেতর যেকোনো শব্দ খুব দ্রুত খুঁজে পাওয়া যায়।
 
-   A **suffix** is any ending part of a string. For "banana" the suffixes are banana, anana, nana, ana, na, a. A **suffix tree** is a *compressed trie* (a tree for strings where each path from the root spells characters) that holds every suffix of the text. "Compressed" means chains of nodes with only one child are merged into one edge to save space. Every substring of the text is the start (prefix) of some suffix, so to check whether a pattern appears, we just walk down from the root following the pattern's characters.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   **Suffix** মানে কোনো শব্দের শেষ দিকের অংশ। "banana"-র suffix-গুলো: banana, anana, nana, ana, na, a।
 
-   - **(b) Minimum out** — not a real data-structure problem; a heap is what finds a minimum quickly.
-   - **(c) Sorting numbers** — done with sorting algorithms (merge sort, quick sort) or a BST/heap, not a suffix tree.
-   - **(d) Graph coloring** — a graph problem, solved with greedy or backtracking algorithms.
+   একটি কাজের কথা: text-এর ভেতরের যেকোনো টুকরো কোনো না কোনো suffix-এর **শুরুতে** থাকে। যেমন "nan" আছে "nana"-র শুরুতে।
 
-   **Remember for the exam**
+   **Suffix tree** এমন একটি tree, যেখানে text-এর সব suffix রাখা থাকে। Edge-এ অক্ষর লেখা থাকে, আর root থেকে নিচে নামলে অক্ষরগুলো জুড়ে একেকটি suffix হয়। `$` চিহ্নটি শব্দের শেষ বোঝায়।
 
-   | Structure | Main use |
-   |---|---|
-   | Suffix tree | pattern search in O(m), longest repeated substring, longest common substring, longest palindrome |
-   | Suffix array | sorted array of suffix start positions; a space-saving cousin of the suffix tree |
-   | Trie (prefix tree) | dictionary lookup, autocomplete, prefix search |
-   | Heap | quick min / max, priority queue |
+   ![banana শব্দের suffix tree; root থেকে a, তারপর na ধরে নামলে ana পাওয়া যায়](images/data-structure-suffix-tree-banana-0061.svg)
+   *সবুজ পথ দেখুন: "ana" খুঁজতে মাত্র তিনটি অক্ষর মেলাতে হলো।*
 
-   - A suffix tree can be built in **linear time** with **Ukkonen's algorithm**.
-   - Other string-matching methods: KMP and Z-algorithm (O(n + m)), Rabin-Karp (hashing).
+   **এবার প্রশ্নটা সমাধান করি**
+
+   "banana"-র ভেতর "ana" আছে কি না খুঁজি:
+
+   - ধাপ ১: Root থেকে `a` লেখা edge ধরে নামি।
+   - ধাপ ২: সেখান থেকে `na` লেখা edge ধরে নামি। "ana" মিলে গেল, তাই আছে।
+   - ধাপ ৩: নিচে দুটি leaf আছে (ana, anana)। মানে "ana" দুই জায়গায় আছে।
+
+   খোঁজার শব্দে m টি অক্ষর থাকলে লাগে **O(m)** সময়। Text যত বড়ই হোক, এতে বদলায় না। তাই এটি **fast string search**-এর জন্য।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) "Minimum out" কোনো পরিচিত কাজের নাম নয়। সবচেয়ে ছোট মান দ্রুত বের করতে লাগে min-heap।
+   - (c) সংখ্যা sort করতে merge sort, quick sort, heap sort ইত্যাদি আছে।
+   - (d) Graph coloring মানে পাশাপাশি node-এ আলাদা রং দেওয়া। এটি graph-এর সমস্যা, string-এর নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Suffix tree-এর ব্যবহার: pattern search, longest repeated substring, longest common substring, longest palindrome।
+   - **Ukkonen's algorithm** দিয়ে suffix tree বানানো যায় linear time-এ, মানে O(n)।
+   - **Trie (prefix tree)** শব্দের শুরু ধরে খোঁজে: dictionary, autocomplete।
+   - String matching-এর অন্য algorithm: KMP, Boyer-Moore, Rabin-Karp।
 
    </blockquote>
    </details>
@@ -2472,30 +3249,55 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Breadth first search.** Level order traversal visits all nodes at depth 0, then all at depth 1, then depth 2, and so on. That is exactly **Breadth First Search (BFS)** started from the root.
+   **সঠিক উত্তর: (d) Breadth first search।** Level order মানে এক level শেষ করে পরের level, আর BFS ঠিক এভাবেই চলে।
 
-   BFS explores a tree (or graph) "wide before deep". It uses a **queue** (First In, First Out):
+   **আগে বেসিকটা বুঝি**
 
-   - Step 1: put the root in the queue.
-   - Step 2: take out the front node, visit it, and add its children (left, then right) to the back of the queue.
-   - Step 3: repeat until the queue is empty.
+   **Rooted tree** মানে যার একটি নির্দিষ্ট শুরুর node (root) আছে। Root থাকে level 0-তে, তার child-রা level 1-এ, তাদের child-রা level 2-এ।
 
-   Because children always join the back of the queue, every node on one level is visited before any node on the next level. The time is O(n) for n nodes.
+   **Level order traversal** মানে level 0, তারপর level 1, তারপর level 2, এভাবে দেখা।
 
-   Why the other options are wrong:
+   **Breadth** মানে প্রস্থ, **depth** মানে গভীরতা। BFS আগে পাশাপাশি ছড়ায়, DFS আগে নিচে নামে।
 
-   - **(a) Deep search** — not a standard algorithm name.
-   - **(b) Root search** — not a standard algorithm name either.
-   - **(c) Depth first search** — DFS goes as deep as possible along one branch first. It gives preorder, inorder or postorder, not level order.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   BFS-এ একটি **queue** (লাইন: আগে এলে আগে যায়) থাকে। এই tree-তে চালিয়ে দেখি:
+
+   ```text
+           A
+          / \
+         B   C
+        / \   \
+       D   E   F
+   ```
+
+   | ধাপ | বের করে দেখলাম | Child ঢোকানোর পর queue |
+   |---|---|---|
+   | শুরু | – | A |
+   | ১ | A | B, C |
+   | ২ | B | C, D, E |
+   | ৩ | C | D, E, F |
+   | ৪ | D | E, F |
+   | ৫ | E | F |
+   | ৬ | F | খালি |
+
+   দেখার ক্রম: A, B, C, D, E, F। Child-রা লাইনের পেছনে দাঁড়ায়, তাই এক level শেষ না হলে পরের level-এর পালা আসে না। অর্থাৎ BFS = level order।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) "Deep search" নামে কোনো প্রচলিত algorithm নেই। DFS-এর মতো শোনায়, তাই ফাঁদ।
+   - (b) "Root search" নামেও কোনো প্রচলিত algorithm নেই।
+   - (c) Depth first search এক branch ধরে গভীরে যায়: A, B, D, E, C, F। এতে D চলে আসে C-র আগে, তাই level order নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
 
    | | BFS | DFS |
    |---|---|---|
-   | Helper structure | Queue | Stack (or recursion) |
-   | Tree traversal | Level order | Preorder, inorder, postorder |
-   | Finds in unweighted graph | Shortest path (fewest edges) | — |
-   | Typical uses | shortest path, web crawler, peer-to-peer search | cycle detection, topological sort, maze solving |
+   | লাগে | queue | stack বা recursion |
+   | Tree-তে দেয় | level order | preorder, inorder, postorder |
+   | পরিচিত ব্যবহার | unweighted graph-এ সবচেয়ে কম edge-এর পথ | cycle খোঁজা, topological sort |
+
+   - n টি node-এর tree-তে দুটোই O(n)।
 
    </blockquote>
    </details>
@@ -2512,36 +3314,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 0 1 2 3 4 5 6 7 8 9.** The in-order traversal of **any** binary search tree lists its keys in ascending order, whatever order they were inserted in.
+   **সঠিক উত্তর: (d) 0 1 2 3 4 5 6 7 8 9।** BST-এর in-order সবসময় ছোট থেকে বড় সাজানো, সংখ্যাগুলো যে ক্রমেই ঢোকানো হোক।
 
-   A **binary search tree (BST)** keeps smaller keys on the left and larger keys on the right of every node. In-order traversal visits **Left → Root → Right**, so it always reads the keys from smallest to largest. We do not even need to draw the tree. Still, here is the tree after inserting 7, 5, 1, 8, 3, 6, 0, 9, 4, 2:
+   **আগে বেসিকটা বুঝি**
 
-   ```text
-               7
-             /   \
-            5     8
-           / \     \
-          1   6     9
-         / \
-        0   3
-           / \
-          2   4
-   ```
+   **Binary search tree (BST)**-তে নতুন সংখ্যা বসানোর নিয়ম:
 
-   Reading Left → Root → Right gives **0 1 2 3 4 5 6 7 8 9**.
+   - Root থেকে শুরু করুন।
+   - নতুন সংখ্যা node-এর চেয়ে ছোট হলে left-এ, বড় হলে right-এ যান।
+   - খালি জায়গা পেলে সেখানে বসান।
 
-   Why the other options are wrong:
+   "Usual ordering on natural numbers" মানে সাধারণ ছোট-বড়র হিসাব: 0, তারপর 1, তারপর 2।
 
-   - **(a) 9 8 6 4 2 3 0 1 5 7** — not sorted and not any standard traversal of this tree.
-   - **(b) 0 2 4 3 1 6 5 9 8 7** — this is the **post-order** traversal (root 7 is last).
-   - **(c) 7 5 1 0 3 2 4 6 8 9** — this is the **pre-order** traversal (root 7 is first). For a BST, pre-order is also the same as the order in which you could re-insert keys to rebuild the same tree.
+   **In-order traversal** মানে Left, তারপর Root, তারপর Right।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - BST in-order = sorted ascending. This is a GATE classic (GATE CS 2003).
-   - Pre-order: root first. Post-order: root last.
-   - Insertion order decides the **shape** of a BST, but never its in-order result.
-   - Sorted input (1, 2, 3, …) builds a skewed BST of height n − 1, making search O(n).
+   - ধাপ ১: প্রথম সংখ্যা 7 হয় root।
+   - ধাপ ২: 5 ছোট, তাই 7-এর left-এ। 1 আরও ছোট, তাই 5-এর left-এ। 8 বড়, তাই 7-এর right-এ।
+   - ধাপ ৩: 3: 7-এর left, 5-এর left, 1-এর right। এভাবে 6, 0, 9, 4, 2-ও বসে।
+
+   ![7, 5, 1, 8, 3, 6, 0, 9, 4, 2 ঢোকানোর পর BST; root 7](images/data-structure-bst-ten-keys-0063.svg)
+   *সবুজ 7 root। নীলগুলো তার চেয়ে ছোট, কমলাগুলো বড়।*
+
+   - ধাপ ৪: Left অংশ দেয় 0 1 2 3 4 5 6, তারপর root 7, তারপর right অংশ 8 9।
+   - ফল: **0 1 2 3 4 5 6 7 8 9**।
+
+   **Shortcut:** in-order চাইলে tree আঁকারই দরকার নেই। শুধু সংখ্যাগুলো ছোট থেকে বড় সাজান।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 9 8 6 4 2 3 0 1 5 7: এটি (c)-র ঠিক উল্টো তালিকা, মানে pre-order-কে শেষ থেকে পড়া।
+   - (b) 0 2 4 3 1 6 5 9 8 7: root 7 সবার শেষে, তাই এটা **post-order**।
+   - (c) 7 5 1 0 3 2 4 6 8 9: root 7 সবার আগে, তাই এটা **pre-order**।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ঢোকানোর ক্রম বদলালে BST-এর **আকার** বদলায়, in-order বদলায় না।
+   - সাজানো সংখ্যা (1, 2, 3, ...) পরপর ঢোকালে tree এক দিকে লম্বা হয়ে যায় (skewed), তখন search O(n)।
+   - Pre-order-এ root প্রথমে, post-order-এ root শেষে।
 
    </blockquote>
    </details>
@@ -2558,42 +3369,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 5.** A binary tree where every node has 0 or 2 children is a **full binary tree**. With 11 nodes it has 5 internal nodes and 6 leaves, and the tallest shape puts one internal node on each level, giving height **5** (counted in edges).
+   **সঠিক উত্তর: (d) 5।** প্রতি level-এ একটি করে node-কে নিচে বাড়ালে 11টি node দিয়ে সর্বোচ্চ 5 ধাপ নামা যায়।
 
-   In a **full binary tree** (also called a *proper* or *strictly* binary tree), the number of leaves L and internal nodes I always satisfy **L = I + 1**. With n = 11 nodes: I + (I + 1) = 11, so I = 5 and L = 6.
+   **আগে বেসিকটা বুঝি**
 
-   To make the tree as tall as possible, each internal node keeps one leaf child and one internal child, forming a long "spine":
+   - "Exactly either zero or two children" মানে প্রতিটি node-এর child হয় 0টি, নয় 2টি। একটি child থাকা চলবে না। এমন tree-এর নাম **full binary tree**।
+   - **Internal node:** যার child আছে (এখানে সবসময় 2টি)। **Leaf:** যার child নেই।
+   - **Height:** root থেকে সবচেয়ে দূরের leaf পর্যন্ত পথে কতটি **edge** (দাগ) আছে।
 
-   ```text
-   level 0          o
-                   / \
-   level 1        o   L
-                 / \
-   level 2      o   L
-               / \
-   level 3    o   L
-             / \
-   level 4  o   L
-           / \
-   level 5 L   L
-   ```
+   Tree বাড়ে কীভাবে? একটি leaf-এর নিচে একসাথে **2টি** node যোগ হয়। তাই সবচেয়ে লম্বা করতে চাইলে প্রতিবার সবচেয়ে নিচের leaf-টিকেই বাড়াতে হবে।
 
-   Count: 5 internal nodes (levels 0–4) + 6 leaves = 11 nodes. The longest root-to-leaf path has **5 edges**, so the height is 5. In general the maximum height is **(n − 1) / 2**.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   ![A full binary tree where every node has either zero or two children](images/data-structure-full-binary-tree.webp)
-   *Figure: A full binary tree: every node has 0 or 2 children. Source: GeeksforGeeks.*
+   - ধাপ ১: শুরুতে শুধু root: 1টি node, height 0।
+   - ধাপ ২: প্রতিবার 2টি node যোগ করলে height বাড়ে 1।
+   - ধাপ ৩: 11 − 1 = 10টি node বাকি। 10 ÷ 2 = 5 বার বাড়ানো যায়।
+   - ধাপ ৪: তাই সর্বোচ্চ height = **5**।
 
-   Why the other options are wrong:
+   ![11টি node-এর সবচেয়ে লম্বা full binary tree; সবুজ 5টি internal node, নীল 6টি leaf](images/data-structure-tall-full-tree-11-nodes-0064.svg)
+   *মোটা সবুজ পথটি গুনুন: 5টি edge।*
 
-   - **(a) 2** — too short; 11 nodes cannot even fit in a tree of height 2 (it holds at most 7).
-   - **(b) 3** — this is the **minimum** height (log₂ 11 rounded down), the bushiest shape, not the maximum.
-   - **(c) 4** — still one level short of the chain shape above.
+   হাতে গোনা হিসাবটাই সূত্র:
 
-   **Remember for the exam**
+   $$h_{max} = \frac{n - 1}{2} = \frac{11 - 1}{2} = 5$$
 
-   - Full binary tree: leaves = internal + 1, total nodes n = 2I + 1 (always odd).
-   - Max height of a full binary tree with n nodes = (n − 1)/2; min height = ⌊log₂ n⌋.
-   - If height is counted in **levels** instead of edges, add 1 (here it would be 6).
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 2 অসম্ভব: height 2-এর tree-তে সর্বোচ্চ 1 + 2 + 4 = 7টি node ধরে।
+   - (b) 3 হলো **সবচেয়ে কম** height। যতটা পারা যায় ছড়িয়ে দিলে 11টি node height 3-এ আঁটে।
+   - (c) 4-এর পরও 2টি node বাকি থাকে, তা দিয়ে আরেক ধাপ নামা যায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Full binary tree-তে leaf = internal node + 1। এখানে 5 + 1 = 6, মোট 11।
+   - মোট node n = 2I + 1, তাই n সবসময় **বিজোড়**।
+   - সর্বোচ্চ height = (n − 1)/2; সর্বনিম্ন height = ⌊log₂ n⌋।
+   - কোনো বই height গোনে level দিয়ে (root = 1)। তখন উত্তর হতো 6, যা option-এ নেই।
 
    </blockquote>
    </details>
@@ -2610,35 +3421,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 5.** The first number, 60, becomes the root. Every later number smaller than 60 goes into the left subtree: 25, 15, 30, 13 and 18 — that is **5 nodes**.
+   **সঠিক উত্তর: (b) 5।** প্রথম সংখ্যা 60 root হয়, আর তার চেয়ে ছোট পাঁচটি সংখ্যাই left দিকে যায়।
 
-   In a **binary search tree (BST)**, each new key is compared with the root: smaller keys go left, larger keys go right, and the same rule repeats at each node until an empty spot is found. Inserting 60, 25, 72, 15, 30, 68, 13, 18 gives:
+   **আগে বেসিকটা বুঝি**
 
-   ```text
-                60
-              /    \
-            25      72
-           /  \    /
-         15    30 68
-        /  \
-      13    18
-   ```
+   **Binary search tree (BST)**-তে নিয়ম একটাই: ছোট মান left-এ, বড় মান right-এ। প্রথম যে সংখ্যা ঢোকে, সেটাই **root** (সবার উপরের node)।
 
-   - Left subtree of 60 (keys < 60): 25, 15, 30, 13, 18 → **5 nodes**
-   - Right subtree of 60 (keys > 60): 72, 68 → 2 nodes
+   **Left subtree** মানে root-এর left child এবং তার নিচের **সবাই**, শুধু একটি node নয়।
 
-   Why the other options are wrong:
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **(a) 4** — misses one of the five smaller keys (often 18 or 13 is forgotten).
-   - **(c) 6** — would wrongly count a larger key or the root itself.
-   - **(d) 8** — that is the total number of nodes in the whole tree.
+   60 25 72 15 30 68 13 18 পরপর ঢোকাই:
 
-   **Remember for the exam**
+   | সংখ্যা | পথ | কোথায় বসল |
+   |---|---|---|
+   | 60 | – | root |
+   | 25 | 25 < 60 | 60-এর left |
+   | 72 | 72 > 60 | 60-এর right |
+   | 15 | < 60, < 25 | 25-এর left |
+   | 30 | < 60, > 25 | 25-এর right |
+   | 68 | > 60, < 72 | 72-এর left |
+   | 13 | < 60, < 25, < 15 | 15-এর left |
+   | 18 | < 60, < 25, > 15 | 15-এর right |
 
-   - Shortcut: the size of the left subtree of the root = how many keys are smaller than the first key inserted.
-   - In-order of this BST: 13, 15, 18, 25, 30, 60, 68, 72 (sorted).
-   - Height of this tree is 3 (edges on the path 60 → 25 → 15 → 13).
-   - Leaves here: 13, 18, 30, 68.
+   ![Root 60-এর BST; নীল বাক্সে left subtree-এর পাঁচটি node 25, 15, 30, 13, 18](images/data-structure-bst-left-subtree-count-0065.svg)
+   *নীল বাক্সের ভেতরের node গুনুন।*
+
+   Left subtree-তে আছে 25, 15, 30, 13, 18, অর্থাৎ **5টি**।
+
+   **Shortcut:** tree না এঁকে শুধু গুনুন, 60-এর চেয়ে ছোট সংখ্যা কয়টি। উত্তর একই।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 4 আসে root-এর নিচের একটি ছোট সংখ্যা গুনতে ভুলে গেলে, যেমন শেষের 18।
+   - (c) 6 আসে root 60-কেও গুনে ফেললে। Root নিজে left subtree-এর অংশ নয়।
+   - (d) 8 হলো পুরো tree-এর মোট node।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Root-এর left subtree-এর node সংখ্যা = প্রথম সংখ্যার চেয়ে ছোট সংখ্যা কয়টি। Right subtree-তে বাকিগুলো (এখানে 72, 68)।
+   - এই tree-এর inorder: 13, 15, 18, 25, 30, 60, 68, 72।
+   - Height 3 (60 → 25 → 15 → 13 পথে 3টি edge)। Leaf চারটি: 13, 18, 30, 68।
 
    </blockquote>
    </details>
@@ -2650,29 +3473,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: for a binary tree of height h, the minimum number of nodes is h + 1** (and the maximum is 2^(h+1) − 1), taking height as the number of edges on the longest root-to-leaf path. The formulas printed in the "Ans" line above (2^h + 1 and 2h + 1) are not correct.
+   **সঠিক উত্তর: height h হলে সর্বনিম্ন node h + 1, আর সর্বোচ্চ 2^(h+1) − 1।** ছাপা "Ans" লাইনের সূত্র দুটি সাধারণ binary tree-এর জন্য ঠিক নয়, নিচে কারণসহ দেখানো হলো।
 
-   **Height** of a tree is the number of edges on the longest path from the root down to a leaf. A single node has height 0.
+   **আগে বেসিকটা বুঝি**
 
-   - **Minimum nodes:** a tree of height h must have at least one node on each of its h + 1 levels (level 0 to level h). The thinnest tree is a *skewed* tree — a single chain — with exactly one node per level, so it has **h + 1** nodes.
-   - **Maximum nodes:** a *perfect* binary tree fills every level. Level i holds 2^i nodes, so the total is 1 + 2 + 4 + … + 2^h = **2^(h+1) − 1**.
+   - **Binary tree:** যার প্রতিটি node-এর সর্বোচ্চ 2টি child। 0, 1 বা 2, সবই চলে।
+   - **Height (h):** root থেকে সবচেয়ে দূরের leaf পর্যন্ত পথে edge-এর সংখ্যা। শুধু root থাকলে height 0।
+   - Height h হলে level থাকে level 0 থেকে level h পর্যন্ত, মোট **h + 1**টি।
 
-   Example for h = 3: minimum 4 nodes (a chain), maximum 15 nodes (all levels full).
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Why the printed formulas are wrong:
+   ![Height 2-এর দুটি tree: বামে 3টি node-এর একটানা শিকল, ডানে 7টি node-এর ভরা tree](images/data-structure-min-max-nodes-height-2-0066.svg)
+   *দুটিরই height 2, কিন্তু node 3টি আর 7টি।*
 
-   - **2^h + 1** — for h = 1 it gives 3, which happens to be right, but for h = 2 it gives 5 instead of 7.
-   - **2h + 1** — that is the minimum for a **full** binary tree (every node has 0 or 2 children), not for an ordinary binary tree. For h = 2 a plain chain needs only 3 nodes.
+   - ধাপ ১ (সবচেয়ে কম): প্রতিটি level-এ অন্তত 1টি node লাগবেই, নইলে নিচে নামা যায় না। Level h + 1টি, তাই সর্বনিম্ন **h + 1**।
+   - ধাপ ২ (সবচেয়ে বেশি): প্রতিটি level পুরো ভরে দিলে 1, 2, 4, 8, ... করে দ্বিগুণ হয়।
 
-   **Remember for the exam**
+   $$1 + 2 + 4 + \dots + 2^h = 2^{h+1} - 1$$
 
-   | Height convention | Min nodes | Max nodes |
+   - ধাপ ৩ (h = 2 বসিয়ে দেখি): সর্বনিম্ন 2 + 1 = 3, সর্বোচ্চ 2³ − 1 = 7। ছবির সাথে মেলে।
+
+   **ছাপা সূত্র দুটিতে সমস্যা কোথায়?**
+
+   - "max = 2^h + 1": h = 2 দিলে হয় 5, কিন্তু আসলে 7টি node ধরে। সম্ভবত 2^(h+1) − 1 লিখতে গিয়ে ছাপার ভুল।
+   - "min = 2h + 1": এটি **full binary tree**-এর সর্বনিম্ন, যেখানে প্রতিটি node-এর 0 বা 2 child হতেই হবে। সাধারণ binary tree-তে এ শর্ত নেই। h = 2 হলে এটি দেয় 5, অথচ ছবিতে 3টি node-ই যথেষ্ট।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Height কীভাবে গোনা | সর্বনিম্ন node | সর্বোচ্চ node |
    |---|---|---|
-   | h counted in edges (root height 0) | h + 1 | 2^(h+1) − 1 |
-   | h counted in levels (root height 1) | h | 2^h − 1 |
+   | edge দিয়ে (root-এর height 0) | h + 1 | 2^(h+1) − 1 |
+   | level দিয়ে (root-এর height 1) | h | 2^h − 1 |
 
-   - Minimum height for n nodes = ⌊log₂ n⌋; maximum height = n − 1 (a skewed tree).
-   - Maximum nodes on level i = 2^i.
+   - Full binary tree-তে সর্বনিম্ন 2h + 1 (edge দিয়ে গুনলে)।
+   - Level i-তে সর্বোচ্চ node 2^i (root level 0)।
+   - n টি node-এর সর্বনিম্ন height ⌊log₂ n⌋, সর্বোচ্চ n − 1।
 
    </blockquote>
    </details>
@@ -2683,25 +3518,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: h + 1.** A binary tree of height h has the fewest nodes when it is a straight chain (a *skewed* tree), with one node on each of its h + 1 levels.
+   **সঠিক উত্তর: h + 1।** প্রতিটি level-এ মাত্র একটি করে node রেখে লম্বা শিকলের মতো tree বানালে সবচেয়ে কম node লাগে।
 
-   **Height** means the number of edges on the longest path from the root to a leaf, so a single node has height 0. A tree of height h therefore has levels 0, 1, 2, …, h — that is h + 1 levels. Every level must contain at least one node, otherwise the path could not reach depth h. A tree where each node has only one child (all left, or all right) puts exactly one node on each level, so it uses the smallest possible number: **h + 1** nodes.
+   **আগে বেসিকটা বুঝি**
 
-   ![Left-skewed and right-skewed binary trees where each node has only one child, forming a chain](images/data-structure-skewed-binary-tree.webp)
-   *Figure: Skewed binary trees — one node per level, the minimum-node shape. Source: GeeksforGeeks.*
+   **Binary tree**-তে প্রতিটি node-এর child 0, 1 বা 2টি হতে পারে।
 
-   If a book defines height as the number of **levels** (root at height 1), the same chain gives a minimum of simply **h** nodes. Always check which convention the question uses.
+   **Height** মানে root থেকে সবচেয়ে নিচের leaf পর্যন্ত নামতে কয়টি edge পার হতে হয়। বাড়ির সাথে তুলনা করুন: নিচতলা (0) থেকে h তলা উপরে উঠলে মোট তলা হয় h + 1টি। Tree-তেও level 0 থেকে level h পর্যন্ত মোট **h + 1**টি level।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Height convention | Min nodes | Max nodes |
+   - ধাপ ১: Level h পর্যন্ত পৌঁছাতে হলে মাঝের কোনো level খালি রাখা যাবে না। তাই প্রতি level-এ **অন্তত 1টি** node চাই।
+   - ধাপ ২: Binary tree-তে একটি child থাকা বৈধ। তাই প্রতি level-এ ঠিক 1টি রাখলেই চলে।
+   - ধাপ ৩: Level h + 1টি, প্রতিটিতে 1টি node। মোট **h + 1**।
+
+   ![Height 2-এর দুটি tree: বামে সবচেয়ে কম 3টি node, ডানে সবচেয়ে বেশি 7টি node](images/data-structure-min-max-nodes-height-2-0066.svg)
+   *বামের শিকলটি দেখুন: h = 2, node = 3 = h + 1।*
+
+   যে tree-তে সবার একটি করে child, তার নাম **skewed tree** (এক দিকে হেলে পড়া tree)।
+
+   **খেয়াল করুন:** কিছু বইয়ে height গোনা হয় level দিয়ে, মানে শুধু root থাকলে height 1। সেই হিসাবে উত্তর হয় **h**। প্রশ্নে option থাকলে দেখুন কোন হিসাবটি মেলে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Height h (edge দিয়ে) | সর্বনিম্ন | সর্বোচ্চ |
    |---|---|---|
-   | edges (root height 0) | h + 1 | 2^(h+1) − 1 |
-   | levels (root height 1) | h | 2^h − 1 |
+   | সাধারণ binary tree | h + 1 | 2^(h+1) − 1 |
+   | Full binary tree (0 বা 2 child) | 2h + 1 | 2^(h+1) − 1 |
 
-   - A skewed tree is the worst case for a BST: search becomes O(n), like a linked list.
-   - For a **full** binary tree (0 or 2 children) of height h, the minimum is 2h + 1 nodes.
-   - Minimum height of a binary tree with n nodes = ⌊log₂ n⌋.
+   - BST skewed হয়ে গেলে linked list-এর মতো আচরণ করে, search হয় O(n)।
+   - n টি node দিয়ে সর্বোচ্চ height n − 1 (skewed), সর্বনিম্ন ⌊log₂ n⌋।
 
    </blockquote>
    </details>
@@ -2718,27 +3564,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) n(k−1) + 1.** Every internal node gives k children, so there are nk child slots. Every node except the root is somebody's child, so the tree has nk + 1 nodes in total. Taking away the n internal nodes leaves **nk + 1 − n = n(k − 1) + 1** leaves.
+   **সঠিক উত্তর: (d) n(k-1)+1।** সব node গুনে তার থেকে internal node বাদ দিলেই leaf-এর সংখ্যা পাওয়া যায়।
 
-   A **complete k-ary tree** here means every internal (non-leaf) node has exactly k children. Let's count step by step:
+   **আগে বেসিকটা বুঝি**
 
-   - Step 1: the n internal nodes have **n × k** children altogether.
-   - Step 2: every node except the root is a child of exactly one node, so total nodes = **nk + 1**.
-   - Step 3: leaves = total nodes − internal nodes = nk + 1 − n = **n(k − 1) + 1**.
+   - **k-ary tree:** যেখানে একটি node-এর সর্বোচ্চ k টি child। k = 2 হলে সেটাই binary tree।
+   - **Internal node:** যার child আছে। প্রশ্ন বলছে, প্রত্যেকের ঠিক **k** টি child।
+   - **Leaf:** যার কোনো child নেই।
+   - **n:** internal node-এর সংখ্যা। (মোট node নয়, এখানেই ভুল হয়।)
 
-   Quick check with a binary tree (k = 2): leaves = n(2 − 1) + 1 = n + 1. That is the well-known rule "leaves = internal nodes + 1" for a full binary tree. With n = 3 and k = 2, there are 4 leaves, which matches.
+   ছোট উদাহরণ: k = 3, n = 2।
 
-   Why the other options are wrong:
+   ![k = 3 ও n = 2 হলে tree; সবুজ 2টি internal node, নীল 5টি leaf](images/data-structure-k-ary-leaves-0068.svg)
+   *নীল L গুনুন: 5টি।*
 
-   - **(a) (n−1)k + 1** — equals nk − k + 1; for k = 2, n = 1 it gives 1 leaf, but a root with 2 children has 2 leaves.
-   - **(b) nk** — counts all children, but n − 1 of those children are internal nodes, not leaves.
-   - **(c) n(k−1)** — forgets the "+1" that comes from the root not being anyone's child.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: n টি internal node-এর প্রত্যেকের k টি child। মোট child = **nk**। ছবিতে 2 × 3 = 6।
+   - ধাপ ২: Root ছাড়া প্রত্যেক node কারও না কারও child। তাই মোট node = nk + 1 (root-এর জন্য 1)। ছবিতে 7।
+   - ধাপ ৩: Leaf = মোট node − internal node = nk + 1 − n।
+   - ধাপ ৪: সাজালে হয়:
 
-   - Full k-ary tree with n internal nodes: total nodes = nk + 1, leaves = n(k − 1) + 1.
-   - Full binary tree: leaves L = I + 1, total = 2I + 1.
-   - This is a GATE CS 2007 question.
+   $$nk - n + 1 = n(k-1) + 1$$
+
+   ছবিতে মেলাই: 2 × (3 − 1) + 1 = 5। ঠিক আছে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   ছবির মান n = 2, k = 3 বসালে সঠিক সূত্রে 5 আসতে হবে।
+
+   - (a) (n-1)k+1 = 1 × 3 + 1 = 4। মেলে না।
+   - (b) nk = 6। এটি সব child-এর সংখ্যা, যার মধ্যে internal node-ও আছে।
+   - (c) n(k-1) = 4। Root যে কারও child নয়, সেই +1 বাদ পড়েছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - সূত্র ভুলে গেলে ছোট একটি tree এঁকে option-গুলোতে মান বসান।
+   - মোট node = nk + 1; leaf = n(k − 1) + 1।
+   - k = 2 বসালে leaf = n + 1, অর্থাৎ full binary tree-তে leaf = internal + 1।
+   - উল্টো প্রশ্ন: leaf 41, internal 10 হলে 41 = 10(k − 1) + 1, তাই k = 5।
 
    </blockquote>
    </details>
@@ -2755,28 +3619,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Search tree.** A balanced search tree cuts the remaining entries roughly in half at every step, so a lookup takes **O(log n)** time — logarithmic.
+   **সঠিক উত্তর: (b) Search tree।** Search tree-তে প্রতি ধাপে প্রায় অর্ধেক নাম বাদ পড়ে যায়, তাই খোঁজার সময় হয় logarithmic।
 
-   A **symbol table** is a data structure a compiler uses to store information about every identifier (variable, function, class name): its type, scope, memory location and so on. The compiler looks names up in it again and again, so the access time matters. The four classic ways to build it:
+   **আগে বেসিকটা বুঝি**
 
-   | Implementation | Lookup time | Note |
+   - **Symbol table** (প্রশ্নে "symbolic table"): compiler-এর একটি তালিকা। Program-এর প্রতিটি variable, function ইত্যাদির নাম, type, scope এখানে লেখা থাকে। Compiler বারবার এখানে নাম খোঁজে।
+   - **Access time:** একটি নাম খুঁজে পেতে কত ধাপ লাগে।
+   - **Logarithmic, O(log n):** data দ্বিগুণ হলে ধাপ বাড়ে মাত্র 1টি। প্রতি ধাপে বাকি data অর্ধেক হলে এমন হয়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ধরুন table-এ 1000টি নাম আছে।
+
+   - ধাপ ১: **Search tree**-তে প্রতিটি node-এ তুলনা করে হয় left-এ, নয় right-এ যাই। অন্য দিকটা আর দেখতে হয় না।
+   - ধাপ ২: তাই বাকি থাকে 1000, 500, 250, 125, ... এভাবে।
+   - ধাপ ৩: প্রায় 10 বার অর্ধেক করলেই 1-এ পৌঁছাই, কারণ 2^10 = 1024। এটাই log₂ n।
+
+   তুলনা:
+
+   | কীভাবে বানানো | একটি নাম খুঁজতে | 1000টি নামে আনুমানিক ধাপ |
    |---|---|---|
-   | Linear list (array / linked list) | O(n) | easy to code, slow |
-   | Self-organizing list | O(n) worst case | moves recently used names to the front |
-   | Search tree (balanced BST, AVL, etc.) | **O(log n)** | keeps names in sorted order |
-   | Hash table | O(1) on average | most common in real compilers |
+   | Linear list | O(n) | 1000 পর্যন্ত |
+   | Search tree (balanced) | **O(log n)** | প্রায় 10 |
+   | Hash table | গড়ে O(1) | প্রায় 1 |
 
-   Why the other options are wrong:
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(a) Linear list** — each search may scan the whole list: linear, O(n).
-   - **(c) Hash table** — the average access time is constant, O(1), not logarithmic (O(n) only in the worst case with many collisions).
-   - **(d) Self-organization list** — still a list, so the worst case remains O(n); it only helps when the same names are used often.
+   - (a) Linear list-এ একটার পর একটা দেখতে হয়, তাই linear, O(n)।
+   - (c) Hash table নাম থেকে হিসাব করে সরাসরি জায়গা বের করে। গড়ে O(1), মানে logarithmic-এর চেয়েও দ্রুত। প্রশ্ন "সবচেয়ে দ্রুত" চায়নি, চেয়েছে "logarithmic"।
+   - (d) Self-organizing list বেশি ব্যবহৃত নামকে সামনে আনে, তবু এটি list। খারাপ অবস্থায় O(n)।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - The symbol table is built and used in almost every compiler phase, starting from lexical analysis.
-   - Hash table = fastest average lookup; search tree = logarithmic and keeps keys ordered.
-   - A plain (unbalanced) BST can become a chain, so its worst case is O(n); balancing (AVL, red-black) keeps it O(log n).
+   - বাস্তব compiler-এ symbol table-এর জন্য **hash table** সবচেয়ে বেশি ব্যবহৃত।
+   - O(log n)-এর জন্য tree balanced থাকা চাই। এক দিকে হেলে পড়া BST-তে O(n) হয়ে যায়।
+   - Hash table-এ বেশি collision (দুই নাম একই ঘরে পড়া) হলে O(n) পর্যন্ত হতে পারে।
 
    </blockquote>
    </details>
@@ -2793,31 +3670,48 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) 0 or 1 or 2.** In a binary tree each node can have **at most two** children, so a node may have no child, one child, or two children.
+   **সঠিক উত্তর: (c) 0 or 1 or 2।** Binary tree-তে একটি node-এর child সর্বোচ্চ দুটি, তাই 0, 1, 2 তিনটিই চলে।
 
-   A **binary tree** is a tree in which every node has at most two children, called the **left child** and the **right child**. "At most two" is the key phrase:
+   **আগে বেসিকটা বুঝি**
 
-   - A node with **0** children is a **leaf**.
-   - A node with **1** child has only a left or only a right child.
-   - A node with **2** children has both.
+   **Tree**-তে node-গুলো উপরে-নিচে সাজানো থাকে। উপরের node হলো **parent**, তার ঠিক নিচে যুক্ত node হলো **child**।
 
-   Why the other options are wrong:
+   "Bi" মানে দুই। **Binary tree** মানে যেখানে প্রতিটি node-এর **সর্বোচ্চ** দুটি child: **left child** আর **right child**। "সর্বোচ্চ দুই" মানে "ঠিক দুই" নয়।
 
-   - **a) 2** — this describes only one special kind of node; if every node had exactly 2 children the tree would never end. (A *full* binary tree allows 0 or 2, never 1.)
-   - **b) 0** — that is only the leaf nodes.
-   - **d) Any number of children** — that is a general tree (or an n-ary tree), not a binary tree.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   একটি tree-তেই তিন রকম node দেখুন:
 
-   | Type of binary tree | Rule |
+   ```text
+           A
+          / \
+         B   C
+        /
+       D
+   ```
+
+   - A-এর child **2টি** (B, C)।
+   - B-এর child **1টি** (D)।
+   - C ও D-এর child **0টি**, এদের নাম **leaf**।
+
+   তিনটিই বৈধ, তাই উত্তর "0 or 1 or 2"।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 2: শুধু সর্বোচ্চ সংখ্যাটা বলে। প্রত্যেকের ঠিক 2টি child হলে tree কখনো শেষই হতো না।
+   - (b) 0: শুধু leaf-এর বেলায় সত্য।
+   - (d) Any number of children: এটা সাধারণ tree (general tree)-এর বৈশিষ্ট্য।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Binary tree-এর ধরন | শর্ত |
    |---|---|
-   | Full (strict / proper) | every node has 0 or 2 children |
-   | Complete | all levels full except maybe the last, which is filled from the left |
-   | Perfect | all internal nodes have 2 children and all leaves are on the same level |
-   | Skewed | every node has only one child (a chain) |
-   | Balanced (e.g. AVL) | left and right subtree heights differ by at most 1 |
+   | Full (strict) | প্রতিটি node-এর 0 বা 2 child, 1 চলবে না |
+   | Complete | শেষ level ছাড়া সব ভরা, শেষ level বাম থেকে ভরা |
+   | Perfect | সব internal node-এর 2 child, সব leaf একই level-এ |
+   | Skewed | সবার একটি করে child, দেখতে শিকলের মতো |
 
-   - Maximum nodes on level i = 2^i (root at level 0).
+   - Level i-তে সর্বোচ্চ node 2^i (root level 0)।
 
    </blockquote>
    </details>
@@ -2834,30 +3728,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) 4.** A node with at most 7 pointers can hold at most 6 keys. A B* tree keeps every non-root node at least **two-thirds full**, and two-thirds of 6 keys is **4**.
+   **সঠিক উত্তর: (c) 4।** একটি node-এ সর্বোচ্চ 6টি key ধরে, আর B\* tree-র নিয়মে node অন্তত তিন ভাগের দুই ভাগ ভরা থাকতে হয়।
 
-   A **B-tree** is a balanced search tree used for disk-based indexes; each node holds many keys. A node with p child pointers holds p − 1 keys, so here the **order** is 7 and the maximum is 6 keys per node.
+   **আগে বেসিকটা বুঝি**
 
-   - In an ordinary **B-tree**, every non-root node must be at least **half full**: minimum keys = ⌈7/2⌉ − 1 = 3.
-   - A **B\* tree** is a variant that, before splitting a full node, first shares keys with a neighbouring sibling, and splits two full nodes into three. Because of this, every non-root node stays at least **2/3 full**.
+   - **B-tree** জাতীয় tree-তে একটি node-এ অনেকগুলো **key** (খোঁজার মান) থাকে। Database-এর index বানাতে এগুলো লাগে।
+   - **Pointer** মানে নিচের child node-এর ঠিকানা। Key-গুলো দেয়ালের মতো, pointer-গুলো দেয়ালের মাঝের ঘরের মতো। 6টি দেয়াল দিলে ঘর হয় 7টি:
 
-   So the minimum keys in a B* tree leaf = ⌊(2 × 7 − 1)/3⌋ = ⌊13/3⌋ = **4** (the same as 2/3 of 6).
+   ```text
+    p1 | k1 | p2 | k2 | p3 | k3 | p4 | k4 | p5 | k5 | p6 | k6 | p7
+   ```
 
-   Why the other options are wrong:
+   তাই **key = pointer − 1**।
 
-   - **a) 6** — the **maximum** number of keys (7 − 1), not the minimum.
-   - **b) 3** — the minimum for an ordinary B-tree of order 7 (only half full). Some answer keys print this, but it ignores the B* two-thirds rule.
-   - **d) 7** — the number of pointers; a node can never hold as many keys as pointers.
+   - Node যেন প্রায় খালি না থাকে, তাই ন্যূনতম কতটা ভরা থাকবে তার নিয়ম আছে। সাধারণ B-tree-তে অন্তত **অর্ধেক**। **B\* tree**-তে অন্তত **2/3** (root বাদে)।
 
-   **Remember for the exam**
+   B\* tree এটা পারে কারণ node ভরে গেলেই সে ভাগ করে না। আগে পাশের node-এ কিছু key সরায়। পাশেরটাও ভরা থাকলে তখন 2টি ভরা node ভেঙে 3টি বানায়, প্রতিটি প্রায় 2/3 ভরা।
 
-   | Tree | Minimum fill of non-root nodes | Data stored in |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: সর্বোচ্চ pointer 7টি, তাই সর্বোচ্চ key = 7 − 1 = 6।
+   - ধাপ ২: B\* tree-তে অন্তত 2/3 ভরা চাই।
+   - ধাপ ৩: 6 × 2/3 = **4**। তাই leaf-এ অন্তত 4টি key।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 6 হলো **সর্বোচ্চ** key, সর্বনিম্ন নয়।
+   - (b) 3 হলো সাধারণ **B-tree**-র সর্বনিম্ন (6-এর অর্ধেক)। প্রশ্নে B\* বলা আছে, তাই এটি ফাঁদ।
+   - (d) 7 হলো pointer-এর সংখ্যা। Key সবসময় তার চেয়ে 1 কম।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Tree | Root ছাড়া node অন্তত কতটা ভরা | বৈশিষ্ট্য |
    |---|---|---|
-   | B-tree | 1/2 full (⌈m/2⌉ children) | all nodes |
-   | B+ tree | 1/2 full | leaves only; leaves are linked for range queries |
-   | B* tree | 2/3 full | all nodes; shares keys with siblings before splitting |
+   | B-tree | 1/2 | data সব node-এই থাকতে পারে |
+   | B+ tree | 1/2 | data শুধু leaf-এ, leaf-গুলো পরপর যুক্ত |
+   | B\* tree | 2/3 | ভাগ করার আগে পাশের node-এ key সরায় |
 
-   - Order m: at most m children and m − 1 keys per node.
+   - সর্বোচ্চ m টি pointer থাকলে সর্বোচ্চ key m − 1।
+   - B-tree-তে সর্বনিম্ন key = ⌈m/2⌉ − 1। m = 7 হলে 4 − 1 = 3।
 
    </blockquote>
    </details>
@@ -2874,32 +3783,49 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) Tree.** A tree stores data as parent–child links, which is exactly what a **hierarchy** is (one boss with many staff, one folder with many sub-folders).
+   **সঠিক উত্তর: (d) Tree।** উপর-নিচের সম্পর্ক, যেমন boss আর তার অধীনের লোক, tree-র parent-child গঠনে সরাসরি বসে যায়।
 
-   A **tree** is a *non-linear* data structure. It has one top node called the **root**. Every other node has exactly one **parent** and may have zero or more **children**. Nodes with no children are **leaves**. Because each element can branch into many below it, a tree naturally shows levels of rank or containment.
+   **আগে বেসিকটা বুঝি**
 
-   Real examples of hierarchies stored as trees:
+   **Hierarchical relationship** মানে ধাপে ধাপে উপর-নিচ সম্পর্ক। একজনের অধীনে কয়েকজন, তাদের প্রত্যেকের অধীনে আবার কয়েকজন। যেমন অফিসে:
 
-   - File system: folders inside folders.
-   - Organisation chart: CEO → managers → staff.
-   - HTML/XML document (the DOM tree).
-   - Family tree, table of contents of a book.
+   ```text
+               MD
+             /    \
+          GM-1    GM-2
+         /    \      \
+     Officer Officer Officer
+   ```
 
-   Why the other options are wrong:
+   **Tree** ঠিক এই আকারের data structure:
 
-   - **a) Stack** — linear, LIFO (Last In, First Out); one element after another, no branching.
-   - **b) Queue** — linear, FIFO (First In, First Out); also no parent–child relation.
-   - **c) List** — linear sequence; each element has only a next (and maybe previous) neighbour.
+   - সবার উপরে একটি node: **root** (এখানে MD)।
+   - Root ছাড়া প্রত্যেকের একজনই **parent**।
+   - একজনের অনেক **child** থাকতে পারে।
+   - যার child নেই, সে **leaf**।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Data structure | Type | Represents |
-   |---|---|---|
-   | Array, list, stack, queue | Linear | sequence of items |
-   | Tree | Non-linear | hierarchy (one parent per node) |
-   | Graph | Non-linear | network (any node can link to any node) |
+   - ধাপ ১: Hierarchy বোঝাতে এক element-এর নিচে **একাধিক** element রাখার সুযোগ চাই।
+   - ধাপ ২: Stack, queue, list-এ প্রত্যেকের পরে বড়জোর একজন থাকে। শাখা বানানো যায় না।
+   - ধাপ ৩: Tree-তে শাখা হয়। তাই উত্তর **Tree**।
 
-   - A tree with n nodes has exactly n − 1 edges and no cycles.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Stack বইয়ের গাদার মতো, শেষে রাখা জিনিস আগে ওঠে (LIFO)।
+   - (b) Queue মানুষের লাইনের মতো, আগে এলে আগে যায় (FIFO)।
+   - (c) List একটার পর একটা সাজানো element।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Data structure | কী বোঝায় |
+   |---|---|
+   | Array, list, stack, queue | একটানা সারি (linear) |
+   | Tree | hierarchy, প্রত্যেকের এক parent (non-linear) |
+   | Graph | network, যে কেউ যে কারও সাথে যুক্ত (non-linear) |
+
+   - বাস্তব উদাহরণ: folder-এর ভেতর folder, HTML page-এর DOM, বংশতালিকা, বইয়ের সূচিপত্র।
+   - n টি node-এর tree-তে edge n − 1টি, কোনো cycle নেই।
 
    </blockquote>
    </details>
@@ -2916,39 +3842,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c. 4.** Rebuilding the tree from its post-order and in-order lists gives the root-to-leaf path 1 → 2 → 4 → 6 → 8 (or 9). That path has 4 edges, so the height is **4**.
+   **সঠিক উত্তর: (c) 4।** Tree-টি আঁকলে root থেকে সবচেয়ে নিচের node পর্যন্ত নামতে 4টি edge পার হতে হয়।
 
-   **Key idea:** the **last** element of a post-order list is the root. Find that root in the in-order list: everything to its left is the left subtree, everything to its right is the right subtree. Repeat on each part.
+   **আগে বেসিকটা বুঝি**
 
-   - Step 1: post-order ends with **1** → root = 1. In-order 8, 6, 9, 4, 7, 2, 5 | **1** | 3 → left part {8,6,9,4,7,2,5}, right part {3}.
-   - Step 2: left part's post-order is 8, 9, 6, 7, 4, 5, **2** → root = 2. In-order 8, 6, 9, 4, 7 | **2** | 5.
-   - Step 3: next post-order 8, 9, 6, 7, **4** → root = 4. In-order 8, 6, 9 | **4** | 7.
-   - Step 4: post-order 8, 9, **6** → root = 6, with left child 8 and right child 9.
+   দুটি তালিকা দেওয়া আছে, tree নেই। আগে tree বানাতে হবে।
 
-   ```text
-   level 0            1
-                    /   \
-   level 1         2     3
-                 /   \
-   level 2      4     5
-               / \
-   level 3    6   7
-             / \
-   level 4  8   9
-   ```
+   - **Post-order** (Left, Right, Root): 8, 9, 6, 7, 4, 5, 2, 3, 1। Root সবার **শেষে**। তাই যেকোনো অংশের শেষ মানটি সেই অংশের root।
+   - **In-order** (Left, Root, Right): 8, 6, 9, 4, 7, 2, 5, 1, 3। Root-এর বামের সবাই left subtree, ডানের সবাই right subtree।
+   - **Height:** root থেকে সবচেয়ে দূরের leaf পর্যন্ত **edge**-এর সংখ্যা।
 
-   The deepest nodes, 8 and 9, are at level 4. Height = number of edges on the longest root-to-leaf path = **4**.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Why the other options are wrong:
+   প্রতি ধাপে একই কাজ: post-order-এর শেষ মান নিন, in-order-এ সেটি খুঁজে দুই ভাগ করুন।
 
-   - **a. 2** and **b. 3** — too small; they stop before reaching nodes 8 and 9.
-   - **d. 1** — that would be a root with only children and no grandchildren.
+   | ধাপ | Post-order অংশ | Root | In-order ভাগ |
+   |---|---|---|---|
+   | ১ | 8, 9, 6, 7, 4, 5, 2, 3, **1** | 1 | left: 8 6 9 4 7 2 5; right: 3 |
+   | ২ | 8, 9, 6, 7, 4, 5, **2** | 2 | left: 8 6 9 4 7; right: 5 |
+   | ৩ | 8, 9, 6, 7, **4** | 4 | left: 8 6 9; right: 7 |
+   | ৪ | 8, 9, **6** | 6 | left: 8; right: 9 |
 
-   **Remember for the exam**
+   ![তালিকা দুটি থেকে বানানো tree; সবুজ পথ 1, 2, 4, 6, 8](images/data-structure-post-in-height-4-0073.svg)
+   *সবুজ পথের edge গুনুন।*
 
-   - Post-order: root is **last**. Pre-order: root is **first**. In-order splits left and right.
-   - In-order + pre-order, or in-order + post-order, gives a **unique** binary tree.
-   - If height is counted in levels instead of edges, this tree would be 5.
+   - ধাপ ৫: সবচেয়ে লম্বা পথ 1 → 2 → 4 → 6 → 8। Edge 4টি, তাই height = **4**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 2 আসে node 4 পর্যন্ত গিয়ে থামলে।
+   - (b) 3 আসে node 6 পর্যন্ত গিয়ে থামলে। তার নিচে 8 ও 9 আছে।
+   - (d) 1 হতো শুধু root আর তার child থাকলে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Post-order: root শেষে। Pre-order: root শুরুতে। In-order: left-right ভাগ দেখায়।
+   - In-order-এর সাথে post-order বা pre-order থাকলে tree একটিই হয়।
+   - কিছু বই height গোনে level দিয়ে, তখন এই tree-র height 5। এখানে 5 option-এ নেই, তাই edge দিয়ে গোনাই উদ্দেশ্য।
 
    </blockquote>
    </details>
@@ -2965,35 +3895,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) 10, 30, 20, 50, 70, 60, 40.** Treating the tree as a binary search tree (as the values suggest), the root 40 has {20, 10, 30} on the left and {60, 50, 70} on the right. Post-order visits Left → Right → Root.
+   **সঠিক উত্তর: (b) 10,30,20,50,70,60,40।** Post-order-এ root 40 সবার শেষে আসে, আর তার আগে পুরো left অংশ, তারপর পুরো right অংশ।
 
-   In **pre-order** (Root → Left → Right) the first value is the root, so the root is **40**. For a **binary search tree (BST)**, smaller keys go left and larger keys go right. Working the same way inside each part:
+   **আগে বেসিকটা বুঝি**
 
-   - Left part 20, 10, 30 → root 20, left child 10, right child 30.
-   - Right part 60, 50, 70 → root 60, left child 50, right child 70.
+   - **Pre-order:** Root, Left, Right। তাই তালিকার প্রথম মান **40** হলো root।
+   - **Post-order:** Left, Right, Root।
 
-   ```text
-             40
-           /    \
-         20      60
-        /  \    /  \
-      10   30  50   70
-   ```
+   একটি সমস্যা আছে: শুধু pre-order দিয়ে সাধারণ binary tree নিশ্চিত করা যায় না। প্রশ্নে "binary tree" লেখা, কিন্তু মানগুলো দেখলে বোঝা যায় এটি **binary search tree (BST)** ধরা হয়েছে: ছোট মান left-এ, বড় মান right-এ। এই নিয়ম জানা থাকলে pre-order একাই যথেষ্ট।
 
-   **Post-order** (Left → Right → Root): left subtree 10, 30, 20 → right subtree 50, 70, 60 → root 40 = **10, 30, 20, 50, 70, 60, 40**.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Note: the question says "binary tree"; pre-order alone fixes the tree only when we also know it is a BST, which is the intended reading.
+   40, 20, 10, 30, 60, 50, 70 থেকে tree বানাই:
 
-   Why the other options are wrong:
+   - ধাপ ১: Root = 40।
+   - ধাপ ২: 40-এর চেয়ে ছোট 20, 10, 30 যায় left-এ। এই অংশের প্রথম মান 20, তাই 20 এর root; left-এ 10, right-এ 30।
+   - ধাপ ৩: 40-এর চেয়ে বড় 60, 50, 70 যায় right-এ। এর root 60; left-এ 50, right-এ 70।
 
-   - **a) 10, 20, 30, 40, 50, 60, 70** — sorted, so this is the **in-order** list.
-   - **c) 40, 20, 60, 10, 30, 50, 70** — the **level-order** list (level by level).
-   - **d) 70, 50, 60, 30, 10, 20, 40** — puts the right subtree first; not post-order.
+   ![Root 40, left-এ 20 (10, 30), right-এ 60 (50, 70); লাল সংখ্যায় post-order ক্রম](images/data-structure-bst-postorder-seven-0074.svg)
+   *লাল সংখ্যা ধরে 1 থেকে 7 পড়ুন।*
 
-   **Remember for the exam**
+   - ধাপ ৪: Left subtree: 10, 30, 20।
+   - ধাপ ৫: Right subtree: 50, 70, 60।
+   - ধাপ ৬: Root: 40।
+   - ফল: **10, 30, 20, 50, 70, 60, 40**।
 
-   - Pre-order of a BST alone is enough to rebuild it, because in-order is just the sorted keys.
-   - Post-order: root last; pre-order: root first; in-order of a BST: sorted.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) ছোট থেকে বড় সাজানো, তাই এটি **in-order**।
+   - (c) 40, তারপর 20 ও 60, তারপর নিচের চারটি: এটি **level order**।
+   - (d) শেষে 40 আছে ঠিকই, কিন্তু right অংশ আগে এসেছে। এটি আসলে pre-order তালিকার হুবহু উল্টো।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Post-order খুঁজতে হলে আগে দেখুন কোন option-এর **শেষে** root আছে। এখানে (b) ও (d), তারপর left অংশ আগে কি না দেখলেই উত্তর।
+   - BST-এর in-order = সাজানো মান, তাই BST-এর শুধু pre-order বা শুধু post-order জানলেই tree আঁকা যায়।
 
    </blockquote>
    </details>
@@ -3010,34 +3946,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) AVL tree.** In an AVL tree, for **every** node, the heights of the left and right subtrees differ by at most 1. This difference is called the **balance factor**.
+   **সঠিক উত্তর: (c) AVL tree।** AVL tree-র মূল শর্তই হলো প্রতিটি node-এর দুই পাশের height-এর পার্থক্য 1-এর বেশি হতে পারবে না।
 
-   An **AVL tree** (named after its inventors Adelson-Velsky and Landis) is a **self-balancing binary search tree**. For each node:
+   **আগে বেসিকটা বুঝি**
 
-   Balance factor = height(left subtree) − height(right subtree), and it must be **−1, 0 or +1**.
+   - **Subtree:** একটি node-এর left বা right দিকের পুরো অংশ।
+   - **Height:** সেই অংশে সবচেয়ে নিচ পর্যন্ত কতটা নামা যায়।
+   - **BST:** যে tree-তে ছোট মান left-এ, বড় মান right-এ। এতে সমস্যা হলো, 10, 20, 30 পরপর ঢোকালে এক দিকে লম্বা শিকল হয়ে যায়, খোঁজা ধীর হয়।
 
-   After an insertion or deletion, if any node's balance factor becomes +2 or −2, the tree fixes itself with **rotations**. This keeps the height about log n, so search, insert and delete all take **O(log n)** time.
+   **AVL tree** এই সমস্যার সমাধান: এটি নিজে নিজে balance ঠিক রাখা BST। প্রতিটি node-এর জন্য একটি হিসাব রাখে:
 
-   ![An AVL tree with the balance factor written above each node, all values being -1, 0 or +1](images/data-structure-avl-tree-balance-factors.webp)
-   *Figure: An AVL tree with balance factors on each node. Source: GeeksforGeeks.*
+   $$\text{balance factor} = \text{left height} - \text{right height}$$
 
-   Why the other options are wrong:
+   এর মান হতে হবে **−1, 0 বা +1**।
 
-   - **a) Binary tree** — only limits children to two; heights can differ by any amount.
-   - **b) BST** — orders keys (left < root < right) but has no balance rule; inserting sorted keys makes a chain of height n − 1.
-   - **d) Binary Heap** — a complete binary tree with a heap order (parent ≥ or ≤ children); its rule is about values and shape, not a balance factor on every node.
+   ![বামে AVL tree, সব balance factor −1, 0 বা +1; ডানে 30, 20, 10-এর শিকল, যেখানে 30-এর balance factor +2](images/data-structure-avl-vs-unbalanced-0075.svg)
+   *ডানের লাল node-টি দেখুন: পার্থক্য 2, তাই এটি AVL নয়।*
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Imbalance case | Fix |
+   - ধাপ ১: প্রশ্নের শর্ত: left ও right height-এর পার্থক্য 1-এর বেশি নয়।
+   - ধাপ ২: এটাই balance factor −1, 0, +1 হওয়ার শর্ত।
+   - ধাপ ৩: তাই উত্তর **AVL tree**। শর্ত ভাঙলে (+2 বা −2) tree নিজেকে ঘুরিয়ে ঠিক করে, এর নাম **rotation**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Binary tree শুধু বলে child সর্বোচ্চ 2টি। Height নিয়ে কোনো শর্ত নেই।
+   - (b) BST শুধু ছোট-বড়র ক্রম মানে, balance মানে না।
+   - (d) Binary heap-এর সংজ্ঞা হলো complete tree + parent-child মানের ক্রম। এতে balance factor-এর ধারণা নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | গোলমাল কোথায় | সমাধান |
    |---|---|
-   | LL (left-left) | single right rotation |
-   | RR (right-right) | single left rotation |
-   | LR (left-right) | left rotation, then right rotation |
-   | RL (right-left) | right rotation, then left rotation |
+   | LL | একটি right rotation |
+   | RR | একটি left rotation |
+   | LR | আগে left, পরে right rotation |
+   | RL | আগে right, পরে left rotation |
 
-   - Other self-balancing trees: red-black tree, splay tree, B-tree.
-   - AVL is more strictly balanced than red-black, so lookups are slightly faster but insertions need more rotations.
+   - নাম এসেছে আবিষ্কারক **A**delson-**V**elsky ও **L**andis থেকে (1962)।
+   - Search, insert, delete সব সময়ই O(log n)।
 
    </blockquote>
    </details>
@@ -3054,33 +4002,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) 2^{n+1}-1.** A completely filled binary tree of height n has levels 0 to n, holding 1, 2, 4, …, 2^n nodes, which add up to **2^(n+1) − 1**.
+   **সঠিক উত্তর: (D) 2^{n+1}-1।** প্রতিটি level পুরো ভরা থাকলে node দ্বিগুণ হতে হতে নামে, আর সব যোগ করলে এই সংখ্যাটাই হয়।
 
-   A binary tree of height n has n + 1 levels (level 0 to level n), when height is counted in edges. Level i can hold at most 2^i nodes. When every level is completely full:
+   **আগে বেসিকটা বুঝি**
 
-   $1 + 2 + 4 + \dots + 2^n = 2^{n+1} - 1$
+   - **Binary tree:** প্রতিটি node-এর সর্বোচ্চ 2টি child। তাই প্রতি level-এ node আগের level-এর সর্বোচ্চ **দ্বিগুণ**।
+   - **Height n:** root থেকে সবচেয়ে নিচের node পর্যন্ত n টি edge। Level হয় 0 থেকে n পর্যন্ত, মোট n + 1টি।
 
-   For example, height 2 → 1 + 2 + 4 = 7 = 2³ − 1.
+   Height 2-এর একটি পুরো ভরা tree:
 
-   Strictly, a **complete** binary tree only needs every level full except possibly the last, which is filled from the left. So it can have anywhere from 2^n to 2^(n+1) − 1 nodes. The question intends the fully filled case (a *perfect* binary tree), so the expected answer is the maximum, 2^(n+1) − 1.
+   ![Height 2-এর ভরা binary tree; level 0-তে 1টি, level 1-এ 2টি, level 2-তে 4টি node](images/data-structure-perfect-tree-level-count-0076.svg)
+   *প্রতি level-এর রং আলাদা: 1, 2, 4।*
 
-   Why the other options are wrong:
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **A) n** — one node per level; that is a skewed tree (and even that would have n + 1 nodes).
-   - **B) 2^n** — this is the number of nodes on the **last level** alone (level n), or the minimum for a complete tree.
-   - **C) 2^(n−1)** — the node count of level n − 1 only.
+   - ধাপ ১: Height 0: 1টি node = 2¹ − 1
+   - ধাপ ২: Height 1: 1 + 2 = 3 = 2² − 1
+   - ধাপ ৩: Height 2: 1 + 2 + 4 = 7 = 2³ − 1
+   - ধাপ ৪: ধরন পরিষ্কার: height-এর সাথে 1 যোগ করে 2-এর power, তারপর 1 বিয়োগ।
 
-   **Remember for the exam**
+   $$1 + 2 + 4 + \dots + 2^n = 2^{n+1} - 1$$
 
-   | Quantity (height h in edges) | Formula |
+   **একটি সতর্কতা:** আধুনিক সংজ্ঞায় **complete** binary tree-র শেষ level পুরো ভরা না-ও হতে পারে (বাম থেকে ভরলেই চলে)। তখন node হতে পারে 2^n থেকে 2^(n+1) − 1 পর্যন্ত। প্রশ্নে "complete" বলতে **পুরো ভরা** tree বোঝানো হয়েছে, আজকাল যাকে **perfect** binary tree বলে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   n = 2 বসিয়ে দেখুন, সঠিক উত্তর 7।
+
+   - (A) n = 2। অনেক কম।
+   - (B) 2^n = 4। এটি শুধু **শেষ level**-এর node।
+   - (C) 2^{n-1} = 2। এটি শেষের আগের level-এর node।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | কী চাওয়া হলো (height h, edge দিয়ে) | সূত্র |
    |---|---|
-   | Max nodes on level i | 2^i |
-   | Max nodes in tree of height h | 2^(h+1) − 1 |
-   | Min nodes in tree of height h | h + 1 |
-   | Leaves of a perfect tree of height h | 2^h |
-   | Height of a complete tree with N nodes | ⌊log₂ N⌋ |
+   | Level i-তে সর্বোচ্চ node | 2^i |
+   | পুরো tree-তে সর্বোচ্চ node | 2^(h+1) − 1 |
+   | পুরো tree-তে সর্বনিম্ন node | h + 1 |
+   | Perfect tree-তে leaf | 2^h |
 
-   - If height is counted in levels (root = 1), max nodes = 2^h − 1.
+   - Height যদি level দিয়ে গোনা হয় (root = 1), সর্বোচ্চ node 2^h − 1।
 
    </blockquote>
    </details>
@@ -3097,33 +4059,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 2ⁿ⁺¹ − 1.** A completely filled binary tree of height n has levels 0 to n, holding 1, 2, 4, …, 2^n nodes, which add up to **2^(n+1) − 1**.
+   **সঠিক উত্তর: (d) 2ⁿ⁺¹ − 1।** Level 0 থেকে level n পর্যন্ত সব ঘর ভরা থাকলে মোট node হয় এতগুলো।
 
-   A binary tree of height n has n + 1 levels (level 0 to level n), when height is counted in edges. Level i can hold at most 2^i nodes. When every level is completely full:
+   **আগে বেসিকটা বুঝি**
 
-   $1 + 2 + 4 + \dots + 2^n = 2^{n+1} - 1$
+   **Binary tree**-তে একজনের সর্বোচ্চ দুটি child। তাই উপর থেকে নামলে node হয় 1, 2, 4, 8, ... এভাবে দ্বিগুণ।
 
-   For example, height 2 → 1 + 2 + 4 = 7 = 2³ − 1.
+   **Height n** মানে root থেকে একদম নিচে নামতে n টি edge (দাগ) পার হতে হয়। Root নিজে level 0-তে, তাই level মোট n + 1টি।
 
-   Strictly, a **complete** binary tree only needs every level full except possibly the last, which is filled from the left. So it can have anywhere from 2^n to 2^(n+1) − 1 nodes. The question intends the fully filled case (a *perfect* binary tree), so the expected answer is the maximum, 2^(n+1) − 1.
+   ![Height 2-এর ভরা tree: 1 + 2 + 4 = 7টি node](images/data-structure-perfect-tree-level-count-0076.svg)
+   *এখানে n = 2। তিনটি level, মোট 7টি node।*
 
-   Why the other options are wrong:
+   প্রশ্নে "complete" দিয়ে সব level ভরা tree বোঝানো হয়েছে, যার এখনকার প্রচলিত নাম **perfect binary tree**। কড়া সংজ্ঞায় complete tree-র শেষ level আংশিক ভরা থাকতে পারে, তখন node একটি নির্দিষ্ট সংখ্যা না হয়ে 2ⁿ থেকে 2ⁿ⁺¹ − 1-এর মধ্যে থাকে।
 
-   - **(a) n** — one node per level; that is a skewed tree (and even that would have n + 1 nodes).
-   - **(b) 2^n** — this is the number of nodes on the **last level** alone (level n), or the minimum for a complete tree.
-   - **(c) 2^(n−1)** — the node count of level n − 1 only.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   যোগফলটা সহজে বের করার কৌশল:
 
-   | Quantity (height h in edges) | Formula |
-   |---|---|
-   | Max nodes on level i | 2^i |
-   | Max nodes in tree of height h | 2^(h+1) − 1 |
-   | Min nodes in tree of height h | h + 1 |
-   | Leaves of a perfect tree of height h | 2^h |
-   | Height of a complete tree with N nodes | ⌊log₂ N⌋ |
+   - ধাপ ১: S = 1 + 2 + 4 + ... + 2ⁿ
+   - ধাপ ২: দুই পাশে 2 গুণ: 2S = 2 + 4 + ... + 2ⁿ + 2ⁿ⁺¹
+   - ধাপ ৩: দ্বিতীয়টি থেকে প্রথমটি বিয়োগ করলে মাঝের সব কাটা যায়: S = 2ⁿ⁺¹ − 1
+   - ধাপ ৪: যাচাই: n = 2 হলে 2³ − 1 = 7। ছবিতেও 7টি।
 
-   - If height is counted in levels (root = 1), max nodes = 2^h − 1.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) n: সবচেয়ে রোগা tree-তেও n + 1টি node লাগে, তাই n কখনোই হয় না।
+   - (b) 2ⁿ: শুধু শেষ level-এর node, অর্থাৎ leaf-এর সংখ্যা।
+   - (c) 2ⁿ⁻¹: শেষের ঠিক আগের level-এর node।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - পুরো ভরা tree-তে মোট node = 2 × leaf − 1। n = 2 হলে 2 × 4 − 1 = 7।
+   - প্রশ্নে "height" না বলে "N **level**" বললে উত্তর 2ᴺ − 1। এই দুটির পার্থক্যেই বেশি ভুল হয়।
+   - N টি node-এর complete tree-র height = ⌊log₂ N⌋।
 
    </blockquote>
    </details>
@@ -3140,30 +4108,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) AVL tree.** An AVL tree requires that, at **every** node, the heights of the left and right subtrees differ by no more than 1.
+   **সঠিক উত্তর: (c) AVL tree।** এই tree প্রতিটি node-এ খেয়াল রাখে যেন এক পাশ অন্য পাশের চেয়ে 1-এর বেশি লম্বা না হয়।
 
-   An **AVL tree** (from its inventors Adelson-Velsky and Landis, 1962) is the first **self-balancing binary search tree**. For each node it stores a **balance factor**:
+   **আগে বেসিকটা বুঝি**
 
-   Balance factor = height(left subtree) − height(right subtree) ∈ {−1, 0, +1}
+   একটি node-এর দুই পাশ আছে: left subtree ও right subtree। কোন পাশ কত গভীর, সেটাই তার **height**। দাঁড়িপাল্লার মতো ভাবুন: দুই পাশ কাছাকাছি থাকলে tree **balanced**।
 
-   When an insertion or deletion makes some balance factor +2 or −2, the tree repairs itself with **rotations** (LL, RR, LR, RL). Because the tree stays balanced, its height is O(log n), so search, insert and delete all run in **O(log n)** time, even in the worst case.
+   Balanced থাকা দরকার কেন? খোঁজার সময় আমরা উপর থেকে নিচে নামি। Tree যত খাটো, ধাপ তত কম।
 
-   Why the other options are wrong:
+   **AVL tree** এমন BST (ছোট বামে, বড় ডানে), যেখানে প্রতিটি node-এ:
 
-   - **(a) Binary tree** — only says each node has at most two children; no height rule.
-   - **(b) Binary Search Tree** — keeps left < root < right ordering, but it can become badly unbalanced (sorted input gives a chain), making search O(n).
-   - **(d) Binary Heap** — a complete binary tree with parent ≥ (or ≤) children; it controls value order and shape, not a per-node height difference.
+   **balance factor** = left height − right height = −1, 0 বা +1
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Tree | Balance rule | Search (worst) |
+   ![বামে balanced AVL tree, ডানে এক দিকে হেলে পড়া tree যার উপরের node-এর balance factor +2](images/data-structure-avl-vs-unbalanced-0075.svg)
+   *বাম ও ডানের লাল সংখ্যাগুলো তুলনা করুন।*
+
+   - ধাপ ১: বামের tree-তে 20-এর left height 2, right height 1। পার্থক্য 1, তাই চলবে।
+   - ধাপ ২: ডানের tree-তে 30-এর left height 2, right height 0। পার্থক্য 2, তাই চলবে না।
+   - ধাপ ৩: "differ by not more than 1" শর্তটি AVL tree-র সংজ্ঞা থেকেই নেওয়া।
+
+   (এখানে height গোনা হয়েছে level দিয়ে: একটি node = 1, খালি পাশ = 0।)
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Binary tree-তে শর্ত একটাই: child সর্বোচ্চ দুটি।
+   - (b) Binary Search Tree-তে শর্ত মানের ক্রম নিয়ে। সাজানো data ঢোকালে এটি পুরো হেলে পড়তে পারে।
+   - (d) Binary Heap-এ শর্ত হলো parent-এর মান child-এর চেয়ে বড় (বা ছোট), আর level-গুলো বাম থেকে ভরা। এর পরিচয় height-এর পার্থক্য দিয়ে হয় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Tree | Balance-এর নিয়ম | সবচেয়ে খারাপ search |
    |---|---|---|
-   | BST | none | O(n) |
-   | AVL | height difference ≤ 1 at every node | O(log n) |
-   | Red-black | longest path ≤ 2 × shortest path | O(log n) |
-   | Splay | none, but recently used keys move to root | O(log n) amortised |
+   | BST | নেই | O(n) |
+   | AVL | প্রতিটি node-এ পার্থক্য ≤ 1 | O(log n) |
+   | Red-black | সবচেয়ে লম্বা পথ ≤ সবচেয়ে ছোট পথের 2 গুণ | O(log n) |
 
-   - Minimum nodes in an AVL tree of height h: N(h) = N(h−1) + N(h−2) + 1.
+   - AVL red-black-এর চেয়ে বেশি কড়া balanced, তাই search একটু দ্রুত; কিন্তু insert ও delete-এ rotation বেশি লাগতে পারে।
+   - AVL (1962) হলো প্রথম উদ্ভাবিত self-balancing BST।
 
    </blockquote>
    </details>
@@ -3180,35 +4163,49 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) 2n & 2n+1.** When a binary tree is stored in an array starting at index 1, the node at index n has its **left child at 2n** and its **right child at 2n + 1**.
+   **সঠিক উত্তর: (a) 2n & 2n+1।** Root-কে 1 নম্বর ঘরে রাখলে n নম্বর node-এর left child পড়ে 2n ঘরে, right child ঠিক তার পরের ঘরে।
 
-   In the **array representation**, the tree is stored level by level, left to right: the root goes in index 1, its two children in 2 and 3, their children in 4, 5, 6, 7, and so on. Because each level doubles in size, simple arithmetic gives the links — no pointers are needed:
+   **আগে বেসিকটা বুঝি**
 
-   - Left child of n = **2n**
-   - Right child of n = **2n + 1**
-   - Parent of n = **⌊n/2⌋**
+   Tree সাধারণত pointer দিয়ে বানানো হয়। তবে **array** দিয়েও রাখা যায়: উপর থেকে নিচে, প্রতি level-এ বাম থেকে ডানে node-গুলোকে নম্বর দিন, আর সেই নম্বরের ঘরে রাখুন।
 
-   Example: root A at index 1 → children at 2 and 3. Node at index 3 → children at 6 and 7, parent at 1.
+   - Root: ঘর 1
+   - তার দুই child: ঘর 2, 3
+   - পরের level: ঘর 4, 5, 6, 7
 
-   If the array starts at index **0** instead, the formulas shift by one: left = 2i + 1, right = 2i + 2, parent = ⌊(i − 1)/2⌋. The figure below uses 0-based indexing.
+   ![সাত node-এর tree আর তার নিচে 1 থেকে 7 index-এর array; B-এর index 2, তার child D ও E-র index 4 ও 5](images/data-structure-tree-in-array-one-based-0079.svg)
+   *লাল সংখ্যাগুলো index। সবুজ B আর তার দুই child দেখুন।*
 
-   ![A binary heap stored in an array with 0-based indices, showing left child at 2i+1, right child at 2i+2 and parent at (i-1)/2](images/data-structure-binary-heap-array-representation.webp)
-   *Figure: Array representation of a binary tree (0-based indices). Source: GeeksforGeeks.*
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Why the other options are wrong:
+   - ধাপ ১: ছবি থেকে লিখি, কার child কোথায়:
 
-   - **b) 2n & 2-n** — 2 − n becomes zero or negative for most nodes, which is not a valid index.
-   - **c) (n+1)2** — a single position, but a node has two children.
-   - **d) 2n & 2n-1** — 2n − 1 is a position on the parent's own side (for n = 2 it is 3, the sibling of node 2), not a child.
+   | Node-এর index n | Left child | Right child |
+   |---|---|---|
+   | 1 | 2 | 3 |
+   | 2 | 4 | 5 |
+   | 3 | 6 | 7 |
 
-   **Remember for the exam**
+   - ধাপ ২: Left child সবসময় n-এর দ্বিগুণ: **2n**।
+   - ধাপ ৩: Right child তার পরেরটি: **2n + 1**।
 
-   | Indexing | Left child | Right child | Parent |
+   কারণটা সহজ: n-এর আগের প্রতিটি node আগে নিজের 2টি করে child-এর জায়গা নিয়ে ফেলে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) 2-n: n = 3 হলে −1 হয়, এমন ঘরই নেই।
+   - (c) (n+1)2: এটি একটিমাত্র সংখ্যা, অথচ child দুটি। n = 2 হলে 6, যা C-র child।
+   - (d) 2n-1: n = 2 হলে 3, যা B-র ভাই C, child নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Index শুরু | Left child | Right child | Parent |
    |---|---|---|---|
-   | 1-based | 2n | 2n + 1 | ⌊n/2⌋ |
-   | 0-based | 2i + 1 | 2i + 2 | ⌊(i − 1)/2⌋ |
+   | 1 থেকে | 2n | 2n + 1 | ⌊n/2⌋ |
+   | 0 থেকে | 2i + 1 | 2i + 2 | ⌊(i − 1)/2⌋ |
 
-   - Array form suits **complete** trees (heaps) with no gaps; a skewed tree wastes a lot of space.
+   - প্রশ্নে index কোথা থেকে শুরু তা না বললে option দেখে বুঝুন। এখানে 2n + 2 নেই, তাই 1 থেকে শুরু।
+   - Complete tree বা heap-এর জন্য array ভালো। হেলে পড়া tree-তে অনেক ঘর খালি পড়ে থাকে।
 
    </blockquote>
    </details>
@@ -3225,31 +4222,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) 2^N - 1.** If the levels are counted 1 to N, level i can hold at most 2^(i−1) nodes, and filling all N levels gives 1 + 2 + 4 + … + 2^(N−1) = **2^N − 1** nodes.
+   **সঠিক উত্তর: (b) 2^N - 1।** N টি level-এর সব ঘর ভরে দিলে মোট node হয় এতগুলো।
 
-   In a binary tree each node has at most 2 children, so each level can hold at most twice as many nodes as the level above it:
+   **আগে বেসিকটা বুঝি**
 
-   | Level | Max nodes |
-   |---|---|
-   | 1 (root) | 1 |
-   | 2 | 2 |
-   | 3 | 4 |
-   | N | 2^(N−1) |
+   **Binary tree**-তে প্রতিটি node-এর child সর্বোচ্চ 2টি। তাই এক level নিচে নামলেই ঘর দ্বিগুণ হয়।
 
-   Adding them up is a geometric series: $1 + 2 + 4 + \dots + 2^{N-1} = 2^N - 1$. For example, 3 levels → 1 + 2 + 4 = 7 = 2³ − 1. A tree where all N levels are completely full is called a **perfect binary tree**.
+   **Level** মানে তলা। এখানে "N levels" বলা আছে, মানে মোট N টি তলা। Root-এর তলাটি 1 নম্বর।
 
-   Why the other options are wrong:
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **a) 2^N** — one more than possible; that is the number of nodes on the next level (level N + 1).
-   - **c) 2^{N-1} - 1** — the maximum for N − 1 levels, one level short.
-   - **d) N^2** — a square, not a doubling pattern; for N = 3 it gives 9, but only 7 nodes fit.
+   - ধাপ ১: প্রতি level-এ সর্বোচ্চ কত node, আর এ পর্যন্ত মোট কত, লিখে ফেলি:
 
-   **Remember for the exam**
+   | Level | এই level-এ সর্বোচ্চ | এ পর্যন্ত মোট | মোটকে 2-এর power দিয়ে |
+   |---|---|---|---|
+   | 1 (root) | 1 | 1 | 2¹ − 1 |
+   | 2 | 2 | 3 | 2² − 1 |
+   | 3 | 4 | 7 | 2³ − 1 |
+   | 4 | 8 | 15 | 2⁴ − 1 |
 
-   - With N **levels** (root = level 1): max nodes = 2^N − 1, max on level i = 2^(i−1).
-   - With **height h** in edges (root height 0): max nodes = 2^(h+1) − 1, max on level i = 2^i.
-   - Minimum levels for n nodes = ⌈log₂(n + 1)⌉.
-   - A perfect binary tree with N levels has 2^(N−1) leaves.
+   - ধাপ ২: শেষ column-এ দেখুন, level যত, 2-এর power তত, তারপর 1 বিয়োগ।
+   - ধাপ ৩: তাই N টি level-এ সর্বোচ্চ **2^N − 1**।
+
+   সব level পুরো ভরা এমন tree-র নাম **perfect binary tree**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   N = 3 বসান, সঠিক উত্তর 7।
+
+   - (a) 2^N = 8, একটি বেশি। যোগফলের শেষের −1 ভুলে গেলে এটা আসে।
+   - (c) 2^{N-1} - 1 = 3। এটি এক level কম থাকলে যা হয়।
+   - (d) N^2 = 9। এত node ধরেই না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **N টি level** বললে: 2^N − 1। **height h** (edge দিয়ে, root = 0) বললে: 2^(h+1) − 1। কারণ level = height + 1।
+   - Level i-তে (root = 1) সর্বোচ্চ node 2^(i−1)।
+   - N level-এর perfect tree-তে leaf 2^(N−1)টি।
+   - n টি node রাখতে অন্তত ⌈log₂(n + 1)⌉টি level লাগে।
 
    </blockquote>
    </details>
@@ -3266,41 +4276,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 10, 30, 20, 50, 60, 40.** The first pre-order value, 40, is the root. Building the BST and visiting Left → Right → Root gives 10, 30, 20, 50, 60, 40.
+   **সঠিক উত্তর: (b) 10, 30, 20, 50, 60, 40।** Preorder থেকে BST-টি এঁকে Left, Right, Root ক্রমে পড়লে এটাই পাওয়া যায়।
 
-   Quick reminder of the three depth-first traversals:
+   **আগে বেসিকটা বুঝি**
 
-   - **Inorder:** Left → Root → Right
-   - **Preorder:** Root → Left → Right
-   - **Postorder:** Left → Right → Root
+   - **Binary search tree (BST):** node-এর চেয়ে ছোট মান left-এ, বড় মান right-এ।
+   - **Preorder:** Root, Left, Right। তাই প্রথম মানটিই root।
+   - **Postorder:** Left, Right, Root। তাই root থাকবে সবার শেষে।
 
-   In a **binary search tree (BST)**, smaller keys go left and larger keys go right. From pre-order 40, 20, 10, 30, 60, 50:
+   BST হওয়ায় শুধু preorder দিয়েই পুরো tree আঁকা যায়, কারণ কোন মান কোন পাশে যাবে তা ছোট-বড় দেখেই বোঝা যায়।
 
-   - Root = **40**. Keys < 40 (20, 10, 30) form the left subtree; keys > 40 (60, 50) form the right subtree.
-   - Left subtree: root 20, left child 10, right child 30.
-   - Right subtree: root 60, left child 50.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   ```text
-           40
-          /  \
-        20    60
-       /  \   /
-     10   30 50
-   ```
+   Preorder: 40, 20, 10, 30, 60, 50
 
-   Post-order: left subtree (10, 30, 20) → right subtree (50, 60) → root (40) = **10, 30, 20, 50, 60, 40**.
+   - ধাপ ১: প্রথম মান **40** = root।
+   - ধাপ ২: 40-এর চেয়ে ছোট: 20, 10, 30। এদের প্রথমটি 20, তাই 20 হলো 40-এর left child। 10 তার left-এ, 30 তার right-এ।
+   - ধাপ ৩: 40-এর চেয়ে বড়: 60, 50। প্রথমটি 60, তাই 60 হলো 40-এর right child। 50 তার left-এ। 60-এর right child নেই।
 
-   Why the other options are wrong:
+   ![Root 40; left-এ 20 (10, 30); right-এ 60, যার শুধু left child 50](images/data-structure-bst-postorder-six-0081.svg)
+   *লাল সংখ্যা postorder-এর ক্রম।*
 
-   - **(a) 30, 50, 60, 70** — only four values, and 70 is not even in the tree.
-   - **(c) 60, 30, 70** — three values, again with 70, which is not in the tree.
-   - **(d) 70, 50, 30, 10, 20, 40** — contains 70 and misses 60; not a traversal of this tree.
+   - ধাপ ৪: Left অংশ: 10, 30, 20। Right অংশ: 50, 60। শেষে root 40।
+   - ফল: **10, 30, 20, 50, 60, 40**।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - Pre-order of a BST is enough to rebuild it (in-order is just the sorted keys).
-   - Post-order: root last. Pre-order: root first. In-order of a BST: sorted ascending.
-   - In-order here: 10, 20, 30, 40, 50, 60.
+   - (a) মাত্র চারটি মান, আর 70 তো tree-তেই নেই।
+   - (c) মাত্র তিনটি মান, এখানেও 70 আছে।
+   - (d) 70 আছে, 60 নেই। মানই মেলে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - হিসাবের আগে option ছাঁকুন: যে option-এ মান কম, বেশি বা নতুন, সেটি বাদ। এখানে শুধু (b)-তেই ঠিক ছয়টি মান আছে।
+   - Traversal বদলালে শুধু ক্রম বদলায়, মানগুলো একই থাকে।
+   - এই tree-র inorder: 10, 20, 30, 40, 50, 60।
 
    </blockquote>
    </details>
@@ -3317,27 +4327,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) In-order traversal.** In-order visits **Left → Node → Right**. In a BST the left side holds smaller keys and the right side larger keys, so in-order prints the integers in ascending order.
+   **সঠিক উত্তর: (b) In-order traversal।** এটি আগে left-এর ছোট সংখ্যা, তারপর node, তারপর right-এর বড় সংখ্যা দেখে, তাই তালিকা নিজে থেকেই সাজানো হয়।
 
-   A **Binary Search Tree (BST)** has this rule at every node: all keys in the left subtree are smaller, and all keys in the right subtree are larger. In-order traversal first finishes the whole left subtree (all smaller values), then prints the node, then the whole right subtree (all larger values). Since this happens at every node, the output is fully sorted. For example, a BST with root 8, left child 3 and right child 10 gives 3, 8, 10.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
+   প্রশ্নের tree-তে প্রতিটি node-এ একটি integer (পূর্ণ সংখ্যা) আছে, আর এটি **Binary Search Tree**। মানে প্রতিটি node-এ এই নিয়ম সত্য:
 
-   - **a) Pre-order traversal** — prints the root first, before the smaller keys, so the list is not sorted.
-   - **c) Post-order traversal** — prints the root last, after the larger keys, so the list is not sorted.
-   - **d) BFS traversal** — level order prints top levels first, mixing small and large keys.
+   **left-এর সব সংখ্যা < node < right-এর সব সংখ্যা**
 
-   **Remember for the exam**
+   **Traversal** মানে সব node একবার করে দেখা আর সংখ্যাগুলো লিখে ফেলা। **Sorted ascending** মানে ছোট থেকে বড়।
 
-   | Want | Traversal on a BST |
-   |---|---|
-   | Ascending order | In-order (L, Root, R) |
-   | Descending order | Reverse in-order (R, Root, L) |
-   | Copy / rebuild the tree | Pre-order |
-   | Delete the tree safely | Post-order |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - k-th smallest element of a BST: stop the in-order traversal at the k-th visited node.
-   - Building a BST from n keys and reading it in-order is **tree sort**: O(n log n) on average, O(n²) worst case.
+   উপরের নিয়মটি বাম থেকে ডানে পড়ুন: left, node, right। এটাই তো ছোট থেকে বড়! আর Left, Node, Right ক্রমের নামই **in-order**।
+
+   ![একটি BST-র node-গুলো সোজা নিচে নামালে সাজানো তালিকা পাওয়া যায়](images/data-structure-bst-inorder-shadow-0053.svg)
+   *নিচের সারিটিই in-order-এর ফল।*
+
+   এই tree-তে চারটি traversal তুলনা করি:
+
+   | Traversal | ফল | সাজানো? |
+   |---|---|---|
+   | Pre-order | 8, 3, 1, 6, 4, 7, 10, 14, 13 | না |
+   | **In-order** | 1, 3, 4, 6, 7, 8, 10, 13, 14 | **হ্যাঁ** |
+   | Post-order | 1, 4, 7, 6, 3, 13, 14, 10, 8 | না |
+   | BFS | 8, 3, 10, 1, 6, 14, 4, 7, 13 | না |
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Pre-order node-কে আগে লেখে, ছোট সংখ্যাগুলো পরে আসে।
+   - (c) Post-order node-কে শেষে লেখে, তার আগেই বড় সংখ্যাগুলো এসে যায়।
+   - (d) BFS level ধরে লেখে, তাই ছোট-বড় মিশে যায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - বড় থেকে ছোট চাইলে উল্টো in-order: Right, Node, Left।
+   - k-তম ছোট সংখ্যা চাইলে in-order-এ k নম্বর node-এ থামুন।
+   - n টি সংখ্যা দিয়ে BST বানিয়ে in-order পড়াকে বলে **tree sort**: গড়ে O(n log n), tree হেলে পড়লে O(n²)।
 
    </blockquote>
    </details>
@@ -3354,29 +4380,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Root.** In a max-heap every parent is greater than or equal to its children, so the largest value always sits at the **root** (the top node).
+   **সঠিক উত্তর: (C) Root।** Max-heap-এ parent সবসময় child-এর সমান বা বড়, তাই সবার উপরের node-এই সবচেয়ে বড় সংখ্যা থাকে।
 
-   A **max-heap** is a **complete binary tree** (all levels full except possibly the last, which is filled from the left) that follows the **heap property**: the value of each node is ≥ the values of its children. If you start at any node and walk upward, the values only get bigger or stay the same. So the very top node, the root, must hold the maximum. That is why finding the maximum in a max-heap takes **O(1)** time — just read the root.
+   **আগে বেসিকটা বুঝি**
 
-   ![Three valid max-heaps, each with its largest value 8 at the root](images/data-structure-valid-max-heaps.webp)
-   *Figure: Valid max-heaps — the largest key is always at the root. Source: GeeksforGeeks.*
+   **Heap** একটি binary tree, যার দুটি শর্ত:
 
-   Why the other options are wrong:
+   - **আকার:** complete binary tree। শেষ level ছাড়া সব level ভরা, আর শেষ level বাম দিক থেকে ভরা।
+   - **মানের ক্রম:** **max-heap** হলে parent ≥ child। **min-heap** হলে parent ≤ child।
 
-   - **A) Leaf** — leaves are at the bottom; in a max-heap the *smallest* value is somewhere among the leaves.
-   - **B) Internal node** — an internal node other than the root always has a parent that is at least as big.
-   - **D) Outside** — every element of a heap is stored inside the tree; nothing is outside.
+   Tree-র সবার উপরের node হলো **root**, আর যার নিচে কেউ নেই সে **leaf**।
 
-   **Remember for the exam**
+   ![Max-heap: root 50, তার child 30 ও 40, 30-এর child 10 ও 20](images/data-structure-max-heap-root-0083.svg)
+   *প্রতিটি parent তার child-এর চেয়ে বড়।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: যেকোনো node থেকে উপরে উঠুন, যেমন 10 → 30 → 50। মান কখনো কমে না।
+   - ধাপ ২: সব পথই শেষ হয় root-এ।
+   - ধাপ ৩: তাই root কারও চেয়ে ছোট হতে পারে না। সবচেয়ে বড় মান **root**-এ (এখানে 50)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Leaf সবচেয়ে নিচে। Max-heap-এ সেখানে বরং সবচেয়ে **ছোট** মান থাকে (এখানে 10)।
+   - (B) Internal node মানে যার child আছে। Root ছাড়া অন্য internal node-এর উপরে আরও বড় বা সমান কেউ থাকেই।
+   - (D) Outside: heap-এর সব মান tree-র ভেতরেই থাকে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
 
    | | Max-heap | Min-heap |
    |---|---|---|
-   | Rule | parent ≥ children | parent ≤ children |
-   | Root holds | maximum | minimum |
-   | Smallest / largest is in | a leaf (min) | a leaf (max) |
+   | শর্ত | parent ≥ child | parent ≤ child |
+   | Root-এ থাকে | সবচেয়ে বড় | সবচেয়ে ছোট |
 
-   - Get max/min: O(1). Insert or delete root: O(log n). Build heap from n items: O(n).
-   - Heaps are used for heap sort (O(n log n)) and priority queues.
+   - সবচেয়ে বড় মান **দেখা** O(1), কারণ শুধু root দেখলেই হয়। Insert ও root তুলে নেওয়া O(log n)।
+   - Heap পুরো সাজানো নয়: দুই ভাইয়ের (যেমন 30 ও 40) মধ্যে কে বড়, তার নিয়ম নেই।
+   - ব্যবহার: priority queue, heap sort।
 
    </blockquote>
    </details>
@@ -3393,28 +4432,51 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) O(log n).** In a balanced Binary Search Tree, search, insert and delete each walk down one path from the root to a leaf, and that path is only about log n nodes long.
+   **সঠিক উত্তর: (C) O(\log n)।** BST-তে খুঁজতে গেলে প্রতি ধাপে প্রায় অর্ধেক node বাদ পড়ে, তাই খুব কম ধাপেই কাজ শেষ হয়।
 
-   A **Binary Search Tree (BST)** is a binary tree where every key in the left subtree of a node is smaller than the node, and every key in the right subtree is greater. So at each node you compare once and go either left or right. You throw away about half of the remaining tree at every step, just like binary search on a sorted array. The number of steps equals the **height** of the tree. For a balanced tree with n nodes, the height is about log₂ n, so the cost is O(log n).
+   **আগে বেসিকটা বুঝি**
 
-   The question does not say "worst case". If keys are inserted in sorted order, the BST becomes a **skewed tree** (a straight line), its height becomes n, and the cost becomes O(n). Exams that ask simply "time complexity of BST" expect the average/balanced answer, O(log n).
+   - **Binary Search Tree (BST):** ছোট মান left-এ, বড় মান right-এ থাকা tree।
+   - **Time complexity:** data বাড়লে কাজের ধাপ কীভাবে বাড়ে, তার মাপ। n মানে node-এর সংখ্যা।
+   - **log n** (2 ভিত্তিতে): n-কে কতবার অর্ধেক করলে 1 হয়। 8 → 4 → 2 → 1, তাই log₂ 8 = 3।
 
-   **Why the other options are wrong:**
-   - **A) O(n)** — this is only the worst case (skewed tree), not the usual answer.
-   - **B) O(n log n)** — this is the cost of building a BST from n keys (n inserts × log n each) or of sorting, not of one operation.
-   - **D) O(n²)** — this is the worst case of building a skewed BST with n inserts, not one operation.
+   প্রশ্নে কোন কাজের সময় তা বলা নেই। ধরে নিতে হয় একটি **search** (insert ও delete-ও একই রকম), আর tree মোটামুটি balanced, মানে দুই পাশ কাছাকাছি।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Operation | Average / balanced BST | Worst case (skewed BST) | AVL / Red-Black tree |
+   7টি node-এর tree-তে 6 খুঁজি:
+
+   ```text
+             8
+           /   \
+          4     12
+         / \    / \
+        2   6  10  14
+   ```
+
+   - ধাপ ১: 6 < 8, তাই left-এ যাই। Right-এর 12, 10, 14 আর দেখতেই হলো না।
+   - ধাপ ২: 6 > 4, তাই right-এ যাই।
+   - ধাপ ৩: 6 পেয়ে গেলাম।
+
+   7টি node, অথচ তুলনা মাত্র 3টি। Node 1000 হলেও লাগে প্রায় 10টি, কারণ 2^10 = 1024। এটাই **O(log n)**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) O(n) হয় **সবচেয়ে খারাপ** অবস্থায়: সাজানো data ঢোকালে tree শিকলের মতো হয়ে যায়, তখন সব node দেখতে হতে পারে। প্রশ্নে worst case বলা নেই।
+   - (B) O(n log n) হলো গড়ে n টি মান ঢুকিয়ে **পুরো BST বানানোর** সময়, একটি খোঁজার নয়।
+   - (D) O(n^2) হলো শিকল হয়ে যাওয়া BST পুরোটা বানানোর সময়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | কাজ | গড় | Worst case (skewed) | AVL / red-black |
    |---|---|---|---|
    | Search | O(log n) | O(n) | O(log n) |
    | Insert | O(log n) | O(n) | O(log n) |
    | Delete | O(log n) | O(n) | O(log n) |
-   | Inorder traversal | O(n) | O(n) | O(n) |
 
-   - Self-balancing trees (AVL, Red-Black) keep the height O(log n), so they guarantee O(log n) even in the worst case.
-   - Inorder traversal of a BST gives the keys in sorted (increasing) order.
+   - আসল নিয়ম: সময় = O(height)।
+   - "Worst case" লেখা থাকলে সাধারণ BST-র উত্তর **O(n)**।
+   - Traversal-এ সব node দেখতে হয়, তাই সবসময় O(n)।
 
    </blockquote>
    </details>
@@ -3431,25 +4493,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) In order sequence gives decreasing order of elements.** This statement is false, because the inorder traversal of a BST gives the keys in **increasing** (ascending) order.
+   **সঠিক উত্তর: (D) In order sequence gives decreasing order of elements।** এই কথাটিই মিথ্যা, কারণ BST-র in-order দেয় ছোট থেকে বড় (increasing) ক্রম।
 
-   A **Binary Search Tree (BST)** follows three rules at every node: the left child (and the whole left subtree) holds smaller keys, the right child (and the whole right subtree) holds larger keys, and both subtrees are themselves BSTs. **Inorder traversal** visits Left → Root → Right. Since everything on the left is smaller and everything on the right is larger, this order visits the keys from smallest to largest.
+   **আগে বেসিকটা বুঝি**
 
-   For the BST below, inorder gives 1, 3, 4, 6, 7, 8, 10, 13, 14 — increasing order.
+   খেয়াল করুন, প্রশ্ন চাইছে **false** কথাটি। তিনটি option সত্য, একটি মিথ্যা।
 
-   ![A binary search tree with root 8, left subtree 3 with children 1 and 6 (6 has children 4 and 7), and right subtree 10 with child 14 and grandchild 13](images/data-structure-bst-8-3-10-example.png)
-   *Figure: A binary search tree whose inorder traversal is 1 3 4 6 7 8 10 13 14. Source: Wikimedia Commons.*
+   **Binary Search Tree (BST)**-র নিয়ম:
 
-   **Why the other options are wrong (they are all true statements):**
-   - **A)** The left child is smaller than its parent — this is the BST rule.
-   - **B)** The right child is greater than its parent — also the BST rule.
-   - **C)** Both left and right subtrees must also be BSTs — true; the rule applies at every node.
+   - Node-এর left দিকের সব মান তার চেয়ে **ছোট**।
+   - Right দিকের সব মান তার চেয়ে **বড়**।
+   - Left ও right, দুটি অংশই আবার নিজেরা BST।
 
-   **Remember for the exam:**
-   - Inorder of a BST = sorted ascending order. Reverse inorder (Right → Root → Left) = descending order.
-   - The smallest key is the leftmost node; the largest key is the rightmost node.
-   - A BST normally does not allow duplicate keys.
-   - Preorder (Root → Left → Right) is used to copy a tree; postorder (Left → Right → Root) is used to delete a tree.
+   **In-order** মানে Left, তারপর Root, তারপর Right ক্রমে পড়া।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ![Root 8, left-এ 3 (1, 6 ও 6-এর নিচে 4, 7), right-এ 10, 14, 13 নিয়ে একটি BST](images/data-structure-bst-8-3-10-example.png)
+   *এই BST-তে চারটি কথা মিলিয়ে দেখি। ছবি: Wikimedia Commons।*
+
+   - ধাপ ১: 8-এর left child 3, আর 3 < 8। (A) সত্য।
+   - ধাপ ২: 8-এর right child 10, আর 10 > 8। (B) সত্য।
+   - ধাপ ৩: 3-কে root ধরলে নিচের অংশটাও BST, 10-কে ধরলেও তাই। (C) সত্য।
+   - ধাপ ৪: In-order: 1, 3, 4, 6, 7, 8, 10, 13, 14। এটি **বাড়ছে**, কমছে না। তাই (D) মিথ্যা, আর সেটাই উত্তর।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   এগুলো সত্য কথা, তাই "false" প্রশ্নের উত্তর নয়।
+
+   - (A) Left child parent-এর চেয়ে ছোট, এটা BST-র নিয়ম।
+   - (B) Right child parent-এর চেয়ে বড়, এটাও নিয়ম।
+   - (C) দুই subtree-ই BST হতে হবে। নিয়মটি প্রতিটি node-এ চলে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - In-order = increasing; উল্টো in-order (Right, Root, Left) = decreasing।
+   - সবচেয়ে ছোট মান সবচেয়ে বামের node (1), সবচেয়ে বড় মান সবচেয়ে ডানের node (14)।
+   - "false", "not", "incorrect" শব্দগুলো দেখলে দাগ দিয়ে নিন, নইলে প্রথম সত্য কথাতেই টিক পড়ে যায়।
 
    </blockquote>
    </details>
@@ -3466,23 +4546,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Either the left or the right subtree should be a binary search tree, but not both.** This is false, because in a BST **both** subtrees of every node must themselves be BSTs.
+   **সঠিক উত্তর: (d) Either the left or the right subtree should be a binary search tree, but not both।** কথাটি মিথ্যা, কারণ BST-তে দুই পাশের subtree-কেই BST হতে হয়।
 
-   A **Binary Search Tree (BST)** is defined recursively. For every node: all keys in its left subtree are smaller, all keys in its right subtree are larger, and the left and right subtrees are BSTs too. "Recursively" means the same rule is checked again at each child, then at each grandchild, all the way down. If even one subtree breaks the rule, the whole tree is not a BST. So a statement saying "only one of the subtrees is a BST" contradicts the definition.
+   **আগে বেসিকটা বুঝি**
 
-   ![Three valid binary search trees: a full tree rooted at 8, a single node 10, and a left-skewed chain 10-5-2-1](images/data-structure-valid-bst-examples.webp)
-   *Figure: Examples of valid BSTs — even a single node or a skewed chain is a BST. Source: GeeksforGeeks.*
+   প্রশ্ন চাইছে **false** (মিথ্যা) কথাটি।
 
-   **Why the other options are wrong (they are true statements):**
-   - **(a)** Left child smaller than parent — a basic BST rule.
-   - **(b)** Right child greater than parent — a basic BST rule.
-   - **(c)** Both subtrees must be BSTs — exactly the recursive definition.
+   **Binary Search Tree (BST)**-তে প্রতিটি node-এর left দিকে ছোট মান, right দিকে বড় মান। "প্রতিটি node" কথাটাই আসল। Root-এ নিয়ম ঠিক থাকলেই হবে না; তার child, তাদের child, সবার বেলায় ঠিক থাকতে হবে। তাই যেকোনো node-এর নিচের অংশ আলাদা করলেও সেটি একটি BST। এমন সংজ্ঞাকে বলে **recursive** (নিজের ভেতরেই নিজের নিয়ম)।
 
-   **Remember for the exam:**
-   - Inorder traversal of a BST gives keys in increasing order — a quick way to check if a tree is a BST.
-   - Checking only "left child < parent < right child" is not enough; every key in the whole left subtree must be smaller than the node.
-   - An empty tree and a single-node tree are both valid BSTs.
-   - Search/insert/delete: O(log n) on average, O(n) in the worst case (skewed tree).
+   **এবার প্রশ্নটা সমাধান করি**
+
+   দুটি tree তুলনা করি:
+
+   ```text
+        BST                 BST নয়
+         8                    8
+        / \                  / \
+       3   10               3   10
+      / \    \             / \    \
+     1   6    14          1   6    9
+   ```
+
+   - ধাপ ১: বামেরটিতে left অংশ (3, 1, 6) BST, right অংশ (10, 14)-ও BST। পুরোটা BST।
+   - ধাপ ২: ডানেরটিতে left অংশ ঠিক আছে, কিন্তু right অংশে 9 বসেছে 10-এর **ডানে**, অথচ 9 < 10। Right অংশ BST নয়।
+   - ধাপ ৩: একটি অংশ নষ্ট হতেই পুরো tree আর BST থাকল না। তাই "একটি হলেই চলবে, দুটি নয়" কথাটি মিথ্যা।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   এগুলো সত্য, তাই উত্তর নয়।
+
+   - (a) Left child parent-এর চেয়ে ছোট: BST-র নিয়ম।
+   - (b) Right child parent-এর চেয়ে বড়: BST-র নিয়ম।
+   - (c) দুই subtree-ই BST: এটাই recursive সংজ্ঞা। (c) আর (d) একে অন্যের উল্টো, তাই একটি মিথ্যা হবেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - শুধু "left child < parent < right child" দেখলে যথেষ্ট নয়। Left দিকের **সব** মান ছোট, right দিকের **সব** মান বড় হতে হবে।
+   - যাচাইয়ের সহজ উপায়: in-order পড়ুন। ছোট থেকে বড় সাজানো এলে BST।
+   - খালি tree আর এক node-এর tree-ও বৈধ BST।
+   - Option-এ দুটি কথা একে অন্যের উল্টো হলে, উত্তর সাধারণত সেই দুটির একটি।
 
    </blockquote>
    </details>
@@ -3499,31 +4601,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Post.** Postorder traversal visits both children before the parent, so when it is used for deletion, every child is deleted before its parent.
+   **সঠিক উত্তর: (b) Post।** Postorder-এ parent-এর পালা আসে দুই child-এর পরে, তাই child আগে মোছা হয়, parent পরে।
 
-   **Traversal** means visiting every node of a tree once. The three depth-first orders differ only in *when* the root is visited:
-   - **Preorder:** Root → Left → Right
-   - **Inorder:** Left → Root → Right
-   - **Postorder:** Left → Right → Root
+   **আগে বেসিকটা বুঝি**
 
-   To free a tree's memory safely, a node must not be deleted while we still need its pointers to reach its children. Postorder solves this: it finishes the whole left subtree and the whole right subtree first, and only then deletes the node. If we deleted the root first (preorder), we would lose the links to its children and leak their memory.
+   Tree-তে child-এর ঠিকানা (pointer) লেখা থাকে **parent-এর ভেতরে**। Parent-কে আগে মুছে ফেললে ঠিকানাটাও হারিয়ে যায়। তখন child memory-তে পড়ে থাকে, কিন্তু আর খুঁজে পাওয়া যায় না। একে বলে **memory leak**।
 
-   ![A binary tree 1 with children 2 and 3, and leaves 4, 5, 6, 7, with its inorder, preorder, postorder and level-order sequences](images/data-structure-tree-traversals-example.webp)
-   *Figure: Postorder for this tree is 4 5 2 6 7 3 1 — the root 1 comes last. Source: GeeksforGeeks.*
+   তাই নিরাপদ নিয়ম: আগে child, তারপর parent। গাছ কাটার মতো: আগে ডাল, শেষে গোড়া।
 
-   **Why the other options are wrong:**
-   - **(a) Pre** — the parent is visited first, so it would be deleted before its children.
-   - **(c) In** — the parent is visited between its two subtrees, so it is deleted before its right subtree.
-   - **(d) None** — wrong, because postorder does the job.
+   তিনটি ক্রম:
 
-   **Remember for the exam:**
+   - **Pre**order: Root, Left, Right
+   - **In**order: Left, Root, Right
+   - **Post**order: Left, Right, Root
 
-   | Traversal | Order | Common use |
-   |---|---|---|
-   | Preorder | Root, Left, Right | Copy a tree; get prefix expression |
-   | Inorder | Left, Root, Right | Sorted order from a BST; infix expression |
-   | Postorder | Left, Right, Root | Delete a tree; postfix expression |
-   | Level order | Level by level (uses a queue) | BFS, print by levels |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: দুই child-এর পরে root আসে কোন ক্রমে? শুধু **postorder**-এ।
+   - ধাপ ২: ছবিতে মিলিয়ে দেখি।
+
+   ![A থেকে G সাতটি node-এর tree; মোছার ক্রম D, E, B, F, G, C, A](images/data-structure-postorder-delete-order-0087.svg)
+   *লাল সংখ্যা মোছার ক্রম। B মোছা হয় D ও E-র পরে, A সবার শেষে।*
+
+   - ধাপ ৩: প্রতিটি node-এর বেলায় child-এর নম্বর parent-এর চেয়ে ছোট। শর্ত পূরণ।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Pre: root আগে মোছা হয়, child-এর ঠিকানা হারিয়ে যায়।
+   - (c) In: left child-এর পর parent, কিন্তু **right child তখনো বাকি**।
+   - (d) None: postorder কাজটা করে, তাই এটি ভুল।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Traversal | পরিচিত ব্যবহার |
+   |---|---|
+   | Preorder | tree copy করা (parent আগে বানাতে হয়), prefix expression |
+   | Inorder | BST থেকে সাজানো তালিকা, infix expression |
+   | Postorder | tree মুছে ফেলা, postfix expression, folder-এর মোট size বের করা |
+   | Level order | BFS, level ধরে ছাপানো |
 
    </blockquote>
    </details>
@@ -3540,31 +4655,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Leaf nodes store actual data.** In a B+ tree, all data records (or pointers to them) are kept in the leaf nodes; internal nodes keep only keys that guide the search.
+   **সঠিক উত্তর: (b) Leaf nodes store actual data।** B+ tree-তে আসল data থাকে শুধু সবচেয়ে নিচের leaf node-এ, উপরের node-গুলো কেবল পথ দেখায়।
 
-   A **B+ tree** is a balanced, multi-way search tree used by databases and file systems for indexing. It has two kinds of nodes:
-   - **Internal nodes** hold only keys and child pointers. They work like signposts that tell the search which way to go.
-   - **Leaf nodes** hold the keys together with the actual data (or pointers to the records). All leaves are at the same level, are kept in sorted order, and are linked to the next leaf like a linked list.
+   **আগে বেসিকটা বুঝি**
 
-   Because internal nodes carry no data, many keys fit in one node, so the tree stays short and few disk reads are needed. Because the leaves are sorted and linked, a range query ("all keys from 20 to 60") just walks along the leaf chain.
+   **B+ tree** একটি balanced tree, যার এক node-এ অনেক key থাকে। Database-এর **index** (দ্রুত খোঁজার তালিকা) বানাতে এটি খুব ব্যবহৃত। এর node দুই রকম:
 
-   ![A B+ tree with root keys 30, 50, 70 and four sorted leaf nodes 10-28, 31-48, 51-68 and 71-92](images/data-structure-b-plus-tree-sorted-leaves.webp)
-   *Figure: A B+ tree — the root only guides the search; all keys live in the sorted leaves. Source: GeeksforGeeks.*
+   - **Internal node:** রাস্তার সাইনবোর্ডের মতো। শুধু key আর নিচের node-এর ঠিকানা থাকে: "30-এর ছোট হলে এদিকে, বড় হলে ওদিকে"।
+   - **Leaf node:** গন্তব্য। এখানে key-র সাথে **আসল data** (বা data-র ঠিকানা) থাকে। Leaf-গুলো সাজানো এবং পাশাপাশি একে অন্যের সাথে যুক্ত।
 
-   **Why the other options are wrong:**
-   - **(a)** Internal nodes store only keys for guiding the search, not actual data.
-   - **(c)** A B+ tree always keeps its keys in sorted order.
-   - **(d)** Retrieval is fast (O(log n) with very few disk reads), not slow.
+   ![B+ tree: উপরে key 30, 50, 70; নিচে সাজানো চারটি leaf node](images/data-structure-b-plus-tree-sorted-leaves.webp)
+   *উপরের node পথ দেখায়, সব key আছে নিচের leaf-এ। ছবি: GeeksforGeeks।*
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Feature | B-tree | B+ tree |
+   ধরুন এই tree-তে 51 থেকে 68 পর্যন্ত record চাই:
+
+   - ধাপ ১: উপরের node-এ দেখি, 51 পড়ে 50 আর 70-এর মাঝে। সেই পথে নামি।
+   - ধাপ ২: পৌঁছাই leaf-এ। Data এখানেই পাই, উপরের node-এ নয়।
+   - ধাপ ৩: পরের মানগুলো পাশাপাশি সাজানো, তাই leaf ধরে এগোলেই চলে।
+
+   তাই সত্য কথা হলো (b)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) উল্টো কথা। Internal node-এ থাকে শুধু key ও ঠিকানা, আসল data নয়।
+   - (c) B+ tree সবসময় key সাজিয়ে রাখে।
+   - (d) Data বের করা ধীর নয়, দ্রুত: O(log n)। Internal node-এ data না থাকায় এক node-এ অনেক key ধরে, tree খাটো থাকে, disk কম পড়তে হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | | B-tree | B+ tree |
    |---|---|---|
-   | Where data is stored | Internal and leaf nodes | Only leaf nodes |
-   | Leaves linked? | No | Yes (linked list of leaves) |
-   | Range / sequential access | Slower | Fast |
-   | Search ends at | Any node | Always a leaf |
-   | Main use | General search trees | Database and file-system indexing |
+   | Data কোথায় | internal ও leaf, দুটোতেই | শুধু leaf-এ |
+   | Leaf পরপর যুক্ত? | না | হ্যাঁ |
+   | Range query (যেমন 20 থেকে 60) | তুলনায় ধীর | দ্রুত |
+   | Search শেষ হয় | যেকোনো node-এ | সবসময় leaf-এ |
+
+   - দুটোতেই সব leaf একই level-এ থাকে।
 
    </blockquote>
    </details>
@@ -3581,30 +4709,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 2i + 1.** With zero-based indexing, the root is at index 0, its left child at 1 and right child at 2, so the left child of node i is always at 2i + 1.
+   **সঠিক উত্তর: (b) 2i + 1।** Root যদি 0 নম্বর ঘরে থাকে, তবে i নম্বর node-এর left child পড়ে 2i + 1 নম্বর ঘরে।
 
-   A **complete binary tree** is a binary tree in which every level is fully filled, except possibly the last, and the last level is filled from left to right. Because it has no gaps, we can store it in an array level by level (top to bottom, left to right) and find any child or parent with simple arithmetic — no pointers needed.
+   **আগে বেসিকটা বুঝি**
 
-   Check with the figure: A is at 0, so its children are at 2·0+1 = 1 (B) and 2·0+2 = 2 (D). B is at 1, so its children are at 3 (E) and 4 (F). D is at 2, so its left child is at 5 (G).
+   - **Complete binary tree:** শেষ level ছাড়া সব level ভরা, আর শেষ level বাম থেকে ভরা। তাই মাঝে কোনো ফাঁক নেই।
+   - **Array-based:** ফাঁক নেই বলে node-গুলো level ধরে, বাম থেকে ডানে, সরাসরি array-তে বসানো যায়। Pointer লাগে না।
+   - **Zero-based indexing:** ঘর গোনা শুরু **0** থেকে, যেমন C বা Java-তে। তাই root থাকে index 0-তে।
 
-   ![A complete binary tree A, B, D, E, F, G and the same tree stored in an array at indexes 0 to 5](images/data-structure-complete-binary-tree-array.png)
-   *Figure: A complete binary tree stored level by level in an array. Source: GeeksforGeeks.*
+   ![ছয় node-এর complete tree ও index 0 থেকে 5-এর array; B-র index 1, তার child D ও E-র index 3 ও 4](images/data-structure-tree-in-array-zero-based-0089.svg)
+   *লাল সংখ্যা index। সবুজ B আর তার নীল left child D দেখুন।*
 
-   **Why the other options are wrong:**
-   - **(a) 2i** — this is the left child only with **one-based** indexing (root at index 1).
-   - **(c) i + 1** — this is just the next array cell, not the child.
-   - **(d) i − 1** — this points backwards; it is not the child or the parent.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
+   - ধাপ ১: ছবি থেকে left child-গুলো লিখি:
 
-   | Relation | 0-based (root at 0) | 1-based (root at 1) |
+   | Node | index i | Left child-এর index |
+   |---|---|---|
+   | A | 0 | 1 |
+   | B | 1 | 3 |
+   | C | 2 | 5 |
+
+   - ধাপ ২: i বাড়ে 1 করে, left child বাড়ে 2 করে: 1, 3, 5। তাই সূত্রে 2i আছে।
+   - ধাপ ৩: i = 0 হলে left child 1। তাই সাথে +1 লাগে: **2i + 1**।
+   - ধাপ ৪: Right child ঠিক তার পরের ঘরে: 2i + 2।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 2i সঠিক হয় index **1** থেকে শুরু হলে। এখানে i = 0 বসালে 0 হয়, মানে root নিজেই নিজের child!
+   - (c) i + 1 শুধু array-র পরের ঘর। i = 1 বসালে 2, যা B-র ভাই C।
+   - (d) i - 1 আগের ঘর। i = 0 হলে −1, এমন ঘর নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | | 0 থেকে গুনলে | 1 থেকে গুনলে |
    |---|---|---|
    | Left child | 2i + 1 | 2i |
    | Right child | 2i + 2 | 2i + 1 |
-   | Parent | floor((i − 1) / 2) | floor(i / 2) |
+   | Parent | ⌊(i − 1)/2⌋ | ⌊i/2⌋ |
 
-   - A binary heap uses exactly this array layout.
-   - Leaves of a complete tree with n nodes (0-based) are at indexes floor(n/2) to n − 1.
+   - সূত্র নিয়ে সন্দেহ হলে root-এর মান বসান: 0-based হলে child হতে হবে 1 ও 2, 1-based হলে 2 ও 3।
+   - **Binary heap** ঠিক এভাবেই array-তে রাখা হয়।
 
    </blockquote>
    </details>
@@ -3621,50 +4766,48 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) 4.** Inserting 3, 6, 5, 4, 7, 2, 1 builds a tree where node 4 sits on the path 3 → 6 → 5 → 4, at depth 3, deeper than any other node.
+   **সঠিক উত্তর: (C) 4।** সংখ্যাগুলো পরপর বসালে 4 গিয়ে পড়ে সবার নিচে, root থেকে 3 ধাপ দূরে।
 
-   A **Binary Search Tree (BST)** is a binary tree with one ordering rule at every node: all values in the left subtree are **smaller**, and all values in the right subtree are **larger**. To insert a value, start at the root, go left if the value is smaller, right if it is larger, and place it in the first empty spot. The **depth** of a node is the number of edges from the root to that node (root has depth 0). The **height** of the tree is the largest depth.
+   **আগে বেসিকটা বুঝি**
 
-   **Step-by-step insertion:**
+   - **BST (Binary Search Tree):** ছোট মান left-এ, বড় মান right-এ। নতুন মান root থেকে তুলনা করতে করতে নামে, খালি জায়গা পেলে বসে।
+   - **Depth:** root থেকে সেই node পর্যন্ত কতটি edge। Root-এর depth 0। প্রতি ধাপ নিচে নামলে depth 1 বাড়ে।
+   - "Greatest depth" মানে কোন node সবচেয়ে নিচে।
 
-   | Insert | Path taken | Placed as |
-   |---|---|---|
-   | 3 | – | Root (depth 0) |
-   | 6 | 6 > 3 → right | Right child of 3 (depth 1) |
-   | 5 | 5 > 3 → right; 5 < 6 → left | Left child of 6 (depth 2) |
-   | 4 | 4 > 3 → right; 4 < 6 → left; 4 < 5 → left | Left child of 5 (depth 3) |
-   | 7 | 7 > 3 → right; 7 > 6 → right | Right child of 6 (depth 2) |
-   | 2 | 2 < 3 → left | Left child of 3 (depth 1) |
-   | 1 | 1 < 3 → left; 1 < 2 → left | Left child of 2 (depth 2) |
+   ক্রমটা জরুরি: 3 আগে ঢোকে, তাই 3 root।
 
-   ```
-             3            depth 0
-           /   \
-          2     6         depth 1
-         /     / \
-        1     5   7       depth 2
-             /
-            4             depth 3
-   ```
+   **এবার প্রশ্নটা সমাধান করি**
 
-   So the deepest node is **4** (depth 3), and the height of the tree is 3.
+   | ধাপ | মান | পথ | কোথায় বসল | Depth |
+   |---|---|---|---|---|
+   | ১ | 3 | – | root | 0 |
+   | ২ | 6 | 3-এর right | 3-এর right child | 1 |
+   | ৩ | 5 | 3-এর right, 6-এর left | 6-এর left child | 2 |
+   | ৪ | 4 | 3-এর right, 6-এর left, 5-এর left | 5-এর left child | **3** |
+   | ৫ | 7 | 3-এর right, 6-এর right | 6-এর right child | 2 |
+   | ৬ | 2 | 3-এর left | 3-এর left child | 1 |
+   | ৭ | 1 | 3-এর left, 2-এর left | 2-এর left child | 2 |
 
-   Why the other options are wrong:
-   - **A) 1** – it is the smallest value, but it hangs on the short left side: 3 → 2 → 1, depth 2.
-   - **B) 5** – depth 2 (3 → 6 → 5); 4 sits below it.
-   - **D) 7** – the largest value, depth 2 (3 → 6 → 7).
+   ![Root 3-এর BST; সবুজ পথ 3, 6, 5, 4 সবচেয়ে গভীর](images/data-structure-bst-deepest-node-0090.svg)
+   *সবুজ পথটি সবচেয়ে লম্বা, শেষ মাথায় 4।*
 
-   Trap: the deepest node is not always the smallest or the largest value; it depends on the insertion order.
+   তাই সবচেয়ে গভীর node **4**, depth 3।
 
-   **Remember for the exam**
-   - **Inorder traversal** of any BST gives the values in sorted order: here 1 2 3 4 5 6 7.
-   - Preorder of this tree: 3 2 1 6 5 4 7. Postorder: 1 2 4 5 7 6 3. Level order: 3 2 6 1 5 7 4.
-   - Search, insert, delete: O(h) where h = height. Balanced tree: O(log n). Worst case (sorted input like 1, 2, 3, 4...) gives a skewed tree: O(n).
-   - Minimum value = leftmost node; maximum = rightmost node.
-   - Deleting a node with two children: replace it with its **inorder successor** (smallest in right subtree) or **inorder predecessor** (largest in left subtree).
-   - Number of distinct BSTs with n keys = Catalan number C(n) = (2n)! / ((n+1)! n!). For n = 3, it is 5.
-   - Self-balancing BSTs: AVL tree (balance factor −1, 0, +1), Red-Black tree.
-   - Some books count depth/level starting at 1 for the root; then node 4 is at level 4, but it is still the deepest.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) 1 সবচেয়ে ছোট মান, তবু depth 2 (3 → 2 → 1)।
+   - (B) 5-এর depth 2। 4 তো 5-এরই নিচে।
+   - (D) 7 সবচেয়ে বড় মান, তবু depth 2 (3 → 6 → 7)।
+
+   ফাঁদ: সবচেয়ে ছোট বা বড় মান মানেই সবচেয়ে গভীর নয়। গভীরতা ঠিক করে ঢোকানোর ক্রম।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Tree-র **height** = সবচেয়ে বড় depth। এখানে 3।
+   - এই tree-র preorder: 3 2 1 6 5 4 7; postorder: 1 2 4 5 7 6 3; level order: 3 2 6 1 5 7 4।
+   - Inorder সব BST-তেই সাজানো: 1 2 3 4 5 6 7।
+   - দুই child আছে এমন node মুছলে তার জায়গায় বসে inorder successor (right subtree-র সবচেয়ে ছোট) বা inorder predecessor (left subtree-র সবচেয়ে বড়)।
+   - কিছু বইয়ে root-এর depth 1 ধরা হয়। তাতে সংখ্যা বদলায়, কিন্তু উত্তর 4-ই থাকে।
 
    </blockquote>
    </details>
@@ -3683,26 +4826,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Graph.** In a graph, a node can connect to many other nodes in any pattern, so its elements do not form one single sequence — that makes it non-linear.
+   **সঠিক উত্তর: (b) Graph।** Graph-এ একটি element একসাথে অনেকের সাথে যুক্ত থাকতে পারে, তাই এটি এক সারিতে সাজানো যায় না।
 
-   A **linear data structure** keeps its elements in a single line: each element has at most one element before it and one after it, so you can visit all of them in one pass. A **non-linear data structure** arranges elements on several levels or in a network, where one element can be linked to many others. A **graph** is a set of vertices (nodes) joined by edges, and each vertex can have any number of neighbours, so it is non-linear.
+   **আগে বেসিকটা বুঝি**
 
-   ![Classification of data structures: linear (array, stack, queue, linked list) and non-linear (graphs, trees)](images/data-structure-linear-vs-non-linear.png)
-   *Figure: Linear vs non-linear data structures. Source: GeeksforGeeks.*
+   **Data structure** মানে data সাজিয়ে রাখার ধরন। ধরন দুই রকম:
 
-   **Why the other options are wrong:**
-   - **(a) Array** — elements sit one after another in memory; linear.
-   - **(c) Queue** — elements wait in a single line (FIFO); linear.
-   - **(d) Linked list** — each node points to the next one, forming a chain; linear.
+   - **Linear:** সবাই এক লাইনে। প্রত্যেকের আগে বড়জোর একজন, পরে বড়জোর একজন। যেমন ট্রেনের বগি।
+   - **Non-linear:** লাইন নেই। একজনের সাথে অনেকের যোগ থাকতে পারে। যেমন শহরগুলোর মাঝের রাস্তা।
 
-   **Remember for the exam:**
+   **Graph** মানে কিছু **vertex** (node) আর তাদের যুক্ত করা কিছু **edge** (দাগ)।
+
+   ![বামে A, B, C, D এক সারিতে; ডানে একই চারটি node একটি graph-এ, B-র তিনটি প্রতিবেশী](images/data-structure-linear-vs-graph-0091.svg)
+   *ডানে B-কে দেখুন: A, C, D তিনজনের সাথে যুক্ত। "B-র পরে কে?" প্রশ্নের একটি উত্তর নেই।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রতিটি option-এ একটাই প্রশ্ন করুন: "এর পরেরটি কি একটিই?"
+
+   - ধাপ ১: Array: index 2-এর পরে শুধু index 3। একটিই।
+   - ধাপ ২: Queue: আমার পেছনে একজনই দাঁড়িয়ে। একটিই।
+   - ধাপ ৩: Linked list: প্রতিটি node পরের একটি node-কে দেখায়। একটিই।
+   - ধাপ ৪: Graph: একাধিক হতে পারে। তাই **non-linear**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Array-তে element পাশাপাশি ঘরে বসে, তাই linear।
+   - (c) Queue একটি লাইন (আগে এলে আগে যায়), তাই linear।
+   - (d) Linked list-এর node memory-তে ছড়ানো থাকলেও শিকলের মতো একটার পর একটা যুক্ত, তাই linear।
+
+   **পরীক্ষার জন্য মনে রাখুন**
 
    | Linear | Non-linear |
    |---|---|
-   | Array, string, stack, queue, linked list | Tree, graph, heap, trie |
-   | Single level | Multiple levels / network |
-   | All elements visited in one run | Cannot be visited in one simple run |
-   | Easier to implement | Harder to implement |
+   | array, string, linked list, stack, queue | tree, graph, heap, trie |
+   | এক সারি | অনেক স্তর বা জাল |
+   | এক loop-এ সব দেখা যায় | দেখতে BFS বা DFS লাগে |
 
    </blockquote>
    </details>
@@ -3719,20 +4878,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) Queue.** A queue stores elements one after another in a single line, so it is a linear data structure.
+   **সঠিক উত্তর: (c) Queue।** Queue-তে element-গুলো মানুষের লাইনের মতো একজনের পেছনে একজন থাকে, তাই এটি linear।
 
-   In a **linear data structure**, each element has at most one element before it and one after it, so all elements can be visited in a single pass. A **queue** works like a line of people at a ticket counter: new elements join at the **rear** and leave from the **front**. This rule is called **FIFO** (First In, First Out). Since the elements form one straight sequence, a queue is linear.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **a) Tree** — elements are arranged on several levels (parent–child), so it is non-linear.
-   - **b) Binary Tree** — a tree where each node has at most two children; still non-linear.
-   - **d) Graph** — vertices can connect to many others in any pattern; non-linear.
+   - **Linear data structure:** element-গুলো এক সারিতে। প্রত্যেকের আগে বড়জোর একটি, পরে বড়জোর একটি element।
+   - **Non-linear data structure:** একটি element থেকে একাধিক দিকে যাওয়া যায়, শাখা বা জাল তৈরি হয়।
 
-   **Remember for the exam:**
-   - Linear: array, string, linked list, stack, queue, deque.
-   - Non-linear: tree, binary tree, BST, heap, graph, trie.
-   - Queue operations: **enqueue** (insert at rear) and **dequeue** (remove from front).
-   - Variants of queue: circular queue, deque (double-ended), priority queue.
+   **Queue** কেমন? টিকিট কাউন্টারের লাইন:
+
+   ```text
+   front                      rear
+     |                          |
+    [A] -> [B] -> [C] -> [D]
+   ```
+
+   নতুন লোক দাঁড়ায় পেছনে (**rear**), কাজ সেরে বের হয় সামনে থেকে (**front**)। যে আগে আসে সে আগে যায়: **FIFO** (First In, First Out)।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Queue-তে B-র আগে শুধু A, পরে শুধু C। এক সারি, তাই linear।
+   - ধাপ ২: বাকি তিনটিতে একজনের সাথে একাধিক জন যুক্ত হতে পারে, তাই non-linear।
+   - ধাপ ৩: উত্তর **Queue**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Tree-তে একজন parent-এর অনেক child হতে পারে, শাখা তৈরি হয়।
+   - (b) Binary Tree-ও tree, শুধু child সর্বোচ্চ দুটি। দুই দিকে শাখা হলেই আর এক সারি থাকে না।
+   - (d) Graph-এ যেকোনো node যেকোনো node-এর সাথে যুক্ত হতে পারে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Linear: array, string, linked list, stack, queue, deque।
+   - Non-linear: tree (binary tree, BST, heap, trie) আর graph।
+   - সহজ কৌশল: নামে "tree" থাকলে বা graph হলে non-linear।
+   - Queue-তে ঢোকানোকে বলে **enqueue** (rear-এ), বের করাকে **dequeue** (front থেকে)।
 
    </blockquote>
    </details>
@@ -3749,20 +4929,49 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) Same type many data.** An array is a collection of many elements that are all of the **same data type**, stored in contiguous (side-by-side) memory locations.
+   **সঠিক উত্তর: (D) Same type many data।** Array মানেই একই ধরনের অনেকগুলো মান পাশাপাশি রাখা।
 
-   An **array** keeps its elements in one continuous block of memory. Because every element is the same type, every element has the same size. So the computer can find any element directly with a formula: address of `A[i]` = base address + i × (size of one element). This is why arrays give **O(1) random access** by index. For example, `int marks[5];` holds five integers and nothing else.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **A) various type data** — mixing types (int, char, float) together is done with a **structure** (`struct`) or class, not an array.
-   - **B) Only pointer type data** — an array *can* hold pointers, but it is not limited to them; it can hold int, char, float, etc.
-   - **C) Classes data** — an array can hold objects of one class, but "classes data" does not describe what an array is.
+   ধরুন 5 জন ছাত্রের নম্বর রাখতে হবে। আলাদা 5টি variable না বানিয়ে একটি **array** নিই:
 
-   **Remember for the exam:**
-   - Array = homogeneous (same type) + contiguous memory + fixed size (in C).
-   - Structure = heterogeneous (different types grouped together).
-   - Indexing starts at 0 in C, C++, Java and Python.
-   - Access by index: O(1). Insert or delete in the middle: O(n), because elements must be shifted.
+   ```c
+   int marks[5] = {70, 85, 60, 90, 75};
+   ```
+
+   - `int`: প্রতিটি ঘরে কী ধরনের data থাকবে। এখানে integer (পূর্ণ সংখ্যা)।
+   - `marks`: array-র নাম।
+   - `[5]`: কয়টি ঘর।
+
+   Type একবারই লেখা হয়, তাই **সব ঘরের type একই**। এমন সংগ্রহকে বলে **homogeneous**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   Type এক হওয়া দরকার কেন? ধরুন প্রথম ঘরের address 1000, আর একটি `int`-এর size 4 byte:
+
+   | Element | `marks[0]` | `marks[1]` | `marks[2]` | `marks[3]` | `marks[4]` |
+   |---|---|---|---|---|---|
+   | মান | 70 | 85 | 60 | 90 | 75 |
+   | Address | 1000 | 1004 | 1008 | 1012 | 1016 |
+
+   - ধাপ ১: সব ঘরের size সমান, তাই address সমান দূরত্বে বাড়ে।
+   - ধাপ ২: `marks[3]`-এর address = 1000 + 3 × 4 = 1012। সরাসরি হিসাব করেই পাওয়া গেল।
+   - ধাপ ৩: ঘরগুলোর type আলাদা হলে size আলাদা হতো, এই হিসাব চলত না।
+
+   তাই array-তে থাকে **একই type-এর অনেক data**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) নানা type একসাথে রাখতে হলে লাগে **structure** (`struct`) বা class।
+   - (B) Pointer-এর array হয়, তবে array শুধু pointer-এর জন্য নয়।
+   - (C) একই class-এর অনেক object নিয়েও array হয়, কিন্তু সেটা array-র পরিচয় নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Array = একই type + পাশাপাশি (contiguous) memory + C-তে নির্দিষ্ট size।
+   - Structure = আলাদা আলাদা type একসাথে (heterogeneous)।
+   - `A[i]`-এর address = base address + i × একটি element-এর size।
+   - Index দিয়ে পড়া O(1); মাঝখানে insert বা delete O(n), কারণ বাকিদের সরাতে হয়।
 
    </blockquote>
    </details>
@@ -3779,24 +4988,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Same type many data.** An array stores many values of one single data type in contiguous (side-by-side) memory locations.
+   **সঠিক উত্তর: (c) Same type many data।** একটি array-র সব ঘরে একই type-এর মান থাকে।
 
-   An **array** is a fixed-size collection of **homogeneous** elements — "homogeneous" means all elements are of the same type, such as all `int` or all `char`. Because every element has the same size and they sit next to each other, the address of any element can be calculated directly from its index. That is why `A[i]` is reached in O(1) time.
+   **আগে বেসিকটা বুঝি**
+
+   **Array**-কে ডিমের ট্রের মতো ভাবুন: সব খোপ একই মাপের, পাশাপাশি, আর সব খোপে একই জিনিস। **Data type** মানে মানটি কোন ধরনের, যেমন `int` (পূর্ণ সংখ্যা), `float` (দশমিক সংখ্যা), `char` (একটি অক্ষর)।
 
    ```c
-   int roll[4] = {11, 12, 13, 14};
+   int   roll[4]  = {11, 12, 13, 14};     /* চারটিই int */
+   char  grade[3] = {'A', 'B', 'A'};      /* তিনটিই char */
    ```
 
-   **Why the other options are wrong:**
-   - **(a) various type data** — grouping different types together is the job of a `struct` (structure) or class.
-   - **(b) Only pointer type data** — an array can hold pointers, but also int, float, char and so on.
-   - **(d) Classes data** — not a definition of an array; an array may hold objects, but always of one type.
+   প্রতিটি array-র জন্য type **একবারই** লেখা হয়েছে। সেটিই সব ঘরে খাটে।
 
-   **Remember for the exam:**
-   - Array: homogeneous, contiguous, fixed size (in C), index from 0.
-   - Structure: heterogeneous (mixed types).
-   - Address of `A[i]` = base address + i × size of one element.
-   - Access O(1); insertion or deletion in the middle O(n) because of shifting.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: `roll`-এ চারটি মান, মানে **many data**।
+   - ধাপ ২: চারটিই `int`, মানে **same type**।
+   - ধাপ ৩: দুটো মিলিয়ে "Same type many data"।
+
+   একজন ছাত্রের roll (int), নাম (char array) আর GPA (float) একসাথে রাখতে চাইলে array দিয়ে হবে না। তখন লাগে **structure**:
+
+   ```c
+   struct Student { int roll; char name[30]; float gpa; };
+   ```
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) নানা type একসাথে রাখা `struct` বা class-এর কাজ।
+   - (b) "Only pointer" ভুল। `int`, `float`, `char` সবকিছুরই array হয়।
+   - (d) "Classes data" দিয়ে array-র পরিচয় হয় না। Object-এর array হলেও সব object একই type-এর।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | | Array | Structure |
+   |---|---|---|
+   | Type | একই (homogeneous) | আলাদা হতে পারে (heterogeneous) |
+   | ধরা হয় | index দিয়ে: `roll[2]` | নাম দিয়ে: `s.roll` |
+
+   - C, C++, Java-তে index শুরু 0 থেকে। n ঘরের array-র শেষ index n − 1।
+   - ঘরগুলো memory-তে পাশাপাশি, তাই যেকোনো ঘরে সরাসরি যাওয়া যায়, O(1)।
 
    </blockquote>
    </details>
@@ -3813,28 +5044,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Stack.** A stack follows LIFO (Last In, First Out): the element added last is the first one removed.
+   **সঠিক উত্তর: (B) Stack।** Stack-এ যে element সবার শেষে রাখা হয়, সেটিই সবার আগে বের হয়।
 
-   A **stack** is like a pile of plates. You put a new plate on the top (**push**) and you also take a plate from the top (**pop**). So the plate you put last is the first one you take out. The only open end of a stack is called its **top**.
+   **আগে বেসিকটা বুঝি**
 
-   ![A stack with A, B, C: push places C on top, and pop removes C first](images/data-structure-stack-push-pop-lifo.webp)
-   *Figure: Push and pop both happen at the top of the stack, giving LIFO order. Source: GeeksforGeeks.*
+   **LIFO** = **L**ast **I**n, **F**irst **O**ut। মানে "শেষে ঢুকবে, আগে বের হবে"।
 
-   **Why the other options are wrong:**
-   - **A) Queue** — follows FIFO (First In, First Out): the first element added is the first removed.
-   - **C) File** — a file is a storage unit on disk, not a LIFO data structure.
-   - **D) কোনটি নয় (none of these)** — wrong, because the stack is LIFO.
+   ধোয়া প্লেটের গাদা ভাবুন। নতুন প্লেট রাখেন উপরে, নেওয়ার সময়ও উপরেরটাই নেন। শেষে রাখা প্লেটই আগে হাতে আসে।
 
-   **Remember for the exam:**
+   **Stack** ঠিক এমন। এর একটাই মুখ, নাম **top**:
+
+   - **push:** top-এ নতুন element রাখা।
+   - **pop:** top থেকে element তুলে নেওয়া।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ![A, B, C পরপর push করার পর pop করলে C বের হয়](images/data-structure-stack-push-pop-0004.svg)
+   *বাম থেকে ডানে দেখুন। সবুজ ঘরটি top।*
+
+   - ধাপ ১: push A, push B, push C। সবার শেষে ঢুকল C।
+   - ধাপ ২: pop করলে বের হয় C, তারপর B, তারপর A।
+   - ধাপ ৩: ঢোকার উল্টো ক্রমে বের হলো। এটাই LIFO, তাই উত্তর **Stack**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Queue হলো FIFO: আগে এলে আগে যায়, যেমন টিকিটের লাইন।
+   - (C) File হলো disk-এ data জমা রাখার একক। এর LIFO নিয়ম নেই।
+   - (D) "কোনটি নয়" খাটে না, কারণ stack-ই LIFO।
+
+   **পরীক্ষার জন্য মনে রাখুন**
 
    | | Stack | Queue |
    |---|---|---|
-   | Order | LIFO | FIFO |
-   | Insert | push (at top) | enqueue (at rear) |
-   | Delete | pop (from top) | dequeue (from front) |
-   | Uses | function calls, recursion, undo, expression evaluation, DFS | CPU scheduling, printer queue, BFS |
+   | নিয়ম | LIFO | FIFO |
+   | ঢোকানো | push (top-এ) | enqueue (rear-এ) |
+   | বের করা | pop (top থেকে) | dequeue (front থেকে) |
+   | ব্যবহার | function call, recursion, undo, DFS | CPU scheduling, printer, BFS |
 
-   - Trying to pop from an empty stack = **underflow**; pushing onto a full stack = **overflow**.
+   - খালি stack-এ pop করলে **underflow**, ভরা stack-এ push করলে **overflow**।
+   - FILO (First In, Last Out) মানেও stack-এর একই নিয়ম।
 
    </blockquote>
    </details>
@@ -3851,30 +5099,51 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) abc*+de-+.** In postfix (Reverse Polish) notation every operator comes **after** its two operands, and this expression evaluates cleanly on a stack, leaving exactly one result.
+   **সঠিক উত্তর: (B) abc\*+de-+।** এখানে প্রতিটি operator তার দুটি operand-এর পরে এসেছে, আর হিসাব শেষে ঠিক একটি ফল থাকে।
 
-   **Postfix notation** writes an operator after its operands: `a+b` becomes `ab+`. It needs no brackets. To check or evaluate it, scan left to right with a **stack**: push each operand; when you meet an operator, pop the top two values, apply the operator, and push the result. The expression is valid if every operator finds two operands and exactly one value is left at the end.
+   **আগে বেসিকটা বুঝি**
 
-   | Symbol read | Action | Stack after |
+   `a+b` লেখায় `a` ও `b` হলো **operand** (যাদের নিয়ে হিসাব), `+` হলো **operator** (যে কাজটা করে)। Operator কোথায় বসে, তা দিয়ে লেখার তিনটি ধরন:
+
+   | ধরন | Operator কোথায় | উদাহরণ |
    |---|---|---|
-   | a, b, c | push | a, b, c |
-   | * | pop c, b → push (b*c) | a, (b*c) |
-   | + | pop → push a+(b*c) | (a+b*c) |
-   | d, e | push | (a+b*c), d, e |
-   | - | pop e, d → push (d-e) | (a+b*c), (d-e) |
-   | + | pop → push final result | (a+b*c)+(d-e) |
+   | Infix | মাঝে | `a+b` |
+   | Prefix | আগে | `+ab` |
+   | **Postfix** | পরে | `ab+` |
 
-   One value is left, so the expression is valid. Its infix form is `a + b*c + (d - e)`.
+   Postfix বৈধ কি না, তা **stack** দিয়ে যাচাই করা যায়। বাম থেকে ডানে পড়ুন:
 
-   **Why the other options are wrong:**
-   - **A) a*b(c+d)** — has brackets and operators between operands; it is an (incomplete) infix form.
-   - **C) +ab** — operator comes first; that is **prefix** (Polish) notation.
-   - **D) a+b-c** — operators sit between operands; that is **infix** notation.
+   - Operand পেলে stack-এ রাখুন (push)।
+   - Operator পেলে উপরের **দুটি** তুলে (pop) হিসাব করে ফলটি আবার রাখুন।
+   - শেষে ঠিক **একটি** জিনিস থাকলে expression বৈধ।
 
-   **Remember for the exam:**
-   - Infix: `a+b` · Prefix: `+ab` · Postfix: `ab+`.
-   - Postfix and prefix need no brackets and no precedence rules.
-   - Converting infix to postfix and evaluating postfix both use a **stack**, in O(n) time.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   `abc*+de-+` চালাই:
+
+   | ধাপ | পড়লাম | কী করলাম | Stack (ডানেরটি top) |
+   |---|---|---|---|
+   | ১ | `a` `b` `c` | push | `a`, `b`, `c` |
+   | ২ | `*` | `b*c` | `a`, `b*c` |
+   | ৩ | `+` | `a+b*c` | `a+b*c` |
+   | ৪ | `d` `e` | push | `a+b*c`, `d`, `e` |
+   | ৫ | `-` | `d-e` | `a+b*c`, `d-e` |
+   | ৬ | `+` | দুটির যোগ | `(a+b*c)+(d-e)` |
+
+   প্রতিবার দুটি করে operand পাওয়া গেছে, শেষে একটিই ফল আছে। তাই এটি **valid postfix**। Infix-এ লিখলে `a+b*c+(d-e)`।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) `a*b(c+d)`: operator মাঝখানে, bracket-ও আছে। Postfix-এ bracket লাগে না।
+   - (C) `+ab`: operator আগে, তাই এটি **prefix**।
+   - (D) `a+b-c`: operator মাঝে, তাই এটি **infix**।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Postfix-এর আরেক নাম **Reverse Polish notation**, prefix-এর **Polish notation**।
+   - দ্রুত ছাঁকনি: valid postfix শুরু হয় operand দিয়ে, শেষ হয় operator দিয়ে।
+   - সব operator দুই operand-এর হলে operator = operand − 1। এখানে operand 5টি, operator 4টি।
+   - Prefix ও postfix-এ bracket বা precedence-এর নিয়ম লাগে না।
 
    </blockquote>
    </details>
@@ -3891,9 +5160,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Pointer to node.** Each linked-list node has a **data** field and a **link** field, and the link field is a pointer that holds the address of the next node.
+   **সঠিক উত্তর: (C) Pointer to node।** প্রতিটি node-কে মনে রাখতে হয় পরের node কোথায়, আর সেই ঠিকানাই থাকে দ্বিতীয় field-এ।
 
-   A **linked list** is a chain of nodes that are not stored side by side in memory. To keep the chain together, every node remembers where the next node is. So a node of a singly linked list has two parts: the data it stores, and a pointer to the next node of the same type. The last node's pointer is `NULL`, which marks the end of the list.
+   **আগে বেসিকটা বুঝি**
+
+   **Linked list** হলো **node**-এর শিকল। Array-র মতো এরা memory-তে পাশাপাশি থাকে না, ছড়িয়ে থাকে। তাই প্রতিটি node-এ পরেরটির ঠিকানা লিখে রাখতে হয়। অনেকটা গুপ্তধন খোঁজার খেলার মতো: এক চিরকুটে লেখা থাকে পরের চিরকুট কোথায়।
+
+   - **Field:** node-এর ভেতরের একেকটি অংশ।
+   - **Pointer:** এমন মান, যা অন্য কিছুর memory address (ঠিকানা) রাখে।
+
+   ![তিন node-এর linked list: 10, 20, 30; প্রতিটির next ঘরে পরের node-এর address, শেষটিতে NULL](images/data-structure-linked-list-node-0097.svg)
+   *প্রথম node-এর next ঘরে 2400, আর পরের node-এর address-ও 2400।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   C-তে node লেখা হয় এভাবে:
 
    ```c
    struct Node {
@@ -3902,18 +5183,25 @@
    };
    ```
 
-   Here `next` is a "pointer to node" — a pointer to another `struct Node`.
+   - ধাপ ১: `data` = আসল মান। এটি **data field**।
+   - ধাপ ২: `next`-এর type `struct Node *`। `*` মানে pointer, আর সেটি আরেকটি `struct Node`-কে দেখায়।
+   - ধাপ ৩: অর্থাৎ অন্য field-টি হলো **pointer to node**।
 
-   **Why the other options are wrong:**
-   - **A) Pointer to char** — a char pointer cannot point to the next node; it points to a character.
-   - **B) Node** — a node cannot contain a whole node inside itself; it stores only the address of the next node.
-   - **D) Null** — NULL is just the *value* stored in the last node's pointer, not the name of the field.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam:**
-   - Singly linked list node: data + next.
-   - Doubly linked list node: prev + data + next (three fields).
-   - Circular linked list: the last node points back to the first node instead of NULL.
-   - The first node is reached through a `head` pointer; access to the k-th node is O(n).
+   - (A) Pointer to char একটি অক্ষরের ঠিকানা রাখে, node-এর নয়।
+   - (B) Node: একটি node-এর ভেতরে আস্ত আরেকটি node রাখা যায় না, তাহলে size-এর শেষ থাকত না। রাখা হয় তার **ঠিকানা**।
+   - (D) Null কোনো field নয়, একটি **মান**। শেষ node-এর `next`-এ এটি থাকে, বোঝায় "আর কেউ নেই"।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | ধরন | Node-এ কী থাকে |
+   |---|---|
+   | Singly linked list | data + next |
+   | Doubly linked list | prev + data + next (তিনটি field) |
+   | Circular linked list | শেষ node-এর next প্রথম node-কে দেখায়, NULL নয় |
+
+   - শুরুর node-এর ঠিকানা থাকে `head`-এ। এটি হারালে পুরো list হারিয়ে যায়।
 
    </blockquote>
    </details>
@@ -3930,27 +5218,49 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Adjacency list.** A graph is stored in memory either as an **adjacency matrix** or as an **adjacency list**; of the options, only the adjacency list is a graph representation.
+   **সঠিক উত্তর: (C) Adjacency list।** প্রতিটি vertex-এর পাশে তার প্রতিবেশীদের তালিকা লিখে রাখলেই পুরো graph রাখা হয়ে যায়।
 
-   A **graph** is a set of vertices (nodes) joined by edges. To store it, we must remember which vertex is connected to which.
-   - An **adjacency list** keeps, for every vertex, a list of its neighbouring vertices. For example, if vertex 0 is joined to 1 and 4, then list[0] = {1, 4}. It uses O(V + E) space, where V is the number of vertices and E the number of edges, so it is best for **sparse** graphs (few edges).
-   - An **adjacency matrix** is a V × V table where cell [i][j] is 1 if there is an edge from i to j, else 0. It uses O(V²) space, but checking one edge takes O(1).
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **A) Queue** — used *inside* BFS (breadth-first search) to visit a graph, but it does not store the graph.
-   - **B) Stack** — used *inside* DFS (depth-first search), not to represent the graph.
-   - **D) Pointer** — pointers may be used to build the lists, but "pointer" by itself is not a graph representation.
+   - **Graph:** কিছু **vertex** (বিন্দু বা node) আর তাদের যুক্ত করা কিছু **edge** (দাগ)। যেমন Facebook-এ মানুষ হলো vertex, বন্ধুত্ব হলো edge।
+   - **Represent করা:** এই ছবিটা computer-এর memory-তে এমনভাবে রাখা, যাতে বোঝা যায় কে কার সাথে যুক্ত।
+   - **Adjacent:** edge দিয়ে সরাসরি যুক্ত, মানে প্রতিবেশী।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ![চার vertex-এর graph ও তার adjacency list; 1-এর তালিকায় 0, 2, 3](images/data-structure-graph-adjacency-list-0098.svg)
+   *নীল ঘর vertex, তার পাশে সবুজ ঘরগুলো তার প্রতিবেশী।*
+
+   - ধাপ ১: Vertex 1 যুক্ত 0, 2, 3-এর সাথে। তাই 1-এর তালিকা: 0, 2, 3।
+   - ধাপ ২: Vertex 2 যুক্ত শুধু 1-এর সাথে। তালিকা: 1।
+   - ধাপ ৩: সব vertex-এর এমন তালিকা মিলে **adjacency list**।
+
+   আরেকটি উপায় **adjacency matrix**: একটি table, যেখানে edge থাকলে 1, না থাকলে 0।
+
+   | | 0 | 1 | 2 | 3 |
+   |---|---|---|---|---|
+   | **0** | 0 | 1 | 0 | 1 |
+   | **1** | 1 | 0 | 1 | 1 |
+   | **2** | 0 | 1 | 0 | 0 |
+   | **3** | 1 | 1 | 0 | 0 |
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Queue লাগে graph **ঘুরতে** (BFS), graph রাখতে নয়।
+   - (B) Stack-ও লাগে graph ঘুরতে (DFS)।
+   - (D) Pointer দিয়ে list বানানো যায়, কিন্তু শুধু "pointer" কোনো graph representation-এর নাম নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   V = vertex-এর সংখ্যা, E = edge-এর সংখ্যা।
 
    | | Adjacency matrix | Adjacency list |
    |---|---|---|
-   | Space | O(V²) | O(V + E) |
-   | Check if edge (u, v) exists | O(1) | O(degree of u) |
-   | Best for | Dense graphs | Sparse graphs |
+   | জায়গা | O(V²) | O(V + E) |
+   | একটি edge আছে কি না দেখা | O(1) | প্রতিবেশীদের তালিকা দেখতে হয় |
+   | ভালো | dense graph (edge অনেক) | sparse graph (edge কম) |
 
-   - BFS uses a **queue**; DFS uses a **stack** (or recursion).
-   - Other representations: incidence matrix, edge list.
+   - Undirected graph-এর adjacency matrix symmetric: উপরের অংশ নিচের অংশের আয়না।
 
    </blockquote>
    </details>
@@ -3967,41 +5277,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) 5.** The number of different binary tree shapes with n unlabeled nodes is the n-th **Catalan number**, and for n = 3 it is 5.
+   **সঠিক উত্তর: (C) 5।** তিনটি নামহীন node দিয়ে ঠিক পাঁচটি আলাদা আকারের binary tree আঁকা যায়।
 
-   **Unlabeled** means the nodes have no names, so only the *shape* of the tree matters. The formula is:
+   **আগে বেসিকটা বুঝি**
 
-   C(n) = (2n)! / ((n + 1)! × n!)
+   - **Binary tree:** প্রতিটি node-এর সর্বোচ্চ 2টি child। **Left** আর **right** আলাদা ধরা হয়। তাই child বামে থাকা আর ডানে থাকা দুটি ভিন্ন tree।
+   - **Unlabeled node:** node-এর গায়ে কোনো নাম বা সংখ্যা নেই। তাই শুধু **আকার** আলাদা হলে আলাদা tree ধরব।
 
-   For n = 3: C(3) = 6! / (4! × 3!) = 720 / (24 × 6) = 720 / 144 = **5**.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   You can also list them. Put one node at the root; the other two nodes are split between the left and right subtrees:
-   - 2 on the left, 0 on the right → 2 shapes (left-left chain, left-right zigzag)
-   - 1 on the left, 1 on the right → 1 shape (a balanced tree)
-   - 0 on the left, 2 on the right → 2 shapes (right-right chain, right-left zigzag)
+   একটি node হবে root। বাকি 2টি node left আর right-এ ভাগ করি:
 
-   Total = 2 + 1 + 2 = 5.
+   - ধাপ ১: Left-এ 2টি, right-এ 0টি। 2টি node নিজেদের মধ্যে 2ভাবে সাজে। মোট **2**।
+   - ধাপ ২: Left-এ 1টি, right-এ 1টি। সাজানোর উপায় **1**।
+   - ধাপ ৩: Left-এ 0টি, right-এ 2টি। আবার **2**।
+   - ধাপ ৪: মোট 2 + 1 + 2 = **5**।
 
-   ```text
-       o        o        o        o          o
-      /        /        / \        \          \
-     o        o        o   o        o          o
-    /          \                     \        /
-   o            o                     o      o
-   ```
+   ![তিনটি নামহীন node-এর পাঁচটি আলাদা binary tree](images/data-structure-five-binary-tree-shapes-0099.svg)
+   *সবুজ বৃত্ত root। পাঁচটি আকারই আলাদা।*
 
-   **Why the other options are wrong:**
-   - **A) 1, B) 3, D) 4** — they miss some of the five shapes shown above.
+   সূত্র দিয়েও মেলানো যায়। এই সংখ্যাগুলোর নাম **Catalan number**:
 
-   **Remember for the exam:**
+   $$C(n) = \frac{(2n)!}{(n+1)!\,n!} \quad\Rightarrow\quad C(3) = \frac{6!}{4!\,3!} = \frac{720}{24 \times 6} = 5$$
 
-   | n (nodes) | 1 | 2 | 3 | 4 | 5 |
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) 1 হতো শুধু একটি node থাকলে।
+   - (B) 3 আসে left আর right-কে আলাদা না ধরলে বা আঁকাবাঁকা আকারগুলো (2 ও 4) বাদ দিলে।
+   - (D) 4 আসে পাঁচটির একটি বাদ পড়লে, যেমন দুই পাশে একটি করে child থাকা আকারটি।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Node n | 1 | 2 | 3 | 4 | 5 |
    |---|---|---|---|---|---|
-   | Unlabeled binary trees (Catalan) | 1 | 2 | 5 | 14 | 42 |
-   | Labeled binary trees = Catalan × n! | 1 | 4 | 30 | 336 | 5040 |
+   | Unlabeled binary tree | 1 | 2 | **5** | 14 | 42 |
+   | Labeled binary tree (× n!) | 1 | 4 | 30 | 336 | 5040 |
 
-   - The number of different BSTs with n distinct keys is also the Catalan number (5 for 3 keys).
-   - Labeled trees (any shape, not only binary) with n nodes: n^(n−2) (Cayley's formula).
+   - "Labeled" লেখা থাকলে Catalan number-কে n! দিয়ে গুণ করুন: n = 3 হলে 5 × 6 = 30।
+   - n টি আলাদা key দিয়ে কয়টি **BST** হয়? সেটাও Catalan number, n = 3 হলে 5।
 
    </blockquote>
    </details>
@@ -4018,24 +5331,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) None of these.** Strings, lists and stacks all keep their elements in one single sequence, so all three are linear; none of them is non-linear.
+   **সঠিক উত্তর: (D) None of these।** String, list, stack তিনটিই এক সারিতে সাজানো, তাই এদের কেউই non-linear নয়।
 
-   A **non-linear data structure** arranges elements on several levels or as a network, so one element can be connected to many others — trees and graphs are the standard examples. A **linear data structure** stores elements one after another, each with at most one previous and one next element.
-   - A **string** is a sequence of characters, usually stored as a character array — linear.
-   - A **list** (array list or linked list) holds items in order — linear.
-   - A **stack** holds items in a single pile with access at the top — linear.
+   **আগে বেসিকটা বুঝি**
 
-   Since none of A, B, C is non-linear, the answer is "None of these".
+   - **Linear:** element-গুলো এক সারিতে। একটির পরে বড়জোর একটিই থাকে। এক দিক ধরে হাঁটলে সবাইকে দেখা যায়।
+   - **Non-linear:** একটি element থেকে একাধিক দিকে যাওয়া যায়। যেমন **tree** (শাখা) আর **graph** (জাল)।
 
-   **Why the other options are wrong:**
-   - **A) Strings** — a straight sequence of characters; linear.
-   - **B) Lists** — a straight sequence of items; linear.
-   - **C) Stacks** — a straight pile with one open end (LIFO); linear.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
-   - Linear: array, string, linked list, stack, queue, deque.
-   - Non-linear: tree, binary tree, BST, heap, graph, trie.
-   - Linear structures can be traversed in one pass; non-linear ones need tree/graph traversals (DFS, BFS).
+   প্রশ্ন চাইছে non-linear। একটি একটি করে দেখি:
+
+   | Option | ভেতরে কেমন | ধরন |
+   |---|---|---|
+   | Strings | `"BANK"` = B, A, N, K পরপর | linear |
+   | Lists | 10 → 20 → 30 | linear |
+   | Stacks | একটার উপর একটা প্লেট | linear |
+
+   - ধাপ ১: তিনটিই linear।
+   - ধাপ ২: তাই non-linear কেউ নেই, উত্তর **None of these**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) String হলো অক্ষরের সারি, সাধারণত char array হিসেবে রাখা হয়।
+   - (B) List, array দিয়ে হোক বা linked list, element থাকে একটার পর একটা।
+   - (C) Stack-এ ঢোকা-বের হওয়া শুধু এক মাথা দিয়ে (LIFO), তবু element-গুলো এক সারিতেই। "উপর-নিচ" দেখে একে hierarchy ভাববেন না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Non-linear-এর তালিকা ছোট, ওটাই মুখস্থ রাখুন: **tree ও graph** (heap, BST, trie সবই tree-র দলে)। বাকি পরিচিতগুলো linear।
+   - প্রশ্নে "linear" না "non-linear" চাওয়া হয়েছে, আগে দাগ দিন। একই option দিয়ে দুভাবেই প্রশ্ন আসে।
+   - Linear-এ এক loop-এই সব element দেখা যায়; tree ও graph-এ লাগে BFS বা DFS।
 
    </blockquote>
    </details>
@@ -4052,25 +5378,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Stack.** To evaluate a postfix expression, operands are pushed onto a stack and each operator pops the top two operands, so a stack is required.
+   **সঠিক উত্তর: (B) Stack।** Postfix-এ operator এলে সবচেয়ে শেষে পাওয়া দুটি সংখ্যা লাগে, আর শেষেরটা আগে দেওয়াই stack-এর কাজ।
 
-   In **postfix** notation, the operator comes after its operands, e.g. `2 3 4 * +`. The algorithm scans left to right:
-   - If the symbol is an operand (number), **push** it.
-   - If it is an operator, **pop** two values, apply the operator (second popped value op first popped value), and **push** the result.
-   - At the end, the single value left on the stack is the answer.
+   **আগে বেসিকটা বুঝি**
 
-   Example `2 3 4 * +`: push 2, 3, 4 → `*` pops 4 and 3, pushes 12 → `+` pops 12 and 2, pushes 14. Answer = 14. Each symbol is handled once, so the time is O(n).
+   - **Postfix expression:** operator বসে সংখ্যার **পরে**। `3 + 4`-কে লেখা হয় `3 4 +`।
+   - **Stack:** প্লেটের গাদার মতো। শেষে রাখা জিনিস আগে ওঠে (LIFO)। রাখা = **push**, তোলা = **pop**।
 
-   **Why the other options are wrong:**
-   - **A) Queue** — FIFO order would give the oldest operand, not the most recent ones the operator needs.
-   - **C) Link List** — can be used to *build* a stack, but the required behaviour is the stack (LIFO).
-   - **D) Array** — same: it can store a stack, but the data structure the algorithm needs is a stack.
+   নিয়ম (বাম থেকে ডানে পড়ুন):
 
-   **Remember for the exam:**
-   - Infix → postfix conversion: uses a stack (for operators).
-   - Postfix evaluation: uses a stack (for operands).
-   - Prefix evaluation: also a stack, but scan **right to left**.
-   - Other stack uses: function calls / recursion, undo, bracket matching, DFS, backtracking.
+   - সংখ্যা পেলে push।
+   - Operator পেলে দুটি pop করে হিসাব, তারপর ফলটি push।
+   - শেষে stack-এ যা থাকে, সেটাই উত্তর।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   উদাহরণ: `2 3 4 * +`
+
+   | ধাপ | পড়লাম | কাজ | Stack (ডানেরটি top) |
+   |---|---|---|---|
+   | ১ | 2 | push | 2 |
+   | ২ | 3 | push | 2, 3 |
+   | ৩ | 4 | push | 2, 3, 4 |
+   | ৪ | `*` | 4 ও 3 pop, 3 × 4 = 12 push | 2, 12 |
+   | ৫ | `+` | 12 ও 2 pop, 2 + 12 = 14 push | **14** |
+
+   ধাপ ৪ দেখুন: `*`-এর দরকার 3 ও 4, মানে **সবচেয়ে পরে** রাখা দুটি। Stack ঠিক সেগুলোই দেয়। তাই উত্তর stack।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Queue আগে রাখা জিনিস আগে দেয় (FIFO)। ধাপ ৪-এ সে দিত 2 ও 3, হিসাব ভুল হতো।
+   - (C) Linked list দিয়ে stack **বানানো** যায়, কিন্তু দরকারি নিয়মটা stack-এর।
+   - (D) Array দিয়েও stack বানানো যায়। তবু algorithm-এ যে data structure-এর নাম আসে, তা stack।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `-` ও `/`-এ ক্রম জরুরি: পরে pop হওয়াটি **বামে** বসে। `8 2 -` মানে 8 − 2 = 6।
+   - Infix → postfix বানাতেও stack লাগে, তবে সেখানে stack-এ থাকে **operator**। হিসাবের সময় থাকে **operand**।
+   - Prefix হিসাব করতে **ডান থেকে বামে** পড়তে হয়, stack সেখানেও লাগে।
+   - n টি চিহ্নের expression-এ সময় O(n)।
 
    </blockquote>
    </details>
@@ -4087,22 +5433,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) All of above.** Strings, lists and queues all store their elements one after another in a single sequence, so every one of them is linear.
+   **সঠিক উত্তর: (D) All of above।** String, list আর queue তিনটিতেই element থাকে এক সারিতে, তাই তিনটিই linear।
 
-   A **linear data structure** is one where each element has at most one element before it and one after it, so you can visit all elements in one straight pass.
-   - A **string** is a sequence of characters (stored like a char array).
-   - A **list** (array list or linked list) keeps items in order.
-   - A **queue** keeps items in a line, adding at the rear and removing from the front (FIFO).
+   **আগে বেসিকটা বুঝি**
 
-   All three fit the definition, so "All of above" is correct.
+   **Linear data structure** চেনার উপায়: প্রতিটি element-এর ঠিক আগে বড়জোর একটি আর ঠিক পরে বড়জোর একটি element থাকবে। এক লাইনে দাঁড়ানো মানুষের মতো।
 
-   **Why the other options are wrong:**
-   - **A) Strings, B) Lists, C) Queue** — each is correct on its own, but choosing only one ignores that the other two are linear as well.
+   এর উল্টো **non-linear**: একজনের সাথে একাধিক জন যুক্ত, যেমন tree-তে এক parent-এর কয়েকটি child।
 
-   **Remember for the exam:**
-   - Linear: array, string, linked list, stack, queue, deque.
-   - Non-linear: tree, graph, heap, trie.
-   - Linear structures sit on a single level; non-linear ones have multiple levels or many-to-many links.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: **String** `"DHAKA"`: D-এর পরে H, H-এর পরে A, এভাবে এক সারি। Linear।
+   - ধাপ ২: **List** 5 → 8 → 12: 8-এর আগে শুধু 5, পরে শুধু 12। Linear।
+   - ধাপ ৩: **Queue**: লোক দাঁড়ায় পেছনে, বের হয় সামনে থেকে, কিন্তু সারি একটাই। Linear।
+   - ধাপ ৪: তিনটিই সঠিক, তাই **All of above**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Strings linear ঠিকই, কিন্তু শুধু এটিই নয়।
+   - (B) Lists-ও linear, কিন্তু একা নয়।
+   - (C) Queue-ও linear, কিন্তু একা নয়। তাড়াহুড়ায় অনেকে queue দেখেই এটি দাগান।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Linear: array, string, linked list, stack, queue, deque।
+   - Non-linear: tree, graph, heap, trie।
+   - "All of above" থাকলে অন্তত **দুটি** option সত্য কি না দেখুন। দুটি সত্য হলে (আর একটিই উত্তর হলে) "All of above"-ই উত্তর।
+   - "এক সারি" বলতে যুক্তির ক্রম বোঝায়, memory-র জায়গা নয়। Linked list-এর node ছড়ানো থাকে, তবু সেটি linear।
 
    </blockquote>
    </details>
@@ -4119,32 +5476,50 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) Traversal.** Traversal means visiting every element of a data structure exactly once so that it can be processed (printed, counted, updated and so on).
+   **সঠিক উত্তর: (D) Traversal।** List-এর প্রতিটি element-এর কাছে একবার করে গিয়ে কাজ করাকেই traversal বলে।
 
-   **Traversing** a list means starting at the first element and moving to each next element until the end. For an array, a simple loop from index 0 to n − 1 does it; for a linked list, we start at `head` and follow the `next` pointers until we reach `NULL`. It takes O(n) time because each element is visited once.
+   **আগে বেসিকটা বুঝি**
+
+   - **List:** পরপর সাজানো কিছু element।
+   - **Processing:** element নিয়ে কিছু করা। যেমন ছাপানো, যোগ করা, গোনা, মান বদলানো।
+   - **Traversal:** শুরু থেকে শেষ পর্যন্ত **প্রতিটি element ঠিক একবার** দেখা। শিক্ষক যখন হাজিরা খাতা ধরে একে একে সবার নাম ডাকেন, সেটাই traversal।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রশ্নের মূল শব্দ "**each** element"। সবার কাছে যেতে হবে।
 
    ```c
-   for (int i = 0; i < n; i++)
-       printf("%d ", A[i]);   /* traversal of an array */
+   int A[4] = {5, 8, 2, 9};
+   int sum = 0;
+   for (int i = 0; i < 4; i++)
+       sum = sum + A[i];
    ```
 
-   **Why the other options are wrong:**
-   - **A) Sorting** — arranging elements in a certain order (ascending or descending).
-   - **B) Merging** — combining two lists (often sorted) into one.
-   - **C) Inserting** — adding a new element to the structure.
+   - ধাপ ১: `i` চলে 0 থেকে 3 পর্যন্ত, তাই চারটি ঘরই একবার করে দেখা হয়।
+   - ধাপ ২: প্রতিবার element নিয়ে কাজ হয় (যোগ): 5, 13, 15, 24।
+   - ধাপ ৩: এই "সবাইকে একবার দেখা" কাজের নামই **traversal**।
 
-   **Remember for the exam — basic data-structure operations:**
+   Linked list হলে `head` থেকে শুরু করে `next` ধরে ধরে `NULL` পর্যন্ত যেতে হয়।
 
-   | Operation | Meaning |
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Sorting মানে element-গুলোকে ছোট-বড় ক্রমে সাজানো।
+   - (B) Merging মানে দুটি list মিলিয়ে একটি বানানো।
+   - (C) Inserting মানে নতুন একটি element যোগ করা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Operation | কাজ |
    |---|---|
-   | Traversal | Visit each element once |
-   | Searching | Find the location of a given element |
-   | Insertion | Add a new element |
-   | Deletion | Remove an element |
-   | Sorting | Arrange elements in order |
-   | Merging | Combine two lists into one |
+   | Traversing | প্রতিটি element একবার দেখা |
+   | Searching | একটি element কোথায় আছে বের করা |
+   | Inserting | নতুন element যোগ করা |
+   | Deleting | element বাদ দেওয়া |
+   | Sorting | ক্রমে সাজানো |
+   | Merging | দুটি মিলিয়ে একটি করা |
 
-   - Tree traversals: preorder, inorder, postorder, level order. Graph traversals: BFS and DFS.
+   - n টি element হলে traversal-এর সময় O(n)।
+   - Tree-র traversal: preorder, inorder, postorder, level order। Graph-এর: BFS, DFS।
 
    </blockquote>
    </details>
@@ -4161,25 +5536,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) linear array.** A linear array is an indexed structure: any element can be reached directly by its index, like `A[5]`, in O(1) time. A linked list has no index.
+   **সঠিক উত্তর: (A) linear array।** Array-র প্রতিটি ঘরের একটি নম্বর (index) আছে, তাই নম্বর বলেই সরাসরি যেকোনো ঘরে যাওয়া যায়।
 
-   An **index structure** (indexed structure) is one where each element has a position number, its **index**, and you can jump straight to any position. In a **linear array**, the elements sit side by side in memory, so the computer calculates the address directly: address of `A[i]` = base address + i × element size. That is called **random access**.
+   **আগে বেসিকটা বুঝি**
 
-   A **linked list** works differently. Its nodes are scattered in memory, and each node only knows where the next node is. To reach the 5th node you must start at `head` and follow 4 links. This is **sequential access**, O(n) time, so a linked list is not an indexed structure.
+   - **Index:** ঘরের ক্রমিক নম্বর। `A[3]` মানে A-র index 3-এর ঘর।
+   - **Index structure** (indexed structure): যে data structure-এ index বলে দিলেই এক ধাপে সেই element পাওয়া যায়।
+   - **Linear array:** এক সারির সাধারণ array। ঘরগুলো memory-তে পাশাপাশি।
+   - **Link list:** node-এর শিকল। প্রতিটি node শুধু তার পরের node-এর ঠিকানা জানে।
 
-   **Why the other options are wrong:**
-   - **B) link list** — accessed by following pointers from the head, not by index.
-   - **C) both a and b** — wrong because the linked list is not indexed.
-   - **D) none** — wrong because the linear array is indexed.
+   তুলনা: array হলো রুম নম্বর লেখা হোটেলের করিডোর, linked list হলো এমন পথ যেখানে প্রতিজন শুধু পরের জনের বাড়ি চেনে।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
+
+   দুটিতেই index 4-এর (পঞ্চম) element চাই।
+
+   - ধাপ ১ (array): শুরুর address 1000, একটি element 4 byte হলে `A[4]`-এর address = 1000 + 4 × 4 = 1016। এক হিসাবেই পৌঁছালাম। একে বলে **random access**।
+   - ধাপ ২ (linked list): `head` থেকে প্রথম node, সেখান থেকে দ্বিতীয়, এভাবে **4টি link** পার হয়ে পঞ্চম node। কোনো shortcut নেই। একে বলে **sequential access**।
+   - ধাপ ৩: তাই indexed শুধু **linear array**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) Link list-এ ঘরের নম্বর দিয়ে সরাসরি যাওয়ার উপায় নেই, link ধরে হাঁটতে হয়।
+   - (C) Linked list indexed নয়, তাই "both" হয় না।
+   - (D) Array indexed, তাই "none" হয় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
 
    | | Array | Linked list |
    |---|---|---|
-   | Access | Random, by index, O(1) | Sequential, O(n) |
-   | Memory | Contiguous | Scattered nodes linked by pointers |
-   | Size | Fixed (in C) | Grows and shrinks at run time |
-   | Insert/delete in middle | O(n), needs shifting | O(1) once the position is known |
+   | Access | random, O(1) | sequential, O(n) |
+   | Memory | পাশাপাশি (contiguous) | ছড়ানো, pointer দিয়ে যুক্ত |
+   | Size | C-তে সাধারণত নির্দিষ্ট | চলার সময় বাড়ে-কমে |
+   | বাড়তি জায়গা | লাগে না | প্রতি node-এ pointer |
+
+   - **Binary search**-এ সরাসরি মাঝের ঘরে যেতে হয়, তাই এটি array-তে ভালো চলে, linked list-এ নয়।
 
    </blockquote>
    </details>
@@ -4196,34 +5587,50 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Link List.** Inserting into a linked list at a known position only changes two pointers, while an array must shift every later element one place to make room.
+   **সঠিক উত্তর: (C) Link List।** Linked list-এ মাঝখানে নতুন element ঢোকাতে শুধু দুটি link বদলালেই হয়, অন্য কাউকে সরাতে হয় না।
 
-   In an **array**, elements sit next to each other in memory. To insert a new value at position k, every element from k to the end must move one step to the right first. In the worst case (insert at the front) that is n moves, so the cost is **O(n)**. A fixed-size array may also be full.
+   **আগে বেসিকটা বুঝি**
 
-   In a **linked list**, nodes are joined by pointers. To insert a new node after a node `p`, you only do:
+   - **Insertion at a particular position:** ইচ্ছেমতো কোনো জায়গায়, যেমন 10 আর 20-এর মাঝে, নতুন মান বসানো।
+   - **Less costly:** কম কাজ, কম ধাপ।
+   - **Array:** ঘরগুলো পাশাপাশি, মাঝে ফাঁক নেই। বেঞ্চে গাদাগাদি বসা লোকের মতো: মাঝে কেউ বসতে চাইলে ডানের সবাইকে সরতে হয়।
+   - **Linked list:** প্রতিটি node-এ পরের node-এর ঠিকানা থাকে। হাত ধরে দাঁড়ানো লোকের মতো: মাঝে কেউ ঢুকলে শুধু দুটি হাত বদলায়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   10, 20, 30, 40-এর মধ্যে 10-এর পরে 15 বসাই।
+
+   ![Array-তে 15 ঢোকাতে 20, 30, 40 সরে; linked list-এ শুধু 10 ও 15-এর link বদলায়](images/data-structure-array-vs-list-insert-0105.svg)
+   *উপরে লাল ঘরগুলো সরেছে, নিচে কেউ সরেনি।*
+
+   - ধাপ ১ (array): 40, 30, 20 একে একে ডানে সরাতে হলো, তারপর 15 বসল। n টি element থাকলে সর্বোচ্চ n বার সরানো লাগে, তাই **O(n)**।
+   - ধাপ ২ (linked list): `p` হলো 10-এর node। কাজ মাত্র দুটি:
 
    ```c
-   newNode->next = p->next;
-   p->next = newNode;
+   newNode->next = p->next;   /* 15 এখন 20-কে দেখায় */
+   p->next = newNode;         /* 10 এখন 15-কে দেখায় */
    ```
 
-   No other element moves, so the insertion itself is **O(1)**. (Finding the position may still need a walk from the head.)
+   - ধাপ ৩: List যত বড়ই হোক, কাজ দুটিই। তাই **O(1)**।
 
-   **Why the other options are wrong:**
-   - **A) Array** — needs shifting of elements, O(n).
-   - **B) Queue** — only allows insertion at the rear, not at any chosen position.
-   - **D) Stack** — only allows insertion at the top, not at any chosen position.
+   একটি শর্ত আছে: জায়গাটির ঠিকানা (`p`) আগে জানা থাকতে হবে। না জানলে খুঁজতে O(n) লাগে, তবে element সরানোর ঝামেলা তখনো নেই।
 
-   **Remember for the exam:**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Operation | Array | Linked list |
+   - (A) Array-তে পরের সব element সরাতে হয়।
+   - (B) Queue-তে নতুন element বসে শুধু পেছনে (rear), ইচ্ছেমতো জায়গায় নয়।
+   - (D) Stack-এ বসে শুধু উপরে (top)।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | কাজ | Array | Linked list |
    |---|---|---|
-   | Access k-th element | O(1) | O(n) |
-   | Insert / delete at the front | O(n) | O(1) |
-   | Insert / delete at a known middle position | O(n) | O(1) |
-   | Extra memory | None | One pointer per node |
+   | k-তম element পড়া | O(1) | O(n) |
+   | শুরুতে insert | O(n) | O(1) |
+   | জানা জায়গায় insert বা delete | O(n) | O(1) |
 
-   - Frequent access → use an array. Frequent insertion/deletion → use a linked list.
+   - বেশি পড়া হলে array, বেশি insert ও delete হলে linked list।
+   - উপরের code-এ লাইন দুটির ক্রম উল্টে দিলে বাকি list-এর ঠিকানা হারিয়ে যায়।
 
    </blockquote>
    </details>
@@ -4240,27 +5647,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Both A and B.** A linked list is usually built with pointers to dynamically created nodes, but it can also be built inside an array, where each element stores an array index as its "next" link.
+   **সঠিক উত্তর: (C) Both A and B।** Linked list-এর node-গুলো pointer দিয়েও জোড়া যায়, আবার একটি array-র ভেতরে index দিয়েও জোড়া যায়।
 
-   **Pointer implementation (dynamic):** each node is created at run time with `malloc` (C) or `new` (C++/Java), and stores its data plus a pointer to the next node. The list can grow as long as memory is available.
+   **আগে বেসিকটা বুঝি**
 
-   **Array implementation (static):** we take an array of nodes, and each node stores its data and the **index** of the next node instead of a memory address. A special value such as −1 means "no next node" (like NULL). This is useful when a language has no pointers, or when we want to manage memory ourselves.
+   **Linked list** হলো একের পর এক জোড়া দেওয়া কিছু **node**-এর তালিকা। প্রতিটি node-এ দুটি জিনিস থাকে:
+
+   - **data:** আসল মান
+   - **next:** পরের node কোথায় আছে, তার ঠিকানা
+
+   Linked list হতে হলে শুধু একটি শর্ত দরকার: প্রতিটি node যেন পরের node-টি দেখিয়ে দিতে পারে। "ঠিকানা" কীভাবে লেখা হবে, সেটাই দুই পদ্ধতির পার্থক্য।
+
+   ![উপরে pointer দিয়ে তিনটি node: next-এ address 2000, 3500, NULL; নিচে array দিয়ে একই list: next-এ index 2, -1, 1](images/data-structure-list-by-pointer-or-index-0106.svg)
+   *নীল ঘরগুলো দেখুন: উপরে address, নিচে index। দুই জায়গাতেই ক্রম A, B, C।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: **Pointer দিয়ে।** Pointer মানে এমন variable, যাতে memory-র address থাকে। C-তে `malloc` দিয়ে দরকারমতো node বানিয়ে `next`-এ পরের node-এর address রাখা হয়।
+   - ধাপ ২: **Array দিয়ে।** আগে থেকে একটি node-এর array নেওয়া হয়। `next`-এ address-এর বদলে থাকে পরের node-এর index। শেষ node-এ `-1` রাখা হয়, কারণ `-1` কোনো বৈধ index নয়।
+   - ধাপ ৩: দুটি পদ্ধতিই কাজ করে, তাই উত্তর Both A and B।
 
    ```c
-   struct Node { int data; int next; };   /* next = index of next node */
+   struct Node { int data; int next; };  /* next = পরের node-এর index */
    struct Node pool[100];
    ```
 
-   **Why the other options are wrong:**
-   - **A) Array** — correct by itself, but it ignores the more common pointer method.
-   - **B) Pointer** — correct by itself, but it ignores the array method.
-   - **D) None of above** — wrong, because both methods work.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam:**
-   - Stacks and queues can also be implemented using either an array or a linked list.
-   - Dynamic (pointer) linked list: size changes at run time, extra memory for each pointer.
-   - Static (array) linked list: size is limited by the array, links are indexes, end marker is often −1.
-   - Singly linked node: data + next. Doubly linked node: prev + data + next.
+   - (A) Array দিয়ে করা যায় ঠিকই, কিন্তু শুধু এটি বললে সবচেয়ে প্রচলিত pointer পদ্ধতি বাদ পড়ে।
+   - (B) Pointer দিয়েও করা যায়, কিন্তু শুধু এটি বললে array পদ্ধতি বাদ পড়ে।
+   - (D) দুটি পদ্ধতিই চলে, তাই "None" হয় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Pointer-এর list-কে **dynamic** বলে: program চলার সময় বাড়ে বা কমে।
+   - Array-র list-কে **static** বলে: সর্বোচ্চ size আগেই ঠিক করা থাকে।
+   - Singly linked list-এর node = data + next। Doubly linked list-এর node = prev + data + next।
+   - Stack আর queue-ও array বা linked list, দুভাবেই বানানো যায়।
 
    </blockquote>
    </details>
@@ -4277,25 +5700,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) B+ tree.** Databases and file systems use the B+ tree for indexing, because it stays short and balanced and keeps all keys in sorted, linked leaf nodes.
+   **সঠিক উত্তর: (B) B+ tree।** Database-এর index বানাতে B+ tree ব্যবহার হয়, কারণ লাখ লাখ record থাকলেও অল্প কয়েক ধাপেই এতে খোঁজা শেষ হয়।
 
-   An **index** is an extra structure that lets a database find a row quickly without reading the whole table, like the index at the back of a book. A **B+ tree** is a balanced multi-way search tree:
-   - Each node can hold many keys, so the tree is very short (often 3–4 levels even for millions of rows). Fewer levels means fewer disk reads.
-   - Internal nodes store only keys to guide the search; the leaf nodes store the keys with pointers to the actual records.
-   - All leaves are at the same level, in sorted order, and linked to each other, so **range queries** (e.g. salary between 20,000 and 50,000) are fast.
+   **আগে বেসিকটা বুঝি**
 
-   Search, insert and delete all take O(log n).
+   বইয়ের পেছনে যেমন সূচি থাকে, database-এও তেমন **index** থাকে। পুরো table না পড়ে index দেখেই জানা যায় কোন record কোথায় আছে।
 
-   **Why the other options are wrong:**
-   - **A) Binary tree** — each node has at most two children, so the tree becomes tall and needs many disk reads; it is not kept balanced.
-   - **C) Stack** — LIFO access only; it cannot search by key.
-   - **D) Link List** — searching needs a full O(n) walk.
+   এই সূচি disk-এ থাকে, আর disk থেকে পড়া ধীর কাজ। Tree-র প্রতিটি স্তর নামতে সাধারণত একবার disk পড়তে হয়। তাই tree যত খাটো, খোঁজা তত দ্রুত।
 
-   **Remember for the exam:**
-   - MySQL (InnoDB), PostgreSQL, Oracle and most file systems use B+ trees (or close variants) for indexes.
-   - B-tree: data in all nodes. B+ tree: data only in leaves, leaves linked.
-   - Hash index: very fast for exact match (=), but no range queries.
-   - Clustered index decides the physical order of rows; a table can have only one.
+   **B+ tree** এভাবেই বানানো:
+
+   - একটি node-এ অনেকগুলো **key** (যে মান ধরে খুঁজি) থাকে, তাই tree চওড়া ও খাটো হয়।
+   - উপরের node-গুলো শুধু পথ দেখায়। আসল record-এর হদিস থাকে সবচেয়ে নিচের node-এ, যাকে **leaf** বলে।
+   - সব leaf একই স্তরে থাকে, আর পাশাপাশি জোড়া থাকে।
+
+   ![Root-এ 30 ও 60, নিচে তিনটি leaf 10-20, 30-45, 60-80; leaf-গুলো ডানদিকে তীর দিয়ে জোড়া](images/data-structure-b-plus-tree-range-search-0107.svg)
+   *সবুজ অংশ দেখুন: 30 থেকে 60 খুঁজতে একবার নেমে তারপর পাশের leaf-এ গেলেই হয়।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: একটি node যদি 1000 ভাগে ভাগ হয়, তবে তিন স্তরে 1000 × 1000 × 1000 = 100 কোটি key সামলানো যায়। এত কম স্তর মানে এত কম disk পড়া।
+   - ধাপ ২: "salary 20000 থেকে 50000" এমন প্রশ্নকে **range query** বলে। Leaf-গুলো সাজানো ও জোড়া থাকায় এটিও সহজ।
+   - ধাপ ৩: অপশনগুলোর মধ্যে এই দুই সুবিধা শুধু B+ tree-তে আছে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Binary tree-তে একটি node-এর সর্বোচ্চ 2টি child। তাই একই data-তে tree অনেক লম্বা হয়, disk-ও পড়তে হয় বেশি।
+   - (C) Stack-এ শুধু উপরের মানটি ধরা যায়, key দিয়ে খোঁজার উপায় নেই।
+   - (D) Link List-এ শুরু থেকে একটি একটি করে দেখতে হয়, সময় O(n)।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - B+ tree-তে search, insert, delete সবই O(log n)।
+   - B-tree-তে record-এর হদিস সব node-এ থাকতে পারে, B+ tree-তে শুধু leaf-এ।
+   - **Hash index** সমান (`=`) খোঁজায় ভালো, range query-তে নয়।
+   - **Clustered index** table-এর row সাজানোর ক্রম ঠিক করে, তাই একটি table-এ একটিই থাকে।
+   - MySQL-এর InnoDB-র সাধারণ index-ও B-tree ধরনের, আর তার record থাকে leaf page-এ।
 
    </blockquote>
    </details>
@@ -4312,32 +5752,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) C.** Array indexes start at 0, so `Color[3]` is the fourth element of {E, L, E, C, T, I, O, N}, which is **C**.
+   **সঠিক উত্তর: (B) C।** `E`-এর মান 3, আর array-তে গোনা 0 থেকে শুরু হয়। তাই `Color[3]` মানে চতুর্থ অক্ষর, সেটি C।
 
-   In C, C++, Java and most languages, the first element of an array is at index **0**. The variable `E` holds the value 3, so `Color[E]` means `Color[3]`.
+   **আগে বেসিকটা বুঝি**
+
+   - **Array** হলো পাশাপাশি রাখা কিছু ঘর। প্রতিটি ঘরে একটি মান থাকে।
+   - **Index** হলো ঘরের নম্বর। C, C++, Java-র মতো বেশির ভাগ ভাষায় প্রথম ঘরের নম্বর **0**, 1 নয়।
+   - `Color[E]` লেখার মানে: `E` নামের variable-এ যে সংখ্যা আছে, সেই নম্বর ঘরের মান।
+
+   প্রশ্নে একটি ফাঁদ আছে। array-র ভেতরের `E` একটি অক্ষর, আর `E=3`-এর `E` একটি variable-এর নাম। দুটি আলাদা জিনিস।
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    | Index | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
    |---|---|---|---|---|---|---|---|---|
-   | Value | E | L | E | **C** | T | I | O | N |
+   | মান | E | L | E | **C** | T | I | O | N |
 
-   ```c
-   char Color[] = {'E','L','E','C','T','I','O','N'};
-   int E = 3;
-   printf("%c", Color[E]);   /* prints C */
-   ```
+   - ধাপ ১: `E = 3`, তাই `Color[E]` মানে `Color[3]`।
+   - ধাপ ২: 0, 1, 2, 3 গুনে index 3-এর ঘরে যাই। সেখানে আছে **C**।
 
-   Note: if a textbook used one-based indexing (first element at index 1), `Color[3]` would be E. The standard zero-based answer is C.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Why the other options are wrong:**
-   - **A) E** — that is the letter at index 0 or 2 (or index 3 under one-based counting), not index 3 in zero-based counting.
-   - **C) T** — T is at index 4.
-   - **D) 1** — the array holds letters, not numbers; the value at an index is a letter.
+   - (A) E আছে index 0 আর 2-এ। কেউ 1 থেকে গুনলে তৃতীয় ঘরে E পাবে, এটাই সাধারণ ভুল।
+   - (C) T আছে index 4-এ।
+   - (D) 1 কোনো ঘরের মান নয়, array-তে শুধু অক্ষর আছে।
 
-   **Remember for the exam:**
-   - An array of n elements has indexes 0 to n − 1.
-   - `A[i]` is the (i + 1)-th element.
-   - Address of `A[i]` = base address + i × size of one element.
-   - Accessing `A[n]` is out of bounds.
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - n টি element থাকলে index চলে 0 থেকে n − 1 পর্যন্ত।
+   - `A[i]` হলো (i + 1)-তম element।
+   - `A[i]`-এর address = base address + i × একটি element-এর size।
+   - n টি element-এর array-তে `A[n]` array-র বাইরে পড়ে।
 
    </blockquote>
    </details>
@@ -4354,25 +5799,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) stack.** Push and pop are the two basic operations of a stack: push adds an element on top, pop removes the top element.
+   **সঠিক উত্তর: (C) stack।** Stack-এ কিছু রাখাকে push আর তুলে নেওয়াকে pop বলে।
 
-   A **stack** is a linear data structure that follows **LIFO** (Last In, First Out). All insertions and deletions happen at one end only, called the **top**.
-   - **push(x):** place x on the top of the stack.
-   - **pop():** remove and return the top element.
-   - **peek()/top():** look at the top element without removing it.
-   - **isEmpty():** check whether the stack is empty.
+   **আগে বেসিকটা বুঝি**
 
-   All of these take O(1) time.
+   **Stack** মানে থাক। একটির উপর একটি রাখা থালার কথা ভাবুন। নতুন থালা রাখেন সবার উপরে, আর নেওয়ার সময়ও উপরেরটি আগে নেন। মাঝখান থেকে টানেন না।
 
-   **Why the other options are wrong:**
-   - **A) Array** — elements are accessed by index; its basic operations are read/write at an index, not push/pop. An array can be *used to build* a stack.
-   - **B) list** — lists talk about insert and delete at any position.
-   - **D) all of this** — push/pop are the defining terms of a stack only.
+   এই উপরের মুখটির নাম **top**। Stack-এর সব কাজ হয় এই top-এ:
 
-   **Remember for the exam:**
-   - Stack → push / pop, LIFO. Queue → enqueue / dequeue, FIFO.
-   - Pop on an empty stack = **underflow**; push on a full stack = **overflow**.
-   - Stack uses: function calls and recursion, undo/redo, bracket matching, infix-to-postfix conversion, DFS.
+   - **push(x):** x-কে সবার উপরে রাখা
+   - **pop():** সবার উপরেরটি তুলে নেওয়া
+   - **peek():** উপরেরটি শুধু দেখা, তোলা নয়
+
+   ![A, B, C push করার পর pop করলে C বের হয়; প্রতি ধাপে top দেখানো](images/data-structure-stack-push-pop-0004.svg)
+   *শেষ ধাপটি দেখুন: C সবার শেষে ঢুকেছে, কিন্তু সবার আগে বেরিয়েছে।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: push আর pop শব্দ দুটি একই মুখ দিয়ে ঢোকা আর বের হওয়া বোঝায়।
+   - ধাপ ২: তাই যেটি শেষে ঢোকে সেটিই আগে বের হয়। এর নাম **LIFO** (Last In, First Out)।
+   - ধাপ ৩: এই নিয়ম stack-এর, তাই উত্তর stack।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Array-তে index দিয়ে যেকোনো ঘরে যাওয়া যায়। Array দিয়ে stack *বানানো* যায়, কিন্তু push/pop array-র নিজের মূল কাজ নয়।
+   - (B) List-এ যেকোনো জায়গায় insert ও delete করা যায়, শুধু এক মুখে নয়।
+   - (D) প্রথম দুটি মেলে না, তাই "all of this" ঠিক নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Stack: push, pop, LIFO। Queue: enqueue, dequeue, FIFO।
+   - খালি stack-এ pop করলে **underflow**, ভরা stack-এ push করলে **overflow**।
+   - push, pop, peek প্রতিটির সময় O(1)।
+   - ব্যবহার: function call ও recursion, undo, bracket মেলানো, infix থেকে postfix, DFS।
 
    </blockquote>
    </details>
@@ -4389,25 +5848,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) All of the above.** Strings, lists and queues all store their elements in a single sequence, so all three are linear data structures.
+   **সঠিক উত্তর: (d) All of the above।** String, list আর queue তিনটিতেই মানগুলো একটার পর একটা এক লাইনে থাকে, তাই তিনটিই linear।
 
-   A **linear data structure** keeps elements one after another, so each element has at most one previous and one next element, and all of them can be visited in one pass.
-   - A **string** is a sequence of characters, stored like a character array.
-   - A **list** (array list or linked list) keeps its items in a fixed order.
-   - A **queue** is a line where items join at the rear and leave from the front (FIFO — First In, First Out).
+   **আগে বেসিকটা বুঝি**
 
-   Since each of them is linear, the best answer is "All of the above".
+   **Data structure** মানে memory-তে data গুছিয়ে রাখার ধরন। সাজানোর আকৃতি দেখে একে দুই ভাগ করা হয়:
 
-   **Why the other options are wrong:**
-   - **(a) Strings, (b) Lists, (c) Queues** — each one is linear, but picking only one leaves out the other two, which are also linear.
+   - **Linear:** ট্রেনের বগির মতো। প্রতিটি বগির আগে সর্বোচ্চ একটি, পরে সর্বোচ্চ একটি বগি থাকে।
+   - **Non-linear:** গাছের ডাল বা রাস্তার map-এর মতো। একটি মান থেকে একাধিক দিকে যাওয়া যায়।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Linear | Non-linear |
-   |---|---|
-   | Array, string, linked list, stack, queue, deque | Tree, binary tree, BST, heap, graph, trie |
-   | Single level | Multiple levels / network |
-   | Traversed in one run | Needs DFS / BFS or tree traversals |
+   প্রতিটি অপশনে একটাই প্রশ্ন করুন: "মানগুলো কি এক লাইনে আছে?"
+
+   | অপশন | উদাহরণ | এক লাইনে? |
+   |---|---|---|
+   | String | `"BANK"`: B-এর পরে A, তারপর N, তারপর K | হ্যাঁ |
+   | List | 10, 20, 30 পরপর রাখা | হ্যাঁ |
+   | Queue | কাউন্টারের লাইন: পেছনে যোগ হয়, সামনে থেকে বের হয় | হ্যাঁ |
+
+   তিনটিতেই উত্তর হ্যাঁ, তাই "All of the above"।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Strings linear ঠিকই, কিন্তু শুধু এটি বাছলে list আর queue বাদ পড়ে।
+   - (b) Lists-ও linear, কিন্তু একমাত্র নয়।
+   - (c) Queues-ও তাই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Linear: array, string, linked list, stack, queue, deque।
+   - Non-linear: tree, binary tree, BST, heap, trie, graph।
+   - Linear structure একবার শুরু থেকে শেষ পর্যন্ত হাঁটলেই সব মান দেখা যায়। Tree বা graph-এ BFS, DFS-এর মতো আলাদা নিয়ম লাগে।
+   - একাধিক অপশন সঠিক মনে হলে "All of the above" আছে কি না দেখুন।
 
    </blockquote>
    </details>
@@ -4424,27 +5897,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Stacks.** Push (insert at the top) and pop (remove from the top) are the two basic operations of a stack.
+   **সঠিক উত্তর: (C) Stacks।** Push মানে stack-এর উপরে রাখা, pop মানে উপর থেকে তুলে নেওয়া।
 
-   A **stack** is a linear data structure with only one open end, called the **top**. Elements are added and removed from that same end, so the last element pushed is the first one popped — this is **LIFO** (Last In, First Out). Think of a stack of books: you put a book on top and you take the top book off.
+   **আগে বেসিকটা বুঝি**
 
-   Example: push 10, push 20, push 30 → pop gives 30, then 20, then 10.
+   **Stack**-কে একটি এক-মুখ খোলা বাক্স ভাবুন। বইগুলো একটির উপর একটি রাখা। খোলা মুখটির নাম **top**, আর ঢোকানো ও বের করা দুটোই হয় ওই top দিয়ে। তাই নিচের বই পেতে হলে আগে উপরেরগুলো সরাতে হয়।
 
-   **Why the other options are wrong:**
-   - **A) Array** — accessed by index; push/pop are not its basic operations (though an array can be used to build a stack).
-   - **B) Lists** — general lists insert and delete at any position, not only at the top.
-   - **D) All of the above** — push and pop belong to the stack specifically.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
+   একটি খালি stack-এ তিনটি সংখ্যা রাখি, তারপর তুলি (ডান দিকেরটি top):
 
-   | Structure | Insert | Delete | Order |
+   | কাজ | কাজের পরে stack | কী বের হলো |
+   |---|---|---|
+   | push 10 | 10 | |
+   | push 20 | 10, 20 | |
+   | push 30 | 10, 20, 30 | |
+   | pop | 10, 20 | 30 |
+   | pop | 10 | 20 |
+   | pop | খালি | 10 |
+
+   ঢুকেছে 10, 20, 30, আর বেরিয়েছে 30, 20, 10। শেষে আসা মান আগে বের হয়, এই নিয়মের নাম **LIFO** (Last In, First Out)। যে structure এই নিয়মে চলে, সেটাই stack।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Array-তে `A[2]` লিখে সরাসরি যেকোনো ঘরে যাওয়া যায়, উপরের মুখ বলে কিছু নেই।
+   - (B) Lists-এ শুরু, মাঝখান, শেষ সব জায়গাতেই যোগ করা ও মোছা যায়।
+   - (D) push/pop পরিচয়টা বিশেষভাবে stack-এর, সবগুলোর নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Structure | ঢোকানো | বের করা | নিয়ম |
    |---|---|---|---|
-   | Stack | push (top) | pop (top) | LIFO |
-   | Queue | enqueue (rear) | dequeue (front) | FIFO |
-   | Deque | both ends | both ends | either |
+   | Stack | push (top-এ) | pop (top থেকে) | LIFO |
+   | Queue | enqueue (rear-এ) | dequeue (front থেকে) | FIFO |
+   | Deque | দুই মাথায় | দুই মাথায় | দুটোই সম্ভব |
 
-   - Stack underflow = pop on empty stack; overflow = push on full stack.
-   - All stack operations (push, pop, peek) are O(1).
+   - খালি stack-এ pop = underflow, ভরা stack-এ push = overflow।
+   - push আর pop-এ stack যত বড়ই হোক, সময় একই: O(1)।
 
    </blockquote>
    </details>
@@ -4461,22 +5950,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) None.** String, lists and stacks are all linear data structures, so none of them is non-linear.
+   **সঠিক উত্তর: (D) None।** প্রশ্ন চেয়েছে non-linear, কিন্তু String, Lists, Stacks তিনটিই linear। তাই কোনোটিই নয়।
 
-   A **non-linear data structure** places elements on several levels or in a network, where one element can link to many others. The standard examples are **trees** and **graphs**. A **linear data structure** keeps elements in one sequence.
-   - **String** — a sequence of characters; linear.
-   - **Lists** — items kept one after another (array list or linked list); linear.
-   - **Stacks** — items piled in one line, accessed at the top (LIFO); linear.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **A) String** — characters in a single row; linear.
-   - **B) Lists** — elements in a single chain; linear.
-   - **C) Stacks** — elements in a single pile; linear.
+   - **Linear** data structure-এ মানগুলো এক লাইনে থাকে। একটি মানের ঠিক পরে সর্বোচ্চ একটিই মান।
+   - **Non-linear** data structure-এ একটি মান থেকে একাধিক মানে যাওয়া যায়। যেমন **tree** (বংশলতিকার মতো) আর **graph** (শহর ও রাস্তার মতো)।
 
-   **Remember for the exam:**
-   - Non-linear: tree, binary tree, BST, AVL tree, heap, B-tree, trie, graph.
-   - Linear: array, string, linked list, stack, queue, deque.
-   - Tree = hierarchy (one parent per node); graph = network (any links, cycles allowed).
+   ![বামে linear: A থেকে B, C, D এক লাইনে; ডানে graph: একটি node অনেক node-এর সঙ্গে জোড়া](images/data-structure-linear-vs-graph-0091.svg)
+   *বামের ছবিতে পথ একটাই, ডানেরটিতে একজনের অনেক প্রতিবেশী।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: String হলো পরপর রাখা অক্ষর, যেমন `"CAT"`। এক লাইন, তাই linear।
+   - ধাপ ২: List-এ একটির পর একটি item। এটিও linear।
+   - ধাপ ৩: Stack-এ মানগুলো একটির উপর একটি। লাইনটা খাড়া, কিন্তু লাইন একটাই, তাই linear।
+   - ধাপ ৪: non-linear একটিও পাওয়া গেল না, তাই উত্তর None।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) String linear, এটি আসলে character-এর array-র মতো।
+   - (B) Lists linear, array list হোক বা linked list।
+   - (C) Stacks linear। শুধু top দিয়ে কাজ হয় বলে এটি non-linear হয়ে যায় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Non-linear বলতে মূলত দুটি পরিবার: **tree** আর **graph**।
+   - BST, AVL tree, heap, B-tree, trie সবই tree, তাই non-linear।
+   - Tree-তে root ছাড়া প্রতিটি node-এর একটিই parent। Graph-এ এমন বাধা নেই, cycle-ও থাকতে পারে।
+   - প্রশ্নে "linear" না "non-linear" চেয়েছে, আগে সেটি দাগিয়ে নিন।
 
    </blockquote>
    </details>
@@ -4493,28 +5995,48 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Traversal.** Processing each element of a list exactly once — for example, to print it or add it to a total — is called traversal.
+   **সঠিক উত্তর: (A) Traversal।** List-এর প্রতিটি element-এর কাছে একবার করে গিয়ে কাজ করাকে traversal বলে।
 
-   **Traversal** is the most basic operation on any data structure. For an array, it is a loop over indexes 0 to n − 1. For a linked list, it starts at the `head` node and follows the `next` pointers until it reaches `NULL`. Every element is visited once, so traversal takes O(n) time.
+   **আগে বেসিকটা বুঝি**
+
+   শিক্ষক হাজিরা নিচ্ছেন। খাতার প্রথম নাম থেকে শেষ নাম পর্যন্ত প্রত্যেককে একবার করে ডাকছেন। এটাই **traversal**: শুরু থেকে শেষ, কাউকে বাদ না দিয়ে।
+
+   "Process" মানে element-টি নিয়ে যেকোনো কাজ: print করা, যোগ করা, 2 দিয়ে গুণ করা।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ধরুন linked list-এ আছে 5, 8, 2, আর আমরা যোগফল চাই:
 
    ```c
-   struct Node *p = head;
-   while (p != NULL) {
-       printf("%d ", p->data);
-       p = p->next;
+   int sum = 0;
+   struct Node *p = head;      /* প্রথম node থেকে শুরু */
+   while (p != NULL) {         /* NULL মানে list শেষ */
+       sum = sum + p->data;    /* process */
+       p = p->next;            /* পরের node-এ যাও */
    }
    ```
 
-   **Why the other options are wrong:**
-   - **B) Merging** — combining two lists into one list.
-   - **C) Inserting** — adding a new element.
-   - **D) Sorting** — putting the elements in ascending or descending order.
+   | ধাপ | `p` যে node-এ | `sum` |
+   |---|---|---|
+   | 1 | 5 | 5 |
+   | 2 | 8 | 13 |
+   | 3 | 2 | 15 |
+   | 4 | NULL | 15, শেষ |
 
-   **Remember for the exam:**
-   - Basic operations: traversal, searching, insertion, deletion, sorting, merging.
-   - Linear search is a traversal that stops when the key is found.
-   - Tree traversals: preorder, inorder, postorder (DFS) and level order (BFS).
-   - Graph traversals: BFS uses a queue; DFS uses a stack.
+   তিনটি element, তিনবার কাজ। n টি element হলে n বার, তাই সময় O(n)। প্রশ্নের "processing each element" ঠিক এই কাজটাই।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) Merging: দুটি list জুড়ে একটি বানানো।
+   - (C) Inserting: নতুন একটি element যোগ করা।
+   - (D) Sorting: ছোট থেকে বড় বা বড় থেকে ছোট ক্রমে সাজানো।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - মূল operation-গুলো: traversal, searching, insertion, deletion, sorting, merging।
+   - Array-তে traversal মানে index 0 থেকে n − 1 পর্যন্ত loop। Linked list-এ `head` থেকে `NULL` পর্যন্ত।
+   - Tree traversal: preorder, inorder, postorder, level order।
+   - Graph traversal: BFS-এ queue লাগে, DFS-এ stack (বা recursion)।
 
    </blockquote>
    </details>
@@ -4531,20 +6053,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) graph.** A graph is non-linear, because each vertex can connect to many other vertices instead of to just one "next" element.
+   **সঠিক উত্তর: (C) graph।** Graph-এ একটি মান থেকে অনেক দিকে যাওয়া যায়, এক লাইনে সাজানো থাকে না। তাই এটি linear নয়।
 
-   In a **linear** data structure the elements form a single sequence: first, second, third, and so on. An **array** stores them in neighbouring memory cells, and a **linked list** joins them with pointers, one node after another. A **graph** is made of *vertices* (nodes) and *edges* (connections). A vertex may have zero, one or many neighbours, so the data forms a network, not a line. That is why a graph is called **non-linear**.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **A) Linked list** — each node points to the next node, so the order is a single line. Linear.
-   - **B) array** — elements are stored in a row with index 0, 1, 2 ... Linear.
-   - **D) None** — wrong, because graph is not linear.
+   **Graph** দুটি জিনিস দিয়ে তৈরি:
 
-   **Remember for the exam**
-   - Linear: array, linked list, stack, queue.
-   - Non-linear: tree, graph.
-   - A tree is a special graph: connected, with no cycle, and with exactly *n − 1* edges for *n* nodes.
-   - Linear structures can be traversed in one run; non-linear ones need BFS / DFS or tree traversals.
+   - **Vertex** (বা node): একেকটি বিন্দু, যেমন একেকজন Facebook user
+   - **Edge:** দুটি বিন্দুর সংযোগ, যেমন দুজনের বন্ধুত্ব
+
+   একজন user-এর শূন্য, এক বা পাঁচশ বন্ধু থাকতে পারে। "আপনার ঠিক পরের জন কে?" এই প্রশ্নের একটিমাত্র উত্তর নেই। **Linear** structure-এ সেই উত্তর সব সময় একটাই থাকে।
+
+   ![বামে linear: A, B, C, D এক লাইনে; ডানে graph: A, B, C, D একে অপরের সঙ্গে একাধিক edge দিয়ে জোড়া](images/data-structure-linear-vs-graph-0091.svg)
+   *ডানের B-কে দেখুন: তার প্রতিবেশী A, C আর D, তিনজন।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: array-তে index 0-র পরে 1, তারপর 2। এক লাইন।
+   - ধাপ ২: linked list-এ প্রতিটি node শুধু পরের node-টি চেনে। এক লাইন।
+   - ধাপ ৩: graph-এ একটি vertex বহু vertex-এর সঙ্গে জোড়া। এক লাইন নয়, তাই এটিই উত্তর।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Linked list-এর node memory-তে ছড়িয়ে থাকলেও ক্রম একটাই, তাই linear। "ছড়ানো" দেখে ভুল করবেন না।
+   - (B) array linear, মানগুলো memory-তেও পাশাপাশি থাকে।
+   - (D) graph linear নয়, তাই "None" হওয়ার সুযোগ নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Linear: array, linked list, stack, queue।
+   - Non-linear: tree, graph।
+   - Tree আসলে বিশেষ এক graph: সব node জোড়া, কোনো cycle নেই, আর n টি node-এ edge n − 1 টি।
+   - Graph ঘুরে দেখার দুই উপায়: BFS (queue দিয়ে) ও DFS (stack দিয়ে)।
 
    </blockquote>
    </details>
@@ -4561,23 +6101,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Tree.** A tree stores data in parent–child form, which is exactly what a *hierarchy* (levels of "above" and "below") means.
+   **সঠিক উত্তর: (C) Tree।** Tree-তে উপরে একজন আর তার নিচে স্তরে স্তরে অন্যরা থাকে। Hierarchical সম্পর্কও ঠিক এমন।
 
-   A **tree** starts with one top node called the **root**. Each node can have **children** below it, and every node except the root has exactly one **parent** above it. A node with no children is a **leaf**. Because of this shape, a tree is the natural choice for any data with levels: a company's chain of command, folders inside folders in a file system, or the HTML DOM of a web page.
+   **আগে বেসিকটা বুঝি**
 
-   ![A tree with root 15, internal nodes in grey and leaf nodes in green](images/data-structure-tree-root-internal-leaf-nodes.webp)
-   *Figure: Root, internal nodes and leaf nodes of a tree. Source: GeeksforGeeks.*
+   **Hierarchical relationship** মানে উপর-নিচের সম্পর্ক। যেমন ব্যাংকে MD-র নিচে GM, GM-এর নিচে DGM। Computer-এ folder-এর ভেতরে folder-ও তাই।
 
-   Why the other options are wrong:
-   - **A) Desuetude** — this is an English word meaning "no longer in use". It is not a data structure.
-   - **B) Priority** — a *priority queue* orders items by importance, not by parent–child levels.
-   - **D) Graph** — a graph models general networks (roads, friendships) where links can form cycles and there is no single top. It has no built-in hierarchy.
+   **Tree**-তে এই সম্পর্কের নামগুলো হলো:
 
-   **Remember for the exam**
-   - Root: top node, no parent. Leaf: node with no child.
-   - A tree with *n* nodes has exactly *n − 1* edges.
-   - Height of a tree = length of the longest path from the root to a leaf.
-   - Hierarchy → Tree; network → Graph; FIFO → Queue; LIFO → Stack.
+   - **Root:** সবার উপরের node, যার উপরে কেউ নেই
+   - **Parent ও child:** ঠিক উপরের জন parent, ঠিক নিচের জন child
+   - **Leaf:** যার নিচে আর কেউ নেই
+
+   ![Documents folder-এর নিচে Job ও Photos, তাদের নিচে CV, Admit, Eid](images/data-structure-folder-tree-0021.svg)
+   *উপর থেকে নিচে দেখুন: Documents হলো root, একদম নিচেরগুলো leaf।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: hierarchy-তে দরকার একজন শীর্ষ ব্যক্তি। Tree-তে সেটি root।
+   - ধাপ ২: শীর্ষজন ছাড়া প্রত্যেকের ঠিক একজন উপরওয়ালা থাকতে হবে। Tree-তে root ছাড়া প্রতিটি node-এর ঠিক একটি parent।
+   - ধাপ ৩: দুটি শর্তই মেলে, তাই উত্তর Tree।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Desuetude একটি ইংরেজি শব্দ, মানে "আর ব্যবহার না থাকা"। এটি কোনো data structure নয়। সম্ভবত "Dequeue" বা এমন কোনো শব্দের ভুল ছাপা।
+   - (B) Priority নিজে কোনো data structure নয়। Priority queue আছে, সেটি গুরুত্ব অনুযায়ী মান বের করে, parent-child সম্পর্ক দেখায় না।
+   - (D) Graph সাধারণ network দেখায়, যেমন রাস্তা বা বন্ধুত্ব। তাতে শীর্ষ কেউ থাকা জরুরি নয়, ঘুরে একই জায়গায় ফেরাও (cycle) যায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Hierarchy = Tree, network = Graph, FIFO = Queue, LIFO = Stack।
+   - n টি node-এর tree-তে edge ঠিক n − 1 টি।
+   - Tree-র height = root থেকে সবচেয়ে দূরের leaf পর্যন্ত edge-এর সংখ্যা।
+   - উদাহরণ: file system, HTML page-এর DOM, অফিসের পদক্রম।
 
    </blockquote>
    </details>
@@ -4594,24 +6150,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) overflow.** Trying to insert data into a structure that is already full, with no free space left, is called **overflow**.
+   **সঠিক উত্তর: (B) overflow।** জায়গা নেই, তবু নতুন data ঢোকাতে গেলে যে অবস্থা হয় তার নাম overflow।
 
-   Many data structures, like an array-based stack or queue, have a fixed size. When every slot is used and the program still tries to add an item, there is nowhere to put it. This error condition is called **overflow**. The opposite case — trying to remove an item from a structure that is empty — is called **underflow**.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **A) underflow** — this happens on *deletion* from an *empty* structure, not on insertion into a full one.
-   - **C) houseful** — not a data structure term.
-   - **D) saturated** — used in electronics and chemistry, not as the standard name for this condition.
+   ভরা গ্লাসে আরও পানি ঢাললে উপচে পড়ে। "Overflow" মানেও উপচে পড়া।
 
-   **Remember for the exam**
+   Array দিয়ে stack বা queue বানালে তার size আগেই ঠিক করা থাকে, যেমন 5টি ঘর। 5টি ঘরই ভরে গেলে ষষ্ঠ মান রাখার জায়গা থাকে না।
 
-   | Condition | When it happens | Stack check (array of size MAX) |
+   ![বামে ভরা stack-এ push(f) করলে overflow, ডানে খালি stack-এ pop() করলে underflow](images/data-structure-stack-overflow-underflow-0034.svg)
+   *বামে ঢোকানোর জায়গা নেই, ডানে বের করার কিছু নেই।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে দুটি সূত্র আছে: "inserted" (ঢোকানো হচ্ছে) আর "no available space" (জায়গা নেই)।
+   - ধাপ ২: ভরা অবস্থায় ঢোকানো = **overflow**।
+   - ধাপ ৩: উল্টোটা, অর্থাৎ খালি অবস্থায় বের করা = underflow। প্রশ্নে সেটি বলা হয়নি।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) underflow হয় খালি structure থেকে মুছতে বা তুলতে গেলে।
+   - (C) houseful সিনেমা হলের কথা, data structure-এর পরিভাষা নয়।
+   - (D) saturated মানে "আর নিতে পারে না", তবে এই অবস্থার প্রচলিত নাম এটি নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | অবস্থা | কখন | `MAX` ঘরের stack-এ পরীক্ষা (`top` শুরু -1 থেকে) |
    |---|---|---|
-   | Overflow | insert (push / enqueue) when full | `top == MAX - 1` |
-   | Underflow | delete (pop / dequeue) when empty | `top == -1` |
+   | Overflow | ভরা অবস্থায় push / enqueue | `top == MAX - 1` |
+   | Underflow | খালি অবস্থায় pop / dequeue | `top == -1` |
 
-   - A linked list overflows only when the system runs out of free memory (`malloc` returns `NULL`).
-   - In a simple linear queue, "full" can be reported even when front slots are free; a **circular queue** fixes this waste.
+   - `MAX = 5` হলে শেষ ঘরের index 4, তাই ভরা মানে `top == 4`।
+   - Linked list-এ overflow হয় শুধু memory ফুরালে, তখন `malloc` দেয় `NULL`।
+   - সাধারণ linear queue-তে সামনে ঘর খালি থেকেও "ভরা" দেখাতে পারে। **Circular queue** এই অপচয় ঠেকায়।
 
    </blockquote>
    </details>
@@ -4628,42 +6199,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Base address.** The memory address of the first element of an array is called its base address; the address of every other element is calculated from it.
+   **সঠিক উত্তর: (B) Base address।** Array-র প্রথম element memory-র যে ঠিকানায় থাকে, সেটাই base address। বাকি সব element-এর ঠিকানা এখান থেকে হিসাব করা হয়।
 
-   An **array** stores elements of the same type in **contiguous** (side-by-side) memory locations. Because the elements sit next to each other and each takes the same number of bytes, the computer only needs to remember one address, the start, to find any element. Think of a row of houses with equal-width plots: if you know where house number 0 starts and how wide each plot is, you can find house number 7 without walking past all the others.
+   **আগে বেসিকটা বুঝি**
 
-   **Address formula (1-D array):**
+   - **Memory address:** memory-র প্রতিটি byte-এর একটি নম্বর আছে, বাড়ির নম্বরের মতো।
+   - **Array:** একই ধরনের মান memory-তে গায়ে গায়ে লাগিয়ে রাখা।
 
-   `Address of A[i] = B + W × (i − LB)`
+   ঘরগুলো সমান মাপের আর পাশাপাশি। তাই শুধু প্রথম ঘরের ঠিকানা জানলেই চলে, বাকিগুলো গুনে বের করা যায়। এই শুরুর ঠিকানাই **base** (ভিত্তি) address।
 
-   where B = base address, W = size of one element in bytes, i = index you want, LB = lower bound (first index; 0 in C, C++, Java, Python).
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Example: `int A[10]` in C, base address 1000, `int` = 4 bytes. Address of `A[5]` = 1000 + 4 × (5 − 0) = **1020**.
+   ধরুন `int A[10]`, base address 1000, আর প্রতিটি `int` 4 byte।
 
-   Example with a non-zero lower bound: an array `A[1300...1900]`, B = 1020, W = 2. Address of `A[1700]` = 1020 + 2 × (1700 − 1300) = 1020 + 800 = **1820**.
+   | Element | `A[0]` | `A[1]` | `A[2]` | `A[3]` |
+   |---|---|---|---|---|
+   | Address | **1000** | 1004 | 1008 | 1012 |
 
-   In C, the array name itself gives the base address: `A`, `&A[0]` and `&A` all print the same address (though `&A` has a different type). This is also why `A[i]` equals `*(A + i)`, and why C arrays start at index 0: index 0 means "offset 0 from the base".
+   - ধাপ ১: প্রথম element `A[0]`, ঠিকানা 1000। এটিই base address।
+   - ধাপ ২: `A[3]`-এর আগে 3টি ঘর, প্রতিটি 4 byte। তাই 1000 + 3 × 4 = 1012।
+   - ধাপ ৩: একই নিয়মে সাধারণ সূত্র: `A[i]`-এর address = B + W × (i − LB)। B = base address, W = একটি element-এর size, LB = প্রথম index (C-তে 0)।
 
-   Why the other options are wrong:
-   - **A) Offset address** – the distance (in bytes) from a base or segment start, e.g. W × i in the formula above, or the offset part of an 8086 segment:offset address. It is not the address of the first element.
-   - **C) Index pointer** – not a standard term for this. An *index* is the position number of an element; in 8086, SI/DI are "index registers".
-   - **D) Virtual address** – an address generated by the CPU in a virtual-memory system (logical address), which the MMU translates to a physical address. Any variable has one; it is not specific to an array's first element.
+   LB যদি 0 না হয়? ধরুন `A[1300...1900]`, B = 1020, W = 2। তাহলে `A[1700]` = 1020 + 2 × (1700 − 1300) = 1020 + 800 = **1820**।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   2-D array `A[R][C]` with base B, element size W, lower bounds 0:
+   - (A) Offset address হলো শুরু থেকে দূরত্ব। উপরের উদাহরণে `A[3]`-এর offset 12।
+   - (C) Index pointer এই অর্থে প্রচলিত শব্দ নয়। Index হলো ঘরের নম্বর, address নয়।
+   - (D) Virtual address হলো program যে ঠিকানা দেখে, MMU নামের hardware সেটিকে আসল RAM-এর ঠিকানায় বদলায়। সব variable-এরই এটি থাকে, শুধু প্রথম element-এর নয়।
 
-   | Storage order | Address of A[i][j] | Used by |
-   |---|---|---|
-   | Row-major | B + W × (i × C + j) | C, C++, Java, Python (NumPy default) |
-   | Column-major | B + W × (j × R + i) | Fortran, MATLAB, R |
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - With lower bounds Lr and Lc: row-major = B + W × [(i − Lr) × C + (j − Lc)], where C = number of columns.
-   - Number of elements in `A[LB...UB]` = UB − LB + 1.
-   - Accessing any array element by index takes O(1) time (random access) because of this formula.
-   - Insertion or deletion in the middle of an array costs O(n) because elements must shift.
-   - Array name in C cannot be reassigned (`A = B;` is an error) because it is not a modifiable pointer variable.
-   - `sizeof(A) / sizeof(A[0])` gives the number of elements of a C array (only where the array is declared, not inside a function that received it as a pointer).
+   - C-তে array-র নাম `A` আর `&A[0]` একই ঠিকানা দেয়। তাই `A[i]` মানে `*(A + i)`।
+   - `A[LB...UB]`-এ element-এর সংখ্যা = UB − LB + 1।
+   - R row ও C column-এর 2D array-তে (index 0 থেকে): row-major-এ `A[i][j]` = B + W × (i × C + j), column-major-এ B + W × (j × R + i)।
+   - C ও C++ row-major, Fortran ও MATLAB column-major।
+   - সূত্র থাকায় যেকোনো element-এ যেতে সময় O(1)। মাঝখানে insert বা delete করলে O(n), কারণ অন্যদের সরাতে হয়।
 
    </blockquote>
    </details>
@@ -4682,34 +6253,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) O(1).** Inserting a new node at the beginning of a singly linked list (called **head insertion**) takes constant time, because only two pointers change, no matter how long the list is.
+   **সঠিক উত্তর: (a) O(1)।** Linked list-এর শুরুতে নতুন node বসাতে মাত্র দুটি pointer বদলাতে হয়, list যত বড়ই হোক।
 
-   A **singly linked list** is a chain of *nodes*. Each node holds some data and a pointer called `next` to the following node. The variable `head` points to the first node. To add a node at the front:
+   **আগে বেসিকটা বুঝি**
+
+   - **Singly linked list:** node-এর শিকল। প্রতিটি node-এ থাকে data আর `next`, যা পরের node-কে দেখায়।
+   - **head:** প্রথম node-কে দেখানো pointer। List-এ ঢোকার দরজা এটিই।
+   - **O(1)** বা constant time: data বাড়লেও কাজের পরিমাণ বাড়ে না।
+   - **O(n)** বা linear time: data 10 গুণ হলে কাজও প্রায় 10 গুণ।
+
+   প্রশ্নে "term" লেখা আছে, কিন্তু অপশনগুলো সব time complexity। তাই আসলে জানতে চাওয়া হয়েছে: শুরুতে node বসাতে কত সময় লাগে?
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```c
-   newNode->next = head;   /* new node points to the old first node */
-   head = newNode;         /* head now points to the new node */
+   newNode->next = head;   /* বদল ১ */
+   head = newNode;         /* বদল ২ */
    ```
 
-   We never walk through the list, so the work is the same for 5 nodes or 5 million nodes. Work that does not grow with the input size is written **O(1)**, or *constant time*. (The question says "term", but all the options are time complexities; the expected answer is O(1).)
+   ![আগে head 20-কে দেখায়; পরে নতুন node 10-এর next 20-কে দেখায় আর head 10-কে দেখায়](images/data-structure-insert-at-head-two-changes-0118.svg)
+   *সবুজ তীর বদল ১, লাল তীর বদল ২। 20, 30, 40-এর মধ্যে কিছুই বদলায়নি।*
 
-   ![Inserting node 1 in front of the list 2, 3, 4 and moving head to it](images/data-structure-singly-linked-list-insert-at-front.webp)
-   *Figure: Insertion at the beginning of a singly linked list. Source: GeeksforGeeks.*
+   - ধাপ ১: নতুন node 10-এর `next`-এ পুরোনো প্রথম node (20) বসাই।
+   - ধাপ ২: `head`-কে 10-এ আনি।
+   - ধাপ ৩: list-এ 3টি node থাকুক বা 30 লাখ, কাজ এই দুটিই। তাই O(1)।
 
-   Why the other options are wrong:
-   - **(b) O(log n)** — needs halving the data each step, as in binary search. Not needed here.
-   - **(c) O(n)** — that is the cost of inserting at the *end* when there is no tail pointer, because we must walk to the last node.
-   - **(d) O(n²)** — far too slow for a single insertion.
+   ক্রম উল্টালে বিপদ: আগে `head` সরালে পুরোনো list-এর ঠিকানা হারিয়ে যায়।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Operation on singly linked list | Time |
+   - (b) O(log n) হয় প্রতি ধাপে data অর্ধেক বাদ গেলে, যেমন binary search-এ।
+   - (c) O(n) লাগে **শেষে** বসাতে, যদি `tail` pointer না থাকে। তখন পুরো list হাঁটতে হয়।
+   - (d) O($n^2$) হয় সাধারণত loop-এর ভেতরে loop চললে। এখানে একটি loop-ও নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Singly linked list-এ কাজ | সময় |
    |---|---|
-   | Insert at beginning | O(1) |
-   | Insert at end (no tail pointer) | O(n) |
-   | Insert at end (with tail pointer) | O(1) |
-   | Search / access k-th node | O(n) |
-   | Delete first node | O(1) |
+   | শুরুতে insert বা delete | O(1) |
+   | শেষে insert, tail pointer নেই | O(n) |
+   | শেষে insert, tail pointer আছে | O(1) |
+   | k-তম node-এ যাওয়া বা মান খোঁজা | O(n) |
 
    </blockquote>
    </details>
@@ -4726,30 +6310,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Θ(n²).** To keep the list sorted, each new element must be placed in its correct position, and finding that position may need a walk over all elements already in the list.
+   **সঠিক উত্তর: (c) Θ(n²)।** প্রতিটি নতুন মান ঠিক জায়গায় বসাতে list ধরে হাঁটতে হয়, আর n টি মানের এই হাঁটা যোগ করলে n²-এর মতো বাড়ে।
 
-   A linked list has no *random access*: you cannot jump to the middle, so binary search is not possible. To insert the k-th element you start at `head` and move node by node until you find the right place. In the worst case (for example, the numbers arrive in increasing order, so each one goes to the end) you pass every node already stored.
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: 1st insert → 0 comparisons. 2nd → 1. 3rd → 2. ... n-th → n − 1.
-   Step 2: Total = 0 + 1 + 2 + … + (n − 1) = n(n − 1)/2.
-   Step 3: n(n − 1)/2 grows like n², so the worst case is **Θ(n²)**.
+   - **Sorted order** মানে ছোট থেকে বড় সাজানো। শর্ত হলো, প্রতিবার insert-এর পরেও list সাজানো থাকতে হবে।
+   - Linked list-এ সরাসরি মাঝখানে যাওয়া যায় না। `head` থেকে একটি একটি করে এগোতে হয়।
+   - **Worst case** মানে সবচেয়ে বেশি কাজ লাগে এমন input।
+   - **Θ** (theta) বলে কাজ ঠিক কোন হারে বাড়ে, তার চেয়ে কমও নয়, বেশিও নয়।
 
-   *Θ (theta)* means the bound is tight: the time grows exactly like n², not slower and not faster.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Why the other options are wrong:
-   - **(a) Θ(n)** — that would need each insertion in O(1), which is only true when order does not matter (insert at head).
-   - **(b) Θ(n log n)** — possible only if you first insert all items in any order and then sort once (for example with merge sort), not when the list stays sorted after every insertion.
-   - **(d) Θ(1)** — impossible; just touching n elements already takes at least n steps.
+   ধরুন মান আসছে 10, 20, 30, 40 ক্রমে। প্রতিটি নতুন মান সবার চেয়ে বড়, তাই বারবার একদম শেষে যেতে হয়:
 
-   **Remember for the exam**
+   | Insert | আগে থেকে আছে | কতটি node পার হলাম |
+   |---|---|---|
+   | 10 | খালি | 0 |
+   | 20 | 10 | 1 |
+   | 30 | 10, 20 | 2 |
+   | 40 | 10, 20, 30 | 3 |
 
-   | Task on a linked list | Worst case |
-   |---|---|
-   | Insert one item into a sorted list of size k | Θ(k) |
-   | Build a sorted list by n such insertions | Θ(n²) |
-   | Insert at head, order not needed | Θ(1) each, Θ(n) total |
-   | Sort an existing list with merge sort | Θ(n log n) |
-   | Search for a value | Θ(n) |
+   - ধাপ ১: 4টি মানে মোট 0 + 1 + 2 + 3 = 6 ধাপ।
+   - ধাপ ২: n টি মানে 0 + 1 + ... + (n − 1) = n(n − 1)/2। মিলিয়ে দেখুন: 4 × 3 / 2 = 6।
+   - ধাপ ৩: n(n − 1)/2 ভাঙলে n²/2 − n/2। n বড় হলে n² অংশটাই আসল, তাই **Θ(n²)**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Θ(n) হতো যদি ক্রম না মেনে সব মান শুরুতে বসানো যেত।
+   - (b) Θ(n log n) হতো যদি আগে সব মান ঢুকিয়ে শেষে একবার merge sort করা যেত। এখানে প্রতি ধাপে সাজানো রাখতে বলা হয়েছে।
+   - (d) Θ(1) অসম্ভব, n টি মান শুধু ছুঁতেই অন্তত n ধাপ লাগে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - k টি node-এর sorted list-এ একটি insert: worst case Θ(k)।
+   - এমন n টি insert: Θ(n²)। এটি আসলে insertion sort-এর মতোই।
+   - List-এ সরাসরি মাঝের node পাওয়া যায় না বলে binary search দিয়ে জায়গা খোঁজা দ্রুত হয় না।
+   - 1 + 2 + ... + n = n(n + 1)/2, এই যোগফল দেখলেই n² ভাবুন।
 
    </blockquote>
    </details>
@@ -4766,24 +6362,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) n.** A singly linked list can only be searched one node at a time from the head, so in the worst case all n nodes are compared.
+   **সঠিক উত্তর: (c) n।** Singly linked list-এ প্রথম node থেকে একে একে মেলাতে হয়। কপাল সবচেয়ে খারাপ হলে n টি node-ই মেলাতে হবে।
 
-   To search, we start at `head` and compare each node's data with the key, then follow the `next` pointer. We cannot jump to the middle, because nodes are scattered in memory and each node knows only where the next one is. The worst case happens when the key is in the **last** node, or is **not in the list at all**. Then every one of the n nodes is compared once, giving **n comparisons**, which is O(n). This is called **linear search**.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **(a) log(2n)** — logarithmic counts come from binary search, which needs random access (an array). Not possible here.
-   - **(b) n/2** — this is close to the *average* number of comparisons when the key is present, not the worst case.
-   - **(d) log(2n) − 1** — again a binary-search style count; does not apply.
+   **Comparison** মানে একবার মিলিয়ে দেখা: "এই node-এর মান কি আমার খোঁজা মান?"
 
-   **Remember for the exam**
+   Singly linked list-এ প্রতিটি node শুধু তার পরের node-এর ঠিকানা জানে। তাই 5 নম্বর node-এ যেতে হলে 1, 2, 3, 4 পার হয়েই যেতে হয়। এভাবে একে একে খোঁজাকে **linear search** বলে।
 
-   | Search | Data needed | Worst-case comparisons |
+   **Worst case** মানে যে পরিস্থিতিতে সবচেয়ে বেশি মেলাতে হয়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   List: 7 → 3 → 9 → 4, অর্থাৎ n = 4।
+
+   | কী খুঁজছি | কোন কোন node মেলালাম | Comparison |
    |---|---|---|
-   | Linear search (list or array) | any order | n |
-   | Linear search, average (key present) | any order | about n/2 |
-   | Binary search | sorted **array** | about ⌈log₂(n + 1)⌉ |
+   | 7 | 7 | 1 (best case) |
+   | 9 | 7, 3, 9 | 3 |
+   | 4 | 7, 3, 9, 4 | **4** |
+   | 8 (list-এ নেই) | 7, 3, 9, 4 | **4** |
 
-   - Binary search on a linked list gives no speed-up, because reaching the middle node itself takes O(n).
+   মান একদম শেষে থাকলে, বা একেবারেই না থাকলে, 4টি node-এর 4টিই মেলাতে হয়। তাই n টি node-এ worst case = **n**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) log(2n) ধরনের সংখ্যা আসে binary search থেকে। তার জন্য এক লাফে মাঝখানে যেতে হয়, linked list-এ তা সম্ভব নয়।
+   - (b) n/2 হলো প্রায় **গড়** comparison, যখন মানটি list-এ আছে। প্রশ্ন গড় নয়, worst case চেয়েছে।
+   - (d) log(2n) − 1 = log n (base 2 হলে), এটিও binary search-এর মতো হিসাব।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Linear search: best 1, গড়ে (n + 1)/2, worst n।
+   - Sorted **array**-তে binary search: worst case প্রায় log₂ n + 1 বার।
+   - List sorted হলেও worst case O(n)-ই থাকে, কারণ মাঝের node-এ যেতেই হাঁটতে হয়।
 
    </blockquote>
    </details>
@@ -4800,23 +6412,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (B) O(n).** A linked list must be searched node by node from the head, so in the worst case all n nodes are checked.
+   **সঠিক উত্তর: (B) O (n)।** Linked list-এ মান খুঁজতে শুরু থেকে একটি একটি node দেখতে হয়, তাই সময় node-এর সংখ্যার সঙ্গে সমান হারে বাড়ে।
 
-   In an array, element i is found directly by its index. A linked list has no index. Each node only stores the address of the next node, so to reach a node you must follow the chain from the start. Searching for a value means comparing node 1, then node 2, and so on. If the value is at the end, or missing, you visit all n nodes. Time that grows in direct proportion to n is written **O(n)**, or *linear time*.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **(A) O(log n)** — this is binary search on a sorted *array*; a linked list cannot jump to the middle.
-   - **(C) O(1)** — constant time is possible only for direct access, as with an array index or a hash table.
-   - **(D) O(n²)** — a single search never needs a nested loop.
+   Array-কে ভাবুন নম্বর দেওয়া ঘরের সারি হিসেবে: "7 নম্বর ঘর" বললেই সরাসরি যাওয়া যায়। Linked list হলো গুপ্তধন খেলার মতো: প্রতিটি চিরকুটে শুধু পরের চিরকুটের ঠিকানা। মাঝখানে লাফ দেওয়ার উপায় নেই।
 
-   **Remember for the exam**
+   **O(n)** মানে কাজ n-এর সমান হারে বাড়ে। n দ্বিগুণ হলে সময়ও প্রায় দ্বিগুণ।
 
-   | Operation | Array | Linked list |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ```c
+   struct Node *p = head;
+   while (p != NULL && p->data != key)
+       p = p->next;        /* না মিললে পরের node */
+   ```
+
+   - ধাপ ১: `head` থেকে শুরু। Loop একবার ঘুরলে একটি node পার হয়।
+   - ধাপ ২: মানটি শেষে থাকলে বা না থাকলে loop-কে প্রায় n বার ঘুরতে হয়।
+   - ধাপ ৩: 1000 node-এ বড়জোর 1000 বার, 2000 node-এ 2000 বার। তাই **O(n)**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) O(log n) হলো sorted array-তে binary search-এর সময়।
+   - (C) O(1) হয় যখন সরাসরি পৌঁছানো যায়, যেমন array-র index বা hash table (গড়ে)।
+   - (D) O(n^2)-এর জন্য প্রতিটি node-এর জন্য আবার পুরো list ঘুরতে হতো। একটি মান খুঁজতে একবার হাঁটাই যথেষ্ট।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | কাজ | Array | Linked list |
    |---|---|---|
-   | Access k-th element | O(1) | O(n) |
-   | Search a value | O(n) (O(log n) if sorted) | O(n) even if sorted |
-   | Insert / delete at front | O(n) | O(1) |
-   | Memory | contiguous, fixed size | scattered, grows as needed |
+   | k-তম element-এ যাওয়া | O(1) | O(n) |
+   | মান খোঁজা | O(n), sorted হলে O(log n) | O(n), sorted হলেও |
+   | শুরুতে insert / delete | O(n) | O(1) |
+   | Memory | পাশাপাশি | ছড়ানো, দরকারমতো বাড়ে |
 
    </blockquote>
    </details>
@@ -4833,34 +6462,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (C) 3.** Each node of a doubly linked list needs at least three fields: the **data**, a pointer to the **previous** node and a pointer to the **next** node.
+   **সঠিক উত্তর: (C) 3।** Doubly linked list-এর প্রতিটি node-এ অন্তত তিনটি জিনিস লাগে: মান, আগের node-এর ঠিকানা আর পরের node-এর ঠিকানা।
 
-   A *field* is one part of a node (one member of the structure). In a singly linked list a node has two fields: data and `next`. A doubly linked list adds a backward link, `prev`, so that we can move in both directions. In C it looks like this:
+   **আগে বেসিকটা বুঝি**
+
+   - **Node:** list-এর একটি টুকরো।
+   - **Field:** node-এর ভেতরের একেকটি ঘর।
+   - **Doubly linked list:** যে list-এ সামনে-পেছনে দুই দিকেই হাঁটা যায়।
+
+   ট্রেনের একটি বগির কথা ভাবুন। তার সামনে একটি জোড়া, পেছনে একটি জোড়া, আর মাঝে যাত্রী। মোট তিনটি অংশ।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: মান রাখতে লাগে `data`, 1টি field।
+   - ধাপ ২: সামনে যেতে লাগে `next`, আরও 1টি।
+   - ধাপ ৩: পেছনে ফিরতে লাগে `prev`, আরও 1টি। মোট 1 + 1 + 1 = **3**।
 
    ```c
    struct node {
-       int data;            /* field 1 */
-       struct node *prev;   /* field 2 */
-       struct node *next;   /* field 3 */
+       struct node *prev;   /* আগের node */
+       int data;            /* মান */
+       struct node *next;   /* পরের node */
    };
    ```
 
-   The first node's `prev` and the last node's `next` are `NULL`.
+   প্রথম node-এর আগে কেউ নেই, তাই তার `prev` = `NULL`। শেষ node-এর `next` = `NULL`। মান NULL হলেও field কিন্তু থাকেই।
 
-   Why the other options are wrong:
-   - **(A) 1** — data alone cannot link nodes together.
-   - **(B) 2** — data + one pointer is a *singly* linked list node.
-   - **(D) 4** — more fields are allowed, but the **minimum** is 3.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
+   - (A) 1টি field মানে শুধু মান, কারও সঙ্গে জোড়া নেই। তাতে list হয় না।
+   - (B) 2টি field (data, next) থাকে **singly** linked list-এ। সেখানে পেছনে ফেরা যায় না।
+   - (D) 4টি field রাখা যায়, যেমন আরও একটি data। কিন্তু প্রশ্নে **minimum** চাওয়া হয়েছে।
 
-   | List type | Minimum fields per node | Extra cost |
-   |---|---|---|
-   | Singly linked list | 2 (data, next) | — |
-   | Doubly linked list | 3 (prev, data, next) | one more pointer per node |
-   | Circular linked list | 2 (last node's next points to head) | — |
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - A **XOR linked list** squeezes `prev` and `next` into one field (`prev XOR next`), a memory-saving trick.
+   - Singly: 2 field, pointer 1টি। Doubly: 3 field, pointer 2টি।
+   - Singly circular list-এও 2 field, শুধু শেষ node-এর `next` প্রথম node-কে দেখায়।
+   - Doubly list-এর সুবিধা: দুই দিকে চলা আর node-এর pointer থাকলে O(1)-এ delete। অসুবিধা: প্রতি node-এ একটি বাড়তি pointer-এর memory।
+   - **XOR linked list** নামের কৌশলে `prev` আর `next` এক field-এ মিলিয়ে রাখা হয়।
 
    </blockquote>
    </details>
@@ -4877,33 +6516,51 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (D) O(1).** Because x is an *intermediate* node, it always has a next node. We copy that next node's data into x and then remove the next node, which takes constant time.
+   **সঠিক উত্তর: (D) O(1)।** x মাঝখানের node, তাই তার পরে একটি node আছেই। সেই node-এর মান x-এ copy করে পরের node-টি বাদ দিলেই কাজ শেষ, হাঁটার দরকার নেই।
 
-   Normally, to delete a node from a singly linked list, we change the `next` pointer of the node **before** it. With only a pointer `Q` to x, finding the node before x means walking from the head, which costs O(n). The *best known* algorithm avoids that walk:
+   **আগে বেসিকটা বুঝি**
+
+   Singly linked list-এ একটি node মুছতে হলে সাধারণত তার **আগের** node-এর `next` বদলাতে হয়। কিন্তু আমাদের হাতে আছে শুধু `Q`, যা x-কে দেখায়। এই list-এ পেছনে ফেরা যায় না। আগের node খুঁজতে `head` থেকে হাঁটতে হবে, তাতে সময় O(n)।
+
+   প্রশ্নের তিনটি সূত্র খেয়াল করুন:
+
+   - **intermediate node:** x মাঝখানে, অর্থাৎ শেষ node নয়
+   - **best known algorithm:** জানা সবচেয়ে দ্রুত উপায়
+   - **worst-case:** সেই উপায়ের সবচেয়ে খারাপ অবস্থা
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   কৌশল: x-কে না সরিয়ে তার *মান* মুছে ফেলি।
+
+   ![Q 20-কে দেখায়; 30 copy হয়ে Q-এর node-এ আসে, তারপর পরের node বাদ গিয়ে next 40-কে দেখায়](images/data-structure-delete-by-copy-next-0123.svg)
+   *শেষ সারি দেখুন: list এখন 10, 30, 40। অর্থাৎ 20 উধাও।*
 
    ```c
-   struct node *temp = Q->next;   /* the node after x */
-   Q->data = temp->data;          /* copy its data into x */
-   Q->next = temp->next;          /* skip over temp */
-   free(temp);                    /* delete temp */
+   struct node *temp = Q->next;
+   Q->data = temp->data;     /* ধাপ ১: 30 copy */
+   Q->next = temp->next;     /* ধাপ ২: 40-কে দেখাও */
+   free(temp);               /* ধাপ ৩: বাড়তি node মুছি */
    ```
 
-   Now the list looks exactly as if x had been removed. Only a fixed number of steps are done, so the time is **O(1)**. The trick fails only for the **last** node (it has no next node), and the question rules that out by saying "intermediate".
+   List যত লম্বাই হোক, এই কয়টি নির্দিষ্ট কাজই লাগে। তাই **O(1)**।
 
-   A note on ambiguity: this is a GATE 2004 question, and some answer keys give O(n) because they insist the original node object must be unlinked (which needs its predecessor). Most solutions accept O(1) as the best known method.
+   এটি GATE 2004-এর প্রশ্ন। কেউ কেউ যুক্তি দেন যে x node-টিকেই খুলে ফেলতে হবে, তাহলে O(n)। কিন্তু "best known algorithm" ও "intermediate" কথা দুটি O(1)-এর দিকেই ইঙ্গিত করে।
 
-   Why the other options are wrong:
-   - **(A) O(n)** — that is the cost of the simple method that searches for the previous node.
-   - **(B) O(log₂ n)** and **(C) O(log n)** — no halving happens in a linked list; these are binary-search costs.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
+   - (A) O(n) হলো `head` থেকে আগের node খোঁজার সাধারণ উপায়, সবচেয়ে দ্রুতটি নয়।
+   - (B) O(log2 n)-এর জন্য প্রতি ধাপে অর্ধেক বাদ দেওয়া লাগে, linked list-এ তা হয় না।
+   - (C) O(logn) একই কথা। B আর C আসলে একই অপশন, এটিও বোঝায় যে দুটির কোনোটিই উত্তর নয়।
 
-   | Delete in a list | Singly linked | Doubly linked |
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | কী মুছবেন | Singly | Doubly |
    |---|---|---|
-   | Given pointer to the node (not last) | O(1) with copy trick | O(1) using `prev` |
-   | Given pointer to the last node | O(n) | O(1) |
-   | Given only the key (value) | O(n) | O(n) |
-   | First node | O(1) | O(1) |
+   | Pointer দেওয়া, শেষ node নয় | O(1), copy কৌশলে | O(1) |
+   | Pointer দেওয়া, শেষ node | O(n) | O(1) |
+   | শুধু মান দেওয়া | O(n) | O(n) |
+
+   - Copy কৌশল শেষ node-এ চলে না, কারণ তার পরে copy করার মতো কেউ নেই।
 
    </blockquote>
    </details>
@@ -4920,34 +6577,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (D) None of these.** Inserting a node in the middle of a doubly linked list changes **4** pointers, and 4 is not among the printed numbers.
+   **সঠিক উত্তর: (D) None of these।** Doubly linked list-এর মাঝখানে node বসাতে 4টি pointer বদলায়, আর 4 অপশনে নেই।
 
-   A **doubly linked list** is a list where every node has two pointers: `prev` (to the node before) and `next` (to the node after). Suppose we insert a new node N between node A and node B:
+   **আগে বেসিকটা বুঝি**
+
+   **Doubly linked list**-এর প্রতিটি node-এ দুটি pointer থাকে:
+
+   - `prev`: আগের node-কে দেখায়
+   - `next`: পরের node-কে দেখায়
+
+   দুজন হাত ধরে দাঁড়িয়ে আছে, A আর B। মাঝখানে N ঢুকবে। N-কে দুই হাত বাড়াতে হবে, আর A ও B-কেও একটি করে হাত ছেড়ে N-কে ধরতে হবে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ![A ও B-এর মাঝে নতুন node N; 1 ও 2 নম্বর তীর N থেকে বের হয়েছে, 3 নম্বর A থেকে, 4 নম্বর B থেকে](images/data-structure-doubly-insert-four-pointers-0124.svg)
+   *চারটি তীর গুনুন। প্রতিটি তীর একটি করে বদলানো pointer।*
 
    ```c
-   N->prev = A;      /* pointer 1 */
-   N->next = B;      /* pointer 2 */
-   A->next = N;      /* pointer 3 */
-   B->prev = N;      /* pointer 4 */
+   N->prev = A;   /* 1 */
+   N->next = B;   /* 2 */
+   A->next = N;   /* 3: আগে B-কে দেখাত */
+   B->prev = N;   /* 4: আগে A-কে দেখাত */
    ```
 
-   So 4 pointers are affected. At the very beginning or end of the list, one neighbour is missing, so 3 pointer fields are set (plus `head` or `tail` is moved). In every case the count is never 5, 0 or 1.
+   - ধাপ ১: নতুন node-এর নিজের 2টি pointer।
+   - ধাপ ২: দুই প্রতিবেশীর 1টি করে, মোট 2টি।
+   - ধাপ ৩: 2 + 2 = **4**। অপশনে 5, 0, 1 আছে, 4 নেই। তাই None of these।
 
-   ![Node 3 inserted between nodes 2 and 4; prev and next links redrawn on both sides](images/c-programming-doubly-linked-list-insert-after-node.webp)
-   *Figure: Insertion after a given node in a doubly linked list. Source: GeeksforGeeks.*
+   **বাকি অপশনগুলো কেন ভুল**
 
-   Why the other options are wrong:
-   - **(A) 5** — there are only two neighbours and two pointers in the new node, so at most 4 links change.
-   - **(B) 0** — a new node must be linked in, so some pointers always change.
-   - **(C) 1** — one pointer is not enough; both directions must be fixed.
+   - (A) 5 নয়, কারণ প্রতিবেশী মাত্র দুজন আর নতুন node-এর pointer দুটি। পঞ্চম কোনো pointer নেই।
+   - (B) 0 নয়, কারণ কোনো pointer না বদলালে নতুন node list-এ ঢোকেই না।
+   - (C) 1 নয়, কারণ একটি বদলালে শুধু এক দিকের পথ তৈরি হয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Insertion | Singly linked list | Doubly linked list |
-   |---|---|---|
-   | In the middle | 2 pointers | 4 pointers |
-   | At the beginning | 2 (new `next` + head) | 3 + head |
-   | Deletion in the middle | 1 pointer | 2 pointers |
+   - মাঝখানে insert: singly list-এ 2টি pointer, doubly list-এ 4টি।
+   - মাঝখান থেকে delete: singly list-এ 1টি, doubly list-এ 2টি।
+   - একদম শুরুতে বা শেষে insert করলে এক পাশে প্রতিবেশী নেই, তাই হিসাব কিছুটা কম। প্রশ্নে জায়গা বলা না থাকলে মাঝখান ধরুন।
 
    </blockquote>
    </details>
@@ -4964,30 +6631,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d. θ(n²).** Keeping the list sorted after every insertion means each insert may scan the whole list built so far, and these scans add up to about n²/2 steps.
+   **সঠিক উত্তর: (d) θ(n²)।** List সব সময় সাজানো রাখতে গিয়ে প্রতিটি insert-এ আগের সব node পার হতে হতে পারে। সব মিলিয়ে কাজ n²-এর হারে বাড়ে।
 
-   Think of it as *insertion sort* done on a linked list. For each new value, you start at the head and move forward until you find the first node larger than the value, then link the new node in. The worst case is when each new value belongs at the end (for example, input already in increasing order):
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: inserting the k-th value walks past k − 1 nodes.
-   Step 2: total = 0 + 1 + 2 + … + (n − 1) = n(n − 1)/2.
-   Step 3: this grows like n², so the time is **θ(n²)**.
+   খাতা দেখা শেষে নম্বর অনুযায়ী খাতা সাজিয়ে রাখছেন। নতুন একটি খাতা হাতে এলে উপর থেকে একটি একটি দেখে ঠিক জায়গাটি খোঁজেন, তারপর ঢোকান। এই প্রশ্নও তাই।
 
-   You cannot use binary search to find the place faster, because a linked list has no direct access to its middle node.
+   - খোঁজার কাজে সময় লাগে, কারণ linked list-এ `head` থেকে একে একে এগোতে হয়।
+   - ঢোকানোর কাজ সহজ, মাত্র দুটি pointer বদল।
 
-   Why the other options are wrong:
-   - **a. θ(n)** — that needs O(1) per insertion, which is true only if order is ignored.
-   - **b. θ(n log n)** — achievable only by inserting all items first and sorting once (merge sort), not by keeping order at each step.
-   - **c. θ(1)** — inserting n items can never take constant total time.
+   তাই মোট সময় মূলত **হাঁটার** সময়।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Task on a linked list | Worst case |
-   |---|---|
-   | Insert one item into a sorted list of size k | Θ(k) |
-   | Build a sorted list by n such insertions | Θ(n²) |
-   | Insert at head, order not needed | Θ(1) each, Θ(n) total |
-   | Sort an existing list with merge sort | Θ(n log n) |
-   | Search for a value | Θ(n) |
+   - ধাপ ১: সবচেয়ে খারাপ input হলো 1, 2, 3, 4, 5। প্রতিটি নতুন মান শেষে বসে।
+   - ধাপ ২: হাঁটা লাগে 0, 1, 2, 3, 4 টি node। যোগফল 10।
+   - ধাপ ৩: সূত্র n(n − 1)/2 দিয়ে মেলাই: 5 × 4 / 2 = 10। ঠিক আছে।
+   - ধাপ ৪: n যদি 10 থেকে 100 হয় (10 গুণ), যোগফল 45 থেকে 4950 হয় (110 গুণ)। 10 গুণ data-তে প্রায় 100 গুণ কাজ, এটাই **n²**-এর লক্ষণ।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) θ(n) হতে হলে প্রতিটি insert না হেঁটেই করতে হতো। ক্রম না মানলে তবেই তা সম্ভব।
+   - (b) θ(n log n) হয় সব মান আগে জমিয়ে শেষে একবার merge sort করলে। এখানে প্রতি insert-এর পরেই সাজানো থাকা চাই।
+   - (c) θ(1) মানে n যাই হোক একই সময়, n টি মান ঢোকাতে তা অসম্ভব।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Sorted linked list বানানো = linked list-এ insertion sort = worst case θ(n²)।
+   - একই পদ্ধতিতে মান বড় থেকে ছোট ক্রমে এলে প্রতিটি শুরুতেই বসে, তখন মোট θ(n)। এটি best case।
+   - আগে থেকে থাকা list-কে merge sort দিয়ে সাজাতে θ(n log n)।
 
    </blockquote>
    </details>
@@ -5004,30 +6676,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) $O(n^2)$.** The list must stay sorted after every insertion, and finding each element's correct place may need a walk over the whole list, so the total work is about n²/2.
+   **সঠিক উত্তর: (d) $O(n^2)$।** প্রতিটি মান ঠিক জায়গায় বসাতে বড়জোর পুরো list হাঁটতে হয়, আর এই কাজ হয় n বার।
 
-   A linked list has no random access, so the only way to find where a new value belongs is to start at the head and move node by node. In the worst case each new value goes to the end of the list:
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: the 1st insert walks 0 nodes, the 2nd walks 1, the 3rd walks 2, ..., the n-th walks n − 1.
-   Step 2: total = 0 + 1 + … + (n − 1) = n(n − 1)/2.
-   Step 3: dropping constants and smaller terms, this is **O(n²)**.
+   এখানে দুটি কাজ একটির ভেতরে আরেকটি:
 
-   This is exactly how *insertion sort* behaves on a linked list.
+   - **বাইরের কাজ:** n টি মান একে একে নেওয়া।
+   - **ভেতরের কাজ:** প্রতিটি মানের জন্য `head` থেকে হেঁটে ঠিক জায়গা খোঁজা।
 
-   Why the other options are wrong:
-   - **(a) O(n)** — only true if every insert is O(1), for example inserting at the head with no ordering.
-   - **(b) O(n log n)** — possible only when you sort once at the end (for example with merge sort), not when the list must be sorted after each insert.
-   - **(c) O(1)** — inserting n elements cannot be done in constant time.
+   Linked list-এ index নেই, তাই মাঝখানে লাফ দিয়ে জায়গা খোঁজা যায় না। হাঁটতেই হয়।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Task on a linked list | Worst case |
-   |---|---|
-   | Insert one item into a sorted list of size k | Θ(k) |
-   | Build a sorted list by n such insertions | Θ(n²) |
-   | Insert at head, order not needed | Θ(1) each, Θ(n) total |
-   | Sort an existing list with merge sort | Θ(n log n) |
-   | Search for a value | Θ(n) |
+   ```c
+   for (i = 0; i < n; i++) {                 /* n বার */
+       /* x[i] বসানোর জায়গা খোঁজা */
+       p = dummy;        /* head-এর আগের একটি খালি node */
+       while (p->next != NULL && p->next->data < x[i])
+           p = p->next;                      /* বড়জোর i বার */
+       /* এখানে জোড়া দেওয়া: O(1) */
+   }
+   ```
+
+   - ধাপ ১: `i = 0` হলে হাঁটা 0, `i = 1` হলে বড়জোর 1, `i = 2` হলে 2, এভাবে শেষবার n − 1।
+   - ধাপ ২: মোট = 0 + 1 + ... + (n − 1) = n(n − 1)/2।
+   - ধাপ ৩: Big-O-তে `/2` আর ছোট অংশ বাদ যায়। থাকে $n^2$। n = 100 হলে 4950 ধাপ, $n^2$-এর প্রায় অর্ধেক।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) O(n) মানে প্রতিটি insert-এ কাজ সব সময় একই, অর্থাৎ না হেঁটে বসানো। Sorted রাখলে worst case-এ তা হয় না।
+   - (b) O(n log n)-এর জন্য প্রতি insert-এ O(log n) লাগত। সেটি balanced BST-তে হয়, সাধারণ linked list-এ নয়।
+   - (c) O(1) মানে n বাড়লেও সময় একই, তা অসম্ভব।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Loop-এর ভেতরে loop আর দুটিই n পর্যন্ত যেতে পারে, এমন হলে সাধারণত $O(n^2)$।
+   - একই n টি মান balanced BST-তে বসালে O(n log n)।
+   - ক্রমের শর্ত না থাকলে n বার head-এ insert, মোট O(n)।
+   - "maintaining sorted order" কথাটি দেখলেই $n^2$ মনে করুন।
 
    </blockquote>
    </details>
@@ -5052,24 +6739,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b. Prints all nodes of linked list in reverse order.** The function first calls itself on the next node and prints the current node only after that call returns, so the last node is printed first.
+   **সঠিক উত্তর: (b) Prints all nodes of linked list in reverse order।** Function আগে পরের node-এ যায়, নিজেরটা print করে ফেরার সময়। তাই শেষ node সবার আগে print হয়।
 
-   *Recursion* means a function calling itself. Here `fun1(head)` does nothing when `head` is `NULL` (this is the *base case*, where recursion stops). Otherwise it first calls `fun1(head->next)` and only then prints `head->data`. Trace it on the list `1 → 2 → 3 → 4`:
+   **আগে বেসিকটা বুঝি**
 
-   - `fun1(1)` calls `fun1(2)`, which calls `fun1(3)`, which calls `fun1(4)`, which calls `fun1(NULL)` and returns.
-   - Now the calls finish in reverse order: `fun1(4)` prints `4`, then `fun1(3)` prints `3`, then `2`, then `1`.
+   **Recursion** মানে function নিজেই নিজেকে call করা। Code-টি টুকরো টুকরো করে পড়ি:
 
-   Output: `4321`. (We compiled and ran this exact function; it printed `4321`.) The printf has no space, so the numbers appear joined together, but every node is printed, in reverse order.
+   - `if (head == NULL) return;` : node শেষ হলে থামো। একে **base case** বলে।
+   - `fun1(head->next);` : আগে বাকি list-এর কাজ শেষ করে আসো।
+   - `printf("%d",head->data);` : তারপর নিজের মান print করো।
 
-   Why the other options are wrong:
-   - **a. Prints all nodes** — that needs the printf *before* the recursive call; then the order would be 1 2 3 4.
-   - **c. Prints alternate nodes** — that needs a jump of two, like `fun1(head->next->next)`; here the call moves one node at a time.
-   - **d. Prints alternate nodes in reverse order** — wrong for the same reason; no node is skipped.
+   মূল কথা: ভেতরের call পুরো শেষ না হওয়া পর্যন্ত বাইরের function অপেক্ষা করে। তার `printf` তখনো বাকি।
 
-   **Remember for the exam**
-   - Print **before** the recursive call → forward order. Print **after** → reverse order.
-   - Time O(n); extra space O(n) for the call stack (one frame per node).
-   - A recursive call on `head->next->next` with print before and after → prints alternate nodes forward and then backward (another common MCQ).
+   **এবার প্রশ্নটা সমাধান করি**
+
+   List ধরি 1 → 2 → 3 → 4। ছবিতে `fun1(1)` মানে যে call-এ `head` আছে 1-এর node-এ।
+
+   ![উপরে fun1(1) থেকে fun1(4) পর্যন্ত call যায়, NULL পেয়ে নিচের সারিতে 4, 3, 2, 1 print করতে করতে ফেরে](images/data-structure-recursion-print-on-return-0127.svg)
+   *উপরের সারি যাওয়ার পথ, নিচের সারি ফেরার পথ। Print হয় শুধু ফেরার পথে।*
+
+   - ধাপ ১: `fun1(1)` ডাকে `fun1(2)`-কে, সে `fun1(3)`-কে, সে `fun1(4)`-কে। এখনো কিছু print হয়নি।
+   - ধাপ ২: `fun1(4)` ডাকে `fun1(NULL)`-কে, সেটি সঙ্গে সঙ্গে ফিরে আসে।
+   - ধাপ ৩: এখন 4 print হয়, তারপর ফিরে 3, তারপর 2, শেষে 1।
+   - Output: `4321`। `printf`-এ ফাঁকা জায়গা নেই, তাই অঙ্কগুলো গায়ে গায়ে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) সোজা ক্রমে print হতো যদি `printf` recursive call-এর **আগে** থাকত।
+   - (c) একটি বাদে একটি (alternate) print করতে `head->next->next` লাগত। এখানে এক ঘর করে এগোয়।
+   - (d) উল্টো ক্রম ঠিক, কিন্তু কোনো node বাদ যায় না, তাই alternate নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Call-এর আগে print = সোজা ক্রম, call-এর পরে print = উল্টো ক্রম।
+   - সময় O(n)। বাড়তি memory-ও O(n), কারণ প্রতিটি অপেক্ষমাণ call **call stack**-এ জায়গা নেয়।
+   - Call stack LIFO নিয়মে চলে, উল্টো ক্রম আসে সেখান থেকেই।
 
    </blockquote>
    </details>
@@ -5086,28 +6790,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Θ(n²).** Each insertion must walk the list to find the right place, which can cost up to the current list size, and adding these walks over n inserts gives about n²/2 steps.
+   **সঠিক উত্তর: (d) Θ(n²)।** Worst case-এ k-তম মান বসাতে আগের k − 1 টি node-ই পার হতে হয়, আর এসব যোগ করলে n²-এর হারে বাড়ে।
 
-   A linked list allows only *sequential access*: to reach a node you start at the head and follow pointers. So to keep the list sorted, every new value is compared with nodes from the start until its position is found. If the values arrive in increasing order, every value goes to the end:
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: walks of length 0, 1, 2, …, n − 1.
-   Step 2: sum = n(n − 1)/2.
-   Step 3: so the time is **Θ(n²)** — *Θ* meaning the growth is exactly of order n².
+   কাজটিকে দুই ভাগে দেখুন:
 
-   Why the other options are wrong:
-   - **(a) Θ(n)** — would need constant-time inserts, which is only possible when order does not matter.
-   - **(b) Θ(n log n)** — needs binary search to find the position, which a linked list cannot do quickly; or a single sort at the end, which is a different task.
-   - **(c) Θ(1)** — n insertions cannot take constant total time.
+   1টি insert-এর খরচ = জায়গা খোঁজা + জোড়া দেওয়া।
 
-   **Remember for the exam**
+   - **জোড়া দেওয়া:** শুধু দুটি pointer বদল, Θ(1)।
+   - **জায়গা খোঁজা:** linked list-এ **sequential access**, মানে শুরু থেকে একে একে দেখা। তাই list যত বড়, খোঁজা তত লম্বা।
 
-   | Task on a linked list | Worst case |
-   |---|---|
-   | Insert one item into a sorted list of size k | Θ(k) |
-   | Build a sorted list by n such insertions | Θ(n²) |
-   | Insert at head, order not needed | Θ(1) each, Θ(n) total |
-   | Sort an existing list with merge sort | Θ(n log n) |
-   | Search for a value | Θ(n) |
+   List-টি খালি থেকে শুরু হয়ে বড় হতে থাকে। তাই প্রথম দিকের insert সস্তা, শেষ দিকেরগুলো দামি।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   যোগফলটি ছবির মতো ভাবুন, প্রতিটি তারা একটি করে node পার হওয়া (n = 5, মান আসছে ছোট থেকে বড় ক্রমে):
+
+   ```text
+   1ম insert :
+   2য় insert : *
+   3য় insert : * *
+   4র্থ insert : * * *
+   5ম insert : * * * *
+   ```
+
+   - ধাপ ১: তারাগুলো একটি ত্রিভুজ বানিয়েছে। মোট 1 + 2 + 3 + 4 = 10।
+   - ধাপ ২: ত্রিভুজটি n × n বর্গের প্রায় অর্ধেক। ঠিক হিসাবে n(n − 1)/2 = 5 × 4 / 2 = 10।
+   - ধাপ ৩: "অর্ধেক" একটি ধ্রুবক, Θ-তে তা বাদ যায়। তাই **Θ(n²)**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Θ(n) মানে সব insert মিলিয়ে একবার হাঁটার সমান কাজ। এটি কেবল best case-এ হয়, যখন মান বড় থেকে ছোট ক্রমে আসে।
+   - (b) Θ(n log n) শেষে একবার sort করলে পাওয়া যায়, প্রতি insert-এ sorted রাখলে নয়।
+   - (c) Θ(1) হলো শুধু একটি pointer জোড়া দেওয়ার খরচ, পুরো কাজের নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Θ মানে ঠিক এই হারে, O মানে সর্বোচ্চ এই হারে, Ω মানে কমপক্ষে এই হারে।
+   - Sorted array-তে একই কাজও Θ(n²): binary search দ্রুত জায়গা খোঁজে, কিন্তু অন্য element সরাতে হয়।
+   - একই প্রশ্ন O বা Θ যেভাবেই আসুক, উত্তর n²।
 
    </blockquote>
    </details>
@@ -5124,28 +6846,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Both A & B.** A linked list is usually built with **pointers** and dynamically allocated nodes, but it can also be built inside an **array**, where each element stores the *index* of the next element instead of a memory address.
+   **সঠিক উত্তর: (C) Both A & B।** Linked list-এ শুধু "পরেরটি কোথায়" জানা দরকার। সেটি pointer দিয়েও লেখা যায়, array-র index দিয়েও।
 
-   **Pointer method (dynamic):** each node is created with `malloc` (C) or `new` (C++/Java) and holds a pointer to the next node. The list can grow until memory runs out.
+   **আগে বেসিকটা বুঝি**
 
-   **Array method (static linked list):** we keep an array of records; each record has a `data` field and an integer `next` field that holds the index of the next record (−1 means end). A variable `head` keeps the index of the first record. Insertion and deletion only change these index links, just like pointers. This is useful in languages without pointers (such as old FORTRAN) or when memory must be fixed in advance.
+   - **Linked list**-এর প্রতিটি **node**-এ থাকে মান (data) আর পরের node-এর হদিস (next)।
+   - **Pointer** হলো এমন variable, যা memory address ধরে রাখে।
+   - **Array** হলো পাশাপাশি নম্বর দেওয়া ঘর। ঘরের নম্বরকে index বলে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   **Pointer দিয়ে:** `malloc` দিয়ে একটি করে node বানিয়ে `next`-এ পরের node-এর address রাখি। এটি সবচেয়ে প্রচলিত উপায়।
+
+   **Array দিয়ে:** নিচের array-টি দেখুন, আর ধরুন `head = 0`:
 
    | Index | data | next |
    |---|---|---|
    | 0 | 10 | 2 |
-   | 1 | 30 | −1 |
+   | 1 | 30 | -1 |
    | 2 | 20 | 1 |
 
-   With `head = 0`, the list reads 10 → 20 → 30.
+   - ধাপ ১: `head` 0, তাই index 0-তে যাই। মান 10, next 2।
+   - ধাপ ২: index 2-এ যাই। মান 20, next 1।
+   - ধাপ ৩: index 1-এ যাই। মান 30, next `-1`, মানে শেষ।
+   - ফল: 10 → 20 → 30। Array-তে ঘরের ক্রম আলাদা, তবু list-এর ক্রম ঠিক আছে।
 
-   Why the other options are wrong:
-   - **A) Array** alone and **B) Pointers** alone — each is only half the truth; both methods work.
-   - **D) None of these** — wrong, since both methods are valid.
+   দুই উপায়েই list হলো, তাই উত্তর Both A & B।
 
-   **Remember for the exam**
-   - Array-based (static) linked list: fixed maximum size, decided in advance.
-   - Pointer-based (dynamic) linked list: grows and shrinks at run time.
-   - Stacks and queues can also be implemented with either an array or a linked list.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Array ঠিক, কিন্তু একমাত্র উপায় নয়।
+   - (B) Pointers ঠিক, কিন্তু একমাত্র উপায় নয়।
+   - (D) দুটিই চলে, তাই "None" ভুল।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Array দিয়ে = static list, সর্বোচ্চ size আগে ঠিক করা। Pointer নেই এমন ভাষাতেও বানানো যায়।
+   - Pointer দিয়ে = dynamic list, program চলার সময় বাড়ে-কমে।
+   - Array-র list-এ শেষ বোঝাতে `-1`, pointer-এর list-এ `NULL`।
+   - Stack ও queue নিয়ে একই প্রশ্ন এলেও উত্তর একই: array আর linked list দুটিই চলে।
 
    </blockquote>
    </details>
@@ -5162,27 +6901,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) O(n).** A plain linked list does not store its size, so to count its elements we must visit every node once.
+   **সঠিক উত্তর: (B) O(n)।** Linked list-এর node গুনতে হলে প্রতিটি node-এ একবার করে যেতেই হয়।
 
-   To count, we start at `head`, add 1 for each node, and follow the `next` pointer until we reach `NULL`:
+   **আগে বেসিকটা বুঝি**
+
+   সাধারণ linked list নিজের size কোথাও লিখে রাখে না। সে শুধু জানে প্রথম node কোথায় (`head`)। কয়টি node আছে জানতে হলে শুরু থেকে শেষ পর্যন্ত গুনতে হবে, অন্ধকারে দড়ির গিঁট ধরে ধরে গোনার মতো।
+
+   **O(n)** মানে n টি node থাকলে কাজ n-এর সমান হারে বাড়ে।
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```c
    int count = 0;
-   for (struct node *p = head; p != NULL; p = p->next)
-       count++;
+   struct Node *p = head;
+   while (p != NULL) {
+       count++;          /* একটি node গুনলাম */
+       p = p->next;      /* পরের node */
+   }
    ```
 
-   The loop runs once per node, so for n nodes it runs n times. Time that grows in direct proportion to n is **O(n)**.
+   List 5 → 8 → 2 হলে:
 
-   Why the other options are wrong:
-   - **A) O(1)** — only possible if the list keeps a separate `size` variable that is updated on every insert and delete (as some library lists do). A basic linked list does not.
-   - **C) O(log n)** — there is no way to skip half of the nodes.
-   - **D) O(n log n)** — counting needs only one pass, not sorting-like work.
+   | Loop | `p` যেখানে | `count` |
+   |---|---|---|
+   | 1 | 5 | 1 |
+   | 2 | 8 | 2 |
+   | 3 | 2 | 3 |
+   | শেষ | NULL | 3 |
 
-   **Remember for the exam**
-   - Length of linked list: O(n) iteratively (O(1) extra space) or recursively (O(n) stack space).
-   - Find the middle node in one pass: use slow and fast pointers (fast moves 2 steps, slow 1).
-   - Length of an array: O(1), because its size is known.
+   3টি node-এ loop 3 বার, n টি node-এ n বার। তাই **O(n)**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) O(1) হতো যদি list-এর সঙ্গে আলাদা `size` variable রাখা হতো, আর প্রতি insert-delete-এ সেটি বদলানো হতো। সাধারণ list-এ তা ধরা হয় না।
+   - (C) O(log n) হতে হলে প্রতিবার অর্ধেক node না দেখেই বাদ দিতে হয়। না দেখে তো গোনা যায় না।
+   - (D) O(n log n) efficient sorting-এর সময়। গুনতে একবার হাঁটাই যথেষ্ট।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Loop দিয়ে গুনলে বাড়তি memory O(1), recursion দিয়ে গুনলে O(n), কারণ প্রতিটি call stack-এ জায়গা নেয়।
+   - একবার হেঁটে **মাঝের node** বের করা যায়: fast pointer 2 ঘর, slow pointer 1 ঘর করে এগোয়। Fast শেষে পৌঁছালে slow মাঝখানে।
+   - Traversal, search, গোনা, শেষ node-এ যাওয়া: singly linked list-এ সবই O(n)।
 
    </blockquote>
    </details>
@@ -5201,30 +6960,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) O(n log n), O(n²).** Picking the pivot at random makes balanced splits likely, so the *expected* (average) time is O(n log n); but a very unlucky series of random picks can still choose the smallest or largest element every time, giving O(n²).
+   **সঠিক উত্তর: (b) O(n log n), O(n²)।** Pivot random নিলে গড়ে ভাগগুলো ভালোই হয়। কিন্তু কপাল খুব খারাপ হলে প্রতিবার বাজে pivot উঠতে পারে, তাই worst case আগের মতোই থাকে।
 
-   **Quicksort** picks one element as the *pivot*, puts smaller elements on its left and larger ones on its right (this step is called *partitioning*, and costs O(n)), and then sorts the two sides recursively. Its speed depends on how evenly the pivot splits the array:
+   **আগে বেসিকটা বুঝি**
 
-   - Good split (near the middle): the problem halves each time, about log n levels, each costing O(n) → **O(n log n)**.
-   - Worst split (pivot is the minimum or maximum): one side is empty, so n levels of O(n) work → **O(n²)**.
+   **Quicksort** এভাবে সাজায়:
 
-   In plain quicksort with the first or last element as pivot, an already sorted array always triggers the worst case. **Randomized quicksort** chooses the pivot randomly, so no fixed input can force bad splits. The worst case is now very unlikely, but it is still *possible*, so it stays O(n²).
+   - একটি মান বেছে নেয়, তার নাম **pivot**।
+   - pivot-এর ছোটগুলো বামে, বড়গুলো ডানে সরায়। এই কাজকে **partition** বলে। n টি মানে সময় O(n)।
+   - তারপর বাম ও ডান অংশে আবার একই কাজ করে।
 
-   Why the other options are wrong:
-   - **(a) O(n log n), O(n)** — O(n) is too fast for a comparison sort's worst case; the lower bound for comparison sorting is Ω(n log n).
-   - **(c) O(n), O(n log n)** — the average is not linear, and the worst case is not n log n.
-   - **(d) O(n²), O(n²)** — the average case is O(n log n), not O(n²).
+   **Randomized** মানে pivot সব সময় প্রথম বা শেষ মান নয়, লটারি করে নেওয়া হয়।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
+
+   মোট সময় = কয়টি স্তর × প্রতি স্তরের কাজ। প্রতি স্তরে কাজ বড়জোর O(n)। তাই আসল প্রশ্ন: স্তর কয়টি?
+
+   ![বামে 8 ভাগ হয়ে 4-4, 2-2-2-2, 1 হয়; ডানে 8 থেকে 7, 6, 5, 4 করে একটি একটি কমে](images/data-structure-quicksort-good-bad-split-0131.svg)
+   *বামে কয়েক স্তরেই শেষ, ডানে প্রতি স্তরে মাত্র একটি মান কমে।*
+
+   - ধাপ ১ (average): ভাগ মোটামুটি মাঝামাঝি হলে size 8, 4, 2, 1 করে কমে, প্রায় log n স্তর। তাই **O(n log n)**।
+   - ধাপ ২ (worst): প্রতিবার সবচেয়ে ছোট বা বড় মানটি pivot হলে size 8, 7, 6 করে কমে, প্রায় n স্তর। তাই **O(n²)**।
+   - ধাপ ৩: random নেওয়ায় এমন দুর্ভাগ্য খুব বিরল, কিন্তু অসম্ভব নয়। তাই worst case O(n²)-ই লেখা হয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Worst case কখনো average-এর চেয়ে কম হতে পারে না, তাই O(n) ভুল।
+   - (c) শুধু তুলনা করে সাজালে গড়েও O(n)-এ শেষ করা যায় না, অন্তত n log n লাগে।
+   - (d) Average O(n²) নয়। এটি worst case-কে দুবার লেখার ভুল।
+
+   **পরীক্ষার জন্য মনে রাখুন**
 
    | Algorithm | Best | Average | Worst | Stable? |
    |---|---|---|---|---|
-   | Quick sort (also randomized) | n log n | n log n | n² | No |
-   | Merge sort | n log n | n log n | n log n | Yes |
-   | Heap sort | n log n | n log n | n log n | No |
-   | Insertion sort | n | n² | n² | Yes |
+   | Quick sort | n log n | n log n | n² | না |
+   | Merge sort | n log n | n log n | n log n | হ্যাঁ |
+   | Heap sort | n log n | n log n | n log n | না |
+   | Insertion sort | n | n² | n² | হ্যাঁ |
 
-   - Quicksort is *in-place* (only O(log n) extra stack space on average).
+   - প্রথম বা শেষ মান pivot হলে আগে থেকে **sorted array**-ই worst case। Randomized version-এ কোনো নির্দিষ্ট input সব সময় খারাপ হয় না।
+   - **Stable** মানে সমান মানগুলোর আগের ক্রম ঠিক থাকা।
 
    </blockquote>
    </details>
@@ -5241,22 +7016,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Tree.** A tree arranges data in levels — a root, its children, their children and so on — so it is a **non-linear** data structure.
+   **সঠিক উত্তর: (c) Tree।** Tree-তে একটি node-এর নিচে একাধিক node থাকতে পারে, ডালপালা ছড়ায়। তাই এটি এক লাইনের (linear) structure নয়।
 
-   In a **linear** data structure, each element has at most one predecessor (the one before) and one successor (the one after), so all elements lie on a single line. Queue, stack and linked list all work this way. In a **tree**, one node can have several children, so the data branches out into many levels instead of forming a single line.
+   **আগে বেসিকটা বুঝি**
 
-   ![Data structures divided into linear (array, stack, queue, linked list) and non-linear (graphs, trees)](images/data-structure-linear-vs-non-linear.png)
-   *Figure: Linear vs non-linear data structures. Source: GeeksforGeeks.*
+   - **Linear data structure:** মানগুলো এক সারিতে দাঁড়ানো। প্রত্যেকের ঠিক আগে সর্বোচ্চ একজন, ঠিক পরে সর্বোচ্চ একজন।
+   - **Tree:** উপরে একটি **root**, তার নিচে একাধিক **child**, তাদের নিচে আবার child। মানগুলো স্তরে স্তরে সাজানো।
 
-   Why the other options are wrong:
-   - **(a) Queue** — elements stand in one line; insert at the rear, remove from the front (FIFO, *First In First Out*). Linear.
-   - **(b) Stack** — elements are piled one on another; insert and remove at the top (LIFO, *Last In First Out*). Linear.
-   - **(d) Linked List** — each node points to the next one in a chain. Linear.
+   ![Documents root, তার নিচে দুটি child Job ও Photos, তাদের নিচে আরও folder](images/data-structure-folder-tree-0021.svg)
+   *Documents-এর "ঠিক পরে" কে? Job আর Photos দুজনই। এক লাইন আর থাকল না।*
 
-   **Remember for the exam**
-   - Linear: array, stack, queue, linked list. Non-linear: tree, graph.
-   - Heap, BST, AVL tree, B-tree and trie are all trees, so they are non-linear too.
-   - Linear structures can be traversed in one pass; trees need traversals such as inorder, preorder, postorder or level order.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   একটি পরীক্ষা করুন: "এর ঠিক পরেরটি কে?" উত্তর যদি সব সময় একজন হয়, তাহলে linear।
+
+   | Structure | ঠিক পরেরটি | Linear? |
+   |---|---|---|
+   | Queue | লাইনের পরের জন | হ্যাঁ |
+   | Stack | ঠিক নিচের জন | হ্যাঁ |
+   | Linked List | `next` যাকে দেখায় | হ্যাঁ |
+   | **Tree** | একাধিক child হতে পারে | **না** |
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Queue linear: পেছনে যোগ, সামনে থেকে বের (FIFO)।
+   - (b) Stack linear: উপরে যোগ, উপর থেকেই বের (LIFO)।
+   - (d) Linked List linear: pointer দিয়ে জোড়া হলেও শিকল একটাই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Non-linear = tree ও graph। Heap, BST, AVL, B-tree, trie সবই tree-র দলে।
+   - Linear structure এক দৌড়ে পুরোটা দেখা যায়। Tree-তে inorder, preorder, postorder বা level order নিয়ম লাগে।
+   - প্রশ্নে **not** আছে, তাই যেটি দলছুট সেটিই উত্তর।
 
    </blockquote>
    </details>
@@ -5267,48 +7058,58 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: sort the monographs with merge sort, keyed on the chosen field (for example title, author or year).** Merge sort always runs in O(n log n) time and is *stable*, so it suits a large list of publication records.
+   **সঠিক উত্তর: merge sort দিয়ে সাজানো যায়, title, author বা year-এর মতো একটি key ধরে।** Monograph অনেক হলেও merge sort সব সময় O(n log n) সময়ে শেষ হয়।
 
-   **The idea (divide and conquer).** *Divide and conquer* means: break a big problem into smaller copies, solve those, then combine the answers. Merge sort splits the list into two halves, sorts each half the same way, and then **merges** the two sorted halves into one sorted list. A list of one item is already sorted, so the splitting stops there.
+   **আগে বেসিকটা বুঝি**
 
-   ![Array 70 30 50 10 split into single items and merged back into 10 30 50 70](images/data-structure-merge-sort-divide-and-merge.webp)
-   *Figure: Merge sort — divide, then conquer and merge. Source: GeeksforGeeks.*
+   - **Monograph:** একটি বিষয়ের উপর লেখা গবেষণা-বই। প্রতিটির title, author, year আছে।
+   - **Key:** যে তথ্য দেখে সাজাব। যেমন title ধরে A থেকে Z।
+   - **Algorithm:** কাজটি করার ধাপে ধাপে নিয়ম।
 
-   **Algorithm** (each monograph M has a key such as `M.title`):
+   প্রশ্নে কোন algorithm লিখতে হবে বলা নেই, তাই যেকোনো সঠিক sorting algorithm চলবে। **Merge sort** ভালো পছন্দ। এর বুদ্ধিটি **divide and conquer**: বড় list-কে বারবার অর্ধেক করো, একটি করে মান হলে থামো, তারপর সাজিয়ে সাজিয়ে জোড়া দাও।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   সংখ্যা দিয়ে দেখি (title-এর বেলায়ও একই নিয়ম):
+
+   ![70, 30, 50, 10 ভাগ হয়ে একটি করে, তারপর 30-70 ও 10-50, শেষে 10, 30, 50, 70](images/data-structure-merge-sort-four-items-0133.svg)
+   *নীল অংশে শুধু ভাগ, সবুজ অংশে সাজিয়ে জোড়া।*
 
    ```text
    MERGE-SORT(A, low, high)
        if low < high
-           mid = (low + high) / 2
-           MERGE-SORT(A, low, mid)
-           MERGE-SORT(A, mid + 1, high)
-           MERGE(A, low, mid, high)
+           mid = floor((low + high) / 2)
+           MERGE-SORT(A, low, mid)          // বাম অর্ধেক
+           MERGE-SORT(A, mid + 1, high)     // ডান অর্ধেক
+           MERGE(A, low, mid, high)         // জোড়া
 
    MERGE(A, low, mid, high)
-       copy A[low..mid] into L and A[mid+1..high] into R
+       L = A[low..mid],  R = A[mid+1..high]
        i = 0, j = 0, k = low
        while i < size(L) and j < size(R)
-           if L[i].key <= R[j].key      // "<=" keeps equal keys in order (stable)
-               A[k] = L[i]; i = i + 1
+           if L[i].title <= R[j].title
+               A[k] = L[i];  i = i + 1
            else
-               A[k] = R[j]; j = j + 1
+               A[k] = R[j];  j = j + 1
            k = k + 1
-       copy any items left in L, then any left in R, into A
+       L বা R-এ যা বাকি আছে, A-তে copy করো
    ```
 
-   Step 1: read all monograph records of the year into array A (n records).
-   Step 2: call `MERGE-SORT(A, 0, n − 1)`.
-   Step 3: print or store A — it is now in order of the chosen key.
+   - ধাপ ১: n টি monograph-এর record array `A`-তে নিই।
+   - ধাপ ২: `MERGE-SORT(A, 0, n - 1)` call করি।
+   - ধাপ ৩: `A` এখন title অনুযায়ী সাজানো, print করি।
 
-   **Why merge sort here:**
-   - Time is O(n log n) in the best, average and worst case — no bad inputs.
-   - It is **stable**: two monographs with the same key keep their original order, so you can sort by year and then by title cleanly.
-   - It also works for data too large for memory (*external sorting*), which helps if the collection grows over many years.
+   Merge-এর শেষ ধাপটি দেখুন: {30, 70} আর {10, 50}। দুই দলের প্রথমটি তুলনা করি: 10 ছোট, আগে 10। তারপর 30 বনাম 50, নিই 30। তারপর 70 বনাম 50, নিই 50। শেষে বাকি 70।
 
-   **Remember for the exam**
-   - Merge sort: O(n log n) always, O(n) extra space, stable, not in-place.
-   - Quick sort: O(n log n) average but O(n²) worst, in-place, not stable.
-   - Recurrence of merge sort: T(n) = 2T(n/2) + O(n).
+   **সময় কেন O(n log n)?** প্রতি স্তরে n টি মান ছুঁই, আর অর্ধেক করতে করতে স্তর হয় প্রায় log n।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Merge sort: best, average, worst সবই O(n log n); বাড়তি memory O(n)।
+   - এটি **stable**: সমান key-র দুটি বইয়ের আগের ক্রম ঠিক থাকে। `<=` চিহ্নটি তাই জরুরি।
+   - Recurrence: T(n) = 2T(n/2) + O(n)।
+   - Memory-তে ধরে না এমন বড় data সাজাতেও (external sorting) merge sort ব্যবহার হয়।
+   - Quick sort গড়ে O(n log n), কিন্তু worst case O(n²) আর stable নয়।
 
    </blockquote>
    </details>
@@ -5319,24 +7120,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: 3.** A stack is LIFO (*Last In, First Out*): the item pushed last comes out first. After pushing 1, 2, 2, 3, 3, 3, the top three items are all 3, so the first, second and third pops all return 3.
+   **সঠিক উত্তর: 3।** Stack-এ যা শেষে ঢোকে তা আগে বের হয়। শেষ তিনটি মানই 3, তাই তৃতীয়বার pop করলেও 3 আসে।
 
-   A **stack** works like a pile of plates. **push** puts an item on the top, and **pop** removes the item from the top. Let us trace it (top is on the right):
+   **আগে বেসিকটা বুঝি**
 
-   | Operation | Stack after it | Value returned |
+   **Stack** হলো একটির উপর একটি রাখা থালার মতো:
+
+   - **push** = সবার উপরে একটি রাখা
+   - **pop** = সবার উপরেরটি তুলে নেওয়া
+
+   তাই শেষে রাখা জিনিস আগে বের হয়। এই নিয়মের নাম **LIFO** (Last In, First Out)।
+
+   প্রশ্নে pop মোট কয়বার? প্রথমে "পর পর দুইবার", এরপর "আবারো" একবার। মোট 3 বার, আর চাওয়া হয়েছে তৃতীয়বারের মান।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ডান দিকেরটি stack-এর উপর (top):
+
+   | কাজ | কাজের পরে stack | কী বের হলো |
    |---|---|---|
-   | push 1, 2, 2, 3, 3, 3 | 1, 2, 2, 3, 3, 3 | — |
-   | pop (1st) | 1, 2, 2, 3, 3 | 3 |
-   | pop (2nd) | 1, 2, 2, 3 | 3 |
-   | pop (3rd) | 1, 2, 2 | **3** |
+   | ছয়টি push | 1, 2, 2, 3, 3, 3 | |
+   | প্রথম pop | 1, 2, 2, 3, 3 | 3 |
+   | দ্বিতীয় pop | 1, 2, 2, 3 | 3 |
+   | তৃতীয় pop | 1, 2, 2 | **3** |
 
-   So the third pop gives **3**. A fourth pop would give 2.
+   তৃতীয় pop-এ বের হলো **3**। চতুর্থবার pop করলে 2 আসত।
 
-   **Remember for the exam**
-   - Stack = LIFO; Queue = FIFO (*First In, First Out*). The same pushes into a queue would give 1, 2, 2 on three removals.
-   - push and pop are both O(1).
-   - Pop on an empty stack = **underflow**; push on a full array stack = **overflow**.
-   - Uses of stacks: function calls, undo, expression evaluation (postfix), bracket matching, DFS.
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - দ্রুত উপায়: push-এর তালিকা শেষ দিক থেকে পড়ুন। 3, 3, 3, 2, 2, 1 হলো pop-এর ক্রম।
+   - একই মান **queue**-তে রাখলে (FIFO) প্রথম তিনবারে বের হতো 1, 2, 2।
+   - খালি stack-এ pop করলে underflow, ভরা stack-এ push করলে overflow।
+   - push ও pop দুটিই O(1)।
 
    </blockquote>
    </details>
@@ -5347,14 +7162,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: Binary search.** On a sorted array, binary search finds a number in O(log n) time, which is the fastest of the standard comparison-based searches.
+   **সঠিক উত্তর: Binary search।** Array সাজানো থাকলে প্রতিবার মাঝখানে দেখে অর্ধেক অংশ বাদ দেওয়া যায়, তাই খুব কম ধাপে মান পাওয়া যায়।
 
-   **How it works.** Look at the **middle** element.
-   - If it equals the target, stop — found.
-   - If the target is smaller, it can only be in the left half, so throw the right half away.
-   - If the target is larger, throw the left half away.
+   **আগে বেসিকটা বুঝি**
 
-   Repeat on the half that is left. Each step cuts the search area in half, so for n elements it needs at most about log₂ n steps. For 1,000,000 numbers that is only about 20 comparisons, while linear search (checking one by one) may need 1,000,000.
+   Dictionary-তে "Mango" খুঁজতে আপনি প্রথম পাতা থেকে শুরু করেন না। মাঝামাঝি খোলেন। সেখানে "P" দেখলে বোঝেন Mango বাম দিকে, ডান দিক পুরো বাদ। **Binary search** ঠিক এই কাজ করে।
+
+   এটি চলতে দুটি শর্ত লাগে:
+
+   - data **sorted** হতে হবে, নইলে কোন অর্ধেক বাদ দেব বোঝা যায় না
+   - মাঝের ঘরে সরাসরি যেতে পারতে হবে, যেমন array-তে index দিয়ে
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   Array: 5, 12, 18, 25, 31, 40, 52 (index 0 থেকে 6)। খুঁজব **40**।
+
+   | ধাপ | low | high | mid | `a[mid]` | সিদ্ধান্ত |
+   |---|---|---|---|---|---|
+   | 1 | 0 | 6 | 3 | 25 | 40 বড়, বাম দিক বাদ |
+   | 2 | 4 | 6 | 5 | 40 | পাওয়া গেছে |
+
+   মাত্র 2 ধাপ। একে একে দেখলে (linear search) 6 ধাপ লাগত।
 
    ```c
    int binarySearch(int a[], int n, int x) {
@@ -5362,24 +7190,26 @@
        while (low <= high) {
            int mid = low + (high - low) / 2;
            if (a[mid] == x) return mid;
-           if (a[mid] < x) low = mid + 1;
-           else high = mid - 1;
+           if (a[mid] < x) low = mid + 1;   /* বাম দিক বাদ */
+           else high = mid - 1;             /* ডান দিক বাদ */
        }
-       return -1;   /* not found */
+       return -1;                           /* নেই */
    }
    ```
 
-   Two conditions must hold: the data must be **sorted**, and we must be able to jump to the middle element directly (an **array**, not a linked list).
+   প্রতি ধাপে data অর্ধেক হয়, তাই সময় **O(log n)**। 10 লাখ মানেও বড়জোর 20 ধাপ, কারণ 2²⁰ = 10,48,576।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Search | Needs sorted data? | Best | Worst |
+   | Search | Sorted লাগে? | Best | Worst |
    |---|---|---|---|
-   | Linear search | No | O(1) | O(n) |
-   | Binary search | Yes (array) | O(1) | O(log n) |
-   | Hashing | No | O(1) | O(n) |
+   | Linear | না | O(1) | O(n) |
+   | Binary | হ্যাঁ | O(1) | O(log n) |
 
-   - `mid = low + (high - low) / 2` avoids integer overflow of `(low + high) / 2`.
+   - Worst case-এ ধাপ = ⌊log₂ n⌋ + 1। n = 7 হলে 3।
+   - Recurrence: T(n) = T(n/2) + O(1)।
+   - Linked list-এ binary search লাভজনক নয়, কারণ মাঝের node-এ যেতেই হাঁটতে হয়।
+   - `low + (high - low) / 2` লিখলে খুব বড় array-তেও integer overflow হয় না।
 
    </blockquote>
    </details>
@@ -5390,44 +7220,51 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: split each 16×16 matrix into four 8×8 blocks and use block matrix multiplication.** The product then needs eight 8×8 multiplications (which the processor can do) and four 8×8 additions.
+   **সঠিক উত্তর: প্রতিটি 16×16 matrix-কে চারটি 8×8 block-এ ভাগ করে block matrix multiplication করতে হবে।** তাতে processor-কে 8 বার 8×8 গুণ করতে হয়, আর ফলগুলো যোগ করলেই পুরো উত্তর মেলে।
 
-   **Idea.** A big matrix can be cut into smaller square pieces called *blocks* (or *sub-matrices*). Block matrices are multiplied with the same row-times-column rule as ordinary numbers, only each "number" is now an 8×8 matrix. Write
+   **আগে বেসিকটা বুঝি**
 
-   $A = \begin{bmatrix} A_{11} & A_{12} \\ A_{21} & A_{22} \end{bmatrix}$, $B = \begin{bmatrix} B_{11} & B_{12} \\ B_{21} & B_{22} \end{bmatrix}$, where each $A_{ij}$ and $B_{ij}$ is 8×8.
+   - **Matrix:** row ও column-এ সাজানো সংখ্যা। 16×16 মানে 16 row, 16 column।
+   - **Block:** বড় matrix থেকে কাটা ছোট চারকোনা টুকরো।
 
-   Then $C = A \times B$ has four 8×8 blocks:
+   16×16-কে মাঝখান দিয়ে আড়াআড়ি আর লম্বালম্বি কাটলে চারটি 8×8 টুকরো হয়। A11 উপরে-বামে, A12 উপরে-ডানে, A21 নিচে-বামে, A22 নিচে-ডানে।
 
-   - $C_{11} = A_{11}B_{11} + A_{12}B_{21}$
-   - $C_{12} = A_{11}B_{12} + A_{12}B_{22}$
-   - $C_{21} = A_{21}B_{11} + A_{22}B_{21}$
-   - $C_{22} = A_{21}B_{12} + A_{22}B_{22}$
+   ছোট 2×2 matrix গুণের নিয়ম মনে করুন: A-র row, B-র column-এর সঙ্গে মিলিয়ে গুণ, তারপর যোগ। Block-এর বেলায়ও **একই নিয়ম**, শুধু প্রতিটি সংখ্যার জায়গায় একটি 8×8 matrix।
 
-   **Algorithm**
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ![A-র প্রথম block row (A11, A12) আর B-র প্রথম block column (B11, B21) মিলে C11 তৈরি করে](images/data-structure-block-matrix-16-to-8-0136.svg)
+   *হলুদ চারটি block মিলিয়ে সবুজ C11 তৈরি হয়।*
+
+   - ধাপ ১: A ও B-কে চারটি করে 8×8 block-এ ভাগ করি।
+   - ধাপ ২: চারটি ফল block বের করি:
+     - C11 = A11 × B11 + A12 × B21
+     - C12 = A11 × B12 + A12 × B22
+     - C21 = A21 × B11 + A22 × B21
+     - C22 = A21 × B12 + A22 × B22
+   - ধাপ ৩: গুনে দেখি: প্রতি লাইনে 2টি গুণ, 4 লাইনে **8টি** 8×8 গুণ। যোগ 4টি।
+   - ধাপ ৪: চারটি C block জায়গামতো বসালে 16×16 ফল পাওয়া যায়।
 
    ```text
-   BLOCK-MULTIPLY(A, B)            // A, B are 16x16
+   BLOCK-MULTIPLY(A, B)
+       A ও B-কে 8x8 block-এ ভাগ করো
        for i = 1 to 2
            for j = 1 to 2
                C[i][j] = 8x8 zero matrix
                for k = 1 to 2
-                   P = MULTIPLY8x8(A[i][k], B[k][j])   // done by the processor
-                   C[i][j] = C[i][j] + P               // 8x8 element-wise addition
-       combine C11, C12, C21, C22 into one 16x16 matrix C
-       return C
+                   P = MULTIPLY8x8(A[i][k], B[k][j])   // processor করে
+                   C[i][j] = C[i][j] + P               // ঘরে ঘরে যোগ
+       চারটি block জুড়ে C ফেরত দাও
    ```
 
-   Step 1: split A and B into 8×8 blocks, using rows/columns 1–8 and 9–16.
-   Step 2: run the loop — 2 × 2 × 2 = **8** calls to the 8×8 multiplier.
-   Step 3: add the pairs of products (4 block additions, each just 64 element additions).
-   Step 4: place the four result blocks back into the 16×16 matrix C.
+   **মিলিয়ে দেখি:** সরাসরি 16×16 গুণে সংখ্যার গুণ লাগে 16 × 16 × 16 = 4096। আমাদের নিয়মে 8 × (8 × 8 × 8) = 8 × 512 = 4096। সমান, অর্থাৎ কিছু বাদ পড়েনি।
 
-   Check: each element of C still sums 16 products (8 from each of two blocks), exactly as in normal multiplication, so the answer is the same.
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   **Remember for the exam**
-   - Block (divide-and-conquer) method: 8 sub-multiplications, T(n) = 8T(n/2) + O(n²) = O(n³).
-   - **Strassen's method** uses only **7** sub-multiplications: T(n) = 7T(n/2) + O(n²) = O(n^2.81).
-   - Normal multiplication of two n×n matrices: n³ scalar multiplications (16³ = 4096 here).
+   - n×n matrix-এর সাধারণ গুণে n³টি গুণ, সময় O(n³)।
+   - Block ভাগে: T(n) = 8T(n/2) + O(n²) = O(n³)। এতে সময় কমে না, কিন্তু ছোট hardware-এ কাজ চলে।
+   - **Strassen's algorithm** 8টির বদলে **7টি** গুণে করে: T(n) = 7T(n/2) + O(n²), প্রায় O(n^2.81)।
+   - গুণ করা যায় তখনই, যখন প্রথমটির column সংখ্যা = দ্বিতীয়টির row সংখ্যা।
 
    </blockquote>
    </details>
@@ -5438,28 +7275,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: store the nodes level by level (top to bottom, left to right) in an array. With 1-based indexing, a parent at index i has its left child at 2i, its right child at 2i + 1, and its own parent at ⌊i/2⌋.** With 0-based indexing the same rules become 2i + 1, 2i + 2 and ⌊(i − 1)/2⌋.
+   **সঠিক উত্তর: node-গুলো উপর থেকে নিচে, বাম থেকে ডানে array-তে রাখি। Index 1 থেকে শুরু হলে i-এর left child 2i-তে, right child 2i + 1-এ, আর parent ⌊i/2⌋-তে থাকে।** Index 0 থেকে শুরু হলে left child 2i + 1, right child 2i + 2, parent ⌊(i − 1)/2⌋।
 
-   **How it works.** A *binary tree* is a tree where each node has at most two children. Instead of storing pointers, we can put the nodes in one array in *level order*: the root first, then the two nodes of level 1, then the four nodes of level 2, and so on. Because every level is exactly twice as wide as the one above it, the position of any child can be computed from the parent's position with simple arithmetic. No pointer memory is needed.
+   **আগে বেসিকটা বুঝি**
 
-   ![Binary heap shown as a tree and as an array, with index labels 0 to 5 and the 2i+1, 2i+2, (i-1)/2 formulas](images/data-structure-binary-heap-array-representation.webp)
-   *Figure: Array representation of a binary tree (0-based). Source: GeeksforGeeks.*
+   - **Binary tree:** যে tree-তে একটি node-এর সর্বোচ্চ 2টি child, left ও right।
+   - **Parent:** ঠিক উপরের node।
+   - **Level order:** আগে root, তারপর তার নিচের স্তর বাম থেকে ডানে, তারপর আরও নিচের স্তর। বই পড়ার মতো।
+   - **⌊ ⌋** (floor) মানে দশমিক অংশ ফেলে দেওয়া। যেমন ⌊5/2⌋ = 2।
 
-   Example with 0-based indexing: the node at index 1 has its left child at 2(1) + 1 = 3, its right child at 2(1) + 2 = 4, and its parent at (1 − 1)/2 = 0.
+   সাধারণত node-গুলো pointer দিয়ে জোড়া হয়। কিন্তু level order-এ array-তে রাখলে pointer লাগে না, index দেখেই আত্মীয় চেনা যায়।
 
-   **When it is a good choice.** It is ideal for a *complete binary tree* (every level full except maybe the last, which is filled from the left), such as a binary heap, because no array cell is wasted. For a skewed or sparse tree, many cells stay empty, so a linked (pointer) representation is better.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   ![A থেকে F ছয়টি node-এর tree আর নিচে একই node-গুলো array-তে index 1 থেকে 6; B index 2-তে, তার child D ও E index 4 ও 5-এ](images/data-structure-tree-to-array-one-based-0137.svg)
+   *হলুদ B (index 2) আর তার সবুজ দুই child D, E (index 4, 5) দেখুন।*
 
-   | Item | 1-based (root at 1) | 0-based (root at 0) |
+   - ধাপ ১: A index 1-এ। তার child B ও C আছে 2 ও 3-এ। অর্থাৎ 2 × 1 আর 2 × 1 + 1।
+   - ধাপ ২: B index 2-এ। তার child D ও E আছে 4 ও 5-এ। অর্থাৎ 2 × 2 আর 2 × 2 + 1।
+   - ধাপ ৩: উল্টো পথে E (5)-এর parent = ⌊5/2⌋ = 2, অর্থাৎ B। ঠিক আছে।
+   - ধাপ ৪: সাধারণ নিয়ম:
+
+   | কী চাই | Index 1 থেকে শুরু | Index 0 থেকে শুরু |
    |---|---|---|
-   | Left child of i | 2i | 2i + 1 |
-   | Right child of i | 2i + 1 | 2i + 2 |
-   | Parent of i | ⌊i/2⌋ | ⌊(i − 1)/2⌋ |
+   | Left child | 2i | 2i + 1 |
+   | Right child | 2i + 1 | 2i + 2 |
+   | Parent | ⌊i/2⌋ | ⌊(i − 1)/2⌋ |
 
-   - A tree of height h needs an array of size up to 2^(h+1) − 1.
-   - A right-skewed tree of n nodes can need about 2^n − 1 cells, which is the worst case for wasted space.
-   - Heaps and heap sort always use this array form.
+   **কেন 2 গুণ?** প্রতিটি node-এর জন্য নিচের স্তরে 2টি করে জায়গা রাখা থাকে, তাই এক স্তর নামলে index প্রায় দ্বিগুণ হয়।
+
+   কোনো child না থাকলে তার ঘরটি খালি রাখতে হয়, নইলে পরের সবার হিসাব গুলিয়ে যায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Complete binary tree**-তে (শেষ স্তর ছাড়া সব ভরা, শেষ স্তর বাম থেকে ভরা) কোনো ঘর নষ্ট হয় না। তাই **heap** array-তেই রাখা হয়।
+   - **Skewed tree**-তে (শুধু এক দিকে নামা) প্রচুর ঘর খালি থাকে। ডান দিকে নামা n টি node-এ 2^n − 1 পর্যন্ত ঘর লাগে।
+   - Height h (edge গুনে) হলে সর্বোচ্চ 2^(h+1) − 1 টি ঘর লাগে।
+   - প্রশ্নে index 0 না 1 থেকে শুরু, আগে সেটি দেখুন।
 
    </blockquote>
    </details>
@@ -5476,29 +7328,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (B) Queue.** A queue removes items in the same order they were added, so the first item in is the first item out (FIFO).
+   **সঠিক উত্তর: (B) Queue।** Queue-তে যে আগে ঢোকে সে আগে বের হয়, অর্থাৎ FIFO।
 
-   A *queue* works like a line of people at a bank counter. New items join at the back, called the **rear**, using the *enqueue* operation. Items leave from the front, called the **front**, using the *dequeue* operation. Because nobody can jump the line, the oldest item always leaves first.
+   **আগে বেসিকটা বুঝি**
 
-   ![Side-by-side picture of a stack (push and pop at one end) and a queue (enqueue at rear, dequeue at front)](images/data-structure-stack-vs-queue.webp)
-   *Figure: Stack vs queue. Source: GeeksforGeeks.*
+   **FIFO** = First In, First Out। ব্যাংকের কাউন্টারের লাইনের কথা ভাবুন: যে আগে দাঁড়িয়েছে সে আগে সেবা পায়, নতুন লোক দাঁড়ায় পেছনে।
 
-   **Why the other options are wrong**
-   - **(A) Stack:** adds and removes at the same end (the *top*), so the last item in comes out first. That is LIFO, not FIFO.
-   - **(C) Tree:** a hierarchical, non-linear structure with a root and child nodes. It has no fixed in/out order.
-   - **(D) Graph:** a set of vertices joined by edges. It has no FIFO rule either (though BFS on a graph *uses* a queue).
+   Queue-তে এর নামগুলো হলো:
 
-   **Remember for the exam**
+   - **front:** লাইনের সামনে, এখান থেকে বের হয়
+   - **rear:** লাইনের পেছনে, এখানে ঢোকে
+   - **enqueue:** ঢোকানো, **dequeue:** বের করা
 
-   | Structure | Order | Insert at | Delete at |
-   |---|---|---|---|
-   | Stack | LIFO | Top | Top |
-   | Queue | FIFO | Rear | Front |
-   | Deque | Both | Both ends | Both ends |
-   | Priority queue | By priority | By priority | Highest priority first |
+   ![A, B, C, D-এর queue; বামে front দিয়ে dequeue, ডানে rear দিয়ে enqueue](images/data-structure-queue-front-rear-0005.svg)
+   *ঢোকা আর বের হওয়া দুই আলাদা মাথায়।*
 
-   - BFS uses a queue; DFS uses a stack (or recursion).
-   - CPU scheduling (FCFS), printer spooling and keyboard buffers use queues.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   A, B, C পরপর ঢুকিয়ে এক এক করে বের করি:
+
+   | Structure | বের হওয়ার ক্রম | নিয়ম |
+   |---|---|---|
+   | Stack | C, B, A | LIFO |
+   | **Queue** | A, B, C | **FIFO** |
+
+   যে ক্রমে ঢুকেছে সেই ক্রমেই বের হলো queue-তে। তাই উত্তর Queue।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Stack-এ ঢোকা ও বের হওয়া একই মুখে (top), তাই শেষেরটি আগে বের হয়। এটি LIFO।
+   - (C) Tree parent-child সম্পর্ক দেখায়। ঢোকা-বের হওয়ার এমন কোনো ক্রম এর নেই।
+   - (D) Graph কে কার সঙ্গে জোড়া তা দেখায়, এরও FIFO নিয়ম নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Queue-র ব্যবহার: FCFS CPU scheduling, printer-এর কাজের তালিকা, keyboard buffer, BFS।
+   - Stack-এর ব্যবহার: recursion, undo, DFS।
+   - **Priority queue** FIFO মানে না, বেশি priority-র মান আগে বের হয়।
+   - **Deque**-এ দুই মাথাতেই ঢোকানো ও বের করা যায়।
 
    </blockquote>
    </details>
@@ -5517,37 +7384,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 8.** Using the rule "sum of degrees = 2 × number of edges" and the fact that a tree with n vertices has n − 1 edges, we get 5 leaves, so 3 + 5 = 8 vertices.
+   **সঠিক উত্তর: (a) 8।** Degree 3-এর তিনটি vertex-এর সঙ্গে ঠিক 5টি leaf লাগে, তাই মোট 3 + 5 = 8।
 
-   **Facts used**
-   - *Handshaking lemma:* the degrees of all vertices add up to twice the number of edges, because each edge touches two vertices.
-   - A *tree* is a connected graph with no cycle. A tree with n vertices always has exactly n − 1 edges.
-   - A *leaf* is a vertex of degree 1.
+   **আগে বেসিকটা বুঝি**
 
-   **Step-by-step**
+   - **Vertex:** একটি বিন্দু। **Edge:** দুটি বিন্দুর মাঝের দাগ।
+   - **Degree:** একটি vertex থেকে কয়টি edge বেরিয়েছে।
+   - **Leaf:** যার degree 1, অর্থাৎ মাত্র একটি দাগে ঝুলে আছে।
+   - **Tree:** সব vertex জোড়া, কিন্তু কোথাও ঘুরে একই জায়গায় ফেরা যায় না (cycle নেই)।
 
-   Step 1: Let x be the number of leaves. Then the total number of vertices is n = 3 + x.
+   দুটি নিয়ম লাগবে:
 
-   Step 2: Sum of degrees = 3 × 3 + x × 1 = 9 + x.
+   - Tree-তে n টি vertex থাকলে edge ঠিক **n − 1**। প্রথমটির পরে প্রতিটি নতুন vertex জুড়তে একটি করে edge লাগে।
+   - সব degree-র যোগফল = **2 × edge**। কারণ প্রতিটি edge-এর দুই মাথা, তাই দুবার গোনা হয়। এর নাম handshaking lemma।
 
-   Step 3: Number of edges = n − 1 = (3 + x) − 1 = 2 + x, so the sum of degrees must be 2(2 + x) = 4 + 2x.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Step 4: Set them equal: 9 + x = 4 + 2x, so x = 5.
+   - ধাপ ১: leaf ধরি x টি। মোট vertex = 3 + x।
+   - ধাপ ২: degree-র যোগফল = 3 × 3 + x × 1 = 9 + x।
+   - ধাপ ৩: edge = (3 + x) − 1 = 2 + x।
+   - ধাপ ৪: নিয়ম অনুযায়ী 9 + x = 2(2 + x) = 4 + 2x। তাই x = 5।
+   - ধাপ ৫: মোট = 3 + 5 = **8**।
 
-   Step 5: n = 3 + 5 = **8**.
+   ![তিনটি হলুদ vertex degree 3, পাঁচটি সবুজ leaf, মোট 8টি vertex](images/data-structure-tree-three-degree-three-0139.svg)
+   *এঁকে মিলিয়ে নিন: প্রতিটি হলুদ বিন্দু থেকে ঠিক 3টি দাগ বেরিয়েছে।*
 
-   Check: degrees sum = 9 + 5 = 14, edges = 8 − 1 = 7, and 2 × 7 = 14. Correct.
+   যাচাই: যোগফল 9 + 5 = 14, edge 7টি, আর 2 × 7 = 14। মিলেছে।
 
-   **Why the other options are wrong**
-   - **(b) 6** gives only 3 leaves; degree sum 12 would need 6 edges, but 6 vertices give only 5.
-   - **(c) 7** gives 4 leaves; degree sum 13 is odd, which is impossible.
-   - **(d) 9** gives 6 leaves; degree sum 15 is odd, also impossible.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
-   - Tree with n vertices: n − 1 edges, at least 2 leaves (if n ≥ 2).
-   - Quick shortcut: leaves = 2 + Σ (d − 2) over all vertices of degree d ≥ 3. Here 2 + 3 × (3 − 2) = 5 leaves.
-   - A forest with n vertices and k trees has n − k edges.
-   - In any graph, the number of odd-degree vertices is even.
+   - (b) 6 হলে leaf 3টি, যোগফল 12, edge লাগে 6টি। কিন্তু 6 vertex-এর tree-তে edge 5টি।
+   - (c) 7 হলে leaf 4টি, যোগফল 13। এটি বিজোড়, অথচ যোগফল সব সময় জোড় হয়।
+   - (d) 9 হলে leaf 6টি, যোগফল 15। এটিও বিজোড়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Shortcut: leaf = 2 + প্রতিটি বড় vertex-এর (degree − 2)-এর যোগফল। এখানে 2 + 1 + 1 + 1 = 5।
+   - 2 বা তার বেশি vertex-এর tree-তে অন্তত 2টি leaf থাকে।
+   - যেকোনো graph-এ বিজোড় degree-র vertex-এর সংখ্যা জোড়।
+   - k টি tree-র forest-এ edge = n − k।
 
    </blockquote>
    </details>
@@ -5564,28 +7439,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) n(n − 1)/2.** In a simple undirected graph each pair of different vertices can be joined by at most one edge, and there are n(n − 1)/2 such pairs.
+   **সঠিক উত্তর: (b) n(n − 1)/2।** প্রতি জোড়া vertex-এর মাঝে সর্বোচ্চ একটি edge দেওয়া যায়, আর n টি vertex থেকে এত জোড়াই হয়।
 
-   A *simple graph* has no *self-loop* (an edge from a vertex to itself) and no *parallel edges* (two edges between the same pair). So the most edges you can have is one edge for every pair of vertices. The number of ways to choose 2 vertices out of n is C(n, 2) = n(n − 1)/2. The graph that reaches this maximum is the *complete graph* $K_n$.
+   **আগে বেসিকটা বুঝি**
 
-   Example: with 4 vertices, 4 × 3 / 2 = 6 edges.
+   প্রশ্নের শব্দগুলো আলাদা করে দেখি:
 
-   **Why the other options are wrong**
-   - **(a) n²:** counts ordered pairs and self-pairs, which a simple undirected graph does not allow.
-   - **(c) n(n + 1)/2:** this is 1 + 2 + … + n; it would include self-loops.
-   - **(d) 2n:** grows too slowly; for example $K_6$ has 15 edges, which is more than 2 × 6 = 12.
+   - **Vertex:** বিন্দু। **Edge:** দুই বিন্দুর সংযোগ।
+   - **Simple:** একই জোড়ার মাঝে দুটি edge নেই, আর কোনো vertex নিজের সঙ্গে জোড়া নয় (self-loop নেই)।
+   - **Undirected:** edge-এর দিক নেই। A-B আর B-A একই edge।
 
-   **Remember for the exam**
+   এটি আসলে হ্যান্ডশেকের হিসাব: একটি ঘরে n জন, প্রত্যেকে প্রত্যেকের সঙ্গে একবার হাত মেলালে মোট কয়টি হ্যান্ডশেক?
 
-   | Graph with n vertices | Maximum edges |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   4 জন দিয়ে শুরু করি: A, B, C, D।
+
+   - ধাপ ১: প্রত্যেকে বাকি 3 জনের সঙ্গে হাত মেলায়। 4 × 3 = 12।
+   - ধাপ ২: কিন্তু A-B আর B-A একই হ্যান্ডশেক, দুবার গোনা হয়েছে। তাই 12 / 2 = 6।
+   - ধাপ ৩: নাম ধরে মেলাই: AB, AC, AD, BC, BD, CD। ঠিক 6টি।
+   - ধাপ ৪: n জনের জন্য একই কথা: n(n − 1)/2।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) n² নিজের সঙ্গে জোড়াও ধরে, আবার প্রতিটি জোড়া দুবার গোনে। 4 হলে 16 আসে।
+   - (c) n(n + 1)/2 নিজের সঙ্গে জোড়া (self-loop) ধরলে আসে। 4 হলে 10, যা 6-এর চেয়ে 4টি বেশি।
+   - (d) 2n ছোট graph-এও মেলে না। 4 হলে 8, আবার 6 হলে 12, অথচ আসল সংখ্যা 15।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | n vertex-এর graph | সর্বোচ্চ edge |
    |---|---|
    | Simple undirected | n(n − 1)/2 |
-   | Simple directed (no loops) | n(n − 1) |
-   | Directed with self-loops | n² |
-   | Tree (connected, minimum) | n − 1 |
+   | Simple directed | n(n − 1) |
+   | Directed, self-loop সহ | n² |
    | Simple planar (n ≥ 3) | 3n − 6 |
 
-   - Number of simple undirected graphs on n labelled vertices = 2^(n(n−1)/2).
+   - সর্বোচ্চ edge-ওয়ালা simple graph-এর নাম **complete graph**, লেখা হয় $K_n$।
+   - সব vertex জোড়া রাখতে **কমপক্ষে** n − 1 টি edge লাগে।
 
    </blockquote>
    </details>
@@ -5602,25 +7493,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) mn.** In $K_{m,n}$ every one of the m vertices on one side is joined to every one of the n vertices on the other side, so there are m × n edges.
+   **সঠিক উত্তর: (a) mn।** এক দলের প্রতিটি vertex অন্য দলের সব vertex-এর সঙ্গে জোড়া, তাই edge হয় m × n টি।
 
-   A *bipartite graph* splits its vertices into two groups so that every edge goes from one group to the other; no edge joins two vertices of the same group. A *complete bipartite graph* $K_{m,n}$ has **all** possible cross edges. Each of the m left vertices sends one edge to each of the n right vertices, giving m × n edges in total.
+   **আগে বেসিকটা বুঝি**
 
-   ![The complete bipartite graph K3,3: three vertices on top, each joined to all three vertices on the bottom](images/data-structure-utility-graph-k33.png)
-   *Figure: $K_{3,3}$ has 3 × 3 = 9 edges. Source: Wikimedia Commons.*
+   - **Bipartite graph:** vertex-গুলো দুই দলে ভাগ করা। Edge যায় শুধু এক দল থেকে অন্য দলে, একই দলের ভেতরে কোনো edge নেই। যেমন এক দলে চাকরিপ্রার্থী, অন্য দলে পদ।
+   - **Complete** bipartite: এক দলের **প্রত্যেকে** অন্য দলের **প্রত্যেকের** সঙ্গে জোড়া।
+   - **$K_{m,n}$:** প্রথম দলে m টি, দ্বিতীয় দলে n টি vertex।
 
-   **Why the other options are wrong**
-   - **(b) m + n:** this is the number of **vertices** of $K_{m,n}$, not edges.
-   - **(c) m² + n²:** has no meaning here; edges never join vertices on the same side.
-   - **(d) m! n!:** counts arrangements (permutations), not edges.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
-   - $K_{m,n}$: vertices = m + n, edges = mn.
-   - $K_{1,n}$ is called a *star* graph.
-   - $K_{3,3}$ (the "utility graph") and $K_5$ are the two basic **non-planar** graphs (Kuratowski's theorem).
-   - Chromatic number of any bipartite graph with at least one edge = 2.
-   - A graph is bipartite if and only if it has no odd-length cycle.
-   - Max edges in a bipartite graph on n vertices = ⌊n²/4⌋ (achieved by $K_{n/2,n/2}$).
+   ![বামে a1, a2, ডানে b1, b2, b3; a1 থেকে তিনটি নীল ও a2 থেকে তিনটি লাল edge](images/data-structure-complete-bipartite-k23-0141.svg)
+   *a1-এর নীল দাগ 3টি, a2-এর লাল দাগও 3টি।*
+
+   - ধাপ ১: m = 2, n = 3 ধরি। বাম দলের a1 ডান দলের 3 জনের সঙ্গে জোড়া: 3টি edge।
+   - ধাপ ২: a2-ও তাই: আরও 3টি।
+   - ধাপ ৩: মোট 2 × 3 = 6।
+   - ধাপ ৪: বামে m টি vertex, প্রতিটি থেকে n টি edge। মোট **m × n**।
+
+   এখানে 2 দিয়ে ভাগ করতে হয় না, কারণ শুধু বাম দল থেকে গুনছি। প্রতিটি edge একবারই গোনা হয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) m + n হলো **vertex**-এর সংখ্যা। উপরের ছবিতে 2 + 3 = 5টি বিন্দু। এখানেই ভুল বেশি হয়।
+   - (c) m² + n² আসে দলের ভেতরে জোড়া গুনতে গেলে, অথচ bipartite graph-এ সেটি থাকেই না।
+   - (d) m! n! হলো সাজানোর (permutation) উপায় গোনা, edge নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - $K_{m,n}$: vertex m + n, edge mn।
+   - $K_{1,n}$-কে **star graph** বলে।
+   - $K_{3,3}$ আর $K_5$ হলো দুটি মূল non-planar graph, এগুলো edge না কেটে আঁকা যায় না।
+   - Graph bipartite হয় তখনই, যখন তাতে বিজোড় দৈর্ঘ্যের cycle নেই।
+   - n টি vertex-এর bipartite graph-এ সর্বোচ্চ edge ⌊n²/4⌋, দুই দল সমান বা প্রায় সমান হলে।
 
    </blockquote>
    </details>
@@ -5637,21 +7542,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Graph spectra.** The roots of the characteristic polynomial of the adjacency matrix are its eigenvalues, and the list of these eigenvalues is called the *spectrum* of the graph.
+   **সঠিক উত্তর: (b) Graph spectra।** এই polynomial থেকে কিছু বিশেষ সংখ্যা (eigenvalue) পাওয়া যায়, আর সেই সংখ্যাগুলোর তালিকাকেই graph-এর spectrum বলে। Spectra হলো spectrum-এর বহুবচন।
 
-   The *adjacency matrix* A of a graph with n vertices is an n × n table where entry (i, j) is 1 if vertices i and j are joined, and 0 otherwise. Its *characteristic polynomial* is det(xI − A). The values of x that make this polynomial zero are the *eigenvalues* of A. The set of eigenvalues (with repeats) is the *graph spectrum*, and the area of maths that studies it is **spectral graph theory**. The spectrum does not depend on how you number the vertices, so it is a property of the graph itself.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - **(a) chromatic number directly:** the chromatic number is studied through colourings and the *chromatic polynomial*, a different polynomial. Eigenvalues only give bounds, not the value directly.
-   - **(c) connectivity only:** the spectrum (especially of the Laplacian matrix) tells about connectivity, but also about many other things, so "only" is wrong.
-   - **(d) planarity:** planarity is tested with Euler's formula and Kuratowski's theorem, not with the characteristic polynomial.
+   ধাপে ধাপে শব্দগুলো চিনি:
 
-   **Remember for the exam**
-   - Adjacency matrix of a simple undirected graph is symmetric, so all its eigenvalues are real.
-   - Sum of eigenvalues = trace of A = 0 (no self-loops).
-   - *Cospectral* graphs have the same spectrum but need not be isomorphic.
-   - Chromatic polynomial P(G, k) counts proper colourings with k colours; it is not the characteristic polynomial.
-   - Number of zero eigenvalues of the Laplacian = number of connected components.
+   - **Adjacency matrix:** graph-কে 0 আর 1 দিয়ে লেখা table। Vertex i ও j জোড়া থাকলে ঘরে 1, নইলে 0।
+   - **Characteristic polynomial:** ওই matrix A থেকে বানানো একটি রাশি, det(xI − A)। এখানে I হলো identity matrix, det মানে determinant।
+   - **Eigenvalue:** x-এর যে মান বসালে রাশিটি 0 হয়।
+   - **Spectrum:** সব eigenvalue-র তালিকা।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   সবচেয়ে ছোট উদাহরণ নিই: দুটি vertex, মাঝে একটি edge।
+
+   $$A = \begin{bmatrix} 0 & 1 \\ 1 & 0 \end{bmatrix}$$
+
+   - ধাপ ১: xI − A-র কোণাকুণি ঘরে x, বাকি দুই ঘরে −1।
+   - ধাপ ২: 2×2 determinant = x × x − (−1)(−1) = x² − 1। এটিই characteristic polynomial।
+   - ধাপ ৩: x² − 1 = 0 হলে x = 1 বা −1। এ দুটি eigenvalue।
+   - ধাপ ৪: তাই graph-টির spectrum = {1, −1}।
+
+   অর্থাৎ characteristic polynomial-এর সমাধান করলে সরাসরি spectrum পাওয়া যায়। এই নিয়ে পড়াশোনার নাম **spectral graph theory**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Chromatic number (কম রঙে vertex রং করা) সরাসরি এখান থেকে আসে না। তার জন্য আছে আলাদা **chromatic polynomial**। নাম কাছাকাছি, তাই ফাঁদ।
+   - (c) "connectivity only"-র "only" কথাটিই ভুল। Spectrum থেকে আরও অনেক কিছু জানা যায়।
+   - (d) Planarity (edge না কেটে আঁকা যায় কি না) দেখা হয় Kuratowski-র theorem আর Euler-এর সূত্র দিয়ে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Simple undirected graph-এর adjacency matrix symmetric, তাই সব eigenvalue real সংখ্যা।
+   - Self-loop না থাকলে eigenvalue-দের যোগফল 0। উপরে 1 + (−1) = 0।
+   - একই spectrum-এর দুটি graph-কে **cospectral** বলে। তারা এক রকম (isomorphic) নাও হতে পারে।
+   - Vertex-এর নম্বর বদলালেও spectrum বদলায় না।
 
    </blockquote>
    </details>
@@ -5668,32 +7594,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) E ≤ 3V − 6.** Every simple connected planar graph with at least 3 vertices obeys this edge limit, which comes from Euler's formula.
+   **সঠিক উত্তর: (a) E ≤ 3V − 6।** কাগজে edge না কেটে আঁকতে হলে খুব বেশি edge রাখা যায় না, আর এটিই তার সর্বোচ্চ সীমা।
 
-   A *planar graph* can be drawn on paper with no two edges crossing. The drawing splits the plane into regions called *faces* (the outside region counts too).
+   **আগে বেসিকটা বুঝি**
 
-   **Where the bound comes from**
+   - **Planar graph:** যে graph কাগজে এমনভাবে আঁকা যায় যে কোনো দুটি edge একে অপরকে কাটে না।
+   - **V** = vertex (বিন্দু), **E** = edge (দাগ)।
+   - **F** = face, অর্থাৎ দাগে ঘেরা একেকটি এলাকা। বাইরের খোলা জায়গাটিও একটি face।
 
-   Step 1: Euler's formula for a connected planar graph: V − E + F = 2.
+   ![চারটি vertex a, b, c, d; ভেতরে তিনটি এলাকা F1, F2, F3, বাইরে F4](images/data-structure-planar-k4-faces-0143.svg)
+   *বাইরের F4 গুনতে ভুলবেন না।*
 
-   Step 2: In a simple graph every face is surrounded by at least 3 edges, and each edge touches at most 2 faces. So 3F ≤ 2E, i.e. F ≤ 2E/3.
+   **Euler's formula** বলে: connected planar graph-এ V − E + F = 2। ছবিতে 4 − 6 + 4 = 2, মিলেছে।
 
-   Step 3: Put this into Euler's formula: 2 = V − E + F ≤ V − E + 2E/3, which gives E ≤ 3V − 6.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Example: $K_5$ has V = 5, E = 10, but 3(5) − 6 = 9. Since 10 > 9, $K_5$ is not planar.
+   - ধাপ ১: simple graph-এ একটি এলাকা ঘিরতে অন্তত 3টি edge লাগে (ত্রিভুজ)।
+   - ধাপ ২: একটি edge-এর দুই পাশে বড়জোর 2টি এলাকা। তাই 3F ≤ 2E।
+   - ধাপ ৩: Euler থেকে F = 2 − V + E। বসাই: 3(2 − V + E) ≤ 2E।
+   - ধাপ ৪: খুলে পাই 6 − 3V + 3E ≤ 2E, অর্থাৎ **E ≤ 3V − 6**।
 
-   **Why the other options are wrong**
-   - **(b) E ≥ 3V:** the opposite direction; planar graphs have *few* edges, not many.
-   - **(c) V + E = F:** wrong form of Euler's formula; the correct one is V − E + F = 2.
-   - **(d) F ≤ V − 2:** a triangulated graph has F = 2V − 4, which is more than V − 2, so this is false.
+   ছবিতে মেলাই: 3 × 4 − 6 = 6, আর E = 6। ঠিক সীমায় আছে।
 
-   **Remember for the exam**
-   - Euler's formula: V − E + F = 2 (connected planar graph).
-   - Simple planar, V ≥ 3: E ≤ 3V − 6.
-   - Planar with no triangle (e.g. bipartite): E ≤ 2V − 4. This shows $K_{3,3}$ (V = 6, E = 9 > 8) is not planar.
-   - Every simple planar graph has a vertex of degree ≤ 5.
-   - Kuratowski: a graph is planar if and only if it has no subdivision of $K_5$ or $K_{3,3}$.
-   - Four colour theorem: every planar graph can be coloured with 4 colours.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) E ≥ 3V উল্টো কথা। Planar graph-এ edge কম থাকে, বেশি নয়। ছবিতে 6, অথচ 3V = 12।
+   - (c) V + E = F নয়। ছবিতে 4 + 6 = 10, কিন্তু F = 4। ঠিক সূত্র V − E + F = 2।
+   - (d) F ≤ V − 2 হলে ছবিতে F বড়জোর 2 হতো, কিন্তু আছে 4। ঠিক সীমা F ≤ 2V − 4।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - $K_5$: V = 5, E = 10, কিন্তু সীমা 3 × 5 − 6 = 9। তাই $K_5$ planar নয়।
+   - ত্রিভুজ না থাকলে সীমা আরও কম: E ≤ 2V − 4। $K_{3,3}$-তে E = 9, সীমা 8, তাই এটিও planar নয়।
+   - **Kuratowski:** graph planar হয় তখনই, যখন তার ভেতরে $K_5$ বা $K_{3,3}$-এর subdivision নেই।
+   - প্রতিটি planar graph 4 রঙে রং করা যায় (Four colour theorem)।
 
    </blockquote>
    </details>
@@ -5710,23 +7644,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) n(n − 1)/2.** In a complete graph every vertex is joined to every other vertex exactly once, so the number of edges equals the number of vertex pairs.
+   **সঠিক উত্তর: (c) n(n−1)/2।** Complete graph-এ প্রতিটি vertex বাকি সবার সঙ্গে একবার করে জোড়া, তাই edge-এর সংখ্যা মোট জোড়ার সংখ্যার সমান।
 
-   A *complete graph* $K_n$ is a simple graph in which each pair of different vertices has an edge. Each vertex connects to the other n − 1 vertices, so the sum of all degrees is n(n − 1). Every edge is counted twice in that sum (once from each end), so the number of edges is n(n − 1)/2.
+   **আগে বেসিকটা বুঝি**
 
-   Example: $K_5$ has 5 × 4 / 2 = 10 edges; $K_{10}$ has 10 × 9 / 2 = 45 edges.
+   **Complete graph** ($K_n$) মানে n টি vertex, আর যেকোনো দুটির মাঝে ঠিক একটি edge। একটি whatsapp group-এ সবার কাছে সবার নম্বর থাকার মতো, কেউ বাদ নেই।
 
-   **Why the other options are wrong**
-   - **(a) n:** that is the number of vertices, not edges (it is the edge count of a cycle $C_n$).
-   - **(b) n(n + 1)/2:** counts each vertex paired with itself too, i.e. self-loops, which a complete graph does not have.
-   - **(d) n²:** counts ordered pairs including self-pairs; far too many.
+   **Degree** মানে একটি vertex থেকে বের হওয়া edge-এর সংখ্যা। Complete graph-এ প্রতিটি vertex বাকি n − 1 জনের সঙ্গে জোড়া, তাই সবার degree n − 1।
 
-   **Remember for the exam**
-   - $K_n$: every vertex has degree n − 1.
-   - $K_n$ needs n colours (chromatic number = n).
-   - $K_n$ is planar only for n ≤ 4; $K_5$ is the smallest non-planar complete graph.
-   - Number of spanning trees of $K_n$ = n^(n−2) (Cayley's formula).
-   - Complete directed graph (no loops): n(n − 1) edges.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   এক এক করে vertex বসিয়ে গুনি, যেন নতুন জন এসে আগের সবার সঙ্গে জোড়া লাগছে:
+
+   | নতুন vertex | নতুন edge | মোট edge |
+   |---|---|---|
+   | 1ম | 0 | 0 |
+   | 2য় | 1 | 1 |
+   | 3য় | 2 | 3 |
+   | 4র্থ | 3 | 6 |
+   | 5ম | 4 | 10 |
+
+   - ধাপ ১: মোট = 0 + 1 + 2 + ... + (n − 1)।
+   - ধাপ ২: এই যোগফল n(n − 1)/2।
+   - ধাপ ৩: n = 5 বসাই: 5 × 4 / 2 = 10। Table-এর সঙ্গে মিলেছে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) n হলো vertex-এর সংখ্যা। গোল করে জোড়া (cycle) graph-এ edge n টি হয়, complete-এ নয়।
+   - (b) n(n + 1)/2 দিলে n = 5-এ 15 আসে। এতে প্রতিটি vertex-এর নিজের সঙ্গে জোড়াও ধরা হয়।
+   - (d) n² দিলে 25 আসে। এতে নিজের সঙ্গে জোড়া আছে, আবার প্রতি জোড়া দুবার গোনা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - $K_{10}$-এ edge = 10 × 9 / 2 = 45।
+   - Directed হলে (দুই দিকে দুটি আলাদা edge) n(n − 1)।
+   - $K_n$ রং করতে n টি রং লাগে, কারণ সবাই সবার প্রতিবেশী।
+   - $K_n$ planar শুধু n ≤ 4 হলে।
+   - $K_n$-এর spanning tree-র সংখ্যা n^(n−2) (Cayley's formula)। যেমন $K_4$-এ 4² = 16।
 
    </blockquote>
    </details>
@@ -5743,26 +7697,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) v = e + 1.** A connected graph with no cycle is a *tree*, and a tree with v vertices always has e = v − 1 edges, so v = e + 1.
+   **সঠিক উত্তর: (b) v = e + 1।** Connected ও acyclic graph মানেই tree, আর tree-তে vertex সব সময় edge-এর চেয়ে একটি বেশি।
 
-   - *Connected* means there is a path between every pair of vertices.
-   - *Acyclic* means the graph has no cycle (no closed loop of edges).
+   **আগে বেসিকটা বুঝি**
 
-   A connected acyclic graph is exactly the definition of a **tree**. Think of building it: start with one vertex and no edges. Each time you add a new vertex, you need exactly one new edge to attach it; a second edge would create a cycle, and no edge would leave it disconnected. So vertices always stay one ahead of edges: v = e + 1.
+   - **Connected:** যেকোনো vertex থেকে অন্য যেকোনোটিতে যাওয়ার পথ আছে, কেউ বিচ্ছিন্ন নয়।
+   - **Acyclic:** কোনো cycle নেই, অর্থাৎ ঘুরে একই জায়গায় ফেরার গোল পথ নেই।
+   - দুটি গুণ একসঙ্গে থাকলে graph-টিকে **tree** বলে।
 
-   Example: a path a–b–c–d has 4 vertices and 3 edges.
+   প্রশ্নে "tree" শব্দটি বলা নেই, সেটি চিনে নেওয়াই আসল কাজ।
 
-   **Why the other options are wrong**
-   - **(a) v = e:** a connected graph with as many edges as vertices has exactly one cycle, so it is not acyclic.
-   - **(c) v = e + 2:** with this few edges the graph cannot be connected (it would be a forest of 2 trees).
-   - **(d) v + 1 = e:** more edges than a tree allows, so there must be cycles.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
-   - Tree: connected + acyclic; e = v − 1; exactly one path between any two vertices.
-   - Forest with k trees: e = v − k.
-   - Adding any edge to a tree creates exactly one cycle; removing any edge disconnects it.
-   - Every tree with v ≥ 2 has at least 2 leaves.
-   - A spanning tree of a connected graph with v vertices has v − 1 edges.
+   একটি tree শূন্য থেকে বানাই:
+
+   | কাজ | v | e |
+   |---|---|---|
+   | প্রথম vertex a | 1 | 0 |
+   | b জুড়লাম | 2 | 1 |
+   | c জুড়লাম | 3 | 2 |
+   | d জুড়লাম | 4 | 3 |
+
+   - ধাপ ১: প্রথম vertex-এর জন্য edge লাগে না।
+   - ধাপ ২: এরপর প্রতিটি নতুন vertex-এর জন্য ঠিক একটি edge। শূন্যটি দিলে সে বিচ্ছিন্ন থাকে, দুটি দিলে cycle তৈরি হয়।
+   - ধাপ ৩: তাই v সব সময় e-র চেয়ে 1 এগিয়ে: **v = e + 1**। একই কথা e = v − 1।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) v = e হলে connected graph-এ ঠিক একটি cycle থাকে। যেমন ত্রিভুজে 3 vertex, 3 edge।
+   - (c) v = e + 2 হলে edge একটি কম, graph দুই টুকরো হয়ে যায়।
+   - (d) v + 1 = e হলে edge vertex-এর চেয়েও বেশি, তাই cycle থাকবেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Tree-তে যেকোনো দুই vertex-এর মাঝে পথ ঠিক একটি।
+   - Tree-তে একটি edge যোগ করলে একটি cycle হয়, একটি বাদ দিলে দুই টুকরো হয়।
+   - k টি tree মিলিয়ে **forest**, তাতে e = v − k।
+   - v টি vertex-এর connected graph-এর spanning tree-তেও edge v − 1 টি।
 
    </blockquote>
    </details>
@@ -5779,32 +7750,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 2 — the answer the setter intended, but read the note.** The figure 2 is the *chromatic number* (vertex colouring) of a bipartite graph with at least one edge. Strictly, the *chromatic index* (edge colouring) of a bipartite graph equals its maximum degree Δ, which is 2 only when Δ = 2.
+   **সঠিক উত্তর: (b) 2।** তবে প্রশ্নের শব্দে একটি সমস্যা আছে: 2 আসলে bipartite graph-এর **chromatic number** (vertex রং করা)। Chromatic **index** (edge রং করা) সব bipartite graph-এ 2 হয় না।
 
-   **Two different colouring numbers**
-   - *Chromatic number* χ(G): the least number of colours for the **vertices** so that joined vertices get different colours.
-   - *Chromatic index* χ′(G): the least number of colours for the **edges** so that edges sharing a vertex get different colours.
+   **আগে বেসিকটা বুঝি**
 
-   A *bipartite graph* has its vertices split into two sets, with every edge going across. Colour one set red and the other blue: no edge joins two same-coloured vertices. With at least one edge you cannot use just 1 colour, so χ = 2 for every such graph. That fixed value of 2 is what the question is testing.
+   **Bipartite graph**-এ vertex-গুলো দুই দলে ভাগ করা, আর edge যায় শুধু এক দল থেকে অন্য দলে।
 
-   For edges, König's theorem says χ′ = Δ for every bipartite graph. For example, the star $K_{1,4}$ has Δ = 4, so it needs 4 edge colours. So "chromatic index" in the question is a slip for "chromatic number".
+   রং করার হিসাব দুই রকম, নাম দুটিও কাছাকাছি:
 
-   **Why the other options are wrong (as intended)**
-   - **(a) 1:** one colour works only when there are no edges.
-   - **(c) 3 / (d) 4:** never needed for the vertices of a bipartite graph; 3 is needed only when there is an odd cycle (e.g. a triangle).
+   - **Chromatic number:** **vertex** রং করতে কমপক্ষে কয়টি রং লাগে। শর্ত, জোড়া লাগা দুই vertex-এর রং আলাদা।
+   - **Chromatic index:** **edge** রং করতে কমপক্ষে কয়টি রং লাগে। শর্ত, একই vertex-এ মেলা edge-গুলোর রং আলাদা।
 
-   **Remember for the exam**
+   ![একই graph: বামে vertex রং করতে 2 রং, ডানে edge রং করতে 3 রং](images/data-structure-vertex-vs-edge-colouring-star-0146.svg)
+   *একই bipartite graph, কিন্তু দুই হিসাবে দুই উত্তর।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১ (vertex): এক দলকে লাল, অন্য দলকে নীল দিই। একই দলের ভেতরে edge নেই, তাই 2 রংই যথেষ্ট। অন্তত একটি edge আছে বলে 1 রঙে হয় না। তাই chromatic number সব সময় **2**।
+   - ধাপ ২ (edge): ছবির মাঝের vertex-এ 3টি edge মিলেছে, তাদের 3টি আলাদা রং চাই। **König-এর theorem** বলে, bipartite graph-এর chromatic index = সবচেয়ে বড় degree (Δ)। এটি graph ভেদে বদলায়।
+   - ধাপ ৩: "with at least one edge" কথাটি chromatic number-এর পরিচিত নিয়মেই থাকে, আর অপশনে Δ নেই। তাই প্রশ্নকর্তা সম্ভবত number বোঝাতে গিয়ে index লিখেছেন, আর উত্তর ধরা হয়েছে 2।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 1 রং চলে শুধু edge না থাকলে।
+   - (c) 3 রং vertex-এর জন্য লাগে না। বিজোড় cycle (যেমন ত্রিভুজ) থাকলে লাগত, bipartite graph-এ তা নেই।
+   - (d) 4-ও vertex-এর জন্য লাগে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
 
    | Graph | Chromatic number | Chromatic index |
    |---|---|---|
-   | Bipartite (≥ 1 edge) | 2 | Δ (König) |
-   | Tree with n ≥ 2 | 2 | Δ |
-   | Even cycle $C_{2k}$ | 2 | 2 |
-   | Odd cycle $C_{2k+1}$ | 3 | 3 |
-   | Complete graph $K_n$ | n | n − 1 (n even), n (n odd) |
+   | Bipartite, অন্তত 1 edge | 2 | Δ |
+   | জোড় cycle | 2 | 2 |
+   | বিজোড় cycle | 3 | 3 |
+   | $K_n$ (n ≥ 2) | n | n জোড় হলে n − 1, n বিজোড় হলে n (n ≥ 3) |
 
-   - Vizing's theorem: any simple graph has χ′ = Δ or Δ + 1.
-   - A graph is bipartite if and only if it has no odd cycle.
+   - **Vizing-এর theorem:** simple graph-এর chromatic index হয় Δ অথবা Δ + 1।
+   - অপশনে Δ বা "maximum degree" থাকলে chromatic index-এর জন্য সেটিই বাছুন।
 
    </blockquote>
    </details>
@@ -5823,26 +7805,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Heap.** A binary heap keeps the highest-priority item at the root and does both insert and delete-top in O(log n) time, which makes it the standard way to build a priority queue.
+   **সঠিক উত্তর: (a) Heap।** Heap-এ সবচেয়ে জরুরি মানটি সব সময় একদম উপরে থাকে, আর নতুন মান ঢোকানো বা উপরেরটি তোলা দুটিই দ্রুত হয়।
 
-   A *priority queue* is a queue in which every item has a priority, and the item with the highest priority leaves first, not the oldest one. A *binary heap* is a complete binary tree stored in an array where every parent is ≥ its children (max-heap) or ≤ its children (min-heap). So the top-priority item is always at the root: peek is O(1). Inserting adds the item at the end and moves it up; deleting the top moves the last item to the root and moves it down. Both walks follow one path of height log n.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - **(b) Stack:** removes the *latest* item (LIFO), ignoring priority.
-   - **(c) Ordinary array only:** an unsorted array needs O(n) to find the top item; a sorted array needs O(n) to insert.
-   - **(d) Linked list only:** the same problem; a sorted list needs O(n) to insert in the right place.
+   **Priority queue**-তে যে আগে এসেছে সে নয়, যার **priority** (গুরুত্ব) বেশি সে আগে বের হয়। হাসপাতালের emergency-র মতো: সবচেয়ে গুরুতর রোগী আগে।
 
-   **Remember for the exam**
+   তাই এর দুটি কাজ দ্রুত হওয়া চাই: নতুন মান **ঢোকানো**, আর সবচেয়ে বেশি priority-র মান **বের করা**।
 
-   | Implementation | Insert | Get top | Delete top |
-   |---|---|---|---|
-   | Unsorted array/list | O(1) | O(n) | O(n) |
-   | Sorted array/list | O(n) | O(1) | O(1) |
-   | Binary heap | O(log n) | O(1) | O(log n) |
-   | Balanced BST | O(log n) | O(log n) | O(log n) |
+   **Heap** হলো একটি binary tree (প্রতি node-এর সর্বোচ্চ 2টি child)। Max-heap-এর নিয়ম: প্রতিটি parent তার child-এর চেয়ে বড় বা সমান।
 
-   - Building a heap from n items: O(n). Heap sort: O(n log n).
-   - Uses: Dijkstra, Prim, Huffman coding, CPU scheduling.
+   ![Root-এ 90, নিচে 70 ও 60, তাদের নিচে 20, 50, 40](images/data-structure-max-heap-priority-root-0147.svg)
+   *সবচেয়ে বড় মান 90 একদম উপরে, খুঁজতে হয় না।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: সবচেয়ে বড়টি দেখা: root-এ তাকালেই হয়, O(1)।
+   - ধাপ ২: 80 ঢোকাই। সেটি আগে শেষ ফাঁকা জায়গায়, 60-এর নিচে বসে। 80 > 60, তাই জায়গা বদল। তারপর 90-এর সঙ্গে তুলনা, 80 ছোট, থামি। শুধু এক পথ ধরে ওঠা, O(log n)।
+   - ধাপ ৩: 90 তুললে শেষ মানটি root-এ এনে এক পথ ধরে নামাই, এটিও O(log n)।
+
+   | যা দিয়ে বানাই | ঢোকানো | সবচেয়ে বড়টি বের করা |
+   |---|---|---|
+   | Unsorted array / list | O(1) | O(n) |
+   | Sorted array / list | O(n) | O(1) |
+   | **Heap** | O(log n) | O(log n) |
+
+   অন্য দুটিতে একটি কাজ সব সময় ধীর। Heap-এ দুটিই দ্রুত।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Stack শুধু শেষে ঢোকা মানটি দেয়, priority দেখে না।
+   - (c) Ordinary array দিয়ে করা যায়, কিন্তু একটি কাজ O(n) হয়ে যায়। "only" কথাটিও খেয়াল করুন।
+   - (d) Linked list-এও একই সমস্যা: হয় খোঁজা ধীর, নয় ঠিক জায়গায় বসানো ধীর।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - n টি মান থেকে heap বানাতে O(n), heap sort-এ O(n log n)।
+   - Max-heap-এ root সবচেয়ে বড়, min-heap-এ সবচেয়ে ছোট।
+   - Priority queue লাগে: Dijkstra, Prim, Huffman coding, priority CPU scheduling-এ।
 
    </blockquote>
    </details>
@@ -5859,21 +7859,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Heap Tree.** A heap keeps the most important item at the root, so you can read it in O(1) and insert or remove in O(log n). That is why the heap is the preferred structure for a priority queue.
+   **সঠিক উত্তর: (a) Heap Tree।** Priority queue-তে বারবার "সবচেয়ে জরুরিটি দাও" বলতে হয়, আর heap সেটিকে সব সময় root-এ প্রস্তুত রাখে।
 
-   A *priority queue* serves items by priority, not by arrival time. A *heap* is a complete binary tree with the *heap property*: in a max-heap each parent is larger than or equal to its children, in a min-heap smaller than or equal. Because of this rule the top-priority item is always at the root. After an insert or delete, the heap fixes itself by moving one item up or down a single path, which has length about log n. A heap is usually stored in a plain array, so it also saves memory.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - **(b) Graph:** a general network of vertices and edges; it has no built-in "highest first" order.
-   - **(c) Stack:** gives back the most recently added item (LIFO), not the highest-priority one.
-   - **(d) Table:** a plain table must be scanned in O(n) to find the top item.
+   - **Priority Queue:** এমন তালিকা যেখান থেকে সবচেয়ে বেশি priority-র জিনিস আগে বের হয়। কে আগে এসেছে তা বড় কথা নয়।
+   - **Heap Tree:** এমন **complete binary tree** যা একটি নিয়ম মানে। Complete মানে শেষ স্তর ছাড়া সব স্তর ভরা, শেষ স্তর বাম থেকে ভরা।
+     - **Max-heap:** parent ≥ child, তাই সবচেয়ে বড়টি root-এ।
+     - **Min-heap:** parent ≤ child, তাই সবচেয়ে ছোটটি root-এ।
 
-   **Remember for the exam**
-   - Max-heap → max-priority queue; min-heap → min-priority queue.
-   - Heap height = ⌊log₂ n⌋.
-   - Insert = add at end + *heapify up* (bubble up); extract = swap root with last + *heapify down*.
-   - Other heap types: binomial heap, Fibonacci heap (decrease-key in O(1) amortized, used in fast Dijkstra).
-   - Java `PriorityQueue` and C++ `priority_queue` are heap-based.
+   "Priority 1" যদি সবচেয়ে জরুরি হয়, তাহলে min-heap নিই। বড় সংখ্যা বেশি জরুরি হলে max-heap।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   Max-heap-এ আছে 50, 30, 40 (root 50)। দেখি কীভাবে চলে:
+
+   | কাজ | কী হয় | কাজের পরে root |
+   |---|---|---|
+   | 60 ঢোকাই | শেষ জায়গায় বসে, 30 ও 50-এর সঙ্গে বদল হয়ে উপরে ওঠে | 60 |
+   | একটি বের করি | 60 বের হয়, শেষ মান 30 root-এ এসে আবার নিচে নামে | 50 |
+   | আরেকটি বের করি | 50 বের হয় | 40 |
+
+   - ধাপ ১: প্রতিবার সবচেয়ে বড়টিই বের হলো, এটিই priority queue-র চাওয়া।
+   - ধাপ ২: ওঠা-নামা হয় মাত্র একটি পথে। Tree-র উচ্চতা প্রায় log n, তাই সময় O(log n)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Graph দেখায় কে কার সঙ্গে যুক্ত। "কে সবচেয়ে বড়" তার সাজানো উত্তর এতে নেই।
+   - (c) Stack দেয় শেষে রাখা মানটি (LIFO), সেটি জরুরি না-ও হতে পারে।
+   - (d) Table-এ সবচেয়ে বড়টি পেতে সাধারণত সব row দেখতে হয়, O(n)।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - n টি node-এর heap-এর height = ⌊log₂ n⌋।
+   - Insert: শেষে বসিয়ে উপরে তোলা (**heapify up**)। Delete: শেষটিকে root-এ এনে নিচে নামানো (**heapify down**)।
+   - Heap সাধারণত array-তেই রাখা হয়, pointer লাগে না।
+   - Java-র `PriorityQueue` default-এ min-heap, C++-এর `priority_queue` default-এ max-heap।
 
    </blockquote>
    </details>
@@ -5890,27 +7911,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Heap.** A heap gives O(log n) insertion and O(log n) removal of the top item, with O(1) access to it, which beats every option based on a plain array, list or stack.
+   **সঠিক উত্তর: (c) Heap।** Array বা linked list দিয়েও priority queue বানানো যায়, কিন্তু তাতে একটি কাজ সব সময় ধীর থাকে। Heap-এ সব কাজই দ্রুত, তাই এটি "best"।
 
-   A *priority queue* must always hand out the item with the highest (or lowest) priority. With a plain array or list you face a trade-off: keep it unsorted and finding the top costs O(n), or keep it sorted and inserting costs O(n). A *binary heap* avoids both costs. It is a complete binary tree where each parent beats its children in priority, so the winner always sits at the root. Fixing the order after a change takes only one walk up or down the tree, about log n steps.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - **(a) Array:** possible, but one of insert or delete costs O(n).
-   - **(b) Linked List:** same O(n) problem; a sorted linked list must be walked to find the insert position.
-   - **(d) Stack:** only gives the last-pushed item; it cannot order by priority.
+   **Priority queue** হলো এমন অপেক্ষার তালিকা, যেখানে সবচেয়ে বেশি priority-র জন আগে ডাক পায়।
 
-   **Remember for the exam**
+   প্রশ্নের মূল শব্দ **best**। অর্থাৎ "কোনটি দিয়ে করা সম্ভব" নয়, "কোনটিতে সময় সবচেয়ে কম"। তাই খরচ মাপতে হবে দুটি কাজের:
 
-   | Operation on binary heap | Time |
-   |---|---|
-   | Find max/min (peek) | O(1) |
-   | Insert | O(log n) |
-   | Extract max/min | O(log n) |
-   | Build heap from n items | O(n) |
-   | Search arbitrary item | O(n) |
+   - **insert:** নতুন জন যোগ
+   - **extract:** সবচেয়ে বেশি priority-র জনকে বের করা
 
-   - For array index i (0-based): left = 2i + 1, right = 2i + 2, parent = ⌊(i − 1)/2⌋.
-   - Priority queues are used in Dijkstra's shortest path, Prim's MST, Huffman coding and event simulation.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ধরুন তালিকায় 1000 জন আছে। একবার insert আর একবার extract-এ কত ধাপ লাগতে পারে (মোটামুটি)?
+
+   | যা দিয়ে বানাই | Insert | Extract |
+   |---|---|---|
+   | এলোমেলো array বা list | 1 | 1000 (সবাইকে দেখতে হয়) |
+   | সাজানো array বা list | 1000 (জায়গা খুঁজতে বা সরাতে) | 1 |
+   | **Heap** | প্রায় 10 | প্রায় 10 |
+
+   - ধাপ ১: heap একটি tree, 1000টি মানে এর height মাত্র 9, কারণ 2⁹ = 512 আর 2¹⁰ = 1024।
+   - ধাপ ২: insert বা extract-এ শুধু একটি পথ ধরে উঠতে বা নামতে হয়, তাই প্রায় 10 ধাপ। সাধারণভাবে O(log n)।
+   - ধাপ ৩: মোট হিসাবে heap অনেক এগিয়ে, তাই best।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Array দিয়ে সম্ভব, কিন্তু insert বা extract একটি O(n)। (Heap নিজে array-তেই *রাখা* হয়, তবে heap-এর নিয়ম মেনে।)
+   - (b) Linked List-এও একটি কাজ O(n) থাকে।
+   - (d) Stack-এ শুধু শেষে রাখা মানটি পাওয়া যায়, priority-র হিসাব নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Binary heap: peek O(1), insert O(log n), extract O(log n), build O(n), যেকোনো মান খোঁজা O(n)।
+   - Index 0 থেকে শুরু হলে: left 2i + 1, right 2i + 2, parent ⌊(i − 1)/2⌋।
+   - Priority queue-র প্রশ্নে অপশনে heap থাকলে প্রায় সব সময় সেটিই উত্তর।
 
    </blockquote>
    </details>
@@ -5927,34 +7963,48 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) Any position.** In a priority queue an item is placed by its priority, not at a fixed end, and the item removed is the one with the highest priority, wherever it sits. So insertion and deletion are not tied to the front or rear.
+   **সঠিক উত্তর: (d) Any position।** Priority queue-তে মান কোথায় বসবে আর কোনটি বের হবে তা ঠিক করে priority, সামনে বা পেছনের মাথা নয়।
 
-   A normal *queue* is strict: insert at the rear, delete at the front (FIFO). A *priority queue* changes the rule. Every item has a *priority* value, and the highest-priority item is served first.
-   - In a **sorted list** implementation, a new item is inserted in the middle, at whatever spot keeps the list in priority order.
-   - In an **unsorted list** implementation, the item is added anywhere (usually the end), but deletion must find and remove the highest-priority item, which can be at any position.
-   - In a **heap**, the new item moves up to its correct level, and after removing the root the last item moves down.
+   **আগে বেসিকটা বুঝি**
 
-   In every case the positions depend on priorities, so the textbook MCQ answer is "any position".
+   - **সাধারণ queue:** লাইনের মতো। ঢোকা শুধু পেছনে (**rear**), বের হওয়া শুধু সামনে (**front**)।
+   - **Priority queue:** প্রতিটি মানের সঙ্গে একটি priority থাকে। বেশি priority-র জন পরে এসেও আগে যেতে পারে। যেমন ambulance এলে রাস্তার অন্য গাড়ি তাকে আগে যেতে দেয়।
 
-   **Why the other options are wrong**
-   - **a) Front and rear end:** describes an ordinary FIFO queue (insert at rear, delete at front), or a deque if both ends are allowed.
-   - **b) Only at the front end:** describes neither; only deletion is at the front in a normal queue.
-   - **c) Only at the rear end:** a normal queue inserts at the rear but never deletes there.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   ধরুন ছোট সংখ্যা মানে বেশি জরুরি, আর তালিকা সাজানো রাখি:
 
-   | Structure | Insertion | Deletion |
+   | কাজ | তালিকা (বাম থেকে আগে বের হবে) | কোথায় বসল |
    |---|---|---|
-   | Stack | Top | Top |
-   | Linear queue | Rear | Front |
-   | Circular queue | Rear (wraps around) | Front |
-   | Deque | Both ends | Both ends |
-   | Input-restricted deque | One end | Both ends |
-   | Output-restricted deque | Both ends | One end |
-   | Priority queue | By priority (any position) | Highest priority (any position) |
+   | শুরু | 1, 4, 7 | |
+   | 5 ঢোকাই | 1, 4, **5**, 7 | মাঝখানে |
+   | 9 ঢোকাই | 1, 4, 5, 7, **9** | শেষে |
+   | 0 ঢোকাই | **0**, 1, 4, 5, 7, 9 | শুরুতে |
 
-   - Two kinds: ascending (smallest first) and descending (largest first) priority queue.
-   - Items with equal priority are served in FIFO order.
+   - ধাপ ১: insertion কখনো মাঝে, কখনো শেষে, কখনো শুরুতে হলো। অর্থাৎ যেকোনো জায়গায়।
+   - ধাপ ২: তালিকা না সাজিয়ে রাখলে সবচেয়ে জরুরি মানটি যেকোনো জায়গায় থাকতে পারে। তাই deletion-ও যেকোনো জায়গা থেকে।
+   - ধাপ ৩: দুটি মিলিয়ে উত্তর Any position।
+
+   একটি কথা জেনে রাখুন: heap দিয়ে বানালে বের হয় সব সময় root থেকে। প্রশ্নটি সাধারণ ধারণা ধরে করা, বিশেষ কোনো implementation ধরে নয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Front and rear end হলো সাধারণ queue বা deque-এর নিয়ম।
+   - (b) Only at the front end হলে নতুন মান সব সময় সামনে বসত, priority-র মূল্য থাকত না।
+   - (c) Only at the rear end হলে শেষে আসা জন আগে বের হতো, সেটি stack-এর মতো আচরণ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Structure | Insert | Delete |
+   |---|---|---|
+   | Stack | top | top |
+   | Queue | rear | front |
+   | Deque | দুই মাথা | দুই মাথা |
+   | Priority queue | priority অনুযায়ী | সর্বোচ্চ priority |
+
+   - **Input-restricted deque:** ঢোকে এক মাথায়, বের হয় দুই মাথায়। **Output-restricted deque:** ঢোকে দুই মাথায়, বের হয় এক মাথায়।
+   - সমান priority হলে সাধারণত যে আগে এসেছে সে আগে যায় (FIFO)।
+   - Ascending priority queue-তে সবচেয়ে ছোটটি আগে বের হয়, descending-এ সবচেয়ে বড়টি।
 
    </blockquote>
    </details>
@@ -5971,28 +8021,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Accessing an arbitrary element is an O(n) operation.** A heap only orders parents against their children, so it gives no left/right rule to guide a search; finding a given value may mean checking every node.
+   **সঠিক উত্তর: (c) Accessing an arbitrary element is an O(n) operation।** Min-heap শুধু বলে দেয় সবচেয়ে ছোটটি কোথায়। অন্য কোনো মান খুঁজতে হলে সব node দেখতে হতে পারে।
 
-   A *min-heap* is a complete binary tree in which each parent is ≤ its children. This one rule keeps the smallest item at the root, but it says nothing about how the left and right subtrees compare. So, unlike a binary search tree, you cannot decide "go left" or "go right" when looking for a value. In the worst case you must look at all n items, which is **O(n)** time.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - **(a) The smallest element can be found anywhere:** no; in a min-heap it is always at the root, found in O(1).
-   - **(b) It is a type of binary search tree:** no; a BST needs left < root < right, while a heap only needs parent ≤ children. For example, the left child of the root may be larger than the right child.
-   - **(d) The largest element is always at the root:** that is true for a **max**-heap. In a min-heap the largest element is in one of the leaves (roughly the last ⌈n/2⌉ positions of the array).
+   **Min-heap** হলো একটি complete binary tree, যার নিয়ম একটাই: **parent ≤ child**।
 
-   **Remember for the exam**
+   - এই নিয়মে উপর থেকে নিচে মান বাড়ে বা সমান থাকে, তাই সবচেয়ে ছোটটি root-এ।
+   - কিন্তু **বাম আর ডান দিকের** মধ্যে কে বড়, নিয়মে কিছু বলা নেই।
 
-   | Operation on min-heap | Time |
+   **Arbitrary element** মানে ইচ্ছামতো যেকোনো মান, যেমন "12 কি আছে?"
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ![Min-heap: root 5, নিচে 30 ও 10, তাদের নিচে 40, 35, 12, 20](images/data-structure-min-heap-no-search-direction-0151.svg)
+   *হলুদ দুটি node দেখুন: বামেরটি বড়, ডানেরটি ছোট। Heap-এ এটি পুরো বৈধ।*
+
+   - ধাপ ১: 12 খুঁজছি। Root 5, এটি নয়। বামে যাব না ডানে? নিয়ম কিছু বলে না।
+   - ধাপ ২: বামে 30 দেখে তার নিচের অংশ বাদ দেওয়া যায়, কারণ নিচে সব 30 বা তার বেশি। কিন্তু এমন সুবিধা সব সময় মেলে না। বড় একটি মান, যেমন 50, খুঁজলে কিছুই বাদ যায় না।
+   - ধাপ ৩: worst case-এ n টি node-ই দেখতে হয়, তাই **O(n)**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) সবচেয়ে ছোট মান যেকোনো জায়গায় নয়, সব সময় root-এ।
+   - (b) Binary search tree-তে left ছোট, right বড় হতে হয়। ছবিতে left child 30 root 5-এর চেয়ে বড়, তাই এটি BST নয়।
+   - (d) Root-এ সবচেয়ে বড়টি থাকে **max**-heap-এ। Min-heap-এ সবচেয়ে বড় মান থাকে কোনো leaf-এ, ছবিতে যেমন 40।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Min-heap-এ কাজ | সময় |
    |---|---|
-   | Find minimum | O(1) |
-   | Insert | O(log n) |
-   | Delete minimum | O(log n) |
-   | Search arbitrary value | O(n) |
-   | Find maximum | O(n), but only among leaves |
-   | Build heap | O(n) |
+   | সবচেয়ে ছোটটি দেখা | O(1) |
+   | Insert, সবচেয়ে ছোটটি delete | O(log n) |
+   | যেকোনো মান খোঁজা | O(n) |
+   | সবচেয়ে বড়টি খোঁজা | O(n), leaf-গুলো দেখলেই চলে |
+   | n টি মান থেকে heap বানানো | O(n) |
 
-   - Leaves of an n-element heap (0-based array) are at indices ⌊n/2⌋ to n − 1.
-   - Heap sort: O(n log n) in all cases, in-place, not stable.
+   - Leaf-এর index ⌊n/2⌋ থেকে n − 1 (index 0 থেকে গুনলে)। এখানে n = 7, তাই 3 থেকে 6।
 
    </blockquote>
    </details>
@@ -6009,49 +8074,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Priority Queue.** A heap always keeps the highest-priority element (largest in a max-heap, smallest in a min-heap) at the root, so it can insert and remove-the-top in O(log n) time, which is exactly what a priority queue needs.
+   **সঠিক উত্তর: (B) Priority Queue।** Priority queue-র কাজ সবচেয়ে জরুরি মানটি আগে দেওয়া, আর heap ঠিক সেই মানটিকেই সবার উপরে রাখে।
 
-   An **abstract data type (ADT)** describes *what* operations a structure offers, not *how* they are built. A **priority queue** is an ADT where each element has a priority, and removal always takes the element with the highest priority, not the oldest one. Example: a hospital emergency room treats the most serious patient first, not the one who came first.
+   **আগে বেসিকটা বুঝি**
 
-   A **binary heap** is a **complete binary tree** (every level full except possibly the last, which is filled from the left) that obeys the **heap property**:
-   - **Max-heap**: every parent ≥ its children, so the maximum is at the root.
-   - **Min-heap**: every parent ≤ its children, so the minimum is at the root.
+   **Abstract data type (ADT)** বলে *কী কী কাজ* করা যাবে, *কীভাবে* হবে তা বলে না। TV remote-এর মতো: volume বাড়ানোর button আছে জানলেই চলে, ভেতরের circuit জানা লাগে না।
 
-   Because it is complete, a heap is stored in a plain array with no pointers. For index i (0-based): left child = 2i + 1, right child = 2i + 2, parent = ⌊(i − 1)/2⌋.
+   - **Priority queue** একটি ADT। কাজ: insert করা, আর সবচেয়ে বেশি priority-র মানটি বের করা।
+   - **Heap** হলো ভেতরের circuit, অর্থাৎ কাজটি করার আসল ব্যবস্থা।
 
-   ![Binary heap shown as a tree and as an array, with index labels and the 2i+1, 2i+2, (i-1)/2 formulas](images/data-structure-binary-heap-array-representation.webp)
-   *A heap is a complete tree, so it fits in an array where child and parent positions are found by simple formulas.*
-   *Image: GeeksforGeeks*
+   Heap একটি **complete binary tree** (শেষ স্তর ছাড়া সব ভরা, শেষ স্তর বাম থেকে ভরা)। Max-heap-এ parent ≥ child, min-heap-এ parent ≤ child।
 
-   Why the other options are wrong:
-   - **A) Stack** – LIFO (last in, first out); implemented simply with an array or linked list.
-   - **C) Hash Table** – stores key-value pairs using a hash function for O(1) average lookup; it is built on an array of buckets, not a heap.
-   - **D) Circular Queue** – FIFO queue where the last position wraps around to the first; implemented with an array and front/rear indices.
+   ![Max-heap: root 90, নিচে 70 ও 60, তাদের নিচে 20, 50, 40](images/data-structure-max-heap-priority-root-0147.svg)
+   *Priority 90 সবার উপরে। এটি তুলে নিলে এরপর উপরে আসবে 70।*
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Operation on a binary heap | Time |
-   |---|---|
-   | Find max/min (peek) | O(1) |
-   | Insert (add at end, sift up) | O(log n) |
-   | Extract max/min (move last to root, sift down) | O(log n) |
-   | Increase/decrease key | O(log n) |
-   | Build heap from n items (bottom-up heapify) | O(n) |
-   | Search for an arbitrary value | O(n) |
+   - ধাপ ১: heap কোন কাজে সবচেয়ে ভালো? সবচেয়ে বড় (বা ছোট) মান O(1)-এ দেখা, O(log n)-এ বের করা।
+   - ধাপ ২: কোন ADT-র ঠিক এই কাজ দরকার? Priority queue।
+   - ধাপ ৩: তাই heap মূলত priority queue বানাতেই ব্যবহার হয়।
 
-   | Priority queue built with | Insert | Remove top |
-   |---|---|---|
-   | Unsorted array | O(1) | O(n) |
-   | Sorted array | O(n) | O(1) |
-   | Binary heap | O(log n) | O(log n) |
+   উপরের heap-টি array-তে লিখলে 90, 70, 60, 20, 50, 40। Complete tree বলে মাঝে কোনো ফাঁক থাকে না, pointer-ও লাগে না।
 
-   - Height of a heap with n nodes = ⌊log₂ n⌋.
-   - Heap sort: build a max-heap, then repeatedly extract the max; O(n log n) in all cases, in-place, not stable.
-   - Uses of heaps/priority queues: Dijkstra's and Prim's algorithms, Huffman coding, CPU scheduling, finding the k largest/smallest items, median of a stream, event simulation.
-   - In a max-heap, the smallest element is always in a leaf; leaves are at indices ⌊n/2⌋ to n − 1 (0-based).
-   - Java: `PriorityQueue` (min-heap by default); C++: `std::priority_queue` (max-heap by default); Python: `heapq` (min-heap).
-   - Fibonacci heap: decrease-key in O(1) amortized, used to speed up Dijkstra to O(E + V log V).
-   - Do not confuse heap data structure with "heap memory" (dynamic memory area used by `malloc`/`new`).
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Stack চলে LIFO নিয়মে, array বা linked list দিয়েই সহজে হয়।
+   - (C) Hash Table-এ hash function দিয়ে সরাসরি slot বের করা হয়। এর ভিত্তি array, heap নয়।
+   - (D) Circular Queue হলো FIFO queue, যার শেষ ঘরের পর আবার প্রথম ঘর। Array আর front, rear দিয়েই হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Index 0 থেকে: left 2i + 1, right 2i + 2, parent ⌊(i − 1)/2⌋। Height ⌊log₂ n⌋।
+   - Peek O(1), insert ও extract O(log n), heap বানানো O(n), যেকোনো মান খোঁজা O(n)।
+   - **Heap sort:** max-heap বানিয়ে বারবার root তোলা। সময় O(n log n), in-place, কিন্তু stable নয়।
+   - ব্যবহার: Dijkstra, Prim, Huffman coding, CPU scheduling, সবচেয়ে বড় k টি মান বের করা।
+   - Java `PriorityQueue` ও Python `heapq` default-এ min-heap, C++ `priority_queue` max-heap।
+   - Data structure heap আর `malloc`-এর **heap memory** সম্পূর্ণ আলাদা জিনিস।
 
    </blockquote>
    </details>
@@ -6068,30 +8126,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) Heap.** A binary heap gives both insert and delete-highest-priority in O(log n) time, and it shows the top item in O(1), so it is the most efficient way to build a priority queue.
+   **সঠিক উত্তর: (D) Heap।** Heap-এ নতুন মান ঢোকানো আর সবচেয়ে বেশি priority-র মান বের করা দুটিই O(log n)-এ হয়। বাকিগুলোতে অন্তত একটি কাজ ধীর, বা একেবারেই হয় না।
 
-   A *priority queue* is a queue where each item has a priority. The item with the highest priority (or lowest, in a min priority queue) always leaves first, no matter when it came in. For example, in a hospital emergency room the most serious patient is treated first.
+   **আগে বেসিকটা বুঝি**
 
-   A *binary heap* is a complete binary tree with one rule: every parent is greater than (max-heap) or smaller than (min-heap) its children. So the top-priority item always sits at the root. After an insert or a delete, the heap fixes itself by moving one item up or down one path of the tree, which takes about log n steps.
+   Printer-এ দশটি কাজ জমে আছে, তার মধ্যে একটি "urgent"। সাধারণ queue হলে আগে আসা কাজ আগে ছাপা হতো। **Priority queue** হলে urgent-টি আগে।
 
-   **Why the other options are wrong**
+   এটি বানানোর তিনটি পথ ভাবা যায়:
 
-   | Implementation | Insert | Remove highest priority | Problem |
+   - **না সাজিয়ে রাখা:** ঢোকানো সহজ, কিন্তু বের করার সময় সব ঘেঁটে সবচেয়ে জরুরিটি খুঁজতে হয়।
+   - **সব সময় সাজিয়ে রাখা:** বের করা সহজ, কিন্তু ঢোকানোর সময় ঠিক জায়গা খুঁজতে হয়।
+   - **আধা-সাজিয়ে রাখা (heap):** শুধু নিশ্চিত করি যে parent সব সময় child-এর চেয়ে বেশি জরুরি। পুরো সাজানো লাগে না, তবু সবচেয়ে জরুরিটি root-এ থাকে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রথম পথে বের করতে O(n), দ্বিতীয় পথে ঢোকাতে O(n)। এ দুটিই array বা linked list-এর পথ।
+   - ধাপ ২: heap-এ কিছু বদলালে শুধু এক পথ ধরে ঠিক করতে হয়। Node দ্বিগুণ হলে পথ মাত্র 1 ধাপ বাড়ে, তাই O(log n)।
+   - ধাপ ৩: প্রশ্নে **best** চেয়েছে, তাই Heap।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Stack সবচেয়ে নতুনটি দেয়, সবচেয়ে জরুরিটি নয়।
+   - (B) Linked list দিয়ে হয়, তবে insert বা extract একটি O(n)।
+   - (C) Array-তেও তাই। Heap-কে array-তে রাখা হয় ঠিকই, কিন্তু শুধু "Array" বললে heap-এর নিয়ম বোঝায় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | যা দিয়ে | Insert | Extract | Peek |
    |---|---|---|---|
-   | Unsorted array / linked list | O(1) | O(n) | must scan every item to find the top |
-   | Sorted array / linked list | O(n) | O(1) | must find the right place for every insert |
-   | Binary heap | O(log n) | O(log n) | balanced, best overall |
+   | Unsorted array / list | O(1) | O(n) | O(n) |
+   | Sorted array / list | O(n) | O(1) | O(1) |
+   | Binary heap | O(log n) | O(log n) | O(1) |
 
-   - **A) Stack:** gives only the last pushed item (LIFO). It cannot order items by priority.
-   - **B) Linked list:** works, but either insert or delete becomes O(n).
-   - **C) Array:** same trade-off as a linked list. (A heap is usually *stored* in an array, but a plain array alone is not the answer.)
-
-   **Remember for the exam**
-   - Heap in an array (0-based index i): left child = 2i + 1, right child = 2i + 2, parent = (i − 1) / 2 rounded down.
-   - Peek (find max/min): O(1). Insert: O(log n). Extract max/min: O(log n). Build a heap from n items: O(n).
-   - Heap sort uses a heap and runs in O(n log n).
-   - Uses of a priority queue: Dijkstra's shortest path, Prim's MST, Huffman coding, priority CPU scheduling, event simulation.
-   - Max-heap → max priority queue; min-heap → min priority queue.
+   - Max-heap দিয়ে max-priority queue, min-heap দিয়ে min-priority queue।
+   - **Fibonacci heap**-এ decrease-key গড়ে (amortized) O(1), তাই বড় graph-এ Dijkstra-র তাত্ত্বিক সময় কমে।
+   - Heap sort-ও একই heap ব্যবহার করে, সময় O(n log n)।
 
    </blockquote>
    </details>
@@ -6110,20 +8179,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Hash tables.** A hash table deliberately keeps more slots than items, spending extra memory so that search, insert and delete run in about O(1) time on average. That is a classic *time-space tradeoff*.
+   **সঠিক উত্তর: (b) Hash tables।** Hash table ইচ্ছা করেই কিছু ঘর ফাঁকা রাখে। বাড়তি memory খরচ হয়, বিনিময়ে খোঁজা খুব দ্রুত হয়।
 
-   A *time-space tradeoff* means you use more memory to save time, or accept more time to save memory. A *hash table* stores each key in an array slot chosen by a *hash function* (a formula that turns the key into an index). To keep *collisions* (two keys landing on the same slot) rare, the table is kept partly empty: the *load factor* (items ÷ slots) is usually held below about 0.7, and the table is resized when it gets too full. That unused space is the price paid for near-constant-time lookups.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - **(a) Arrays:** a plain array uses exactly the memory needed; searching an unsorted array still costs O(n).
-   - **(c) Stacks:** use no extra memory to speed things up; they only allow access to the top.
-   - **(d) Queues:** same as stacks; access is only at the front and rear, with no speed-for-space trade.
+   **Time-space tradeoff** মানে সময় আর জায়গার মধ্যে আপস: একটি বাঁচাতে গেলে অন্যটি বেশি লাগে। যেমন রান্নাঘরে প্রতিটি মসলার আলাদা কৌটা রাখলে জায়গা বেশি লাগে, কিন্তু খুঁজে পেতে সময় লাগে না।
 
-   **Remember for the exam**
-   - Hash table average search/insert/delete: O(1); worst case (all keys collide): O(n).
-   - Collision handling: *separate chaining* (a list per slot) or *open addressing* (linear probing, quadratic probing, double hashing).
-   - Other time-space tradeoff examples: lookup tables, caching, memoization in dynamic programming, indexes in databases.
-   - Linear probing suffers from *primary clustering*; quadratic probing from *secondary clustering*.
+   **Hash table** কাজ করে এভাবে:
+
+   - **key:** যা দিয়ে খুঁজব, যেমন roll number
+   - **hash function:** একটি সূত্র, যা key থেকে ঘরের নম্বর বের করে
+   - **slot:** array-র সেই ঘর
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   সূত্র ধরি: key % 10 (10 দিয়ে ভাগ করে ভাগশেষ), ঘর 10টি, key 4টি: 23, 47, 51, 88।
+
+   - ধাপ ১: 23 যায় slot 3-এ, 47 slot 7-এ, 51 slot 1-এ, 88 slot 8-এ।
+   - ধাপ ২: 47 আছে কি না? 47 % 10 = 7, সরাসরি slot 7 দেখি। এক ধাপেই পাওয়া গেল।
+   - ধাপ ৩: দাম কী দিলাম? 4টি মানের জন্য 10টি ঘর, 6টি ফাঁকা। এটাই **extra memory**।
+   - ধাপ ৪: ঘর মাত্র 4টি রাখলে (key % 4) 23 আর 47 দুটিই slot 3-এ পড়ত। একে **collision** বলে, তাতে খোঁজা ধীর হয়।
+
+   তাই ফাঁকা জায়গাই দ্রুত হওয়ার দাম।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Arrays-এ যত মান ততটি ঘর রাখলেই চলে। দ্রুত খোঁজার জন্য বাড়তি জায়গা রাখা এর নিয়ম নয়।
+   - (c) Stacks শুধু উপরের মুখে কাজ করে, বাড়তি memory দিয়ে গতি কেনে না।
+   - (d) Queues-ও তাই, কাজ শুধু সামনে আর পেছনে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Hash table-এ search, insert, delete: গড়ে O(1), worst case O(n) (সব key এক slot-এ পড়লে)।
+   - **Load factor** = মান ÷ slot। Java-র `HashMap`-এ default সীমা 0.75, পার হলে table বড় করা হয়।
+   - Collision সামলানোর উপায়: separate chaining, open addressing (linear probing, quadratic probing, double hashing)।
+   - অন্য tradeoff: caching, lookup table, dynamic programming-এর memoization, database index।
 
    </blockquote>
    </details>
@@ -6140,25 +8230,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) O(1 + α).** With separate chaining, a search computes the hash once (the "1") and then walks a chain whose average length is the load factor α.
+   **সঠিক উত্তর: (a) O (1 + α)।** খোঁজার কাজ দুই ভাগে: ঠিক slot-এ পৌঁছানো (1), তারপর সেই slot-এর ছোট list ধরে হাঁটা (গড়ে α)।
 
-   *Separate chaining* is a way to handle *collisions* (two keys hashing to the same slot): every slot holds a linked list, and all keys that land there are stored in that list. The *load factor* α = n / m, where n is the number of keys and m is the number of slots. If the hash function spreads keys evenly (*simple uniform hashing*), each list has about α keys on average.
+   **আগে বেসিকটা বুঝি**
 
-   ![Separate chaining: a 5-slot table where keys 12 and 22 share slot 2 in a linked list](images/data-structure-separate-chaining-example.webp)
-   *Figure: Separate chaining keeps colliding keys in a list at the same slot. Source: GeeksforGeeks.*
+   - **Hash table:** একটি array। **Hash function** নামের সূত্র key থেকে বলে দেয় কোন slot-এ যেতে হবে।
+   - **Collision:** দুটি key একই slot-এ পড়া।
+   - **Separate chaining:** collision হলে সেই slot-এ একটি linked list (chain) রেখে সব key তাতে ঝোলানো।
+   - **Load factor α** = n/m, এখানে n = মোট key, m = মোট slot। অর্থাৎ একটি slot-এ **গড়ে** কয়টি key।
 
-   So a search costs: O(1) to compute the hash and reach the slot, plus O(α) to scan that list. Total: **O(1 + α)**. If α stays constant (for example, the table grows when it fills), search is O(1).
+   ![পাঁচটি slot; slot 2-এ 12, 22, 32 chain হয়ে আছে, slot 0-তে 10, slot 4-এ 24](images/data-structure-separate-chaining-walk-0155.svg)
+   *এখানে hash = key % 5। মোট 5টি key, 5টি slot, তাই α = 5/5 = 1।*
 
-   **Why the other options are wrong**
-   - **(b) O(α²):** nothing is compared pairwise; each key in the chain is checked once.
-   - **(c) O(log α):** chains are plain linked lists, not sorted trees, so there is no halving.
-   - **(d) O(α):** misses the constant cost of computing the hash; when α is near 0 the search still takes O(1), not "zero" time.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
-   - Load factor α = n / m; with chaining α can be greater than 1.
-   - Unsuccessful search (chaining): Θ(1 + α); successful search: Θ(1 + α/2) on average.
-   - Worst case (all keys in one chain): O(n).
-   - Open addressing needs α < 1; expected probes for an unsuccessful search ≈ 1/(1 − α).
+   ছবিতে 32 খুঁজি:
+
+   - ধাপ ১: 32 % 5 = 2, সরাসরি slot 2-এ যাই। Key যত বেশিই হোক এই কাজ একই, তাই **1**।
+   - ধাপ ২: chain ধরে মেলাই: 12, 22, 32। এই অংশ chain-এর দৈর্ঘ্যের উপর নির্ভর করে।
+   - ধাপ ৩: key-গুলো সমানভাবে ছড়ালে একটি chain গড়ে **α** লম্বা।
+   - ধাপ ৪: মোট গড় সময় = 1 + α, তাই O(1 + α)।
+
+   α-কে ছোট ও স্থির রাখলে (দরকারে table বড় করে) এটি O(1) হয়ে যায়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) O(α2), অর্থাৎ α²: এর জন্য chain-এর প্রতিটি key-কে আবার সবগুলোর সঙ্গে মেলাতে হতো। আমরা একবারই হাঁটি।
+   - (c) O(log α) হতো chain-এর জায়গায় balanced tree থাকলে। এখানে সাধারণ linked list।
+   - (d) O(α)-তে slot-এ পৌঁছানোর 1 বাদ পড়েছে। α যদি 0.01 হয়, তবু অন্তত hash হিসাবের সময় লাগবেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Chaining-এ α 1-এর বেশি হতে পারে, কারণ chain লম্বা হতে বাধা নেই।
+   - Key না পাওয়া গেলে পুরো chain হাঁটতে হয়, প্রায় 1 + α। পাওয়া গেলে গড়ে প্রায় 1 + α/2। দুটিই Θ(1 + α)।
+   - Worst case, সব key এক chain-এ: O(n)।
+   - Open addressing-এ key না পাওয়া গেলে গড় probe প্রায় 1/(1 − α)। α = 0.5 হলে 2।
 
    </blockquote>
    </details>
@@ -6175,25 +8281,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 80.** Load factor = number of elements ÷ number of slots = 2000 ÷ 25 = 80.
+   **সঠিক উত্তর: (c) 80।** Load factor মানে একটি slot-এ গড়ে কয়টি element। 2000টি element 25টি slot-এ ভাগ করলে প্রতি slot-এ 80টি।
 
-   The *load factor* (written α) tells how full a hash table is. It is the average number of elements per slot:
+   **আগে বেসিকটা বুঝি**
 
-   $\alpha = \dfrac{n}{m}$, where n = number of stored elements and m = number of slots.
+   - **Hash table:** অনেকগুলো ঘরের একটি table। একটি সূত্র (hash function) ঠিক করে কোন মান কোন ঘরে যাবে।
+   - **Slot:** ওই একেকটি ঘর।
+   - **Load factor (α):** table কতটা বোঝাই, তার মাপ। 25টি bench-এ 2000 জন ছাত্র বসালে প্রতি bench-এ গড়ে কয়জন, প্রশ্নটি ঠিক তা-ই।
 
-   Here n = 2000 and m = 25, so α = 2000 / 25 = **80**. A load factor greater than 1 is possible only with *separate chaining*, where each slot holds a linked list; here each list has 80 elements on average.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong**
-   - **(a) 0.012506:** close to 25 ÷ 2000 = 0.0125, i.e. the formula turned upside down (slots ÷ elements).
-   - **(b) 1.25:** has no valid derivation from these numbers.
-   - **(d) 8000:** not elements ÷ slots; it does not match any correct use of the formula.
+   - ধাপ ১: element, n = 2000।
+   - ধাপ ২: slot, m = 25।
+   - ধাপ ৩: প্রতি slot-এ গড়ে কয়টি, তাই element-কে slot দিয়ে ভাগ:
 
-   **Remember for the exam**
-   - α = n / m.
-   - Separate chaining: α can be > 1; average search time O(1 + α).
-   - Open addressing (linear/quadratic probing, double hashing): α must stay below 1, since each slot holds one key.
-   - Many libraries resize (rehash) the table when α passes about 0.75 (Java `HashMap` default).
-   - Smaller α → fewer collisions, faster search, but more wasted memory.
+   $$\alpha = \frac{n}{m} = \frac{2000}{25} = 80$$
+
+   - ধাপ ৪: উল্টো করে যাচাই: 25 × 80 = 2000। মিলেছে।
+
+   একটি slot-এ 80টি মান কীভাবে থাকে? **Separate chaining**-এ প্রতিটি slot-এ একটি linked list থাকে, তাতে যত ইচ্ছা মান জোড়া যায়। তাই α 1-এর বেশি হওয়া সম্ভব।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 0.012506 হলো উল্টো ভাগের কাছাকাছি: 25/2000 = 0.0125। Slot-কে element দিয়ে ভাগ করার ভুল।
+   - (b) 1.25 এই দুই সংখ্যা থেকে সঠিক কোনো নিয়মে আসে না। সম্ভবত 0.0125-এর দশমিক সরানো ফাঁদ।
+   - (d) 8000 হলো 80-এর 100 গুণ। দশমিকের জায়গা ভুল হলে এমন আসে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - α = element ÷ slot। মনে রাখুন "কয়জন ÷ কয়টি bench"।
+   - Chaining-এ গড়ে খোঁজার সময় O(1 + α)। α = 80 মানে খোঁজা বেশ ধীর, এমন table বড় করা উচিত।
+   - **Open addressing**-এ প্রতি slot-এ একটিই মান, তাই α সর্বোচ্চ 1।
+   - α বাড়লে collision বাড়ে, memory কম লাগে। α কমলে উল্টো।
 
    </blockquote>
    </details>
@@ -6210,27 +8329,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Hash table.** A hash table jumps straight to the slot for a name using a hash function, so lookups take O(1) time on average, which is the fastest of the options.
+   **সঠিক উত্তর: (c) Hash table।** Hash table নাম দেখে সরাসরি ঠিক ঘরে চলে যায়, তালিকা ধরে একে একে খুঁজতে হয় না। তাই access time সবচেয়ে কম।
 
-   A *symbol table* is a data structure the compiler uses to record every identifier (variable, function, class name) with its details, such as type, scope and memory address. The compiler looks things up in it all the time, so access speed matters. In a *hash table* the identifier's name is passed through a *hash function* that gives an array index directly. No scanning is needed, so the average cost of insert and lookup is O(1). This is why most real compilers use hashing for the symbol table.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - **(a) Linear list:** names must be scanned one by one; lookup is O(n).
-   - **(b) Linked list:** the same O(n) scanning cost, plus pointer overhead.
-   - **(d) Self-organizing list:** moves recently used names toward the front, which helps a little in practice, but the worst case is still O(n).
+   **Compiler** আপনার লেখা code-কে machine-এর ভাষায় বদলায়। `int total = 5;` পড়ে তাকে মনে রাখতে হয় যে `total` নামে একটি `int` আছে। এই মনে রাখার খাতাই **symbol table**।
 
-   **Remember for the exam**
-
-   | Symbol table implementation | Insert | Lookup |
+   | নাম | Type | Scope |
    |---|---|---|
-   | Linear list (unsorted array) | O(1) | O(n) |
-   | Linked list | O(1) | O(n) |
-   | Self-organizing list | O(1) | O(n) worst, better on average |
-   | Binary search tree | O(log n) avg | O(log n) avg |
-   | Hash table | O(1) avg | O(1) avg |
+   | `total` | int | main |
+   | `rate` | float | main |
+   | `add` | function | global |
 
-   - The symbol table is used by almost every phase of the compiler, from lexical analysis to code generation.
-   - Scope handling is often done with a stack of hash tables, one per block.
+   Code-এ যতবার `total` আসে, compiler ততবার এই খাতা দেখে। তাই **access time** (একটি নাম খুঁজে পেতে সময়) কম হওয়া জরুরি।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ধরুন খাতায় 1000টি নাম আছে:
+
+   - ধাপ ১: list-এ রাখলে একটি একটি করে মেলাতে হয়। গড়ে প্রায় 500 বার, worst case-এ 1000 বার। সময় O(n)।
+   - ধাপ ২: hash table-এ **hash function** নামটি থেকেই ঘরের নম্বর হিসাব করে। যেমন `total` থেকে এল 37, সোজা 37 নম্বর ঘরে যাই। গড় সময় O(1)।
+   - ধাপ ৩: নাম 1000 হোক বা 10000, table যথেষ্ট বড় রাখলে সময় প্রায় একই। তাই Hash table।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Linear list বানানো সহজ, কিন্তু খোঁজা O(n)।
+   - (b) Linked list-এও `head` থেকে হাঁটতে হয়, O(n)।
+   - (d) Self-organizing list বেশি ব্যবহৃত নামকে সামনে এনে রাখে। তাতে কিছুটা লাভ হয়, কিন্তু worst case তবু O(n)।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Symbol table যা দিয়ে | নাম খোঁজা |
+   |---|---|
+   | Linear list, linked list | O(n) |
+   | Self-organizing list | worst O(n), সাধারণত কিছুটা ভালো |
+   | Balanced search tree | O(log n) |
+   | Hash table | গড়ে O(1), worst O(n) |
+
+   - Symbol table-এ থাকে নাম, type, scope, memory-র অবস্থান ইত্যাদি।
+   - Compiler-এর প্রায় সব phase এটি ব্যবহার করে।
+   - Hash table-এর অসুবিধা: বাড়তি memory লাগে, আর বানানো list-এর চেয়ে জটিল।
 
    </blockquote>
    </details>

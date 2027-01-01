@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="370" viewBox="0 0 760 370" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="760" height="370" fill="#ffffff"/>
+<path d="M380 45L210 125" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M380 45L550 125" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M210 125L110 215" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M210 125L310 215" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M550 125L650 215" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M310 215L240 305" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M310 215L380 305" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M650 215L570 305" fill="none" stroke="#475569" stroke-width="2.5"/>
+<circle cx="380" cy="45" r="26" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/><text x="380" y="52" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">10</text>
+<text x="413" y="32" font-size="18" fill="#b91c1c" text-anchor="start" font-weight="bold">(9)</text>
+<circle cx="210" cy="125" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="210" y="132" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">3</text>
+<text x="177" y="112" font-size="18" fill="#b91c1c" text-anchor="end" font-weight="bold">(5)</text>
+<circle cx="550" cy="125" r="26" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/><text x="550" y="132" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">13</text>
+<text x="583" y="112" font-size="18" fill="#b91c1c" text-anchor="start" font-weight="bold">(8)</text>
+<circle cx="110" cy="215" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="110" y="222" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">2</text>
+<text x="77" y="202" font-size="18" fill="#b91c1c" text-anchor="end" font-weight="bold">(1)</text>
+<circle cx="310" cy="215" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="310" y="222" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">7</text>
+<text x="343" y="202" font-size="18" fill="#b91c1c" text-anchor="start" font-weight="bold">(4)</text>
+<circle cx="650" cy="215" r="26" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/><text x="650" y="222" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">18</text>
+<text x="683" y="202" font-size="18" fill="#b91c1c" text-anchor="start" font-weight="bold">(7)</text>
+<circle cx="240" cy="305" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="240" y="312" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">4</text>
+<text x="207" y="292" font-size="18" fill="#b91c1c" text-anchor="end" font-weight="bold">(2)</text>
+<circle cx="380" cy="305" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="380" y="312" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">8</text>
+<text x="413" y="292" font-size="18" fill="#b91c1c" text-anchor="start" font-weight="bold">(3)</text>
+<circle cx="570" cy="305" r="26" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/><text x="570" y="312" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">15</text>
+<text x="537" y="292" font-size="18" fill="#b91c1c" text-anchor="end" font-weight="bold">(6)</text>
+<text x="380" y="358" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">postorder: 2, 4, 8, 7, 3, 15, 18, 13, 10</text>
+</svg>

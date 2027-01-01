@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="330" viewBox="0 0 860 330" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="860" height="330" fill="#ffffff"/>
+<text x="430" y="32" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">কোনটার আগে কোনটা পড়তে হবে</text>
+<line x1="215.0" y1="100.0" x2="333.5" y2="100.0" stroke="#1c2434" stroke-width="2.5"/>
+<path d="M345.0 100.0L330.5 107.5L330.5 92.5Z" fill="#1c2434"/>
+<line x1="515.0" y1="108.0" x2="633.8" y2="137.3" stroke="#1c2434" stroke-width="2.5"/>
+<path d="M645.0 140.0L629.1 143.8L632.7 129.3Z" fill="#1c2434"/>
+<line x1="515.0" y1="192.0" x2="633.8" y2="164.6" stroke="#1c2434" stroke-width="2.5"/>
+<path d="M645.0 162.0L632.6 172.6L629.2 158.0Z" fill="#1c2434"/>
+<rect x="45" y="74" width="170" height="52" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="130" y="107" font-size="19" fill="#1c2434" text-anchor="middle">C Programming</text>
+<rect x="345" y="74" width="170" height="52" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="430" y="107" font-size="19" fill="#1c2434" text-anchor="middle">Data Structure</text>
+<rect x="645" y="124" width="170" height="52" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="730" y="157" font-size="19" fill="#1c2434" text-anchor="middle">Algorithm</text>
+<rect x="345" y="174" width="170" height="52" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="430" y="207" font-size="19" fill="#1c2434" text-anchor="middle">Math</text>
+<text x="430" y="268" font-size="19" fill="#15803d" text-anchor="middle" font-weight="bold">একটি topological order:</text>
+<text x="430" y="302" font-size="20" fill="#15803d" text-anchor="middle">C Programming, Math, Data Structure, Algorithm</text>
+</svg>

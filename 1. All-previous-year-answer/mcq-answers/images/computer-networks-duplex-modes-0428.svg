@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="330" viewBox="0 0 820 330" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="820" height="330" fill="#ffffff"/>
+<text x="15" y="68" font-size="18" fill="#2563eb" text-anchor="start" font-weight="bold">Simplex</text>
+<rect x="150" y="30" width="70" height="60" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<rect x="500" y="30" width="70" height="60" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="185" y="67" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">A</text>
+<text x="535" y="67" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">B</text>
+<text x="590" y="68" font-size="17" fill="#111827" text-anchor="start">keyboard → computer</text>
+<line x1="222" y1="60" x2="487.0" y2="60.0" stroke="#2563eb" stroke-width="3"/>
+<polygon points="498,60 487.0,66.0 487.0,54.0" fill="#2563eb"/>
+<text x="15" y="168" font-size="18" fill="#ea580c" text-anchor="start" font-weight="bold">Half-duplex</text>
+<rect x="150" y="130" width="70" height="60" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<rect x="500" y="130" width="70" height="60" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="185" y="167" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">A</text>
+<text x="535" y="167" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">B</text>
+<text x="590" y="168" font-size="17" fill="#111827" text-anchor="start">walkie-talkie: পালা করে</text>
+<line x1="222" y1="148" x2="487.0" y2="148.0" stroke="#ea580c" stroke-width="3"/>
+<polygon points="498,148 487.0,154.0 487.0,142.0" fill="#ea580c"/>
+<line x1="498" y1="174" x2="235" y2="174" stroke="#ea580c" stroke-width="3" stroke-dasharray="9 7"/>
+<line x1="240" y1="174" x2="233.0" y2="174.0" stroke="#ea580c" stroke-width="3"/>
+<polygon points="222,174 233.0,168.0 233.0,180.0" fill="#ea580c"/>
+<text x="15" y="268" font-size="18" fill="#16a34a" text-anchor="start" font-weight="bold">Full-duplex</text>
+<rect x="150" y="230" width="70" height="60" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<rect x="500" y="230" width="70" height="60" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="185" y="267" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">A</text>
+<text x="535" y="267" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">B</text>
+<text x="590" y="268" font-size="17" fill="#111827" text-anchor="start">phone: একসাথে দুদিকে</text>
+<line x1="222" y1="248" x2="487.0" y2="248.0" stroke="#16a34a" stroke-width="4"/>
+<polygon points="498,248 487.0,254.0 487.0,242.0" fill="#16a34a"/>
+<line x1="498" y1="274" x2="233.0" y2="274.0" stroke="#16a34a" stroke-width="4"/>
+<polygon points="222,274 233.0,268.0 233.0,280.0" fill="#16a34a"/></svg>

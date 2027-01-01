@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="250" viewBox="0 0 880 250" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="880" height="250" fill="#ffffff"/><rect x="10" y="80" width="195" height="80" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="107.5" y="114.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Neighbor table</text>
+<text x="107.5" y="138.0" font-size="16" fill="#111827" text-anchor="middle">পাশের router কারা</text>
+<rect x="240" y="80" width="195" height="80" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="337.5" y="114.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Topology table</text>
+<text x="337.5" y="138.0" font-size="16" fill="#111827" text-anchor="middle">পুরো map (LSDB)</text>
+<rect x="470" y="80" width="160" height="80" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="550.0" y="114.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Dijkstra (SPF)</text>
+<text x="550.0" y="138.0" font-size="16" fill="#111827" text-anchor="middle">হিসাব</text>
+<rect x="675" y="80" width="195" height="80" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="772.5" y="114.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Routing table</text>
+<text x="772.5" y="138.0" font-size="16" fill="#111827" text-anchor="middle">সবচেয়ে ভালো পথ</text>
+<line x1="206" y1="120" x2="230.0" y2="120.0" stroke="#6b7280" stroke-width="2.5"/>
+<polygon points="238,120 227.0,126.0 227.0,114.0" fill="#6b7280"/>
+<line x1="436" y1="120" x2="460.0" y2="120.0" stroke="#6b7280" stroke-width="2.5"/>
+<polygon points="468,120 457.0,126.0 457.0,114.0" fill="#6b7280"/>
+<line x1="631" y1="120" x2="665.0" y2="120.0" stroke="#16a34a" stroke-width="2.5"/>
+<polygon points="673,120 662.0,126.0 662.0,114.0" fill="#16a34a"/>
+<text x="107" y="60" font-size="16" fill="#111827" text-anchor="middle">Hello packet</text>
+<text x="337" y="60" font-size="16" fill="#111827" text-anchor="middle">LSA</text>
+<text x="337" y="195" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">input</text>
+<text x="772" y="195" font-size="18" fill="#16a34a" text-anchor="middle" font-weight="bold">output</text></svg>

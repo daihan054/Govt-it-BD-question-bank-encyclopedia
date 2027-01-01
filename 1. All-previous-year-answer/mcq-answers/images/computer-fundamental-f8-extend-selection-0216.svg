@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="340" viewBox="0 0 720 340" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="720" height="340" fill="#ffffff"/>
+<rect x="15" y="15" width="690" height="310" rx="12" fill="#f8fafc" stroke="#64748b" stroke-width="2.5"/>
+<rect x="55" y="65" width="610" height="240" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="2.5"/>
+<rect x="95" y="115" width="530" height="170" rx="12" fill="#bbf7d0" stroke="#15803d" stroke-width="4"/>
+<rect x="225" y="175" width="270" height="85" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.5"/>
+<g font-size="21" text-anchor="middle" fill="#1c2434">
+<text x="360" y="48">5 বার: document</text>
+<text x="360" y="98">4 বার: paragraph</text>
+<text x="360" y="153" font-weight="bold" fill="#14532d">3 বার: sentence</text>
+<text x="360" y="225">2 বার: word</text>
+</g>
+</svg>

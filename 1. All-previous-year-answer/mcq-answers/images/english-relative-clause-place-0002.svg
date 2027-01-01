@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="200" viewBox="0 0 680 200" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="680" height="200" fill="#ffffff"/>
+<rect x="20" y="80" width="150" height="54" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="95" y="114" font-size="20" text-anchor="middle" fill="#111827">The man</text>
+<rect x="186" y="80" width="300" height="54" rx="8" fill="#fef08a" stroke="#ca8a04" stroke-width="2"/>
+<text x="336" y="114" font-size="20" text-anchor="middle" fill="#111827">who stole my bag</text>
+<rect x="502" y="80" width="150" height="54" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="577" y="114" font-size="20" text-anchor="middle" fill="#111827">was tall</text>
+<path d="M336 78 V48 H95 V68" fill="none" stroke="#ca8a04" stroke-width="3"/>
+<path d="M87 64 L95 78 L103 64 Z" fill="#ca8a04"/>
+<text x="215" y="34" font-size="18" text-anchor="middle" fill="#854d0e">কোন লোক? তার পরিচয়</text>
+<text x="95" y="166" font-size="17" text-anchor="middle" fill="#1d4ed8">noun</text>
+<text x="336" y="166" font-size="17" text-anchor="middle" fill="#854d0e">relative clause</text>
+<text x="577" y="166" font-size="17" text-anchor="middle" fill="#15803d">মূল খবর</text>
+</svg>

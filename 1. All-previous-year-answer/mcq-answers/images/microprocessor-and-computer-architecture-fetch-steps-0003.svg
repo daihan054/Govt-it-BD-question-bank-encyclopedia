@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="466" viewBox="0 0 640 466" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="640" height="466" fill="#ffffff"/>
+<text x="320" y="34" font-size="24" fill="#1c2434" text-anchor="middle" font-weight="bold">Fetch cycle</text>
+<rect x="40" y="54" width="560" height="56" rx="8" fill="#bbf7d0" stroke="#15803d" stroke-width="4"/>
+<text x="75" y="90" font-size="24" fill="#15803d" text-anchor="middle" font-weight="bold">1</text>
+<text x="190" y="90" font-size="22" fill="#1c2434" text-anchor="middle" font-weight="bold">PC → MAR</text>
+<text x="440" y="89" font-size="20" fill="#1c2434" text-anchor="middle">address যায় MAR-এ</text>
+<path d="M320 112V125" stroke="#475569" stroke-width="4" fill="none"/><path d="M311 123L320 137L329 123Z" fill="#475569"/>
+<rect x="40" y="138" width="560" height="56" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="75" y="174" font-size="24" fill="#1d4ed8" text-anchor="middle" font-weight="bold">2</text>
+<text x="190" y="174" font-size="22" fill="#1c2434" text-anchor="middle" font-weight="bold">Memory read</text>
+<text x="440" y="173" font-size="20" fill="#1c2434" text-anchor="middle">read signal যায়</text>
+<path d="M320 196V209" stroke="#475569" stroke-width="4" fill="none"/><path d="M311 207L320 221L329 207Z" fill="#475569"/>
+<rect x="40" y="222" width="560" height="56" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="75" y="258" font-size="24" fill="#1d4ed8" text-anchor="middle" font-weight="bold">3</text>
+<text x="190" y="258" font-size="22" fill="#1c2434" text-anchor="middle" font-weight="bold">Memory → MDR</text>
+<text x="440" y="257" font-size="20" fill="#1c2434" text-anchor="middle">instruction আসে MDR-এ</text>
+<path d="M320 280V293" stroke="#475569" stroke-width="4" fill="none"/><path d="M311 291L320 305L329 291Z" fill="#475569"/>
+<rect x="40" y="306" width="560" height="56" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="75" y="342" font-size="24" fill="#1d4ed8" text-anchor="middle" font-weight="bold">4</text>
+<text x="190" y="342" font-size="22" fill="#1c2434" text-anchor="middle" font-weight="bold">MDR → IR</text>
+<text x="440" y="341" font-size="20" fill="#1c2434" text-anchor="middle">instruction বসে IR-এ</text>
+<path d="M320 364V377" stroke="#475569" stroke-width="4" fill="none"/><path d="M311 375L320 389L329 375Z" fill="#475569"/>
+<rect x="40" y="390" width="560" height="56" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="75" y="426" font-size="24" fill="#1d4ed8" text-anchor="middle" font-weight="bold">5</text>
+<text x="190" y="426" font-size="22" fill="#1c2434" text-anchor="middle" font-weight="bold">PC + 1</text>
+<text x="440" y="425" font-size="20" fill="#1c2434" text-anchor="middle">PC পরেরটি দেখায়</text>
+</svg>

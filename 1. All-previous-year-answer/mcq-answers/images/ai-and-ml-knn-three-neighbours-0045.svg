@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="760" height="400" fill="#fff"/>
+<line x1="50" y1="360" x2="490" y2="360" stroke="#475569" stroke-width="2"/>
+<line x1="50" y1="30" x2="50" y2="360" stroke="#475569" stroke-width="2"/>
+<text x="270" y="386" font-size="16" fill="#0f172a" text-anchor="middle">ওজন</text>
+<text x="60" y="44" font-size="16" fill="#0f172a">মিষ্টি</text>
+<circle cx="250" cy="200" r="85" fill="#fef9c3" stroke="#ca8a04" stroke-width="2" stroke-dasharray="7 5"/>
+<g fill="#2563eb"><circle cx="100" cy="300" r="12"/><circle cx="140" cy="250" r="12"/><circle cx="110" cy="215" r="12"/><circle cx="160" cy="320" r="12"/><circle cx="200" cy="235" r="12"/></g>
+<g fill="#ea580c"><rect x="284" y="164" width="23" height="23"/><rect x="264" y="228" width="23" height="23"/><rect x="380" y="80" width="23" height="23"/><rect x="420" y="130" width="23" height="23"/><rect x="350" y="120" width="23" height="23"/></g>
+<path d="M250 183 l5 12 13 1 -10 8 3 13 -11 -7 -11 7 3 -13 -10 -8 13 -1 z" fill="#16a34a" stroke="#14532d" stroke-width="1.5"/>
+<circle cx="540" cy="70" r="11" fill="#2563eb"/>
+<text x="565" y="76" font-size="17" fill="#0f172a">Class A</text>
+<rect x="529" y="100" width="22" height="22" fill="#ea580c"/>
+<text x="565" y="117" font-size="17" fill="#0f172a">Class B</text>
+<path d="M540 141 l5 12 13 1 -10 8 3 13 -11 -7 -11 7 3 -13 -10 -8 13 -1 z" fill="#16a34a"/>
+<text x="565" y="164" font-size="17" fill="#0f172a">নতুন point</text>
+<rect x="520" y="200" width="220" height="130" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="630" y="230" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">k = 3</text>
+<text x="630" y="260" font-size="17" fill="#0f172a" text-anchor="middle">B পেল 2 vote</text>
+<text x="630" y="286" font-size="17" fill="#0f172a" text-anchor="middle">A পেল 1 vote</text>
+<text x="630" y="315" font-size="17" fill="#14532d" text-anchor="middle" font-weight="bold">ফল: Class B</text>
+</svg>

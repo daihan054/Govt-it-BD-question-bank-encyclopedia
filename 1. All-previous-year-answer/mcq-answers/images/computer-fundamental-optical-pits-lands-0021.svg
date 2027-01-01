@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="290" viewBox="0 0 760 290" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="760" height="290" fill="#ffffff"/>
+<path d="M30 180 L30 180 L130 180 L130 210 L200 210 L200 180 L300 180 L300 210 L350 210 L350 180 L470 180 L470 210 L560 210 L560 180 L720 180 L720 245 L30 245 Z" fill="#e5e7eb" stroke="#374151" stroke-width="2.5"/><line x1="250" y1="60" x2="250.0" y2="172.0" stroke="#dc2626" stroke-width="2.5"/><polygon points="250.0,178.0 254.8,168.1 245.2,168.1" fill="#dc2626"/>
+<text x="250" y="48" font-size="17" fill="#dc2626" text-anchor="middle" font-weight="bold">Laser: land-এ</text>
+<line x1="515" y1="60" x2="515.0" y2="202.0" stroke="#dc2626" stroke-width="2.5"/><polygon points="515.0,208.0 519.8,198.1 510.2,198.1" fill="#dc2626"/>
+<text x="515" y="48" font-size="17" fill="#dc2626" text-anchor="middle" font-weight="bold">Laser: pit-এ</text>
+<text x="330" y="115" font-size="16" fill="#111827" text-anchor="middle">আলো ভালো ফেরে</text>
+<text x="600" y="115" font-size="16" fill="#111827" text-anchor="middle">আলো কম ফেরে</text>
+<text x="410" y="170" font-size="17" fill="#16a34a" text-anchor="middle" font-weight="bold">land</text>
+<text x="640" y="170" font-size="17" fill="#16a34a" text-anchor="middle" font-weight="bold">land</text>
+<text x="165" y="232" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">pit</text>
+<text x="325" y="232" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">pit</text>
+<text x="515" y="232" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">pit</text>
+<text x="375" y="275" font-size="16" fill="#111827" text-anchor="middle">Disc-এর track পাশ থেকে দেখলে</text>
+</svg>

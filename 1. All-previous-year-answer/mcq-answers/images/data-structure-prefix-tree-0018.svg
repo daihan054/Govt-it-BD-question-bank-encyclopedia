@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="480" viewBox="0 0 860 480" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="860" height="480" fill="#ffffff"/>
+<path d="M400 50L190 140" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M400 50L610 140" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M190 140L100 230" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M190 140L280 230" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M610 140L480 230" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M610 140L730 230" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M280 230L220 325" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M280 230L340 325" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M480 230L420 325" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M480 230L540 325" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M730 230L660 325" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M730 230L800 325" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M660 325L600 420" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M660 325L720 420" fill="none" stroke="#475569" stroke-width="2.5"/>
+<circle cx="400" cy="50" r="26" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/>
+<text x="400" y="57.0" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">*</text>
+<text x="434" y="38" font-size="20" fill="#15803d" text-anchor="start" font-weight="bold">= 2</text>
+<circle cx="190" cy="140" r="26" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="190" y="147.0" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">+</text>
+<text x="156" y="128" font-size="20" fill="#1d4ed8" text-anchor="end" font-weight="bold">= 3</text>
+<circle cx="610" cy="140" r="26" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="610" y="147.0" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">/</text>
+<text x="644" y="128" font-size="20" fill="#1d4ed8" text-anchor="start" font-weight="bold">= 2/3</text>
+<circle cx="100" cy="230" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/>
+<text x="100" y="237.0" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="280" cy="230" r="26" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="280" y="237.0" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">−</text>
+<text x="314" y="218" font-size="20" fill="#1d4ed8" text-anchor="start" font-weight="bold">= 1</text>
+<circle cx="480" cy="230" r="26" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="480" y="237.0" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">−</text>
+<text x="446" y="218" font-size="20" fill="#1d4ed8" text-anchor="end" font-weight="bold">= 2</text>
+<circle cx="730" cy="230" r="26" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="730" y="237.0" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">+</text>
+<text x="764" y="218" font-size="20" fill="#1d4ed8" text-anchor="start" font-weight="bold">= 3</text>
+<circle cx="220" cy="325" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/>
+<text x="220" y="332.0" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="340" cy="325" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/>
+<text x="340" y="332.0" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="420" cy="325" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/>
+<text x="420" y="332.0" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">4</text>
+<circle cx="540" cy="325" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/>
+<text x="540" y="332.0" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="660" cy="325" r="26" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="660" y="332.0" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">−</text>
+<text x="626" y="313" font-size="20" fill="#1d4ed8" text-anchor="end" font-weight="bold">= 2</text>
+<circle cx="800" cy="325" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/>
+<text x="800" y="332.0" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="600" cy="420" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/>
+<text x="600" y="427.0" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">5</text>
+<circle cx="720" cy="420" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/>
+<text x="720" y="427.0" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">3</text>
+<text x="30" y="468" font-size="18" fill="#1c2434" text-anchor="start">কমলা = operator, নীল = number, পাশে ওই অংশের মান</text>
+</svg>

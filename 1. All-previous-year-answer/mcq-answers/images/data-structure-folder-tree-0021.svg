@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="760" height="330" fill="#ffffff"/>
+<path d="M380 72L200 133" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M380 72L560 133" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M200 177L110 238" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M200 177L290 238" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M560 177L560 238" fill="none" stroke="#475569" stroke-width="2.5"/>
+<rect x="312" y="27" width="136" height="46" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="380.0" y="56.65" font-size="19" fill="#1c2434" text-anchor="middle" font-weight="bold">Documents</text>
+<rect x="132" y="132" width="136" height="46" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="200.0" y="161.65" font-size="19" fill="#1c2434" text-anchor="middle" font-weight="bold">Job</text>
+<rect x="492" y="132" width="136" height="46" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="560.0" y="161.65" font-size="19" fill="#1c2434" text-anchor="middle" font-weight="bold">Photos</text>
+<rect x="42" y="237" width="136" height="46" rx="6" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="110.0" y="266.65" font-size="19" fill="#1c2434" text-anchor="middle" font-weight="bold">CV</text>
+<rect x="222" y="237" width="136" height="46" rx="6" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="290.0" y="266.65" font-size="19" fill="#1c2434" text-anchor="middle" font-weight="bold">Admit</text>
+<rect x="492" y="237" width="136" height="46" rx="6" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="560.0" y="266.65" font-size="19" fill="#1c2434" text-anchor="middle" font-weight="bold">Eid</text>
+<text x="470" y="56" font-size="18" fill="#15803d" text-anchor="start" font-weight="bold">root</text>
+<text x="118" y="161" font-size="18" fill="#1c2434" text-anchor="middle"></text>
+<text x="650" y="161" font-size="18" fill="#1d4ed8" text-anchor="start" font-weight="bold">child</text>
+<text x="650" y="266" font-size="18" fill="#c2410c" text-anchor="start" font-weight="bold">leaf</text>
+<text x="380" y="316" font-size="19" fill="#1c2434" text-anchor="middle">উপরে একটি root, নিচে স্তরে স্তরে child</text>
+</svg>

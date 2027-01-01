@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="330" viewBox="0 0 860 330" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="860" height="330" fill="#ffffff"/>
+<text x="210" y="35" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">Set: bit 1 হবে 1</text>
+<text x="140" y="93" font-size="18" fill="#111827" text-anchor="end">x = 5</text>
+<rect x="155" y="65" width="48" height="40" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="179" y="93" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">0</text>
+<rect x="207" y="65" width="48" height="40" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="231" y="93" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">1</text>
+<rect x="259" y="65" width="48" height="40" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="283" y="93" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">0</text>
+<rect x="311" y="65" width="48" height="40" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="335" y="93" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">1</text>
+<text x="140" y="155" font-size="18" fill="#111827" text-anchor="end">1 &lt;&lt; 1</text>
+<rect x="155" y="127" width="48" height="40" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="179" y="155" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">0</text>
+<rect x="207" y="127" width="48" height="40" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="231" y="155" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">0</text>
+<rect x="259" y="127" width="48" height="40" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="283" y="155" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">1</text>
+<rect x="311" y="127" width="48" height="40" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="335" y="155" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">0</text>
+<text x="140" y="233" font-size="18" fill="#111827" text-anchor="end">OR ( | ) = 7</text>
+<rect x="155" y="205" width="48" height="40" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="179" y="233" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">0</text>
+<rect x="207" y="205" width="48" height="40" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="231" y="233" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">1</text>
+<rect x="259" y="205" width="48" height="40" rx="6" fill="#bbf7d0" stroke="#16a34a" stroke-width="2"/>
+<text x="283" y="233" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">1</text>
+<rect x="311" y="205" width="48" height="40" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="335" y="233" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">1</text>
+<line x1="150" y1="187" x2="365" y2="187" stroke="#374151" stroke-width="3"/>
+<text x="640" y="35" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">Reset: bit 0 হবে 0</text>
+<text x="570" y="93" font-size="18" fill="#111827" text-anchor="end">x = 7</text>
+<rect x="585" y="65" width="48" height="40" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="609" y="93" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">0</text>
+<rect x="637" y="65" width="48" height="40" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="661" y="93" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">1</text>
+<rect x="689" y="65" width="48" height="40" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="713" y="93" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">1</text>
+<rect x="741" y="65" width="48" height="40" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="765" y="93" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">1</text>
+<text x="570" y="155" font-size="18" fill="#111827" text-anchor="end">~(1 &lt;&lt; 0)</text>
+<rect x="585" y="127" width="48" height="40" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="609" y="155" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">1</text>
+<rect x="637" y="127" width="48" height="40" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="661" y="155" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">1</text>
+<rect x="689" y="127" width="48" height="40" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="713" y="155" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">1</text>
+<rect x="741" y="127" width="48" height="40" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="765" y="155" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">0</text>
+<text x="570" y="233" font-size="18" fill="#111827" text-anchor="end">AND (&amp;) = 6</text>
+<rect x="585" y="205" width="48" height="40" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="609" y="233" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">0</text>
+<rect x="637" y="205" width="48" height="40" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="661" y="233" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">1</text>
+<rect x="689" y="205" width="48" height="40" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="713" y="233" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">1</text>
+<rect x="741" y="205" width="48" height="40" rx="6" fill="#bbf7d0" stroke="#16a34a" stroke-width="2"/>
+<text x="765" y="233" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">0</text>
+<line x1="580" y1="187" x2="795" y2="187" stroke="#374151" stroke-width="3"/>
+<text x="430" y="300" font-size="18" fill="#111827" text-anchor="middle">রঙিন ঘর বদলানোর bit, বাকি bit আগের মতোই থাকে</text></svg>

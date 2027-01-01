@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="380" viewBox="0 0 800 380" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="18" text-anchor="middle">
+<rect width="800" height="380" fill="#fff"/>
+<text x="200" y="34" font-size="21" font-weight="bold" fill="#15803d">সঠিক polarity</text>
+<text x="600" y="34" font-size="21" font-weight="bold" fill="#b91c1c">ভুল polarity</text>
+<line x1="400" y1="20" x2="400" y2="360" stroke="#cbd5e1" stroke-width="2"/>
+<g fill="none" stroke="#334155" stroke-width="3">
+<path d="M90 140V70H310V140M90 230V290H310V230"/>
+<path d="M490 140V70H710V140M490 230V290H710V230"/></g>
+<g stroke="#15803d" stroke-width="3" fill="#dcfce7"><rect x="40" y="140" width="100" height="90" rx="8"/><rect x="260" y="140" width="100" height="90" rx="8"/></g>
+<g stroke="#b91c1c" stroke-width="3" fill="#fee2e2"><rect x="440" y="140" width="100" height="90" rx="8"/><rect x="660" y="140" width="100" height="90" rx="8"/></g>
+<g font-weight="bold"><text x="90" y="180">T1</text><text x="310" y="180">T2</text><text x="490" y="180">T1</text><text x="710" y="180">T2</text></g>
+<text x="90" y="206">230 V</text><text x="310" y="206">230 V</text><text x="490" y="206">230 V</text><text x="710" y="206">230 V</text>
+<g font-size="28" font-weight="bold"><g fill="#dc2626"><text x="70" y="128">+</text><text x="330" y="128">+</text><text x="470" y="128">+</text><text x="730" y="256">+</text></g>
+<g fill="#2563eb"><text x="70" y="258">−</text><text x="330" y="258">−</text><text x="470" y="258">−</text><text x="730" y="128">−</text></g></g>
+<text x="200" y="326">loop-এ voltage: 230 − 230 = 0 V</text>
+<text x="200" y="354" fill="#15803d" font-weight="bold">বাড়তি current নেই</text>
+<text x="600" y="326">loop-এ voltage: 230 + 230 = 460 V</text>
+<text x="600" y="354" fill="#b91c1c" font-weight="bold">short circuit</text>
+</svg>

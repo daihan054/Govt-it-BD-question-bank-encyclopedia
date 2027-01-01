@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="380" viewBox="0 0 760 380" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="18">
+<rect width="760" height="380" fill="#ffffff"/>
+<rect x="15" y="15" width="730" height="350" rx="24" fill="#fff3e0" stroke="#e65100" stroke-width="2"/>
+<text x="380" y="46" text-anchor="middle" font-weight="bold">Internet: সবাই</text>
+<rect x="75" y="65" width="610" height="280" rx="24" fill="#c8e6c9" stroke="#2e7d32" stroke-width="4"/>
+<text x="380" y="97" text-anchor="middle" font-weight="bold">Extranet: কর্মী + অনুমতি পাওয়া বাইরের লোক</text>
+<text x="380" y="126" text-anchor="middle">supplier, business partner</text>
+<rect x="175" y="150" width="410" height="170" rx="24" fill="#bbdefb" stroke="#1565c0" stroke-width="2"/>
+<text x="380" y="230" text-anchor="middle" font-weight="bold">Intranet: শুধু নিজের কর্মী</text>
+</svg>

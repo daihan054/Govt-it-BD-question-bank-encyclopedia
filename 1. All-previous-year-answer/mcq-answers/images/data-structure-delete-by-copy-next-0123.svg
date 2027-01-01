@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="350" viewBox="0 0 800 350" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="800" height="350" fill="#fff"/>
+<text x="20" y="28" font-size="18" fill="#1d4ed8" text-anchor="start" font-weight="bold">শুরুতে: 20 মুছতে হবে</text>
+<rect x="40" y="60" width="52" height="44" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="66.0" y="87.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">10</text>
+<rect x="92" y="60" width="48" height="44" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="116.0" y="87.6" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold"></text>
+<rect x="230" y="60" width="52" height="44" rx="0" fill="#fecaca" stroke="#475569" stroke-width="1.5"/>
+<text x="256.0" y="87.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">20</text>
+<rect x="282" y="60" width="48" height="44" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="306.0" y="87.6" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold"></text>
+<rect x="420" y="60" width="52" height="44" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="446.0" y="87.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">30</text>
+<rect x="472" y="60" width="48" height="44" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="496.0" y="87.6" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold"></text>
+<rect x="610" y="60" width="52" height="44" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="636.0" y="87.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">40</text>
+<rect x="662" y="60" width="48" height="44" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="686.0" y="87.6" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold"></text>
+<text x="256" y="48" font-size="18" fill="#b91c1c" text-anchor="middle" font-weight="bold">Q</text>
+<path d="M228.0 82.0 L218.3 76.7 L218.3 87.3 z" fill="#475569"/>
+<line x1="116" y1="82" x2="220.0" y2="82.0" stroke="#475569" stroke-width="2"/>
+<path d="M418.0 82.0 L408.3 76.7 L408.3 87.3 z" fill="#475569"/>
+<line x1="306" y1="82" x2="410.0" y2="82.0" stroke="#475569" stroke-width="2"/>
+<path d="M608.0 82.0 L598.3 76.7 L598.3 87.3 z" fill="#475569"/>
+<line x1="496" y1="82" x2="600.0" y2="82.0" stroke="#475569" stroke-width="2"/>
+<text x="20" y="150" font-size="18" fill="#1d4ed8" text-anchor="start" font-weight="bold">ধাপ ১: পরের node-এর data (30) Q-এর node-এ copy</text>
+<rect x="40" y="166" width="52" height="44" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="66.0" y="193.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">10</text>
+<rect x="92" y="166" width="48" height="44" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="116.0" y="193.6" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold"></text>
+<rect x="230" y="166" width="52" height="44" rx="0" fill="#bbf7d0" stroke="#475569" stroke-width="1.5"/>
+<text x="256.0" y="193.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">30</text>
+<rect x="282" y="166" width="48" height="44" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="306.0" y="193.6" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold"></text>
+<rect x="420" y="166" width="52" height="44" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="446.0" y="193.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">30</text>
+<rect x="472" y="166" width="48" height="44" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="496.0" y="193.6" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold"></text>
+<rect x="610" y="166" width="52" height="44" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="636.0" y="193.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">40</text>
+<rect x="662" y="166" width="48" height="44" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="686.0" y="193.6" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold"></text>
+<path d="M228.0 188.0 L218.3 182.7 L218.3 193.3 z" fill="#475569"/>
+<line x1="116" y1="188" x2="220.0" y2="188.0" stroke="#475569" stroke-width="2"/>
+<path d="M418.0 188.0 L408.3 182.7 L408.3 193.3 z" fill="#475569"/>
+<line x1="306" y1="188" x2="410.0" y2="188.0" stroke="#475569" stroke-width="2"/>
+<path d="M608.0 188.0 L598.3 182.7 L598.3 193.3 z" fill="#475569"/>
+<line x1="496" y1="188" x2="600.0" y2="188.0" stroke="#475569" stroke-width="2"/>
+<text x="20" y="252" font-size="18" fill="#1d4ed8" text-anchor="start" font-weight="bold">ধাপ ২: পরের node-টি বাদ, Q-এর next এখন 40-এ</text>
+<rect x="40" y="290" width="52" height="44" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="66.0" y="317.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">10</text>
+<rect x="92" y="290" width="48" height="44" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="116.0" y="317.6" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold"></text>
+<rect x="230" y="290" width="52" height="44" rx="0" fill="#bbf7d0" stroke="#475569" stroke-width="1.5"/>
+<text x="256.0" y="317.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">30</text>
+<rect x="282" y="290" width="48" height="44" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="306.0" y="317.6" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold"></text>
+<rect x="420" y="290" width="52" height="44" rx="0" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+<text x="446.0" y="317.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">30</text>
+<rect x="472" y="290" width="48" height="44" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="496.0" y="317.6" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold"></text>
+<rect x="610" y="290" width="52" height="44" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="636.0" y="317.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">40</text>
+<rect x="662" y="290" width="48" height="44" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="686.0" y="317.6" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold"></text>
+<path d="M228.0 312.0 L218.3 306.7 L218.3 317.3 z" fill="#475569"/>
+<line x1="116" y1="312" x2="220.0" y2="312.0" stroke="#475569" stroke-width="2"/>
+<path d="M306 300 C330 262 560 262 640 284" fill="none" stroke="#15803d" stroke-width="3"/>
+<path d="M648.0 289.0 L641.7 280.0 L637.0 289.4 z" fill="#15803d"/>
+<line x1="630" y1="280" x2="640.8" y2="285.4" stroke="#15803d" stroke-width="3"/>
+<line x1="420" y1="290" x2="520.0" y2="334.0" stroke="#b91c1c" stroke-width="3"/>
+<line x1="520" y1="290" x2="420.0" y2="334.0" stroke="#b91c1c" stroke-width="3"/>
+</svg>

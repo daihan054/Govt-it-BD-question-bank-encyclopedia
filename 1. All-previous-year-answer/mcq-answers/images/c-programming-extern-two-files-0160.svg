@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="290" viewBox="0 0 740 290" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="740" height="290" fill="#ffffff"/>
+<rect x="30" y="30" width="260" height="110" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+<text x="160" y="58" font-size="20" fill="#15803d" text-anchor="middle" font-weight="bold">file1.c</text>
+<text x="160" y="92" font-size="21" fill="#1c2434" text-anchor="middle" font-weight="bold">int count = 5;</text>
+<text x="160" y="122" font-size="18" fill="#1c2434" text-anchor="middle">(definition)</text>
+<rect x="450" y="30" width="260" height="110" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="580" y="58" font-size="20" fill="#1d4ed8" text-anchor="middle" font-weight="bold">file2.c</text>
+<text x="580" y="92" font-size="21" fill="#1c2434" text-anchor="middle" font-weight="bold">extern int count;</text>
+<text x="580" y="122" font-size="18" fill="#1c2434" text-anchor="middle">(declaration)</text>
+<rect x="280" y="205" width="180" height="60" rx="8" fill="#bbf7d0" stroke="#15803d" stroke-width="3"/>
+<text x="370" y="243" font-size="24" fill="#1c2434" text-anchor="middle" font-weight="bold">count = 5</text>
+<path d="M170 142L264.8 213.6" stroke="#15803d" fill="none" stroke-width="3"/>
+<path d="M276 222L260.6 219.2L269.0 208.0Z" stroke="#15803d" fill="#15803d" stroke-width="1"/>
+<path d="M570 142L475.2 213.6" stroke="#1d4ed8" fill="none" stroke-width="3"/>
+<path d="M464 222L471.0 208.0L479.4 219.2Z" stroke="#1d4ed8" fill="#1d4ed8" stroke-width="1"/>
+<text x="620" y="235" font-size="19" fill="#1c2434" text-anchor="middle">একটাই variable</text>
+</svg>

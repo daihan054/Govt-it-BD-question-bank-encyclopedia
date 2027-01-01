@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="330" viewBox="0 0 860 330" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="860" height="330" fill="#ffffff"/><text x="20" y="30" font-size="18" fill="#2563eb" text-anchor="start" font-weight="bold">প্রথমবার: আসল server থেকে</text>
+<rect x="20" y="50" width="150" height="80" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="95.0" y="96.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">আপনার PC</text>
+<rect x="330" y="50" width="180" height="80" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="420.0" y="84.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">DNS resolver</text>
+<text x="420.0" y="108.0" font-size="16" fill="#111827" text-anchor="middle">উত্তর cache-এ রাখে</text>
+<rect x="670" y="50" width="170" height="80" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="755.0" y="84.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Authoritative</text>
+<text x="755.0" y="108.0" font-size="16" fill="#111827" text-anchor="middle">আসল record</text>
+<line x1="670" y1="90" x2="524.0" y2="90.0" stroke="#16a34a" stroke-width="2.5"/>
+<polygon points="514,90 524.0,85.0 524.0,95.0" fill="#16a34a"/>
+<text x="591" y="78" font-size="16" fill="#16a34a" text-anchor="middle">উত্তর</text>
+<line x1="330" y1="90" x2="184.0" y2="90.0" stroke="#16a34a" stroke-width="2.5"/>
+<polygon points="174,90 184.0,85.0 184.0,95.0" fill="#16a34a"/>
+<text x="251" y="78" font-size="16" fill="#16a34a" text-anchor="middle">উত্তর</text>
+<text x="20" y="190" font-size="18" fill="#dc2626" text-anchor="start" font-weight="bold">পরের বার: cache থেকে</text>
+<rect x="20" y="210" width="150" height="80" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="95.0" y="256.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">আপনার PC</text>
+<rect x="330" y="210" width="180" height="80" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="420.0" y="244.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">DNS resolver</text>
+<text x="420.0" y="268.0" font-size="16" fill="#111827" text-anchor="middle">cache-এ copy আছে</text>
+<rect x="670" y="210" width="170" height="80" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="755.0" y="244.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Authoritative</text>
+<text x="755.0" y="268.0" font-size="16" fill="#111827" text-anchor="middle">এখানে যাওয়া হয়নি</text>
+<line x1="330" y1="250" x2="184.0" y2="250.0" stroke="#dc2626" stroke-width="2.5"/>
+<polygon points="174,250 184.0,245.0 184.0,255.0" fill="#dc2626"/>
+<text x="251" y="238" font-size="16" fill="#dc2626" text-anchor="middle">copy</text>
+<text x="251" y="275" font-size="16" fill="#dc2626" text-anchor="middle" font-weight="bold">unauthoritative</text></svg>

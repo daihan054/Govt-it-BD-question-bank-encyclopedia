@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="330" viewBox="0 0 860 330" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="860" height="330" fill="#ffffff"/>
+<text x="20" y="32" font-size="18" font-weight="bold" fill="#111827">শেষ octet, 64টি করে চারটি block</text>
+<rect x="20" y="50" width="204" height="54" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/><text x="122" y="83" font-size="18" text-anchor="middle" fill="#374151">0 - 63</text>
+<rect x="430" y="50" width="205" height="54" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/><text x="532" y="83" font-size="18" text-anchor="middle" fill="#374151">128 - 191</text>
+<rect x="635" y="50" width="205" height="54" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/><text x="737" y="83" font-size="18" text-anchor="middle" fill="#374151">192 - 255</text>
+<rect x="225" y="50" width="204" height="54" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/><text x="327" y="83" font-size="18" font-weight="bold" text-anchor="middle" fill="#111827">64 - 127</text>
+<line x1="225" y1="104" x2="40" y2="180" stroke="#16a34a" stroke-width="2" stroke-dasharray="6 5"/><line x1="429" y1="104" x2="820" y2="180" stroke="#16a34a" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="327" y="150" font-size="17" text-anchor="middle" fill="#16a34a">100 আছে এই block-এ</text>
+<rect x="40" y="180" width="150" height="70" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/><text x="115" y="223" font-size="22" font-weight="bold" text-anchor="middle" fill="#111827">64</text>
+<rect x="190" y="180" width="480" height="70" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="430" y="223" font-size="22" font-weight="bold" text-anchor="middle" fill="#111827">65 থেকে 126</text>
+<rect x="670" y="180" width="150" height="70" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><text x="745" y="223" font-size="22" font-weight="bold" text-anchor="middle" fill="#111827">127</text>
+<text x="115" y="280" font-size="18" text-anchor="middle" fill="#ea580c">Subnet address</text><text x="430" y="280" font-size="18" text-anchor="middle" fill="#2563eb">Host, মোট 62টি</text><text x="745" y="280" font-size="18" text-anchor="middle" fill="#dc2626">Broadcast</text></svg>

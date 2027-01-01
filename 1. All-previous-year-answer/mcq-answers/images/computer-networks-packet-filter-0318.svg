@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="270" viewBox="0 0 880 270" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="880" height="270" fill="#ffffff"/><rect x="10" y="90" width="130" height="80" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="75.0" y="135.9" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">Internet</text>
+<rect x="270" y="30" width="330" height="200" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="435" y="62" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Packet filter firewall</text>
+<rect x="295" y="78" width="280" height="38" rx="8" fill="#ffffff" stroke="#ea580c" stroke-width="2"/>
+<text x="435.0" y="103.0" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">Source IP ?</text>
+<rect x="295" y="125" width="280" height="38" rx="8" fill="#ffffff" stroke="#ea580c" stroke-width="2"/>
+<text x="435.0" y="149.9" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">Destination IP ?</text>
+<rect x="295" y="172" width="280" height="38" rx="8" fill="#ffffff" stroke="#ea580c" stroke-width="2"/>
+<text x="435.0" y="196.9" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">Protocol / port ?</text>
+<rect x="740" y="40" width="130" height="70" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="805.0" y="69.5" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">ভেতরের</text>
+<text x="805.0" y="92.4" font-size="17" fill="#111827" text-anchor="middle">network</text>
+<rect x="740" y="160" width="130" height="70" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="805.0" y="189.5" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">ফেলে দেয়</text>
+<text x="805.0" y="212.4" font-size="17" fill="#111827" text-anchor="middle">(drop)</text>
+<line x1="140" y1="130" x2="268" y2="130" stroke="#6b7280" stroke-width="2.5"/>
+<polygon points="268.0,130.0 258.1,125.2 258.1,134.8" fill="#6b7280"/>
+<text x="203" y="118" font-size="17" fill="#111827" text-anchor="middle">packet</text>
+<line x1="600" y1="90" x2="738" y2="75" stroke="#16a34a" stroke-width="2.5"/>
+<polygon points="738.0,75.0 727.6,71.3 728.7,80.8" fill="#16a34a"/>
+<line x1="600" y1="180" x2="738" y2="195" stroke="#dc2626" stroke-width="2.5"/>
+<polygon points="738.0,195.0 728.7,189.2 727.6,198.7" fill="#dc2626"/>
+<text x="668" y="65" font-size="18" fill="#16a34a" text-anchor="middle" font-weight="bold">allow</text>
+<text x="668" y="215" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">deny</text></svg>

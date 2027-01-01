@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="290" viewBox="0 0 880 290" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="880" height="290" fill="#ffffff"/><rect x="10" y="70" width="130" height="70" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="75.0" y="99.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">IPv4</text>
+<text x="75.0" y="123.0" font-size="16" fill="#111827" text-anchor="middle">network</text>
+<rect x="200" y="70" width="120" height="70" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="260.0" y="99.0" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">Router R1</text>
+<text x="260.0" y="123.0" font-size="16" fill="#111827" text-anchor="middle">ঢোকার মুখ</text>
+<rect x="560" y="70" width="120" height="70" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="620.0" y="99.0" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">Router R2</text>
+<text x="620.0" y="123.0" font-size="16" fill="#111827" text-anchor="middle">বের হওয়ার মুখ</text>
+<rect x="740" y="70" width="130" height="70" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="805.0" y="99.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">IPv4</text>
+<text x="805.0" y="123.0" font-size="16" fill="#111827" text-anchor="middle">network</text>
+<rect x="320" y="82" width="240" height="46" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="440.0" y="111.0" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">IPv6 network (tunnel)</text>
+<line x1="140" y1="105" x2="190.0" y2="105.0" stroke="#2563eb" stroke-width="2.5"/>
+<polygon points="198,105 187.0,111.0 187.0,99.0" fill="#2563eb"/>
+<line x1="680" y1="105" x2="730.0" y2="105.0" stroke="#2563eb" stroke-width="2.5"/>
+<polygon points="738,105 727.0,111.0 727.0,99.0" fill="#2563eb"/>
+<text x="260" y="55" font-size="17" fill="#ea580c" text-anchor="middle" font-weight="bold">মোড়ানো</text>
+<text x="620" y="55" font-size="17" fill="#ea580c" text-anchor="middle" font-weight="bold">মোড়ক খোলা</text>
+<rect x="20" y="200" width="110" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="75.0" y="231.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">IPv4 packet</text>
+<rect x="750" y="200" width="110" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="805.0" y="231.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">IPv4 packet</text>
+<rect x="300" y="195" width="130" height="60" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="365.0" y="231.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">IPv6 header</text>
+<rect x="430" y="195" width="150" height="60" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="505.0" y="231.0" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">IPv4 packet</text>
+<line x1="135" y1="225" x2="287.0" y2="225.0" stroke="#6b7280" stroke-width="2.5"/>
+<polygon points="295,225 284.0,231.0 284.0,219.0" fill="#6b7280"/>
+<line x1="585" y1="225" x2="737.0" y2="225.0" stroke="#6b7280" stroke-width="2.5"/>
+<polygon points="745,225 734.0,231.0 734.0,219.0" fill="#6b7280"/>
+<text x="440" y="280" font-size="17" fill="#111827" text-anchor="middle">পুরো IPv4 packet এখন IPv6 packet-এর data</text></svg>

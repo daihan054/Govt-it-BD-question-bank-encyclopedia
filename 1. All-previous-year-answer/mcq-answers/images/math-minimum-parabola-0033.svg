@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="375" viewBox="0 0 540 375">
+<rect width="540" height="375" fill="#ffffff"/>
+<line x1="60" y1="330" x2="500" y2="330" stroke="#334155" stroke-width="2"/>
+<line x1="90" y1="350" x2="90" y2="25" stroke="#334155" stroke-width="2"/>
+<text x="514" y="336" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="18" fill="#0f172a" text-anchor="middle">x</text>
+<line x1="180" y1="325" x2="180" y2="335" stroke="#334155" stroke-width="2"/>
+<text x="180" y="356" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="18" fill="#0f172a" text-anchor="middle">1</text>
+<line x1="270" y1="325" x2="270" y2="335" stroke="#334155" stroke-width="2"/>
+<text x="270" y="356" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="18" fill="#0f172a" text-anchor="middle">2</text>
+<line x1="360" y1="325" x2="360" y2="335" stroke="#334155" stroke-width="2"/>
+<text x="360" y="356" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="18" fill="#0f172a" text-anchor="middle">3</text>
+<line x1="450" y1="325" x2="450" y2="335" stroke="#334155" stroke-width="2"/>
+<text x="450" y="356" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="18" fill="#0f172a" text-anchor="middle">4</text>
+<line x1="85" y1="280" x2="95" y2="280" stroke="#334155" stroke-width="2"/>
+<text x="76" y="286" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="18" fill="#0f172a" text-anchor="end">1</text>
+<line x1="85" y1="230" x2="95" y2="230" stroke="#334155" stroke-width="2"/>
+<text x="76" y="236" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="18" fill="#0f172a" text-anchor="end">2</text>
+<line x1="85" y1="80" x2="95" y2="80" stroke="#334155" stroke-width="2"/>
+<text x="76" y="86" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="18" fill="#0f172a" text-anchor="end">5</text>
+<line x1="90" y1="280" x2="270" y2="280" stroke="#16a34a" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="270" y1="280" x2="270" y2="330" stroke="#16a34a" stroke-width="2" stroke-dasharray="6 5"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="4" points="76.5,48.9 79.7,56.5 83.0,64.0 86.2,71.4 89.4,78.7 92.6,85.8 95.9,92.8 99.1,99.7 102.3,106.4 105.5,113.0 108.8,119.5 112.0,125.9 115.2,132.1 118.4,138.2 121.7,144.1 124.9,150.0 128.1,155.7 131.3,161.3 134.6,166.7 137.8,172.1 141.0,177.3 144.2,182.3 147.5,187.3 150.7,192.1 153.9,196.8 157.1,201.4 160.4,205.8 163.6,210.1 166.8,214.3 170.0,218.3 173.2,222.2 176.5,226.0 179.7,229.7 182.9,233.2 186.2,236.6 189.4,239.9 192.6,243.0 195.8,246.0 199.1,248.9 202.3,251.7 205.5,254.3 208.7,256.8 212.0,259.2 215.2,261.4 218.4,263.6 221.6,265.6 224.9,267.4 228.1,269.1 231.3,270.8 234.5,272.2 237.8,273.6 241.0,274.8 244.2,275.9 247.4,276.9 250.7,277.7 253.9,278.4 257.1,279.0 260.3,279.4 263.6,279.7 266.8,279.9 270.0,280.0 273.2,279.9 276.5,279.7 279.7,279.4 282.9,279.0 286.1,278.4 289.4,277.7 292.6,276.9 295.8,275.9 299.0,274.8 302.3,273.6 305.5,272.2 308.7,270.8 311.9,269.1 315.2,267.4 318.4,265.6 321.6,263.6 324.8,261.4 328.1,259.2 331.3,256.8 334.5,254.3 337.7,251.7 341.0,248.9 344.2,246.0 347.4,243.0 350.6,239.9 353.9,236.6 357.1,233.2 360.3,229.7 363.5,226.0 366.8,222.2 370.0,218.3 373.2,214.3 376.4,210.1 379.7,205.8 382.9,201.4 386.1,196.8 389.3,192.1 392.6,187.3 395.8,182.3 399.0,177.3 402.2,172.1 405.5,166.7 408.7,161.3 411.9,155.7 415.1,150.0 418.4,144.1 421.6,138.2 424.8,132.1 428.0,125.9 431.3,119.5 434.5,113.0 437.7,106.4 440.9,99.7 444.2,92.8 447.4,85.8 450.6,78.7 453.8,71.4 457.1,64.0 460.3,56.5 463.5,48.9"/>
+<circle cx="90.0" cy="80.0" r="5" fill="#2563eb"/>
+<circle cx="180.0" cy="230.0" r="5" fill="#2563eb"/>
+<circle cx="270.0" cy="280.0" r="8" fill="#16a34a"/>
+<circle cx="360.0" cy="230.0" r="5" fill="#2563eb"/>
+<circle cx="450.0" cy="80.0" r="5" fill="#2563eb"/>
+<text x="270" y="165" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="18" fill="#15803d" text-anchor="middle" font-weight="bold">সবচেয়ে নিচের বিন্দু</text>
+<text x="270" y="194" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="20" fill="#15803d" text-anchor="middle" font-weight="bold">(2, 1)</text>
+</svg>

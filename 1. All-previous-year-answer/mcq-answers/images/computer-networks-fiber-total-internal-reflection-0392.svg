@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="300" viewBox="0 0 860 300" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="860" height="300" fill="#ffffff"/>
+<rect x="40" y="60" width="780" height="45" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<rect x="40" y="195" width="780" height="45" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<rect x="40" y="105" width="780" height="90" rx="0" fill="#fef3c7" stroke="#ea580c" stroke-width="2"/>
+<text x="430" y="89" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">Cladding (refractive index কম)</text>
+<text x="430" y="224" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">Cladding (refractive index কম)</text>
+<text x="390" y="180" font-size="20" fill="#ea580c" text-anchor="middle" font-weight="bold">Core</text>
+<polyline points="40.0,150.0 110.0,106.0 250.0,194.0 390.0,106.0 530.0,194.0 670.0,106.0" fill="none" stroke="#dc2626" stroke-width="3" stroke-linejoin="round"/>
+<line x1="670" y1="106" x2="780.7" y2="176.1" stroke="#dc2626" stroke-width="3"/>
+<polygon points="790,182 777.5,181.2 783.9,171.0" fill="#dc2626"/>
+<text x="430" y="35" font-size="19" fill="#dc2626" text-anchor="middle" font-weight="bold">আলো দেয়ালে লেগে বারবার core-এ ফেরে, বাইরে যায় না</text>
+<text x="430" y="275" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Core-এর refractive index cladding-এর চেয়ে বেশি</text></svg>

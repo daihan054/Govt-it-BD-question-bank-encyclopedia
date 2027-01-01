@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="330" viewBox="0 0 880 330" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="880" height="330" fill="#fff"/>
+
+<rect x="20" y="70" width="130" height="56" rx="8" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="85.0" y="104.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Active</text>
+<rect x="240" y="70" width="190" height="56" rx="8" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="335.0" y="92.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Partially</text>
+<text x="335.0" y="116.0" font-size="17" fill="#0f172a" text-anchor="middle">committed</text>
+<rect x="520" y="70" width="150" height="56" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+<text x="595.0" y="104.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Committed</text>
+<rect x="240" y="230" width="190" height="56" rx="8" fill="#fee2e2" stroke="#475569" stroke-width="1.5"/>
+<text x="335.0" y="264.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Failed</text>
+<rect x="520" y="230" width="150" height="56" rx="8" fill="#fee2e2" stroke="#475569" stroke-width="1.5"/>
+<text x="595.0" y="264.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Aborted</text>
+<rect x="745" y="150" width="120" height="56" rx="8" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+<text x="805.0" y="184.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Terminated</text>
+<line x1="150" y1="98" x2="230.0" y2="98.0" stroke="#475569" stroke-width="2.5"/><path d="M240 98 L230.0 104.0 L230.0 92.0 z" fill="#475569"/>
+<line x1="430" y1="98" x2="510.0" y2="98.0" stroke="#15803d" stroke-width="2.5"/><path d="M520 98 L510.0 104.0 L510.0 92.0 z" fill="#15803d"/>
+<line x1="85" y1="126" x2="232.2" y2="243.8" stroke="#b91c1c" stroke-width="2.5"/><path d="M240 250 L228.4 248.4 L235.9 239.1 z" fill="#b91c1c"/>
+<line x1="335" y1="126" x2="335.0" y2="220.0" stroke="#b91c1c" stroke-width="2.5"/><path d="M335 230 L329.0 220.0 L341.0 220.0 z" fill="#b91c1c"/>
+<line x1="430" y1="258" x2="510.0" y2="258.0" stroke="#b91c1c" stroke-width="2.5"/><path d="M520 258 L510.0 264.0 L510.0 252.0 z" fill="#b91c1c"/>
+<line x1="670" y1="104" x2="751.1" y2="145.4" stroke="#475569" stroke-width="2.5"/><path d="M760 150 L748.4 150.8 L753.8 140.1 z" fill="#475569"/>
+<line x1="670" y1="252" x2="751.1" y2="210.6" stroke="#475569" stroke-width="2.5"/><path d="M760 206 L753.8 215.9 L748.4 205.2 z" fill="#475569"/>
+<text x="195" y="55" font-size="17" fill="#0f172a" text-anchor="middle">শেষ ধাপ চলল</text>
+<text x="475" y="55" font-size="17" fill="#0f172a" text-anchor="middle">commit</text>
+<text x="347" y="185" font-size="17" fill="#b91c1c" text-anchor="start">সমস্যা হলো</text>
+<text x="475" y="305" font-size="17" fill="#b91c1c" text-anchor="middle">rollback</text>
+</svg>

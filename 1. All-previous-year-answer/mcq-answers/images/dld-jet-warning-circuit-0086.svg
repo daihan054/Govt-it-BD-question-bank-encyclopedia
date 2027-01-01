@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="230" viewBox="0 0 650 230" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="650" height="230" fill="#ffffff"/>
+<text x="50" y="57" font-size="22" fill="#222" text-anchor="middle" font-weight="bold">T</text>
+<text x="50" y="132" font-size="22" fill="#222" text-anchor="middle" font-weight="bold">P</text>
+<text x="50" y="192" font-size="22" fill="#222" text-anchor="middle" font-weight="bold">R</text>
+<polyline points="70,50 430,50 430,87 460,87" fill="none" stroke="#222" stroke-width="2"/>
+<polyline points="70,125 286,125" fill="none" stroke="#222" stroke-width="2"/>
+<polyline points="70,185 120,185" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M120 163 v44 l44 -22 z" fill="#e6f4ea" stroke="#222" stroke-width="2"/>
+<circle cx="170" cy="185" r="6" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<polyline points="176,185 240,185 240,151 286,151" fill="none" stroke="#222" stroke-width="2"/>
+<text x="210" y="176" font-size="20" fill="#222" text-anchor="middle"><tspan text-decoration="overline">R</tspan></text>
+<path d="M280 113 q16 25 0 50 q42 0 62 -25 q-20 -25 -62 -25 z" fill="#ffe8c7" stroke="#222" stroke-width="2"/>
+<polyline points="342,138 430,138 430,113 460,113" fill="none" stroke="#222" stroke-width="2"/>
+<text x="385" y="165" font-size="20" fill="#222" text-anchor="middle">P + <tspan text-decoration="overline">R</tspan></text>
+<path d="M460 75 h32 a25 25 0 0 1 0 50 h-32 z" fill="#c8e6c9" stroke="#222" stroke-width="2"/>
+<polyline points="517,100 560,100" fill="none" stroke="#222" stroke-width="2"/>
+<text x="580" y="108" font-size="24" fill="#1b5e20" text-anchor="middle" font-weight="bold">W</text>
+<text x="580" y="135" font-size="16" fill="#1b5e20" text-anchor="middle">warning light</text>
+</svg>

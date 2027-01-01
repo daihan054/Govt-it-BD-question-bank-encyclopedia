@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="270" viewBox="0 0 860 270" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="860" height="270" fill="#fff"/>
+
+<rect x="20" y="85" width="230" height="100" rx="8" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="135.0" y="117.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Memory (RAM)</text>
+<text x="135.0" y="141.0" font-size="17" fill="#0f172a" text-anchor="middle">A: 500 → 400</text>
+<text x="135.0" y="165.0" font-size="17" fill="#0f172a" text-anchor="middle">data page বদলেছে</text>
+<rect x="560" y="30" width="280" height="80" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+<text x="700.0" y="64.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Log (disk)</text>
+<text x="700.0" y="88.0" font-size="17" fill="#0f172a" text-anchor="middle">T1, A, পুরনো 500, নতুন 400</text>
+<rect x="560" y="165" width="280" height="80" rx="8" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="700.0" y="199.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Data page (disk)</text>
+<text x="700.0" y="223.0" font-size="17" fill="#0f172a" text-anchor="middle">A = 400</text>
+<line x1="250" y1="115" x2="550.1" y2="71.4" stroke="#15803d" stroke-width="2.5"/><path d="M560 70 L551.0 77.4 L549.2 65.5 z" fill="#15803d"/>
+<line x1="250" y1="155" x2="550.1" y2="203.4" stroke="#475569" stroke-width="2.5"/><path d="M560 205 L549.2 209.3 L551.1 197.5 z" fill="#475569"/>
+<text x="385" y="68" font-size="17" fill="#15803d" text-anchor="middle" font-weight="bold">১. আগে log record</text>
+<text x="385" y="218" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">২. পরে data page</text>
+</svg>

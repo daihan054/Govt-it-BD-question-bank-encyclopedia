@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="330" viewBox="0 0 860 330" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="860" height="330" fill="#ffffff"/><text x="20" y="51" font-size="20" fill="#111827" text-anchor="start" font-weight="bold">Bluetooth</text>
+<rect x="150" y="20" width="60" height="48" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="224" y="50" font-size="17" fill="#111827" text-anchor="start">প্রায় 10 m</text>
+<text x="20" y="121" font-size="20" fill="#111827" text-anchor="start" font-weight="bold">Wi-Fi</text>
+<rect x="150" y="90" width="170" height="48" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="334" y="120" font-size="17" fill="#111827" text-anchor="start">কয়েক দশ m</text>
+<text x="20" y="191" font-size="20" fill="#111827" text-anchor="start" font-weight="bold">GSM</text>
+<rect x="150" y="160" width="330" height="48" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="494" y="190" font-size="17" fill="#111827" text-anchor="start">এক cell সর্বোচ্চ প্রায় 35 km</text>
+<text x="20" y="261" font-size="20" fill="#111827" text-anchor="start" font-weight="bold">WiMAX</text>
+<rect x="150" y="230" width="420" height="48" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="584" y="260" font-size="17" fill="#111827" text-anchor="start">সর্বোচ্চ প্রায় 50 km</text>
+<text x="430" y="318" font-size="17" fill="#6b7280" text-anchor="middle">বার যত লম্বা, দূরত্ব তত বেশি (মাপ অনুপাতে নয়)</text></svg>

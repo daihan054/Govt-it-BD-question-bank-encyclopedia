@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="420" viewBox="0 0 860 420" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="860" height="420" fill="#ffffff"/>
+<text x="215" y="34" font-size="24" fill="#1c2434" text-anchor="middle" font-weight="bold">BFS</text>
+<line x1="201.3" y1="91.7" x2="128.7" y2="153.3" stroke="#64748b" stroke-width="2.5"/>
+<line x1="228.7" y1="91.7" x2="301.3" y2="153.3" stroke="#64748b" stroke-width="2.5"/>
+<line x1="105.9" y1="180.5" x2="74.1" y2="234.5" stroke="#64748b" stroke-width="2.5"/>
+<line x1="124.1" y1="180.5" x2="155.9" y2="234.5" stroke="#64748b" stroke-width="2.5"/>
+<line x1="305.9" y1="180.5" x2="274.1" y2="234.5" stroke="#64748b" stroke-width="2.5"/>
+<line x1="324.1" y1="180.5" x2="355.9" y2="234.5" stroke="#64748b" stroke-width="2.5"/>
+<line x1="59.9" y1="267.3" x2="45.1" y2="317.7" stroke="#64748b" stroke-width="2.5"/>
+<line x1="70.1" y1="267.3" x2="84.9" y2="317.7" stroke="#64748b" stroke-width="2.5"/>
+<line x1="159.9" y1="267.3" x2="145.1" y2="317.7" stroke="#64748b" stroke-width="2.5"/>
+<line x1="170.1" y1="267.3" x2="184.9" y2="317.7" stroke="#64748b" stroke-width="2.5"/>
+<line x1="259.9" y1="267.3" x2="245.1" y2="317.7" stroke="#64748b" stroke-width="2.5"/>
+<line x1="270.1" y1="267.3" x2="284.9" y2="317.7" stroke="#64748b" stroke-width="2.5"/>
+<line x1="359.9" y1="267.3" x2="345.1" y2="317.7" stroke="#64748b" stroke-width="2.5"/>
+<line x1="370.1" y1="267.3" x2="384.9" y2="317.7" stroke="#64748b" stroke-width="2.5"/>
+<circle cx="215.0" cy="80" r="18" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="115.0" cy="165" r="18" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="315.0" cy="165" r="18" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="65.0" cy="250" r="18" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="165.0" cy="250" r="18" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="265.0" cy="250" r="18" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="365.0" cy="250" r="18" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="40.0" cy="335" r="18" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<circle cx="90.0" cy="335" r="18" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<circle cx="140.0" cy="335" r="18" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<circle cx="190.0" cy="335" r="18" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<circle cx="240.0" cy="335" r="18" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<circle cx="290.0" cy="335" r="18" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<circle cx="340.0" cy="335" r="18" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<circle cx="390.0" cy="335" r="18" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="215" y="385" font-size="18" fill="#15803d" text-anchor="middle" font-weight="bold">শেষ level-এর সবাইকে মনে রাখে: 8টি</text>
+<text x="645" y="34" font-size="24" fill="#1c2434" text-anchor="middle" font-weight="bold">DFS</text>
+<line x1="631.3" y1="91.7" x2="558.7" y2="153.3" stroke="#64748b" stroke-width="2.5"/>
+<line x1="658.7" y1="91.7" x2="731.3" y2="153.3" stroke="#64748b" stroke-width="2.5"/>
+<line x1="535.9" y1="180.5" x2="504.1" y2="234.5" stroke="#64748b" stroke-width="2.5"/>
+<line x1="554.1" y1="180.5" x2="585.9" y2="234.5" stroke="#64748b" stroke-width="2.5"/>
+<line x1="735.9" y1="180.5" x2="704.1" y2="234.5" stroke="#64748b" stroke-width="2.5"/>
+<line x1="754.1" y1="180.5" x2="785.9" y2="234.5" stroke="#64748b" stroke-width="2.5"/>
+<line x1="489.9" y1="267.3" x2="475.1" y2="317.7" stroke="#64748b" stroke-width="2.5"/>
+<line x1="500.1" y1="267.3" x2="514.9" y2="317.7" stroke="#64748b" stroke-width="2.5"/>
+<line x1="589.9" y1="267.3" x2="575.1" y2="317.7" stroke="#64748b" stroke-width="2.5"/>
+<line x1="600.1" y1="267.3" x2="614.9" y2="317.7" stroke="#64748b" stroke-width="2.5"/>
+<line x1="689.9" y1="267.3" x2="675.1" y2="317.7" stroke="#64748b" stroke-width="2.5"/>
+<line x1="700.1" y1="267.3" x2="714.9" y2="317.7" stroke="#64748b" stroke-width="2.5"/>
+<line x1="789.9" y1="267.3" x2="775.1" y2="317.7" stroke="#64748b" stroke-width="2.5"/>
+<line x1="800.1" y1="267.3" x2="814.9" y2="317.7" stroke="#64748b" stroke-width="2.5"/>
+<circle cx="645.0" cy="80" r="18" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="545.0" cy="165" r="18" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="745.0" cy="165" r="18" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<circle cx="495.0" cy="250" r="18" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="595.0" cy="250" r="18" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<circle cx="695.0" cy="250" r="18" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="795.0" cy="250" r="18" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="470.0" cy="335" r="18" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<circle cx="520.0" cy="335" r="18" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<circle cx="570.0" cy="335" r="18" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="620.0" cy="335" r="18" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="670.0" cy="335" r="18" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="720.0" cy="335" r="18" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="770.0" cy="335" r="18" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="820.0" cy="335" r="18" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<text x="645" y="385" font-size="18" fill="#15803d" text-anchor="middle" font-weight="bold">এক পথ আর পাশের অদেখা node: 4টি</text>
+<line x1="430.0" y1="60.0" x2="430.0" y2="400.0" stroke="#cbd5e1" stroke-width="2"/>
+</svg>

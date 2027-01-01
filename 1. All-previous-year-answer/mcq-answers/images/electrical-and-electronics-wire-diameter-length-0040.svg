@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="300" viewBox="0 0 700 300" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="18">
+<rect width="700" height="300" fill="#fff"/>
+<g stroke="#92400e" stroke-width="3"><path d="M150 65H270A10 20 0 0 1 270 105H150Z" fill="#fdba74"/><ellipse cx="150" cy="85" rx="10" ry="20" fill="#fed7aa"/>
+<path d="M150 160H630A20 40 0 0 1 630 240H150Z" fill="#fdba74"/><ellipse cx="150" cy="200" rx="20" ry="40" fill="#fed7aa"/></g>
+<text x="20" y="91" font-weight="bold">আগের তার</text><text x="20" y="206" font-weight="bold">নতুন তার</text>
+<text x="300" y="80">length = L, diameter = d</text><text x="300" y="106">area = A, resistance = R</text>
+<text x="400" y="194" text-anchor="middle">length = 4L, diameter = 2d</text><text x="400" y="222" text-anchor="middle" font-weight="bold">area = 4A, resistance = R</text>
+<text x="350" y="280" text-anchor="middle" fill="#15803d" font-weight="bold">4 গুণ লম্বা, area-ও 4 গুণ: কাটাকাটি</text>
+</svg>

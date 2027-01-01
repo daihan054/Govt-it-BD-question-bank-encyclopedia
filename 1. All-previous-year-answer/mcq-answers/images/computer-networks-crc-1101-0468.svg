@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="300" viewBox="0 0 860 300" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="860" height="300" fill="#ffffff"/><text x="200" y="35" font-size="20" fill="#2563eb" text-anchor="middle" font-weight="bold">Sender</text>
+<text x="650" y="35" font-size="20" fill="#16a34a" text-anchor="middle" font-weight="bold">Receiver</text>
+<rect x="30" y="55" width="340" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="200.0" y="86.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">1101 000 ÷ 1011</text>
+<line x1="200" y1="107" x2="200.0" y2="132.0" stroke="#6b7280" stroke-width="2.5"/>
+<polygon points="200,140 194.0,129.0 206.0,129.0" fill="#6b7280"/>
+<rect x="110" y="142" width="180" height="50" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="200.0" y="173.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">remainder 001</text>
+<line x1="200" y1="194" x2="200.0" y2="218.0" stroke="#6b7280" stroke-width="2.5"/>
+<polygon points="200,226 194.0,215.0 206.0,215.0" fill="#6b7280"/>
+<rect x="30" y="228" width="200" height="54" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="130.0" y="261.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">data 1101</text>
+<rect x="230" y="228" width="140" height="54" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="300.0" y="261.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">CRC 001</text>
+<line x1="374" y1="255" x2="470.0" y2="255.0" stroke="#ea580c" stroke-width="2.5"/>
+<polygon points="478,255 467.0,261.0 467.0,249.0" fill="#ea580c"/>
+<text x="425" y="240" font-size="16" fill="#111827" text-anchor="middle">পাঠাই</text>
+<rect x="480" y="228" width="340" height="54" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="650.0" y="261.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">1101001 ÷ 1011</text>
+<line x1="650" y1="226" x2="650.0" y2="202.0" stroke="#6b7280" stroke-width="2.5"/>
+<polygon points="650,194 656.0,205.0 644.0,205.0" fill="#6b7280"/>
+<rect x="560" y="142" width="180" height="50" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="650.0" y="173.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">remainder 000</text>
+<line x1="650" y1="140" x2="650.0" y2="115.0" stroke="#6b7280" stroke-width="2.5"/>
+<polygon points="650,107 656.0,118.0 644.0,118.0" fill="#6b7280"/>
+<rect x="520" y="55" width="260" height="50" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="650.0" y="86.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">ভুল ধরা পড়েনি</text></svg>

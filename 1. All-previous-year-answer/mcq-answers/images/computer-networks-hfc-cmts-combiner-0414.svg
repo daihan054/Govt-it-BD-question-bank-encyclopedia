@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="270" viewBox="0 0 880 270" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="880" height="270" fill="#ffffff"/>
+<rect x="15" y="90" width="120" height="70" rx="8" fill="#f3f4f6" stroke="#111827" stroke-width="2"/>
+<text x="75" y="132" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Internet</text>
+<rect x="190" y="45" width="300" height="160" rx="8" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+<text x="340" y="72" font-size="18" fill="#16a34a" text-anchor="middle" font-weight="bold">Distribution hub</text>
+<rect x="205" y="90" width="120" height="70" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="265" y="132" font-size="20" fill="#16a34a" text-anchor="middle" font-weight="bold">CMTS</text>
+<rect x="365" y="90" width="115" height="70" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="422" y="132" font-size="18" fill="#ea580c" text-anchor="middle" font-weight="bold">Combiner</text>
+<rect x="730" y="45" width="135" height="160" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<text x="797" y="72" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">বাসা</text>
+<rect x="745" y="90" width="105" height="70" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="797" y="132" font-size="20" fill="#2563eb" text-anchor="middle" font-weight="bold">CM</text>
+<line x1="135" y1="125" x2="192.0" y2="125.0" stroke="#111827" stroke-width="2.5"/>
+<polygon points="203,125 192.0,131.0 192.0,119.0" fill="#111827"/>
+<line x1="325" y1="125" x2="352.0" y2="125.0" stroke="#111827" stroke-width="2.5"/>
+<polygon points="363,125 352.0,131.0 352.0,119.0" fill="#111827"/>
+<line x1="480" y1="125" x2="732.0" y2="125.0" stroke="#111827" stroke-width="2.5"/>
+<polygon points="743,125 732.0,131.0 732.0,119.0" fill="#111827"/>
+<text x="610" y="110" font-size="17" fill="#111827" text-anchor="middle">cable</text>
+<text x="422" y="185" font-size="16" fill="#ea580c" text-anchor="middle">+ TV channel</text>
+<text x="610" y="150" font-size="16" fill="#111827" text-anchor="middle">fiber + coaxial</text>
+<text x="440" y="245" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Internet-এর data যেদিকে যায় (downstream)</text></svg>

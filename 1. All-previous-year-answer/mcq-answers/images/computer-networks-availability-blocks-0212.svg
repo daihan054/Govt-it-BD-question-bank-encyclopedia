@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="270" viewBox="0 0 860 270" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="860" height="270" fill="#ffffff"/><rect x="60" y="95" width="150" height="70" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="135.0" y="125.0" font-size="19" fill="#111827" text-anchor="middle" font-weight="bold">Server</text>
+<text x="135.0" y="147.0" font-size="19" fill="#111827" text-anchor="middle">a</text>
+<rect x="355" y="25" width="150" height="65" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="430.0" y="52.5" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Client 1</text>
+<text x="430.0" y="74.5" font-size="18" fill="#111827" text-anchor="middle">b</text>
+<rect x="355" y="165" width="150" height="65" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="430.0" y="192.5" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Client 2</text>
+<text x="430.0" y="214.5" font-size="18" fill="#111827" text-anchor="middle">b</text>
+<rect x="650" y="95" width="150" height="70" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="725.0" y="125.0" font-size="19" fill="#111827" text-anchor="middle" font-weight="bold">Printer</text>
+<text x="725.0" y="147.0" font-size="19" fill="#111827" text-anchor="middle">c</text>
+<line x1="10" y1="130" x2="60" y2="130" stroke="#6b7280" stroke-width="3"/>
+<line x1="210" y1="130" x2="280" y2="130" stroke="#6b7280" stroke-width="3"/>
+<line x1="280" y1="57" x2="280" y2="197" stroke="#6b7280" stroke-width="3"/>
+<line x1="280" y1="57" x2="355" y2="57" stroke="#6b7280" stroke-width="3"/>
+<line x1="280" y1="197" x2="355" y2="197" stroke="#6b7280" stroke-width="3"/>
+<line x1="505" y1="57" x2="580" y2="57" stroke="#6b7280" stroke-width="3"/>
+<line x1="505" y1="197" x2="580" y2="197" stroke="#6b7280" stroke-width="3"/>
+<line x1="580" y1="57" x2="580" y2="197" stroke="#6b7280" stroke-width="3"/>
+<line x1="580" y1="130" x2="650" y2="130" stroke="#6b7280" stroke-width="3"/>
+<polygon points="850,130 840.0,135.0 840.0,125.0" fill="#6b7280"/>
+<line x1="800" y1="130" x2="840.0" y2="130.0" stroke="#6b7280" stroke-width="3"/>
+<text x="430" y="135" font-size="16" fill="#16a34a" text-anchor="middle" font-weight="bold">যেকোনো ১টি হলেই চলে</text>
+<text x="135" y="205" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">লাগবেই</text>
+<text x="725" y="205" font-size="17" fill="#ea580c" text-anchor="middle" font-weight="bold">লাগবেই</text>
+<text x="430" y="258" font-size="18" fill="#16a34a" text-anchor="middle" font-weight="bold">parallel</text></svg>

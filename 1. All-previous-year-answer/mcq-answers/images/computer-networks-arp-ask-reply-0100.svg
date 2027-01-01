@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="470" viewBox="0 0 860 470" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="860" height="470" fill="#ffffff"/>
+<text x="20" y="34" font-size="19" font-weight="bold" fill="#ea580c">ধাপ ১: ARP Request, সবাইকে (broadcast)</text>
+<rect x="20" y="95" width="190" height="80" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="115" y="129" font-size="18" font-weight="bold" text-anchor="middle" fill="#111827">PC-A</text><text x="115" y="155" font-size="16" text-anchor="middle" fill="#111827">192.168.1.10</text>
+<text x="415" y="66" font-size="17" text-anchor="middle" fill="#ea580c">"192.168.1.20 কার?"</text>
+<line x1="210" y1="125" x2="610" y2="80" stroke="#ea580c" stroke-width="2.5"/><polygon points="620,79 608,74 610,87" fill="#ea580c"/>
+<line x1="210" y1="135" x2="610" y2="135" stroke="#ea580c" stroke-width="2.5"/><polygon points="620,135 608,129 608,141" fill="#ea580c"/>
+<line x1="210" y1="145" x2="610" y2="190" stroke="#ea580c" stroke-width="2.5"/><polygon points="620,191 610,183 608,196" fill="#ea580c"/>
+<rect x="622" y="55" width="220" height="42" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/><text x="732" y="82" font-size="17" text-anchor="middle" fill="#374151">PC-B: আমি না</text>
+<rect x="622" y="114" width="220" height="42" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/><text x="732" y="141" font-size="17" text-anchor="middle" fill="#111827">PC-C: এটা আমি</text>
+<rect x="622" y="173" width="220" height="42" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/><text x="732" y="200" font-size="17" text-anchor="middle" fill="#374151">PC-D: আমি না</text>
+<line x1="20" y1="240" x2="840" y2="240" stroke="#d1d5db" stroke-width="2"/>
+<text x="20" y="278" font-size="19" font-weight="bold" fill="#16a34a">ধাপ ২: ARP Reply, শুধু PC-A-কে (unicast)</text>
+<rect x="20" y="315" width="190" height="80" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="115" y="349" font-size="18" font-weight="bold" text-anchor="middle" fill="#111827">PC-A</text><text x="115" y="375" font-size="16" text-anchor="middle" fill="#111827">192.168.1.10</text>
+<rect x="622" y="315" width="220" height="80" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/><text x="732" y="349" font-size="18" font-weight="bold" text-anchor="middle" fill="#111827">PC-C</text><text x="732" y="375" font-size="16" text-anchor="middle" fill="#111827">192.168.1.20</text>
+<line x1="622" y1="355" x2="222" y2="355" stroke="#16a34a" stroke-width="3"/><polygon points="212,355 224,348 224,362" fill="#16a34a"/>
+<text x="416" y="340" font-size="17" text-anchor="middle" fill="#16a34a">"আমার MAC হলো</text><text x="416" y="384" font-size="17" text-anchor="middle" fill="#16a34a">00:1A:2B:3C:4D:5E"</text>
+<text x="430" y="440" font-size="17" text-anchor="middle" fill="#111827">PC-A জোড়াটি ARP cache-এ লিখে রাখে: 192.168.1.20 = 00:1A:2B:3C:4D:5E</text></svg>

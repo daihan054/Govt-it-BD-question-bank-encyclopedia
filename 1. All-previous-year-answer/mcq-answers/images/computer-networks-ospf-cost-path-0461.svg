@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="330" viewBox="0 0 860 330" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="860" height="330" fill="#ffffff"/><line x1="100" y1="165" x2="430.0" y2="60.0" stroke="#6b7280" stroke-width="4"/>
+<line x1="430" y1="60" x2="760.0" y2="165.0" stroke="#6b7280" stroke-width="4"/>
+<line x1="100" y1="165" x2="270.0" y2="265.0" stroke="#16a34a" stroke-width="4"/>
+<line x1="270" y1="265" x2="590.0" y2="265.0" stroke="#16a34a" stroke-width="4"/>
+<line x1="590" y1="265" x2="760.0" y2="165.0" stroke="#16a34a" stroke-width="4"/>
+<circle cx="100" cy="165" r="28" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="100" y="171" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="430" cy="60" r="28" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="430" y="66" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="270" cy="265" r="28" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="270" y="271" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="590" cy="265" r="28" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="590" y="271" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">D</text>
+<circle cx="760" cy="165" r="28" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="760" y="171" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">X</text>
+<text x="225" y="95" font-size="16" fill="#111827" text-anchor="middle">10 Mbps</text>
+<text x="640" y="95" font-size="16" fill="#111827" text-anchor="middle">10 Mbps</text>
+<text x="150" y="232" font-size="16" fill="#111827" text-anchor="middle">100 Mbps</text>
+<text x="430" y="250" font-size="16" fill="#111827" text-anchor="middle">100 Mbps</text>
+<text x="720" y="232" font-size="16" fill="#111827" text-anchor="middle">100 Mbps</text>
+<text x="430" y="125" font-size="17" fill="#111827" text-anchor="middle">উপরের পথ: 10 + 10 = cost 20</text>
+<text x="430" y="318" font-size="18" fill="#16a34a" text-anchor="middle" font-weight="bold">নিচের পথ: 1 + 1 + 1 = cost 3 (OSPF এটি নেয়)</text></svg>

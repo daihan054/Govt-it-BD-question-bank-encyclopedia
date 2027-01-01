@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="300" viewBox="0 0 860 300" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="860" height="300" fill="#fff"/>
+
+<rect x="20" y="30" width="180" height="80" rx="8" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="110.0" y="64.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">শুরু</text>
+<text x="110.0" y="88.0" font-size="17" fill="#0f172a" text-anchor="middle">X = 500, Y = 200</text>
+<line x1="200" y1="70" x2="230.0" y2="70.0" stroke="#475569" stroke-width="2.5"/><path d="M240 70 L230.0 76.0 L230.0 64.0 z" fill="#475569"/>
+<rect x="240" y="30" width="180" height="80" rx="8" fill="#dcfce7" stroke="#475569" stroke-width="1.5"/>
+<text x="330.0" y="64.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Debit হলো</text>
+<text x="330.0" y="88.0" font-size="17" fill="#0f172a" text-anchor="middle">X = 400, Y = 200</text>
+<line x1="420" y1="70" x2="450.0" y2="70.0" stroke="#475569" stroke-width="2.5"/><path d="M460 70 L450.0 76.0 L450.0 64.0 z" fill="#475569"/>
+<rect x="460" y="30" width="150" height="80" rx="8" fill="#fee2e2" stroke="#475569" stroke-width="1.5"/>
+<text x="535.0" y="64.0" font-size="17" fill="#b91c1c" text-anchor="middle" font-weight="bold">Crash!</text>
+<text x="535.0" y="88.0" font-size="17" fill="#b91c1c" text-anchor="middle">credit বাকি</text>
+<line x1="610" y1="70" x2="640.0" y2="70.0" stroke="#475569" stroke-width="2.5"/><path d="M650 70 L640.0 76.0 L640.0 64.0 z" fill="#475569"/>
+<rect x="650" y="30" width="190" height="80" rx="8" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="745.0" y="64.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">মোট = 600</text>
+<text x="745.0" y="88.0" font-size="17" fill="#0f172a" text-anchor="middle">100 টাকা উধাও</text>
+<line x1="745" y1="110" x2="745.0" y2="180.0" stroke="#15803d" stroke-width="2.5"/><path d="M745 190 L739.0 180.0 L751.0 180.0 z" fill="#15803d"/>
+<text x="730" y="157" font-size="17" fill="#15803d" text-anchor="end" font-weight="bold">rollback (undo)</text>
+<rect x="560" y="190" width="280" height="80" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+<text x="700.0" y="224.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Rollback-এর পর</text>
+<text x="700.0" y="248.0" font-size="17" fill="#0f172a" text-anchor="middle">X = 500, Y = 200, মোট = 700</text>
+<text x="20" y="225" font-size="17" fill="#0f172a" text-anchor="start" font-weight="bold">Atomicity: দুই ধাপই হবে,</text>
+<text x="20" y="252" font-size="17" fill="#0f172a" text-anchor="start" font-weight="bold">নইলে একটিও হবে না।</text>
+</svg>

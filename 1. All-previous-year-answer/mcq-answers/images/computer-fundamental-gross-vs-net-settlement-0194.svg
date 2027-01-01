@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="760" height="400" fill="#ffffff"/>
+<rect x="10" y="10" width="740" height="180" rx="12" fill="#f0fdf4" stroke="#15803d" stroke-width="3"/>
+<rect x="10" y="210" width="740" height="180" rx="12" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+<text x="380" y="42" font-size="21" font-weight="bold" text-anchor="middle" fill="#15803d">Gross (RTGS): প্রতিটি আলাদা, সঙ্গে সঙ্গে</text>
+<text x="380" y="242" font-size="21" font-weight="bold" text-anchor="middle" fill="#475569">Net: জমিয়ে, দিনের শেষে শুধু পার্থক্য</text>
+<g fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.5">
+<rect x="40" y="70" width="130" height="90" rx="10"/><rect x="590" y="70" width="130" height="90" rx="10"/>
+<rect x="40" y="270" width="130" height="90" rx="10"/><rect x="590" y="270" width="130" height="90" rx="10"/>
+</g>
+<g font-size="22" font-weight="bold" text-anchor="middle" fill="#1c2434">
+<text x="105" y="123">A bank</text><text x="655" y="123">B bank</text>
+<text x="105" y="323">A bank</text><text x="655" y="323">B bank</text>
+</g>
+<g stroke="#15803d" fill="#15803d" stroke-width="4">
+<line x1="180" y1="98" x2="562" y2="98"/><path d="M562 88 L580 98 L562 108 Z"/>
+<line x1="198" y1="148" x2="580" y2="148"/><path d="M198 138 L180 148 L198 158 Z"/>
+</g>
+<g stroke="#475569" fill="#475569" stroke-width="4">
+<line x1="180" y1="318" x2="562" y2="318"/><path d="M562 308 L580 318 L562 328 Z"/>
+</g>
+<g font-size="20" text-anchor="middle" fill="#1c2434">
+<text x="380" y="87">10 লাখ</text>
+<text x="380" y="137">7 লাখ</text>
+<text x="380" y="304">10 - 7 = 3 লাখ</text>
+</g>
+</svg>

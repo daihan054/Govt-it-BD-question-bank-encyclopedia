@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="210" viewBox="0 0 700 210" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="700" height="210" fill="#ffffff"/>
+<text x="170" y="35" font-size="19" font-weight="bold" fill="#c2410c" text-anchor="middle">কম DPI</text>
+<text x="530" y="35" font-size="19" font-weight="bold" fill="#166534" text-anchor="middle">বেশি DPI</text>
+<path d="M70 85h200" stroke="#ea580c" stroke-width="30" stroke-linecap="round" stroke-dasharray="0 40"/>
+<path d="M425 85h210" stroke="#16a34a" stroke-width="13" stroke-linecap="round" stroke-dasharray="0 15"/>
+<g stroke="#475569" stroke-width="2"><path d="M55 130h230M55 120v20M285 120v20M415 130h230M415 120v20M645 120v20"/></g>
+<text x="170" y="160" font-size="17" fill="#475569" text-anchor="middle">1 inch</text><text x="530" y="160" font-size="17" fill="#475569" text-anchor="middle">1 inch</text>
+<text x="170" y="192" font-size="17" fill="#111827" text-anchor="middle">অল্প, বড় dot: ছবি মোটা দাগের</text>
+<text x="530" y="192" font-size="17" fill="#111827" text-anchor="middle">অনেক, ছোট dot: ছবি সূক্ষ্ম</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="280" viewBox="0 0 860 280" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="860" height="280" fill="#fff"/>
+
+<text x="180" y="28" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Department (parent)</text>
+<rect x="50" y="42" width="130" height="32" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="115.0" y="64.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">dept_id</text>
+<rect x="180" y="42" width="130" height="32" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="245.0" y="64.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">name</text>
+<rect x="50" y="74" width="130" height="32" rx="0" fill="#dcfce7" stroke="#475569" stroke-width="1.5"/>
+<text x="115.0" y="96.0" font-size="17" fill="#0f172a" text-anchor="middle">10</text>
+<rect x="180" y="74" width="130" height="32" rx="0" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+<text x="245.0" y="96.0" font-size="17" fill="#0f172a" text-anchor="middle">IT</text>
+<rect x="50" y="106" width="130" height="32" rx="0" fill="#dcfce7" stroke="#475569" stroke-width="1.5"/>
+<text x="115.0" y="128.0" font-size="17" fill="#0f172a" text-anchor="middle">20</text>
+<rect x="180" y="106" width="130" height="32" rx="0" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+<text x="245.0" y="128.0" font-size="17" fill="#0f172a" text-anchor="middle">HR</text>
+<text x="610" y="28" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Employee-তে নতুন row</text>
+<rect x="440" y="42" width="400" height="44" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="640.0" y="70.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">INSERT (1, 'Rahim', 10): 10 আছে, ঢুকল</text>
+<rect x="440" y="102" width="400" height="44" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="3"/>
+<text x="640.0" y="130.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">INSERT (2, 'Karim', 99): 99 নেই, বাতিল</text>
+<rect x="440" y="162" width="400" height="44" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="640.0" y="190.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">INSERT (3, 'Salma', NULL): ঢুকল</text>
+<line x1="440" y1="64" x2="321.8" y2="86.2" stroke="#15803d" stroke-width="2.5"/><path d="M312 88 L320.7 80.3 L322.9 92.1 z" fill="#15803d"/>
+<line x1="440" y1="128" x2="309.7" y2="159.6" stroke="#b91c1c" stroke-width="2.5" stroke-dasharray="6 5"/><path d="M300 162 L308.3 153.8 L311.1 165.5 z" fill="#b91c1c"/>
+<text x="270" y="176" font-size="17" fill="#b91c1c" text-anchor="middle" font-weight="bold">99 নেই</text>
+<text x="430" y="250" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Referential constraint: child-এর মান parent-এ থাকতে হবে, অথবা NULL হতে হবে।</text>
+</svg>

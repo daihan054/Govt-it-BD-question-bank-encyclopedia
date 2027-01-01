@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="300" viewBox="0 0 820 300" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="820" height="300" fill="#fff"/>
+<text x="410" y="28" font-size="18" fill="#1d4ed8" text-anchor="middle" font-weight="bold">যাওয়ার সময়: শুধু call, কিছু print হয় না</text>
+<rect x="50" y="60" width="120" height="44" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="110.0" y="87.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">fun1(1)</text>
+<rect x="50" y="180" width="120" height="44" rx="0" fill="#bbf7d0" stroke="#475569" stroke-width="1.5"/>
+<text x="110.0" y="207.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">print 1</text>
+<path d="M238.0 82.0 L228.3 76.7 L228.3 87.3 z" fill="#1d4ed8"/>
+<line x1="170" y1="82" x2="230.0" y2="82.0" stroke="#1d4ed8" stroke-width="2.5"/>
+<path d="M172.0 202.0 L181.7 207.3 L181.7 196.7 z" fill="#15803d"/>
+<line x1="240" y1="202" x2="180.0" y2="202.0" stroke="#15803d" stroke-width="2.5"/>
+<rect x="240" y="60" width="120" height="44" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="300.0" y="87.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">fun1(2)</text>
+<rect x="240" y="180" width="120" height="44" rx="0" fill="#bbf7d0" stroke="#475569" stroke-width="1.5"/>
+<text x="300.0" y="207.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">print 2</text>
+<path d="M428.0 82.0 L418.3 76.7 L418.3 87.3 z" fill="#1d4ed8"/>
+<line x1="360" y1="82" x2="420.0" y2="82.0" stroke="#1d4ed8" stroke-width="2.5"/>
+<path d="M362.0 202.0 L371.7 207.3 L371.7 196.7 z" fill="#15803d"/>
+<line x1="430" y1="202" x2="370.0" y2="202.0" stroke="#15803d" stroke-width="2.5"/>
+<rect x="430" y="60" width="120" height="44" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="490.0" y="87.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">fun1(3)</text>
+<rect x="430" y="180" width="120" height="44" rx="0" fill="#bbf7d0" stroke="#475569" stroke-width="1.5"/>
+<text x="490.0" y="207.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">print 3</text>
+<path d="M618.0 82.0 L608.3 76.7 L608.3 87.3 z" fill="#1d4ed8"/>
+<line x1="550" y1="82" x2="610.0" y2="82.0" stroke="#1d4ed8" stroke-width="2.5"/>
+<path d="M552.0 202.0 L561.7 207.3 L561.7 196.7 z" fill="#15803d"/>
+<line x1="620" y1="202" x2="560.0" y2="202.0" stroke="#15803d" stroke-width="2.5"/>
+<rect x="620" y="60" width="120" height="44" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="680.0" y="87.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">fun1(4)</text>
+<rect x="620" y="180" width="120" height="44" rx="0" fill="#bbf7d0" stroke="#475569" stroke-width="1.5"/>
+<text x="680.0" y="207.95" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">print 4</text>
+<path d="M740 82 H790 V202 H752" fill="none" stroke="#475569" stroke-width="2"/>
+<path d="M742.0 202.0 L751.7 207.3 L751.7 196.7 z" fill="#475569"/>
+<line x1="760" y1="202" x2="750.0" y2="202.0" stroke="#475569" stroke-width="2"/>
+<text x="690" y="148" font-size="17" fill="#b91c1c" text-anchor="middle" font-weight="bold">NULL: ফেরা শুরু</text>
+<text x="410" y="264" font-size="18" fill="#15803d" text-anchor="middle" font-weight="bold">ফেরার সময় print: 4, 3, 2, 1</text>
+</svg>

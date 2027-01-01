@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504" height="474" viewBox="0 0 504 474">
+<rect width="504" height="474" fill="#ffffff"/>
+<text x="200" y="44" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="22" fill="#0f172a" text-anchor="middle" font-weight="bold">4x</text>
+<text x="66" y="188" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="22" fill="#0f172a" text-anchor="end" font-weight="bold">4x</text>
+<text x="392" y="44" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="22" fill="#0f172a" text-anchor="middle" font-weight="bold">5</text>
+<text x="66" y="380" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="22" fill="#0f172a" text-anchor="end" font-weight="bold">5</text>
+<rect x="80" y="60" width="240" height="240" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="200" y="188" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="22" fill="#0f172a" text-anchor="middle">16x²</text>
+<rect x="320" y="60" width="144" height="240" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="392" y="174" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="22" fill="#0f172a" text-anchor="middle">4x × 5</text>
+<text x="392" y="202" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="22" fill="#0f172a" text-anchor="middle">= 20x</text>
+<rect x="80" y="300" width="240" height="144" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="200" y="380" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="22" fill="#0f172a" text-anchor="middle">5 × 4x = 20x</text>
+<rect x="320" y="300" width="144" height="144" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="392" y="380" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="22" fill="#0f172a" text-anchor="middle">25</text>
+</svg>

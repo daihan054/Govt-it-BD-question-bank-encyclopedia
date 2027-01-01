@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="300" viewBox="0 0 820 300" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="820" height="300" fill="#ffffff"/>
+<g stroke="#f59e0b" stroke-width="5">
+<line x1="100" y1="95" x2="735" y2="95"/><line x1="100" y1="135" x2="735" y2="135"/><line x1="100" y1="175" x2="735" y2="175"/>
+</g>
+<g fill="#f59e0b"><path d="M733 84 L755 95 L733 106 Z"/><path d="M733 124 L755 135 L733 146 Z"/><path d="M733 164 L755 175 L733 186 Z"/></g>
+<rect x="60" y="50" width="44" height="170" rx="6" fill="#fde68a" stroke="#b45309" stroke-width="3"/>
+<rect x="200" y="50" width="30" height="170" fill="#cbd5e1" stroke="#475569" stroke-width="3"/>
+<rect x="320" y="50" width="70" height="170" fill="#86efac" stroke="#15803d" stroke-width="3"/>
+<rect x="480" y="50" width="30" height="170" fill="#cbd5e1" stroke="#475569" stroke-width="3"/>
+<rect x="610" y="50" width="30" height="57" fill="#f87171"/><rect x="610" y="107" width="30" height="57" fill="#4ade80"/><rect x="610" y="164" width="30" height="56" fill="#60a5fa"/>
+<rect x="610" y="50" width="30" height="170" fill="none" stroke="#1c2434" stroke-width="3"/>
+<g font-size="18" text-anchor="middle" fill="#1c2434">
+<text x="82" y="250">Backlight</text>
+<text x="215" y="250">Polarizer</text>
+<text x="355" y="250" font-weight="bold" fill="#15803d">Liquid crystal</text>
+<text x="495" y="250">Polarizer</text>
+<text x="625" y="250">Color filter</text>
+<text x="785" y="142">চোখ</text>
+<text x="355" y="278" fill="#15803d">আলো নিয়ন্ত্রণ করে</text>
+</g>
+</svg>

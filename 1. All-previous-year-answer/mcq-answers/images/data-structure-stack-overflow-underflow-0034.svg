@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="760" height="360" fill="#ffffff"/>
+<text x="200" y="34" font-size="22" fill="#b91c1c" text-anchor="middle" font-weight="bold">Overflow</text>
+<path d="M130 110L130 312L270 312L270 110" fill="none" stroke="#1c2434" stroke-width="3"/>
+<rect x="138" y="268" width="124" height="34" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+<text x="200.0" y="291.3" font-size="18" fill="#1c2434" text-anchor="middle">a</text>
+<rect x="138" y="230" width="124" height="34" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+<text x="200.0" y="253.3" font-size="18" fill="#1c2434" text-anchor="middle">b</text>
+<rect x="138" y="192" width="124" height="34" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+<text x="200.0" y="215.3" font-size="18" fill="#1c2434" text-anchor="middle">c</text>
+<rect x="138" y="154" width="124" height="34" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+<text x="200.0" y="177.3" font-size="18" fill="#1c2434" text-anchor="middle">d</text>
+<rect x="138" y="116" width="124" height="34" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+<text x="200.0" y="139.3" font-size="18" fill="#1c2434" text-anchor="middle">e</text>
+<rect x="300" y="60" width="120" height="40" rx="6" fill="#fef2f2" stroke="#b91c1c" stroke-width="2"/>
+<text x="360.0" y="86.3" font-size="18" fill="#1c2434" text-anchor="middle" font-weight="bold">push(f)</text>
+<path d="M300 80L205 80L205 100" fill="none" stroke="#b91c1c" stroke-width="2.5"/>
+<polygon points="205.0,103.0 210.3,90.3 199.7,90.3" fill="#b91c1c"/>
+<text x="200" y="342" font-size="18" fill="#1c2434" text-anchor="middle">5টি ঘরের 5টিই ভরা</text>
+<text x="580" y="34" font-size="22" fill="#c2410c" text-anchor="middle" font-weight="bold">Underflow</text>
+<path d="M510 110L510 312L650 312L650 110" fill="none" stroke="#1c2434" stroke-width="3"/>
+<rect x="518" y="268" width="124" height="34" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="518" y="230" width="124" height="34" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="518" y="192" width="124" height="34" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="518" y="154" width="124" height="34" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="518" y="116" width="124" height="34" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="580" y="88" font-size="18" fill="#c2410c" text-anchor="middle" font-weight="bold">pop()</text>
+<text x="580" y="342" font-size="18" fill="#1c2434" text-anchor="middle">stack খালি, বের করার কিছু নেই</text>
+</svg>

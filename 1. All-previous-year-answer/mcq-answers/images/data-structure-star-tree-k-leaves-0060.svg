@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="300" viewBox="0 0 700 300" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="700" height="300" fill="#ffffff"/>
+<path d="M180 150L70 60" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M180 150L290 60" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M180 150L70 240" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M180 150L290 240" fill="none" stroke="#475569" stroke-width="2.5"/>
+<circle cx="180" cy="150" r="26" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/><text x="180" y="157" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="70" cy="60" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="70" y="67" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">L1</text>
+<circle cx="290" cy="60" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="290" y="67" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">L2</text>
+<circle cx="70" cy="240" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="70" y="247" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">L3</text>
+<circle cx="290" cy="240" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="290" y="247" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">L4</text>
+<text x="380" y="110" font-size="20" fill="#1d4ed8" text-anchor="start" font-weight="bold">K = 4টি leaf (নীল)</text>
+<text x="380" y="150" font-size="20" fill="#15803d" text-anchor="start" font-weight="bold">+ মাঝের 1টি node (সবুজ)</text>
+<text x="380" y="195" font-size="20" fill="#1c2434" text-anchor="start" font-weight="bold">মোট = 4 + 1 = 5 = K + 1</text>
+</svg>

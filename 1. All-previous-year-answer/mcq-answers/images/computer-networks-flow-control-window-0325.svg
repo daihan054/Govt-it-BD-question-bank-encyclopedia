@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="330" viewBox="0 0 860 330" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="860" height="330" fill="#ffffff"/><rect x="20" y="15" width="170" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="105.0" y="46.0" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">Sender</text>
+<rect x="670" y="15" width="170" height="50" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="755.0" y="46.0" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">Receiver</text>
+<line x1="105" y1="65" x2="105" y2="315" stroke="#6b7280" stroke-width="2"/>
+<line x1="755" y1="65" x2="755" y2="315" stroke="#6b7280" stroke-width="2"/>
+<text x="430" y="93" font-size="18" fill="#15803d" text-anchor="middle" font-weight="bold">window = 3000: আর 3000 byte নিতে পারব</text>
+<line x1="753" y1="100" x2="107" y2="100" stroke="#16a34a" stroke-width="2.5"/>
+<polygon points="107.0,100.0 116.9,104.8 116.9,95.2" fill="#16a34a"/>
+<text x="430" y="139" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">3000 byte data</text>
+<line x1="107" y1="146" x2="753" y2="146" stroke="#2563eb" stroke-width="2.5"/>
+<polygon points="753.0,146.0 743.1,141.2 743.1,150.8" fill="#2563eb"/>
+<text x="430" y="185" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">window = 0: buffer ভরা, থামুন</text>
+<line x1="753" y1="192" x2="107" y2="192" stroke="#dc2626" stroke-width="2.5"/>
+<polygon points="107.0,192.0 116.9,196.8 116.9,187.2" fill="#dc2626"/>
+<text x="430" y="231" font-size="18" fill="#15803d" text-anchor="middle" font-weight="bold">window = 2000: জায়গা হয়েছে, পাঠান</text>
+<line x1="753" y1="238" x2="107" y2="238" stroke="#16a34a" stroke-width="2.5"/>
+<polygon points="107.0,238.0 116.9,242.8 116.9,233.2" fill="#16a34a"/>
+<text x="430" y="277" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">2000 byte data</text>
+<line x1="107" y1="284" x2="753" y2="284" stroke="#2563eb" stroke-width="2.5"/>
+<polygon points="753.0,284.0 743.1,279.2 743.1,288.8" fill="#2563eb"/></svg>

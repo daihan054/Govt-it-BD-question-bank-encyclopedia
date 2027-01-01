@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="390" viewBox="0 0 820 390" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="820" height="390" fill="#ffffff"/>
+<text x="195" y="36" font-size="22" fill="#15803d" text-anchor="middle" font-weight="bold">Memory-mapped I/O</text>
+<text x="195" y="66" font-size="18" fill="#1c2434" text-anchor="middle">একটাই address space</text>
+<rect x="75" y="84" width="240" height="150" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="195" y="165" font-size="22" fill="#1d4ed8" text-anchor="middle" font-weight="bold">RAM</text>
+<rect x="75" y="234" width="240" height="70" rx="0" fill="#bbf7d0" stroke="#15803d" stroke-width="3"/>
+<text x="195" y="276" font-size="22" fill="#15803d" text-anchor="middle" font-weight="bold">I/O device</text>
+<text x="195" y="340" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">LDA, STA, MOV</text>
+<text x="195" y="368" font-size="18" fill="#1c2434" text-anchor="middle">দুটোর জন্যই একই instruction</text>
+<path d="M400 20V380" stroke="#cbd5e1" stroke-width="2"/>
+<text x="620" y="36" font-size="22" fill="#c2410c" text-anchor="middle" font-weight="bold">Isolated I/O</text>
+<text x="620" y="66" font-size="18" fill="#1c2434" text-anchor="middle">দুটি আলাদা address space</text>
+<rect x="430" y="84" width="180" height="220" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="520" y="200" font-size="22" fill="#1d4ed8" text-anchor="middle" font-weight="bold">RAM</text>
+<rect x="640" y="184" width="150" height="120" rx="0" fill="#ffedd5" stroke="#c2410c" stroke-width="3"/>
+<text x="715" y="250" font-size="21" fill="#c2410c" text-anchor="middle" font-weight="bold">I/O port</text>
+<text x="520" y="340" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">LDA, STA, MOV</text>
+<text x="715" y="340" font-size="20" fill="#c2410c" text-anchor="middle" font-weight="bold">IN, OUT</text>
+<text x="620" y="368" font-size="18" fill="#1c2434" text-anchor="middle">port-এর জন্য বিশেষ instruction</text>
+</svg>

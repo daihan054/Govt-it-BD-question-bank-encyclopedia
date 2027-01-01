@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="18">
+<rect width="760" height="330" fill="#ffffff"/>
+<text x="20" y="32" font-weight="bold">Baseband: একটি cable, একটি signal</text>
+<rect x="20" y="48" width="720" height="60" rx="30" fill="#eceff1" stroke="#546e7a" stroke-width="2"/>
+<rect x="60" y="62" width="640" height="32" fill="#90caf9" stroke="#1565c0"/>
+<text x="380" y="84" text-anchor="middle">Digital data</text>
+<text x="20" y="152" font-weight="bold">Broadband: একটি coaxial cable, অনেক channel (FDM)</text>
+<rect x="20" y="168" width="720" height="140" rx="40" fill="#e8f5e9" stroke="#2e7d32" stroke-width="3"/>
+<rect x="60" y="182" width="640" height="32" fill="#ffcc80" stroke="#e65100"/>
+<text x="380" y="204" text-anchor="middle">Channel 3: video</text>
+<rect x="60" y="222" width="640" height="32" fill="#ce93d8" stroke="#6a1b9a"/>
+<text x="380" y="244" text-anchor="middle">Channel 2: voice</text>
+<rect x="60" y="262" width="640" height="32" fill="#90caf9" stroke="#1565c0"/>
+<text x="380" y="284" text-anchor="middle">Channel 1: data</text>
+</svg>

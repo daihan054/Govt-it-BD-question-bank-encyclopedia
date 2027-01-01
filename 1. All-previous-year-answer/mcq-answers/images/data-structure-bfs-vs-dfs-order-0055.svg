@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="330" viewBox="0 0 800 330" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="800" height="330" fill="#ffffff"/>
+<path d="M190 60L100 150" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M190 60L280 150" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M100 150L50 240" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M100 150L150 240" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M280 150L230 240" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M280 150L330 240" fill="none" stroke="#475569" stroke-width="2.5"/>
+<circle cx="190" cy="60" r="26" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/><text x="190" y="67" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="100" cy="150" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="100" y="157" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="280" cy="150" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="280" y="157" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="50" cy="240" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="50" y="247" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">4</text>
+<circle cx="150" cy="240" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="150" y="247" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">5</text>
+<circle cx="230" cy="240" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="230" y="247" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">6</text>
+<circle cx="330" cy="240" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><text x="330" y="247" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">7</text>
+<path d="M600 60L510 150" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M600 60L690 150" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M510 150L460 240" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M510 150L560 240" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M690 150L640 240" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M690 150L740 240" fill="none" stroke="#475569" stroke-width="2.5"/>
+<circle cx="600" cy="60" r="26" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/><text x="600" y="67" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="510" cy="150" r="26" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/><text x="510" y="157" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="690" cy="150" r="26" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/><text x="690" y="157" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">5</text>
+<circle cx="460" cy="240" r="26" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/><text x="460" y="247" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="560" cy="240" r="26" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/><text x="560" y="247" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">4</text>
+<circle cx="640" cy="240" r="26" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/><text x="640" y="247" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">6</text>
+<circle cx="740" cy="240" r="26" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/><text x="740" y="247" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">7</text>
+<path d="M400 30L400 300" fill="none" stroke="#cbd5e1" stroke-width="2"/>
+<text x="190" y="310" font-size="18" fill="#1d4ed8" text-anchor="middle" font-weight="bold">BFS: এক level শেষ করে পরের level</text>
+<text x="600" y="310" font-size="18" fill="#c2410c" text-anchor="middle" font-weight="bold">DFS (preorder): এক branch-এ আগে গভীরে</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="310" viewBox="0 0 820 310" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 z" fill="#333"/></marker></defs>
+<rect width="820" height="310" fill="#ffffff"/>
+<rect x="20" y="30" width="210" height="250" rx="12" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/>
+<text x="125" y="65" font-size="20" text-anchor="middle" font-weight="bold" fill="#0d47a1">আপনার PC</text>
+<rect x="45" y="110" width="160" height="60" rx="8" fill="#ffcdd2" stroke="#c62828" stroke-width="2"/>
+<text x="125" y="147" font-size="18" text-anchor="middle" fill="#b71c1c" font-weight="bold">Private key</text>
+<text x="125" y="205" font-size="16" text-anchor="middle" fill="#b71c1c">এখান থেকে</text>
+<text x="125" y="230" font-size="16" text-anchor="middle" fill="#b71c1c">বের হয় না</text>
+<rect x="590" y="30" width="210" height="250" rx="12" fill="#f1f8e9" stroke="#558b2f" stroke-width="2"/>
+<text x="695" y="65" font-size="20" text-anchor="middle" font-weight="bold" fill="#33691e">Linux server</text>
+<rect x="615" y="110" width="160" height="60" rx="8" fill="#c8e6c9" stroke="#2e7d32" stroke-width="2"/>
+<text x="695" y="147" font-size="18" text-anchor="middle" fill="#1b5e20" font-weight="bold">Public key</text>
+<text x="695" y="205" font-size="16" text-anchor="middle" fill="#1b5e20">signature মিলিয়ে</text>
+<text x="695" y="230" font-size="16" text-anchor="middle" fill="#1b5e20">দেখে</text>
+<text x="410" y="95" font-size="17" text-anchor="middle" fill="#222">১. login চাই</text>
+<line x1="240" y1="108" x2="580" y2="108" stroke="#333" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="410" y="157" font-size="17" text-anchor="middle" fill="#222">২. private key দিয়ে করা signature</text>
+<line x1="240" y1="170" x2="580" y2="170" stroke="#333" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="410" y="219" font-size="17" text-anchor="middle" fill="#1b5e20" font-weight="bold">৩. মিলেছে, login দেওয়া হলো</text>
+<line x1="580" y1="232" x2="240" y2="232" stroke="#333" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="410" y="272" font-size="16" text-anchor="middle" fill="#555">পুরো পথ SSH দিয়ে encrypted</text>
+</svg>

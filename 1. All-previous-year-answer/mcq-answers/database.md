@@ -40,29 +40,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) DELETE.** DELETE removes rows (records) from a table, and the table itself stays.
+   **সঠিক উত্তর: (C) DELETE।** `DELETE` command table থেকে record মুছে ফেলে, কিন্তু table নিজে থেকে যায়।
 
-   A *record* is one row of a table. DELETE is a DML (Data Manipulation Language) command, which means it works on the data inside the table. You can remove only some rows by adding a WHERE condition, or all rows by leaving WHERE out:
+   **আগে বেসিকটা বুঝি**
+
+   Database-এ data রাখা হয় **table**-এ। একটি table-এর প্রতিটি আড়াআড়ি লাইন হলো একটি **row**। এক row-তে একজন বা একটি জিনিসের পুরো তথ্য থাকে, তাই row-এর আরেক নাম **record**। যেমন `students` table-এ প্রতিটি student-এর জন্য একটি record।
+
+   কিছু "মুছে ফেলা" তিন রকম হতে পারে: কয়েকটি row মোছা, সব row মোছা, অথবা পুরো table-টাই তুলে দেওয়া। SQL-এ এই তিন কাজের জন্য তিনটি আলাদা command আছে।
+
+   ![শুরুতে 3টি row-এর table; DELETE-এর পর 2টি row, TRUNCATE-এর পর খালি table, DROP-এর পর কিছুই নেই](images/database-delete-truncate-drop-0001.svg)
+   *দেখুন, DELETE-এ শুধু Karim-এর row গেছে, বাকি সব ঠিক আছে।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্ন চাইছে "removes records", অর্থাৎ row মোছার command।
+   - ধাপ ২: কোন row মুছবে, সেটা `WHERE` দিয়ে বলা যায়। ছবির কাজটি করে এই command:
 
    ```sql
-   DELETE FROM students WHERE gpa < 2.0;
+   DELETE FROM students WHERE id = 2;
    ```
 
-   Why the other options are wrong:
-   - **A) ALTER** changes the structure of a table, for example adding a column. It does not remove rows.
-   - **B) DROP** removes the whole table object, structure and data together, not just records.
-   - **D) REMOVE** is not an SQL command at all.
+   - ধাপ ৩: `WHERE` না লিখলে সব row মুছে যায়, তবু খালি table-টা থাকে। তাই উত্তর `DELETE`।
 
-   **Remember for the exam:**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Command | Type | What it removes | WHERE allowed? | Table structure kept? |
+   - (A) `ALTER` table-এর গঠন বদলায়, যেমন নতুন column যোগ করা। এটি record মোছে না।
+   - (B) `DROP` শুধু record নয়, পুরো table-টাই তুলে দেয়।
+   - (D) `REMOVE` শুনতে ঠিক মনে হয়, কিন্তু SQL-এ এমন কোনো command নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Command | ধরন | কী মোছে | `WHERE` চলে? | table থাকে? |
    |---|---|---|---|---|
-   | DELETE | DML | chosen rows (or all rows) | Yes | Yes |
-   | TRUNCATE | DDL | all rows at once | No | Yes |
-   | DROP | DDL | the whole table: rows + structure | No | No |
+   | `DELETE` | DML | বাছাই করা row বা সব row | হ্যাঁ | হ্যাঁ |
+   | `TRUNCATE` | DDL | সব row একসঙ্গে | না | হ্যাঁ |
+   | `DROP` | DDL | row সহ পুরো table | না | না |
 
-   - DELETE without WHERE empties the table but keeps it.
-   - REMOVE, ERASE and PURGE are not standard SQL commands.
+   - DML (Data Manipulation Language) কাজ করে data নিয়ে, DDL (Data Definition Language) কাজ করে table-এর গঠন নিয়ে।
+   - `WHERE` ছাড়া `DELETE` চালালে সব record চলে যায়, তাই সাবধান।
 
    </blockquote>
    </details>
@@ -79,26 +94,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) SELECT.** SELECT is the SQL command that reads (retrieves) data from one or more tables.
+   **সঠিক উত্তর: (c) SELECT।** Database থেকে data পড়ে এনে দেখানোর command হলো `SELECT`।
 
-   A query is a request for data. In SQL every query starts with SELECT, followed by the columns you want and FROM with the table name:
+   **আগে বেসিকটা বুঝি**
+
+   "Retrieve" মানে তুলে আনা। Data আগে থেকেই table-এ জমা আছে, আপনি শুধু সেটা দেখতে চান। কিছু যোগ, বদল বা মোছার দরকার নেই। Database-এর কাছে এভাবে data চাওয়াকে বলে **query**।
+
+   একটি সহজ query দেখুন:
 
    ```sql
    SELECT name, gpa FROM students;
    ```
 
-   SELECT only reads. It never changes the data stored in the table.
+   - `SELECT name, gpa` = কোন কোন column দেখতে চাই
+   - `FROM students` = কোন table থেকে
 
-   Why the other options are wrong:
-   - **(a) UPDATE** changes values in existing rows.
-   - **(b) DELETE** removes rows from a table.
-   - **(d) INSERT** adds new rows to a table.
+   **মনে রাখার সহজ উপায়**
 
-   **Remember for the exam:**
-   - SELECT belongs to DQL (Data Query Language). Some books put it in DML; GeeksforGeeks lists it as DQL.
-   - INSERT, UPDATE and DELETE are DML because they change the data.
-   - `SELECT *` means "all columns".
-   - The four basic data operations are often called CRUD: Create (INSERT), Read (SELECT), Update (UPDATE), Delete (DELETE).
+   Data নিয়ে চারটি মূল কাজকে একসঙ্গে **CRUD** বলে। প্রশ্নের চারটি অপশন ঠিক এই চারটি কাজ:
+
+   | কাজ | মানে | SQL command |
+   |---|---|---|
+   | Create | নতুন row যোগ | `INSERT` |
+   | Read | data পড়া | `SELECT` |
+   | Update | পুরোনো মান বদল | `UPDATE` |
+   | Delete | row মোছা | `DELETE` |
+
+   "Retrieve" হলো Read, তাই উত্তর `SELECT`।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) `UPDATE` আগে থেকে থাকা row-এর মান বদলায়।
+   - (b) `DELETE` table থেকে row মুছে দেয়।
+   - (d) `INSERT` table-এ নতুন row যোগ করে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `SELECT` শুধু পড়ে, জমা থাকা data বদলায় না।
+   - অনেক বইয়ে `SELECT`-কে আলাদা দলে রাখা হয়: **DQL** (Data Query Language)। Oracle-এর documentation ও কিছু বই একে DML-এর ভেতরে ধরে।
+   - `SELECT *` মানে সব column।
+   - `INSERT`, `UPDATE`, `DELETE` data বদলায়, তাই এগুলো **DML** (Data Manipulation Language)।
 
    </blockquote>
    </details>
@@ -115,31 +150,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) HAVING.** HAVING filters groups made by GROUP BY, and its condition can use aggregate functions such as COUNT() or SUM().
+   **সঠিক উত্তর: (c) HAVING।** অনেকগুলো row মিলিয়ে group বানানোর পর কোন group থাকবে, সেটা ঠিক করে `HAVING`।
 
-   An *aggregate function* takes many rows and returns one value, like COUNT(), SUM(), AVG(), MAX() and MIN(). GROUP BY puts rows with the same value into groups. After the groups are made, HAVING keeps only the groups that pass a condition:
+   **আগে বেসিকটা বুঝি**
+
+   প্রশ্নে দুটি শব্দ বুঝতে হবে: "grouped results" আর "aggregate condition"।
+
+   - **Group:** `GROUP BY dept` লিখলে একই `dept`-এর সব row এক দলে চলে আসে। যেমন IT-এর সবাই এক group, HR-এর সবাই আরেক group।
+   - **Aggregate function:** যে function অনেক row নিয়ে একটি মান দেয়। যেমন `COUNT()` গোনে, `SUM()` যোগ করে, `AVG()` গড় বের করে, `MAX()` ও `MIN()` সবচেয়ে বড় ও ছোট মান দেয়।
+   - **Aggregate condition:** এমন শর্ত যাতে aggregate function থাকে, যেমন "যে dept-এ 2 জনের বেশি আছে"।
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```sql
    SELECT dept, COUNT(*) FROM employee
    GROUP BY dept
-   HAVING COUNT(*) > 5;
+   HAVING COUNT(*) > 2;
    ```
 
-   Why the other options are wrong:
-   - **(a) WHERE** filters single rows *before* grouping, and it cannot contain an aggregate function.
-   - **(b) ORDER BY** only sorts the result; it does not filter.
-   - **(d) DISTINCT** removes duplicate rows from the result; it does not test a condition.
+   ![পাঁচটি row থেকে GROUP BY দিয়ে IT (3 জন) ও HR (2 জন) group; HAVING COUNT(*) > 2 শর্তে শুধু IT থাকে](images/database-group-by-having-filter-0003.svg)
+   *বাম থেকে ডানে দেখুন: row থেকে group, তারপর HAVING-এর ছাঁকনি।*
 
-   **Remember for the exam:**
+   - ধাপ ১: `GROUP BY dept` পাঁচটি row-কে দুটি group-এ ভাগ করে: IT (3 জন), HR (2 জন)।
+   - ধাপ ২: `HAVING COUNT(*) > 2` প্রতিটি group পরীক্ষা করে। IT-তে 3 > 2 সত্য, HR-এ 2 > 2 মিথ্যা।
+   - ধাপ ৩: result-এ শুধু IT থাকে। Group ছাঁকার এই কাজটাই `HAVING`-এর।
 
-   | | WHERE | HAVING |
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) `WHERE`-ও ছাঁকে, তবে group নয়, একটি একটি row। এটি group হওয়ার **আগে** চলে, তাই এতে `COUNT(*)` লেখা যায় না।
+   - (b) `ORDER BY` result সাজায়, কিছু বাদ দেয় না।
+   - (d) `DISTINCT` একই রকম row বারবার এলে একটি রাখে। এটি কোনো শর্ত পরীক্ষা করে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | | `WHERE` | `HAVING` |
    |---|---|---|
-   | Works on | single rows | groups |
-   | Runs | before GROUP BY | after GROUP BY |
-   | Aggregate functions allowed? | No | Yes |
-   | Used with | SELECT, UPDATE, DELETE | SELECT only |
+   | কী ছাঁকে | একটি একটি row | group |
+   | কখন চলে | `GROUP BY`-এর আগে | `GROUP BY`-এর পরে |
+   | Aggregate function চলে? | না | হ্যাঁ |
 
-   - Order inside a query: WHERE, then GROUP BY, then HAVING, then ORDER BY.
+   - লেখার ক্রম: `WHERE`, `GROUP BY`, `HAVING`, `ORDER BY`।
 
    </blockquote>
    </details>
@@ -156,24 +206,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) TRUNCATE TABLE.** TRUNCATE removes every row in one go, but the table, its columns and its constraints stay in place.
+   **সঠিক উত্তর: (b) TRUNCATE TABLE।** এটি table-এর সব row একবারে মুছে ফেলে, কিন্তু খালি table-টা রেখে দেয়।
 
-   After `TRUNCATE TABLE students;` the table `students` still exists and is empty, ready for new rows. TRUNCATE is a DDL (Data Definition Language) command. It is usually faster than `DELETE` without WHERE for emptying a big table, because it does not remove rows one by one.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **(a) DROP TABLE** removes the rows *and* the table structure. The table is gone.
-   - **(c) ALTER TABLE** changes the structure (add, drop or change a column); it does not remove rows.
-   - **(d) CREATE TABLE** makes a new table.
+   একটি table-এর দুটি অংশ আলাদা করে ভাবুন:
 
-   **Remember for the exam:**
+   - **Structure (গঠন):** table-এর নাম, কী কী column আছে, column-এর data type ও নিয়মকানুন। এটা যেন একটি ছাপানো খালি form।
+   - **Row (data):** সেই form-এ লেখা তথ্য।
 
-   | Command | Type | What it removes | WHERE allowed? | Table structure kept? |
-   |---|---|---|---|---|
-   | DELETE | DML | chosen rows (or all rows) | Yes | Yes |
-   | TRUNCATE | DDL | all rows at once | No | Yes |
-   | DROP | DDL | the whole table: rows + structure | No | No |
+   প্রশ্ন চাইছে: লেখা সব মুছে যাক, কিন্তু খালি form-টা থাকুক।
 
-   - TRUNCATE cannot take a WHERE clause; to remove only some rows, use DELETE.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ```sql
+   TRUNCATE TABLE students;
+   ```
+
+   - ধাপ ১: এটি চালানোর পর `students` table-এ একটিও row থাকে না।
+   - ধাপ ২: কিন্তু table, তার column ও নিয়ম আগের মতোই থাকে। তাই সঙ্গে সঙ্গে আবার নতুন row ঢোকানো যায়।
+   - ধাপ ৩: "all rows" গেল, "structure" থাকল। দুটো শর্তই মিলল।
+
+   `DELETE FROM students;` দিয়েও table খালি করা যায়, কিন্তু সেটি এই প্রশ্নের অপশনে নেই। `DELETE` একটি একটি করে row মোছে, তাই বড় table-এ `TRUNCATE` সাধারণত অনেক দ্রুত।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) `DROP TABLE` row-ও মোছে, structure-ও মোছে। Table আর থাকেই না।
+   - (c) `ALTER TABLE` structure বদলায়, যেমন column যোগ বা বাদ। এটি row খালি করার command নয়।
+   - (d) `CREATE TABLE` নতুন table বানায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `TRUNCATE`-এ `WHERE` দেওয়া যায় না। কিছু row মুছতে হলে `DELETE ... WHERE` লাগে।
+   - `TRUNCATE` data মুছলেও এটি **DDL** (Data Definition Language) command। `DELETE` হলো **DML**।
+   - MySQL-এ `TRUNCATE` করলে আর rollback (আগের অবস্থায় ফেরা) করা যায় না, আর `AUTO_INCREMENT` নম্বর আবার শুরু থেকে গোনে।
+   - এক লাইনে: `DELETE` = row, `TRUNCATE` = সব row, `DROP` = পুরো table।
 
    </blockquote>
    </details>
@@ -190,25 +257,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) ORDER BY GPA DESC.** ORDER BY sorts the result rows, and the keyword DESC (descending) puts the biggest value first.
+   **সঠিক উত্তর: (b) ORDER BY GPA DESC।** `ORDER BY` result সাজায়, আর `DESC` বড় মানকে উপরে রাখে।
+
+   **আগে বেসিকটা বুঝি**
+
+   Query-র result কোন ক্রমে আসবে, সেটা না বললে database কোনো নির্দিষ্ট ক্রমের নিশ্চয়তা দেয় না। ক্রম ঠিক করতে query-র শেষে `ORDER BY` লিখতে হয়। এর দুটি দিক আছে:
+
+   - **ASC** (ascending) = ছোট থেকে বড়। কিছু না লিখলে এটাই ধরা হয়।
+   - **DESC** (descending) = বড় থেকে ছোট।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: কাজটা হলো "sort", তাই clause হবে `ORDER BY`। (Clause মানে query-র একটি অংশ।)
+   - ধাপ ২: কোন column ধরে সাজাব? `GPA`।
+   - ধাপ ৩: "highest to lowest" মানে বড় থেকে ছোট, তাই `DESC`।
 
    ```sql
    SELECT name, gpa FROM students
    ORDER BY gpa DESC;
    ```
 
-   By default ORDER BY sorts in ascending order (ASC), from smallest to largest. Writing DESC after the column reverses it, so the highest GPA comes on top.
+   | সাজানোর আগে | `ORDER BY gpa DESC`-এর পরে |
+   |---|---|
+   | Rina 3.50 | Karim 3.90 |
+   | Karim 3.90 | Rina 3.50 |
+   | Mitu 3.20 | Mitu 3.20 |
 
-   Why the other options are wrong:
-   - **(a) GROUP BY GPA ASC** groups rows that have the same GPA; it is not a sorting clause, and GROUP BY does not take ASC/DESC in standard SQL.
-   - **(c) SORT BY GPA** is not a standard SQL clause.
-   - **(d) HAVING GPA HIGHEST** is not valid SQL; HAVING filters groups, and HIGHEST is not a keyword.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam:**
-   - ASC is the default; DESC must be written.
-   - You can sort by many columns: `ORDER BY gpa DESC, name ASC` (ties on GPA are sorted by name).
-   - ORDER BY is applied last, after WHERE, GROUP BY, HAVING and SELECT.
-   - To get only the top few rows, add `LIMIT n` (MySQL) or `TOP n` (SQL Server).
+   - (a) `GROUP BY` একই GPA-র row-গুলোকে এক দলে আনে, সাজানো এর কাজ নয়। তার ওপর `ASC` মানে ছোট থেকে বড়, যা উল্টো।
+   - (c) `SORT BY` standard SQL-এ নেই।
+   - (d) `HAVING` group ছাঁকে, আর `HIGHEST` নামে SQL-এ কোনো keyword নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `DESC` লিখতেই হয়। না লিখলে ছোট থেকে বড় (`ASC`) হয়ে যায়।
+   - একাধিক column দিয়ে সাজানো যায়: `ORDER BY gpa DESC, name ASC`। GPA সমান হলে নাম ধরে সাজবে।
+   - `ORDER BY x, y DESC`-এ `DESC` শুধু `y`-এর জন্য, `x` হবে `ASC`।
+   - শুধু প্রথম কয়েকজন চাইলে MySQL-এ `LIMIT 3`, SQL Server-এ `TOP 3`।
 
    </blockquote>
    </details>
@@ -225,23 +311,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) SELECT.** SELECT reads data from one or more tables and shows it as a result set.
+   **সঠিক উত্তর: (c) SELECT।** Table-এ জমা থাকা data পড়ে result হিসেবে দেখায় `SELECT`।
+
+   **আগে বেসিকটা বুঝি**
+
+   SQL-এর command-গুলোকে একটি প্রশ্ন দিয়ে আলাদা করা যায়: command চালানোর পর table-এর data কি বদলেছে?
+
+   - বদলেছে: `INSERT`, `UPDATE`, `DELETE`
+   - বদলায়নি, শুধু দেখেছি: `SELECT`
+
+   "Retrieve data" মানে data তুলে এনে দেখা, তাই দ্বিতীয় দল।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ধরুন `customers` table থেকে শুধু ঢাকার customer-দের দেখতে চান:
 
    ```sql
    SELECT * FROM customers WHERE city = 'Dhaka';
    ```
 
-   Here `*` means all columns. SELECT does not change any stored data; it only reads it.
+   - `SELECT *` = সব column দেখাও (`*` মানে সব)
+   - `FROM customers` = এই table থেকে
+   - `WHERE city = 'Dhaka'` = শুধু যে row-তে city-র মান Dhaka
 
-   Why the other options are wrong:
-   - **(a) INSERT** adds new rows.
-   - **(b) UPDATE** changes values in existing rows.
-   - **(d) DELETE** removes rows.
+   যে result আসে, তাকে **result set** বলে। মূল table যেমন ছিল তেমনই থাকে।
 
-   **Remember for the exam:**
-   - SELECT is the only command in DQL (Data Query Language). Older books call it DML.
-   - INSERT, UPDATE, DELETE are DML; CREATE, ALTER, DROP, TRUNCATE are DDL; GRANT, REVOKE are DCL; COMMIT, ROLLBACK are TCL.
-   - The clauses FROM, WHERE, GROUP BY, HAVING and ORDER BY are parts of a SELECT statement, not separate commands.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) `INSERT` নতুন row ঢোকায়।
+   - (b) `UPDATE` পুরোনো row-এর মান বদলায়, যেমন কারও ঠিকানা পাল্টানো।
+   - (d) `DELETE` row মুছে দেয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `SELECT` = **DQL** (Data Query Language)। যেসব বইয়ে DQL আলাদা নেই, সেখানে `SELECT` থাকে DML-এ।
+   - `INSERT`, `UPDATE`, `DELETE` = **DML**; `CREATE`, `ALTER`, `DROP`, `TRUNCATE` = **DDL**।
+   - `GRANT`, `REVOKE` = **DCL**; `COMMIT`, `ROLLBACK` = **TCL**।
+   - `FROM`, `WHERE`, `GROUP BY`, `HAVING`, `ORDER BY` আলাদা command নয়, এগুলো `SELECT` statement-এর অংশ।
 
    </blockquote>
    </details>
@@ -258,24 +364,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) WHERE.** WHERE keeps only the rows that satisfy a condition.
+   **সঠিক উত্তর: (b) WHERE।** `WHERE`-এ লেখা শর্ত যে row পূরণ করে, শুধু সেই row result-এ থাকে।
+
+   **আগে বেসিকটা বুঝি**
+
+   "Filter" মানে ছাঁকা: দরকারি row রেখে বাকিগুলো বাদ দেওয়া। একটি query-তে দুই ধরনের বাছাই হয়:
+
+   - কোন **column** দেখব? এটা বলে `SELECT`।
+   - কোন **row** দেখব? এটা বলে `WHERE`।
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```sql
    SELECT * FROM employee WHERE salary > 50000;
    ```
 
-   The database checks the condition for each row. Rows where it is true go into the result; the others are skipped. WHERE works before any grouping, and it is used with SELECT, UPDATE and DELETE.
+   Database প্রতিটি row ধরে শর্তটি পরীক্ষা করে:
 
-   Why the other options are wrong:
-   - **(a) SELECT** chooses which columns to show, not which rows.
-   - **(c) ORDER BY** sorts rows; it does not remove any.
-   - **(d) GROUP BY** puts rows into groups; filtering those groups is done by HAVING.
+   | name | salary | `salary > 50000`? | result-এ থাকে? |
+   |---|---|---|---|
+   | Rina | 60000 | সত্য | হ্যাঁ |
+   | Karim | 45000 | মিথ্যা | না |
+   | Mitu | 72000 | সত্য | হ্যাঁ |
 
-   **Remember for the exam:**
-   - WHERE filters rows; HAVING filters groups.
-   - WHERE cannot use aggregate functions like COUNT() or SUM(); HAVING can.
-   - Operators used in WHERE: `=`, `<>`, `>`, `<`, `BETWEEN`, `IN`, `LIKE`, `IS NULL`, `AND`, `OR`, `NOT`.
-   - Without WHERE, `UPDATE` or `DELETE` changes every row in the table.
+   Row ছাঁকার কাজটা করল `WHERE`, তাই এটাই উত্তর।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) `SELECT` ঠিক করে কোন column দেখা যাবে, কোন row নয়।
+   - (c) `ORDER BY` row সাজায়, একটি row-ও বাদ দেয় না।
+   - (d) `GROUP BY` একই মানের row-গুলোকে দলে ভাগ করে। দল ছাঁকতে লাগে `HAVING`।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `WHERE` ছাঁকে row, `HAVING` ছাঁকে group।
+   - `WHERE`-এর ভেতরে `COUNT()`, `SUM()`-এর মতো aggregate function (অনেক row থেকে এক মান বের করা function) সরাসরি চলে না।
+   - `WHERE`-এ চলে: `=`, `<>`, `>`, `<`, `BETWEEN`, `IN`, `LIKE`, `IS NULL`, `AND`, `OR`, `NOT`।
+   - `UPDATE` ও `DELETE`-এর সঙ্গেও `WHERE` লাগে। ভুলে না দিলে table-এর **সব** row বদলে বা মুছে যায়।
 
    </blockquote>
    </details>
@@ -292,30 +417,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) %.** In the LIKE operator, `%` stands for zero or more characters.
+   **সঠিক উত্তর: (b) %।** `LIKE`-এর ভেতরে `%` মানে "এখানে যা খুশি, যত খুশি অক্ষর থাকতে পারে"।
 
-   LIKE searches for a pattern inside text. A *wildcard* is a special symbol that can stand for other characters:
+   **আগে বেসিকটা বুঝি**
+
+   `name = 'Rahim'` লিখলে হুবহু Rahim-ই খোঁজা হয়। কিন্তু অনেক সময় পুরো নাম জানা থাকে না, শুধু জানা থাকে নামটা "Ra" দিয়ে শুরু। তখন `=` নয়, লাগে **LIKE** operator। এটি একটি নকশা (pattern) মিলিয়ে দেখে।
+
+   Pattern-এ যে চিহ্ন অন্য অক্ষরের জায়গা নেয়, তাকে বলে **wildcard**। তাসের joker যেমন যেকোনো তাস হতে পারে, wildcard তেমনি যেকোনো অক্ষর।
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```sql
    SELECT * FROM students WHERE name LIKE 'Ra%';
    ```
 
-   This finds every name that starts with "Ra", such as Rahim, Rakib or just "Ra".
+   - `Ra` = প্রথম দুটি অক্ষর ঠিক এটাই হতে হবে
+   - `%` = এরপর শূন্য বা তার বেশি যেকোনো অক্ষর
 
-   Why the other options are wrong:
-   - **(a) #**, **(c) &** and **(d) @** have no wildcard meaning in standard SQL LIKE.
+   তাই Rahim, Rakib, এমনকি শুধু "Ra"-ও মিলবে। Karim মিলবে না, কারণ শুরুতে "Ra" নেই।
 
-   **Remember for the exam:**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Wildcard | Meaning | Example | Matches |
+   - (a) `#`, (c) `&` ও (d) `@`: standard SQL-এর `LIKE`-এ এদের কোনো wildcard অর্থ নেই। এগুলো সাধারণ অক্ষর হিসেবেই ধরা হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Wildcard | মানে | উদাহরণ | মেলে |
    |---|---|---|---|
-   | `%` | zero or more characters | `'a%t'` | at, ant, apricot |
-   | `_` | exactly one character | `'_at'` | cat, bat |
-   | `[ ]` | any one character in the list (SQL Server) | `'[bc]at'` | bat, cat |
-   | `-` inside `[ ]` | a range (SQL Server) | `'[a-c]%'` | starts with a, b or c |
+   | `%` | শূন্য বা বেশি অক্ষর | `'a%t'` | at, ant, apricot |
+   | `_` | ঠিক একটি অক্ষর | `'_at'` | cat, bat |
+   | `[ ]` (SQL Server) | তালিকার যেকোনো একটি অক্ষর | `'[bc]at'` | bat, cat |
 
-   - `'%abc%'` means "contains abc anywhere".
-   - MS Access uses `*` and `?` instead of `%` and `_`.
+   - `'%abc%'` মানে যেকোনো জায়গায় abc আছে।
+   - MS Access-এ `%`-এর বদলে `*`, আর `_`-এর বদলে `?` ব্যবহার হয়।
 
    </blockquote>
    </details>
@@ -332,24 +466,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) GRANT.** GRANT gives a user a privilege (permission), such as the right to read or change a table.
+   **সঠিক উত্তর: (a) GRANT।** কোনো user-কে table ব্যবহারের অনুমতি দেয় `GRANT` command।
+
+   **আগে বেসিকটা বুঝি**
+
+   একটি database অনেকে ব্যবহার করে, কিন্তু সবার সব কাজ করার অধিকার থাকা উচিত নয়। ব্যাংকের একজন কর্মী হয়তো হিসাব দেখতে পারবেন, কিন্তু মুছতে পারবেন না। এই অধিকারকে বলে **privilege**: কোন user কোন জিনিসের ওপর কোন কাজটি করতে পারবে।
+
+   Privilege নিয়ন্ত্রণের command-গুলোর দলের নাম **DCL** (Data Control Language)।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   "Grant" শব্দের মানেই মঞ্জুর করা। একটি উদাহরণ:
 
    ```sql
    GRANT SELECT, INSERT ON employee TO rahim;
    ```
 
-   A *privilege* is a right to do something on a database object. GRANT and REVOKE together form DCL (Data Control Language), the group of commands that controls who can access what.
+   - `SELECT, INSERT` = কী কী করতে পারবে (পড়া ও নতুন row ঢোকানো)
+   - `ON employee` = কোন table-এ
+   - `TO rahim` = কোন user
 
-   Why the other options are wrong:
-   - **(b) REVOKE** does the opposite: it takes a granted permission back, e.g. `REVOKE INSERT ON employee FROM rahim;`.
-   - **(c) COMMIT** saves the changes of a transaction permanently; it is TCL.
-   - **(d) CREATE** makes a new object like a table; it is DDL.
+   Rahim এখন `employee` table পড়তে ও row যোগ করতে পারবে, কিন্তু মুছতে পারবে না, কারণ `DELETE` দেওয়া হয়নি।
 
-   **Remember for the exam:**
-   - DCL = GRANT + REVOKE.
-   - TCL (Transaction Control Language) = COMMIT, ROLLBACK, SAVEPOINT.
-   - `WITH GRANT OPTION` lets the receiving user pass the same permission on to others.
-   - Common privileges: SELECT, INSERT, UPDATE, DELETE, ALL PRIVILEGES.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) `REVOKE` ঠিক উল্টো: দেওয়া অনুমতি ফিরিয়ে নেয়। যেমন `REVOKE INSERT ON employee FROM rahim;`।
+   - (c) `COMMIT` একটি transaction-এর (একসঙ্গে করা কয়েকটি কাজের) পরিবর্তন পাকাপাকি save করে।
+   - (d) `CREATE` নতুন table বা অন্য object বানায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - DCL = `GRANT` + `REVOKE`। দেওয়ার সময় `TO`, ফেরত নেওয়ার সময় `FROM`।
+   - TCL (Transaction Control Language) = `COMMIT`, `ROLLBACK`, `SAVEPOINT`।
+   - `WITH GRANT OPTION` দিলে user নিজের পাওয়া অনুমতি অন্যকেও দিতে পারে।
+   - পরিচিত privilege: `SELECT`, `INSERT`, `UPDATE`, `DELETE`, `ALL PRIVILEGES`।
 
    </blockquote>
    </details>
@@ -366,9 +516,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Having.** HAVING is the clause that applies a condition after GROUP BY has formed the groups, and it may use aggregate functions.
+   **সঠিক উত্তর: (a) Having।** Group তৈরি হওয়ার পরে সেই group-এর ওপর শর্ত বসায় `HAVING`।
 
-   The question is a fill-in-the-blank: SQL first builds groups with GROUP BY, then checks the HAVING condition on each group. Because a group holds many rows, the condition is usually an aggregate such as `COUNT(*) > 3` or `AVG(salary) > 40000`.
+   **আগে বেসিকটা বুঝি**
+
+   প্রশ্নের কঠিন শব্দগুলো ভেঙে নিই:
+
+   - **Groups established** = `GROUP BY` দিয়ে row-গুলো দলে ভাগ করা হয়ে গেছে।
+   - **Predicate** = একটি শর্ত, যার উত্তর সত্য বা মিথ্যা। যেমন `AVG(salary) > 40000`।
+   - **Aggregate function** = অনেক row থেকে একটি মান বের করা function, যেমন `COUNT`, `SUM`, `AVG`।
+
+   প্রশ্নের বাক্যটি তাই বলছে: দল বানানোর **পরে** যে clause শর্ত বসায় এবং তাতে `AVG`-এর মতো function ব্যবহার করতে দেয়, তার নাম কী? (মজার ব্যাপার, প্রশ্নের ভেতরেই "HAVING Clause" কথাটা ছাপা আছে।)
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```sql
    SELECT dept, AVG(salary) FROM employee
@@ -376,15 +536,24 @@
    HAVING AVG(salary) > 40000;
    ```
 
-   Why the other options are wrong:
-   - **(b) Where** works on single rows *before* grouping and cannot contain aggregate functions.
-   - **(c) With** starts a Common Table Expression (a named temporary result); it is not a filter on groups.
-   - **(d) Select** chooses the output columns; it does not filter groups.
+   - ধাপ ১: ধরুন IT-তে দুজনের salary 50000 ও 40000, আর HR-এ দুজনের 30000 ও 36000।
+   - ধাপ ২: `GROUP BY dept` দুটি group বানায়। গড় হয় IT = 45000, HR = 33000।
+   - ধাপ ৩: `HAVING` প্রতিটি group-এর গড় দেখে। 45000 > 40000 সত্য, 33000 > 40000 মিথ্যা।
+   - ধাপ ৪: result-এ শুধু IT থাকে।
 
-   **Remember for the exam:**
-   - Processing order: FROM, WHERE, GROUP BY, HAVING, SELECT, ORDER BY.
-   - `WHERE COUNT(*) > 3` is an error; write it in HAVING.
-   - HAVING is normally used together with GROUP BY.
+   গড় বের করতে আগে পুরো group দরকার। তাই এই শর্ত group হওয়ার আগে বসানো সম্ভবই নয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) `WHERE` চলে group হওয়ার **আগে**, একটি একটি row-এর ওপর। এতে aggregate function সরাসরি লেখা যায় না।
+   - (c) `WITH` একটি query-র result-কে সাময়িক নাম দেয় (Common Table Expression)। এটি group ছাঁকে না।
+   - (d) `SELECT` ঠিক করে কোন column দেখা যাবে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - কাজের ক্রম: `FROM`, `WHERE`, `GROUP BY`, `HAVING`, `SELECT`, `ORDER BY`।
+   - `WHERE COUNT(*) > 3` ভুল, `HAVING COUNT(*) > 3` ঠিক।
+   - একই query-তে `WHERE` ও `HAVING` দুটোই থাকতে পারে: আগে row ছাঁকা, পরে group ছাঁকা।
 
    </blockquote>
    </details>
@@ -401,24 +570,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) DROP.** `DROP TABLE table_name;` removes the whole table: its rows, its columns and its definition.
+   **সঠিক উত্তর: (b) DROP।** `DROP TABLE` পুরো table-টাকেই database থেকে তুলে দেয়।
 
-   DROP is a DDL (Data Definition Language) command because it changes the structure of the database. After a DROP the table no longer exists, so any query on it gives an error.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **(a) DELETE** removes rows, but the empty table stays.
-   - **(c) REMOVE** is not an SQL command.
-   - **(d) Truncate** removes all rows, but the table structure stays.
+   প্রশ্নটি ভালো করে পড়ুন: "remove a **table**", "remove records" নয়। একটি আলমারির কথা ভাবুন:
 
-   **Remember for the exam:**
+   - `DELETE` = আলমারি থেকে কিছু কাপড় বের করা
+   - `TRUNCATE` = সব কাপড় একবারে বের করে আলমারি খালি করা
+   - `DROP` = আলমারিটাই ফেলে দেওয়া
 
-   | Command | Type | What it removes | WHERE allowed? | Table structure kept? |
-   |---|---|---|---|---|
-   | DELETE | DML | chosen rows (or all rows) | Yes | Yes |
-   | TRUNCATE | DDL | all rows at once | No | Yes |
-   | DROP | DDL | the whole table: rows + structure | No | No |
+   এখানে আলমারি হলো table, কাপড় হলো row।
 
-   - DROP can also remove other objects: `DROP DATABASE`, `DROP VIEW`, `DROP INDEX`.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ```sql
+   DROP TABLE students;
+   SELECT * FROM students;   -- এখন error, কারণ table আর নেই
+   ```
+
+   `DROP`-এর পর table-এর row, column আর সংজ্ঞা (definition) কিছুই থাকে না। তাই "table সরানো" মানে `DROP`।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) `DELETE` শুধু row মোছে। সব row মুছলেও খালি table থেকে যায়।
+   - (c) `REMOVE` SQL-এর command নয়।
+   - (d) `TRUNCATE` সব row মোছে, কিন্তু table-এর গঠন থাকে। তাই table সরানো হয় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - প্রশ্নে "records/rows" থাকলে `DELETE`, "all rows but keep structure" থাকলে `TRUNCATE`, "table" থাকলে `DROP`।
+   - `DROP` একটি **DDL** (Data Definition Language) command, কারণ এটি database-এর গঠন বদলায়।
+   - `DROP` ও `TRUNCATE`-এ `WHERE` চলে না, `DELETE`-এ চলে।
+   - `DROP` দিয়ে অন্য জিনিসও সরানো যায়: `DROP DATABASE`, `DROP VIEW`, `DROP INDEX`।
+   - একটি column বাদ দিতে: `ALTER TABLE students DROP COLUMN phone;`।
 
    </blockquote>
    </details>
@@ -435,20 +620,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) SQL.** SQL (Structured Query Language) is the standard language for creating, reading, changing and controlling data in a relational database.
+   **সঠিক উত্তর: (b) SQL।** Database-এর সঙ্গে কথা বলার, মানে data রাখা, খোঁজা ও বদলানোর ভাষা হলো SQL।
 
-   A *relational database* stores data in tables made of rows and columns. SQL lets you define those tables (CREATE), fill and change them (INSERT, UPDATE, DELETE), read them (SELECT) and control access (GRANT, REVOKE). MySQL, Oracle, SQL Server and PostgreSQL all use SQL.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **(a) HTML** is a markup language for building web pages.
-   - **(c) XML** is a markup language for storing and carrying data as tagged text; it is not used to manage a database.
-   - **(d) JAVA** is a general-purpose programming language. It can talk to a database (through JDBC), but it sends SQL to do so.
+   **SQL** = Structured Query Language। আমরা যেসব database বেশি ব্যবহার করি, সেগুলো **relational database**: data থাকে row ও column-এর table-এ। এই table বানানো থেকে শুরু করে data খোঁজা পর্যন্ত সব কাজ SQL দিয়ে করা যায়।
 
-   **Remember for the exam:**
-   - SQL is a *declarative* language: you say what you want, not how to get it.
-   - SQL is standardized by ANSI and ISO.
-   - SQL sub-languages: DDL, DML, DQL, DCL, TCL.
-   - NoSQL databases (e.g. MongoDB) do not use tables in the same way.
+   MySQL, Oracle, SQL Server, PostgreSQL হলো database software। এদের সবার মূল ভাষা SQL।
+
+   **মনে রাখার সহজ উপায়**
+
+   "Manage" বলতে যা যা বোঝায়, SQL-এ তার সবকিছুর command আছে:
+
+   | কাজ | SQL command |
+   |---|---|
+   | table বানানো | `CREATE` |
+   | data ঢোকানো, বদলানো, মোছা | `INSERT`, `UPDATE`, `DELETE` |
+   | data খোঁজা | `SELECT` |
+   | কে ব্যবহার করতে পারবে ঠিক করা | `GRANT`, `REVOKE` |
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) HTML দিয়ে web page-এর গঠন লেখা হয়, যা browser দেখায়।
+   - (c) XML-এ data tag-এর ভেতরে লিখে জমা রাখা ও এক জায়গা থেকে আরেক জায়গায় পাঠানো হয়। এটি database চালানোর ভাষা নয়।
+   - (d) Java একটি সাধারণ programming language। Java program JDBC-র মাধ্যমে database-এ কাজ করতে পারে, কিন্তু তখনও সে SQL-ই পাঠায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - SQL একটি **declarative** (non-procedural) ভাষা: আপনি বলেন **কী** চান, **কীভাবে** আনতে হবে সেটা database ঠিক করে।
+   - SQL-এর standard: ANSI 1986, ISO 1987।
+   - SQL-এর ভাগ: DDL, DML, DQL, DCL, TCL।
+   - MySQL একটি software (DBMS), আর SQL একটি ভাষা। দুটো এক নয়।
 
    </blockquote>
    </details>
@@ -465,23 +667,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) SELECT.** SELECT is the SQL statement that queries, that is reads, data from a table.
+   **সঠিক উত্তর: (a) SELECT।** SQL-এ table থেকে data পড়ার একটাই statement, সেটি `SELECT`।
+
+   **আগে বেসিকটা বুঝি**
+
+   **Query** মানে database-কে করা একটি প্রশ্ন। যেমন "কোন কোন student-এর gpa 3.5-এর বেশি?" Database আপনার বাংলা বা ইংরেজি বোঝে না, তাই প্রশ্নটি SQL-এ লিখতে হয়। আর SQL-এ data চাওয়ার প্রশ্ন শুরু হয় `SELECT` দিয়ে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   উপরের প্রশ্নটি SQL-এ:
 
    ```sql
-   SELECT * FROM students;
    SELECT name FROM students WHERE gpa > 3.5;
    ```
 
-   A *query* is a question you ask the database. In SQL, every such question is written with SELECT. It only reads data and never changes it.
+   - `SELECT name` = নামটা দেখাও
+   - `FROM students` = `students` table থেকে
+   - `WHERE gpa > 3.5` = যাদের gpa 3.5-এর বেশি
 
-   Why the other options are wrong:
-   - **(b) READ** and **(c) QUERY** are not SQL commands.
-   - **(d) None of the above** is wrong because SELECT is correct.
+   এটি শুধু পড়ে, table-এর কিছু বদলায় না। প্রশ্নের "queries or reads data" কথাটার সঙ্গে তাই `SELECT` হুবহু মেলে।
 
-   **Remember for the exam:**
-   - SELECT is the only DQL (Data Query Language) command.
-   - A full SELECT can have: SELECT, FROM, WHERE, GROUP BY, HAVING, ORDER BY.
-   - `SELECT DISTINCT col` returns each value only once.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) `READ` ও (c) `QUERY`: কাজের নামের সঙ্গে মিলিয়ে বানানো ফাঁদ। "Read" আর "query" হলো কাজটার **বর্ণনা**, SQL-এর statement নয়।
+   - (d) None of the above হবে না, কারণ (a) ঠিক।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ইংরেজি শব্দ দেখে SQL command ভাববেন না: `READ`, `QUERY`, `REMOVE` এগুলো data পড়া বা মোছার SQL command নয়।
+   - একটি পূর্ণ `SELECT`-এর লেখার ক্রম: `SELECT`, `FROM`, `WHERE`, `GROUP BY`, `HAVING`, `ORDER BY`।
+   - `SELECT DISTINCT city` লিখলে প্রতিটি city একবার করে আসে।
+   - `SELECT` যে দলে, তার নাম DQL (Data Query Language)। কিছু বই একে DML-এ রাখে।
 
    </blockquote>
    </details>
@@ -498,17 +714,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) REMOVE.** REMOVE is not an SQL keyword. To take rows out of a table SQL uses DELETE, and to take a whole table out it uses DROP.
+   **সঠিক উত্তর: (a) REMOVE।** SQL-এ `REMOVE` নামে কোনো command নেই, বাকি তিনটি প্রতিদিনের ব্যবহৃত keyword।
 
-   Why the other options are SQL keywords:
-   - **(b) ORDER BY** sorts the result rows.
-   - **(c) SELECT** reads data from tables.
-   - **(d) WHERE** filters rows with a condition.
+   **আগে বেসিকটা বুঝি**
 
-   **Remember for the exam:**
-   - Words that look right but are **not** SQL commands: REMOVE, ERASE, SORT BY, ALIGN BY, READ, QUERY.
-   - Real commands for removing things: DELETE (rows), TRUNCATE (all rows), DROP (whole object).
-   - Real clauses: FROM, WHERE, GROUP BY, HAVING, ORDER BY.
+   **Keyword** হলো এমন শব্দ, যার অর্থ ভাষাটি আগে থেকেই ঠিক করে রেখেছে। SQL শুধু নিজের keyword-গুলো চেনে। সাধারণ ইংরেজিতে "remove", "delete", "erase" প্রায় একই কথা, কিন্তু SQL-এর কাছে মোছার জন্য নির্দিষ্ট শব্দ `DELETE`, `TRUNCATE` ও `DROP`।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   বাকি তিনটি অপশন একটি query-তেই বসানো যায়:
+
+   ```sql
+   SELECT name, gpa
+   FROM students
+   WHERE gpa > 3.0
+   ORDER BY gpa DESC;
+   ```
+
+   `SELECT`, `WHERE`, `ORDER BY` তিনটিই এখানে কাজ করছে। কিন্তু `REMOVE FROM students;` লিখলে database error দেবে, কারণ শব্দটি সে চেনে না। তাই "not a command/keyword" হলো `REMOVE`।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   এই তিনটি আসল SQL keyword, তাই "not" প্রশ্নের উত্তর নয়:
+
+   - (b) `ORDER BY` result সাজায়।
+   - (c) `SELECT` table থেকে data পড়ে।
+   - (d) `WHERE` শর্ত দিয়ে row বাছাই করে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - যেগুলো শুনতে ঠিক কিন্তু standard SQL-এ নেই: `REMOVE`, `ERASE`, `SORT BY`, `ALIGN BY`।
+   - মোছার আসল command: `DELETE` (row), `TRUNCATE` (সব row), `DROP` (পুরো table)।
+   - আসল clause: `FROM`, `WHERE`, `GROUP BY`, `HAVING`, `ORDER BY`।
+   - প্রশ্নে "not" থাকলে সেটির নিচে দাগ দিন। এখানে ঠিক keyword খুঁজতে গিয়ে ভুল হওয়া সহজ।
 
    </blockquote>
    </details>
@@ -525,40 +763,59 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: the five queries below.** The question gives no column names, so we assume the `Employee` table has the columns `name`, `phone`, `salary` and `address`.
+   **সঠিক উত্তর: নিচের পাঁচটি query।** এটি লিখিত প্রশ্ন, এখানে বেছে নেওয়ার মতো অপশন নেই। a থেকে e প্রতিটির জন্য একটি করে query লিখতে হবে।
 
-   The *LIKE* operator matches text against a pattern. The wildcard `%` means "zero or more characters". So `'A%'` means "starts with A" and `'%y'` means "ends with y". An *alias* (`AS`) gives a column a new name in the result.
+   **আগে বেসিকটা বুঝি**
+
+   প্রশ্নে শুধু table-এর নাম `Employee` দেওয়া, column-এর নাম দেওয়া নেই। তাই ধরে নিচ্ছি column চারটি: `name`, `phone`, `salary`, `address`। পরীক্ষার খাতায়ও এই ধরে নেওয়াটা লিখে দেবেন।
+
+   তিনটি জিনিস লাগবে:
+
+   - **`LIKE`** = নকশা মিলিয়ে text খোঁজা। `%` মানে "এখানে যত খুশি যেকোনো অক্ষর"।
+     - `'A%'` = শুরুতে A, পরে যা খুশি
+     - `'%y'` = আগে যা খুশি, শেষে y
+   - **`AND`** = দুটি শর্তই সত্য হতে হবে।
+   - **`AS`** = result-এ column-কে অন্য নামে দেখানো। এই নতুন নামকে **alias** বলে।
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```sql
-   -- a. Name starts with "A"
+   -- a. নাম "A" দিয়ে শুরু
    SELECT * FROM Employee WHERE name LIKE 'A%';
 
-   -- b. Name ends with "y"
+   -- b. নাম "y" দিয়ে শেষ
    SELECT * FROM Employee WHERE name LIKE '%y';
 
-   -- c. Name and phone of employees who live in Savar
+   -- c. Savar-এ থাকেন, শুধু name ও phone
    SELECT name, phone FROM Employee WHERE address = 'Savar';
 
-   -- d. Salary above 40000 and living in Dhaka
+   -- d. salary 40000-এর বেশি এবং Dhaka-য় থাকেন
    SELECT name, phone, salary FROM Employee
    WHERE salary > 40000 AND address = 'Dhaka';
 
-   -- e. All details, with name shown as "My Name", for Savar
+   -- e. সব তথ্য, name দেখাবে "My Name" নামে, Savar-এর জন্য
    SELECT name AS "My Name", phone, salary, address
    FROM Employee WHERE address = 'Savar';
    ```
 
-   Notes:
-   - In (d) both conditions must hold, so we join them with `AND`.
-   - In (e), `SELECT *` cannot rename one column, so list the columns and put `AS "My Name"` after `name`. Double quotes are needed because the alias has a space (MySQL also accepts back-ticks or single quotes).
-   - If the address column could hold a longer text such as "Savar, Dhaka", use `address LIKE '%Savar%'` instead of `=`.
+   - "Details" চাইলে `SELECT *` (সব column), নির্দিষ্ট তথ্য চাইলে শুধু সেই column-এর নাম।
+   - (d)-তে "greater than 40000", তাই `>`; `>=` লিখলে 40000 নিজেও চলে আসবে, যা চাওয়া হয়নি।
+   - (e)-তে `*` দিয়ে একটি column-এর নাম বদলানো যায় না। তাই column-গুলো আলাদা করে লিখে `name`-এর পরে `AS "My Name"` দিতে হয়। নামের মাঝে space আছে বলে double quote লাগে।
 
-   **Remember for the exam**
-   - `%` = any number of characters; `_` = exactly one character. `'_a%'` = second letter is a.
-   - `NOT LIKE` gives the opposite match.
-   - `WHERE` filters rows; `AND` needs both conditions, `OR` needs at least one.
-   - `BETWEEN 30000 AND 50000` is inclusive of both ends.
-   - Column alias: `column AS alias`; table alias: `FROM Employee e`.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   এখানে a থেকে e অপশন নয়, পাঁচটি আলাদা প্রশ্ন। খাতায় যে ভুলগুলো বেশি হয়:
+
+   - `name = 'A%'` লেখা। `=` দিলে `%` wildcard থাকে না, হুবহু "A%" নামটাই খোঁজে। `LIKE` লাগবে।
+   - (a) ও (b)-তে `%`-এর জায়গা উল্টে ফেলা।
+   - (d)-তে `AND`-এর বদলে `OR` লেখা। তখন শুধু একটি শর্ত মিললেও row চলে আসে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `%` = শূন্য বা বেশি অক্ষর, `_` = ঠিক একটি অক্ষর। `'_a%'` মানে দ্বিতীয় অক্ষর a।
+   - Address-এ "Savar, Dhaka"-র মতো লম্বা লেখা থাকলে `address LIKE '%Savar%'` ব্যবহার করুন।
+   - `NOT LIKE` উল্টো result দেয়।
+   - `salary BETWEEN 30000 AND 50000`-এ দুই প্রান্তের মানও ধরা হয়।
 
    </blockquote>
    </details>
@@ -575,34 +832,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) FROM.** In the logical order of a query, the database first runs FROM to find the table(s) the rows come from; everything else works on those rows.
+   **সঠিক উত্তর: (c) FROM।** Database আগে জানতে চায় data কোন table থেকে আসবে, তাই `FROM` সবার আগে চলে।
 
-   We write SELECT first, but the database cannot pick columns until it knows which table to read. So the logical steps are:
+   **আগে বেসিকটা বুঝি**
 
-   | Step | Clause | What happens |
+   আমরা query **লিখি** এক ক্রমে, কিন্তু database সেটা **চালায়** অন্য ক্রমে। লেখার সময় `SELECT` সবার আগে থাকে। তবে ভাবুন, কোন table জানার আগে কি column বাছাই করা সম্ভব? না।
+
+   রান্নার মতো ভাবুন: আগে বাজার থেকে সবজি আনবেন (`FROM`), তারপর পচাগুলো বাদ দেবেন (`WHERE`), সবশেষে থালায় সাজাবেন (`ORDER BY`)।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   একটি query-র অংশগুলো এই ক্রমে কাজ করে:
+
+   | ধাপ | Clause | কী হয় |
    |---|---|---|
-   | 1 | FROM (+ JOIN) | pick the source table(s) |
-   | 2 | WHERE | filter single rows |
-   | 3 | GROUP BY | make groups |
-   | 4 | HAVING | filter groups |
-   | 5 | SELECT | choose columns, compute values |
-   | 6 | DISTINCT | remove duplicate rows |
-   | 7 | ORDER BY | sort the result |
-   | 8 | LIMIT / OFFSET | keep only some rows |
+   | ১ | `FROM` (ও `JOIN`) | কোন table থেকে row আসবে |
+   | ২ | `WHERE` | একটি একটি row ছাঁকা |
+   | ৩ | `GROUP BY` | row-গুলো দলে ভাগ |
+   | ৪ | `HAVING` | দল ছাঁকা |
+   | ৫ | `SELECT` | column বাছাই |
+   | ৬ | `DISTINCT` | একই রকম row বাদ |
+   | ৭ | `ORDER BY` | সাজানো |
+   | ৮ | `LIMIT` | শুধু কয়েকটি row রাখা |
 
-   ![A SELECT query with nested boxes: FROM orders is boxed first, then the WHERE conditions, then GROUP BY, then SELECT, and ORDER BY in the outermost box](images/database-sql-logical-order-of-execution.webp)
-   *Figure: The database starts from the innermost box (FROM) and works outward, so ORDER BY is applied last. Source: GeeksforGeeks.*
+   ![একটি SELECT query-র ওপর একটির ভেতর আরেকটি বাক্স: সবচেয়ে ভেতরে FROM, তারপর WHERE, GROUP BY, SELECT, আর সবচেয়ে বাইরে ORDER BY](images/database-sql-logical-order-of-execution.webp)
+   *ভেতরের বাক্স থেকে বাইরে যান: FROM প্রথম, ORDER BY শেষে। (ছবি: GeeksforGeeks)*
 
-   This is the *logical* order. The query optimizer may choose a different physical plan, but the result must be the same as this order.
+   এটি **logical order**, মানে result যেন এই ক্রমে কাজ করার মতোই হয়। ভেতরে database দ্রুত করার জন্য কাজের পথ বদলাতে পারে, কিন্তু result বদলায় না।
 
-   Why the other options are wrong:
-   - **(a) WHERE** runs second, after FROM has supplied the rows.
-   - **(b) SELECT** runs late, after WHERE, GROUP BY and HAVING.
-   - **(d) ORDER BY** runs near the very end.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam:**
-   - A column alias made in SELECT cannot be used in WHERE (WHERE runs before SELECT), but it can be used in ORDER BY.
-   - Aggregate conditions go in HAVING because WHERE runs before grouping.
+   - (a) `WHERE` দ্বিতীয়। ছাঁকার আগে ছাঁকার মতো row তো লাগবে।
+   - (b) `SELECT` লেখায় প্রথম, কিন্তু চলে পঞ্চম ধাপে। এটাই প্রশ্নের মূল ফাঁদ।
+   - (d) `ORDER BY` প্রায় শেষে চলে, কারণ result তৈরি হলে তবেই সাজানো যায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - লেখার ক্রম: `SELECT`, `FROM`, `WHERE`, `GROUP BY`, `HAVING`, `ORDER BY`।
+   - চলার ক্রম: `FROM`, `WHERE`, `GROUP BY`, `HAVING`, `SELECT`, `ORDER BY`।
+   - `SELECT`-এ দেওয়া alias (নতুন নাম) সাধারণত `WHERE`-এ চলে না, কারণ `WHERE` আগে চলে। `ORDER BY`-তে চলে।
+   - `WHERE` group হওয়ার আগে চলে, তাই aggregate function-এর শর্ত দিতে হয় `HAVING`-এ।
 
    </blockquote>
    </details>
@@ -619,30 +888,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) DELETE.** DELETE changes the data inside a table (it removes rows), so it belongs to DML, Data Manipulation Language.
+   **সঠিক উত্তর: (b) DELETE।** `DELETE` table-এর ভেতরের data (row) মোছে, আর data নিয়ে কাজ করা command-ই DML।
 
-   SQL commands fall into groups by what they work on. DML commands work on the *rows* (the data). DDL (Data Definition Language) commands work on the *structure*, such as the table itself.
+   **আগে বেসিকটা বুঝি**
 
-   ![Tree chart of SQL command types: DDL (CREATE, DROP, ALTER, TRUNCATE), DML (INSERT, UPDATE, DELETE), TCL (COMMIT, SAVEPOINT, ROLLBACK), DQL (SELECT) and DCL (GRANT, REVOKE)](images/database-sql-command-types.webp)
-   *Figure: The five groups of SQL commands. Source: GeeksforGeeks.*
+   একটি table-কে দুই ভাগে দেখুন:
 
-   Why the other options are wrong:
-   - **(a) CREATE** makes a new table or other object, so it is DDL.
-   - **(c) DROP** removes a whole object, so it is DDL.
-   - **(d) ALTER** changes a table's structure, so it is DDL.
+   - **গঠন:** table-এর নাম, column-এর নাম ও ধরন। এর ওপর কাজ করে **DDL** (Data *Definition* Language)।
+   - **ভেতরের data:** row-গুলো। এর ওপর কাজ করে **DML** (Data *Manipulation* Language)। Manipulate মানে নাড়াচাড়া করা, মানে data ঢোকানো, বদলানো, মোছা।
 
-   **Remember for the exam:**
+   ![SQL command-এর পাঁচ দল: DDL (CREATE, DROP, ALTER, TRUNCATE), DML (INSERT, UPDATE, DELETE), TCL (COMMIT, SAVEPOINT, ROLLBACK), DQL (SELECT), DCL (GRANT, REVOKE)](images/database-sql-command-types.webp)
+   *DDL ও DML-এর নিচে কোন কোন command আছে মিলিয়ে নিন। (ছবি: GeeksforGeeks)*
 
-   | Category | Full form | Commands | Works on |
-   |---|---|---|---|
-   | DDL | Data Definition Language | CREATE, ALTER, DROP, TRUNCATE, RENAME | structure (tables, schemas) |
-   | DML | Data Manipulation Language | INSERT, UPDATE, DELETE | rows (data) |
-   | DQL | Data Query Language | SELECT | reads rows |
-   | DCL | Data Control Language | GRANT, REVOKE | user permissions |
-   | TCL | Transaction Control Language | COMMIT, ROLLBACK, SAVEPOINT | transactions |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - TRUNCATE removes rows but is still DDL.
-   - Some textbooks count SELECT as DML; GeeksforGeeks lists it as DQL.
+   প্রতিটি অপশনকে একটি প্রশ্ন করুন: এটি কি row-এ হাত দেয়, নাকি table-এর গঠনে?
+
+   - ধাপ ১: `CREATE`, `DROP`, `ALTER` তিনটিই table বানায়, ফেলে দেয় বা তার গঠন বদলায়। এগুলো DDL।
+   - ধাপ ২: `DELETE FROM students WHERE id = 5;` চালালে শুধু একটি row যায়, table-এর গঠন একই থাকে। তাই এটি DML।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) `CREATE` নতুন table বা অন্য object বানায়: DDL।
+   - (c) `DROP` পুরো table সরিয়ে দেয়: DDL। `DELETE`-এর সঙ্গে গুলিয়ে ফেলা সহজ, তাই অপশনে রাখা।
+   - (d) `ALTER` column যোগ, বাদ বা বদল করে: DDL।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - DML: `INSERT`, `UPDATE`, `DELETE`।
+   - DDL: `CREATE`, `ALTER`, `DROP`, `TRUNCATE`, `RENAME`।
+   - DQL: `SELECT`; DCL: `GRANT`, `REVOKE`; TCL: `COMMIT`, `ROLLBACK`, `SAVEPOINT`।
+   - `TRUNCATE` row মোছে, তবু এটি DDL।
+   - কিছু বই `SELECT`-কেও DML ধরে। তবে `DELETE` সব বইয়েই DML।
 
    </blockquote>
    </details>
@@ -659,30 +936,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) CREATE.** CREATE defines a new database object such as a table, view or index, so it is a DDL (Data Definition Language) command.
+   **সঠিক উত্তর: (d) CREATE।** `CREATE` নতুন table তৈরি করে, অর্থাৎ database-এর গঠন ঠিক করে। এটাই DDL-এর কাজ।
 
-   DDL commands describe the *shape* of the database: what tables exist and what columns they have. They do not deal with the individual rows.
+   **আগে বেসিকটা বুঝি**
+
+   **DDL** = Data Definition Language। "Definition" মানে সংজ্ঞা: কী নামের table থাকবে, তাতে কোন কোন column থাকবে, কোন column-এ সংখ্যা আর কোনটায় লেখা বসবে। বাড়ি বানানোর সঙ্গে মেলালে, DDL হলো ঘর তৈরি করা, আর ঘরে আসবাব আনা-নেওয়া হলো DML।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   একটি `CREATE` statement দেখুন:
 
    ```sql
-   CREATE TABLE student (id INT PRIMARY KEY, name VARCHAR(50));
+   CREATE TABLE student (
+     id   INT PRIMARY KEY,
+     name VARCHAR(50)
+   );
    ```
 
-   Why the other options are wrong:
-   - **(a) SELECT** reads rows; it is DQL (or DML in some books).
-   - **(b) INSERT** adds rows; it is DML.
-   - **(c) UPDATE** changes values in rows; it is DML.
+   - `student` = table-এর নাম
+   - `id INT` = `id` column-এ পূর্ণসংখ্যা বসবে
+   - `PRIMARY KEY` = প্রতিটি row-তে এর মান আলাদা হবে, খালিও থাকবে না
+   - `name VARCHAR(50)` = সর্বোচ্চ 50 অক্ষরের লেখা
 
-   **Remember for the exam:**
+   এতে কোনো student-এর তথ্য ঢোকেনি, শুধু table-এর চেহারা ঠিক হয়েছে। তাই `CREATE` হলো DDL।
 
-   | Category | Full form | Commands | Works on |
-   |---|---|---|---|
-   | DDL | Data Definition Language | CREATE, ALTER, DROP, TRUNCATE, RENAME | structure (tables, schemas) |
-   | DML | Data Manipulation Language | INSERT, UPDATE, DELETE | rows (data) |
-   | DQL | Data Query Language | SELECT | reads rows |
-   | DCL | Data Control Language | GRANT, REVOKE | user permissions |
-   | TCL | Transaction Control Language | COMMIT, ROLLBACK, SAVEPOINT | transactions |
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - Easy trick: if the command changes the *table*, it is DDL; if it changes the *rows*, it is DML.
+   - (a) `SELECT` row পড়ে। এটি DQL (কিছু বইয়ে DML), DDL কখনোই নয়।
+   - (b) `INSERT` নতুন row ঢোকায়: DML।
+   - (c) `UPDATE` row-এর মান বদলায়: DML। Table-এর গঠন বদলাতে লাগে `ALTER`।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - DDL: `CREATE`, `ALTER`, `DROP`, `TRUNCATE`, `RENAME`।
+   - সহজ পরীক্ষা: command-টি **table**-এর গঠনে হাত দিলে DDL, **row**-এর data-তে হাত দিলে DML।
+   - `CREATE` দিয়ে table ছাড়াও view, index, database বানানো যায়।
+   - Oracle ও MySQL-এ DDL চালালে সঙ্গে সঙ্গে পাকা (auto-commit) হয়ে যায়।
 
    </blockquote>
    </details>
@@ -699,25 +988,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) DDL.** Data Definition Language statements build and change the structure of the database: tables, columns, keys, views and indexes.
+   **সঠিক উত্তর: (b) DDL।** Database-এর গঠন (structure) বানানো ও বদলানোর statement-গুলোর নাম DDL।
 
-   The *structure* (also called the schema) is the design of the database, like the empty form before anyone fills it in. DDL commands such as CREATE, ALTER and DROP set up that design.
+   **আগে বেসিকটা বুঝি**
+
+   **Database structure** মানে data ঢোকানোর আগের নকশাটা: কোন কোন table, প্রতিটিতে কী কী column, কোনটি key। একে **schema**-ও বলে। ভর্তির form ছাপানোর কথা ভাবুন। Form-এ কোন কোন ঘর থাকবে সেটা ঠিক করা হলো structure, আর form পূরণ করা হলো data ঢোকানো।
+
+   **DDL** = Data Definition Language, অর্থাৎ "data-র চেহারা সংজ্ঞায়িত করার ভাষা"। নামেই কাজটা বলা আছে।
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```sql
    CREATE TABLE account (acc_no INT PRIMARY KEY, balance DECIMAL(10,2));
    ALTER TABLE account ADD branch VARCHAR(30);
    ```
 
-   Why the other options are wrong:
-   - **(a) DML** (Data Manipulation Language) inserts, updates and deletes rows; it fills the structure, it does not build it.
-   - **(c) BNF** (Backus-Naur Form) is a notation for writing the grammar of a programming language; it has nothing to do with creating tables.
-   - **(d) None of these** is wrong because DDL is correct.
+   - প্রথম লাইন `account` নামে নতুন table বানাল, তাতে দুটি column।
+   - দ্বিতীয় লাইন সেই table-এ `branch` নামে আরেকটি column যোগ করল।
 
-   **Remember for the exam:**
-   - DDL: CREATE, ALTER, DROP, TRUNCATE, RENAME, COMMENT.
-   - DML: INSERT, UPDATE, DELETE.
-   - DQL: SELECT. DCL: GRANT, REVOKE. TCL: COMMIT, ROLLBACK, SAVEPOINT.
-   - The DDL compiler stores the structure definitions in the *data dictionary* (metadata, "data about data").
+   দুটোই structure-এর কাজ, একটি টাকার হিসাবও এখনো ঢোকেনি। এই statement-গুলোই DDL।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) DML (Data Manipulation Language) তৈরি হয়ে থাকা table-এ row ঢোকায়, বদলায়, মোছে। Structure বানায় না।
+   - (c) BNF (Backus-Naur Form) হলো programming language-এর ব্যাকরণ লেখার একটি পদ্ধতি। Table বানানোর সঙ্গে এর সম্পর্ক নেই।
+   - (d) None of these নয়, কারণ (b) ঠিক।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - DDL: `CREATE`, `ALTER`, `DROP`, `TRUNCATE`, `RENAME`, `COMMENT`।
+   - DML: `INSERT`, `UPDATE`, `DELETE`।
+   - DDL-এ লেখা সংজ্ঞাগুলো জমা থাকে **data dictionary**-তে। সেখানে থাকে **metadata**, মানে "data সম্পর্কে data", যেমন table ও column-এর নাম।
+   - প্রশ্নে "structure", "schema", "define" শব্দ থাকলে উত্তর সাধারণত DDL।
 
    </blockquote>
    </details>
@@ -734,22 +1036,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Select.** SELECT only reads data, so it is DQL (Data Query Language), or DML in some textbooks. It is not DDL.
+   **সঠিক উত্তর: (d) Select।** `SELECT` শুধু data পড়ে, database-এর গঠনে কোনো হাত দেয় না। তাই এটি DDL নয়।
 
-   DDL (Data Definition Language) commands change the structure of the database, not the data in it. CREATE makes a new object, ALTER changes an object, and DROP removes an object. SELECT changes nothing at all.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong (they are DDL):
-   - **(a) Create** makes a new table, view or index.
-   - **(b) Alter** changes an existing table, e.g. adds a column.
-   - **(c) Drop** deletes a table or other object completely.
+   **DDL** (Data Definition Language) statement চেনার উপায় হলো: চালানোর পর database-এর গঠন বদলেছে কি না দেখা। গঠন মানে table আছে কি নেই, আর থাকলে তার column কী কী।
 
-   **Remember for the exam:**
-   - DDL: CREATE, ALTER, DROP, TRUNCATE, RENAME.
-   - DML: INSERT, UPDATE, DELETE.
-   - DQL: SELECT.
-   - DCL: GRANT, REVOKE.
-   - TCL: COMMIT, ROLLBACK, SAVEPOINT.
-   - Under either classification, SELECT is never DDL.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   চারটি অপশনে এই পরীক্ষাটি চালাই:
+
+   | Statement | চালানোর পর কী হয় | গঠন বদলায়? |
+   |---|---|---|
+   | `CREATE TABLE t ...` | নতুন table আসে | হ্যাঁ |
+   | `ALTER TABLE t ADD ...` | table-এ নতুন column আসে | হ্যাঁ |
+   | `DROP TABLE t` | table চলে যায় | হ্যাঁ |
+   | `SELECT * FROM t` | শুধু result দেখা যায় | **না** |
+
+   প্রশ্নে চাওয়া হয়েছে কোনটি DDL **নয়**, তাই উত্তর `SELECT`।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   এই তিনটি সত্যিই DDL, তাই "not DDL" প্রশ্নের উত্তর হতে পারে না:
+
+   - (a) Create নতুন table, view বা index বানায়।
+   - (b) Alter আগের table-এর গঠন বদলায়।
+   - (c) Drop table বা অন্য object পুরোপুরি সরায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - DDL মনে রাখুন "**CADT**" দিয়ে: `CREATE`, `ALTER`, `DROP`, `TRUNCATE`।
+   - `SELECT` কোনো বইয়ে DQL (Data Query Language), কোনো বইয়ে DML। কিন্তু DDL কোথাও নয়।
+   - `SELECT` কোনো কিছুই বদলায় না, গঠনও না, data-ও না।
+   - `UPDATE` ও `ALTER` গুলিয়ে ফেলবেন না: `UPDATE` মান বদলায় (DML), `ALTER` গঠন বদলায় (DDL)।
 
    </blockquote>
    </details>
@@ -766,23 +1085,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Select.** A query that gets information from a database must contain a SELECT clause, which names the columns you want back.
+   **সঠিক উত্তর: (b) Select।** Database থেকে তথ্য পেতে হলে query-তে `SELECT` থাকতেই হবে, কারণ এটাই বলে কী দেখাতে হবে।
+
+   **আগে বেসিকটা বুঝি**
+
+   **Clause** মানে SQL query-র একটি অংশ, যেমন একটি বাক্যের ভেতরের টুকরো। কিছু clause না দিলেও query চলে, কিছু না দিলে চলে না। দোকানে গিয়ে "লাল রঙের, ছোট সাইজের" বললেই হবে না, আগে বলতে হবে **কী** চান। `SELECT` হলো সেই "কী চাই" অংশ।
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```sql
    SELECT name, salary FROM employee WHERE dept = 'IT';
    ```
 
-   Every other clause is added only when needed. WHERE, GROUP BY, HAVING and ORDER BY are optional; SELECT is the one part a retrieval query cannot do without.
+   একটি একটি অংশ বাদ দিয়ে দেখি:
 
-   Why the other options are wrong:
-   - **(a) Update** changes existing data; it does not return information.
-   - **(c) Create** builds a new database object such as a table.
-   - **(d) Isolation** is not a clause. It is one of the ACID properties of transactions (transactions do not disturb each other).
+   - `WHERE` বাদ দিলে query চলে, শুধু সব dept-এর row আসে।
+   - `ORDER BY`, `GROUP BY` তো এখানে নেই-ই, তবু query চলছে।
+   - `SELECT` বাদ দিলে database জানেই না কোন তথ্য দেখাতে হবে, তাই error।
 
-   **Remember for the exam:**
-   - Basic query shape: `SELECT columns FROM table [WHERE ...] [GROUP BY ...] [HAVING ...] [ORDER BY ...]`.
-   - `SELECT *` returns all columns.
-   - ACID = Atomicity, Consistency, Isolation, Durability.
+   অর্থাৎ বাকিগুলো দরকার হলে লাগে (optional), `SELECT` লাগবেই।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Update জমা থাকা data বদলায়, তথ্য এনে দেখায় না।
+   - (c) Create নতুন table-এর মতো object বানায়।
+   - (d) Isolation কোনো clause-ই নয়। এটি transaction-এর একটি গুণ: একসঙ্গে কয়েকটি transaction চললেও একটির অসমাপ্ত কাজ অন্যটি দেখতে পায় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Query-র কাঠামো (`[ ]` মানে না দিলেও চলে): `SELECT columns FROM table [WHERE] [GROUP BY] [HAVING] [ORDER BY]`।
+   - Table থেকে data আনতে `SELECT`-এর সঙ্গে `FROM`-ও লাগে।
+   - `SELECT *` = সব column।
+   - Transaction-এর চার গুণ **ACID** = Atomicity, Consistency, Isolation, Durability।
 
    </blockquote>
    </details>
@@ -793,34 +1127,48 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: cannot be determined.** The question text here is only the single word "Query." The actual task — most likely a set of tables with SQL queries to write — was lost when the paper was copied, so no answer can be given.
+   **সঠিক উত্তর: নির্ণয় করা সম্ভব নয়।** প্রশ্নে শুধু "Query." শব্দটি আছে, আসল প্রশ্নটি হারিয়ে গেছে।
 
-   For written exams of this kind (BUET-set papers for power and gas companies), a "Query" question usually gives one or more tables and asks for SQL statements. The patterns most often asked are:
+   **আগে বেসিকটা বুঝি**
+
+   এটি একটি লিখিত প্রশ্ন ছিল। সম্ভবত এক বা একাধিক table দিয়ে SQL query লিখতে বলা হয়েছিল, কিন্তু প্রশ্ন সংগ্রহের সময় table ও প্রশ্নের বাকি অংশ বাদ পড়েছে। তাই নির্দিষ্ট উত্তর দেওয়া যায় না, আন্দাজে উত্তর বানানোও ঠিক নয়।
+
+   তবে এ ধরনের প্রশ্নে সাধারণত কয়েকটি চেনা ধরনের query চাওয়া হয়। **Query** মানে database-এর কাছে data চাওয়া। নিচেরগুলো শিখে রাখলে এমন প্রশ্ন ধরতে পারবেন।
+
+   **মনে রাখার সহজ উপায়**
+
+   ধরুন `Employee` table-এ আছে `name`, `salary`, `dept_id`, আর `Department` table-এ আছে `dept_id`, `dept_name`।
 
    ```sql
-   -- select with a condition
-   SELECT name, salary FROM Employee WHERE dept = 'Sales';
+   -- শর্ত দিয়ে row বাছাই
+   SELECT name, salary FROM Employee WHERE salary > 40000;
 
-   -- count rows per group
-   SELECT dept, COUNT(*) FROM Employee GROUP BY dept;
+   -- প্রতি dept-এ কতজন
+   SELECT dept_id, COUNT(*) FROM Employee GROUP BY dept_id;
 
-   -- filter on a group total
-   SELECT dept FROM Employee GROUP BY dept HAVING COUNT(*) >= 5;
+   -- যে dept-এ 5 জন বা বেশি
+   SELECT dept_id FROM Employee
+   GROUP BY dept_id HAVING COUNT(*) >= 5;
 
-   -- join two tables
+   -- দুটি table জোড়া দেওয়া
    SELECT e.name, d.dept_name
    FROM Employee e JOIN Department d ON e.dept_id = d.dept_id;
 
-   -- second highest salary
+   -- দ্বিতীয় সর্বোচ্চ salary
    SELECT MAX(salary) FROM Employee
    WHERE salary < (SELECT MAX(salary) FROM Employee);
    ```
 
-   **Remember for the exam**
+   - "প্রতি", "each" থাকলে `GROUP BY` লাগবে।
+   - দল নিয়ে শর্ত থাকলে `HAVING`, একটি row নিয়ে শর্ত থাকলে `WHERE`।
+   - তথ্য দুই table-এ ছড়ানো থাকলে `JOIN`।
 
-   - Order of clauses: `SELECT → FROM → WHERE → GROUP BY → HAVING → ORDER BY`.
-   - `WHERE` filters rows before grouping; `HAVING` filters groups after grouping, so aggregates like `COUNT` and `SUM` go in `HAVING`.
-   - `INNER JOIN` keeps only matching rows; `LEFT JOIN` keeps all rows of the left table.
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - লেখার ক্রম: `SELECT`, `FROM`, `WHERE`, `GROUP BY`, `HAVING`, `ORDER BY`।
+   - `INNER JOIN` শুধু দুই পাশে মিল থাকা row রাখে; `LEFT JOIN` বাম table-এর সব row রাখে।
+   - `COUNT`, `SUM`, `AVG`-এর শর্ত `WHERE`-এ নয়, `HAVING`-এ।
+   - লেখার আগে তিনটি প্রশ্ন করুন: কী দেখাব, কোন table থেকে, কোন শর্তে।
 
    </blockquote>
    </details>
@@ -837,26 +1185,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) DML (Data Manipulation Language).** DML is the part of the database language that lets users read and change the data: query rows, insert tuples, delete tuples and modify tuples.
+   **সঠিক উত্তর: (a) DML (Data Manipulation Language)।** Table-এর row পড়া, যোগ করা, মোছা ও বদলানো, এই চারটি কাজই DML-এর।
 
-   A *tuple* is one row of a relation (table). The wording of this question follows the classic textbook definition (Silberschatz, *Database System Concepts*), where DML covers retrieval as well as insert, delete and modify. In SQL these are:
+   **আগে বেসিকটা বুঝি**
 
-   | Task | SQL command |
-   |---|---|
-   | Query (retrieve) | SELECT |
-   | Insert tuples | INSERT |
-   | Delete tuples | DELETE |
-   | Modify tuples | UPDATE |
+   - **Tuple** = table-এর একটি row। পড়ার বইয়ে table-কে বলে relation, আর তার row-কে বলে tuple।
+   - **Query** = data চাওয়া বা খোঁজা।
+   - **Manipulation** = নাড়াচাড়া করা। Data নিয়ে যত নাড়াচাড়া, সব DML।
 
-   Why the other options are wrong:
-   - **(b) DDL** defines the structure (schema) of the database, such as CREATE TABLE; it does not work on tuples.
-   - **(c) Query** is only the "read" part. A query alone cannot insert, delete or modify.
-   - **(d) Relational Schema** is the design of a table (its name and attributes), not a language.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
-   - Procedural DML: the user says *what* data and *how* to get it (e.g. relational algebra).
-   - Declarative (non-procedural) DML: the user says only *what* data is needed (e.g. SQL).
-   - The part of DML that retrieves data is called the *query language*.
+   প্রশ্নের চারটি কাজকে SQL command-এর সঙ্গে মেলাই:
+
+   | প্রশ্নে লেখা কাজ | সহজ কথায় | SQL command |
+   |---|---|---|
+   | query information | row পড়া | `SELECT` |
+   | insert tuples into | নতুন row যোগ | `INSERT` |
+   | delete tuples from | row মোছা | `DELETE` |
+   | modify tuples | row-এর মান বদল | `UPDATE` |
+
+   চারটিই table-এর ভেতরের data নিয়ে, table-এর গঠন নিয়ে নয়। তাই উত্তর DML। Database-এর পাঠ্যবইয়ে DML-এর মধ্যে data পড়াকেও ধরা হয়। তাই এই প্রশ্নে `SELECT`-এর কাজটিও DML-এর ভেতরে আছে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) DDL (Data Definition Language) table-এর গঠন বানায় ও বদলায়, যেমন `CREATE TABLE`। Tuple নিয়ে কাজ করে না।
+   - (c) Query শুধু প্রথম কাজটি, মানে data পড়া। শুধু query দিয়ে row যোগ, মোছা বা বদলানো হয় না।
+   - (d) Relational Schema হলো table-এর নকশা (নাম ও column)। এটি কোনো ভাষা বা command নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Procedural DML:** কী data চাই আর কীভাবে আনতে হবে, দুটোই বলতে হয়। যেমন relational algebra।
+   - **Declarative (non-procedural) DML:** শুধু কী চাই সেটা বলতে হয়। যেমন SQL।
+   - DML-এর যে অংশ data তুলে আনে, তার নাম **query language**।
+   - Tuple = row, attribute = column, relation = table।
 
    </blockquote>
    </details>
@@ -873,22 +1234,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) ORDER BY.** ORDER BY sorts the rows of a query result in ascending (ASC, the default) or descending (DESC) order.
+   **সঠিক উত্তর: (c) ORDER BY।** SQL-এ row সাজানোর clause হলো `ORDER BY`।
+
+   **আগে বেসিকটা বুঝি**
+
+   **Sort** মানে ক্রম অনুযায়ী সাজানো, যেমন ছোট থেকে বড় বা A থেকে Z। এখানে ফাঁদ হলো, ইংরেজি শব্দটা "sort", কিন্তু SQL-এর keyword `SORT` নয়। "Order" শব্দেরও এক অর্থ ক্রম, SQL সেটাই নিয়েছে।
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```sql
    SELECT name, salary FROM employee ORDER BY salary DESC;
    ```
 
-   Why the other options are wrong:
-   - **a) SORT BY** is not a standard SQL clause (it exists only in some non-SQL tools such as Hive).
-   - **b) ALIGN BY** does not exist in SQL.
-   - **d) GROUP BY** collects rows with the same value into groups for aggregate functions like COUNT() or SUM(); its job is grouping, not sorting.
+   - `ORDER BY salary` = salary ধরে সাজাও
+   - `DESC` = বড় থেকে ছোট (descending)। না লিখলে ছোট থেকে বড়, অর্থাৎ `ASC` (ascending)
 
-   **Remember for the exam:**
-   - ASC is the default; DESC must be written.
-   - Several sort keys are allowed: `ORDER BY dept ASC, salary DESC`.
-   - ORDER BY is the last clause applied (before LIMIT).
-   - GROUP BY + HAVING = grouping and filtering groups; ORDER BY = sorting.
+   তিনজনের salary 45000, 72000, 60000 হলে result আসবে 72000, 60000, 45000 ক্রমে। সব row আছে, শুধু জায়গা বদলেছে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) `SORT BY` standard SQL-এ নেই। Hive নামের একটি big data tool-এ আছে, তাও সেখানে পুরো result-এর ক্রম নিশ্চিত হয় না।
+   - (b) `ALIGN BY` নামে SQL-এ কিছু নেই।
+   - (d) `GROUP BY` একই মানের row-গুলোকে এক দলে আনে, যাতে প্রতি দলের `COUNT()` বা `SUM()` বের করা যায়। সাজানো এর কাজ নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Default হলো `ASC`; `DESC` চাইলে লিখতে হবে।
+   - দুই column ধরে সাজানো: `ORDER BY dept ASC, salary DESC`। আগে dept, একই dept-এ বেশি salary আগে।
+   - Query লেখার সময় `ORDER BY` থাকে প্রায় শেষে, এর পরে শুধু `LIMIT`-এর মতো অংশ।
+   - `GROUP BY` = দল বানানো, `HAVING` = দল ছাঁকা, `ORDER BY` = সাজানো।
 
    </blockquote>
    </details>
@@ -905,23 +1279,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) DDL.** `CREATE TABLE` builds a new table structure, so it is a Data Definition Language statement.
+   **সঠিক উত্তর: (b) DDL।** `CREATE TABLE` একটি নতুন table-এর গঠন তৈরি করে, আর গঠন তৈরির statement-কে DDL বলে।
 
-   The statement makes a table named `employee` with two columns, `name` and `id`. It defines *what the table looks like*; it does not put any data in it. That is exactly the job of DDL.
+   **আগে বেসিকটা বুঝি**
 
-   ![Tree chart of SQL command types: DDL (CREATE, DROP, ALTER, TRUNCATE), DML (INSERT, UPDATE, DELETE), TCL (COMMIT, SAVEPOINT, ROLLBACK), DQL (SELECT) and DCL (GRANT, REVOKE)](images/database-sql-command-types.webp)
-   *Figure: The five groups of SQL commands. Source: GeeksforGeeks.*
+   প্রশ্নের statement-টি টুকরো টুকরো করে দেখি: `CREATE TABLE employee (name VARCHAR, id INTEGER)`
 
-   Why the other options are wrong:
-   - **a) DML** commands (INSERT, UPDATE, DELETE) change the rows, not the structure.
-   - **c) View** is a virtual table made from a query; this statement creates a real base table.
-   - **d) Integrity constraint** is a rule such as PRIMARY KEY, NOT NULL or FOREIGN KEY; none appears in this statement.
+   - `CREATE TABLE` = নতুন table বানাও
+   - `employee` = table-এর নাম
+   - `name VARCHAR` = `name` নামে একটি column, এতে লেখা (text) বসবে
+   - `id INTEGER` = `id` নামে একটি column, এতে পূর্ণসংখ্যা বসবে
 
-   **Remember for the exam:**
-   - DDL changes structure: CREATE, ALTER, DROP, TRUNCATE.
-   - DML changes data: INSERT, UPDATE, DELETE.
-   - DCL controls access: GRANT, REVOKE.
-   - TCL controls transactions: COMMIT, ROLLBACK, SAVEPOINT.
+   এটি চালালে যা পাই, তা হলো দুটি column-এর একটি **খালি** table। কোনো employee-র নাম বা id এখনো নেই।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: statement-টি কি row ঢোকাল, বদলাল বা মুছল? না। তাহলে DML নয়।
+   - ধাপ ২: এটি কি table-এর চেহারা ঠিক করল? হ্যাঁ।
+   - ধাপ ৩: চেহারা বা সংজ্ঞা (definition) ঠিক করার ভাষাই **DDL**, Data Definition Language।
+
+   ![SQL command-এর পাঁচ দল: DDL (CREATE, DROP, ALTER, TRUNCATE), DML (INSERT, UPDATE, DELETE), TCL (COMMIT, SAVEPOINT, ROLLBACK), DQL (SELECT), DCL (GRANT, REVOKE)](images/database-sql-command-types.webp)
+   *DDL-এর নিচে CREATE আছে কি না দেখুন। (ছবি: GeeksforGeeks)*
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) DML (`INSERT`, `UPDATE`, `DELETE`) row নিয়ে কাজ করে। `INSERT INTO employee ...` লিখলে সেটি DML হতো।
+   - (c) View হলো একটি query থেকে তৈরি virtual (নিজের data নেই এমন) table। সেটি বানাতে `CREATE VIEW ... AS SELECT ...` লাগে।
+   - (d) Integrity constraint হলো data ঠিক রাখার নিয়ম, যেমন `PRIMARY KEY`, `NOT NULL`। প্রশ্নের statement-এ এমন কোনো নিয়ম লেখা নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - DDL: `CREATE`, `ALTER`, `DROP`, `TRUNCATE`।
+   - DML: `INSERT`, `UPDATE`, `DELETE`।
+   - `CREATE` দিয়ে শুরু যেকোনো statement DDL: `CREATE TABLE`, `CREATE VIEW`, `CREATE INDEX`।
+   - বাস্তবে `VARCHAR`-এর সঙ্গে সাধারণত দৈর্ঘ্য লেখা হয়, যেমন `VARCHAR(50)`।
 
    </blockquote>
    </details>
@@ -938,22 +1329,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Drop.** `DROP TABLE table_name;` removes a relational table completely: its rows, its columns and its definition.
+   **সঠিক উত্তর: (ঘ) Drop।** SQL database থেকে একটি আস্ত table সরাতে `DROP TABLE` ব্যবহার হয়।
 
-   DROP is a DDL (Data Definition Language) command because it changes the structure of the database. After DROP, the table no longer exists.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **(ক) Delete** removes rows only; the empty table stays in the database.
-   - **(খ) Purge** is not a standard SQL command for removing a table. (Oracle uses `DROP TABLE ... PURGE` to skip its recycle bin, but the command is still DROP.)
-   - **(গ) Remove** is not an SQL command.
+   **Relational table** মানে row ও column দিয়ে সাজানো সাধারণ database table। একে সরাতে চাইলে তিনটি জিনিস যেতে হবে: row-গুলো, column-গুলো, আর database-এর খাতায় থাকা table-এর নাম ও সংজ্ঞা।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Command | Type | What it removes | WHERE allowed? | Table structure kept? |
-   |---|---|---|---|---|
-   | DELETE | DML | chosen rows (or all rows) | Yes | Yes |
-   | TRUNCATE | DDL | all rows at once | No | Yes |
-   | DROP | DDL | the whole table: rows + structure | No | No |
+   ```sql
+   DROP TABLE employee;
+   ```
+
+   - ধাপ ১: `employee`-এর সব row যায়।
+   - ধাপ ২: column ও table-এর সংজ্ঞাও যায়।
+   - ধাপ ৩: এরপর `SELECT * FROM employee;` লিখলে error আসে, কারণ এই নামে আর কোনো table নেই।
+
+   তিনটি জিনিসই গেল, তাই উত্তর Drop।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) Delete শুধু row মোছে। সব row মুছলেও খালি table-টা database-এ থেকে যায়।
+   - (খ) Purge table সরানোর standard SQL command নয়। Oracle-এ মুছে ফেলা table আগে recycle bin-এ যায়। `DROP TABLE employee PURGE;` লিখলে recycle bin-এ না গিয়ে সরাসরি মুছে যায়। তবে সেখানেও মূল কাজটা করে `DROP`।
+   - (গ) Remove নামে SQL-এ কোনো command নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Command | কী যায় | কী থাকে | ধরন |
+   |---|---|---|---|
+   | `DELETE` | বাছাই করা বা সব row | table | DML |
+   | `TRUNCATE` | সব row | খালি table | DDL |
+   | `DROP` | row সহ পুরো table | কিছুই না | DDL |
+
+   - একই প্রশ্ন "remove **rows**" দিয়ে এলে উত্তর হবে `DELETE`। তাই table না row, সেটা আগে দেখুন।
+   - `DROP` ও `TRUNCATE`-এ `WHERE` বসে না।
 
    </blockquote>
    </details>
@@ -970,21 +1379,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) Create.** CREATE defines a new database object such as a table, view or index, so it is a Data Definition Language (DDL) command.
+   **সঠিক উত্তর: (a) Create।** নতুন table বা অন্য object-এর গঠন ঠিক করে `CREATE`, তাই এটি Data Definition Language-এর command।
 
-   DDL commands work on the structure of the database. DML (Data Manipulation Language) commands work on the data inside that structure.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **b) Update** changes values in existing rows, so it is DML.
-   - **c) Deleted** is not a command name; the real command DELETE removes rows, so it is DML.
-   - **d) Select** reads rows, so it is DQL (or DML in some books).
+   SQL-এর command-গুলো কাজ অনুযায়ী দলে ভাগ করা। এই প্রশ্নে দুটি দল চিনলেই হয়:
 
-   **Remember for the exam:**
-   - DDL: CREATE, ALTER, DROP, TRUNCATE, RENAME.
-   - DML: INSERT, UPDATE, DELETE.
-   - DQL: SELECT.
-   - DCL: GRANT, REVOKE.
-   - TCL: COMMIT, ROLLBACK, SAVEPOINT.
+   - **Data Definition Language (DDL):** table **কেমন হবে** সেটা ঠিক করে। যেমন কোন column থাকবে।
+   - **Data Manipulation Language (DML):** table-এর **ভেতরের data** নিয়ে কাজ করে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   একটি table-এর জীবনের ঘটনাগুলো পরপর সাজালে দলগুলো পরিষ্কার হয়:
+
+   | ঘটনা | Command | দল |
+   |---|---|---|
+   | table বানানো হলো | `CREATE` | **DDL** |
+   | একজনের নাম ঢুকল | `INSERT` | DML |
+   | তার ফোন নম্বর বদলাল | `UPDATE` | DML |
+   | তালিকা দেখা হলো | `SELECT` | DQL |
+   | তার row মোছা হলো | `DELETE` | DML |
+
+   অপশনের মধ্যে শুধু Create-ই table-এর গঠন নিয়ে কাজ করে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Update আগের row-এর মান বদলায়: DML। "Table বদলানো" শুনে DDL মনে হতে পারে, কিন্তু গঠন বদলায় `ALTER`।
+   - (c) Deleted নামে কোনো command নেই, আসল নাম `DELETE`। সেটিও row মোছে বলে DML।
+   - (d) Select row পড়ে: DQL (Data Query Language), কোনো কোনো বইয়ে DML।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - DDL: `CREATE`, `ALTER`, `DROP`, `TRUNCATE`, `RENAME`।
+   - DML: `INSERT`, `UPDATE`, `DELETE`।
+   - DCL (Data Control Language, অনুমতি): `GRANT`, `REVOKE`।
+   - TCL (Transaction Control Language, কাজ পাকা করা বা ফেরানো): `COMMIT`, `ROLLBACK`, `SAVEPOINT`।
 
    </blockquote>
    </details>
@@ -1001,28 +1430,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) `SELECT MAX(marks) FROM STUDENT WHERE marks NOT IN (SELECT MAX(marks) FROM STUDENT)`.** It removes the top mark first, then takes the maximum of the marks that are left, which is the second highest mark.
+   **সঠিক উত্তর: (a) `NOT IN (select MAX(marks) ...)` দেওয়া query-টি।** এটি আগে সর্বোচ্চ mark বাদ দেয়, তারপর বাকিদের মধ্যে সবচেয়ে বড়টি নেয়। সেটাই দ্বিতীয় সর্বোচ্চ।
 
-   Let us trace it on a small table. Marks: 90, 85, 90, 70, 60.
+   **আগে বেসিকটা বুঝি**
 
-   - Step 1: The inner query `SELECT MAX(marks) FROM STUDENT` returns 90.
-   - Step 2: `WHERE marks NOT IN (90)` keeps 85, 70, 60. Both rows with 90 are removed, so duplicates of the top mark do not cause a problem.
-   - Step 3: `MAX(marks)` of 85, 70, 60 is **85**, the second highest.
+   - `MAX(marks)` = `marks` column-এর সবচেয়ে বড় মান।
+   - `IN (...)` = মানটি তালিকার মধ্যে আছে; `NOT IN (...)` = তালিকায় নেই।
+   - **Subquery** = একটি query-র ভেতরে bracket-এ লেখা আরেকটি query। ভেতরেরটি আগে চলে, তার উত্তর বাইরেরটি ব্যবহার করে।
+
+   পরীক্ষার ফলে দ্বিতীয় জনকে খুঁজতে আপনি কী করবেন? প্রথম জনকে সরিয়ে বাকিদের মধ্যে সেরা কে দেখবেন। Query-টিও ঠিক তাই করে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ধরুন `STUDENT` table-এ mark আছে 90, 85, 90, 70, 60।
 
    ```sql
    SELECT MAX(marks) FROM STUDENT
    WHERE marks NOT IN (SELECT MAX(marks) FROM STUDENT);
    ```
 
-   Why the other options are wrong:
-   - **b)** `IN (SELECT MAX ...)` keeps only the highest mark, so it returns 90, the highest, not the second highest.
-   - **c)** Plain `SELECT MAX(marks)` returns the highest mark.
-   - **d)** Removing the *lowest* mark and then taking MAX still gives the highest mark (90).
+   ![পাঁচটি mark 90, 85, 90, 70, 60; প্রথমে দুটি 90 চিহ্নিত, পরে 90 বাদ দিয়ে 85 উত্তর](images/database-second-highest-mark-0028.svg)
+   *লাল ঘর বাদ পড়েছে, সবুজ ঘর উত্তর।*
 
-   **Remember for the exam:**
-   - Same idea with `<`: `SELECT MAX(marks) FROM STUDENT WHERE marks < (SELECT MAX(marks) FROM STUDENT);`
-   - MySQL: `SELECT DISTINCT marks FROM STUDENT ORDER BY marks DESC LIMIT 1 OFFSET 1;`
-   - Nth highest with a window function: `DENSE_RANK() OVER (ORDER BY marks DESC)` and keep rank = N.
+   - ধাপ ১: ভেতরের query দেয় 90।
+   - ধাপ ২: `WHERE marks NOT IN (90)` দুটি 90-কেই বাদ দেয়। থাকে 85, 70, 60।
+   - ধাপ ৩: এদের `MAX` = **85**, অর্থাৎ দ্বিতীয় সর্বোচ্চ।
+
+   (প্রশ্নের a, b ও d অপশনে শেষের `)` ছাপা হয়নি, এটি ছাপার ভুল।)
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) `IN` দিলে শুধু 90-গুলো থাকে, তাই উত্তর আসে 90, মানে সর্বোচ্চ।
+   - (c) কোনো শর্ত নেই, তাই সরাসরি সর্বোচ্চ 90।
+   - (d) এটি সর্ব**নিম্ন** 60 বাদ দেয় (`MIN`)। বাকিদের মধ্যে সবচেয়ে বড় তখনও 90।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - একই কাজ `<` দিয়ে: `SELECT MAX(marks) FROM STUDENT WHERE marks < (SELECT MAX(marks) FROM STUDENT);`
+   - MySQL-এ: `SELECT DISTINCT marks FROM STUDENT ORDER BY marks DESC LIMIT 1 OFFSET 1;`। `DISTINCT` না দিলে 90 দুবার থাকায় ভুল উত্তর আসবে।
+   - N-তম সর্বোচ্চের জন্য `OFFSET N-1`, অথবা `DENSE_RANK() OVER (ORDER BY marks DESC)` দিয়ে rank N নিন।
+   - দ্বিতীয় সর্ব**নিম্ন** চাইলে দুই জায়গাতেই `MIN` বসবে।
 
    </blockquote>
    </details>
@@ -1039,28 +1486,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) Only I.** A shared lock lets a transaction read the item but not write it, so statement I is true. An exclusive lock lets the transaction both read *and* write, so statement II ("cannot write R") is false.
+   **সঠিক উত্তর: (a) Only I।** Shared lock দিয়ে শুধু পড়া যায়, তাই I ঠিক। Exclusive lock দিয়ে পড়া ও লেখা দুটোই যায়, তাই II ভুল।
 
-   A *lock* is a mark a transaction puts on a data item so other transactions cannot use it in a conflicting way. In lock-based concurrency control there are two modes:
+   **আগে বেসিকটা বুঝি**
 
-   - **Shared lock (S)** — a read-only lock. T1 holding S on Q may read Q but may not change it. Other transactions may also take S on Q at the same time.
-   - **Exclusive lock (X)** — a read-write lock. T2 holding X on R may read and write R. While it holds X, no other transaction can get any lock on R.
+   - **Transaction** = database-এ একসঙ্গে করা একগুচ্ছ কাজ, যেমন টাকা পাঠানো। এখানে T1 ও T2 দুটি transaction।
+   - **Data item** = যে data নিয়ে কাজ হচ্ছে, যেমন একটি account-এর balance। এখানে Q ও R।
+   - **Lock** = একটি "আমি ব্যবহার করছি" চিহ্ন। এটি না থাকলে একজন পড়ার মাঝখানে অন্যজন মান বদলে গোলমাল করতে পারে।
 
-   Why the other options are wrong:
-   - **b) Only II** is wrong because II is false: an X lock does allow writing.
-   - **c) Both I and II** is wrong because II is false.
-   - **d) Neither I nor II** is wrong because I is true.
+   Lock দুই রকম:
 
-   **Remember for the exam:**
+   - **Shared (S):** অনেকে একসঙ্গে নোটিশ বোর্ড পড়ার মতো। সবাই পড়তে পারে, কেউ লিখতে পারে না।
+   - **Exclusive (X):** খাতাটা একা নিজের হাতে নেওয়ার মতো। পড়াও যায়, লেখাও যায়, কিন্তু অন্য কেউ ছুঁতে পারে না।
 
-   | Held \ Requested | S | X |
+   ![T1-এর S lock-এ Q পড়া যায়, লেখা যায় না; T2-এর X lock-এ R পড়াও যায়, লেখাও যায়](images/database-shared-exclusive-lock-0029.svg)
+   *লাল তীরটি দেখুন: শুধু S lock-এ write বন্ধ।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: T1-এর আছে Q-এর ওপর S lock। I বলছে T1 পড়তে পারে, লিখতে পারে না। এটি **ঠিক**।
+   - ধাপ ২: T2-এর আছে R-এর ওপর X lock। II বলছে T2 লিখতে পারে না। এটি **ভুল**, কারণ X lock লেখার জন্যই নেওয়া হয়।
+   - ধাপ ৩: শুধু I ঠিক।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Only II: II মিথ্যা, তাই হবে না।
+   - (c) Both I and II: II মিথ্যা, তাই দুটো একসঙ্গে ঠিক নয়।
+   - (d) Neither I nor II: I সত্য, তাই এটিও নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   একজনের হাতে lock থাকা অবস্থায় অন্যজন lock চাইলে:
+
+   | আগে আছে | অন্যজন চায় S | অন্যজন চায় X |
    |---|---|---|
-   | S | Granted (compatible) | Wait |
-   | X | Wait | Wait |
+   | S | পায় | অপেক্ষা |
+   | X | অপেক্ষা | অপেক্ষা |
 
-   - Only S with S is compatible.
-   - Upgrading S to X = lock conversion (upgrade); X to S = downgrade.
-   - Two-Phase Locking (2PL): a growing phase (only acquire locks), then a shrinking phase (only release locks); it guarantees conflict-serializable schedules.
+   - শুধু S আর S একসঙ্গে চলে।
+   - S থেকে X-এ যাওয়াকে lock upgrade, X থেকে S-এ যাওয়াকে downgrade বলে।
+   - **Two-Phase Locking (2PL):** প্রথম ভাগে শুধু lock নেওয়া, দ্বিতীয় ভাগে শুধু ছাড়া। এতে schedule conflict serializable হয়, কিন্তু deadlock হতে পারে।
 
    </blockquote>
    </details>
@@ -1077,25 +1542,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) Update.** UPDATE changes the values stored in existing rows, so it is a DML (Data Manipulation Language) command, not DDL.
+   **সঠিক উত্তর: (d) Update।** `UPDATE` table-এর গঠন নয়, row-এর ভেতরের মান বদলায়। তাই এটি DDL নয়, DML।
 
-   DDL (Data Definition Language) commands change the structure of the database. DML commands change the data inside it.
+   **আগে বেসিকটা বুঝি**
+
+   এই প্রশ্নের আসল ফাঁদ দুটি শব্দ: `ALTER` ও `UPDATE`। বাংলায় দুটোরই মানে "বদলানো"। পার্থক্য হলো **কী** বদলায়:
+
+   - `ALTER` বদলায় table-এর **গঠন**, যেমন নতুন column যোগ করা।
+   - `UPDATE` বদলায় row-এর **মান**, যেমন কারও salary বাড়ানো।
+
+   গঠন নিয়ে কাজ করা command-এর দল **DDL** (Data Definition Language), মান বা data নিয়ে কাজ করা দল **DML** (Data Manipulation Language)।
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```sql
-   UPDATE employee SET salary = 60000 WHERE id = 7;   -- DML: changes data
-   ALTER TABLE employee ADD email VARCHAR(50);         -- DDL: changes structure
+   ALTER TABLE employee ADD email VARCHAR(50);     -- নতুন column এল: DDL
+   UPDATE employee SET salary = 60000 WHERE id = 7; -- একজনের মান বদলাল: DML
    ```
 
-   Why the other options are wrong (they are DDL):
-   - **a) Create** makes a new table or other object.
-   - **b) Drop** removes a table or other object completely.
-   - **c) Alter** changes the structure of an existing table.
+   - প্রথম command-এর পর **সবার** জন্য একটি নতুন ঘর (`email`) তৈরি হলো।
+   - দ্বিতীয় command-এর পর column আগের মতোই, শুধু `id = 7`-এর salary বদলেছে।
 
-   **Remember for the exam:**
-   - Do not mix up ALTER (DDL, changes columns) and UPDATE (DML, changes values).
-   - DDL: CREATE, ALTER, DROP, TRUNCATE, RENAME.
-   - DML: INSERT, UPDATE, DELETE.
-   - DQL: SELECT. DCL: GRANT, REVOKE. TCL: COMMIT, ROLLBACK, SAVEPOINT.
+   তাই চারটির মধ্যে DDL নয় শুধু Update।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   এই তিনটি DDL, আর প্রশ্ন চেয়েছে কোনটি DDL **নয়**:
+
+   - (a) Create নতুন table বানায়।
+   - (b) Drop পুরো table সরিয়ে দেয়।
+   - (c) Alter table-এর গঠন বদলায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `ALTER` = column বদল (DDL); `UPDATE` = মান বদল (DML)।
+   - `DROP` = table মোছা (DDL); `DELETE` = row মোছা (DML)।
+   - `CREATE` = table বানানো (DDL); `INSERT` = row বানানো (DML)।
+   - `UPDATE`-এ `WHERE` না দিলে table-এর সব row বদলে যায়।
 
    </blockquote>
    </details>
@@ -1112,35 +1595,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) Both IN and NOT IN.** `IN` replaces a long chain of `OR` conditions, and `NOT IN` replaces a long chain of `AND ... <>` conditions, so the query becomes short and easy to read.
+   **সঠিক উত্তর: (d) Both IN and NOT IN।** একই column নিয়ে অনেকগুলো `OR` থাকলে `IN`, আর অনেকগুলো "সমান নয়" শর্ত `AND` দিয়ে জোড়া থাকলে `NOT IN` লেখা সহজ।
 
-   When you test one column against many values, the plain way is to repeat the column again and again:
+   **আগে বেসিকটা বুঝি**
+
+   ধরুন Dhaka, Khulna বা Sylhet-এর customer চাই। সাধারণভাবে লিখলে `city` বারবার লিখতে হয়:
 
    ```sql
-   -- long way
    WHERE city = 'Dhaka' OR city = 'Khulna' OR city = 'Sylhet'
-   -- short way
-   WHERE city IN ('Dhaka', 'Khulna', 'Sylhet')
-
-   -- long way
-   WHERE city <> 'Dhaka' AND city <> 'Khulna' AND city <> 'Sylhet'
-   -- short way
-   WHERE city NOT IN ('Dhaka', 'Khulna', 'Sylhet')
    ```
 
-   `IN` is true when the value matches **any** item in the list. `NOT IN` is true when the value matches **none** of them. Both give the same result as the long form, with less typing and fewer chances of mistakes with brackets.
+   শহর দশটা হলে লাইনটা বিশাল হয়ে যাবে। তাই SQL-এ তালিকা দেওয়ার উপায় আছে:
 
-   **Why the other options are wrong**
-   - **a) LIKE only** – `LIKE` does pattern matching with `%` and `_`; it does not shorten a list of conditions.
-   - **b) IN only** – only half the answer; it handles OR-chains but not AND-chains of "not equal".
-   - **c) NOT IN only** – also only half; it handles AND-chains but not OR-chains.
+   - `IN (তালিকা)` = মানটি তালিকার **যেকোনো একটির** সঙ্গে মিললেই সত্য
+   - `NOT IN (তালিকা)` = মানটি তালিকার **কোনোটির** সঙ্গেই না মিললে সত্য
 
-   **Remember for the exam**
-   - `IN` = many `OR`s; `NOT IN` = many `AND <>`s.
-   - `IN` can take a subquery: `WHERE id IN (SELECT id FROM orders)`.
-   - Trap: if the `NOT IN` list or subquery contains a NULL, the condition is never true and **no rows** are returned.
-   - `BETWEEN 10 AND 20` replaces `x >= 10 AND x <= 20` (both ends included).
-   - Precedence: `NOT` > `AND` > `OR`; use brackets when mixing them.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   | লম্বা করে লেখা | ছোট করে লেখা |
+   |---|---|
+   | `city = 'Dhaka' OR city = 'Khulna' OR city = 'Sylhet'` | `city IN ('Dhaka','Khulna','Sylhet')` |
+   | `city <> 'Dhaka' AND city <> 'Khulna' AND city <> 'Sylhet'` | `city NOT IN ('Dhaka','Khulna','Sylhet')` |
+
+   (`<>` মানে "সমান নয়"।)
+
+   প্রশ্নে `AND` ও `OR` দুটোর কথাই আছে। `OR`-এর জন্য `IN`, `AND`-এর জন্য `NOT IN`, তাই দুটোই লাগে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) `LIKE` নকশা মিলিয়ে text খোঁজে, যেমন `'r%'` মানে r দিয়ে শুরু। এটি অনেক শর্তকে ছোট করে না।
+   - (b) শুধু `IN` বললে `AND`-এর অংশটা বাদ পড়ে।
+   - (c) শুধু `NOT IN` বললে `OR`-এর অংশটা বাদ পড়ে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `IN` = অনেক `OR`; `NOT IN` = অনেক `AND <>`।
+   - `IN`-এর ভেতরে query-ও বসে: `WHERE id IN (SELECT id FROM orders)`।
+   - `NOT IN`-এর তালিকায় `NULL` (অজানা মান) থাকলে কোনো row-ই আসে না।
+   - `x BETWEEN 10 AND 20` মানে `x >= 10 AND x <= 20`।
+   - একসঙ্গে থাকলে আগে `NOT`, তারপর `AND`, শেষে `OR` ধরা হয়। তাই bracket দেওয়া নিরাপদ।
 
    </blockquote>
    </details>
@@ -1157,32 +1650,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) `SELECT * FROM student WHERE name LIKE 'r%';`** The pattern `'r%'` means "the letter r, followed by anything", so it matches every name that **starts** with r.
+   **সঠিক উত্তর: (a) `SELECT * FROM student WHERE name LIKE 'r%';`।** `'r%'` মানে প্রথম অক্ষর r, তারপর যা খুশি। প্রশ্নও ঠিক এটাই চেয়েছে।
 
-   `LIKE` compares text with a *pattern* instead of an exact value. A pattern uses two *wildcards* (special characters that stand for other characters):
-   - `%` – any number of characters, even zero.
-   - `_` – exactly one character.
+   **আগে বেসিকটা বুঝি**
 
-   So `'r%'` matches `rahim`, `rana` and even just `r`. `SELECT *` returns all columns of those rows.
+   `LIKE` দিয়ে পুরো নাম না জেনেও নকশা (pattern) মিলিয়ে খোঁজা যায়। নকশায় দুটি বিশেষ চিহ্ন থাকে:
 
-   **Why the other options are wrong**
-   - **b) `'%r%'`** – matches names that have r **anywhere** (like `karim`), not only at the start.
-   - **c) `'%r'`** – matches names that **end** with r (like `kabir`).
-   - **d) `'_r%'`** – matches names whose **second** letter is r (like `arif`).
+   - `%` = এখানে শূন্য, এক বা অনেক অক্ষর থাকতে পারে
+   - `_` = এখানে ঠিক **একটি** অক্ষর থাকবে
 
-   **Remember for the exam**
+   চিহ্নটি কোথায় বসেছে সেটাই আসল কথা। `%` যেদিকে থাকে, সেদিকটা খোলা, মানে সেদিকে যা খুশি থাকতে পারে।
 
-   | Pattern | Matches | Example match |
-   |---|---|---|
-   | `'r%'` | starts with r | `rahim` |
-   | `'%r'` | ends with r | `kabir` |
-   | `'%r%'` | has r anywhere | `karim` |
-   | `'_r%'` | r is the 2nd letter | `arif` |
-   | `'r___'` | starts with r, exactly 4 letters | `rana` |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - `NOT LIKE` gives the opposite rows.
-   - Case sensitivity depends on the DBMS: MySQL and SQL Server usually ignore case; PostgreSQL and Oracle do not (PostgreSQL has `ILIKE` for case-insensitive matching).
-   - MS Access uses `*` and `?` instead of `%` and `_`.
+   "Starting from r" মানে r-এর **আগে** কিছু থাকবে না, **পরে** থাকতে পারে। তাই `%` বসবে r-এর পরে: `'r%'`।
+
+   পাঁচটি নামে চারটি অপশনের নকশা চালিয়ে দেখি:
+
+   | name | `'r%'` | `'%r%'` | `'%r'` | `'_r%'` |
+   |---|---|---|---|---|
+   | rahim | মেলে | মেলে | না | না |
+   | rana | মেলে | মেলে | না | না |
+   | karim | না | মেলে | না | না |
+   | kabir | না | মেলে | মেলে | না |
+   | arif | না | মেলে | না | মেলে |
+
+   শুধু `'r%'` ঠিক সেই দুটি নাম আনল, যেগুলো r দিয়ে শুরু।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) `'%r%'`: দুই পাশই খোলা, তাই নামের যেকোনো জায়গায় r থাকলেই মেলে।
+   - (c) `'%r'`: শুধু সামনের দিক খোলা, তাই r দিয়ে **শেষ** হওয়া নাম মেলে।
+   - (d) `'_r%'`: আগে ঠিক একটি অক্ষর, তারপর r। অর্থাৎ **দ্বিতীয়** অক্ষর r।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - শুরু = `'r%'`, শেষ = `'%r'`, মাঝে বা যেকোনো জায়গায় = `'%r%'`।
+   - `'r___'` (তিনটি `_`) = r দিয়ে শুরু, মোট ঠিক 4 অক্ষর, যেমন rana।
+   - `NOT LIKE` উল্টো row দেয়।
+   - PostgreSQL-এ `LIKE` বড়-ছোট হাতের অক্ষর আলাদা ধরে, না ধরতে চাইলে `ILIKE`। SQL Server-এ এটি collation setting-এর ওপর নির্ভর করে।
 
    </blockquote>
    </details>
@@ -1199,33 +1705,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) COUNT, SUM, AVG, MAX, MIN.** These are the five standard *aggregate functions* of SQL.
+   **সঠিক উত্তর: (a) COUNT, SUM, AVG, MAX, MIN।** SQL-এর পাঁচটি মূল built-in aggregate function এগুলোই।
 
-   An aggregate function takes the values of many rows and returns **one** summary value. They are usually used with `GROUP BY` to get one value per group:
+   **আগে বেসিকটা বুঝি**
 
-   ```sql
-   SELECT dept, COUNT(*), AVG(salary), MAX(salary)
-   FROM employee
-   GROUP BY dept;
-   ```
+   **Built-in function** মানে আগে থেকে বানানো function, আপনাকে শুধু নাম ধরে ডাকতে হয়। **Aggregate** মানে অনেককে এক করা। তাই aggregate function অনেক row-এর মান নিয়ে **একটি** উত্তর দেয়।
 
-   | Function | What it returns | Counts NULLs? |
+   ধরুন চারজনের salary 30, 50, 40, 40 (হাজার)। তাহলে:
+
+   | Function | কী করে | উত্তর |
    |---|---|---|
-   | `COUNT(*)` | number of rows | yes |
-   | `COUNT(col)` | number of non-NULL values | no |
-   | `SUM(col)` | total of the values | no |
-   | `AVG(col)` | average of the values | no |
-   | `MAX(col)` / `MIN(col)` | largest / smallest value | no |
+   | `COUNT(salary)` | কয়টি মান আছে গোনে | 4 |
+   | `SUM(salary)` | সব যোগ করে | 30 + 50 + 40 + 40 = 160 |
+   | `AVG(salary)` | গড় বের করে | 160 ÷ 4 = 40 |
+   | `MAX(salary)` | সবচেয়ে বড় | 50 |
+   | `MIN(salary)` | সবচেয়ে ছোট | 30 |
 
-   **Why the other options are wrong**
-   - **b)** and **c)** – `MULT` and `DIV` are not SQL functions; multiplication and division use the operators `*` and `/`.
-   - **d)** – `NAME` is not a function at all.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
-   - Aggregates are allowed in `SELECT` and `HAVING`, **not** in `WHERE`.
-   - `SUM` and `AVG` work only on numbers; `COUNT`, `MAX` and `MIN` also work on text and dates.
-   - All aggregates except `COUNT(*)` ignore NULL values.
-   - `COUNT(DISTINCT col)` counts only different values.
+   - ধাপ ১: সব অপশনেই `SUM`, `AVG`, `MIN` আছে। তাই তফাত খুঁজতে হবে অচেনা নামে।
+   - ধাপ ২: (b)-তে `MULT`, (c)-তে `MULT` ও `DIV`, (d)-তে `NAME`। এগুলো SQL-এর aggregate function নয়।
+   - ধাপ ৩: শুধু (a)-তে পাঁচটিই আসল।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) `MULT` নামে কোনো aggregate function নেই। গুণ করতে `*` চিহ্ন লাগে।
+   - (c) `MULT` ও `DIV` কোনোটিই aggregate function নয়। ভাগ করতে `/` চিহ্ন লাগে।
+   - (d) `NAME` কোনো aggregate function নয়, শুনতে বরং column-এর নামের মতো।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `COUNT(*)` সব row গোনে। বাকি সব aggregate function `NULL` (খালি বা অজানা মান) বাদ দিয়ে হিসাব করে, `COUNT(col)`-ও।
+   - `COUNT(DISTINCT col)` শুধু আলাদা মানগুলো গোনে। উপরের উদাহরণে উত্তর 3।
+   - `SUM` ও `AVG` সংখ্যার জন্য; `COUNT`, `MAX`, `MIN` text ও date-এও চলে।
+   - এগুলো বসে `SELECT` ও `HAVING`-এ, `WHERE`-এ সরাসরি নয়।
+   - `GROUP BY` দিলে প্রতি group-এর জন্য একটি করে উত্তর আসে।
 
    </blockquote>
    </details>
@@ -1247,33 +1761,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) `select staff_name || '(' || staff_dep || ')' FROM staff where city = 'Dhaka'`.** `||` is the standard SQL operator that joins (concatenates) strings, and only Riaz lives in Dhaka.
+   **সঠিক উত্তর: (a)।** এখানে নাম, `(`, বিভাগ ও `)` চারটি টুকরোই ঠিকমতো জোড়া লেগেছে, আর `city = 'Dhaka'` শর্তে Riaz-এর row আসে।
 
-   *Concatenation* means sticking strings end to end. To build `Riaz(CSE)` we need four pieces joined in order, with `||` between **every** pair:
+   **আগে বেসিকটা বুঝি**
+
+   আমরা চাই `Riaz(CSE)`। কিন্তু table-এ `Riaz` আছে `staff_name` column-এ, `CSE` আছে `staff_dep` column-এ, আর bracket দুটি table-এ নেই-ই। তাই টুকরোগুলো জোড়া দিতে হবে।
+
+   লেখা জোড়া দেওয়াকে বলে **concatenation**। Standard SQL-এ এর চিহ্ন `||`। এটি আঠার মতো: **প্রতি দুই টুকরোর মাঝে** একবার লাগে।
+
+   ![চারটি টুকরো Riaz, (, CSE, ) এর মাঝে তিনটি || বসে Riaz(CSE) তৈরি](images/database-string-concatenation-0034.svg)
+   *গুনে দেখুন: টুকরো 4টি, লাল `||` 3টি।*
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```sql
-   staff_name || '(' || staff_dep || ')'
-   --  'Riaz'  +  '('  +   'CSE'   +  ')'   =  'Riaz(CSE)'
+   SELECT staff_name || '(' || staff_dep || ')'
+   FROM staff WHERE city = 'Dhaka';
    ```
 
-   The `WHERE city = 'Dhaka'` filter keeps only Riaz's row, so the output is exactly `Riaz(CSE)`.
+   - ধাপ ১: `WHERE city = 'Dhaka'` দুই row-এর মধ্যে শুধু Riaz-এর row রাখে।
+   - ধাপ ২: টুকরো বসাই: `'Riaz' || '(' || 'CSE' || ')'`।
+   - ধাপ ৩: জোড়া দিলে `Riaz(CSE)`।
 
-   **Why the other options are wrong**
-   - **b)** – `||` is missing after `staff_name`, and `==` is not a valid SQL comparison; SQL uses a single `=`.
-   - **c)** – `||` is missing between `staff_dep` and `')'`, and there is a stray `||` just before `FROM`, so it is a syntax error.
-   - **d)** – the syntax is fine, but `city = 'Rajshahi'` selects Toha and prints `Toha(EEE)`.
+   প্রতিটি অপশনে দুটি জিনিস মেলান: `||` তিন জায়গাতেই আছে কি না, আর শহর Dhaka কি না।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | DBMS | How to join strings |
+   - (b) `staff_name`-এর পরে `||` নেই। তার ওপর `==` লেখা, অথচ standard SQL-এ তুলনার চিহ্ন একটিই `=`।
+   - (c) `staff_dep` ও `')'`-এর মাঝে `||` নেই, উল্টো `FROM`-এর আগে একটি বাড়তি `||` আছে। এটি syntax error (লেখার নিয়মে ভুল)।
+   - (d) `'('` ও `staff_dep`-এর মাঝে `||` নেই, তাই এটিও syntax error। তাছাড়া `Rajshahi` দিলে Riaz নয়, Toha-র row আসত।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | DBMS | লেখা জোড়া দেওয়ার উপায় |
    |---|---|
-   | Standard SQL, Oracle, PostgreSQL, SQLite | `'a' \|\| 'b'` |
-   | MySQL | `CONCAT('a', 'b')` (`\|\|` means OR by default) |
-   | SQL Server | `'a' + 'b'` or `CONCAT('a', 'b')` |
+   | Standard SQL, Oracle, PostgreSQL | `'a' \|\| 'b'` |
+   | MySQL | `CONCAT('a','b')`, কারণ সেখানে `\|\|` মানে সাধারণত OR |
+   | SQL Server | `'a' + 'b'` বা `CONCAT('a','b')` |
 
-   - Oracle's `CONCAT()` takes only **two** arguments, so for three or more pieces `||` is easier.
-   - In SQL, `=` compares values. `==` is not valid SQL.
-   - String literals use **single quotes** (`'Dhaka'`); double quotes are for identifiers (names).
+   - n টি টুকরো জোড়া দিতে n − 1 টি `||` লাগে।
+   - Text বসে single quote-এ: `'Dhaka'`।
 
    </blockquote>
    </details>
@@ -1290,33 +1817,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) sum.** `SUM` is an aggregate function: it adds up the values of many rows and returns one total. `WHERE`, `SELECT` and `FROM` are clauses (parts of a statement), not functions.
+   **সঠিক উত্তর: (B) sum।** `SUM` অনেক row-এর মান যোগ করে একটি যোগফল দেয়, তাই এটি aggregate function। বাকি তিনটি function-ই নয়।
 
-   An *aggregate function* works on a **group of rows** and gives back a **single** value. For example:
+   **আগে বেসিকটা বুঝি**
+
+   - **Function** একটি কাজ করে উত্তর ফেরত দেয়, আর এর পরে সাধারণত bracket থাকে: `SUM(salary)`।
+   - **Aggregate function** অনেক row-এর মান একসঙ্গে নিয়ে **একটি** মান ফেরত দেয়।
+   - **Clause** হলো query-র একটি অংশ, যা নির্দেশ দেয়: কী দেখাবে, কোথা থেকে, কোন শর্তে।
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```sql
-   SELECT SUM(salary) FROM employee;   -- one number: total salary
+   SELECT SUM(salary) FROM employee WHERE dept = 'IT';
    ```
 
-   A *clause* is just a part of the SQL sentence. `SELECT` says which columns to show, `FROM` says which table to read, and `WHERE` says which rows to keep. They do not calculate anything.
+   চারটি অপশনই এই এক লাইনে আছে। কে কী করছে দেখুন:
 
-   **Why the other options are wrong**
-   - **A) where** – a clause that filters rows. Aggregate functions are not even allowed inside it.
-   - **C) select** – the statement/clause that reads data, not a function.
-   - **D) from** – the clause that names the table(s).
-
-   **Remember for the exam**
-
-   | Function | What it returns | Counts NULLs? |
+   | অংশ | কাজ | ধরন |
    |---|---|---|
-   | `COUNT(*)` | number of rows | yes |
-   | `COUNT(col)` | number of non-NULL values | no |
-   | `SUM(col)` | total of the values | no |
-   | `AVG(col)` | average of the values | no |
-   | `MAX(col)` / `MIN(col)` | largest / smallest value | no |
+   | `SELECT` | কী দেখাব | clause |
+   | `SUM(salary)` | salary-গুলো যোগ করে একটি সংখ্যা দেয় | **aggregate function** |
+   | `FROM employee` | কোন table থেকে | clause |
+   | `WHERE dept = 'IT'` | কোন row নেব | clause |
 
-   - Aggregates go in `SELECT` or `HAVING`, never in `WHERE`.
-   - Use `GROUP BY` to get one aggregate value per group.
+   IT-তে দুজনের salary 50000 ও 40000 হলে `SUM` দুটি row থেকে একটি মান দেবে: 90000। হিসাবের কাজটা শুধু `SUM`-ই করছে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) `where` শর্ত দিয়ে row বাছাই করে। Aggregate function এর ভেতরে সরাসরি বসানোও যায় না।
+   - (C) `select` ঠিক করে কোন column বা হিসাব দেখানো হবে।
+   - (D) `from` table-এর নাম বলে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - পাঁচটি মূল aggregate function: `COUNT`, `SUM`, `AVG`, `MAX`, `MIN`।
+   - এগুলো `SELECT` বা `HAVING`-এ বসে।
+   - `COUNT(*)` ছাড়া সবগুলো `NULL` (খালি মান) বাদ দেয়।
+   - `GROUP BY dept` যোগ করলে প্রতি dept-এর আলাদা যোগফল পাবেন।
 
    </blockquote>
    </details>
@@ -1333,26 +1870,50 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) Output can be multiple table.** This statement is wrong, because an SQL query always returns **one** result table, even when it reads many tables.
+   **সঠিক উত্তর: (d) Output can be multiple table।** একটি SQL query যত table থেকেই data নিক, result হয় একটিই table। তাই এই কথাটি ভুল।
 
-   SQL is built on the relational model. Every query takes one or more tables as input and produces **a single table** as output. When you join three tables, the rows are combined into one result table. This is called the *closure property*, and it is why the output of one query can be used as the input of another (a subquery).
+   **আগে বেসিকটা বুঝি**
+
+   প্রশ্ন জানতে চেয়েছে SQL সম্পর্কে কোন কথাটি **ভুল** (wrong)। দুটি বিষয় জানলেই হয়:
+
+   - **Non-procedural:** আপনি শুধু বলেন **কী** চান, **কীভাবে** ধাপে ধাপে আনতে হবে তা বলেন না। রিকশাচালককে "নিউমার্কেট যাব" বলার মতো, কোন গলি দিয়ে যাবেন সেটা তিনি ঠিক করেন।
+   - **Input ও output:** query table থেকে data নেয় (input) এবং result-ও দেয় একটি table হিসেবে (output)।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   তিনটি table জোড়া দেওয়া একটি query দেখুন:
 
    ```sql
    SELECT s.name, c.title
-   FROM student s JOIN enroll e ON s.id = e.sid
-                  JOIN course c ON e.cid = c.id;   -- 3 tables in, 1 table out
+   FROM student s
+   JOIN enroll e ON s.id = e.sid
+   JOIN course c ON e.cid = c.id;
    ```
 
-   **Why the other options are wrong (they are all true statements)**
-   - **a) Non-procedural language** – true. SQL is *declarative*: you say **what** data you want, and the DBMS decides **how** to get it.
-   - **b) Input can be several tables** – true; `FROM` and `JOIN` can list many tables.
-   - **c) Output is always a single table** – true, as explained above.
+   - Input: `student`, `enroll`, `course`, মোট 3টি table।
+   - Output: `name` ও `title` column-এর **1টি** table, যেমন:
 
-   **Remember for the exam**
-   - SQL = Structured Query Language; first developed at IBM (as SEQUEL) in the 1970s; ANSI standard since 1986.
-   - Relational algebra is *procedural* (you give the steps); SQL and relational calculus are *non-procedural*.
-   - Even an aggregate like `SELECT COUNT(*)` returns a table of one row and one column.
-   - A stored procedure may send back several result sets, but a single `SELECT` query gives one table.
+   | name | title |
+   |---|---|
+   | Riaz | DBMS |
+   | Toha | Networking |
+
+   Table 3টি হোক বা 10টি, result একটাই থাকে। এমনকি `SELECT COUNT(*) FROM student`-ও 1 row, 1 column-এর একটি table দেয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   এই তিনটি কথা **সত্য**, তাই "wrong statement" নয়:
+
+   - (a) SQL সত্যিই non-procedural (declarative)।
+   - (b) `FROM` ও `JOIN`-এ অনেক table দেওয়া যায়, উপরের query-তে যেমন।
+   - (c) Output সবসময় একটি table। (c) আর (d) পরস্পর উল্টো, তাই একটিকে ভুল হতেই হতো।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Query-র output-ও table, তাই একটি query-র result আরেকটি query-র ভেতরে (subquery) ব্যবহার করা যায়।
+   - Relational algebra **procedural** (ধাপ বলতে হয়); SQL ও relational calculus **non-procedural**।
+   - SQL IBM-এ তৈরি, প্রথম নাম ছিল SEQUEL। ANSI standard হয় 1986 সালে।
+   - অপশনে দুটি উল্টো কথা থাকলে আগে ওই দুটি পরীক্ষা করুন।
 
    </blockquote>
    </details>
@@ -1369,30 +1930,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) It is not a part of the logical model.** The classic textbook definition (Silberschatz–Korth) says: a view is any relation that is **not part of the logical model** but is made visible to a user as a *virtual relation*.
+   **সঠিক উত্তর: (c) It is not a part of the logical model।** View আসল table নয়, আসল table-এর ওপর বসানো একটি "দেখার জানালা"। তাই এটি database-এর মূল নকশার অংশ নয়।
 
-   The *logical model* (logical schema) is the set of real base tables the designer created, such as `student` and `course`. A *view* is a saved `SELECT` query that sits on top of those tables. It has no rows of its own; each time you use it, the DBMS runs its query on the base tables. That is why it is called a *virtual table*.
+   **আগে বেসিকটা বুঝি**
+
+   - **Logical model** = database-এর মূল নকশা, অর্থাৎ যে আসল table-গুলোতে (base table) data সত্যিই জমা থাকে।
+   - **View** = নাম দিয়ে save করে রাখা একটি `SELECT` query। দেখতে table-এর মতো, কিন্তু সাধারণ view-এর নিজের কোনো data নেই। এজন্য একে **virtual table** বলে।
 
    ```sql
    CREATE VIEW cse_student AS
    SELECT id, name FROM student WHERE dept = 'CSE';
 
-   SELECT * FROM cse_student;   -- used just like a table
+   SELECT * FROM cse_student;   -- table-এর মতোই ব্যবহার
    ```
 
-   Views are used for **security** (hide some columns or rows) and **convenience** (save a long, complex query under a short name).
+   ![বামে logical model-এর student table, ডানে তা থেকে SELECT দিয়ে তৈরি cse_student view, যার নিজের data নেই](images/database-view-virtual-table-0037.svg)
+   *বামের table-এ data জমা, ডানের view শুধু তার একটি অংশ দেখায়।*
 
-   **Why the other options are wrong**
-   - **a) View is not visible to user** – false; the whole point of a view is to be shown to users.
-   - **b) It is not a virtual table** – false; a view *is* a virtual table.
-   - **d) View cannot be updated** – false; a simple view on one table (no GROUP BY, DISTINCT, aggregates or joins) can usually be updated, and the change goes to the base table.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
-   - A view stores only its **definition** (the query), not the data.
-   - A *materialized view* does store the result and must be refreshed.
-   - Views belong to the **external level** of the three-schema architecture.
-   - `DROP VIEW` removes the view but does not touch the base tables.
-   - `WITH CHECK OPTION` stops inserts/updates through the view that the view could not show.
+   - ধাপ ১: `cse_student` লিখলে database ভেতরে সেই save করা `SELECT`-টি `student` table-এর ওপর চালায়।
+   - ধাপ ২: অর্থাৎ data আছে `student`-এ। View আলাদা কোনো আসল table নয়।
+   - ধাপ ৩: পাঠ্যবইয়ে view-এর সংজ্ঞাও এমন: যে relation logical model-এর অংশ নয়, কিন্তু user-কে virtual relation হিসেবে দেখানো হয়, সেটাই view। তাই (c) ঠিক।
+
+   (প্রশ্নে "create view_name" ছাপা হয়েছে, আসল command `CREATE VIEW view_name AS ...`।)
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) User-কে দেখানোর জন্যই view বানানো হয়, তাই "not visible" ভুল।
+   - (b) View একটি virtual table-ই, তাই "not a virtual table" ভুল।
+   - (d) একটি table-এর ওপর সরল view সাধারণত update করা যায়, আর পরিবর্তনটা হয় আসল table-এ। `GROUP BY`, `DISTINCT` বা aggregate function থাকলে সাধারণত যায় না। তাই "cannot be updated" কথাটা সবক্ষেত্রে ঠিক নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - View-এ জমা থাকে শুধু query (definition), data নয়।
+   - সুবিধা: গোপন column লুকানো (security) আর লম্বা query-কে ছোট নামে ডাকা।
+   - **Materialized view** ব্যতিক্রম: এটি result জমা রাখে, তাই মাঝে মাঝে refresh করতে হয়।
+   - `DROP VIEW` দিলে শুধু view যায়, আসল table ঠিক থাকে।
+   - `WITH CHECK OPTION` দিলে view-এর শর্ত না মানা row view দিয়ে ঢোকানো যায় না।
 
    </blockquote>
    </details>
@@ -1414,33 +1989,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) `select stuff_name || '(' || stuff_dept || ')' FROM stuff where city = 'Dhaka'`.** `||` joins strings in standard SQL, and the Dhaka filter picks Riaz's row.
+   **সঠিক উত্তর: (a)।** শুধু এই query-তেই চারটি টুকরো `||` দিয়ে ঠিকমতো জোড়া এবং শহর Dhaka, যেখানে Riaz থাকেন।
 
-   *Concatenation* means joining strings end to end. Four pieces must be joined, and `||` has to sit between **every** pair of them:
+   **আগে বেসিকটা বুঝি**
 
-   ```sql
-   stuff_name || '(' || stuff_dept || ')'
-   --  'Riaz'  +  '('  +   'CSE'    +  ')'   =  'Riaz(CSE)'
-   ```
+   `stuff` table-এ নাম আর বিভাগ দুটি আলাদা column-এ আছে। আমরা দেখাতে চাই একসঙ্গে, মাঝে bracket দিয়ে। Text জোড়া দেওয়ার এই কাজের নাম **concatenation**, আর standard SQL-এ এর operator `||`।
 
-   Only Riaz lives in Dhaka, so `WHERE city = 'Dhaka'` returns just his row. (The question shows "Riaz (CSE)" with a space; to get that exact space you would write `' ('`, but option (a) is still the only correct query.)
+   নিয়ম একটাই: পাশাপাশি **প্রতি দুটি টুকরোর মাঝে** একটি করে `||` থাকবে, শুরুতে বা শেষে নয়।
 
-   **Why the other options are wrong**
-   - **(b)** – there is no `||` after `stuff_name`; SQL would read `'('` as an alias or fail.
-   - **(c)** – `||` is missing before `')'`, and there is an extra `||` right before `FROM`: syntax error.
-   - **(d)** – valid, but `city = 'Rajshahi'` returns `Toha(EEE)`.
+   ![stuff_name, '(', stuff_dept, ')' চারটি টুকরোর মাঝে তিনটি || বসে Riaz(CSE) তৈরি](images/database-string-concatenation-0038.svg)
+   *নীল টুকরো আসে column থেকে, হলুদ bracket আমরা নিজে লিখে দিই।*
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | DBMS | How to join strings |
-   |---|---|
-   | Standard SQL, Oracle, PostgreSQL, SQLite | `'a' \|\| 'b'` |
-   | MySQL | `CONCAT('a', 'b')` (`\|\|` means OR by default) |
-   | SQL Server | `'a' + 'b'` or `CONCAT('a', 'b')` |
+   - ধাপ ১, কোন row: Riaz-এর City হলো Dhaka। তাই `where city = 'Dhaka'` চাই। এতে (d) বাদ।
+   - ধাপ ২, কয়টি `||`: টুকরো 4টি, তাই মাঝে 3টি `||` লাগবে, ঠিক জায়গায়। (b)-তে আছে মাত্র 2টি, আর (c)-তে একটি ভুল জায়গায়।
+   - ধাপ ৩: (a) চালালে হয় `'Riaz' || '(' || 'CSE' || ')'` = `Riaz(CSE)`।
 
-   - Oracle's `CONCAT()` takes only **two** arguments, so for three or more pieces `||` is easier.
-   - In SQL, `=` compares values. `==` is not valid SQL.
-   - String literals use **single quotes** (`'Dhaka'`); double quotes are for identifiers (names).
+   প্রশ্নে "Riaz (CSE)" লেখায় একটি space আছে। হুবহু সেটি পেতে `'('`-এর বদলে `' ('` লিখতে হতো। তবু অপশনগুলোর মধ্যে (a)-ই ঠিক।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) `stuff_name` আর `'('`-এর মাঝে `||` নেই, তাই লেখার নিয়ম ভাঙে ও error আসে।
+   - (c) `stuff_dept` আর `')'`-এর মাঝে `||` নেই, আবার `FROM`-এর ঠিক আগে একটি ঝুলন্ত `||` আছে। এটিও syntax error।
+   - (d) লেখার নিয়ম ঠিক আছে, query চলবেও। কিন্তু Rajshahi-র row Toha-র, তাই আসে `Toha(EEE)`।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `||` চলে Oracle, PostgreSQL ও standard SQL-এ।
+   - MySQL-এ লিখুন `CONCAT(stuff_name, '(', stuff_dept, ')')`। সেখানে `||` সাধারণত OR বোঝায়।
+   - SQL Server-এ `+` বা `CONCAT()`।
+   - Oracle-এর বহু version-এ `CONCAT()` মাত্র দুটি মান নেয়, তাই বেশি টুকরোয় `||` সুবিধার।
+   - তুলনায় একটি `=`, text-এ single quote।
 
    </blockquote>
    </details>
@@ -1457,16 +2037,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) No proper sequence is required to maintain.** With `CASE`, several conditional updates are done in **one** `UPDATE` statement, so you no longer have to worry about running separate updates in the right order.
+   **সঠিক উত্তর: (a) No proper sequence is required to maintain।** `CASE` দিলে সব শর্ত এক `UPDATE`-এই থাকে, তাই কোন update আগে আর কোনটা পরে চালাব, সেই চিন্তা থাকে না।
 
-   This comes from the standard textbook example (Silberschatz–Korth). Suppose instructors earning more than 100,000 get a 3% raise and all others get a 5% raise. With two separate statements:
+   **আগে বেসিকটা বুঝি**
 
-   ```sql
-   UPDATE instructor SET salary = salary * 1.03 WHERE salary > 100000;
-   UPDATE instructor SET salary = salary * 1.05 WHERE salary <= 100000;
-   ```
+   - `UPDATE` = table-এ থাকা মান বদলানো।
+   - `CASE` = SQL-এর "যদি এমন হয় তাহলে এটা, নইলে ওটা"।
+   - **Sequence** = কাজের ক্রম, কোনটা আগে কোনটা পরে।
 
-   The **order matters**. If you swap them, someone earning 99,000 first gets 5% (becomes 103,950) and then, now being above 100,000, gets another 3%. They are paid twice. With `CASE`, each row is tested once, using its old value, and gets exactly one raise:
+   ধরুন নিয়ম হলো: salary 100000-এর বেশি হলে 3% বাড়বে, আর 100000 বা কম হলে 5% বাড়বে। অর্থাৎ প্রত্যেকের বাড়বে **একবার**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   `CASE` ছাড়া দুটি আলাদা `UPDATE` লাগে। ধরুন ভুল ক্রমে চালালাম: আগে 5%-এরটা, পরে 3%-এরটা। একজনের salary 99000:
+
+   | ধাপ | শর্ত | হিসাব | নতুন salary |
+   |---|---|---|---|
+   | ১ম `UPDATE` | 99000 <= 100000, সত্য | 99000 × 1.05 | 103950 |
+   | ২য় `UPDATE` | 103950 > 100000, সত্য | 103950 × 1.03 | 107068.50 |
+
+   একজনেরই দুবার বাড়ল, যা ভুল! ঠিক ফল পেতে আগে 3%-এর `UPDATE` চালাতে হতো। অর্থাৎ ক্রম মানতেই হয়।
+
+   `CASE` দিয়ে এক statement-এ:
 
    ```sql
    UPDATE instructor
@@ -1476,16 +2068,20 @@
                 END;
    ```
 
-   **Why the other options are wrong**
-   - **b) Easier to write code** – not the point; the `CASE` form is actually longer to type.
-   - **c) Significant time improvement** – one statement may scan the table once instead of twice, but the textbook advantage is correctness (no ordering problem), not speed.
-   - **d) None of these** – option (a) is correct.
+   এখানে প্রতিটি row পুরোনো salary দিয়ে একবারই পরীক্ষা হয়। 99000 হয় 103950, ব্যস। ক্রমের ঝামেলাই নেই।
 
-   **Remember for the exam**
-   - `CASE` is an *expression*: it can be used in `SELECT`, `UPDATE ... SET`, `WHERE` and `ORDER BY`.
-   - Form: `CASE WHEN cond THEN value ... ELSE value END`. The first true `WHEN` wins.
-   - With no `ELSE` and no matching `WHEN`, the result is NULL.
-   - `UPDATE` without `WHERE` changes **every** row of the table.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) `CASE` লেখা বরং একটু লম্বা, তাই "much easier" এর মূল সুবিধা নয়।
+   - (c) এক statement-এ কিছুটা সময় বাঁচতে পারে, কিন্তু পাঠ্যবইয়ের এই উদাহরণে আসল লাভ হলো ফল ঠিক থাকা, গতি নয়।
+   - (d) (a) ঠিক, তাই None হবে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - গঠন: `CASE WHEN শর্ত THEN মান ... ELSE মান END`।
+   - উপর থেকে নিচে দেখে, **প্রথম** যে `WHEN` সত্য হয় সেটির মানই নেয়।
+   - কোনো `WHEN` না মিললে আর `ELSE` না থাকলে ফল `NULL`।
+   - `CASE` শুধু `UPDATE`-এ নয়, `SELECT` ও `ORDER BY`-তেও চলে।
 
    </blockquote>
    </details>
@@ -1502,26 +2098,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) 65535.** In MySQL, a `VARCHAR` column can be declared with a length from 0 to 65,535.
+   **সঠিক উত্তর: (c) 65535।** MySQL-এ `VARCHAR` column-এর দৈর্ঘ্য সর্বোচ্চ 65535 পর্যন্ত লেখা যায়।
 
-   `VARCHAR(n)` stores *variable-length* text: it uses only as many bytes as the actual string needs, plus 1 or 2 extra bytes that record the length (1 byte if the value is up to 255 bytes, 2 bytes if longer). The upper limit 65,535 = $2^{16} - 1$, the largest number 2 bytes can hold.
+   **আগে বেসিকটা বুঝি**
 
-   In practice the real limit is a little lower. MySQL's whole row is limited to 65,535 bytes, **shared by all columns**, and multi-byte character sets use more bytes per character. For example, in `utf8mb4` one character can take 4 bytes, so a `VARCHAR` can hold far fewer than 65,535 characters.
+   **VARCHAR** = variable character, অর্থাৎ যে লেখার দৈর্ঘ্য কম-বেশি হতে পারে। `name VARCHAR(50)` মানে নামটি সর্বোচ্চ 50 অক্ষর। "Rina" লিখলে 50 অক্ষরের জায়গা নেয় না, শুধু 4 অক্ষরের জায়গা নেয়, সঙ্গে "লেখাটা কত বড়" মনে রাখতে বাড়তি 1 বা 2 byte।
 
-   **Why the other options are wrong**
-   - **a) 35000** – not a defined limit of any common type.
-   - **b) 100** – just a common size people choose, not a maximum.
-   - **d) 255** – the maximum length of `CHAR`, and the old `VARCHAR` limit before MySQL 5.0.3.
+   তুলনায় `CHAR(50)` সবসময় 50 অক্ষরের জায়গা ধরে রাখে।
 
-   **Remember for the exam**
+   (প্রশ্নে কোন database তা বলা নেই। সংখ্যাগুলো MySQL-এর সঙ্গে মেলে। অন্য database-এ সীমা আলাদা।)
 
-   | Type | Max length | Storage |
-   |---|---|---|
-   | `CHAR(n)` | 255 characters | fixed; padded with spaces |
-   | `VARCHAR(n)` (MySQL) | 65,535 bytes (row limit) | variable + 1–2 length bytes |
-   | `VARCHAR2(n)` (Oracle) | 4,000 bytes (32,767 with extended size) | variable |
-   | `VARCHAR(n)` (SQL Server) | 8,000 bytes; `VARCHAR(MAX)` up to 2 GB | variable |
-   | `TEXT` (MySQL) | 65,535 bytes | stored outside the row |
+   **মনে রাখার সহজ উপায়**
+
+   65535 সংখ্যাটি এলোমেলো নয়:
+
+   - লেখার দৈর্ঘ্য মনে রাখতে MySQL সর্বোচ্চ 2 byte ব্যবহার করে।
+   - 1 byte = 8 bit, তাই 2 byte = 16 bit।
+   - 16 bit-এ সবচেয়ে বড় সংখ্যা:
+
+   $$2^{16} - 1 = 65536 - 1 = 65535$$
+
+   একইভাবে 1 byte-এ সবচেয়ে বড় সংখ্যা $2^{8} - 1 = 255$, যা `CHAR`-এর সীমা।
+
+   বাস্তবে একটু কম পাওয়া যায়। কারণ MySQL-এ পুরো একটি row-এর সীমাও 65535 **byte**, আর সেটা সব column মিলে ভাগ করে নেয়। বাংলা অক্ষরের মতো অক্ষর একাধিক byte নেয় বলে অক্ষরের সংখ্যা আরও কমে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 35000 কোনো পরিচিত সীমা নয়।
+   - (b) 100 অনেকে column বানানোর সময় বেছে নেয়, কিন্তু এটি সর্বোচ্চ নয়।
+   - (d) 255 হলো MySQL-এর `CHAR`-এর সর্বোচ্চ। খুব পুরোনো MySQL-এ (5.0.3-এর আগে) `VARCHAR`-ও 255 পর্যন্ত ছিল, তাই এটি বড় ফাঁদ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Type | সর্বোচ্চ |
+   |---|---|
+   | `CHAR` (MySQL) | 255 অক্ষর |
+   | `VARCHAR` (MySQL) | 65535 (row-এর সীমার মধ্যে) |
+   | `VARCHAR2` (Oracle) | 4000 byte, extended setting-এ 32767 byte |
+   | `VARCHAR(n)` (SQL Server) | 8000 byte, `VARCHAR(MAX)`-এ 2 GB |
+
+   - `VARCHAR`-এ মান 255 byte পর্যন্ত হলে দৈর্ঘ্যের জন্য 1 byte, তার বেশি হতে পারলে 2 byte লাগে।
+   - দৈর্ঘ্য সবার সমান হলে `CHAR`, কম-বেশি হলে `VARCHAR`।
 
    </blockquote>
    </details>
@@ -1538,26 +2155,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) None.** Parsing, translation and optimization are all real steps of SQL query processing, so none of the listed options is "not a step".
+   **সঠিক উত্তর: (d) None।** Parsing, translation ও optimization তিনটিই SQL query processing-এর সত্যিকারের ধাপ। তাই "ধাপ নয়" এমন কিছু এখানে নেই।
 
-   *Query processing* is the work the DBMS does to turn your SQL text into the result rows. It has three main stages:
+   **আগে বেসিকটা বুঝি**
 
-   ![Query processing flow: SQL query goes to the parser/translator, then the optimizer (which reads the database catalog), then the execution engine, which reads the data](images/database-sql-query-processing-steps.webp)
-   *Figure: Steps of SQL query processing. Source: GeeksforGeeks.*
+   আপনি একটি SQL query লিখলেন। Database সেটি পড়ে result দেখানো পর্যন্ত ভেতরে যা যা করে, তার নাম **query processing**। একজন রাঁধুনির মতো: আগে order-টা পড়ে বোঝেন, তারপর সবচেয়ে সহজ উপায় ভাবেন, শেষে রান্না করেন।
 
-   - **Parsing and translation** – the *parser* checks the syntax (for example, `FORM` instead of `FROM` is caught here) and the meaning (do the tables and columns exist?). Then the query is *translated* into an internal form, usually a relational-algebra expression.
-   - **Optimization** – the *optimizer* builds several possible plans and picks the cheapest one, using statistics from the database catalog (table sizes, indexes).
-   - **Evaluation** – the *execution engine* runs the chosen plan and returns the answer.
+   ![SQL query প্রথমে parser/translator-এ যায়, তারপর optimizer (catalog দেখে), তারপর execution engine data পড়ে result দেয়](images/database-sql-query-processing-steps.webp)
+   *উপর থেকে query-টি কোন কোন ঘর পার হয় দেখুন। (ছবি: GeeksforGeeks)*
 
-   **Why the other options are wrong**
-   - **a) Parsing**, **b) Translation**, **c) Optimization** – each one is a genuine stage, so none of them can be the answer to "which is not a step".
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
-   - Order: Parsing & translation → Optimization → Evaluation (execution).
-   - The optimizer's output is a *query evaluation plan* (also called an execution plan).
-   - Cost is measured mostly by **disk accesses (block transfers and seeks)**, plus CPU time.
-   - Two kinds of optimization: *heuristic* (rule-based, e.g. push selections down early) and *cost-based*.
-   - Oracle calls a fresh full parse a *hard parse*; reusing a cached plan is a *soft parse*.
+   `SELECT name FROM student WHERE id = 5;` দিয়ে ধাপগুলো দেখি:
+
+   - ধাপ ১, **Parsing:** লেখার নিয়ম (syntax) ঠিক আছে কি না দেখে। `FROM`-এর জায়গায় `FORM` লিখলে এখানেই ধরা পড়ে। `student` table সত্যিই আছে কি না, তাও যাচাই করে।
+   - ধাপ ২, **Translation:** query-কে database নিজের ভেতরের রূপে বদলায়, সাধারণত relational algebra-তে (table নিয়ে হিসাব করার গাণিতিক ভাষা)।
+   - ধাপ ৩, **Optimization:** একই result অনেক পথে আসতে পারে, যেমন পুরো table পড়া বা index ব্যবহার করা। সবচেয়ে কম খরচের পথটি বাছে।
+   - ধাপ ৪, **Evaluation:** বাছাই করা পথে query চালিয়ে result দেয়।
+
+   (a), (b), (c) তিনটিই তালিকায় আছে, তাই উত্তর None।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Parsing একটি আসল ধাপ: syntax ও নাম যাচাই।
+   - (b) Translation একটি আসল ধাপ: ভেতরের রূপে বদলানো। অনেক বইয়ে parsing-এর সঙ্গে একসঙ্গে লেখা থাকে।
+   - (c) Optimization একটি আসল ধাপ: সস্তা পথ বাছা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ক্রম: Parsing ও translation, তারপর Optimization, তারপর Evaluation (execution)।
+   - Optimizer যা দেয় তার নাম **query evaluation plan** বা execution plan।
+   - খরচ মাপতে সবচেয়ে বেশি গুরুত্ব পায় **disk access**, মানে disk থেকে কতবার পড়তে হলো।
+   - Table কত বড়, এমন তথ্য optimizer পায় database-এর **catalog** থেকে।
 
    </blockquote>
    </details>
@@ -1574,38 +2203,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) ANY.** `ANY` is a comparison operator: it compares one value with every value in a list or subquery and is true if the comparison holds for **at least one** of them.
+   **সঠিক উত্তর: (B) ANY।** `ANY` তুলনার চিহ্নের (`>`, `<`, `=`) সঙ্গে বসে একটি মানকে অনেকগুলো মানের সঙ্গে তুলনা করে।
 
-   In Oracle's SQL reference, the *comparison conditions* are `=`, `<>`/`!=`, `<`, `>`, `<=`, `>=`, together with `ANY`/`SOME` and `ALL`, which extend a normal comparison to many values. `ANY` is always written after a comparison sign:
+   **আগে বেসিকটা বুঝি**
+
+   সাধারণ তুলনায় দুই পাশে একটি করে মান থাকে: `salary > 40000`। কিন্তু ডান পাশে যদি একগাদা মান থাকে? যেমন HR-এর সবার salary: 30, 40, 50 (হাজার)। তখন বলতে হয় কার সঙ্গে তুলনা করব:
+
+   - `ANY` = অন্তত **একজনের** সঙ্গে তুলনা সত্য হলেই চলবে
+   - `ALL` = **সবার** সঙ্গে তুলনা সত্য হতে হবে
+
+   ![সংখ্যারেখায় HR-এর salary 30, 40, 50; > ANY হলে 30-এর বেশি, > ALL হলে 50-এর বেশি](images/database-any-vs-all-0042.svg)
+   *সবুজ অংশ ANY, নীল অংশ ALL।*
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```sql
    SELECT name FROM employee
    WHERE salary > ANY (SELECT salary FROM employee WHERE dept = 'HR');
    ```
 
-   This finds employees who earn more than **at least one** HR employee (that is, more than the lowest HR salary).
+   - ধাপ ১: ভেতরের query দেয় 30, 40, 50।
+   - ধাপ ২: কারও salary 35 হলে 35 > 30 সত্য, তাই সে আসবে। `ANY`-র জন্য একটিই যথেষ্ট।
+   - ধাপ ৩: কারও salary 28 হলে কোনো তুলনাই সত্য নয়, তাই সে বাদ।
 
-   The question is a little ambiguous, because `BETWEEN` and `IN` also test values. But standard references list them as separate *range* and *membership* conditions, while `ANY` belongs to the comparison operators themselves.
+   Oracle-এর documentation-এ comparison condition-এর তালিকায় `=`, `<>`, `>`, `<`, `>=`, `<=`-এর সঙ্গে `ANY`, `SOME`, `ALL` আছে। তাই প্রশ্নের উত্তর `ANY`।
 
-   **Why the other options are wrong**
-   - **A) BETWEEN** – checks whether a value lies in a range; it is a range condition.
-   - **C) IN** – checks whether a value is in a list; it is a membership condition.
-   - **D) COMPARE** – not an SQL keyword at all.
+   সত্যি বলতে প্রশ্নটি একটু অস্পষ্ট, কারণ `BETWEEN` ও `IN`-ও এক অর্থে মান মেলায়। তবে এগুলোকে আলাদা ধরনের condition হিসেবে ধরা হয়।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Operator / condition | Job | Example |
-   |---|---|---|
-   | `=`, `<>`/`!=`, `<`, `>`, `<=`, `>=` | simple comparison | `salary > 5000` |
-   | `ANY` / `SOME` | true if the comparison holds for **at least one** value | `salary > ANY (SELECT ...)` |
-   | `ALL` | true if the comparison holds for **every** value | `salary > ALL (SELECT ...)` |
-   | `BETWEEN a AND b` | range test (both ends included) | `age BETWEEN 18 AND 30` |
-   | `IN (...)` | membership in a list | `city IN ('Dhaka','Khulna')` |
-   | `LIKE` | pattern match | `name LIKE 'r%'` |
+   - (A) `BETWEEN` দেখে মানটি একটি সীমার ভেতরে কি না: range condition।
+   - (C) `IN` দেখে মানটি তালিকায় আছে কি না: membership condition।
+   - (D) `COMPARE` নামে SQL-এ তুলনার কোনো operator নেই। প্রশ্নের "তুলনা" শব্দের সঙ্গে মিলিয়ে রাখা ফাঁদ।
 
-   - `= ANY` works like `IN`; `<> ALL` works like `NOT IN`.
-   - `> ANY` means "greater than the smallest"; `> ALL` means "greater than the largest".
-   - `COMPARE` is not an SQL keyword.
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `> ANY` = সবচেয়ে **ছোটটির** চেয়ে বড়; `> ALL` = সবচেয়ে **বড়টির** চেয়ে বড়।
+   - `= ANY` মানে `IN`; `<> ALL` মানে `NOT IN`।
+   - `ANY` ও `SOME` একই।
+   - `BETWEEN 18 AND 30`-এ 18 ও 30 দুটোই ধরা হয়।
 
    </blockquote>
    </details>
@@ -1622,32 +2258,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) Grant.** `GRANT` is a Data Control Language (DCL) command. DCL commands decide **who may do what** in the database.
+   **সঠিক উত্তর: (d) Grant।** `GRANT` user-কে অনুমতি দেয়, আর অনুমতি নিয়ন্ত্রণের command-ই DCL।
 
-   DCL deals with *privileges* (permissions). A privilege is the right to run a certain action, such as `SELECT` or `UPDATE`, on a certain object, such as a table. The database administrator gives a privilege with `GRANT` and takes it back with `REVOKE`:
+   **আগে বেসিকটা বুঝি**
+
+   **DCL** = Data Control Language। এখানে "control" মানে কে কী করতে পারবে, তার নিয়ন্ত্রণ। অফিসের চাবির কথা ভাবুন: কাকে কোন ঘরের চাবি দেবেন, আর কার চাবি ফেরত নেবেন। ঘরে কী জিনিস আছে, সেটা DCL-এর বিষয় নয়।
+
+   Database-এ এই চাবির নাম **privilege**, মানে কোনো table-এ নির্দিষ্ট কাজ করার অধিকার।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   DCL-এ মূলত দুটি command:
 
    ```sql
-   GRANT SELECT, INSERT ON student TO rahim;
-   REVOKE INSERT ON student FROM rahim;
+   GRANT SELECT, INSERT ON student TO rahim;   -- অধিকার দিলাম
+   REVOKE INSERT ON student FROM rahim;        -- একটি ফেরত নিলাম
    ```
 
-   **Why the other options are wrong**
-   - **a) Insert** – a DML (Data Manipulation Language) command; it adds rows.
-   - **b) Create** – a DDL (Data Definition Language) command; it builds a table or other object.
-   - **c) Drop** – also DDL; it deletes a whole object with its structure.
+   - প্রথমটির পর rahim `student` table পড়তে ও row যোগ করতে পারে।
+   - দ্বিতীয়টির পর শুধু পড়তে পারে।
 
-   **Remember for the exam**
+   অপশনে `GRANT` আছে, তাই উত্তর (d)।
 
-   | Group | Full form | Commands |
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Insert table-এ নতুন row যোগ করে: DML (Data Manipulation Language)।
+   - (b) Create নতুন table বা object বানায়: DDL (Data Definition Language)।
+   - (c) Drop table বা object সরিয়ে দেয়: এটিও DDL।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | দল | কী নিয়ে কাজ | Command |
    |---|---|---|
-   | DDL | Data Definition Language | CREATE, ALTER, DROP, TRUNCATE, RENAME |
-   | DML | Data Manipulation Language | INSERT, UPDATE, DELETE (often SELECT too) |
-   | DQL | Data Query Language | SELECT |
-   | DCL | Data Control Language | GRANT, REVOKE |
-   | TCL | Transaction Control Language | COMMIT, ROLLBACK, SAVEPOINT |
+   | DDL | গঠন | `CREATE`, `ALTER`, `DROP`, `TRUNCATE` |
+   | DML | row-এর data | `INSERT`, `UPDATE`, `DELETE` |
+   | DQL | data পড়া | `SELECT` |
+   | DCL | অনুমতি | `GRANT`, `REVOKE` |
+   | TCL | transaction | `COMMIT`, `ROLLBACK`, `SAVEPOINT` |
 
-   - DDL commands are *auto-committed* (saved at once); DML changes can be rolled back until COMMIT.
-   - `GRANT ... WITH GRANT OPTION` lets the receiver pass the privilege on to others.
+   - D**C**L = Control (অনুমতি), **T**CL = Transaction Control। নাম দুটি কাছাকাছি, গুলিয়ে ফেলবেন না।
+   - `WITH GRANT OPTION` দিলে যিনি অনুমতি পেলেন, তিনি অন্যকেও সেটা দিতে পারেন।
+   - Oracle-এর documentation `GRANT` ও `REVOKE`-কে DDL-এর তালিকায় রাখে, কিন্তু পরীক্ষায় এগুলো DCL।
 
    </blockquote>
    </details>
@@ -1664,27 +2315,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Both A & B.** A database language has two main parts: DDL to define the structure and DML to work with the data. Both are database languages.
+   **সঠিক উত্তর: (C) Both A & B।** Database-এর গঠন বানানোর ভাষা DDL, আর data নিয়ে কাজ করার ভাষা DML। দুটোই database language।
 
-   A *database language* is the language users and programs use to talk to a DBMS. SQL is the common example, and its commands are grouped by job:
+   **আগে বেসিকটা বুঝি**
 
-   ![Tree of SQL command groups: DDL (CREATE, DROP, ALTER, TRUNCATE), DML (INSERT, UPDATE, DELETE), TCL (COMMIT, SAVEPOINT, ROLLBACK), DQL (SELECT) and DCL (GRANT, REVOKE)](images/database-sql-command-types.webp)
-   *Figure: The five groups of SQL commands. Source: GeeksforGeeks.*
+   **Database language** হলো সেই ভাষা, যা দিয়ে আমরা **DBMS**-কে (database চালানোর software, যেমন MySQL) নির্দেশ দিই। একটি database-এ দুই ধরনের নির্দেশ লাগে:
 
-   - **DDL (Data Definition Language)** builds and changes the *schema* (the design): `CREATE`, `ALTER`, `DROP`, `TRUNCATE`.
-   - **DML (Data Manipulation Language)** reads and changes the *data* inside tables: `INSERT`, `UPDATE`, `DELETE` and `SELECT`.
+   - "এমন একটি table বানাও" = গঠন ঠিক করা = **DDL** (Data Definition Language)
+   - "এই table-এ এই data ঢোকাও, বদলাও বা দেখাও" = data নিয়ে কাজ = **DML** (Data Manipulation Language)
 
-   In practice DDL and DML are not separate languages; they are parts of one language, SQL.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong**
-   - **A) DDL** and **B) DML** – each is correct alone, but the question accepts both, so picking only one is incomplete.
-   - **D) None** – both are database languages.
+   ```sql
+   CREATE TABLE student (id INT, name VARCHAR(50));  -- DDL
+   INSERT INTO student VALUES (1, 'Riaz');           -- DML
+   ```
 
-   **Remember for the exam**
-   - DML is of two types: *procedural* (you say what and how) and *non-procedural / declarative* (you say only what, e.g. SQL).
-   - DDL output (the metadata) is stored in the *data dictionary*.
-   - DDL is auto-committed; DML can be rolled back until `COMMIT`.
-   - DCL (`GRANT`, `REVOKE`) and TCL (`COMMIT`, `ROLLBACK`, `SAVEPOINT`) are the other groups.
+   - ধাপ ১: প্রথম লাইন ছাড়া data রাখার জায়গাই নেই, তাই DDL লাগবে।
+   - ধাপ ২: দ্বিতীয় লাইন ছাড়া table খালি পড়ে থাকবে, তাই DML-ও লাগবে।
+   - ধাপ ৩: দুটোই database-কে দেওয়া নির্দেশ, তাই উত্তর "Both"।
+
+   বাস্তবে এরা দুটি আলাদা ভাষা নয়, SQL নামের একটি ভাষারই দুটি অংশ। SQL-এ আরও কয়েকটি অংশ আছে:
+
+   ![SQL command-এর পাঁচ দল: DDL (CREATE, DROP, ALTER, TRUNCATE), DML (INSERT, UPDATE, DELETE), TCL (COMMIT, SAVEPOINT, ROLLBACK), DQL (SELECT), DCL (GRANT, REVOKE)](images/database-sql-command-types.webp)
+   *একটি SQL-এর নিচে পাঁচটি দল, DDL ও DML তার দুটি। (ছবি: GeeksforGeeks)*
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) শুধু DDL বললে DML বাদ পড়ে, উত্তর অর্ধেক থেকে যায়।
+   - (B) শুধু DML বললে DDL বাদ পড়ে।
+   - (D) None নয়, কারণ দুটোই database language।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - DML দুই রকম: **procedural** (কী চাই ও কীভাবে আনব দুটোই বলতে হয়) ও **declarative** (শুধু কী চাই বলতে হয়, যেমন SQL)।
+   - DDL-এর তথ্য, মানে table ও column-এর সংজ্ঞা, জমা থাকে **data dictionary**-তে। এই তথ্যকে **metadata** বলে।
+   - DCL অনুমতি দেয়-নেয়: `GRANT`, `REVOKE`। TCL transaction সামলায়: `COMMIT`, `ROLLBACK`, `SAVEPOINT`।
+   - Oracle ও MySQL-এ DDL সঙ্গে সঙ্গে পাকা হয়ে যায়। DML transaction-এর ভেতরে থাকলে `COMMIT`-এর আগে ফেরানো যায়।
 
    </blockquote>
    </details>
@@ -1701,31 +2368,50 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) DDL.** DDL (Data Definition Language) is the language for *designing* the database: it defines the structure (schema) of tables and other objects.
+   **সঠিক উত্তর: (a) DDL।** Database-এর নকশা বা গঠন বানানোর ভাষা হলো DDL।
 
-   A *schema* is the design or blueprint of a database: which tables exist, which columns they have, their data types and their constraints. DDL commands build and change this blueprint:
+   **আগে বেসিকটা বুঝি**
+
+   একটি table-এর দুটি দিক থাকে:
+
+   - **গঠন (design):** table-এর নাম কী, কোন কোন column আছে, কোন column-এ সংখ্যা আর কোনটিতে লেখা বসবে। এই পুরো নকশার নাম **schema**।
+   - **Data:** সেই নকশার ভেতরে বসানো আসল তথ্য, যেমন `1, Rina`।
+
+   একটি বাড়ির কথা ভাবুন। দেয়াল আর ঘর বানানো এক কাজ, ঘরে আসবাব রাখা আরেক কাজ। SQL-এও তাই দুই ধরনের command আছে:
+
+   - **DDL** = Data **Definition** Language। গঠন ঠিক করে (বাড়ি বানানো)।
+   - **DML** = Data **Manipulation** Language। ভেতরের data বদলায় (আসবাব রাখা, সরানো)।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে আছে "design language", মানে যে ভাষা দিয়ে নকশা করা হয়।
+   - ধাপ ২: নিচের তিনটি command-ই নকশার কাজ করে, আর তিনটিই DDL:
 
    ```sql
-   CREATE TABLE student (id INT PRIMARY KEY, name VARCHAR(50));
-   ALTER TABLE student ADD email VARCHAR(100);
-   DROP TABLE student;
+   CREATE TABLE student (id INT, name VARCHAR(50));  -- নতুন table
+   ALTER TABLE student ADD email VARCHAR(100);       -- নতুন column
+   DROP TABLE student;                               -- table তুলে দেওয়া
    ```
 
-   DDL works on the **structure**, not on the rows of data. DDL commands are *auto-committed*: the change is saved at once and cannot be rolled back in most DBMSs. The definitions they create are stored in the *data dictionary* (the catalog of metadata).
+   - ধাপ ৩: "Definition" মানে গঠন বলে দেওয়া। তাই design language = DDL।
 
-   **Why the other options are wrong**
-   - **(b) DML** – Data Manipulation Language works on the **data** inside tables (INSERT, UPDATE, DELETE), not on the design.
-   - **(c) Both a & b** – DML does not design anything, so "both" is wrong.
-   - **(d) None** – DDL fits, so this is wrong.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
+   - (b) DML-এর `INSERT`, `UPDATE`, `DELETE` শুধু row নিয়ে কাজ করে। এতে table-এর নকশা বদলায় না।
+   - (c) DML নকশার কাজ করে না, তাই "দুটোই" বলা যায় না।
+   - (d) সঠিক উত্তর (a)-তে আছে, তাই None নয়।
 
-   | Language | Works on | Commands | Rollback? |
-   |---|---|---|---|
-   | DDL | structure (schema) | CREATE, ALTER, DROP, TRUNCATE, RENAME | no (auto-commit) |
-   | DML | data (rows) | INSERT, UPDATE, DELETE | yes, until COMMIT |
-   | DCL | permissions | GRANT, REVOKE | — |
-   | TCL | transactions | COMMIT, ROLLBACK, SAVEPOINT | — |
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | ভাষা | কী নিয়ে কাজ | Command |
+   |---|---|---|
+   | DDL | গঠন (schema) | `CREATE`, `ALTER`, `DROP`, `TRUNCATE`, `RENAME` |
+   | DML | data (row) | `INSERT`, `UPDATE`, `DELETE` |
+   | DCL | অনুমতি | `GRANT`, `REVOKE` |
+   | TCL | transaction | `COMMIT`, `ROLLBACK`, `SAVEPOINT` |
+
+   - Oracle ও MySQL-এ DDL চালালে নিজে থেকেই `COMMIT` হয়ে যায়, তাই `ROLLBACK` দিয়ে ফেরানো যায় না।
+   - DML-এর বদল `COMMIT` করার আগে পর্যন্ত ফেরানো যায়।
 
    </blockquote>
    </details>
@@ -1742,25 +2428,48 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) table.** The result of every `SELECT` statement is itself a table (a set of rows and columns), often called a *result table* or *result set*.
+   **সঠিক উত্তর: (c) table।** `SELECT` চালালে যা ফেরত আসে, সেটিও row আর column দিয়ে সাজানো একটি table।
 
-   SQL is built on the relational model, where every operation takes tables (relations) as input and gives a table as output. This is called the *closure property*. Because the output is a table, it can be used again like any other table: as a subquery, inside `FROM`, or saved as a view.
+   **আগে বেসিকটা বুঝি**
 
-   ```sql
-   SELECT name FROM (SELECT * FROM student WHERE dept = 'CSE') AS cse;
-   ```
+   `SELECT` হলো database থেকে data চেয়ে আনার command। Relational database-এ সব data থাকে **table**-এ, মানে row (আড়াআড়ি লাইন) আর column (খাড়া ঘর) দিয়ে সাজানো ছকে।
 
-   Even `SELECT COUNT(*) FROM student` returns a table — one row with one column.
+   `SELECT` এই table থেকে কিছু row আর column বেছে আনে। বেছে আনা জিনিসটাও আবার একটি ছক। এর নাম **result set** বা result table। এটি সাময়িক, নিজে থেকে কোথাও জমা থাকে না।
 
-   **Why the other options are wrong**
-   - **(a) file** – how data sits on disk is the DBMS's job, not what a query returns.
-   - **(b) report** and **(d) form** – these are front-end tools (for example in MS Access) that *display* query results; they are not the result itself.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
-   - Input can be one or many tables; output is always **one** table.
-   - A table returned with one row and one column is called a *scalar* result.
-   - SQL is *non-procedural* (declarative): you say **what** you want, not **how** to get it.
-   - In relational algebra, the matching ideas are SELECT (σ, filters rows) and PROJECT (π, picks columns).
+   ধরুন `student` table-এ এই তিনটি row আছে:
+
+   | id | name | dept |
+   |---|---|---|
+   | 1 | Rina | CSE |
+   | 2 | Karim | EEE |
+   | 3 | Mitu | CSE |
+
+   - ধাপ ১: চালালাম `SELECT name FROM student WHERE dept = 'CSE';`
+   - ধাপ ২: ফেরত এল এটি:
+
+   | name |
+   |---|
+   | Rina |
+   | Mitu |
+
+   - ধাপ ৩: এতে 1টি column আর 2টি row আছে, অর্থাৎ এটি নিজেই একটি **table**।
+
+   এমনকি `SELECT COUNT(*) FROM student` দিলে শুধু 3 দেখা যায়, সেটিও আসলে 1 row আর 1 column-এর table।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) file: disk-এ data কোন file-এ থাকবে, সেটা DBMS সামলায়। Query-র ফল file হিসেবে আসে না।
+   - (b) report: result-কে সুন্দর করে সাজিয়ে ছাপানোর জিনিস। MS Access-এর মতো tool এটি বানায়।
+   - (d) form: data দেখা বা লেখার পর্দা। এটিও আলাদা tool-এর কাজ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Input এক বা একাধিক table হতে পারে, output সব সময় **একটি** table।
+   - Output-ও table বলে এক query-র ভেতরে আরেক query বসানো যায়। এর নাম **subquery**।
+   - Table থেকে table পাওয়ার এই গুণের নাম **closure property**।
+   - SQL non-procedural ভাষা: আপনি বলেন **কী** চান, **কীভাবে** আনতে হবে তা DBMS ঠিক করে।
 
    </blockquote>
    </details>
@@ -1777,28 +2486,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) NOR.** SQL has only three logical connectives: `AND`, `OR` and `NOT`. There is no `NOR`.
+   **সঠিক উত্তর: (c) NOR।** SQL-এ শর্ত জোড়ার শব্দ তিনটি: `AND`, `OR` আর `NOT`। `NOR` বলে কিছু নেই।
 
-   A *logical connective* joins or flips conditions in a `WHERE` or `HAVING` clause:
-   - `AND` – true only when both conditions are true.
-   - `OR` – true when at least one condition is true.
-   - `NOT` – flips true to false and false to true.
+   **আগে বেসিকটা বুঝি**
 
-   NOR ("neither ... nor") is a gate in digital logic, but SQL has no keyword for it. You build it from the other two:
+   `WHERE` দিয়ে আমরা শর্ত দিই, কোন row চাই। অনেক সময় একটি শর্তে হয় না, একাধিক শর্ত জুড়তে হয়। যে শব্দ দিয়ে শর্ত জোড়া হয় বা উল্টে দেওয়া হয়, তার নাম **logical connective**।
+
+   | Connective | কখন সত্য | উদাহরণ |
+   |---|---|---|
+   | `AND` | দুটি শর্তই সত্য হলে | `city = 'Dhaka' AND dept = 'CSE'` |
+   | `OR` | অন্তত একটি সত্য হলে | `city = 'Dhaka' OR city = 'Khulna'` |
+   | `NOT` | শর্তটি মিথ্যা হলে (উল্টে দেয়) | `NOT city = 'Dhaka'` |
+
+   প্রশ্নে "**except**" আছে, মানে যেটি SQL-এ **নেই** সেটি খুঁজতে হবে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: `AND`, `OR`, `NOT` উপরের table-এই আছে, তিনটিই SQL-এর।
+   - ধাপ ২: NOR মানে "এটাও না, ওটাও না"। এটি digital circuit-এর একটি gate-এর নাম, SQL-এর শব্দ নয়।
+   - ধাপ ৩: SQL-এ NOR-এর কাজ দরকার হলে `NOT` আর `OR` মিলিয়ে লিখতে হয়:
 
    ```sql
    SELECT * FROM student
-   WHERE NOT (city = 'Dhaka' OR dept = 'CSE');   -- acts like NOR
+   WHERE NOT (city = 'Dhaka' OR dept = 'CSE');
    ```
 
-   **Why the other options are wrong**
-   - **(a) AND**, **(b) OR**, **(d) NOT** – all three are real SQL logical operators, so none of them is the exception.
+   এই query দেয় তাদের, যারা Dhaka-রও নয়, CSE-রও নয়।
 
-   **Remember for the exam**
-   - Precedence: `NOT` first, then `AND`, then `OR`. Use brackets to be safe.
-   - SQL logic has **three values**: TRUE, FALSE and UNKNOWN (UNKNOWN comes from comparing with NULL).
-   - `TRUE OR UNKNOWN` = TRUE; `FALSE AND UNKNOWN` = FALSE; `NOT UNKNOWN` = UNKNOWN.
-   - A row is returned only when the `WHERE` condition is TRUE (not UNKNOWN).
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) `AND` SQL-এ আছে, দুটি শর্তই মানতে হবে বোঝায়।
+   - (b) `OR` SQL-এ আছে, যেকোনো একটি মানলেই চলে।
+   - (d) `NOT` SQL-এ আছে, শর্ত উল্টে দেয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - আগে কোনটা হিসাব হয়: `NOT`, তারপর `AND`, শেষে `OR`। সন্দেহ থাকলে bracket দিন।
+   - SQL-এ সত্য-মিথ্যা ছাড়াও তৃতীয় একটি মান আছে: **UNKNOWN**। `NULL` (অজানা মান)-এর সঙ্গে তুলনা করলে এটি আসে।
+   - `TRUE OR UNKNOWN` = TRUE, `FALSE AND UNKNOWN` = FALSE, `NOT UNKNOWN` = UNKNOWN।
+   - `WHERE` শুধু TRUE হওয়া row রাখে, UNKNOWN হলে row বাদ।
 
    </blockquote>
    </details>
@@ -1815,32 +2541,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) ALTER VIEW.** In Oracle, `ALTER VIEW view_name COMPILE;` recompiles a view.
+   **সঠিক উত্তর: (C) ALTER VIEW।** Oracle-এ `ALTER VIEW ... COMPILE` লিখে একটি view আবার compile করা হয়।
 
-   A *view* is a saved query that acts like a table. If a base table it uses is changed (for example, a column is altered), the database marks the view **invalid**. Recompiling means checking the view's saved query again against the current tables so it becomes valid. Oracle does this with:
+   **আগে বেসিকটা বুঝি**
+
+   - **View** মানে নাম দিয়ে জমা রাখা একটি `SELECT` query। দেখতে table-এর মতো, কিন্তু নিজের কোনো data নেই। View খুললে query-টি চলে আর আসল table থেকে data আনে।
+   - যে table থেকে data আসে, তার নাম **base table**।
+   - **Compile** মানে জমা রাখা query-টি পরীক্ষা করে চালানোর উপযোগী করা: table আছে তো? column-এর নাম ঠিক আছে তো?
+
+   Base table বদলে গেলে (যেমন column বদলানো হলে) Oracle view-টিকে **invalid** ধরে রাখতে পারে। তখন query-টি আবার পরীক্ষা করা দরকার। এই আবার পরীক্ষা করার নামই **recompile**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: View আগে থেকেই আছে, নতুন বানাচ্ছি না। আগে থেকে থাকা জিনিসের উপর কাজ করতে SQL-এ `ALTER` ব্যবহার হয়।
+   - ধাপ ২: Oracle-এর লেখার নিয়ম:
 
    ```sql
    ALTER VIEW emp_view COMPILE;
    ```
 
-   Recompiling finds errors early, before a user runs the view. Oracle also recompiles an invalid view automatically the next time it is used.
+   - ধাপ ৩: তাই শূন্যস্থানে বসবে **ALTER VIEW**। এতে ব্যবহারকারী view খোলার আগেই ভুল ধরা পড়ে।
 
-   **Why the other options are wrong**
-   - **COMPILE VIEW** – no such SQL command; `COMPILE` is only a clause inside `ALTER VIEW`.
-   - **DEFINE VIEW** – no such SQL command.
-   - **CREATE VIEW** – makes a new view. (`CREATE OR REPLACE VIEW` rebuilds the definition, but it is not the recompile command.)
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
+   - (A) `COMPILE VIEW` নামে আলাদা command নেই। `COMPILE` শব্দটি `ALTER VIEW`-এর শেষে বসে, এখানেই ফাঁদ।
+   - (B) `DEFINE VIEW` নামে SQL command নেই।
+   - (D) `CREATE VIEW` নতুন view বানায়।
 
-   | Task | Command |
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | কাজ | Command (Oracle) |
    |---|---|
-   | Make a view | `CREATE VIEW v AS SELECT ...` |
-   | Change its query | `CREATE OR REPLACE VIEW v AS ...` (Oracle) / `ALTER VIEW v AS ...` (SQL Server, MySQL) |
-   | Recompile (Oracle) | `ALTER VIEW v COMPILE` |
-   | Remove | `DROP VIEW v` |
+   | View বানানো | `CREATE VIEW v AS SELECT ...` |
+   | View-এর query বদলানো | `CREATE OR REPLACE VIEW v AS SELECT ...` |
+   | Recompile করা | `ALTER VIEW v COMPILE` |
+   | মুছে ফেলা | `DROP VIEW v` |
 
-   - A view stores only the query, not the data (a *materialized view* stores the data).
-   - `WITH CHECK OPTION` blocks updates through the view that the view itself could not show.
+   - Oracle-এ `ALTER VIEW` দিয়ে view-এর query বদলানো যায় না। MySQL ও SQL Server-এ `ALTER VIEW v AS ...` দিয়ে query বদলানো যায়।
+   - সাধারণ view শুধু query রাখে, **materialized view** data-ও রাখে।
 
    </blockquote>
    </details>
@@ -1857,37 +2595,51 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Having, where.** Aggregate functions may appear in the `SELECT` list or in the `HAVING` clause, but never in the `WHERE` clause.
+   **সঠিক উত্তর: (B) Having, where।** Aggregate function লেখা যায় `SELECT` list আর `HAVING`-এ, কিন্তু `WHERE`-এ লেখা যায় না।
 
-   An *aggregate function* (COUNT, SUM, AVG, MAX, MIN) turns many rows into one value. The key is the **order** in which SQL runs a query's parts:
+   **আগে বেসিকটা বুঝি**
+
+   - **Aggregate function** অনেক row নিয়ে একটি মান দেয়: `COUNT()` গোনে, `SUM()` যোগ করে, `AVG()` গড়, `MAX()` সবচেয়ে বড়, `MIN()` সবচেয়ে ছোট।
+   - **Select list** মানে `SELECT`-এর পরে যা লেখা হয়, অর্থাৎ কী কী দেখাতে চাই।
+   - `WHERE` একটি একটি **row** ছাঁকে।
+   - `HAVING` ছাঁকে **group**, মানে `GROUP BY` দিয়ে বানানো দল।
+
+   আসল কথাটা হলো, query যে ক্রমে লেখা হয় সেই ক্রমে চলে না:
+
+   ![Query চলার ক্রম: FROM, WHERE, GROUP BY, HAVING, SELECT, ORDER BY; WHERE-এর সময় group নেই, HAVING-এর সময় আছে](images/database-query-order-where-having-0049.svg)
+   *দেখুন, WHERE চলে GROUP BY-এর আগে আর HAVING চলে পরে।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: `COUNT(*)` বের করতে হলে আগে জানতে হবে কোন কোন row মিলে একটি দল।
+   - ধাপ ২: `WHERE` যখন চলে তখনও দল তৈরি হয়নি, একটি একটি row দেখা হচ্ছে। তাই `WHERE COUNT(*) > 5` লিখলে error আসে। দ্বিতীয় শূন্যস্থান = **where**।
+   - ধাপ ৩: `HAVING` যখন চলে তখন দল তৈরি, গোনা যায়। প্রথম শূন্যস্থান = **having**।
 
    ```sql
-   SELECT   dept, COUNT(*)          -- step 5
-   FROM     employee                -- step 1
-   WHERE    salary > 20000          -- step 2: filters single rows
-   GROUP BY dept                    -- step 3: makes groups
-   HAVING   COUNT(*) > 5            -- step 4: filters whole groups
-   ORDER BY dept;                   -- step 6
+   SELECT dept, COUNT(*)
+   FROM employee
+   WHERE salary > 20000     -- একটি একটি row-এর শর্ত
+   GROUP BY dept
+   HAVING COUNT(*) > 5;     -- পুরো group-এর শর্ত
    ```
 
-   `WHERE` runs **before** the groups exist, row by row, so there is nothing to count or add up yet. `HAVING` runs **after** `GROUP BY`, so the group totals are ready and can be tested. Writing `WHERE COUNT(*) > 5` gives an error.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Why the other options are wrong**
-   - **A) Where, having** – reversed; aggregates are not allowed in `WHERE`.
-   - **C) Group by, Having** – `GROUP BY` takes plain column names, and `HAVING` is exactly where aggregates *are* allowed.
-   - **D) Group by, Where** – the first blank is wrong; aggregates do not go inside `GROUP BY`.
+   - (A) ঠিক উল্টো করে লেখা।
+   - (C) `GROUP BY`-এ aggregate function বসে না, আর `HAVING`-এ বসে। দুটি শূন্যস্থানই ভুল।
+   - (D) দ্বিতীয় শব্দ ঠিক, কিন্তু `GROUP BY`-এ লেখা হয় কোন column ধরে দল হবে, aggregate নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | | WHERE | HAVING |
+   | | `WHERE` | `HAVING` |
    |---|---|---|
-   | Filters | individual rows | groups |
-   | Runs | before GROUP BY | after GROUP BY |
-   | Aggregate functions | not allowed | allowed |
-   | Works without GROUP BY? | yes | yes (whole table is one group), but rare |
+   | ছাঁকে | row | group |
+   | চলে | `GROUP BY`-এর আগে | `GROUP BY`-এর পরে |
+   | Aggregate function | চলে না | চলে |
 
-   - Logical order: FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY.
-   - Every non-aggregated column in `SELECT` must appear in `GROUP BY`.
+   - চলার ক্রম: `FROM`, `WHERE`, `GROUP BY`, `HAVING`, `SELECT`, `ORDER BY`।
+   - `WHERE salary > (SELECT AVG(salary) FROM employee)` ঠিক আছে, কারণ এখানে `AVG` আছে আলাদা subquery-র select list-এ।
+   - `SELECT`-এ aggregate ছাড়া যে column থাকে, সেটি সাধারণত `GROUP BY`-তেও থাকতে হয়।
 
    </blockquote>
    </details>
@@ -1904,24 +2656,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) distinct.** `SELECT DISTINCT` returns each different row only once, so duplicate rows disappear from the result.
+   **সঠিক উত্তর: (B) distinct।** `SELECT`-এর পরে `DISTINCT` লিখলে একই রকম row বারবার না এসে একবারই আসে।
 
-   ```sql
-   SELECT DISTINCT city FROM customer;
-   ```
+   **আগে বেসিকটা বুঝি**
 
-   If five customers live in Dhaka, the plain `SELECT city` shows "Dhaka" five times, but `SELECT DISTINCT city` shows it once. When several columns are listed, `DISTINCT` looks at the **whole combination**: `SELECT DISTINCT city, dept` removes a row only when both city and dept repeat. The table itself is not changed; only the result is.
+   - **Duplicate row** মানে result-এ হুবহু একই row একাধিকবার আসা।
+   - **Qualifier** মানে এমন একটি বাড়তি শব্দ, যা মূল command-এর আচরণ একটু বদলে দেয়।
 
-   **Why the other options are wrong**
-   - **A) only** – not an SQL keyword.
-   - **C) unique** – `UNIQUE` is a *constraint* written in `CREATE TABLE` to stop duplicate values from being stored. (Old Oracle accepts `SELECT UNIQUE` as a synonym, but the standard qualifier is `DISTINCT`.)
-   - **D) single** – not an SQL keyword.
+   ধরুন 5 জন customer আছে, 3 জন Dhaka-র আর 2 জন Khulna-র। শুধু জানতে চাই কোন কোন city থেকে customer আসে। তখন "Dhaka" তিনবার দেখার দরকার নেই।
 
-   **Remember for the exam**
-   - The opposite of `DISTINCT` is `ALL`, which is the default (`SELECT ALL` keeps duplicates).
-   - `COUNT(DISTINCT col)` counts only the different non-NULL values.
-   - `UNION` removes duplicates; `UNION ALL` keeps them.
-   - `DISTINCT` treats all NULLs as one value.
+   ![SELECT city দিলে 5টি row, SELECT DISTINCT city দিলে শুধু Dhaka ও Khulna](images/database-select-distinct-city-0050.svg)
+   *বাঁয়ে সাধারণ SELECT, ডানে DISTINCT সহ।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: `SELECT city FROM customer;` দেয় 5টি row, কারণ `SELECT` নিজে থেকে duplicate বাদ দেয় না।
+   - ধাপ ২: `SELECT DISTINCT city FROM customer;` দেয় 2টি row: Dhaka, Khulna।
+   - ধাপ ৩: তাই duplicate সরানোর qualifier হলো **DISTINCT**। এতে শুধু result বদলায়, আসল table-এর কিছু মোছে না।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) `only` শব্দটি এই কাজের qualifier নয়।
+   - (C) `UNIQUE` সাধারণত একটি constraint, মানে table বানানোর সময় দেওয়া নিয়ম: এই column-এ একই মান দুবার রাখা যাবে না। (Oracle-এ `SELECT UNIQUE` লেখাও চলে, তবে standard শব্দ `DISTINCT`।)
+   - (D) `single` SQL-এর keyword নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `DISTINCT`-এর উল্টো হলো `ALL`। কিছু না লিখলে `ALL` ধরা হয়, মানে duplicate থাকে।
+   - একাধিক column দিলে পুরো জোড়াটা মেলানো হয়: `SELECT DISTINCT city, dept`-এ city **ও** dept দুটোই এক হলে তবে duplicate।
+   - `COUNT(DISTINCT city)` গোনে কয়টি আলাদা city আছে।
+   - `UNION` duplicate বাদ দেয়, `UNION ALL` রেখে দেয়।
+   - `DISTINCT` সব `NULL`-কে একটি মান ধরে।
 
    </blockquote>
    </details>
@@ -1938,28 +2703,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Select.** `SELECT` is the SQL statement that reads (retrieves) data from one or more tables.
+   **সঠিক উত্তর: (A) Select।** Table থেকে data পড়ে আনার SQL statement হলো `SELECT`।
 
-   `SELECT` asks the database for data without changing anything. Its basic form is:
+   **আগে বেসিকটা বুঝি**
+
+   Table-এর data নিয়ে চারটি কাজ করা যায়, আর SQL-এ প্রতিটির নিজের statement আছে:
+
+   | কাজ | Statement |
+   |---|---|
+   | Data পড়া | `SELECT` |
+   | নতুন row ঢোকানো | `INSERT` |
+   | পুরনো মান বদলানো | `UPDATE` |
+   | row মোছা | `DELETE` |
+
+   প্রশ্নের "reads data from the table" মানে প্রথম কাজটি। (প্রশ্নে "requires" ছাপা আছে, সম্ভবত "retrieves" হবে, মানে তুলে আনা।)
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```sql
-   SELECT name, salary      -- which columns
-   FROM employee            -- which table
-   WHERE dept = 'IT';       -- which rows
+   SELECT name, salary      -- কোন column চাই
+   FROM employee            -- কোন table থেকে
+   WHERE dept = 'IT';       -- কোন row চাই
    ```
 
-   Because it only reads, `SELECT` is often put in its own group, DQL (Data Query Language), though many books place it under DML.
+   - ধাপ ১: এই statement শুধু IT-এর লোকদের নাম আর salary দেখায়।
+   - ধাপ ২: Table-এর কোনো মান বদলায় না, শুধু পড়ে।
+   - ধাপ ৩: তাই পড়ার statement হলো **SELECT**।
 
-   **Why the other options are wrong**
-   - **B) Read** – not an SQL keyword.
-   - **C) Query** – "query" is the general name for a request to the database, not a statement keyword.
-   - **D) None of the above** – `SELECT` is correct.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
-   - Full order of clauses: `SELECT – FROM – WHERE – GROUP BY – HAVING – ORDER BY`.
-   - `SELECT *` returns all columns; `SELECT DISTINCT` removes duplicate rows.
-   - `ORDER BY` sorts ascending (`ASC`) by default; use `DESC` for descending.
-   - The result of a `SELECT` is always a table.
+   - (B) Read: ইংরেজি অর্থে মিলে যায় বলে ফাঁদ, কিন্তু SQL-এ data আনতে `READ` লেখা হয় না।
+   - (C) Query: database-এর কাছে করা প্রশ্ন বা অনুরোধের সাধারণ নাম। এটি statement-এর keyword নয়।
+   - (D) (A) সঠিক, তাই এটি হবে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - লেখার ক্রম: `SELECT`, `FROM`, `WHERE`, `GROUP BY`, `HAVING`, `ORDER BY`।
+   - `SELECT *` মানে সব column।
+   - `SELECT`-কে অনেক বই DML-এ রাখে, অনেকে আলাদা করে **DQL** (Data Query Language) বলে।
+   - `SELECT`-এর ফল সব সময় একটি table।
 
    </blockquote>
    </details>
@@ -1976,28 +2758,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) NOR.** SQL has only three logical connectives: `AND`, `OR` and `NOT`. There is no `NOR`.
+   **সঠিক উত্তর: (C) NOR।** SQL-এর logical connective মোট তিনটি, `AND`, `OR`, `NOT`। `NOR` এই তালিকায় নেই।
 
-   A *logical connective* joins or flips conditions in a `WHERE` or `HAVING` clause:
-   - `AND` – true only when both conditions are true.
-   - `OR` – true when at least one condition is true.
-   - `NOT` – flips true to false and false to true.
+   **আগে বেসিকটা বুঝি**
 
-   NOR ("neither ... nor") is a gate in digital logic, but SQL has no keyword for it. You build it from the other two:
+   **Logical connective** হলো এমন শব্দ যা দিয়ে একাধিক শর্ত জোড়া হয়, বা একটি শর্ত উল্টে দেওয়া হয়। এগুলো মূলত `WHERE` আর `HAVING`-এ লাগে।
+
+   একজন student-এর কথা ধরি: city = Dhaka, dept = EEE। দেখি কোন শর্তে সে টেকে:
+
+   | শর্ত | হিসাব | ফল |
+   |---|---|---|
+   | `city='Dhaka' AND dept='CSE'` | সত্য AND মিথ্যা | মিথ্যা |
+   | `city='Dhaka' OR dept='CSE'` | সত্য OR মিথ্যা | সত্য |
+   | `NOT dept='CSE'` | NOT মিথ্যা | সত্য |
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্ন চাইছে কোনটি SQL-এ **নেই** ("not included")।
+   - ধাপ ২: `AND`, `OR`, `NOT` তিনটিই আছে, উপরের table-এ ব্যবহারও দেখলাম।
+   - ধাপ ৩: NOR একটি logic gate-এর নাম, OR-এর ফল উল্টে দেয়। SQL-এ এই শব্দ নেই, তবে কাজটি এভাবে করা যায়:
 
    ```sql
-   SELECT * FROM student
-   WHERE NOT (city = 'Dhaka' OR dept = 'CSE');   -- acts like NOR
+   WHERE NOT (city = 'Dhaka' OR dept = 'CSE')
    ```
 
-   **Why the other options are wrong**
-   - **A) AND**, **B) OR**, **D) NOT** – all three are real SQL logical operators, so none of them is the exception.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
-   - Precedence: `NOT` first, then `AND`, then `OR`. Use brackets to be safe.
-   - SQL logic has **three values**: TRUE, FALSE and UNKNOWN (UNKNOWN comes from comparing with NULL).
-   - `TRUE OR UNKNOWN` = TRUE; `FALSE AND UNKNOWN` = FALSE; `NOT UNKNOWN` = UNKNOWN.
-   - A row is returned only when the `WHERE` condition is TRUE (not UNKNOWN).
+   - (A) `AND` আছে: সব শর্ত মানতে হবে।
+   - (B) `OR` আছে: একটি মানলেই হয়।
+   - (D) `NOT` আছে: শর্ত উল্টে দেয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - SQL-এ আছে `AND`, `OR`, `NOT`। NAND, NOR এগুলো gate-এর নাম।
+   - হিসাবের ক্রম: `NOT` আগে, তারপর `AND`, শেষে `OR`।
+   - `NOT (A OR B)` আর `NOT A AND NOT B` একই কথা (De Morgan-এর নিয়ম)।
+   - `NULL`-এর সঙ্গে তুলনার ফল UNKNOWN, আর `WHERE` UNKNOWN row রাখে না।
 
    </blockquote>
    </details>
@@ -2018,30 +2814,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) DDL.** `CREATE TABLE` defines a new table's structure (its name, columns and data types), so it is a **Data Definition Language (DDL)** statement.
+   **সঠিক উত্তর: (b) DDL।** এই statement একটি নতুন table-এর গঠন বানায়, আর গঠনের কাজ করে DDL।
 
-   Think of a table like an empty form. DDL designs the form: which boxes exist and what type of value goes in each. DML fills in or changes the form's entries. The statement below only designs the form; no row is stored yet:
+   **আগে বেসিকটা বুঝি**
+
+   প্রশ্নের statement-টি ভেঙে দেখি:
+
+   | অংশ | মানে |
+   |---|---|
+   | `CREATE TABLE` | নতুন table বানাও |
+   | `employee` | table-এর নাম |
+   | `name varchar` | `name` নামে একটি column, তাতে লেখা বসবে (`varchar` = কম-বেশি লম্বা লেখা) |
+   | `id integer` | `id` নামে একটি column, তাতে পূর্ণ সংখ্যা বসবে |
+
+   খেয়াল করুন, কারও নাম বা id দেওয়া হয়নি। যেন একটি খালি ফর্ম ছাপানো হলো: ঘর আছে, কিন্তু কিছু লেখা নেই।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: SQL statement-এর বড় দুটি দল। **DDL** (Data Definition Language) table-এর গঠন বানায় বা বদলায়। **DML** (Data Manipulation Language) ভেতরের row বদলায়।
+   - ধাপ ২: আমাদের statement চলার পর table তৈরি হয়, কিন্তু row থাকে 0টি। তাই এটি গঠনের কাজ।
+   - ধাপ ৩: গঠনের কাজ = **DDL**।
+
+   তুলনা করুন, এটি হলে DML হতো, কারণ এখানে একটি row ঢুকছে:
 
    ```sql
-   CREATE TABLE employee (name varchar, id integer);
+   INSERT INTO employee VALUES ('Rina', 1);
    ```
 
-   So it changes the *schema* (the description of the database), and schema commands are DDL.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Why the other options are wrong**
+   - (a) DML হলো `INSERT`, `UPDATE`, `DELETE`। এখানে কোনো row বদলায়নি।
+   - (c) View হলো জমা রাখা `SELECT` query, যা table-এর মতো দেখায়। এটি statement-এর ধরন নয়, আর বানাতে লাগে `CREATE VIEW`।
+   - (d) Integrity constraint হলো data ঠিক রাখার নিয়ম, যেমন `PRIMARY KEY`, `NOT NULL`, `CHECK`। এই statement-এ এমন কোনো নিয়ম লেখা নেই।
 
-   - **(a) DML** (Data Manipulation Language) is `INSERT`, `UPDATE` and `DELETE`. These change rows, not the table design.
-   - **(c) View** is a virtual table built from a saved query. It is a database object, not a statement category.
-   - **(d) Integrity constraint** is a rule such as `PRIMARY KEY`, `FOREIGN KEY`, `NOT NULL` or `CHECK`. The statement declares no rule.
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   **Remember for the exam**
-
-   - **DDL:** CREATE, ALTER, DROP, TRUNCATE, RENAME
-   - **DML:** INSERT, UPDATE, DELETE
-   - **DQL:** SELECT
-   - **DCL:** GRANT, REVOKE
-   - **TCL:** COMMIT, ROLLBACK, SAVEPOINT
-   - DDL changes are committed automatically in Oracle and MySQL; DML changes can be rolled back until you `COMMIT`.
+   - DDL: `CREATE`, `ALTER`, `DROP`, `TRUNCATE`, `RENAME`
+   - DML: `INSERT`, `UPDATE`, `DELETE`
+   - DQL: `SELECT`
+   - DCL: `GRANT`, `REVOKE`
+   - TCL: `COMMIT`, `ROLLBACK`, `SAVEPOINT`
 
    </blockquote>
    </details>
@@ -2058,36 +2870,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Select.** The `SELECT` clause holds the list of attributes (columns) you want to see in the result of a query.
+   **সঠিক উত্তর: (B) Select।** Result-এ কোন কোন column দেখতে চাই, তার তালিকা লেখা হয় `SELECT`-এর পরে।
 
-   A basic SQL query has three main clauses, and each has its own job:
+   **আগে বেসিকটা বুঝি**
+
+   - **Attribute** হলো column-এর আরেক নাম, যেমন `name`, `salary`।
+   - **Clause** মানে query-র একটি অংশ। প্রতিটি clause একটি করে প্রশ্নের উত্তর দেয়:
 
    ```sql
-   SELECT name, salary      -- which attributes to show
-   FROM   employee          -- which table(s) to read
-   WHERE  salary > 30000;   -- which rows to keep
+   SELECT name, salary      -- কী দেখব? (column)
+   FROM   employee          -- কোথা থেকে? (table)
+   WHERE  salary > 30000;   -- কোনগুলো? (row)
    ```
 
-   The column names written after `SELECT` decide which columns appear in the output. Writing `SELECT *` means "all attributes". In relational algebra this is the **projection** operation ($\pi$), which picks columns.
+   ![employee table থেকে SELECT name ও salary column বাছে, WHERE Karim-এর row বাদ দেয়, result-এ 2 column 2 row](images/database-select-from-where-parts-0054.svg)
+   *সবুজ ঘের দেওয়া column দুটিই result-এ এসেছে, dept আসেনি।*
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **A) Where** filters *rows* with a condition. It does not choose columns. In relational algebra it matches **selection** ($\sigma$).
-   - **C) From** names the relations (tables) to read the data from.
-   - **D) Distinct** is only a qualifier inside the SELECT clause that removes duplicate rows. It does not list attributes.
+   - ধাপ ১: প্রশ্নে "list the attributes desired" মানে "কোন column গুলো চাই তার তালিকা"।
+   - ধাপ ২: উপরের query-তে সেই তালিকা `name, salary`, আর তা বসেছে `SELECT`-এর ঠিক পরে।
+   - ধাপ ৩: তাই clause-টি হলো **SELECT**।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Clause | Job | Relational algebra |
+   - (A) `WHERE` শর্ত দিয়ে **row** বাছে, column নয়।
+   - (C) `FROM` বলে কোন table থেকে data আসবে।
+   - (D) `DISTINCT` duplicate row বাদ দেয়। এটি `SELECT`-এর ভেতরের একটি বাড়তি শব্দ, আলাদা clause নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   Relational algebra হলো table নিয়ে হিসাবের গাণিতিক ভাষা। SQL-এর সঙ্গে তার মিল প্রায়ই আসে:
+
+   | SQL clause | কাজ | Relational algebra |
    |---|---|---|
-   | SELECT | choose columns | projection $\pi$ |
-   | FROM | choose tables | Cartesian product $\times$ |
-   | WHERE | filter rows | selection $\sigma$ |
-   | GROUP BY | make groups | aggregation |
-   | HAVING | filter groups | — |
-   | ORDER BY | sort the result | — |
+   | `SELECT` | column বাছা | projection $\pi$ |
+   | `FROM` | table নেওয়া | Cartesian product $\times$ |
+   | `WHERE` | row বাছা | selection $\sigma$ |
 
-   - Note the trap: SQL `SELECT` = algebra *projection*, while SQL `WHERE` = algebra *selection*.
+   - ফাঁদ: SQL-এর `SELECT` মানে algebra-র **projection**, আর SQL-এর `WHERE` মানে algebra-র **selection**।
+   - `SELECT *` মানে সব attribute।
 
    </blockquote>
    </details>
@@ -2104,28 +2926,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) table.** A `SELECT` statement always returns its result as rows and columns, which is itself a table (often called a *result set* or *result table*).
+   **সঠিক উত্তর: (D) table।** `SELECT` যা ফেরত দেয় তাতে row আর column থাকে, অর্থাৎ সেটি একটি table।
 
-   In the relational model, every operation takes relations (tables) as input and gives a relation as output. This is called the *closure property*. Because the output of `SELECT` is a table, you can use one query inside another (a *subquery*), save it as a *view*, or join it with other tables.
+   **আগে বেসিকটা বুঝি**
+
+   - **Table** (আরেক নাম relation) হলো row আর column-এর ছক।
+   - **Statement** মানে database-কে দেওয়া একটি পূর্ণ নির্দেশ। `SELECT` statement বলে, "এই table থেকে এই তথ্যগুলো দাও।"
+   - **Result set** হলো সেই নির্দেশের উত্তর।
+
+   Relational database-এর একটি সুন্দর নিয়ম আছে: table দিলে table-ই ফেরত আসে। এর নাম **closure property**।
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```sql
    SELECT name, salary FROM employee WHERE dept = 'IT';
    ```
 
-   This gives back a small temporary table with two columns, `name` and `salary`, holding only the IT employees.
+   - ধাপ ১: `employee` table-এ হয়তো 10টি column আর 100টি row আছে।
+   - ধাপ ২: Query বেছে নিল 2টি column (`name`, `salary`) আর শুধু IT-এর row গুলো।
+   - ধাপ ৩: হাতে এল 2 column-এর ছোট একটি ছক, অর্থাৎ একটি **table**। কোনো row না মিললেও ফলটা table-ই থাকে, শুধু খালি।
 
-   **Why the other options are wrong**
+   ফল যে table, তার প্রমাণ: এই result-কে আবার `FROM`-এর ভেতরে বসিয়ে নতুন query লেখা যায়।
 
-   - **A) Report** is a formatted printout made by a reporting tool (for example in MS Access). SQL itself does not make reports.
-   - **B) form** is a screen for entering or viewing data in a front-end tool, not a query result.
-   - **C) file** is how data is stored on disk. The query result is not saved as a file unless you export it.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
+   - (A) Report হলো result-কে শিরোনাম, মোট যোগফল ইত্যাদি দিয়ে সাজানো ছাপার কাগজ। আলাদা reporting tool তা বানায়।
+   - (B) form হলো data লেখা বা দেখার পর্দা, যেমন MS Access-এর form।
+   - (C) file হলো disk-এ data রাখার উপায়। Export না করলে query-র ফল file-এ যায় না।
 
-   - The result of `SELECT` is a *result set* (a temporary table).
-   - A **view** is a saved `SELECT` that acts like a virtual table.
-   - `CREATE TABLE new_t AS SELECT ...` saves a query result as a real table.
-   - Results of relational algebra operations are also relations (closure property).
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `SELECT`-এর ফল = সাময়িক table (result set)।
+   - `SELECT` query নাম দিয়ে জমা রাখলে হয় **view**।
+   - ফলকে সত্যিকারের table হিসেবে রাখতে: `CREATE TABLE new_t AS SELECT ...`।
+   - একটি মান ফেরত এলেও সেটি 1 row, 1 column-এর table।
 
    </blockquote>
    </details>
@@ -2142,32 +2976,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) ALTER VIEW.** In Oracle SQL, `ALTER VIEW view_name COMPILE;` tells the database to recompile a view explicitly.
+   **সঠিক উত্তর: (C) ALTER VIEW।** আগে থেকে থাকা view আবার compile করতে Oracle-এ `ALTER VIEW` লেখা হয়।
 
-   A **view** is a virtual table built from a saved `SELECT` query. If a base table the view uses is changed (for example, a column is dropped), the view can become *invalid*. Recompiling means the database checks the view's query again against the current tables. Doing it yourself with `ALTER VIEW ... COMPILE` lets you find errors early, before a user runs the view.
+   **আগে বেসিকটা বুঝি**
+
+   **View** হলো নাম দেওয়া একটি জমা `SELECT` query। যেমন অনেক column-এর `customer` table থেকে শুধু নাম আর phone দেখাতে একটি view বানানো যায়। View-এর নিজের data নেই, সে আসল table-এর উপর নির্ভর করে।
+
+   সমস্যা হয় আসল table বদলালে। ধরুন কেউ `phone` column-টাই মুছে দিল। View-এর query তখন আর চলবে না। তাই Oracle-কে বলা হয়, "query-টি আবার পরীক্ষা করো।" এই কাজের নাম **recompile**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: SQL-এ তিনটি শব্দ সহজে মনে রাখুন: `CREATE` = নতুন বানাও, `ALTER` = যা আছে তার উপর কাজ করো, `DROP` = মুছে ফেলো।
+   - ধাপ ২: Recompile হয় আগে থেকে থাকা view-এর উপর, তাই `ALTER`।
+   - ধাপ ৩: পুরো command:
 
    ```sql
    ALTER VIEW customer_ro COMPILE;
    ```
 
-   Oracle's documentation also says `ALTER VIEW` **cannot** change the query of a view. To change the definition you must use `CREATE OR REPLACE VIEW`.
+   Query-তে এখনো ভুল থাকলে (মুছে ফেলা column চাইলে) error দেখায়, আর view **invalid** থেকে যায়। তখন query-টাই ঠিক করে `CREATE OR REPLACE VIEW` চালাতে হয়।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **A) COMPLTE VIEW** (misspelled "COMPILE VIEW") is not an SQL command. `COMPILE` is only a keyword inside `ALTER VIEW`.
-   - **B) DEFINE VIEW** does not exist in SQL.
-   - **D) CREATE VIEW** makes a new view (or replaces one with `OR REPLACE`); it does not recompile an existing view.
+   - (A) ছাপার ভুলে COMPLTE, হওয়ার কথা COMPILE। তবু `COMPILE VIEW` নামে command নেই, `COMPILE` বসে `ALTER VIEW`-এর শেষে।
+   - (B) `DEFINE VIEW` SQL-এ নেই।
+   - (D) `CREATE VIEW` নতুন view বানায়, পুরনোটি পরীক্ষা করে না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Task | Command |
-   |---|---|
-   | Make a view | `CREATE VIEW v AS SELECT ...` |
-   | Change its query | `CREATE OR REPLACE VIEW v AS ...` |
-   | Recompile it | `ALTER VIEW v COMPILE` |
-   | Remove it | `DROP VIEW v` |
-
-   - A view stores only the query, not the data (a *materialized view* stores the data too).
+   - বানানো: `CREATE VIEW`, recompile: `ALTER VIEW ... COMPILE`, মোছা: `DROP VIEW`।
+   - Oracle-এ view-এর query বদলাতে `CREATE OR REPLACE VIEW` লাগে, `ALTER VIEW` দিয়ে হয় না।
+   - View data রাখে না, শুধু query রাখে। **Materialized view** data-ও রাখে।
+   - View দিয়ে কিছু column লুকিয়ে রাখা যায়, তাই এটি নিরাপত্তার কাজেও লাগে।
 
    </blockquote>
    </details>
@@ -2184,22 +3024,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Structured Query Language.** SQL stands for *Structured Query Language*, the standard language for working with relational databases.
+   **সঠিক উত্তর: (d) Structured Query Language।** SQL-এর S মানে Structured, Q মানে Query, L মানে Language।
 
-   SQL lets you create tables, add and change data, delete data, and ask questions (queries) of the data. It was first built at IBM in the 1970s (its early name was SEQUEL). It became an ANSI standard in 1986 and an ISO standard in 1987. Almost every relational database system, such as Oracle, MySQL, SQL Server and PostgreSQL, uses SQL.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   SQL হলো relational database-এর সঙ্গে কথা বলার ভাষা। Relational database মানে যেখানে data table আকারে থাকে। নামের তিনটি অংশ:
 
-   - **(a) Search and Query Language** is not the expansion.
-   - **(b) Simulation for Query Language** is not the expansion.
-   - **(c) Standard Query Language** is a common trap. SQL is a *standard*, but the "S" means *Structured*.
+   - **Structured** = গোছানো, নির্দিষ্ট নিয়মে সাজানো।
+   - **Query** = প্রশ্ন, যেমন "কার salary 50000-এর বেশি?"
+   - **Language** = ভাষা।
 
-   **Remember for the exam**
+   শুধু প্রশ্ন নয়, SQL দিয়ে table বানানো, data ঢোকানো, বদলানো আর মোছাও যায়।
 
-   - SQL = Structured Query Language; first name SEQUEL (Structured English Query Language), IBM.
-   - Relational model proposed by E. F. Codd (1970).
-   - SQL is a *declarative* (non-procedural) language: you say *what* you want, not *how* to get it.
-   - PL/SQL = Oracle's Procedural Language extension of SQL.
+   **মনে রাখার সহজ উপায়**
+
+   SQL-এর পুরনো নামটি মনে রাখলে উত্তর ভুলবেন না। 1974 সালে IBM-এর Donald Chamberlin ও Raymond Boyce ভাষাটির কথা প্রকাশ করেন। তখন নাম ছিল **SEQUEL**, পুরো রূপ **Structured** English Query Language। পরে নাম ছোট হয়ে SQL হয়। শুরু থেকেই S ছিল "Structured"।
+
+   এর ভিত্তি E. F. Codd-এর relational model, যা তিনি 1970 সালে প্রকাশ করেন।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Search and Query Language: SQL দিয়ে খোঁজা যায় ঠিকই, কিন্তু নামের S মানে Search নয়।
+   - (b) Simulation for Query Language: Simulation মানে নকল করে দেখা, SQL-এর সঙ্গে সম্পর্ক নেই।
+   - (c) Standard Query Language: সবচেয়ে বড় ফাঁদ। SQL একটি standard ভাষা, এটা সত্য, কিন্তু নামের S মানে Standard নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | বিষয় | তথ্য |
+   |---|---|
+   | পুরনো নাম | SEQUEL (IBM) |
+   | Relational model | E. F. Codd, 1970 |
+   | ANSI standard | 1986 |
+   | ISO standard | 1987 |
+
+   - SQL **non-procedural** বা declarative ভাষা: কী চাই তা বলি, কীভাবে আনতে হবে তা বলি না।
+   - **PL/SQL** হলো Oracle-এর Procedural Language extension, যাতে loop আর if-ও লেখা যায়।
 
    </blockquote>
    </details>
@@ -2216,26 +3075,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c. DISTINCT.** Adding `DISTINCT` after `SELECT` removes duplicate rows, so each value (or combination of values) appears only once in the result.
+   **সঠিক উত্তর: (c) DISTINCT।** `SELECT`-এর পরে `DISTINCT` বসালে একই মান একবারের বেশি আসে না।
 
-   ```sql
-   SELECT DISTINCT city FROM customer;
-   ```
+   **আগে বেসিকটা বুঝি**
 
-   If 100 customers live in 5 cities, this returns just the 5 city names. When you list several columns, `DISTINCT` removes a row only when the *whole combination* of those columns is repeated. It also treats all NULLs as one value.
+   `SELECT` table-এর প্রতিটি row ধরে মান দেখায়। তাই একই মান table-এ অনেকবার থাকলে result-এও অনেকবার আসে। এই বারবার আসা মানই **duplicate**।
 
-   **Why the other options are wrong**
+   ধরুন এক দোকানের `orders` table:
 
-   - **a. DUPLICATE** is not an SQL keyword.
-   - **b. SEPARATE** is not an SQL keyword.
-   - **d. INDEX** is a separate database object that speeds up searching (`CREATE INDEX`). It does not remove duplicates from a result.
+   | order_id | customer |
+   |---|---|
+   | 1 | Rahim |
+   | 2 | Sumi |
+   | 3 | Rahim |
+   | 4 | Rahim |
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - `SELECT ALL` is the default and keeps duplicates.
-   - `COUNT(DISTINCT col)` counts different values only.
-   - `UNION` removes duplicate rows; `UNION ALL` keeps them.
-   - The `UNIQUE` constraint stops duplicates from being *stored*; `DISTINCT` hides duplicates in a *query result*.
+   - ধাপ ১: `SELECT customer FROM orders;` দেয় Rahim, Sumi, Rahim, Rahim। মোট 4টি row।
+   - ধাপ ২: `SELECT DISTINCT customer FROM orders;` দেয় Rahim, Sumi। মোট 2টি row।
+   - ধাপ ৩: Distinct শব্দের মানেই "আলাদা আলাদা"। তাই duplicate ছাড়া data পেতে লাগে **DISTINCT**।
+
+   সাবধান: `SELECT DISTINCT order_id, customer` লিখলে আবার 4টি row-ই আসবে। কারণ `DISTINCT` পুরো row মেলায়, আর order_id প্রতিটিতে আলাদা।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) `DUPLICATE` দিয়ে `SELECT`-এর ফল থেকে duplicate বাদ দেওয়ার নিয়ম SQL-এ নেই।
+   - (b) `SEPARATE` শব্দটিও এই কাজে SQL-এ নেই।
+   - (d) `INDEX` হলো বইয়ের সূচিপত্রের মতো জিনিস, data তাড়াতাড়ি খুঁজতে লাগে। এটি duplicate বাদ দেয় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `DISTINCT` না লিখলে ধরা হয় `ALL`, মানে duplicate-ও আসে।
+   - `COUNT(customer)` = 4, কিন্তু `COUNT(DISTINCT customer)` = 2।
+   - `UNIQUE` constraint duplicate **জমা হতে** দেয় না, `DISTINCT` duplicate **দেখায়** না।
+   - `UNION` duplicate row বাদ দেয়, `UNION ALL` দেয় না।
 
    </blockquote>
    </details>
@@ -2252,9 +3126,16 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) ORDER BY.** The `ORDER BY` clause sorts the rows of a query's result.
+   **সঠিক উত্তর: (c) ORDER BY।** Query-র ফল ছোট থেকে বড় বা বড় থেকে ছোট সাজাতে `ORDER BY` লাগে।
 
-   `ORDER BY` is written at the end of a `SELECT`. It sorts in **ascending** order (`ASC`) by default. Add `DESC` for descending order. You can sort by more than one column; the second column breaks ties in the first.
+   **আগে বেসিকটা বুঝি**
+
+   - **Result set** মানে query চালিয়ে যে row গুলো পাওয়া গেল।
+   - **Sort** মানে কোনো একটি ক্রমে সাজানো।
+
+   না বললে database কোন ক্রমে row দেবে তার নিশ্চয়তা নেই। তাই সাজানো ফল চাইলে সেটা লিখে দিতে হয়।
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```sql
    SELECT name, salary
@@ -2262,18 +3143,30 @@
    ORDER BY salary DESC, name ASC;
    ```
 
-   **Why the other options are wrong:**
+   - ধাপ ১: `ORDER BY salary` মানে salary ধরে সাজাও।
+   - ধাপ ২: `DESC` (descending) মানে বড় থেকে ছোট। `ASC` (ascending) মানে ছোট থেকে বড়।
+   - ধাপ ৩: দুজনের salary সমান হলে তখন `name` দেখে সাজানো হবে।
 
-   - **(a) ORDER** - incomplete; the keyword `BY` is required.
-   - **(b) SORT** and **(d) SORT BY** - not SQL keywords for sorting a result set.
+   | name | salary |
+   |---|---|
+   | Mitu | 50000 |
+   | Karim | 40000 |
+   | Rina | 40000 |
 
-   **Remember for the exam:**
+   Karim আর Rina-র salary সমান, তাই নামের ক্রমে K আগে।
 
-   - Default order is `ASC`.
-   - Clause order when writing: `SELECT -> FROM -> WHERE -> GROUP BY -> HAVING -> ORDER BY`.
-   - Logical order of execution: `FROM -> WHERE -> GROUP BY -> HAVING -> SELECT -> ORDER BY`, so `ORDER BY` can use column aliases from `SELECT`.
-   - `GROUP BY` groups rows; `ORDER BY` only sorts them.
-   - You can sort by column position too: `ORDER BY 2` sorts by the second selected column.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) `ORDER` একা অসম্পূর্ণ, সঙ্গে `BY` লাগবেই।
+   - (b) `SORT` মানে সাজানো ঠিকই, কিন্তু SQL এই শব্দ নেয়নি।
+   - (d) `SORT BY` standard SQL-এ নেই। `ORDER BY`-এর সঙ্গে গুলিয়ে দেওয়ার জন্য রাখা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - কিছু না লিখলে `ASC` ধরা হয়।
+   - `ORDER BY` query-র শেষের দিকে বসে: `SELECT`, `FROM`, `WHERE`, `GROUP BY`, `HAVING`, `ORDER BY`।
+   - `ORDER BY` শুধু সাজায়, `GROUP BY` দল বানায়।
+   - `ORDER BY 2` মানে select list-এর দ্বিতীয় column ধরে সাজানো।
 
    </blockquote>
    </details>
@@ -2290,30 +3183,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) INSERT INTO Persons(LastName) VALUES('Olsen').** The column names go inside brackets after the table name, and the matching values go inside brackets after `VALUES`.
+   **সঠিক উত্তর: (a) INSERT INTO Persons(LastName) VALUES('Olsen')।** আগে লিখতে হয় কোন column-এ বসবে, তারপর `VALUES`-এর ভেতরে কী বসবে।
 
-   The general form of `INSERT` is:
+   **আগে বেসিকটা বুঝি**
+
+   Table-এ নতুন row ঢোকাতে `INSERT INTO` লাগে। লেখার নিয়ম:
 
    ```sql
-   INSERT INTO table_name (column1, column2, ...)
-   VALUES (value1, value2, ...);
+   INSERT INTO table_name (column1, column2)
+   VALUES (value1, value2);
    ```
 
-   Here we fill only one column, `LastName`, so we list just that column and give one value, `'Olsen'`. Text values are written inside single quotes. Columns not listed get their default value or NULL.
+   | অংশ | মানে |
+   |---|---|
+   | `INSERT INTO table_name` | কোন table-এ ঢোকাব |
+   | প্রথম bracket | কোন কোন column-এ |
+   | `VALUES (...)` | সেই column গুলোতে কী মান |
 
-   **Why the other options are wrong:**
+   লেখা (text) দিতে হয় single quote-এর ভেতরে, যেমন `'Olsen'`। Table বা column-এর নামে quote লাগে না।
 
-   - **(b)** swaps the roles: `Olsen` is placed where a column name should be, and `'LastName'` is placed as the value.
-   - **(c)** uses the wrong table name (`Person`), puts a value in the column list, and uses `INTO` twice. That is not valid SQL.
-   - **(d)** `(LastName = 'Olsen')` is the style of `UPDATE ... SET`, not `INSERT`. There is no `VALUES` clause.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
+   - ধাপ ১: Table-এর নাম "Persons", তাই `INSERT INTO Persons`।
+   - ধাপ ২: Column "LastName", তাই `(LastName)`।
+   - ধাপ ৩: মান "Olsen", এটি লেখা, তাই `VALUES('Olsen')`।
+   - ধাপ ৪: জুড়লে `INSERT INTO Persons(LastName) VALUES('Olsen')`, হুবহু (a)।
 
-   - Insert into all columns: `INSERT INTO Persons VALUES (1, 'Olsen', 'Ola');` - values must follow the table's column order.
-   - Insert several rows: `INSERT INTO t (a) VALUES (1), (2), (3);`
-   - Copy rows from another table: `INSERT INTO t2 SELECT * FROM t1;`
-   - Change data: `UPDATE Persons SET LastName = 'Olsen' WHERE id = 1;`
-   - Remove rows: `DELETE FROM Persons WHERE id = 1;`
+   `Persons`-এ আরও column থাকলে সেগুলোতে বসবে default মান, আর default না থাকলে `NULL` (খালি বা অজানা)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) জায়গা উল্টে গেছে। এখানে `Olsen`-কে column আর `'LastName'`-কে মান ধরা হয়েছে।
+   - (c) Table-এর নাম `Person` (s নেই), column-এর জায়গায় মান, আর `VALUES`-ই নেই।
+   - (d) `LastName= 'Olsen'` লেখার ধরনটি `UPDATE ... SET`-এর, `INSERT`-এর নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - সব column-এর মান দিলে column-এর নাম বাদ দেওয়া যায়, তবে মান দিতে হয় table-এর column-এর ক্রমে।
+   - আরেক table থেকে copy: `INSERT INTO t2 SELECT * FROM t1;`
+   - থাকা মান বদলাতে: `UPDATE Persons SET LastName = 'Olsen' WHERE id = 1;`
+   - `INSERT`, `UPDATE`, `DELETE` তিনটিই DML।
 
    </blockquote>
    </details>
@@ -2330,30 +3239,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) TRUNCATE.** `TRUNCATE TABLE` removes every row from a table in one go but keeps the table itself (its columns, data types, constraints and indexes) ready for new data.
+   **সঠিক উত্তর: (d) TRUNCATE।** `TRUNCATE` এক ধাক্কায় সব record মুছে দেয়, কিন্তু খালি table-টি রেখে দেয়।
 
-   `TRUNCATE` does not delete rows one by one. It frees the storage pages that hold the data, which makes it much faster than `DELETE` for big tables. Because it works at the storage level, it is a **DDL** command, takes no `WHERE` clause, and in most databases (such as Oracle and MySQL) cannot be rolled back.
+   **আগে বেসিকটা বুঝি**
+
+   - **Record** = table-এর একটি row, মানে একজনের বা একটি জিনিসের তথ্য।
+   - **Table structure** = table-এর কাঠামো: নাম, column, কোন column-এ কী ধরনের মান।
+
+   একটি খাতার কথা ভাবুন। লেখা পাতাগুলো ফেলে দিয়ে খাতা রাখা এক কথা, পুরো খাতা ফেলে দেওয়া আরেক কথা।
+
+   ![শুরুতে 3টি row-এর table; DELETE-এর পর 2টি row, TRUNCATE-এর পর খালি table, DROP-এর পর কিছুই নেই](images/database-delete-truncate-drop-0001.svg)
+   *TRUNCATE-এর ঘরটি দেখুন: column-এর নাম আছে, row একটিও নেই।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: শর্ত দুটি: **সব** record যাবে, আর structure **থাকবে**।
+   - ধাপ ২: `DROP`-এ structure থাকে না, তাই বাদ। `ALTER` record মোছে না, তাই বাদ।
+   - ধাপ ৩: বাকি থাকে `DELETE` আর `TRUNCATE`। `WHERE` ছাড়া `DELETE` দিলেও সব row যায় আর table থাকে। কিন্তু `DELETE` মূলত বাছাই করে মোছার command, আর `TRUNCATE`-এর একমাত্র কাজই সব row মোছা। তাই সবচেয়ে মানানসই উত্তর **TRUNCATE**।
 
    ```sql
-   TRUNCATE TABLE employee;   -- rows gone, empty table remains
+   TRUNCATE TABLE employee;
    ```
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(a) ALTER** changes a table's structure (add, change or drop a column). It does not delete records.
-   - **(b) DELETE** without a `WHERE` clause can also empty a table and keep its structure, but it removes rows one at a time and logs each one, so it is slower. The command made *specifically* for "remove all rows, keep structure" is `TRUNCATE`.
-   - **(c) DROP** removes the rows **and** the table structure; the table no longer exists.
+   - (a) `ALTER` table-এর কাঠামো বদলায়, যেমন column যোগ করা।
+   - (b) `DELETE` দিয়েও কাজটি হয়, তবে সে একটি একটি row মোছে, তাই ধীর। "সব মোছো, কাঠামো রাখো"-র জন্য বানানো command `TRUNCATE`।
+   - (c) `DROP` record-ও মোছে, table-ও তুলে দেয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | | DELETE | TRUNCATE | DROP |
+   | | `DELETE` | `TRUNCATE` | `DROP` |
    |---|---|---|---|
-   | Type | DML | DDL | DDL |
-   | Removes | chosen rows | all rows | whole table |
-   | WHERE allowed | yes | no | no |
-   | Structure kept | yes | yes | no |
-   | Rollback | yes | usually no | usually no |
-   | Speed | slow (row by row) | fast | fast |
+   | ধরন | DML | DDL | DDL |
+   | কী যায় | বাছাই করা বা সব row | সব row | পুরো table |
+   | `WHERE` | চলে | চলে না | চলে না |
+   | Structure | থাকে | থাকে | থাকে না |
+
+   - Oracle ও MySQL-এ `TRUNCATE` করলে আর `ROLLBACK` করে ফেরানো যায় না।
 
    </blockquote>
    </details>
@@ -2370,32 +3293,48 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) DROP.** The question asks for the command that deletes all records *with* (together with) the table structure, and only `DROP TABLE` removes both the data and the table itself.
+   **সঠিক উত্তর: (c) DROP।** এখানে record **সহ** table-এর structure-ও মুছতে বলা হয়েছে, আর সেটা করে শুধু `DROP`।
+
+   **আগে বেসিকটা বুঝি**
+
+   একটি table-এ দুটি জিনিস থাকে:
+
+   - **Record** বা row: ভেতরের আসল data।
+   - **Structure**: table-এর নাম, column আর তাদের ধরন।
+
+   মোছার command তিনটি, পার্থক্য হলো কে কতটা মোছে:
+
+   | Command | Record | Structure |
+   |---|---|---|
+   | `DELETE` | বাছাই করা বা সব যায় | থাকে |
+   | `TRUNCATE` | সব যায় | থাকে |
+   | `DROP` | সব যায় | **যায়** |
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নের আসল শব্দটি হলো "**with** the table structure"। মানে structure-সহ সব মুছবে।
+   - ধাপ ২: উপরের table-এ structure যায় শুধু `DROP`-এর row-তে।
+   - ধাপ ৩: তাই উত্তর **DROP**।
 
    ```sql
    DROP TABLE employee;
+   SELECT * FROM employee;   -- এখন error: table নেই
    ```
 
-   After this statement the table, all its rows, its indexes, constraints and triggers are gone. Any later query on `employee` gives an error such as "table does not exist". `DROP` is a **DDL** (Data Definition Language) command because it changes the database structure.
+   সাবধান: প্রায় একই প্রশ্ন আসে "**while keeping** the table structure" লিখে। সেখানে structure রাখতে হবে, তাই উত্তর হয় `TRUNCATE`। আগে দেখুন with না keeping।
 
-   *Note on the wording:* the same book also asks "delete all records **while keeping** the table structure", and that version's answer is `TRUNCATE`. Read the word "with" carefully: *with* the structure means the structure goes too, so the answer here is `DROP`.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Why the other options are wrong**
+   - (a) `ALTER` কাঠামো বদলায় (column যোগ, বাদ), সব record মোছে না।
+   - (b) `DELETE` row মোছে, খালি table থেকে যায়।
+   - (d) `TRUNCATE` সব row মোছে, কিন্তু table-এর কাঠামো রেখে দেয়।
 
-   - **(a) ALTER** changes a table's design (add, modify or drop a column). It does not delete all records.
-   - **(b) DELETE** removes rows (all, or only those matching a `WHERE` clause), but the empty table stays.
-   - **(d) TRUNCATE** removes all rows quickly, but it **keeps** the table structure for future use.
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   **Remember for the exam**
-
-   | Command | Rows removed | Structure | Type | WHERE? |
-   |---|---|---|---|---|
-   | DELETE | some or all | kept | DML | yes |
-   | TRUNCATE | all | kept | DDL | no |
-   | DROP | all | removed | DDL | no |
-
-   - `DELETE` can be rolled back; `TRUNCATE` and `DROP` are auto-committed in Oracle and MySQL.
-   - `TRUNCATE` is faster than `DELETE` because it does not log each row.
+   - `DROP` ও `TRUNCATE` হলো DDL, `DELETE` হলো DML।
+   - `WHERE` চলে শুধু `DELETE`-এ।
+   - `DROP` করলে table-এর index আর constraint-ও চলে যায়।
+   - `DROP COLUMN` আলাদা জিনিস: `ALTER TABLE t DROP COLUMN c` শুধু একটি column সরায়।
 
    </blockquote>
    </details>
@@ -2412,44 +3351,52 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) TRUNCATE.** `TRUNCATE TABLE` is a DDL command that removes every row in one go but keeps the table itself, with its columns, constraints and indexes, ready for new data.
+   **সঠিক উত্তর: (B) TRUNCATE।** এটি একটি DDL command, যা সব row মুছে দেয় কিন্তু table-এর কাঠামো রাখে।
 
-   SQL commands are grouped by job. **DDL** (Data Definition Language) changes the *structure* (schema) of database objects: CREATE, ALTER, DROP, TRUNCATE, RENAME. **DML** (Data Manipulation Language) changes the *data* inside tables: INSERT, UPDATE, DELETE. Think of a table as an exercise book: DELETE erases chosen lines one by one, TRUNCATE tears out all the written pages but keeps the empty book, DROP throws the whole book away.
+   **আগে বেসিকটা বুঝি**
 
-   TRUNCATE is fast because it does not delete row by row; it deallocates the data pages and logs very little. MySQL's manual describes it as logically like DROP TABLE followed by CREATE TABLE. It also resets an AUTO_INCREMENT / IDENTITY counter back to the start.
+   প্রশ্নে তিনটি শর্ত একসঙ্গে দেওয়া আছে:
 
-   ```sql
-   DELETE FROM student WHERE dept = 'CSE';  -- DML, chosen rows, can roll back
-   TRUNCATE TABLE student;                  -- DDL, all rows, structure stays
-   DROP TABLE student;                      -- DDL, table and structure gone
-   ```
+   - **DDL command** হতে হবে। DDL (Data Definition Language) হলো table-এর গঠন নিয়ে কাজ করা command: `CREATE`, `ALTER`, `DROP`, `TRUNCATE`। আর DML (Data Manipulation Language) row নিয়ে কাজ করে: `INSERT`, `UPDATE`, `DELETE`।
+   - **সব row** মুছবে।
+   - **Structure** থাকবে, মানে খালি table-এ আবার data ঢোকানো যাবে।
 
-   ![Tree chart of SQL command types: DDL (CREATE, DROP, ALTER, TRUNCATE), DML (INSERT, UPDATE, DELETE), TCL (COMMIT, SAVEPOINT, ROLLBACK), DQL (SELECT) and DCL (GRANT, REVOKE)](images/database-sql-command-types.webp)
-   *Notice that TRUNCATE sits under DDL while DELETE sits under DML.*
-   *Image: GeeksforGeeks*
+   ![শুরুতে 3টি row-এর table; DELETE-এর পর 2টি row, TRUNCATE-এর পর খালি table, DROP-এর পর কিছুই নেই](images/database-delete-truncate-drop-0001.svg)
+   *TRUNCATE-এর পর table খালি, কিন্তু আছে। DROP-এর পর table-ই নেই।*
 
-   Why the other options are wrong:
-   - **A) ALTER** – DDL that changes a table's structure: add, drop or modify a column, add a constraint. It does not remove rows.
-   - **C) DELETE** – removes rows, but it is **DML**, not DDL. It can use a WHERE clause, removes rows one at a time, fires DELETE triggers and can be rolled back.
-   - **D) DROP** – DDL that removes the whole table: data, structure, indexes and constraints.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   প্রতিটি option-কে তিনটি শর্তে মিলিয়ে দেখি:
 
-   | Feature | DELETE | TRUNCATE | DROP |
+   | Command | DDL? | সব row মোছে? | Structure থাকে? |
    |---|---|---|---|
-   | Language | DML | DDL | DDL |
-   | Removes | Selected or all rows | All rows | Whole table |
-   | WHERE clause | Yes | No | No |
-   | Structure kept | Yes | Yes | No |
-   | Speed | Slowest (row by row, fully logged) | Fast | Fast |
-   | Triggers fire | Yes | No | No |
-   | Resets identity/auto-increment | No | Yes | (table gone) |
-   | Rollback | Yes | In SQL Server/PostgreSQL inside a transaction; not in MySQL/Oracle (auto-commit) | Usually no |
+   | `ALTER` | হ্যাঁ | না | থাকে, তবে বদলায় |
+   | `TRUNCATE` | হ্যাঁ | হ্যাঁ | হ্যাঁ |
+   | `DELETE` | **না**, DML | `WHERE` ছাড়া দিলে হ্যাঁ | হ্যাঁ |
+   | `DROP` | হ্যাঁ | হ্যাঁ | **না** |
 
-   - SQL groups: DDL (CREATE, ALTER, DROP, TRUNCATE, RENAME, COMMENT), DML (INSERT, UPDATE, DELETE, MERGE), DQL (SELECT), DCL (GRANT, REVOKE), TCL (COMMIT, ROLLBACK, SAVEPOINT).
-   - In Oracle and MySQL every DDL statement does an implicit COMMIT.
-   - TRUNCATE fails on a table referenced by a foreign key (SQL Server, MySQL InnoDB) unless the constraint is removed or disabled.
-   - Trap: the exam often asks "which is DML?" – DELETE, not TRUNCATE.
+   তিনটি শর্তই মেলে শুধু **TRUNCATE**-এ।
+
+   `TRUNCATE` DDL কেন? সে একটি একটি row মোছে না। MySQL-এর manual বলে, কাজটি অনেকটা table `DROP` করে আবার `CREATE` করার মতো। তাই এটি দ্রুতও।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) `ALTER` column যোগ, বাদ বা বদল করে, row মোছে না।
+   - (C) `DELETE` সব row মুছতে পারে, কিন্তু এটি DML। প্রশ্নের "DDL" শব্দটিই একে বাদ দেয়।
+   - (D) `DROP` DDL, কিন্তু table-টাই তুলে দেয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | | `DELETE` | `TRUNCATE` |
+   |---|---|---|
+   | `WHERE` | চলে | চলে না |
+   | গতি | ধীর, একটি একটি row | দ্রুত |
+   | `DELETE` trigger চলে? | হ্যাঁ | না |
+   | `AUTO_INCREMENT` (MySQL) | আগের জায়গা থেকেই চলে | শুরুতে ফেরে |
+   | `ROLLBACK` | `COMMIT`-এর আগে করা যায় | Oracle, MySQL-এ যায় না |
+
+   - অন্য table-এর foreign key এই table-কে ধরে রাখলে MySQL (InnoDB) `TRUNCATE` করতে দেয় না।
+   - SQL Server ও PostgreSQL-এ transaction-এর ভেতরে `TRUNCATE` ফেরানো যায়।
 
    </blockquote>
    </details>
@@ -2473,38 +3420,51 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 0.** `SALARY > ALL (subquery)` is true only for a salary that is bigger than *every* salary returned by the subquery. The subquery returns all 10 salaries, including the row's own salary, and no number is bigger than itself, so no row qualifies.
+   **সঠিক উত্তর: (d) 0।** কোনো salary-ই তালিকার **সব** salary-র চেয়ে বড় হতে পারে না, কারণ তালিকায় সে নিজেও আছে।
 
-   The `ALL` operator compares one value with every value in a list. The condition holds only if it holds for each value in that list. So `x > ALL (list)` is the same as `x > MAX(list)`.
+   **আগে বেসিকটা বুঝি**
 
-   **Step-by-step trace**
+   Query-টি দুই ভাগে দেখি:
 
-   Step 1: The subquery `SELECT SALARY FROM EMPLOYEE` returns all 10 salaries. Say they are 10, 20, ..., 100 (all different and none NULL, as the question says).
+   - **ভেতরের query** (subquery): `SELECT SALARY FROM EMPLOYEE`। এটি 10 জনের 10টি salary-র একটি তালিকা দেয়।
+   - **বাইরের query**: প্রতিটি row ধরে শর্ত মেলায়, আর `COUNT(*)` গোনে কয়টি row টিকল।
 
-   Step 2: For each row, the outer query asks: is this salary bigger than all of 10, 20, ..., 100? That is the same as asking: is it bigger than 100?
+   প্রশ্নের আরও কয়েকটি শব্দ:
 
-   Step 3: Even the highest salary, 100, is not bigger than 100. So every row fails.
+   - **non-NULL**: সবার salary লেখা আছে, কোনোটি অজানা নয়।
+   - **UNIQUE**: কারও salary অন্য কারও সমান নয়।
+   - `> ALL (তালিকা)`: তালিকার **প্রতিটি** মানের চেয়ে বড় হতে হবে। মানে তালিকার সবচেয়ে বড় মানটিকেও ছাড়াতে হবে।
 
-   Step 4: `COUNT(*)` counts 0 rows.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong**
+   ধরি salary গুলো 10, 20, 30, ..., 100।
 
-   - **(a) 10** would need every row to pass the test; in fact none passes.
-   - **(b) 9** is the answer for `> ANY` (bigger than at least one salary), where only the lowest salary fails.
-   - **(c) 5** has no logical basis here.
+   ![10 থেকে 100 পর্যন্ত দশটি salary; 100-এর চেয়ে বড় কেউ নেই, তাই COUNT(*) = 0](images/database-greater-than-all-0064.svg)
+   *সবুজ দাগের ডান পাশে যেতে হলে 100-এর বেশি লাগবে, সেখানে কেউ নেই।*
 
-   **Remember for the exam**
+   - ধাপ ১: তালিকার সবচেয়ে বড় মান 100।
+   - ধাপ ২: যার salary 10, তার জন্য `10 > 100` মিথ্যা। 20 থেকে 90 পর্যন্ত সবাই একইভাবে বাদ।
+   - ধাপ ৩: যার salary 100, তার জন্যও `100 > 100` মিথ্যা। সমান মানে বড় নয়।
+   - ধাপ ৪: একটি row-ও টিকল না, তাই `COUNT(*)` = **0**।
 
-   | Expression | Means | True when |
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 10 হতো যদি সবাই শর্ত মানত, যেমন `>= ANY` লিখলে।
+   - (b) 9 হতো `> ANY` লিখলে, কারণ তখন সবচেয়ে ছোটটি ছাড়া সবাই টেকে।
+   - (c) 5 হওয়ার কোনো কারণ নেই, এখানে অর্ধেক বাছার শর্ত নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   n টি আলাদা salary থাকলে, একই table-এর সঙ্গে তুলনায়:
+
+   | শর্ত | মানে | কয়টি row (n = 10) |
    |---|---|---|
-   | `x > ALL (list)` | greater than every value | `x > MAX(list)` |
-   | `x > ANY (list)` | greater than at least one value | `x > MIN(list)` |
-   | `x < ALL (list)` | smaller than every value | `x < MIN(list)` |
-   | `x < ANY (list)` | smaller than at least one value | `x < MAX(list)` |
-   | `x = ANY (list)` | equal to some value | same as `IN` |
-   | `x <> ALL (list)` | different from every value | same as `NOT IN` |
+   | `> ALL` | সবচেয়ে বড়টির চেয়ে বড় | 0 |
+   | `>= ALL` | সবচেয়ে বড়টি নিজে | 1 |
+   | `> ANY` | সবচেয়ে ছোটটির চেয়ে বড় | n − 1 = 9 |
+   | `>= ANY` | অন্তত একটির সমান বা বড় | n = 10 |
 
-   - With 10 unique salaries: `> ALL` gives 0, `> ANY` gives 9, `>= ALL` gives 1, `>= ANY` gives 10.
+   - `= ANY` মানে `IN`, `<> ALL` মানে `NOT IN`।
 
    </blockquote>
    </details>
@@ -2524,42 +3484,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) prints 50.** In Oracle, `ROUND(n, d)` with a **negative** `d` rounds to the *left* of the decimal point. `-1` means "round to the nearest ten", and 45.926 is nearer to 50 than to 40.
+   **সঠিক উত্তর: (d) prints 50।** `-1` মানে "কাছের দশকে নাও", আর 45.926 থেকে 50 বেশি কাছে, 40 নয়।
 
-   `ROUND(n, d)` rounds the number `n` to `d` places:
+   **আগে বেসিকটা বুঝি**
 
-   - `d > 0`: digits after the decimal point are kept, e.g. `ROUND(45.926, 2) = 45.93`.
-   - `d = 0` (or left out): rounds to a whole number, e.g. `ROUND(45.926) = 46`.
-   - `d < 0`: rounds to tens, hundreds and so on, e.g. `ROUND(45.926, -1) = 50`.
+   Statement-টি ভেঙে দেখি:
 
-   **Step-by-step**
+   - `ROUND(সংখ্যা, d)`: সংখ্যাটিকে কাছাকাছি একটি সহজ সংখ্যায় নেয়। কতটা সূক্ষ্ম হবে তা বলে `d`।
+   - `FROM DUAL`: `DUAL` হলো Oracle-এর এক row-এর ছোট্ট একটি table। কোনো আসল table ছাড়া শুধু হিসাব দেখতে এটি লাগে।
 
-   Step 1: `-1` points at the tens place. The tens digit of 45.926 is 4.
+   `d`-এর তিন অবস্থা:
 
-   Step 2: Look at the digit to its right, the units digit: 5.
+   | `d` | কোথায় round হয় | উদাহরণ |
+   |---|---|---|
+   | ধনাত্মক | দশমিকের **ডানে** `d` ঘর থাকে | `ROUND(45.926, 2)` = 45.93 |
+   | 0 | পূর্ণ সংখ্যায় | `ROUND(45.926, 0)` = 46 |
+   | ঋণাত্মক | দশমিকের **বাঁয়ে**: -1 দশক, -2 শতক | `ROUND(45.926, -1)` = 50 |
 
-   Step 3: 5 or more means round up, so 40 becomes 50. All digits to the right become 0.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   `DUAL` is Oracle's built-in one-row dummy table, used when you just want to calculate a value. So the statement is legal and prints 50.
+   - ধাপ ১: `d = -1`, তাই উত্তর হবে দশের গুণিতক: 10, 20, 30, 40, 50...
+   - ধাপ ২: 45.926 আছে 40 আর 50-এর মাঝখানে।
+   - ধাপ ৩: 40 থেকে দূরত্ব 45.926 − 40 = 5.926। 50 থেকে দূরত্ব 50 − 45.926 = 4.074।
+   - ধাপ ৪: 50 বেশি কাছে, তাই ফল **50**।
 
-   **Why the other options are wrong**
+   সহজ নিয়ম: দশকের ডান পাশের অঙ্কটি দেখুন। এখানে সেটি 5। 5 বা বেশি হলে দশক এক বাড়ে, তাই 40 হয় 50।
 
-   - **a) is illegal:** a negative second argument is allowed and documented by Oracle.
-   - **b) prints garbage:** `ROUND` is a well-defined function; it gives an exact result.
-   - **c) prints 045.926:** `ROUND` never adds leading zeros or keeps all the decimals.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
+   - (a) ঋণাত্মক `d` দেখে ভুল মনে হয়, কিন্তু Oracle এটি মানে।
+   - (b) `ROUND` সব সময় নির্দিষ্ট ফল দেয়, এলোমেলো কিছু ছাপে না।
+   - (c) 045.926 মানে সংখ্যাটি round-ই হয়নি, উল্টো সামনে 0 বসেছে। `ROUND` তা করে না।
 
-   | Expression | Result |
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Expression | ফল |
    |---|---|
-   | `ROUND(45.926, 2)` | 45.93 |
-   | `ROUND(45.926, 0)` | 46 |
-   | `ROUND(45.926, -1)` | 50 |
-   | `ROUND(45.926, -2)` | 0 |
+   | `ROUND(45.926, -2)` | 0 (45.926 থেকে 100-এর চেয়ে 0 কাছে) |
    | `TRUNC(45.926, 2)` | 45.92 |
    | `TRUNC(45.926, -1)` | 40 |
 
-   - `TRUNC` just cuts digits off; it never rounds up.
+   - `ROUND` কাছেরটিতে যায়, `TRUNC` শুধু কেটে ফেলে, কখনো বাড়ায় না।
 
    </blockquote>
    </details>
@@ -2581,9 +3546,11 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) Finds the name and ID of employees who get more than the average salary of his own department.** The inner query uses `Parent.department`, a value from the outer row, so the average is calculated again for each employee's own department.
+   **সঠিক উত্তর: (c) Finds the name and ID of employees who get more than average salaries of his own department.** যাদের salary নিজের department-এর গড়ের চেয়ে বেশি, query-টি তাদের খুঁজে বের করে।
 
-   This is a **correlated subquery**: a subquery that uses a column from the outer query. It cannot run on its own; it runs once for every row the outer query looks at. (The printed query has small typing errors, such as `Parent department` for `Parent.department`; the intended meaning is clear.)
+   **আগে বেসিকটা বুঝি**
+
+   ছাপার ছোটখাটো ভুল (যেমন `Parent department`, শেষের comma) ঠিক করে লিখলে query-টি এমন:
 
    ```sql
    SELECT employee_number, name
@@ -2593,33 +3560,41 @@
                     WHERE  department = Parent.department);
    ```
 
-   For each employee row (called `Parent`):
+   - `employees AS Parent`: বাইরের table-টির ডাকনাম দেওয়া হলো **Parent**। এমন ডাকনামকে **alias** বলে।
+   - ভেতরের `SELECT AVG(salary)`: একটি গড় salary বের করে। Query-র ভেতরের এই query-র নাম **subquery**।
+   - `department = Parent.department`: আসল চাবি এটি। বাইরে যে employee-কে দেখা হচ্ছে, গড় হবে শুধু **তার** department-এর লোকদের নিয়ে।
 
-   Step 1: Take that employee's department, for example "IT".
+   ভেতরের query বাইরের row-এর মান ব্যবহার করছে। এমন subquery-কে বলে **correlated subquery**।
 
-   Step 2: The inner query finds the average salary of the IT department only.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Step 3: If this employee's salary is higher than that average, the row is kept.
+   চারজন employee দিয়ে দেখি:
 
-   ![Flow of a correlated subquery: GET a candidate row from the outer query, EXECUTE the inner query using that row's value, USE the inner result to keep or reject the row, then repeat](images/database-correlated-subquery-flow.webp)
-   *Figure: How a correlated subquery runs — get, execute, use, repeat for every outer row. Source: GeeksforGeeks.*
+   ![প্রতিটি employee-র salary নিজের dept-এর গড়ের সঙ্গে তুলনা: IT-এর গড় 40, HR-এর গড় 24; Rina ও Mitu থাকে](images/database-correlated-own-dept-average-0066.svg)
+   *একই রঙের row একই department-এর। Mitu-কে দেখুন: 28 কম মনে হলেও HR-এ সে গড়ের উপরে।*
 
-   **Why the other options are wrong**
+   - ধাপ ১: Rina IT-এর। IT-এর গড় (50 + 30) / 2 = 40। `50 > 40` সত্য, Rina থাকবে।
+   - ধাপ ২: Karim-ও IT-এর। `30 > 40` মিথ্যা, বাদ।
+   - ধাপ ৩: Mitu HR-এর। HR-এর গড় (28 + 20) / 2 = 24। `28 > 24` সত্য, থাকবে।
+   - ধাপ ৪: Jamal-এর `20 > 24` মিথ্যা, বাদ।
 
-   - **a)** "more than average" (company-wide average) would need a plain subquery `(SELECT AVG(salary) FROM employees)` with no link to the outer row.
-   - **b)** "average of all departments' salaries" is again one single average for everyone; the department filter makes it per department.
-   - **d) None** is wrong because option c describes the query exactly.
+   প্রত্যেকের তুলনা হলো **নিজের** department-এর গড়ের সঙ্গে। এটাই (c)।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | | Simple (non-correlated) subquery | Correlated subquery |
+   - (a) শুধু "গড়ের বেশি" বললে বোঝায় পুরো company-র গড়। তখন ভেতরের query-তে `WHERE department = ...` থাকত না।
+   - (b) সব department মিলিয়ে একটি গড় ধরা হয়নি, প্রতিটির গড় আলাদা।
+   - (d) (c) পুরোপুরি মিলে যায়, তাই None নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | | সাধারণ subquery | Correlated subquery |
    |---|---|---|
-   | Uses outer column? | No | Yes |
-   | Runs | once | once per outer row |
-   | Can run alone? | Yes | No |
-   | Speed | faster | slower |
+   | বাইরের column ব্যবহার করে? | না | হ্যাঁ |
+   | কতবার চলে (ধারণাগতভাবে) | একবার | বাইরের প্রতি row-এর জন্য একবার |
+   | একা চালানো যায়? | হ্যাঁ | না |
 
-   - `EXISTS` / `NOT EXISTS` are usually written with correlated subqueries.
+   - `EXISTS` ও `NOT EXISTS` সাধারণত correlated subquery দিয়েই লেখা হয়।
 
    </blockquote>
    </details>
@@ -2636,36 +3611,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 200.** `ROUND(n, -2)` rounds to the nearest **hundred**. 232.420 lies between 200 and 300 and is closer to 200, so the result is 200.
+   **সঠিক উত্তর: (b) 200।** `-2` মানে কাছের শতকে নেওয়া, আর 232.420-এর কাছের শতক 200।
 
-   When the second argument of `ROUND` is negative, rounding happens to the *left* of the decimal point: `-1` = nearest ten, `-2` = nearest hundred, `-3` = nearest thousand. `AS Round_Value` only gives the result column a name (an *alias*).
+   **আগে বেসিকটা বুঝি**
 
-   **Step-by-step**
+   `ROUND(232.420, -2)`-এ দুটি জিনিস আছে:
 
-   Step 1: `-2` points at the hundreds digit of 232.420, which is 2.
+   - `232.420` = যে সংখ্যাটিকে round করব।
+   - `-2` = কোন ঘরে round করব। **Minus** থাকলে দশমিকের বাঁ দিকে যেতে হয়।
 
-   Step 2: Check the next digit to the right (the tens digit): 3.
+   | দ্বিতীয় সংখ্যা | কাছের কোনটিতে যাবে | ফল |
+   |---|---|---|
+   | `1` | দশমিকের পর 1 ঘর | 232.4 |
+   | `0` | পূর্ণ সংখ্যা | 232 |
+   | `-1` | দশক (10-এর গুণিতক) | 230 |
+   | `-2` | শতক (100-এর গুণিতক) | **200** |
 
-   Step 3: 3 is less than 5, so we round down. The hundreds digit stays 2 and everything after it becomes 0.
+   `AS Round Value` শুধু result-এর column-টির একটি নাম দেয়। এমন নামকে **alias** বলে।
 
-   Result: **200**.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong**
+   - ধাপ ১: `-2`, তাই ফল হবে 100, 200, 300-এর মতো সংখ্যা।
+   - ধাপ ২: 232.420 আছে 200 আর 300-এর মাঝখানে।
+   - ধাপ ৩: 200 থেকে দূরত্ব 32.42, আর 300 থেকে দূরত্ব 67.58।
+   - ধাপ ৪: 200 কাছে, তাই ফল **200**।
 
-   - **(a) 240** is not a multiple of 100, so it cannot be a result of rounding to hundreds. Even rounding to tens, `ROUND(232.42, -1)`, gives 230, not 240.
-   - **(c) 233** would come from `CEIL(232.42)` (round up to a whole number). Even `ROUND(232.420, 0)` gives 232, not 233.
-   - **(d) Syntax error:** a negative second argument is valid in Oracle, MySQL and SQL Server. (The alias needs no quotes only if written as one word, such as `Round_Value`.)
+   অঙ্ক দেখে করলে: শতকের ডানের অঙ্ক 3, যা 5-এর কম। তাই শতক 2-ই থাকে, পরের সব অঙ্ক 0।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Expression | Result |
-   |---|---|
-   | `ROUND(232.420, 1)` | 232.4 |
-   | `ROUND(232.420)` | 232 |
-   | `ROUND(232.420, -1)` | 230 |
-   | `ROUND(232.420, -2)` | 200 |
-   | `ROUND(250, -2)` | 300 (5 rounds up) |
-   | `CEIL(232.42)` / `FLOOR(232.42)` | 233 / 232 |
+   - (a) 240 শতকের গুণিতক নয়। দশকে round করলেও 230 হতো, 240 নয়।
+   - (c) 233 পাওয়া যায় `CEIL(232.42)` দিলে, যা সব সময় উপরের পূর্ণ সংখ্যায় যায়।
+   - (d) ঋণাত্মক সংখ্যা দেওয়া ভুল নয়, SQL এটি মানে। তবে সত্যি চালাতে গেলে alias-এ ফাঁকা থাকলে চলবে না, লিখতে হবে `Round_Value` বা quote দিয়ে `"Round Value"`। প্রশ্ন সেটি ছাপার বিষয় ধরে `ROUND`-এর ফলই জানতে চেয়েছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - দ্বিতীয় সংখ্যা ধনাত্মক হলে দশমিকের ডানে, ঋণাত্মক হলে বাঁয়ে round হয়।
+   - ঠিক মাঝখানে হলে উপরে যায়: `ROUND(250, -2)` = 300।
+   - `CEIL(232.42)` = 233, `FLOOR(232.42)` = 232।
+   - `TRUNC(232.42, -1)` = 230, শুধু কেটে ফেলে।
 
    </blockquote>
    </details>
@@ -2686,38 +3670,48 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c. 9.** `SALARY > ANY (subquery)` is true when a salary is bigger than **at least one** salary in the list. Every salary except the smallest one is bigger than the smallest, so 9 of the 10 rows pass.
+   **সঠিক উত্তর: (c) 9।** সবচেয়ে কম salary-র জন ছাড়া বাকি 9 জনই অন্তত একজনের চেয়ে বেশি পান।
 
-   The `ANY` operator (also called `SOME`) compares a value with each value in a list, and it is true if the comparison is true for at least one of them. So `x > ANY (list)` is the same as `x > MIN(list)`.
+   **আগে বেসিকটা বুঝি**
 
-   **Step-by-step trace**
+   - `SELECT SALARY FROM EMPLOYEE` (ভেতরের query) দেয় 10টি salary-র তালিকা।
+   - `> ANY (তালিকা)` মানে তালিকার **অন্তত একটি** মানের চেয়ে বড় হলেই চলে। সবচেয়ে সহজে হারানো যায় সবচেয়ে ছোট মানটিকে। তাই `> ANY` মানে দাঁড়ায় "সবচেয়ে ছোটটির চেয়ে বড়"।
+   - `COUNT(*)` গোনে কয়টি row শর্ত মানল।
+   - UNIQUE মানে সব salary আলাদা, non-NULL মানে কারও salary খালি নেই।
 
-   Step 1: The subquery returns all 10 salaries. Since they are unique and not NULL, say they are 10, 20, ..., 100.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Step 2: For each row ask: is this salary bigger than at least one value in the list? That is: is it bigger than 10?
+   ধরি salary গুলো 10, 20, 30, ..., 100। সবচেয়ে ছোট 10।
 
-   Step 3: Salary 10 is not bigger than 10 (and not bigger than any other value), so it fails. Salaries 20 to 100 all pass.
-
-   Step 4: `COUNT(*)` = 9.
-
-   **Why the other options are wrong**
-
-   - **a. 0** is the answer for `> ALL`, where a value must beat every salary, including its own.
-   - **b. 5** would need a condition like "above the median"; `ANY` does not do that.
-   - **d. 10** would need even the smallest salary to pass; it cannot be bigger than itself or the others.
-
-   **Remember for the exam**
-
-   | Expression | Means | True when |
+   | Row-এর salary | অন্তত একটির চেয়ে বড়? | টিকল? |
    |---|---|---|
-   | `x > ALL (list)` | greater than every value | `x > MAX(list)` |
-   | `x > ANY (list)` | greater than at least one value | `x > MIN(list)` |
-   | `x < ALL (list)` | smaller than every value | `x < MIN(list)` |
-   | `x < ANY (list)` | smaller than at least one value | `x < MAX(list)` |
-   | `x = ANY (list)` | equal to some value | same as `IN` |
-   | `x <> ALL (list)` | different from every value | same as `NOT IN` |
+   | 10 | কারও চেয়ে বড় নয় (`10 > 10` মিথ্যা) | না |
+   | 20 | 10-এর চেয়ে বড় | হ্যাঁ |
+   | 30 | 10 আর 20-এর চেয়ে বড় | হ্যাঁ |
+   | ... | ... | হ্যাঁ |
+   | 100 | বাকি সবার চেয়ে বড় | হ্যাঁ |
 
-   - With 10 unique salaries: `> ANY` = 9, `> ALL` = 0, `>= ANY` = 10, `>= ALL` = 1.
+   - ধাপ ১: 10 জনের মধ্যে বাদ পড়ল মাত্র 1 জন, সবচেয়ে কম salary যার।
+   - ধাপ ২: টিকল 10 − 1 = 9 জন।
+   - ধাপ ৩: `COUNT(*)` ছাপবে **9**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 0 হতো `> ALL` লিখলে, কারণ তখন সবার চেয়ে বড় হতে হতো, নিজের চেয়েও।
+   - (b) 5 হওয়ার মতো অর্ধেক বাছার কোনো শর্ত এখানে নেই।
+   - (d) 10 হতো `>= ANY` লিখলে, কারণ তখন সবচেয়ে ছোটটিও নিজের সমান বলে টিকত।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | শর্ত | সহজ মানে | 10টি আলাদা salary-তে ফল |
+   |---|---|---|
+   | `> ANY` | সবচেয়ে ছোটটির চেয়ে বড় | 9 |
+   | `> ALL` | সবচেয়ে বড়টির চেয়ে বড় | 0 |
+   | `< ANY` | সবচেয়ে বড়টির চেয়ে ছোট | 9 |
+   | `< ALL` | সবচেয়ে ছোটটির চেয়ে ছোট | 0 |
+
+   - `SOME` আর `ANY` একই জিনিস।
+   - `= ANY` মানে `IN`।
 
    </blockquote>
    </details>
@@ -2739,33 +3733,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 0.** `SALARY > ALL (...)` keeps a row only if its salary is bigger than *every* salary in the table. The list also contains that row's own salary, and no value is bigger than itself, so no row passes and `COUNT(*)` returns 0.
+   **সঠিক উত্তর: (a) 0।** নিজের চেয়ে বড় কেউ হতে পারে না, আর তালিকায় প্রত্যেকে নিজেও আছে, তাই একজনও টেকে না।
 
-   **How `ALL` works:** `x > ALL (list)` is true only when the comparison is true for each value in the list. That is the same as `x > MAX(list)`.
+   **আগে বেসিকটা বুঝি**
 
-   **Step-by-step trace**
+   Query-টির তিনটি অংশ:
 
-   Step 1: The subquery `SELECT SALARY FROM programmer` returns all 10 salaries (unique, no NULLs). Call them 1 to 10 for simplicity.
+   - `(SELECT SALARY FROM programmer)`: 10 জন programmer-এর 10টি salary-র তালিকা।
+   - `SALARY > ALL (...)`: এই row-এর salary তালিকার **সবগুলোর** চেয়ে বড় হতে হবে। একটির কাছেও হারলে বা সমান হলে শর্ত মিথ্যা।
+   - `COUNT(*)`: যারা টিকল তাদের সংখ্যা।
 
-   Step 2: For each row ask: is the salary greater than all of 1, 2, ..., 10? In other words, is it greater than 10?
+   স্কুলের পরীক্ষার কথা ভাবুন। "যে **সবার** চেয়ে বেশি পেয়েছে, নিজের চেয়েও", এমন কাউকে পাওয়া যাবে? প্রথম হওয়া ছাত্রও নিজের চেয়ে বেশি পায়নি।
 
-   Step 3: The largest salary, 10, is equal to 10, not greater. Every other salary is even smaller. So all 10 rows fail.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Step 4: `COUNT(*)` counts 0 rows.
+   ছোট করে দেখি, যেন salary 3টি: 10, 20, 30।
 
-   **Why the other options are wrong**
+   | salary | > 10? | > 20? | > 30? | সবগুলো সত্য? |
+   |---|---|---|---|---|
+   | 10 | না | না | না | না |
+   | 20 | হ্যাঁ | না | না | না |
+   | 30 | হ্যাঁ | হ্যাঁ | **না** | না |
 
-   - **(b) 5** has no basis; `ALL` does not compare with an average or median.
-   - **(c) 9** is the answer to the twin question with `> ANY` (bigger than the minimum).
-   - **(d) 10** would mean every row beats every salary, which is impossible.
+   - ধাপ ১: প্রতিটি row অন্তত নিজের কাছে এসে আটকে যায়, কারণ `x > x` কখনো সত্য নয়।
+   - ধাপ ২: 3টির জায়গায় 10টি row হলেও একই ঘটনা।
+   - ধাপ ৩: টিকল 0টি row, তাই output **0**।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - `> ALL` = greater than the maximum → here 0 rows.
-   - `> ANY` / `> SOME` = greater than the minimum → here 9 rows.
-   - `>= ALL` → 1 row (the maximum itself).
-   - `= ANY` is the same as `IN`; `<> ALL` is the same as `NOT IN`.
-   - If the subquery returns an empty list, `> ALL` is true for every row and `> ANY` is false for every row.
+   - (b) 5 পেতে হলে অর্ধেক row টিকতে হতো, এমন কোনো শর্ত নেই।
+   - (c) 9 হলো `> ANY` লিখলে যে উত্তর হতো। `ALL` আর `ANY` গুলিয়ে ফেললে এই ভুল হয়।
+   - (d) 10 মানে সবাই সবার চেয়ে বড়, যা অসম্ভব।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `> ALL` = সবচেয়ে বড়টিকে ছাড়াতে হবে, এখানে 0টি row।
+   - `>= ALL` = সবচেয়ে বড়টি নিজে, এখানে 1টি row।
+   - `> ANY` = সবচেয়ে ছোটটিকে ছাড়ালেই হয়, এখানে 9টি row।
+   - `<> ALL` মানে `NOT IN`।
+   - Subquery খালি তালিকা দিলে `> ALL` সব row-এর জন্য সত্য, আর `> ANY` মিথ্যা।
 
    </blockquote>
    </details>
@@ -2788,34 +3794,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b. `SELECT COUNT(*) FROM Delivery Record`** gives 4, which is the largest of the four results (the others give 2, 3 and 3).
+   **সঠিক উত্তর: (b) SELECT COUNT (\*) FROM Delivery Record।** এটি table-এর row গোনে আর 4 দেয়। বাকি তিনটি দেয় 2, 3 আর 3।
 
-   Each option uses an **aggregate function**: a function that takes many rows and returns one value. Let us work out each one from the table.
+   **আগে বেসিকটা বুঝি**
 
-   | Option | What it does | Rows used | Result |
-   |---|---|---|---|
-   | a. `AVG(Quantity)` for F101 | average quantity of F101 | 3 and 1 | (3 + 1) / 2 = **2** |
-   | b. `COUNT(*)` | number of rows | all 4 rows | **4** |
-   | c. `SUM(Quantity)` on 2021-03-16 | total quantity on that date | 1 and 2 | 1 + 2 = **3** |
-   | d. `MAX(Quantity)` | biggest quantity | 3, 2, 1, 2 | **3** |
+   চারটি option-এই একটি করে **aggregate function** আছে। এরা অনেক row নিয়ে একটি মাত্র মান দেয়:
 
-   So option b, with 4, is the largest.
+   | Function | কী করে |
+   |---|---|
+   | `AVG(Quantity)` | Quantity-র গড় |
+   | `COUNT(*)` | কয়টি row আছে তা গোনে, ভেতরের মান দেখে না |
+   | `SUM(Quantity)` | Quantity-র যোগফল |
+   | `MAX(Quantity)` | সবচেয়ে বড় Quantity |
 
-   **Why the other options are wrong**
+   `WHERE` থাকলে আগে শর্ত মেলা row গুলো বাছা হয়, তারপর function চলে।
 
-   - **a.** The average of F101's quantities is only 2.
-   - **c.** Only two rows have the date 2021-03-16, and their quantities add up to 3.
-   - **d.** The biggest single quantity in the table is 3.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   (The printed column names, like `Product No.` and `Delivery Record` with a space, would need quotes or underscores in real SQL; the intended meaning is clear.)
+   - ধাপ ১ (option a): `F101`-এর row দুটি, Quantity 3 আর 1। গড় = (3 + 1) / 2 = **2**।
+   - ধাপ ২ (option b): table-এ মোট row 4টি। `COUNT(*)` = **4**।
+   - ধাপ ৩ (option c): 2021-03-16 তারিখের row দুটি, Quantity 1 আর 2। যোগফল = 1 + 2 = **3**।
+   - ধাপ ৪ (option d): Quantity গুলো 3, 2, 1, 2। সবচেয়ে বড় = **3**।
+   - ধাপ ৫: 2, 4, 3, 3-এর মধ্যে সবচেয়ে বড় 4। তাই উত্তর (b)।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - `COUNT(*)` counts all rows, including rows with NULLs.
-   - `COUNT(col)` counts only non-NULL values of `col`.
-   - `SUM`, `AVG`, `MAX`, `MIN` ignore NULL values.
-   - `AVG` = `SUM / COUNT` of the non-NULL values.
-   - Aggregate functions cannot be used in `WHERE`; filter groups with `HAVING`.
+   - (a) গড় মাত্র 2। যোগফল ধরে 4 ভাবলে ভুল হবে।
+   - (c) শুধু এক দিনের যোগফল, তাই 3। সব row-এর যোগফল হলে 8 হতো।
+   - (d) সবচেয়ে বড় একক Quantity 3।
+
+   (প্রশ্নে table-এর নাম `Delivery Record`-এ ফাঁকা আছে, আর column-এর নামও একেক জায়গায় একেক রকম ছাপা। সত্যিকারের SQL-এ ফাঁকা থাকা নাম quote-এ দিতে হয়।)
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `COUNT(*)` সব row গোনে, `NULL` থাকলেও।
+   - `COUNT(column)` শুধু যেখানে মান আছে সেগুলো গোনে।
+   - `SUM`, `AVG`, `MAX`, `MIN` `NULL` বাদ দিয়ে হিসাব করে।
+   - তারিখ আর লেখা single quote-এর ভেতরে লিখতে হয়।
 
    </blockquote>
    </details>
@@ -2835,36 +3850,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d. 64.** Listing tables in `FROM` with commas and no join condition makes a **Cartesian product** (cross join), so the row count is $n \times n \times n = n^3$. With the 4-row Employee table this question uses, $4^3 = 64$.
+   **সঠিক উত্তর: (d) 64।** 4টি row-এর table নিজের সঙ্গে তিনবার জুড়লে row হয় 4 × 4 × 4 = 64টি।
 
-   A **Cartesian product** pairs every row of one table with every row of another. If table A has *m* rows and table B has *n* rows, `A, B` gives $m \times n$ rows. Adding a third table multiplies again.
+   **আগে বেসিকটা বুঝি**
 
-   **Step-by-step**
+   প্রশ্নে Employee table-টি এখানে ছাপা নেই। উত্তর 64 থেকে বোঝা যায় মূল table-এ **4টি row** ছিল, আমরা সেটাই ধরে নিচ্ছি।
 
-   Step 1: `Employee, Employee` → 4 × 4 = 16 combined rows.
+   `FROM`-এর পরে comma দিয়ে একাধিক table লিখলে, আর মেলানোর কোনো শর্ত না দিলে, database প্রথম table-এর **প্রতিটি** row-এর সঙ্গে দ্বিতীয় table-এর **প্রতিটি** row জোড়া দেয়। এর নাম **Cartesian product** বা cross join।
 
-   Step 2: Adding the third `Employee` → 16 × 4 = 64 rows.
+   জামা-প্যান্টের মতো ভাবুন: 4টি জামা আর 4টি প্যান্ট থাকলে 4 × 4 = 16 রকমে পরা যায়।
 
-   Step 3: There is no `WHERE` clause, so no row is removed. `COUNT(*)` = **64**.
+   ![e1-এর 4টি row, e1 ও e2 জুড়ে 16টি, e3 জুড়ে 64টি row](images/database-self-cartesian-product-0071.svg)
+   *প্রতি ধাপে row-এর সংখ্যা 4 গুণ হচ্ছে।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: `Employee, Employee` থেকে 4 × 4 = 16টি row।
+   - ধাপ ২: তৃতীয় `Employee` জুড়লে 16 × 4 = 64টি row।
+   - ধাপ ৩: `WHERE` নেই, তাই কোনো row বাদ যায় না।
+   - ধাপ ৪: `COUNT(*)` = **64**।
+
+   সত্যি চালাতে গেলে একই table-কে আলাদা ডাকনাম (**alias**) দিতে হয়, নইলে MySQL-এর মতো database error দেয় ("Not unique table/alias"):
 
    ```sql
-   SELECT COUNT(*) FROM Employee e1, Employee e2, Employee e3;  -- 4 * 4 * 4 = 64
+   SELECT COUNT(*) FROM Employee e1, Employee e2, Employee e3;
    ```
 
-   (The table itself is not printed with this question; the answer key assumes 4 rows. Also, most real databases need different *aliases* such as `e1, e2, e3` when the same table is listed more than once.)
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Why the other options are wrong**
+   - (a) 4 হলো শুধু একটি table-এর row।
+   - (b) 27 = 3 × 3 × 3, table-এ 3টি row থাকলে এটি হতো।
+   - (c) 32 = 4 × 8, একই সংখ্যাকে তিনবার গুণ করে 32 পাওয়া যায় না।
 
-   - **a. 4** is the row count of one Employee table alone.
-   - **b. 27** would be the answer only if the table had 3 rows ($3^3$).
-   - **c. 32** is not a cube of any whole number, so it cannot come from a three-way product of one table.
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   **Remember for the exam**
-
-   - `FROM A, B` (no condition) = `A CROSS JOIN B` → rows = rows(A) × rows(B).
-   - Columns in a Cartesian product = columns(A) + columns(B).
-   - A table with *n* rows joined with itself *k* times gives $n^k$ rows.
-   - Adding a join condition in `WHERE` turns the product into an inner join.
+   - m row আর n row-এর table-এর Cartesian product-এ m × n টি row।
+   - n row-এর table-কে k বার লিখলে $n^k$ টি row।
+   - Column কিন্তু যোগ হয়: 3 column আর 2 column মিলে 5 column।
+   - `FROM A, B` আর `A CROSS JOIN B` একই কথা। মেলানোর শর্ত দিলে সেটি inner join হয়।
 
    </blockquote>
    </details>
@@ -2887,33 +3910,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) `SELECT COUNT(*) FROM Delivery Record`** returns 4, the largest value; the other three queries return 2, 3 and 3.
+   **সঠিক উত্তর: (b) SELECT COUNT (\*) FROM Delivery Record।** Table-এ 4টি row আছে, তাই এটি 4 দেয়, যা চারটির মধ্যে সবচেয়ে বড়।
 
-   All four options use **aggregate functions**, which turn many rows into one value. Work out each one from the table:
+   **আগে বেসিকটা বুঝি**
 
-   | Option | Rows it uses | Calculation | Result |
+   এই table-এর প্রতিটি row একটি করে delivery: কোন product, কবে, কয়টি।
+
+   - `F101`, `H201` হলো product-এর id।
+   - `Quantity` হলো সেই delivery-তে কয়টি জিনিস গেছে।
+
+   দুটি জিনিস গুলিয়ে ফেলবেন না: **কয়টি row** (`COUNT(*)`) আর **জিনিসের মোট সংখ্যা** (`SUM(Quantity)`)। প্রথমটি delivery গোনে, দ্বিতীয়টি জিনিস গোনে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রতিটি query কোন row ধরে আর কী পায়:
+
+   | Option | কোন Quantity ধরল | হিসাব | ফল |
    |---|---|---|---|
-   | a) `AVG(Quantity)` where Product id = 'F101' | 3, 1 | (3 + 1) / 2 | **2** |
-   | b) `COUNT(*)` | all 4 rows | count rows | **4** |
-   | c) `SUM(Quantity)` where Date = '2020-10-16' | 1, 2 | 1 + 2 | **3** |
-   | d) `MAX(Quantity)` | 3, 2, 1, 2 | largest | **3** |
+   | (a) `AVG`, F101 | 3, 1 | (3 + 1) ÷ 2 | 2 |
+   | (b) `COUNT(*)` | মান লাগে না, row গোনে | 4টি row | **4** |
+   | (c) `SUM`, 2020-10-16 | 1, 2 | 1 + 2 | 3 |
+   | (d) `MAX` | 3, 2, 1, 2 | সবচেয়ে বড় | 3 |
 
-   4 is greater than 3, 3 and 2, so option b wins.
+   4 সবচেয়ে বড়, তাই উত্তর (b)।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **a)** F101 has quantities 3 and 1, whose average is only 2.
-   - **c)** The two rows dated 2020-10-16 add up to just 3.
-   - **d)** The largest single quantity is 3.
+   - (a) F101-এর দুই delivery-র গড় 2।
+   - (c) 2020-10-16 তারিখে গেছে 1 + 2 = 3টি জিনিস।
+   - (d) এক delivery-তে সবচেয়ে বেশি গেছে 3টি।
 
-   (Names like `Delivery Record` and `Product id` contain spaces; real SQL would need quotes or underscores, but the meaning is clear.)
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   **Remember for the exam**
-
-   - `COUNT(*)` counts every row; `COUNT(column)` skips NULLs; `COUNT(DISTINCT column)` counts different values.
-   - `SUM`, `AVG`, `MIN`, `MAX` ignore NULLs.
-   - `WHERE` filters rows **before** aggregation; `HAVING` filters groups **after** aggregation.
-   - Without `GROUP BY`, an aggregate query returns exactly one row.
+   - `COUNT(*)` সব row গোনে, `COUNT(column)` ওই column-এ `NULL` থাকা row বাদ দেয়।
+   - `COUNT(DISTINCT column)` আলাদা আলাদা মান গোনে। এখানে `COUNT(DISTINCT Product id)`-এর ধারণা = 2 (F101, H201)।
+   - `GROUP BY` না থাকলে aggregate query একটি মাত্র row ফেরত দেয়।
+   - `WHERE` আগে row বাছে, তারপর `SUM` বা `AVG` হয়।
 
    </blockquote>
    </details>
@@ -2940,45 +3972,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) 2.** The `WHERE work_hour > 6` filter removes the only row of id 3 (6 hours), so only ids 1 and 2 are left, and `GROUP BY id` makes one output row for each of them.
+   **সঠিক উত্তর: (c) 2।** `WHERE` id 3-এর একমাত্র row-টি বাদ দেয়, তাই result-এ থাকে শুধু id 1 আর id 2।
 
-   SQL runs the parts of this query in a fixed order: first `FROM`, then `WHERE` (filter rows), then `GROUP BY` (make groups), and last `SELECT` (show one row per group).
+   **আগে বেসিকটা বুঝি**
 
-   **Step-by-step trace**
+   Table-এ লেখা আছে কোন employee (`id`) কোন দিন কত ঘণ্টা কাজ করেছে। Query-র অংশগুলো:
 
-   Step 1 — `WHERE work_hour > 6` keeps rows with more than 6 hours:
+   - `Where Work hour>6`: শুধু সেই row রাখো যেখানে 6-এর **বেশি** ঘণ্টা। ঠিক 6 হলে চলবে না।
+   - `Group BY ID`: একই id-র row গুলো এক দল করো।
+   - `sum(work_hour)`: প্রতিটি দলের ঘণ্টার যোগফল।
 
-   | id | Work_hour | Kept? |
-   |---|---|---|
-   | 1 | 8 | yes |
-   | 1 | 8 | yes |
-   | 1 | 9 | yes |
-   | 2 | 7 | yes |
-   | 2 | 8 | yes |
-   | 3 | 6 | **no** (6 is not greater than 6) |
+   Group করলে প্রতিটি দলের জন্য result-এ **একটি** row আসে। আর ক্রম মনে রাখুন: আগে `WHERE`, পরে `GROUP BY`।
 
-   Step 2 — `GROUP BY id` makes groups from the kept rows: id 1 and id 2.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Step 3 — `SELECT id, SUM(work_hour)` gives one row per group:
+   ![6টি row থেকে WHERE id 3-কে বাদ দেয়, তারপর GROUP BY দুটি দল বানায়; result id 1 = 25, id 2 = 15](images/database-where-then-group-by-0073.svg)
+   *লাল row-টি দেখুন: 6 ঘণ্টা 6-এর বেশি নয়, তাই বাদ।*
 
-   | id | sum(work_hour) |
-   |---|---|
-   | 1 | 25 |
-   | 2 | 15 |
+   - ধাপ ১: `WHERE` পরীক্ষা: 8, 8, 9, 7, 8 সবই 6-এর বেশি, থাকবে। id 3-এর 6 থাকবে না, কারণ `6 > 6` মিথ্যা।
+   - ধাপ ২: বাকি 5টি row-তে id আছে শুধু 1 আর 2। তাই দল 2টি।
+   - ধাপ ৩: id 1-এর যোগফল 8 + 8 + 9 = 25, id 2-এর 7 + 8 = 15।
+   - ধাপ ৪: Result-এ দুটি row, তাই উত্তর **2**।
 
-   So the query returns **2 rows**.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Why the other options are wrong**
+   - (a) 3 আসে `WHERE` ভুলে গেলে, বা `>`-কে `>=` ভাবলে। তখন id 3-ও থাকত।
+   - (b) 4 সম্ভব নয়, পুরো table-এই আলাদা id মাত্র 3টি।
+   - (d) 0 হতো কোনো row-ই শর্ত না মানলে, কিন্তু 5টি মেনেছে।
 
-   - **a) 3** would be right only if id 3 survived the filter; `>` is strict, so 6 is dropped.
-   - **b) 4** has no basis; there are only 3 different ids in the whole table.
-   - **d) 0** would need every row to fail the filter; five rows pass.
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   **Remember for the exam**
-
-   - Logical order: `FROM` → `WHERE` → `GROUP BY` → `HAVING` → `SELECT` → `ORDER BY`.
-   - Number of rows from `GROUP BY` = number of different group values that survive `WHERE` (and `HAVING`).
-   - `WHERE` cannot use aggregates; `HAVING SUM(work_hour) > 20` would filter groups and leave only id 1.
+   - `GROUP BY`-এর result-এ row-এর সংখ্যা = `WHERE`-এর পরে টিকে থাকা **আলাদা** মানের সংখ্যা।
+   - চলার ক্রম: `FROM`, `WHERE`, `GROUP BY`, `HAVING`, `SELECT`, `ORDER BY`।
+   - যোগফলের উপর শর্ত দিতে চাইলে `HAVING`: `HAVING SUM(work_hour) > 20` দিলে শুধু id 1 থাকত।
+   - `>` মানে শুধু বড়, `>=` মানে বড় বা সমান। এই এক চিহ্নেই উত্তর বদলায়।
 
    </blockquote>
    </details>
@@ -2999,30 +4026,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Sharding.** Sharding splits one large database into smaller pieces called *shards* and stores each shard on a different server (node).
+   **সঠিক উত্তর: (C) Sharding।** বড় database-কে টুকরো করে আলাদা আলাদা server-এ রাখার নাম sharding।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   When one server can no longer hold all the data or handle all the requests, we can split the rows of a table into groups. Each group is a *shard*. For example, customers with IDs 1–1,000,000 go to server 1, the next million to server 2, and so on. This is called *horizontal partitioning*, because the table is cut by rows. A value called the *shard key* (such as customer ID) decides which shard a row belongs to. Each server now holds less data and serves fewer requests, so the system can grow by simply adding servers. This is called *horizontal scaling* (scale-out).
+   - **Node** মানে এখানে একটি server, অর্থাৎ একটি computer যেটি database-এর কাজ করে।
+   - **Distribute** মানে ভাগ করে ছড়িয়ে দেওয়া।
 
-   **Why the other options are wrong**
+   Data অনেক বেড়ে গেলে একটি server আর সামলাতে পারে না, জায়গাও ফুরায়, উত্তর দিতেও দেরি হয়। তখন table-এর row গুলো ভাগ করে কয়েকটি server-এ রাখা হয়। প্রতিটি টুকরোর নাম **shard**।
 
-   - **A) Normalization** splits tables to remove repeated data inside one database. It does not spread data across nodes.
-   - **B) Caching** keeps a copy of frequently used data in fast memory. It speeds up reads but does not divide the data.
-   - **D) Indexing** builds a lookup structure to find rows faster on the same server.
+   ![6টি row-এর table id অনুযায়ী তিনটি node-এ ভাগ হয়ে গেছে, প্রতি node-এ 2টি row](images/database-sharding-by-id-0074.svg)
+   *একই রঙের row গুলো একসঙ্গে একটি node-এ গেছে।*
 
-   **Remember for the exam**
+   কোন row কোথায় যাবে, সেটা ঠিক করে একটি column। এর নাম **shard key**। ছবিতে shard key হলো `id`।
 
-   | Term | What it means |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নের মূল কথা দুটি: data **ভাগ** হচ্ছে, আর যাচ্ছে **একাধিক node**-এ।
+   - ধাপ ২: Sharding ঠিক এই কাজটিই করে। `id = 5` খুঁজতে শুধু Node 3-এ গেলেই হয়, অন্যদের বিরক্ত করতে হয় না।
+   - ধাপ ৩: Data আরও বাড়লে নতুন node যোগ করা যায়। তাই উত্তর **Sharding**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Normalization table ভাগ করে ঠিকই, তবে একই তথ্য বারবার রাখা কমাতে। আলাদা server-এ ছড়ানো এর কাজ নয়।
+   - (B) Caching বারবার লাগা data-র একটি copy দ্রুত memory-তে রাখে।
+   - (D) Indexing বইয়ের সূচিপত্রের মতো, data তাড়াতাড়ি খুঁজতে সাহায্য করে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | শব্দ | মানে |
    |---|---|
-   | Sharding | Rows split across many servers (horizontal partitioning across nodes) |
-   | Horizontal partitioning | Split a table by rows |
-   | Vertical partitioning | Split a table by columns |
-   | Replication | Same data copied to many servers (for availability) |
-   | Shard key | Column that decides which shard a row goes to |
-   | Scale-out vs scale-up | Add more servers vs make one server bigger |
+   | Sharding | row ভাগ করে আলাদা server-এ রাখা |
+   | Horizontal partitioning | row ধরে ভাগ (sharding এরই একটি রূপ) |
+   | Vertical partitioning | column ধরে ভাগ |
+   | Replication | **একই** data-র copy একাধিক server-এ রাখা |
 
-   - MongoDB and Cassandra support sharding out of the box.
+   - Horizontal scaling (scale out) = server-এর সংখ্যা বাড়ানো। Vertical scaling (scale up) = একই server-কে শক্তিশালী করা।
+   - Sharding data ভাগ করে, replication data copy করে। এই পার্থক্যটি বেশি আসে।
 
    </blockquote>
    </details>
@@ -3039,37 +4079,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Consistency.** If a system keeps answering requests on both sides of a network split, the two sides can no longer agree on the latest data, so consistency is lost.
+   **সঠিক উত্তর: (d) Consistency।** Network ভেঙে যাওয়ার পরও দুই পাশ উত্তর দিতে থাকলে দুই পাশের data আর মেলে না, অর্থাৎ consistency হারায়।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   The **CAP theorem** says a distributed data store can fully guarantee only two of these three properties at once:
+   **Distributed store** মানে এমন database, যার data একাধিক server (node)-এ রাখা। Node গুলো network দিয়ে একে অপরকে নতুন data জানায়।
 
-   - **C – Consistency:** every read gets the most recent write, so all nodes show the same data.
-   - **A – Availability:** every request gets a (non-error) response.
-   - **P – Partition tolerance:** the system keeps working even when the network between nodes breaks (a *partition*).
+   **Network partition** মানে মাঝের network কেটে যাওয়া। তখন node গুলো চালু থাকে, কিন্তু একে অপরের সঙ্গে কথা বলতে পারে না।
 
-   Real networks do break, so P is a must. During a partition the system has to choose. In the question, both sides keep serving requests, so the system chose **Availability**. A write on one side cannot reach the other side, so a reader on the other side may get old (stale) data. That is a loss of **Consistency**. Such a system is called an **AP** system.
+   **CAP theorem** তিনটি গুণের কথা বলে:
 
-   ![Venn diagram of the CAP theorem showing Consistency, Availability and Partition Tolerance circles with the CP, CA and AP overlaps](images/database-cap-theorem-venn-diagram.webp)
-   *Figure: CAP theorem — a system can be CP, AP or CA. Source: GeeksforGeeks.*
+   - **C, Consistency:** যে node-কেই জিজ্ঞেস করি, সবাই সর্বশেষ একই মান দেবে।
+   - **A, Availability:** জিজ্ঞেস করলে উত্তর পাবই।
+   - **P, Partition tolerance:** network কেটে গেলেও system চলতে থাকবে।
 
-   **Why the other options are wrong**
+   Theorem-এর কথা হলো, তিনটি একসঙ্গে পুরোপুরি পাওয়া যায় না। Network কাটলে C আর A-র মধ্যে একটিকে ছাড়তে হয়।
 
-   - **(a) Partition tolerance** is not given up; the system is still running across the partition.
-   - **(b) Availability** is kept, because both sides still answer requests.
-   - **(c) Latency** is not one of the three CAP properties.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   ![network partition-এর সময় Node A বলে 500, Node B বলে পুরনো 1000; দুই পাশই উত্তর দিচ্ছে কিন্তু মান আলাদা](images/database-cap-partition-stale-read-0075.svg)
+   *একই account, একই সময়, দুই রকম উত্তর।*
 
-   | Type | Gives up | Examples |
+   - ধাপ ১: "network partition" হয়েছে আর system চলছে, তাই **P** আছে।
+   - ধাপ ২: "keeps serving requests on both sides", মানে দুই পাশই উত্তর দিচ্ছে, তাই **A** আছে।
+   - ধাপ ৩: ধরুন balance ছিল 1000। Dhaka-র node-এ 500 তোলা হলো। Network নেই, তাই Khulna-র node জানতে পারল না, সে এখনো 1000 বলছে।
+   - ধাপ ৪: দুই পাশ দুই কথা বলছে, তাই ছাড়া হলো **C**, অর্থাৎ Consistency।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Partition-এর মধ্যেও system চলছে, তাই partition tolerance আছে।
+   - (b) দুই পাশই উত্তর দিচ্ছে, তাই availability আছে। এক পাশ উত্তর দেওয়া বন্ধ রাখলে এটি হতো উত্তর।
+   - (c) Latency মানে উত্তর পেতে দেরি। CAP-এর তিন অক্ষরে এটি নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | ধরন | Partition-এর সময় কী ছাড়ে | উদাহরণ |
    |---|---|---|
-   | CP | Availability during a partition | MongoDB (default), HBase |
-   | AP | Consistency during a partition | Cassandra, CouchDB, DynamoDB |
-   | CA | Partition tolerance (only on a single site) | Traditional single-node RDBMS |
+   | AP | Consistency | Cassandra, CouchDB |
+   | CP | Availability | MongoDB, HBase |
 
-   - CAP was proposed by Eric Brewer.
-   - AP systems usually offer *eventual consistency*: replicas agree once the network heals.
+   - CAP theorem-এর কথা বলেন **Eric Brewer** (2000), প্রমাণ করেন Gilbert ও Lynch (2002)।
+   - AP system সাধারণত **eventual consistency** দেয়: network ঠিক হলে কিছু পরে সব node আবার এক হয়।
 
    </blockquote>
    </details>
@@ -3086,28 +4136,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: ক) MySQL.** MySQL is a relational database management system (RDBMS): it stores data in tables of rows and columns and is queried with SQL.
+   **সঠিক উত্তর: (ক) MySQL।** চারটির মধ্যে শুধু MySQL-ই table আকারে data রাখার software।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   An **RDBMS** is software that keeps data in *relations* (tables) and lets tables be linked with keys. You read and change the data with **SQL** (Structured Query Language). MySQL, first released in 1995 and now owned by Oracle Corporation, is one of the most widely used open-source RDBMS products. It is the "M" in the popular LAMP web stack (Linux, Apache, MySQL, PHP).
+   **RDBMS** মানে Relational Database Management System। ভেঙে বললে:
 
-   **Why the other options are wrong**
+   - **Database** = গুছিয়ে রাখা data।
+   - **Management System** = সেই data রাখা, খোঁজা, বদলানোর software।
+   - **Relational** = data থাকে table-এ (table-এর আরেক নাম relation), আর এক table-এর সঙ্গে আরেক table-এর সম্পর্ক তৈরি করা যায়।
 
-   - **খ) Python** is a general-purpose programming language, not a database system.
-   - **গ) Java** is also a programming language.
-   - **ঘ) Linux** is an operating system.
+   যেমন একটি table-এ student-দের নাম, আরেকটিতে তাদের result। Student id দিয়ে দুটি জোড়া দিলে কার কত নম্বর তা এক জায়গায় দেখা যায়। এভাবে একই নাম বারবার লিখে রাখতে হয় না। RDBMS-এর সঙ্গে কথা বলার ভাষা হলো **SQL**।
 
-   **Remember for the exam**
+   **মনে রাখার সহজ উপায়**
 
-   | Category | Examples |
+   MySQL নামের মধ্যেই "SQL" আছে, আর SQL হলো relational database-এর ভাষা। তাই নাম দেখেই চেনা যায়। এর প্রথম version আসে 1995 সালে। এটি open source, আর এখন Oracle-এর মালিকানায়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (খ) Python একটি programming language, মানে program লেখার ভাষা।
+   - (গ) Java-ও programming language।
+   - (ঘ) Linux একটি operating system, মানে computer চালানোর মূল software।
+
+   Python বা Java দিয়ে লেখা program MySQL ব্যবহার করতে পারে, কিন্তু নিজেরা database নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | ধরন | পরিচিত উদাহরণ |
    |---|---|
-   | RDBMS | MySQL, Oracle, PostgreSQL, Microsoft SQL Server, MS Access, IBM DB2, SQLite, MariaDB |
-   | NoSQL databases | MongoDB, Cassandra, Redis, CouchDB, HBase, Neo4j |
-   | Programming languages | Python, Java, C, C++ |
-   | Operating systems | Linux, Windows, macOS |
+   | RDBMS | MySQL, Oracle Database, PostgreSQL, SQL Server, SQLite |
+   | NoSQL database | MongoDB, Cassandra, Redis |
 
-   - The relational model was proposed by **E. F. Codd** in 1970.
+   - NoSQL database সাধারণত data-কে table ছাড়া অন্যভাবে রাখে, তাই এগুলোকে RDBMS বলা হয় না।
+   - Relational model-এর জনক **E. F. Codd** (1970)।
+   - **LAMP** = Linux, Apache, MySQL, PHP। এখানে M হলো MySQL।
 
    </blockquote>
    </details>
@@ -3124,25 +4186,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Meta Data.** *Metadata* means "data about data": it describes other data instead of being the data itself.
+   **সঠিক উত্তর: (c) Meta Data।** যে data অন্য data-র পরিচয় দেয়, তার নাম metadata।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   Think of a table `Student(ID, Name, CGPA)`. The rows such as `101, Rahim, 3.75` are the data. Facts *about* that data — the column names, their data types (`INT`, `VARCHAR(50)`), their sizes, which column is the primary key, who owns the table — are **metadata**. The DBMS needs metadata to understand how to store and check the real data.
+   মোবাইলে তোলা একটি ছবির কথা ভাবুন। ছবিটা হলো data। কিন্তু কবে তোলা, কোথায় তোলা, size কত MB, এগুলো ছবি নয়, ছবি **সম্পর্কে** তথ্য। এটাই metadata, মানে "data about data"।
 
-   **Why the other options are wrong**
+   Database-এও তাই। ধরুন `Student` table-এ একটি row আছে `101, Rahim, 3.75`:
 
-   - **(a) Data dictionary** is the *place* (a set of system tables) where a DBMS keeps its metadata. It is a container of metadata, not the name for "data about data".
-   - **(b) Data bank** is an old term for a large collection of stored data.
-   - **(d) Warehouse** (data warehouse) is a big store of historical data used for analysis and reporting.
+   | Data | Metadata |
+   |---|---|
+   | `101` | column-এর নাম `ID`, ধরন `INT`, এটি primary key |
+   | `Rahim` | column-এর নাম `Name`, ধরন `VARCHAR(50)` |
+   | `3.75` | column-এর নাম `CGPA`, ধরন `DECIMAL` |
 
-   **Remember for the exam**
+   (**Primary key** হলো সেই column, যার মান প্রতিটি row-তে আলাদা।)
 
-   - **Metadata** = data about data.
-   - **Data dictionary / system catalog** = where the DBMS stores metadata. An *active* dictionary is updated automatically by the DBMS; a *passive* one is updated by hand.
-   - **Schema** = the design (structure) of the database; it is itself described by metadata.
-   - **Instance** = the actual data in the database at one moment.
-   - In a data warehouse, metadata also records where the data came from and how it was transformed.
+   **মনে রাখার সহজ উপায়**
+
+   বাঁ পাশের জিনিস না থাকলে তথ্য নেই। ডান পাশের জিনিস না থাকলে বোঝাই যায় না 3.75 মানে CGPA নাকি টাকা। Data-র "পরিচয়পত্র" হলো metadata।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Data dictionary হলো সেই **জায়গা**, যেখানে DBMS metadata জমা রাখে। কাছাকাছি বলে সবচেয়ে বড় ফাঁদ: metadata হলো তথ্য, dictionary হলো তার খাতা।
+   - (b) Data bank মানে অনেক data-র ভান্ডার।
+   - (d) Warehouse মানে data warehouse, অনেক বছরের পুরনো data এক জায়গায় রেখে বিশ্লেষণ করার ব্যবস্থা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Metadata = data about data।
+   - Data dictionary বা system catalog = metadata রাখার জায়গা।
+   - **Active** data dictionary DBMS নিজেই update করে, **passive** হলে হাতে update করতে হয়।
+   - Table-এর নাম, column-এর ধরন, constraint, index, কে কী দেখতে পারবে, এসবই metadata।
 
    </blockquote>
    </details>
@@ -3154,30 +4229,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: Conceptual level (also called the Logical level).** This level describes *what* data is stored in the database and *what relationships* exist among those data.
+   **সঠিক উত্তর: Conceptual Level (Logical Level)।** Database-এ কোন কোন data আছে আর তাদের মধ্যে কী সম্পর্ক, তা বলা থাকে এই মাঝের level-এ।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   A DBMS hides complex details from users through three levels of **data abstraction** (hiding details that a user does not need):
+   **Abstraction** মানে যার যতটুকু দরকার তাকে ততটুকু দেখানো, বাকি জটিলতা লুকিয়ে রাখা। গাড়ি চালাতে steering চিনলেই হয়, engine-এর ভেতরটা জানতে হয় না। DBMS-ও data-কে তিনটি level-এ দেখায়:
 
-   - **Physical (internal) level** — the lowest level. It describes *how* data is actually stored: files, blocks, indexes and access paths.
-   - **Logical (conceptual) level** — the middle level. It describes *what* data is stored and the relationships among them, for example the tables, their attributes, keys and constraints. The whole database is described here using simple structures, and the database administrator works at this level.
-   - **View (external) level** — the highest level. Each user or program sees only the part of the database it needs.
+   ![তিনটি level: উপরে view, মাঝে logical যেখানে Student, Enroll, Course-এর সম্পর্ক, নিচে physical](images/database-three-abstraction-levels-0078.svg)
+   *মাঝের সবুজ ঘরটি দেখুন: সেখানেই table আর তাদের সম্পর্ক লেখা।*
 
-   ![Three-schema architecture showing External, Conceptual and Physical levels with logical and physical data independence between them](images/database-three-schema-architecture-levels.jpg)
-   *Figure: The three levels of the ANSI/SPARC architecture. Source: GeeksforGeeks.*
+   - **Physical level** (internal): data disk-এ **কীভাবে** রাখা, যেমন file, block, index। সবচেয়ে নিচের level।
+   - **Logical level** (conceptual): **কী** data আছে, আর তাদের **সম্পর্ক** কী। মাঝের level।
+   - **View level** (external): একজন ব্যবহারকারী **যতটুকু** দেখে। সবচেয়ে উপরের level।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Level | Also called | Describes | Main user |
-   |---|---|---|---|
-   | Physical | Internal | How data is stored | DBMS / system designer |
-   | Logical | Conceptual | What data and their relationships | DBA |
-   | View | External | Part of data seen by a user | End users |
+   - ধাপ ১: প্রশ্নে দুটি কথা আছে: "the data" (কী data) আর "relationships between data" (সম্পর্ক)।
+   - ধাপ ২: "কীভাবে রাখা" জিজ্ঞেস করেনি, তাই physical নয়। "কে কতটুকু দেখে" জিজ্ঞেস করেনি, তাই view নয়।
+   - ধাপ ৩: "কী data, কী সম্পর্ক" বলে **logical** level, বইভেদে নাম **conceptual** level। যেমন: Student আর Course আলাদা table, Enroll বলে কে কোন course নিয়েছে।
 
-   - **Physical data independence:** change the physical level without changing the logical level.
-   - **Logical data independence:** change the logical level without changing views; it is harder to achieve.
-   - This three-level model is called the **ANSI/SPARC three-schema architecture**.
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Level | আরেক নাম | কোন প্রশ্নের উত্তর |
+   |---|---|---|
+   | Physical | internal | **কীভাবে** রাখা? |
+   | Logical | conceptual | **কী** আছে, কী সম্পর্ক? |
+   | View | external | **কে কতটুকু** দেখে? |
+
+   - **Physical data independence:** রাখার ধরন বদলালেও logical level বদলাতে হয় না।
+   - **Logical data independence:** logical level বদলালেও view বদলাতে হয় না। এটি পাওয়া বেশি কঠিন।
+   - এই তিন ধাপের নকশার নাম **ANSI/SPARC three-schema architecture**।
+   - একটি database-এ physical ও logical schema একটি করে, কিন্তু view অনেকগুলো হতে পারে।
 
    </blockquote>
    </details>
@@ -3188,29 +4270,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: Logical level (also called the conceptual level).** It describes what data is stored in the database and the relationships among those data.
+   **সঠিক উত্তর: Logical level (আরেক নাম conceptual level)।** কোন data রাখা হবে আর কোন data-র সঙ্গে কোন data-র সম্পর্ক, তা ঠিক হয় এই level-এ।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   *Data abstraction* means hiding details that a user does not need. A DBMS uses three levels of it:
+   একটি bank-এর database তিনজন মানুষ তিনভাবে দেখে:
 
-   - **Physical level** – *how* the data is actually stored on disk (files, blocks, indexes). This is the lowest level.
-   - **Logical level** – *what* data is stored and how the pieces relate: the tables, their attributes, keys and constraints. The database administrator (DBA) decides the logical design. This is the level the question asks about.
-   - **View level** – the part of the database that one user or application sees. A bank teller may see account balances but not employee salaries. This is the highest level.
+   - **Teller** (কাউন্টারের কর্মী) শুধু পর্দায় account-এর balance দেখেন। কর্মচারীদের বেতন দেখেন না। এটি **view level**।
+   - **Database administrator (DBA)** জানেন কোন কোন table আছে: `Customer`, `Account`, আর কোন customer-এর কোন account। এটি **logical level**।
+   - **DBMS-এর ভেতরের অংশ** সামলায় data disk-এর কোন block-এ, কোন file-এ আছে। এটি **physical level**।
 
-   Because the levels are separated, the DBA can change the storage (physical level) without users having to change their programs.
+   এই যে প্রত্যেকের কাছ থেকে অদরকারি জটিলতা লুকানো থাকে, এর নাম **data abstraction**।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Level | Other name | Answers the question |
-   |---|---|---|
-   | Physical | Internal | *How* is data stored? |
-   | Logical | Conceptual | *What* data, and what relationships? |
-   | View | External | *Which part* does this user see? |
+   - ধাপ ১: "specifies the data" মানে কী কী data থাকবে, যেমন customer-এর নাম, account number, balance।
+   - ধাপ ২: "relationships between the data" মানে সংযোগ, যেমন customer Rahim-এর account number 5001।
+   - ধাপ ৩: Table, column, key আর সম্পর্ক ঠিক করার কাজ হয় **logical level**-এ। তাই উত্তর এটিই।
 
-   - One database has one physical schema, one logical schema and many view schemas (subschemas).
-   - *Physical data independence* is between physical and logical levels; *logical data independence* is between logical and view levels.
-   - The design at a level is the **schema**; the data at a moment is the **instance**.
+   (এই প্রশ্নে কোনো option ছাপা নেই, তাই level-এর নাম সরাসরি লিখতে হয়।)
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | প্রশ্নে যে ইঙ্গিত থাকে | উত্তর |
+   |---|---|
+   | **how** data are stored, সবচেয়ে নিচের level | Physical |
+   | **what** data, **relationships** | Logical / Conceptual |
+   | **part** of the database, নির্দিষ্ট user, সবচেয়ে উপরের level | View / External |
+
+   - DBA মূলত logical level নিয়ে কাজ করেন।
+   - **Schema** = database-এর নকশা, সহজে বদলায় না। **Instance** = কোনো এক মুহূর্তে ভেতরের data, সব সময় বদলায়।
+   - নিচের level বদলালেও উপরের level না বদলানোর গুণের নাম **data independence**।
 
    </blockquote>
    </details>
@@ -3227,28 +4317,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) Query processing.** Query processing is carried out automatically by the DBMS software (its query processor), not by the database administrator.
+   **সঠিক উত্তর: (c) Query processing।** Query চালানোর কাজটি DBMS software নিজে করে, কোনো মানুষকে করতে হয় না।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   A **database administrator (DBA)** is the person who has central control over the database. The DBA's job is to plan, protect and manage it: design the schema, decide storage, grant access rights to users, take backups and restore after failures, tune performance and coordinate with users and developers.
+   দুটি জিনিস আলাদা করে চিনতে হবে:
 
-   **Query processing** is different. When a user runs an SQL query, the DBMS **query processor** parses it, checks it, chooses the best execution plan (*query optimization*) and runs it. This happens inside the software for every query; no person does it by hand. The DBA may *tune* performance, for example by adding indexes, but the processing itself is a DBMS function.
+   - **Database administrator (DBA)** একজন **মানুষ**। পুরো database-এর দেখাশোনার দায়িত্ব তাঁর।
+   - **DBMS** একটি **software**, যেমন MySQL বা Oracle। এটি data রাখে আর query-র উত্তর দেয়।
 
-   ![Grid of DBA responsibilities: installation, deployment, replication, auditing, security, maintenance, backup and documentation](images/database-dba-responsibilities.webp)
-   *Figure: Typical responsibilities of a DBA. Source: GeeksforGeeks.*
+   একটি library-র কথা ভাবুন। কোন তাকে কী থাকবে, কে card পাবে, তা ঠিক করেন librarian (DBA)। আর বই খুঁজে আনার machine থাকলে সেটি হলো DBMS।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **a) Database design** — the DBA defines the schema and storage structure.
-   - **b) Backing up the database** — backup and recovery is a core DBA duty.
-   - **d) User coordination** — the DBA creates users, grants rights and works with users and developers.
+   - ধাপ ১: প্রশ্ন চাইছে কোনটি DBA-র কাজ **নয়**।
+   - ধাপ ২: **Query processing** মানে আপনার লেখা SQL পড়া, ভুল আছে কি না দেখা, সবচেয়ে সহজ পথ বের করা, তারপর চালানো।
+   - ধাপ ৩: একটি bank-এর database-এ সেকেন্ডে শত শত query আসে। কোনো মানুষের পক্ষে বসে বসে সেগুলো চালানো সম্ভব নয়। DBMS-এর ভেতরের **query processor** অংশটি নিজে থেকে এটি করে।
+   - ধাপ ৪: তাই DBA-র কাজ নয় **Query processing**।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - DBA functions: schema definition, storage structure and access-method definition, schema and physical organisation changes, granting authorization, routine maintenance (backup, space monitoring, performance tuning).
-   - DBMS functions: query processing, transaction management, concurrency control, recovery and integrity checking.
-   - The **data administrator (DA)** handles policy and planning; the **DBA** handles the technical side.
+   - (a) Database-এর নকশা (কোন table, কোন column) ঠিক করা DBA-র কাজ। ছাপায় শব্দ উল্টে গেছে, হবে "Design the database"।
+   - (b) Backup মানে data-র বাড়তি copy রাখা, যাতে নষ্ট হলে ফেরানো যায়। এটিও DBA-র কাজ।
+   - (d) User coordination মানে ব্যবহারকারীদের সঙ্গে যোগাযোগ রাখা, তাদের প্রয়োজন বোঝা। এটিও DBA-র কাজ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | DBA (মানুষ) করেন | DBMS (software) করে |
+   |---|---|
+   | schema তৈরি ও বদলানো | query processing |
+   | data কীভাবে রাখা হবে তা ঠিক করা | transaction সামলানো |
+   | কাকে কী অনুমতি দেওয়া হবে | একসঙ্গে অনেক user সামলানো (concurrency control) |
+   | backup ও নিয়মিত দেখাশোনা | constraint মানা হচ্ছে কি না দেখা |
+
+   - DBA index যোগ করে query দ্রুত করতে পারেন (tuning), কিন্তু query চালায় DBMS-ই।
 
    </blockquote>
    </details>
@@ -3265,36 +4367,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) Swapon -s.** On Linux, `swapon -s` (summary) lists every active swap area with its type, size, used space and priority.
+   **সঠিক উত্তর: (c) Swapon -s।** Linux-এ কোথায় কতটুকু swap space আছে আর কতটা খরচ হয়েছে, তা দেখায় `swapon -s`।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   **Swap space** is a part of the disk that the operating system uses as extra memory when RAM is full. A database server that keeps swapping becomes slow, so a DBA checks swap usage while tuning performance. On Linux:
+   - **RAM** হলো computer-এর দ্রুত memory, চলতি কাজের data এখানে থাকে।
+   - **Swap space** হলো disk-এর একটি অংশ। RAM ভরে গেলে operating system কিছু data সাময়িকভাবে এখানে সরিয়ে রাখে।
+
+   পড়ার টেবিল আর আলমারির মতো। টেবিল (RAM) ভরে গেলে কিছু বই আলমারিতে (swap) রাখতে হয়। কিন্তু আলমারি থেকে বই আনতে সময় লাগে, কারণ disk RAM-এর চেয়ে অনেক ধীর। তাই database server বেশি swap করলে database ধীর হয়ে যায়। এ কারণেই DBA swap-এর অবস্থা দেখেন।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নের আসল শব্দ **LINUX**। চারটি option-ই swap দেখার command, কিন্তু আলাদা আলাদা operating system-এর।
+   - ধাপ ২: Linux-এর command `swapon`। `-s` মানে summary, অর্থাৎ সংক্ষেপে দেখাও:
 
    ```bash
-   swapon -s          # list swap areas (same as: cat /proc/swaps)
-   swapon --show      # newer, more readable form
-   free -h            # RAM and swap totals in human-readable units
+   swapon -s         # cat /proc/swaps-এর মতোই তথ্য দেয়
    ```
 
-   **Why the other options are wrong**
+   - ধাপ ৩: এটি প্রতিটি swap area-র নাম, ধরন, size আর কতটা ব্যবহার হয়েছে দেখায়। তাই উত্তর **Swapon -s**।
 
-   The other commands also show swap, but on other Unix systems, not Linux:
+   (Linux-এ command ছোট হাতের অক্ষরে লিখতে হয়: `swapon`, `Swapon` নয়।)
 
-   - **a) `lsps -a`** — IBM **AIX** command that lists paging spaces.
-   - **b) `swapinfo -m`** — **HP-UX** command for swap (paging) information.
-   - **d) `swap -l` and `swap -s`** — **Solaris** commands; `-l` lists swap areas and `-s` gives a summary.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
+   - (a) `lsps -a` IBM-এর **AIX**-এর command। সেখানে swap-কে বলে paging space।
+   - (b) `swapinfo -m` **HP-UX**-এর command।
+   - (d) `swap -l` আর `swap -s` **Solaris**-এর command।
 
-   | OS | Command to check swap |
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Operating system | Swap দেখার command |
    |---|---|
-   | Linux | `swapon -s`, `free`, `cat /proc/swaps`, `vmstat` |
+   | Linux | `swapon -s`, `swapon --show`, `free`, `cat /proc/swaps` |
    | Solaris | `swap -l`, `swap -s` |
    | AIX | `lsps -a`, `lsps -s` |
    | HP-UX | `swapinfo` |
 
-   - `mkswap` prepares a swap area, `swapon` turns it on, `swapoff` turns it off (Linux).
+   - Linux-এ `mkswap` swap area তৈরি করে, `swapon` চালু করে, `swapoff` বন্ধ করে।
 
    </blockquote>
    </details>
@@ -3311,24 +4421,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) Re-create the database.** `DB_BLOCK_SIZE` is fixed when the database is created; Oracle's reference says to set it at creation time and not alter it afterward, so the only way to change it is to create a new database.
+   **সঠিক উত্তর: (a) Re-create the database।** Block-এর size ঠিক হয় database বানানোর সময়, পরে বদলাতে হলে database নতুন করে বানাতে হয়।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   A **data block** is the smallest unit of storage that Oracle reads from or writes to disk. `DB_BLOCK_SIZE` sets the size of the standard block (commonly 8 KB; usually 2 KB to 32 KB). This size is written into the structure of the SYSTEM tablespace and the data files when you run `CREATE DATABASE`. Oracle documents this parameter as *not modifiable*. To get a different standard block size you must create a new database with the new value and move (export/import) the data into it.
+   - Oracle data একটি একটি row ধরে disk থেকে আনে না, আনে **data block** ধরে। Block হলো Oracle-এর পড়া-লেখার সবচেয়ে ছোট একক, খাতার এক একটি পাতার মতো।
+   - **Parameter** মানে একটি setting, যা database কীভাবে চলবে তা বলে দেয়।
+   - `DB_BLOCK_SIZE` হলো সেই setting, যা বলে একটি block কত byte-এর হবে। Default 8192 byte (8 KB), আর সীমা 2048 থেকে 32768 byte।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **b) Alter the database** — `ALTER DATABASE` or `ALTER SYSTEM` cannot change `DB_BLOCK_SIZE`.
-   - **c) Move database to temporary** — this is not a real way to change block size.
-   - **d) Update the table types** — table types have nothing to do with the block size.
+   - ধাপ ১: একটি ছাপানো খাতার কথা ভাবুন। লেখা শুরুর পর পাতার মাপ বদলানো যায় না। নতুন মাপ চাইলে নতুন খাতা লাগে, পুরনো লেখা সেখানে তুলতে হয়।
+   - ধাপ ২: Oracle-এর data file-ও ঠিক ওই মাপের block দিয়ে ভাগ করা থাকে।
+   - ধাপ ৩: Oracle-এর manual-এ `DB_BLOCK_SIZE`-এর পাশে লেখা "Modifiable: No"। সেখানে বলা আছে, এটি database তৈরির সময় ঠিক করতে হবে, পরে বদলানো যাবে না।
+   - ধাপ ৪: তাই নতুন size চাইলে নতুন database বানিয়ে পুরনো data সেখানে নিতে হয়, অর্থাৎ **Re-create the database**।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - `DB_BLOCK_SIZE` = standard block size, set once at database creation.
-   - Since Oracle 9i, a database can have tablespaces with *non-standard* block sizes using the `BLOCKSIZE` clause plus the matching `DB_nK_CACHE_SIZE` buffer cache.
-   - Storage hierarchy in Oracle: **data block → extent → segment → tablespace**.
-   - Bigger blocks suit data warehouses (large scans); smaller blocks suit OLTP (small random reads).
+   - (b) `ALTER` দিয়ে অনেক setting বদলানো যায়, কিন্তু এটি নয়। এটিই মূল ফাঁদ।
+   - (c) Database-কে temporary-তে সরানো block size বদলানোর কোনো উপায় নয়।
+   - (d) Table-এর ধরন বদলালে block-এর size বদলায় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `DB_BLOCK_SIZE` = standard block size, শুধু database তৈরির সময় ঠিক হয়।
+   - Oracle 9i থেকে আলাদা block size-এর **tablespace** বানানো যায়, তাতে মূল `DB_BLOCK_SIZE` একই থাকে।
+   - ছোট থেকে বড়: data block, extent, segment, tablespace।
+   - বড় block বিশাল data একবারে পড়ার কাজে (data warehouse) ভালো, ছোট block অল্প অল্প row খোঁজার কাজে (OLTP) ভালো।
 
    </blockquote>
    </details>
@@ -3345,36 +4464,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) Host side.** In a two-tier client/server system, the user interface and the application program run on the **client machine (the client host)**; the server only manages the database.
+   **সঠিক উত্তর: (c) Host side।** Two-tier ব্যবস্থায় application program আর UI চলে user-এর নিজের computer-এ, অর্থাৎ client host-এ।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   In a **two-tier architecture** there are only two parts:
+   - **Client** হলো যে সেবা চায়, যেমন bank-এর teller-এর computer।
+   - **Server** হলো যে সেবা দেয়, এখানে database রাখা computer।
+   - **UI** (user interface) হলো পর্দা, button, form, মানে user যা দেখে আর চাপে।
+   - **Application program** হলো কাজের program, যেমন টাকা জমা নেওয়ার software।
+   - **Two-tier** মানে দুই স্তর: এক স্তরে client, আরেক স্তরে database server। মাঝে আর কেউ নেই।
 
-   - **Client (tier 1):** the user's computer. It runs the *user interface* (screens, forms) and the *application program* (business logic). It connects directly to the database server, for example through ODBC or JDBC.
-   - **Server (tier 2):** the database server. It does query processing, transaction management and data storage.
+   ![Two-tier: বাঁয়ে client host-এ UI ও application program, ডানে database server-এ query processing](images/database-two-tier-client-host-0083.svg)
+   *বাঁ পাশের সবুজ ঘরে দেখুন, UI আর application program দুটোই সেখানে।*
 
-   So the execution of the application program and the UI is controlled on the client host. Standard references word it as "the client side", and option (c) "Host side" is the printed option that refers to that client host. Because the client does most of the work, this model is also called a **fat client** (thick client) model.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   ![Two-tier architecture: user and application on the client, connected over the network to the database system on the server](images/database-dbms-2-tier-architecture.webp)
-   *Figure: DBMS 2-tier architecture. Source: GeeksforGeeks.*
+   - ধাপ ১: প্রশ্ন জানতে চায় application program আর UI কোন পাশে চলে।
+   - ধাপ ২: ছবিতে দুটোই client-এর computer-এ। Server শুধু query চালায় আর data দেয়।
+   - ধাপ ৩: বইয়ের ভাষায় উত্তর হলো "**client side**"। কিন্তু option-এ এই শব্দ নেই।
+   - ধাপ ৪: **Host** মানে network-এ যুক্ত যেকোনো computer, client-এর computer-ও একটি host। তাই দেওয়া উত্তর **Host side**-কে "client host" অর্থে নিতে হয়।
 
-   **Why the other options are wrong**
+   সতর্কতা: "host side" এই বিষয়ের প্রচলিত শব্দ নয়, সম্ভবত "client side" ছাপতে গিয়ে এমন হয়েছে। অন্য পরীক্ষায় option-এ "Client side" থাকলে সেটিই বেছে নেবেন।
 
-   - **a) Modulation side** — modulation is a data-communication term, not a tier.
-   - **b) Server side** — the server handles query processing and transactions, not the UI.
-   - **d) None of the above** — the client host does control the UI and application.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
+   - (a) Modulation মানে data-কে signal-এ রূপ দেওয়া। এটি communication-এর বিষয়, database-এর কোনো স্তর নয়।
+   - (b) Server side query আর transaction সামলায়, UI নয়।
+   - (d) Client-এর computer অর্থে (c) ধরা হয়েছে বলে None নয়।
 
-   | Architecture | Where the application logic runs |
-   |---|---|
-   | 1-tier | Everything on one machine |
-   | 2-tier | Client (UI + application) ↔ database server |
-   | 3-tier | Client (UI) ↔ application server (logic) ↔ database server |
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - 2-tier: simple and fast for few users, but poor scalability and weaker security.
-   - 3-tier: better scalability and security; used by most web applications.
+   | Architecture | UI কোথায় | Application logic কোথায় |
+   |---|---|---|
+   | 2-tier | client | মূলত client |
+   | 3-tier | client | মাঝের application server |
+
+   - 2-tier-এ client **ODBC** বা **JDBC** দিয়ে সরাসরি database-এর সঙ্গে কথা বলে।
+   - Client বেশি কাজ করলে তাকে **fat client** বলে, শুধু পর্দা দেখালে **thin client**।
+   - 3-tier-এ বেশি user সামলানো সহজ আর নিরাপত্তা বেশি, কারণ client সরাসরি database ছোঁয় না।
 
    </blockquote>
    </details>
@@ -3391,35 +4518,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) Redo log Files.** The Log Writer process (LGWR) writes the contents of the redo log buffer in memory to the **online redo log files** on disk.
+   **সঠিক উত্তর: (c) Redo log Files।** LGWR মানে Log Writer। নামেই বোঝা যায়, সে log file-এ লেখে।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   Every change made to an Oracle database is first recorded as a *redo entry* in a memory area called the **redo log buffer**. **LGWR** (Log Writer) is an Oracle background process that copies these entries to the **online redo log files**. If the database crashes, Oracle replays the redo log to recover committed changes.
+   Oracle চলার সময় পেছনে কিছু ছোট program নিজে থেকে চলতে থাকে। এদের নাম **background process**। LGWR তাদের একটি।
 
-   LGWR writes when:
+   - **Redo log** হলো database-এ কী কী বদল হলো তার খাতা। যেমন "Rahim-এর balance 1000 থেকে 500 হলো"।
+   - বদলগুলো প্রথমে লেখা হয় memory-র **redo log buffer**-এ। কিন্তু বিদ্যুৎ গেলে memory মুছে যায়।
+   - তাই সেগুলো disk-এর **online redo log file**-এ তুলে রাখতে হয়। এই তোলার কাজটিই LGWR করে।
 
-   - a user **commits** a transaction (a commit is complete only after LGWR writes the redo),
-   - the redo log buffer is one-third full,
-   - every three seconds,
-   - before DBWn writes changed data blocks to disk (*write-ahead* rule).
+   Server হঠাৎ বন্ধ হয়ে গেলে Oracle এই খাতা পড়ে হারানো বদলগুলো আবার করে নেয়। "Redo" মানেই আবার করা।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **a) Database files** — the data files are written by **DBWn** (Database Writer), not LGWR.
-   - **b) Control files** — checkpoint information in control files and data file headers is updated by **CKPT** (Checkpoint process).
-   - **d) All of the above** — wrong, because LGWR's job is only the redo log.
+   ![LGWR redo log buffer থেকে online redo log file-এ লেখে; DBWn buffer cache থেকে data file-এ লেখে](images/database-lgwr-vs-dbwn-0084.svg)
+   *বাঁ পাশের সবুজ পথটি LGWR-এর, ডান পাশেরটি DBWn-এর।*
 
-   **Remember for the exam**
+   - ধাপ ১: LGWR পড়ে redo log buffer থেকে (memory)।
+   - ধাপ ২: লেখে online redo log file-এ (disk)।
+   - ধাপ ৩: User `COMMIT` করলে LGWR আগে log লিখে ফেলে, তারপর commit সম্পূর্ণ হয়। তাই commit করা data হারায় না।
 
-   | Process | Writes to / does |
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Database file (data file)-এ লেখে আরেকটি process, **DBWn** (Database Writer)।
+   - (b) Control file-এ database-এর গঠনের তথ্য থাকে। সেখানে checkpoint-এর তথ্য লেখে **CKPT**।
+   - (d) LGWR-এর কাজ redo log নিয়ে, সব file-এ লেখা নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Process | কাজ |
    |---|---|
-   | LGWR | Redo log buffer → online redo log files |
-   | DBWn | Dirty buffers → data files |
-   | CKPT | Checkpoint info → control file and data file headers |
-   | ARCn | Full online redo logs → archived redo logs (ARCHIVELOG mode) |
-   | SMON | Instance recovery after a crash |
-   | PMON | Cleans up after failed user processes |
+   | LGWR | redo log buffer থেকে redo log file-এ লেখে |
+   | DBWn | বদলানো data block data file-এ লেখে |
+   | CKPT | checkpoint-এর তথ্য control file ও data file-এ লেখে |
+   | ARCn | ভরে যাওয়া redo log-এর copy রাখে |
+   | SMON | crash-এর পর instance ঠিক করে |
+   | PMON | ব্যর্থ user process-এর পরে পরিষ্কার করে |
+
+   - LGWR লেখে: `COMMIT`-এ, প্রতি 3 সেকেন্ডে, buffer এক-তৃতীয়াংশ ভরলে, আর DBWn লেখার আগে।
 
    </blockquote>
    </details>
@@ -3436,26 +4573,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) Data Redundancy.** When the same data is stored in several places, an update may change one copy but not the others, and the database ends up with conflicting values — an integrity problem.
+   **সঠিক উত্তর: (c) Data Redundancy।** একই তথ্য অনেক জায়গায় থাকলে এক জায়গায় বদলে অন্য জায়গায় ভুলে যাওয়া হয়, আর তাতেই data ভুল হয়ে পড়ে।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   **Data integrity** means the data is accurate and consistent. **Data redundancy** means the same fact is stored more than once. Suppose a customer's address is stored in both the `Orders` file and the `Customers` file. If the customer moves and only `Customers` is updated, the two copies now disagree. This mismatch is **data inconsistency**, and it is the *result* of redundancy. So redundancy is the *cause*, and inconsistency is the *symptom* of the integrity problem.
+   - **Data integrity** = data সঠিক আর পরস্পরের সঙ্গে মিল আছে।
+   - **Data redundancy** = একই তথ্য অকারণে একাধিক জায়গায় রাখা।
+   - **Data inconsistency** = একই জিনিসের দুই জায়গায় দুই রকম মান।
 
-   This is a classic weakness of old *file-processing systems*. A DBMS reduces it by keeping data in one place and by using **normalization**, which splits tables so each fact is stored once.
+   ![Customers file-এ Rahim-এর ঠিকানা Sylhet, Orders file-এ এখনো Dhaka; redundancy থেকে inconsistency](images/database-redundancy-two-addresses-0085.svg)
+   *একজন মানুষ, দুই ঠিকানা। কোনটি ঠিক, database বলতে পারে না।*
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **a) Missing data** is a completeness issue (for example, NULL values), not the classic cause named in textbooks.
-   - **b) Data inconsistency** is the *effect* that redundancy produces, not the root cause.
-   - **d) Security constraints** protect data from unauthorised users; they do not cause integrity problems.
+   - ধাপ ১: Rahim-এর ঠিকানা দুই file-এ রাখা ছিল, এটি **redundancy**।
+   - ধাপ ২: Rahim Sylhet-এ চলে গেলেন। একটি file বদলানো হলো, অন্যটি হলো না। এখন দুই মান আলাদা, এটি **inconsistency**।
+   - ধাপ ৩: Data আর ভরসা করার মতো রইল না, অর্থাৎ **integrity** নষ্ট।
+   - ধাপ ৪: প্রশ্ন জানতে চায় সমস্যাটি কিসের **কারণে** (caused due to)। শুরুর কারণ হলো **redundancy**।
 
-   **Remember for the exam**
+   ঠিকানা এক জায়গায় থাকলে দুই রকম হওয়ার সুযোগই থাকত না।
 
-   - Redundancy → inconsistency → loss of integrity.
-   - Redundancy also causes **update, insert and delete anomalies**; normalization removes them.
-   - Problems of file-processing systems: redundancy and inconsistency, difficulty accessing data, data isolation, integrity problems, atomicity problems, concurrent-access anomalies, security problems.
-   - Integrity is enforced with **constraints**: domain, entity integrity (primary key not NULL), referential integrity (foreign key).
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Missing data মানে কিছু তথ্য দেওয়া নেই। এটিও সমস্যা, তবে বইয়ে integrity সমস্যার মূল কারণ হিসেবে redundancy-র কথাই বলা হয়।
+   - (b) Inconsistency হলো **ফল**, কারণ নয়। সবচেয়ে বড় ফাঁদ এটিই।
+   - (d) Security constraint ঠিক করে কে data দেখতে বা বদলাতে পারবে। এটি সমস্যা তৈরি করে না, বরং data রক্ষা করে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ক্রমটি মনে রাখুন: redundancy, তারপর inconsistency, তারপর integrity নষ্ট।
+   - Redundancy থেকে তিনটি **anomaly** (অসুবিধা) হয়: insert, update, delete anomaly।
+   - Redundancy কমানোর উপায় **normalization**, মানে table এমনভাবে ভাগ করা যাতে একটি তথ্য এক জায়গায় থাকে।
+   - Integrity রক্ষার নিয়ম: primary key `NULL` হবে না (entity integrity), foreign key অন্য table-এ থাকা মানকেই দেখাবে (referential integrity)।
 
    </blockquote>
    </details>
@@ -3472,34 +4621,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) Data models.** This is the textbook definition of a data model: a collection of conceptual tools for describing data, data relationships, data semantics and consistency constraints.
+   **সঠিক উত্তর: (d) Data models।** Data, তার সম্পর্ক, অর্থ আর নিয়ম বর্ণনা করার ধারণাগুলোকে একসঙ্গে data model বলে।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   A **data model** is the set of ideas a DBMS uses to describe the structure of a database. It tells us:
+   বাড়ি বানানোর আগে architect কাগজে নকশা আঁকেন। আঁকার জন্য তাঁর কিছু চিহ্ন লাগে: দেয়ালের চিহ্ন, দরজার চিহ্ন। Database বানানোর আগেও তেমন কিছু ধারণা লাগে, যা দিয়ে data-কে বর্ণনা করা যায়। সেই ধারণার বাক্সটিই **data model**।
 
-   - what **data** is stored (for example, students and courses),
-   - the **relationships** among the data (a student *enrolls in* a course),
-   - the **semantics**, i.e. the meaning of the data,
-   - the **consistency constraints**, i.e. rules the data must obey (a CGPA must be between 0 and 4).
+   প্রশ্নের সংজ্ঞাটি একটি university-র database দিয়ে মিলিয়ে দেখি:
 
-   Every database is built on top of some data model. The relational model, for example, describes everything as tables.
+   | সংজ্ঞার কথা | মানে | উদাহরণ |
+   |---|---|---|
+   | data | কী রাখা হবে | student, course |
+   | data relationships | সম্পর্ক | student একটি course **নেয়** |
+   | data semantics | data-র অর্থ | `3.75` মানে CGPA, টাকা নয় |
+   | consistency constraints | data-কে যে নিয়ম মানতে হবে | CGPA 0 থেকে 4-এর মধ্যে |
 
-   **Why the other options are wrong**
+   **মনে রাখার সহজ উপায়**
 
-   - **a) Data organization** is a general phrase about arranging data, not the formal term.
-   - **b) Data binding** is a programming idea: linking a variable or UI element to a data source.
-   - **c) Data schemas** describe the design of *one particular* database, written using a data model. The schema is the result; the model is the tool.
+   "collection of conceptual **tools**" কথাটি দেখলেই data model। এটি Silberschatz-এর Database System Concepts বইয়ের সংজ্ঞা, পরীক্ষায় প্রায় হুবহু আসে। Model হলো আঁকার **হাতিয়ার**, আর schema হলো সেই হাতিয়ার দিয়ে আঁকা একটি নির্দিষ্ট **নকশা**।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Data model | Key idea |
+   - (a) Data organization মানে data গুছিয়ে রাখা। সাধারণ কথা, এই সংজ্ঞার নাম নয়।
+   - (b) Data binding হলো programming-এর কাজ, যেমন পর্দার একটি ঘরকে কোনো variable-এর সঙ্গে জুড়ে দেওয়া।
+   - (c) Data schema একটি নির্দিষ্ট database-এর নকশা। সেটি আঁকা হয় data model ব্যবহার করে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Data model | মূল কথা |
    |---|---|
-   | Relational | Data in tables (relations); E. F. Codd, 1970 |
-   | Entity-Relationship (ER) | Entities, attributes, relationships; used for design; Peter Chen, 1976 |
-   | Hierarchical | Tree structure, parent–child (IBM IMS) |
-   | Network | Graph structure, records with many parents (CODASYL) |
-   | Object-based | Objects, classes and inheritance |
+   | Relational | data থাকে table-এ (E. F. Codd, 1970) |
+   | Entity-Relationship (ER) | entity আর তাদের সম্পর্ক, নকশার কাজে (Peter Chen, 1976) |
+   | Hierarchical | গাছের মতো, একজন parent-এর অনেক child |
+   | Network | graph-এর মতো, একজনের একাধিক parent হতে পারে |
    | Semi-structured | XML, JSON |
 
    </blockquote>
@@ -3517,33 +4671,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) Instance.** In Oracle, an *instance* is the set of memory structures (the SGA) plus the background processes that run on the server and manage the database.
+   **সঠিক উত্তর: (a) Instance।** Oracle-এর যে অংশে memory structure আর background process একসঙ্গে থাকে, তার নাম instance।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   Oracle separates two things:
+   Oracle-এ "database" আর "instance" এক জিনিস নয়:
 
-   - **Database** — the physical files on disk: data files, control files and online redo log files.
-   - **Instance** — what runs in memory: the **System Global Area (SGA)**, a shared memory area, together with the **background processes** such as DBWn, LGWR, CKPT, SMON and PMON.
+   - **Database** = disk-এ থাকা **file** গুলো। Server বন্ধ থাকলেও এগুলো থাকে।
+   - **Instance** = Oracle চালু করলে computer-এর memory-তে যা চলতে শুরু করে।
 
-   When you "start up" Oracle, you start the instance; the instance then mounts and opens the database files. One instance normally opens one database. In **Oracle RAC** (Real Application Clusters), many instances on different servers open the same single database.
+   একটি দোকানের মতো ভাবুন। গুদামের মাল হলো database। আর দোকান খোলার পর যে কর্মচারী আর কাজের টেবিল থাকে, সেটি instance।
 
-   **Why the other options are wrong**
+   ![Instance-এর ভেতরে SGA ও background process, disk-এ database-এর data file, control file, redo log file](images/database-oracle-instance-vs-files-0087.svg)
+   *বাঁ পাশের সবুজ ঘরটিই instance: দুটি অংশ একসঙ্গে।*
 
-   - **b) Server** — the Oracle server is the *instance plus the database* together, not only the memory and processes.
-   - **c) SGA** — the SGA is only the shared memory part of the instance; it does not include the background processes.
-   - **d) Database files** — these are on disk, not in memory.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: প্রশ্ন দুটি জিনিস একসঙ্গে চাইছে: **memory structures** আর **background process**।
+   - ধাপ ২: Memory structure হলো মূলত **SGA** (System Global Area), সবার ব্যবহার করা একটি বড় memory এলাকা।
+   - ধাপ ৩: Background process হলো পেছনে চলা ছোট program, যেমন DBWn (data file-এ লেখে), LGWR (redo log-এ লেখে)।
+   - ধাপ ৪: SGA + background process = **Instance**।
 
-   | Part | Contains |
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Oracle server বলতে instance **আর** database দুটো মিলিয়ে বোঝায়, তাই এটি বেশি বড়।
+   - (c) SGA শুধু memory-র অংশ, এতে background process নেই, তাই এটি অর্ধেক উত্তর।
+   - (d) Database files থাকে disk-এ, memory-তে নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | নাম | ভেতরে কী |
    |---|---|
-   | Instance | SGA + background processes |
-   | SGA | Database buffer cache, shared pool, redo log buffer, large pool, Java pool |
-   | PGA | Private memory of each server process |
-   | Database | Data files, control files, redo log files |
+   | Instance | SGA + background process |
+   | SGA | buffer cache, shared pool, redo log buffer |
+   | PGA | প্রতিটি server process-এর নিজস্ব memory |
+   | Database | data file, control file, redo log file |
 
-   - Startup stages: `NOMOUNT` (instance started) → `MOUNT` (control file read) → `OPEN` (data files and redo logs opened).
+   - চালু হওয়ার ধাপ: `NOMOUNT` (instance চালু), `MOUNT` (control file পড়া), `OPEN` (database ব্যবহারের জন্য খোলা)।
+   - **Oracle RAC**-এ একটি database-কে একাধিক instance একসঙ্গে চালায়।
 
    </blockquote>
    </details>
@@ -3560,36 +4725,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) Presentation, Processing, and Storage.** Client/server application logic is divided into presentation logic, processing logic and storage logic.
+   **সঠিক উত্তর: (c) Presentation, Processing, and Storage।** যেকোনো application তিন ধরনের কাজ করে: দেখানো, হিসাব করা আর জমা রাখা।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   Any database application does three kinds of work:
+   **Application logic** মানে একটি software-এর ভেতরে যে যে কাজ হয়। ATM থেকে 500 টাকা তোলার সময় কী হয় দেখুন:
 
-   - **Presentation logic** — input and output with the user: screens, forms, keyboard and mouse input, reports on the monitor or printer.
-   - **Processing logic** — the business rules and data handling: checking inputs, doing calculations, deciding what to do.
-   - **Storage logic** — storing and retrieving data on disk, usually done by the DBMS.
-
-   Client/server architectures differ only in *where* these three parts run. In a two-tier system the client usually holds presentation and much of processing, while the server holds storage. In a three-tier system each part can sit on its own tier.
-
-   ![Three-tier architecture: user and application client, then application server and database system across the network](images/database-dbms-3-tier-architecture.webp)
-   *Figure: DBMS 3-tier architecture. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong**
-
-   - **a) Presentation, Client, and Storage** — "client" is a machine/tier, not a logic component.
-   - **b) Presentation, Client, and Processing** — again "client" is not a logic component, and storage is missing.
-   - **d) Presentation, Processing, and Network** — the network connects tiers; it is not one of the logic components.
-
-   **Remember for the exam**
-
-   | Logic component | Typical tier |
+   | যা ঘটে | কোন ধরনের কাজ |
    |---|---|
-   | Presentation | Client (browser / desktop app) |
-   | Processing (business logic) | Application server (middle tier) |
-   | Storage (data access) | Database server |
+   | পর্দায় menu দেখায়, আপনি 500 চাপেন | **Presentation** (দেখানো ও নেওয়া) |
+   | Balance যথেষ্ট কি না দেখে, 1000 − 500 হিসাব করে | **Processing** (নিয়ম ও হিসাব) |
+   | নতুন balance 500 database-এ লিখে রাখে | **Storage** (জমা রাখা ও খুঁজে আনা) |
 
-   - *Fat client*: most processing on the client. *Thin client*: client does only presentation.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্ন চাইছে logic-এর তিনটি অংশ, মানে তিনটি **কাজ**, কোনো যন্ত্র বা জায়গার নাম নয়।
+   - ধাপ ২: উপরের তিনটি কাজ: Presentation, Processing, Storage।
+   - ধাপ ৩: তাই উত্তর (c)।
+
+   ভুল option গুলোতে "Client" আর "Network" ঢোকানো আছে। এগুলো কাজ নয়। Client একটি computer, network হলো সংযোগ। এটুকু ধরলেই (a), (b), (d) একসঙ্গে বাদ।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Client হলো যেখানে কাজ চলে সেই computer, কাজের ধরন নয়। Processing-ও বাদ পড়েছে।
+   - (b) আবার Client আছে, আর Storage নেই।
+   - (d) Network দুই computer-কে জোড়ে, logic-এর অংশ নয়। Storage-ও নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   কোন কাজ কোথায় চলে, তা দিয়েই client/server ব্যবস্থার ধরন ঠিক হয়:
+
+   | ব্যবস্থা | Presentation | Processing | Storage |
+   |---|---|---|---|
+   | Fat client (2-tier) | client | client | server |
+   | Thin client (2-tier) | client | server | server |
+   | 3-tier | client | application server | database server |
+
+   - Presentation = UI, processing = business logic, storage = database-এর কাজ।
+   - Storage সাধারণত server-এই থাকে।
 
    </blockquote>
    </details>
@@ -3606,42 +4779,50 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) Managing the data access rights of users.** Confidentiality means only authorised people can read the data, and a DBMS protects it by controlling who has which access rights.
+   **সঠিক উত্তর: (c) Managing the data access rights of users.** কে কোন data দেখতে পারবে তা ঠিক করে দিলে গোপন data গোপন থাকে।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   Information security has three main goals, often called the **CIA triad**:
+   Data নিরাপদ রাখার তিনটি লক্ষ্য আছে, একসঙ্গে বলে **CIA triad**:
 
-   - **Confidentiality** — data is not disclosed to unauthorised users.
-   - **Integrity** — data is correct and is not changed wrongly.
-   - **Availability** — data is available when needed.
+   - **Confidentiality** = গোপনীয়তা। যার দেখার অনুমতি নেই, সে দেখতে পারবে না।
+   - **Integrity** = সঠিকতা। Data ভুলভাবে বদলাবে না।
+   - **Availability** = দরকারের সময় data পাওয়া যাবে।
 
-   A DBMS protects **confidentiality** through *access control*. The DBA creates user accounts and gives each user only the rights they need, using SQL commands like:
+   প্রশ্নে আছে "data **confidentiality**", তাই খুঁজব কোন কাজটি অননুমোদিত লোককে data **দেখা** থেকে আটকায়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Access right মানে অনুমতি: কে পড়তে পারবে, কে বদলাতে পারবে।
+   - ধাপ ২: SQL-এ অনুমতি দেয় `GRANT`, ফেরত নেয় `REVOKE`:
 
    ```sql
-   GRANT SELECT ON Account TO teller;
-   REVOKE UPDATE ON Account FROM teller;
+   GRANT SELECT ON Account TO teller;      -- teller এখন দেখতে পারবে
+   REVOKE SELECT ON Account FROM teller;   -- আর পারবে না
    ```
 
-   A user without the `SELECT` privilege cannot read the table, so the data stays confidential.
+   - ধাপ ৩: যার `SELECT` অনুমতি নেই, সে `Account` table-এর balance দেখতে পারে না। গোপনীয়তা রক্ষা হলো। তাই উত্তর (c)।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **a) Checking referential constraints** protects **integrity**: a foreign key must point to an existing row.
-   - **b) Managing a transaction as a logical unit** gives **atomicity and consistency** (all-or-nothing updates), not secrecy.
-   - **d) Placing an exclusive lock** is **concurrency control**; it stops two users changing the same data at once.
+   প্রতিটি option DBMS-এর আসল কাজ, কিন্তু রক্ষা করে অন্য কিছু:
 
-   **Remember for the exam**
+   - (a) Referential constraint দেখে এক table-এর মান অন্য table-এ সত্যিই আছে কি না। এটি **integrity** রক্ষা করে।
+   - (b) Transaction কয়েকটি কাজকে এক করে: হয় সব হবে, নয় কিছুই হবে না। এর নাম **atomicity**।
+   - (d) Exclusive lock একজন data বদলানোর সময় অন্যদের অপেক্ষা করায়। এটি **concurrency control**, একসঙ্গে অনেকের কাজ সামলানো।
 
-   | DBMS function | Protects |
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | DBMS-এর কাজ | কী রক্ষা করে |
    |---|---|
-   | Access rights (GRANT/REVOKE), views, encryption | Confidentiality |
-   | Constraints (primary key, foreign key, CHECK) | Integrity |
-   | Transactions (ACID) | Atomicity, consistency |
-   | Locks, timestamps | Correct concurrent access |
-   | Backup and recovery | Availability / durability |
+   | Access right, view, encryption | Confidentiality |
+   | Primary key, foreign key, `CHECK` | Integrity |
+   | Transaction | Atomicity (সব অথবা কিছুই না) |
+   | Lock | একসঙ্গে চলা কাজের সঠিকতা |
+   | Backup | Availability |
 
-   - Access-control models: **DAC** (discretionary, GRANT/REVOKE), **MAC** (mandatory, security labels), **RBAC** (role-based).
+   - `GRANT` ও `REVOKE` হলো **DCL** (Data Control Language)।
+   - ভালো নিয়ম: প্রত্যেককে শুধু তার কাজের জন্য যতটুকু লাগে ততটুকু অনুমতি দেওয়া (least privilege)।
 
    </blockquote>
    </details>
@@ -3658,31 +4839,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) Dynamic data replication.** Oracle's documentation says materialized views (called *snapshots* in older releases) are used to replicate data to other sites and to cache the results of expensive queries.
+   **সঠিক উত্তর: (b) Dynamic data replication।** Materialized view এক জায়গার data-র কপি আরেক জায়গায় রাখে, আর সেই কপি নিয়মিত হালনাগাদ করে।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   A normal **view** is only a stored query; it holds no data. A **materialized view** actually stores the result rows of its query in a table on disk. It is kept up to date by a **refresh**, which can run on demand, on a schedule, or when the base table changes (`ON COMMIT`).
+   - **View:** একটি জমা রাখা query। এর নিজের কোনো data নেই। প্রতিবার দেখতে চাইলে query-টি নতুন করে চলে।
+   - **Materialized view:** এটিও query থেকে তৈরি, কিন্তু query-র **result**-টা সত্যি সত্যি disk-এ রেখে দেয়। Oracle-এর পুরোনো version-এ এর নাম ছিল **snapshot**। নামটা মানানসই: কোনো এক মুহূর্তের table-এর ছবি তুলে রাখা।
+   - **Refresh:** আসল table বদলালে ছবিটা পুরোনো হয়ে যায়। তখন কপিটাকে আবার মিলিয়ে নেওয়ার নাম refresh।
+   - **Replication:** একই data-র কপি একাধিক জায়গায় রাখা।
 
-   Because it is a physical copy that refreshes itself, a materialized view can copy data from a master site to remote sites. Users there can query local data, which reduces network load and keeps working even when disconnected. This is why it is described as a tool for **data replication**. In data warehouses the same feature is used to store pre-computed summaries.
+   ![ঢাকার master site থেকে চট্টগ্রাম ও খুলনার materialized view-তে refresh হয়ে কপি যাচ্ছে; সেখানকার user কাছের কপিই পড়ে](images/database-materialized-view-replication-0090.svg)
+   *সবুজ তীর দুটি দেখুন: আসল table-এর data refresh হয়ে দূরের দুই site-এ যাচ্ছে।*
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **a) Hiding data from users** is done by ordinary views and privileges.
-   - **c) Table space reduction** — a materialized view *uses extra* space, because it stores a copy.
-   - **d) Data abstraction** is the three-level architecture idea, not the purpose of snapshots.
+   - ধাপ ১: ধরুন আসল table আছে ঢাকায়। খুলনার user প্রতিবার ঢাকা থেকে data আনলে network-এ চাপ পড়ে।
+   - ধাপ ২: তাই খুলনায় একটি materialized view রাখা হলো। User কাছের কপি থেকেই দ্রুত উত্তর পায়।
+   - ধাপ ৩: ঢাকায় data বদলালে refresh কপিটাকেও বদলে দেয়। কপি থেমে থাকে না বলেই একে **dynamic** data replication বলা হয়েছে।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Feature | View | Materialized view |
+   - (a) User-এর কাছ থেকে data লুকানো হয় সাধারণ view আর privilege (অনুমতি) দিয়ে।
+   - (c) জায়গা কমে না, উল্টো বাড়তি জায়গা লাগে, কারণ data-র একটি কপি জমা থাকে।
+   - (d) Data abstraction মানে ভেতরের জটিলতা আড়াল করা। এটি three-level architecture-এর ধারণা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | | View | Materialized view |
    |---|---|---|
-   | Stores data? | No | Yes |
-   | Always current? | Yes | Only after refresh |
-   | Speed | Runs query each time | Fast reads |
-   | Main use | Security, simplicity | Replication, data warehouse summaries |
+   | Data জমা রাখে? | না | হ্যাঁ |
+   | সবসময় টাটকা? | হ্যাঁ | শেষ refresh পর্যন্ত |
+   | মূল কাজ | নিরাপত্তা, সহজ query | replication, data warehouse-এর summary |
 
-   - Refresh types: **COMPLETE**, **FAST** (needs a *materialized view log*), **FORCE**.
-   - **Query rewrite** lets Oracle answer a query from a materialized view automatically.
+   - **COMPLETE** refresh: query পুরোটা আবার চালায়।
+   - **FAST** refresh: শুধু বদলে যাওয়া অংশ আনে। এর জন্য সাধারণত master table-এ materialized view log লাগে।
+   - **FORCE** refresh: আগে FAST চেষ্টা করে, না পারলে COMPLETE।
 
    </blockquote>
    </details>
@@ -3699,30 +4890,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) Modular growth.** A distributed database can grow by adding new sites or servers one at a time, without stopping or redesigning the sites that already work.
+   **সঠিক উত্তর: (d) Modular growth।** Distributed database-কে একটু একটু করে বড় করা যায়: দরকার হলে শুধু নতুন একটি site যোগ করলেই চলে।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   A **distributed database** is one logical database whose data is stored at several sites connected by a network. A **centralized database** keeps all data on one site. When a centralized system runs out of capacity, it usually needs a bigger machine and a disruptive upgrade. In a distributed system you simply add a new site (a new *module*) and place some data there. This easy, step-by-step expansion is called **modular growth**.
+   - **Centralized database:** সব data এক জায়গায়, একটি site-এ।
+   - **Distributed database:** data কয়েকটি site-এ ভাগ করা, site-গুলো network দিয়ে যুক্ত। কিন্তু user-এর কাছে মনে হয় একটিই database।
+   - **Modular growth:** module মানে আলাদা একটি অংশ। Modular growth মানে পুরোটা না বদলে অংশ জুড়ে জুড়ে বড় হওয়া।
 
-   **Why the other options are wrong**
+   ![Centralized system-এ জায়গা শেষ হলে বড় machine লাগে; distributed system-এ network-এ শুধু Site 3 যোগ হয়](images/database-modular-growth-0091.svg)
+   *ডান পাশের সবুজ ঘরটি দেখুন: নতুন site এলো, পুরোনো দুটিতে হাত পড়ল না।*
 
-   - **a) Software cost** — distributed systems usually cost *more* in software, so this is a disadvantage.
-   - **b) Software complexity** — distributed systems are *more* complex (distributed queries, commits, concurrency).
-   - **c) Slow response** — this is not an advantage; local data usually gives *faster* response.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: একটি bank-এর নতুন শাখা খোলা হলো, data বেড়ে গেল।
+   - ধাপ ২: Centralized হলে মূল server-টাই বড় করতে হবে। সেই সময় সবার কাজ আটকে যেতে পারে।
+   - ধাপ ৩: Distributed হলে নতুন শাখায় একটি server বসিয়ে network-এ জুড়ে দিলেই হলো। চালু site-গুলো চলতে থাকে।
+   - ধাপ ৪: চার অপশনের মধ্যে এটিই সুবিধা। বাকি তিনটি আসলে অসুবিধার কথা।
 
-   | Advantages of distributed DB | Disadvantages |
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Software cost: অনেক site সামলানোর software-এর দাম সাধারণত **বেশি**, তাই এটি অসুবিধা।
+   - (b) Software complexity: data কোথায় আছে, সব কপি মিলছে কি না, এসব দেখতে হয় বলে software **বেশি জটিল**। এটিও অসুবিধা।
+   - (c) Slow response: ধীর হওয়া কখনো সুবিধা নয়। বরং data কাছে থাকলে উত্তর আসে **দ্রুত**।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | সুবিধা | অসুবিধা |
    |---|---|
-   | Increased reliability and availability | Software cost and complexity |
-   | Local control of data | Processing overhead (messages) |
-   | Modular growth | Data integrity is harder to keep |
-   | Lower communication costs | Slow response if data is badly distributed |
-   | Faster response for local queries | Harder security |
+   | Reliability ও availability বেশি: একটি site বন্ধ হলেও বাকিগুলো চলে | Software-এর খরচ ও জটিলতা |
+   | Local control: নিজের data নিজের হাতে | Site-গুলোর মধ্যে বাড়তি message আদানপ্রদান |
+   | Modular growth | Data integrity রাখা কঠিন |
+   | কাছের data-তে দ্রুত response | ভুলভাবে ভাগ করলে response ধীর |
 
-   - Data can be distributed by **fragmentation** (horizontal or vertical) and **replication**.
-   - **Two-phase commit (2PC)** keeps distributed transactions atomic.
+   - Data ভাগ করার উপায় দুটি: **fragmentation** (table টুকরো করা) ও **replication** (কপি রাখা)।
 
    </blockquote>
    </details>
@@ -3739,33 +4940,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) All of the above.** MongoDB, CasperDB and ZBase all store data without the fixed table-and-SQL model of a relational database, so all three are NoSQL databases.
+   **সঠিক উত্তর: (d) All of the above।** MongoDB, CasperDB আর ZBase, তিনটির কোনোটিই relational table-এ data রাখে না, তাই তিনটিই NoSQL।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   A **NoSQL** ("Not only SQL") database stores data in a form other than relational tables — as documents, key-value pairs, wide columns or graphs. It usually has a flexible schema and scales out across many servers.
+   - **Relational database** data রাখে table-এ। আগে থেকে column ঠিক করা থাকে, আর কাজ চলে SQL ভাষায়। যেমন MySQL, Oracle।
+   - **NoSQL** মানে "Not only SQL"। এগুলো table-এর বদলে অন্যভাবে data রাখে, যেমন document বা key-value জোড়া। তাই এক record-এ যা যা তথ্য আছে, আরেকটিতে তা না-ও থাকতে পারে।
 
-   - **MongoDB** — the best-known *document* database. It stores JSON-like documents (BSON) in collections.
-   - **ZBase** — a distributed *key-value* store built by Zynga (the FarmVille company). It was the storage backbone of almost all Zynga games.
-   - **CasperDB** — a small Java in-memory database (later ported to JavaScript as Casper.js) that, like MongoDB, stores JSON objects in collections instead of relational tables.
+   একই মানুষের তথ্য দুইভাবে রাখলে পার্থক্যটা চোখে পড়ে:
 
-   Since every listed product is a NoSQL store, "All of the above" is the best choice. MongoDB alone is the most famous, which is why many keys print (a), but (a) leaves out two correct items.
-
-   **Why the other options are wrong**
-
-   - **(a), (b), (c)** each name only one NoSQL database, while all three qualify.
-
-   **Remember for the exam**
-
-   | NoSQL type | Examples |
+   | ধরন | যেভাবে থাকে |
    |---|---|
-   | Document | MongoDB, CouchDB, Couchbase |
-   | Key-value | Redis, DynamoDB, Riak, Membase, ZBase |
-   | Wide-column | Cassandra, HBase, Bigtable |
-   | Graph | Neo4j, Amazon Neptune |
+   | Relational table | `id=1`, `name=Rina`, `phone=NULL` (সব column থাকতেই হয়) |
+   | Document | `{"id": 1, "name": "Rina", "hobby": ["chess"]}` |
+   | Key-value | key `user:1`, value `Rina` |
 
-   - NoSQL systems usually follow **BASE** (Basically Available, Soft state, Eventual consistency) instead of strict **ACID**.
-   - MongoDB is written in C++ and uses BSON; Cassandra was built at Facebook.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: **MongoDB** JSON-এর মতো document রাখে। অনেক document মিলে হয় একটি collection। সবচেয়ে পরিচিত NoSQL এটি।
+   - ধাপ ২: **CasperDB** ছোট একটি Java library। এটি memory-তে JSON object-এর collection রাখে, MongoDB-র ধারণা থেকেই নেওয়া। অর্থাৎ NoSQL।
+   - ধাপ ৩: **ZBase** হলো game কোম্পানি Zynga-র distributed key-value store। Membase নামের আরেক NoSQL থেকে এটি তৈরি।
+   - ধাপ ৪: তিনটিই মিলে গেল, তাই উত্তর "All of the above"।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) MongoDB নিজে ঠিক, কিন্তু শুধু এটি বাছলে বাকি দুটি বাদ পড়ে। নামটা চেনা বলে সবাই এখানেই ভুল করে।
+   - (b), (c) একই কারণ: প্রতিটি একটি করে নাম বলে, অথচ তিনটিই সঠিক।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | NoSQL-এর ধরন | উদাহরণ |
+   |---|---|
+   | Document | MongoDB, CouchDB |
+   | Key-value | Redis, DynamoDB, Riak, ZBase |
+   | Wide-column | Cassandra, HBase |
+   | Graph | Neo4j |
+
+   - অপশনে একটি মাত্র NoSQL আর বাকিগুলো MySQL, Oracle ধরনের হলে সোজা MongoDB-ই উত্তর।
+   - MongoDB document রাখে **BSON** (Binary JSON) format-এ।
 
    </blockquote>
    </details>
@@ -3782,35 +4994,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Candidate keys and Unique Keys are similar.** A unique key is a candidate key that was not picked as the primary key; both are minimal sets of columns that uniquely identify each row.
+   **সঠিক উত্তর: (b) Candidate keys and Unique Keys are similar।** দুটিই একটি row-কে আলাদা করে চেনায়, আর একটি table-এ দুটিই একাধিক থাকতে পারে।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   - A **super key** is any set of columns whose values identify each row uniquely. It may have extra, unnecessary columns.
-   - A **candidate key** is a *minimal* super key: remove any column and it no longer identifies rows uniquely. A table can have several.
-   - The **primary key** is the *one* candidate key the designer chooses. It cannot be NULL.
-   - The remaining candidate keys are called **alternate keys**, and in SQL they are declared with a `UNIQUE` constraint, so they are called **unique keys**.
+   **Key** মানে এমন column (বা কয়েকটি column), যার মান দেখে একটি row চেনা যায়। এই table-টি ধরুন:
 
-   So candidate keys and unique keys play the same role: both identify rows uniquely. That is why statement (b) is the accepted answer.
+   | roll | nid | name |
+   |---|---|---|
+   | 1 | 9001 | Rina |
+   | 2 | 9002 | Karim |
+   | 3 | 9003 | Rina |
 
-   ![Nested ovals: primary key inside candidate key inside super key](images/database-super-candidate-primary-key.jpg)
-   *Figure: Every primary key is a candidate key, and every candidate key is a super key. Source: GeeksforGeeks.*
+   - **Super key:** row চেনাতে পারে এমন যেকোনো column-এর দল। বাড়তি column থাকলেও সমস্যা নেই। যেমন `{roll}`, `{nid}`, `{roll, name}`।
+   - **Candidate key:** যে super key-তে বাড়তি কিছু নেই। এখানে `{roll}` আর `{nid}`। `{roll, name}` নয়, কারণ `name` বাদ দিলেও চেনা যায়।
+   - **Primary key:** candidate key-গুলোর মধ্যে বেছে নেওয়া **একটি**, ধরুন `roll`।
+   - **Alternate key:** যেটি বাছা হলো না, এখানে `nid`। SQL-এ এতে `UNIQUE` লেখা হয়, তাই একে **unique key** বলে।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **(a)** A super key may contain extra columns; a candidate key cannot. They are not the same.
-   - **(c)** A primary key cannot be NULL and there is only one per table; a unique key column can usually hold NULL and there can be many.
-   - **(d)** A table can have many candidate keys but only one primary key, so they are not the same thing.
+   - ধাপ ১: `nid` একই সঙ্গে candidate key আর unique key। দুটির কাজ এক: মান যেন দুবার না আসে।
+   - ধাপ ২: সংখ্যাও মেলে, দুটিই এক table-এ অনেকগুলো হতে পারে।
+   - ধাপ ৩: তাই চারটির মধ্যে (b) সবচেয়ে মানানসই। "Similar" মানে হুবহু এক নয়: SQL-এর `UNIQUE` column-এ সাধারণত `NULL` রাখা যায়, candidate key-তে তত্ত্ব অনুযায়ী নয়।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Key | Unique? | Minimal? | NULL allowed? | How many per table |
-   |---|---|---|---|---|
-   | Super key | Yes | Not needed | — | Many |
-   | Candidate key | Yes | Yes | — | One or more |
-   | Primary key | Yes | Yes | No | Exactly one |
-   | Unique / alternate key | Yes | Yes | Usually yes (one or more NULLs, depends on DBMS) | Many |
-   | Foreign key | No | — | Yes | Many |
+   - (a) Super key-তে বাড়তি column থাকতে পারে, candidate key-তে পারে না।
+   - (c) Primary key-তে `NULL` চলে না এবং table-এ একটিই থাকে। Unique key-তে সাধারণত `NULL` চলে, থাকেও অনেকগুলো।
+   - (d) Candidate key অনেকগুলো হতে পারে, primary key তাদের মধ্যে মাত্র একটি।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Key | বাড়তি column? | NULL? | এক table-এ কয়টি |
+   |---|---|---|---|
+   | Super | থাকতে পারে | - | অনেক |
+   | Candidate | না | না | এক বা একাধিক |
+   | Primary | না | না | একটি |
+   | Unique | - | সাধারণত চলে | অনেক |
+   | Foreign | - | চলে | অনেক |
+
+   - প্রতিটি primary key একটি candidate key, আর প্রতিটি candidate key একটি super key। উল্টোটা সবসময় সত্য নয়।
 
    </blockquote>
    </details>
@@ -3827,34 +5050,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Background Process.** LGWR (Log Writer) is one of Oracle's mandatory background processes, started automatically with the instance.
+   **সঠিক উত্তর: (b) Background Process।** LGWR database চালু হওয়ার সঙ্গে নিজে থেকেই চালু হয় এবং আড়ালে থেকে সবার জন্য কাজ করে।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   Oracle has two kinds of processes:
+   **LGWR** মানে **Log Writer**। নামের দুটি অংশ:
 
-   - **Foreground (server) processes** — created to serve a user session. They parse and run the user's SQL.
-   - **Background processes** — started with the instance and run all the time, doing housekeeping work for everyone, not for one user.
+   - **Log:** database-এ যা যা বদলায়, তার লিখিত হিসাব। Oracle-এ একে বলে **redo log**। বিদ্যুৎ চলে গেলে এই হিসাব দেখে হারানো কাজ আবার করা যায়।
+   - **Writer:** যে লেখে। হিসাবটা প্রথমে memory-তে (redo log buffer) জমে, LGWR সেটি disk-এর online redo log file-এ লিখে দেয়।
 
-   LGWR is a background process. It writes the redo log buffer from memory to the online redo log files on disk, for example when a user commits. Without LGWR the instance cannot run, so it is listed among the **mandatory** background processes.
+   Oracle-এ process (চলন্ত program) মূলত দুই দলের:
 
-   **Why the other options are wrong**
+   | দল | কার জন্য কাজ করে | উদাহরণ |
+   |---|---|---|
+   | Foreground (server process) | একজন user-এর SQL চালায় | আপনার `SELECT` চালানো process |
+   | Background | পুরো database-এর দেখাশোনা করে | LGWR, DBW, SMON |
 
-   - **(a) Foreground Process** — foreground processes serve one user session; LGWR serves the whole instance.
-   - **(c) High Priority Process** — not an Oracle process category.
-   - **(d) Batch Process** — batch jobs are user jobs run in groups; LGWR is not one.
+   একটি হোটেলের কথা ভাবুন। Waiter একজন অতিথির order নেয় (foreground)। রান্নাঘরের হিসাবরক্ষক কোনো একজন অতিথির নয়, সবার হিসাব লেখে (background)।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Background process | Job |
-   |---|---|
-   | LGWR | Writes redo log buffer to online redo log files |
-   | DBWn | Writes dirty buffers to data files |
-   | CKPT | Records checkpoints in control file and data file headers |
-   | SMON | Instance recovery at startup; cleans temporary segments |
-   | PMON | Cleans up failed user processes, frees locks |
-   | ARCn | Archives filled redo logs (ARCHIVELOG mode only) |
-   | RECO | Resolves in-doubt distributed transactions |
+   - ধাপ ১: LGWR কি কোনো একজন user-এর জন্য চালু হয়? না, database instance চালু হলেই চালু হয়।
+   - ধাপ ২: সে সব user-এর পরিবর্তনের হিসাব লেখে, আড়ালে থেকে।
+   - ধাপ ৩: তাই এটি background process। Oracle-এর তালিকায় এটি **mandatory**, অর্থাৎ থাকতেই হবে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Foreground process একজন user-এর session সামলায়, LGWR পুরো instance-এর।
+   - (c) "High Priority Process" নামে Oracle-এর process-এর কোনো ভাগ নেই।
+   - (d) Batch process মানে অনেক কাজ জমিয়ে একসাথে চালানো। LGWR সারাক্ষণ চলে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - LGWR লেখে যখন: user `COMMIT` করে, 3 second পার হয়, redo log buffer এক-তৃতীয়াংশ ভরে, 1 MB জমে, অথবা DBW-র data লেখার আগে।
+   - **DBW** (Database Writer): বদলানো data block লেখে data file-এ।
+   - **CKPT**: checkpoint-এর তথ্য control file ও data file-এর header-এ লেখে।
+   - **SMON**: চালু হওয়ার সময় instance recovery করে। **PMON**: নষ্ট process-এর lock ও জায়গা ছাড়ায়।
+   - **ARCn**: ভরা redo log-এর কপি রাখে। **RECO**: distributed transaction-এর অমীমাংসিত কাজ মেটায়।
 
    </blockquote>
    </details>
@@ -3871,37 +5103,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) speedup.** *Speedup* means running the same task in less time by adding more processors, disks or servers (more parallelism).
+   **সঠিক উত্তর: (c) speedup।** কাজ একই রেখে বেশি processor লাগিয়ে তাড়াতাড়ি শেষ করার নামই speedup।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   A **parallel database** uses many processors and disks at the same time. Two numbers measure how well it uses them:
+   একটি বড় table থেকে হিসাব বের করতে একটি processor-এর অনেক সময় লাগে। কাজটা কয়েকটি processor বা disk-এ ভাগ করে একসাথে চালানো যায়। একে বলে **parallelism**, আর কয়টি একসাথে চলছে সেটি হলো **degree of parallelism**।
 
-   - **Speedup** — keep the task the *same* and add resources. If a query took 60 seconds on one machine and 30 seconds on two, the speedup is 60 / 30 = 2.
+   Processor বাড়িয়ে দুই রকম লাভ হতে পারে:
 
-   $$\text{Speedup} = \frac{\text{time on small system}}{\text{time on large system}}$$
+   - **Speedup:** কাজ আগেরটাই, সময় কমে।
+   - **Scaleup:** কাজ বড় হয়, processor-ও সেই অনুপাতে বাড়ে, সময় আগের মতোই থাকে।
 
-   If $N$ times more hardware gives a speedup of $N$, it is called **linear speedup**.
+   ![বামে speedup: 100 GB কাজ 60 s থেকে 30 s; ডানে scaleup: 200 GB কাজও 60 s-এ শেষ](images/database-speedup-vs-scaleup-0095.svg)
+   *দুই পাশের data-র পরিমাণ মিলিয়ে দেখুন: বামে 100 GB-ই আছে, ডানে 200 GB হয়েছে।*
 
-   - **Scaleup** — make the task $N$ times *bigger* and give $N$ times more resources. If it still finishes in the same time, we have **linear scaleup**.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   The question says "the given task in less time", so it is speedup.
+   - ধাপ ১: প্রশ্নে "**the given task**", মানে কাজটা নির্দিষ্ট, বড় হচ্ছে না।
+   - ধাপ ২: "**in less time**", মানে সময় কমছে।
+   - ধাপ ৩: একই কাজ, কম সময়। এটাই speedup।
 
-   **Why the other options are wrong**
+   ছবির হিসাবে 60 s-এর কাজ 30 s-এ শেষ হলো, তাই:
 
-   - **a) scale up** — handles a *bigger* task in the *same* time; the task size here does not change.
-   - **b) roll up** — an OLAP operation that summarises data to a higher level (for example, from city to country).
-   - **d) Data Warehouse** — a store of historical data for analysis, not a performance measure.
+   $$\text{Speedup} = \frac{60}{30} = 2$$
 
-   **Remember for the exam**
+   2 গুণ processor-এ ঠিক 2 গুণ দ্রুত হলে তাকে **linear speedup** বলে।
 
-   | Term | Task size | Resources | Goal |
-   |---|---|---|---|
-   | Speedup | Same | More | Less time |
-   | Scaleup | Larger | More (in proportion) | Same time |
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - Factors that stop perfect speedup/scaleup: **start-up cost**, **interference** (contention for shared resources) and **skew** (uneven work across processors).
-   - OLAP operations: roll-up, drill-down, slice, dice, pivot.
+   - (a) Scale up-এ কাজও বড় হয়, আর সময় একই থাকে। নাম কাছাকাছি বলে ভুল বেশি হয়।
+   - (b) Roll up হলো OLAP-এর (data বিশ্লেষণের) কাজ: ছোট হিসাব জুড়ে বড় হিসাব, যেমন জেলা থেকে বিভাগ।
+   - (d) Data Warehouse হলো বিশ্লেষণের জন্য পুরোনো data-র বড় ভান্ডার।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Speedup = ছোট system-এর সময় ÷ বড় system-এর সময়।
+   - একই কাজ, কম সময় = **speedup**। বড় কাজ, একই সময় = **scaleup**।
+   - বাস্তবে পুরো লাভ পাওয়া যায় না তিন কারণে: **startup cost** (অনেক process চালু করার সময়), **interference** (একই disk বা memory নিয়ে টানাটানি), **skew** (কাজ সমান ভাগ না হওয়া)।
 
    </blockquote>
    </details>
@@ -3918,35 +5156,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) Instance.** The data actually stored in the database at a particular moment is called an *instance* (or *database state*, or *snapshot*).
+   **সঠিক উত্তর: (b) Instance।** ঠিক এই মুহূর্তে database-এ যে data আছে, সেটাই instance।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   A database has two sides:
+   একটি database-কে দুই দিক থেকে দেখা যায়:
 
-   - **Schema** — the overall *design*: table names, columns, data types and constraints. It is planned once and changes rarely.
-   - **Instance** — the *contents* at one moment. Every insert, update or delete creates a new instance.
+   - **Schema:** নকশা। কোন table আছে, কোন column আছে, কোনটিতে সংখ্যা আর কোনটিতে লেখা বসবে।
+   - **Instance:** সেই নকশার ভেতরে এখন যে data বসে আছে।
 
-   A simple comparison: in a programming language, the *type declaration* of a variable is like the schema, and the *value* the variable holds right now is like the instance.
+   যেমন `student(roll, name)` হলো schema। এর instance সময়ের সঙ্গে বদলায়:
 
-   **Why the other options are wrong**
-
-   - **a) Schema** — the structure or design, not the current data.
-   - **c) Relation** — a table in the relational model; it has both a schema and an instance.
-   - **d) Record** — one row (tuple) only, not the whole collection.
-
-   **Remember for the exam**
-
-   | Term | Meaning | Changes |
+   | সময় | ভেতরের data (instance) | Schema |
    |---|---|---|
-   | Schema (intension) | Design of the database | Rarely |
-   | Instance (extension / state) | Data at one moment | Often |
-   | Physical schema | Design at storage level | — |
-   | Logical schema | Design at logical level | — |
-   | Subschema | Schema at the view level | — |
+   | সকাল ১০টা | (1, Rina) | `student(roll, name)` |
+   | সকাল ১১টা, একজন ভর্তি হলো | (1, Rina), (2, Karim) | `student(roll, name)` |
 
-   - Schema = *intension*; instance = *extension*.
-   - In Oracle, "instance" also means the memory + background processes; don't mix the two meanings.
+   সকাল ১০টা আর ১১টার instance আলাদা, কিন্তু schema একই।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: "**information stored**" মানে নকশা নয়, ভেতরের data।
+   - ধাপ ২: "**at a particular moment**" মানে একটি সময়ের ছবি। পরের মুহূর্তেই বদলাতে পারে।
+   - ধাপ ৩: দুটি মিলিয়ে পাওয়া যায় instance। এজন্যই এর আরেক নাম **snapshot** বা **database state**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Schema হলো নকশা, এতে data থাকে না। এটি কদাচিৎ বদলায়।
+   - (c) Relation মানে একটি table। প্রশ্ন পুরো database-এর data নিয়ে।
+   - (d) Record মানে মাত্র একটি row, যেমন (1, Rina)।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - C-র সঙ্গে মিলিয়ে নিন: `int x;` লেখাটা schema-র মতো, আর এখন `x`-এর মান 5 হলে সেই 5 হলো instance-এর মতো।
+   - Schema = **intension**, instance = **extension**।
+   - `INSERT`, `UPDATE`, `DELETE` instance বদলায়। `CREATE`, `ALTER`, `DROP` schema বদলায়।
+   - Oracle-এ "instance" শব্দের আলাদা মানে আছে: memory আর background process মিলিয়ে চলন্ত অংশটি।
 
    </blockquote>
    </details>
@@ -3963,36 +5208,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Data integrity.** Data integrity is the degree to which the data in a database is accurate, correct and consistent.
+   **সঠিক উত্তর: (A) Data integrity।** Database-এর data কতটা নির্ভুল ও সঠিক, সেটাই বলে data integrity।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   **Data integrity** means the stored data can be trusted: values are correct, they agree with one another, and they follow the rules of the business. A DBMS maintains integrity using **integrity constraints**, which are rules checked every time data is inserted or changed. For example:
+   **Integrity** শব্দের সহজ মানে অটুট ও বিশ্বাসযোগ্য থাকা। Data integrity আছে মানে data-র উপর ভরসা করা যায়। ভুল data কেমন হয় দেখুন:
+
+   | acc_no | balance | branch | সমস্যা |
+   |---|---|---|---|
+   | 101 | 5000 | ঢাকা | ঠিক আছে |
+   | 101 | 700 | খুলনা | একই acc_no দুবার |
+   | 103 | -900 | ঢাকা | জমা কখনো ঋণাত্মক হওয়ার কথা নয় |
+   | 104 | 300 | চাঁদ | এই নামে কোনো branch-ই নেই |
+
+   DBMS যেন এমন data ঢুকতেই না দেয়, তার জন্য table বানানোর সময় নিয়ম লিখে দেওয়া হয়। এগুলোর নাম **integrity constraint**:
 
    ```sql
-   CREATE TABLE Account (
-     acc_no   INT PRIMARY KEY,                    -- entity integrity
-     balance  DECIMAL(12,2) CHECK (balance >= 0), -- domain rule
-     branch   INT REFERENCES Branch(branch_id)    -- referential integrity
+   CREATE TABLE account (
+     acc_no  INT PRIMARY KEY,
+     balance DECIMAL(12,2) CHECK (balance >= 0),
+     branch  INT REFERENCES branch(branch_id)
    );
    ```
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **B) Data security** — protects data from unauthorised access; it is about *who* can see or change data, not whether it is correct.
-   - **C) Data validity** — checks that a value is in an allowed format or range. It is only one part of integrity, not the general term for accuracy and correctness.
-   - **D) None of these** — wrong, because A fits.
+   - ধাপ ১: প্রশ্নের দুটি শব্দ ধরুন: **accurate** (নির্ভুল) আর **correct** (সঠিক)।
+   - ধাপ ২: অর্থাৎ data-র **মান ঠিক আছে কি না**, সেই কথা হচ্ছে। কে দেখতে পারবে, সেই কথা নয়।
+   - ধাপ ৩: নির্ভুলতার এই ধারণাটির নামই data integrity।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Integrity type | Rule |
-   |---|---|
-   | Entity integrity | Primary key cannot be NULL |
-   | Referential integrity | Foreign key must match an existing primary key or be NULL |
-   | Domain integrity | Values must come from the column's allowed domain |
-   | User-defined | Business rules (CHECK, triggers) |
+   - (B) Data security দেখে **কে** data ছুঁতে পারবে। Data নিরাপদ হয়েও ভুল হতে পারে।
+   - (C) Data validity দেখে মানটি ঠিক format বা সীমার মধ্যে কি না। বয়স 25 valid, কিন্তু আসল বয়স 30 হলে তা accurate নয়। তাই এটি integrity-র একটি অংশ মাত্র।
+   - (D) A সঠিক, তাই এটি নয়।
 
-   - Integrity = correctness; security = protection; consistency = no conflicting copies.
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Entity integrity:** primary key কখনো `NULL` হবে না।
+   - **Referential integrity:** foreign key-র মান অন্য table-এ সত্যিই থাকতে হবে, অথবা `NULL` হবে।
+   - **Domain integrity:** column-এর মান তার নির্ধারিত ধরন ও সীমার মধ্যে থাকবে।
+   - Integrity = সঠিকতা, security = সুরক্ষা, consistency = data-র এক অংশের সঙ্গে আরেক অংশের বিরোধ না থাকা।
 
    </blockquote>
    </details>
@@ -4009,30 +5265,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D. MS Access.** Microsoft Access is a database management system: it lets you create tables, link them, run queries and build forms and reports.
+   **সঠিক উত্তর: (D) MS Access।** চারটির মধ্যে শুধু MS Access-ই table বানিয়ে data জমা রাখা ও খোঁজার জন্য তৈরি database software।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   A **DBMS (Database Management System)** is software that stores data in an organised way and lets users add, find, update and delete it safely. **Microsoft Access** is a desktop *relational* DBMS that comes with Microsoft Office. It uses the Jet / ACE database engine and saves the database in `.accdb` (older `.mdb`) files. It supports tables, relationships, SQL queries, forms and reports, which makes it popular for small offices.
+   - **Database:** গুছিয়ে রাখা অনেক তথ্য, যেমন একটি স্কুলের সব student-এর তালিকা।
+   - **DBMS** (Database Management System): যে software দিয়ে database বানানো, data ঢোকানো, খোঁজা, বদলানো ও মোছা যায়।
 
-   **Why the other options are wrong**
+   ব্যাপারটা একটি library-র মতো: বইগুলো হলো database, আর যে librarian বই তোলে, খুঁজে দেয় ও নিয়ম মানায়, সে হলো DBMS।
 
-   - **A. MS Word** — a word processor for writing documents.
-   - **B. MS Excel** — a spreadsheet program. It can hold lists of data, but it has no real relationships, constraints or transaction control, so it is not a DBMS.
-   - **C. C++** — a programming language.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   প্রতিটি software-কে একটি প্রশ্ন করুন: "এর মূল কাজ কী?"
 
-   | Software | Type |
-   |---|---|
-   | MS Access, Oracle, MySQL, SQL Server, PostgreSQL, DB2, SQLite | DBMS / RDBMS |
-   | MS Excel, LibreOffice Calc | Spreadsheet |
-   | MS Word | Word processor |
-   | MS PowerPoint | Presentation |
-   | C, C++, Java, Python | Programming languages |
+   | Software | মূল কাজ | DBMS? |
+   |---|---|---|
+   | MS Word | চিঠি, document লেখা | না |
+   | MS Excel | হিসাব ও chart | না |
+   | C++ | program লেখার ভাষা | না |
+   | MS Access | table, তাদের সম্পর্ক, query | **হ্যাঁ** |
 
-   - MS Access file extension: `.accdb` (since Access 2007), `.mdb` (older).
-   - In MS Access, the four main objects are **Tables, Queries, Forms and Reports**.
+   MS Access-এ একাধিক table-কে key দিয়ে জোড়া যায়, আর query দিয়ে প্রয়োজনীয় data তোলা যায়। Table-গুলোর মধ্যে সম্পর্ক থাকে বলে এটি আসলে একটি **RDBMS** (Relational DBMS)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) MS Word একটি word processor।
+   - (B) MS Excel একটি spreadsheet। এতেও row আর column আছে বলে অনেকে ভুল করেন। কিন্তু Excel দুটি তালিকার সম্পর্ক পাহারা দেয় না: যে student নেই, তার নম্বরও সে লিখতে দেবে।
+   - (C) C++ একটি programming language। এটি দিয়ে DBMS বানানো যায়, কিন্তু নিজে DBMS নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - DBMS-এর উদাহরণ: MS Access, Oracle, MySQL, SQL Server, PostgreSQL, DB2, SQLite।
+   - MS Access-এর file: নতুনটি `.accdb` (Access 2007 থেকে), পুরোনোটি `.mdb`।
+   - MS Access-এর প্রধান চার object: **Table, Query, Form, Report**।
+   - PowerPoint = presentation, Excel = spreadsheet, Word = word processing।
 
    </blockquote>
    </details>
@@ -4049,36 +5315,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Nodes.** In a hypermedia database, each piece of information is stored in a **node**, and nodes are joined by **links** that the user can follow.
+   **সঠিক উত্তর: (b) Nodes।** Hypermedia-তে তথ্যের প্রতিটি টুকরো একটি node-এ থাকে, আর node-গুলো link দিয়ে জোড়া থাকে।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   **Hypertext** is text that contains links to other text. **Hypermedia** extends this idea to other media, so a piece of information can be text, a picture, sound or video. In a hypermedia database:
+   - **Hypertext:** এমন লেখা, যার কোনো শব্দে click করলে অন্য লেখায় চলে যাওয়া যায়।
+   - **Hypermedia:** একই ব্যাপার, তবে শুধু লেখা নয়, ছবি, sound, video-ও থাকে।
+   - **Node:** তথ্যের একটি টুকরো বা থামার জায়গা। একটি page, একটি ছবি বা একটি video, প্রতিটিই একেকটি node।
+   - **Link:** এক node থেকে আরেক node-এ যাওয়ার পথ।
 
-   - each unit of information (a page, an image, a video clip) is a **node**,
-   - the connections between related units are **links**,
-   - the user moves from node to node by following links, instead of running fixed queries.
+   ![চারটি node: লেখা, ছবি, video ও sound; নীল তীর হলো link](images/database-hypermedia-nodes-links-0099.svg)
+   *প্রতিটি রঙিন ঘর একটি node। তথ্য থাকে ঘরে, তীরে থাকে শুধু পথ।*
 
-   The World Wide Web is the biggest example: web pages are nodes and hyperlinks are links. Because nodes can be linked in any way, a hypermedia database has no fixed schema like a relational database.
+   **মনে রাখার সহজ উপায়**
 
-   **Why the other options are wrong**
+   Website-এর কথা ভাবুন, এটিই সবচেয়ে বড় hypermedia। আপনি একটি page পড়ছেন, সেখানকার link-এ click করে আরেকটি page-এ গেলেন। Page-গুলো হলো node। তথ্য কোথায় ছিল? Page-এ, মানে **node-এ**।
 
-   - **(a) Cubes** — used in OLAP / data warehouses for multidimensional analysis.
-   - **(c) Signals** — a communication term, not a storage unit.
-   - **(d) Symbols** — not the storage unit of hypermedia.
+   প্রশ্নের "information bits" মানে 0 আর 1-এর bit নয়, তথ্যের ছোট ছোট টুকরো।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Database type | Basic storage unit |
+   - (a) Cube থাকে OLAP বা data warehouse-এ। সেখানে একই data-কে সময়, এলাকা, পণ্য এমন কয়েক দিক থেকে দেখা হয়।
+   - (c) Signal হলো তার বা বাতাসে data পাঠানোর রূপ, জমা রাখার একক নয়।
+   - (d) Symbol মানে চিহ্ন। Hypermedia-তে তথ্য রাখার একক এটি নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Database-এর ধরন | তথ্য থাকে |
    |---|---|
-   | Hypermedia | Nodes linked by links |
-   | Relational | Tables (rows and columns) |
-   | Hierarchical | Tree of records (parent–child) |
-   | Network | Records linked as a graph (sets) |
-   | OLAP / multidimensional | Data cubes |
-   | Object-oriented | Objects |
+   | Hypermedia | node, link দিয়ে জোড়া |
+   | Relational | table |
+   | Hierarchical | tree (parent-child) |
+   | Network | graph-এর মতো জোড়া record |
+   | Multidimensional (OLAP) | cube |
 
-   - Ted Nelson coined the terms *hypertext* and *hypermedia* in the 1960s.
+   - "Hypertext" ও "hypermedia" শব্দ দুটি **Ted Nelson**-এর দেওয়া, ছাপা হয় 1965 সালে।
 
    </blockquote>
    </details>
@@ -4095,32 +5366,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Data structure.** A data directory (data dictionary) holds the *definitions* of data — names, types, sizes and how elements group together — which is the structure of the data.
+   **সঠিক উত্তর: (A) Data structure।** Data directory-তে আসল data থাকে না, থাকে data-র গঠনের বিবরণ।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   A **data dictionary** (also called a data directory or data repository) is a central catalogue of **metadata**, i.e. data about data. It does not hold the business data itself. Instead it records, for every item:
+   **Data directory** আর **data dictionary** এখানে একই জিনিস। Dictionary যেমন শব্দের মানে বলে, data dictionary তেমনি বলে database-এর প্রতিটি data item আসলে কী। "Data সম্পর্কে data"-কে বলে **metadata**।
 
-   - its name and any aliases,
-   - its type and length (for example `CHAR(30)`),
-   - allowed values or range,
-   - which group of fields it belongs to (its **data structure**),
-   - where it is used.
+   ধরুন আসল table-এ আছে `Rina, 25`। Data dictionary-তে থাকবে এরকম:
 
-   So the core thing a data directory describes is the **structure** of the data. In systems analysis, the dictionary also has entries for data flows and data stores, but each of those entries is itself described in terms of data structures and data elements. This is why "data structure" is the expected answer; note that some books would say all three are recorded.
+   | নাম | ধরন | দৈর্ঘ্য | সীমা | কোন দলে |
+   |---|---|---|---|---|
+   | `name` | CHAR | 30 | - | `student` |
+   | `age` | INT | - | 5 থেকে 60 | `student` |
 
-   **Why the other options are wrong**
+   "Rina" বা 25 এখানে কোথাও নেই। আছে কেবল কোন ঘরে কী ধরনের জিনিস বসবে আর কোন কোন ঘর মিলে একটি `student` record হয়। এই গঠনটাই **data structure**।
 
-   - **B) Data flows** — these are drawn in a *data flow diagram (DFD)*; the dictionary only describes their contents.
-   - **C) Data store** — the store holds the real data; the dictionary only describes it.
-   - **D) None** — wrong, because the dictionary clearly records data structures.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: Dictionary-র কাজ বিবরণ রাখা, data রাখা বা সরানো নয়।
+   - ধাপ ২: সেই বিবরণ মূলত গঠনের: নাম, ধরন, দৈর্ঘ্য, কোনটির সঙ্গে কোনটি।
+   - ধাপ ৩: তাই সেরা উত্তর data structure।
 
-   - Data dictionary = metadata repository = system catalog (in a DBMS).
-   - **Active** dictionary: updated automatically by the DBMS. **Passive** dictionary: updated manually.
-   - In structured analysis the dictionary describes four things: **data elements, data structures, data flows and data stores**.
-   - DFD symbols: process, data flow, data store, external entity.
+   একটু সততা দরকার: systems analysis-এর বইয়ে dictionary-তে data flow ও data store-এর বিবরণও লেখা হয়। তবে সেগুলোও বর্ণনা করা হয় data structure দিয়েই। তাই একটি বাছতে হলে A-ই মানায়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) Data flow মানে data কোথা থেকে কোথায় যাচ্ছে। এটি আঁকা হয় **DFD** (Data Flow Diagram)-এ।
+   - (C) Data store মানে যেখানে আসল data জমা থাকে, যেমন একটি file।
+   - (D) A মিলে যাচ্ছে, তাই None নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Data dictionary = **metadata**-র ভান্ডার। DBMS-এর ভেতরে এর নাম system catalog।
+   - **Active** dictionary DBMS নিজেই হালনাগাদ করে, **passive** dictionary মানুষ হাতে করে।
+   - Systems analysis-এ dictionary চার জিনিসের বিবরণ রাখে: data element, data structure, data flow, data store।
+   - DFD-র চার চিহ্ন: process, data flow, data store, external entity।
 
    </blockquote>
    </details>
@@ -4137,36 +5417,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Data integrity.** Data integrity is the term for how accurate and correct the data in a database is.
+   **সঠিক উত্তর: (A) Data integrity।** Data সঠিক ও নির্ভুল থাকার মাত্রাকেই data integrity বলে।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   When data has **integrity**, it is complete, accurate and consistent, and it obeys the rules defined for it. A DBMS keeps integrity mainly through **integrity constraints**:
+   একটি bank-এর database ধরুন। সেখানে data নিয়ে তিন রকম প্রশ্ন উঠতে পারে:
 
-   - a **primary key** makes each row unique and not NULL,
-   - a **foreign key** makes sure a referenced row really exists,
-   - a **CHECK** constraint keeps a value inside an allowed range (for example, age ≥ 18),
-   - **NOT NULL** stops required fields from being empty.
-
-   If a customer's balance is shown as −500 when overdrafts are not allowed, or an order points to a customer who does not exist, the database has lost integrity.
-
-   **Why the other options are wrong**
-
-   - **B) Data security** — about protecting data from unauthorised users (passwords, privileges, encryption), not about correctness.
-   - **C) Data validity** — only checks that an input matches a format or range; it is one way to support integrity, not the full idea of accuracy and correctness.
-   - **D) None of the above** — wrong, because A is correct.
-
-   **Remember for the exam**
-
-   | Term | Meaning |
+   | প্রশ্ন | যে বিষয়ের প্রশ্ন |
    |---|---|
-   | Data integrity | Accuracy and correctness of data |
-   | Data consistency | All copies of the same data agree |
-   | Data security | Protection from unauthorised access |
-   | Data independence | Change one schema level without changing the next |
-   | Data redundancy | Same data stored more than once |
+   | রিনার balance কি সত্যিই 5000, নাকি ভুল লেখা? | **Data integrity** |
+   | রিনার balance বাইরের কেউ দেখে ফেলছে না তো? | **Data security** |
+   | Phone-এর ঘরে 11টি digit আছে তো, নাকি অক্ষর ঢুকে গেছে? | **Data validity** |
 
-   - Main integrity rules: entity integrity, referential integrity, domain integrity.
+   প্রথমটি আসল মান ঠিক কি না দেখে, দ্বিতীয়টি দেখে পাহারা, তৃতীয়টি শুধু লেখার ধরন।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্ন বলছে "accurate and correct", মানে data বাস্তবের সঙ্গে মিলছে কি না।
+   - ধাপ ২: উপরের table-এর প্রথম প্রশ্নটিই এটি।
+   - ধাপ ৩: তাই উত্তর data integrity।
+
+   DBMS এই সঠিকতা ধরে রাখে কিছু নিয়ম দিয়ে, যাদের নাম **integrity constraint**। যেমন `PRIMARY KEY` একই row দুবার আসতে দেয় না, আর `NOT NULL` জরুরি ঘর খালি রাখতে দেয় না।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) Data security মানে অনুমতি ছাড়া কেউ যেন data দেখতে বা বদলাতে না পারে। এর হাতিয়ার password, privilege, encryption।
+   - (C) Data validity মানে মানটি নিয়ম মেনে লেখা। Phone নম্বর 11 digit-এর হয়েও অন্য কারও নম্বর হতে পারে। তখন valid, কিন্তু সঠিক নয়।
+   - (D) A-ই সঠিক, তাই এটি বাদ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Integrity** = সঠিকতা, **security** = সুরক্ষা।
+   - **Consistency** = একই data-র সব জায়গায় একই মান।
+   - **Redundancy** = একই data বারবার রাখা। এতে এক জায়গায় বদলে অন্য জায়গায় না বদলালে integrity নষ্ট হয়।
+   - **Data independence** = এক level-এর schema বদলালেও উপরের level ঠিক থাকা।
+   - Integrity-র তিন নিয়ম: entity, referential ও domain integrity।
 
    </blockquote>
    </details>
@@ -4183,20 +5468,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) creating and processing forms.** Designing data-entry forms is the job of the application or front-end tool, not a core function of the DBMS.
+   **সঠিক উত্তর: (A) creating and processing forms।** Form বানানো application-এর কাজ, DBMS-এর মূল কাজ নয়।
 
-   A **DBMS** (Database Management System) is the software that sits between users and the stored data. Its core jobs are to create the database (define tables and structure), store and process data (insert, update, delete, query), and help manage the database (security, backup, recovery, concurrency control). Forms are user-interface screens. They are built in front-end tools such as MS Access form designer, a web page or a desktop app, which then send requests to the DBMS.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong (they ARE DBMS functions):**
-   - B) Creating databases — the DBMS defines the schema using DDL (Data Definition Language).
-   - C) Processing data — the DBMS runs queries and changes data using DML (Data Manipulation Language).
-   - D) Administering databases — the DBMS gives tools for user rights, backup, recovery and tuning.
+   প্রশ্নে **except** আছে। মানে তিনটি DBMS-এর কাজ, একটি নয়; সেই একটিকে খুঁজতে হবে।
 
-   **Remember for the exam:**
-   - Main DBMS functions: data definition, data storage/retrieval, data manipulation, security and authorization, integrity checking, concurrency control, backup and recovery, data dictionary management.
-   - DDL = `CREATE`, `ALTER`, `DROP`; DML = `SELECT`, `INSERT`, `UPDATE`, `DELETE`; DCL = `GRANT`, `REVOKE`; TCL = `COMMIT`, `ROLLBACK`.
-   - The person who manages the DBMS is the **DBA** (Database Administrator).
-   - Forms and reports are front-end / application-layer objects.
+   একটি online ভর্তির system-এ দুটি অংশ থাকে:
+
+   - **Application (front-end):** user যা চোখে দেখে। নাম, জন্মতারিখ লেখার ঘরওয়ালা পর্দাটির নাম **form**।
+   - **DBMS (back-end):** পেছনের software, যে data জমা রাখে, খোঁজে আর পাহারা দেয়।
+
+   পথটা এমন: user form পূরণ করে, application সেটি SQL বানিয়ে DBMS-কে পাঠায়, DBMS table-এ লেখে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রতিটি কাজ কোন অংশ করে, মিলিয়ে দেখি:
+
+   | কাজ | কে করে | যেমন |
+   |---|---|---|
+   | Database তৈরি | DBMS | `CREATE TABLE ...` |
+   | Data process করা | DBMS | `INSERT`, `SELECT` |
+   | Database administration | DBMS | অনুমতি দেওয়া, backup |
+   | **Form তৈরি ও চালানো** | **Application** | ভর্তির web page |
+
+   Form-এর ঘরেই মিল নেই, তাই উত্তর A।
+
+   MS Access-এ form বানানো যায় বলে দ্বিধা হতে পারে। কারণ Access-এ DBMS আর application বানানোর tool একসাথে দেওয়া আছে। Form-এর অংশটি সেই বাড়তি tool, DBMS-এর মূল কাজ নয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) Database তৈরি করা DBMS-এর কাজ। এতে লাগে **DDL** (Data Definition Language)।
+   - (C) Data process করাও DBMS-এর কাজ। এতে লাগে **DML** (Data Manipulation Language)।
+   - (D) DBMS নিরাপত্তা, backup ও recovery-র ব্যবস্থা দেয়, যা দিয়ে **DBA** (Database Administrator) database চালান।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - DBMS-এর মূল কাজ: data definition, data manipulation, security, integrity, concurrency control (একসাথে অনেক user সামলানো), backup ও recovery, data dictionary রাখা।
+   - DDL: `CREATE`, `ALTER`, `DROP`। DML: `INSERT`, `UPDATE`, `DELETE`, `SELECT`।
+   - DCL: `GRANT`, `REVOKE`। TCL: `COMMIT`, `ROLLBACK`।
+   - Form আর report থাকে application বা front-end-এ।
 
    </blockquote>
    </details>
@@ -4213,27 +5524,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a. RDBMS.** Microsoft Access is a *relational database management system*: it stores data in tables made of rows and columns and links those tables with primary and foreign keys.
+   **সঠিক উত্তর: (a) RDBMS।** Microsoft Access data রাখে table-এ, আর table-গুলোকে key দিয়ে একে অন্যের সঙ্গে জোড়ে।
 
-   An **RDBMS** is software that manages data using the relational model, where data lives in related tables and is queried with SQL. Access is a desktop RDBMS from Microsoft, first released in 1992. It uses the **Access Database Engine (ACE)**, formerly called the **Jet** engine, and adds a graphical interface with tables, queries, forms, reports, macros and modules. Its files use the extensions `.accdb` (newer) and `.mdb` (older).
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   তিনটি অপশনের শেষে একই **DBMS** (Database Management System) আছে, মানে database চালানোর software। পার্থক্য শুধু সামনের অক্ষরে, অর্থাৎ data কোন রূপে থাকে:
 
-   - **b. OODBMS** (Object-Oriented DBMS) stores data as objects with methods, like objects in Java or C++ (examples: db4o, ObjectDB). Access does not store objects this way.
-   - **c. ORDBMS** (Object-Relational DBMS) adds object features such as user-defined types and inheritance to a relational system (examples: PostgreSQL, Oracle). Access has no such features.
-   - **d. All of these** is wrong because Access is only relational.
+   - **R = Relational:** data থাকে table-এ। এক table আরেকটির সঙ্গে key দিয়ে যুক্ত।
+   - **OO = Object-Oriented:** data থাকে object হিসেবে। Java বা C++-এর object-এর মতো, data আর method একসাথে।
+   - **OR = Object-Relational:** মূলত table, তার সঙ্গে object-এর কিছু সুবিধা, যেমন নিজের বানানো data type।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Type | Examples |
+   Access-এ দুটি table ধরুন:
+
+   | student: roll | name |
    |---|---|
-   | RDBMS | MS Access, MySQL, SQL Server, Oracle, DB2, SQLite |
-   | ORDBMS | PostgreSQL, Oracle (object features) |
-   | OODBMS | db4o, ObjectDB, Versant |
-   | NoSQL | MongoDB (document), Cassandra (column), Redis (key-value), Neo4j (graph) |
+   | 1 | Rina |
+   | 2 | Karim |
 
-   - MS Access is part of Microsoft Office / Microsoft 365 (Professional editions).
-   - Its four main objects are Tables, Queries, Forms and Reports.
+   | result: roll | marks |
+   |---|---|
+   | 1 | 85 |
+   | 2 | 72 |
+
+   - ধাপ ১: Data আছে row আর column-এ সাজানো table-এ।
+   - ধাপ ২: দুই table-এ `roll` আছে। সেটি ধরে জানা যায় Rina পেয়েছে 85। এই সম্পর্কই **relational** কথাটির মূল।
+   - ধাপ ৩: Access-এ object বা তার method জমা রাখার ব্যবস্থা নেই। তাই এটি RDBMS।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) OODBMS সরাসরি object জমা রাখে। যেমন db4o, ObjectDB।
+   - (c) ORDBMS-এ table-এর সঙ্গে object-এর সুবিধাও থাকে। পরিচিত উদাহরণ PostgreSQL।
+   - (d) Access তিন রকমের একসাথে নয়, শুধু relational।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - RDBMS: MS Access, MySQL, SQL Server, SQLite, Oracle, DB2।
+   - Oracle ও DB2-তে object-এর সুবিধাও যোগ হয়েছে, তাই কোনো কোনো বইয়ে এদের ORDBMS বলা হয়।
+   - MS Access প্রথম আসে **1992** সালে। এর ভেতরের engine-এর নাম আগে ছিল **Jet**, এখন **ACE**।
+   - File-এর extension `.accdb` (নতুন) ও `.mdb` (পুরোনো)।
+   - প্রধান চার object: Table, Query, Form, Report।
 
    </blockquote>
    </details>
@@ -4250,26 +5581,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Relational Database Management System.** An RDBMS is a DBMS that stores data in related tables.
+   **সঠিক উত্তর: (a) Relational Database Management System।** যে software সম্পর্কযুক্ত table-এ data রাখে ও চালায়, সেটাই RDBMS।
 
-   In an RDBMS, data lives in **tables** (also called *relations*). Each table has rows (*tuples*) and columns (*attributes*). Tables are linked to each other by keys: a **primary key** identifies each row, and a **foreign key** in another table points to it. Users work with the data using **SQL** (Structured Query Language). The relational model was proposed by **E. F. Codd** in 1970.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - (b) and (c) are made-up expansions; they are not the meaning of RDBMS.
-   - (d) None of these — wrong, because (a) is correct.
+   নামটা টুকরো করে পড়লেই মানে বেরিয়ে আসে:
 
-   **Remember for the exam:**
+   | অক্ষর | শব্দ | সহজ মানে |
+   |---|---|---|
+   | R | Relational | data থাকে relation-এ, মানে table-এ |
+   | DB | Database | গুছিয়ে রাখা তথ্য |
+   | M | Management | জমা রাখা, খোঁজা, বদলানো, পাহারা দেওয়া |
+   | S | System | এই কাজগুলোর software |
 
-   | Term | Meaning |
-   |---|---|
-   | DBMS | Database Management System |
-   | RDBMS | Relational DBMS (tables + keys + SQL) |
-   | SQL | Structured Query Language |
-   | Relation / Tuple / Attribute | Table / Row / Column |
-   | Degree / Cardinality | Number of columns / Number of rows |
+   একটি bank-এ `customer` table-এ থাকে `cust_id` আর নাম, `account` table-এ থাকে `cust_id` আর balance। `cust_id` মিলিয়ে বলা যায় কোন account কার। এভাবে এক table আরেকটির সঙ্গে যুক্ত থাকে।
 
-   - Popular RDBMS: Oracle, MySQL, PostgreSQL, SQL Server, IBM Db2, SQLite.
-   - Father of the relational model: E. F. Codd (12 rules for RDBMS).
+   **মনে রাখার সহজ উপায়**
+
+   - ধাপ ১: আগে **DBMS** মনে রাখুন: Database Management System। এটি প্রায় সব database প্রশ্নেই আসে।
+   - ধাপ ২: সামনের **R** = Relational = table। ব্যস, পুরো নাম হয়ে গেল।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) "Rational Development of Bank Management Software" বানানো নাম। পরীক্ষাটি bank-এর বলে Bank শব্দটি বসিয়ে বিভ্রান্ত করা হয়েছে।
+   - (c) "Regulation of Database & Management Structure"-ও বানানো। R মানে Regulation নয়।
+   - (d) (a) সঠিক, তাই এটি নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Relational model দিয়েছেন **E. F. Codd**, 1970 সালে, IBM-এ কাজ করার সময়।
+   - Relation = table, **tuple** = row, **attribute** = column।
+   - **Degree** = কয়টি column, **cardinality** = কয়টি row।
+   - **Primary key** একটি row চেনায়, **foreign key** অন্য table-এর row-কে দেখায়।
+   - RDBMS-এর ভাষা **SQL** (Structured Query Language)।
+   - উদাহরণ: Oracle, MySQL, PostgreSQL, SQL Server, DB2, SQLite, MS Access।
 
    </blockquote>
    </details>
@@ -4286,22 +5631,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) independence.** *Data independence* means you can change the schema at one level without having to change the schema at the next higher level.
+   **সঠিক উত্তর: (d) independence।** নিচের level বদলালেও উপরের level-এ হাত দিতে না হলে তাকে **data independence** বলে।
 
-   A **schema** is the design or structure of a database. The ANSI/SPARC **three-schema architecture** splits a database into three levels: the *internal (physical) level* (how data is stored on disk), the *conceptual (logical) level* (which tables, columns and relationships exist) and the *external (view) level* (what each user sees). Mappings connect each level to the next. Because of these mappings, a change at a lower level can be absorbed by updating the mapping, so the higher level stays the same.
+   **আগে বেসিকটা বুঝি**
 
-   ![Three schema architecture: view level on top, logical level in the middle, physical level at the bottom, with logical data independence between view and logical levels and physical data independence between logical and physical levels](images/database-three-schema-data-independence-mappings.webp)
-   *Figure: Three-schema architecture and the two kinds of data independence. Source: GeeksforGeeks.*
+   **Schema** মানে database-এর নকশা। একটি database-কে তিনটি স্তর বা level-এ ভাগ করে দেখা হয়, প্রতিটির নিজের schema আছে:
 
-   **Why the other options are wrong:**
-   - (a) Binding — linking a name to a value, type or address; not a schema concept.
-   - (b) Abstraction — hiding details from users; it is the reason for the levels, not the ability to change them safely.
-   - (c) Mapping — the link between two levels; it is the *tool* that makes independence possible, not the ability itself.
+   - **Internal (physical):** data disk-এ কীভাবে রাখা আছে, কোন file, কোন index।
+   - **Conceptual (logical):** কোন কোন table, কোন column।
+   - **External (view):** একজন user যতটুকু দেখতে পান।
 
-   **Remember for the exam:**
-   - **Physical data independence:** change the internal schema (file organisation, indexes, storage device) without changing the conceptual schema. Easier to achieve.
-   - **Logical data independence:** change the conceptual schema (add/remove a column or table) without changing external views or programs. Harder to achieve.
-   - Three levels: External (view) → Conceptual (logical) → Internal (physical).
+   দুই level-এর মাঝে থাকে **mapping**, মানে "উপরের এই জিনিসটি নিচের ওইটি" বলে দেওয়া একটি তালিকা।
+
+   ![তিনটি level ও মাঝের mapping; উপরের ফাঁকে logical, নিচের ফাঁকে physical data independence](images/database-data-independence-levels-0105.svg)
+   *মাঝের দুটি ফাঁক দেখুন: প্রতিটি ফাঁকে একটি করে independence।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: ধরুন DBA দ্রুত খোঁজার জন্য disk-এ নতুন index বানালেন। Internal level বদলে গেল।
+   - ধাপ ২: `student(roll, name)` table-এর নকশা কি বদলাতে হলো? না। শুধু mapping ঠিক করলেই হলো।
+   - ধাপ ৩: এক level-এর schema বদলাল, **পরের উপরের level** যেমন ছিল তেমনই রইল। প্রশ্নের সংজ্ঞা হুবহু এটাই। নিচের level থেকে উপরেরটি "স্বাধীন", তাই নাম independence।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Binding মানে একটি নামের সঙ্গে তার মান, type বা address জুড়ে দেওয়া।
+   - (b) Abstraction মানে জটিল অংশ আড়াল করা। এর জন্যই level বানানো হয়েছে, কিন্তু বদলানোর স্বাধীনতার নাম এটি নয়।
+   - (c) Mapping হলো দুই level-এর যোগসূত্র। এটি independence পাওয়ার **উপায়**, independence নিজে নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Physical data independence:** internal schema বদলালেও conceptual schema ঠিক থাকে। যেমন নতুন index, নতুন disk। পাওয়া **সহজ**।
+   - **Logical data independence:** conceptual schema বদলালেও view ও program ঠিক থাকে। যেমন table-এ নতুন column যোগ। পাওয়া **কঠিন**, কারণ program সাধারণত table-এর গঠনের উপর নির্ভর করে।
+   - নিচ থেকে উপরে ক্রম: internal, conceptual, external।
 
    </blockquote>
    </details>
@@ -4318,26 +5679,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) MongoDB.** MongoDB is a NoSQL database that stores data as flexible, JSON-like *documents* instead of fixed tables.
+   **সঠিক উত্তর: (b) MongoDB।** MongoDB data রাখে document হিসেবে, table-এ নয়। বাকি তিনটি table আর SQL-এর database।
 
-   **NoSQL** means "Not only SQL". These databases do not force a fixed table schema. Each record can have its own set of fields, so they scale out easily across many servers and suit big, changing data. MongoDB keeps each record as a **document** in BSON (Binary JSON) format, and groups documents into **collections** (similar to tables).
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - (a) MySQL — a relational database (RDBMS) that uses tables and SQL.
-   - (c) Oracle — a relational database (RDBMS).
-   - (d) PostgreSQL — an object-relational database (RDBMS) that uses SQL.
+   **NoSQL** মানে "Not only SQL": যে database-এ data রাখতে নির্দিষ্ট column-ওয়ালা table লাগে না।
 
-   **Remember for the exam:**
+   দোকানের দুটি পণ্য রাখার কথা ভাবুন, একটি জামা আর একটি phone। জামার আছে size, phone-এর আছে RAM। Table হলে দুটি column-ই রাখতে হয়, আর অর্ধেক ঘর খালি পড়ে থাকে। MongoDB-তে প্রতিটি পণ্য একটি আলাদা **document**, যার যা দরকার শুধু তা-ই লেখা থাকে:
 
-   | NoSQL type | Stores data as | Examples |
-   |---|---|---|
-   | Document store | JSON/BSON documents | MongoDB, CouchDB |
-   | Key-value store | key → value pairs | Redis, DynamoDB, Riak |
-   | Column-family (wide-column) | columns grouped in families | Cassandra, HBase |
-   | Graph database | nodes and edges | Neo4j |
+   ```json
+   { "name": "Shirt", "size": "L" }
+   { "name": "Phone", "ram": "8 GB" }
+   ```
 
-   - NoSQL systems usually follow **BASE** (Basically Available, Soft state, Eventual consistency); RDBMS follow **ACID**.
-   - **CAP theorem:** a distributed system can fully guarantee only two of Consistency, Availability and Partition tolerance.
+   এরকম অনেক document একসাথে থাকলে তাকে বলে **collection**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রতিটি নাম দেখে প্রশ্ন করুন: data কি table-এ থাকে?
+   - ধাপ ২: MySQL, Oracle, PostgreSQL: হ্যাঁ, তিনটিতেই table আর SQL।
+   - ধাপ ৩: MongoDB: না, document-এ। তাই এটিই NoSQL।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) MySQL একটি relational database। নামের ভেতরেই SQL আছে।
+   - (c) Oracle Database-ও relational। (Oracle কোম্পানির "Oracle NoSQL Database" নামে আলাদা একটি পণ্য আছে, কিন্তু শুধু "Oracle" বললে relational-টিই বোঝায়।)
+   - (d) PostgreSQL object-relational database। এটিও table আর SQL দিয়ে চলে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | MongoDB-তে | Relational-এ |
+   |---|---|
+   | collection | table |
+   | document | row |
+   | field | column |
+
+   - MongoDB document জমা রাখে **BSON** (Binary JSON) format-এ।
+   - NoSQL-এর চার ধরন: **document** (MongoDB, CouchDB), **key-value** (Redis, DynamoDB), **wide-column** (Cassandra, HBase), **graph** (Neo4j)।
+   - অনেক NoSQL চলে **BASE** নীতিতে, relational database চলে **ACID** নীতিতে।
 
    </blockquote>
    </details>
@@ -4356,26 +5735,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) range check.** A range check tests whether each value lies between a set lower limit and upper limit.
+   **সঠিক উত্তর: (D) range check।** মানগুলো ঠিক করে দেওয়া সীমার ভেতরে আছে কি না, সেটা দেখে range check।
 
-   This is a type of **data validation**, which means checking input data before it is accepted, so wrong values do not enter the system. In a range check the program is given the allowed limits (for example, marks must be from 0 to 100, age from 18 to 60). Every record in the group is compared with these limits; a value outside the limits is rejected or flagged.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - A) Variable check — not a standard validation check name.
-   - B) Decimal check — not a standard name; checking digits/decimal places is a *format* check.
-   - C) Type check — checks the *data type* (e.g. a number, not letters), not the limits.
+   Computer-এ data ঢোকানোর সময় মানুষ ভুল করে: 85 লিখতে গিয়ে 850 লিখে ফেলে। এমন ভুল ধরতে data নেওয়ার আগেই program কিছু পরীক্ষা করে। এর নাম **data validation**।
 
-   **Remember for the exam:**
+   **Range** মানে সবচেয়ে ছোট আর সবচেয়ে বড় মানের মাঝের অংশ। পরীক্ষার নম্বরের range হলো 0 থেকে 100।
 
-   | Validation check | What it tests | Example |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রশ্নের "within **limits** of data" কথাটিই চাবি। Limit মানে সীমা। সীমা 0 থেকে 100 ধরে এক দল record পরীক্ষা করি:
+
+   | নম্বর | 0 ≤ নম্বর ≤ 100? | ফল |
    |---|---|---|
-   | Range check | Value is between min and max | 0 ≤ marks ≤ 100 |
-   | Type check | Correct data type | Age must be numeric |
-   | Length check | Number of characters | Phone has 11 digits |
-   | Format / picture check | Pattern of the data | Date as dd/mm/yyyy |
-   | Presence check | Field is not empty | Name must be entered |
-   | Check digit | Extra digit computed from the others | ISBN, bank account numbers |
-   | Batch / control total | Sum of a field over a batch | Total of all amounts in a batch |
+   | 85 | সত্য | নেওয়া হলো |
+   | 850 | মিথ্যা, 100-এর বেশি | আটকানো হলো |
+   | -5 | মিথ্যা, 0-এর কম | আটকানো হলো |
+   | 100 | সত্য, সীমার মানটিও চলে | নেওয়া হলো |
+
+   - ধাপ ১: প্রশ্নের "set of numbers" হলো এই দুটি সীমা, 0 আর 100।
+   - ধাপ ২: দলের প্রতিটি record-কে এদের সঙ্গে মেলানো হলো।
+   - ধাপ ৩: সীমা বা range-এর সঙ্গে মেলানো হচ্ছে, তাই নাম range check।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Variable check নামে validation-এর কোনো পরিচিত পরীক্ষা নেই।
+   - (B) Decimal check-ও পরিচিত নাম নয়।
+   - (C) Type check দেখে মানটি কোন ধরনের, সংখ্যা নাকি অক্ষর। 850 সংখ্যা, তাই type check পার হয়ে যাবে, অথচ range check-এ আটকাবে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | পরীক্ষা | কী দেখে | উদাহরণ |
+   |---|---|---|
+   | Range check | সীমার মধ্যে কি না | নম্বর 0 থেকে 100 |
+   | Type check | data type ঠিক কি না | বয়সে শুধু সংখ্যা |
+   | Length check | কয়টি অক্ষর বা digit | phone-এ 11 digit |
+   | Format check | লেখার ছাঁচ | তারিখ dd/mm/yyyy |
+   | Presence check | ঘর খালি কি না | নাম দিতেই হবে |
+   | Check digit | বাকি digit থেকে হিসাব করা বাড়তি digit | ISBN |
+
+   - Validation পাস করা মানেই data সত্যি নয়: 85-এর জায়গায় 58 লিখলে range check ধরতে পারবে না।
 
    </blockquote>
    </details>
@@ -4392,19 +5792,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) encoding.** Encoding means converting data into a coded form that the computer can readily accept and process.
+   **সঠিক উত্তর: (A) encoding।** Data-কে computer যে রূপে সরাসরি কাজে লাগাতে পারে, সেই রূপে বদলানোর নাম encoding।
 
-   Computers only work with binary codes. So before data is processed, characters and numbers are turned into a code such as ASCII, Unicode or BCD. For example, the letter `A` is encoded as `65` (binary `01000001`) in ASCII. This conversion step is called **encoding** (or coding). Once data is in this form, it is "readily available for processing".
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - B) Decoding — the reverse step: turning coded data back into a human-readable form.
-   - C) Translating — converting a program from one language to another (done by a compiler, interpreter or assembler).
-   - D) Data organization — arranging data into files, records and fields; it does not change the data into a processable code.
+   Computer শুধু 0 আর 1 বোঝে। আপনি keyboard-এ `A` চাপলে সে অক্ষরটির ছবি দেখে না। তার দরকার একটি সংখ্যা। তাই প্রতিটি অক্ষরের জন্য আগে থেকে একটি সংখ্যা ঠিক করা আছে। এই ঠিক করা তালিকাকে বলে **code**। সবচেয়ে পরিচিত code হলো **ASCII**।
 
-   **Remember for the exam:**
-   - Encoder: 2ⁿ input lines → n output lines; Decoder: n input lines → 2ⁿ output lines (digital logic).
-   - Common character codes: ASCII (7-bit, 128 characters), Extended ASCII (8-bit, 256), EBCDIC (8-bit, IBM mainframes), Unicode (up to 32-bit, all scripts including Bangla).
-   - Data processing cycle: Input → Processing → Output → Storage.
+   - **Encoding:** অক্ষর থেকে code বানানো।
+   - **Decoding:** code থেকে আবার অক্ষরে ফেরা।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   `CAB` লেখাটি computer-এ ঢোকার সময় যা হয়:
+
+   | অক্ষর | ASCII সংখ্যা | Binary (8 bit) |
+   |---|---|---|
+   | C | 67 | `01000011` |
+   | A | 65 | `01000001` |
+   | B | 66 | `01000010` |
+
+   - ধাপ ১: বাঁ পাশে মানুষের লেখা, যা computer সরাসরি process করতে পারে না।
+   - ধাপ ২: ডান পাশে 0 আর 1, যা "readily available for processing", মানে কাজের জন্য তৈরি।
+   - ধাপ ৩: বাঁ থেকে ডানে যাওয়ার কাজটিই **encoding**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) Decoding ঠিক উল্টো দিকের কাজ: `01000001` থেকে `A`-তে ফেরা।
+   - (C) Translating বলতে বোঝায় এক ভাষার program-কে আরেক ভাষায় নেওয়া। এটি করে compiler, interpreter বা assembler।
+   - (D) Data organization মানে data-কে file, record, field-এ গুছিয়ে রাখা। এতে data-র রূপ বদলায় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ASCII 7 bit-এর, তাই মোট 2⁷ = **128**টি চিহ্ন। Extended ASCII 8 bit, 256টি।
+   - `A` = 65, `a` = 97, `0` = 48।
+   - **EBCDIC** 8 bit-এর code, IBM mainframe-এ চলে।
+   - **Unicode**-এ বাংলাসহ প্রায় সব ভাষার অক্ষর আছে। UTF-8-এ প্রথম 128টি চিহ্ন হুবহু ASCII।
+   - Encoding আর encryption এক নয়। Encryption-এর উদ্দেশ্য গোপন রাখা, encoding-এর উদ্দেশ্য ব্যবহারযোগ্য করা।
 
    </blockquote>
    </details>
@@ -4421,19 +5844,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) load file.** Loading a file means copying its records from permanent storage (disk) into the main store (main memory, RAM) so the program can work on them.
+   **সঠিক উত্তর: (D) load file।** Disk থেকে record কপি করে memory-তে আনাকে file load করা বলে।
 
-   In file processing, the **permanent store** is secondary storage such as a hard disk. It keeps data even when power is off. The **main store** is primary memory (RAM). The CPU can only work directly on data in main memory, so records must first be copied there. This copying step is called *loading*. The opposite step, writing the records from main memory back to the disk, is *saving*.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - A) Delete file — removes the file; it does not copy anything into memory.
-   - B) Rename file — only changes the file's name.
-   - C) Save file — the opposite direction: main memory → permanent storage.
+   প্রশ্নের দুটি পুরোনো ধাঁচের শব্দ চিনে নিলেই কাজ অর্ধেক শেষ:
 
-   **Remember for the exam:**
-   - Load = disk → RAM; Save = RAM → disk.
-   - Main store = primary memory (RAM, volatile); permanent/backing store = secondary memory (disk, non-volatile).
-   - Other basic file operations: create, open, read, write, append, close, delete, rename, copy.
+   - **Permanent store:** যেখানে data স্থায়ীভাবে থাকে, যেমন hard disk বা SSD। বিদ্যুৎ গেলেও মুছে যায় না।
+   - **Main store:** main memory, মানে **RAM**। CPU এখান থেকেই data নিয়ে কাজ করে। বিদ্যুৎ গেলে সব মুছে যায়।
+
+   পড়ার টেবিলের সঙ্গে মেলান: আলমারি হলো disk, টেবিল হলো RAM। পড়তে হলে বই আলমারি থেকে টেবিলে আনতেই হবে।
+
+   ![Permanent store থেকে main store-এ যাওয়া LOAD, উল্টো দিকে SAVE](images/database-load-vs-save-file-0109.svg)
+   *সবুজ তীরটি দেখুন: disk থেকে RAM-এ যাওয়া মানে LOAD।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: কোথা থেকে? "**from** permanent store", মানে disk থেকে।
+   - ধাপ ২: কোথায়? "**onto** a main store", মানে RAM-এ।
+   - ধাপ ৩: Disk থেকে RAM, ছবির সবুজ তীর। তাই **load file**।
+
+   এটি কপি, সরানো নয়। Load করার পরও আসল file disk-এ থেকে যায়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Delete file মানে file মুছে ফেলা।
+   - (B) Rename file শুধু নাম বদলায়, data কোথাও যায় না।
+   - (C) Save file উল্টো দিকের কাজ: RAM থেকে disk-এ লেখা। প্রশ্নের from আর onto গুলিয়ে ফেললে এখানে ভুল হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Load** = disk থেকে RAM। **Save** = RAM থেকে disk।
+   - Main store = primary memory = RAM, এটি **volatile** (বিদ্যুৎ গেলে মুছে যায়)।
+   - Permanent store = backing store = secondary memory, এটি **non-volatile**।
+   - কাজ শেষে save না করে computer বন্ধ করলে RAM-এর নতুন পরিবর্তন হারায়, disk-এর পুরোনো কপি থাকে।
 
    </blockquote>
    </details>
@@ -4450,18 +5894,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) less time.** When the master file and the transaction file are sorted on the same key, the update can be done in one straight pass, so it takes less time.
+   **সঠিক উত্তর: (A) less time।** দুটি file একই ক্রমে সাজানো থাকলে একবার পড়েই সব মিলিয়ে ফেলা যায়, তাই সময় কম লাগে।
 
-   A **master file** holds the main, fairly permanent records (for example, every customer's account balance). A **transaction file** holds the recent changes (deposits, withdrawals) that must be applied to it. In *sequential* file updating, the program reads one record from each file and compares keys. If both files are in the same key order, it simply moves forward through both files together, like merging two sorted lists. It never has to go back or search, so the run is fast. If the orders differ, the transaction file must first be sorted, or every transaction needs a search of the master file, which takes much longer.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - B) More time — matching order removes searching, so time goes down, not up.
-   - C) Many hours and D) Many days — exaggerated; a single sequential pass is quick.
+   - **Master file:** মূল ও স্থায়ী হিসাব। যেমন প্রতিটি account-এর balance।
+   - **Transaction file:** নতুন যা ঘটেছে তার তালিকা। যেমন আজকের জমা আর তোলা।
+   - **Key:** যা দেখে record মেলানো হয়, এখানে account নম্বর।
+   - **Update:** transaction file দেখে master file-এর মান ঠিক করা।
 
-   **Remember for the exam:**
-   - Sequential update = sort the transaction file into the master file's key order, then do one matching pass.
-   - The update writes a **new** master file; the old master and the transaction file are kept as backup (grandfather–father–son backup).
-   - This is the classic **batch processing** method.
+   ![Master ও transaction দুটি file-ই 101, 102, 103 ক্রমে; এক pass-এ নতুন master file তৈরি](images/database-sequential-update-one-pass-0110.svg)
+   *নীল তীর দুটি দেখুন: দুই file-এই উপর থেকে নিচে নামা হচ্ছে, পেছনে ফিরতে হচ্ছে না।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ছবির দুটি file ধরে এগোই। দুটিই নম্বরের ছোট থেকে বড় ক্রমে সাজানো।
+
+   - ধাপ ১: দুই file-এর প্রথম record, 101 আর 101। মিলেছে, 500 + 100 = 600 লেখা হলো।
+   - ধাপ ২: Master-এ এবার 102, transaction-এ 103। 102-এর কোনো transaction নেই, তাই 800 যেমন ছিল তেমনই লেখা হলো।
+   - ধাপ ৩: 103 আর 103 মিলল, 300 − 50 = 250।
+   - ধাপ ৪: Transaction শেষ, 104 সোজা কপি হলো।
+
+   প্রতিটি record একবারই পড়া হলো। ক্রম এলোমেলো হলে প্রতিটি transaction-এর জন্য master file-এ আবার খুঁজতে হতো। তাই একই ক্রমে **কম সময়** লাগে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) বেশি সময় লাগে ক্রম **না** মিললে, কারণ তখন বারবার খুঁজতে হয় বা আগে সাজিয়ে নিতে হয়।
+   - (C), (D) "many hours" আর "many days" আসলে বেশি সময়েরই অন্য রূপ। ক্রম মিললে সময় বাড়ে না, কমে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Sequential update-এর আগে transaction file-কে master file-এর key-র ক্রমে **sort** করে নেওয়া হয়।
+   - Sequential file-এ পুরোনো জায়গায় লেখা হয় না, একটি **নতুন master file** তৈরি হয়।
+   - পুরোনো master file আর transaction file backup হিসেবে রাখা হয়। তিন প্রজন্মের backup-কে বলে **grandfather-father-son**।
+   - অনেক transaction জমিয়ে একসাথে চালানোকে **batch processing** বলে।
 
    </blockquote>
    </details>
@@ -4478,24 +5944,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) transaction file.** A transaction file stores the new changes that are used to update the master file.
+   **সঠিক উত্তর: (A) transaction file।** নতুন ঘটনাগুলো transaction file-এ জমে, আর তা দেখেই master file হালনাগাদ হয়।
 
-   A business keeps two kinds of file. The **master file** holds the main, long-lasting data, such as each employee's name and basic pay, or each account's balance. The **transaction file** collects the day's events, such as new sales, deposits or hours worked. In an update run, each transaction is applied to the matching master record (matched by key), and the master file becomes up to date.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - B) Direct file — a file organisation (direct/random access by address), not a file's role in updating.
-   - C) Order file — not a standard file type in data processing.
-   - D) Sequence file — sequential file is also a way of organising records, not the file that carries updates.
+   একটি অফিসের বেতনের হিসাব ধরুন। সেখানে দুই রকম তথ্য আছে:
 
-   **Remember for the exam:**
+   - **যা সহজে বদলায় না:** কর্মচারীর নাম, পদ, এ বছর মোট কত টাকা পেয়েছেন। এগুলো থাকে **master file**-এ।
+   - **যা নতুন ঘটে:** এ মাসে কে কত ঘণ্টা কাজ করলেন। এগুলো জমে **transaction file**-এ।
 
-   | File type | Holds | Changes how often |
+   Transaction মানে এখানে একটি ঘটনা বা লেনদেন।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   | Transaction file (এ মাস) | Master file, আগে | Master file, পরে |
    |---|---|---|
-   | Master file | Permanent main records | Updated periodically |
-   | Transaction file | Recent changes/events | Created every run |
-   | Reference / table file | Fixed lookup data (tax rates, price lists) | Rarely |
-   | Backup file | Copy kept for recovery | Each backup run |
-   | Report file | Output waiting to be printed | Each run |
+   | 501: বেতন 20000 | 501: মোট 60000 | 501: মোট **80000** |
+   | 502: বেতন 25000 | 502: মোট 75000 | 502: মোট **100000** |
+
+   - ধাপ ১: মাস শেষে program transaction file থেকে একটি record পড়ে।
+   - ধাপ ২: কর্মচারী নম্বর (key) মিলিয়ে master file-এর record খোঁজে।
+   - ধাপ ৩: নতুন পরিমাণ যোগ করে, 60000 + 20000 = 80000।
+   - ধাপ ৪: যে file-এর সাহায্যে master file বদলাল, সেটি transaction file। প্রশ্ন এটাই জানতে চেয়েছে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) Direct file মানে এমন file, যার যেকোনো record-এ সরাসরি যাওয়া যায়। এটি record **রাখার ধরন**, file-এর কাজ নয়।
+   - (C) Order file নামে data processing-এ কোনো প্রচলিত file নেই।
+   - (D) Sequence বা sequential file-এ record পরপর সাজানো থাকে। এটিও রাখার ধরন।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | File | কী থাকে |
+   |---|---|
+   | Master | স্থায়ী মূল তথ্য |
+   | Transaction | সাম্প্রতিক ঘটনা, master-কে update করে |
+   | Reference (table) | কম বদলায় এমন তালিকা, যেমন tax-এর হার |
+   | Backup | হারালে ফিরে পাওয়ার কপি |
+
+   - **কাজ** অনুযায়ী ভাগ: master, transaction, backup। **রাখার ধরন** অনুযায়ী ভাগ: sequential, direct, indexed sequential।
 
    </blockquote>
    </details>
@@ -4512,20 +5999,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) merging.** Merging combines (interleaves) the records of two or more files into a single file that contains all the records.
+   **সঠিক উত্তর: (A) merging।** কয়েকটি file-এর record মিশিয়ে একটি file বানানোর নাম merging।
 
-   Usually the input files are already sorted on the same key. The merge process reads the first record of each file, writes the one with the smaller key to the output, reads the next record from that file, and repeats. The records from the different files get interleaved, and the result is one file that holds every record, still in sorted order. This is the same idea used in the merge step of merge sort.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - B) Finding — locating a particular record; no new file is formed.
-   - C) File learning — not a real file operation.
-   - D) Searching — also locating a record by key; it does not combine files.
+   - **Record:** একটি জিনিসের পুরো তথ্য, যেমন একজন student-এর নম্বর ও নাম।
+   - **Interleaving:** একটির ফাঁকে আরেকটি ঢোকানো। দুই হাতের আঙুল একে অন্যের ফাঁকে গুঁজলে যেমন হয়।
+   - **Merging:** দুই বা বেশি file-কে এভাবে মিলিয়ে একটি file করা। File-গুলো সাধারণত আগে থেকেই sort করা থাকে।
 
-   **Remember for the exam:**
-   - **Sorting** arranges the records of one file in key order.
-   - **Merging** combines two or more sorted files into one sorted file.
-   - **Collating** is often used as another word for merging/matching records from files.
-   - Merging two sorted lists of sizes m and n takes O(m + n) time.
+   ![File A (2, 5, 9) ও File B (3, 4, 11) মিলে নতুন file 2, 3, 4, 5, 9, 11](images/database-merge-two-files-0112.svg)
+   *নতুন file-এর রং দেখুন: নীল আর হলুদ record একে অন্যের ফাঁকে বসেছে। এটাই interleaving।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   নিয়ম একটাই: দুই file-এর সামনের record দুটি তুলনা করুন, ছোটটি লিখুন, আর সেই file-এ এক ঘর এগোন।
+
+   | ধাপ | A-র সামনে | B-র সামনে | লেখা হলো |
+   |---|---|---|---|
+   | ১ | 2 | 3 | 2 |
+   | ২ | 5 | 3 | 3 |
+   | ৩ | 5 | 4 | 4 |
+   | ৪ | 5 | 11 | 5 |
+   | ৫ | 9 | 11 | 9 |
+   | ৬ | শেষ | 11 | 11 |
+
+   শেষে পাওয়া গেল 2, 3, 4, 5, 9, 11। ছয়টি record-ই আছে, একটিই file-এ। প্রশ্নের "one file containing **all** records" ঠিক এটাই।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) Finding মানে একটি record খুঁজে পাওয়া। এতে নতুন file তৈরি হয় না।
+   - (C) "File learning" নামে file-এর কোনো কাজ নেই।
+   - (D) Searching-ও record খোঁজা, file জোড়া নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Sorting** = একটি file-এর record ক্রমে সাজানো। **Merging** = কয়েকটি সাজানো file-কে একটি করা। **Searching** = একটি record খোঁজা।
+   - m আর n টি record-এর দুটি sorted file merge করতে সময় লাগে **O(m + n)**, কারণ প্রতিটি record একবারই লেখা হয়।
+   - তুলনা লাগে সবচেয়ে বেশি m + n − 1 বার। উপরের উদাহরণে 3 + 3 − 1 = 5 বার।
+   - **Merge sort** এই কাজটিই বারবার ব্যবহার করে।
 
    </blockquote>
    </details>
@@ -4544,27 +6055,50 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Second Normal Form (2NF).** 2NF removes partial dependency, where a non-key attribute depends on only part of a composite primary key.
+   **সঠিক উত্তর: (b) Second Normal Form (2NF)।** Key-র একটি অংশের উপর নির্ভর করা column-কে আলাদা table-এ সরিয়ে দেয় 2NF।
 
-   A **functional dependency** (FD) X → Y means: if you know X, you know Y. A **composite key** is a primary key made of two or more columns. A **partial dependency** happens when a non-key column depends on only one part of that composite key. Example: in `Enroll(StudentID, CourseID, StudentName, Grade)`, the key is (StudentID, CourseID), but `StudentName` depends on `StudentID` alone. That is a partial dependency, and it causes the same name to be repeated in many rows. To reach 2NF, we move `StudentName` into a separate `Student(StudentID, StudentName)` table.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - (a) 1NF — only makes every value atomic (no repeating groups).
-   - (c) 3NF — removes *transitive* dependency (non-key → non-key).
-   - (d) BCNF — requires every determinant to be a candidate key; it is stricter than 3NF.
+   - **Dependency:** একটি জানলে আরেকটি জানা যায়। `StudentID` জানলে নাম জানা যায়, লেখা হয় StudentID → StudentName।
+   - **Composite key:** একটি column দিয়ে row চেনা না গেলে দুটি মিলিয়ে key বানানো হয়।
+   - **Normal form:** table ভালোভাবে সাজানোর একেকটি নিয়ম। একটি পার হলে পরেরটি।
 
-   **Remember for the exam:**
+   এই table-টি ধরুন। একজন student অনেক course নেয়, তাই key হলো (StudentID, CourseID):
 
-   | Normal form | Rule in one line | Removes |
-   |---|---|---|
-   | 1NF | Every cell holds one atomic value | Repeating groups / multivalued cells |
-   | 2NF | 1NF + no partial dependency | Partial dependency |
-   | 3NF | 2NF + no transitive dependency | Transitive dependency |
-   | BCNF | Every determinant is a candidate key (super key) | Remaining FD anomalies |
-   | 4NF | BCNF + no multivalued dependency | Multivalued dependency |
-   | 5NF | 4NF + no join dependency | Join dependency |
+   | StudentID | CourseID | StudentName | Grade |
+   |---|---|---|---|
+   | 1 | C1 | Rina | A |
+   | 1 | C2 | Rina | B |
+   | 2 | C1 | Karim | A |
 
-   - A table whose primary key is a single column is automatically in 2NF if it is in 1NF.
+   ![StudentName শুধু StudentID-র উপর, Grade পুরো key-র উপর নির্ভর করে](images/database-partial-dependency-0113.svg)
+   *লাল তীরটি দেখুন: key-র মাত্র এক ভাগ থেকে বেরিয়েছে।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: `Grade` জানতে দুটিই লাগে: কোন student, কোন course। এটি **full dependency**।
+   - ধাপ ২: `StudentName` জানতে `StudentID` একাই যথেষ্ট, course লাগে না। Key-র এক অংশের উপর এই নির্ভরতাই **partial dependency**।
+   - ধাপ ৩: এর ফলে Rina নামটি দুবার লেখা হয়েছে।
+   - ধাপ ৪: 2NF বলে, এমন column আলাদা করুন: `Student(StudentID, StudentName)` আর `Enroll(StudentID, CourseID, Grade)`। এখন Rina একবারই লেখা।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 1NF শুধু চায় প্রতিটি ঘরে একটি করে মান। উপরের table 1NF-এ আছে, তবু সমস্যা রয়ে গেছে।
+   - (c) 3NF সরায় **transitive** dependency, যেখানে key নয় এমন column আরেক column-কে ঠিক করে।
+   - (d) BCNF চায় → চিহ্নের বাঁ পাশে সবসময় key থাকুক। এটি 3NF-এর চেয়েও কড়া।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Normal form | যা সরায় |
+   |---|---|
+   | 1NF | এক ঘরে একাধিক মান |
+   | 2NF | **partial** dependency |
+   | 3NF | **transitive** dependency |
+   | BCNF | key নয় এমন determinant |
+   | 4NF | multivalued dependency |
+   | 5NF | join dependency |
+
+   - সব candidate key এক column-এর হলে partial dependency হতেই পারে না। তাই 1NF-এ থাকলেই table 2NF-এ থাকে।
 
    </blockquote>
    </details>
@@ -4581,28 +6115,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Third Normal Form (3NF).** 3NF removes transitive dependency, where a non-key attribute depends on the key only through another non-key attribute.
+   **সঠিক উত্তর: (c) Third Normal Form (3NF)।** যে column সরাসরি key-র উপর নয়, মাঝের আরেক column ঘুরে key-র উপর নির্ভর করে, তাকে সরায় 3NF।
 
-   A **transitive dependency** is a chain A → B → C, where A is the key and B and C are non-key columns. Example: in `Employee(EmpID, DeptID, DeptName)`, EmpID → DeptID and DeptID → DeptName, so DeptName depends on EmpID only *through* DeptID. The department name is repeated for every employee. To reach 3NF, split it into `Employee(EmpID, DeptID)` and `Department(DeptID, DeptName)`.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - (a) 1NF — only requires atomic values.
-   - (b) 2NF — removes *partial* dependency on part of a composite key.
-   - (d) 4NF — removes *multivalued* dependency.
+   - **Candidate key:** যে column (বা column-এর দল) একটি row চেনায়, বাড়তি কিছু ছাড়া।
+   - **Non-key attribute:** যে column কোনো candidate key-র অংশ নয়।
+   - **Transitive dependency:** A থেকে B, B থেকে C, তাই A থেকে C। মানে সম্পর্কটা মাঝখানে কারও মাধ্যমে।
 
-   **Remember for the exam:**
-
-   | Normal form | Rule in one line | Removes |
+   | EmpID (key) | DeptID | DeptName |
    |---|---|---|
-   | 1NF | Every cell holds one atomic value | Repeating groups / multivalued cells |
-   | 2NF | 1NF + no partial dependency | Partial dependency |
-   | 3NF | 2NF + no transitive dependency | Transitive dependency |
-   | BCNF | Every determinant is a candidate key (super key) | Remaining FD anomalies |
-   | 4NF | BCNF + no multivalued dependency | Multivalued dependency |
-   | 5NF | 4NF + no join dependency | Join dependency |
+   | 11 | D1 | Accounts |
+   | 12 | D1 | Accounts |
+   | 13 | D2 | IT |
 
-   - Formal 3NF test: for every FD X → A, either X is a super key or A is a prime attribute (part of some candidate key).
-   - Kent's rule: every non-key attribute must depend on "the key, the whole key, and nothing but the key".
+   ![EmpID থেকে DeptID, DeptID থেকে DeptName; লাল পথে EmpID থেকে DeptName](images/database-transitive-dependency-0114.svg)
+   *মাঝের নীল ঘরটি দেখুন: DeptName জানার আসল চাবি `DeptID`, `EmpID` নয়।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: কর্মচারী 11 জানলে dept পাই D1।
+   - ধাপ ২: D1 জানলে নাম পাই Accounts। `DeptID` কিন্তু key নয়।
+   - ধাপ ৩: অর্থাৎ `DeptName` ঘুরপথে key-র উপর নির্ভরশীল। তাই "Accounts" দুবার লেখা হয়েছে। নাম বদলাতে হলে দুই জায়গায় বদলাতে হবে।
+   - ধাপ ৪: 3NF অনুযায়ী ভাগ করি: `Employee(EmpID, DeptID)` আর `Department(DeptID, DeptName)`। এখন নামটি একবারই আছে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 1NF দেখে প্রতিটি ঘরে একটি মান আছে কি না।
+   - (b) 2NF সরায় **partial** dependency, যেখানে composite key-র এক অংশই যথেষ্ট। এখানে key মাত্র এক column-এর, তাই table আগে থেকেই 2NF-এ আছে।
+   - (d) 4NF সরায় **multivalued** dependency।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - এক লাইনে মনে রাখুন: প্রতিটি non-key column নির্ভর করবে "the key, the whole key, and nothing but the key"-র উপর। "Whole key" = 2NF, "nothing but the key" = 3NF।
+   - 3NF-এর পরীক্ষা: প্রতিটি X → A-তে হয় X একটি super key, নয়তো A কোনো candidate key-র অংশ (**prime attribute**)।
+   - Partial: key-র **অংশ** → non-key। Transitive: **non-key** → non-key।
 
    </blockquote>
    </details>
@@ -4619,20 +6166,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Database normalization.** BCNF (Boyce-Codd Normal Form) is one of the normal forms used in database normalization; it is a stricter version of 3NF.
+   **সঠিক উত্তর: (ক) Database normalization।** BCNF হলো table গুছিয়ে সাজানোর, অর্থাৎ normalization-এর, একটি ধাপ।
 
-   **Normalization** is the process of splitting tables into smaller, well-structured tables so that the same fact is not stored many times. This reduces redundancy and removes insert, update and delete anomalies. Each stage is called a *normal form*. **BCNF** says: for every non-trivial functional dependency X → Y in a table, X must be a super key (a set of columns that uniquely identifies a row). It was defined by Raymond Boyce and Edgar Codd in 1974.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - (খ) Fine tuning of software quality — that is software testing / quality assurance, not BCNF.
-   - (গ) Indexing mechanism — indexes (B-tree, B+ tree, hash index) speed up searches; they are not normal forms.
-   - (ঘ) Hashing — a technique for mapping keys to storage addresses, not a normal form.
+   **BCNF**-এর পুরো নাম **Boyce-Codd Normal Form**। নামের শেষের "Normal Form" কথাটিই উত্তর বলে দেয়।
 
-   **Remember for the exam:**
-   - Order of normal forms: 1NF → 2NF → 3NF → BCNF → 4NF → 5NF.
-   - BCNF is also called **3.5NF**.
-   - Every BCNF table is in 3NF, but not every 3NF table is in BCNF.
-   - Decomposition into BCNF is always lossless, but may **not** preserve all dependencies; 3NF can always be both lossless and dependency-preserving.
+   **Normalization** মানে একটি বড় এলোমেলো table-কে ভেঙে ছোট ছোট গোছানো table বানানো, যাতে একই তথ্য বারবার না লেখা লাগে। এর ধাপগুলোর নাম normal form:
+
+   1NF, তারপর 2NF, 3NF, **BCNF**, 4NF, 5NF। যত সামনে, নিয়ম তত কড়া।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   BCNF-এর নিয়ম এক লাইনের: কোনো column যদি আরেক column-কে ঠিক করে দেয়, তাহলে সেই প্রথমটিকে key হতে হবে।
+
+   | student | subject | teacher |
+   |---|---|---|
+   | Rina | Math | Karim sir |
+   | Mitu | Math | Karim sir |
+   | Rina | English | Salma madam |
+
+   - ধাপ ১: ধরুন প্রতিটি teacher একটিই subject পড়ান, তাই teacher → subject। আর একজন student একটি subject একজন teacher-এর কাছেই পড়ে, তাই key হলো (student, subject)।
+   - ধাপ ২: `teacher` কি key? না, Karim sir দুই row-তে আছেন।
+   - ধাপ ৩: তাই BCNF ভাঙল। "Karim sir পড়ান Math" কথাটি দুবার লেখা হয়ে গেছে।
+   - ধাপ ৪: ভেঙে করি (teacher, subject) আর (student, teacher)। তথ্যটি এখন একবারই আছে।
+
+   Table গোছানোর এই কাজটাই database normalization।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (খ) Software-এর মান ঠিক করা হয় testing আর quality assurance দিয়ে। BCNF table-এর গঠন নিয়ে।
+   - (গ) Index হলো দ্রুত খোঁজার ব্যবস্থা, বইয়ের পেছনের সূচির মতো। যেমন B+ tree।
+   - (ঘ) Hashing একটি key থেকে হিসাব করে তার রাখার জায়গা বের করে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - BCNF দেন Raymond **Boyce** ও E. F. **Codd**, 1974 সালে। একে **3.5NF**-ও বলা হয়।
+   - নিয়ম: প্রতিটি non-trivial X → Y-তে X একটি **super key**।
+   - BCNF-এ থাকা প্রতিটি table 3NF-এও আছে। উল্টোটা সবসময় সত্য নয়; উপরের table 3NF-এ আছে, BCNF-এ নেই।
+   - BCNF-এ ভাঙা সবসময় **lossless** (তথ্য হারায় না) করা যায়, কিন্তু সব dependency রক্ষা না-ও হতে পারে। 3NF-এ দুটিই সম্ভব।
 
    </blockquote>
    </details>
@@ -4649,27 +6221,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 2NF.** Second Normal Form removes partial dependency, where a non-key attribute depends on only part of a candidate key.
+   **সঠিক উত্তর: (b) 2NF।** 2NF-এর শর্তই হলো: key নয় এমন column পুরো candidate key-র উপর নির্ভর করবে, তার এক অংশের উপর নয়।
 
-   A **candidate key** is a minimal set of columns that can uniquely identify a row. When the candidate key has more than one column, a non-key column might depend on only one of those columns. That is a **partial dependency**. Example: in `OrderItem(OrderID, ProductID, ProductName, Qty)`, the key is (OrderID, ProductID), but `ProductName` depends on `ProductID` alone. 2NF fixes this by moving `ProductName` into a `Product(ProductID, ProductName)` table.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - (a) 1NF — only requires atomic (single) values; partial dependencies may still exist.
-   - (c) 3NF — removes *transitive* dependency, and assumes 2NF is already reached.
-   - (d) BCNF — removes every FD whose left side is not a super key; it is not the form specifically defined for partial dependency.
+   **Candidate key** মানে সবচেয়ে কম কয়টি column দিয়ে একটি row-কে নিশ্চিতভাবে চেনা যায়। একটি দোকানের order-এর table দেখি:
 
-   **Remember for the exam:**
+   | OrderID | ProductID | ProductName | Qty |
+   |---|---|---|---|
+   | 1 | P5 | কলম | 10 |
+   | 1 | P7 | খাতা | 2 |
+   | 2 | P5 | কলম | 4 |
 
-   | Normal form | Rule in one line | Removes |
-   |---|---|---|
-   | 1NF | Every cell holds one atomic value | Repeating groups / multivalued cells |
-   | 2NF | 1NF + no partial dependency | Partial dependency |
-   | 3NF | 2NF + no transitive dependency | Transitive dependency |
-   | BCNF | Every determinant is a candidate key (super key) | Remaining FD anomalies |
-   | 4NF | BCNF + no multivalued dependency | Multivalued dependency |
-   | 5NF | 4NF + no join dependency | Join dependency |
+   `OrderID` একা যথেষ্ট নয়, কারণ order 1 দুই row-তে আছে। `ProductID`-ও একা যথেষ্ট নয়, P5 দুবার আছে। দুটি মিলিয়ে তবেই row চেনা যায়। তাই candidate key হলো (OrderID, ProductID)।
 
-   - Partial dependency can occur only when a candidate key is composite (two or more columns).
+   **Partial** মানে আংশিক। এই key-র আংশিক দিয়েই যদি কোনো column জানা যায়, সেটি partial dependency।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   বাকি দুটি column-কে একই প্রশ্ন করি: "তোমাকে জানতে key-র কতটুকু লাগে?"
+
+   - ধাপ ১: `Qty` (কয়টি): কোন order আর কোন পণ্য, দুটিই লাগে। ঠিক আছে।
+   - ধাপ ২: `ProductName`: শুধু P5 জানলেই "কলম"। Order নম্বর লাগে না। এটিই **partial dependency**।
+   - ধাপ ৩: ফলে "কলম" বারবার লেখা হচ্ছে। এক জায়গায় "জেল কলম" করে অন্য জায়গায় ভুলে গেলে data-তে বিরোধ।
+   - ধাপ ৪: **2NF** করলে `ProductName` চলে যায় `Product(ProductID, ProductName)`-এ। `OrderItem`-এ থাকে (OrderID, ProductID, Qty)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 1NF চায় প্রতিটি ঘরে একটি মান। উপরের table তা মানে, অথচ partial dependency আছে।
+   - (c) 3NF-এর নিজের কাজ transitive dependency সরানো। Partial dependency তার আগের ধাপেই সরে যায়।
+   - (d) BCNF-এ থাকলে partial dependency থাকে না ঠিকই, কিন্তু এই সমস্যার জন্য যে form বানানো, সেটি 2NF।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **P**artial আগে, **T**ransitive পরে: 2NF-এ P, 3NF-এ T। বর্ণমালাতেও P আসে T-র আগে।
+   - Partial dependency হতে হলে candidate key-তে **কমপক্ষে দুটি** column থাকতে হবে।
+   - 2NF = 1NF + কোনো partial dependency নেই।
+   - 2NF করার উপায়: key-র যে অংশে নির্ভর করে, সেই অংশসহ column-টি নতুন table-এ নেওয়া।
 
    </blockquote>
    </details>
@@ -4686,21 +6274,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) A → B.** Given A → BC, the decomposition rule splits the right side into A → B and A → C, so A → B must be true.
+   **সঠিক উত্তর: (a) A → B।** A জানলে B আর C দুটিই জানা যায়, তাহলে শুধু B তো জানা যাবেই।
 
-   Here, a **functional dependency** X → Y means each value of X fixes exactly one value of Y. If one value of A always fixes both B and C, then it surely fixes B alone. That is the **decomposition** (or projectivity) rule, derived from Armstrong's axioms.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - (b) B → A — an FD cannot be reversed. Example: Roll → Name does not mean Name → Roll (two students can share a name).
-   - (c) C → A — not implied, for the same reason.
-   - (d) (B, C) → A — still a reverse direction; nothing in A → BC says B and C together fix A.
+   - **Attribute** মানে table-এর column।
+   - **A → B** পড়া হয় "A determines B"। মানে A-র মান একই হলে B-র মানও একই হবে। এই সম্পর্কের নাম **functional dependency (FD)**।
 
-   **Remember for the exam:**
-   - **Armstrong's axioms:** reflexivity (Y ⊆ X ⟹ X → Y), augmentation (X → Y ⟹ XZ → YZ), transitivity (X → Y, Y → Z ⟹ X → Z).
-   - **Derived rules:** union (X → Y, X → Z ⟹ X → YZ), decomposition (X → YZ ⟹ X → Y, X → Z), pseudo-transitivity (X → Y, WY → Z ⟹ WX → Z).
-   - Armstrong's axioms are **sound** (give only true FDs) and **complete** (give all implied FDs).
-   - **Trivial FD:** X → Y where Y ⊆ X (e.g. AB → A).
-   - Decomposition works only on the **right** side: AB → C does **not** give A → C.
+   চেনা উদাহরণ নিই: A = roll, B = নাম, C = জেলা।
+
+   | A (roll) | B (নাম) | C (জেলা) |
+   |---|---|---|
+   | 1 | Rina | খুলনা |
+   | 2 | Karim | ঢাকা |
+   | 3 | Rina | খুলনা |
+
+   Roll 1 বললে নাম আর জেলা, দুটিই নিশ্চিতভাবে বলা যায়। তাই A → BC।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: দেওয়া আছে A → BC।
+   - ধাপ ২: ডান পাশের দুটিকে আলাদা করা যায়: A → B এবং A → C। যে দুটি উত্তর একসাথে দিতে পারে, সে একটি করেও দিতে পারে। এই নিয়মের নাম **decomposition rule**।
+   - ধাপ ৩: অপশনে A → B আছে। এটিই উত্তর।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   উপরের table দিয়েই তিনটি ধরা যায়, কারণ তীর উল্টো দিকে চলে না:
+
+   - (b) B → A: নাম Rina হলে roll 1, নাকি 3? নিশ্চিত বলা যায় না।
+   - (c) C → A: জেলা খুলনা হলে roll 1 বা 3, আবারও অনিশ্চিত।
+   - (d) (B, C) → A: Rina আর খুলনা দুটি একসাথে জানলেও roll 1 আর 3 দুটিই মেলে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Decomposition:** X → YZ হলে X → Y এবং X → Z।
+   - **Union:** X → Y এবং X → Z হলে X → YZ। ঠিক উল্টো কাজ।
+   - ভাঙা যায় শুধু **ডান** পাশ। AB → C থেকে A → C বলা যায় না।
+   - FD উল্টানো যায় না: A → B থাকলেই B → A হয় না।
+   - **Armstrong's axioms** তিনটি: reflexivity, augmentation, transitivity। বাকি নিয়ম এগুলো থেকেই আসে।
 
    </blockquote>
    </details>
@@ -4717,23 +6328,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) BCNF.** A table in which every determinant is a candidate key is, by definition, in Boyce-Codd Normal Form.
+   **সঠিক উত্তর: (d) BCNF।** "সব determinant-ই candidate key" কথাটি BCNF-এরই সংজ্ঞা।
 
-   A **determinant** is the left side of a functional dependency: in X → Y, X is the determinant. **BCNF** says that for every non-trivial FD X → Y, X must be a candidate key (or a super key). 3NF allows one exception: an FD X → A where X is not a key is still accepted if A is a *prime attribute* (part of some candidate key). BCNF removes that exception, so it is stricter than 3NF.
+   **আগে বেসিকটা বুঝি**
 
-   ![Nested circles showing 1NF as the largest set, then 2NF, 3NF, BCNF, 4NF and 5NF as smaller sets inside each other](images/database-normal-forms-venn-diagram.webp)
-   *Figure: Each higher normal form is a subset of the lower one. Source: GeeksforGeeks.*
+   - X → Y মানে X জানলে Y জানা যায়।
+   - **Determinant** হলো তীরের **বাঁ পাশের** জিনিসটি, মানে X। যে অন্যকে "determine" বা ঠিক করে দেয়।
+   - **Candidate key** হলো যে column (বা column-এর দল) একটি row-কে আলাদা করে চেনায়, বাড়তি কিছু ছাড়া।
 
-   **Why the other options are wrong:**
-   - (a) 1NF — only requires atomic values.
-   - (b) 2NF — only forbids partial dependency.
-   - (c) 3NF — still allows a non-key determinant when the dependent attribute is prime; so "all determinants are candidate keys" is more than 3NF demands.
+   তাহলে প্রশ্নটি বলছে: এমন table, যেখানে তীরের বাঁ পাশে key ছাড়া আর কেউ বসে না।
 
-   **Remember for the exam:**
-   - BCNF ⊂ 3NF ⊂ 2NF ⊂ 1NF (a BCNF table is always in 3NF).
-   - BCNF is sometimes called 3.5NF.
-   - A relation with only two attributes is always in BCNF.
-   - BCNF decomposition is always lossless but may lose some dependencies; 3NF can keep both.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   `Employee(EmpID, DeptID, DeptName)` table-এ determinant-গুলো পরীক্ষা করি:
+
+   | FD | Determinant | Candidate key? |
+   |---|---|---|
+   | EmpID → DeptID | EmpID | হ্যাঁ |
+   | DeptID → DeptName | DeptID | **না** |
+
+   - ধাপ ১: `DeptID` অন্যকে ঠিক করে, অথচ নিজে key নয়। তাই table-টি BCNF-এ নেই।
+   - ধাপ ২: ভেঙে করি `Employee(EmpID, DeptID)` আর `Department(DeptID, DeptName)`।
+   - ধাপ ৩: এখন প্রথমটিতে একমাত্র determinant `EmpID`, দ্বিতীয়টিতে `DeptID`। দুটিই নিজের table-এর key। এবার দুটি table-ই **BCNF**-এ।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 1NF শুধু চায় প্রতিটি ঘরে একটি মান। Determinant নিয়ে কিছু বলে না।
+   - (b) 2NF শুধু partial dependency আটকায়।
+   - (c) 3NF কাছাকাছি, কিন্তু একটি ছাড় দেয়: ডান পাশের column কোনো candidate key-র অংশ হলে বাঁ পাশে key না থাকলেও চলে। "**সব** determinant key" হলে সেই ছাড় আর থাকে না, তাই উত্তর BCNF।
+
+   প্রশ্নের "tableis" একটি ছাপার ভুল, হবে "table is"।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - প্রশ্নে "**determinant**" শব্দ দেখলেই প্রথমে ভাবুন **BCNF**।
+   - BCNF 3NF-এর চেয়ে কড়া, তাই নাম 3.5NF। BCNF-এ থাকা table 1NF, 2NF, 3NF সবগুলোতেই থাকে।
+   - মাত্র দুটি column-এর table সবসময় BCNF-এ থাকে।
+   - আনুষ্ঠানিকভাবে বলা হয়, প্রতিটি non-trivial X → Y-তে X হবে **super key**।
 
    </blockquote>
    </details>
@@ -4750,20 +6381,51 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Normalization reduces duplicates.** Normalization reduces data redundancy (repeated data), but it does not remove every repeated value.
+   **সঠিক উত্তর: (b) Normalization reduces duplicates।** Normalization একই তথ্য বারবার লেখা কমায়, তবে একেবারে শূন্য করে না।
 
-   **Normalization** splits a large table into smaller related tables, so each fact is stored once. For example, a department name is kept once in a `Department` table instead of being repeated in every employee row. Less repetition means less storage waste and fewer **anomalies** (errors during insert, update or delete). However, some repetition must stay: the foreign key `DeptID` still appears in many employee rows to link the tables. So normalization *reduces* duplication, it does not *eliminate* it completely.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - (a) Maximizes duplicates — the opposite of the goal.
-   - (c) Eliminates duplicates — too strong; foreign keys and shared values still repeat.
-   - (d) Normalization increases — incomplete and wrong; it increases the number of tables, not redundancy.
+   **Duplicate** বা redundancy মানে একই তথ্য একাধিক জায়গায়। **Normalization** মানে বড় table ভেঙে ছোট করা, যাতে একটি তথ্য এক জায়গাতেই থাকে।
 
-   **Remember for the exam:**
-   - Goals of normalization: reduce redundancy, avoid insert/update/delete anomalies, keep data consistent.
-   - Cost of normalization: more tables, so more **joins** and possibly slower reads.
-   - **Denormalization** deliberately adds redundancy back to speed up reads (common in data warehouses).
-   - Normalization was introduced by **E. F. Codd**.
+   আগের table:
+
+   | EmpID | DeptID | DeptName |
+   |---|---|---|
+   | 11 | D1 | Accounts |
+   | 12 | D1 | Accounts |
+   | 13 | D1 | Accounts |
+
+   "Accounts" তিনবার লেখা। এবার ভাঙি:
+
+   | EmpID | DeptID |
+   |---|---|
+   | 11 | D1 |
+   | 12 | D1 |
+   | 13 | D1 |
+
+   | DeptID | DeptName |
+   |---|---|
+   | D1 | Accounts |
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: "Accounts" ছিল 3 বার, এখন 1 বার। অর্থাৎ duplicate **কমেছে**।
+   - ধাপ ২: কিন্তু `D1` এখনও বারবার আছে। এটি বাদ দেওয়া যায় না, কারণ এটিই **foreign key**: কে কোন dept-এর, সেটা এটিই বলে।
+   - ধাপ ৩: কিছু পুনরাবৃত্তি রয়েই গেল। তাই "eliminates" নয়, সঠিক শব্দ "**reduces**"।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Maximizes মানে সবচেয়ে বাড়ায়, ঠিক উল্টো কথা।
+   - (c) Eliminates মানে পুরোপুরি দূর করে। অনেক বইয়ে হালকাভাবে এমন লেখা থাকে, তাই এটিই বড় ফাঁদ। কিন্তু foreign key-র মান তো বারবার আসেই।
+   - (d) "Normalization increases" বাক্যটি অসম্পূর্ণ। বাড়ে table-এর সংখ্যা, duplicate নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Normalization-এর লক্ষ্য: redundancy কমানো এবং insert, update ও delete **anomaly** (অদলবদলের সময়কার গোলমাল) এড়ানো।
+   - এর দাম: table বেশি, তাই data একসাথে দেখতে **join** বেশি লাগে।
+   - **Denormalization:** দ্রুত পড়ার জন্য ইচ্ছা করে কিছু redundancy ফেরত আনা। Data warehouse-এ চলে।
+   - Normalization-এর ধারণা দেন **E. F. Codd**।
+   - অপশনে "reduces" আর "eliminates" দুটিই থাকলে "reduces" বেছে নিন।
 
    </blockquote>
    </details>
@@ -4780,27 +6442,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) A → B.** "A determines B and C" means A → BC, and by the decomposition rule this gives A → B and A → C.
+   **সঠিক উত্তর: (a) A → B।** "A determines both B and C" কথাটির ভেতরেই "A determines B" আছে।
 
-   A **functional dependency** X → Y means that each value of X is linked to exactly one value of Y. Armstrong's axioms and their derived rules tell us which new FDs follow from given ones. The **decomposition rule** says: if X → YZ, then X → Y and X → Z. So from A → BC we get A → B for certain.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - (b) B → A — FDs do not work backwards. Many rows can share the same B with different A values.
-   - (c) C → A — same reason; reversing an FD is not allowed.
-   - (d) (BC) → A — knowing B and C together still does not have to identify A.
+   অপশনের `\rightarrow` লেখাটি আসলে একটি তীর চিহ্ন, →। ছাপার সময় তীরের বদলে তার code-টাই রয়ে গেছে। তাই অপশন (a) মানে **A → B**।
 
-   **Remember for the exam:**
+   A → B মানে **functional dependency**: A-র একটি মানের জন্য B-র একটিই মান। যেমন NID নম্বর → জন্মতারিখ। একটি NID নম্বরের মানুষের জন্মতারিখ একটিই।
 
-   | Rule | Statement |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   A = NID, B = জন্মতারিখ, C = রক্তের group ধরে দেখি।
+
+   - ধাপ ১: NID জানলে জন্মতারিখ আর রক্তের group দুটিই জানা যায়: A → BC।
+   - ধাপ ২: তাহলে NID জানলে শুধু জন্মতারিখও জানা যায়: A → B।
+
+   নিয়ম দিয়ে প্রমাণ করলে:
+
+   - BC → B সবসময় সত্য, কারণ B নিজেই BC-র ভেতরে আছে (**reflexivity**)।
+   - A → BC আর BC → B মিলিয়ে A → B (**transitivity**)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) B → A: একই দিনে হাজারো মানুষের জন্ম। জন্মতারিখ দিয়ে NID বলা যায় না।
+   - (c) C → A: O+ রক্ত লাখো মানুষের। রক্তের group দিয়েও NID বলা যায় না।
+   - (d) (BC) → A: একই দিনে জন্ম আর একই রক্তের group, এমন মানুষও অনেক। দুটি মিলিয়েও নিশ্চিত হওয়া যায় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | নিয়ম | কী বলে |
    |---|---|
-   | Reflexivity | If Y ⊆ X, then X → Y |
-   | Augmentation | If X → Y, then XZ → YZ |
-   | Transitivity | If X → Y and Y → Z, then X → Z |
-   | Union | If X → Y and X → Z, then X → YZ |
-   | Decomposition | If X → YZ, then X → Y and X → Z |
-   | Pseudo-transitivity | If X → Y and WY → Z, then WX → Z |
+   | Reflexivity | Y যদি X-এর অংশ হয়, তবে X → Y |
+   | Augmentation | X → Y হলে XZ → YZ |
+   | Transitivity | X → Y, Y → Z হলে X → Z |
+   | Union | X → Y, X → Z হলে X → YZ |
+   | Decomposition | X → YZ হলে X → Y, X → Z |
+   | Pseudotransitivity | X → Y, WY → Z হলে WX → Z |
 
-   - The first three are **Armstrong's axioms**; the others are derived from them.
+   - প্রথম তিনটি **Armstrong's axioms**, পরের তিনটি তা থেকে পাওয়া।
+   - Axiom-গুলো **sound** (ভুল FD দেয় না) ও **complete** (যত FD হওয়া সম্ভব, সব বের করতে পারে)।
 
    </blockquote>
    </details>
@@ -4817,28 +6497,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) 3NF.** Third Normal Form is considered adequate for normal relational database design; higher normal forms are rarely needed in practice.
+   **সঠিক উত্তর: (d) 3NF।** সাধারণ database-এর জন্য 3NF পর্যন্ত গেলেই বেশির ভাগ সমস্যা মিটে যায়, এর পরে যাওয়ার দরকার কমই পড়ে।
 
-   A table in **3NF** has atomic values (1NF), no partial dependency (2NF) and no transitive dependency. At this point most redundancy and most insert/update/delete anomalies are gone. Going further (4NF, 5NF) handles rare cases such as multivalued and join dependencies, but it adds more tables and joins. So 3NF is the usual target for normal business databases. This is the keyed answer of the GATE CS 1998 question with the same wording, and Microsoft's normalization guide also calls 3NF the highest level needed for most applications.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - a) 2NF — still allows transitive dependencies, so redundancy and anomalies remain.
-   - b) 5NF — deals with join dependency; rarely needed in practice.
-   - c) 4NF — deals with multivalued dependency; needed only in special cases.
+   **Normal form** হলো table গোছানোর ধাপ: 1NF, 2NF, 3NF, BCNF, 4NF, 5NF। প্রতিটি ধাপ এক ধরনের সমস্যা সরায়। কিন্তু প্রতি ধাপে সাধারণত table-ও বাড়ে, আর table বাড়লে data একসাথে দেখতে বেশি **join** লাগে।
 
-   **Remember for the exam:**
+   ঘর গোছানোর মতো: মেঝে ঝাড়া আর জিনিস গুছিয়ে রাখা রোজ দরকার। কিন্তু প্রতিটি বইয়ের পাতা মোছা সাধারণত কেউ করে না। প্রশ্ন হলো, কোথায় থামলে **adequate**, মানে যথেষ্ট?
 
-   | Normal form | Rule in one line | Removes |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   | ধাপ | যে সমস্যা সরে | কতটা দেখা যায় |
    |---|---|---|
-   | 1NF | Every cell holds one atomic value | Repeating groups / multivalued cells |
-   | 2NF | 1NF + no partial dependency | Partial dependency |
-   | 3NF | 2NF + no transitive dependency | Transitive dependency |
-   | BCNF | Every determinant is a candidate key (super key) | Remaining FD anomalies |
-   | 4NF | BCNF + no multivalued dependency | Multivalued dependency |
-   | 5NF | 4NF + no join dependency | Join dependency |
+   | 1NF | এক ঘরে অনেক মান | প্রায়ই |
+   | 2NF | partial dependency | প্রায়ই |
+   | 3NF | transitive dependency | প্রায়ই |
+   | 4NF | multivalued dependency | কম |
+   | 5NF | join dependency | খুব কম |
 
-   - 3NF decomposition can always be made **lossless and dependency-preserving**; BCNF cannot always preserve dependencies.
-   - Data warehouses often use **denormalized** (star schema) designs on purpose.
+   - ধাপ ১: 2NF-এ থামলে transitive dependency থেকে যায়, তাই একই তথ্য বারবার লেখা হয়।
+   - ধাপ ২: 3NF-এ গেলে চেনা সমস্যাগুলো প্রায় শেষ।
+   - ধাপ ৩: এর পরের সমস্যা বিরল, অথচ বাড়তি table-এর ঝামেলা আছে। তাই যথেষ্ট হলো **3NF**।
+
+   Microsoft-এর নির্দেশিকাতেও 3NF-কে বেশির ভাগ application-এর জন্য দরকারি সর্বোচ্চ ধাপ বলা হয়েছে। প্রশ্নটি GATE 1998-এও এসেছিল।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 2NF যথেষ্ট নয়, transitive dependency থেকে যায়।
+   - (b) 5NF অতিরিক্ত। বাস্তবে খুব কম লাগে।
+   - (c) 4NF লাগে শুধু এক key-র সঙ্গে দুটি আলাদা তালিকা জুড়ে থাকলে। সাধারণ নকশায় তা কম হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - 3NF-এ ভাঙলে দুটি সুবিধাই সবসময় সম্ভব: **lossless** (তথ্য হারায় না) আর **dependency preserving** (সব নিয়ম টিকে থাকে)। BCNF-এ দ্বিতীয়টির নিশ্চয়তা নেই।
+   - "Adequate" বা "practical design" জিজ্ঞেস করলে উত্তর **3NF**।
+   - Data warehouse-এ দ্রুত পড়ার জন্য ইচ্ছা করে **denormalized** নকশা নেওয়া হয়।
 
    </blockquote>
    </details>
@@ -4850,27 +6543,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: Second Normal Form (2NF) — and also 3NF and BCNF.** Functional dependency is the idea on which every normal form from 2NF upward is defined; 2NF is the first one that uses it.
+   **সঠিক উত্তর: Second Normal Form (2NF)।** Functional dependency-র ধারণা প্রথম কাজে লাগে 2NF-এ। পুরো উত্তর লিখতে হলে 2NF, 3NF ও BCNF তিনটিই বলুন।
 
-   A **functional dependency** (FD) X → Y means: if two rows have the same X value, they must have the same Y value. **1NF** does not need FDs at all; it only asks that every cell holds one atomic value. From **2NF** onward, each normal form is a rule about which FDs are allowed:
-   - **2NF:** no partial dependency — a non-key attribute must not depend on only part of a composite key.
-   - **3NF:** no transitive dependency — a non-key attribute must not depend on another non-key attribute.
-   - **BCNF:** for every FD X → Y, X must be a super key.
+   **আগে বেসিকটা বুঝি**
 
-   So if one normal form has to be named, the answer is 2NF, but the complete answer is 2NF, 3NF and BCNF. (4NF uses *multivalued* dependency and 5NF uses *join* dependency instead.)
+   **Functional dependency (FD)** মানে একটি column-এর মান জানলে আরেকটির মান নিশ্চিত বলা যায়। যেমন গাড়ির নম্বর → মালিকের নাম। তীরের বাঁ পাশেরটি জানা, ডান পাশেরটি বের করা যায়।
 
-   **Remember for the exam:**
+   **Normalization** হলো table ভেঙে গোছানো। ভাঙতে হলে আগে জানতে হয় কে কার উপর নির্ভর করে। সেই খবরটাই দেয় FD।
 
-   | Normal form | Based on |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রতিটি ধাপকে জিজ্ঞেস করি, "তোমার নিয়ম যাচাই করতে কি FD দেখতে হয়?"
+
+   - ধাপ ১: **1NF:** না। শুধু দেখতে হয় প্রতিটি ঘরে একটি মান আছে কি না।
+   - ধাপ ২: **2NF:** হ্যাঁ। দেখতে হয় কোনো column composite key-র শুধু এক অংশের উপর নির্ভর করছে কি না।
+   - ধাপ ৩: **3NF:** হ্যাঁ। দেখতে হয় key নয় এমন column আরেকটিকে ঠিক করছে কি না।
+   - ধাপ ৪: **BCNF:** হ্যাঁ। দেখতে হয় প্রতিটি FD-র বাঁ পাশে key আছে কি না।
+
+   2NF-ই প্রথম "হ্যাঁ"। তাই একটি মাত্র নাম চাইলে **2NF**।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Normal form | কিসের উপর দাঁড়িয়ে |
    |---|---|
-   | 1NF | Atomic values (no FD needed) |
-   | 2NF | Functional dependency (partial) |
-   | 3NF | Functional dependency (transitive) |
-   | BCNF | Functional dependency (determinant must be a key) |
-   | 4NF | Multivalued dependency |
-   | 5NF | Join dependency |
+   | 1NF | প্রতি ঘরে একটি (atomic) মান |
+   | 2NF | FD: partial dependency থাকবে না |
+   | 3NF | FD: transitive dependency থাকবে না |
+   | BCNF | FD: প্রতিটি determinant key হবে |
+   | 4NF | multivalued dependency |
+   | 5NF | join dependency |
 
-   - **Attribute closure** X⁺ (all attributes determined by X) is the tool for finding candidate keys and testing normal forms.
+   - কোন কোন column একটি column থেকে বের করা যায়, তার পুরো তালিকাকে বলে **closure**, লেখা হয় X⁺। Candidate key খুঁজতে এটি লাগে।
 
    </blockquote>
    </details>
@@ -4881,28 +6584,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: 2NF, 3NF and BCNF.** These normal forms are all defined in terms of functional dependencies; 1NF is not.
+   **সঠিক উত্তর: 2NF, 3NF এবং BCNF।** এই তিনটি normal form-এর নিয়ম functional dependency দিয়েই লেখা।
 
-   A **functional dependency** (FD) X → Y means each value of X fixes exactly one value of Y. For example, RollNo → Name. Normalization uses FDs to find which columns are stored in the wrong table:
-   - **1NF** only needs atomic (single, indivisible) values. No FD is involved.
-   - **2NF** forbids a *partial* FD: a non-key attribute depending on only part of a composite candidate key.
-   - **3NF** forbids a *transitive* FD: key → non-key → non-key.
-   - **BCNF** says for every non-trivial FD X → Y, X must be a super key.
-   - **4NF** and **5NF** go beyond FDs: they use *multivalued* and *join* dependencies.
+   **আগে বেসিকটা বুঝি**
 
-   **Remember for the exam:**
+   **Functional dependency (FD)** লেখা হয় X → Y। মানে X-এর মান একই হলে Y-এর মানও একই হবে। যেমন RollNo → Name: roll 5 সবসময় একই মানুষ।
 
-   | Normal form | Rule in one line | Removes |
+   সব নির্ভরতা ভালো নয়। Table-এ শুধু "key → অন্য column" ধরনের তীর থাকলে সব ঠিক। অন্য রকম তীর থাকলে একই তথ্য বারবার লেখা হয়। একেকটি normal form একেক রকম খারাপ তীর সরায়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   একটি table ধরি: `Result(Roll, SubCode, Name, TeacherID, TeacherName, Marks)`। Key হলো (Roll, SubCode), আর প্রতিটি subject একজন teacher পড়ান।
+
+   | তীর | সমস্যা | কোন ধাপে সরে |
    |---|---|---|
-   | 1NF | Every cell holds one atomic value | Repeating groups / multivalued cells |
-   | 2NF | 1NF + no partial dependency | Partial dependency |
-   | 3NF | 2NF + no transitive dependency | Transitive dependency |
-   | BCNF | Every determinant is a candidate key (super key) | Remaining FD anomalies |
-   | 4NF | BCNF + no multivalued dependency | Multivalued dependency |
-   | 5NF | 4NF + no join dependency | Join dependency |
+   | (Roll, SubCode) → Marks | নেই, পুরো key | - |
+   | Roll → Name | key-র এক অংশ (partial) | **2NF** |
+   | SubCode → TeacherID | key-র এক অংশ (partial) | **2NF** |
+   | TeacherID → TeacherName | key নয়, তবু আরেকটিকে ঠিক করছে (transitive) | **3NF** |
 
-   - Armstrong's axioms (reflexivity, augmentation, transitivity) are used to derive new FDs from given ones.
-   - The **closure** of an attribute set (X⁺) is used to find candidate keys before checking a normal form.
+   - ধাপ ১: প্রথমে partial তীর দুটি সরালে **2NF**।
+   - ধাপ ২: তারপর TeacherID → TeacherName আলাদা table-এ গেলে **3NF**।
+   - ধাপ ৩: শেষে দেখা হয়, বাকি সব তীরের বাঁ পাশে কি key আছে? থাকলে **BCNF**।
+   - ধাপ ৪: তিনটি ধাপেই তীর, মানে FD দেখতে হলো। 1NF-এ শুধু প্রতি ঘরে একটি মান আছে কি না দেখা হয়, তীর লাগে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - FD লাগে: **2NF, 3NF, BCNF**। লাগে না: **1NF**।
+   - **4NF** দাঁড়িয়ে multivalued dependency-র উপর, **5NF** join dependency-র উপর।
+   - একটিমাত্র নাম চাইলে লিখুন 2NF, কারণ FD-র ব্যবহার শুরু সেখান থেকেই।
+   - নতুন FD বের করার নিয়ম: **Armstrong's axioms** (reflexivity, augmentation, transitivity)।
+   - Normal form যাচাইয়ের আগে candidate key খুঁজতে হয়, আর তা করা হয় **attribute closure** (X⁺) দিয়ে।
 
    </blockquote>
    </details>
@@ -4919,27 +6631,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 2NF.** "No partial dependency" is exactly the condition of Second Normal Form (together with being in 1NF).
+   **সঠিক উত্তর: (খ) 2NF।** "কোনো partial dependency থাকা যাবে না", এটিই 2NF-এর নিজের শর্ত।
 
-   A **partial dependency** means a non-key attribute depends on only part of a composite candidate key, instead of on the whole key. Example: in `Result(RollNo, SubjectCode, StudentName, Marks)` the key is (RollNo, SubjectCode). `Marks` needs both columns, but `StudentName` needs only `RollNo`, which is a partial dependency. A relation is in **2NF** when it is in 1NF and has no such partial dependency. We fix it by moving `StudentName` into a separate `Student(RollNo, StudentName)` table.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - (ক) 1NF — only requires atomic values; partial dependency is allowed.
-   - (গ) 3NF — also has no partial dependency (it includes 2NF), but its own defining condition is "no transitive dependency".
-   - (ঘ) BCNF — its defining condition is "every determinant is a candidate key".
+   পরীক্ষার ফলের একটি table দেখি। একজন student অনেক subject-এর পরীক্ষা দেয়:
 
-   **Remember for the exam:**
+   | RollNo | SubjectCode | StudentName | Marks |
+   |---|---|---|---|
+   | 1 | CS1 | Rina | 80 |
+   | 1 | CS2 | Rina | 75 |
+   | 2 | CS1 | Karim | 90 |
 
-   | Normal form | Rule in one line | Removes |
-   |---|---|---|
-   | 1NF | Every cell holds one atomic value | Repeating groups / multivalued cells |
-   | 2NF | 1NF + no partial dependency | Partial dependency |
-   | 3NF | 2NF + no transitive dependency | Transitive dependency |
-   | BCNF | Every determinant is a candidate key (super key) | Remaining FD anomalies |
-   | 4NF | BCNF + no multivalued dependency | Multivalued dependency |
-   | 5NF | 4NF + no join dependency | Join dependency |
+   - শুধু `RollNo` দিয়ে একটি row চেনা যায় না (1 আছে দুবার)। তাই **key** হলো (RollNo, SubjectCode) একসাথে। দুই বা বেশি column-এর key-কে **composite key** বলে।
+   - `Marks` = 80, এটি বলতে কোন student আর কোন subject দুটিই লাগে।
+   - `StudentName` বলতে শুধু `RollNo` লাগে। Key-র অংশমাত্র দিয়ে কাজ চলে যাচ্ছে। এর নাম **partial dependency**।
 
-   - Partial dependency is possible only when the key is composite.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রতিটি normal form-এর একটি করে মূল শর্ত আছে। প্রশ্নের শর্তটি কার, সেটাই খুঁজতে হবে।
+   - ধাপ ২: 1NF-এর শর্ত প্রতি ঘরে একটি মান। 2NF-এর শর্ত **partial dependency নেই**। 3NF-এর শর্ত transitive dependency নেই।
+   - ধাপ ৩: মিলে গেল **2NF**।
+
+   উপরের table-কে 2NF-এ আনতে নামটি সরাই: `Student(RollNo, StudentName)` আর `Result(RollNo, SubjectCode, Marks)`।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) 1NF partial dependency মেনে নেয়। উপরের table-টিই 1NF-এ আছে।
+   - (গ) 3NF-এও partial dependency থাকে না, কারণ 3NF হতে হলে আগে 2NF হতে হয়। কিন্তু 3NF নিজে যোগ করে অন্য শর্ত: transitive dependency নেই।
+   - (ঘ) BCNF-এর শর্ত প্রতিটি determinant (তীরের বাঁ পাশের column) একটি key হবে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - শর্ত ধরে নাম বলুন: atomic মান = **1NF**, partial নেই = **2NF**, transitive নেই = **3NF**, সব determinant key = **BCNF**, multivalued নেই = **4NF**।
+   - Normal form-গুলো সিঁড়ির মতো: 3NF-এ থাকা table 1NF আর 2NF-এও থাকে।
+   - সব candidate key এক column-এর হলে table 1NF-এ থাকলেই 2NF-এ থাকে।
 
    </blockquote>
    </details>
@@ -4956,31 +6682,48 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) 2NF.** Partial dependency is removed by converting the table into Second Normal Form.
+   **সঠিক উত্তর: (b) 2NF।** Table-কে 2NF-এ নিলে partial dependency চলে যায়।
 
-   A **partial dependency** exists when the primary key is composite (made of two or more columns) and some non-key column depends on only one part of it. Example: `Supply(SupplierID, PartID, SupplierCity, Qty)` with key (SupplierID, PartID). `SupplierCity` depends only on `SupplierID`. To reach 2NF we decompose:
-   - `Supplier(SupplierID, SupplierCity)`
-   - `Supply(SupplierID, PartID, Qty)`
+   **আগে বেসিকটা বুঝি**
 
-   Now every non-key column depends on the whole key of its table.
+   একটি কারখানা কয়েকজন supplier-এর কাছ থেকে যন্ত্রাংশ (part) কেনে:
 
-   **Why the other options are wrong:**
-   - a) 1NF — makes values atomic; it does not deal with partial dependency.
-   - c) 3NF — removes transitive dependency; it assumes 2NF is already done.
-   - d) BCNF — makes every determinant a candidate key; not the step defined for partial dependency.
+   | SupplierID | PartID | SupplierCity | Qty |
+   |---|---|---|---|
+   | S1 | P1 | ঢাকা | 300 |
+   | S1 | P2 | ঢাকা | 200 |
+   | S2 | P1 | খুলনা | 400 |
 
-   **Remember for the exam:**
+   এখানে key হলো (SupplierID, PartID), কারণ একটি দিয়ে row চেনা যায় না।
 
-   | Normal form | Rule in one line | Removes |
-   |---|---|---|
-   | 1NF | Every cell holds one atomic value | Repeating groups / multivalued cells |
-   | 2NF | 1NF + no partial dependency | Partial dependency |
-   | 3NF | 2NF + no transitive dependency | Transitive dependency |
-   | BCNF | Every determinant is a candidate key (super key) | Remaining FD anomalies |
-   | 4NF | BCNF + no multivalued dependency | Multivalued dependency |
-   | 5NF | 4NF + no join dependency | Join dependency |
+   **Partial dependency** মানে key-র শুধু এক টুকরোর উপর নির্ভর করা। `SupplierCity` জানতে S1 জানাই যথেষ্ট, কোন part তা জানার দরকার নেই। তাই `SupplierCity` partial।
 
-   - Normalization steps are cumulative: a table must satisfy every lower normal form first.
+   এতে তিন রকম বিপদ হয়:
+
+   - S1 চট্টগ্রামে চলে গেলে দুই row বদলাতে হয় (**update anomaly**)।
+   - নতুন supplier S3 এখনও কিছু না দিলে তার শহর লেখা যায় না, কারণ PartID নেই (**insert anomaly**)।
+   - S2-র একমাত্র row মুছলে তার শহরও হারিয়ে যায় (**delete anomaly**)।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   2NF-এ নেওয়ার কাজ:
+
+   - ধাপ ১: যে column partial, সেটি চিহ্নিত করি: `SupplierCity`।
+   - ধাপ ২: সে key-র যে টুকরোর উপর নির্ভর করে, তাকে সঙ্গে নিয়ে নতুন table: `Supplier(SupplierID, SupplierCity)`।
+   - ধাপ ৩: পুরোনো table-এ থাকে `Supply(SupplierID, PartID, Qty)`।
+   - ধাপ ৪: এখন S1-এর শহর একবারই লেখা। তিনটি বিপদই গেল। এই কাজের নাম **2NF** করা।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 1NF শুধু এক ঘরে একাধিক মান থাকা বন্ধ করে।
+   - (c) 3NF সরায় transitive dependency, 2NF হয়ে যাওয়ার পরের ধাপে।
+   - (d) ছাপায় "BCN" আছে, বোঝানো হয়েছে **BCNF**। এর কাজ প্রতিটি determinant-কে key বানানো।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **2NF = partial**, **3NF = transitive**, **BCNF = determinant**, **4NF = multivalued**, **5NF = join**।
+   - Partial dependency শুধু **composite key**-র table-এ হয়।
+   - তিন anomaly: insert, update, delete। Normalization এগুলো এড়ানোর জন্যই।
 
    </blockquote>
    </details>
@@ -4997,23 +6740,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) BD => CD.** The closure of {B, D} is only {B, D}, so BD cannot determine C, and BD → CD is not implied.
+   **সঠিক উত্তর: (b) BD=>CD।** B আর D জানা থাকলে C কোনোভাবেই বের করা যায় না, তাই এই FD-টি দেওয়া set থেকে আসে না।
 
-   To test whether X → Y follows from a set of FDs, compute the **attribute closure** X⁺: start with X, and keep adding the right side of any FD whose left side is already inside. If Y ⊆ X⁺, the FD is implied. Given FDs: A → B, A → C, CD → E, B → D, E → A. (The question says "A, B, C, D and F", but the FDs use E; this is a typo for E. This is GATE IT 2005.)
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: Option a, CD → AC. CD⁺: CD → E gives E; E → A gives A; A → B, A → C give B. So CD⁺ = {A, B, C, D, E}. It contains A and C, so it is implied.
+   - **Functional dependency (FD)** `A => B` মানে A জানলে B জানা যায়।
+   - **Implied** মানে দেওয়া FD-গুলো থেকে বের করা যায়।
+   - যাচাইয়ের উপায় **closure**। হাতে কিছু attribute নিয়ে শুরু করুন, আর দেওয়া নিয়ম দিয়ে নতুন যা যা পাওয়া যায় যোগ করতে থাকুন। শেষে যা জমল, সেটাই closure, লেখা হয় X⁺।
 
-   Step 2: Option b, BD → CD. BD⁺: B → D adds nothing new. No FD has a left side inside {B, D} that adds anything else. So BD⁺ = {B, D}. C is missing, so it is **not** implied.
+   এটা অনেকটা চাবির খেলার মতো। একটি চাবি দিয়ে বাক্স খুলে আরেকটি চাবি পেলেন, সেটি দিয়ে আরেকটি বাক্স।
 
-   Step 3: Option c, BC → CD. BC⁺: B → D gives D, then CD → E gives E, E → A gives A. It contains C and D, so it is implied.
+   দেওয়া নিয়ম পাঁচটি: `A => B`, `A => C`, `CD => E`, `B => D`, `E => A`।
 
-   Step 4: Option d, AC → BC. AC⁺: A → B gives B. It contains B and C, so it is implied.
+   (প্রশ্নে attribute-এর তালিকায় F ছাপা, কিন্তু FD-তে আছে E। এটি ছাপার ভুল, F-এর জায়গায় E হবে।)
 
-   **Remember for the exam:**
-   - X⁺ containing all attributes means X is a **super key**; a minimal such X is a **candidate key**.
-   - Here A, E, CD and BC are all candidate keys (each closure is the whole schema).
-   - An attribute that never appears on any right side must be in every candidate key.
-   - Armstrong's axioms (reflexivity, augmentation, transitivity) justify every step of a closure.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রতিটি অপশনের বাঁ পাশের closure বের করি। ডান পাশের সব attribute তার ভেতরে থাকলে FD-টি implied।
+
+   | অপশন | শুরু | কীভাবে বাড়ল | Closure | ডান পাশ আছে? |
+   |---|---|---|---|---|
+   | a) CD=>AC | C, D | `CD => E`, `E => A`, `A => B` | {A, B, C, D, E} | হ্যাঁ |
+   | **b) BD=>CD** | B, D | `B => D`, কিন্তু D তো আছেই | **{B, D}** | **C নেই** |
+   | c) BC=>CD | B, C | `B => D`, `CD => E`, `E => A` | {A, B, C, D, E} | হ্যাঁ |
+   | d) AC=>BC | A, C | `A => B`, `B => D`, `CD => E` | {A, B, C, D, E} | হ্যাঁ |
+
+   BD-র ক্ষেত্রে কেন আটকে গেল? `A => B`-র জন্য A লাগে, `CD => E`-র জন্য C লাগে, `E => A`-র জন্য E লাগে। হাতে এর একটিও নেই। তাই C পাওয়ার পথ বন্ধ।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) CD থেকে E, E থেকে A পাওয়া যায়, আর C আগেই ছিল। তাই implied।
+   - (c) B থেকে D পাওয়া যায়, C আগেই ছিল। তাই implied।
+   - (d) A থেকে B পাওয়া যায়, C আগেই ছিল। তাই implied।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - X → Y implied কি না: X⁺ বের করুন, তাতে Y পুরোটা থাকলে হ্যাঁ।
+   - "**not** implied" চাইলে যে অপশনে closure ছোট থেকে যায়, সেটিই উত্তর।
+   - X⁺-এ সব attribute থাকলে X একটি **super key**। এখানে A, E, BC, CD চারটিই candidate key।
+   - কোনো FD-র ডান পাশে না থাকা attribute প্রতিটি candidate key-তে থাকতেই হবে।
+   - একই প্রশ্ন GATE 2005-এ এসেছিল।
 
    </blockquote>
    </details>
@@ -5030,20 +6796,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) Transitive Dependency.** Third Normal Form is defined by removing transitive dependencies of non-key attributes on the key.
+   **সঠিক উত্তর: (d) Transitive Dependency।** 3NF বানানোই হয়েছে transitive dependency সরানোর জন্য।
 
-   A **transitive dependency** is an indirect dependency: if A → B and B → C, then A → C holds *through* B. When A is the key and B and C are non-key columns, C depends on the key only through another non-key column. Example: `Student(RollNo, DeptID, DeptHead)`: RollNo → DeptID and DeptID → DeptHead. The department head is repeated for every student. A table is in **3NF** when it is in 2NF and no such transitive dependency exists. E. F. Codd introduced transitive dependency and 3NF together in 1971.
+   **আগে বেসিকটা বুঝি**
 
-   A small ambiguity: a transitive dependency is itself a kind of functional dependency, so option (c) is related, but the concept that specifically defines 3NF (and the standard key) is transitive dependency.
+   **Transitive** মানে মাঝখানে একজনের হাত ঘুরে যাওয়া। রিনা চেনে করিমকে, করিম চেনে সালামকে, তাই রিনা করিমের মাধ্যমে সালাম পর্যন্ত পৌঁছায়।
 
-   **Why the other options are wrong:**
-   - a) Normal dependency — not a database term.
-   - b) Closure dependency — not a term; *closure* is a tool for finding implied FDs.
-   - c) Functional dependency — the basis for 2NF, 3NF and BCNF in general; it is not specific to 3NF.
+   Table-এ একই ব্যাপার:
 
-   **Remember for the exam:**
-   - 2NF → no partial dependency; 3NF → no transitive dependency; BCNF → every determinant is a candidate key; 4NF → no multivalued dependency; 5NF → no join dependency.
-   - 3NF test: for each FD X → A, X is a super key **or** A is a prime attribute.
+   | RollNo (key) | DeptID | DeptHead |
+   |---|---|---|
+   | 1 | CSE | ড. হাসান |
+   | 2 | CSE | ড. হাসান |
+   | 3 | EEE | ড. নাহার |
+
+   - RollNo → DeptID (student জানলে dept জানা যায়)
+   - DeptID → DeptHead (dept জানলে প্রধান জানা যায়)
+   - তাই RollNo → DeptHead, কিন্তু `DeptID` ঘুরে। এটিই **transitive dependency**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: সমস্যা দেখুন: CSE-র প্রধান বদলালে CSE-র প্রতিটি student-এর row বদলাতে হবে।
+   - ধাপ ২: 3NF-এর নিয়ম: key নয় এমন column (`DeptID`) আরেক non-key column-কে (`DeptHead`) ঠিক করতে পারবে না।
+   - ধাপ ৩: তাই ভাঙি: `Student(RollNo, DeptID)` আর `Dept(DeptID, DeptHead)`। এখন প্রধানের নাম প্রতি dept-এ একবার।
+   - ধাপ ৪: 3NF-এর আসল ধারণা তাহলে **transitive dependency**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) "Normal Dependency" নামে database-এ কিছু নেই।
+   - (b) "Closure Dependency"-ও নেই। **Closure** হলো কোন কোন column বের করা যায় তার তালিকা, কোনো dependency-র নাম নয়।
+   - (c) Functional dependency হলো বড় ধারণা, transitive dependency তারই একটি ধরন। কথাটি 3NF-এর জন্য ভুল নয়, কিন্তু 2NF আর BCNF-এর জন্যও সমান সত্য। **বিশেষ করে 3NF**-এর পরিচয় transitive দিয়েই, তাই (d) বেশি নির্দিষ্ট উত্তর।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - 2NF: partial dependency। **3NF: transitive dependency**। 4NF: multivalued dependency। 5NF: join dependency।
+   - 3NF দেন **E. F. Codd**, 1971 সালে।
+   - প্রতিটি X → A-তে X যদি super key হয়, **অথবা** A যদি কোনো candidate key-র অংশ হয়, তাহলে table 3NF-এ আছে।
+   - দুটি অপশনই ঠিক মনে হলে বেশি **নির্দিষ্ট**টি নিন।
 
    </blockquote>
    </details>
@@ -5060,27 +6849,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) 2NF.** Second Normal Form is the step that removes partial dependency.
+   **সঠিক উত্তর: (b) 2NF।** Partial dependency সরানোর ধাপটির নাম Second Normal Form।
 
-   **Partial dependency** means a non-key attribute depends on just one part of a composite key. Example: `Marks(StudentID, CourseID, CourseTitle, Score)` with key (StudentID, CourseID). `CourseTitle` depends only on `CourseID`, so the title repeats for every student in that course. Changing a course title would require updating many rows (an *update anomaly*). Converting to 2NF splits it into `Course(CourseID, CourseTitle)` and `Marks(StudentID, CourseID, Score)`.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - a) 1NF — only removes repeating groups / multivalued cells.
-   - c) 3NF — removes transitive dependency.
-   - d) BCNF — makes every determinant a candidate key.
+   `Marks(StudentID, CourseID, CourseTitle, Score)` table-টি ধরুন। একজনের অনেক course, এক course-এ অনেক student। তাই একটি row চিনতে (StudentID, CourseID) দুটিই লাগে। এটিই key।
 
-   **Remember for the exam:**
+   | StudentID | CourseID | CourseTitle | Score |
+   |---|---|---|---|
+   | 1 | C1 | Database | 80 |
+   | 2 | C1 | Database | 65 |
+   | 3 | C1 | Database | 90 |
 
-   | Normal form | Rule in one line | Removes |
-   |---|---|---|
-   | 1NF | Every cell holds one atomic value | Repeating groups / multivalued cells |
-   | 2NF | 1NF + no partial dependency | Partial dependency |
-   | 3NF | 2NF + no transitive dependency | Transitive dependency |
-   | BCNF | Every determinant is a candidate key (super key) | Remaining FD anomalies |
-   | 4NF | BCNF + no multivalued dependency | Multivalued dependency |
-   | 5NF | 4NF + no join dependency | Join dependency |
+   Key-র দুই ভাগকে দুটি চাবি ভাবুন:
 
-   - Anomalies that normalization prevents: **insertion** anomaly, **update** (modification) anomaly, **deletion** anomaly.
+   - `Score`-এর তালা খুলতে **দুটি চাবিই** লাগে: কোন student, কোন course।
+   - `CourseTitle`-এর তালা খোলে শুধু `CourseID` দিয়ে। এক চাবিতেই খুলে যাওয়াটা **partial dependency**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: সমস্যা চোখের সামনে: "Database" তিনবার লেখা। 100 জন student হলে 100 বার।
+   - ধাপ ২: Course-এর নাম বদলে "DBMS" হলে সব row বদলাতে হবে। একটি বাদ পড়লে একই course-এর দুই নাম হয়ে যাবে।
+   - ধাপ ৩: 2NF-এ নামটি নিজের table-এ যায়: `Course(CourseID, CourseTitle)`।
+   - ধাপ ৪: বাকিটা থাকে `Marks(StudentID, CourseID, Score)`-এ। এখন নাম একবার লেখা, বদলাতেও হয় এক জায়গায়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 1NF-এর কাজ এক ঘরে একটি মান রাখা। উপরের table-এ সেটা আগে থেকেই আছে।
+   - (c) 3NF-এর কাজ transitive dependency সরানো। `CourseTitle` নির্ভর করছে key-র **অংশের** উপর, non-key column-এর উপর নয়। তাই এটি 2NF-এর ব্যাপার।
+   - (d) BCNF পরের আরও কড়া ধাপ: তীরের বাঁ পাশে সবসময় key চাই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ধরন চেনার উপায়: তীর কোথা থেকে বেরিয়েছে দেখুন। **Key-র অংশ** থেকে হলে partial (2NF), **non-key** থেকে হলে transitive (3NF)।
+   - প্রশ্নে "technique" বলা হলেও উত্তর normal form-এর নাম।
+   - এক জায়গায় বদলে অন্য জায়গায় ভুলে যাওয়ার সমস্যার নাম **update anomaly**।
+   - 2NF হতে হলে table-কে আগে 1NF-এ থাকতে হবে।
 
    </blockquote>
    </details>
@@ -5097,27 +6901,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer cannot be determined: the table the question refers to is not given.** The question asks which normal form a table "below" violates, but the table was not printed, so no option can be checked.
+   **সঠিক উত্তর: এই প্রশ্নের সঙ্গে table-টি ছাপা নেই, তাই শুধু এটুকু দেখে উত্তর বলা যায় না।** তবে একই পরীক্ষার একই প্রশ্ন অন্য বইয়ে table-সহ ছাপা আছে (ঠিক পরের দিকের tournament-এর প্রশ্নটি)। সেই table ধরলে উত্তর হয় **3NF**।
 
-   To answer this kind of question, check the table step by step:
-   - **1NF check:** does any cell hold more than one value (a list or repeating group)? If yes, it violates 1NF — and then it automatically violates 2NF, 3NF and every higher form too, which would make "All of normal forms listed here" correct.
-   - **2NF check:** is the key composite, and does any non-key column depend on only part of it? If yes, it violates 2NF (and 3NF).
-   - **3NF check:** does any non-key column depend on another non-key column (a transitive dependency)? If yes, it violates 3NF.
+   **আগে বেসিকটা বুঝি**
 
-   Because each normal form includes all the lower ones, a table that breaks 1NF breaks all of them, a table that breaks 2NF also breaks 3NF, and so on.
+   **Normal form** হলো table গোছানোর ধাপ: 1NF, 2NF, 3NF। ধাপগুলো সিঁড়ির মতো, নিচেরটি না পেরোলে উপরেরটিতে ওঠা যায় না। **Violate** মানে নিয়ম ভাঙা।
 
-   **Remember for the exam:**
+   Table হাতে পেলে নিচ থেকে একটি একটি করে প্রশ্ন করতে হয়:
 
-   | Normal form | Rule in one line | Removes |
+   | ধাপ | প্রশ্ন | "হ্যাঁ" হলে |
    |---|---|---|
-   | 1NF | Every cell holds one atomic value | Repeating groups / multivalued cells |
-   | 2NF | 1NF + no partial dependency | Partial dependency |
-   | 3NF | 2NF + no transitive dependency | Transitive dependency |
-   | BCNF | Every determinant is a candidate key (super key) | Remaining FD anomalies |
-   | 4NF | BCNF + no multivalued dependency | Multivalued dependency |
-   | 5NF | 4NF + no join dependency | Join dependency |
+   | ১ | কোনো ঘরে কি একাধিক মান আছে? | 1NF ভেঙেছে |
+   | ২ | কোনো column কি composite key-র শুধু এক অংশের উপর নির্ভর করে? | 2NF ভেঙেছে |
+   | ৩ | কোনো non-key column কি আরেক non-key column-এর উপর নির্ভর করে? | 3NF ভেঙেছে |
 
-   - A table showing comma-separated values in a single cell (e.g. `Phone: 017..., 018...`) is the classic 1NF violation.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   অন্য ছাপার table-টিতে column চারটি: Tournament, Year, Winner, Winner Date of Birth। Key হলো (Tournament, Year)।
+
+   - ধাপ ১: প্রতিটি ঘরে একটি করে মান। 1NF ঠিক আছে।
+   - ধাপ ২: বিজয়ী কে, তা বলতে tournament আর বছর দুটিই লাগে। 2NF ঠিক আছে।
+   - ধাপ ৩: জন্মতারিখ নির্ভর করে `Winner`-এর উপর, আর `Winner` key নয়। এটি **transitive dependency**। এখানেই **3NF** ভাঙল।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   Tournament-এর table ধরলে:
+
+   - (a) সব normal form ভাঙেনি, 1NF আর 2NF ঠিক আছে। এটি ঠিক হতো যদি table 1NF-ই ভাঙত, কারণ তখন উপরের সব ধাপও ভেঙে যায়।
+   - (c) 2NF ভাঙেনি, key-র এক অংশের উপর কেউ নির্ভর করে না।
+   - (d) 1NF ভাঙেনি, এক ঘরে একাধিক মান নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - এক ঘরে comma দিয়ে অনেক মান, যেমন `017..., 018...` দেখলেই **1NF** ভেঙেছে।
+   - নিচের ধাপ ভাঙলে উপরের সব ধাপও ভাঙে। উত্তর দেওয়ার সময় **প্রথম** যে ধাপ ভেঙেছে, সাধারণত সেটিই বলতে হয়।
+   - Key-র অংশ → non-key হলে 2NF, non-key → non-key হলে 3NF।
 
    </blockquote>
    </details>
@@ -5134,9 +6952,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 1NF.** The COURSE table (shown in the next question of the same paper) keeps a list like "Python, CSS, JS" inside one Content cell. That is a multi-valued attribute, and First Normal Form is the step that removes it.
+   **সঠিক উত্তর: (a) 1NF।** COURSE table-এর এক ঘরে অনেকগুলো মান ঠাসা আছে, আর সেই সমস্যা সরায় 1NF।
 
-   **Why 1NF?** A table is in *First Normal Form (1NF)* when every cell holds exactly one *atomic* (indivisible) value. When one cell holds a list, the data becomes inconsistent and hard to use. For example, to find every course that teaches CSS you must search inside text, and if you rename "JS" in one row but forget another row, the data no longer agrees. 1NF fixes this by giving each course–content pair its own row:
+   **আগে বেসিকটা বুঝি**
+
+   এই প্রশ্নে table-টি ছাপা নেই। একই পরীক্ষার আরেকটি প্রশ্নে এটি দেওয়া আছে:
+
+   | Course Title | Content |
+   |---|---|
+   | Web Programming | Python, CSS, JS |
+
+   `Content`-এর ঘরটি দেখুন। একটি ঘরে তিনটি জিনিস: Python, CSS আর JS। এমন column-কে বলে **multivalued attribute**।
+
+   **1NF (First Normal Form)**-এর নিয়ম: প্রতিটি ঘরে একটিমাত্র মান থাকবে, যাকে আর ভাঙার দরকার হয় না। এমন মানকে বলে **atomic**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: এক ঘরে তালিকা থাকলে গোলমাল (inconsistency) কীভাবে হয়? কেউ লিখল "JS", আরেক row-তে কেউ লিখল "JavaScript, CSS"। একই জিনিস, দুই রকম লেখা। "কোন course-এ CSS আছে" খুঁজতেও লেখার ভেতরে হাতড়াতে হয়।
+   - ধাপ ২: প্রতিটি মানকে নিজের row দিই:
 
    | Course Title | Content |
    |---|---|
@@ -5144,24 +6977,20 @@
    | Web Programming | CSS |
    | Web Programming | JS |
 
-   **Why the other options are wrong:**
-   - **(b) 2NF** removes partial dependency. A table must already be in 1NF before 2NF even applies.
-   - **(c) 3NF** removes transitive dependency. It is a later step.
-   - **(d) BCNF** is a stricter 3NF about determinants being super keys. It does not deal with multi-valued cells.
+   - ধাপ ৩: এখন প্রতি ঘরে একটি মান। এই কাজটির নাম **1NF** করা।
 
-   **Remember for the exam:**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Normal form | What it removes / requires |
-   |---|---|
-   | 1NF | Atomic values only: no multi-valued, composite or repeating-group columns |
-   | 2NF | 1NF + no **partial dependency** (non-key column depends on only part of a composite key) |
-   | 3NF | 2NF + no **transitive dependency** (non-key column depends on another non-key column) |
-   | BCNF | For every functional dependency X → Y, X must be a super key |
-   | 4NF | BCNF + no multi-valued dependency |
-   | 5NF | 4NF + no join dependency |
+   - (b) 2NF সরায় partial dependency। 1NF না হওয়া পর্যন্ত এই ধাপের প্রশ্নই আসে না।
+   - (c) 3NF সরায় transitive dependency, আরও পরের ধাপ।
+   - (d) BCNF চায় প্রতিটি determinant key হোক। এক ঘরে অনেক মানের সমস্যা এটির কাজ নয়।
 
-   - Normal forms are applied in order: 1NF → 2NF → 3NF → BCNF → 4NF → 5NF.
-   - Multi-valued or composite attribute in one cell → think **1NF**.
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - এক ঘরে comma দিয়ে তালিকা দেখলেই উত্তর **1NF**।
+   - `Phone1`, `Phone2`, `Phone3` এভাবে একই জিনিসের একাধিক column-ও (**repeating group**) 1NF-এ সরানো হয়।
+   - ধাপের ক্রম: 1NF, 2NF, 3NF, BCNF, 4NF, 5NF।
+   - 1NF করার পর key বদলে যেতে পারে। এখানে নতুন key হলো (Course Title, Content)।
 
    </blockquote>
    </details>
@@ -5185,33 +7014,52 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 3NF.** The column `Winner Date of Birth` depends on `Winner`, which is not a key. This is a *transitive dependency*, and Third Normal Form forbids it.
+   **সঠিক উত্তর: (b) 3NF।** জন্মতারিখ নির্ভর করছে বিজয়ীর উপর, অথচ বিজয়ী এই table-এর key নয়। 3NF এটা মানে না।
 
-   **Why it is right:** This is the classic Tournament Winners example used on Wikipedia's "Third normal form" page.
-   - The *candidate key* (the smallest set of columns that identifies a row) is **{Tournament, Year}**. One tournament has one winner per year.
-   - **1NF:** every cell holds one value. ✔
-   - **2NF:** no non-key column depends on only part of the key. Winner needs both Tournament and Year. ✔
-   - **3NF:** a non-key column must not depend on another non-key column. But {Tournament, Year} → Winner → Winner Date of Birth. ✘
+   **আগে বেসিকটা বুঝি**
 
-   Because of this, Al Fredrickson's birth date is stored twice. If someone updates it in one row only, the table contradicts itself. This is an *update anomaly*.
+   Table-টি বলছে কোন tournament-এ কোন বছর কে জিতেছে, আর তার জন্মতারিখ কত।
 
-   **Fix:** split it into two tables:
-   - Tournament_Winners(Tournament, Year, Winner)
-   - Winner_Details(Winner, Date of Birth)
+   আগে **key** খুঁজি, মানে কী দিয়ে একটি row চেনা যায়:
 
-   **Why the other options are wrong:**
-   - **(a) All of the normal forms** – the table does satisfy 1NF and 2NF.
-   - **(c) 2NF** – there is no partial dependency on part of the composite key.
-   - **(d) 1NF** – all values are atomic and there are no repeating groups.
+   - শুধু `Tournament`? Indiana Invitational দুবার আছে (1998, 1999)। হবে না।
+   - শুধু `Year`? 1999 আছে তিনবার। হবে না।
+   - `Tournament` আর `Year` একসাথে? প্রতিটি জোড়া একবারই আছে। হ্যাঁ।
 
-   **Remember for the exam:**
+   তাই key হলো **{Tournament, Year}**। `Winner` key নয়: Al Fredrickson দুই row-তে আছেন।
 
-   | Dependency pattern | Violates |
+   ![{Tournament, Year} থেকে Winner, Winner থেকে Date of Birth](images/database-tournament-winner-3nf-0131.svg)
+   *লাল তীরটি দেখুন: key নয় এমন একটি column থেকে বেরিয়েছে।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   নিচ থেকে একটি একটি করে normal form পরীক্ষা করি।
+
+   - ধাপ ১, **1NF:** প্রতিটি ঘরে কি একটি মান? হ্যাঁ। ঠিক আছে।
+   - ধাপ ২, **2NF:** কেউ কি key-র শুধু এক অংশের উপর নির্ভর করে? 1999 সালে তিনজন আলাদা বিজয়ী, Indiana-তে দুই বছরে দুজন। বিজয়ী জানতে দুটিই লাগে। ঠিক আছে।
+   - ধাপ ৩, **3NF:** key নয় এমন column কি আরেকটিকে ঠিক করছে? `Winner` জানলেই জন্মতারিখ জানা যায়। হ্যাঁ, এটি **transitive dependency**। এখানেই নিয়ম ভাঙল।
+
+   ফল কী? Al Fredrickson-এর জন্মতারিখ 21 July 1975 দুবার লেখা। একটিতে বদলে অন্যটিতে ভুলে গেলে এক মানুষের দুই জন্মতারিখ।
+
+   সমাধান দুটি table: (Tournament, Year, Winner) আর (Winner, Date of Birth)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 1NF ও 2NF ভাঙেনি, তাই "সব" বলা যায় না।
+   - (c) 2NF ভাঙত যদি কোনো column শুধু `Tournament` বা শুধু `Year`-এর উপর নির্ভর করত।
+   - (d) 1NF ভাঙত যদি এক ঘরে একাধিক বিজয়ীর নাম থাকত।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | যা দেখবেন | যা ভেঙেছে |
    |---|---|
-   | Multi-valued / non-atomic cell | 1NF |
-   | Part of key → non-key (partial) | 2NF |
-   | Key → non-key → non-key (transitive) | 3NF |
-   | Non-super-key → any attribute | BCNF |
+   | এক ঘরে অনেক মান | 1NF |
+   | key-র অংশ → non-key | 2NF |
+   | non-key → non-key | 3NF |
+   | key নয় এমন determinant | BCNF |
+
+   - এটি 3NF বোঝানোর বিখ্যাত উদাহরণ, Wikipedia-র "Third normal form" পাতাতেও আছে।
+   - প্রথম কাজ সবসময় **key খোঁজা**। Key ভুল হলে পরের সব ভুল।
 
    </blockquote>
    </details>
@@ -5228,31 +7076,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 2NF.** Second Normal Form is the step that removes *partial dependency*.
+   **সঠিক উত্তর: (b) 2NF।** 2NF-এর নিয়ম হলো, প্রতিটি non-key column **পুরো** key-র উপর নির্ভর করবে। তাই partial dependency আর থাকে না।
 
-   **Why it is right:** A *partial dependency* happens when a table has a composite primary key (a key made of two or more columns) and a non-key column depends on only one part of that key.
+   **আগে বেসিকটা বুঝি**
 
-   Example: Enrollment(StudentID, CourseID, StudentName, Grade) with key (StudentID, CourseID).
-   - Grade needs both StudentID and CourseID. This is fine.
-   - StudentName needs only StudentID. This is a partial dependency.
+   হাসপাতালের একটি table ধরি। একজন রোগী অনেক ডাক্তার দেখান, একজন ডাক্তার অনেক রোগী দেখেন:
 
-   So StudentName is repeated for every course the student takes. 2NF fixes it by moving StudentName to its own table, Student(StudentID, StudentName).
+   | PatientID | DoctorID | DoctorName | Fee |
+   |---|---|---|---|
+   | 1 | D1 | ডা. সালমা | 500 |
+   | 2 | D1 | ডা. সালমা | 300 |
+   | 1 | D2 | ডা. রহিম | 800 |
 
-   A table is in **2NF** when:
-   - it is already in 1NF, and
-   - every non-key column depends on the **whole** primary key.
+   - **Composite key:** (PatientID, DoctorID), দুটি মিলিয়ে একটি row চেনা যায়।
+   - **Non-key column:** বাকি দুটি, `DoctorName` আর `Fee`।
+   - **Partial dependency:** non-key column-টি key-র পুরোটা নয়, এক অংশের উপর নির্ভর করলে।
 
-   ![Nested circles showing 1NF containing 2NF, 3NF, BCNF, 4NF and 5NF](images/database-normal-forms-venn-diagram.webp)
-   *Figure: Each higher normal form is a stricter subset of the one before it. Source: GeeksforGeeks.*
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong:**
-   - **(a) 1NF** removes multi-valued and composite attributes, not partial dependency.
-   - **(c) 3NF** removes *transitive* dependency (non-key → non-key).
-   - **(d) 4NF** removes *multi-valued* dependency.
+   - ধাপ ১: `Fee`: কোন রোগী কোন ডাক্তারকে দিলেন, দুটিই লাগে। D1-এর fee-ই দেখুন, রোগী বদলে 500 থেকে 300। এটি ঠিক আছে।
+   - ধাপ ২: `DoctorName`: D1 মানেই ডা. সালমা, রোগী যে-ই হোক। এটি partial।
+   - ধাপ ৩: আলাদা করি `Doctor(DoctorID, DoctorName)`।
+   - ধাপ ৪: মূল table-এ থাকে `Visit(PatientID, DoctorID, Fee)`। দুটি table-ই এখন **2NF**-এ।
 
-   **Remember for the exam:**
-   - A table whose primary key is a **single column** is automatically in 2NF once it is in 1NF, because there is no "part" of the key.
-   - 1NF → atomic values; 2NF → no partial dependency; 3NF → no transitive dependency; BCNF → every determinant is a super key; 4NF → no multi-valued dependency; 5NF → no join dependency.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 1NF এক ঘরে একাধিক মান থাকা বন্ধ করে। উপরের table 1NF-এ থেকেও partial dependency আছে।
+   - (c) 3NF সরায় transitive dependency: non-key থেকে non-key।
+   - (d) 4NF সরায় **multivalued** dependency। যেমন এক ব্যক্তির কয়েকটি ভাষা আর কয়েকটি শখ, যাদের একে অন্যের সঙ্গে সম্পর্ক নেই, অথচ এক table-এ রাখা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - 1NF: atomic মান। 2NF: partial নেই। 3NF: transitive নেই। BCNF: সব determinant key। 4NF: multivalued নেই। 5NF: join dependency নেই।
+   - Partial শব্দের মানে আংশিক, মানে key-র **অংশ**। যেখানে key-র অংশ নেই (এক column-এর key), সেখানে partial dependency-ও নেই।
+   - 2NF-এ থেকেও table-এ transitive dependency থাকতে পারে। সেটির জন্য 3NF।
 
    </blockquote>
    </details>
@@ -5273,25 +7130,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Attribute has multiple value.** The Content column stores three values (Python, CSS, JS) in one cell, so it is a *multi-valued attribute*. This breaks First Normal Form.
+   **সঠিক উত্তর: (c) Attribute has multiple value।** `Content` column-এর একটি ঘরেই তিনটি মান আছে: Python, CSS, JS।
 
-   **Why it is right:** In a relational table, each cell should hold one *atomic* value. Atomic means the value cannot be split into smaller useful parts. Here, Content holds a comma-separated list. This causes real problems:
-   - You cannot easily search for "all courses that teach CSS".
-   - Adding or removing one topic means editing a text string, which invites mistakes.
-   - The DBMS cannot apply keys or constraints to each topic.
+   **আগে বেসিকটা বুঝি**
 
-   The fix is to apply **1NF**: store one Content value per row (Web Programming–Python, Web Programming–CSS, Web Programming–JS), or move Content into a separate table linked by Course Title.
+   - **Attribute** মানে table-এর column। এখানে দুটি: `Course Title` আর `Content`।
+   - Relational table-এর প্রথম নিয়ম: এক row আর এক column যেখানে মেলে, সেই ঘরে **একটিই মান** থাকবে। এমন মানকে বলে **atomic**, মানে আর টুকরো করার দরকার নেই।
+   - **Multivalued attribute** মানে যে column-এর এক ঘরে একাধিক মান।
 
-   **Why the other options are wrong:**
-   - **(a) Attribute name is not created** – both columns have proper names.
-   - **(b) Table is larger** – the table has only one row; size is not the problem.
-   - **(d) It has functional dependency** – every table has functional dependencies (here Course Title → Content). A dependency by itself is not an anomaly.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
-   - **Multi-valued attribute** (e.g. several phone numbers in one cell) → violates 1NF.
-   - **Composite attribute** (e.g. full address in one cell) → split into street, city, postcode for 1NF.
-   - **Repeating group** (Phone1, Phone2, Phone3 columns) → also removed in 1NF.
-   - Partial dependency → 2NF; transitive dependency → 3NF.
+   - ধাপ ১: `Course Title`-এর ঘরে আছে "Web Programming"। একটিই course-এর নাম, ঠিক আছে।
+   - ধাপ ২: `Content`-এর ঘরে আছে "Python, CSS, JS"। Comma দিয়ে **তিনটি** আলাদা বিষয়। এখানেই সমস্যা।
+   - ধাপ ৩: এতে কী অসুবিধা হয়?
+     - "CSS আছে কোন course-এ" খুঁজতে `Content = 'CSS'` লিখলে কিছুই পাওয়া যাবে না, কারণ পুরো ঘরের লেখা "Python, CSS, JS"।
+     - শুধু CSS বাদ দিতে হলে পুরো লেখাটি কেটে আবার লিখতে হয়।
+   - ধাপ ৪: সমাধান, প্রতিটি বিষয়কে আলাদা row দেওয়া:
+
+   | Course Title | Content |
+   |---|---|
+   | Web Programming | Python |
+   | Web Programming | CSS |
+   | Web Programming | JS |
+
+   এটিই table-কে **1NF**-এ আনা।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) দুটি column-এরই নাম দেওয়া আছে।
+   - (b) Table-এ মাত্র একটি row। বড় হওয়ার প্রশ্ন নেই, আর বড় হওয়া কোনো anomaly-ও নয়।
+   - (d) Functional dependency (একটি জানলে আরেকটি জানা) প্রায় সব table-এই থাকে। থাকাটা দোষ নয়, ভুল জায়গায় থাকলে তবেই সমস্যা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - এক ঘরে একাধিক মান = **1NF** ভেঙেছে।
+   - **Multivalued attribute:** একই জিনিস অনেকগুলো, যেমন একজনের তিনটি phone নম্বর।
+   - **Composite attribute:** এক জিনিসের কয়েকটি অংশ, যেমন ঠিকানা = রাস্তা + শহর + postcode।
+   - ER diagram-এ multivalued attribute আঁকা হয় **double ellipse** (দুই দাগের ডিম্বাকৃতি) দিয়ে।
 
    </blockquote>
    </details>
@@ -5308,25 +7183,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) To remove redundancy.** The main goal of normalization is to store each fact only once, so repeated (redundant) data disappears.
+   **সঠিক উত্তর: (A) To remove redundancy।** একই তথ্য বারবার জমা রাখা বন্ধ করাই normalization-এর মূল উদ্দেশ্য।
 
-   **Why it is right:** *Normalization* is the process of splitting a large table into smaller, well-designed tables and linking them with keys. *Redundancy* means the same data is stored in many places. Redundancy causes three problems, called *anomalies*:
-   - **Insert anomaly** – you cannot add a fact without adding some other, unrelated fact.
-   - **Update anomaly** – you change a value in one row but forget another copy, so the data disagrees.
-   - **Delete anomaly** – deleting one row accidentally loses some other useful fact.
+   **আগে বেসিকটা বুঝি**
 
-   By removing redundancy, normalization also removes these anomalies and so improves data integrity.
+   - **Redundancy:** একই তথ্য একাধিক জায়গায় থাকা।
+   - **Normalization:** একটি বড় এলোমেলো table-কে নিয়ম মেনে কয়েকটি ছোট table-এ ভাগ করা, তারপর key দিয়ে তাদের যুক্ত রাখা।
 
-   **Why the other options are weaker:**
-   - **B) To make data meaningful** – data is already meaningful before normalization; this is not its purpose.
-   - **C) To make database secure** – security is handled by users, roles, GRANT/REVOKE and encryption, not by normalization.
-   - **D) To make database consistency** – consistency does improve, but only as a *result* of removing redundancy. Standard references name "reduce redundancy" as the main purpose.
+   নিচের table-টি দেখুন। প্রতিটি row বলছে কোন student কোন course নিয়েছে, আর সেই course-এর teacher কে।
 
-   **Remember for the exam:**
-   - Normalization was introduced by **E. F. Codd**, the father of the relational model.
-   - Normalization → less redundancy, more tables, more joins.
-   - *Denormalization* → adds redundancy back on purpose to make reads faster (common in data warehouses).
-   - Normalization is based on **functional dependencies**.
+   | roll | course | teacher |
+   |---|---|---|
+   | 1 | DBMS | Karim |
+   | 2 | DBMS | Karim |
+   | 3 | OS | Salma |
+
+   "DBMS পড়ান Karim", এই একটি তথ্য দুই row-তে লেখা। এটাই redundancy।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   এই বাড়তি copy থেকে তিন রকম ঝামেলা হয়। এদের নাম **anomaly**।
+
+   - **Update anomaly:** DBMS-এর teacher বদলালে দুই row-ই বদলাতে হবে। একটি বাদ গেলে table-এ দুই রকম তথ্য থাকবে।
+   - **Insert anomaly:** নতুন course "AI" পড়াবেন Jamal, কিন্তু এখনো কোনো student নেই। তখন `roll`-এর ঘরে লেখার কিছু থাকে না, তাই তথ্যটি ঠিকমতো রাখা যায় না।
+   - **Delete anomaly:** roll 3-এর row মুছলে "OS পড়ান Salma" তথ্যটিও হারিয়ে যায়।
+
+   সমাধান হলো দুটি table করা: `(roll, course)` আর `(course, teacher)`। এখন "DBMS পড়ান Karim" লেখা থাকে মাত্র একবার। Redundancy গেল, সঙ্গে anomaly-ও গেল।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) Data-র অর্থ আগে থেকেই থাকে। Normalization শুধু সেটি সাজায়।
+   - (C) Security আসে user, password, `GRANT` ও `REVOKE` থেকে, table ভাগ করা থেকে নয়।
+   - (D) Consistency (সব জায়গায় একই তথ্য থাকা) বাড়ে ঠিকই, তবে সেটি redundancy কমার **ফল**। মূল উদ্দেশ্য চাইলে redundancy-ই উত্তর।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Normalization-এর ধারণা দেন **E. F. Codd**, 1970 সালে।
+   - Normalization করলে redundancy কমে, কিন্তু table ও join-এর সংখ্যা বাড়ে।
+   - তিনটি anomaly: insert, update, delete।
+   - Normalization-এর ভিত্তি **functional dependency**, মানে একটি column-এর মান জানলে আরেকটির মান ঠিক হয়ে যাওয়া (course জানলে teacher জানা যায়)।
+   - উল্টো কাজ **denormalization**: দ্রুত পড়ার জন্য ইচ্ছা করে কিছু redundancy ফিরিয়ে আনা।
 
    </blockquote>
    </details>
@@ -5343,28 +7239,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) First.** First Normal Form requires atomic values, so a composite attribute is converted into individual attributes.
+   **সঠিক উত্তর: (A) First।** First Normal Form (1NF) চায় প্রতিটি ঘরে একটিমাত্র অখণ্ড মান, তাই composite attribute-কে এখানেই ভেঙে আলাদা করতে হয়।
 
-   **Why it is right:** A *composite attribute* is a value made of smaller parts. For example, Address = House + Street + City + Postcode, or Name = First name + Last name. Storing the whole address in one cell is not atomic, because the parts have their own meaning.
+   **আগে বেসিকটা বুঝি**
 
-   The textbook by Elmasri and Navathe states that **1NF disallows composite attributes, multi-valued attributes and nested relations**. So, while bringing a table to 1NF, a composite attribute is replaced by its individual parts:
+   - **Attribute** মানে table-এর column, যেমন `name` বা `city`।
+   - **Composite attribute** মানে এমন attribute, যার ভেতরে আরও ছোট ছোট অর্থপূর্ণ অংশ আছে। যেমন address-এর ভেতরে house, road, city, postcode থাকে।
+   - **Atomic value** মানে এমন মান, যাকে আর ভাঙার দরকার নেই। যেমন শুধু `Dhaka`।
+   - **Normal form** হলো table ভালোভাবে সাজানোর এক একটি ধাপ: 1NF, 2NF, 3NF ইত্যাদি। প্রথম ধাপ **1NF**-এর শর্ত হলো প্রতিটি ঘরের মান atomic হবে।
 
-   | Before (not 1NF) | After (1NF) |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: ধরুন একটি ঘরে পুরো address একসঙ্গে লেখা।
+
+   | roll | address |
    |---|---|
-   | Address = "12, Mirpur Road, Dhaka, 1205" | House = 12, Street = Mirpur Road, City = Dhaka, Postcode = 1205 |
+   | 1 | 12, Mirpur Road, Dhaka, 1205 |
 
-   Now you can easily search, sort or group by City alone.
+   - ধাপ ২: এই মানটি atomic নয়, কারণ এর চারটি অংশের আলাদা অর্থ আছে। শুধু Dhaka-র student খুঁজতে গেলেও পুরো লেখা ঘাঁটতে হবে।
+   - ধাপ ৩: তাই প্রতিটি অংশকে নিজের column দেওয়া হয়।
 
-   **Why the other options are wrong:**
-   - **B) Second** removes partial dependency on part of a composite key.
-   - **C) Third** removes transitive dependency.
-   - **D) Fourth** removes multi-valued dependency.
+   | roll | house | road | city | postcode |
+   |---|---|---|---|---|
+   | 1 | 12 | Mirpur Road | Dhaka | 1205 |
 
-   **Remember for the exam:**
-   - **Composite attribute** → split into simple attributes (1NF).
-   - **Multi-valued attribute** → one value per row, or a separate table (1NF).
-   - **Derived attribute** (e.g. Age from Date of Birth) is usually not stored at all.
-   - 2NF removes partial dependency; 3NF removes transitive dependency; 4NF removes multi-valued dependency.
+   - ধাপ ৪: এখন সব ঘরে একটি করে মান, অর্থাৎ table 1NF-এর শর্ত মানছে। Composite attribute ভাঙার কাজটি তাই **First** normal form-এর।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) Second normal form সরায় **partial dependency**: key কয়েকটি column মিলে তৈরি, অথচ কোনো column নির্ভর করে key-এর শুধু একটি অংশের উপর।
+   - (C) Third normal form সরায় **transitive dependency**: key নয় এমন column আরেকটি key নয় এমন column-এর উপর নির্ভর করে।
+   - (D) Fourth normal form সরায় **multivalued dependency**: একটি মানের সঙ্গে দুটি সম্পর্কহীন তালিকা জুড়ে থাকা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - 1NF তিনটি জিনিস মানে না: composite attribute, multivalued attribute (এক ঘরে একাধিক phone) আর table-এর ভেতরে table।
+   - Composite attribute হলে ভেঙে কয়েকটি **column** করুন।
+   - Multivalued attribute হলে প্রতিটি মানের জন্য আলাদা **row** বা আলাদা **table** করুন।
+   - Derived attribute অন্য মান থেকে হিসাব করা যায়, যেমন জন্মতারিখ থেকে age। এটি সাধারণত জমা রাখা হয় না।
 
    </blockquote>
    </details>
@@ -5381,28 +7293,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Unnormalized form.** Repeated data and repeating groups are the defining feature of an unnormalized table; each normal form removes some of it.
+   **সঠিক উত্তর: (a) Unnormalized form।** যে table-এ এখনো normalization-এর কোনো ধাপ চালানো হয়নি, সেখানেই একই ধরনের data বারবার থাকে।
 
-   **Why it is right:** An *unnormalized* table (also called UNF, unnormalized form) is a table that has not gone through any normalization step. It usually contains:
-   - **Repeating groups** – the same kind of data repeated in one row (Phone1, Phone2, Phone3), or a list in one cell.
-   - **Duplicated data** – the same fact (for example a customer's address) stored in many rows.
+   **আগে বেসিকটা বুঝি**
 
-   Normalization removes this step by step:
-   - **1NF** removes repeating groups and non-atomic values.
-   - **2NF** removes redundancy caused by partial dependency.
-   - **3NF** removes redundancy caused by transitive dependency.
+   **Normalization** মানে table ধাপে ধাপে গুছিয়ে বাড়তি copy সরানো। প্রতিটি ধাপের নাম **normal form**: 1NF, 2NF, 3NF। গোছানো শুরু করার আগের অবস্থা হলো **unnormalized form**, সংক্ষেপে **UNF**।
 
-   So the form where repeated data is present by definition, and in the largest amount, is the unnormalized form.
+   একটি unnormalized table দেখতে এমন:
 
-   **Why the other options are wrong:**
-   - **1NF** – repeating groups are already removed, though some redundancy can remain.
-   - **2NF** and **3NF** – even less redundancy remains, because partial and transitive dependencies are removed.
+   | order_no | customer | items |
+   |---|---|---|
+   | 101 | Rahim | pen, book, bag |
+   | 102 | Karim | pen, ruler |
 
-   **Remember for the exam:**
-   - UNF → has repeating groups.
-   - Each higher normal form has **less redundancy** but **more tables** and more joins.
-   - Redundancy causes insert, update and delete anomalies.
-   - Denormalization adds redundancy back on purpose, for faster reads.
+   `items`-এর এক ঘরে অনেকগুলো মান। একই ধরনের মান এভাবে দল বেঁধে বারবার এলে তাকে বলে **repeating group**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রতিটি ধাপে কী সরে যায় দেখুন:
+
+   | Form | কী সরে গেছে |
+   |---|---|
+   | UNF | কিছুই না, repeating group আছে |
+   | 1NF | repeating group |
+   | 2NF | key-এর একটি অংশের উপর নির্ভরতা থেকে আসা copy |
+   | 3NF | key নয় এমন column-এর উপর নির্ভরতা থেকে আসা copy |
+
+   - ধাপ ১: Repeating group থাকলে table 1NF হয়ই না। তাই (b), (c), (d) তিনটিতেই এটি আগে সরানো থাকে।
+   - ধাপ ২: Repeated data যার পরিচয়ই, সেটি হলো **unnormalized form**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) 1NF-এ repeating group নেই। তবে কিছু তথ্যের বাড়তি copy তখনো থাকতে পারে, তাই এখানে একটু ভেবে উত্তর দিন।
+   - (c) 2NF-এ বাড়তি copy 1NF-এর চেয়ে কম।
+   - (d) 3NF-এ আরও কম। চার অপশনের মধ্যে এটিই সবচেয়ে গোছানো।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - UNF-এর চিহ্ন হলো **repeating group**; 1NF-এর প্রথম কাজ সেটি সরানো।
+   - উপরের normal form-এ গেলে redundancy (বাড়তি copy) কমে, table-এর সংখ্যা বাড়ে।
+   - UNF-কে কোথাও কোথাও **0NF**-ও লেখা হয়।
 
    </blockquote>
    </details>
@@ -5419,28 +7349,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) unnormalized.** Repeated data and repeating groups are the defining feature of an unnormalized table; each normal form removes some of it.
+   **সঠিক উত্তর: (A) unnormalized।** Table গোছানোর আগের কাঁচা অবস্থাতেই একই data বারবার পাওয়া যায়।
 
-   **Why it is right:** An *unnormalized* table (also called UNF, unnormalized form) is a table that has not gone through any normalization step. It usually contains:
-   - **Repeating groups** – the same kind of data repeated in one row (Phone1, Phone2, Phone3), or a list in one cell.
-   - **Duplicated data** – the same fact (for example a customer's address) stored in many rows.
+   **আগে বেসিকটা বুঝি**
 
-   Normalization removes this step by step:
-   - **1NF** removes repeating groups and non-atomic values.
-   - **2NF** removes redundancy caused by partial dependency.
-   - **3NF** removes redundancy caused by transitive dependency.
+   ধরুন একটি খাতায় student-দের phone number এভাবে লেখা হলো:
 
-   So the form where repeated data is present by definition, and in the largest amount, is the unnormalized form.
+   | roll | name | phone1 | phone2 | phone3 |
+   |---|---|---|---|---|
+   | 1 | Rahim | 0171 | 0181 | |
+   | 2 | Karim | 0191 | | |
 
-   **Why the other options are wrong:**
-   - **1NF** – repeating groups are already removed, though some redundancy can remain.
-   - **2NF** and **3NF** – even less redundancy remains, because partial and transitive dependencies are removed.
+   `phone1`, `phone2`, `phone3` আসলে একই জিনিস, শুধু বারবার লেখা। একে বলে **repeating group**। কারও চারটি phone হলে নতুন column লাগবে, আবার কারও একটি হলে ঘর ফাঁকা পড়ে থাকবে।
 
-   **Remember for the exam:**
-   - UNF → has repeating groups.
-   - Each higher normal form has **less redundancy** but **more tables** and more joins.
-   - Redundancy causes insert, update and delete anomalies.
-   - Denormalization adds redundancy back on purpose, for faster reads.
+   এমন অগোছালো table হলো **unnormalized**। একে নিয়ম মেনে গোছানোর নাম **normalization**, আর গোছানোর ধাপগুলো হলো 1NF, 2NF, 3NF।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   1NF-এ নিতে হলে phone-গুলো আলাদা row-তে যাবে:
+
+   | roll | phone |
+   |---|---|
+   | 1 | 0171 |
+   | 1 | 0181 |
+   | 2 | 0191 |
+
+   - ধাপ ১: এখানে আর phone1, phone2 নেই। অর্থাৎ repeated data-র দলটি **1NF-এই** ভেঙে গেছে।
+   - ধাপ ২: 2NF আর 3NF আসে 1NF-এর পরে, তাই সেখানেও এটি নেই।
+   - ধাপ ৩: তাহলে repeated data থাকে 1NF-এর আগে, অর্থাৎ **unnormalized** অবস্থায়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) 1NF-এর শর্তই হলো repeating group থাকবে না।
+   - (C) 2NF-এ আরও সরে partial dependency, মানে key-এর শুধু একটি অংশের উপর নির্ভরতা।
+   - (D) 3NF-এ আরও সরে transitive dependency, মানে key নয় এমন column-এর মাধ্যমে ঘুরপথে নির্ভরতা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ক্রম: UNF → 1NF → 2NF → 3NF → BCNF। ডানে গেলে বাড়তি copy কমে।
+   - "Repeating group আছে" দেখলে উত্তর unnormalized; "repeating group সরায়" দেখলে উত্তর 1NF।
+   - 1NF বা 2NF-এও কিছু redundancy (একই তথ্যের বাড়তি copy) থাকতে পারে, তবে সবচেয়ে বেশি থাকে unnormalized table-এ।
 
    </blockquote>
    </details>
@@ -5457,25 +7405,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) To Remove Redundancy.** Normalization is the process of organizing tables so that each fact is stored in only one place, which removes redundancy (repeated data).
+   **সঠিক উত্তর: (A) To Remove Redundancy।** Normalization হলো table এমনভাবে সাজানো, যাতে একটি তথ্য একবারই জমা থাকে।
 
-   **Why it is right:** *Normalization* splits a big, messy table into smaller tables and connects them with primary keys and foreign keys. It follows a set of rules called *normal forms* (1NF, 2NF, 3NF, BCNF and so on). When the same data is stored in many places, three problems appear:
-   - **Insert anomaly** – you cannot insert one fact without another.
-   - **Update anomaly** – a change in one copy is missed in another copy.
-   - **Delete anomaly** – deleting a row loses other useful data.
+   **আগে বেসিকটা বুঝি**
 
-   Removing redundancy removes these anomalies and improves data integrity.
+   **Redundancy** মানে একই তথ্যের বাড়তি copy। যেমন একটি employee table-এ প্রতিটি row-তে department-এর phone-ও লেখা:
 
-   **Why the other options are wrong:**
-   - **B) To make Database** – a database is created with CREATE DATABASE; normalization is a design step, not creation.
-   - **C) To make data meaningful** – meaning comes from the data itself, not from normalization.
-   - **D) To make database Consistency** – consistency improves only as a side effect; the main aim is removing redundancy.
+   | emp_id | name | dept | dept_phone |
+   |---|---|---|---|
+   | 1 | Rahim | IT | 555 |
+   | 2 | Karim | IT | 555 |
+   | 3 | Salma | HR | 777 |
 
-   **Remember for the exam:**
-   - Introduced by **E. F. Codd** (1NF in 1970, 2NF and 3NF in 1971).
-   - BCNF was defined by **Boyce and Codd** (1974).
-   - Normalization uses **functional dependencies**.
-   - Most real systems aim for **3NF** or **BCNF**.
+   IT-এর phone 555, এই তথ্য দুবার আছে। IT-তে 100 জন থাকলে 100 বার থাকত।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: খেয়াল করুন, phone আসলে employee-র নয়, **department**-এর তথ্য।
+   - ধাপ ২: তাই table দুই ভাগ করি: `Employee(emp_id, name, dept)` আর `Department(dept, dept_phone)`।
+   - ধাপ ৩: এখন `Department`-এ IT-এর phone একবারই আছে। বদলাতে হলে এক জায়গায় বদলালেই চলে।
+   - ধাপ ৪: দরকার হলে `dept` column দিয়ে দুই table আবার জোড়া যায়, তাই কোনো তথ্য হারায় না।
+
+   এই ভাগ করার প্রক্রিয়াই normalization, আর এর লক্ষ্য **redundancy সরানো**। প্রশ্নে "What is" লেখা থাকলেও অপশনগুলো উদ্দেশ্য বোঝাচ্ছে, তাই উত্তর সেভাবেই বাছতে হবে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) Database বানানো হয় `CREATE DATABASE` command দিয়ে। Normalization হলো table-এর নকশা ঠিক করা।
+   - (C) "Rahim, IT" তথ্যটি আগেও অর্থপূর্ণ ছিল। Normalization অর্থ যোগ করে না।
+   - (D) Consistency মানে সব জায়গায় একই ও সঠিক তথ্য থাকা। Copy কমলে এটি এমনিতেই বাড়ে, তাই এটি ফল, মূল লক্ষ্য নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | সাল | কী এলো | কে দিলেন |
+   |---|---|---|
+   | 1970 | 1NF | E. F. Codd |
+   | 1971 | 2NF ও 3NF | E. F. Codd |
+   | 1974 | BCNF | Boyce ও Codd |
+   | 1977 | 4NF | Ronald Fagin |
+
+   - Normalization-এ table **ভাগ** হয় (decomposition), আর ভাগ করা table জোড়া লাগে **join** দিয়ে।
+   - Redundancy থেকে আসে insert, update ও delete anomaly।
 
    </blockquote>
    </details>
@@ -5492,25 +7461,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Normalization.** Normalization organizes data into well-structured tables, so each fact is stored once. This reduces redundancy and improves *data integrity* (the accuracy and consistency of data).
+   **সঠিক উত্তর: (b) Normalization।** এটি একই তথ্যের বাড়তি copy কমায়, ফলে data ভুল বা গরমিল হওয়ার সুযোগও কমে।
 
-   **Why it is right:** When the same data is stored in many rows, one copy can be updated while another is not, and the data becomes wrong. Normalization splits tables using rules called normal forms (1NF, 2NF, 3NF, BCNF), based on *functional dependencies* (rules like "StudentID decides StudentName"). With each fact in one place, insert, update and delete anomalies disappear.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(a) Indexing** – builds a lookup structure (like a book's index) to make searches faster. It does not remove redundancy; it actually stores extra data.
-   - **(c) Denormalization** – the opposite of normalization. It adds redundancy on purpose to avoid joins and speed up reads.
-   - **(d) Partitioning** – divides a large table into smaller pieces (by range, list or hash) for performance and easier management. It does not remove redundancy.
+   - **Redundancy:** একই তথ্য কয়েক জায়গায় জমা থাকা।
+   - **Integrity:** data সঠিক, পূর্ণ ও গরমিলহীন থাকা।
 
-   **Remember for the exam:**
+   দুটির সম্পর্ক একটি উদাহরণে ধরা যায়। একজন customer-এর address যদি তাঁর 5টি order-এর পাশে 5 বার লেখা থাকে, তবে বাসা বদলালে 5 জায়গা ঠিক করতে হবে। 4টি ঠিক করলেন, একটি ভুলে গেলেন। এখন কোন address সত্যি, database নিজেই জানে না। অর্থাৎ redundancy থাকলে integrity নষ্ট হওয়ার ঝুঁকি থাকে।
 
-   | Technique | Main purpose |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্ন দুটি কাজ চাইছে: redundancy **কমানো** এবং integrity **বাড়ানো**।
+   - ধাপ ২: **Normalization** বড় table ভেঙে ছোট করে। Address চলে যায় `Customer` table-এ, একবারই লেখা থাকে। `Orders` table-এ থাকে শুধু `customer_id`।
+   - ধাপ ৩: এক জায়গায় বদলালেই সব order-এর জন্য ঠিক address মেলে। দুটি কাজই হলো।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Indexing বইয়ের শেষের index-এর মতো: দ্রুত খুঁজতে সাহায্য করে। এটি copy কমায় না, বরং index নিজেই কিছু বাড়তি জায়গা নেয়।
+   - (c) Denormalization ঠিক উল্টো কাজ। Join কমিয়ে দ্রুত পড়ার জন্য ইচ্ছা করে redundancy **যোগ** করে।
+   - (d) Partitioning একটি বড় table-কে টুকরা করে রাখে, যেমন সাল ধরে 2024, 2025। এতে search ও দেখাশোনা সহজ হয়, কিন্তু একই তথ্যের copy কমে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | কাজ | উদ্দেশ্য |
    |---|---|
-   | Normalization | Reduce redundancy, improve integrity |
-   | Denormalization | Faster reads, at the cost of redundancy |
-   | Indexing | Faster searching |
-   | Partitioning | Split big tables for performance/manageability |
+   | Normalization | redundancy কমানো, integrity বাড়ানো |
+   | Denormalization | দ্রুত পড়া, বদলে redundancy বাড়ে |
+   | Indexing | দ্রুত খোঁজা |
+   | Partitioning | বড় table ভাগ করে সামলানো |
 
-   - OLTP systems (banking) prefer normalized designs; data warehouses (OLAP) often use denormalized designs such as star schemas.
+   - যেখানে ঘন ঘন data বদলায় (bank-এর লেনদেন, **OLTP**), সেখানে normalized table ভালো।
+   - যেখানে মূলত report পড়া হয় (data warehouse, **OLAP**), সেখানে denormalized table বেশি দেখা যায়।
 
    </blockquote>
    </details>
@@ -5527,38 +7509,52 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) 4NF.** Fourth Normal Form (4NF) is defined using multivalued dependencies: a table is in 4NF when it is in BCNF and has no non-trivial multivalued dependency except on a superkey.
+   **সঠিক উত্তর: (C) 4NF।** Fourth Normal Form বানানোই হয়েছে multivalued dependency থেকে আসা বাড়তি row সরানোর জন্য।
 
-   **Normalization** is the process of splitting tables to remove repeated data and update problems (anomalies). Each normal form removes one kind of bad dependency. A **functional dependency** X → Y means one X value gives exactly one Y value (one student ID → one name). A **multivalued dependency (MVD)**, written X →→ Y, means one X value is linked to a *set* of Y values, and that set has nothing to do with the other columns.
+   **আগে বেসিকটা বুঝি**
 
-   Example: a table `(Student, Course, Hobby)`. A student takes many courses and has many hobbies, but courses and hobbies are unrelated. So Student →→ Course and Student →→ Hobby. To store "Rahim takes DBMS and OS, likes chess and cricket", we need 4 rows (every course paired with every hobby). Add one new hobby and you must add 2 rows. This waste is what 4NF removes. The fix is to split into `(Student, Course)` and `(Student, Hobby)`. Ronald Fagin introduced 4NF in 1977.
+   **Dependency** মানে একটি column-এর মান জানলে আরেকটি column সম্পর্কে কিছু জানা যায়। দুই রকম dependency আলাদা করে চিনুন:
 
-   ![Nested circles showing 1NF as the largest set, then 2NF, 3NF, BCNF, 4NF and 5NF as smaller sets inside each other](images/database-normal-forms-venn-diagram.webp)
-   *Each higher normal form sits inside the lower one: every 4NF table is also in BCNF, 3NF, 2NF and 1NF.*
-   *Image: GeeksforGeeks*
+   - **Functional dependency** `X → Y`: একটি X-এর জন্য **একটিই** Y। যেমন একটি roll-এর একটিই name।
+   - **Multivalued dependency (MVD)** `X →→ Y`: একটি X-এর জন্য Y-এর একটি **তালিকা**, আর সেই তালিকার সঙ্গে table-এর বাকি column-এর কোনো সম্পর্ক নেই।
 
-   Why the other options are wrong:
-   - **A) 3NF** – removes transitive functional dependencies (a non-key column depending on another non-key column). It deals with ordinary FDs, not MVDs.
-   - **B) 5NF** – also called Project-Join Normal Form (PJNF). It deals with **join dependencies**, where a table can be rebuilt only by joining three or more smaller tables.
-   - **D) BCNF** – Boyce-Codd Normal Form says every determinant of a functional dependency must be a candidate key. It is a stricter 3NF but still about FDs.
+   ধরুন Rahim দুটি course নেয় (DBMS, OS), আর তার দুটি hobby (chess, cricket)। Course আর hobby-র মধ্যে কোনো সম্পর্ক নেই। তবু এক table-এ রাখলে সব জোড়া লিখতে হয়:
 
-   **Remember for the exam**
+   | student | course | hobby |
+   |---|---|---|
+   | Rahim | DBMS | chess |
+   | Rahim | DBMS | cricket |
+   | Rahim | OS | chess |
+   | Rahim | OS | cricket |
 
-   | Normal form | Removes / condition |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: এখানে `student →→ course` আর `student →→ hobby`, দুটি MVD আছে।
+   - ধাপ ২: 2 course × 2 hobby = 4টি row লাগল। নতুন একটি hobby যোগ করলে আরও 2টি row লাগবে, প্রতিটি course-এর জন্য একটি।
+   - ধাপ ৩: **4NF** বলে, এমন সম্পর্কহীন দুটি তালিকা এক table-এ রাখা যাবে না।
+   - ধাপ ৪: তাই table ভেঙে `(student, course)` আর `(student, hobby)` করা হয়। এখন নতুন hobby মানে মাত্র 1টি নতুন row।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) 3NF সরায় transitive dependency: key নয় এমন column আরেকটি key নয় এমন column-এর উপর নির্ভর করা।
+   - (B) 5NF-এর সম্পর্ক **join dependency**-র সঙ্গে: table-টি কয়েকটি ছোট table জোড়া দিয়ে ফিরে পাওয়া যায় কি না।
+   - (D) BCNF 3NF-এর কড়া রূপ। এটিও functional dependency নিয়েই কাজ করে, MVD নিয়ে নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | প্রশ্নে দেখলে | উত্তর |
    |---|---|
-   | 1NF | Atomic (single) values, no repeating groups |
-   | 2NF | 1NF + no partial dependency (non-key column depends on part of a composite key) |
-   | 3NF | 2NF + no transitive dependency |
-   | BCNF | Every determinant is a candidate key |
-   | 4NF | BCNF + no non-trivial multivalued dependency |
-   | 5NF (PJNF) | 4NF + no join dependency not implied by candidate keys |
+   | atomic value, repeating group | 1NF |
+   | partial dependency | 2NF |
+   | transitive dependency | 3NF |
+   | প্রতিটি determinant একটি candidate key | BCNF |
+   | multivalued dependency | 4NF |
+   | join dependency | 5NF (Project-Join Normal Form) |
 
-   - Dependency keyword to normal form: partial → 2NF, transitive → 3NF, determinant/candidate key → BCNF, multivalued → 4NF, join → 5NF.
-   - Every MVD needs at least three attributes in the table.
-   - Every FD is also an MVD (if X → Y, then X →→ Y), but not the other way round.
-   - An MVD X →→ Y is "trivial" if Y is a subset of X or X ∪ Y is the whole table.
-   - Decomposition to 4NF and 5NF is always lossless; BCNF decomposition may not preserve all dependencies, while 3NF always can.
-   - Denormalization is the reverse: adding redundancy on purpose to speed up reads.
+   - 4NF-এর সংজ্ঞা: যেকোনো non-trivial MVD `X →→ Y` থাকলে X-কে **super key** হতে হবে। Super key মানে যা দিয়ে প্রতিটি row আলাদা করা যায়।
+   - MVD **trivial** (গুরুত্বহীন) হয়, যদি Y আগে থেকেই X-এর অংশ হয়, অথবা X ও Y মিলেই পুরো table হয়।
+   - প্রতিটি functional dependency একটি MVD, কিন্তু উল্টোটা সত্যি নয়। তাই 4NF table সব সময় BCNF-ও।
+   - 4NF দেন **Ronald Fagin**, 1977 সালে।
 
    </blockquote>
    </details>
@@ -5577,30 +7573,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Atomicity.** Rolling back the debit because the credit never happened is exactly the "all or nothing" rule of atomicity.
+   **সঠিক উত্তর: (d) Atomicity।** Transfer অর্ধেক হয়ে থেমে গেলে বাকি অর্ধেকও মুছে ফেলা, এটাই atomicity-র কাজ।
 
-   **Why it is right:** A *transaction* is a group of database operations that must be treated as one unit of work. A bank transfer of 100 taka from account X to account Y has two steps:
-   - Step T1: Read X, X = X − 100, Write X.
-   - Step T2: Read Y, Y = Y + 100, Write Y.
+   **আগে বেসিকটা বুঝি**
 
-   *Atomicity* means "all or nothing". Either both steps take effect, or neither does. If the system crashes after T1 but before T2, 100 taka would simply vanish. To stop this, the DBMS keeps a *log* (a record of every change). After the crash, the recovery system reads the log and **undoes (rolls back)** the half-finished debit, so X gets its money back.
+   - **Transaction:** কয়েকটি কাজ মিলে একটি পুরো কাজ। Bank transfer-এ দুটি ধাপ: এক account থেকে টাকা কাটা (**debit**), আরেক account-এ যোগ করা (**credit**)।
+   - **Rollback:** যতটুকু করা হয়েছে, তা ফিরিয়ে আগের অবস্থায় যাওয়া।
+   - **ACID:** ভালো transaction-এর চারটি গুণ: Atomicity, Consistency, Isolation, Durability।
 
-   ![Bank transfer transaction with step T1 debiting X by 100 and step T2 crediting Y by 100](images/database-atomicity-bank-transfer.webp)
-   *Figure: A transfer is one transaction made of two steps; atomicity makes sure both happen or neither does. Source: GeeksforGeeks.*
+   "Atomic" মানে যাকে ভাগ করা যায় না। তাই **atomicity** মানে transaction-এর সব ধাপ হবে, নইলে একটিও হবে না।
 
-   **Why the other options are wrong:**
-   - **(a) Isolation** – keeps two transactions running at the same time from seeing each other's unfinished work. No second transaction is involved here.
-   - **(b) Consistency** – the rule that the total money stays the same is a consistency rule, but the property that *performs the rollback* of a half-done transaction is atomicity.
-   - **(c) Durability** – protects changes that were already **committed**. This transfer never committed.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
+   ধরুন X-এ আছে 500, Y-তে 200, আর X থেকে Y-তে যাবে 100 টাকা।
 
-   | Property | Meaning in one line | Ensured by |
+   ![X = 500, Y = 200 থেকে শুরু; debit-এর পর crash, মোট 600; rollback-এর পর আবার 500 ও 200](images/database-atomicity-crash-rollback-0141.svg)
+   *সবুজ বাক্সটি দেখুন: rollback-এর পর মোট টাকা আবার 700।*
+
+   - ধাপ ১: Debit হলো, X = 400। তখনই system crash করল। Y এখনো 200।
+   - ধাপ ২: মোট 700 টাকার জায়গায় 600। 100 টাকা কোথাও নেই।
+   - ধাপ ৩: DBMS প্রতিটি পরিবর্তন একটি **log**-এ (হিসাবের খাতা) লিখে রাখে। চালু হয়ে সে log-এ দেখে transfer শেষ হয়নি।
+   - ধাপ ৪: Log থেকে পুরনো মান নিয়ে X আবার 500 করে দেয়। আধা কাজ রইল না, তাই এটি **atomicity**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Isolation একসঙ্গে চলা **একাধিক** transaction-কে আলাদা রাখে। এখানে transaction একটিই।
+   - (b) Consistency মানে নিয়ম ঠিক থাকা, যেমন মোট টাকা 700-ই থাকা। তবে আধা কাজ ফিরিয়ে নেওয়ার গুণটির নাম atomicity।
+   - (c) Durability রক্ষা করে **commit হয়ে যাওয়া** কাজ। এই transfer commit-ই হয়নি।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Property | এক কথায় | কে দেখে |
    |---|---|---|
-   | **A**tomicity | All or nothing | Transaction manager (undo using the log) |
-   | **C**onsistency | Database moves from one valid state to another | Application programmer / integrity constraints |
-   | **I**solation | Concurrent transactions do not see each other's half-done work | Concurrency control manager (locks) |
-   | **D**urability | Committed changes survive crashes | Recovery manager (log, redo) |
+   | Atomicity | সব, নইলে কিছুই না | recovery system (undo) |
+   | Consistency | নিয়ম সব সময় ঠিক | programmer ও constraint |
+   | Isolation | একজন আরেকজনকে বিরক্ত করে না | concurrency control (lock) |
+   | Durability | commit হলে স্থায়ী | recovery system (redo) |
+
+   - প্রশ্নে "crash", "half", "rolls back" থাকলে আগে atomicity ভাবুন।
+   - কোনো কোনো বইয়ে atomicity-র দায়িত্ব **transaction manager**-এর নামে লেখা থাকে।
 
    </blockquote>
    </details>
@@ -5617,29 +7628,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Atomicity.** Atomicity guarantees that a transaction is either fully committed or fully rolled back – never left half done.
+   **সঠিক উত্তর: (c) Atomicity।** Transaction হয় পুরোটা জমা হবে, নয় পুরোটাই বাতিল হবে, মাঝামাঝি কিছু নেই।
 
-   **Why it is right:** A *transaction* is a set of operations treated as one unit, such as "debit account A, then credit account B". *Atomicity* (from "atom", something that cannot be divided) means the transaction cannot be split into a done part and a not-done part.
-   - If every operation succeeds, the transaction **commits** and all changes are saved.
-   - If any operation fails (an error, a crash, a power cut), the DBMS **rolls back** (undoes) every change the transaction made, using its log.
+   **আগে বেসিকটা বুঝি**
 
-   So the database never shows a state where only some of the operations happened.
+   **Transaction** হলো কয়েকটি database কাজের একটি দল, যাকে একটি কাজ হিসেবে ধরা হয়। এর শেষ হতে পারে মাত্র দুইভাবে:
 
-   **Why the other options are wrong:**
-   - **(a) Consistency** – makes sure a transaction keeps all rules and constraints valid (for example, a balance never goes negative).
-   - **(b) Isolation** – makes concurrent transactions behave as if they ran one after another.
-   - **(d) Durability** – makes sure that after a commit, changes survive crashes.
+   - **Commit:** সব ধাপ ঠিকঠাক হয়েছে, এবার পরিবর্তন স্থায়ী করা হলো।
+   - **Rollback:** কোথাও সমস্যা হয়েছে, তাই সব পরিবর্তন ফিরিয়ে নেওয়া হলো।
 
-   **Remember for the exam:**
+   **ACID** হলো transaction-এর চারটি গুণের নামের প্রথম অক্ষর। প্রশ্ন জানতে চাইছে, এর কোনটি "হয় পুরো commit, নয় পুরো rollback" নিশ্চিত করে।
 
-   | Property | Meaning in one line | Ensured by |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   Online-এ একটি বই কেনার transaction ভাবুন, তিনটি ধাপ:
+
+   | ধাপ | কাজ | ফল |
    |---|---|---|
-   | **A**tomicity | All or nothing | Transaction manager (undo using the log) |
-   | **C**onsistency | Database moves from one valid state to another | Application programmer / integrity constraints |
-   | **I**solation | Concurrent transactions do not see each other's half-done work | Concurrency control manager (locks) |
-   | **D**urability | Committed changes survive crashes | Recovery manager (log, redo) |
+   | ১ | stock থেকে 1টি বই কমানো | হলো |
+   | ২ | order লেখা | হলো |
+   | ৩ | টাকা কাটা | ব্যর্থ, balance নেই |
 
-   - Keywords: "all or nothing" → Atomicity; "permanent after commit" → Durability; "concurrent / interleaved" → Isolation; "valid state / constraints" → Consistency.
+   - ধাপ ৩ ব্যর্থ, তাই ধাপ ১ ও ২ রেখে দেওয়া যায় না। রাখলে টাকা ছাড়াই order হয়ে যেত।
+   - DBMS আগের দুটি ধাপও rollback করে। Stock আগের মতো, order-ও নেই।
+   - "সব অথবা কিছুই না" গুণটির নাম **atomicity**। শব্দটি এসেছে atom থেকে, যার আদি অর্থ "যাকে ভাগ করা যায় না"।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Consistency দেখে transaction-এর আগে ও পরে database-এর নিয়ম ঠিক আছে কি না। যেমন balance ঋণাত্মক হবে না।
+   - (b) Isolation একসঙ্গে চলা transaction-গুলোকে এমন রাখে, যেন তারা একটির পর একটি চলছে।
+   - (d) Durability শুরু হয় commit-এর **পরে**: জমা হওয়া data crash হলেও থাকবে। প্রশ্নের "committed" শব্দ দেখে এটি বেছে ফেলবেন না, "or rolled back" অংশটিও পড়ুন।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - "All or nothing", "fully done or fully undone": **Atomicity**।
+   - "Permanent after commit": **Durability**।
+   - "Concurrent transactions": **Isolation**।
+   - "Valid state", "constraint": **Consistency**।
+   - Rollback করতে DBMS **log**-এ রাখা পুরনো মান ব্যবহার করে, এর নাম **undo**।
 
    </blockquote>
    </details>
@@ -5656,24 +7682,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Atomicity, Consistency, Isolation, Durability.** ACID is the set of four properties that every reliable database transaction must have.
+   **সঠিক উত্তর: (b) Atomicity, Consistency, Isolation, Durability।** এই চারটি গুণের প্রথম অক্ষর মিলেই ACID।
 
-   **Why it is right:** A *transaction* is one logical unit of work, like a money transfer. To keep data correct even with crashes and many users, the DBMS guarantees four properties:
-   - **Atomicity** – all operations of the transaction happen, or none of them do.
-   - **Consistency** – the transaction takes the database from one valid state to another valid state; all rules and constraints still hold.
-   - **Isolation** – transactions that run at the same time do not interfere; the result is as if they ran one by one.
-   - **Durability** – once a transaction commits, its changes are permanent, even after a power failure.
+   **আগে বেসিকটা বুঝি**
 
-   ![The four ACID properties: Atomicity, Consistency, Isolation and Durability](images/database-acid-properties.webp)
-   *Figure: The four ACID properties of a transaction. Source: GeeksforGeeks.*
+   **Transaction** মানে কয়েকটি কাজ মিলে একটি পুরো কাজ, যেমন A থেকে B-তে টাকা পাঠানো। এর মাঝে বিদ্যুৎ চলে যেতে পারে, আবার একই সময়ে হাজার জন টাকা পাঠাতে পারে। তবু হিসাব যেন ঠিক থাকে, সে জন্য DBMS প্রতিটি transaction-এ চারটি গুণ বজায় রাখে।
 
-   **Why the other options are wrong:** "All Columns in Database", "Automated Commit in Database" and "Association of Conditions in Data" are made-up expansions; none of them is a real database term.
+   ![ACID-এর চারটি গুণ: Atomicity, Consistency, Isolation, Durability](images/database-acid-properties.webp)
+   *চারটি নামের প্রথম অক্ষর বাম থেকে ডানে পড়ুন: A, C, I, D। ছবি: GeeksforGeeks।*
 
-   **Remember for the exam:**
-   - The term ACID was coined by **Andreas Reuter and Theo Härder** in 1983, building on Jim Gray's work.
-   - Atomicity and Durability are provided by the **recovery** system (logs, undo/redo).
-   - Isolation is provided by **concurrency control** (locking, timestamps).
-   - Many NoSQL systems follow **BASE** instead (Basically Available, Soft state, Eventually consistent).
+   **মনে রাখার সহজ উপায়**
+
+   A থেকে B-তে 500 টাকা পাঠানোর উদাহরণেই চারটি ধরা যায়:
+
+   - **A, Atomicity:** A থেকে কাটা আর B-তে যোগ, দুটিই হবে, নইলে একটিও না।
+   - **C, Consistency:** পাঠানোর আগে ও পরে দুজনের মোট টাকা সমান থাকবে, কোনো নিয়ম ভাঙবে না।
+   - **I, Isolation:** একই সময়ে অন্য কেউ টাকা পাঠালেও দুটি কাজ জট পাকাবে না।
+   - **D, Durability:** "সফল" দেখানোর পর server বন্ধ হলেও লেনদেন মুছে যাবে না।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) "All Columns in Database" অক্ষর মিলিয়ে বানানো কথা, এমন কোনো term নেই।
+   - (c) "Automated Commit in Database"-ও বানানো। Auto-commit বলে একটি সুবিধা আছে ঠিকই, কিন্তু ACID-এর অর্থ সেটি নয়।
+   - (d) "Association of Conditions in Data"-ও বানানো।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ACID নামটি দেন **Theo Härder** ও **Andreas Reuter**, 1983 সালে। ধারণার ভিত্তি ছিল **Jim Gray**-এর আগের কাজ।
+   - Atomicity ও durability দেখে **recovery** অংশ (log); isolation দেখে **concurrency control** অংশ (lock)।
+   - অনেক NoSQL database মানে **BASE**: Basically Available, Soft state, Eventually consistent।
 
    </blockquote>
    </details>
@@ -5690,27 +7727,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Atomicity.** Atomicity means a transaction runs **completely or not at all**. If a transaction stops halfway and leaves the database in a wrong (inconsistent) state, the all-or-nothing rule — atomicity — has been broken.
+   **সঠিক উত্তর: (a) Atomicity।** Atomicity বলে transaction পুরোটা হবে, নইলে একটুও না; আধা হয়ে থেকে গেলে এই নিয়মটিই ভাঙে।
 
-   **Why it is right:** A *transaction* is a group of database operations that must act as one unit. Example: transfer 100 taka from account X to account Y. It has two steps: subtract 100 from X, then add 100 to Y. If the system crashes after the first step, 100 taka simply disappears. Atomicity prevents this: the DBMS either finishes both steps or *rolls back* (undoes) the first one. The *transaction manager* (with the recovery system's log) enforces it.
+   **আগে বেসিকটা বুঝি**
 
-   ![Bank transfer transaction: X goes from 500 to 400 in T1 and Y goes from 200 to 300 in T2; both steps must happen together](images/database-atomicity-bank-transfer.webp)
-   *Figure: A transfer of 100 from X to Y — both halves must run, or neither. Source: GeeksforGeeks.*
+   - **Transaction:** কয়েকটি ধাপ মিলে একটি কাজ।
+   - **Partially executed:** কিছু ধাপ হয়েছে, কিছু বাকি থেকে গেছে।
+   - **Inconsistent state:** database-এর তথ্য আর মিলছে না, যেমন টাকার মোট হিসাব কমে গেছে।
 
-   **Why the other options are wrong:**
+   প্রশ্নটি কঠিন লাগে, কারণ "inconsistent" শব্দটি দেখলেই Consistency বেছে নিতে ইচ্ছা করে।
 
-   - **Consistency:** a correct transaction moves the database from one valid state to another. The *result* here is inconsistent, but the property that partial execution breaks is atomicity.
-   - **Isolation:** concurrent transactions must not see each other's unfinished work.
-   - **Durability:** once committed, changes survive crashes.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
+   X-এ 500, Y-তে 200। X থেকে Y-তে 100 টাকা যাবে।
 
-   | Property | Meaning | Ensured by |
-   |---|---|---|
-   | Atomicity | all or nothing | transaction manager (undo/rollback) |
-   | Consistency | valid state → valid state | application programmer / constraints |
-   | Isolation | transactions do not interfere | concurrency control manager |
-   | Durability | committed data is permanent | recovery manager (redo, log) |
+   | সময় | X | Y | মোট |
+   |---|---|---|---|
+   | শুরুতে | 500 | 200 | 700 |
+   | শুধু প্রথম ধাপ হলো | 400 | 200 | 600 |
+   | দুই ধাপই হলো | 400 | 300 | 700 |
+
+   - ধাপ ১: মাঝের row-টিই partial execution। মোট 600, অর্থাৎ inconsistent state।
+   - ধাপ ২: **কারণ** খুঁজুন। হিসাব মিলছে না, কারণ কাজটি **অর্ধেক** হয়ে থেমে গেছে।
+   - ধাপ ৩: "অর্ধেক কাজ থাকতে পারবে না" নিয়মটির নাম **atomicity**। সেটিই এখানে ভেঙেছে, আর inconsistent state হলো তার ফল।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Consistency মানে একটি **পুরো** transaction database-কে এক সঠিক অবস্থা থেকে আরেক সঠিক অবস্থায় নেয়। প্রশ্নের জোর "if partially executed" কথাটিতে, তাই মূল কারণ atomicity।
+   - (c) Isolation একসঙ্গে চলা একাধিক transaction নিয়ে। এখানে তেমন কিছু বলা নেই।
+   - (d) Durability commit হওয়ার পর data টিকে থাকা নিয়ে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - প্রশ্নে **partial / half / incomplete** থাকলে উত্তর Atomicity, পাশে "inconsistent" লেখা থাকলেও।
+   - প্রশ্নে **rule / constraint / valid state** থাকলে উত্তর Consistency।
+   - আধা কাজ ফেরানোর উপায় **rollback**, যা log-এর পুরনো মান দেখে করা হয় (undo)।
 
    </blockquote>
    </details>
@@ -5727,30 +7778,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) reading uncommitted data.** In a cascadeless schedule, a transaction may read a data item only after the transaction that wrote it has committed. So no transaction ever reads uncommitted (dirty) data.
+   **সঠিক উত্তর: (c) reading uncommitted data।** Cascadeless schedule-এ কেউ অন্যের লেখা data পড়তে পারে কেবল সেই লেখা commit হওয়ার পরে।
 
-   **Why it is right:** A *schedule* is the order in which the operations of several transactions are run. Suppose T1 writes A, T2 reads that new A, and then T1 fails and is rolled back. T2 has used a value that never officially existed, so T2 must also be rolled back. If T3 read from T2, it must roll back too. This chain reaction is called a *cascading rollback* (or cascading abort), and it wastes a lot of work.
+   **আগে বেসিকটা বুঝি**
 
-   A *cascadeless schedule* stops the chain at its source. It does not allow T2 to read A until T1 has committed. Since nobody reads uncommitted data, an abort never spreads to other transactions.
+   - **Schedule:** কয়েকটি transaction একসঙ্গে চললে তাদের read ও write কাজগুলো যে ক্রমে হয়।
+   - **Uncommitted data:** যে মান লেখা হয়েছে, কিন্তু এখনো commit (স্থায়ী) হয়নি। এটি বাতিলও হয়ে যেতে পারে। এমন মান পড়াকে বলে **dirty read**।
+   - **Cascading rollback:** একটি transaction বাতিল হওয়ায় তার উপর ভরসা করা অন্যগুলোও একে একে বাতিল হওয়া, অনেকটা সারি বেঁধে রাখা domino পড়ার মতো।
 
-   ![Tree of schedule types: serial and non-serial, serializable and non-serializable, and recoverable schedules split into cascading, cascadeless and strict](images/database-types-of-schedules.webp)
-   *Figure: Cascadeless schedules are a kind of recoverable schedule. Source: GeeksforGeeks.*
+   "Cascade-less" মানে যেখানে এই একের পর এক পতন নেই।
 
-   **Why the other options are wrong:**
-   - **(a) deadlocks** – deadlocks come from transactions waiting for each other's locks; cascadeless schedules do not prevent them.
-   - **(b) aborts** – a transaction can still abort. Only the *cascading* of that abort to others is prevented.
-   - **(d) Long transactions** – the schedule type has nothing to do with how long a transaction is.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
+   ![বামে T2 uncommitted A পড়ায় T1-এর সঙ্গে rollback হয়; ডানে T2 অপেক্ষা করে T1-এর commit-এর পর A পড়ে](images/database-cascading-vs-cascadeless-0145.svg)
+   *দুই পাশের দ্বিতীয় বাক্সটি তুলনা করুন: বামে T2 আগেই পড়ে ফেলেছে, ডানে অপেক্ষা করছে।*
 
-   | Schedule | Rule | Prevents |
-   |---|---|---|
-   | Recoverable | A reader commits only after the writer it read from commits | Non-recoverable state |
-   | Cascadeless | Read only committed data | Cascading rollback, dirty read |
-   | Strict | Neither read nor write an item until its writer commits or aborts | Dirty read and dirty write |
+   - ধাপ ১: বামে T1 একটি মান A লিখল, commit করেনি। T2 সেটি পড়ে ফেলল।
+   - ধাপ ২: T1 fail করলে A-এর ওই মান আর বৈধ থাকে না। T2 ভুল মান নিয়ে কাজ করেছে, তাই তাকেও rollback করতে হয়।
+   - ধাপ ৩: Cascadeless schedule সমস্যার গোড়াতেই থামায়। T1 commit না করা পর্যন্ত T2 A পড়তে পারে না।
+   - ধাপ ৪: তাই যা বন্ধ হলো, তা হলো **uncommitted data পড়া**।
 
-   - Strict ⊂ Cascadeless ⊂ Recoverable.
-   - **Strict two-phase locking** produces strict schedules.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Deadlock মানে দুটি transaction একে অপরের lock-এর জন্য অপেক্ষা করে আটকে থাকা। Cascadeless নিয়ম এটি ঠেকায় না।
+   - (b) T1 নিজে তখনো abort (বাতিল) হতে পারে। বন্ধ হয় শুধু সেই abort অন্যদের মধ্যে **ছড়িয়ে পড়া**।
+   - (d) Transaction কত লম্বা হবে, সে বিষয়ে এই নিয়ম কিছু বলে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Schedule | নিয়ম |
+   |---|---|
+   | Recoverable | যার লেখা পড়েছি, সে commit করার পরে আমি commit করব |
+   | Cascadeless | যার লেখা পড়ব, তার commit-এর পরে **পড়ব** |
+   | Strict | তার commit বা abort-এর আগে পড়বও না, **লিখবও না** |
+
+   - প্রতিটি strict schedule cascadeless, আর প্রতিটি cascadeless schedule recoverable। উল্টোটা সব সময় সত্যি নয়।
+   - Cascadeless নিয়মে uncommitted মানের উপর **write** করা যায়; strict নিয়মে যায় না।
 
    </blockquote>
    </details>
@@ -5767,25 +7830,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) log record flushed before data page.** Write-ahead logging (WAL) says that the log record describing a change must be written to stable storage **before** the changed data page is written to disk.
+   **সঠিক উত্তর: (c) log record flushed before data page।** নামেই উত্তর আছে: write-**ahead** logging মানে log আগে লেখা।
 
-   **Why it is right:** A *log* is a file where the DBMS records every change: which transaction changed which item, the old value and the new value. *Stable storage* means storage that survives a crash, such as disk. The WAL rule is:
-   - First, write (flush) the log record of the change to disk.
-   - Only then, write the modified data page to the database on disk.
-   - A transaction counts as committed only when its commit log record is on disk.
+   **আগে বেসিকটা বুঝি**
 
-   Why this order? If the system crashes at any point, the log on disk always knows about every change that might be in the database. The recovery system can then **undo** changes of unfinished transactions (using old values) and **redo** changes of committed transactions (using new values). If data were written first and the crash came before the log, the system would have no record to undo it.
+   - **Data page:** disk-এ table-এর data যে ছোট ছোট block-এ থাকে। কাজের সময় এটি memory-তে এনে বদলানো হয়।
+   - **Log:** পরিবর্তনের খাতা। প্রতিটি **log record**-এ লেখা থাকে কোন transaction কোন মান বদলাল, পুরনো মান কত আর নতুন মান কত।
+   - **Flush:** memory থেকে disk-এ লিখে ফেলা। Memory-র লেখা বিদ্যুৎ গেলে মুছে যায়, disk-এর লেখা থাকে।
 
-   **Why the other options are wrong:**
-   - **(a) Data first, log later** – this is the exact opposite of WAL and makes recovery impossible.
-   - **(b) No redo phase** – WAL-based recovery (for example ARIES) has analysis, **redo** and undo phases.
-   - **(d) None of the above** – wrong, because (c) is correct.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
-   - WAL supports **atomicity** (via undo) and **durability** (via redo).
-   - **ARIES** recovery uses WAL and three phases: Analysis → Redo → Undo.
-   - A **checkpoint** limits how much of the log must be scanned after a crash.
-   - Undo uses the **old value**; redo uses the **new value** in the log record.
+   ধরুন T1 একটি মান A-কে 500 থেকে 400 করল।
+
+   ![Memory-তে A 500 থেকে 400 হয়েছে; প্রথমে log record disk-এ যায়, পরে data page disk-এ যায়](images/database-write-ahead-log-order-0146.svg)
+   *তীরের নম্বর দেখুন: ১ আগে, ২ পরে।*
+
+   - ধাপ ১: ভাবুন উল্টোটা করা হলো, data page আগে গেল। Disk-এ A = 400, আর তখনই crash।
+   - ধাপ ২: T1 commit করেনি, তাই A-কে 500-এ ফেরাতে হবে। কিন্তু 500 সংখ্যাটি কোথাও লেখা নেই।
+   - ধাপ ৩: Log আগে গেলে খাতায় "পুরনো 500, নতুন 400" থাকে। তখন crash যখনই হোক, ফেরানো যায়।
+   - ধাপ ৪: তাই নিয়ম হলো, data page disk-এ যাওয়ার **আগে** তার log record disk-এ যাবে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) "Data first, log later" ঠিক উল্টো ক্রম, ধাপ ১-এর বিপদটি এখানেই।
+   - (b) WAL ব্যবহার করলে সাধারণত redo phase থাকে। যেমন ARIES নামের পদ্ধতিতে redo একটি আলাদা ধাপ।
+   - (d) (c) সঠিক, তাই এটি হবে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Undo** করতে লাগে পুরনো মান; commit না হওয়া কাজ মোছে; এতে **atomicity** রক্ষা হয়।
+   - **Redo** করতে লাগে নতুন মান; commit হওয়া কাজ আবার বসায়; এতে **durability** রক্ষা হয়।
+   - একটি transaction commit হওয়ার আগে তার সব log record-ও disk-এ যেতে হয়।
+   - ARIES recovery-র তিন ধাপ: **Analysis → Redo → Undo**।
+   - **Checkpoint** থাকলে crash-এর পর পুরো log গোড়া থেকে পড়তে হয় না।
 
    </blockquote>
    </details>
@@ -5802,21 +7879,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Atomicity.** Money leaving A but never reaching B means the transaction was only half done. Atomicity is the property that forbids this.
+   **সঠিক উত্তর: (a) Atomicity।** A থেকে টাকা গেল, B-তে পৌঁছাল না, মানে কাজ অর্ধেক হলো; অর্ধেক কাজ আটকানোর দায়িত্ব atomicity-র।
 
-   **Why it is right:** A transfer is one *transaction* with two steps: debit A, then credit B. *Atomicity* means "all or nothing". If a failure happens between the two steps, the DBMS uses its log to **roll back** the debit, so A gets the money back. Either both steps are applied or neither is.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(b) Consistency** – the rule "total money must stay the same" is a consistency rule, but the property that guarantees the transfer is not half-applied is atomicity.
-   - **(c) Isolation** – about many transactions running at the same time without interfering. Only one transaction is involved here.
-   - **(d) Durability** – about keeping **committed** changes after a crash. A half-done transfer was never committed.
+   টাকা পাঠানো দেখতে একটি কাজ, কিন্তু database-এ এটি দুটি `UPDATE`:
 
-   **Remember for the exam:**
-   - "All or nothing" → **Atomicity**.
-   - "Stays valid / obeys constraints" → **Consistency**.
-   - "Concurrent transactions don't interfere" → **Isolation**.
-   - "Committed data survives a crash" → **Durability**.
-   - Atomicity is achieved with **undo** using the log; durability with **redo** using the log.
+   ```sql
+   UPDATE account SET balance = balance - 1000 WHERE name = 'A';
+   UPDATE account SET balance = balance + 1000 WHERE name = 'B';
+   COMMIT;
+   ```
+
+   এই পুরো দলটির নাম **transaction**। শেষের `COMMIT` বলে, "সব ঠিক আছে, এবার স্থায়ী করো"। **ACID** হলো transaction-এর চারটি গুণ, প্রশ্নে সেগুলোই চারটি অপশন।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নের ঘটনা হলো প্রথম `UPDATE` চলেছে, দ্বিতীয়টি চলেনি।
+   - ধাপ ২: **Atomicity** বলে, দুটি `UPDATE` যেন আঠা দিয়ে জোড়া। দুটিই হবে, নইলে একটিও না।
+   - ধাপ ৩: তাই দ্বিতীয়টি না হলে DBMS প্রথমটিও **rollback** করে, অর্থাৎ A-র 1000 টাকা ফিরিয়ে দেয়।
+
+   প্রশ্নের "responsible" শব্দের মানে এখানে "এই সমস্যা ঠেকানোর দায়িত্ব কার"।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Consistency বলে transaction শেষে নিয়ম ঠিক থাকবে, যেমন A ও B-র মোট টাকা একই। কিন্তু "একটি ধাপ হলো, আরেকটি হলো না" ধরনের ঘটনায় উত্তর atomicity।
+   - (c) Isolation লাগে যখন একই সময়ে আরেকজনও A বা B-র টাকা বদলাচ্ছে। এখানে তেমন কেউ নেই।
+   - (d) Durability দেখে commit-এর পর টাকা টিকে আছে কি না। এখানে `COMMIT` পর্যন্ত যাওয়াই হয়নি।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - টাকা কাটা হলো, জমা হলো না: **Atomicity**।
+   - দুজন একই সঙ্গে একই balance বদলাচ্ছে: **Isolation**।
+   - "সফল" দেখানোর পর server বন্ধ, তবু টাকা ঠিক আছে: **Durability**।
+   - Balance শূন্যের নিচে নামা যাবে না, এমন নিয়ম: **Consistency**।
 
    </blockquote>
    </details>
@@ -5833,30 +7929,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Atomicity.** Atomicity guarantees that the debit from A and the credit to B happen together or not at all, so money can never disappear halfway.
+   **সঠিক উত্তর: (a) Atomicity।** A থেকে কাটা আর B-তে জমা, এই দুটিকে এক সুতোয় বেঁধে রাখে atomicity।
 
-   **Why it is right:** A *transaction* is a group of database operations that must be treated as one unit of work. A bank transfer of 100 taka from account X to account Y has two steps:
-   - Step T1: Read X, X = X − 100, Write X.
-   - Step T2: Read Y, Y = Y + 100, Write Y.
+   **আগে বেসিকটা বুঝি**
 
-   *Atomicity* means "all or nothing". Either both steps take effect, or neither does. If the system crashes after T1 but before T2, 100 taka would simply vanish. To stop this, the DBMS keeps a *log* (a record of every change). After the crash, the recovery system reads the log and **undoes (rolls back)** the half-finished debit, so X gets its money back.
+   - **Debit:** account থেকে টাকা কাটা।
+   - **Credit:** account-এ টাকা যোগ করা।
+   - **Transaction:** debit আর credit মিলে যে একটি পুরো কাজ।
+   - **ACID property:** যে চারটি গুণ থাকলে transaction-এর উপর ভরসা করা যায়: Atomicity, Consistency, Isolation, Durability।
 
-   ![Bank transfer transaction with step T1 debiting X by 100 and step T2 crediting Y by 100](images/database-atomicity-bank-transfer.webp)
-   *Figure: A transfer is one transaction made of two steps; atomicity makes sure both happen or neither does. Source: GeeksforGeeks.*
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong:**
-   - **(b) Consistency** – checks that rules hold (for example, the total of A + B is unchanged). It states the goal, but atomicity is what prevents the half-done transfer.
-   - **(c) Isolation** – stops concurrent transactions from seeing each other's unfinished work.
-   - **(d) Durability** – keeps already-committed changes safe after a crash.
+   ![Debit-এর পর crash হলে মোট 600 হয়; rollback করলে X = 500, Y = 200 ফিরে আসে](images/database-atomicity-crash-rollback-0141.svg)
+   *ছবিতে X হলো প্রশ্নের A, আর Y হলো B। সবুজ বাক্সে সব আগের মতো।*
 
-   **Remember for the exam:**
+   - ধাপ ১: প্রশ্নে debit হয়েছে, credit হয়নি। ছবিতে এটি লাল ও হলুদ বাক্সের অবস্থা।
+   - ধাপ ২: এমন আধা অবস্থা রাখা চলবে না, এই কথাটিই atomicity: **সব, নইলে কিছুই না**।
+   - ধাপ ৩: কীভাবে ঠেকায়? প্রতিটি পরিবর্তনের পুরনো মান একটি **log**-এ লেখা থাকে। Credit না হলে সেই মান দেখে debit ফিরিয়ে নেওয়া হয়। এর নাম **undo** বা rollback।
 
-   | Property | Meaning in one line | Ensured by |
-   |---|---|---|
-   | **A**tomicity | All or nothing | Transaction manager (undo using the log) |
-   | **C**onsistency | Database moves from one valid state to another | Application programmer / integrity constraints |
-   | **I**solation | Concurrent transactions do not see each other's half-done work | Concurrency control manager (locks) |
-   | **D**urability | Committed changes survive crashes | Recovery manager (log, redo) |
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Consistency বলে কেমন অবস্থা **সঠিক** (A ও B-র মোট টাকা একই থাকবে)। আধা কাজ ফিরিয়ে দিয়ে সেই অবস্থায় ফেরানোর কাজটি atomicity-র।
+   - (c) Isolation একাধিক transaction একসঙ্গে চললে তাদের আলাদা রাখে।
+   - (d) Durability commit হওয়া পরিবর্তন crash থেকে বাঁচায়। এখানে commit হয়নি।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Atomicity রক্ষা হয় **undo** দিয়ে, durability রক্ষা হয় **redo** দিয়ে। দুটিই log দেখে হয়।
+   - Bank transfer-এর প্রশ্নে দেখুন কাজটি কোথায় থামল: **মাঝপথে** হলে atomicity, **commit-এর পরে** হলে durability।
 
    </blockquote>
    </details>
@@ -5873,22 +7973,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Display.** ACID stands for Atomicity, Consistency, Isolation and Durability. "Display" is not one of them.
+   **সঠিক উত্তর: (d) Display।** ACID-এর D হলো Durability, Display নয়।
 
-   **Why it is right:** ACID is the set of four properties that make a database transaction reliable:
-   - **Atomicity** – all or nothing.
-   - **Consistency** – the database stays in a valid state.
-   - **Isolation** – concurrent transactions do not interfere.
-   - **Durability** – committed changes are permanent.
+   **আগে বেসিকটা বুঝি**
 
-   Showing data on screen ("display") is a job of the application or the user interface, not a property of a transaction.
+   **ACID** হলো database **transaction**-এর চারটি গুণ। Transaction মানে কয়েকটি ধাপের একটি পুরো কাজ, যেমন টাকা পাঠানো।
 
-   **Why the other options are wrong:** (a) Atomicity, (b) Consistency and (c) Durability are all real ACID properties, so they cannot be the "not included" answer.
+   | অক্ষর | গুণ | সহজ অর্থ |
+   |---|---|---|
+   | A | Atomicity | সব ধাপ হবে, নইলে একটিও না |
+   | C | Consistency | database-এর নিয়ম আগে ও পরে ঠিক থাকবে |
+   | I | Isolation | একসঙ্গে চলা কাজগুলো একে অপরকে বিরক্ত করবে না |
+   | D | Durability | commit হওয়া কাজ আর হারাবে না |
 
-   **Remember for the exam:**
-   - The missing ACID letter in such questions is often **Isolation**.
-   - Fake options that appear often: Display, Quality, Integrity, Availability, Security.
-   - **BASE** (NoSQL) = Basically Available, Soft state, Eventually consistent.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে "**not** included", অর্থাৎ যেটি তালিকার বাইরে সেটি চাই।
+   - ধাপ ২: অপশন মেলান। Atomicity আছে, Consistency আছে, Durability আছে।
+   - ধাপ ৩: **Display** নেই। Display মানে পর্দায় দেখানো। সে কাজ করে app বা website, transaction-এর গুণ এটি নয়।
+
+   এখানে ফাঁদ হলো দুটি অপশনই D দিয়ে শুরু। তাই শুধু অক্ষর নয়, পুরো শব্দটি মনে রাখুন।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Atomicity হলো A, তালিকায় আছে।
+   - (b) Consistency হলো C, তালিকায় আছে।
+   - (c) Durability-ই আসল D।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - চার অপশনে তিনটি আসল গুণ থাকলে একটি বাদ পড়ে; এখানে বাদ পড়েছে **Isolation**।
+   - I দিয়ে **Integrity**, A দিয়ে **Availability** বা **Authenticity** দিয়েও এমন ফাঁদ বানানো যায়। একটিও ACID-এর নয়।
+   - **BASE** আলাদা জিনিস, NoSQL-এ চলে: Basically Available, Soft state, Eventually consistent।
 
    </blockquote>
    </details>
@@ -5900,22 +8016,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: Durability.** The D in ACID stands for Durability – once a transaction commits, its changes are permanent and survive crashes.
+   **সঠিক উত্তর: Durability।** একবার commit হয়ে গেলে পরিবর্তন স্থায়ী, crash হলেও হারায় না।
 
-   **Why it is right:** ACID = **A**tomicity, **C**onsistency, **I**solation, **D**urability. *Durability* means that once a transaction is **committed**, its changes are stored permanently on non-volatile storage (such as disk). They are not lost even if the system crashes or the power fails a second later.
+   **আগে বেসিকটা বুঝি**
 
-   How does the DBMS do this? Before saying "commit successful", it writes the transaction's log records to disk (write-ahead logging). After a crash, the recovery system reads the log and **redoes** committed changes that had not yet reached the data files.
+   **ACID** চারটি শব্দের প্রথম অক্ষর: **A**tomicity, **C**onsistency, **I**solation, **D**urability। এগুলো database **transaction**-এর গুণ। Transaction মানে কয়েকটি ধাপ মিলে একটি পুরো কাজ।
 
-   **Remember for the exam:**
+   "Durable" মানে টেকসই। Transaction-এর শেষে **commit** করলে DBMS কথা দেয়, "আপনার কাজ জমা হয়ে গেছে"। **Durability** হলো সেই কথা রাখা।
 
-   | Letter | Property | Key phrase |
+   **মনে রাখার সহজ উপায়**
+
+   ATM থেকে টাকা জমা দিলেন, পর্দায় দেখাল "সফল"। এক সেকেন্ড পর bank-এর server বন্ধ হয়ে গেল। চালু হওয়ার পরও আপনার টাকা balance-এ আছে। এটাই durability।
+
+   DBMS এটি পারে কীভাবে?
+
+   - ধাপ ১: "সফল" বলার আগেই পরিবর্তনটি disk-এর একটি **log** file-এ লিখে রাখে। Disk-এর লেখা বিদ্যুৎ গেলেও থাকে।
+   - ধাপ ২: Crash-এর পর চালু হয়ে log পড়ে।
+   - ধাপ ৩: Commit হওয়া কোনো কাজ মূল data file-এ না পৌঁছে থাকলে সেটি আবার বসিয়ে দেয়। একে বলে **redo**।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | অক্ষর | গুণ | চেনার শব্দ |
    |---|---|---|
-   | A | Atomicity | All or nothing |
-   | C | Consistency | Valid state to valid state |
-   | I | Isolation | Concurrent transactions do not interfere |
-   | D | Durability | Committed changes survive crashes |
+   | A | Atomicity | all or nothing |
+   | C | Consistency | valid state, constraint |
+   | I | Isolation | concurrent transactions |
+   | D | Durability | permanent, survives failure |
 
-   - Durability is ensured by the **recovery manager** using logs, checkpoints and backups.
+   - D মানে **Durability**। Data, Display, Dependency বা Distribution নয়।
+   - Durability নিশ্চিত করে DBMS-এর **recovery** অংশ। Disk নিজেই নষ্ট হলে লাগে backup।
 
    </blockquote>
    </details>
@@ -5926,22 +8055,31 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: Durability.** The D in ACID stands for Durability – once a transaction commits, its changes are permanent and survive crashes.
+   **সঠিক উত্তর: Durability।** ACID-এর D বলে, commit হওয়া data স্থায়ী, পরে system fail করলেও তা থেকে যায়।
 
-   **Why it is right:** ACID = **A**tomicity, **C**onsistency, **I**solation, **D**urability. *Durability* means that once a transaction is **committed**, its changes are stored permanently on non-volatile storage (such as disk). They are not lost even if the system crashes or the power fails a second later.
+   **আগে বেসিকটা বুঝি**
 
-   How does the DBMS do this? Before saying "commit successful", it writes the transaction's log records to disk (write-ahead logging). After a crash, the recovery system reads the log and **redoes** committed changes that had not yet reached the data files.
+   Database-এ এক একটি পুরো কাজকে বলে **transaction**, যেমন "stock থেকে একটি কমাও, তারপর order লেখো"। কাজ শেষে `COMMIT` দিলে সেটি চূড়ান্ত হয়।
 
-   **Remember for the exam:**
+   Transaction-এর উপর ভরসা রাখতে চারটি গুণ লাগে:
 
-   | Letter | Property | Key phrase |
-   |---|---|---|
-   | A | Atomicity | All or nothing |
-   | C | Consistency | Valid state to valid state |
-   | I | Isolation | Concurrent transactions do not interfere |
-   | D | Durability | Committed changes survive crashes |
+   - **A = Atomicity:** পুরো কাজ হবে, নইলে কিছুই হবে না।
+   - **C = Consistency:** কাজ শেষে data-র নিয়ম ভাঙা থাকবে না।
+   - **I = Isolation:** একসঙ্গে চলা কাজ একে অপরের আধা ফল দেখবে না।
+   - **D = Durability:** চূড়ান্ত হওয়া কাজ হারাবে না।
 
-   - Durability is ensured by the **recovery manager** using logs, checkpoints and backups.
+   **মনে রাখার সহজ উপায়**
+
+   খাতায় কলম দিয়ে লেখার কথা ভাবুন। Commit-এর আগে data পেন্সিলে লেখা, মুছে ফেলা যায়। Commit-এর পরে কলমে লেখা, পাতা বন্ধ করলেও থাকে। **D মানে durable, টেকসই**।
+
+   Database-এ এই "কলমের লেখা" হলো disk-এ রাখা **log**। Commit সফল বলার আগে পরিবর্তনটি log-এ লেখা হয়। পরে crash হলে সেই log দেখে কাজটি আবার বসানো হয়, যার নাম **redo**।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - D = **Durability** = commit-এর পর স্থায়ী।
+   - Durability-র দায়িত্ব DBMS-এর **recovery** অংশের; হাতিয়ার হলো log ও backup।
+   - Durability শুধু **committed** কাজের জন্য। Commit না হওয়া কাজ crash-এর পর মুছে ফেলা হয়, সেটি atomicity।
+   - একই রকম প্রশ্নে A, C বা I-ও চাইতে পারে, তাই চারটিই মুখস্থ রাখুন।
 
    </blockquote>
    </details>
@@ -5958,27 +8096,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) Committed.** A transaction that finishes all its operations successfully enters the *committed* state, and its changes become permanent.
+   **সঠিক উত্তর: (a) Committed।** সব কাজ সফলভাবে শেষ করে পরিবর্তন স্থায়ী করে ফেললে transaction-কে বলে committed।
 
-   **Why it is right:** A transaction moves through a set of *states* while it runs:
-   - **Active** – it is running its read and write operations.
-   - **Partially committed** – its last operation has run, but the changes may still be only in memory.
-   - **Committed** – it has finished successfully and its changes are saved permanently in the database.
-   - **Failed** – an error stopped it.
-   - **Aborted** – it has been rolled back, and the database is back to the state before it started.
-   - **Terminated** – it has left the system, either after commit or after abort.
+   **আগে বেসিকটা বুঝি**
 
-   So a transaction that completes its execution successfully is said to be **committed**.
+   **Transaction** মানে কয়েকটি database কাজের একটি দল। শুরু থেকে শেষ পর্যন্ত এটি কয়েকটি অবস্থার (**state**) ভেতর দিয়ে যায়:
 
-   **Why the other options are wrong:**
-   - **Aborted** – the transaction failed and was undone; it did not complete.
-   - **Rolled back** – the action of undoing a failed transaction's changes; it leads to the aborted state.
-   - **Successful** – plain English, not the name of a transaction state in DBMS terminology.
+   - **Active:** কাজ চলছে।
+   - **Partially committed:** শেষ কাজটিও হয়ে গেছে, তবে এখনো স্থায়ী হয়নি।
+   - **Committed:** সফলভাবে শেষ, পরিবর্তন স্থায়ী।
+   - **Failed:** সমস্যা হয়েছে, আর এগোনো যাচ্ছে না।
+   - **Aborted:** সব পরিবর্তন ফিরিয়ে নেওয়া হয়েছে।
+   - **Terminated:** transaction system থেকে বিদায় নিয়েছে।
 
-   **Remember for the exam:**
-   - Committed and aborted are the two ways a transaction can end; both lead to **terminated**.
-   - After abort, the system may **restart** the transaction (if the error was not in its logic) or **kill** it.
-   - Once committed, a transaction cannot be undone by ROLLBACK; only a new *compensating transaction* can reverse its effect.
+   ![Active থেকে partially committed, তারপর committed; সমস্যা হলে failed ও aborted; দুই পথই শেষে terminated](images/database-transaction-states-0152.svg)
+   *উপরের পথটি সফলতার, নিচের পথটি ব্যর্থতার।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে বলা হয়েছে transaction তার execution **complete** করেছে, মানে সফলভাবে শেষ হয়েছে।
+   - ধাপ ২: ছবির উপরের পথ ধরুন: active, partially committed, তারপর **committed**।
+   - ধাপ ৩: তাই এই অবস্থার নাম committed।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Aborted ব্যর্থ পথের অবস্থা। কাজ শেষ হয়নি, ফিরিয়ে নেওয়া হয়েছে।
+   - (c) Rolled back মানেও পরিবর্তন ফিরিয়ে নেওয়া হয়েছে। এটি করেই transaction aborted হয়।
+   - (d) Successful সাধারণ ইংরেজি শব্দ হিসেবে ঠিক শোনায়, কিন্তু transaction-এর কোনো state-এর নাম এটি নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - শেষ কাজটি হয়েছে, স্থায়ী হয়নি: **partially committed**। স্থায়ী হয়েছে: **committed**। এই দুটি গুলিয়ে ফেলবেন না।
+   - Partially committed অবস্থা থেকেও failed হওয়া যায়, committed থেকে যায় না।
+   - Abort-এর পর DBMS transaction-টি **restart** করতে পারে অথবা **kill** (একেবারে বাদ) করতে পারে।
 
    </blockquote>
    </details>
@@ -5995,31 +8145,50 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) Rollback.** ROLLBACK undoes every change made since the last COMMIT, so the database goes back to its last committed state.
+   **সঠিক উত্তর: (b) Rollback।** শেষ `COMMIT`-এর পর যা বদলেছেন, `ROLLBACK` তার সব বাতিল করে আগের জায়গায় ফেরায়।
 
-   **Why it is right:** A *transaction* is a group of SQL statements treated as one unit. Until you run COMMIT, its changes are temporary. If something goes wrong, the ROLLBACK command throws those temporary changes away. The data then looks exactly as it did right after the last successful COMMIT.
+   **আগে বেসিকটা বুঝি**
+
+   - **Transaction:** একসঙ্গে ধরা কয়েকটি SQL কাজ।
+   - **Commit:** পরিবর্তন চূড়ান্ত করা। এর আগ পর্যন্ত সব পরিবর্তন সাময়িক।
+   - **Last committed state:** সর্বশেষ যে অবস্থাটি চূড়ান্ত করা হয়েছিল।
+
+   Game-এর সঙ্গে মেলান: commit মানে game save করা, আর rollback মানে ভুল করলে শেষ save থেকে আবার শুরু করা।
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```sql
-   UPDATE account SET balance = balance - 500 WHERE id = 1;
-   ROLLBACK;   -- the update is undone; balance is back to its last committed value
+   -- balance এখন 1000, আগেই commit করা
+   UPDATE account SET balance = balance - 300 WHERE id = 1;  -- 700
+   SAVEPOINT s;
+   UPDATE account SET balance = balance - 200 WHERE id = 1;  -- 500
+   ROLLBACK;                                                 -- আবার 1000
    ```
 
-   **Why the other options are wrong:**
-   - **a) Save point** – SAVEPOINT only marks a point inside the transaction. It does not restore anything by itself (you use ROLLBACK TO SAVEPOINT for that, and it returns to the savepoint, not to the last commit).
-   - **c) Commit** – COMMIT does the opposite: it makes the current changes permanent.
-   - **d) None of the** – wrong, because Rollback is correct.
+   ![COMMIT, UPDATE ১, SAVEPOINT s, UPDATE ২ পরপর; ROLLBACK TO s ফেরে savepoint-এ, ROLLBACK ফেরে COMMIT-এ](images/database-rollback-vs-savepoint-0153.svg)
+   *দুটি তীর কোথায় গিয়ে থামে, তা তুলনা করুন।*
 
-   **Remember for the exam:**
+   - ধাপ ১: দুটি `UPDATE`-এর পর balance 500, কিন্তু commit হয়নি।
+   - ধাপ ২: `ROLLBACK` দিলে দুটিই বাতিল, balance আবার 1000। এটাই last committed state।
+   - ধাপ ৩: `ROLLBACK TO s` দিলে balance হতো 700, অর্থাৎ শুধু savepoint পর্যন্ত ফেরা।
 
-   | Command | Type | What it does |
-   |---|---|---|
-   | COMMIT | TCL | Makes the current transaction's changes permanent |
-   | ROLLBACK | TCL | Undoes all changes since the last COMMIT |
-   | ROLLBACK TO SAVEPOINT s | TCL | Undoes only the changes made after savepoint s |
-   | SAVEPOINT s | TCL | Marks a point inside a transaction to roll back to |
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - TCL = Transaction Control Language.
-   - In Oracle, DDL statements (CREATE, ALTER, DROP, TRUNCATE) cause an automatic commit, so they cannot be rolled back.
+   - (a) `SAVEPOINT` মাঝপথে শুধু একটি চিহ্ন বসায়, নিজে কিছু ফেরায় না।
+   - (c) `COMMIT` উল্টো কাজ করে: এখনকার পরিবর্তন চূড়ান্ত করে দেয়।
+   - (d) (b) সঠিক, তাই এটি হবে না। ছাপায় "None of the" পর্যন্ত আছে, পুরোটা হবে "None of the above"।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Command | কাজ |
+   |---|---|
+   | `COMMIT` | পরিবর্তন স্থায়ী করে |
+   | `ROLLBACK` | শেষ commit-এ ফেরায় |
+   | `SAVEPOINT s` | চিহ্ন বসায় |
+   | `ROLLBACK TO s` | ওই চিহ্ন পর্যন্ত ফেরায় |
+
+   - এগুলো **TCL** (Transaction Control Language) command।
+   - Oracle-এ `CREATE`, `DROP`-এর মতো DDL command নিজে থেকেই commit করে দেয়, তাই এরপর আগের কাজ rollback করা যায় না।
 
    </blockquote>
    </details>
@@ -6036,24 +8205,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) Quality.** The four transaction properties are Atomicity, Consistency, Isolation and Durability (ACID). Quality is not one of them.
+   **সঠিক উত্তর: (d) Quality।** Transaction-এর চারটি গুণের তালিকায় Quality বলে কিছু নেই।
 
-   **Why it is right:** Every reliable database transaction must follow ACID:
-   - **Atomicity** – all operations happen, or none do.
-   - **Consistency** – the database moves from one valid state to another.
-   - **Isolation** – transactions running at the same time do not affect each other.
-   - **Durability** – committed changes are permanent, even after a crash.
+   **আগে বেসিকটা বুঝি**
 
-   "Quality" is a general word about how good something is. It is not a defined transaction property.
+   **Transaction** হলো database-এর এমন একটি কাজ, যার কয়েকটি ধাপ থাকলেও পুরোটা মিলে একটিই কাজ। এর চারটি গুণকে একসঙ্গে বলে **ACID**:
 
-   **Why the other options are wrong:** (a) Atomicity, (b) Consistency and (c) Durability are all ACID properties, so they are included.
+   - **Atomicity:** সব ধাপ, নইলে কোনোটিই না।
+   - **Consistency:** আগে ও পরে data-র নিয়ম ঠিক থাকা।
+   - **Isolation:** একসঙ্গে চলা transaction-এর একটি আরেকটির কাজে ঢুকে না পড়া।
+   - **Durability:** commit-এর পর পরিবর্তন স্থায়ী থাকা।
 
-   **Remember for the exam:**
-   - Atomicity → handled with **undo** (log).
-   - Durability → handled with **redo** (log) and backups.
-   - Isolation → handled by **concurrency control** (locks, timestamps).
-   - Consistency → handled by **integrity constraints** and correct application code.
-   - Common fake options: Quality, Display, Integrity, Availability.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: অপশনগুলোর প্রথম অক্ষর নিন: A, C, D, **Q**।
+   - ধাপ ২: ACID-এ আছে A, C, I, D। Q অক্ষরটিই নেই।
+   - ধাপ ৩: তাই **Quality** তালিকার বাইরে। Quality মানে কোনো জিনিস কতটা ভালো, এটি একটি সাধারণ শব্দ। DBMS transaction-এর জন্য এমন কোনো গুণ ঠিক করা নেই।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   প্রশ্ন চাইছে যেটি গুণ **নয়**। নিচের তিনটি আসল গুণ, তাই উত্তর হবে না:
+
+   - (a) Atomicity: log দেখে **undo** করে রক্ষা করা হয়।
+   - (b) Consistency: constraint (যেমন balance শূন্যের কম নয়) আর ঠিকভাবে লেখা program দিয়ে রক্ষা হয়।
+   - (c) Durability: log দেখে **redo** করে রক্ষা করা হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - "কোনটি ACID নয়" প্রশ্নে অক্ষর মিলিয়ে দেখাই সবচেয়ে দ্রুত উপায়: A, C, I, D।
+   - অক্ষর মিললেও শব্দটি পড়ুন। যেমন A দিয়ে Authenticity বা D দিয়ে Display থাকলে সেটিও ভুল।
+   - এই প্রশ্নে বাদ পড়া চতুর্থ গুণটি **Isolation**, যা lock-এর মতো **concurrency control** দিয়ে রক্ষা করা হয়।
 
    </blockquote>
    </details>
@@ -6070,26 +8251,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) All of the mentioned.** A boot crash, a read failure and a transaction failure are all kinds of failure that can hit a database system, and the recovery system must handle each of them.
+   **সঠিক উত্তর: (d) All of the mentioned।** Boot crash, read failure আর transaction failure, তিনটিই database system-এ ঘটতে পারে এমন ব্যর্থতা।
 
-   **Why it is right:** GeeksforGeeks groups failures in a DBMS into three classes:
-   - **Transaction failure** – one transaction cannot continue. This can be a *logical error* (bad input, a bug, division by zero) or a *system error* (the DBMS kills it, for example to break a deadlock).
-   - **System crash** – a hardware or software fault, power cut or operating-system error stops the whole system. Contents of main memory are lost, but disk is assumed safe. A crash while the machine is starting up (a boot crash) belongs here.
-   - **Disk / data-transfer failure** – a head crash, a bad sector, or a **read/write error** on the disk destroys or blocks stored data.
+   **আগে বেসিকটা বুঝি**
 
-   So each option names a real failure that the system must survive.
+   **Failure** মানে এমন ঘটনা, যার কারণে database স্বাভাবিকভাবে কাজ শেষ করতে পারে না। বইয়ে একে মূলত তিন ভাগে দেখা হয়:
 
-   **Why the other single options are incomplete:** a), b) and c) are each correct alone, but the question offers "All of the mentioned", which covers all three.
+   - **Transaction failure:** একটি transaction (কয়েক ধাপের একটি কাজ) আর এগোতে পারছে না। যেমন ভুল input, অথবা deadlock ভাঙতে DBMS একে থামিয়ে দিয়েছে।
+   - **System crash:** বিদ্যুৎ যাওয়া, hardware বা operating system-এর সমস্যায় পুরো machine থেমে যাওয়া।
+   - **Disk failure:** disk নষ্ট হওয়া বা সেখান থেকে data পড়তে বা লিখতে না পারা।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Failure | What is lost | Recovered with |
+   প্রতিটি অপশনকে এই তিন ভাগে বসাই:
+
+   | অপশন | কী ঘটে | কোন ভাগ |
    |---|---|---|
-   | Transaction failure | One transaction's work | Undo (rollback) using the log |
-   | System crash | Main memory (volatile) | Log: redo committed, undo uncommitted |
-   | Disk failure | Data on disk | Backup / archive copy + log |
+   | Boot crash | চালু হওয়ার সময়ই machine থেমে যায় | System crash |
+   | Read failure | disk থেকে data পড়া যায় না | Disk failure |
+   | Transaction failure | একটি transaction শেষ হতে পারে না | Transaction failure |
 
-   - The *fail-stop assumption*: a system crash does not corrupt non-volatile storage.
+   তিনটিই কোনো না কোনো ভাগে পড়ে, তাই উত্তর "All of the mentioned"।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a), (b), (c) আলাদা করে প্রতিটি সত্য। কিন্তু একটি বাছলে বাকি দুটি বাদ পড়ে যায়, তাই সবগুলো মিলিয়ে বলা (d)-ই পূর্ণ উত্তর।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Failure | কী হারায় | কীভাবে ফেরে |
+   |---|---|---|
+   | Transaction failure | একটি transaction-এর কাজ | rollback (undo) |
+   | System crash | memory-র data | log দেখে redo ও undo |
+   | Disk failure | disk-এর data | backup ও log |
+
+   - Transaction failure দুই রকম: **logical error** (নিজের ভেতরের ভুল) ও **system error** (যেমন deadlock)।
+   - **Fail-stop assumption:** ধরে নেওয়া হয় system crash-এ disk-এর data নষ্ট হয় না।
+   - "All of the above" ধরনের অপশন থাকলে প্রতিটি অপশন আলাদা করে যাচাই করুন।
 
    </blockquote>
    </details>
@@ -6106,21 +8304,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) Restoring the data from backups.** A committed transaction is permanent (that is the D, Durability, of ACID), so the ROLLBACK command can no longer undo it. To go back you must restore an earlier copy of the data.
+   **সঠিক উত্তর: (b) Restoring the data from backups।** Commit হয়ে গেলে `ROLLBACK` আর কাজ করে না, তাই আগের কোনো backup থেকে data ফিরিয়ে আনতে হয়।
 
-   **Why it is right:** ROLLBACK works only on changes that are **not yet committed**. Once COMMIT runs, the DBMS treats the changes as final and removes the undo information it needed for rollback. If a committed change must be reversed (for example, someone deleted the wrong rows and committed), the usual way is:
-   - restore the database from a **backup** taken before the mistake, and
-   - apply the log (**point-in-time recovery**) up to just before the bad transaction.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **a) Using SQL rollback commands** – ROLLBACK affects only the current, uncommitted transaction.
-   - **c) Run the transaction again in reverse order** – replaying the same statements in reverse does not undo them (running a DELETE again does not bring rows back). What exists in practice is a separate *compensating transaction* that writes the opposite changes, but that is not "running the transaction in reverse".
-   - **d) All of the Above** – wrong, because a) and c) do not work.
+   - **Commit:** পরিবর্তন চূড়ান্ত করা। ACID-এর **Durability** গুণ অনুযায়ী এরপর পরিবর্তন স্থায়ী।
+   - **Rollback:** commit হয়নি এমন পরিবর্তন বাতিল করা।
+   - **Backup:** কোনো এক সময়ের database-এর আলাদা করে রাখা copy।
 
-   **Remember for the exam:**
-   - COMMIT → permanent; ROLLBACK → undo uncommitted work only.
-   - Durability guarantees committed data survives crashes, which is also why it cannot simply be rolled back.
-   - Oracle offers **Flashback** features to view or restore past data; SQL Server and PostgreSQL support **point-in-time restore** from backups plus logs.
+   চিঠির সঙ্গে মেলান। ডাকবাক্সে ফেলার আগে চিঠি ছিঁড়ে ফেলা যায় (rollback)। ফেলে দেওয়ার পর (commit) আর সেই উপায় নেই।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ধরুন সকাল 10টায় backup নেওয়া হয়েছে। 11টায় কেউ ভুল করে সব customer মুছে `COMMIT` দিলেন।
+
+   - ধাপ ১: এখন `ROLLBACK` দিলে কিছুই ফেরে না, কারণ বাতিল করার মতো চলমান transaction নেই।
+   - ধাপ ২: 10টার **backup** থেকে database ফেরানো হয়।
+   - ধাপ ৩: 10টা থেকে 11টার ঠিক আগ পর্যন্ত যা কাজ হয়েছিল, তা **log** (পরিবর্তনের খাতা) থেকে আবার চালানো হয়। এর নাম **point-in-time recovery**।
+
+   প্রশ্নে "any DBMS" বলা আছে। Backup থেকে ফেরানোর উপায়টি সব DBMS-এ সাধারণভাবে খাটে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) SQL-এর `ROLLBACK` শুধু চলমান, commit না হওয়া transaction বাতিল করে।
+   - (c) একই কাজ উল্টো ক্রমে চালালে আগের অবস্থা ফেরে না। `DELETE` আবার চালালে মুছে যাওয়া row ফিরে আসে না।
+   - (d) (a) ও (c) কাজ করে না, তাই "All of the Above" হতে পারে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `COMMIT`-এর আগে: `ROLLBACK`। `COMMIT`-এর পরে: backup ও log।
+   - **Compensating transaction:** নতুন একটি transaction, যা আগেরটির বিপরীত পরিবর্তন করে। যেমন ভুলে 500 যোগ হলে নতুন করে 500 বিয়োগ। এটি (c)-র "উল্টো ক্রমে চালানো" নয়।
+   - Oracle-এ **Flashback** সুবিধা আছে। কিছু সময় পর্যন্ত রাখা undo data থেকে এটি commit হওয়া কাজও ফেরাতে পারে। এটি Oracle-এর বিশেষ সুবিধা, সব DBMS-এর সাধারণ নিয়ম নয়।
 
    </blockquote>
    </details>
@@ -6137,29 +8351,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) Commit form.** In Oracle Forms, the built-in procedure COMMIT_FORM writes the form's pending changes to the database **and commits them**, making them permanent.
+   **সঠিক উত্তর: (c) Commit form।** Oracle Forms-এর `COMMIT_FORM` procedure form-এর data database-এ পাঠায় এবং commit করে স্থায়ী করে।
 
-   **Why it is right:** *Oracle Forms* is Oracle's tool for building data-entry screens. It offers ready-made procedures called *built-ins*. According to Oracle's documentation, COMMIT_FORM:
-   - validates the form,
-   - for each block, sends the pending inserts, updates and deletes to the database, and
-   - performs a database **COMMIT**.
+   **আগে বেসিকটা বুঝি**
 
-   Only after a commit are the changes permanent and visible to other users.
+   প্রশ্নটি **Oracle Forms** নিয়ে। এটি Oracle-এর একটি tool, যা দিয়ে data লেখার পর্দা (form) বানানো হয়, যেমন customer-এর নাম-ঠিকানা লেখার পর্দা।
 
-   **Why the other options are wrong:**
-   - **a) Post** and **b) Post form** – POST sends the form's changes to the database but does **not** commit them. The changes stay inside the current transaction and can still be rolled back. A later COMMIT_FORM makes posted data permanent.
-   - **d) None of the above** – wrong, because Commit form is correct.
+   - **Packaged procedure** বা **built-in:** আগে থেকেই তৈরি করে দেওয়া কাজ, নাম ধরে ডাকলেই চলে।
+   - **Form-এর data:** আপনি পর্দায় যা লিখেছেন। শুরুতে এটি শুধু পর্দাতেই থাকে, database-এ যায় না।
 
-   **Remember for the exam:**
+   Data স্থায়ী হতে দুটি কাজ লাগে: database-এ **পাঠানো**, তারপর **commit** করা।
 
-   | Oracle Forms built-in | Effect |
-   |---|---|
-   | POST | Writes changes to the database, no commit |
-   | COMMIT_FORM | Writes changes **and** commits them (permanent) |
-   | CLEAR_FORM | Clears the form; can ask to discard or commit changes |
-   | EXIT_FORM | Leaves the form |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - In plain SQL, the matching statement is **COMMIT**; to undo uncommitted work, **ROLLBACK**.
+   | Built-in | Database-এ পাঠায়? | Commit করে? |
+   |---|---|---|
+   | `POST` | হ্যাঁ | না |
+   | `COMMIT_FORM` | হ্যাঁ | হ্যাঁ |
+
+   - ধাপ ১: প্রশ্নের মূল শব্দ **permanent**। স্থায়ী হতে commit লাগবেই।
+   - ধাপ ২: টেবিলে দেখুন, দুটি কাজই করে শুধু `COMMIT_FORM`।
+   - ধাপ ৩: তাই উত্তর "Commit form"।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) `POST` form-এর data database-এ পাঠায়, কিন্তু commit করে না। তাই তখনো rollback করে সব বাতিল করা যায়।
+   - (b) "Post form" নামটি `POST`-কেই মনে করায়। Post করা মানে পাঠানো, স্থায়ী করা নয়।
+   - (d) (c) সঠিক, তাই এটি হবে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Post** = পাঠানো, এখনো অস্থায়ী। **Commit** = স্থায়ী।
+   - `POST` আর `COMMIT_FORM` দুটিই আগে form-এর data যাচাই (validate) করে নেয়।
+   - সাধারণ SQL-এ একই কাজের command হলো `COMMIT`, আর বাতিলের command `ROLLBACK`।
 
    </blockquote>
    </details>
@@ -6176,37 +8400,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) DML Commands.** ROLLBACK undoes uncommitted changes made by DML statements such as INSERT, UPDATE and DELETE.
+   **সঠিক উত্তর: (c) DML Commands।** `INSERT`, `UPDATE`, `DELETE` দিয়ে করা পরিবর্তন commit-এর আগে পর্যন্ত `ROLLBACK` দিয়ে ফেরানো যায়।
 
-   **Why it is right:** SQL commands are grouped by job:
-   - *DML* (Data Manipulation Language) – INSERT, UPDATE, DELETE, MERGE. They change the **rows** of a table.
-   - *DDL* (Data Definition Language) – CREATE, ALTER, DROP, TRUNCATE. They change the **structure** of the database.
-   - *TCL* (Transaction Control Language) – COMMIT, ROLLBACK, SAVEPOINT. They control transactions.
+   **আগে বেসিকটা বুঝি**
 
-   DML changes are held inside the current transaction until COMMIT. ROLLBACK throws them away:
+   SQL command-গুলোকে কাজ অনুযায়ী ভাগ করা হয়। এখানে তিনটি ভাগ জানলেই চলে:
+
+   | ভাগ | পুরো নাম | কী করে | উদাহরণ |
+   |---|---|---|---|
+   | DML | Data Manipulation Language | table-এর **row** বদলায় | `INSERT`, `UPDATE`, `DELETE` |
+   | DDL | Data Definition Language | table-এর **গঠন** বদলায় | `CREATE`, `ALTER`, `DROP`, `TRUNCATE` |
+   | TCL | Transaction Control Language | পরিবর্তন রাখা বা ফেলা ঠিক করে | `COMMIT`, `ROLLBACK`, `SAVEPOINT` |
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```sql
-   DELETE FROM employee WHERE dept = 'HR';
-   ROLLBACK;   -- the deleted rows come back
+   DELETE FROM employee WHERE dept = 'HR';  -- HR-এর row গেল
+   ROLLBACK;                                -- row-গুলো ফিরে এলো
    ```
 
-   **Why the other options are wrong:**
-   - **a) DDL commands** – in Oracle and MySQL every DDL statement is automatically committed, so ROLLBACK cannot undo it.
-   - **b) TCL commands** – ROLLBACK is itself a TCL command; it controls transactions rather than undoing TCL commands.
-   - **d) Commit command** – once COMMIT runs, the changes are permanent; ROLLBACK cannot undo a commit.
+   - ধাপ ১: `DELETE` একটি DML command। এর পরিবর্তন শুরুতে সাময়িক, commit-এর অপেক্ষায় থাকে।
+   - ধাপ ২: `ROLLBACK` সেই সাময়িক পরিবর্তন বাতিল করে দেয়।
+   - ধাপ ৩: তাই `ROLLBACK` যাদের কাজ ফেরায়, তারা **DML** command।
 
-   **Remember for the exam:**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Command | Type | What it does |
-   |---|---|---|
-   | COMMIT | TCL | Makes the current transaction's changes permanent |
-   | ROLLBACK | TCL | Undoes all changes since the last COMMIT |
-   | ROLLBACK TO SAVEPOINT s | TCL | Undoes only the changes made after savepoint s |
-   | SAVEPOINT s | TCL | Marks a point inside a transaction to roll back to |
+   - (a) Oracle ও MySQL-এ `CREATE TABLE` বা `DROP TABLE`-এর মতো DDL চালালে নিজে থেকেই commit হয়ে যায়। তাই পরে `ROLLBACK` দিলে ফেরে না।
+   - (b) `ROLLBACK` নিজেই একটি TCL command। TCL নিজে data বদলায় না, তাই ফেরানোর কিছুও থাকে না।
+   - (d) `COMMIT` হয়ে গেলে পরিবর্তন স্থায়ী। `ROLLBACK` commit-কে বাতিল করতে পারে না।
 
-   - TCL = Transaction Control Language.
-   - DCL = GRANT, REVOKE; DQL = SELECT.
-   - **TRUNCATE** is DDL (cannot be rolled back in Oracle); **DELETE** is DML (can be rolled back).
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `DELETE` হলো DML, rollback করা যায়। `TRUNCATE` হলো DDL, Oracle-এ rollback করা যায় না। এই দুটির তুলনা খুব আসে।
+   - আরও দুটি ভাগ: **DCL** (`GRANT`, `REVOKE`) অধিকার দেয় ও ফেরত নেয়; **DQL** (`SELECT`) data দেখায়।
+   - PostgreSQL ব্যতিক্রম: সেখানে বেশিরভাগ DDL-ও transaction-এর ভেতরে rollback করা যায়। সাধারণ MCQ-তে উত্তর তবু DML।
 
    </blockquote>
    </details>
@@ -6223,38 +8450,48 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) To setup transaction user parameters.** In Oracle, `SET TRANSACTION` sets the properties of the transaction that is about to run, before it does any work.
+   **সঠিক উত্তর: (d) To setup transaction user parameters।** Transaction শুরু হওয়ার সময় সেটি কীভাবে চলবে, `SET TRANSACTION` তা ঠিক করে দেয়।
 
-   A *transaction* is a group of SQL statements that must succeed or fail together. `SET TRANSACTION` lets you choose how that transaction should behave. It must be the **first statement** of the transaction, and it can appear only once in it.
+   **আগে বেসিকটা বুঝি**
+
+   - **Transaction:** কয়েকটি SQL কাজের একটি দল, যা একটি কাজ হিসেবে চলে।
+   - **Parameter:** আগে থেকে ঠিক করে দেওয়া setting। যেমন ছবি তোলার আগে camera-র mode ঠিক করা।
+
+   Transaction-এরও এমন setting আছে। যেমন, এটি শুধু data পড়বে নাকি বদলাতেও পারবে।
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```sql
-   SET TRANSACTION READ ONLY NAME 'month_end_report';
+   COMMIT;                                            -- আগের transaction শেষ
+   SET TRANSACTION READ ONLY NAME 'month_end_report'; -- নতুনটির setting
+   SELECT SUM(balance) FROM account;
+   COMMIT;
    ```
 
-   It can set these things:
+   `SET TRANSACTION` দিয়ে যা যা ঠিক করা যায়:
 
-   - **READ ONLY / READ WRITE** - whether the transaction may change data.
-   - **ISOLATION LEVEL** - `SERIALIZABLE` or `READ COMMITTED`.
-   - **USE ROLLBACK SEGMENT** - which rollback (undo) segment it uses.
-   - **NAME** - a label for the transaction, shown in the `V$TRANSACTION` view.
-
-   So its job is to set up the transaction's parameters in general.
-
-   **Why the other options are wrong:**
-
-   - **(a)** Naming is only one of its four options, not its main purpose. This is the one tricky option, but (d) is the full answer.
-   - **(b)** Committing is done by `COMMIT`, not `SET TRANSACTION`.
-   - **(c)** Locks are taken by `LOCK TABLE` or automatically by DML statements, not by `SET TRANSACTION`.
-
-   **Remember for the exam:**
-
-   | Command | What it does |
+   | Setting | মানে |
    |---|---|
-   | `SET TRANSACTION` | Sets mode, isolation level, rollback segment or name; must be first |
-   | `COMMIT` | Saves the transaction's changes permanently |
-   | `ROLLBACK` | Undoes the changes |
-   | `SAVEPOINT` | Marks a point you can roll back to |
-   | `LOCK TABLE` | Locks a table explicitly |
+   | `READ ONLY` / `READ WRITE` | শুধু পড়বে, নাকি বদলাতেও পারবে |
+   | `ISOLATION LEVEL` | একসঙ্গে চলা অন্য কাজ থেকে কতটা আলাদা থাকবে |
+   | `USE ROLLBACK SEGMENT` | পুরনো মান কোথায় রাখবে (পুরনো ব্যবস্থা) |
+   | `NAME` | transaction-এর একটি নাম |
+
+   - ধাপ ১: সবগুলোই transaction-এর **setting**।
+   - ধাপ ২: তাই এক কথায় এর কাজ transaction-এর parameter ঠিক করা, অর্থাৎ (d)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) নাম দেওয়া যায় ঠিকই, কিন্তু সেটি চারটি setting-এর **একটি** মাত্র। পুরো কাজটি বোঝায় (d)।
+   - (b) Commit করতে লাগে `COMMIT`।
+   - (c) Lock মানে অন্যদের ঢোকা আটকানো। সে জন্য আছে `LOCK TABLE`, আর `UPDATE`-এর মতো command নিজেও lock নেয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `SET TRANSACTION` হতে হবে transaction-এর **প্রথম** statement। তাই উদাহরণে আগে `COMMIT` দেওয়া।
+   - এর প্রভাব শুধু **চলতি** transaction-এ, পরেরটিতে নয়।
+   - `READ ONLY` transaction-এ `INSERT`, `UPDATE`, `DELETE` চলে না।
+   - Oracle-এ isolation level দুটি: `READ COMMITTED` (default) ও `SERIALIZABLE`।
 
    </blockquote>
    </details>
@@ -6271,26 +8508,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Atomicity.** Atomicity means a transaction runs completely or not at all, so a half-done (inconsistent) state is never left in the database.
+   **সঠিক উত্তর: (a) Atomicity।** "হয় শেষ হবে, নয় যেন শুরুই হয়নি", এই শর্তের নামই atomicity।
 
-   A *transaction* is a set of operations treated as one unit of work. Think of a bank transfer: take 500 taka from account A, then add 500 taka to account B. If the system crashes after the first step, money would vanish. Atomicity stops this. Either both steps finish (**commit**), or the DBMS undoes the finished step (**rollback**) as if the transaction never started. The in-between state is seen only while the transaction is running, which is exactly what the question describes.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
+   প্রশ্নটি লম্বা, তাই টুকরা করে পড়ি:
 
-   - **(b) Consistency** - a transaction must move the database from one valid state to another (rules and constraints hold). It is about correctness, not all-or-nothing.
-   - **(c) Isolation** - transactions running at the same time must not see each other's half-done work.
-   - **(d) Durability** - once committed, changes survive crashes.
+   - "guaranteed to **complete**": transaction-এর সব ধাপ হবে।
+   - "or **never started**": না হলে এমন দেখাবে, যেন কোনো ধাপই চলেনি।
+   - "inconsistent state would not be visible **except during the execution**": গরমিল শুধু কাজ চলার মাঝখানে থাকতে পারে, কাজ থামার পরে নয়।
 
-   **Remember for the exam:**
+   **Transaction** মানে কয়েকটি ধাপের একটি পুরো কাজ। **Inconsistent state** মানে এমন অবস্থা, যখন data-র হিসাব মেলে না।
 
-   | Property | One-line meaning | Handled by |
-   |---|---|---|
-   | Atomicity | All or nothing | Transaction (recovery) manager, undo log |
-   | Consistency | Valid state to valid state | Programmer + integrity constraints |
-   | Isolation | No interference between concurrent transactions | Concurrency control (locks) |
-   | Durability | Committed data is permanent | Recovery manager, redo log |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - Key phrases: "all or none" = Atomicity; "persist after failure" = Durability; "concurrent execution" = Isolation.
+   A-তে 2000, B-তে 1000। A থেকে B-তে 500 টাকা যাবে।
+
+   | মুহূর্ত | A | B | মোট |
+   |---|---|---|---|
+   | শুরুর আগে | 2000 | 1000 | 3000 |
+   | মাঝখানে | 1500 | 1000 | 2500 |
+   | শেষে | 1500 | 1500 | 3000 |
+
+   - ধাপ ১: মাঝের মুহূর্তে মোট 2500, হিসাব মেলে না। কাজ চলার সময় এটি এড়ানো যায় না, প্রশ্নও সেটি মেনে নিয়েছে।
+   - ধাপ ২: কিন্তু এখানেই থেমে থাকা চলবে না। হয় শেষ row-তে যাবে, নয় প্রথম row-তে ফিরবে (rollback)।
+   - ধাপ ৩: এই "শেষ বা শুরু, মাঝখানে নয়" নিয়মটিই **atomicity**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) প্রশ্নে "inconsistent" শব্দ আছে বলে Consistency মনে হয়। কিন্তু Consistency বলে data-র **নিয়ম** কী, আর প্রশ্নের শর্তটি কাজ **পুরো হওয়া বা না হওয়া** নিয়ে।
+   - (c) Isolation একসঙ্গে চলা কয়েকটি transaction-কে আলাদা রাখে।
+   - (d) Durability commit-এর পর পরিবর্তন টিকিয়ে রাখে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - "Complete or never started", "all or none", "either ... or not at all": সবই **Atomicity**।
+   - লম্বা প্রশ্নে একটি শব্দ দেখে নয়, মূল শর্তটি খুঁজে উত্তর দিন।
+   - Transaction চলার মাঝে সাময়িক গরমিল স্বাভাবিক; থেমে যাওয়ার পর গরমিল থাকা চলবে না।
 
    </blockquote>
    </details>
@@ -6307,23 +8561,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Durability.** Durability means that once a transaction is committed, its changes stay in the database even if the system crashes right after.
+   **সঠিক উত্তর: (d) Durability।** Transaction সফল হওয়ার পর system fail করলেও পরিবর্তন টিকে থাকে, এটাই durability।
 
-   When a transaction commits, the DBMS promises that the result is permanent. It keeps this promise by first writing the changes to a *log* on stable storage (disk). If power fails before the data pages are written, the recovery manager reads the log on restart and *redoes* the committed changes. So a successful bank deposit is never "forgotten" because of a crash.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
+   প্রশ্নের তিনটি কথা আলাদা করে দেখুন:
 
-   - **(a) Atomicity** - about all-or-nothing execution, not about surviving failure after commit.
-   - **(b) Consistency** - about keeping data valid (constraints hold) before and after the transaction.
-   - **(c) Isolation** - about concurrent transactions not disturbing each other.
+   - "**completes successfully**": transaction শেষ হয়ে commit (চূড়ান্ত) হয়েছে।
+   - "changes **persist**": পরিবর্তন থেকে যায়। Persist মানে টিকে থাকা।
+   - "even if there are **system failures**": বিদ্যুৎ গেলে বা server crash করলেও।
 
-   **Remember for the exam:**
+   এগুলো মিলিয়ে একটি গুণ চাই, যার অর্থ "টেকসই"। ইংরেজিতে durable মানে ঠিক সেটিই।
 
-   - **A**tomicity - all or nothing; ensured by undo / rollback.
-   - **C**onsistency - valid state to valid state; ensured by constraints and correct programs.
-   - **I**solation - concurrent runs give the same result as some serial order; ensured by concurrency control (locking, timestamps).
-   - **D**urability - committed data is permanent; ensured by the recovery system (logs, redo, backups).
-   - Clue words: "persist", "survive failure", "permanent" -> Durability.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   একটি সমস্যা ভাবুন। DBMS দ্রুত কাজ করতে data প্রথমে memory-তে বদলায়, আর memory-র লেখা বিদ্যুৎ গেলে মুছে যায়। তাহলে commit হওয়া data বাঁচে কীভাবে?
+
+   - ধাপ ১: Commit সফল বলার আগে DBMS পরিবর্তনটি disk-এর **log**-এ লেখে। Log মানে পরিবর্তনের খাতা।
+   - ধাপ ২: Crash হলো, memory মুছে গেল, কিন্তু log থেকে গেল।
+   - ধাপ ৩: আবার চালু হয়ে **recovery manager** log পড়ে commit হওয়া কাজগুলো নতুন করে বসায়। একে বলে **redo**।
+   - ধাপ ৪: ব্যবহারকারীর চোখে কিছুই হারায়নি। এই নিশ্চয়তাই **durability**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Atomicity দেখে transaction পুরো হলো নাকি হলো না। এখানে সেটি পুরো হয়েই গেছে।
+   - (b) Consistency দেখে data-র নিয়ম ঠিক আছে কি না, যেমন একই roll দুজনের হবে না।
+   - (c) Isolation দেখে একসঙ্গে চলা transaction একে অপরের আধা কাজ দেখছে কি না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - চেনার শব্দ: **persist, permanent, survive, system failure** মানে Durability।
+   - "System failure" শব্দটি atomicity-র প্রশ্নেও আসে। তফাত হলো: failure **মাঝপথে** হলে atomicity, **commit-এর পরে** হলে durability।
+   - Durability-র হাতিয়ার: log, redo, backup।
 
    </blockquote>
    </details>
@@ -6340,27 +8609,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d. Durable.** *Durability* means that once a transaction is committed, its changes are permanent and survive any later failure, such as a power cut or system crash.
+   **সঠিক উত্তর: (d) Durable।** যে transaction-এর commit হওয়া পরিবর্তন স্থায়ী থাকে, তাকে durable বলে।
 
-   A **transaction** is a group of database operations that must be treated as one unit, like moving money from account A to account B. Every reliable transaction follows the four **ACID** properties. For durability, the DBMS writes the committed changes to a log on disk (stable storage). If the system crashes, the *recovery manager* uses this log to redo the committed work, so nothing committed is lost.
+   **আগে বেসিকটা বুঝি**
 
-   ![ACID properties: A = Atomicity (all or nothing), C = Consistency (valid state), I = Isolation (transactions do not affect each other), D = Durability (permanent after commit)](images/database-acid-properties.webp)
-   *Figure: The four ACID properties. Source: GeeksforGeeks.*
+   **Transaction** মানে কয়েকটি database কাজ মিলে একটি পুরো কাজ। **Commit** মানে সেই কাজ চূড়ান্ত করা।
 
-   **Why the other options are wrong**
+   ACID-এর চারটি গুণ সাধারণত noun হিসেবে লেখা হয়। এই প্রশ্নে অপশনগুলো adjective, তাই আগে মিলিয়ে নিন:
 
-   - **a. Atomic** means "all or nothing": either every operation of the transaction happens or none does. It is about completeness, not permanence.
-   - **b. Consistent** means a transaction takes the database from one valid state to another, obeying all rules (for example, total money stays the same).
-   - **c. Isolated** means transactions running at the same time do not see each other's unfinished changes.
+   | গুণের নাম | Transaction-টি তখন |
+   |---|---|
+   | Atomicity | Atomic |
+   | Consistency | Consistent |
+   | Isolation | Isolated |
+   | Durability | Durable |
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Property | Key idea | Ensured by |
-   |---|---|---|
-   | Atomicity | all or nothing | Transaction manager (undo / rollback) |
-   | Consistency | valid state to valid state | Application programmer + constraints |
-   | Isolation | no interference | Concurrency control manager (locks) |
-   | Durability | committed = permanent | Recovery manager (logs, redo) |
+   - ধাপ ১: প্রশ্নের মূল কথা দুটি: **committed** আর **permanent**।
+   - ধাপ ২: "Permanent" মানে স্থায়ী, যা crash বা বিদ্যুৎ যাওয়ার পরও থাকে।
+   - ধাপ ৩: Durable মানে টেকসই। দুটি একই কথা, তাই উত্তর **Durable**।
+
+   যেমন আপনি রাত 9টায় train-এর ticket কাটলেন, commit হলো। 9টা 1 মিনিটে server বন্ধ হলো। সকালে server চালু হলে আপনার ticket ঠিকই থাকবে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Atomic মানে অখণ্ড: সব ধাপ হবে, নইলে একটিও না। কাজ শেষ হওয়ার পর data কতদিন থাকবে, তা এটি বলে না।
+   - (b) Consistent মানে নিয়মমাফিক: transaction শেষে data-র কোনো নিয়ম ভাঙা থাকবে না।
+   - (c) Isolated মানে আলাদা: একই সময়ে চলা অন্য transaction এর আধা কাজ দেখবে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Permanent after commit = Durable**।
+   - Durable রাখতে commit-এর আগেই পরিবর্তন disk-এর **log**-এ লেখা হয়, পরে দরকার হলে সেখান থেকে **redo** করা হয়।
+   - স্থায়ী মানে আর বদলানো যাবে না, তা নয়। নতুন transaction দিয়ে data আবার বদলানো যায়; শুধু নিজে থেকে হারিয়ে যাবে না।
 
    </blockquote>
    </details>
@@ -6377,29 +8659,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Authenticity.** The four ACID properties are Atomicity, Consistency, Isolation and Durability. Authenticity is not one of them.
+   **সঠিক উত্তর: (a) Authenticity।** ACID-এর A হলো Atomicity; Authenticity security-র শব্দ।
 
-   ACID is a set of four guarantees that a DBMS gives for every *transaction* (a group of operations that form one unit of work). Together they keep data correct even when many users work at once or the system crashes.
+   **আগে বেসিকটা বুঝি**
 
-   ![Diagram listing the four ACID properties: Atomicity all-or-nothing, Consistency valid state, Isolation no interference, Durability permanent after commit](images/database-acid-properties.webp)
-   *Figure: The four ACID properties of a transaction. Source: GeeksforGeeks.*
+   **ACID** হলো database transaction-এর চারটি গুণ। **Transaction** মানে কয়েকটি ধাপের একটি পুরো কাজ।
 
-   - **Atomicity** - the whole transaction happens, or none of it does.
-   - **Consistency** - the database moves from one valid state to another valid state.
-   - **Isolation** - transactions running at the same time do not disturb each other.
-   - **Durability** - once committed, the changes are saved permanently, even after a crash.
+   ![ACID: Atomicity সব অথবা কিছুই না, Consistency সঠিক অবস্থা, Isolation একে অপরকে প্রভাবিত না করা, Durability commit-এর পর স্থায়ী](images/database-acid-properties.webp)
+   *বাম দিকের A-টি দেখুন: শব্দটি Atomicity। ছবি: GeeksforGeeks।*
 
-   **Why the other options are wrong:**
+   **Authenticity** মানে আসল হওয়া: কোনো data বা message সত্যিই সেই উৎস থেকে এসেছে কি না, যার নাম বলা হচ্ছে।
 
-   - **(b) Consistency**, **(c) Isolation** and **(d) Durability** are the C, I and D of ACID, so they *are* ACID properties.
-   - **Authenticity** means proving who a user is. It belongs to security (the CIA / authentication topic), not to transactions.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
+   - ধাপ ১: প্রশ্নে "**NOT**" আছে, তাই তালিকার বাইরের শব্দটি খুঁজতে হবে।
+   - ধাপ ২: Consistency, Isolation, Durability হলো C, I, D। তিনটিই তালিকায় আছে।
+   - ধাপ ৩: বাকি থাকে A। ACID-এর A হলো **Atomicity**, অথচ অপশনে লেখা **Authenticity**। দুটিই A দিয়ে শুরু, আর ফাঁদটি এখানেই।
 
-   - ACID = **A**tomicity, **C**onsistency, **I**solation, **D**urability.
-   - Atomicity -> recovery (undo); Isolation -> concurrency control; Durability -> recovery (redo, logs); Consistency -> integrity constraints.
-   - NoSQL systems often follow **BASE** (Basically Available, Soft state, Eventually consistent) instead of strict ACID.
-   - Do not confuse ACID with the security triad **CIA** (Confidentiality, Integrity, Availability).
+   **বাকি অপশনগুলো কেন ভুল**
+
+   এই তিনটি আসল ACID property, তাই "NOT"-এর উত্তর হতে পারে না:
+
+   - (b) Consistency: transaction শেষে data-র নিয়ম ঠিক থাকে।
+   - (c) Isolation: একসঙ্গে চলা transaction একে অপরের আধা কাজ দেখে না।
+   - (d) Durability: commit হওয়া পরিবর্তন crash-এর পরও থাকে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | নাম | কোন বিষয়ের | পুরো অর্থ |
+   |---|---|---|
+   | ACID | database transaction | Atomicity, Consistency, Isolation, Durability |
+   | CIA triad | information security | Confidentiality, Integrity, Availability |
+   | BASE | NoSQL | Basically Available, Soft state, Eventually consistent |
+
+   - A দিয়ে তিনটি শব্দ আলাদা রাখুন: **Atomicity** (ACID), **Availability** (CIA), **Authenticity** (security, উৎস আসল কি না)।
 
    </blockquote>
    </details>
@@ -6416,9 +8709,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) commit.** `COMMIT` permanently saves all the changes made by the current transaction.
+   **সঠিক উত্তর: (b) commit।** Transaction-এর সব পরিবর্তন স্থায়ীভাবে জমা করার SQL command হলো `COMMIT`।
 
-   Changes made by `INSERT`, `UPDATE` or `DELETE` are temporary at first. Only the current session can see them, and they can still be undone. When you run `COMMIT`, the DBMS makes them permanent and visible to every user, and the transaction ends.
+   **আগে বেসিকটা বুঝি**
+
+   `INSERT`, `UPDATE` বা `DELETE` চালালেই পরিবর্তন সঙ্গে সঙ্গে চূড়ান্ত হয় না, যদি সেগুলো একটি **transaction**-এর ভেতরে থাকে। Transaction মানে একসঙ্গে ধরা কয়েকটি কাজ। এর পরিবর্তনগুলো শুরুতে সাময়িক:
+
+   - আপনি নিজে দেখতে পান, অন্যরা সাধারণত তখনো পুরনো data দেখে।
+   - চাইলে এখনো সব বাতিল করা যায়।
+
+   Word file-এ লেখার মতো: লিখেছেন, কিন্তু save করেননি।
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```sql
    UPDATE account SET balance = balance - 500 WHERE id = 1;
@@ -6426,24 +8728,22 @@
    COMMIT;
    ```
 
-   **Why the other options are wrong:**
+   - ধাপ ১: দুটি `UPDATE` চলল, কিন্তু ফল এখনো সাময়িক।
+   - ধাপ ২: `COMMIT` চলল। দুটি পরিবর্তনই **একসঙ্গে** স্থায়ী হলো, অন্য user-রাও এখন নতুন balance দেখবে।
+   - ধাপ ৩: Transaction এখানেই শেষ। "Save" কাজটি করল `COMMIT`।
 
-   - **(a) save point** - `SAVEPOINT` only marks a point inside a transaction so that you can roll back part of it. It does not save anything permanently.
-   - **(c) save** - there is no standard SQL `SAVE` command for transactions.
-   - **(d) rollback** - `ROLLBACK` does the opposite: it cancels the changes.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam:**
+   - (a) `SAVEPOINT` নামে save থাকলেও কিছু স্থায়ী করে না। মাঝপথে একটি চিহ্ন বসায়, যাতে দরকারে সেই পর্যন্ত ফেরা যায়।
+   - (c) Word-এ save আছে, কিন্তু transaction জমা করার জন্য SQL-এ `SAVE` নামে কোনো standard command নেই।
+   - (d) `ROLLBACK` উল্টো কাজ করে: জমা না করে পরিবর্তন ফেলে দেয়।
 
-   | TCL command | Job |
-   |---|---|
-   | `COMMIT` | Make changes permanent |
-   | `ROLLBACK` | Undo changes since the last commit |
-   | `SAVEPOINT name` | Mark a point inside a transaction |
-   | `ROLLBACK TO name` | Undo only up to that savepoint |
-   | `SET TRANSACTION` | Set the transaction's properties |
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - These are **TCL** (Transaction Control Language) commands.
-   - In Oracle, a **DDL** command (`CREATE`, `ALTER`, `DROP`, `TRUNCATE`) does an automatic (implicit) commit.
+   - `COMMIT` = রাখো, `ROLLBACK` = ফেলো, `SAVEPOINT` = চিহ্ন দাও। তিনটিই **TCL** (Transaction Control Language)।
+   - `COMMIT`-এর পর `ROLLBACK` দিলে জমা হওয়া কাজ ফেরে না।
+   - **Autocommit** চালু থাকলে প্রতিটি statement নিজে থেকেই commit হয়। MySQL-এ এটি শুরু থেকেই চালু থাকে।
+   - Oracle-এ `CREATE`, `ALTER`, `DROP` চালালে আগের সাময়িক কাজও নিজে থেকে commit হয়ে যায়।
 
    </blockquote>
    </details>
@@ -6460,28 +8760,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Atomicity.** "Either all of its operations are executed or none" is the textbook definition of atomicity.
+   **সঠিক উত্তর: (c) Atomicity।** "সব operation চলবে, নইলে একটিও না", এটি atomicity-র একেবারে সরাসরি সংজ্ঞা।
 
-   The word *atomic* means "cannot be split". A transaction is treated as one single unit. If any step fails, the DBMS uses its log to undo the steps that already ran (*rollback*). If every step succeeds, the changes are saved (*commit*). There is no third outcome where only part of the work remains.
+   **আগে বেসিকটা বুঝি**
 
-   Example: in an online purchase, "reduce stock" and "create order" must both happen. If the order step fails, the stock change is undone too.
+   - **Operation:** database-এর একটি ছোট কাজ, যেমন একটি মান পড়া বা লেখা।
+   - **Transaction:** কয়েকটি operation মিলে একটি পুরো কাজ।
+   - **Atomic:** যাকে ভাগ করা যায় না।
 
-   **Why the other options are wrong:**
+   তাহলে transaction atomic হওয়া মানে, বাইরে থেকে তাকে একটিমাত্র অখণ্ড কাজ মনে হবে। "অর্ধেক হয়েছে" বলে কিছু থাকবে না।
 
-   - **(a) Consistency** - the database must obey all its rules before and after the transaction.
-   - **(b) Isolation** - concurrent transactions must not see each other's unfinished work.
-   - **(d) Durability** - committed changes must survive crashes.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
+   Course registration-এর উদাহরণ নিন। দুটি operation: (১) খালি seat 1টি কমানো, (২) student-এর নাম তালিকায় লেখা।
 
-   | Clue in the question | Property |
+   | Operation ১ | Operation ২ | Atomicity মানলে ফল |
+   |---|---|---|
+   | হলো | হলো | commit, দুটিই থাকবে |
+   | হলো | ব্যর্থ | rollback, ১ নম্বরটিও ফিরবে |
+   | ব্যর্থ | চলেনি | কিছুই বদলাবে না |
+
+   - ধাপ ১: মাঝের row দেখুন। ১ নম্বর রেখে দিলে একটি seat কমত, অথচ কেউ ভর্তি হতো না।
+   - ধাপ ২: তাই শেষ ফল মাত্র দুটি: **দুটিই আছে**, অথবা **একটিও নেই**।
+   - ধাপ ৩: প্রশ্নের "either all ... or none" ঠিক এটিই বলে। নাম **atomicity**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Consistency বলে transaction-এর আগে ও পরে নিয়ম ঠিক থাকবে, যেমন seat সংখ্যা ঋণাত্মক হবে না।
+   - (b) Isolation বলে একই সময়ে দুজন registration করলে তাদের কাজ জট পাকাবে না।
+   - (d) Durability বলে registration commit হলে server বন্ধ হলেও তা থাকবে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | প্রশ্নে যা লেখা | গুণ |
    |---|---|
-   | "all or none", "never partially" | Atomicity |
-   | "valid state", "integrity rules hold" | Consistency |
-   | "concurrent", "as if run one by one" | Isolation |
-   | "persist", "survive system failure" | Durability |
+   | all or none, indivisible | Atomicity |
+   | integrity rules preserved | Consistency |
+   | as if run one by one | Isolation |
+   | persists after failure | Durability |
 
-   - Atomicity and Durability are ensured by the **recovery manager**; Isolation by the **concurrency-control manager**.
+   - Atomicity রক্ষার উপায়: log-এ পুরনো মান রাখা, ব্যর্থ হলে সেটি ফিরিয়ে বসানো (**undo**)।
 
    </blockquote>
    </details>
@@ -6498,37 +8816,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Atomicity.** Atomicity guarantees that a transaction is treated as one single unit: either all of its operations take effect (commit), or none of them do (rollback) – "all or nothing".
+   **সঠিক উত্তর: (A) Atomicity।** "All or nothing" কথাটি atomicity-রই অন্য নাম: সব ধাপ হবে, নইলে কিছুই হবে না।
 
-   A **transaction** is a group of database operations that together do one logical job. The classic example is a bank transfer of 100 taka from account X to account Y. It has two steps: subtract 100 from X, add 100 to Y. If the power fails after step one, 100 taka would simply vanish. Atomicity prevents this: if any step fails, the DBMS undoes the steps already done, so the database looks as if the transaction never started. The word comes from Greek *atomos*, "cannot be split".
+   **আগে বেসিকটা বুঝি**
 
-   The DBMS uses a **transaction log** (undo log) to roll back unfinished work, and the **recovery manager** (or transaction manager) is the component responsible for atomicity.
+   **Transaction** হলো কয়েকটি database কাজের দল, যা মিলে একটি কাজ হয়। এর চারটি গুণের নাম **ACID**।
 
-   ![Bank transfer transaction: X goes from 500 to 400 in T1 and Y goes from 200 to 300 in T2; both steps must happen together](images/database-atomicity-bank-transfer.webp)
-   *The debit (T1) and the credit (T2) are one transaction: atomicity makes both happen or neither.*
-   *Image: GeeksforGeeks*
+   Atomicity শব্দের মূলে আছে Greek শব্দ *atomos*, অর্থ "যাকে কাটা যায় না"। Transaction-কেও মাঝখান থেকে কাটা যায় না।
 
-   Why the other options are wrong:
-   - **B) Isolation** – transactions running at the same time must not see each other's half-finished changes; the result is as if they ran one after another (serially).
-   - **C) Durability** – once a transaction commits, its changes stay permanent even if the system crashes immediately afterwards (ensured by logs written to stable storage).
-   - **D) Consistency** – a transaction moves the database from one valid state to another valid state, keeping all rules (constraints, totals). In the transfer, X + Y must be 700 before and after.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   X থেকে Y-তে 100 টাকা পাঠানোর transaction:
 
-   | Property | Key phrase | Ensured by (DBMS component) |
+   ![Transfer-এর মাঝে crash হলে মোট 600 হয়; rollback করলে X = 500, Y = 200, মোট 700](images/database-atomicity-crash-rollback-0141.svg)
+   *হলুদ বাক্সে আধা কাজের বিপদ, সবুজ বাক্সে atomicity-র সমাধান।*
+
+   - **All:** X থেকে 100 কাটা আর Y-তে 100 যোগ, দুটিই হলো। ফল X = 400, Y = 300, এবার commit।
+   - **Nothing:** মাঝে crash হলো। X-এর কাটা টাকা ফেরত এলো। ফল X = 500, Y = 200, যেন কিছুই হয়নি।
+
+   এই দুটির বাইরে তৃতীয় কোনো ফল থাকতে পারে না। সেটিই **atomicity**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) Isolation একসঙ্গে চলা transaction-দের আলাদা রাখে। এটি দুর্বল হলে dirty read (commit না হওয়া data পড়া)-এর মতো সমস্যা হয়।
+   - (C) Durability commit-এর পরের কথা: জমা হওয়া পরিবর্তন crash হলেও থাকে।
+   - (D) Consistency মানে নিয়ম ঠিক থাকা। এখানে নিয়ম হলো X + Y = 700, আগে ও পরে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Property | চেনার কথা | কীভাবে রক্ষা হয় |
    |---|---|---|
-   | Atomicity | All or nothing | Transaction/recovery manager (undo log, rollback) |
-   | Consistency | Valid state → valid state, integrity constraints | Application programmer + integrity constraints |
-   | Isolation | Concurrent transactions don't interfere | Concurrency control manager (locks, 2PL, timestamps) |
-   | Durability | Committed changes survive crashes | Recovery manager (redo log, write-ahead logging) |
+   | Atomicity | all or nothing | undo log, rollback |
+   | Consistency | valid state | constraint, সঠিক program |
+   | Isolation | concurrent | lock, timestamp |
+   | Durability | permanent | redo log, backup |
 
-   - ACID term coined by Andreas Reuter and Theo Härder (1983), building on Jim Gray's work.
-   - Transaction states: Active → Partially Committed → Committed; or Active → Failed → Aborted; then Terminated.
-   - TCL commands: `COMMIT` (make permanent), `ROLLBACK` (undo), `SAVEPOINT` (partial rollback point).
-   - Problems that weak isolation allows: dirty read, non-repeatable read, phantom read, lost update.
-   - SQL isolation levels (weakest to strongest): Read Uncommitted, Read Committed, Repeatable Read, Serializable.
-   - **BASE** (Basically Available, Soft state, Eventual consistency) is the relaxed model used by many NoSQL systems, the opposite style to ACID.
-   - Write-Ahead Logging (WAL): write the log record to disk before the data change; it supports both atomicity and durability.
+   - SQL-এর চারটি isolation level, দুর্বল থেকে শক্ত: Read Uncommitted, Read Committed, Repeatable Read, Serializable।
+   - **Write-ahead logging** (data-র আগে log লেখা) atomicity ও durability দুটিকেই সাহায্য করে।
+   - ACID নামটি 1983 সালে দেন Theo Härder ও Andreas Reuter।
 
    </blockquote>
    </details>
@@ -6545,34 +8870,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (D) Durability.** Durability means that once a transaction is **committed**, its changes are saved for good. They stay in the database even if the power goes off, the server crashes or the system restarts right after the commit.
+   **সঠিক উত্তর: (D) Durability।** Commit হওয়া transaction system fail করার পরও স্থায়ী থাকবে, এই নিশ্চয়তা দেয় durability।
 
-   **What is a transaction?** A transaction is a group of database operations that must work as one unit, for example "take 500 Tk from account A and add 500 Tk to account B". A good DBMS gives every transaction four guarantees, called **ACID**.
+   **আগে বেসিকটা বুঝি**
 
-   **How the DBMS makes a commit durable.**
-   - Before it says "commit successful", the DBMS writes the changes to a **transaction log** (also called a write-ahead log or redo log) on non-volatile storage such as a hard disk or SSD.
-   - If the system crashes, the recovery manager reads the log on restart and **redoes** every committed transaction, so no committed change is lost.
-   - Changes of transactions that were **not** committed at the time of the crash are **undone** (rolled back).
+   - **Transaction:** কয়েকটি database কাজ মিলে একটি পুরো কাজ।
+   - **Commit:** transaction সফল বলে চূড়ান্ত করা।
+   - **System failure:** বিদ্যুৎ যাওয়া বা server crash করা। এতে memory-র (RAM) data মুছে যায়, disk-এর data থাকে।
+   - **Log:** disk-এ রাখা একটি খাতা, যেখানে প্রতিটি পরিবর্তন লেখা হয়।
 
-   **Simple example.** You transfer money with a mobile banking app and see "Transaction successful". One second later the bank's server loses power. When the server comes back, your transfer is still there. That is durability.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong.**
-   - **(A) Atomicity** - "all or nothing". Either every step of the transaction happens or none does. It is about a transaction that fails **halfway**, not about keeping a committed result after a crash.
-   - **(B) Consistency** - a transaction moves the database from one valid state to another valid state, obeying all rules and constraints (for example, the total money stays the same after a transfer).
-   - **(C) Isolation** - transactions running at the same time do not disturb each other; the result is as if they ran one after another.
+   একই সময়ে দুটি transaction চলছিল, এমন সময় crash হলো:
 
-   | Property | Key idea | Keyword to spot in the question |
-   |---|---|---|
-   | Atomicity | All or nothing | partially executed, rolled back, half done |
-   | Consistency | Valid state to valid state | rules, constraints, integrity |
-   | Isolation | No interference between concurrent transactions | concurrent, simultaneous, at the same time |
-   | Durability | Committed changes are permanent | committed, permanent, survive crash / power failure |
+   ![T1 crash-এর আগে commit করেছে, তাই redo হয়ে থেকে যায়; T2 commit করেনি, তাই undo হয়ে মুছে যায়](images/database-durability-redo-after-crash-0167.svg)
+   *লাল দাগটি crash-এর মুহূর্ত। তার আগে কার `COMMIT` আছে, দেখুন।*
 
-   **Remember for the exam**
-   - "Committed + permanent + system failure / crash" = **Durability**.
-   - Durability is achieved with the transaction log (write-ahead logging) and recovery (redo of committed work).
-   - The `COMMIT` command makes changes permanent; after a commit, `ROLLBACK` cannot undo them.
-   - Atomicity is handled by the recovery manager's undo; isolation by concurrency control (locking, timestamps); durability by logging and recovery.
+   - ধাপ ১: T1 crash-এর আগে commit করেছে। DBMS commit জানানোর আগেই পরিবর্তনটি log-এ লিখে রেখেছে।
+   - ধাপ ২: Server চালু হয়ে log পড়ে। T1-এর কোনো পরিবর্তন data file-এ না পৌঁছে থাকলে আবার বসায়, অর্থাৎ **redo**। এটিই **durability**।
+   - ধাপ ৩: T2 commit করেনি, তাই তার আধা কাজ মুছে ফেলে, অর্থাৎ **undo**। এটি atomicity।
+   - ধাপ ৪: প্রশ্নে বলা আছে "**once committed**, will remain **permanent**"। এটি T1-এর গল্প, তাই উত্তর Durability।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Atomicity T2-এর গল্প: শেষ না হওয়া কাজের কোনো চিহ্ন থাকবে না।
+   - (B) Consistency বলে data এক সঠিক অবস্থা থেকে আরেক সঠিক অবস্থায় যাবে।
+   - (C) Isolation বলে T1 ও T2 একসঙ্গে চললেও একে অপরের আধা কাজ দেখবে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Committed + failure = Durability**; **uncommitted + failure = Atomicity**।
+   - Committed হলে redo, uncommitted হলে undo।
+   - আগে log, পরে data: এই নিয়মের নাম **write-ahead logging (WAL)**।
+   - Disk নিজেই নষ্ট হলে log-এ কাজ না-ও হতে পারে, তখন আলাদা জায়গার **backup** লাগে।
 
    </blockquote>
    </details>
@@ -6591,25 +8921,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Foreign key.** A foreign key is a column (or set of columns) in one table that refers to the primary key of another table.
+   **সঠিক উত্তর: (b) Foreign key।** যে column আরেকটি table-এর primary key-কে নির্দেশ করে, তার নাম foreign key।
 
-   A foreign key creates a link between two tables. The table that holds the primary key is the *parent* (referenced) table. The table that holds the foreign key is the *child* (referencing) table. Every foreign key value must either match an existing primary key value in the parent table or be NULL. This rule is called *referential integrity*.
+   **আগে বেসিকটা বুঝি**
 
-   ![Two tables: department_info with primary key dept_ID, and employee_info whose dept_id column is a foreign key referring to it](images/database-foreign-key-example.webp)
-   *Figure: dept_id in employee_info is a foreign key that refers to the primary key dept_ID of department_info. Source: GeeksforGeeks.*
+   - **Table:** row আর column-এ সাজানো data।
+   - **Primary key (PK):** যে column দিয়ে নিজের table-এর প্রতিটি row আলাদা করে চেনা যায়। এর মান দুবার আসে না, ফাঁকাও থাকে না।
+   - **Foreign key (FK):** এক table-এর এমন column, যার মান আসে **অন্য** table-এর primary key থেকে। "Foreign" মানে বাইরের।
 
-   **Why the other options are wrong:**
+   ![Employee table-এর dept_id foreign key হিসেবে Department table-এর primary key dept_id-কে দেখায়](images/database-foreign-key-employee-department-0168.svg)
+   *তীর ধরে দেখুন: Rahim-এর dept_id 10, আর Department-এ 10 মানে IT।*
 
-   - **(a) Candidate key** - any minimal set of columns that can uniquely identify a row *in its own table*.
-   - **(c) Super key** - any set of columns that uniquely identifies a row (it may have extra columns).
-   - **(d) Composite key** - a key made of two or more columns.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
+   - ধাপ ১: `Department.dept_id` নিজের table-এর primary key।
+   - ধাপ ২: `Employee.dept_id` সেই মানগুলোই ব্যবহার করে। 10 দেখে আমরা Department table-এ গিয়ে জানি, Rahim IT-তে কাজ করেন।
+   - ধাপ ৩: প্রশ্নের কথাও তাই: "refers to the primary key of another table"। অর্থাৎ **foreign key**।
 
-   - A foreign key **can** have duplicate values and **can** be NULL (unless declared NOT NULL).
-   - A table can have many foreign keys but only one primary key.
-   - A foreign key can refer to its own table (self-reference), e.g. `manager_id -> employee.emp_id`.
-   - `ON DELETE CASCADE` deletes child rows when the parent row is deleted.
+   যে table নির্দেশ করে (`Employee`) তাকে বলে **child**, আর যাকে নির্দেশ করে (`Department`) তাকে বলে **parent**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Candidate key নিজের table-এর row আলাদা করতে পারে, তাই primary key হওয়ার যোগ্য। অন্য table-এর সঙ্গে এর সম্পর্ক নেই।
+   - (c) Super key-ও নিজের table-এর row আলাদা করে, তবে এতে বাড়তি column থাকতে পারে।
+   - (d) Composite key মানে একাধিক column মিলে তৈরি key।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Foreign key-তে একই মান **বারবার আসতে পারে**, আর `NOT NULL` না দিলে **NULL-ও হতে পারে**।
+   - একটি table-এ primary key একটি, foreign key অনেকগুলো হতে পারে।
+   - Foreign key নিজের table-কেও নির্দেশ করতে পারে, যেমন `manager_id` থেকে একই table-এর `emp_id`।
+   - `ON DELETE CASCADE` দিলে parent row মুছলে তার child row-গুলোও মুছে যায়।
+   - Child-এর মান parent-এ থাকতেই হবে (বা NULL), এই নিয়মের নাম **referential integrity**।
 
    </blockquote>
    </details>
@@ -6626,26 +8969,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Primary Key.** A primary key is the column (or set of columns) chosen to uniquely identify every record in a table.
+   **সঠিক উত্তর: (b) Primary Key।** Table-এর প্রতিটি record-কে আলাদা করে চেনার জন্য যে key ঠিক করা হয়, সেটিই primary key।
 
-   A primary key has two rules: its values must be **unique**, and it can **never be NULL**. Because of this, no two rows can have the same primary key, so each record can be found exactly. For example, `student_id` in a `Student` table is a good primary key, while `name` is not, because two students may share a name.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
+   - **Record:** table-এর একটি row, যেমন একজন student-এর সব তথ্য।
+   - **Uniquely identify:** এমনভাবে চেনা, যাতে ঠিক একজনকেই পাওয়া যায়, দুজনকে নয়।
 
-   - **(a) Foreign Key** - links to another table's primary key. Its values can repeat, so it does not identify a record in its own table.
-   - **(c) Candidate Key** - also unique, but it is only a *candidate*. The one actually used to identify records is the primary key.
-   - **(d) Composite Key** - just means a key made of more than one column; it describes the shape of a key, not its role.
+   | student_id | name | city |
+   |---|---|---|
+   | 101 | Rahim | Dhaka |
+   | 102 | Rahim | Khulna |
+   | 103 | Salma | Dhaka |
 
-   **Remember for the exam:**
+   "Rahim-এর তথ্য দাও" বললে দুজন আসে। "101-এর তথ্য দাও" বললে একজনই আসে।
 
-   | Key | Unique? | NULL allowed? | How many per table |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: `name` দিয়ে চেনা যায় না, কারণ Rahim দুজন। `city` দিয়েও না, Dhaka-তে দুজন।
+   - ধাপ ২: `student_id` প্রতিটি row-তে আলাদা, আর কারও ঘর ফাঁকা নেই।
+   - ধাপ ৩: তাই `student_id`-কে **primary key** করা হয়। এর দুটি শর্ত: মান **unique** হবে, আর **NULL** (ফাঁকা) হবে না।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Foreign key অন্য table-এর primary key-কে নির্দেশ করে। এর মান বারবার আসতে পারে, তাই নিজের record আলাদা করে চেনা যায় না।
+   - (c) Candidate key-ও row আলাদা করতে পারে, তাই এটি সবচেয়ে কাছের ফাঁদ। তবে এটি প্রার্থী মাত্র; প্রার্থীদের মধ্যে যাকে বেছে নিয়ে **ব্যবহার করা হয়** (is used), সে-ই primary key।
+   - (d) Composite key মানে একাধিক column মিলে একটি key। এটি key-এর গঠন বলে, কাজ নয়। Primary key নিজেও composite হতে পারে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Key | মান আলাদা? | NULL চলে? | এক table-এ কয়টি |
    |---|---|---|---|
-   | Primary key | Yes | No | Exactly one |
-   | Candidate key | Yes | No | One or more |
-   | Unique key | Yes | Yes (usually) | Many |
-   | Foreign key | No | Yes | Many |
+   | Primary key | হ্যাঁ | না | 1টি |
+   | Unique key | হ্যাঁ | হ্যাঁ | একাধিক হতে পারে |
+   | Foreign key | দরকার নেই | হ্যাঁ | একাধিক হতে পারে |
 
-   - Primary key = **unique + NOT NULL**. Most DBMSs build an index on it automatically.
+   - Primary key = **UNIQUE + NOT NULL**।
+   - Primary key একটিই, তবে সেটি একাধিক column মিলেও হতে পারে।
 
    </blockquote>
    </details>
@@ -6662,29 +9022,50 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) A field that links one table to another by referencing the primary key of the other table.** That is exactly what a foreign key is.
+   **সঠিক উত্তর: (b) A field that links one table to another by referencing the primary key of the other table.** বাংলায়: যে field অন্য table-এর primary key উল্লেখ করে দুই table-কে যুক্ত করে, সেটিই foreign key।
 
-   In a relational database, data is split into several tables. A foreign key is how one table points to a row in another table. For example, an `Orders` table has a `customer_id` column that refers to `Customers.customer_id`. The DBMS checks that every `customer_id` in `Orders` really exists in `Customers` (or is NULL). This check is called *referential integrity*.
+   **আগে বেসিকটা বুঝি**
+
+   প্রশ্নের শুরুতে ছাপার ভুল আছে। "In a relational, A database" আসলে হবে "In a relational database"।
+
+   - **Relational database:** data কয়েকটি আলাদা table-এ থাকে, আর table-গুলো একে অপরের সঙ্গে যুক্ত থাকে।
+   - **Field:** table-এর column।
+   - **Primary key:** যে field নিজের table-এর প্রতিটি record (row) আলাদা করে চেনায়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   একটি দোকানের দুটি table ভাবুন:
 
    ```sql
+   CREATE TABLE Customers (
+     customer_id INT PRIMARY KEY,
+     name        VARCHAR(50)
+   );
    CREATE TABLE Orders (
      order_id    INT PRIMARY KEY,
-     customer_id INT REFERENCES Customers(customer_id)
+     customer_id INT,
+     FOREIGN KEY (customer_id) REFERENCES Customers(customer_id)
    );
    ```
 
-   **Why the other options are wrong:**
+   - ধাপ ১: `Customers`-এ `customer_id` হলো primary key।
+   - ধাপ ২: `Orders`-এ আবার `customer_id` আছে। এটি বলে, order-টি কোন customer-এর।
+   - ধাপ ৩: `REFERENCES Customers(customer_id)` মানে "এই মান ওই table-এর primary key থেকে আসবে"। ঠিক এই কাজের field-ই **foreign key**।
 
-   - **(a)** A field that uniquely identifies a record in its own table is a **primary key**, not a foreign key.
-   - **(c)** A field that stores calculated results is a **derived / computed attribute**.
-   - **(d)** A field that stores non-key data is a **non-key (non-prime) attribute**.
+   এখন `Customers`-এ 5 নম্বর customer না থাকলে `Orders`-এ 5 লেখা যাবে না।
 
-   **Remember for the exam:**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - Foreign key lives in the **child** (referencing) table; the primary key it points to is in the **parent** (referenced) table.
-   - Foreign key values may repeat and may be NULL.
-   - It is the tool used to represent one-to-many and many-to-many relationships.
-   - Referential actions: `ON DELETE CASCADE`, `ON DELETE SET NULL`, `ON UPDATE CASCADE`.
+   - (a) নিজের table-এর record আলাদা করে চেনায় যে field, সেটি **primary key**।
+   - (c) হিসাব করে পাওয়া ফল রাখে **computed (derived)** field, যেমন price × quantity।
+   - (d) Key নয় এমন সাধারণ তথ্য রাখে **non-key attribute**, যেমন `name`।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - SQL-এ foreign key চেনার শব্দ: `FOREIGN KEY` আর `REFERENCES`।
+   - Foreign key থাকে **child** table-এ (`Orders`), আর নির্দেশ করে **parent** table-কে (`Customers`)।
+   - দুই table-এ column-এর নাম এক হওয়া জরুরি নয়, তবে data type মিলতে হয়।
+   - Parent row মুছলে কী হবে, তা ঠিক করে `ON DELETE CASCADE` (child-ও মুছবে) বা `ON DELETE SET NULL` (child-এ NULL বসবে)।
 
    </blockquote>
    </details>
@@ -6701,23 +9082,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Foreign key.** A foreign key links one table to another by holding values of the other table's primary key.
+   **সঠিক উত্তর: (c) Foreign key।** এক table-কে আরেক table-এর সঙ্গে জোড়ে foreign key।
 
-   Relational databases keep related data in separate tables to avoid repetition. To connect them, the child table stores a copy of the parent's key value. For example, `Employee.dept_id` stores a value from `Department.dept_id`. With this link, a `JOIN` can bring the employee and department data back together.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
+   **Key** মানে এমন column (বা কয়েকটি column), যা দিয়ে row চেনা বা table জোড়া যায়। সব তথ্য এক table-এ রাখলে একই কথা বারবার লিখতে হয়, তাই data কয়েকটি table-এ ভাগ করা থাকে। কিন্তু ভাগ করলে আবার জোড়ার উপায়ও চাই।
 
-   - **(a) Primary key** - identifies each row *within its own table*. It is the target of a link, not the link itself.
-   - **(b) Candidate key** - any column set that could serve as the primary key; it does not refer to another table.
-   - **(d) Composite key** - a key made from two or more columns; it says nothing about linking.
+   `Teacher` table:
 
-   **Remember for the exam:**
+   | teacher_id | name |
+   |---|---|
+   | 1 | Karim |
+   | 2 | Salma |
 
-   - Primary key = "who am I" (identity inside the table).
-   - Foreign key = "who do I belong to" (link to another table).
-   - Referential integrity: a foreign key value must match a parent primary key value or be NULL.
-   - In a one-to-many relationship, the foreign key goes on the **many** side.
-   - A many-to-many relationship needs a third (junction) table holding two foreign keys.
+   `Course` table:
+
+   | course_id | title | teacher_id |
+   |---|---|---|
+   | 51 | DBMS | 1 |
+   | 52 | OS | 2 |
+   | 53 | Networks | 1 |
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: DBMS কে পড়ান? `Course` table-এ নাম নেই, আছে `teacher_id = 1`।
+   - ধাপ ২: `Teacher` table-এ 1 মানে Karim। উত্তর পাওয়া গেল।
+   - ধাপ ৩: দুই table-এর মাঝের এই সেতু হলো `Course.teacher_id`, অর্থাৎ **foreign key**। Query-তে দুই table একসঙ্গে দেখতে এটি দিয়েই সাধারণত `JOIN` করা হয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Primary key নিজের table-এর row চেনায়, যেমন `Teacher.teacher_id`। সেতুর অন্য প্রান্তে এটি থাকে, কিন্তু জোড়ার কাজটি যে key-র পরিচয়, সেটি foreign key।
+   - (b) Candidate key primary key হওয়ার যোগ্য প্রার্থী, নিজের table-এর ভেতরেই এর কাজ।
+   - (d) Composite key মানে একাধিক column মিলে তৈরি key, জোড়ার কথা এতে নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Primary key বলে "আমি কে", foreign key বলে "আমি কার সঙ্গে যুক্ত"।
+   - **One-to-many** সম্পর্কে foreign key থাকে **many** দিকে। একজন teacher-এর অনেক course, তাই key-টি `Course`-এ।
+   - **Many-to-many** সম্পর্কে (অনেক student, অনেক course) মাঝে তৃতীয় একটি table লাগে, যাতে দুটি foreign key থাকে।
 
    </blockquote>
    </details>
@@ -6734,23 +9136,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) None of the above.** None of the given fields is guaranteed to be different for every patient, so none can be the primary key.
+   **সঠিক উত্তর: (d) None of the above।** Name, ভর্তির তারিখ বা রোগ, কোনোটিই প্রতিটি patient-এর জন্য আলাদা হবে এমন নিশ্চয়তা নেই।
 
-   A *primary key* must be **unique** for every row and must **never be NULL**. Check each choice:
+   **আগে বেসিকটা বুঝি**
 
-   - **(a) Name** - two patients can have the same name, e.g. two "Rahim Uddin".
-   - **(b) Date of admission** - many patients are admitted on the same day.
-   - **(c) Disease** - many patients can have the same disease.
+   **Primary key** হলো যে column দিয়ে প্রতিটি row নিশ্চিতভাবে আলাদা করা যায়। এর দুটি শর্ত:
 
-   Room number and bed number fail too: a bed is reused by a new patient after the old one leaves. So the right design is to add a new attribute such as `patient_id` (a *surrogate key*), which the hospital gives to each patient and which never repeats.
+   - মান **unique**: দুটি row-তে কখনো একই হবে না।
+   - মান **NULL নয়**: কখনো ফাঁকা থাকবে না।
 
-   **Remember for the exam:**
+   খেয়াল করুন, আজ মিলছে না বললে হবে না। ভবিষ্যতেও যেন কখনো না মেলে।
 
-   - A good primary key is **unique**, **not NULL**, **stable** (does not change) and preferably **small**.
-   - **Natural key** - a real-world value that is unique, e.g. NID number.
-   - **Surrogate key** - an artificial value such as an auto-increment ID, used when no natural key is safe.
-   - A **composite key** (two or more columns together) can also be a primary key if the combination is always unique.
-   - Names, dates and categories (like disease) are almost never safe primary keys.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   Hospital-এর file-এ কয়েকজন patient:
+
+   | name | disease | admission date | room | bed |
+   |---|---|---|---|---|
+   | Rahim | Dengue | 5 June | 201 | 3 |
+   | Rahim | Fever | 5 June | 202 | 1 |
+   | Salma | Dengue | 9 June | 201 | 3 |
+
+   - ধাপ ১: `name` দেখুন। Rahim দুজন, তাই চলবে না।
+   - ধাপ ২: `admission date` দেখুন। 5 June-এ দুজন ভর্তি।
+   - ধাপ ৩: `disease` দেখুন। Dengue দুজনের।
+   - ধাপ ৪: room আর bed-ও নিরাপদ নয়। প্রথম Rahim চলে যাওয়ার পর সেই 201 নম্বর room-এর 3 নম্বর bed Salma পেয়েছেন।
+   - ধাপ ৫: দেওয়া তিনটি অপশনের একটিও শর্ত মানে না, তাই **None of the above**।
+
+   ভালো নকশায় hospital প্রতিটি patient-কে একটি আলাদা নম্বর দেয়, যেমন `patient_id`। সেটিই হবে primary key।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Name: একই নামের অনেক মানুষ থাকে।
+   - (b) Date of admission: এক দিনে অনেকে ভর্তি হন।
+   - (c) Disease: একই রোগ অনেকের হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ভালো primary key: **unique, NULL নয়, সহজে বদলায় না, ছোট**।
+   - **Natural key:** বাস্তবেই আছে এমন আলাদা মান, যেমন NID নম্বর।
+   - **Surrogate key:** শুধু চেনার জন্য বানানো নম্বর, যেমন `patient_id`।
+   - নাম, তারিখ, শহর বা রোগ জাতীয় column সাধারণত primary key হওয়ার যোগ্য নয়।
 
    </blockquote>
    </details>
@@ -6767,25 +9193,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Candidate key.** A candidate key is a *minimal* super key: it identifies each row uniquely, and if you remove any attribute from it, it no longer does.
+   **সঠিক উত্তর: (d) Candidate key।** যে super key থেকে একটি column-ও বাদ দেওয়া যায় না, সেটিই candidate key।
 
-   A *super key* is any set of attributes that uniquely identifies a row. It may contain extra, unnecessary attributes. Example: in `Student(roll, name, phone)`, the sets `{roll}`, `{roll, name}` and `{roll, name, phone}` are all super keys. Only `{roll}` is minimal, because nothing can be removed from it. So `{roll}` is a candidate key. If `phone` is also unique, `{phone}` is another candidate key.
+   **আগে বেসিকটা বুঝি**
 
-   ![Nested ovals: Super Key outermost, Candidate Key inside it, Primary Key innermost](images/database-super-candidate-primary-key.jpg)
-   *Figure: Every primary key is a candidate key, and every candidate key is a super key. Source: GeeksforGeeks.*
+   ধরুন table-টি `Student(roll, name, phone)`। প্রত্যেকের `roll` আলাদা, `phone`-ও আলাদা, কিন্তু `name` মিলতে পারে।
 
-   **Why the other options are wrong:**
+   - **Super key:** এক বা একাধিক column-এর যে দল দিয়ে প্রতিটি row আলাদা করা যায়। বাড়তি column থাকলেও ক্ষতি নেই।
+   - **Minimal:** যাতে একটিও বাড়তি column নেই। যেকোনো একটি বাদ দিলেই row আর আলাদা করা যায় না।
 
-   - **(a) Primary key** - it is one candidate key that the designer picks. It is minimal too, but the name for "minimal super key" is candidate key.
-   - **(b) Secondary key** - a non-unique attribute used for searching, e.g. `city`.
-   - **(c) Foreign key** - refers to another table's key; it need not be unique.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
+   প্রতিটি দল পরীক্ষা করি:
 
-   - Super key ⊇ Candidate key ⊇ Primary key.
-   - Candidate keys **not** chosen as primary are called **alternate keys**.
-   - Attributes that belong to any candidate key are **prime attributes**.
-   - A relation with n attributes has at most $2^n - 1$ super keys.
+   | Column-এর দল | Row আলাদা করে? | বাড়তি আছে? | কী হলো |
+   |---|---|---|---|
+   | `{roll, name}` | হ্যাঁ | হ্যাঁ, name | শুধু super key |
+   | `{roll}` | হ্যাঁ | না | candidate key |
+   | `{phone}` | হ্যাঁ | না | candidate key |
+   | `{name}` | না | | কোনো key নয় |
+
+   ![সবচেয়ে বাইরে super key, তার ভেতরে candidate key, সবচেয়ে ভেতরে primary key](images/database-super-candidate-primary-nested-0173.svg)
+   *বাইরে থেকে ভেতরে যান: প্রতি ধাপে শর্ত কড়া হচ্ছে।*
+
+   - ধাপ ১: Super key থেকে বাড়তি column ফেলে দিলে থাকে minimal super key।
+   - ধাপ ২: উপরের table-এ সেগুলো `{roll}` আর `{phone}`, অর্থাৎ **candidate key**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Primary key-ও minimal, তবে এটি candidate key-দের মধ্যে **বেছে নেওয়া একটি**। "Minimal super key" হলো পুরো দলটির সংজ্ঞা, তাই উত্তর candidate key।
+   - (b) Secondary key সাধারণত খোঁজার সুবিধার জন্য ব্যবহৃত column, যেমন `city`। কোনো কোনো বইয়ে বেছে না নেওয়া candidate key-কেও এই নামে ডাকা হয়।
+   - (c) Foreign key অন্য table-এর key-কে নির্দেশ করে, নিজের row আলাদা করা এর কাজ নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - সব primary key একটি candidate key, সব candidate key একটি super key। উল্টোটা সত্যি নয়।
+   - বেছে না নেওয়া candidate key-র নাম **alternate key**।
+   - কোনো candidate key-র অংশ এমন column-কে বলে **prime attribute**।
+   - Minimal মানে সবচেয়ে কম column নয়, মানে **বাড়তি column নেই**। দুই column-এর candidate key-ও হতে পারে।
+   - n টি column-এর table-এ super key সর্বোচ্চ $2^n - 1$ টি।
 
    </blockquote>
    </details>
@@ -6802,38 +9248,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Must be unique.** A primary key identifies each row of a table, so no two rows can have the same primary key value.
+   **সঠিক উত্তর: (c) Must be unique।** Primary key দিয়ে প্রতিটি row চেনা হয়, তাই এর মান দুটি row-তে একই হতে পারে না।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   A *primary key* is the column (or set of columns) chosen to identify every row of a table on its own. For example, `student_id` in a `Student` table. To do this job it must follow two rules:
+   **Primary key** হলো table-এর সেই column (বা কয়েকটি column), যা দিয়ে একটি row-কে বাকি সব row থেকে আলাদা করা হয়। মানুষের বেলায় যেমন NID নম্বর: নাম মিলতে পারে, NID মেলে না।
 
-   - **Unique** — no two rows can share the same value.
-   - **NOT NULL** — every row must have a value; an empty key cannot identify anything.
+   এই কাজ করতে তার দুটি গুণ লাগে:
 
-   The DBMS enforces both rules automatically. If you try to insert a duplicate or NULL key, the insert is rejected. This rule is called *entity integrity*.
+   - **Unique:** একই মান দুবার আসবে না।
+   - **NOT NULL:** ঘর ফাঁকা থাকবে না। **NULL** মানে "মান জানা নেই"।
 
-   ![Diagram showing that every candidate key is a super key and the primary key is the one candidate key chosen](images/database-super-candidate-primary-key.jpg)
-   *Figure: Super key, candidate key and primary key. Source: GeeksforGeeks.*
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong**
+   ```sql
+   CREATE TABLE Student (
+     student_id INT PRIMARY KEY,
+     name       VARCHAR(50)
+   );
+   INSERT INTO Student VALUES (1, 'Rahim');     -- ঢুকল
+   INSERT INTO Student VALUES (1, 'Karim');     -- error: 1 আগেই আছে
+   INSERT INTO Student VALUES (NULL, 'Salma');  -- error: NULL চলে না
+   ```
 
-   - (a) Can have duplicate values — duplicates would make two rows look the same, so this breaks the key's job.
-   - (b) Can be NULL — a primary key column is always NOT NULL.
-   - (d) Can store multiple values — a key cell must hold one atomic value (1NF).
+   - ধাপ ১: দ্বিতীয় `INSERT` আটকাল, কারণ 1 দুবার এলে "1 নম্বর student কে?" প্রশ্নের দুটি উত্তর হতো।
+   - ধাপ ২: তৃতীয়টি আটকাল, কারণ পরিচয় ছাড়া row চেনা যায় না।
+   - ধাপ ৩: অপশনে প্রথম গুণটি আছে: **Must be unique**।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Key | Unique? | NULL allowed? | How many per table |
-   |---|---|---|---|
-   | Primary key | yes | no | only one |
-   | Candidate key | yes | no | one or more |
-   | Unique key | yes | yes (usually one NULL) | many |
-   | Foreign key | no | yes | many |
+   - (a) Duplicate মানে একই মান আবার আসা। সেটিই নিষেধ, উদাহরণের দ্বিতীয় `INSERT` দেখুন।
+   - (b) NULL-ও নিষেধ, তৃতীয় `INSERT` দেখুন।
+   - (d) এক ঘরে একটিই মান থাকে। "1, 2" একসঙ্গে লিখে রাখা যায় না।
 
-   - A primary key made of two or more columns is a *composite key*.
-   - A *super key* is any set of columns that identifies a row; a minimal super key is a *candidate key*.
-   - A foreign key in one table refers to the primary key of another table.
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Primary key = **UNIQUE + NOT NULL**।
+   - Primary key কখনো NULL হবে না, এই নিয়মের নাম **entity integrity**।
+   - এক table-এ primary key **একটিই**, তবে সেটি কয়েকটি column মিলেও হতে পারে (**composite key**)। তখন column-গুলোর **জোড়া** unique হতে হয়, আলাদা করে প্রতিটি নয়।
+   - `UNIQUE` constraint-ও duplicate আটকায়, কিন্তু সেখানে NULL রাখা যায়।
 
    </blockquote>
    </details>
@@ -6850,28 +9303,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Primary.** The candidate key that the database designer picks to identify rows is called the primary key.
+   **সঠিক উত্তর: (খ) Primary।** কয়েকটি candidate key-র মধ্যে designer যেটি বেছে নেন, সেটিই primary key।
 
-   A table may have several *candidate keys*. Each one is a minimal set of attributes that uniquely identifies a row. For example, in `Employee(emp_id, nid, email, name)`, the columns `emp_id`, `nid` and `email` are all unique, so all three are candidate keys. The designer chooses one of them, usually the shortest and most stable, such as `emp_id`. That chosen key is the **primary key**. The others become **alternate keys**.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
+   **Candidate key** মানে এমন column (বা column-এর দল), যা দিয়ে প্রতিটি row আলাদা করা যায় এবং যাতে বাড়তি কোনো column নেই। এক table-এ এমন key কয়েকটি থাকতে পারে।
 
-   - **(ক) Candidate** - this is the whole group the choice is made *from*, not the chosen one.
-   - **(গ) Super** - any set that identifies rows uniquely, even with extra attributes; it is not "selected" by the designer.
-   - **(ঘ) Foreign** - a column that refers to the primary key of another table.
+   নির্বাচনের সঙ্গে মেলান। Candidate মানে প্রার্থী। প্রার্থী অনেকে, কিন্তু জেতেন একজন।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Key | Definition |
+   Table: `Employee(emp_id, nid, email, name)`
+
+   | Column | প্রতিটি row-তে আলাদা? | Candidate key? |
+   |---|---|---|
+   | `emp_id` | হ্যাঁ | হ্যাঁ |
+   | `nid` | হ্যাঁ | হ্যাঁ |
+   | `email` | হ্যাঁ | হ্যাঁ |
+   | `name` | না | না |
+
+   - ধাপ ১: প্রার্থী তিনটি: `emp_id`, `nid`, `email`।
+   - ধাপ ২: Designer একটি বাছেন। `email` বদলাতে পারে, `nid` লম্বা। `emp_id` ছোট, আর সাধারণত বদলায় না।
+   - ধাপ ৩: তাই `emp_id` বাছা হলো। প্রশ্নের "selected from the sets of candidate keys" মানে এটিই, নাম **primary key**।
+   - ধাপ ৪: না জেতা দুজন, `nid` আর `email`, হলো **alternate key**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) Candidate হলো প্রার্থীদের পুরো দল, যেখান **থেকে** বাছা হয়। বাছা key-টির নাম চাওয়া হয়েছে।
+   - (গ) Super key যেকোনো দল যা row আলাদা করে, বাড়তি column সহও। যেমন `{emp_id, name}`।
+   - (ঘ) Foreign key অন্য table-এর primary key-কে নির্দেশ করে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | নাম | এক কথায় |
    |---|---|
-   | Super key | Any attribute set that identifies a row uniquely |
-   | Candidate key | Minimal super key |
-   | Primary key | The candidate key chosen by the designer |
-   | Alternate key | Candidate keys not chosen as primary |
-   | Composite key | A key with two or more attributes |
-   | Foreign key | Refers to the primary key of another table |
+   | Super key | row আলাদা করে, বাড়তি চলবে |
+   | Candidate key | row আলাদা করে, বাড়তি নেই |
+   | Primary key | বেছে নেওয়া candidate key |
+   | Alternate key | বাছা হয়নি এমন candidate key |
 
-   - Only one primary key per table; it is unique and NOT NULL.
+   - Candidate key n টি হলে alternate key হয় n − 1 টি। এখানে 3 − 1 = 2টি।
 
    </blockquote>
    </details>
@@ -6888,27 +9359,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Primary keys.** A primary key constraint makes every row's key value unique and not NULL, so two identical rows can never be stored.
+   **সঠিক উত্তর: (খ) Primary keys।** Primary key প্রতিটি row-তে আলাদা একটি মান রাখতে বাধ্য করে, তাই হুবহু একই row দুবার ঢুকতে পারে না।
 
-   A *duplicate row* is a row that is the same as another row in every column. If a table has a primary key, each row must have a different key value. Since two rows already differ in the key, they can never be full duplicates. The primary key also forbids NULL, so there is no loophole.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
+   - **Constraint:** table-এর উপর বসানো নিয়ম। নিয়ম ভাঙলে DBMS data নেয় না।
+   - **Duplicate row:** এমন দুটি row, যাদের **সব** column-এর মান একই।
+   - **NULL:** ঘরে মান নেই বা জানা নেই।
+   - **Primary key constraint:** ওই column-এর মান আলাদা হবে, আর NULL হবে না।
 
-   - **(গ) Unique keys** - a UNIQUE constraint also stops repeated values in its column, which is why this is a tempting choice. But it usually allows NULL. Two rows with NULL in the unique column and the same values elsewhere can both be stored. So it does not fully guarantee "no duplicate rows". Standard answer keys for this question give primary key.
-   - **(ক) Foreign keys** - foreign key values are allowed to repeat; they only check that a value exists in the parent table.
-   - **(ঘ) Candidate keys** - a design idea (a possible key), not a table constraint you declare in SQL. The one you declare is the primary key.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
+   (খ) আর (গ), দুটিই মানের পুনরাবৃত্তি আটকায়। তাই তফাতটা দেখি। ধরুন `email`-এ শুধু `UNIQUE` দেওয়া, কোনো primary key নেই:
 
-   | Constraint | Stops duplicates? | NULL allowed? | Per table |
-   |---|---|---|---|
-   | `PRIMARY KEY` | Yes | No | One |
-   | `UNIQUE` | Yes (in its column) | Yes | Many |
-   | `FOREIGN KEY` | No | Yes | Many |
-   | `NOT NULL` | No | No | Many |
-   | `CHECK` | No | - | Many |
+   | email | name |
+   |---|---|
+   | NULL | Rahim |
+   | NULL | Rahim |
 
-   - Primary key = UNIQUE + NOT NULL. Entity integrity rule: the primary key can never be NULL.
+   - ধাপ ১: PostgreSQL, MySQL-এর মতো অনেক DBMS দুটি NULL-কে "একই মান" ধরে না। তাই `UNIQUE` থাকলেও উপরের দুটি row-ই ঢুকে যায়।
+   - ধাপ ২: ফলে duplicate row তৈরি হলো। অর্থাৎ `UNIQUE`-এ একটি ফাঁক আছে।
+   - ধাপ ৩: **Primary key**-তে NULL নিষেধ, তাই এই ফাঁক নেই। দুটি row-র অন্তত key-র মান আলাদা হবেই, কাজেই হুবহু এক হতে পারে না।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) Foreign key শুধু দেখে মানটি অন্য table-এ আছে কি না। একই মান বারবার আসতে পারে।
+   - (গ) Unique key মান আলাদা রাখে, তাই এটি সবচেয়ে কাছের অপশন। কিন্তু NULL চলে বলে নিশ্চয়তা পূর্ণ নয়। এ ধরনের প্রশ্নে primary key-কেই উত্তর ধরা হয়।
+   - (ঘ) Candidate key নকশার ধারণা। SQL-এ `CANDIDATE KEY` নামে কোনো constraint লেখা যায় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Constraint | একই মান আটকায়? | NULL চলে? |
+   |---|---|---|
+   | `PRIMARY KEY` | হ্যাঁ | না |
+   | `UNIQUE` | হ্যাঁ | হ্যাঁ |
+   | `FOREIGN KEY` | না | হ্যাঁ |
+   | `NOT NULL` | না | না |
+
+   - SQL Server-এ `UNIQUE` column-এ NULL রাখা যায় মাত্র **একটি**।
+   - এক table-এ `PRIMARY KEY` একটি, `UNIQUE` একাধিক হতে পারে।
 
    </blockquote>
    </details>
@@ -6925,26 +9414,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Referential constraint.** Referential integrity is a kind of integrity *constraint* - the rule that every foreign key value must match an existing primary key value in the referenced table, or be NULL.
+   **সঠিক উত্তর: (d) Referential constraint।** Referential integrity হলো দুই table-এর সম্পর্ক ঠিক রাখার একটি নিয়ম, আর database-এ নিয়মকে বলে constraint।
 
-   An *integrity constraint* is a rule the DBMS enforces to keep data correct. Referential integrity is the rule between two tables. Suppose `Employee.dept_id` refers to `Department.dept_id`. Then you cannot insert an employee with `dept_id = 99` if department 99 does not exist. You also cannot delete a department that still has employees, unless an action such as `ON DELETE CASCADE` is defined. This rule is also called a *referential integrity constraint* or *foreign key constraint*.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
+   - **Constraint:** data-র উপর বসানো নিয়ম। নিয়ম না মানলে DBMS data নেয় না।
+   - **Integrity:** data সঠিক ও গরমিলহীন থাকা।
+   - **Primary key:** যে column নিজের table-এর প্রতিটি row আলাদা করে।
+   - **Foreign key:** যে column অন্য table-এর primary key-কে নির্দেশ (refer) করে।
 
-   - **(a) Foreign key** - the foreign key is the *tool* (the column) that the constraint is declared on, not the kind of rule itself.
-   - **(b) Primary key** - the primary key enforces *entity integrity* (unique, not NULL), a different rule.
-   - **(c) Assertion** - an assertion is a general SQL rule (`CREATE ASSERTION`) that can check any condition across tables. It is not the specific form of referential integrity.
+   "Refer" থেকেই **referential**। অর্থাৎ যাকে নির্দেশ করা হচ্ছে, সে যেন সত্যিই থাকে।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Integrity rule | Enforced by | Meaning |
-   |---|---|---|
-   | Domain constraint | Data type, `CHECK` | Values come from the allowed set |
-   | Entity integrity | Primary key | Primary key is unique and never NULL |
-   | Referential integrity | Foreign key | Foreign key matches a parent key or is NULL |
-   | Key constraint | `UNIQUE`, primary key | No two rows share a key value |
+   ![Department-এ 10 ও 20 আছে; Employee-তে dept_id 10 ও NULL ঢোকে, 99 বাতিল হয়](images/database-referential-constraint-insert-0177.svg)
+   *লাল বাক্সটি দেখুন: 99 নম্বর department নেই, তাই row-টি বাতিল।*
 
-   - Actions on violation: `CASCADE`, `SET NULL`, `SET DEFAULT`, `RESTRICT` / `NO ACTION`.
+   - ধাপ ১: `Employee.dept_id` একটি foreign key, এটি `Department.dept_id`-কে নির্দেশ করে।
+   - ধাপ ২: 99 নামে কোনো department নেই। Row-টি ঢুকতে দিলে Karim এমন জায়গায় কাজ করতেন, যার অস্তিত্ব নেই।
+   - ধাপ ৩: DBMS এটি আটকায়। এই নিয়মের নাম **referential constraint**, আর নিয়ম মানা থাকলে যে সঠিক অবস্থা থাকে তা **referential integrity**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Foreign key হলো সেই column, যার উপর নিয়মটি বসে। এটি হাতিয়ার, নিয়মের ধরন নয়।
+   - (b) Primary key আরেকটি নিয়ম রক্ষা করে, নাম **entity integrity**: key কখনো NULL হবে না।
+   - (c) **Assertion** মানে এমন শর্ত, যা database-এ সব সময় সত্য থাকতে হবে। কিছু বইয়ে referential integrity-কে assertion-এর একটি **বিশেষ রূপ** বলা হয়েছে, তাই এই অপশন নিয়ে বিতর্ক আছে। এখানে উত্তর ধরা হয়েছে সরাসরি নামটি, referential constraint।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Integrity | কী দেখে |
+   |---|---|
+   | Domain | মান ঠিক ধরনের কি না, যেমন age সংখ্যা হবে |
+   | Entity | primary key NULL নয় |
+   | Referential | foreign key-র মান parent-এ আছে, অথবা NULL |
+
+   - "Domain constraint, functional dependency ও referential integrity কিসের special form?" এমন প্রশ্নের প্রচলিত উত্তর **Assertion**। দুটি প্রশ্ন আলাদা করে চিনুন।
+   - Parent row মুছতে গেলে কী হবে: `CASCADE` (child-ও মুছবে), `SET NULL` (child-এ NULL), `RESTRICT` বা `NO ACTION` (মুছতে দেবে না)।
+   - SQL-এ assertion লেখার নিয়ম `CREATE ASSERTION`, তবে বেশিরভাগ DBMS এটি চালায় না।
 
    </blockquote>
    </details>
@@ -6961,25 +9467,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) disadvantage.** Normalization splits data into more tables joined by foreign keys, and every one of those foreign-key links has to be checked and enforced, which is extra work.
+   **সঠিক উত্তর: (b) disadvantage।** Normalization করলে table বাড়ে, আর table-গুলোর মাঝের প্রতিটি সংযোগ ঠিক আছে কি না তা যাচাই করার বাড়তি কাজ ঘাড়ে চাপে।
 
-   *Normalization* is the process of breaking a large table into smaller, well-structured tables to remove repeated data and update anomalies. Each split creates a new relationship, and each relationship is held together by a *foreign key* with a *referential integrity constraint* (a foreign key value must exist in the parent table). The designer must check that each of these assumed constraints is really valid for the data, and the DBMS must check them on every insert, update and delete. This added effort is a cost, so it is counted on the **disadvantage** side.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
+   প্রশ্নটি লম্বা, তাই শব্দগুলো আলাদা করে দেখি।
 
-   - **(a) advantage** - checking more constraints does not improve the design; it is effort the design creates.
-   - **(c) either** and **(d) neither** - the effect is clearly a cost, so it is not neutral and not both.
+   - **Normalization:** একটি বড় table ভেঙে ছোট ছোট table বানানো, যাতে একই তথ্য বারবার লিখতে না হয়।
+   - **Foreign key:** যে column অন্য table-এর একটি row-কে দেখায়। যেমন `employee` table-এর `dept_id` দেখায় `department` table-এর কোনো একটি dept-কে।
+   - **Referential integrity constraint:** নিয়মটি হলো, foreign key-তে যে মান আছে তা অন্য table-এ সত্যিই থাকতে হবে। `dept_id = 50` লিখলে `department` table-এ 50 নম্বর dept থাকা চাই।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Normalization advantages | Normalization disadvantages |
+   - ধাপ ১: ধরুন একটি table ছিল `employee(emp_id, name, dept_id, dept_name)`। এখানে dept-এর তথ্য একই row-তে আছে, তাই অন্য table-এ খোঁজার কিছু নেই।
+   - ধাপ ২: Normalize করলে হয় `employee(emp_id, name, dept_id)` এবং `department(dept_id, dept_name)`। এখন দুটিকে জুড়ে রেখেছে foreign key `dept_id`।
+   - ধাপ ৩: তাই designer-কে ভাবতে হয়, "প্রতিটি `dept_id` কি সত্যিই `department`-এ আছে? থাকা কি বাধ্যতামূলক?" DBMS-কেও insert, update ও delete-এর সময় এটি পরীক্ষা করতে হয়।
+   - ধাপ ৪: যত বেশি table, তত বেশি এমন যাচাই। এটি খরচ, লাভ নয়। তাই **disadvantage**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Referential integrity নিজে ভালো জিনিস, কিন্তু প্রশ্নে বলা হয়েছে সেটি **যাচাই করার প্রয়োজন** পড়ার কথা। এই প্রয়োজনটি বাড়তি কাজ।
+   - (c) কখনো সুবিধা, কখনো অসুবিধা, এমন নয়। কাজ বাড়া সব সময়ই খরচ।
+   - (d) এর প্রভাব আছে, তাই "কোনোটিই নয়" বলা যায় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Normalization-এর সুবিধা | Normalization-এর অসুবিধা |
    |---|---|
-   | Removes insert, update and delete anomalies | More tables, so more joins |
-   | Less duplicated data, saves space | More complicated SQL queries |
-   | Better data consistency | Slower reads because of joins |
-   | Cleaner, flexible design | More foreign-key constraints to define and check |
+   | একই data বারবার থাকে না | table বাড়ে, তাই join বাড়ে |
+   | insert, update, delete anomaly কমে | SQL query জটিল হয় |
+   | data-র এক কপি, তাই মিল থাকে | অনেক join লাগলে পড়া ধীর হতে পারে |
+   | design পরিষ্কার হয় | foreign key constraint যাচাই করতে হয় |
 
-   - **Denormalization** reverses this trade-off: faster reads and simpler queries, but more duplication and anomalies.
+   - **Denormalization** উল্টো কাজ: পড়া দ্রুত করতে table আবার জোড়া হয়, বিনিময়ে data-র পুনরাবৃত্তি বাড়ে।
 
    </blockquote>
    </details>
@@ -6996,27 +9516,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 8.** Every super key must contain E, and each of the other three attributes F, G, H can be either present or absent, giving $2^3 = 8$ super keys.
+   **সঠিক উত্তর: (d) 8।** E থাকতেই হবে, বাকি F, G, H-এর প্রতিটি থাকতেও পারে, নাও পারে; এভাবে মোট 8 রকম দল হয়।
 
-   A *super key* is any set of attributes that uniquely identifies a row. If E alone is a key, then adding any other attributes to E still gives a set that identifies rows uniquely. So every set that contains E is a super key, and no set without E is (since E is the only key).
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: Fix E inside the set.
-   Step 2: For F, G and H, choose "in" or "out" - 2 choices each.
-   Step 3: Total = $2 \times 2 \times 2 = 8$.
+   `R (E, F, G, H)` মানে R নামের একটি table, যার চারটি column: E, F, G, H।
 
-   The 8 super keys are: {E}, {E,F}, {E,G}, {E,H}, {E,F,G}, {E,F,H}, {E,G,H}, {E,F,G,H}.
+   - **Key:** যে column দেখে একটি row আলাদা করে চেনা যায়। এখানে E হলো key, অর্থাৎ দুটি row-তে E-র মান কখনো এক হয় না।
+   - **Super key:** এমন যেকোনো column-এর দল, যা দিয়ে row চেনা যায়। দলে বাড়তি column থাকলেও অসুবিধা নেই।
 
-   **Why the other options are wrong:**
+   E একাই row চিনতে পারে। তাই E-র সঙ্গে F যোগ করলে `{E, F}`-ও row চিনবে। কিন্তু E ছাড়া `{F, G}` চিনতে পারবে, এমন কোনো নিশ্চয়তা নেই। অতএব নিয়ম একটাই: দলে E থাকলে সেটি super key।
 
-   - **(a) 5**, **(b) 6**, **(c) 7** - these miss some combinations. 7 would wrongly leave out {E} itself, which is also a super key.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
+   - ধাপ ১: E সব দলেই থাকবে। এখানে বাছাইয়ের কিছু নেই।
+   - ধাপ ২: F, G, H-এর প্রতিটির জন্য 2টি পথ: দলে থাকবে, অথবা থাকবে না।
+   - ধাপ ৩: হাতে গুনে দেখি।
 
-   - With n attributes and **one** single-attribute candidate key: super keys = $2^{n-1}$.
-   - With n attributes and two single-attribute keys A and B: super keys = $2^{n-1} + 2^{n-1} - 2^{n-2}$ (inclusion-exclusion).
-   - With a composite key {A, B}: super keys = $2^{n-2}$.
-   - Maximum possible super keys for n attributes = $2^n - 1$ (every non-empty subset).
-   - Candidate key = minimal super key; here only {E}.
+   | E-র সঙ্গে কয়টি column | Super key | সংখ্যা |
+   |---|---|---|
+   | 0 | {E} | 1 |
+   | 1 | {E,F}, {E,G}, {E,H} | 3 |
+   | 2 | {E,F,G}, {E,F,H}, {E,G,H} | 3 |
+   | 3 | {E,F,G,H} | 1 |
+
+   - ধাপ ৪: মোট 1 + 3 + 3 + 1 = **8**। একই হিসাব ছোট করে:
+
+   $$2 \times 2 \times 2 = 2^3 = 8$$
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 5 এবং (b) 6 পেতে হলে উপরের তালিকার কয়েকটি দল বাদ পড়তে হয়।
+   - (c) 7 আসে `{E}`-কে গুনতে ভুলে গেলে। শুধু E-ও একটি super key।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - মোট n টি column, key একটি এবং তাতে 1টি column: super key = $2^{n-1}$।
+   - Key-তে k টি column থাকলে: super key = $2^{n-k}$। যেমন 4 column-এ key `{E, F}` হলে $2^2 = 4$।
+   - A আর B দুটিই আলাদা key হলে: $2^{n-1} + 2^{n-1} - 2^{n-2}$। দুটিই আছে এমন দল দুবার গোনা হয়, তাই একবার বাদ।
+   - n column-এ সর্বোচ্চ super key = $2^n - 1$ (খালি দল বাদে সব), যখন প্রতিটি column একাই key।
+   - বাড়তি column ছাড়া super key-র নাম **candidate key**। এখানে সেটি `{E}`।
 
    </blockquote>
    </details>
@@ -7033,23 +9572,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Primary Key.** A primary key makes sure every row in a table is unique, because its value can never repeat and can never be NULL.
+   **সঠিক উত্তর: (a) Primary Key।** Primary key-র মান দুটি row-তে এক হতে পারে না, তাই প্রতিটি row আলাদা থাকে।
 
-   The question asks which item ensures *uniqueness* in a database table. A *primary key* is the column (or columns) chosen to identify each row. The DBMS rejects any insert or update that would give two rows the same primary key value. For example, two students can never share the same `student_id`.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
+   **Uniqueness** মানে অনন্য হওয়া, অর্থাৎ একই মান দ্বিতীয়বার না আসা। একটি class-এ "Karim" নামে তিনজন থাকতে পারে, তাই নাম দিয়ে একজনকে ঠিকভাবে চেনা যায় না। কিন্তু roll number প্রত্যেকের আলাদা। Table-এ এই roll-এর মতো কাজ করে **primary key**: যে column (বা কয়েকটি column মিলে) প্রতিটি row-কে আলাদা করে চেনায়।
 
-   - **(b) Foreign Key** - points to the primary key of another table. Its values can repeat (many employees in one department), so it does not ensure uniqueness.
-   - **(c) Entity** - a real-world thing (like Student) that a table represents. It is not a constraint.
-   - **(d) Relation** - just the formal name for a table.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
+   ধরুন `student_id` হলো primary key:
 
-   - Primary key = UNIQUE + NOT NULL; only one per table.
-   - `UNIQUE` constraint also ensures uniqueness but allows NULL and can be used many times in a table.
-   - Foreign key = link between tables; may repeat; may be NULL.
-   - Entity integrity: no part of the primary key may be NULL.
-   - Relation = table, tuple = row, attribute = column.
+   | student_id | name |
+   |---|---|
+   | 101 | Karim |
+   | 102 | Karim |
+
+   - ধাপ ১: নাম দুবার এসেছে, এতে সমস্যা নেই।
+   - ধাপ ২: এবার `101` দিয়ে আরেকজনকে ঢোকাতে গেলে DBMS (যে software database চালায়) error দিয়ে সেটি আটকে দেবে।
+   - ধাপ ৩: অর্থাৎ uniqueness পাহারা দিচ্ছে **Primary Key**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Foreign Key অন্য table-এর row-কে দেখায়। একই dept-এ অনেক employee থাকে, তাই এর মান বারবার আসতে পারে।
+   - (c) Entity হলো বাস্তবের যে জিনিসের তথ্য রাখি, যেমন Student। এটি কোনো নিয়ম বা পাহারাদার নয়।
+   - (d) Relation হলো table-এরই আরেক নাম।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Primary key = `UNIQUE` + `NOT NULL`। `NULL` মানে মান অজানা বা নেই।
+   - একটি table-এ primary key একটিই, তবে তাতে একাধিক column থাকতে পারে।
+   - `UNIQUE` constraint-ও uniqueness দেয়; এটি এক table-এ অনেকবার দেওয়া যায় এবং সাধারণত `NULL` নিতে পারে।
+   - **Entity integrity:** primary key-র কোনো অংশ `NULL` হতে পারে না।
 
    </blockquote>
    </details>
@@ -7066,31 +9619,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Four.** Each side of a relationship has a minimum cardinality of either 0 (optional) or 1 (mandatory), so there are 2 × 2 = 4 possible pairs.
+   **সঠিক উত্তর: (C) Four।** সম্পর্কের দুই পাশের প্রতিটিতে দুটি করে সম্ভাবনা, তাই মোট চার রকম জোড়া হয়।
 
-   *Minimum cardinality* is the smallest number of entities on one side that must take part in the relationship. It answers: "Must every instance take part?" If yes, the minimum is 1 (**mandatory**). If no, it is 0 (**optional**). A binary relationship has two sides, and each side has its own minimum. That gives four sets:
+   **আগে বেসিকটা বুঝি**
 
-   | Side A | Side B | Name |
+   **Relationship** মানে দুটি জিনিসের মধ্যে সম্পর্ক, যেমন Employee কাজ করে Department-এ। প্রতিটি পাশ নিয়ে একটি প্রশ্ন করা যায়: "কমপক্ষে কয়জনকে এই সম্পর্কে থাকতেই হবে?" এই সবচেয়ে কম সংখ্যাটির নাম **minimum cardinality**। এর উত্তর সাধারণত দুটি:
+
+   - **0 = optional:** না থাকলেও চলে। যেমন নতুন খোলা department-এ এখনো কোনো employee নেই।
+   - **1 = mandatory:** থাকতেই হবে। যেমন প্রত্যেক employee-র একটি department চাই।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: একটি relationship-এর দুই পাশ, ধরি A ও B।
+   - ধাপ ২: A পাশে 0 বা 1, B পাশেও 0 বা 1।
+   - ধাপ ৩: সব জোড়া লিখে ফেলি।
+
+   | A পাশ | B পাশ | নাম |
    |---|---|---|
-   | 1 | 1 | Mandatory - Mandatory |
-   | 1 | 0 | Mandatory - Optional |
-   | 0 | 1 | Optional - Mandatory |
-   | 0 | 0 | Optional - Optional |
+   | 1 | 1 | Mandatory-Mandatory |
+   | 1 | 0 | Mandatory-Optional |
+   | 0 | 1 | Optional-Mandatory |
+   | 0 | 0 | Optional-Optional |
 
-   Example: "every employee must belong to a department, but a department may have no employee" is mandatory-optional.
+   - ধাপ ৪: 2 × 2 = **4**।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **A) Two** - counts only one side (0 or 1).
-   - **B) Three** - forgets that mandatory-optional and optional-mandatory are different.
-   - **D) Six** - mixes in *maximum* cardinality; minimum alone gives only four.
+   - (A) Two হলো শুধু এক পাশের সম্ভাবনা (0 বা 1)।
+   - (B) Three আসে 1-0 আর 0-1-কে একই ধরে নিলে। "Employee-র department লাগবেই" আর "department-এর employee লাগবেই" এক কথা নয়।
+   - (D) Six হয় না, কারণ 2 × 2 মাত্র 4।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - **Maximum cardinality** gives the relationship type: 1:1, 1:N, M:N.
-   - **Minimum cardinality** gives participation: 0 = optional (partial), 1 = mandatory (total).
-   - In Chen notation, total participation is drawn with a **double line**.
-   - In crow's foot notation, a circle (O) means optional, a bar (|) means mandatory.
+   - **Maximum cardinality** বলে সবচেয়ে বেশি কয়টি। এটি দিয়ে সম্পর্কের ধরন হয়: 1:1, 1:N, M:N।
+   - **Minimum cardinality** বলে থাকা বাধ্যতামূলক কি না: 0 = partial, 1 = total participation।
+   - Chen notation-এ total participation আঁকা হয় **double line** দিয়ে।
+   - Crow's foot notation-এ গোল চিহ্ন (O) মানে optional, দাগ (|) মানে mandatory।
 
    </blockquote>
    </details>
@@ -7107,27 +9671,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) No proper subset is a super key.** A super key is a candidate key only when it is *minimal* - that is, none of its proper subsets can still identify rows uniquely.
+   **সঠিক উত্তর: (A) No proper subset is a super key।** Super key থেকে একটি column-ও ফেলে দেওয়া না গেলে তবেই সেটি candidate key।
 
-   A *super key* is any set of attributes that uniquely identifies each row. A *proper subset* of a set is a smaller part of it (not the whole set). If you can drop an attribute and the remaining set still identifies rows, the original set had an extra attribute, so it is not minimal. A candidate key has no extra attributes.
+   **আগে বেসিকটা বুঝি**
 
-   Example in `Student(roll, name, dept)` where `roll` is unique:
+   - **Super key:** এমন column-এর দল, যা দিয়ে প্রতিটি row আলাদা করে চেনা যায়। এতে বাড়তি column থাকতে পারে।
+   - **Candidate key:** যে super key-তে কোনো বাড়তি column নেই।
+   - **Proper subset:** একটি দলের ছোট অংশ, পুরো দলটি নয়। `{roll, name}`-এর proper subset হলো `{roll}`, `{name}` আর খালি দল `{}`।
 
-   - `{roll, name}` is a super key, but its subset `{roll}` is also a super key, so `{roll, name}` is **not** a candidate key.
-   - `{roll}` has no proper subset (other than the empty set) that is a super key, so it **is** a candidate key.
+   এটা চাবির গোছার মতো। গোছায় দরজার চাবি আর একটি খেলনা থাকলে গোছা দিয়ে দরজা খোলে ঠিকই, কিন্তু খেলনাটি বাড়তি। শুধু দরকারি চাবিটুকু রাখলে সেটি candidate key।
 
-   **Why the other options are wrong:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **B) All subsets are super keys** - impossible; the empty set and many small subsets cannot identify rows.
-   - **C) Subset is a super key** - if a smaller subset is already a super key, the set is *not* minimal. This is the opposite condition.
-   - **D) Each subset is a super key** - same mistake as B.
+   ধরুন `Student(roll, name, dept)`, আর `roll` সবার আলাদা।
 
-   **Remember for the exam:**
+   - ধাপ ১: `{roll, name}` দিয়ে row চেনা যায়, তাই এটি super key।
+   - ধাপ ২: `name` ফেলে দিই। `{roll}` একাই row চেনে, অর্থাৎ এটিও super key। তার মানে `name` বাড়তি ছিল। `{roll, name}` candidate key **নয়**।
+   - ধাপ ৩: এবার `{roll}` দেখি। এর proper subset শুধু খালি দল, যা কিছুই চেনাতে পারে না।
+   - ধাপ ৪: তাই `{roll}`-এর কোনো proper subset super key নয়। এটিই **candidate key**-র শর্ত।
 
-   - Candidate key = minimal super key.
-   - Primary key = the chosen candidate key; alternate keys = the rest.
-   - Prime attribute = an attribute that is part of some candidate key.
-   - To test a candidate key with FDs: its closure must contain all attributes, and no proper subset's closure should.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) সব subset super key হওয়া সম্ভব নয়; খালি দলও একটি subset, সেটি row চেনায় না।
+   - (C) ছোট অংশটিই super key হলে বুঝতে হবে বাড়তি column আছে। এটি ঠিক উল্টো শর্ত।
+   - (D) কথাটি (B)-এর মতোই, একই কারণে ভুল।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Candidate key = **minimal super key**। Minimal মানে কিছু বাদ দেওয়া যায় না; এটি সবচেয়ে কম column হওয়া নয়।
+   - সব candidate key-ই super key, কিন্তু সব super key candidate key নয়।
+   - Candidate key থেকে বেছে নেওয়া একটি = primary key; বাকিগুলো = alternate key।
+   - কোনো candidate key-র অংশ এমন attribute-কে বলে **prime attribute**।
 
    </blockquote>
    </details>
@@ -7144,30 +9718,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Key.** A key is a group of one or more attributes (columns) whose values uniquely identify a row.
+   **সঠিক উত্তর: (A) Key।** এক বা একাধিক column মিলে একটি row-কে আলাদা করে চেনালে তাকে key বলে।
 
-   In the relational model, we need a way to pick out one exact row. A *key* is a column, or a set of columns, that does this. For example, `roll_no` identifies a student, and `{course_id, section}` together may identify a class. Super key, candidate key and primary key are all special kinds of key.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
+   - **Attribute** হলো table-এর column, যেমন `roll`, `name`।
+   - **Uniquely identifies a row** মানে ওই মান দেখে ঠিক একটি row খুঁজে পাওয়া, দুটি নয়।
 
-   - **B) Determinant** - in a functional dependency `A -> B`, A is the determinant. It decides the value of B but does not have to identify a whole row uniquely.
-   - **C) Tuple** - a tuple is the row itself, not the attributes that identify it.
-   - **D) Relation** - a relation is the whole table.
+   কখনো একটি column-ই যথেষ্ট, যেমন `roll`। কখনো দুটি লাগে। একটি course-এর অনেক section, আবার এক section নম্বর অনেক course-এ থাকতে পারে। তাই একটি class চিনতে লাগে `{course_id, section}` দুটিই। এ জন্যই প্রশ্নে লেখা "one **or more** attributes"।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Term | Meaning |
+   | course_id | section | room |
+   |---|---|---|
+   | CSE101 | A | 301 |
+   | CSE101 | B | 302 |
+   | CSE102 | A | 301 |
+
+   - ধাপ ১: শুধু `CSE101` বললে দুটি row মেলে, তাই `course_id` একা যথেষ্ট নয়।
+   - ধাপ ২: শুধু section `A` বললেও দুটি row মেলে।
+   - ধাপ ৩: `{CSE101, A}` বললে ঠিক একটি row। তাই `{course_id, section}` এই table-এর **key**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) Determinant হলো functional dependency-র বাম পাশ। `A -> B` মানে A জানলে B জানা যায়; এখানে A হলো determinant। A কেবল B-কে ঠিক করে, পুরো row চেনাবেই এমন নয়। এই অপশনেই বেশি ভুল হয়।
+   - (C) Tuple হলো row নিজেই, row চেনার উপায় নয়।
+   - (D) Relation হলো পুরো table।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | শব্দ | অর্থ |
    |---|---|
-   | Relation | Table |
-   | Tuple | Row |
-   | Attribute | Column |
-   | Domain | Set of allowed values for an attribute |
-   | Degree | Number of attributes (columns) |
-   | Cardinality | Number of tuples (rows) |
-   | Key | Attribute(s) that identify a row uniquely |
-   | Determinant | Left side of a functional dependency |
+   | Relation | table |
+   | Tuple | row |
+   | Attribute | column |
+   | Domain | column-এ যেসব মান বসতে পারে |
+   | Degree | column-এর সংখ্যা |
+   | Cardinality | row-এর সংখ্যা |
 
-   - Every candidate key is a determinant, but not every determinant is a key (that gap is what BCNF fixes).
+   - প্রতিটি candidate key একটি determinant, কিন্তু প্রতিটি determinant candidate key নয়।
+   - **BCNF**-এর শর্ত: প্রতিটি (non-trivial) dependency-র determinant-কে key হতে হবে।
+   - একাধিক column দিয়ে তৈরি key-র নাম **composite key**।
 
    </blockquote>
    </details>
@@ -7184,26 +9775,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Unique.** A primary key value must be unique for every row, and it also cannot be NULL.
+   **সঠিক উত্তর: (B) Unique।** Primary key-র কাজ প্রতিটি row চেনানো, তাই তার মান এক row থেকে আরেক row-তে আলাদা হতেই হবে।
 
-   A *primary key* is the attribute (or set of attributes) used to identify each row of a table. For it to do this job, no two rows may share the same value. That is why the DBMS rejects a duplicate primary key value with an error. Because a NULL is "unknown", the primary key is also NOT NULL.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
+   **Primary key** হলো table-এর সেই column (বা কয়েকটি column), যা দিয়ে প্রতিটি row চেনা হয়। মোবাইল নম্বরের কথা ভাবুন। দুজনের নম্বর এক হলে call কার কাছে যাবে, বোঝা যেত না। Row চেনার বেলাতেও একই কথা: মান আলাদা না হলে চেনাই যায় না।
 
-   - **A) Foreign key** - a primary key does not need to refer to another table.
-   - **C) Identical** - identical values would mean duplicates, the opposite of a key.
-   - **D) Case sensitive** - case sensitivity comes from the column's collation (character comparison rules), not from the primary key rule.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
+   - ধাপ ১: প্রশ্নে আছে "must also be", অর্থাৎ primary key হলে কোন গুণটি **থাকতেই হবে**।
+   - ধাপ ২: দুটি row-র key যদি `5` হয়, তবে "5 নম্বর row দাও" বললে দুটি আসবে। Key-র উদ্দেশ্যই নষ্ট।
+   - ধাপ ৩: তাই DBMS একই মান দ্বিতীয়বার নেয় না। গুণটি হলো **Unique**।
 
-   | Rule | Primary key | Unique key |
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Foreign key অন্য table-কে দেখায়। কোনো primary key একই সঙ্গে foreign key হতে **পারে**, তবে হতেই হবে এমন নয়।
+   - (C) Identical মানে হুবহু এক। এটি unique-এর ঠিক উল্টো।
+   - (D) Case sensitive মানে `a` আর `A`-কে আলাদা ধরা। এটি ঠিক হয় column-এর collation (অক্ষর তুলনার নিয়ম) দিয়ে, primary key দিয়ে নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | নিয়ম | Primary key | `UNIQUE` constraint |
    |---|---|---|
-   | Duplicates allowed | No | No |
-   | NULL allowed | No | Yes (usually) |
-   | Number per table | One | Many |
-   | Default index (most DBMSs) | Clustered (e.g. SQL Server) | Non-clustered |
+   | একই মান দুবার | চলে না | চলে না |
+   | `NULL` | চলে না | সাধারণত চলে |
+   | এক table-এ কয়টি | সর্বোচ্চ 1টি | অনেকগুলো |
 
-   - Entity integrity rule: primary key attributes cannot be NULL.
+   - SQL Server-এ `UNIQUE` column একটিমাত্র `NULL` নেয়; PostgreSQL স্বাভাবিকভাবে একাধিক নেয়।
+   - SQL Server-এ primary key দিলে সাধারণত clustered index তৈরি হয় (row-গুলো key-র ক্রমে সাজিয়ে রাখা)।
 
    </blockquote>
    </details>
@@ -7220,26 +9819,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a. Candidate keys.** The database designer looks at all the candidate keys of a table and picks one of them to be the primary key.
+   **সঠিক উত্তর: (a) Candidate keys।** Row চেনানোর যোগ্য key কয়েকটি থাকতে পারে; সেই প্রার্থীদের মধ্য থেকে একটিকে primary key বানানো হয়।
 
-   A **super key** is any set of columns that can uniquely identify a row, even if it has extra columns. A **candidate key** is a *minimal* super key: remove any column from it and it can no longer identify rows uniquely. A table may have several candidate keys. For example, a STUDENT table may have both `roll_no` and `nid_no` as candidate keys. The designer chooses one (say `roll_no`) as the **primary key**; the ones not chosen are called **alternate keys**.
+   **আগে বেসিকটা বুঝি**
 
-   ![Nested ovals showing that every primary key is a candidate key and every candidate key is a super key](images/database-super-candidate-primary-key.jpg)
-   *Figure: Every primary key is a candidate key, and every candidate key is a super key. Source: GeeksforGeeks.*
+   "Candidate" মানে প্রার্থী। নির্বাচনে যেমন কয়েকজন প্রার্থী থেকে একজন জেতে, এখানেও তাই। `student(roll_no, nid_no, name)` table-টি ধরি, যেখানে `roll_no` আর `nid_no` দুটিই সবার আলাদা।
 
-   **Why the other options are wrong**
+   - **Super key:** যে column-এর দল row চেনায়, বাড়তি column থাকলেও চলে।
+   - **Candidate key:** যে super key-তে বাড়তি কিছু নেই। এখানে দুটি: `{roll_no}` আর `{nid_no}`।
+   - **Primary key:** candidate key-দের মধ্য থেকে designer যেটি বেছে নেন।
 
-   - **b. Composite keys** are keys made of two or more columns. A primary key *may* be composite, but it is chosen from the candidate keys, not from composite keys as a group.
-   - **c. Determinants** are the left-hand side of a functional dependency (in X → Y, X is the determinant). This is a normalization term.
-   - **d. Foreign keys** refer to the primary key of another table; they can repeat and be NULL, so they cannot be the primary key source.
+   ![Super key-র বড় ঘরের ভেতরে candidate key, তার ভেতরে primary key {roll_no}; {nid_no} রয়ে গেছে alternate key হিসেবে](images/database-nested-keys-student-0185.svg)
+   *ভেতরের সবুজ ঘরটি দেখুন: primary key এসেছে হলুদ ঘর, অর্থাৎ candidate key থেকে।*
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - Primary key ⊆ Candidate keys ⊆ Super keys.
-   - Alternate key = candidate key − primary key.
-   - Every table has at least one candidate key; only one primary key.
-   - Primary key: unique + NOT NULL.
-   - With *n* attributes, the maximum number of super keys is $2^n - 1$.
+   - ধাপ ১: সব super key-র মধ্যে বাড়তি column-ওয়ালাগুলো বাদ দিলে থাকে candidate key: `{roll_no}`, `{nid_no}`।
+   - ধাপ ২: Designer একটি বাছেন, ধরি `{roll_no}`। এটি **primary key**।
+   - ধাপ ৩: যেটি বাছা হলো না, `{nid_no}`, তার নাম **alternate key**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Composite key মানে একাধিক column-এর key। Primary key composite হতে পারে, কিন্তু বাছাইটা composite key-দের মধ্য থেকে হয় না। উপরের `{roll_no}`-তে তো column একটিই।
+   - (c) Determinant হলো `X -> Y`-এর বাম পাশ X। এটি পুরো row নাও চেনাতে পারে।
+   - (d) Foreign key অন্য table-কে দেখায়; এর মান বারবার আসতে পারে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - সব primary key candidate key, আর সব candidate key super key। উল্টোটা সব সময় সত্য নয়।
+   - Alternate key = candidate key-গুলো থেকে primary key বাদ দিলে যা থাকে।
+   - এক table-এ candidate key অনেক হতে পারে, primary key একটিই।
+   - Primary key = unique + `NOT NULL`।
+   - n টি attribute থাকলে সর্বোচ্চ super key = $2^n - 1$।
 
    </blockquote>
    </details>
@@ -7256,23 +9867,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Uniquely identifies each row.** That is the purpose of a primary key.
+   **সঠিক উত্তর: (b) Uniquely identifies each row।** প্রতিটি row-কে আলাদা করে চেনানোই primary key-র কাজ।
 
-   A *primary key* is a column, or a set of columns, chosen so that each row in a table has a different value. It is like a National ID number: one number points to exactly one person. To do this job, the primary key follows two rules: its values must be **unique**, and they can **never be NULL** (empty or unknown).
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
+   আপনার National ID নম্বরের কথা ভাবুন। এক নামের হাজার মানুষ থাকতে পারে, কিন্তু একটি NID নম্বর একজনেরই। Table-এ **primary key** ঠিক এই নম্বরের মতো: একটি column (বা কয়েকটি মিলে), যার একটি মান একটিমাত্র row-কে দেখায়।
 
-   - **(a) Can have NULL** - false. NULL means "unknown", and an unknown value cannot identify a row. This is the *entity integrity* rule.
-   - **(c) must be a foreign key** - false. A primary key does not have to refer to any other table.
-   - **(d) Can have duplicates** - false. Duplicates would make two rows look the same, which defeats the purpose.
+   এই কাজ করতে গেলে দুটি নিয়ম লাগে:
 
-   **Remember for the exam:**
+   - **মান আলাদা হতে হবে** (unique), নইলে দুটি row গুলিয়ে যাবে।
+   - **মান থাকতেই হবে** (`NOT NULL`)। `NULL` মানে মান অজানা; অজানা কিছু দিয়ে কাউকে চেনা যায় না।
 
-   - Primary key = **UNIQUE + NOT NULL**.
-   - Only **one** primary key per table, but it may contain several columns (composite primary key).
-   - It is chosen from the **candidate keys**; the rest are **alternate keys**.
-   - Other tables refer to it through **foreign keys**.
-   - Unlike a primary key, a `UNIQUE` column usually allows NULL.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: চারটি অপশনকে এই দুই নিয়মের সঙ্গে মেলাই।
+   - ধাপ ২: (a) দ্বিতীয় নিয়ম ভাঙে, (d) প্রথম নিয়ম ভাঙে।
+   - ধাপ ৩: (c) কোনো নিয়মেই নেই।
+   - ধাপ ৪: (b) সরাসরি primary key-র সংজ্ঞা, তাই এটিই উত্তর।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Primary key `NULL` হতে পারে না। এই নিয়মের নাম **entity integrity**।
+   - (c) Foreign key হওয়া বাধ্যতামূলক নয়। `student` table-এর `roll` নিজেই primary key, কাউকে না দেখিয়েও।
+   - (d) একই মান দুবার দিলে DBMS error দেয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Primary key = `UNIQUE` + `NOT NULL`।
+   - Table প্রতি একটিই, তবে একাধিক column মিলে হতে পারে (composite primary key)।
+   - এটি বাছা হয় **candidate key** থেকে; বাকিগুলো **alternate key**।
+   - অন্য table একে দেখায় **foreign key** দিয়ে।
 
    </blockquote>
    </details>
@@ -7291,34 +9915,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Entity.** In an ER (Entity-Relationship) diagram, a rectangle stands for an entity set.
+   **সঠিক উত্তর: (c) Entity।** ER diagram-এ যে জিনিসের তথ্য রাখি, তাকে আয়তাকার বাক্সে (rectangle) আঁকা হয়।
 
-   An *entity* is a real-world thing about which we store data, such as Student, Employee or Course. An ER diagram uses a small set of shapes so that anyone can read the design: rectangles for entities, ellipses for attributes and diamonds for relationships. Lines connect them.
+   **আগে বেসিকটা বুঝি**
 
-   ![Table of ER diagram symbols: rectangle for entity, ellipse for attribute, diamond for relationship, line for links, double ellipse for multivalued attribute, double rectangle for weak entity](images/database-er-diagram-symbols.webp)
-   *Figure: Common ER diagram symbols. Source: GeeksforGeeks.*
+   **ER diagram** (Entity-Relationship diagram) হলো database বানানোর আগে আঁকা নকশা, বাড়ি বানানোর আগে যেমন নকশা আঁকা হয়। এতে তিনটি মূল জিনিস থাকে:
 
-   **Why the other options are wrong:**
+   - **Entity:** যার তথ্য রাখব, যেমন Student, Course।
+   - **Attribute:** তার গুণ বা তথ্য, যেমন `name`, `roll_no`।
+   - **Relationship:** দুটি entity-র সম্পর্ক, যেমন Student *enrolls* in Course।
 
-   - **(a) Relationship** - drawn as a **diamond**.
-   - **(b) Attribute** - drawn as an **ellipse (oval)**.
-   - **(d) Primary Key** - drawn as an ellipse with the attribute name **underlined**.
+   কোনটি কী তা এক নজরে বোঝাতে প্রতিটির আলাদা আকার ঠিক করা আছে।
 
-   **Remember for the exam:**
+   ![ER diagram-এর নয়টি চিহ্ন: rectangle-এ Entity, ellipse-এ Attribute, diamond-এ Relationship, আরও ছয়টি বিশেষ রূপ](images/database-er-symbols-entity-rectangle-0187.svg)
+   *উপরের সারির তিনটি আকার আগে মুখস্থ করুন; বাকিগুলো এদেরই বদলানো রূপ।*
 
-   | Shape | Meaning |
-   |---|---|
-   | Rectangle | Strong entity |
-   | Double rectangle | Weak entity |
-   | Diamond | Relationship |
-   | Double diamond | Identifying relationship (for a weak entity) |
-   | Ellipse | Attribute |
-   | Underlined name in ellipse | Key attribute |
-   | Double ellipse | Multivalued attribute |
-   | Dashed ellipse | Derived attribute |
-   | Double line | Total participation |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - The ER model was proposed by **Peter Chen** in 1976.
+   - ধাপ ১: প্রশ্নের আকার rectangle, এবং সেটি এক দাগের সাধারণ rectangle।
+   - ধাপ ২: ছবির প্রথম ঘরে এটি Student, অর্থাৎ একটি **Entity**।
+
+   মনে রাখার উপায়: entity পরে table হয়, আর table দেখতেও আয়তাকার।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Relationship আঁকা হয় **diamond** দিয়ে।
+   - (b) Attribute আঁকা হয় **ellipse** বা oval দিয়ে।
+   - (d) Primary Key-ও একটি attribute, তাই ellipse; শুধু ভেতরের নামের নিচে **দাগ** থাকে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Double rectangle = **weak entity** (নিজের key দিয়ে একা চেনা যায় না)।
+   - Double ellipse = **multivalued** attribute, যেমন একাধিক phone।
+   - Dashed ellipse = **derived** attribute, যেমন জন্মতারিখ থেকে বের করা age।
+   - Double line = **total participation** (সবাইকে সম্পর্কে থাকতে হবে)।
+   - ER model প্রস্তাব করেন **Peter Chen**, 1976 সালে। এই চিহ্নগুলো Chen notation।
 
    </blockquote>
    </details>
@@ -7335,34 +9966,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 3.** E1 and E2 each need a table, the one-to-many R1 needs no table of its own, and the many-to-many R2 needs its own table: 2 + 0 + 1 = 3.
+   **সঠিক উত্তর: (b) 3।** E1-এর একটি, E2-এর একটি, আর many-to-many সম্পর্ক R2-এর একটি table লাগে; one-to-many সম্পর্ক R1-এর আলাদা table লাগে না।
 
-   This is a known GATE question on converting an ER diagram to tables. The rules are:
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: Every strong entity gets its own table. So E1 and E2 give **2 tables**.
-   Step 2: A **one-to-many** relationship needs no separate table. Put the primary key of the "one" side as a foreign key in the table of the "many" side. So R1 adds **0 tables**.
-   Step 3: A **many-to-many** relationship cannot be stored as a single foreign key, because each row on either side can link to many rows on the other side. It needs its own *junction* table, holding the primary keys of both E1 and E2. So R2 adds **1 table**.
+   - **Entity** মানে যার তথ্য রাখি। প্রতিটি entity-র একটি table হয়।
+   - **One-to-many (1:N):** E1-এর একজন E2-এর অনেকের সঙ্গে যুক্ত, কিন্তু E2-এর একজন E1-এর একজনের সঙ্গেই। যেমন এক department-এ অনেক employee, কিন্তু এক employee-র এক department।
+   - **Many-to-many (M:N):** দুই দিকেই অনেক। যেমন এক student অনেক course নেয়, এক course-এ অনেক student।
+   - **Simple single-valued attribute:** প্রতিটি তথ্য একটিমাত্র মান। তাই attribute-এর জন্য বাড়তি table লাগবে না।
 
-   Total = 3. Since the attributes are simple and single-valued, no extra tables are needed for multivalued attributes.
+   সম্পর্ক table-এ রাখার সহজ উপায় **foreign key**, অর্থাৎ অন্য table-এর key নিজের একটি column-এ লিখে রাখা।
 
-   ![Student and Compulsory Courses entities joined by a many-to-many enrolls relationship, n on one side and m on the other](images/database-er-many-to-many-student-course.webp)
-   *Figure: A many-to-many relationship like this needs its own table, e.g. Enrolls(S-id, C-id). Source: GeeksforGeeks.*
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong:**
+   ![E1 ও E2-এর মধ্যে R1 (1:N) এবং R2 (M:N); ফলে তিনটি table E1, E2 (e1_id সহ) ও R2](images/database-er-one-many-and-many-many-tables-0188.svg)
+   *নীচের তিনটি বাক্স দেখুন: R1 ঢুকে গেছে E2-তে, R2 পেয়েছে নিজের table।*
 
-   - **(a) 2** - forgets that the M:N relationship needs a separate table.
-   - **(c) 4** and **(d) 5** - wrongly give the 1:N relationship (or something else) its own table; that is not the *minimum*.
+   - ধাপ ১: E1 আর E2-এর জন্য 2টি table।
+   - ধাপ ২: R1 হলো 1:N। E2-এর প্রতিটি row-তে E1-এর একজনের id লিখলেই চলে। তাই E2-তে `e1_id` column যোগ হলো, নতুন table **0টি**।
+   - ধাপ ৩: R2 হলো M:N। এক ঘরে অনেক id রাখা যায় না, তাই প্রতিটি জোড়া আলাদা row-তে রাখতে নতুন table `R2(e1_id, e2_id)` লাগে: **1টি**।
+   - ধাপ ৪: মোট 2 + 0 + 1 = **3**।
 
-   **Remember for the exam:**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | ER element | Minimum tables |
+   - (a) 2 হলে M:N সম্পর্ক রাখার জায়গা থাকে না।
+   - (c) 4 হয় R1-কেও আলাদা table দিলে। করা যায়, কিন্তু প্রশ্নে **minimum** চাওয়া হয়েছে।
+   - (d) 5-এর কোনো ভিত্তি নেই; এখানে জিনিসই আছে চারটি: E1, E2, R1, R2।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | যা আছে | বাড়তি table (minimum) |
    |---|---|
-   | Strong entity | 1 each |
-   | 1:1 relationship | 0 (foreign key on either side; total participation may merge both) |
-   | 1:N relationship | 0 (foreign key on the N side) |
-   | M:N relationship | 1 (junction table) |
-   | Multivalued attribute | 1 extra table |
-   | Weak entity | 1 (includes owner's key) |
+   | Strong entity | প্রতিটির 1টি |
+   | 1:1 বা 1:N সম্পর্ক | 0, foreign key যথেষ্ট |
+   | M:N সম্পর্ক | 1টি |
+   | Multivalued attribute | প্রতিটির 1টি |
+   | Weak entity | 1টি, তাতে মালিক entity-র key-ও থাকে |
+
+   - 1:N-এ foreign key বসে **N পাশের** table-এ।
 
    </blockquote>
    </details>
@@ -7379,29 +10020,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) A relation is mapped to a table.** When the relational model is implemented in a real database system, each relation is stored as a table.
+   **সঠিক উত্তর: (b) A relation is mapped to a table।** তত্ত্বে যাকে relation বলে, আসল database-এ সেটিই table হিসেবে তৈরি হয়।
 
-   The *relational model* is the theory; a *relational database* (MySQL, Oracle and so on) is its implementation. The mapping is: relation -> table, tuple -> row, attribute -> column, domain -> data type of a column.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
+   - **Relational model:** E. F. Codd-এর দেওয়া তত্ত্ব, অর্থাৎ কাগজে-কলমে data সাজানোর নিয়ম।
+   - **Relational database:** সেই তত্ত্ব মেনে বানানো আসল জিনিস, যেমন MySQL বা Oracle-এর database।
+   - **Mapping:** তত্ত্বের কোন জিনিসটি বাস্তবে কী হয়, তার মিল।
 
-   - **(a)** A domain is the set of allowed values for an attribute. It can map to *any* data type (integer, date, decimal, string), not only to character types.
-   - **(c)** In the theory, attributes have **no order**, and neither do tuples. A table shows columns left to right only for display, but the model does not depend on that order.
-   - **(d)** In the theory, a relation is a *set*, so tuples have no duplicates. But a real SQL table **can** hold duplicate rows if it has no primary key or unique constraint. So "neither tuples nor rows have duplicates" is false for rows.
-
-   **Remember for the exam:**
-
-   | Relational model | SQL implementation |
+   | তত্ত্বে (model) | বাস্তবে (SQL database) |
    |---|---|
    | Relation | Table |
    | Tuple | Row |
    | Attribute | Column |
-   | Domain | Data type (plus constraints) |
-   | Degree | Number of columns |
-   | Cardinality | Number of rows |
+   | Domain (যেসব মান বসতে পারে) | Column-এর data type |
 
-   - Properties of a relation: no duplicate tuples, tuples unordered, attributes unordered, every value atomic (1NF).
-   - SQL tables relax two of these: rows may repeat, and `SELECT DISTINCT` is needed to remove repeats.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: অপশনগুলোতে তত্ত্ব আর বাস্তব দুটির কথাই মেশানো। প্রতিটি দাবি **দুই জায়গাতেই** সত্য কি না দেখতে হবে।
+   - ধাপ ২: (b) বলছে relation থেকে table। উপরের তালিকার প্রথম লাইনেই এটি আছে, তাই সঠিক।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Domain শুধু character বা string type হয় না। বয়সের জন্য integer, জন্মতারিখের জন্য date, এমন যেকোনো data type হতে পারে।
+   - (c) SQL table-এ column-এর বাম থেকে ডান ক্রম আছে, কিন্তু তত্ত্বে attribute-এর কোনো ক্রম নেই। তাই কথাটি attribute-এর বেলায় মিথ্যা।
+   - (d) তত্ত্বে relation একটি set, তাই একই tuple দুবার থাকে না। কিন্তু primary key বা `UNIQUE` না দিলে SQL table-এ হুবহু একই row দুবার থাকতে পারে। তাই row-এর বেলায় মিথ্যা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Relation-এর গুণ: একই tuple দুবার নয়, tuple-এর ক্রম নেই, attribute-এর ক্রম নেই, প্রতি ঘরে একটি মান।
+   - SQL table কিছু নিয়ম শিথিল করে: একই row দুবার থাকতে পারে, `NULL` থাকতে পারে, column-এর ক্রম আছে।
+   - একই row একবার দেখাতে লেখা হয় `SELECT DISTINCT`।
+   - Degree = column-এর সংখ্যা, cardinality = row-এর সংখ্যা।
 
    </blockquote>
    </details>
@@ -7418,32 +10068,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Min 2 and max 3.** Each entity always needs its own table, so you can never go below 2. The relationship can get its own table, so you can never need more than 3.
+   **সঠিক উত্তর: (c) Min 2 and max 3।** দুটি entity-র দুটি table লাগবেই, আর সম্পর্কটির জন্য বড়জোর আরেকটি।
 
-   **Why.** When we turn an ER diagram into tables, every *strong entity* (an entity that has its own primary key) becomes a table. So E1 and E2 always give 2 tables. The relationship R may be stored in two ways:
+   **আগে বেসিকটা বুঝি**
 
-   - **As a separate table** that holds the primary keys of both entities. This always works, so 3 tables is the maximum.
-   - **Merged into one entity's table** as a foreign key (a column that points to the other table's primary key). This works for one-to-one and one-to-many relationships.
+   - **Entity** (যার তথ্য রাখি) সাধারণত একটি করে table হয়।
+   - **Relationship** দুভাবে রাখা যায়: অন্য table-এর id নিজের একটি column-এ লিখে (**foreign key**), অথবা সম্পর্কটির জন্য আলাদা table বানিয়ে।
+   - **Partial participation:** কেউ কেউ সম্পর্কের বাইরেও থাকতে পারে। যেমন কিছু employee-র গাড়ি নেই, আবার কিছু গাড়ি কারও নামে দেওয়া হয়নি।
+   - সম্পর্কটি 1:1, 1:N না M:N, প্রশ্নে বলা নেই। তাই সব ধরন ধরে সবচেয়ে কম আর সবচেয়ে বেশি বের করতে হবে।
 
-   *Partial participation* means some entities do not take part in the relationship. Because of that, we cannot fold both entities into a single table without creating many NULL values. So the minimum is 2 (for 1:1 or 1:N), and it becomes 3 for M:N.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   ![ER diagram of a many-to-one relationship where Student enrolls in Course, which needs at least two tables](images/database-many-to-one-min-tables.webp)
-   *Figure: Many-to-one relationship — the Enroll relationship is merged into the Student table, so 2 tables are enough. Source: GeeksforGeeks.*
+   - ধাপ ১: সব মিলিয়ে একটি table করা যায়? গাড়ি ছাড়া employee-র row-তে গাড়ির ঘর ফাঁকা, আর employee ছাড়া গাড়ির row-তে employee-র ঘর ফাঁকা। তখন কোনো একটি id সব row-তে থাকে না, তাই primary key বসানো যায় না। অতএব 1 সম্ভব নয়।
+   - ধাপ ২: 1:1 বা 1:N হলে দুটি table আর একটি foreign key-ই যথেষ্ট। তাই **minimum 2**।
+   - ধাপ ৩: M:N হলে জোড়াগুলো রাখতে তৃতীয় table লাগে। তাই **maximum 3**।
 
-   **Why the other options are wrong**
-   - (a) and (b): 1 table is possible only when there is *total* participation (every entity takes part), not partial.
-   - (d): Max 2 is wrong because an M:N relationship needs a third table.
-
-   **Remember for the exam** — minimum number of tables for two entities and one relationship:
-
-   | Cardinality (both sides partial) | Minimum tables | How the relationship is stored |
+   | ধরন (দুই পাশই partial) | Minimum table | সম্পর্ক কোথায় থাকে |
    |---|---|---|
-   | 1 : 1 | 2 | foreign key in either entity table |
-   | 1 : N | 2 | foreign key in the N-side table |
-   | M : N | 3 | its own (junction) table |
+   | 1:1 | 2 | যেকোনো একটি table-এ foreign key |
+   | 1:N | 2 | N পাশের table-এ foreign key |
+   | M:N | 3 | নিজের আলাদা table-এ |
 
-   - 1 : 1 with **total** participation on at least one side → everything can merge into **1** table.
-   - The maximum is always 3: one table per entity plus one for the relationship.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) আর (b)-তে min 1 বলা। এক table-এ মেলানো যায় 1:1 সম্পর্কে **total participation** (সবাই সম্পর্কে আছে) থাকলে; এখানে দুই পাশই partial।
+   - (d) Max 2 হলে M:N সম্পর্ক রাখা যায় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - 1:1, দুই পাশ total: 1টি table যথেষ্ট। এক পাশ total হলেও প্রচলিত নিয়মে 1টি ধরা হয়।
+   - 1:N: 2টি table।
+   - M:N: 3টি table, participation যা-ই হোক।
+   - Table মেলানো যাবে কি না বুঝতে দেখুন, এমন কোনো key আছে কি যা কোনো row-তে `NULL` হয় না।
 
    </blockquote>
    </details>
@@ -7460,27 +10116,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a. Every entity in E1 is associated with exactly one entity in E2.** The standard version of this question says R is *many-to-one* from E1 to E2; with total participation of E1, each E1 entity has exactly one partner in E2.
+   **সঠিক উত্তর: (a) Every entity in E1 is associated with exactly one entity in E2।** E1-এর প্রত্যেকের একজন সঙ্গী থাকতেই হবে, আবার একজনের বেশি থাকতে পারবে না।
 
-   **Why.** *Cardinality ratio* tells how many entities on one side can link to entities on the other side. *Total participation* means every entity in the set must take part in the relationship.
+   **প্রশ্নে একটি কথা বাদ পড়েছে:** মূল প্রশ্নে (GATE CS 2018) বলা আছে R হলো E1 থেকে E2-তে **many-to-one**। এই শর্ত ছাড়া (a) নিশ্চিতভাবে বলা যায় না। তাই শর্তটি ধরেই সমাধান করা হলো।
 
-   - Many-to-one from E1 to E2 means one E1 entity can be linked to **at most one** E2 entity.
-   - E1 participates totally, so every E1 entity is linked to **at least one** E2 entity.
-   - Together: every E1 entity is linked to **exactly one** E2 entity.
+   **আগে বেসিকটা বুঝি**
 
-   Since E1 has more entities than E2 and every E1 entity needs a partner, some E2 entities must be shared by several E1 entities.
+   - **Entity set:** একই ধরনের জিনিসের দল। ধরুন E1 = সব student, E2 = সব department।
+   - **Many-to-one (E1 থেকে E2):** অনেক student এক department-এ থাকতে পারে, কিন্তু একজন student-এর department **সর্বোচ্চ একটি**।
+   - **Total participation:** দলের কেউ বাদ নেই, প্রত্যেকে সম্পর্কে আছে। অর্থাৎ প্রত্যেকের সঙ্গী **কমপক্ষে একটি**।
+   - **Cardinality of E1:** E1-এ কয়টি entity আছে, সেই সংখ্যা।
 
-   **Why the other options are wrong**
-   - b: A many-to-one relationship never lets an E1 entity link to more than one E2 entity.
-   - c: E1 is bigger than E2, so at least one E2 entity must be linked to more than one E1 entity — "exactly one" fails.
-   - d: For the same reason, "at most one" fails for E2.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
-   - **Many-to-one from E1 to E2:** each E1 entity links to **at most one** E2 entity; an E2 entity may link to many E1 entities.
-   - **Total participation** (double line in the diagram): **every** entity of that set takes part — "at least one".
-   - At most one + at least one = **exactly one**.
-   - **Partial participation** (single line): some entities may take part in no relationship at all.
-   - In an ER diagram, an arrow points toward the "one" side.
+   - ধাপ ১: Many-to-one থেকে পাই, প্রত্যেক student-এর department ≤ 1।
+   - ধাপ ২: E1-এর total participation থেকে পাই, department ≥ 1।
+   - ধাপ ৩: দুটি একসঙ্গে মানলে ঠিক **1টি**। এটিই অপশন (a)।
+   - ধাপ ৪: E1 বড় হওয়ার মানে কী? 4 জন student আর 3টি department হলে প্রত্যেককে বসাতে গিয়ে অন্তত একটি department-এ দুজন পড়বেই।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) একজন student-এর একাধিক department হলে many-to-one আর থাকে না।
+   - (c) ধাপ ৪ অনুযায়ী কোনো department-এ একাধিক student আছে, তাই সবার "ঠিক একজন" নয়।
+   - (d) একই কারণে "সর্বোচ্চ একজন"-ও ভুল।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - At most one + at least one = **exactly one**।
+   - "At most" ঠিক করে cardinality ratio (1:1, 1:N, M:N); "at least" ঠিক করে participation।
+   - Total participation আঁকা হয় double line দিয়ে, partial হয় single line দিয়ে।
+   - Many-to-one-কে E1 থেকে E2-র একটি function ভাবা যায়: E1-এর প্রত্যেকের একটিই ফল।
 
    </blockquote>
    </details>
@@ -7497,26 +10162,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) Every entity in E1 is associated with exactly one entity in E2.** Many-to-one gives "at most one" E2 partner and total participation gives "at least one", so the result is exactly one.
+   **সঠিক উত্তর: (a) Every entity in E1 is associated with exactly one entity in E2।** Many-to-one বলে "একটির বেশি নয়", total participation বলে "একটি লাগবেই"; দুটি মিলিয়ে ঠিক একটি।
 
-   **Why.** A *many-to-one* relationship from E1 to E2 means many E1 entities can share the same E2 entity, but one E1 entity can point to only one E2 entity. *Total participation* of E1 means no E1 entity is left out. So every E1 entity has one and only one E2 partner.
+   **আগে বেসিকটা বুঝি**
 
-   E1 has more entities than E2 (its *cardinality*, the number of entities, is larger). Every E1 entity needs a partner, so by simple counting, some E2 entity must be linked to two or more E1 entities.
+   প্রশ্নে তিনটি তথ্য আছে। ধরুন E1 = credit card, E2 = customer।
 
-   ![ER diagram where many Credit cards belong to one Customer, with an arrow toward the one side](images/database-many-to-one-er-arrow.png)
-   *Figure: A many-to-one relationship — many credit cards belong to one customer; the double line shows total participation. Source: GeeksforGeeks.*
+   - **Many-to-one (E1 থেকে E2):** অনেক card একই customer-এর হতে পারে, কিন্তু একটি card-এর মালিক সর্বোচ্চ একজন।
+   - **Total participation:** কোনো card মালিক ছাড়া নেই, কোনো customer card ছাড়া নেই।
+   - **E1-এর cardinality বেশি:** card-এর সংখ্যা customer-এর সংখ্যার চেয়ে বেশি।
 
-   **Why the other options are wrong**
-   - b) Many-to-one forbids an E1 entity from having more than one E2 partner.
-   - c) Since |E1| > |E2|, some E2 entity must have more than one E1 partner, so "exactly one" is false.
-   - d) "At most one" is false for the same counting reason.
+   ![E1-এর a1, a2, a3, a4 থেকে E2-এর b1, b2, b3-তে তীর; a1 ও a2 দুটিই b1-এ গেছে](images/database-many-to-one-total-mapping-0192.svg)
+   *বাম পাশে দেখুন: প্রতিটি a থেকে ঠিক একটি তীর বের হয়েছে। লাল তীর দুটি একই b1-এ গেছে।*
 
-   **Remember for the exam**
-   - **Many-to-one from E1 to E2:** each E1 entity links to **at most one** E2 entity; an E2 entity may link to many E1 entities.
-   - **Total participation** (double line in the diagram): **every** entity of that set takes part — "at least one".
-   - At most one + at least one = **exactly one**.
-   - **Partial participation** (single line): some entities may take part in no relationship at all.
-   - In an ER diagram, an arrow points toward the "one" side.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Many-to-one, তাই প্রতিটি a থেকে তীর ≤ 1।
+   - ধাপ ২: E1 total, তাই প্রতিটি a থেকে তীর ≥ 1।
+   - ধাপ ৩: অতএব প্রতিটি a থেকে তীর ঠিক **1টি**। উত্তর (a)।
+   - ধাপ ৪: তীর মোট 4টি, কিন্তু b আছে 3টি। তাই কোনো না কোনো b-তে একাধিক তীর আসবেই। এটি দিয়ে (c) ও (d) বাদ যায়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) একটি a থেকে দুটি তীর বের হলে সেটি many-to-one থাকে না।
+   - (c) ছবির b1-এ দুটি তীর এসেছে, তাই "প্রত্যেক b-র ঠিক একটি" মিথ্যা।
+   - (d) b1-ই দেখায় "সর্বোচ্চ একটি"-ও মিথ্যা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - দিক খেয়াল করুন: many-to-one E1 থেকে E2 মানে **E1 হলো many পাশ**।
+   - Many পাশের প্রত্যেকের সঙ্গী সর্বোচ্চ 1টি; one পাশের একজনের সঙ্গী অনেক হতে পারে।
+   - Total participation = double line = কমপক্ষে 1টি।
+   - Table বানালে foreign key বসবে many পাশে (E1), আর total বলে সেটি `NOT NULL` হবে।
+   - Silberschatz-এর বইয়ের ER diagram-এ তীরের মাথা **one** পাশের দিকে থাকে।
 
    </blockquote>
    </details>
@@ -7542,29 +10220,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) Two.** In the textbook *advisor* example, a student has at most one advisor (instructor), so *advisor* is one-to-many from instructor to student. Its data fits into the **student** table as a foreign key, so the preferred design has only two tables: `instructor` and `student`.
+   **সঠিক উত্তর: (b) Two।** প্রতি student-এর advisor একজন, তাই advisor-এর ID student-এর table-এই লিখে রাখা যায়; আলাদা তৃতীয় table লাগে না।
 
-   **Why.** Every entity set becomes a table: `instructor(ID, name, salary)` and `student(ID, name, tot_cred)`. A relationship could also become a table, `advisor(s_ID, i_ID)`. But when the relationship is many-to-one, its primary key is the same as the "many" side's key (`s_ID`). Such a table is *redundant* (it repeats information the student table can hold). So we add one column, `i_ID` (the advisor's ID), to the student table and drop the advisor table:
+   **আগে বেসিকটা বুঝি**
+
+   Diagram-এ তিনটি জিনিস আছে:
+
+   - `instructor`: একটি **entity** (যার তথ্য রাখি), তার তথ্য `ID`, `name`, `salary`।
+   - `student`: আরেকটি entity, তার তথ্য `ID`, `name`, `tot_cred` (মোট credit)।
+   - `advisor`: এই দুটির মধ্যে **relationship**, অর্থাৎ কোন instructor কোন student-এর পরামর্শক।
+
+   "Preferred" মানে যে নকশাটি বেশি পছন্দের: অপ্রয়োজনীয় table নেই, আবার তথ্যও হারায় না।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: দুটি entity থেকে দুটি table হবেই: `instructor` আর `student`।
+   - ধাপ ২: সম্পর্কের ধরন দেখি। ছাপানো diagram-এ এটি স্পষ্ট করে লেখা নেই। Silberschatz-এর *Database System Concepts* বইয়ের পরিচিত উদাহরণে তীরের চিহ্ন থাকে, আর তাতে এক instructor অনেক student-এর advisor, কিন্তু এক student-এর advisor সর্বোচ্চ একজন। অর্থাৎ one-to-many।
+   - ধাপ ৩: প্রতি student-এর advisor একজন বলে `student` table-এ একটি বাড়তি column দিলেই সম্পর্কটি ধরা পড়ে:
 
    ```sql
-   student(ID, name, tot_cred, i_ID)   -- i_ID is a foreign key to instructor(ID)
+   instructor(ID, name, salary)
+   student(ID, name, tot_cred, i_ID)   -- i_ID = advisor-এর ID
    ```
 
-   **Why the other options are wrong**
-   - a) The number is definite once the cardinality is known.
-   - c) Three tables are needed only for a many-to-many relationship (or if you keep the redundant advisor table, which is not preferred).
-   - d) The question asks for the preferred design, which is one number: two.
+   - ধাপ ৪: `i_ID` একটি **foreign key**, মানে এটি `instructor` table-এর `ID`-কে দেখায়। মোট table **2টি**।
 
-   **Remember for the exam** — turning a relationship into tables:
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Relationship | Preferred tables for 2 entities | Where the relationship goes |
-   |---|---|---|
-   | One-to-one | 2 | foreign key in either table |
-   | One-to-many / many-to-one | 2 | foreign key in the "many" side table |
-   | Many-to-many | 3 | a separate junction table with both keys |
+   - (a) সম্পর্কের ধরন জানা থাকলে table-এর সংখ্যাও নির্দিষ্ট হয়ে যায়।
+   - (c) Three হয় `advisor(s_ID, i_ID)` নামে আলাদা table রাখলে। সেটি করা যায়, তবে এখানে বাড়তি (redundant), তাই preferred নয়। সম্পর্ক many-to-many হলে অবশ্য তিনটিই লাগত।
+   - (d) "Preferred" বললে একটি নকশাই বোঝায়, দুটি নয়।
 
-   - Each strong entity set always becomes its own table.
-   - A *redundant* relationship table (one whose key is the same as the many-side table's key) is dropped and merged.
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - 1:1 সম্পর্কে 2টি table, foreign key যেকোনো পাশে।
+   - 1:N সম্পর্কে 2টি table, foreign key **N পাশে**।
+   - M:N সম্পর্কে 3টি table।
+   - Foreign key ভুল পাশে দিলে (`instructor`-এ `student_ID`) এক instructor-এর একজনের বেশি student রাখা যেত না।
 
    </blockquote>
    </details>
@@ -7581,25 +10273,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) Two.** This is the textbook *instructor – advisor – student* diagram. A student has at most one advisor, so the relationship is one-to-many and is stored as a foreign key in the student table. Only two tables are needed.
+   **সঠিক উত্তর: (a) Two।** দুটি entity-র দুটি table, আর তাদের সম্পর্কটি একটি বাড়তি column হয়ে তার একটির ভেতরে ঢুকে যায়।
 
-   **Why.** Each entity set becomes one table: `instructor` and `student`. A relationship becomes a table only when it cannot be merged. For a one-to-many (or many-to-one) relationship, we put the primary key of the "one" side (the instructor's ID) as a *foreign key* (a column that refers to another table's primary key) in the "many" side table (student). The separate `advisor` table would be *redundant*, so the preferred design drops it.
+   **প্রশ্নের ছবিটি এখানে নেই।** একই বছরের একই প্রশ্নে ছবিটি ছিল `instructor`, `advisor`, `student`-এর, তাই সেটি ধরেই ব্যাখ্যা করা হলো।
 
-   **Why the other options are wrong**
-   - b) Three tables are needed only for a many-to-many relationship.
-   - c) The question asks for the preferred design, so the answer is one number, not "two or three".
-   - d) Once the cardinality is known, the number of tables is definite.
+   **আগে বেসিকটা বুঝি**
 
-   **Remember for the exam** — turning a relationship into tables:
+   ER diagram হলো database-এর নকশা। এটি থেকে table বানানোর সময় তিনটি প্রশ্ন করতে হয়:
 
-   | Relationship | Preferred tables for 2 entities | Where the relationship goes |
-   |---|---|---|
-   | One-to-one | 2 | foreign key in either table |
-   | One-to-many / many-to-one | 2 | foreign key in the "many" side table |
-   | Many-to-many | 3 | a separate junction table with both keys |
+   - **Entity কয়টি?** যার তথ্য রাখি সেটি entity। এখানে `instructor` আর `student`, তাই 2টি।
+   - **সম্পর্কটি কী?** `advisor`: কোন instructor কোন student-কে পরামর্শ দেন।
+   - **এক পাশে সর্বোচ্চ কয়জন?** এক student-এর advisor একজন, কিন্তু এক instructor-এর student অনেক। একে বলে **one-to-many**।
 
-   - Each strong entity set always becomes its own table.
-   - A *redundant* relationship table (one whose key is the same as the many-side table's key) is dropped and merged.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রতি entity-র একটি table: মোট 2টি।
+   - ধাপ ২: সম্পর্কটি আলাদা table-এ রাখলে এমন হতো:
+
+   | s_ID | i_ID |
+   |---|---|
+   | S1 | I1 |
+   | S2 | I1 |
+
+   - ধাপ ৩: এখানে প্রতিটি student একবারই এসেছে, `student` table-এও সে একবারই আছে। তাহলে `i_ID` column-টি সরাসরি `student` table-এ বসালেই হয়। এই ছোট table-টি অপ্রয়োজনীয় (redundant)।
+   - ধাপ ৪: সেটি বাদ দিলে থাকে **2টি** table।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Three লাগত many-to-many হলে, যেমন এক student-এর অনেক advisor থাকলে। তখন ধাপ ৩-এর কৌশল খাটে না।
+   - (c) Preferred নকশা একটিই, তাই "দুই বা তিন" বলা যায় না।
+   - (d) সম্পর্কের ধরন জানলে সংখ্যা নির্দিষ্ট।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - আগে entity গুনুন, তারপর **শুধু M:N** সম্পর্কের জন্য একটি করে যোগ করুন।
+   - 1:N-এ "one" পাশের key যায় "many" পাশের table-এ, foreign key হয়ে।
+   - সম্পর্কের table-এর key যদি many পাশের key-র সমান হয়, সেই table বাদ দেওয়া যায়।
 
    </blockquote>
    </details>
@@ -7634,27 +10343,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) name, address.** A *composite attribute* is an attribute that can be split into smaller, meaningful parts. In the figure, `name` has the parts `first_name` and `last_name`, and `address` has the parts `city` and `zip`.
+   **সঠিক উত্তর: (c) name, address।** এই দুটি attribute-এর ভেতরেই আরও ছোট ছোট অংশ আছে।
 
-   **Why.** In an ER model, an *attribute* is a property of an entity (for example, the name of an employee). Some attributes are a single piece of data. Others are built from sub-parts. The indentation in the relation shows which attributes have sub-parts. Only `name` and `address` are followed by indented sub-attributes, so these two are composite.
+   **আগে বেসিকটা বুঝি**
 
-   ![ER diagram of Student whose address attribute is split into City, State and Street](images/database-er-composite-attribute.jpg)
-   *Figure: A composite attribute — address is made of City, State and Street. Source: GeeksforGeeks.*
+   **Attribute** মানে কোনো কিছুর একটি তথ্য, যেমন employee-র `ID` বা `name`। সব attribute এক রকম নয়:
 
-   **Why the other options are wrong**
-   - (a) `age` is a *derived* attribute (calculated from `birth_date`), and `ID` is a simple attribute.
-   - (b) `birth_date` is simple, and `age()` is derived — the `()` hints that it is computed.
-   - (d) `name` is composite, but `age` is derived, not composite.
+   - **Simple:** আর ভাগ করা যায় না, যেমন `ID`।
+   - **Composite:** কয়েকটি ছোট অংশ মিলে তৈরি, এবং অংশগুলোর নিজের মানে আছে। "Composite" মানেই মিলিয়ে তৈরি।
+   - **Derived:** লিখে রাখতে হয় না, অন্য তথ্য থেকে হিসাব করা যায়।
 
-   **Remember for the exam** — types of attributes and their ER symbols:
+   প্রশ্নের বাক্সে একটি ইঙ্গিত আছে: যে নামগুলো একটু **ডানে সরানো** (indent করা), সেগুলো ঠিক উপরের নামটির অংশ।
 
-   | Attribute | Meaning | Example | ER symbol |
-   |---|---|---|---|
-   | Simple | cannot be divided | ID, roll_no | oval |
-   | Composite | made of smaller parts | name, address | oval with sub-ovals |
-   | Multivalued | many values for one entity | phone numbers | double oval |
-   | Derived | calculated from another attribute | age (from birth_date) | dashed oval |
-   | Key | uniquely identifies an entity | ID | underlined name |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ![employee-র attribute: name ভেঙে first_name ও last_name, address ভেঙে city ও zip; ID, birth_date ও age ভাঙে না](images/database-composite-name-address-0195.svg)
+   *সবুজ দুটি দেখুন: শুধু এদের নিচেই শাখা আছে।*
+
+   - ধাপ ১: `name`-এর নিচে ডানে সরানো আছে `first_name`, `last_name`। তাই `name` composite।
+   - ধাপ ২: `address`-এর নিচে আছে `city`, `zip`। তাই `address`-ও composite।
+   - ধাপ ৩: `ID`, `birth_date`, `age()`-এর নিচে কিছু নেই।
+   - ধাপ ৪: উত্তর **name, address**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) `ID` simple। `age()`-এর পাশের `()` বোঝায় এটি হিসাব করে বের করা হয়, অর্থাৎ derived।
+   - (b) `age` derived, `birth_date` simple।
+   - (d) `name` ঠিক আছে, কিন্তু `age` composite নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | ধরন | উদাহরণ | ER diagram-এ চিহ্ন |
+   |---|---|---|
+   | Simple | `ID` | সাধারণ ellipse |
+   | Composite | `name`, `address` | ellipse থেকে আরও ellipse |
+   | Multivalued | একাধিক phone | double ellipse |
+   | Derived | `age` | dashed ellipse |
+
+   - Composite আর multivalued গুলিয়ে ফেলবেন না: composite = একটি মানের অনেক **অংশ**, multivalued = অনেকগুলো **মান**।
+   - Table বানানোর সময় composite attribute-এর ছোট অংশগুলোই column হয়: `first_name`, `last_name`, `city`, `zip`।
 
    </blockquote>
    </details>
@@ -7680,33 +10407,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) Two.** The arrow from *advisor* to *instructor* means each student has at most one advisor — a many-to-one relationship from student to instructor. Such a relationship is stored as a foreign key in the `student` table, so only two tables are needed.
+   **সঠিক উত্তর: (b) Two।** তীরটি বলছে প্রতি student-এর advisor সর্বোচ্চ একজন, তাই advisor-এর ID `student` table-এর একটি column হয়ে যায়; table লাগে মাত্র দুটি।
 
-   **Why.** In ER notation, an arrow points to the "one" side. Here many students can share one instructor as advisor, but a student has only one advisor. When converting to tables:
+   **আগে বেসিকটা বুঝি**
 
-   - `instructor(ID, name, salary)` — one table.
-   - `student(ID, name, tot_cred, i_ID)` — one table; `i_ID` is a *foreign key* (a column that refers to the primary key of another table) holding the advisor's ID.
+   Diagram-টি পড়ার নিয়ম:
 
-   A separate `advisor(s_ID, i_ID)` table would have the same key as `student`, so it is *redundant* and is merged into `student`.
+   - `instructor` ও `student` হলো **entity**, অর্থাৎ যাদের তথ্য রাখা হবে। ভেতরে তাদের attribute লেখা।
+   - মাঝের `advisor` হলো তাদের **relationship**।
+   - `advisor` থেকে `instructor`-এর দিকে **তীরের মাথা** আছে, `student`-এর দিকে নেই। এই notation-এ তীরের মাথা মানে "এই পাশে সর্বোচ্চ একজন"। তাই এক student-এর instructor একজন, কিন্তু এক instructor-এর student অনেক।
 
-   ![ER diagram of Student enrolling in Course with an arrow toward Course, showing a many-to-one relationship](images/database-many-to-one-min-tables.webp)
-   *Figure: Many-to-one relationship — the relationship merges into the "many" side table, giving 2 tables. Source: GeeksforGeeks.*
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong**
-   - a) Instructor and student are two different entity sets, so one table cannot hold both cleanly.
-   - c) Three tables are needed only for many-to-many, or when the redundant advisor table is kept.
-   - d) The arrow fixes the cardinality, so the number is definite.
+   ![উপরে ER diagram, নিচে দুটি table; student table-এর বাড়তি i_ID column instructor-এর ID-কে দেখায়](images/database-advisor-two-tables-0196.svg)
+   *সবুজ `i_ID` column-টি দেখুন: পুরো advisor সম্পর্কটি এখানেই ধরা আছে।*
 
-   **Remember for the exam** — turning a relationship into tables:
+   - ধাপ ১: দুটি entity থেকে `instructor(ID, name, salary)` ও `student(ID, name, tot_cred)`।
+   - ধাপ ২: প্রতি student-এর advisor একজন, তাই `student`-এ একটি `i_ID` ঘরই যথেষ্ট।
+   - ধাপ ৩: ছবিতে S1 আর S2 দুজনেরই `i_ID = I1`, মানে দুজনের advisor Rahman। সম্পর্কটি পুরোপুরি রাখা গেল।
+   - ধাপ ৪: মোট **2টি** table।
 
-   | Relationship | Preferred tables for 2 entities | Where the relationship goes |
-   |---|---|---|
-   | One-to-one | 2 | foreign key in either table |
-   | One-to-many / many-to-one | 2 | foreign key in the "many" side table |
-   | Many-to-many | 3 | a separate junction table with both keys |
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - Each strong entity set always becomes its own table.
-   - A *redundant* relationship table (one whose key is the same as the many-side table's key) is dropped and merged.
+   - (a) এক table-এ রাখলে একই instructor-এর নাম আর salary প্রতিটি student-এর row-তে বারবার লিখতে হতো।
+   - (c) Three হয় `advisor(s_ID, i_ID)` আলাদা রাখলে। এখানে সেটি বাড়তি, তাই preferred নয়।
+   - (d) তীর থেকেই সম্পর্কের ধরন জানা যাচ্ছে, তাই সংখ্যা নির্দিষ্ট।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - তীরের মাথা = **one** পাশ। মাথা ছাড়া দাগ = **many** পাশ।
+   - Foreign key বসে many পাশে; এখানে `student`-এ।
+   - দুই দিকেই মাথা = 1:1 (2টি table); কোনো দিকেই মাথা নেই = M:N (3টি table)।
+   - কোনো student-এর advisor না থাকলে তার `i_ID` হবে `NULL`।
 
    </blockquote>
    </details>
@@ -7723,27 +10455,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Derived.** A *derived attribute* is an attribute whose value is calculated from other data instead of being stored directly. cgpa is computed from the GPA of all courses, so it is derived.
+   **সঠিক উত্তর: (b) Derived।** cgpa কেউ আলাদা করে ঠিক করে দেয় না; সব course-এর GPA থেকে হিসাব করে বের হয়।
 
-   **Why.** Some attributes are *stored* (we save them in the table, like `birth_date`). Others can be worked out from stored values whenever we need them, like `age` from `birth_date`, or a student's `cgpa` from course GPAs. In an ER diagram, a derived attribute is drawn as a **dashed oval**.
+   **আগে বেসিকটা বুঝি**
 
-   ![ER diagram of Student with roll_no, name, DOB and a dashed oval for the derived attribute Age](images/database-er-derived-attribute-age.jpg)
-   *Figure: Age is a derived attribute (dashed oval) calculated from DOB. Source: GeeksforGeeks.*
+   **Attribute** হলো কোনো কিছুর একটি তথ্য, যেমন student-এর `name`। তথ্য দুভাবে পাওয়া যায়:
 
-   **Why the other options are wrong**
-   - (a) Multivalued means one entity has several values (e.g. many phone numbers). A student has only one cgpa.
-   - (c) "Output is always single side" is not a type of attribute.
-   - (d) Composite means the attribute is made of parts (e.g. name = first + last). cgpa has no parts.
+   - **Stored attribute:** যা সরাসরি লিখে রাখতে হয়, যেমন জন্মতারিখ।
+   - **Derived attribute:** যা লিখে রাখা অন্য তথ্য থেকে হিসাব করা যায়, যেমন জন্মতারিখ থেকে বয়স। "Derive" মানে কোনো কিছু থেকে বের করে আনা।
 
-   **Remember for the exam** — types of attributes and their ER symbols:
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Attribute | Meaning | Example | ER symbol |
-   |---|---|---|---|
-   | Simple | cannot be divided | ID, roll_no | oval |
-   | Composite | made of smaller parts | name, address | oval with sub-ovals |
-   | Multivalued | many values for one entity | phone numbers | double oval |
-   | Derived | calculated from another attribute | age (from birth_date) | dashed oval |
-   | Key | uniquely identifies an entity | ID | underlined name |
+   - ধাপ ১: প্রশ্নের মূল শব্দ "**calculated** using the GPA of all courses"।
+   - ধাপ ২: ধরুন একজনের তিন course-এর GPA 4.00, 3.50 ও 3.00, সব course-এর credit সমান। তাহলে cgpa = (4.00 + 3.50 + 3.00) ÷ 3 = 3.50।
+   - ধাপ ৩: একটি course-এর GPA বদলালে cgpa-ও বদলে যাবে। অর্থাৎ cgpa নিজে স্বাধীন নয়, অন্যের উপর নির্ভরশীল।
+   - ধাপ ৪: তাই এটি **Derived** attribute।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Multivalued মানে একজনের অনেকগুলো মান, যেমন তিনটি phone number। GPA অনেকগুলো, কিন্তু cgpa একটিই; এখানে অনেকে ভুল করেন।
+   - (c) "Output is always single side" কোনো attribute-এর ধরন নয়।
+   - (d) Composite মানে ছোট অংশে ভাঙা যায়, যেমন নামের first ও last। 3.50-কে এভাবে ভাঙা যায় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - প্রশ্নে "calculated", "computed" বা "obtained from" থাকলে উত্তর সাধারণত **derived**।
+   - ER diagram-এ derived attribute আঁকা হয় **dashed ellipse** দিয়ে।
+   - পরিচিত উদাহরণ: date of birth থেকে age, price × quantity থেকে total।
+   - Derived মান সাধারণত জমা রাখা হয় না, দরকারে হিসাব করা হয়। এতে পুরোনো মান থেকে যাওয়ার ভয় থাকে না।
 
    </blockquote>
    </details>
@@ -7773,24 +10512,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) name, address.** A *composite attribute* is made of other, smaller attributes. `name` is made of `first_name` and `last_name`, and `address` is made of `city` and `zip`.
+   **সঠিক উত্তর: (c) name, address।** তালিকায় শুধু এই দুটির নিচেই ছোট ছোট অংশ লেখা আছে।
 
-   **Why.** An *attribute* describes an entity, such as an employee's ID or name. When an attribute has sub-attributes under it, it is composite. In the listing, only `name` and `address` have indented sub-attributes. The rest (`ID`, `birth_date`, `age`) stand alone.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - (a) `age` and `ID` have no sub-parts. `age` is a *derived* attribute (calculated from `birth_date`).
-   - (b) `birth_date` is a simple, stored attribute.
-   - (d) `name` is composite, but `age` is not.
+   **Composite attribute** হলো এমন তথ্য, যাকে অর্থপূর্ণ ছোট অংশে ভাগ করা যায়। পুরো ঠিকানার কথা ভাবুন: "Dhaka, 1207" আসলে দুটি তথ্য, একটি শহর আর একটি zip। যা আর ভাগ করা যায় না, তা **simple attribute**।
 
-   **Remember for the exam** — types of attributes and their ER symbols:
+   ভাগ করে রাখলে লাভ কী? শুধু Dhaka-র employee খুঁজতে চাইলে `city` দিয়ে সরাসরি খোঁজা যায়; পুরো ঠিকানার ভেতরে হাতড়াতে হয় না।
 
-   | Attribute | Meaning | Example | ER symbol |
-   |---|---|---|---|
-   | Simple | cannot be divided | ID, roll_no | oval |
-   | Composite | made of smaller parts | name, address | oval with sub-ovals |
-   | Multivalued | many values for one entity | phone numbers | double oval |
-   | Derived | calculated from another attribute | age (from birth_date) | dashed oval |
-   | Key | uniquely identifies an entity | ID | underlined name |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   তালিকাটি উপর থেকে নিচে পড়ি। ডানে সরানো নাম মানে উপরের নামের অংশ।
+
+   | Attribute | নিচে অংশ আছে? | ধরন |
+   |---|---|---|
+   | `ID` | না | simple |
+   | `name` | `first_name`, `last_name` | **composite** |
+   | `address` | `city`, `zip` | **composite** |
+   | `birth_date` | না | simple |
+   | `age` | না | derived (জন্মতারিখ থেকে হিসাব) |
+
+   দুটি composite পাওয়া গেল: **name** ও **address**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) `age` আর `ID` কোনোটির নিচেই অংশ নেই।
+   - (b) `birth_date`-কে দিন, মাস, বছরে ভাগ করা যায় বলে মনে হতে পারে। কিন্তু তালিকায় তা ভাগ করা নেই, আর database-এ এটি সাধারণত একটিমাত্র `DATE` মান।
+   - (d) `name` ঠিক, `age` নয়। জোড়ার একটি ভুল হলে পুরো অপশনই ভুল।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Composite = অংশে ভাঙা যায়; **multivalued** = একসঙ্গে অনেক মান; **derived** = হিসাব করা মান।
+   - এক attribute একই সঙ্গে composite ও multivalued হতে পারে, যেমন একজনের দুটি address।
+   - **Composite attribute** আর **composite key** আলাদা: composite key মানে একাধিক column মিলে একটি key।
+   - ER diagram-এ composite attribute-এর ellipse থেকে আরও ছোট ellipse বের হয়।
 
    </blockquote>
    </details>
@@ -7807,29 +10562,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) Derived.** CGPA is not entered directly; it is calculated from the GPAs of all the courses, so it is a **derived attribute**.
+   **সঠিক উত্তর: (b) Derived।** cgpa আসে অন্য তথ্য, অর্থাৎ সব course-এর gpa থেকে হিসাব হয়ে।
 
-   In the ER (Entity-Relationship) model, an *attribute* is a property of an entity, such as a student's name or roll number. A **derived attribute** is one whose value can be worked out from other stored attributes. The classic example is *Age*, which can be computed from *Date of Birth*. The attribute it is computed from (DOB, or here the course GPAs) is called a **stored attribute**. In an ER diagram a derived attribute is drawn as a **dashed (dotted) ellipse**.
+   **আগে বেসিকটা বুঝি**
 
-   ![ER diagram of the Student entity with attributes roll_no (underlined), name, DOB and Age drawn as a dashed ellipse](images/database-er-derived-attribute-age.jpg)
-   *Figure: Age is a derived attribute (dashed ellipse) computed from DOB. Source: GeeksforGeeks.*
+   Table-এর প্রতিটি তথ্যকে বলে **attribute**। একটি attribute চিনতে তিনটি প্রশ্ন করা যায়:
 
-   **Why the other options are wrong**
+   - মানটি কি অন্য তথ্য থেকে **হিসাব** করা যায়? হ্যাঁ হলে **derived**, না হলে **stored**।
+   - মানটি কি **ছোট অংশে** ভাঙা যায়? হ্যাঁ হলে **composite**, না হলে **simple**।
+   - একজনের কি **একাধিক মান** থাকতে পারে? হ্যাঁ হলে **multivalued**, না হলে **single-valued**।
 
-   - **a) Multivalued** means one entity can have many values, such as several phone numbers. A student has only one CGPA.
-   - **c) Simple** means the attribute cannot be divided and is stored as it is. CGPA is not stored independently; it depends on other values.
-   - **d) Composite** means the attribute splits into parts, such as Name → First, Middle, Last. CGPA does not split into parts.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   cgpa-কে তিনটি প্রশ্নই করি:
 
-   | Attribute type | Meaning | Example | ER symbol |
-   |---|---|---|---|
-   | Simple | cannot be divided | Roll no | plain ellipse |
-   | Composite | made of sub-parts | Name, Address | ellipse with child ellipses |
-   | Single-valued | one value | Age | plain ellipse |
-   | Multivalued | many values | Phone numbers | double ellipse |
-   | Derived | computed from others | Age, CGPA | dashed ellipse |
-   | Key | identifies the entity | Student ID | underlined name |
+   - ধাপ ১: হিসাব করা যায়? হ্যাঁ, প্রশ্নেই লেখা "calculated using the all course's gpa"। তাই derived।
+   - ধাপ ২: অংশে ভাঙা যায়? না।
+   - ধাপ ৩: একজনের একাধিক cgpa? না, একটিই।
+   - ধাপ ৪: প্রশ্নটি জোর দিয়েছে মানটি **কীভাবে এসেছে** তার উপর, তাই উত্তর **Derived**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Multivalued হলে এক student-এর অনেকগুলো cgpa থাকত।
+   - (c) cgpa ভাঙা যায় না, সে হিসেবে simple বলাও চলে। কিন্তু প্রশ্নে যে তথ্যটি দেওয়া (হিসাব করে পাওয়া), তা সবচেয়ে ঠিকভাবে বোঝায় derived।
+   - (d) Composite হতে হলে `name`-এর মতো ছোট অংশ লাগত।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Attribute | উদাহরণ | ER diagram-এ চিহ্ন |
+   |---|---|---|
+   | Derived | age, cgpa | dashed ellipse |
+   | Multivalued | phone number | double ellipse |
+   | Composite | name, address | ellipse-এর সঙ্গে ছোট ellipse |
+   | Key | student ID | নামের নিচে দাগ |
+
+   - যেখান থেকে হিসাব হয় (এখানে course-এর gpa), সেটি **stored attribute**।
+   - এক attribute একসঙ্গে একাধিক ধরনের হতে পারে; প্রশ্নের ইঙ্গিত দেখে বাছুন।
 
    </blockquote>
    </details>
@@ -7846,24 +10614,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Table.** A many-to-many relationship cannot be stored with just one foreign key, so in the real database it becomes a separate **table** (a *junction table*) that holds the primary keys of both entities.
+   **সঠিক উত্তর: (A) Table।** দুই দিকেই "অনেক" হলে সম্পর্কটি কোনো একটি ঘরে ধরে না, তাই তার জন্য আলাদা একটি table বানাতে হয়।
 
-   **Why.** In a *many-to-many* (M:N) relationship, one student can enroll in many courses, and one course can have many students. If we put a single `course_id` column in the student table, a student could have only one course. So we create a new table, for example `Enrollment(student_id, course_id)`. Each row says "this student takes this course". Both columns are *foreign keys* (columns that refer to another table's primary key), and together they form the primary key of the new table.
+   **আগে বেসিকটা বুঝি**
 
-   ![ER diagram where Student enrolls in Compulsory Courses with cardinality n to m](images/database-er-many-to-many-student-course.webp)
-   *Figure: A many-to-many relationship — Student (n) enrolls in Courses (m); "enrolls" becomes its own table. Source: GeeksforGeeks.*
+   **Many-to-many** (M:N) সম্পর্কে দুই পাশের একজন অন্য পাশের অনেকের সঙ্গে যুক্ত হতে পারে। যেমন:
 
-   **Why the other options are wrong**
-   - B) A field is one column; a single column cannot hold many links per row.
-   - C) A row is one record, not a whole relationship.
-   - D) A primary key is only the identifier of a table, not the structure that stores the relationship.
+   - একজন student অনেক course নিতে পারে।
+   - একটি course-এ অনেক student থাকতে পারে।
 
-   **Remember for the exam**
-   - Entity set → table; attribute → column (field); one entity → row (tuple/record).
-   - 1:1 or 1:N relationship → a **foreign key** column, no new table.
-   - M:N relationship → a new **junction table** (also called bridge, link, associative or cross-reference table).
-   - The junction table's primary key is usually the **combination** of the two foreign keys.
-   - Any attributes of the M:N relationship itself (e.g. grade, enroll_date) go into the junction table.
+   এখন এই তথ্য কোথায় লিখবেন? `Student` table-এ `course_id` column দিলে এক student-এর একটি course-ই লেখা যায়। `Course` table-এ `student_id` দিলে এক course-এ একজন student। কোনোটিতেই কাজ হয় না, কারণ table-এর এক ঘরে একটি মানই থাকে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: সমাধান হলো জোড়াগুলো আলাদা করে লেখা: "কে, কোন course"।
+   - ধাপ ২: প্রতিটি জোড়ার জন্য একটি row। সব জোড়া মিলে একটি নতুন table, যেমন `Enrollment`।
+
+   ![Student ও Course-এর মাঝে নতুন Enrollment table; এর তিনটি row-তে (1,C1), (1,C2), (2,C1) জোড়া](images/database-junction-enrollment-0200.svg)
+   *মাঝের সবুজ table-টি দেখুন: Rina-র দুটি course দুটি আলাদা row-তে।*
+
+   - ধাপ ৩: তাই ER diagram-এর M:N সম্পর্ক আসল database-এ হয় একটি **table**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) Field মানে একটি column। উপরে দেখলাম, একটি column-এ M:N ধরে না। 1:N হলে একটি foreign key field-ই যথেষ্ট হতো।
+   - (C) Row-তে থাকে সম্পর্কের একটিমাত্র জোড়া, পুরো সম্পর্ক নয়।
+   - (D) Primary key শুধু row চেনায়, সম্পর্ক জমা রাখে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - এই মাঝের table-এর নাম **junction table**; bridge, join বা associative table-ও বলে।
+   - এতে দুটি foreign key থাকে, আর সাধারণত দুটি মিলেই primary key: `(student_id, course_id)`।
+   - সম্পর্কের নিজের তথ্য, যেমন grade বা ভর্তির তারিখ, এই table-এই রাখা হয়।
+   - একটি M:N আসলে দুটি 1:N-এ ভেঙে যায়।
+   - Entity হয় table, attribute হয় column, একজন entity হয় একটি row।
 
    </blockquote>
    </details>
@@ -7877,28 +10661,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: the degree of a relation is the number of attributes (columns) it has.** The given answer describes the degree of a *relationship* in an ER diagram, which is a different idea: the number of entity types (entity sets) that take part in it.
+   **সঠিক উত্তর: একটি relationship-এর সঙ্গে যতগুলো entity type যুক্ত, সেই সংখ্যাই তার degree।** এটি দেওয়া উত্তরের কথা। তবে প্রশ্নে লেখা "relation", আর relation (table)-এর degree হলো তার **attribute বা column-এর সংখ্যা**। দুটি আলাদা ধারণা, তাই দুটিই জেনে রাখুন।
 
-   **Why.** In the relational model, a *relation* is a table, an *attribute* is a column and a *tuple* is a row. The **degree** of a relation counts its columns. For example, `Student(id, name, dept)` has degree 3, no matter how many rows it holds.
+   **আগে বেসিকটা বুঝি**
 
-   In the ER model, a *relationship* connects entity sets. Its **degree** counts how many entity sets it connects:
+   নাম দুটি প্রায় এক, কিন্তু জিনিস আলাদা:
 
-   - **Unary** (degree 1): one entity set related to itself, e.g. an employee manages employees.
-   - **Binary** (degree 2): two entity sets, e.g. student *enrolls in* course. This is the most common.
-   - **Ternary** (degree 3): three entity sets, e.g. supplier *supplies* part *to* project.
+   - **Relation** = table। এটি relational model-এর শব্দ।
+   - **Relationship** = দুটি বা তার বেশি জিনিসের সম্পর্ক। এটি ER diagram-এর শব্দ, যেমন Student *enrolls in* Course।
+   - **Entity type** = যে ধরনের জিনিসের তথ্য রাখি, যেমন Student বা Course।
 
-   Exams use both meanings, so read the word carefully: *relation* (table) or *relationship* (ER link).
+   "Degree" দুই জায়গাতেই একটি সংখ্যা, শুধু গোনার জিনিস আলাদা।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Term | Meaning | Example |
+   **Relationship ধরলে** (দেওয়া উত্তর) entity type গুনি:
+
+   | নাম | Degree | উদাহরণ |
    |---|---|---|
-   | Degree of a **relation** (table) | number of attributes (columns) | `Student(id, name, dept)` → 3 |
-   | Cardinality of a **relation** | number of tuples (rows) | 50 students → 50 |
-   | Degree of a **relationship** (ER) | number of entity sets taking part | unary = 1, binary = 2, ternary = 3 |
-   | Cardinality ratio of a relationship | 1:1, 1:N, M:N | one student, many courses |
+   | Unary (recursive) | 1 | Employee আরেক Employee-কে পরিচালনা করে |
+   | Binary | 2 | Student course নেয় |
+   | Ternary | 3 | Supplier একটি Project-এ Part দেয় |
 
-   - A *unary* (recursive) relationship links an entity set to itself, e.g. Employee *manages* Employee.
+   Unary-তে মানুষ দুজন, কিন্তু দুজনই Employee, অর্থাৎ entity type একটিই। তাই degree 1।
+
+   **Relation ধরলে** column গুনি: `Student(id, name, dept)`-এ column তিনটি, তাই degree 3। Row 10টি হোক বা 10,000টি, degree বদলায় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - প্রশ্নের শব্দটি খেয়াল করুন: relati**on** হলে column গুনুন, relati**onship** হলে entity type গুনুন।
+   - Relation-এর **cardinality** = row-এর সংখ্যা।
+   - Relationship-এর **cardinality ratio** = 1:1, 1:N বা M:N।
+   - Binary relationship সবচেয়ে বেশি দেখা যায়।
+   - লিখিত পরীক্ষায় শুধু "degree of a relation" এলে column-এর সংখ্যা লিখে পাশে relationship-এর কথাও উল্লেখ করা নিরাপদ।
 
    </blockquote>
    </details>
@@ -7909,25 +10704,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: the degree of a relation is the number of attributes (columns) in it.**
+   **সঠিক উত্তর: একটি relation-এ যতগুলো attribute (column) আছে, সেই সংখ্যাই তার degree।** Row কয়টি, তাতে degree-র কিছু আসে যায় না।
 
-   **Why.** In the relational model, a *relation* is a table. Each column is an *attribute* and each row is a *tuple*. The **degree** counts the attributes. It depends only on the table's design (its *schema*), not on how much data is stored. For example, `Student(id, name, dept)` has degree 3, whether it holds 0 rows or 1,000 rows.
+   **আগে বেসিকটা বুঝি**
 
-   Do not mix it up with **cardinality**, which is the number of tuples (rows) and changes as rows are inserted or deleted.
+   Relational model হলো table দিয়ে data রাখার তত্ত্ব। এতে চেনা জিনিসগুলোর আলাদা নাম আছে:
 
-   ![A STUDENT relation showing attributes as columns, tuples as rows, degree across the columns and cardinality down the rows](images/database-relational-model-terminology.webp)
-   *Figure: Relational model terms — degree is the count of attributes, cardinality is the count of tuples. Source: GeeksforGeeks.*
+   - **Relation** = table
+   - **Attribute** = column, অর্থাৎ এক ধরনের তথ্য, যেমন `name`
+   - **Tuple** = row, অর্থাৎ একজনের সব তথ্য
 
-   **Remember for the exam**
+   একটি table-এর দুটি মাপ: পাশাপাশি কত চওড়া, আর উপর-নিচে কত লম্বা। চওড়ার মাপ **degree**, লম্বার মাপ **cardinality**।
 
-   | Term | Meaning | Example |
-   |---|---|---|
-   | Degree of a **relation** (table) | number of attributes (columns) | `Student(id, name, dept)` → 3 |
-   | Cardinality of a **relation** | number of tuples (rows) | 50 students → 50 |
-   | Degree of a **relationship** (ER) | number of entity sets taking part | unary = 1, binary = 2, ternary = 3 |
-   | Cardinality ratio of a relationship | 1:1, 1:N, M:N | one student, many courses |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - A *unary* (recursive) relationship links an entity set to itself, e.g. Employee *manages* Employee.
+   ![Student table: id, name, dept তিনটি column তাই degree 3; চারটি row তাই cardinality 4](images/database-degree-and-cardinality-0202.svg)
+   *নীল তীর পাশাপাশি column গোনে (degree), সবুজ তীর উপর-নিচে row গোনে (cardinality)।*
+
+   - ধাপ ১: column গুনি: `id`, `name`, `dept`। মোট 3টি, তাই **degree = 3**।
+   - ধাপ ২: row গুনি: 4টি, তাই cardinality = 4। উপরের নামের সারিটি গোনা হয় না, কারণ সেটি data নয়।
+   - ধাপ ৩: নতুন একজন student যোগ হলে cardinality হবে 5, কিন্তু degree থাকবে 3। `phone` নামে নতুন column দিলে তবেই degree হবে 4।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Degree** = column-এর সংখ্যা; **cardinality** = row-এর সংখ্যা। MCQ-তে এ দুটি উল্টে দেওয়া হয়।
+   - Data ঢোকালে বা মুছলে cardinality বদলায়; degree বদলায় table-এর গঠন বদলালে।
+   - R-এর degree m ও row p, S-এর degree n ও row q হলে Cartesian product `R × S`-এর degree = m + n, cardinality = p × q।
+   - ER diagram-এর **relationship**-এর degree আলাদা জিনিস: কয়টি entity type যুক্ত (unary 1, binary 2, ternary 3)।
 
    </blockquote>
    </details>
@@ -7944,25 +10747,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) A tuple in a database represents a Record.** A *tuple* is one row of a table, and one row holds all the values of a single record (for example, one student).
+   **সঠিক উত্তর: (c) A tuple in a database represents a Record।** Tuple হলো table-এর একটি row, আর একটি row-তে থাকে একজনের পুরো তথ্য, অর্থাৎ একটি record।
 
-   **Why.** In the relational model, data is kept in *relations* (tables). Each row is called a tuple and each column is called an *attribute*. A tuple such as `(1, 'Ram', 'Delhi')` gives every attribute value for one real-world item. In file-processing language, the same thing is called a *record*.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - a) A column is an *attribute* (or field), not a tuple.
-   - b) The database *schema* is the overall design (table names, columns, types), not one row.
-   - d) "Database topology" is not a relational term; it is not what a tuple means.
+   একই জিনিসের তিন রকম নাম চালু আছে, কারণ তিন দল মানুষ তিন ভাষায় কথা বলে:
 
-   **Remember for the exam** — the same thing has three names:
-
-   | Formal (relational model) | Table view | File view |
+   | তত্ত্বের ভাষা | Table-এর ভাষা | File-এর ভাষা |
    |---|---|---|
    | Relation | Table | File |
-   | Tuple | Row | Record |
+   | **Tuple** | **Row** | **Record** |
    | Attribute | Column | Field |
-   | Domain | allowed values of a column | — |
 
-   - Degree = number of attributes; cardinality = number of tuples.
+   তালিকাটি পাশাপাশি পড়ুন: প্রতিটি লাইনের তিনটি শব্দ একই জিনিস বোঝায়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   | id | name | city |
+   |---|---|---|
+   | 1 | Rina | Dhaka |
+   | 2 | Karim | Khulna |
+
+   - ধাপ ১: `(1, Rina, Dhaka)` একটি পুরো row। এটিই একটি **tuple**।
+   - ধাপ ২: এতে Rina-র সব তথ্য একসঙ্গে আছে। একজনের সব তথ্য একসঙ্গে থাকলে তাকে বলে **record**।
+   - ধাপ ৩: তাই tuple = row = record।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Column হলো attribute। উপরের `city`-র নিচে `Dhaka, Khulna` একটি column; এটি কোনো একজনের তথ্য নয়।
+   - (b) Schema হলো table-এর নকশা: কী কী column, কোনটির data type কী। Tuple হলো সেই নকশায় বসানো আসল data।
+   - (d) Topology শব্দটি network-এর গঠন বোঝাতে লাগে (star, bus)। Tuple-এর সঙ্গে সম্পর্ক নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Cardinality = tuple-এর সংখ্যা; degree = attribute-এর সংখ্যা।
+   - তত্ত্ব অনুযায়ী relation-এ একই tuple দুবার থাকে না, আর tuple-এর কোনো ক্রম নেই।
+   - Schema খুব কম বদলায়, tuple প্রতিদিনই বদলাতে পারে।
 
    </blockquote>
    </details>
@@ -7980,29 +10800,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) 7.2.** The `interest` column is defined as `numeric(2,1)`: at most 2 digits in total, and exactly 1 of them after the decimal point. Only 7.2 fits that format.
+   **সঠিক উত্তর: (b) 7.2।** Column-টিতে মোট 2টি digit রাখা যায়, যার 1টি থাকবে দশমিকের পরে; শুধু 7.2 এই মাপে মেলে।
 
-   **Why.** In SQL, `NUMERIC(p, s)` (also written `DECIMAL(p, s)`) stores exact decimal numbers.
+   **প্রশ্নের একটি অংশ ছাপায় নেই:** "defined as follows"-এর পরে column-এর definition থাকার কথা, কিন্তু নেই। অপশন আর উত্তর মিলিয়ে দেখলে সেটি `interest numeric(2,1)` ছিল বলে ধরা যায়। নিচের সমাধান সেই ধরে।
 
-   - **p (precision)** = the total number of digits, before and after the decimal point.
-   - **s (scale)** = the number of digits after the decimal point.
+   **আগে বেসিকটা বুঝি**
 
-   So digits allowed before the point = p − s = 2 − 1 = 1. A valid value looks like `d.d`, for example 7.2, 0.5 or 9.9.
+   `numeric(p, s)` হলো দশমিক সংখ্যা রাখার একটি SQL data type। ভেতরের দুটি সংখ্যার মানে:
 
-   Check each option:
+   - **p (precision):** মোট কয়টি digit রাখা যাবে, দশমিকের আগে ও পরে মিলিয়ে।
+   - **s (scale):** তার মধ্যে কয়টি দশমিকের **পরে**।
 
-   | Value | Digits in total | Digits after point | Fits numeric(2,1)? |
+   অতএব দশমিকের আগে থাকতে পারে p − s টি digit। দশমিক বিন্দুটি গোনা হয় না।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: `numeric(2,1)` মানে মোট 2টি digit, দশমিকের পরে 1টি।
+   - ধাপ ২: দশমিকের আগে 2 − 1 = 1টি। তাই চেহারা হবে `d.d`।
+   - ধাপ ৩: প্রতিটি অপশন মেলাই।
+
+   | মান | আগে | পরে | মেলে? |
    |---|---|---|---|
-   | 65.2 | 3 | 1 | No — 2 digits before the point |
-   | 7.2 | 2 | 1 | **Yes** |
-   | 19.02 | 4 | 2 | No |
-   | 1.03 | 3 | 2 | No — 2 digits after the point |
+   | 65.2 | 2 | 1 | না, আগে একটি digit বেশি |
+   | **7.2** | 1 | 1 | **হ্যাঁ** |
+   | 19.02 | 2 | 2 | না, দুই দিকেই বেশি |
+   | 1.03 | 1 | 2 | না, পরে একটি digit বেশি |
 
-   **Remember for the exam**
-   - `NUMERIC(5,2)` holds values from −999.99 to 999.99.
-   - 1234.567 has precision 7 and scale 3.
-   - `NUMERIC` and `DECIMAL` are exact types; `FLOAT` and `REAL` are approximate.
-   - `CHAR(n)` is fixed length; `VARCHAR(n)` is variable length up to n characters.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 65.2 রাখতে `numeric(3,1)` লাগে। এখানে দিলে error হবে।
+   - (c) 19.02 রাখতে `numeric(4,2)` লাগে।
+   - (d) 1.03 হুবহু রাখতে `numeric(3,2)` লাগে। PostgreSQL-এর মতো DBMS এটিকে গোল করে 1.0 বানিয়ে রাখবে, অর্থাৎ আসল মান থাকবে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - দশমিকের **আগে** digit বেশি হলে error; **পরে** বেশি হলে সাধারণত round হয়ে যায়।
+   - `numeric(2,1)`-এর সবচেয়ে বড় মান 9.9; `numeric(5,2)`-এর 999.99।
+   - `NUMERIC` ও `DECIMAL` হুবহু মান রাখে; `FLOAT` ও `REAL` রাখে কাছাকাছি মান। তাই টাকার হিসাবে `NUMERIC` ভালো।
 
    </blockquote>
    </details>
@@ -8019,20 +10853,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Student.** An *entity* is a real-world object or thing that we store data about and that can be told apart from others. A student is such an object; the other options are only properties (attributes) of an entity.
+   **সঠিক উত্তর: (B) Student।** Student একটি আস্ত জিনিস, যার তথ্য আমরা রাখি; বাকি তিনটি শুধু কারও তথ্য।
 
-   **Why.** In the ER model, an *entity* is a "thing" — a person, place, object or event — such as a student, a teacher or a course. A group of similar entities is an *entity set*, which becomes a table. An *attribute* is a property that describes an entity, such as a student's roll number or name; it becomes a column.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - A) Roll No. describes a student — it is an attribute (often the key attribute).
-   - C) Passport No. describes a person — it is an attribute.
-   - D) Department ID describes a department — it is an attribute (the key of the Department entity).
+   - **Entity:** বাস্তবের এমন কেউ বা কিছু, যাকে অন্যদের থেকে আলাদা করা যায় এবং যার তথ্য রাখতে চাই। মানুষ, বস্তু, জায়গা বা ঘটনা, সবই হতে পারে।
+   - **Attribute:** সেই entity-র একটি গুণ বা তথ্য।
 
-   **Remember for the exam**
-   - Entity → drawn as a **rectangle**; attribute → **oval**; relationship → **diamond**.
-   - Weak entity (no key of its own) → **double rectangle**.
-   - Key attribute → **underlined** name in the oval.
-   - Entity set → table; entity → row; attribute → column.
+   চেনার সহজ কৌশল: নিজেকে জিজ্ঞেস করুন, "এর নিজের কি আরও তথ্য আছে?" থাকলে entity। আর "এটি কার?" প্রশ্নটি মানালে সেটি attribute।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Student-এর কি তথ্য আছে? হ্যাঁ: নাম, roll, জন্মতারিখ। তাই এটি entity।
+   - ধাপ ২: Roll No. কার? Student-এর। তাই attribute।
+   - ধাপ ৩: Passport No. কার? একজন মানুষের। তাই attribute।
+   - ধাপ ৪: Department ID কার? Department-এর। তাই attribute।
+   - ধাপ ৫: একমাত্র entity **Student**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Roll No. student-কে চেনায়, কিন্তু নিজে student নয়।
+   - (C) Passport No. মানুষকে চেনায়। Passport নিজে entity হতে পারত, কিন্তু তার নম্বরটি একটি তথ্য মাত্র।
+   - (D) **Department** লেখা থাকলে সেটি entity হতো। কিন্তু লেখা আছে Department **ID**, তাই attribute। এই অপশনটিই ফাঁদ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - নামের শেষে No., ID, Name বা Date থাকলে সাধারণত attribute।
+   - ER diagram-এ entity = rectangle, attribute = ellipse, relationship = diamond।
+   - একই ধরনের সব entity মিলে **entity set**; সেটিই পরে table হয়।
+   - যে attribute দিয়ে entity চেনা যায়, তা **key attribute**; নামের নিচে দাগ থাকে।
+   - নিজের key নেই এমন entity-কে বলে **weak entity** (double rectangle)।
 
    </blockquote>
    </details>
@@ -8699,20 +11549,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Unused data.** Dark data is data that an organisation collects and stores during normal work but never analyses or uses.
+   **সঠিক উত্তর: (A) Unused data।** যে data জমা করা আছে, কিন্তু কেউ সেটা কোনো কাজে লাগায় না, তাকেই dark data বলে।
 
-   Think of the server log files, old emails, sensor readings and scanned forms that a company keeps on its disks "just in case". The data exists, but nobody looks at it, so it gives no value. The research firm Gartner defines dark data as information assets that are collected, processed and stored during regular business activities but are generally not used for other purposes such as analytics. It is called "dark" because it stays hidden, like an unlit room. Storing it still costs money and can be a security risk.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **B) Harmful data** – dark data is not harmful by nature; it is simply not used.
-   - **C) Highlighted data** – this is the opposite idea; dark data is hidden, not highlighted.
-   - **D) Important data** – it may contain useful facts, but the defining point is that it is unused.
+   একটি কোম্পানির প্রতিদিনের কাজে অনেক data আপনা-আপনি জমে: server-এর log file, পুরোনো email, call recording, sensor-এর reading। এর অল্প একটু অংশ দেখে report বানানো হয়। বাকিটা "পরে লাগতে পারে" ভেবে disk-এ পড়ে থাকে।
 
-   **Remember for the exam**
-   - Examples of dark data: archived web server logs, unused IoT sensor streams, call recordings, old customer emails.
-   - Most dark data is **unstructured** (text, audio, images), which makes it hard to analyse.
-   - Big Data "V"s: Volume, Velocity, Variety, Veracity, Value.
-   - **Data lake** = raw data stored in its original form; if it is never used, it can turn into a "data swamp" full of dark data.
+   গবেষণা প্রতিষ্ঠান Gartner এই পড়ে থাকা অংশের নাম দিয়েছে **dark data**: প্রতিষ্ঠান স্বাভাবিক কাজের সময় যে তথ্য সংগ্রহ করে, process করে ও জমা রাখে, কিন্তু সাধারণত অন্য কোনো কাজে (যেমন analytics, মানে data ঘেঁটে সিদ্ধান্ত বের করা) ব্যবহার করে না।
+
+   **মনে রাখার সহজ উপায়**
+
+   অন্ধকার ঘরে জিনিস থাকলেও আপনি দেখতে পান না, তাই ব্যবহারও করতে পারেন না। Dark data ঠিক তেমন: **আছে, কিন্তু অব্যবহৃত**। এখানে "dark" মানে খারাপ নয়, মানে চোখের আড়ালে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) Harmful data: "dark" শুনে খারাপ কিছু মনে হয়, এটাই ফাঁদ। এই data নিজে ক্ষতিকর নয়, শুধু অব্যবহৃত।
+   - (C) Highlighted data: উল্টো কথা। Highlighted মানে চোখে পড়ার মতো, আর dark data চোখের আড়ালে থাকে।
+   - (D) Important data: এর ভেতরে দরকারি তথ্য থাকতেও পারে, কিন্তু সংজ্ঞাটি গুরুত্ব দিয়ে নয়, ব্যবহার না হওয়া দিয়ে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - উদাহরণ: পুরোনো log file, পুরোনো email, call recording, কাজে না লাগা sensor data।
+   - Dark data-র বড় অংশ **unstructured** (table-এ সাজানো নয়, যেমন লেখা, শব্দ, ছবি), তাই বিশ্লেষণ করা কঠিন।
+   - সমস্যা দুটি: জমা রাখার খরচ লাগে, আর গোপন তথ্য থাকলে চুরির ঝুঁকি থাকে।
+   - অনেক প্রতিষ্ঠান শুধু আইনের নিয়ম মানার (compliance) জন্যও এমন data রেখে দেয়।
 
    </blockquote>
    </details>
@@ -8731,30 +11591,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Acyclic.** A schedule is conflict-serializable if and only if its precedence graph has no directed cycle.
+   **সঠিক উত্তর: (c) Acyclic।** Precedence graph-এ ঘুরে একই জায়গায় ফিরে আসার পথ (cycle) না থাকলেই schedule-টি conflict-serializable।
 
-   A **schedule** is the order in which the operations of several transactions run. Two operations **conflict** when they belong to different transactions, use the same data item, and at least one of them is a write (read–write, write–read, or write–write).
+   **আগে বেসিকটা বুঝি**
 
-   To test a schedule, we draw a **precedence graph** (also called a serialization graph):
-   - Step 1: draw one node for each transaction.
-   - Step 2: for each conflicting pair, draw an arrow from the transaction whose operation comes first to the other transaction.
-   - Step 3: check for a cycle.
+   - **Transaction** (T1, T2 ...): একসঙ্গে করা একগুচ্ছ read ও write, যেমন টাকা পাঠানো।
+   - **Schedule:** কয়েকটি transaction একসঙ্গে চললে কার কোন কাজ কখন হলো, সেই ক্রম।
+   - **Serial schedule:** একজন পুরো শেষ করার পর আরেকজন শুরু করে। এতে কখনো গোলমাল হয় না।
+   - **Conflict:** দুটি ভিন্ন transaction একই data নিয়ে কাজ করছে, আর অন্তত একজন write করছে। তখন কে আগে করল, তার উপর ফল নির্ভর করে।
+   - **Conflict-serializable:** মিশিয়ে চালানো হলেও, conflict-এর ক্রম না বদলে একে কোনো একটি serial schedule-এ সাজানো যায়। তাই এটি নিরাপদ।
 
-   If there is **no cycle**, the schedule is conflict-serializable, and a topological sort of the graph gives an equivalent serial order. If there is a cycle (for example T1 → T2 and T2 → T1), no serial order can respect all conflicts, so the schedule is not conflict-serializable.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   ![Precedence graph with three transactions T1, T2 and T3 with edges T1 to T2, T1 to T3 and T3 to T2, forming no cycle](images/database-precedence-graph-acyclic-example.png)
-   *Figure: An acyclic precedence graph; its serial order is T1 → T3 → T2. Source: GeeksforGeeks.*
+   - ধাপ ১: প্রতিটি transaction-এর জন্য একটি গোল (node) আঁকুন।
+   - ধাপ ২: যেখানে conflict আছে, সেখানে যে **আগে** কাজ করেছে তার থেকে অন্যজনের দিকে তীর দিন। তীর `T1 → T2` মানে "serial ক্রমে T1-কে T2-এর আগে থাকতে হবে"। এই ছবির নামই **precedence graph**।
+   - ধাপ ৩: cycle আছে কি না দেখুন।
 
-   Why the other options are wrong:
-   - **(a) Complete** – a complete graph with arrows both ways would contain cycles.
-   - **(b) Connected** – connectivity has nothing to do with serializability; even a disconnected graph can be serializable.
-   - **(d) Strongly connected** – a strongly connected graph (with two or more nodes) always has a cycle, so it means the schedule is NOT serializable.
+   ![বামে T1, T3, T2-এর graph-এ cycle নেই, তাই ক্রম পাওয়া যায়; ডানে T1 ও T2-এর মধ্যে দুই দিকে তীর, তাই cycle](images/database-precedence-graph-cycle-0224.svg)
+   *ডানের লাল তীর দুটি দেখুন: T1 থেকে T2, আবার T2 থেকে T1।*
 
-   **Remember for the exam**
-   - Acyclic precedence graph ⇔ conflict-serializable.
-   - Every conflict-serializable schedule is also view-serializable, but not the other way round.
-   - Testing **view** serializability is NP-complete; testing conflict serializability is easy (cycle detection).
-   - Two-phase locking (2PL) always produces conflict-serializable schedules.
+   বামের ছবিতে তীর মেনে একটি ক্রম পাওয়া যায়: T1, T3, T2। ডানের ছবিতে T1-কে T2-এর আগে থাকতে হবে, আবার T2-কেও T1-এর আগে। এটা অসম্ভব। তাই cycle **না থাকা**, অর্থাৎ graph-টি **acyclic** হওয়াই শর্ত।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Complete: প্রতি জোড়া node-এর মধ্যে edge আছে। Conflict-serializable হতে এত edge লাগে না।
+   - (b) Connected: সব node জোড়া লাগানো। দুটি transaction আলাদা data নিয়ে কাজ করলে graph জোড়া লাগানো থাকে না, তবু schedule ঠিক।
+   - (d) Strongly connected: যেকোনো node থেকে যেকোনো node-এ যাওয়া যায়। একাধিক node থাকলে এর মানেই cycle আছে, অর্থাৎ একেবারে উল্টো।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Conflict তিন রকম: read-write, write-read, write-write। দুজনই read করলে conflict নেই।
+   - Acyclic graph-এর **topological sort** (তীর মেনে সাজানো ক্রম) থেকেই সমান serial ক্রম মেলে।
+   - সব conflict-serializable schedule **view-serializable**-ও হয়, কিন্তু উল্টোটা সব সময় সত্য নয়।
+   - Cycle খোঁজা সহজ কাজ, কিন্তু view serializability পরীক্ষা করা NP-complete (খুব কঠিন ধরনের সমস্যা)।
 
    </blockquote>
    </details>
@@ -8771,31 +11640,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) growing & shrinking phase.** In Two-Phase Locking (2PL), a transaction first only takes locks (growing phase) and then only gives locks back (shrinking phase).
+   **সঠিক উত্তর: (a) growing & shrinking phase।** প্রথম ভাগে transaction শুধু lock নেয়, দ্বিতীয় ভাগে শুধু lock ছাড়ে।
 
-   A **lock** is a permission a transaction must hold before it reads or writes a data item. The 2PL protocol puts one simple rule on every transaction:
-   - **Growing phase** – the transaction may acquire new locks, but it may not release any lock.
-   - **Shrinking phase** – the transaction may release locks, but it may not acquire any new lock.
+   **আগে বেসিকটা বুঝি**
 
-   The moment the transaction gets its last lock is called the **lock point**. After the lock point it can only shrink. Following this rule guarantees that the schedule is **conflict-serializable**, which means the result is the same as running the transactions one after another.
+   - **Transaction:** database-এ একসঙ্গে করা একগুচ্ছ কাজ।
+   - **Lock:** কোনো data পড়া বা বদলানোর আগে নেওয়া অনুমতি। যেমন trial room-এ ঢুকে দরজা আটকানো। আপনি বের না হওয়া পর্যন্ত অন্যজন অপেক্ষা করে।
+   - **Protocol:** সবাইকে মানতে হয় এমন নিয়ম।
 
-   ![Graph of locks held over time, rising during the growing phase to the lock point and then falling during the shrinking phase](images/database-two-phase-locking-growing-shrinking.webp)
-   *Figure: Growing phase, lock point and shrinking phase in 2PL. Source: GeeksforGeeks.*
+   শুধু lock নিলেই সব ঠিক হয় না। কেউ যদি একটি lock ছেড়ে দিয়ে আবার নতুন lock নেয়, তার মাঝখানে অন্য transaction ঢুকে data বদলে দিতে পারে। **Two-Phase Locking (2PL)** তাই একটি সহজ নিয়ম বেঁধে দেয়: একবার lock ছাড়া শুরু করলে আর নতুন lock নেওয়া যাবে না।
 
-   Why the other options are wrong:
-   - **(b), (c), (d)** – "creation" and "destruction" are not phases of 2PL. The only two phases are growing and shrinking.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   ধরুন একটি transaction-এর A, B, C তিনটি data লাগবে।
 
-   | Variant | Extra rule | Benefit |
+   ![হাতে থাকা lock-এর সংখ্যা: growing phase-এ A, B, C নিয়ে বাড়ে, shrinking phase-এ একে একে কমে](images/database-2pl-lock-count-0225.svg)
+   *সিঁড়িটা আগে শুধু ওঠে, পরে শুধু নামে।*
+
+   - ধাপ ১: সে lock A, lock B, lock C নেয়। হাতে lock বাড়ছে, তাই এটি **growing phase**।
+   - ধাপ ২: শেষ lock-টি পাওয়ার মুহূর্তের নাম **lock point**।
+   - ধাপ ৩: এরপর সে unlock করতে থাকে। হাতে lock কমছে, তাই এটি **shrinking phase**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) shrinking & creation phase: shrinking ঠিক আছে, কিন্তু "creation" নামে কোনো phase নেই।
+   - (c) creation & growing phase: growing ঠিক আছে, creation নেই। আর lock ছাড়ার phase-টি বাদ পড়েছে।
+   - (d) destruction & creation phase: দুটোই বানানো নাম।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | ধরন | বাড়তি নিয়ম | লাভ |
    |---|---|---|
-   | Basic 2PL | growing then shrinking | conflict-serializable |
-   | Conservative (static) 2PL | lock everything before starting | no deadlock |
-   | Strict 2PL | hold exclusive (write) locks until commit/abort | no cascading rollback |
-   | Rigorous 2PL | hold all locks until commit/abort | strict + commit order = serial order |
+   | Basic 2PL | নেই | conflict-serializable |
+   | Conservative 2PL | শুরুর আগেই সব lock নেয় | deadlock হয় না |
+   | Strict 2PL | write lock রাখে commit বা abort পর্যন্ত | cascading rollback হয় না |
+   | Rigorous 2PL | সব lock রাখে commit বা abort পর্যন্ত | commit-এর ক্রমই serial ক্রম |
 
-   - Basic 2PL does **not** prevent deadlock.
-   - Basic 2PL can still suffer cascading rollbacks.
+   - **Deadlock** মানে দুজন একে অন্যের lock-এর জন্য অনন্তকাল অপেক্ষা করা। Basic, strict ও rigorous 2PL-এ এটি হতে পারে।
+   - **Cascading rollback** মানে একজন rollback করলে (কাজ ফিরিয়ে নিলে) তার data পড়া অন্যদেরও rollback করতে হওয়া।
 
    </blockquote>
    </details>
@@ -8812,26 +11694,50 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Dirty read.** A dirty read happens when one transaction reads a value that another transaction has changed but not yet committed.
+   **সঠিক উত্তর: (b) Dirty read।** একজন মান বদলেছে কিন্তু এখনো পাকা করেনি, আর অন্যজন সেই কাঁচা মানটাই পড়ে ফেলেছে।
 
-   Suppose T1 takes 10 taka out of an account, so the balance changes from 100 to 90, but T1 has not committed yet. Now T2 reads the balance and sees 90. If T1 then fails and rolls back, the real balance goes back to 100. T2 has used a value (90) that never officially existed. That wrong read is called a **dirty read**, or a *write–read (WR) conflict*. The data was "dirty" because it was not yet committed.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **(a) Lost update** – two transactions both update the same item, and one update overwrites the other. Here only one transaction writes.
-   - **(c) Phantom read** – a transaction runs the same query twice and sees new rows the second time because another transaction inserted them.
-   - **(d) Deadlock** – two transactions wait for each other's locks forever; it is a waiting problem, not a wrong-read problem.
+   - **Transaction:** একসঙ্গে করা একগুচ্ছ কাজ, যেমন account থেকে টাকা তোলা।
+   - **Commit:** "কাজ শেষ, পরিবর্তন পাকা করো"। এর আগে পর্যন্ত পরিবর্তনটি কাঁচা।
+   - **Rollback:** "কাজ বাতিল, আগের মান ফিরিয়ে দাও"।
+   - **Concurrently:** দুটি transaction একই সময়ে চলছে।
+   - **Anomaly:** একসঙ্গে চলার কারণে হওয়া গোলমাল।
 
-   **Remember for the exam**
+   Commit হয়নি এমন data-কে বলে **dirty data**, কারণ সেটা পরে বাতিলও হয়ে যেতে পারে।
 
-   | Problem | Also called | Prevented first at isolation level |
-   |---|---|---|
-   | Dirty read | WR conflict / temporary update | READ COMMITTED |
-   | Non-repeatable read | RW conflict | REPEATABLE READ |
-   | Phantom read | new rows appear | SERIALIZABLE |
-   | Lost update | WW conflict | locking / higher isolation |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - READ UNCOMMITTED is the only standard level that allows dirty reads.
-   - Strict 2PL prevents dirty reads because write locks are kept until commit.
+   ধরুন account-এ 100 টাকা আছে।
+
+   ![T1 balance 90 লেখে, T2 সেই 90 পড়ে, তারপর T1 rollback করায় balance আবার 100 হয়](images/database-dirty-read-timeline-0226.svg)
+   *উপর থেকে নিচে সময় এগোচ্ছে। লাল ঘরটি দেখুন।*
+
+   - ধাপ ১: T1 10 টাকা তুলে balance 90 লিখল, কিন্তু commit করেনি।
+   - ধাপ ২: T2 balance পড়ল, পেল 90। এটিই প্রশ্নের "reads the uncommitted value"।
+   - ধাপ ৩: T1 rollback করলে আসল balance আবার 100।
+   - ধাপ ৪: T2-এর হাতে 90, যে মান কখনো পাকা হয়নি। এর নাম **dirty read**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Lost update: দুজনেই একই data **বদলায়**, আর একজনের পরিবর্তন অন্যজনেরটা মুছে দেয়। এখানে বদলাচ্ছে শুধু একজন।
+   - (c) Phantom read: একই query দুবার চালিয়ে দ্বিতীয়বার নতুন row দেখা, কারণ মাঝখানে অন্য কেউ insert করেছে।
+   - (d) Deadlock: দুজন একে অন্যের lock-এর জন্য আটকে থাকা। এটি ভুল মান পড়া নয়, অপেক্ষার সমস্যা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   Isolation level ঠিক করে একটি transaction অন্যদের কাজ কতটা দেখতে পাবে।
+
+   | Isolation level | Dirty read | Non-repeatable read | Phantom |
+   |---|---|---|---|
+   | READ UNCOMMITTED | হয় | হয় | হয় |
+   | READ COMMITTED | হয় না | হয় | হয় |
+   | REPEATABLE READ | হয় না | হয় না | হয় |
+   | SERIALIZABLE | হয় না | হয় না | হয় না |
+
+   - Non-repeatable read: একই row দুবার পড়ে দুবার আলাদা মান পাওয়া।
+   - Dirty read-এর আরেক নাম **write-read (WR) conflict**।
+   - Write lock commit পর্যন্ত ধরে রাখলে (strict 2PL) dirty read হয় না।
 
    </blockquote>
    </details>
@@ -8848,34 +11754,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer (exam key): (a) All locks.** In the textbook definition used by Ramakrishnan & Gehrke, a transaction under *strict two-phase locking* keeps **all** of its locks until it commits or aborts. Another common textbook (Silberschatz) keeps only the write locks till the end, so (c) is the other accepted convention.
+   **সঠিক উত্তর: (a) All locks।** Ramakrishnan ও Gehrke-র বইয়ের সংজ্ঞায় strict 2PL-এ transaction তার সব lock শেষ পর্যন্ত ধরে রাখে। তবে অন্য বইয়ে সংজ্ঞা একটু আলাদা, নিচে সেটা বলা আছে।
 
-   The printed question is incomplete, but the options show it asks: *which locks does strict 2PL hold until the transaction ends?*
+   **আগে বেসিকটা বুঝি**
 
-   **Why it is right**
+   প্রশ্নটি ছাপায় অসম্পূর্ণ। অপশন দেখে বোঝা যায়, আসলে জানতে চেয়েছে: strict two-phase locking-এ **কোন lock-গুলো** transaction শেষ না হওয়া পর্যন্ত ধরে রাখা হয়?
 
-   A *lock* stops other transactions from using a data item while one transaction works on it. A *shared (read) lock* lets others read but not write. An *exclusive (write) lock* lets nobody else read or write.
+   - **Lock:** কোনো data ব্যবহারের আগে নেওয়া অনুমতি।
+   - **Read lock (shared):** শুধু পড়ার জন্য। অনেকে একসঙ্গে নিতে পারে।
+   - **Write lock (exclusive):** বদলানোর জন্য। একবারে একজনই নিতে পারে।
+   - **Two-phase locking (2PL):** আগে শুধু lock নেওয়া, তারপর শুধু ছাড়া।
+   - **Commit / abort:** কাজ পাকা করে শেষ করা / বাতিল করে শেষ করা।
 
-   In basic **two-phase locking (2PL)**, a transaction has two phases: a *growing phase* (it only takes locks) and a *shrinking phase* (it only releases locks). Basic 2PL gives serializable schedules, but a transaction may release a write lock before it commits. Then another transaction can read that uncommitted value, and if the first one aborts, the second must be rolled back too. This is a **cascading rollback**.
+   সাধারণ 2PL-এ commit-এর **আগেই** lock ছাড়া যায়। তখন অন্য কেউ কাঁচা (commit না হওয়া) data পড়ে ফেলতে পারে। পরে প্রথম transaction abort করলে যারা ওই data পড়েছে তাদেরও বাতিল করতে হয়। এই একের পর এক বাতিলের নাম **cascading rollback**।
 
-   **Strict 2PL** fixes this by releasing locks only at commit or abort. In Ramakrishnan & Gehrke (*Database Management Systems*), the rule is: "all locks held by a transaction are released when the transaction is completed". That is option (a).
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **About the other options**
+   - ধাপ ১: সমস্যার কারণ হলো commit-এর আগে lock ছেড়ে দেওয়া।
+   - ধাপ ২: Strict 2PL তাই বলে, lock ছাড়া হবে একেবারে শেষে, commit বা abort-এর সময়।
+   - ধাপ ৩: Ramakrishnan ও Gehrke-র নিয়ম: transaction শেষ হলে তার **সব lock** ছাড়া হয়। এটিই (a)।
 
-   - **(c) only write locks:** this is how Silberschatz (*Database System Concepts*), GeeksforGeeks and Wikipedia define strict 2PL; they call "hold all locks till commit" **rigorous 2PL**. Under that convention (c) is right, so the question is ambiguous.
-   - **(b) Only read locks:** holding read locks alone does not stop other transactions from reading uncommitted writes, so no textbook defines strict 2PL this way.
-   - **(d) No locks:** 2PL is a locking protocol; it always uses locks.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
+   - (b) Only read locks: read lock ধরে রেখে write lock ছেড়ে দিলে কাঁচা data ঠিকই অন্যরা পড়ে ফেলবে। কোনো বইয়ে এই সংজ্ঞা নেই।
+   - (c) only write locks: এটি পুরোপুরি ভুল নয়। Silberschatz-এর বই ও Wikipedia strict 2PL-কে এভাবেই বলে, আর "সব lock" ধরে রাখাকে বলে **rigorous 2PL**। এই প্রশ্নের দেওয়া উত্তর অন্য বইটির সংজ্ঞা মেনেছে।
+   - (d) No locks: 2PL নিজেই lock-এর নিয়ম, তাই lock থাকবেই।
 
-   | Variant | Locks held till commit/abort | Key property |
-   |---|---|---|
-   | Basic 2PL | none (release in shrinking phase) | conflict-serializable; cascading rollback possible |
-   | Strict 2PL (Silberschatz) | exclusive (write) locks | cascadeless, recoverable |
-   | Strict 2PL (Ramakrishnan) = Rigorous 2PL (Silberschatz) | all locks | cascadeless; transactions serialize in commit order |
-   | Conservative 2PL | all locks taken before the transaction starts | deadlock-free |
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Basic, strict and rigorous 2PL can all still deadlock.
+   | নাম | commit / abort পর্যন্ত যা ধরে রাখে |
+   |---|---|
+   | Basic 2PL | কিছু ধরে রাখা বাধ্যতামূলক নয় |
+   | Strict 2PL (Silberschatz) | write lock |
+   | Strict 2PL (Ramakrishnan), অর্থাৎ rigorous 2PL | সব lock |
+
+   - অপশনে "exclusive / write lock until commit" এবং "all locks" দুটোই থাকলে আগে দেখুন rigorous নিয়ে আলাদা প্রশ্ন বা অপশন আছে কি না।
+   - দুই সংজ্ঞাতেই cascading rollback হয় না।
+   - Deadlock কিন্তু strict ও rigorous দুটোতেই হতে পারে।
 
    </blockquote>
    </details>
@@ -8892,25 +11807,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) Lock level.** Microsoft's documentation says SQL Server's locking behaviour is decided by three settings: the transaction isolation level, the cursor concurrency setting and locking hints. "Lock level" is not one of these settings.
+   **সঠিক উত্তর: (a) Lock level।** বাকি তিনটি আপনি নিজে ঠিক করে দিতে পারেন এমন setting, কিন্তু "lock level" নামে SQL Server-এ এমন কোনো setting নেই।
 
-   **Concurrency control** is the set of rules a database uses so that many users can work at the same time without corrupting data. In SQL Server, the locks taken by a statement or a cursor come from:
-   - **Transaction isolation level** – set with `SET TRANSACTION ISOLATION LEVEL ...`; it decides how long shared locks are held and which anomalies are allowed.
-   - **Cursor concurrency setting** – read-only, optimistic or scroll locks; it decides whether a cursor locks rows as it reads them.
-   - **Locking hints** – keywords written in the query, such as `WITH (NOLOCK)`, `WITH (UPDLOCK)` or `WITH (TABLOCK)`, which override the default locking for that table.
+   **আগে বেসিকটা বুঝি**
 
-   The *granularity* of a lock (row, page or table) is chosen by the engine itself, not by a separate "lock level" setting, so option a is the odd one out.
+   - **Concurrency control:** অনেক user একসঙ্গে কাজ করলেও data যেন গোলমাল না হয়, তার ব্যবস্থা। SQL Server এটি মূলত **lock** দিয়ে করে, অর্থাৎ একজন কাজ করার সময় অন্যজনকে আটকে রাখে।
+   - **Cursor:** query-র ফল থেকে একটি একটি করে row নিয়ে কাজ করার উপায়।
 
-   Why the other options are wrong:
-   - **b) Transaction isolation level** – a real factor.
-   - **c) Cursor concurrency setting** – a real factor.
-   - **d) Locking hints** – a real factor.
+   প্রশ্নটি জানতে চাইছে, lock কেমন আচরণ করবে তা কোন কোন জিনিস ঠিক করে, আর কোনটি করে **না**।
 
-   **Remember for the exam**
-   - SQL Server isolation levels: READ UNCOMMITTED, READ COMMITTED (default), REPEATABLE READ, SERIALIZABLE, SNAPSHOT.
-   - `NOLOCK` = same as READ UNCOMMITTED for that table, so dirty reads are possible.
-   - Cursor concurrency options: READ_ONLY, OPTIMISTIC, SCROLL_LOCKS.
-   - Lock escalation: many row/page locks can be turned into one table lock.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: **Transaction isolation level** ঠিক করে একজন অন্যের কাঁচা পরিবর্তন দেখবে কি না, আর read lock কতক্ষণ থাকবে। যেমন READ COMMITTED-এ row পড়েই lock ছেড়ে দেয়, REPEATABLE READ-এ transaction শেষ হওয়া পর্যন্ত রাখে। এটি factor।
+   - ধাপ ২: **Cursor concurrency setting** ঠিক করে cursor row পড়ার সময় lock নেবে কি না। যেমন read-only cursor row-তে lock ধরে রাখে না, scroll locks নিলে রাখে। এটিও factor।
+   - ধাপ ৩: **Locking hint** হলো query-র ভেতরে লিখে দেওয়া নির্দেশ, যেমন `WITH (NOLOCK)`। এটিও factor।
+   - ধাপ ৪: বাকি থাকে **Lock level**। Lock কোন স্তরে পড়বে (row, page না পুরো table), সেটা সাধারণত engine নিজেই বেছে নেয়। এটি আচরণের ফল, আলাদা setting নয়। তাই এটিই "not a factor"।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   প্রশ্নে "**not** a factor" আছে। তাই যেগুলো সত্যিই factor, সেগুলো উত্তর নয়:
+
+   - (b) Transaction isolation level: read lock কতক্ষণ থাকবে তা বলে, তাই factor।
+   - (c) Cursor concurrency setting: cursor-এর lock নেওয়া ঠিক করে, তাই factor।
+   - (d) Locking hints: একটি table-এর জন্য default lock বদলে দেয়, তাই factor।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - SQL Server-এর isolation level: READ UNCOMMITTED, READ COMMITTED (default), REPEATABLE READ, SNAPSHOT, SERIALIZABLE।
+   - Level বদলানোর command: `SET TRANSACTION ISOLATION LEVEL ...`
+   - `NOLOCK` hint = ওই table-এর জন্য READ UNCOMMITTED, তাই dirty read হতে পারে।
+   - Cursor-এর option: READ_ONLY, OPTIMISTIC, SCROLL_LOCKS।
 
    </blockquote>
    </details>
@@ -8927,21 +11853,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) Exclusive Control.** Exclusive control (locking) lets only one transaction update a data item at a time, so simultaneous updates cannot leave the database in a contradictory state.
+   **সঠিক উত্তর: (a) Exclusive Control।** একই data একসঙ্গে অনেকে বদলাতে চাইলে একবারে একজনকে সুযোগ দেওয়া, এটাই exclusive control।
 
-   When two programs update the same record at the same moment, one change can overwrite the other (a *lost update*), and the stored data no longer matches reality. To stop this, the DBMS uses **exclusive control**: before a transaction changes an item, it puts an **exclusive lock** on it. While that lock is held, no other transaction can read or write the item; they must wait. When the first transaction commits and releases the lock, the next one proceeds and sees the correct, updated value.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **b) Integrity constraint** – a rule on the data itself (e.g. primary key, NOT NULL, CHECK). It checks values, but it does not coordinate two transactions running at the same time.
-   - **c) Normalization** – a table design method that removes redundancy; it has nothing to do with simultaneous updates.
-   - **d) Reorganization** – physically rearranging stored data to improve performance.
+   "Logical contradiction" মানে এখানে data-র হিসাব না মেলা। কীভাবে হয়, একটি উদাহরণ দেখুন। একটি পণ্যের stock 10টি, আর দুজন বিক্রেতা একসঙ্গে 1টি করে বেচল:
 
-   **Remember for the exam**
-   - Shared lock (S) = read only, many transactions can share it.
-   - Exclusive lock (X) = read and write, only one transaction can hold it.
-   - S is compatible with S; X is compatible with nothing.
-   - Too much exclusive control can cause **deadlock** (two transactions waiting for each other).
-   - Exclusive control supports the **Isolation** property of ACID.
+   | সময় | Program A | Program B | stock |
+   |---|---|---|---|
+   | 1 | পড়ল 10 | | 10 |
+   | 2 | | পড়ল 10 | 10 |
+   | 3 | লিখল 9 | | 9 |
+   | 4 | | লিখল 9 | **9** |
+
+   দুটি পণ্য বিক্রি হলো, কিন্তু stock কমল মাত্র 1। A-র পরিবর্তনটি হারিয়ে গেছে। এর নাম **lost update**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: গোলমালের কারণ, A শেষ করার আগেই B পুরোনো মান পড়ে ফেলেছে।
+   - ধাপ ২: সমাধান, A কাজ শুরুর সময় data-টিতে **exclusive lock** দেবে। Lock থাকা অবস্থায় B অপেক্ষা করবে।
+   - ধাপ ৩: A 9 লিখে lock ছাড়লে B পড়বে 9, লিখবে 8। এবার হিসাব মিলল।
+   - ধাপ ৪: এভাবে একবারে একজনকে কাজ করতে দেওয়ার নামই **exclusive control**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Integrity constraint: মান ঠিক আছে কি না তার নিয়ম, যেমন `NOT NULL`, `CHECK (stock >= 0)`। উপরের উদাহরণে 9 মানটি নিয়ম মানে, তাই constraint ভুলটি ধরতে পারত না।
+   - (c) Normalization: একই তথ্য বারবার রাখা কমাতে table ভেঙে সাজানো। এটি নকশার কাজ, একসঙ্গে update ঠেকানোর নয়।
+   - (d) Reorganization: disk-এ ছড়িয়ে থাকা data আবার গুছিয়ে রাখা, যাতে দ্রুত পড়া যায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Shared lock (S):** শুধু পড়ার জন্য, অনেকে একসঙ্গে নিতে পারে। **Exclusive lock (X):** পড়া ও লেখার জন্য, শুধু একজন।
+   - ACID-এর যে গুণটি এর সঙ্গে জড়িত: **Isolation** (এক transaction যেন অন্যের কাজে বাধা না পায়)।
+   - **Pessimistic locking:** আগে থেকেই lock নেয়, ভাবে ঝামেলা হবেই। **Optimistic locking:** শেষে মিলিয়ে দেখে কেউ মাঝখানে বদলেছে কি না।
+   - Lock-এর খারাপ দিক: অপেক্ষা বাড়ে, **deadlock**-ও হতে পারে।
 
    </blockquote>
    </details>
@@ -8958,20 +11903,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) Concurrency Control Manager.** The concurrency control manager is the DBMS component that controls how simultaneous transactions interact, so that the database stays consistent.
+   **সঠিক উত্তর: (b) Concurrency Control Manager।** একসঙ্গে চলা transaction-গুলোর মধ্যে কে আগে যাবে আর কে অপেক্ষা করবে, DBMS-এর এই অংশটি তা সামলায়।
 
-   When many transactions run at the same time, their reads and writes interleave. The **concurrency control manager** decides which operation may run and when. It grants and releases locks (or checks timestamps), makes a transaction wait when needed, and ensures the final schedule is **serializable**, meaning its result equals some one-after-another order of the same transactions. GeeksforGeeks notes that a badly designed concurrency control manager can even cause starvation, which shows that this component is responsible for scheduling.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **a) Serializable controller** – not a real DBMS component; "serializable" is a property of a schedule.
-   - **c) Transportation management system** – a logistics software term, unrelated to databases.
-   - **d) Multiple Access Protocol** – a networking term (ALOHA, CSMA/CD) for sharing a communication channel.
+   DBMS একটি বড় program, যার ভেতরে নানা কাজের আলাদা অংশ আছে। একটি অফিসে যেমন আলাদা আলাদা বিভাগ থাকে।
 
-   **Remember for the exam**
-   - Transaction manager / recovery manager → Atomicity and Durability.
-   - Concurrency control manager → Isolation.
-   - Application programmer + integrity constraints → Consistency.
-   - Concurrency control methods: lock-based (2PL), timestamp-based, validation (optimistic), multiversion (MVCC).
+   - **Transaction:** একসঙ্গে করা একগুচ্ছ কাজ, যেমন টাকা পাঠানো।
+   - **Simultaneous / concurrent:** একই সময়ে চলা।
+   - **Interaction:** একজনের কাজ অন্যজনের কাজে প্রভাব ফেলা। যেমন দুজন একই account-এর balance বদলাতে চাইছে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: কোনো transaction একটি data ব্যবহার করতে চাইলে আগে **concurrency control manager**-এর কাছে lock চায়।
+   - ধাপ ২: Data-টি খালি থাকলে সে lock দেয়। অন্যের হাতে থাকলে অপেক্ষা করায়।
+   - ধাপ ৩: ফলে সবাই মিলেমিশে চললেও শেষ ফল এমন হয়, যেন তারা একজন একজন করে চলেছে। এই গুণের নাম **serializability**।
+
+   রাস্তার মোড়ের traffic police-এর মতো: সব গাড়িই চলে, কিন্তু কে কখন যাবে সেটা একজন ঠিক করে দেয়। প্রশ্নের "controlling the interaction" আর নামের "concurrency control" একই কথা বলছে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Serializable controller: এমন নামে DBMS-এর কোনো অংশ নেই। "Serializable" হলো একটি schedule-এর গুণ।
+   - (c) Transportation management system: মালপত্র পরিবহন সামলানোর software। Database-এর সঙ্গে সম্পর্ক নেই।
+   - (d) Multiple Access Protocol: network-এর বিষয়। এক তারে বা এক channel-এ অনেক device কীভাবে পালা করে data পাঠাবে, তার নিয়ম (যেমন ALOHA, CSMA/CD)।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | কাজ | কে দেখে |
+   |---|---|
+   | একসঙ্গে চলা transaction সামলানো (Isolation) | concurrency control manager |
+   | Crash-এর পর data ঠিক করা (Atomicity, Durability) | recovery system |
+
+   - Concurrency control-এর উপায়: lock-based (2PL), timestamp-based, validation বা optimistic, multiversion (MVCC)।
+   - এই manager ঠিকমতো না বানালে **starvation** হতে পারে, মানে একটি transaction বারবার পিছিয়ে গিয়ে সুযোগই পায় না।
 
    </blockquote>
    </details>
@@ -8988,23 +11952,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) All exclusive mode locks taken by transaction be held until transaction commit.** That is exactly the extra rule strict 2PL adds to basic two-phase locking.
+   **সঠিক উত্তর: (a) All exclusive mode locks taken by transaction be held until transaction commit।** Strict 2PL-এ লেখার জন্য নেওয়া lock কাজ পাকা হওয়ার আগে ছাড়া যায় না।
 
-   In basic **two-phase locking (2PL)**, a transaction may start releasing locks after its lock point, even before it commits. Another transaction might then read data written by a transaction that later aborts. That reader must also be rolled back, which can chain on to more transactions; this is a **cascading rollback**. **Strict 2PL** stops this by keeping every **exclusive (write) lock** until the transaction commits or aborts. No one can see uncommitted writes, so schedules are **cascadeless** and recoverable. Shared (read) locks may still be released earlier.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **b)** Releasing exclusive locks before commit is what basic 2PL allows; it is exactly what strict 2PL forbids.
-   - **c)** Releasing all locks before commit is again the basic behaviour and allows cascading rollbacks.
-   - **d) None of these** – wrong, because (a) is correct.
+   - **Exclusive lock (X):** data বদলানোর জন্য নেওয়া lock। এটি থাকলে অন্য কেউ ওই data ছুঁতে পারে না।
+   - **Shared lock (S):** শুধু পড়ার জন্য নেওয়া lock।
+   - **Two-phase locking (2PL):** আগে শুধু lock নেওয়া, পরে শুধু ছাড়া।
+   - **Commit:** পরিবর্তন পাকা করা।
 
-   **Remember for the exam**
+   Basic 2PL-এ commit-এর আগেই X lock ছেড়ে দেওয়া যায়। এখানেই বিপদ। ধরুন T1 balance 100 থেকে 90 করে lock ছেড়ে দিল, T2 সেই 90 পড়ল, তারপর T1 বাতিল হলো। এখন T2-কেও বাতিল করতে হবে, কারণ সে ভুল মান নিয়ে কাজ করেছে। T2-এর data আরও কেউ পড়ে থাকলে তাকেও। এর নাম **cascading rollback**।
 
-   | Protocol | Locks held until commit | Main gain |
-   |---|---|---|
-   | Basic 2PL | none required | conflict-serializable |
-   | Strict 2PL | exclusive locks | no cascading rollback |
-   | Rigorous 2PL | all locks | serialization order = commit order |
-   | Conservative 2PL | locks taken before start | no deadlock |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: বিপদের গোড়া হলো commit-এর আগে **লেখা data** অন্যের সামনে খুলে দেওয়া।
+   - ধাপ ২: তাই strict 2PL একটি বাড়তি নিয়ম দেয়: X lock থাকবে commit (বা abort) পর্যন্ত।
+   - ধাপ ৩: অপশন (a) ঠিক এই কথাই বলছে।
+
+   ![Basic 2PL-এ দুই lock-ই commit-এর আগে ছাড়ে; strict-এ write lock আর rigorous-এ দুই lock-ই commit পর্যন্ত থাকে](images/database-strict-2pl-lock-duration-0231.svg)
+   *লাল দাগটি commit। মাঝের সারিতে সবুজ write lock দাগ পর্যন্ত গেছে।*
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) X lock commit-এর আগে ছাড়া যায়: এটি basic 2PL-এর কথা। Strict 2PL ঠিক এটাই নিষেধ করে।
+   - (c) All locks can be released before commit: এতে X lock-ও পড়ে, তাই একই কারণে ভুল।
+   - (d) None of these: (a) ঠিক, তাই এটি হবে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Strict:** X lock commit পর্যন্ত। **Rigorous:** S ও X সব lock commit পর্যন্ত।
+   - কিছু বইয়ে (Ramakrishnan ও Gehrke) strict 2PL বলতেই "সব lock" ধরে রাখা বোঝায়। অপশন দেখে সিদ্ধান্ত নিন।
+   - Strict 2PL cascading rollback ঠেকায়, কিন্তু **deadlock** ঠেকায় না।
+   - Deadlock ঠেকায় **conservative 2PL**, যেখানে শুরুর আগেই সব lock নিতে হয়।
 
    </blockquote>
    </details>
@@ -9021,29 +12000,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Read.** A shared lock (S-lock) allows a transaction only to read a data item; other transactions can also hold shared locks on it, but nobody can write it.
+   **সঠিক উত্তর: (C) Read।** Shared lock নিলে data শুধু পড়া যায়, বদলানো যায় না।
 
-   DBMSs use two basic lock modes:
-   - **Shared lock (S)** – "I am only reading." Many transactions can hold an S-lock on the same item at the same time, because reading does not change data.
-   - **Exclusive lock (X)** – "I am changing it." Only one transaction can hold it, and it allows both reading and writing.
+   **আগে বেসিকটা বুঝি**
 
-   Insert, update and delete all change the data, so they need an exclusive lock. Only the read operation is possible under a shared lock.
+   **Lock** হলো data ব্যবহারের আগে নেওয়া অনুমতি, যাতে একজনের কাজের মাঝখানে অন্যজন গোলমাল না করে। Lock প্রধানত দুই রকম:
 
-   Why the other options are wrong:
-   - **A) Delete**, **B) Insert**, **D) Update** – all modify data, so they need an exclusive (X) lock, not a shared one.
+   - **Shared lock (S):** "আমি শুধু পড়ব।" Shared মানে ভাগ করে নেওয়া। একটি নোটিশ বোর্ড যেমন দশজন একসঙ্গে পড়তে পারে, কারও অসুবিধা হয় না।
+   - **Exclusive lock (X):** "আমি বদলাব।" Exclusive মানে একার। বোর্ডের লেখা মুছে নতুন করে লেখার সময় আর কেউ সামনে থাকতে পারে না।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Lock compatibility matrix:
+   - ধাপ ১: চারটি কাজের প্রতিটিতে একটি প্রশ্ন করুন: এতে কি data বদলায়?
+   - ধাপ ২: Delete (মোছা), Insert (নতুন যোগ), Update (বদলানো): তিনটিতেই বদলায়।
+   - ধাপ ৩: শুধু **Read**-এ বদলায় না। তাই shared lock-এ একমাত্র Read চলে।
 
-   | Held \ Requested | S | X |
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Delete: row মুছে যায়, তাই exclusive lock লাগে।
+   - (B) Insert: নতুন row যোগ হয়, তাই exclusive lock লাগে।
+   - (D) Update: মান বদলে যায়, তাই exclusive lock লাগে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   একজনের হাতে lock থাকা অবস্থায় অন্যজন চাইলে পাবে কি না:
+
+   | আগে আছে | চাইছে S | চাইছে X |
    |---|---|---|
-   | S | Yes | No |
-   | X | No | No |
+   | S | পায় | অপেক্ষা |
+   | X | অপেক্ষা | অপেক্ষা |
 
-   - S-lock = read lock; X-lock = write lock.
-   - Upgrading S → X happens in the growing phase of 2PL; downgrading X → S happens in the shrinking phase.
-   - An exclusive lock blocks every other lock on that item.
+   - S lock = read lock, X lock = write lock। X lock হাতে থাকলে পড়াও যায়।
+   - একই data-তে অনেকগুলো S lock থাকতে পারে, কিন্তু X lock একটিই।
+   - S থেকে X-এ যাওয়াকে **upgrade** বলে, X থেকে S-এ যাওয়াকে **downgrade**।
+   - Two-phase locking-এ upgrade হয় growing phase-এ, downgrade হয় shrinking phase-এ।
 
    </blockquote>
    </details>
@@ -9060,32 +12050,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c. Exclusive lock.** An *exclusive lock* (X-lock, or write lock) lets only the transaction holding it read and write the item; every other transaction is blocked from any kind of access (no read, no write) until the lock is released.
+   **সঠিক উত্তর: (c) Exclusive lock।** একজন exclusive lock নিলে অন্য কেউ ওই item পড়তেও পারে না, লিখতেও পারে না।
 
-   A **lock** is a flag that a transaction puts on a data item to control who else may use it at the same time. This is how a DBMS does *concurrency control* (keeping many simultaneous transactions safe). There are two main lock modes:
+   **আগে বেসিকটা বুঝি**
 
-   - **Shared lock (S-lock, read lock):** the holder may only read. Many transactions can hold an S-lock on the same item together.
-   - **Exclusive lock (X-lock, write lock):** the holder may read and write. No other transaction can get any lock on that item.
+   **Lock** মানে data-র গায়ে লাগানো "ব্যবহার হচ্ছে" চিহ্ন। প্রশ্নে "access of **any type**" কথাটাই আসল সূত্র। Access দুই রকম: পড়া (read) ও লেখা (write)। এমন lock খুঁজতে হবে, যা অন্যদের জন্য **দুটোই** বন্ধ করে।
 
-   **Lock compatibility matrix**
+   Lock-কে দুইভাবে ভাগ করা যায়:
 
-   | Held \ Requested | Shared (S) | Exclusive (X) |
-   |---|---|---|
-   | Shared (S) | granted | wait |
-   | Exclusive (X) | wait | wait |
+   | কী দেখে ভাগ | নাম |
+   |---|---|
+   | কতটা আটকায় | shared, exclusive |
+   | কে lock বসায় | implicit (DBMS নিজে), explicit (user command দিয়ে) |
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **a. Implicit lock** is a lock the DBMS places automatically (for example, on a row being updated). The word describes *how* the lock is set, not how strict it is.
-   - **b. Explicit lock** is a lock the user asks for with a command such as `LOCK TABLE`. Again, it describes how the lock is set.
-   - **d. Shared lock** still lets other transactions read the item, so it does not block access of every type.
+   - ধাপ ১: প্রশ্ন "কতটা আটকায়" নিয়ে। তাই উত্তর shared আর exclusive-এর একটি।
+   - ধাপ ২: Shared lock থাকলেও অন্যরা পড়তে পারে। তাই "any type" আটকাল না।
+   - ধাপ ৩: **Exclusive lock** থাকলে অন্যরা কোনো lock-ই পায় না, shared-ও না। তাই পড়া ও লেখা দুটোই বন্ধ।
 
-   **Remember for the exam**
+   যেমন ATM-এর booth-এ একজন ঢুকে দরজা আটকালে বাকিরা টাকাও তুলতে পারে না, balance-ও দেখতে পারে না।
 
-   - S-lock = read only, many holders; X-lock = read + write, one holder.
-   - **Two-Phase Locking (2PL):** a growing phase (only get locks) then a shrinking phase (only release locks); it ensures conflict serializability.
-   - **Strict 2PL** holds all X-locks until commit/abort, avoiding cascading rollbacks.
-   - 2PL can still cause **deadlock**.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Implicit lock: DBMS নিজে থেকে যে lock বসায়, যেমন `UPDATE` চালালে। এটি বলে **কে** বসাল, কতটা কড়া তা বলে না।
+   - (b) Explicit lock: user নিজে command দিয়ে যে lock বসায়, যেমন `LOCK TABLE emp IN SHARE MODE`। এটিও কতটা কড়া তা বলে না।
+   - (d) Shared lock: লেখা আটকায়, কিন্তু পড়া চলতে থাকে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Shared (S) = read lock, অনেকে একসঙ্গে। Exclusive (X) = write lock, একবারে একজন।
+   - শুধু S-এর সঙ্গে S চলে। X কারও সঙ্গে চলে না।
+   - এটি lock-এর বইয়ের নিয়ম। Oracle-এর মতো DBMS পুরোনো version রেখে দেয় (multiversion), তাই সেখানে X lock থাকলেও সাধারণ `SELECT` আগের committed মান পড়তে পারে।
+   - Strict 2PL-এ X lock থাকে commit বা abort পর্যন্ত।
 
    </blockquote>
    </details>

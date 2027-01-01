@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="760" height="400" fill="#ffffff"/>
+<text x="190" y="34" font-size="22" fill="#111827" text-anchor="middle" font-weight="bold">while</text>
+<polyline points="190,46 190,72" fill="none" stroke="#374151" stroke-width="2.5"/>
+<polygon points="190,75 184,63 196,63" fill="#374151"/>
+<polygon points="190,75 290,115 190,155 90,115" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="190" y="121" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">শর্ত?</text>
+<polyline points="190,155 190,222" fill="none" stroke="#374151" stroke-width="2.5"/>
+<polygon points="190,225 184,213 196,213" fill="#374151"/>
+<text x="202" y="195" font-size="17" fill="#15803d" text-anchor="start" font-weight="bold">সত্য</text>
+<rect x="110" y="226" width="160" height="56" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="190" y="261" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">body</text>
+<polyline points="110,254 50,254 50,115 86,115" fill="none" stroke="#374151" stroke-width="2.5"/>
+<polygon points="89,115 77,121 77,109" fill="#374151"/>
+<polyline points="290,115 330,115 330,340" fill="none" stroke="#374151" stroke-width="2.5"/>
+<polygon points="330,343 324,331 336,331" fill="#374151"/>
+<text x="322" y="102" font-size="17" fill="#b91c1c" text-anchor="middle" font-weight="bold">মিথ্যা</text>
+<text x="330" y="370" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">শেষ</text>
+<text x="560" y="34" font-size="22" fill="#111827" text-anchor="middle" font-weight="bold">do while</text>
+<polyline points="560,46 560,72" fill="none" stroke="#374151" stroke-width="2.5"/>
+<polygon points="560,75 554,63 566,63" fill="#374151"/>
+<rect x="480" y="76" width="160" height="56" rx="6" fill="#bbf7d0" stroke="#16a34a" stroke-width="2"/>
+<text x="560" y="111" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">body</text>
+<polyline points="560,132 560,192" fill="none" stroke="#374151" stroke-width="2.5"/>
+<polygon points="560,195 554,183 566,183" fill="#374151"/>
+<polygon points="560,196 660,236 560,276 460,236" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="560" y="242" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">শর্ত?</text>
+<polyline points="460,236 420,236 420,104 476,104" fill="none" stroke="#374151" stroke-width="2.5"/>
+<polygon points="479,104 467,110 467,98" fill="#374151"/>
+<text x="428" y="262" font-size="17" fill="#15803d" text-anchor="middle" font-weight="bold">সত্য</text>
+<polyline points="560,276 560,340" fill="none" stroke="#374151" stroke-width="2.5"/>
+<polygon points="560,343 554,331 566,331" fill="#374151"/>
+<text x="572" y="312" font-size="17" fill="#b91c1c" text-anchor="start" font-weight="bold">মিথ্যা</text>
+<text x="560" y="370" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">শেষ</text></svg>

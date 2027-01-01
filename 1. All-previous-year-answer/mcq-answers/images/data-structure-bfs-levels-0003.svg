@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="370" viewBox="0 0 760 370" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="760" height="370" fill="#ffffff"/>
+<text x="470" y="62" font-size="20" fill="#15803d" text-anchor="start" font-weight="bold">Level 0: শুরু</text>
+<text x="470" y="172" font-size="20" fill="#1d4ed8" text-anchor="start" font-weight="bold">Level 1: 1 ধাপ দূরে</text>
+<text x="470" y="282" font-size="20" fill="#c2410c" text-anchor="start" font-weight="bold">Level 2: 2 ধাপ দূরে</text>
+<path d="M210 55L110 165" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M210 55L310 165" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M110 165L310 165" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M310 165L230 275" fill="none" stroke="#475569" stroke-width="2.5"/>
+<path d="M310 165L390 275" fill="none" stroke="#475569" stroke-width="2.5"/>
+<circle cx="210" cy="55" r="26" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/>
+<text x="210" y="62.0" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">0</text>
+<circle cx="110" cy="165" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/>
+<text x="110" y="172.0" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="310" cy="165" r="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/>
+<text x="310" y="172.0" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="230" cy="275" r="26" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="230" y="282.0" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="390" cy="275" r="26" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="390" y="282.0" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">4</text>
+<text x="380" y="345" font-size="22" fill="#1c2434" text-anchor="middle" font-weight="bold">BFS order: 0, 1, 2, 3, 4</text>
+</svg>

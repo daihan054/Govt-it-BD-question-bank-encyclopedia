@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="390" viewBox="0 0 760 390" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="760" height="390" fill="#ffffff"/>
+<text x="40" y="30" font-size="19" fill="#111827" text-anchor="start" font-weight="bold">UDP header: 8 byte</text>
+<rect x="40" y="42" width="336" height="40" rx="0" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="208.0" y="68" font-size="16" fill="#111827" text-anchor="middle">source port</text>
+<rect x="376" y="42" width="336" height="40" rx="0" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="544.0" y="68" font-size="16" fill="#111827" text-anchor="middle">destination port</text>
+<rect x="40" y="82" width="336" height="40" rx="0" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="208.0" y="108" font-size="16" fill="#111827" text-anchor="middle">length</text>
+<rect x="376" y="82" width="336" height="40" rx="0" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="544.0" y="108" font-size="16" fill="#111827" text-anchor="middle">checksum</text>
+<text x="40" y="160" font-size="19" fill="#111827" text-anchor="start" font-weight="bold">TCP header: 20 byte (+ options, max 60)</text>
+<rect x="40" y="172" width="336" height="40" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="208.0" y="198" font-size="16" fill="#111827" text-anchor="middle">source port</text>
+<rect x="376" y="172" width="336" height="40" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="544.0" y="198" font-size="16" fill="#111827" text-anchor="middle">destination port</text>
+<rect x="40" y="212" width="672" height="40" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="376.0" y="238" font-size="16" fill="#111827" text-anchor="middle">sequence number</text>
+<rect x="40" y="252" width="672" height="40" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="376.0" y="278" font-size="16" fill="#111827" text-anchor="middle">acknowledgment number</text>
+<rect x="40" y="292" width="336" height="40" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="208.0" y="318" font-size="16" fill="#111827" text-anchor="middle">data offset, flags</text>
+<rect x="376" y="292" width="336" height="40" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="544.0" y="318" font-size="16" fill="#111827" text-anchor="middle">window</text>
+<rect x="40" y="332" width="336" height="40" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="208.0" y="358" font-size="16" fill="#111827" text-anchor="middle">checksum</text>
+<rect x="376" y="332" width="336" height="40" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="544.0" y="358" font-size="16" fill="#111827" text-anchor="middle">urgent pointer</text>
+</svg>

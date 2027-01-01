@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="330" viewBox="0 0 640 330" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="640" height="330" fill="#fff"/>
+<ellipse cx="160" cy="180" rx="90" ry="125" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<ellipse cx="480" cy="180" rx="90" ry="110" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="160" y="35" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">E1 (4টি entity)</text>
+<text x="480" y="35" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">E2 (3টি entity)</text>
+<line x1="184" y1="95" x2="452" y2="120" stroke="#b91c1c" stroke-width="2"/>
+<path d="M0 0 L-12 -6 L-12 6 Z" fill="#b91c1c" transform="translate(452 120) rotate(5.3)"/>
+<line x1="184" y1="150" x2="452" y2="120" stroke="#b91c1c" stroke-width="2"/>
+<path d="M0 0 L-12 -6 L-12 6 Z" fill="#b91c1c" transform="translate(452 120) rotate(-6.4)"/>
+<line x1="184" y1="205" x2="452" y2="180" stroke="#475569" stroke-width="2"/>
+<path d="M0 0 L-12 -6 L-12 6 Z" fill="#475569" transform="translate(452 180) rotate(-5.3)"/>
+<line x1="184" y1="260" x2="452" y2="240" stroke="#475569" stroke-width="2"/>
+<path d="M0 0 L-12 -6 L-12 6 Z" fill="#475569" transform="translate(452 240) rotate(-4.3)"/>
+<circle cx="160" cy="95" r="20" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+<text x="160" y="101" font-size="16" fill="#0f172a" text-anchor="middle">a1</text>
+<circle cx="160" cy="150" r="20" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+<text x="160" y="156" font-size="16" fill="#0f172a" text-anchor="middle">a2</text>
+<circle cx="160" cy="205" r="20" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+<text x="160" y="211" font-size="16" fill="#0f172a" text-anchor="middle">a3</text>
+<circle cx="160" cy="260" r="20" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+<text x="160" y="266" font-size="16" fill="#0f172a" text-anchor="middle">a4</text>
+<circle cx="476" cy="120" r="20" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+<text x="476" y="126" font-size="16" fill="#0f172a" text-anchor="middle">b1</text>
+<circle cx="476" cy="180" r="20" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+<text x="476" y="186" font-size="16" fill="#0f172a" text-anchor="middle">b2</text>
+<circle cx="476" cy="240" r="20" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+<text x="476" y="246" font-size="16" fill="#0f172a" text-anchor="middle">b3</text>
+</svg>

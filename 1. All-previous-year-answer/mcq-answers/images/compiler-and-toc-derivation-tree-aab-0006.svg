@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="640" height="360" fill="#ffffff"/><line x1="150" y1="45" x2="80" y2="135" stroke="#374151" stroke-width="2.5"/>
+<line x1="150" y1="45" x2="220" y2="135" stroke="#374151" stroke-width="2.5"/>
+<line x1="220" y1="135" x2="150" y2="225" stroke="#374151" stroke-width="2.5"/>
+<line x1="220" y1="135" x2="290" y2="225" stroke="#374151" stroke-width="2.5"/>
+<line x1="290" y1="225" x2="290" y2="315" stroke="#374151" stroke-width="2.5"/>
+<circle cx="150" cy="45" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/><text x="150" y="52" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="80" cy="135" r="24" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/><text x="80" y="142" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">a</text>
+<circle cx="220" cy="135" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/><text x="220" y="142" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="150" cy="225" r="24" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/><text x="150" y="232" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">a</text>
+<circle cx="290" cy="225" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/><text x="290" y="232" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="290" cy="315" r="24" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/><text x="290" y="322" font-size="20" fill="#111827" text-anchor="middle" font-weight="bold">b</text>
+<text x="360" y="95" font-size="19" fill="#2563eb" text-anchor="start" font-weight="bold">ধাপ ১: A → aA</text>
+<text x="360" y="185" font-size="19" fill="#2563eb" text-anchor="start" font-weight="bold">ধাপ ২: A → aA</text>
+<text x="360" y="275" font-size="19" fill="#2563eb" text-anchor="start" font-weight="bold">ধাপ ৩: A → b</text></svg>

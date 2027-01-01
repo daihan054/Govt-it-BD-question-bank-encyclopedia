@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="760" height="430" fill="#ffffff"/>
+<line x1="90.0" y1="350.0" x2="330.0" y2="350.0" stroke="#64748b" stroke-width="2.5"/>
+<rect x="191.0" y="335.0" width="38" height="30" rx="4" fill="#fff" stroke="#fff" stroke-width="0"/>
+<text x="210.0" y="357.0" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">7</text>
+<line x1="90.0" y1="350.0" x2="400.0" y2="220.0" stroke="#15803d" stroke-width="5"/>
+<rect x="226.0" y="270.0" width="38" height="30" rx="4" fill="#fff" stroke="#fff" stroke-width="0"/>
+<text x="245.0" y="292.0" font-size="20" fill="#15803d" text-anchor="middle" font-weight="bold">9</text>
+<line x1="90.0" y1="350.0" x2="200.0" y2="150.0" stroke="#64748b" stroke-width="2.5"/>
+<rect x="126.0" y="235.0" width="38" height="30" rx="4" fill="#fff" stroke="#fff" stroke-width="0"/>
+<text x="145.0" y="257.0" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">14</text>
+<line x1="330.0" y1="350.0" x2="400.0" y2="220.0" stroke="#64748b" stroke-width="2.5"/>
+<rect x="346.0" y="270.0" width="38" height="30" rx="4" fill="#fff" stroke="#fff" stroke-width="0"/>
+<text x="365.0" y="292.0" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">10</text>
+<line x1="330.0" y1="350.0" x2="620.0" y2="200.0" stroke="#64748b" stroke-width="2.5"/>
+<rect x="456.0" y="260.0" width="38" height="30" rx="4" fill="#fff" stroke="#fff" stroke-width="0"/>
+<text x="475.0" y="282.0" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">15</text>
+<line x1="400.0" y1="220.0" x2="620.0" y2="200.0" stroke="#64748b" stroke-width="2.5"/>
+<rect x="491.0" y="195.0" width="38" height="30" rx="4" fill="#fff" stroke="#fff" stroke-width="0"/>
+<text x="510.0" y="217.0" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">11</text>
+<line x1="400.0" y1="220.0" x2="200.0" y2="150.0" stroke="#15803d" stroke-width="5"/>
+<rect x="281.0" y="170.0" width="38" height="30" rx="4" fill="#fff" stroke="#fff" stroke-width="0"/>
+<text x="300.0" y="192.0" font-size="20" fill="#15803d" text-anchor="middle" font-weight="bold">2</text>
+<line x1="620.0" y1="200.0" x2="480.0" y2="60.0" stroke="#64748b" stroke-width="2.5"/>
+<rect x="531.0" y="115.0" width="38" height="30" rx="4" fill="#fff" stroke="#fff" stroke-width="0"/>
+<text x="550.0" y="137.0" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">6</text>
+<line x1="480.0" y1="60.0" x2="200.0" y2="150.0" stroke="#15803d" stroke-width="5"/>
+<rect x="321.0" y="90.0" width="38" height="30" rx="4" fill="#fff" stroke="#fff" stroke-width="0"/>
+<text x="340.0" y="112.0" font-size="20" fill="#15803d" text-anchor="middle" font-weight="bold">9</text>
+<circle cx="90" cy="350" r="26" fill="#dcfce7" stroke="#1c2434" stroke-width="2.5"/>
+<text x="90" y="357" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="330" cy="350" r="26" fill="#fff" stroke="#1c2434" stroke-width="2.5"/>
+<text x="330" y="357" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="400" cy="220" r="26" fill="#dcfce7" stroke="#1c2434" stroke-width="2.5"/>
+<text x="400" y="227" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="620" cy="200" r="26" fill="#fff" stroke="#1c2434" stroke-width="2.5"/>
+<text x="620" y="207" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">4</text>
+<circle cx="480" cy="60" r="26" fill="#dcfce7" stroke="#1c2434" stroke-width="2.5"/>
+<text x="480" y="67" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">5</text>
+<circle cx="200" cy="150" r="26" fill="#dcfce7" stroke="#1c2434" stroke-width="2.5"/>
+<text x="200" y="157" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">6</text>
+<text x="90" y="404" font-size="19" fill="#15803d" text-anchor="middle" font-weight="bold">শুরু</text>
+<text x="550" y="50" font-size="19" fill="#15803d" text-anchor="middle" font-weight="bold">শেষ</text>
+<text x="560" y="404" font-size="24" fill="#15803d" text-anchor="middle" font-weight="bold">9 + 2 + 9 = 20</text>
+</svg>

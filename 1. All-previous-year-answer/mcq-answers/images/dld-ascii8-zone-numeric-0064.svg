@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="230" viewBox="0 0 620 230" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="620" height="230" fill="#ffffff"/>
+<text x="310" y="38" font-size="20" fill="#222" text-anchor="middle" font-weight="bold">ASCII-তে '5' অক্ষরটির 8টি bit</text>
+<rect x="60" y="60" width="60" height="54" fill="#e6e6e6" stroke="#444" stroke-width="1.5"/>
+<text x="90" y="96" font-size="28" fill="#222" text-anchor="middle" font-weight="bold">0</text>
+<rect x="120" y="60" width="60" height="54" fill="#e6e6e6" stroke="#444" stroke-width="1.5"/>
+<text x="150" y="96" font-size="28" fill="#222" text-anchor="middle" font-weight="bold">0</text>
+<rect x="180" y="60" width="60" height="54" fill="#e6e6e6" stroke="#444" stroke-width="1.5"/>
+<text x="210" y="96" font-size="28" fill="#222" text-anchor="middle" font-weight="bold">1</text>
+<rect x="240" y="60" width="60" height="54" fill="#e6e6e6" stroke="#444" stroke-width="1.5"/>
+<text x="270" y="96" font-size="28" fill="#222" text-anchor="middle" font-weight="bold">1</text>
+<rect x="320" y="60" width="60" height="54" fill="#c8e6c9" stroke="#444" stroke-width="1.5"/>
+<text x="350" y="96" font-size="28" fill="#222" text-anchor="middle" font-weight="bold">0</text>
+<rect x="380" y="60" width="60" height="54" fill="#c8e6c9" stroke="#444" stroke-width="1.5"/>
+<text x="410" y="96" font-size="28" fill="#222" text-anchor="middle" font-weight="bold">1</text>
+<rect x="440" y="60" width="60" height="54" fill="#c8e6c9" stroke="#444" stroke-width="1.5"/>
+<text x="470" y="96" font-size="28" fill="#222" text-anchor="middle" font-weight="bold">0</text>
+<rect x="500" y="60" width="60" height="54" fill="#c8e6c9" stroke="#444" stroke-width="1.5"/>
+<text x="530" y="96" font-size="28" fill="#222" text-anchor="middle" font-weight="bold">1</text>
+<text x="350" y="138" font-size="18" fill="#555" text-anchor="middle">8</text>
+<text x="410" y="138" font-size="18" fill="#555" text-anchor="middle">4</text>
+<text x="470" y="138" font-size="18" fill="#555" text-anchor="middle">2</text>
+<text x="530" y="138" font-size="18" fill="#555" text-anchor="middle">1</text>
+<text x="180" y="175" font-size="20" fill="#555" text-anchor="middle" font-weight="bold">zone bit: 4টি</text>
+<text x="440" y="175" font-size="20" fill="#1b5e20" text-anchor="middle" font-weight="bold">numeric bit: 4টি</text>
+<text x="180" y="205" font-size="18" fill="#555" text-anchor="middle">কোন দলের অক্ষর</text>
+<text x="440" y="205" font-size="18" fill="#1b5e20" text-anchor="middle">4 + 1 = 5, অঙ্কটি নিজে</text>
+</svg>

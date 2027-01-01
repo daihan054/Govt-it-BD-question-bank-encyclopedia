@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="524" height="474" viewBox="0 0 524 474">
+<rect width="524" height="474" fill="#ffffff"/>
+<text x="228" y="44" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="22" fill="#0f172a" text-anchor="middle" font-weight="bold">x = 8</text>
+<text x="86" y="196" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="22" fill="#0f172a" text-anchor="end" font-weight="bold">x = 8</text>
+<text x="420" y="44" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="22" fill="#0f172a" text-anchor="middle" font-weight="bold">y = 4</text>
+<text x="86" y="388" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="22" fill="#0f172a" text-anchor="end" font-weight="bold">y = 4</text>
+<rect x="100" y="60" width="256" height="256" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="228" y="182" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="22" fill="#0f172a" text-anchor="middle">x²</text>
+<text x="228" y="210" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="22" fill="#0f172a" text-anchor="middle">= 64</text>
+<rect x="356" y="60" width="128" height="256" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<text x="420" y="182" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="22" fill="#0f172a" text-anchor="middle">xy</text>
+<text x="420" y="210" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="22" fill="#0f172a" text-anchor="middle">= 32</text>
+<rect x="100" y="316" width="256" height="128" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<text x="228" y="388" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="22" fill="#0f172a" text-anchor="middle">xy = 32</text>
+<rect x="356" y="316" width="128" height="128" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="420" y="374" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="22" fill="#0f172a" text-anchor="middle">y²</text>
+<text x="420" y="402" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="22" fill="#0f172a" text-anchor="middle">= 16</text>
+</svg>

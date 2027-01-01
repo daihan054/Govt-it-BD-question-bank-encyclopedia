@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="250" viewBox="0 0 860 250" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="860" height="250" fill="#ffffff"/>
+<g fill="#eff6ff" stroke="#1d4ed8" stroke-width="2">
+<rect x="20" y="24" width="175" height="66" rx="10"/><rect x="235" y="24" width="175" height="66" rx="10"/><rect x="450" y="24" width="175" height="66" rx="10"/><rect x="665" y="24" width="175" height="66" rx="10"/>
+</g>
+<g font-size="23" font-weight="bold" text-anchor="middle" fill="#1d4ed8"><text x="107" y="65">Compile</text><text x="322" y="65">Link</text><text x="537" y="65">Run</text><text x="752" y="65">Output</text></g>
+<path d="M197 57H218M412 57H433M627 57H648" stroke="#475569" stroke-width="3"/>
+<path d="M232 57l-15-8v16zM447 57l-15-8v16zM662 57l-15-8v16z" fill="#475569"/>
+<path d="M107 92V132M322 92V132M537 92V132M752 92V132" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 5"/>
+<rect x="20" y="134" width="175" height="96" rx="10" fill="#bbf7d0" stroke="#15803d" stroke-width="4"/>
+<g fill="#f8fafc" stroke="#94a3b8" stroke-width="2"><rect x="235" y="134" width="175" height="96" rx="10"/><rect x="450" y="134" width="175" height="96" rx="10"/><rect x="665" y="134" width="175" height="96" rx="10"/></g>
+<g font-size="20" font-weight="bold" text-anchor="middle" fill="#1c2434"><text x="107" y="174">Syntax error</text><text x="322" y="174">Linker error</text><text x="537" y="174">Run-time error</text><text x="752" y="174">Logical error</text></g>
+<g font-size="17" text-anchor="middle" fill="#475569"><text x="107" y="206">; নেই</text><text x="322" y="206">Main()</text><text x="537" y="206">x / 0</text><text x="752" y="206">ফল ভুল</text></g>
+</svg>

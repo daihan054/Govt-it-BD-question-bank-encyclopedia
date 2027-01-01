@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="390" viewBox="0 0 880 390" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="880" height="390" fill="#ffffff"/>
+<text x="100" y="36" font-size="20" fill="#1c2434" text-anchor="middle" font-weight="bold">Disk: 1 GB</text>
+<text x="345" y="36" font-size="20" fill="#1d4ed8" text-anchor="middle" font-weight="bold">ধাপ ১: RAM-এ sort</text>
+<text x="690" y="36" font-size="20" fill="#15803d" text-anchor="middle" font-weight="bold">ধাপ ২: merge</text>
+<rect x="30" y="60" width="140" height="50" rx="6" fill="#f1f5f9" stroke="#1c2434" stroke-width="2"/>
+<text x="100" y="92" font-size="19" fill="#1c2434" text-anchor="middle">100 MB</text>
+<line x1="170.0" y1="85.0" x2="238.5" y2="85.0" stroke="#1d4ed8" stroke-width="2.5"/>
+<path d="M250.0 85.0L235.5 92.5L235.5 77.5Z" fill="#1d4ed8"/>
+<rect x="250" y="60" width="190" height="50" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="345" y="92" font-size="18" fill="#1c2434" text-anchor="middle">sorted run 1</text>
+<line x1="440.0" y1="85.0" x2="550.2" y2="152.0" stroke="#15803d" stroke-width="2.5"/>
+<path d="M560.0 158.0L543.7 156.9L551.5 144.1Z" fill="#15803d"/>
+<rect x="30" y="132" width="140" height="50" rx="6" fill="#f1f5f9" stroke="#1c2434" stroke-width="2"/>
+<text x="100" y="164" font-size="19" fill="#1c2434" text-anchor="middle">100 MB</text>
+<line x1="170.0" y1="157.0" x2="238.5" y2="157.0" stroke="#1d4ed8" stroke-width="2.5"/>
+<path d="M250.0 157.0L235.5 164.5L235.5 149.5Z" fill="#1d4ed8"/>
+<rect x="250" y="132" width="190" height="50" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="345" y="164" font-size="18" fill="#1c2434" text-anchor="middle">sorted run 2</text>
+<line x1="440.0" y1="157.0" x2="548.6" y2="174.2" stroke="#15803d" stroke-width="2.5"/>
+<path d="M560.0 176.0L544.5 181.1L546.9 166.3Z" fill="#15803d"/>
+<rect x="30" y="204" width="140" height="50" rx="6" fill="#f1f5f9" stroke="#1c2434" stroke-width="2"/>
+<text x="100" y="236" font-size="19" fill="#1c2434" text-anchor="middle">...</text>
+<text x="345" y="236" font-size="22" fill="#1c2434" text-anchor="middle">...</text>
+<rect x="30" y="276" width="140" height="50" rx="6" fill="#f1f5f9" stroke="#1c2434" stroke-width="2"/>
+<text x="100" y="308" font-size="19" fill="#1c2434" text-anchor="middle">100 MB</text>
+<line x1="170.0" y1="301.0" x2="238.5" y2="301.0" stroke="#1d4ed8" stroke-width="2.5"/>
+<path d="M250.0 301.0L235.5 308.5L235.5 293.5Z" fill="#1d4ed8"/>
+<rect x="250" y="276" width="190" height="50" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="345" y="308" font-size="18" fill="#1c2434" text-anchor="middle">sorted run 10</text>
+<line x1="440.0" y1="301.0" x2="550.8" y2="218.9" stroke="#15803d" stroke-width="2.5"/>
+<path d="M560.0 212.0L552.8 226.7L543.9 214.6Z" fill="#15803d"/>
+<rect x="560" y="140" width="130" height="90" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="625" y="180" font-size="18" fill="#1c2434" text-anchor="middle">সবচেয়ে</text>
+<text x="625" y="206" font-size="18" fill="#1c2434" text-anchor="middle">ছোটটি নিন</text>
+<line x1="690.0" y1="185.0" x2="738.0" y2="185.0" stroke="#15803d" stroke-width="3"/>
+<path d="M750.0 185.0L735.0 193.0L735.0 177.0Z" fill="#15803d"/>
+<rect x="750" y="140" width="110" height="90" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="805" y="180" font-size="19" fill="#1c2434" text-anchor="middle" font-weight="bold">sorted</text>
+<text x="805" y="206" font-size="19" fill="#1c2434" text-anchor="middle" font-weight="bold">1 GB</text>
+<text x="440" y="372" font-size="18" fill="#64748b" text-anchor="middle">মোট প্রায় 10টি টুকরা; RAM-এ একসঙ্গে 100 MB-র বেশি লাগে না</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="285" viewBox="0 0 820 285" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="820" height="285" fill="#ffffff"/>
+<rect x="30" y="60" width="170" height="150" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.5"/>
+<rect x="230" y="60" width="170" height="150" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2.5"/>
+<g fill="none" stroke="#1c2434" stroke-width="3">
+<rect x="85" y="110" width="70" height="70"/>
+<path d="M155 110 L143 86 L73 86 L85 110 M73 86 L73 156 L85 180"/>
+<rect x="275" y="110" width="70" height="70"/>
+<path d="M275 110 L287 86 L357 86 L345 110 M357 86 L357 156 L345 180"/>
+</g>
+<text x="115" y="42" font-size="20" text-anchor="middle" font-weight="bold" fill="#1d4ed8">বাম চোখের ছবি</text>
+<text x="315" y="42" font-size="20" text-anchor="middle" font-weight="bold" fill="#b45309">ডান চোখের ছবি</text>
+<line x1="415" y1="135" x2="535" y2="135" stroke="#1c2434" stroke-width="4"/>
+<path d="M535 125 L555 135 L535 145 Z" fill="#1c2434"/>
+<text x="482" y="112" font-size="19" text-anchor="middle" fill="#1c2434">মস্তিষ্ক মেলায়</text>
+<rect x="580" y="40" width="210" height="190" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+<path d="M620 105 h90 v90 h-90 Z" fill="#86efac" stroke="#14532d" stroke-width="3"/>
+<path d="M620 105 L652 72 L742 72 L710 105 Z" fill="#bbf7d0" stroke="#14532d" stroke-width="3"/>
+<path d="M710 105 L742 72 L742 162 L710 195 Z" fill="#4ade80" stroke="#14532d" stroke-width="3"/>
+<text x="685" y="265" font-size="22" text-anchor="middle" font-weight="bold" fill="#15803d">3D (গভীরতা আছে)</text>
+<text x="215" y="250" font-size="19" text-anchor="middle" fill="#1c2434">Headset-এর দুই পর্দা: একটু ভিন্ন কোণ</text>
+</svg>

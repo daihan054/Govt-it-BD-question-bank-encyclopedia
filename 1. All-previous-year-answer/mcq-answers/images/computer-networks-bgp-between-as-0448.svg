@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="300" viewBox="0 0 860 300" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="860" height="300" fill="#ffffff"/><rect x="10" y="40" width="290" height="230" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="155" y="72" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">AS 100 (একটি ISP)</text>
+<text x="155" y="255" font-size="17" fill="#111827" text-anchor="middle">ভেতরে: OSPF</text>
+<rect x="560" y="40" width="290" height="230" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="705" y="72" font-size="18" fill="#16a34a" text-anchor="middle" font-weight="bold">AS 200 (একটি ISP)</text>
+<text x="705" y="255" font-size="17" fill="#111827" text-anchor="middle">ভেতরে: RIP</text>
+<circle cx="70" cy="165" r="30" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="70" y="171" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">R1</text>
+<circle cx="240" cy="165" r="32" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="240" y="171" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">R2</text>
+<circle cx="620" cy="165" r="32" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="620" y="171" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">R3</text>
+<circle cx="790" cy="165" r="30" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="790" y="171" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">R4</text>
+<line x1="100" y1="165" x2="208.0" y2="165.0" stroke="#6b7280" stroke-width="2.5"/>
+<line x1="652" y1="165" x2="760.0" y2="165.0" stroke="#6b7280" stroke-width="2.5"/>
+<line x1="272" y1="165" x2="588.0" y2="165.0" stroke="#dc2626" stroke-width="4"/>
+<text x="430" y="145" font-size="24" fill="#dc2626" text-anchor="middle" font-weight="bold">BGP</text>
+<text x="430" y="195" font-size="17" fill="#111827" text-anchor="middle">সীমানার দুই router</text>
+<text x="430" y="218" font-size="17" fill="#111827" text-anchor="middle">কথা বলে</text></svg>

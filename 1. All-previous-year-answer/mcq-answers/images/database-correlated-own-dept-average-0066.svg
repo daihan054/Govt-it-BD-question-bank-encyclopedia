@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="880" height="300" fill="#fff"/>
+<text x="150" y="28" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">employees (Parent)</text>
+<rect x="20" y="42" width="90" height="32" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="65.0" y="64.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">name</text>
+<rect x="110" y="42" width="80" height="32" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="150.0" y="64.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">dept</text>
+<rect x="190" y="42" width="100" height="32" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="240.0" y="64.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">salary</text>
+<rect x="20" y="74" width="90" height="32" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="65.0" y="96.0" font-size="16" fill="#0f172a" text-anchor="middle">Rina</text>
+<rect x="110" y="74" width="80" height="32" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="150.0" y="96.0" font-size="16" fill="#0f172a" text-anchor="middle">IT</text>
+<rect x="190" y="74" width="100" height="32" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="240.0" y="96.0" font-size="16" fill="#0f172a" text-anchor="middle">50</text>
+<rect x="20" y="106" width="90" height="32" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="65.0" y="128.0" font-size="16" fill="#0f172a" text-anchor="middle">Karim</text>
+<rect x="110" y="106" width="80" height="32" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="150.0" y="128.0" font-size="16" fill="#0f172a" text-anchor="middle">IT</text>
+<rect x="190" y="106" width="100" height="32" rx="0" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="240.0" y="128.0" font-size="16" fill="#0f172a" text-anchor="middle">30</text>
+<rect x="20" y="138" width="90" height="32" rx="0" fill="#ede9fe" stroke="#475569" stroke-width="1.5"/>
+<text x="65.0" y="160.0" font-size="16" fill="#0f172a" text-anchor="middle">Mitu</text>
+<rect x="110" y="138" width="80" height="32" rx="0" fill="#ede9fe" stroke="#475569" stroke-width="1.5"/>
+<text x="150.0" y="160.0" font-size="16" fill="#0f172a" text-anchor="middle">HR</text>
+<rect x="190" y="138" width="100" height="32" rx="0" fill="#ede9fe" stroke="#475569" stroke-width="1.5"/>
+<text x="240.0" y="160.0" font-size="16" fill="#0f172a" text-anchor="middle">28</text>
+<rect x="20" y="170" width="90" height="32" rx="0" fill="#ede9fe" stroke="#475569" stroke-width="1.5"/>
+<text x="65.0" y="192.0" font-size="16" fill="#0f172a" text-anchor="middle">Jamal</text>
+<rect x="110" y="170" width="80" height="32" rx="0" fill="#ede9fe" stroke="#475569" stroke-width="1.5"/>
+<text x="150.0" y="192.0" font-size="16" fill="#0f172a" text-anchor="middle">HR</text>
+<rect x="190" y="170" width="100" height="32" rx="0" fill="#ede9fe" stroke="#475569" stroke-width="1.5"/>
+<text x="240.0" y="192.0" font-size="16" fill="#0f172a" text-anchor="middle">20</text>
+<text x="410" y="28" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">নিজের dept-এর AVG</text>
+<rect x="330" y="74" width="160" height="64" rx="8" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="410.0" y="100.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">IT-এর গড়</text>
+<text x="410.0" y="124.0" font-size="16" fill="#0f172a" text-anchor="middle">(50+30)/2 = 40</text>
+<rect x="330" y="138" width="160" height="64" rx="8" fill="#ede9fe" stroke="#475569" stroke-width="1.5"/>
+<text x="410.0" y="164.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">HR-এর গড়</text>
+<text x="410.0" y="188.0" font-size="16" fill="#0f172a" text-anchor="middle">(28+20)/2 = 24</text>
+<line x1="294" y1="106" x2="316.0" y2="106.0" stroke="#475569" stroke-width="2.5"/><path d="M326 106 L316.0 112.0 L316.0 100.0 z" fill="#475569"/>
+<line x1="294" y1="170" x2="316.0" y2="170.0" stroke="#475569" stroke-width="2.5"/><path d="M326 170 L316.0 176.0 L316.0 164.0 z" fill="#475569"/>
+<text x="690" y="28" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">salary &gt; নিজের dept-এর গড়?</text>
+<rect x="560" y="74" width="270" height="28" rx="4" fill="#dcfce7" stroke="#475569" stroke-width="1.5"/>
+<text x="695.0" y="94.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">Rina: 50 &gt; 40  থাকবে</text>
+<rect x="560" y="108" width="270" height="28" rx="4" fill="#fee2e2" stroke="#475569" stroke-width="1.5"/>
+<text x="695.0" y="128.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">Karim: 30 &gt; 40  বাদ</text>
+<rect x="560" y="142" width="270" height="28" rx="4" fill="#dcfce7" stroke="#475569" stroke-width="1.5"/>
+<text x="695.0" y="162.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">Mitu: 28 &gt; 24  থাকবে</text>
+<rect x="560" y="176" width="270" height="28" rx="4" fill="#fee2e2" stroke="#475569" stroke-width="1.5"/>
+<text x="695.0" y="196.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">Jamal: 20 &gt; 24  বাদ</text>
+<line x1="496" y1="106" x2="542.0" y2="106.0" stroke="#475569" stroke-width="2.5"/><path d="M552 106 L542.0 112.0 L542.0 100.0 z" fill="#475569"/>
+<line x1="496" y1="170" x2="542.0" y2="170.0" stroke="#475569" stroke-width="2.5"/><path d="M552 170 L542.0 176.0 L542.0 164.0 z" fill="#475569"/>
+<text x="440" y="250" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">পুরো কোম্পানির গড় 32 হলে Mitu বাদ পড়ত, নিজের dept-এর গড় 24 বলে সে থাকল</text>
+</svg>

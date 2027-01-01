@@ -28,27 +28,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Acceptance testing.** Acceptance testing checks whether the finished system meets the customer's business requirements, so the customer can decide to *accept* it and allow release.
+   **সঠিক উত্তর: (c) Acceptance testing।** Customer যা চেয়েছিল software তা করছে কি না দেখে "গ্রহণ করলাম" বলার পরীক্ষাটির নামই acceptance testing।
 
-   Acceptance testing is the **last level** of testing. It comes after system testing and before the software goes live. The customer, end users or business people run it, usually with real business scenarios. They are not looking at the code. They only ask one question: "Does this software do what we asked for?" If the answer is yes, they sign off and the product can be released.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - (a) Unit testing checks one small piece of code (a function or class) on its own. It is done by developers, not by the customer.
-   - (b) Integration testing checks whether combined modules talk to each other correctly through their interfaces.
-   - (d) Regression testing re-runs old tests after a change to make sure nothing that used to work is now broken.
+   **Testing** মানে software চালিয়ে বা পরীক্ষা করে ভুল খোঁজা। একটি বড় software অনেক ছোট অংশ দিয়ে তৈরি। তাই পরীক্ষাও একবারে হয় না, নিচ থেকে উপরে চারটি ধাপে হয়:
 
-   **Remember for the exam:**
+   ![চারটি testing level সিঁড়ির মতো: unit, integration, system, acceptance; শেষ ধাপ acceptance সবুজ](images/software-engineering-testing-levels-0001.svg)
+   *সবুজ ধাপটি দেখুন: সবার শেষে, আর পরীক্ষা করে customer নিজে।*
 
-   | Level | What it checks | Usually done by |
-   |---|---|---|
-   | Unit | One function, method or class alone | Developers |
-   | Integration | Interfaces and data flow between combined modules | Developers / testers |
-   | System | The whole finished system against all requirements | Independent test team |
-   | Acceptance | Whether the customer's needs are met, so the product can be accepted | Customer / end users |
+   - **Unit** = code-এর একটি ছোট টুকরা, যেমন একটি function।
+   - **Module** = কয়েকটি function মিলে একটি কাজের অংশ, যেমন login অংশ।
+   - **Requirement** = customer software-এর কাছে যা যা চেয়েছে, তার লিখিত তালিকা।
 
-   - Order of the levels: Unit → Integration → System → Acceptance.
-   - Types of acceptance testing: User Acceptance Testing (UAT), Business (BAT), Contract (CAT), Regulatory (RAT), Operational (OAT), **Alpha** and **Beta** testing.
-   - Acceptance testing is a form of *validation* ("are we building the right product?").
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে বলা আছে "meets the customer's requirements"। মানে মিলিয়ে দেখা হচ্ছে customer-এর চাওয়ার সাথে, code-এর সাথে নয়।
+   - ধাপ ২: আরও বলা আছে "can be accepted"। মানে শেষে একটি সিদ্ধান্ত হবে: software নেব, নাকি নেব না।
+   - ধাপ ৩: এই সিদ্ধান্ত হয় একদম শেষ level-এ, অর্থাৎ **acceptance testing**-এ। Customer বা end user বাস্তব কাজের মতো করে software চালান। সব ঠিক থাকলে সম্মতি দেন, তারপর software চালু হয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Unit testing শুধু একটি ছোট function বা class আলাদা করে দেখে। সাধারণত developer এটি করেন, customer নয়।
+   - (b) Integration testing দেখে, কয়েকটি module জোড়া লাগালে একে অন্যের সাথে ঠিকমতো কাজ করে কি না।
+   - (d) Regression testing করা হয় code বদলানোর পর। আগে যা ঠিক ছিল তা এখনও ঠিক আছে কি না, সেটা দেখা হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ক্রম: Unit → Integration → System → Acceptance।
+   - Acceptance testing-এর ধরন: User (UAT), Business (BAT), Contract (CAT), Regulation (RAT), Operational (OAT), **Alpha** ও **Beta**।
+   - System testing-এ পুরো software-কে সব requirement-এর সাথে মেলায় test team। Acceptance testing-এ সিদ্ধান্ত দেন customer।
+   - Acceptance testing এক ধরনের **validation**: "আমরা কি সঠিক জিনিসটাই বানাচ্ছি?"
 
    </blockquote>
    </details>
@@ -65,23 +75,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Integration testing.** Integration testing checks how separately built units work **together** — whether they call each other and pass data correctly once they are joined.
+   **সঠিক উত্তর: (b) Integration testing।** আলাদা আলাদা অংশ জোড়া লাগানোর পর তারা একসাথে ঠিক চলে কি না, সেটা দেখাই integration testing-এর কাজ।
 
-   A big program is made of many modules. Each module may pass its own unit test, yet the program can still fail when the modules are joined. One module may send data in the wrong format, call a function with the wrong arguments, or expect a different return value. Integration testing is the level that looks for exactly these problems. It sits between unit testing and system testing.
+   **আগে বেসিকটা বুঝি**
 
-   ![Four levels of software testing stacked from bottom to top: unit testing, integration testing, system testing and acceptance testing](images/software-engineering-levels-of-testing.webp)
-   *Figure: Levels of software testing. Source: GeeksforGeeks.*
+   একটি বড় software অনেকগুলো **component** বা **module** দিয়ে তৈরি। Component মানে software-এর একটি আলাদা অংশ, যার নিজের একটি কাজ আছে।
 
-   **Why the other options are wrong:**
-   - (a) Unit testing tests one unit alone, often with fake helpers called stubs, so it cannot see interaction problems.
-   - (c) Stress testing is a non-functional test. It pushes the system beyond its normal load to see when and how it breaks.
-   - (d) Acceptance testing is the final check by the customer against business requirements, not a check of module-to-module links.
+   ধরুন একটি online shop-এ দুটি component আছে:
 
-   **Remember for the exam:**
-   - Integration testing finds **interface errors**.
-   - Approaches: **Big-Bang** (join everything at once), **Top-down** (start from the top module, use *stubs*), **Bottom-up** (start from the lowest modules, use *drivers*), **Sandwich/Hybrid** (both together).
-   - A *stub* stands in for a called (lower) module; a *driver* stands in for a calling (upper) module.
-   - Order of levels: Unit → Integration → System → Acceptance.
+   - **Cart**: কী কী কিনছেন, মোট কত টাকা, তা হিসাব করে।
+   - **Payment**: টাকা কেটে নেয়।
+
+   দুটি অংশ আলাদাভাবে ঠিক থাকতে পারে। কিন্তু Cart যদি টাকার পরিমাণ পাঠায় লেখা (text) হিসেবে, আর Payment আশা করে সংখ্যা, তাহলে জোড়া লাগালেই সমস্যা হবে। এই ভুল কোনো একটি অংশের ভেতরে নেই, আছে দুটির **মাঝখানে**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নের "integrated" মানে জোড়া লাগানো।
+   - ধাপ ২: "interactions" মানে অংশগুলোর মধ্যে কথাবার্তা: কে কাকে call করে, কী data পাঠায়।
+   - ধাপ ৩: জোড়া লাগানো অংশের কথাবার্তা যাচাই করে **integration testing**। এটি হয় unit testing-এর পরে, system testing-এর আগে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Unit testing-এ একটি অংশকে একা পরীক্ষা করা হয়। তাই দুটি অংশের মাঝের ভুল ধরা পড়ে না।
+   - (c) Stress testing-এ ইচ্ছা করে ক্ষমতার চেয়ে বেশি চাপ দেওয়া হয়, system কখন ও কীভাবে ভেঙে পড়ে তা দেখতে।
+   - (d) Acceptance testing-এ customer দেখেন পুরো software তাঁর চাহিদা মেটায় কি না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Integration testing যে ভুল খোঁজে তার নাম **interface error**।
+   - জোড়া লাগানোর চারটি উপায়: **Big-Bang** (সব একসাথে), **Top-down** (উপর থেকে নিচে), **Bottom-up** (নিচ থেকে উপরে), **Sandwich/Hybrid** (দুদিক থেকে)।
+   - **Stub** = নিচের যে module এখনো তৈরি হয়নি, তার নকল। Top-down-এ লাগে।
+   - **Driver** = উপরের যে module call করবে, তার নকল। Bottom-up-এ লাগে।
+   - Level-এর ক্রম: Unit → Integration → System → Acceptance।
 
    </blockquote>
    </details>
@@ -98,26 +123,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) An error or defect in a software program.** A *bug* is a flaw in software that makes it give a wrong result, behave unexpectedly, or not do what its requirements say.
+   **সঠিক উত্তর: (b) An error or defect in a software program।** Program-এর ভেতরে থাকা যে ভুলের কারণে ফলাফল ভুল আসে, তাকেই bug বলে।
 
-   When a programmer makes a mistake (for example, uses `<` where `<=` was needed), that mistake stays in the code as a flaw. When the program runs, the flaw can produce a wrong answer or a crash. That flaw is called a bug. The process of finding and removing bugs is called **debugging**. Bugs live in software, not in hardware.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - (a) A bug is not a piece of hardware. It is a fault in a program.
-   - (c) A virus is a harmful program written on purpose. A bug is usually an accidental mistake. A virus is not "only" what a bug means.
-   - (d) A bug is not a programming language; C, Java and Python are languages.
+   ধরুন নিয়ম হলো 40 বা তার বেশি পেলে pass। Programmer লিখলেন:
 
-   **Remember for the exam:**
+   ```c
+   if (marks > 40) printf("Pass");
+   ```
 
-   | Term | Meaning |
-   |---|---|
-   | Error / Mistake | The human mistake made by the programmer |
-   | Defect / Bug / Fault | The flaw that the mistake leaves in the code |
-   | Failure | What the user sees when the defect runs: wrong output or a crash |
+   লেখা উচিত ছিল `>=`। এখন কেউ ঠিক 40 পেলে program তাকে pass দেখাবে না। এই এক ঘটনায় তিনটি আলাদা শব্দ আছে:
 
-   - Debugging = finding and fixing bugs. Testing = showing that bugs exist.
-   - A defect that reaches the end customer and shows up there is called a *failure*.
-   - The word "bug" became popular after a real moth was found stuck in the Harvard Mark II computer in 1947.
+   | শব্দ | মানে | এই উদাহরণে |
+   |---|---|---|
+   | Error / Mistake | মানুষের করা ভুল | Programmer ভুলে `>` লিখলেন |
+   | Defect / Bug / Fault | সেই ভুল code-এ থেকে যাওয়া | Code-এর ভেতরের `marks > 40` |
+   | Failure | চালানোর সময় user যে ভুল ফল দেখেন | 40 পেয়েও Pass দেখাল না |
+
+   **মনে রাখার সহজ উপায়**
+
+   Bug শব্দের সাধারণ অর্থ পোকা। 1947 সালে Harvard-এর Mark II computer-এর ভেতরে সত্যিই একটি মথ আটকে ছিল। Engineer-রা সেটি খাতায় সেঁটে লিখেছিলেন "first actual case of bug being found"। যান্ত্রিক ত্রুটিকে bug বলার চল আগেও ছিল, তবে এই গল্পটিই সবচেয়ে বিখ্যাত। তাই ভাবুন: program-এর ভেতরে লুকিয়ে থাকা একটি "পোকা", যা কাজ নষ্ট করে। পোকা খুঁজে সরানোই হলো **debugging**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Bug থাকে program-এর ভেতরে। এটি কোনো hardware বা যন্ত্রাংশ নয়।
+   - (c) Virus হলো ক্ষতি করার জন্য **ইচ্ছা করে** লেখা program। Bug সাধারণত **অনিচ্ছাকৃত** ভুল।
+   - (d) Programming language হলো C, Java, Python। Bug কোনো ভাষা নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ধারাবাহিকতা: Error (মানুষ) → Defect/Bug (code) → Failure (user যা দেখে)।
+   - **Testing** দেখায় যে bug আছে। **Debugging** তার কারণ খুঁজে ঠিক করে।
+   - Defect থাকলেই failure হয় না। যে code-এ ভুল, সেটি চললে তবেই failure দেখা যায়।
 
    </blockquote>
    </details>
@@ -134,23 +172,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Integration test.** An integration test checks the **interfaces** (the connection points) between modules — that one module calls another correctly and the data passed between them is right.
+   **সঠিক উত্তর: (b) Integration test।** দুটি module-এর সংযোগ ঠিক আছে কি না, সেটাই integration test দেখে।
 
-   An *interface* is the agreed way two modules talk: function names, parameters, return values, messages or shared data. After each module passes its own unit test, the modules are joined step by step. Integration testing then checks the links. For example, it checks that the "cart" module sends the right order details to the "payment" module, and that the payment module's reply is understood.
+   **আগে বেসিকটা বুঝি**
 
-   ![A layered application from client to controller, service, repository and database, with integration tests attached to each link between layers](images/software-engineering-integration-testing-layered-app.webp)
-   *Figure: Integration tests check the links between components. Source: GeeksforGeeks.*
+   **Module** মানে software-এর একটি আলাদা অংশ। **Interface** মানে দুটি module যেখানে একে অন্যের সাথে যুক্ত হয়, আর যে নিয়মে কথা বলে: function-এর নাম কী, কী কী মান পাঠাতে হবে, ফেরত কী আসবে।
 
-   **Why the other options are wrong:**
-   - (a) A functional test checks whether a feature gives the correct output for an input, as the requirement says. It is not about the links inside.
-   - (c) A performance test measures speed, response time and behaviour under load.
-   - (d) A unit test checks one module alone, so it cannot test the linkage between modules.
+   একটি shop software-এর `Cart` ও `Payment` module দেখুন:
 
-   **Remember for the exam:**
-   - Integration testing is done **after unit testing and before system testing**.
-   - Its main target: **interface errors**.
-   - Top-down integration uses **stubs**; bottom-up integration uses **drivers**.
-   - Big-Bang integration joins all modules at once, which makes it hard to find where a fault is.
+   ![Cart module থেকে Payment module-এ amount যাচ্ছে, উত্তরে status ফেরত আসছে; মাঝের interface অংশ সবুজ](images/software-engineering-interface-cart-payment-0004.svg)
+   *মাঝের সবুজ অংশটিই interface। Integration test এই জায়গাটি পরীক্ষা করে।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নের "interfaces and linkages" মানে module-দের সংযোগের জায়গা।
+   - ধাপ ২: সংযোগ পরীক্ষা করতে হলে অন্তত দুটি module লাগবে। একটি module একা পরীক্ষা করলে হবে না।
+   - ধাপ ৩: Module জোড়া লাগিয়ে তাদের মাঝের আদান-প্রদান যাচাই করে **integration test**। যেমন: Cart ঠিক পরিমাণ টাকা পাঠাল কি না, আর Payment-এর উত্তর Cart ঠিক বুঝল কি না।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Functional test দেখে একটি সুবিধা requirement অনুযায়ী ঠিক output দেয় কি না। ভেতরের সংযোগ তার বিষয় নয়।
+   - (c) Performance test মাপে গতি, response time আর বেশি চাপে system কেমন চলে।
+   - (d) Unit test একটি module-কে একা দেখে, তাই দুই module-এর সংযোগ ধরতে পারে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - প্রশ্নে "interface", "linkage", "interaction between modules" দেখলেই উত্তর **integration testing**।
+   - সময়: unit testing-এর **পরে**, system testing-এর **আগে**।
+   - Top-down integration-এ **stub** লাগে, bottom-up integration-এ **driver** লাগে।
+   - Big-Bang-এ সব module একবারে জোড়া হয়, তাই ভুলটা ঠিক কোথায় তা খুঁজে পাওয়া কঠিন।
 
    </blockquote>
    </details>
@@ -167,24 +217,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) User perspective.** White box testing looks *inside* the code, so it focuses on code logic, code coverage and data flow. Looking at the software only from the user's point of view is the job of black box testing.
+   **সঠিক উত্তর: (c) User perspective।** White box testing তাকায় code-এর ভেতরে, আর user কখনো code দেখেন না। তাই user-এর চোখে দেখা এর বিষয় নয়।
 
-   *White box testing* (also called structural, glass box or clear box testing) means the tester can see the source code. Test cases are designed from the program's internal structure. The tester asks questions such as: "Has every line run at least once?", "Has every `if` been both true and false?", "Is every variable set before it is used?"
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong (they ARE focuses of white box testing):**
-   - (a) Code coverage — measuring how many statements, branches or paths the tests have run.
-   - (b) Data flow and variables — tracking where each variable is defined and used, to catch errors like using a variable before giving it a value.
-   - (d) Code logic and flow — checking decisions, loops and paths inside the program.
+   Software-কে একটি বাক্স ভাবুন। পরীক্ষা করার দুটি উপায় আছে:
 
-   **Remember for the exam:**
+   - **White box testing**: বাক্সটি স্বচ্ছ। Tester ভেতরের source code দেখেন আর সেই code ধরে ধরে পরীক্ষা বানান।
+   - **Black box testing**: বাক্সটি বন্ধ। Tester শুধু input দেন আর output দেখেন, ঠিক একজন user-এর মতো।
 
-   | | White box | Black box |
+   | বিষয় | White box | Black box |
    |---|---|---|
-   | Other names | Structural, glass box, clear box | Behavioural, functional, closed box |
-   | Tester sees code? | Yes | No |
-   | Based on | Internal code structure | Requirements / specification |
-   | Main techniques | Statement, branch, condition, path coverage; basis path (cyclomatic complexity); loop testing; data flow testing | Equivalence partitioning, boundary value analysis, decision table, state transition |
-   | Usually done by | Developers | Testers / users |
+   | Code দেখা যায়? | হ্যাঁ | না |
+   | পরীক্ষা বানানো হয় কী দেখে | Code-এর গঠন | Requirement (কী চাওয়া হয়েছিল) |
+   | অন্য নাম | Structural, glass box, clear box | Functional, behavioural, closed box |
+   | সাধারণত কে করেন | Developer | Tester বা user |
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে "**not** a focus" আছে। মানে যেটি white box-এর বিষয় **নয়**, সেটি খুঁজতে হবে।
+   - ধাপ ২: প্রতিটি অপশনের জন্য ভাবুন, "এটা জানতে কি code দেখতে হয়?"
+   - ধাপ ৩: Coverage, data flow, logic তিনটির জন্যই code দেখা লাগে। শুধু user perspective-এর জন্য লাগে না। এটি black box testing-এর বিষয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   এই তিনটি আসলেই white box-এর বিষয়, তাই উত্তর হবে না:
+
+   - (a) Code coverage মাপে, পরীক্ষাগুলো code-এর কত ভাগ চালিয়েছে।
+   - (b) Data flow and variable দেখে, কোন variable কোথায় মান পেল আর কোথায় ব্যবহার হলো। মান দেওয়ার আগেই ব্যবহার হলে ধরা পড়ে।
+   - (d) Code logic and flow দেখে, `if`, loop আর ভেতরের পথগুলো ঠিক চলে কি না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - White box technique: statement, branch, condition ও path coverage, basis path (cyclomatic complexity), loop testing, data flow testing।
+   - Black box technique: equivalence partitioning, boundary value analysis, decision table, state transition।
+   - White box = structural = glass box = clear box।
+   - প্রশ্নে "not" আছে কি না, আগে দেখে নিন।
 
    </blockquote>
    </details>
@@ -201,21 +269,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) White box.** White box testing is also called **structural testing**, because its test cases are built from the internal structure of the program — its code, branches, loops and paths.
+   **সঠিক উত্তর: (d) White box।** এই পরীক্ষা বানানো হয় program-এর ভেতরের গঠন (structure) দেখে, তাই এর আরেক নাম structural testing।
 
-   In white box testing the tester knows how the code is written. Using that knowledge, the tester designs inputs so that particular statements, branches and paths run. Because the tests follow the *structure* of the code, the method is called structural testing. Other names are *glass box* and *clear box* testing — you can "see through" the box into the code.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - (a) Black box testing ignores the code and tests only inputs and outputs against the requirements. It is called *functional* or *behavioural* testing, the opposite of structural.
-   - (b) Regression testing re-runs old tests after a change. It is a reason for testing, not a structural technique.
-   - (c) System testing is a *level* of testing (testing the whole system), not a technique based on code structure.
+   **Structure** মানে গঠন। Program-এর গঠন বলতে বোঝায় তার ভেতরের statement, `if`-এর শাখা (branch), loop আর এক মাথা থেকে আরেক মাথায় যাওয়ার পথ (path)।
 
-   **Remember for the exam:**
-   - White box = structural = glass box = clear box = open box.
-   - Black box = functional = behavioural = closed box.
-   - Grey box = partly knows the inside (for example, the database design) but tests from outside.
-   - White box techniques: statement coverage, branch (decision) coverage, condition coverage, path coverage, basis path testing using **cyclomatic complexity**, loop testing, data flow testing.
-   - Black box techniques: equivalence partitioning, **boundary value analysis**, decision table, cause-effect graph, state transition.
+   ছোট একটি উদাহরণ:
+
+   ```c
+   if (age >= 18) printf("Adult");
+   else printf("Child");
+   ```
+
+   Code দেখলেই বোঝা যায়, এর দুটি পথ আছে। তাই দুটি পথই চালাতে `age = 20` আর `age = 10` দিয়ে দুটি পরীক্ষা লাগবে। আমরা পরীক্ষার মান ঠিক করলাম **code-এর গঠন দেখে**। এটাই **white box testing**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: "Structural" মানে গঠনভিত্তিক।
+   - ধাপ ২: গঠন দেখতে হলে বাক্সের ভেতর দেখা যেতে হবে।
+   - ধাপ ৩: ভেতর দেখা যায় **white box** testing-এ। তাই একে glass box (কাচের বাক্স) বা clear box-ও বলে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Black box testing code দেখে না, শুধু input আর output মেলায়। এর অন্য নাম functional বা behavioural testing। এটি structural-এর ঠিক উল্টো।
+   - (b) Regression testing মানে code বদলের পর পুরোনো পরীক্ষাগুলো আবার চালানো। এটি গঠনভিত্তিক কোনো technique নয়।
+   - (c) System testing একটি **level**: পুরো software একসাথে পরীক্ষা করা হয়। এটি technique-এর নাম নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - White box = **structural** = glass box = clear box = open box।
+   - Black box = **functional** = behavioural = closed box।
+   - Grey box = ভেতরের কিছুটা জানা থাকে (যেমন database-এর নকশা), কিন্তু পরীক্ষা হয় বাইরে থেকে।
+   - White box technique: statement, branch (decision), condition, path coverage, basis path testing (**cyclomatic complexity**), loop testing, data flow testing।
+   - Black box technique: equivalence partitioning, **boundary value analysis**, decision table, cause-effect graph, state transition।
 
    </blockquote>
    </details>
@@ -232,22 +319,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Interface.** Integration testing tests the **interface** between two units or modules — the point where one module calls another or passes data to it.
+   **সঠিক উত্তর: (c) Interface।** দুটি module যেখানে জোড়া লাগে, সেই সংযোগস্থলের নাম interface, আর integration testing ঠিক সেখানেই পরীক্ষা চালায়।
 
-   Think of two modules as two puzzle pieces. Each piece may be perfect on its own (it passed its unit test), but the pieces must also fit together. The place where they join is the *interface*. Problems found here include a wrong number of parameters, a wrong data type, values sent in the wrong order, a misunderstood return value, or timing problems between modules. Integration testing joins the modules and checks these joins.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - (a) Performance (speed and load) is checked by performance, load and stress testing.
-   - (b) Functionality against requirements is checked mainly by functional and system testing.
-   - (d) Security (protection from attacks and unauthorised access) is checked by security testing.
+   **Unit** বা **module** মানে software-এর একটি ছোট আলাদা অংশ। দুটি module-কে দুটি puzzle-এর টুকরা ভাবুন। প্রতিটি টুকরা একা নিখুঁত হতে পারে, তবু পাশাপাশি বসালে খাঁজ না-ও মিলতে পারে। যে খাঁজে তারা মেলে, সেটাই **interface**।
 
-   **Remember for the exam:**
-   - Integration testing → finds **interface errors**; comes after unit testing.
-   - **Stub** = a dummy *called* module (used in top-down integration).
-   - **Driver** = a dummy *calling* module (used in bottom-up integration).
-   - **Big-Bang** = all modules joined at once; simple but faults are hard to locate.
-   - **Sandwich / Hybrid** = top-down and bottom-up at the same time, meeting in the middle.
-   - Integration testing can be done as black box (testing through interfaces) or white box (looking at the code of the calls).
+   Code-এ দেখুন। একটি module-এ আছে:
+
+   ```c
+   int divide(int total, int people);
+   ```
+
+   অন্য module লিখল `divide(4, 100)`, অথচ দরকার ছিল `divide(100, 4)`। মান দুটির ক্রম উল্টে গেছে। `divide` নিজে ঠিক আছে, ভুল হয়েছে **call করার জায়গায়**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: শূন্যস্থানের পরে আছে "between two software units"। মানে এমন কিছু, যা দুটি অংশের **মাঝে** থাকে।
+   - ধাপ ২: Performance, functionality, security কোনো একটি অংশের বা পুরো software-এর গুণ। এগুলো "মাঝে" থাকে না।
+   - ধাপ ৩: মাঝে থাকে **interface**।
+
+   Interface-এর সাধারণ ভুল: parameter-এর সংখ্যা ভুল, data type ভুল, মান পাঠানোর ক্রম ভুল, ফেরত আসা মান ভুল বোঝা, সময়ের গরমিল।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Performance মানে গতি আর চাপ সামলানো। এটি দেখে performance, load ও stress testing।
+   - (b) Functionality মানে requirement অনুযায়ী কাজ করা। এটি মূলত functional ও system testing দেখে।
+   - (d) Security মানে আক্রমণ আর অনুমতি ছাড়া ঢোকা থেকে রক্ষা। এটি security testing-এর কাজ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Integration testing → **interface error** খোঁজে, unit testing-এর পরে হয়।
+   - **Stub** = যাকে call করা হবে তার নকল (top-down)। **Driver** = যে call করবে তার নকল (bottom-up)।
+   - **Big-Bang** = সব একবারে জোড়া, সহজ কিন্তু ভুলের জায়গা খুঁজে পাওয়া কঠিন।
+   - **Sandwich / Hybrid** = top-down আর bottom-up একসাথে, মাঝখানে এসে মেলে।
+   - Integration testing black box ও white box দুভাবেই করা যায়।
 
    </blockquote>
    </details>
@@ -264,21 +370,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Black box testing.** Boundary value analysis (BVA) is a **black box** test design technique: test inputs are chosen from the edges of the valid input ranges written in the specification, without looking at the code.
+   **সঠিক উত্তর: (b) Black box testing।** Boundary value analysis-এর পরীক্ষাগুলো বানাতে শুধু নিয়মের সীমা জানলেই চলে, code দেখতে হয় না।
 
-   Experience shows that many bugs sit at the *edges* of input ranges. A programmer may write `<` instead of `<=`, so the value exactly on the limit fails. BVA therefore tests the values on and just around each boundary. For example, if an age field accepts 18 to 56, BVA picks values such as 17, 18, 19 and 55, 56, 57. The tester needs only the rule "18 to 56" from the requirements, not the source code — that is why it is black box.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - (a) White box techniques are built from the code itself (statement, branch, path coverage). BVA does not need the code.
-   - (c) BVA is classed as a black box technique in standard references, not as both.
-   - (d) "None of these" is wrong because black box is correct.
+   **Black box testing** মানে software-এর ভেতরের code না দেখে শুধু input দিয়ে output যাচাই করা।
 
-   **Remember for the exam:**
-   - Black box techniques: **Equivalence Partitioning (EP)**, **Boundary Value Analysis (BVA)**, Decision Table, Cause-Effect Graph, State Transition.
-   - EP divides inputs into groups (valid and invalid) and tests one value from each group.
-   - BVA tests the edges of those groups: min−1, min, min+1, max−1, max, max+1 (plus a nominal value).
-   - For n input variables, basic BVA gives **4n + 1** test cases; robust BVA (adding min−1 and max+1) gives **6n + 1**.
-   - BVA and EP are usually used together.
+   **Boundary** মানে সীমা বা কিনারা। **Boundary value analysis (BVA)** মানে input-এর ঠিক সীমার মান, তার একটু আগের আর একটু পরের মান দিয়ে পরীক্ষা করা।
+
+   ধরুন একটি form-এ লেখা আছে: "বয়স 18 থেকে 56 হতে হবে।" BVA এই মানগুলো বেছে নেয়:
+
+   ![বয়স 18 থেকে 56-এর রেখা; 17 ও 57 লাল (invalid), 18, 19, 55, 56 সবুজ (valid)](images/software-engineering-bva-age-0008.svg)
+   *দুই সীমার গা ঘেঁষে থাকা মানগুলো দেখুন। Bug বেশি লুকায় এখানেই।*
+
+   কিনারায় কেন? কারণ programmer প্রায়ই `<=`-এর জায়গায় ভুলে `<` লেখেন। তখন মাঝের মান 30 ঠিক চলে, কিন্তু ঠিক 56 দিলে ভুল হয়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: উপরের 17, 18, 19, 55, 56, 57 বাছতে আমাদের কী জানা লাগল? শুধু "18 থেকে 56" নিয়মটি।
+   - ধাপ ২: Source code দেখা লাগেনি।
+   - ধাপ ৩: Code না দেখে পরীক্ষা বানানো মানেই **black box testing**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) White box testing-এর পরীক্ষা আসে code থেকে, যেমন statement, branch বা path coverage। BVA-তে code লাগে না।
+   - (c) প্রচলিত বইয়ে BVA-কে black box technique হিসেবেই ধরা হয়, দুটোর নয়।
+   - (d) Black box সঠিক উত্তর, তাই "None of these" হবে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Black box technique: **Equivalence Partitioning (EP)**, **BVA**, Decision Table, Cause-Effect Graph, State Transition।
+   - EP input-কে কয়েকটি দলে ভাগ করে প্রতি দল থেকে একটি মান নেয়। BVA নেয় দলের **কিনারার** মান। দুটি সাধারণত একসাথে ব্যবহার হয়।
+   - সাধারণ BVA: প্রতি variable-এ min, min+1, max−1, max এই 4টি, আর সবার জন্য একটি মাঝের মান। তাই n টি variable-এ test case = **4n + 1**।
+   - Robust BVA-তে min−1 আর max+1-ও থাকে, তাই test case = **6n + 1**।
 
    </blockquote>
    </details>
@@ -295,25 +419,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) interface error.** The objective of integration testing is to find errors in the **interfaces** between modules — the faults that appear only when separately tested units are joined together.
+   **সঠিক উত্তর: (c) interface error।** Unit-গুলো আলাদাভাবে আগেই পরীক্ষা হয়ে গেছে, তাই জোড়া লাগানোর সময় খোঁজা হয় জোড়ের ভুল, অর্থাৎ interface error।
 
-   Before integration testing, each unit has already been tested alone (unit testing). So the new risk is in the joins. A module may call another with the wrong parameters, send data in a different format, misread a returned value, or the two may disagree about shared data. These are *interface errors*, and integration testing is designed to catch them.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - (a) Design errors are found mainly by design reviews and inspections, before any code runs.
-   - (b) Functional errors (a feature not doing what the requirement says) are the main target of functional and system testing.
-   - (d) Coding errors inside one module are the main target of unit testing.
+   **Interface** মানে দুটি module-এর সংযোগের জায়গা: একটি অন্যটিকে call করে, data পাঠায়, ফল ফেরত নেয়।
 
-   **Remember for the exam:**
+   একটি উদাহরণ ভাবুন। একটি module তারিখ পাঠাচ্ছে "দিন/মাস" হিসেবে, যেমন 05/12। অন্য module সেটি পড়ছে "মাস/দিন" হিসেবে। প্রথমটি বোঝাচ্ছে 5 December, দ্বিতীয়টি বুঝছে 12 May। দুজনের নিজের code-এ কোনো ভুল নেই, তবু ফল ভুল। এটাই **interface error**।
 
-   | Testing level | Main errors it finds |
+   প্রতিটি testing level-এর নিজের লক্ষ্য আছে:
+
+   | Testing level | মূলত কোন ভুল খোঁজে |
    |---|---|
-   | Unit testing | Coding / logic errors inside one module |
-   | Integration testing | **Interface errors** between modules |
-   | System testing | Errors against the full functional and non-functional requirements |
-   | Acceptance testing | Mismatch with the customer's business needs |
+   | Unit testing | একটি module-এর ভেতরের code বা logic-এর ভুল |
+   | Integration testing | Module-দের মাঝের **interface error** |
+   | System testing | পুরো software requirement-এর সাথে না মেলা |
+   | Acceptance testing | Customer-এর বাস্তব চাহিদার সাথে না মেলা |
 
-   - Top-down integration → uses **stubs**; bottom-up integration → uses **drivers**.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Integration testing-এর আগে unit testing হয়েছে। মানে একক module-এর ভুল প্রায় ধরা শেষ।
+   - ধাপ ২: এখন নতুন কাজ একটাই: module জোড়া লাগানো।
+   - ধাপ ৩: তাই নতুন ভুলও আসবে জোড়ের জায়গায়। সেটাই **interface error**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Design error মানে নকশার ভুল। এটি মূলত code লেখার আগেই design review আর inspection-এ ধরা হয়।
+   - (b) Functional error মানে কোনো সুবিধা requirement অনুযায়ী কাজ না করা। এটি functional ও system testing-এর প্রধান লক্ষ্য।
+   - (d) Coding error মানে একটি module-এর ভেতরের ভুল। এটি unit testing-এর কাজ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - জোড়া মেলানো: Unit → coding error, Integration → **interface error**।
+   - Interface error-এর উদাহরণ: parameter ভুল, data format ভুল, ফেরত মান ভুল বোঝা, একই data নিয়ে দুই module-এর দুই ধারণা।
+   - Top-down integration-এ **stub**, bottom-up integration-এ **driver** লাগে।
 
    </blockquote>
    </details>
@@ -330,27 +469,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Alpha Testing.** Alpha testing is done **inside the organisation**, by its own developers and testers (sometimes with a few invited users), in a controlled or simulated environment at the developer's site, to find defects before the product goes out to real customers.
+   **সঠিক উত্তর: (a) Alpha Testing।** প্রতিষ্ঠানের ভেতরের লোক সাজানো পরিবেশে software চালিয়ে ভুল খুঁজলে তাকে alpha testing বলে।
 
-   The word *alpha* means "first". It is the first round of acceptance-type testing. Because the people are internal and the environment is the developer's lab, the team can watch the testers, record problems and fix them quickly. Both white box and black box methods may be used.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - (b) User Acceptance Testing (UAT) is done by the customer or end users to decide whether to accept the product. The question stresses "from within the organisation", which points to alpha.
-   - (c) Beta testing is done by real, outside users at their own sites in a real environment.
-   - (d) Regression testing re-runs old tests after a change to make sure nothing broke. It is not about who tests or where.
+   Software বানানো শেষ হলেই সবার হাতে দেওয়া হয় না। আগে কিছু মানুষ ব্যবহার করে দেখেন। এটি হয় দুই দফায়:
 
-   **Remember for the exam:**
+   - **Alpha**: গ্রিক বর্ণমালার প্রথম অক্ষর, তাই এটি **প্রথম** দফা। যে প্রতিষ্ঠান software বানিয়েছে, তাদের নিজের অফিসে নিজের লোক ব্যবহার করেন।
+   - **Beta**: দ্বিতীয় অক্ষর, তাই এটি **দ্বিতীয়** দফা। বাইরের আসল user নিজের জায়গায় ব্যবহার করেন।
 
-   | | Alpha testing | Beta testing |
+   **Simulated environment** মানে সাজানো বা নকল পরিবেশ। অফিসের ভেতরেই এমন ব্যবস্থা করা হয়, যেন আসল ব্যবহারের মতো লাগে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রশ্নের সূত্রগুলো একটি একটি করে মেলান:
+
+   - "from within the organization" → ভেতরের লোক → alpha।
+   - "simulated or controlled environment" → সাজানো পরিবেশ → alpha।
+   - "uncover defects" → ভুল খোঁজা। Developer কাছেই থাকেন, তাই ভুল দেখেই দ্রুত ঠিক করতে পারেন।
+
+   তিনটি মিলে উত্তর **alpha testing**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) User Acceptance Testing করেন customer বা end user, software নেবেন কি না সেই সিদ্ধান্তের জন্য। প্রশ্নে বলা আছে ভেতরের লোক।
+   - (c) Beta testing করেন বাইরের আসল user, নিজের জায়গায়, আসল পরিবেশে।
+   - (d) Regression testing মানে code বদলের পর পুরোনো পরীক্ষা আবার চালানো। কে বা কোথায় করছে, সেটা এর বিষয় নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | বিষয় | Alpha testing | Beta testing |
    |---|---|---|
-   | Where | Developer's site | User's / customer's site |
-   | Who | Internal staff (developers, QA) | Real external users |
-   | Environment | Controlled / simulated (lab) | Real, live environment |
-   | Techniques | White box and black box | Mostly black box |
-   | When | Before beta | After alpha, just before release |
+   | কোথায় | Developer-এর জায়গায় | User-এর জায়গায় |
+   | কে | ভেতরের লোক (developer, QA) | বাইরের আসল user |
+   | পরিবেশ | সাজানো, নিয়ন্ত্রিত | আসল, চলমান |
+   | পদ্ধতি | White box ও black box | মূলত black box |
+   | কখন | আগে | Alpha-র পরে, release-এর আগে |
 
-   - Both alpha and beta are types of **acceptance testing**.
-   - Gamma testing is sometimes named as a final check just before release.
+   - দুটিই **acceptance testing**-এর ধরন।
+   - কোথাও কোথাও release-এর আগে শেষ যাচাইকে gamma testing বলা হয়।
 
    </blockquote>
    </details>
@@ -367,19 +524,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Usability Testing.** Usability testing checks how easily real users can **understand, learn and use** the system — exactly what the question describes.
+   **সঠিক উত্তর: (d) Usability Testing।** User কত সহজে system বোঝেন ও ব্যবহার করতে পারেন, সেটা মাপার পরীক্ষাই usability testing।
 
-   In usability testing, real users are given tasks (for example, "transfer money to another account"). Observers watch where they get confused, how long they take and how many mistakes they make. The aim is to find design problems in the user interface, such as unclear buttons, hidden menus or confusing messages. Usability testing is a type of **non-functional testing**, because it checks *how well* the system serves the user, not *what* the system calculates.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - (a) Alpha testing is internal acceptance testing at the developer's site. Its goal is to find defects in general, not to measure ease of use.
-   - (b) User Acceptance Testing checks whether the software meets the customer's business requirements so it can be accepted.
-   - (c) Beta testing is done by real users at their own sites to find remaining defects before release.
+   **Usability** শব্দটি ভাঙলে use + ability, মানে "ব্যবহার করতে পারার যোগ্যতা"।
 
-   **Remember for the exam:**
-   - Usability is measured by: **learnability** (how fast a new user learns it), **efficiency** (how fast tasks are done), **memorability**, **errors** (how many mistakes users make) and **satisfaction**.
-   - Common methods: think-aloud testing, moderated and unmoderated sessions, A/B testing, eye-tracking.
-   - Other non-functional tests: performance, load, stress, security, compatibility, reliability, recovery, portability.
+   ধরুন একটি mobile banking app টাকা ঠিকমতোই পাঠায়। কিন্তু "Send Money" button এত লুকানো যে user খুঁজেই পান না। Program-এর হিসাবে ভুল নেই, তবু app-টি ব্যবহার করা কঠিন। এই সমস্যা ধরে usability testing।
+
+   কীভাবে হয়? কয়েকজন আসল user-কে একটি কাজ দেওয়া হয়, যেমন "অন্য account-এ 500 টাকা পাঠান"। পাশে বসে দেখা হয়:
+
+   - তিনি কোথায় আটকে যাচ্ছেন
+   - কত সময় লাগছে
+   - কতবার ভুল করছেন
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে আছে "how well the user will **understand**", মানে বোঝা সহজ কি না।
+   - ধাপ ২: আরও আছে "**interact** with the system", মানে ব্যবহার সহজ কি না।
+   - ধাপ ৩: বোঝা আর ব্যবহার, দুটিই usability। তাই উত্তর **usability testing**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Alpha testing-এ প্রতিষ্ঠানের ভেতরের লোক সব ধরনের ভুল খোঁজেন। সহজে ব্যবহার করা যায় কি না, শুধু সেটা নয়।
+   - (b) User Acceptance Testing-এ দেখা হয় software customer-এর কাজের চাহিদা মেটায় কি না। নামে "User" আছে বলে ভুল করবেন না।
+   - (c) Beta testing-এ আসল user নিজের জায়গায় চালিয়ে বাকি থাকা ভুল জানান।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Usability মাপার পাঁচটি দিক (Jakob Nielsen): **learnability** (শিখতে কত সহজ), **efficiency** (কাজ কত দ্রুত), **memorability** (পরে মনে থাকে কি না), **errors** (কত ভুল হয়), **satisfaction** (user কতটা খুশি)।
+   - এটি **non-functional testing**, কারণ দেখা হয় system *কত ভালোভাবে* কাজ করে।
+   - পদ্ধতি: think-aloud, moderated ও unmoderated session, A/B testing, eye-tracking।
+   - অন্য non-functional test: performance, load, stress, security, compatibility, reliability, recovery, portability।
 
    </blockquote>
    </details>
@@ -396,20 +572,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Beta Testing.** Beta testing is done by real users, using **real data in their own, real environment**, before the final release.
+   **সঠিক উত্তর: (c) Beta Testing।** আসল user নিজের আসল data দিয়ে, নিজের আসল পরিবেশে software চালিয়ে দেখলে সেটি beta testing।
 
-   After alpha testing at the developer's site, the product is given to a limited group of outside users. They install it on their own machines and use it for their daily work. So the data is real, the hardware is real, and the network is real. Any problems they meet are reported back to the developers. This shows how the software behaves outside the lab.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - (a) Regression testing re-runs earlier tests after a change. It says nothing about using real data in a real environment.
-   - (b) Alpha testing is done at the developer's site in a controlled, simulated environment, usually by internal staff.
-   - (d) "None of the above" is wrong, because beta testing fits.
+   পরীক্ষার পরিবেশ দুই রকম হতে পারে:
 
-   **Remember for the exam:**
-   - Alpha = developer's site, simulated environment, internal testers.
-   - Beta = user's site, **real data, real environment**, real external users; also called *field testing*; mostly black box.
-   - Beta comes **after** alpha. Both are types of acceptance testing.
-   - A product being beta tested is often released as a "beta version" (open beta = anyone can join; closed beta = invited users only).
+   - **সাজানো পরিবেশ**: developer-এর অফিস, বানানো নাম ও বানানো হিসাব। এখানে হয় **alpha testing**।
+   - **আসল পরিবেশ (real environment)**: user-এর নিজের computer, নিজের network, নিজের প্রতিদিনের কাজ। এখানে হয় **beta testing**।
+
+   আসল পরিবেশ কেন দরকার? ধরুন একটি দোকানের হিসাবের software অফিসে 50টি বানানো পণ্য দিয়ে দারুণ চলেছে। কিন্তু আসল দোকানে আছে 20,000 পণ্য, পুরোনো computer আর ধীর internet। তখন এমন সমস্যা বের হয়, যা অফিসে কখনো দেখা যায়নি।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: "actual data" → বানানো নয়, আসল data।
+   - ধাপ ২: "real environment" → developer-এর অফিস নয়, user-এর জায়গা।
+   - ধাপ ৩: আসল data + আসল পরিবেশ = **beta testing**। User সমস্যা জানান, আর developer চূড়ান্ত release-এর আগে তা ঠিক করেন।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Regression testing মানে code বদলানোর পর পুরোনো পরীক্ষা আবার চালানো। আসল data বা পরিবেশ এর শর্ত নয়।
+   - (b) Alpha testing হয় developer-এর জায়গায়, সাজানো ও নিয়ন্ত্রিত পরিবেশে।
+   - (d) Beta testing ঠিক মেলে, তাই "None of the above" হবে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Beta = user-এর জায়গা + **real data + real environment** + বাইরের আসল user।
+   - Beta testing-এর আরেক নাম **field testing**। এটি মূলত black box।
+   - Beta হয় alpha-র **পরে**। দুটিই acceptance testing-এর ধরন।
+   - **Open beta** = যে কেউ যোগ দিতে পারে। **Closed beta** = শুধু আমন্ত্রিত user।
 
    </blockquote>
    </details>
@@ -426,25 +617,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Performance testing.** Performance testing is **non-functional testing**: it checks *how well* the system works — its speed, response time, stability and resource use — not *what* it does.
+   **সঠিক উত্তর: (c) Performance testing।** এটি দেখে না software *কী* করে, দেখে *কত ভালোভাবে* করে; তাই এটি non-functional।
 
-   Software testing has two big families. *Functional testing* checks features against the requirements: "Does login accept a correct password?" *Non-functional testing* checks quality attributes: "Does login respond within 2 seconds when 1,000 users log in together?" Performance testing belongs to the second family.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - (a) Unit testing checks that one small piece of code gives the right result. It is functional testing at the lowest level.
-   - (b) Black box testing is a *technique* (testing without seeing the code). It is used for both functional and non-functional tests, so it is not specifically non-functional.
-   - (d) "None of the above" is wrong, because performance testing fits.
+   Testing-এর দুটি বড় পরিবার আছে। একটি login page দিয়ে পার্থক্যটা দেখুন:
 
-   **Remember for the exam:**
+   - **Functional testing** জিজ্ঞাসা করে: "ঠিক password দিলে কি login হয়?" মানে কাজটা **হয় কি না**।
+   - **Non-functional testing** জিজ্ঞাসা করে: "একসাথে 1,000 জন login করলে কি 2 সেকেন্ডের মধ্যে হয়?" মানে কাজটা **কত ভালো হয়**।
 
    | Functional testing | Non-functional testing |
    |---|---|
-   | Unit, integration, system, smoke, sanity, regression, acceptance | **Performance**, load, stress, volume, scalability, **usability**, security, compatibility, reliability, recovery |
-   | Checks *what* the system does | Checks *how well* it does it |
+   | Unit, integration, system, smoke, sanity, regression, acceptance | **Performance**, load, stress, volume, scalability, usability, security, compatibility, reliability, recovery |
+   | Software কী করে | Software কত ভালোভাবে করে |
 
-   - **Load testing** = normal and expected peak load.
-   - **Stress testing** = load beyond the limit, to see how it breaks and recovers.
-   - Load and stress testing are both sub-types of performance testing.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: আমাদের এমন একটি পরীক্ষা খুঁজতে হবে, যা গতি, স্থিরতা, নিরাপত্তা বা সহজ ব্যবহারের মতো গুণ মাপে।
+   - ধাপ ২: **Performance** মানে গতি, response time আর কত memory বা CPU লাগছে। এগুলো গুণ।
+   - ধাপ ৩: তাই performance testing non-functional।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Unit testing দেখে একটি ছোট function ঠিক ফল দেয় কি না। এটি functional।
+   - (b) Black-box testing একটি **উপায়**: code না দেখে পরীক্ষা করা। এই উপায়ে functional ও non-functional দুটিই করা যায়। তাই একে আলাদা করে non-functional বলা যায় না।
+   - (d) Performance testing মেলে, তাই "None of the above" হবে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Functional = "**কী** করে", Non-functional = "**কেমন** করে"।
+   - **Load testing** = স্বাভাবিক ও সর্বোচ্চ প্রত্যাশিত চাপে পরীক্ষা।
+   - **Stress testing** = সীমার বেশি চাপ দিয়ে দেখা, কীভাবে ভাঙে আর কীভাবে ফিরে আসে।
+   - Load ও stress দুটিই performance testing-এর ভেতরে পড়ে।
 
    </blockquote>
    </details>
@@ -461,24 +665,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Beta testing.** Beta testing is done by real end users in their own environment to decide whether the product is acceptable, so it is commonly called **user acceptance testing** in exam keys.
+   **সঠিক উত্তর: (a) Beta testing।** আসল user নিজের জায়গায় চালিয়ে software গ্রহণযোগ্য কি না বলেন, তাই beta testing-কে acceptance testing বলা হয়।
 
-   Acceptance testing is the final testing level. Its job is to let the customer or users decide whether to accept the product. Beta testing fits this idea best: the actual users try the product in real conditions before it is released, and their feedback decides whether it is ready. GeeksforGeeks describes beta testing as one type of User Acceptance Testing (UAT).
+   **আগে বেসিকটা বুঝি**
 
-   One sentence on ambiguity: alpha testing is *also* listed as a type of acceptance testing (an internal one at the developer's site), but beta is the option most often called "acceptance testing" because it is done by the real users.
+   **Acceptance** মানে গ্রহণ করা। **Acceptance testing** হলো শেষ level-এর পরীক্ষা, যেখানে প্রশ্ন একটাই: "যাঁদের জন্য software বানানো, তাঁরা কি এটা নেবেন?"
 
-   ![The seven types of acceptance testing: UAT, business, contract, regulatory, operational, alpha and beta testing](images/software-engineering-types-of-acceptance-testing.webp)
-   *Figure: Types of acceptance testing. Source: GeeksforGeeks.*
+   এই উত্তর সবচেয়ে ভালো দিতে পারেন আসল user। **Beta testing**-এ ঠিক সেটাই হয়: release-এর আগে একদল আসল user নিজের computer বা phone-এ software চালান এবং মতামত দেন।
 
-   **Why the other options are wrong:**
-   - (b) White box testing is a technique that looks inside the code. Acceptance testing does not look at the code.
-   - (c) Grey box testing mixes partial inside knowledge with outside testing. It is a technique, not acceptance testing.
-   - (d) Alpha testing is done by internal staff at the developer's site, so it is less directly the "customer accepts it" test.
+   Acceptance testing-এর কয়েকটি ধরন আছে, beta তার একটি:
 
-   **Remember for the exam:**
-   - Acceptance testing comes after system testing and before release.
-   - Types: UAT, BAT (business), CAT (contract), RAT (regulatory), OAT (operational), alpha, beta.
-   - Acceptance testing is **validation** ("are we building the right product?").
+   ![Acceptance testing-এর সাতটি ধরন: UAT, business, contract, regulatory, operational, alpha ও beta testing](images/software-engineering-types-of-acceptance-testing.webp)
+   *তালিকায় alpha আর beta দুটিই আছে, খেয়াল করুন। ছবি: GeeksforGeeks।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: White-box আর grey box হলো পরীক্ষার **উপায়** (code কতটা দেখা যায়)। এগুলো বাদ।
+   - ধাপ ২: বাকি থাকে alpha আর beta। কড়া হিসাবে দুটিই acceptance testing-এর ধরন, তাই প্রশ্নটি একটু অস্পষ্ট।
+   - ধাপ ৩: কিন্তু "গ্রহণ" করেন আসল user, আর আসল user থাকেন beta-তে। তাই সবচেয়ে উপযুক্ত উত্তর **beta testing**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) White-box testing-এ code-এর ভেতর দেখা হয়। Acceptance testing-এ user code দেখেন না।
+   - (c) Grey box testing-এ ভেতরের কিছুটা জেনে বাইরে থেকে পরীক্ষা হয়। এটি একটি technique। (অপশনের শেষের "tab" শব্দটি ছাপার ভুল।)
+   - (d) Alpha testing করেন developer-এর প্রতিষ্ঠানের ভেতরের লোক। তাঁরা আসল গ্রহণকারী নন, তাই beta-র চেয়ে কম মেলে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Acceptance testing হয় system testing-এর পরে, release-এর আগে।
+   - ধরন: UAT (user), BAT (business), CAT (contract), RAT (regulation), OAT (operational), alpha, beta।
+   - একটাই বাছতে হলে acceptance testing-এর সাথে **beta** মেলান।
+   - Acceptance testing হলো **validation**: সঠিক জিনিসটি বানানো হয়েছে কি না।
 
    </blockquote>
    </details>
@@ -495,25 +712,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) A logical error in a program.** A bug is a fault that makes a program run but give a wrong or unexpected result. Among the options, "a logical error in a program" is the closest to this meaning.
+   **সঠিক উত্তর: (b) A logical error in a program।** Program চলে, কিন্তু ভেতরের চিন্তার ভুলে ফল ভুল আসে; চারটি অপশনের মধ্যে bug-এর এটাই সবচেয়ে কাছের সংজ্ঞা।
 
-   A *logical error* is a mistake in the program's reasoning. The program compiles and runs, but it does the wrong thing — for example, it adds where it should subtract, or a loop stops one step too early. These hidden mistakes are the classic bugs, and finding them is called *debugging*.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - a) A syntax error breaks the grammar of the language (such as a missing semicolon). The compiler finds and reports it at once, and the program does not run at all. A bug is not defined as a "difficult syntax error".
-   - c) Documenting programs means writing comments and manuals. It has nothing to do with bugs.
-   - d) "All of the above" is wrong because a) and c) are wrong.
+   Program-এ তিন রকম ভুল হয়:
 
-   **Remember for the exam:**
-
-   | Error type | When found | Example |
+   | ভুলের ধরন | কখন ধরা পড়ে | উদাহরণ |
    |---|---|---|
-   | Syntax error | At compile time, by the compiler | Missing `;` or bracket |
-   | Run-time error | While running; program crashes | Divide by zero, null pointer |
-   | Logical error (bug) | Only by testing; program runs but output is wrong | Using `<` instead of `<=` |
+   | Syntax error | Compile করার সময়, compiler নিজেই বলে দেয় | `;` বা bracket বাদ পড়া |
+   | Run-time error | চলার সময়, program মাঝপথে বন্ধ হয়ে যায় | 0 দিয়ে ভাগ |
+   | Logical error | কেউ বলে দেয় না, output পরীক্ষা করে ধরতে হয় | `<=`-এর জায়গায় `<` |
 
-   - Error (human mistake) → Defect/Bug (flaw in code) → Failure (wrong behaviour the user sees).
-   - Debugging = locating and fixing bugs.
+   **Syntax** মানে ভাষার ব্যাকরণ। **Logic** মানে সমাধানের চিন্তা। একটি logical error দেখুন:
+
+   ```c
+   int avg = a + b / 2;
+   ```
+
+   গড় বের করতে লেখা উচিত ছিল `(a + b) / 2`। ব্যাকরণ ঠিক আছে, তাই compiler কোনো error দেবে না। কিন্তু a = 4, b = 6 দিলে 5 না এসে আসবে 4 + 3 = 7। কারণ `/` আগে হয়, `+` পরে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Bug মানে program-এর ভেতরে লুকিয়ে থাকা ভুল, যা ভুল ফল দেয়।
+   - ধাপ ২: Syntax error লুকিয়ে থাকে না। Compiler সাথে সাথে জানায়, আর program চলেই না।
+   - ধাপ ৩: Logical error লুকিয়ে থাকে, উপরের `avg`-এর মতো। তাই এটাই **bug**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Syntax error যত "কঠিন"-ই হোক, compiler তা ধরে ফেলে। Bug-এর সংজ্ঞা এটি নয়।
+   - (c) Documenting programs মানে comment, manual ইত্যাদি লেখা। এর সাথে bug-এর সম্পর্ক নেই।
+   - (d) a আর c ভুল, তাই "All of the above" হতে পারে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Syntax error → compiler ধরে। Logical error → **testing** করে ধরতে হয়।
+   - **Debugging** = bug খুঁজে বের করে ঠিক করা।
+   - Error (মানুষের ভুল) → Bug/Defect (code-এর ত্রুটি) → Failure (user-এর দেখা ভুল ফল)।
+   - অপশনে "error or defect in a software program" থাকলে সেটাই আরও পূর্ণ সংজ্ঞা।
 
    </blockquote>
    </details>
@@ -534,31 +770,49 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d. {(False, False), (True, True)}.** Branch (decision) coverage needs the whole decision `A OR B` to come out **True at least once and False at least once**, so both the `if` branch and the `else` branch run. Only set d does that.
+   **সঠিক উত্তর: (d) {(False, False), (True, True)}।** শুধু এই set-টি দিলে `if` আর `else` দুটি অংশই একবার করে চলে।
 
-   *Branch coverage* is a white box technique. It requires every branch of every decision to run at least once. Here the decision is `A OR B`, and it has two branches: True → `X = X+1`, False → `X = X-1`. `A OR B` is False only when **both** A and B are False.
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: Check each set by working out `A OR B` for every pair.
+   আগে code-টি পড়ি:
 
-   | Set | Pairs (A, B) | Value of A OR B | Both branches covered? |
+   - `A` আর `B` দুটি **condition**, প্রতিটি True বা False হতে পারে।
+   - `A OR B` হলো পুরো **decision** (সিদ্ধান্ত)। OR-এর নিয়ম: **যেকোনো একটি** True হলেই ফল True। ফল False হয় শুধু যখন **দুটিই** False।
+   - ফল True হলে `X = X+1` চলে, False হলে `X = X-1` চলে। এই দুটি রাস্তাকে বলে **branch** (শাখা)।
+
+   **Branch coverage** মানে এমন সব পরীক্ষা বাছা, যাতে প্রতিটি branch অন্তত একবার চলে। না চালালে সেই অংশের ভুল ধরা পড়বে না।
+
+   অপশনের `(A, B)` জোড়া মানে একটি পরীক্ষা। যেমন `(False, True)` মানে A = False, B = True।
+
+   ![A OR B decision থেকে দুটি branch: True হলে X = X+1, False হলে X = X-1; কোন test কোন পথে যায়](images/software-engineering-branch-a-or-b-0016.svg)
+   *False-এর পথে যাওয়ার টিকিট মাত্র একটি: (False, False)।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রতিটি set-এর প্রতিটি জোড়ায় `A OR B` বের করি (T = True, F = False)।
+
+   | Set | জোড়া (A, B) | `A OR B` | দুটি branch-ই চলল? |
    |---|---|---|---|
-   | a | (F,T) | T | No — `else` never runs |
-   | b | (F,T), (T,F), (T,T) | T, T, T | No — `else` never runs |
-   | c | (F,T), (T,F) | T, T | No — `else` never runs |
-   | d | (F,F), (T,T) | F, T | **Yes** |
+   | a | (F,T) | T | না, `else` চলেনি |
+   | b | (F,T), (T,F), (T,T) | T, T, T | না, `else` চলেনি |
+   | c | (F,T), (T,F) | T, T | না, `else` চলেনি |
+   | d | (F,F), (T,T) | F, T | **হ্যাঁ** |
 
-   Step 2: Check condition coverage too. In set d, A takes both F and T, and B takes both F and T. So set d also satisfies **decision/condition coverage** (each condition and the whole decision are both True and False), which is what the question names.
+   - ধাপ ২: প্রশ্নে "decision condition coverage"-ও বলা আছে। তার শর্ত: পুরো decision-এর সাথে A আর B **আলাদাভাবেও** True ও False হতে হবে। Set d-তে A একবার F, একবার T; B-ও একবার F, একবার T। তাই শর্ত পূরণ হয়।
 
-   ![Branch coverage example: two tests make the decision num > 0 true once and false once](images/software-engineering-white-box-branch-coverage.webp)
-   *Figure: Branch coverage needs one test for the True branch and one for the False branch. Source: GeeksforGeeks.*
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Why the other options are wrong:** a, b and c only ever make `A OR B` True, so the `else` line `X = X-1` is never executed.
+   - (a) একটাই পরীক্ষা, তাতে ফল True। `X = X-1` কখনো চলে না।
+   - (b) তিনটি পরীক্ষা থাকলেও তিনটির ফলই True। সংখ্যা বেশি মানেই coverage বেশি নয়। (`*True`-এর তারকা চিহ্নটি ছাপার ভুল।)
+   - (c) A আর B দুটিই True ও False হয়েছে, তবু `A OR B` প্রতিবার True। তাই `else` বাদ পড়ে।
 
-   **Remember for the exam:**
-   - Branch coverage is stronger than statement coverage: 100% branch coverage always gives 100% statement coverage, not the other way round.
-   - Condition coverage = each single condition is T and F at least once (may still miss a branch, as sets b and c show).
-   - Decision/condition coverage = condition coverage + branch coverage.
-   - Multiple condition coverage = all combinations; for 2 conditions that is $2^2 = 4$ tests.
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Shortcut: `A OR B`-তে False branch চালাতে `(F,F)` লাগবেই। `A AND B`-তে True branch চালাতে `(T,T)` লাগবেই।
+   - 100% branch coverage হলে 100% statement coverage-ও হয়, উল্টোটা সব সময় সত্য নয়।
+   - Condition coverage = প্রতিটি ছোট condition T ও F হয়। এতে branch বাদ পড়তে পারে (set c দেখুন)।
+   - Decision/condition coverage = condition coverage + branch coverage।
+   - Multiple condition coverage = সব combination। 2টি condition-এ $2^2 = 4$ টি test।
 
    </blockquote>
    </details>
@@ -575,26 +829,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) Alpha testing.** In alpha testing, errors are found and studied in a **simulated user environment** at the developer's site, before the software is given to real users.
+   **সঠিক উত্তর: (a) Alpha testing।** সাজানো user পরিবেশে (simulated user environment) ভুল খুঁজে বিশ্লেষণ করার ধাপটিই alpha testing।
 
-   Alpha testing is the first round of testing that tries to act like real use. The developer's own team (or a small group of invited users) uses the software in a lab that is set up to look like the user's world. Developers watch closely, note the errors and fix them. Because the setting is controlled, problems are easy to reproduce and study.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - b) Beta testing happens in the **real** environment at the user's site, not a simulated one.
-   - C) Gamma testing is sometimes used for a final readiness check just before release, with little or no new testing; it is not the simulated-environment phase.
-   - d) Delta testing is not a standard testing phase in software engineering.
+   **Simulated** মানে আসলের মতো করে সাজানো। Pilot যেমন আসল বিমানে ওঠার আগে simulator-এ অনুশীলন করেন, software-ও তেমনি আসল user-এর হাতে যাওয়ার আগে সাজানো পরিবেশে চালানো হয়।
 
-   **Remember for the exam:**
+   এই কাজটি হয় যে প্রতিষ্ঠান software বানিয়েছে, তাদের নিজের জায়গায়। Developer পাশেই থাকেন। কোথাও ভুল হলে একই অবস্থা আবার তৈরি করে ভুলটি ভালোভাবে দেখা যায়।
 
-   | | Alpha | Beta |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: "errors are verified and studied" মানে ভুল যাচাই ও বিশ্লেষণ। এর জন্য নিয়ন্ত্রিত পরিবেশ সুবিধাজনক।
+   - ধাপ ২: "**simulated** user environments" মানে user-এর পরিবেশের নকল। এটাই প্রশ্নের মূল সূত্র।
+   - ধাপ ৩: নকল পরিবেশ → **alpha**। প্রশ্নে simulated-এর জায়গায় "live" বা "user's site" থাকলে উত্তর হতো beta।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Beta testing হয় user-এর জায়গায়, **আসল** পরিবেশে।
+   - (C) Gamma testing বলতে কোথাও কোথাও release-এর ঠিক আগের শেষ যাচাই বোঝায়। সাজানো পরিবেশের ধাপ এটি নয়।
+   - (d) Delta testing নামে software engineering-এ কোনো প্রচলিত ধাপ নেই। গ্রিক অক্ষরের ধারা মেলাতে অপশনটি বসানো।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | বিষয় | Alpha | Beta |
    |---|---|---|
-   | Place | Developer's site | User's site |
-   | Environment | **Simulated / controlled** | **Real / live** |
-   | Testers | Internal team, few invited users | Real external users |
-   | Developer present? | Yes | No |
+   | জায়গা | Developer-এর | User-এর |
+   | পরিবেশ | **Simulated** | **Real / live** |
+   | কে করেন | ভেতরের দল, অল্প কিছু আমন্ত্রিত user | বাইরের আসল user |
+   | Developer পাশে থাকেন? | হ্যাঁ | না |
 
-   - Order: Alpha → Beta → (Gamma, if used) → Release.
-   - Alpha and beta are both kinds of acceptance testing.
+   - ক্রম: Alpha → Beta → (Gamma, থাকলে) → Release।
+   - Alpha ও beta দুটিই acceptance testing-এর ধরন।
 
    </blockquote>
    </details>
@@ -611,25 +876,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) Smoke testing.** Smoke testing is an integration testing approach often used when software products are being built. The current build is checked often (even daily) so the team can judge the project's progress on a regular basis. This is why it is called a *pacing mechanism* for time-critical projects.
+   **সঠিক উত্তর: (d) Smoke testing।** নতুন build ঘন ঘন, এমনকি প্রতিদিন, দ্রুত পরীক্ষা করে project-এর অবস্থা বোঝার উপায়টির নাম smoke testing।
 
-   In smoke testing, the newly built code is joined into a *build* (all files, libraries and modules needed for one working version). A short set of tests then checks that the most important functions still work. If the build "catches fire" — that is, a critical function fails — it is sent straight back to the developers. Because this is done often, integration problems are found early, and managers can see real progress every day. Smoke testing is also called **Build Verification Testing (BVT)**.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - a) Unit testing tests single modules alone. It is not an integration strategy.
-   - b) Function testing checks each feature against the requirements in detail. It is not a frequent build check for pacing a project.
-   - c) Regression testing re-runs old tests after a change to make sure nothing broke. It is a reason for re-testing, not a pacing mechanism.
+   **Build** মানে এ পর্যন্ত লেখা সব code জোড়া লাগিয়ে তৈরি একটি চলার মতো version।
 
-   **Remember for the exam:**
+   **Smoke** মানে ধোঁয়া। নতুন একটি যন্ত্রে প্রথমবার বিদ্যুৎ দিয়ে আগে দেখা হয় ধোঁয়া বের হচ্ছে কি না। ধোঁয়া বের হলে আর খুঁটিনাটি পরীক্ষার মানে নেই। Software-এও তাই:
 
-   | | Smoke testing | Sanity testing |
+   - নতুন build তৈরি হলো।
+   - শুধু সবচেয়ে জরুরি কাজগুলো দ্রুত দেখা হলো: app খোলে তো? Login হয় তো? টাকা পাঠানো যায় তো?
+   - একটি জরুরি কাজ নষ্ট থাকলে build ফেরত যায়। সব ঠিক থাকলে বিস্তারিত testing শুরু হয়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: "integration testing" → প্রতিবার নতুন code জোড়া লাগিয়ে পরীক্ষা হয়।
+   - ধাপ ২: "**pacing mechanism**" → pace মানে গতি। প্রতিদিন পরীক্ষা হলে দল একটি নিয়মিত তালে এগোয়।
+   - ধাপ ৩: "**time-critical project**" আর "assess on a frequent basis" → সময় কম, তাই ঘন ঘন অবস্থা জানা দরকার।
+   - ধাপ ৪: Pressman-এর software engineering বইয়ে **smoke testing**-কে এভাবেই পরিচয় করানো হয়: প্রতিদিন build জোড়া লাগিয়ে পুরো product-টি একবার দ্রুত পরীক্ষা।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Unit testing একটি module-কে একা দেখে, এটি integration-এর উপায় নয়।
+   - (b) Function testing প্রতিটি সুবিধা requirement অনুযায়ী খুঁটিয়ে দেখে। রোজকার দ্রুত যাচাই এটি নয়।
+   - (c) Regression testing দেখে code বদলের পর পুরোনো সুবিধা ভেঙেছে কি না। Project-এর গতি ঠিক রাখা এর উদ্দেশ্য নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | বিষয় | Smoke testing | Sanity testing |
    |---|---|---|
-   | Scope | Wide but shallow: main functions of the whole build | Narrow and deep: only the changed area |
-   | When | On every new build | After a small fix or change |
-   | Purpose | Is the build stable enough for more testing? | Does the fix work? |
+   | পরিধি | চওড়া কিন্তু অগভীর: পুরো build-এর মূল কাজ | সরু কিন্তু গভীর: শুধু বদলানো অংশ |
+   | কখন | প্রতিটি নতুন build-এ | ছোট একটি সংশোধনের পরে |
+   | প্রশ্ন | Build কি আরও পরীক্ষার যোগ্য? | সংশোধনটা কি কাজ করেছে? |
 
-   - Benefits of daily smoke tests: integration risk falls, errors are easier to find, and progress is easy to measure.
-   - Smoke testing does not replace detailed functional, regression or non-functional testing.
+   - Smoke testing-এর আরেক নাম **Build Verification Testing (BVT)**।
+   - লাভ: integration-এর ঝুঁকি কমে, ভুল দ্রুত ধরা পড়ে, অগ্রগতি মাপা সহজ হয়।
+   - এটি বিস্তারিত functional বা regression testing-এর বিকল্প নয়।
 
    </blockquote>
    </details>
@@ -646,23 +928,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Black-box Testing.** Black-box testing gives the program inputs and checks whether the outputs are correct, as the requirements say, **without looking at the code**. So it is the testing used to see whether input and output are right.
+   **সঠিক উত্তর: (A) Black-box Testing।** এখানে শুধু input দিয়ে output মেলানো হয়, ভেতরের code দেখা হয় না।
 
-   In black-box testing, the program is treated like a closed box. The tester does not know how it works inside. The tester only knows the specification: "for this input, the program should give that output". Test cases are pairs of input and expected output. If the actual output matches, the test passes.
+   **আগে বেসিকটা বুঝি**
 
-   ![Black box testing: input goes into a closed box and output comes out; only the input and output are checked](images/software-engineering-black-box-testing-input-output.webp)
-   *Figure: Black box testing looks only at inputs and outputs. Source: GeeksforGeeks.*
+   একটি ATM-এর কথা ভাবুন। আপনি card ও PIN দেন আর টাকার পরিমাণ লেখেন, এগুলো **input**। Machine টাকা দেয়, এটি **output**। ভেতরে কী code চলছে, আপনি জানেন না। তবু machine ঠিক কাজ করছে কি না, আপনি বলতে পারেন।
 
-   **Why the other options are wrong:**
-   - B) Integration testing checks the links (interfaces) between joined modules, not simply input versus output.
-   - C) White-box testing looks inside the code — its statements, branches and paths.
-   - D) Load testing checks how the system behaves under a heavy expected number of users or requests.
+   **Black-box testing** ঠিক এভাবে হয়। Software-কে একটি কালো বন্ধ বাক্স ধরা হয়, যার ভেতর দেখা যায় না:
 
-   **Remember for the exam:**
-   - Black box = functional = behavioural testing; based on the requirements; tester needs no programming knowledge.
-   - Black box techniques: equivalence partitioning, boundary value analysis, decision table, cause-effect graph, state transition.
-   - White box = structural = glass box; based on the code; techniques: statement, branch, path coverage, cyclomatic complexity.
-   - Grey box = a mix of both.
+   ![Black box testing: বন্ধ বাক্সে input ঢোকে আর output বের হয়; শুধু input ও output যাচাই করা হয়](images/software-engineering-black-box-testing-input-output.webp)
+   *মাঝের বাক্স বন্ধ। যাচাই হয় শুধু input আর output। ছবি: GeeksforGeeks।*
+
+   যেমন একটি যোগ করার program-এর test case:
+
+   | Input | যা আসার কথা | যা এসেছে | ফল |
+   |---|---|---|---|
+   | 2, 3 | 5 | 5 | Pass |
+   | -1, 1 | 0 | 0 | Pass |
+   | 10, 20 | 30 | 200 | **Fail** |
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে চাওয়া হয়েছে এমন testing, যা দিয়ে input-output ঠিক আছে কি না বোঝা যায়।
+   - ধাপ ২: উপরের table-এ আমরা code একবারও দেখিনি, শুধু input আর output মিলিয়েছি।
+   - ধাপ ৩: এটাই **black-box testing**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) Integration Testing দেখে জোড়া লাগানো module-দের মাঝের সংযোগ (interface) ঠিক আছে কি না।
+   - (C) White-box testing দেখে code-এর ভেতর: statement, branch, path।
+   - (D) Load Testing দেখে অনেক user একসাথে এলে system কেমন চলে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Black box = functional = behavioural testing। Requirement দেখে করা হয়, tester-এর programming জানা বাধ্যতামূলক নয়।
+   - Technique: equivalence partitioning, boundary value analysis, decision table, cause-effect graph, state transition।
+   - White box = structural = glass box। Technique: statement, branch, path coverage, cyclomatic complexity।
+   - Grey box = দুটির মিশ্রণ।
 
    </blockquote>
    </details>
@@ -679,26 +981,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) Gamma testing.** Gamma testing is described as the **final stage of testing just before release**. The product is checked once more for readiness, and usually no new features are changed; only very serious defects are fixed.
+   **সঠিক উত্তর: (c) Gamma testing।** Alpha আর beta শেষ হওয়ার পর, release-এর ঠিক আগের চূড়ান্ত যাচাইকে gamma testing বলা হয়।
 
-   Some books and testing guides list three release stages: alpha, beta and gamma. After the beta round, the product is almost final (often called a *release candidate*). Gamma testing checks that it meets the specified requirements and is ready for the market. It usually skips the full in-house testing cycle, because that was done earlier.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - a) Alpha testing comes early, at the developer's site, by internal testers in a simulated environment.
-   - b) Beta testing comes after alpha but before gamma. Real users test the product at their own sites, and changes can still be made from their feedback.
-   - d) Delta testing is not a standard testing phase.
+   **Release** মানে software সবার জন্য ছাড়া। তার আগে software কয়েক হাত ঘুরে আসে। গ্রিক বর্ণমালার প্রথম তিন অক্ষর alpha (α), beta (β), gamma (γ) দিয়ে এই ধাপগুলোর নাম দেওয়া হয়েছে:
 
-   One sentence on ambiguity: gamma testing is not found in every textbook, and some sources treat beta as the last stage, but where gamma testing is named it is always the final pre-release stage, so (c) is the intended answer.
+   ![সময়রেখা: Alpha, তারপর Beta, তারপর Gamma, শেষে Release; Gamma সবুজ](images/software-engineering-alpha-beta-gamma-0020.svg)
+   *সবুজ ঘরটি দেখুন: release-এর ঠিক আগের ধাপ gamma।*
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Stage | Where / who | Purpose |
-   |---|---|---|
-   | Alpha | Developer's site, internal staff | Find bugs in a simulated environment |
-   | Beta | User's site, real users | Find bugs in the real environment |
-   | Gamma | Release candidate | Final readiness check before release; only critical fixes |
+   - ধাপ ১: প্রশ্নে "**final stage** ... before software release"। মানে ধারার শেষটি খুঁজছি।
+   - ধাপ ২: ক্রম হলো alpha → beta → gamma → release।
+   - ধাপ ৩: Release-এর ঠিক আগে **gamma**। তখন software প্রায় চূড়ান্ত, যাকে **release candidate** বলে। নতুন সুবিধা আর যোগ হয় না, শুধু খুব গুরুতর ভুল থাকলে ঠিক করা হয়।
 
-   - All three come after system testing and are linked with acceptance of the product.
+   একটি কথা জেনে রাখুন: gamma সব জায়গায় স্বীকৃত ধাপ নয়, সময়ের অভাবে অনেক project-এ এটি বাদও যায়। তখন beta-ই শেষ ধাপ। এই প্রশ্নে অপশনে gamma আছে, তাই উত্তর gamma।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Alpha testing **প্রথম** ধাপ। প্রতিষ্ঠানের ভেতরের লোক সাজানো পরিবেশে করেন।
+   - (b) Beta testing মাঝের ধাপ। আসল user নিজের জায়গায় চালান, আর তাঁদের মতামত অনুযায়ী তখনও পরিবর্তন করা যায়।
+   - (d) Delta testing কোনো প্রচলিত ধাপ নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Alpha = সাজানো পরিবেশ, ভেতরের লোক।
+   - Beta = আসল পরিবেশ, আসল user।
+   - Gamma = release-এর আগে শেষ প্রস্তুতি যাচাই, শুধু গুরুতর ভুল ঠিক হয়।
+   - তিনটিই system testing-এর পরে হয়।
+   - "simulated" → alpha, "live / user's site" → beta, "final stage before release" → gamma।
 
    </blockquote>
    </details>
@@ -715,21 +1027,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) Beta testing.** Beta testing is done at the **user's site, in the live environment**, by real users before the final release.
+   **সঠিক উত্তর: (b) Beta testing।** User-এর নিজের জায়গায়, চলমান আসল পরিবেশে software পরীক্ষা হলে তার নাম beta testing।
 
-   After the software (new or modified) has passed alpha testing at the developer's site, it is given to a group of real users. They run it on their own systems, with their own data, during their normal work. The developer is usually not present. Users report any problems they meet, and the team fixes them before the product is fully released. This shows how the software behaves in real conditions that a lab cannot fully copy.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - a) Alpha testing happens at the developer's site in a simulated environment.
-   - c) Gamma testing, where the term is used, is a last check of release readiness, not testing by users in their live environment.
-   - d) Delta testing is not a standard testing phase.
+   প্রশ্নের দুটি শব্দ আগে বুঝি:
 
-   **Remember for the exam:**
-   - Beta testing = **field testing** = real users + real data + real environment + user's site.
-   - Mostly black box testing.
-   - Beta is a type of **user acceptance testing**.
-   - A **beta version** may be closed (invited users) or open (anyone can join).
-   - Alpha = developer's site, simulated environment, internal testers, before beta.
+   - **User's site** = যেখানে user কাজ করেন, যেমন bank-এর একটি শাখা অফিস। Developer-এর অফিস নয়।
+   - **Live environment** = যেখানে আসল কাজ চলছে: আসল গ্রাহক, আসল টাকা, আসল network। সাজানো কিছু নয়।
+
+   ধরুন একটি bank-এর software বদলানো হলো। আগে developer নিজের অফিসে দেখলেন, এটি **alpha testing**। তারপর একটি শাখায় বসিয়ে সেখানকার কর্মীদের প্রতিদিনের কাজে ব্যবহার করতে দেওয়া হলো, এটি **beta testing**। কর্মীরা সমস্যা জানালে সব শাখায় দেওয়ার আগেই ঠিক করা যায়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: কোথায়? "user's site" → alpha বাদ, কারণ alpha হয় developer-এর জায়গায়।
+   - ধাপ ২: কেমন পরিবেশ? "live environment" → আসল পরিবেশ।
+   - ধাপ ৩: User-এর জায়গা + আসল পরিবেশ = **beta testing**। "Modified software" কথাটি শুধু বলছে, software-এ সংশোধনের পরে এই ধাপে আসা হয়েছে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Alpha testing হয় developer-এর জায়গায়, সাজানো (simulated) পরিবেশে।
+   - (c) Gamma testing, যেখানে এটি মানা হয়, release-এর আগের শেষ যাচাই। এটি user-এর চলমান কাজের মধ্যে পরীক্ষা নয়।
+   - (d) Delta testing নামে প্রচলিত কোনো ধাপ নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Beta = real user + real data + real environment + **user's site**।
+   - অন্য নাম **field testing**। এটি **user acceptance testing**-এর একটি ধরন, মূলত black box।
+   - Beta-র সময় developer সাধারণত উপস্থিত থাকেন না।
+   - Closed beta = আমন্ত্রিত user, open beta = সবার জন্য খোলা।
 
    </blockquote>
    </details>
@@ -746,20 +1072,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) Usability Testing.** Usability testing is a **non-functional** test that checks whether the user interface is easy to use, learn and understand.
+   **সঠিক উত্তর: (D) Usability Testing।** User interface বোঝা ও ব্যবহার করা সহজ কি না, সেটা দেখে usability testing।
 
-   In usability testing, real users try to complete normal tasks with the software while observers watch. The team notes where users get stuck, how long tasks take and how many mistakes users make. The goal is to improve the design so that ordinary users can use the system without confusion. It is non-functional because it checks *how well* the system serves people, not *what* results it calculates.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - A) Security testing checks that the system protects data from attacks and unauthorised access.
-   - B) Unit testing checks single pieces of code. It is functional testing done by developers.
-   - C) Black box testing is a general technique (testing without seeing the code), used for many kinds of tests. It is not specifically about ease of use.
+   - **User interface (UI)** = পর্দায় user যা দেখেন ও চাপেন: button, menu, লেখা, form।
+   - **Non-functional testing** = কাজটা হয় কি না তা নয়, কাজটা *কত ভালোভাবে* হয় তা দেখা। যেমন কত দ্রুত, কত নিরাপদ, কত সহজে।
 
-   **Remember for the exam:**
-   - Usability qualities: **learnability, efficiency, memorability, errors, satisfaction**.
-   - Methods: think-aloud, moderated and unmoderated sessions, A/B testing, eye-tracking.
-   - Other non-functional tests: performance, load, stress, security, compatibility, reliability, recovery.
-   - *Accessibility testing* is a close cousin: it checks that people with disabilities (for example, blind users with screen readers) can use the system.
+   একটি form-এ ভুল হলে যদি শুধু লেখা আসে "Error 402", user বুঝবেন না কী করতে হবে। যদি লেখা আসে "Phone নম্বর 11 সংখ্যার হতে হবে", সাথে সাথে বুঝবেন। দুটি form একই কাজ করে, কিন্তু দ্বিতীয়টির **usability** ভালো।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: "Non-Functional" → unit testing বাদ, কারণ সেটি functional।
+   - ধাপ ২: "user interface is **easy to use and understand**" → সহজ ব্যবহার, নিরাপত্তা নয়। তাই security testing-ও বাদ।
+   - ধাপ ৩: সহজে ব্যবহার করতে পারা = use + ability = **usability testing**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Security Testing-ও non-functional, কিন্তু দেখে data আক্রমণ থেকে নিরাপদ কি না।
+   - (B) Unit testing-এ developer একটি ছোট code অংশ ঠিক ফল দেয় কি না দেখেন।
+   - (C) Black box testing একটি সাধারণ উপায়: code না দেখে পরীক্ষা করা। এটি বিশেষভাবে সহজ ব্যবহার নিয়ে নয়। (অপশনে "Block Box" ছাপার ভুল।)
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Usability-র পাঁচ গুণ: **learnability, efficiency, memorability, errors, satisfaction**।
+   - পদ্ধতি: think-aloud (user মুখে বলতে বলতে কাজ করেন), moderated/unmoderated session, A/B testing, eye-tracking।
+   - **Accessibility testing** কাছাকাছি বিষয়: দৃষ্টিহীন বা অন্য প্রতিবন্ধী মানুষ system ব্যবহার করতে পারেন কি না।
+   - অন্য non-functional test: performance, load, stress, security, compatibility, reliability, recovery।
 
    </blockquote>
    </details>
@@ -776,23 +1115,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Regression testing.** Regression testing re-runs existing tests after a change — a bug fix, a new feature or any code edit — to make sure the features that already worked are **not broken** by the change.
+   **সঠিক উত্তর: (B) Regression testing।** Code বদলানোর পর আগের সুবিধাগুলো আগের মতোই চলছে কি না, সেটা দেখাই regression testing।
 
-   A change in one part of the code can have side effects somewhere else. For example, fixing a rounding bug in the interest calculation might break the monthly statement. Regression testing catches such side effects. The word *regression* means "going backwards": the software must not slide back into a worse state. Because these tests are repeated after every change, they are very often automated.
+   **আগে বেসিকটা বুঝি**
 
-   ![Regression testing process: impact analysis, test selection, test prioritization, test execution, result analysis and test maintenance](images/software-engineering-regression-testing-process.webp)
-   *Figure: Steps of the regression testing process. Source: GeeksforGeeks.*
+   **Regression** মানে পিছিয়ে যাওয়া। Software-এ এর মানে: যা আগে ঠিক ছিল, নতুন পরিবর্তনের পর তা নষ্ট হয়ে যাওয়া।
 
-   **Why the other options are wrong:**
-   - A) "Recursive testing" is not a standard testing type.
-   - C) White box testing is a technique that looks inside the code. It is not defined by "checking old features after a change".
-   - D) Unit testing checks a single module alone. It does not by itself mean re-checking existing features after a change.
+   কেন এমন হয়? Software-এর অংশগুলো একে অন্যের সাথে জড়িত। ধরুন bank software-এ সুদের হিসাবে একটি ভুল ঠিক করা হলো। একই হিসাব মাসিক statement-ও ব্যবহার করে। এখন সুদ ঠিক, কিন্তু statement ভেঙে গেল।
 
-   **Remember for the exam:**
-   - Regression testing → after **every change**; checks old features still work.
-   - Retesting (confirmation testing) → checks that the **specific bug** that was fixed is now really fixed.
-   - Types: retest-all (run every test), regression test selection (run only affected tests), test case prioritisation (run the most important first).
-   - Regression tests are the best candidates for **automation** (e.g. Selenium).
+   তাই পরিবর্তনের পর পুরোনো পরীক্ষাগুলো **আবার** চালানো হয়:
+
+   | Test | পরিবর্তনের আগে | পরিবর্তনের পরে |
+   |---|---|---|
+   | Login | Pass | Pass |
+   | সুদের হিসাব | Fail (bug ছিল) | Pass (ঠিক হলো) |
+   | মাসিক statement | Pass | **Fail** (নতুন করে ভাঙল) |
+
+   শেষ লাইনের মতো ঘটনা ধরাই regression testing-এর কাজ।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: "existing features" → আগে থেকে থাকা সুবিধা।
+   - ধাপ ২: "not affected by new changes" → নতুন পরিবর্তনে যেন নষ্ট না হয়।
+   - ধাপ ৩: পুরোনো সুবিধা + নতুন পরিবর্তন = **regression testing**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Recursive testing নামে প্রচলিত কোনো testing নেই। নামটা regression-এর মতো শোনায়, তাই ফাঁদ।
+   - (C) Whitebox testing মানে code-এর ভেতর দেখে পরীক্ষা করা। পরিবর্তনের পর পুরোনো সুবিধা দেখা এর সংজ্ঞা নয়।
+   - (D) Unit testing একটি ছোট অংশকে একা পরীক্ষা করে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Regression testing হয় **পরিবর্তনের পরে**: bug fix, নতুন সুবিধা, যেকোনো সংশোধন।
+   - **Retesting** (confirmation testing) আলাদা: ঠিক করা bug-টি সত্যিই ঠিক হয়েছে কি না, শুধু সেটা দেখে।
+   - ধরন: retest-all (সব test), test selection (শুধু প্রভাবিত test), test prioritization (জরুরিগুলো আগে)।
+   - বারবার চালাতে হয় বলে **automation**-এর জন্য খুব উপযুক্ত, যেমন Selenium দিয়ে।
 
    </blockquote>
    </details>
@@ -809,28 +1167,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Bottom-up testing.** Bottom-up integration testing starts with the **lowest-level (fundamental) modules** first and then moves upward, joining higher-level modules one level at a time.
+   **সঠিক উত্তর: (B) Bottom-up testing।** সবচেয়ে নিচের মৌলিক (fundamental) module আগে পরীক্ষা করে ধীরে ধীরে উপরে ওঠা হয় বলে এর নাম bottom-up।
 
-   The lowest modules are the basic building blocks — for example, functions that read from the database or do calculations. In bottom-up testing they are tested first. But the higher modules that normally call them are not ready yet. So the tester writes a **driver**: a small dummy program that calls the low-level module and passes it test data. When a group of low modules works, the next level up is added, until the top module is reached.
+   **আগে বেসিকটা বুঝি**
 
-   ![Four integration approaches: big-bang all together, bottom-up from lower to upper layer, top-down from upper to lower layer, and hybrid sandwich in both directions](images/software-engineering-integration-testing-approaches.webp)
-   *Figure: Integration testing approaches. Source: GeeksforGeeks.*
+   একটি program-এর module-গুলো ধাপে ধাপে সাজানো থাকে। উপরের module নিচের module-কে call করে, মানে কাজ করতে বলে:
 
-   **Why the other options are wrong:**
-   - A) Top-down testing starts from the **top** (main control) module and moves down, using **stubs** for lower modules not yet ready.
-   - C) Stress testing is a non-functional test that pushes the system beyond its normal load. It is not an order of integration.
-   - D) Back-to-back testing runs two or more versions of the same program with the same inputs and compares their outputs.
+   - **উপরে**: মূল পর্দা বা `main`।
+   - **মাঝে**: যেমন "report বানাও" অংশ।
+   - **নিচে**: সবচেয়ে মৌলিক কাজ, যেমন database থেকে data পড়া বা যোগফল বের করা। বাকি সবাই এদের উপর নির্ভর করে।
 
-   **Remember for the exam:**
+   এগুলো কোন দিক থেকে পরীক্ষা করবেন? দুটি উপায়:
 
-   | Approach | Starts from | Dummy code needed |
+   ![Bottom-up নিচ থেকে উপরে যায় ও driver লাগে; top-down উপর থেকে নিচে যায় ও stub লাগে](images/software-engineering-bottom-up-top-down-0024.svg)
+   *বাম পাশের তীর দেখুন: bottom-up শুরু হয় নিচের fundamental module থেকে।*
+
+   Bottom-up-এ নিচের module তৈরি, কিন্তু যে উপরের module তাকে call করবে সেটি নেই। তাই একটি ছোট নকল program লেখা হয়, যা নিচের module-কে call করে test data দেয়। এর নাম **driver**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: "fundamental components" মানে মৌলিক অংশ, অর্থাৎ সবচেয়ে **নিচের** module।
+   - ধাপ ২: "starts with ... first" মানে শুরু নিচ থেকে।
+   - ধাপ ৩: নিচ থেকে শুরু = **bottom-up testing**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Top-down testing শুরু হয় **উপরের** মূল module থেকে। নিচের যেগুলো তৈরি হয়নি, তাদের জায়গায় **stub** বসে।
+   - (C) Stress Testing-এ ক্ষমতার বেশি চাপ দিয়ে দেখা হয় system কখন ভাঙে। Module কোন ক্রমে পরীক্ষা হবে, তার সাথে সম্পর্ক নেই।
+   - (D) Back to Back testing-এ একই program-এর দুই বা বেশি version-এ একই input দিয়ে output মেলানো হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | উপায় | শুরু | নকল module |
    |---|---|---|
-   | Top-down | Top module | **Stubs** (stand in for called modules) |
-   | Bottom-up | Lowest modules | **Drivers** (stand in for calling modules) |
-   | Sandwich / Hybrid | Both ends, meet in the middle | Stubs and drivers |
-   | Big-Bang | All at once | None, but faults are hard to locate |
+   | Top-down | উপরের module | **Stub** |
+   | Bottom-up | নিচের module | **Driver** |
+   | Sandwich / Hybrid | দুদিক থেকে | Stub ও driver দুটিই |
+   | Big-Bang | সব একসাথে | সাধারণত লাগে না, কিন্তু ভুল খোঁজা কঠিন |
 
-   - Top-down shows a working skeleton of the system early; bottom-up tests the basic modules thoroughly early.
+   - Top-down-এ তাড়াতাড়ি পুরো system-এর একটি কাঠামো দেখা যায়।
+   - Bottom-up-এ মৌলিক module শুরুতেই ভালোভাবে পরীক্ষা হয়, কিন্তু উপরের পর্দা (UI) পরীক্ষা হয় দেরিতে।
 
    </blockquote>
    </details>
@@ -847,26 +1223,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Beta testing.** Testing with **actual data in the actual environment**, by real users at their own site, is called beta testing.
+   **সঠিক উত্তর: (B) Beta testing।** আসল data আর আসল পরিবেশ, এই দুটি একসাথে পাওয়া যায় beta testing-এ।
 
-   Beta testing follows alpha testing. A limited group of real customers receives the software and uses it for real work. Everything is real — the data, the computers, the network and the way people use it. The users report any problems they find, and the team fixes the important ones before the final release.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - A) Regression testing re-runs existing tests after a change to confirm that old features still work.
-   - C) Alpha testing is done at the developer's site in a simulated, controlled environment, usually with internal testers and test data.
-   - D) "None of these" is wrong because beta testing fits.
+   Software পরীক্ষার data দুই রকম:
 
-   **Remember for the exam:**
+   - **Test data**: বানানো data, যেমন "Test User 1", টাকা 100।
+   - **Actual data**: আসল data, যেমন দোকানের আজকের আসল বিক্রির হিসাব।
 
-   | | Alpha testing | Beta testing |
+   পরিবেশও দুই রকম: developer-এর সাজানো অফিস, অথবা user-এর নিজের কাজের জায়গা।
+
+   ধরুন একটি pharmacy-র জন্য software বানানো হলো। Developer অফিসে বানানো ওষুধের তালিকা দিয়ে দেখলেন, এটি **alpha**। তারপর একটি আসল pharmacy সেটি দিয়ে সারা মাস আসল বিক্রি চালাল, এটি **beta**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: "actual data" → বানানো data নয়, তাই alpha মেলে না।
+   - ধাপ ২: "actual environment" → user-এর নিজের জায়গা।
+   - ধাপ ৩: দুটি মিলে **beta testing**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Regression testing দেখে, code বদলের পর পুরোনো সুবিধা ঠিক আছে কি না।
+   - (C) Alpha testing হয় developer-এর জায়গায়, নিয়ন্ত্রিত পরিবেশে, সাধারণত test data দিয়ে।
+   - (D) Beta testing মেলে, তাই "None of these" হবে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | বিষয় | Alpha testing | Beta testing |
    |---|---|---|
-   | Site | Developer's | User's / customer's |
-   | Environment | Simulated | **Actual / live** |
+   | জায়গা | Developer-এর | User বা customer-এর |
+   | পরিবেশ | Simulated | **Actual / live** |
    | Data | Test data | **Actual data** |
-   | Testers | Internal staff | Real end users |
-   | Main technique | White box and black box | Black box |
+   | কে করেন | ভেতরের লোক | আসল end user |
+   | পদ্ধতি | White box ও black box | Black box |
 
-   - Both are types of acceptance testing; beta is also called field testing.
+   - দুটিই acceptance testing-এর ধরন। Beta-র আরেক নাম **field testing**।
 
    </blockquote>
    </details>
@@ -883,26 +1275,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Tester.** A *test case* is a written set of steps, input data and expected results used to check one feature. Writing test cases is the main job of the tester (also called the QA or test engineer).
+   **সঠিক উত্তর: (A) Tester।** Software-এর কোন কাজ কীভাবে পরীক্ষা হবে তা লিখে রাখা tester-এর মূল দায়িত্ব।
 
-   A tester reads the requirement document and turns each requirement into test cases. Each test case says what to do, what data to enter and what result the software should give. Later the tester runs the test cases and records which ones pass or fail. A test case template even has a field called "Created By" for the tester's name.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **B) Developer** – developers write code. They usually write only small *unit tests* for their own code, not the formal test cases.
-   - **C) Test Engineer** – this is really another name for a tester, so it is not wrong in meaning. But the expected key in the exam is "Tester".
-   - **D) Designer** – a designer plans the system's structure or user interface, not the tests.
+   **Test case** মানে একটি পরীক্ষার লিখিত নির্দেশনা: কী করতে হবে, কী input দিতে হবে, আর ফল কী আসার কথা। Login page-এর একটি test case:
 
-   **Remember for the exam:**
-
-   | Who | Usually writes |
+   | ঘর | মান |
    |---|---|
-   | Tester / QA engineer | System test cases, functional test cases |
-   | Developer | Unit tests |
-   | Developer + tester | Integration test cases |
-   | End users / client | Acceptance test scenarios (UAT) |
+   | Test case ID | TC-01 |
+   | কী দেখা হচ্ছে | ভুল password দিলে login হবে না |
+   | Steps | Login page খুলুন, নাম ও ভুল password দিন, Login চাপুন |
+   | Expected result | "Wrong password" লেখা আসবে |
+   | Actual result | চালানোর পর লেখা হবে |
+   | Status | Pass / Fail |
 
-   - A test case has: Test case ID, description, pre-conditions, test steps, test data, expected result, actual result, status (pass/fail).
-   - Test cases are written in the *test case development* phase of the STLC (Software Testing Life Cycle).
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Test case বানাতে requirement document (customer কী চেয়েছে) পড়তে হয়, তারপর প্রতিটি চাওয়ার জন্য পরীক্ষা লিখতে হয়।
+   - ধাপ ২: এই কাজ যাঁর পেশা, তিনি **tester**। তিনিই পরে test case চালিয়ে pass বা fail লেখেন।
+   - ধাপ ৩: অপশনে "Test Engineer"-ও আছে, যা আসলে tester-এরই আরেক পদবি। দুটি প্রায় একই হলেও পরীক্ষায় সাধারণ ও প্রচলিত শব্দ **Tester**-ই উত্তর ধরা হয়েছে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) Developer code লেখেন। তিনি নিজের code-এর জন্য ছোট **unit test** লেখেন, পুরো software-এর আনুষ্ঠানিক test case নয়।
+   - (C) Test Engineer অর্থে ভুল নয়, tester-এরই আরেক নাম। তবে এই প্রশ্নের দেওয়া উত্তর Tester।
+   - (D) Designer system-এর কাঠামো বা পর্দার নকশা করেন, পরীক্ষা লেখেন না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Tester / QA → system ও functional test case। Developer → unit test। Developer ও tester মিলে → integration test। End user / client → acceptance test (UAT)।
+   - Test case-এর অংশ: ID, description, pre-condition, steps, test data, expected result, actual result, status।
+   - **STLC** = Software Testing Life Cycle। এর *test case development* ধাপে test case লেখা হয়।
 
    </blockquote>
    </details>
@@ -919,27 +1323,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Black box.** In black box testing the tester checks the software only through its inputs and outputs, without looking at the internal code.
+   **সঠিক উত্তর: (b) Black box।** ভেতরের code না জেনে শুধু বাইরে থেকে পরীক্ষা করার নাম black box testing।
 
-   The program is treated like a closed "black box". The tester gives an input, sees the output, and compares it with the expected output from the requirement document. The tester does not need to know the programming language, the code or the logic inside. That is why black box testing is also called *closed box*, *behavioural* or *functional* testing.
+   **আগে বেসিকটা বুঝি**
 
-   ![Black box testing: inputs go into a closed box (the software) and only the outputs are checked](images/software-engineering-black-box-testing-input-output.webp)
-   *Figure: Black box testing looks only at inputs and outputs. Source: GeeksforGeeks.*
+   **Internal implementation** মানে কাজটা ভেতরে কীভাবে করা হয়েছে: কোন ভাষায় লেখা, কী code, কী logic।
 
-   Why the other options are wrong:
-   - **(a) White box** – the opposite. The tester must know the internal code, paths and logic.
-   - **(c) Unit** – this is a testing *level* (testing one function or class), usually done by developers who do know the code.
-   - **(d) Integration** – also a level. It checks how modules work together; it is not defined by "no knowledge of the code".
+   একটি calculator নিন। আপনি 7 × 8 চাপলেন, পর্দায় 56 এল। আপনি জানেন না ভেতরে গুণ করা হয়েছে, নাকি 7-কে আটবার যোগ করা হয়েছে। জানার দরকারও নেই। ফল ঠিক এসেছে, এটুকু যাচাই করাই **black box testing**। বাক্সটি "কালো", মানে ভেতর দেখা যায় না।
 
-   **Remember for the exam:**
-
-   | Point | Black box | White box |
+   | বিষয় | Black box | White box |
    |---|---|---|
-   | Knowledge of code | Not needed | Needed |
-   | Other names | Closed box, functional, behavioural | Glass box, clear box, structural |
-   | Done mostly by | Testers | Developers |
-   | Techniques | Equivalence partitioning, boundary value analysis, decision table | Statement, branch and path coverage, cyclomatic complexity |
-   | Grey box | Partial knowledge of the code | |
+   | Code জানা লাগে? | না | হ্যাঁ |
+   | অন্য নাম | Closed box, functional, behavioural | Glass box, clear box, structural |
+   | মূলত কে করেন | Tester | Developer |
+   | Technique | Equivalence partitioning, boundary value analysis, decision table | Statement, branch, path coverage, cyclomatic complexity |
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: "without knowledge of the internal implementation" মানে ভেতরের কিছু না জেনে।
+   - ধাপ ২: ভেতর না জানা = বন্ধ, কালো বাক্স = **black box**।
+
+   (প্রশ্নের শুরুতে একটি শূন্যস্থান থাকার কথা, ছাপায় সেটি বাদ পড়েছে: "____ testing is performed ...")
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) White box ঠিক উল্টো। এখানে code, path আর logic জানতেই হয়।
+   - (c) Unit একটি testing **level**: একটি function বা class পরীক্ষা করা। সাধারণত developer করেন, যিনি code জানেন।
+   - (d) Integration-ও একটি level। এখানে দেখা হয় module-গুলো একসাথে চলে কি না। "Code না জানা" এর সংজ্ঞা নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Code **না** জেনে → black box। Code **জেনে** → white box। **কিছুটা** জেনে → grey box।
+   - Unit, integration, system, acceptance হলো level। Black box, white box হলো technique। দুটি গুলিয়ে ফেলবেন না।
+   - Black box-এর test আসে requirement থেকে, white box-এর test আসে code থেকে।
 
    </blockquote>
    </details>
@@ -956,41 +1372,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) 80%.** DRE = E / (E + D) = 24 / (24 + 6) = 24 / 30 = 0.80, which is 80%.
+   **সঠিক উত্তর: (A) 80%।** মোট 30টি defect-এর মধ্যে 24টিই release-এর আগে ধরা পড়েছে, আর 30-এর মধ্যে 24 মানে 80%।
 
-   *Defect Removal Efficiency (DRE)* measures how good a team is at catching defects (bugs) **before** the software reaches the user. It is a quality metric made popular by Roger Pressman and Capers Jones.
-   - **E** = errors or defects found *before* release (during reviews and testing).
-   - **D** = defects found *after* release (users report them; they "escaped").
+   **আগে বেসিকটা বুঝি**
 
-   Think of a net catching fish. 30 fish came in total. The net caught 24, and 6 slipped through. The net's efficiency is 24 out of 30 = 80%. In the same way, the team caught 24 of the 30 total defects before release.
+   - **Defect** = software-এর ভেতরের ভুল, মানে bug।
+   - **Release** = software user-এর হাতে দেওয়া।
+   - **Defect Removal Efficiency (DRE)** = সব ভুলের মধ্যে কত ভাগ আমরা user-এর হাতে যাওয়ার **আগেই** ধরতে পেরেছি।
 
-   **Step by step**
-   - Step 1: Total defects = found before + found after = 24 + 6 = 30.
-   - Step 2: DRE = defects found before release / total defects = 24 / 30.
-   - Step 3: 24 / 30 = 0.8.
-   - Step 4: 0.8 × 100 = 80%.
+   মাছ ধরার জাল ভাবুন। পুকুরে মোট 30টি মাছ ছিল। জালে উঠেছে 24টি, ফসকে গেছে 6টি। জালটি কত ভালো? 30-এর মধ্যে 24। DRE ঠিক এই হিসাব:
 
-   Why the other options are wrong:
-   - **B) 25%** – this is 6 / 24, which divides escaped defects by caught defects. It is not a standard metric.
-   - **C) 75%** – this is (24 − 6) / 24, a wrong formula.
-   - **D) 20%** – this is 6 / 30, the share of defects that *escaped* to users (sometimes called the defect leakage or escape rate). It is 1 − DRE, the opposite of what was asked.
+   ![মোট 30টি defect-এর bar; 24টি সবুজ (release-এর আগে, 80%), 6টি লাল (release-এর পরে, 20%)](images/software-engineering-dre-24-6-0028.svg)
+   *সবুজ অংশ মোটের কত ভাগ, সেটাই DRE।*
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Item | Meaning |
-   |---|---|
-   | DRE formula | DRE = E / (E + D) |
-   | Ideal value | 1 (100%), meaning no defect reaches the user |
-   | Typical good value | World-class teams reach above 95% (Capers Jones) |
-   | Defect leakage | D / (E + D) = 1 − DRE |
-   | Phase DRE | DRE_i = E_i / (E_i + E_(i+1)), where E_i are errors found in phase i and E_(i+1) are errors from phase i found in the next phase |
-   | Purpose | Shows how well quality assurance (reviews, inspections, testing) works |
+   - ধাপ ১: Release-এর আগে ধরা পড়েছে E = 24।
+   - ধাপ ২: Release-এর পরে ধরা পড়েছে D = 6। এগুলো ফসকে গিয়েছিল।
+   - ধাপ ৩: মোট defect = 24 + 6 = 30।
+   - ধাপ ৪: আগে ধরা পড়ার ভাগ বের করি:
 
-   - A higher DRE means better testing and review. A low DRE tells the team to improve reviews and tests.
-   - Quick practice: 90 defects before, 10 after gives DRE = 90/100 = 90%. 45 before, 5 after gives 45/50 = 90%.
-   - **Defect density** is a different metric: number of defects / size (for example per KLOC, thousand lines of code).
-   - Related terms: an **error** is a human mistake, a **defect/fault/bug** is the mistake left in the code, and a **failure** is when the program behaves wrongly while running.
-   - Trap: the formula always puts "found before release" on top, and "total defects" (before + after) at the bottom.
+   $$DRE = \frac{E}{E + D} = \frac{24}{30} = 0.8 = 80\%$$
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) 25% আসে 6 ÷ 24 করলে। নিচে মোট সংখ্যা (30) না বসিয়ে 24 বসানোর ভুল।
+   - (C) 75% আসে (24 − 6) ÷ 24 করলে। এমন কোনো সূত্র নেই।
+   - (D) 20% আসে 6 ÷ 30 করলে। এটি **ফসকে যাওয়া** defect-এর ভাগ, DRE-র উল্টো দিক (1 − DRE)।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - সূত্র: **DRE = E / (E + D)**। উপরে "আগে ধরা", নিচে "মোট"।
+   - আদর্শ মান **1** (100%): একটি defect-ও user-এর কাছে যায়নি। খুব ভালো দলের DRE 95%-এর উপরে থাকে (Capers Jones)।
+   - দ্রুত অনুশীলন: আগে 90, পরে 10 হলে DRE = 90/100 = 90%।
+   - এক ধাপের DRE: $DRE_i = E_i / (E_i + E_{i+1})$। এখানে $E_i$ হলো ধাপ i-তে ধরা error, আর $E_{i+1}$ হলো ধাপ i-র যে error পরের ধাপে গিয়ে ধরা পড়ল।
+   - **Defect density** আলাদা জিনিস: defect সংখ্যা ÷ software-এর size, যেমন প্রতি KLOC (হাজার লাইন code)-এ কতটি।
 
    </blockquote>
    </details>
@@ -1007,37 +1423,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Validation.** "Are we building the right product?" is Barry Boehm's famous one-line definition of validation: checking that the software really meets the user's needs.
+   **সঠিক উত্তর: (B) Validation।** "সঠিক **জিনিসটি** বানাচ্ছি তো?" মানে user যা চান সেটাই হচ্ছে কি না, আর এটাই validation।
 
-   Software quality checking has two sides, often written together as **V&V (Verification and Validation)**. Boehm described them with two short questions (1979/1984):
-   - **Verification** – *"Are we building the product right?"* Does the software match its specification (the written requirements and design)? It checks each step's output against that step's input.
-   - **Validation** – *"Are we building the right product?"* Does the finished software do what the customer actually needs and expects?
+   **আগে বেসিকটা বুঝি**
 
-   Everyday example: you order a red three-seater sofa. The factory checks every stage against the drawing: correct size, correct colour, correct stitching. That is *verification*. When the sofa arrives, you sit on it and decide whether it suits your room and your family. That is *validation*. A sofa can pass verification (built exactly to the drawing) and still fail validation (the drawing itself was wrong for your needs).
+   একটি sofa বানাতে দিলেন। দুই রকম যাচাই হতে পারে:
 
-   Why the other options are wrong:
-   - **A) Debugging** – finding the cause of a known failure and fixing it in the code. Testing finds that something is wrong; debugging finds *why* and fixes it.
-   - **C) Inspection** – a formal, structured review of documents or code by a team (Fagan inspection). It is one *method* of verification, not the answer to "right product?".
-   - **D) Verification** – answers "Are we building the product **right**?" Swapping the words "right" and "product" is the classic trap.
+   - কারখানা মাপের কাগজ মিলিয়ে দেখল: দৈর্ঘ্য ঠিক, রং ঠিক, সেলাই ঠিক। কাগজে যা লেখা, হুবহু তাই হয়েছে। এটি **verification**।
+   - Sofa ঘরে এল। আপনি বসে দেখলেন আরাম লাগছে কি না, ঘরে মানাচ্ছে কি না। এটি **validation**।
 
-   **Remember for the exam**
+   Sofa কাগজ অনুযায়ী নিখুঁত হয়েও আপনার ঘরের জন্য বেশি বড় হতে পারে। মানে verification-এ pass, validation-এ fail।
 
-   | Point | Verification | Validation |
+   Software-এ "মাপের কাগজ" হলো **specification** (কী বানানো হবে তার লিখিত বর্ণনা)।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   Barry Boehm দুটি ছোট প্রশ্ন দিয়ে পার্থক্যটা বুঝিয়েছেন:
+
+   - ধাপ ১: "Are we building the product **right**?" → বানানোর **কাজটা** ঠিকভাবে হচ্ছে তো? → verification।
+   - ধাপ ২: "Are we building the **right product**?" → **জিনিসটাই** ঠিক তো? → validation।
+   - ধাপ ৩: প্রশ্নে আছে "the **right product**"। তাই উত্তর **validation**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Debugging মানে জানা একটি সমস্যার কারণ code-এ খুঁজে ঠিক করা।
+   - (C) Inspection মানে দল মিলে নিয়ম মেনে document বা code পড়ে ভুল খোঁজা। এটি verification-এর একটি উপায়।
+   - (D) Verification-এর প্রশ্ন "building the product **right**"। Right শব্দটির জায়গা বদলে দেওয়াই এখানে ফাঁদ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | বিষয় | Verification | Validation |
    |---|---|---|
-   | Boehm's question | Are we building the product right? | Are we building the right product? |
-   | Checks against | Specification, design documents | User needs and real use |
-   | Type of testing | Mostly **static** (no code run) | Mostly **dynamic** (code is run) |
-   | Methods | Reviews, walkthroughs, inspections, desk checking | Unit, integration, system, acceptance, alpha/beta testing |
-   | Done by | Developers, QA team | Testers, customers, end users |
-   | When | During each phase, before validation | After a build, mainly at the end |
-   | Finds | Errors early (cheaper to fix) | Errors verification missed |
-   | V-model side | Left (going down) arm | Right (going up) arm |
+   | কার সাথে মেলায় | Specification, design | User-এর আসল চাহিদা |
+   | ধরন | মূলত static (code না চালিয়ে) | মূলত dynamic (code চালিয়ে) |
+   | উপায় | Review, walkthrough, inspection | Testing, বিশেষ করে acceptance, alpha, beta |
+   | V-model-এ | বাম দিক | ডান দিক |
 
-   - IEEE 1012 is the standard for System, Software and Hardware Verification and Validation.
-   - In the **V-model**, each development phase on the left (requirements, design) has a matching test phase on the right (acceptance, system, integration, unit testing).
-   - **Static testing** = examine without running (reviews, static analysis tools). **Dynamic testing** = run the program with inputs.
-   - Short memory hook: Verification = "**spec**" (did we follow the plan?); Validation = "**user**" (is the plan right for the user?).
-   - Testing vs debugging: testing shows the presence of defects; debugging removes them.
+   - মনে রাখার কৌশল: Validation-এর প্রশ্নে "**right product**" পাশাপাশি থাকে।
+   - Verification and Validation-এর standard হলো **IEEE 1012**।
+   - Testing দেখায় defect আছে, debugging তা সরায়।
 
    </blockquote>
    </details>
@@ -1054,13 +1478,13 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Stub.** A stub is a small dummy module that stands in for a lower-level module that is not ready yet. The upper module calls it, and it returns a simple, fixed answer so testing can go on.
+   **সঠিক উত্তর: (C) Stub।** নিচের যে module এখনো তৈরি হয়নি, তার জায়গায় বসানো ছোট নকল module-এর নাম stub।
 
-   *Integration testing* checks whether separately tested modules (units) work correctly when joined together. Real programs form a hierarchy: a top module (for example `main` or the user interface) calls middle modules, which call lower modules (for example database or calculation code). Often not all modules are finished at the same time, so testers use temporary fake pieces:
-   - **Stub** = a fake *called* program. It imitates a *lower-level* module. Used in **top-down** integration (we start testing from the top, so the lower parts are missing).
-   - **Driver** = a fake *calling* program. It imitates a *higher-level* module that calls the module under test. Used in **bottom-up** integration (we start from the bottom, so the upper parts are missing).
+   **আগে বেসিকটা বুঝি**
 
-   Everyday example: the payment screen of a banking app is ready, but the real `checkBalance()` module that talks to the core banking system is not. A tester writes a stub `checkBalance()` that always returns 5000. Now the payment screen can be tested.
+   **Integration testing** মানে আলাদা module জোড়া লাগিয়ে একসাথে পরীক্ষা করা। Program-এর module-গুলো উপর-নিচে সাজানো থাকে: **উপরের** module কাজ করতে বলে (call করে), **নিচের** module কাজটি করে ফল ফেরত দেয়।
+
+   সমস্যা হলো, সব module একসাথে তৈরি হয় না। ধরুন টাকা পাঠানোর পর্দা `payment` তৈরি, কিন্তু নিচের `checkBalance()` এখনো লেখা হয়নি। তখন tester একটি নকল লেখেন:
 
    ```c
    int checkBalance(int accountNo) {
@@ -1068,37 +1492,30 @@
    }
    ```
 
-   ![Four small diagrams of upper, middle and lower layers showing big-bang testing all together, bottom-up testing from lower to upper, top-down testing from upper to lower, and hybrid sandwich testing in both directions](images/software-engineering-integration-testing-approaches.webp)
-   *Top-down (third diagram) moves from the upper layer down, so the missing lower layers are replaced by stubs; bottom-up (second) needs drivers instead.*
-   *Image: GeeksforGeeks*
+   এটি আসলে কোনো account দেখে না, সব সময় 5000 ফেরত দেয়। তবু এটুকু দিয়েই `payment` পরীক্ষা করা যায়। এই নকলটিই **stub**।
 
-   Why the other options are wrong:
-   - **A) Prototype** – an early working model of the whole system built to collect user feedback on requirements. It is not a test helper inside integration testing.
-   - **B) Driver** – also a temporary module, but it imitates a **higher-level (calling)** module, and is used in bottom-up testing. The question says "lower-level", so the answer is stub.
-   - **D) Test oracle** – a source (a person, a document, or another program) that tells the tester what the *correct expected output* is, so the actual output can be judged pass or fail.
+   ![বামে stub: উপরের আসল payment module নিচের নকল stub-কে call করে; ডানে driver: উপরের নকল driver নিচের আসল checkBalance-কে call করে](images/software-engineering-stub-vs-driver-0030.svg)
+   *হলুদ ঘর দুটি নকল। Stub থাকে নিচে, driver থাকে উপরে।*
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Point | Stub | Driver |
-   |---|---|---|
-   | Imitates | Lower-level (called) module | Higher-level (calling) module |
-   | Called / calling | "Called program" | "Calling program" |
-   | Used in | Top-down integration | Bottom-up integration |
-   | Main job | Returns dummy output to the caller | Sends test input to the module and shows result |
-   | Usually simpler? | Yes, very simple | Slightly more complex |
+   - ধাপ ১: "temporary module that imitates" → সাময়িক নকল module। তাই উত্তর stub অথবা driver।
+   - ধাপ ২: কার নকল? "**lower-level** module" → নিচের module-এর।
+   - ধাপ ৩: নিচের module-এর নকল = **stub**।
 
-   | Integration approach | Order | Helper needed |
-   |---|---|---|
-   | Big-bang | Join all modules at once | None (but faults are hard to locate) |
-   | Top-down | Top module first, then lower ones (depth-first or breadth-first) | Stubs |
-   | Bottom-up | Lowest modules first, grouped into clusters | Drivers |
-   | Sandwich / hybrid | Top-down and bottom-up together, meeting in the middle | Both stubs and drivers |
-   | Incremental | Add and test one module at a time | Stubs or drivers |
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - Memory hook: **S**tub is **S**ubordinate (below); **D**river is **D**ominant (above).
-   - Top-down gives an early working skeleton of the system; bottom-up tests the important low-level utility modules early.
-   - Modern unit testing uses **mocks** and **fakes**, which are richer versions of stubs (for example Mockito in Java).
-   - Test levels in order: unit → integration → system → acceptance.
+   - (A) Prototype হলো পুরো software-এর প্রাথমিক নমুনা, যা user-কে দেখিয়ে মতামত নেওয়া হয়।
+   - (B) Driver-ও নকল module, কিন্তু **উপরের** module-এর। এটি নিচের আসল module-কে call করে। Bottom-up-এ লাগে।
+   - (D) Test oracle হলো সেই উৎস (মানুষ, document বা অন্য program), যা থেকে জানা যায় সঠিক output কী হওয়ার কথা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **S**tub = **S**ubordinate (নিচে), called program, **top-down** integration-এ লাগে।
+   - **D**river = **D**ominant (উপরে), calling program, **bottom-up** integration-এ লাগে।
+   - Sandwich / hybrid integration-এ stub ও driver দুটিই লাগে।
+   - Top-down-এ নিচের অংশ নেই বলে stub, bottom-up-এ উপরের অংশ নেই বলে driver।
+   - Unit testing-এর **mock** ও **fake** একই ধারণার আরও উন্নত রূপ, যেমন Java-র Mockito।
 
    </blockquote>
    </details>
@@ -1115,38 +1532,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Beta testing.** Beta testing is done by real end users at their own place (a real-world environment), on a nearly finished product, before the full public release.
+   **সঠিক উত্তর: (A) Beta testing।** আসল user নিজের phone, computer ও network-এ প্রায় তৈরি software চালিয়ে দেখলে সেটি beta testing।
 
-   Both alpha and beta testing are kinds of **acceptance testing**, the last level of testing where the product is checked against what users really need (validation).
-   - **Alpha testing** happens first, at the **developer's site**, in a controlled lab or test environment. It is done by internal staff (testers, QA team, sometimes a few users invited in) while developers watch and fix bugs quickly. Both white-box and black-box methods can be used.
-   - **Beta testing** happens next, at the **customer's or user's site**. The software is given to a limited group of real users, who use it in daily life on their own devices and networks. Developers are usually not present. Users report bugs and give feedback on usability. It is black-box only.
+   **আগে বেসিকটা বুঝি**
 
-   Everyday example: a mobile banking app is first tried by the bank's own IT and QA staff in the office (alpha). Then it is released as "beta" on the Play Store to 5,000 volunteer customers who use it on their own phones and mobile data (beta). Google's long "Gmail Beta" (2004–2009) is a famous example.
+   একটি mobile banking app-এর যাত্রা ভাবুন:
 
-   Why the other options are wrong:
-   - **B) Regression testing** – re-running old tests after a code change to make sure existing features still work and no new bug was introduced. It can happen at any level and is usually done by testers or automated tools.
-   - **C) Alpha testing** – done by internal people at the developer's site in a controlled environment, not by real users in a real environment.
-   - **D) System testing** – testing the complete, integrated system against its requirements, done by the testing team in a test environment, before acceptance testing.
+   - প্রথমে bank-এর নিজের IT ও QA কর্মীরা অফিসে বসে app চালালেন। ভুল পেলেই পাশের developer ঠিক করলেন। এটি **alpha testing**।
+   - তারপর app-টি "beta" নামে 5,000 জন আগ্রহী গ্রাহককে দেওয়া হলো। কেউ চালালেন পুরোনো phone-এ, কেউ ধীর internet-এ, কেউ গ্রামে। তাঁরা সমস্যা জানালেন। এটি **beta testing**।
+   - সমস্যাগুলো ঠিক করে সবার জন্য app ছাড়া হলো।
 
-   **Remember for the exam**
+   দ্বিতীয় ধাপেই software প্রথমবার বাস্তব পৃথিবীর মুখোমুখি হয়।
 
-   | Point | Alpha testing | Beta testing |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: "**real users**" → কর্মী বা tester নয়, আসল গ্রাহক।
+   - ধাপ ২: "**real-world environment**" → অফিসের lab নয়, গ্রাহকের নিজের জায়গা।
+   - ধাপ ৩: দুটি শর্তই মেলে শুধু **beta testing**-এ।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) Regression testing মানে code বদলের পর পুরোনো test আবার চালানো, যেন আগের সুবিধা ভেঙে না যায়।
+   - (C) Alpha testing করেন প্রতিষ্ঠানের ভেতরের লোক, developer-এর জায়গায়, নিয়ন্ত্রিত পরিবেশে।
+   - (D) System testing-এ test team পুরো software-কে requirement-এর সাথে মেলায়, test environment-এ। এটি acceptance testing-এর আগের level।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | বিষয় | Alpha | Beta |
    |---|---|---|
-   | Where | Developer's site, lab | User's site, real world |
-   | Who | Internal testers, QA, employees | Real end users / customers |
-   | Environment | Controlled | Uncontrolled |
-   | Developers present? | Yes | No |
-   | Testing type | White-box and black-box | Black-box only |
-   | Order | First | After alpha, just before release |
-   | Bug fixing | Immediate | Collected and fixed in later versions |
-   | Focus | Functionality, finding bugs early | Usability, reliability, real-world feedback |
+   | কে | ভেতরের tester, QA | আসল end user |
+   | কোথায় | Developer-এর lab | User-এর নিজের জায়গা |
+   | Developer থাকেন? | হ্যাঁ | না |
+   | ভুল ঠিক হয় | সাথে সাথে | মতামত জমা করে পরে |
 
-   - Types of acceptance testing: User Acceptance Testing (UAT), Business Acceptance Testing (BAT), Contract Acceptance Testing (CAT), Regulation Acceptance Testing (RAT), Operational Acceptance Testing (OAT), Alpha and Beta testing.
-   - **Gamma testing** – rarely done; final check when the product is ready for release, with no further development planned.
-   - Open beta = anyone can join; closed beta = only invited users.
-   - **Field testing** is another name used for testing in the real environment.
-   - Testing levels in order: unit → integration → system → acceptance (alpha → beta).
-   - Memory hook: **A**lpha = **A**t the developer's home; **B**eta = **B**y the buyer.
+   - মনে রাখার কৌশল: **A**lpha = **A**t developer's site, **B**eta = **B**y the buyer।
+   - দুটিই acceptance testing-এর ধরন। ক্রম: unit → integration → system → acceptance (alpha → beta)।
+   - Open beta সবার জন্য, closed beta শুধু আমন্ত্রিতদের জন্য।
 
    </blockquote>
    </details>
@@ -1163,44 +1584,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Apache JMeter.** Apache JMeter is a free, open-source, 100% Java tool from the Apache Software Foundation, built to load test applications and measure their performance.
+   **সঠিক উত্তর: (B) Apache JMeter।** অনেক user একসাথে এলে system কেমন চলে, তা নকল user দিয়ে মাপার জন্যই JMeter ব্যবহার হয়।
 
-   *Load testing* checks how a system behaves when many users use it at the same time. For example: can the bank's internet banking site handle 10,000 people logging in on salary day, and how fast does each page load then? Load testing is one kind of *performance testing*, which is non-functional testing (it checks *how well* the system works, not *what* it does).
+   **আগে বেসিকটা বুঝি**
 
-   **How JMeter works:** you build a *test plan*. A **Thread Group** sets the number of virtual users (each thread acts like one user), how fast they start (ramp-up time), and how many times they repeat. **Samplers** send the actual requests (HTTP, FTP, JDBC database queries, LDAP, JMS, SOAP/REST web services, TCP). **Listeners** show results as tables and graphs: response time, throughput (requests per second) and error percentage. JMeter was first written by Stefano Mazzocchi and became a top-level Apache project in 2011. For heavy loads, it can run without the GUI (command-line mode) and in distributed mode across many machines.
+   **Load** মানে চাপ। **Load testing** মানে প্রত্যাশিত সংখ্যক user একসাথে এলে software কত দ্রুত ও ঠিকভাবে সাড়া দেয়, তা দেখা। যেমন বেতনের দিনে 10,000 জন একসাথে internet banking-এ ঢুকলে কী হবে?
 
-   Why the other options are wrong:
-   - **A) SonarQube** – a static code analysis tool (by SonarSource). It reads source code without running it and reports bugs, code smells, security weaknesses, duplication and test coverage. It measures code quality, not load.
-   - **C) JUnit** – a unit testing framework for Java. Developers write small tests for single methods or classes (`@Test`, `assertEquals`).
-   - **D) Selenium** – a tool for automating web browsers. It is mainly used for functional and regression testing of web user interfaces (clicking buttons, filling forms) in Chrome, Firefox and others. It is not designed to create heavy load.
+   পরীক্ষার জন্য 10,000 জন মানুষ জোগাড় করা যায় না। তাই একটি tool লাগে, যা নিজেই হাজার হাজার **নকল user** হয়ে request পাঠায় আর সময় মাপে।
 
-   **Remember for the exam**
+   JMeter-এ এই তিনটি অংশ থাকে:
 
-   | Tool | Main use |
+   - **Thread Group**: কতজন নকল user, কত সময়ে শুরু করবে, কতবার করবে। একটি thread = একজন user।
+   - **Sampler**: কী request পাঠাবে, যেমন HTTP, FTP বা JDBC (database)।
+   - **Listener**: ফল দেখায় table বা graph-এ, যেমন response time ও error।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্ন "load testing"-এর tool চায়।
+   - ধাপ ২: চারটি অপশনের কাজ আলাদা করি: code পড়া (SonarQube), চাপ দেওয়া (JMeter), function পরীক্ষা (JUnit), browser চালানো (Selenium)।
+   - ধাপ ৩: চাপ দেওয়ার tool **Apache JMeter**। এটি Java-তে লেখা, open source, Apache Software Foundation-এর।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) SonarQube code না চালিয়ে শুধু পড়ে bug, নিরাপত্তার ফাঁক ও খারাপ লেখা ধরে। একে static code analysis বলে।
+   - (C) JUnit দিয়ে Java-র একটি method বা class পরীক্ষা করা হয় (unit testing)।
+   - (D) Selenium নিজে থেকে browser চালায়: button চাপে, form ভরে। এটি web UI-এর functional ও regression testing-এর জন্য।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | কাজ | Tool |
    |---|---|
-   | Apache JMeter, LoadRunner (Micro Focus/OpenText), Gatling, k6, Locust, NeoLoad, BlazeMeter | Load / performance testing |
-   | Selenium, Cypress, Playwright, Katalon, UFT (QTP) | Web UI / functional test automation |
-   | Appium | Mobile app test automation |
-   | JUnit, TestNG (Java), NUnit (.NET), pytest (Python), Jest (JavaScript) | Unit testing |
-   | Mockito | Mock objects for Java unit tests |
-   | SonarQube, PMD, Checkstyle, ESLint | Static code analysis |
-   | Postman, SoapUI | API testing |
-   | Cucumber | BDD (behaviour-driven development) using Gherkin "Given-When-Then" |
-   | Jira, Bugzilla | Bug tracking / test management |
-   | Jenkins, GitHub Actions | CI/CD (runs the tests automatically) |
+   | Load / performance testing | **JMeter**, LoadRunner, Gatling, k6, Locust |
+   | Web UI automation | Selenium, Cypress, Playwright |
+   | Mobile app automation | Appium |
+   | Unit testing | JUnit, TestNG (Java), NUnit (.NET), pytest (Python) |
+   | Static code analysis | SonarQube, PMD, Checkstyle |
+   | API testing | Postman, SoapUI |
 
-   | Performance test type | What it checks |
-   |---|---|
-   | Load testing | Behaviour under expected normal and peak load |
-   | Stress testing | Behaviour beyond the limit, to find the breaking point and how it recovers |
-   | Spike testing | Sudden, sharp increase in users |
-   | Endurance (soak) testing | Long run at normal load to find memory leaks |
-   | Volume testing | Very large amounts of data |
-   | Scalability testing | How well the system grows when resources or users are added |
-
-   - Key performance metrics: response time, throughput, latency, error rate, CPU and memory use.
-   - JMeter test plans are saved as `.jmx` files.
-   - Trap: JMeter can test some functional behaviour too, but in MCQs it is always the "load testing" answer.
+   - Load = প্রত্যাশিত চাপ। Stress = সীমার বেশি চাপ। Spike = হঠাৎ চাপ। Soak (endurance) = অনেকক্ষণ ধরে স্বাভাবিক চাপ, memory leak ধরতে।
+   - মাপা হয়: response time, throughput (প্রতি সেকেন্ডে কত request), error rate।
 
    </blockquote>
    </details>
@@ -1219,21 +1641,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Incident register.** An incident register (also called an incident log) is the record where an IT team writes down every incident and how it was solved.
+   **সঠিক উত্তর: (C) Incident register।** IT সেবায় কী সমস্যা হলো আর কীভাবে সমাধান হলো, তা যে খাতায় বা list-এ লেখা থাকে সেটিই incident register।
 
-   An *incident* is any unplanned break or drop in an IT service — for example a server going down or a user unable to log in. In IT service management (ITIL), every incident is first *logged*. The register keeps the incident number, date and time, who reported it, the category and priority, who handled it, the steps taken, the resolution notes and the closing time. This record helps the team track open problems, meet service time limits (SLAs) and find repeated faults later.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **A) Purchase requisition** – a form that asks for permission to buy goods or services.
-   - **B) User manual** – a guide that teaches users how to use a system.
-   - **D) Attendance sheet** – records which staff were present.
+   **Incident** মানে অনাকাঙ্ক্ষিত ঘটনা, যাতে কোনো IT সেবা বন্ধ হয় বা খারাপ চলে। যেমন server বন্ধ হয়ে গেল, printer কাজ করছে না, কেউ login করতে পারছেন না।
 
-   **Remember for the exam:**
-   - ITIL incident flow: identification → logging → categorization → prioritization → diagnosis → escalation → resolution → closure.
-   - **Incident** = an unplanned interruption; the goal is to restore service quickly.
-   - **Problem** = the root cause behind one or more incidents; problem management finds and removes it.
-   - **Change register / change log** = records approved changes to systems.
-   - **Service desk** = the single point of contact where users report incidents.
+   **Register** মানে নথিভুক্ত করার খাতা। **Resolution** মানে সমাধান।
+
+   একটি incident register দেখতে এমন হতে পারে:
+
+   | নম্বর | সময় | কী হয়েছে | গুরুত্ব | কে দেখেছেন | সমাধান |
+   |---|---|---|---|---|---|
+   | 101 | 10:05 | Server বন্ধ | High | রহিম | Power supply বদলানো |
+   | 102 | 11:30 | Login হচ্ছে না | Medium | করিম | Password reset |
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে দুটি জিনিস লেখা থাকার কথা: "IT incidents" আর "their resolutions"।
+   - ধাপ ২: উপরের table-এ দুটিই আছে: কী হয়েছে আর কীভাবে ঠিক হলো।
+   - ধাপ ৩: তাই উত্তর **incident register** (একে incident log-ও বলে)। পরে একই সমস্যা আবার হলে এই খাতা দেখে দ্রুত সমাধান করা যায়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Purchase requisition হলো কিছু কেনার অনুমতি চাওয়ার form।
+   - (B) User manual হলো system কীভাবে ব্যবহার করতে হয় তার নির্দেশিকা।
+   - (D) Attendance sheet-এ থাকে কর্মীদের হাজিরা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ITIL হলো IT সেবা পরিচালনার প্রচলিত নিয়মাবলি। এতে incident-এর ধাপ: identification → logging → categorization → prioritization → diagnosis → escalation → resolution → closure।
+   - **Incident** = সেবায় বাধা; লক্ষ্য দ্রুত সেবা চালু করা।
+   - **Problem** = এক বা একাধিক incident-এর পেছনের মূল কারণ; লক্ষ্য কারণটি দূর করা।
+   - **Change log** = system-এ কী কী অনুমোদিত পরিবর্তন হলো তার হিসাব।
+   - **Service desk** = যেখানে user সমস্যা জানান।
 
    </blockquote>
    </details>
@@ -1250,26 +1691,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Adaptive.** Adaptive maintenance changes software so it keeps working when its outside environment changes — and a new government or bank regulation is such a change.
+   **সঠিক উত্তর: (B) Adaptive।** নিয়ম বদলেছে বাইরে থেকে, আর software-কে সেই নতুন নিয়মের সাথে মানিয়ে নিতে হচ্ছে। মানিয়ে নেওয়াই adaptive maintenance।
 
-   *Software maintenance* means changing software after it has been delivered. When a regulator (for example the central bank) brings in a new rule, the bank's software must be modified to follow it, even though nothing was "broken". Changing the system to fit new laws, business rules, government policy, a new operating system or new hardware is called adaptive maintenance.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **A) Corrective** – fixes bugs and errors found by users.
-   - **C) Perfective** – adds new features or improves performance and usability because users asked for it.
-   - **D) Preventive** – restructures or documents the code to stop future problems (for example reducing complexity).
+   **Software maintenance** মানে software চালু হওয়ার **পরে** তাতে পরিবর্তন করা। কেন পরিবর্তন করছি, তার উপর ভিত্তি করে চার ধরন:
 
-   **Remember for the exam:**
-
-   | Type | Trigger | Example |
+   | ধরন | কেন করা হয় | Bank-এর উদাহরণ |
    |---|---|---|
-   | Corrective | A fault or bug | Fixing a wrong interest calculation |
-   | Adaptive | Change in environment (OS, hardware, law, policy) | New tax rule, moving to a new OS |
-   | Perfective | User wants improvement | Faster reports, a new screen |
-   | Preventive | Avoid future failure | Code refactoring, updating documentation |
+   | Corrective | ভুল ঠিক করতে | সুদের হিসাব ভুল আসছিল |
+   | **Adaptive** | চারপাশ বদলেছে, মানিয়ে নিতে | নতুন tax-এর নিয়ম, নতুন operating system |
+   | Perfective | আরও ভালো করতে | Report দ্রুত করা, নতুন পর্দা |
+   | Preventive | ভবিষ্যতের সমস্যা ঠেকাতে | এলোমেলো code গুছিয়ে লেখা |
 
-   - Swanson first gave three types (corrective, adaptive, perfective); preventive was added later.
-   - Perfective maintenance usually takes the biggest share of maintenance effort.
+   **Adapt** মানেই মানিয়ে নেওয়া। চারপাশ (environment) বলতে শুধু hardware বা operating system নয়, আইন আর সরকারি নিয়মও।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Software-এ কি কোনো ভুল ছিল? না। তাই corrective নয়।
+   - ধাপ ২: User কি আরও ভালো কিছু চেয়েছেন? না। তাই perfective নয়।
+   - ধাপ ৩: ভবিষ্যতের সমস্যা ঠেকানো হচ্ছে? না। তাই preventive নয়।
+   - ধাপ ৪: "new **regulatory requirement**" মানে নিয়ন্ত্রক সংস্থার (যেমন Bangladesh Bank) নতুন নিয়ম। বাইরের পরিবেশ বদলেছে, তাই **adaptive**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Corrective = user বা tester যে bug পেয়েছেন, তা ঠিক করা।
+   - (C) Perfective = নতুন সুবিধা যোগ করা বা গতি ও ব্যবহারের সুবিধা বাড়ানো।
+   - (D) Preventive = এখন সমস্যা নেই, তবু code গুছিয়ে রাখা, যেন পরে সমস্যা না হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - আইন, নীতি, OS, hardware, database বদল → **adaptive**।
+   - Swanson প্রথমে তিনটি ধরন দেন: corrective, adaptive, perfective। Preventive পরে যোগ হয়।
+   - বইয়ের হিসাবে সবচেয়ে বেশি কাজ লাগে **perfective**-এ (পুরোনো জরিপে প্রায় 50 থেকে 60%)।
 
    </blockquote>
    </details>
@@ -1286,23 +1740,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Requirements analysis.** The requirements analysis phase is where the team finds out what users need and what the system must do.
+   **সঠিক উত্তর: (a) Requirements analysis।** User কী চান আর system-কে কী করতে হবে, তা খুঁজে লিখে ফেলার ধাপটিই requirements analysis।
 
-   In this phase, analysts talk to the customer and users through interviews, questionnaires, meetings and observation. They write down the *functional requirements* (what the system must do, such as "transfer money") and the *non-functional requirements* (how well it must do it, such as speed and security). The result is a document called the **SRS (Software Requirements Specification)**. Every later phase — design, coding and testing — is based on this document.
+   **আগে বেসিকটা বুঝি**
 
-   ![SDLC stages: Planning, Defining, Designing, Building, Testing, Deployment](images/software-engineering-sdlc-stages.webp)
-   *Figure: The stages of the Software Development Life Cycle. Source: GeeksforGeeks.*
+   **SDLC** = Software Development Life Cycle, মানে software তৈরির শুরু থেকে শেষ পর্যন্ত ধাপগুলো। বাড়ি বানানোর সাথে মিলিয়ে দেখুন:
 
-   Why the other options are wrong:
-   - **(b) Coding** – programmers write the program from the design; requirements are already fixed.
-   - **(c) Deployment** – the finished software is installed for users.
-   - **(d) Maintenance** – the software is corrected and improved after release.
+   | SDLC-এর ধাপ | বাড়ি বানানোয় | কী পাওয়া যায় |
+   |---|---|---|
+   | Requirements analysis | মালিক কয়টি ঘর চান, জানা | SRS |
+   | Design | নকশা আঁকা | Design document |
+   | Coding | ইট গাঁথা | Source code |
+   | Testing | সব ঠিক আছে কি না দেখা | Test report |
+   | Deployment | মালিক উঠলেন | চালু system |
+   | Maintenance | মেরামত | নতুন version |
 
-   **Remember for the exam:**
-   - SDLC order: Planning/feasibility → Requirements analysis → Design → Coding → Testing → Deployment → Maintenance.
-   - Output of each phase: Feasibility report → **SRS** → Design document (SDD) → Source code → Test report → Installed system.
-   - Requirement elicitation techniques: interview, brainstorming, questionnaire, JAD session, prototyping, use cases.
-   - Errors made in the requirements phase are the most costly to fix later.
+   **Requirement** মানে চাহিদা। এটি দুই রকম:
+
+   - **Functional**: system কী করবে, যেমন "টাকা পাঠানো যাবে"।
+   - **Non-functional**: কত ভালোভাবে করবে, যেমন "3 সেকেন্ডের মধ্যে" বা "নিরাপদে"।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: "identifies user needs" → user-এর সাথে কথা বলে চাহিদা জানা। এটি বাড়ির মালিককে জিজ্ঞাসা করার মতো, একদম শুরুর কাজ।
+   - ধাপ ২: "system requirements" → চাহিদাগুলো লিখে ফেলা। লেখা document-এর নাম **SRS (Software Requirements Specification)**।
+   - ধাপ ৩: দুটি কাজই হয় **requirements analysis** ধাপে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Coding-এ design দেখে program লেখা হয়। চাহিদা তার আগেই ঠিক হয়ে যায়।
+   - (c) Deployment-এ তৈরি software user-এর জন্য চালু করা হয়।
+   - (d) Maintenance-এ চালু software-এর ভুল ঠিক করা ও উন্নতি করা হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ক্রম: Planning → **Requirements** → Design → Coding → Testing → Deployment → Maintenance।
+   - Requirements ধাপের output = **SRS**। পরের সব ধাপ এর উপর দাঁড়ায়।
+   - চাহিদা জানার উপায়: interview, questionnaire, brainstorming, observation, prototyping।
+   - এই ধাপের ভুল যত দেরিতে ধরা পড়ে, ঠিক করতে তত বেশি খরচ হয়।
 
    </blockquote>
    </details>
@@ -1319,29 +1794,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Sprint.** In Scrum, a sprint is a fixed-length time box, usually one to four weeks, in which the team builds a usable piece of the product called an *increment*.
+   **সঠিক উত্তর: (b) Sprint।** Scrum-এ নির্দিষ্ট মাপের যে ছোট সময়ে দল ব্যবহারযোগ্য একটি অংশ বানিয়ে ফেলে, তার নাম sprint।
 
-   *Scrum* is an Agile framework that delivers software in short cycles. Before a sprint starts, the team picks items from the product backlog in *sprint planning*. During the sprint the team works on them and meets every day for a 15-minute *daily scrum*. At the end, the team shows the work in the *sprint review* and discusses how to improve in the *sprint retrospective*. Then the next sprint starts right away.
+   **আগে বেসিকটা বুঝি**
 
-   ![Scrum cycle: product backlog, sprint planning, sprint backlog, a 1-4 week sprint with a 24-hour daily scrum loop, producing a tested product increment](images/software-engineering-scrum-sprint-cycle.webp)
-   *Figure: The Scrum sprint cycle. Source: GeeksforGeeks.*
+   **Scrum** হলো কাজ ছোট ছোট ভাগে করে software বানানোর একটি পদ্ধতি। প্রশ্নের তিনটি শব্দ আগে বুঝি:
 
-   Why the other options are wrong:
-   - **(a) Backlog** – a list of work items, not a time period.
-   - **(c) Epic** – a large user story that is split into smaller stories.
-   - **(d) Burndown** – a chart that shows how much work is left in the sprint.
+   - **Iteration** = একই চক্র বারবার করা: পরিকল্পনা, বানানো, দেখানো, আবার পরিকল্পনা।
+   - **Fixed-length** = সময় আগে থেকে ঠিক করা, যেমন 2 সপ্তাহ। কাজ শেষ না হলেও সময় বাড়ে না।
+   - **Increment** = এই চক্রে যোগ হওয়া নতুন অংশ, যা সত্যিই ব্যবহার করা যায়।
 
-   **Remember for the exam:**
+   ![Scrum চক্র: product backlog থেকে sprint planning, sprint backlog, তারপর 1 থেকে 4 সপ্তাহের sprint, প্রতিদিন daily scrum, শেষে increment](images/software-engineering-scrum-sprint-cycle.webp)
+   *মাঝের বড় চক্রটি একটি sprint, শেষে বের হয় increment। ছবি: GeeksforGeeks।*
 
-   | Scrum term | Meaning |
-   |---|---|
-   | Product Owner | Owns and orders the product backlog |
-   | Scrum Master | Coach; removes blockers; protects the process |
-   | Developers / team | Build the increment |
-   | Product backlog | Ordered list of all wanted features |
-   | Sprint backlog | Items chosen for the current sprint + plan |
-   | Daily scrum | 15-minute daily meeting |
-   | Increment | Usable output that meets the "Definition of Done" |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে "fixed-length iteration" → একটি **সময়কাল** খুঁজছি, কোনো list বা chart নয়।
+   - ধাপ ২: "produces a potentially shippable increment" → সময় শেষে user-কে দেওয়ার মতো একটি অংশ তৈরি হয়।
+   - ধাপ ৩: Scrum-এ এই সময়কালের নাম **sprint**। দৈর্ঘ্য এক মাস বা তার কম, সাধারণত 1 থেকে 4 সপ্তাহ।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Backlog হলো কাজের **তালিকা**, সময়কাল নয়।
+   - (c) Epic হলো একটি বড় user story (user-এর চাহিদার ছোট বর্ণনা), যাকে পরে ছোট ছোট story-তে ভাঙা হয়।
+   - (d) Burndown হলো একটি **chart**, যা দেখায় আর কত কাজ বাকি।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Product Owner** product backlog-এর ক্রম ঠিক করেন। **Scrum Master** Scrum ঠিকমতো চলতে সাহায্য করেন। **Developers** increment বানান।
+   - **Product backlog** = সব চাওয়ার তালিকা। **Sprint backlog** = এই sprint-এর জন্য বাছা কাজ ও পরিকল্পনা।
+   - Sprint-এর ভেতরে হয়: sprint planning, daily scrum (15 মিনিট), sprint review, sprint retrospective।
+   - একটি sprint শেষ হলেই পরেরটি শুরু হয়।
+   - Increment গণ্য হয় "**Definition of Done**" পূরণ হলে।
 
    </blockquote>
    </details>
@@ -1358,20 +1842,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Agile.** The Agile model builds software in short iterations and asks the customer for feedback at the end of each one.
+   **সঠিক উত্তর: (b) Agile।** ছোট ছোট চক্রে কাজ করা আর প্রতি চক্রে customer-এর মতামত নেওয়াই Agile-এর মূল কথা।
 
-   An *iteration* is a short cycle (often 1–4 weeks) in which the team plans, builds and tests a small working part of the software. After each iteration the customer sees the working part and gives comments. The team uses this feedback to change the plan for the next iteration. So requirement changes are welcome even late in the project.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **(a) Waterfall** – a linear model. Each phase finishes before the next, and the customer usually sees the product only at the end.
-   - **(c) Big bang** – almost no planning; all the effort goes into coding and the whole product appears at once.
-   - **(d) Pure maintenance** – not a development model; it only changes existing software.
+   **Iteration** মানে একটি ছোট কাজের চক্র, সাধারণত 1 থেকে 4 সপ্তাহ। প্রতি চক্রে দল একটু পরিকল্পনা করে, একটু বানায়, একটু পরীক্ষা করে, তারপর customer-কে দেখায়।
 
-   **Remember for the exam:**
-   - Agile Manifesto (2001) has 4 values: individuals and interactions over processes and tools; working software over comprehensive documentation; customer collaboration over contract negotiation; responding to change over following a plan.
-   - It also has 12 principles.
-   - Popular Agile methods: Scrum, Extreme Programming (XP), Kanban, Feature Driven Development (FDD), DSDM, Crystal.
-   - XP practices: pair programming, test-driven development, continuous integration, small releases.
+   **Feedback** মানে দেখার পর customer-এর মতামত: "এটা ভালো, কিন্তু button-টা বড় করুন।"
+
+   রান্নার সাথে মেলান। একজন রাঁধুনি রান্নার মাঝে মাঝে চেখে লবণ ঠিক করেন, এটি **Agile**। আরেকজন সব রান্না শেষ করে একবারে পরিবেশন করেন, তখন লবণ বেশি হলে আর উপায় নেই, এটি **Waterfall**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: "short iterations" → ছোট চক্রে কাজ। Waterfall-এ চক্র নেই, সোজা একটি লাইন।
+   - ধাপ ২: "frequent feedback" → বারবার মতামত। এর জন্য customer-কে বারবার চলমান software দেখাতে হয়।
+   - ধাপ ৩: দুটিই আছে **Agile**-এ। তাই শেষ দিকেও চাহিদা বদলালে পরের iteration-এ তা যোগ করা যায়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Waterfall-এ একটি ধাপ শেষ করে পরের ধাপে যাওয়া হয়। Customer software দেখেন প্রায় শেষে।
+   - (c) Big bang-এ পরিকল্পনা প্রায় থাকে না। সব শক্তি coding-এ যায়, আর পুরো product একবারে বের হয়।
+   - (d) Pure maintenance কোনো development model নয়, শুধু আগের software ঠিকঠাক রাখা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Agile Manifesto** (2001)-এ আছে 4টি value ও 12টি principle।
+   - চার value: individuals and interactions, working software, customer collaboration, responding to change।
+   - Agile পদ্ধতি: Scrum, Extreme Programming (XP), Kanban, FDD, DSDM, Crystal।
+   - XP-র চর্চা: pair programming (দুজন একসাথে code), test-driven development, continuous integration, small releases।
 
    </blockquote>
    </details>
@@ -1388,25 +1886,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Waterfall.** The waterfall model is also called the *linear sequential model* (or classic life cycle) because its phases run one after another in a straight line.
+   **সঠিক উত্তর: (c) Waterfall।** এর ধাপগুলো একটির পর একটি সোজা লাইনে চলে, তাই এর আরেক নাম linear sequential model।
 
-   In waterfall, the team finishes one phase completely — requirements, then design, then coding, then testing, then deployment and maintenance — and only then moves to the next. The output of one phase is the input of the next, like water falling down steps. Going back to an earlier phase is hard and costly, so the model works best when requirements are clear and fixed.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **(a) Agile** – iterative and incremental; it repeats short cycles instead of one straight line.
-   - **(b) Spiral** – iterative, with *risk analysis* in every loop (proposed by Barry Boehm).
-   - **(d) V-Model** – an extension of waterfall where each development phase has a matching testing phase (Verification and Validation model). It is sequential too, but it is not the name "linear sequential model".
+   নামটি ভাঙলেই উত্তর পাওয়া যায়:
 
-   **Remember for the exam:**
+   - **Linear** = সরল রেখার মতো, ঘুরে আসা নেই।
+   - **Sequential** = পরপর, একটি শেষ হলে আরেকটি শুরু।
 
-   | Model | Other name / key idea |
+   **Waterfall** মানে জলপ্রপাত। পানি উপর থেকে সিঁড়ির মতো ধাপে ধাপে নিচে নামে, কিন্তু নিজে থেকে উপরে ওঠে না। Waterfall model-ও তাই: Requirements → Design → Coding → Testing → Deployment → Maintenance। এক ধাপের ফল পরের ধাপের শুরু।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: কোন model-এ কাজ ঘুরে ঘুরে হয়? Agile আর Spiral-এ। এগুলো linear নয়, বাদ।
+   - ধাপ ২: বাকি V-Model আর Waterfall, দুটিই sequential। কিন্তু V-Model-এর পরিচয় হলো প্রতিটি development ধাপের সাথে একটি testing ধাপ জোড়া থাকা।
+   - ধাপ ৩: "Linear sequential model" নামটি **waterfall**-এর জন্যই ব্যবহার হয়। আরেক নাম classic life cycle।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Agile ছোট ছোট চক্রে বারবার কাজ করে।
+   - (b) Spiral-ও চক্রাকারে চলে, আর প্রতি চক্রে **risk analysis** (ঝুঁকি বিচার) হয়। প্রস্তাব করেন Barry Boehm।
+   - (d) V-Model হলো waterfall-এর বর্ধিত রূপ, নাম Verification and Validation model।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Model | চেনার উপায় |
    |---|---|
-   | Waterfall | Linear sequential, classic life cycle (Winston Royce, 1970) |
-   | V-Model | Verification and Validation model |
-   | Spiral | Risk-driven, meta-model (Boehm) |
-   | Prototyping | Build a quick model when requirements are unclear |
-   | RAD | Rapid Application Development, very short cycle (60–90 days) |
-   | Incremental | Delivers the product in parts (increments) |
+   | Waterfall | Linear sequential, classic life cycle |
+   | V-Model | প্রতি ধাপের সাথে testing ধাপ |
+   | Spiral | Risk-driven (Boehm) |
+   | Prototyping | চাহিদা অস্পষ্ট হলে আগে নমুনা বানানো |
+   | RAD | খুব কম সময়, প্রায় 60 থেকে 90 দিন |
+   | Incremental | ভাগে ভাগে product দেওয়া |
+
+   - Waterfall-এর উৎস ধরা হয় Winston Royce-এর 1970 সালের paper-কে, যদিও সেখানে "waterfall" শব্দটি নেই।
+   - Waterfall ভালো, যখন চাহিদা পরিষ্কার ও স্থির।
 
    </blockquote>
    </details>
@@ -1423,25 +1938,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Iterative development and customer collaboration.** Agile builds software in small repeated cycles and keeps the customer involved all the time.
+   **সঠিক উত্তর: (c) Iterative development and customer collaboration।** Agile ছোট চক্রে বারবার বানায়, আর পুরো সময় customer-কে সাথে রাখে।
 
-   The Agile Manifesto, written in 2001, gives four values. Each value says the left item is valued more than the right one:
-   - Individuals and interactions **over** processes and tools.
-   - Working software **over** comprehensive documentation.
-   - Customer collaboration **over** contract negotiation.
-   - Responding to change **over** following a plan.
+   **আগে বেসিকটা বুঝি**
 
-   So Agile teams build a small working part, show it to the customer, take feedback and improve it in the next cycle. This is exactly "iterative development and customer collaboration".
+   - **Iterative development** = একবারে সব না বানিয়ে ছোট একটি অংশ বানানো, দেখানো, শোধরানো, তারপর পরের অংশ।
+   - **Customer collaboration** = customer-কে শুধু শুরুতে নয়, সব সময় সাথে নিয়ে কাজ করা।
 
-   Why the other options are wrong:
-   - **(a)** says documentation is more important than working software — Agile says the reverse.
-   - **(b)** says following a plan is more important than responding to change — again the reverse.
-   - **(d)** contract negotiation as the main goal — Agile prefers customer collaboration over contract negotiation.
+   2001 সালে **Agile Manifesto** নামে একটি ছোট ঘোষণা লেখা হয়। এতে চারটি value আছে। "**over**" মানে বামেরটি ডানেরটির চেয়ে বেশি গুরুত্ব পায় (ডানেরটি একেবারে বাতিল নয়):
 
-   **Remember for the exam:**
-   - 4 values and 12 principles in the Agile Manifesto.
-   - Key principles: satisfy the customer by early and continuous delivery; welcome changing requirements even late; deliver working software frequently (weeks, not months); business people and developers work together daily; working software is the main measure of progress; face-to-face talk is the best way to share information.
-   - A trick question often flips one value (e.g. "plan over change") — the flipped version is always wrong.
+   | বেশি গুরুত্ব | over | কম গুরুত্ব |
+   |---|---|---|
+   | Individuals and interactions | > | Processes and tools |
+   | **Working software** | > | Comprehensive documentation |
+   | **Customer collaboration** | > | Contract negotiation |
+   | **Responding to change** | > | Following a plan |
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: অপশন (a) বলছে documentation > working software। Table-এ উল্টো।
+   - ধাপ ২: অপশন (b) বলছে plan > change। এটিও উল্টো।
+   - ধাপ ৩: অপশন (d) বলছে contract-ই প্রধান। Table-এ customer collaboration উপরে।
+   - ধাপ ৪: শুধু (c) table-এর সাথে মেলে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Agile-এ চলমান software-ই বড় কথা, মোটা document নয়।
+   - (b) Agile-এ পরিবর্তন মেনে নেওয়া plan আঁকড়ে থাকার চেয়ে জরুরি।
+   - (d) Contract নিয়ে দর-কষাকষি Agile-এর প্রধান লক্ষ্য নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Agile Manifesto: **4 values, 12 principles**, সাল 2001।
+   - কিছু principle: তাড়াতাড়ি ও বারবার কাজের software দেওয়া, শেষ দিকেও পরিবর্তন মেনে নেওয়া, ব্যবসার লোক ও developer প্রতিদিন একসাথে কাজ করা, মুখোমুখি কথা বলা।
+   - অগ্রগতির প্রধান মাপ হলো **working software**।
+   - ফাঁদ: প্রশ্নে প্রায়ই একটি value উল্টে দেওয়া থাকে, যেমন "plan over change"।
 
    </blockquote>
    </details>
@@ -1458,26 +1989,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) A fixed-length period to develop a product increment.** A sprint is a time box of one month or less (usually 1–4 weeks) in which the Scrum team builds a usable increment of the product.
+   **সঠিক উত্তর: (b) A fixed-length period to develop a product increment।** Sprint হলো একটি বাঁধা সময়, যার শেষে product-এর একটি নতুন ব্যবহারযোগ্য অংশ পাওয়া যায়।
 
-   *Scrum* is an Agile framework that splits the work into these sprints. The length is fixed: it is not extended when work is late; unfinished items simply go back to the backlog. Each sprint contains sprint planning, daily scrums, the development work, the sprint review and the sprint retrospective. A new sprint starts as soon as the previous one ends.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **(a) A daily meeting for review and planning** – that is the *Daily Scrum* (daily stand-up), a 15-minute meeting inside the sprint.
-   - **(c) A self-organizing team responsible for development** – that is the *Scrum team* (developers), not a sprint.
-   - **(d) A list of tasks to be completed** – that is the *backlog* (product backlog or sprint backlog).
+   Sprint শব্দের অর্থ অল্প দূরত্বের জোরে দৌড়। **Scrum** পদ্ধতিতে লম্বা project-কে এমন অনেক ছোট দৌড়ে ভাগ করা হয়। প্রতিটির সময় আগে থেকে বাঁধা, এক মাস বা তার কম।
 
-   **Remember for the exam:**
+   ধরুন 2 সপ্তাহের sprint। একটি sprint-এর ভেতরটা এমন:
 
-   | Scrum event | Time box (for a one-month sprint) | Purpose |
+   ![2 সপ্তাহের একটি sprint-এর সময়রেখা: শুরুতে planning, প্রতিদিন daily scrum, শেষে review ও retrospective, ফলাফল increment](images/software-engineering-sprint-timeline-0040.svg)
+   *পুরো নীল বাক্সটিই sprint। Daily scrum তার ভেতরের ছোট একটি সভা মাত্র।*
+
+   **Increment** মানে এই sprint-এ যোগ হওয়া কাজের অংশ, যেমন "login" সুবিধাটি তৈরি ও পরীক্ষিত।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Sprint একটি সময়কাল, তাই উত্তরে "period" ধরনের শব্দ থাকবে।
+   - ধাপ ২: সময়টি বাঁধা, তাই "fixed-length"। কাজ শেষ না হলে সময় বাড়ে না, বাকি কাজ product backlog-এ ফেরত যায়।
+   - ধাপ ৩: শেষে নতুন অংশ পাওয়া যায়, তাই "product increment"। তিনটিই আছে অপশন **(b)**-তে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) এটি **Daily Scrum**-এর কাছাকাছি: sprint-এর ভেতরে প্রতিদিন 15 মিনিটের সভা।
+   - (c) এটি **Scrum Team**-এর বর্ণনা, মানে কাজ করার মানুষজন।
+   - (d) এটি **backlog**, মানে কাজের তালিকা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Scrum event | সর্বোচ্চ সময় (এক মাসের sprint-এ) | কেন |
    |---|---|---|
-   | Sprint planning | Up to 8 hours | Choose the work and make a plan |
-   | Daily scrum | 15 minutes | Check progress, adapt the plan |
-   | Sprint review | Up to 4 hours | Show the increment to stakeholders |
-   | Sprint retrospective | Up to 3 hours | Improve the way the team works |
+   | Sprint planning | 8 ঘণ্টা | কী কাজ হবে ঠিক করা |
+   | Daily scrum | 15 মিনিট | অগ্রগতি দেখা |
+   | Sprint review | 4 ঘণ্টা | তৈরি অংশ দেখানো |
+   | Sprint retrospective | 3 ঘণ্টা | কাজের ধরন আরও ভালো করা |
 
-   - Three Scrum artifacts: product backlog, sprint backlog, increment.
-   - Three roles: Product Owner, Scrum Master, Developers.
+   - তিন artifact: product backlog, sprint backlog, increment।
+   - তিন দায়িত্ব: Product Owner, Scrum Master, Developers।
+   - Sprint বাতিল করতে পারেন শুধু **Product Owner**।
 
    </blockquote>
    </details>
@@ -1488,27 +2036,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Model answer: Agile delivers working software in short cycles and welcomes changing requirements, while Waterfall finishes each phase fully before the next starts, so late changes are hard and costly.**
+   **সঠিক উত্তর: Agile-এ ছোট ছোট ভাগে চলমান software পাওয়া যায় আর মাঝপথে চাহিদা বদলানো সহজ; Waterfall-এ দুটিই কঠিন।**
 
-   The *Waterfall model* is a straight-line process: requirements, design, development, testing, deployment, maintenance. Each phase must be complete before the next begins, and the customer usually sees the product only near the end.
+   **আগে বেসিকটা বুঝি**
 
-   ![Waterfall model phases from requirements down to maintenance, each flowing into the next](images/software-engineering-waterfall-model-phases.webp)
-   *Figure: Phases of the Waterfall model. Source: GeeksforGeeks.*
+   **Methodology** মানে software বানানোর কাজটা কীভাবে সাজানো হবে, তার পদ্ধতি।
 
-   *Agile* splits the work into short iterations called *sprints* (often 1 to 4 weeks). Every sprint plans, builds, tests and shows a small working piece of the software to the customer.
+   - **Waterfall**: একটি ধাপ পুরো শেষ করে পরের ধাপে যাওয়া। Requirements → Design → Coding → Testing → Deployment → Maintenance। Customer চলমান software দেখেন প্রায় শেষে।
+   - **Agile**: কাজকে 1 থেকে 4 সপ্তাহের ছোট চক্রে (**sprint** বা iteration) ভাগ করা। প্রতিটি চক্রে একটু পরিকল্পনা, একটু বানানো, একটু পরীক্ষা, তারপর customer-কে দেখানো।
 
-   Main advantages of Agile over Waterfall:
-   - **Flexible to change:** a new requirement can be added in the next sprint; in Waterfall it may mean redoing design and code.
-   - **Early and frequent delivery:** the customer gets usable features early, not only at the end.
-   - **Continuous customer feedback:** mistakes in understanding are found after one sprint, not after months.
-   - **Lower risk:** testing happens in every sprint, so defects are caught early and cheaply.
-   - **Better teamwork:** daily stand-up meetings keep the team aligned.
+   ![উপরে Waterfall: customer শুধু শুরু ও শেষে; নিচে Agile: চারটি sprint, প্রতিটির শেষে customer-এর feedback](images/software-engineering-agile-vs-waterfall-feedback-0041.svg)
+   *কমলা তীরগুলো দেখুন: Agile-এ customer প্রতি sprint-এর শেষে মতামত দেন।*
 
-   **Remember for the exam**
-   - Waterfall suits small projects with fixed, clear requirements; Agile suits projects whose requirements may change.
-   - Popular Agile frameworks: Scrum, Kanban, Extreme Programming (XP).
-   - Agile Manifesto (2001) values: individuals and interactions, working software, customer collaboration, responding to change.
-   - Waterfall is also called the *linear sequential* model.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ধরুন কাজ শুরুর তিন মাস পরে customer বললেন, "login-এ OTP লাগবে।" Waterfall-এ তখন হয়তো coding শেষের দিকে, ফিরে গিয়ে SRS, design আর code তিনটিই বদলাতে হবে। Agile-এ এটি পরের sprint-এর কাজ হিসেবে ঢুকে যায়। এখান থেকেই সুবিধাগুলো আসে:
+
+   - **পরিবর্তন সহজ:** নতুন চাহিদা পরের sprint-এ যোগ করা যায়।
+   - **আগে আগে ফল:** customer শুরু থেকেই ব্যবহারযোগ্য অংশ পান।
+   - **নিয়মিত feedback:** বোঝার ভুল এক sprint পরেই ধরা পড়ে, মাসের পর মাস পরে নয়।
+   - **ঝুঁকি কম:** প্রতি sprint-এ testing হয়, তাই bug তাড়াতাড়ি ও কম খরচে ঠিক হয়।
+   - **দলের সমন্বয় ভালো:** প্রতিদিনের ছোট সভায় সবাই জানেন কে কী করছেন।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - এক লাইনে: Waterfall = **linear, fixed**; Agile = **iterative, flexible**।
+   - Waterfall ভালো যখন চাহিদা পরিষ্কার ও স্থির। Agile ভালো যখন চাহিদা বদলাতে পারে।
+   - Agile framework: Scrum, Kanban, Extreme Programming (XP)।
+   - Agile Manifesto (2001)-এর চার value: individuals and interactions, working software, customer collaboration, responding to change।
+   - Waterfall-এর আরেক নাম *linear sequential model*।
 
    </blockquote>
    </details>
@@ -1525,19 +2081,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Lack of client feedback.** In the sequential waterfall model the client sees working software only near the end, so there is very little chance to give feedback during development.
+   **সঠিক উত্তর: (c) Lack of client feedback।** Client চলমান software দেখেন প্রায় শেষে, তাই মাঝপথে মতামত দেওয়ার সুযোগ থাকে না।
 
-   In waterfall, requirements are collected once at the start and then frozen. Design, coding and testing follow one after another. The client is involved in the first phase and then again only at delivery. If the client then finds that something is not what they wanted, it is late and costly to go back. This missing feedback loop is the model's key weakness.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **(a) Lack of documentation** – the opposite is true. Waterfall produces heavy documentation (SRS, design document, test plans) at every phase; this is one of its strengths.
-   - **(b) Overlapping phases** – waterfall phases do *not* overlap; each must finish before the next starts.
-   - **(d) Too many prototypes** – waterfall builds no prototypes; prototypes belong to the prototyping model.
+   **Sequential waterfall model**-এ কাজ একটির পর একটি ধাপে হয়, পেছনে ফেরা নেই:
 
-   **Remember for the exam:**
-   - **Advantages:** simple and easy to understand; clear milestones; strong documentation; good for small projects with fixed, well-understood requirements.
-   - **Disadvantages:** no feedback path / little client involvement; hard to handle requirement changes; testing comes late, so bugs are found late; no working software until the end; high risk for large or unclear projects.
-   - Fix: the *iterative waterfall model* adds feedback paths to earlier phases.
+   | ধাপ | Client কি থাকেন? |
+   |---|---|
+   | Requirements (কী চাই) | হ্যাঁ |
+   | Design (নকশা) | প্রায় না |
+   | Coding | না |
+   | Testing | প্রায় না |
+   | Deployment (হাতে দেওয়া) | হ্যাঁ |
+
+   **Client feedback** মানে কাজ দেখে client-এর মতামত। Table-এ দেখুন, মাঝের লম্বা সময়ে client প্রায় নেই।
+
+   দরজিকে জামার মাপ দিয়ে এলেন, আর তিন মাস পরে একবারে তৈরি জামা পেলেন। মাঝে একবারও গায়ে দিয়ে দেখেননি। ঢিলা হলে তখন আর সহজে ঠিক করা যায় না। Waterfall-এর সমস্যা এটাই।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: "Key **disadvantage**" → waterfall-এর আসল দুর্বলতা খুঁজছি।
+   - ধাপ ২: (a), (b), (d) তিনটিই এমন কথা, যা waterfall-এ ঘটেই না। তাই দুর্বলতা হতে পারে না।
+   - ধাপ ৩: Client শেষে গিয়ে "এটা তো চাইনি" বললে ফেরা কঠিন ও খরচের। তাই উত্তর **lack of client feedback**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Waterfall-এ বরং **অনেক** documentation হয়: SRS, design document, test plan। এটি এর শক্তির দিক।
+   - (b) Waterfall-এ ধাপগুলো একটির উপর আরেকটি পড়ে না। একটি শেষ হলে তবেই পরেরটি।
+   - (d) Prototype মানে আগেভাগে বানানো নমুনা। এটি prototyping model-এর বিষয়, waterfall-এর নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - সুবিধা: সহজে বোঝা যায়, ধাপ ও milestone পরিষ্কার, documentation ভালো, ছোট ও স্থির চাহিদার project-এ উপযুক্ত।
+   - অসুবিধা: feedback কম, পরিবর্তন কঠিন, testing দেরিতে, শেষের আগে চলমান software নেই, বড় ও অস্পষ্ট project-এ ঝুঁকি বেশি।
+   - **Iterative waterfall model**-এ আগের ধাপে ফেরার পথ (feedback path) যোগ করা হয়।
 
    </blockquote>
    </details>
@@ -1554,27 +2132,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) It is inflexible and not suitable for changing requirements.** The waterfall model freezes requirements at the start, so a change later forces the team to go back through every phase.
+   **সঠিক উত্তর: (c) It is inflexible and not suitable for changing requirements।** Waterfall-এ চাহিদা শুরুতেই পাকা করা হয়, তাই পরে বদলাতে গেলে প্রায় সব ধাপ আবার করতে হয়।
 
-   In waterfall, each phase must be fully finished before the next one starts, and there is no easy way back. If the customer asks for a change during coding or testing, the requirement document, the design and the code all have to be redone. This costs time and money. Real projects often have changing requirements, so this rigidity is the model's biggest drawback.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **(a) It is difficult to manage** – actually waterfall is easy to manage, because every phase has clear outputs and milestones.
-   - **(b) It requires too many resources** – not a typical complaint; waterfall is often cheaper to plan than iterative models.
-   - **(d) It lacks proper documentation** – waterfall is document-heavy; documentation is one of its strengths.
+   - **Requirement** = customer software-এর কাছে কী চান।
+   - **Inflexible** = যা সহজে বদলানো যায় না।
+   - **Waterfall model** = একটি ধাপ পুরো শেষ করে পরের ধাপ। যেমন বহুতল ভবন: ভিত্তি, তারপর একতলা, তারপর দোতলা। দশতলায় উঠে ভিত্তি বদলাতে চাইলে নিচ থেকে সব ভাঙতে হবে।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Situation | Best model |
+   ধরুন testing চলছে, তখন customer বললেন, "হিসাব টাকার সাথে dollar-এও দেখাতে হবে।" কী কী করতে হবে?
+
+   - ধাপ ১: SRS (চাহিদার document) আবার লিখতে হবে।
+   - ধাপ ২: Design আর database বদলাতে হবে।
+   - ধাপ ৩: Code বদলে আবার পুরো testing করতে হবে।
+
+   একটি ছোট চাওয়ার জন্য প্রায় সব ধাপে ফিরতে হলো। বাস্তবে চাহিদা প্রায়ই বদলায়, তাই এই **অনমনীয়তাই** সবচেয়ে বড় দুর্বলতা, অপশন **(c)**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Waterfall চালানো বরং সহজ, কারণ প্রতিটি ধাপের শুরু, শেষ আর ফল পরিষ্কার।
+   - (b) বেশি resource লাগা waterfall-এর পরিচিত অভিযোগ নয়।
+   - (d) Waterfall-এ প্রতি ধাপে document তৈরি হয়। Documentation এর শক্তি, দুর্বলতা নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | পরিস্থিতি | উপযুক্ত model |
    |---|---|
-   | Fixed, clear requirements | Waterfall |
-   | Requirements unclear, user must "see" it | Prototyping |
-   | High-risk, large project | Spiral |
-   | Frequent change, fast delivery | Agile |
-   | Testing planned for each phase | V-Model |
-   | Very short schedule with reusable parts | RAD |
+   | চাহিদা পরিষ্কার ও স্থির | Waterfall |
+   | চাহিদা অস্পষ্ট, আগে দেখাতে হবে | Prototyping |
+   | বড় ও ঝুঁকিপূর্ণ project | Spiral |
+   | চাহিদা বারবার বদলায় | Agile |
+   | প্রতি ধাপের সাথে testing পরিকল্পনা | V-Model |
+   | সময় খুব কম, তৈরি component আছে | RAD |
 
-   - Waterfall also: testing comes late, and working software appears only at the end.
+   - Waterfall-এর drawback হিসেবে প্রশ্নে আসে: inflexible, client feedback কম, testing দেরিতে, শেষের আগে চলমান software নেই।
 
    </blockquote>
    </details>
@@ -1585,35 +2178,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: Agile.** When the full project cannot be defined in advance and the budget must be kept low, Agile is the better choice, because it builds the software in small pieces, gets feedback after each piece, and spends money only on the features that matter most.
+   **সঠিক উত্তর: Agile।** পুরো project একবারে করা যখন সম্ভব নয় আর বাজেটও সীমিত, তখন জরুরি অংশ আগে বানিয়ে ধাপে ধাপে এগোনোই সাশ্রয়ী, আর সেটিই Agile।
 
-   **What the two models are**
+   **আগে বেসিকটা বুঝি**
 
-   - **Waterfall** is a linear model. Each phase — requirements, design, coding, testing, deployment — finishes before the next one starts. All requirements must be fixed at the beginning.
-   - **Agile** is an iterative model. Work is split into short cycles called *sprints* (usually 1–4 weeks). Each sprint delivers a small working part of the product, which the customer checks before the next sprint begins.
+   - **Waterfall**: সব চাহিদা শুরুতে ঠিক করে একটির পর একটি ধাপ শেষ করা। ব্যবহার করার মতো software পাওয়া যায় শেষে।
+   - **Agile**: ছোট চক্রে (**sprint**, সাধারণত 1 থেকে 4 সপ্তাহ) কাজ করা। প্রতি sprint-এ একটি ব্যবহারযোগ্য অংশ তৈরি হয় আর customer দেখে মতামত দেন।
 
-   ![Waterfall model phases flowing one after another: requirements, design, development, testing, deployment and maintenance](images/software-engineering-waterfall-model-phases.webp)
-   *Figure: Waterfall model — each phase must finish before the next begins. Source: GeeksforGeeks.*
+   ধরুন একটি দোকানের software-এ 10টি সুবিধা দরকার, কিন্তু টাকা আছে 6টির মতো।
 
-   **Why Agile saves cost in this case**
-
-   - Requirements are not fully known. In Waterfall, a wrong requirement is usually found only at testing time, and fixing it then means redoing design and code — the most expensive kind of change. Agile finds such mistakes after one sprint.
-   - Features are ranked by priority. If money runs low, the team stops after the most valuable features are done, and the customer still has a usable product.
-   - Low-value work is dropped early, so less money is wasted.
-   - Frequent customer feedback keeps the team building the right thing.
-
-   **When Waterfall would be better** — when requirements are clear, stable and fixed by contract or regulation, a fixed up-front budget and schedule are easier to plan with Waterfall.
-
-   **Remember for the exam**
-
-   | Point | Waterfall | Agile |
+   | টাকা ফুরালে | Waterfall | Agile |
    |---|---|---|
-   | Flow | linear, sequential | iterative, incremental |
-   | Requirements | fixed at the start | can change any time |
-   | Customer involvement | mainly at start and end | every sprint |
-   | Cost of late change | very high | low |
-   | Best for | small, stable, well-defined projects | unclear or changing requirements |
-   | Popular frameworks | — | Scrum, Kanban, XP |
+   | কী হাতে থাকে | অর্ধেক লেখা code, কিছুই চলে না | সবচেয়ে জরুরি 6টি সুবিধা, চলছে |
+   | কাজে লাগে? | না | হ্যাঁ |
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রশ্নের দুটি শর্ত ধরে উত্তর সাজান:
+
+   - ধাপ ১: "পরিপূর্ণভাবে করা সম্ভব না" → সবটা একবারে জানা বা করা যাচ্ছে না। Waterfall-এ শুরুতেই সব চাহিদা জানতে হয়, তাই মেলে না। Agile অল্প জেনেও শুরু করতে পারে।
+   - ধাপ ২: "বাজেট সাশ্রয়ী" → টাকা নষ্ট হয় মূলত দেরিতে ধরা ভুলে। Waterfall-এ ভুল বোঝা ধরা পড়ে testing-এর সময়, তখন design ও code আবার করতে হয়। Agile-এ এক sprint পরেই ধরা পড়ে, তাই নষ্ট হয় বড়জোর এক sprint-এর কাজ।
+   - ধাপ ৩: Agile-এ কাজ গুরুত্ব অনুযায়ী সাজানো থাকে। দামি অথচ কম দরকারি কাজ সহজেই বাদ দেওয়া যায়।
+
+   **লিখিত উত্তরের জন্য:** আমি Agile নির্বাচন করব। কারণ: (১) অগ্রাধিকার অনুযায়ী ধাপে ধাপে কাজ, (২) দ্রুত ব্যবহারযোগ্য ফল, (৩) নিয়মিত feedback-এ ভুল ও অপচয় কম, (৪) চাহিদা বদলালে খরচ কম।
+
+   তবে চাহিদা একদম পরিষ্কার ও স্থির হলে এবং চুক্তিতে বাজেট বাঁধা থাকলে waterfall-এ হিসাব করা সহজ। Agile-এর জন্য customer-কে নিয়মিত সময় দিতে হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | বিষয় | Waterfall | Agile |
+   |---|---|---|
+   | চলন | Linear, sequential | Iterative, incremental |
+   | চাহিদা | শুরুতে স্থির | মাঝে বদলানো যায় |
+   | Customer থাকেন | মূলত শুরু ও শেষে | প্রতি sprint-এ |
+   | দেরিতে বদলের খরচ | অনেক বেশি | তুলনামূলক কম |
+   | উপযুক্ত | স্থির, পরিষ্কার project | অস্পষ্ট বা বদলানো চাহিদা |
+
+   - Agile framework: Scrum, Kanban, XP।
 
    </blockquote>
    </details>
@@ -1630,28 +2231,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 6.** The waterfall model is usually taught with six phases: Requirements, Design, Development (coding), Testing, Deployment and Maintenance.
+   **সঠিক উত্তর: (b) 6।** Waterfall model-এর সবচেয়ে প্রচলিত রূপে ছয়টি ধাপ ধরা হয়।
 
-   In waterfall each phase finishes before the next starts:
-   - **Requirements** – collect and write down what the user needs (the SRS).
-   - **Design** – plan the architecture, modules and database.
-   - **Development** – write the code and do unit testing.
-   - **Testing** – integrate the modules and test the whole system.
-   - **Deployment** – install the software for the users.
-   - **Maintenance** – fix bugs and make changes after release.
+   **আগে বেসিকটা বুঝি**
 
-   ![Phases of the waterfall model shown as six falling steps: Requirements, Design, Development, Testing, Deployment, Maintenance](images/software-engineering-waterfall-model-phases.webp)
-   *Figure: The six phases of the waterfall model. Source: GeeksforGeeks.*
+   **Waterfall model** মানে software বানানোর কাজকে পরপর কয়েকটি ধাপে ভাগ করা। একটি ধাপ শেষ না হলে পরেরটি শুরু হয় না। ছয়টি ধাপ হলো:
 
-   Note: books group the phases differently, so you may also see 5 (Pressman: communication, planning, modeling, construction, deployment, or GfG's text which merges testing and deployment) or 7 (with a feasibility study at the start). The common exam answer is 6.
+   - **Requirements**: user কী চান তা জেনে লেখা। লেখা document-এর নাম SRS।
+   - **Design**: কীভাবে বানানো হবে তার নকশা, database-সহ।
+   - **Development**: code লেখা।
+   - **Testing**: ভুল খুঁজে বের করা।
+   - **Deployment**: user-এর কাছে চালু করা।
+   - **Maintenance**: চালু হওয়ার পরে ভুল ঠিক করা ও বদলানো।
 
-   Why the other options are wrong:
-   - **(a) 5, (c) 7, (d) 8** – these come from other ways of splitting or merging phases, not the standard six-step list.
+   ![Waterfall model-এর ছয়টি ধাপ সিঁড়ির মতো: Requirements, Design, Development, Testing, Deployment, Maintenance](images/software-engineering-waterfall-model-phases.webp)
+   *উপর থেকে নিচে গুনে দেখুন, মোট ছয়টি। ছবি: GeeksforGeeks।*
 
-   **Remember for the exam:**
-   - Waterfall = linear sequential model = classic life cycle, described by Winston Royce in 1970.
-   - Each phase ends with a document (SRS, design document, code, test report).
-   - Classical waterfall has no feedback path; the iterative waterfall adds feedback paths.
+   **মনে রাখার সহজ উপায়**
+
+   ধাপগুলোর প্রথম অক্ষর: **R-D-D-T-D-M**। একটি দোকান খোলার মতো ভাবুন: কী দরকার জানা (R), নকশা (D), বানানো (D), পরীক্ষা (T), উদ্বোধন (D), দেখাশোনা (M)।
+
+   একটি সতর্কতা: সব বইয়ে সংখ্যাটি এক নয়। কেউ কিছু ধাপ জোড়া দিয়ে 5টি বলেন, কেউ ভেঙে 7টি বলেন। তবে বেশির ভাগ জায়গায় 6টি ধরা হয়, তাই এই প্রশ্নের উত্তর 6।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 5 আসে যখন দুটি ধাপ এক করে ধরা হয়, যেমন testing ও deployment একসাথে।
+   - (c) 7 আসে যখন একটি ধাপ বাড়িয়ে ধরা হয়, যেমন শুরুতে feasibility study। Royce-এর 1970 সালের paper-এও 7টি ধাপ ছিল।
+   - (d) 8 ধাপের waterfall প্রচলিত নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - অন্য নাম: linear sequential model, classic life cycle।
+   - উৎস হিসেবে ধরা হয় **Winston Royce, 1970**।
+   - প্রতিটি ধাপ শেষে একটি ফল থাকে: SRS → design document → code → test report।
+   - মূল waterfall-এ পেছনে ফেরার পথ নেই। **Iterative waterfall**-এ আছে।
 
    </blockquote>
    </details>
@@ -1668,27 +2281,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) Adaptive maintenance.** Adaptive maintenance changes a system so it keeps working when its software environment changes, such as a new operating system, compiler, database or hardware.
+   **সঠিক উত্তর: (c) Adaptive maintenance।** চারপাশের software বদলে গেলে system-কে তার সাথে মানিয়ে নেওয়ার কাজই adaptive maintenance।
 
-   The *environment* of a program is everything around it: the OS, other programs it talks to, the hardware, and even laws and business rules. The program's own logic may be correct, but when the environment changes, the program must be adapted. For example, moving a banking application from an old Windows server to Linux, or upgrading it to a new database version, is adaptive maintenance.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **a) Preventive maintenance** – improves the code (refactoring, better documentation) to prevent future problems.
-   - **b) Corrective maintenance** – fixes errors or bugs that users report.
-   - **d) Perfective maintenance** – adds new features or improves performance because users want it.
+   **Maintenance** মানে system চালু হওয়ার পরে তাতে পরিবর্তন করা।
 
-   **Remember for the exam:**
+   **Software environment** মানে আপনার program যেসব জিনিসের উপর ভর করে চলে: operating system, database, compiler, browser, অন্য যুক্ত software।
 
-   | Type | One-line key |
-   |---|---|
-   | Corrective | Fix bugs |
-   | Adaptive | Fit a new environment (OS, hardware, law, policy) |
-   | Perfective | Improve / add features |
-   | Preventive | Prevent future problems (refactoring) |
+   ধরুন আপনার phone-এ একটি app ভালোই চলছিল। Phone-এর Android নতুন version হলো, আর app খুলছে না। App-এর code-এ কোনো ভুল হয়নি, **চারপাশ** বদলেছে। এখন app-টিকে নতুন Android-এর উপযোগী করাই **adaptive maintenance**।
 
-   - Perfective maintenance takes the largest share of maintenance effort (often quoted as about 50%).
-   - Maintenance as a whole is the most costly phase over a product's life.
-   - *Reverse engineering* and *re-engineering* are activities used during maintenance of old (legacy) systems.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: "modifying the system" → system-এ পরিবর্তন হচ্ছে।
+   - ধাপ ২: কেন? "to **cope with changes** in the software **environment**" → চারপাশের বদলের সাথে মানিয়ে নিতে।
+   - ধাপ ৩: Adapt = মানিয়ে নেওয়া। তাই **adaptive maintenance**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Preventive maintenance-এ আগেভাগে code গুছানো হয় (refactoring), যেন ভবিষ্যতে সমস্যা না হয়।
+   - (b) Corrective maintenance-এ user-এর জানানো bug ঠিক করা হয়।
+   - (d) Perfective maintenance-এ নতুন সুবিধা যোগ বা গতি বাড়ানো হয়, কারণ user আরও ভালো চান।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Corrective** = ভুল ঠিক, **Adaptive** = মানিয়ে নেওয়া, **Perfective** = আরও ভালো করা, **Preventive** = আগেভাগে ঠেকানো।
+   - Environment-এর মধ্যে OS, hardware, database ছাড়াও আইন ও ব্যবসার নিয়ম পড়ে।
+   - বইয়ের হিসাবে সবচেয়ে বেশি কাজ লাগে perfective-এ (প্রায় 50% বা তার বেশি)।
+   - পুরো জীবনচক্রে maintenance-এই সাধারণত সবচেয়ে বেশি খরচ হয়।
+   - পুরোনো (legacy) system-এ **reverse engineering** (code দেখে নকশা বের করা) ও **re-engineering** (নতুন করে গড়া) লাগে।
 
    </blockquote>
    </details>
@@ -1705,30 +2326,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) Beta test data.** Running a new system at a real branch or user site, under normal working conditions, for weeks or months is called *beta testing*, and the real data used there is beta test data.
+   **সঠিক উত্তর: (a) Beta test data।** আসল শাখা অফিসে স্বাভাবিক কাজের মধ্যে কয়েক মাস চালিয়ে দেখা মানে beta test, আর সেই সময়ের data হলো beta test data।
 
-   Testing before release happens in two stages:
-   - **Alpha testing** is done first, inside the developer's organisation, by internal staff in a controlled lab.
-   - **Beta testing** is done next, at the customer's site, by real users doing their daily work. The developers are usually not present. The site where this is done is called a *beta test site*.
+   **আগে বেসিকটা বুঝি**
 
-   The question describes a branch office using the new system under normal conditions for several months, which is exactly beta testing.
+   একটি bank নতুন software বানাল। একবারে 500 শাখায় দিলে বিপদ হতে পারে। তাই আগে **একটি** শাখায় দিয়ে কয়েক মাস আসল কাজ চালানো হলো। এই শাখাটিকে বলে **beta test site**, আর কাজটিকে বলে **beta testing**।
 
-   Why the other options are wrong:
-   - **b) String test data** – used in *string testing*, where a group (a "string") of related programs is tested together before the full system test.
-   - **c) Alpha test data** – alpha tests run at the developer's site, not at a branch under real conditions.
-   - **d) System test data** – used by the testing team to test the complete system in a test environment, before acceptance by users.
+   Software-এর পরীক্ষা কয়েক ধাপে হয়, প্রতি ধাপে data-ও আলাদা:
 
-   **Remember for the exam:**
-
-   | Point | Alpha testing | Beta testing |
+   | পরীক্ষা | কোথায় | Data |
    |---|---|---|
-   | Who | Internal testers/staff | Real end users |
-   | Where | Developer's site / lab | Customer's site / real environment |
-   | Control | Controlled | Not controlled |
-   | Order | First | After alpha |
-   | Other name | — | Field testing |
+   | String test | Developer-এর কাছে | কয়েকটি সম্পর্কিত program একসাথে পরীক্ষার data |
+   | System test | Test environment | পুরো system পরীক্ষার data |
+   | Alpha test | Developer-এর প্রতিষ্ঠানে | ভেতরের পরীক্ষার data |
+   | **Beta test** | Branch বা user-এর জায়গা | আসল কাজের data |
 
-   - Both are forms of acceptance testing.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: "A **branch office**, location..." → developer-এর জায়গা নয়, user-এর জায়গা।
+   - ধাপ ২: "under **normal operating conditions**" → সাজানো নয়, প্রতিদিনের আসল কাজ।
+   - ধাপ ৩: "for several months, to **test** it" → লম্বা সময় ধরে পরীক্ষা, এখনো চূড়ান্ত নয়।
+   - ধাপ ৪: তিনটিই মেলে **beta**-র সাথে।
+
+   প্রশ্নের ভাষা একটু এলোমেলো: বর্ণনাটি আসলে একটি *জায়গার* (beta test site), কিন্তু অপশনে আছে "data"। অপশনগুলোর মধ্যে beta-ই মেলে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) String test-এ পরস্পর নির্ভরশীল কয়েকটি program (একটি "string") একসাথে পরীক্ষা হয়, পুরো system test-এর আগে।
+   - (c) Alpha test হয় developer-এর জায়গায়, নিয়ন্ত্রিত পরিবেশে।
+   - (d) System test করে test team, test environment-এ, user-এর হাতে যাওয়ার আগে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Branch / user's site + normal conditions = **beta**।
+   - ক্রম: string (integration) → system → alpha → beta।
+   - Beta-তে developer সাধারণত থাকেন না, পরিবেশ নিয়ন্ত্রিত নয়। আরেক নাম field testing।
+   - Alpha ও beta দুটিই acceptance testing-এর ধরন।
 
    </blockquote>
    </details>
@@ -1745,9 +2378,13 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Pseudo code.** Pseudocode is a way of writing an algorithm in plain English statements that look like program code but follow no real language's rules.
+   **সঠিক উত্তর: (C) Pseudo code।** সাধারণ English বাক্য, কিন্তু সাজানো program-এর মতো করে, একেই pseudocode বলে।
 
-   "Pseudo" means "false" or "imitation". Pseudocode uses words like `IF`, `ELSE`, `WHILE`, `READ` and `PRINT` to show the steps of a program, but it is not written for a computer to run. It is written for people, so a programmer can plan the logic before coding in C, Java or any other language.
+   **আগে বেসিকটা বুঝি**
+
+   **Pseudo** মানে নকল। তাই pseudocode মানে "নকল code": দেখতে code-এর মতো, কিন্তু computer এটি চালাতে পারে না। এটি লেখা হয় **মানুষের** জন্য, যেন আসল code লেখার আগে চিন্তাটা গুছিয়ে নেওয়া যায়।
+
+   একই কাজের দুটি রূপ দেখুন। Pseudocode:
 
    ```text
    READ marks
@@ -1758,15 +2395,34 @@
    END IF
    ```
 
-   Why the other options are wrong:
-   - **A) Source code** – the real program written in a programming language with exact syntax.
-   - **B) Object code** – the machine-level output produced by the compiler from source code.
-   - **D) IPO chart** – an Input-Process-Output chart, a table that lists what goes in, what is done and what comes out; it is not code-like sentences.
+   আসল C code:
 
-   **Remember for the exam:**
-   - Tools to plan program logic: algorithm, **pseudocode** (text), **flowchart** (diagram), decision table, structure chart, IPO chart.
-   - Pseudocode has no standard syntax and cannot be compiled or run.
-   - Flowchart symbols: oval = start/end, rectangle = process, diamond = decision, parallelogram = input/output.
+   ```c
+   scanf("%d", &marks);
+   if (marks >= 40) printf("Pass");
+   else printf("Fail");
+   ```
+
+   প্রথমটি English জানলেই পড়া যায়, সেখানে `;` বা `&`-এর নিয়ম নেই। দ্বিতীয়টিতে একটি `;` বাদ গেলেও compile হবে না।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: "**natural language** statements" → মানুষের ভাষার বাক্য, যেমন English।
+   - ধাপ ২: "look like **programming code**" → কিন্তু দেখতে code-এর মতো।
+   - ধাপ ৩: উপরের প্রথম লেখাটি ঠিক তাই। উত্তর **pseudo code**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Source code হলো C বা Java-র মতো ভাষায় লেখা আসল program, যার কঠোর নিয়ম (syntax) আছে।
+   - (B) Object code হলো compiler-এর বানানো machine-এর ভাষা, 0 আর 1। মানুষ সহজে পড়তে পারে না।
+   - (D) IPO chart হলো একটি ছক, যেখানে Input, Process, Output আলাদা ঘরে লেখা থাকে। এটি code-এর মতো বাক্য নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Pseudocode-এর নির্দিষ্ট কোনো syntax নেই, compile বা run করা যায় না।
+   - Logic পরিকল্পনার উপায়: algorithm, **pseudocode** (লেখা), **flowchart** (ছবি), decision table, structure chart, IPO chart।
+   - Flowchart চিহ্ন: oval = start/stop, rectangle = process, diamond = decision, parallelogram = input/output।
+   - ধারা: pseudocode → source code → (compiler) → object code।
 
    </blockquote>
    </details>
@@ -1783,21 +2439,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Porting.** Porting is the process of changing a program so that it runs on a different type of computer system, such as a different CPU or operating system.
+   **সঠিক উত্তর: (A) Porting।** এক ধরনের system-এর program অন্য ধরনের system-এ চালানোর উপযোগী করার কাজকেই porting বলে।
 
-   A program made for one platform often cannot run directly on another, because the machine instructions, system calls or libraries are different. Porting adapts the software to the new environment. Usually the source code is modified where needed and then recompiled for the new system. The finished version is called a *port* (for example, "the Linux port of a game"). Software that is easy to port is called *portable*.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **B) Designing** – planning the structure of a system before coding.
-   - **C) Developing** – the whole process of building new software.
-   - **D) Coding** – writing program statements in a programming language.
+   - **Source code** = মানুষের লেখা program, যেমন C-তে।
+   - **Object code** = compiler সেটিকে যে machine-এর ভাষায় বদলে দেয়।
+   - **System / platform** = CPU আর operating system মিলে যে পরিবেশ, যেমন Windows computer বা Android phone।
 
-   **Remember for the exam:**
-   - **Portability** = how easily software can move from one platform to another; it is one of the quality attributes in the ISO 9126 / ISO 25010 quality models.
-   - Java achieves portability with *bytecode* that runs on any JVM ("write once, run anywhere").
-   - C is portable at the source level: the same code is recompiled for each machine.
-   - **Compiler** turns source code into object code; **linker** joins object files into an executable; **loader** loads it into memory.
-   - *Cross compiler* = runs on one machine but produces code for another machine.
+   প্রতিটি CPU-র নিজের নির্দেশের ভাষা আছে, প্রতিটি operating system-এর নিজের নিয়ম আছে। তাই Windows-এর জন্য বানানো program সরাসরি phone-এ চলে না। যে কাজ করে একে নতুন জায়গায় চালানো হয়, সেটিই **porting**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: "from one system" → "on another type of system"। মানে এক platform থেকে আরেক platform-এ নেওয়া।
+   - ধাপ ২: নতুন কিছু বানানো হচ্ছে না, আগে থেকে থাকা জিনিসকে মানিয়ে নেওয়া হচ্ছে। তাই designing, developing, coding বাদ।
+   - ধাপ ৩: এই কাজের নাম **porting**। বাস্তবে সাধারণত source code দরকারমতো বদলে নতুন system-এর জন্য আবার compile করা হয়।
+
+   মনে রাখার উপায়: port মানে বন্দর। জাহাজ যেমন এক বন্দর থেকে মাল আরেক বন্দরে নেয়, porting তেমনি program-কে এক platform থেকে আরেকটিতে নেয়। (প্রশ্নে "form" ছাপার ভুল, হবে "from"।)
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) Designing মানে বানানোর আগে system-এর কাঠামো পরিকল্পনা করা।
+   - (C) Developing মানে নতুন software তৈরির পুরো কাজ।
+   - (D) Coding মানে programming ভাষায় নির্দেশ লেখা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Portability** = software কত সহজে এক platform থেকে আরেকটিতে নেওয়া যায়। এটি ISO 9126 মডেলে software quality-র একটি গুণ।
+   - Java portable, কারণ **bytecode** যেকোনো JVM-এ চলে ("write once, run anywhere")।
+   - C source পর্যায়ে portable: একই code প্রতিটি machine-এ আবার compile করতে হয়।
+   - **Cross compiler** এক machine-এ চলে, কিন্তু অন্য machine-এর জন্য code বানায়।
+   - Compiler → object code, linker → executable, loader → memory-তে তোলে।
 
    </blockquote>
    </details>
@@ -1814,20 +2486,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Design.** Programmers rough out (sketch) the logic of a program in the design stage, before any code is written.
+   **সঠিক উত্তর: (A) Design।** Code লেখার আগে logic-এর খসড়া করা হয় design ধাপে।
 
-   In the design stage, the programmer decides *how* the program will solve the problem. The logic is planned with tools like an algorithm, pseudocode or a flowchart. Many textbooks call this step "plan the logic" or "program design". Only after the logic is clear does the programmer move to coding. Planning first means fewer errors and less rework later.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **B) Development** – the logic is turned into real code here; it is not just roughed out.
-   - **C) Implementation** – the finished system is installed and put into use.
-   - **D) Testing** – the program is run to find errors; the logic already exists.
+   - **Logic** = কাজটি কোন ধাপে, কোন শর্তে হবে, সেই চিন্তা।
+   - **Rough out** = খসড়া করা, মোটামুটি রূপ দাঁড় করানো।
+   - **SDLC** = software তৈরির ধাপগুলো, শুরু থেকে শেষ।
 
-   **Remember for the exam:**
-   - Program Development Life Cycle (PDLC): define/understand the problem → **design (plan the logic)** → code the program → test and debug → document → implement/maintain.
-   - Design tools: algorithm, pseudocode, flowchart, structure chart, decision table.
-   - *Top-down design* breaks the problem into smaller modules step by step (stepwise refinement).
-   - *Desk checking* means tracing the logic by hand on paper before running it.
+   রচনা লেখার আগে আমরা যেমন points লিখে নিই, programmer-ও তেমনি আগে খসড়া করেন। যেমন "তিনটি সংখ্যার বড়টি বের করো" কাজের খসড়া:
+
+   ```text
+   max = a
+   IF b > max THEN max = b
+   IF c > max THEN max = c
+   PRINT max
+   ```
+
+   এখনো কোনো programming ভাষা লাগেনি, শুধু **কীভাবে** হবে তা ঠিক হলো। এই কাজটিই design।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Requirements ধাপ বলে **কী** করতে হবে।
+   - ধাপ ২: Design ধাপ বলে **কীভাবে** করতে হবে। Logic-এর খসড়া এখানেই, pseudocode বা flowchart দিয়ে।
+   - ধাপ ৩: Development ধাপে সেই খসড়া আসল code হয়।
+   - ধাপ ৪: প্রশ্নে আছে "**roughly** out the logic they **will use**"। মানে পরে ব্যবহার হবে, এখনো code হয়নি। তাই **design**। (প্রশ্নের বাক্যটি ছাপায় একটু ভুল আছে, অর্থ "rough out the logic"।)
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) Development-এ খসড়া নয়, আসল code লেখা হয়।
+   - (C) Implementation-এ তৈরি system বসিয়ে চালু করা হয়।
+   - (D) Testing-এ তৈরি program চালিয়ে ভুল খোঁজা হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Program তৈরির ধারা: সমস্যা বোঝা → **design (logic পরিকল্পনা)** → code → test ও debug → document → চালু ও maintenance।
+   - Design-এর tool: algorithm, pseudocode, flowchart, structure chart, decision table।
+   - **Top-down design** = বড় সমস্যাকে ভেঙে ছোট module বানানো (stepwise refinement)।
+   - **Desk checking** = চালানোর আগে কাগজে হাতে ধরে logic মিলিয়ে দেখা।
 
    </blockquote>
    </details>
@@ -1844,21 +2540,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Both A & B.** PERT and CPM are both project scheduling methods, and both can be used to schedule a software project.
+   **সঠিক উত্তর: (C) Both A & B।** PERT আর CPM দুটিই project-এর সময়সূচি বানানোর পদ্ধতি, আর দুটিই software project-এ ব্যবহার করা যায়।
 
-   Both techniques draw the project as a *network diagram*: each task is a node or arrow, and arrows show which task must finish before another can start. From this network the manager finds the total project time and the tasks that cannot be delayed.
-   - **PERT (Program Evaluation and Review Technique)** is used when task times are uncertain. It uses three time estimates — optimistic (O), most likely (M) and pessimistic (P) — and the expected time $t_e = (O + 4M + P)/6$. So it is *probabilistic*.
-   - **CPM (Critical Path Method)** is used when task times are known. It is *deterministic* and also helps balance time against cost.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **A) PERT** and **B) CPM** alone – each is correct, but each is only half of the answer, since both apply.
-   - **D) CMM** – the *Capability Maturity Model* measures how mature an organisation's software process is (5 levels). It is not a scheduling method.
+   **Project scheduling** মানে ঠিক করা: কোন কাজ কখন শুরু হবে, কোনটির পরে কোনটি, আর মোট কত দিন লাগবে।
 
-   **Remember for the exam:**
-   - **Critical path** = the longest path in the network; it gives the shortest possible project time. Tasks on it have zero *slack* (float).
-   - **Gantt chart** = a bar chart of tasks against time; also a scheduling tool.
-   - CMM levels: Initial → Repeatable → Defined → Managed → Optimizing.
-   - Effort estimation (not scheduling) tools: COCOMO, function point analysis.
+   PERT ও CPM দুটিই কাজগুলোকে তীর দিয়ে যুক্ত করে একটি **network diagram** আঁকে। ছোট একটি software project দেখুন:
+
+   ![Design 4 দিন, তারপর Coding 6 দিন ও Manual 2 দিন পাশাপাশি, দুটি শেষে Testing 3 দিন; critical path Design-Coding-Testing 13 দিন](images/software-engineering-critical-path-0051.svg)
+   *লাল পথটি দেখুন: সবচেয়ে লম্বা পথ, 4 + 6 + 3 = 13 দিন।*
+
+   - Design → Coding → Testing পথে 4 + 6 + 3 = **13 দিন**।
+   - Design → Manual → Testing পথে 4 + 2 + 3 = 9 দিন।
+
+   Testing শুরু করতে দুটিই শেষ হতে হবে, তাই project 13 দিনের আগে শেষ হবে না। এই সবচেয়ে লম্বা পথের নাম **critical path**। এর কোনো কাজ এক দিন পিছালে পুরো project এক দিন পিছাবে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: **CPM** (Critical Path Method) প্রতিটি কাজের **একটি** নির্দিষ্ট সময় ধরে। এটি scheduling পদ্ধতি।
+   - ধাপ ২: **PERT** (Program Evaluation and Review Technique) সময় অনিশ্চিত হলে **তিনটি** অনুমান নেয়: optimistic (O), most likely (M), pessimistic (P)। এটিও scheduling পদ্ধতি।
+   - ধাপ ৩: A ও B দুটিই ঠিক, তাই উত্তর **Both A & B**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) PERT ঠিক, কিন্তু একা বললে CPM বাদ পড়ে।
+   - (B) CPM ঠিক, কিন্তু একা বললে PERT বাদ পড়ে।
+   - (D) CMM (Capability Maturity Model) মাপে একটি প্রতিষ্ঠানের software তৈরির প্রক্রিয়া কতটা পরিণত। এটি scheduling নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - PERT-এর প্রত্যাশিত সময়: $t_e = (O + 4M + P)/6$। যেমন O = 2, M = 4, P = 12 হলে (2 + 16 + 12)/6 = 5 দিন।
+   - PERT = **probabilistic**, CPM = **deterministic**।
+   - Critical path = **সবচেয়ে লম্বা** পথ = project শেষ করার সবচেয়ে কম সময়। এর কাজগুলোর **slack** (বাড়তি সময়) 0।
+   - **Gantt chart** = সময়ের বিপরীতে কাজের bar chart, এটিও scheduling-এর tool।
+   - CMM-এর 5 level: Initial → Repeatable → Defined → Managed → Optimizing।
+   - COCOMO দিয়ে effort ও খরচ অনুমান করা হয়, এটি scheduling পদ্ধতি হিসেবে ধরা হয় না।
 
    </blockquote>
    </details>
@@ -1875,19 +2592,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) operations detail.** Program background, program functions and computing requirements describe how the program works in use, so they belong to the *operations detail* part of the program documentation.
+   **সঠিক উত্তর: (C) operations detail।** এগুলো program সম্পর্কে লেখা বর্ণনা, আর (A) ও (B) flowchart-এর চিহ্ন; তাই বর্ণনার অংশ হিসেবে operations detail-ই মেলে।
 
-   When a program is documented for the people who run and support it, the document explains the background of the program (why it exists), its functions (what it does) and its computing requirements (the hardware, software and data it needs). This descriptive section is called the operations detail (operations description) of the program.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **A) decision box** – a diamond-shaped flowchart symbol for a yes/no question. It holds a condition, not documentation.
-   - **B) statement box** – a rectangle-shaped flowchart symbol for a processing step. It holds one instruction.
-   - **D) none of these** – wrong, because option C fits.
+   Program বানানোর সাথে তার সম্পর্কে লেখাও রাখতে হয়, একে **program documentation** বলে। যাঁরা পরে program চালাবেন বা ঠিক করবেন, তাঁরা এটি পড়েন। প্রশ্নের তিনটি জিনিস এখানে থাকে:
 
-   **Remember for the exam:**
-   - Flowchart symbols: oval/terminal = start or stop; rectangle (process/statement box) = a processing step; diamond (decision box) = a condition with yes/no exits; parallelogram = input/output; arrow = flow line; small circle = connector.
-   - *Program documentation* includes: program description, program specification, flowcharts or pseudocode, source listing, test data and results, and an operations (user/operator) manual.
-   - Good documentation makes maintenance much easier.
+   | লেখার বিষয় | মানে | উদাহরণ |
+   |---|---|---|
+   | Program background | কেন বানানো হলো | হাতে বেতনের হিসাবে দেরি হতো |
+   | Program functions | কী কী কাজ করে | বেতন হিসাব, payslip ছাপা |
+   | Computing requirements | চালাতে কী লাগে | 4 GB RAM, Windows, database |
+
+   অন্যদিকে **decision box** আর **statement box** হলো **flowchart**-এর (ছবি দিয়ে logic দেখানোর) চিহ্ন। এগুলোর ভেতরে থাকে একটি করে শর্ত বা কাজ, পুরো program-এর বর্ণনা নয়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: তিনটি জিনিসই লম্বা বর্ণনা, একটি ছোট বাক্সে লেখার মতো নয়। তাই (A) ও (B) বাদ।
+   - ধাপ ২: এগুলো জানায় program কেন, কী কাজে আর কী দিয়ে চলে। মানে program **চালানোর বিস্তারিত** তথ্য।
+   - ধাপ ৩: তাই উত্তর **operations detail**।
+
+   জেনে রাখুন: "operations detail" নামটি আজকের প্রচলিত বইয়ে তেমন পাওয়া যায় না। প্রশ্নটি পরীক্ষায় এই উত্তরেই এসেছে, আর অপশন বাদ দেওয়ার পদ্ধতিতেও এটিই থাকে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) decision box হলো diamond আকৃতির চিহ্ন, ভেতরে হ্যাঁ/না প্রশ্ন থাকে, যেমন `marks >= 40?`।
+   - (B) statement box হলো rectangle আকৃতির চিহ্ন, ভেতরে একটি কাজ থাকে, যেমন `sum = a + b`।
+   - (D) (C) মেলে, তাই "none of these" হবে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Flowchart চিহ্ন: oval = start/stop, rectangle = process, **diamond = decision**, parallelogram = input/output, তীর = flow line, ছোট বৃত্ত = connector।
+   - Program documentation-এ থাকে: program-এর বর্ণনা, flowchart বা pseudocode, source listing, test data ও ফল, user/operator manual।
+   - ভালো documentation থাকলে maintenance সহজ হয়।
 
    </blockquote>
    </details>

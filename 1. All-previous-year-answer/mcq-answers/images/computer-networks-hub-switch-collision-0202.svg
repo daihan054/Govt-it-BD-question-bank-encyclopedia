@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="320" viewBox="0 0 860 320" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="860" height="320" fill="#ffffff"/><rect x="15" y="55" width="400" height="205" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="155" y="75" width="120" height="55" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="215.0" y="108.5" font-size="19" fill="#111827" text-anchor="middle" font-weight="bold">Hub</text>
+<rect x="585" y="75" width="120" height="55" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="645.0" y="108.5" font-size="19" fill="#111827" text-anchor="middle" font-weight="bold">Switch</text>
+<line x1="215" y1="130" x2="85" y2="190" stroke="#6b7280" stroke-width="3"/>
+<rect x="40" y="190" width="90" height="50" rx="8" fill="#ffffff" stroke="#9ca3af" stroke-width="2"/>
+<text x="85.0" y="221.0" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">PC 1</text>
+<line x1="215" y1="130" x2="215" y2="190" stroke="#6b7280" stroke-width="3"/>
+<rect x="170" y="190" width="90" height="50" rx="8" fill="#ffffff" stroke="#9ca3af" stroke-width="2"/>
+<text x="215.0" y="221.0" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">PC 2</text>
+<line x1="215" y1="130" x2="345" y2="190" stroke="#6b7280" stroke-width="3"/>
+<rect x="300" y="190" width="90" height="50" rx="8" fill="#ffffff" stroke="#9ca3af" stroke-width="2"/>
+<text x="345.0" y="221.0" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">PC 3</text>
+<rect x="450" y="150" width="125" height="110" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="585" y="150" width="125" height="110" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="720" y="150" width="125" height="110" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2" stroke-dasharray="7 5"/>
+<line x1="605" y1="130" x2="512" y2="190" stroke="#16a34a" stroke-width="3"/>
+<rect x="467" y="190" width="90" height="50" rx="8" fill="#ffffff" stroke="#9ca3af" stroke-width="2"/>
+<text x="512.0" y="221.0" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">PC 1</text>
+<line x1="645" y1="130" x2="647" y2="190" stroke="#16a34a" stroke-width="3"/>
+<rect x="602" y="190" width="90" height="50" rx="8" fill="#ffffff" stroke="#9ca3af" stroke-width="2"/>
+<text x="647.0" y="221.0" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">PC 2</text>
+<line x1="685" y1="130" x2="782" y2="190" stroke="#16a34a" stroke-width="3"/>
+<rect x="737" y="190" width="90" height="50" rx="8" fill="#ffffff" stroke="#9ca3af" stroke-width="2"/>
+<text x="782.0" y="221.0" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">PC 3</text>
+<text x="215" y="34" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">Hub: 1টি collision domain</text>
+<text x="645" y="34" font-size="18" fill="#16a34a" text-anchor="middle" font-weight="bold">Switch: 3 port, 3টি domain</text>
+<text x="430" y="300" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">দাগ-কাটা প্রতিটি ঘর = একটি collision domain</text></svg>

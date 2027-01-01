@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="190" viewBox="0 0 840 190" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="840" height="190" fill="#ffffff"/>
+<rect x="20" y="50" width="200" height="90" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="120.0" y="89" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">তাপমাত্রার sensor</text>
+<text x="120.0" y="113" font-size="16" fill="#111827" text-anchor="middle">32°C মাপল</text>
+<rect x="310" y="50" width="230" height="90" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="425.0" y="89" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">Microcontroller</text>
+<text x="425.0" y="113" font-size="16" fill="#111827" text-anchor="middle">32 &gt; 30? হ্যাঁ</text>
+<rect x="630" y="50" width="190" height="90" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="725.0" y="89" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">পাখা (actuator)</text>
+<text x="725.0" y="113" font-size="16" fill="#111827" text-anchor="middle">চালু হলো</text>
+<line x1="220" y1="95" x2="298.0" y2="95.0" stroke="#374151" stroke-width="2.5"/>
+<polygon points="308,95 298.0,100.0 298.0,90.0" fill="#374151"/>
+<line x1="540" y1="95" x2="618.0" y2="95.0" stroke="#374151" stroke-width="2.5"/>
+<polygon points="628,95 618.0,100.0 618.0,90.0" fill="#374151"/>
+<text x="264" y="82" font-size="16" fill="#111827" text-anchor="middle">data</text>
+<text x="584" y="82" font-size="16" fill="#111827" text-anchor="middle">নির্দেশ</text>
+</svg>

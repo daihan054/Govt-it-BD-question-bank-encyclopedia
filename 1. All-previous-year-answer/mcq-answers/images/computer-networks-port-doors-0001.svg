@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="760" height="330" fill="#ffffff"/><rect x="20" y="125" width="170" height="80" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="105.0" y="159.3" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Browser</text><text x="105.0" y="183.3" font-size="16" fill="#111827" text-anchor="middle">https://...</text>
+<rect x="400" y="15" width="340" height="300" rx="10" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+<text x="570" y="42" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">Server (একটি IP address)</text>
+<rect x="420" y="58" width="300" height="52" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/><text x="570.0" y="90.3" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">port 22 : SSH</text>
+<rect x="420" y="120" width="300" height="52" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/><text x="570.0" y="152.3" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">port 25 : SMTP</text>
+<rect x="420" y="182" width="300" height="52" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/><text x="570.0" y="214.3" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">port 80 : HTTP</text>
+<rect x="420" y="244" width="300" height="56" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="4"/><text x="570.0" y="278.3" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">port 443 : HTTPS</text>
+<line x1="190" y1="175" x2="408.6" y2="266.9" stroke="#16a34a" stroke-width="4"/><polygon points="416.0,270.0 408.7,261.8 405.0,270.6" fill="#16a34a"/>
+<text x="270" y="262" font-size="18" fill="#16a34a" text-anchor="middle" font-weight="bold">443 নম্বর দরজা</text></svg>

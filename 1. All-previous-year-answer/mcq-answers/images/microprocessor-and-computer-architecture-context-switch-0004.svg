@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="382" viewBox="0 0 640 382" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="640" height="382" fill="#ffffff"/>
+<text x="240" y="34" font-size="22" fill="#1c2434" text-anchor="middle" font-weight="bold">CPU-তে এখন কে চলছে</text>
+<rect x="40" y="54" width="400" height="56" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="240" y="90" font-size="21" fill="#1d4ed8" text-anchor="middle" font-weight="bold">P1 চলছে</text>
+<path d="M240 112V125" stroke="#475569" stroke-width="4" fill="none"/><path d="M231 123L240 137L249 123Z" fill="#475569"/>
+<rect x="40" y="138" width="400" height="56" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="240" y="174" font-size="21" fill="#b45309" text-anchor="middle" font-weight="bold">save: P1-এর context → PCB1</text>
+<path d="M240 196V209" stroke="#475569" stroke-width="4" fill="none"/><path d="M231 207L240 221L249 207Z" fill="#475569"/>
+<rect x="40" y="222" width="400" height="56" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="240" y="258" font-size="21" fill="#b45309" text-anchor="middle" font-weight="bold">load: PCB2 → P2-এর context</text>
+<path d="M240 280V293" stroke="#475569" stroke-width="4" fill="none"/><path d="M231 291L240 305L249 291Z" fill="#475569"/>
+<rect x="40" y="306" width="400" height="56" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+<text x="240" y="342" font-size="21" fill="#15803d" text-anchor="middle" font-weight="bold">P2 চলছে</text>
+<path d="M456 138H472V278H456" stroke="#b45309" stroke-width="3" fill="none"/>
+<text x="550" y="203" font-size="20" fill="#b45309" text-anchor="middle" font-weight="bold">context</text>
+<text x="550" y="229" font-size="20" fill="#b45309" text-anchor="middle" font-weight="bold">switch</text>
+</svg>
