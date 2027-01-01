@@ -1051,27 +1051,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) CSRF attack.** Cross-Site Request Forgery (CSRF) is a web application attack on a logged-in user's browser; it has nothing to do with DNS.
+   **সঠিক উত্তর: (d) CSRF attack।** CSRF আক্রমণ করে website-এ login করা user-এর browser দিয়ে; DNS-এর সঙ্গে এর সম্পর্ক নেই।
 
-   **Why it is right:** *DNS* (Domain Name System) turns names like `example.com` into IP addresses. DNS attacks target this lookup. **CSRF**, in contrast, tricks a user who is already logged in to a site (say, online banking) into sending an unwanted request, for example by hiding a form or image link on another page. The browser automatically adds the user's cookies, so the bank thinks the request is real. It abuses the site's trust in the browser, not DNS. Defences are anti-CSRF tokens and SameSite cookies.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the others are wrong:**
-   - a) Cache poisoning puts false records into a DNS resolver's cache; it is a DNS attack.
-   - b) Denial of Service against DNS servers (e.g. DNS flood, DNS amplification) is a DNS attack.
-   - c) DNS spoofing gives fake DNS replies to send users to the wrong IP; it is a DNS attack.
+   **DNS** (Domain Name System) নাম থেকে IP address বের করে দেয়, যেমন `example.com` থেকে একটি সংখ্যার ঠিকানা। DNS attack মানে এই ব্যবস্থাকে ঠকানো, অচল করা বা অপব্যবহার করা।
 
-   **Remember for the exam:**
+   **CSRF** (Cross-Site Request Forgery) আলাদা জিনিস। "Forgery" মানে জাল করা, এখানে জাল হয় **request**। ধরুন:
 
-   | DNS attack | Idea |
+   - প্রথমে: আপনি bank-এর site-এ login করা আছেন। Browser-এ একটি **cookie** আছে, যা bank-কে জানায় "এটা আপনি"।
+   - তারপর: অন্য tab-এ একটি খারাপ page খুললেন। সেটি গোপনে bank-এ "টাকা পাঠাও" request পাঠাল।
+   - শেষে: browser নিজে থেকেই cookie জুড়ে দিল। Bank ভাবল আপনিই চেয়েছেন।
+
+   এখানে bank-এর ঠিকানা ঠিকই ছিল। DNS-এ কেউ হাত দেয়নি।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে **not** আছে, তাই যেটি DNS attack নয় সেটি খুঁজছি।
+   - ধাপ ২: Cache poisoning, DoS আর DNS spoofing তিনটিই DNS server বা তার উত্তরের উপর হয়।
+   - ধাপ ৩: CSRF হয় web application-এর উপর। তাই এটিই আলাদা।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Cache Poisoning-এ DNS server-এর জমানো উত্তরে ভুল IP ঢোকানো হয়।
+   - (b) DNS server-কেও request-এর বন্যায় অচল করা যায়, তাই DoS-ও DNS attack হতে পারে।
+   - (c) DNS spoofing-এ নকল DNS উত্তর দিয়ে user-কে ভুল ঠিকানায় পাঠানো হয়। Cache poisoning এরই একটি উপায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | DNS attack | মূল কথা |
    |---|---|
-   | DNS spoofing / cache poisoning | Fake records send users to fake sites |
-   | DNS hijacking | Change DNS settings or registrar records |
-   | DNS amplification (DDoS) | Small spoofed query, large reply hits the victim |
-   | DNS tunneling | Hide other data inside DNS queries |
-   | NXDOMAIN / random subdomain attack | Flood resolvers with queries for fake names |
+   | Spoofing / cache poisoning | ভুল IP উত্তর |
+   | Hijacking | DNS record বা setting দখল |
+   | Amplification | ছোট প্রশ্ন, বড় উত্তর, সব উত্তর victim-এর দিকে |
+   | Tunneling | DNS traffic-এর ভেতরে অন্য data লুকানো |
 
-   - Main DNS defence: **DNSSEC** (signed DNS records).
-   - Web app attacks (not DNS): CSRF, XSS, SQL injection.
+   - Spoofing ঠেকায় **DNSSEC**, তবে amplification বা tunneling নয়।
+   - CSRF ঠেকায় anti-CSRF **token** আর **SameSite** cookie।
+   - CSRF, XSS, SQL injection হলো web application attack।
 
    </blockquote>
    </details>
