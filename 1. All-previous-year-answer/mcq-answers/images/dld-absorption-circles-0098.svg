@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="290" viewBox="0 0 560 290" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="560" height="290" fill="#ffffff"/>
+<circle cx="210" cy="145" r="115" fill="#bbdefb" stroke="#1e4e8c" stroke-width="3"/>
+<circle cx="350" cy="145" r="115" fill="none" stroke="#c62828" stroke-width="3"/>
+<path d="M280 53.8 A115 115 0 0 1 280 236.2 A115 115 0 0 1 280 53.8 z" fill="#66bb6a" stroke="#1b5e20" stroke-width="2"/>
+<text x="155" y="152" font-size="30" fill="#1e4e8c" text-anchor="middle" font-weight="bold">A</text>
+<text x="405" y="152" font-size="30" fill="#c62828" text-anchor="middle" font-weight="bold">B</text>
+<text x="280" y="152" font-size="26" fill="#fff" text-anchor="middle" font-weight="bold">AB</text>
+<text x="280" y="283" font-size="18" fill="#222" text-anchor="middle">সবুজ AB পুরোটাই A-এর ভেতরে</text>
+</svg>
