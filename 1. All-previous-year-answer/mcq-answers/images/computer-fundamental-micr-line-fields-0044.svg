@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="270" viewBox="0 0 860 270" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="860" height="270" fill="#ffffff"/>
+<rect x="10" y="10" width="840" height="250" rx="8" fill="#f9fafb" stroke="#6b7280" stroke-width="2"/><text x="40" y="50" font-size="18" fill="#111827" text-anchor="start" font-weight="bold">Bank cheque (নমুনা)</text>
+<line x1="40" y1="85" x2="500" y2="85" stroke="#9ca3af" stroke-width="2"/><rect x="30" y="120" width="170" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="115.0" y="151.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">1234567</text>
+
+<text x="115.0" y="198" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">Cheque number</text>
+<text x="115.0" y="222" font-size="16" fill="#111827" text-anchor="middle">7 digit</text>
+<rect x="215" y="120" width="195" height="50" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="312.5" y="151.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">123456789</text>
+
+<text x="312.5" y="198" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">Routing number</text>
+<text x="312.5" y="222" font-size="16" fill="#111827" text-anchor="middle">bank + branch</text>
+<rect x="425" y="120" width="245" height="50" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/><text x="547.5" y="151.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">1234567890123</text>
+
+<text x="547.5" y="198" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">Account number</text>
+<text x="547.5" y="222" font-size="16" fill="#111827" text-anchor="middle">13 digit</text>
+<rect x="685" y="120" width="150" height="50" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/><text x="760.0" y="151.0" font-size="18" fill="#111827" text-anchor="middle" font-weight="bold">10</text>
+
+<text x="760.0" y="198" font-size="17" fill="#111827" text-anchor="middle" font-weight="bold">Transaction</text>
+<text x="760.0" y="222" font-size="16" fill="#111827" text-anchor="middle">code</text>
+</svg>
