@@ -18293,33 +18293,49 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: (a) SNR = 10 (linear) = 10 dB. (b) Channel capacity C ≈ 10.38 Mbps.**
+   **সঠিক উত্তর: (a) SNR = 10, অর্থাৎ 10 dB; (b) capacity প্রায় 10.38 Mbps।** Signal noise-এর 10 গুণ জোরালো, আর এই মান Shannon-এর সূত্রে বসালে capacity পাওয়া যায়।
 
-   *Signal-to-Noise Ratio (SNR)* compares the power of the useful signal with the power of the unwanted noise. A higher SNR means a cleaner channel.
+   এটি লিখিত ধরনের প্রশ্ন, এখানে বেছে নেওয়ার অপশন নেই। (a) আর (b) প্রশ্নেরই দুটি অংশ।
 
-   **Part (a)**
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: Linear SNR = $P_s / P_n$ = 50 mW / 5 mW = **10**. The units cancel, so SNR has no unit.
+   - **Signal power (Pₛ):** আসল বার্তার শক্তি, 50 mW।
+   - **Noise power (Pₙ):** গোলমালের শক্তি, 5 mW।
+   - **SNR (Signal-to-Noise Ratio):** signal noise-এর কত গুণ। যত বেশি, channel তত পরিষ্কার।
+   - **Linear** মানে সাধারণ সংখ্যা, যেমন 10 গুণ।
+   - **Decibel (dB)** একই অনুপাত লেখার আরেকটি একক। বড় সংখ্যাকে ছোট করে লিখতে log₁₀ ব্যবহার করে। log₁₀ 10 মানে 10-কে কতবার গুণ করলে 10 হয়: 1 বার।
+   - **Channel capacity:** ভুল ছাড়া সেকেন্ডে সর্বোচ্চ যত bit পাঠানো যায়।
 
-   Step 2: In decibels, $SNR_{dB} = 10\log_{10}(SNR) = 10\log_{10}(10) = 10 \times 1$ = **10 dB**.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Part (b)**
+   (a) SNR:
 
-   *Shannon's formula* gives the highest error-free data rate a noisy channel can carry:
+   - ধাপ ১: SNR = 50 mW ÷ 5 mW = **10**। mW কেটে যায়, তাই কোনো একক নেই।
+   - ধাপ ২: dB-তে = 10 × log₁₀ 10 = 10 × 1 = **10 dB**।
 
-   $C = B \log_2(1 + SNR)$
+   (b) Capacity, Shannon-এর সূত্রে:
 
-   Here B = 3 MHz = $3 \times 10^6$ Hz and SNR must be the **linear** value 10, not the dB value.
+   $$C = B \log_2(1 + SNR)$$
 
-   Step 3: $1 + SNR = 11$, and $\log_2 11 = \ln 11 / \ln 2 = 2.3979 / 0.6931 \approx 3.4594$.
+   - ধাপ ৩: B = 3 MHz = 3 × 10⁶ Hz। 1 + SNR = 11।
+   - ধাপ ৪: log₂ 11 বের করতে calculator-এ log 11 ÷ log 2 = 1.0414 ÷ 0.3010 ≈ 3.459।
+   - ধাপ ৫: C = 3 × 10⁶ × 3.459 ≈ 10.38 × 10⁶ bps = **10.38 Mbps**।
 
-   Step 4: $C = 3 \times 10^6 \times 3.4594 \approx 10.38 \times 10^6$ bps ≈ **10.38 Mbps**.
+   যাচাই: log₂ 8 = 3 আর log₂ 16 = 4। 11 এদের মাঝখানে, তাই 3.459 মানানসই।
 
-   **Remember for the exam**
-   - Always convert SNR from dB to linear before using Shannon: $SNR = 10^{SNR_{dB}/10}$.
-   - Common values: 10 dB = 10, 20 dB = 100, 30 dB = 1000, 3 dB ≈ 2.
-   - Shannon capacity is for a **noisy** channel. *Nyquist* bit rate is for a **noiseless** channel: $2B\log_2 L$, where L is the number of signal levels.
-   - Shannon gives the upper limit; Nyquist then tells how many signal levels are needed to approach it.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   ছাপা অপশন নেই, তাই এখানে যে ভুলগুলো বেশি হয় সেগুলো দেখুন:
+
+   - 1 যোগ করতে ভুলে গেলে log₂ 10 ≈ 3.32 হয়, উত্তর আসে 9.97 Mbps। এটি ভুল।
+   - Nyquist-এর 2 গুণ বসালে 20.76 Mbps আসে। Shannon-এর সূত্রে কোনো 2 নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Shannon-এর সূত্রে সবসময় **linear** SNR বসে, dB নয়। এখানে দুটিই 10 হওয়ায় ভুল ধরা পড়ে না, অন্য প্রশ্নে পড়বে।
+   - dB থেকে linear: $SNR = 10^{dB/10}$। 3 dB ≈ 2, 10 dB = 10, 20 dB = 100, 30 dB = 1000।
+   - Power-এর অনুপাতে 10 log₁₀, voltage-এর অনুপাতে 20 log₁₀।
+   - Calculator-এ log₂ না থাকলে: log₂ x = log x ÷ log 2।
 
    </blockquote>
    </details>
@@ -18385,28 +18401,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: 1.536 Mbps — none of the printed options is correct.** Required bit rate = 100 pages/s × 24 lines × 80 characters × 8 bits = 1,536,000 bps.
+   **সঠিক উত্তর: 1,536,000 bps (1.536 Mbps)। ছাপা চারটি অপশনের কোনোটিই সঠিক নয়।** সেকেন্ডে 100 page-এর সব অক্ষর পাঠাতে এতগুলো bit লাগে।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   The *bit rate* is the number of bits that must be sent every second. Multiply out how many bits are in one second's worth of pages:
+   - **Bit:** data-র সবচেয়ে ছোট একক, 0 বা 1।
+   - **Character:** একটি অক্ষর, সংখ্যা বা চিহ্ন। প্রশ্নে বলা আছে, একটি character রাখতে 8 bit লাগে।
+   - **Bit rate:** প্রতি সেকেন্ডে কত bit পাঠাতে হবে। একক bps (bits per second)।
 
-   Step 1: Characters per page = 24 lines × 80 characters = 1920 characters.
-   Step 2: Bits per page = 1920 × 8 bits = 15,360 bits.
-   Step 3: Bits per second = 100 pages × 15,360 bits = 1,536,000 bps = **1.536 Mbps**.
+   তাহলে কাজটা শুধু গোনা: এক সেকেন্ডে যত page, তাতে মোট কত bit?
 
-   This is a well-known example from Forouzan's *Data Communications and Networking*.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the printed options are wrong**
+   ছোট থেকে বড়র দিকে যাই:
 
-   - (a) 25600 bps, (b) 25800 bps, (c) 4000 bps, (d) 10000 bps – all are far smaller than the real need. They do not come from any reasonable step of this calculation; they seem to belong to a different question that was mixed in by mistake.
+   - ধাপ ১: একটি line-এ 80 character, একটি page-এ 24 line। এক page-এ character = 24 × 80 = 1,920।
+   - ধাপ ২: এক page-এ bit = 1,920 × 8 = 15,360।
+   - ধাপ ৩: সেকেন্ডে 100 page, তাই bit = 15,360 × 100 = **1,536,000 bps**।
+   - ধাপ ৪: 1 Mbps = 10 লাখ bps, তাই এটি = **1.536 Mbps**।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - Bit rate = (units per second) × (bits per unit).
-   - 1 kbps = 1000 bps; 1 Mbps = $10^6$ bps (in networking, "k" and "M" are powers of 10).
-   - Related Forouzan examples: a digitized voice channel (4 kHz × 2 samples × 8 bits) = **64 kbps**; HDTV (1920 × 1080 pixels × 30 frames × 24 bits) ≈ 1.5 Gbps.
-   - Bit rate (bits/s) is not the same as baud rate (signal elements/s): bit rate = baud rate × bits per signal element.
+   - (a) 25600 bps, (b) 25800 bps, (d) 10000 bps: এক সেকেন্ডে দুই page-ও পাঠানো যায় না, কারণ দুই page-এই লাগে 30,720 bit।
+   - (c) 4000 bps: এতে সেকেন্ডে এক page-ও হয় না।
+
+   মনে হয় অন্য কোনো প্রশ্নের অপশন ভুল করে এখানে বসেছে। একই প্রশ্ন অন্য পরীক্ষায় 1.536 Mbps অপশনসহ এসেছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Bit rate = সেকেন্ডে page × line × character × প্রতি character-এর bit।
+   - 1 kbps = 1,000 bps, 1 Mbps = 1,000,000 bps। Data পাঠানোর হিসাবে 1024 নয়, 1000 ধরা হয়।
+   - প্রশ্নে byte দেওয়া থাকলে আগে 8 দিয়ে গুণ করে bit বানান।
+   - দ্রুত যাচাই: 100 × 24 × 80 × 8, শেষ উত্তর 15 লাখের একটু বেশি হওয়ার কথা।
 
    </blockquote>
    </details>
@@ -18626,20 +18652,48 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: cannot be decided — the question text is garbled.** "Minimum SNR PC a pulg?" is not a readable question, so no option can be marked with certainty.
+   **সঠিক উত্তর: নিশ্চিত করে বলা যায় না, কারণ প্রশ্নের লেখাটি নষ্ট হয়ে গেছে।** "Minimum SNR PC a pulg?" কোনো অর্থপূর্ণ বাক্য নয়, তাই একটি অপশনকে সঠিক বলে দেওয়া সৎ হবে না।
 
-   **What the question is most likely about.** The options talk about channel bandwidth and signal power, which points to the *Shannon–Hartley theorem*. *SNR* (signal-to-noise ratio) is the signal power divided by the noise power. The theorem gives the highest error-free data rate, called the *channel capacity*:
+   **আগে বেসিকটা বুঝি**
 
-   $C = B \log_2(1 + \text{SNR})$
+   অপশনগুলো দেখে বোঝা যায়, প্রশ্নটি bandwidth, signal power আর SNR-এর সম্পর্ক নিয়ে।
 
-   where $C$ is in bits per second and $B$ is the bandwidth in hertz. For a fixed data rate $C$, bandwidth and SNR can be traded: a **wider bandwidth lets the system work with a lower (minimum) SNR**, and a narrow bandwidth needs a higher SNR. So if the intended question was "what allows the minimum SNR to be lower for the same capacity?", option (a) Higher Channel Bandwidth would fit. If it asked "what raises SNR?", option (c) Higher Signal Power would fit. Because the wording is lost, both readings are possible.
+   - **SNR** (Signal-to-Noise Ratio) = signal-এর শক্তি ÷ noise-এর শক্তি। ভিড়ের মধ্যে কথা বলার মতো: আপনার গলা (signal) হইচইয়ের (noise) চেয়ে কত জোরে।
+   - **Bandwidth:** channel কতটা চওড়া, অর্থাৎ কত frequency জুড়ে signal যেতে পারে।
+   - **Channel capacity (C):** ভুল ছাড়া সেকেন্ডে সর্বোচ্চ যত bit পাঠানো যায়।
 
-   **Remember for the exam:**
-   - SNR in decibels: $\text{SNR}_{dB} = 10 \log_{10}(P_{signal}/P_{noise})$; 30 dB = a power ratio of 1000.
-   - Shannon capacity: $C = B \log_2(1 + S/N)$ (noisy channel).
-   - Nyquist rate: $C = 2B \log_2 M$ (noiseless channel, $M$ signal levels).
-   - Raising signal power raises SNR; raising noise or bandwidth (for fixed noise density) lowers it.
-   - In PCM, each extra bit per sample improves the quantisation SNR by about 6 dB.
+   Shannon-এর সূত্র এই তিনটিকে জোড়া দেয়:
+
+   $$C = B \log_2(1 + SNR)$$
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ধরুন আমাদের 6 Mbps দরকার। দুইভাবে পাওয়া যায়:
+
+   | Bandwidth | দরকারি SNR | হিসাব |
+   |---|---|---|
+   | 1 MHz | 63 | 1 × log₂ 64 = 6 |
+   | 2 MHz | 7 | 2 × log₂ 8 = 6 |
+
+   Bandwidth দ্বিগুণ করতেই দরকারি SNR 63 থেকে 7-এ নেমে এল। এখান থেকে দুটি সম্ভাব্য প্রশ্ন দাঁড়ায়:
+
+   - "কী থাকলে **কম (minimum) SNR**-এও কাজ চলে?" হলে উত্তর (a) Higher Channel Bandwidth।
+   - "কী করলে **SNR বাড়ে**?" হলে উত্তর (c) Higher Signal Power।
+
+   মূল বাক্যটি হারিয়ে যাওয়ায় কোনটি চাওয়া হয়েছিল, তা জানা যায় না।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Higher Channel Bandwidth: একই speed-এর জন্য কম SNR লাগে।
+   - (b) Lower Signal Power: signal দুর্বল হয়, তাই SNR কমে যায়।
+   - (c) Higher Signal Power: SNR বাড়ে।
+   - (d) None: প্রশ্ন না জেনে এটিও নিশ্চিত করা যায় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - SNR বাড়ে signal power বাড়ালে বা noise কমালে।
+   - একই capacity ধরে রাখতে bandwidth বাড়ালে SNR কম হলেও চলে। এই ধারণা **spread spectrum**-এ কাজে লাগে।
+   - SNR(dB) = 10 log₁₀ SNR। যেমন 1000 গুণ = 30 dB।
 
    </blockquote>
    </details>
@@ -18905,25 +18959,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) None of the above.** We cannot find the minimum sampling rate of a **bandpass** signal from its bandwidth alone, because we do not know where the band starts and ends, so we do not know its highest frequency.
+   **সঠিক উত্তর: (d) None of the above।** Bandpass signal-এর শুধু চওড়াটুকু জানা আছে, কোথায় শুরু বা শেষ তা জানা নেই। তাই sampling rate বের করা যায় না।
 
-   The **Nyquist theorem** says the sampling rate must be at least **twice the highest frequency** in the signal ($f_s \ge 2f_{max}$). It is about the highest frequency, not the bandwidth.
+   **আগে বেসিকটা বুঝি**
 
-   - A **low-pass** signal has frequencies from 0 up to some $f_{max}$. Here bandwidth = $f_{max}$, so knowing the bandwidth is enough. A 300 kHz low-pass signal needs 2 × 300 kHz = 600,000 samples per second.
-   - A **bandpass** signal has frequencies from some lower edge $f_L$ to an upper edge $f_H$, where $f_L$ is not zero. A 300 kHz bandwidth could be 0.1–0.4 MHz or 10.0–10.3 MHz. The highest frequency is different in each case, so the needed sampling rate is different too.
+   - **Sampling rate:** ঢেউ থেকে সেকেন্ডে কতবার মাপ নেওয়া হয়।
+   - **Nyquist theorem:** sampling rate হতে হবে signal-এর **সর্বোচ্চ frequency**-র অন্তত দ্বিগুণ। খেয়াল করুন, bandwidth-এর দ্বিগুণ বলা হয়নি।
+   - **Bandwidth:** সর্বোচ্চ frequency − সর্বনিম্ন frequency।
 
-   So with only "bandwidth = 300 kHz" given, no single minimum rate can be stated. Special *bandpass sampling* (undersampling) can sometimes go as low as 2 × bandwidth, but only when the band sits in a lucky position (its upper edge is a whole-number multiple of the bandwidth). The band edges are not given, so even that cannot be promised. This is exactly how the standard textbook (Forouzan, *Data Communications and Networking*) solves this example.
+   Signal দুই ধরনের:
 
-   **Why the other options are wrong:**
-   - **a) 600,000 samples per second** - this is the answer for a *low-pass* signal of 300 kHz, not a bandpass one. It assumes the band starts at 0 Hz.
-   - **b) 600,00 samples per second** - a misprinted number, and the same wrong idea as (a).
-   - **c) 600 kHz** - also the low-pass answer, written in the wrong unit for a sampling rate.
+   - **Low-pass:** শুরু 0 Hz থেকে। তাই bandwidth আর সর্বোচ্চ frequency একই সংখ্যা।
+   - **Bandpass:** শুরু 0 থেকে নয়, মাঝের কোনো জায়গা থেকে।
 
-   **Remember for the exam:**
-   - Nyquist rate = 2 × highest frequency.
-   - Low-pass signal: bandwidth = highest frequency, so $f_s = 2B$.
-   - Bandpass signal: the rate depends on where the band lies; you need $f_H$ (and $f_L$).
-   - Sampling below the Nyquist rate causes **aliasing** (high frequencies look like low ones).
+   **এবার প্রশ্নটা সমাধান করি**
+
+   300 kHz চওড়া bandpass signal কোথায় কোথায় থাকতে পারে, দেখুন:
+
+   | শুরু | শেষ (সর্বোচ্চ) | Bandwidth | সর্বোচ্চ-র দ্বিগুণ |
+   |---|---|---|---|
+   | 100 kHz | 400 kHz | 300 kHz | 800,000 sample/s |
+   | 1000 kHz | 1300 kHz | 300 kHz | 2,600,000 sample/s |
+
+   - ধাপ ১: দুটিরই bandwidth 300 kHz, কিন্তু দরকারি rate আলাদা।
+   - ধাপ ২: প্রশ্নে শুরু বা শেষ বলা নেই, তাই সর্বোচ্চ frequency জানা যায় না।
+   - ধাপ ৩: সর্বোচ্চ frequency ছাড়া Nyquist-এর নিয়ম বসানো যায় না। তাই উত্তর **None of the above**। Forouzan-এর বইয়েও এমন উদাহরণের উত্তর একই: বলা সম্ভব নয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 600,000 samples per second হলো **low-pass** signal-এর উত্তর: 2 × 300,000। শুরু 0 ধরে নিলে এটি আসে।
+   - (b) "600,00" সংখ্যাটিই ঠিকভাবে ছাপা হয়নি। 60,000 ধরলেও কোনো নিয়মে আসে না।
+   - (c) 600 kHz আসলে (a)-র কথাই অন্য এককে বলা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - "**Low-pass**" থাকলে: rate = 2 × bandwidth।
+   - "**Bandpass**" থাকলে ও শুধু bandwidth দেওয়া থাকলে: বলা যায় না।
+   - আলাদা একটি কৌশল আছে, **bandpass sampling**। এতে বিশেষ অবস্থানে থাকা signal 2 × bandwidth হারেও sample করা যায়। তবে সেখানেও band-এর শুরু ও শেষ জানতে হয়।
+   - দরকারের চেয়ে কম sample নিলে উঁচু frequency-কে নিচু বলে মনে হয়। এই ভুলের নাম **aliasing**।
 
    </blockquote>
    </details>
@@ -18940,26 +19013,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) TDM.** Time Division Multiplexing is a digital technique: it shares one link by giving each digital source its own repeating time slot.
+   **সঠিক উত্তর: (c) TDM।** TDM পালা করে bit পাঠায়, তাই এটি digital signal-এর technique। বাকি দুটি analog।
 
-   **Multiplexing** lets many signals share one link. In **TDM**, the link's full bandwidth is given to one source at a time, for a very short time slot, and the sources take turns in a fixed cycle. Bits (or bytes) from each source are interleaved into frames. Because it works with bits and slots, TDM is designed for **digital** data. Analog sources can still use it, but only after they are first converted to digital (for example, by PCM).
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **a) WDM** - Wavelength Division Multiplexing combines light signals of different colours (wavelengths) in an optical fibre. It is an analog technique, like FDM for light.
-   - **b) FDM** - Frequency Division Multiplexing gives each signal its own frequency band. It is an analog technique.
-   - **d) All of the above** - wrong, because FDM and WDM are analog techniques.
+   - **Digital signal:** শুধু নির্দিষ্ট কয়েকটি মান থাকে, যেমন 0 আর 1। Switch-এর মতো: জ্বলা বা নেভা।
+   - **Analog signal:** মান একটানা বদলায়, যেমন গলার আওয়াজের ঢেউ।
+   - **Multiplexing:** একটি line দিয়ে একসঙ্গে অনেকের signal পাঠানো।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Technique | Signal type | Shares the link by |
+   - ধাপ ১: **TDM** (Time Division Multiplexing) line-এর সময়কে ছোট ছোট **slot**-এ ভাগ করে। A-র কয়েকটি bit, তারপর B-র, তারপর C-র, আবার A-র।
+   - ধাপ ২: Bit আলাদা আলাদা টুকরা, তাই এদের কেটে slot-এ বসানো সহজ। এজন্য TDM digital data-র সঙ্গে মানায়।
+   - ধাপ ৩: গলার আওয়াজের মতো analog জিনিসও TDM-এ যায়, তবে সাধারণত আগে PCM দিয়ে digital বানিয়ে নিতে হয়।
+   - ধাপ ৪: FDM ও WDM ভাগ করে frequency বা আলোর wavelength। সেখানে signal-গুলো একটানা ঢেউ হিসেবে পাশাপাশি চলে, তাই বইয়ে এদের **analog technique** বলা হয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) WDM (Wavelength Division Multiplexing) optical fibre-এ নানা রঙের আলো একসঙ্গে পাঠায়। এটি আসলে আলোর FDM।
+   - (b) FDM প্রতিটি signal-কে আলাদা frequency band দেয়, যেমন radio station।
+   - (d) সবগুলো হতে পারে না, কারণ FDM ও WDM analog।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Technique | ধরন | কী ভাগ হয় |
    |---|---|---|
-   | FDM | Analog | Frequency bands |
-   | WDM | Analog (light) | Wavelengths |
-   | TDM | Digital | Time slots |
+   | FDM | analog | frequency |
+   | WDM | analog | আলোর wavelength |
+   | TDM | **digital** | সময় |
 
-   - Synchronous TDM gives every source a fixed slot, even if it has nothing to send (slots can be wasted).
-   - Statistical (asynchronous) TDM gives slots only to sources that have data, so it carries an address in each slot.
-   - T1 (1.544 Mbps) and E1 (2.048 Mbps) telephone lines use TDM.
+   - **Synchronous TDM:** সবার slot বাঁধা, data না থাকলে slot ফাঁকা যায়।
+   - **Statistical TDM:** শুধু যার data আছে সে slot পায়। কার data তা বোঝাতে slot-এ ঠিকানা (address) লাগে।
+   - T1 (1.544 Mbps) ও E1 (2.048 Mbps) line TDM ব্যবহার করে।
 
    </blockquote>
    </details>
@@ -18976,31 +19061,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) 6 Mbps.** Using Shannon's formula, $C = B\log_2(1 + SNR) = 10^6 \times \log_2(64) = 10^6 \times 6 = 6$ Mbps.
+   **সঠিক উত্তর: (b) 6 Mbps।** SNR 63 হলে প্রতি Hz-এ 6 bit পর্যন্ত যেতে পারে, আর channel 1 MHz চওড়া।
 
-   **Channel capacity** is the highest bit rate a noisy channel can carry. The **Shannon capacity** formula gives it:
+   **আগে বেসিকটা বুঝি**
 
-   $C = B \log_2(1 + SNR)$
+   - **Bandwidth (B):** channel কত frequency জুড়ে signal নিতে পারে। এখানে 1 MHz = 10⁶ Hz।
+   - **SNR:** signal noise-এর কত গুণ জোরালো। এখানে 63 গুণ।
+   - প্রশ্নে SNR আছে, মানে channel-এ noise আছে। তাই লাগবে **Shannon**-এর সূত্র, যা সর্বোচ্চ সম্ভব bit rate বলে দেয়:
 
-   where B is the bandwidth in Hz and SNR is the signal-to-noise ratio (as a plain number, not in dB).
+   $$C = B \log_2(1 + SNR)$$
 
-   **Step 1:** B = 1 MHz = $10^6$ Hz, SNR = 63.
+   log₂ 64 মানে 2-কে কতবার গুণ করলে 64 হয়। 2, 4, 8, 16, 32, 64, গুনলে ছয় বার।
 
-   **Step 2:** 1 + SNR = 64, and $\log_2 64 = 6$ (because $2^6 = 64$).
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Step 3:** C = $10^6 \times 6$ = **6 Mbps**.
+   - ধাপ ১: 1 + SNR = 1 + 63 = 64।
+   - ধাপ ২: log₂ 64 = 6।
+   - ধাপ ৩: C = 10⁶ × 6 = 6,000,000 bps = **6 Mbps**।
 
-   This is the upper limit. In the textbook version of this example, the designer then chooses a lower rate (4 Mbps) for safety and uses Nyquist to find the number of levels. But the bit rate that the formula gives is 6 Mbps.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Why the other options are wrong:**
-   - **a) 4 Mbps** - a practical rate chosen below the limit, not the result of the formula.
-   - **c) 8 Mbps** and **d) 10 Mbps** - above the Shannon limit, so they cannot be achieved on this channel.
+   - (a) 4 Mbps কেন অপশনে? বইয়ের মূল উদাহরণে 6 Mbps বের করার পর বলা হয়, ভালো ফলের জন্য একটু কম, যেমন 4 Mbps, বেছে নিই। সেটি নিজের পছন্দের মান, সূত্রের ফল নয়।
+   - (c) 8 Mbps-এর জন্য log₂-এর মান 8, মানে SNR 255 লাগত।
+   - (d) 10 Mbps-এর জন্য SNR 1023 লাগত। (c) ও (d) এই channel-এর সীমার বাইরে।
 
-   **Remember for the exam:**
-   - Shannon (noisy channel): $C = B\log_2(1 + SNR)$ - gives the upper limit.
-   - Nyquist (noiseless channel): bit rate = $2B\log_2 L$ - gives the number of levels L.
-   - Example: for 4 Mbps on a 1 MHz channel, $4 = 2 \times 1 \times \log_2 L$, so L = 4 levels.
-   - If SNR is given in dB, convert first: $SNR = 10^{SNR_{dB}/10}$.
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - এই উদাহরণের পরের অংশও পরীক্ষায় আসে: 4 Mbps পাঠাতে **কয়টি signal level** লাগবে? তখন Nyquist-এর সূত্র: bit rate = 2B log₂ L।
+     - 4 Mbps = 2 × 1 MHz × log₂ L, তাই log₂ L = 2, অর্থাৎ **L = 4**।
+   - মানে Shannon বলে সর্বোচ্চ কত, আর Nyquist বলে সেজন্য কয়টি level লাগবে।
+   - দ্রুত হিসাব: SNR 3, 7, 15, 31, 63 হলে প্রতি Hz-এ bit যথাক্রমে 2, 3, 4, 5, 6।
+   - SNR dB-তে দেওয়া থাকলে আগে $10^{dB/10}$ দিয়ে সাধারণ সংখ্যা বানান।
 
    </blockquote>
    </details>
@@ -19017,29 +19108,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) 9600 bps.** A voice-band (telephone-grade) channel is commonly said to carry data at speeds up to 9600 bps.
+   **সঠিক উত্তর: (C) 9600 bps।** Computer শেখার প্রচলিত বইয়ে voice band-এর সর্বোচ্চ data speed 9600 bps ধরা হয়।
 
-   A **voice-band** channel is an ordinary telephone line. It passes only about 300–3400 Hz, which is enough for human speech. Data can be sent over it only by a **modem**, which turns bits into audio tones. Textbooks classify data channels by speed into three bands:
+   **আগে বেসিকটা বুঝি**
 
-   - **Narrow band** - very slow channels, about 45–300 bps (telegraph lines).
-   - **Voice band** - telephone lines, up to about 9600 bps.
-   - **Broad band** - wide channels such as coaxial cable, fibre and microwave, from tens of kbps to many Mbps.
+   - **Voice band:** সাধারণ telephone line-এর frequency range, প্রায় 300 থেকে 3400 Hz। মানুষের কথা বোঝার জন্য এটুকুই যথেষ্ট, তাই নাম "voice" band।
+   - **bps:** bits per second, সেকেন্ডে কত bit যায়।
+   - **Modem:** telephone line দিয়ে data পাঠানোর device। এটি bit-কে শব্দের মতো signal বানায়, অপর পাশে আবার bit বানায়।
 
-   Modem standards such as V.29 and V.32 run at 9600 bps on voice lines. (Later modems such as V.34 and V.90 reached 33.6 and 56 kbps with advanced coding, but the classic textbook value for this MCQ is 9600 bps.)
+   Data পাঠানোর গতি অনুযায়ী channel-কে তিন ভাগ করা হয়: ধীর **narrow band**, মাঝারি **voice band** আর দ্রুত **broad band**।
 
-   **Why the other options are wrong:**
-   - **A) 6900 bps** - a scrambled form of 9600; not a standard rate.
-   - **B) 6900 kbps** and **D) 9600 kbps** - kilobits per second; millions of bits are far beyond what a 4 kHz phone line can carry.
+   **মনে রাখার সহজ উপায়**
 
-   **Remember for the exam:**
+   - Telephone line সরু পথ। তাই এতে kbps-এর বিশাল অঙ্ক চলে না, হাজার bps-এর ঘরেই থাকে।
+   - পুরোনো modem-গুলোর গতি ধাপে ধাপে বেড়েছে: 300, 1200, 2400, 4800, **9600** bps। এই তালিকার শেষ ধাপটিই উত্তর।
 
-   | Band | Typical speed | Example |
+   একটি সত্যি কথা জেনে রাখুন: পরের modem আরও দ্রুত হয়েছে, 33.6 kbps, এমনকি 56 kbps। তাই 9600 bps প্রকৃতির চূড়ান্ত সীমা নয়, পুরোনো বইয়ের শ্রেণিবিভাগের সংখ্যা। তবে MCQ-তে এটিই চাওয়া হয়, আর অপশনেও এর চেয়ে মানানসই কিছু নেই।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) 6900 bps-এ 9600-র অঙ্ক উল্টে দেওয়া হয়েছে। এমন কোনো প্রচলিত গতি নেই।
+   - (B) 6900 kbps-এ অঙ্কও উল্টো, এককও ভুল।
+   - (D) 9600 kbps মানে 9600 bps-এর হাজার গুণ, 9.6 Mbps। Telephone-এর voice band-এ এটি অসম্ভব। সংখ্যা মিলিয়ে একক না দেখলে এখানে ভুল হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Band | প্রচলিত গতি | উদাহরণ |
    |---|---|---|
-   | Narrow band | 45-300 bps | Telegraph |
-   | Voice band | Up to 9600 bps | Telephone line + modem |
-   | Broad band | 1 Mbps and above | Coaxial cable, fibre, microwave |
+   | Narrow band | 45–300 bps | telegraph |
+   | Voice band | 9600 bps পর্যন্ত | telephone line |
+   | Broad band | 1 Mbps বা বেশি | coaxial cable, optical fibre |
 
-   - A voice channel is usually taken as 4 kHz wide; digitised voice = 64 kbps.
+   - অপশনে bps আর kbps দুটিই থাকলে আগে একক মিলিয়ে নিন।
+   - গলার আওয়াজকে digital করলে লাগে 64 kbps। সেটি আলাদা বিষয়, voice band modem-এর গতি নয়।
 
    </blockquote>
    </details>
@@ -19056,31 +19157,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) 86.4 µs.** Each packet takes 9.6 µs to send, and the 10th packet must wait while the 9 packets ahead of it are sent: 9 × 9.6 = 86.4 µs.
+   **সঠিক উত্তর: (b) 86.4।** একটি packet পাঠাতে 9.6 µs লাগে, আর 10ম packet-এর সামনে 9টি packet আছে: 9 × 9.6 = 86.4 µs।
 
-   **Queuing delay** is the time a packet waits in the router's buffer before its own transmission starts. If packets arrive together, they leave one after another, so each one waits for all the packets in front of it.
+   **আগে বেসিকটা বুঝি**
 
-   **Step 1:** Size of one packet = 1200 bytes × 8 = 9,600 bits.
+   - **Packet:** data-র একটি টুকরা। এখানে প্রতিটি 1200 byte।
+   - **Router:** packet এক পথ থেকে অন্য পথে পাঠানোর device। একবারে একটি packet-ই পাঠাতে পারে।
+   - **Queue:** অপেক্ষার লাইন। একসঙ্গে অনেক packet এলে বাকিরা এখানে দাঁড়ায়।
+   - **Queuing delay:** নিজের পালা শুরু হওয়ার **আগে** যত সময় দাঁড়াতে হয়।
 
-   **Step 2:** Transmission time of one packet = bits ÷ rate = 9,600 ÷ $10^9$ s = 9.6 × $10^{-6}$ s = **9.6 µs**.
+   ব্যাংকের কাউন্টারের মতো। আপনি লাইনে 10 নম্বর হলে আপনার আগে 9 জনের কাজ শেষ হতে হবে। নিজের কাজের সময়টা অপেক্ষার মধ্যে পড়ে না।
 
-   **Step 3:** The 10th packet is last in the queue. It waits for packets 1 to 9: 9 × 9.6 µs = **86.4 µs**.
+   ![10টি packet-এর লাইন; প্রথম 9টি পাঠাতে 86.4 µs, এরপর 10ম packet-এর পালা](images/computer-networks-queuing-delay-0381.svg)
+   *নীল 9টি packet শেষ হলে তবেই সবুজ 10ম packet-এর পালা।*
 
-   **Why the other options are wrong:**
-   - **a) 96** - this is 10 × 9.6 µs. It includes the 10th packet's own transmission time, which is *transmission* delay, not *queuing* delay.
-   - **c) 115.2** and **d) 120** - do not match the numbers (they would need 12 or more packets ahead).
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
+   - ধাপ ১: একটি packet = 1200 × 8 = 9,600 bit।
+   - ধাপ ২: 1 Gbps = সেকেন্ডে 10⁹ bit। একটি packet পাঠাতে সময় = 9,600 ÷ 10⁹ s = 9.6 × 10⁻⁶ s = 9.6 µs।
+   - ধাপ ৩: 10ম packet-এর সামনে আছে 10 − 1 = 9টি packet।
+   - ধাপ ৪: Queuing delay = 9 × 9.6 = **86.4 µs**।
 
-   | Delay | Formula / meaning |
-   |---|---|
-   | Transmission delay | Packet length L ÷ link rate R |
-   | Propagation delay | Distance d ÷ signal speed s |
-   | Queuing delay | Waiting time in the buffer |
-   | Processing delay | Time to check the header and decide the route |
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - Total nodal delay = processing + queuing + transmission + propagation.
-   - For N packets arriving together, the n-th packet waits (n − 1) × L/R.
+   - (a) 96 আসে 10 × 9.6 করলে। এতে 10ম packet-এর নিজের পাঠানোর সময়ও ঢুকে গেছে, যা **transmission delay**।
+   - (c) 115.2 = 12 × 9.6, মানে সামনে 12টি packet থাকলে।
+   - (d) 120 = 12.5 × 9.6, packet-এর সংখ্যা পূর্ণ সংখ্যা হয় না, তাই এটিও মেলে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - একসঙ্গে আসা packet-এর মধ্যে n-তমটির queuing delay = (n − 1) × L/R। L = packet-এর bit, R = line-এর গতি।
+   - প্রথম packet-এর queuing delay = 0।
+   - **Transmission delay** = L ÷ R। **Propagation delay** = দূরত্ব ÷ signal-এর গতি।
+   - **Processing delay** = header দেখে পথ ঠিক করার সময়।
+   - একটি node-এ মোট delay = processing + queuing + transmission + propagation।
+   - Byte দেওয়া থাকলে আগে 8 দিয়ে গুণ করুন।
 
    </blockquote>
    </details>
@@ -19097,29 +19208,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) TDM.** Time Division Multiplexing combines several signals on one link by giving each signal its own time slot in turn.
+   **সঠিক উত্তর: (b) TDM।** প্রত্যেককে আলাদা সময় বা time slot দিয়ে একটি line ভাগ করার নাম Time Division Multiplexing।
 
-   **Multiplexing** means sending many signals over a single medium. In **TDM**, each sender gets the whole link, but only for a short time slot. The multiplexer goes round all inputs in a fixed order, takes a small piece of data from each, and puts the pieces into a **frame**. This repeats very fast, so every sender seems to have its own line. TDM suits digital data, such as digital telephone trunks (T1/E1).
+   **আগে বেসিকটা বুঝি**
 
-   ![Synchronous TDM: four computers feed a multiplexer, and each output frame has one fixed slot per computer](images/computer-networks-synchronous-tdm-slots.png)
-   *Figure: Synchronous TDM gives each source a fixed slot in every frame. Source: GeeksforGeeks.*
+   - **Medium:** যে পথে signal যায়, যেমন তার, fibre বা বাতাস।
+   - **Multiplexing:** একটি medium দিয়ে অনেকের signal পাঠানো, যাতে প্রত্যেকের জন্য আলাদা তার না লাগে।
+   - **Time slot:** সময়ের ছোট্ট একটি টুকরা, যেটুকু একজনের পালা।
 
-   **Why the other options are wrong:**
-   - **a) FDM** - gives each signal a different *frequency band*, and all signals are sent at the same time. Example: radio.
-   - **c) WDM** - gives each signal a different *wavelength* (colour) of light in an optical fibre.
-   - **d) SDM** - Space Division Multiplexing uses separate physical paths, such as different wires or fibres in a cable.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
+   ধরুন A, B, C তিনজন একই line ব্যবহার করছে। TDM-এ line-এ data যায় এভাবে:
 
-   | Technique | Each signal gets | Example |
-   |---|---|---|
-   | FDM | A frequency band | Radio, TV |
-   | TDM | A time slot | Digital telephone lines |
-   | WDM | A wavelength of light | Optical fibre |
-   | SDM | A separate physical path | Multi-core cable |
+   | Slot 1 | Slot 2 | Slot 3 | Slot 4 | Slot 5 | Slot 6 |
+   |---|---|---|---|---|---|
+   | A | B | C | A | B | C |
 
-   - Synchronous TDM: fixed slots, may waste empty slots.
-   - Statistical TDM: slots only for senders with data; each slot carries an address.
+   - ধাপ ১: প্রথম তিনটি slot মিলে একটি **frame**, মানে সবার একবার করে পালা। পরের তিনটি আরেকটি frame।
+   - ধাপ ২: নিজের slot-এ প্রত্যেকে line-এর পুরো bandwidth পায়।
+   - ধাপ ৩: পালা এত দ্রুত ঘোরে যে সবাই মনে করে line-টি তার একার।
+   - ধাপ ৪: প্রশ্নের "assigning different **time** slots" কথাটিই নামের **Time** Division-এর সঙ্গে মিলে যায়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) FDM সময় নয়, **frequency** ভাগ করে। সবাই একসঙ্গে পাঠায়, যেমন radio station।
+   - (c) WDM optical fibre-এ আলোর **wavelength** (রং) ভাগ করে।
+   - (d) SDM (Space Division Multiplexing) আলাদা **পথ** দেয়, যেমন cable-এর ভেতরে আলাদা তার বা fibre।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - নামের প্রথম অক্ষরেই উত্তর: **T** = time, **F** = frequency, **W** = wavelength, **S** = space।
+   - **Synchronous TDM:** slot বাঁধা, কেউ চুপ থাকলে তার slot নষ্ট হয়।
+   - **Statistical TDM:** যার data আছে শুধু সে slot পায়, তাই line-এর অপচয় কম।
+   - TDM-এ দুই পাশের ঘড়ি মেলানো (synchronization) জরুরি।
+   - উদাহরণ: T1 ও E1 digital telephone line।
 
    </blockquote>
    </details>
@@ -19136,37 +19258,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (B) 2.** In Ethernet (CSMA/CD) a frame must still be sending when a collision signal comes back, so transmission time ≥ 2 × propagation time. This gives a maximum cable length of 2 km.
+   **সঠিক উত্তর: (B) 2।** Frame পাঠাতে 20 µs লাগে। এই সময়ের মধ্যে signal-কে cable-এর শেষ মাথায় গিয়ে ফিরে আসতে হবে, তাই cable সর্বোচ্চ 2 km।
 
-   **The rule behind it (CSMA/CD)**
+   **আগে বেসিকটা বুঝি**
 
-   Classic Ethernet uses **CSMA/CD** (Carrier Sense Multiple Access with Collision Detection). A station can detect a collision only **while it is still transmitting**. In the worst case, the collision happens at the far end of the cable, and the "collision news" needs one more trip back. So the frame must last at least one full **round trip**:
+   পুরোনো Ethernet-এ অনেক computer একই cable ভাগ করে ব্যবহার করত। দুজন একসঙ্গে পাঠালে signal মিশে নষ্ট হয়, এর নাম **collision**। এটি সামলানোর নিয়ম **CSMA/CD**:
 
-   $$T_{transmission} \ge 2 \times T_{propagation}$$
+   - আগে শোনো, line ফাঁকা কি না।
+   - পাঠানোর সময়ও শুনতে থাকো, collision হলো কি না।
 
-   **Step-by-step calculation**
+   মূল কথা: computer collision ধরতে পারে শুধু **যতক্ষণ সে নিজে পাঠাচ্ছে**। পাঠানো শেষ হওয়ার পর খবর এলে সে বুঝবে না যে তার frame-ই নষ্ট হয়েছে।
 
-   - Frame size L = 10,000 bits, data rate B = 500 Mbps = $500 \times 10^6$ bps.
-   - Transmission time = L ÷ B = $10{,}000 \div (500 \times 10^6) = 20 \times 10^{-6}$ s = **20 µs**.
-   - So the one-way propagation time can be at most 20 ÷ 2 = **10 µs**.
-   - Signal speed v = 2,00,000 km/s = $2 \times 10^5$ km/s (the source writes 2,00,000 in the Indian/Bangladeshi digit grouping; it means 200,000).
-   - Maximum length = v × propagation time = $2 \times 10^5 \times 10 \times 10^{-6}$ = **2 km**.
+   ![A থেকে B পর্যন্ত signal যেতে 10 µs, collision-এর খবর ফিরতে 10 µs, মোট 20 µs](images/computer-networks-csma-cd-length-0383.svg)
+   *সবচেয়ে খারাপ অবস্থায় collision হয় শেষ মাথায়, তাই যাওয়া ও আসা দুটোই ধরতে হয়।*
 
-   Short formula: $d_{max} = \dfrac{L \times v}{2B} = \dfrac{10{,}000 \times 200{,}000}{2 \times 500 \times 10^6} = 2$ km.
+   তাই নিয়ম দাঁড়ায়: frame পাঠানোর সময় (Tₜ) ≥ 2 × একদিকে যাওয়ার সময় (Tₚ)।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **(A) 1 km** – a 1 km cable would work, but it is not the **maximum**. The round trip is only 10 µs, so the cable could be longer.
-   - **(C) 2.5 km** – round trip = 2 × 2.5 ÷ 200,000 s = 25 µs, which is more than the 20 µs frame time. A collision could be missed.
-   - **(D) 5 km** – this comes from forgetting the factor 2 (using $T_t = T_p$). Round trip would be 50 µs, far too long.
+   - ধাপ ১: Tₜ = frame size ÷ গতি = 10,000 ÷ (500 × 10⁶) s = 20 µs।
+   - ধাপ ২: 20 µs-এর মধ্যে যাওয়া ও আসা দুটোই হতে হবে। তাই একদিকে সর্বোচ্চ 20 ÷ 2 = 10 µs।
+   - ধাপ ৩: Signal-এর গতি 2,00,000 km/s (দুই লাখ)। 10 µs = 10 × 10⁻⁶ s।
+   - ধাপ ৪: দূরত্ব = 200,000 × 10 × 10⁻⁶ = **2 km**।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - CSMA/CD condition: $T_t \ge 2T_p$, which means **minimum frame size** $L_{min} = 2 \times T_p \times B$.
-   - Keep the frame size fixed and **raise the data rate**, and the maximum cable length **falls** (that is why Fast Ethernet allows a much shorter collision domain than 10 Mbps Ethernet).
-   - Classic 10 Mbps Ethernet: minimum frame 64 bytes = 512 bits = 51.2 µs.
-   - Transmission time depends on size and bandwidth; propagation time depends on distance and signal speed.
-   - This is a well-known GATE CS 2013 question.
+   - (A) 1 km cable চলবে, কিন্তু সেটি **সর্বোচ্চ** নয়।
+   - (C) 2.5 km হলে যাওয়া-আসায় 25 µs লাগে, 20 µs-এর বেশি। Collision ধরা নাও পড়তে পারে।
+   - (D) 5 km হলে যাওয়া-আসায় 50 µs লাগে। এমনকি ফেরার সময়টা ধরতে ভুলে গেলেও আসে 4 km, 5 নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - সর্বোচ্চ দৈর্ঘ্য = (L × v) ÷ (2 × R)। L = frame-এর bit, v = signal-এর গতি, R = data rate।
+   - সবচেয়ে ছোট frame = 2 × Tₚ × R।
+   - Data rate বাড়ালে frame দ্রুত শেষ হয়, তাই cable ছোট করতে হয়।
+   - 10 Mbps Ethernet-এ সবচেয়ে ছোট frame 64 byte = 512 bit, পাঠাতে 51.2 µs।
+   - অঙ্কটি GATE CS 2013-এ এসেছিল।
 
    </blockquote>
    </details>
@@ -19185,25 +19312,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) LC.** The LC connector is the standard small-form-factor fibre connector on SFP and SFP+ transceivers.
+   **সঠিক উত্তর: (C) LC।** SFP module আকারে ছোট, তাই তাতে ছোট আকারের LC connector লাগে।
 
-   **Why it is right:** An **SFP** (Small Form-factor Pluggable) is a small module that plugs into a switch or router port and turns electrical signals into light for a fibre link. **SFP+** is the faster 10 Gbps version. Because SFP modules are small, they need a small connector. The **LC** (Lucent Connector) has a 1.25 mm ferrule (the ceramic tip that holds the fibre), half the size of SC or ST. It uses a push-and-latch clip like an RJ-45 plug, and usually comes as a duplex pair (one fibre to send, one to receive). That is why almost all SFP/SFP+ optics use duplex LC.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **A) ST** (Straight Tip) is an older, round, bayonet (push-and-twist) fibre connector with a 2.5 mm ferrule; too big for SFP.
-   - **B) SC** (Subscriber/Standard Connector) is a square push-pull connector with a 2.5 mm ferrule. It was used with older **GBIC** modules, not SFP.
-   - **D) BNC** is a connector for **coaxial copper** cable (CCTV, old 10BASE2 Ethernet), not fibre at all.
+   - **Optical fiber:** কাচের সরু তন্তু, যার ভেতর দিয়ে আলো হয়ে data যায়।
+   - **Connector:** cable-এর মাথার plug, যা দিয়ে cable যন্ত্রে লাগানো হয়।
+   - **Transceiver:** transmitter + receiver। যে যন্ত্রাংশ বিদ্যুতের signal-কে আলো বানিয়ে পাঠায়, আবার আলো থেকে বিদ্যুৎ বানায়।
+   - **SFP** (Small Form-factor Pluggable): switch বা router-এর port-এ লাগানো যায় এমন ছোট transceiver। **SFP+** এর দ্রুততর রূপ, 10 Gbps।
+   - **Ferrule:** connector-এর মাথার সরু নল, যা fiber-কে ধরে রাখে।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Connector | Cable type | Common use |
+   - ধাপ ১: প্রশ্নের সূত্র "small-form-factor", মানে ছোট আকার।
+   - ধাপ ২: ferrule-এর মাপ দেখুন। LC-র 1.25 mm, আর SC ও ST-র 2.5 mm। LC ঠিক অর্ধেক।
+   - ধাপ ৩: SFP-তে দুটি fiber পাশাপাশি লাগে, একটি পাঠানোর, একটি নেওয়ার। ছোট জায়গায় দুটি LC সহজে বসে। তাই SFP/SFP+-এ সাধারণত **duplex LC** (জোড়া LC) থাকে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) ST গোল, ঘুরিয়ে আটকাতে হয়, ferrule 2.5 mm। পুরোনো network-এ দেখা যায়।
+   - (B) SC চারকোনা, ঠেলে ঢোকাতে হয়, ferrule 2.5 mm। SFP-র আগের বড় আকারের **GBIC** module-এ চলত।
+   - (D) BNC fiber-এর connector-ই নয়। এটি coaxial (তামার) cable-এর, যেমন CCTV camera-র তারে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Connector | Cable | চেনার উপায় |
    |---|---|---|
-   | LC | fibre (small form factor) | SFP / SFP+ optics |
-   | SC | fibre | GBIC, FTTH/GPON |
-   | ST | fibre | older LAN, legacy patch panels |
-   | MPO/MTP | fibre (many fibres) | 40G/100G data centres |
-   | RJ-45 (8P8C) | twisted pair | Ethernet |
-   | BNC | coaxial | CCTV, 10BASE2 |
+   | LC | fiber | ছোট, clip দিয়ে আটকায়, SFP/SFP+ |
+   | SC | fiber | চারকোনা, ঠেলে লাগানো, GBIC |
+   | ST | fiber | গোল, ঘুরিয়ে লাগানো |
+   | BNC | coaxial | গোল, ঘুরিয়ে লাগানো, CCTV |
+   | RJ-45 | twisted pair | সাধারণ LAN cable |
+
+   - মনে রাখার কৌশল: **L**C = **L**ittle Connector।
 
    </blockquote>
    </details>
@@ -19220,27 +19361,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) RJ-45.** Wired Ethernet uses twisted-pair cable that ends in an RJ-45 plug.
+   **সঠিক উত্তর: (C) RJ-45।** Computer বা router-এ যে LAN cable লাগানো হয়, তার মাথার plug-টিই RJ-45।
 
-   **Why it is right:** Ethernet cables (Cat5e, Cat6 and so on) contain **four twisted pairs** of copper wire, eight wires in total. The plug at each end has eight pins, so its technical name is **8P8C** (8 positions, 8 contacts), but almost everyone calls it **RJ-45** (Registered Jack 45). It plugs into the network port of a computer, switch or router. The wire order inside the plug follows the **T568A** or **T568B** colour standard.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **A) VGA** (Video Graphics Array) is a 15-pin connector for analog video to a monitor.
-   - **B) HDMI** (High-Definition Multimedia Interface) carries digital video and audio to a TV or monitor.
-   - **D) PS/2** is an old round 6-pin connector for keyboards and mice.
+   - **Ethernet:** তার দিয়ে computer জোড়া লাগিয়ে network (LAN) বানানোর সবচেয়ে প্রচলিত প্রযুক্তি।
+   - **Connector:** তারের মাথার plug।
+   - Ethernet cable-এর ভেতরে 8টি সরু তামার তার থাকে, দুটি দুটি করে পেঁচানো। মানে 4 জোড়া, তাই নাম **twisted pair**।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Connector | Pins / wires | Used for |
-   |---|---|---|
-   | RJ-11 | 6 positions, usually 2–4 wires | telephone line, DSL modem |
-   | RJ-45 (8P8C) | 8 | Ethernet LAN |
-   | BNC | coaxial | CCTV, old 10BASE2 Ethernet |
-   | LC / SC / ST | fibre | optical networks |
+   - ধাপ ১: 8টি তারের জন্য এমন plug চাই যাতে 8টি pin আছে।
+   - ধাপ ২: RJ-45 plug-এ ঠিক 8টি জায়গা ও 8টি ধাতব pin থাকে। তাই এর কারিগরি নাম **8P8C** (8 position, 8 contact)।
+   - ধাপ ৩: দেখতে telephone-এর plug-এর মতো, তবে একটু চওড়া। লাগালে "টিক" করে আটকে যায়।
 
-   - **Straight-through cable** (same standard at both ends): PC to switch.
-   - **Crossover cable** (T568A at one end, T568B at the other): PC to PC, switch to switch.
-   - Maximum length of a twisted-pair Ethernet segment: **100 m**.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) VGA 15 pin-এর পুরোনো connector, monitor-এ ছবি পাঠায়।
+   - (B) HDMI monitor বা TV-তে ছবি ও শব্দ দুটোই পাঠায়।
+   - (D) PS/2 গোল 6 pin-এর পুরোনো connector, keyboard ও mouse-এর জন্য।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Connector | কাজ |
+   |---|---|
+   | RJ-45 | Ethernet LAN cable |
+   | RJ-11 | telephone line |
+   | BNC | coaxial cable, CCTV |
+   | LC, SC, ST | optical fiber |
+
+   - তারের রঙের ক্রমের দুটি নিয়ম আছে: **T568A** ও **T568B**।
+   - দুই মাথায় একই নিয়ম = **straight-through** cable, যেমন PC থেকে switch।
+   - এক মাথায় A, অন্য মাথায় B = **crossover** cable, আগে PC থেকে PC জুড়তে লাগত। এখনকার যন্ত্র সাধারণত নিজেই এটি সামলে নেয়।
+   - Twisted pair Ethernet cable একটানা সর্বোচ্চ **100 m**।
 
    </blockquote>
    </details>
@@ -19257,40 +19410,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 1.0 mW.** The fibre loses 0.5 × 20 = 10 dB, and a 10 dB loss divides the power by 10, so 10 mW becomes 1 mW.
+   **সঠিক উত্তর: (b) 1.0 mW।** 20 km পথে মোট 10 dB loss হয়, আর 10 dB loss মানে শক্তি দশ ভাগের এক ভাগ হয়ে যাওয়া।
 
-   **Why it is right:** **Attenuation** is the loss of signal strength as light travels along a fibre. It is measured in **decibels (dB)**, a log scale where every 10 dB of loss means the power falls by a factor of 10, and every 3 dB means it roughly halves.
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: Total loss = attenuation coefficient × length
+   - **Attenuation:** পথ চলতে চলতে signal-এর দুর্বল হয়ে যাওয়া। টর্চের আলো যত দূরে যায় তত ক্ষীণ হয়, তেমনি।
+   - **dB (decibel):** শক্তি কত ভাগে নেমে এল, তা বলার একক। এটি সরাসরি mW বিয়োগ নয়, **ভাগ** বোঝায়:
 
-   $$\text{Loss} = 0.5\ \text{dB/km} \times 20\ \text{km} = 10\ \text{dB}$$
-
-   Step 2: Use the loss formula
-
-   $$\text{Loss (dB)} = 10\log_{10}\left(\frac{P_{in}}{P_{out}}\right)$$
-
-   $$10 = 10\log_{10}\left(\frac{10}{P_{out}}\right) \Rightarrow \frac{10}{P_{out}} = 10^{1} = 10$$
-
-   Step 3: Solve
-
-   $$P_{out} = \frac{10\ \text{mW}}{10} = 1\ \text{mW}$$
-
-   **Why the other options are wrong:**
-   - **(a) 0.1 mW** would need a 20 dB loss (0.5 dB/km over 40 km).
-   - **(c) 2.5 mW** is a 6 dB loss (power quartered).
-   - **(d) 5.0 mW** is only a 3 dB loss (power halved).
-
-   **Remember for the exam:**
-
-   | Loss | Power left |
+   | Loss | শক্তি থাকে |
    |---|---|
-   | 3 dB | 1/2 (50%) |
-   | 6 dB | 1/4 (25%) |
-   | 10 dB | 1/10 (10%) |
-   | 20 dB | 1/100 (1%) |
+   | 3 dB | প্রায় অর্ধেক |
+   | 10 dB | 10 ভাগের 1 ভাগ |
+   | 20 dB | 100 ভাগের 1 ভাগ |
 
-   - Power in dBm: $P(\text{dBm}) = 10\log_{10}(P/1\ \text{mW})$. So 10 mW = +10 dBm and 1 mW = 0 dBm; output dBm = input dBm − loss dB.
-   - Typical fibre loss: about 0.2–0.35 dB/km for single-mode at 1310/1550 nm; about 2–3.5 dB/km for multimode at 850 nm.
+   - **Attenuation coefficient 0.5 dB/km:** প্রতি km-এ 0.5 dB করে কমে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: মোট loss = 0.5 dB/km × 20 km = 10 dB।
+   - ধাপ ২: উপরের table থেকে, 10 dB মানে 10 ভাগের 1 ভাগ থাকে।
+   - ধাপ ৩: Output = 10 mW ÷ 10 = **1.0 mW**।
+
+   সূত্র দিয়ে একই জিনিস:
+
+   $$\text{Loss (dB)} = 10\log_{10}\frac{P_{in}}{P_{out}}$$
+
+   10 = 10 log₁₀(10 ÷ P_out), তাই log₁₀(10 ÷ P_out) = 1। অর্থাৎ 10 ÷ P_out = 10¹ = 10, আর P_out = 1 mW।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 0.1 mW হতে 20 dB loss লাগত, মানে 40 km fiber।
+   - (c) 2.5 mW মানে চার ভাগের এক ভাগ, যা প্রায় 6 dB loss-এ হয়।
+   - (d) 5.0 mW মানে অর্ধেক, যা মাত্র 3 dB loss-এ হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - মোট loss (dB) = coefficient × দূরত্ব।
+   - P_out = P_in ÷ 10^(loss/10)।
+   - **dBm** হলো 1 mW-এর তুলনায় শক্তি: 1 mW = 0 dBm, 10 mW = 10 dBm। তখন সোজা বিয়োগ চলে: 10 dBm − 10 dB = 0 dBm = 1 mW।
+   - Single-mode fiber-এ loss সাধারণত 1310 nm আলোয় প্রায় 0.35–0.4 dB/km, 1550 nm আলোয় প্রায় 0.2 dB/km। তাই দূরের পথে 1550 nm ভালো।
 
    </blockquote>
    </details>
@@ -19307,23 +19465,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Shielding.** Shielding wraps the wires in a metal foil or braid that blocks outside electromagnetic noise from reaching the signal.
+   **সঠিক উত্তর: (b) Shielding।** তারের চারদিকে ধাতুর আবরণ দিলে বাইরের গোলমাল ভেতরের signal পর্যন্ত পৌঁছাতে পারে না।
 
-   **Why it is right:** **Electromagnetic interference (EMI)** is unwanted electrical noise from nearby motors, power lines, fluorescent lights, radios and other cables. It can corrupt the data inside a cable. A **shield** is a conductive layer (aluminium foil or copper braid) placed around the wires. It catches the outside noise and carries it safely to ground, so the inner signal stays clean. It also stops the cable's own signal from leaking out. **STP** (Shielded Twisted Pair) and **coaxial cable** both use shields.
+   **আগে বেসিকটা বুঝি**
 
-   ![Shielded twisted pair cable showing two twisted copper wires inside an outer metal shield and jacket](images/computer-networks-shielded-twisted-pair.png)
-   *Figure: Shielded twisted pair – the twisted wires sit inside a protective shield. Source: GeeksforGeeks.*
+   **Electromagnetic interference (EMI)** হলো আশপাশের যন্ত্র থেকে আসা অবাঞ্ছিত বৈদ্যুতিক গোলমাল। Motor, বিদ্যুতের লাইন, tube light, radio, এগুলো চারপাশে electromagnetic ঢেউ ছড়ায়। তামার তার antenna-র মতো সেই ঢেউ ধরে ফেলে। ফলে ভেতরের 0 আর 1 বদলে গিয়ে data ভুল হতে পারে।
 
-   **Why the other options are wrong:**
-   - **(a) Compression** reduces the size of data (fewer bits); it does nothing against electrical noise.
-   - **(c) Routing** chooses the path for packets across networks (a Layer 3 job), not a cable property.
-   - **(d) Multiplexing** sends several signals over one link at once (FDM, TDM, WDM); it does not block interference.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
-   - Ways to fight EMI in copper cables: **shielding**, **twisting the pairs**, and **grounding**.
-   - **UTP** (Unshielded Twisted Pair): cheaper, common in offices. **STP**: extra shield, better against EMI, costlier and stiffer.
-   - **Coaxial cable**: centre conductor + insulation + metal shield + outer jacket.
-   - **Optical fibre** carries light, so it is fully **immune to EMI**.
+   - ধাপ ১: প্রশ্ন চেয়েছে **বাইরের** গোলমাল কমানোর উপায়।
+   - ধাপ ২: **Shield** হলো তারের উপর জড়ানো ধাতুর পাতলা পাত (foil) বা জাল (braid)।
+   - ধাপ ৩: বাইরের গোলমাল আগে এই ধাতুতে লাগে এবং মাটির সংযোগ (ground) দিয়ে সরে যায়। ভেতরের তার নিরাপদ থাকে। বৃষ্টিতে ছাতার মতো।
+   - ধাপ ৪: একই আবরণ ভেতরের signal-কেও বাইরে ছড়াতে দেয় না।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Compression data-র আকার ছোট করে, যেমন zip file। গোলমাল আটকায় না।
+   - (c) Routing packet কোন পথে যাবে তা ঠিক করে। এটি router-এর কাজ।
+   - (d) Multiplexing একটি line-এ অনেকের signal পাঠায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Cable | EMI থেকে সুরক্ষা |
+   |---|---|
+   | UTP (Unshielded Twisted Pair) | শুধু তার পেঁচানো, আবরণ নেই |
+   | STP (Shielded Twisted Pair) | পেঁচানো + ধাতুর আবরণ |
+   | Coaxial cable | মাঝের তারের চারপাশে ধাতুর জাল |
+   | Optical fiber | আলো দিয়ে চলে, EMI-র প্রভাব পড়ে না |
+
+   - তামার cable-এ EMI কমানোর উপায়: **shielding**, তার **পেঁচানো** (twisting) ও ঠিকমতো **grounding**।
+   - STP-র দাম UTP-র চেয়ে বেশি। কারখানার মতো গোলমালের জায়গায় কাজে লাগে।
+   - "কোন cable EMI-তে সবচেয়ে নিরাপদ?" এলে উত্তর optical fiber।
 
    </blockquote>
    </details>
@@ -19340,27 +19512,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 100 meters.** One 1000BASE-T (Gigabit Ethernet) cable run over Cat6 twisted pair may be up to 100 m long. Note: the question says "minimum", but 100 m is really the **maximum** allowed segment length; there is no 100 m minimum.
+   **সঠিক উত্তর: (b) 100 meters।** তামার twisted pair cable-এ 1000BASE-T একটানা 100 m পর্যন্ত চলে।
 
-   **Why it is right:** **1000BASE-T** means 1000 Mbps, baseband signalling, over **T**wisted pair. It uses all four pairs of a Cat5e or Cat6 cable. Copper signals weaken (attenuate) and pick up noise as the cable gets longer, so the Ethernet standard limits one segment to **100 m** (328 ft). In practice this is usually 90 m of fixed cable plus up to 10 m of patch cords. To go farther you need a switch in between, or optical fibre.
+   প্রশ্নে "minimum" লেখা, কিন্তু 100 m আসলে **maximum** বা সর্বোচ্চ দৈর্ঘ্য। 2 m-এর ছোট cable দিয়েও 1000BASE-T দিব্যি চলে। ছাপার ভুল ধরে নিয়ে উত্তর দিন।
 
-   **Why the other options are wrong:**
-   - **(a) 50 meters** – not the 1000BASE-T limit. (Cat6 carries 10 Gbps, 10GBASE-T, only up to about 55 m.)
-   - **(c) 185 meters** – the limit of **10BASE2** (thin coaxial Ethernet).
-   - **(d) 500 meters** – the limit of **10BASE5** (thick coaxial Ethernet).
+   **আগে বেসিকটা বুঝি**
 
-   **Remember for the exam:**
+   নামটি ভেঙে পড়ুন, **1000BASE-T**:
 
-   | Standard | Medium | Max segment |
+   - **1000:** গতি 1000 Mbps, মানে 1 Gbps।
+   - **BASE:** baseband, অর্থাৎ পুরো তার দিয়ে একটিই digital signal যায়।
+   - **T:** twisted pair, মানে জোড়ায় জোড়ায় পেঁচানো তামার তার।
+
+   **Segment** হলো দুই যন্ত্রের মাঝের একটানা cable। **Cat6** হলো twisted pair cable-এর একটি মান (category)।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: তামার তারে signal যত এগোয় তত দুর্বল হয়, গোলমালও মেশে।
+   - ধাপ ২: তাই Ethernet-এর নিয়মে twisted pair-এর জন্য একটি সীমা বাঁধা: **100 m**।
+   - ধাপ ৩: এর বেশি দূরে নিতে হলে মাঝে একটি switch বসাতে হয়, অথবা optical fiber লাগে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 50 meters 1000BASE-T-র সীমা নয়। কাছাকাছি সংখ্যা 55 m, সেটি Cat6-এ **10GBASE-T** (10 Gbps)-এর সীমা।
+   - (c) 185 meters হলো **10BASE2**-র সীমা, সরু coaxial cable।
+   - (d) 500 meters হলো **10BASE5**-এর সীমা, মোটা coaxial cable।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | নাম | Cable | সর্বোচ্চ দৈর্ঘ্য |
    |---|---|---|
-   | 10BASE5 | thick coax | 500 m |
-   | 10BASE2 | thin coax | 185 m |
-   | 10BASE-T / 100BASE-TX / 1000BASE-T | twisted pair (Cat3/Cat5/Cat5e/Cat6) | 100 m |
-   | 10GBASE-T | Cat6 / Cat6a | 55 m / 100 m |
-   | 1000BASE-SX | multimode fibre | about 550 m |
-   | 1000BASE-LX | single-mode fibre | about 5 km |
+   | 10BASE5 | মোটা coaxial | 500 m |
+   | 10BASE2 | সরু coaxial | 185 m |
+   | 10BASE-T, 100BASE-TX, 1000BASE-T | twisted pair | 100 m |
+   | 10GBASE-T | Cat6 | 55 m |
+   | 10GBASE-T | Cat6a | 100 m |
 
-   - The number before BASE is the speed in Mbps; the number after (5, 2) is roughly the length in hundreds of metres.
+   - 10BASE5-এর 5 মানে 500 m। 10BASE2-র 2 মানে প্রায় 200 m, আসলে 185 m।
+   - নামে **T** দেখলেই twisted pair ও 100 m ভাবুন।
+   - 1000BASE-T Cat5e-তেও চলে এবং চার জোড়া তারই ব্যবহার করে।
 
    </blockquote>
    </details>
@@ -19377,23 +19567,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Reduce interference and crosstalk.** Twisting each pair of wires cancels out outside noise and stops the pairs from disturbing each other.
+   **সঠিক উত্তর: (b) Reduce interference and crosstalk।** দুটি তার পেঁচিয়ে রাখলে বাইরের গোলমাল দুটিতেই সমান লাগে এবং কাটাকাটি হয়ে যায়।
 
-   **Why it is right:** Each Ethernet pair carries one signal on two wires as opposite (balanced) voltages; the receiver reads the *difference* between them. When the two wires are twisted, outside noise (**EMI**, electromagnetic interference) hits both wires almost equally, so the difference stays the same and the noise cancels out. Twisting also reduces **crosstalk**, which is when the signal on one pair leaks into a neighbouring pair. Each pair in the cable has a different twist rate (twists per metre) so that pairs do not line up and couple to each other. More twists per metre usually means better noise protection, which is one reason Cat6 performs better than Cat5e.
+   **আগে বেসিকটা বুঝি**
 
-   ![Unshielded twisted pair showing two copper wires twisted around each other with no outer shield](images/computer-networks-unshielded-twisted-pair.jpg)
-   *Figure: Unshielded twisted pair – the wires are twisted around each other to cancel noise. Source: GeeksforGeeks.*
+   - **Ethernet pair:** LAN cable-এর ভেতরে 8টি তার থাকে, দুটি দুটি করে 4 জোড়া। প্রতিটি জোড়া একে অন্যের গায়ে পেঁচানো।
+   - **Interference (EMI):** motor বা বিদ্যুতের লাইনের মতো বাইরের উৎস থেকে আসা গোলমাল।
+   - **Crosstalk:** পাশের জোড়ার signal নিজের জোড়ায় ঢুকে পড়া। Telephone-এ অন্য কারও কথা শোনা যাওয়ার মতো।
 
-   **Why the other options are wrong:**
-   - **(a) Reduce cable weight** – twisting actually uses slightly more copper; weight is not the reason.
-   - **(c) Increase voltage** – twisting does not change the voltage of the signal.
-   - **(d) Store signals** – cables carry signals; they do not store them.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
-   - Ethernet twisted pair = **4 pairs, 8 wires**, RJ-45 connector, 100 m maximum segment.
-   - **NEXT** = Near-End Crosstalk, measured at the sending end; a key cable test.
-   - UTP categories: Cat5 (100 Mbps), Cat5e (1 Gbps), Cat6 (1 Gbps at 100 m, 10 Gbps at about 55 m), Cat6a (10 Gbps at 100 m).
-   - Twisted pair is a **guided (wired) medium**, together with coaxial cable and optical fibre.
+   একটি জোড়ার দুই তারে একই signal উল্টো চিহ্নে পাঠানো হয়। Receiver দেখে শুধু দুই তারের **বিয়োগফল**। ধরুন signal 1 V, আর পথে দুই তারেই 0.3 V গোলমাল ঢুকল:
+
+   | | তার ১ | তার ২ | বিয়োগফল |
+   |---|---|---|---|
+   | পাঠানো হলো | +1 V | −1 V | 2 V |
+   | গোলমাল যোগ হলো | +0.3 V | +0.3 V | 0 |
+   | পৌঁছাল | +1.3 V | −0.7 V | **2 V** |
+
+   - ধাপ ১: গোলমাল দুই তারে **সমান** হলে বিয়োগ করার সময় কেটে যায়। Receiver ঠিক 2 V-ই পায়।
+   - ধাপ ২: কিন্তু তার সোজা থাকলে যে তার গোলমালের উৎসের কাছে, সেটিতে বেশি লাগত। তখন কাটত না।
+   - ধাপ ৩: পেঁচানো থাকলে প্রতি আধা পাকে দুই তার জায়গা বদলায়। একবার এটি কাছে, একবার ওটি। গড়ে দুটিতেই প্রায় সমান গোলমাল লাগে।
+   - ধাপ ৪: Cable-এর চার জোড়ায় পাকের ঘনত্বও আলাদা রাখা হয়। এতে এক জোড়ার signal পাশের জোড়ায় কম ঢোকে, মানে **crosstalk** কমে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) পেঁচালে বরং একটু বেশি তার লাগে, ওজন কমে না।
+   - (c) পেঁচানোর সঙ্গে voltage বাড়ার কোনো সম্পর্ক নেই।
+   - (d) Cable signal বহন করে, জমা রাখে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **UTP:** শুধু পেঁচানো। **STP:** পেঁচানো + ধাতুর আবরণ, গোলমাল আরও কম।
+   - দুই তারের বিয়োগফল দিয়ে signal পড়ার নাম **differential signaling**।
+   - **NEXT** (Near-End Crosstalk): যে মাথা থেকে পাঠানো হচ্ছে সেখানেই মাপা crosstalk।
+   - Ethernet cable = 4 জোড়া, 8 তার, RJ-45 connector, সর্বোচ্চ 100 m।
 
    </blockquote>
    </details>

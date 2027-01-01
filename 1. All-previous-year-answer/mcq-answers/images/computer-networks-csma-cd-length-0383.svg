@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="320" viewBox="0 0 780 320" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="780" height="320" fill="#ffffff"/>
+<g stroke-width="2" font-size="20" font-weight="bold" text-anchor="middle"><rect x="30" y="40" width="90" height="56" rx="8" fill="#dbeafe" stroke="#2563eb"/><text x="75" y="75">A</text><rect x="660" y="40" width="90" height="56" rx="8" fill="#dbeafe" stroke="#2563eb"/><text x="705" y="75">B</text></g>
+<line x1="120" y1="68" x2="660" y2="68" stroke="#0f172a" stroke-width="6"/>
+<text x="390" y="48" font-size="19" text-anchor="middle">Cable = 2 km</text>
+<line x1="75" y1="145" x2="690" y2="145" stroke="#2563eb" stroke-width="4"/><path d="M706 145L688 135V155Z" fill="#2563eb"/>
+<text x="390" y="133" font-size="18" text-anchor="middle" fill="#1d4ed8">A-র signal যাচ্ছে: 10 µs</text>
+<line x1="90" y1="205" x2="705" y2="205" stroke="#dc2626" stroke-width="4"/><path d="M74 205L92 195V215Z" fill="#dc2626"/>
+<text x="390" y="193" font-size="18" text-anchor="middle" fill="#b91c1c">Collision-এর খবর ফিরছে: 10 µs</text>
+<rect x="110" y="245" width="560" height="50" rx="8" fill="#bbf7d0" stroke="#16a34a" stroke-width="2"/>
+<text x="390" y="277" font-size="19" font-weight="bold" text-anchor="middle">মোট 20 µs = frame পাঠানোর সময় (20 µs)</text>
+</svg>
