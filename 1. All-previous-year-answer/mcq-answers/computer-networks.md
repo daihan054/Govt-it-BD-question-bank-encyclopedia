@@ -13018,38 +13018,66 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: (i) 126 usable hosts per subnet; (ii) subnet mask 255.255.255.128 (/25).** To make 492 subnets we must borrow 9 host bits ($2^9 = 512 \ge 492$), so the prefix grows from /16 to /25. That leaves 7 host bits, giving $2^7 - 2 = 126$ hosts.
+   **সঠিক উত্তর: (i) প্রতি subnet-এ 126টি usable host, (ii) subnet mask 255.255.255.128 (/25)।** 492টি subnet বানাতে 9টি bit ধার নিতে হয়, তাতে /16 বেড়ে /25 হয়।
 
-   **Concept:** *Subnetting* divides one network into smaller networks by borrowing bits from the host part of the address. Borrowing $s$ bits gives $2^s$ subnets. If $h$ host bits are left, each subnet has $2^h - 2$ usable hosts (2 addresses are reserved: the network address and the broadcast address).
+   এটি আসলে লিখিত ধরনের প্রশ্ন। (a) আর (b) বলে বাছাই করার মতো অপশন ছাপা নেই, তাই হিসাব করে উত্তর বের করতে হবে।
 
-   **Step 1: bits to borrow.** Find the smallest $s$ with $2^s \ge 492$:
+   **আগে বেসিকটা বুঝি**
 
-   - $2^8 = 256$ — too few
-   - $2^9 = 512$ — enough → **borrow 9 bits**
+   প্রশ্নে দেওয়া আছে `128.0.0.0/16` (ছাপায় 128-এর পরে একটি ফাঁক পড়েছে)। এর মানে:
 
-   **Step 2: new prefix and mask.** /16 + 9 = **/25**.
+   - IP address-এর 32 bit-এর প্রথম **16টি network**-এর, এগুলো বদলানো যাবে না।
+   - বাকি **16টি host bit**, এগুলো আমাদের হাতে।
 
-   - Mask in binary: `11111111.11111111.11111111.10000000`
-   - Dotted decimal: **255.255.255.128**
+   একটি বড় network কেটে ছোট network (**subnet**) বানাতে host bit থেকে কয়েকটি ধার নিতে হয়। 1 bit ধার নিলে 2টি subnet, 2 bit নিলে 4টি, 3 bit নিলে 8টি। প্রতি bit-এ সংখ্যা দ্বিগুণ হয়।
 
-   **Step 3: hosts per subnet.** Host bits = 32 − 25 = 7.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - Addresses per subnet: $2^7 = 128$
-   - Usable hosts: $128 - 2 =$ **126**
+   **ধাপ ১: কয়টি bit ধার নেব?** 492 বা তার বেশি subnet দরকার।
 
-   **First few subnets:** 128.0.0.0/25, 128.0.0.128/25, 128.0.1.0/25, … — 512 subnets in total, of which 492 are used and 20 are spare.
+   - $2^8 = 256$, কম পড়ে।
+   - $2^9 = 512$, যথেষ্ট। তাই ধার **9 bit**।
 
-   **Remember for the exam:**
+   **ধাপ ২: নতুন prefix।** 16 + 9 = 25, অর্থাৎ **/25**।
 
-   | Item | Formula / value |
+   **ধাপ ৩: Subnet mask।** 25টি 1, তারপর 7টি 0:
+
+   ```text
+   11111111.11111111.11111111.10000000
+      255  .   255  .   255  .   128
+   ```
+
+   **ধাপ ৪: প্রতি subnet-এ host।** বাকি host bit = 32 − 25 = 7।
+
+   $$2^7 - 2 = 128 - 2 = 126$$
+
+   2 বাদ যায় কারণ প্রথম address (network) আর শেষ address (broadcast) কোনো device-কে দেওয়া যায় না।
+
+   **ফলাফল দেখতে কেমন:**
+
+   | Subnet | Device-এর জন্য |
    |---|---|
-   | Number of subnets | $2^{\text{borrowed bits}}$ |
-   | Usable hosts | $2^{\text{host bits}} - 2$ |
-   | /24 | 255.255.255.0 — 254 hosts |
-   | /25 | 255.255.255.128 — 126 hosts |
-   | /26 | 255.255.255.192 — 62 hosts |
-   | /27 | 255.255.255.224 — 30 hosts |
-   | 128.x.x.x | Class B range (128–191), default mask /16 |
+   | 128.0.0.0/25 | 128.0.0.1 – 128.0.0.126 |
+   | 128.0.0.128/25 | 128.0.0.129 – 128.0.0.254 |
+   | 128.0.1.0/25 | 128.0.1.1 – 128.0.1.126 |
+
+   মোট 512টি subnet হয়, 492টি কাজে লাগে, 20টি হাতে থাকে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   ছাপা প্রশ্নে বাছাই করার অপশন নেই। তবে হিসাবে এই ভুলগুলো সহজেই হয়:
+
+   - /24 বা 255.255.255.0: এতে ধার হয় 8 bit, subnet হয় মাত্র 256টি, 492-এর কম।
+   - /26 বা 255.255.255.192: এতে ধার হয় 10 bit, subnet হয় 1024টি। কাজ চলে, কিন্তু প্রতি subnet-এ host কমে 62 হয়ে যায়।
+   - প্রতি subnet-এ 128 host: network আর broadcast address বাদ দিতে ভুলে গেলে এই সংখ্যা আসে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Subnet চাইলে: $2^s \ge$ দরকারি subnet, এমন সবচেয়ে ছোট s। নতুন prefix = পুরোনো prefix + s।
+   - Host চাইলে: $2^h - 2 \ge$ দরকারি host। Prefix = 32 − h।
+   - যাচাই: ধার করা bit + বাকি host bit = শুরুর host bit (9 + 7 = 16)।
+   - 128 দিয়ে শুরু address Class B, default mask /16।
+   - কাছাকাছি মান: /24 → 254 host, /25 → 126 host, /26 → 62 host।
 
    </blockquote>
    </details>
@@ -15367,20 +15395,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) প্রোটোকল (protocol).** TCP stands for *Transmission Control Protocol*, so it is a protocol.
+   **সঠিক উত্তর: (খ) Protocol।** TCP-র পুরো নাম Transmission Control **Protocol**, নামের শেষ শব্দটিই উত্তর।
 
-   A *protocol* is a set of rules that two devices follow to talk to each other over a network — how to start a talk, how to format the data, how to check errors and how to finish. TCP is one such set of rules. It works at the transport layer and gives reliable, connection-oriented delivery: it sets up a connection first, numbers the data, waits for acknowledgements and re-sends lost pieces.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **(ক) প্রোগ্রাম (program)** is a piece of software. TCP is a set of rules that software follows, not a program itself.
-   - **(গ) প্রোগ্রামিং (programming)** is the activity of writing code. TCP is not a programming language.
-   - **(ঘ) ফ্লোচার্ট (flowchart)** is a diagram that shows the steps of an algorithm.
+   **Protocol** মানে আগে থেকে ঠিক করা নিয়ম। Phone-এ আমরা আগে "হ্যালো" বলি, একজন বললে আরেকজন শোনে, শেষে বিদায় নিই। এসব নিয়ম দুজনেই জানে বলে কথা চলে।
 
-   **Remember for the exam**
-   - TCP = Transmission Control Protocol; UDP = User Datagram Protocol; IP = Internet Protocol.
-   - TCP/IP = the protocol suite the Internet runs on.
-   - HTTP = HyperText Transfer Protocol, FTP = File Transfer Protocol, SMTP = Simple Mail Transfer Protocol.
-   - TCP is connection-oriented and reliable; UDP is connectionless and faster.
+   দুটি computer-এর কথা বলতেও এমন নিয়ম লাগে: কীভাবে শুরু হবে, data কেমন করে সাজানো থাকবে, ভুল হলে কী হবে, কীভাবে শেষ হবে। এমন একেকটি নিয়মের সেটই protocol।
+
+   **মনে রাখার সহজ উপায়**
+
+   TCP-র প্রতিটি অক্ষর কাজটা বলে দেয়:
+
+   - **T**ransmission: data পাঠানো।
+   - **C**ontrol: পাঠানোটা নিয়ন্ত্রণে রাখা। Data-র ক্রম ঠিক রাখে, পৌঁছাল কি না খোঁজ নেয়, হারালে আবার পাঠায়।
+   - **P**rotocol: এই সব কাজের নিয়ম।
+
+   নামের শেষে P থাকলে network-এ প্রায়ই সেটি Protocol: IP, UDP, HTTP, FTP, SMTP, DHCP।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) প্রোগ্রাম হলো computer-কে দেওয়া নির্দেশের সেট, মানে software। TCP নিয়ম মাত্র; operating system-এর ভেতরের program সেই নিয়ম মেনে চলে।
+   - (গ) প্রোগ্রামিং হলো program লেখার কাজ।
+   - (ঘ) ফ্লোচার্ট হলো কাজের ধাপগুলো ছবিতে আঁকা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | সংক্ষেপ | পুরো নাম |
+   |---|---|
+   | TCP | Transmission Control Protocol |
+   | UDP | User Datagram Protocol |
+   | IP | Internet Protocol |
+   | HTTP | HyperText Transfer Protocol |
+   | FTP | File Transfer Protocol |
+   | SMTP | Simple Mail Transfer Protocol |
+
+   - TCP কাজ করে Transport layer-এ। এটি connection-oriented (আগে সংযোগ করে) আর reliable (পৌঁছানো নিশ্চিত করে)।
+   - UDP-ও Transport layer-এর, তবে সংযোগ ছাড়া পাঠায়, তাই হালকা ও দ্রুত।
+   - TCP/IP হলো Internet-এর মূল protocol-গুচ্ছের নাম।
 
    </blockquote>
    </details>
@@ -15848,28 +15900,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (D) Protocol Layer.** The TCP/IP model has four layers — Application, Transport, Internet and Network Access — and none of them is called a "Protocol Layer".
+   **সঠিক উত্তর: (D) Protocol Layer।** TCP/IP model-এ এই নামে কোনো layer নেই।
 
-   The TCP/IP model is the practical model the Internet is built on. Each of its layers has a clear job:
-   - **Application** – user services such as HTTP, FTP, SMTP, DNS.
-   - **Transport** – end-to-end delivery between programs with TCP or UDP and port numbers.
-   - **Internet** – IP addressing and routing of packets between networks (IP, ICMP, ARP).
-   - **Network Access (Link)** – sending frames and bits over the local medium (Ethernet, Wi-Fi).
+   **আগে বেসিকটা বুঝি**
 
-   ![The four layers of the TCP/IP model: Application, Transport, Internet and Network Access](images/computer-networks-tcp-ip-four-layers.webp)
-   *Figure: The four layers of the TCP/IP model. Source: GeeksforGeeks.*
+   - **TCP/IP model**: Internet যে নকশায় চলে। এতে পুরো কাজ চারটি **layer** বা স্তরে ভাগ করা।
+   - **Protocol**: যোগাযোগের নিয়ম, যেমন HTTP, TCP, IP।
 
-   Why the other options are wrong:
-   - **(A) Application Layer** is the top layer of TCP/IP.
-   - **(B) Internet Layer** is the TCP/IP layer that carries IP and does routing.
-   - **(C) Transport Layer** is the TCP/IP layer where TCP and UDP work.
+   Protocol কোনো একটি layer-এর নাম নয়। **প্রতিটি** layer-এই নিজের protocol থাকে। এই কথাটা জানলেই উত্তর বেরিয়ে আসে।
 
-   **Remember for the exam**
-   - TCP/IP = 4 layers; OSI = 7 layers.
-   - The TCP/IP Application layer covers OSI Application + Presentation + Session.
-   - The TCP/IP Network Access layer covers OSI Data Link + Physical.
-   - The Internet layer of TCP/IP matches the OSI Network layer.
-   - TCP/IP was developed by the US Department of Defense (DoD), so it is also called the DoD model.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   TCP/IP-এর চারটি layer লিখে অপশনের সাথে মেলাই:
+
+   | Layer | কাজ | এর protocol |
+   |---|---|---|
+   | Application | ব্যবহারকারীর program-কে সেবা দেওয়া | HTTP, FTP, SMTP, DNS |
+   | Transport | program থেকে program-এ data | TCP, UDP |
+   | Internet | IP address দিয়ে পথ খোঁজা | IP, ICMP |
+   | Network Access (বা Link) | নিজের network-এর ভেতরে পাঠানো | Ethernet, Wi-Fi |
+
+   তালিকায় Application, Internet, Transport তিনটিই আছে। **Protocol Layer** নেই, তাই এটিই উত্তর।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Application Layer সবচেয়ে উপরের layer।
+   - (B) Internet Layer IP address ও routing সামলায়। নাম শুনে অচেনা লাগলেও এটি আসল layer; OSI-তে এর নাম Network layer।
+   - (C) Transport Layer-এ TCP ও UDP কাজ করে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - TCP/IP = **4** layer, OSI = **7** layer।
+   - TCP/IP-এর Application = OSI-এর Application + Presentation + Session।
+   - TCP/IP-এর Internet = OSI-এর Network।
+   - TCP/IP-এর Network Access = OSI-এর Data Link + Physical।
+   - যুক্তরাষ্ট্রের প্রতিরক্ষা বিভাগের (Department of Defense) উদ্যোগে তৈরি, তাই একে **DoD model**-ও বলে।
 
    </blockquote>
    </details>
