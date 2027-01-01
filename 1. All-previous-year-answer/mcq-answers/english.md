@@ -2232,45 +2232,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) down.** "Turn down" is a phrasal verb that means *to reject or refuse* an offer, request or proposal, so "He turned down my proposal" means he said no to it (প্রত্যাখ্যান করল).
+   **সঠিক উত্তর: (ক) down।** *turn down* মানে "ফিরিয়ে দেওয়া, প্রত্যাখ্যান করা", আর প্রস্তাব (*proposal*) ফিরিয়েই দেওয়া হয়।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   A **phrasal verb** is a verb plus a small word (a **particle** such as *down, up, off, out, over*) that together have a new meaning. You cannot guess the meaning from the two words separately; you have to learn it.
+   *turn* মানে "ঘোরা" বা "ঘোরানো"। কিন্তু তার পাশে *down, up, into* বসলে অর্থ বদলে যায়। Verb আর ছোট একটি শব্দ মিলে এভাবে নতুন অর্থ দিলে তাকে **phrasal verb** বলে। এর অর্থ শব্দ দুটি আলাদা করে দেখে বোঝা যায় না, পুরোটা একসঙ্গে শিখতে হয়।
 
-   "Turn down" has two common meanings:
+   *turn down*-এর দুটি অর্থ:
 
-   - to **reject** an offer, a request, a proposal or a person: *She was offered the job but turned it down.* Oxford Learner's gives the example *He asked her to marry him but she turned him down.*
-   - to **lower** the volume, heat or light of a machine: *Please turn the TV down.*
+   - **প্রত্যাখ্যান করা:** *She turned down the job.* (সে চাকরিটা ফিরিয়ে দিল।)
+   - **কমানো** (শব্দ, তাপ, আলো): *Please turn the TV down.* (টিভির আওয়াজ কমান।)
 
-   *Turn down* is **separable**: the object can go between the verb and the particle (*turned my proposal down*) or after it (*turned down my proposal*). When the object is a pronoun, it must go in the middle: *turned it down*, never *turned down it*.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong**
+   - ধাপ ১: Blank-এর পরে আছে *my proposal*, মানে "আমার প্রস্তাব"।
+   - ধাপ ২: প্রস্তাব নিয়ে মানুষ কী করে? মেনে নেয়, নয়তো ফিরিয়ে দেয়। চারটি option-এর মধ্যে "ফিরিয়ে দেওয়া" অর্থ হয় শুধু *turn down*-এ।
+   - ফল: *He turned **down** my proposal.* (সে আমার প্রস্তাব ফিরিয়ে দিল।)
 
-   - **(খ) up**: "turn up" means to arrive or appear (*He turned up late*), to be found (*My lost key turned up*), or to raise the volume. It does not mean reject.
-   - **(গ) into**: "turn into" means to change or become something (*Water turns into ice*).
-   - **(ঘ) by**: "turn by" is not a phrasal verb in English.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam: phrasal verbs with *turn***
+   - (খ) *turn up* মানে হাজির হওয়া, অথবা আওয়াজ বা তাপ বাড়ানো: *He turned up late.*
+   - (গ) *turn into* মানে বদলে অন্য কিছু হওয়া: *Water turns into ice.*
+   - (ঘ) *turn by* নামে কোনো প্রচলিত phrasal verb নেই।
 
-   | Phrasal verb | Meaning | Example |
-   |---|---|---|
-   | turn down | reject; lower (volume/heat) | turned down the offer |
-   | turn up | appear, arrive; raise (volume) | He turned up at 9. |
-   | turn out | prove to be; produce; switch off | It turned out true. |
-   | turn into | change into | turned into a frog |
-   | turn off / on | stop / start a device | turn off the light |
-   | turn over | hand over (to police); flip | turned over the thief to the police |
-   | turn away | refuse to let someone in | They were turned away at the gate. |
-   | turn back | return; go back | We turned back because of the rain. |
-   | turn to | go to someone for help | She turned to her father for advice. |
-   | turn in | go to bed; hand in | I turned in early. / Turn in your papers. |
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   **Other "reject" phrasal verbs and words**
+   | Phrasal verb | অর্থ |
+   |---|---|
+   | turn down | প্রত্যাখ্যান করা; কমানো |
+   | turn up | হাজির হওয়া; বাড়ানো |
+   | turn out | শেষে প্রমাণিত হওয়া |
+   | turn into | বদলে অন্য কিছু হওয়া |
+   | turn on / off | চালু / বন্ধ করা |
+   | turn away | ঢুকতে না দিয়ে ফিরিয়ে দেওয়া |
 
-   - *turn down, refuse, decline, reject, rebuff, spurn* = say no.
-   - *give up* = stop doing something; *put off* = postpone; *call off* = cancel; *put up with* = tolerate; *look down on* = despise; *bring up* = raise a child or mention a topic.
-   - Antonyms of *turn down* (reject): *accept, take up, agree to, approve*.
+   - Object যদি pronoun হয়, সেটি মাঝখানে বসে: *turned **it** down*। *turned down it* ভুল।
+   - *turn down*-এর সমার্থক: *reject, refuse, decline*। বিপরীত: *accept*।
+   - গুলিয়ে ফেলবেন না: *put off* (পিছিয়ে দেওয়া), *call off* (বাতিল করা), *give up* (ছেড়ে দেওয়া)।
 
    </blockquote>
    </details>
@@ -2287,43 +2285,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) by.** "Live by" something means to get your living *by means of* it, so "He lives by honest means" means he earns his living in an honest way (সৎ উপায়ে জীবিকা নির্বাহ করে).
+   **সঠিক উত্তর: (ঘ) by।** কোন **উপায়ে** জীবিকা চলে, তা বলতে *live by* বসে; *by honest means* মানে "সৎ উপায়ে"।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   The preposition *by* often shows the **means or method** of doing something: *travel by bus*, *pay by card*, *send by post*, *earn by teaching*. With *live*, it shows *how* a person supports their life. Merriam-Webster gives a sense of *live by* as "to survive by doing something", and the old saying is *Man shall not live by bread alone.* The well-known idiom *live by one's wits* (survive by being clever rather than by a steady job) uses the same pattern.
+   এখানে আসল চাবি *means* শব্দটি। *means* মানে "উপায়, পথ"। তাই *honest means* = সৎ উপায়।
 
-   "Live by" has a second common meaning: to follow a rule or principle in daily life. *She lives by her principles.* *He lives by the rule "never tell a lie".* Both meanings fit the idea of *by* = "through, by means of".
+   *by* প্রায়ই "কীভাবে, কোন উপায়ে" বোঝায়:
 
-   So *honest means* is the **method** of living, and *by* is the preposition for a method.
+   - *travel **by** bus* (বাসে করে যাওয়া)
+   - *pay **by** card* (card দিয়ে দাম দেওয়া)
+   - *live **by** fishing* (মাছ ধরে জীবিকা চালানো)
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **(ক) on**: "live on" names the food or money you survive on (*live on rice*, *live on a small salary*, *live on a pension*). It names the *supply*, not the *method*. "Live on honest means" is not the idiom.
-   - **(খ) within**: "live within one's means" means to spend no more than you earn. It is a different idea, and it needs *one's means* (*his means, her means*), not *honest means*. Its opposite is *live beyond one's means*.
-   - **(গ) for**: "live for" names your purpose or what you care about most (*He lives for music*, *She lives for her children*).
+   - ধাপ ১: বাক্যটি বলতে চায়, লোকটি কীভাবে জীবন চালায়।
+   - ধাপ ২: উত্তরটি একটি উপায়: *honest means*।
+   - ধাপ ৩: উপায়ের আগে *by* বসে।
+   - ফল: *He lives **by** honest means.* (সে সৎ উপায়ে জীবিকা চালায়।)
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Phrase | Meaning | Example |
-   |---|---|---|
-   | live by | earn a living by a method; follow a rule | He lives by fishing. |
-   | live on | survive on food or money | They live on rice and fish. |
-   | live within one's means | spend no more than you earn | Wise people live within their means. |
-   | live beyond one's means | spend more than you earn | He is in debt because he lives beyond his means. |
-   | live up to | reach an expected standard | He lived up to his father's name. |
-   | live for | have something as one's purpose | She lives for her work. |
-   | live off | get money or food from someone/something | He lives off his parents. |
-   | live through | survive a hard time | They lived through the war. |
-   | live with | accept something unpleasant; share a home | You must learn to live with it. |
+   - (ক) *live on*: এর পরে খাবার বা টাকার নাম বসে, যা খেয়ে বা খরচ করে মানুষ বাঁচে: *live on rice, live on a small salary*। *honest means* খাবার বা টাকা নয়, উপায়।
+   - (খ) *live within*: এটিই আসল ফাঁদ। *live within one's **means*** একটি আলাদা idiom, অর্থ "আয়ের মধ্যে চলা"। সেখানে *means* মানে "আয়, সামর্থ্য" এবং আগে *his/her/their* থাকে, *honest* নয়।
+   - (গ) *live for*: জীবনের উদ্দেশ্য বোঝায়: *She lives for her children.*
 
-   **More *by* for means and method**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - *by hook or by crook* = by any means, fair or unfair.
-   - *by heart* = from memory; *by chance / by accident* = not planned; *by mistake* = in error.
-   - *by fair means or foul* = by any method, honest or dishonest.
-   - *by means of* = with the help of: *He climbed by means of a rope.*
-   - But: *on foot* (not *by foot*), *in my car* (not *by my car*).
+   | Phrase | অর্থ |
+   |---|---|
+   | live by | কোনো উপায়ে জীবিকা চালানো; কোনো নীতি মেনে চলা |
+   | live on | কোনো খাবার বা টাকার ওপর বেঁচে থাকা |
+   | live within one's means | আয়ের মধ্যে চলা |
+   | live beyond one's means | আয়ের চেয়ে বেশি খরচ করা |
+   | live for | কোনো উদ্দেশ্যে বাঁচা |
+
+   - নীতি মানার উদাহরণ: *She lives by her principles.*
+   - *by* দিয়ে আরও কয়েকটি: *by chance* (হঠাৎ), *by mistake* (ভুল করে), *by heart* (মুখস্থ), *by means of* (সাহায্যে)।
+   - হেঁটে যাওয়া হলো *on foot*, *by foot* নয়।
 
    </blockquote>
    </details>
@@ -2340,31 +2339,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: at.** We **call at a place** but **call on a person**. The bank is a place, so the sentence is "Richard called at the bank to deposit a cheque."
+   **সঠিক উত্তর: (গ) at।** কোনো **জায়গায়** অল্প সময়ের জন্য গেলে *call at* বসে, আর bank একটি জায়গা।
 
-   To *call* here means to make a short visit. The preposition after it depends on what you visit:
+   **আগে বেসিকটা বুঝি**
 
-   - For a **place** (a house, shop, bank, office, port), use **at**: "I called at the post office on my way home." Trains and ships also *call at* stations and ports.
-   - For a **person**, use **on** (or the formal *upon*): "I called on my uncle yesterday."
+   *call* শুনলেই "ডাকা" বা "ফোন করা" মনে আসে। এর আরেকটি অর্থ আছে: **অল্প সময়ের জন্য কোথাও যাওয়া বা দেখা করা**। এই অর্থে পরের preposition ঠিক হয় কোথায় বা কার কাছে গেলেন, তা দেখে:
 
-   Some exam keys print *on* for this question, but *call on* needs a person after it, so *at* is the correct choice for "the bank".
+   - জায়গা হলে **at**: *I called **at** the post office.* (আমি একটু post office-এ গিয়েছিলাম।)
+   - মানুষ হলে **on**: *I called **on** my uncle.* (আমি চাচার সঙ্গে দেখা করতে গিয়েছিলাম।)
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **in**: "call in" means to ask an expert to come ("call in the police") or to phone in; it does not take "the bank" as a visit place here.
-   - **on**: "call on" is for visiting a person, or for asking someone to do something ("The teacher called on Rina").
-   - **up**: "call up" means to telephone someone or to order someone into the army.
+   - ধাপ ১: *to deposit a cheque* মানে cheque জমা দিতে। তাই Richard নিজে bank-এ গেছে, ফোন করেনি।
+   - ধাপ ২: *the bank* মানুষ, না জায়গা? জায়গা।
+   - ধাপ ৩: জায়গার সঙ্গে *call **at***।
+   - ফল: *Richard called **at** the bank to deposit a cheque.*
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Phrasal verb | Meaning |
+   - (ক) *call in* মানে সাহায্যের জন্য কাউকে ডেকে আনা: *call in the police*।
+   - (খ) *call on* বসে মানুষের আগে। *on* চোখে পড়লেই বেছে নেওয়া এই প্রশ্নের সাধারণ ভুল।
+   - (ঘ) *call up* মানে ফোন করা, বা সেনাবাহিনীতে যোগ দিতে ডাকা। Cheque জমা দেওয়ার সঙ্গে মেলে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Phrase | অর্থ |
    |---|---|
-   | call at (a place) | visit a place briefly |
-   | call on (a person) | visit a person; ask someone to act |
-   | call for | need, demand ("The job calls for patience") |
-   | call off | cancel |
-   | call up | phone; summon for military service |
-   | call in | ask for an expert's help |
+   | call at | কোনো জায়গায় অল্প সময়ের জন্য যাওয়া বা থামা |
+   | call on | কারও সঙ্গে দেখা করা; কাউকে কিছু করতে আহ্বান জানানো |
+   | call for | দরকার হওয়া, দাবি করা |
+   | call off | বাতিল করা |
+   | call in | সাহায্যের জন্য ডেকে আনা |
+   | call up | ফোন করা |
+
+   - Train বা জাহাজ কোনো station বা বন্দরে থামলেও *call at*: *The train calls at Feni.*
+   - ছোট সূত্র: **at = place, on = person**।
 
    </blockquote>
    </details>
@@ -2381,25 +2390,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: at.** To show that someone has a skill or ability, English uses **good at** something: "He is good at chess."
+   **সঠিক উত্তর: (খ) at।** কোনো কাজে বা খেলায় দক্ষতা বোঝাতে *good*-এর পরে **at** বসে।
 
-   The pattern is *adjective + at + activity (noun or -ing form)*: good at maths, bad at singing, clever at solving puzzles. The preposition *at* is fixed with these skill adjectives; you must learn it as a pair.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   *good* একটি adjective, মানে এটি কারও বা কিছুর গুণ বলে। এর পরে কোন preposition বসল, তার ওপর অর্থ বদলায়। একই মানুষকে নিয়ে তিনটি বাক্য দেখুন:
 
-   - **in**: we do not say "good in chess". (*In* appears with a subject of study in phrases like "weak in English", but the skill pattern with *good* uses *at*.)
-   - **on**: "good on" is informal praise ("Good on you!"), not a skill.
-   - **with**: "good with" is used for handling people or tools ("good with children", "good with his hands"), not for a game or subject.
+   - *He is good **at** chess.* → দাবা ভালো খেলে (দক্ষতা)
+   - *He is good **with** children.* → বাচ্চাদের ভালো সামলায়
+   - *Milk is good **for** him.* → দুধ তার জন্য উপকারী
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Phrase | Use |
+   - ধাপ ১: *chess* মানে দাবা, একটি খেলা।
+   - ধাপ ২: খেলা পারা-না পারা দক্ষতার ব্যাপার।
+   - ধাপ ৩: দক্ষতার জন্য *good **at***।
+   - ফল: *He is good **at** chess.* (সে দাবায় ভালো।)
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) *in*: বাংলায় "দাবা**য়** ভালো" শুনে *in* মনে আসে, কিন্তু দক্ষতা বোঝাতে *good*-এর জোড়া *at*। *good in class* বা *good in a crisis*-এর মতো কথায় *in* আসে, সেখানে এটি পরিস্থিতি বোঝায়।
+   - (গ) *on*: *good on* দক্ষতা বোঝায় না।
+   - (ঘ) *with*: মানুষ, প্রাণী বা যন্ত্রপাতি সামলানোর বেলায় বসে: *good with animals*। খেলার নামের আগে নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Phrase | কী বোঝায় |
    |---|---|
-   | good at / bad at / expert at | skill or ability |
-   | good with | handling people, animals, tools |
-   | good for | useful or healthy for ("Milk is good for health") |
-   | good to / kind to | behaving kindly towards someone |
-   | clever at, quick at, slow at | speed or skill |
+   | good at / bad at | কোনো কাজে দক্ষ / অদক্ষ |
+   | good for / bad for | উপকারী / ক্ষতিকর |
+   | good with | সামলাতে পারদর্শী |
+   | good to | কারও প্রতি সদয় |
+
+   - *at*-এর পরে verb এলে তার সঙ্গে *-ing* লাগে: *She is good at **singing**.*
+   - একই দলের শব্দ: *brilliant at, terrible at, expert at, clever at*।
+   - ব্যতিক্রম খেয়াল রাখুন: *weak **in** English* প্রচলিত পরীক্ষার জোড়া।
 
    </blockquote>
    </details>
@@ -2416,26 +2441,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: by.** "Stand by" someone or something means to **support or stay loyal** to them, especially in a hard time. "My parents always stand by my decision" means they support it.
+   **সঠিক উত্তর: (ঘ) by।** *stand by* মানে "পাশে থাকা, সমর্থন করা"। বাবা-মা সব সময় আমার সিদ্ধান্তের পাশে থাকেন।
 
-   "Stand by" has a second common meaning: to wait and be ready ("Please stand by for further instructions"). The noun *standby* comes from this meaning. In this sentence the support meaning fits.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   *stand* মানে দাঁড়ানো, আর *by* মানে পাশে। ছবিটা ভাবুন: বিপদে কেউ আপনার পাশে এসে দাঁড়িয়েছে। সেখান থেকেই *stand by*-এর অর্থ **সমর্থন করা, সঙ্গ না ছাড়া**।
 
-   - **with**: "stand with" is used in political or protest slogans ("We stand with the victims"), but the standard phrasal verb for supporting a decision is *stand by*.
-   - **at**: "stand at" only gives a position or a figure ("The price stands at Tk 50").
-   - **along**: "stand along" is not an English phrasal verb.
+   এর আরও অর্থ আছে:
 
-   **Remember for the exam**
+   - তৈরি থেকে অপেক্ষা করা: *Please stand by.* (প্রস্তুত থাকুন।)
+   - নিজের কথা বা সিদ্ধান্তে অটল থাকা: *I stand by my words.*
+   - কিছু না করে শুধু দেখা: *I can't just stand by and watch.*
 
-   | Phrasal verb | Meaning |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Blank-এর পরে *my decision*, মানে "আমার সিদ্ধান্ত"।
+   - ধাপ ২: *always* (সব সময়) দেখে বোঝা যায় বাবা-মায়ের ভালো একটি অভ্যাসের কথা হচ্ছে: তাঁরা সমর্থন করেন।
+   - ধাপ ৩: সিদ্ধান্ত সমর্থন করার প্রচলিত phrasal verb *stand **by***।
+   - ফল: *My parents always stand **by** my decision.*
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) *with*: সবচেয়ে কাছের ভুল। *stand with* অর্থও সমর্থন, কিন্তু এটি সাধারণত মানুষ বা দলের প্রতি প্রকাশ্য সংহতি বোঝায়: *We stand with the victims.* সিদ্ধান্তের সঙ্গে পরীক্ষার প্রত্যাশিত জোড়া *stand by*।
+   - (খ) *at*: শুধু অবস্থান বা পরিমাণ বলে: *stand at the door*।
+   - (গ) *along*: *stand along* সমর্থন অর্থে চলে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Phrasal verb | অর্থ |
    |---|---|
-   | stand by | support; be ready |
-   | stand for | represent ("UN stands for United Nations"); tolerate |
-   | stand out | be easy to notice |
-   | stand up for | defend |
-   | stand in for | take someone's place |
-   | stand against | oppose |
+   | stand by | সমর্থন করা; প্রস্তুত থাকা |
+   | stand for | কিছুর পূর্ণরূপ বা প্রতীক হওয়া; সহ্য করা |
+   | stand out | আলাদা করে চোখে পড়া |
+   | stand up for | কারও পক্ষে কথা বলা |
+   | stand in for | কারও বদলে কাজ করা |
+
+   - উদাহরণ: *BBC **stands for** British Broadcasting Corporation.*
+   - Noun হলে এক শব্দ: *standby* (জরুরি সময়ের জন্য প্রস্তুত রাখা), যেমন *a standby generator*।
 
    </blockquote>
    </details>
@@ -2452,22 +2494,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: of.** When *dream* means **to hope for or wish for** something, it takes **of** (or *about*) followed by a noun or an *-ing* form: "Fatia dreams of running her own business."
+   **সঠিক উত্তর: (খ) of।** কোনো কিছু করার স্বপ্ন দেখা বোঝাতে *dream **of** + -ing* বসে।
 
-   A *gerund* is the *-ing* form of a verb used as a noun (running, swimming). After any preposition, English uses a gerund, not the base verb. That is why we say "dreams of running", not "dreams of run".
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   এখানে *dream* মানে ঘুমের স্বপ্ন নয়, **মনের ইচ্ছা**: "একদিন আমার নিজের ব্যবসা হবে"। এই অর্থে *dream*-এর পরে *of* (বা *about*) বসে।
 
-   - **to**: "dream to run" is not standard; *dream* does not take *to* + noun or gerund.
-   - **by**: *by* shows means or method, not the thing you wish for.
-   - **in**: "dream in" only appears in phrases like "dream in colour"; it does not name a wish.
+   এবার *running* কেন, *run* নয়? *of* একটি preposition। Preposition-এর পরে noun লাগে। Verb-কে noun-এর কাজ করাতে তার শেষে *-ing* জুড়তে হয়। এমন শব্দকে **gerund** বলে: *run → running* (চালানো)।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - *dream of / about* + noun or V-ing: "He dreams of becoming a doctor."
-   - "I wouldn't dream of doing that" = I would never do that.
-   - *Preposition + gerund* rule: think of going, fond of reading, interested in learning, capable of doing.
-   - *dream up* = invent an idea ("dream up a plan").
+   - ধাপ ১: *running her own business* মানে "নিজের ব্যবসা চালানো"। এটি Fatia-র ইচ্ছা।
+   - ধাপ ২: ইচ্ছা বোঝাতে *dream of*।
+   - ধাপ ৩: *of*-এর পরে *running* (gerund) ঠিক জায়গাতেই আছে।
+   - ফল: *Fatia dreams **of** running her own business.* (Fatia নিজের ব্যবসা চালানোর স্বপ্ন দেখে।)
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) *to*: বাংলায় "চালাতে চায়" শুনে *want to run* মনে আসে। কিন্তু *dream* এভাবে *to* নেয় না।
+   - (গ) *by*: উপায় বোঝায়: *She earns by running a shop.* এখানে উপায়ের কথা নেই।
+   - (ঘ) *in*: *dream in colour* (রঙিন স্বপ্ন দেখা)-এর মতো কথায় বসে, ইচ্ছার আগে নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - *dream of / about* + noun বা V-ing: *He dreams of becoming a doctor.*
+   - *I wouldn't dream of doing that* মানে "আমি এ কাজ কখনোই করব না"।
+   - Preposition-এর পরে verb এলে *-ing*: *think **of going**, fond **of reading**, interested **in learning**, capable **of doing***।
+   - *dream up* মানে নতুন কোনো বুদ্ধি বের করা: *dream up a plan*।
 
    </blockquote>
    </details>
@@ -2484,27 +2537,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: commensurate with.** *Commensurate* means **in proportion to** or **matching in size or degree**, and it is followed by *with*. Pay that is "commensurate with" responsibility rises as the responsibility rises.
+   **সঠিক উত্তর: (ক) commensurate with।** এর অর্থ "সমানুপাতিক, মানানসই"। দায়িত্ব যতটা, বেতনও ততটা হওয়া উচিত।
 
-   Job advertisements often say "salary commensurate with experience", meaning a more experienced person gets higher pay. The idea in the sentence is the same: a more responsible post should be paid more.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   বাক্যের কঠিন শব্দগুলো আগে খুলি:
 
-   - **indifferent to**: means *not caring about* something. Pay cannot "not care about" responsibility; the meaning is illogical.
-   - **contrary to**: means *opposite to*. Saying pay should be opposite to responsibility makes no sense.
-   - **independent of**: means *not linked to*. The sentence clearly wants pay to be linked to responsibility.
+   - *compensation* = এখানে কাজের বিনিময়ে পাওয়া বেতন-ভাতা। ("ক্ষতিপূরণ" এর আরেকটি অর্থ।)
+   - *the position* = পদটি
+   - *the level of responsibility involved* = এতে যতটা দায়িত্ব আছে
+   - *commensurate* = পরিমাণ বা মাত্রায় মানানসই। শব্দটি এসেছে Latin *mensura* (মাপ) থেকে, *measure*-এর মতোই। তাই ভাবুন "একই মাপের"।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Word | Preposition | Meaning |
+   - ধাপ ১: বাক্যটি বলছে বেতন আর দায়িত্বের সম্পর্ক কেমন **হওয়া উচিত** (*should be*)।
+   - ধাপ ২: যুক্তির কথা হলো, দায়িত্ব বাড়লে বেতনও বাড়বে। দরকার "মানানসই" অর্থের শব্দ।
+   - ধাপ ৩: সেটি *commensurate with*।
+   - ফল: *The compensation ... should be **commensurate with** the level of responsibility involved.*
+
+   চাকরির বিজ্ঞাপনে প্রায়ই দেখবেন *salary commensurate with experience*: অভিজ্ঞতা অনুযায়ী বেতন।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (খ) *indifferent to* = উদাসীন। মানুষ উদাসীন হয়, বেতন হয় না।
+   - (গ) *contrary to* = বিপরীত। দায়িত্বের বিপরীত বেতন, কথাটির মানে হয় না।
+   - (ঘ) *independent of* = সম্পর্কহীন। তাহলে দায়িত্ব যা-ই হোক, বেতনে তার প্রভাব থাকবে না। বাক্য চায় ঠিক উল্টোটা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | শব্দ | Preposition | অর্থ |
    |---|---|---|
-   | commensurate | with | in proportion to |
-   | proportionate | to | in proportion to |
-   | consistent | with | in agreement with |
-   | indifferent | to | not interested in |
-   | contrary | to | opposite to |
-   | independent | of | free from |
-   | compatible | with | able to exist together |
+   | commensurate | with | মানানসই, সমানুপাতিক |
+   | proportionate | to | সমানুপাতিক |
+   | consistent | with | সঙ্গতিপূর্ণ |
+   | compatible | with | একসঙ্গে চলার উপযোগী |
+   | indifferent | to | উদাসীন |
+   | contrary | to | বিপরীত |
+   | independent | of | স্বাধীন, নির্ভরশীল নয় |
+
+   - খেয়াল করুন: *dependent **on***, কিন্তু *independent **of***।
 
    </blockquote>
    </details>
@@ -2521,30 +2592,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) to.** The verb *prefer* compares two nouns with **to**: "I prefer tea to coffee." It means I like tea more than coffee.
+   **সঠিক উত্তর: (b) to।** *prefer* দিয়ে দুটি জিনিসের তুলনা করলে মাঝখানে **to** বসে: *prefer A to B*।
 
-   *Prefer* already contains the idea of "more than", so English does not add *than* after it. The patterns are:
+   **আগে বেসিকটা বুঝি**
 
-   - *prefer + noun + to + noun*: "I prefer tea to coffee."
-   - *prefer + V-ing + to + V-ing*: "I prefer walking to driving."
-   - *prefer + to-infinitive + rather than + base verb*: "I prefer to walk rather than drive."
+   *prefer* মানে "একটির চেয়ে অন্যটি **বেশি** পছন্দ করা"। "বেশি"-র অর্থটা শব্দের ভেতরেই আছে। তাই এর সঙ্গে আলাদা করে *more* বা *than* লাগে না।
 
-   **Why the other options are wrong**
+   *prefer A to B*-তে **প্রথমে** যা বসে, সেটিই বেশি পছন্দের। বাংলায় আমরা উল্টো ক্রমে বলি ("কফির চেয়ে চা"), তাই ক্রমটা খেয়াল রাখুন।
 
-   - **(a) than**: a very common mistake. *Than* follows comparative adjectives (bigger than), not *prefer*.
-   - **(c) over**: "prefer tea over coffee" is heard in everyday use and some dictionaries accept it, but grammar books and exams give *to* as the standard form.
-   - **(d) for**: *prefer for* is not used to compare two things.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: তুলনার দুটি জিনিস: *tea* আর *coffee*, দুটিই noun।
+   - ধাপ ২: *prefer* + noun + **to** + noun।
+   - ফল: *I prefer tea **to** coffee.* (আমি কফির চেয়ে চা বেশি পছন্দ করি।)
 
-   | Word | Correct pattern |
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *than*: বসে comparative শব্দের পরে: *bigger than, better than*। "চেয়ে" শুনে *than* বসানোই সবচেয়ে সাধারণ ভুল।
+   - (c) *over*: আজকাল, বিশেষ করে American English-এ *prefer tea over coffee* শোনা যায়। তবে প্রচলিত নিয়মের বই ও পরীক্ষায় উত্তর *to*।
+   - (d) *for*: দুটি জিনিসের তুলনায় *prefer*-এর সঙ্গে *for* বসে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | ধরন | উদাহরণ |
    |---|---|
-   | prefer | prefer A **to** B |
-   | superior / inferior | superior **to** (never *than*) |
-   | senior / junior | senior **to** |
-   | prior | prior **to** |
-   | would rather | would rather A **than** B |
-   | had better | had better + base verb |
+   | prefer + noun + to + noun | *I prefer tea **to** coffee.* |
+   | prefer + V-ing + to + V-ing | *I prefer walking **to** driving.* |
+   | prefer to + V1 + rather than + V1 | *I prefer to walk **rather than** drive.* |
+   | would rather + V1 + than + V1 | *I would rather walk **than** drive.* |
+
+   - Latin থেকে আসা এই তুলনার শব্দগুলোও *than* নয়, **to** নেয়: *superior to, inferior to, senior to, junior to, prior to*।
+   - *more prefer* লিখবেন না, "বেশি" দুবার হয়ে যায়।
 
    </blockquote>
    </details>
@@ -2561,28 +2639,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) from.** We **part from a person** (separate from someone and go away) but **part with a thing** (give something up). His friends are people, so "He parted from his friends in tears."
+   **সঠিক উত্তর: (b) from।** **মানুষের** কাছ থেকে বিদায় নিলে *part from*, আর বন্ধুরা মানুষ।
 
-   To *part* means to separate. The preposition shows what you separate from:
+   **আগে বেসিকটা বুঝি**
 
-   - *part from* + a person or place: "She parted from her family at the airport."
-   - *part with* + an object, money or something you value: "He did not want to part with his old bicycle."
+   *part* সাধারণত noun, মানে "অংশ"। এখানে *parted* একটি verb, মানে **আলাদা হওয়া, বিদায় নেওয়া**। পরের preposition বলে দেয় কী থেকে আলাদা হলো:
 
-   **Why the other options are wrong**
-
-   - **(a) with**: *part with* is used for giving up things, such as money or property, not for leaving people. (Some modern writers do use it for people, but exams follow the classic rule.)
-   - **(c) by**: *part by* is not a phrase in English.
-   - **(d) of**: *part of* means "a piece of" ("part of the cake"), not separation.
-
-   **Remember for the exam**
-
-   | Phrase | Use | Example |
+   | Phrase | পরে কী বসে | উদাহরণ |
    |---|---|---|
-   | part from | a person | parted from his wife |
-   | part with | a thing | parted with her jewellery |
-   | differ from | a person, in opinion | I differ from you. |
-   | differ with | disagree with a person | (also common) |
-   | depart from | leave a place or rule | depart from Dhaka |
+   | part **from** | মানুষ | *She parted from her family at the airport.* (বিদায় নিল) |
+   | part **with** | জিনিস | *He parted with his old bicycle.* (হাতছাড়া করল) |
+
+   *part with*-এ একটু কষ্টের ভাব থাকে: জিনিসটি রাখতে ইচ্ছা করে, তবু দিয়ে দিতে হয়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Blank-এর পরে *his friends*, মানে মানুষ।
+   - ধাপ ২: *in tears* মানে "কাঁদতে কাঁদতে"। অর্থাৎ বিদায়ের দৃশ্য।
+   - ধাপ ৩: মানুষের কাছ থেকে বিদায় = *part **from***।
+   - ফল: *He parted **from** his friends in tears.* (সে কাঁদতে কাঁদতে বন্ধুদের কাছ থেকে বিদায় নিল।)
+
+   (ছাপায় *He*-র আগের *æ* চিহ্নটি আসলে উদ্ধৃতি চিহ্ন, ছাপার ভুলে এমন হয়েছে।)
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *with*: জিনিস হাতছাড়া করার বেলায়: *part with money*। এটি বসালে মনে হয় বন্ধুদের কাউকে দিয়ে দিল!
+   - (c) *by*: আলাদা হওয়া অর্থে *part*-এর সঙ্গে বসে না।
+   - (d) *of*: *part of* মানে "কিছুর অংশ": *part of the cake*। এখানে *part* noun।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ছোট সূত্র: **from = person, with = thing**।
+   - একই ধরনের জোড়া: *call **on** a person* / *call **at** a place*।
+   - *part company* = সঙ্গ ছাড়া, আলাদা হয়ে যাওয়া।
+   - *depart from* = কোনো জায়গা ছাড়া, বা কোনো নিয়ম থেকে সরে আসা।
 
    </blockquote>
    </details>
@@ -2599,28 +2689,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) of.** The verb *accuse* takes **of** before the wrongdoing: "He was accused of stealing." (The question prints *sealing*, a typo for *stealing*.)
+   **সঠিক উত্তর: (a) of।** কোন অপরাধের অভিযোগ, তা বলতে *accuse*-এর পরে **of** বসে।
 
-   To *accuse* someone means to say that they did something wrong or illegal. The structure is *accuse + person + of + crime (noun or V-ing)*: "They accused him of lying." In the passive: "He was accused of theft."
+   **আগে বেসিকটা বুঝি**
 
-   A similar verb, *charge*, takes a different preposition: "He was charged **with** murder." Exams like to mix these two up.
+   *accuse* মানে "অভিযোগ করা", অর্থাৎ বলা যে কেউ অন্যায় করেছে। এর গঠন:
 
-   **Why the other options are wrong**
+   *accuse* + মানুষ + **of** + অপরাধ (noun বা V-ing)
 
-   - **(b) by**: *by* would name the person making the accusation ("accused by the police"), not the crime.
-   - **(c) for**: "accused for stealing" is a common mistake; *for* is used with *blame* or *punish* ("punished for stealing"), not *accuse*.
-   - **(d) with**: *with* goes with *charge*, not *accuse*.
+   - Active: *They accused him **of** theft.* (তারা তার বিরুদ্ধে চুরির অভিযোগ আনল।)
+   - Passive: *He was accused **of** theft.* (তার বিরুদ্ধে চুরির অভিযোগ আনা হলো।)
 
-   **Remember for the exam**
+   প্রশ্নে *sealing* ছাপা হয়েছে (*seal* = মুখ বন্ধ করা)। এতে অপরাধের অর্থ হয় না, শব্দটি হবে ***stealing*** (চুরি করা)।
 
-   | Verb | Preposition | Example |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: *was accused* মানে তার বিরুদ্ধে অভিযোগ আনা হয়েছে।
+   - ধাপ ২: Blank-এর পরে অপরাধের নাম: *stealing*।
+   - ধাপ ৩: *accuse*-এর পরে অপরাধের আগে **of**।
+   - ফল: *He was accused **of** stealing.*
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) *by*: কে অভিযোগ করেছে, তা বলে: *accused **by** the police*। অপরাধের আগে নয়।
+   - (c) *for*: "চুরির **জন্য**" শুনে মনে আসে, কিন্তু *for* যায় *blame* আর *punish*-এর সঙ্গে: *punished for stealing*।
+   - (d) *with*: যায় *charge*-এর সঙ্গে: *charged with theft*। পরীক্ষায় *accuse* আর *charge* ইচ্ছা করেই গুলিয়ে দেওয়া হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | শব্দ | Preposition | অর্থ |
    |---|---|---|
-   | accuse | of | accused of theft |
-   | charge | with | charged with murder |
-   | blame | for | blamed for the loss |
-   | convict | of | convicted of fraud |
-   | suspect | of | suspected of cheating |
-   | guilty (adj.) | of | guilty of a crime |
+   | accuse | of | অভিযোগ করা |
+   | charge | with | আনুষ্ঠানিক অভিযোগ আনা |
+   | blame | for | দোষ দেওয়া |
+   | punish | for | শাস্তি দেওয়া |
+   | suspect | of | সন্দেহ করা |
+   | convict | of | আদালতে দোষী সাব্যস্ত করা |
+   | acquit | of | খালাস দেওয়া |
+
+   - *charge*-এর ব্যতিক্রমী একা *with* মনে রাখলেই *accuse, suspect, convict, acquit*-এর *of* সহজ হয়ে যায়।
 
    </blockquote>
    </details>
@@ -2631,27 +2738,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: through.** We look **through** a lens or an instrument that we see by means of, such as a microscope, telescope, window or binoculars: "The scientist looked through the microscope."
+   **সঠিক উত্তর: through।** Microscope-এর ভেতর দিয়ে নমুনা দেখা হয়, তাই *look **through** the microscope*। (এই প্রশ্নে কোনো option ছাপা নেই।)
 
-   *Through* means "from one side to the other side of something". When you use a microscope, your eye looks into one end, and the light passes through the lenses to the object. So the preposition *through* describes the path of your sight.
+   **আগে বেসিকটা বুঝি**
 
-   **Why other likely answers are wrong**
+   Microscope হলো খুব ছোট জিনিস বড় করে দেখার যন্ত্র। বিজ্ঞানী এর এক মাথায় চোখ রাখেন, lens-এর অন্য পাশে থাকে নমুনা। অর্থাৎ দৃষ্টি যন্ত্রটির **ভেতর দিয়ে** যায়।
 
-   - **at**: "looked at the microscope" means he looked at the machine itself (its outside), not at the sample.
-   - **into**: "looked into" means to investigate ("The police looked into the case").
-   - **in**: "looked in the microscope" is informal and not the standard exam answer.
+   *through* মানে ঠিক এটাই: "এক পাশ দিয়ে ঢুকে অন্য পাশে", ভেতর দিয়ে। যেমন *look through the window* (জানালা দিয়ে দেখা)।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Phrasal verb | Meaning |
+   - ধাপ ১: বিজ্ঞানী যন্ত্রটিকে দেখছেন না, যন্ত্র দিয়ে **অন্য কিছু** দেখছেন।
+   - ধাপ ২: যার ভেতর দিয়ে দেখা হয়, তার আগে *through*।
+   - ফল: *The scientist looked **through** the microscope.*
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   যে শব্দগুলো ভুল করে বসানো হতে পারে:
+
+   - *at*: *looked at the microscope* মানে যন্ত্রটির **দিকে** তাকালেন, যেমন দোকানে কেনার আগে দেখা হয়।
+   - *into*: *look into* সাধারণত "তদন্ত করা": *look into the matter*।
+   - *for*: *looked for the microscope* মানে যন্ত্রটি খুঁজলেন।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Phrase | অর্থ |
    |---|---|
-   | look through | see by means of a lens/window; read quickly |
-   | look at | direct your eyes towards |
-   | look into | investigate |
-   | look for | search for |
-   | look after | take care of |
-   | look up | search in a dictionary |
-   | look forward to + V-ing | wait eagerly |
+   | look through | ভেতর দিয়ে দেখা; চটপট চোখ বুলানো |
+   | look at | কোনো কিছুর দিকে তাকানো |
+   | look into | তদন্ত করা, খতিয়ে দেখা |
+   | look for | খোঁজা |
+   | look after | দেখাশোনা করা |
+   | look up | বই বা dictionary-তে খুঁজে বের করা |
+
+   - *through*-এর সঙ্গী: *microscope, telescope, binoculars, window, keyhole*।
+   - নমুনার কথা বললে *under*: *We examined the cell **under** a microscope.*
 
    </blockquote>
    </details>
@@ -2668,29 +2789,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) because of.** "Because of" is a two-word preposition that is followed by a **noun phrase** ("the heavy rain"), so "The concert was cancelled because of the heavy rain" is correct.
+   **সঠিক উত্তর: (c) because of।** *the heavy rain* একটি noun phrase, আর *was cancelled*-এর কারণ বলতে noun phrase-এর আগে সবচেয়ে নিরাপদ শব্দ *because of*।
 
-   The key difference is between a *preposition* and a *conjunction*:
+   **আগে বেসিকটা বুঝি**
 
-   - **because** is a conjunction. It must be followed by a full clause with a subject and verb: "...because it rained heavily."
-   - **because of** is a preposition. It is followed by a noun or noun phrase: "...because of the heavy rain."
+   *because* আর *because of* দুটির অর্থই "কারণে", কিন্তু পরে কী বসবে তা আলাদা:
 
-   **Why the other options are wrong**
+   - **because** + subject + verb: *because **it rained** heavily*
+   - **because of** + noun: *because of **the heavy rain***
 
-   - **(b) because**: "because the heavy rain" has no verb, so it is not a clause. This is the clearly wrong option.
-   - **(a) owing to**: this also means "because of" and is grammatically fine here. It is more formal; the question's key prefers *because of*.
-   - **(d) due to**: traditional grammar says *due to* should follow a form of *be* ("The cancellation was due to rain"). After a full action verb, careful writers use *because of* or *owing to*. Many dictionaries now accept it, so the question is a little ambiguous.
+   Subject ও verb আছে এমন শব্দগুচ্ছকে **clause** বলে। *it rained*-এ verb (*rained*) আছে, তাই এটি clause। *the heavy rain*-এ কোনো verb নেই, এটি শুধু একটি নাম, অর্থাৎ **noun phrase**।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Word | Type | Followed by |
-   |---|---|---|
-   | because | conjunction | clause (subject + verb) |
-   | because of | preposition | noun phrase |
-   | owing to | preposition | noun phrase (formal) |
-   | due to | adjective phrase | best after *be* |
-   | on account of | preposition | noun phrase |
-   | since / as | conjunction | clause |
+   - ধাপ ১: Blank-এর পরে *the heavy rain*। Verb নেই, তাই noun phrase।
+   - ধাপ ২: শুধু *because* বাদ।
+   - ধাপ ৩: কারণটি *was cancelled* ক্রিয়াটিকে ব্যাখ্যা করছে: কেন বাতিল হলো? এই কাজে *because of* সবার কাছে গ্রহণযোগ্য।
+   - ফল: *The concert was cancelled **because of** the heavy rain.*
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) *because*: পরে clause চাই, এখানে নেই। এটি নিশ্চিত ভুল।
+   - (d) *due to*: পুরোনো কড়া নিয়মে *due to* বসে noun-কে ব্যাখ্যা করতে, বেশির ভাগ সময় *be* verb-এর পরে: *The cancellation was **due to** rain.* আধুনিক অনেক বই এখন *cancelled due to rain*-ও মেনে নেয়।
+   - (a) *owing to*: ব্যাকরণে এটিও এখানে চলে, কেবল একটু আনুষ্ঠানিক। তাই প্রশ্নটি কিছুটা দুর্বল। দেওয়া উত্তর সবচেয়ে সাধারণ রূপটি, *because of*।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | শব্দ | পরে কী বসে |
+   |---|---|
+   | because, since, as | clause (subject + verb) |
+   | because of, owing to, on account of | noun বা V-ing |
+   | due to | noun; কড়া নিয়মে *be* verb-এর পরে |
+
+   - *due to* পরীক্ষা করার উপায়: তার জায়গায় *caused by* বসান। ঠিক শোনালে *due to* নিরাপদ।
+   - *because of*-এর পরে clause চাইলে: *because of **the fact that** it rained*।
 
    </blockquote>
    </details>
@@ -2707,30 +2839,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: Despite.** *Despite* is a preposition that is followed directly by a noun: "They went despite the rain." It means they went even though it was raining.
+   **সঠিক উত্তর: (ক) Despite।** *despite* মানে "সত্ত্বেও", আর এর ঠিক পরেই noun বসে: *despite the rain*।
 
-   *Despite* and *in spite of* mean the same thing: something happened although something else might have stopped it. The difference is form:
+   **আগে বেসিকটা বুঝি**
 
-   - **despite** + noun (no *of*): "despite the rain"
-   - **in spite of** + noun (always with *of*): "in spite of the rain"
+   "বৃষ্টি হচ্ছিল, তবু তারা গেল।" এখানে একটি বাধা আছে (বৃষ্টি), তারপরও কাজটি হয়েছে। এই "সত্ত্বেও" বোঝাতে ইংরেজিতে দুটি সমান অর্থের রূপ আছে:
 
-   **Why the other options are wrong**
+   - **despite** + noun → এক শব্দ, সঙ্গে *of* **নেই**
+   - **in spite of** + noun → তিন শব্দ, সঙ্গে *of* **আছেই**
 
-   - **in spite**: it is incomplete. It always needs *of*: "in spite of the rain".
-   - **under**: "went under the rain" does not mean they went regardless of the rain; it is not idiomatic.
-   - **avoiding**: means they kept away from the rain, which changes the meaning and does not express contrast.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: Blank-এর পরে *the rain*, একটি noun। কোনো *of* নেই।
+   - ধাপ ২: *of* ছাড়া noun নিতে পারে *despite*।
+   - ফল: *They went **despite** the rain.* (বৃষ্টি সত্ত্বেও তারা গেল।) বাক্যের মাঝখানে বলে *despite* ছোট হাতের হবে।
 
-   | Word | Pattern | Example |
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (খ) *in spite*: অর্থ ঠিক, কিন্তু রূপ অসম্পূর্ণ। হতে হতো *in spite **of** the rain*। এটিই মূল ফাঁদ।
+   - (গ) *under*: "বৃষ্টির নিচে" বাংলা থেকে করা অনুবাদ। ইংরেজিতে বৃষ্টির মধ্যে বলতে *in the rain*।
+   - (ঘ) *avoiding*: মানে "এড়িয়ে"। তাহলে তারা বৃষ্টিতে ভেজেনি, অর্থ বদলে যায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | শব্দ | পরে কী বসে | উদাহরণ |
    |---|---|---|
-   | despite | + noun / V-ing | despite being ill |
-   | in spite of | + noun / V-ing | in spite of the cold |
-   | although / though | + clause | although it rained |
-   | even though | + clause (stronger) | even though he tried |
-   | notwithstanding | + noun (formal) | notwithstanding the delay |
+   | despite | noun / V-ing | *despite being ill* |
+   | in spite of | noun / V-ing | *in spite of the cold* |
+   | although, though | subject + verb | *although it rained* |
+   | even though | subject + verb (জোর বেশি) | *even though it rained* |
+   | notwithstanding | noun (আনুষ্ঠানিক) | *notwithstanding the delay* |
 
-   Never write "despite of" — it is wrong.
+   - *despite of* সব সময় ভুল।
+   - *despite*-এর পরে clause চাইলে: *despite **the fact that** it rained*।
+   - একই অর্থে বাক্য বদল: *Although it rained, they went.* = *Despite the rain, they went.*
 
    </blockquote>
    </details>
@@ -2747,25 +2889,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: to.** In banking English, an amount is **credited to** an account: "Credit Tk. 6000 to my account." It means add Tk. 6000 to the balance.
+   **সঠিক উত্তর: (গ) to।** টাকার অঙ্ক আগে থাকলে account-এর আগে **to** বসে: *credit Tk. 6000 **to** my account*।
 
-   To *credit* means to add money to an account; to *debit* means to take money out. The account that receives the money follows **to**. If you start with the account, you use **with** before the amount: "Credit my account with Tk. 6000."
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   Bank-এর ভাষায়:
 
-   - **in**: "credit in my account" is a common mistake; the standard preposition is *to*.
-   - **with**: *with* goes before the amount, not before the account ("credit my account with Tk. 6000"). Here the amount comes first, so *with* does not fit.
-   - **against**: *against* is used for loans or security ("a loan against property"), not for crediting money.
+   - **credit** করা = account-এ টাকা যোগ করা (balance বাড়ে)
+   - **debit** করা = account থেকে টাকা কেটে নেওয়া (balance কমে)
 
-   **Remember for the exam**
+   *credit* verb-টি দুইভাবে লেখা যায়। কোনটি আগে বসল, টাকা না account, সেটাই দেখতে হবে:
 
-   | Pattern | Example |
-   |---|---|
-   | credit + amount + to + account | credit Tk 500 to my account |
-   | credit + account + with + amount | credit my account with Tk 500 |
-   | debit + amount + from + account | debit Tk 200 from my account |
-   | debit + account + with + amount | debit my account with Tk 200 |
-   | deposit + money + in/into + account | deposit cash into the account |
+   | আগে কী | গঠন | উদাহরণ |
+   |---|---|---|
+   | টাকা | credit + টাকা + **to** + account | *Credit Tk. 6000 **to** my account.* |
+   | account | credit + account + **with** + টাকা | *Credit my account **with** Tk. 6000.* |
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: *Credit*-এর ঠিক পরে *Tk. 6000*, অর্থাৎ টাকা আগে।
+   - ধাপ ২: টাকা কোথায় যাচ্ছে? *my account*-এ। গন্তব্যের আগে *to*।
+   - ফল: *Credit Tk. 6000 **to** my account.* (আমার account-এ 6000 টাকা জমা করুন।)
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) *in*: বাংলা "account-**এ**" থেকে আসা ভুল। *deposit money **in** an account* হয়, কিন্তু *credit*-এর জোড়া *to*।
+   - (খ) *with*: বসে টাকার অঙ্কের আগে, যখন account আগে লেখা থাকে। এখানে ক্রম উল্টো।
+   - (ঘ) *against*: বন্ধক বা জামানতের বেলায়: *a loan against property*।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - *credit ... to*, *debit ... from*: টাকা আসে *to*, যায় *from*।
+   - *deposit ... in / into*, *withdraw ... from*।
+   - *credit*-এর আরেক অর্থ কৃতিত্ব দেওয়া, গঠন একই: *credit the success **to** him* = *credit him **with** the success*।
+   - *on credit* মানে বাকিতে: *He bought the phone on credit.*
 
    </blockquote>
    </details>
@@ -2782,22 +2939,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) into.** One **sinks into oblivion**: "Some writers sink into oblivion in course of time." It means they are slowly forgotten.
+   **সঠিক উত্তর: (d) into।** *sink into oblivion* মানে বিস্মৃতিতে তলিয়ে যাওয়া, অর্থাৎ ধীরে ধীরে সবার মন থেকে মুছে যাওয়া।
 
-   *Oblivion* means the state of being completely forgotten. The preposition **into** shows movement from one state to another, so it goes with verbs of falling or going: sink into, fall into, slip into, fade into oblivion.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   - *oblivion* = বিস্মৃতি, সবাই ভুলে গেছে এমন অবস্থা। শব্দটি Latin-এর "ভুলে যাওয়া" অর্থের শব্দ থেকে এসেছে।
+   - *sink* = ডুবে যাওয়া
+   - *in course of time* = সময়ের সঙ্গে সঙ্গে
 
-   - **(a) on**: shows position on a surface, not entry into a state.
-   - **(b) from**: shows the starting point; "sink from oblivion" would mean coming out of it, the opposite meaning.
-   - **(c) under**: "sink under" means to be overwhelmed by a weight or burden ("sink under the load"), not to be forgotten.
+   *in* আর *into*-এর পার্থক্যও জানা দরকার। *in* মানে আগে থেকেই ভেতরে আছে। **into** মানে বাইরে থেকে ভেতরে **ঢুকছে**, অর্থাৎ এক অবস্থা থেকে আরেক অবস্থায় যাচ্ছে।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - *into* = movement into a state: fall into a trap, burst into tears, sink into despair, go into detail.
-   - *oblivion* phrases: sink / fall / slip / fade into oblivion; rescue someone from oblivion.
-   - *in course of time* (also *in the course of time*) = gradually, as time passes.
-   - *in* = position or state already reached; *into* = change or movement towards it.
+   - ধাপ ১: লেখকরা আগে পরিচিত ছিলেন, পরে বিস্মৃত হলেন। অবস্থা **বদলাচ্ছে**।
+   - ধাপ ২: নতুন অবস্থায় ঢোকা বোঝাতে *into*।
+   - ফল: *Some writers sink **into** oblivion in course of time.* (কিছু লেখক সময়ের সঙ্গে বিস্মৃতিতে তলিয়ে যান।)
+
+   (ছাপায় *Some writer* আছে। *sink* verb-টি plural, তাই হবে *Some writer**s***।)
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *on*: কোনো কিছুর ওপরে থাকা বোঝায়, ভেতরে ঢোকা নয়।
+   - (b) *from*: বেরিয়ে আসা বোঝায়। *rescue someone **from** oblivion* হয়, যা ঠিক উল্টো অর্থ।
+   - (c) *under*: বোঝা বা চাপের নিচে নুয়ে পড়া: *sink under the load*। বিস্মৃতির সঙ্গে বসে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - *oblivion*-এর সঙ্গী verb: *sink / fall / fade / pass **into** oblivion*।
+   - অবস্থা বদলের আরও *into*: *burst into tears* (কান্নায় ভেঙে পড়া), *fall into a trap* (ফাঁদে পড়া), *turn into* (বদলে যাওয়া), *translate into* (অনুবাদ করা)।
+   - *oblivious* হলো এর adjective, মানে খেয়ালহীন: *oblivious **of / to** the danger*।
 
    </blockquote>
    </details>
@@ -2809,24 +2979,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: for** — "BPDB looks for some young and energetic engineers." *Look for* means **to search for** or try to find someone or something, so the sentence means BPDB is trying to hire young engineers.
+   **সঠিক উত্তর: for।** *look for* মানে "খোঁজা"। পুরো বাক্য: *BPDB looks **for** some young and energetic engineers.*
 
-   *Look for* is a very common phrasal verb. A *phrasal verb* is a verb plus a small word (preposition or adverb) that together give a new meaning. Its object is the thing or person you are trying to find: "I am looking for my keys", "The company is looking for a manager."
+   **আগে বেসিকটা বুঝি**
 
-   Note two small grammar points in the full sentence: BPDB is singular, so the verb is *looks*; and *some* before a countable noun needs the plural *engineers*.
+   প্রশ্নে blank-এর পরের অংশটি ছাপা আছে *Ans*-এর জায়গায়: *some young and energetic engineer*। দুই অংশ জুড়লে বোঝা যায়, *look*-এর পরে একটি preposition দরকার।
 
-   **Remember for the exam**
+   *look* মানে তাকানো। পাশের ছোট শব্দটি বদলালে অর্থও বদলায়। Verb আর ছোট শব্দের এমন জোড়াকে **phrasal verb** বলে। *look **for*** মানে কাউকে বা কিছু পাওয়ার জন্য **খোঁজা**: *I am looking for my keys.*
 
-   | Phrasal verb | Meaning |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: BPDB একটি প্রতিষ্ঠান, আর পরে আছে তরুণ ও উদ্যমী প্রকৌশলী।
+   - ধাপ ২: প্রতিষ্ঠান প্রকৌশলীদের কী করে? নিয়োগ দেওয়ার জন্য **খোঁজে**।
+   - ধাপ ৩: খোঁজা = *look **for***।
+
+   ছাপা বাক্যে আরও দুটি ভুল আছে:
+
+   - BPDB একটি প্রতিষ্ঠান (singular), তাই *look* নয়, *look**s***।
+   - *some* এখানে "কয়েকজন", তাই *engineer* নয়, *engineer**s***।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   এখানে কোনো option নেই। তবে কাছাকাছি শব্দগুলো কেন মানায় না, দেখুন:
+
+   - *look after*: দেখাশোনা করা। প্রতিষ্ঠান নতুন লোক খোঁজার কথা এতে আসে না।
+   - *look at*: শুধু তাকানো।
+   - *look into*: তদন্ত করা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Phrasal verb | অর্থ |
    |---|---|
-   | look for | search for |
-   | look after | take care of |
-   | look into | investigate |
-   | look up to | respect |
-   | look down on | treat as inferior |
-   | look forward to + V-ing | wait eagerly |
-   | look out | be careful |
-   | look over | examine quickly |
+   | look for | খোঁজা |
+   | look after | দেখাশোনা করা |
+   | look into | তদন্ত করা |
+   | look up to | শ্রদ্ধা করা |
+   | look down on | ছোট করে দেখা |
+   | look forward to + V-ing | আগ্রহ নিয়ে অপেক্ষা করা |
+   | look out | সাবধান হওয়া |
+
+   - *up to* = নিচ থেকে ওপরে তাকানো, তাই শ্রদ্ধা। *down on* = ওপর থেকে নিচে তাকানো, তাই তাচ্ছিল্য।
 
    </blockquote>
    </details>
@@ -2886,25 +3078,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: at.** A **price or rate** is given with **at**: "Rice sells at 50 Tk a kg." It means each kilogram costs 50 taka.
+   **সঠিক উত্তর: (গ) at।** কোনো কিছুর **দর** বলতে *at* বসে: চাল কেজিপ্রতি 50 টাকা দরে বিক্রি হয়।
 
-   *At* is used for a point on a scale, such as a price, speed, temperature or age: "at a high price", "at 60 km an hour", "at 100°C", "at the age of 20". With *sell* and *buy*, *at* gives the rate per unit.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   *50 TK a kg* মানে "প্রতি কেজি 50 টাকা"। এখানে *a* মানে "একটি" নয়, **"প্রতি"**: *50 km an hour* (ঘণ্টায় 50 km)।
 
-   - **over**: means more than ("over 50 Tk"), which changes the meaning to "more than 50".
-   - **in**: is not used before a price in this way.
-   - **to**: shows direction or the buyer ("sell rice to a shop"), not the price.
+   এভাবে "প্রতি এককে কত" বললে সেটি একটি **দর বা হার (rate)**। হার, গতি, তাপমাত্রা, এসব মাপের নির্দিষ্ট একটি মানের আগে *at* বসে:
 
-   **Remember for the exam**
+   - *sells **at** 50 Tk a kg* (দর)
+   - *driving **at** 70 km an hour* (গতি)
+   - *boils **at** 100°C* (তাপমাত্রা)
 
-   | Phrase | Example |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: *Rice sells* মানে চাল বিক্রি হয়।
+   - ধাপ ২: পরে কেজিপ্রতি দর দেওয়া।
+   - ধাপ ৩: দরের আগে **at**।
+   - ফল: *Rice sells **at** 50 TK a kg.*
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) *over*: মানে "বেশি"। *sells for over 50 Tk* বললে 50-এর বেশি বোঝাত, অর্থ বদলে যায়।
+   - (খ) *in*: টাকার অঙ্কের আগে এভাবে বসে না। *pay in cash* বা *pay in taka*-তে কীসে দাম দেওয়া হলো, তা বোঝায়।
+   - (ঘ) *to*: কার কাছে বিক্রি, তা বলে: *sell rice **to** a shop*।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Phrase | কখন |
    |---|---|
-   | sell / buy at + rate | sells at Tk 50 a kg |
-   | sell for + total sum | sold the car for Tk 5 lakh |
-   | at a price / at a discount | bought at a discount |
-   | at a speed of | at a speed of 80 km/h |
-   | at the rate of | interest at the rate of 5% |
+   | sell / buy **at** + দর | *at Tk 50 a kg* |
+   | sell / buy **for** + মোট দাম | *sold the car for Tk 5 lakh* |
+   | sell **to** + ক্রেতা | *sold it to my friend* |
+   | sell **by** + একক | *sold by the kilo* (কেজি হিসেবে) |
+
+   - *for* দিয়েও দাম বলা যায় (*sells for a dollar apiece*)। এখানে option-এ *for* নেই, তাই দ্বিধা নেই।
+   - আরও জোড়া: *at a discount, at a profit, at a loss, at the rate of*।
 
    </blockquote>
    </details>
@@ -2921,24 +3130,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: using.** *Insist on* ends with the preposition *on*, and a preposition is followed by a noun or a **gerund** (*-ing* form). So: "The engineer insists on using good materials."
+   **সঠিক উত্তর: (খ) using।** *insists on*-এর *on* একটি preposition, আর preposition-এর পরে verb এলে তার সঙ্গে *-ing* লাগে।
 
-   To *insist on* something means to demand it firmly and refuse to accept anything else. Because *on* is a preposition, the verb after it must change to its *-ing* form: insist on going, insist on paying.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   - *insist on* = কোনো কিছুর জন্য জোর দেওয়া, অনড় থাকা।
+   - **Preposition** = *on, in, of, at, for*-এর মতো ছোট শব্দ, যা পরের noun-কে বাক্যের সঙ্গে জোড়ে।
 
-   - **use**: a base verb cannot follow a preposition.
-   - **to use**: *to* + verb (an infinitive) cannot follow *on*; "insist on to use" is wrong.
-   - **the use**: "insist on the use of good materials" would be correct, but the sentence has no *of*, so "the use good materials" is ungrammatical.
+   Preposition-এর পরে noun চাই। *use* verb হলে তাকে noun-এর মতো বানাতে *-ing* জুড়তে হয়: *use → using* (ব্যবহার করা)। এই রূপের নাম **gerund**।
 
-   **Remember for the exam** — verbs and phrases ending in a preposition take V-ing:
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - insist on doing, depend on doing
-   - succeed in doing, believe in doing
-   - think of doing, capable of doing, fond of doing
-   - prevent someone from doing
-   - apologise for doing
-   - With *insist that*, use a clause: "He insists that we use good materials."
+   - ধাপ ১: Blank-এর ঠিক আগে *on*, একটি preposition। তাই gerund বা noun চাই।
+   - ধাপ ২: Blank-এর পরে *good materials* সরাসরি বসেছে, মাঝখানে কিছু নেই। তাই এমন শব্দ দরকার যে সরাসরি object নিতে পারে। Gerund তা পারে: *using good materials*।
+   - ফল: *The engineer insists on **using** good materials.* (প্রকৌশলী ভালো উপকরণ ব্যবহারের ওপর জোর দেন।)
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) *use*: verb-এর মূল রূপ। *on*-এর পরে সরাসরি বসে না।
+   - (গ) *to use*: *on*-এর পরে *to* + verb হয় না।
+   - (ঘ) *the use*: এটি noun, তাই প্রথমে ঠিক মনে হয়। কিন্তু তখন *of* লাগত: *the use **of** good materials*। বাক্যে *of* নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - *insist on* + V-ing: *He insisted on paying.*
+   - *insist that* + clause। দাবি বোঝালে verb-এর মূল রূপ বসে: *He insisted that she **go**.*
+   - একই নিয়মের জোড়া: *succeed **in** doing, depend **on** doing, think **of** doing, prevent someone **from** doing, apologise **for** doing*।
+   - *the* + V-ing + **of**-ও হয়: *the using of*। তবে *the use of* বেশি স্বাভাবিক।
 
    </blockquote>
    </details>
@@ -2955,28 +3173,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: about.** The verb *worry* takes **about** before the person or thing that causes the worry: "Don't worry about me. I'll be alright."
+   **সঠিক উত্তর: (গ) about।** কাকে বা কী **নিয়ে** দুশ্চিন্তা, তা বলতে *worry **about*** বসে।
 
-   To *worry* means to feel anxious. The thing you feel anxious about follows *about*: "She worries about her exams", "Don't worry about the cost." *Worry over* is also heard, but *about* is the standard form taught for exams.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   *worry* মানে দুশ্চিন্তা করা। *about* মানে "সম্পর্কে, নিয়ে"। বাংলাতেও আমরা বলি "আমাকে **নিয়ে** চিন্তা কোরো না"। তাই এই জোড়াটা মনে রাখা সহজ:
 
-   - **to**: "worry to me" is not English.
-   - **with**: "worry with" is not used for anxiety.
-   - **at**: *worry at* means to keep pulling or biting at something ("The dog worried at the bone"), not to feel anxious.
+   - *She worries **about** her exams.* (সে পরীক্ষা নিয়ে দুশ্চিন্তা করে।)
+   - *Don't worry **about** the cost.* (খরচ নিয়ে ভাববেন না।)
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Word | Preposition | Example |
+   - ধাপ ১: *Don't worry* = দুশ্চিন্তা কোরো না।
+   - ধাপ ২: কাকে নিয়ে? *me*, আমাকে নিয়ে।
+   - ধাপ ৩: "নিয়ে" = **about**।
+   - ফল: *Don't worry **about** me. I'll be alright.* (আমাকে নিয়ে ভেবো না, আমি ঠিক থাকব।)
+
+   (ছাপায় *i'll* আছে। "আমি" অর্থের *I* সব সময় বড় হাতের হয়: *I'll*।)
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) *to*: দুশ্চিন্তার কারণের আগে বসে না।
+   - (খ) *with*: দুশ্চিন্তার কারণ বোঝাতে বসে না।
+   - (ঘ) *at*: *worry at* আছে, কিন্তু অর্থ আলাদা: দাঁত দিয়ে কামড়ে টানাটানি করা, বা কোনো সমস্যা নিয়ে বারবার মাথা খাটানো: *The dog worried at the bone.*
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | শব্দ | Preposition | অর্থ |
    |---|---|---|
-   | worry | about | worry about money |
-   | anxious | about (a problem) / for (a person's safety) | anxious for his safety |
-   | concerned | about | concerned about health |
-   | afraid | of | afraid of dogs |
-   | upset | about | upset about the result |
-   | care | about / for | care about the poor |
+   | worry, worried | about | দুশ্চিন্তা করা |
+   | anxious | about / for | উদ্বিগ্ন |
+   | concerned | about | চিন্তিত |
+   | upset | about | মন খারাপ |
+   | afraid | **of** | ভীত |
 
-   Also note: the question prints a lowercase *i* in "i'll"; the pronoun *I* is always a capital letter.
+   - *worry over*-ও দুশ্চিন্তা অর্থে চলে, তবে *about* বেশি প্রচলিত।
+   - *concerned **with*** আলাদা: মানে "সম্পর্কিত": *This book is concerned with law.*
+   - *afraid* আর *fond, proud, aware*-এর জোড়া *of*।
 
    </blockquote>
    </details>
@@ -2988,26 +3221,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: with.** The verb *comply* is always followed by **with**: "He complied with my request." It means he did what I asked.
+   **সঠিক উত্তর: with।** *comply* (মেনে চলা)-এর নির্দিষ্ট সঙ্গী **with**: *He complied **with** my request.* (এই প্রশ্নে কোনো option ছাপা নেই।)
 
-   To *comply* means to obey a rule, order or request. The thing that is obeyed comes after *with*: comply with the law, comply with safety rules, comply with an order. The noun is *compliance*, which also takes *with*: "in compliance with the rules".
+   **আগে বেসিকটা বুঝি**
 
-   **Why other likely answers are wrong**
+   *comply* মানে কোনো নিয়ম, আদেশ বা অনুরোধ **মেনে নিয়ে সেই মতো কাজ করা**। যা মানা হয়, তা বসে *with*-এর পরে:
 
-   - **to**: "complied to my request" is a common mistake. (*Conform to* and *agree to* use *to*, which causes the confusion.)
-   - **by**: "abide by" uses *by*, not *comply*.
+   - *comply **with** the law* (আইন মানা)
+   - *comply **with** an order* (আদেশ মানা)
 
-   **Remember for the exam**
+   কিছু verb-এর সঙ্গে নির্দিষ্ট একটি preposition-ই বসে। এগুলো যুক্তি দিয়ে নয়, জোড়া ধরে মনে রাখতে হয়।
 
-   | Verb | Preposition | Meaning |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: *my request* মানে আমার অনুরোধ, অর্থাৎ যা মানা হয়েছে।
+   - ধাপ ২: *comply*-এর সঙ্গী **with**।
+   - ফল: *He complied **with** my request.* (সে আমার অনুরোধ রক্ষা করেছে।)
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   যে দুটি সাধারণত ভুল করে বসানো হয়:
+
+   - *to*: *agree to, conform to, adhere to*-তে *to* থাকে, তাই গুলিয়ে যায়। *comply to* ভুল।
+   - *by*: এটি *abide*-এর সঙ্গী: *abide by the rules*।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   "মেনে চলা" অর্থের শব্দগুলো একসঙ্গে:
+
+   | Verb | Preposition | কোথায় বেশি চলে |
    |---|---|---|
-   | comply | with | obey |
-   | abide | by | follow a rule |
-   | conform | to | follow a standard |
-   | adhere | to | stick to |
-   | agree | to (a proposal) / with (a person) | accept |
-   | consent | to | give permission |
-   | object | to | oppose |
+   | comply | with | আইন, আদেশ, অনুরোধ |
+   | abide | by | নিয়ম, সিদ্ধান্ত |
+   | conform | to | মান, প্রথা |
+   | adhere | to | নীতি, পরিকল্পনা |
+   | obey | (কিছু লাগে না) | আদেশ, আইন |
+
+   - Noun *compliance*-ও *with* নেয়: *in compliance **with** the rules*।
+   - *obey **to** the law* ভুল, হবে *obey the law*।
+   - *agree **to** a proposal*, কিন্তু *agree **with** a person*।
 
    </blockquote>
    </details>
