@@ -2766,20 +2766,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d. facial identity and facial motion.** Concurrent Two-Factor Identity Verification (C2FIV), developed at Brigham Young University (BYU), checks a person's face and a personal facial movement at the same time.
+   **সঠিক উত্তর: (d) facial identity and facial motion।** এই পদ্ধতি একই সঙ্গে দুটি জিনিস দেখে: মুখটি কার, আর সেই মুখে আগে থেকে ঠিক করা নড়াচড়াটি হলো কি না।
 
-   Normal face recognition checks one factor: *who* the face belongs to. A printed photo, a video, or a face seen while the person is asleep could sometimes fool it. C2FIV adds a second factor: a secret *facial action* chosen by the user, such as a blink, a smile, raising the eyebrows, or mouthing a word. At sign-up, the user records a 1–2 second video of that action. At login, the user repeats it. A neural network studies the facial features and the motion *concurrently* (together, in the same video), so access is granted only when both the right face and the right movement appear. This makes the verification intentional and hard to spoof.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - a. Fingerprint and national ID are two separate checks, not a concurrent face-based system.
-   - b. Facial identity and fingerprint need two different sensors and are taken separately.
-   - c. Eye sight and blood samples are medical tests, not this verification method.
+   **Biometric** মানে শরীর বা আচরণের বৈশিষ্ট্য দিয়ে মানুষ চেনা, যেমন আঙুলের ছাপ বা মুখ।
 
-   **Remember for the exam:**
-   - Authentication factors: something you **know** (password, PIN), something you **have** (card, OTP token), something you **are** (biometrics).
-   - Biometric types: physiological (fingerprint, face, iris, retina, palm vein) and behavioural (voice, signature, typing rhythm, gait).
-   - *Liveness detection* checks that a real, live person is present, not a photo or mask.
-   - Iris and retina scans are among the most accurate biometrics.
+   সাধারণ face unlock শুধু মুখ দেখে। এর একটি দুর্বলতা আছে: আপনি ঘুমিয়ে থাকলেও কেউ phone আপনার মুখের সামনে ধরে খুলতে চেষ্টা করতে পারে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   নামটি ভেঙে পড়ুন:
+
+   - ধাপ ১: **Concurrent** = একই সময়ে।
+   - ধাপ ২: **Two-Factor** = দুটি প্রমাণ।
+   - ধাপ ৩: **Identity Verification** = পরিচয় যাচাই।
+
+   দুটি প্রমাণ একই সময়ে নিতে হলে একই camera-র সামনে একবারেই দুটি পাওয়া চাই। মুখ আর মুখের নড়াচড়া একই ছোট video-তে ধরা পড়ে।
+
+   এই নামের পদ্ধতিটি (সংক্ষেপে **C2FIV**) বানিয়েছেন আমেরিকার Brigham Young University (BYU)-র professor D. J. Lee, খবরে আসে 2021 সালের মার্চে। User প্রথমে 1-2 second-এর video করেন, যাতে নিজের পছন্দের একটি মুখভঙ্গি থাকে, বা একটি গোপন বাক্য পড়ার সময় ঠোঁটের নড়াচড়া থাকে। পরে খোলার সময় একই কাজ করতে হয়। মুখ ও নড়াচড়া দুটিই মিললে তবে access।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - a. আঙুলের ছাপের সঙ্গে national identity card দুটি আলাদা যাচাই, আর card কোনো biometric-ই নয়।
+   - b. মুখ ও আঙুলের ছাপ দুটিই biometric, কিন্তু আলাদা sensor লাগে। C2FIV এই দুটি ব্যবহার করে না।
+   - c. চোখের দৃষ্টিশক্তি ও রক্তের নমুনা চিকিৎসার পরীক্ষা, login-এর উপায় নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - C2FIV = মুখ + মুখের গতি, একসঙ্গে। উদ্দেশ্য: ঘুমন্ত মানুষ বা ছবি দিয়ে ফাঁকি ঠেকানো।
+   - তিন ধরনের প্রমাণ: যা **জানেন** (password), যা **আছে** (card, phone), যা **আপনি নিজে** (biometric)।
+   - শারীরিক biometric: fingerprint, face, iris। আচরণগত biometric: কথা বলার ধরন, সই, typing-এর ছন্দ।
+   - **Liveness detection** মানে সামনে জীবন্ত মানুষ আছে, ছবি বা মুখোশ নয়, তা পরীক্ষা করা।
 
    </blockquote>
    </details>
@@ -2796,23 +2814,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) Public key.** In asymmetric encryption the sender encrypts with the receiver's public key, and only the receiver's private key can decrypt it.
+   **সঠিক উত্তর: (c) Public key।** Asymmetric encryption-এ data বন্ধ করা হয় receiver-এর public key দিয়ে, আর খোলা যায় শুধু তাঁর private key দিয়ে।
 
-   *Asymmetric* (public-key) cryptography gives every user two linked keys. The **public key** is published freely, like a padlock that anyone can snap shut. The **private key** is kept secret, like the only key that opens that padlock. If Ali wants to send secret data to Bina, he encrypts it with Bina's public key. Now even Ali cannot decrypt it — only Bina's private key can. This solves the biggest problem of symmetric cryptography: two people no longer need to share a secret key beforehand.
+   **আগে বেসিকটা বুঝি**
 
-   ![Public key encryption: plaintext goes into the encryption algorithm with the public key, becomes ciphertext, then the decryption algorithm with the private key gives back the plaintext](images/computer-network-security-public-key-encryption.jpg)
-   *Figure: Public key encryption — many people can hold the public key, only one holds the private key. Source: GeeksforGeeks.*
+   Asymmetric key encryption-এ একজন মানুষের দুটি key থাকে, আর দুটির কাজ আলাদা:
 
-   **Why the other options are wrong:**
-   - a) The private key decrypts data (or signs); it is never used by others to encrypt data for you.
-   - b) "Encryption key" is a generic phrase, not the specific name of the key in an asymmetric system.
-   - d) "Modulation key" is not a cryptography term; modulation is about carrying signals over a medium.
+   - **Public key:** সবাইকে জানানো হয়। এটি দিয়ে data **encrypt** (বন্ধ) করা হয়।
+   - **Private key:** মালিক ছাড়া কেউ জানে না। এটি দিয়ে data **decrypt** (খোলা) করা হয়।
 
-   **Remember for the exam:**
-   - Confidentiality: encrypt with **receiver's public** key → decrypt with **receiver's private** key.
-   - Digital signature: sign with **sender's private** key → verify with **sender's public** key.
-   - Examples: RSA, ECC, ElGamal.
-   - Public keys are bound to identities by digital certificates from a Certificate Authority (CA) — this is PKI.
+   রাস্তার ডাকবাক্স ভাবুন। যে কেউ চিঠি ফেলতে পারে (public key), কিন্তু বাক্স খুলে চিঠি বের করতে পারেন শুধু যাঁর কাছে চাবি আছে (private key)।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: ধরুন Ali গোপন data পাঠাবেন Bina-কে।
+   - ধাপ ২: Ali-র কাছে Bina-র private key নেই, থাকা উচিতও নয়। তাঁর কাছে আছে শুধু Bina-র public key।
+   - ধাপ ৩: তাই Ali encrypt করেন Bina-র **public key** দিয়ে। প্রশ্নে "the key used to **encrypt** the data" বলতে এটিই বোঝানো হয়েছে।
+   - ধাপ ৪: Bina নিজের private key দিয়ে খোলেন।
+
+   সুবিধা হলো, আগে থেকে দুজনের কোনো গোপন key ভাগাভাগি করতে হয়নি।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - a) Private key দিয়ে data decrypt হয়, বা digital signature দেওয়া হয়। Data গোপন করতে এটি লাগে না।
+   - b) "Encryption key" কথাটি সাধারণ বর্ণনা, যেকোনো পদ্ধতিতেই বলা যায়। Asymmetric-এ এই key-র নির্দিষ্ট নাম public key।
+   - d) "Modulation key" বলে cryptography-তে কিছু নেই। Modulation হলো signal-কে বাহক তরঙ্গে বসানোর কাজ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - গোপন রাখতে: **receiver-এর public** key দিয়ে encrypt, **receiver-এর private** key দিয়ে decrypt।
+   - সই করতে: **sender-এর private** key দিয়ে sign, **sender-এর public** key দিয়ে verify।
+   - প্রশ্নে "encrypt" দেখলে public, "sign" দেখলে private ভাবুন।
+   - উদাহরণ: RSA, ElGamal, ECC।
 
    </blockquote>
    </details>
@@ -2992,24 +3025,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a. Laili's public key.** Laili signs with her own private key, so Mojnu verifies the signature with Laili's public key.
+   **সঠিক উত্তর: (a) Laili's public key।** Laili সই করেছেন নিজের private key দিয়ে, তাই সেই জোড়ার অন্য key, মানে Laili-র public key দিয়েই সই মেলাতে হবে।
 
-   A *digital signature* works like this. Laili hashes her message to get a short *digest*, then encrypts that digest with **her private key**; the result is the signature. She sends the message and the signature to Mojnu. Mojnu decrypts the signature with **Laili's public key**, which gives back the digest. He then hashes the received message himself and compares the two digests. If they match, he knows two things: the message was not changed, and it really came from Laili, because only her private key could produce a signature that her public key opens.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - b. Mojnu's public key is used by others to send *secret* messages to Mojnu; it has nothing to do with Laili's signature.
-   - c. Mojnu's private key decrypts messages sent to him, but it cannot open a signature made with Laili's key.
-   - d. Laili's private key is secret; Mojnu never has it. Laili uses it to sign, not Mojnu to verify.
+   - **Digital signature:** message কে পাঠিয়েছেন এবং সেটি বদলেছে কি না, তার প্রমাণ।
+   - **Private key:** শুধু মালিক জানেন। এটি দিয়ে **sign** হয়।
+   - **Public key:** সবাই জানে। এটি দিয়ে **verify** (যাচাই) হয়।
+   - **Digest:** message hash করে পাওয়া ছোট মান, message-এর আঙুলের ছাপের মতো।
 
-   **Remember for the exam:**
+   Laili-র জোড়া আর Mojnu-র জোড়া আলাদা। Laili-র key দিয়ে বানানো জিনিস Mojnu-র key দিয়ে মেলে না।
 
-   | Goal | Sender uses | Receiver uses |
-   |---|---|---|
-   | Signature (authentication) | sender's **private** key | sender's **public** key |
-   | Confidentiality (secrecy) | receiver's **public** key | receiver's **private** key |
-   | Both together | sign with sender's private, then encrypt with receiver's public | decrypt with receiver's private, verify with sender's public |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - Digital signature gives integrity, authentication and non-repudiation.
+   ![Laili digest-কে নিজের private key দিয়ে sign করেন; Mojnu Laili-র public key দিয়ে digest বের করে নিজের digest-এর সঙ্গে মেলান](images/computer-network-security-laili-mojnu-signature-0061.svg)
+   *উপরে ও নিচে দুটি key-ই Laili-র, শুধু উপরে private আর নিচে public।*
+
+   - ধাপ ১: Laili message থেকে digest বানান এবং নিজের private key দিয়ে সেটিকে signature করেন।
+   - ধাপ ২: Mojnu message ও signature পান।
+   - ধাপ ৩: তিনি **Laili-র public key** দিয়ে signature থেকে digest বের করেন।
+   - ধাপ ৪: নিজে message-টি hash করে দুই digest মেলান। মিললে message Laili-রই, আর অক্ষত।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - b. Mojnu-র public key লাগে কেউ Mojnu-কে **গোপন** message পাঠাতে চাইলে। এখানে কথা সই নিয়ে।
+   - c. Mojnu-র private key দিয়ে তিনি নিজের কাছে আসা গোপন message খোলেন, অন্যের সই যাচাই করেন না।
+   - d. Laili-র private key Mojnu-র কাছে থাকার কথাই নয়। থাকলে তিনি Laili-র নামে সই বানাতে পারতেন।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - সইয়ের প্রশ্নে দুটি key-ই **sender**-এর: private দিয়ে sign, public দিয়ে verify।
+   - গোপনীয়তার প্রশ্নে দুটি key-ই **receiver**-এর: public দিয়ে encrypt, private দিয়ে decrypt।
+   - দুটিই চাইলে আগে sender-এর private key দিয়ে sign, তারপর receiver-এর public key দিয়ে encrypt।
 
    </blockquote>
    </details>
@@ -3026,27 +3073,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) MD5.** MD5 is a hash function, not an encryption algorithm: it produces a fixed 128-bit digest and there is no key to decrypt it back.
+   **সঠিক উত্তর: (a) MD5।** MD5 একটি hash function। এটি data-র ছাপ বানায়, কিন্তু সেই ছাপ থেকে data আর ফেরানো যায় না, তাই এটি encryption নয়।
 
-   *Encryption* is two-way: plaintext is turned into ciphertext with a key, and the right key turns it back. A *hash function* is one-way: it squeezes any input into a fixed-size fingerprint (digest) and there is no "decrypt" step. MD5 (Message Digest 5, by Ron Rivest, 1991) is a hash function. It is used for checksums to see whether a file was changed, but it is now broken for security use because *collisions* (two different inputs with the same hash) can be found easily.
+   **আগে বেসিকটা বুঝি**
 
-   Note: SHA1 (option b) is **also** a hash function, not an encryption algorithm, so strictly both a) and b) fit. MD5 is the expected answer because it is the classic textbook example of "hash, not encryption".
+   দুটি কাজ দেখতে একই রকম, কারণ দুটিতেই এলোমেলো লেখা বের হয়। পার্থক্য হলো ফেরা যায় কি না:
 
-   **Why the other options are wrong:**
-   - b) SHA1 — also a hash, as noted above (the option set is loose).
-   - c) RSA — an asymmetric encryption algorithm (public/private keys).
-   - d) AES — a symmetric encryption algorithm (one shared key).
+   - **Encryption (two-way):** key দিয়ে data বন্ধ করা যায়, আবার ঠিক key দিয়ে খোলা যায়। তালা দেওয়া সিন্দুকের মতো।
+   - **Hash (one-way):** যত বড় data-ই দিন, নির্দিষ্ট মাপের ছোট একটি মান (**digest**) বের হয়। ফেরার পথ নেই। ফলের রস বানানোর মতো, রস থেকে ফল ফেরানো যায় না।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Algorithm | Type | Output / key |
-   |---|---|---|
-   | MD5 | hash | 128-bit digest |
-   | SHA-1 | hash | 160-bit digest |
-   | SHA-256 | hash | 256-bit digest |
-   | DES | symmetric cipher | 56-bit key |
-   | AES | symmetric cipher | 128/192/256-bit key |
-   | RSA | asymmetric cipher | 2048+ bit key |
+   প্রতিটির ধরন লিখে দেখি:
+
+   | নাম | ধরন | মাপ | ফেরানো যায়? |
+   |---|---|---|---|
+   | MD5 | hash | 128-bit digest | না |
+   | SHA1 | hash | 160-bit digest | না |
+   | RSA | asymmetric encryption | সাধারণত 2048-bit বা বড় key | হ্যাঁ |
+   | AES | symmetric encryption | 128/192/256-bit key | হ্যাঁ |
+
+   - ধাপ ১: RSA ও AES encryption algorithm, তাই বাদ।
+   - ধাপ ২: বাকি থাকে MD5 ও SHA1। **দুটিই** hash, তাই কঠোরভাবে দেখলে দুটিই উত্তর হতে পারত।
+   - ধাপ ৩: দেওয়া উত্তর **MD5**, hash function-এর সবচেয়ে পরিচিত উদাহরণ। প্রশ্নটির অপশন ত্রুটিপূর্ণ, এটুকু জেনে রাখুন।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - b) SHA1-ও hash function, encryption নয়। এটি অপশনের ত্রুটি, আপনার বোঝার ভুল নয়।
+   - c) RSA public ও private key দিয়ে encrypt ও decrypt করে।
+   - d) AES একটি গোপন key দিয়ে encrypt ও decrypt করে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - নামে **MD** (Message Digest) বা **SHA** (Secure Hash Algorithm) থাকলে সেটি hash।
+   - MD5 বানান Ron Rivest, 1991 সালে। RSA-র R-ও তিনিই।
+   - MD5 ও SHA-1-এ **collision** (দুটি আলাদা data-র একই hash) বানানো গেছে, তাই নিরাপত্তার কাজে এখন SHA-256 বা তার চেয়ে ভালোটি নিন।
 
    </blockquote>
    </details>
@@ -3063,33 +3124,55 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) e r g e s e o h i h.** Adding each plaintext letter to the matching key letter (mod 26) gives the ciphertext *ergeseohih*.
+   **সঠিক উত্তর: (b) e r g e s e o h i h।** Plaintext-এর প্রতিটি অক্ষরকে key-র অক্ষর যত ঘর বলে তত ঘর এগিয়ে দিলে এই লেখাটি পাওয়া যায়।
 
-   The *Vigenère cipher* is a polyalphabetic substitution cipher. Letters are numbered a = 0, b = 1, …, z = 25. The key is repeated until it is as long as the plaintext, and then:
+   **আগে বেসিকটা বুঝি**
 
-   $C_i = (P_i + K_i) \bmod 26$
+   - **Plaintext:** আসল লেখা, এখানে `mypassword`।
+   - **Key:** গোপন শব্দ, এখানে `stream`।
+   - **Ciphertext:** বদলানোর পরের লেখা, যা বের করতে হবে।
 
-   Plaintext *mypassword* has 10 letters, so the key *stream* is repeated: **s t r e a m s t r e**.
+   **Caesar cipher**-এ সব অক্ষর একই সংখ্যক ঘর এগোয়। **Vigenère cipher**-এ কত ঘর এগোবে, তা বলে দেয় key-র অক্ষর, তাই প্রতিটি অক্ষরের জন্য আলাদা। হিসাবের জন্য অক্ষরকে সংখ্যা ধরা হয়:
+
+   | a | b | c | d | e | f | g | h | i | j | k | l | m |
+   |---|---|---|---|---|---|---|---|---|---|---|---|---|
+   | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+
+   | n | o | p | q | r | s | t | u | v | w | x | y | z |
+   |---|---|---|---|---|---|---|---|---|---|---|---|---|
+   | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 |
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: `mypassword`-এ 10টি অক্ষর, `stream`-এ 6টি। তাই key আবার শুরু থেকে বসাই: `stream` + `stre` = `streamstre`।
+   - ধাপ ২: প্রতি column-এ দুটি সংখ্যা যোগ করি।
+   - ধাপ ৩: যোগফল 26 বা বেশি হলে 26 বাদ দিই, কারণ z-এর পর আবার a আসে। এটিই **mod 26**।
 
    | Plain | m | y | p | a | s | s | w | o | r | d |
    |---|---|---|---|---|---|---|---|---|---|---|
-   | P value | 12 | 24 | 15 | 0 | 18 | 18 | 22 | 14 | 17 | 3 |
+   | সংখ্যা | 12 | 24 | 15 | 0 | 18 | 18 | 22 | 14 | 17 | 3 |
    | Key | s | t | r | e | a | m | s | t | r | e |
-   | K value | 18 | 19 | 17 | 4 | 0 | 12 | 18 | 19 | 17 | 4 |
-   | P + K | 30 | 43 | 32 | 4 | 18 | 30 | 40 | 33 | 34 | 7 |
+   | সংখ্যা | 18 | 19 | 17 | 4 | 0 | 12 | 18 | 19 | 17 | 4 |
+   | যোগফল | 30 | 43 | 32 | 4 | 18 | 30 | 40 | 33 | 34 | 7 |
    | mod 26 | 4 | 17 | 6 | 4 | 18 | 4 | 14 | 7 | 8 | 7 |
-   | Cipher | e | r | g | e | s | e | o | h | i | h |
+   | **Cipher** | **e** | **r** | **g** | **e** | **s** | **e** | **o** | **h** | **i** | **h** |
 
-   Ciphertext = **ergeseohih**, which matches option b).
+   Ciphertext = **ergeseohih**।
 
-   **Why the other options are wrong:**
-   - a), c) and d) do not match the letter-by-letter sums above. For example, the first letter must be m + s = 12 + 18 = 30 → 4 = e, which only option b) starts with.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam:**
-   - Decryption: $P_i = (C_i - K_i) \bmod 26$.
-   - Caesar cipher = Vigenère with a one-letter key (fixed shift; Caesar used shift 3).
-   - Vigenère is *polyalphabetic* (the shift changes letter by letter); Caesar is *monoalphabetic*.
-   - If the key is random and as long as the message, and used once, it becomes a *one-time pad* (unbreakable).
+   - (a) শুরু d দিয়ে, কিন্তু প্রথম অক্ষর হবে m + s = 12 + 18 = 30, 30 − 26 = 4, মানে e।
+   - (c) শুরু p দিয়ে, একই কারণে বাদ।
+   - (d) শুরু f দিয়ে, মানে 5। হওয়ার কথা 4।
+
+   পরীক্ষায় তাই প্রথম অক্ষর হিসাব করেই এই প্রশ্নের উত্তর পাওয়া যায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Encrypt: $C_i = (P_i + K_i) \bmod 26$। Decrypt: $P_i = (C_i - K_i) \bmod 26$।
+   - Key ছোট হলে বারবার বসিয়ে message-এর সমান করা হয়।
+   - Vigenère **polyalphabetic** (একই অক্ষর ভিন্ন অক্ষর হতে পারে, এখানে দুটি s হয়েছে s ও e)। Caesar **monoalphabetic**।
+   - Key যদি random, message-এর সমান লম্বা এবং একবারই ব্যবহৃত হয়, তাহলে সেটি **one-time pad**, যা তত্ত্বগতভাবে ভাঙা যায় না।
 
    </blockquote>
    </details>
@@ -3106,25 +3189,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) Data integrity, authentication, non-repudiation.** A digital signature proves the message was not changed, proves who sent it, and stops the sender from denying it later.
+   **সঠিক উত্তর: (b) Data integrity, authentication, non-repudiation।** Digital signature দেখে বলা যায় message বদলায়নি, কে পাঠিয়েছেন, আর তিনি পরে অস্বীকার করতে পারবেন না।
 
-   A *digital signature* is made by hashing the message and encrypting the hash with the sender's private key. The receiver checks it with the sender's public key. This gives three security services:
-   - **Integrity** — if even one bit of the message changes, the hash will not match, so tampering is detected.
-   - **Authentication** — only the owner of the private key could have made the signature, so the sender's identity is confirmed.
-   - **Non-repudiation** — the sender cannot later say "I never sent this", because nobody else has their private key.
+   **আগে বেসিকটা বুঝি**
 
-   A signature does **not** hide the message. The message itself is still readable unless it is also encrypted separately.
+   **Digital signature** বানানো হয় এভাবে: message-এর hash (ছোট ছাপ) নিয়ে sender নিজের **private key** দিয়ে সই করেন। Receiver সেটি sender-এর **public key** দিয়ে যাচাই করেন।
 
-   **Why the other options are wrong:**
-   - a) Confidentiality and availability are not given by a signature; confidentiality needs encryption, and availability needs backups and protection against DoS.
-   - c) Privacy (secrecy) and accessibility are not signature services.
-   - d) "Approachability" is not a security term at all.
+   অপশনের তিনটি শব্দের মানে:
 
-   **Remember for the exam:**
-   - CIA triad = Confidentiality, Integrity, Availability (the three main goals of security).
-   - Confidentiality → encryption; Integrity → hash / MAC / signature; Availability → redundancy, anti-DoS.
-   - A MAC (Message Authentication Code) gives integrity and authentication but **not** non-repudiation, because both sides share the key.
-   - Signature algorithms: RSA, DSA, ECDSA.
+   - **Integrity:** data ঠিক আছে, কেউ বদলায়নি।
+   - **Authentication:** পরিচয় সত্যি, যিনি বলছেন তিনিই পাঠিয়েছেন।
+   - **Non-repudiation:** repudiate মানে অস্বীকার করা। Non-repudiation মানে "আমি পাঠাইনি" বলার সুযোগ না থাকা।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ধরুন আপনি bank-কে sign করা message দিলেন: "Karim-কে 5000 টাকা দিন।"
+
+   - ধাপ ১: কেউ 5000 বদলে 50000 করলে message-এর hash বদলে যাবে, signature মিলবে না। এটি **integrity**।
+   - ধাপ ২: signature আপনার public key দিয়ে মিলল, মানে আপনার private key দিয়েই বানানো। এটি **authentication**।
+   - ধাপ ৩: private key শুধু আপনার কাছে, তাই পরে "আমি বলিনি" বলা চলবে না। এটি **non-repudiation**।
+
+   খেয়াল করুন, message-টি কিন্তু পড়া যাচ্ছে। সই কোনো কিছু **গোপন করে না**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - a) এটি CIA triad, পুরো information security-র তিন লক্ষ্য। Confidentiality আসে encryption থেকে, availability আসে backup ও বাড়তি server থেকে।
+   - c) Privacy আর accessibility signature দেয় না। শুধু integrity ঠিক।
+   - d) Privacy ভুল, আর "approachability" security-র কোনো শব্দই নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Tool | গোপনীয়তা | Integrity | Authentication | Non-repudiation |
+   |---|---|---|---|---|
+   | Hash | না | হ্যাঁ | না | না |
+   | MAC (shared key) | না | হ্যাঁ | হ্যাঁ | না |
+   | Digital signature | না | হ্যাঁ | হ্যাঁ | হ্যাঁ |
+
+   - **MAC** (Message Authentication Code)-এ দুজনের key একই, তাই কে বানিয়েছেন তা তৃতীয় কাউকে প্রমাণ করা যায় না।
 
    </blockquote>
    </details>
@@ -3141,21 +3242,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) To issue a digital certificate for the public key of the parties to the transaction.** A Certificate Authority (CA) is a trusted third party that confirms who owns a public key and signs a certificate that says so.
+   **সঠিক উত্তর: (d) To issue a digital certificate for the public key of the parties to the transaction।** CA একটি বিশ্বস্ত তৃতীয় পক্ষ, যে certificate দিয়ে জানায় কোন public key আসলে কার।
 
-   In e-commerce, a buyer's browser receives the shop's public key. But how does the browser know that the key really belongs to that shop and not to an attacker? A *Certificate Authority* solves this. The CA first checks the identity of the shop. Then it issues a *digital certificate* — a document containing the shop's name, its public key, validity dates and a serial number — and signs it with the CA's own private key. Browsers already trust well-known CAs, so they can verify the CA's signature and trust the public key inside the certificate.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - a) A shared private key belongs to symmetric cryptography; a CA does not manage shared secret keys.
-   - b) Each party creates its own digital signature with its own private key; the CA does not manage these signatures.
-   - c) Passwords are managed by each website or system, not by a CA.
+   - **Public key:** সবাইকে দেওয়া key, যা দিয়ে আপনি কাউকে গোপন data পাঠাতে পারেন।
+   - **সমস্যা:** online দোকান আপনাকে একটি public key দিল। সেটি সত্যিই দোকানের, নাকি মাঝপথে বসা কোনো প্রতারকের? Key দেখে বোঝার উপায় নেই।
+   - **CA (Certification Authority):** যে প্রতিষ্ঠান পরিচয় যাচাই করে এই নিশ্চয়তা দেয়।
+   - **Digital certificate:** সেই নিশ্চয়তার দলিল। এতে থাকে মালিকের নাম, তাঁর public key, মেয়াদ এবং CA-র signature।
 
-   **Remember for the exam:**
-   - Certificate standard: **X.509**.
-   - PKI (Public Key Infrastructure) = CA + RA (Registration Authority, checks identity) + certificates + CRL/OCSP (revocation checking).
-   - CRL = Certificate Revocation List; OCSP = Online Certificate Status Protocol.
-   - Examples of CAs: DigiCert, Let's Encrypt, GlobalSign. In Bangladesh, the Controller of Certifying Authorities (CCA) licenses CAs.
-   - HTTPS websites show their CA-signed certificate to the browser during the TLS handshake.
+   National ID card-এর কথা ভাবুন: সরকার পরিচয় যাচাই করে card দেয়, পরে সবাই card দেখে বিশ্বাস করে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ![দোকান নাম ও public key নিয়ে CA-র কাছে যায়, CA যাচাই করে certificate দেয়, browser CA-র signature মেলায়](images/computer-network-security-ca-issues-certificate-0065.svg)
+   *ডান পাশের certificate দেখুন: নাম আর public key একসঙ্গে বাঁধা, নিচে CA-র সই।*
+
+   - ধাপ ১: দোকান নিজের public key নিয়ে CA-র কাছে আবেদন করে।
+   - ধাপ ২: CA পরিচয় যাচাই করে certificate বানায় এবং নিজের private key দিয়ে sign করে।
+   - ধাপ ৩: আপনার browser আগে থেকেই পরিচিত CA-দের চেনে। তাই সই মিলিয়ে public key-টিকে বিশ্বাস করে।
+   - ধাপ ৪: অর্থাৎ CA-র ভূমিকা public key-র জন্য **digital certificate দেওয়া**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - a) সবার মাঝে ভাগ করা গোপন key থাকে symmetric পদ্ধতিতে। Public key পদ্ধতিতে private key ভাগই করা হয় না।
+   - b) প্রত্যেকে নিজের private key দিয়ে নিজেই সই করেন। CA সবার সই সামলায় না, সামলায় certificate।
+   - c) Password রাখে যার যার website বা system।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Certificate-এর standard: **X.509**।
+   - **PKI** (Public Key Infrastructure) = CA, certificate, এবং এগুলো দেওয়া ও বাতিলের নিয়মকানুন।
+   - মেয়াদের আগে বাতিল certificate-এর তালিকা: **CRL** (Certificate Revocation List)।
+   - বাংলাদেশে CA-দের licence দেয় **CCA** (Controller of Certifying Authorities), ICT Act 2006 অনুযায়ী।
 
    </blockquote>
    </details>
@@ -3172,20 +3291,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) Ensure data security in Transport Layer.** SSL/TLS runs on top of TCP and secures the data of each connection with encryption, authentication and integrity checks.
+   **সঠিক উত্তর: (c) Ensure data security in Transport Layer।** SSL/TLS দুই computer-এর TCP connection-এর data-কে নিরাপদ করে, তাই একে Transport Layer-এর নিরাপত্তা বলা হয়।
 
-   *SSL* (Secure Sockets Layer) and its successor *TLS* (Transport Layer Security) sit between the application (such as HTTP or SMTP) and TCP. That is why they are usually described as "transport layer security". Before any data is sent, a *handshake* lets the client and server agree on algorithms, check the server's certificate, and create shared session keys. After that, the *record protocol* splits the application data into blocks, adds a MAC (Message Authentication Code) for integrity, and encrypts it. So SSL/TLS gives confidentiality, authentication and integrity to the data of a TCP connection.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - a) Encrypting frames at the Data Link layer is done by protocols such as WPA2/WPA3 on Wi-Fi or MACsec, not SSL/TLS.
-   - b) Error checking at the Network layer is done by the IP header checksum; SSL/TLS does not do network-layer error checks.
-   - d) "All of above" is wrong because (a) and (b) are not SSL/TLS jobs.
+   Network-এর কাজ কয়েকটি **layer**-এ ভাগ করা, প্রতিটি layer-এর আলাদা দায়িত্ব। **TCP** আছে Transport Layer-এ, সেটি data ঠিকমতো পৌঁছে দেয়। কিন্তু TCP data গোপন করে না।
 
-   **Remember for the exam:**
-   - SSL/TLS sub-protocols: Handshake, Change Cipher Spec, Alert, Record.
-   - HTTPS = HTTP + TLS on port 443; SMTPS 465; IMAPS 993; POP3S 995.
-   - Security protocol by layer: IPsec → Network layer; SSL/TLS → Transport layer; PGP, S/MIME → Application layer (e-mail); WPA2 → Data link layer.
-   - Current version: TLS 1.3 (2018).
+   **SSL (Secure Sockets Layer)** আর তার পরের রূপ **TLS (Transport Layer Security)** সেই ঘাটতি পূরণ করে। TLS-এর পুরো নামেই উত্তরটি আছে: **Transport Layer Security**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ![Layer-এর স্তর: HTTP-র নিচে SSL/TLS, তার নিচে TCP, তারপর IP ও Data Link](images/computer-network-security-tls-layer-position-0066.svg)
+   *সবুজ ঘরটি দেখুন: TLS বসে application আর TCP-র মাঝখানে।*
+
+   - ধাপ ১: **Handshake:** client ও server কোন algorithm চলবে ঠিক করে, server-এর certificate দেখা হয়, আর একটি গোপন session key তৈরি হয়।
+   - ধাপ ২: **Record protocol:** এরপর প্রতিটি data ওই key দিয়ে encrypt হয়ে যায়, বদলালে ধরা পড়ে।
+   - ধাপ ৩: অর্থাৎ মূল কাজ transport connection-এর **data security**, যা অপশন c।
+
+   OSI model-এ TLS ঠিক কোন layer-এ পড়ে, তা নিয়ে বইয়ে বইয়ে অমিল আছে, কারণ এটি TCP-র **উপরে** বসে। পরীক্ষায় সাধারণত Transport Layer-ই ধরা হয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - a) Data Link Layer-এ encryption করে Wi-Fi-র WPA2/WPA3 বা MACsec।
+   - b) Network Layer-এ IPv4 header-এর ভুল ধরে header checksum। TLS-এর কাজ নয়।
+   - d) a ও b ভুল, তাই "All of above"-ও ভুল।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Layer | নিরাপত্তার protocol |
+   |---|---|
+   | Application | PGP, S/MIME |
+   | Transport | SSL/TLS |
+   | Network | IPsec |
+   | Data Link | WPA2/WPA3, MACsec |
+
+   - HTTPS = HTTP + TLS, port 443।
+   - TLS দেয় confidentiality, integrity ও authentication।
 
    </blockquote>
    </details>
@@ -3202,26 +3343,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Encoding.** Encoding is the process of changing a message into a coded form (a special format) so that it can be stored or sent easily.
+   **সঠিক উত্তর: (B) Encoding।** কোনো message-কে একটি code-এর রূপে বদলানোর নামই encoding।
 
-   **Why it is right:** A computer cannot send the letter "A" as a letter. It first turns it into a code, for example the ASCII number 65, and then into bits. This step is called *encoding*. The receiver does the reverse step, called *decoding*, to get the original message back. Encoding uses a public, well-known scheme (ASCII, Unicode, Base64, Morse code). It is **not** meant to hide the message; anyone who knows the scheme can decode it.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **Memories** – this is storage, not a transformation of a message.
-   - **Decoding** – this is the opposite step: coded form back to the original message.
-   - **None of them** – wrong, because Encoding fits exactly.
+   Computer শুধু 0 আর 1 বোঝে, `A` অক্ষর বোঝে না। তাই পাঠানো বা রাখার আগে অক্ষরকে একটি জানা নিয়মে সংখ্যায় বদলাতে হয়। এই বদলানোর কাজটিই **encoding**।
 
-   **Remember for the exam:**
+   উল্টো কাজ, মানে code থেকে আবার আসল message ফেরানো, হলো **decoding**।
 
-   | Term | What it does | Needs a secret key? | Reversible? |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   `A` অক্ষরটি পাঠানো যাক:
+
+   - ধাপ ১: ASCII নামের নিয়মে `A`-এর সংখ্যা 65।
+   - ধাপ ২: 65-কে binary-তে লিখলে `01000001`। এ পর্যন্ত **encoding**।
+   - ধাপ ৩: অন্য প্রান্তে `01000001` থেকে 65, 65 থেকে `A`। এটি **decoding**।
+
+   প্রশ্নে বলা হয়েছে message থেকে "encoded" রূপে যাওয়া। দিকটি ধাপ ১-২-এর মতো, তাই **Encoding**। (প্রশ্নে "encoded from" ছাপার ভুল, হবে "encoded form"।)
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A) Memories মানে data জমা রাখার জায়গা, message বদলানোর কাজ নয়।
+   - C) Decoding উল্টো দিকের কাজ: code থেকে message।
+   - D) B ঠিক, তাই None নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | কাজ | উদ্দেশ্য | Key লাগে? | ফেরানো যায়? |
    |---|---|---|---|
-   | Encoding | Message → coded form (ASCII, Base64) | No | Yes, by anyone |
-   | Decoding | Coded form → original message | No | – |
-   | Encryption | Plaintext → ciphertext to hide it | Yes | Yes, only with the key |
-   | Decryption | Ciphertext → plaintext | Yes | – |
-   | Hashing | Data → fixed-size digest (MD5, SHA) | No | No (one-way) |
+   | Encoding | অন্য system-এ ব্যবহারযোগ্য করা | না | হ্যাঁ, নিয়ম জানলেই |
+   | Encryption | গোপন রাখা | হ্যাঁ | হ্যাঁ, key থাকলে |
+   | Hashing | বদল হয়েছে কি না ধরা | না | না |
 
-   - Encoding is for **usability**, encryption is for **secrecy**, hashing is for **integrity**.
+   - Encoding-এর উদাহরণ: ASCII, Unicode, Base64, URL encoding।
+   - Encoding গোপনীয়তা দেয় **না**, কারণ নিয়মটি সবাই জানে।
+   - "Ciphertext" বা "key" শব্দ থাকলে উত্তর encryption, শুধু "coded form" থাকলে encoding।
 
    </blockquote>
    </details>
@@ -3238,40 +3394,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) Non-repudiation.** A digital signature is made with the signer's private key, which only the signer has. So the signer cannot later deny ("repudiate") that they signed the message.
+   **সঠিক উত্তর: (D) Non-repudiation।** সই হয় এমন key দিয়ে, যা শুধু একজনের কাছে আছে। তাই সই করার পর তিনি আর অস্বীকার করতে পারেন না।
 
-   A digital signature works in two steps. The sender first runs the message through a **hash function** (such as SHA-256) to get a short fixed-size "fingerprint" called a *message digest*. Then the sender encrypts that digest with their **private key**. The result is the signature. The receiver decrypts the signature with the sender's **public key** and hashes the received message again. If the two digests match, the receiver knows:
-   - **Authentication** – the message really came from the owner of that private key.
-   - **Integrity** – the message was not changed on the way (any change would change the hash).
-   - **Non-repudiation** – the sender cannot deny it later, because nobody else could have produced that signature.
+   **আগে বেসিকটা বুঝি**
 
-   Think of it as signing a cheque with a unique pen that only you own: anyone can check the signature, but only you could have made it.
+   - **Repudiation** মানে অস্বীকার করা: "এটা আমি পাঠাইনি।"
+   - **Non-repudiation** মানে সেই অস্বীকারের পথ বন্ধ থাকা।
+   - **Digital signature** তৈরি হয় sender-এর **private key** দিয়ে, যা আর কারও কাছে নেই। যাচাই হয় তাঁর **public key** দিয়ে, যা সবার কাছে আছে।
 
-   Important trap: a digital signature does **not** give confidentiality. The message itself is usually sent in plain form; only the hash is encrypted. To keep the message secret, you must also encrypt it with the *receiver's* public key (or a session key).
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong:**
-   - **A) Confidentiality** – keeping data secret. It comes from encryption, not from signing. A signed message can still be read by anyone.
-   - **B) Availability** – keeping systems and data accessible. It comes from redundancy, backups and DDoS protection, not from signatures.
-   - **C) Anonymity** – hiding who you are. A digital signature does the opposite: it proves exactly who signed.
+   - ধাপ ১: sender message-এর hash বানিয়ে নিজের private key দিয়ে sign করেন।
+   - ধাপ ২: receiver sender-এর public key দিয়ে মেলান। মিলে যাওয়া মানে ওই private key দিয়েই সই হয়েছে।
+   - ধাপ ৩: Private key আর কারও কাছে না থাকায় সইটি অন্য কেউ বানাতে পারেন না। পরে বিচারকের মতো তৃতীয় কাউকেও এটি দেখিয়ে প্রমাণ করা যায়।
+   - ধাপ ৪: এই সুবিধাটির নামই **non-repudiation**।
 
-   **Remember for the exam**
+   Digital signature আরও দুটি সুবিধা দেয়: **authentication** (কে পাঠালেন) ও **integrity** (বদলায়নি)। এ দুটি অপশনে নেই।
 
-   | Goal | Encrypt with | Decrypt with |
-   |---|---|---|
-   | Confidentiality (secret message) | Receiver's public key | Receiver's private key |
-   | Digital signature (prove sender) | Sender's private key | Sender's public key |
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Tool | Confidentiality | Integrity | Authentication | Non-repudiation |
-   |---|---|---|---|---|
-   | Symmetric encryption (AES) | Yes | No | No | No |
-   | Hash (SHA-256) | No | Yes | No | No |
-   | MAC / HMAC (shared key) | No | Yes | Yes | **No** (both sides share the key) |
-   | Digital signature | No | Yes | Yes | **Yes** |
+   - A. Confidentiality মানে গোপন রাখা। সই করা message যে কেউ পড়তে পারে। গোপন করতে আলাদা encryption লাগে। সবচেয়ে বেশি ভুল হয় এখানে।
+   - B. Availability মানে দরকারের সময় system চালু থাকা। এটি আসে backup ও বাড়তি server থেকে।
+   - C. Anonymity মানে পরিচয় লুকানো। Signature ঠিক উল্টো কাজ করে, পরিচয় প্রমাণ করে।
 
-   - Signature algorithms: **RSA**, **DSA** (Digital Signature Algorithm), **ECDSA** (elliptic curve), **EdDSA/Ed25519**. Standard: **DSS** (Digital Signature Standard, FIPS 186).
-   - A **digital certificate** (X.509) binds a public key to a person or website and is signed by a **CA** (Certificate Authority). The system of CAs and keys is called **PKI** (Public Key Infrastructure).
-   - In Bangladesh, digital signatures are legally valid under the **ICT Act 2006**; the **Controller of Certifying Authorities (CCA)** licenses CAs.
-   - Hash functions: MD5 (128-bit, broken), SHA-1 (160-bit, broken), SHA-256 (256-bit, safe).
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Digital signature = **I**ntegrity + **A**uthentication + **N**on-repudiation।
+   - Shared key-র **MAC** non-repudiation দেয় না, কারণ দুজনেই একই key দিয়ে সেটি বানাতে পারেন।
+   - Algorithm: RSA, DSA, ECDSA, EdDSA। NIST-এর standard: FIPS 186 (Digital Signature Standard)।
+   - বাংলাদেশে licence পাওয়া CA-র certificate দিয়ে করা digital signature আইনে স্বীকৃত (ICT Act 2006)।
 
    </blockquote>
    </details>
@@ -3290,25 +3441,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Authorization.** Authorization decides what an already authenticated user is allowed to do – which files, pages or actions they can use.
+   **সঠিক উত্তর: (B) Authorization।** Login করার পর কে কোন কাজ করতে পারবে, তা ঠিক করে authorization।
 
-   **Why it is right:** Access control follows a fixed order, often called **AAA**:
-   - **Authentication** – "Who are you?" The system checks your identity (password, OTP, fingerprint).
-   - **Authorization** – "What may you do?" After your identity is known, the system checks your role or permissions and allows or blocks each action.
-   - **Accounting** – "What did you do?" The system records your activity (login time, data used, commands run).
+   **আগে বেসিকটা বুঝি**
 
-   Example: in a bank app, authentication lets you log in; authorization decides whether you can only view your balance or also transfer money.
+   কাছাকাছি শুনতে তিনটি শব্দ, একসঙ্গে এদের নাম **AAA**। প্রতিটি আলাদা প্রশ্নের উত্তর দেয়:
 
-   **Why the other options are wrong:**
-   - **A) Authentication** – only proves identity; it does not decide permissions.
-   - **C) Accounting** – tracks and logs usage after access; it does not grant or deny.
-   - **D) Auditing** – reviewing logs and records later to check rules were followed.
+   | শব্দ | প্রশ্ন | অফিসের উদাহরণ |
+   |---|---|---|
+   | Authentication | আপনি কে? | গেটে ID card দেখানো |
+   | **Authorization** | **আপনি কী কী করতে পারেন?** | card দিয়ে কোন কোন ঘর খোলে |
+   | Accounting | আপনি কী কী করেছেন? | ঢোকা-বেরোনোর খাতা |
 
-   **Remember for the exam:**
-   - Order: **Identification → Authentication → Authorization → Accounting**.
-   - Authorization models: **RBAC** (role-based), **ABAC** (attribute-based), **ACL** (access control list), **DAC** (owner decides), **MAC** (system labels like Secret/Top Secret).
-   - AAA protocols: **RADIUS** (UDP, encrypts only the password) and **TACACS+** (TCP 49, encrypts the whole body, separates the three A's).
-   - HTTP **401** = not authenticated; **403** = authenticated but not authorized.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে আছে "**authenticated** user"। মানে পরিচয় যাচাই আগেই শেষ।
+   - ধাপ ২: জানতে চেয়েছে "what ... is **allowed** to do"। অর্থাৎ অনুমতির কথা।
+   - ধাপ ৩: অনুমতি ঠিক করা হলো **Authorization**। যেমন bank-এর app-এ login করে একজন শুধু balance দেখতে পারেন, আরেকজন টাকাও পাঠাতে পারেন।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A) Authentication শুধু পরিচয় প্রমাণ করে, অনুমতি ঠিক করে না। নাম দুটি কাছাকাছি বলে এখানেই ভুল হয়।
+   - C) Accounting কে কখন কী করল তার হিসাব রাখে, কাউকে আটকায় না।
+   - D) Auditing মানে পরে সেই হিসাব বা log খতিয়ে দেখা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ক্রম: Identification (নাম বলা), Authentication (প্রমাণ), Authorization (অনুমতি), Accounting (হিসাব)।
+   - অনুমতি দেওয়ার পদ্ধতি: **RBAC** (role অনুযায়ী), **DAC** (মালিক ঠিক করেন), **MAC** (system-এর নির্দিষ্ট label অনুযায়ী)।
+   - AAA protocol: **RADIUS** UDP 1812/1813, শুধু password encrypt করে। **TACACS+** TCP 49, packet-এর পুরো body encrypt করে।
+   - Web-এ: পরিচয়ের সমস্যা হলে HTTP 401, অনুমতির সমস্যা হলে HTTP 403।
 
    </blockquote>
    </details>
@@ -3325,30 +3487,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Confidentiality, Integrity, Availability.** The CIA Triad is the basic model of information security; every security control tries to protect one or more of these three goals.
+   **সঠিক উত্তর: (B) Confidentiality, Integrity, Availability।** Information security-র তিনটি মূল লক্ষ্যের প্রথম অক্ষর নিয়ে CIA।
 
-   **Why it is right:**
-   - **Confidentiality** – only authorized people can see the data. Threat: data leaks, eavesdropping. Controls: encryption (AES, RSA), access control, VPN.
-   - **Integrity** – data stays accurate and is not changed without permission. Threat: tampering, malware. Controls: hashing (SHA), digital signatures, checksums.
-   - **Availability** – systems and data are ready when authorized users need them. Threat: DoS/DDoS attacks, hardware failure. Controls: backups, redundancy (RAID, failover), regular patching.
+   **আগে বেসিকটা বুঝি**
 
-   ![CIA Triad triangle with Confidentiality, Integrity and Availability](images/computer-network-security-cia-triad.webp)
-   *Figure: The CIA Triad. Source: GeeksforGeeks.*
+   **Triad** মানে তিনটির দল। আমেরিকার গোয়েন্দা সংস্থা CIA-র সঙ্গে এর সম্পর্ক নেই। কোনো data বা system নিরাপদ কি না বুঝতে তিনটি প্রশ্ন করা হয়:
 
-   **Why the other options are wrong:**
-   - **A, C, D** – they mix in real security words (authentication, authorization, cryptography, auditing), but these are *tools* or *processes*, not the three core goals of the triad.
+   - **Confidentiality:** যার দেখার কথা নয়, সে দেখতে পাচ্ছে না তো?
+   - **Integrity:** data ঠিক আছে তো, কেউ বদলে দেয়নি তো?
+   - **Availability:** দরকারের সময় পাওয়া যাচ্ছে তো?
 
-   **Remember for the exam:**
+   ![CIA Triad: Confidentiality, Integrity ও Availability-র মানে এবং কোন ঘটনা কোনটি ভাঙে](images/computer-network-security-cia-three-goals-0070.svg)
+   *প্রতিটি ঘরের নিচের লাল লেখাটি দেখুন: কোন আক্রমণে কোন লক্ষ্য ভাঙে।*
 
-   | Attack | Goal it breaks |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   আপনার bank account দিয়ে মিলিয়ে নিন:
+
+   - ধাপ ১: আপনার balance অন্য কেউ দেখবে না: **C**onfidentiality।
+   - ধাপ ২: 5000 টাকা হঠাৎ 500 হয়ে যাবে না: **I**ntegrity।
+   - ধাপ ৩: ATM-এ গেলে টাকা তোলা যাবে: **A**vailability।
+
+   তিনটি একসঙ্গে আছে শুধু অপশন B-তে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A) Control ও Intelligence লক্ষ্য নয়। Authentication হলো পরিচয় যাচাইয়ের উপায়।
+   - C) Cryptography, Inspection, Authorization হলো লক্ষ্যে পৌঁছানোর উপায় বা প্রক্রিয়া।
+   - D) Compliance (নিয়ম মানা), Identity ও Auditing-ও সহায়ক কাজ, triad-এর অংশ নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | লক্ষ্য | রক্ষা করে |
    |---|---|
-   | Sniffing / eavesdropping | Confidentiality |
-   | Man-in-the-middle modification | Integrity |
-   | DoS / DDoS | Availability |
-   | Ransomware | Availability (and often Confidentiality) |
+   | Confidentiality | encryption, access control |
+   | Integrity | hash, digital signature, checksum |
+   | Availability | backup, RAID, বাড়তি server |
 
-   - The opposite model is **DAD**: Disclosure, Alteration, Destruction.
-   - Extra goals often added: **Authentication** and **Non-repudiation** (sender cannot deny sending – given by digital signatures).
+   - A মানে **Availability**, Authentication নয়। এটিই সবচেয়ে বড় ফাঁদ।
+   - উল্টো দিকটি **DAD**: Disclosure (ফাঁস), Alteration (বদল), Destruction বা Denial (নষ্ট বা আটকে দেওয়া)।
 
    </blockquote>
    </details>
@@ -3949,29 +4126,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Standard and Extended.** The two main kinds of ACL on routers are *standard* ACLs and *extended* ACLs.
+   **সঠিক উত্তর: (A) Standard and Extended।** একটি শুধু packet কোথা থেকে এসেছে দেখে, অন্যটি আরও বিস্তারিত দেখে। এই দুটিই ACL-এর প্রধান ধরন।
 
-   An **ACL (Access Control List)** is a list of rules on a router or firewall. Each rule says *permit* or *deny* for certain packets. The router checks the rules from top to bottom and acts on the first match. At the end of every ACL there is a hidden "deny all" rule.
+   **আগে বেসিকটা বুঝি**
 
-   - A **standard ACL** looks only at the **source IP address** of a packet. It cannot tell web traffic from email traffic coming from the same host. Because it is so coarse, it is placed **close to the destination**.
-   - An **extended ACL** can look at the **source IP, destination IP, protocol (TCP, UDP, ICMP) and port numbers**. So it can, for example, block only Telnet from one network. It is placed **close to the source**.
+   **ACL (Access Control List)** হলো router-এ লেখা নিয়মের তালিকা। প্রতিটি নিয়ম বলে কোন **packet** (network-এ চলা data-র ছোট টুকরা) যেতে পারবে:
 
-   **Why the other options are wrong**
+   - **permit** = যেতে দাও
+   - **deny** = আটকে দাও
 
-   - B) Standard and Specialized: "Specialized" is not an ACL type.
-   - C) Extended and Specialized: again, "Specialized" does not exist as a type.
-   - D) Standard and IEEE: IEEE is a standards body, not a kind of ACL.
+   Router তালিকাটি উপর থেকে নিচে পড়ে, আর **প্রথম যে নিয়ম মেলে** সেটিই মানে। কোনোটিই না মিললে packet আটকে যায়, কারণ তালিকার শেষে একটি অদৃশ্য "সব deny" থাকে। এর নাম **implicit deny**।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Feature | Standard ACL | Extended ACL |
+   গেটের দারোয়ানের সঙ্গে মেলান:
+
+   - ধাপ ১: একজন দারোয়ান শুধু জিজ্ঞেস করেন "কোথা থেকে এসেছেন?" এটি **Standard ACL**, দেখে শুধু source IP address।
+   - ধাপ ২: আরেকজন জিজ্ঞেস করেন "কোথা থেকে এসেছেন, কোথায় যাবেন, কী কাজে?" এটি **Extended ACL**, দেখে source IP, destination IP, protocol ও port।
+
+   ![Extended ACL source-এর কাছে R1-এ, Standard ACL destination-এর কাছে R2-তে](images/computer-network-security-acl-placement-0083.svg)
+   *কোন ACL কোন প্রান্তের কাছে বসে, সেটি দেখুন।*
+
+   Standard শুধু source চেনে। তাই source-এর কাছে বসালে ওই PC-র সব জায়গার যোগাযোগ আটকে যেত। এজন্য এটি destination-এর কাছে বসে। Extended ঠিক কী আটকাতে হবে জানে, তাই source-এর কাছেই আটকে দেয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - B) "Specialized" নামে ACL-এর কোনো প্রধান ধরন নেই।
+   - C) Extended ঠিক, কিন্তু Specialized ভুল।
+   - D) IEEE একটি সংস্থা, যারা Ethernet ও Wi-Fi-র মতো standard তৈরি করে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | | Standard | Extended |
    |---|---|---|
-   | Filters on | Source IP only | Source IP, destination IP, protocol, port |
-   | Cisco number range | 1–99 and 1300–1999 | 100–199 and 2000–2699 |
-   | Placement | Near the destination | Near the source |
+   | দেখে | শুধু source IP | source, destination, protocol, port |
+   | Cisco নম্বর | 1–99, 1300–1999 | 100–199, 2000–2699 |
+   | বসানোর নিয়ম | destination-এর কাছে | source-এর কাছে |
 
-   - Both can also be **named** instead of numbered.
-   - Other ACL variants: dynamic (lock-and-key), reflexive and time-based ACLs.
+   - নম্বরের বদলে নাম দিয়েও ACL বানানো যায় (**named ACL**)।
+   - অন্তত একটি permit না থাকলে সব packet আটকে যাবে।
 
    </blockquote>
    </details>
@@ -3988,33 +4181,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Confidentiality, Integrity and Availability.** The security triad is the **CIA triad**, the basic model every security policy is built on.
+   **সঠিক উত্তর: (c) Confidentiality, Integrity and Availability।** Cyber security-র triad মানে এই তিনটি মূল লক্ষ্য, সংক্ষেপে CIA।
 
-   ![CIA triad drawn as a triangle with Confidentiality, Integrity and Availability on its three sides](images/computer-network-security-cia-triad.webp)
-   *Figure: The CIA triad. Source: GeeksforGeeks.*
+   **আগে বেসিকটা বুঝি**
 
-   - **Confidentiality** means only authorised people can read the data. Encryption and access control protect it.
-   - **Integrity** means the data stays correct and is not changed without permission. Hashes and digital signatures check it.
-   - **Availability** means the system and data are ready whenever an authorised user needs them. Backups and redundancy protect it.
+   **Triad** মানে তিনটি জিনিসের দল। প্রতিটির মানে একটি চিঠি দিয়ে ভাবুন:
 
-   A good security plan must balance all three. For example, locking data away very tightly helps confidentiality but can hurt availability.
+   - **Confidentiality:** খামের ভেতরের লেখা প্রাপক ছাড়া কেউ পড়েনি।
+   - **Integrity:** পথে কেউ লেখা কাটাছেঁড়া করেনি।
+   - **Availability:** চিঠিটি দরকারের সময় হাতে পাওয়া গেছে।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - (a) uses *Reliability* in place of Integrity. Reliability is about a system working without failure; it is not one of the three CIA goals.
-   - (b) has both *Reliability* and *Accessibility*, so two of the three words are wrong.
-   - (d) Privacy, Integrity and Approachability is not a recognised security model.
+   অপশনগুলো ইচ্ছা করে কাছাকাছি শব্দে বানানো। তাই প্রতিটি শব্দ আলাদা করে মেলাই:
 
-   **Remember for the exam**
+   | অপশন | C | I | A |
+   |---|---|---|---|
+   | a | Confidentiality ✔ | Reliability ✘ | Availability ✔ |
+   | b | Confidentiality ✔ | Reliability ✘ | Accessibility ✘ |
+   | **c** | **Confidentiality ✔** | **Integrity ✔** | **Availability ✔** |
+   | d | Privacy ✘ | Integrity ✔ | Approachability ✘ |
 
-   | CIA goal | Broken by | Protected by |
-   |---|---|---|
-   | Confidentiality | Snooping, eavesdropping, data leak | Encryption, access control |
-   | Integrity | Modification, tampering | Hashing (SHA), MAC, digital signature |
-   | Availability | DoS / DDoS, hardware failure | Backups, redundancy, UPS |
+   - ধাপ ১: মাঝের অক্ষর I, তাই মাঝে Integrity থাকতেই হবে। এতে a ও b বাদ।
+   - ধাপ ২: প্রথম অক্ষর C, তাই Privacy দিয়ে শুরু d বাদ।
+   - ধাপ ৩: থাকে **c**।
 
-   - The opposite of CIA is **DAD**: Disclosure, Alteration, Destruction (or Denial).
-   - Extra goals often added: Authentication, Non-repudiation and Accountability.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - a) Reliability মানে system ভুল না করে একটানা চলা। ভালো গুণ, কিন্তু triad-এর অংশ নয়। Integrity-র জায়গায় বসানো হয়েছে।
+   - b) Reliability-র সঙ্গে Accessibility-ও ভুল। Accessibility মানে সহজে ব্যবহার করতে পারা, যেমন প্রতিবন্ধী মানুষের জন্য সুবিধা।
+   - d) Privacy ব্যক্তিগত তথ্যের অধিকার নিয়ে কথা, আর Approachability security-র শব্দ নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - CIA চিনতে তিনটি অক্ষর মিলিয়ে নিন: **C**-**I**-**A**।
+   - কোনো কোনো বইয়ে একে **AIC triad**-ও বলে, অর্থ একই।
+   - তিনটির মধ্যে ভারসাম্য লাগে। বেশি কড়াকড়ি করলে confidentiality বাড়ে, কিন্তু availability কমতে পারে।
+   - আড়ি পাতা ভাঙে C, data বদলানো ভাঙে I, DoS attack ভাঙে A।
 
    </blockquote>
    </details>
@@ -4031,23 +4234,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) password.** A password is a secret string of characters that the computer links to one user ID, and the user types it to prove who they are.
+   **সঠিক উত্তর: (A) password।** Computer যে গোপন অক্ষরগুচ্ছকে নির্দিষ্ট একটি user ID-র সঙ্গে মিলিয়ে রাখে, সেটিই password।
 
-   Logging in has two steps. First the user says who they are with a **user ID** (username). Then the system asks for the **password**, a secret set of characters known only to that user. The system compares it with the value stored for that user ID (usually stored as a hash). If they match, the user is **authenticated**, which means their identity is confirmed.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   Login-এর সময় আপনি দুটি জিনিস দেন:
 
-   - B) identity code: not a standard computing term for this; the identifying name is called a user ID or username.
-   - C) inquiry code: not a term used for login secrets.
-   - D) dump code: a "dump" is a copy of memory or data taken for debugging; it has nothing to do with identifying a user.
+   - **User ID (username):** আপনি কে, সেই দাবি। এটি গোপন নয়।
+   - **Password:** দাবিটি সত্যি, তার প্রমাণ। এটি গোপন অক্ষর, সংখ্যা ও চিহ্নের গুচ্ছ।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **Identification** = claiming who you are (user ID). **Authentication** = proving it (password, OTP, fingerprint). **Authorization** = deciding what you may do after login.
-   - The three authentication factors: *something you know* (password, PIN), *something you have* (smart card, phone OTP), *something you are* (fingerprint, face).
-   - Using two different factors is **two-factor authentication (2FA)**.
-   - A **PIN** is a short numeric password, used with ATM cards.
-   - Systems store a salted **hash** of the password, not the password itself.
+   প্রশ্নটি ভেঙে পড়ি:
+
+   - ধাপ ১: "Special set of characters" = বিশেষ কিছু অক্ষরের গুচ্ছ।
+   - ধাপ ২: "computer associates with specific user identification" = computer সেটিকে একটি নির্দিষ্ট user ID-র **সঙ্গে জুড়ে** রাখে।
+   - ধাপ ৩: তাহলে জিনিসটি user ID নিজে নয়, user ID-র সঙ্গে জোড়া কিছু। সেটি **password**।
+
+   যেমন user ID `rina`, password `Bk#72pq`। `rina` লিখলে computer শুধু `rina`-র জন্য রাখা মানের সঙ্গেই মেলায়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - B) "identity code" কথাটি শুনে user ID মনে হয়, কিন্তু সেটি পরিচয় নিজে, পরিচয়ের সঙ্গে জোড়া গোপন গুচ্ছ নয়। Login-এ এটি প্রচলিত শব্দও নয়।
+   - C) "inquiry code" login-এর কোনো পরিচিত শব্দ নয়। Inquiry মানে খোঁজ নেওয়া।
+   - D) "dump code"-ও নয়। Computer-এ dump মানে memory বা data-র হুবহু copy বের করা, সাধারণত ত্রুটি খুঁজতে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - User ID দিয়ে **identification** (আমি কে), password দিয়ে **authentication** (প্রমাণ), এরপর **authorization** (কী করতে পারব)।
+   - Password "something you know" ধরনের factor।
+   - **PIN** হলো ছোট সংখ্যার password, যেমন ATM-এ।
+   - ভালো system password সরাসরি রাখে না, রাখে তার salted **hash**।
 
    </blockquote>
    </details>
@@ -4064,36 +4281,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Hot site.** A hot site is a fully equipped backup data centre with hardware, software, network links and (almost) up-to-date copies of data, so the organisation can switch over within minutes to a few hours.
+   **সঠিক উত্তর: (B) Hot site।** যন্ত্র, software, network ও প্রায় হালনাগাদ data সব তৈরি থাকে, তাই মূল জায়গা অচল হলেই এখানে কাজ শুরু করা যায়।
 
-   A *backup site* (or *disaster recovery site*) is a second location where an organisation can keep working if its main site is hit by fire, flood, power failure or a cyber attack. The words hot, warm and cold do not refer to temperature. They describe **how ready** the site is, and so how quickly you can start work there. More readiness means faster recovery but higher cost, because you are paying for a second copy of everything that sits waiting. Think of a spare car: a hot site is a second car parked outside with fuel and the engine warm; a cold site is an empty garage where you must first buy the car.
+   **আগে বেসিকটা বুঝি**
 
-   Two numbers decide which site a company needs:
-   - **RTO (Recovery Time Objective)** – the maximum time systems may be down. Short RTO → hot site.
-   - **RPO (Recovery Point Objective)** – the maximum amount of data (measured in time) you can afford to lose. Near-zero RPO needs real-time replication, which hot sites use.
+   আগুন, বন্যা বা cyber attack-এ প্রতিষ্ঠানের মূল data center অচল হতে পারে। তাই অন্য জায়গায় একটি বিকল্প রাখা হয়, নাম **backup site** বা disaster recovery site।
 
-   A bank such as Bangladesh Bank, which cannot stop payments for long, usually keeps a hot or near-hot DR (disaster recovery) site.
+   - **Failover** মানে মূল system থামলে বিকল্প system-এ কাজ সরিয়ে নেওয়া।
+   - Hot, warm, cold এখানে তাপমাত্রা নয়। এগুলো বলে জায়গাটি **কতটা তৈরি**।
 
-   **Why the other options are wrong:**
-   - **A) Mobile site** – a trailer or truck fitted with computers that is driven to a chosen place after a disaster. It is a way of delivering a backup site, not a ready-and-waiting facility, and it takes time to arrive and set up.
-   - **C) Cold site** – only the building, power, cooling and maybe network cabling. No computers or data. Bringing it online can take days to weeks. Cheapest option.
-   - **D) Warm site** – has some hardware and network connections, but data must be restored from backups and systems configured. Recovery usually takes hours to a day or more. Middle cost.
+   রান্নার সঙ্গে মেলান: hot মানে খাবার রান্না করা ও গরম, warm মানে বাজার করা আছে কিন্তু রান্না বাকি, cold মানে শুধু খালি রান্নাঘর।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Site | Hardware | Data | Recovery time | Cost |
+   | Site | যন্ত্রপাতি | Data | চালু হতে সময় | খরচ |
    |---|---|---|---|---|
-   | Hot site | Full, running | Real-time or near real-time copy | Minutes to hours | Highest |
-   | Warm site | Partial / some | Restore from recent backup | Hours to days | Medium |
-   | Cold site | None (only space, power, cooling) | None | Days to weeks | Lowest |
-   | Mobile site | In a trailer, brought to you | Must be loaded | Depends on travel and setup | Varies |
-   | Mirrored site | Exact duplicate, active-active | Fully synchronised | Near zero | Very high |
+   | **Hot** | পুরো তৈরি | সব সময় মেলানো হয় | সবচেয়ে কম, কয়েক ঘণ্টা বা তারও কম | সবচেয়ে বেশি |
+   | Warm | কিছু আছে | backup থেকে ফেরাতে হয় | কয়েক ঘণ্টা থেকে এক দিন | মাঝারি |
+   | Cold | নেই, শুধু জায়গা, বিদ্যুৎ, cooling | নেই | কয়েক দিন থেকে সপ্তাহ | সবচেয়ে কম |
 
-   - **BCP** (Business Continuity Plan) = how the whole business keeps running. **DRP** (Disaster Recovery Plan) = how IT systems are restored. DRP is a part of BCP.
-   - Backup types: **full** (everything), **incremental** (changes since the last backup of any kind; fastest backup, slowest restore), **differential** (changes since the last full backup).
-   - The **3-2-1 rule**: 3 copies of data, on 2 different media, 1 copy off-site.
-   - Hot sites support **Availability**, the "A" of the CIA triad.
-   - Other terms: *reciprocal agreement* (two companies agree to host each other), *MTD* (Maximum Tolerable Downtime), *MTTR* (Mean Time To Repair).
+   - ধাপ ১: "**Fully equipped**": যন্ত্র পুরো তৈরি। Cold বাদ, warm-ও বাদ।
+   - ধাপ ২: "ready for **immediate** failover": সঙ্গে সঙ্গে কাজ সরানো যায়। মেলে শুধু **Hot site**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A. Mobile site হলো গাড়ি বা trailer-এ বসানো, সরানো যায় এমন data center। আনতে ও বসাতে সময় লাগে।
+   - C. Cold site-এ computer-ই নেই, আগে আনতে হয়।
+   - D. Warm site অর্ধেক তৈরি। সাম্প্রতিক data বসানো বাকি থাকে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - যত বেশি তৈরি, তত দ্রুত চালু, তত বেশি খরচ: hot > warm > cold।
+   - **RTO** (Recovery Time Objective): সর্বোচ্চ কতক্ষণ system বন্ধ থাকা মানা যায়।
+   - **RPO** (Recovery Point Objective): সর্বোচ্চ কতটা সময়ের data হারানো মানা যায়।
+   - **Mirrored site**-এ data সঙ্গে সঙ্গেই দুই জায়গায় লেখা হয়। এটি hot site-এর চেয়েও ব্যয়বহুল।
+   - Backup site CIA triad-এর **Availability** রক্ষা করে।
 
    </blockquote>
    </details>
@@ -4110,36 +4332,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Confidentiality.** Eavesdropping means secretly listening to or capturing data while it travels. The attacker learns information they should not see, which breaks confidentiality.
+   **সঠিক উত্তর: (A) Confidentiality।** Eavesdropping মানে আড়ি পেতে শোনা। যার জানার কথা নয় সে গোপন তথ্য জেনে যায়, তাই গোপনীয়তা ভাঙে।
 
-   The **CIA triad** is the basic model of information security. It has three goals:
-   - **Confidentiality** – only authorised people can read the data. (Keep secrets secret.)
-   - **Integrity** – data is not changed without permission. (Keep data correct.)
-   - **Availability** – data and services work when authorised users need them. (Keep systems up.)
+   **আগে বেসিকটা বুঝি**
 
-   Eavesdropping (also called *sniffing* or *snooping*) is a **passive attack**: the attacker only watches. Examples are capturing packets on open Wi-Fi with a sniffer such as Wireshark, tapping a phone line, or reading unencrypted emails or Telnet passwords as they cross the network. Nothing is changed, so integrity and availability are not directly harmed, but the secret is out. Because the attacker sends nothing, passive attacks are very hard to detect, so the main defence is to **prevent** them with **encryption** (HTTPS/TLS, VPN, SSH, WPA3). Think of it as someone overhearing a private phone call: the call still works and the words are unchanged, but privacy is lost.
+   - **Eavesdropping:** network দিয়ে যাওয়া data চুপচাপ দেখা বা শোনা। যেমন খোলা Wi-Fi-তে বসে অন্যের packet ধরা। অন্য নাম **sniffing**।
+   - **CIA triad:** Confidentiality (গোপন থাকা), Integrity (অক্ষত থাকা), Availability (দরকারে পাওয়া)।
 
-   ![CIA triad drawn as a triangle with Confidentiality, Integrity and Availability on its three sides](images/computer-network-security-cia-triad.webp)
-   *Notice the three goals; eavesdropping attacks the Confidentiality side.*
-   *Image: GeeksforGeeks*
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong:**
-   - **B) Availability** – is hit by attacks that stop a service, such as DoS/DDoS, ransomware or cutting a cable. Listening does not stop the service.
-   - **C) Non-repudiation** – means a sender cannot later deny sending a message (provided by digital signatures). It is not one of the three CIA elements; it belongs to extended models like the Parkerian hexad or the "CIA + AAA" lists.
-   - **D) Integrity** – is hit when data is altered, for example in man-in-the-middle modification, data diddling or tampering. Pure eavesdropping changes nothing. (If the eavesdropper also modifies data, it becomes an active attack that hits integrity too.)
+   ![Sender-এর PIN না বদলেই receiver-এর কাছে পৌঁছায়, কিন্তু মাঝখানে attacker সেটি শুনে নেয়](images/computer-network-security-eavesdropping-passive-0087.svg)
+   *উপরের সোজা তীরটি দেখুন: PIN ঠিকঠাক পৌঁছেছে। ক্ষতি শুধু লাল তীরে।*
 
-   **Remember for the exam**
+   - ধাপ ১: PIN কি বদলেছে? না, 4821-ই পৌঁছেছে। **Integrity** ঠিক আছে।
+   - ধাপ ২: পৌঁছাতে বাধা পেয়েছে? না। **Availability** ঠিক আছে।
+   - ধাপ ৩: অন্য কেউ জেনে গেছে? হ্যাঁ। ভেঙেছে **Confidentiality**।
 
-   | CIA element | Attack that breaks it | Protection |
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - B. Availability ভাঙে service বন্ধ হলে, যেমন DoS attack-এ।
+   - C. Non-repudiation মানে পাঠানোর কথা অস্বীকার করতে না পারা। এটি CIA-র তিনটির মধ্যেই নেই।
+   - D. Integrity ভাঙে data বদলালে। Attacker শুধু শুনলে কিছু বদলায় না। শুনে তারপর বদলে দিলে তখন integrity-ও ভাঙত।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | | Passive attack | Active attack |
    |---|---|---|
-   | Confidentiality | Eavesdropping, sniffing, shoulder surfing, data leak, traffic analysis | Encryption, access control, MFA |
-   | Integrity | Modification, data diddling, MITM tampering, salami attack | Hashing (SHA-256), digital signatures, MAC/HMAC, checksums |
-   | Availability | DoS/DDoS, ransomware, hardware failure, natural disaster | Redundancy, backups, hot site, load balancing, RAID |
+   | কী করে | শুধু দেখে বা শোনে | বদলায় বা বাধা দেয় |
+   | উদাহরণ | eavesdropping, traffic analysis | modification, replay, masquerade, DoS |
+   | ধরা | কঠিন, কারণ কিছু বদলায় না | তুলনায় সহজ |
 
-   - **Passive attacks** (only read): eavesdropping, traffic analysis, release of message contents. Hard to detect; prevent with encryption.
-   - **Active attacks** (change or disrupt): masquerade, replay, modification, DoS. Easier to detect, harder to prevent.
-   - Opposite of CIA is **DAD**: Disclosure, Alteration, Destruction (or Denial).
-   - Extra security goals: **authentication** (who are you?), **authorization** (what may you do?), **accountability/auditing**, **non-repudiation**.
+   - **Traffic analysis:** লেখা পড়তে না পারলেও কে কার সঙ্গে কতবার কথা বলছে, তা দেখে অনুমান করা।
+   - Eavesdropping ঠেকানোর মূল উপায় **encryption**, যেমন HTTPS/TLS বা VPN।
 
    </blockquote>
    </details>
@@ -4156,33 +4380,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Confidentiality, Integrity, Availability.** In cyber security, CIA is the "CIA Triad", the three basic goals that every security control tries to protect. It has nothing to do with the US intelligence agency.
+   **সঠিক উত্তর: (A) Confidentiality, Integrity, Availability।** Cyber security-তে CIA কোনো গোয়েন্দা সংস্থা নয়, নিরাপত্তার তিনটি লক্ষ্যের সংক্ষেপ।
 
-   **What is the CIA Triad?**
+   **আগে বেসিকটা বুঝি**
 
-   The CIA Triad is the most basic model of information security. Any attack or defence can be explained by which of its three goals it hurts or protects. Some books call it the **AIC triad** to avoid confusion with the agency.
+   - **Confidentiality:** তথ্য শুধু অনুমতি পাওয়া মানুষ দেখে।
+   - **Integrity:** তথ্য সঠিক থাকে, অনুমতি ছাড়া বদলায় না।
+   - **Availability:** অনুমতি পাওয়া মানুষ দরকারের সময় তথ্য ও system পান।
 
-   | Letter | Goal | Simple meaning | Typical threat | Typical control |
-   |---|---|---|---|---|
-   | C | **Confidentiality** | Only authorized people can see the data | Eavesdropping, sniffing, data leak | Encryption, access control, authentication |
-   | I | **Integrity** | Data stays correct and is not changed without permission | Tampering, man-in-the-middle change | Hashing (SHA), checksums, digital signatures |
-   | A | **Availability** | Systems and data are ready when authorized users need them | DoS / DDoS, hardware failure | Backups, redundancy (RAID, failover), patching |
+   এই তিনটি দিয়েই যেকোনো নিরাপত্তার ঘটনা মাপা যায়: কোনটি ভাঙল?
 
-   Example from a bank: a customer's balance must be secret (confidentiality), must not be changed by a hacker (integrity), and the ATM or app must work when the customer needs it (availability).
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong**
+   একটি mobile banking app দিয়ে দেখি:
 
-   - **B) Confidentiality, Identity, Authentication**: only the first word is right. Identity and authentication are about proving *who* a user is; authentication is a tool that helps confidentiality, not a goal of the triad.
-   - **C) Communication, Integrity, Authorization**: only the middle word is right. Communication is not a security goal, and authorization (deciding *what* a user may do) is a control, not a CIA letter.
-   - **D) Control, Identity, Access**: none of the three words is right. These words describe access control, which is one way to protect confidentiality.
+   | ঘটনা | কী ভাঙল |
+   |---|---|
+   | অন্য কেউ আপনার লেনদেনের তালিকা দেখে ফেলল | Confidentiality |
+   | Hacker পাঠানো টাকার অঙ্ক বদলে দিল | Integrity |
+   | ঈদের আগের দিন app খুলছে না | Availability |
 
-   **Remember for the exam**
+   - ধাপ ১: তিনটি ঘটনাতেই গ্রাহকের ক্ষতি, কিন্তু ক্ষতির ধরন আলাদা। তাই লক্ষ্যও তিনটি।
+   - ধাপ ২: তিনটি নাম একসঙ্গে আছে **A**-তে।
 
-   - C = Confidentiality, I = Integrity, A = Availability. Three goals, in this order.
-   - Encryption mainly protects **confidentiality**; hashing and digital signatures protect **integrity**; backups and DoS protection support **availability**.
-   - A DoS / DDoS attack breaks **availability**; changing a bank record breaks **integrity**; sniffing a password breaks **confidentiality**.
-   - The opposite model is **DAD**: Disclosure, Alteration, Destruction.
-   - Goals often added to the triad: **Authentication** and **Non-repudiation** (the sender cannot deny sending; given by digital signatures). The triad itself has only C, I and A.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - B) Confidentiality ঠিক। কিন্তু Identity ও Authentication হলো user কে, তা জানা ও যাচাইয়ের বিষয়।
+   - C) শুধু Integrity ঠিক। Authorization মানে অনুমতি দেওয়া, এটি লক্ষ্যে পৌঁছানোর উপায়।
+   - D) Control, Identity, Access তিনটিই access control-এর কথা। একটিও triad-এর নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - I = **Integrity**, Identity নয়। A = **Availability**, Authentication, Authorization বা Access নয়। ভুল অপশন এই শব্দগুলো দিয়েই বানানো হয়।
+   - Encryption রক্ষা করে C-কে। Hash ও digital signature রক্ষা করে I-কে। Backup ও বাড়তি server রক্ষা করে A-কে।
+   - কোনো বইয়ে নামটি **AIC triad**, যাতে গোয়েন্দা সংস্থার সঙ্গে না গুলায়।
 
    </blockquote>
    </details>
@@ -4201,27 +4432,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) WireGuard.** WireGuard is a modern VPN protocol that sends its tunnel traffic over UDP, uses modern cryptography and has a very small codebase.
+   **সঠিক উত্তর: (B) WireGuard।** এটি নতুন ধরনের VPN protocol, যা UDP দিয়ে চলে, আধুনিক cryptography ব্যবহার করে এবং খুব কম code-এ লেখা।
 
-   **Why it is right:** A *VPN (Virtual Private Network)* builds an encrypted "tunnel" over the public Internet. WireGuard was designed to be simpler and faster than older VPN protocols such as IPsec and OpenVPN. Key points:
-   - It uses **only UDP** (default port **51820**), which avoids the slowdown of running TCP inside TCP.
-   - It uses fixed, modern algorithms: **Curve25519** for key exchange, **ChaCha20** for encryption, **Poly1305** for message authentication and **BLAKE2s** for hashing, built on the Noise protocol framework.
-   - Its code is small (a few thousand lines), so it is easier to review and has a small *attack surface* (fewer places for bugs). It became part of the Linux kernel in version 5.6 (2020).
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **PPTP** – an old VPN protocol with weak, broken encryption (MS-CHAPv2/MPPE); it uses TCP 1723 plus GRE.
-   - **Telnet** – a remote-login protocol, not a VPN, and it sends everything in plain text.
-   - **FTP** – a file transfer protocol, not a VPN, and also unencrypted.
+   - **VPN (Virtual Private Network):** সাধারণ Internet-এর ভেতর দিয়ে নিজের জন্য একটি encrypted পথ।
+   - **Tunneling:** আসল packet-কে আরেকটি packet-এর ভেতরে ভরে পাঠানো। চিঠিকে বন্ধ খামে ভরার মতো।
+   - **UDP:** data পাঠানোর হালকা protocol। TCP-র মতো প্রতিটি packet-এর প্রাপ্তি মেলায় না, তাই বাড়তি দেরি কম।
+   - **Codebase:** software-এর পুরো code। ছোট হলে ভুল খুঁজে বের করা সহজ।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | VPN protocol | Transport | Note |
+   ![আপনার PC থেকে VPN server পর্যন্ত UDP packet-এর ভেতরে encrypted আসল IP packet](images/computer-network-security-wireguard-udp-tunnel-0089.svg)
+   *হলুদ ঘরের ভেতরের বেগুনি ঘরটি দেখুন: আসল packet encrypted হয়ে UDP-র ভেতরে যাচ্ছে।*
+
+   - ধাপ ১: প্রশ্ন VPN protocol চেয়েছে। Telnet ও FTP VPN-ই নয়, তাই বাদ।
+   - ধাপ ২: বাকি PPTP ও WireGuard। PPTP পুরোনো, TCP আর GRE দিয়ে চলে, encryption দুর্বল।
+   - ধাপ ৩: UDP, আধুনিক cryptography (Curve25519, ChaCha20, Poly1305, BLAKE2s) ও ছোট code, তিনটিই মেলে **WireGuard**-এ।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A) PPTP (Point-to-Point Tunneling Protocol) VPN ঠিকই, কিন্তু TCP port 1723 ও GRE ব্যবহার করে এবং এখন নিরাপদ ধরা হয় না।
+   - C) Telnet দূরের computer-এ login করার protocol। সব কিছু, password-ও, খোলা লেখায় পাঠায়।
+   - D) FTP file আদান-প্রদানের protocol, tunnel বানায় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | VPN protocol | কী দিয়ে চলে | মন্তব্য |
    |---|---|---|
-   | PPTP | TCP 1723 + GRE | Oldest, insecure |
-   | L2TP/IPsec | UDP 500/4500/1701 | L2TP gives tunnel, IPsec gives encryption |
-   | IPsec (IKEv2) | UDP 500/4500 | Network layer, site-to-site VPNs |
-   | OpenVPN | UDP or TCP (1194) | Uses SSL/TLS |
-   | WireGuard | UDP 51820 | Small code, modern crypto |
+   | PPTP | TCP 1723 + GRE | পুরোনো, অনিরাপদ |
+   | IPsec | Network Layer | প্রচলিত, জটিল |
+   | OpenVPN | UDP বা TCP | SSL/TLS ব্যবহার করে |
+   | WireGuard | শুধু UDP, সাধারণত port 51820 | ছোট code, দ্রুত |
+
+   - WireGuard Linux kernel-এ যুক্ত হয় version **5.6**-এ (2020)।
+   - WireGuard-এর কাজ: key ঠিক করা Curve25519, encrypt করা ChaCha20, বদল ধরা Poly1305।
 
    </blockquote>
    </details>
