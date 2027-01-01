@@ -7267,28 +7267,49 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) you are known to me.** With the verb *know*, the passive uses the preposition *to*, not *by*: *I know you → You are known to me.*
+   **সঠিক উত্তর: (খ) you are known to me।** *know* verb-এর passive-এ "আমার কাছে পরিচিত" বোঝাতে *by* নয়, *to* বসে।
 
-   Normally the doer in a passive comes after *by*. But some verbs take a fixed preposition after their past participle because of their meaning. *Know* is one of them. *Known to me* means "familiar to me". So the object *you* becomes the subject, *know* (present simple) becomes *are known*, and *I* becomes *to me*.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   *I know you* মানে "আমি আপনাকে চিনি"। বাক্যটির তিনটি অংশ:
 
-   - (ক) you are known by me — uses *by*; exam grammar treats *known to* as the correct fixed form.
-   - (গ) you are knowing to me — *knowing* is an *-ing* form, and *know* is a *stative verb* (a verb of state that is not used in continuous forms); also not a passive.
-   - (ঘ) you are known at me — *at* is the wrong preposition.
+   - *I* = **subject**, যে কাজটি করে (যে চেনে)
+   - *know* = **verb**, এখানে present simple tense
+   - *you* = **object**, যার উপর কাজটি হয় (যাকে চেনা হয়)
 
-   **Remember for the exam**
+   এভাবে subject নিজে কাজ করলে বাক্যটি **active voice**। **Passive voice**-এ object সামনে চলে আসে, আর verb হয় *be* (*am, is, are, was, were*) + **past participle**। Past participle হলো verb-এর তৃতীয় রূপ, সংক্ষেপে V3: *know – knew – known*।
 
-   | Past participle | Preposition | Example |
+   যে কাজটি করে, তার আগে passive-এ সাধারণত *by* বসে: *The letter was written **by** Rahim.* কিন্তু চেনা কোনো হাতে করা কাজ নয়, একটি অবস্থা। *known to me* মানে "আমার কাছে পরিচিত", তাই এখানে *to*।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: object *you* সামনে এনে subject বানাই: *You*।
+   - ধাপ ২: *know* present simple, আর *you*-এর সঙ্গে *are* বসে। তাই *know* হয় *are known*।
+   - ধাপ ৩: *I* বদলে হয় *me*, আর তার আগে *to* বসে: *to me*।
+   - ফল: *You are known to me.* (আপনি আমার কাছে পরিচিত।)
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) *known by me*: গঠন ঠিক, কিন্তু "পরিচিত" অর্থে প্রচলিত ও পরীক্ষায় গ্রহণযোগ্য রূপ *known to*।
+   - (গ) *are knowing to me*: passive-এ V3 (*known*) লাগে, *knowing* নয়। তা ছাড়া *know* অবস্থা বোঝায়, তাই এর সাধারণত *-ing* রূপ হয় না।
+   - (ঘ) *known at me*: *known*-এর পরে *at* বসে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   কিছু past participle-এর পরে *by* ছাড়া অন্য preposition বসে:
+
+   | Past participle | Preposition | উদাহরণ |
    |---|---|---|
-   | known | to | He is known to everyone. |
-   | pleased / satisfied | with | I am pleased with you. |
-   | surprised / astonished / shocked | at | We were surprised at the news. |
-   | interested | in | She is interested in music. |
-   | filled | with | The glass is filled with water. |
-   | married | to | She is married to a doctor. |
-   | covered | with | The hill is covered with snow. |
-   | contained | in | Juice is contained in the bottle. |
+   | known | to | *He is known to everyone.* |
+   | pleased, satisfied | with | *I am pleased with you.* |
+   | surprised, shocked | at | *We were surprised at the news.* |
+   | interested | in | *She is interested in music.* |
+   | filled, covered | with | *The hill is covered with snow.* |
+   | married | to | *She is married to a doctor.* |
+   | contained | in | *Juice is contained in the bottle.* |
+
+   - *known for* = কোনো গুণের জন্য বিখ্যাত: *Sylhet is known for its tea.*
+   - *known as* = এই নামে পরিচিত: *He is known as Babu.*
 
    </blockquote>
    </details>
@@ -7347,30 +7368,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) It is time for the shop to be shut up.** An active infinitive (*to shut up*) becomes a passive infinitive with *to + be + past participle*, and the object of the infinitive becomes its subject with *for*.
+   **সঠিক উত্তর: (c) It is time for the shop to be shut up।** দোকান নিজে বন্ধ করে না, দোকানকে বন্ধ করা হয়; তাই *to shut up* বদলে *to be shut up* হয়।
 
-   **Step by step**
+   **আগে বেসিকটা বুঝি**
 
-   - Step 1: The object *the shop* becomes the subject of the infinitive, introduced by *for*: *for the shop*.
-   - Step 2: *to shut up* becomes *to be shut up*.
-   - Step 3: *Shut* is an irregular verb with the same three forms: *shut – shut – shut*. So the past participle is *shut*, never *shuted*.
+   *It is time to shut up the shop* মানে "দোকান বন্ধ করার সময় হয়েছে"। *shut up* এখানে "বন্ধ করা" (অন্য জায়গায় *Shut up!* মানে "চুপ করো")।
 
-   **Why the other options are wrong**
+   *to* + verb-এর মূল রূপকে বলে **infinitive**: *to go, to eat, to shut*। এরও দুটি চেহারা আছে:
 
-   - (a) to the shop the be shuted up — the words are jumbled and *shuted* is not a word.
-   - (b) for the shop to shut up — still active; it means the shop does the shutting by itself.
-   - (d) to be shuted up — *shuted* is not a real form of *shut*.
+   - **Active infinitive** (কাজটা করা): *to shut*, বন্ধ করা
+   - **Passive infinitive** (কাজটা হওয়া): *to be shut*, বন্ধ হওয়া
 
-   **Remember for the exam**
+   Passive infinitive = *to be* + V3। V3 মানে verb-এর তৃতীয় রূপ, অর্থাৎ past participle।
 
-   | Active infinitive | Passive infinitive |
-   |---|---|
-   | to do | to be done |
-   | to have done (perfect) | to have been done |
+   *shut* একটি মজার verb, এর তিনটি রূপই এক: *shut – shut – shut*। তাই *shuted* বলে কোনো শব্দ নেই।
 
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: *It is time* অংশটি যেমন আছে তেমন থাকে।
+   - ধাপ ২: কী বন্ধ করা হবে? *the shop*। Infinitive-এর আগে সেটিকে বসাতে *for* লাগে: *for the shop*।
+   - ধাপ ৩: *to shut up* হয় *to be shut up*।
+   - ফল: *It is time for the shop to be shut up.* (দোকানটি বন্ধ হওয়ার সময় হয়েছে।)
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *to the shop the be shuted up*: শব্দের ক্রম এলোমেলো, আবার *shuted* শব্দটিও নেই।
+   - (b) *for the shop to shut up*: এখনো active। অর্থ হয়, দোকানটি নিজেই কিছু বন্ধ করবে।
+   - (d) *to be shuted up*: গঠন ঠিক, শুধু *shuted* ভুল। এটিই প্রশ্নের ফাঁদ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - *It is time to do the work.* → *It is time for the work to be done.*
    - *I have to finish the work.* → *The work has to be finished by me.*
-   - *There is no time to lose.* → *There is no time to be lost.*
-   - Same-form verbs: *shut, cut, put, hit, set, let, cost, hurt*.
+   - কাজ আগে শেষ হয়েছে বোঝালে passive infinitive হয় *to have been* + V3: *The bridge is said to have been built in 1915.*
+   - তিনটি রূপ এক, এমন verb: *shut, cut, put, hit, set, let, cost, hurt*।
 
    </blockquote>
    </details>
@@ -7425,25 +7456,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) We knew what she thinks.** The passive verb *was known* is past simple, so the active verb is *knew*, and the agent *to us* becomes the subject *we*; the noun clause *what she thinks* stays as it is.
+   **সঠিক উত্তর: (a) We knew what she thinks।** *was known* অতীতের কথা, তাই active-এ হয় *knew*; আর *to us* থেকে আসে *We*।
 
-   **Step by step**
+   **আগে বেসিকটা বুঝি**
 
-   - Step 1: *to us* (with *know*, the passive uses *to*, not *by*) → the subject *we*.
-   - Step 2: *was known* (past simple passive) → *knew* (past simple active).
-   - Step 3: The passive subject — the noun clause *what she thinks* — becomes the object. A *noun clause* is a group of words with its own subject and verb that works like a noun.
+   *What she thinks was known to us* মানে "সে কী ভাবে, তা আমাদের জানা ছিল।" প্রথমে বাক্যটির অংশগুলো আলাদা করি:
 
-   **Why the other options are wrong**
+   | অংশ | কাজ |
+   |---|---|
+   | *What she thinks* | subject, অর্থাৎ যা জানা ছিল |
+   | *was known* | verb, past simple tense-এর passive রূপ |
+   | *to us* | যারা জানত |
 
-   - (b) We have known about her thinking — present perfect, and it rewrites the clause; not the same sentence.
-   - (c) We knew what she is thinks — *is thinks* is ungrammatical (two verbs).
-   - (d) We know what she thinks — present tense; the passive *was known* is past, so the active must be *knew*.
+   *What she thinks* অংশে নিজের subject (*she*) ও verb (*thinks*) আছে, আবার পুরোটা মিলে একটি noun-এর মতো কাজ করছে। এমন অংশের নাম **noun clause**। Voice বদলানোর সময় একে ভাঙতে হয় না, পুরোটা একটি বাক্সের মতো তুলে অন্য জায়গায় রাখলেই হয়।
 
-   **Remember for the exam**
+   **Active voice**-এ যে কাজ করে, সে সামনে থাকে। এখানে "জানার" কাজটি করেছে *us*।
 
-   - Passive → active: find the agent (after *by / to / with / at*), make it the subject, and use the active form of the same tense.
-   - *was known to us* → *we knew*; *is known to me* → *I know*; *was pleased with him* → *he pleased (someone)*.
-   - Pronouns: *us → we, him → he, them → they, me → I*.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: *to us* থেকে *us* নিয়ে subject বানাই। *us*-এর subject রূপ *we*।
+   - ধাপ ২: *was known*-এ *was* আছে, মানে past simple। *know*-এর past simple রূপ *knew*।
+   - ধাপ ৩: noun clause-টি অবিকল পেছনে বসাই: *what she thinks*।
+   - ফল: *We knew what she thinks.*
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) *We have known about her thinking*: tense বদলে present perfect হয়েছে, clause-টিও ভেঙে অন্য কথা বানানো হয়েছে।
+   - (c) *what she is thinks*: *is* আর *thinks* পাশাপাশি বসে না, ব্যাকরণেই ভুল।
+   - (d) *We know*: এটি present, অথচ মূল বাক্যে *was known*, অর্থাৎ past।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Passive থেকে active: *by / to / with / at*-এর পরের ব্যক্তিকে সামনে আনুন, তারপর একই tense-এর active verb বসান।
+   - *is known* → *know/knows*, *was known* → *knew*, *has been known* → *has known*।
+   - Object থেকে subject রূপ: *me → I, us → we, him → he, her → she, them → they*।
+   - *know*-এর passive-এ *by* নয়, *to* বসে: *The fact is known to us.*
 
    </blockquote>
    </details>
@@ -7460,32 +7507,48 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) By whom am I being called?** The active verb *is calling* is present continuous, so the passive is *am/is/are + being + past participle*; *who* becomes *by whom*, and *me* becomes the subject *I*.
+   **সঠিক উত্তর: (ঘ) By Whom am I being called?** ডাকার কাজটি এখন চলছে, তাই passive-এ *being* থাকতেই হবে।
 
-   **Step by step**
+   **আগে বেসিকটা বুঝি**
 
-   - Step 1: The object *me* becomes the subject *I*.
-   - Step 2: *is calling* becomes *am being called* (*am* because the subject is *I*).
-   - Step 3: *Who* becomes *by whom* at the front.
-   - Step 4: Use question order — auxiliary *am* before *I*: *By whom am I being called?*
+   *Who is calling me?* মানে "কে আমাকে ডাকছে?" এখানে:
 
-   **Why the other options are wrong**
+   - *Who* = **subject**, যে ডাকছে
+   - *is calling* = **verb**, present continuous tense (কাজ এখন চলছে)
+   - *me* = **object**, যাকে ডাকা হচ্ছে
 
-   - (ক) By whom am I called? — present simple passive; *being* is missing, so the continuous tense is lost.
-   - (খ) By whom I am called? — statement word order and wrong tense.
-   - (গ) By whom I was called? — past tense and statement word order.
+   Passive voice-এ object সামনে এসে subject হয়, আর subject চলে যায় *by*-এর পরে। *by*-এর পরে *who* বসে না, তার object রূপ *whom* বসে। তাই *who* হয় *by whom*, "কার দ্বারা"।
 
-   **Remember for the exam**
+   Present continuous-এর passive গঠন: *am/is/are* + *being* + V3 (verb-এর তৃতীয় রূপ, এখানে *called*)।
 
-   | Active question | Passive question |
+   আরেকটি কথা: এটি প্রশ্ন। প্রশ্নে সাহায্যকারী verb (*am, is, are, was*) **subject-এর আগে** বসে: *am I*, কিন্তু *I am* নয়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: *Who* → *By whom*, বাক্যের শুরুতে।
+   - ধাপ ২: *me* → *I*।
+   - ধাপ ৩: *I*-এর সঙ্গে *am* বসে। তাই *is calling* → *am being called*।
+   - ধাপ ৪: প্রশ্নের ক্রমে সাজাই, *am* আগে, *I* পরে: *By whom am I being called?*
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) *By whom am I called?*: ক্রম ঠিক, কিন্তু *being* নেই। এটি *Who calls me?*-এর passive।
+   - (খ) *By whom I am called?*: *being* নেই, আবার *I am* সাধারণ বাক্যের ক্রম।
+   - (গ) *By whom I was called?*: *was* মানে past, আর ক্রমও ভুল।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Active | Passive |
    |---|---|
-   | Who is calling me? | By whom am I being called? |
-   | Who called you? | By whom were you called? |
-   | Who has broken the glass? | By whom has the glass been broken? |
-   | Whom do you want? | Who is wanted by you? |
+   | *Who calls me?* | *By whom am I called?* |
+   | *Who is calling me?* | *By whom am I being called?* |
+   | *Who called you?* | *By whom were you called?* |
+   | *Who has broken the glass?* | *By whom has the glass been broken?* |
+   | *What are you doing?* | *What is being done by you?* |
 
-   - *who* → *by whom*; *whom* → *who*.
-   - Present continuous passive: *am/is/are being + V3*.
+   - Active-এ verb*-ing* দেখলে passive-এ *being* খুঁজুন। অর্ধেক অপশন এতেই বাদ যায়।
+   - *By whom*-এর ঠিক পরেই সাহায্যকারী verb বসে।
+   - কথ্য English-এ *Who am I being called by?* বেশি শোনা যায়, তবে পরীক্ষায় *By whom* চলে।
 
    </blockquote>
    </details>
@@ -7502,39 +7565,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Let a flower be plucked for me.** "Pluck me a flower" is an imperative (order/request) sentence with two objects, so its passive is *Let + direct object + be + V3 + for + indirect object*.
+   **সঠিক উত্তর: (B) Let a flower be plucked for me।** অনুরোধ বা আদেশের বাক্যের passive শুরু হয় *Let* দিয়ে, আর ফুলটি তোলা হবে "আমার জন্য", তাই *for me*।
 
-   **Step by step**
+   **আগে বেসিকটা বুঝি**
 
-   - Step 1: The sentence starts with a verb and gives a request, so it is **imperative**. The passive of an imperative always starts with **Let**.
-   - Step 2: Find the two objects. *A flower* is the thing plucked (**direct object**). *Me* is the person who gets it (**indirect object**).
-   - Step 3: The direct object becomes the subject after *Let*: *Let a flower*.
-   - Step 4: Add *be* + past participle: *be plucked*.
-   - Step 5: The indirect object goes at the end with **for** (the flower is plucked *for the benefit of* me): *for me*.
+   *Pluck me a flower* মানে "আমাকে একটি ফুল তুলে দাও"। *pluck* মানে ছেঁড়া বা তোলা।
 
-   Result: **Let a flower be plucked for me.** Bangladeshi exam-prep sites (for example Satt Academy, which lists this exact question) give the same answer.
+   বাক্যটি verb দিয়ে শুরু, subject লেখা নেই। আদেশ, অনুরোধ বা উপদেশের এমন বাক্যকে বলে **imperative sentence**। যে কাজটি করবে সে হলো শ্রোতা, অর্থাৎ লুকানো *you*।
 
-   **Why the other options are wrong**
+   এখানে object দুটি:
 
-   - **A) Let a flower be plucked by me.** *By me* makes "me" the doer. In the active sentence the doer is the hidden "you" (the listener), not me. So the meaning changes.
-   - **C) Let me a flower be plucked to me.** "me" appears twice and the word order is broken; it is not a sentence.
-   - **D) A flower is plucked by me.** This is a present simple statement, not a request, and the doer is wrong. The imperative form (*Let*) is lost.
+   - *a flower* = যা তোলা হবে। এটি **direct object** ("কী?" প্রশ্নের উত্তর)।
+   - *me* = যার জন্য তোলা হবে। এটি **indirect object** ("কাকে বা কার জন্য?" প্রশ্নের উত্তর)।
 
-   **Remember for the exam: passive of imperative sentences**
+   Imperative-এর passive গঠন: *Let* + object + *be* + V3 (verb-এর তৃতীয় রূপ)।
 
-   | Active (imperative) | Passive |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: *Let* বসাই, তারপর direct object: *Let a flower*।
+   - ধাপ ২: *be* + V3: *be plucked*।
+   - ধাপ ৩: ফুলটি আমার সুবিধার জন্য তোলা হচ্ছে, তাই *me*-এর আগে *for*: *for me*।
+   - ফল: *Let a flower be plucked for me.*
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) *by me*: অর্থ হয় "আমার দ্বারা", মানে আমিই ফুল তুলব। মূল বাক্যে তুলবে শ্রোতা।
+   - (C) *Let me a flower be plucked to me*: *me* দুবার এসেছে, শব্দের ক্রমও ভাঙা।
+   - (D) *A flower is plucked by me*: অনুরোধটাই হারিয়ে গেছে, হয়ে গেছে সাধারণ বিবৃতি।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Active | Passive |
    |---|---|
-   | Open the door. | Let the door be opened. |
-   | Do it at once. | Let it be done at once. |
-   | Pluck me a flower. | Let a flower be plucked for me. |
-   | Give him a pen. | Let a pen be given to him. |
-   | Don't touch the wire. | Let the wire not be touched. / Let not the wire be touched. |
-   | Please help me. | You are requested to help me. |
-   | Obey your parents. | You are ordered (advised) to obey your parents. |
+   | *Open the door.* | *Let the door be opened.* |
+   | *Do it at once.* | *Let it be done at once.* |
+   | *Give him a pen.* | *Let a pen be given to him.* |
+   | *Don't touch the wire.* | *Let not the wire be touched.* |
+   | *Please help me.* | *You are requested to help me.* |
 
-   - *Let* + object + *be* + V3 is the base pattern.
-   - With *pluck, buy, make, bring* (done for someone's benefit), the indirect object takes **for**; with *give, send, tell* (passed to someone), it takes **to**.
-   - A sentence with *please / kindly* usually becomes *You are requested to ...*.
+   - কারও **জন্য** করা কাজে *for*: *pluck, buy, make, bring*।
+   - কারও **হাতে বা কাছে** পৌঁছানো কাজে *to*: *give, send, tell, show*।
+   - *Please* বা *kindly* থাকলে: *You are requested to ...*
 
    </blockquote>
    </details>
@@ -7553,55 +7624,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Phenomena.** *Phenomenon* is a Greek word, and Greek nouns ending in *-on* form the plural with *-a*: one *phenomenon*, many *phenomena*.
+   **সঠিক উত্তর: (ঘ) Phenomena।** একটি হলে *phenomenon*, একের বেশি হলে *phenomena*।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   A *phenomenon* is a fact or event that can be observed, especially one that is unusual or interesting. For example, a rainbow is a natural phenomenon, and an eclipse is an astronomical phenomenon. The word came into English through Late Latin *phaenomenon* from Greek *phainomenon*, "thing appearing to view", from *phainein* "to show".
+   **Singular** মানে একটি, **plural** মানে একের বেশি। বেশির ভাগ noun-এর শেষে *-s* বা *-es* জুড়লেই plural হয়: *book → books, box → boxes*।
 
-   English kept the classical Greek plural for this word, just like *criterion → criteria*. Wiktionary records *phenomenons* as a rare Anglicised plural that most usage guides reject ("proscribed"). So in an exam, the only safe plural is *phenomena*.
+   *Phenomenon* মানে এমন ঘটনা যা দেখা বা লক্ষ করা যায়, যেমন রংধনু একটি *natural phenomenon* (প্রাকৃতিক ঘটনা)। শব্দটি এসেছে Greek ভাষা থেকে। English শব্দটির সঙ্গে তার Greek plural-ও নিয়ে এসেছে। নিয়মটি হলো: শেষের **-on** বদলে **-a** হয়।
 
-   A common mistake is to use *phenomena* as a singular: *This phenomena is strange* is wrong; say *This phenomenon is strange* or *These phenomena are strange.*
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Why the other options are wrong**
+   - ধাপ ১: মূল শব্দ *phenomenon*, শেষে আছে *-on*।
+   - ধাপ ২: *-on* সরিয়ে *-a* বসাই: *phenomen* + *a* = *phenomena*।
+   - ধাপ ৩: একই নিয়মের আরেকটি শব্দ দিয়ে মিলিয়ে দেখি: *criterion → criteria*। মিলে গেল।
 
-   - **(ক) Phenomenous**: not an English word. The ending *-ous* makes adjectives (*famous, dangerous*).
-   - **(খ) Phenomenones**: not a real plural form; it mixes the Greek word with a wrong *-es*.
-   - **(গ) Phenomenon**: this is the singular, not the plural.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam: foreign (classical) plurals**
+   - (ক) *Phenomenous*: এমন শব্দ নেই। *-ous* দিয়ে adjective হয়, যেমন *famous, dangerous*।
+   - (খ) *Phenomenones*: বানানো রূপ, Greek শব্দের শেষে ভুল করে *-es* জোড়া হয়েছে।
+   - (গ) *Phenomenon*: এটি singular, প্রশ্ন চেয়েছে plural।
 
-   | Singular | Plural | Pattern |
-   |---|---|---|
-   | phenomenon | phenomena | Greek -on → -a |
-   | criterion | criteria | Greek -on → -a |
-   | datum | data | Latin -um → -a |
-   | medium | media | Latin -um → -a |
-   | memorandum | memoranda | Latin -um → -a |
-   | ovum | ova | Latin -um → -a |
-   | bacterium | bacteria | Latin -um → -a |
-   | curriculum | curricula | Latin -um → -a |
-   | stratum | strata | Latin -um → -a |
-   | radius | radii | Latin -us → -i |
-   | fungus | fungi | Latin -us → -i |
-   | alumnus | alumni | Latin -us → -i |
-   | stimulus | stimuli | Latin -us → -i |
-   | nucleus | nuclei | Latin -us → -i |
-   | formula | formulae / formulas | Latin -a → -ae |
-   | larva | larvae | Latin -a → -ae |
-   | analysis | analyses | Greek -is → -es |
-   | crisis | crises | Greek -is → -es |
-   | thesis | theses | Greek -is → -es |
-   | hypothesis | hypotheses | Greek -is → -es |
-   | oasis | oases | Greek -is → -es |
-   | index | indices / indexes | Latin -ex → -ices |
-   | appendix | appendices / appendixes | Latin -ix → -ices |
-   | matrix | matrices | Latin -ix → -ices |
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Words with no change: *sheep, deer, swine, series, species* (same in singular and plural).
-   - Plural-looking but singular: *news, mathematics, physics, economics*. *The news is good.*
-   - Always plural: *scissors, trousers, spectacles, cattle, police*. *The police are coming.*
-   - Compound nouns: *mother-in-law → mothers-in-law*, *passer-by → passers-by*, *commander-in-chief → commanders-in-chief*.
+   বিদেশি শব্দের plural শেষের অক্ষর দেখে চেনা যায়:
+
+   | শেষের বদল | উদাহরণ |
+   |---|---|
+   | -on → -a | *phenomenon → phenomena, criterion → criteria* |
+   | -um → -a | *datum → data, medium → media, ovum → ova, stratum → strata, bacterium → bacteria* |
+   | -us → -i | *radius → radii, fungus → fungi, alumnus → alumni, nucleus → nuclei* |
+   | -a → -ae | *formula → formulae, larva → larvae* |
+   | -is → -es | *crisis → crises, thesis → theses, oasis → oases* |
+   | -ex / -ix → -ices | *index → indices, matrix → matrices, appendix → appendices* |
+
+   - *this phenomena* ভুল। লিখুন *this phenomenon* (একটি) বা *these phenomena* (অনেক)।
+   - একই থাকে: *sheep, deer, series, species, aircraft*।
+   - দেখতে plural, আসলে singular: *news, mathematics, physics*। যেমন *The news is good.*
+   - জোড়া শব্দে মূল noun-এ *-s* বসে: *mothers-in-law, passers-by, commanders-in-chief*।
 
    </blockquote>
    </details>
@@ -7618,34 +7677,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Data.** *Datum* is a Latin noun, and Latin nouns ending in *-um* form the plural with *-a*: one *datum*, many *data*.
+   **সঠিক উত্তর: (b) Data।** *Datum* Latin শব্দ, এর শেষের *-um* বদলে *-a* হলে plural হয়।
 
-   A *datum* is a single fact or piece of information. In everyday and computing English, *data* is often treated as an uncountable noun (*The data is ready*), but grammatically it is the plural of *datum*. (*Datums* is used only in surveying, for fixed reference points.)
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   *Datum* মানে একটিমাত্র তথ্য। যেমন একজন ছাত্রের একটি নম্বর, 75, হলো একটি *datum*। ক্লাসের সবার নম্বর একসঙ্গে হলো *data*। অর্থাৎ যে *data* শব্দ আমরা রোজ বলি, সেটি আসলে *datum*-এর **plural** (একের বেশি বোঝানোর রূপ)।
 
-   - (a) Datums — only a technical plural in surveying/mapping, not the grammar-book answer.
-   - (c) Datae — not a real form; *-ae* is the plural of Latin words ending in *-a* (*formula → formulae*).
-   - (d) Dati — not a real form; *-i* is the plural of words ending in *-us* (*radius → radii*).
+   Latin থেকে আসা যেসব noun-এর শেষে *-um* থাকে, তাদের অনেকগুলোর plural-এ *-um* উঠে গিয়ে *-a* বসে।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Singular | Plural | Pattern |
-   |---|---|---|
-   | phenomenon | phenomena | Greek -on → -a |
-   | criterion | criteria | Greek -on → -a |
-   | datum | data | Latin -um → -a |
-   | medium | media | Latin -um → -a |
-   | ovum | ova | Latin -um → -a |
-   | bacterium | bacteria | Latin -um → -a |
-   | curriculum | curricula | Latin -um → -a |
-   | radius | radii | Latin -us → -i |
-   | fungus | fungi | Latin -us → -i |
-   | formula | formulae / formulas | Latin -a → -ae |
-   | analysis | analyses | Greek -is → -es |
-   | crisis | crises | Greek -is → -es |
-   | index | indices / indexes | Latin -ex → -ices |
-   | appendix | appendices / appendixes | Latin -ix → -ices |
+   - ধাপ ১: *datum* = *dat* + *um*।
+   - ধাপ ২: *-um* সরিয়ে *-a* বসাই: *dat* + *a* = *data*।
+   - মিলিয়ে দেখি: *medium → media*, *bacterium → bacteria*। একই নিয়ম।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *Datums*: জমি জরিপ বা মানচিত্রের কাজে মাপার নির্দিষ্ট ভিত্তি বোঝাতে এই রূপ চলে। সাধারণ "তথ্য" অর্থে plural *data*।
+   - (c) *Datae*: এমন রূপ নেই। *-ae* হয় *-a* দিয়ে শেষ হওয়া শব্দে, যেমন *formula → formulae*।
+   - (d) *Dati*: এমন রূপ নেই। *-i* হয় *-us* দিয়ে শেষ হওয়া শব্দে, যেমন *radius → radii*।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - *-um → -a*: *datum → data, medium → media, ovum → ova, stratum → strata, curriculum → curricula, memorandum → memoranda*।
+   - অপশনে *-i*, *-ae*, *-a* তিনটিই থাকলে মূল শব্দের শেষটা দেখুন: *-us → -i*, *-a → -ae*, *-um → -a*।
+   - Computing ও রোজকার English-এ *data*-কে প্রায়ই uncountable ধরা হয়: *The data is ready.* বৈজ্ঞানিক লেখায় *The data are ...*-ও দেখা যায়।
+   - *datas* লেখা ভুল, কারণ *data* নিজেই plural।
 
    </blockquote>
    </details>
