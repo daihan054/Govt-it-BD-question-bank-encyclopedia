@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="300" viewBox="0 0 860 300" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 z" fill="#334155"/></marker></defs>
+<rect width="860" height="300" fill="#ffffff"/>
+<text x="430" y="30" font-size="18" fill="#0f172a" text-anchor="middle" font-weight="bold">Security-র তিন লক্ষ্য (CIA Triad)</text>
+<rect x="20" y="60" width="260" height="90" rx="8" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="150.0" y="99.0" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="bold">C</text>
+<text x="150.0" y="123.0" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="bold">Confidentiality</text>
+<text x="150" y="190" font-size="17" fill="#0f172a" text-anchor="middle">শুধু অনুমতি পাওয়া মানুষ পড়ে</text>
+<text x="150" y="226" font-size="16" fill="#b91c1c" text-anchor="middle">ভাঙে: আড়ি পাতা, data leak</text>
+<rect x="300" y="60" width="260" height="90" rx="8" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="430.0" y="99.0" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="bold">I</text>
+<text x="430.0" y="123.0" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="bold">Integrity</text>
+<text x="430" y="190" font-size="17" fill="#0f172a" text-anchor="middle">Data ঠিক ও অপরিবর্তিত</text>
+<text x="430" y="226" font-size="16" fill="#b91c1c" text-anchor="middle">ভাঙে: data বদলে দেওয়া</text>
+<rect x="580" y="60" width="260" height="90" rx="8" fill="#bbf7d0" stroke="#475569" stroke-width="1.5"/>
+<text x="710.0" y="99.0" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="bold">A</text>
+<text x="710.0" y="123.0" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="bold">Availability</text>
+<text x="710" y="190" font-size="17" fill="#0f172a" text-anchor="middle">দরকারের সময় চালু</text>
+<text x="710" y="226" font-size="16" fill="#b91c1c" text-anchor="middle">ভাঙে: DoS, server নষ্ট</text>
+<text x="430" y="275" font-size="17" fill="#0f172a" text-anchor="middle">একটি ভাঙলেই system আর পুরো নিরাপদ নয়</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="260" viewBox="0 0 860 260" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 z" fill="#334155"/></marker></defs>
+<rect width="860" height="260" fill="#ffffff"/>
+<text x="430" y="30" font-size="18" fill="#0f172a" text-anchor="middle" font-weight="bold">ACL কোথায় বসে</text>
+<rect x="20" y="80" width="130" height="60" rx="8" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="85.0" y="116.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Source PC</text>
+<rect x="260" y="80" width="110" height="60" rx="8" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="315.0" y="116.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">R1</text>
+<rect x="490" y="80" width="110" height="60" rx="8" fill="#fef3c7" stroke="#475569" stroke-width="1.5"/>
+<text x="545.0" y="116.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">R2</text>
+<rect x="710" y="80" width="130" height="60" rx="8" fill="#bbf7d0" stroke="#475569" stroke-width="1.5"/>
+<text x="775.0" y="116.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Server</text>
+<line x1="152" y1="110" x2="254" y2="110" stroke="#334155" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="372" y1="110" x2="484" y2="110" stroke="#334155" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="602" y1="110" x2="704" y2="110" stroke="#334155" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="315" y="175" font-size="17" fill="#b45309" text-anchor="middle" font-weight="bold">Extended ACL</text>
+<text x="315" y="201" font-size="16" fill="#0f172a" text-anchor="middle">source-এর কাছে</text>
+<text x="545" y="175" font-size="17" fill="#15803d" text-anchor="middle" font-weight="bold">Standard ACL</text>
+<text x="545" y="201" font-size="16" fill="#0f172a" text-anchor="middle">destination-এর কাছে</text>
+</svg>
