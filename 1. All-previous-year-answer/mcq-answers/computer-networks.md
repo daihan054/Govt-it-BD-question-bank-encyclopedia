@@ -6007,31 +6007,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) Address Resolution Protocol (ARP).** ARP takes an IP address that is already known and finds the matching MAC address on the local network.
+   **সঠিক উত্তর: (c) Address Resolution Protocol (ARP)।** জানা IP address-এর সঙ্গে MAC address মিলিয়ে দেওয়াই ARP-এর কাজ।
 
-   A **MAC address** is the 48-bit hardware address burned into a network card, such as `00:1A:2B:3C:4D:5E`. On a LAN, Ethernet delivers frames by MAC address, so IP alone is not enough. ARP fills the gap:
-   - The host first looks in its **ARP cache**.
-   - If the entry is not there, it **broadcasts** an ARP Request: "Who has 192.168.1.5? Tell 192.168.1.1."
-   - The owner of 192.168.1.5 sends back a **unicast** ARP Reply with its MAC address.
-   - The sender stores the pair in the cache and starts sending frames.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - **a) DHCP** – gives hosts their IP settings automatically (its real name is Dynamic Host *Configuration* Protocol).
-   - **b) OSPF** – a link-state routing protocol that lets routers build routing tables.
-   - **d) NAT** – Network Address Translation changes private IP addresses to a public one at the router.
+   **Mapping** মানে একটির সঙ্গে আরেকটির জোড়া মেলানো। এখানে জোড়াটি দুটি ঠিকানার:
 
-   **Remember for the exam**
+   | | IP address | MAC address |
+   |---|---|---|
+   | উদাহরণ | `192.168.1.20` | `00:1A:2B:3C:4D:5E` |
+   | কোথায় থাকে | setting-এ, বদলানো যায় | network card-এ |
+   | আকার | 32 bit (IPv4) | 48 bit |
+   | কাজে লাগে | দূরের network-এ পৌঁছাতে | একই network-এর ভেতরে হাতে হাতে দিতে |
 
-   | Protocol | Maps |
+   পড়ানোর সময় শিক্ষক জানেন রোল 20, কিন্তু চেহারা চেনেন না। তিনি ডাকেন, "রোল 20 কে?" একজন হাত তোলে। রোল হলো IP address, মানুষটি MAC address, আর এই ডাকাডাকিই ARP।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ![PC-A সবাইকে জিজ্ঞেস করে 192.168.1.20 কার; শুধু PC-C নিজের MAC address জানিয়ে উত্তর দেয়](images/computer-networks-arp-ask-reply-0100.svg)
+   *প্রশ্ন সবাইকে (broadcast), উত্তর একজনের (unicast)।*
+
+   - ধাপ ১: প্রশ্নে **জানা** জিনিস: IP address।
+   - ধাপ ২: **চাওয়া** জিনিস: MAC address।
+   - ধাপ ৩: IP থেকে MAC, এই দিকে কাজ করে **ARP**। নামের "Address Resolution" মানেই ঠিকানা খুঁজে বের করা।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - a) DHCP device-কে IP address দেয়, MAC খোঁজে না। ছাপায় "Control" আছে, আসল নাম Dynamic Host **Configuration** Protocol।
+   - b) OSPF router-দের সবচেয়ে ভালো পথ খুঁজতে সাহায্য করে। এটি routing protocol।
+   - d) NAT private IP-কে public IP-তে বদলায়। IP থেকে IP, MAC নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Protocol | কী থেকে কী |
    |---|---|
-   | ARP | IP → MAC |
-   | RARP | MAC → IP (obsolete) |
-   | Inverse ARP | DLCI → IP (Frame Relay) |
-   | DNS | domain name → IP |
-   | NDP | IPv6's replacement for ARP |
+   | ARP | IP থেকে MAC |
+   | RARP | MAC থেকে IP (অচল) |
+   | Inverse ARP | DLCI থেকে IP (Frame Relay-তে) |
+   | DNS | নাম থেকে IP |
 
-   - **Proxy ARP**: a router answers ARP requests for hosts on another network.
-   - **Gratuitous ARP**: a host announces its own IP-MAC pair, also used to detect duplicate IPs.
+   - **Gratuitous ARP**: host নিজে থেকেই নিজের জোড়া জানিয়ে দেয়। একই IP দুজনের আছে কি না, তাও এতে ধরা পড়ে।
+   - **Proxy ARP**: অন্য network-এর host-এর হয়ে router উত্তর দেয়।
 
    </blockquote>
    </details>
@@ -6166,26 +6182,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) socket address.** An IP address plus a port number together form a *socket address*, written like `192.168.1.5:80`.
+   **সঠিক উত্তর: (b) Socket address।** Computer-এর ঠিকানা (IP address) আর program-এর নম্বর (port) একসঙ্গে হলে তাকে socket address বলে। এর ঠিক উপরে ছাপা array-র প্রশ্নটি আলাদা, তার উত্তর (a) 0।
 
-   An **IP address** finds the right computer (host) on the network. A **port number** is a 16-bit number (0–65535) that finds the right program (process) on that computer. A packet needs both: the IP address takes it to the machine, and the port hands it to the correct application, such as a web server on port 80. That pair is called a socket address. A TCP connection is identified by two socket addresses: one for the client and one for the server.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **network number** – the network part of an IP address only; it has no port.
-   - **subnet mask number** – a 32-bit mask that splits an IP address into network and host parts.
-   - **MAC address** – the 48-bit hardware address of a network card, used at the data link layer.
+   আপনার computer-এ একসঙ্গে browser, email আর game চলছে। Network থেকে একটি packet এল। কোন program সেটি পাবে?
 
-   **Remember for the exam:**
+   - **IP address** শুধু বলে packet এই computer-এর।
+   - **Port number** বলে এটি browser-এর, নাকি email-এর।
 
-   | Address | Layer | Size | Identifies |
+   ফোনে অফিসে call করলে যেমন মূল নম্বরের পর extension চাপতে হয়। মূল নম্বর = IP address, extension = port।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: IP address ধরি `192.168.1.5`, port `80`।
+   - ধাপ ২: দুটি জুড়ে লিখি `192.168.1.5:80`।
+   - ধাপ ৩: এতে একটি computer-এর একটি নির্দিষ্ট program চেনা গেল। এই জোড়াটিই **socket address**।
+
+   **উপরের array প্রশ্নটি কেন 0?** সেখানে `v[i, j] = i - j`। `n = 3` নিয়ে লিখে দেখি:
+
+   | | j=1 | j=2 | j=3 |
    |---|---|---|---|
-   | MAC (physical) address | Data link | 48 bits | the network card |
-   | IP (logical) address | Network | 32 bits (IPv4) / 128 bits (IPv6) | the host |
-   | Port address | Transport | 16 bits | the process |
-   | Socket address | Transport | IP + port | one end of a connection |
+   | i=1 | 0 | -1 | -2 |
+   | i=2 | 1 | 0 | -1 |
+   | i=3 | 2 | 1 | 0 |
 
-   - Well-known ports: 0–1023 (HTTP 80, HTTPS 443, FTP 20/21, SSH 22, Telnet 23, SMTP 25, DNS 53).
-   - Registered ports: 1024–49151; dynamic (ephemeral) ports: 49152–65535.
+   কোনাকুনি ঘরগুলো 0। বাকি প্রতিটি সংখ্যার উল্টো চিহ্নের একটি জোড়া আছে: 1 ও -1, 2 ও -2। তাই সব কাটাকাটি হয়ে যোগফল **0**। `n` যা-ই হোক, ফল একই।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - a. Network number শুধু কোন network, তা বোঝায়।
+   - c. Subnet mask IP address-কে network ও host অংশে ভাগ করে।
+   - d. MAC address হলো network card-এর hardware ঠিকানা। এটি IP ও port থেকে তৈরি হয় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Socket address = IP address + port number।**
+   - Port 16 bit, তাই মান 0 থেকে 65535। 0-1023 হলো well-known port।
+   - পরিচিত port: HTTP 80, HTTPS 443, SSH 22, DNS 53, SMTP 25।
+   - একটি TCP connection = দুই প্রান্তের দুটি socket address।
 
    </blockquote>
    </details>
@@ -6202,29 +6237,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Finding the MAC address that corresponds to an IP address.** ARP (Address Resolution Protocol) turns a known IP address into the MAC address needed to send a frame on the local network.
+   **সঠিক উত্তর: (d) Finding the MAC address that corresponds to an IP address।** IP address হাতে আছে, MAC address চাই। ARP সেটি খুঁজে দেয়।
 
-   A computer knows the IP address it wants to reach, but an Ethernet frame can only be delivered to a **MAC address** (the 48-bit hardware address of a network card). So the sender first checks its **ARP cache** (a small table of recent IP-to-MAC pairs). If the pair is not there, it sends an **ARP request** as a *broadcast* to every device on the LAN: "Who has IP 192.168.1.100?" Only the owner of that IP replies, with a *unicast* **ARP reply** carrying its MAC address. The sender stores the answer in its cache and sends the frame.
+   **আগে বেসিকটা বুঝি**
 
-   ![ARP request and ARP reply packets between Host A and Host B, showing sender and target MAC and IP fields](images/computer-networks-arp-request-reply-packets.webp)
-   *Figure: ARP request (target MAC still unknown, all zeros) and ARP reply (carries the missing MAC). Source: GeeksforGeeks.*
+   একই network-এর ভেতরে data যায় **frame** নামের মোড়কে। Frame-এর গায়ে লিখতে হয় প্রাপকের **MAC address**, মানে network card-এর hardware ঠিকানা। কিন্তু আমরা সাধারণত জানি শুধু **IP address**।
 
-   **Why the other options are wrong:**
-   - **(a)** Finding an IP address from a name is the job of **DNS**, not ARP.
-   - **(b)** The default gateway's IP is set by hand or given by **DHCP**.
-   - **(c)** MAC → IP is the reverse direction; that is **RARP**.
+   তাই frame পাঠানোর আগে একটি প্রশ্ন করতেই হয়: "এই IP-র MAC কত?" প্রশ্নটি করে ARP (Address Resolution Protocol)।
 
-   **Remember for the exam:**
+   ![PC-A সবাইকে জিজ্ঞেস করে 192.168.1.20 কার; শুধু PC-C নিজের MAC address জানিয়ে উত্তর দেয়](images/computer-networks-arp-ask-reply-0100.svg)
+   *প্রশ্নে আছে IP address, উত্তরে আসছে MAC address।*
 
-   | Protocol | Converts | Note |
-   |---|---|---|
-   | ARP | IP → MAC | request is broadcast, reply is unicast |
-   | RARP | MAC → IP | old; replaced by BOOTP/DHCP |
-   | Inverse ARP | DLCI → IP | used in Frame Relay |
-   | Proxy ARP | router answers ARP for a host on another network | |
-   | DNS | domain name → IP | |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - ARP works between the network layer and the data link layer (often called a layer 2.5 protocol).
+   এই প্রশ্নের আসল পরীক্ষা **দিক** নিয়ে। (c) আর (d)-তে একই দুটি শব্দ, শুধু দিক উল্টো:
+
+   - ধাপ ১: কী **জানা** আছে? IP address।
+   - ধাপ ২: কী **খুঁজছি**? MAC address।
+   - ধাপ ৩: "Finding the MAC address that corresponds to an IP address" ঠিক এটাই বলে। তাই (d)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - a. নাম থেকে IP address বের করা DNS-এর কাজ।
+   - b. Default gateway (বাইরে যাওয়ার router)-এর IP address হাতে বসানো হয়, অথবা DHCP দেয়।
+   - c. এটি উল্টো দিক: MAC থেকে IP। এই কাজ করত **RARP**। তাড়াহুড়ায় এটি বেছে নেওয়াই সবচেয়ে সাধারণ ভুল।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **A**RP: IP দিয়ে শুরু, MAC-এ শেষ। **R**ARP: R মানে Reverse, দিক উল্টো।
+   - ARP Request যায় **broadcast**, ARP Reply আসে **unicast**।
+   - অন্য network-এর কাউকে পাঠাতে ARP দিয়ে বের করা হয় **default gateway**-র MAC, শেষ প্রাপকের নয়।
+   - উত্তর কিছু সময় **ARP cache**-এ জমা থাকে, বারবার জিজ্ঞেস করতে হয় না।
+   - ARP কাজ করে Network Layer আর Data Link Layer-এর মাঝখানে। অনেকে একে মজা করে Layer 2.5 বলেন।
 
    </blockquote>
    </details>
@@ -6241,19 +6285,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Advanced Research Project Agency Network.** ARPANET means *Advanced Research Projects Agency Network*, the network built by ARPA of the US Department of Defense.
+   **সঠিক উত্তর: (c) Advanced Research Project Agency Network।** নামটি এসেছে যে সংস্থা এটি বানিয়েছিল তার নাম থেকে, আর সংস্থা মানে Agency।
 
-   ARPA (now called DARPA) funded the project from 1966. The first message was sent on 29 October 1969 from UCLA to SRI, and by December 1969 four sites were linked: UCLA, SRI, UC Santa Barbara and the University of Utah. ARPANET was the first wide-area network to use **packet switching**, where data is cut into small packets that travel on their own. On 1 January 1983 it switched from the old NCP protocol to **TCP/IP**, which is why it is called the ancestor of today's internet.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **(a) Automatic**, **(b) Programmed Auto** and **(d) Authorized** are made-up words. The "A" before "Network" stands for **Agency**.
+   **ARPA** (Advanced Research Projects Agency) ছিল আমেরিকার প্রতিরক্ষা বিভাগের একটি গবেষণা সংস্থা। এখন তার নাম DARPA। এই সংস্থার টাকায় বিশ্ববিদ্যালয়ের computer-গুলো জোড়া লাগানোর জন্য যে network তৈরি হয়, সেটিই **ARPANET**। আজকের internet-এর শুরু এখান থেকেই।
 
-   **Remember for the exam:**
-   - ARPANET started: 1969 (4 nodes). Funded by: US Department of Defense (ARPA/DARPA).
-   - TCP/IP adopted on ARPANET: 1 January 1983 (often called the birth of the internet).
-   - NSFNET (National Science Foundation Network) linked in from 1986; ARPANET was shut down in 1990.
-   - First message: "LO" (the system crashed while typing "LOGIN").
-   - Father of the internet: Vint Cerf (with Bob Kahn, designers of TCP/IP).
+   **মনে রাখার সহজ উপায়**
+
+   ARPANET = **ARPA** + **NET**। তাই শুধু ARPA মনে রাখলেই চলে:
+
+   | অক্ষর | শব্দ |
+   |---|---|
+   | A | Advanced |
+   | R | Research |
+   | P | Projects |
+   | A | **Agency** |
+   | NET | Network |
+
+   চারটি অপশনের তফাত শুধু শেষের A-তে। গবেষণা চালায় একটি **Agency**, এটুকু মনে থাকলেই উত্তর পাওয়া যায়। আসল নামে "Projects" (s সহ), অপশনে ছাপা "Project"।
+
+   ছোট্ট গল্প: ২৯ অক্টোবর ১৯৬৯, UCLA থেকে SRI-তে প্রথম বার্তা যাচ্ছিল "LOGIN"। "LO" যেতেই system বন্ধ হয়ে যায়। তাই network-এর প্রথম বার্তা হলো "LO"।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - a. "Automatic" বানানো। A মানে Agency।
+   - b. "Programmed Auto" দুটিই ভুল শব্দ। P মানে Projects।
+   - d. "Authorized" শুনতে সরকারি লাগে, কিন্তু নামে নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - শুরু: **1969**, চারটি জায়গা নিয়ে: UCLA, SRI, UC Santa Barbara, University of Utah।
+   - ARPANET **packet switching** ব্যবহার করত, মানে data ছোট ছোট packet-এ ভাগ করে পাঠানো।
+   - ১ জানুয়ারি **1983**: পুরোনো NCP ছেড়ে **TCP/IP** চালু।
+   - **1990**: ARPANET বন্ধ হয়।
+   - TCP/IP-র দুই নকশাকার: Vint Cerf ও Bob Kahn।
 
    </blockquote>
    </details>
@@ -6270,25 +6336,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) All of these.** A computer can reach the internet through a phone-line (dial-up) modem, through DSL, or through a cable modem.
+   **সঠিক উত্তর: (D) All of these।** Telephone line-এর modem, DSL আর cable modem, তিনটি দিয়েই computer-কে Internet-এ যুক্ত করা যায়।
 
-   A **modem** (modulator–demodulator) turns the computer's digital bits into a signal the line can carry, and back again. The three options are three kinds of wired internet access:
-   - **Phone-line (dial-up) modem** – uses an ordinary telephone line; very slow, at most 56 kbps, and the phone is busy while online.
-   - **DSL (Digital Subscriber Line)** – also uses the telephone copper line, but on higher frequencies, so voice and data work together and speed is much higher.
-   - **Cable modem** – uses the coaxial cable of the cable TV network.
+   **আগে বেসিকটা বুঝি**
 
-   Since all three are real ways to connect, "All of these" is correct. ("Phase-line" in the option is a printing error for "phone-line".)
+   বাসা পর্যন্ত Internet আনতে একটি তার বা বেতার পথ লাগে। নতুন তার টানার বদলে শুরুতে বাসায় আগে থেকে থাকা তারই কাজে লাগানো হয়েছিল: টেলিফোনের তার আর cable TV-র তার।
 
-   **Remember for the exam:**
+   এই তারে computer-এর data পাঠাতে লাগে **modem**। এটি computer-এর 0 ও 1-কে তারে চলার মতো signal বানায়, আর ওপাশ থেকে আসা signal-কে আবার 0 ও 1 বানায়।
 
-   | Access type | Medium | Typical point |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   | উপায় | কোন তার | কেমন |
    |---|---|---|
-   | Dial-up | telephone line | max 56 kbps, line busy while online |
-   | ISDN | telephone line (digital) | 64/128 kbps (BRI) |
-   | ADSL | telephone line | download faster than upload (asymmetric) |
-   | Cable modem | coaxial TV cable | bandwidth shared with neighbours |
-   | FTTH | optical fibre | highest speed |
-   | Wi-Fi / 4G / 5G | radio | wireless access |
+   | Phone-line (dial-up) modem | টেলিফোনের তার | খুব ধীর, সর্বোচ্চ 56 kbps; Internet চালালে ফোন ব্যস্ত |
+   | DSL | একই টেলিফোনের তার | অনেক দ্রুত; ফোন আর Internet একসঙ্গে চলে |
+   | Cable modem | cable TV-র coaxial তার | দ্রুত; এলাকার অনেকে মিলে bandwidth ভাগ করে |
+
+   - ধাপ ১: তিনটিই Internet-এ যুক্ত হওয়ার আসল উপায়।
+   - ধাপ ২: তাই একটি নয়, উত্তর **All of these**।
+
+   অপশন A-তে ছাপা "Phase-line"। এটি ছাপার ভুল, হবে **Phone-line**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A), B), C) প্রতিটি সত্যি, কিন্তু একা কোনোটিই পুরো উত্তর নয়। যেকোনো দুটি ঠিক বলে চিনতে পারলেই বুঝবেন উত্তর "All of these"।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Modem** = **mo**dulator + **dem**odulator।
+   - **DSL** = Digital Subscriber Line। কথা আর data আলাদা frequency-তে যায়, তাই ফোন ব্যস্ত হয় না।
+   - **ADSL**-এ A মানে Asymmetric: download-এর গতি upload-এর চেয়ে বেশি।
+   - **ISDN**-এও টেলিফোনের তার লাগে, গতি 128 kbps পর্যন্ত।
+   - এখন সবচেয়ে দ্রুত সংযোগ optical fiber দিয়ে; বাসা পর্যন্ত fiber এলে বলে **FTTH**।
 
    </blockquote>
    </details>
@@ -6305,21 +6384,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) ARPANET.** ARPANET, which went live in 1969, is called the first computer network and the starting point of the internet.
+   **সঠিক উত্তর: (D) ARPANET।** 1969 সালে চালু হওয়া ARPANET-কেই প্রথম computer network ও Internet-এর পূর্বপুরুষ ধরা হয়।
 
-   ARPANET (Advanced Research Projects Agency Network) was funded by the US Department of Defense. It first linked four sites (UCLA, SRI, UC Santa Barbara and the University of Utah) in 1969. It was the first wide-area network to use **packet switching**, where data is broken into small packets that travel separately and are joined again at the end.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **CNNET** – not a known historic network; a distractor.
-   - **NSFNET** – the National Science Foundation Network came later (1985–86) and became the internet's backbone after ARPANET.
-   - **ASPANET** – a misspelling distractor; the real name is ARPANET.
+   **Network** মানে কয়েকটি computer এমনভাবে জোড়া, যাতে তারা data আদান-প্রদান করতে পারে। ষাটের দশকে computer ছিল ঘরের সমান বড় আর খুব দামি। এক বিশ্ববিদ্যালয়ের গবেষক যেন অন্যটির computer ব্যবহার করতে পারেন, সেই চিন্তা থেকে আমেরিকার প্রতিরক্ষা বিভাগের সংস্থা **ARPA** এই network-এর খরচ দেয়।
 
-   **Remember for the exam:**
-   - ARPANET: 1969, US DoD, first packet-switched network.
-   - TCP/IP replaced NCP on ARPANET on 1 January 1983.
-   - NSFNET: 1986 backbone; ARPANET closed in 1990.
-   - World Wide Web: invented by Tim Berners-Lee in 1989 at CERN.
-   - First message on ARPANET: "LO" (part of "LOGIN").
+   এর নতুনত্ব ছিল **packet switching**: বড় data-কে ছোট টুকরো করে আলাদা আলাদা পাঠানো, ওপাশে আবার জোড়া লাগানো। আজকের Internet-ও এভাবেই চলে।
+
+   **মনে রাখার সহজ উপায়**
+
+   সময়ের ক্রমটি মনে রাখুন:
+
+   | সাল | কী হলো |
+   |---|---|
+   | **1969** | ARPANET চালু, চারটি জায়গা নিয়ে |
+   | 1983 | ARPANET-এ TCP/IP চালু |
+   | 1980-র দশকের মাঝামাঝি | NSFNET আসে, পরে ARPANET-এর জায়গা নেয় |
+   | 1989 | Tim Berners-Lee-র World Wide Web-এর প্রস্তাব |
+   | 1990 | ARPANET বন্ধ |
+
+   তালিকার সবার উপরে **ARPANET**, তাই সেটিই প্রথম।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A) CNNET নামে পরিচিত কোনো ঐতিহাসিক network নেই।
+   - B) NSFNET সত্যিকারের network (National Science Foundation-এর), কিন্তু এসেছে ARPANET-এর অনেক পরে।
+   - C) ASPANET শুধু বানানের ফাঁদ: R-এর জায়গায় S। তাড়াহুড়ায় পড়লে D-এর মতোই লাগে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ARPANET = Advanced Research Projects Agency Network।
+   - প্রথম চার জায়গা: UCLA, SRI, UC Santa Barbara, University of Utah।
+   - প্রথম বার্তা "LO", ২৯ অক্টোবর 1969।
+   - **Internet** আর **World Wide Web** এক নয়। Internet হলো network; web হলো তার উপর চলা page ও link-এর ব্যবস্থা।
 
    </blockquote>
    </details>
@@ -6336,32 +6434,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) CSMA/CD.** Classic Ethernet, the main wired LAN technology on the internet, uses CSMA/CD to share the medium.
+   **সঠিক উত্তর: (a) CSMA/CD।** তার দিয়ে জোড়া প্রচলিত network, মানে Ethernet, এই নিয়মেই ঠিক করে কে কখন data পাঠাবে।
 
-   **CSMA/CD** means *Carrier Sense Multiple Access with Collision Detection*. "Media access" means the rule that decides which station may use the shared cable at a given time.
-   - **Carrier sense** – a station listens first and sends only if the cable is idle.
-   - **Multiple access** – many stations share the same cable.
-   - **Collision detection** – while sending, it keeps listening. If two stations send together, their signals crash (a *collision*). Both stop, send a short *jam signal*, wait a random time (binary exponential backoff) and try again.
+   **আগে বেসিকটা বুঝি**
 
-   ![Timing diagram of CSMA/CD showing stations A and C transmitting, a collision in the middle, and both detecting it and aborting](images/computer-networks-csma-cd-collision-detection.webp)
-   *Figure: CSMA/CD – both senders detect the collision and stop. Source: GeeksforGeeks.*
+   **Media access** মানে তার বা বাতাসের মতো একটি পথ সবাই মিলে ব্যবহার করলে কে কখন পাঠাবে, তার নিয়ম। পুরোনো Ethernet-এ সব computer একই cable-এ যুক্ত থাকত। দুজন একসঙ্গে পাঠালে signal মিশে নষ্ট হতো। এর নাম **collision**।
 
-   **Why the other options are wrong:**
-   - **(b) CSMA/CA** – *Collision Avoidance*; used by wireless LANs (Wi-Fi, IEEE 802.11), because a radio cannot listen while it sends.
-   - **(c) Polling** – a controlled-access method where a primary station asks each station in turn; not used by Ethernet.
-   - **(d) None** – wrong because CSMA/CD is correct.
+   একটি ঘরে সবাই গল্প করছে, ভাবুন। ভদ্র মানুষ কী করে? আগে শোনে কেউ কথা বলছে কি না। দুজন একসঙ্গে শুরু করলে দুজনেই থামে, একটু পরে আবার বলে। **CSMA/CD** ঠিক এটাই:
 
-   **Remember for the exam:**
+   | অংশ | মানে |
+   |---|---|
+   | Carrier Sense | পাঠানোর আগে শোনা, cable ফাঁকা কি না |
+   | Multiple Access | অনেকে একই cable ব্যবহার করে |
+   | Collision Detection | পাঠানোর সময়ও শুনে সংঘর্ষ ধরা |
 
-   | Method | Used in | Key idea |
-   |---|---|---|
-   | CSMA/CD | Ethernet, IEEE 802.3 | detect collision, jam, back off |
-   | CSMA/CA | Wi-Fi, IEEE 802.11 | avoid collision using RTS/CTS and waiting |
-   | Token passing | Token Ring (802.5) | only the token holder sends |
-   | Polling | primary/secondary links | primary asks each station |
-   | ALOHA | early radio networks | send anytime; pure 18.4%, slotted 36.8% efficiency |
+   ![CSMA/CD-র ধাপ: শোনা, পাঠানো, collision হলে থেমে jam signal, এলোমেলো সময় অপেক্ষা, আবার চেষ্টা](images/computer-networks-csma-cd-steps-0128.svg)
+   *লাল তীরটি দেখুন: collision হলে তবেই থামা ও আবার চেষ্টা।*
 
-   - Modern full-duplex switched Ethernet has no collisions, so CSMA/CD is kept only for compatibility.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে "ইন্টারনেট" শব্দটি আছে। CSMA/CD আসলে **Ethernet**-এর পদ্ধতি, তাই এখানে Ethernet বোঝানো হয়েছে বলেই ধরতে হয়।
+   - ধাপ ২: Ethernet-এর (IEEE 802.3) পদ্ধতি **CSMA/CD**। উত্তর (a)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) CSMA/CA-তে CA মানে Collision **Avoidance**, সংঘর্ষ এড়ানো। এটি **Wi-Fi**-তে লাগে, কারণ বেতারে পাঠাতে পাঠাতে সংঘর্ষ ধরা কঠিন।
+   - (c) Polling-এ একটি প্রধান device সবাইকে পালা করে জিজ্ঞেস করে, "কিছু পাঠাবে?" Ethernet-এ এমন কেউ নেই।
+   - (d) সঠিক উত্তর (a)-তে আছে, তাই None নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **CD = তার (Ethernet, 802.3)**, **CA = বেতার (Wi-Fi, 802.11)**।
+   - Collision-এর পর অপেক্ষার নিয়ম: **binary exponential backoff**। বারবার collision হলে অপেক্ষার সীমা বাড়ে।
+   - আজকের switch দেওয়া full-duplex Ethernet-এ collision হয় না, তাই CSMA/CD কাজে লাগে না।
+   - Token Ring (802.5)-এ যার হাতে token, শুধু সে পাঠায়।
+   - ALOHA-র সর্বোচ্চ দক্ষতা: pure 18.4%, slotted 36.8%।
 
    </blockquote>
    </details>
@@ -6378,27 +6485,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) ARP.** ARP (Address Resolution Protocol) finds the MAC address that belongs to a known IP address on the local network.
+   **সঠিক উত্তর: (C) ARP।** IP address দিলে তার MAC address এনে দেয় ARP (Address Resolution Protocol)।
 
-   To send a packet on a LAN, the computer must put the receiver's **MAC address** (the 48-bit hardware address) in the frame. It knows only the IP address, so it broadcasts an **ARP request** – "Who has this IP?" – to all devices. The owner answers with a unicast **ARP reply** holding its MAC address, and the sender saves the pair in its **ARP cache** for later use.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **RIP** (Routing Information Protocol) – a distance-vector routing protocol that uses hop count (max 15).
-   - **BGP** (Border Gateway Protocol) – the path-vector routing protocol between autonomous systems on the internet.
-   - **TCP** (Transmission Control Protocol) – a reliable, connection-oriented transport protocol; it does no address mapping.
+   - **IP address** = network-এ device-এর ঠিকানা, যেমন `192.168.1.20`। নতুন network-এ গেলে বদলায়।
+   - **MAC address** = network card-এর নিজস্ব 48 bit-এর ঠিকানা, যেমন `00:1A:2B:3C:4D:5E`।
 
-   **Remember for the exam:**
+   দূরের পথ পাড়ি দিতে লাগে IP address। কিন্তু একই LAN-এর ভেতরে শেষ হাতবদল হয় MAC address দেখে। তাই IP জেনে MAC বের করার একটি উপায় লাগে।
 
-   | Protocol | Mapping |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ARP-এর কথোপকথনটি এমন:
+
+   | কে | কী বলে | কাকে |
+   |---|---|---|
+   | PC-A | "192.168.1.20 কার? MAC জানান।" | সবাইকে (broadcast) |
+   | PC-C | "আমার। MAC হলো 00:1A:2B:3C:4D:5E।" | শুধু PC-A-কে (unicast) |
+
+   - ধাপ ১: হাতে ছিল IP address, পাওয়া গেল MAC address। প্রশ্নে ঠিক এটাই চাওয়া।
+   - ধাপ ২: PC-A জোড়াটি **ARP cache**-এ রেখে দেয়, যাতে একটু পরে আবার জিজ্ঞেস করতে না হয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A) RIP (Routing Information Protocol) router-কে পথ বাছতে সাহায্য করে। এটি দেখে পথে কয়টি router পড়ে; সর্বোচ্চ 15।
+   - B) BGP (Border Gateway Protocol)-ও পথ বাছার protocol, তবে বড় বড় প্রতিষ্ঠানের network-এর মধ্যে।
+   - D) TCP data নির্ভুলভাবে পৌঁছানো নিশ্চিত করে। ঠিকানা খোঁজা এর কাজ নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Protocol | কী করে |
    |---|---|
-   | ARP | IP → MAC |
-   | RARP | MAC → IP |
-   | DNS | domain name → IP |
-   | DHCP | gives a host its IP address automatically |
-   | NAT | private IP ↔ public IP |
+   | ARP | IP থেকে MAC |
+   | RARP | MAC থেকে IP (এখন অচল) |
+   | DNS | নাম থেকে IP |
+   | DHCP | device-কে IP দেয় |
+   | NAT | private IP আর public IP বদলাবদলি করে |
 
-   - ARP request: broadcast. ARP reply: unicast.
-   - `arp -a` shows the ARP cache on Windows.
+   - প্রশ্নটি বাংলায় বা ইংরেজিতে বারবার আসে। শুধু দেখুন কোনটি **জানা** আর কোনটি **চাওয়া**।
+   - Windows-এ `arp -a` লিখলে জমা থাকা জোড়াগুলো দেখা যায়।
+   - IPv6-এ ARP-এর জায়গায় **NDP**।
 
    </blockquote>
    </details>
@@ -6415,33 +6541,51 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) TCP.** TCP sets up every connection with a *three-way handshake* before any data is sent.
+   **সঠিক উত্তর: (a) TCP।** Data পাঠানোর আগে TCP দুই পক্ষের মধ্যে তিন ধাপের একটি পরিচয়পর্ব সেরে নেয়। একেই handshake বলে।
 
-   **Handshaking** means two sides exchange control messages to agree to talk before real data moves. TCP (Transmission Control Protocol) is **connection-oriented**, so it does this in three steps:
-   - **SYN** – the client sends a segment with the SYN flag and its starting sequence number `x`.
-   - **SYN-ACK** – the server answers with its own SYN (sequence `y`) and ACK = `x + 1`.
-   - **ACK** – the client sends ACK = `y + 1`. Now both sides are in the ESTABLISHED state.
+   **আগে বেসিকটা বুঝি**
 
-   ![TCP three-way handshake between Host P and Host Q: SYN seq=x, then SYN with seq=y and ACK=x+1, then ACK=y+1](images/computer-networks-tcp-three-way-handshake.webp)
-   *Figure: TCP three-way handshake. Source: GeeksforGeeks.*
+   **Handshake** মানে হাত মেলানো। আসল কথা শুরুর আগে দুজন নিশ্চিত হয়, দুজনেই প্রস্তুত।
 
-   **Why the other options are wrong:**
-   - **(b) UDP** – connectionless; it just sends datagrams with no setup.
-   - **(c) ARP** – a simple request/reply for finding a MAC address; it has no connection.
-   - **(d) Both A and B** – wrong because UDP has no handshake.
+   ফোন করলে যেমন হয়: "শুনতে পাচ্ছেন?", "পাচ্ছি, আপনি আমাকে পাচ্ছেন?", "হ্যাঁ, পাচ্ছি।" তারপর আসল কথা।
 
-   **Remember for the exam:**
+   যে protocol আগে এভাবে সংযোগ তৈরি করে, তাকে বলে **connection-oriented**। যে সরাসরি পাঠিয়ে দেয়, সে **connectionless**।
 
-   | Point | TCP | UDP |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ![TCP three-way handshake: client SYN পাঠায়, server SYN-ACK দেয়, client ACK দেয়, তারপর data](images/computer-networks-tcp-handshake-0309.svg)
+   *উপর থেকে নিচে তিনটি তীর, তারপর data।*
+
+   দুই পক্ষ নিজের data-র গোনা শুরু করার একটি সংখ্যা (**sequence number**) জানায়। ধরি client-এরটি 100, server-এরটি 500:
+
+   | ধাপ | কে পাঠায় | কী পাঠায় |
    |---|---|---|
-   | Connection | connection-oriented (3-way handshake) | connectionless |
-   | Reliability | ACKs, retransmission, ordering | none |
-   | Flow/congestion control | yes (sliding window) | no |
-   | Header size | 20–60 bytes | 8 bytes |
-   | Used by | HTTP, FTP, SMTP, SSH | DNS, DHCP, SNMP, VoIP, streaming |
+   | ১. SYN | client | seq = 100 |
+   | ২. SYN-ACK | server | seq = 500, ack = 101 |
+   | ৩. ACK | client | ack = 501 |
 
-   - Connection release uses FIN and ACK (normally four segments).
-   - A SYN flood attack abuses the handshake by sending many SYNs and never the final ACK.
+   `ack = 101` মানে "100 পেয়েছি, এবার 101 চাই"। তাই প্রতিবার 1 বেশি।
+
+   এই পর্ব আছে শুধু **TCP**-তে, তাই উত্তর (a)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - b) UDP connectionless। জিজ্ঞেস না করেই packet পাঠিয়ে দেয়, তাই দ্রুত।
+   - c) ARP-এ একটি প্রশ্ন আর একটি উত্তর আছে বটে, কিন্তু তা দিয়ে connection তৈরি হয় না। এটি শুধু MAC address খোঁজে।
+   - d) এখানে A হলো TCP আর B হলো UDP। UDP-তে handshake নেই, তাই দুটি একসঙ্গে ঠিক হয় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | | TCP | UDP |
+   |---|---|---|
+   | Connection | আগে তৈরি করে | করে না |
+   | হারালে | আবার পাঠায় | পাঠায় না |
+   | Header | 20 থেকে 60 byte | 8 byte |
+   | ব্যবহার | HTTP, FTP, SMTP, SSH | DNS, DHCP, VoIP |
+
+   - ক্রম: **SYN, SYN-ACK, ACK**। এর নাম **three-way handshake**।
+   - Connection বন্ধ করতে লাগে **FIN** ও ACK, সাধারণত চার ধাপে।
+   - অনেক SYN পাঠিয়ে শেষ ACK না দেওয়ার আক্রমণ: **SYN flood**।
 
    </blockquote>
    </details>
