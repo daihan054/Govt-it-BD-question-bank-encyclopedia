@@ -5304,43 +5304,55 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) / * + -.** In C, division `/` and multiplication `*` have higher precedence than addition `+` and subtraction `-`, so the hierarchy is `/ *` first, then `+ -`.
+   **সঠিক উত্তর: (A) /*+-।** C আগে ভাগ (`/`) আর গুণ (`*`) করে, তারপর যোগ (`+`) আর বিয়োগ (`-`)।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   *Operator precedence* decides which operator is applied first when an expression has several operators. C puts the arithmetic operators in two levels:
+   - **Operator** মানে যে চিহ্ন কোনো কাজ করায়, যেমন `+` যোগ করায়।
+   - একটি হিসাবে কয়েকটি operator থাকলে কে আগে কাজ করবে, সেই ক্রমের নাম **precedence**। প্রশ্নে "hierarchy" বলতে এটাই বোঝানো হয়েছে।
 
-   - Higher level: `*`, `/`, `%` (multiply, divide, remainder).
-   - Lower level: `+`, `-` (add, subtract).
+   ধরুন লেখা আছে `10 + 20 * 30`। বাম থেকে ডানে সোজা হিসাব করলে হয় 30 * 30 = 900। কিন্তু C আগে গুণ করে: 20 * 30 = 600, তারপর 10 + 600 = **610**। কারণ `*`-এর precedence `+`-এর চেয়ে বেশি।
 
-   Operators on the **same** level are evaluated by *associativity*. For arithmetic operators it is **left to right**. So `/` and `*` are really equal; whichever comes first from the left is done first. The textbook answer writes them as `/ * + -`.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Example: `20 / 4 * 2 + 3 - 1` → `5 * 2 + 3 - 1` → `10 + 3 - 1` → `12`.
+   Arithmetic operator-এর স্তর মাত্র দুটি:
 
-   ![Diagram showing 10 + 20 * 30: multiplication is done first giving 10 + 600, then addition gives 610](images/c-programming-operator-precedence-table.webp)
-   *Figure: Higher-precedence `*` is evaluated before `+`. Source: GeeksforGeeks.*
+   | স্তর | Operator |
+   |---|---|
+   | উপরের (আগে হয়) | `*` `/` `%` |
+   | নিচের (পরে হয়) | `+` `-` |
 
-   **Why the other options are wrong**
+   - ধাপ ১: `/` আর `*` দুটিই উপরের স্তরে, তাই এ দুটি সামনে থাকবে।
+   - ধাপ ২: `+` আর `-` নিচের স্তরে, তাই পেছনে।
+   - ধাপ ৩: এই ক্রমে লেখা আছে `/ * + -`, অর্থাৎ option A।
 
-   - B) `* - / +` puts `-` above `/`, but `-` has lower precedence than `/`.
-   - C) `+ - / *` puts the low-level operators first, which is the reverse of C's rule.
-   - D) The printed option D is the same text as A; it repeats the correct order (a printing error in the source), so A is taken as the key.
+   একই স্তরের দুটি operator পাশাপাশি এলে বাম থেকে ডানে কাজ হয়। যেমন `20 / 4 * 2 + 3 - 1` = `5 * 2 + 3 - 1` = `10 + 3 - 1` = 12।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Level (high → low) | Operators | Associativity |
-   |---|---|---|
-   | Postfix | `()` `[]` `->` `.` `++` `--` | left to right |
-   | Unary | `!` `~` `++` `--` `-` `*` `&` `sizeof` (type) | right to left |
-   | Multiplicative | `*` `/` `%` | left to right |
-   | Additive | `+` `-` | left to right |
-   | Shift | `<<` `>>` | left to right |
-   | Relational | `<` `<=` `>` `>=` | left to right |
-   | Equality | `==` `!=` | left to right |
-   | Logical | `&&` then `||` | left to right |
-   | Conditional | `?:` | right to left |
-   | Assignment | `=` `+=` `-=` ... | right to left |
-   | Comma | `,` | left to right |
+   - (B) `*-/+`: এখানে `-` রাখা হয়েছে `/`-এর আগে, যা উল্টো।
+   - (C) `+-/*`: পুরো ক্রমটাই উল্টো, যোগ-বিয়োগ আগে চলে এসেছে।
+   - (D) ছাপায় A আর D হুবহু এক, এটি প্রশ্নপত্রের মুদ্রণ ভুল। ক্রমটি ঠিক, তবে answer key-তে A দেওয়া।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   উঁচু থেকে নিচু precedence:
+
+   | Operator | একই স্তরে কোন দিক থেকে |
+   |---|---|
+   | `()` `[]` `->` `.` | বাম থেকে ডান |
+   | Unary: `!` `~` `++` `--` `sizeof` | ডান থেকে বাম |
+   | `*` `/` `%` | বাম থেকে ডান |
+   | `+` `-` | বাম থেকে ডান |
+   | `<<` `>>` | বাম থেকে ডান |
+   | `<` `<=` `>` `>=` | বাম থেকে ডান |
+   | `==` `!=` | বাম থেকে ডান |
+   | `&&`, তার নিচে OR (দুটি খাড়া দাগ) | বাম থেকে ডান |
+   | `?:` | ডান থেকে বাম |
+   | `=` `+=` `-=` | ডান থেকে বাম |
+   | `,` | বাম থেকে ডান |
+
+   - Bracket `()` দিলে ভেতরের হিসাব আগে হয়: `(10 + 20) * 30` = 900।
 
    </blockquote>
    </details>
