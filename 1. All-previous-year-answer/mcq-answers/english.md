@@ -5384,18 +5384,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) Making.** The correct *collocation* is **"make progress"**. A collocation is a pair of words that native speakers always use together; you cannot freely swap in a synonym. So "we are *making* progress" is correct, while "doing/taking/having progress" sounds wrong.
+   **সঠিক উত্তর: (গ) Making।** ইংরেজিতে "উন্নতি করা" বলতে *make progress* বলা হয়, *progress*-এর সঙ্গে *make* জোড়া বাঁধে।
 
-   English has many fixed verb + noun pairs with *make* and *do*. As a rough guide, *make* is used for creating or producing a result (make progress, make a decision, make a mistake), and *do* is used for tasks, work and duties (do homework, do your best, do business). "Progress" is a result you build step by step, so it goes with *make*.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **(ক) Taking** – "take" collocates with words like *a step, a break, part, care* – not "progress".
-   - **(খ) Having** – "have" goes with *a rest, a bath, a meal, fun*.
-   - **(ঘ) Doing** – "do" goes with *work, a job, homework, research*; "do progress" is not used.
+   বাংলায় আমরা বলি "চা খাওয়া", "চা পান করা", কিন্তু "চা গেলা" বলি না। কোন শব্দের পাশে কোন শব্দ মানায়, তা অভ্যাসে ঠিক হয়ে গেছে। ইংরেজিতেও এমন জোড়া আছে, নাম **collocation**।
 
-   **Remember for the exam**
+   বাংলায় প্রায় সবকিছুতেই "করা" চলে: কাজ করা, ভুল করা, উন্নতি করা। ইংরেজিতে এই "করা" দুই ভাগ হয়ে যায়:
 
-   | make + | do + |
+   - ***make***: কিছু তৈরি হয় বা ফল আসে। *make a mistake* (ভুল করা), *make a decision* (সিদ্ধান্ত নেওয়া)।
+   - ***do***: কোনো কাজ বা দায়িত্ব পালন। *do homework* (বাড়ির কাজ করা), *do your duty* (দায়িত্ব পালন করা)।
+
+   এটি মোটামুটি ধারণা দেয়, সব জায়গায় খাটে না। তাই জোড়াগুলো মুখস্থ রাখাই নিরাপদ।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: ফাঁকের পরে আছে *progress* (অগ্রগতি)।
+   - ধাপ ২: এর জোড়া verb হলো *make*।
+   - ধাপ ৩: আগে *are* আছে, তাই *-ing* রূপ লাগবে: *we are **making** progress* (আমরা এগোচ্ছি)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) *Taking*: *take* বসে *a break* (বিরতি), *part* (অংশ), *care* (যত্ন)-এর সঙ্গে।
+   - (খ) *Having*: *have* বসে *a rest, a meal, fun*-এর সঙ্গে।
+   - (ঘ) *Doing*: বাংলা "উন্নতি করা" থেকে সরাসরি অনুবাদ করলে এই ভুলটা হয়। *do progress* বলা হয় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | *make* + | *do* + |
    |---|---|
    | progress | homework |
    | a decision | your duty |
@@ -5404,6 +5420,8 @@
    | a profit / loss | research |
    | a promise | a favour |
    | money | your best |
+
+   - *progress* (noun) গোনা যায় না, তাই আগে *a* বসে না: *make progress*, *make good progress*।
 
    </blockquote>
    </details>
@@ -5420,20 +5438,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) put up with.** The poet had to *endure* or *tolerate* a great deal of suffering while living in poverty, and "put up with" means exactly that: to accept something unpleasant without complaining.
+   **সঠিক উত্তর: (b) put up with।** *put up with* মানে "সহ্য করা", আর কষ্ট (*suffering*) মানুষ সহ্যই করে।
 
-   Oxford Learner's Dictionary gives "tolerate" as the synonym of "put up with". The object here, "a great deal of suffering", is something bad that one has to bear, which is the typical use of this phrasal verb.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **(a) see through** – means to recognise a trick or a lie ("I saw through his plan"), or to support someone until a difficult time is over. It does not fit "suffering" as an object here.
-   - **(c) pass by** – means to go past a place or person, or (of time) to go by; it does not mean to endure.
-   - **(d) full back** – not a phrasal verb at all (a "full-back" is a defensive player in football). The paper probably meant "fall back", which means to retreat.
+   বাক্যটির অর্থ: "দারিদ্র্যের মধ্যে থাকার সময় কবিকে অনেক কষ্ট ____ হয়েছিল।" ফাঁকে "সহ্য করতে" বসলেই অর্থ পূর্ণ হয়।
 
-   **Remember for the exam**
-   - put up with = tolerate = endure = bear = stand.
-   - go through = experience something difficult ("He went through a lot of pain") – also a good fit in similar questions.
-   - fall back = retreat; fall back on = use as a reserve.
-   - see through = not be fooled by; see off = say goodbye at a station/airport.
+   অপশনগুলো **phrasal verb**। Phrasal verb মানে একটি verb-এর সঙ্গে *up, by, through*-এর মতো ছোট শব্দ জুড়ে একেবারে নতুন অর্থ। *put* মানে "রাখা", কিন্তু *put up with* মানে "সহ্য করা"। তাই আলাদা আলাদা শব্দের অর্থ দেখে এগুলো বোঝা যায় না, পুরোটা একসঙ্গে শিখতে হয়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: ফাঁকের পরে কী আছে? *a great deal of suffering* (অনেক কষ্ট)।
+   - ধাপ ২: কষ্টের সঙ্গে কোন অর্থ মানায়? সহ্য করা।
+   - ধাপ ৩: Oxford dictionary-তে *put up with* হলো বিরক্তিকর বা অপ্রিয় কিছু অভিযোগ না করে মেনে নেওয়া, সমার্থক *tolerate*। এটিই বসবে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *see through*: কারও চালাকি ধরে ফেলা (*I saw through his trick*), অথবা কোনো কাজ শেষ পর্যন্ত চালিয়ে যাওয়া।
+   - (c) *pass by*: পাশ দিয়ে চলে যাওয়া।
+   - (d) *full back*: এটি phrasal verb নয়। সম্ভবত *fall back* (পিছু হটা) ছাপতে গিয়ে ভুল হয়েছে। সেটিও এখানে মানায় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - *put up with* = *tolerate* = *endure* = *bear* = *stand* (সহ্য করা)।
+   - *put* দিয়ে আরও: *put off* (পিছিয়ে দেওয়া), *put out* (আগুন নেভানো), *put on* (পরা)।
+   - *go through* = কষ্টের সময় পার করা: *He went through a lot of pain.*
+   - *fall back* = পিছু হটা, *fall back on* = বিপদে কোনো কিছুর ওপর ভরসা করা।
 
    </blockquote>
    </details>
@@ -5450,20 +5480,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d)** – the option that means "you should avoid bad company". "Fight shy of" means to avoid, and "evil company" here means bad companions, not a business firm.
+   **সঠিক উত্তর: (d) তোমার বাজে সঙ্গ এড়িয়ে চলা উচিত।** *fight shy of* মানে "এড়িয়ে চলা", আর *evil company* মানে "খারাপ সঙ্গ"।
 
-   **"Fight shy of"** is an idiom meaning to avoid something or someone because you are unwilling or cautious. Merriam-Webster defines it as "to avoid facing or meeting", and Dictionary.com gives "to keep away from; avoid". It has nothing to do with real fighting. The word **company** has two meanings: (1) a business firm, and (2) the people you spend time with – your friends or companions. In a moral sentence like this one, "evil company" means bad friends. So the sentence advises: stay away from bad companions.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **(a)** – it does say "stay away", but it translates "company" as a business organisation, which is the wrong meaning here.
-   - **(b)** – it translates "fight" literally as "quarrel/fight with" and "company" as an organisation; both are wrong.
-   - **(c)** – it keeps the right sense of "bad people" but translates "fight shy of" literally as "fight with", which reverses the meaning.
+   বাক্যটিতে দুটি ফাঁদ আছে।
 
-   **Remember for the exam**
-   - fight shy of = avoid, keep away from.
-   - keep company with = spend time with; part company = separate.
-   - "A man is known by the company he keeps" – company = friends.
-   - Similar idioms: *give a wide berth to* (avoid), *steer clear of* (avoid), *keep at arm's length* (keep distance).
+   - **ফাঁদ ১: *fight shy of*।** দেখে মনে হয় মারামারির কথা। আসলে এটি **idiom**, মানে এমন শব্দগুচ্ছ যার অর্থ শব্দ ধরে ধরে বোঝা যায় না। Merriam-Webster-এ এর অর্থ কারও বা কিছুর মুখোমুখি হওয়া এড়ানো। মনে রাখার সূত্র হলো *shy*: লাজুক মানুষ সামনে আসতে চায় না, দূরে থাকে।
+   - **ফাঁদ ২: *company*।** এর দুটি অর্থ: (১) ব্যবসা প্রতিষ্ঠান, (২) সঙ্গ, মানে যাদের সঙ্গে মেশা হয়। উপদেশের বাক্যে *evil company* বললে দ্বিতীয় অর্থটাই হয়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: *You should* = তোমার উচিত।
+   - ধাপ ২: *fight shy of* = এড়িয়ে চলা।
+   - ধাপ ৩: *an evil company* = বাজে সঙ্গ।
+   - ফল: তোমার বাজে সঙ্গ এড়িয়ে চলা উচিত।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) "দূরে থাকা" ঠিক আছে, কিন্তু *company*-কে "সংস্থা" ধরা হয়েছে।
+   - (b) দুটি ফাঁদেই পা পড়েছে: *fight*-কে মারামারি আর *company*-কে সংস্থা ধরা হয়েছে।
+   - (c) "বাজে লোক" মোটামুটি ঠিক, কিন্তু মারামারি করা তো এড়িয়ে চলার উল্টো।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - *fight shy of* = *avoid* = *steer clear of* (এড়িয়ে চলা)।
+   - *keep at arm's length* = একটু দূরত্ব রেখে চলা।
+   - *A man is known by the company he keeps* = সঙ্গ দেখে মানুষ চেনা যায়।
+   - অনুবাদের প্রশ্নে কোনো অপশন শব্দ ধরে ধরে হুবহু অনুবাদ মনে হলে সাবধান, ভেতরে idiom থাকতে পারে।
 
    </blockquote>
    </details>
@@ -5480,26 +5524,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) digression.** A *digression* is a part of a speech or piece of writing that moves away from the main subject (theme) for a while, before coming back to it.
+   **সঠিক উত্তর: (b) digression।** বক্তৃতা বা লেখার মূল বিষয় ছেড়ে কিছুক্ষণের জন্য অন্য কথায় চলে যাওয়াকে বলে digression।
 
-   The verb is *digress* (to wander from the main topic), from the Latin *digredi*, "to step aside". Wikipedia describes a digression as a section of a composition or speech that marks a temporary shift of subject. Speakers often signal the return with "But I digress." Writers sometimes digress on purpose, to give background or tell a story, but too much digression breaks the unity of the theme.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **(a) pomposity** – using grand, showy, self-important language. It is about style, not about leaving the topic.
-   - **(c) exaggeration** – making something seem bigger, better or worse than it really is (also called *hyperbole*).
-   - **(d) anti-climax** – a sudden drop from something serious or important to something trivial, which disappoints or amuses; e.g. "He lost his family, his house and his umbrella."
+   *Theme* মানে মূল বিষয়। ধরুন, একজন বক্তা কৃষি নিয়ে বলছেন। হঠাৎ তিনি নিজের ছোটবেলার মাছ ধরার গল্প শুরু করলেন, পাঁচ মিনিট পর আবার কৃষিতে ফিরলেন। মাঝের ওই গল্পটুকুই **digression**।
 
-   **Remember for the exam**
+   শব্দটির verb হলো *digress*। এটি এসেছে Latin *digredi* থেকে: *dis-* (আলাদা) + *gradi* (পা ফেলা)। মানে "পথ ছেড়ে পাশে পা ফেলা"। ছবিটা মনে রাখলে অর্থও মনে থাকবে।
 
-   | Term | Meaning |
+   Digression সব সময় দোষ নয়। গল্প বা পটভূমি বলার জন্য লেখক ইচ্ছা করেও এমন করেন।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নের মূল কথা *breaks the theme*, মানে মূল বিষয়ের ধারা ভেঙে দেয়।
+   - ধাপ ২: বিষয় থেকে সরে যাওয়ার নাম *digression*।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *pomposity*: নিজেকে বড় দেখাতে ভারী ভারী শব্দে কথা বলা। এটা বলার ধরন, বিষয় ছাড়ার কথা নয়।
+   - (c) *exaggeration*: বাড়িয়ে বলা।
+   - (d) *anti-climax*: বড় কিছুর আশা জাগিয়ে হঠাৎ তুচ্ছ কিছুতে নেমে আসা। যেমন *He lost his family, his house and his umbrella.*
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | শব্দ | অর্থ |
    |---|---|
-   | digression | moving away from the main topic |
-   | climax | arrangement rising to the strongest point |
-   | anti-climax | sudden fall from important to trivial |
-   | hyperbole | deliberate exaggeration |
-   | verbosity / prolixity | using too many words |
-   | pomposity | self-important, showy language |
-   | coherence | ideas logically connected |
+   | digression | মূল বিষয় থেকে সরে যাওয়া |
+   | climax | ধাপে ধাপে সবচেয়ে জোরালো জায়গায় ওঠা |
+   | anti-climax | গুরুত্বপূর্ণ থেকে হঠাৎ তুচ্ছে নামা |
+   | hyperbole | ইচ্ছা করে বাড়িয়ে বলা |
+   | verbosity | দরকারের বেশি শব্দ খরচ |
+   | coherence | কথাগুলোর মধ্যে যুক্তির মিল থাকা |
+
+   - মূল কথায় ফেরার সময় বক্তারা বলেন *But I digress* (যাক, অন্য কথায় চলে যাচ্ছি)।
 
    </blockquote>
    </details>
@@ -5516,27 +5573,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) simile.** A simile compares two unlike things openly, using the word *like* or *as* (the question's "like on as" is a typo for "like or as").
+   **সঠিক উত্তর: (b) simile।** *like* বা *as* শব্দ দিয়ে দুটি আলাদা জিনিসের তুলনা করলে তাকে simile বলে।
 
-   A *figure of speech* is a way of using words beyond their plain meaning to make writing more vivid. In a simile the comparison is stated clearly with a linking word: *"She is as brave as a lion"*, *"He runs like the wind."* A person and a lion are very different things, but the word *as* joins them on one shared quality — bravery.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   বাংলায় আমরা বলি "সে সিংহের **মতো** সাহসী"। মানুষ আর সিংহ একেবারে আলাদা, কিন্তু একটি গুণে মিল আছে: সাহস। "মতো" শব্দটি তুলনাটা খোলাখুলি দেখিয়ে দেয়।
 
-   - (a) metaphor — also compares unlike things, but *without* "like" or "as". It says one thing *is* the other: *"He is a lion in battle."*
-   - (c) alliteration — repeats the same first consonant sound in nearby words: *"Sally sells sea shells."*
-   - (d) personification — gives human qualities to a non-human thing: *"The wind whispered."*
+   ইংরেজিতে এই "মতো"-র কাজ করে *like* ও *as*:
 
-   **Remember for the exam**
+   - *He runs **like** the wind.* (সে বাতাসের মতো দৌড়ায়।)
+   - *She is **as** brave **as** a lion.* (সে সিংহের মতো সাহসী।)
 
-   | Figure of speech | Key mark | Example |
+   কথাকে সুন্দর বা জোরালো করার এমন কৌশলের নাম **figure of speech** (অলংকার)। Simile তারই একটি।
+
+   প্রশ্নে *like on as* ছাপা আছে। এটি ছাপার ভুল, হবে *like or as*।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: *comparison of unlike things* = দুটি আলাদা জিনিসের তুলনা। Simile ও metaphor দুটোই এই কাজ করে।
+   - ধাপ ২: *using the words like or as*: এই শর্তটি শুধু simile-তে মেলে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *metaphor*: এটিও তুলনা, তবে *like/as* ছাড়া। সরাসরি বলে একটি জিনিস আরেকটি: *He **is** a lion in battle.*
+   - (c) *alliteration*: কাছাকাছি শব্দের শুরুতে একই ধ্বনি বারবার আসা: *Peter Piper picked...*
+   - (d) *personification*: মানুষ নয় এমন কিছুকে মানুষের গুণ দেওয়া: *The moon smiled.*
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Figure of speech | চেনার চিহ্ন | উদাহরণ |
    |---|---|---|
-   | Simile | uses *like* / *as* | as cool as a cucumber |
-   | Metaphor | direct comparison, no *like/as* | Life is a journey. |
-   | Personification | human action for a thing | The sun smiled at us. |
-   | Alliteration | same first sound repeated | Peter Piper picked peppers |
-   | Hyperbole | deliberate exaggeration | I have told you a million times. |
-   | Onomatopoeia | word copies a sound | buzz, hiss, bang |
-   | Oxymoron | two opposite words together | bitter-sweet, open secret |
+   | Simile | *like / as* আছে | cheeks like roses |
+   | Metaphor | *like / as* নেই | Life is a journey. |
+   | Personification | জড় বস্তু মানুষের কাজ করে | The sun smiled at us. |
+   | Alliteration | শুরুর ধ্বনি একই | Sally sells sea shells |
+   | Hyperbole | অনেক বাড়িয়ে বলা | I told you a million times. |
+   | Onomatopoeia | আওয়াজের নকল শব্দ | hiss, bang |
+   | Oxymoron | পাশাপাশি দুটি উল্টো শব্দ | cruel kindness |
 
    </blockquote>
    </details>
@@ -5553,28 +5626,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Syntax.** Syntax is the part of grammar that studies how words are put together to form phrases and sentences.
+   **সঠিক উত্তর: (c) Syntax।** শব্দ সাজিয়ে কীভাবে sentence তৈরি হয়, সেটা নিয়ে কাজ করে Syntax।
 
-   The word comes from the Greek *syntaxis*, meaning "arrangement together". Syntax gives the rules of word order and sentence structure. For example, it explains why English says *"She reads books"* (subject + verb + object) and not *"Reads books she"*.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   ভাষাকে একটা বাড়ির মতো ভাবুন। ইট কীভাবে তৈরি হয়, সেটা এক প্রশ্ন। ইট সাজিয়ে দেয়াল কীভাবে ওঠে, সেটা আরেক প্রশ্ন। ভাষায় ইট হলো শব্দ, দেয়াল হলো sentence।
 
-   - (a) Morphology — studies the structure of single *words*: roots, prefixes and suffixes (*un + happy + ness*).
-   - (b) Etymology — studies the origin and history of words.
-   - (d) Semantics — studies the *meaning* of words and sentences, not how they are built.
+   - শব্দ কীভাবে গড়ে ওঠে: **Morphology**
+   - শব্দ সাজিয়ে sentence কীভাবে হয়: **Syntax**
 
-   **Remember for the exam**
+   Syntax শব্দটি Greek থেকে এসেছে: *syn* (একসঙ্গে) + *taxis* (সাজানো)। অর্থাৎ "একসঙ্গে সাজানো"।
 
-   | Branch | What it studies |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে আছে *formation of sentences*, মানে sentence গঠন।
+   - ধাপ ২: ইংরেজিতে *She reads books* ঠিক, কিন্তু *Reads books she* ভুল। শব্দ তিনটি একই, গোলমাল শুধু সাজানোয়। এই সাজানোর নিয়মই syntax।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *Morphology*: একটি শব্দের ভেতরের গঠন দেখে, যেমন *un + happy + ness*।
+   - (b) *Etymology*: শব্দ কোথা থেকে এল, তার ইতিহাস।
+   - (d) *Semantics*: শব্দ ও sentence-এর অর্থ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | শাখা | কী নিয়ে কাজ |
    |---|---|
-   | Phonetics | speech sounds as physical sounds |
-   | Phonology | the sound system and sound patterns of a language |
-   | Morphology | how words are formed |
-   | Syntax | how sentences are formed |
-   | Semantics | meaning |
-   | Pragmatics | meaning in context (what the speaker intends) |
-   | Etymology | origin and history of words |
-   | Lexicography | writing dictionaries |
+   | Phonetics | মুখের ধ্বনি কীভাবে তৈরি হয় ও শোনা যায় |
+   | Phonology | একটি ভাষায় ধ্বনিগুলোর নিয়ম |
+   | Morphology | শব্দের গঠন |
+   | Syntax | sentence-এর গঠন |
+   | Semantics | অর্থ |
+   | Pragmatics | পরিস্থিতি অনুযায়ী অর্থ |
+   | Etymology | শব্দের উৎস ও ইতিহাস |
+
+   - Programming-এও একই কথা: *syntax error* মানে লেখার সাজানোয় ভুল, অর্থের ভুল নয়।
 
    </blockquote>
    </details>
@@ -5591,28 +5677,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) up.** The phrasal verb *look up* means to search for a piece of information in a dictionary, a book or a database: *"Look up the word in the dictionary."*
+   **সঠিক উত্তর: (b) up।** অভিধানে কোনো শব্দ খুঁজে দেখাকে ইংরেজিতে বলে *look up*।
 
-   A *phrasal verb* is a verb plus a small word (called a *particle*, such as *up*, *in*, *at*) that together give a new meaning. *Look up* a word = find it and read its meaning. Because the particle can move, *"Look the word up"* is also correct.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   *look* মানে "তাকানো"। কিন্তু এর সঙ্গে ছোট একটি শব্দ জুড়লে অর্থ বদলে যায়। *verb + ছোট শব্দ* মিলে নতুন অর্থ হলে তাকে **phrasal verb** বলে।
 
-   - (a) look in — pay a short visit: *"I'll look in on her tomorrow."*
-   - (c) look into — investigate: *"The police will look into the matter."*
-   - (d) look at — turn your eyes toward something; it does not mean "search in a dictionary".
+   *look up* মানে ওপরে তাকানোও হতে পারে। তবে *dictionary, phone number, website*-এর কথা থাকলে এর অর্থ "বই বা তালিকা থেকে তথ্য খুঁজে বের করা"।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Phrasal verb | Meaning |
+   - ধাপ ১: সূত্র হলো *the word in the dictionary* (অভিধানে শব্দটি)।
+   - ধাপ ২: অভিধানে শব্দ নিয়ে আমরা কী করি? অর্থ খুঁজি। এর phrasal verb *look up*।
+   - ফল: *Look **up** the word in the dictionary.*
+
+   *up* শব্দটির পরেও বসতে পারে: *Look the word **up***। তবে *it* থাকলে মাঝেই বসে: *Look it up*।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *look in*: অল্প সময়ের জন্য কারও কাছে যাওয়া: *I'll look in on you later.*
+   - (c) *look into*: তদন্ত করা বা খতিয়ে দেখা: *The police will look into the matter.*
+   - (d) *look at*: কোনো কিছুর দিকে তাকানো। এতে "খুঁজে বের করা" বোঝায় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Phrasal verb | অর্থ |
    |---|---|
-   | look after | take care of |
-   | look for | try to find something lost |
-   | look forward to | wait eagerly for |
-   | look down upon | think someone is inferior |
-   | look up to | respect, admire |
-   | look over | examine quickly |
-   | look out | be careful |
-   | look up (intransitive) | improve: *Things are looking up.* |
+   | look after | দেখাশোনা করা |
+   | look for | খোঁজা (হারানো কিছু) |
+   | look into | তদন্ত করা |
+   | look up | অভিধান বা তালিকায় খোঁজা |
+   | look up to | শ্রদ্ধা করা |
+   | look down on / upon | ছোট করে দেখা |
+   | look forward to | আগ্রহ নিয়ে অপেক্ষা করা |
+   | look out | সাবধান হওয়া |
+
+   - *look forward to*-এর পরে *V-ing* বসে: *I look forward to **meeting** you.*
 
    </blockquote>
    </details>
@@ -5629,24 +5729,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) means.** The fixed pattern is *a means of doing something* — a way or tool used to reach a goal: *"Cutting back on benefits has been used as a means of increasing profit margin."*
+   **সঠিক উত্তর: (a) means।** *a means of doing something* মানে "কিছু করার উপায়", আর বাক্যে ঠিক এই অর্থটাই দরকার।
 
-   The noun *means* (a method or instrument for getting a result) looks plural, but it takes *a* when it refers to one way: *a means of transport*, *a means to an end*. It is followed by *of* + an *-ing* form, which is exactly what this sentence needs. "Used as a means of ..." is the natural English collocation (a *collocation* is a word combination that native speakers commonly use).
+   **আগে বেসিকটা বুঝি**
 
-   The book key prints (d), but "a program of increasing profit margin" is not natural English.
+   বাক্যটির অর্থ: "কর্মীদের সুবিধা কমানোকে মুনাফার হার বাড়ানোর ____ হিসেবে ব্যবহার করা হয়েছে।"
 
-   **Why the other options are wrong**
+   - *cutting back on* = কমিয়ে আনা
+   - *benefits* = বেতনের বাইরে কর্মীদের বাড়তি সুবিধা
+   - *profit margin* = মুনাফার হার
 
-   - (b) policy — a policy is an official plan or rule; cutting benefits is the *tool*, not the plan, so "used as a policy of increasing" sounds wrong.
-   - (c) method — "a method of" is grammatical, but "used as a means of" is the standard, more idiomatic phrase, and exam keys choose *means*.
-   - (d) program — a program is a set of planned activities; "a program of increasing profit margin" is unnatural.
+   এখানে *means* হলো noun, অর্থ **উপায়** বা মাধ্যম। *mean* verb ("অর্থ হওয়া")-এর সঙ্গে গুলিয়ে ফেলবেন না। শেষে *s* আছে বলে plural মনে হয়, কিন্তু একটি উপায় বোঝাতেও *means*-ই লেখা হয়: ***a** means of communication* (যোগাযোগের একটি মাধ্যম)।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - *means* has the same form in singular and plural: *a means* / *several means*.
-   - *by means of* = by using; *by all means* = certainly; *by no means* = not at all.
-   - *a person of means* = a rich person; *live within your means* = do not spend more than you earn.
-   - *The end justifies the means* = a good result excuses the method used.
+   - ধাপ ১: লক্ষ্য কী? মুনাফার হার বাড়ানো।
+   - ধাপ ২: সুবিধা কমানো হলো সেই লক্ষ্যে পৌঁছানোর উপায়।
+   - ধাপ ৩: ফাঁকের আগে *used as a*, পরে *of increasing*। *used as **a means of** + V-ing* ইংরেজির খুব চেনা গঠন।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) *policy*: প্রতিষ্ঠানের ঠিক করা নীতি। সুবিধা কমানো এখানে লক্ষ্যে পৌঁছানোর উপায়, আর *a policy of increasing* বললে বাড়ানোটাই নীতি হয়ে যায়।
+   - (c) *method*: অর্থে সবচেয়ে কাছাকাছি, ব্যাকরণেও চলে। তবে *method* বলতে ধাপে ধাপে কাজ করার পদ্ধতি বোঝায়, আর *used as a ... of*-এর সঙ্গে *means*-ই বেশি স্বাভাবিক।
+   - (d) *program*: পরিকল্পিত অনেক কাজের সমষ্টি। বইটির উত্তরে (d) ছাপা আছে, কিন্তু *a program of increasing profit margin* স্বাভাবিক ইংরেজি নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - *a means*, *several means*: singular ও plural একই রূপ।
+   - *a means to an end* = লক্ষ্যে পৌঁছানোর উপায় মাত্র, নিজে লক্ষ্য নয়।
+   - *by means of* = মাধ্যমে, *by all means* = অবশ্যই, *by no means* = কোনোভাবেই না।
+   - *means*-এর আরেক অর্থ টাকা-পয়সা: *a man of means* = ধনী মানুষ।
 
    </blockquote>
    </details>
@@ -5663,21 +5775,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) complicated.** The sentence uses the parallel pattern *"the more ..., the more ..."*, so the blank must match *convoluted* (twisted and hard to follow): a novice thinks a complicated structure shows complicated ideas.
+   **সঠিক উত্তর: (a) complicated।** বাক্যে বলা হয়েছে গঠন হলো চিন্তার আয়না, তাই গঠন যত জটিল, ভাবনাও তত **জটিল** হওয়ার কথা।
 
-   Read the clue words. The colon explains the misconception: sentence structure *mirrors* (copies exactly) thought. If structure is a mirror of thought, then a convoluted structure must reflect ideas that are just as complex. The word that keeps this "same direction" meaning is *complicated*, a near-synonym of *convoluted*.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   কঠিন শব্দগুলো আগে দেখি:
 
-   - (b) engaged — means busy or involved; it has no link to how complex a structure is.
-   - (c) essential — means necessary; a twisted structure does not "mirror" necessity.
-   - (d) fanciful — means imaginative or unrealistic; it is not the quality a convoluted structure would copy.
+   - *misconception* = ভুল ধারণা
+   - *novice writers* = নতুন লেখক
+   - *mirrors* = আয়নার মতো হুবহু দেখায়
+   - *convoluted* = প্যাঁচানো, জটিল
 
-   **Remember for the exam**
+   পুরো অর্থ: "নতুন লেখকদের একটি ভুল ধারণা হলো, বাক্যের গঠন চিন্তাকে আয়নার মতো দেখায়: গঠন যত প্যাঁচানো, ভাবনা তত ____।"
 
-   - Sentence-completion tip: look for the signal word. *mirrors, likewise, similarly, and*, or a colon → the blank goes in the **same** direction as the clue. *but, although, yet, however* → the **opposite** direction.
-   - "The + comparative ..., the + comparative" shows two things changing together: *The harder you work, the better you do.*
-   - *convoluted* = complicated, intricate, tortuous. Antonyms: simple, lucid, straightforward.
+   *The more ..., the more ...* মানে "যত ..., তত ..."। একটি বাড়লে অন্যটিও বাড়ে: *The more you read, the more you learn.*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: সূত্র শব্দ *mirrors*। আয়নায় যা সামনে থাকে, তা-ই দেখা যায়। তাই দুই পাশে একই গুণ থাকবে।
+   - ধাপ ২: এক পাশে আছে *convoluted* (জটিল)।
+   - ধাপ ৩: অন্য পাশেও "জটিল" অর্থের শব্দ চাই। সেটি *complicated*।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) *engaged*: ব্যস্ত বা জড়িত। জটিলতার সঙ্গে সম্পর্ক নেই।
+   - (c) *essential*: অত্যন্ত দরকারি। প্যাঁচানো বাক্য দেখে ভাবনা দরকারি, এমন বোঝায় না।
+   - (d) *fanciful*: কল্পনাময়, বাস্তব থেকে দূরে। *convoluted*-এর সঙ্গে অর্থ মেলে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ফাঁকা ঘরের প্রশ্নে আগে সূত্র শব্দ খুঁজুন। *mirrors, similarly, and* বা colon ( : ) থাকলে ফাঁকের অর্থ **একই দিকে** যায়।
+   - *but, although, yet, however* থাকলে অর্থ **উল্টো দিকে** যায়।
+   - *convoluted*-এর সমার্থক: *complicated, intricate, involved, tortuous*। বিপরীত: *simple, straightforward*।
+   - গঠন: *The + comparative ..., the + comparative*: *The harder you work, the better you do.*
 
    </blockquote>
    </details>
@@ -5696,47 +5826,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) noun.** In this sentence *elders* means "people who are older than us", and it is the object of the preposition *for*, so it works as a **noun**.
+   **সঠিক উত্তর: (খ) noun।** এখানে *elders* মানে "গুরুজনেরা", অর্থাৎ মানুষের নাম। নাম বোঝালে শব্দটি noun।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   A **noun** is a word that names a person, place, thing or idea. The word *elder* can be an adjective (*my elder brother*), but in this sentence three clues show it is a noun:
+   বাক্যটির অর্থ: "আজকাল ছেলেমেয়েদের গুরুজনদের প্রতি কোনো শ্রদ্ধা নেই।"
 
-   - It has the **plural ending -s**. Adjectives in English never take a plural *-s* (we say *good boys*, not *goods boys*).
-   - It comes after the **possessive** *their*. A possessive (*my, your, their*) is followed by a noun: *their house, their elders*.
-   - It is the **object of the preposition** *for*. The object of a preposition is always a noun or a pronoun: *respect for teachers*, *respect for them*, *respect for their elders*.
+   **Noun** মানে মানুষ, জিনিস, জায়গা বা ভাবের নাম। **Adjective** মানে এমন শব্দ, যা noun কেমন তা বলে।
 
-   The meaning also helps: *respect for their elders* = respect for older people. *Elders* names people, so it is a noun. Dictionaries list this exact use: *elders* (usually plural, with a possessive) = people older than oneself, as in *Respect your elders.*
+   একই শব্দ বাক্যভেদে আলাদা কাজ করতে পারে, *elder*-ও তাই:
 
-   **Why the other options are wrong**
+   - *my **elder** brother* (বড় ভাই): *brother* কেমন, তা বলছে। তাই adjective।
+   - *respect your **elders*** (গুরুজনদের শ্রদ্ধা করো): নিজেই মানুষ বোঝাচ্ছে। তাই noun।
 
-   - **(ক) verb**: *elders* shows no action or state. The verb of the sentence is *have*.
-   - **(গ) pronoun**: a pronoun stands in place of a noun (*he, they, them, their*). *Their* in this sentence is the pronoun (possessive); *elders* is the naming word itself.
-   - **(ঘ) adjective**: an adjective describes a noun (*elder sister*). Here there is no noun after *elders* for it to describe, and adjectives cannot take *-s*.
+   তাই শব্দের চেহারা নয়, বাক্যে তার **কাজ** দেখতে হয়।
 
-   **Remember for the exam: elder vs older**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Word | Part of speech | Use | Example |
-   |---|---|---|---|
-   | elder | adjective | only before a noun, mostly for family | my elder son |
-   | older | adjective | normal comparative, can take *than* | He is older than me. |
-   | elder(s) | noun | older people; senior members of a group | the village elders, respect your elders |
-   | eldest | adjective | superlative, family members | my eldest daughter |
-   | oldest | adjective | normal superlative | the oldest building in Dhaka |
+   *for their elders* অংশে তিনটি প্রমাণ আছে:
 
-   - *Elder* is never followed by *than*: *He is elder than me* is wrong; *He is older than me* is right.
-   - *Elder* is not used after *be*: *My brother is elder* is wrong; *My brother is older* is right.
-   - *Elder statesman* = an old, respected politician whose advice is valued.
+   - ধাপ ১: শেষে plural-এর *-s* আছে। ইংরেজি adjective-এ *-s* বসে না (*goods boys* হয় না)।
+   - ধাপ ২: আগে *their* আছে। *my, your, their*-এর পরে যার কথা বলা হয়, সেটি noun: *their house, their elders*।
+   - ধাপ ৩: এটি preposition *for*-এর object। Preposition-এর object হয় noun বা pronoun।
 
-   **Same word, different parts of speech**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   Always check the word's **job** in the sentence, not its look:
+   - (ক) *verb*: বাক্যের verb হলো *have*।
+   - (গ) *pronoun*: pronoun বসে noun-এর বদলে, যেমন *they, them*। *elders* কারও বদলে বসেনি।
+   - (ঘ) *adjective*: সবচেয়ে বড় ফাঁদ। *elder* adjective হতে হলে পরে একটি noun লাগত, যেমন *elder sister*। এখানে পরে noun নেই।
 
-   - *Light* : *Switch on the **light*** (noun) / *a **light** bag* (adjective) / ***Light** the lamp* (verb).
-   - *Fast* : *He runs **fast*** (adverb) / *a **fast** train* (adjective) / *Muslims **fast** in Ramadan* (verb) / *a long **fast*** (noun).
-   - *Down* : *Come **down*** (adverb) / ***down** the hill* (preposition) / *to **down** a plane* (verb).
-   - *The* + adjective = plural noun for a group: *the poor, the rich, the old, the young, the elderly.* *The rich should help the poor.*
-   - *Round* can be noun, adjective, verb, adverb and preposition.
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | শব্দ | ব্যবহার | উদাহরণ |
+   |---|---|---|
+   | elder / eldest | মানুষের জন্য, সাধারণত পরিবারে | my elder son |
+   | older / oldest | মানুষ ও বস্তু দুটোই | the oldest building |
+   | elders (noun) | গুরুজনেরা | the village elders |
+
+   - *elder*-এর পরে *than* বসে না। *He is **older than** me* ঠিক, *elder than me* ভুল।
+   - *be* verb-এর পরেও *elder* বসে না: *My brother is **older**.*
+   - *the + adjective* দিয়েও একদল মানুষ বোঝায়: *the poor* (গরিবেরা), *the rich* (ধনীরা)।
 
    </blockquote>
    </details>
@@ -5753,21 +5882,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) adjective.** The underlined word is *hereditary*. It comes after the linking verb *is* and describes the subject *Depression*, so it is an **adjective**.
+   **সঠিক উত্তর: (গ) adjective।** *hereditary* শব্দটি *Depression* কেমন রোগ তা বলছে, আর "কেমন" বোঝানো শব্দ হলো adjective।
 
-   An **adjective** describes a noun or pronoun. It can stand before the noun (*a hereditary disease*) or after a **linking verb** such as *be, seem, become, look* (*Depression is hereditary*). An adjective in the second position is called a **predicative adjective**. *Hereditary* means "passed from parents to children through genes".
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
+   প্রশ্নে underline হারিয়ে গেছে। উত্তর দেখে বোঝা যায়, দাগ দেওয়া শব্দটি ছিল *hereditary*।
 
-   - **(ক) noun** — *hereditary* does not name a thing here; the noun is *Depression*. (The noun forms are *heredity* and *heritage*.)
-   - **(খ) adverb** — an adverb modifies a verb, adjective or another adverb. In this sentence the adverb is *often*, which modifies *hereditary*.
-   - **(ঘ) verb** — the verb is *is*; *hereditary* shows no action.
+   - *Depression* = বিষণ্নতা (রোগ)
+   - *hereditary* = বংশগত, মানে বাবা-মায়ের genes থেকে সন্তানে আসে
+   - *often* = প্রায়ই
 
-   **Remember for the exam:**
+   **Adjective** কোনো noun বা pronoun কেমন, তা বলে। এটি দুই জায়গায় বসতে পারে:
 
-   - Common adjective endings: *-ary* (hereditary, ordinary), *-ous* (famous), *-ful* (useful), *-ive* (active), *-able/-ible* (capable), *-al* (natural), *-ic* (basic).
-   - After *be, seem, become, look, feel, sound, taste* we use an **adjective**, not an adverb: *She looks happy* (not *happily*).
-   - Word family: *heredity* (noun), *hereditary* (adjective), *inherit* (verb), *inheritance* (noun).
+   - Noun-এর আগে: *a **hereditary** disease* (একটি বংশগত রোগ)
+   - *is, seem, become*-এর মতো verb-এর পরে: *Depression is **hereditary**.*
+
+   এই ধরনের verb subject-কে তার বর্ণনার সঙ্গে জুড়ে দেয়, তাই এদের নাম **linking verb**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Verb কোনটি? *is*, একটি linking verb।
+   - ধাপ ২: *is*-এর পরে *hereditary* কাকে বোঝাচ্ছে? Subject *Depression*-কে।
+   - ধাপ ৩: *Depression* noun, আর noun-কে বর্ণনা করে adjective।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) *noun*: বাক্যে noun হলো *Depression*। *hereditary*-র noun রূপ *heredity* (বংশগতি)।
+   - (খ) *adverb*: এখানে adverb হলো *often*। সেটিতে দাগ থাকলে এই উত্তর হতো।
+   - (ঘ) *verb*: verb হলো *is*।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - শব্দ পরিবার: *heredity* (noun), *hereditary* (adjective), *inherit* (verb), *inheritance* (noun)।
+   - Adjective-এর চেনা শেষাংশ: *-ary* (ordinary), *-ous* (famous), *-ful* (useful), *-ive* (active), *-able* (capable), *-ic* (basic)।
+   - *be, seem, become, look, feel, sound, taste*-এর পরে বর্ণনা দিতে adjective বসে, adverb নয়: *She looks **happy*** (*happily* নয়)।
 
    </blockquote>
    </details>
@@ -5784,28 +5932,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) adverb.** The underlined word in this exam question is *rather*. It modifies the adjective *disagreeable* and tells us "to what degree", so it is an **adverb of degree**.
+   **সঠিক উত্তর: (ঘ) adverb।** দাগ দেওয়া শব্দটি *rather* ধরলে, এটি বলছে লোকটি **কতটা** বিরক্তিকর। "কতটা" বোঝানো শব্দ adverb।
 
-   An **adverb** modifies a verb, an adjective or another adverb. Words like *rather, very, quite, fairly, too, extremely* go in front of an adjective to make its meaning stronger or weaker. These are called **adverbs of degree**. In *a rather disagreeable man*, *rather* means "fairly / somewhat", and it describes how disagreeable the man is.
+   **আগে বেসিকটা বুঝি**
 
-   Note: the printed question does not show the underline. If the underlined word were *disagreeable*, the answer would be **adjective**, because it describes the noun *man*. The given key (adverb) fits *rather*.
+   বাক্যটির অর্থ: "করিম বেশ বিরক্তিকর একজন মানুষ।"
 
-   **Why the other options are wrong:**
+   - *man* = মানুষ (noun)
+   - *disagreeable* = বিরক্তিকর, অপ্রিয় স্বভাবের (*man* কেমন, তাই adjective)
+   - *rather* = বেশ, কিছুটা (*disagreeable* কতটা)
 
-   - **(ক) noun** — *rather* does not name anything; the noun is *man*.
-   - **(খ) verb** — the verb of the sentence is *is*.
-   - **(গ) adjective** — an adjective describes a noun; *rather* does not describe *man* directly, it describes *disagreeable*.
+   **Adverb** তিন ধরনের শব্দ সম্পর্কে বাড়তি খবর দেয়: verb, adjective, বা আরেকটি adverb। যে adverb "কতটা" বলে, তার নাম **adverb of degree**। যেমন *very, quite, fairly, rather, too*।
 
-   **Remember for the exam:**
+   প্রশ্নে underline ছাপা হয়নি। উত্তর *adverb* দেওয়া আছে, তাই দাগটি *rather*-এর নিচে ছিল বলেই ধরা যায়।
 
-   | Word | Usual job | Example |
-   |---|---|---|
-   | very, quite, rather, fairly, too | adverb of degree (before adj/adv) | a *rather* long day |
-   | disagreeable, pleasant, kind | adjective | a *disagreeable* man |
-   | rather than | conjunction-like phrase | tea *rather than* coffee |
-   | would rather | prefer | I *would rather* stay home. |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - *fairly* is used with positive ideas, *rather* often with negative or surprising ones: *fairly good*, *rather bad*.
+   - ধাপ ১: *rather* কোন শব্দের সঙ্গে যুক্ত? ঠিক পরের *disagreeable*-এর সঙ্গে।
+   - ধাপ ২: *disagreeable* হলো adjective।
+   - ধাপ ৩: Adjective-এর মাত্রা বোঝায় adverb। তাই *rather* adverb।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) *noun*: noun হলো *Karim* ও *man*।
+   - (খ) *verb*: verb হলো *is*।
+   - (গ) *adjective*: *rather* সরাসরি *man*-কে বোঝায় না। তবে দাগটি *disagreeable*-এর নিচে থাকলে উত্তর হতো এটাই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - সূত্র: *very / rather / quite* + adjective + noun। প্রথমটি adverb, দ্বিতীয়টি adjective।
+   - *rather* প্রায়ই অপ্রিয় বা অবাক করা কথায় বসে (*rather cold*), *fairly* বসে ভালো কথায় (*fairly good*)। এটি কড়া নিয়ম নয়, *rather good*-ও হয়।
+   - *rather than* = বদলে: *tea **rather than** coffee*।
+   - *would rather* = বেশি পছন্দ করা: *I **would rather** stay home.*
 
    </blockquote>
    </details>
@@ -5822,31 +5980,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) me.** *Between* is a **preposition**, and a pronoun that follows a preposition must be in the **objective case**, so the correct phrase is *between you and **me***.
+   **সঠিক উত্তর: (b) me।** *between* একটি preposition, আর preposition-এর পরে *I* নয়, *me* বসে।
 
-   English personal pronouns change form by their job in the sentence:
+   **আগে বেসিকটা বুঝি**
 
-   - **Subjective case** (doer of the action): *I, we, he, she, they*
-   - **Objective case** (receiver, or after a preposition): *me, us, him, her, them*
+   বাংলায় "আমি" শব্দটি কাজভেদে "আমাকে" বা "আমার" হয়ে যায়। ইংরেজিতেও pronoun এভাবে রূপ বদলায়:
 
-   Both *you* and the second pronoun are objects of *between*, so the second one must be *me*. A quick test: replace the pair with one pronoun — *between us* is right, *between we* is wrong, so *between you and me* is right.
+   | কাজ | রূপ |
+   |---|---|
+   | কাজটি করে (subject) | I, we, he, she, they |
+   | কাজটি যার ওপর হয়, বা preposition-এর পরে (object) | me, us, him, her, them |
+   | মালিকানা | mine, ours, his, hers, theirs |
+   | নিজে / নিজেকে | myself, ourselves, himself |
 
-   **Why the other options are wrong:**
+   **Preposition** হলো *in, on, for, with, between*-এর মতো ছোট শব্দ, যা noun বা pronoun-কে বাক্যের সঙ্গে জোড়ে। এর পরে object রূপ বসে: *for **me**, with **him***।
 
-   - **(a) I** — subjective case; *between you and I* is a common mistake (hypercorrection) and is wrong in standard English.
-   - **(c) mine** — possessive pronoun (= "my thing"); it does not fit the meaning.
-   - **(d) myself** — reflexive pronoun; it is used only when the subject *I* is also the object (*I hurt myself*).
+   *Between you and me* মানে "কথাটা তোমার আর আমার মধ্যেই থাক"।
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Case | Pronouns | Example |
-   |---|---|---|
-   | Subjective | I, we, he, she, they | *He and I* went home. |
-   | Objective | me, us, him, her, them | He invited *him and me*. |
-   | Possessive | mine, ours, his, hers, theirs | The book is *mine*. |
-   | Reflexive | myself, ourselves, himself | I did it *myself*. |
+   - ধাপ ১: *between*-এর পরে দুজন আছে: *you* আর ফাঁকের জন।
+   - ধাপ ২: মাঝে *and* থাকলেও দুজনেই *between*-এর object।
+   - ধাপ ৩: *I*-এর object রূপ *me*। তাই *between you and **me***।
 
-   - After *than / as* in formal grammar: *He is taller than I (am)*. After *let*: *Let him and me go.*
+   **সহজ পরীক্ষা:** দুজনকে মিলিয়ে একটি pronoun বসান। *between **us*** বলি, *between we* বলি না। *us* object রূপ, তাই *me*-ও object রূপ।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) *I*: subject রূপ। *between you and I* অনেকে বলেন, কিন্তু মান্য ব্যাকরণে এটি ভুল।
+   - (c) *mine*: "আমারটা"। এখানে মালিকানার কথা নেই।
+   - (d) *myself*: বসে যখন *I* নিজের ওপরই কাজ করে: *I hurt myself*।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - *and* দিয়ে জোড়া থাকলে অন্যজনকে বাদ দিয়ে পড়ুন: *He invited (Rahim and) **me***।
+   - *let*-এর পরেও object রূপ: *Let **him** and **me** go.*
+   - বাক্যের subject হলে *I*: *He and **I** went home.*
 
    </blockquote>
    </details>
@@ -5863,21 +6032,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) adjective.** Although *friendly* ends in *-ly*, it is formed from the noun *friend* + *-ly*, and it describes nouns (*a friendly person*), so it is an **adjective**.
+   **সঠিক উত্তর: (খ) adjective।** *friendly* বলে কোনো মানুষ বা জিনিস কেমন (বন্ধুসুলভ), তাই এটি adjective। শেষে *-ly* দেখে ভুল করবেন না।
 
-   Many adverbs are made by adding *-ly* to an adjective (*quick → quickly*). But when *-ly* is added to a **noun**, the result is usually an adjective: *friend → friendly, love → lovely, cost → costly, man → manly*. These words describe a person or thing: *She is friendly. He has a friendly smile.* Modern English does not use *friendly* as an adverb; to describe an action we say *in a friendly way* (*He spoke to me in a friendly way*), not *He spoke friendly*.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
+   শব্দের শেষে *-ly* দেখলেই আমরা adverb ভাবি। কিন্তু *-ly* কার সঙ্গে জুড়েছে, সেটা দেখতে হয়:
 
-   - **(ক) adverb** — the *-ly* ending is a trap; *friendly* does not modify verbs in modern use (an adverb sense exists only in old texts).
-   - **(গ) noun** — the noun is *friend* or *friendship*.
-   - **(ঘ) Verb** — the related verb is *befriend*.
+   - **Adjective + ly = adverb**: *quick → quickly, slow → slowly* (কাজটা কীভাবে হলো)
+   - **Noun + ly = adjective**: *friend → friendly, cost → costly, coward → cowardly* (মানুষ বা জিনিসটা কেমন)
 
-   **Remember for the exam:**
+   **Adjective** বর্ণনা করে noun-কে, **adverb** সাধারণত বলে কাজটা কীভাবে হলো।
 
-   - *-ly* adjectives (noun + ly): *friendly, lovely, lonely, costly, likely, lively, manly, motherly, cowardly, silly, ugly, elderly*.
-   - *-ly* words that are both adjective and adverb: *daily, weekly, early, fast, hard* — *a daily paper / it comes daily*.
-   - For an adverb meaning, use a phrase: *in a friendly manner*, *in a lively way*.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: *friendly* ভাঙলে *friend* (noun) + *ly*।
+   - ধাপ ২: Noun + ly, তাই adjective হওয়ার কথা।
+   - ধাপ ৩: বাক্যে মিলিয়ে দেখি: *a friendly teacher* (বন্ধুসুলভ শিক্ষক)। *teacher* noun, তাকে বর্ণনা করছে। মিলে গেল।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) *adverb*: *-ly*-র ফাঁদ। "সে বন্ধুসুলভভাবে কথা বলল" বোঝাতে *He spoke friendly* নয়, লেখা হয় *He spoke **in a friendly way***।
+   - (গ) *noun*: noun হলো *friend* (বন্ধু) ও *friendship* (বন্ধুত্ব)।
+   - (ঘ) *Verb*: verb হলো *befriend* (বন্ধু করে নেওয়া)।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - *-ly* আছে কিন্তু adjective: *friendly, lovely, lonely, costly, lively, cowardly, motherly, silly, ugly, elderly*।
+   - একই রূপে adjective ও adverb দুটোই: *daily, weekly, early*। যেমন *a **daily** paper* (adjective), *It comes **daily*** (adverb)।
+   - তুলনার রূপ: *friendly, friendlier, friendliest*।
 
    </blockquote>
    </details>
@@ -5894,27 +6076,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) Subject & predicate.** A **clause** is a group of words that has a **subject** (who or what the sentence is about) and a **predicate** (what is said about the subject, built around a finite verb).
+   **সঠিক উত্তর: (গ) Subject & predicate।** একটি clause-এ কার কথা বলা হচ্ছে (subject) আর তার সম্পর্কে কী বলা হচ্ছে (predicate), দুটোই থাকতে হয়।
 
-   Every clause answers two questions: *who/what?* (subject) and *what about it?* (predicate). The **predicate** contains the verb plus everything that completes it — objects, complements and modifiers. For example, in *[The boy] [kicked the ball]*, *The boy* is the subject and *kicked the ball* is the predicate.
+   **আগে বেসিকটা বুঝি**
 
-   Many modern dictionaries say the same thing in shorter words: a clause contains *a subject and a verb*. Since the verb is the heart of the predicate, option (ঘ) means almost the same. The exam key follows the traditional wording, *subject and predicate*.
+   *The boy kicked the ball* বাক্যটিকে দুই ভাগে ভাঙি:
 
-   **Why the other options are wrong:**
-
-   - **(ক) A subject** — a subject alone cannot make a clause; it needs something said about it.
-   - **(খ) A verb** — a verb alone (without its subject, stated or understood) is not a full clause in traditional grammar.
-   - **(ঘ) Subject & verb** — very close and often accepted, but the predicate is the fuller, traditional term.
-
-   **Remember for the exam:**
-
-   | Term | Has subject + finite verb? | Example |
+   | প্রশ্ন | অংশ | নাম |
    |---|---|---|
-   | Phrase | No | *in the morning* |
-   | Independent clause | Yes, stands alone | *She left early.* |
-   | Dependent clause | Yes, but needs a main clause | *because she was tired* |
-   | Simple sentence | one independent clause | *He sings.* |
-   | Complex sentence | independent + dependent clause | *He sings when he is happy.* |
+   | কার কথা? | The boy | **subject** |
+   | তার সম্পর্কে কী বলা হলো? | kicked the ball | **predicate** |
+
+   **Predicate** মানে শুধু verb নয়। Verb আর তার সঙ্গে যা যা আছে, সব মিলে predicate। এখানে verb হলো *kicked*, আর *the ball* তার object।
+
+   **Clause** হলো এমন শব্দগুচ্ছ যাতে এই দুই ভাগই আছে। না থাকলে সেটি **phrase**, যেমন *in the morning*।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: শুধু *The boy* বললে শ্রোতা জিজ্ঞেস করবে "কী করল?" মানে predicate লাগবে।
+   - ধাপ ২: শুধু *kicked the ball* বললে জিজ্ঞেস করবে "কে?" মানে subject লাগবে।
+   - ধাপ ৩: দুটো মিললে তবেই clause। তাই *Subject & predicate*।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) *A subject*: অর্ধেক মাত্র, predicate নেই।
+   - (খ) *A verb*: এটিও অর্ধেক। *Run!*-এর মতো আদেশেও না বলা subject *you* ধরে নেওয়া হয়।
+   - (ঘ) *Subject & verb*: খুবই কাছাকাছি, অনেক বইয়ে clause-এর সংজ্ঞা এভাবেই দেওয়া থাকে। তবে verb হলো predicate-এর একটি অংশ। দুটোই অপশনে থাকলে পূর্ণ, প্রচলিত সংজ্ঞা (গ) বেছে নেওয়া হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | নাম | Subject + verb আছে? | উদাহরণ |
+   |---|---|---|
+   | Phrase | না | in the morning |
+   | Independent clause | হ্যাঁ, একাই পূর্ণ | She left early. |
+   | Dependent clause | হ্যাঁ, একা পূর্ণ নয় | because she was tired |
+
+   - **Simple sentence** = একটি independent clause।
+   - **Complex sentence** = একটি independent + অন্তত একটি dependent clause।
+   - **Compound sentence** = দুই বা বেশি independent clause।
 
    </blockquote>
    </details>
@@ -5932,21 +6131,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) Adjective.** *Nostalgic* describes the state that *me* is put into, so it is an **adjective** working as an **object complement**.
+   **সঠিক উত্তর: (গ) Adjective।** *nostalgic* বলছে *me* (আমি) কেমন হয়ে যাই, তাই এটি adjective।
 
-   An **adjective** describes a noun or pronoun. *Nostalgic* means "feeling a sad but pleasant longing for the past". In *It makes me nostalgic*, the verb *make* has an object (*me*) and then a word that tells us what the object becomes. That word is called an **object complement**, and here it is an adjective: *me* becomes nostalgic.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
+   *nostalgic* মানে পুরোনো সুখের দিনের কথা মনে পড়ে মন কেমন করা। বাক্যটির অর্থ: "এটি আমাকে স্মৃতিকাতর করে তোলে।"
 
-   - **(ক) Verb** — the verb in the sentence is *makes*; *nostalgic* shows no action.
-   - **(খ) Noun** — the noun form is *nostalgia*.
-   - **(ঘ) Adverb** — an adverb would modify the verb (*nostalgically*); here the word describes *me*.
+   বাক্যটি ভেঙে দেখি:
 
-   **Remember for the exam:**
+   | অংশ | কাজ |
+   |---|---|
+   | It | subject |
+   | makes | verb |
+   | me | object (যাকে করে তোলে) |
+   | nostalgic | object কেমন হলো, তার খবর |
 
-   - Verbs that take *object + adjective*: *make, keep, find, consider, call, leave, paint* — *The news made her happy. Keep the room clean.*
-   - Common adjective endings: *-ic* (nostalgic, basic), *-ous*, *-ful*, *-ive*, *-able*, *-al*.
-   - Word family: *nostalgia* (noun), *nostalgic* (adjective), *nostalgically* (adverb).
+   শেষের অংশটির নাম **object complement**, মানে এমন শব্দ যা object সম্পর্কে কথাটা পূর্ণ করে। *It makes me* বললে কথা শেষ হয় না, "কেমন করে?" প্রশ্ন থেকে যায়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: *nostalgic* কাকে বর্ণনা করছে? *me*-কে, যা একটি pronoun।
+   - ধাপ ২: Noun বা pronoun-কে বর্ণনা করে adjective।
+   - ধাপ ৩: মিলিয়ে দেখি: *I am nostalgic*, ঠিক যেমন *I am happy*। *happy* adjective, *nostalgic*-ও তাই।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) *Verb*: verb হলো *makes*।
+   - (খ) *Noun*: noun রূপ *nostalgia* (স্মৃতিকাতরতা)।
+   - (ঘ) *Adverb*: adverb রূপ *nostalgically*। এটি কাজ কীভাবে হলো তা বলে, *me* কেমন তা নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - *make / keep / find / leave + object + adjective*: *The news made her **happy**. Keep the room **clean**.* এখানে *happily, cleanly* ভুল।
+   - *-ic* দিয়ে শেষ হওয়া বহু শব্দ adjective: *basic, poetic, nostalgic*।
+   - শব্দ পরিবার: *nostalgia* (noun), *nostalgic* (adjective), *nostalgically* (adverb)।
 
    </blockquote>
    </details>
@@ -5963,30 +6181,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) conjunction.** In *Look before you leap*, the word *before* joins two clauses — *Look* and *you leap* — so it works as a **conjunction**.
+   **সঠিক উত্তর: (গ) conjunction।** *before* এখানে *Look* আর *you leap*, এই দুটি clause-কে জুড়েছে। জোড়ার কাজ করে conjunction।
 
-   A **conjunction** joins words, phrases or clauses. A **clause** is a group of words with its own subject and verb. After *before* we have *you leap*, which has a subject (*you*) and a verb (*leap*), so *before* is linking two clauses and is a **subordinating conjunction** of time.
+   **আগে বেসিকটা বুঝি**
 
-   The same word *before* can do three jobs, depending on what follows it:
+   প্রবাদটির অর্থ: "লাফ দেওয়ার আগে দেখে নাও", মানে ভেবে কাজ করো।
 
-   - Followed by a **clause** → conjunction: *Look before **you leap**.*
-   - Followed by a **noun/pronoun** → preposition: *He came before **noon**.*
-   - Followed by **nothing** → adverb: *I have seen him before.*
+   - **Clause**: যে শব্দগুচ্ছে subject ও verb আছে।
+   - **Conjunction**: দুটি শব্দ বা clause-কে জোড়া দেয়, যেমন *and, because, before*।
 
-   **Why the other options are wrong:**
+   *before* শব্দটি তিন রকম কাজ করতে পারে। কোনটি করছে, তা বোঝা যায় **এর পরে কী আছে** দেখে:
 
-   - **(ক) adverb** — *before* is an adverb only when it stands alone without an object.
-   - **(খ) preposition** — a preposition takes a noun or pronoun, not a full clause.
-   - **(ঘ) interjection** — an interjection shows sudden feeling (*Oh! Alas!*).
+   ![before-এর পরে clause থাকলে conjunction, noun থাকলে preposition, কিছু না থাকলে adverb](images/english-before-three-jobs-0149.svg)
+   *হলুদ ঘরটি দেখুন: before-এর পরে যা বসে, সেটাই উত্তর ঠিক করে।*
 
-   **Remember for the exam:**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Word | + clause | + noun | alone |
-   |---|---|---|---|
-   | before | conjunction | preposition | adverb |
-   | after | conjunction | preposition | adverb |
-   | since | conjunction | preposition | adverb |
-   | till / until | conjunction | preposition | — |
+   - ধাপ ১: *before*-এর পরে আছে *you leap*।
+   - ধাপ ২: এতে subject *you* আছে, verb *leap* আছে। তাই এটি clause।
+   - ধাপ ৩: *Look*-ও একটি clause, না বলা subject *you*। দুটিকে জুড়েছে *before*, তাই conjunction।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) *adverb*: হতো যদি *before* একা বসত: *I have seen him before.*
+   - (খ) *preposition*: হতো যদি পরে শুধু noun থাকত: *before sunrise*।
+   - (ঘ) *interjection*: হঠাৎ আবেগের শব্দ, যেমন *Oh! Alas!*
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - *after* ও *since*-এর নিয়মও একই: পরে clause হলে conjunction, noun হলে preposition, একা থাকলে adverb।
+   - *till / until*: পরে clause হলে conjunction (*until he comes*), noun হলে preposition (*until Monday*)।
+   - ভবিষ্যতের কথাতেও *before*-এর পরে present tense: *I have to go before it **gets** dark.*
 
    </blockquote>
    </details>
@@ -6003,28 +6228,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) intransitive.** In *The door opened automatically*, the verb *opened* has **no object** — nothing receives the action — so it is **intransitive**.
+   **সঠিক উত্তর: (খ) intransitive।** দরজাটা খুলল, কিন্তু "কী খুলল" বলার মতো কোনো object বাক্যে নেই। Object ছাড়া verb হলো intransitive।
 
-   A **transitive** verb needs an object to complete its meaning (*She opened **the door***). An **intransitive** verb does not take an object (*The door opened*). Some verbs, like *open, break, close, sink, change*, can be used both ways; these are called **ambitransitive** (or ergative) verbs. Here *automatically* is an adverb, not an object, so the verb is intransitive in this sentence.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
+   কোনো কোনো কাজ আরেকজনের বা আরেক জিনিসের ওপর গিয়ে পড়ে। যার ওপর পড়ে, সে **object**।
 
-   - **(ক) transitive** — there is no object answering *opened what?*
-   - **(গ) linking** — a linking verb (*be, seem, become*) connects the subject to a complement; *opened* shows a real action.
-   - **(ঘ) modal** — modals are helping verbs like *can, may, must, should*.
+   - **Transitive verb**: object আছে। *She opened **the door**.* (কী খুলল? দরজা।)
+   - **Intransitive verb**: object নেই। *The baby slept.* (কী ঘুমাল? প্রশ্নটাই হয় না।)
 
-   **Remember for the exam:**
+   *open* verb-টি দুইভাবেই চলে। তাই প্রতিবার বাক্যটা দেখতে হয়:
 
-   | Sentence | Verb type |
-   |---|---|
-   | She **opened** the door. | transitive (object: the door) |
-   | The door **opened**. | intransitive |
-   | The glass **broke**. / He **broke** the glass. | same verb, intransitive / transitive |
-   | She **seems** tired. | linking |
-   | You **must** go. | modal (helping) |
+   ![She opened the door-এ the door object; The door opened-এ the door নিজেই subject, পরে object নেই](images/english-open-transitive-intransitive-0150.svg)
+   *নিচের সারিতে দেখুন: the door সামনে চলে এসেছে, object-এর জায়গা খালি।*
 
-   - Test: ask *what?* or *whom?* after the verb. An answer = transitive; no answer = intransitive.
-   - Only transitive verbs can be put into the passive voice.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Verb হলো *opened*, subject হলো *The door*।
+   - ধাপ ২: *opened*-এর পরে প্রশ্ন করি: "কী?" বা "কাকে?" পরে আছে *automatically* (নিজে নিজে)। এটি বলে **কীভাবে**, তাই adverb, object নয়।
+   - ধাপ ৩: Object নেই, তাই intransitive।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) *transitive*: হতে object লাগত, যেমন *He opened the door*।
+   - (গ) *linking*: *be, seem, become*-এর মতো verb, যা subject কেমন তা জোড়ে: *She seems tired*। এখানে *opened* সত্যিকারের কাজ।
+   - (ঘ) *modal*: *can, may, must, should*-এর মতো সাহায্যকারী verb।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - পরীক্ষা: verb-এর পরে "কী / কাকে" জিজ্ঞেস করুন। উত্তর পেলে transitive, না পেলে intransitive।
+   - দুইভাবেই চলে এমন verb: *open, close, break, change, move, start, stop*। এদের নাম **ergative verb**।
+   - Passive করতে object লাগে, তাই শুধু transitive verb-এর passive হয়। *sleep, go, die*-এর হয় না।
 
    </blockquote>
    </details>
@@ -6041,27 +6275,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) gerund.** In *Do you enjoy teaching?*, *teaching* is the **object** of the verb *enjoy*, so it is an *-ing* form used as a noun — a **gerund**.
+   **সঠিক উত্তর: (ক) gerund।** *teaching* এখানে "পড়ানো" নামের কাজটিকে বোঝায়, আর সেটিই *enjoy*-এর object। Verb-এর *-ing* রূপ noun-এর কাজ করলে তাকে gerund বলে।
 
-   A **gerund** is the *-ing* form of a verb that does the job of a noun. It can be a subject (*Teaching is fun*), an object (*I enjoy teaching*) or the object of a preposition (*good at teaching*). The verb *enjoy* is always followed by a gerund, never a *to*-infinitive (*enjoy to teach* is wrong).
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
+   বাক্যটির অর্থ: "আপনি কি পড়ানো উপভোগ করেন?"
 
-   - **(খ) adjective** — *teaching* does not describe a noun here.
-   - **(গ) infinitive** — an infinitive is *to + base verb* (*to teach*).
-   - **(ঘ) participle** — a present participle is also an *-ing* form, but it works like an adjective (*a teaching assistant*) or as part of a continuous tense (*He is teaching*).
+   *teach* (পড়ানো) একটি verb। এর সঙ্গে *-ing* জুড়লে হয় *teaching*। কিন্তু এই *-ing* রূপ সব বাক্যে একই কাজ করে না:
 
-   **Remember for the exam:**
-
-   | Sentence | -ing word is | Why |
+   | বাক্য | *-ing* শব্দের কাজ | নাম |
    |---|---|---|
-   | **Swimming** is good exercise. | gerund | subject (noun job) |
-   | I enjoy **reading**. | gerund | object |
-   | He is fond of **singing**. | gerund | object of preposition |
-   | The **running** water is cold. | participle | describes a noun |
-   | She is **writing** a letter. | participle | continuous tense |
+   | I enjoy **teaching**. | একটি কাজের নাম (noun) | gerund |
+   | He is **teaching**. | চলমান কাজ (verb-এর অংশ) | participle |
+   | a **sleeping** child | শিশুটি কেমন (adjective) | participle |
 
-   - Verbs followed by a gerund: *enjoy, mind, avoid, finish, deny, admit, consider, suggest, practise*.
+   বাংলায় "পড়ানো", "সাঁতার কাটা", "গান গাওয়া" দিয়ে যেমন কাজের নাম বোঝাই, gerund ঠিক তা-ই।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Verb হলো *enjoy*। জিজ্ঞেস করি: কী উপভোগ করেন?
+   - ধাপ ২: উত্তর *teaching*। তাই এটি object।
+   - ধাপ ৩: Object হয় noun। *-ing* রূপ noun-এর জায়গায় বসেছে, তাই gerund।
+
+   **যাচাই:** *teaching* সরিয়ে একটি সাধারণ noun বসান: *Do you enjoy **music**?* বাক্য ঠিক থাকে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (খ) *adjective*: *teaching* কোনো noun-কে বর্ণনা করছে না।
+   - (গ) *infinitive*: এর চেহারা *to + verb*: *to teach*।
+   - (ঘ) *participle*: চেহারা একই, কিন্তু কাজ adjective বা চলমান verb-এর।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Gerund subject, object বা preposition-এর object হতে পারে: ***Swimming** is good exercise. I like **reading**. He is fond of **singing**.*
+   - এসব verb-এর পরে *-ing* বসে, *to* বসে না: *enjoy, mind, avoid, finish, admit, consider, suggest, practise*।
+   - তাই *enjoy to teach* ভুল, *enjoy teaching* ঠিক।
 
    </blockquote>
    </details>

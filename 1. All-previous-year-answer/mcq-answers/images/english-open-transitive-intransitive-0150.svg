@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="210" viewBox="0 0 720 210" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="18">
+<rect width="720" height="210" fill="#ffffff"/>
+<text x="95" y="26" text-anchor="middle" fill="#4b5563">subject</text>
+<text x="245" y="26" text-anchor="middle" fill="#4b5563">verb</text>
+<text x="405" y="26" text-anchor="middle" fill="#4b5563">object</text>
+<rect x="20" y="42" width="150" height="48" rx="6" fill="#bfdbfe"/><text x="95" y="72" text-anchor="middle">She</text>
+<rect x="180" y="42" width="130" height="48" rx="6" fill="#e5e7eb"/><text x="245" y="72" text-anchor="middle">opened</text>
+<rect x="320" y="42" width="170" height="48" rx="6" fill="#fde68a"/><text x="405" y="72" text-anchor="middle">the door</text>
+<text x="605" y="72" text-anchor="middle" font-weight="bold">transitive</text>
+<rect x="8" y="112" width="704" height="84" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+<rect x="20" y="130" width="150" height="48" rx="6" fill="#fde68a"/><text x="95" y="160" text-anchor="middle">The door</text>
+<rect x="180" y="130" width="130" height="48" rx="6" fill="#e5e7eb"/><text x="245" y="160" text-anchor="middle">opened</text>
+<rect x="320" y="130" width="170" height="48" rx="6" fill="#ffffff" stroke="#9ca3af" stroke-dasharray="6 4"/><text x="405" y="160" text-anchor="middle">(খালি)</text>
+<text x="605" y="160" text-anchor="middle" font-weight="bold" fill="#15803d">intransitive</text>
+</svg>
