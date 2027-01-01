@@ -117,25 +117,74 @@ an answer fix allowed above.
 
 ## 2. Writing the MCQ explanation
 
-**Task:** write the explanation under each existing answer elaborately.
+**Task:** write the explanation under each existing answer, in Bangla, starting from the basics.
 
-**Goal (from the original prompt):** after reading an explanation, the reader can easily answer any MCQ of this
-type when it appears in an exam. The explanation must carry enough related information that the related MCQs are
-covered as well.
+**Goal:** a reader who has never studied the topic reads the explanation once, understands the idea, and can then
+answer any similar MCQ. The usual mistake is to write for someone who already knows: "C stores arrays in row-major
+order, so the flat position is 0 × 6 + 2 × 2 + 1 = 5" is correct and useless to a reader who does not know that in
+`int data[2][3][2]` the first number is the blocks, the second the rows and the third the columns. Say that first.
 
-**Length and style.** The original prompt asked for a single, not-too-long paragraph. `CLAUDE.md` Rule 2.1 (newer)
-replaces that: the explanation is written very elaborately, inside the collapsible block, the way a BCS digest book
-explains an answer, and in a very easy way that a first-year university student can follow. Concretely:
+### 2.1 Language
 
-- Start with `**Correct answer: (x) ...**` and a one-line reason.
-- Then teach: why the right option is right, why each other option is wrong, and the related facts that a
-  similar question could ask, as a table or "Remember for the exam" bullets.
-- Add an image when the explanation needs one (`images/<topic>-<what>.png`, in the answer folder's `images/`).
-- `gk.md`, `math.md` and `bangla.md` explanations are written in Bengali. All other files use very easy English.
-- Research first, as in Section 1 (Rule 2): never write from memory and never copy text.
-- If a question or option has a misprint, say so inside the explanation; never touch the question or option.
+- Every explanation, in every file, is in **Bangla**. Write the way a friendly teacher talks to a first-year student:
+  short sentences, one idea in each.
+- **Technical terms stay in English, in English letters**: array, block, row, column, pointer, primary key, subnet
+  mask, normalization, voltage. Never translate them (no "সারি", "স্তম্ভ", "প্রাথমিক চাবি") and never spell them in
+  Bangla letters (no "অ্যারে", "পয়েন্টার"). Names, commands and code stay in English too.
+- The first time a term appears, say in a few plain Bangla words what it is: "`primary key` মানে এমন একটি column, যার
+  মান প্রতিটি row-তে আলাদা"।
+- Code, formulas and values taken from the question keep their digits and spelling. In `gk.md`, `bangla.md` and
+  `math.md` prose, Bangla digits are fine.
+- Grammar (`english.md`): the explanation is in Bangla, the example sentences stay in English with their meaning in
+  Bangla.
 
-**Exact shape** (3-space indent; two trailing spaces end the question and option lines):
+### 2.2 Structure (keep this order and these headings)
+
+1. **`**সঠিক উত্তর: (x) ...।**`** and one simple sentence that says why. No formula and no unexplained term here.
+2. **`**আগে বেসিকটা বুঝি**`**: what the thing in the question *is*, before anything is solved. Take the question's own
+   code, table or numbers apart piece by piece and say what each piece means. Use a list, a small table or a picture.
+   Skip nothing because it is "known".
+3. **`**এবার প্রশ্নটা সমাধান করি**`**: go from the basics to the answer in small steps (`ধাপ ১`, `ধাপ ২` ...), with the
+   question's own values. One step does one thing. A formula comes only after the reader has seen by hand or in the
+   picture why it is true. For a fact question (a year, a name, a definition) this part is the story that makes the
+   fact easy to remember, and the heading may be `**মনে রাখার সহজ উপায়**`.
+4. **`**বাকি অপশনগুলো কেন ভুল**`**: every other option, one line each: what it really is, or which mistake leads to it.
+5. **`**পরীক্ষার জন্য মনে রাখুন**`**: 3 to 6 short bullets with the facts, formulas and shortcuts that similar MCQs ask.
+
+A one-fact question needs a short basics part (two to four sentences); a trace, a calculation or a concept needs a full
+one. Do not pad: every sentence teaches something the reader needs.
+
+### 2.3 Pictures and tables
+
+- Show, do not only tell. Whenever the idea has a shape (memory layout, array, tree, graph, stack, table join, circuit,
+  network, timeline, process states, layers), the reader must *see* it: a small Markdown table when a table is enough,
+  otherwise a drawn figure. A question whose code is traced gets a trace table (one row per step).
+- Draw the figure yourself as an **SVG** with the question's own values, the answer highlighted, a colour per idea and
+  few words. Keep an existing picture when it is right and helps; drop it when it only repeats the text or shows
+  something else.
+- File: `images/<topic>-<what>.svg` in the answer folder. A plain `<svg xmlns=... width=... height=... viewBox=...>` with
+  a white background `<rect>`, text of 16 px or more in `font-family="Arial, 'Noto Sans Bengali', sans-serif"`, nothing
+  outside the viewBox, no text over a line or over other text, no script, no link, no outside font or image. It is read
+  on a phone, so keep it at most 900 wide and simple.
+- In the text: `![what the picture shows, in words](images/<topic>-<what>.svg)` and under it one line in italics that
+  says what to look at.
+
+### 2.4 Correctness
+
+- The question, the options and the `answer:` line are never touched (MAIN PRINCIPLE).
+- When rewriting an existing explanation, keep its checked facts and carry over everything a similar question could ask.
+  Rule 2 holds here too: look the subject up on the web first, as in Section 1, confirm the answer and the facts, and
+  only then write. One search may serve several questions on the same idea.
+- Work every calculation out again and trace every program by hand (run it when a compiler is at hand); the numbers in
+  the text, the table and the picture must agree.
+- If the stated answer looks wrong, do not change it in this pass: report it, and Section 1 decides.
+- If a question or option has a misprint, say so in the explanation. Never copy text from a source.
+
+### 2.5 Exact shape
+
+3-space indent; two trailing spaces end the question and option lines. Only the lines between `<blockquote>` and
+`</blockquote>` may be edited. The question file in `2. All-previous-year-question/mcq/` gets the question and options
+only, never an answer or an explanation block.
 
 ```
 7. **Question text** *[Exam tag]*  
@@ -150,46 +199,98 @@ explains an answer, and in a very easy way that a first-year university student 
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) ...** one-line reason.
+   **সঠিক উত্তর: (c) ...।** এক বাক্যে কারণ।
 
-   Elaborate BCS-digest-style teaching: why it is right, why each other option is wrong, a table or
-   "Remember for the exam" bullets covering related facts. Images allowed (images/<topic>-<what>.png).
+   **আগে বেসিকটা বুঝি**
+
+   ...
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ...
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) ...
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ...
 
    </blockquote>
    </details>
 ```
 
-Only the lines between `<blockquote>` and `</blockquote>` may be edited when improving an existing explanation.
-The question file in `2. All-previous-year-question/mcq/` gets the question and options only, never an answer or
-an explanation block.
+### 2.6 A worked example
 
-**Running it over the whole bank.** It is a continuous loop that goes on until every file is finished. Use the
-same `fileNameArray` and outer loop as Section 1; only the inner step changes:
+The question: `int data[2][3][2]={0,1,2,3,4,5,6,7,8,9,10,11}; int i=0, j=2, k=1; printf("%d\n", data[i][j][k]);`
+with the options 0, 5, 6, 11. This is the level and tone every explanation should have:
 
-```
-func solutionVerify(fileName: String) {
-  algo:
-    questionsWithOptionsWithExistingAnswerArray[] = [all the questions with options and answers]
+````
+**সঠিক উত্তর: (b) 5।** `data[0][2][1]` মানে প্রথম block-এর শেষ row-এর দ্বিতীয় column, আর সেই ঘরে আছে 5।
 
-    j = 0
+**আগে বেসিকটা বুঝি**
 
-    while (j < questionsWithOptionsWithExistingAnswerArray.count) {
-      1) Pick one question at a time. so pick questionAndOptionAndANswer = questionsWithOptionsWithExistingAnswerArray[j]
-      2) read the existing answer, explanation. Elaborate the existing explanation in one paragraph so that, by reading it i can answer similar type of mcq question in exam, if it appears.
-      3) j += 1
-    }
-}
-```
+`int data[2][3][2]` একটি 3D array। তিনটি সংখ্যা বাম থেকে ডানে তিনটি জিনিস বলে:
 
-(Step 2 still says "one paragraph", as originally written; the length rule above, from Rule 2.1, wins.)
+- প্রথম `2` = মোট 2টি **block** (প্রতিটি block আসলে একটি 2D array, মানে একটি ছোট table)
+- দ্বিতীয় `3` = প্রতিটি block-এ 3টি **row**
+- তৃতীয় `2` = প্রতিটি row-তে 2টি **column**
 
-- **Agents:** the original prompt says only one agent runs and it works sequentially. Reconcile with the
-  `CLAUDE.md` MASTER RULE as in Section 1: one owner per file, questions in order inside the file.
-- **Saving and committing:** write every change to disk at once, so that each change shows up in `git status`
-  right away. Commit and push only at the very end.
-- **When the session limit runs out:** as in Section 1, resume automatically at reset time + 1 minute without
-  waiting for the user. In addition, check every 30 minutes whether the session limit has been crossed; if it
-  has, note when it resets and restart the task at that reset time from exactly where it paused.
+তাই মোট ঘর = 2 × 3 × 2 = 12টি, আর `{0,1,2,...,11}`-এ ঠিক 12টি মান দেওয়া আছে।
+
+মানগুলো কোন ঘরে কোনটা বসে? C আগে একটি row ভরে, তারপর পরের row-তে যায়। একটি block-এর সব row ভরে গেলে পরের block শুরু হয়। এই নিয়মের নাম **row-major order**। তাই ঘরগুলো এমন হয়:
+
+![int data[2][3][2] কে দুটি block হিসেবে আঁকা; block 0-এর row 2, column 1 ঘরে 5](images/c-programming-3d-array-2x3x2-blocks.svg)
+*সবুজ ঘরটি দেখুন: block 0, row 2, column 1।*
+
+মনে রাখুন, C-তে গোনা শুরু হয় **0** থেকে। তাই প্রথম block হলো block 0, আর তৃতীয় row হলো row 2।
+
+**এবার প্রশ্নটা সমাধান করি**
+
+- ধাপ ১: `i=0, j=2, k=1`, তাই `data[i][j][k]` মানে `data[0][2][1]`।
+- ধাপ ২: `[0]` = block 0। এর তিনটি row হলো `{0,1}`, `{2,3}`, `{4,5}`।
+- ধাপ ৩: `[2]` = row 2, অর্থাৎ `{4,5}`।
+- ধাপ ৪: `[1]` = column 1, অর্থাৎ দ্বিতীয় মান **5**। এটাই output।
+
+**ছবি না এঁকে হিসাব করার উপায়:** `data[0][2][1]`-এর আগে কতগুলো ঘর পার হতে হয়, সেটা গুনুন। একটি block-এ 3 × 2 = 6টি ঘর, একটি row-তে 2টি ঘর।
+
+$$\text{position} = 0 \times 6 + 2 \times 2 + 1 = 5$$
+
+এখানে মানগুলো 0 থেকে পরপর সাজানো, তাই 5 নম্বর position-এর মানও 5।
+
+**বাকি অপশনগুলো কেন ভুল**
+
+- (a) 0 আছে `data[0][0][0]`-এ, একদম প্রথম ঘরে।
+- (c) 6 আছে `data[1][0][0]`-এ। block 0 শেষ হওয়ার পর block 1-এর প্রথম ঘর এটি।
+- (d) 11 আছে `data[1][2][1]`-এ, একদম শেষ ঘরে। `i`-এর মান 1 হলে এটি উত্তর হতো।
+
+**পরীক্ষার জন্য মনে রাখুন**
+
+- `a[X][Y][Z]`: X টি block, প্রতি block-এ Y টি row, প্রতি row-তে Z টি column। মোট element = X × Y × Z।
+- `a[i][j][k]`-এর position = i × (Y × Z) + j × Z + k। 2D `a[R][C]`-তে `a[i][j]`-এর position = i × C + j।
+- Address = base address + position × একটি element-এর size।
+- Array declare করার সময় মান দেওয়া থাকলে শুধু **প্রথম** সংখ্যাটি খালি রাখা যায়: `int a[][3][2] = {...};`
+- C ও C++ row-major order মানে, Fortran ও MATLAB column-major order মানে।
+````
+
+### 2.7 Running it over the whole bank
+
+Files: every topic file in `1. All-previous-year-answer/mcq-answers/` and `3. Practice-answer-only/mcq-answer/`.
+Many agents work at the same time, and none of them edits a bank file. `prompts/mcq_explanations.py` cuts the bank into
+one small file per question and puts the finished explanations back, so nothing outside a `<blockquote>` can change:
+
+1. `python prompts/mcq_explanations.py split <work folder>` writes `<work folder>/in/<set>/<topic>/<number>.md` for every
+   question (`prev` or `prac`; the question, options, answer and present explanation).
+2. An agent gets a range of numbers of one topic. For each it writes only the new explanation body, without indent, to
+   `<work folder>/out/<set>/<topic>/<number>.md`, and its SVG files to `<work folder>/img/<set>/`.
+3. `python prompts/mcq_explanations.py check <work folder> [<set>/<topic> [from-to]]` lists what is missing or breaks a
+   rule above. An agent runs it on its range and fixes everything before it reports.
+4. `python prompts/mcq_explanations.py merge <work folder>` puts every checked explanation into its place, copies the
+   pictures it uses, and proves that everything outside the explanations is byte-identical.
+
+A finished `out` file is never redone, so the work can stop at any time (a session limit, for example) and go on from
+there. Then run the checks of `to-add-in-the-repo/PORTING.md`, commit and push.
 
 ---
 

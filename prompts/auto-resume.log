@@ -1,0 +1,61 @@
+﻿[2026-10-14 22:38:19] mermaid blocks left: 491
+[2026-10-14 22:38:19] last commit 366 min ago - work looks stalled, resuming
+[2026-10-14 22:38:19] tick: launching C:\Users\daihan-pc\.vscode\extensions\anthropic.claude-code-2.1.299-win32-x64\resources\native-binary\claude.exe
+[2026-10-14 22:51:31] RESUMED - mermaid blocks 491 -> 447
+`dld.md` ΓÇö 22 ΓåÆ 0. **410 / 857 replaced, 447 left.** Pushed.
+
+8 real circuit diagrams, several matching the note's own mermaid almost exactly: the decade counter with its Q1┬╖Q3 NAND clearing all four flip-flops, the full adder at gate level showing both half adders inside it, the 4-bit SISO shift register, the master-slave JK timing diagram (Qm switching on clock-high, Qs on clock-low), a 4-variable K-map with its Gray-code column order, and the PLA fuse array.
+
+14 became tables or ASCII circuits ΓÇö the XOR-from-four-NANDs wiring, the half adder with its truth table, the sequential-circuit feedback loop, the ripple counter as a frequency divider, Boolean laws, TTL vs CMOS, binaryΓåöGray conversion (where the two directions differ in a way that trips people), the ALU with its Z/C/S/V flags, QuineΓÇôMcCluskey, and the static-hazard glitch waveform.
+
+**Auto-resume is confirmed working in production** ΓÇö this very session was started by it. Its log showed the chain end to end, and it surfaced one more bug I've now fixed and pushed: a UTC-vs-local mismatch made every commit look 6 hours old, which would have let the poll launch a second Claude on top of a working one.
+
+Files cleared so far: computer-networks, data-structure, algorithm, computer-network-security, computer-fundamental, ai-and-ml, c-programming, microprocessor-and-computer-architecture, oop, database, dld.
+
+Next: `electrical-and-electronics.md` (24).
+[2026-10-14 23:08:20] mermaid blocks left: 444
+[2026-10-14 23:08:21] skip - last commit was 17 min ago, a session is still working
+[2026-10-14 23:38:21] mermaid blocks left: 380
+[2026-10-14 23:38:21] skip - claude is ALREADY RUNNING (1 process(es), pid 16668) - retry in 30 min
+[2026-10-15 00:08:20] mermaid blocks left: 380
+[2026-10-15 00:08:21] skip - claude is ALREADY RUNNING (1 process(es), pid 16668) - retry in 30 min
+[2026-10-15 00:38:20] mermaid blocks left: 380
+[2026-10-15 00:38:20] skip - claude is ALREADY RUNNING (1 process(es), pid 16668) - retry in 30 min
+[2026-10-15 01:08:20] mermaid blocks left: 380
+[2026-10-15 01:08:20] skip - claude is ALREADY RUNNING (1 process(es), pid 16668) - retry in 30 min
+[2026-10-15 01:38:21] mermaid blocks left: 380
+[2026-10-15 01:38:21] skip - claude is ALREADY RUNNING (1 process(es), pid 16668) - retry in 30 min
+[2026-10-15 02:08:20] mermaid blocks left: 380
+[2026-10-15 02:08:21] skip - claude is ALREADY RUNNING (1 process(es), pid 16668) - retry in 30 min
+[2026-10-15 02:38:21] mermaid blocks left: 380
+[2026-10-15 02:38:21] skip - claude is ALREADY RUNNING (1 process(es), pid 16668) - retry in 30 min
+[2026-10-15 03:08:21] mermaid blocks left: 380
+[2026-10-15 03:08:21] skip - claude is ALREADY RUNNING (1 process(es), pid 16668) - retry in 30 min
+[2026-10-15 03:38:21] mermaid blocks left: 380
+[2026-10-15 03:38:21] skip - claude is ALREADY RUNNING (1 process(es), pid 16668) - retry in 30 min
+[2026-10-15 04:08:21] mermaid blocks left: 380
+[2026-10-15 04:08:21] skip - claude is ALREADY RUNNING (1 process(es), pid 16668) - retry in 30 min
+[2026-10-15 04:38:21] mermaid blocks left: 380
+[2026-10-15 04:38:21] skip - claude is ALREADY RUNNING (1 process(es), pid 16668) - retry in 30 min
+[2026-10-15 05:08:21] mermaid blocks left: 380
+[2026-10-15 05:08:21] skip - claude is ALREADY RUNNING (1 process(es), pid 16668) - retry in 30 min
+[2026-10-15 05:38:21] mermaid blocks left: 380
+[2026-10-15 05:38:21] skip - claude is ALREADY RUNNING (1 process(es), pid 16668) - retry in 30 min
+[2026-10-15 06:08:21] mermaid blocks left: 380
+[2026-10-15 06:08:21] skip - claude is ALREADY RUNNING (1 process(es), pid 16668) - retry in 30 min
+[2026-10-15 06:38:22] mermaid blocks left: 380
+[2026-10-15 06:38:22] skip - claude is ALREADY RUNNING (1 process(es), pid 16668) - retry in 30 min
+[2026-10-15 07:08:21] mermaid blocks left: 380
+[2026-10-15 07:08:21] skip - claude is ALREADY RUNNING (1 process(es), pid 16668) - retry in 30 min
+[2026-10-15 07:38:21] mermaid blocks left: 380
+[2026-10-15 07:38:21] skip - claude is ALREADY RUNNING (1 process(es), pid 16668) - retry in 30 min
+[2026-10-15 08:08:21] mermaid blocks left: 380
+[2026-10-15 08:08:21] skip - claude is ALREADY RUNNING (1 process(es), pid 16668) - retry in 30 min
+[2026-10-15 08:38:21] mermaid blocks left: 380
+[2026-10-15 08:38:21] skip - claude is ALREADY RUNNING (1 process(es), pid 16668) - retry in 30 min
+[2026-10-15 09:08:21] mermaid blocks left: 225
+[2026-10-15 09:08:21] progress check: last commit 1 min, last file write 0 min, claude processes 1
+[2026-10-15 09:08:21] skip - work moved 0 min ago, a session is ACTIVELY RUNNING - retry in 30 min
+[2026-10-15 09:38:21] mermaid blocks left: 78
+[2026-10-15 09:38:21] progress check: last commit 2 min, last file write 2 min, claude processes 1
+[2026-10-15 09:38:21] skip - work moved 2 min ago, a session is ACTIVELY RUNNING - retry in 30 min

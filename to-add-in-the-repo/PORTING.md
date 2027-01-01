@@ -159,10 +159,10 @@ non-trivial; official docs/university/well-known tutorial sites for IT). Never w
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) ...** one-line reason.
+   **সঠিক উত্তর: (c) ...।** এক বাক্যে কারণ।
 
-   Elaborate BCS-digest-style teaching: why it is right, why each other option is wrong, a table or
-   "Remember for the exam" bullets covering related facts. Images allowed (images/<topic>-<what>.png).
+   **আগে বেসিকটা বুঝি** ... **এবার প্রশ্নটা সমাধান করি** ... **বাকি অপশনগুলো কেন ভুল** ... **পরীক্ষার জন্য মনে রাখুন**
+   (each heading on its own line; full shape and worked example in `prompts/mcq-prompt.md` Section 2)
 
    </blockquote>
    </details>
@@ -171,7 +171,8 @@ non-trivial; official docs/university/well-known tutorial sites for IT). Never w
   option lines. The `answer:` letter must point to a printed option.
 - If the printed answer is wrong, the `answer:` line gets the researched one; say in the explanation what the
   source said and why it is wrong. Report it.
-- `gk.md`, `math.md`, `bangla.md` explanations are in Bengali; all others in very easy English.
+- Every explanation is in Bangla with the technical terms in English, starts from the basics and has the headings and
+  figures of `prompts/mcq-prompt.md` Section 2 (its worked example shows the level).
 - Question twin gets the question + options only (no answer, no details block).
 
 **Written** (answer file only): follow `prompts/written-prompt.md` Section 1 (search → learn → write; easy

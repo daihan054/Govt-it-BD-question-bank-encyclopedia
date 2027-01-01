@@ -66,7 +66,7 @@ answer/option:
 Jekuno question er answer AI nijer knowledge theke likhbena, he will search internet fetch data real time, learn from it, then write the answer. Internet search kore jodi dekho existing MCQ question er answer vul thakle sheta thik kore nibi.
 
 # Rule 2.1 (mcq answer explanation)
-MCQ answer er explanation onek elaborately collapsible block er vitor likhte hobe. Emonvabe elaborately likhba like it works like bcs digest books. Explanation block e image add kora lagle add korbi. Gk.md , math.md , bangla.md er explanation bangla tei hobe. Explanation emon hobe jate university first year student pore bujhte pare, very easy way te.
+MCQ answer er explanation onek elaborately collapsible block er vitor likhte hobe. Emonvabe elaborately likhba like it works like bcs digest books. Explanation block e image add kora lagle add korbi. Protita MCQ explanation (shob file er) Bangla te hobe, kintu technical term gulo English ei thakbe (array, row, primary key). Explanation emon hobe jate university first year student pore bujhte pare, very easy way te: age basic (jinish ta ki, protita ongsher mane ki), tarpor dhape dhape shomadhan, dorkar hole nijer aka chobi (SVG). Puro niyom, structure ar udahoron: `prompts/mcq-prompt.md` Section 2.
 
 # Rule 3
 New question add hole ba delete hole of course update count files ("\1. All-previous-year-answer\mcq-answers\suggestion\mcq-question-count.md" and  "\1. All-previous-year-answer\written-answers\suggestion\written-question-count.md" .
