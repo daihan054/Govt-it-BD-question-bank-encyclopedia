@@ -31,27 +31,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) SMPS.** The SMPS (Switched-Mode Power Supply) is the computer's power supply unit. It changes the AC mains power from the wall into steady, *regulated* DC voltages for the parts inside.
+   **সঠিক উত্তর: (B) SMPS।** দেয়ালের বিদ্যুৎকে computer-এর উপযোগী স্থির voltage-এ বদলে দেয় SMPS।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   Computer chips cannot use the 220 V AC that comes from the wall socket. The SMPS first converts AC into DC, then uses a fast electronic switch to keep each output at a fixed level. *Regulated* means the voltage stays almost the same even when the load changes. The main outputs are +3.3 V, +5 V and +12 V. The 3.3 V and 5 V rails feed the digital chips; the 12 V rail feeds the CPU, graphics card, fans and drive motors. An SMPS is smaller, lighter and more efficient than an old linear power supply.
+   - **Voltage:** বিদ্যুতের "চাপ"। চাপ বেশি হলে যন্ত্র পুড়তে পারে, কম হলে ঠিকমতো চলে না।
+   - **AC (Alternating Current):** দেয়ালের socket-এর বিদ্যুৎ, আমাদের দেশে প্রায় 220 V। এর দিক বারবার বদলায়।
+   - **DC (Direct Current):** যে বিদ্যুৎ এক দিকেই চলে, যেমন battery-র বিদ্যুৎ। Computer-এর ভেতরের chip-গুলোর লাগে কম voltage-এর DC।
+   - **Regulate করা:** voltage-কে একটি নির্দিষ্ট মানে ধরে রাখা, computer-এর কাজের চাপ বাড়ুক বা কমুক।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **A) RAM** stores running programs and data. It uses power; it does not supply it.
-   - **C) CMOS battery** is a small coin cell that only keeps the clock and BIOS settings alive when the PC is off.
-   - **D) Heat sink** is a metal block that removes heat from the CPU. It has nothing to do with voltage.
+   - ধাপ ১: এমন একটি অংশ লাগবে, যা 220 V AC নিয়ে অল্প ও স্থির DC দেবে।
+   - ধাপ ২: Computer-এর power supply box-টি ঠিক এই কাজ করে। এর ভেতরের switch সেকেন্ডে হাজার হাজার বার on-off হয়ে voltage ঠিক রাখে। তাই নাম **SMPS**, অর্থাৎ Switched-Mode Power Supply।
+   - ধাপ ৩: এর প্রধান output তিনটি: +3.3 V, +5 V আর +12 V।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Item | Fact |
+   - A) RAM চলমান program আর data সাময়িকভাবে রাখে। এটি বিদ্যুৎ খরচ করে, নিয়ন্ত্রণ করে না।
+   - C) CMOS battery একটি ছোট coin আকারের battery। PC বন্ধ থাকলে এটি শুধু ঘড়ি আর BIOS setting বাঁচিয়ে রাখে।
+   - D) Heat sink ধাতুর তৈরি, CPU-র তাপ সরায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | যন্ত্র | কাজ |
    |---|---|
-   | SMPS / PSU | Converts AC to regulated DC (3.3 V, 5 V, 12 V) |
-   | UPS | External backup unit; gives power from a battery when mains fails |
-   | Voltage stabilizer / AVR | Keeps AC input steady; does not give backup |
-   | SMPS drawback | High-frequency switching creates electrical noise (EMI) |
-   | ATX main connector | 24-pin (older boards: 20-pin) |
+   | SMPS / PSU | AC থেকে regulated DC |
+   | VRM (motherboard-এ) | 12 V কমিয়ে CPU-র উপযোগী voltage দেয় |
+   | UPS | কারেন্ট গেলে battery থেকে backup |
+   | Voltage stabilizer / AVR | AC input-এর voltage স্থির রাখে, backup দেয় না |
+
+   - SMPS পুরোনো linear power supply-এর চেয়ে কম বিদ্যুৎ নষ্ট করে।
+   - ATX main connector-এ 24টি pin (পুরোনো board-এ 20টি)।
 
    </blockquote>
    </details>
@@ -68,25 +79,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) CMOS battery.** A small coin cell on the motherboard keeps the real-time clock (RTC) running and keeps the BIOS/UEFI settings saved while the computer is switched off.
+   **সঠিক উত্তর: (B) CMOS battery।** PC বন্ধ থাকলেও motherboard-এর এই ছোট battery ঘড়ি চালু রাখে আর setting মনে রাখে।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   The BIOS settings (boot order, date, time, passwords and so on) are kept in a tiny memory called *CMOS RAM*. CMOS RAM is volatile, which means it forgets everything without power. So the motherboard has a battery, usually a **CR2032** lithium coin cell, that powers this memory and the real-time clock (the chip that counts the date and time). When the battery dies, the PC shows the wrong date and time at every start, and the BIOS settings go back to their defaults.
+   - **BIOS/UEFI:** motherboard-এর একটি chip-এ রাখা ছোট program। Computer চালু করলে সবার আগে এটিই চলে।
+   - **BIOS setting:** তারিখ, সময়, কোন disk থেকে চালু হবে (boot order), password ইত্যাদি।
+   - **CMOS RAM:** এই setting রাখার খুব ছোট একটি memory। এটি **volatile**, মানে বিদ্যুৎ না পেলে সব ভুলে যায়।
+   - **System clock (RTC, Real-Time Clock):** যে ঘড়ি তারিখ ও সময় গোনে।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **A) RAM** is main memory. It loses all data when power goes off and does not store BIOS settings.
-   - **C) CPU cache** is very fast memory inside the processor. It is also volatile and is cleared at power-off.
-   - **D) GPU** is the graphics processor. It draws images; it does not keep the clock.
+   - ধাপ ১: PC বন্ধ করে plug খুলে রাখলেও পরদিন সময় ঠিক দেখায়। তার মানে কোথাও থেকে বিদ্যুৎ আসছে।
+   - ধাপ ২: সেই উৎস motherboard-এর coin আকারের battery, সাধারণত **CR2032** (3 V)।
+   - ধাপ ৩: এটি RTC আর CMOS RAM দুটিকেই বিদ্যুৎ দেয়। তাই উত্তর CMOS battery।
 
-   **Remember for the exam**
+   দেয়ালঘড়ির কথা ভাবুন: battery শেষ হলে সময় ভুল দেখায়। এখানেও তা-ই, battery দুর্বল হলে PC চালু করলেই ভুল তারিখ আসে।
 
-   - CMOS = *Complementary Metal-Oxide-Semiconductor*, the chip technology of that settings memory.
-   - Usual battery: CR2032, 3 V, lasts about 3 years or more; it is not rechargeable.
-   - Sign of a dead CMOS battery: wrong date/time and "CMOS checksum error" at boot.
-   - Clearing CMOS (remove the battery or use the CLR_CMOS jumper) resets BIOS settings and the BIOS password.
-   - The BIOS program itself is in flash ROM, so it is **not** lost when the battery dies; only the settings are.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A) RAM বিদ্যুৎ গেলেই খালি হয়ে যায়, BIOS setting-ও রাখে না।
+   - C) CPU cache হলো CPU-র ভেতরের খুব দ্রুত memory। এটিও volatile।
+   - D) GPU ছবি আঁকার processor, ঘড়ির সঙ্গে এর সম্পর্ক নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - CMOS = Complementary Metal-Oxide-Semiconductor।
+   - Battery নষ্ট হওয়ার লক্ষণ: বারবার ভুল সময়, setting আগের অবস্থায় ফিরে যাওয়া, "CMOS checksum error"।
+   - Battery খুলে রাখলে বা CLR_CMOS jumper বদলালে BIOS setting মুছে যায়।
+   - **BIOS program** থাকে flash ROM-এ, তাই battery শেষ হলেও সেটি মোছে না। মোছে শুধু **setting**।
 
    </blockquote>
    </details>
@@ -103,32 +124,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Overheating or insufficient power supply.** A restart that happens only under heavy load points to the two things that rise with load: heat and power demand.
+   **সঠিক উত্তর: (B) Overheating or insufficient power supply।** কাজের চাপ বাড়লে computer-এ দুটি জিনিস বাড়ে, তাপ আর বিদ্যুতের চাহিদা। তাই সন্দেহও আগে এই দুটির উপর।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   When the CPU and graphics card work hard, they draw much more current and produce much more heat. Two safety reactions then cause a sudden restart or shutdown:
+   - **Heavy processing load:** ভারী কাজ, যেমন বড় game, video editing বা লম্বা হিসাব। তখন CPU আর graphics card পুরো শক্তিতে চলে।
+   - **Overheating:** যন্ত্রাংশ অতিরিক্ত গরম হয়ে যাওয়া।
+   - **Insufficient power supply:** power supply unit (PSU) যতটা watt দিতে পারে, computer-এর তার চেয়ে বেশি লাগছে।
 
-   - **Overheating:** if the CPU gets too hot (dust in the fan, dried thermal paste, a failed fan), it protects itself by shutting the system down.
-   - **Weak power supply:** if the PSU (power supply unit) cannot give enough watts, or is old and failing, the voltage drops under load and the PC reboots.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   So a technician first checks CPU/GPU temperatures, cleans the fans and heat sink, and checks the PSU's wattage and health.
+   - ধাপ ১: সূত্রটা প্রশ্নেই আছে, "under heavy loads"। হালকা কাজে সমস্যা নেই, ভারী কাজে restart হয়।
+   - ধাপ ২: ভারী কাজে তাপ বাড়ে। Fan-এ ধুলা জমলে বা thermal paste শুকিয়ে গেলে তাপ বের হতে পারে না। তখন CPU নিজেকে বাঁচাতে system বন্ধ করে দেয়।
+   - ধাপ ৩: ভারী কাজে বিদ্যুৎও বেশি লাগে। PSU দুর্বল হলে voltage পড়ে যায়, আর PC হঠাৎ restart হয়।
+   - ধাপ ৪: তাই আগে দেখবেন temperature, fan ও heat sink-এর ধুলা, আর PSU-র watt।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **A) Faulty mouse** may stop the pointer from moving, but it cannot restart the PC.
-   - **C) Incorrect screen resolution** only makes the display look wrong.
-   - **D) Corrupted browser cache** is a software issue inside one program; it cannot reboot the machine.
+   - A) Mouse নষ্ট হলে pointer নড়বে না, কিন্তু PC restart হবে না।
+   - C) Screen resolution ভুল হলে শুধু ছবি বেমানান দেখায়।
+   - D) Browser cache নষ্ট হলে web page দেখাতে ঝামেলা হয়। এটি software-এর সমস্যা, আর প্রশ্ন hardware নিয়ে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Symptom | First suspect |
+   | লক্ষণ | আগে সন্দেহ করুন |
    |---|---|
-   | Restarts under heavy load | Overheating or weak PSU |
-   | No power at all, no fan | PSU, power cable, power button |
-   | Powers on, no display, beeps | RAM or graphics card |
-   | Wrong date/time at every boot | CMOS battery |
-   | Clicking noise, slow, SMART warning | Failing hard disk |
+   | ভারী কাজে restart | Overheating বা দুর্বল PSU |
+   | একদম চালু হয় না, fan-ও ঘোরে না | Power cable, PSU |
+   | চালু হয় কিন্তু display নেই, beep দেয় | RAM বা graphics card |
+   | প্রতিবার ভুল তারিখ ও সময় | CMOS battery |
+   | খটখট শব্দ, খুব ধীর | Hard disk |
 
    </blockquote>
    </details>
@@ -145,32 +170,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Chipset.** The chipset is a group of chips on the motherboard that controls the flow of data between the CPU, memory, storage and the other devices.
+   **সঠিক উত্তর: (A) Chipset।** Motherboard-এ কোন data কোন যন্ত্রাংশের কাছে যাবে, সেই যোগাযোগ সামলায় chipset।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   Think of the chipset as the traffic controller of the motherboard. Older PCs split it into two chips:
+   **Motherboard** হলো computer-এর প্রধান circuit board। CPU, RAM, disk, USB সব এর সঙ্গে লাগানো থাকে। কিন্তু এদের গতি আর ভাষা আলাদা, তাই মাঝখানে একজন "traffic police" দরকার। সেই কাজের chip বা chip-এর দলকেই বলে **chipset**।
 
-   - **Northbridge:** handled the fast links, such as RAM and the graphics slot.
-   - **Southbridge:** handled the slower links, such as USB, SATA disks, audio and the BIOS chip.
+   ![CPU-র সঙ্গে RAM ও chipset যুক্ত; chipset-এর সঙ্গে storage, USB, network ও audio যুক্ত](images/computer-fundamental-chipset-hub-0004.svg)
+   *সবুজ ঘরটি দেখুন: এখনকার PC-তে storage, USB, network আর audio chipset হয়ে CPU-র কাছে পৌঁছায়।*
 
-   In modern PCs the memory controller and the main graphics link moved into the CPU itself. The rest is now one chip, which Intel calls the **PCH** (Platform Controller Hub). It still connects the CPU to storage, USB, network and other I/O.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   ![Motherboard with labelled CPU slot, RAM slots, southbridge, PCI and AGP slots, USB port and power connector](images/computer-fundamental-motherboard-parts.webp)
-   *Figure: Main parts of a motherboard. Source: GeeksforGeeks.*
+   - ধাপ ১: পুরোনো PC-তে chipset-এ দুটি chip থাকত। **Northbridge** সামলাত দ্রুত অংশ (RAM, graphics), আর **Southbridge** সামলাত ধীর অংশ (USB, SATA disk, audio)।
+   - ধাপ ২: অর্থাৎ CPU, RAM, storage আর অন্য hardware-এর যোগাযোগ, প্রশ্নের পুরো তালিকাটাই chipset-এর হাতে ছিল।
+   - ধাপ ৩: এখন Northbridge-এর কাজ (যেমন RAM নিয়ন্ত্রণ) CPU-র ভেতরে চলে গেছে। বাকিটুকু করে একটি chip। Intel এর নাম দিয়েছে **PCH** (Platform Controller Hub)।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **B) CMOS battery** only keeps the clock and BIOS settings alive.
-   - **C) Heat sink** only removes heat from a chip.
-   - **D) Power connector** only brings power from the PSU to the board.
+   - B) CMOS battery শুধু ঘড়ি আর BIOS setting বাঁচিয়ে রাখে।
+   - C) Heat sink শুধু chip-এর তাপ সরায়।
+   - D) Power connector দিয়ে শুধু বিদ্যুৎ আসে, data নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Northbridge = fast devices (RAM, graphics); Southbridge = slow I/O (USB, SATA, audio, BIOS).
-   - Intel PCH and AMD's "FCH" are today's single-chip chipsets.
-   - The chipset decides which CPUs, RAM types and how many USB/SATA ports a board supports.
-   - Motherboard = main circuit board; it holds the CPU socket, RAM slots, chipset, expansion slots and BIOS chip.
+   - Northbridge = দ্রুত (RAM, graphics), CPU-র কাছে। Southbridge = ধীর I/O (USB, SATA, audio, BIOS)।
+   - মনে রাখার কৌশল: মানচিত্রে North উপরে, CPU-ও উপরে।
+   - Board-এ কোন CPU চলবে আর কয়টি USB/SATA port থাকবে, তা অনেকটাই chipset ঠিক করে।
 
    </blockquote>
    </details>
@@ -187,30 +212,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) 288 pins.** A standard desktop DDR4 DIMM has 288 pins (contacts) along its edge.
+   **সঠিক উত্তর: (D) 288 pins।** Desktop-এর DDR4 RAM stick-এর নিচের ধারে মোট 288টি pin থাকে।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   *DIMM* (Dual In-line Memory Module) is the long RAM stick used in desktop PCs. Every RAM generation has its own pin count and its own notch position, so a module cannot be put into the wrong slot by mistake. DDR4 desktop modules have 288 pins and run at 1.2 V. Laptops use the shorter *SO-DIMM* (Small Outline DIMM), which for DDR4 has 260 pins.
+   - **DIMM (Dual In-line Memory Module):** desktop computer-এর লম্বা RAM stick।
+   - **SO-DIMM (Small Outline DIMM):** laptop-এর ছোট RAM stick।
+   - **Pin:** stick-এর নিচের ধারের সোনালি দাগগুলো। এগুলো দিয়েই motherboard-এর সঙ্গে data আর বিদ্যুৎ আদান-প্রদান হয়।
+   - **DDR4:** RAM-এর চতুর্থ DDR প্রজন্ম (DDR = Double Data Rate)।
 
-   **Why the other options are wrong**
+   প্রতিটি প্রজন্মের stick-এ একটি খাঁজ (notch) থাকে, আর তার জায়গা আলাদা। তাই DDR3-এর slot-এ DDR4 ঢোকে না। ভুল RAM লাগানো ঠেকাতেই এই ব্যবস্থা।
 
-   - **A) 184 pins** is the pin count of a desktop DDR (DDR1) DIMM.
-   - **B) 240 pins** is the pin count of desktop DDR2 and DDR3 DIMMs.
-   - **C) 260 pins** is the DDR4 **laptop** SO-DIMM, not the desktop DIMM.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: প্রশ্নে "desktop" আর "DIMM" আছে, তাই laptop-এর SO-DIMM-এর সংখ্যা বাদ।
+   - ধাপ ২: "DDR4" আছে, তাই নিচের table-এর DDR4 row দেখুন।
+   - ধাপ ৩: DDR4-এর DIMM = **288 pin**।
 
-   | Type | Desktop DIMM pins | Laptop SO-DIMM pins | Voltage |
+   | প্রজন্ম | Desktop DIMM | Laptop SO-DIMM | Voltage |
    |---|---|---|---|
-   | SDR SDRAM | 168 | 144 | 3.3 V |
    | DDR | 184 | 200 | 2.5 V |
    | DDR2 | 240 | 200 | 1.8 V |
    | DDR3 | 240 | 204 | 1.5 V |
-   | DDR4 | 288 | 260 | 1.2 V |
+   | **DDR4** | **288** | 260 | 1.2 V |
    | DDR5 | 288 | 262 | 1.1 V |
 
-   DDR3 and DDR4 notches are in different places, so the sticks are not interchangeable.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A) 184 pin প্রথম প্রজন্মের DDR DIMM-এর।
+   - B) 240 pin DDR2 আর DDR3 DIMM-এর।
+   - C) 260 pin DDR4-এরই, তবে **laptop**-এর SO-DIMM-এর। ফাঁদ এটাই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Desktop-এর ক্রম: 184, 240, 240, 288, 288।
+   - DDR4 ও DDR5 দুটিতেই 288 pin, তবু একটির জায়গায় অন্যটি লাগে না। খাঁজের জায়গা আর voltage আলাদা।
+   - প্রজন্ম যত নতুন, voltage তত কম।
 
    </blockquote>
    </details>
@@ -227,33 +264,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) +12 V.** In an ATX power supply the yellow wires carry +12 V.
+   **সঠিক উত্তর: (C) +12 V।** ATX power supply-এর হলুদ (yellow) তারে +12 V থাকে।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   ATX is the standard shape and wiring for desktop motherboards and power supplies. The wires are colour-coded so a technician can test them with a multimeter. The +12 V (yellow) rail is the strongest rail. It feeds the CPU voltage regulator, the graphics card, fans and drive motors. The voltages must stay within about ±5% of their correct value.
+   - **ATX:** desktop computer-এর motherboard আর power supply-এর মাপ ও সংযোগের প্রচলিত standard।
+   - **Power supply** দেয়ালের AC বিদ্যুৎকে কয়েক রকম DC voltage-এ বদলায়। কোন তারে কত voltage, তা চেনার জন্য তারের রং আলাদা রাখা হয়।
+   - **Ground (কালো তার):** 0 V, অর্থাৎ মাপার শুরুর বিন্দু।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **A) +3.3 V** is carried by the **orange** wires.
-   - **B) +5 V** is carried by the **red** wires.
-   - **D) −12 V** is carried by the **blue** wire.
+   - ধাপ ১: Multimeter (voltage মাপার যন্ত্র) DC voltage mode-এ রাখুন।
+   - ধাপ ২: কালো probe কালো তারে (ground), লাল probe হলুদ তারে ধরুন।
+   - ধাপ ৩: ঠিক থাকলে প্রায় **+12 V** দেখাবে। 5% কম-বেশি চলে, অর্থাৎ 11.4 V থেকে 12.6 V।
 
-   **Remember for the exam**
+   এই 12 V দিয়েই চলে CPU-র voltage regulator, graphics card, fan আর disk-এর motor। এগুলোর বেশি শক্তি লাগে।
 
-   | Wire colour | Signal |
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A) +3.3 V থাকে **কমলা** (orange) তারে।
+   - B) +5 V থাকে **লাল** (red) তারে।
+   - D) −12 V থাকে **নীল** (blue) তারে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | তারের রং | কী থাকে |
    |---|---|
-   | Yellow | +12 V |
-   | Red | +5 V |
-   | Orange | +3.3 V |
-   | Black | Ground (0 V) |
-   | Blue | −12 V |
-   | Purple | +5 V standby (5VSB) |
-   | Green | PS_ON (short to ground to turn the PSU on) |
-   | Grey | Power Good (PWR_OK) |
+   | হলুদ (yellow) | +12 V |
+   | লাল (red) | +5 V |
+   | কমলা (orange) | +3.3 V |
+   | কালো (black) | Ground, 0 V |
+   | নীল (blue) | −12 V |
+   | বেগুনি (purple) | +5 V standby |
+   | সবুজ (green) | PS_ON, PSU চালু করার সংকেত |
+   | ধূসর (grey) | Power Good সংকেত |
 
-   - ATX main connector: 24 pins; extra CPU connector: 4 or 8 pins (12 V).
-   - The "paper-clip test" joins green to a black wire to start a PSU outside a PC.
+   - এই রং প্রচলিত নিয়ম, বাধ্যতামূলক নয়। নতুন অনেক PSU-তে সব তারই কালো, তখন pin-এর অবস্থান দেখে মাপতে হয়।
 
    </blockquote>
    </details>
@@ -270,31 +316,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Fuser assembly.** The fuser melts the toner and presses it into the paper. If it fails, the toner just sits on top of the page and smears when touched.
+   **সঠিক উত্তর: (B) Fuser assembly।** Fuser তাপ আর চাপ দিয়ে toner-কে কাগজে বসিয়ে দেয়। এটি নষ্ট হলে toner আলগা থাকে, আর হাত লাগলেই ছড়িয়ে যায়।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   Toner is a fine plastic powder. After it is moved onto the paper, it is only held there loosely. The page then passes between two rollers in the fuser: a hot roller and a pressure roller. Heat melts the plastic and pressure pushes it into the paper fibres, so the print becomes permanent. A fuser that is not heating enough (worn heating element, bad thermistor, worn roller) leaves loose toner that rubs off with a finger.
+   - **Toner:** laser printer-এর কালি। এটি তরল নয়, খুব মিহি শুকনো গুঁড়া।
+   - **Drum:** গোল নলের মতো অংশ। এর উপর laser দিয়ে লেখার ছাপ তৈরি হয়, আর toner সেই ছাপে লাগে।
+   - **Fuser:** দুটি roller, একটি গরম আর একটি চাপ দেয়। কাগজ এদের মাঝখান দিয়ে বের হয়।
 
-   **Why the other options are wrong**
+   ![আলগা toner নিয়ে কাগজ গরম roller ও চাপ roller-এর মাঝ দিয়ে গেলে toner গলে কাগজে বসে যায়](images/computer-fundamental-fuser-heat-pressure-0007.svg)
+   *মাঝের দুটি roller-ই fuser: বামে toner আলগা, ডানে পাকা।*
 
-   - **A) Drum unit** builds the image. A bad drum gives repeated marks, lines or faded spots, not loose toner.
-   - **C) Pickup roller** pulls paper from the tray. A bad one causes paper jams or no paper feed.
-   - **D) Wiper (cleaning) blade** scrapes leftover toner off the drum. A bad blade causes streaks or ghost images.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: লেখা কাগজে ঠিকই এসেছে। তার মানে drum আর toner-এর কাজ হয়েছে।
+   - ধাপ ২: কিন্তু ছুঁলেই মুছে যাচ্ছে। তার মানে toner গলে কাগজের আঁশে বসেনি।
+   - ধাপ ৩: গলানোর কাজ fuser-এর। তাই নষ্ট অংশ **fuser assembly**।
 
-   Laser printing steps, in order:
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - Processing (page turned into a bitmap in printer memory)
-   - Charging (drum gets a uniform negative charge)
-   - Exposing / writing (laser draws the image on the drum)
-   - Developing (toner sticks to the drawn areas)
-   - Transferring (toner moves from drum to paper)
-   - Fusing (heat + pressure bond toner to paper)
-   - Cleaning (blade removes leftover toner)
+   - A) Drum নষ্ট হলে একই দাগ বারবার আসে বা লেখা ঝাপসা হয়।
+   - C) Pickup roller tray থেকে কাগজ টানে। নষ্ট হলে কাগজ ওঠে না বা আটকে যায়।
+   - D) Wiper blade drum-এর বাড়তি toner চেঁছে পরিষ্কার করে। নষ্ট হলে লম্বা দাগ বা আগের পাতার হালকা ছাপ দেখা যায়।
 
-   Laser = toner, non-impact. Inkjet = liquid ink. Dot matrix = impact with ribbon. Thermal = heat on special paper.
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   Laser printing-এর ৭টি ধাপ, ক্রম অনুযায়ী:
+
+   | ধাপ | কী হয় |
+   |---|---|
+   | 1. Processing | পাতাটি ছবির মতো করে memory-তে সাজানো |
+   | 2. Charging | Drum-এ সমান negative charge দেওয়া |
+   | 3. Exposing | Laser দিয়ে drum-এ লেখার ছাপ |
+   | 4. Developing | ছাপে toner লাগা |
+   | 5. Transferring | Drum থেকে কাগজে toner যাওয়া |
+   | 6. **Fusing** | তাপ ও চাপে toner পাকা হওয়া |
+   | 7. Cleaning | Drum পরিষ্কার করা |
 
    </blockquote>
    </details>
@@ -311,28 +368,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Reduce hardware failures.** Preventive maintenance means checking and servicing equipment on a schedule, so small problems are fixed before they become breakdowns.
+   **সঠিক উত্তর: (B) Reduce hardware failures।** যন্ত্র নষ্ট হওয়ার আগেই যত্ন নেওয়ার উদ্দেশ্য হলো নষ্ট হওয়া কমানো।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   In preventive maintenance you do not wait for a machine to break. You inspect, clean and service it at regular times. For a computer this means removing dust from fans and heat sinks, checking cables and connectors, checking disk health (SMART), updating drivers and firmware, and replacing worn parts such as old batteries or fans. The result is fewer unexpected failures, less downtime and a longer equipment life.
+   - **Maintenance:** যন্ত্র ভালো রাখার জন্য দেখাশোনা আর মেরামত।
+   - **Preventive:** "prevent" মানে আগেভাগে ঠেকানো। তাই **preventive maintenance** হলো নষ্ট হওয়ার আগেই নিয়ম করে করা যত্ন।
 
-   **Why the other options are wrong**
+   মোটরসাইকেলের engine oil-এর কথা ভাবুন। Engine বসে যাওয়ার অপেক্ষা না করে নির্দিষ্ট সময় পরপর oil বদলানো হয়। এটাই preventive maintenance।
 
-   - **A) Increase user accounts** is an administration task, not maintenance.
-   - **C) Increase storage usage** is not a goal of maintenance at all.
-   - **D) Replace operating systems** is an upgrade or reinstall, not routine preventive care.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: Computer-এ এর উদাহরণ: fan ও heat sink-এর ধুলা পরিষ্কার, cable ঠিকমতো লাগানো কি না দেখা, disk-এর স্বাস্থ্য পরীক্ষা, পুরোনো battery বা fan বদলানো।
+   - ধাপ ২: ধুলা পরিষ্কার থাকলে যন্ত্র কম গরম হয়, আর disk-এর সমস্যা আগেই ধরা পড়ে। ফলে হঠাৎ নষ্ট হওয়া কমে।
+   - ধাপ ৩: অপশনের মধ্যে এই ফলটিই লেখা আছে B-তে, hardware failure কমানো।
 
-   | Type | When work is done |
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A) User account বাড়ানো system administrator-এর কাজ, যন্ত্রের যত্ন নয়।
+   - C) Storage-এর ব্যবহার বাড়ানো কোনো maintenance-এর লক্ষ্যই নয়।
+   - D) Operating system বদলানো হলো upgrade বা নতুন install, নিয়মিত যত্ন নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | ধরন | কখন করা হয় |
    |---|---|
-   | Preventive | On a fixed schedule, before failure |
-   | Corrective / breakdown (reactive) | After something fails |
-   | Predictive | When sensor data or trends show failure is coming |
+   | Preventive | নষ্ট হওয়ার **আগে**, নির্দিষ্ট সময় পরপর |
+   | Corrective (reactive) | নষ্ট হওয়ার **পরে** |
+   | Predictive | Sensor বা data দেখে যখন বোঝা যায় যে শিগগির নষ্ট হবে |
 
-   - Corrective (breakdown) maintenance is usually the most costly, because of downtime.
-   - Common PC preventive tasks: dust cleaning, thermal paste renewal, backup, antivirus and OS updates, UPS battery check.
+   - Preventive maintenance-এর লাভ: কম downtime (যন্ত্র বন্ধ থাকার সময়) আর যন্ত্রের লম্বা আয়ু।
+   - শুধু corrective-এর উপর ভরসা করলে হঠাৎ কাজ বন্ধ হয়, খরচও বেশি পড়তে পারে।
 
    </blockquote>
    </details>
@@ -349,23 +415,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) RAM.** Among the listed parts, only RAM is checked during POST, and faulty or loose RAM is one of the most common reasons for "power on, no display".
+   **সঠিক উত্তর: (C) RAM।** অপশনগুলোর মধ্যে শুধু RAM-এর সমস্যাতেই computer চালু হওয়ার পরীক্ষায় আটকে যায় আর screen কালো থাকে।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   *POST* (Power-On Self-Test) is the first check the BIOS runs when you switch on a PC. It tests the CPU, the RAM, the graphics adapter and other core parts. If the RAM is missing, badly seated or faulty, POST stops before it can show anything on screen. Usually the PC gives a beep code instead (for example, a long continuous beep on many boards). The usual fix is to remove the RAM stick, clean its contacts and seat it again, or test with another stick. The motherboard, CPU, graphics card or PSU can also cause this, so diagnosis is still needed.
+   - **POST (Power-On Self-Test):** computer চালু হওয়ার সঙ্গে সঙ্গে নিজের hardware নিজে পরীক্ষা করা। কাজটি করে BIOS, operating system আসার আগেই।
+   - POST দেখে CPU, RAM, graphics card-এর মতো জরুরি অংশ ঠিক আছে কি না।
+   - জরুরি কিছু না পেলে POST থেমে যায়। তখন screen-এ কিছু দেখানো যায় না, তাই PC **beep** শব্দ দিয়ে জানায়। এর নাম **beep code**।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **A) Printer**, **B) Mouse** and **D) Speaker** are external peripherals. POST does not need them, so they cannot stop the screen from showing.
+   - ধাপ ১: "Powers on" মানে বিদ্যুৎ আসছে, fan ঘুরছে।
+   - ধাপ ২: "No display and POST fails" মানে জরুরি কোনো অংশে সমস্যা।
+   - ধাপ ৩: Printer, mouse, speaker না থাকলেও computer চালু হয়। কিন্তু RAM ছাড়া CPU কাজের data রাখবে কোথায়? তাই সম্ভাব্য কারণ **RAM**।
 
-   **Remember for the exam**
+   সহজ সমাধান: PC বন্ধ করে plug খুলুন, RAM stick খুলে তার pin পরিষ্কার করে আবার শক্ত করে বসান। না হলে অন্য stick দিয়ে দেখুন।
 
-   - POST is run by the BIOS/UEFI firmware, before the operating system loads.
-   - One short beep = POST passed (on most BIOSes).
-   - Continuous or repeated beeps = memory problem on many boards.
-   - One long + two short beeps = video card problem (original IBM / CompTIA A+).
-   - No beep and no fan = check power supply first.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A) Printer বাইরের যন্ত্র, শুধু ছাপায় লাগে।
+   - B) Mouse না থাকলেও PC চালু হয় আর ছবি আসে।
+   - D) Speaker নষ্ট হলে শুধু শব্দ শোনা যায় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - POST চালায় BIOS/UEFI, operating system নয়।
+   - একটি ছোট beep = সাধারণত সব ঠিক।
+   - লম্বা বা বারবার beep = অনেক board-এ RAM-এর সমস্যা।
+   - একটি লম্বা ও দুটি ছোট beep = সাধারণত video-র সমস্যা।
+   - Beep-এর অর্থ BIOS নির্মাতাভেদে (AMI, Award, Phoenix) বদলায়, তাই manual দেখতে হয়।
+   - Graphics card, CPU বা motherboard-এর দোষেও display না আসতে পারে, তবে সেগুলো এখানে অপশনে নেই।
 
    </blockquote>
    </details>
@@ -382,28 +461,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Drive replacement without shutting down.** A hot-swappable drive can be pulled out and replaced while the server keeps running.
+   **সঠিক উত্তর: (B) Drive replacement without shutting down।** Hot-swappable drive server চালু রেখেই খুলে বদলানো যায়।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   *Hot swapping* means removing or adding a part while the system is powered on and working. Servers use it so that a failed disk can be changed without stopping services, which means **no downtime**. It needs support from the hardware (a hot-swap drive bay and backplane, and an interface such as SATA or SAS) and usually a RAID array, so the data is still safe and available while one disk is missing. After the new disk goes in, the RAID controller rebuilds the data onto it.
+   - **Server:** যে computer অন্য অনেক computer-কে সেবা দেয়, যেমন bank-এর server। এটি দিনরাত চালু রাখতে হয়।
+   - **Drive:** data রাখার disk, অর্থাৎ HDD বা SSD।
+   - **Swap** মানে অদলবদল। **Hot** মানে এখানে গরম নয়, "চালু অবস্থায়"। তাই **hot swap** = চালু অবস্থায় বদলানো।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **A) Increased CPU speed** — hot swap does not change processing speed.
-   - **C) Automatic encryption** — encryption is a separate feature (for example self-encrypting drives).
-   - **D) Reduced RAM usage** — drive bays have nothing to do with memory use.
+   - ধাপ ১: ধরুন bank-এর server-এ একটি disk নষ্ট হলো। Server বন্ধ করলে ATM, online banking সব থেমে যাবে।
+   - ধাপ ২: Hot-swappable disk হলে technician সামনে থেকে নষ্ট disk টেনে বের করে নতুনটি ঢুকিয়ে দেন। Server চলতেই থাকে।
+   - ধাপ ৩: তাহলে এর প্রধান সুবিধা, বন্ধ না করেই drive বদলানো। একে বলে "no downtime"।
 
-   **Remember for the exam**
+   Data হারায় না কেন? এর সঙ্গে সাধারণত **RAID** থাকে, অর্থাৎ কয়েকটি disk মিলে এমনভাবে data রাখা যে একটি নষ্ট হলেও বাকিগুলো থেকে data পাওয়া যায়। নতুন disk ঢোকালে RAID তাতে data আবার গড়ে নেয় (rebuild)।
 
-   | Term | Meaning |
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A) CPU-র গতি disk বদলানোর সুবিধার সঙ্গে বাড়ে না।
+   - C) Encryption (data গোপন করে রাখা) আলাদা সুবিধা, hot swap থাকলেই আসে না।
+   - D) RAM-এর ব্যবহার drive খোলা-লাগানোর উপর নির্ভর করে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | শব্দ | মানে |
    |---|---|
-   | Hot swap | Remove or replace a part while the system runs |
-   | Hot plug | Add a part while the system runs (e.g. USB device) |
-   | Cold swap | System must be powered off first (e.g. desktop CPU, RAM) |
-   | Hot spare | Extra disk already installed that takes over automatically |
+   | Hot swap | চালু অবস্থায় বদলানো |
+   | Cold swap | আগে বন্ধ করে তারপর বদলানো |
+   | Hot spare | আগে থেকে লাগানো বাড়তি disk, একটি নষ্ট হলে নিজে থেকেই কাজে নামে |
 
-   - Hot-swappable examples: USB, SATA/SAS drives in server bays, redundant power supplies.
+   - Hot swap-এর জন্য hardware-এর support লাগে, সাধারণ PC-র ভেতরের disk চালু অবস্থায় টানা যাবে না।
+   - USB device-ও চালু অবস্থায় লাগানো-খোলা যায়।
 
    </blockquote>
    </details>
@@ -420,30 +509,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Storage health indicators.** SMART is a self-check system built into hard disks and SSDs that watches the drive's health and warns before it fails.
+   **সঠিক উত্তর: (C) Storage health indicators।** SMART হলো disk-এর নিজের স্বাস্থ্য নিজে পরীক্ষা করার ব্যবস্থা।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   *SMART* stands for **Self-Monitoring, Analysis and Reporting Technology**. The drive keeps counters called *attributes*, and compares them with safe limits set by the maker. If a value crosses its limit, the drive reports "failure predicted", so you can back up and replace it in time. Common attributes are:
+   **SMART** = **S**elf-**M**onitoring, **A**nalysis and **R**eporting **T**echnology। নামটি ভাঙলেই কাজ বোঝা যায়: নিজে নজর রাখা, বিশ্লেষণ করা, আর জানানো। এটি HDD ও SSD-র ভেতরেই থাকে।
 
-   - Reallocated sectors count (bad sectors moved to spare space)
-   - Current pending sectors and uncorrectable errors
-   - Temperature
-   - Power-on hours and power cycle count
-   - For SSDs: wear level, program/erase failures, percentage used
+   - **Storage device:** যেখানে data স্থায়ীভাবে থাকে, যেমন HDD, SSD।
+   - **Health indicator:** এমন সংখ্যা যা দেখে বোঝা যায় disk ভালো আছে কি না। মানুষের যেমন জ্বর বা রক্তচাপ।
+   - **Sector:** disk-এর ছোট ছোট ঘর, যেখানে data লেখা হয়।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **A) Network speed** is measured by network tools, not by the drive.
-   - **B) CPU utilization** is shown by Task Manager or `top`.
-   - **D) RAM capacity** is reported by the BIOS/OS, not by SMART.
+   - ধাপ ১: SMART disk-এর ভেতরের কিছু হিসাব রাখে: temperature, মোট কত ঘণ্টা চলেছে, কয়টি sector নষ্ট হয়েছে।
+   - ধাপ ২: কোনো হিসাব নির্মাতার দেওয়া সীমা পার হলে সতর্ক করে যে disk নষ্ট হতে পারে।
+   - ধাপ ৩: তখন আপনি আগেই backup নিয়ে disk বদলাতে পারেন। অর্থাৎ SMART দেখে storage-এর স্বাস্থ্য।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - SMART works in both HDDs and SSDs (NVMe drives have their own SMART/health log).
-   - Tools that read SMART: `smartctl` (smartmontools), CrystalDiskInfo.
-   - SMART is predictive: it warns, but it cannot catch every sudden failure.
-   - A rising reallocated-sector count is the classic early sign of a dying hard disk.
+   - A) Network speed মাপে network tool, disk নয়।
+   - B) CPU utilization (CPU কতটা ব্যস্ত) দেখায় Task Manager।
+   - D) RAM কত GB, তা জানায় BIOS বা operating system।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Reallocated sector count:** নষ্ট sector-এর data যতবার বাড়তি sector-এ সরানো হয়েছে। এটি বাড়তে থাকলে hard disk নষ্ট হওয়ার বড় লক্ষণ।
+   - SMART সব আগে থেকে ধরতে পারে না। Google-এর এক গবেষণায় 36% নষ্ট drive-এ আগে কোনো SMART error-ই ছিল না (temperature বাদে)। তাই backup লাগবেই।
+   - SMART দেখার tool: CrystalDiskInfo, `smartctl`।
 
    </blockquote>
    </details>
@@ -699,27 +791,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Single-Board Computer.** A Raspberry Pi is a complete small computer built on one circuit board.
+   **সঠিক উত্তর: (d) Single-Board Computer।** Raspberry Pi একটি মাত্র circuit board-এর উপর বানানো পুরো একটি ছোট computer।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   A *single-board computer* (SBC) puts everything a computer needs on one board: processor, RAM, input/output ports and storage interface. The Raspberry Pi, made by the Raspberry Pi Foundation (UK, first model in 2012), uses an ARM-based Broadcom *system-on-chip* (SoC — CPU, GPU and other parts in one chip). It has USB ports, HDMI, Ethernet/Wi-Fi, a microSD card slot for storage, and a 40-pin **GPIO** header (General-Purpose Input/Output pins) to connect sensors, LEDs and motors. It runs a full operating system such as Raspberry Pi OS (based on Debian Linux).
+   সাধারণ desktop-এ CPU, RAM-এর মতো অংশগুলো আলাদা আলাদা কিনে একসঙ্গে জোড়া লাগাতে হয়। একটি অংশ নষ্ট হলে সেটি খুলে বদলানোও যায়। **Single-board computer (SBC)**-তে এগুলো আগে থেকেই এক board-এ বসানো থাকে। নামের মানেও তা-ই: একটি মাত্র board-এর computer। আকারে এটি প্রায় একটি ATM card-এর সমান, দামও সাধারণ computer-এর চেয়ে অনেক কম। তাই শেখার কাজে আর ছোটখাটো যন্ত্র বানাতে এটি জনপ্রিয়।
 
-   **Why the other options are wrong**
+   Raspberry Pi-তে থাকে:
 
-   - **(a) Microprocessor only** — a microprocessor is just the CPU chip. The Pi has the CPU plus memory, ports and storage.
-   - **(b) Network Switch** — a switch forwards network frames between devices; the Pi is a general computer.
-   - **(c) Sensor Module** — a sensor only measures something (heat, light). The Pi reads sensors; it is not one.
+   - **SoC (System-on-Chip):** এক chip-এর ভেতরে CPU, GPU ইত্যাদি। Pi-তে Broadcom-এর ARM ধরনের chip থাকে।
+   - RAM, আর keyboard, mouse ও monitor লাগানোর জায়গা (USB ও HDMI port)।
+   - microSD card-এর জায়গা, যা এর disk-এর কাজ করে।
+   - 40টি **GPIO pin** (General-Purpose Input/Output): LED, sensor, motor লাগানোর pin।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Board | Type | Runs an OS? |
+   - ধাপ ১: Monitor, keyboard আর microSD card লাগালেই Raspberry Pi-তে operating system চলে। এর নিজের OS-এর নাম Raspberry Pi OS, Debian Linux থেকে তৈরি।
+   - ধাপ ২: তখন এতে লেখালেখি করা, internet দেখা বা program বানানো যায়, ঠিক সাধারণ computer-এর মতোই। অর্থাৎ এটি শুধু একটি chip বা sensor নয়, পুরো computer।
+   - ধাপ ৩: সব আছে এক board-এ, তাই নাম single-board computer।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Microprocessor শুধু CPU chip। Pi-তে CPU ছাড়াও RAM, port, storage-এর জায়গা আছে।
+   - (b) Network switch এক network-এর যন্ত্রগুলোর মধ্যে data পৌঁছে দেয়।
+   - (c) Sensor module তাপ, আলো ইত্যাদি মাপে। Pi sensor-এর মান পড়তে পারে, কিন্তু নিজে sensor নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Board | ধরন | OS চলে? |
    |---|---|---|
-   | Raspberry Pi | Single-board computer (ARM) | Yes (Linux) |
-   | Arduino Uno | Microcontroller board (ATmega328P) | No, runs one sketch |
-   | Raspberry Pi Pico | Microcontroller board (RP2040) | No |
+   | Raspberry Pi | Single-board computer | হ্যাঁ (Linux) |
+   | Arduino Uno | Microcontroller board (ATmega328P) | না, একটি program চলে |
+   | Raspberry Pi Pico | Microcontroller board (RP2040) | না |
 
-   - Microcontroller = CPU + RAM + ROM + I/O on one chip; microprocessor = CPU only.
+   - প্রথম Raspberry Pi আসে 2012 সালে।
+   - Microcontroller = এক chip-এ CPU, memory ও I/O, সাধারণত একটি নির্দিষ্ট কাজের জন্য।
 
    </blockquote>
    </details>
@@ -931,27 +1037,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) MPSU.** The power supply unit is the part that regulates and supplies power to the motherboard. "MPSU" here most likely means the (motherboard) power supply unit, i.e. the SMPS/PSU.
+   **সঠিক উত্তর: (ঘ) MPSU।** Motherboard-এ ঠিক মাপের বিদ্যুৎ দেয় power supply unit, আর অপশনগুলোর মধ্যে এটিই সেই অর্থ বোঝায়।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   The PSU (power supply unit), which in a PC is an SMPS (Switched-Mode Power Supply), takes AC power from the wall and gives the motherboard steady DC voltages: +3.3 V, +5 V and +12 V. It connects to the board through the 24-pin ATX connector and the 4/8-pin CPU connector. On the board, small voltage regulator circuits (VRMs) then lower the 12 V to the exact voltage the CPU needs. So power control is the job of the power supply side, which is what option (ঘ) points to. The term "MPSU" is unusual and is probably a misprint of SMPS or PSU.
+   - **PSU (Power Supply Unit):** computer-এর ভেতরের power box। দেয়ালের AC বিদ্যুৎ নিয়ে স্থির DC বিদ্যুৎ দেয়।
+   - **SMPS (Switched-Mode Power Supply):** PC-র PSU যে পদ্ধতিতে বানানো, তার নাম। তাই দুটি নাম একই box বোঝাতে চলে।
+   - **MPSU** প্রচলিত কোনো শব্দ নয়, খুঁজে এর স্বীকৃত অর্থ পাওয়া যায়নি। সম্ভবত SMPS বা PSU লিখতে গিয়ে ছাপার ভুল।
 
-   **Why the other options are wrong**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - **(ক) BIOS** — firmware (a program in a ROM/flash chip) that starts the hardware; it does not supply power.
-   - **(খ) UPS** — Uninterruptible Power Supply; an external box that gives backup power during a power cut. It is not part of the motherboard.
-   - **(গ) CPU** — the processor; it uses power but does not control the power supply.
+   - ধাপ ১: PSU 220 V AC থেকে +3.3 V, +5 V আর +12 V DC বানায়।
+   - ধাপ ২: 24-pin connector দিয়ে তা motherboard-এ যায়।
+   - ধাপ ৩: Board-এর **VRM** (Voltage Regulator Module) 12 V কমিয়ে CPU-র দরকারি অল্প voltage (1 V-এর কাছাকাছি) বানায়।
+   - ধাপ ৪: অপশনের মধ্যে "power supply unit" কথাটি আছে শুধু MPSU-র নামে। তাই উত্তর ঘ।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Device | Job |
+   - ক. BIOS একটি firmware (chip-এ রাখা program), computer চালু করে। বিদ্যুৎ দেয় না।
+   - খ. UPS (Uninterruptible Power Supply) বাইরের যন্ত্র, কারেন্ট গেলে battery থেকে কিছুক্ষণ চালায়। এটি motherboard-এর অংশ নয়। ফাঁদ এটাই।
+   - গ. CPU হিসাব করে, আর নিজেই বিদ্যুৎ খরচ করে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | নাম | কাজ |
    |---|---|
-   | SMPS / PSU | AC → regulated DC for the motherboard and drives |
-   | VRM (on motherboard) | Steps 12 V down to CPU core voltage |
-   | UPS | Battery backup during power failure |
-   | Voltage stabilizer / AVR | Keeps AC input voltage steady |
-   | CMOS battery | Keeps clock and BIOS settings when PC is off |
+   | SMPS / PSU | AC থেকে স্থির DC |
+   | VRM | Motherboard-এ CPU-র voltage ঠিক করা |
+   | UPS | কারেন্ট গেলে backup |
+   | AVR / stabilizer | AC input-এর voltage স্থির রাখা |
+   | CMOS battery | PC বন্ধ থাকলে ঘড়ি ও BIOS setting রাখা |
 
    </blockquote>
    </details>
@@ -1070,8 +1185,8 @@
    - **Slot:** motherboard-এর লম্বা সরু খাঁজ, যেখানে card চেপে বসানো হয়।
    - **"CPU":** আসল অর্থ processor। তবে অনেকে computer-এর বাক্সটাকেই (system unit) CPU বলেন। এই অপশনে সেই কথ্য অর্থটাই ধরা হয়েছে।
 
-   ![Motherboard-এ চিহ্নিত PCI slot, AGP slot, RAM slot, CPU slot ও power connector](images/computer-fundamental-motherboard-parts.webp)
-   *PCI ও AGP লেখা জায়গাগুলো দেখুন, এগুলোই expansion slot।*
+   ![Expansion card-এর নিচের সোনালি ধারটি motherboard-এর expansion slot-এ চেপে বসানো হচ্ছে](images/computer-fundamental-expansion-card-slot-0025.svg)
+   *সবুজ ঘরটিই slot: card-এর সোনালি ধার এর ভেতরে ঢোকে।*
 
    **এবার প্রশ্নটা সমাধান করি**
 
@@ -1210,29 +1325,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) Basic Input / Output System.** BIOS is the firmware that starts the computer's hardware when it is switched on and then loads the operating system.
+   **সঠিক উত্তর: (a) Basic Input / Output System।** Computer চালু হলে সবার আগে যে ছোট program চলে, তার পুরো নাম এটি।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   *Firmware* is software stored permanently in a chip on the hardware. The BIOS lives in a ROM/flash chip on the motherboard. When you press the power button, the BIOS:
+   নামটি ভেঙে দেখুন:
 
-   - runs **POST** (Power-On Self-Test) to check the CPU, RAM, graphics and keyboard,
-   - sets up the basic hardware,
-   - finds a bootable device in the set **boot order**,
-   - loads the boot loader from that device, which then starts the operating system.
+   - **Basic:** প্রাথমিক, একেবারে শুরুর
+   - **Input / Output:** keyboard, disk, screen-এর মতো যন্ত্রের সঙ্গে data আদান-প্রদান
+   - **System:** ব্যবস্থা
 
-   **Why the other options are wrong**
+   অর্থাৎ যন্ত্রাংশের সঙ্গে কথা বলার প্রাথমিক ব্যবস্থা। BIOS থাকে motherboard-এর flash ROM chip-এ। Hardware-এর ভেতরে স্থায়ীভাবে রাখা এমন software-কে বলে **firmware**।
 
-   - **b) Basic Interrupt / Output System** and **c) Basic Interrupt / Outcome System** — not real expansions.
-   - **d) None of the above** — wrong, because option a is the correct full form.
+   ![Power on করার পর BIOS চালু, POST, boot device খোঁজা, তারপর OS RAM-এ আসা](images/computer-fundamental-bios-boot-steps-0028.svg)
+   *বাম থেকে ডানে দেখুন: সবুজ তিনটি ধাপ BIOS-এর।*
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - BIOS program is in ROM/flash (non-volatile); BIOS **settings** are in CMOS RAM kept alive by the CMOS battery.
-   - **UEFI** (Unified Extensible Firmware Interface) is the modern replacement for BIOS; it supports GPT disks larger than 2 TB and Secure Boot. Windows 11 needs UEFI.
-   - Legacy BIOS boots from the MBR (Master Boot Record); UEFI boots from GPT.
-   - Keys to open BIOS setup: usually Del, F2, F10 or Esc.
-   - Booting = loading the OS into RAM; cold boot = start from power-off, warm boot = restart.
+   - ধাপ ১: Power চাপলে BIOS চালু হয়।
+   - ধাপ ২: **POST** (Power-On Self-Test) চালিয়ে CPU, RAM ইত্যাদি পরীক্ষা করে।
+   - ধাপ ৩: কোন disk-এ operating system আছে খোঁজে। এই খোঁজার ক্রমের নাম boot order।
+   - ধাপ ৪: সেখান থেকে boot loader চালু করে, আর সেটি operating system-কে RAM-এ আনে।
+
+   এখানে Input/Output যন্ত্র চালু করাই মূল কাজ, তাই নামেও "Input / Output"।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - b) "Input"-এর জায়গায় "Interrupt" বসানো, এমন কোনো পুরো নাম নেই।
+   - c) "Interrupt" আর "Outcome", দুটি শব্দই বানানো।
+   - d) (a) ঠিক, তাই এটি হবে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - BIOS **program** থাকে flash ROM-এ; BIOS **setting** থাকে CMOS RAM-এ, যা CMOS battery-তে চলে।
+   - BIOS-এর আধুনিক রূপ **UEFI** (Unified Extensible Firmware Interface)। এতে Secure Boot আছে।
+   - পুরোনো BIOS-এর MBR পদ্ধতিতে disk প্রায় 2 TB পর্যন্ত; UEFI-র GPT-তে তার চেয়ে বড় disk চলে।
+   - **Cold boot** = বন্ধ অবস্থা থেকে চালু; **warm boot** = restart।
 
    </blockquote>
    </details>
@@ -1297,29 +1425,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) Removing BIOS battery.** Taking out the CMOS (BIOS) battery cuts power to the CMOS memory, so the saved settings, including the BIOS password, are erased. Note: option a (the clear-CMOS jumper) also works, so the question is ambiguous; the expected answer is c.
+   **সঠিক উত্তর: (c) Removing BIOS battery।** Battery খুলে ফেললে CMOS memory বিদ্যুৎ পায় না, তাই জমানো password মুছে যায়। তবে অপশন (a)-ও বাস্তবে কাজ করে, সে কথা নিচে আছে।
 
-   **Why it is right**
+   **আগে বেসিকটা বুঝি**
 
-   The BIOS password is stored in *CMOS RAM*, a tiny volatile memory on the motherboard. It keeps its data only because the coin-cell battery (usually a CR2032) powers it when the PC is off. To clear it:
+   - **BIOS password:** computer চালু করার বা BIOS setting-এ ঢোকার password। এটি Windows-এর password নয়।
+   - **CMOS RAM:** motherboard-এর খুব ছোট memory, যেখানে এই password আর অন্য BIOS setting থাকে।
+   - এই memory **volatile**, মানে বিদ্যুৎ না পেলে সব ভুলে যায়। PC বন্ধ থাকলে একে বিদ্যুৎ দেয় coin আকারের battery (সাধারণত CR2032)।
 
-   - Switch off and unplug the PC, and press the power button to drain leftover charge.
-   - Remove the coin battery, wait a few minutes, then put it back.
-   - All BIOS settings, including the password, go back to factory defaults.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Most boards also have a **CLR_CMOS** (or JBAT1) jumper or button that does the same thing quickly, which is why option a is also technically correct.
+   - ধাপ ১: Password মুছতে হলে CMOS RAM-এর বিদ্যুৎ বন্ধ করতে হবে।
+   - ধাপ ২: PC বন্ধ করে plug খুলুন, power button কিছুক্ষণ চেপে বাকি charge শেষ করুন।
+   - ধাপ ৩: Battery খুলে কয়েক মিনিট (Intel বলে 1 থেকে 5 মিনিট) অপেক্ষা করুন, তারপর আবার লাগান।
+   - ধাপ ৪: এখন password-সহ সব BIOS setting আগের default অবস্থায়।
 
-   **Why the other options are wrong**
+   **অপশন (a) নিয়ে কথা:** অনেক motherboard-এ **clear-CMOS jumper** থাকে (ছোট pin আর ঢাকনা, নাম CLR_CMOS বা JBAT1)। এর অবস্থান বদলালেও password মোছে, Intel-এর নির্দেশনায় দুটি উপায়ই আছে। তাই প্রশ্নটি দ্ব্যর্থক। পরীক্ষার দেওয়া উত্তর (c)।
 
-   - **b) Formatting the system** — formatting erases the hard disk, but the BIOS password is in CMOS on the motherboard, not on the disk.
-   - **d) None of the above** — wrong, because c works.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
+   - a) কাজ করে, তবে দেওয়া উত্তরে এটি ধরা হয়নি। সব board-এ jumper না-ও থাকতে পারে।
+   - b) Format করলে hard disk মোছে। Password তো disk-এ নেই, আছে motherboard-এ।
+   - d) (c) কাজ করে, তাই এটি হবে না।
 
-   - Clearing CMOS resets date/time, boot order and BIOS passwords; it does not delete files on the disk.
-   - A hard-disk (drive) password is stored in the drive itself and is **not** removed by clearing CMOS.
-   - Many laptops keep the supervisor password in a separate security chip, so removing the battery may not clear it.
-   - Signs of a weak CMOS battery: wrong time at every boot, "CMOS checksum error".
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - CMOS clear করলে তারিখ-সময়, boot order আর BIOS password মোছে; disk-এর file মোছে **না**।
+   - নতুন অনেক laptop-এ password আলাদা নিরাপদ chip-এ থাকে, তাই battery খুললেও যায় না।
+   - Battery দুর্বল হওয়ার লক্ষণ: প্রতিবার ভুল সময়, "CMOS checksum error"।
 
    </blockquote>
    </details>
@@ -1336,20 +1469,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) Regular Backup.** A *backup* is a second copy of your files kept on another drive, disc or cloud storage. If the hard drive dies, is stolen or gets infected, you can restore your data from that copy.
+   **সঠিক উত্তর: (a) Regular Backup।** Disk নষ্ট হলেও অন্য জায়গায় copy থাকলে data ফেরত পাওয়া যায়।
 
-   A hard drive is a mechanical device with spinning platters and a moving head, so it can fail at any time without warning. No tool can promise that a drive will never fail. So the only real protection for the *data* is to have it saved somewhere else as well. That is why regular backup is the best answer.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - **b) Run a regular diagnosis:** a diagnostic tool can warn you that a drive is getting weak, but it cannot bring back data after a crash.
-   - **c) Periodically defrag it:** defragmenting puts the pieces of each file next to each other to speed up reading. It improves speed, not safety.
-   - **d) Run scandisk once a week:** ScanDisk/CHKDSK finds and marks bad sectors and fixes file-system errors. It repairs the disk, but it does not keep a spare copy of your files.
+   - **Hard drive:** যে disk-এ আপনার file স্থায়ীভাবে থাকে। এর ভেতরে চাকতি ঘোরে, তাই একদিন না একদিন নষ্ট হবেই।
+   - **Backup:** file-এর আরেকটি copy অন্য disk বা cloud-এ রাখা। যেমন দরকারি দলিলের photocopy অন্য বাসায় রাখা।
 
-   **Remember for the exam**
-   - Full backup = copy everything; incremental = copy only what changed since the *last backup*; differential = copy what changed since the *last full backup*.
-   - 3-2-1 rule: keep 3 copies, on 2 types of media, with 1 copy off-site.
-   - RAID 1 (mirroring) protects against one drive failing, but it is **not** a backup: a deleted file is deleted on both drives.
-   - Defragmentation = speed; ScanDisk/CHKDSK = disk error repair; Backup = data protection.
+   প্রশ্নটি ভালো করে পড়ুন: drive বাঁচানোর কথা নয়, **drive-এর data** বাঁচানোর কথা।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: সবচেয়ে খারাপ ঘটনা ভাবুন: disk পুড়ে গেল, চুরি হলো বা ransomware-এ আটকে গেল।
+   - ধাপ ২: প্রতিটি অপশনে জিজ্ঞাসা করুন, তখন data ফেরত পাব?
+   - ধাপ ৩: Diagnosis, defrag, scandisk কোনোটিতেই দ্বিতীয় copy নেই। শুধু backup-এ আছে। তাই উত্তর (a)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - b) Diagnosis বলে দিতে পারে disk দুর্বল হচ্ছে, কিন্তু হারানো data ফেরত দেয় না।
+   - c) Defrag এক file-এর ছড়ানো টুকরোগুলো পাশাপাশি সাজায়। এতে HDD **দ্রুত** হয়, data নিরাপদ হয় না।
+   - d) ScanDisk disk-এর ভুল খুঁজে ঠিক করে আর নষ্ট sector (data রাখার ছোট ঘর) চিহ্নিত করে। এটিও copy রাখে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Backup-এর ধরন | কী copy করে |
+   |---|---|
+   | Full | সবকিছু |
+   | Incremental | **শেষ যেকোনো backup**-এর পর যা বদলেছে |
+   | Differential | **শেষ full backup**-এর পর যা বদলেছে |
+
+   - **3-2-1 নিয়ম:** 3টি copy, 2 রকম media-তে, 1টি অন্য জায়গায় (off-site)।
+   - RAID backup **নয়**। RAID 1 দুই disk-এ একই data রাখে, কিন্তু ভুলে file মুছলে দুটি থেকেই মোছে।
+   - Windows-এ ScanDisk-এর জায়গায় এখন `chkdsk` চলে।
 
    </blockquote>
    </details>
@@ -1366,19 +1517,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) Check its connections to the computer and power source.** Good troubleshooting always starts with the simplest, cheapest and safest check, and a loose or unplugged cable is the most common reason a monitor shows nothing.
+   **সঠিক উত্তর: (a) Check its connections to the computer and power source।** সবচেয়ে সহজ, নিরাপদ আর খরচ ছাড়া পরীক্ষাটি আগে করতে হয়: তার ঠিকমতো লাগানো আছে কি না।
 
-   A monitor needs two things to work: power (from the power cable) and a video signal (from the VGA/HDMI/DisplayPort cable coming from the computer). If either cable is loose, the screen stays blank or shows "No Signal". Checking these takes seconds and needs no tools, so a technician always does it first.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - **b) Use a meter to check the CRT and circuitry:** this means opening the monitor. A CRT monitor holds dangerous high voltage even after it is unplugged, so this is the last step and is done only by trained people.
-   - **c) Power the monitor off and on:** useful, but only after you know power and signal actually reach it.
-   - **d) Restart the computer:** this is a later step; it does not help if the cable is loose.
+   - **Troubleshooting:** সমস্যার কারণ ধাপে ধাপে খুঁজে বের করা।
+   - Monitor-এর ছবি দেখাতে দুটি জিনিস লাগে:
+     - **বিদ্যুৎ**, power cable দিয়ে আসে।
+     - **ছবির সংকেত**, computer থেকে video cable (VGA, HDMI বা DisplayPort) দিয়ে আসে।
 
-   **Remember for the exam**
-   - Troubleshooting order: identify the problem, check the obvious (power, cables, switches), then test, then replace parts.
-   - Blank screen: check power LED, cable, brightness/contrast, input source, then try another monitor.
-   - Never open a CRT casing yourself; its capacitors can hold a lethal charge.
+   যেকোনো একটি না এলেই screen কালো, অথচ monitor হয়তো একদম ভালো।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে জানতে চাওয়া হয়েছে "first", অর্থাৎ সবার আগে কী করবেন।
+   - ধাপ ২: নিয়ম হলো সহজ থেকে কঠিন। ঘরের বাতি না জ্বললে আগে switch দেখেন, দেয়াল ভাঙেন না।
+   - ধাপ ৩: Cable দেখতে কয়েক সেকেন্ড লাগে, কোনো যন্ত্রও লাগে না। তাই এটিই প্রথম কাজ।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - b) Meter দিয়ে CRT-র ভেতর পরীক্ষা করা শেষের কাজ, তা-ও শুধু প্রশিক্ষিত লোকের। CRT monitor-এর ভেতরে বিপজ্জনক high voltage থাকে, plug খোলার পরেও কয়েক দিন থাকতে পারে।
+   - c) Monitor বন্ধ করে চালু করা যায়, তবে তার আগে জানতে হবে বিদ্যুৎ আর সংকেত আদৌ পৌঁছাচ্ছে কি না।
+   - d) Computer restart করলে ঢিলা cable ঠিক হয় না। (অপশনের "a pain" আসলে "again", ছাপার ভুল।)
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ক্রম: cable ও switch দেখা, setting দেখা (brightness, input source), অন্য monitor দিয়ে পরীক্ষা, শেষে মেরামত।
+   - Monitor-এর power light জ্বলে কিন্তু "No Signal" লেখা: video cable বা graphics card দেখুন।
+   - Power light-ই জ্বলে না: power cable বা socket দেখুন।
+   - CRT = Cathode Ray Tube, পুরোনো ভারী monitor।
 
    </blockquote>
    </details>
@@ -1395,22 +1562,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) Power supply.** The single beep comes from the POST (Power-On Self-Test) that the BIOS runs at start-up. If there is no beep at all, the most basic cause is that the board is not getting power, so the power supply is checked first.
+   **সঠিক উত্তর: (c) Power supply।** বিদ্যুৎ না পেলে computer পরীক্ষাও চালাতে পারে না, beep-ও দিতে পারে না। তাই আগে দেখতে হয় বিদ্যুৎ আসছে কি না।
 
-   *POST* is a short hardware check run by the BIOS each time the computer is switched on. When every test passes, most older PCs give one short beep through a small speaker on the motherboard. If a test fails, they give a pattern of beeps (a *beep code*) that points to the faulty part.
+   **আগে বেসিকটা বুঝি**
 
-   But POST can only run, and the speaker can only beep, if the motherboard gets proper power. So when there is no beep, no fan noise and no lights, the first thing to check is the power supply unit (PSU): the power cord, the wall socket, the PSU switch and the PSU's connectors to the motherboard.
+   - **Boot up:** computer চালু হওয়া।
+   - **POST (Power-On Self-Test):** চালু হয়েই BIOS নামের ছোট program hardware পরীক্ষা করে নেয়।
+   - সব ঠিক থাকলে অনেক PC **একটি ছোট beep** দেয়। সমস্যা থাকলে কয়েকটি beep দেয়, যার নাম **beep code**।
 
-   **Why the other options are wrong**
-   - **a) System board:** a dead motherboard is possible, but it is checked only after you know power is reaching it.
-   - **b) RAM:** a RAM fault normally gives a beep code (repeated beeps), not silence.
-   - **d) Speaker:** a broken speaker is only suspected when the PC otherwise boots normally but makes no sound. (Many modern boards have no speaker at all.)
+   তাহলে তিনটি অবস্থা হতে পারে:
 
-   **Remember for the exam**
-   - 1 short beep = POST passed (on most BIOSes).
-   - Beep codes differ by BIOS maker (AMI, Award, Phoenix).
-   - Repeated/long beeps often point to RAM; several short beeps often to video or CPU.
-   - POST is run by the BIOS, which is stored in ROM/flash on the motherboard.
+   | কী শুনলেন | মানে |
+   |---|---|
+   | একটি ছোট beep | সব ঠিক |
+   | কয়েকটি বা লম্বা beep | POST চলেছে, কোনো অংশে দোষ পেয়েছে |
+   | **কোনো শব্দ নেই** | POST হয়তো শুরুই হয়নি |
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে আছে "do not get any beep", অর্থাৎ তৃতীয় অবস্থা।
+   - ধাপ ২: POST চলতে ও speaker বাজতে বিদ্যুৎ লাগে। তাই সবচেয়ে গোড়ার সন্দেহ বিদ্যুৎ।
+   - ধাপ ৩: আগে দেখুন power cord, দেয়ালের socket, power supply-র switch আর motherboard-এ তার লাগানো আছে কি না। তাই উত্তর power supply।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - a) System board (motherboard) নষ্ট হতে পারে, তবে বিদ্যুৎ ঠিক আছে জানার পরেই সেটি দেখবেন।
+   - b) RAM খারাপ হলে সাধারণত চুপ থাকে না, বারবার বা লম্বা beep দেয়।
+   - d) Speaker নষ্ট বলে সন্দেহ করবেন তখন, যখন PC ঠিকই চালু হচ্ছে, শুধু শব্দ নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - নিয়ম: আগে বিদ্যুৎ, তারপর অন্য অংশ।
+   - একটি লম্বা ও দুটি ছোট beep = সাধারণত video-র সমস্যা।
+   - Beep code BIOS নির্মাতাভেদে আলাদা (AMI, Award, Phoenix)।
+   - নতুন অনেক motherboard-এ speaker-ই থাকে না, তাই beep না হওয়া মানেই দোষ নয়।
 
    </blockquote>
    </details>
@@ -1427,22 +1612,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) Provide storage.** BIOS is a small program that starts and controls the hardware. It is not a place to store user data, so "provide storage" is the wrong statement.
+   **সঠিক উত্তর: (d) Provide storage।** BIOS computer চালু করে আর যন্ত্রাংশের সঙ্গে যোগাযোগ করায়; file রাখার জায়গা দেয় না।
 
-   *BIOS* means **Basic Input/Output System**. It is *firmware*: software kept permanently in a ROM or flash chip on the motherboard. When you switch on the computer, the CPU runs the BIOS first. It does these jobs:
+   **আগে বেসিকটা বুঝি**
 
-   - Runs the **POST** (Power-On Self-Test) to check that RAM, keyboard, disk and other hardware are working.
-   - Sets up the hardware and acts as the link between the **microprocessor and the I/O devices** (option a).
-   - Gives basic routines to read the keyboard, write to the screen and read the disk, so it **manages data flow** between the CPU and devices (option b).
-   - Finds the boot device and starts the boot loader, which **loads the operating system** (option c).
+   - **BIOS (Basic Input/Output System):** motherboard-এর chip-এ রাখা ছোট program। Computer চালু হলে সবার আগে চলে।
+   - **I/O (Input/Output) device:** keyboard, screen, disk, mouse ইত্যাদি।
+   - **Storage:** যেখানে আপনার file স্থায়ীভাবে থাকে, যেমন hard disk, SSD।
 
-   Options a, b and c are therefore correct statements. BIOS does not give space to save files; that is the job of storage devices like the hard disk or SSD.
+   BIOS-কে দোভাষী ভাবুন। একদিকে microprocessor আর operating system, অন্যদিকে নানা যন্ত্র। মাঝখানে BIOS কথা পৌঁছে দেয়।
 
-   **Remember for the exam**
-   - BIOS = firmware, stored in ROM/EEPROM/flash on the motherboard.
-   - BIOS settings (date, time, boot order) are kept in **CMOS** memory, powered by the small CMOS battery.
-   - Boot order: power on, BIOS, POST, bootstrap loader, OS.
-   - UEFI is the modern replacement for BIOS.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে আছে "**wrong** statement", তাই ভুল বাক্যটি খুঁজতে হবে।
+   - ধাপ ২: BIOS-এর কাজের সঙ্গে একে একে মেলান:
+
+   | বাক্য | ঠিক? | কেন |
+   |---|---|---|
+   | a) Microprocessor ও I/O যুক্ত করে | হ্যাঁ | নামেই আছে Input/Output |
+   | b) Data flow সামলায় | হ্যাঁ | OS আর disk, keyboard, video-র মধ্যে data আদান-প্রদান করায় |
+   | c) Operating system load করে | হ্যাঁ | Disk খুঁজে boot loader চালু করে |
+   | d) Storage দেয় | **না** | এটি hard disk বা SSD-র কাজ |
+
+   - ধাপ ৩: ভুল বাক্য শুধু (d)।
+
+   BIOS নিজে একটি ছোট chip-এ থাকে ঠিকই, কিন্তু সেখানে আপনি file রাখতে পারেন না। **নিজে রাখা থাকা** আর **রাখার জায়গা দেওয়া** এক কথা নয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - a), b), c) তিনটিই BIOS-এর সত্যিকারের কাজ। প্রশ্নে ভুল বাক্য চাওয়া হয়েছে বলে এগুলো উত্তর নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - চালু হওয়ার ক্রম: power on → BIOS → POST (hardware পরীক্ষা) → boot loader → OS।
+   - BIOS হলো **firmware**, থাকে ROM বা flash chip-এ।
+   - BIOS setting (তারিখ, boot order) থাকে CMOS memory-তে, চলে CMOS battery-তে।
+   - BIOS-এর আধুনিক রূপ UEFI।
 
    </blockquote>
    </details>
@@ -1459,19 +1664,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) Transducer.** A transducer is any device that changes one form of energy into another. A keyboard changes the mechanical push of your finger into an electrical signal, so it is a transducer.
+   **সঠিক উত্তর: (a) ট্রান্সডিউসার।** Keyboard আঙুলের চাপকে বৈদ্যুতিক সংকেতে বদলায়, আর এমন বদলের যন্ত্রকেই transducer বলে।
 
-   When you press a key, a switch under the key closes (or the capacitance under the key changes). This creates an electrical signal. The keyboard's controller chip turns that signal into a *scan code* and sends it to the computer. So the input is mechanical energy and the output is electrical energy. That is exactly the job of a transducer. In general, most input devices are transducers: a microphone turns sound into an electrical signal, and a mouse turns hand movement into a signal.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - **b) Transmitter:** a transmitter sends a signal over a distance (for example a radio transmitter). The keyboard's main job is conversion, not long-distance sending.
-   - **c) Channel:** a channel is the path or medium that carries a signal (a wire, fibre or radio band), not a device that creates it.
-   - **d) All of these:** wrong, because b and c do not describe a keyboard.
+   - **Transducer:** যে যন্ত্র এক ধরনের শক্তিকে আরেক ধরনের শক্তিতে বদলায়।
+   - চেনা উদাহরণ: **microphone** শব্দকে বৈদ্যুতিক সংকেত বানায়, **speaker** বৈদ্যুতিক সংকেতকে আবার শব্দ বানায়।
+   - **Transmitter:** যে যন্ত্র সংকেত দূরে পাঠায়, যেমন radio station-এর যন্ত্র।
+   - **Channel:** যে পথ দিয়ে সংকেত যায়, যেমন তার বা বাতাস।
 
-   **Remember for the exam**
-   - Transducer = converts one form of energy to another (microphone, speaker, keyboard, sensor).
-   - A keyboard is an **input** device; it is also called an *encoder* because it encodes key presses into codes.
-   - Communication system parts: transmitter, channel (medium), receiver.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: আপনি key চাপলেন। এটি যান্ত্রিক (mechanical) শক্তি, অর্থাৎ নড়াচড়ার শক্তি।
+   - ধাপ ২: Key-র নিচের switch লেগে বৈদ্যুতিক (electrical) সংকেত তৈরি হলো।
+   - ধাপ ৩: Keyboard-এর ভেতরের chip সেই সংকেত থেকে key-র নম্বর (**scan code**) বানিয়ে computer-এ পাঠাল।
+   - ধাপ ৪: Mechanical থেকে electrical, শক্তির রূপ বদলেছে। তাই keyboard একটি **transducer**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - b) ট্রান্সমিটার: এর মূল কাজ সংকেত দূরে পাঠানো। Keyboard-এর মূল কাজ চাপকে সংকেতে বদলানো।
+   - c) চ্যানেল: এটি পথ, যন্ত্র নয়। Keyboard-এর তারটিকে channel বলা যেত, keyboard-কে নয়।
+   - d) সব কয়টি: b আর c মেলে না, তাই এটিও হবে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Transducer-এর উদাহরণ: microphone, speaker, keyboard, তাপ বা চাপ মাপার sensor।
+   - Communication system-এর তিন অংশ: **transmitter → channel → receiver**।
+   - Keyboard একটি **input device**।
 
    </blockquote>
    </details>
@@ -1488,22 +1707,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) 64 bits.** *Word length* is the number of bits the CPU can handle in one operation. Almost every personal computer today uses a 64-bit processor (x86-64 or ARM64), so its word length is 64 bits.
+   **সঠিক উত্তর: (c) 64 bits।** এখনকার personal computer-এর CPU একবারে 64 bit নিয়ে কাজ করে।
 
-   A *word* is the natural unit of data a processor works with. The word length sets the size of the CPU registers, how much data the ALU can add in one step, and how much memory can be addressed. A 64-bit CPU can process 64 bits at once and can address far more than the 4 GB limit of a 32-bit CPU.
+   **আগে বেসিকটা বুঝি**
 
-   Word length has grown over time: the first microprocessors (Intel 8080) were 8-bit, the IBM PC's 8088 was 16-bit, the 80386 was 32-bit, and modern PCs are 64-bit. That is why old books give 8, 16 or 32 bits. This question is ambiguous for that reason; for a current PC, 64 bits is the standard answer.
+   - **Bit:** computer-এর সবচেয়ে ছোট তথ্য, একটি 0 বা 1।
+   - **Word:** CPU একবারে যতগুলো bit নিয়ে স্বাভাবিকভাবে কাজ করে।
+   - **Word length:** সেই bit-এর সংখ্যা।
 
-   **Why the other options are wrong**
-   - **a) 32 bits:** older PCs (386 to the early 2000s).
-   - **b) 8 bits:** early microcomputers of the 1970s.
-   - **d) 16 bits:** the original IBM PC era (8086/8088, 80286).
+   রাস্তার lane-এর কথা ভাবুন। 8 lane-এর রাস্তায় একসঙ্গে 8টি গাড়ি যায়, 64 lane-এ যায় 64টি। Word length যত বড়, CPU একবারে তত বেশি data সামলায়।
 
-   **Remember for the exam**
-   - Word length is measured in **bits**.
-   - 8 bits = 1 byte; 16 bits = 2 bytes; 32 bits = 4 bytes; 64 bits = 8 bytes.
-   - 32-bit CPU can address $2^{32}$ bytes = 4 GB of memory.
-   - Larger word length = faster processing and more addressable memory.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   সময়ের সঙ্গে word length বেড়েছে:
+
+   | সময়ের CPU | Word length |
+   |---|---|
+   | Intel 8080 (1970-এর দশক) | 8 bit |
+   | Intel 8086, 80286 | 16 bit |
+   | Intel 80386 ও পরের অনেক বছর | 32 bit |
+   | **এখনকার PC (x86-64, ARM64)** | **64 bit** |
+
+   - ধাপ ১: প্রশ্নে কোনো পুরোনো CPU-র নাম নেই, শুধু "personal computer"।
+   - ধাপ ২: তাই এখনকার সাধারণ PC ধরতে হবে, আর সেটি 64-bit।
+
+   একটু সাবধানতা: প্রশ্নটি দ্ব্যর্থক, কারণ সব যুগের PC-তে মান এক ছিল না। আবার Intel-এর নিজের কাগজপত্রে এখনো "word" মানে 16 bit লেখা থাকে। সেটি 8086-এর সময়ের পুরোনো নাম, CPU-র ক্ষমতা নয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - a) 32 bits: 80386 থেকে 2000-এর দশকের শুরুর PC।
+   - b) 8 bits: 1970-এর দশকের microcomputer।
+   - d) 16 bits: 8086 ও 80286-এর যুগ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - 8 bit = 1 byte, তাই 64 bit = 64 ÷ 8 = 8 byte।
+   - 32-bit address দিয়ে সর্বোচ্চ $2^{32}$ byte = 4 GB memory ধরা যায়। এর বেশি RAM-এর জন্য 64-bit লাগে।
+   - Word length মাপা হয় **bit**-এ।
 
    </blockquote>
    </details>
@@ -1520,23 +1760,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: Monitor (the third option).** An output device shows or gives results from the computer to the user. A monitor displays text, pictures and video, so it is an output device.
+   **সঠিক উত্তর: (গ) Monitor।** Monitor-এর পর্দায় আমরা computer-এর ফল দেখি, তাই এটি output device।
 
-   The computer takes data in through *input devices*, processes it in the CPU, and gives the result through *output devices*. The monitor is the most common output device because it shows the result on a screen.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - **Microphone:** it captures sound and sends it into the computer, so it is an input device.
-   - **CD-Drive:** it is a storage device. It reads (and a writer can also write) data on a disc.
-   - **None of them:** wrong, because the monitor is an output device.
+   Computer-এর কাজ তিন ধাপে হয়: data নেয়, হিসাব করে, ফল দেয়।
 
-   **Remember for the exam**
+   - **Input device** data **নেয়**।
+   - **CPU** হিসাব করে।
+   - **Output device** ফল **দেয়**।
+   - **Storage device** data জমা রাখে, পরে কাজে লাগানোর জন্য।
 
-   | Input | Output | Both |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Microphone-এ আপনি কথা বলেন, সেটি computer-এ যায়। দিক ভেতরের, তাই input।
+   - ধাপ ২: CD-Drive disc থেকে data পড়ে। এর পরিচয় storage device হিসেবে।
+   - ধাপ ৩: Monitor-এ লেখা, ছবি, video আমাদের কাছে আসে। দিক বাইরের, তাই **output**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - ক. Microphone: শব্দ ভেতরে পাঠায়, input। Speaker হলে output হতো, এই জোড়াটি গুলিয়ে ফেলবেন না।
+   - খ. CD-Drive: CD-তে data পড়ার (writer হলে লেখারও) যন্ত্র, অর্থাৎ storage device।
+   - ঘ. None of them: Monitor ঠিক, তাই এটি হবে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Input | Output | দুটিই |
    |---|---|---|
-   | Keyboard, mouse, scanner, microphone, webcam, OMR, OCR, MICR, barcode reader | Monitor, printer, plotter, speaker, projector | Touch screen, modem, headset with mic |
+   | Microphone | Speaker | Mic-সহ headset |
+   | Keyboard, mouse | Monitor | Touchscreen |
+   | Scanner, webcam | Printer, plotter, projector | Modem |
 
-   - Monitor is also called a **VDU** (Visual Display Unit).
-   - Soft copy = output on screen; hard copy = output on paper (printer).
+   - Monitor-এর আরেক নাম **VDU** (Visual Display Unit)।
+   - Monitor দেয় **soft copy** (পর্দার ফল), printer দেয় **hard copy** (কাগজের ফল)।
 
    </blockquote>
    </details>
@@ -1553,23 +1809,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: Input device (the third option).** Data enters a computer through an input device, such as a keyboard, mouse or scanner. The input unit takes data from the user and changes it into a form the computer can understand.
+   **সঠিক উত্তর: (গ) Input device।** Computer-এ data ঢোকানোর দরজা হলো keyboard, mouse, scanner-এর মতো input device।
 
-   A computer works in four basic steps: **input, process, store, output**. The *input unit* accepts data and instructions from the outside world. The data goes to main memory, the CPU processes it, and the *output unit* shows the result.
+   **আগে বেসিকটা বুঝি**
 
-   ![Block diagram of a computer showing the input unit, the CPU with control unit, ALU and internal memory, main memory, secondary storage and output unit, with data and control paths](images/computer-fundamental-functional-units-block-diagram.webp)
-   *Figure: Basic components of a computer. Source: GeeksforGeeks.*
+   - **Data:** কাঁচা তথ্য, যেমন আপনার নাম, একটি সংখ্যা বা একটি ছবি।
+   - Computer শুধু 0 আর 1 বোঝে। **Input device** আমাদের লেখা, শব্দ বা ছবিকে সেই 0-1 সংকেতে বদলে ভেতরে পাঠায়।
 
-   **Why the other options are wrong**
-   - **Software:** software is a set of programs that tells the hardware what to do. It processes data; it is not the entry point for data.
-   - **Output device:** it sends results *out* of the computer (monitor, printer).
-   - **Memory:** memory stores data after it has entered; it does not take data from the user.
+   ![Computer-এর block diagram: input unit, CPU (control unit, ALU, memory), secondary storage ও output unit](images/computer-fundamental-functional-units-block-diagram.webp)
+   *Input unit থেকে data ভেতরে ঢোকে, আর output unit দিয়ে ফল বের হয়।*
 
-   **Remember for the exam**
-   - Input devices: keyboard, mouse, scanner, microphone, joystick, light pen, OMR, OCR, MICR, barcode reader.
-   - CPU = Control Unit + ALU (+ registers).
-   - Data flow: Input, Memory, CPU (process), Output.
-   - The keyboard is the most common input device.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ধরুন আপনি calculator program-এ 2 + 3 করবেন:
+
+   - ধাপ ১: Keyboard-এ 2, + আর 3 চাপলেন। এটাই data ঢোকা, **input**।
+   - ধাপ ২: সংখ্যাগুলো memory-তে গেল, সেখান থেকে CPU নিয়ে যোগ করল।
+   - ধাপ ৩: Monitor-এ 5 দেখা গেল, এটি output।
+
+   প্রশ্নে জানতে চেয়েছে data ঢোকে কী দিয়ে, অর্থাৎ ধাপ ১। তাই উত্তর input device।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - ক. Software হলো program, যা hardware-কে কাজের নির্দেশ দেয়। Data ঢোকানোর যন্ত্র নয়।
+   - খ. Output device উল্টো দিকে কাজ করে, ফল বাইরে দেয়।
+   - ঘ. Memory ঢোকার **পরে** data রাখে। ব্যবহারকারীর কাছ থেকে সরাসরি নেয় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ক্রম: **Input → Process → Output**, আর দরকার হলে Storage।
+   - CPU = Control Unit + ALU + register।
+   - Input device: keyboard, mouse, scanner, microphone, joystick, light pen, webcam।
+   - OMR গোল ভরাট পড়ে, OCR ছাপা লেখা পড়ে, MICR bank cheque-এর চৌম্বক কালির লেখা পড়ে। তিনটিই input device।
 
    </blockquote>
    </details>
@@ -1631,24 +1902,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d. Laser beams.** Optical storage (CD, DVD, Blu-ray) is read and written with a very finely focused laser beam. The laser can hit a tiny spot, which gives optical storage its pinpoint precision.
+   **সঠিক উত্তর: (d) Laser beams।** Laser আলোকে খুব ছোট একটি বিন্দুতে ফেলা যায়, তাই disc-এর একদম নির্দিষ্ট জায়গায় পড়া ও লেখা সম্ভব হয়।
 
-   On an optical disc, data is stored as tiny *pits* (dips) and *lands* (flat areas) along a spiral track. The drive shines a laser on the track while the disc spins. A pit and a land reflect light differently, and a sensor reads these changes as 0s and 1s. To write a recordable disc, a stronger laser burns marks into a dye layer. The narrower the laser beam, the smaller the pits can be, and the more data fits on the disc.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - **a. Optical fibers:** they carry light signals in networks; they are not used to read discs.
-   - **b. Electron guns:** they were used in CRT monitors to draw the picture on the screen.
-   - **c. Magnetic heads:** they read and write *magnetic* storage such as hard disks and tapes, not optical discs.
+   - **Pinpoint precision:** সুইয়ের আগার মতো ছোট জায়গায় নিখুঁতভাবে কাজ করা।
+   - **Optical storage:** আলো দিয়ে পড়া ও লেখার storage, যেমন CD, DVD, Blu-ray।
+   - **Laser beam:** এক রঙের সরু আলোর রেখা। টর্চের আলো ছড়িয়ে যায়, laser প্রায় ছড়ায় না।
 
-   **Remember for the exam**
+   Disc-এর data থাকে **pit** নামের অতি ক্ষুদ্র গর্তে। একটি pit একটি চুলের চেয়েও অনেক সরু।
 
-   | Disc | Laser colour | Typical capacity |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: এত ছোট pit আলাদা করে পড়তে হলে আলোর বিন্দুও তত ছোট হতে হবে।
+   - ধাপ ২: Lens দিয়ে laser-কে সেই মাপের বিন্দুতে জড়ো করা যায়, সাধারণ আলোকে যায় না।
+   - ধাপ ৩: Pit আর তার পাশের সমান জায়গা (**land**) থেকে আলো আলাদাভাবে ফেরে, আর সেখান থেকে 0 ও 1 পাওয়া যায়। তাই উত্তর laser beam।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - a. Optical fiber কাচের সরু তার, আলো দিয়ে network-এর data দূরে নেয়। নামে "optical" থাকায় এটিই ফাঁদ।
+   - b. Electron gun (প্রশ্নে "Electronics guns" ছাপা) পুরোনো CRT monitor-এ ছবি আঁকত।
+   - c. Magnetic head hard disk আর magnetic tape-এ চুম্বক দিয়ে পড়ে ও লেখে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Disc | Laser | এক layer-এ কত ধরে |
    |---|---|---|
-   | CD | Infrared (about 780 nm) | about 700 MB |
-   | DVD | Red (about 650 nm) | 4.7 GB single layer |
-   | Blu-ray | Blue-violet (405 nm) | 25 GB per layer |
+   | CD | Infrared, 780 nm | প্রায় 700 MB |
+   | DVD | লাল, 650 nm | 4.7 GB |
+   | Blu-ray | নীল-বেগুনি, 405 nm | 25 GB |
 
-   - Shorter wavelength, smaller spot, more capacity; that is why Blu-ray holds the most.
+   - সূত্রটা এক লাইনে: wavelength ছোট → আলোর বিন্দু ছোট → pit ছোট → বেশি data।
 
    </blockquote>
    </details>
@@ -1665,27 +1949,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c. Three.** The answer key counts three generations of the USB (Universal Serial Bus) specification: USB 1.x, USB 2.0 and USB 3.x. Note that USB4 came out in 2019, so newer references count four; the exam follows the older count.
+   **সঠিক উত্তর: (c) Three।** প্রশ্নের উত্তরে USB-র তিনটি প্রজন্ম ধরা হয়েছে: USB 1.x, USB 2.0 আর USB 3.x। তবে এখন USB4-ও আছে, সে কথা নিচে।
 
-   *USB* is a standard for connecting devices like keyboards, mice, flash drives and phones to a computer. It also supplies power. Each new generation mainly made data transfer faster.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - **a. One** and **b. Two:** USB has clearly had more than two major versions.
-   - **d. Four:** correct only if USB4 is counted. Older textbooks and this exam's key stop at USB 3.x.
+   - **USB (Universal Serial Bus):** mouse, pen drive, phone ইত্যাদি computer-এ লাগানোর একই রকম সংযোগের নিয়ম। *Universal* মানে সবার জন্য এক।
+   - **Specification:** নিয়মের বই, যাতে লেখা থাকে গতি কত, তার কেমন হবে।
+   - **Generation:** নিয়মের বড় বড় সংস্করণ। প্রতিবার মূলত গতি বেড়েছে।
+   - **Mbps / Gbps:** সেকেন্ডে কত megabit বা gigabit data যায়। 1 Gbps = 1000 Mbps।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Version | Year | Max speed | Name |
-   |---|---|---|---|
-   | USB 1.0/1.1 | 1996/1998 | 1.5 / 12 Mbps | Low / Full Speed |
-   | USB 2.0 | 2000 | 480 Mbps | High Speed |
-   | USB 3.0 (3.2 Gen 1) | 2008 | 5 Gbps | SuperSpeed |
-   | USB 3.1 (3.2 Gen 2) | 2013 | 10 Gbps | SuperSpeed+ |
-   | USB4 | 2019 | 40 Gbps (80 Gbps in v2) | |
+   | প্রজন্ম | সাল | সর্বোচ্চ গতি |
+   |---|---|---|
+   | 1) USB 1.0 / 1.1 | 1996 / 1998 | 12 Mbps |
+   | 2) USB 2.0 | 2000 | 480 Mbps |
+   | 3) USB 3.0 / 3.1 / 3.2 | 2008 / 2013 / 2017 | 5 / 10 / 20 Gbps |
+   | USB4 | 2019 | 40 Gbps (2022-এর Version 2.0-তে 80 Gbps) |
 
-   - USB is a **serial**, **hot-pluggable**, plug-and-play interface.
-   - One USB host controller can support up to 127 devices.
-   - Connector types: Type-A, Type-B, Mini, Micro, and the reversible Type-C.
+   - ধাপ ১: প্রধান সংখ্যাটি দেখে গুনুন: 1, 2, 3। তাই বহু বছর ধরে বইয়ে তিনটি প্রজন্ম লেখা হতো।
+   - ধাপ ২: USB4 বের হয় 2019-এ, আর পরীক্ষাটি 2020-এর। উত্তরে পুরোনো গণনাই ধরা হয়েছে।
+
+   এখনকার হিসাবে USB4 ধরলে চারটি হয়। তাই একই প্রশ্ন নতুন করে এলে অপশন দেখে ভেবে উত্তর দিন।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - a. One আর b. Two: USB 3.0 এসেছে 2008-এ, তাই পরীক্ষার সময় তিনটির কম হওয়ার সুযোগ নেই।
+   - d. Four: USB4 ধরলে ঠিক হতো, কিন্তু দেওয়া উত্তরে ধরা হয়নি।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - নাম: USB 2.0 = High Speed, USB 3.0 = SuperSpeed।
+   - এক USB host controller-এ সর্বোচ্চ **127টি** device: address 7 bit, তাই $2^7 - 1 = 127$ (0 নম্বরটি আলাদা রাখা)।
+   - USB **serial** (এক এক bit করে data যায়) এবং **hot-pluggable** (চালু অবস্থায় লাগানো যায়)।
+   - Type-C connector দুই দিক থেকেই ঢোকানো যায়।
 
    </blockquote>
    </details>
@@ -1702,20 +1999,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b. Scuzzy.** SCSI, which stands for **Small Computer System Interface**, is pronounced "scuzzy" (SKUZ-ee).
+   **সঠিক উত্তর: (b) Scuzzy।** SCSI লেখা হলেও মুখে বলা হয় "স্কাজি"।
 
-   SCSI is a set of standards for connecting computers to peripheral devices and moving data between them. It is best known for hard disks, but it also connects tape drives, scanners and optical drives. Old parallel SCSI used one shared bus to which many devices were chained, each with its own SCSI ID, and the bus had to be *terminated* at its end.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - **a. Asei:** not a real pronunciation.
-   - **c. SCSI:** spelling out the letters is possible, but the standard spoken name is "scuzzy".
-   - **d. None:** wrong, because b is correct.
+   **SCSI** = **S**mall **C**omputer **S**ystem **I**nterface। এটি computer-এর সঙ্গে hard disk, tape drive, scanner-এর মতো যন্ত্র লাগানোর একটি পুরোনো নিয়ম বা standard।
 
-   **Remember for the exam**
-   - SCSI was common in servers and workstations; desktops mostly used IDE/PATA and later SATA.
-   - Parallel SCSI bus: 8 devices (narrow) or 16 devices (wide), including the controller.
-   - **SAS** (Serial Attached SCSI) is the modern serial version, replacing parallel SCSI since about 2005.
-   - Other pronounced acronyms: GUI = "gooey", SQL = "sequel", WYSIWYG = "wiz-ee-wig".
+   - **Interface:** দুটি যন্ত্রের সংযোগের জায়গা ও নিয়ম।
+   - **Bus:** একটি common তার, যাতে কয়েকটি যন্ত্র একসঙ্গে যুক্ত থাকে।
+
+   **মনে রাখার সহজ উপায়**
+
+   - S-C-S-I চারটি অক্ষর আলাদা করে বলা ঝামেলার। তাই অক্ষরগুলো জুড়ে একটি শব্দ বানানো হয়েছে: **SCuzzy**। শুরুর "SC" দুটিতেই এক।
+   - গল্প আছে, নির্মাতাদের একজন নামটি "sexy"-র মতো উচ্চারণ করাতে চেয়েছিলেন, কিন্তু চালু হয়ে যায় "scuzzy"।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - a. Asei: এমন কোনো উচ্চারণ নেই।
+   - c. SCSI: এটি তো লেখার রূপ। প্রশ্নে জানতে চেয়েছে উচ্চারণ।
+   - d. None: (b) ঠিক, তাই এটি হবে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - SCSI বেশি চলত server আর workstation-এ। সাধারণ PC-তে চলত IDE (PATA), পরে SATA।
+   - পুরোনো parallel SCSI-র এক bus-এ 8-bit হলে 8টি, 16-bit হলে 16টি device (controller-সহ) থাকতে পারে।
+   - Parallel SCSI bus-এর দুই মাথায় **terminator** লাগাতে হয়, যাতে সংকেত ধাক্কা খেয়ে ফিরে না আসে।
+   - এর আধুনিক রূপ **SAS** (Serial Attached SCSI), এখনকার server-এর disk-এ চলে।
+   - আরও কিছু উচ্চারণ: GUI = "gooey", SQL = "sequel" বা S-Q-L।
 
    </blockquote>
    </details>
@@ -1732,21 +2042,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Firmware.** BIOS is a program (software) that is stored permanently in a ROM or flash chip on the motherboard. Software that is built into a hardware chip like this is called *firmware*.
+   **সঠিক উত্তর: (B) Firmware।** BIOS এমন একটি program, যা motherboard-এর chip-এ স্থায়ীভাবে রাখা থাকে। Hardware-এর ভেতরে রাখা এমন program-এর নামই firmware।
 
-   *Firmware* sits between hardware and software. It is code, like software, but it is saved in non-volatile memory on the device itself, so it stays there when power is off and runs as soon as the device starts. The *BIOS* (Basic Input/Output System) is the classic example. When the computer is switched on, the BIOS runs the POST, sets up the hardware, and then loads the operating system.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - **A) Hardware:** the ROM chip is hardware, but the BIOS itself is the program inside it.
-   - **C) Software:** it is software in a broad sense, but the exact term for software stored in ROM is firmware.
-   - **D) Combination of hardware and software:** this vague phrase is sometimes used to describe firmware, but "Firmware" is the precise and standard answer.
+   | শব্দ | মানে | উদাহরণ |
+   |---|---|---|
+   | **Hardware** | হাতে ধরা যায় এমন যন্ত্রাংশ | RAM, keyboard |
+   | **Software** | নির্দেশের সমষ্টি, অর্থাৎ program | MS Word, Windows |
+   | **Firmware** | Hardware-এর chip-এ রাখা software, যা সেই যন্ত্রকে চালায় | BIOS, router-এর ভেতরের program |
 
-   **Remember for the exam**
-   - BIOS = Basic Input/Output System; stored in ROM/EPROM/EEPROM/flash.
-   - BIOS settings are kept in **CMOS** RAM, powered by a coin-cell battery.
-   - BIOS functions: POST, bootstrap loader, BIOS drivers, BIOS setup utility.
-   - Other firmware examples: router firmware, printer firmware, phone bootloader.
-   - UEFI is the modern successor to BIOS.
+   *Firm* মানে শক্ত বা স্থির। Firmware তাই software-এর মতো নরম (সহজে বদলানো যায়) নয়, আবার hardware-এর মতো কঠিনও নয়, মাঝামাঝি।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: BIOS (Basic Input/Output System) কি হাতে ধরা যায়? না, এটি program। তাই শুধু hardware নয়।
+   - ধাপ ২: এটি কি Word-এর মতো disk-এ install করা? না, এটি ROM বা flash chip-এ থাকে। বিদ্যুৎ না থাকলেও মোছে না।
+   - ধাপ ৩: Chip-এ স্থায়ীভাবে রাখা, আর যন্ত্র চালু করে। এটাই **firmware**-এর সংজ্ঞা।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A) Hardware: chip-টি hardware, কিন্তু BIOS হলো তার ভেতরের program।
+   - C) Software: বড় অর্থে ভুল নয়, কারণ firmware-ও এক ধরনের software। তবে সঠিক ও নির্দিষ্ট নাম firmware, আর সেটি অপশনে আছে।
+   - D) Combination of hardware and software: firmware-এর ঢিলেঢালা বর্ণনা হিসেবে কোথাও কোথাও লেখা হয়। নির্দিষ্ট শব্দ থাকতে বর্ণনা বাছবেন না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - BIOS-এর কাজ: POST (hardware পরীক্ষা), setting ঠিক করা, operating system চালু করানো।
+   - আগে BIOS থাকত ROM-এ, পরে EPROM ও EEPROM-এ, এখন **flash memory**-তে। তাই update করা যায়।
+   - BIOS setting আলাদা জায়গায়, CMOS RAM-এ থাকে।
+   - আধুনিক রূপ UEFI, সেটিও firmware।
 
    </blockquote>
    </details>
@@ -1763,19 +2088,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) Country code.** The MICR line at the bottom of a cheque holds the cheque number, the bank/branch (routing) number, the account number and a transaction code. It has no country code.
+   **সঠিক উত্তর: (D) Country code।** Cheque-এর নিচের MICR লাইনে cheque, bank আর account-এর নম্বর থাকে, দেশের কোনো code থাকে না।
 
-   *MICR* means **Magnetic Ink Character Recognition**. The numbers at the bottom of a cheque are printed with special ink that contains iron oxide, in a special font (E-13B or CMC-7). A reader magnetises the ink and reads the characters, so cheques can be sorted and processed very fast. Even if someone writes or stamps over the numbers, the machine can still read them, because normal ink is not magnetic.
+   **আগে বেসিকটা বুঝি**
 
-   In Bangladesh, MICR cheques were introduced in 2010 by Bangladesh Bank. The MICR line holds the cheque serial number, the routing number (bank, district and branch codes with a check digit), the account number and the transaction code. Cheques are cleared inside one country, so no country code is needed.
+   **MICR** = **M**agnetic **I**nk **C**haracter **R**ecognition, অর্থাৎ চৌম্বক কালিতে লেখা অক্ষর চেনা।
 
-   **Why the other options are wrong**
-   - **A) Account number, B) Bank number, C) Cheque number:** all of these *are* printed in the MICR line.
+   - Cheque-এর একদম নিচে একটু অদ্ভুত চেহারার সংখ্যার সারি দেখবেন। সেটিই MICR লাইন।
+   - এর কালিতে iron oxide থাকে, যা চুম্বকে সাড়া দেয়। Machine চুম্বক দিয়ে পড়ে, তাই উপরে সিল বা কলমের দাগ পড়লেও সাধারণত পড়তে পারে।
 
-   **Remember for the exam**
-   - MICR is used mainly by **banks** for cheque processing.
-   - Fonts: **E-13B** (14 characters: 10 digits + 4 symbols; used in the USA, UK, Asia) and **CMC-7** (41 characters; used in Europe and South America).
-   - MICR = magnetic; OCR = optical reading of printed text; OMR = optical reading of filled bubbles (MCQ answer sheets).
+   ![Cheque-এর নিচে MICR লাইনের চার ভাগ: cheque number, routing number, account number ও transaction code](images/computer-fundamental-micr-line-fields-0044.svg)
+   *নিচের চারটি ঘর বাম থেকে ডানে দেখুন (সংখ্যাগুলো বানানো নমুনা)।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   বাংলাদেশের cheque-এ MICR লাইনের অংশগুলো মেলাই:
+
+   - ধাপ ১: **Cheque number:** কোন পাতা। অপশন C আছে।
+   - ধাপ ২: **Routing number** (9 digit): কোন bank, কোন জেলা, কোন branch। অপশন B আছে।
+   - ধাপ ৩: **Account number:** কার account। অপশন A আছে।
+   - ধাপ ৪: **Transaction code:** কী ধরনের লেনদেন।
+
+   Country code কোথাও নেই। Cheque দেশের ভেতরের bank-গুলোর মধ্যেই নিষ্পত্তি হয়, তাই দেশের নাম জানানোর দরকার পড়ে না।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A) Account number, B) Bank number, C) Cheque number তিনটিই MICR লাইনে **থাকে**। প্রশ্নে চেয়েছে যেটি থাকে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | নাম | কী পড়ে | কোথায় লাগে |
+   |---|---|---|
+   | MICR | চৌম্বক কালির লেখা | Bank cheque |
+   | OCR | ছাপা লেখা, আলো দিয়ে | Scan করা কাগজকে text বানানো |
+   | OMR | ভরাট করা গোল দাগ | MCQ-র উত্তরপত্র |
+
+   - MICR font দুটি: **E-13B** (14টি চিহ্ন: 10টি সংখ্যা + 4টি symbol) আর **CMC-7**।
+   - বাংলাদেশে MICR cheque চালু হয় 2010 সালে, Bangladesh Bank-এর উদ্যোগে।
+   - Country code থাকে SWIFT code-এ, যা বিদেশি লেনদেনে লাগে।
 
    </blockquote>
    </details>
