@@ -11504,26 +11504,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Java.** Apache Hadoop, the open-source framework for storing and processing big data on clusters of ordinary computers, is written mainly in Java.
+   **সঠিক উত্তর: (a) Java।** Hadoop-এর মূল code লেখা হয়েছে Java-তে।
 
-   **Why.** Hadoop was created by Doug Cutting and Mike Cafarella and first released in 2006. Its main code — the file system and the processing engine — is in Java, so it runs on the Java Virtual Machine. Some small native parts and scripts use C and shell, but Java is the language of the framework. MapReduce programs are usually written in Java too, though other languages can be used through *Hadoop Streaming*.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
-   - (b) C++ is used only for a few native helper libraries, not the framework.
-   - (c) Pascal is not used in Hadoop.
-   - (d) Kotlin is not used to write Hadoop.
+   কিছু data এত বড় যে একটি computer-এ রাখাই যায় না, পড়তেও কয়েক দিন লাগে। **Apache Hadoop** এর সমাধান: অনেকগুলো সাধারণ computer জুড়ে একটি দল (**cluster**) বানিয়ে data ভাগ করে রাখা, আর সবাইকে দিয়ে একসঙ্গে কাজ করানো। এটি open source, অর্থাৎ বিনা খরচে ব্যবহার করা যায় ও code দেখা যায়।
 
-   **Remember for the exam** — core Hadoop modules:
+   **মনে রাখার সহজ উপায়**
 
-   | Module | Job |
+   - Doug Cutting ও Mike Cafarella আগে **Nutch** নামে একটি web search প্রকল্প বানাচ্ছিলেন। সেখান থেকে 2006 সালে Hadoop আলাদা হয়।
+   - Java program চলে JVM-এর (Java Virtual Machine) উপর, তাই একই program নানা ধরনের computer-এ চলে। নানা machine-এর cluster-এ এটি সুবিধার।
+   - নামটি এসেছে Cutting-এর ছেলের খেলনা হাতি থেকে। তাই Hadoop-এর logo-ও হাতি।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) C++ Hadoop-এর মূল ভাষা নয়; C/C++ লাগে শুধু কিছু সহায়ক native অংশে।
+   - (c) Pascal শেখানোর কাজে বিখ্যাত পুরোনো ভাষা; Hadoop-এ লাগেনি।
+   - (d) Kotlin-ও JVM-এ চলে, তাই ধোঁকা লাগতে পারে। কিন্তু এটি প্রকাশিত হয় Hadoop-এর কয়েক বছর পরে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | অংশ | কাজ |
    |---|---|
-   | HDFS (Hadoop Distributed File System) | stores data in blocks across many machines |
-   | MapReduce | processes data in parallel (map, then reduce) |
-   | YARN (Yet Another Resource Negotiator) | manages cluster resources and schedules jobs |
-   | Hadoop Common | shared libraries and utilities |
+   | HDFS | বড় file টুকরো (block) করে অনেক machine-এ রাখে |
+   | MapReduce | অনেক machine-এ একসঙ্গে হিসাব চালায় |
+   | YARN | কোন কাজ কোন machine পাবে তা ঠিক করে |
+   | Hadoop Common | সবার দরকারি সাধারণ library |
 
-   - HDFS default block size: 128 MB (Hadoop 2 and later); default replication factor: 3.
-   - HDFS master: **NameNode**; workers: **DataNodes**.
+   - HDFS block-এর default size **128 MB**, প্রতিটি block-এর default কপি **3টি**।
+   - HDFS-এ **NameNode** হিসাব রাখে কোন block কোথায়; **DataNode** আসল data রাখে।
+   - YARN এসেছে Hadoop 2 থেকে।
 
    </blockquote>
    </details>
@@ -11540,26 +11550,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) Both standard SQL and extensions to SQL.** Simple BI reports can be written with ordinary SQL (`SELECT`, `GROUP BY`, aggregate functions). For deeper analysis, databases add *SQL extensions* for OLAP, such as `ROLLUP`, `CUBE` and window functions.
+   **সঠিক উত্তর: (d) Both standard SQL and extensions to SQL।** সাধারণ report সাধারণ SQL-এই হয়; জটিল বিশ্লেষণের জন্য SQL-এ বাড়তি সুবিধা যোগ করা আছে। দুটিই ব্যবহার হয়।
 
-   **Why.** *Business Intelligence* (BI) means turning stored data into reports and analysis that help managers decide. A lot of it is just summarizing data — totals, averages and counts — which standard SQL already does well. But analysts also want subtotals at several levels, rankings and running totals. For these, SQL was extended with OLAP features (added to the SQL standard in SQL:1999 and SQL:2003), and vendors add their own extra functions too.
+   **আগে বেসিকটা বুঝি**
+
+   - **Business Intelligence (BI):** জমানো data থেকে report ও বিশ্লেষণ বানানো, যাতে ব্যবসার সিদ্ধান্ত নেওয়া যায়।
+   - **Standard SQL:** চেনা SQL, যেমন `SELECT`, `WHERE`, `GROUP BY`, `SUM()`।
+   - **Extensions to SQL:** বিশ্লেষণ সহজ করতে SQL-এ পরে যোগ হওয়া সুবিধা, যেমন `ROLLUP`, `CUBE` ও window function।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Manager চান "প্রতি region-এ মোট বিক্রি"। সাধারণ `GROUP BY region` দিয়েই হয়।
+   - ধাপ ২: এবার চান প্রতি region ও product-এর বিক্রি, সঙ্গে প্রতি region-এর উপমোট, আর শেষে সর্বমোট। `GROUP BY`-এর extension `ROLLUP` একবারেই দেয়:
 
    ```sql
    SELECT region, product, SUM(amount)
    FROM sales
-   GROUP BY ROLLUP (region, product);   -- subtotals per region plus a grand total
+   GROUP BY ROLLUP (region, product);
    ```
 
-   **Why the other options are wrong**
-   - a) Standard SQL alone cannot easily produce multi-level subtotals and rankings.
-   - b) Extensions alone is too narrow; many reports need only plain SQL.
-   - c) OLAP tools are one way, but BI reporting is also done directly in SQL, so "only" is wrong.
+   | region | product | SUM(amount) | কী |
+   |---|---|---|---|
+   | Dhaka | Pen | 100 | সাধারণ group |
+   | Dhaka | Book | 200 | সাধারণ group |
+   | Dhaka | `NULL` | 300 | Dhaka-র উপমোট |
+   | `NULL` | `NULL` | 300 | সর্বমোট |
 
-   **Remember for the exam**
-   - `ROLLUP` — subtotals along one hierarchy (e.g. year → month) plus a grand total.
-   - `CUBE` — subtotals for **every** combination of the listed columns.
-   - `RANK()`, `ROW_NUMBER()` and `SUM() OVER (...)` are window (analytic) functions.
-   - OLAP operations: roll-up, drill-down, slice, dice, pivot.
+   - ধাপ ৩: অতএব BI-তে **দুটিই** লাগে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) শুধু সাধারণ SQL-এ উপমোট বা rank বের করা যায়, তবে query লম্বা ও ঝামেলার হয়। তাই "only" ঠিক নয়।
+   - (b) সরল report-এ extension লাগেই না, তাই এখানেও "only" ভুল।
+   - (c) OLAP tool একটি উপায়, একমাত্র উপায় নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - অপশনে "**only**" থাকলে সাবধান; প্রায়ই সেটি ভুল হয়।
+   - `ROLLUP`: ধাপে ধাপে উপমোট; n টি column-এ n + 1 স্তর।
+   - `CUBE`: column-গুলোর **সব** combination-এর উপমোট; n টি column-এ $2^n$ রকম।
+   - Window function-এর উদাহরণ: `RANK()`, `ROW_NUMBER()`, `SUM() OVER (...)`।
+   - OLAP-এর কাজ: roll-up, drill-down, slice, dice, pivot।
 
    </blockquote>
    </details>
@@ -11576,28 +11607,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) One-to-many.** In a star schema, one row of a dimension table (for example, one product) is linked to many rows of the fact table (many sales of that product). The fact table holds a foreign key to each dimension.
+   **সঠিক উত্তর: (c) One-to-many।** একটি product অনেকবার বিক্রি হয়, তাই dimension table-এর একটি row-এর সঙ্গে fact table-এর অনেক row যুক্ত থাকে।
 
-   **Why.** A *star schema* is the simplest data warehouse design. It has one central **fact table** that stores measurable numbers (*facts* or *measures*, like quantity or total sales) and several **dimension tables** around it that describe those numbers (product, customer, time, employee). Each fact row points to exactly one row in each dimension through a *foreign key*, while one dimension row can be referenced by many fact rows. That is a one-to-many relationship from dimension to fact. Drawn out, it looks like a star.
+   **আগে বেসিকটা বুঝি**
 
-   ![Star schema with a central SALES fact table linked to Time, Product, Customer and Employee dimension tables](images/database-star-schema-sales.webp)
-   *Figure: Star schema — the SALES fact table in the middle holds foreign keys to the four dimension tables. Source: GeeksforGeeks.*
+   **Star schema** হলো data warehouse-এ table সাজানোর সবচেয়ে সরল উপায়। এতে দুই ধরনের table থাকে:
 
-   **Why the other options are wrong**
-   - a) Many-to-many would need a bridge table; in a basic star schema each fact row has only one value per dimension.
-   - b) One-to-one would mean each product is sold only once, which is not how sales data works.
-   - d) Only one-to-many is correct.
+   - **Fact table** (মাঝখানে): যা ঘটেছে তার মাপ, যেমন কত টাকার বিক্রি। এখানে row অনেক।
+   - **Dimension table** (চারপাশে): কে, কী, কখন, কোথায়, অর্থাৎ বর্ণনা। যেমন `Product`, `Customer`, `Time`, `Store`।
 
-   **Remember for the exam**
+   মাঝে একটি আর চারপাশে কয়েকটি, দেখতে তারার মতো। তাই নাম star।
 
-   | | Star schema | Snowflake schema |
-   |---|---|---|
-   | Dimension tables | denormalized (one table each) | normalized (split into sub-tables) |
-   | Joins needed | fewer, faster queries | more joins |
-   | Redundancy | more | less |
+   ![মাঝে Sales fact table, চারপাশে Product, Customer, Time, Store; dimension-এর পাশে 1, fact-এর পাশে N](images/database-star-schema-one-to-many-0220.svg)
+   *লাল 1 আর N দেখুন: প্রতিটি সংযোগে dimension পাশে 1, fact পাশে N।*
 
-   - **Fact constellation** (galaxy schema): several fact tables share dimension tables.
-   - Fact table: many rows, mostly foreign keys and numbers; dimension tables: fewer rows, descriptive text.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: `Product` table-এ "Pen" একবারই আছে, তার `product_id = 5`।
+   - ধাপ ২: `Sales` table-এ Pen-এর প্রতিটি বিক্রির আলাদা row। 1000 বার বিক্রি হলে 1000টি row-তে `product_id = 5`।
+   - ধাপ ৩: উল্টো দিকে, বিক্রির একটি row একটি product-কেই দেখায়।
+   - ধাপ ৪: তাই dimension থেকে fact = **One-to-many**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Many-to-many হলে একটি `product_id` ঘরে অনেক product লাগত। তার জন্য মাঝে আরেকটি bridge table দরকার হয়।
+   - (b) One-to-one হলে প্রতিটি product জীবনে একবারই বিক্রি হতো।
+   - (d) সঠিক ধরন একটিই, তাই সবগুলো নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - প্রশ্ন "fact থেকে dimension" হলে উত্তর হবে **many-to-one**। দিক খেয়াল করুন।
+   - Fact table-এ থাকে foreign key ও মাপের সংখ্যা; dimension-এ থাকে primary key ও বর্ণনা।
+   - **Star:** dimension ভাঙা হয় না, join কম, query সহজ।
+   - **Snowflake:** dimension normalize করে আরও ছোট table-এ ভাঙা; data-র পুনরাবৃত্তি কম, join বেশি।
+   - **Fact constellation (galaxy):** একাধিক fact table কিছু dimension ভাগ করে ব্যবহার করে।
 
    </blockquote>
    </details>
@@ -11614,28 +11657,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Data warehouse is created with the data generated by data mining for future use.** This is false because the order is reversed: the warehouse is built first, and data mining is then done *on* the warehouse.
+   **সঠিক উত্তর: (c) Data warehouse is created with the data generated by data mining for future use।** এখানে ক্রমটি উল্টে দেওয়া: সাধারণত আগে warehouse বানানো হয়, পরে তার data-তে mining চলে।
 
-   A **data warehouse** is a large central store that collects data from many different sources (sales system, HR system, branches), cleans it, and keeps it in one consistent format for reporting and analysis. The loading process is called **ETL** — Extract, Transform, Load. **Data mining** is the next step: it searches this large store to find hidden patterns, trends and relationships (for example, "customers who buy X also buy Y").
+   **আগে বেসিকটা বুঝি**
 
-   So the flow is: *operational databases → ETL → data warehouse → data mining / reporting*.
+   - **Data warehouse:** নানা উৎসের data এনে, পরিষ্কার করে, এক জায়গায় জমা রাখার ভান্ডার।
+   - **Data mining:** অনেক data-র ভেতর থেকে লুকানো মিল বা pattern খুঁজে বের করা।
 
-   **Why the other options are true (so not the answer)**
-   - **(a)** Data mining is described as extracting useful knowledge from large data sets. True (it extracts patterns, often called "knowledge discovery").
-   - **(b)** A data warehouse pools all relevant data together in one place. True.
-   - **(d)** Wrong, because (c) is false.
+   একটি লাইব্রেরির কথা ভাবুন। আগে বই এনে তাকে সাজানো হয় (warehouse), তারপর কেউ সেই বই পড়ে নতুন কিছু খুঁজে পান (mining)। পড়ে পাওয়া তথ্য দিয়ে লাইব্রেরিটি তৈরি হয় না।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Data warehouse | Data mining |
-   |---|---|
-   | Stores integrated, historical data | Analyses that data |
-   | Built using ETL | Uses classification, clustering, association rules |
-   | Subject-oriented, integrated, time-variant, non-volatile (Inmon) | Also called KDD (Knowledge Discovery in Databases) |
-   | Comes first | Comes after |
+   প্রশ্নে চাওয়া হয়েছে **false** বাক্যটি। তাই প্রতিটি বাক্য যাচাই করি।
 
-   - **OLAP** = analysis on the warehouse; **OLTP** = day-to-day transactions.
-   - A **data mart** is a small warehouse for one department.
+   - ধাপ ১: সাধারণ পথটি হলো: দৈনিক কাজের database, তারপর ETL (তোলা, রূপ বদলানো, ভরা), তারপর data warehouse, তারপর data mining।
+   - ধাপ ২: (a) বলছে বড় data থেকে data বের করা। Mining-এর চলতি সংজ্ঞা, **সত্য** ধরা হয়।
+   - ধাপ ৩: (b) বলছে সব দরকারি data এক জায়গায় আনা। Warehousing-এর কাজ, **সত্য**।
+   - ধাপ ৪: (c) বলছে mining-এর ফল দিয়ে warehouse তৈরি হয়। পথের তীর উল্টো, তাই **মিথ্যা**। এটিই উত্তর।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) বাক্যটি সত্য, তাই উত্তর নয়। আরও ঠিক করে বললে mining শুধু data নয়, pattern বের করে।
+   - (b) এটিও সত্য। সূক্ষ্মভাবে কাজটির নাম data warehous**ing**, আর ভান্ডারটির নাম data warehouse।
+   - (d) (c) মিথ্যা বলে "কোনোটিই মিথ্যা নয়" কথাটি খাটে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - "False", "not" বা "incorrect" শব্দে দাগ দিয়ে তারপর অপশন পড়ুন।
+   - Warehouse-এ data আসে দৈনিক কাজের database ও অন্যান্য উৎস থেকে, **ETL** হয়ে।
+   - Warehouse-এর data পরিষ্কার ও গোছানো বলে mining-এর জন্য সুবিধার। তবে mining সাধারণ database-এও করা যায়।
+   - **Data mart** = এক বিভাগের জন্য ছোট warehouse।
 
    </blockquote>
    </details>
@@ -11652,28 +11703,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Data Mining.** Data mining is the process of finding useful, hidden patterns in a large amount of stored data.
+   **সঠিক উত্তর: (b) Data Mining।** Database-এর data থেকে কাজে লাগার মতো pattern খুঁজে বের করার নামই data mining।
 
-   A database or a data warehouse can hold millions of rows. Nobody can read all of them by eye. **Data mining** uses statistics and machine learning algorithms to dig through this data and pull out patterns that were not known before, such as "customers who buy bread often also buy butter". Data mining is one step of a bigger process called **KDD** (*Knowledge Discovery in Databases*). Because of this, data mining is sometimes simply called "knowledge discovery".
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **(a) Data Visualization** only shows data as charts and graphs. It presents data; it does not search for hidden patterns by itself.
-   - **(c) Data Analytics** is the broad job of examining data to answer business questions. It may use data mining, but the specific name for pattern discovery is data mining.
-   - **(d) All of the above** is wrong because only (b) is the exact term.
+   **Pattern** মানে data-র ভেতরের এমন মিল, যা একটি-দুটি row দেখে বোঝা যায় না, অনেক row একসঙ্গে দেখলে ধরা পড়ে। ধরুন একটি দোকানের পাঁচটি bill:
 
-   **Remember for the exam**
-   - KDD steps: data cleaning → data integration → data selection → data transformation → **data mining** → pattern evaluation → knowledge presentation.
-   - Main data mining tasks:
+   | Bill | কেনা জিনিস |
+   |---|---|
+   | 1 | bread, butter |
+   | 2 | bread, butter, milk |
+   | 3 | rice |
+   | 4 | bread, butter |
+   | 5 | bread, egg |
 
-   | Task | What it does | Example algorithm |
-   |---|---|---|
-   | Classification | puts items into known classes | Decision tree, Naive Bayes |
-   | Clustering | groups similar items, no labels given | k-means |
-   | Association rules | finds items that occur together | Apriori, FP-Growth |
-   | Regression | predicts a number | Linear regression |
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - Market basket analysis = association rule mining.
-   - A **data warehouse** stores cleaned historical data; data mining is what you run on it.
+   - ধাপ ১: Bread আছে 4টি bill-এ (1, 2, 4, 5)।
+   - ধাপ ২: তার মধ্যে butter-ও আছে 3টিতে (1, 2, 4)।
+   - ধাপ ৩: অর্থাৎ যারা bread কেনে, তাদের 4 জনে 3 জন, মানে 75%, butter-ও কেনে। এটি একটি কাজের pattern: দোকানদার দুটি পাশাপাশি রাখতে পারেন।
+   - ধাপ ৪: পাঁচটি bill হাতে গোনা যায়, পাঁচ কোটি যায় না। তখন algorithm দিয়ে এ কাজ করা হয়, আর তার নাম **data mining**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Data Visualization data-কে chart বা ছবিতে দেখায়। তা দেখে মানুষ কিছু বুঝতে পারে, কিন্তু খুঁজে বের করার কাজটির নাম এটি নয়।
+   - (c) Data Analytics অনেক বড় ক্ষেত্র: data সংগ্রহ, হিসাব, বিশ্লেষণ, সিদ্ধান্ত। Pattern খোঁজার নির্দিষ্ট নাম data mining।
+   - (d) নির্দিষ্ট নাম একটিই, তাই সবগুলো নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - উপরের উদাহরণটির নাম **market basket analysis**; এতে লাগে association rule। পরিচিত algorithm: Apriori, FP-Growth।
+   - সেখানে 75% হলো **confidence**: bread-ওয়ালা bill-এর কত ভাগে butter আছে।
+   - অন্য কাজ: classification (জানা দলে ফেলা), clustering (নিজে দল বানানো), regression (সংখ্যা অনুমান)।
+   - Data mining হলো **KDD** (Knowledge Discovery in Databases)-এর একটি ধাপ; অনেক বইয়ে দুটিকে একই অর্থে লেখা হয়।
 
    </blockquote>
    </details>
