@@ -20313,38 +20313,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Unshielded twisted pair (UTP).** Almost every office and home Ethernet LAN uses UTP cable (Cat5e, Cat6, Cat6a) with RJ-45 plugs, because it is cheap, thin, flexible and easy to install.
+   **সঠিক উত্তর: (C) Unshielded twisted pair (UTP)।** সস্তা, নরম আর বসানো সহজ বলে Ethernet LAN-এ এই তারই সবচেয়ে বেশি চলে।
 
-   A *twisted pair* cable has 4 pairs of thin copper wires. The two wires in each pair are twisted around each other. The twist matters: noise from outside hits both wires almost equally, and the receiver cancels it out. This also reduces *crosstalk* (signal from one pair leaking into the next pair). "Unshielded" means there is no metal foil or braid around the pairs, only a plastic jacket. That keeps the cable cheap and light. Think of it as the "default road" of wired networking: good enough for almost every building.
+   **আগে বেসিকটা বুঝি**
 
-   ![Unshielded twisted pair showing two copper wires twisted around each other with no outer shield](images/computer-networks-unshielded-twisted-pair.jpg)
-   *Notice the twisting of the wire pairs and the absence of any metal shield.*
-   *Image: GeeksforGeeks*
+   - **LAN** (Local Area Network) মানে এক বাসা, office বা lab-এর ভেতরের ছোট network।
+   - **Ethernet** হলো তার দিয়ে LAN বানানোর সবচেয়ে প্রচলিত standard।
+   - **Twisted pair** মানে দুটি করে copper তার একে অপরের সাথে পেঁচানো। LAN-এর তারে এমন 4 জোড়া, মোট 8টি তার থাকে।
+   - **Unshielded** মানে জোড়াগুলোর উপর ধাতুর আবরণ নেই, শুধু plastic খোল।
 
-   The Ethernet standards that run on UTP are named like `100BASE-TX` and `1000BASE-T`. The "T" stands for twisted pair. A copper Ethernet run can be at most **100 metres** (90 m fixed cable + 10 m patch cords). For longer distances you add a switch or use fibre.
+   ![Unshielded twisted pair: দুটি copper তার পেঁচানো, বাইরে কোনো ধাতব আবরণ নেই](images/computer-networks-unshielded-twisted-pair.jpg)
+   *তার দুটির পেঁচটি দেখুন। ছবি: GeeksforGeeks।*
 
-   **Why the other options are wrong:**
-   - **A) Fiber-optic cable** – carries light through glass. It is fast and immune to electrical noise, but costly and harder to terminate. It is used for backbones, long runs and between buildings, not usually to each desk.
-   - **B) Shielded twisted pair (STP)** – the same twisted pairs plus a metal shield. It is used only in electrically noisy places (factories, near motors) because it is more expensive and stiffer.
-   - **D) Coaxial cable** – used by old Ethernet (10BASE5 "thicknet", 10BASE2 "thinnet") in bus topology. Today it is used mainly for cable TV and cable internet, not LANs.
+   পেঁচানো হয় কেন? বাইরের গোলমাল তখন দুই তারেই প্রায় সমান লাগে। Receiver দুই তারের পার্থক্য দেখে, তাই সমান গোলমাল কাটাকাটি হয়ে যায়। পাশের জোড়ার signal ঢুকে পড়া (**crosstalk**)-ও কমে।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Category | Typical max speed | Bandwidth | Note |
-   |---|---|---|---|
-   | Cat5 | 100 Mbps | 100 MHz | Fast Ethernet, now old |
-   | Cat5e | 1 Gbps | 100 MHz | "e" = enhanced, less crosstalk |
-   | Cat6 | 1 Gbps (10 Gbps up to about 55 m) | 250 MHz | Common in new offices |
-   | Cat6a | 10 Gbps at 100 m | 500 MHz | "a" = augmented |
-   | Cat7 / Cat8 | 10 / 25-40 Gbps | 600 / 2000 MHz | Shielded, data centres |
+   - ধাপ ১: LAN-এ দূরত্ব কম। UTP এক টানে 100 m যায়, বেশির ভাগ office-এ এটুকুই যথেষ্ট।
+   - ধাপ ২: অনেক computer, অনেক তার। তাই দাম কম হওয়া দরকার, আর UTP সবচেয়ে সস্তা।
+   - ধাপ ৩: Cat5e বা Cat6 UTP-তেই 1 Gbps পাওয়া যায়। কম দামে কাজ হয় বলে এটিই সবচেয়ে প্রচলিত।
 
-   - UTP connector: **RJ-45** (8 pins). Telephone connector: RJ-11.
-   - Max length of a UTP Ethernet segment: **100 m**.
-   - Wiring standards: **T568A** and **T568B**. Same standard on both ends = *straight-through* cable (PC to switch). Different standards on the two ends = *crossover* cable (PC to PC, switch to switch). Most modern ports have *Auto-MDIX*, so either works.
-   - Guided (wired) media: twisted pair, coaxial, fibre. Unguided media: radio, microwave, infrared.
-   - Fibre types: *single-mode* (thin core, laser, long distance, km range) and *multi-mode* (thicker core, LED, short distance).
-   - Coax connectors: BNC (old LANs), F-type (cable TV).
-   - Least noise immunity among the options: UTP. Best noise immunity: fibre (it carries light, not electricity).
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A. Fiber-optic cable দ্রুত ও গোলমালমুক্ত, কিন্তু দামি। লাগে মূল লাইনে বা দূরের সংযোগে।
+   - B. STP-তে ধাতুর আবরণ আছে, তাই দাম বেশি ও শক্ত। লাগে কারখানার মতো বৈদ্যুতিক গোলমালের জায়গায়।
+   - D. Coaxial cable পুরোনো Ethernet-এ (10BASE2, 10BASE5) চলত, এখন মূলত cable TV-তে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Category | Bandwidth | গতি |
+   |---|---|---|
+   | Cat5e | 100 MHz | 1 Gbps |
+   | Cat6 | 250 MHz | 1 Gbps (প্রায় 55 m পর্যন্ত 10 Gbps) |
+   | Cat6a | 500 MHz | 100 m পর্যন্ত 10 Gbps |
+
+   - UTP-র connector **RJ-45**, সর্বোচ্চ দৈর্ঘ্য **100 m**।
+   - `1000BASE-T`-এর "T" মানে twisted pair।
+   - দুই মাথায় একই standard (T568B) = straight-through, এক মাথায় T568A ও অন্য মাথায় T568B = crossover।
 
    </blockquote>
    </details>
@@ -20461,28 +20466,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) Simplex.** A keyboard only sends data to the computer and never receives data back, so the data flows in one direction only - that is simplex transmission.
+   **সঠিক উত্তর: (d) Simplex।** Keyboard শুধু পাঠায়, computer শুধু নেয়। Data চলে এক দিকেই।
 
-   **Transmission mode** tells us in which direction data can flow between two devices. There are three modes:
+   **আগে বেসিকটা বুঝি**
 
-   - **Simplex** - data goes in one direction only. One side always sends, the other side always receives. The link's full capacity is used for that one direction.
-   - **Half-duplex** - both sides can send, but not at the same time; they take turns.
-   - **Full-duplex** - both sides can send and receive at the same time.
+   দুটি যন্ত্রের মধ্যে data কোন দিকে চলতে পারে, তাকে বলে **transmission mode**। রাস্তার সাথে মিলিয়ে ভাবুন:
 
-   A keyboard is an input device. It sends key presses to the computer, but the computer does not send data back over that path. So keyboard-to-computer communication is the textbook example of simplex.
-
-   **Why the other options are wrong:**
-   - **a) Automatic** - not a transmission mode.
-   - **b) Half-duplex** - needs both sides to send (taking turns). Example: walkie-talkie.
-   - **c) Full-duplex** - needs both sides to send at the same time. Example: telephone call.
-
-   **Remember for the exam:**
-
-   | Mode | Direction | Example |
+   | Mode | রাস্তার মতো | উদাহরণ |
    |---|---|---|
-   | Simplex | One way only | Keyboard → computer, monitor, radio/TV broadcast |
-   | Half-duplex | Both ways, one at a time | Walkie-talkie, CB radio |
-   | Full-duplex | Both ways at the same time | Telephone, mobile phone call |
+   | **Simplex** | one-way রাস্তা | keyboard → computer, TV সম্প্রচার |
+   | **Half-duplex** | এক lane-এর সেতু, পালা করে দুদিক থেকে পার হয় | walkie-talkie |
+   | **Full-duplex** | দুই lane-এর রাস্তা, একসাথে দুদিকে চলে | telephone |
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Keyboard একটি **input device**। আপনি key চাপলে সে খবরটা computer-এ পাঠায়।
+   - ধাপ ২: Computer কি keyboard-এ লেখা ফেরত পাঠায়? না। লেখা দেখা যায় monitor-এ, সেটি আলাদা যন্ত্র।
+   - ধাপ ৩: এক দিকেই data চলে, তাই mode হলো **simplex**।
+
+   পাঠ্যবইয়ে keyboard আর পুরোনো ধাঁচের monitor, এই দুটিই simplex-এর উদাহরণ। বাস্তবে এখনকার keyboard-এ Caps Lock-এর বাতি জ্বালানোর মতো সামান্য নির্দেশ computer থেকেও আসে, তবে পরীক্ষায় উত্তর simplex।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - a) Automatic নামে কোনো transmission mode নেই।
+   - b) Half-duplex-এ দুই পক্ষই পাঠায়, তবে একজনের পর একজন।
+   - c) Full-duplex-এ দুই পক্ষ একই সময়ে পাঠায় ও শোনে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Keyboard, mouse, monitor, radio, TV → **simplex**।
+   - Walkie-talkie, CB radio → **half-duplex**।
+   - Telephone, mobile call → **full-duplex**।
+   - Simplex-এ line-এর পুরো ক্ষমতা এক দিকের কাজেই লাগে।
 
    </blockquote>
    </details>
@@ -20651,31 +20666,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) 60° and 1.046 rad.** One full cycle is 360°, so 1/6 of a cycle is 360/6 = 60°, and 60 × (2π/360) ≈ 1.046 radians.
+   **সঠিক উত্তর: (a) 60° এবং 1.046 rad।** পুরো এক cycle 360°, তাই তার ছয় ভাগের এক ভাগ 60°।
 
-   **Phase** describes where a wave is in its cycle at time 0. It is measured in degrees or radians. A full cycle equals 360°, which is 2π radians.
+   **আগে বেসিকটা বুঝি**
 
-   **Step 1:** Phase in degrees = (1/6) × 360° = **60°**.
+   - **Sine wave** হলো নিয়মিত ওঠানামা করা ঢেউ।
+   - **Cycle** মানে একবার উপরে উঠে, নিচে নেমে আবার শুরুর জায়গায় ফেরা। বৃত্তে একবার ঘোরার মতোই, তাই এক cycle = **360°**।
+   - **Phase** বলে time 0-তে ঢেউটি তার cycle-এর কোন জায়গায় আছে।
+   - **Radian** হলো কোণ মাপার আরেকটি একক। একবার ঘোরা = 360° = $2\pi$ radian। যেমন একই দূরত্ব কিলোমিটারে বা মাইলে বলা যায়।
 
-   **Step 2:** Convert to radians: 1° = 2π/360 rad. So 60° = 60 × 2π/360 = π/3 ≈ 3.1416/3 ≈ **1.046 rad** (more exactly 1.0472).
+   ![ধূসর wave time 0-তে শুরু; নীল wave 1/6 cycle আগে শুরু হওয়ায় time 0-তে তার phase 60°](images/computer-networks-sine-phase-one-sixth-0416.svg)
+   *সবুজ মাপটি দেখুন: নীল wave 1/6 cycle এগিয়ে আছে।*
 
-   **Why the other options are wrong:**
-   - **b) 30° and 0.5236 rad** - this is 1/12 of a cycle.
-   - **c) 90° and 2.046 rad** - 90° is 1/4 of a cycle, and 90° is about 1.571 rad, not 2.046.
-   - **d) 360° and 6.2832 rad** - this is a full cycle, which looks the same as no shift.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam:**
+   - ধাপ ১: Offset 1/6 cycle মানে ঢেউটি পুরো পথের ছয় ভাগের এক ভাগ সরে আছে।
+   - ধাপ ২: Degree-তে: $\frac{1}{6} \times 360° = 60°$
+   - ধাপ ৩: Radian-এ নিতে হলে দেখি 1° কত: $\frac{2\pi}{360}$ rad। তাহলে
 
-   | Shift | Degrees | Radians |
+   $$60 \times \frac{2\pi}{360} = \frac{\pi}{3} \approx \frac{3.1416}{3} \approx 1.047 \text{ rad}$$
+
+   অপশনে 1.046 আছে। পার্থক্যটা কেবল দশমিক কাটার, উত্তর একই।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - b) 30° (0.5236 rad) হলো 1/12 cycle।
+   - c) 90° হলো 1/4 cycle। তাছাড়া 90° = 1.571 rad, 2.046 নয়। জোড়াটাই অমিল।
+   - d) 360° (6.2832 rad) পুরো এক cycle, মানে ঢেউ ঠিক আগের জায়গায়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Offset | Degree | Radian |
    |---|---|---|
-   | 0 | 0° | 0 |
-   | 1/4 cycle | 90° | π/2 |
-   | 1/2 cycle | 180° | π |
-   | 3/4 cycle | 270° | 3π/2 |
-   | Full cycle | 360° | 2π |
+   | 1/6 cycle | 60° | $\pi/3$ ≈ 1.047 |
+   | 1/4 cycle | 90° | $\pi/2$ ≈ 1.571 |
+   | 1/2 cycle | 180° | $\pi$ ≈ 3.142 |
+   | 1 cycle | 360° | $2\pi$ ≈ 6.283 |
 
-   - A sine wave is described by three things: peak amplitude, frequency and phase.
-   - Period T = 1/f.
+   - Degree = cycle-এর ভগ্নাংশ × 360। Radian = degree × $\pi/180$।
+   - একটি sine wave চেনা যায় তিনটি জিনিসে: **peak amplitude, frequency, phase**।
 
    </blockquote>
    </details>
@@ -20729,30 +20758,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) 6 MHz.** QPSK carries 2 bits per signal element, so 12 Mbps needs 6 Mbaud, and with d = 0 the bandwidth equals the baud rate: 6 MHz.
+   **সঠিক উত্তর: (c) 6 MHz।** QPSK একবারে 2 bit পাঠায়, তাই 12 Mbps-এর জন্য ঢেউ বদলাতে হয় second-এ 6 million বার।
 
-   **QPSK** (Quadrature Phase Shift Keying) uses 4 phases, so each signal element (symbol) carries $\log_2 4 = 2$ bits. The **baud rate** (signal rate) S is the number of signal elements per second. For digital-to-analog conversion, the bandwidth is:
+   **আগে বেসিকটা বুঝি**
 
-   $B = (1 + d) \times S$
+   - **12 Mbps** মানে প্রতি second-এ 12 million bit। একে বলে **bit rate** (N)।
+   - **Signal element** বা symbol মানে ঢেউয়ের একটি টুকরো, যা এক বা একাধিক bit বয়।
+   - **Baud rate** (S) মানে প্রতি second-এ কয়টি signal element যায়।
+   - **QPSK**-তে ঢেউয়ের 4 রকম phase থাকে। 4 রকম দিয়ে 00, 01, 10, 11 বোঝানো যায়, তাই প্রতি element-এ **2 bit**।
+   - **Bandwidth** (B) মানে signal-টি কতটা চওড়া frequency-র জায়গা নেয়।
 
-   where **d** is a factor between 0 and 1 that depends on the filtering. With d = 0, B = S.
+   বাসের মতো ভাবুন: যাত্রী bit, বাস signal element। এক বাসে 2 জন বসলে 12 জন নিতে 6টি বাস লাগে।
 
-   **Step 1:** Bits per symbol r = 2.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Step 2:** Baud rate S = N / r = 12 Mbps / 2 = 6 Mbaud.
+   - ধাপ ১: প্রতি element-এ bit, $r = \log_2 4 = 2$।
+   - ধাপ ২: $S = \dfrac{N}{r} = \dfrac{12}{2} = 6$ Mbaud।
+   - ধাপ ৩: PSK-তে bandwidth-এর সূত্র $B = (1 + d) \times S$। এখানে **d** 0 থেকে 1-এর মধ্যে একটি মান, যা বলে modulation ও filter-এর কারণে কতটা বাড়তি জায়গা লাগছে।
+   - ধাপ ৪: প্রশ্নে d = 0, মানে বাড়তি কিছু নেই: $B = (1 + 0) \times 6 = 6$ MHz।
 
-   **Step 3:** Bandwidth B = (1 + 0) × 6 MHz = **6 MHz**.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Why the other options are wrong:**
-   - **a) 2 MHz** - would need 6 bits per symbol (64-level scheme).
-   - **b) 4 MHz** - would need 3 bits per symbol (8-PSK).
-   - **d) None of the above** - wrong because 6 MHz is listed.
+   - a) 2 MHz পেতে প্রতি element-এ 6 bit লাগত (12 ÷ 6), মানে 64 রকম চিহ্ন।
+   - b) 4 MHz পেতে 3 bit লাগত (12 ÷ 3), যেমন 8-PSK-তে। QPSK-র "4" দেখে এটি বাছা একটি সাধারণ ভুল।
+   - d) 6 MHz অপশনে আছে, তাই এটি নয়।
 
-   **Remember for the exam:**
-   - S = N / r and r = $\log_2 L$ (L = number of signal levels/phases).
-   - ASK and PSK: B = (1 + d) × S.
-   - FSK: B = (1 + d) × S + 2Δf.
-   - Same example for BPSK (r = 1) would need 12 MHz - QPSK halves the bandwidth.
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - $S = N/r$ এবং $r = \log_2 L$, এখানে L = কত রকম signal element।
+   - ASK ও PSK: $B = (1+d)S$।
+   - FSK: $B = (1+d)S + 2\Delta f$।
+   - একই 12 Mbps BPSK-তে (r = 1, d = 0) লাগত **12 MHz**। অর্থাৎ QPSK-তে bandwidth অর্ধেক লাগে।
 
    </blockquote>
    </details>
@@ -20769,31 +20805,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) Manchester.** The signal changes level in the middle of every bit, and the direction of that middle change tells the bit value. That is Manchester encoding.
+   **সঠিক উত্তর: (c) Manchester।** Manchester-এ প্রতিটি bit-এর ঠিক মাঝখানে level বদলায়, এটি দেখেই চেনা যায়।
 
-   **Line coding** turns a stream of bits into a digital signal on the wire. In **Manchester** encoding, every bit period is split into two halves, and the level always flips in the middle:
+   প্রশ্নে একটি signal-এর ছবি থাকার কথা ("given below"), কিন্তু এখানে ছবিটি নেই। তাই প্রতিটি পদ্ধতির ছবি কেমন হয় তা শিখে নিন, যেকোনো ছবি দেখেই বলতে পারবেন।
 
-   - In the IEEE 802.3 (Ethernet) convention, **0 = high → low** and **1 = low → high** (the opposite convention also appears in some books).
-   - Because every bit has a transition, the receiver can recover the clock from the signal itself (**self-synchronising**), and there is no DC component.
-   - The cost: it needs twice the bandwidth of NRZ.
+   **আগে বেসিকটা বুঝি**
 
-   ![Bit stream drawn in Manchester and Differential Manchester: both flip in the middle of each bit](images/computer-networks-manchester-and-differential-manchester.jpg)
-   *Figure: Manchester and Differential Manchester encoding. Source: GeeksforGeeks.*
+   Computer-এর 0 আর 1 তারে পাঠাতে হয় voltage হিসেবে। কোন bit-এর জন্য voltage কেমন হবে, সেই নিয়মের নাম **line coding**। এটি digital data → digital signal বদল।
 
-   **Why the other options are wrong:**
-   - **a) NRZ** - Non-Return-to-Zero keeps one level for the whole bit; there is no change in the middle of the bit.
-   - **b) RZ** - Return-to-Zero uses three levels and drops to zero in the middle of each bit, instead of flipping between two levels.
-   - **d) AMI** - Alternate Mark Inversion sends 0 as zero voltage and makes each 1 alternate between + and −.
+   **Manchester**-এ প্রতিটি bit-এর সময় দুই ভাগ করা হয়, আর মাঝখানে level উল্টে যায়:
 
-   **Remember for the exam:**
+   - **0** = আগে high, পরে low (নামে)
+   - **1** = আগে low, পরে high (ওঠে)
 
-   | Scheme | Key feature | Used in |
-   |---|---|---|
-   | NRZ-L | Level shows the bit | Simple links |
-   | NRZ-I | Inversion for a 1 | USB (with stuffing) |
-   | Manchester | Mid-bit flip, direction = bit | 10 Mbps Ethernet |
-   | Differential Manchester | Mid-bit flip always; flip at start = 0 | Token Ring |
-   | AMI (bipolar) | 1s alternate +/− | T1 lines |
+   এটি IEEE 802.3-এর রীতি। কিছু বইয়ে ঠিক উল্টো রীতিও দেখা যায়।
+
+   ![0 1 0 0 1 1 bit-এর NRZ-L ও Manchester signal; Manchester-এ প্রতি bit-এর মাঝখানে level বদলায়](images/computer-networks-manchester-wave-0419.svg)
+   *নীল NRZ-L একটি bit-এ বদলায় না, সবুজ Manchester প্রতিটি লাল বিন্দুতে বদলায়।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ছবি দেখলে এই ক্রমে পরীক্ষা করুন:
+
+   - ধাপ ১: Level কয়টি? 0 voltage-সহ তিনটি হলে RZ বা AMI, দুটি হলে NRZ বা Manchester।
+   - ধাপ ২: দুটি level হলে দেখুন bit-এর মাঝখানে বদল আছে কি না। না থাকলে NRZ।
+   - ধাপ ৩: **প্রতিটি** bit-এর মাঝে high-low বদল থাকলে সেটি **Manchester**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - a) NRZ (Non-Return-to-Zero): পুরো bit জুড়ে একই level, মাঝে বদল নেই।
+   - b) RZ (Return-to-Zero): bit-এর মাঝখানে voltage **শূন্যে** ফেরে, উল্টো level-এ যায় না।
+   - d) AMI (Alternate Mark Inversion): 0 মানে শূন্য voltage, আর 1 একবার +, পরেরবার −।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - মাঝের বদল দেখে receiver সময় মিলিয়ে নেয়। একে **self-synchronizing** বলে।
+   - দাম: NRZ-এর প্রায় **দ্বিগুণ bandwidth** লাগে।
+   - Manchester → 10 Mbps Ethernet। **Differential Manchester** → Token Ring। সেখানেও মাঝে বদল হয়, কিন্তু bit চেনা যায় শুরুতে বদল আছে কি না দেখে (বদল থাকলে 0)।
 
    </blockquote>
    </details>
@@ -20810,25 +20858,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) To make the system simpler and cost effective.** Modulation is done to shrink antennas, increase the useful radiated power and let many signals share a medium; it adds circuits (modulator and demodulator), so making the system simpler is not its purpose.
+   **সঠিক উত্তর: (d) To make the system simpler and cost effective।** Modulation করতে বাড়তি circuit লাগে, তাই এতে system সরল বা সস্তা হয় না।
 
-   **Modulation** means changing a property (amplitude, frequency or phase) of a high-frequency **carrier** wave according to the message signal. Low-frequency messages such as voice cannot be sent well on their own, so we "carry" them on a high-frequency wave. The main reasons are:
+   **আগে বেসিকটা বুঝি**
 
-   - **Practical antenna size** - an antenna must be about a quarter of the wavelength. A 10 kHz signal would need an antenna several kilometres tall; a high-frequency carrier needs only a short one.
-   - **More radiated power / longer range** - radiated power grows as the frequency rises, so the signal can reach farther with less wasted energy.
-   - **Multiplexing** - each source is put on a different carrier frequency, so many sources (from various stations) share the same medium without mixing.
-   - **Narrow banding** - shifting the signal to a high frequency makes it narrow-band relative to the carrier, which is easier to handle.
+   - আমাদের কণ্ঠের মতো signal-এর frequency কম। এমন signal বাতাসে সরাসরি দূরে পাঠানো যায় না।
+   - তাই একটি উঁচু frequency-র ঢেউ নেওয়া হয়, নাম **carrier** (বাহক)।
+   - Message অনুযায়ী carrier-এর উচ্চতা, frequency বা phase বদলে দেওয়াকে বলে **modulation**।
 
-   **Why the other options are wrong (they are real purposes):**
-   - **a) To reduce antenna size** - the main textbook reason for modulation.
-   - **b) To save energy to transmit information** - a high-frequency carrier radiates power more efficiently, so less energy is wasted.
-   - **c) To transmit signals from various sources** - modulation onto different carriers is what allows FDM.
+   যেমন কাগজ হাতে ছুড়লে দূরে যায় না, কিন্তু পাথরে মুড়ে ছুড়লে যায়। কাগজ হলো message, পাথর হলো carrier।
 
-   **Remember for the exam:**
-   - Analog modulation: AM, FM, PM.
-   - Digital modulation: ASK, FSK, PSK, QAM.
-   - Demodulation = recovering the message from the modulated carrier.
-   - Antenna length ≈ λ/4, and λ = c/f.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রশ্নে "**not** the purpose" চাওয়া হয়েছে। তাই যেগুলো আসল উদ্দেশ্য, সেগুলো বাদ দিই।
+
+   - ধাপ ১: **Antenna-র মাপ।** Antenna সাধারণত ঢেউয়ের দৈর্ঘ্যের (λ) চার ভাগের এক ভাগ হতে হয়, আর $\lambda = c/f$।
+     - 1 kHz signal: λ = 300 km, antenna লাগে 75 km। অসম্ভব।
+     - 1 MHz carrier: λ = 300 m, antenna লাগে 75 m। সম্ভব। তাই (a) আসল উদ্দেশ্য।
+   - ধাপ ২: **শক্তি।** একই antenna থেকে উঁচু frequency-র ঢেউ ভালোভাবে ছড়ায়, তাই কম শক্তি নষ্ট হয়। (b)-ও উদ্দেশ্য।
+   - ধাপ ৩: **অনেক উৎস।** প্রতিটি radio station আলাদা carrier নেয়, তাই একসাথে চললেও মেশে না। (c)-ও উদ্দেশ্য।
+   - ধাপ ৪: বাকি থাকে (d)। Modulation-এ পাঠানোর দিকে modulator, নেওয়ার দিকে demodulator বসাতে হয়। System আরও জটিল হয়, তাই এটি উদ্দেশ্য নয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - a) Antenna ছোট করা modulation-এর সবচেয়ে পরিচিত কারণ।
+   - b) কম শক্তিতে ভালোভাবে ছড়ানো আসল সুবিধা।
+   - c) নানা উৎসের signal একসাথে পাঠানো (**multiplexing**) modulation-এর কারণেই সম্ভব।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Antenna-র দৈর্ঘ্য ≈ λ/4, আর λ = c/f। Frequency বাড়লে antenna ছোট হয়।
+   - Analog modulation: AM, FM, PM। Digital modulation: ASK, FSK, PSK, QAM।
+   - **Demodulation** = carrier থেকে আসল message ফিরে পাওয়া।
 
    </blockquote>
    </details>
@@ -21030,19 +21091,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) None of the above.** Getting the original message back from a modulated signal is called **demodulation**, and that word is not among the options.
+   **সঠিক উত্তর: (D) None of the above।** কাজটির নাম **demodulation**, আর সেটি অপশনে নেই।
 
-   **Modulation** is done at the sender: the message is placed on a high-frequency carrier wave by changing the carrier's amplitude, frequency or phase. **Demodulation** is done at the receiver: it removes the carrier and recovers the original message. A **modem** (modulator-demodulator) does both jobs, for example on a telephone line.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong:**
-   - **A) Simulation** - imitating a real system with a model (often on a computer) to study its behaviour.
-   - **B) Emulation** - making one system behave exactly like another, for example running old console games on a PC.
-   - **C) Binary** - the base-2 number system of 0s and 1s; it is not a process.
+   - দূরে পাঠানোর জন্য message-কে একটি উঁচু frequency-র ঢেউয়ের (**carrier**) উপর চাপানো হয়। Message অনুযায়ী ঢেউটির উচ্চতা, frequency বা phase বদলানোর এই কাজ হলো **modulation**।
+   - যে ঢেউ বের হয়, সেটি **modulated signal**।
+   - অন্য প্রান্তে ঢেউ থেকে আসল message আলাদা করতে হয়। সেটিই **demodulation**। "de" মানে উল্টো করা।
 
-   **Remember for the exam:**
-   - Modulation → at the transmitter; demodulation (detection) → at the receiver.
-   - Modem = modulator + demodulator; codec = coder + decoder.
-   - Encoding (digital → digital signal) is reversed by decoding; modulation is reversed by demodulation.
+   উপহার মোড়ানোর মতো: পাঠানোর সময় মোড়ক পরানো modulation, পৌঁছানোর পর মোড়ক খোলা demodulation।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: "decoding a modulated signal" মানে মোড়ক খুলে message বের করা, অর্থাৎ demodulation।
+   - ধাপ ২: Simulation, emulation বা binary, কোনোটিই এটি নয়।
+   - ধাপ ৩: সঠিক শব্দ নেই, তাই **None of the above**। "-ation" দিয়ে শেষ হওয়া শব্দগুলো শুনতে একরকম বলেই ফাঁদ।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - A) Simulation মানে আসল কিছুর নকল model বানিয়ে তার আচরণ দেখা, যেমন flight simulator।
+   - B) Emulation মানে এক system-কে দিয়ে আরেক system-এর কাজ হুবহু করানো, যেমন PC-তে Android phone-এর app চালানো।
+   - C) Binary হলো 0 আর 1 দিয়ে সংখ্যা লেখার পদ্ধতি, কোনো কাজ বা প্রক্রিয়া নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **Modulation** হয় transmitter-এ, **demodulation** হয় receiver-এ।
+   - **Modem** = **mo**dulator + **dem**odulator, দুই কাজই করে।
+   - **Codec** = coder + decoder, analog ↔ digital বদল করে।
+   - Encoding-এর উল্টো decoding, encryption-এর উল্টো decryption, multiplexing-এর উল্টো demultiplexing।
 
    </blockquote>
    </details>
@@ -21059,30 +21135,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c. PSK.** Phase Shift Keying is a digital modulation technique: it changes the phase of a carrier wave to represent digital bits.
+   **সঠিক উত্তর: (c) PSK।** এটি bit অনুযায়ী একটি ঢেউয়ের phase বদলায়, আর digital modulation বলতে এমন কাজই বোঝায়।
 
-   **Digital modulation** means sending **digital data** (bits) by changing a property of an analog **carrier** wave. The basic digital modulation methods are:
+   **আগে বেসিকটা বুঝি**
 
-   - **ASK** (Amplitude Shift Keying) - changes the carrier's amplitude.
-   - **FSK** (Frequency Shift Keying) - changes the carrier's frequency.
-   - **PSK** (Phase Shift Keying) - changes the carrier's phase, for example 0° for bit 0 and 180° for bit 1 (BPSK).
-   - **QAM** - changes both amplitude and phase.
+   - **Carrier** হলো একটি নিয়মিত ঢেউ, যা message বয়ে নেয়।
+   - **Digital modulation** মানে 0 আর 1 বোঝাতে carrier-এর কোনো একটি বৈশিষ্ট্য বদলানো। ঢেউয়ের তিনটি জিনিস বদলানো যায়:
 
-   **PCM** (Pulse Code Modulation) and **DM** (Delta Modulation) do a different job: they turn an **analog signal** (like voice) into digital bits. This is called analog-to-digital conversion or source coding. Some books call them "digital pulse modulation", so a few MCQ keys mark "All", but in the standard classification only PSK modulates a carrier with digital data.
-
-   **Why the other options are wrong:**
-   - **a. DM** - converts an analog signal to a 1-bit-per-sample digital stream; it is analog-to-digital conversion.
-   - **b. PCM** - samples, quantizes and encodes an analog signal; also analog-to-digital conversion.
-   - **d. All** - wrong under the standard classification, because DM and PCM are not carrier modulation of digital data.
-
-   **Remember for the exam:**
-
-   | Conversion | Techniques |
+   | কী বদলায় | নাম |
    |---|---|
-   | Digital data → analog signal (digital modulation) | ASK, FSK, PSK, QAM |
-   | Analog signal → digital data | PCM, DM, ADM |
-   | Analog → analog (analog modulation) | AM, FM, PM |
-   | Digital → digital (line coding) | NRZ, Manchester, AMI |
+   | উচ্চতা (amplitude) | **ASK** (Amplitude Shift Keying) |
+   | কত ঘন ঘন দোলে (frequency) | **FSK** (Frequency Shift Keying) |
+   | কোথা থেকে শুরু (phase) | **PSK** (Phase Shift Keying) |
+   | উচ্চতা ও phase দুটোই | **QAM** |
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   প্রতিটি অপশনে দেখুন কী ঢোকে আর কী বের হয়:
+
+   - ধাপ ১: PCM ও DM-এ ঢোকে **analog** (যেমন কণ্ঠ), বের হয় **bit**। কাজটি digitize করা।
+   - ধাপ ২: PSK-তে ঢোকে **bit**, বের হয় **analog ঢেউ**। যেমন 0-এর জন্য phase 0°, 1-এর জন্য 180°।
+   - ধাপ ৩: Bit দিয়ে carrier বদলানো হচ্ছে শুধু PSK-তে। তাই উত্তর (c)।
+
+   একটি সতর্কতা: কিছু বইয়ে PCM ও DM-কে "pulse digital modulation" বলা হয়, নামেও "Modulation" আছে। সেই হিসেবে কেউ কেউ "All" ধরেন। তবে প্রচলিত ভাগে digital modulation মানে ASK, FSK, PSK, QAM।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - a. DM (Delta Modulation) প্রতি sample-এ 1 bit দিয়ে জানায় signal বাড়ল না কমল।
+   - b. PCM (Pulse Code Modulation) signal মেপে তার মান binary-তে লেখে।
+   - d. All নয়, কারণ DM ও PCM-এ carrier-ই নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - "**Shift Keying**" দেখলেই digital modulation: ASK, FSK, PSK।
+   - AM, FM, PM: **analog modulation**।
+   - PCM, DM, ADM: analog → digital conversion।
+   - NRZ, Manchester, AMI: line coding (digital → digital)।
 
    </blockquote>
    </details>
@@ -21099,23 +21187,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c. Transmitter, link and receiver.** Every communication system has a transmitter that sends the signal, a link (channel) that carries it, and a receiver that gets it.
+   **সঠিক উত্তর: (c) Transmitter, link and receiver।** একজন পাঠায়, একটি পথ বয়ে নেয়, একজন গ্রহণ করে। এই তিনটি নিয়েই communication system।
 
-   A **communication system** moves information from one place to another. Its three major parts are:
+   **আগে বেসিকটা বুঝি**
 
-   - **Transmitter** - takes the message from the source and turns it into a signal fit for the channel (for example by modulation or encoding).
-   - **Link (channel)** - the medium that carries the signal, such as a wire, optical fibre or radio waves. Noise is added here.
-   - **Receiver** - takes the signal from the channel, removes noise as much as possible and recovers the message for the user.
+   FM radio ভাবুন। Station থেকে গান বাতাসে ছাড়া হয়, বাতাস পেরিয়ে আপনার radio-তে আসে। পুরো ছবিটা এমন:
 
-   **Why the other options are wrong:**
-   - **a. Source, data rate and response time** - data rate and response time are performance measures, not components.
-   - **b. Source, link and receiver** - the source creates the message, but the major *component* that prepares and sends the signal is the transmitter.
-   - **d. Source, link and detector** - a detector is only one part inside a receiver.
+   source → **transmitter** → **link** → **receiver** → destination
 
-   **Remember for the exam:**
-   - Block diagram of a communication system: source → transmitter → channel → receiver → destination, with noise entering at the channel.
-   - Five components of a data communication system: message, sender, receiver, medium, protocol.
-   - Noise, attenuation and distortion are the main impairments of the channel.
+   - **Source:** যেখানে message জন্মায়, যেমন গায়কের কণ্ঠ।
+   - **Transmitter:** message-কে পাঠানোর উপযোগী signal বানায় ও ছাড়ে, যেমন station-এর যন্ত্রপাতি ও antenna।
+   - **Link** (বা **channel**): signal যে পথে যায়, যেমন বাতাস, cable, fiber। বাইরের গোলমাল (**noise**) মূলত এখানেই ঢোকে।
+   - **Receiver:** signal ধরে আসল message বের করে, যেমন আপনার radio।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে communication system-এর **নিজের** তিন অংশ চাওয়া হয়েছে।
+   - ধাপ ২: Source আর destination দুই প্রান্তের ব্যবহারকারী, system তাদের message পৌঁছে দেয়।
+   - ধাপ ৩: মাঝের তিনটিই system: **transmitter, link, receiver**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - a. Data rate আর response time হলো system কত ভালো চলছে তার মাপ, অংশ নয়।
+   - b. Source, link, receiver সবচেয়ে কাছের ফাঁদ। Source শুধু message দেয়, তাকে পাঠানোর মতো signal বানায় transmitter। সেটি এখানে নেই।
+   - d. Detector হলো receiver-এর ভেতরের একটি অংশ, পুরো receiver নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - **তিন** অংশ চাইলে: transmitter, channel/link, receiver।
+   - Data communication-এর **পাঁচ** component চাইলে: message, sender, receiver, medium, protocol।
+   - Link-এ signal-এর তিন রকম ক্ষতি হয়: **attenuation** (দুর্বল হওয়া), **distortion** (আকার বদলে যাওয়া), **noise** (বাইরের গোলমাল)।
+   - Modulation হয় transmitter-এ, demodulation হয় receiver-এ।
 
    </blockquote>
    </details>
@@ -21334,25 +21436,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) 128 bits.** IPv6 addresses are 128 bits long, written as eight groups of four hexadecimal digits separated by colons.
+   **সঠিক উত্তর: (b) 128 bits।** IPv6 address-এর দৈর্ঘ্য 128 bit, মানে 128টি 0 বা 1।
 
-   IPv4 has 32-bit addresses, which allow only about 4.3 billion addresses, and they ran out. IPv6 makes the address four times longer (128 bits), so the number of possible addresses becomes $2^{128}$, about $3.4 \times 10^{38}$. Each of the 8 groups holds 16 bits (4 hex digits), and 8 x 16 = 128.
+   **আগে বেসিকটা বুঝি**
 
-   **Why the other options are wrong**
+   Internet-এ প্রতিটি যন্ত্রের একটি ঠিকানা লাগে, সেটিই **IP address**। Address যত লম্বা, তত বেশি আলাদা ঠিকানা বানানো যায়। Phone নম্বরে digit বাড়ালে যেমন বেশি গ্রাহক ধরে।
 
-   - a) 32 bits: IPv4 address size.
-   - c) 64 bits: only half an IPv6 address. In a typical IPv6 address the first 64 bits are the network prefix and the last 64 bits are the interface ID.
-   - d) 132 bits: not a real address size.
+   - পুরোনো **IPv4**: 32 bit, তাই $2^{32}$ ≈ 430 কোটি ঠিকানা। এগুলো প্রায় ফুরিয়ে গেছে।
+   - নতুন **IPv6**: 128 bit, তাই $2^{128}$ ≈ $3.4 \times 10^{38}$ ঠিকানা। ফুরানোর ভয় নেই।
 
-   **Remember for the exam**
+   প্রতিটি bit বাড়লে ঠিকানার সংখ্যা দ্বিগুণ হয়। তাই address চার গুণ লম্বা হলেও ঠিকানার সংখ্যা চার গুণ নয়, অকল্পনীয় রকম বেশি।
 
-   - IPv4 = **32 bits** (4 bytes), dotted decimal, e.g. `192.168.0.1`.
-   - IPv6 = **128 bits** (16 bytes), 8 groups of 16 bits in hexadecimal, separated by colons.
-   - Number of IPv6 addresses: $2^{128} \approx 3.4 \times 10^{38}$.
-   - Shortening rules: drop leading zeros in a group; replace one run of all-zero groups with `::` (only once).
-   - IPv6 header is a fixed **40 bytes**; IPv4 header is 20 to 60 bytes.
-   - IPv6 has unicast, multicast and anycast, but **no broadcast**.
-   - MAC address = 48 bits; IPv4 = 32 bits; IPv6 = 128 bits.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   একটি IPv6 address দেখে মিলিয়ে নিই: `2001:0db8:0000:0000:0000:0000:0000:0001`
+
+   - ধাপ ১: Colon (`:`) দিয়ে ভাগ করা আছে **8টি** group।
+   - ধাপ ২: প্রতি group-এ 4টি hexadecimal digit। একটি hexadecimal digit = 4 bit, তাই এক group = 16 bit।
+   - ধাপ ৩: 8 × 16 = **128 bit**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - a) 32 bits হলো IPv4 address-এর দৈর্ঘ্য।
+   - c) 64 bits হলো IPv6 address-এর অর্ধেক। সাধারণত প্রথম 64 bit বলে কোন network (**prefix**), শেষ 64 bit বলে সেই network-এর কোন যন্ত্র (**interface ID**)। দুটো মিলে 128।
+   - d) 132 bits নামে কোনো address নেই, 128-এর কাছাকাছি সংখ্যা দিয়ে বিভ্রান্ত করা হয়েছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - IPv4: 32 bit = 4 byte, দশমিকে লেখা, dot দিয়ে ভাগ।
+   - IPv6: 128 bit = 16 byte, hexadecimal-এ লেখা, colon দিয়ে ভাগ।
+   - IPv6 = 4 × 32, অর্থাৎ IPv4-এর **চার গুণ লম্বা**।
+   - উপরের address ছোট করে লিখলে `2001:db8::1`। `::` এক address-এ একবারই বসে।
+   - IPv6-এ unicast, multicast, anycast আছে, **broadcast নেই**।
 
    </blockquote>
    </details>

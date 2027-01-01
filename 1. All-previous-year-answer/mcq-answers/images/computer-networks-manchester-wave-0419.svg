@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="360" viewBox="0 0 860 360" font-family="Arial, 'Noto Sans Bengali', sans-serif"><rect width="860" height="360" fill="#ffffff"/>
+<text x="20" y="40" font-size="18" fill="#111827" text-anchor="start" font-weight="bold">Bit</text>
+<text x="20" y="120" font-size="18" fill="#2563eb" text-anchor="start" font-weight="bold">NRZ-L</text>
+<text x="20" y="255" font-size="18" fill="#16a34a" text-anchor="start" font-weight="bold">Manchester</text>
+<text x="187.5" y="40" font-size="22" fill="#111827" text-anchor="middle" font-weight="bold">0</text>
+<text x="302.5" y="40" font-size="22" fill="#111827" text-anchor="middle" font-weight="bold">1</text>
+<text x="417.5" y="40" font-size="22" fill="#111827" text-anchor="middle" font-weight="bold">0</text>
+<text x="532.5" y="40" font-size="22" fill="#111827" text-anchor="middle" font-weight="bold">0</text>
+<text x="647.5" y="40" font-size="22" fill="#111827" text-anchor="middle" font-weight="bold">1</text>
+<text x="762.5" y="40" font-size="22" fill="#111827" text-anchor="middle" font-weight="bold">1</text>
+<line x1="130" y1="55" x2="130" y2="310" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="245" y1="55" x2="245" y2="310" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="360" y1="55" x2="360" y2="310" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="475" y1="55" x2="475" y2="310" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="590" y1="55" x2="590" y2="310" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="705" y1="55" x2="705" y2="310" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="820" y1="55" x2="820" y2="310" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="5 5"/>
+<polyline points="130.0,85.0 245.0,85.0 245.0,145.0 360.0,145.0 360.0,85.0 475.0,85.0 475.0,85.0 590.0,85.0 590.0,145.0 705.0,145.0 705.0,145.0 820.0,145.0" fill="none" stroke="#2563eb" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="130.0,210.0 187.5,210.0 187.5,290.0 245.0,290.0 245.0,290.0 302.5,290.0 302.5,210.0 360.0,210.0 360.0,210.0 417.5,210.0 417.5,290.0 475.0,290.0 475.0,210.0 532.5,210.0 532.5,290.0 590.0,290.0 590.0,290.0 647.5,290.0 647.5,210.0 705.0,210.0 705.0,290.0 762.5,290.0 762.5,210.0 820.0,210.0" fill="none" stroke="#16a34a" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="187.5" cy="250" r="6" fill="#dc2626" stroke="#dc2626" stroke-width="2"/>
+<circle cx="302.5" cy="250" r="6" fill="#dc2626" stroke="#dc2626" stroke-width="2"/>
+<circle cx="417.5" cy="250" r="6" fill="#dc2626" stroke="#dc2626" stroke-width="2"/>
+<circle cx="532.5" cy="250" r="6" fill="#dc2626" stroke="#dc2626" stroke-width="2"/>
+<circle cx="647.5" cy="250" r="6" fill="#dc2626" stroke="#dc2626" stroke-width="2"/>
+<circle cx="762.5" cy="250" r="6" fill="#dc2626" stroke="#dc2626" stroke-width="2"/>
+<text x="475" y="345" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">লাল বিন্দু: প্রতিটি bit-এর মাঝখানে level বদল</text></svg>
