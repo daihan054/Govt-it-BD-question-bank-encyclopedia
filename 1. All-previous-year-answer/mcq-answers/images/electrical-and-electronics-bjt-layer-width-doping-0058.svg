@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="280" viewBox="0 0 800 280" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="18">
+<rect width="800" height="280" fill="#fff"/>
+<rect x="60" y="80" width="200" height="90" fill="#dbeafe" stroke="#334155" stroke-width="2" />
+<rect x="260" y="80" width="50" height="90" fill="#fecaca" stroke="#334155" stroke-width="2" />
+<rect x="310" y="80" width="400" height="90" fill="#bbf7d0" stroke="#15803d" stroke-width="4" />
+<text x="160" y="122" fill="#0f172a" font-size="20" text-anchor="middle" font-weight="bold">Emitter</text>
+<text x="160" y="150" fill="#0f172a" font-size="18" text-anchor="middle">N</text>
+<text x="285" y="133" fill="#0f172a" font-size="20" text-anchor="middle" font-weight="bold">P</text>
+<text x="510" y="122" fill="#0f172a" font-size="20" text-anchor="middle" font-weight="bold">Collector</text>
+<text x="510" y="150" fill="#0f172a" font-size="18" text-anchor="middle">N</text>
+<text x="285" y="42" fill="#0f172a" font-size="20" text-anchor="middle" font-weight="bold">Base</text>
+<path d="M285 50V76" fill="none" stroke="#334155" stroke-width="2" />
+<text x="160" y="205" fill="#0f172a" font-size="18" text-anchor="middle">মাঝারি চওড়া</text>
+<text x="160" y="232" fill="#1d4ed8" font-size="18" text-anchor="middle">doping সবচেয়ে বেশি</text>
+<text x="330" y="205" fill="#0f172a" font-size="18" text-anchor="middle">সবচেয়ে পাতলা</text>
+<text x="330" y="232" fill="#b91c1c" font-size="18" text-anchor="middle">doping সবচেয়ে কম</text>
+<text x="560" y="205" fill="#15803d" font-size="18" text-anchor="middle" font-weight="bold">সবচেয়ে চওড়া</text>
+<text x="560" y="232" fill="#15803d" font-size="18" text-anchor="middle">doping মাঝারি</text>
+</svg>

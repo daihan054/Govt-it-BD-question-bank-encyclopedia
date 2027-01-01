@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="250" viewBox="0 0 760 250" font-family="Arial, 'Noto Sans Bengali', sans-serif" font-size="18">
+<rect width="760" height="250" fill="#fff"/>
+<text x="190" y="36" fill="#0f172a" font-size="18" text-anchor="middle" font-weight="bold">আগে: একটি তার</text>
+<rect x="50" y="70" width="280" height="26" fill="#fef3c7" stroke="#b45309" stroke-width="2" />
+<text x="190" y="130" fill="#b45309" font-size="22" text-anchor="middle" font-weight="bold">12 Ω</text>
+<path d="M190 58V108" fill="none" stroke="#b91c1c" stroke-width="3" stroke-dasharray="6 5"/>
+<text x="190" y="165" fill="#b91c1c" font-size="18" text-anchor="middle">মাঝখানে কাটা হলো</text>
+<path d="M355 125H405" fill="none" stroke="#16a34a" stroke-width="3" /><path d="M402 117L415 125L402 133Z" fill="#16a34a"/>
+<text x="590" y="36" fill="#0f172a" font-size="18" text-anchor="middle" font-weight="bold">পরে: দুই টুকরা parallel-এ</text>
+<path d="M440 125H480M480 83V167M480 83H520M480 167H520M660 83H700M660 167H700M700 83V167M700 125H740" fill="none" stroke="#334155" stroke-width="3" />
+<rect x="520" y="70" width="140" height="26" fill="#fef3c7" stroke="#b45309" stroke-width="2" />
+<rect x="520" y="154" width="140" height="26" fill="#fef3c7" stroke="#b45309" stroke-width="2" />
+<text x="590" y="120" fill="#b45309" font-size="20" text-anchor="middle" font-weight="bold">6 Ω</text>
+<text x="590" y="204" fill="#b45309" font-size="20" text-anchor="middle" font-weight="bold">6 Ω</text>
+<text x="590" y="238" fill="#15803d" font-size="22" text-anchor="middle" font-weight="bold">মোট = 3 Ω</text>
+</svg>

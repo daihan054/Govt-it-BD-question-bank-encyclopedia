@@ -2309,27 +2309,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A. 3 ohm.** Cutting the 12 Ω wire into two equal parts gives two 6 Ω pieces, and 6 Ω in parallel with 6 Ω is 3 Ω.
+   **সঠিক উত্তর: (A) 3 ohm।** তারটি সমান দুই ভাগ করলে প্রতি টুকরা 6 Ω, আর দুটি 6 Ω পাশাপাশি (parallel) জুড়লে হয় 3 Ω।
 
-   Resistance is proportional to length ($R = \rho L/A$). So half the length means half the resistance: each piece is 12/2 = 6 Ω.
+   **আগে বেসিকটা বুঝি**
 
-   For two resistors in parallel:
+   - **Resistance:** তার current-কে যে বাধা দেয়, একক ohm (Ω)।
+   - **লম্বা তার, বেশি বাধা:** একই মোটা তারের দৈর্ঘ্য অর্ধেক হলে resistance-ও অর্ধেক হয়।
+   - **Parallel:** দুই টুকরার দুই মাথা একসঙ্গে জোড়া। Current তখন দুটি পথ পায়, তাই মোট বাধা কমে যায়।
 
-   $R_{eq} = \frac{R_1 R_2}{R_1 + R_2} = \frac{6 \times 6}{6 + 6} = \frac{36}{12} = 3\ \Omega$
+   প্রশ্নে "two parts" লেখা আছে, কিন্তু "equal" লেখা নেই। এমন প্রশ্নে সমান দুই ভাগই ধরা হয়।
 
-   (Shortcut: n equal resistors R in parallel give R/n, so 6/2 = 3 Ω.)
+   ![বাঁয়ে 12 ohm-এর একটি তার মাঝখানে কাটা, ডানে দুটি 6 ohm টুকরা parallel-এ জোড়া, মোট 3 ohm](images/electrical-and-electronics-wire-halves-parallel-0047.svg)
+   *ডান পাশে দেখুন: current-এর জন্য এখন দুটি পথ, আর প্রতিটি পথও অর্ধেক লম্বা।*
 
-   Why the other options are wrong:
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - B. 6 ohm is the resistance of one piece, not the parallel pair.
-   - C. 12 ohm is the original series value.
-   - D. 24 ohm would need the resistance to increase, which parallel never does.
+   - ধাপ ১: প্রতি টুকরার resistance = 12 ÷ 2 = 6 Ω
+   - ধাপ ২: দুটি সমান পথ থাকায় মোট বাধা এক টুকরার অর্ধেক: 6 ÷ 2 = **3 Ω**
 
-   **Remember for the exam**
+   সূত্র দিয়ে মিলিয়ে নিই:
 
-   - Wire of resistance R cut into n equal parts, all joined in parallel: $R_{eq} = R / n^2$ (here 12/4 = 3 Ω).
-   - Wire stretched to n times its length: $R_{new} = n^2 R$.
-   - Parallel total is always below the smallest branch.
+   $$R = \frac{6 \times 6}{6 + 6} = \frac{36}{12} = 3\ \Omega$$
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) 6 ohm শুধু এক টুকরার resistance। Parallel-এ জোড়ার ধাপটি বাদ পড়লে এটি আসে।
+   - (C) 12 ohm হলো না কাটা তারের মান। দুই টুকরা series-এ (একটির পরে আরেকটি) জুড়লেও এটাই ফিরে আসত।
+   - (D) 24 ohm হতে হলে বাধা বাড়তে হতো, অথচ parallel-এ জুড়লে বাধা কমে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - R মানের তার সমান n ভাগ করে সব টুকরা parallel-এ জুড়লে মোট = R/n²। এখানে 12/2² = 3 Ω।
+   - n-টি সমান resistor parallel-এ থাকলে মোট = একটির মান ÷ n।
+   - Parallel-এর মোট মান সব সময় সবচেয়ে ছোট resistor-টির চেয়েও কম।
+   - তার টেনে n গুণ লম্বা করলে resistance হয় n² গুণ, কারণ তার লম্বা হওয়ার সঙ্গে সরুও হয়।
 
    </blockquote>
    </details>
@@ -2346,27 +2359,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) linearity.** The Superposition theorem is based on linearity: in a linear circuit, the total response is the sum of the responses to each source acting alone.
+   **সঠিক উত্তর: (d) linearity।** আলাদা আলাদা source-এর ফল যোগ করে মোট ফল পাওয়া যায় শুধু linear circuit-এ।
 
-   A system is **linear** when it has two properties:
+   **আগে বেসিকটা বুঝি**
 
-   - **Additivity**: response to (input 1 + input 2) = response 1 + response 2.
-   - **Homogeneity (scaling)**: doubling the input doubles the output.
+   **Source** মানে যা circuit-এ বিদ্যুৎ জোগায়, যেমন battery। একটি circuit-এ একাধিক source থাকলে হিসাব জটিল হয়। **Superposition theorem** তখন সহজ পথ দেখায়: একবারে একটি source চালু রাখুন, তার ফল বের করুন, শেষে সব ফল যোগ করুন।
 
-   Superposition uses exactly the additivity property. To apply it, keep one independent source at a time and turn the others off (voltage source → short circuit, current source → open circuit). Find the current or voltage due to each source, then add them with signs.
+   এই যোগ করা কখন বৈধ? যখন circuit **linear**। Linear মানে দুটি কথা:
 
-   Why the other options are wrong:
+   - Input দ্বিগুণ করলে output-ও ঠিক দ্বিগুণ হয়।
+   - দুটি input একসঙ্গে দিলে output হয় আলাদা আলাদা output-এর যোগফল।
 
-   - (a) Reciprocity: a separate theorem about swapping the source and the measured response; it is not the basis of superposition.
-   - (b) Duality: the pairing of voltage↔current, series↔parallel, L↔C; a different concept.
-   - (c) Non-linearity: the theorem fails in non-linear circuits (diodes, transistors).
+   Resistor এমনই: V = IR, তাই voltage দ্বিগুণ হলে current-ও দ্বিগুণ।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   - Superposition is valid for **current and voltage, not power**.
-   - Elements must be linear and bilateral (R, L, C).
-   - Dependent sources are never switched off during superposition.
-   - Thevenin and Norton theorems also need linear circuits.
+   ধরুন একটি resistor-এ current আসছে দুটি battery থেকে।
+
+   - ধাপ ১: শুধু প্রথম battery চালু রেখে পাওয়া গেল 2 A।
+   - ধাপ ২: শুধু দ্বিতীয়টি চালু রেখে একই দিকে পাওয়া গেল 3 A।
+   - ধাপ ৩: দুটি একসঙ্গে চালু থাকলে current = 2 + 3 = 5 A। উল্টো দিকে হলে বিয়োগ হতো।
+
+   ধাপ ৩-এর যোগটি linear-এর দ্বিতীয় গুণটিই। তাই theorem-টির ভিত্তি **linearity**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Reciprocity আলাদা একটি theorem: source আর মাপার জায়গা অদলবদল করলেও একই ফল পাওয়া যায়।
+   - (b) Duality মানে জোড়া ধারণা, যেমন voltage আর current, series আর parallel।
+   - (c) Non-linearity থাকলে যোগের নিয়মটিই ভেঙে যায়। Diode-এর মতো non-linear অংশে superposition সরাসরি খাটে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Source বন্ধ করার নিয়ম: voltage source → **short circuit** (সোজা তার), current source → **open circuit** (পথ খোলা)।
+   - বন্ধ করা যায় শুধু independent source। Dependent source (যার মান circuit-এর অন্য অংশের উপর নির্ভর করে) রেখে দিতে হয়।
+   - Voltage ও current যোগ করা যায়, **power** সাধারণত যায় না। কারণ P = I²R-এ বর্গ আছে: 2 A আর 3 A-এর জন্য 2² + 3² = 13, কিন্তু 5² = 25।
+   - Thevenin ও Norton theorem-ও linear circuit-এর জন্য।
 
    </blockquote>
    </details>
@@ -2383,28 +2410,50 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 40 W.** Maximum power reaches the load when $R_L = R_{th} = 10\ \Omega$, and then $P_{max} = \frac{V_{th}^2}{4R_{th}} = \frac{40^2}{4 \times 10} = 40$ W.
+   **সঠিক উত্তর: (c) 40 W।** Load-এর resistance 10 Ω হলে সে সবচেয়ে বেশি power পায়, আর তখন power হয় 40 W।
 
-   The **Thevenin equivalent** replaces any linear network, as seen from two terminals, by one voltage source $V_{th}$ in series with one resistor $R_{th}$. By the **Maximum Power Transfer Theorem**, the load takes the most power when $R_L = R_{th}$.
+   **আগে বেসিকটা বুঝি**
 
-   Step 1: Set $R_L = 10\ \Omega$.
+   - **Load:** যে যন্ত্রটি বিদ্যুৎ খরচ করে, যেমন বাতি। এর resistance ধরি RL।
+   - **Thevenin equivalent:** বড় একটি linear network-কে দুই মাথা থেকে দেখলে একটি battery আর তার সঙ্গে series-এ একটি resistor-এর মতো মনে হয়। Battery-টির voltage **Vth** (এখানে 40 V), resistor-টি **Rth** (এখানে 10 Ω)।
+   - **Maximum power transfer theorem:** load সবচেয়ে বেশি power পায় যখন **RL = Rth**।
 
-   Step 2: Current $I = \frac{V_{th}}{R_{th} + R_L} = \frac{40}{20} = 2$ A.
+   কেন সমান হতে হয়? RL বদলে দেখি:
 
-   Step 3: Load power $P = I^2 R_L = 2^2 \times 10 = 40$ W.
+   | RL | Current = 40 ÷ (10 + RL) | Load-এর power = I² × RL |
+   |---|---|---|
+   | 5 Ω | 2.67 A | 35.6 W |
+   | **10 Ω** | **2 A** | **40 W** |
+   | 20 Ω | 1.33 A | 35.6 W |
 
-   Same result from the formula: $\frac{1600}{40} = 40$ W.
+   RL কম হলে load ভাগে কম voltage পায়, বেশি হলে current কমে যায়। ঠিক মাঝে, 10 Ω-এ power সবচেয়ে বেশি।
 
-   Why the other options are wrong:
+   ![40 V source, series-এ Rth 10 ohm ও RL 10 ohm; current 2 A, load পায় 40 W](images/electrical-and-electronics-thevenin-max-power-0049.svg)
+   *সবুজ load-টি দেখুন: সে পায় 40 W, আর সমান 40 W নষ্ট হয় Rth-এ।*
 
-   - (a) 160 W is $V_{th}^2/R_{th}$; it forgets the factor 4 in the formula.
-   - (b) 80 W is the total power from the source (load + $R_{th}$), not the load share.
-   - (d) 1 W has no basis.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   - ধাপ ১: RL = Rth = 10 Ω
+   - ধাপ ২: মোট resistance = 10 + 10 = 20 Ω
+   - ধাপ ৩: current = 40 ÷ 20 = 2 A
+   - ধাপ ৪: load-এর power = I²RL = 2² × 10 = **40 W**
 
-   - $P_{max} = V_{th}^2 / (4R_{th})$; using Norton: $P_{max} = I_N^2 R_N / 4$.
-   - At this point efficiency is 50%: 40 W in the load, 40 W lost in $R_{th}$.
+   এক লাইনের সূত্র:
+
+   $$P_{max} = \frac{V_{th}^2}{4R_{th}} = \frac{1600}{40} = 40\ \text{W}$$
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 160 W আসে সূত্রের 4 ভুলে গেলে: 1600 ÷ 10 = 160।
+   - (b) 80 W হলো source-এর মোট power (40 × 2)। এর অর্ধেক Rth-এ নষ্ট হয়।
+   - (d) 1 W এই মানগুলো থেকে আসে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - শর্ত: RL = Rth; সূত্র: Pmax = Vth²/(4Rth)।
+   - তখন efficiency মাত্র **50%**। সবচেয়ে বেশি power আর সবচেয়ে বেশি efficiency এক কথা নয়।
+   - তখন load-এর voltage = Vth-এর অর্ধেক, এখানে 20 V।
+   - AC circuit-এ শর্ত হলো load impedance = source impedance-এর complex conjugate।
 
    </blockquote>
    </details>
@@ -2421,34 +2470,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 4531 W.** Real (active) power in an AC circuit is $P = VI\cos\phi = 200 \times 25 \times \cos 25° \approx 4531$ W.
+   **সঠিক উত্তর: (b) 4531 w।** AC-তে voltage × current-এর পুরোটা খরচ হয় না, খরচ হয় তার cos 25° অংশ।
 
-   In AC circuits, current and voltage may be out of step by a **phase angle φ**. Only the part of the current that is in phase with the voltage does useful work. So:
+   **আগে বেসিকটা বুঝি**
 
-   - **Apparent power** $S = VI$ (volt-ampere, VA)
-   - **Real (active) power** $P = VI\cos\phi$ (watt, W) — the power actually consumed
-   - **Reactive power** $Q = VI\sin\phi$ (VAR) — energy that moves back and forth
+   AC-তে voltage আর current ঢেউয়ের মতো ওঠানামা করে। দুটি ঢেউ সব সময় একসঙ্গে ওঠে না, একটি একটু আগে বা পিছে থাকে। এই ফারাকটিই **phase angle** (φ), এখানে 25°।
 
-   $\cos\phi$ is called the **power factor**.
+   ফারাক থাকলে কিছু শক্তি source আর load-এর মধ্যে শুধু আসা-যাওয়া করে, কাজে লাগে না। তাই AC-তে তিন রকম power:
 
-   Step 1: $S = 200 \times 25 = 5000$ VA.
+   | Power | কী বোঝায় | সূত্র | একক |
+   |---|---|---|---|
+   | Apparent (S) | voltage × current, উপর থেকে যা দেখা যায় | VI | VA |
+   | Real (P) | যেটুকু সত্যিই খরচ হয় | VI cos φ | W |
+   | Reactive (Q) | যেটুকু শুধু আসা-যাওয়া করে | VI sin φ | VAR |
 
-   Step 2: $\cos 25° = 0.9063$.
+   প্রশ্নে "power consumed" চাওয়া হয়েছে, অর্থাৎ **real power**।
 
-   Step 3: $P = 5000 \times 0.9063 = 4531.5 \approx 4531$ W.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Why the other options are wrong:
+   - ধাপ ১: apparent power = 200 × 25 = 5000 VA
+   - ধাপ ২: cos 25° ≈ 0.9063
+   - ধাপ ৩: real power = 5000 × 0.9063 ≈ 4531.5, অর্থাৎ **4531 W**
 
-   - (a) 2113 W is $VI\sin 25°$ ($5000 \times 0.4226$), the reactive power in VAR, not watts.
-   - (c) 5517 W is $VI/\cos 25°$, a wrong formula.
-   - (d) 11831 W is far above the apparent power, which is impossible.
+   Calculator না থাকলে আন্দাজ করুন: cos 30° ≈ 0.87, তাই cos 25° তার একটু বেশি। উত্তর হবে 4330 আর 5000-এর মাঝে, আর সেখানে আছে শুধু (b)।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - $S^2 = P^2 + Q^2$ (power triangle).
-   - Power factor = cos φ = P/S = R/Z; ranges from 0 to 1.
-   - Pure resistor: φ = 0°, pf = 1; pure L or C: φ = 90°, P = 0.
-   - Three-phase: $P = \sqrt{3} V_L I_L \cos\phi$.
+   - (a) 2113 আসে cos-এর জায়গায় sin 25° বসালে। সেটি reactive power, একক VAR।
+   - (c) 5517 আসে cos 25° দিয়ে গুণ না করে ভাগ করলে।
+   - (d) 11831 তো মোট 5000 VA-এর চেয়েও বেশি, যা অসম্ভব। Real power কখনো apparent power ছাড়ায় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - cos φ-এর নাম **power factor** = P/S। মান 0 থেকে 1।
+   - S² = P² + Q²; এটিই power triangle।
+   - শুধু resistor থাকলে φ = 0°, power factor 1। শুধু inductor বা capacitor থাকলে φ = 90°, real power 0।
+   - Balanced three-phase: P = √3 × V_L × I_L × cos φ (V_L, I_L হলো line voltage ও line current)।
 
    </blockquote>
    </details>
@@ -2467,34 +2524,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Emitter, Base, Collector.** A Bipolar Junction Transistor (BJT) has three terminals named emitter, base and collector.
+   **সঠিক উত্তর: (c) Emitter, Base, Collector।** BJT-র তিনটি স্তর থেকে বের হওয়া তিনটি পায়ের নাম এগুলোই।
 
-   A **BJT** is a three-layer semiconductor device (NPN or PNP) with two p-n junctions. It is called "bipolar" because both electrons and holes carry the current. Each layer has its own terminal:
+   **আগে বেসিকটা বুঝি**
 
-   - **Emitter (E)**: sends (emits) charge carriers into the base. It is the most heavily doped region.
-   - **Base (B)**: the thin, lightly doped middle layer. A small base current controls the large collector current.
-   - **Collector (C)**: collects the carriers coming through the base. It is the largest region.
+   **Terminal** মানে যন্ত্রের পা, যেখানে তার জোড়া হয়। **BJT** (Bipolar Junction Transistor) বানানো হয় semiconductor-এর তিনটি স্তর পাশাপাশি রেখে: N-P-N অথবা P-N-P। প্রতিটি স্তর থেকে একটি করে পা বের হয়।
 
-   ![Construction of an NPN BJT showing n-type emitter, p-type base and n-type collector with the two junctions](images/electrical-and-electronics-bjt-npn-construction.png)
-   *Figure: Layers and terminals of an NPN BJT. Source: GeeksforGeeks.*
+   নামগুলো কাজ থেকেই এসেছে:
 
-   Why the other options are wrong:
+   - **Emitter** (E): emit মানে ছাড়া। এটি electron বা hole (বিদ্যুৎ বহনকারী কণা) ছাড়ে।
+   - **Base** (B): মাঝের খুব পাতলা স্তর। এর ছোট current দিয়ে বড় current নিয়ন্ত্রণ করা হয়।
+   - **Collector** (C): collect মানে জড়ো করা। Emitter-এর ছাড়া কণাগুলো এখানে এসে জমা হয়।
 
-   - (a) Anode, Cathode, Gate: terminals of an SCR (thyristor); a diode has only anode and cathode.
-   - (b) Source, Drain, Gate: terminals of a FET (JFET or MOSFET).
-   - (d) Positive, Negative, Neutral: names used for power supply wiring, not transistors.
+   Bipolar বলা হয়, কারণ electron আর hole দুই ধরনের কণাই এখানে কাজ করে।
 
-   **Remember for the exam**
+   **মনে রাখার সহজ উপায়**
 
-   | Device | Terminals | Controlled by |
+   পানির কলের মতো ভাবুন। Emitter হলো পানির উৎস, collector হলো যেখানে পানি পৌঁছায়, আর base হলো কলের হাতল। হাতল সামান্য ঘোরালেই অনেক পানি বাড়ে বা কমে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Anode, Cathode, Gate হলো **SCR**-এর তিন পা।
+   - (b) Source, Drain, Gate হলো **FET** বা MOSFET-এর তিন পা। এখানেই বেশি গুলিয়ে যায়, কারণ এটিও transistor।
+   - (d) Positive, Negative, Neutral বিদ্যুৎ সরবরাহের লাইনের নাম, transistor-এর নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | যন্ত্র | পা | কী দিয়ে নিয়ন্ত্রণ |
    |---|---|---|
-   | BJT | Emitter, Base, Collector | Current (base current) |
-   | FET / MOSFET | Source, Gate, Drain | Voltage (gate voltage) |
-   | SCR | Anode, Cathode, Gate | Gate pulse |
-   | Diode | Anode, Cathode | — |
+   | BJT | Emitter, Base, Collector | base current |
+   | FET / MOSFET | Source, Gate, Drain | gate voltage |
+   | SCR | Anode, Cathode, Gate | gate pulse |
+   | Diode | Anode, Cathode | আলাদা নিয়ন্ত্রণ-পা নেই |
 
-   - Current relation: $I_E = I_B + I_C$.
-   - Symbol arrow is on the emitter: points out for NPN, in for PNP.
+   - I_E = I_B + I_C, অর্থাৎ emitter current সবচেয়ে বড়।
+   - Symbol-এ তীর থাকে emitter-এ: NPN হলে বাইরের দিকে, PNP হলে ভিতরের দিকে।
 
    </blockquote>
    </details>
@@ -2511,34 +2575,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) $\beta = \alpha/(1 - \alpha)$.** This follows directly from the definitions of α and β and the fact that $I_E = I_B + I_C$.
+   **সঠিক উত্তর: (d) $\beta = a/(1 - \alpha)$।** Transistor-এর তিন current-এর সম্পর্ক থেকেই এটি আসে। ছাপার ভুলে প্রশ্নে α-র জায়গায় "a" আর β-র জায়গায় "B" বসেছে।
 
-   Two current gains describe a BJT:
+   **আগে বেসিকটা বুঝি**
 
-   - **α (alpha)**: common-base current gain, $\alpha = I_C / I_E$. It is slightly less than 1 (typically 0.95–0.995).
-   - **β (beta)**: common-emitter current gain, $\beta = I_C / I_B$. It is large (typically 20–500).
+   Transistor-এ তিনটি current: emitter-এর I_E, base-এর I_B, collector-এর I_C। Emitter দিয়ে যত current যায়, তার সামান্য অংশ base দিয়ে আর বাকি প্রায় সবটা collector দিয়ে যায়। তাই I_E = I_B + I_C।
 
-   Derivation:
+   এদের দুটি অনুপাতের দুটি নাম:
 
-   Step 1: $I_E = I_B + I_C$, so $I_B = I_E - I_C$.
+   - **α** (alpha) = I_C ÷ I_E। Collector পুরো emitter current পায় না, তাই মান 1-এর একটু কম, যেমন 0.98।
+   - **β** (beta) = I_C ÷ I_B। Base current খুব ছোট, তাই মান বড়, যেমন 49 বা 100।
 
-   Step 2: $\beta = \frac{I_C}{I_B} = \frac{I_C}{I_E - I_C}$.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Step 3: Divide top and bottom by $I_E$: $\beta = \frac{\alpha}{1 - \alpha}$.
+   আগে সংখ্যা দিয়ে দেখি। ধরুন I_E = 100 mA আর α = 0.98।
 
-   Example: α = 0.98 gives β = 0.98/0.02 = 49. As α gets closer to 1, β grows very large.
+   - ধাপ ১: I_C = 0.98 × 100 = 98 mA
+   - ধাপ ২: I_B = 100 − 98 = 2 mA
+   - ধাপ ৩: β = 98 ÷ 2 = 49
 
-   Why the other options are wrong:
+   এখন খেয়াল করুন: 98 হলো α-র অংশ, আর 2 হলো বাকি (1 − α)-র অংশ। তাই β = 0.98 ÷ 0.02, অর্থাৎ
 
-   - (a) $\alpha/(1+\alpha)$ would always be below 0.5, but β is large.
-   - (b) $1 - \alpha$ would be a tiny number (about 0.02).
-   - (c) $\alpha = \beta^2$ would make α huge, but α is below 1.
+   $$\beta = \frac{I_C}{I_E - I_C} = \frac{\alpha}{1-\alpha}$$
 
-   **Remember for the exam**
+   (উপর-নিচ দুটিকেই I_E দিয়ে ভাগ করা হয়েছে।)
 
-   - $\beta = \frac{\alpha}{1-\alpha}$ and $\alpha = \frac{\beta}{1+\beta}$.
-   - $\gamma$ (common-collector current gain) $= I_E/I_B = \beta + 1 = \frac{1}{1-\alpha}$.
-   - CB: current gain α < 1; CE: β (high); CC: β + 1 (highest).
+   **বাকি অপশনগুলো কেন ভুল**
+
+   α = 0.98 বসিয়ে পরীক্ষা করি, আসতে হবে 49:
+
+   - (a) 0.98 ÷ 1.98 ≈ 0.49। চিহ্নটি উল্টো। যোগ বসে উল্টো সূত্রে: α = β/(1 + β)।
+   - (b) 1 − 0.98 = 0.02। এটি I_B ÷ I_E, β নয়।
+   - (c) α = 49² = 2401 হতো, অথচ α 1-এর কম।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - β = α/(1 − α) আর α = β/(1 + β)।
+   - γ = I_E/I_B = β + 1 = 1/(1 − α)।
+   - কোনটি কোন সংযোগের current gain: common base-এ α, common emitter-এ β, common collector-এ γ।
+   - α সামান্য বাড়লেই β অনেক বাড়ে: α 0.98 হলে β 49, α 0.99 হলে β 99।
 
    </blockquote>
    </details>
@@ -2555,32 +2630,46 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) +VDD.** An enhancement-type N-channel MOSFET is normally OFF and turns ON only when a positive gate-to-source voltage, larger than its threshold voltage, is applied.
+   **সঠিক উত্তর: (a) + VDD।** Gate-এ positive voltage দিলে electron টেনে এনে current চলার পথ তৈরি হয়।
 
-   A **MOSFET** (Metal-Oxide-Semiconductor Field-Effect Transistor) controls drain current with the gate voltage. In the **enhancement type**, no channel exists when the gate voltage is zero — the device is "normally off".
+   **আগে বেসিকটা বুঝি**
 
-   For an **N-channel** enhancement MOSFET built on a p-type body:
+   **MOSFET** এক ধরনের transistor, অনেকটা voltage দিয়ে চালানো switch। এর তিনটি মূল পা:
 
-   - A **positive** gate voltage pushes holes away and pulls electrons to the surface under the gate.
-   - When $V_{GS}$ rises above the **threshold voltage** $V_{TH}$ (often 1–4 V), these electrons form an n-type channel and current flows from drain to source.
-   - In digital circuits (like CMOS) the gate is simply driven to +VDD to turn it fully ON.
+   - **Source:** যেখান থেকে কণা বের হয়।
+   - **Drain:** যেখানে কণা পৌঁছায়।
+   - **Gate:** নিয়ন্ত্রণের পা। একটি পাতলা কাচের মতো স্তর (SiO₂) একে নিচের অংশ থেকে আলাদা রাখে।
 
-   Why the other options are wrong:
+   নামটি ভেঙে দেখি:
 
-   - (b) −VDD: a negative gate voltage repels electrons, so no channel forms; the device stays OFF. (Negative gate voltage is what a P-channel enhancement MOSFET needs.)
-   - (c) 0 V: at $V_{GS} = 0$ the enhancement MOSFET is OFF by definition.
-   - (d) None of the above: wrong, because (a) is correct.
+   - **Enhancement-type:** শুরুতে source আর drain-এর মাঝে কোনো পথ থাকে না। Gate-এ voltage দিয়ে পথ **তৈরি** করতে হয়। তাই gate-এ 0 V থাকলে এটি OFF।
+   - **N-channel:** যে পথ (channel) তৈরি হবে, সেটি electron-এর। Electron-এর charge negative।
 
-   **Remember for the exam**
+   **VDD** হলো circuit-এর positive supply voltage।
 
-   | MOSFET type | At $V_{GS} = 0$ | To turn ON |
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: পথ বানাতে gate-এর নিচে electron জড়ো করতে হবে।
+   - ধাপ ২: Electron negative, তাকে টানতে লাগে **positive** voltage।
+   - ধাপ ৩: Gate-source voltage একটি ন্যূনতম মান, **threshold voltage**, পার হলে channel তৈরি হয় আর current চলে। Gate-এ +VDD দিলে এই মান সাধারণত পার হয়ে যায়, MOSFET পুরো ON হয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) −VDD electron-কে দূরে ঠেলে দেয়, তাই পথ তৈরি হয় না। Negative gate-source voltage লাগে P-channel enhancement MOSFET-এ।
+   - (c) 0 V-এ enhancement MOSFET বন্ধই থাকে।
+   - (d) (a) সঠিক, তাই এটি নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | MOSFET | Gate-source 0 V হলে | কী করলে বদলায় |
    |---|---|---|
-   | N-channel enhancement | OFF | $V_{GS} > +V_{TH}$ |
-   | P-channel enhancement | OFF | $V_{GS} < -V_{TH}$ |
-   | N-channel depletion | ON | negative $V_{GS}$ turns it off |
+   | N-channel enhancement | OFF | positive দিলে ON |
+   | P-channel enhancement | OFF | negative দিলে ON |
+   | N-channel depletion | ON | যথেষ্ট negative দিলে OFF |
 
-   - MOSFET gate is insulated by SiO₂, so input impedance is extremely high.
-   - MOSFET is a voltage-controlled device.
+   - Enhancement = normally OFF, depletion = normally ON।
+   - Gate insulated, তাই input impedance (ঢোকার পথে বাধা) খুব বেশি, gate current প্রায় শূন্য।
+   - MOSFET voltage-controlled, BJT current-controlled।
 
    </blockquote>
    </details>
@@ -2597,32 +2686,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 50%.** The maximum theoretical efficiency of a transformer-coupled class A power amplifier is 50%, double the 25% of a series-fed (resistive load) class A amplifier.
+   **সঠিক উত্তর: (c) 50%।** Transformer দিয়ে load জুড়লে load-এ DC power নষ্ট হয় না, তাই class A-র সর্বোচ্চ efficiency 25% থেকে বেড়ে 50% হয়।
 
-   **Efficiency** of a power amplifier is the AC power delivered to the load divided by the DC power taken from the supply. A **class A** amplifier keeps the transistor conducting for the full 360° of the input cycle, so it always draws a large DC bias current. This makes it low in distortion but wasteful.
+   **আগে বেসিকটা বুঝি**
 
-   - In a **series-fed (directly coupled)** class A stage, the DC bias current also flows through the load resistor and wastes power there. Maximum efficiency is only **25%**.
-   - In a **transformer-coupled** class A stage, the load is connected through a transformer. The primary winding has almost no DC resistance, so no DC power is wasted in the load, and the collector voltage can swing up to 2 × $V_{CC}$. This raises the maximum to **50%**.
+   - **Power amplifier:** ছোট signal-কে এত শক্তিশালী করে যে তা speaker-এর মতো যন্ত্র চালাতে পারে।
+   - **Efficiency:** supply থেকে নেওয়া DC power-এর কত ভাগ কাজের AC signal হয়ে load-এ পৌঁছায়। 50% মানে 10 W নিলে সর্বোচ্চ 5 W কাজে লাগে।
+   - **Class A:** transistor পুরো ঢেউজুড়ে (360°) চালু থাকে। আওয়াজ বিকৃত হয় কম, কিন্তু signal না থাকলেও current চলতে থাকে, তাই অপচয় বেশি।
+   - **Transformer coupled:** load সরাসরি না বসিয়ে transformer-এর মাধ্যমে জোড়া।
 
-   In real circuits the efficiency is lower (often below 40%) because of transformer and transistor losses.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Why the other options are wrong:
+   - ধাপ ১: Load সরাসরি বসানো থাকলে (series-fed) স্থির DC current তার ভিতর দিয়েও যায় আর তাপ হয়ে নষ্ট হয়। সর্বোচ্চ efficiency তখন **25%**।
+   - ধাপ ২: Transformer-এর তারের কুণ্ডলীতে DC-র জন্য বাধা প্রায় শূন্য। তাই ওই অপচয় আর থাকে না।
+   - ধাপ ৩: একই supply-তে output voltage দ্বিগুণ পর্যন্ত দুলতে পারে। ফলে সর্বোচ্চ efficiency-ও দ্বিগুণ: 2 × 25% = **50%**।
 
-   - (a) 25%: this is the limit of the series-fed (resistive load) class A amplifier.
-   - (b) 30%: a typical practical value, not the theoretical maximum.
-   - (d) 78%: this is the maximum for a class B push-pull amplifier (π/4 = 78.5%).
+   এটি আদর্শ হিসাব। বাস্তবে সাধারণত 40%-এর নিচে থাকে।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   | Class | Conduction angle | Max efficiency |
+   - (a) 25% হলো transformer **ছাড়া** (series-fed) class A-র সীমা। প্রশ্নের "transformer coupled" কথাটি না দেখলে এই ভুল হয়।
+   - (b) 30% কোনো class-এর তাত্ত্বিক সর্বোচ্চ সীমা নয়।
+   - (d) 78% হলো **class B**-র সীমা, π/4 ≈ 78.5%।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Class | Transistor কতক্ষণ চালু | সর্বোচ্চ efficiency |
    |---|---|---|
    | A (series-fed) | 360° | 25% |
    | A (transformer-coupled) | 360° | 50% |
-   | B (push-pull) | 180° | 78.5% |
-   | AB | 180°–360° | between A and B |
-   | C | less than 180° | above 90% (RF use) |
+   | B | 180° | 78.5% |
+   | AB | 180° থেকে 360°-এর মাঝে | A ও B-র মাঝে |
+   | C | 180°-এর কম | 78.5%-এর বেশি |
 
-   - Class B push-pull suffers crossover distortion; class AB removes it.
+   - Transistor যত কম সময় চালু, efficiency তত বেশি, কিন্তু signal-এর বিকৃতিও বেশি।
+   - Class B-তে crossover distortion হয়, class AB সেটি কমায়।
 
    </blockquote>
    </details>
@@ -2639,27 +2737,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) Zero.** An ideal voltage source has zero internal resistance, so its terminal voltage stays the same no matter how much current the load draws.
+   **সঠিক উত্তর: (গ) শূন্য।** ভিতরে কোনো রোধ না থাকলে ভিতরে কোনো voltage নষ্ট হয় না, তাই source সব সময় একই voltage দেয়।
 
-   A real source (like a battery) has some **internal resistance** $r$. When it supplies current $I$, part of the voltage is lost inside it, so the terminal voltage is $V = E - Ir$. The more current drawn, the more the voltage drops.
+   **আগে বেসিকটা বুঝি**
 
-   An **ideal voltage source** is a model with $r = 0$. Then $V = E$ for every load current, so the voltage is perfectly constant. A good real voltage source tries to have internal resistance as small as possible.
+   **Voltage source** মানে যা voltage জোগায়, যেমন battery। বাস্তব battery-র ভিতরেও সামান্য রোধ থাকে। এর নাম **অভ্যন্তরীণ রোধ** (internal resistance), চিহ্ন r।
 
-   Why the other options are wrong:
+   Battery থেকে current (I) নিলে তার কিছু voltage এই r-এ খরচ হয়ে যায়। বাইরে পাওয়া যায় V = E − I × r, যেখানে E হলো battery-র নিজস্ব voltage।
 
-   - (ক) Infinite: this is the internal resistance of an ideal **current** source, connected in parallel with it.
-   - (খ) Very small: true for a good practical voltage source, but an ideal one has exactly zero.
-   - (ঘ) Very large: a large series resistance would make the voltage drop heavily with load — the opposite of a voltage source.
+   **আদর্শ** (ideal) voltage source হলো কল্পিত নিখুঁত source: যত current-ই নিন, তার voltage একটুও কমে না।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | Source | Internal resistance | Keeps constant |
+   12 V-এর একটি source নিয়ে দেখি:
+
+   | r | 1 A নিলে | 10 A নিলে |
    |---|---|---|
-   | Ideal voltage source | 0 (in series) | Voltage |
-   | Ideal current source | ∞ (in parallel) | Current |
+   | 0.5 Ω (বাস্তব) | 12 − 0.5 = 11.5 V | 12 − 5 = 7 V |
+   | 0 Ω (আদর্শ) | 12 V | 12 V |
 
-   - In superposition/Thevenin: turn off a voltage source → short circuit; a current source → open circuit.
-   - Source conversion: $V = I \times R$ with the same R moved from series to parallel.
+   - ধাপ ১: আদর্শ source-এর voltage স্থির থাকতে হবে।
+   - ধাপ ২: সেজন্য I × r সব সময় 0 হতে হবে, current যতই হোক।
+   - ধাপ ৩: এটি সম্ভব শুধু **r = 0** হলে।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) অসীম রোধ হলো আদর্শ **current source**-এর। প্রশ্নে voltage না current, সেটি খেয়াল করুন।
+   - (খ) অতি ক্ষুদ্র রোধ থাকে ভালো **বাস্তব** voltage source-এ। "আদর্শ" মানে ঠিক শূন্য।
+   - (ঘ) অনেক বড় রোধ হলে current নিলেই voltage অনেক কমে যেত।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | আদর্শ source | অভ্যন্তরীণ রোধ | কী স্থির থাকে | বন্ধ করলে |
+   |---|---|---|---|
+   | Voltage source | 0 (series-এ) | voltage | short circuit |
+   | Current source | অসীম (parallel-এ) | current | open circuit |
+
+   - পুরোনো battery-র অভ্যন্তরীণ রোধ বেড়ে যায়, তাই বেশি current নিলে তার voltage বেশি নামে।
 
    </blockquote>
    </details>
@@ -2676,32 +2790,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Common collector.** In the common collector configuration the output (emitter voltage) follows the input (base voltage) with a voltage gain of about 1, so it is called an emitter follower or voltage follower.
+   **সঠিক উত্তর: (ক) Common collector।** এখানে output voltage প্রায় হুবহু input voltage-কে অনুসরণ করে, তাই নাম voltage follower।
 
-   In a **common collector (CC)** circuit, the input goes to the base, the output is taken from the emitter, and the collector is common to both (connected to the supply, which is AC ground). The emitter voltage is always about 0.7 V below the base voltage. So when the base voltage rises or falls, the emitter voltage rises or falls by the same amount — it "follows" the input.
+   **আগে বেসিকটা বুঝি**
 
-   Because of this:
+   BJT transistor-এর তিন পা: emitter, base, collector। Amplifier বানাতে লাগে input-এর দুই মাথা আর output-এর দুই মাথা, মোট চারটি। পা আছে তিনটি, তাই একটি পা দুই দিকেই ভাগাভাগি হয়। যে পা ভাগাভাগি হয়, তার নামেই **configuration**-এর নাম।
 
-   - voltage gain ≈ 1 (slightly less),
-   - no phase shift (0°),
-   - high input impedance and low output impedance, so it is used as a **buffer** (impedance matching stage).
+   **Common collector**-এ signal ঢোকে base দিয়ে, বের হয় emitter দিয়ে।
 
-   Why the other options are wrong:
+   **Follower** মানে যে পিছে পিছে চলে: input যত ওঠে বা নামে, output-ও প্রায় ততটাই।
 
-   - (খ) Common base: high voltage gain, current gain α < 1, low input impedance; not a follower.
-   - (গ) Common emitter: high voltage gain with a 180° phase shift; the output is inverted, not following.
-   - (ঘ) None of them: wrong, because common collector is the voltage follower.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   Silicon transistor চালু থাকলে emitter-এর voltage base-এর চেয়ে প্রায় 0.7 V কম থাকে, আর এই ফারাক প্রায় বদলায় না।
 
-   | Configuration | Voltage gain | Current gain | Phase shift | Input Z | Output Z |
-   |---|---|---|---|---|---|
-   | Common Base | High | α (< 1) | 0° | Low | High |
-   | Common Emitter | High | β (high) | 180° | Medium | Medium |
-   | Common Collector | ≈ 1 | β + 1 (high) | 0° | High | Low |
+   | Base (input) | Emitter (output) |
+   |---|---|
+   | 3.0 V | 2.3 V |
+   | 4.0 V | 3.3 V |
+   | 5.0 V | 4.3 V |
 
-   - CE is the most widely used amplifier configuration.
-   - Op-amp voltage follower: output tied to the inverting input, gain = 1.
+   Input 1 V বাড়লে output-ও প্রায় 1 V বাড়ে। তাই voltage gain (output-এর পরিবর্তন ÷ input-এর পরিবর্তন) প্রায় 1। Output input-কে অনুসরণ করছে, তাই এটিই voltage follower।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (খ) Common base voltage অনেক বাড়ায়, অনুসরণ করে না।
+   - (গ) Common emitter-ও voltage বাড়ায়, তার উপর output উল্টে দেয় (180° phase shift): input উঠলে output নামে।
+   - (ঘ) Common collector সঠিক, তাই এটি নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Configuration | Voltage gain | Current gain | Phase shift | Input / output impedance |
+   |---|---|---|---|---|
+   | Common base | বেশি | α, 1-এর কম | 0° | কম / বেশি |
+   | Common emitter | বেশি | β, বেশি | 180° | মাঝারি / মাঝারি |
+   | Common collector | প্রায় 1 | β + 1, বেশি | 0° | বেশি / কম |
+
+   - আরেক নাম **emitter follower**, কারণ output আসে emitter থেকে।
+   - ব্যবহার: **buffer**, অর্থাৎ দুর্বল source আর ভারী load-এর মাঝখানে বসে source-কে চাপমুক্ত রাখে।
+   - FET-এ এর মতো circuit হলো source follower (common drain)।
 
    </blockquote>
    </details>
@@ -2719,29 +2846,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) 3.** The closed-loop gain of a non-inverting op-amp is $A_v = 1 + \frac{R_f}{R_{in}} = 1 + \frac{20\text{ k}\Omega}{10\text{ k}\Omega} = 3$.
+   **সঠিক উত্তর: (গ) ৩।** Non-inverting amplifier-এর gain হলো দুই resistor-এর অনুপাত, তার সঙ্গে ১ যোগ: 20/10 + 1 = 3।
 
-   An **operational amplifier (op-amp)** is a high-gain amplifier with two inputs: inverting (−) and non-inverting (+). In the **non-inverting amplifier**, the signal goes to the + input. A feedback resistor $R_f$ connects the output to the − input, and a resistor $R_{in}$ (often called $R_1$) connects the − input to ground.
+   **আগে বেসিকটা বুঝি**
 
-   ![Non-inverting op-amp: Vin at the plus input, R1 from the minus input to ground, R2 from output back to the minus input](images/electrical-and-electronics-non-inverting-op-amp.svg)
-   *Figure: Non-inverting amplifier (here R2 is the feedback resistor Rf and R1 is Rin). Source: Wikimedia Commons.*
+   - **Op-amp** (operational amplifier): একটি chip, যা দুই input-এর voltage-এর পার্থক্যকে অনেক গুণ বড় করে। Input দুটি হলো **+** (non-inverting) আর **−** (inverting)।
+   - **Non-inverting amplifier:** signal দেওয়া হয় + input-এ, তাই output উল্টে যায় না।
+   - **Feedback resistor (Rf):** output-এর কিছু অংশ − input-এ ফিরিয়ে আনে। এখানে 20 kΩ।
+   - **Input resistor (R1):** − input থেকে ground পর্যন্ত। এখানে 10 kΩ।
+   - **Closed-loop gain:** feedback জোড়া অবস্থায় output voltage ÷ input voltage।
 
-   With negative feedback, the − input is held at the same voltage as the + input (the "virtual short"), so $V_- = V_{in}$. The divider gives $V_- = V_{out}\frac{R_{in}}{R_{in}+R_f}$. Solving:
+   ![Non-inverting op-amp: Vin + input-এ, Rf 20 kΩ output থেকে − input-এ, 10 kΩ − input থেকে ground-এ](images/electrical-and-electronics-non-inverting-gain-3-0057.svg)
+   *নিচের দুই resistor দেখুন: output voltage এদের মধ্যে ভাগ হয়ে − input-এ ফেরে।*
 
-   $A_v = \frac{V_{out}}{V_{in}} = 1 + \frac{R_f}{R_{in}} = 1 + \frac{20}{10} = 3$
+   **এবার প্রশ্নটা সমাধান করি**
 
-   Why the other options are wrong:
+   Feedback থাকলে op-amp এমন output দেয় যাতে + আর − input-এর voltage প্রায় সমান থাকে। ধরুন Vin = 1 V।
 
-   - (ক) 1: this is the gain of a voltage follower ($R_f = 0$).
-   - (খ) 2: this is just $R_f/R_{in}$, the size of the **inverting** amplifier's gain (−2).
-   - (ঘ) 4: does not follow from either formula.
+   - ধাপ ১: + input 1 V, তাই − input-ও 1 V।
+   - ধাপ ২: 10 kΩ-এর উপর 1 V আছে, তাই এর current = 1 ÷ 10 = 0.1 mA।
+   - ধাপ ৩: Op-amp-এর input প্রায় কোনো current নেয় না, তাই একই 0.1 mA আসে 20 kΩ দিয়ে। এর উপর voltage = 0.1 × 20 = 2 V।
+   - ধাপ ৪: Output = 1 + 2 = 3 V, অর্থাৎ gain = **3**।
 
-   **Remember for the exam**
+   এটাই সূত্র:
 
-   - Non-inverting: $A_v = 1 + R_f/R_{in}$, output in phase, gain ≥ 1.
-   - Inverting: $A_v = -R_f/R_{in}$, output 180° out of phase.
-   - Voltage follower: gain = 1, very high input impedance (buffer).
-   - Ideal op-amp: infinite gain, infinite input impedance, zero output impedance.
+   $$A = 1 + \frac{R_f}{R_1} = 1 + \frac{20}{10} = 3$$
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) ১ হতো Rf = 0 হলে, অর্থাৎ voltage follower-এ।
+   - (খ) ২ আসে সূত্রের "১ +" ভুলে গেলে। ২০/১০ = ২ হলো **inverting** amplifier-এর gain-এর মান।
+   - (ঘ) ৪ পেতে Rf হতে হতো 30 kΩ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Non-inverting: gain = 1 + Rf/R1, output একই দিকে, gain কখনো 1-এর কম নয়।
+   - Inverting: gain = −Rf/R1, বিয়োগ চিহ্ন মানে output উল্টো (180°)।
+   - + আর − input-এর voltage সমান হয়ে যাওয়ার নাম **virtual short**।
 
    </blockquote>
    </details>
@@ -2758,34 +2899,42 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) The collector layer is the widest.** In a BJT the collector is made the largest region because it must collect almost all the carriers and get rid of the most heat.
+   **সঠিক উত্তর: (ঘ) কালেক্টর লেয়ার সবচেয়ে বেশি প্রশস্ত।** Collector-কে প্রায় সব কণা জড়ো করতে হয় আর সবচেয়ে বেশি তাপ সামলাতে হয়, তাই একে বড় রাখা হয়।
 
-   A BJT has three regions, and each is built differently for its job:
+   **আগে বেসিকটা বুঝি**
 
-   - **Emitter**: medium size, **most heavily doped**, so it can inject many carriers into the base.
-   - **Base**: **thinnest** and **most lightly doped**, so very few carriers recombine there and almost all pass on to the collector.
-   - **Collector**: **widest (largest)**, moderately doped. Most power is dissipated at the collector-base junction, so a large area helps remove heat.
+   BJT transistor-এ তিনটি স্তর: **emitter** (কণা ছাড়ে), **base** (মাঝখানে বসে নিয়ন্ত্রণ করে), **collector** (কণা জড়ো করে)।
 
-   ![NPN BJT layers: n-type emitter, thin p-type base, n-type collector](images/electrical-and-electronics-bjt-npn-construction.png)
-   *Figure: The three regions of an NPN BJT. Source: GeeksforGeeks.*
+   **Doping** মানে বিশুদ্ধ semiconductor-এ অল্প অন্য পদার্থ মেশানো। বেশি মেশালে বিদ্যুৎ বহনকারী কণা বেশি হয়।
 
-   Why the other options are wrong:
+   ![NPN transistor-এর তিন স্তর: মাঝারি emitter, খুব পাতলা base, সবচেয়ে চওড়া collector; নিচে doping-এর পরিমাণ](images/electrical-and-electronics-bjt-layer-width-doping-0058.svg)
+   *সবুজ collector-টি দেখুন: তিনটির মধ্যে সবচেয়ে চওড়া।*
 
-   - (ক) The middle layer is always N-type: false. It is N-type only in a PNP transistor; in an NPN transistor the base is P-type.
-   - (খ) The emitter is the widest: false. The emitter is the most heavily doped, but the collector is the widest.
-   - (গ) The base has the highest doping: false. The base is the most lightly doped; the emitter has the highest doping.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
+   প্রতিটি স্তরের গঠন তার কাজ থেকে বোঝা যায়:
 
-   | Region | Doping | Width |
+   - ধাপ ১: Emitter-কে অনেক কণা ছাড়তে হয়, তাই এর doping সবচেয়ে বেশি।
+   - ধাপ ২: Base-এ কণা আটকে গেলে ক্ষতি, তাই এটি খুব পাতলা আর এর doping কম।
+   - ধাপ ৩: Collector কণা জড়ো করে। Collector-base junction-এ voltage বেশি, current-ও বেশি, তাই তাপও বেশি। সেজন্য এটি **সবচেয়ে চওড়া**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (ক) মাঝের স্তর N হয় শুধু **PNP**-তে। **NPN**-এ মাঝে থাকে P। "সর্বদা" শব্দটিই বাক্যটিকে ভুল করেছে।
+   - (খ) Emitter প্রথম হয় doping-এ, চওড়ায় নয়।
+   - (গ) Base-এর doping সবচেয়ে বেশি নয়, বইয়ের হিসাবে সবচেয়ে কম। বেশি হলো emitter-এর।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | স্তর | Doping | প্রস্থ |
    |---|---|---|
-   | Emitter | Heaviest | Medium |
-   | Base | Lightest | Thinnest |
-   | Collector | Moderate | Widest |
+   | Emitter | সবচেয়ে বেশি | মাঝারি |
+   | Base | সবচেয়ে কম | সবচেয়ে পাতলা |
+   | Collector | মাঝারি | সবচেয়ে চওড়া |
 
-   - Active region: emitter-base junction forward-biased, collector-base junction reverse-biased.
-   - $I_E = I_B + I_C$; $I_B$ is only a few percent of $I_E$.
-   - Emitter and collector are not interchangeable, because their doping and size differ.
+   - পরীক্ষার বইয়ে এই ছকটিই চলে। বাস্তবের অনেক transistor-এ collector-এর doping base-এর চেয়েও কম রাখা হয়, যাতে বেশি voltage সইতে পারে।
+   - Emitter আর collector দুটিই একই ধরনের (N বা P) হলেও অদলবদল করলে gain অনেক কমে যায়।
+   - I_E = I_B + I_C।
 
    </blockquote>
    </details>
@@ -2797,29 +2946,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: impedance matching (buffering).** The main purpose of an emitter follower is to connect a high-impedance source to a low-impedance load without loading the source. It has very high input impedance and very low output impedance.
+   **সঠিক উত্তর: কারেন্ট গেইন।** Emitter follower voltage বাড়ায় না, কিন্তু current অনেক গুণ বাড়ায়। তবে বেশির ভাগ বইয়ে এর প্রধান উদ্দেশ্য লেখা থাকে **impedance matching**; নিচে দুটির সম্পর্ক দেখুন।
 
-   An **emitter follower** is the common collector (CC) BJT amplifier. The input goes to the base and the output is taken from the emitter. The emitter voltage stays about 0.7 V below the base voltage, so it "follows" the input. This means its **voltage gain is about 1** — it does not make the voltage bigger.
+   **আগে বেসিকটা বুঝি**
 
-   So why use it? *Impedance* is the opposition a circuit offers to current. A source with high output impedance cannot drive a low-resistance load directly; the voltage would drop. The emitter follower sits in between as a **buffer**:
+   - **Emitter follower:** BJT transistor-এর একটি সংযোগ, যেখানে signal ঢোকে base দিয়ে আর বের হয় emitter দিয়ে। আরেক নাম common collector।
+   - **Current gain:** output current input current-এর কত গুণ।
+   - **Impedance:** AC current-এর পথে মোট বাধা।
+   - **Load:** যে যন্ত্রকে চালাতে হবে, যেমন ছোট speaker।
 
-   - Its **input impedance is very high**, so it draws very little current from the source.
-   - Its **output impedance is very low**, so it can drive a heavy load.
+   Emitter-এর voltage base-এর সঙ্গে সঙ্গে ওঠে-নামে। তাই voltage gain প্রায় 1। কিন্তু emitter current হলো base current-এর (β + 1) গুণ, যেখানে β হলো transistor-এর current বাড়ানোর ক্ষমতা।
 
-   It does give a large **current gain** (about $\beta + 1$), which is how it can feed the load. But that current gain is a side effect of the impedance change. Standard references list impedance matching / buffering as the main use. The printed answer "current gain" is therefore only partly right.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   ![Common collector (emitter follower) amplifier: input at the base through C_in, output taken from the emitter resistor R_L through C_out, collector tied to Vcc](images/electrical-and-electronics-common-collector-amplifier.webp)
-   *Figure: Common collector (emitter follower) amplifier circuit. Source: GeeksforGeeks.*
+   ধরুন একটি দুর্বল sensor সর্বোচ্চ 0.1 mA দিতে পারে, অথচ load-এর লাগে 10 mA।
 
-   **Remember for the exam**
+   - ধাপ ১: সরাসরি জুড়লে sensor পারবে না, তার voltage পড়ে যাবে।
+   - ধাপ ২: মাঝখানে β = 99-এর একটি emitter follower বসাই।
+   - ধাপ ৩: Sensor দেয় মাত্র 0.1 mA, load পায় 0.1 × (99 + 1) = 10 mA। Voltage প্রায় একই থাকে।
 
-   | Configuration | Voltage gain | Current gain | Input Z | Output Z | Main use |
-   |---|---|---|---|---|---|
-   | Common Emitter (CE) | high | high | medium | medium | general amplifier |
-   | Common Base (CB) | high | about 1 (α) | very low | very high | high-frequency amplifier |
-   | Common Collector (CC) | about 1 | high (β+1) | very high | very low | buffer, impedance matching |
+   এই কাজকে দুইভাবে বলা যায়:
 
-   - CC = emitter follower; its phase shift is 0°. CE gives 180° phase shift.
+   - Current-এর দিক থেকে দেখলে: **current gain**। ছাপা উত্তর এটিই।
+   - বাধার দিক থেকে দেখলে: input impedance খুব বেশি, output impedance খুব কম। এটিই **impedance matching** বা **buffer**-এর কাজ।
+
+   তাই অপশনে "impedance matching" বা "buffer" থাকলে সেটিকেই প্রধান উদ্দেশ্য ধরুন।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Emitter follower = common collector = voltage follower।
+   - Voltage gain প্রায় 1 (একটু কম), current gain = β + 1, phase shift 0°।
+   - Input impedance বেশি, output impedance কম।
+   - "Voltage gain বাড়াতে ব্যবহৃত হয়" এমন অপশন থাকলে সেটি ভুল।
+   - সাধারণ amplifier হিসেবে বেশি চলে common emitter; সেখানে voltage ও current দুটিই বাড়ে।
 
    </blockquote>
    </details>
