@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="240" viewBox="0 0 820 240" font-family="Arial, 'Noto Sans Bengali', sans-serif">
+<rect width="820" height="240" fill="#fff"/>
+<text x="110" y="28" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">student</text>
+<rect x="20" y="42" width="90" height="30" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="65.0" y="63.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">name</text>
+<rect x="110" y="42" width="90" height="30" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="155.0" y="63.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">marks</text>
+<rect x="20" y="72" width="90" height="30" rx="0" fill="#dcfce7" stroke="#475569" stroke-width="1.5"/>
+<text x="65.0" y="93.0" font-size="16" fill="#0f172a" text-anchor="middle">Rina</text>
+<rect x="110" y="72" width="90" height="30" rx="0" fill="#dcfce7" stroke="#475569" stroke-width="1.5"/>
+<text x="155.0" y="93.0" font-size="16" fill="#0f172a" text-anchor="middle">85</text>
+<rect x="20" y="102" width="90" height="30" rx="0" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+<text x="65.0" y="123.0" font-size="16" fill="#0f172a" text-anchor="middle">Karim</text>
+<rect x="110" y="102" width="90" height="30" rx="0" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+<text x="155.0" y="123.0" font-size="16" fill="#0f172a" text-anchor="middle">70</text>
+<rect x="20" y="132" width="90" height="30" rx="0" fill="#dcfce7" stroke="#475569" stroke-width="1.5"/>
+<text x="65.0" y="153.0" font-size="16" fill="#0f172a" text-anchor="middle">Mitu</text>
+<rect x="110" y="132" width="90" height="30" rx="0" fill="#dcfce7" stroke="#475569" stroke-width="1.5"/>
+<text x="155.0" y="153.0" font-size="16" fill="#0f172a" text-anchor="middle">92</text>
+<line x1="215" y1="100" x2="335" y2="100" stroke="#475569" stroke-width="2"/>
+<path d="M0 0 L-12 -6 L-12 6 Z" fill="#475569" transform="translate(335 100) rotate(0.0)"/>
+<text x="275" y="70" font-size="26" fill="#1d4ed8" text-anchor="middle" font-weight="bold">σ</text>
+<text x="275" y="128" font-size="16" fill="#0f172a" text-anchor="middle">marks &gt; 80</text>
+<text x="440" y="28" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">শুধু মিলে যাওয়া row</text>
+<rect x="350" y="42" width="90" height="30" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="395.0" y="63.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">name</text>
+<rect x="440" y="42" width="90" height="30" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="485.0" y="63.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">marks</text>
+<rect x="350" y="72" width="90" height="30" rx="0" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+<text x="395.0" y="93.0" font-size="16" fill="#0f172a" text-anchor="middle">Rina</text>
+<rect x="440" y="72" width="90" height="30" rx="0" fill="#dcfce7" stroke="#475569" stroke-width="1.5"/>
+<text x="485.0" y="93.0" font-size="16" fill="#0f172a" text-anchor="middle">85</text>
+<rect x="350" y="102" width="90" height="30" rx="0" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+<text x="395.0" y="123.0" font-size="16" fill="#0f172a" text-anchor="middle">Mitu</text>
+<rect x="440" y="102" width="90" height="30" rx="0" fill="#dcfce7" stroke="#475569" stroke-width="1.5"/>
+<text x="485.0" y="123.0" font-size="16" fill="#0f172a" text-anchor="middle">92</text>
+<line x1="545" y1="100" x2="665" y2="100" stroke="#475569" stroke-width="2"/>
+<path d="M0 0 L-12 -6 L-12 6 Z" fill="#475569" transform="translate(665 100) rotate(0.0)"/>
+<text x="605" y="70" font-size="26" fill="#1d4ed8" text-anchor="middle" font-weight="bold">π</text>
+<text x="605" y="128" font-size="16" fill="#0f172a" text-anchor="middle">marks</text>
+<text x="730" y="28" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">শুধু marks</text>
+<rect x="685" y="42" width="90" height="30" rx="0" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="730.0" y="63.0" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">marks</text>
+<rect x="685" y="72" width="90" height="30" rx="0" fill="#dcfce7" stroke="#475569" stroke-width="1.5"/>
+<text x="730.0" y="93.0" font-size="16" fill="#0f172a" text-anchor="middle">85</text>
+<rect x="685" y="102" width="90" height="30" rx="0" fill="#dcfce7" stroke="#475569" stroke-width="1.5"/>
+<text x="730.0" y="123.0" font-size="16" fill="#0f172a" text-anchor="middle">92</text>
+<text x="410" y="200" font-size="16" fill="#0f172a" text-anchor="middle">আগে σ (row বাছাই), তারপর π (column বাছাই)</text>
+</svg>
