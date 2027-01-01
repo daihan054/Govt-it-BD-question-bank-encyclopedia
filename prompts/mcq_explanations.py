@@ -4,14 +4,21 @@
   python prompts/mcq_explanations.py check <work> [set/topic [a-b]]    what is missing or breaks a rule
   python prompts/mcq_explanations.py status <work>                     finished / all per topic
   python prompts/mcq_explanations.py merge <work>                      put the checked explanations into the bank
+  python prompts/mcq_explanations.py commit <work> <branch> <set/topic> <a-b>
+                                                                       the same for one range, as a commit on that branch (made
+                                                                       from the present branch when new); the working folder, the
+                                                                       git index and every other branch stay as they are
 
 <set> is prev (1. All-previous-year-answer) or prac (3. Practice-answer-only). A question is found again by the hash of its
 own text, so a bank file that changed in the meantime is still merged safely.
 """
 import hashlib
+import os
 import re
 import shutil
+import subprocess
 import sys
+import tempfile
 import unicodedata
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -121,7 +128,7 @@ def problems(work, name, topic, source, body):
     lines = body.strip().split("\n")
     if not nfc(lines[0]).startswith(nfc(H_ANSWER)):
         out.append("the first line must start with " + H_ANSWER)
-    ans = re.search(r"^\s*\**answer\**\s*:\s*\(?([A-Za-zক-হ]{1,3})\)?\s*(?:[—–\-.):]|$)", head, re.M | re.I)
+    ans = ([None] + list(re.finditer(r"^\s*\**answer\**\s*:\s*\(?([A-Za-zক-হ]{1,3})\)?\s*(?:[—–\-.):]|$)", head, re.M | re.I)))[-1]  # the last one: sub-questions have answer lines too
     if ans and not re.search(r"\(\s*%s\s*\)" % re.escape(ans[1]), lines[0], re.I):
         out.append("the first line does not name the option (%s)" % ans[1])
     wanted = [(H_BASIC,), H_SOLVE] + ([(H_WRONG,)] if len(OPTION.findall(head)) >= 2 else []) + [(H_REMEMBER,)]
@@ -215,40 +222,45 @@ def status(work):
     print("total %d / %d" % (sum(c[0] for c in count.values()), sum(c[1] for c in count.values())))
 
 
+def put_in(work, name, topic, text, span=None):
+    """(text with the checked explanations of the topic in place, how many, their new pictures)"""
+    new, pics = {}, set()
+    for _, _, q, o in each(work, "%s/%s" % (name, topic), span):
+        if o.is_file():
+            source, body = q.read_text(encoding="utf-8"), o.read_text(encoding="utf-8")
+            found = problems(work, name, topic, source, body)
+            if found:
+                print("skipped %s/%s/%s: %s" % (name, topic, q.stem, " | ".join(found)))
+            else:
+                new.setdefault(re.search(r"<!-- key (\w+)", source)[1], []).append(body.strip("\n"))
+    parts, end, n = [], 0, 0
+    for head, m in list(blocks(text)):
+        bodies = new.get(key(head))
+        if not bodies:
+            continue
+        # the same question twice in a file: its explanations are used in order
+        body = bodies.pop(0) if len(bodies) > 1 else bodies[0]
+        indent = re.search(r"([ \t]*)<blockquote>[ \t]*\n$", m[1])[1]
+        parts += [text[end:m.start(2)], "\n" + "\n".join(indent + l.rstrip() if l.strip() else "" for l in body.split("\n")) + "\n"]
+        end, n = m.end(2), n + 1
+        pics |= {src for src in re.findall(r"!\[[^\]]*\]\((images/[^)\s]+)", body) if (work / "img" / name / Path(src).name).is_file()}
+    result = "".join(parts) + text[end:]
+    empty = lambda t: BLOCK.sub(lambda m: m[1] + m[3], t)
+    if empty(result) != empty(text) or len(BLOCK.findall(result)) != len(BLOCK.findall(text)):
+        sys.exit("%s/%s: something outside the explanations would change; nothing written" % (name, topic))
+    return result, n, sorted(pics)
+
+
 def merge(work):
     total = 0
     for name, folder in SETS.items():
         for f in sorted(folder.glob("*.md")):
-            new = {}
-            for _, topic, q, o in each(work, "%s/%s" % (name, f.stem)):
-                if o.is_file():
-                    source, body = q.read_text(encoding="utf-8"), o.read_text(encoding="utf-8")
-                    found = problems(work, name, topic, source, body)
-                    if found:
-                        print("skipped %s/%s/%s: %s" % (name, topic, q.stem, " | ".join(found)))
-                    else:
-                        new.setdefault(re.search(r"<!-- key (\w+)", source)[1], []).append(body.strip("\n"))
-            if not new:
-                continue
             text, crlf = read(f)
-            parts, end, n = [], 0, 0
-            for head, m in list(blocks(text)):
-                bodies = new.get(key(head))
-                if not bodies:
-                    continue
-                # the same question twice in a file: its explanations are used in order
-                body = bodies.pop(0) if len(bodies) > 1 else bodies[0]
-                indent = re.search(r"([ \t]*)<blockquote>[ \t]*\n$", m[1])[1]
-                parts += [text[end:m.start(2)], "\n" + "\n".join(indent + l.rstrip() if l.strip() else "" for l in body.split("\n")) + "\n"]
-                end, n = m.end(2), n + 1
-                for src in re.findall(r"!\[[^\]]*\]\((images/[^)\s]+)", body):
-                    pic = work / "img" / name / Path(src).name
-                    if pic.is_file():
-                        shutil.copyfile(pic, folder / src)
-            result = "".join(parts) + text[end:]
-            empty = lambda t: BLOCK.sub(lambda m: m[1] + m[3], t)
-            if empty(result) != empty(text) or len(BLOCK.findall(result)) != len(BLOCK.findall(text)):
-                sys.exit("%s: something outside the explanations would change; nothing written" % f)
+            result, n, pics = put_in(work, name, f.stem, text)
+            if not n:
+                continue
+            for src in pics:
+                shutil.copyfile(work / "img" / name / Path(src).name, folder / src)
             f.write_bytes((result.replace("\n", "\r\n") if crlf else result).encode("utf-8"))
             total += n
             print("%-6s %-45s %4d explanations" % (name, f.stem, n))
@@ -256,12 +268,54 @@ def merge(work):
     print("total", total)
 
 
+def git(*args, data=None, index=None):
+    env = dict(os.environ, GIT_INDEX_FILE=str(index)) if index else None
+    r = subprocess.run(["git", "-C", str(ROOT), *args], input=data, capture_output=True, env=env)
+    if r.returncode:
+        sys.exit("git %s: %s" % (args[0], r.stderr.decode("utf-8", "replace").strip()))
+    return r.stdout
+
+
+def commit(work, branch, only, span):
+    """built from git objects with an index of its own, so many agents can commit at the same time without a checkout"""
+    if not branch.startswith("mcq/"):
+        sys.exit("the branch of an agent is called mcq/<topic>-<from>")
+    name, topic = only.split("/")
+    ref = "refs/heads/" + branch
+    known = subprocess.run(["git", "-C", str(ROOT), "rev-parse", "-q", "--verify", ref], capture_output=True).stdout.decode().strip()
+    parent = known or git("rev-parse", "HEAD").decode().strip()
+    folder = SETS[name].relative_to(ROOT).as_posix()
+    path = "%s/%s.md" % (folder, topic)
+    raw = git("cat-file", "blob", "%s:%s" % (parent, path)).decode("utf-8")
+    result, n, pics = put_in(work, name, topic, raw.replace("\r\n", "\n"), span)
+    files = {path: (result.replace("\n", "\r\n") if "\r\n" in raw else result).encode("utf-8")}
+    for src in pics:
+        files["%s/%s" % (folder, src)] = (work / "img" / name / Path(src).name).read_bytes().replace(b"\r\n", b"\n")
+    with tempfile.TemporaryDirectory() as tmp:
+        index = Path(tmp) / "index"
+        git("read-tree", parent, index=index)
+        for p, data in files.items():
+            blob = git("hash-object", "-w", "--stdin", data=data).decode().strip()
+            git("update-index", "--add", "--cacheinfo", "100644,%s,%s" % (blob, p), index=index)
+        tree = git("write-tree", index=index).decode().strip()
+    if tree == git("rev-parse", parent + "^{tree}").decode().strip():
+        print("%s: nothing new to commit" % branch)
+        return
+    message = "MCQ explanations in Bangla: %s %d-%d (%d ready)\n" % (only, span[0], span[1], n)
+    new = git("commit-tree", tree, "-p", parent, data=message.encode()).decode().strip()
+    git("update-ref", ref, new, known or "0" * 40)
+    print("%s: %s, %d explanations of %s %d-%d, %d pictures" % (branch, new[:8], n, only, span[0], span[1], len(pics)))
+
+
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
-    if len(sys.argv) < 3 or sys.argv[1] not in ("split", "check", "status", "merge"):
+    if len(sys.argv) < 3 or sys.argv[1] not in ("split", "check", "status", "merge", "commit") or (sys.argv[1] == "commit" and len(sys.argv) != 6):
         sys.exit(__doc__)
     where = Path(sys.argv[2])
     if sys.argv[1] == "check":
         rng = tuple(int(x) for x in sys.argv[4].split("-")) if len(sys.argv) > 4 else None
         sys.exit(1 if check(where, sys.argv[3] if len(sys.argv) > 3 else None, rng) else 0)
+    if sys.argv[1] == "commit":
+        commit(where, sys.argv[3], sys.argv[4], tuple(int(x) for x in sys.argv[5].split("-")))
+        sys.exit()
     {"split": split, "status": status, "merge": merge}[sys.argv[1]](where)

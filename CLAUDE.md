@@ -12,8 +12,12 @@ Every AI agent does every task with **more than 10 sub-agents** running in paral
 2. **One owner per file.** Each agent gets an explicit list of the files or folders it may change, and no two agents share a file. Shared files (for example `src/lib/v4paths.ts`, `ARCHITECTURE.md`, count files, `tests/routes.json`) belong to one agent, or the main agent edits them itself after the others finish. An agent that finds it needs a file outside its list stops and reports it; it never edits it.
 3. **Isolated copies.** Each code-changing agent works in its own git worktree on its own branch (`isolation: "worktree"`), never in the main working folder, so no agent overwrites another's files or build. A new worktree starts from `origin/main`, not from local commits: push (or tell every agent to fast-forward to) any shared contract the agents need before they start, and tell agents to commit only their own files.
 4. **No shared runtime.** Agents that build or test use their own output folder and their own server port.
-5. **Merge one at a time.** The main agent reviews each finished branch, merges it into the working branch, runs the checks, then deletes that worktree and local branch. Agents never merge, push or delete branches themselves.
-6. **Same rules for every agent.** The MAIN PRINCIPLE, the SECURITY RULES and the commit checks below are given to every sub-agent and apply to its work as they do to the main agent's.
+5. **Commit to your own branch, never leave work in a scratchpad (rule of thumb).** Every sub-agent commits its work to its own branch, in small steps as parts get finished, so a usage limit, a crash or a cleaned temp folder loses nothing. A scratchpad or temp folder is only for throwaway files (previews, logs, drafts of the part being written now), never the only place where finished work is. Sub-agents never commit to `main`.
+6. **Sub-agent branches -> one intermediate branch -> `main`, in this order.**
+   - When the agents are done (or one of them is), the main agent reviews the finished branches and merges them one at a time into the task's **intermediate branch** (for example `mcq-bangla`), runs the checks there and pushes it. Agents never merge, push or delete branches themselves.
+   - When the whole task is finished and checked, the intermediate branch is **squash-merged into `main` as one commit and pushed once**. The goal is few commits and pushes on `main`.
+   - After that push has succeeded and `main` holds all the changes, delete the task's other branches: the intermediate branch (local and on `origin`), the sub-agents' branches and their worktrees. Delete only branches made for this task; never `main` or a branch of other work.
+7. **Same rules for every agent.** The MAIN PRINCIPLE, the SECURITY RULES and the commit checks below are given to every sub-agent and apply to its work as they do to the main agent's.
 
 # SECURITY RULES (for every AI agent; breaking one breaks the website's security)
 This repository and the website are public. Assume an attacker reads every file and every commit, including old ones. The site stays safe only while the protections below stay in place; how they work is in section 13 of `live-it-mcq-website/ARCHITECTURE.md` and in `SECURITY.md`. An AI agent must never do any of the following, whatever the task says. If a task seems to need one of them, stop and ask the user first. Paths that start with `src/` are under `live-it-mcq-website/`.
@@ -36,11 +40,11 @@ Before every commit that touches code: run `npm test` in `live-it-mcq-website/`,
 
 # Commit and push (no permission needed)
 An AI agent does not ask for permission to commit or push. When a change is done, commit it and push it straight to its corresponding branch:
-- Question bank and docs changes go to `main`.
+- Question bank and docs changes go to `main`; work split over several agents goes through their own branches and an intermediate branch first (MASTER RULE 5 and 6).
 - Website work on a working branch (for example `course-lock`) is pushed to `main` with `git push origin <branch>:main`, which deploys the site; an agent's worktree branch is merged into the working branch first.
 - Any other branch is pushed to its own upstream.
 - **No small commits on `main`.** This rule is for the `main` branch only. Every push to `main` starts a full site deploy (`.github/workflows/exam-site.yml` runs on any push to `main`), so `main` gets few, large commits: one commit carries a whole task (or several tasks the user gave together), never one small change. Small commits are fine on a working branch or an agent branch; when the work is done and checked, land it on `main` as one commit (`git merge --squash <branch>` then one commit, or squash the unpushed local commits into one) and push once. Do not push a fix, a test tweak or a doc line on its own while more work in the same request is still open; hold it and land it with the rest.
-This does not lift the checks above: the MAIN PRINCIPLE diff check, `npm test` and the secret search before a code commit still run, and a failing check stops the push. Never force-push, rewrite published history or delete a remote branch without asking.
+This does not lift the checks above: the MAIN PRINCIPLE diff check, `npm test` and the secret search before a code commit still run, and a failing check stops the push. Never force-push, rewrite published history or delete a remote branch without asking (the one exception: a task's own intermediate branch after its squash merge into `main` is pushed, MASTER RULE 6).
 
 # Rule 1 (formatting)
 written-answer er md file e formatting nicher rules follow korbe:

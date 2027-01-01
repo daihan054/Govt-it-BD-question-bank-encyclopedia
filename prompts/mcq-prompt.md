@@ -286,7 +286,11 @@ one small file per question and puts the finished explanations back, so nothing 
    `<work folder>/out/<set>/<topic>/<number>.md`, and its SVG files to `<work folder>/img/<set>/`.
 3. `python prompts/mcq_explanations.py check <work folder> [<set>/<topic> [from-to]]` lists what is missing or breaks a
    rule above. An agent runs it on its range and fixes everything before it reports.
-4. `python prompts/mcq_explanations.py merge <work folder>` puts every checked explanation into its place, copies the
+4. After every 10 or so finished questions, and at the end, the agent runs `python prompts/mcq_explanations.py commit
+   <work folder> mcq/<topic>-<from> <set>/<topic> <from>-<to>`: it commits the clean explanations of the range and their
+   pictures to the agent's own branch without a checkout (`CLAUDE.md` MASTER RULE 5). The main agent merges these
+   branches into the intermediate branch, and that one into `main` as a single commit (MASTER RULE 6).
+5. Without agents, `python prompts/mcq_explanations.py merge <work folder>` puts every checked explanation into its place, copies the
    pictures it uses, and proves that everything outside the explanations is byte-identical.
 
 A finished `out` file is never redone, so the work can stop at any time (a session limit, for example) and go on from
