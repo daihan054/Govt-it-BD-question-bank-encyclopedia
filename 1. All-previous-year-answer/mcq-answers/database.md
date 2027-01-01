@@ -12095,7 +12095,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer:** A *trigger* is a stored block of SQL that the database runs **automatically** when a chosen event (INSERT, UPDATE or DELETE) happens on a table. Example (MySQL syntax): every time a new employee is inserted, record it in an audit table.
+   **সঠিক উত্তর:** নিচে একটি trigger-এর উদাহরণ দেওয়া হলো। `employee` table-এ নতুন row ঢুকলেই এটি নিজে থেকে `audit_log` table-এ তার হিসাব লিখে রাখে।
+
+   ```sql
+   CREATE TRIGGER trg_log
+   AFTER INSERT ON employee
+   FOR EACH ROW
+   INSERT INTO audit_log (emp_id, action, ts)
+   VALUES (NEW.id, 'INSERT', NOW());
+   ```
+
+   **আগে বেসিকটা বুঝি**
+
+   **Trigger** হলো database-এ জমা রাখা একটু SQL code, যা কোনো নির্দিষ্ট ঘটনা ঘটলে **নিজে থেকে** চলে। আপনি একে ডাকেন না, ঘটনাই একে চালায়। দরজা খুললেই বেজে ওঠা alarm-এর মতো।
+
+   একটি trigger লিখতে চারটি জিনিস ঠিক করতে হয়:
+
+   | প্রশ্ন | এই উদাহরণে |
+   |---|---|
+   | কোন ঘটনায়? (event) | `INSERT` |
+   | কোন table-এ? | `employee` |
+   | ঘটনার আগে না পরে? (timing) | `AFTER`, মানে পরে |
+   | কী করবে? (action) | `audit_log`-এ একটি row যোগ |
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ধাপ ১: trigger লেখার আগে দুটি table লাগবে (MySQL-এর নিয়মে লেখা)।
 
    ```sql
    CREATE TABLE employee (
@@ -12110,55 +12135,32 @@
        action VARCHAR(20),
        ts     DATETIME
    );
-
-   CREATE TRIGGER trg_log
-   AFTER INSERT ON employee
-   FOR EACH ROW
-   INSERT INTO audit_log(emp_id, action, ts)
-   VALUES (NEW.id, 'INSERT', NOW());
    ```
 
-   **How it works:**
+   ধাপ ২: উপরের trigger-টি এক লাইন করে পড়ুন।
 
-   - `CREATE TRIGGER trg_log` — gives the trigger a name.
-   - `AFTER INSERT ON employee` — the *timing* (AFTER) and *event* (INSERT) on the table it watches.
-   - `FOR EACH ROW` — the body runs once for every inserted row (a *row-level* trigger).
-   - `NEW.id` — `NEW` holds the values of the row just inserted. (`OLD` holds the previous values in UPDATE and DELETE triggers.)
+   - `CREATE TRIGGER trg_log`: trigger-এর নাম দিলাম `trg_log`।
+   - `AFTER INSERT ON employee`: `employee`-তে insert হওয়ার পর চলবে।
+   - `FOR EACH ROW`: যত row ঢুকবে, প্রতিটির জন্য একবার চলবে।
+   - `NEW.id`: এইমাত্র ঢোকা row-এর `id`।
+   - `NOW()`: এখনকার সময়।
 
-   Test it:
+   ধাপ ৩: পরীক্ষা করে দেখি।
 
    ```sql
    INSERT INTO employee VALUES (101, 'Rahim', 50000);
-   SELECT * FROM audit_log;
-   -- one row: emp_id = 101, action = 'INSERT', ts = current time
+   SELECT emp_id, action FROM audit_log;
    ```
 
-   No application code wrote to `audit_log`; the trigger did it.
+   Result-এ একটি row আসবে: `101, INSERT`। আমরা `audit_log`-এ নিজে কিছু লিখিনি, trigger লিখেছে।
 
-   **A second common example** — a `BEFORE` trigger that blocks bad data:
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   ```sql
-   CREATE TRIGGER trg_check_salary
-   BEFORE INSERT ON employee
-   FOR EACH ROW
-   BEGIN
-       IF NEW.salary < 0 THEN
-           SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Salary cannot be negative';
-       END IF;
-   END;
-   ```
-
-   **Remember for the exam:**
-
-   | Point | Detail |
-   |---|---|
-   | Timing | BEFORE (validate/modify data), AFTER (logging, updating other tables), INSTEAD OF (on views) |
-   | Events | INSERT, UPDATE, DELETE (DML triggers); CREATE/ALTER/DROP (DDL triggers) |
-   | Level | row-level (FOR EACH ROW) or statement-level |
-   | Old/new values | `NEW` and `OLD` in MySQL/Oracle/PostgreSQL; `inserted` and `deleted` tables in SQL Server |
-   | Uses | audit logs, enforcing business rules, keeping summary tables updated |
-
-   - A trigger cannot be called directly like a stored procedure; it fires only on its event.
+   - **BEFORE** trigger: মান যাচাই বা ঠিক করতে। **AFTER** trigger: log রাখতে বা অন্য table update করতে।
+   - Table trigger-এর তিন event: `INSERT`, `UPDATE`, `DELETE`।
+   - `NEW` = নতুন মান, `OLD` = আগের মান। `INSERT`-এ শুধু `NEW` আছে, `DELETE`-এ শুধু `OLD`, `UPDATE`-এ দুটোই।
+   - SQL Server-এ `NEW` ও `OLD`-এর বদলে `inserted` ও `deleted` নামের table থাকে।
+   - Stored procedure আপনাকে `CALL` করতে হয়, trigger-কে করতে হয় না।
 
    </blockquote>
    </details>
@@ -12175,9 +12177,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) Insert, Update, Delete.** A DML trigger fires automatically when an INSERT, UPDATE or DELETE statement runs on its table (or view).
+   **সঠিক উত্তর: (c) Insert, Update, Delete।** Table-এর data বদলায় এই তিনটি কাজে, আর data বদলালেই trigger চলে।
 
-   A **trigger** is a stored block of code that the database runs by itself when a certain *event* happens. You do not call a trigger; the event calls it. For ordinary table triggers, the events are the three **DML** (*Data Manipulation Language*) statements that change data: `INSERT`, `UPDATE` and `DELETE`. One trigger can listen to one of them or to several, for example:
+   **আগে বেসিকটা বুঝি**
+
+   - **Trigger:** database-এ রাখা এমন code, যা কোনো ঘটনা ঘটলে নিজে থেকে চলে।
+   - **Event:** যে ঘটনাটি trigger-কে চালু করে। যেমন alarm-এর ক্ষেত্রে "দরজা খোলা" একটি event।
+
+   SQL-এর যে command দিয়ে table-এর ভেতরের data বদলানো হয়, তাদের বলে **DML** (Data Manipulation Language)। সেগুলো তিনটি:
+
+   | Command | কী হয় |
+   |---|---|
+   | `INSERT` | নতুন row যোগ হয় |
+   | `UPDATE` | থাকা row-এর মান বদলায় |
+   | `DELETE` | row মুছে যায় |
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: সাধারণ trigger একটি table-কে পাহারা দেয়। সে খেয়াল রাখে data বদলাল কি না।
+   - ধাপ ২: Data বদলানোর পথ তিনটি: insert, update, delete।
+   - ধাপ ৩: তাই trigger-এর event-ও এই তিনটি। চাইলে একটি trigger-এ তিনটিই ধরা যায় (Oracle-এ):
 
    ```sql
    CREATE OR REPLACE TRIGGER trg_audit
@@ -12188,16 +12207,18 @@
    END;
    ```
 
-   Why the other options are wrong:
-   - **a) Define, Create** – "Define" is not a SQL statement event; CREATE is DDL, not a DML trigger event.
-   - **b) Drop, Comment** – these are DDL statements; they are not the standard trigger events asked about here.
-   - **d) Select, Commit** – SELECT only reads data, and COMMIT ends a transaction; neither fires a DML trigger.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
-   - Timing: **BEFORE**, **AFTER**, **INSTEAD OF** (INSTEAD OF is for views).
-   - Level: **row-level** (`FOR EACH ROW`, runs once per affected row) vs **statement-level** (runs once per statement).
-   - Inside a row trigger, Oracle uses `:OLD` and `:NEW` to see the old and new values.
-   - Oracle also has DDL triggers (CREATE, ALTER, DROP) and database event triggers (LOGON, STARTUP), but the classic answer for "trigger events" is INSERT, UPDATE, DELETE.
+   - (a) Define, Create: `CREATE` দিয়ে table বা trigger **বানানো** হয়। "Define" নামে SQL-এ কোনো command নেই।
+   - (b) Drop, Comment: `DROP` জিনিস মুছে ফেলে, `COMMENT` টীকা লেখে। এগুলো table-এর row বদলায় না।
+   - (d) Select, Commit: `SELECT` শুধু পড়ে। `COMMIT` transaction পাকা করে। দুটোতেই table trigger চলে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Event = কিসে চলে (INSERT, UPDATE, DELETE)। Timing = কখন চলে (BEFORE, AFTER, INSTEAD OF)। দুটো গুলিয়ে ফেলবেন না।
+   - **Row-level** trigger (`FOR EACH ROW`) প্রতিটি row-এর জন্য একবার চলে। **Statement-level** trigger পুরো command-এর জন্য একবার।
+   - Oracle-এ `:NEW` ও `:OLD` দিয়ে নতুন ও পুরোনো মান পাওয়া যায়।
+   - Oracle-এ DDL trigger (`CREATE`, `DROP` ধরার জন্য) এবং LOGON, STARTUP-এর মতো system event-এর trigger-ও আছে। তবু "trigger events" বললে পরীক্ষায় তিনটি DML-ই উত্তর।
 
    </blockquote>
    </details>
@@ -12214,12 +12235,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) DBMS_OUTPUT.** Oracle's DBMS_OUTPUT package lets PL/SQL code send messages to a buffer that the client shows on screen; Oracle documents it as especially useful for displaying PL/SQL debugging information.
+   **সঠিক উত্তর: (b) DBMS_OUTPUT।** PL/SQL code-এর ভেতর থেকে screen-এ কিছু ছাপতে এই package ব্যবহার করা হয়।
 
-   **PL/SQL** is Oracle's procedural extension of SQL. To see what a block is doing (for example, the value of a variable), you print it with `DBMS_OUTPUT.PUT_LINE`:
+   **আগে বেসিকটা বুঝি**
+
+   - **PL/SQL:** Oracle-এর নিজস্ব programming language। এতে SQL-এর সঙ্গে variable, `IF`, loop ব্যবহার করা যায়।
+   - **Package:** কাছাকাছি কাজের কিছু function ও procedure একসঙ্গে রাখা একটি বাক্স। Oracle-এ আগে থেকে দেওয়া package-গুলোর নাম সাধারণত `DBMS_` দিয়ে শুরু।
+   - **Debugging output:** code কোথায় ভুল করছে বুঝতে মাঝপথে variable-এর মান ছেপে দেখা। C-তে যে কাজে `printf` লেখেন, ঠিক সেটাই।
+
+   **এবার প্রশ্নটা সমাধান করি**
 
    ```sql
-   SET SERVEROUTPUT ON;
+   SET SERVEROUTPUT ON
    DECLARE
      v_total NUMBER := 50;
    BEGIN
@@ -12228,18 +12255,24 @@
    /
    ```
 
-   Output is disabled by default, so in SQL*Plus you first run `SET SERVEROUTPUT ON`. The messages appear only after the block finishes.
+   - ধাপ ১: `SET SERVEROUTPUT ON` SQL*Plus-কে বলে, ছাপা লেখাগুলো screen-এ দেখাও। এটি না দিলে কিছুই দেখা যায় না।
+   - ধাপ ২: `PUT_LINE` ব্র্যাকেটের লেখাটি একটি buffer-এ (সাময়িক জমার জায়গা) রাখে। `||` দুটি লেখা জোড়া দেয়।
+   - ধাপ ৩: block শেষ হলে screen-এ আসে `Total = 50`।
 
-   Why the other options are wrong:
-   - **a) DBMS_SQL** – used to run *dynamic* SQL (SQL built as a string at run time).
-   - **c) DBMS_PIPE** – lets two sessions in the same instance send messages to each other through a pipe.
-   - **d) DBMS_LOB** – works with large objects (BLOB, CLOB, BFILE).
+   নামেই সূত্র আছে: প্রশ্নে "**output**", package-এর নামেও **OUTPUT**।
 
-   **Remember for the exam**
-   - `DBMS_OUTPUT.PUT_LINE` = print a line; `PUT` = print without newline; `GET_LINE` = read from the buffer.
-   - `UTL_FILE` = read and write operating-system text files from PL/SQL.
-   - `DBMS_JOB` / `DBMS_SCHEDULER` = schedule jobs.
-   - `DBMS_LOCK` = user-defined locks and `SLEEP`.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) DBMS_SQL: dynamic SQL চালায়, মানে program চলার সময় string হিসেবে বানানো SQL।
+   - (c) DBMS_PIPE: একই database instance-এর দুটি session-এর মধ্যে বার্তা পাঠায়। বার্তা যায় আরেক session-এ, screen-এ নয়।
+   - (d) DBMS_LOB: LOB বা large object (বড় ছবি, video, লম্বা লেখা) নিয়ে কাজ করে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `PUT_LINE` = ছেপে নতুন line-এ যায়, `PUT` = একই line-এ থাকে, `GET_LINE` = buffer থেকে পড়ে।
+   - ছাপা লেখা দেখা যায় পুরো block **শেষ হওয়ার পর**, চলার মাঝখানে নয়।
+   - `UTL_FILE` = server-এর text file-এ পড়া ও লেখা।
+   - Screen-এ লেখা হলে `DBMS_OUTPUT`, file-এ লেখা হলে `UTL_FILE`।
 
    </blockquote>
    </details>
@@ -12256,25 +12289,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) Unrestricted procedure.** In Oracle Forms, GET_BLOCK_PROPERTY is an **unrestricted** built-in, so it can be called from any trigger, including navigation triggers.
+   **সঠিক উত্তর: (b) Unrestricted procedure।** এটি শুধু একটি তথ্য জেনে আনে, cursor কোথাও সরায় না, তাই যেকোনো trigger থেকে ডাকা যায়।
 
-   **Oracle Forms** is a tool for building data-entry screens. A **block** in a form is a group of items, usually linked to one database table. `GET_BLOCK_PROPERTY` returns information about a block, such as its current record, its query status or its WHERE clause. You call it once for each property you want.
+   **আগে বেসিকটা বুঝি**
 
-   Oracle Forms divides its built-in subprograms into two groups:
-   - **Restricted** built-ins cause navigation (moving the cursor between items, records or blocks), for example `GO_BLOCK` or `NEXT_RECORD`. They are not allowed in navigation triggers such as PRE-TEXT-ITEM or POST-BLOCK.
-   - **Unrestricted** built-ins do not cause navigation, so they can be used in any trigger. GET_BLOCK_PROPERTY only reads a value, so it is unrestricted.
+   প্রশ্নটি **Oracle Forms** নিয়ে। এটি data entry-র পর্দা (form) বানানোর tool। পুরো নামটি হলো `GET_BLOCK_PROPERTY`, প্রশ্নে সেটি ভেঙে ছাপা হয়েছে।
 
-   Note: Oracle's reference strictly calls it an "unrestricted *function*" (it returns a value), but among the given options (b) is the one that matches.
+   - **Block:** form-এর একগুচ্ছ ঘর, সাধারণত একটি table-এর সঙ্গে যুক্ত। যেমন নাম, রোল ও নম্বরের ঘর মিলে একটি block।
+   - **Property:** block-এর কোনো বৈশিষ্ট্য, যেমন এখন কোন record-এ আছে।
+   - **Built-in:** Oracle Forms-এ আগে থেকে তৈরি function বা procedure।
+   - **Navigation:** cursor এক ঘর বা এক block থেকে আরেকটিতে যাওয়া।
 
-   Why the other options are wrong:
-   - **a) Restricted procedure** – it causes no navigation, so it is not restricted.
-   - **c) Library function** – it is a built-in of Forms, not a function from an attached PL/SQL library.
-   - **d) None of the above** – wrong, because (b) is the matching choice.
+   Built-in দুই ভাগে ভাগ করা:
 
-   **Remember for the exam**
-   - Restricted (navigational) built-ins: GO_BLOCK, GO_ITEM, NEXT_RECORD, EXECUTE_QUERY.
-   - Unrestricted built-ins: GET_BLOCK_PROPERTY, SET_ITEM_PROPERTY, GET_ITEM_PROPERTY, MESSAGE.
-   - `SET_BLOCK_PROPERTY` changes a block property; `GET_BLOCK_PROPERTY` reads one.
+   | ভাগ | Navigation ঘটায়? | কোথায় ডাকা যায় |
+   |---|---|---|
+   | Restricted | হ্যাঁ, যেমন `GO_BLOCK` | navigation trigger-এ (Pre- ও Post-) নিষেধ |
+   | Unrestricted | না, যেমন `GET_ITEM_PROPERTY` | যেকোনো trigger-এ |
+
+   Restricted কেন নিষেধ? Cursor সরার মাঝপথেই যদি trigger আবার cursor সরাতে বলে, গোলমাল বাধে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: নামে আছে `GET`, মানে কিছু জেনে আনা। এটি block-এর তথ্য ফেরত দেয়।
+   - ধাপ ২: তথ্য জানতে cursor সরাতে হয় না, তাই navigation নেই।
+   - ধাপ ৩: Navigation নেই মানে **unrestricted**।
+
+   একটি কথা: এটি একটি মান ফেরত দেয়, তাই Oracle-এর reference একে বলে "unrestricted **function**"। অপশনে "procedure" লেখা, তবু সবচেয়ে কাছের উত্তর (b)।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Restricted procedure: এটি cursor সরায় না, তাই restricted নয়।
+   - (c) Library function: এটি Forms-এর নিজের built-in, বাইরে থেকে যোগ করা library-র অংশ নয়।
+   - (d) None of the above: (b) মেলে, তাই এটি নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `GO_`, `NEXT_`, `PREVIOUS_` দিয়ে শুরু হলে সাধারণত cursor সরে, তাই restricted। যেমন `GO_ITEM`, `NEXT_RECORD`।
+   - `GET_..._PROPERTY` মান পড়ে, `SET_..._PROPERTY` মান বদলায়। দুটোই unrestricted।
+   - `WHEN-NEW-ITEM-INSTANCE` trigger-এ restricted built-in চলে, কারণ তখন cursor পৌঁছে গেছে।
 
    </blockquote>
    </details>
@@ -12291,9 +12344,15 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) File_Close().** Oracle's UTL_FILE package has no subprogram called File_Close; the procedure that closes a file is named **FCLOSE**.
+   **সঠিক উত্তর: (b) File_Close()।** `UTL_FILE` package-এ এই নামে কিছু নেই। File বন্ধ করার আসল নাম `FCLOSE`।
 
-   **UTL_FILE** is an Oracle package that lets PL/SQL code read and write text files on the database server's operating system. Its subprogram names all start with F for "file": `FOPEN` opens a file and returns a file handle, `FCLOSE` closes it, `FCOPY` copies part of a file to a new file, and `FFLUSH` writes any pending output to disk.
+   **আগে বেসিকটা বুঝি**
+
+   - **PL/SQL:** Oracle-এর programming language।
+   - **Package:** একই ধরনের কাজের function ও procedure-এর একটি বাক্স।
+   - **UTL_FILE:** এমন একটি Oracle package, যা দিয়ে PL/SQL code database server-এর text file পড়তে ও লিখতে পারে।
+
+   File নিয়ে কাজের ধাপগুলো খাতার মতোই: খোলা, লেখা, বন্ধ করা।
 
    ```sql
    DECLARE
@@ -12306,15 +12365,31 @@
    END;
    ```
 
-   Why the other options are wrong:
-   - **a) FOPEN()** – a real UTL_FILE function; it opens a file.
-   - **c) FCOPY** – a real UTL_FILE procedure; it copies lines from one file to a new file.
-   - **d) FFLUSH()** – a real UTL_FILE procedure; it forces buffered data to be written.
+   - `FOPEN` file খোলে। `'w'` মানে write। ফেরত দেয় একটি file handle, পরের সব কাজে সেটি লাগে।
+   - `PUT_LINE` এক line লেখে।
+   - `FFLUSH` buffer-এ জমে থাকা লেখা সঙ্গে সঙ্গে file-এ পাঠায়।
+   - `FCLOSE` file বন্ধ করে।
 
-   **Remember for the exam**
-   - Other UTL_FILE members: `FCLOSE_ALL`, `FREMOVE` (delete), `FRENAME`, `GET_LINE` (read), `PUT_LINE` (write), `IS_OPEN`, `FSEEK`.
-   - FOPEN open modes: `'r'` read, `'w'` write, `'a'` append.
-   - The file location is given as an Oracle DIRECTORY object.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: নামের ধরন দেখুন। File-এর কাজগুলো **F** দিয়ে শুরু, মাঝে underscore ছাড়া: `FOPEN`, `FCOPY`, `FFLUSH`।
+   - ধাপ ২: `File_Close` এই ধরনে মেলে না।
+   - ধাপ ৩: বন্ধ করার আসল নাম `FCLOSE`, তাই `File_Close()` বানানো নাম।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   প্রশ্নে "**not**" আছে। এই তিনটি সত্যিই `UTL_FILE`-এ আছে, তাই উত্তর নয়:
+
+   - (a) FOPEN(): file খোলে।
+   - (c) FCOPY: একটি file-এর পুরোটা বা একটানা একটি অংশ নতুন file-এ কপি করে।
+   - (d) FFLUSH(): জমে থাকা লেখা file-এ লিখে দেয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - আরও আছে: `FCLOSE_ALL` (সব বন্ধ), `FREMOVE` (মোছা), `FRENAME` (নাম বদল), `GET_LINE` (এক line পড়া), `IS_OPEN` (খোলা কি না)।
+   - FOPEN-এর mode: `'r'` = read, `'w'` = write, `'a'` = append (শেষে যোগ)।
+   - File-এর জায়গা বলতে হয় Oracle-এর **DIRECTORY object** দিয়ে, যেমন উপরের `MY_DIR`।
+   - এটি server-এর file নিয়ে কাজ করে, আপনার নিজের PC-র নয়।
 
    </blockquote>
    </details>
@@ -12331,22 +12406,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Trigger constraint.** The statement that the system executes automatically is a **trigger**; option A is the one that names it.
+   **সঠিক উত্তর: (A) Trigger constraint।** Database-এ কোনো পরিবর্তন হলে যে statement system নিজে থেকে চালায়, তার নাম trigger।
 
-   A **trigger** is a stored program that the DBMS runs **automatically** when a specified event happens, such as an INSERT, UPDATE or DELETE on a table. The user never calls it directly; the event "fires" it. Silberschatz's textbook defines it as a statement that the system executes automatically as a side effect of a modification to the database. Triggers are used for auditing changes, keeping derived values up to date and enforcing complex business rules.
+   **আগে বেসিকটা বুঝি**
 
-   A trigger is described by the **ECA** model: **E**vent (what fires it), **C**ondition (when it should act) and **A**ction (what it does).
+   সাধারণত আপনি command না দিলে database কিছু করে না। **Trigger** এর ব্যতিক্রম। আপনি আগে থেকে বলে রাখেন: "এই table-এ এমন কিছু হলে এই কাজটা করবে।" তারপর ঘটনাটি ঘটলেই DBMS নিজে কাজটি করে।
 
-   Why the other options are wrong:
-   - **B) Assertion** – a condition the database must always satisfy (`CREATE ASSERTION`). The DBMS checks it, but it is not a statement that performs actions.
-   - **C) Durability** – an ACID property: once committed, changes survive crashes.
-   - **D) Integrity** – a general goal (correct, consistent data), not a statement.
+   ঘরের smoke alarm-এর মতো: একবার লাগিয়ে রাখলেন, ধোঁয়া হলে নিজেই বাজে, কেউ চালু করে না।
 
-   **Remember for the exam**
-   - Trigger timing: BEFORE, AFTER, INSTEAD OF (views).
-   - Trigger level: row-level (`FOR EACH ROW`) or statement-level.
-   - Assertion = rule checked automatically; Trigger = action executed automatically.
-   - Too many triggers make the database slow and hard to debug.
+   ![User INSERT লেখে, তাতে trigger নিজে থেকে চলে এবং audit_log-এ একটি row যোগ করে](images/database-trigger-event-action-0239.svg)
+   *বামের হলুদ অংশটুকুই শুধু user-এর কাজ।*
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: প্রশ্নে দুটি সূত্র: এটি একটি **statement**, আর এটি system **automatically** চালায় (execute)।
+   - ধাপ ২: Silberschatz-এর বইয়ে trigger-এর সংজ্ঞা হুবহু এই কথাই বলে: database বদলানোর ফল হিসেবে system নিজে থেকে যে statement চালায়।
+   - ধাপ ৩: অপশনে নামটি "Trigger constraint" ছাপা। সাধারণ নাম শুধু **trigger**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (B) Assertion: এমন শর্ত, যা database-কে সব সময় মানতে হবে (যেমন "কোনো branch-এর ঋণ তার জমার বেশি হবে না")। এটি শুধু **যাচাই** হয়, নিজে কোনো কাজ করে না।
+   - (C) Durability: ACID-এর D। Commit হওয়া data crash হলেও হারায় না। এটি একটি গুণ, statement নয়।
+   - (D) Integrity: data ঠিক ও মিল থাকা। এটিও একটি গুণ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Trigger-এর তিন অংশ, সংক্ষেপে **ECA**: Event (কী ঘটল), Condition (কখন চলবে), Action (কী করবে)।
+   - **Assertion = নিজে থেকে যাচাই। Trigger = নিজে থেকে কাজ।**
+   - Event: INSERT, UPDATE, DELETE। Timing: BEFORE, AFTER, INSTEAD OF।
+   - ব্যবহার: পরিবর্তনের হিসাব (audit log) রাখা, জটিল নিয়ম মানানো, হিসাব করা মান হালনাগাদ রাখা।
 
    </blockquote>
    </details>
@@ -12363,22 +12451,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Trigger.** A trigger is a statement that the database system executes automatically when a certain change happens to the database.
+   **সঠিক উত্তর: (a) Trigger।** নির্দিষ্ট পরিবর্তন হলেই database system নিজে থেকে trigger চালিয়ে দেয়।
 
-   A **trigger** is a stored program that the DBMS runs **automatically** when a specified event happens, such as an INSERT, UPDATE or DELETE on a table. The user never calls it directly; the event "fires" it. Silberschatz's textbook defines it as a statement that the system executes automatically as a side effect of a modification to the database. Triggers are used for auditing changes, keeping derived values up to date and enforcing complex business rules.
+   **আগে বেসিকটা বুঝি**
 
-   A trigger is described by the **ECA** model: **E**vent (what fires it), **C**ondition (when it should act) and **A**ction (what it does).
+   ধরুন নিয়ম আছে: কোনো employee-র বেতন বদলালে পুরোনো বেতন আলাদা একটি table-এ লিখে রাখতে হবে। কেউ হাতে করলে একদিন ভুলে যাবে। তাই database-কেই দায়িত্ব দেওয়া হয়। এই দায়িত্ব লেখা থাকে **trigger**-এ:
 
-   Why the other options are wrong:
-   - **(b) Assertion** – a condition that the database must always satisfy (`CREATE ASSERTION`). It is checked, not executed as an action.
-   - **(c) Durability** – the ACID property that committed changes are permanent, even after a crash.
-   - **(d) Integrity constraint** – a rule such as PRIMARY KEY, NOT NULL or CHECK that limits which values are allowed; it does not run code.
+   ```sql
+   CREATE TRIGGER trg_salary
+   AFTER UPDATE ON employee
+   FOR EACH ROW
+   INSERT INTO salary_history VALUES (OLD.id, OLD.salary, NOW());
+   ```
 
-   **Remember for the exam**
-   - Trigger events: INSERT, UPDATE, DELETE (DML); Oracle also supports DDL and system event triggers.
-   - Trigger timing: BEFORE, AFTER, INSTEAD OF (for views).
-   - Row-level trigger runs once per row; statement-level trigger runs once per statement.
-   - Assertion = automatically checked rule; Trigger = automatically executed action.
+   এখানে `OLD.salary` মানে বদলানোর আগের বেতন। এখন যে-ই `UPDATE` চালাক, পুরোনো বেতন আপনা-আপনি জমা হবে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: "Executed automatically" মানে কেউ আলাদা করে না ডাকলেও **চলে**। অর্থাৎ এটি কোনো কাজ করে।
+   - ধাপ ২: উপরের উদাহরণে user শুধু `UPDATE` লিখেছে, বাকি `INSERT` system নিজে চালিয়েছে।
+   - ধাপ ৩: চার অপশনের মধ্যে নিজে থেকে কাজ করে শুধু **trigger**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Assertion: পুরো database-এর জন্য একটি শর্ত, লেখা হয় `CREATE ASSERTION` দিয়ে। শর্ত ভাঙলে পরিবর্তন আটকায়, কিন্তু নিজে কোনো কাজ চালায় না।
+   - (c) Durability: commit করা data স্থায়ী থাকার গুণ, এমনকি বিদ্যুৎ চলে গেলেও।
+   - (d) Integrity constraint: কোন মান রাখা যাবে তার নিয়ম, যেমন `PRIMARY KEY`, `NOT NULL`, `CHECK`। এটিও শুধু ভুল মান আটকায়। সবচেয়ে বেশি ভুল এখানেই হয়, কারণ constraint-ও automatic **যাচাই** হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | | Integrity constraint | Trigger |
+   |---|---|---|
+   | কী করে | ভুল মান আটকায় | লেখা কাজটি চালায় |
+   | অন্য table-এ লিখতে পারে? | না | হ্যাঁ |
+
+   - Trigger-কে নাম ধরে ডাকা যায় না, শুধু event-এ চলে। Stored procedure-কে ডাকতে হয়।
+   - Row-level trigger প্রতি row-তে একবার, statement-level trigger প্রতি statement-এ একবার চলে।
+   - বেশি trigger থাকলে insert ও update ধীর হয়, আর ভুল খোঁজা কঠিন হয়।
 
    </blockquote>
    </details>
@@ -12395,21 +12504,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Close the cursor.** When a transaction is committed, the open cursors of that transaction are closed (unless the cursor was declared `WITH HOLD`).
+   **সঠিক উত্তর: (C) Close the cursor।** Commit মানে transaction শেষ, আর সেই সঙ্গে তার খোলা cursor-ও সাধারণত বন্ধ হয়ে যায়।
 
-   A **cursor** is a pointer that lets a program walk through the rows of a query result one by one: you `OPEN` it, `FETCH` rows from it, and `CLOSE` it. A cursor belongs to the current **transaction**. A `COMMIT` ends that transaction: it saves the changes permanently and releases the locks. Because the transaction is over, the database also closes the cursors opened in it. IBM Db2, Informix and SQL Anywhere documentation all state that a COMMIT closes every open cursor that was not declared WITH HOLD. A `WITH HOLD` cursor is the exception; it stays open after the commit so the program can continue fetching.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **A) Open the cursor** – opening is done only by the `OPEN` statement (or a cursor FOR loop).
-   - **B) Fetch the cursor** – fetching rows is done by `FETCH`, not by COMMIT.
-   - **D) None of this** – wrong, since the standard answer is that COMMIT closes the cursor.
+   - **Cursor:** query-র ফলে অনেক row এলে একটি একটি করে পড়ার উপায়। বইয়ের line-এ আঙুল রেখে এক এক line পড়ার মতো, আঙুলটাই cursor।
+   - **Transaction:** একসঙ্গে করা একগুচ্ছ কাজ।
+   - **COMMIT:** transaction-এর সব পরিবর্তন পাকা করে তাকে শেষ করা।
 
-   **Remember for the exam**
-   - Cursor steps: DECLARE → OPEN → FETCH → CLOSE.
-   - COMMIT: saves changes, releases locks, closes non-hold cursors.
-   - ROLLBACK: undoes changes and closes cursors (even WITH HOLD ones in most systems).
-   - Oracle cursor attributes: `%FOUND`, `%NOTFOUND`, `%ROWCOUNT`, `%ISOPEN`.
-   - Implicit cursor = created by Oracle for every DML/SELECT INTO; explicit cursor = declared by the programmer.
+   Cursor-এর জীবন চার ধাপের:
+
+   | ধাপ | কাজ |
+   |---|---|
+   | `DECLARE` | কোন query-র জন্য, তা বলা |
+   | `OPEN` | query চালিয়ে প্রথম row-এর আগে দাঁড়ানো |
+   | `FETCH` | পরের row আনা (বারবার) |
+   | `CLOSE` | কাজ শেষ, cursor ছেড়ে দেওয়া |
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Cursor খোলা হয় একটি transaction-এর ভেতরে।
+   - ধাপ ২: `COMMIT` ওই transaction শেষ করে এবং তার lock ছেড়ে দেয়।
+   - ধাপ ৩: তাই তার খোলা cursor-ও **বন্ধ** হয়। IBM Db2-এর documentation বলে, `WITH HOLD` ছাড়া declare করা সব cursor commit-এ বন্ধ হয়।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Open the cursor: এটি `OPEN` statement-এর কাজ।
+   - (B) Fetch the cursor: পরের row আনে `FETCH` statement।
+   - (D) None of this: (C) ঠিক, তাই এটি নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ব্যতিক্রম: `WITH HOLD` দিয়ে declare করা cursor commit-এর পরেও খোলা থাকে।
+   - `ROLLBACK` করলে Db2-তে `WITH HOLD` cursor-ও বন্ধ হয়।
+   - সব DBMS এক রকম নয়। Oracle-এ সাধারণ cursor commit-এর পরেও পড়া চালানো যায়, কিন্তু `FOR UPDATE` cursor থেকে `FETCH` করলে **ORA-01002: fetch out of sequence** error আসে। MCQ-তে সাধারণ নিয়মটিই উত্তর।
+   - Oracle-এ cursor-এর খবর জানার চারটি attribute: `%FOUND`, `%NOTFOUND`, `%ROWCOUNT`, `%ISOPEN`।
 
    </blockquote>
    </details>
@@ -12426,32 +12555,50 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) All of the above.** Oracle supports BEFORE, AFTER and INSTEAD OF triggers.
+   **সঠিক উত্তর: (D) All of the above।** Oracle-এ trigger ঘটনার আগে, পরে, কিংবা ঘটনার বদলে, তিনভাবেই চলতে পারে।
 
-   The *timing point* of a trigger tells when it runs compared to the triggering statement:
-   - **BEFORE** – runs before the INSERT, UPDATE or DELETE is applied. Good for checking or changing the new values first.
-   - **AFTER** – runs after the statement has changed the data. Good for auditing and logging.
-   - **INSTEAD OF** – runs *in place of* the statement. Oracle allows it on **views**, so you can make a complex view (for example, a join view) updatable by writing your own INSERT/UPDATE/DELETE logic.
+   **আগে বেসিকটা বুঝি**
 
-   Since all three are supported, "All of the above" is the correct choice.
+   **Trigger** হলো এমন code, যা table বা view-তে কোনো পরিবর্তন হলে নিজে থেকে চলে। এখন প্রশ্ন, পরিবর্তনের ঠিক **কখন** চলবে? এটাকে বলে trigger-এর **timing**। (প্রশ্নে একে "protocol" বলা হয়েছে, শব্দটি এখানে ঠিক মানায় না। আসলে timing-এর কথাই জানতে চেয়েছে।)
+
+   **View** মানে নিজে data রাখে না এমন table। একটি query-র ফলকেই table-এর মতো দেখায়।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ধরুন কেউ `INSERT` চালাল:
+
+   | Timing | কখন চলে | উদাহরণ কাজ |
+   |---|---|---|
+   | **BEFORE** | row ঢোকার আগে | মান যাচাই বা ঠিক করা |
+   | **AFTER** | row ঢোকার পরে | log রাখা |
+   | **INSTEAD OF** | `INSERT` হয়ই না, তার জায়গায় trigger চলে | view-এর পেছনের আসল table-এ data রাখা |
+
+   `INSTEAD OF` কেন লাগে? দুটি table জোড়া দিয়ে বানানো view-তে সরাসরি insert করলে Oracle অনেক সময় বোঝে না কোন table-এ রাখবে। তখন আপনি trigger-এ লিখে দেন:
 
    ```sql
    CREATE OR REPLACE TRIGGER trg_emp_view
    INSTEAD OF INSERT ON emp_dept_view
    FOR EACH ROW
    BEGIN
-     INSERT INTO emp(id, name) VALUES (:NEW.id, :NEW.name);
+     INSERT INTO emp (id, name) VALUES (:NEW.id, :NEW.name);
    END;
    ```
 
-   Why the other options are wrong:
-   - **A) Before**, **B) Instead of**, **C) After** – each one alone is only part of the answer.
+   তিনটিই Oracle-এ আছে, তাই উত্তর "All of the above"।
 
-   **Remember for the exam**
-   - Oracle firing order: BEFORE statement → BEFORE row → AFTER row → AFTER statement.
-   - INSTEAD OF triggers are row-level and are defined on views.
-   - `:OLD` and `:NEW` give the old and new row values in row triggers.
-   - Compound trigger (Oracle 11g+) combines several timing points in one trigger.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (A) Before: Oracle-এ আছে, কিন্তু একমাত্র নয়।
+   - (B) Instead of: এটিও আছে, কিন্তু একমাত্র নয়।
+   - (C) After: এটিও তিনটির একটি মাত্র।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - চলার ক্রম: BEFORE statement, তারপর প্রতি row-তে BEFORE row ও AFTER row, সবশেষে AFTER statement।
+   - `INSTEAD OF` trigger view-এর উপর হয় এবং সব সময় row-level।
+   - `:NEW` = নতুন মান, `:OLD` = আগের মান।
+   - MySQL-এ শুধু BEFORE ও AFTER আছে, INSTEAD OF নেই।
+   - **Compound trigger** (Oracle 11g থেকে): একটি trigger-এর ভেতরেই কয়েকটি timing রাখা যায়।
 
    </blockquote>
    </details>
@@ -12470,26 +12617,52 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Low-cardinality columns.** A bitmap index keeps one bit-string for each distinct value, so it is small and fast only when a column has few distinct values.
+   **সঠিক উত্তর: (b) Low-cardinality columns।** যে column-এ আলাদা আলাদা মান অল্প কয়েকটি, যেমন gender, সেখানে bitmap index ছোট ও দ্রুত হয়।
 
-   **Cardinality** means the number of distinct values in a column. *Low cardinality* = few distinct values (gender, marital status, yes/no flag); *high cardinality* = many distinct values (national ID, phone number).
+   **আগে বেসিকটা বুঝি**
 
-   A **bitmap index** stores, for each distinct value, a string of bits with one bit per row: 1 if the row has that value, 0 otherwise. For a `gender` column with values M and F, there are only two bitmaps. Conditions such as `gender = 'F' AND status = 'Married'` are answered by a fast bitwise AND of the bitmaps. If the column had a million distinct values, it would need a million bitmaps, which is wasteful. Oracle's documentation says bitmap indexes give the most benefit when the number of distinct values is small compared with the number of rows.
+   - **Index:** data দ্রুত খুঁজে পাওয়ার জন্য আলাদা করে রাখা একটি তালিকা, বইয়ের শেষের নির্ঘণ্টের মতো।
+   - **Cardinality:** একটি column-এ কতগুলো **আলাদা** মান আছে। Gender-এ 2-3টি, তাই low। Phone number-এ প্রায় প্রতিটি আলাদা, তাই high।
+   - **Bitmap:** শুধু 0 আর 1-এর একটি সারি।
 
-   Why the other options are wrong:
-   - **(a) High-cardinality columns** – these are better served by a **B-tree** index.
-   - **(c) Large text fields** – these need a full-text (inverted) index.
-   - **(d) JSON** – JSON documents use special JSON/search indexes, not bitmaps.
+   Bitmap index প্রতিটি আলাদা মানের জন্য একটি bitmap রাখে। যে row-তে মানটি আছে সেখানে 1, না থাকলে 0। চারজনের একটি table দেখুন:
 
-   **Remember for the exam**
-
-   | Index | Best for | Typical system |
+   | row | gender | married |
    |---|---|---|
-   | Bitmap | low cardinality, read-mostly data | data warehouse (OLAP) |
-   | B-tree / B+ tree | high cardinality, range queries | OLTP |
-   | Hash | equality search (`=`) only | — |
+   | 1 | M | yes |
+   | 2 | F | yes |
+   | 3 | F | no |
+   | 4 | M | no |
 
-   - Bitmap indexes are costly to update, so they suit data warehouses, not busy OLTP tables.
+   এখান থেকে bitmap হয়:
+
+   | মান | row 1 | row 2 | row 3 | row 4 |
+   |---|---|---|---|---|
+   | gender = F | 0 | 1 | 1 | 0 |
+   | married = yes | 1 | 1 | 0 | 0 |
+   | দুটির AND | 0 | **1** | 0 | 0 |
+
+   "বিবাহিত মহিলা কারা?" জানতে দুটি সারির AND নিলেই হলো। উত্তর row 2। Computer এই AND খুব দ্রুত করে।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: আলাদা মান যত, bitmap তত।
+   - ধাপ ২: Gender-এ 2টি মান, তাই 2টি bitmap। জায়গা খুব কম লাগে।
+   - ধাপ ৩: Phone number-এ 10 লাখ আলাদা মান হলে 10 লাখ bitmap লাগবে, যার প্রায় সবই 0। এতে লাভ নেই।
+   - ধাপ ৪: তাই bitmap index মানায় **low-cardinality** column-এ।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) High-cardinality columns: একেবারে উল্টো। এখানে **B-tree** index ভালো।
+   - (c) large text fields: লেখার ভেতরে শব্দ খুঁজতে full-text index লাগে।
+   - (d) JSON: JSON-এর মান নানা রকম ও গভীরে থাকে। এর জন্য আলাদা ধরনের index আছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Bitmap index-এর আসল জায়গা **data warehouse**, যেখানে পড়া বেশি, বদলানো কম।
+   - অনেকে একসঙ্গে update করে এমন system-এ (OLTP) bitmap index ভালো নয়।
+   - Oracle-এ bitmap index NULL row-ও ধরে রাখে, সাধারণ B-tree index পুরোপুরি NULL key রাখে না।
+   - B-tree: high cardinality ও range খোঁজা। Hash: শুধু `=` দিয়ে খোঁজা।
 
    </blockquote>
    </details>
@@ -12506,21 +12679,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Indexing.** An index gives the database a direct path to the rows it needs, so it does not have to scan the whole table.
+   **সঠিক উত্তর: (a) Indexing।** Index থাকলে database পুরো table না ঘেঁটে সোজা দরকারি row-তে চলে যায়।
 
-   An **index** works like the index at the back of a book. Each entry holds a **search key** (a column value) and a **pointer** to where the matching row is stored on disk. Indexes are usually kept as a B+ tree, so a lookup touches only a few disk blocks instead of every block of the table. This makes SELECT queries and WHERE filters much faster.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **(b) Normalization** – splits data into more tables to remove redundancy and update anomalies. It improves data quality, but queries often need more joins, so it does not make reading faster.
-   - **(c) Denormalization** – adds some redundancy to avoid joins. It can speed up specific reports, but it is a design trade-off, not the standard technique for faster access, and it makes updates harder.
-   - **(d) All of the above** – wrong, because normalization does not speed up access.
+   500 পাতার একটি বইয়ে "Deadlock" কোথায় আছে খুঁজবেন। দুটি পথ আছে:
 
-   **Remember for the exam**
-   - Index cost: extra disk space, and slower INSERT, UPDATE and DELETE (the index must be updated too).
-   - Primary (clustered) index: the table is sorted on the key; only one per table.
-   - Secondary (non-clustered) index: a separate structure; many per table.
-   - Dense index = an entry for every record; sparse index = an entry for only some records (one per block).
-   - Primary key and UNIQUE constraints automatically create an index.
+   - প্রথম পাতা থেকে শেষ পর্যন্ত উল্টে দেখা। Database-এ এর নাম **full table scan**।
+   - বইয়ের শেষের নির্ঘণ্ট (index) দেখে জানা: "Deadlock, পাতা 312", তারপর সোজা 312-তে যাওয়া।
+
+   Database-এর **index**-ও তাই। এতে সাজানো থাকে column-এর মান (**search key**) আর সেই row কোথায় আছে তার ঠিকানা (**pointer**)।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: ধরুন 10 লাখ row-এর table থেকে `roll = 105` চাই।
+   - ধাপ ২: Index না থাকলে সবচেয়ে খারাপ অবস্থায় 10 লাখ row-ই দেখতে হয়।
+   - ধাপ ৩: Index সাজানো থাকে বলে প্রতিবার অর্ধেক বাদ দিয়ে খোঁজা যায়। 10 লাখকে বারবার অর্ধেক করলে প্রায় 20 বারেই 1-এ নামে। আসল index (B+ tree) এর চেয়েও কম ধাপে পৌঁছায়।
+   - ধাপ ৪: তাই data access দ্রুত করার উপায় **indexing**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Normalization: একই তথ্য বারবার রাখা কমাতে table ভেঙে ছোট করা। এতে data পরিষ্কার থাকে, কিন্তু পড়ার সময় table জোড়া দিতে (join) হয়। তাই এর উদ্দেশ্য গতি নয়।
+   - (c) Denormalization: join এড়াতে ইচ্ছা করে কিছু তথ্য দুই জায়গায় রাখা। কিছু query দ্রুত হতে পারে, কিন্তু update কঠিন হয়, আর ভুলের ঝুঁকি বাড়ে। এটি বিশেষ অবস্থার আপস, সাধারণ উত্তর নয়।
+   - (d) All of the above: normalization গতি বাড়ানোর উপায় নয়, তাই সব ঠিক হতে পারে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - Index-এর দাম আছে: বাড়তি জায়গা লাগে, আর INSERT, UPDATE, DELETE ধীর হয়, কারণ index-ও বদলাতে হয়।
+   - **Clustered index:** table-এর row-গুলোই key ধরে সাজানো থাকে, তাই এক table-এ একটিই। **Non-clustered index:** আলাদা তালিকা, অনেকগুলো হতে পারে।
+   - **Dense index:** প্রতিটি key-এর জন্য entry আছে। **Sparse index:** কিছু key-এর জন্য।
+   - PRIMARY KEY ও UNIQUE দিলে বেশির ভাগ DBMS নিজেই index বানায়।
 
    </blockquote>
    </details>
@@ -12593,29 +12781,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) Create index index_name on table_name;** An index is created with the `CREATE INDEX` statement and it is always built on a table (and its columns), not on a whole database.
+   **সঠিক উত্তর: (d) Create index index_name on table_name;।** নতুন index বানাতে `CREATE` লাগে, আর index বানানো হয় একটি table-এর উপর।
 
-   The full standard syntax names the column (or columns) too:
+   **আগে বেসিকটা বুঝি**
+
+   **Index** হলো table-এর data দ্রুত খোঁজার জন্য আলাদা করে রাখা সাজানো তালিকা। Table বা view-এর মতো index-ও database-এর একটি জিনিস (object)।
+
+   SQL-এ দুটি কাজ আলাদা:
+
+   - নতুন **object** বানানো: `CREATE`, যেমন `CREATE TABLE`, `CREATE VIEW`।
+   - থাকা table-এ নতুন **row** ঢোকানো: `INSERT`, যেমন `INSERT INTO student VALUES (...)`।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Index একটি object, row নয়। তাই শুরু হবে `CREATE INDEX` দিয়ে। এতে (a) ও (b) বাদ।
+   - ধাপ ২: `ON`-এর পরে বসবে যার data খোঁজা হবে, অর্থাৎ **table**। এতে (c) বাদ।
+   - ধাপ ৩: থাকে (d)।
+
+   আসল command-এ table-এর পরে ব্র্যাকেটে column-ও লিখতে হয়। অপশনে সেটি বাদ পড়েছে:
 
    ```sql
-   CREATE INDEX idx_emp_name ON employees (last_name);
-   CREATE UNIQUE INDEX idx_emp_email ON employees (email);
-   CREATE INDEX idx_emp_dept_sal ON employees (dept_id, salary);
-   DROP INDEX idx_emp_name;
+   CREATE INDEX idx_name ON student (name);
    ```
 
-   Option d is the only one that uses the right keyword (`CREATE`) and the right target (a table). The question's options leave out the column list, so d is the best match.
+   এর মানে: `student` table-এর `name` column-এর উপর `idx_name` নামে index বানাও।
 
-   Why the other options are wrong:
-   - **a) Insert index ... on table_name** – `INSERT` adds rows to a table; it cannot create an index.
-   - **b) Insert index ... on database_name** – wrong keyword and wrong target.
-   - **c) Create index ... on database_name** – right keyword, but an index cannot be created on a database; it belongs to a table.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam**
-   - `CREATE UNIQUE INDEX` also stops duplicate values.
-   - An index on two or more columns is a **composite** index.
-   - `DROP INDEX` syntax differs: Oracle/PostgreSQL use `DROP INDEX name;`, SQL Server uses `DROP INDEX name ON table;`, MySQL uses `ALTER TABLE t DROP INDEX name;`.
-   - Indexes speed up reads but slow down INSERT, UPDATE and DELETE.
+   - (a) Insert index ... on table_name: table ঠিক আছে, কিন্তু `INSERT` দিয়ে index বানানো যায় না।
+   - (b) Insert index ... on database_name: command-ও ভুল, জায়গাও ভুল।
+   - (c) Create index ... on database_name: `CREATE` ঠিক, কিন্তু index পুরো database-এর উপর হয় না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - `CREATE UNIQUE INDEX`: খোঁজা দ্রুত করে, আবার একই মান দুবার ঢোকাও আটকায়।
+   - **Composite index:** একাধিক column-এর উপর, যেমন `ON emp (dept_id, salary)`।
+   - মোছা: Oracle-এ `DROP INDEX idx_name;`, SQL Server-এ `DROP INDEX idx_name ON student;`, MySQL-এ `ALTER TABLE student DROP INDEX idx_name;`
+   - `CREATE`, `ALTER`, `DROP` = DDL (কাঠামো)। `INSERT`, `UPDATE`, `DELETE` = DML (data)।
 
    </blockquote>
    </details>
@@ -12632,19 +12834,45 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) Both a and b.** An index speeds up data retrieval, so it helps SELECT queries and the WHERE conditions that filter rows.
+   **সঠিক উত্তর: (d) Both a and b।** Index-এর কাজ data দ্রুত খুঁজে দেওয়া। তাই `SELECT` আর তার `WHERE` শর্ত দুটোই দ্রুত হয়।
 
-   An **index** is a sorted structure (usually a B+ tree) that stores column values with pointers to the rows. When a query says `SELECT * FROM student WHERE roll = 105`, the DBMS can look up 105 in the index and jump straight to the row, instead of reading the whole table (a *full table scan*). So both the SELECT statement and its WHERE clause run faster. Indexes also help `ORDER BY`, `GROUP BY` and join conditions on the indexed columns.
+   **আগে বেসিকটা বুঝি**
 
-   Why the other options are wrong:
-   - **c) Update query** – an UPDATE must change the table *and* every index on the changed columns, so indexes usually make updates slower. (An index can help an UPDATE find its rows through its WHERE clause, but the classic answer is that indexes speed up reads, not writes.)
-   - **a)** and **b)** alone are each only half of the answer.
+   **Index** হলো একটি column-এর মান সাজিয়ে রাখা তালিকা, যার প্রতিটি মানের পাশে row-এর ঠিকানা লেখা। বইয়ের শেষের নির্ঘণ্টের মতো।
 
-   **Remember for the exam**
-   - Indexes help: SELECT, WHERE, JOIN, ORDER BY, GROUP BY.
-   - Indexes hurt: INSERT, UPDATE, DELETE (index maintenance) and disk space.
-   - Avoid indexes on small tables, on columns that change very often, and on columns with very few values (unless using a bitmap index).
-   - A query with `LIKE '%abc'` (leading wildcard) usually cannot use a normal index.
+   একটি query দেখুন:
+
+   ```sql
+   SELECT name FROM student WHERE roll = 105;
+   ```
+
+   - `SELECT name`: কোন তথ্য **দেখাবে**।
+   - `WHERE roll = 105`: কোন row-গুলো **বেছে নেবে**।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Index ছাড়া database প্রতিটি row খুলে দেখবে রোল 105 কি না।
+   - ধাপ ২: `roll`-এ index থাকলে তালিকা থেকে 105-এর ঠিকানা নিয়ে সোজা ওই row-তে যাবে। অর্থাৎ **WHERE**-এর খোঁজা দ্রুত হলো।
+   - ধাপ ৩: খোঁজা দ্রুত হওয়ায় পুরো **SELECT** query-ও দ্রুত শেষ হলো।
+   - ধাপ ৪: তাই a ও b দুটোই ঠিক।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) Select queries: ঠিক কথা, কিন্তু অর্ধেক। WHERE বাদ পড়ে।
+   - (b) Where clauses: এটিও অর্ধেক।
+   - (c) Update query: মান বদলালে table-এর সঙ্গে ওই column-এর index-ও বদলাতে হয়, তাই বাড়তি কাজ হয়। তবে `UPDATE ... WHERE roll = 105`-এ row **খোঁজার** অংশটুকুতে index সাহায্য করে। সাধারণ নিয়ম হিসেবে index পড়া দ্রুত করে, লেখা ধীর করে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | Index দ্রুত করে | Index ধীর করে |
+   |---|---|
+   | `SELECT`, `WHERE` | `INSERT` |
+   | `JOIN` | `UPDATE` (index থাকা column-এ) |
+   | `ORDER BY` | `DELETE` |
+
+   - `LIKE 'bob%'` index ব্যবহার করতে পারে। `LIKE '%bob'` সাধারণত পারে না, কারণ শুরুর অক্ষর জানা নেই।
+   - ছোট table-এ index-এ তেমন লাভ হয় না।
+   - প্রতিটি index বাড়তি জায়গা নেয়, তাই সব column-এ index দেওয়া ঠিক নয়।
 
    </blockquote>
    </details>
@@ -12661,9 +12889,15 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) Implicit.** Implicit indexes are indexes that the database server creates automatically when an object is created, for example when a table has a PRIMARY KEY or UNIQUE constraint.
+   **সঠিক উত্তর: (a) Implicit।** আপনি না বললেও database server নিজে থেকে যে index বানিয়ে নেয়, তার নাম implicit index।
 
-   When you write:
+   **আগে বেসিকটা বুঝি**
+
+   - **Index:** data দ্রুত খোঁজার জন্য সাজানো তালিকা।
+   - **Object:** database-এ বানানো জিনিস, যেমন table।
+   - **Implicit:** মুখে না বলা, আপনা থেকে বোঝা। এর উল্টো **explicit**, মানে স্পষ্ট করে বলা।
+
+   একটি table বানাই:
 
    ```sql
    CREATE TABLE student (
@@ -12672,18 +12906,31 @@
    );
    ```
 
-   you never wrote `CREATE INDEX`, but the DBMS still builds a unique index on `roll` and another on `email`. It needs these indexes to check quickly that no duplicate value is inserted. Because they are created "silently" by the system, they are called **implicit indexes**. Oracle, PostgreSQL, SQL Server, MySQL and SQLite all do this.
+   `PRIMARY KEY` মানে `roll` কখনো একই হবে না ও খালি থাকবে না। `UNIQUE` মানে দুজনের `email` একই হবে না।
 
-   Why the other options are wrong:
-   - **b) Single column** – an index on one column; you create it yourself with CREATE INDEX.
-   - **c) Unique** – an index that forbids duplicates. Implicit indexes are often unique, but a unique index can also be created by hand, so "unique" does not mean "automatic".
-   - **d) Composite** – an index on two or more columns, normally created by the user.
+   **এবার প্রশ্নটা সমাধান করি**
 
-   **Remember for the exam**
-   - Types of index by columns: single-column, composite (multi-column).
-   - Types by values: unique, non-unique.
-   - Types by creation: implicit (automatic) vs explicit (`CREATE INDEX`).
-   - A FOREIGN KEY does **not** automatically get an index in Oracle or PostgreSQL (MySQL InnoDB does create one).
+   - ধাপ ১: নতুন student ঢোকালে server-কে দেখতে হয়, এই রোল আগে আছে কি না।
+   - ধাপ ২: প্রতিবার পুরো table ঘাঁটলে খুব ধীর হবে। তাই server নিজেই `roll` ও `email`-এর উপর index বানিয়ে রাখে।
+   - ধাপ ৩: আমরা কোথাও `CREATE INDEX` লিখিনি, তবু index হয়ে গেল। এটিই **implicit index**।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) Single column: index-টি কয়টি column-এর উপর, তা বলে (একটি)। কে বানাল, তা বলে না।
+   - (c) Unique: একই মান দুবার ঢুকতে দেয় না। Implicit index অনেক সময় unique হয় বলে এটিই বড় ফাঁদ। কিন্তু `CREATE UNIQUE INDEX` লিখে এটি হাতেও বানানো যায়, তাই "automatic" এর সংজ্ঞা নয়।
+   - (d) composite: একাধিক column মিলিয়ে index। এটিও column-এর সংখ্যার কথা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | কী দেখে ভাগ | ধরন |
+   |---|---|
+   | কে বানাল | implicit (server নিজে), explicit (`CREATE INDEX` দিয়ে) |
+   | কয়টি column | single-column, composite |
+   | একই মান চলে কি না | unique, non-unique |
+
+   - PRIMARY KEY ও UNIQUE constraint-এ index নিজে থেকে হয়।
+   - FOREIGN KEY-তে Oracle ও PostgreSQL নিজে থেকে index বানায় **না**, MySQL-এর InnoDB বানায়।
+   - SQL Server-এ PRIMARY KEY সাধারণত clustered index, UNIQUE সাধারণত non-clustered index বানায়।
 
    </blockquote>
    </details>
@@ -12700,29 +12947,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) Clustering file organization.** Clustering file organization stores related records of different relations in the same disk block.
+   **সঠিক উত্তর: (d) Clustering file organization।** Cluster মানে গুচ্ছ। আলাদা table-এর যে record-গুলো একসঙ্গে লাগে, এই পদ্ধতি তাদের একই block-এ গুচ্ছ করে রাখে।
 
-   In a normal file, each table (relation) is stored in its own set of blocks. In a **clustering file organization** (also called a **multi-table clustering** or *cluster file*), records of two or more tables that are often joined are stored **together in the same block**, grouped by a common column called the **cluster key**. For example, a department row is stored right next to the employee rows of that department. A join between DEPARTMENT and EMPLOYEE then needs far fewer disk reads, because the matching rows are already side by side. Oracle calls this a *table cluster*.
+   **আগে বেসিকটা বুঝি**
 
-   ![Department and employee records stored together and grouped by the cluster key DEP_ID](images/database-cluster-file-cluster-key.webp)
-   *Figure: Cluster file organization with DEP_ID as the cluster key. Source: GeeksforGeeks.*
+   Database-এর data শেষ পর্যন্ত disk-এ থাকে। Disk থেকে data আসে টুকরা টুকরা করে, একেকটি টুকরার নাম **block**। **File organization** মানে কোন record কোন block-এ বসবে তার নিয়ম।
 
-   Why the other options are wrong:
-   - **a) Heap file organization** – a new record goes anywhere there is free space; related records are not grouped.
-   - **b) Sequential file organization** – records of one file are kept sorted by a key; different tables are not mixed.
-   - **c) Hashing file organization** – a hash function on one key chooses the bucket for each record of one file.
+   - **Relation** = table, **record** = একটি row।
+   - **Related record** = যাদের মধ্যে মিল আছে। যেমন customer 5-এর তথ্য এক table-এ, আর তার account-গুলো আরেক table-এ, দুটিতেই customer নম্বর 5।
 
-   **Remember for the exam**
+   **এবার প্রশ্নটা সমাধান করি**
 
-   | File organization | How records are placed | Best for |
-   |---|---|---|
-   | Heap (pile) | anywhere there is space | bulk loading, full scans |
-   | Sequential | sorted by a search key | reading in key order |
-   | Hash | block chosen by a hash function on a key | equality search (`=`) |
-   | Clustering (multi-table) | related records of several tables in the same block | frequent joins |
+   - ধাপ ১: একজন customer ও তার সব account একসঙ্গে দেখতে হলে দুটি table জোড়া দিতে (join) হয়।
+   - ধাপ ২: দুটি table আলাদা block-এ থাকলে disk থেকে বেশি block আনতে হয়। Disk পড়া ধীর কাজ।
+   - ধাপ ৩: মিল আছে এমন record একই block-এ রাখলে এক পড়াতেই কাজ হয়। নিচে department ও employee দিয়ে একই ব্যাপার দেখুন।
 
-   - Drawback of clustering: a query on only one of the tables becomes slower, because its rows are spread among rows of the other table.
-   - Clusters can be **indexed clusters** or **hash clusters**.
+   ![বামে দুই table আলাদা block-এ, ডানে একই নম্বরের department ও employee এক block-এ](images/database-multitable-cluster-blocks-0245.svg)
+   *ডান পাশে এক block পড়লেই IT-র সবাইকে পাওয়া যায়।*
+
+   - ধাপ ৪: প্রশ্নের "different relations" আর "same block" একসঙ্গে মেলে শুধু **clustering**-এ। এর পুরো নাম multi-table clustering।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   বাকি তিনটিই সাধারণত **একটি** table-এর record নিয়ে কাজ করে:
+
+   - (a) Heap: যেখানে ফাঁকা পায় সেখানে রাখে। ঘরের কোণে স্তূপ করার মতো।
+   - (b) Sequential: একটি key ধরে ক্রমে সাজায়। Attendance খাতার মতো।
+   - (c) Hashing: key থেকে হিসাব করে block নম্বর বের করে। যেমন নম্বরের শেষ অঙ্ক 7 হলে 7 নম্বর বাক্স।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - "**Different relations, same block**" দেখলেই উত্তর clustering।
+   - সুবিধা: join দ্রুত। অসুবিধা: শুধু একটি table পড়লে ধীর, কারণ মাঝে মাঝে অন্য table-এর row থাকে।
+   - যে column ধরে গুচ্ছ হয় তার নাম **cluster key**।
+   - একে **clustered index**-এর সঙ্গে গুলাবেন না। Clustered index একটি table-এর row সাজায়, আর clustering file কয়েকটি table মেশায়।
 
    </blockquote>
    </details>
@@ -12739,23 +12997,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) To boost the speed of data retrieval operations.** An index is a separate data structure that lets the DBMS find rows quickly without scanning the whole table.
+   **সঠিক উত্তর: (c) To boost the speed of data retrieval operations।** Index-এর একটাই মূল কাজ: দরকারি data দ্রুত খুঁজে বের করা।
 
-   Each index entry has two parts: a **search key** (a copy of a column value) and a **data reference** (a pointer to the disk block where the row with that value is stored). The entries are kept sorted, usually in a B+ tree, so the DBMS can find a key in a few steps, just like using the index at the back of a book instead of reading every page.
+   **আগে বেসিকটা বুঝি**
 
-   ![An index entry made of a search key and a data reference pointer](images/database-index-structure-search-key-pointer.webp)
-   *Figure: Structure of an index entry – search key plus data reference. Source: GeeksforGeeks.*
+   - **Data retrieval:** জমা রাখা data খুঁজে বের করে আনা, যেমন `SELECT` query।
+   - **Index:** table থেকে আলাদা একটি সাজানো তালিকা। এর প্রতিটি entry-তে দুটি জিনিস থাকে:
+     - **Search key:** column-এর মান, যেমন রোল 105।
+     - **Pointer:** ওই row কোথায় আছে তার ঠিকানা।
 
-   Why the other options are wrong:
-   - **(a) To store large binary objects** – images and files are stored as BLOB/CLOB columns, not in indexes.
-   - **(b) To store data integrity constraints** – constraints are kept in the data dictionary. A PRIMARY KEY or UNIQUE constraint may *use* an index to check duplicates, but the index's role is fast lookup.
-   - **(d) To group related tables together** – that is a **cluster**, a different storage structure.
+   ![Index-এ রোলগুলো সাজানো; 105-এর pointer সোজা table-এর row 2-তে যায়](images/database-index-key-pointer-0250.svg)
+   *সবুজ তীরটি দেখুন: index থেকে সরাসরি দরকারি row-তে।*
 
-   **Remember for the exam**
-   - Ordered indexes: primary (clustered), secondary (non-clustered), dense, sparse, multilevel.
-   - Hash index: fast for `=` searches, useless for ranges.
-   - B+ tree index: good for both `=` and range (`BETWEEN`, `<`, `>`).
-   - Cost of indexes: extra storage and slower INSERT/UPDATE/DELETE.
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: Table-এ রোলগুলো এলোমেলো: 102, 105, 101, 103। সরাসরি খুঁজলে একটি একটি করে সব দেখতে হতো।
+   - ধাপ ২: Index-এ রোল সাজানো: 101, 102, 103, 105। সাজানো তালিকায় কয়েক ধাপেই 105 পাওয়া যায়।
+   - ধাপ ৩: তার পাশে লেখা "row 2"। সোজা সেখানে গিয়ে পাওয়া গেল Sima।
+   - ধাপ ৪: 4টি row-তে লাভ কম, কিন্তু 10 লাখ row হলে বিশাল। তাই উত্তর গতি বাড়ানো।
+
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) To store large binary objects: বড় ছবি বা video রাখা হয় **BLOB** ধরনের column-এ, index-এ নয়।
+   - (b) To store data integrity constraints: `NOT NULL`, `CHECK`-এর মতো নিয়ম জমা থাকে data dictionary-তে। PRIMARY KEY একই মান ঠেকাতে index **ব্যবহার** করে ঠিকই, কিন্তু index নিয়ম জমা রাখার জায়গা নয়।
+   - (d) To group the related table together: এটি **table cluster**-এর কাজ।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - সবচেয়ে প্রচলিত index হলো **B+ tree**। এটি `=` এবং range (`BETWEEN`, `<`, `>`) দুটোতেই ভালো।
+   - **Hash index** শুধু `=`-এ ভালো, range-এ কাজে আসে না।
+   - দাম: বাড়তি জায়গা, আর INSERT, UPDATE, DELETE-এ বাড়তি সময়।
+   - Index থাকলে query-র **ফল** বদলায় না, শুধু সময় কমে।
 
    </blockquote>
    </details>
@@ -12768,7 +13040,7 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer:** join the three tables, group by customer, and filter the groups with HAVING.
+   **সঠিক উত্তর:** তিনটি table জোড়া দিয়ে customer ধরে group করুন, মোট যোগফল বের করুন, তারপর `HAVING` দিয়ে 5000-এর বেশিগুলো রাখুন।
 
    ```sql
    SELECT c.customerID,
@@ -12781,22 +13053,48 @@
    HAVING SUM(o.orderAmount) > 5000;
    ```
 
-   How it works, step by step:
-   - Step 1: `Customer JOIN Accounts` matches each customer with every account they own, using `customerID`.
-   - Step 2: `JOIN Orders` matches each account with every order placed from it, using `accountID`. Now each row is one order, with its customer's ID and name next to it.
-   - Step 3: `GROUP BY c.customerID, c.name` collapses all order rows of one customer into a single group.
-   - Step 4: `SUM(o.orderAmount)` adds up the order amounts inside each group.
-   - Step 5: `HAVING SUM(o.orderAmount) > 5000` keeps only the groups whose total is above 5000.
+   **আগে বেসিকটা বুঝি**
 
-   Quick test: if customer 1 has two accounts with orders of 3000 and 2500, the total is 5500, so customer 1 appears. A customer with orders of 4000 and 500 (total 4500) does not appear.
+   আগে দেখুন কোন তথ্য কোথায়:
 
-   Why HAVING and not WHERE? `WHERE` filters single rows **before** grouping, so it cannot see a SUM. `HAVING` filters **groups after** the aggregate is calculated. Writing `WHERE SUM(o.orderAmount) > 5000` is an error.
+   | Table | কী আছে | পরের table-এর সঙ্গে যোগসূত্র |
+   |---|---|---|
+   | Customer | নাম | `customerID` |
+   | Accounts | কোন account কার | `accountID` |
+   | Orders | কত টাকার order | (শেষ table) |
 
-   **Remember for the exam**
-   - Logical order of a query: FROM/JOIN → WHERE → GROUP BY → HAVING → SELECT → ORDER BY.
-   - Every non-aggregated column in SELECT must appear in GROUP BY (here `customerID` and `name`).
-   - Aggregate functions: SUM, COUNT, AVG, MIN, MAX.
-   - Use `LEFT JOIN` if customers without any orders must also be listed (they would show a NULL total).
+   নাম আছে `Customer`-এ, টাকা আছে `Orders`-এ। এদের মধ্যে সরাসরি যোগ নেই, মাঝখানে `Accounts` সেতু। তাই তিনটিই লাগবে।
+
+   - **JOIN ... ON:** যেখানে দুই table-এর মান মেলে, সেই row জোড়া দেয়।
+   - **GROUP BY:** একই customer-এর সব row এক দলে আনে।
+   - **SUM:** দলের টাকা যোগ করে।
+   - **HAVING:** দলের উপর শর্ত দেয়।
+   - `c`, `a`, `o` হলো table-এর ছোট ডাকনাম (alias)।
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   ধরুন Rahim-এর দুটি account, Karim-এর একটি। দুটি JOIN-এর পর পাই:
+
+   | customerID | name | orderAmount |
+   |---|---|---|
+   | 1 | Rahim | 3000 |
+   | 1 | Rahim | 2500 |
+   | 2 | Karim | 4000 |
+   | 2 | Karim | 500 |
+
+   - ধাপ ১: `GROUP BY` দুটি দল বানায়: Rahim ও Karim।
+   - ধাপ ২: `SUM`: Rahim = 3000 + 2500 = 5500, Karim = 4000 + 500 = 4500।
+   - ধাপ ৩: `HAVING ... > 5000`: 5500 থাকে, 4500 বাদ যায়।
+   - ধাপ ৪: Result: `1, Rahim, 5500`।
+
+   **WHERE দিলে হবে না কেন?** `WHERE` দল তৈরি হওয়ার **আগে** একটি একটি row দেখে। তখনো যোগফলই হয়নি। তাই `WHERE SUM(...) > 5000` লিখলে error আসে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - চলার ক্রম: FROM ও JOIN, WHERE, GROUP BY, HAVING, SELECT, ORDER BY।
+   - `SELECT`-এ aggregate ছাড়া যে column থাকে, তা `GROUP BY`-তেও লিখুন। এখানে `customerID` ও `name`।
+   - শুধু `name` দিয়ে group করবেন না। একই নামের দুজন এক হয়ে যাবে।
+   - প্রশ্নে "total ... greater than" বা "at least N orders" থাকলে `GROUP BY` ও `HAVING` ভাবুন।
 
    </blockquote>
    </details>
@@ -12807,7 +13105,7 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer:**
+   **সঠিক উত্তর:** `LIKE 'A%Y'` দিয়ে খুঁজতে হবে, যার মানে শুরুতে A, মাঝে যা খুশি, শেষে Y।
 
    ```sql
    SELECT *
@@ -12815,30 +13113,48 @@
    WHERE name LIKE 'A%Y';
    ```
 
-   The `LIKE` operator compares a text column with a **pattern**. Two wildcard characters are used in patterns:
-   - `%` means "any number of characters, including none".
-   - `_` means "exactly one character".
+   **আগে বেসিকটা বুঝি**
 
-   So `'A%Y'` means: the first character is `A`, then anything (or nothing), and the last character is `Y`. Names such as "Ashley", "Anthony" or "AY" match; "Mary" (does not start with A) and "Arif" (does not end with Y) do not.
+   - `SELECT *`: সব column দেখাও।
+   - `FROM Employee`: এই table থেকে।
+   - `WHERE`: কোন row দেখাবে তার শর্ত।
+   - **LIKE:** লেখার ধরন (pattern) মিলিয়ে দেখে। `=` চায় হুবহু মিল, `LIKE` চায় ধরনে মিল।
 
-   Case sensitivity: in MySQL, SQL Server (default settings) and SQLite, LIKE ignores letter case, so 'A%Y' also matches "Aronny". In Oracle and PostgreSQL, LIKE is case-sensitive, so a name ending in lowercase "y" will not match 'A%Y'. To be safe there, write:
+   Pattern-এ দুটি বিশেষ চিহ্ন (**wildcard**) আছে:
+
+   | চিহ্ন | মানে |
+   |---|---|
+   | `%` | যেকোনো সংখ্যক অক্ষর, শূন্যটিও হতে পারে |
+   | `_` | ঠিক একটি অক্ষর |
+
+   **এবার প্রশ্নটা সমাধান করি**
+
+   - ধাপ ১: নামের শুরুতে A, তাই pattern শুরু `A` দিয়ে।
+   - ধাপ ২: মাঝে কী আছে বা কয়টি অক্ষর, বলা নেই। তাই `%`।
+   - ধাপ ৩: শেষে Y, তাই pattern শেষ `Y` দিয়ে। পুরোটা `'A%Y'`।
+
+   মিলিয়ে দেখি:
+
+   | নাম | মেলে? | কারণ |
+   |---|---|---|
+   | ANTHONY | হ্যাঁ | A দিয়ে শুরু, Y দিয়ে শেষ |
+   | AY | হ্যাঁ | মাঝে শূন্যটি অক্ষর, `%` তাও মানে |
+   | MARY | না | শুরু M দিয়ে |
+   | ARIF | না | শেষ F দিয়ে |
+
+   **বড় হাত, ছোট হাত:** নাম যদি `Anthony` লেখা থাকে, শেষে আছে ছোট `y`। MySQL ও SQL Server-এ সাধারণ setting-এ বড়-ছোট একই ধরা হয়, তাই মিলবে। PostgreSQL ও Oracle-এ সাধারণত আলাদা ধরা হয়, তাই মিলবে না। সব জায়গায় নিরাপদ উপায়, আগে সব বড় হাতের করে নেওয়া:
 
    ```sql
    SELECT * FROM Employee WHERE UPPER(name) LIKE 'A%Y';
    ```
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Pattern | Meaning |
-   |---|---|
-   | `'A%'` | starts with A |
-   | `'%Y'` | ends with Y |
-   | `'%an%'` | contains "an" anywhere |
-   | `'_a%'` | second letter is a |
-   | `'A___'` | starts with A and has exactly 4 letters |
-
-   - `NOT LIKE` gives the opposite result.
-   - PostgreSQL has `ILIKE` for a case-insensitive match.
+   - `'A%'` = A দিয়ে শুরু, `'%Y'` = Y দিয়ে শেষ।
+   - `'%an%'` = যেকোনো জায়গায় an আছে।
+   - `'_a%'` = দ্বিতীয় অক্ষর a।
+   - `'A___'` = A দিয়ে শুরু, মোট ঠিক 4 অক্ষর।
+   - `=`-এর সঙ্গে `%` কাজ করে না। `name = 'A%Y'` লিখলে হুবহু `A%Y` নামটিই খুঁজবে।
 
    </blockquote>
    </details>
