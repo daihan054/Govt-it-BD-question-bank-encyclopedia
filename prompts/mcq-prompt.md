@@ -131,7 +131,7 @@ explains an answer, and in a very easy way that a first-year university student 
 - Then teach: why the right option is right, why each other option is wrong, and the related facts that a
   similar question could ask, as a table or "Remember for the exam" bullets.
 - Add an image when the explanation needs one (`images/<topic>-<what>.png`, in the answer folder's `images/`).
-- `gk.md`, `math.md` and `bangla.md` explanations are written in Bengali. All other files use very easy English.
+- **Language rule:** `bangla.md`, `gk.md`, and `math.md` (in both previous-year and practice folders) are written in **Bengali** (simple, beginner-friendly, basics-first). `english.md` and all other files (IT/CS topics) are written in **very basic English** (like a GeeksforGeeks article for beginners: short sentences, everyday words, basics-first).
 - Research first, as in Section 1 (Rule 2): never write from memory and never copy text.
 - If a question or option has a misprint, say so inside the explanation; never touch the question or option.
 
